@@ -2,7 +2,7 @@
 
 **Remember:** Defining Z = ∑ exp(−E/(kT)) and F = −kT ln Z makes independent partition functions multiply so free energies add.
 
-*True by definition.* Rank \#685. MSC 82B30 (Statistical thermodynamics), 82B05. arXiv cond-mat.stat-mech. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#206. MSC 82B30 (Statistical thermodynamics), 82B05. arXiv cond-mat.stat-mech. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** At temperature T &gt; 0, the partition function Z sums exp(−E/(kT)) over states of energy E, with k Boltzmann's constant. The Helmholtz free energy is −kT log Z.
 
@@ -20,7 +20,7 @@
 
 **Remember:** Defining entropy as S = k ln Ω turns multiplicative microstate counts of independent systems into additive entropy.
 
-*True by definition.* Rank \#853. MSC 82B03 (Foundations of equilibrium statistical mechanics), 82B30. arXiv cond-mat.stat-mech, math-ph. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1590. MSC 82B03 (Foundations of equilibrium statistical mechanics), 82B30. arXiv cond-mat.stat-mech, math-ph. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In the microcanonical ensemble at fixed energy, every accessible microstate has equal weight, and Ω is the number of microstates matching a macrostate. Boltzmann's entropy formula defines the entropy of that macrostate as S = k ln Ω, where k is Boltzmann's constant.
 
@@ -39,7 +39,7 @@
 
 **Remember:** Trading an extensive coordinate for its slope turns constrained equilibrium into unconstrained minimization.
 
-*True by definition.* Rank \#1452. MSC 82B30 (Statistical thermodynamics), 82B05. arXiv cond-mat.stat-mech, math-ph. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1438. MSC 82B30 (Statistical thermodynamics), 82B05. arXiv cond-mat.stat-mech, math-ph. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a convex function f(x), its Legendre–Fenchel transform f\*(p) = sup<sub>x</sub> (px − f(x)) replaces the extensive coordinate x by its conjugate slope p = ∂f/∂x. In thermodynamics, applying this transform to internal energy U(S, V, N) produces Helmholtz free energy F(T, V, N), enthalpy H(S, P, N), and Gibbs free energy G(T, P, N).
 
@@ -58,7 +58,7 @@
 
 **Remember:** Weighting particles by fugacity z = exp(βμ) drops fixed-N constraints so noninteracting modes factor cleanly.
 
-*True by definition.* Rank \#1759. MSC 82B05 (Classical equilibrium statistical mechanics (general)), 82B30. arXiv cond-mat.stat-mech, math-ph. Level 1: early undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#1921. MSC 82B05 (Classical equilibrium statistical mechanics (general)), 82B30. arXiv cond-mat.stat-mech, math-ph. Level 1: early undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The grand canonical ensemble lets an open system exchange both energy and particles with a reservoir at inverse temperature β and chemical potential μ. A microstate of energy E and particle number N receives weight exp(−β(E − μN)), summed over all N ≥ 0.
 
@@ -77,7 +77,7 @@
 
 **Remember:** Capping each fermion mode occupation at 0 or 1 makes grand factors 1 + exp(−β(ε − μ)) finite for all μ.
 
-*True by definition.* Rank \#2599. MSC 82B10 (Quantum equilibrium statistical mechanics (general)). arXiv cond-mat.stat-mech, math-ph. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#1804. MSC 82B10 (Quantum equilibrium statistical mechanics (general)). arXiv cond-mat.stat-mech, math-ph. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** In Fermi–Dirac statistics for noninteracting identical fermions, the Pauli exclusion principle restricts the occupation number n of each single-particle quantum state of energy ε to 0 or 1. Each mode therefore has grand canonical weight 1 + exp(−β(ε − μ)).
 
@@ -96,7 +96,7 @@
 
 **Remember:** Identifying permuted states of N identical particles divides phase volume by N!, restoring extensive entropy.
 
-*Rules out counterexamples.* Rank \#9561. MSC 82B03 (Foundations of equilibrium statistical mechanics), 82B05. arXiv cond-mat.stat-mech. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#5379. MSC 82B03 (Foundations of equilibrium statistical mechanics), 82B05. arXiv cond-mat.stat-mech. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In correct Boltzmann counting, states of identical particles that differ only by a permutation of the particles count as one state. For N particles, this divides the phase-space volume by N!.
 
@@ -114,7 +114,7 @@
 
 **Remember:** Integrating canonical Boltzmann weights by parts gives ⟨q ∂H/∂q⟩ = kT, so every quadratic mode averages (1/2)kT.
 
-*True by definition.* Rank \#9608. MSC 82B05 (Classical equilibrium statistical mechanics (general)). arXiv cond-mat.stat-mech, math-ph. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4322. MSC 82B05 (Classical equilibrium statistical mechanics (general)). arXiv cond-mat.stat-mech, math-ph. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In classical canonical equilibrium at temperature T, phase-space points x carry density proportional to exp(−H(x)/(kT)). A quadratic degree of freedom enters the Hamiltonian H solely as an additive term c x<sub>i</sub>² with c &gt; 0 over an unbounded coordinate.
 
@@ -133,7 +133,7 @@
 
 **Remember:** Shifting ideal-gas volume by −b and pressure by +a/v² yields a critical point and universal reduced law.
 
-*True by definition.* Rank \#4075. MSC 82D05 (Statistical mechanics of gases), 82B26. arXiv cond-mat.stat-mech, physics.class-ph. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#2386. MSC 82D05 (Statistical mechanics of gases), 82B26. arXiv cond-mat.stat-mech, physics.class-ph. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The van der Waals equation of state (P + a/v²)(v − b) = RT corrects the ideal gas law by subtracting molecular excluded volume b per mole and adding a mean-field cohesive pressure a/v² from long-range attraction.
 
@@ -151,7 +151,7 @@
 
 **Remember:** Requiring wavevector transfer Δk = G in the reciprocal lattice gives coherent plane-wave sums and Bragg's 2d sin θ = nλ.
 
-*True by definition.* Rank \#4800. MSC 82D25 (Statistical mechanics of crystals), 74E15. arXiv cond-mat.mtrl-sci, physics.optics. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#3411. MSC 82D25 (Statistical mechanics of crystals), 74E15. arXiv cond-mat.mtrl-sci, physics.optics. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a crystal with lattice planes of spacing d and reciprocal lattice {G}, the Laue–Bragg condition requires the scattered wavevector transfer Δk = k' − k to equal a reciprocal-lattice vector G, equivalently 2d sin θ = nλ.
 
@@ -169,7 +169,7 @@
 
 **Remember:** Adding a mean internal field λM to the external field shifts Curie's law M = (C/T)(H + λM), giving χ = C/(T − T<sub>C</sub>).
 
-*True by definition.* Rank \#4862. MSC 82D40 (Statistical mechanics of magnetic materials), 82B26. arXiv cond-mat.stat-mech, cond-mat.mtrl-sci. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#3481. MSC 82D40 (Statistical mechanics of magnetic materials), 82B26. arXiv cond-mat.stat-mech, cond-mat.mtrl-sci. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** In Weiss molecular-field theory, each magnetic moment experiences an effective field H<sub>eff</sub> = H + λM consisting of the applied field H plus an internal exchange field proportional to the average magnetization M.
 
@@ -187,7 +187,7 @@
 
 **Remember:** Requiring a 3D velocity law to be rotation-invariant and factor across orthogonal axes uniquely forces a Gaussian.
 
-*True by definition.* Rank \#6231. MSC 82D05 (Statistical mechanics of gases), 82B05. arXiv cond-mat.stat-mech, math-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4045. MSC 82D05 (Statistical mechanics of gases), 82B05. arXiv cond-mat.stat-mech, math-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Maxwell–Boltzmann velocity model for an ideal gas in equilibrium assumes the probability density f(v<sub>x</sub>, v<sub>y</sub>, v<sub>z</sub>) depends only on the speed squared v² = v<sub>x</sub>² + v<sub>y</sub>² + v<sub>z</sub>² (isotropy) and factors as g(v<sub>x</sub>)g(v<sub>y</sub>)g(v<sub>z</sub>) (independent orthogonal components).
 
@@ -206,7 +206,7 @@
 
 **Remember:** Defining λ<sub>th</sub> = h/√(2πmk<sub>B</sub> T) makes the phase-space density n λ<sub>th</sub>³ the exact dimensionless criterion for quantum degeneracy.
 
-*True by definition.* Rank \#7157. MSC 82D05 (Statistical mechanics of gases), 82B10. arXiv cond-mat.stat-mech, cond-mat.quant-gas. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#5196. MSC 82D05 (Statistical mechanics of gases), 82B10. arXiv cond-mat.stat-mech, cond-mat.quant-gas. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The thermal de Broglie wavelength of an ideal gas particle of mass m at temperature T is λ<sub>th</sub> = h / √(2π m k<sub>B</sub> T), the characteristic quantum wavepacket width at thermal momentum.
 
@@ -224,7 +224,7 @@
 
 **Remember:** Multiplying n = N<sub>c</sub> exp(−(E<sub>c</sub>−μ)/kT) by p = N<sub>v</sub> exp(−(μ−E<sub>v</sub>)/kT) cancels the Fermi level μ identically, fixing n·p = n<sub>i</sub>².
 
-*True by definition.* Rank \#7213. MSC 82D37 (Statistical mechanics of semiconductors), 82B05. arXiv cond-mat.mtrl-sci, cond-mat.stat-mech. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#6160. MSC 82D37 (Statistical mechanics of semiconductors), 82B05. arXiv cond-mat.mtrl-sci, cond-mat.stat-mech. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In a non-degenerate semiconductor (where the chemical potential μ lies several k<sub>B</sub> T inside the band gap E<sub>v</sub> &lt; μ &lt; E<sub>c</sub>), conduction electron and valence hole densities follow Boltzmann tails n = N<sub>c</sub> exp(−(E<sub>c</sub> − μ)/k<sub>B</sub> T) and p = N<sub>v</sub> exp(−(μ − E<sub>v</sub>)/k<sub>B</sub> T).
 
@@ -242,7 +242,7 @@
 
 **Remember:** Writing F(q) − F(p) = kT ∑ q<sub>i</sub> ln(q<sub>i</sub>/p<sub>i</sub>) turns Gibbs equilibrium into the unique minimizer of free energy.
 
-*True by definition.* Rank \#2306. MSC 82B05 (Classical equilibrium statistical mechanics (general)), 80A05. arXiv cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#1503. MSC 82B05 (Classical equilibrium statistical mechanics (general)), 80A05. arXiv cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a finite list of energies Eᵢ and T &gt; 0, the Boltzmann probabilities pᵢ are proportional to exp(−Eᵢ/(kT)), with Boltzmann constant k. The free energy of a probability vector q is F(q) = ∑ᵢ qᵢEᵢ + kT∑ᵢ qᵢ ln qᵢ, counting zero terms as zero. Its relative entropy with respect to p is ∑ᵢ qᵢ ln(qᵢ/pᵢ), with the same convention.
 
@@ -258,7 +258,7 @@
 
 **Remember:** Encoding pair and field weights in a matrix T makes an N-site Ising ring partition function equal Tr(T<sup>N</sup>).
 
-*True by definition.* Rank \#2805. MSC 82B23 (Exactly solvable models; Bethe ansatz), 82B20. arXiv cond-mat.stat-mech, math-ph. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2404. MSC 82B23 (Exactly solvable models; Bethe ansatz), 82B20. arXiv cond-mat.stat-mech, math-ph. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a uniform Ising ring with spins ±1 and inverse temperature β, the transfer matrix has entry T(s,t) = exp(−βE(s,t)). Here E(s,t) is the energy of one neighboring pair with spins s and t: their interaction plus half the field energy of each.
 
@@ -274,7 +274,7 @@
 
 **Remember:** Sending N, V → ∞ at fixed density N/V fixes intensive densities and shrinks global fluctuations as 1/√N.
 
-*Makes the theorem clean to state or prove.* Rank \#3574. MSC 82B03 (Foundations of equilibrium statistical mechanics), 82B30. arXiv cond-mat.stat-mech, math-ph. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#2330. MSC 82B03 (Foundations of equilibrium statistical mechanics), 82B30. arXiv cond-mat.stat-mech, math-ph. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The thermodynamic limit sends particle number N → ∞ and volume V → ∞ together with fixed density ρ = N/V, tracking intensive densities such as free energy per volume f = F/V.
 
@@ -293,7 +293,7 @@
 
 **Remember:** Expanding free energy in symmetry-allowed powers of an order parameter yields continuous transitions and exponents.
 
-*True by definition.* Rank \#5097. MSC 82B26 (Phase transitions (general) in equilibrium statistical mechanics), 80A22, 74N10. arXiv cond-mat.stat-mech, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3873. MSC 82B26 (Phase transitions (general) in equilibrium statistical mechanics), 80A22, 74N10. arXiv cond-mat.stat-mech, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Landau theory introduces a macroscopic order parameter m that vanishes in the symmetric high-temperature phase and becomes nonzero when symmetry breaks. Near the transition, the free energy is expanded as a low-degree polynomial in symmetry-invariant powers of m, such as f(m) = a(T − T<sub>c</sub>)m² + b m⁴ with b &gt; 0.
 
@@ -312,7 +312,7 @@
 
 **Remember:** Splitting out the k = 0 mode before integrating excited states forces excess bosons into the ground state.
 
-*True by definition.* Rank \#7454. MSC 82B10 (Quantum equilibrium statistical mechanics (general)), 82B26. arXiv cond-mat.quant-gas, cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#3621. MSC 82B10 (Quantum equilibrium statistical mechanics (general)), 82B26. arXiv cond-mat.quant-gas, cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** For a 3D ideal Bose gas with single-particle energies ε<sub>k</sub> = ℏ²k²/(2m) and μ &lt; 0, one splits total particle number into N = N<sub>0</sub> + N<sub>ex</sub>, separating the ground-state occupation N<sub>0</sub> = 1/(exp(−βμ) − 1) from the continuum integral for excited states N<sub>ex</sub>.
 
@@ -331,7 +331,7 @@
 
 **Remember:** Writing Z in z = exp(−2h) makes spin-flip symmetry reverse coefficients, pairing zeros as (z, 1/z).
 
-*True by definition.* Rank \#10385. MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics), 82B26. arXiv cond-mat.stat-mech, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8131. MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics), 82B26. arXiv cond-mat.stat-mech, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For n spins ±1 in a common field h, let aₖ sum the interaction weights over configurations with exactly k down spins. With z = exp(−2h), the field polynomial ∑ₖ aₖzᵏ times exp(nh) is the partition function. Flipping every spin turns k down spins into n − k.
 
@@ -349,7 +349,7 @@
 
 **Remember:** Defining linear entropy production σ = ∑ L<sub>ij</sub> X<sub>i</sub> X<sub>j</sub> with symmetric positive L makes steady states minimize σ.
 
-*True by definition.* Rank \#10420. MSC 82B35 (Irreversible thermodynamics, including Onsager-Machlup theory), 82C35, 80M30. arXiv cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#7809. MSC 82B35 (Irreversible thermodynamics, including Onsager-Machlup theory), 82C35, 80M30. arXiv cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In the linear irreversible regime near equilibrium, thermodynamic fluxes J<sub>i</sub> = ∑<sub>j</sub> L<sub>ij</sub> X<sub>j</sub> depend linearly on driving forces X<sub>j</sub> via symmetric positive-definite Onsager coefficients L<sub>ij</sub>. The entropy production rate is the positive quadratic form σ = ∑<sub>i</sub> J<sub>i</sub> X<sub>i</sub> = ∑<sub>i,j</sub> L<sub>ij</sub> X<sub>i</sub> X<sub>j</sub>.
 
@@ -367,7 +367,7 @@
 
 **Remember:** Assigning each edge one uniform U(0,1) threshold couples all percolation levels p at once, proving monotonicity.
 
-*True by definition.* Rank \#11837. MSC 82B43 (Percolation). arXiv math.PR, cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#4235. MSC 82B43 (Percolation). arXiv math.PR, cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The standard coupling of bond percolation gives each edge of a finite or countable graph an independent uniform number between zero and one. At level p, the open edges are those whose number is at most p, so all levels use the same numbers.
 
@@ -383,7 +383,7 @@
 
 **Remember:** Recording edges where ±1 spins differ determines the spins up to global flip and meets every cycle evenly.
 
-*True by definition. Confidence: medium.* Rank \#12147. MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics). arXiv cond-mat.stat-mech, math.PR. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition. Confidence: medium.* Rank \#9049. MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics). arXiv cond-mat.stat-mech, math.PR. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The domain walls of an Ising configuration, with spins plus or minus one on the vertices of a graph, are the edges whose two endpoint spins differ.
 
@@ -401,7 +401,7 @@
 
 **Remember:** Exponential weights exp(−E/(kT)) turn d⟨E⟩/dT into Var(E)/(kT²), barring negative heat capacity in a heat bath.
 
-*Rules out counterexamples.* Rank \#12946. MSC 82B05 (Classical equilibrium statistical mechanics (general)), 80A10. arXiv cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Rules out counterexamples.* Rank \#1628. MSC 82B05 (Classical equilibrium statistical mechanics (general)), 80A10. arXiv cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The canonical distribution describes a system in a heat bath at temperature T. It gives each state of energy E a probability proportional to exp(−E/(kT)), with k the Boltzmann constant.
 
@@ -419,7 +419,7 @@
 
 **Remember:** Ideal boson mode weights form geometric series converging if and only if μ lies below every mode energy.
 
-*Rules out counterexamples.* Rank \#12961. MSC 82B10 (Quantum equilibrium statistical mechanics (general)). arXiv cond-mat.stat-mech, math-ph. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#4799. MSC 82B10 (Quantum equilibrium statistical mechanics (general)). arXiv cond-mat.stat-mech, math-ph. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For finitely many ideal boson modes, a basis state gives each mode a nonnegative integer occupation n. Its grand canonical weight is the product over modes of exp(−β(ε − μ)n), for mode energy ε, inverse temperature β and chemical potential μ. The grand canonical law is the probability law proportional to these weights, which exists when their sum is finite.
 
@@ -437,7 +437,7 @@
 
 **Remember:** Normalizing local density at radius r by bulk density turns pair-potential energy and pressure into 1D integrals.
 
-*True by definition.* Rank \#13157. MSC 82B21 (Continuum models (systems of particles, etc.) arising in equilibrium statistical mechanics), 82D15. arXiv cond-mat.stat-mech, cond-mat.soft. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#6993. MSC 82B21 (Continuum models (systems of particles, etc.) arising in equilibrium statistical mechanics), 82D15. arXiv cond-mat.stat-mech, cond-mat.soft. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** In a homogeneous isotropic fluid of number density ρ, the radial distribution function g(r) is the ratio of the mean local particle density at distance r from a reference particle to the bulk density ρ.
 
@@ -456,7 +456,7 @@
 
 **Remember:** Splitting self-avoiding walks gives c<sub>m+n</sub> ≤ c<sub>m</sub> c<sub>n</sub>, so Fekete's lemma guarantees lim c<sub>n</sub><sup>1/n</sup> exists.
 
-*True by definition.* Rank \#13166. MSC 82B41 (Random walks, random surfaces, lattice animals, etc. in equilibrium statistical mechanics), 82D60. arXiv math.PR, cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#3554. MSC 82B41 (Random walks, random surfaces, lattice animals, etc. in equilibrium statistical mechanics), 82D60. arXiv math.PR, cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A self-avoiding walk of length n on a lattice is an n-step lattice path visiting no vertex twice, with c<sub>n</sub> the count of n-step walks from the origin. The connective constant is μ = lim<sub>n→∞</sub> c<sub>n</sub><sup>1/n</sup>.
 
@@ -475,7 +475,7 @@
 
 **Remember:** Symmetric zero-diagonal weights make Hopfield E(s) = −(1/2)∑ w<sub>ij</sub> s<sub>i</sub> s<sub>j</sub> a strictly decreasing Lyapunov energy.
 
-*True by definition.* Rank \#4281. MSC 82C32 (Neural nets applied to problems in time-dependent statistical mechanics), 82B44. arXiv cond-mat.dis-nn, q-bio.NC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#3987. MSC 82C32 (Neural nets applied to problems in time-dependent statistical mechanics), 82B44. arXiv cond-mat.dis-nn, q-bio.NC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A Hopfield network consists of binary spins s<sub>i</sub> ∈ {−1, +1} coupled by symmetric weights w<sub>ij</sub> = w<sub>ji</sub> with zero diagonal w<sub>ii</sub> = 0, updated asynchronously by s<sub>i</sub> ← sgn(∑<sub>j</sub> w<sub>ij</sub> s<sub>j</sub>) with energy E(s) = −(1/2)∑<sub>i,j</sub> w<sub>ij</sub> s<sub>i</sub> s<sub>j</sub>.
 
@@ -493,7 +493,7 @@
 
 **Remember:** Requiring equal forward and backward edge flows makes equilibrium reversible with zero entropy production.
 
-*Rules out counterexamples.* Rank \#5149. MSC 82C05 (Classical dynamic and nonequilibrium statistical mechanics (general)), 82C35. arXiv cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#5543. MSC 82C05 (Classical dynamic and nonequilibrium statistical mechanics (general)), 82C35. arXiv cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A stationary state of a Markov chain is in detailed balance if every pair of states exchanges probability at equal rates in both directions. Stationarity alone only balances the total inflow and outflow at each state.
 
@@ -512,7 +512,7 @@
 
 **Remember:** Writing dP<sub>i</sub>/dt = ∑j (W{ij} P<sub>j</sub> − W<sub>ji</sub> P<sub>i</sub>) ensures column sums vanish so probability is conserved and H-theorems follow.
 
-*True by definition.* Rank \#5203. MSC 82C31 (Stochastic methods (Fokker-Planck, Langevin, etc.) applied to problems in time-dependent statistical mechanics), 60J27. arXiv cond-mat.stat-mech, math.PR. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1231. MSC 82C31 (Stochastic methods (Fokker-Planck, Langevin, etc.) applied to problems in time-dependent statistical mechanics), 60J27. arXiv cond-mat.stat-mech, math.PR. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The master equation dP<sub>i</sub>/dt = ∑<sub>j≠i</sub> \[W<sub>ij</sub> P<sub>j</sub>(t) − W<sub>ji</sub> P<sub>i</sub>(t)\] evolves the probability P<sub>i</sub>(t) of discrete state i using nonnegative transition rates W<sub>ij</sub> from state j to state i.
 
@@ -530,7 +530,7 @@
 
 **Remember:** Integrating dv = −γv dt + σ dW gives an explicit Gaussian velocity with exponential autocorrelation (σ²/2γ)exp(−γ\|t\|).
 
-*True by definition.* Rank \#6459. MSC 82C31 (Stochastic methods (Fokker-Planck, Langevin, etc.) applied to problems in time-dependent statistical mechanics), 60J60. arXiv math.PR, cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#3672. MSC 82C31 (Stochastic methods (Fokker-Planck, Langevin, etc.) applied to problems in time-dependent statistical mechanics), 60J60. arXiv math.PR, cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The Ornstein–Uhlenbeck process solves the linear stochastic differential equation dv<sub>t</sub> = −γ v<sub>t</sub> dt + σ dW<sub>t</sub> with damping rate γ &gt; 0 and white-noise amplitude σ &gt; 0, modeling the velocity of a damped Brownian particle.
 
@@ -548,7 +548,7 @@
 
 **Remember:** Microscopic time-reversal symmetry of fluctuations forces coupled linear transport matrices to satisfy L<sub>ij</sub> = L<sub>ji</sub>.
 
-*True by definition.* Rank \#7519. MSC 82C35 (Irreversible thermodynamics, including Onsager-Machlup theory), 82C70, 74A15. arXiv cond-mat.stat-mech, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4606. MSC 82C35 (Irreversible thermodynamics, including Onsager-Machlup theory), 82C70, 74A15. arXiv cond-mat.stat-mech, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Near equilibrium, thermodynamic fluxes J<sub>i</sub> (rates of extensive variables A<sub>i</sub>) respond linearly to conjugate forces X<sub>j</sub> = ∂S/∂A<sub>j</sub> via J<sub>i</sub> = ∑ L<sub>ij</sub> X<sub>j</sub>. Onsager's regression hypothesis assumes macroscopic decay matches the decay of spontaneous equilibrium fluctuations ⟨A<sub>i</sub>(t) A<sub>j</sub>(0)⟩.
 
@@ -567,7 +567,7 @@
 
 **Remember:** Balancing stochastic thermal kicks against linear friction in equilibrium forces the Einstein relation D = μkT.
 
-*True by definition.* Rank \#8371. MSC 82C31 (Stochastic methods (Fokker-Planck, Langevin, etc.) applied to problems in time-dependent statistical mechanics), 82C70. arXiv cond-mat.stat-mech, math.PR. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5384. MSC 82C31 (Stochastic methods (Fokker-Planck, Langevin, etc.) applied to problems in time-dependent statistical mechanics), 82C70. arXiv cond-mat.stat-mech, math.PR. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Langevin equation models a Brownian particle of mass m, drag γ = 1/μ, and velocity v by m v̇ = −γ v + √(2Γ) η(t), splitting fluid collisions into deterministic friction and white Gaussian noise η. In equilibrium, equipartition requires m⟨v²⟩ = kT.
 
@@ -586,7 +586,7 @@
 
 **Remember:** Letting Brownian particles stick on first hit weights each boundary site by harmonic measure, screening fjords into fractals.
 
-*Makes the theorem clean to state or prove.* Rank \#11100. MSC 82C24 (Interface problems; diffusion-limited aggregation in time-dependent statistical mechanics), 82B24. arXiv cond-mat.stat-mech, math.PR. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#6948. MSC 82C24 (Interface problems; diffusion-limited aggregation in time-dependent statistical mechanics), 82B24. arXiv cond-mat.stat-mech, math.PR. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Diffusion-limited aggregation (DLA) grows a cluster one particle at a time by releasing a Brownian walker (or lattice random walk) from far away and permanently attaching it at the first site adjacent to the existing cluster.
 
@@ -604,7 +604,7 @@
 
 **Remember:** Diagonalizing H with lattice translations T<sub>R</sub> forces ψ<sub>nk</sub>(r) = e<sup>ik·r</sup> u<sub>nk</sub>(r), forming energy bands.
 
-*True by definition.* Rank \#1186. MSC 82D25 (Statistical mechanics of crystals), 82D20. arXiv cond-mat.mtrl-sci, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1902. MSC 82D25 (Statistical mechanics of crystals), 82D20. arXiv cond-mat.mtrl-sci, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Bloch function for a crystal with Bravais lattice {R} is an eigenstate of the form ψ<sub>nk</sub>(r) = e<sup>ik·r</sup> u<sub>nk</sub>(r), where u<sub>nk</sub>(r + R) = u<sub>nk</sub>(r) has the lattice periodicity and k lies in the first Brillouin zone.
 
@@ -622,7 +622,7 @@
 
 **Remember:** Diagonalizing harmonic lattice couplings into normal-mode bosons decouples crystals into Planck oscillators.
 
-*True by definition.* Rank \#2852. MSC 82D20 (Statistical mechanics of solids), 82B10. arXiv cond-mat.mtrl-sci, cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#2119. MSC 82D20 (Statistical mechanics of solids), 82B10. arXiv cond-mat.mtrl-sci, cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A phonon is a quantized normal mode of harmonic lattice vibrations in a crystal, obtained by Fourier-diagonalizing the quadratic interatomic potential into independent harmonic oscillators of wavevector k, branch s, and frequency ω<sub>s</sub>(k) with zero chemical potential.
 
@@ -640,7 +640,7 @@
 
 **Remember:** Boosting excitations to ε(p) + p·v forbids dissipation whenever flow speed stays below v<sub>c</sub> = min ε(p)/p.
 
-*True by definition.* Rank \#3627. MSC 82D50 (Statistical mechanics of superfluids), 82B10. arXiv cond-mat.quant-gas, cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2422. MSC 82D50 (Statistical mechanics of superfluids), 82B10. arXiv cond-mat.quant-gas, cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a quantum fluid with elementary excitation spectrum ε(p), the Landau critical velocity is v<sub>c</sub> = inf<sub>p≠0</sub> ε(p)/\|p\|, the minimum slope of a ray from the origin to the dispersion curve.
 
@@ -658,7 +658,7 @@
 
 **Remember:** Coupling two condensate phases ψ<sub>1</sub>, ψ<sub>2</sub> by tunneling amplitude K forces I = I<sub>c</sub> sin φ and dφ/dt = 2eV/ℏ directly.
 
-*True by definition.* Rank \#4333. MSC 82D55 (Statistical mechanics of superconductors), 82C10. arXiv cond-mat.supr-con. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3252. MSC 82D55 (Statistical mechanics of superconductors), 82C10. arXiv cond-mat.supr-con. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Josephson junction couples two macroscopic superconducting condensates ψ<sub>1</sub> = √n<sub>1</sub> e<sup>iθ<sub>1</sub></sup> and ψ<sub>2</sub> = √n<sub>2</sub> e<sup>iθ<sub>2</sub></sup> across a thin insulating barrier via tunneling amplitude K, governed by the gauge-invariant phase difference φ = θ<sub>2</sub> − θ<sub>1</sub>.
 
@@ -676,7 +676,7 @@
 
 **Remember:** Defining (m\*)<sup>−1</sup><sub>ij</sub> = ℏ<sup>−2</sup> ∂²E/∂k<sub>i</sub>∂k<sub>j</sub> absorbs the crystal lattice force so Bloch wavepackets obey Newton's law.
 
-*True by definition.* Rank \#5787. MSC 82D37 (Statistical mechanics of semiconductors), 82D25. arXiv cond-mat.mtrl-sci. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1666. MSC 82D37 (Statistical mechanics of semiconductors), 82D25. arXiv cond-mat.mtrl-sci. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Near a band extremum of dispersion E(k), the inverse effective mass tensor is defined as (m\*)<sup>−1</sup><sub>ij</sub> = ℏ<sup>−2</sup> ∂²E(k)/(∂k<sub>i</sub> ∂k<sub>j</sub>), packaging the periodic lattice potential into a local quadratic dispersion.
 
@@ -694,7 +694,7 @@
 
 **Remember:** Replacing a non-convex Helmholtz loop with its lower convex hull yields equal coexistence pressures and the equal-area rule.
 
-*Rules out counterexamples.* Rank \#6524. MSC 82D15 (Statistical mechanics of liquids), 82B26, 74A50. arXiv cond-mat.stat-mech, cond-mat.mtrl-sci. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#5898. MSC 82D15 (Statistical mechanics of liquids), 82B26, 74A50. arXiv cond-mat.stat-mech, cond-mat.mtrl-sci. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Given a mean-field isotherm P(v) with an unphysical mechanically unstable loop (∂P/∂v &gt; 0), the Maxwell construction replaces the loop between liquid volume v<sub>l</sub> and gas volume v<sub>g</sub> by a flat tie-line P = P<sub>eq</sub> satisfying ∫<sub>v<sub>l</sub></sub><sup>v<sub>g</sub></sup> (P(v) − P<sub>eq</sub>) dv = 0.
 
@@ -712,7 +712,7 @@
 
 **Remember:** Quantized dot charge Q = Ne gives charging energy (Ne − C<sub>g</sub> V<sub>g</sub>)²/(2C), blocking flow off half-integer peaks.
 
-*True by definition.* Rank \#6590. MSC 82D80 (Statistical mechanics of nanostructures and nanoparticles), 82D77, 81V65. arXiv cond-mat.mes-hall. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#4542. MSC 82D80 (Statistical mechanics of nanostructures and nanoparticles), 82D77, 81V65. arXiv cond-mat.mes-hall. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** In a nanoscale island (quantum dot) of total capacitance C weakly coupled to leads through tunnel junctions of resistance R<sub>T</sub> ≫ h/e², the charging energy of N electrons at gate voltage V<sub>g</sub> is E(N) = (N e − C<sub>g</sub> V<sub>g</sub>)² / (2C), with single-electron energy scale E<sub>C</sub> = e²/(2C).
 
@@ -730,7 +730,7 @@
 
 **Remember:** Forming the ratio κ/(σT) cancels the material-dependent elastic scattering time τ(E<sub>F</sub>), leaving the universal Lorenz number.
 
-*True by definition.* Rank \#7581. MSC 82D35 (Statistical mechanics of metals), 82C70. arXiv cond-mat.str-el, cond-mat.mes-hall. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#4718. MSC 82D35 (Statistical mechanics of metals), 82C70. arXiv cond-mat.str-el, cond-mat.mes-hall. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a degenerate metal with elastic scattering time τ(E<sub>F</sub>) at the Fermi surface, electrical conductivity σ and electronic thermal conductivity κ are both governed by the same Boltzmann transport integral weighted by 1 and (E − μ)² respectively.
 
@@ -748,7 +748,7 @@
 
 **Remember:** Defining S(q) = 1 + ρ ∫ (g(r) − 1) e<sup>−iq·r</sup> dr equates zero-angle scattering S(0) directly to isothermal compressibility.
 
-*True by definition.* Rank \#7632. MSC 82D15 (Statistical mechanics of liquids), 82B21. arXiv cond-mat.soft, cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#3019. MSC 82D15 (Statistical mechanics of liquids), 82B21. arXiv cond-mat.soft, cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The static structure factor of a homogeneous fluid of density ρ is S(q) = N<sup>−1</sup> ⟨\|∑<sub>j</sub> e<sup>−iq·r<sub>j</sub></sup>\|²⟩ = 1 + ρ ∫ (g(r) − 1) e<sup>−iq·r</sup> dr, proportional to elastic radiation scattering intensity at momentum transfer q.
 
@@ -766,7 +766,7 @@
 
 **Remember:** Displacing cold electrons against fixed ions induces E = n e x / ε<sub>0</sub>, yielding harmonic oscillations at ω<sub>p</sub> = √(n e²/ε<sub>0</sub> m).
 
-*True by definition.* Rank \#8427. MSC 82D10 (Statistical mechanics of plasmas), 76X05. arXiv physics.plasm-ph, cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#2983. MSC 82D10 (Statistical mechanics of plasmas), 76X05. arXiv physics.plasm-ph, cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A plasma oscillation (Langmuir wave) is a collective longitudinal density oscillation of mobile electrons against a neutralizing ion background, characterized by the plasma frequency ω<sub>p</sub> = √(n e² / (ε<sub>0</sub> m)).
 
@@ -784,7 +784,7 @@
 
 **Remember:** Confining carriers in radius R below the exciton Bohr radius shifts the gap by π²ℏ²/(2μR²), quantizing bands.
 
-*True by definition.* Rank \#8938. MSC 82D80 (Statistical mechanics of nanostructures and nanoparticles), 82D37. arXiv cond-mat.mes-hall. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#8095. MSC 82D80 (Statistical mechanics of nanostructures and nanoparticles), 82D37. arXiv cond-mat.mes-hall. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A quantum dot is a semiconductor nanocrystal of radius R comparable to or smaller than the bulk exciton Bohr radius, confining electrons and holes in all three spatial dimensions with effective reduced mass μ.
 
@@ -802,7 +802,7 @@
 
 **Remember:** Convexity of −ln Z gives F ≤ F<sub>0</sub> + ⟨H − H<sub>0</sub>⟩<sub>0</sub>, turning tractable mean-field trials into rigorous upper bounds.
 
-*True by definition.* Rank \#9810. MSC 82D40 (Statistical mechanics of magnetic materials), 82M30, 82B20. arXiv cond-mat.stat-mech, math-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#6032. MSC 82D40 (Statistical mechanics of magnetic materials), 82M30, 82B20. arXiv cond-mat.stat-mech, math-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Given a true Hamiltonian H and a tractable reference Hamiltonian H<sub>0</sub> with free energy F<sub>0</sub> and thermal average ⟨·⟩<sub>0</sub>, the variational mean-field free energy is F<sub>var</sub>(H<sub>0</sub>) = F<sub>0</sub> + ⟨H − H<sub>0</sub>⟩<sub>0</sub>. For a ferromagnet, taking H<sub>0</sub> = −h<sub>eff</sub> ∑ σ<sub>i</sub> replaces neighbor interactions by an adjustable molecular field h<sub>eff</sub>.
 
@@ -821,7 +821,7 @@
 
 **Remember:** Using electric polarization P as a Landau–Devonshire order parameter predicts both first- and second-order hysteresis loops.
 
-*Makes the theorem clean to state or prove.* Rank \#9870. MSC 82D45 (Statistical mechanics of ferroelectrics), 82B26. arXiv cond-mat.mtrl-sci, cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#5184. MSC 82D45 (Statistical mechanics of ferroelectrics), 82B26. arXiv cond-mat.mtrl-sci, cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A ferroelectric crystal possesses a spontaneous electric polarization P reversible by an external electric field E, modeled by the Landau–Devonshire free energy F(P, E) = (α/2)(T − T<sub>0</sub>)P² + (β/4)P⁴ + (γ/6)P⁶ − E·P.
 
@@ -840,7 +840,7 @@
 
 **Remember:** Bending energy (κ/2)∫\|∂<sub>s</sub> t\|² ds on a curve yields exponential tangent decay with persistence length κ/k<sub>B</sub> T.
 
-*True by definition.* Rank \#11149. MSC 82D60 (Statistical mechanics of polymers), 82B41. arXiv cond-mat.soft, q-bio.BM. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4609. MSC 82D60 (Statistical mechanics of polymers), 82B41. arXiv cond-mat.soft, q-bio.BM. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The worm-like chain (Kratky–Porod) model represents a semiflexible polymer (such as DNA) as a smooth inextensible curve r(s) with unit tangent t(s) and bending energy E = (κ/2) ∫<sub>0</sub><sup>L</sup> \|∂<sub>s</sub> t(s)\|² ds, defining persistence length l<sub>p</sub> = κ/(k<sub>B</sub> T).
 
@@ -859,7 +859,7 @@
 
 **Remember:** The first Brillouin zone is the reciprocal lattice's Voronoi cell, indexing every Bloch wave uniquely.
 
-*True by definition.* Rank \#11872. MSC 82D25 (Statistical mechanics of crystals). arXiv cond-mat.mtrl-sci, math-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#2245. MSC 82D25 (Statistical mechanics of crystals). arXiv cond-mat.mtrl-sci, math-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a Bravais crystal lattice Λ, the reciprocal lattice Λ\* consists of wavevectors G with exp(i G·R) = 1 for all R ∈ Λ. The first Brillouin zone is the Voronoi cell around the origin in Λ\*, containing all wavevectors k closer to 0 than to any other reciprocal lattice vector.
 
@@ -878,7 +878,7 @@
 
 **Remember:** Linearizing Boltzmann charge densities in Poisson's equation turns 1/r Coulomb forces into exp(−r/λ<sub>D</sub>)/r screening.
 
-*True by definition.* Rank \#12691. MSC 82D10 (Statistical mechanics of plasmas). arXiv physics.plasm-ph, cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#9690. MSC 82D10 (Statistical mechanics of plasmas). arXiv physics.plasm-ph, cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In a thermal plasma or electrolyte of density n, charge q, and temperature T, the Debye length is λ<sub>D</sub> = √(ε<sub>0</sub> kT / (n q²)). Substituting linearized Boltzmann charge densities n exp(∓qφ/(kT)) ≈ n(1 ∓ qφ/(kT)) into Poisson's equation produces the screened Helmholtz equation (∇² − λ<sub>D</sub>⁻²)φ = −Q δ/ε<sub>0</sub>.
 
@@ -897,7 +897,7 @@
 
 **Remember:** Integrating by parts against the sharp Fermi step confines low-T excitation to a kT shell, giving C<sub>V</sub> ∝ T.
 
-*True by definition.* Rank \#13057. MSC 82D35 (Statistical mechanics of metals), 82B10. arXiv cond-mat.stat-mech, cond-mat.mes-hall. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#8411. MSC 82D35 (Statistical mechanics of metals), 82B10. arXiv cond-mat.stat-mech, cond-mat.mes-hall. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Sommerfeld expansion evaluates low-temperature integrals ∫ H(ε) f(ε) dε against the Fermi–Dirac factor f(ε) = 1/(exp(β(ε − μ)) + 1) by integrating by parts so −f'(ε), a sharp bell of width kT around μ, multiplies the antiderivative of H.
 
@@ -916,7 +916,7 @@
 
 **Remember:** Cutting off 3N linear acoustic modes at frequency ω<sub>D</sub> gives Dulong–Petit at high T and T³ heat at low T.
 
-*True by definition.* Rank \#13174. MSC 82D20 (Statistical mechanics of solids), 82B10. arXiv cond-mat.stat-mech, cond-mat.mtrl-sci. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#6406. MSC 82D20 (Statistical mechanics of solids), 82B10. arXiv cond-mat.stat-mech, cond-mat.mtrl-sci. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The Debye model approximates the lattice vibrations of an N-atom 3D solid as acoustic phonons with linear dispersion ω = c k and density of states g(ω) ∝ ω², truncated at a Debye cutoff frequency ω<sub>D</sub> chosen so ∫<sub>0</sub><sup>ω<sub>D</sub></sup> g(ω) dω = 3N.
 
@@ -935,7 +935,7 @@
 
 **Remember:** Counting N-monomer chains on a lattice cuts polymer mixing entropy by 1/N, driving demixing at tiny χ.
 
-*True by definition.* Rank \#13394. MSC 82D60 (Statistical mechanics of polymers). arXiv cond-mat.soft, cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#8183. MSC 82D60 (Statistical mechanics of polymers). arXiv cond-mat.soft, cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Flory–Huggins theory places chains of N connected monomers and single-site solvent molecules on a lattice at polymer volume fraction φ. Its mixing free energy per lattice site is f<sub>mix</sub>(φ)/(kT) = (φ/N) ln φ + (1 − φ) ln(1 − φ) + χ φ(1 − φ), where χ measures monomer–solvent repulsion.
 
@@ -954,7 +954,7 @@
 
 **Remember:** Defining k<sub>eff</sub> as the leading fission-to-loss eigenvalue lets k<sub>eff</sub> = 1 uniquely divide decay from growth.
 
-*True by definition.* Rank \#13509. MSC 82D75 (Nuclear reactor theory; neutron transport). arXiv math-ph, physics.comp-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#7357. MSC 82D75 (Nuclear reactor theory; neutron transport). arXiv math-ph, physics.comp-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** In linear neutron transport, the neutron flux φ satisfies Lφ = (1/k<sub>eff</sub>) Fφ, where L encodes streaming, absorption, and scattering losses and F encodes fission production. The effective multiplication factor k<sub>eff</sub> is the largest positive eigenvalue of L⁻¹F.
 
@@ -973,7 +973,7 @@
 
 **Remember:** Taking min(f(x,y), f(y,x)) as the accepted flow matches detailed balance while maximizing every off-diagonal move.
 
-*True by definition.* Rank \#1631. MSC 82M31 (Monte Carlo methods applied to problems in statistical mechanics). arXiv math.PR, cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#3702. MSC 82M31 (Monte Carlo methods applied to problems in statistical mechanics). arXiv math.PR, cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** With target probabilities π(x) &gt; 0 and proposal probabilities q(x,y), the proposed flow from x to y is f(x,y) = π(x)q(x,y). Metropolis–Hastings moves from x to a distinct y with probability min(f(x,y), f(y,x))/π(x), using the smaller flow in both directions, and stays at x otherwise.
 
@@ -991,7 +991,7 @@
 
 **Remember:** Subtracting D<sub>KL</sub>(q ‖ p) ≥ 0 from ln Z gives the variational free-energy bound, avoiding partition sums.
 
-*True by definition.* Rank \#2896. MSC 82M30 (Variational methods applied to problems in statistical mechanics), 82B30. arXiv stat.ML, cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#3816. MSC 82M30 (Variational methods applied to problems in statistical mechanics), 82B30. arXiv stat.ML, cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Given an intractable unnormalized Gibbs model p(x) = Z<sup>−1</sup> exp(−E(x)) and a tractable trial family q(x), the evidence lower bound (ELBO, or negative variational free energy) is L(q) = −E<sub>q</sub>\[E(x)\] + H(q) = ln Z − D<sub>KL</sub>(q ‖ p).
 
@@ -1009,7 +1009,7 @@
 
 **Remember:** Sampling Δt \~ Exp(∑ a\_μ) and next channel μ with weight a\_μ/∑ a\_ν generates exact continuous-time master-equation paths.
 
-*True by definition.* Rank \#5260. MSC 82M31 (Monte Carlo methods applied to problems in statistical mechanics), 82C31. arXiv physics.comp-ph, q-bio.MN. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#7562. MSC 82M31 (Monte Carlo methods applied to problems in statistical mechanics), 82C31. arXiv physics.comp-ph, q-bio.MN. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The Gillespie stochastic simulation algorithm (kinetic Monte Carlo) advances a continuous-time Markov jump process with channel rates {a\_μ} by drawing the waiting time Δt from Exp(a<sub>0</sub>) where a<sub>0</sub> = ∑\_μ a\_μ and selecting the next reaction μ with probability a\_μ / a<sub>0</sub>.
 
@@ -1027,7 +1027,7 @@
 
 **Remember:** Swapping replicas at β<sub>1</sub> &lt; … &lt; β<sub>M</sub> with acceptance min(1, exp(Δβ ΔE)) preserves Gibbs laws across barriers.
 
-*True by definition.* Rank \#5315. MSC 82M31 (Monte Carlo methods applied to problems in statistical mechanics), 82D30. arXiv cond-mat.stat-mech, physics.comp-ph. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#6304. MSC 82M31 (Monte Carlo methods applied to problems in statistical mechanics), 82D30. arXiv cond-mat.stat-mech, physics.comp-ph. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Parallel tempering (replica exchange Monte Carlo) simulates M independent copies of a system at a ladder of inverse temperatures β<sub>1</sub> &lt; … &lt; β<sub>M</sub> and proposes swapping configurations (x<sub>i</sub>, x<sub>i+1</sub>) between adjacent temperatures with acceptance probability min(1, exp((β<sub>i+1</sub> − β<sub>i</sub>)(E(x<sub>i+1</sub>) − E(x<sub>i</sub>)))).
 
@@ -1046,7 +1046,7 @@
 
 **Remember:** Factoring exp(−β E<sub>A</sub>) out of Z<sub>B</sub> turns the partition ratio Z<sub>B</sub>/Z<sub>A</sub> into the single-ensemble average ⟨exp(−β(E<sub>B</sub> − E<sub>A</sub>))⟩<sub>A</sub>.
 
-*True by definition.* Rank \#5833. MSC 82M31 (Monte Carlo methods applied to problems in statistical mechanics), 82B30. arXiv physics.chem-ph, cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#6092. MSC 82M31 (Monte Carlo methods applied to problems in statistical mechanics), 82B30. arXiv physics.chem-ph, cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Free-energy perturbation (the Zwanzig identity) expresses the Helmholtz free-energy difference between two Hamiltonians E<sub>A</sub> and E<sub>B</sub> at inverse temperature β as ΔF = F<sub>B</sub> − F<sub>A</sub> = −β<sup>−1</sup> ln ⟨exp(−β(E<sub>B</sub> − E<sub>A</sub>))⟩<sub>A</sub>.
 
@@ -1064,7 +1064,7 @@
 
 **Remember:** Averaging explicit and implicit diffusion gives amplification (1 − r)/(1 + r) of modulus ≤ 1 for all Δt.
 
-*True by definition.* Rank \#7692. MSC 82M20 (Finite difference methods applied to problems in statistical mechanics), 65M06. arXiv math.NA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6521. MSC 82M20 (Finite difference methods applied to problems in statistical mechanics), 65M06. arXiv math.NA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Crank–Nicolson finite-difference scheme advances a diffusion or Fokker–Planck PDE ∂<sub>t</sub> u = L u by centering the spatial operator at the midpoint: (u<sup>n+1</sup> − u<sup>n</sup>)/Δt = (1/2)(L<sub>h</sub> u<sup>n+1</sup> + L<sub>h</sub> u<sup>n</sup>).
 
@@ -1082,7 +1082,7 @@
 
 **Remember:** Linearizing coarse-graining flow at a fixed point splits relevant from irrelevant couplings, proving universality.
 
-*True by definition.* Rank \#1354. MSC 82B28 (Renormalization group methods in equilibrium statistical mechanics), 82B27. arXiv cond-mat.stat-mech, math-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#1483. MSC 82B28 (Renormalization group methods in equilibrium statistical mechanics), 82B27. arXiv cond-mat.stat-mech, math-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A renormalization group (RG) transformation R<sub>b</sub> coarse-grains short-distance degrees of freedom by a length factor b &gt; 1 and rescales couplings K ↦ R<sub>b</sub>(K). A fixed point K\* satisfies R<sub>b</sub>(K\*) = K\*, and the eigenvalues b<sup>y<sub>i</sub></sup> of its linearization classify perturbations as relevant (y<sub>i</sub> &gt; 0), marginal (y<sub>i</sub> = 0), or irrelevant (y<sub>i</sub> &lt; 0).
 
@@ -1101,7 +1101,7 @@
 
 **Remember:** Classifying 2D XY phase fields by integer vortex winding turns a symmetry-preserving transition into pair unbinding.
 
-*Makes the theorem clean to state or prove.* Rank \#2060. MSC 82B26 (Phase transitions (general) in equilibrium statistical mechanics), 82B20. arXiv cond-mat.stat-mech. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#4165. MSC 82B26 (Phase transitions (general) in equilibrium statistical mechanics), 82B20. arXiv cond-mat.stat-mech. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In a two-dimensional XY spin model with planar angle field θ(x), a vortex is a topological point defect around which θ winds by an integer multiple 2πq (q ∈ ℤ \\ {0}). Its isolated energy grows logarithmically as πJ q<sup>2</sup> ln(L/a), matching the logarithmic entropy 2 ln(L/a) of its placement.
 
@@ -1119,7 +1119,7 @@
 
 **Remember:** Opening agreeing Potts edges with probability 1 − exp(−K) turns spin correlation into cluster connectivity.
 
-*True by definition.* Rank \#3144. MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics), 82B43. arXiv cond-mat.stat-mech, math.PR. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#4952. MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics), 82B43. arXiv cond-mat.stat-mech, math.PR. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** In the q-color Potts model on a finite graph (q ≥ 2), an edge of coupling K ≥ 0 weighs exp(K) when its colors agree, else one. The cluster coupling, given the coloring, opens each agreeing edge independently with probability 1 − exp(−K) and closes the rest.
 
@@ -1137,7 +1137,7 @@
 
 **Remember:** The FKG lattice condition μ(x∨y)μ(x∧y) ≥ μ(x)μ(y) forces every pair of increasing events to correlate positively.
 
-*True by definition.* Rank \#4572. MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics), 82B43. arXiv math.PR, cond-mat.stat-mech. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8127. MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics), 82B43. arXiv math.PR, cond-mat.stat-mech. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A positive probability measure μ on a finite distributive lattice satisfies the FKG lattice condition (log-supermodularity) if μ(x ∨ y) μ(x ∧ y) ≥ μ(x) μ(y) for all configurations x and y.
 
@@ -1156,7 +1156,7 @@
 
 **Remember:** Mapping K to dual K\* via exp(−2K\*) = tanh K pairs singularities, fixing a unique critical point at sinh(2K) = 1.
 
-*True by definition.* Rank \#4629. MSC 82B23 (Exactly solvable models; Bethe ansatz), 82B20. arXiv cond-mat.stat-mech, math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#7292. MSC 82B23 (Exactly solvable models; Bethe ansatz), 82B20. arXiv cond-mat.stat-mech, math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In the zero-field square-lattice Ising model, both directions have the same coupling K &gt; 0, the interaction strength times inverse temperature. The dual coupling K\* is the positive number with exp(−2K\*) = tanh K. Large K gives small K\*, so duality swaps low and high temperature.
 
@@ -1174,7 +1174,7 @@
 
 **Remember:** Continuing ω(AB(t)) analytically across 0 ≤ Im z ≤ β to ω(B(t)A) forces time invariance via Liouville's theorem.
 
-*True by definition.* Rank \#4691. MSC 82B10 (Quantum equilibrium statistical mechanics (general)). arXiv math-ph, cond-mat.stat-mech. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#6943. MSC 82B10 (Quantum equilibrium statistical mechanics (general)). arXiv math-ph, cond-mat.stat-mech. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Kubo–Martin–Schwinger state at inverse temperature β &gt; 0 is a state ω on a unital observable algebra with a time evolution. For each pair A, B it has a bounded continuous function F on the strip 0 ≤ Im z ≤ β, analytic inside. The edges of F are F(t) = ω(AB(t)) and F(t + iβ) = ω(B(t)A) for real t, where B(t) is B evolved in time.
 
@@ -1192,7 +1192,7 @@
 
 **Remember:** Setting f = exp(−βu) − 1 expands Ξ over Mayer graphs whose logarithm retains only connected clusters.
 
-*True by definition.* Rank \#6077. MSC 82B21 (Continuum models (systems of particles, etc.) arising in equilibrium statistical mechanics). arXiv cond-mat.stat-mech, math-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#8126. MSC 82B21 (Continuum models (systems of particles, etc.) arising in equilibrium statistical mechanics). arXiv cond-mat.stat-mech, math-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Take a classical gas in finite volume whose energy is a sum of pair energies. The Mayer weight of a pair with energy u is f = exp(−βu) − 1, with β the inverse temperature. A Mayer graph joins some pairs of particles by edges, and its weight is the product of f over its edges.
 
@@ -1212,7 +1212,7 @@
 
 **Remember:** Defining transitions as free-energy non-analyticities bars them in finite systems, where Z is analytic.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#6805. MSC 82B26 (Phase transitions (general) in equilibrium statistical mechanics), 82B30. arXiv cond-mat.stat-mech, math-ph. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#1246. MSC 82B26 (Phase transitions (general) in equilibrium statistical mechanics), 82B30. arXiv cond-mat.stat-mech, math-ph. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A phase transition is a point where the free energy is not analytic in a thermodynamic variable such as temperature. Not analytic means not locally equal to a convergent power series.
 
@@ -1230,7 +1230,7 @@
 
 **Remember:** Weighting height fields by Dirichlet energy ∑ (∇h)² makes covariances equal the Laplacian Green's function.
 
-*True by definition.* Rank \#8656. MSC 82B31 (Stochastic methods applied to problems in equilibrium statistical mechanics), 82B41. arXiv math.PR, math-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#3558. MSC 82B31 (Stochastic methods applied to problems in equilibrium statistical mechanics), 82B41. arXiv math.PR, math-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The discrete Gaussian free field on a graph with zero boundary values weights height configurations h by exp(−(1/2) ∑<sub>x∼y</sub> (h(x) − h(y))²) = exp(−(1/2) ⟨h, (−Δ)h⟩), where −Δ is the graph Laplacian.
 
@@ -1249,7 +1249,7 @@
 
 **Remember:** Signing planar bipartite edges so 2k-faces multiply to (−1)<sup>k+1</sup> aligns matching signs so \|det K\| counts dimers.
 
-*Rules out counterexamples.* Rank \#9161. MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics), 05C70. arXiv math-ph, cond-mat.stat-mech. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Rules out counterexamples.* Rank \#9607. MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics), 05C70. arXiv math-ph, cond-mat.stat-mech. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A Kasteleyn matrix of a finite connected bipartite plane graph has rows for black vertices and columns for white ones. Each entry is a nonnegative edge weight with a chosen sign, or zero at a missing edge. The sign product around each bounded face of length 2k, counting repeated edges, is (−1)ᵏ⁺¹.
 
@@ -1270,7 +1270,7 @@
 
 **Remember:** Exponentially decaying Green's functions and eigenstates formalize wave trapping in disordered media.
 
-*Makes the theorem clean to state or prove.* Rank \#9219. MSC 82B44 (Disordered systems (random Ising models, random Schrödinger operators, etc.) in equilibrium statistical mechanics). arXiv math-ph, cond-mat.dis-nn. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#11600. MSC 82B44 (Disordered systems (random Ising models, random Schrödinger operators, etc.) in equilibrium statistical mechanics). arXiv math-ph, cond-mat.dis-nn. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Anderson tight-binding model is a random lattice Schrödinger operator H = −Δ + λ V\_ω with i.i.d. random on-site potentials V\_ω(x). It exhibits Anderson (dynamical) localization in an energy interval if Green's functions and eigenfunctions decay exponentially in space with pure point spectrum.
 
@@ -1289,7 +1289,7 @@
 
 **Remember:** Nonnegative couplings J<sub>A</sub> ≥ 0 make every Ising spin monomial average ⟨σ<sub>A</sub>⟩ ≥ 0 and nondecreasing in every coupling.
 
-*True by definition.* Rank \#11309. MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics). arXiv math-ph, cond-mat.stat-mech. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#12425. MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics). arXiv math-ph, cond-mat.stat-mech. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A ferromagnetic Ising Hamiltonian on ±1 spins takes the form H(σ) = −∑<sub>A</sub> J<sub>A</sub> σ<sub>A</sub> with every coupling J<sub>A</sub> ≥ 0, where σ<sub>A</sub> = ∏<sub>i∈A</sub> σ<sub>i</sub>.
 
@@ -1308,7 +1308,7 @@
 
 **Remember:** Introducing one Gaussian field y turns quadratic mean-field spin couplings into conditionally independent spins.
 
-*True by definition.* Rank \#11351. MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics), 82B26. arXiv cond-mat.stat-mech, math.PR. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#11010. MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics), 82B26. arXiv cond-mat.stat-mech, math.PR. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Take n spins sᵢ ∈ {−1,1} with mean-field coupling a &gt; 0, where every pair interacts equally, and fixed site fields hᵢ. The shared field is one extra real variable y with joint density proportional to exp(−ny²/(2a) + ∑ᵢ(hᵢ + y)sᵢ) (our own). Each spin then feels only its own field hᵢ plus the shared field y (our own).
 
@@ -1326,7 +1326,7 @@
 
 **Remember:** Generalized homogeneity of singular free energy near T<sub>c</sub> determines all critical exponents from two numbers.
 
-*True by definition.* Rank \#11399. MSC 82B27 (Critical phenomena in equilibrium statistical mechanics). arXiv cond-mat.stat-mech, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#12603. MSC 82B27 (Critical phenomena in equilibrium statistical mechanics). arXiv cond-mat.stat-mech, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Widom scaling hypothesis posits that near a critical point (t = (T − T<sub>c</sub>)/T<sub>c</sub>, h = 0), the singular part of the free energy density is generalized homogeneous: f<sub>s</sub>(λ<sup>y<sub>t</sub></sup> t, λ<sup>y<sub>h</sub></sup> h) = λ<sup>d</sup> f<sub>s</sub>(t, h) for all λ &gt; 0.
 
@@ -1345,7 +1345,7 @@
 
 **Remember:** Writing 𝔼\[ln Z\] = lim<sub>n→0</sub> (𝔼\[Z<sup>n</sup>\] − 1)/n trades a hard log average for integer moments of n coupled replicas.
 
-*True by definition.* Rank \#11437. MSC 82B44 (Disordered systems (random Ising models, random Schrödinger operators, etc.) in equilibrium statistical mechanics), 82D30. arXiv cond-mat.dis-nn, math-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#6805. MSC 82B44 (Disordered systems (random Ising models, random Schrödinger operators, etc.) in equilibrium statistical mechanics), 82D30. arXiv cond-mat.dis-nn, math-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For a disordered system with random partition function Z, the quenched free energy averages ln Z over disorder. The replica trick writes 𝔼\[ln Z\] = lim<sub>n→0</sub> (𝔼\[Z<sup>n</sup>\] − 1)/n, computing 𝔼\[Z<sup>n</sup>\] for positive integers n by introducing n identical copies (replicas) sharing the same disorder and then analytically continuing n → 0.
 
@@ -1364,7 +1364,7 @@
 
 **Remember:** Requiring strictly positive probabilities expands log-weights into clique factors, barring hidden zeros.
 
-*Rules out counterexamples.* Rank \#11705. MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics), 60G60. arXiv math-ph, math.PR. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#11039. MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics), 60G60. arXiv math-ph, math.PR. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A positive Markov random field on a finite graph with finite spin spaces gives every configuration positive probability. It makes each spin conditionally independent of its non-neighbors given its neighbors.
 
@@ -1382,7 +1382,7 @@
 
 **Remember:** Defining connected correlations as mixed derivatives of ln 𝔼\[exp(∑ t<sub>i</sub> X<sub>i</sub>)\] kills them across independent groups.
 
-*True by definition.* Rank \#11736. MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics), 60E10. arXiv cond-mat.stat-mech, math-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#10540. MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics), 60E10. arXiv cond-mat.stat-mech, math-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For bounded real random variables X₁,…,Xₙ, the joint connected correlation is the mixed derivative at zero, once in each tᵢ, of log 𝔼\[exp(∑ᵢ tᵢXᵢ)\].
 
@@ -1400,7 +1400,7 @@
 
 **Remember:** Calling an edge pivotal when flipping it toggles an increasing event makes dP(A)/dp equal expected pivotals.
 
-*True by definition.* Rank \#12029. MSC 82B43 (Percolation), 60K35. arXiv math.PR, cond-mat.stat-mech. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#12872. MSC 82B43 (Percolation), 60K35. arXiv math.PR, cond-mat.stat-mech. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In independent bond percolation on a finite graph, an edge e is pivotal for an event A in configuration ω if toggling e between open and closed changes whether ω belongs to A.
 
@@ -1419,7 +1419,7 @@
 
 **Remember:** Requiring disjoint open edge sets to certify two increasing events yields the BK upper bound P(A ∘ B) ≤ P(A)P(B).
 
-*Rules out counterexamples.* Rank \#12397. MSC 82B43 (Percolation), 60K35. arXiv math.PR, cond-mat.stat-mech. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#12737. MSC 82B43 (Percolation), 60K35. arXiv math.PR, cond-mat.stat-mech. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** An increasing event is one that stays true when more edges open. Two increasing events occur disjointly if two disjoint sets of open edges certify them, each set forcing its own event.
 
@@ -1437,7 +1437,7 @@
 
 **Remember:** Bounding the energy drop from adding one particle by C bounds n-particle weights by exp(Cn), ensuring finite Ξ.
 
-*Rules out counterexamples.* Rank \#13312. MSC 82B21 (Continuum models (systems of particles, etc.) arising in equilibrium statistical mechanics). arXiv math.PR, cond-mat.stat-mech. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#12218. MSC 82B21 (Continuum models (systems of particles, etc.) arising in equilibrium statistical mechanics). arXiv math.PR, cond-mat.stat-mech. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A particle interaction is locally stable if adding one particle lowers the energy by at most a fixed constant C, in units of thermal energy. This holds for every allowed configuration, fixed exterior particles included.
 
@@ -1455,7 +1455,7 @@
 
 **Remember:** Perturbing a canonical state by −f A pairs Boltzmann weights with response, forcing Im χ(ω) = (ω/2k<sub>B</sub> T) S<sub>AA</sub>(ω).
 
-*True by definition.* Rank \#1387. MSC 82C35 (Irreversible thermodynamics, including Onsager-Machlup theory), 82C05, 80M60. arXiv cond-mat.stat-mech, math-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#2736. MSC 82C35 (Irreversible thermodynamics, including Onsager-Machlup theory), 82C05, 80M60. arXiv cond-mat.stat-mech, math-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For an observable A in thermal equilibrium at temperature T, the linear susceptibility χ(t) measures ⟨ΔA(t)⟩ per unit impulsive force coupled to A, while S<sub>AA</sub>(ω) is the Fourier transform of the equilibrium autocorrelation ⟨A(t)A(0)⟩.
 
@@ -1474,7 +1474,7 @@
 
 **Remember:** Factoring pre-collision pair densities into one-particle products drives Boltzmann's H-theorem and breaks reversal.
 
-*Rules out counterexamples.* Rank \#3836. MSC 82C40 (Kinetic theory of gases in time-dependent statistical mechanics). arXiv cond-mat.stat-mech, math-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#2941. MSC 82C40 (Kinetic theory of gases in time-dependent statistical mechanics). arXiv cond-mat.stat-mech, math-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Molecular chaos assumes that two particles about to collide are independent: their joint velocity density is the product of their one-particle velocity densities.
 
@@ -1492,7 +1492,7 @@
 
 **Remember:** Single-occupancy biased 1D hopping yields Bernoulli invariants on ℤ and exact Burgers hydrodynamic shocks.
 
-*Makes the theorem clean to state or prove.* Rank \#3912. MSC 82C22 (Interacting particle systems in time-dependent statistical mechanics), 82C23. arXiv math.PR, cond-mat.stat-mech. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#8216. MSC 82C22 (Interacting particle systems in time-dependent statistical mechanics), 82C23. arXiv math.PR, cond-mat.stat-mech. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The asymmetric simple exclusion process (ASEP) places at most one particle per site on ℤ (or a finite chain with boundary reservoirs); each particle jumps right at rate p and left at rate q if the target site is empty.
 
@@ -1511,7 +1511,7 @@
 
 **Remember:** Expanding f = f<sup>(0)</sup> + ε f<sup>(1)</sup> + … around local Maxwellians turns Boltzmann's nullspace into Euler and Navier–Stokes PDEs.
 
-*Makes the theorem clean to state or prove.* Rank \#4743. MSC 82C40 (Kinetic theory of gases in time-dependent statistical mechanics), 76P05, 35Q20. arXiv math.AP, cond-mat.stat-mech. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#5491. MSC 82C40 (Kinetic theory of gases in time-dependent statistical mechanics), 76P05, 35Q20. arXiv math.AP, cond-mat.stat-mech. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Chapman–Enskog expansion expands the Boltzmann distribution f = f<sup>(0)</sup> + ε f<sup>(1)</sup> + ε² f<sup>(2)</sup> + … in the small Knudsen number ε (mean free path over macroscopic length), where f<sup>(0)</sup> is the local Maxwellian parameterized solely by density, velocity, and temperature.
 
@@ -1529,7 +1529,7 @@
 
 **Remember:** Integrating equilibrium flux time-autocorrelations gives exact diffusivity, viscosity, and conductivity.
 
-*True by definition.* Rank \#5541. MSC 82C70 (Transport processes in time-dependent statistical mechanics), 82C35. arXiv cond-mat.stat-mech, math-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#7255. MSC 82C70 (Transport processes in time-dependent statistical mechanics), 82C35. arXiv cond-mat.stat-mech, math-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** In linear response around thermal equilibrium, a macroscopic transport coefficient γ is defined by the Green–Kubo integral γ = ∫<sub>0</sub><sup>∞</sup> ⟨J(t) J(0)⟩<sub>eq</sub> dt (up to volume and kT factors), where J(t) is the microscopic flux of the conserved quantity.
 
@@ -1548,7 +1548,7 @@
 
 **Remember:** Splitting Liouville flow with projectors P and Q = 1 − P turns exact dynamics into a generalized Langevin PDE.
 
-*True by definition.* Rank \#6864. MSC 82C05 (Classical dynamic and nonequilibrium statistical mechanics (general)), 82C31, 70L05. arXiv cond-mat.stat-mech, math-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#8601. MSC 82C05 (Classical dynamic and nonequilibrium statistical mechanics (general)), 82C31, 70L05. arXiv cond-mat.stat-mech, math-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Given a subspace of slow observables and an inner product on phase-space functions, the Mori–Zwanzig projector P projects any observable onto the slow subspace while Q = 1 − P projects onto the orthogonal fast complement.
 
@@ -1567,7 +1567,7 @@
 
 **Remember:** Orienting open bonds forward in time turns survival from an origin into the canonical directed-percolation phase transition.
 
-*Makes the theorem clean to state or prove.* Rank \#6923. MSC 82C43 (Time-dependent percolation in statistical mechanics), 82C26. arXiv cond-mat.stat-mech, math.PR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#11017. MSC 82C43 (Time-dependent percolation in statistical mechanics), 82C26. arXiv cond-mat.stat-mech, math.PR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Directed percolation (DP) opens each oriented edge of a space-time lattice independently with probability p, where paths may traverse open edges only along the positive time direction and the empty state acts as an absorbing trap.
 
@@ -1585,7 +1585,7 @@
 
 **Remember:** Requiring μ(T<sup>−n</sup>A ∩ B) → μ(A)μ(B) directly forces every smooth observable average to relax to equilibrium.
 
-*True by definition.* Rank \#7926. MSC 82C03 (Foundations of time-dependent statistical mechanics), 37A25. arXiv math-ph, math.DS. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*True by definition.* Rank \#6705. MSC 82C03 (Foundations of time-dependent statistical mechanics), 37A25. arXiv math-ph, math.DS. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A measure-preserving flow T<sub>t</sub> on a probability space (X, μ) is strongly mixing if μ(T<sub>t</sub><sup>−1</sup>A ∩ B) → μ(A)μ(B) as t → ∞ for all measurable sets A and B, making events asymptotically independent.
 
@@ -1603,7 +1603,7 @@
 
 **Remember:** Gibbs weights exp(∑ w<sub>ij</sub> s<sub>i</sub> s<sub>j</sub>) make log-likelihood gradients equal clamped minus free spin correlations.
 
-*True by definition.* Rank \#7990. MSC 82C32 (Neural nets applied to problems in time-dependent statistical mechanics), 82B20. arXiv cond-mat.dis-nn, cs.LG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#7047. MSC 82C32 (Neural nets applied to problems in time-dependent statistical mechanics), 82B20. arXiv cond-mat.dis-nn, cs.LG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A Boltzmann machine defines a Gibbs distribution P(s) = Z<sup>−1</sup> exp(−E(s)) over visible and hidden binary units with Ising-type energy E(s) = −(1/2)∑<sub>i,j</sub> w<sub>ij</sub> s<sub>i</sub> s<sub>j</sub> − ∑<sub>i</sub> b<sub>i</sub> s<sub>i</sub>.
 
@@ -1621,7 +1621,7 @@
 
 **Remember:** Defining path entropy production S = ln(dP/dQ) makes ⟨exp(−S)⟩ = 1 and P(S = s)/Q(S = s) = exp(s) immediate.
 
-*True by definition.* Rank \#8719. MSC 82C35 (Irreversible thermodynamics, including Onsager-Machlup theory), 82C05. arXiv cond-mat.stat-mech, math-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#10807. MSC 82C35 (Irreversible thermodynamics, including Onsager-Machlup theory), 82C05. arXiv cond-mat.stat-mech, math-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Let P be the law of forward paths and Q the law of reversed paths from the reverse experiment. Path entropy production is S = ln(dP/dQ), the log density of P relative to Q. It requires P and Q to have the same null events.
 
@@ -1639,7 +1639,7 @@
 
 **Remember:** Tracing a voter's copied opinion backward in time gives coalescing random walks, turning consensus into walk recurrence.
 
-*True by definition.* Rank \#9279. MSC 82C22 (Interacting particle systems in time-dependent statistical mechanics), 60K35, 91D15. arXiv math.PR, cond-mat.stat-mech. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#10638. MSC 82C22 (Interacting particle systems in time-dependent statistical mechanics), 60K35, 91D15. arXiv math.PR, cond-mat.stat-mech. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** In the voter model on a graph, each vertex holds opinion 0 or 1 and independently adopts the opinion of a uniformly random neighbor at rate 1.
 
@@ -1657,7 +1657,7 @@
 
 **Remember:** Positing characteristic time τ \~ ξ<sup>z</sup> collapses time-dependent critical correlations into one scaling function φ(x / t<sup>1/z</sup>).
 
-*True by definition.* Rank \#9338. MSC 82C27 (Dynamic critical phenomena in statistical mechanics), 82B27. arXiv cond-mat.stat-mech. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#12275. MSC 82C27 (Dynamic critical phenomena in statistical mechanics), 82B27. arXiv cond-mat.stat-mech. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The dynamic scaling hypothesis states that near a continuous phase transition, the relaxation time scales with correlation length as τ \~ ξ<sup>z</sup>, defining the dynamic critical exponent z, so correlation functions take the scaling form f(x, t) \~ t<sup>θ</sup> φ(x / t<sup>1/z</sup>).
 
@@ -1675,7 +1675,7 @@
 
 **Remember:** Defining passage time T(x,y) as the infimum of edge-weight sums enforces T(0,n+m) ≤ T(0,n) + T(n,n+m), giving a limit shape.
 
-*True by definition.* Rank \#9395. MSC 82C43 (Time-dependent percolation in statistical mechanics), 60K35. arXiv math.PR, cond-mat.stat-mech. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#7693. MSC 82C43 (Time-dependent percolation in statistical mechanics), 60K35. arXiv math.PR, cond-mat.stat-mech. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In first-passage percolation on ℤ<sup>d</sup>, each edge e carries an i.i.d. nonnegative travel time τ<sub>e</sub>, and the passage time T(x, y) is the infimum of ∑<sub>e∈γ</sub> τ<sub>e</sub> over all lattice paths γ from x to y.
 
@@ -1693,7 +1693,7 @@
 
 **Remember:** Encoding rate-1 recovery and rate-λ infection in a space-time percolation graph makes contact duality instant.
 
-*Makes the theorem clean to state or prove.* Rank \#10062. MSC 82C20 (Dynamic lattice systems (kinetic Ising, etc.) and systems on graphs in time-dependent statistical mechanics), 82C22. arXiv math.PR, cond-mat.stat-mech. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#12053. MSC 82C20 (Dynamic lattice systems (kinetic Ising, etc.) and systems on graphs in time-dependent statistical mechanics), 82C22. arXiv math.PR, cond-mat.stat-mech. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The contact process on a graph assigns each site state 0 (healthy) or 1 (infected): infected sites recover at rate 1, and each healthy site becomes infected at rate λ times its number of infected neighbors; the all-zero state is absorbing.
 
@@ -1711,7 +1711,7 @@
 
 **Remember:** Equating relaxation time τ(t̂) to remaining quench time \|t̂\| fixes the freeze-out length and defect density.
 
-*Makes the theorem clean to state or prove.* Rank \#10116. MSC 82C27 (Dynamic critical phenomena in statistical mechanics), 82C26. arXiv cond-mat.stat-mech, quant-ph. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#10714. MSC 82C27 (Dynamic critical phenomena in statistical mechanics), 82C26. arXiv cond-mat.stat-mech, quant-ph. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** When a control parameter crosses a continuous critical point linearly as ε(t) = t/τ<sub>Q</sub>, the Kibble–Zurek freeze-out time t̂ is defined by matching the equilibrium relaxation time τ(ε(t̂)) = τ<sub>0</sub> \|ε(t̂)\|<sup>−zν</sup> to the time \|t̂\| remaining until the transition.
 
@@ -1730,7 +1730,7 @@
 
 **Remember:** Expanding Coulomb Boltzmann scattering in grazing transfers gives Landau's velocity-diffusion H-theorem.
 
-*True by definition.* Rank \#10172. MSC 82C40 (Kinetic theory of gases in time-dependent statistical mechanics), 82D10. arXiv math.AP, physics.plasm-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#10396. MSC 82C40 (Kinetic theory of gases in time-dependent statistical mechanics), 82D10. arXiv math.AP, physics.plasm-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Landau kinetic equation ∂<sub>t</sub> f + v·∇<sub>x</sub> f = Q<sub>L</sub>(f,f) replaces Boltzmann's large-angle scattering integral by the grazing-collision velocity-space Fokker–Planck operator Q<sub>L</sub>(f,f) = ∇v · ∫ a(v − v\*)\[f\_\* ∇<sub>v</sub> f − f ∇<sub>v\_\*</sub> f\_\*\] dv\_\*, with projector a(z) ∝ \|z\|<sup>−3</sup>(\|z\|²I − z⊗z).
 
@@ -1748,7 +1748,7 @@
 
 **Remember:** Coupling slow drive to local toppling thresholds and open boundary dissipation drives sandpiles to a scale-free attractor.
 
-*Makes the theorem clean to state or prove.* Rank \#10629. MSC 82C26 (Dynamic and nonequilibrium phase transitions (general) in statistical mechanics), 82C20. arXiv cond-mat.stat-mech, nlin.AO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#8624. MSC 82C26 (Dynamic and nonequilibrium phase transitions (general) in statistical mechanics), 82C20. arXiv cond-mat.stat-mech, nlin.AO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A system exhibits self-organized criticality (SOC) if slow external driving, threshold-activated local conservative relaxation, and boundary dissipation drive its stationary state to a critical point with power-law avalanche sizes without tuning an external parameter.
 
@@ -1767,7 +1767,7 @@
 
 **Remember:** Power-law step tails \|x\|<sup>−1−μ</sup> (μ &lt; 2) yield stable characteristic laws exp(−ct\|k\|<sup>μ</sup>) and superdiffusion.
 
-*True by definition.* Rank \#10676. MSC 82C41 (Dynamics of random walks, random surfaces, lattice animals, etc. in time-dependent statistical mechanics), 60G52. arXiv cond-mat.stat-mech, math.PR. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#9545. MSC 82C41 (Dynamics of random walks, random surfaces, lattice animals, etc. in time-dependent statistical mechanics), 60G52. arXiv cond-mat.stat-mech, math.PR. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A Lévy flight is a random walk whose independent jump vectors follow an isotropic α-stable heavy-tailed distribution with tail decay P(\|X\| &gt; r) \~ r<sup>−μ</sup> for stability index 0 &lt; μ &lt; 2 (hence infinite variance).
 
@@ -1785,7 +1785,7 @@
 
 **Remember:** Setting birth density to z exp(−ΔE) and death rate to 1 matches Gibbs ratios so birth-death flow is reversible.
 
-*True by definition.* Rank \#12060. MSC 82C22 (Interacting particle systems in time-dependent statistical mechanics). arXiv math.PR, cond-mat.stat-mech. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#11681. MSC 82C22 (Interacting particle systems in time-dependent statistical mechanics). arXiv math.PR, cond-mat.stat-mech. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Fix exterior particles around a bounded region and an activity z. The Gibbs density of n particles is proportional to zⁿexp(−E)/n!, with E the energy in thermal units, including exterior interactions. The birth-and-death dynamics removes each particle at rate one and adds one at x at rate density z exp(−ΔE), with ΔE the energy cost.
 
@@ -1803,7 +1803,7 @@
 
 **Remember:** Swapping endpoint states on edge Poisson clocks traces particles backward identically, giving exclusion duality.
 
-*True by definition.* Rank \#12601. MSC 82C22 (Interacting particle systems in time-dependent statistical mechanics). arXiv math.PR, cond-mat.stat-mech. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#11869. MSC 82C22 (Interacting particle systems in time-dependent statistical mechanics). arXiv math.PR, cond-mat.stat-mech. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The stirring construction of symmetric exclusion on a finite graph gives each edge an independent Poisson clock of a fixed nonnegative rate. At each ring of a clock, it swaps the occupancies of the two endpoints of that edge. The same swaps move labels attached to the sites, so each site at time t traces back to a unique starting site.
 
@@ -1821,7 +1821,7 @@
 
 **Remember:** Weighting diffusion paths by exp(−∫ \|ẋ − b\|²/(2σ²) dt) turns optimal fluctuations into Euler–Lagrange paths.
 
-*True by definition.* Rank \#12882. MSC 82C35 (Irreversible thermodynamics, including Onsager-Machlup theory), 82C31, 80M60. arXiv cond-mat.stat-mech, math.PR. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#11458. MSC 82C35 (Irreversible thermodynamics, including Onsager-Machlup theory), 82C31, 80M60. arXiv cond-mat.stat-mech, math.PR. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a diffusion dX<sub>t</sub> = b(X<sub>t</sub>) dt + σ dW<sub>t</sub>, the Onsager–Machlup Lagrangian is L(x, v) = (1/2) \|(v − b(x))/σ\|² (plus a divergence correction in smooth tube asymptotics), weighting trajectory tubes near a smooth path x(t) by exp(−∫ L(x, ẋ) dt).
 
@@ -1840,7 +1840,7 @@
 
 **Remember:** Resampling one spin from its conditional Gibbs law acts on L²(μ) as an orthogonal projection onto other spins.
 
-*True by definition.* Rank \#13320. MSC 82C20 (Dynamic lattice systems (kinetic Ising, etc.) and systems on graphs in time-dependent statistical mechanics), 82M31. arXiv cond-mat.stat-mech, math.PR. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#12272. MSC 82C20 (Dynamic lattice systems (kinetic Ising, etc.) and systems on graphs in time-dependent statistical mechanics), 82M31. arXiv cond-mat.stat-mech, math.PR. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a finite spin system with law μ, a heat-bath step at one site redraws that spin from its conditional law given the other spins. The heat-bath operator replaces each function by its conditional expectation given the other spins.
 
@@ -1856,7 +1856,7 @@
 
 **Remember:** Subtracting iℓ from sorted length-ℓ rods turns 1D elastic collisions into free point crossings solved by sorting.
 
-*True by definition.* Rank \#13463. MSC 82C23 (Exactly solvable dynamic models in time-dependent statistical mechanics), 82C21. arXiv math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#12668. MSC 82C23 (Exactly solvable dynamic models in time-dependent statistical mechanics), 82C21. arXiv math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Shrink identical elastic hard rods of length ℓ to points by subtracting iℓ from the center of rod i, numbering from 0 at the left. Move these points freely at their initial velocities, and at each time sort them and add iℓ back to the point of rank i.
 
@@ -1874,7 +1874,7 @@
 
 **Remember:** Blocking states below E<sub>F</sub> turns the 2-electron binding integral into a log divergence, forcing a bound pair for any V &gt; 0.
 
-*True by definition.* Rank \#1422. MSC 82D55 (Statistical mechanics of superconductors), 82B10. arXiv cond-mat.supr-con. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#2825. MSC 82D55 (Statistical mechanics of superconductors), 82B10. arXiv cond-mat.supr-con. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A Cooper pair is a bound zero-momentum, spin-singlet state of two electrons (k↑, −k↓) interacting via an attractive coupling −V &lt; 0 in a thin shell \[E<sub>F</sub>, E<sub>F</sub> + ℏω<sub>D</sub>\] above a frozen filled Fermi sea.
 
@@ -1893,7 +1893,7 @@
 
 **Remember:** Testing a slow spin twist in Bogoliubov's bound makes ∫ d<sup>d</sup> k / k² diverge for d ≤ 2, killing magnetization.
 
-*Rules out counterexamples.* Rank \#1455. MSC 82D03 (Statistical mechanics in condensed matter (general)), 82B26. arXiv cond-mat.stat-mech, math-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#3754. MSC 82D03 (Statistical mechanics in condensed matter (general)), 82B26. arXiv cond-mat.stat-mech, math-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In a d-dimensional spin or superfluid system with short-range interactions and continuous symmetry, the Bogoliubov inequality bounds the order parameter squared by the k-space integral of thermal spin-wave fluctuations proportional to T ∫ d<sup>d</sup> k / (k² + h/M).
 
@@ -1911,7 +1911,7 @@
 
 **Remember:** Labeling low-energy states by bare momentum occupations reduces strong interactions to Landau parameters.
 
-*Makes the theorem clean to state or prove.* Rank \#2507. MSC 82D03 (Statistical mechanics in condensed matter (general)), 82D35, 81V70. arXiv cond-mat.str-el, cond-mat.stat-mech. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#3338. MSC 82D03 (Statistical mechanics in condensed matter (general)), 82D35, 81V70. arXiv cond-mat.str-el, cond-mat.stat-mech. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Landau's Fermi liquid theory assumes a one-to-one adiabatic correspondence between low-lying eigenstates of an interacting fermion system and those of a free Fermi gas, defining dressed quasiparticles with effective mass m\* and forward-scattering Landau interaction function f(p, p').
 
@@ -1930,7 +1930,7 @@
 
 **Remember:** Hyperbolic mixing u<sub>k</sub>² − v<sub>k</sub>² = 1 of a<sub>k</sub> and a†<sub>−k</sub> diagonalizes paired bosons into linear-spectrum phonons.
 
-*True by definition.* Rank \#3188. MSC 82D50 (Statistical mechanics of superfluids), 82B10. arXiv cond-mat.quant-gas, math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#3356. MSC 82D50 (Statistical mechanics of superfluids), 82B10. arXiv cond-mat.quant-gas, math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A bosonic Bogoliubov transformation defines quasiparticle operators b<sub>k</sub> = u<sub>k</sub> a<sub>k</sub> + v<sub>k</sub> a†<sub>−k</sub> with real u<sub>k</sub>² − v<sub>k</sub>² = 1, preserving canonical commutation relations \[b<sub>k</sub>, b†<sub>k'</sub>\] = δ<sub>kk'</sub>.
 
@@ -1948,7 +1948,7 @@
 
 **Remember:** Tracing powers of an i.i.d. random matrix counts non-crossing Catalan pairings, fixing the semicircle eigenvalue density.
 
-*Makes the theorem clean to state or prove.* Rank \#3229. MSC 82D30 (Statistical mechanics of random media, disordered materials (including liquid crystals and spin glasses)), 15B52. arXiv math-ph, math.PR. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#5650. MSC 82D30 (Statistical mechanics of random media, disordered materials (including liquid crystals and spin glasses)), 15B52. arXiv math-ph, math.PR. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For an N×N real symmetric Wigner matrix H<sub>N</sub> with independent centered entries of variance σ²/N, the empirical spectral measure μ<sub>N</sub> = N<sup>−1</sup> ∑<sub>i=1</sub><sup>N</sup> δ<sub>λ<sub>i</sub></sub> records the distribution of its N eigenvalues.
 
@@ -1966,7 +1966,7 @@
 
 **Remember:** Canceling 1D speed v(k) against density of states 1/(πℏv(k)) gives every open mode exact conductance 2e²/h.
 
-*True by definition.* Rank \#3972. MSC 82D77 (Quantum waveguides, quantum wires), 82C70. arXiv cond-mat.mes-hall. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#7656. MSC 82D77 (Quantum waveguides, quantum wires), 82C70. arXiv cond-mat.mes-hall. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** In the Landauer–Büttiker scattering formalism, a phase-coherent quantum waveguide connecting two reservoirs is characterized by the transmission eigenvalues T<sub>n</sub> ∈ \[0, 1\] of its transverse propagating channels at the Fermi energy.
 
@@ -1985,7 +1985,7 @@
 
 **Remember:** Noncommuting impurity spin flips in a sharp Fermi sea produce a −ln T resistivity rise and an emergent screening scale T<sub>K</sub>.
 
-*Makes the theorem clean to state or prove.* Rank \#6131. MSC 82D35 (Statistical mechanics of metals), 82B28. arXiv cond-mat.str-el. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#6808. MSC 82D35 (Statistical mechanics of metals), 82B28. arXiv cond-mat.str-el. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Kondo model couples a conduction-electron Fermi sea antiferromagnetically with coupling J &gt; 0 to a single localized spin S via H<sub>K</sub> = J S·s(0), where spin-flip processes do not commute.
 
@@ -2004,7 +2004,7 @@
 
 **Remember:** Mapping small spin deviations via Holstein–Primakoff bosons gives quadratic magnons ω \~ Dk² and ΔM \~ T<sup>3/2</sup> in 3D.
 
-*True by definition.* Rank \#6977. MSC 82D40 (Statistical mechanics of magnetic materials), 82B10. arXiv cond-mat.str-el, cond-mat.stat-mech. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#7325. MSC 82D40 (Statistical mechanics of magnetic materials), 82B10. arXiv cond-mat.str-el, cond-mat.stat-mech. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A spin wave (quantized as a magnon) is a collective small-amplitude precession of ordered spins in a ferromagnet; via the Holstein–Primakoff boson representation, long-wavelength ferromagnetic magnons obey a quadratic dispersion ω(k) = D k².
 
@@ -2022,7 +2022,7 @@
 
 **Remember:** Fourier-transforming Bloch waves over the Brillouin zone yields orthonormal, exponentially local orbitals.
 
-*True by definition.* Rank \#8046. MSC 82D25 (Statistical mechanics of crystals), 82D35. arXiv cond-mat.mtrl-sci, math-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#7939. MSC 82D25 (Statistical mechanics of crystals), 82D35. arXiv cond-mat.mtrl-sci, math-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Wannier function of band n centered at lattice vector R is the Brillouin-zone Fourier transform w<sub>n</sub>(r − R) = V<sub>BZ</sub><sup>−1</sup> ∫<sub>BZ</sub> e<sup>−ik·R</sup> ψ<sub>nk</sub>(r) dk of the Bloch states ψ<sub>nk</sub>(r).
 
@@ -2040,7 +2040,7 @@
 
 **Remember:** Confining an N-chain to diffuse 1D along a tube of length L \~ N yields escape time τ<sub>d</sub> \~ N³ and D \~ N<sup>−2</sup>.
 
-*Makes the theorem clean to state or prove.* Rank \#8105. MSC 82D60 (Statistical mechanics of polymers), 82C41. arXiv cond-mat.soft. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#9443. MSC 82D60 (Statistical mechanics of polymers), 82C41. arXiv cond-mat.soft. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In de Gennes's reptation model, surrounding entangled chains confine a test polymer of N monomers to slither back and forth like a snake inside an effective 1D curvilinear tube of contour length L ∝ N with curvilinear Rouse diffusivity D<sub>c</sub> ∝ N<sup>−1</sup>.
 
@@ -2059,7 +2059,7 @@
 
 **Remember:** Minimally coupling a complex superconducting order parameter ψ to magnetic potential A yields Meissner screening.
 
-*True by definition.* Rank \#9448. MSC 82D55 (Statistical mechanics of superconductors), 82B26. arXiv cond-mat.supr-con, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#12017. MSC 82D55 (Statistical mechanics of superconductors), 82B26. arXiv cond-mat.supr-con, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Ginzburg–Landau theory assigns a complex order parameter ψ(x) coupled to the magnetic vector potential A(x) via the gauge-invariant free energy ∫ (α\|ψ\|² + (β/2)\|ψ\|⁴ + \|(−iℏ∇ − e\*A)ψ\|²/(2m\*) + \|∇ × A\|²/(2μ<sub>0</sub>)) dx.
 
@@ -2078,7 +2078,7 @@
 
 **Remember:** Balancing Fermi kinetic cost δn²/g(E<sub>F</sub>) against exchange gain −I δn² pins down ferromagnetism at I g(E<sub>F</sub>) &gt; 1.
 
-*True by definition.* Rank \#9499. MSC 82D40 (Statistical mechanics of magnetic materials), 82D35. arXiv cond-mat.str-el. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#10554. MSC 82D40 (Statistical mechanics of magnetic materials), 82D35. arXiv cond-mat.str-el. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In the Stoner model of itinerant electrons with Fermi-level density of states g(E<sub>F</sub>) (per spin) and local Coulomb exchange parameter I, transferring δn electrons from spin-down to spin-up changes total energy by ΔE = \[1/g(E<sub>F</sub>) − I\] (δn)².
 
@@ -2096,7 +2096,7 @@
 
 **Remember:** Linking ε<sub>0</sub>/ε<sub>∞</sub> = ω<sub>LO</sub>²/ω<sub>TO</sub>² means a softening zone-center phonon ω<sub>TO</sub>² ∝ (T − T<sub>c</sub>) directly forces Curie–Weiss divergence.
 
-*True by definition.* Rank \#10727. MSC 82D45 (Statistical mechanics of ferroelectrics), 82D20. arXiv cond-mat.mtrl-sci. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#10887. MSC 82D45 (Statistical mechanics of ferroelectrics), 82D20. arXiv cond-mat.mtrl-sci. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Lyddane–Sachs–Teller (LST) relation equates the ratio of static to high-frequency dielectric constants of an ionic crystal to the squared ratio of long-wavelength longitudinal and transverse optical phonon frequencies: ε<sub>0</sub> / ε<sub>∞</sub> = ω<sub>LO</sub>² / ω<sub>TO</sub>².
 
@@ -2115,7 +2115,7 @@
 
 **Remember:** Balancing streaming Ω·∇ψ, collisions, and fission gives linear transport whose P<sub>1</sub> closure yields diffusion.
 
-*True by definition.* Rank \#10774. MSC 82D75 (Nuclear reactor theory; neutron transport), 82C70. arXiv math.AP, nucl-th. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7057. MSC 82D75 (Nuclear reactor theory; neutron transport), 82C70. arXiv math.AP, nucl-th. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The linear Boltzmann neutron transport equation ∂<sub>t</sub> ψ/v + Ω·∇ψ + Σ<sub>t</sub> ψ = ∫ Σ<sub>s</sub>(Ω'→Ω) ψ(Ω') dΩ' + Q balances the angular neutron flux ψ(r, Ω, E, t) across streaming, total collision removal, scattering, and fission sources.
 
@@ -2133,7 +2133,7 @@
 
 **Remember:** Enforcing rotation and head-tail n ↔︎ −n symmetry restricts nematic distortion energy to splay, twist, and bend invariants.
 
-*True by definition.* Rank \#10823. MSC 82D30 (Statistical mechanics of random media, disordered materials (including liquid crystals and spin glasses)), 76A15. arXiv cond-mat.soft. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8828. MSC 82D30 (Statistical mechanics of random media, disordered materials (including liquid crystals and spin glasses)), 76A15. arXiv cond-mat.soft. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In a nematic or cholesteric liquid crystal described by a unit director field n(r), the Frank–Oseen elastic free energy density is f<sub>FO</sub> = (1/2)\[K<sub>1</sub>(div n)² + K<sub>2</sub>(n·curl n + q)² + K<sub>3</sub>(n × curl n)²\], parameterized by splay, twist, and bend moduli K<sub>1</sub>, K<sub>2</sub>, K<sub>3</sub> and chiral pitch q.
 
@@ -2151,7 +2151,7 @@
 
 **Remember:** Overlap q = (1/N)∑ σ<sub>i</sub><sup>a</sup> σ<sub>i</sub><sup>b</sup> between two replicas detects frozen spin-glass order even at zero net spin.
 
-*Makes the theorem clean to state or prove.* Rank \#12421. MSC 82D30 (Statistical mechanics of random media, disordered materials (including liquid crystals and spin glasses)), 82B44. arXiv cond-mat.dis-nn, math.PR. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#8784. MSC 82D30 (Statistical mechanics of random media, disordered materials (including liquid crystals and spin glasses)), 82B44. arXiv cond-mat.dis-nn, math.PR. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** In a spin glass with random frustrated couplings J<sub>ij</sub>, the overlap between two independent configurations σ<sup>a</sup> and σ<sup>b</sup> drawn from the same Gibbs measure is q<sub>ab</sub> = (1/N) ∑<sub>i</sub> σ<sub>i</sub><sup>a</sup> σ<sub>i</sub><sup>b</sup>. Its disorder-averaged self-overlap is the Edwards–Anderson order parameter q<sub>EA</sub> = 𝔼\[⟨σ<sub>i</sub>⟩²\].
 
@@ -2170,7 +2170,7 @@
 
 **Remember:** Defining condensation by an O(N) eigenvalue of the reduced density matrix extends BEC to interacting superfluids.
 
-*Makes the theorem clean to state or prove.* Rank \#12759. MSC 82D50 (Statistical mechanics of superfluids), 82B10. arXiv cond-mat.quant-gas, math-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#12138. MSC 82D50 (Statistical mechanics of superfluids), 82B10. arXiv cond-mat.quant-gas, math-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A many-body bosonic state exhibits off-diagonal long-range order (ODLRO) if its one-particle reduced density matrix ρ<sub>1</sub>(x, y) = ⟨ψ†(x) ψ(y)⟩ has a largest eigenvalue proportional to total particle number N (or stays nonzero as \|x − y\| → ∞).
 
@@ -2189,7 +2189,7 @@
 
 **Remember:** Splitting h(r) into short-range direct c(r) plus indirect chains turns liquid structure into k-space algebra.
 
-*True by definition.* Rank \#13110. MSC 82D15 (Statistical mechanics of liquids), 82B21. arXiv cond-mat.soft, cond-mat.stat-mech. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#11414. MSC 82D15 (Statistical mechanics of liquids), 82B21. arXiv cond-mat.soft, cond-mat.stat-mech. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a homogeneous fluid of density ρ with total pair correlation h(r) = g(r) − 1, the Ornstein–Zernike equation defines the direct correlation function c(r) implicitly by h(r) = c(r) + ρ (c \* h)(r).
 
@@ -2208,7 +2208,7 @@
 
 **Remember:** Using a traceless symmetric rank-2 tensor Q<sub>ij</sub> respects n ≡ −n rod symmetry and allows a cubic Landau invariant.
 
-*True by definition.* Rank \#13414. MSC 82D30 (Statistical mechanics of random media, disordered materials (including liquid crystals and spin glasses)). arXiv cond-mat.soft, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8872. MSC 82D30 (Statistical mechanics of random media, disordered materials (including liquid crystals and spin glasses)). arXiv cond-mat.soft, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For rod-like nematic liquid crystals whose molecules are invariant under flipping n ↦ −n, the Landau–de Gennes order parameter is the symmetric traceless 3×3 tensor Q<sub>ij</sub> = ⟨n<sub>i</sub> n<sub>j</sub> − (1/3) δ<sub>ij</sub>⟩.
 
@@ -2227,7 +2227,7 @@
 
 **Remember:** Dividing directed-polymer weights by their annealed mean forms a nonnegative martingale converging almost surely.
 
-*True by definition.* Rank \#13439. MSC 82D60 (Statistical mechanics of polymers), 82B44. arXiv math.PR, cond-mat.stat-mech. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#11990. MSC 82D60 (Statistical mechanics of polymers), 82B44. arXiv math.PR, cond-mat.stat-mech. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Give each site at each time an independent, identically distributed energy ξ with finite m = 𝔼\[exp(βξ)\]. The normalized polymer partition function averages, over an independent random walk, the product of exp(βξ)/m over the sites visited at times 1 to n. Each new time layer thus has mean weight one (our own).
 
@@ -2245,7 +2245,7 @@
 
 **Remember:** Defining F\[n\] = inf<sub>Ψ↦n</sub>⟨Ψ\|T+V<sub>ee</sub>\|Ψ⟩ reduces 3N-electron ground states to minimizing F\[n\] + ∫ vn over 3D n.
 
-*True by definition.* Rank \#1083. MSC 82M36 (Computational density functional analysis in statistical mechanics), 81V70, 58E50. arXiv cond-mat.mtrl-sci, physics.chem-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#1896. MSC 82M36 (Computational density functional analysis in statistical mechanics), 81V70, 58E50. arXiv cond-mat.mtrl-sci, physics.chem-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In density functional theory (DFT), the universal Levy–Lieb functional F\[n\] = inf<sub>Ψ↦n</sub> ⟨Ψ\|T + V<sub>ee</sub>\|Ψ⟩ minimizes internal kinetic and interaction energy over all antisymmetric N-electron states yielding the 3D spatial density n(r).
 
@@ -2264,7 +2264,7 @@
 
 **Remember:** Keeping the second-order (dW<sub>t</sub>)² = dt term in df(X<sub>t</sub>) immediately exposes the exact second-order Fokker–Planck generator L.
 
-*True by definition.* Rank \#2103. MSC 82M60 (Stochastic analysis in statistical mechanics), 60H05. arXiv math.PR, cond-mat.stat-mech. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#4141. MSC 82M60 (Stochastic analysis in statistical mechanics), 60H05. arXiv math.PR, cond-mat.stat-mech. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For an Itô diffusion dX<sub>t</sub> = b(X<sub>t</sub>) dt + σ(X<sub>t</sub>) dW<sub>t</sub> and smooth observable f, Itô's lemma sets df(X<sub>t</sub>) = \[b·∇f + (1/2)Tr(σσ<sup>T</sup> ∇²f)\] dt + ∇f·σ dW<sub>t</sub>, retaining the non-vanishing quadratic variation (dW<sub>t</sub>)² = dt.
 
@@ -2283,7 +2283,7 @@
 
 **Remember:** Factoring 1D states into D×D site tensors captures area-law entanglement in O(ND²) weights for DMRG sweeps.
 
-*Makes the theorem clean to state or prove.* Rank \#2140. MSC 82M30 (Variational methods applied to problems in statistical mechanics), 82B10. arXiv cond-mat.str-el, quant-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#4708. MSC 82M30 (Variational methods applied to problems in statistical mechanics), 82B10. arXiv cond-mat.str-el, quant-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A matrix product state (MPS) represents an N-site quantum spin wavefunction by contracting a chain of site-dependent D×D matrices A<sup>\[i\]</sup>(s<sub>i</sub>), where the bond dimension D caps bipartite entanglement entropy at ln D; DMRG variationally minimizes ⟨Ψ\|H\|Ψ⟩ over this manifold.
 
@@ -2302,7 +2302,7 @@
 
 **Remember:** Encoding exponential tail decay P<sub>N</sub>(A) ≈ exp(−N inf<sub>A</sub> I) turns partition integrals into Legendre-dual suprema.
 
-*True by definition.* Rank \#2552. MSC 82M60 (Stochastic analysis in statistical mechanics), 82B05. arXiv math.PR, cond-mat.stat-mech. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#3013. MSC 82M60 (Stochastic analysis in statistical mechanics), 82B05. arXiv math.PR, cond-mat.stat-mech. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A sequence of probability laws P<sub>N</sub> satisfies a large deviation principle with speed N and lower semicontinuous rate function I(x) ≥ 0 if −inf<sub>A°</sub> I ≤ liminf (1/N) ln P<sub>N</sub>(A) ≤ limsup (1/N) ln P<sub>N</sub>(A) ≤ −inf<sub>Ā</sub> I.
 
@@ -2321,7 +2321,7 @@
 
 **Remember:** Alternating bond activation p = 1 − e<sup>−βJ</sup> and cluster flips preserves Potts Gibbs laws while slashing τ.
 
-*True by definition.* Rank \#3278. MSC 82M31 (Monte Carlo methods applied to problems in statistical mechanics), 82B20. arXiv cond-mat.stat-mech, physics.comp-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#6090. MSC 82M31 (Monte Carlo methods applied to problems in statistical mechanics), 82B20. arXiv cond-mat.stat-mech, physics.comp-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Swendsen–Wang cluster algorithm alternates two exact conditional steps on the Edwards–Sokal joint spin-bond coupling: activate each satisfied edge independently with probability p = 1 − exp(−βJ), then assign each connected cluster an independent uniform spin color.
 
@@ -2339,7 +2339,7 @@
 
 **Remember:** Translating far-field multipole expansions into local box series evaluates N-body Coulomb sums to ε in O(N).
 
-*Makes the theorem clean to state or prove.* Rank \#4035. MSC 82M15 (Boundary element methods applied to problems in statistical mechanics), 82M37. arXiv math.NA, physics.comp-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#9580. MSC 82M15 (Boundary element methods applied to problems in statistical mechanics), 82M37. arXiv math.NA, physics.comp-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The fast multipole method (FMM) partitions N sources into an octree, compresses each distant box's Green's-function potential into a p-term multipole expansion, translates well-separated multipoles into target local expansions, and computes only neighboring boxes directly.
 
@@ -2357,7 +2357,7 @@
 
 **Remember:** Coupling momenta to one feedback friction variable ζ with dζ/dt ∝ K − K<sub>target</sub> makes Gibbs states stationary.
 
-*True by definition.* Rank \#7034. MSC 82M37 (Computational molecular dynamics in statistical mechanics), 82C05. arXiv physics.comp-ph, cond-mat.stat-mech. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#9469. MSC 82M37 (Computational molecular dynamics in statistical mechanics), 82C05. arXiv physics.comp-ph, cond-mat.stat-mech. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Nosé–Hoover thermostat augments Hamiltonian equations of motion with one dynamical friction variable ζ obeying dp/dt = −∇V(q) − ζ p and dζ/dt = Q<sup>−1</sup>(∑ p<sub>i</sub>²/m<sub>i</sub> − g k<sub>B</sub> T), where g is the number of degrees of freedom and Q is a thermostat inertia.
 
@@ -2376,7 +2376,7 @@
 
 **Remember:** Accepting moves with probability min(1, g(E<sub>1</sub>)/g(E<sub>2</sub>)) while raising visited g(E) flattens the energy walk and outputs g(E).
 
-*Makes the theorem clean to state or prove.* Rank \#8149. MSC 82M31 (Monte Carlo methods applied to problems in statistical mechanics), 82B30. arXiv cond-mat.stat-mech, physics.comp-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#9204. MSC 82M31 (Monte Carlo methods applied to problems in statistical mechanics), 82B30. arXiv cond-mat.stat-mech, physics.comp-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Wang–Landau algorithm performs a random walk in energy space with acceptance ratio min(1, g(E<sub>old</sub>)/g(E<sub>new</sub>)), multiplying the estimated density of states g(E) by a shrinking modification factor f &gt; 1 at each visit until the visited energy histogram is flat.
 
@@ -2394,7 +2394,7 @@
 
 **Remember:** Palindromic steps exp(Δt A/2)exp(Δt B)exp(Δt A/2) cancel the leading commutator \[A, B\], giving O(Δt²) order.
 
-*True by definition.* Rank \#8783. MSC 82M20 (Finite difference methods applied to problems in statistical mechanics), 82M37. arXiv math.NA, physics.comp-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#12320. MSC 82M20 (Finite difference methods applied to problems in statistical mechanics), 82M37. arXiv math.NA, physics.comp-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For an evolution equation ∂<sub>t</sub> u = (A + B)u split into two simpler sub-flows (such as kinetic streaming and collision, or position drift and momentum kick), Strang splitting advances one step by S(Δt) = exp((Δt/2)A) exp(Δt B) exp((Δt/2)A).
 
@@ -2412,7 +2412,7 @@
 
 **Remember:** Kernel sums A(r) ≈ ∑ m<sub>j</sub>(A<sub>j</sub>/ρ<sub>j</sub>)W(r−r<sub>j</sub>) replace fluid meshes with momentum-conserving particle forces.
 
-*True by definition.* Rank \#10888. MSC 82M22 (Spectral, collocation and related (meshless) methods applied to problems in statistical mechanics), 76M28. arXiv physics.comp-ph, physics.flu-dyn. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#11125. MSC 82M22 (Spectral, collocation and related (meshless) methods applied to problems in statistical mechanics), 76M28. arXiv physics.comp-ph, physics.flu-dyn. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Smoothed-particle hydrodynamics (SPH) discretizes a continuum fluid into Lagrangian particles carrying mass m<sub>j</sub> and interpolates any field and its gradient via a normalized radial smoothing kernel W(r − r<sub>j</sub>, h).
 
@@ -2430,7 +2430,7 @@
 
 **Remember:** Passing edge messages on trees yields exact Gibbs marginals and matches stationary points of Bethe free energy.
 
-*True by definition.* Rank \#12625. MSC 82M30 (Variational methods applied to problems in statistical mechanics), 82B20. arXiv cond-mat.dis-nn, cs.IT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#3315. MSC 82M30 (Variational methods applied to problems in statistical mechanics), 82B20. arXiv cond-mat.dis-nn, cs.IT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** On a graphical spin model, belief propagation assigns each directed edge i → j a message m<sub>i→j</sub>(x<sub>j</sub>) updated by summing the local edge weight times the product of incoming messages from i's other neighbors. The Bethe free energy approximates the Gibbs variational entropy using only single-site and pairwise edge marginals.
 
@@ -2449,7 +2449,7 @@
 
 **Remember:** A local intertwiner R L<sub>aj</sub> M<sub>bj</sub> = M<sub>bj</sub> L<sub>aj</sub> R slides across columns so periodic row transfer matrices commute.
 
-*True by definition.* Rank \#9803. MSC 82B23 (Exactly solvable models; Bethe ansatz). arXiv math-ph, cond-mat.stat-mech. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#12051. MSC 82B23 (Exactly solvable models; Bethe ansatz). arXiv math-ph, cond-mat.stat-mech. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A periodic six-vertex transfer matrix is the trace, over the horizontal arrow space, of the ordered product of one row’s vertex weights. Write L<sub>aj</sub> and M<sub>bj</sub> for the weights of two rows at column j, with horizontal spaces a and b. An invertible crossing operator R on these spaces satisfies the local swapping rule if R L<sub>aj</sub> M<sub>bj</sub> = M<sub>bj</sub> L<sub>aj</sub> R at every column (our own).
 
@@ -2467,7 +2467,7 @@
 
 **Remember:** Requiring ⟨F · θF⟩ ≥ 0 across mirror planes turns Cauchy–Schwarz into chessboard and infrared spin bounds.
 
-*True by definition.* Rank \#11136. MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics), 82B26. arXiv math-ph, cond-mat.stat-mech. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#12948. MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics), 82B26. arXiv math-ph, cond-mat.stat-mech. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A lattice spin measure or Euclidean field theory satisfies reflection positivity across a reflection plane θ splitting the lattice into halves Λ\_+ and Λ\_− if ⟨F · θF⟩ ≥ 0 for every observable F supported in Λ\_+.
 
@@ -2486,7 +2486,7 @@
 
 **Remember:** Recoloring a path of edge copies swaps odd-degree sources between two currents, yielding the Ising switching lemma.
 
-*True by definition.* Rank \#12353. MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics), 82B26. arXiv cond-mat.stat-mech, math.PR. Level 4: research. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#12891. MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics), 82B26. arXiv cond-mat.stat-mech, math.PR. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A current puts a nonnegative integer on each edge of a finite graph, read as that many copies of the edge. Each copy is colored red or blue. The sources of a color are the vertices that meet an odd number of copy ends of that color.
 
@@ -2504,7 +2504,7 @@
 
 **Remember:** In an even quasi-free fermion state, odd moments vanish and even moments equal Pfaffian sums of signed pairings.
 
-*True by definition.* Rank \#13296. MSC 82B10 (Quantum equilibrium statistical mechanics (general)). arXiv math-ph, cond-mat.stat-mech. Level 4: research. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#13179. MSC 82B10 (Quantum equilibrium statistical mechanics (general)). arXiv math-ph, cond-mat.stat-mech. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** An even quasi-free fermion state is a fermionic Gaussian (our own): all odd moments of fields linear in creation and annihilation operators vanish. Each even moment is the sum, over pairings of its ordered fields, of the product of the paired two-field moments. Each pairing gets a factor −1 for each crossing of its arcs.
 
@@ -2522,7 +2522,7 @@
 
 **Remember:** Requiring finite-region conditionals to depend continuously on exteriors separates Gibbs from decimated laws.
 
-*Rules out counterexamples.* Rank \#13480. MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics). arXiv math.PR, cond-mat.stat-mech. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#13359. MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics). arXiv math.PR, cond-mat.stat-mech. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A law on a finite-spin lattice is quasilocal if each finite-region event has a version of its conditional probability continuous in the exterior configuration. That is, for every ε &gt; 0, two exteriors that agree on a large enough finite neighborhood give probabilities within ε.
 
@@ -2540,7 +2540,7 @@
 
 **Remember:** Setting Z = exp(λh/(2ν)) converts the nonlinear KPZ slope term (∇h)² into the linear multiplicative stochastic heat equation.
 
-*True by definition.* Rank \#2862. MSC 82C24 (Interface problems; diffusion-limited aggregation in time-dependent statistical mechanics), 60H15, 35Q82. arXiv math.PR, cond-mat.stat-mech. Level 4: research. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4834. MSC 82C24 (Interface problems; diffusion-limited aggregation in time-dependent statistical mechanics), 60H15, 35Q82. arXiv math.PR, cond-mat.stat-mech. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Kardar–Parisi–Zhang (KPZ) equation ∂<sub>t</sub> h = ν ∇²h + (λ/2)(∇h)² + η models stochastically growing interfaces driven by space-time white noise η, with lateral growth proportional to squared slope.
 
@@ -2558,7 +2558,7 @@
 
 **Remember:** Bounding commutators ‖\[A(t), B\]‖ ≤ C exp(−μ(d − v\|t\|)) proves non-relativistic locality and clustering.
 
-*Makes the theorem clean to state or prove.* Rank \#3635. MSC 82C10 (Quantum dynamics and nonequilibrium statistical mechanics (general)), 82B10. arXiv math-ph, quant-ph. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#10208. MSC 82C10 (Quantum dynamics and nonequilibrium statistical mechanics (general)), 82B10. arXiv math-ph, quant-ph. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a quantum spin lattice with finite-range or exponentially decaying interactions, a Lieb–Robinson velocity v &gt; 0 is an upper bound on information propagation defined by ‖\[A<sub>X</sub>(t), B<sub>Y</sub>\]‖ ≤ C ‖A<sub>X</sub>‖ ‖B<sub>Y</sub>‖ exp(−μ(dist(X,Y) − v\|t\|)) for observables supported on disjoint sets X, Y.
 
@@ -2576,7 +2576,7 @@
 
 **Remember:** Stipulating smooth diagonal O<sub>nn</sub>(E) and exponentially small off-diagonal O<sub>mn</sub> makes any narrow-energy pure state thermalize.
 
-*Makes the theorem clean to state or prove.* Rank \#5889. MSC 82C03 (Foundations of time-dependent statistical mechanics), 82C10. arXiv cond-mat.stat-mech, quant-ph. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#10578. MSC 82C03 (Foundations of time-dependent statistical mechanics), 82C10. arXiv cond-mat.stat-mech, quant-ph. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The eigenstate thermalization hypothesis (ETH) posits that in the energy eigenbasis of a chaotic many-body Hamiltonian, a local observable satisfies O<sub>mn</sub> = O(Ē)δ<sub>mn</sub> + e<sup>−S(Ē)/2</sup> f<sub>O</sub>(Ē, ω) R<sub>mn</sub>, with smooth microcanonical value O(Ē) and random-like O(1) entries R<sub>mn</sub>.
 
@@ -2595,7 +2595,7 @@
 
 **Remember:** Doubling time into a forward-backward Keldysh contour cancels final-state overlaps so Wick diagrams work out of equilibrium.
 
-*Makes the theorem clean to state or prove.* Rank \#6460. MSC 82C10 (Quantum dynamics and nonequilibrium statistical mechanics (general)), 81T18. arXiv cond-mat.stat-mech, hep-th. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#9161. MSC 82C10 (Quantum dynamics and nonequilibrium statistical mechanics (general)), 81T18. arXiv cond-mat.stat-mech, hep-th. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Schwinger–Keldysh closed time contour runs forward from an initial time t<sub>0</sub> to +∞ and back from +∞ to t<sub>0</sub>, ordering operators along both branches to define a 2×2 matrix Green's function (retarded, advanced, and Keldysh components).
 
@@ -2614,7 +2614,7 @@
 
 **Remember:** Commuting quasilocal l-bits τ<sub>i</sub><sup>z</sup> diagonalize disordered chains, locking initial local memory forever.
 
-*Makes the theorem clean to state or prove.* Rank \#7385. MSC 82C44 (Dynamics of disordered systems (random Ising systems, etc.) in time-dependent statistical mechanics), 82C10. arXiv cond-mat.dis-nn, quant-ph. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#11467. MSC 82C44 (Dynamics of disordered systems (random Ising systems, etc.) in time-dependent statistical mechanics), 82C10. arXiv cond-mat.dis-nn, quant-ph. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A many-body localized (MBL) quantum spin chain admits a complete set of mutually commuting, exponentially localized binary operators (l-bits) τ<sub>i</sub><sup>z</sup> such that the Hamiltonian depends only on products of τ<sub>i</sub><sup>z</sup> with exponentially decaying couplings.
 
@@ -2632,7 +2632,7 @@
 
 **Remember:** Enforcing a Langevin SDE via an imaginary response field φ̃ turns noise averages into a field action ready for dynamic RG.
 
-*Makes the theorem clean to state or prove.* Rank \#8487. MSC 82C28 (Dynamic renormalization group methods applied to problems in time-dependent statistical mechanics), 82C31. arXiv cond-mat.stat-mech, hep-th. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#11617. MSC 82C28 (Dynamic renormalization group methods applied to problems in time-dependent statistical mechanics), 82C31. arXiv cond-mat.stat-mech, hep-th. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** In the Martin–Siggia–Rose–Janssen–De Dominicis formalism, an auxiliary response field φ̃ enforces a stochastic Langevin equation ∂<sub>t</sub> φ = F\[φ\] + η via a functional delta ∫ Dφ̃ exp(−∫ φ̃(∂<sub>t</sub> φ − F\[φ\] − η)), and integrating out Gaussian noise η yields an effective dynamic action S\[φ, φ̃\].
 
@@ -2651,7 +2651,7 @@
 
 **Remember:** Maximizing entropy under all conserved charges Q<sub>k</sub> fixes ρ<sub>GGE</sub> ∝ exp(−∑ λ<sub>k</sub> Q<sub>k</sub>) as the integrable steady state.
 
-*True by definition.* Rank \#10452. MSC 82C23 (Exactly solvable dynamic models in time-dependent statistical mechanics), 82C10. arXiv cond-mat.stat-mech, quant-ph. Level 4: research. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#11394. MSC 82C23 (Exactly solvable dynamic models in time-dependent statistical mechanics), 82C10. arXiv cond-mat.stat-mech, quant-ph. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For an integrable many-body system with an extensive set of mutually commuting local or quasilocal conserved charges {Q<sub>k</sub>}, the generalized Gibbs ensemble (GGE) is the density matrix ρ<sub>GGE</sub> = Z<sup>−1</sup> exp(−∑<sub>k</sub> λ<sub>k</sub> Q<sub>k</sub>), with Lagrange multipliers λ<sub>k</sub> fixed by initial expectation values ⟨Q<sub>k</sub>⟩<sub>0</sub>.
 
@@ -2669,7 +2669,7 @@
 
 **Remember:** Closing the Mori–Zwanzig memory kernel polynomially in φ(t) yields a sharp bifurcation into glassy arrest.
 
-*Makes the theorem clean to state or prove.* Rank \#11192. MSC 82C44 (Dynamics of disordered systems (random Ising systems, etc.) in time-dependent statistical mechanics), 82D15. arXiv cond-mat.soft, cond-mat.dis-nn. Level 4: research. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#13449. MSC 82C44 (Dynamics of disordered systems (random Ising systems, etc.) in time-dependent statistical mechanics), 82D15. arXiv cond-mat.soft, cond-mat.dis-nn. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** In mode-coupling theory (MCT) of supercooled liquids, the memory kernel M(t) in the Mori–Zwanzig equation for the density autocorrelation function φ<sub>q</sub>(t) is approximated self-consistently as a quadratic functional of φ<sub>k</sub>(t) weighted by the static structure factor S(k).
 
@@ -2687,7 +2687,7 @@
 
 **Remember:** Requiring forward-impossible paths to stay reverse-impossible eliminates missing mass so ⟨exp(−σ)⟩ = 1 holds.
 
-*Rules out counterexamples.* Rank \#11664. MSC 82C05 (Classical dynamic and nonequilibrium statistical mechanics (general)). arXiv cond-mat.stat-mech. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#12228. MSC 82C05 (Classical dynamic and nonequilibrium statistical mechanics (general)). arXiv cond-mat.stat-mech. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Let p and r be densities, against one common measure, of forward paths and of reversed paths from the reverse experiment. Absolute continuity requires every event impossible forward to be impossible under the reversed law. On forward paths set σ = ln(p/r), with σ = +∞ when r = 0 &lt; p.
 
@@ -2705,7 +2705,7 @@
 
 **Remember:** Centering heat flow by subtracting its steady mean removes linear drift so excess heat solves LV = −f uniquely.
 
-*Rules out counterexamples.* Rank \#12572. MSC 82C05 (Classical dynamic and nonequilibrium statistical mechanics (general)). arXiv cond-mat.stat-mech. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*Rules out counterexamples.* Rank \#13371. MSC 82C05 (Classical dynamic and nonequilibrium statistical mechanics (general)). arXiv cond-mat.stat-mech. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Take a finite continuous-time ring chain with stationary law π and heat flow h(x) at state x. The centered flow f = h − ∑ᵧπ(y)h(y) removes the steady heat rate. The excess heat from x is V(x) = ∫₀∞ 𝔼ₓ\[f(Xₜ)\] dt, when this converges.
 
@@ -2723,7 +2723,7 @@
 
 **Remember:** Choosing relaxation targets G<sub>i</sub> to match species density, momentum, and energy forces collision moments to vanish.
 
-*True by definition.* Rank \#12860. MSC 82C40 (Kinetic theory of gases in time-dependent statistical mechanics), 35Q20. arXiv math-ph. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#13102. MSC 82C40 (Kinetic theory of gases in time-dependent statistical mechanics), 35Q20. arXiv math-ph. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A relaxation collision term νᵢ(Gᵢ − fᵢ) pushes the distribution fᵢ of species i toward a target Gᵢ at rate νᵢ. Choose the targets so that this term has zero particle-number moment for each species. Its energy and momentum moments, summed over species with each species’ own measure, must also vanish.
 
@@ -2741,7 +2741,7 @@
 
 **Remember:** Minimizing kinetic transport cost ∫∫ ρ\|v\|² dx dt over continuity paths lower-bounds dissipated work by γ W<sub>2</sub>²/τ.
 
-*True by definition.* Rank \#13400. MSC 82C35 (Irreversible thermodynamics, including Onsager-Machlup theory). arXiv cond-mat.stat-mech. Level 4: research. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#13423. MSC 82C35 (Irreversible thermodynamics, including Onsager-Machlup theory). arXiv cond-mat.stat-mech. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The squared transport distance between two densities of finite second moment is the least kinetic cost of moving one into the other in unit time. The cost is ∫₀¹∫ρ\|v\|² dx dt, minimized over paths of densities ρ and velocity fields v that solve ∂ₜρ + div(ρv) = 0 weakly.
 
@@ -2759,7 +2759,7 @@
 
 **Remember:** Rewriting linearized 1D fermion densities as bosonic sound waves diagonalizes quartic interactions exactly with parameter K.
 
-*Makes the theorem clean to state or prove.* Rank \#5101. MSC 82D77 (Quantum waveguides, quantum wires), 82D03. arXiv cond-mat.str-el, cond-mat.mes-hall. Level 4: research. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#8226. MSC 82D77 (Quantum waveguides, quantum wires), 82D03. arXiv cond-mat.str-el, cond-mat.mes-hall. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A Tomonaga–Luttinger liquid replaces a 1D conductor's dispersion near ±k<sub>F</sub> by linear left- and right-moving branches whose particle–hole density fluctuations ρ\_±(q) obey canonical bosonic commutation relations, parameterized by velocity u and Luttinger parameter K.
 
@@ -2778,7 +2778,7 @@
 
 **Remember:** Defining the Fermi surface by Re G(k, 0) &gt; 0 turns the Luttinger–Ward functional into an exact density–volume identity.
 
-*True by definition.* Rank \#6525. MSC 82D35 (Statistical mechanics of metals), 82D03. arXiv cond-mat.str-el. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#12064. MSC 82D35 (Statistical mechanics of metals), 82D03. arXiv cond-mat.str-el. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In an interacting metal at T = 0, the Fermi surface encloses all crystal momenta k where the exact single-particle Green's function satisfies Re G(k, ω = 0) &gt; 0, changing sign across a pole of G.
 
@@ -2796,7 +2796,7 @@
 
 **Remember:** Enforcing Ent\_μ(f²) ≤ (2/ρ)∫\|∇f\|² dμ gives dH/dt ≤ −2ρ H, proving dimension-free exponential mixing.
 
-*True by definition.* Rank \#3686. MSC 82M60 (Stochastic analysis in statistical mechanics), 82C20. arXiv math.PR, math-ph. Level 4: research. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#11136. MSC 82M60 (Stochastic analysis in statistical mechanics), 82C20. arXiv math.PR, math-ph. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A probability measure μ satisfies a logarithmic Sobolev inequality (LSI) with constant ρ &gt; 0 if for every smooth test function f, the entropy functional Ent\_μ(f²) = ∫ f² ln(f²/‖f‖<sub>2</sub>²) dμ is bounded by (2/ρ) times the Dirichlet energy ∫ \|∇f\|² dμ.
 
@@ -2815,7 +2815,7 @@
 
 **Remember:** Reweighting Wiener paths by exp(∫ u·dW − (1/2)∫ \|u\|² dt) shifts drift by u, yielding exact Radon–Nikodym action ratios.
 
-*True by definition.* Rank \#4344. MSC 82M60 (Stochastic analysis in statistical mechanics), 82C31. arXiv math.PR, cond-mat.stat-mech. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#11261. MSC 82M60 (Stochastic analysis in statistical mechanics), 82C31. arXiv math.PR, cond-mat.stat-mech. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Girsanov's theorem defines a tilted path-space measure dQ/dP = exp(∫<sub>0</sub><sup>T</sup> u<sub>t</sub>·dW<sub>t</sub> − (1/2)∫<sub>0</sub><sup>T</sup> \|u<sub>t</sub>\|² dt) via the Doléans-Dade stochastic exponential martingale, under which W̃<sub>t</sub> = W<sub>t</sub> − ∫<sub>0</sub><sup>t</sup> u<sub>s</sub> ds is a standard Brownian motion.
 
@@ -2833,7 +2833,7 @@
 
 **Remember:** Casting the Perron root as sup<sub>p</sub> inf<sub>x&gt;0</sub> ∑ p<sub>i</sub>(Ax)<sub>i</sub>/x<sub>i</sub> turns Markov large deviations into optimization.
 
-*True by definition.* Rank \#7452. MSC 82M30 (Variational methods applied to problems in statistical mechanics), 82M60. arXiv math.PR, cond-mat.stat-mech. Level 4: research. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#12139. MSC 82M30 (Variational methods applied to problems in statistical mechanics), 82M60. arXiv math.PR, cond-mat.stat-mech. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a nonnegative irreducible matrix or Markov generator A, the Donsker–Varadhan variational formula characterizes its principal Perron–Frobenius eigenvalue r as r = sup<sub>p</sub> inf<sub>x&gt;0</sub> ∑<sub>i</sub> p<sub>i</sub> (Ax)<sub>i</sub> / x<sub>i</sub> over probability vectors p and strictly positive test vectors x.
 

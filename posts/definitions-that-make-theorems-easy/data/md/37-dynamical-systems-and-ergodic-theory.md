@@ -2,7 +2,7 @@
 
 **Remember:** Full-shift open sets fix finite prefixes, so repeating any prefix puts a periodic sequence in every open set.
 
-*True by definition.* Rank \#12471. MSC 37B10 (Symbolic dynamics), 37C25. arXiv math.DS. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#9001. MSC 37B10 (Symbolic dynamics), 37C25. arXiv math.DS. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The one-sided full shift is the space of all infinite sequences over a nonempty finite alphabet, and the shift deletes the first letter. Two sequences are close when they share a long prefix, a long string of initial letters.
 
@@ -18,7 +18,7 @@
 
 **Remember:** A conjugacy h with h ∘ f = g ∘ h matches all iterates h ∘ fⁿ = gⁿ ∘ h, preserving every least period.
 
-*Rules out counterexamples.* Rank \#4423. MSC 37C25 (Fixed points and periodic points of dynamical systems; fixed-point index theory; local dynamics), 37C15. arXiv math.DS. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*Rules out counterexamples.* Rank \#4730. MSC 37C25 (Fixed points and periodic points of dynamical systems; fixed-point index theory; local dynamics), 37C15. arXiv math.DS. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A topological conjugacy between maps f and g is a homeomorphism h with h ∘ f = g ∘ h. So h carries each step of f to a step of g.
 
@@ -34,7 +34,7 @@
 
 **Remember:** For autonomous x′ = f(x), the flow Φₜ advances states by time t, so time-shift symmetry gives Φₛ ∘ Φₜ = Φₛ₊ₜ.
 
-*True by definition.* Rank \#5102. MSC 37C10 (Dynamics induced by flows and semiflows), 34A12. arXiv math.DS, math.CA. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3075. MSC 37C10 (Dynamics induced by flows and semiflows), 34A12. arXiv math.DS, math.CA. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For an autonomous equation x′ = f(x), whose right side does not depend on time, the flow map Φₜ sends each state to the state reached after time t.
 
@@ -50,7 +50,7 @@
 
 **Remember:** Writing fixed points of f as zeros of f(x) − x turns the 1D Brouwer theorem into an intermediate-value sign change.
 
-*Rules out counterexamples.* Rank \#10599. MSC 37C25 (Fixed points and periodic points of dynamical systems; fixed-point index theory; local dynamics), 37E05. arXiv math.DS. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Rules out counterexamples.* Rank \#8266. MSC 37C25 (Fixed points and periodic points of dynamical systems; fixed-point index theory; local dynamics), 37E05. arXiv math.DS. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A fixed point of a map f is a point x with f(x) = x. The displacement of f is the function f(x) − x, so the fixed points of f are the zeros of its displacement.
 
@@ -66,7 +66,7 @@
 
 **Remember:** Unfolding reflects the square across each wall, turning billiard rays into straight lines on an integer grid.
 
-*True by definition.* Rank \#12877. MSC 37C83 (Dynamical systems with singularities (billiards, etc.)). arXiv math.DS. Level 1: early undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#9002. MSC 37C83 (Dynamical systems with singularities (billiards, etc.)). arXiv math.DS. Level 1: early undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Unfold the billiard in a unit square: at each bounce, reflect the table across the wall and continue the ray straight into the reflected square. The reflected squares tile the plane, and their corners are the integer lattice points.
 
@@ -84,7 +84,7 @@
 
 **Remember:** Iterating x<sub>n+1</sub> = rx<sub>n</sub>(1 − x<sub>n</sub>) turns one quadratic bend into period-doubling cascades, windows, and chaos.
 
-*Makes the theorem clean to state or prove.* Rank \#3555. MSC 37E05 (Dynamical systems involving maps of the interval), 37G15. arXiv math.DS, nlin.CD. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#2579. MSC 37E05 (Dynamical systems involving maps of the interval), 37G15. arXiv math.DS, nlin.CD. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The logistic map is the one-parameter quadratic family f<sub>r</sub>(x) = rx(1 − x) on \[0, 1\] for 0 ≤ r ≤ 4, with a single nondegenerate critical maximum at x = 1/2.
 
@@ -103,7 +103,7 @@
 
 **Remember:** Defining trajectories as stationary curves of ∫ L dt makes Euler–Lagrange equations coordinate-free.
 
-*True by definition.* Rank \#431. MSC 37J06 (General theory of finite-dimensional Hamiltonian and Lagrangian systems, Hamiltonian and Lagrangian structures, symmetries, invariants), 70H03, 70H25. arXiv math.DS, math-ph. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#618. MSC 37J06 (General theory of finite-dimensional Hamiltonian and Lagrangian systems, Hamiltonian and Lagrangian structures, symmetries, invariants), 70H03, 70H25. arXiv math.DS, math-ph. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Given a Lagrangian L(q, q̇, t) on configuration velocity space TQ, the action functional of a path q: \[t₀, t₁\] → Q is S\[q\] = ∫<sub>t₀</sub><sup>t₁</sup> L(q(t), q̇(t), t) dt. Hamilton's principle characterizes physical motions as stationary points δS = 0 with fixed endpoints.
 
@@ -121,7 +121,7 @@
 
 **Remember:** Separating variables gives H = δx − γ ln x + βy − α ln y, a convex invariant whose level sets are closed cycles.
 
-*True by definition.* Rank \#3576. MSC 37N25 (Dynamical systems in biology), 92D25, 34C05. arXiv q-bio.PE, math.DS. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#2041. MSC 37N25 (Dynamical systems in biology), 92D25, 34C05. arXiv q-bio.PE, math.DS. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Lotka–Volterra predator–prey system ẋ = x(α − βy), ẏ = y(δx − γ) (α, β, γ, δ &gt; 0) models prey density x and predator density y with bilinear predation interaction in the positive quadrant.
 
@@ -140,7 +140,7 @@
 
 **Remember:** Strict concavity and Inada limits f′(0) = ∞, f′(∞) = 0 guarantee a unique globally attracting Solow steady state.
 
-*Rules out counterexamples.* Rank \#10618. MSC 37N40 (Dynamical systems in optimization and economics), 91B62, 34C11. arXiv econ.TH, math.DS. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#5230. MSC 37N40 (Dynamical systems in optimization and economics), 91B62, 34C11. arXiv econ.TH, math.DS. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The Solow–Swan growth ODE k̇ = s f(k) − (n + δ) k evolves capital per worker k(t) under a strictly increasing concave production function f(k) satisfying the Inada conditions lim<sub>k→0<sup>+</sup></sub> f′(k) = ∞ and lim<sub>k→∞</sub> f′(k) = 0.
 
@@ -159,7 +159,7 @@
 
 **Remember:** Out-degree 1 forces every component of a finite-field functional graph to be a single cycle with rooted trees.
 
-*True by definition.* Rank \#7789. MSC 37P25 (Dynamical systems over finite ground fields), 05C20. arXiv math.CO, math.NT. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#4954. MSC 37P25 (Dynamical systems over finite ground fields), 05C20. arXiv math.CO, math.NT. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The functional graph G(φ, 𝔽<sub>q</sub>) of a map φ : 𝔽<sub>q</sub> → 𝔽<sub>q</sub> has vertex set 𝔽<sub>q</sub> and directed edges x → φ(x), forming a directed pseudoforest in which every vertex has out-degree exactly 1.
 
@@ -178,7 +178,7 @@
 
 **Remember:** Preserving μ(T⁻¹A) = μ(A) on a finite space forces nonreturning sets to have disjoint preimages of measure 0.
 
-*True by definition.* Rank \#498. MSC 37A05 (Dynamical aspects of measure-preserving transformations), 28D05, 82C03. arXiv math.DS, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1108. MSC 37A05 (Dynamical aspects of measure-preserving transformations), 28D05, 82C03. arXiv math.DS, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A measurable map T on a measure space (X, μ) is measure-preserving if μ(T⁻¹(A)) = μ(A) for every measurable set A. Using preimages handles non-invertible maps cleanly without needing T(A) to be measurable.
 
@@ -197,7 +197,7 @@
 
 **Remember:** Testing orbit hits against characters e<sup>2πikx</sup> turns equidistribution into vanishing exponential sums.
 
-*Makes the theorem clean to state or prove.* Rank \#2152. MSC 37A44 (Relations between ergodic theory and number theory), 11K06. arXiv math.DS, math.NT. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#1593. MSC 37A44 (Relations between ergodic theory and number theory), 11K06. arXiv math.DS, math.NT. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A sequence (s<sub>n</sub>) in \[0, 1) is equidistributed if the fraction of its first N terms landing in every subinterval \[c, d\] converges to d − c. Weyl's criterion replaces interval indicators with the characters x ↦ e<sup>2πikx</sup> for nonzero integers k.
 
@@ -216,7 +216,7 @@
 
 **Remember:** Shift-invariant finite-dimensional laws make the path law shift-invariant, unlocking Birkhoff's theorem.
 
-*Makes the theorem clean to state or prove.* Rank \#3756. MSC 37A50 (Dynamical systems and their relations with probability theory and stochastic processes), 60G10. arXiv math.DS, math.PR. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#2834. MSC 37A50 (Dynamical systems and their relations with probability theory and stochastic processes), 60G10. arXiv math.DS, math.PR. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A discrete-time stochastic process (X<sub>n</sub>) is strictly stationary if every finite block (X<sub>n<sub>1</sub>+k</sub>, …, X<sub>n<sub>m</sub>+k</sub>) has the same joint probability distribution for all time shifts k.
 
@@ -235,7 +235,7 @@
 
 **Remember:** Translating ℝ/ℤ by irrational θ gives eigenvalues e<sup>2πikθ</sup> ≠ 1 for k ≠ 0, killing all nonconstant Fourier modes.
 
-*True by definition.* Rank \#4622. MSC 37A17 (Homogeneous flows), 37E10. arXiv math.DS. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#1940. MSC 37A17 (Homogeneous flows), 37E10. arXiv math.DS. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** An irrational rotation is the circle map f\_θ(x) = x + θ mod 1 on ℝ/ℤ with θ irrational. Its Koopman operator acts diagonally on the Fourier basis e<sup>2πikx</sup> by multiplication by e<sup>2πikθ</sup>.
 
@@ -253,7 +253,7 @@
 
 **Remember:** The baker's map doubles x and halves y while stacking halves, shifting the bi-infinite binary digit stream one step.
 
-*True by definition.* Rank \#10178. MSC 37A25 (Ergodicity, mixing, rates of mixing), 37D05. arXiv math.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#8088. MSC 37A25 (Ergodicity, mixing, rates of mixing), 37D05. arXiv math.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The baker's map on the unit square \[0, 1)² stretches horizontally by 2, compresses vertically by 1/2, and stacks the right half onto the top half: B(x, y) = (2x, y/2) for x &lt; 1/2 and (2x − 1, (y + 1)/2) for x ≥ 1/2.
 
@@ -271,7 +271,7 @@
 
 **Remember:** A directed graph is primitive when walks of every large length join any pair, which is exact shift mixing.
 
-*Rules out counterexamples.* Rank \#8992. MSC 37B10 (Symbolic dynamics), 37B05. arXiv math.DS. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Rules out counterexamples.* Rank \#10136. MSC 37B10 (Symbolic dynamics), 37B05. arXiv math.DS. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A graph shift consists of the two-sided walks on a directed graph, read as sequences of vertices. The graph is primitive if every ordered pair of vertices is joined by walks of every sufficiently large length.
 
@@ -287,7 +287,7 @@
 
 **Remember:** A shift space avoids forbidden finite words, so violations sit in open cylinders, making the shift closed.
 
-*Rules out counterexamples.* Rank \#9527. MSC 37B10 (Symbolic dynamics). arXiv math.DS. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Rules out counterexamples.* Rank \#6372. MSC 37B10 (Symbolic dynamics). arXiv math.DS. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A two-sided shift space is the set of all sequences over a finite alphabet in which no word from a given list of forbidden finite words appears anywhere. A cylinder is the set of sequences that show a given block at a given position, and the cylinders are the basic open sets (our own).
 
@@ -303,7 +303,7 @@
 
 **Remember:** A minimal set is a smallest nonempty closed invariant set, forcing every orbit inside it to return.
 
-*True by definition. Confidence: medium.* Rank \#10782. MSC 37B20 (Notions of recurrence and recurrent behavior in topological dynamical systems). arXiv math.DS. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition. Confidence: medium.* Rank \#9151. MSC 37B20 (Notions of recurrence and recurrent behavior in topological dynamical systems). arXiv math.DS. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a continuous map f, the ω-limit set ω(x) is the set of limits of the iterates of x at times tending to infinity. A point x is recurrent if x lies in ω(x). A minimal set is a nonempty closed set that f maps into itself and that contains no smaller such set.
 
@@ -319,7 +319,7 @@
 
 **Remember:** Recoding letters as overlapping m-blocks turns any shift of finite type into walks on a finite directed graph.
 
-*True by definition.* Rank \#10797. MSC 37B10 (Symbolic dynamics). arXiv math.DS. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#11004. MSC 37B10 (Symbolic dynamics). arXiv math.DS. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A shift of finite type is the set of sequences over a finite alphabet that avoid a finite list of forbidden words. Let each forbidden word have length at most m + 1, with m ≥ 1. The higher block code replaces each letter by the block of length m that starts there.
 
@@ -335,7 +335,7 @@
 
 **Remember:** Defining ω(x) as limits of Φ<sub>t<sub>n</sub></sub>(x) as t<sub>n</sub> → ∞ lets shifting t<sub>n</sub> by s prove Φ<sub>s</sub>(ω(x)) = ω(x) immediately.
 
-*True by definition.* Rank \#11657. MSC 37B20 (Notions of recurrence and recurrent behavior in topological dynamical systems), 34C05. arXiv math.DS. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2113. MSC 37B20 (Notions of recurrence and recurrent behavior in topological dynamical systems), 34C05. arXiv math.DS. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a flow Φ on a metric space, the ω-limit set of x is the set of limits of Φₜₙ(x) along times tₙ tending to infinity.
 
@@ -351,7 +351,7 @@
 
 **Remember:** Shift spaces are compact closed invariant subsets, so continuous sliding block codes map them to shift spaces.
 
-*True by definition.* Rank \#12362. MSC 37B10 (Symbolic dynamics). arXiv math.DS. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#8223. MSC 37B10 (Symbolic dynamics). arXiv math.DS. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The full shift is the space of all two-sided sequences over a finite alphabet, with the product topology. A shift space is a closed subset of the full shift that the left shift maps onto itself. A sliding block code is a continuous map from a shift space to a full shift that commutes with the left shift.
 
@@ -367,7 +367,7 @@
 
 **Remember:** On an infinite metric space, topological transitivity plus dense periodic points force sensitivity.
 
-*True by definition. Confidence: medium.* Rank \#12701. MSC 37B05 (Dynamical systems involving transformations and group actions with special properties (minimality, distality, proximality, expansivity, etc.)), 37B20. arXiv math.DS. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
+*True by definition. Confidence: medium.* Rank \#1078. MSC 37B05 (Dynamical systems involving transformations and group actions with special properties (minimality, distality, proximality, expansivity, etc.)), 37B20. arXiv math.DS. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A continuous map of an infinite metric space is Devaney chaotic when it is transitive and its periodic points are dense. Transitive means that for any nonempty open sets U and V, some forward iterate of U meets V.
 
@@ -385,7 +385,7 @@
 
 **Remember:** Compactness of the full shift gives any bijective continuous shift-commuting cellular automaton a local inverse.
 
-*True by definition.* Rank \#13035. MSC 37B15 (Dynamical aspects of cellular automata), 68Q80. arXiv math.DS, nlin.CG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#10652. MSC 37B15 (Dynamical aspects of cellular automata), 68Q80. arXiv math.DS, nlin.CG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A cellular automaton is a continuous map of the full shift to itself that commutes with the left shift. The full shift is the space of two-sided sequences over a finite alphabet, with the product topology.
 
@@ -403,7 +403,7 @@
 
 **Remember:** A closed planar curve traps orbits inside or outside, so any bounded equilibrium-free ω-limit set must be a periodic orbit.
 
-*Rules out counterexamples.* Rank \#801. MSC 37C27 (Periodic orbits of vector fields and flows), 34C05, 37E35. arXiv math.DS. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#2112. MSC 37C27 (Periodic orbits of vector fields and flows), 34C05, 37E35. arXiv math.DS. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A trapping region for a planar flow is a compact forward-invariant subset containing no equilibria; the ω-limit set ω(x) collects all limit points of Φ<sub>t</sub>(x) as t → +∞.
 
@@ -422,7 +422,7 @@
 
 **Remember:** A function with zero Lie derivative along X stays constant along every orbit, confining trajectories to its level sets.
 
-*True by definition.* Rank \#2715. MSC 37C79 (Symmetries and invariants of dynamical systems), 34C14. arXiv math.DS, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2744. MSC 37C79 (Symmetries and invariants of dynamical systems), 34C14. arXiv math.DS, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A first integral (constant of motion) of a vector field X is a nonconstant smooth function I whose directional derivative along X vanishes identically: X(I) = ∇I · X = 0.
 
@@ -440,7 +440,7 @@
 
 **Remember:** All eigenvalues having Re λ &lt; 0 gives a quadratic Lyapunov function that beats nonlinear remainders.
 
-*True by definition.* Rank \#2734. MSC 37C75 (Stability theory for smooth dynamical systems), 34D20, 15A18. arXiv math.DS, math.OC. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#2598. MSC 37C75 (Stability theory for smooth dynamical systems), 34D20, 15A18. arXiv math.DS, math.OC. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A real square matrix A is Hurwitz-stable if every eigenvalue of A has strictly negative real part. For an equilibrium x<sub>e</sub> of x′ = f(x), Lyapunov's indirect method tests whether the Jacobian Df(x<sub>e</sub>) is Hurwitz.
 
@@ -459,7 +459,7 @@
 
 **Remember:** A closed invariant set attracting a neighborhood (or positive-measure basin) captures the stable asymptotic phase-space core.
 
-*Makes the theorem clean to state or prove.* Rank \#3772. MSC 37C70 (Attractors and repellers of smooth dynamical systems and their topological structure), 37B35. arXiv math.DS. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#4503. MSC 37C70 (Attractors and repellers of smooth dynamical systems and their topological structure), 37B35. arXiv math.DS. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An attractor of a dynamical system is a minimal closed invariant set A whose basin of attraction—the set of initial states whose orbits converge to A—contains a neighborhood of A (topological attractor) or has positive Lebesgue measure (Milnor attractor).
 
@@ -477,7 +477,7 @@
 
 **Remember:** Defining a limit cycle as a closed orbit approached by spirals separates isolated nonlinear rhythms from linear centers.
 
-*Makes the theorem clean to state or prove.* Rank \#4647. MSC 37C27 (Periodic orbits of vector fields and flows), 34C05. arXiv math.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#980. MSC 37C27 (Periodic orbits of vector fields and flows), 34C05. arXiv math.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A limit cycle of a planar autonomous flow is an isolated periodic trajectory: a closed orbit γ such that at least one neighboring trajectory spirals toward γ as t → +∞ or as t → −∞.
 
@@ -496,7 +496,7 @@
 
 **Remember:** Defining a trajectory as a curve everywhere tangent to F(x) makes local existence and uniqueness generate a smooth flow.
 
-*True by definition.* Rank \#5291. MSC 37C10 (Dynamics induced by flows and semiflows), 34A12. arXiv math.DS, math.DG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1027. MSC 37C10 (Dynamics induced by flows and semiflows), 34A12. arXiv math.DS, math.DG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** An integral curve of a smooth vector field F on a manifold M is a differentiable curve x(t) satisfying x′(t) = F(x(t)) for all t in its interval of definition. A vector field is complete if every maximal integral curve is defined for all t ∈ ℝ.
 
@@ -515,7 +515,7 @@
 
 **Remember:** On 𝕋ⁿ = ℝⁿ/ℤⁿ, constant velocity ω with k · ω ≠ 0 for k ∈ ℤⁿ∖{0} eliminates every nontrivial Fourier mode.
 
-*True by definition.* Rank \#5314. MSC 37C55 (Periodic and quasi-periodic flows and diffeomorphisms), 37A10. arXiv math.DS. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#7063. MSC 37C55 (Periodic and quasi-periodic flows and diffeomorphisms), 37A10. arXiv math.DS. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A linear flow on the n-torus 𝕋ⁿ = ℝⁿ/ℤⁿ moves every point at constant velocity ω = (ω<sub>1</sub>, …, ω<sub>n</sub>): Φ\_ω<sup>t</sup>(θ) = θ + ωt mod 1. Its frequencies are rationally independent if k · ω = 0 for k ∈ ℤⁿ implies k = 0.
 
@@ -533,7 +533,7 @@
 
 **Remember:** Recording impact arclength s and angle θ turns billiard motion into a boundary map preserving sin(θ) ds dθ.
 
-*Makes the theorem clean to state or prove.* Rank \#5337. MSC 37C83 (Dynamical systems with singularities (billiards, etc.)), 37D25. arXiv math.DS. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#4940. MSC 37C83 (Dynamical systems with singularities (billiards, etc.)), 37D25. arXiv math.DS. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A dynamical billiard moves a point particle at unit speed along straight lines inside a table Q with specular elastic reflections (angle of incidence equals angle of reflection) at ∂Q. Its billiard map tracks successive impact coordinates (s, θ) on ∂Q × (0, π).
 
@@ -552,7 +552,7 @@
 
 **Remember:** Requiring both f and f⁻¹ to be C<sup>r</sup> makes diffeomorphisms of a compact manifold open in C<sup>r</sup> maps and invertible in time.
 
-*Rules out counterexamples.* Rank \#7986. MSC 37C05 (Dynamical systems involving smooth mappings and diffeomorphisms), 57R50. arXiv math.DS, math.DG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#299. MSC 37C05 (Dynamical systems involving smooth mappings and diffeomorphisms), 57R50. arXiv math.DS, math.DG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A C<sup>r</sup> diffeomorphism between smooth manifolds M and N is a C<sup>r</sup> bijection whose inverse f⁻¹ is also C<sup>r</sup>. On a compact manifold, C<sup>r</sup> diffeomorphisms form a topological group Diff<sup>r</sup>(M) under composition.
 
@@ -571,7 +571,7 @@
 
 **Remember:** A multiplier φ keeping div(φF) one-signed on a simply connected domain bans cycles via Green's theorem.
 
-*Rules out counterexamples.* Rank \#8006. MSC 37C27 (Periodic orbits of vector fields and flows), 34C05, 37G15. arXiv math.DS. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#6384. MSC 37C27 (Periodic orbits of vector fields and flows), 34C05, 37G15. arXiv math.DS. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A Dulac function for a planar system (x′, y′) = (f, g) on a simply connected domain D is a C¹ scalar function φ(x, y) such that the weighted divergence ∂(φf)/∂x + ∂(φg)/∂y has constant sign and vanishes only on a null set.
 
@@ -590,7 +590,7 @@
 
 **Remember:** A 1D fixed point is hyperbolic when \|f′(p)\| ≠ 1, so nearby distances shrink or grow uniformly by continuity.
 
-*Rules out counterexamples.* Rank \#8029. MSC 37C25 (Fixed points and periodic points of dynamical systems; fixed-point index theory; local dynamics), 37E05. arXiv math.DS. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#7032. MSC 37C25 (Fixed points and periodic points of dynamical systems; fixed-point index theory; local dynamics), 37E05. arXiv math.DS. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A fixed point p of a differentiable real map is hyperbolic if the slope at p has absolute value different from 1.
 
@@ -606,7 +606,7 @@
 
 **Remember:** The n-th iterate fixes each point of an n-cycle with derivative equal to the slope product, reducing stability to n=1.
 
-*True by definition.* Rank \#9550. MSC 37C25 (Fixed points and periodic points of dynamical systems; fixed-point index theory; local dynamics), 37E05. arXiv math.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#8372. MSC 37C25 (Fixed points and periodic points of dynamical systems; fixed-point index theory; local dynamics), 37E05. arXiv math.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a cycle of least period n, the return map is the n-th iterate fⁿ, which fixes each cycle point (our own). The multiplier is the derivative of fⁿ at a cycle point, which by the chain rule is the product of the slopes of f along the cycle (our own).
 
@@ -622,7 +622,7 @@
 
 **Remember:** When f′(p) ≠ 1, displacement f(x) − x has nonzero derivative, so the implicit function theorem continues p smoothly.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#10198. MSC 37C25 (Fixed points and periodic points of dynamical systems; fixed-point index theory; local dynamics), 37E05. arXiv math.DS. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples. Confidence: medium.* Rank \#8576. MSC 37C25 (Fixed points and periodic points of dynamical systems; fixed-point index theory; local dynamics), 37E05. arXiv math.DS. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A fixed point of a differentiable map f is transverse if the graph of f crosses the diagonal there with a different slope. That is, the displacement f(x) − x has nonzero derivative at the fixed point.
 
@@ -638,7 +638,7 @@
 
 **Remember:** Counting N(ε) boxes of fixed width ε defines dim<sub>box</sub>(S) = lim log N(ε)/log(1/ε), bounding Hausdorff dimension from above.
 
-*Makes the theorem clean to state or prove.* Rank \#10225. MSC 37C45 (Dimension theory of smooth dynamical systems), 28A80. arXiv math.DS, nlin.CD. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#4865. MSC 37C45 (Dimension theory of smooth dynamical systems), 28A80. arXiv math.DS, nlin.CD. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a bounded subset S of a metric space, let N(ε) be the minimum number of boxes or balls of diameter ε needed to cover S. The Minkowski–Bouligand (box-counting) dimension is lim<sub>ε→0</sub> log N(ε) / log(1/ε).
 
@@ -656,7 +656,7 @@
 
 **Remember:** Nonwandering points have every neighborhood return to itself, leaving a closed invariant core of recurrence.
 
-*Makes the theorem clean to state or prove.* Rank \#10821. MSC 37C20 (Generic properties, structural stability of dynamical systems), 37B20, 54H15. arXiv math.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#4728. MSC 37C20 (Generic properties, structural stability of dynamical systems), 37B20, 54H15. arXiv math.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A point x is wandering for a map f if some open neighborhood U of x is disjoint from all its forward iterates fⁿ(U) for n ≥ 1. The nonwandering set Ω(f) is the complement of all wandering points, so every neighborhood of x ∈ Ω(f) meets fⁿ(U) for arbitrarily large n.
 
@@ -675,7 +675,7 @@
 
 **Remember:** Grouping Fix(fⁿ) by least period d \| n expresses return counts as a divisor sum inverted by Möbius inversion.
 
-*True by definition.* Rank \#11674. MSC 37C25 (Fixed points and periodic points of dynamical systems; fixed-point index theory; local dynamics). arXiv math.DS. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#10674. MSC 37C25 (Fixed points and periodic points of dynamical systems; fixed-point index theory; local dynamics). arXiv math.DS. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For a map f, the time-n return count is the number of points x with fⁿ(x) = x. The least period of such a point is the first positive time at which it returns.
 
@@ -691,7 +691,7 @@
 
 **Remember:** Stretching and folding a square leaves an invariant Cantor set whose strip itineraries conjugate to the 2-shift.
 
-*Makes the theorem clean to state or prove.* Rank \#1039. MSC 37D05 (Dynamical systems with hyperbolic orbits and sets), 37B10, 34C28. arXiv math.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#1880. MSC 37D05 (Dynamical systems with hyperbolic orbits and sets), 37B10, 34C28. arXiv math.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Smale horseshoe is a diffeomorphism of the plane that contracts a square horizontally, stretches it vertically, and bends it into a horseshoe intersecting the square in two horizontal strips.
 
@@ -710,7 +710,7 @@
 
 **Remember:** Taking (1/t) log(‖δ(t)‖/‖δ(0)‖) extracts an exponential separation rate invariant under smooth coordinate changes.
 
-*Makes the theorem clean to state or prove.* Rank \#1704. MSC 37D25 (Nonuniformly hyperbolic systems (Lyapunov exponents, Pesin theory, etc.)), 37C40, 65L07. arXiv math.DS, nlin.CD. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#891. MSC 37D25 (Nonuniformly hyperbolic systems (Lyapunov exponents, Pesin theory, etc.)), 37C40, 65L07. arXiv math.DS, nlin.CD. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The Lyapunov exponent of a tangent perturbation v at x under a smooth flow Φ<sub>t</sub> (or map f) is λ(x, v) = lim<sub>t→∞</sub> (1/t) log ‖DΦ<sub>t</sub>(x)v‖. The maximal Lyapunov exponent is the largest value across all nonzero directions v.
 
@@ -729,7 +729,7 @@
 
 **Remember:** An SL(2, ℤ) matrix with \|tr A\| &gt; 2 has irrational eigenlines, giving an exact volume-preserving Anosov map.
 
-*True by definition.* Rank \#3790. MSC 37D20 (Uniformly hyperbolic systems (expanding, Anosov, Axiom A, etc.)), 37A25. arXiv math.DS. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#4080. MSC 37D20 (Uniformly hyperbolic systems (expanding, Anosov, Axiom A, etc.)), 37A25. arXiv math.DS. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Arnold's cat map is the hyperbolic toral automorphism Γ(x, y) = (2x + y, x + y) mod 1 on 𝕋² = ℝ²/ℤ², induced by the integer unimodular matrix A = \[\[2, 1\], \[1, 1\]\] with eigenvalues (3 ± √5)/2.
 
@@ -747,7 +747,7 @@
 
 **Remember:** Doubling x ↦ 2x mod 1 shifts binary digits left, proving exactness, Lebesgue invariance, and Borel normality immediately.
 
-*True by definition.* Rank \#7195. MSC 37D20 (Uniformly hyperbolic systems (expanding, Anosov, Axiom A, etc.)), 37A44, 37E10. arXiv math.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#6920. MSC 37D20 (Uniformly hyperbolic systems (expanding, Anosov, Axiom A, etc.)), 37A44, 37E10. arXiv math.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The dyadic (doubling) transformation T(x) = 2x mod 1 on \[0, 1) expands every interval by a factor of 2 and drops the leading binary digit of x.
 
@@ -766,7 +766,7 @@
 
 **Remember:** Using only one quadratic nonlinearity z(x − c) creates a continuous spiral-and-fold flow whose Poincaré map is unimodal.
 
-*Makes the theorem clean to state or prove.* Rank \#11682. MSC 37D45 (Strange attractors, chaotic dynamics of systems with hyperbolic behavior), 37G15. arXiv math.DS, nlin.CD. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#6750. MSC 37D45 (Strange attractors, chaotic dynamics of systems with hyperbolic behavior), 37G15. arXiv math.DS, nlin.CD. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Rössler system is the 3D autonomous ODE x′ = −y − z, y′ = x + ay, z′ = b + z(x − c), containing only a single nonlinear product term xz that lifts and folds outward planar spirals back toward the origin.
 
@@ -784,7 +784,7 @@
 
 **Remember:** A circle homeomorphism has a periodic orbit iff ω(f) ∈ ℚ, while irrational ω(f) gives semiconjugacy to rotation.
 
-*True by definition.* Rank \#1723. MSC 37E45 (Rotation numbers and vectors), 37E10. arXiv math.DS. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#995. MSC 37E45 (Rotation numbers and vectors), 37E10. arXiv math.DS. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The rotation number ω(f) = lim<sub>n→∞</sub> (Fⁿ(x) − x)/n mod 1 of an orientation-preserving circle homeomorphism f measures the average asymptotic winding per iterate of its lift F: ℝ → ℝ.
 
@@ -803,7 +803,7 @@
 
 **Remember:** Lifting a circle homeomorphism to ℝ defines rotation number lim (Fⁿ(x)−x)/n mod 1, invariant under conjugacy.
 
-*True by definition.* Rank \#2175. MSC 37E10 (Dynamical systems involving maps of the circle). arXiv math.DS. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#1582. MSC 37E10 (Dynamical systems involving maps of the circle). arXiv math.DS. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The rotation number of an orientation-preserving circle homeomorphism is its average displacement per step: the limit of (Fⁿ(x) − x)/n modulo integers. Here the circle is ℝ/ℤ and F is an increasing lift to ℝ with F(x + 1) = F(x) + 1.
 
@@ -819,7 +819,7 @@
 
 **Remember:** Ordering 3 ⊳ 5 ⊳ … ⊳ 2·3 ⊳ … ⊳ 4 ⊳ 2 ⊳ 1 makes interval covering loops force every later least period.
 
-*Makes the theorem clean to state or prove.* Rank \#4667. MSC 37E05 (Dynamical systems involving maps of the interval), 37C25. arXiv math.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#4783. MSC 37E05 (Dynamical systems involving maps of the interval), 37C25. arXiv math.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Sharkovskii's order lists the positive integers as 3, 5, 7, …, then 2·3, 2·5, 2·7, …, then 4·3, 4·5, …, and so on through every power of two. The powers of two come last, in decreasing order: …, 8, 4, 2, 1.
 
@@ -837,7 +837,7 @@
 
 **Remember:** When a cycle's multiplier crosses −1, it spawns a double-period cycle, cascading geometrically to chaos.
 
-*Makes the theorem clean to state or prove.* Rank \#5362. MSC 37E20 (Universality and renormalization of dynamical systems), 37G15, 37E05. arXiv math.DS, nlin.CD. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#6401. MSC 37E20 (Universality and renormalization of dynamical systems), 37G15, 37E05. arXiv math.DS, nlin.CD. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A period-doubling (flip) bifurcation occurs when a real eigenvalue (multiplier) of a periodic orbit crosses −1 as a parameter varies, creating a new periodic orbit of twice the period. An infinite sequence of such doublings forms a period-doubling cascade.
 
@@ -855,7 +855,7 @@
 
 **Remember:** Iterating p<sub>n+1</sub> = p<sub>n</sub> + K sin θ<sub>n</sub>, θ<sub>n+1</sub> = θ<sub>n</sub> + p<sub>n+1</sub> tracks area-preserving twist breakup to chaos.
 
-*Makes the theorem clean to state or prove.* Rank \#5383. MSC 37E40 (Dynamical aspects of twist maps), 37J40. arXiv math.DS, nlin.CD. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#5306. MSC 37E40 (Dynamical aspects of twist maps), 37J40. arXiv math.DS, nlin.CD. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Chirikov–Taylor standard map on the cylinder or 2-torus is the area-preserving twist diffeomorphism p<sub>n+1</sub> = p<sub>n</sub> + K sin(θ<sub>n</sub>), θ<sub>n+1</sub> = θ<sub>n</sub> + p<sub>n+1</sub> mod 2π, modeling the Poincaré section of a periodically kicked rotor.
 
@@ -874,7 +874,7 @@
 
 **Remember:** A period-3 orbit builds two intervals with a covering loop of every length n, yielding cycles of every least period.
 
-*Makes the theorem clean to state or prove.* Rank \#7217. MSC 37E05 (Dynamical systems involving maps of the interval), 37C25. arXiv math.DS. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#6890. MSC 37E05 (Dynamical systems involving maps of the interval), 37C25. arXiv math.DS. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For a continuous map f of an interval, a closed interval I covers a closed interval J when f(I) contains J. A covering loop is a chain I₁ → I₂ → … → Iₖ → I₁ in which each interval covers the next.
 
@@ -892,7 +892,7 @@
 
 **Remember:** Coding left and right halves turns the tent map into a full shift, transferring dense cycles and mixing directly.
 
-*True by definition.* Rank \#11294. MSC 37E05 (Dynamical systems involving maps of the interval), 37B10. arXiv math.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#8305. MSC 37E05 (Dynamical systems involving maps of the interval), 37B10. arXiv math.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The branch code of a point x of \[0, 1\] under the tent map T(x) = 2 min(x, 1 − x) is the sequence of halves that its orbit visits. The n-th symbol records whether Tⁿ(x) lies in the left half \[0, ½\] or the right half \[½, 1\].
 
@@ -908,7 +908,7 @@
 
 **Remember:** For r &gt; 4, surviving orbits stay in two disjoint preimage intervals, conjugating the survivor set to a Cantor shift.
 
-*True by definition. Confidence: medium.* Rank \#11696. MSC 37E05 (Dynamical systems involving maps of the interval), 37B10. arXiv math.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition. Confidence: medium.* Rank \#9600. MSC 37E05 (Dynamical systems involving maps of the interval), 37B10. arXiv math.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For f(x) = rx(1 − x) with r &gt; 4, the survivors are the points whose orbits stay in \[0, 1\] forever. Two disjoint intervals map onto \[0, 1\], and a survivor's address records which of them it visits at each step.
 
@@ -924,7 +924,7 @@
 
 **Remember:** Collecting bounded orbits in K(f) makes K(f) connected iff every finite critical orbit stays bounded.
 
-*True by definition.* Rank \#3816. MSC 37F10 (Dynamics of complex polynomials, rational maps, entire and meromorphic functions; Fatou and Julia sets), 30D05. arXiv math.DS, math.CV. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#4665. MSC 37F10 (Dynamics of complex polynomials, rational maps, entire and meromorphic functions; Fatou and Julia sets), 30D05. arXiv math.DS, math.CV. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a complex polynomial f of degree d ≥ 2, the filled Julia set K(f) is the set of points z ∈ ℂ whose forward orbit f<sup>n</sup>(z) remains bounded. Its topological boundary ∂K(f) is the Julia set J(f).
 
@@ -942,7 +942,7 @@
 
 **Remember:** Affine conjugacy centers the critical point at 0, collapsing every complex quadratic to z² + c.
 
-*True by definition. Confidence: medium.* Rank \#8052. MSC 37F10 (Dynamics of complex polynomials, rational maps, entire and meromorphic functions; Fatou and Julia sets), 37F46. arXiv math.DS, math.CV. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition. Confidence: medium.* Rank \#7351. MSC 37F10 (Dynamics of complex polynomials, rational maps, entire and meromorphic functions; Fatou and Julia sets), 37F46. arXiv math.DS, math.CV. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A complex quadratic polynomial az² + bz + d (a ≠ 0) is affinely conjugate via φ(z) = az + b/2 to the unique monic centered normal form f<sub>c</sub>(z) = z² + c, where c = ad + b/2 − b²/4.
 
@@ -960,7 +960,7 @@
 
 **Remember:** Newton's map z − p(z)/p'(z) makes simple roots superattracting fixed points with open quadratic basins.
 
-*True by definition.* Rank \#10845. MSC 37F10 (Dynamics of complex polynomials, rational maps, entire and meromorphic functions; Fatou and Julia sets), 65H05. arXiv math.DS, math.CV. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#5735. MSC 37F10 (Dynamics of complex polynomials, rational maps, entire and meromorphic functions; Fatou and Julia sets), 65H05. arXiv math.DS, math.CV. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Given a polynomial p(z), its Newton map is the rational function N<sub>p</sub>(z) = z − p(z)/p'(z). The Newton fractal is the Julia set J(N<sub>p</sub>), separating the basins of attraction of the roots of p.
 
@@ -978,7 +978,7 @@
 
 **Remember:** Bounded critical orbit of z<sup>d</sup> + c yields a connected, (d − 1)-symmetric Multibrot locus for all d ≥ 2.
 
-*True by definition.* Rank \#12375. MSC 37F46 (Bifurcations; parameter spaces in holomorphic dynamics; the Mandelbrot and Multibrot sets), 37F10. arXiv math.DS, math.CV. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7991. MSC 37F46 (Bifurcations; parameter spaces in holomorphic dynamics; the Mandelbrot and Multibrot sets), 37F10. arXiv math.DS, math.CV. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For integer d ≥ 2, the Multibrot set M<sub>d</sub> is the set of parameters c ∈ ℂ for which the unique finite critical point 0 has a bounded orbit under the unicritical polynomial f<sub>d,c</sub>(z) = z<sup>d</sup> + c.
 
@@ -996,7 +996,7 @@
 
 **Remember:** A conjugate pair crossing iℝ transversely with nonzero cubic term births a unique small limit cycle.
 
-*True by definition.* Rank \#807. MSC 37G10 (Bifurcations of singular points in dynamical systems), 34C23, 65P30. arXiv math.DS, math.CA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#450. MSC 37G10 (Bifurcations of singular points in dynamical systems), 34C23, 65P30. arXiv math.DS, math.CA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An equilibrium undergoes an Andronov–Hopf bifurcation at μ = 0 when a simple pair of complex conjugate eigenvalues λ(μ) = α(μ) ± iω(μ) crosses the imaginary axis with α(0) = 0, ω(0) &gt; 0, α′(0) ≠ 0, and nonzero first Lyapunov coefficient l₁(0).
 
@@ -1014,7 +1014,7 @@
 
 **Remember:** A Floquet multiplier crossing −1 makes f² undergo a pitchfork and spawn a period-doubled cycle.
 
-*True by definition.* Rank \#2756. MSC 37G15 (Bifurcations of limit cycles and periodic orbits in dynamical systems), 37E05, 34C23. arXiv math.DS, nlin.CD. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#3203. MSC 37G15 (Bifurcations of limit cycles and periodic orbits in dynamical systems), 37E05, 34C23. arXiv math.DS, nlin.CD. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A period-doubling (flip) bifurcation of a fixed point of a map f\_μ (or Poincaré map of a limit cycle) occurs when a simple eigenvalue crosses −1 transversely with nonzero cubic coefficient in the normal form x ↦ −(1 + μ)x ± x³.
 
@@ -1032,7 +1032,7 @@
 
 **Remember:** Requiring isolation separates nonlinear limit cycles from fragile centers and counts cycle collisions.
 
-*True by definition.* Rank \#6363. MSC 37G15 (Bifurcations of limit cycles and periodic orbits in dynamical systems), 34C05. arXiv math.DS, math.CA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#1395. MSC 37G15 (Bifurcations of limit cycles and periodic orbits in dynamical systems), 34C05. arXiv math.DS, math.CA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A limit cycle is an isolated periodic orbit of a vector field, meaning nearby trajectories spiral toward or away from it rather than forming a continuous band of closed orbits; its multiplicity is the order of vanishing of P(r) − r.
 
@@ -1050,7 +1050,7 @@
 
 **Remember:** Keeping x = 0 fixed as its eigenvalue crosses 0 with nonzero quadratic term swaps stability of two states.
 
-*True by definition.* Rank \#10865. MSC 37G10 (Bifurcations of singular points in dynamical systems), 34C23. arXiv math.DS, math.CA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#7490. MSC 37G10 (Bifurcations of singular points in dynamical systems), 34C23. arXiv math.DS, math.CA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A transcritical bifurcation occurs at (0, 0) in x′ = f(x, μ) when f(0, μ) ≡ 0, ∂<sub>x</sub> f(0, 0) = 0, ∂<sub>x</sub>∂\_μ f(0, 0) ≠ 0, and ∂²<sub>x</sub> f(0, 0) ≠ 0, with normal form x′ = μx − x².
 
@@ -1068,7 +1068,7 @@
 
 **Remember:** Running two copies on one joint space gives ‖Law(X<sub>t</sub>) − Law(Y<sub>t</sub>)‖<sub>TV</sub> ≤ P(X<sub>t</sub> ≠ Y<sub>t</sub>) in one line.
 
-*Makes the theorem clean to state or prove.* Rank \#2779. MSC 37H12 (Random iteration), 60J05. arXiv math.PR, math.DS. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#3581. MSC 37H12 (Random iteration), 60J05. arXiv math.PR, math.DS. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A coupling of two random processes (X<sub>t</sub>) and (Y<sub>t</sub>) is a joint process (X̃<sub>t</sub>, Ỹ<sub>t</sub>) on a common probability space whose marginals match the laws of (X<sub>t</sub>) and (Y<sub>t</sub>).
 
@@ -1086,7 +1086,7 @@
 
 **Remember:** Averaging independent noise defines a stationary law ρ = ∫ f\_\* ρ dQ(f) lifting to a product invariant.
 
-*True by definition.* Rank \#3833. MSC 37H05 (General theory of random and stochastic dynamical systems), 60J05. arXiv math.PR, math.DS. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#1132. MSC 37H05 (General theory of random and stochastic dynamical systems), 60J05. arXiv math.PR, math.DS. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For an i.i.d. random dynamical system with transition kernel P(x, A) = Q({f : f(x) ∈ A}), a stationary distribution is a probability measure ρ on state space satisfying ρ(A) = ∫ P(x, A) dρ(x).
 
@@ -1104,7 +1104,7 @@
 
 **Remember:** Linear drift −θx dt + σ dW<sub>t</sub> yields a stationary Gaussian flow whose random fixed point absorbs noise.
 
-*True by definition.* Rank \#5403. MSC 37H10 (Generation, random and stochastic difference and differential equations), 60G15. arXiv math.PR, math.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#2455. MSC 37H10 (Generation, random and stochastic difference and differential equations), 60G15. arXiv math.PR, math.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Ornstein–Uhlenbeck process solves the linear SDE dX<sub>t</sub> = −θ X<sub>t</sub> dt + σ dW<sub>t</sub> (θ &gt; 0), with explicit pathwise solution X<sub>t</sub> = e<sup>−θt</sup> X₀ + σ ∫₀<sup>t</sup> e<sup>−θ(t−s)</sup> dW<sub>s</sub>.
 
@@ -1122,7 +1122,7 @@
 
 **Remember:** Mixed-partial symmetry makes Hamilton's flow divergence-free, preserving phase volume and ruling out sinks.
 
-*True by definition.* Rank \#1047. MSC 37J06 (General theory of finite-dimensional Hamiltonian and Lagrangian systems, Hamiltonian and Lagrangian structures, symmetries, invariants), 37A05, 82C05. arXiv math.DS, math.SG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1429. MSC 37J06 (General theory of finite-dimensional Hamiltonian and Lagrangian systems, Hamiltonian and Lagrangian structures, symmetries, invariants), 37A05, 82C05. arXiv math.DS, math.SG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In canonical coordinates (q, p), Hamilton's equations are q̇ᵢ = ∂H/∂pᵢ and ṗᵢ = −∂H/∂qᵢ, with phase-space volume element dq₁⋯dqₙ dp₁⋯dpₙ (or ωⁿ/n! on a symplectic 2n-manifold).
 
@@ -1141,7 +1141,7 @@
 
 **Remember:** Swapping velocities q̇ for momenta p = ∂L/∂q̇ via H = p·q̇ − L turns 2nd-order ODEs into symplectic flows.
 
-*True by definition.* Rank \#1057. MSC 37J06 (General theory of finite-dimensional Hamiltonian and Lagrangian systems, Hamiltonian and Lagrangian structures, symmetries, invariants), 70H05. arXiv math.DS, math.SG. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#802. MSC 37J06 (General theory of finite-dimensional Hamiltonian and Lagrangian systems, Hamiltonian and Lagrangian structures, symmetries, invariants), 70H05. arXiv math.DS, math.SG. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** For a hyperregular (convex in q̇) Lagrangian L(q, q̇), the Legendre transformation defines momentum p = ∂L/∂q̇ and Hamiltonian H(q, p) = sup<sub>q̇</sub> (p·q̇ − L(q, q̇)) on the cotangent bundle T\*Q.
 
@@ -1159,7 +1159,7 @@
 
 **Remember:** Writing ḟ = {f, H} lets the Poisson bracket's Jacobi identity prove {A, B} is conserved whenever A, B are.
 
-*True by definition.* Rank \#1316. MSC 37J06 (General theory of finite-dimensional Hamiltonian and Lagrangian systems, Hamiltonian and Lagrangian structures, symmetries, invariants), 37J37. arXiv math.SG, math.DS. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#166. MSC 37J06 (General theory of finite-dimensional Hamiltonian and Lagrangian systems, Hamiltonian and Lagrangian structures, symmetries, invariants), 37J37. arXiv math.SG, math.DS. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Poisson bracket {f, g} = ∑ᵢ (∂f/∂qᵢ ∂g/∂pᵢ − ∂f/∂pᵢ ∂g/∂qᵢ) is an antisymmetric bilinear derivation satisfying the Jacobi identity {f, {g, h}} + {g, {h, f}} + {h, {f, g}} = 0, so time evolution reads df/dt = {f, H}.
 
@@ -1178,7 +1178,7 @@
 
 **Remember:** A strict local extremum of H + C(I) gives nested invariant shells proving nonlinear Lyapunov stability.
 
-*True by definition. Confidence: medium.* Rank \#2796. MSC 37J25 (Stability problems for finite-dimensional Hamiltonian and Lagrangian systems), 70H14. arXiv math.DS, math-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition. Confidence: medium.* Rank \#765. MSC 37J25 (Stability problems for finite-dimensional Hamiltonian and Lagrangian systems), 70H14. arXiv math.DS, math-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** An equilibrium x₀ of a Hamiltonian or Poisson system is Lyapunov stable if orbits starting sufficiently close to x₀ remain arbitrarily close for all time. In the energy–Casimir method, one combines the Hamiltonian H with conserved Casimir or momentum invariants C so x₀ is a critical point of F = H + C.
 
@@ -1196,7 +1196,7 @@
 
 **Remember:** Rescaling kinetic energy by 2(E − V(q)) turns fixed-energy Hamiltonian orbits into Jacobi geodesics.
 
-*True by definition.* Rank \#3860. MSC 37J51 (Action-minimizing orbits and measures for finite-dimensional Hamiltonian and Lagrangian systems; variational principles; degree-theoretic methods), 53C22, 70H03. arXiv math.DS, math.DG. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#3587. MSC 37J51 (Action-minimizing orbits and measures for finite-dimensional Hamiltonian and Lagrangian systems; variational principles; degree-theoretic methods), 53C22, 70H03. arXiv math.DS, math.DG. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a natural mechanical system L = (1/2)g(q̇, q̇) − V(q) at energy E &gt; sup V, the Maupertuis–Jacobi metric is g<sub>E</sub> = 2(E − V(q)) g, whose arc-length functional is the abbreviated action ∫ p·dq.
 
@@ -1214,7 +1214,7 @@
 
 **Remember:** Writing p dq − P dQ = dS encodes near-identity symplectomorphisms cleanly in one scalar potential S.
 
-*True by definition.* Rank \#5422. MSC 37J11 (Symplectic and canonical mappings), 70H15. arXiv math.DS, math.SG. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#1218. MSC 37J11 (Symplectic and canonical mappings), 70H15. arXiv math.DS, math.SG. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A generating function S(q, P) defines a transformation (q, p) ↦ (Q, P) implicitly by p = ∂S/∂q and Q = ∂S/∂P whenever det(∂²S/∂q∂P) ≠ 0.
 
@@ -1232,7 +1232,7 @@
 
 **Remember:** Averaging a small perturbation over fast angles tracks slow actions to O(ε) over 1/ε timescales.
 
-*Makes the theorem clean to state or prove.* Rank \#5442. MSC 37J40 (Perturbations of finite-dimensional Hamiltonian systems, normal forms, small divisors, KAM theory, Arnol'd diffusion), 34C29. arXiv math.DS, math.CA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#7073. MSC 37J40 (Perturbations of finite-dimensional Hamiltonian systems, normal forms, small divisors, KAM theory, Arnol'd diffusion), 34C29. arXiv math.DS, math.CA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In a slow-fast system İ = ε f(I, θ), θ̇ = ω(I) + ε g(I, θ) with a single fast angle θ ∈ S¹, the averaged system replaces f(I, θ) by its angle average f̄(I) = (1/2π) ∫₀<sup>2π</sup> f(I, θ) dθ.
 
@@ -1250,7 +1250,7 @@
 
 **Remember:** Testing a PDE against the same finite basis spanning u<sub>N</sub> preserves the exact energy inequality uniformly in N.
 
-*True by definition.* Rank \#4694. MSC 37L65 (Special approximation methods (nonlinear Galerkin, etc.) for infinite-dimensional dissipative dynamical systems), 65M60, 35D30. arXiv math.AP, math.NA. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#5045. MSC 37L65 (Special approximation methods (nonlinear Galerkin, etc.) for infinite-dimensional dissipative dynamical systems), 65M60, 35D30. arXiv math.AP, math.NA. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The Bubnov–Galerkin approximation seeks u<sub>N</sub>(t) in a finite-dimensional span V<sub>N</sub> = span{e<sub>1</sub>, …, e<sub>N</sub>} such that the weak PDE residual ⟨∂<sub>t</sub> u<sub>N</sub> + A u<sub>N</sub> − F(u<sub>N</sub>), v⟩ = 0 vanishes for every test function v ∈ V<sub>N</sub>.
 
@@ -1269,7 +1269,7 @@
 
 **Remember:** When V̇ ≤ 0, precompact orbits converge to the largest invariant set where V̇ = 0, certifying stability.
 
-*Makes the theorem clean to state or prove.* Rank \#5463. MSC 37L05 (General theory of infinite-dimensional dissipative dynamical systems, nonlinear semigroups, evolution equations), 37C75, 74H40. arXiv math.DS. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#8087. MSC 37L05 (General theory of infinite-dimensional dissipative dynamical systems, nonlinear semigroups, evolution equations), 37C75, 74H40. arXiv math.DS. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For an autonomous flow x′ = f(x), a C¹ Lyapunov functional V satisfies V̇(x) = ∇V(x) · f(x) ≤ 0 on a forward-invariant set. The zero-dissipation locus is E = {x : V̇(x) = 0}, and ℐ is the union of all complete trajectories contained entirely in E.
 
@@ -1287,7 +1287,7 @@
 
 **Remember:** Replacing ∂<sub>t</sub> u = Au + F(u) with Duhamel's integral u(t) = S(t)u<sub>0</sub> + ∫ S(t−s)F(u) ds invites Banach contraction.
 
-*Makes the theorem clean to state or prove.* Rank \#5489. MSC 37L05 (General theory of infinite-dimensional dissipative dynamical systems, nonlinear semigroups, evolution equations), 35A01. arXiv math.AP, math.DS. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#7904. MSC 37L05 (General theory of infinite-dimensional dissipative dynamical systems, nonlinear semigroups, evolution equations), 35A01. arXiv math.AP, math.DS. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Given a linear semigroup S(t) generated by A, a mild solution of the semilinear evolution equation u<sub>t</sub> = Au + F(u) is a continuous function satisfying Duhamel's variation-of-constants integral equation u(t) = S(t)u<sub>0</sub> + ∫<sub>0</sub><sup>t</sup> S(t − s)F(u(s)) ds.
 
@@ -1306,7 +1306,7 @@
 
 **Remember:** Substituting u(x, t) = U(x − ct) collapses Fisher–KPP front propagation into a planar ODE heteroclinic connection.
 
-*Makes the theorem clean to state or prove.* Rank \#6384. MSC 37L20 (Symmetries of infinite-dimensional dissipative dynamical systems), 35C07, 35K57. arXiv math.AP, math.DS. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#4111. MSC 37L20 (Symmetries of infinite-dimensional dissipative dynamical systems), 35C07, 35K57. arXiv math.AP, math.DS. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a translation-invariant parabolic PDE such as the Fisher–KPP equation u<sub>t</sub> = u<sub>xx</sub> + u(1 − u), a traveling-wave ansatz u(x, t) = U(ξ) with co-moving coordinate ξ = x − ct converts the PDE into the second-order ODE U″ + cU′ + U(1 − U) = 0.
 
@@ -1325,7 +1325,7 @@
 
 **Remember:** Setting u = −2ν ∂<sub>x</sub>(ln φ) cancels u u<sub>x</sub> identically, linearizing viscous Burgers' PDE to the heat equation.
 
-*True by definition.* Rank \#6402. MSC 37L50 (Noncompact semigroups, dispersive equations, perturbations of infinite-dimensional dissipative dynamical systems), 35Q53, 35K55. arXiv math.AP, nlin.SI. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1297. MSC 37L50 (Noncompact semigroups, dispersive equations, perturbations of infinite-dimensional dissipative dynamical systems), 35Q53, 35K55. arXiv math.AP, nlin.SI. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The viscous Burgers equation u<sub>t</sub> + u u<sub>x</sub> = ν u<sub>xx</sub> (ν &gt; 0) models coupled nonlinear advection and viscous dissipation; the Cole–Hopf transformation defines a positive potential φ by u = −2ν φ<sub>x</sub> / φ.
 
@@ -1344,7 +1344,7 @@
 
 **Remember:** When an inhibitor diffuses faster than an activator, uniform equilibria destabilize at a finite wavenumber.
 
-*Rules out counterexamples.* Rank \#7237. MSC 37L10 (Normal forms, center manifold theory, bifurcation theory for infinite-dimensional dissipative dynamical systems), 35K57, 92C15. arXiv math.AP, nlin.PS. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Rules out counterexamples.* Rank \#8495. MSC 37L10 (Normal forms, center manifold theory, bifurcation theory for infinite-dimensional dissipative dynamical systems), 35K57, 92C15. arXiv math.AP, nlin.PS. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A Turing instability occurs in a reaction–diffusion system u<sub>t</sub> = D Δu + f(u) when a spatially uniform equilibrium u\* is linearly stable to homogeneous perturbations (k = 0) yet the Fourier-mode Jacobian J − k<sup>2</sup> D acquires a positive real eigenvalue for a band of nonzero wavenumbers k &gt; 0.
 
@@ -1363,7 +1363,7 @@
 
 **Remember:** Alternating exact kinetic drift and potential kick maps makes Verlet explicit, time-reversible, and symplectic.
 
-*True by definition.* Rank \#2816. MSC 37M15 (Discretization methods and integrators (symplectic, variational, geometric, etc.) for dynamical systems), 65P10, 70-08. arXiv math.NA, physics.comp-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1485. MSC 37M15 (Discretization methods and integrators (symplectic, variational, geometric, etc.) for dynamical systems), 65P10, 70-08. arXiv math.NA, physics.comp-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a separable Hamiltonian H(q, p) = T(p) + V(q), the Störmer–Verlet (leapfrog) scheme composes exact half-kick, full-drift, and half-kick maps: Φ<sub>h</sub> = φ<sub>h/2</sub><sup>V</sup> ∘ φ<sub>h</sub><sup>T</sup> ∘ φ<sub>h/2</sub><sup>V</sup>.
 
@@ -1382,7 +1382,7 @@
 
 **Remember:** Sandwiching e<sup>hB</sup> between two e<sup>(h/2)A</sup> half-steps kills O(h<sup>2</sup>) error while keeping shared subflow invariants.
 
-*True by definition.* Rank \#5508. MSC 37M15 (Discretization methods and integrators (symplectic, variational, geometric, etc.) for dynamical systems), 65L05, 65M12. arXiv math.NA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7584. MSC 37M15 (Discretization methods and integrators (symplectic, variational, geometric, etc.) for dynamical systems), 65L05, 65M12. arXiv math.NA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a vector field split as f = A + B with exact (or simple) subflows φ<sub>t</sub><sup>A</sup> and φ<sub>t</sub><sup>B</sup>, Strang splitting advances by Φ<sub>h</sub> = φ<sub>h/2</sub><sup>A</sup> ∘ φ<sub>h</sub><sup>B</sup> ∘ φ<sub>h/2</sub><sup>A</sup>, symmetrizing the first-order Lie–Trotter formula φ<sub>h</sub><sup>A</sup> ∘ φ<sub>h</sub><sup>B</sup>.
 
@@ -1401,7 +1401,7 @@
 
 **Remember:** Requiring \|R(z)\| ≤ 1 for Re(z) ≤ 0 and R(∞) = 0 prevents stiff fast modes from ringing at large steps.
 
-*Rules out counterexamples.* Rank \#7259. MSC 37M05 (Simulation of dynamical systems), 65L20. arXiv math.NA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#1340. MSC 37M05 (Simulation of dynamical systems), 65L20. arXiv math.NA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Applying a one-step method with step h to the Dahlquist test ODE y′ = λy gives y<sub>n+1</sub> = R(hλ) y<sub>n</sub>; the method is A-stable if \|R(z)\| ≤ 1 for all Re(z) ≤ 0, and L-stable if additionally lim<sub>z→∞</sub> R(z) = 0.
 
@@ -1420,7 +1420,7 @@
 
 **Remember:** Counting delay-embedded pairs within radius ε scales as ε<sup>ν</sup>, reading off the attractor's correlation dimension.
 
-*True by definition.* Rank \#10253. MSC 37M10 (Time series analysis of dynamical systems), 37C45, 28A80. arXiv nlin.CD, math.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#7430. MSC 37M10 (Time series analysis of dynamical systems), 37C45, 28A80. arXiv nlin.CD, math.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For N delay-embedded trajectory points x<sub>1</sub>, …, x<sub>N</sub>, the correlation integral C(ε) = N<sup>-2</sup> \#{(i, j) : ‖x<sub>i</sub> − x<sub>j</sub>‖ &lt; ε} counts close pairs, and the correlation dimension is ν = lim<sub>ε→0</sub> (ln C(ε)) / (ln ε).
 
@@ -1439,7 +1439,7 @@
 
 **Remember:** Subdividing boxes and pruning unhit cells converges in Hausdorff metric to the maximal invariant attractor.
 
-*Makes the theorem clean to state or prove.* Rank \#10893. MSC 37M22 (Computational methods for attractors of dynamical systems), 37B35, 28A80. arXiv math.DS, math.NA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#4270. MSC 37M22 (Computational methods for attractors of dynamical systems), 37B35, 28A80. arXiv math.DS, math.NA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Set-oriented box covering partitions a compact region Q into a finite grid of boxes ℬ<sub>k</sub>, discards boxes not hit by f(ℬ<sub>k</sub>), and subdivides surviving boxes; counting the minimal number N(ε) of ε-boxes covering the set gives the box-counting dimension lim<sub>ε→0</sub> ln N(ε) / ln(1/ε).
 
@@ -1458,7 +1458,7 @@
 
 **Remember:** Thresholding state distances R<sub>ij</sub> = Θ(ε − ‖x<sub>i</sub> − x<sub>j</sub>‖) turns chaotic divergence into diagonal line lengths.
 
-*Makes the theorem clean to state or prove.* Rank \#12180. MSC 37M10 (Time series analysis of dynamical systems), 37B20. arXiv nlin.CD, physics.data-an. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#9015. MSC 37M10 (Time series analysis of dynamical systems), 37B20. arXiv nlin.CD, physics.data-an. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A recurrence plot is the binary matrix R<sub>i,j</sub>(ε) = 1 if ‖x<sub>i</sub> − x<sub>j</sub>‖ ≤ ε and 0 otherwise, recording every pair of times (i, j) when a phase-space trajectory returns within ε of a previously visited state.
 
@@ -1477,7 +1477,7 @@
 
 **Remember:** Constant negative divergence shrinks volumes to zero inside a trapping ellipsoid, forcing a strange attractor.
 
-*Makes the theorem clean to state or prove.* Rank \#1069. MSC 37N10 (Dynamical systems in fluid mechanics, oceanography and meteorology), 37D45, 76E06. arXiv nlin.CD, physics.ao-ph. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#781. MSC 37N10 (Dynamical systems in fluid mechanics, oceanography and meteorology), 37D45, 76E06. arXiv nlin.CD, physics.ao-ph. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The Lorenz system ẋ = σ(y − x), ẏ = x(ρ − z) − y, ż = xy − βz is a three-mode Galerkin truncation of 2D Rayleigh–Bénard atmospheric convection with constant phase-space divergence −(σ + 1 + β) &lt; 0.
 
@@ -1496,7 +1496,7 @@
 
 **Remember:** Defining R<sub>0</sub> = ρ(FV<sup>-1</sup>) via the next-generation matrix turns disease-free stability into the check R<sub>0</sub> &lt; 1.
 
-*True by definition.* Rank \#2193. MSC 37N25 (Dynamical systems in biology), 92D30, 34D20. arXiv q-bio.PE, math.DS. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#783. MSC 37N25 (Dynamical systems in biology), 92D30, 34D20. arXiv q-bio.PE, math.DS. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** In a compartmental epidemic ODE linearized at the disease-free equilibrium with new-infection rate matrix F ≥ 0 and transition/removal matrix V (an M-matrix), the basic reproduction number is the spectral radius R<sub>0</sub> = ρ(F V<sup>-1</sup>).
 
@@ -1515,7 +1515,7 @@
 
 **Remember:** Spanning ℝ<sup>n</sup> with \[B, AB, …, A<sup>n−1</sup>B\] makes the Gramian invertible, steering any state to any target.
 
-*True by definition.* Rank \#2214. MSC 37N35 (Dynamical systems in control), 93B05. arXiv math.OC, eess.SY. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#3659. MSC 37N35 (Dynamical systems in control), 93B05. arXiv math.OC, eess.SY. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A linear control system ẋ = Ax + Bu on ℝ<sup>n</sup> is controllable if any initial state x<sub>0</sub> can be steered to any target x<sub>1</sub> in finite time T &gt; 0 by a measurable input u(t); its Kalman controllability matrix is 𝒞 = \[B, AB, …, A<sup>n−1</sup>B\].
 
@@ -1534,7 +1534,7 @@
 
 **Remember:** Integrating Euler acceleration around a material loop gives an exact gradient, forcing dΓ/dt = 0 identically.
 
-*True by definition.* Rank \#2838. MSC 37N10 (Dynamical systems in fluid mechanics, oceanography and meteorology), 76B47, 37K65. arXiv physics.flu-dyn, math.AP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2987. MSC 37N10 (Dynamical systems in fluid mechanics, oceanography and meteorology), 76B47, 37K65. arXiv physics.flu-dyn, math.AP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a closed material curve C(t) advected by a fluid velocity field u, the circulation is the line integral Γ(t) = ∮<sub>C(t)</sub> u · dl; the fluid is barotropic if pressure p = p(ρ) depends only on density so ρ<sup>-1</sup> ∇p = ∇h is an exact gradient.
 
@@ -1553,7 +1553,7 @@
 
 **Remember:** Critical points of the rotating potential yield five equilibria: unstable saddles and Routh-stable L<sub>4</sub>, L<sub>5</sub>.
 
-*Makes the theorem clean to state or prove.* Rank \#5529. MSC 37N05 (Dynamical systems in classical and celestial mechanics), 70F07. arXiv math.DS, astro-ph.EP. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#1700. MSC 37N05 (Dynamical systems in classical and celestial mechanics), 70F07. arXiv math.DS, astro-ph.EP. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The five Lagrange points L<sub>1</sub>, …, L<sub>5</sub> are the stationary equilibria ∇Ω = 0 of the circular restricted three-body problem in the synodic rotating frame: three collinear points on the primary axis and two equilateral triangular points.
 
@@ -1572,7 +1572,7 @@
 
 **Remember:** At every simple root r, Newton's map N<sub>p</sub>(z) = z − p/p′ has N<sub>p</sub>′(r) = 0, giving quadratic speed and fractal basins.
 
-*Makes the theorem clean to state or prove.* Rank \#5548. MSC 37N30 (Dynamical systems in numerical analysis), 37F10, 65H05. arXiv math.DS, math.NA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#1735. MSC 37N30 (Dynamical systems in numerical analysis), 37F10, 65H05. arXiv math.DS, math.NA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Given a polynomial p(z) ∈ ℂ\[z\], Newton's root-finding method iterates the rational map N<sub>p</sub>(z) = z − p(z)/p′(z) on the Riemann sphere; the Newton fractal is its Julia set, separating the immediate basins of attraction of the roots.
 
@@ -1591,7 +1591,7 @@
 
 **Remember:** Combining potential and centrifugal energy gives Jacobi's integral C<sub>J</sub> = 2U − v<sup>2</sup>, forbidding 2U &lt; C<sub>J</sub> regions.
 
-*True by definition.* Rank \#6424. MSC 37N05 (Dynamical systems in classical and celestial mechanics), 70F07. arXiv math.DS, astro-ph.EP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5116. MSC 37N05 (Dynamical systems in classical and celestial mechanics), 70F07. arXiv math.DS, astro-ph.EP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In the circular restricted three-body problem in synodic (co-rotating) coordinates, the Jacobi integral is C<sub>J</sub> = 2Ω(x, y, z) − (ẋ<sup>2</sup> + ẏ<sup>2</sup> + ż<sup>2</sup>), where Ω includes both gravitational potentials and the centrifugal term (x<sup>2</sup> + y<sup>2</sup>)/2.
 
@@ -1610,7 +1610,7 @@
 
 **Remember:** Separating fast voltage v from slow recovery w along a cubic nullcline produces all-or-none neural spikes.
 
-*Makes the theorem clean to state or prove.* Rank \#8074. MSC 37N25 (Dynamical systems in biology), 92C20, 34E15. arXiv q-bio.NC, math.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#5453. MSC 37N25 (Dynamical systems in biology), 92C20, 34E15. arXiv q-bio.NC, math.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The FitzHugh–Nagumo model ε v̇ = v − v<sup>3</sup>/3 − w + I, ẇ = v + a − bw (0 &lt; ε ≪ 1) reduces the 4D Hodgkin–Huxley axon ODE to a planar fast–slow excitable system with an N-shaped cubic fast nullcline.
 
@@ -1629,7 +1629,7 @@
 
 **Remember:** Reflection symmetry θ ↦ −θ forces an even elastic potential, making Euler's critical load a pitchfork bifurcation.
 
-*Makes the theorem clean to state or prove.* Rank \#9013. MSC 37N15 (Dynamical systems in solid mechanics), 74G60, 37G40. arXiv math.DS, physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#4269. MSC 37N15 (Dynamical systems in solid mechanics), 74G60, 37G40. arXiv math.DS, physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An axially compressed elastic rod (elastica) minimizes the bending-plus-load potential energy E(θ) = ∫<sub>0</sub><sup>L</sup> ((EI/2)(θ′)<sup>2</sup> + P cos θ) ds, whose Euler–Lagrange equation is the pendulum-like BVP EI θ″ + P sin θ = 0.
 
@@ -1648,7 +1648,7 @@
 
 **Remember:** Averaging fast angles leaves resonant angle pλ<sub>2</sub> − qλ<sub>1</sub> governed by a pendulum whose overlap carves chaos.
 
-*Rules out counterexamples.* Rank \#10273. MSC 37N05 (Dynamical systems in classical and celestial mechanics), 70F15, 37J40. arXiv astro-ph.EP, math.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Rules out counterexamples.* Rank \#4155. MSC 37N05 (Dynamical systems in classical and celestial mechanics), 70F15, 37J40. arXiv astro-ph.EP, math.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A p:q mean-motion orbital resonance occurs when two orbiting bodies have mean motions satisfying p n<sub>1</sub> ≈ q n<sub>2</sub> for small integers p, q, making the resonant angle φ = q λ<sub>2</sub> − p λ<sub>1</sub> + (p − q) ϖ<sub>1</sub> vary slowly compared to the orbital periods.
 
@@ -1667,7 +1667,7 @@
 
 **Remember:** Requiring an ESS to beat rare mutants makes relative entropy a Lyapunov function for replicator dynamics.
 
-*Rules out counterexamples.* Rank \#12389. MSC 37N25 (Dynamical systems in biology), 91A22. arXiv q-bio.PE, math.DS. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#4435. MSC 37N25 (Dynamical systems in biology), 91A22. arXiv q-bio.PE, math.DS. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In a symmetric game with payoff matrix A, a mixed strategy p is an evolutionarily stable strategy (ESS) if pᵀAp ≥ qᵀAp for all q, and whenever equality holds for q ≠ p one has pᵀAq &gt; qᵀAq. The replicator ODE evolves strategy shares by ẋᵢ = xᵢ((Ax)ᵢ − xᵀAx).
 
@@ -1686,7 +1686,7 @@
 
 **Remember:** Möbius-dividing lower periods from x<sup>n</sup> − 1 defines Φ<sub>n</sub>(x), classifying exact periodic points of z ↦ z<sup>d</sup>.
 
-*True by definition.* Rank \#4716. MSC 37P35 (Arithmetic properties of periodic points), 11R18, 37P05. arXiv math.NT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#761. MSC 37P35 (Arithmetic properties of periodic points), 11R18, 37P05. arXiv math.NT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The n-th cyclotomic polynomial Φ<sub>n</sub>(x) = ∏<sub>d∣n</sub> (x<sup>d</sup> − 1)<sup>μ(n/d)</sup> is the unique monic integer polynomial whose roots are the primitive n-th roots of unity, equivalently the primitive period-k orbits of z ↦ z<sup>d</sup> where ord<sub>n</sub>(d) = k.
 
@@ -1705,7 +1705,7 @@
 
 **Remember:** Iterating x<sup>2</sup> + c mod n collides mod a hidden factor p in O(√p) steps, exposed by gcd(x<sub>2k</sub> − x<sub>k</sub>, n).
 
-*Makes the theorem clean to state or prove.* Rank \#6446. MSC 37P25 (Dynamical systems over finite ground fields), 11Y05, 37P05. arXiv math.NT, cs.CR. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#4394. MSC 37P25 (Dynamical systems over finite ground fields), 11Y05, 37P05. arXiv math.NT, cs.CR. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Pollard's rho algorithm iterates a quadratic polynomial f(x) = x<sup>2</sup> + c (mod n) and tests Floyd's cycle-detection differences gcd(x<sub>2k</sub> − x<sub>k</sub>, n) for a nontrivial divisor of composite n.
 
@@ -1724,7 +1724,7 @@
 
 **Remember:** Factoring T<sub>d</sub>(z + z<sup>-1</sup>) = z<sup>d</sup> + z<sup>-d</sup> turns Chebyshev iteration into z ↦ z<sup>d</sup>, classifying preperiodic points.
 
-*True by definition.* Rank \#8094. MSC 37P05 (Arithmetic and non-Archimedean dynamical systems involving polynomial and rational maps), 37P35, 33C45. arXiv math.NT, math.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#6670. MSC 37P05 (Arithmetic and non-Archimedean dynamical systems involving polynomial and rational maps), 37P35, 33C45. arXiv math.NT, math.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The degree-d Chebyshev polynomial T<sub>d</sub> is characterized algebraically by the semiconjugacy T<sub>d</sub>(z + z<sup>-1</sup>) = z<sup>d</sup> + z<sup>-d</sup> (or equivalently T<sub>d</sub>(2 cos θ) = 2 cos(dθ) on \[−2, 2\]).
 
@@ -1743,7 +1743,7 @@
 
 **Remember:** Factoring a<sup>n</sup> − b<sup>n</sup> into cyclotomic polynomials Φ<sub>d</sub>(a, b) guarantees a brand-new prime divisor for every n &gt; 6.
 
-*Rules out counterexamples.* Rank \#8116. MSC 37P15 (Dynamical systems over global ground fields), 11A41, 37P35. arXiv math.NT. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#6130. MSC 37P15 (Dynamical systems over global ground fields), 11A41, 37P35. arXiv math.NT. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A prime p is a primitive prime divisor of the n-th term of a sequence (u<sub>n</sub>) (such as u<sub>n</sub> = a<sup>n</sup> − b<sup>n</sup> or a dynamical orbit φ<sup>n</sup>(P) − P) if p divides u<sub>n</sub> and p does not divide u<sub>k</sub> for any 1 ≤ k &lt; n.
 
@@ -1762,7 +1762,7 @@
 
 **Remember:** Forcing invariant sets to have measure 0 or 1 makes invariant functions constant, pinning Birkhoff limits to means.
 
-*Makes the theorem clean to state or prove.* Rank \#42. MSC 37A25 (Ergodicity, mixing, rates of mixing), 37A30, 28D05. arXiv math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#352. MSC 37A25 (Ergodicity, mixing, rates of mixing), 37A30, 28D05. arXiv math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A measure-preserving map T of a probability space is ergodic if it cannot be split: every invariant measurable set has measure 0 or 1. Equivalently, every invariant integrable function is constant almost everywhere (our own).
 
@@ -1780,7 +1780,7 @@
 
 **Remember:** Taking the supremum of Shannon rates over all finite partitions makes Kolmogorov–Sinai entropy an invariant.
 
-*True by definition.* Rank \#448. MSC 37A35 (Entropy and other invariants, isomorphism, classification in ergodic theory), 28D20. arXiv math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#1440. MSC 37A35 (Entropy and other invariants, isomorphism, classification in ergodic theory), 28D20. arXiv math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Kolmogorov–Sinai entropy of a measure-preserving map T is the supremum, over all finite measurable partitions Q, of the entropy rate of Q. The entropy rate of Q is limₙ Hₙ/n, where Hₙ is the Shannon entropy of the first n labels of Q along an orbit.
 
@@ -1799,7 +1799,7 @@
 
 **Remember:** Lifting T to the L² isometry Uf = f ∘ T makes orbit averages converge to the invariant-subspace projection.
 
-*Makes the theorem clean to state or prove.* Rank \#1444. MSC 37A30 (Ergodic theorems, spectral theory, Markov operators). arXiv math.DS. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#703. MSC 37A30 (Ergodic theorems, spectral theory, Markov operators). arXiv math.DS. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Koopman operator U of a map T sends a function f to f ∘ T. The n-th orbit average of f is the average of f, Uf, …, Uⁿ⁻¹f.
 
@@ -1819,7 +1819,7 @@
 
 **Remember:** Pushing an n-step orbit average forward cancels all but two 1/n endpoints, making any weak limit invariant.
 
-*True by definition.* Rank \#3021. MSC 37A05 (Dynamical aspects of measure-preserving transformations). arXiv math.DS. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#5793. MSC 37A05 (Dynamical aspects of measure-preserving transformations). arXiv math.DS. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** For a continuous map F of a nonempty compact metric space, the n-th orbit average of x puts mass 1/n on each of the first n orbit points, counting repeats. A sequence of measures converges weakly when their integrals of every continuous function converge.
 
@@ -1835,7 +1835,7 @@
 
 **Remember:** For an ergodic partition, −(1/n) log μ(P<sub>n</sub>(x)) converges a.e. to h(T, P), concentrating measure on \~e<sup>nh</sup> typical cylinders.
 
-*Makes the theorem clean to state or prove.* Rank \#3043. MSC 37A35 (Entropy and other invariants, isomorphism, classification in ergodic theory), 94A17. arXiv math.DS, math.IT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#6282. MSC 37A35 (Entropy and other invariants, isomorphism, classification in ergodic theory), 94A17. arXiv math.DS, math.IT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a finite measurable partition P of a probability-preserving system (X, μ, T), the n-cylinder P<sub>n</sub>(x) is the set of points sharing the same first n partition labels as x, and −(1/n) log μ(P<sub>n</sub>(x)) is its local information rate.
 
@@ -1854,7 +1854,7 @@
 
 **Remember:** Integrating f over {f\* &gt; λ} gives at least λ times its measure, making Birkhoff's proof five lines.
 
-*Makes the theorem clean to state or prove.* Rank \#4073. MSC 37A30 (Ergodic theorems, spectral theory, Markov operators), 28D05. arXiv math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#8212. MSC 37A30 (Ergodic theorems, spectral theory, Markov operators), 28D05. arXiv math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a measure-preserving map T and f ∈ L¹(μ), the maximal ergodic function is f\*(x) = sup<sub>N≥1</sub> (1/N) ∑<sub>i=0</sub><sup>N−1</sup> f(Tⁱx), measuring the largest finite time average along the orbit of x.
 
@@ -1873,7 +1873,7 @@
 
 **Remember:** An aperiodic map admits a Rokhlin tower of n disjoint iterates covering 1 − ε of the space, mimicking a cyclic shift.
 
-*Makes the theorem clean to state or prove.* Rank \#4092. MSC 37A05 (Dynamical aspects of measure-preserving transformations), 28D05. arXiv math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#7608. MSC 37A05 (Dynamical aspects of measure-preserving transformations), 28D05. arXiv math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Rokhlin tower of height n and error ε for an invertible measure-preserving map T is a measurable base set B whose iterates B, TB, …, T<sup>n−1</sup>B are pairwise disjoint and have union of measure at least 1 − ε. A transformation is aperiodic if its set of periodic points has measure zero.
 
@@ -1892,7 +1892,7 @@
 
 **Remember:** Gluing (x, r(x)) to (f(x), 0) under a roof function turns any discrete map into a continuous suspension flow.
 
-*Makes the theorem clean to state or prove.* Rank \#5761. MSC 37A10 (Dynamical systems involving one-parameter continuous families of measure-preserving transformations), 37C10, 28D10. arXiv math.DS. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#10681. MSC 37A10 (Dynamical systems involving one-parameter continuous families of measure-preserving transformations), 37C10, 28D10. arXiv math.DS. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Given a map f on X and a positive roof function r: X → ℝ\_+, the suspension space identifies (x, r(x)) with (f(x), 0) on {(x, t) : 0 ≤ t ≤ r(x)}. The suspension flow moves vertically at unit speed (x, s) ↦ (x, s + t) modulo this gluing.
 
@@ -1911,7 +1911,7 @@
 
 **Remember:** A standard probability space is isomorphic mod 0 to an interval plus atoms, guaranteeing conditional measure fibers.
 
-*Rules out counterexamples.* Rank \#6652. MSC 37A05 (Dynamical aspects of measure-preserving transformations), 28A35. arXiv math.DS, math.PR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#2459. MSC 37A05 (Dynamical aspects of measure-preserving transformations), 28A35. arXiv math.DS, math.PR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A standard probability space (Lebesgue–Rokhlin space) is a complete probability space isomorphic modulo null sets to a disjoint union of an interval with Lebesgue measure and at most countably many point masses.
 
@@ -1930,7 +1930,7 @@
 
 **Remember:** Defining h(T) as the supremum over finite partitions lets factor pullbacks embed every lower rate into T.
 
-*True by definition.* Rank \#6675. MSC 37A35 (Entropy and other invariants, isomorphism, classification in ergodic theory), 28D20. arXiv math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#8732. MSC 37A35 (Entropy and other invariants, isomorphism, classification in ergodic theory), 28D20. arXiv math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The entropy h(T) of a probability-preserving map T is the supremum, over all finite measurable partitions Q, of the rate h(T,Q) = limₙ Hₙ/n. Here Hₙ is the Shannon entropy of the first n labels of Q along an orbit.
 
@@ -1946,7 +1946,7 @@
 
 **Remember:** Ergodicity forces invariant L² functions to be constant, so eigenfunction ratios are constant and eigenspaces 1D.
 
-*True by definition.* Rank \#7467. MSC 37A25 (Ergodicity, mixing, rates of mixing), 37A30. arXiv math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8670. MSC 37A25 (Ergodicity, mixing, rates of mixing), 37A30. arXiv math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A probability-preserving map T is ergodic if every square-integrable function unchanged by T is constant almost everywhere, or equivalently if invariant sets have measure 0 or 1. An eigenfunction is a nonzero square-integrable complex function f with f∘T = λf almost everywhere.
 
@@ -1962,7 +1962,7 @@
 
 **Remember:** A K-automorphism has a generating sub-σ-algebra whose remote past is trivial, forcing all-order mixing and positive entropy.
 
-*True by definition.* Rank \#7494. MSC 37A25 (Ergodicity, mixing, rates of mixing), 37A35. arXiv math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#10912. MSC 37A25 (Ergodicity, mixing, rates of mixing), 37A35. arXiv math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An invertible measure-preserving transformation T on a standard probability space is a Kolmogorov automorphism (K-system) if there is a sub-σ-algebra 𝒜 with T⁻¹𝒜 ⊂ 𝒜, ⋁<sub>n</sub> Tⁿ𝒜 = ℬ, and trivial tail ⋂<sub>n</sub> T⁻ⁿ𝒜 = {∅, X} mod 0.
 
@@ -1981,7 +1981,7 @@
 
 **Remember:** Cesàro averages of \|μ̂(n)\|² equal the sum of squared atom masses, so continuous spectral measures vanish on average.
 
-*Makes the theorem clean to state or prove.* Rank \#7518. MSC 37A46 (Relations between ergodic theory and harmonic analysis), 37A25, 42A38. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#7081. MSC 37A46 (Relations between ergodic theory and harmonic analysis), 37A25, 42A38. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a finite Borel measure μ on the circle 𝕋, its Fourier–Stieltjes coefficients are μ̂(n) = ∫\_𝕋 z⁻ⁿ dμ(z). The measure μ is continuous (atomless) if μ({z}) = 0 for every point z ∈ 𝕋.
 
@@ -2000,7 +2000,7 @@
 
 **Remember:** Ergodic measures are extreme points of the compact convex invariant-measure simplex, so Krein–Milman gives one.
 
-*Makes the theorem clean to state or prove.* Rank \#8286. MSC 37A25 (Ergodicity, mixing, rates of mixing), 37A05, 28D05. arXiv math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#2656. MSC 37A25 (Ergodicity, mixing, rates of mixing), 37A05, 28D05. arXiv math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** An invariant probability measure is ergodic if every invariant set has measure 0 or 1. Equivalently, it is an extreme point, a corner, of the convex set of invariant probabilities: it is not a proper average of two different invariant measures.
 
@@ -2018,7 +2018,7 @@
 
 **Remember:** An ergodic one-parameter flow has only null or full invariant sets, letting Lie-group actions decide time averages.
 
-*Makes the theorem clean to state or prove.* Rank \#8310. MSC 37A10 (Dynamical systems involving one-parameter continuous families of measure-preserving transformations), 37D40. arXiv math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#10851. MSC 37A10 (Dynamical systems involving one-parameter continuous families of measure-preserving transformations), 37D40. arXiv math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A measure-preserving flow Φ<sub>t</sub> (t ∈ ℝ) on a probability space is ergodic if every measurable set invariant under all Φ<sub>t</sub> has measure 0 or 1. On a hyperbolic surface quotient Γ∖PSL(2, ℝ), diagonal and unipotent subgroups act as geodesic and horocycle flows.
 
@@ -2037,7 +2037,7 @@
 
 **Remember:** T is weakly mixing if T × R is ergodic for every ergodic R, so regrouping products closes it under products.
 
-*True by definition.* Rank \#8331. MSC 37A25 (Ergodicity, mixing, rates of mixing). arXiv math.DS. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*True by definition.* Rank \#11112. MSC 37A25 (Ergodicity, mixing, rates of mixing). arXiv math.DS. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A probability-preserving map T is weakly mixing if it keeps every ergodic system ergodic. That is, T × R, with the product measure, is ergodic for every ergodic probability-preserving map R.
 
@@ -2053,7 +2053,7 @@
 
 **Remember:** The Gauss map h(x) = {1/x} preserves dx / ((1+x) ln 2), turning Khinchin's digit frequencies into Birkhoff averages.
 
-*True by definition.* Rank \#8356. MSC 37A44 (Relations between ergodic theory and number theory), 11K50. arXiv math.DS, math.NT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#8185. MSC 37A44 (Relations between ergodic theory and number theory), 11K50. arXiv math.DS, math.NT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The Gauss map h(x) = 1/x − ⌊1/x⌋ on (0, 1) shifts the regular continued-fraction digits of x. Its Gauss measure has explicit smooth density ρ(x) = 1 / ((1 + x) ln 2).
 
@@ -2072,7 +2072,7 @@
 
 **Remember:** With a unique invariant probability on a compact space, every orbit-average subsequence converges to that mean.
 
-*Rules out counterexamples.* Rank \#9207. MSC 37A30 (Ergodic theorems, spectral theory, Markov operators), 37A25. arXiv math.DS. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#4148. MSC 37A30 (Ergodic theorems, spectral theory, Markov operators), 37A25. arXiv math.DS. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A continuous map of a compact metric space is uniquely ergodic if exactly one Borel probability measure stays unchanged under the map.
 
@@ -2090,7 +2090,7 @@
 
 **Remember:** Defining strong mixing as ⟨Uⁿf, g⟩ → 0 on mean-zero L² makes it an immediate Koopman spectral invariant.
 
-*True by definition.* Rank \#9228. MSC 37A25 (Ergodicity, mixing, rates of mixing), 37A30. arXiv math.DS. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#11941. MSC 37A25 (Ergodicity, mixing, rates of mixing), 37A30. arXiv math.DS. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A probability-preserving map T is strongly mixing if μ(A ∩ T⁻ⁿB) tends to μ(A)μ(B) for all measurable sets A and B. With the Koopman operator U, which sends f to f∘T, this says ⟨Uⁿf, g⟩ tends to zero for all square-integrable f and g of mean zero.
 
@@ -2106,7 +2106,7 @@
 
 **Remember:** In a Bernoulli shift, shifting a finite cylinder far enough makes its coordinates independent of any other.
 
-*True by definition.* Rank \#9712. MSC 37A25 (Ergodicity, mixing, rates of mixing), 37A50. arXiv math.DS. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#8176. MSC 37A25 (Ergodicity, mixing, rates of mixing), 37A50. arXiv math.DS. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A Bernoulli shift moves each coordinate of a sequence one place, under the measure that makes all coordinates independent with the same distribution. So events that depend on disjoint sets of coordinates are exactly independent.
 
@@ -2122,7 +2122,7 @@
 
 **Remember:** A forward generator gives a.e. points distinct itinerary names, turning the transformation directly into a shift.
 
-*True by definition. Confidence: medium.* Rank \#9732. MSC 37A35 (Entropy and other invariants, isomorphism, classification in ergodic theory), 37B10. arXiv math.DS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition. Confidence: medium.* Rank \#11511. MSC 37A35 (Entropy and other invariants, isomorphism, classification in ergodic theory), 37B10. arXiv math.DS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A finite measurable partition Q is a forward generator for a map T when, on a set of full measure, distinct points have distinct symbolic names. The name of x lists which pieces contain x, Tx, T²x, and so on.
 
@@ -2138,7 +2138,7 @@
 
 **Remember:** Weak mixing means T × T is ergodic, forcing f(x)conj(f(y)) to be constant and ruling out eigenfunctions.
 
-*True by definition.* Rank \#10410. MSC 37A25 (Ergodicity, mixing, rates of mixing), 37A30. arXiv math.DS. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#12263. MSC 37A25 (Ergodicity, mixing, rates of mixing), 37A30. arXiv math.DS. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** An invertible probability-preserving map T is weakly mixing if its square T × T is ergodic, meaning every invariant set has measure 0 or 1. An eigenfunction of T is a nonzero square-integrable f with f∘T = λf for a complex number λ.
 
@@ -2154,7 +2154,7 @@
 
 **Remember:** Collecting maximal measurable wandering sets splits any nonsingular map into conservative and dissipative parts.
 
-*True by definition.* Rank \#12262. MSC 37A40 (Nonsingular (and infinite-measure preserving) transformations). arXiv math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#12814. MSC 37A40 (Nonsingular (and infinite-measure preserving) transformations). arXiv math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a nonsingular invertible map T (preserving null sets) on a σ-finite space (X, μ), a measurable set W is wandering if its iterates {Tⁿ(W)}<sub>n ∈ ℤ</sub> are pairwise disjoint. The dissipative part D is the maximal union of orbits of wandering sets, and the conservative part is C = X ∖ D.
 
@@ -2173,7 +2173,7 @@
 
 **Remember:** When cocycles differ by u ∘ T − u, adding u(x) directly conjugates their skew-product extensions.
 
-*True by definition.* Rank \#13084. MSC 37A20 (Algebraic ergodic theory, cocycles, orbit equivalence, ergodic equivalence relations). arXiv math.DS. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#11772. MSC 37A20 (Algebraic ergodic theory, cocycles, orbit equivalence, ergodic equivalence relations). arXiv math.DS. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A cocycle over a measure-preserving map T adds a measurable increment a(x), in a compact abelian group, each time the base point x advances. Increments a and b are cohomologous if b(x) − a(x) = u(Tx) − u(x) almost everywhere for some measurable group-valued u.
 
@@ -2189,7 +2189,7 @@
 
 **Remember:** Taking the supremum of cover growth over all finite open covers makes topological entropy conjugacy-invariant.
 
-*True by definition.* Rank \#1879. MSC 37B40 (Topological entropy), 54C70, 54H15. arXiv math.DS, math.GN. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1863. MSC 37B40 (Topological entropy), 54C70, 54H15. arXiv math.DS, math.GN. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a finite open cover C of a compact space X, H(C) is the logarithm of the fewest members of C that cover X. The topological entropy of a continuous map f of X is the supremum over all C of limₙ H(Cₙ)/n. Here Cₙ is the join of C, f⁻¹C, …, f⁻⁽ⁿ⁻¹⁾C, the cover by all intersections of one member from each.
 
@@ -2207,7 +2207,7 @@
 
 **Remember:** Allowing tiny ε-jumps defines chain recurrence, yielding a Lyapunov function strictly decreasing off it.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#2401. MSC 37B20 (Notions of recurrence and recurrent behavior in topological dynamical systems), 37B35. arXiv math.DS. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#7461. MSC 37B20 (Notions of recurrence and recurrent behavior in topological dynamical systems), 37B35. arXiv math.DS. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A point x of a flow is chain recurrent if, for every ε &gt; 0, it returns to itself when jumps shorter than ε are allowed. That is, there are points x = x₀, x₁, …, xₙ = x with n ≥ 1. For each i &lt; n, the orbit of xᵢ comes within ε of xᵢ₊₁ at some time t ≥ 1.
 
@@ -2225,7 +2225,7 @@
 
 **Remember:** Compactness turns any continuous shift-commuting map on a shift space into a finite-radius sliding block rule.
 
-*True by definition.* Rank \#4110. MSC 37B15 (Dynamical aspects of cellular automata), 37B10, 68Q80. arXiv math.DS, nlin.CG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#8217. MSC 37B15 (Dynamical aspects of cellular automata), 37B10, 68Q80. arXiv math.DS, nlin.CG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A sliding block code (cellular automaton) updates each lattice coordinate using a single local rule depending only on a finite window of neighboring symbols. A morphism of shift spaces is a continuous map commuting with the shift.
 
@@ -2244,7 +2244,7 @@
 
 **Remember:** Color-matched square Wang tiles are 2D shifts of finite type, letting Turing tapes prove emptiness undecidable (Berger).
 
-*Makes the theorem clean to state or prove.* Rank \#4129. MSC 37B51 (Multidimensional shifts of finite type), 03D35, 37B10. arXiv math.DS, cs.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#6116. MSC 37B51 (Multidimensional shifts of finite type), 03D35, 37B10. arXiv math.DS, cs.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Wang tileset is a finite set of unit squares with colored edges that must be placed on ℤ² without rotation so adjacent edges share the same color; valid tilings form a nearest-neighbor ℤ² shift of finite type.
 
@@ -2263,7 +2263,7 @@
 
 **Remember:** A binary sequence has factor complexity p(n) = n + 1 iff it codes an irrational circle rotation or square billiard line.
 
-*True by definition.* Rank \#6693. MSC 37B52 (Tiling dynamics), 37B10, 68R15. arXiv math.DS, math.CO. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#5080. MSC 37B52 (Tiling dynamics), 37B10, 68R15. arXiv math.DS, math.CO. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** For an infinite binary sequence w, its complexity function σ(n) counts distinct contiguous blocks of length n. The sequence w is Sturmian if σ(n) = n + 1 for every n ≥ 1, the lowest complexity possible for a non-eventually-periodic sequence.
 
@@ -2282,7 +2282,7 @@
 
 **Remember:** Keeping Inv(N) strictly inside the interior of compact N ensures small flow perturbations preserve N and its Conley index.
 
-*Rules out counterexamples.* Rank \#7548. MSC 37B30 (Index theory for dynamical systems, Morse-Conley indices), 37B35. arXiv math.DS. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#12242. MSC 37B30 (Index theory for dynamical systems, Morse-Conley indices), 37B35. arXiv math.DS. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A compact subset N of phase space is an isolating neighborhood for a flow if its maximal invariant subset Inv(N) = {x ∈ N : Φ<sub>t</sub>(x) ∈ N for all t ∈ ℝ} lies strictly in the interior of N. An invariant set S is isolated if S = Inv(N) for some isolating neighborhood N.
 
@@ -2301,7 +2301,7 @@
 
 **Remember:** Bounded gaps (syndetic returns) for every neighborhood characterize minimal orbit closures.
 
-*True by definition.* Rank \#8379. MSC 37B05 (Dynamical systems involving transformations and group actions with special properties (minimality, distality, proximality, expansivity, etc.)), 37B20. arXiv math.DS. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*True by definition.* Rank \#11398. MSC 37B05 (Dynamical systems involving transformations and group actions with special properties (minimality, distality, proximality, expansivity, etc.)), 37B20. arXiv math.DS. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A subset S ⊂ ℕ is syndetic if it has bounded gaps: finitely many backward shifts S − n cover ℕ. A point x of a topological dynamical system is uniformly recurrent if its return-time set {n : Tⁿx ∈ U} is syndetic for every neighborhood U of x.
 
@@ -2319,7 +2319,7 @@
 
 **Remember:** A Garden of Eden configuration exists iff a finite orphan pattern exists, making surjectivity equivalent to pre-injectivity.
 
-*Makes the theorem clean to state or prove.* Rank \#8398. MSC 37B15 (Dynamical aspects of cellular automata), 68Q80. arXiv math.DS, nlin.CG. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#5134. MSC 37B15 (Dynamical aspects of cellular automata), 68Q80. arXiv math.DS, nlin.CG. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A Garden of Eden of a cellular automaton is a configuration with no predecessor, and an orphan is a finite pattern with no predecessor regardless of surrounding cells. An automaton is pre-injective if distinct configurations agreeing outside a finite set have distinct images.
 
@@ -2338,7 +2338,7 @@
 
 **Remember:** Taking the inverse limit of z ↦ z² on S¹ turns a non-invertible circle map into a hyperbolic solenoid attractor.
 
-*True by definition.* Rank \#8422. MSC 37B45 (Continua theory in dynamics), 37D20, 54F15. arXiv math.DS, math.GN. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#8595. MSC 37B45 (Continua theory in dynamics), 37D20, 54F15. arXiv math.DS, math.GN. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The dyadic solenoid is the inverse limit of circles S¹ ← S¹ ← ⋯ under the doubling map z ↦ z², equivalently the intersection of nested solid tori each wrapped twice inside the previous one in ℝ³.
 
@@ -2357,7 +2357,7 @@
 
 **Remember:** Inflating prototiles and subdividing gives a nonnegative substitution matrix whose Perron eigenvector fixes tile frequencies.
 
-*True by definition.* Rank \#9251. MSC 37B52 (Tiling dynamics), 37B10, 52C23. arXiv math.DS, math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#6771. MSC 37B52 (Tiling dynamics), 37B10, 52C23. arXiv math.DS, math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A tile substitution consists of finitely many prototiles T<sub>1</sub>, …, T<sub>m</sub>, an expanding linear map Q, and a dissection of each inflated tile QT<sub>i</sub> into translated copies of the prototiles. Its substitution matrix M<sub>ij</sub> counts copies of T<sub>i</sub> inside QT<sub>j</sub>.
 
@@ -2376,7 +2376,7 @@
 
 **Remember:** Length-n walks in a graph shift sum entries of Aⁿ, making shift entropy the log spectral radius of A.
 
-*True by definition.* Rank \#9753. MSC 37B10 (Symbolic dynamics), 37B40. arXiv math.DS. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#12732. MSC 37B10 (Symbolic dynamics), 37B40. arXiv math.DS. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The vertex shift of a finite directed graph is the set of its bi-infinite walks, written as vertex sequences and moved one step left. The graph has at most one edge from each vertex to each vertex. The entropy of the shift is limₙ log Bₙ/n, where Bₙ counts the distinct length-n blocks, which are finite walks of the graph.
 
@@ -2392,7 +2392,7 @@
 
 **Remember:** Syndetic ε-almost-periods turn quasi-periodic orbits into compact-group translations with Fourier limits.
 
-*True by definition.* Rank \#9775. MSC 37B05 (Dynamical systems involving transformations and group actions with special properties (minimality, distality, proximality, expansivity, etc.)), 42A75. arXiv math.DS. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#11217. MSC 37B05 (Dynamical systems involving transformations and group actions with special properties (minimality, distality, proximality, expansivity, etc.)), 42A75. arXiv math.DS. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A continuous function f: ℝ → ℂ is Bohr almost periodic if for every ε &gt; 0 the set of ε-almost-periods {τ : sup<sub>t</sub> \|f(t + τ) − f(t)\| &lt; ε} is syndetic (relatively dense in ℝ).
 
@@ -2411,7 +2411,7 @@
 
 **Remember:** Grouping k-step open-cover names into one symbol for fᵏ immediately multiplies the orbit-count growth rate by k.
 
-*True by definition.* Rank \#9798. MSC 37B40 (Topological entropy). arXiv math.DS. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#10972. MSC 37B40 (Topological entropy). arXiv math.DS. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For a finite open cover C, an n-step name picks one member of C for each of the first n points of an orbit. The entropy of C is limₙ log N(n)/n, where N(n) is the fewest n-step names needed to cover every orbit. Topological entropy is the supremum of this entropy over all finite open covers.
 
@@ -2427,7 +2427,7 @@
 
 **Remember:** Pairing state space with a time or hull base turns a time-varying equation into a single autonomous skew-product flow.
 
-*Makes the theorem clean to state or prove.* Rank \#10423. MSC 37B55 (Topological dynamics of nonautonomous systems), 37C60. arXiv math.DS. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#12126. MSC 37B55 (Topological dynamics of nonautonomous systems), 37C60. arXiv math.DS. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A nonautonomous dynamical system is formulated on a fiber bundle Q → ℝ (or over a compact time-shift hull Ω of driving functions), where trajectories lift time-translation on the base into fiber evolution maps satisfying the cocycle law.
 
@@ -2446,7 +2446,7 @@
 
 **Remember:** Disjoint open basins sharing the exact same boundary put every outcome arbitrarily close to any boundary initial condition.
 
-*Rules out counterexamples.* Rank \#11431. MSC 37B45 (Continua theory in dynamics), 37D45, 54G15. arXiv math.DS, nlin.CD. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#6552. MSC 37B45 (Continua theory in dynamics), 37D45, 54G15. arXiv math.DS, nlin.CD. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Three or more disjoint nonempty open sets in a topological space have the Wada property (lakes of Wada) if every boundary point of one set belongs to the boundary of every other set.
 
@@ -2464,7 +2464,7 @@
 
 **Remember:** A word w synchronizes when allowed uw and wv force uwv; all long words synchronize iff the shift has finite type.
 
-*Rules out counterexamples.* Rank \#12013. MSC 37B10 (Symbolic dynamics). arXiv math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#12241. MSC 37B10 (Symbolic dynamics). arXiv math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An allowed word w of a shift space is synchronizing if whatever may precede w and whatever may follow w can occur together. That is, whenever uw and wv are allowed, so is uwv.
 
@@ -2480,7 +2480,7 @@
 
 **Remember:** A continuum that cannot split into two proper subcontinua models wildly folded chaotic attractors.
 
-*Makes the theorem clean to state or prove.* Rank \#12028. MSC 37B45 (Continua theory in dynamics), 54F15. arXiv math.DS, math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#10746. MSC 37B45 (Continua theory in dynamics), 54F15. arXiv math.DS, math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A continuum is a nonempty compact connected metric space. It is indecomposable if it cannot be written as the union of two proper subcontinua.
 
@@ -2499,7 +2499,7 @@
 
 **Remember:** Lifting continuous maps to backward-orbit sequences makes h∘g and g∘h conjugate by shifting histories one step.
 
-*True by definition. Confidence: medium.* Rank \#12623. MSC 37B02 (Dynamics in general topological spaces), 37C15, 54B35. arXiv math.DS. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition. Confidence: medium.* Rank \#11659. MSC 37B02 (Dynamics in general topological spaces), 37C15, 54B35. arXiv math.DS. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The natural extension of a continuous self-map f of a compact space X acts on backward orbits, the sequences (x₀, x₁, …) with f(xᵢ₊₁) = xᵢ, in the product topology. It applies f at the front and keeps the whole past: (x₀, x₁, …) ↦ (f(x₀), x₀, x₁, …).
 
@@ -2517,7 +2517,7 @@
 
 **Remember:** Factoring adjacency matrices as RS and SR turns a matrix swap into an explicit state-splitting conjugacy.
 
-*True by definition.* Rank \#12866. MSC 37B10 (Symbolic dynamics), 37C15. arXiv math.DS. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#12319. MSC 37B10 (Symbolic dynamics), 37C15. arXiv math.DS. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Two nonnegative integer matrices, read as graphs, are elementary strong shift equivalent if they are RS and SR for rectangular nonnegative integer matrices R and S. Read R as edges from one vertex set to a second and S as edges back, so RS and SR count two-step paths. Strong shift equivalence is a chain of such steps.
 
@@ -2535,7 +2535,7 @@
 
 **Remember:** Defining sofic shifts as sliding-block images of SFTs makes composition keep the class closed under factors.
 
-*True by definition.* Rank \#13087. MSC 37B10 (Symbolic dynamics), 68Q45. arXiv math.DS. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#12008. MSC 37B10 (Symbolic dynamics), 68Q45. arXiv math.DS. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A shift is sofic if a sliding block code maps a shift of finite type onto it. Here a shift of finite type is defined by a finite list of forbidden blocks, and a sliding block code is a continuous map that commutes with the shift.
 
@@ -2553,7 +2553,7 @@
 
 **Remember:** Uniform continuity between equivalent compact metrics transfers any orbit-separation constant ε₀ to another.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#13203. MSC 37B05 (Dynamical systems involving transformations and group actions with special properties (minimality, distality, proximality, expansivity, etc.)). arXiv math.DS. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples. Confidence: medium.* Rank \#13379. MSC 37B05 (Dynamical systems involving transformations and group actions with special properties (minimality, distality, proximality, expansivity, etc.)). arXiv math.DS. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A homeomorphism f of a metric space is expansive if one fixed distance ε₀ &gt; 0 separates every pair. Any two distinct points are moved at least ε₀ apart by some iterate fⁿ, forward or backward.
 
@@ -2569,7 +2569,7 @@
 
 **Remember:** Orbits of a C⁰-close map are pseudo-orbits of f, so shadowing plus expansivity yields a unique semiconjugacy.
 
-*Rules out counterexamples.* Rank \#13260. MSC 37B25 (Stability of topological dynamical systems), 37B65. arXiv math.DS. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#12794. MSC 37B25 (Stability of topological dynamical systems), 37B65. arXiv math.DS. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Shadowing for a homeomorphism f means that each ε &gt; 0 has a δ &gt; 0 with the following property. Every bi-infinite sequence with d(f(xᵢ), xᵢ₊₁) &lt; δ has a point y with d(fⁱ(y), xᵢ) &lt; ε for all integers i. Expansivity means that some c &gt; 0 lets an integer iterate of f move any two distinct points at least c apart.
 
@@ -2589,7 +2589,7 @@
 
 **Remember:** Asking nearby C¹ systems to stay topologically (not smoothly) orbit-equivalent lets robust systems exist in open sets.
 
-*Makes the theorem clean to state or prove.* Rank \#1458. MSC 37C20 (Generic properties, structural stability of dynamical systems), 37D20. arXiv math.DS. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#2798. MSC 37C20 (Generic properties, structural stability of dynamical systems), 37D20. arXiv math.DS. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A smooth dynamical system is structurally stable if every sufficiently C¹-close system is topologically conjugate (for maps) or topologically orbit-equivalent (for flows) to it via a homeomorphism.
 
@@ -2608,7 +2608,7 @@
 
 **Remember:** Factoring Φ(t) = P(t)e<sup>tB</sup> reduces periodic linear stability directly to monodromy eigenvalues of Φ(T).
 
-*Makes the theorem clean to state or prove.* Rank \#2423. MSC 37C27 (Periodic orbits of vector fields and flows), 34D20, 65P30. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#3414. MSC 37C27 (Periodic orbits of vector fields and flows), 34D20, 65P30. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a T-periodic linear ODE x′ = A(t)x with fundamental matrix Φ(t) (Φ(0) = I), the monodromy matrix is M = Φ(T) and its eigenvalues are the Floquet multipliers. Floquet's factorization writes Φ(t) = P(t)e<sup>tB</sup> with P(t + T) = P(t).
 
@@ -2627,7 +2627,7 @@
 
 **Remember:** The Lie bracket \[X, Y\] measures the infinitesimal failure of Φ<sub>t</sub><sup>X</sup> and Φ<sub>s</sub><sup>Y</sup> to commute, so \[X, Y\] = 0 iff the flows commute.
 
-*True by definition.* Rank \#2444. MSC 37C10 (Dynamics induced by flows and semiflows), 58A30. arXiv math.DS, math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#3735. MSC 37C10 (Dynamics induced by flows and semiflows), 58A30. arXiv math.DS, math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Lie bracket \[X, Y\] of two smooth vector fields X and Y is the Lie derivative of Y along the flow of X, acting on smooth functions by \[X, Y\](f) = X(Y(f)) − Y(X(f)).
 
@@ -2646,7 +2646,7 @@
 
 **Remember:** When a saddle's stable and unstable manifolds cross transversely, iterates fold an embedded Smale horseshoe.
 
-*Rules out counterexamples.* Rank \#3069. MSC 37C29 (Homoclinic and heteroclinic orbits for dynamical systems), 37D05, 34C37. arXiv math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#6544. MSC 37C29 (Homoclinic and heteroclinic orbits for dynamical systems), 37D05, 34C37. arXiv math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A homoclinic point q ≠ p of a hyperbolic fixed point p is an intersection of its stable and unstable manifolds Wˢ(p) ∩ Wᵘ(p). It is transverse if T<sub>q</sub> Wˢ(p) + T<sub>q</sub> Wᵘ(p) = T<sub>q</sub> M.
 
@@ -2665,7 +2665,7 @@
 
 **Remember:** Tangent spaces spanning TM at every crossing keep intersections smooth and persistent under perturbations.
 
-*Rules out counterexamples.* Rank \#3094. MSC 37C20 (Generic properties, structural stability of dynamical systems), 57R45. arXiv math.DS, math.DG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#6598. MSC 37C20 (Generic properties, structural stability of dynamical systems), 57R45. arXiv math.DS, math.DG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Two submanifolds A and B of a smooth manifold M intersect transversely if T<sub>p</sub> A + T<sub>p</sub> B = T<sub>p</sub> M at every point p ∈ A ∩ B.
 
@@ -2684,7 +2684,7 @@
 
 **Remember:** Variable-diameter covers weighted by (diam)<sup>s</sup> give a sharp dimension threshold for manifolds and fractals.
 
-*Makes the theorem clean to state or prove.* Rank \#3116. MSC 37C45 (Dimension theory of smooth dynamical systems), 28A78. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#415. MSC 37C45 (Dimension theory of smooth dynamical systems), 28A78. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The s-dimensional Hausdorff outer measure infimizes ∑ (diam U<sub>i</sub>)<sup>s</sup> over countable covers by sets of diameter at most δ, then lets δ → 0. The Hausdorff dimension dim<sub>H</sub>(S) is the unique threshold s where this measure jumps from ∞ to 0.
 
@@ -2703,7 +2703,7 @@
 
 **Remember:** Allowing ε-errors per step defines pseudo-orbits, which hyperbolic shadowing tracks with true orbits.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#4151. MSC 37C50 (Approximate trajectories (pseudotrajectories, shadowing, etc.) in smooth dynamics), 37B65. arXiv math.DS. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#8753. MSC 37C50 (Approximate trajectories (pseudotrajectories, shadowing, etc.) in smooth dynamics), 37B65. arXiv math.DS. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A two-sided ε-pseudo-orbit of a self-map f of a metric space is what a computer produces with an error below ε at each step. Formally, it is a sequence (xᵢ) over all integers i with d(f(xᵢ), xᵢ₊₁) &lt; ε.
 
@@ -2721,7 +2721,7 @@
 
 **Remember:** Matching oriented orbits without fixing time speed lets perturbed flows shift period yet stay equivalent.
 
-*Makes the theorem clean to state or prove.* Rank \#4173. MSC 37C15 (Topological and differentiable equivalence, conjugacy, moduli, classification of dynamical systems), 37C20, 37E35. arXiv math.DS. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#9574. MSC 37C15 (Topological and differentiable equivalence, conjugacy, moduli, classification of dynamical systems), 37C20, 37E35. arXiv math.DS. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Two flows are topologically equivalent when a homeomorphism carries the oriented orbits of one onto those of the other, without matching times. A vector field is structurally stable if the flow of every C¹-small perturbation is topologically equivalent to its own flow.
 
@@ -2739,7 +2739,7 @@
 
 **Remember:** Defining the transfer operator L as dual to Koopman pullback turns invariant densities into fixed points Lh = h.
 
-*True by definition.* Rank \#4188. MSC 37C30 (Functional analytic techniques in dynamical systems; zeta functions, (Ruelle-Frobenius) transfer operators, etc.), 37C40. arXiv math.DS. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#5911. MSC 37C30 (Functional analytic techniques in dynamical systems; zeta functions, (Ruelle-Frobenius) transfer operators, etc.), 37C40. arXiv math.DS. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Let T be a measurable map of a σ-finite measure space with measure m, such that preimages of null sets are null. The transfer Lh of an integrable function h is the density of the measure h·m after transport by T. It is the function, unique up to equality almost everywhere, with ∫ (Lh)g dm = ∫ h(g∘T) dm for every bounded measurable g.
 
@@ -2755,7 +2755,7 @@
 
 **Remember:** Integrating the perturbation along an unperturbed homoclinic loop gives its first-order splitting; simple zeros force chaos.
 
-*Makes the theorem clean to state or prove.* Rank \#5779. MSC 37C29 (Homoclinic and heteroclinic orbits for dynamical systems), 34C37, 37J30. arXiv math.DS, math.NA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#9568. MSC 37C29 (Homoclinic and heteroclinic orbits for dynamical systems), 34C37, 37J30. arXiv math.DS, math.NA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For a planar Hamiltonian system with a homoclinic orbit q<sub>0</sub>(t) subjected to a small time-periodic perturbation εg(x, t), the Melnikov function M(t<sub>0</sub>) = ∫<sub>−∞</sub><sup>∞</sup> f(q<sub>0</sub>(t)) ∧ g(q<sub>0</sub>(t), t + t<sub>0</sub>) dt measures the O(ε) signed separation between the perturbed stable and unstable manifolds.
 
@@ -2774,7 +2774,7 @@
 
 **Remember:** Expanding the Artin–Mazur zeta as ∏ (1 − zᵈ)⁻¹ over periodic orbits makes nonnegative integer coefficients immediate.
 
-*True by definition.* Rank \#6714. MSC 37C30 (Functional analytic techniques in dynamical systems; zeta functions, (Ruelle-Frobenius) transfer operators, etc.). arXiv math.DS. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#8492. MSC 37C30 (Functional analytic techniques in dynamical systems; zeta functions, (Ruelle-Frobenius) transfer operators, etc.). arXiv math.DS. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a map f of a set with finitely many points fixed by each iterate fⁿ, the Artin–Mazur zeta function is exp(∑ₙ≥₁ \|Fix(fⁿ)\|zⁿ/n). Its orbit product form is the product, over the periodic orbits, of 1/(1 − zᵈ), where d is the orbit length.
 
@@ -2792,7 +2792,7 @@
 
 **Remember:** A projection P splitting exponentially decaying forward and backward modes generalizes hyperbolicity.
 
-*Makes the theorem clean to state or prove.* Rank \#6738. MSC 37C60 (Nonautonomous smooth dynamical systems), 34D09, 37L45. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#6979. MSC 37C60 (Nonautonomous smooth dynamical systems), 34D09, 37L45. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A nonautonomous linear ODE x′ = A(t)x with fundamental matrix Φ(t) has an exponential dichotomy if there exist a projection P = P² and constants K, L, α, β &gt; 0 such that ‖Φ(t)PΦ(s)⁻¹‖ ≤ Ke<sup>−α(t−s)</sup> for t ≥ s and ‖Φ(t)(I − P)Φ(s)⁻¹‖ ≤ Le<sup>−β(s−t)</sup> for t ≤ s.
 
@@ -2811,7 +2811,7 @@
 
 **Remember:** When f(gx) = g f(x), any subgroup's fixed-point set Fix(H) is automatically invariant, stratifying dynamics by symmetry.
 
-*True by definition.* Rank \#6756. MSC 37C81 (Equivariant dynamical systems), 37G40. arXiv math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9892. MSC 37C81 (Equivariant dynamical systems), 37G40. arXiv math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A vector field f on a space with a group action G is G-equivariant if f(gx) = g · f(x) for all g ∈ G. For any subgroup H ≤ G, the fixed-point subspace is Fix(H) = {x : hx = x for all h ∈ H}.
 
@@ -2829,7 +2829,7 @@
 
 **Remember:** A Metzler matrix has nonnegative off-diagonals, making e<sup>tM</sup> entrywise nonnegative so flows preserve the orthant order.
 
-*True by definition.* Rank \#9272. MSC 37C65 (Monotone flows as dynamical systems), 34C12, 93C28. arXiv math.DS, math.OC. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8401. MSC 37C65 (Monotone flows as dynamical systems), 34C12, 93C28. arXiv math.DS, math.OC. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A real square matrix M is a Metzler matrix if all its off-diagonal entries are nonnegative (m<sub>ij</sub> ≥ 0 for i ≠ j). A nonlinear system x′ = f(x) is cooperative (monotone) if its Jacobian Df(x) is Metzler everywhere.
 
@@ -2848,7 +2848,7 @@
 
 **Remember:** Interpolating where cumulative Lyapunov exponents λ<sub>1</sub> + ⋯ + λ<sub>j</sub> cross zero bounds attractor dimension without box covers.
 
-*Makes the theorem clean to state or prove.* Rank \#9815. MSC 37C45 (Dimension theory of smooth dynamical systems), 37D25. arXiv math.DS, nlin.CD. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#12680. MSC 37C45 (Dimension theory of smooth dynamical systems), 37D25. arXiv math.DS, nlin.CD. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Ordering the Lyapunov exponents λ<sub>1</sub> ≥ λ<sub>2</sub> ≥ ⋯ ≥ λ<sub>n</sub> of an ergodic measure, let j be the largest index with ∑<sub>i=1</sub><sup>j</sup> λ<sub>i</sub> ≥ 0. The Kaplan–Yorke (Lyapunov) dimension is D<sub>KY</sub> = j + (∑<sub>i=1</sub><sup>j</sup> λ<sub>i</sub>) / \|λ<sub>j+1</sub>\|.
 
@@ -2867,7 +2867,7 @@
 
 **Remember:** An involution R with R ∘ Φ<sub>t</sub> = Φ<sub>−t</sub> ∘ R maps every attractor to a mirror repeller and forces symmetric periodic orbits.
 
-*True by definition.* Rank \#10442. MSC 37C79 (Symmetries and invariants of dynamical systems), 37C81. arXiv math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9269. MSC 37C79 (Symmetries and invariants of dynamical systems), 37C81. arXiv math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A flow Φ<sub>t</sub> (or diffeomorphism f) is time-reversible if there is a smooth involution R (R² = id) conjugating forward evolution to backward evolution: R ∘ Φ<sub>t</sub> = Φ<sub>−t</sub> ∘ R (or R ∘ f = f⁻¹ ∘ R).
 
@@ -2885,7 +2885,7 @@
 
 **Remember:** A smooth positive invariant volume forbids any open ball from shrinking into a smaller one, ruling out sinks.
 
-*Rules out counterexamples.* Rank \#10462. MSC 37C70 (Attractors and repellers of smooth dynamical systems and their topological structure), 37J60. arXiv math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#11463. MSC 37C70 (Attractors and repellers of smooth dynamical systems and their topological structure), 37J60. arXiv math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An invariant volume of a flow is a measure with a smooth positive density that gives each set and its image under the flow the same volume.
 
@@ -2903,7 +2903,7 @@
 
 **Remember:** Counting closed walks as tr(Aⁿ) turns the Artin–Mazur zeta function exp(∑ \|Fix(Tⁿ)\|zⁿ/n) into 1/det(I − zA).
 
-*True by definition.* Rank \#11802. MSC 37C30 (Functional analytic techniques in dynamical systems; zeta functions, (Ruelle-Frobenius) transfer operators, etc.), 37B10. arXiv math.DS. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#11515. MSC 37C30 (Functional analytic techniques in dynamical systems; zeta functions, (Ruelle-Frobenius) transfer operators, etc.), 37B10. arXiv math.DS. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Artin–Mazur zeta function of a map T is exp(∑ₙ≥₁ \|Fix(Tⁿ)\| zⁿ/n), where Fix(Tⁿ) is the finite set of points fixed by Tⁿ. An edge shift is the left shift on the two-sided walks in a finite directed graph.
 
@@ -2921,7 +2921,7 @@
 
 **Remember:** Because Koopman eigenfunctions satisfy u(Φ<sub>t</sub>(x)) = e<sup>λt</sup>u(x), multiplying them multiplies factors and adds exponents.
 
-*True by definition.* Rank \#12041. MSC 37C10 (Dynamics induced by flows and semiflows), 34C14. arXiv math.DS. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#11220. MSC 37C10 (Dynamics induced by flows and semiflows), 34C14. arXiv math.DS. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a flow Φ and a chosen space of scalar functions, a Koopman eigenfunction with exponent λ is a nonzero function u in that space whose value grows by the factor exp(λt) along every trajectory. That is, u(Φₜ(x)) = exp(λt)u(x) for every state x and time t.
 
@@ -2937,7 +2937,7 @@
 
 **Remember:** Replacing fixed-point counts with homology traces turns the Lefschetz zeta into a rational ratio of determinants.
 
-*True by definition.* Rank \#12270. MSC 37C25 (Fixed points and periodic points of dynamical systems; fixed-point index theory; local dynamics), 37C30, 55M20. arXiv math.DS, math.AT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#10190. MSC 37C25 (Fixed points and periodic points of dynamical systems; fixed-point index theory; local dynamics), 37C30, 55M20. arXiv math.DS, math.AT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Let f be a continuous self-map of a finite polyhedron, and let Mᵢ be the map that f induces on the rational homology group Hᵢ. The Lefschetz number L(f) is the alternating sum of the traces of the maps Mᵢ. The Lefschetz zeta function is exp(∑ₙ≥₁ L(fⁿ)tⁿ/n).
 
@@ -2953,7 +2953,7 @@
 
 **Remember:** Rational polygon angles generate a finite reflection group, gluing reflected copies into a translation surface.
 
-*True by definition.* Rank \#12279. MSC 37C83 (Dynamical systems with singularities (billiards, etc.)), 37E35, 32G15. arXiv math.DS. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#13034. MSC 37C83 (Dynamical systems with singularities (billiards, etc.)), 37E35, 32G15. arXiv math.DS. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A simply connected polygon is rational if each of its angles is a rational multiple of π. Then the reflections in its sides, with their translation parts removed, generate a finite dihedral group G. The unfolding of the polygon takes one copy of the polygon for each element of G and glues each side of each copy, by a translation, to the same side of the copy reflected in that side.
 
@@ -2973,7 +2973,7 @@
 
 **Remember:** Summing f over T-preimages with weights summing to 1 gives a transfer operator that is a left inverse of pullback.
 
-*True by definition.* Rank \#12632. MSC 37C30 (Functional analytic techniques in dynamical systems; zeta functions, (Ruelle-Frobenius) transfer operators, etc.), 37D35. arXiv math.DS. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#12086. MSC 37C30 (Functional analytic techniques in dynamical systems; zeta functions, (Ruelle-Frobenius) transfer operators, etc.), 37D35. arXiv math.DS. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A transfer operator for a map T sends a function f to a weighted sum of its values over the preimages of each point. It is normalized when the weights are nonnegative and add up to one at each point, so it averages f over each fiber.
 
@@ -2991,7 +2991,7 @@
 
 **Remember:** A uniform invariant splitting TM = Eˢ ⊕ Eᵘ makes Anosov diffeomorphisms C¹-open and structurally stable.
 
-*Makes the theorem clean to state or prove.* Rank \#707. MSC 37D20 (Uniformly hyperbolic systems (expanding, Anosov, Axiom A, etc.)), 37C20. arXiv math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#2914. MSC 37D20 (Uniformly hyperbolic systems (expanding, Anosov, Axiom A, etc.)), 37C20. arXiv math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A diffeomorphism f of a compact manifold M is Anosov if the tangent bundle splits continuously as TM = Eˢ ⊕ Eᵘ into Df-invariant subbundles with constants C &gt; 0 and 0 &lt; λ &lt; 1 such that ‖Dfⁿ v‖ ≤ Cλⁿ‖v‖ on Eˢ and ‖Df⁻ⁿ v‖ ≤ Cλⁿ‖v‖ on Eᵘ for all n ≥ 0.
 
@@ -3010,7 +3010,7 @@
 
 **Remember:** Defining Wˢ(p) by exponential convergence makes the graph transform contract to a smooth invariant manifold.
 
-*Makes the theorem clean to state or prove.* Rank \#907. MSC 37D10 (Invariant manifold theory for dynamical systems), 37D05. arXiv math.DS. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#4867. MSC 37D10 (Invariant manifold theory for dynamical systems), 37D05. arXiv math.DS. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a hyperbolic fixed point p of a diffeomorphism f (no Jacobian eigenvalue on the unit circle), the local stable manifold Wˢ<sub>loc</sub>(p) is the set of points whose forward iterates stay near p and converge to p; the local unstable manifold Wᵘ<sub>loc</sub>(p) does the same in backward time.
 
@@ -3029,7 +3029,7 @@
 
 **Remember:** Asymptotic log-norm growth rates of derivative cocycles yield an invariant Lyapunov filtration almost everywhere.
 
-*Makes the theorem clean to state or prove.* Rank \#1189. MSC 37D25 (Nonuniformly hyperbolic systems (Lyapunov exponents, Pesin theory, etc.)), 37H15. arXiv math.DS. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#4366. MSC 37D25 (Nonuniformly hyperbolic systems (Lyapunov exponents, Pesin theory, etc.)), 37H15. arXiv math.DS. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a measurable matrix cocycle A(n, x) = A(Tⁿ⁻¹x)⋯A(x) over a measure-preserving map T with log⁺‖A‖ ∈ L¹(μ), the Lyapunov exponent of a tangent vector v at x is λ(x, v) = lim<sub>n→∞</sub> (1/n) log‖A(n, x)v‖.
 
@@ -3048,7 +3048,7 @@
 
 **Remember:** Splitting T\_ΛM = Eˢ ⊕ Eᵘ uniformly on a subset Λ yields local shadowing and stability without global Anosov.
 
-*Makes the theorem clean to state or prove.* Rank \#1474. MSC 37D05 (Dynamical systems with hyperbolic orbits and sets), 37D20. arXiv math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#4084. MSC 37D05 (Dynamical systems with hyperbolic orbits and sets), 37D20. arXiv math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A compact invariant subset Λ of a diffeomorphism f is a hyperbolic set if T\_ΛM splits into Df-invariant subbundles Eˢ ⊕ Eᵘ with constants C &gt; 0 and 0 &lt; λ &lt; 1 such that ‖Dfⁿ\|<sub>Eˢ</sub>‖ ≤ Cλⁿ and ‖Df⁻ⁿ\|<sub>Eᵘ</sub>‖ ≤ Cλⁿ for all n ≥ 0.
 
@@ -3067,7 +3067,7 @@
 
 **Remember:** Maximizing metric entropy over invariant probabilities equals topological entropy, selecting equilibrium states.
 
-*Makes the theorem clean to state or prove.* Rank \#1897. MSC 37D35 (Thermodynamic formalism, variational principles, equilibrium states for dynamical systems), 37B40, 37A35. arXiv math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#3841. MSC 37D35 (Thermodynamic formalism, variational principles, equilibrium states for dynamical systems), 37B40, 37A35. arXiv math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a continuous self-map f of a compact metric space X, an invariant Borel probability measure μ is a measure of maximal entropy (or an equilibrium state for potential φ when maximizing h\_μ(f) + ∫ φ dμ) if it achieves the supremum over all f-invariant probabilities.
 
@@ -3086,7 +3086,7 @@
 
 **Remember:** Hyperbolic Ω(f) with dense periodic points splits Ω(f) into finitely many disjoint transitive basic sets.
 
-*Makes the theorem clean to state or prove.* Rank \#1914. MSC 37D20 (Uniformly hyperbolic systems (expanding, Anosov, Axiom A, etc.)), 37D05. arXiv math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#4737. MSC 37D20 (Uniformly hyperbolic systems (expanding, Anosov, Axiom A, etc.)), 37D05. arXiv math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A diffeomorphism f of a compact manifold satisfies Smale's Axiom A if its nonwandering set Ω(f) is a compact hyperbolic set and the periodic points of f are dense in Ω(f).
 
@@ -3105,7 +3105,7 @@
 
 **Remember:** Counting signed gradient orbits between consecutive-index critical points of a Morse–Smale flow recovers singular homology.
 
-*Makes the theorem clean to state or prove.* Rank \#1929. MSC 37D15 (Morse-Smale systems), 58E05. arXiv math.DS, math.GT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#4146. MSC 37D15 (Morse-Smale systems), 58E05. arXiv math.DS, math.GT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a Morse function f on a closed Riemannian manifold M whose negative gradient flow is Morse–Smale (stable and unstable manifolds of critical points meet transversely), the Morse complex is generated by critical points graded by Morse index, with boundary counting index-difference-1 connecting trajectories.
 
@@ -3124,7 +3124,7 @@
 
 **Remember:** A saddle equilibrium embedded in a hyperbolic butterfly flow yields a singular-hyperbolic attractor surviving perturbations.
 
-*Makes the theorem clean to state or prove.* Rank \#1945. MSC 37D45 (Strange attractors, chaotic dynamics of systems with hyperbolic behavior), 37C70. arXiv math.DS, nlin.CD. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#4009. MSC 37D45 (Strange attractors, chaotic dynamics of systems with hyperbolic behavior), 37C70. arXiv math.DS, nlin.CD. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Lorenz system is the 3D quadratic ODE x′ = σ(y − x), y′ = x(ρ − z) − y, z′ = xy − βz (classically σ = 10, ρ = 28, β = 8/3). Its geometric attractor contains a saddle equilibrium at the origin accumulated by chaotic trajectories.
 
@@ -3143,7 +3143,7 @@
 
 **Remember:** Markov rectangles whose stable slices map in and unstable slices cross over give hyperbolic sets SFT coding.
 
-*Makes the theorem clean to state or prove.* Rank \#2460. MSC 37D20 (Uniformly hyperbolic systems (expanding, Anosov, Axiom A, etc.)), 37B10. arXiv math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#5648. MSC 37D20 (Uniformly hyperbolic systems (expanding, Anosov, Axiom A, etc.)), 37B10. arXiv math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Markov partition of a hyperbolic set is a finite cover by closed rectangles with disjoint relative interiors, under conditions that we omit. Let the map f send an interior point x of a rectangle R into the interior of a rectangle S. Then f maps the stable slice of R through x into that of S, and the unstable slice over the whole unstable slice of S.
 
@@ -3163,7 +3163,7 @@
 
 **Remember:** On negatively curved surfaces, horocycles give an Anosov splitting, making the geodesic flow ergodic.
 
-*True by definition.* Rank \#3139. MSC 37D40 (Dynamical systems of geometric origin and hyperbolicity (geodesic and horocycle flows, etc.)), 37A25. arXiv math.DS, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#367. MSC 37D40 (Dynamical systems of geometric origin and hyperbolicity (geodesic and horocycle flows, etc.)), 37A25. arXiv math.DS, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The geodesic flow gₜ on the unit tangent bundle T¹M of a Riemannian manifold moves each unit vector along its unit-speed geodesic for time t. On a hyperbolic surface Γ∖PSL(2, ℝ), gₜ is right translation by diag(e<sup>t/2</sup>, e<sup>−t/2</sup>), while upper and lower unipotent subgroups sweep out stable and unstable horocycles.
 
@@ -3182,7 +3182,7 @@
 
 **Remember:** A primitive transition matrix has leading eigenvalue λ, giving shift entropy log λ and the Parry measure.
 
-*True by definition.* Rank \#4208. MSC 37D20 (Uniformly hyperbolic systems (expanding, Anosov, Axiom A, etc.)), 37B10, 15B48. arXiv math.DS. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#6467. MSC 37D20 (Uniformly hyperbolic systems (expanding, Anosov, Axiom A, etc.)), 37B10, 15B48. arXiv math.DS. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A nonnegative square matrix A is primitive if some power Aᵏ has strictly positive entries. Its Perron–Frobenius eigenvalue λ &gt; 0 is its unique eigenvalue of largest modulus, with strictly positive left and right eigenvectors.
 
@@ -3201,7 +3201,7 @@
 
 **Remember:** Folding the plane via (x, y) ↦ (1 − ax² + y, bx) contracts area by \|b\| and yields Benedicks–Carleson strange attractors.
 
-*Makes the theorem clean to state or prove.* Rank \#4231. MSC 37D45 (Strange attractors, chaotic dynamics of systems with hyperbolic behavior), 37D25. arXiv math.DS, nlin.CD. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#3886. MSC 37D45 (Strange attractors, chaotic dynamics of systems with hyperbolic behavior), 37D25. arXiv math.DS, nlin.CD. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Hénon map on ℝ² is H<sub>a,b</sub>(x, y) = (1 − ax² + y, bx), an invertible polynomial diffeomorphism with constant Jacobian determinant −b (classically a = 1.4, b = 0.3).
 
@@ -3220,7 +3220,7 @@
 
 **Remember:** Flowing at unit speed along curves orthogonal to parallel geodesics gives a minimal, uniquely ergodic flow.
 
-*True by definition.* Rank \#4921. MSC 37D40 (Dynamical systems of geometric origin and hyperbolicity (geodesic and horocycle flows, etc.)), 37A17. arXiv math.DS, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6603. MSC 37D40 (Dynamical systems of geometric origin and hyperbolicity (geodesic and horocycle flows, etc.)), 37A17. arXiv math.DS, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A horocycle in the hyperbolic plane is a curve of constant geodesic curvature 1 orthogonal to a family of asymptotic geodesics converging to one boundary point. On a compact hyperbolic surface, the horocycle flow moves unit vectors at unit speed along their horocycles.
 
@@ -3239,7 +3239,7 @@
 
 **Remember:** Finitely many hyperbolic limit orbits with transverse intersections make Morse–Smale flows structurally stable.
 
-*Rules out counterexamples.* Rank \#9839. MSC 37D15 (Morse-Smale systems), 37C20, 37E35. arXiv math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#12380. MSC 37D15 (Morse-Smale systems), 37C20, 37E35. arXiv math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A smooth flow on a closed manifold is Morse–Smale if two conditions hold. Its nonwandering set consists of finitely many hyperbolic equilibria and periodic orbits, and their stable and unstable manifolds meet transversely. Transversely means that at every intersection point the two tangent spaces together span the tangent space of the manifold.
 
@@ -3257,7 +3257,7 @@
 
 **Remember:** Every compact surface homeomorphism is isotopic to a periodic, curve-preserving reducible, or pseudo-Anosov canonical map.
 
-*Makes the theorem clean to state or prove.* Rank \#722. MSC 37E30 (Dynamical systems involving homeomorphisms and diffeomorphisms of planes and surfaces), 57K20. arXiv math.DS, math.GT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#3400. MSC 37E30 (Dynamical systems involving homeomorphisms and diffeomorphisms of planes and surfaces), 57K20. arXiv math.DS, math.GT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A homeomorphism g of a compact orientable surface S is periodic if gⁿ = id for some n ≥ 1, reducible if it preserves a nonempty finite collection of disjoint essential simple closed curves, and pseudo-Anosov if it stretches and contracts a transverse pair of singular measured foliations.
 
@@ -3276,7 +3276,7 @@
 
 **Remember:** Parameter gaps shrink by δ ≈ 4.6692 in every quadratic cascade, fixed by a universal doubling fixed point.
 
-*Makes the theorem clean to state or prove.* Rank \#1493. MSC 37E20 (Universality and renormalization of dynamical systems), 37G15, 37F25. arXiv math.DS, nlin.CD. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#2702. MSC 37E20 (Universality and renormalization of dynamical systems), 37G15, 37F25. arXiv math.DS, nlin.CD. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In a one-parameter family of unimodal maps undergoing successive period-doubling bifurcations at parameters a<sub>1</sub>, a<sub>2</sub>, …, the first Feigenbaum constant is the limiting ratio δ = lim<sub>n→∞</sub> (a<sub>n−1</sub> − a<sub>n−2</sub>) / (a<sub>n</sub> − a<sub>n−1</sub>) ≈ 4.6692016, while α ≈ 2.5029078 gives the spatial rescaling ratio near the critical point.
 
@@ -3295,7 +3295,7 @@
 
 **Remember:** Stretching transverse measured foliations by λ &gt; 1 and λ⁻¹ gives a canonical surface map minimizing entropy at log λ.
 
-*Makes the theorem clean to state or prove.* Rank \#1511. MSC 37E30 (Dynamical systems involving homeomorphisms and diffeomorphisms of planes and surfaces), 37B40, 57K20. arXiv math.DS, math.GT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#2809. MSC 37E30 (Dynamical systems involving homeomorphisms and diffeomorphisms of planes and surfaces), 37B40, 57K20. arXiv math.DS, math.GT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A homeomorphism f of a closed surface S is pseudo-Anosov if it preserves two transverse singular measured foliations Fˢ and Fᵘ, scaling their transverse measures by 1/λ and λ for a dilatation λ &gt; 1.
 
@@ -3314,7 +3314,7 @@
 
 **Remember:** Sf &lt; 0 persists under all iterates, forbidding local minima of \|Dfⁿ\| so every attracting cycle traps a critical point.
 
-*Rules out counterexamples.* Rank \#2473. MSC 37E05 (Dynamical systems involving maps of the interval), 37E15, 39A28. arXiv math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#3861. MSC 37E05 (Dynamical systems involving maps of the interval), 37E15, 39A28. arXiv math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Schwarzian derivative of a C³ real map f is (Sf)(x) = f‴(x)/f′(x) − (3/2)(f″(x)/f′(x))². It satisfies the chain rule S(f ∘ g) = ((Sf) ∘ g)(g′)² + Sg.
 
@@ -3333,7 +3333,7 @@
 
 **Remember:** Signed itineraries of turning points form a kneading power series D(t) whose smallest positive root r gives entropy log(1/r).
 
-*Makes the theorem clean to state or prove.* Rank \#3155. MSC 37E05 (Dynamical systems involving maps of the interval), 37B40, 37E15. arXiv math.DS. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#7660. MSC 37E05 (Dynamical systems involving maps of the interval), 37B40, 37E15. arXiv math.DS. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a piecewise monotone interval map f, the kneading sequence records which monotone laps the orbit of each turning point visits, with signs tracking orientation reversal. Assembling these signs yields the kneading determinant power series D(t).
 
@@ -3351,7 +3351,7 @@
 
 **Remember:** Shearing an annulus around a simple curve by one turn generates all mapping classes and builds pseudo-Anosovs.
 
-*True by definition.* Rank \#3174. MSC 37E30 (Dynamical systems involving homeomorphisms and diffeomorphisms of planes and surfaces), 57K20. arXiv math.DS, math.GT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#2557. MSC 37E30 (Dynamical systems involving homeomorphisms and diffeomorphisms of planes and surfaces), 57K20. arXiv math.DS, math.GT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Dehn twist about a simple closed curve c on an orientable surface S is the homeomorphism supported on an annular neighborhood A ≅ S¹ × \[0, 1\] of c given by (e<sup>iθ</sup>, t) ↦ (e<sup>i(θ+2πt)</sup>, t) and equal to the identity outside A.
 
@@ -3370,7 +3370,7 @@
 
 **Remember:** Writing q = f(z) dz² gives flat coordinates w = ∫ √q whose horizontal and vertical lines are transverse measured foliations.
 
-*Makes the theorem clean to state or prove.* Rank \#4942. MSC 37E35 (Flows on surfaces), 30F30, 32G15. arXiv math.DS, math.GT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#1766. MSC 37E35 (Flows on surfaces), 30F30, 32G15. arXiv math.DS, math.GT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A holomorphic quadratic differential q on a Riemann surface is a holomorphic section of the symmetric square of the cotangent bundle, written locally as f(z) dz ⊗ dz. Away from zeros, natural coordinates w = ∫ √q make q = dw².
 
@@ -3389,7 +3389,7 @@
 
 **Remember:** Cutting \[0, 1) and permuting pieces by translation preserves length and models surface-flow return maps.
 
-*Makes the theorem clean to state or prove.* Rank \#5800. MSC 37E05 (Dynamical systems involving maps of the interval), 37E35, 37A05. arXiv math.DS. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#10950. MSC 37E05 (Dynamical systems involving maps of the interval), 37E35, 37A05. arXiv math.DS. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** An interval exchange transformation (IET) partitions \[0, 1) into finitely many subintervals of lengths λ<sub>1</sub>, …, λ<sub>n</sub> and rearranges them rigidly by pure translations according to a permutation π.
 
@@ -3408,7 +3408,7 @@
 
 **Remember:** Grouping fixed points joined by paths with f(c) ≃ c separates essential classes that cannot cancel under any homotopy.
 
-*Makes the theorem clean to state or prove.* Rank \#6775. MSC 37E15 (Combinatorial dynamics (types of periodic orbits)), 55M20, 37C25. arXiv math.DS, math.AT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#8291. MSC 37E15 (Combinatorial dynamics (types of periodic orbits)), 55M20, 37C25. arXiv math.DS, math.AT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Two fixed points x, y of a self-map f: X → X lie in the same Nielsen class if there is a path c from x to y such that f(c) is homotopic to c relative to endpoints. The Nielsen number N(f) counts essential classes—those with nonzero fixed-point index.
 
@@ -3426,7 +3426,7 @@
 
 **Remember:** Landing the critical point on an unstable cycle keeps returns away from 0, yielding a smooth invariant measure.
 
-*Rules out counterexamples.* Rank \#8440. MSC 37E05 (Dynamical systems involving maps of the interval), 37C40. arXiv math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#10810. MSC 37E05 (Dynamical systems involving maps of the interval), 37C40. arXiv math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A parameter of a unimodal interval map (such as the quadratic family x ↦ rx(1 − x)) is a Misiurewicz point if the critical point is strictly preperiodic—it lands on a repelling periodic cycle after finitely many steps without being periodic itself.
 
@@ -3444,7 +3444,7 @@
 
 **Remember:** Persistent hyperbolic cycles widen each rational rotation number p/q into an open mode-locked Arnold tongue.
 
-*Makes the theorem clean to state or prove.* Rank \#8469. MSC 37E10 (Dynamical systems involving maps of the circle), 37E45, 70K30. arXiv math.DS, nlin.CD. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#5317. MSC 37E10 (Dynamical systems involving maps of the circle), 37E45, 70K30. arXiv math.DS, nlin.CD. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** For the two-parameter standard circle map θ<sub>n+1</sub> = θ<sub>n</sub> + Ω − (K/2π) sin(2πθ<sub>n</sub>) mod 1, the p/q Arnold tongue is the set of parameters (Ω, K) where the rotation number equals the rational p/q.
 
@@ -3462,7 +3462,7 @@
 
 **Remember:** Bounded variation of log f′ on the circle controls distortion, ruling out wandering intervals (Denjoy).
 
-*Rules out counterexamples.* Rank \#9859. MSC 37E45 (Rotation numbers and vectors), 37E10. arXiv math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#11555. MSC 37E45 (Rotation numbers and vectors), 37E10. arXiv math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A circle diffeomorphism f has derivative of bounded variation when the total change of f′ is bounded. That is, over every finite ordered partition of the circle, the sum of \|f′(xᵢ₊₁) − f′(xᵢ)\| stays below one bound.
 
@@ -3480,7 +3480,7 @@
 
 **Remember:** Charts overlapping only by translations z ↦ z + c preserve every angle, giving straight directional flows.
 
-*True by definition.* Rank \#12054. MSC 37E35 (Flows on surfaces), 30F30, 57M50. arXiv math.DS, math.GT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#12213. MSC 37E35 (Flows on surfaces), 30F30, 57M50. arXiv math.DS, math.GT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A translation surface is a closed surface with finitely many cone points and, away from them, charts to the plane whose changes of charts are translations z ↦ z + c. A general flat surface with cone points only has changes of charts that are a rotation followed by a translation.
 
@@ -3498,7 +3498,7 @@
 
 **Remember:** Defining the Fatou set by Montel normality makes the Julia set invariant and equal to the repelling-cycle closure.
 
-*Makes the theorem clean to state or prove.* Rank \#919. MSC 37F10 (Dynamics of complex polynomials, rational maps, entire and meromorphic functions; Fatou and Julia sets). arXiv math.DS, math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#2966. MSC 37F10 (Dynamics of complex polynomials, rational maps, entire and meromorphic functions; Fatou and Julia sets). arXiv math.DS, math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a rational map f : ℙ¹(ℂ) → ℙ¹(ℂ) of degree d ≥ 2, the Fatou set F(f) is the largest open set where the iterates {fⁿ} form a normal family (every sequence has a locally uniformly convergent subsequence). Its complement J(f) = ℙ¹(ℂ) ∖ F(f) is the Julia set.
 
@@ -3517,7 +3517,7 @@
 
 **Remember:** Quotienting marked structures by identity-isotopic maps removes orbifold points to give a ℂ<sup>3g−3</sup> ball.
 
-*True by definition.* Rank \#927. MSC 37F34 (Teichmüller theory; moduli spaces of holomorphic dynamical systems), 32G15, 58D29. arXiv math.GT, math.CV. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#473. MSC 37F34 (Teichmüller theory; moduli spaces of holomorphic dynamical systems), 32G15, 58D29. arXiv math.GT, math.CV. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Teichmüller space T(S) of a closed oriented surface S of genus g ≥ 2 is the space of marked complex (or hyperbolic) structures on S modulo homeomorphisms isotopic to the identity.
 
@@ -3535,7 +3535,7 @@
 
 **Remember:** Any Beltrami field with ‖μ‖<sub>∞</sub> &lt; 1 integrates uniquely, turning invariant ellipse fields into holomorphic maps.
 
-*True by definition.* Rank \#1202. MSC 37F31 (Quasiconformal methods in holomorphic dynamics; quasiconformal dynamics), 30C62. arXiv math.CV, math.DS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4797. MSC 37F31 (Quasiconformal methods in holomorphic dynamics; quasiconformal dynamics), 30C62. arXiv math.CV, math.DS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Beltrami equation ∂w/∂z̄ = μ(z) ∂w/∂z prescribes an infinitesimal ellipse field on ℂ via a measurable complex function μ with essential supremum ‖μ‖<sub>∞</sub> &lt; 1.
 
@@ -3553,7 +3553,7 @@
 
 **Remember:** Evaluating z² + c's conjugacy to z² at c maps the Mandelbrot exterior onto the unit disk's exterior.
 
-*True by definition.* Rank \#3191. MSC 37F46 (Bifurcations; parameter spaces in holomorphic dynamics; the Mandelbrot and Multibrot sets), 37F10. arXiv math.DS, math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1979. MSC 37F46 (Bifurcations; parameter spaces in holomorphic dynamics; the Mandelbrot and Multibrot sets), 37F10. arXiv math.DS, math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For f<sub>c</sub>(z) = z<sup>2</sup> + c, the Böttcher coordinate Φ<sub>c</sub> is the holomorphic function near ∞ with Φ<sub>c</sub>(f<sub>c</sub>(z)) = Φ<sub>c</sub>(z)<sup>2</sup> and Φ<sub>c</sub>(z)/z → 1. It extends to every point that escapes to ∞ faster than the critical point 0, and the critical value c is such a point when c lies outside the Mandelbrot set M, the set of c for which the orbit of 0 stays bounded. For c outside M, Douady and Hubbard define Φ<sub>M</sub>(c) = Φ<sub>c</sub>(c), the Böttcher coordinate of the point c in its own dynamical plane.
 
@@ -3571,7 +3571,7 @@
 
 **Remember:** Solving Schröder's equation Ψ(f(z)) = λΨ(z) linearizes any fixed point with 0 &lt; \|λ\| ≠ 1 to z ↦ λz.
 
-*True by definition.* Rank \#3207. MSC 37F50 (Small divisors, rotation domains and linearization in holomorphic dynamics), 30D05, 65Q20. arXiv math.DS, math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#2832. MSC 37F50 (Small divisors, rotation domains and linearization in holomorphic dynamics), 30D05, 65Q20. arXiv math.DS, math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Given a holomorphic germ f with fixed point a and multiplier λ = f'(a), Schröder's functional equation asks for a local biholomorphism Ψ with Ψ(a) = 0 satisfying Ψ(f(z)) = λ Ψ(z).
 
@@ -3589,7 +3589,7 @@
 
 **Remember:** Schwarz–Pick contraction splits periodic rational Fatou components into four exact dynamical models.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#3221. MSC 37F10 (Dynamics of complex polynomials, rational maps, entire and meromorphic functions; Fatou and Julia sets), 30D05. arXiv math.DS, math.CV. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#6098. MSC 37F10 (Dynamics of complex polynomials, rational maps, entire and meromorphic functions; Fatou and Julia sets), 30D05. arXiv math.DS, math.CV. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Fatou component of a rational map f on the Riemann sphere is a connected component of its Fatou set, the maximal open set where the iterates {f<sup>n}</sup> form a normal family. A component U is periodic if f<sup>p</sup>(U) = U for some p ≥ 1.
 
@@ -3607,7 +3607,7 @@
 
 **Remember:** Bounding circle-to-ellipse distortion by K enables flexible surgery while preserving compactness.
 
-*Makes the theorem clean to state or prove.* Rank \#3236. MSC 37F31 (Quasiconformal methods in holomorphic dynamics; quasiconformal dynamics), 30C62. arXiv math.CV, math.DS. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#7540. MSC 37F31 (Quasiconformal methods in holomorphic dynamics; quasiconformal dynamics), 30C62. arXiv math.CV, math.DS. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A K-quasiconformal mapping is an orientation-preserving homeomorphism of plane domains with locally square-integrable distributional derivatives whose Beltrami coefficient μ = ∂̄f / ∂f satisfies ‖μ‖<sub>∞</sub> ≤ (K − 1)/(K + 1) &lt; 1.
 
@@ -3625,7 +3625,7 @@
 
 **Remember:** Presenting a hyperbolic surface as ℍ²/Γ turns geodesic flow into diagonal PSL(2, ℝ) multiplication.
 
-*True by definition.* Rank \#3256. MSC 37F32 (Fuchsian and Kleinian groups as dynamical systems), 30F35, 37D40. arXiv math.DS, math.GT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#1642. MSC 37F32 (Fuchsian and Kleinian groups as dynamical systems), 30F35, 37D40. arXiv math.DS, math.GT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Fuchsian group is a discrete subgroup Γ ⊂ PSL(2, ℝ) acting by orientation-preserving isometries on the hyperbolic plane ℍ² (or unit disk). When torsion-free, the quotient S = ℍ²/Γ is a complete hyperbolic Riemann surface.
 
@@ -3643,7 +3643,7 @@
 
 **Remember:** Böttcher preimages of rays from ∞ turn Julia-set topology into angle-doubling combinatorics on S¹.
 
-*Makes the theorem clean to state or prove.* Rank \#4245. MSC 37F20 (Combinatorics and topology in relation with holomorphic dynamical systems), 37F46. arXiv math.DS, math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#8069. MSC 37F20 (Combinatorics and topology in relation with holomorphic dynamical systems), 37F46. arXiv math.DS, math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a degree-d polynomial with connected Julia set, the external ray R(θ) of angle θ ∈ ℝ/ℤ is the preimage under the Böttcher isomorphism φ: ℂ \\ K(f) → ℂ \\ D̄ of the radial line {r e<sup>2πiθ</sup> : r &gt; 1}.
 
@@ -3661,7 +3661,7 @@
 
 **Remember:** A discrete PSL(2, ℂ) subgroup splits ℂ̂ into limit set and discontinuity domain, mirroring J and F.
 
-*True by definition.* Rank \#4264. MSC 37F32 (Fuchsian and Kleinian groups as dynamical systems), 30F40. arXiv math.GT, math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#2968. MSC 37F32 (Fuchsian and Kleinian groups as dynamical systems), 30F40. arXiv math.GT, math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Kleinian group is a discrete subgroup Γ ⊂ PSL(2, ℂ) acting by Möbius transformations on the Riemann sphere ℂ̂ and by orientation-preserving isometries on hyperbolic 3-space ℍ³. Its domain of discontinuity Ω(Γ) is the largest open set where Γ acts properly discontinuously, and its complement Λ(Γ) is the limit set.
 
@@ -3679,7 +3679,7 @@
 
 **Remember:** Each attracting or parabolic basin traps a critical orbit, capping non-repelling cycles at 2d − 2.
 
-*True by definition. Confidence: medium.* Rank \#5820. MSC 37F12 (Critical orbits for holomorphic dynamical systems), 37F10. arXiv math.DS, math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition. Confidence: medium.* Rank \#8387. MSC 37F12 (Critical orbits for holomorphic dynamical systems), 37F10. arXiv math.DS, math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The postcritical set of a rational map f of degree d ≥ 2 is the closure of the forward orbits of all critical points where f'(z) = 0. By Riemann–Hurwitz, f has at most 2d − 2 distinct critical points on the Riemann sphere.
 
@@ -3697,7 +3697,7 @@
 
 **Remember:** Keeping the postcritical closure off J(f) makes a rational map uniformly expanding in hyperbolic metric.
 
-*True by definition. Confidence: medium.* Rank \#6800. MSC 37F15 (Expanding holomorphic maps; hyperbolicity; structural stability of holomorphic dynamical systems), 37D05. arXiv math.DS, math.CV. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition. Confidence: medium.* Rank \#9544. MSC 37F15 (Expanding holomorphic maps; hyperbolicity; structural stability of holomorphic dynamical systems), 37D05. arXiv math.DS, math.CV. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A rational map f of degree d ≥ 2 is hyperbolic if its Julia set J(f) is a hyperbolic expanding set: equivalently, every critical orbit converges to an attracting periodic cycle, so the postcritical closure P(f) is disjoint from J(f).
 
@@ -3715,7 +3715,7 @@
 
 **Remember:** Non-elementary discreteness forces \|tr(A)²−4\| + \|tr(\[A,B\])−2\| ≥ 1, keeping algebraic limits discrete.
 
-*Rules out counterexamples.* Rank \#9297. MSC 37F40 (Geometric limits in holomorphic dynamics), 37F32. arXiv math.GT, math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#11620. MSC 37F40 (Geometric limits in holomorphic dynamics), 37F32. arXiv math.GT, math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A two-generator subgroup ⟨A, B⟩ ⊂ SL(2, ℂ) is non-elementary if it has no finite orbit in ℍ³ ∪ ℂ̂. Jørgensen's inequality tests discreteness through the continuous trace quantity \|tr(A)² − 4\| + \|tr(ABA⁻¹B⁻¹) − 2\|.
 
@@ -3733,7 +3733,7 @@
 
 **Remember:** Putting the critical point on a repelling cycle forbids attracting basins, making K(f<sub>c</sub>) a dendrite.
 
-*Rules out counterexamples.* Rank \#10479. MSC 37F12 (Critical orbits for holomorphic dynamical systems), 37F46. arXiv math.DS, math.CV. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#12436. MSC 37F12 (Critical orbits for holomorphic dynamical systems), 37F46. arXiv math.DS, math.CV. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Misiurewicz point is a parameter c in the Mandelbrot (or Multibrot) set for which the unique finite critical point 0 is strictly preperiodic: it lands on a periodic cycle after finitely many iterates without being periodic itself.
 
@@ -3751,7 +3751,7 @@
 
 **Remember:** Sliding a transverse disk around leaf loops encodes holomorphic foliation dynamics as a 1D germ group.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10503. MSC 37F75 (Dynamical aspects of holomorphic foliations and vector fields), 32S65. arXiv math.DS, math.CV. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#7921. MSC 37F75 (Dynamical aspects of holomorphic foliations and vector fields), 32S65. arXiv math.DS, math.CV. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a codimension-1 holomorphic foliation on a complex manifold, the holonomy of a leaf L is the homomorphism from π₁(L) to the group Diff(ℂ, 0) of biholomorphic germs of a transverse disk obtained by lifting loops in L to nearby leaves.
 
@@ -3769,7 +3769,7 @@
 
 **Remember:** The quasiconformal image of a circle characterizes every quadratic Julia set in the main cardioid.
 
-*True by definition.* Rank \#11026. MSC 37F31 (Quasiconformal methods in holomorphic dynamics; quasiconformal dynamics), 37F15. arXiv math.DS, math.CV. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#10862. MSC 37F31 (Quasiconformal methods in holomorphic dynamics; quasiconformal dynamics), 37F15. arXiv math.DS, math.CV. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A quasicircle is a Jordan curve in the Riemann sphere that is the image of the unit circle under a quasiconformal homeomorphism of the sphere onto itself; equivalently (Ahlfors's three-point criterion), arcs between close points have bounded diameter ratio.
 
@@ -3787,7 +3787,7 @@
 
 **Remember:** A Herman ring conjugates to an irrational annulus rotation, ruled out for polynomials by maximum modulus.
 
-*True by definition.* Rank \#11449. MSC 37F10 (Dynamics of complex polynomials, rational maps, entire and meromorphic functions; Fatou and Julia sets), 37F50. arXiv math.DS, math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#10383. MSC 37F10 (Dynamics of complex polynomials, rational maps, entire and meromorphic functions; Fatou and Julia sets), 37F50. arXiv math.DS, math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A Herman ring is a periodic Fatou component U of a rational map f on which the first return map f<sup>p</sup> is conformally conjugate to an irrational rotation z ↦ e<sup>2πiθ</sup>z of a round annulus {r &lt; \|z\| &lt; 1}.
 
@@ -3805,7 +3805,7 @@
 
 **Remember:** Pairing 2g disjoint circles by Möbius maps ping-pongs into a free Kleinian group with Cantor limit set.
 
-*True by definition. Confidence: medium.* Rank \#11457. MSC 37F32 (Fuchsian and Kleinian groups as dynamical systems), 30F40. arXiv math.GT, math.DS. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition. Confidence: medium.* Rank \#7951. MSC 37F32 (Fuchsian and Kleinian groups as dynamical systems), 30F40. arXiv math.GT, math.DS. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A classical Schottky group of rank g is a Kleinian group generated by g Möbius transformations γ₁, …, γ<sub>g</sub> that map the exterior of disjoint circles C<sub>i</sub> onto the interior of disjoint partner circles C<sub>i</sub>′.
 
@@ -3823,7 +3823,7 @@
 
 **Remember:** Normalizing log⁺\|Pⁿ(z)\| by dⁿ defines the Green function G(z), which scales cleanly as G(P(z)) = d G(z).
 
-*True by definition.* Rank \#12290. MSC 37F10 (Dynamics of complex polynomials, rational maps, entire and meromorphic functions; Fatou and Julia sets), 30D05. arXiv math.DS, math.CV. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#9922. MSC 37F10 (Dynamics of complex polynomials, rational maps, entire and meromorphic functions; Fatou and Julia sets), 30D05. arXiv math.DS, math.CV. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The escape rate of z under a polynomial P of degree d ≥ 2 is G(z) = limₙ log⁺\|Pⁿ(z)\|/dⁿ, where log⁺r = log max(1, r) and Pⁿ is the n-th iterate. Dividing by dⁿ matches the growth of the degree, since \|P(w)\| is roughly \|w\|ᵈ for large w.
 
@@ -3841,7 +3841,7 @@
 
 **Remember:** A Zariski-closed relation R ⊂ V × W lets multivalued modular correspondences iterate like maps.
 
-*Makes the theorem clean to state or prove.* Rank \#12637. MSC 37F05 (Dynamical systems involving relations and correspondences in one complex variable), 14C25. arXiv math.DS, math.CV. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#11785. MSC 37F05 (Dynamical systems involving relations and correspondences in one complex variable), 14C25. arXiv math.DS, math.CV. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** An algebraic correspondence between complex curves or varieties V and W is a Zariski-closed subset R ⊂ V × W, typically finite and surjective over each factor. Its forward and backward images define a multivalued holomorphic dynamical relation.
 
@@ -3859,7 +3859,7 @@
 
 **Remember:** Quotienting an expanding torus map yields a rational map whose everywhere-expanding orbits fill the sphere.
 
-*True by definition.* Rank \#12871. MSC 37F10 (Dynamics of complex polynomials, rational maps, entire and meromorphic functions; Fatou and Julia sets), 30D05. arXiv math.DS, math.CV. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#10185. MSC 37F10 (Dynamics of complex polynomials, rational maps, entire and meromorphic functions; Fatou and Julia sets), 30D05. arXiv math.DS, math.CV. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Lattès map is a rational map f of the Riemann sphere, of degree at least 2, for which there are a complex torus T = ℂ/Λ, a non-constant holomorphic map Θ from T onto the sphere, and an affine map L(z) = az + b of T with f∘Θ = Θ∘L. So f is the map that the torus map L induces on a quotient of the torus.
 
@@ -3877,7 +3877,7 @@
 
 **Remember:** Breaking a planar homoclinic loop spawns one limit cycle whose stability is set by the saddle trace.
 
-*True by definition.* Rank \#5835. MSC 37G20 (Hyperbolic singular points with homoclinic trajectories in dynamical systems), 34C37. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#3859. MSC 37G20 (Hyperbolic singular points with homoclinic trajectories in dynamical systems), 34C37. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A homoclinic orbit to a hyperbolic saddle equilibrium x₀ is a trajectory lying in both the stable and unstable manifolds of x₀. Its saddle quantity is σ = λ<sub>u</sub> + λ<sub>s</sub>, the trace of the linearization at x₀.
 
@@ -3895,7 +3895,7 @@
 
 **Remember:** Commuting with a group Γ keeps every Fix(Σ) invariant, yielding branches via equivariant branching.
 
-*True by definition.* Rank \#5855. MSC 37G40 (Dynamical aspects of symmetries, equivariant bifurcation theory), 22E99, 37L20. arXiv math.DS, math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7265. MSC 37G40 (Dynamical aspects of symmetries, equivariant bifurcation theory), 22E99, 37L20. arXiv math.DS, math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A vector field f on V is Γ-equivariant for a compact Lie group Γ if f(γx) = γ f(x) for all γ ∈ Γ. For any subgroup Σ ≤ Γ, its fixed-point subspace is Fix(Σ) = {x ∈ V : σx = x for all σ ∈ Σ}.
 
@@ -3913,7 +3913,7 @@
 
 **Remember:** A versal unfolding induces every nearby family by reparametrization, classifying bifurcations finitely.
 
-*True by definition. Confidence: medium.* Rank \#6814. MSC 37G05 (Normal forms for dynamical systems), 58K40. arXiv math.DS, math.GT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition. Confidence: medium.* Rank \#10435. MSC 37G05 (Normal forms for dynamical systems), 58K40. arXiv math.DS, math.GT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** An unfolding of a degenerate map, potential, or vector field f₀ is a smooth k-parameter family F(x, μ) with F(x, 0) = f₀. It is versal if every other smooth deformation of f₀ is equivalent to a pullback of F via a smooth parameter map.
 
@@ -3931,7 +3931,7 @@
 
 **Remember:** Gradient flows x′ = −∇V rule out cycles and restrict ≤ 4-parameter jumps to Thom's seven catastrophes.
 
-*True by definition.* Rank \#7567. MSC 37G10 (Bifurcations of singular points in dynamical systems), 58K35. arXiv math.DS, math.GT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5227. MSC 37G10 (Bifurcations of singular points in dynamical systems), 58K35. arXiv math.DS, math.GT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A gradient dynamical system has the form x′ = −∇V(x, μ) for a smooth family of scalar potentials V(x, μ). Its equilibria are critical points of V, and bifurcations occur where the Hessian of V becomes degenerate.
 
@@ -3949,7 +3949,7 @@
 
 **Remember:** When a symmetric state destabilizes, equivariance multiplies each asymmetric state into an orbit Γ/Σ.
 
-*True by definition.* Rank \#8492. MSC 37G40 (Dynamical aspects of symmetries, equivariant bifurcation theory), 37G10. arXiv math.DS, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5656. MSC 37G40 (Dynamical aspects of symmetries, equivariant bifurcation theory), 37G10. arXiv math.DS, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Spontaneous symmetry breaking occurs in a Γ-equivariant bifurcation when a fully Γ-symmetric equilibrium becomes unstable and gives rise to stable states whose isotropy subgroup Σ is a proper subgroup of Γ.
 
@@ -3967,7 +3967,7 @@
 
 **Remember:** Colliding a strange attractor with a boundary saddle's stable manifold suddenly expands or destroys it.
 
-*True by definition.* Rank \#10519. MSC 37G35 (Dynamical aspects of attractors and their bifurcations), 37D45. arXiv math.DS, nlin.CD. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#11533. MSC 37G35 (Dynamical aspects of attractors and their bifurcations), 37D45. arXiv math.DS, nlin.CD. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A crisis is a global bifurcation of a chaotic attractor triggered by a tangency or collision between the attractor and an unstable periodic orbit (or its stable manifold) lying either on its basin boundary (boundary crisis) or inside its basin (interior crisis).
 
@@ -3985,7 +3985,7 @@
 
 **Remember:** Past a saddle-node collision, orbits linger \~ μ<sup>−1/2</sup> in the bottleneck before chaotic bursts reinject.
 
-*True by definition.* Rank \#11042. MSC 37G30 (Infinite nonwandering sets arising in bifurcations of dynamical systems), 37G15. arXiv math.DS, nlin.CD. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#11075. MSC 37G30 (Infinite nonwandering sets arising in bifurcations of dynamical systems), 37G15. arXiv math.DS, nlin.CD. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Intermittency is the irregular alternation between long nearly periodic (laminar) phases and short chaotic bursts that arises just beyond a local saddle-node, subcritical Hopf, or subcritical flip bifurcation with global reinjection.
 
@@ -4003,7 +4003,7 @@
 
 **Remember:** Symmetry fixed subspaces make saddle-to-saddle heteroclinic cycles persist robustly under perturbations.
 
-*True by definition.* Rank \#11471. MSC 37G20 (Hyperbolic singular points with homoclinic trajectories in dynamical systems), 37G40. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#12723. MSC 37G20 (Hyperbolic singular points with homoclinic trajectories in dynamical systems), 37G40. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A heteroclinic orbit joins two distinct equilibria x₀ and x₁ as t → −∞ and t → +∞; a heteroclinic cycle is a closed chain of equilibria linked sequentially by heteroclinic orbits.
 
@@ -4021,7 +4021,7 @@
 
 **Remember:** When a boundary saddle's unstable manifold crosses three basins, all three share every boundary point.
 
-*Rules out counterexamples.* Rank \#12062. MSC 37G35 (Dynamical aspects of attractors and their bifurcations), 37C70. arXiv math.DS, nlin.CD. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#8532. MSC 37G35 (Dynamical aspects of attractors and their bifurcations), 37C70. arXiv math.DS, nlin.CD. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Three or more disjoint open basins of attraction have the Wada property if every point on the boundary of any one basin also lies on the boundary of every other basin, mimicking the topological lakes of Wada.
 
@@ -4039,7 +4039,7 @@
 
 **Remember:** Subadditivity f<sub>m+n</sub> ≤ f<sub>m</sub> + f<sub>n</sub> ∘ θ<sup>m</sup> makes f<sub>n</sub>/n converge a.s., giving top random Lyapunov exponents.
 
-*True by definition.* Rank \#1528. MSC 37H15 (Random dynamical systems aspects of multiplicative ergodic theory, Lyapunov exponents), 37A30, 60F15. arXiv math.DS, math.PR. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#2460. MSC 37H15 (Random dynamical systems aspects of multiplicative ergodic theory, Lyapunov exponents), 37A30, 60F15. arXiv math.DS, math.PR. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A sequence of integrable functions {f<sub>n</sub>} over a measure-preserving system (Ω, P, θ) is subadditive if f<sub>m+n</sub>(ω) ≤ f<sub>m</sub>(ω) + f<sub>n</sub>(θ<sup>m</sup> ω) for all m, n ≥ 1.
 
@@ -4057,7 +4057,7 @@
 
 **Remember:** Taking the L²-adjoint of an SDE generator turns invariant densities into steady Fokker–Planck solutions.
 
-*Makes the theorem clean to state or prove.* Rank \#1960. MSC 37H10 (Generation, random and stochastic difference and differential equations), 35Q84, 60J60. arXiv math.PR, math.AP. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#505. MSC 37H10 (Generation, random and stochastic difference and differential equations), 35Q84, 60J60. arXiv math.PR, math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** For an Itô diffusion dX<sub>t</sub> = b(X<sub>t</sub>) dt + σ(X<sub>t</sub>) dW<sub>t</sub> with infinitesimal generator L, the Fokker–Planck (Kolmogorov forward) equation ∂<sub>t</sub> p = L\* p = −∇·(b p) + (1/2) ∑ ∂<sub>i</sub>∂j(a{ij} p) governs the time evolution of the law's density p(t, x).
 
@@ -4075,7 +4075,7 @@
 
 **Remember:** Midpoint Stratonovich integration obeys the chain rule, making SDEs coordinate-free flows on manifolds.
 
-*True by definition.* Rank \#3277. MSC 37H10 (Generation, random and stochastic difference and differential equations), 60H10, 70L10. arXiv math.PR, math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2996. MSC 37H10 (Generation, random and stochastic difference and differential equations), 60H10, 70L10. arXiv math.PR, math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Stratonovich stochastic differential equation dX<sub>t</sub> = V₀(X<sub>t</sub>) dt + ∑ V<sub>k</sub>(X<sub>t</sub>) ∘ dW<sub>t</sub><sup>k</sup> evaluates integrands at interval midpoints so that smooth coordinate changes satisfy the classical chain rule df(X<sub>t</sub>) = f′(X<sub>t</sub>) ∘ dX<sub>t</sub>.
 
@@ -4093,7 +4093,7 @@
 
 **Remember:** A small set with uniform minorization P<sup>m</sup> ≥ ε ν lets uncountable-space Markov chains regenerate and mix.
 
-*Makes the theorem clean to state or prove.* Rank \#4282. MSC 37H12 (Random iteration), 60J05, 37H30. arXiv math.PR, math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#7780. MSC 37H12 (Random iteration), 60J05, 37H30. arXiv math.PR, math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Markov chain on a general state space is Harris recurrent (with a small set C) if it returns to C infinitely often and there exist m ≥ 1, ε &gt; 0, and a probability measure ν such that P<sup>m</sup>(x, ·) ≥ ε ν(·) for all x ∈ C.
 
@@ -4111,7 +4111,7 @@
 
 **Remember:** Requiring LV ≤ 0 makes V(X<sub>t</sub>) a nonnegative supermartingale, giving stability by Doob's inequality.
 
-*True by definition.* Rank \#4968. MSC 37H30 (Stability theory for random and stochastic dynamical systems), 60H10, 93E15. arXiv math.PR, math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#3662. MSC 37H30 (Stability theory for random and stochastic dynamical systems), 60H10, 93E15. arXiv math.PR, math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A stochastic Lyapunov function for a diffusion with generator L is a smooth nonnegative function V with V(0) = 0, V(x) &gt; 0 for x ≠ 0, such that LV(x) ≤ 0 near the equilibrium 0.
 
@@ -4129,7 +4129,7 @@
 
 **Remember:** Measuring metastability by the quasipotential barrier ΔV turns rare escapes into exp(ΔV/ε) laws.
 
-*Makes the theorem clean to state or prove.* Rank \#5873. MSC 37H20 (Bifurcation theory for random and stochastic dynamical systems), 60F10, 37H30. arXiv math.PR, math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#4836. MSC 37H20 (Bifurcation theory for random and stochastic dynamical systems), 60F10, 37H30. arXiv math.PR, math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A deterministic attractor is metastable under small noise ε &gt; 0 when trajectories remain trapped near it for exponentially long times before rare fluctuations drive them across a saddle into another basin.
 
@@ -4147,7 +4147,7 @@
 
 **Remember:** Wasserstein distance makes a contractive weighted IFS a Banach contraction with unique Hutchinson law.
 
-*True by definition.* Rank \#6845. MSC 37H12 (Random iteration), 28A80. arXiv math.DS, math.PR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#10673. MSC 37H12 (Random iteration), 28A80. arXiv math.DS, math.PR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** On a complete metric space, the 1-Wasserstein (Kantorovich–Rubinstein) distance W₁(μ, ν) = sup<sub>Lip(g)≤1</sub> \|∫ g dμ − ∫ g dν\| metrizes weak convergence with finite first moments.
 
@@ -4165,7 +4165,7 @@
 
 **Remember:** Disintegrating an invariant skew-product measure μ into fibers μ\_ω gives φ(t, ω)\_\* μ\_ω = μ<sub>θ<sub>t</sub> ω</sub>.
 
-*True by definition.* Rank \#7587. MSC 37H05 (General theory of random and stochastic dynamical systems), 28A50. arXiv math.DS, math.PR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#9609. MSC 37H05 (General theory of random and stochastic dynamical systems), 28A50. arXiv math.DS, math.PR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a random dynamical system (θ, φ) over a probability space (Ω, P), an invariant measure μ on Ω × X with Ω-marginal P disintegrates into P-almost unique fiber probability measures {μ\_ω} on X (sample measures) satisfying μ(A) = ∫ μ\_ω(A\_ω) dP(ω).
 
@@ -4183,7 +4183,7 @@
 
 **Remember:** Balancing damping −γp with √(2γ/β) noise cancels divergence terms so Boltzmann–Gibbs is exact.
 
-*True by definition.* Rank \#8514. MSC 37H10 (Generation, random and stochastic difference and differential equations), 82C31. arXiv math.PR, math-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#6240. MSC 37H10 (Generation, random and stochastic difference and differential equations), 82C31. arXiv math.PR, math-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The underdamped Langevin equation dq = p dt, dp = (−∇V(q) − γp) dt + √(2γ/β) dW<sub>t</sub> couples a Hamiltonian system with linear momentum friction γ &gt; 0 and thermal white noise at inverse temperature β.
 
@@ -4201,7 +4201,7 @@
 
 **Remember:** Zero-crossing Lyapunov exponents define D-bifurcations, distinct from stationary-density shape flips.
 
-*True by definition. Confidence: medium.* Rank \#9879. MSC 37H20 (Bifurcation theory for random and stochastic dynamical systems), 37H15. arXiv math.DS, math.PR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition. Confidence: medium.* Rank \#6293. MSC 37H20 (Bifurcation theory for random and stochastic dynamical systems), 37H15. arXiv math.DS, math.PR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In a random dynamical system, a phenomenological (P-) bifurcation is a qualitative change in the shape (e.g. unimodal to bimodal) of the stationary density, whereas a dynamical (D-) bifurcation occurs when a Lyapunov exponent of an invariant random measure crosses zero and a new invariant measure branches off.
 
@@ -4219,7 +4219,7 @@
 
 **Remember:** Pairing a noise shift θₜ with a cocycle φ(t+s,ω) = φ(t,θₛω)∘φ(s,ω) turns stochastic flows into skew products.
 
-*Makes the theorem clean to state or prove.* Rank \#10541. MSC 37H05 (General theory of random and stochastic dynamical systems), 37H10, 47H40. arXiv math.DS, math.PR. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#7043. MSC 37H05 (General theory of random and stochastic dynamical systems), 37H10, 47H40. arXiv math.DS, math.PR. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A random dynamical system consists of a measure-preserving base flow θₜ on a probability space (Ω, ℙ) driving the noise together with a measurable cocycle φ(t, ω) : X → X satisfying φ(0, ω) = id and φ(t + s, ω) = φ(t, θₛω) ∘ φ(s, ω).
 
@@ -4237,7 +4237,7 @@
 
 **Remember:** Coupling two laws via an average-contracting random map shrinks Wasserstein distance to a unique stationary law.
 
-*True by definition.* Rank \#12752. MSC 37H12 (Random iteration), 37A30. arXiv math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#12289. MSC 37H12 (Random iteration), 37A30. arXiv math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Random maps contract on average when moving two points by the same random map shrinks their expected distance by a uniform factor λ &lt; 1. On laws, the matching distance is the Wasserstein distance, the infimum of the expected distance over joint samples with the given laws.
 
@@ -4253,7 +4253,7 @@
 
 **Remember:** Defining X<sub>H</sub> by dH(Y) = ω(X<sub>H</sub>, Y) with alternating ω makes dH(X<sub>H</sub>) = ω(X<sub>H</sub>, X<sub>H</sub>) = 0 conserve energy.
 
-*True by definition.* Rank \#457. MSC 37J06 (General theory of finite-dimensional Hamiltonian and Lagrangian systems, Hamiltonian and Lagrangian structures, symmetries, invariants), 70H05. arXiv math.SG, math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#662. MSC 37J06 (General theory of finite-dimensional Hamiltonian and Lagrangian systems, Hamiltonian and Lagrangian structures, symmetries, invariants), 70H05. arXiv math.SG, math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Hamiltonian vector field X of an energy H on a symplectic manifold is defined by dH(Y) = ω(X, Y) for every tangent vector Y. Here the symplectic form ω is a closed, nondegenerate pairing of tangent vectors that is alternating, so ω(X, X) = 0.
 
@@ -4269,7 +4269,7 @@
 
 **Remember:** n independent commuting integrals give a transitive ℝⁿ-action on compact regular levels, forcing them to be tori.
 
-*True by definition.* Rank \#577. MSC 37J35 (Completely integrable finite-dimensional Hamiltonian systems, integration methods, integrability tests), 70H06. arXiv math.DS, math.SG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1818. MSC 37J35 (Completely integrable finite-dimensional Hamiltonian systems, integration methods, integrability tests), 70H06. arXiv math.DS, math.SG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Hamiltonian system on a 2n-dimensional symplectic manifold is Liouville integrable when it has n conserved functions with independent differentials whose pairwise Poisson brackets vanish. A regular level set is a common level set of these functions on which the differentials are independent.
 
@@ -4289,7 +4289,7 @@
 
 **Remember:** No symplectic map embeds a 2n-ball of radius R into a cylinder of radius r &lt; R (Gromov rigidity).
 
-*Rules out counterexamples.* Rank \#583. MSC 37J11 (Symplectic and canonical mappings), 53D05, 70H12. arXiv math.SG, math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#2429. MSC 37J11 (Symplectic and canonical mappings), 53D05, 70H12. arXiv math.SG, math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A symplectomorphism φ: U → V between open subsets of (ℝ<sup>2n</sup>, ω₀) preserves the 2-form ω₀ = ∑ dp<sub>i</sub> ∧ dq<sub>i</sub>, a strictly stronger condition than preserving 2n-dimensional volume ω₀<sup>n</sup>/n!.
 
@@ -4307,7 +4307,7 @@
 
 **Remember:** An equivariant momentum map μ packages symmetry generators so μ⁻¹(0)/G inherits a reduced symplectic form.
 
-*Makes the theorem clean to state or prove.* Rank \#940. MSC 37J06 (General theory of finite-dimensional Hamiltonian and Lagrangian systems, Hamiltonian and Lagrangian structures, symmetries, invariants), 37J39, 53D20. arXiv math.SG, math.DS. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#1580. MSC 37J06 (General theory of finite-dimensional Hamiltonian and Lagrangian systems, Hamiltonian and Lagrangian structures, symmetries, invariants), 37J39, 53D20. arXiv math.SG, math.DS. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a symplectic action of a Lie group G on (M, ω), an equivariant momentum map μ : M → 𝔤\* assigns to each Lie-algebra element ξ a Hamiltonian function ⟨μ, ξ⟩ whose Hamiltonian vector field is the infinitesimal generator of ξ.
 
@@ -4326,7 +4326,7 @@
 
 **Remember:** Maximal non-integrability α ∧ (dα)<sup>n</sup> ≠ 0 defines a unique Reeb flow with closed orbits on 3-manifolds.
 
-*True by definition.* Rank \#2491. MSC 37J55 (Contact systems), 53D10, 37J46. arXiv math.SG, math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#2778. MSC 37J55 (Contact systems), 53D10, 37J46. arXiv math.SG, math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A contact form on a (2n + 1)-manifold M is a 1-form α satisfying α ∧ (dα)<sup>n</sup> ≠ 0 everywhere. Its Reeb vector field R is uniquely determined by ι<sub>R</sub> dα = 0 and α(R) = 1.
 
@@ -4344,7 +4344,7 @@
 
 **Remember:** Writing evolution as dL/dt = \[B, L\] evolves L by similarity U(t)L(0)U(t)⁻¹, conserving its spectrum.
 
-*True by definition.* Rank \#3290. MSC 37J35 (Completely integrable finite-dimensional Hamiltonian systems, integration methods, integrability tests), 70H06. arXiv math.DS, physics.class-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#4063. MSC 37J35 (Completely integrable finite-dimensional Hamiltonian systems, integration methods, integrability tests), 70H06. arXiv math.DS, physics.class-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A matrix Lax representation writes a system as dL/dt = BL − LB, for matrices L and B whose entries depend on the state. This says that L changes only by an infinitesimal change of basis (our own).
 
@@ -4363,7 +4363,7 @@
 
 **Remember:** A complete integral S(q, α) of H(q, ∂S/∂q) = E conjugates the Hamiltonian flow to constant coordinates.
 
-*True by definition.* Rank \#3312. MSC 37J06 (General theory of finite-dimensional Hamiltonian and Lagrangian systems, Hamiltonian and Lagrangian structures, symmetries, invariants), 70H20, 37J35. arXiv math.DS, math.SG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#697. MSC 37J06 (General theory of finite-dimensional Hamiltonian and Lagrangian systems, Hamiltonian and Lagrangian structures, symmetries, invariants), 70H20, 37J35. arXiv math.DS, math.SG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Hamilton–Jacobi equation is the first-order nonlinear PDE ∂S/∂t + H(q, ∂S/∂q, t) = 0 for a generating function S(q, α, t) depending on n independent constants α = (α₁, …, α<sub>n</sub>) with det(∂²S/∂q∂α) ≠ 0.
 
@@ -4381,7 +4381,7 @@
 
 **Remember:** Evaluating ξ(\[X, Y\]) equips every coadjoint orbit 𝒪\_ξ ⊂ 𝔤\* with a canonical G-invariant symplectic form.
 
-*True by definition.* Rank \#3329. MSC 37J37 (Relations of finite-dimensional Hamiltonian and Lagrangian systems with Lie algebras and other algebraic structures), 53D20, 22E46. arXiv math.SG, math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3441. MSC 37J37 (Relations of finite-dimensional Hamiltonian and Lagrangian systems with Lie algebras and other algebraic structures), 53D20, 22E46. arXiv math.SG, math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a Lie group G with Lie algebra 𝔤, the coadjoint orbit 𝒪\_ξ = Ad\*<sub>G</sub>(ξ) ⊂ 𝔤\* carries the canonical KKS 2-form ω\_ξ(ad\*<sub>X</sub> ξ, ad\*<sub>Y</sub> ξ) = ⟨ξ, \[X, Y\]⟩.
 
@@ -4399,7 +4399,7 @@
 
 **Remember:** Even-index Morse–Bott components force a Hamiltonian torus momentum map to image onto a convex polytope.
 
-*True by definition.* Rank \#3348. MSC 37J39 (Relations of finite-dimensional Hamiltonian and Lagrangian systems with topology, geometry and differential geometry (symplectic geometry, Poisson geometry, etc.)), 53D20, 57S15. arXiv math.SG, math.DG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#7023. MSC 37J39 (Relations of finite-dimensional Hamiltonian and Lagrangian systems with topology, geometry and differential geometry (symplectic geometry, Poisson geometry, etc.)), 53D20, 57S15. arXiv math.SG, math.DG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For an effective Hamiltonian action of a torus T<sup>k</sup> on a compact connected symplectic manifold (M, ω) with momentum map μ: M → 𝔱\*, the image μ(M) is the momentum polytope.
 
@@ -4417,7 +4417,7 @@
 
 **Remember:** An area-preserving annulus homeomorphism twisting boundaries oppositely must have at least two fixed points.
 
-*Rules out counterexamples.* Rank \#4987. MSC 37J46 (Periodic, homoclinic and heteroclinic orbits of finite-dimensional Hamiltonian systems), 37E40, 70K43. arXiv math.DS, math.SG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#6187. MSC 37J46 (Periodic, homoclinic and heteroclinic orbits of finite-dimensional Hamiltonian systems), 37E40, 70K43. arXiv math.DS, math.SG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A twist map of the closed annulus is a homeomorphism, isotopic to the identity, that turns its two boundary circles in opposite directions. The Poincaré–Birkhoff theorem also asks that the map preserve area, or more generally a measure with positive density.
 
@@ -4438,7 +4438,7 @@
 
 **Remember:** Equipping M₁ × M₂ with π₂\*ω₂ − π₁\*ω₁ turns symplectomorphisms f\*ω₂ = ω₁ into Lagrangian graphs.
 
-*True by definition.* Rank \#5896. MSC 37J11 (Symplectic and canonical mappings). arXiv math.SG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#7903. MSC 37J11 (Symplectic and canonical mappings). arXiv math.SG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Let M₁ and M₂ be symplectic manifolds of the same dimension, with forms ω₁ and ω₂. The signed form on the product M₁ × M₂ is ω₂ minus ω₁, each pulled back by its coordinate projection. A submanifold is Lagrangian if it has half the ambient dimension and the form vanishes on its tangent spaces.
 
@@ -4454,7 +4454,7 @@
 
 **Remember:** Definite symplectic Krein form prevents colliding imaginary eigenvalues from leaving the imaginary axis.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#6872. MSC 37J20 (Bifurcation problems for finite-dimensional Hamiltonian and Lagrangian systems), 37J25. arXiv math.DS, math.SG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples. Confidence: medium.* Rank \#10346. MSC 37J20 (Bifurcation problems for finite-dimensional Hamiltonian and Lagrangian systems), 37J25. arXiv math.DS, math.SG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** On the complexified eigenspace of a purely imaginary eigenvalue iω of a linear Hamiltonian operator J A, the Krein signature is the sign of the Hermitian quadratic form κ(v) = −i ω(v, v̄), which is invariant under Hamiltonian perturbations.
 
@@ -4472,7 +4472,7 @@
 
 **Remember:** Signed intersections of a Lagrangian loop with the Maslov cycle give a homotopy integer grading orbits.
 
-*True by definition.* Rank \#7607. MSC 37J12 (Fixed points and periodic points of finite-dimensional Hamiltonian and Lagrangian systems), 53D12. arXiv math.SG, math.DS. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#5788. MSC 37J12 (Fixed points and periodic points of finite-dimensional Hamiltonian and Lagrangian systems), 53D12. arXiv math.SG, math.DS. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The Maslov index is the winding number (via det²: U(n)/O(n) → S¹) of a loop or path of Lagrangian subspaces in a symplectic vector space, counting signed intersections with the codimension-1 singular Maslov cycle.
 
@@ -4490,7 +4490,7 @@
 
 **Remember:** Pairs of ellipse points and confocal tangents form an elliptic curve where billiards act by translation.
 
-*True by definition.* Rank \#7623. MSC 37J70 (Completely integrable discrete dynamical systems), 37C83, 14H52. arXiv math.DS, math.AG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4706. MSC 37J70 (Completely integrable discrete dynamical systems), 37C83, 14H52. arXiv math.DS, math.AG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In an elliptic billiard, every trajectory segment remains tangent to a fixed confocal conic (caustic). The set of pairs (point on outer conic, tangent line to inner conic) forms a smooth elliptic curve E.
 
@@ -4508,7 +4508,7 @@
 
 **Remember:** Nonzero frequency-ratio variation on 3D energy shells packs KAM 2-tori tightly, trapping 2-DOF orbits.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#8531. MSC 37J40 (Perturbations of finite-dimensional Hamiltonian systems, normal forms, small divisors, KAM theory, Arnol'd diffusion), 70H08, 37J25. arXiv math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples. Confidence: medium.* Rank \#12364. MSC 37J40 (Perturbations of finite-dimensional Hamiltonian systems, normal forms, small divisors, KAM theory, Arnol'd diffusion), 70H08, 37J25. arXiv math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An integrable Hamiltonian h(I) is isoenergetically nondegenerate when, on each energy level, the ratios of its frequencies change with the actions at a nonzero rate. Equivalently, the Hessian of h, with the gradient of h added as an extra row and column, has nonzero determinant.
 
@@ -4526,7 +4526,7 @@
 
 **Remember:** Non-integrable velocity constraints conserve energy yet break Liouville volume preservation.
 
-*Rules out counterexamples.* Rank \#8553. MSC 37J60 (Nonholonomic dynamical systems), 70F25. arXiv math.DS, math-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#11673. MSC 37J60 (Nonholonomic dynamical systems), 70F25. arXiv math.DS, math-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A nonholonomic mechanical system constrains velocities to a non-integrable distribution 𝒟 ⊂ TQ (such as no-slip rolling or a knife edge), evolving by the Lagrange–d'Alembert principle rather than Hamilton's variational principle on restricted curves.
 
@@ -4544,7 +4544,7 @@
 
 **Remember:** Having k &gt; n independent integrals shrinks tori to dimension 2n − k; five Kepler integrals force closed circles.
 
-*Makes the theorem clean to state or prove.* Rank \#12762. MSC 37J35 (Completely integrable finite-dimensional Hamiltonian systems, integration methods, integrability tests), 70H06. arXiv math.DS, math.SG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#10466. MSC 37J35 (Completely integrable finite-dimensional Hamiltonian systems, integration methods, integrability tests), 70H06. arXiv math.DS, math.SG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A system with n degrees of freedom is superintegrable when it has k &gt; n independent conserved quantities whose Poisson brackets are functions of them. The matrix of these brackets must have a kernel of constant dimension m = 2n − k. This m is also the dimension of the common level sets.
 
@@ -4562,7 +4562,7 @@
 
 **Remember:** Dividing a contact form η by −H where H ≠ 0 turns any contact Hamiltonian field into a Reeb vector field.
 
-*True by definition.* Rank \#12881. MSC 37J55 (Contact systems), 53D10. arXiv math.SG, math.DS. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#11206. MSC 37J55 (Contact systems), 53D10. arXiv math.SG, math.DS. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A contact form η on a (2n + 1)-manifold satisfies η ∧ (dη)ⁿ ≠ 0 everywhere. The contact Hamiltonian field X of a function H satisfies η(X) = −H, and its flow only rescales η (our own). That is, the Lie derivative of η along X is aη for a smooth function a.
 
@@ -4578,7 +4578,7 @@
 
 **Remember:** Right-invariant L² kinetic energy on SDiff(M) turns incompressible Euler flow into a curved geodesic.
 
-*True by definition.* Rank \#951. MSC 37K65 (Hamiltonian systems on groups of diffeomorphisms and on manifolds of mappings and metrics), 35Q31, 58D05. arXiv math.DG, math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3355. MSC 37K65 (Hamiltonian systems on groups of diffeomorphisms and on manifolds of mappings and metrics), 35Q31, 58D05. arXiv math.DG, math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An Euler–Arnold equation is the geodesic equation on an infinite-dimensional Lie group G endowed with a right-invariant Riemannian metric; for G = SDiff(M) of volume-preserving diffeomorphisms with L² metric, it is the incompressible Euler equation ∂<sub>t</sub> u + (u·∇)u = −∇p.
 
@@ -4596,7 +4596,7 @@
 
 **Remember:** Embedding 1D cubic NLS into a 2×2 Dirac Lax pair linearizes envelope-soliton collisions and breathers.
 
-*True by definition.* Rank \#1973. MSC 37K10 (Completely integrable infinite-dimensional Hamiltonian and Lagrangian systems, integration methods, integrability tests, integrable hierarchies (KdV, KP, Toda, etc.)), 35Q55. arXiv nlin.SI, math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#1415. MSC 37K10 (Completely integrable infinite-dimensional Hamiltonian and Lagrangian systems, integration methods, integrability tests, integrable hierarchies (KdV, KP, Toda, etc.)), 35Q55. arXiv nlin.SI, math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The one-dimensional cubic nonlinear Schrödinger equation i ψ<sub>t</sub> + ψ<sub>xx</sub> ± 2\|ψ\|² ψ = 0 is the universal envelope equation for weakly nonlinear dispersive wave packets, carrying a canonical Hamiltonian structure and a 2×2 Zakharov–Shabat Lax pair.
 
@@ -4614,7 +4614,7 @@
 
 **Remember:** Modding out shifts and phases makes a soliton orbitally stable whenever d/dc Q(φ<sub>c</sub>) &gt; 0 (GSS theorem).
 
-*Makes the theorem clean to state or prove.* Rank \#1989. MSC 37K45 (Stability problems for infinite-dimensional Hamiltonian and Lagrangian systems), 35B35. arXiv math.AP, math.DS. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#4186. MSC 37K45 (Stability problems for infinite-dimensional Hamiltonian and Lagrangian systems), 35B35. arXiv math.AP, math.DS. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A solitary wave u<sub>c</sub>(x, t) = e<sup>iωt</sup> φ<sub>c</sub>(x − ct) of a translation- and phase-invariant Hamiltonian PDE is orbitally stable if solutions starting close to φ<sub>c</sub> stay close to the symmetry orbit {e<sup>iθ</sup> φ<sub>c</sub>(· − y)} for all time.
 
@@ -4632,7 +4632,7 @@
 
 **Remember:** Flaschka variables turn the exponential Toda lattice into an isospectral tridiagonal Jacobi Lax flow.
 
-*True by definition.* Rank \#2009. MSC 37K60 (Lattice dynamics; integrable lattice equations), 37J35, 34A33. arXiv nlin.SI, math.DS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#2481. MSC 37K60 (Lattice dynamics; integrable lattice equations), 37J35, 34A33. arXiv nlin.SI, math.DS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Toda lattice is the nonlinear Hamiltonian chain with nearest-neighbor exponential potential V(r) = e<sup>−r</sup> + r − 1. Flaschka's variables a<sub>n</sub> = (1/2)e<sup>(q<sub>n</sub> − q<sub>n+1</sub>)/2</sup> and b<sub>n</sub> = −(1/2)p<sub>n</sub> assemble into a symmetric tridiagonal Jacobi matrix L.
 
@@ -4650,7 +4650,7 @@
 
 **Remember:** Local gauge symmetries parameterized by free functions force exact Euler–Lagrange differential identities.
 
-*True by definition.* Rank \#2505. MSC 37K06 (General theory of infinite-dimensional Hamiltonian and Lagrangian systems, Hamiltonian and Lagrangian structures, symmetries, conservation laws), 70S10, 58E30. arXiv math-ph, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3706. MSC 37K06 (General theory of infinite-dimensional Hamiltonian and Lagrangian systems, Hamiltonian and Lagrangian structures, symmetries, conservation laws), 70S10, 58E30. arXiv math-ph, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A local (gauge) symmetry of a field action S\[u\] = ∫ L(x, u, ∂u) dx is an infinite-dimensional Lie algebra of infinitesimal transformations parameterized linearly by k arbitrary smooth functions ε<sub>a</sub>(x) and their derivatives.
 
@@ -4668,7 +4668,7 @@
 
 **Remember:** Isospectral Lax flows L<sub>t</sub> = \[P<sub>2n+1</sub>, L\] generate infinitely many commuting KdV PDEs sharing one spectrum.
 
-*True by definition.* Rank \#2520. MSC 37K10 (Completely integrable infinite-dimensional Hamiltonian and Lagrangian systems, integration methods, integrability tests, integrable hierarchies (KdV, KP, Toda, etc.)), 35Q53. arXiv nlin.SI, math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#6143. MSC 37K10 (Completely integrable infinite-dimensional Hamiltonian and Lagrangian systems, integration methods, integrability tests, integrable hierarchies (KdV, KP, Toda, etc.)), 35Q53. arXiv nlin.SI, math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Korteweg–de Vries hierarchy is the infinite sequence of compatible Hamiltonian PDEs ∂<sub>t<sub>n</sub></sub> L = \[P<sub>2n+1</sub>, L\] on the Schrödinger operator L = −∂x² + u(x), where P{2n+1} is the differential part of L<sup>(2n+1)/2</sup>.
 
@@ -4686,7 +4686,7 @@
 
 **Remember:** Proximity to integrable KdV and Toda chains via normal forms explains FPUT recurrence without thermalizing.
 
-*True by definition.* Rank \#3370. MSC 37K55 (Perturbations, KAM theory for infinite-dimensional Hamiltonian and Lagrangian systems), 37K60, 70K55. arXiv nlin.CD, nlin.SI. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4839. MSC 37K55 (Perturbations, KAM theory for infinite-dimensional Hamiltonian and Lagrangian systems), 37K60, 70K55. arXiv nlin.CD, nlin.SI. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Fermi–Pasta–Ulam–Tsingou (FPUT) lattice is a chain of coupled oscillators H = ∑ (p<sub>n</sub>²/2 + (q<sub>n+1</sub> − q<sub>n</sub>)²/2 + (α/3)(q<sub>n+1</sub> − q<sub>n</sub>)³ + (β/4)(q<sub>n+1</sub> − q<sub>n</sub>)⁴) probing equipartition of energy in nonlinear Hamiltonian lattices.
 
@@ -4704,7 +4704,7 @@
 
 **Remember:** Zero-curvature compatibility \[∂<sub>y</sub> − B₂, ∂<sub>t</sub> − B₃\] = 0 makes 2D KP integrable and unifies soliton hierarchies.
 
-*True by definition.* Rank \#5009. MSC 37K10 (Completely integrable infinite-dimensional Hamiltonian and Lagrangian systems, integration methods, integrability tests, integrable hierarchies (KdV, KP, Toda, etc.)), 35Q53. arXiv nlin.SI, math.AP. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5800. MSC 37K10 (Completely integrable infinite-dimensional Hamiltonian and Lagrangian systems, integration methods, integrability tests, integrable hierarchies (KdV, KP, Toda, etc.)), 35Q53. arXiv nlin.SI, math.AP. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Kadomtsev–Petviashvili (KP) equation ∂<sub>x</sub>(u<sub>t</sub> + 6uu<sub>x</sub> + u<sub>xxx</sub>) + 3σ² u<sub>yy</sub> = 0 (σ² = ±1) is the Zakharov–Shabat zero-curvature compatibility condition \[∂<sub>y</sub> − L<sub>y</sub>, ∂<sub>t</sub> − L<sub>t</sub>\] = 0 for a two-dimensional Lax pair.
 
@@ -4722,7 +4722,7 @@
 
 **Remember:** Asymptotic-line coordinates on K = −1 surfaces make the angle solve φ<sub>uv</sub> = sin φ, linking solitons to geometry.
 
-*True by definition.* Rank \#5032. MSC 37K25 (Relations of infinite-dimensional Hamiltonian and Lagrangian dynamical systems with topology, geometry and differential geometry), 53A05. arXiv math.DG, nlin.SI. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#5674. MSC 37K25 (Relations of infinite-dimensional Hamiltonian and Lagrangian dynamical systems with topology, geometry and differential geometry), 53A05. arXiv math.DG, nlin.SI. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In asymptotic-line (Chebyshev-net) coordinates (u, v) on an immersed surface of constant Gaussian curvature K = −1 in ℝ³, the first fundamental form is du² + 2 cos φ du dv + dv², where φ(u, v) is the angle between asymptotic curves.
 
@@ -4740,7 +4740,7 @@
 
 **Remember:** Swapping L − λ₀ = A\*A to AA\* preserves continuous spectrum while adding a bound state and soliton.
 
-*True by definition.* Rank \#5049. MSC 37K35 (Lie-Bäcklund and other transformations for infinite-dimensional Hamiltonian and Lagrangian systems), 34L40. arXiv nlin.SI, math.SP. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#6595. MSC 37K35 (Lie-Bäcklund and other transformations for infinite-dimensional Hamiltonian and Lagrangian systems), 34L40. arXiv nlin.SI, math.SP. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Given a solution ψ₀ of (−∂<sub>x</sub>² + u)ψ₀ = λ₀ ψ₀, the Darboux transformation factors −∂<sub>x</sub>² + u − λ₀ = A\*A with A = ∂<sub>x</sub> − (ψ₀′/ψ₀) and swaps the factors to produce the new potential ũ = u − 2 ∂<sub>x</sub>² log ψ₀.
 
@@ -4758,7 +4758,7 @@
 
 **Remember:** Integrating Rayleigh's ODE against φ̄/(U − c) forces an inflection point U″ = 0 for any shear instability.
 
-*Rules out counterexamples.* Rank \#5914. MSC 37K45 (Stability problems for infinite-dimensional Hamiltonian and Lagrangian systems), 76E05. arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#10110. MSC 37K45 (Stability problems for infinite-dimensional Hamiltonian and Lagrangian systems), 76E05. arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Rayleigh's stability equation (U(z) − c)(φ″ − k² φ) − U″(z) φ = 0 governs normal-mode perturbations e<sup>ik(x − ct)</sup> φ(z) to a steady parallel inviscid shear flow (U(z), 0) of the 2D incompressible Euler equations.
 
@@ -4776,7 +4776,7 @@
 
 **Remember:** Restricting an unbounded action to ⟨I′(u), u⟩ = 0 makes it coercive, yielding a ground-state standing wave.
 
-*True by definition.* Rank \#5932. MSC 37K58 (Variational principles and methods for infinite-dimensional Hamiltonian and Lagrangian systems), 35J20, 35Q55. arXiv math.AP, math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#10035. MSC 37K58 (Variational principles and methods for infinite-dimensional Hamiltonian and Lagrangian systems), 35J20, 35Q55. arXiv math.AP, math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a semilinear elliptic standing-wave functional I(u) = (1/2)∫(\|∇u\|² + ω u²) dx − (1/p)∫\|u\|<sup>p</sup> dx (p &gt; 2), the Nehari manifold is 𝒩 = {u ≠ 0 : ⟨I′(u), u⟩ = 0}, containing every nontrivial critical point.
 
@@ -4794,7 +4794,7 @@
 
 **Remember:** Equilibria of the Frenkel–Kontorova chain obey the standard twist map, linking Aubry cantori to pinning.
 
-*True by definition.* Rank \#7651. MSC 37K60 (Lattice dynamics; integrable lattice equations), 37E40, 37J51. arXiv math.DS, cond-mat.stat-mech. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#10996. MSC 37K60 (Lattice dynamics; integrable lattice equations), 37E40, 37J51. arXiv math.DS, cond-mat.stat-mech. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Frenkel–Kontorova model minimizes the chain energy ∑n \[(1/2)(q{n+1} − q<sub>n</sub> − a)² + (K/4π²) (1 − cos(2π q<sub>n</sub>))\], describing harmonically coupled particles on a sinusoidal substrate potential.
 
@@ -4812,7 +4812,7 @@
 
 **Remember:** Treating space x as dynamical time turns traveling water waves into a reversible Hamiltonian ODE.
 
-*Makes the theorem clean to state or prove.* Rank \#8570. MSC 37K50 (Bifurcation problems for infinite-dimensional Hamiltonian and Lagrangian systems), 76B15, 37G10. arXiv math.AP, math.DS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#6487. MSC 37K50 (Bifurcation problems for infinite-dimensional Hamiltonian and Lagrangian systems), 76B15, 37G10. arXiv math.AP, math.DS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A Stokes wave is a nonlinear periodic traveling surface gravity wave of permanent form on an inviscid fluid layer, bifurcating from flat uniform flow as the wave speed crosses the linear dispersion threshold.
 
@@ -4830,7 +4830,7 @@
 
 **Remember:** Averaging a field Lagrangian over fast phase θ yields Whitham's wave-action conservation automatically.
 
-*True by definition.* Rank \#8591. MSC 37K55 (Perturbations, KAM theory for infinite-dimensional Hamiltonian and Lagrangian systems), 37K58, 35Q53. arXiv math.AP, nlin.SI. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#7090. MSC 37K55 (Perturbations, KAM theory for infinite-dimensional Hamiltonian and Lagrangian systems), 37K58, 35Q53. arXiv math.AP, nlin.SI. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a slowly modulated nonlinear periodic wavetrain u(θ; X, T) with local frequency ω = −θ<sub>T</sub> and wavenumber k = θ<sub>X</sub>, Whitham's averaged Lagrangian is ℒ(ω, k, a) = (1/2π) ∫₀<sup>2π</sup> L(u, u<sub>t</sub>, u<sub>x</sub>) dθ.
 
@@ -4848,7 +4848,7 @@
 
 **Remember:** A conjugate spectral pole pair locks a kink and antikink into a localized, time-periodic breather.
 
-*True by definition.* Rank \#9900. MSC 37K40 (Soliton theory, asymptotic behavior of solutions of infinite-dimensional Hamiltonian systems), 35Q51. arXiv nlin.PS, nlin.SI. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#6639. MSC 37K40 (Soliton theory, asymptotic behavior of solutions of infinite-dimensional Hamiltonian systems), 35Q51. arXiv nlin.PS, nlin.SI. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A breather is a spatially localized, time-periodic (or quasi-periodic) solution of a nonlinear dispersive PDE or lattice equation, such as the exact sine-Gordon kink–antikink bound state φ = 4 arctan((√(1 − ω²)/ω) sin(ωt) sech(√(1 − ω²)x)).
 
@@ -4866,7 +4866,7 @@
 
 **Remember:** Spacetime polymomenta p<sub>a</sub><sup>μ</sup> = ∂L/∂(∂\_μ φ<sup>a</sup>) turn field PDEs into covariant multisymplectic equations.
 
-*True by definition.* Rank \#9918. MSC 37K58 (Variational principles and methods for infinite-dimensional Hamiltonian and Lagrangian systems), 70S05, 53D05. arXiv math-ph, math.SG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9457. MSC 37K58 (Variational principles and methods for infinite-dimensional Hamiltonian and Lagrangian systems), 70S05, 53D05. arXiv math-ph, math.SG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In the De Donder–Weyl covariant Hamiltonian formalism on a spacetime bundle, one introduces a polymomentum p<sub>a</sub><sup>μ</sup> = ∂L/∂(∂\_μ φ<sup>a</sup>) for every spacetime index μ and a De Donder–Weyl Hamiltonian H<sub>DW</sub> = p<sub>a</sub><sup>μ</sup> ∂\_μ φ<sup>a</sup> − L, inducing a multisymplectic (n + 1)-form.
 
@@ -4884,7 +4884,7 @@
 
 **Remember:** Testing the dual Kolmogorov forward operator turns invariant measures into L<sup>\*ρ</sup> = 0 equilibrium densities.
 
-*True by definition.* Rank \#5961. MSC 37L40 (Invariant measures for infinite-dimensional dissipative dynamical systems), 35Q84, 60J60. arXiv math.PR, math.AP. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#2940. MSC 37L40 (Invariant measures for infinite-dimensional dissipative dynamical systems), 35Q84, 60J60. arXiv math.PR, math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** For a drift–diffusion process with generator L, the Fokker–Planck (Kolmogorov forward) equation ∂<sub>t</sub> ρ = L<sup>\*</sup> ρ evolves its probability density via the formal adjoint L<sup>\*</sup>, and a measure μ is infinitesimally invariant if ∫ (Lf) dμ = 0 for all smooth test observables f.
 
@@ -4903,7 +4903,7 @@
 
 **Remember:** Phase and time symmetries conserve mass and energy, splitting NLS into global defocusing vs virial blow-up.
 
-*Makes the theorem clean to state or prove.* Rank \#5982. MSC 37L50 (Noncompact semigroups, dispersive equations, perturbations of infinite-dimensional dissipative dynamical systems), 35Q55. arXiv math.AP, nlin.PS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#4676. MSC 37L50 (Noncompact semigroups, dispersive equations, perturbations of infinite-dimensional dissipative dynamical systems), 35Q55. arXiv math.AP, nlin.PS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The nonlinear Schrödinger equation i u<sub>t</sub> + Δu = ±\|u\|<sup>p−1</sup> u carries phase-rotation and time-translation symmetries whose Noether invariants are the L<sup>2</sup> mass M(u) = ∫ \|u\|<sup>2</sup> dx and Hamiltonian energy E(u) = ∫ (1/2 \|∇u\|<sup>2</sup> ± (p+1)<sup>-1</sup> \|u\|<sup>p+1</sup>) dx.
 
@@ -4922,7 +4922,7 @@
 
 **Remember:** When m-volume contracts (λ<sub>1</sub> + ⋯ + λ<sub>m</sub> &lt; 0), the global attractor's Hausdorff dimension lies strictly under m.
 
-*Makes the theorem clean to state or prove.* Rank \#7677. MSC 37L30 (Attractors and their dimensions, Lyapunov exponents for infinite-dimensional dissipative dynamical systems), 37D25. arXiv math.DS, math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#11696. MSC 37L30 (Attractors and their dimensions, Lyapunov exponents for infinite-dimensional dissipative dynamical systems), 37D25. arXiv math.DS, math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For ordered global Lyapunov exponents λ<sub>1</sub> ≥ λ<sub>2</sub> ≥ ⋯ of a dissipative flow, let j be the largest index with ∑<sub>i=1</sub><sup>j</sup> λ<sub>i</sub> ≥ 0; the Lyapunov (Kaplan–Yorke) dimension is D<sub>L</sub> = j + (∑<sub>i=1</sub><sup>j</sup> λ<sub>i</sub>)/\|λ<sub>j+1</sub>\|.
 
@@ -4941,7 +4941,7 @@
 
 **Remember:** A compact absorbing set trapping all bounded sets makes its ω-limit set a unique maximal compact global attractor.
 
-*Makes the theorem clean to state or prove.* Rank \#8615. MSC 37L30 (Attractors and their dimensions, Lyapunov exponents for infinite-dimensional dissipative dynamical systems), 37L05, 35K58. arXiv math.DS, math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#2642. MSC 37L30 (Attractors and their dimensions, Lyapunov exponents for infinite-dimensional dissipative dynamical systems), 37L05, 35K58. arXiv math.DS, math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a continuous semigroup S(t) on a Banach space H, a set B is absorbing if every bounded set enters B in finite time. The global attractor 𝒜 is the unique compact invariant set that attracts every bounded subset of H.
 
@@ -4960,7 +4960,7 @@
 
 **Remember:** Writing u<sub>t</sub> = −∇<sub>L<sup>2</sup></sub> E(u) forces dE/dt = −‖u<sub>t</sub>‖<sub>L<sup>2</sup></sub><sup>2</sup> ≤ 0, ruling out cycles and decomposing the attractor.
 
-*True by definition.* Rank \#8631. MSC 37L45 (Hyperbolicity, Lyapunov functions for infinite-dimensional dissipative dynamical systems), 35K57, 37L30. arXiv math.AP, math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#8773. MSC 37L45 (Hyperbolicity, Lyapunov functions for infinite-dimensional dissipative dynamical systems), 35K57, 37L30. arXiv math.AP, math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Allen–Cahn equation u<sub>t</sub> = ε<sup>2</sup> Δu − f′(u) is the L<sup>2</sup> gradient flow of the Ginzburg–Landau free-energy functional E(u) = ∫ (ε<sup>2</sup>/2 \|∇u\|<sup>2</sup> + f(u)) dx with double-well potential f(u) = (1 − u<sup>2</sup>)<sup>2</sup>/4.
 
@@ -4979,7 +4979,7 @@
 
 **Remember:** Rescaling space and time near a pattern threshold collapses dissipative PDEs to one Ginzburg–Landau law.
 
-*Makes the theorem clean to state or prove.* Rank \#9324. MSC 37L10 (Normal forms, center manifold theory, bifurcation theory for infinite-dimensional dissipative dynamical systems), 35Q56. arXiv math.AP, nlin.PS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#11167. MSC 37L10 (Normal forms, center manifold theory, bifurcation theory for infinite-dimensional dissipative dynamical systems), 35Q56. arXiv math.AP, nlin.PS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Near an instability at critical wavenumber k<sub>c</sub> and small supercriticality ε<sup>2</sup>, the Ginzburg–Landau modulation ansatz writes u(x, t) ≈ ε A(ε x, ε<sup>2</sup> t) e<sup>i k<sub>c</sub> x</sup> + c.c., where the slow complex envelope A satisfies ∂<sub>T</sub> A = α ∂<sub>X</sub><sup>2</sup> A + β A − γ \|A\|<sup>2</sup> A.
 
@@ -4998,7 +4998,7 @@
 
 **Remember:** Separating slow and fast decay rates creates an attracting graph where fast modes follow slow modes algebraically.
 
-*Makes the theorem clean to state or prove.* Rank \#9341. MSC 37L25 (Inertial manifolds and other invariant attracting sets of infinite-dimensional dissipative dynamical systems), 37D10, 35B25. arXiv math.DS, math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#8769. MSC 37L25 (Inertial manifolds and other invariant attracting sets of infinite-dimensional dissipative dynamical systems), 37D10, 35B25. arXiv math.DS, math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a dissipative evolution system with a spectral gap between slowly varying modes x and strongly damped fast modes y, a slow manifold is a smooth invariant graph y = h(x) tangent to the slow eigenspace that attracts nearby trajectories exponentially quickly.
 
@@ -5017,7 +5017,7 @@
 
 **Remember:** Mapping C<sub>b</sub>(H) to itself lets tight Cesàro averages of a Markov semigroup converge to an invariant measure.
 
-*Makes the theorem clean to state or prove.* Rank \#9941. MSC 37L40 (Invariant measures for infinite-dimensional dissipative dynamical systems), 60J35, 37A05. arXiv math.PR, math.DS. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#10182. MSC 37L40 (Invariant measures for infinite-dimensional dissipative dynamical systems), 60J35, 37A05. arXiv math.PR, math.DS. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A Markov transition semigroup P<sub>t</sub> on a Polish space H has the Feller property if P<sub>t</sub> maps bounded continuous functions C<sub>b</sub>(H) into C<sub>b</sub>(H) for every t ≥ 0; a probability measure μ is invariant if P<sub>t</sub><sup>\*</sup> μ = μ for all t ≥ 0.
 
@@ -5036,7 +5036,7 @@
 
 **Remember:** Taking the H<sup>-1</sup> gradient c<sub>t</sub> = Δ(δE/δc) conserves ∫ c dx identically while monotonically dissipating free energy.
 
-*True by definition.* Rank \#9954. MSC 37L45 (Hyperbolicity, Lyapunov functions for infinite-dimensional dissipative dynamical systems), 35K55, 37L30. arXiv math.AP, math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#6213. MSC 37L45 (Hyperbolicity, Lyapunov functions for infinite-dimensional dissipative dynamical systems), 35K55, 37L30. arXiv math.AP, math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Cahn–Hilliard equation c<sub>t</sub> = D Δ(c<sup>3</sup> − c − γ Δc) is the H<sup>-1</sup> gradient flow of the Ginzburg–Landau free energy E(c) = ∫ (γ/2 \|∇c\|<sup>2</sup> + (c<sup>2</sup> − 1)<sup>2</sup>/4) dx with chemical potential μ = δE/δc = c<sup>3</sup> − c − γ Δc and no-flux boundary conditions.
 
@@ -5055,7 +5055,7 @@
 
 **Remember:** Checking inward reaction vectors on box faces gives global L<sup>∞</sup> bounds and stability for reaction–diffusion PDEs.
 
-*Makes the theorem clean to state or prove.* Rank \#10563. MSC 37L15 (Stability problems for infinite-dimensional dissipative dynamical systems), 35K57. arXiv math.AP, math.DS. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#5980. MSC 37L15 (Stability problems for infinite-dimensional dissipative dynamical systems), 35K57. arXiv math.AP, math.DS. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a reaction–diffusion system u<sub>t</sub> = D Δu + f(u) with diagonal diffusion matrix D ≥ 0, a closed rectangle Σ = ∏ \[a<sub>i</sub>, b<sub>i</sub>\] is positively invariant if the reaction vector field f(u) points strictly inward (or tangentially) on every face of ∂Σ.
 
@@ -5074,7 +5074,7 @@
 
 **Remember:** Linearizing around a periodic wave train shows focusing nonlinearity amplifies nearby sidebands into pulse breakup.
 
-*Rules out counterexamples.* Rank \#11056. MSC 37L15 (Stability problems for infinite-dimensional dissipative dynamical systems), 35B35, 76B15. arXiv nlin.PS, math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Rules out counterexamples.* Rank \#10642. MSC 37L15 (Stability problems for infinite-dimensional dissipative dynamical systems), 35B35, 76B15. arXiv nlin.PS, math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Modulational (Benjamin–Feir or Eckhaus) instability occurs when small long-wavelength amplitude and phase perturbations of a periodic wave train A<sub>0</sub> e<sup>i(kx − ωt)</sup> grow exponentially, characterized in the envelope PDE by the Lighthill or Newell criterion.
 
@@ -5093,7 +5093,7 @@
 
 **Remember:** Keeping all harmonics kω<sub>b</sub> outside the phonon band continues single-site oscillators into discrete breathers.
 
-*Rules out counterexamples.* Rank \#11071. MSC 37L60 (Lattice dynamics and infinite-dimensional dissipative dynamical systems), 37K60. arXiv nlin.PS, math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#11668. MSC 37L60 (Lattice dynamics and infinite-dimensional dissipative dynamical systems), 37K60. arXiv nlin.PS, math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A discrete breather on a nonlinear oscillator lattice is a time-periodic solution of frequency ω<sub>b</sub> whose amplitude decays exponentially away from a finite core, constructed by continuation from the uncoupled (anti-continuum) limit ε = 0.
 
@@ -5112,7 +5112,7 @@
 
 **Remember:** Diagonalizing the trajectory snapshot covariance captures maximal average L<sup>2</sup> energy in any r-dimensional subspace.
 
-*True by definition.* Rank \#11093. MSC 37L65 (Special approximation methods (nonlinear Galerkin, etc.) for infinite-dimensional dissipative dynamical systems), 37M99, 65M99. arXiv math.NA, math.DS. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#12558. MSC 37L65 (Special approximation methods (nonlinear Galerkin, etc.) for infinite-dimensional dissipative dynamical systems), 37M99, 65M99. arXiv math.NA, math.DS. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Proper orthogonal decomposition (POD) extracts an orthonormal basis {φ<sub>1</sub>, …, φ<sub>r</sub>} of eigenfunctions of the empirical spatial correlation operator R v = T<sup>-1</sup> ∫<sub>0</sub><sup>T</sup> ⟨u(t), v⟩ u(t) dt formed from solution snapshots of a dissipative PDE.
 
@@ -5131,7 +5131,7 @@
 
 **Remember:** Balancing unstable −u<sub>xx</sub> against −u<sub>xxxx</sub> hyperdiffusion traps flame fronts on a finite-dimensional attractor.
 
-*Makes the theorem clean to state or prove.* Rank \#11479. MSC 37L30 (Attractors and their dimensions, Lyapunov exponents for infinite-dimensional dissipative dynamical systems), 35Q53, 37L25. arXiv math.AP, nlin.CD. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#12411. MSC 37L30 (Attractors and their dimensions, Lyapunov exponents for infinite-dimensional dissipative dynamical systems), 35Q53, 37L25. arXiv math.AP, nlin.CD. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The Kuramoto–Sivashinsky equation u<sub>t</sub> + u<sub>xxxx</sub> + u<sub>xx</sub> + u u<sub>x</sub> = 0 combines long-wave linear instability (−u<sub>xx</sub>), nonlinear mode-coupling advection (u u<sub>x</sub>), and fourth-order hyperdiffusion (−u<sub>xxxx</sub>) on a periodic spatial domain.
 
@@ -5150,7 +5150,7 @@
 
 **Remember:** Weak neighbor coupling perturbs independent chaotic maps into a lattice with a space–time mixing SRB measure.
 
-*Makes the theorem clean to state or prove.* Rank \#11496. MSC 37L60 (Lattice dynamics and infinite-dimensional dissipative dynamical systems), 37D45. arXiv nlin.CD, math.DS. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#12817. MSC 37L60 (Lattice dynamics and infinite-dimensional dissipative dynamical systems), 37D45. arXiv nlin.CD, math.DS. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A coupled map lattice evolves continuous state variables x<sub>i</sub>(n) on a discrete spatial lattice ℤ<sup>d</sup> by x<sub>i</sub>(n+1) = (1 − ε) f(x<sub>i</sub>(n)) + (ε/2) (f(x<sub>i−1</sub>(n)) + f(x<sub>i+1</sub>(n))), combining local nonlinear iteration f with discrete diffusive coupling ε.
 
@@ -5169,7 +5169,7 @@
 
 **Remember:** Passing to a frame rotating at frequency ω turns spiral waves into equilibria and meander into Hopf onset.
 
-*Makes the theorem clean to state or prove.* Rank \#12073. MSC 37L20 (Symmetries of infinite-dimensional dissipative dynamical systems), 35K57. arXiv math.DS, nlin.PS. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#11614. MSC 37L20 (Symmetries of infinite-dimensional dissipative dynamical systems), 35K57. arXiv math.DS, nlin.PS. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In a planar SE(2)-equivariant reaction–diffusion PDE, a rigidly rotating spiral wave is a relative equilibrium u(r, θ, t) = U(r, θ − ωt) whose time evolution stays inside the rotation group orbit, solving D ΔU + ω ∂\_θ U + f(U) = 0.
 
@@ -5188,7 +5188,7 @@
 
 **Remember:** Outward-rounded interval boxes rigorously enclose chaotic flows and cone fields, proving strange attractors.
 
-*Makes the theorem clean to state or prove.* Rank \#4306. MSC 37M22 (Computational methods for attractors of dynamical systems), 65G40, 37D45. arXiv math.DS, math.NA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#1665. MSC 37M22 (Computational methods for attractors of dynamical systems), 65G40, 37D45. arXiv math.DS, math.NA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Interval arithmetic represents every real number by a closed interval \[a, b\] and defines arithmetic operations using outward floating-point rounding so that the exact image f(I) is guaranteed to lie inside the computed enclosure F(I).
 
@@ -5207,7 +5207,7 @@
 
 **Remember:** Appending the tangent orthogonality constraint ⟨x − x<sub>0</sub>, t<sub>0</sub>⟩ = Δs makes the bordered Jacobian invertible at folds.
 
-*Makes the theorem clean to state or prove.* Rank \#6007. MSC 37M20 (Computational methods for bifurcation problems in dynamical systems), 65P30, 37G10. arXiv math.NA, math.DS. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#9714. MSC 37M20 (Computational methods for bifurcation problems in dynamical systems), 65P30, 37G10. arXiv math.NA, math.DS. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** To track solutions of F(u, λ) = 0 past turning points where D<sub>u</sub> F becomes singular, pseudo-arclength continuation treats both u and λ as unknowns parameterized by arclength s and augments the system with the tangent hyperplane equation ⟨u − u<sub>0</sub>, u̇<sub>0</sub>⟩ + (λ − λ<sub>0</sub>)λ̇<sub>0</sub> = Δs.
 
@@ -5226,7 +5226,7 @@
 
 **Remember:** Collocating at s Gauss–Legendre nodes gives order 2s, A-stability, symplecticity, and quadratic invariants.
 
-*True by definition.* Rank \#6890. MSC 37M15 (Discretization methods and integrators (symplectic, variational, geometric, etc.) for dynamical systems), 65L06, 65P10. arXiv math.NA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8157. MSC 37M15 (Discretization methods and integrators (symplectic, variational, geometric, etc.) for dynamical systems), 65L06, 65P10. arXiv math.NA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The s-stage Gauss–Legendre Runge–Kutta method finds the unique degree-s polynomial u(t) passing through u(t<sub>n</sub>) = y<sub>n</sub> that satisfies u′(t<sub>n</sub> + c<sub>i</sub> h) = f(u(t<sub>n</sub> + c<sub>i</sub> h)) at the s Gauss–Legendre quadrature nodes c<sub>1</sub>, …, c<sub>s</sub> (with s = 1 giving the implicit midpoint rule).
 
@@ -5245,7 +5245,7 @@
 
 **Remember:** Projecting the transfer operator onto boxes approximates invariant densities as a Markov matrix's top eigenvector.
 
-*Makes the theorem clean to state or prove.* Rank \#6911. MSC 37M25 (Computational methods for ergodic theory (approximation of invariant measures, computation of Lyapunov exponents, entropy, etc.)), 37A05, 65P99. arXiv math.DS, math.NA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#7806. MSC 37M25 (Computational methods for ergodic theory (approximation of invariant measures, computation of Lyapunov exponents, entropy, etc.)), 37A05, 65P99. arXiv math.DS, math.NA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Ulam's method partitions phase space into boxes B<sub>1</sub>, …, B<sub>n</sub> and forms the row-stochastic transition matrix P<sub>ij</sub> = m(B<sub>i</sub> ∩ T<sup>-1</sup>(B<sub>j</sub>)) / m(B<sub>i</sub>), a Galerkin projection of the Perron–Frobenius transfer operator onto piecewise-constant densities.
 
@@ -5264,7 +5264,7 @@
 
 **Remember:** Fitting the least-squares linear map X′ ≈ A X between shifted snapshots approximates Koopman eigenvalues and modes.
 
-*True by definition.* Rank \#8659. MSC 37M10 (Time series analysis of dynamical systems), 37A30, 65P99. arXiv math.DS, cs.NA. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#10951. MSC 37M10 (Time series analysis of dynamical systems), 37A30, 65P99. arXiv math.DS, cs.NA. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Given time-shifted state snapshot matrices X = \[x<sub>1</sub>, …, x<sub>m</sub>\] and X′ = \[x<sub>2</sub>, …, x<sub>m+1</sub>\], dynamic mode decomposition (DMD) computes the eigendecomposition of the minimum-Frobenius-norm linear operator A = X′ X<sup>+</sup> projected onto the leading SVD subspace of X.
 
@@ -5283,7 +5283,7 @@
 
 **Remember:** Stacking k &gt; 2d time-lagged readings of one generic observable embeds a d-dimensional attractor into ℝᵏ.
 
-*Makes the theorem clean to state or prove.* Rank \#9365. MSC 37M10 (Time series analysis of dynamical systems), 37C45. arXiv math.DS, nlin.CD. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#12082. MSC 37M10 (Time series analysis of dynamical systems), 37C45. arXiv math.DS, nlin.CD. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Given a smooth map f on a manifold M and a scalar observation function α : M → ℝ, the k-dimensional delay-coordinate map is Φ(x) = (α(x), α(f(x)), …, α(f<sup>k−1</sup>(x))) ∈ ℝᵏ.
 
@@ -5302,7 +5302,7 @@
 
 **Remember:** Projecting finite endpoints onto linearized eigenspaces lets Gauss collocation compute homoclinic orbits.
 
-*Makes the theorem clean to state or prove.* Rank \#11111. MSC 37M21 (Computational methods for invariant manifolds of dynamical systems), 37M20, 65L10. arXiv math.NA, math.DS. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#12521. MSC 37M21 (Computational methods for invariant manifolds of dynamical systems), 37M20, 65L10. arXiv math.NA, math.DS. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Orthogonal collocation solves a truncated boundary-value problem for a connecting orbit or invariant-manifold fiber by requiring a continuous piecewise degree-m polynomial u<sub>h</sub>(t) to satisfy u<sub>h</sub>′ = f(u<sub>h</sub>) at m Gauss points on every mesh subinterval together with projection boundary conditions onto the linearized stable/unstable subspaces.
 
@@ -5321,7 +5321,7 @@
 
 **Remember:** Bounding \|f(x) − f(p)\|<sup>θ</sup> ≤ c‖∇f(x)‖ makes gradient-flow arc length finite, forcing single-point convergence.
 
-*Rules out counterexamples.* Rank \#3397. MSC 37N40 (Dynamical systems in optimization and economics), 37C10, 90C30. arXiv math.OC, math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#3314. MSC 37N40 (Dynamical systems in optimization and economics), 37C10, 90C30. arXiv math.OC, math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A smooth objective f satisfies the Łojasiewicz gradient inequality near a critical point p if there exist θ ∈ (0, 1) and c &gt; 0 such that \|f(x) − f(p)\|<sup>θ</sup> ≤ c ‖∇f(x)‖ (with θ = 1/2 being the Polyak–Łojasiewicz inequality).
 
@@ -5340,7 +5340,7 @@
 
 **Remember:** Periodic-orbit trace formulas link classically chaotic flows to Wigner–Dyson random-matrix quantum spacings.
 
-*Makes the theorem clean to state or prove.* Rank \#4324. MSC 37N20 (Dynamical systems in other branches of physics (quantum mechanics, general relativity, laser physics)), 81Q50, 15B52. arXiv nlin.CD, quant-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#2902. MSC 37N20 (Dynamical systems in other branches of physics (quantum mechanics, general relativity, laser physics)), 81Q50, 15B52. arXiv nlin.CD, quant-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** In quantum chaos, the unfolded nearest-neighbor energy-level spacing distribution P(s) of a quantized Hamiltonian Ĥ = H(q, −iℏ∇) in the semiclassical limit ℏ → 0 is compared against integrable Poisson statistics e<sup>−s</sup> and chaotic random-matrix Wigner–Dyson statistics (GOE/GUE).
 
@@ -5359,7 +5359,7 @@
 
 **Remember:** Sampling the Lax flow L̇ = \[B(L), L\] at integer times reproduces QR steps, proving monotonic diagonal convergence.
 
-*True by definition.* Rank \#5074. MSC 37N30 (Dynamical systems in numerical analysis), 65F15, 37K10. arXiv math.NA, nlin.SI. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4755. MSC 37N30 (Dynamical systems in numerical analysis), 65F15, 37K10. arXiv math.NA, nlin.SI. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a symmetric tridiagonal matrix L(t), the finite Toda lattice flow L̇ = \[B(L), L\] with skew-symmetric projection B(L) = L\_+ − L\_- evolves L(t) by orthogonal similarity; the QR algorithm iterates A<sub>k</sub> = Q<sub>k</sub> R<sub>k</sub> ↦ A<sub>k+1</sub> = R<sub>k</sub> Q<sub>k</sub>.
 
@@ -5378,7 +5378,7 @@
 
 **Remember:** Requiring inf<sub>u</sub> (L<sub>f</sub> V + L<sub>g</sub> V · u) &lt; 0 outside zero characterizes smooth feedback stabilizability.
 
-*True by definition.* Rank \#6039. MSC 37N35 (Dynamical systems in control), 93D05, 93D15. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#7050. MSC 37N35 (Dynamical systems in control), 93D05, 93D15. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For an affine control system ẋ = f(x) + g(x)u, a smooth positive-definite radially unbounded function V(x) is a control Lyapunov function (CLF) if whenever L<sub>g</sub> V(x) = 0 and x ≠ 0 one has L<sub>f</sub> V(x) &lt; 0 (equivalently, some control u makes V̇(x, u) &lt; 0).
 
@@ -5397,7 +5397,7 @@
 
 **Remember:** Using Bregman divergence D\_φ(x\*, x) as a Lyapunov function gives O(1/t) mirror-flow convergence on convex sets.
 
-*True by definition.* Rank \#6933. MSC 37N40 (Dynamical systems in optimization and economics), 90C25, 53B12. arXiv math.OC, cs.LG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#7879. MSC 37N40 (Dynamical systems in optimization and economics), 90C25, 53B12. arXiv math.OC, cs.LG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Given a strictly convex Legendre mirror map φ on a convex domain C, the Bregman divergence is D\_φ(y, x) = φ(y) − φ(x) − ⟨∇φ(x), y − x⟩, and continuous-time mirror descent evolves the dual variable z = ∇φ(x) by ż = −∇f(x).
 
@@ -5416,7 +5416,7 @@
 
 **Remember:** Multiplying Rayleigh's equation by φ̄/(U − c) and taking the imaginary part forces U″ to change sign if Im(c) &gt; 0.
 
-*Rules out counterexamples.* Rank \#8685. MSC 37N10 (Dynamical systems in fluid mechanics, oceanography and meteorology), 76E05, 34L15. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Test Against Probes.
+*Rules out counterexamples.* Rank \#11542. MSC 37N10 (Dynamical systems in fluid mechanics, oceanography and meteorology), 76E05, 34L15. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Rayleigh's stability equation (U(z) − c)(φ″ − k<sup>2</sup> φ) − U″(z) φ = 0 governs normal-mode streamfunction perturbations φ(z) e<sup>ik(x − ct)</sup> of a parallel inviscid shear profile U(z) between rigid walls φ(z<sub>1</sub>) = φ(z<sub>2</sub>) = 0.
 
@@ -5435,7 +5435,7 @@
 
 **Remember:** Invariant manifold tubes of L<sub>1</sub> and L<sub>2</sub> periodic orbits act as zero-fuel phase-space conduits between planets.
 
-*Makes the theorem clean to state or prove.* Rank \#11509. MSC 37N05 (Dynamical systems in classical and celestial mechanics), 70F07, 37D10. arXiv math.DS, astro-ph.EP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#9194. MSC 37N05 (Dynamical systems in classical and celestial mechanics), 70F07, 37D10. arXiv math.DS, astro-ph.EP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Interplanetary Transport Network consists of the codimension-1 cylindrical stable and unstable invariant manifolds W<sup>s</sup>(γ) and W<sup>u</sup>(γ) of periodic Lyapunov and halo orbits around the collinear Lagrange points L<sub>1</sub> and L<sub>2</sub> in coupled three-body systems.
 
@@ -5454,7 +5454,7 @@
 
 **Remember:** Non-symmetric aerodynamic lift makes bending and torsion frequencies coalesce into a Hopf flutter instability.
 
-*Makes the theorem clean to state or prove.* Rank \#12084. MSC 37N15 (Dynamical systems in solid mechanics), 74F10, 37G15. arXiv physics.flu-dyn, math.DS. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#11386. MSC 37N15 (Dynamical systems in solid mechanics), 74F10, 37G15. arXiv physics.flu-dyn, math.DS. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** In dynamic aeroelasticity, an elastic wing coupled to airflow obeys M q̈ + C(U) q̇ + K(U) q = 0 where the aerodynamic stiffness K(U) is non-symmetric and depends on airspeed U.
 
@@ -5473,7 +5473,7 @@
 
 **Remember:** When each body's gravitational pull is proportional to position, N-body motion collapses to 1-body Kepler scaling.
 
-*True by definition.* Rank \#12984. MSC 37N05 (Dynamical systems in classical and celestial mechanics), 70F10. arXiv math.DS, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#12045. MSC 37N05 (Dynamical systems in classical and celestial mechanics), 70F10. arXiv math.DS, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A central configuration of N point masses m₁, …, mₙ with center of mass at the origin is a placement q₁, …, qₙ where each body's net gravitational acceleration is proportional to its position vector: ∇ᵢ U(q) = −λ mᵢ qᵢ for a single scalar λ &gt; 0.
 
@@ -5492,7 +5492,7 @@
 
 **Remember:** Summing log max<sub>i</sub> \|x<sub>i</sub>\|<sub>v</sub> over all places makes Weil height scale-invariant and finite on bounded-height sets.
 
-*True by definition.* Rank \#1536. MSC 37P30 (Height functions; Green functions; invariant measures in arithmetic and non-Archimedean dynamical systems), 11G50, 11J82. arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5106. MSC 37P30 (Height functions; Green functions; invariant measures in arithmetic and non-Archimedean dynamical systems), 11G50, 11J82. arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a point P = \[x<sub>0</sub> : ⋯ : x<sub>N</sub>\] ∈ ℙ<sup>N</sup>(K) over a number field K, the absolute logarithmic Weil height is h(P) = \[K:ℚ\]<sup>-1</sup> ∑<sub>v ∈ M<sub>K</sub></sub> n<sub>v</sub> log max<sub>i</sub> \|x<sub>i</sub>\|<sub>v</sub> summed over all Archimedean and non-Archimedean places v of K.
 
@@ -5511,7 +5511,7 @@
 
 **Remember:** Interpolating linear recurrences on residue classes by p-adic series makes Strassmann force periodic zeros.
 
-*Makes the theorem clean to state or prove.* Rank \#3423. MSC 37P15 (Dynamical systems over global ground fields), 11B37, 37P10. arXiv math.NT, math.DS. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#6385. MSC 37P15 (Dynamical systems over global ground fields), 11B37, 37P10. arXiv math.NT, math.DS. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A linear recurrence sequence u<sub>n</sub> = ∑ c<sub>i</sub> α<sub>i</sub><sup>n</sup> (or a linear map orbit hitting a hyperplane) over a characteristic-zero field has zero set Z = {n ∈ ℕ : u<sub>n</sub> = 0}; over a suitable p-adic completion, each subsequence u<sub>m + kM</sub> extends to a convergent p-adic analytic function f<sub>m</sub>(k).
 
@@ -5530,7 +5530,7 @@
 
 **Remember:** A map \[F : G\] has good reduction mod p iff Res(F, G) is a unit, keeping degree and commuting with iteration.
 
-*True by definition.* Rank \#4346. MSC 37P05 (Arithmetic and non-Archimedean dynamical systems involving polynomial and rational maps), 37P20, 13P15. arXiv math.NT, math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#4645. MSC 37P05 (Arithmetic and non-Archimedean dynamical systems involving polynomial and rational maps), 37P20, 13P15. arXiv math.NT, math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A degree-d rational map φ = \[F(X, Y) : G(X, Y)\] : ℙ<sup>1</sup> → ℙ<sup>1</sup> with integral coprime homogeneous polynomials F, G has good reduction at a prime p if its reduced polynomials F̃, G̃ share no common root in 𝔽̄<sub>p</sub>, equivalently p ∤ Res(F, G).
 
@@ -5549,7 +5549,7 @@
 
 **Remember:** Requiring every critical point to be preperiodic makes PCF maps rigid algebraic integers outside Lattès families.
 
-*Rules out counterexamples.* Rank \#6057. MSC 37P05 (Arithmetic and non-Archimedean dynamical systems involving polynomial and rational maps), 37P45, 37F20. arXiv math.DS, math.NT. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#8174. MSC 37P05 (Arithmetic and non-Archimedean dynamical systems involving polynomial and rational maps), 37P45, 37F20. arXiv math.DS, math.NT. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A rational map φ : ℙ<sup>1</sup> → ℙ<sup>1</sup> is postcritically finite (PCF) if the forward orbit of every critical point is finite; for z<sup>2</sup> + c, parameters where the critical point 0 is strictly preperiodic are called Misiurewicz points.
 
@@ -5568,7 +5568,7 @@
 
 **Remember:** When φ<sup>2</sup> is not a polynomial, φ<sup>-2</sup>(∞) gives three poles, letting Siegel–Roth bound integral orbit points.
 
-*Rules out counterexamples.* Rank \#6083. MSC 37P15 (Dynamical systems over global ground fields), 11G30, 37P05. arXiv math.NT, math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#9063. MSC 37P15 (Dynamical systems over global ground fields), 11G30, 37P05. arXiv math.NT, math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** For a rational map φ : ℙ<sup>1</sup> → ℙ<sup>1</sup> of degree d ≥ 2 over a number field K and a finite set of places S, an S-integral point in an orbit 𝒪\_φ(P) is an iterate φ<sup>n</sup>(P) whose denominator is divisible only by primes in S.
 
@@ -5587,7 +5587,7 @@
 
 **Remember:** Quotienting \[m\] on an elliptic curve by ±1 turns torsion points into preperiodic points of a degree-m<sup>2</sup> Lattès map.
 
-*Makes the theorem clean to state or prove.* Rank \#6104. MSC 37P35 (Arithmetic properties of periodic points), 11G05, 37P15. arXiv math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#8319. MSC 37P35 (Arithmetic properties of periodic points), 11G05, 37P15. arXiv math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Given an elliptic curve E over a number field K and the quotient x : E → E/{±1} ≅ ℙ<sup>1</sup>, the duplication map \[2\] descends to a degree-4 rational Lattès map φ<sub>E</sub> on ℙ<sup>1</sup> whose preperiodic points are exactly the x-coordinates of torsion points E<sub>tors</sub>.
 
@@ -5606,7 +5606,7 @@
 
 **Remember:** Tate's limit ĥ(P) = lim h(φⁿ(P))/dⁿ obeys ĥ(φ(P)) = d ĥ(P), making preperiodic points the height-zero locus.
 
-*True by definition.* Rank \#7697. MSC 37P30 (Height functions; Green functions; invariant measures in arithmetic and non-Archimedean dynamical systems), 37P35, 11G50. arXiv math.NT, math.DS. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#3610. MSC 37P30 (Height functions; Green functions; invariant measures in arithmetic and non-Archimedean dynamical systems), 37P35, 11G50. arXiv math.NT, math.DS. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a degree-d ≥ 2 morphism φ : ℙᴺ → ℙᴺ over a number field K and the logarithmic Weil height h, the Call–Silverman canonical height is the Tate limit ĥ\_φ(P) = lim<sub>n→∞</sub> h(φⁿ(P))/dⁿ.
 
@@ -5625,7 +5625,7 @@
 
 **Remember:** Summing forward and backward escape heights ĥ<sup>+</sup> + ĥ<sup>−</sup> vanishes precisely on periodic orbits of Hénon maps.
 
-*True by definition.* Rank \#7724. MSC 37P55 (Arithmetic dynamics on general algebraic varieties), 37P30, 37F99. arXiv math.NT, math.DS. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#8904. MSC 37P55 (Arithmetic dynamics on general algebraic varieties), 37P30, 37F99. arXiv math.NT, math.DS. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A generalized Hénon map H(x, y) = (y, p(y) − δx) (deg p = d ≥ 2, δ ≠ 0) is a polynomial automorphism of 𝔸<sup>2</sup> with degree-d inverse; its forward and backward canonical heights are ĥ<sup>±</sup>(P) = lim<sub>n→∞</sub> d<sup>-n</sup> h(H<sup>±n</sup>(P)), combined into ĥ<sub>H</sub>(P) = ĥ<sup>+</sup>(P) + ĥ<sup>−</sup>(P).
 
@@ -5644,7 +5644,7 @@
 
 **Remember:** Möbius-inverting φ<sup>n</sup>(z) − z = 0 builds the dynatomic curve Y<sub>1</sub>(n), whose genus bounds rational cycles by Faltings.
 
-*True by definition.* Rank \#8708. MSC 37P35 (Arithmetic properties of periodic points), 37P45, 14H52. arXiv math.NT, math.DS. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#10005. MSC 37P35 (Arithmetic properties of periodic points), 37P45, 14H52. arXiv math.NT, math.DS. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a polynomial family φ<sub>c</sub>(z) = z<sup>2</sup> + c, the n-th dynatomic polynomial is Φ<sub>n</sub>(z, c) = ∏<sub>d∣n</sub> (φ<sub>c</sub><sup>d</sup>(z) − z)<sup>μ(n/d)</sup>, defining the affine algebraic curve Y<sub>1</sub>(n) parametrizing pairs (z, c) where z has formal period n.
 
@@ -5663,7 +5663,7 @@
 
 **Remember:** By Gauss's lemma, the disk sup norm is multiplicative, giving one invariant Berkovich point for good reduction.
 
-*True by definition.* Rank \#8734. MSC 37P40 (Non-Archimedean Fatou and Julia sets), 37P50, 13A18. arXiv math.NT, math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3021. MSC 37P40 (Non-Archimedean Fatou and Julia sets), 37P50, 13A18. arXiv math.NT, math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Gauss norm of a polynomial f(z) = ∑ a<sub>i</sub> z<sup>i</sup> over a non-Archimedean field K is \|f\|<sub>Gauss</sub> = max<sub>i</sub> \|a<sub>i</sub>\|, defining the distinguished Gauss point ζ<sub>G</sub> of the Berkovich projective line ℙ<sup>1</sup><sub>Berk</sub>.
 
@@ -5682,7 +5682,7 @@
 
 **Remember:** Valuations turn p-adic polynomials into piecewise-linear tropical functions whose slopes give local degrees.
 
-*Makes the theorem clean to state or prove.* Rank \#8757. MSC 37P50 (Dynamical systems on Berkovich spaces), 14T15, 37P20. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#9162. MSC 37P50 (Dynamical systems on Berkovich spaces), 14T15, 37P20. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Tropicalization replaces a non-Archimedean polynomial f(z) = ∑ a<sub>i</sub> z<sup>i</sup> by the piecewise-linear concave function trop(f)(x) = min<sub>i</sub> (v(a<sub>i</sub>) + i x), with tropical addition x ⊕ y = min(x, y) and multiplication x ⊗ y = x + y.
 
@@ -5701,7 +5701,7 @@
 
 **Remember:** On \|z\|<sub>p</sub> &lt; p<sup>-1/(p−1)</sup>, exp<sub>p</sub>(t log<sub>p</sub>(f)) interpolates discrete p-adic iteration into a continuous ℤ<sub>p</sub>-flow.
 
-*Makes the theorem clean to state or prove.* Rank \#9980. MSC 37P20 (Dynamical systems over non-Archimedean local ground fields), 37P10, 11S80. arXiv math.NT, math.DS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#10223. MSC 37P20 (Dynamical systems over non-Archimedean local ground fields), 37P10, 11S80. arXiv math.NT, math.DS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The p-adic exponential exp<sub>p</sub>(z) = ∑ z<sup>n</sup> / n! and logarithm log<sub>p</sub>(1 + z) = ∑ (−1)<sup>n−1</sup> z<sup>n</sup> / n converge on the open disk \|z\|<sub>p</sub> &lt; p<sup>-1/(p−1)</sup> (and \|z\|<sub>p</sub> &lt; 1 respectively), forming mutually inverse isometries between additive and multiplicative disks.
 
@@ -5720,7 +5720,7 @@
 
 **Remember:** Bernoulli shifts are finitely determined, so equal Kolmogorov–Sinai entropy alone forces a measure-theoretic isomorphism.
 
-*Makes the theorem clean to state or prove.* Rank \#710. MSC 37A35 (Entropy and other invariants, isomorphism, classification in ergodic theory), 28D20. arXiv math.DS. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#3118. MSC 37A35 (Entropy and other invariants, isomorphism, classification in ergodic theory), 28D20. arXiv math.DS. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Bernoulli scheme is the two-sided shift on sequences of i.i.d. draws from a probability distribution p = (p<sub>1</sub>, …, p<sub>k</sub>), with Kolmogorov–Sinai entropy H(p) = −∑ p<sub>i</sub> log p<sub>i</sub>.
 
@@ -5739,7 +5739,7 @@
 
 **Remember:** Unipotent flows shear only polynomially, forcing every orbit closure and ergodic measure to be algebraic.
 
-*Rules out counterexamples.* Rank \#1131. MSC 37A17 (Homogeneous flows), 37D40, 22E40. arXiv math.DS, math.GR. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#3563. MSC 37A17 (Homogeneous flows), 37D40, 22E40. arXiv math.DS, math.GR. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A one-parameter subgroup {uₜ} of a Lie group G is unipotent if Ad(uₜ) − I is nilpotent (equivalently, all eigenvalues of Ad(uₜ) equal 1). It acts by right translation on a finite-volume homogeneous quotient Γ∖G by a lattice Γ.
 
@@ -5758,7 +5758,7 @@
 
 **Remember:** A shift-invariant limit measure on the indicator of E ⊂ ℤ turns arithmetic progressions into multiple recurrence.
 
-*Makes the theorem clean to state or prove.* Rank \#1787. MSC 37A44 (Relations between ergodic theory and number theory), 37A25, 11B25. arXiv math.DS, math.NT. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#3327. MSC 37A44 (Relations between ergodic theory and number theory), 37A25, 11B25. arXiv math.DS, math.NT. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** Given a set E ⊂ ℤ of positive upper Banach density d\*(E) &gt; 0, Furstenberg's correspondence builds a probability-preserving shift (X, μ, T) on the orbit closure of 1<sub>E</sub> ∈ {0, 1}<sup>ℤ</sup> and a cylinder A = {x : x(0) = 1} with μ(A) = d\*(E) and μ(A ∩ T⁻ⁿ¹A ∩ ⋯ ∩ T⁻ⁿᵏA) ≤ d\*(E ∩ (E − n₁) ∩ ⋯ ∩ (E − nₖ)).
 
@@ -5777,7 +5777,7 @@
 
 **Remember:** The universal C\*-algebra with VU = e<sup>2πiθ</sup>UV replaces a singular orbit quotient by a simple algebra with unique trace.
 
-*Makes the theorem clean to state or prove.* Rank \#6395. MSC 37A55 (Dynamical systems and the theory of C<sup>\*-algebras</sup>), 46L55. arXiv math.DS, math.OA. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#8488. MSC 37A55 (Dynamical systems and the theory of C<sup>\*-algebras</sup>), 46L55. arXiv math.DS, math.OA. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For irrational θ, the noncommutative torus (irrational rotation C\*-algebra) A\_θ is the universal C\*-algebra generated by two unitaries U and V satisfying VU = e<sup>−2πiθ</sup>UV, realizing the crossed product C(S¹) ⋊\_θ ℤ.
 
@@ -5796,7 +5796,7 @@
 
 **Remember:** A β-KMS state makes ⟨α<sub>z</sub>(A)B⟩ analytic on a strip with shifted boundary ⟨Bα<sub>t+iβ</sub>(A)⟩, defining infinite-volume equilibrium.
 
-*Makes the theorem clean to state or prove.* Rank \#7247. MSC 37A55 (Dynamical systems and the theory of C<sup>\*-algebras</sup>), 46L55, 82B10. arXiv math.DS, math.OA. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#8090. MSC 37A55 (Dynamical systems and the theory of C<sup>\*-algebras</sup>), 46L55, 82B10. arXiv math.DS, math.OA. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** For a one-parameter automorphism group α<sub>t</sub> on a C\*-algebra, a state ω satisfies the Kubo–Martin–Schwinger (KMS) condition at inverse temperature β if for every A, B there is a function analytic on the strip 0 &lt; Im z &lt; β linking ω(A α<sub>t</sub>(B)) on one edge to ω(α<sub>t</sub>(B) A) shifted by iβ on the other.
 
@@ -5815,7 +5815,7 @@
 
 **Remember:** A Rajchman measure has Fourier coefficients vanishing at infinity, which is the exact spectral definition of strong mixing.
 
-*True by definition.* Rank \#11996. MSC 37A46 (Relations between ergodic theory and harmonic analysis), 37A25, 42A38. arXiv math.DS, math.CA. Level 4: research. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#13071. MSC 37A46 (Relations between ergodic theory and harmonic analysis), 37A25, 42A38. arXiv math.DS, math.CA. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A finite Borel measure μ on the circle 𝕋 is a Rajchman measure if its Fourier–Stieltjes coefficients μ̂(n) converge to 0 as \|n\| → ∞.
 
@@ -5833,7 +5833,7 @@
 
 **Remember:** A measurable allocation moves each point into A by one group step, so fiber sizes integrate to 1 without time order.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12849. MSC 37A15 (General groups of measure-preserving transformations and dynamical systems), 37A30. arXiv math.DS. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13137. MSC 37A15 (General groups of measure-preserving transformations and dynamical systems), 37A30. arXiv math.DS. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An allocation into a set A chooses, measurably for almost every point x, a group element that moves x into A. The fiber of a point of A is the set of points moved to it, and its size replaces the return time of Kac’s lemma.
 
@@ -5851,7 +5851,7 @@
 
 **Remember:** Scoring variable-length Bowen balls by exp(−sn) turns entropy into a Hausdorff-like outer measure over unions.
 
-*Rules out counterexamples.* Rank \#9040. MSC 37B40 (Topological entropy). arXiv math.DS. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#12638. MSC 37B40 (Topological entropy). arXiv math.DS. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The Bowen ball of length n and radius r about x contains the points y with d(fⁱx, fⁱy) &lt; r for all i &lt; n. With cost exp(−sn) per ball, s(r) is the infimum of the s at which covers of the set by long balls can cost arbitrarily little. The Bowen entropy of the set is the limit of s(r) as r decreases to zero.
 
@@ -5869,7 +5869,7 @@
 
 **Remember:** Counting allowed patterns on Følner windows multiplies on products, so logarithms make subshift entropy additive.
 
-*True by definition.* Rank \#11329. MSC 37B40 (Topological entropy), 37B10. arXiv math.DS. Level 4: research. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#13079. MSC 37B40 (Topological entropy), 37B10. arXiv math.DS. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The entropy of a subshift, a closed translation-invariant set of configurations over a finite alphabet, measures how fast its allowed patterns grow. Take finite windows F that each fixed translation barely moves (Følner sets). The entropy is the limit of log(number of allowed patterns on F) divided by \|F\|.
 
@@ -5887,7 +5887,7 @@
 
 **Remember:** A Pisot number α &gt; 1 has all conjugates inside the unit disk, so αⁿ nears integers exponentially.
 
-*Rules out counterexamples.* Rank \#11347. MSC 37B52 (Tiling dynamics), 11R06, 52C23. arXiv math.DS, math.NT. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Rules out counterexamples.* Rank \#12806. MSC 37B52 (Tiling dynamics), 11R06, 52C23. arXiv math.DS, math.NT. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A Pisot–Vijayaraghavan (PV) number is a real algebraic integer α &gt; 1 all of whose other Galois conjugates have absolute value strictly less than 1.
 
@@ -5906,7 +5906,7 @@
 
 **Remember:** Approximating a group by almost-free finite permutations lets a count prove injective cellular automata are onto.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12223. MSC 37B15 (Dynamical aspects of cellular automata), 20E26, 20F65. arXiv math.GR, math.DS. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11526. MSC 37B15 (Dynamical aspects of cellular automata), 20E26, 20F65. arXiv math.GR, math.DS. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A group G is sofic if for every finite set F ⊂ G and every ε &gt; 0 there are a finite set V and a map σ from G to the permutations of V that is almost a free action on F: for g, h in F, σ(gh)v = σ(g)σ(h)v for all but at most ε\|V\| points v, and for g ≠ e in F, σ(g)v ≠ v for all but at most ε\|V\| points v. A cellular automaton over G is a continuous map from A<sup>G</sup> to itself, for a finite alphabet A, that commutes with the shift action of G, and G is surjunctive if every injective cellular automaton over G is surjective.
 
@@ -5924,7 +5924,7 @@
 
 **Remember:** A safe symbol may overwrite any forbidden window safely, giving a local sliding retraction from any larger subshift.
 
-*True by definition. Confidence: medium.* Rank \#12591. MSC 37B51 (Multidimensional shifts of finite type), 37B10. arXiv math.DS. Level 4: research. Mechanism: Certify by Explicit Witness.
+*True by definition. Confidence: medium.* Rank \#13319. MSC 37B51 (Multidimensional shifts of finite type), 37B10. arXiv math.DS. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A safe symbol s of a subshift Y is a symbol that may overwrite any set of sites of a configuration in Y, and the result stays in Y. Here Y is a shift of finite type: forbidding finitely many patterns defines it, so one finite window checks membership.
 
@@ -5942,7 +5942,7 @@
 
 **Remember:** The universal strongly proximal Γ-boundary reduces C\*-simplicity of Γ to freeness of its boundary action.
 
-*Makes the theorem clean to state or prove.* Rank \#12738. MSC 37B05 (Dynamical systems involving transformations and group actions with special properties (minimality, distality, proximality, expansivity, etc.)), 46L55, 46L05. arXiv math.OA, math.DS. Level 4: research. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove.* Rank \#12945. MSC 37B05 (Dynamical systems involving transformations and group actions with special properties (minimality, distality, proximality, expansivity, etc.)), 46L55, 46L05. arXiv math.OA, math.DS. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** The Furstenberg boundary of a discrete group Γ is the universal Γ-boundary: a Γ-boundary that maps continuously and equivariantly onto every other. A Γ-boundary is a compact Hausdorff Γ-space with dense orbits in which the weak-\* orbit closure of every probability measure contains a point mass.
 
@@ -5962,7 +5962,7 @@
 
 **Remember:** Requiring partial equivariant maps to extend whenever stabilizers allow isolates the exact targets for embedding.
 
-*Makes the theorem clean to state or prove.* Rank \#12858. MSC 37B51 (Multidimensional shifts of finite type), 37B10. arXiv math.DS. Level 4: research. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove.* Rank \#13376. MSC 37B51 (Multidimensional shifts of finite type), 37B10. arXiv math.DS. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** A subshift Y has the map extension property if partial maps into Y always extend. Take any subshift X in which each point x has some y in Y fixed by every group element that fixes x. Then every continuous shift-commuting map from a closed invariant subset of X into Y extends to such a map on all of X.
 
@@ -5980,7 +5980,7 @@
 
 **Remember:** Localizing a torsion Laurent module at primes gives a characteristic element whose Mahler measure equals entropy.
 
-*Makes the theorem clean to state or prove.* Rank \#13346. MSC 37B40 (Topological entropy), 11R06. arXiv math.DS, math.NT. Level 4: research. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove.* Rank \#13299. MSC 37B40 (Topological entropy), 11R06. arXiv math.DS, math.NT. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** Let R be the integer Laurent polynomial ring in d variables and M a finitely generated torsion R-module. The characteristic element of M is the product, over the irreducibles p, of p to the power ℓₚ, taken up to a signed monomial. Here ℓₚ is the length of M after inverting every element outside the ideal (p).
 
@@ -5998,7 +5998,7 @@
 
 **Remember:** For smooth or SRB measures of C² diffeomorphisms, metric entropy equals the integral of positive exponents.
 
-*Makes the theorem clean to state or prove.* Rank \#1420. MSC 37C40 (Smooth ergodic theory, invariant measures for smooth dynamical systems), 37D25. arXiv math.DS. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#7514. MSC 37C40 (Smooth ergodic theory, invariant measures for smooth dynamical systems), 37D25. arXiv math.DS. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a C² diffeomorphism f of a compact Riemannian manifold M with invariant probability μ, the sum of positive Lyapunov exponents at x is ∑<sub>λ<sub>i</sub>(x) &gt; 0</sub> χ<sub>i</sub>(x) λ<sub>i</sub>(x), measuring total unstable volume expansion.
 
@@ -6017,7 +6017,7 @@
 
 **Remember:** C¹-small perturbations close any nonwandering return into a periodic orbit, making cycles dense in Ω.
 
-*Makes the theorem clean to state or prove.* Rank \#2799. MSC 37C20 (Generic properties, structural stability of dynamical systems), 37C25. arXiv math.DS. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#8603. MSC 37C20 (Generic properties, structural stability of dynamical systems), 37C25. arXiv math.DS. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A diffeomorphism or flow satisfies the C<sup>r</sup> closing property if for every nonwandering point x there is an arbitrarily C<sup>r-close</sup> system for which x is periodic.
 
@@ -6036,7 +6036,7 @@
 
 **Remember:** Higher-rank lattices lack low-dimensional linear representations, forcing smooth actions to factor finitely.
 
-*Rules out counterexamples.* Rank \#5378. MSC 37C85 (Dynamics induced by group actions other than ℤ and ℝ, and ℂ), 22E40, 37D25. arXiv math.DS, math.GR. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#10027. MSC 37C85 (Dynamics induced by group actions other than ℤ and ℝ, and ℂ), 22E40, 37D25. arXiv math.DS, math.GR. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A higher-rank lattice is a discrete subgroup Γ of finite covolume in a semisimple Lie group G of real rank at least 2 (such as SL(n, ℤ) in SL(n, ℝ) for n ≥ 3). A smooth action is a homomorphism Γ → Diff(M).
 
@@ -6054,7 +6054,7 @@
 
 **Remember:** Weighting periodic orbits by matrix cocycle traces generalizes Artin–Mazur so poles expose transfer-operator eigenvalues.
 
-*Makes the theorem clean to state or prove.* Rank \#6418. MSC 37C30 (Functional analytic techniques in dynamical systems; zeta functions, (Ruelle-Frobenius) transfer operators, etc.), 37D35. arXiv math.DS. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#7936. MSC 37C30 (Functional analytic techniques in dynamical systems; zeta functions, (Ruelle-Frobenius) transfer operators, etc.), 37D35. arXiv math.DS. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Given a map f with finite Fix(fᵐ) and a matrix weight φ, the Ruelle zeta function is ζ(z) = exp(∑<sub>m≥1</sub> (zᵐ/m) ∑<sub>x ∈ Fix(fᵐ)</sub> Tr(∏<sub>k=0</sub><sup>m−1</sup> φ(fᵏ(x)))), reducing to the Artin–Mazur zeta function when φ ≡ 1.
 
@@ -6073,7 +6073,7 @@
 
 **Remember:** Equivariant fields differing only along group orbits induce the exact same flow on M/G, preserving orbital stability.
 
-*Makes the theorem clean to state or prove.* Rank \#13061. MSC 37C81 (Equivariant dynamical systems), 37C75. arXiv math.DS. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#13357. MSC 37C81 (Equivariant dynamical systems), 37C75. arXiv math.DS. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Two equivariant vector fields X and Y are isomorphic if they differ only by motion along group orbits. Precisely, Y(x) − X(x) is the velocity at t = 0 of exp(tψ(x))x, for a smooth map ψ to the Lie algebra with ψ(gx) = Ad(g)ψ(x).
 
@@ -6091,7 +6091,7 @@
 
 **Remember:** Allowing hyperbolicity constants to vary along orbits builds smooth invariant manifolds for nonzero exponents.
 
-*Makes the theorem clean to state or prove.* Rank \#1800. MSC 37D25 (Nonuniformly hyperbolic systems (Lyapunov exponents, Pesin theory, etc.)), 37D10. arXiv math.DS. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#5968. MSC 37D25 (Nonuniformly hyperbolic systems (Lyapunov exponents, Pesin theory, etc.)), 37D10. arXiv math.DS. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An invariant measure μ of a C<sup>1+α</sup> diffeomorphism is hyperbolic (nonuniformly hyperbolic) if all its Lyapunov exponents are nonzero almost everywhere, allowing contraction constants and cone sizes to vary slowly along each orbit (Pesin blocks).
 
@@ -6110,7 +6110,7 @@
 
 **Remember:** Smooth conditional densities along unstable leaves let a zero-volume attractor's measure govern positive volume.
 
-*Makes the theorem clean to state or prove.* Rank \#2819. MSC 37D25 (Nonuniformly hyperbolic systems (Lyapunov exponents, Pesin theory, etc.)), 37C40, 37D45. arXiv math.DS. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#8467. MSC 37D25 (Nonuniformly hyperbolic systems (Lyapunov exponents, Pesin theory, etc.)), 37C40, 37D45. arXiv math.DS. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An invariant probability measure μ of a smooth diffeomorphism f is a Sinai–Ruelle–Bowen (SRB) measure if it has positive Lyapunov exponents and smooth (absolutely continuous) conditional measures along unstable manifolds.
 
@@ -6129,7 +6129,7 @@
 
 **Remember:** Splitting TM = Eˢ ⊕ Eᶜ ⊕ Eᵘ with extreme contraction/expansion dominating Eᶜ keeps a C¹-open class including frame flows.
 
-*Makes the theorem clean to state or prove.* Rank \#3735. MSC 37D30 (Partially hyperbolic systems and dominated splittings), 37C40. arXiv math.DS. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#9670. MSC 37D30 (Partially hyperbolic systems and dominated splittings), 37C40. arXiv math.DS. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A diffeomorphism f of a compact manifold is partially hyperbolic if TM splits into three Df-invariant subbundles Eˢ ⊕ Eᶜ ⊕ Eᵘ (at least two nontrivial) where Df uniformly contracts Eˢ, uniformly expands Eᵘ, and both rates dominate Df on the neutral center bundle Eᶜ.
 
@@ -6148,7 +6148,7 @@
 
 **Remember:** Weighting preimages by e<sup>φ(y)</sup> turns equilibrium states and exponential mixing into a leading spectral gap.
 
-*Makes the theorem clean to state or prove.* Rank \#3757. MSC 37D35 (Thermodynamic formalism, variational principles, equilibrium states for dynamical systems), 37C30. arXiv math.DS. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#8128. MSC 37D35 (Thermodynamic formalism, variational principles, equilibrium states for dynamical systems), 37C30. arXiv math.DS. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a potential φ on a one-sided shift or expanding map T, the Ruelle–Perron–Frobenius transfer operator acts by (ℒ\_φ g)(x) = ∑<sub>Ty = x</sub> e<sup>φ(y)</sup> g(y).
 
@@ -6167,7 +6167,7 @@
 
 **Remember:** Scaling cylinder measures like exp(S<sub>n</sub> φ − nP) pins down the unique equilibrium state of a Hölder potential.
 
-*Makes the theorem clean to state or prove.* Rank \#4666. MSC 37D35 (Thermodynamic formalism, variational principles, equilibrium states for dynamical systems), 37D20. arXiv math.DS. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#3339. MSC 37D35 (Thermodynamic formalism, variational principles, equilibrium states for dynamical systems), 37D20. arXiv math.DS. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a potential φ on a mixing shift of finite type (or hyperbolic basic set), a shift-invariant probability μ is a Bowen–Gibbs measure if there exist P ∈ ℝ and C ≥ 1 such that C⁻¹ ≤ μ(\[x<sub>0</sub>…x<sub>n−1</sub>\]) / exp(∑<sub>k=0</sub><sup>n−1</sup> φ(σᵏx) − nP) ≤ C for every cylinder.
 
@@ -6186,7 +6186,7 @@
 
 **Remember:** Smooth center leaves can fail absolute continuity so a full-measure set meets every leaf in finitely many points.
 
-*Rules out counterexamples.* Rank \#9064. MSC 37D30 (Partially hyperbolic systems and dominated splittings), 37C86. arXiv math.DS. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#13110. MSC 37D30 (Partially hyperbolic systems and dominated splittings), 37C86. arXiv math.DS. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A foliation of a manifold is absolutely continuous if a set meeting almost every leaf in zero leaf-volume must have zero ambient volume. Fubini's nightmare occurs when a smooth-leaved foliation fails absolute continuity, admitting a full-measure set intersecting every leaf in a null (even finite) set.
 
@@ -6204,7 +6204,7 @@
 
 **Remember:** Minimizing ∑ h(x<sub>n</sub>, x<sub>n+1</sub>) yields order-preserving Aubry–Mather cantori at every irrational rotation number.
 
-*Makes the theorem clean to state or prove.* Rank \#2841. MSC 37E40 (Dynamical aspects of twist maps), 37J51. arXiv math.DS, math.SG. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#6227. MSC 37E40 (Dynamical aspects of twist maps), 37J51. arXiv math.DS, math.SG. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** An area-preserving monotone twist map of the cylinder has a generating function h(x, x′) whose orbits are stationary points of the formal action ∑ h(x<sub>n</sub>, x<sub>n+1</sub>) (as in the Frenkel–Kontorova chain). Globally action-minimizing orbits form Aubry–Mather sets.
 
@@ -6223,7 +6223,7 @@
 
 **Remember:** Smooth tangent switches forbid backtracking on iterates so a nonnegative matrix computes surface dilatation.
 
-*Rules out counterexamples.* Rank \#4692. MSC 37E25 (Dynamical systems involving maps of trees and graphs), 37E30, 57K20. arXiv math.DS, math.GT. Level 4: research. Mechanism: Build from Canonical Atoms.
+*Rules out counterexamples.* Rank \#8739. MSC 37E25 (Dynamical systems involving maps of trees and graphs), 37E30, 57K20. arXiv math.DS, math.GT. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A train track on a surface is an embedded graph whose edges meet tangentially at smooth switches (so paths pass through switches without sharp reversals). A train-track map sends vertices to vertices and edges to tight paths whose iterates never backtrack.
 
@@ -6242,7 +6242,7 @@
 
 **Remember:** Suspending a disk periodic orbit yields a braid whose pseudo-Anosov type forces infinitely many other orbits.
 
-*Makes the theorem clean to state or prove.* Rank \#9085. MSC 37E15 (Combinatorial dynamics (types of periodic orbits)), 37E30, 20F36. arXiv math.DS, math.GT. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#6687. MSC 37E15 (Combinatorial dynamics (types of periodic orbits)), 37E30, 20F36. arXiv math.DS, math.GT. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** For an orientation-preserving homeomorphism f of the disk D² with an n-point periodic orbit P, suspending an isotopy from id to f traces P as an n-strand geometric braid in D² × \[0, 1\], determining a conjugacy class in the Artin braid group B<sub>n</sub> (the braid type of P).
 
@@ -6261,7 +6261,7 @@
 
 **Remember:** Forbidding any prefix {1, …, k} from mapping to itself stops an interval exchange from splitting into two.
 
-*Rules out counterexamples.* Rank \#13427. MSC 37E05 (Dynamical systems involving maps of the interval), 37A25, 32G15. arXiv math.DS. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#13514. MSC 37E05 (Dynamical systems involving maps of the interval), 37A25, 32G15. arXiv math.DS. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An interval exchange transformation cuts the interval \[0, 1) into n pieces of lengths λ<sub>1</sub>, …, λ<sub>n</sub> and puts them back in a new order, given by a permutation π, moving each piece by a translation. The permutation is irreducible if for no k with 0 &lt; k &lt; n it maps the set {1, …, k} to itself.
 
@@ -6281,7 +6281,7 @@
 
 **Remember:** A wandering Fatou component gives infinitely many Beltrami deformations, exceeding finite rational-map moduli.
 
-*True by definition. Confidence: medium.* Rank \#3773. MSC 37F31 (Quasiconformal methods in holomorphic dynamics; quasiconformal dynamics), 37F10, 30C62. arXiv math.DS, math.CV. Level 4: research. Mechanism: Reparametrize to Linearize.
+*True by definition. Confidence: medium.* Rank \#6535. MSC 37F31 (Quasiconformal methods in holomorphic dynamics; quasiconformal dynamics), 37F10, 30C62. arXiv math.DS, math.CV. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Let f be a rational map of the Riemann sphere. An f-invariant Beltrami coefficient is a measurable function μ on the sphere with sup\|μ\| &lt; 1 and μ(f(z))·conj(f′(z))/f′(z) = μ(z) almost everywhere; it is a measurable field of small ellipses that f preserves. The quasiconformal deformation of f by μ is the map φ∘f∘φ<sup>−1</sup>, where φ is the homeomorphism of the sphere that solves the Beltrami equation ∂φ/∂z̄ = μ·∂φ/∂z.
 
@@ -6299,7 +6299,7 @@
 
 **Remember:** A universal Margulis constant forces short-displacement subgroups virtually nilpotent, isolating thin cusps.
 
-*True by definition.* Rank \#4712. MSC 37F40 (Geometric limits in holomorphic dynamics), 53C22, 37F32. arXiv math.GT, math.DG. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#6034. MSC 37F40 (Geometric limits in holomorphic dynamics), 53C22, 37F32. arXiv math.GT, math.DG. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a complete hyperbolic n-manifold M = ℍ<sup>n</sup>/Γ and ε &gt; 0, the ε-thin part M<sub>(0,ε\]</sub> consists of points with injectivity radius below ε/2, where nontrivial elements of Γ displace lifts by at most ε.
 
@@ -6317,7 +6317,7 @@
 
 **Remember:** A proper degree-2 cover U → V (Ū ⊂ V) straightens quasiconformally to a genuine quadratic z² + c.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#5399. MSC 37F25 (Renormalization of holomorphic dynamical systems), 37F46, 37F31. arXiv math.DS, math.CV. Level 4: research. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#5583. MSC 37F25 (Renormalization of holomorphic dynamical systems), 37F46, 37F31. arXiv math.DS, math.CV. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A quadratic-like mapping is a proper degree-2 holomorphic map g: U → V between topological disks with Ū ⊂ V. A polynomial f is renormalizable if some iterate f<sup>p</sup> restricts to a quadratic-like map around its critical point.
 
@@ -6335,7 +6335,7 @@
 
 **Remember:** Finite generation of Γ forces Ω(Γ)/Γ to be finitely many punctured compact Riemann surfaces.
 
-*Makes the theorem clean to state or prove.* Rank \#5418. MSC 37F32 (Fuchsian and Kleinian groups as dynamical systems), 30F40. arXiv math.GT, math.CV. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#10875. MSC 37F32 (Fuchsian and Kleinian groups as dynamical systems), 30F40. arXiv math.GT, math.CV. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A finitely generated Kleinian group Γ ⊂ PSL(2, ℂ) acts properly discontinuously on its region of discontinuity Ω(Γ) ⊂ ℂ̂, forming a quotient Riemann surface Ω(Γ)/Γ.
 
@@ -6353,7 +6353,7 @@
 
 **Remember:** Recording each degenerate end's geodesic lamination extends Mostow rigidity to infinite-volume 3-manifolds.
 
-*Makes the theorem clean to state or prove.* Rank \#6437. MSC 37F32 (Fuchsian and Kleinian groups as dynamical systems), 57K32. arXiv math.GT, math.DS. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#12251. MSC 37F32 (Fuchsian and Kleinian groups as dynamical systems), 57K32. arXiv math.GT, math.DS. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a geometrically infinite end of a hyperbolic 3-manifold M = ℍ³/Γ, its ending lamination is the unique minimal filling geodesic lamination on the boundary surface approximated by simple closed geodesics exiting the end.
 
@@ -6371,7 +6371,7 @@
 
 **Remember:** An invariant Jordan-curve limit set splits ℂ̂ into two disks, uniformizing any pair of surfaces at once.
 
-*True by definition.* Rank \#7273. MSC 37F32 (Fuchsian and Kleinian groups as dynamical systems), 37F34. arXiv math.GT, math.CV. Level 4: research. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#8759. MSC 37F32 (Fuchsian and Kleinian groups as dynamical systems), 37F34. arXiv math.GT, math.CV. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A quasi-Fuchsian group is a Kleinian group Γ whose limit set Λ(Γ) is a Jordan curve (in fact a quasicircle) separating the Riemann sphere into two invariant simply connected components Ω⁺ and Ω⁻.
 
@@ -6389,7 +6389,7 @@
 
 **Remember:** Requiring conjugacy only on J(f) makes J-stable maps open and dense in any holomorphic family.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#8036. MSC 37F15 (Expanding holomorphic maps; hyperbolicity; structural stability of holomorphic dynamical systems), 37F44. arXiv math.DS, math.CV. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13180. MSC 37F15 (Expanding holomorphic maps; hyperbolicity; structural stability of holomorphic dynamical systems), 37F44. arXiv math.DS, math.CV. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** In a holomorphic family {f\_λ} of rational maps, a parameter λ₀ is J-stable if the restrictions f\_λ\|<sub>J(f\_λ)</sub> are topologically conjugate to f<sub>λ₀</sub>\|\_{J(f<sub>λ₀</sub>)} via a continuous family of homeomorphisms for all λ near λ₀.
 
@@ -6407,7 +6407,7 @@
 
 **Remember:** Encoding periodic multipliers in a Ruelle zeta function gives hyperbolic Julia dimension as a pressure zero.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#8060. MSC 37F35 (Conformal densities and Hausdorff dimension for holomorphic dynamical systems), 37C30, 37D35. arXiv math.DS, math.CV. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9921. MSC 37F35 (Conformal densities and Hausdorff dimension for holomorphic dynamical systems), 37C30, 37D35. arXiv math.DS, math.CV. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Ruelle zeta function ζ<sub>t</sub>(z) = exp(∑<sub>n≥1</sub> (z<sup>n</sup>/n) ∑<sub>f<sup>n</sup>(x)=x</sub> \|(f<sup>n</sup>)'(x)\|<sup>-t</sup>) encodes the derivatives along periodic orbits of an expanding holomorphic map f as an Euler product.
 
@@ -6425,7 +6425,7 @@
 
 **Remember:** Taking dd<sup>c</sup> of forward and backward escape rates builds invariant currents whose wedge is maximal entropy.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9106. MSC 37F80 (Higher-dimensional holomorphic and meromorphic dynamics), 32U05. arXiv math.DS, math.CV. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#5839. MSC 37F80 (Higher-dimensional holomorphic and meromorphic dynamics), 32U05. arXiv math.DS, math.CV. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** For a complex Hénon automorphism f(x, y) = (y, p(y) − δx) of ℂ² (deg p = d ≥ 2), the forward and backward escape functions G±(z) = lim<sub>n→∞</sub> d<sup>-n</sup> log⁺‖f<sup>±n</sup>(z)‖ are continuous plurisubharmonic functions whose Laplacians T± = (1/2π) dd<sup>c</sup> G± are closed positive invariant currents.
 
@@ -6443,7 +6443,7 @@
 
 **Remember:** Pulling back linearization on a ℂ<sup>n</sup> Hénon attracting basin builds a proper subdomain biholomorphic to ℂ<sup>n</sup>.
 
-*Rules out counterexamples.* Rank \#10271. MSC 37F80 (Higher-dimensional holomorphic and meromorphic dynamics), 32H50. arXiv math.CV, math.DS. Level 4: research. Mechanism: Reparametrize to Linearize.
+*Rules out counterexamples.* Rank \#12049. MSC 37F80 (Higher-dimensional holomorphic and meromorphic dynamics), 32H50. arXiv math.CV, math.DS. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A Fatou–Bieberbach domain is a proper open subset Ω ⊊ ℂ<sup>n</sup> (n ≥ 2) that is biholomorphically equivalent to all of ℂ<sup>n</sup>, showing that Liouville's one-variable rigidity fails in higher dimensions.
 
@@ -6461,7 +6461,7 @@
 
 **Remember:** Integrating the δ-th Poisson kernel power against a δ-conformal density gives an eigenfunction of value δ(2−δ).
 
-*True by definition. Confidence: medium.* Rank \#11363. MSC 37F32 (Fuchsian and Kleinian groups as dynamical systems), 58J50, 30F40. arXiv math.DS, math.GT. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*True by definition. Confidence: medium.* Rank \#13160. MSC 37F32 (Fuchsian and Kleinian groups as dynamical systems), 58J50, 30F40. arXiv math.DS, math.GT. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Let Γ be a discrete group of isometries of hyperbolic 3-space ℍ<sup>3</sup> in the unit ball model; it also acts on the boundary sphere. A conformal density of dimension δ for Γ is a finite measure μ on the sphere with μ(γ(A)) = ∫<sub>A</sub> \|γ′\|<sup>δ</sup> dμ for all γ in Γ and all Borel sets A, where \|γ′\| is the factor by which γ stretches the round metric. The Patterson–Sullivan measure is such a μ carried by the limit set of Γ, the set where orbits accumulate, with δ the critical exponent: the infimum of the numbers s for which the sum over γ of e<sup>−s·d(x, γx)</sup> converges.
 
@@ -6481,7 +6481,7 @@
 
 **Remember:** Disjoint hyperbolic chords linking co-landing rays model locally connected Julia sets as S¹ quotients.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11384. MSC 37F20 (Combinatorics and topology in relation with holomorphic dynamical systems), 57M50. arXiv math.DS, math.GT. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12556. MSC 37F20 (Combinatorics and topology in relation with holomorphic dynamical systems), 57M50. arXiv math.DS, math.GT. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A Thurston invariant lamination for a degree-d polynomial is a closed collection of disjoint hyperbolic geodesics (chords) in the unit disk, preserved under θ ↦ dθ mod 1, whose endpoints identify external rays landing at the same point of J(f).
 
@@ -6499,7 +6499,7 @@
 
 **Remember:** Convergence of ∑ (log q<sub>n+1</sub>)/qₙ sharply characterizes analytic linearization of quadratic z² + e<sup>2πiα</sup>z.
 
-*Rules out counterexamples.* Rank \#11713. MSC 37F50 (Small divisors, rotation domains and linearization in holomorphic dynamics). arXiv math.DS, math.CV. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#13247. MSC 37F50 (Small divisors, rotation domains and linearization in holomorphic dynamics). arXiv math.DS, math.CV. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An irrational number α with continued-fraction convergents pₙ/qₙ is a Brjuno number if the Brjuno sum B(α) = ∑<sub>n≥0</sub> (log q<sub>n+1</sub>)/qₙ converges.
 
@@ -6518,7 +6518,7 @@
 
 **Remember:** Compact Hausdorff closeness on closed subgroups makes Kleinian group sequences compact for geometric limits.
 
-*Makes the theorem clean to state or prove.* Rank \#11724. MSC 37F40 (Geometric limits in holomorphic dynamics), 22E40. arXiv math.GT, math.DS. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#10395. MSC 37F40 (Geometric limits in holomorphic dynamics), 22E40. arXiv math.GT, math.DS. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The Chabauty topology on the space of closed subgroups of a locally compact group G makes two subgroups close when their intersections with every compact ball are close in the Hausdorff metric.
 
@@ -6536,7 +6536,7 @@
 
 **Remember:** Singular hyperbolicity lets the Lorenz attractor contain a saddle equilibrium yet persist openly.
 
-*Makes the theorem clean to state or prove.* Rank \#3793. MSC 37G35 (Dynamical aspects of attractors and their bifurcations), 37D45, 37D30. arXiv math.DS, nlin.CD. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#8873. MSC 37G35 (Dynamical aspects of attractors and their bifurcations), 37D45, 37D30. arXiv math.DS, nlin.CD. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The Lorenz attractor is a transitive strange attractor containing a hyperbolic saddle equilibrium at the origin whose stable manifold splits the Poincaré return map into two expanding branches.
 
@@ -6554,7 +6554,7 @@
 
 **Remember:** Unfolding a dissipative quadratic homoclinic tangency creates persistent tangencies and Newhouse sinks.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#4733. MSC 37G25 (Bifurcations connected with nontransversal intersection in dynamical systems), 37G30, 37D05. arXiv math.DS, nlin.CD. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples. Confidence: medium.* Rank \#12109. MSC 37G25 (Bifurcations connected with nontransversal intersection in dynamical systems), 37G30, 37D05. arXiv math.DS, nlin.CD. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A quadratic homoclinic tangency of a dissipative planar diffeomorphism is a point where the stable and unstable manifolds of a saddle fixed point (with \|det Df\| &lt; 1) meet tangentially with nonzero relative curvature.
 
@@ -6572,7 +6572,7 @@
 
 **Remember:** Excluding early critical returns proves chaotic parameters fill positive Lebesgue measure in logistic maps.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#4750. MSC 37G30 (Infinite nonwandering sets arising in bifurcations of dynamical systems), 37E05. arXiv math.DS, nlin.CD. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples. Confidence: medium.* Rank \#11459. MSC 37G30 (Infinite nonwandering sets arising in bifurcations of dynamical systems), 37E05. arXiv math.DS, nlin.CD. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The logistic family f<sub>r</sub>(x) = r x(1 − x) on \[0, 1\] is the prototypical unimodal bifurcation family whose dynamics transitions through a period-doubling cascade into an intricate mix of periodic windows and chaotic regimes.
 
@@ -6590,7 +6590,7 @@
 
 **Remember:** When a 3D saddle-focus loop has λ<sub>u</sub> &gt; \|Re λ<sub>s</sub>\|, spiraling returns fold into countably many horseshoes.
 
-*True by definition. Confidence: medium.* Rank \#5438. MSC 37G20 (Hyperbolic singular points with homoclinic trajectories in dynamical systems), 37D05. arXiv math.DS, nlin.CD. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition. Confidence: medium.* Rank \#12250. MSC 37G20 (Hyperbolic singular points with homoclinic trajectories in dynamical systems), 37D05. arXiv math.DS, nlin.CD. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Shilnikov saddle-focus homoclinic connection in ℝ³ connects an equilibrium with eigenvalues γ &gt; 0 and −ρ ± iω (ρ, ω &gt; 0) back to itself, with saddle index δ = ρ/γ measuring contraction versus expansion.
 
@@ -6608,7 +6608,7 @@
 
 **Remember:** A saddle-node cycle with spiraled return lets a stable cycle vanish with both period and length → ∞.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#12235. MSC 37G25 (Bifurcations connected with nontransversal intersection in dynamical systems), 37G15. arXiv math.DS, nlin.CD. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples. Confidence: medium.* Rank \#12939. MSC 37G25 (Bifurcations connected with nontransversal intersection in dynamical systems), 37G15. arXiv math.DS, nlin.CD. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A blue-sky catastrophe is a codimension-1 nonlocal bifurcation of flows in dimension ≥ 3 in which a stable periodic orbit disappears as both its period and its arc length diverge to infinity while staying inside a bounded compact region.
 
@@ -6626,7 +6626,7 @@
 
 **Remember:** The Freidlin–Wentzell action I(φ) = (1/2)∫\|φ′ − b(φ)\|² dt pins down small-noise escapes variationally.
 
-*True by definition.* Rank \#2857. MSC 37H30 (Stability theory for random and stochastic dynamical systems), 60F10, 34F05. arXiv math.PR, math.DS. Level 4: research. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#8614. MSC 37H30 (Stability theory for random and stochastic dynamical systems), 60F10, 34F05. arXiv math.PR, math.DS. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For dX<sub>t</sub><sup>ε</sup> = b(X<sub>t</sub><sup>ε</sup>) dt + √ε dW<sub>t</sub>, the Freidlin–Wentzell action functional is I<sub>T</sub>(φ) = (1/2) ∫₀<sup>T</sup> \|φ′(t) − b(φ(t))\|² dt, and the quasipotential V(x₀, y) = inf<sub>T, φ: x₀→y</sub> I<sub>T</sub>(φ) measures the minimal noise cost to reach y from x₀.
 
@@ -6644,7 +6644,7 @@
 
 **Remember:** Forbidding compact subgroups and invariant subspace unions forces SL(d, ℝ) random products to grow.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#3817. MSC 37H15 (Random dynamical systems aspects of multiplicative ergodic theory, Lyapunov exponents), 60B20. arXiv math.DS, math.PR. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples. Confidence: medium.* Rank \#8701. MSC 37H15 (Random dynamical systems aspects of multiplicative ergodic theory, Lyapunov exponents), 60B20. arXiv math.DS, math.PR. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** For an i.i.d. sequence of matrices A<sub>n</sub> ∈ SL(d, ℝ) with E\[log⁺‖A₁‖\] &lt; ∞, the top Lyapunov exponent λ₁ = lim<sub>n→∞</sub> (1/n) log ‖A<sub>n</sub> ⋯ A₁‖ measures the exponential growth rate of random matrix products.
 
@@ -6662,7 +6662,7 @@
 
 **Remember:** Rewinding noise to θ<sub>−t</sub>ω and evolving to time 0 freezes the noise path so compact random attractors exist.
 
-*Makes the theorem clean to state or prove.* Rank \#12599. MSC 37H05 (General theory of random and stochastic dynamical systems), 37H30. arXiv math.DS, math.PR. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#13534. MSC 37H05 (General theory of random and stochastic dynamical systems), 37H30. arXiv math.DS, math.PR. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a random dynamical system φ over a noise flow θₜ, the pullback attractor 𝒜(ω) is a random compact invariant set satisfying φ(t, ω)𝒜(ω) = 𝒜(θₜω) that attracts every bounded set B in the pullback sense: dist(φ(t, θ<sub>−t</sub>ω)B, 𝒜(ω)) → 0 as t → ∞.
 
@@ -6681,7 +6681,7 @@
 
 **Remember:** Requiring \|ω · k\| ≥ γ/‖k‖<sup>τ</sup> tames small divisors in Newton iteration, keeping KAM tori under perturbation.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#873. MSC 37J40 (Perturbations of finite-dimensional Hamiltonian systems, normal forms, small divisors, KAM theory, Arnol'd diffusion), 37C55, 70H08. arXiv math.DS, math.SG. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples. Confidence: medium.* Rank \#3461. MSC 37J40 (Perturbations of finite-dimensional Hamiltonian systems, normal forms, small divisors, KAM theory, Arnol'd diffusion), 37C55, 70H08. arXiv math.DS, math.SG. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A frequency vector ω in ℝᵈ is Diophantine if it stays quantitatively away from every resonance ω · k = 0. Precisely, some γ, τ &gt; 0 make \|ω · k\| at least γ divided by ‖k‖ to the power τ for every nonzero integer vector k.
 
@@ -6697,7 +6697,7 @@
 
 **Remember:** Counting J-holomorphic cylinders between 1-periodic orbits yields Floer homology isomorphic to H\_\*(M).
 
-*Makes the theorem clean to state or prove.* Rank \#882. MSC 37J12 (Fixed points and periodic points of finite-dimensional Hamiltonian and Lagrangian systems), 53D40, 37J46. arXiv math.SG, math.DS. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#833. MSC 37J12 (Fixed points and periodic points of finite-dimensional Hamiltonian and Lagrangian systems), 53D40, 37J46. arXiv math.SG, math.DS. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Symplectic Floer homology HF\_\*(M, H) is the homology of a chain complex generated by contractible 1-periodic orbits of a nondegenerate Hamiltonian H<sub>t</sub>, with differential counting finite-energy Floer trajectories (perturbed J-holomorphic cylinders) between orbits of Conley–Zehnder index difference 1.
 
@@ -6715,7 +6715,7 @@
 
 **Remember:** Requiring time-dependent Hamiltonian generation turns fixed points into critical points of loop action.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#1433. MSC 37J12 (Fixed points and periodic points of finite-dimensional Hamiltonian and Lagrangian systems), 53D40. arXiv math.SG, math.DS. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#5175. MSC 37J12 (Fixed points and periodic points of finite-dimensional Hamiltonian and Lagrangian systems), 53D40. arXiv math.SG, math.DS. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A Hamiltonian diffeomorphism of a closed symplectic manifold (M, ω) is the time-1 flow of a smooth 1-periodic Hamiltonian H<sub>t</sub>: M → ℝ, excluding non-Hamiltonian symplectic translations like irrational torus shifts.
 
@@ -6733,7 +6733,7 @@
 
 **Remember:** Above 2 DOF, N-tori do not separate (2N − 1)-shells, letting orbits drift O(1) along whiskered chains.
 
-*Rules out counterexamples.* Rank \#3835. MSC 37J40 (Perturbations of finite-dimensional Hamiltonian systems, normal forms, small divisors, KAM theory, Arnol'd diffusion), 70H08. arXiv math.DS, math.SG. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#10162. MSC 37J40 (Perturbations of finite-dimensional Hamiltonian systems, normal forms, small divisors, KAM theory, Arnol'd diffusion), 70H08. arXiv math.DS, math.SG. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Arnold diffusion is the O(1) drift of action variables in an arbitrarily small perturbation H(I, θ) = H₀(I) + ε H₁(I, θ) of an integrable Hamiltonian with N ≥ 3 degrees of freedom.
 
@@ -6751,7 +6751,7 @@
 
 **Remember:** Linearizing along an orbit gives a differential Galois group that must have abelian G⁰ if integrable.
 
-*Rules out counterexamples.* Rank \#6466. MSC 37J30 (Obstructions to integrability for finite-dimensional Hamiltonian and Lagrangian systems (nonintegrability criteria)), 12H05, 37J35. arXiv math.DS, math.AG. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Rules out counterexamples.* Rank \#7943. MSC 37J30 (Obstructions to integrability for finite-dimensional Hamiltonian and Lagrangian systems (nonintegrability criteria)), 12H05, 37J35. arXiv math.DS, math.AG. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Given a particular non-constant solution Γ of a complex Hamiltonian system, its normal variational equation is a linear ODE along Γ whose symmetry group of solution-field automorphisms is an algebraic Lie group, the differential Galois group G.
 
@@ -6769,7 +6769,7 @@
 
 **Remember:** A transverse vector field expanding ω at unit rate gives a symplectic condition guaranteeing a closed orbit.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#9642. MSC 37J46 (Periodic, homoclinic and heteroclinic orbits of finite-dimensional Hamiltonian systems), 53D10. arXiv math.SG, math.DS. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples. Confidence: medium.* Rank \#12532. MSC 37J46 (Periodic, homoclinic and heteroclinic orbits of finite-dimensional Hamiltonian systems), 53D10. arXiv math.SG, math.DS. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A hypersurface S has contact type when some vector field Y near S crosses S transversally and expands the symplectic form ω at unit rate. Unit rate means that the rate of change of ω along the flow of Y equals ω. Star-shaped hypersurfaces in ℝ²ⁿ have contact type, with Y half the radial vector field.
 
@@ -6790,7 +6790,7 @@
 
 **Remember:** Conley–Zehnder index ≥ 3 on closed orbits replaces convexity to yield a global disk section in ℝ⁴.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9660. MSC 37J46 (Periodic, homoclinic and heteroclinic orbits of finite-dimensional Hamiltonian systems), 53D10, 37J55. arXiv math.SG, math.DS. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11672. MSC 37J46 (Periodic, homoclinic and heteroclinic orbits of finite-dimensional Hamiltonian systems), 53D10, 37J55. arXiv math.SG, math.DS. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A star-shaped hypersurface in ℝ⁴ is dynamically convex when every periodic orbit of the Hamiltonian flow on it has Conley–Zehnder index at least 3. This index is an integer that measures how much nearby orbits wind around the orbit. Unlike convexity, the condition is unchanged by symplectomorphisms, the maps that preserve the symplectic form.
 
@@ -6809,7 +6809,7 @@
 
 **Remember:** In an affine bracket pencil A + λB, Casimirs at two distinct shifts commute for every λ.
 
-*True by definition.* Rank \#10287. MSC 37J35 (Completely integrable finite-dimensional Hamiltonian systems, integration methods, integrability tests), 53D17, 37J37. arXiv math.SG, math.DS. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#11876. MSC 37J35 (Completely integrable finite-dimensional Hamiltonian systems, integration methods, integrability tests), 53D17, 37J37. arXiv math.SG, math.DS. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Poisson pencil is a family of brackets 𝒜 + λℬ in which every member, and ℬ itself, is a Poisson bracket. A Casimir of one member is a function whose bracket with every function vanishes for that member.
 
@@ -6827,7 +6827,7 @@
 
 **Remember:** Affine abelian-variety fibers with linear flows make every coordinate meromorphic in complex time.
 
-*True by definition. Confidence: medium.* Rank \#10836. MSC 37J35 (Completely integrable finite-dimensional Hamiltonian systems, integration methods, integrability tests), 37J38, 14H70. arXiv math.DS, math.AG. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*True by definition. Confidence: medium.* Rank \#2514. MSC 37J35 (Completely integrable finite-dimensional Hamiltonian systems, integration methods, integrability tests), 37J38, 14H70. arXiv math.DS, math.AG. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A complex integrable system is algebraically completely integrable when each generic level set is an abelian variety with a divisor, a hypersurface, removed. An abelian variety is a compact complex torus cut out by polynomial equations. The Hamiltonian vector fields must be translation invariant on that torus.
 
@@ -6845,7 +6845,7 @@
 
 **Remember:** Integral Hessians spanning a Cartan subalgebra split singularities into Williamson's three blocks.
 
-*True by definition. Confidence: medium.* Rank \#10861. MSC 37J35 (Completely integrable finite-dimensional Hamiltonian systems, integration methods, integrability tests), 37J39, 70H06. arXiv math.SG, math.DS. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition. Confidence: medium.* Rank \#12145. MSC 37J35 (Completely integrable finite-dimensional Hamiltonian systems, integration methods, integrability tests), 37J39, 70H06. arXiv math.SG, math.DS. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A critical point where all n integrals have zero differential is nondegenerate when their Hessians span a Cartan subalgebra of the quadratic forms. These forms make a Lie algebra under the Poisson bracket, and a Cartan subalgebra is a maximal commutative subalgebra of elements diagonalizable over ℂ. Points of higher rank are treated the same way after the regular directions are split off.
 
@@ -6864,7 +6864,7 @@
 
 **Remember:** Definiteness of ∇²h orthogonal to ∇h traps resonant action drift by energy conservation for exponential times.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#11738. MSC 37J40 (Perturbations of finite-dimensional Hamiltonian systems, normal forms, small divisors, KAM theory, Arnol'd diffusion), 70H08. arXiv math.DS. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples. Confidence: medium.* Rank \#13495. MSC 37J40 (Perturbations of finite-dimensional Hamiltonian systems, normal forms, small divisors, KAM theory, Arnol'd diffusion), 70H08. arXiv math.DS. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Write an integrable Hamiltonian with n degrees of freedom as h(I), a function of the action variables I that label its invariant tori. It is quasi-convex when its Hessian is definite on directions orthogonal to its gradient ∇h, the frequency vector. So h changes quadratically when the actions move orthogonally to the frequencies.
 
@@ -6882,7 +6882,7 @@
 
 **Remember:** Global action variables fix a 2π-periodic lattice basis, so nontrivial monodromy around a loop forbids them.
 
-*True by definition.* Rank \#12245. MSC 37J35 (Completely integrable finite-dimensional Hamiltonian systems, integration methods, integrability tests), 37J39. arXiv math.DS, math.SG. Level 4: research. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#12118. MSC 37J35 (Completely integrable finite-dimensional Hamiltonian systems, integration methods, integrability tests), 37J39. arXiv math.DS, math.SG. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Take a regular value with a compact connected fibre. The times t in ℝⁿ at which the commuting flows return every point of the fibre to itself form the period lattice. Hamiltonian monodromy is the change of basis of the lattice after one trip around a loop of regular values.
 
@@ -6900,7 +6900,7 @@
 
 **Remember:** Excluding hyperbolic singularities in a proper circle-invariant 4D system forces connected fibers.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#12416. MSC 37J35 (Completely integrable finite-dimensional Hamiltonian systems, integration methods, integrability tests), 53D20, 37J39. arXiv math.SG, math.DS. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples. Confidence: medium.* Rank \#12862. MSC 37J35 (Completely integrable finite-dimensional Hamiltonian systems, integration methods, integrability tests), 53D20, 37J39. arXiv math.SG, math.DS. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A semitoric system on a 4-manifold is an integrable system (J, H) in which J generates a circle action and is proper. Proper means that preimages of compact sets are compact. Every singular point must be nondegenerate with only elliptic or focus-focus blocks, so no hyperbolic block occurs.
 
@@ -6919,7 +6919,7 @@
 
 **Remember:** Vanishing of ω and c₁ on all spheres makes action disk-independent and excludes irrational S² rotations.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#13349. MSC 37J46 (Periodic, homoclinic and heteroclinic orbits of finite-dimensional Hamiltonian systems), 37J12, 53D40. arXiv math.SG, math.DS. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples. Confidence: medium.* Rank \#13252. MSC 37J46 (Periodic, homoclinic and heteroclinic orbits of finite-dimensional Hamiltonian systems), 37J12, 53D40. arXiv math.SG, math.DS. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A closed symplectic manifold is symplectically aspherical when the symplectic form and the first Chern class both integrate to zero over every sphere in it. The first Chern class measures how the tangent bundle twists. Tori and surfaces of positive genus qualify, but the two-sphere does not, since its symplectic form gives it positive area.
 
@@ -6938,7 +6938,7 @@
 
 **Remember:** Shiota's theorem characterizes curve Jacobians by the single condition that 2 ∂<sub>x</sub>² log θ solves KP.
 
-*True by definition.* Rank \#1816. MSC 37K20 (Relations of infinite-dimensional Hamiltonian and Lagrangian dynamical systems with algebraic geometry, complex analysis, and special functions), 14H42, 14K25. arXiv math.AG, nlin.SI. Level 4: research. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#6179. MSC 37K20 (Relations of infinite-dimensional Hamiltonian and Lagrangian dynamical systems with algebraic geometry, complex analysis, and special functions), 14H42, 14K25. arXiv math.AG, nlin.SI. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The Schottky problem asks which g × g symmetric period matrices Ω with Im Ω &gt; 0 arise as the Jacobian of an algebraic curve of genus g rather than a general principally polarized abelian variety.
 
@@ -6956,7 +6956,7 @@
 
 **Remember:** Writing u = 2 ∂<sub>x</sub>² log τ turns KdV and KP hierarchies into quadratic Hirota–Plücker bilinear identities.
 
-*True by definition.* Rank \#2262. MSC 37K10 (Completely integrable infinite-dimensional Hamiltonian and Lagrangian systems, integration methods, integrability tests, integrable hierarchies (KdV, KP, Toda, etc.)), 37K20, 35G55. arXiv nlin.SI, math-ph. Level 4: research. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#3354. MSC 37K10 (Completely integrable infinite-dimensional Hamiltonian and Lagrangian systems, integration methods, integrability tests, integrable hierarchies (KdV, KP, Toda, etc.)), 37K20, 35G55. arXiv nlin.SI, math-ph. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A tau-function τ(t₁, t₂, …) of an integrable hierarchy is a potential whose second logarithmic derivatives (such as u = 2 ∂<sub>x</sub>² log τ for KdV and KP) solve the nonlinear PDE, while τ itself satisfies Hirota's quadratic bilinear differential equations.
 
@@ -6974,7 +6974,7 @@
 
 **Remember:** Evaluating −2 ∂<sub>x</sub>² log θ on a hyperelliptic Jacobian yields explicit quasi-periodic finite-gap KdV waves.
 
-*True by definition.* Rank \#2282. MSC 37K20 (Relations of infinite-dimensional Hamiltonian and Lagrangian dynamical systems with algebraic geometry, complex analysis, and special functions), 14H70. arXiv nlin.SI, math.AG. Level 4: research. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#502. MSC 37K20 (Relations of infinite-dimensional Hamiltonian and Lagrangian dynamical systems with algebraic geometry, complex analysis, and special functions), 14H70. arXiv nlin.SI, math.AG. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A finite-gap (algebro-geometric) potential for KdV is a periodic or quasi-periodic potential whose Hill operator −∂<sub>x</sub>² + u has only finitely many (g) instability gaps, defining a genus-g hyperelliptic spectral curve Σ.
 
@@ -6992,7 +6992,7 @@
 
 **Remember:** Adding the Gelfand–Fuks cocycle turns Diff(S¹) coadjoint flow into Magri's second Hamiltonian KdV bracket.
 
-*True by definition.* Rank \#2303. MSC 37K30 (Relations of infinite-dimensional Hamiltonian and Lagrangian dynamical systems with infinite-dimensional Lie algebras and other algebraic structures), 17B68, 37K65. arXiv math-ph, nlin.SI. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3814. MSC 37K30 (Relations of infinite-dimensional Hamiltonian and Lagrangian dynamical systems with infinite-dimensional Lie algebras and other algebraic structures), 17B68, 37K65. arXiv math-ph, nlin.SI. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Virasoro algebra is the unique nontrivial central extension of the Witt algebra of vector fields on S¹ by the Gelfand–Fuks 2-cocycle ∫ (f′g″ − f″g′) dx, with dual space identified with Hill operators c ∂<sub>x</sub>² + u(x).
 
@@ -7010,7 +7010,7 @@
 
 **Remember:** Second Melnikov non-resonance on normal modes lets finite-dimensional KAM tori persist in perturbed PDEs.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#2325. MSC 37K55 (Perturbations, KAM theory for infinite-dimensional Hamiltonian and Lagrangian systems), 37J40, 35B15. arXiv math.AP, math.DS. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples. Confidence: medium.* Rank \#6257. MSC 37K55 (Perturbations, KAM theory for infinite-dimensional Hamiltonian and Lagrangian systems), 37J40, 35B15. arXiv math.AP, math.DS. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** In a perturbed integrable Hamiltonian PDE H = ∑ ω<sub>j</sub> I<sub>j</sub> + ε P(q, p) on a compact domain, infinite-dimensional KAM theory imposes Diophantine non-resonance not only on tangential frequencies k·ω but also on normal-mode combinations k·ω + Ω<sub>i</sub> ± Ω<sub>j</sub> (second Melnikov conditions).
 
@@ -7028,7 +7028,7 @@
 
 **Remember:** Centrally extending loop algebras builds affine Kac–Moody algebras whose reductions yield soliton PDEs.
 
-*True by definition.* Rank \#2870. MSC 37K30 (Relations of infinite-dimensional Hamiltonian and Lagrangian dynamical systems with infinite-dimensional Lie algebras and other algebraic structures), 17B67, 37K10. arXiv math.RT, nlin.SI. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1972. MSC 37K30 (Relations of infinite-dimensional Hamiltonian and Lagrangian dynamical systems with infinite-dimensional Lie algebras and other algebraic structures), 17B67, 37K10. arXiv math.RT, nlin.SI. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An affine Lie algebra 𝔤̂ is the universal central extension of the loop algebra L𝔤 = 𝔤 ⊗ ℂ\[λ, λ⁻¹\] of a finite-dimensional simple Lie algebra 𝔤, equipped with a grading derivation d and a spectral parameter λ.
 
@@ -7046,7 +7046,7 @@
 
 **Remember:** Slicing spacetime into 3-metrics g<sub>ij</sub> and momenta π<sup>ij</sup> casts Einstein's equations as constrained Hamiltonians.
 
-*Makes the theorem clean to state or prove.* Rank \#3861. MSC 37K65 (Hamiltonian systems on groups of diffeomorphisms and on manifolds of mappings and metrics), 83C05, 37K06. arXiv gr-qc, math.DG. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#9924. MSC 37K65 (Hamiltonian systems on groups of diffeomorphisms and on manifolds of mappings and metrics), 83C05, 37K06. arXiv gr-qc, math.DG. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Arnowitt–Deser–Misner (ADM) formalism decomposes a Lorentzian 4-spacetime into a 1-parameter family of spacelike slices with induced Riemannian 3-metric g<sub>ij</sub>, conjugate extrinsic-curvature momentum π<sup>ij</sup>, lapse N, and shift vector N<sup>i</sup>.
 
@@ -7064,7 +7064,7 @@
 
 **Remember:** A flat metric plus potential-derived tangent product turns WDVV associativity into bi-Hamiltonian PDEs.
 
-*True by definition.* Rank \#6493. MSC 37K25 (Relations of infinite-dimensional Hamiltonian and Lagrangian dynamical systems with topology, geometry and differential geometry), 53D45, 37K10. arXiv math.DG, nlin.SI. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#7459. MSC 37K25 (Relations of infinite-dimensional Hamiltonian and Lagrangian dynamical systems with topology, geometry and differential geometry), 53D45, 37K10. arXiv math.DG, nlin.SI. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Frobenius manifold is a flat Riemannian manifold (M, η) whose tangent spaces carry a smooth commutative associative Frobenius algebra product c<sub>ij</sub><sup>k</sup> = η<sup>kl</sup> ∂<sub>i</sub> ∂<sub>j</sub> ∂<sub>l</sub> F derived from a single prepotential F.
 
@@ -7082,7 +7082,7 @@
 
 **Remember:** Branching Bloch multipliers over 2g + 1 gap edges builds a hyperelliptic curve linearizing periodic KdV.
 
-*Makes the theorem clean to state or prove.* Rank \#7292. MSC 37K20 (Relations of infinite-dimensional Hamiltonian and Lagrangian dynamical systems with algebraic geometry, complex analysis, and special functions), 14H70. arXiv math.AG, nlin.SI. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#8213. MSC 37K20 (Relations of infinite-dimensional Hamiltonian and Lagrangian dynamical systems with algebraic geometry, complex analysis, and special functions), 14H70. arXiv math.AG, nlin.SI. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** For a g-gap periodic potential of the Hill operator −∂<sub>x</sub>² + u, the spectral curve is the hyperelliptic curve y² = ∏<sub>k=0</sub><sup>2g</sup> (λ − λ<sub>k</sub>) branched at the 2g + 1 simple periodic and anti-periodic eigenvalues.
 
@@ -7100,7 +7100,7 @@
 
 **Remember:** Factoring loops LG = L⁺G · L⁻G solves Lax flows and harmonic maps algebraically by dressing.
 
-*True by definition.* Rank \#7316. MSC 37K30 (Relations of infinite-dimensional Hamiltonian and Lagrangian dynamical systems with infinite-dimensional Lie algebras and other algebraic structures), 22E67, 37K15. arXiv math.DG, nlin.SI. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#10363. MSC 37K30 (Relations of infinite-dimensional Hamiltonian and Lagrangian dynamical systems with infinite-dimensional Lie algebras and other algebraic structures), 22E67, 37K15. arXiv math.DG, nlin.SI. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The loop group LG = C<sup>∞</sup>(S¹, G) consists of smooth maps from the circle into a Lie group G, admitting a Birkhoff factorization g(λ) = g\_−(λ) g\_+(λ) on a dense open cell into loops extending holomorphically to \|λ\| &gt; 1 and \|λ\| &lt; 1.
 
@@ -7118,7 +7118,7 @@
 
 **Remember:** Two compatible Poisson brackets drive the Lenard–Magri ladder P₁δHₙ = P₀δHₙ₊₁ of commuting conservation laws.
 
-*True by definition.* Rank \#8087. MSC 37K10 (Completely integrable infinite-dimensional Hamiltonian and Lagrangian systems, integration methods, integrability tests, integrable hierarchies (KdV, KP, Toda, etc.)), 37K06. arXiv nlin.SI, math.SG. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#13114. MSC 37K10 (Completely integrable infinite-dimensional Hamiltonian and Lagrangian systems, integration methods, integrability tests, integrable hierarchies (KdV, KP, Toda, etc.)), 37K06. arXiv nlin.SI, math.SG. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A PDE is bi-Hamiltonian if it can be written as u<sub>t</sub> = P₀ δH₁ = P₁ δH₀ for two compatible Poisson operators P₀, P₁ (meaning every linear combination P₀ + λP₁ satisfies the Jacobi identity). The Lenard–Magri recursion builds Hₙ via P₁ δHₙ = P₀ δHₙ₊₁.
 
@@ -7137,7 +7137,7 @@
 
 **Remember:** Camassa–Holm's bi-Hamiltonian structure admits both complete integrability and finite-time wave breaking.
 
-*Rules out counterexamples.* Rank \#9125. MSC 37K10 (Completely integrable infinite-dimensional Hamiltonian and Lagrangian systems, integration methods, integrability tests, integrable hierarchies (KdV, KP, Toda, etc.)), 37K40, 35Q53. arXiv nlin.SI, math.AP. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Rules out counterexamples.* Rank \#12406. MSC 37K10 (Completely integrable infinite-dimensional Hamiltonian and Lagrangian systems, integration methods, integrability tests, integrable hierarchies (KdV, KP, Toda, etc.)), 37K40, 35Q53. arXiv nlin.SI, math.AP. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Camassa–Holm equation u<sub>t</sub> + 2κ u<sub>x</sub> − u<sub>xxt</sub> + 3u u<sub>x</sub> = 2u<sub>x</sub> u<sub>xx</sub> + u u<sub>xxx</sub> is a bi-Hamiltonian integrable shallow-water equation that, for κ = 0, supports exact peaked solitary waves u(x, t) = c e<sup>−\|x − ct\|</sup> (peakons).
 
@@ -7155,7 +7155,7 @@
 
 **Remember:** Nonlocal Hilbert-transform dispersion makes Benjamin–Ono integrable via a Hardy-space Toeplitz Lax pair.
 
-*True by definition.* Rank \#10310. MSC 37K10 (Completely integrable infinite-dimensional Hamiltonian and Lagrangian systems, integration methods, integrability tests, integrable hierarchies (KdV, KP, Toda, etc.)), 35Q53, 45K05. arXiv math.AP, nlin.SI. Level 4: research. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#11308. MSC 37K10 (Completely integrable infinite-dimensional Hamiltonian and Lagrangian systems, integration methods, integrability tests, integrable hierarchies (KdV, KP, Toda, etc.)), 35Q53, 45K05. arXiv math.AP, nlin.SI. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Benjamin–Ono equation u<sub>t</sub> + u u<sub>x</sub> + H u<sub>xx</sub> = 0 is a nonlocal Hamiltonian integro-differential PDE modeling deep-water internal waves, where H is the Hilbert transform on ℝ or 𝕋.
 
@@ -7173,7 +7173,7 @@
 
 **Remember:** Drinfeld–Sokolov reduction of affine 𝔰𝔩<sub>n</sub> produces W<sub>n</sub> algebras—the second Gelfand–Dickey brackets.
 
-*True by definition. Confidence: medium.* Rank \#10887. MSC 37K30 (Relations of infinite-dimensional Hamiltonian and Lagrangian dynamical systems with infinite-dimensional Lie algebras and other algebraic structures), 17B69. arXiv math-ph, nlin.SI. Level 4: research. Mechanism: Quotient Out Redundancy.
+*True by definition. Confidence: medium.* Rank \#9932. MSC 37K30 (Relations of infinite-dimensional Hamiltonian and Lagrangian dynamical systems with infinite-dimensional Lie algebras and other algebraic structures), 17B69. arXiv math-ph, nlin.SI. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A classical W-algebra (such as W<sub>n</sub> for 𝔰𝔩<sub>n</sub>) is a nonlinear Poisson vertex algebra generated by fields of conformal spins 2, 3, …, n obtained via Drinfeld–Sokolov reduction of an affine Lie algebra, generalizing the spin-2 Virasoro algebra.
 
@@ -7191,7 +7191,7 @@
 
 **Remember:** Replacing Taylor jets with noise-built trees lets singular SPDEs like KPZ close fixed points after renormalization.
 
-*Makes the theorem clean to state or prove.* Rank \#1838. MSC 37L55 (Infinite-dimensional random dynamical systems; stochastic equations), 60H15, 60L30. arXiv math.PR, math.AP. Level 4: research. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#2122. MSC 37L55 (Infinite-dimensional random dynamical systems; stochastic equations), 60H15, 60L30. arXiv math.PR, math.AP. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A regularity structure (A, T, G) replaces classical Taylor polynomials by a graded algebra of formal stochastic symbols (trees built from the noise ξ and heat kernel) together with a structure group G re-centering local expansions around every space–time point.
 
@@ -7210,7 +7210,7 @@
 
 **Remember:** Mixed L<sup>q</sup><sub>t</sub> L<sup>r</sup><sub>x</sub> Strichartz norms turn dispersive decay into contraction bounds for Duhamel integrals.
 
-*Makes the theorem clean to state or prove.* Rank \#3890. MSC 37L50 (Noncompact semigroups, dispersive equations, perturbations of infinite-dimensional dissipative dynamical systems), 35Q55, 35B45. arXiv math.AP. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#8253. MSC 37L50 (Noncompact semigroups, dispersive equations, perturbations of infinite-dimensional dissipative dynamical systems), 35Q55, 35B45. arXiv math.AP. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Strichartz estimate bounds the mixed space–time norm ‖e<sup>itΔ</sup> u<sub>0</sub>‖<sub>L<sup>q</sup><sub>t</sub> L<sup>r</sup><sub>x</sub></sub> ≤ C ‖u<sub>0</sub>‖<sub>L<sup>2</sup></sub> (and its inhomogeneous Duhamel analogue) for sharp admissible pairs (q, r) obeying the scaling relation 2/q + d/r = d/2.
 
@@ -7229,7 +7229,7 @@
 
 **Remember:** Pairing a Lyapunov return set with Malliavin smoothing forces unique SPDE ergodicity under degenerate noise.
 
-*Makes the theorem clean to state or prove.* Rank \#7337. MSC 37L55 (Infinite-dimensional random dynamical systems; stochastic equations), 37L40, 60H07. arXiv math.PR, math.AP. Level 4: research. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove.* Rank \#9828. MSC 37L55 (Infinite-dimensional random dynamical systems; stochastic equations), 37L40, 60H07. arXiv math.PR, math.AP. Level 4: research. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A Markov process on an infinite-dimensional Hilbert space satisfies Harris-type ergodicity when a Lyapunov function forces repeated visits to a bounded set K (Harris recurrence) and the transition semigroup satisfies an asymptotic strong Feller gradient bound via Malliavin calculus.
 
@@ -7248,7 +7248,7 @@
 
 **Remember:** Demanding Kuratowski non-compactness α(S(t)B) → 0 yields global attractors even when S(t) is never compact.
 
-*Rules out counterexamples.* Rank \#11402. MSC 37L30 (Attractors and their dimensions, Lyapunov exponents for infinite-dimensional dissipative dynamical systems), 37L05, 47H08. arXiv math.DS, math.AP. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#13295. MSC 37L30 (Attractors and their dimensions, Lyapunov exponents for infinite-dimensional dissipative dynamical systems), 37L05, 47H08. arXiv math.DS, math.AP. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The Kuratowski measure of non-compactness α(B) is the infimum of ε &gt; 0 such that B can be covered by finitely many sets of diameter ≤ ε; a semigroup S(t) is asymptotically smooth (or an α-contraction) if α(S(t)B) → 0 as t → ∞ for bounded invariant sets.
 
@@ -7267,7 +7267,7 @@
 
 **Remember:** When linear eigenvalue gaps outpace the nonlinearity's Lipschitz bound, a finite-dimensional manifold attracts all.
 
-*Rules out counterexamples.* Rank \#12427. MSC 37L25 (Inertial manifolds and other invariant attracting sets of infinite-dimensional dissipative dynamical systems), 37L30, 35B42. arXiv math.AP, math.DS. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#12985. MSC 37L25 (Inertial manifolds and other invariant attracting sets of infinite-dimensional dissipative dynamical systems), 37L30, 35B42. arXiv math.AP, math.DS. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An inertial manifold ℳ for a dissipative PDE u<sub>t</sub> + Au = F(u) is a finite-dimensional smooth invariant Lipschitz graph over low eigenmodes of A that contains the global attractor and attracts every solution exponentially fast.
 
@@ -7285,7 +7285,7 @@
 
 **Remember:** Expansion-normalized Bianchi IX variables turn Einstein's singularity approach into chaotic Gauss-map bounces.
 
-*Makes the theorem clean to state or prove.* Rank \#10324. MSC 37N20 (Dynamical systems in other branches of physics (quantum mechanics, general relativity, laser physics)), 83F05, 37D45. arXiv gr-qc, math.DS. Level 4: research. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#9598. MSC 37N20 (Dynamical systems in other branches of physics (quantum mechanics, general relativity, laser physics)), 83F05, 37D45. arXiv gr-qc, math.DS. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In the Belinski–Khalatnikov–Lifshitz (BKL) / Mixmaster model of homogeneous anisotropic vacuum spacetimes (Bianchi IX) approaching a big-bang singularity, the Kasner exponents are parameterized by u ≥ 1 and transition between epochs via u ↦ u − 1 (if u ≥ 2) and u ↦ 1/(u − 1) (if 1 &lt; u &lt; 2).
 
@@ -7304,7 +7304,7 @@
 
 **Remember:** Adjoining disk-supremum seminorms turns ℙ<sup>1</sup>(ℂ<sub>p</sub>) into a compact ℝ-tree with a Laplacian and equilibrium measure.
 
-*Makes the theorem clean to state or prove.* Rank \#1853. MSC 37P50 (Dynamical systems on Berkovich spaces), 14G22, 37P40. arXiv math.NT, math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#7727. MSC 37P50 (Dynamical systems on Berkovich spaces), 14G22, 37P40. arXiv math.NT, math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Berkovich projective line ℙ<sup>1</sup><sub>Berk</sub> over a complete non-Archimedean field K is the space of bounded multiplicative seminorms on K\[z\] extending \|·\|<sub>K</sub> (plus ∞), containing classical points as Type I points and closed disks B(a, r) as Type II/III supremum-norm points.
 
@@ -7323,7 +7323,7 @@
 
 **Remember:** Generalizing Ullmo–Zhang, an irreducible subvariety with Zariski-dense small-height points must be preperiodic.
 
-*Rules out counterexamples.* Rank \#4769. MSC 37P55 (Arithmetic dynamics on general algebraic varieties), 11G50, 14G40. arXiv math.NT, math.AG. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#5890. MSC 37P55 (Arithmetic dynamics on general algebraic varieties), 11G50, 14G40. arXiv math.NT, math.AG. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a polarized endomorphism φ : X → X of a projective variety over a number field with canonical height ĥ\_φ, a subvariety Y ⊂ X has small points if for every ε &gt; 0 the set {P ∈ Y(ℚ̄) : ĥ\_φ(P) &lt; ε} is Zariski-dense in Y.
 
@@ -7342,7 +7342,7 @@
 
 **Remember:** Minimizing logarithmic energy defines the unique equilibrium measure attracting all small-height Galois orbits.
 
-*Makes the theorem clean to state or prove.* Rank \#6514. MSC 37P30 (Height functions; Green functions; invariant measures in arithmetic and non-Archimedean dynamical systems), 31A15, 11G50. arXiv math.NT, math.DS. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#4825. MSC 37P30 (Height functions; Green functions; invariant measures in arithmetic and non-Archimedean dynamical systems), 31A15, 11G50. arXiv math.NT, math.DS. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The logarithmic capacity (transfinite diameter) γ(E) = e<sup>-V(E)</sup> of a compact set E ⊂ ℂ (or adelic filled Julia set) minimizes the logarithmic energy I(μ) = −∬ log\|z − w\| dμ(z) dμ(w) over probability measures μ on E, attained uniquely by the equilibrium measure μ<sub>E</sub>.
 
@@ -7361,7 +7361,7 @@
 
 **Remember:** Discarding unstable maps lets the GIT quotient M<sub>d</sub> = Rat<sub>d</sub> // PGL<sub>2</sub> exist as an algebraic moduli scheme over ℤ.
 
-*Makes the theorem clean to state or prove.* Rank \#6539. MSC 37P45 (Families and moduli spaces in arithmetic and non-Archimedean dynamical systems), 14L24, 37F46. arXiv math.AG, math.DS. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#2183. MSC 37P45 (Families and moduli spaces in arithmetic and non-Archimedean dynamical systems), 14L24, 37F46. arXiv math.AG, math.DS. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Conjugation by Möbius transformations PGL<sub>2</sub> acts on the affine space Rat<sub>d</sub> ⊂ ℙ<sup>2d+1</sup> of degree-d rational maps; Mumford's geometric invariant theory (GIT) defines the moduli space M<sub>d</sub> = Rat<sub>d</sub> // PGL<sub>2</sub> as Spec(ℤ\[Rat<sub>d</sub>\]<sup>PGL<sub>2</sub></sup>) and compactifies it via semistable maps.
 
@@ -7380,7 +7380,7 @@
 
 **Remember:** Vertices of the PGL<sub>2</sub>(K) Bruhat–Tits tree represent integral models, making reduction a simplicial tree map.
 
-*Makes the theorem clean to state or prove.* Rank \#7359. MSC 37P50 (Dynamical systems on Berkovich spaces), 20E42, 37P20. arXiv math.NT, math.GR. Level 4: research. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#12220. MSC 37P50 (Dynamical systems on Berkovich spaces), 20E42, 37P20. arXiv math.NT, math.GR. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For a local field K with residue field 𝔽<sub>q</sub>, the Bruhat–Tits tree (1-dimensional affine building) of PGL<sub>2</sub>(K) has vertices equal to homothety classes of 𝒪<sub>K</sub>-lattices in K<sup>2</sup> (equivalently PGL<sub>2</sub>(K)-translates of the Gauss point ζ<sub>G</sub>), forming a (q + 1)-regular simplicial tree inside ℙ<sup>1</sup><sub>Berk</sub>.
 
@@ -7399,7 +7399,7 @@
 
 **Remember:** Since Gal(K̄/K) commutes with φ, it acts on the rooted preimage tree φ<sup>-n</sup>(α) as a subgroup of Aut(T<sub>∞</sub>).
 
-*True by definition.* Rank \#8106. MSC 37P35 (Arithmetic properties of periodic points), 11F80, 20E08. arXiv math.NT, math.DS. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3671. MSC 37P35 (Arithmetic properties of periodic points), 11F80, 20E08. arXiv math.NT, math.DS. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a degree-d rational map φ over a field K and basepoint α ∈ ℙ<sup>1</sup>(K), the iterated preimages T<sub>∞</sub>(φ, α) = ⨆<sub>n≥0</sub> φ<sup>-n</sup>(α) form a d-ary rooted tree, and the arboreal Galois representation ρ : Gal(K̄/K) → Aut(T<sub>∞</sub>) records how Galois automorphisms permute the tree.
 
@@ -7418,7 +7418,7 @@
 
 **Remember:** Defining the Berkovich Fatou set by neighborhood stability recovers nonempty Julia dynamics over p-adic fields.
 
-*Makes the theorem clean to state or prove.* Rank \#8126. MSC 37P40 (Non-Archimedean Fatou and Julia sets), 37P50, 37F10. arXiv math.DS, math.NT. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#12379. MSC 37P40 (Non-Archimedean Fatou and Julia sets), 37P50, 37F10. arXiv math.DS, math.NT. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a rational map φ of degree d ≥ 2 over a complete non-Archimedean field K, the Berkovich Fatou set ℱ<sub>Berk</sub>(φ) consists of points x ∈ ℙ<sup>1</sup><sub>Berk</sub> having a neighborhood U whose forward images ⋃ φ<sup>n</sup>(U) omit infinitely many points (equivalently equicontinuity on classical points), and the Julia set is its complement 𝒥<sub>Berk</sub>(φ).
 
@@ -7437,7 +7437,7 @@
 
 **Remember:** Like André–Oort, a moduli curve containing infinitely many postcritically finite maps must be dynamically special.
 
-*Rules out counterexamples.* Rank \#9146. MSC 37P45 (Families and moduli spaces in arithmetic and non-Archimedean dynamical systems), 11G50, 37P30. arXiv math.NT, math.DS. Level 4: research. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#13068. MSC 37P45 (Families and moduli spaces in arithmetic and non-Archimedean dynamical systems), 11G50, 37P30. arXiv math.NT, math.DS. Level 4: research. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** In a family of dynamical systems over a parameter variety S (such as M<sub>d</sub>), a point s ∈ S is special (dynamically postcritically finite, or simultaneously preperiodic for marked critical points) if every critical orbit is finite, analogous to CM points on Shimura varieties.
 

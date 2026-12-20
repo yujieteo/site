@@ -2,7 +2,7 @@
 
 **Remember:** A lightest edge crossing any cut belongs to a minimum spanning tree, since swapping it into any other tree lowers cost.
 
-*True by definition.* Rank \#1935. MSC 90B10 (Deterministic network models in operations research), 90C35. arXiv cs.DS, math.CO. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#636. MSC 90B10 (Deterministic network models in operations research), 90C35. arXiv cs.DS, math.CO. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A cut partitions a connected weighted graph's vertices into two nonempty sides, and a cut edge joins one side to the other. The cut property states that a minimum-weight edge crossing any cut belongs to some minimum spanning tree (and every one if unique).
 
@@ -20,7 +20,7 @@
 
 **Remember:** Total stay inside a time window sums by visitor or by clock occupancy, giving L = λW immediately in the limit.
 
-*True by definition.* Rank \#3101. MSC 90B22 (Queues and service in operations research). arXiv math.PR. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2821. MSC 90B22 (Queues and service in operations research). arXiv math.PR. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Observed customer time is the total time customers spend inside the observation window: each customer's stay clipped to the window, summed. It is one block of customer–time pairs, which can be counted by customer or by clock time.
 
@@ -38,7 +38,7 @@
 
 **Remember:** Sorting jobs by ascending p<sub>j</sub>/w<sub>j</sub> (WSPT) makes every out-of-order adjacent swap strictly cut ∑ w<sub>j</sub> C<sub>j</sub>.
 
-*True by definition.* Rank \#6062. MSC 90B35 (Deterministic scheduling theory in operations research). arXiv cs.DS, math.OC. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#5668. MSC 90B35 (Deterministic scheduling theory in operations research). arXiv cs.DS, math.OC. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For single-machine jobs with processing times p<sub>j</sub> &gt; 0 and weights w<sub>j</sub> &gt; 0, the Weighted Shortest Processing Time (WSPT, or Smith's) rule sequences jobs in nondecreasing order of the ratio p<sub>j</sub> / w<sub>j</sub>.
 
@@ -56,7 +56,7 @@
 
 **Remember:** Rewriting DK/Q + hQ/2 as (h/(2Q))(Q − √(2DK/h))² + √(2hDK) makes Q\* = √(2DK/h) uniquely optimal.
 
-*True by definition.* Rank \#6880. MSC 90B05 (Inventory, storage, reservoirs). arXiv math.OC. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4448. MSC 90B05 (Inventory, storage, reservoirs). arXiv math.OC. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Under constant demand rate D, fixed setup cost K per order, and linear holding cost h per unit-time, the economic order quantity model writes total annual inventory cost as T(Q) = PD + DK/Q + hQ/2 for order size Q &gt; 0.
 
@@ -75,7 +75,7 @@
 
 **Remember:** Finite production rate P &gt; D builds stock at rate P − D, so scaling holding cost to h(1 − D/P) recovers EOQ.
 
-*True by definition.* Rank \#11757. MSC 90B30 (Production models), 90B05. arXiv math.OC. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#8470. MSC 90B30 (Production models), 90B05. arXiv math.OC. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The economic production quantity (EPQ) model relaxes instantaneous replenishment by producing a batch of size Q at finite rate P &gt; D while continuous demand D drains stock simultaneously, capping peak inventory at Q(1 − D/P).
 
@@ -93,7 +93,7 @@
 
 **Remember:** In a duration-weighted acyclic task graph, events wait on their slowest predecessor, so finish time is the longest path.
 
-*True by definition.* Rank \#12118. MSC 90B35 (Deterministic scheduling theory in operations research). arXiv cs.DS. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#5409. MSC 90B35 (Deterministic scheduling theory in operations research). arXiv cs.DS. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A project network draws tasks as edges of a finite acyclic directed graph, weighted by duration, and events as vertices. Every edge lies on a path from the single start event to the single finish event. Each event happens as soon as all its incoming tasks are done, and every ready task starts at once.
 
@@ -111,7 +111,7 @@
 
 **Remember:** A convex graph lies on or below every chord, so any lower point slopes the chord down and beats a local minimum.
 
-*True by definition.* Rank \#101. MSC 90C25 (Convex programming), 52A41. arXiv math.OC. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#285. MSC 90C25 (Convex programming), 52A41. arXiv math.OC. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A function on a convex domain is convex if, on every segment in the domain, its graph lies on or below the chord joining its end values.
 
@@ -129,7 +129,7 @@
 
 **Remember:** Nonnegative row weights y with Aᵀy ≥ c yield c·x ≤ y·Ax ≤ b·y in one line, making every dual value a primal bound.
 
-*True by definition.* Rank \#183. MSC 90C05 (Linear programming). arXiv math.OC. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#1767. MSC 90C05 (Linear programming). arXiv math.OC. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The dual of maximizing c·x under Ax ≤ b and x ≥ 0 puts a nonnegative weight on each constraint row, giving a vector y. The weights are feasible if Aᵀy ≥ c, so that the combined row dominates the objective. The dual minimizes b·y over feasible weights.
 
@@ -145,7 +145,7 @@
 
 **Remember:** Replacing x<sub>i</sub> ∈ {0, 1} by 0 ≤ x<sub>i</sub> ≤ 1 creates a polytime linear program whose optimum bounds every integer solution.
 
-*True by definition.* Rank \#1476. MSC 90C10 (Integer programming), 90C59. arXiv math.OC, cs.DS. Level 1: early undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#2944. MSC 90C10 (Integer programming), 90C59. arXiv math.OC, cs.DS. Level 1: early undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The linear programming relaxation of a mixed-integer linear program drops all integrality requirements, replacing binary conditions x<sub>i</sub> ∈ {0, 1} with linear box constraints 0 ≤ x<sub>i</sub> ≤ 1.
 
@@ -163,7 +163,7 @@
 
 **Remember:** A Pareto point allows no gain without hurting another goal, so any positive weighted-sum minimum is efficient.
 
-*True by definition.* Rank \#5523. MSC 90C29 (Multi-objective and goal programming). arXiv math.OC. Level 1: early undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#2109. MSC 90C29 (Multi-objective and goal programming). arXiv math.OC. Level 1: early undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A feasible point is Pareto efficient for minimizing objectives f<sub>1</sub>, ..., f<sub>k</sub> if no other feasible point makes every f<sub>i</sub> no larger and at least one strictly smaller.
 
@@ -182,7 +182,7 @@
 
 **Remember:** Decomposing wait into queued work plus residual service gives Pollaczek–Khinchine L = ρ + (ρ²+λ²Var(S))/(2(1−ρ)).
 
-*Makes the theorem clean to state or prove.* Rank \#3311. MSC 90B22 (Queues and service in operations research), 60K25. arXiv math.PR, math.OC. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#5095. MSC 90B22 (Queues and service in operations research), 60K25. arXiv math.PR, math.OC. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** In an M/G/1 queue with Poisson arrival rate λ, general service time S of mean 1/μ, and utilization ρ = λ/μ &lt; 1, the residual service life is the remaining service time of the job currently in service seen by a random arrival.
 
@@ -201,7 +201,7 @@
 
 **Remember:** Price of anarchy—worst equilibrium over social optimum—proves the 4/3 affine routing bound in one inequality.
 
-*Makes the theorem clean to state or prove.* Rank \#3383. MSC 90B20 (Traffic problems in operations research), 91A68. arXiv cs.GT, math.OC. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#2577. MSC 90B20 (Traffic problems in operations research), 91A68. arXiv cs.GT, math.OC. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** In a routing network where selfish travelers choose minimum-latency paths, the price of anarchy is the ratio of the total travel latency of the worst Nash or Wardrop equilibrium to the minimum socially achievable total latency.
 
@@ -219,7 +219,7 @@
 
 **Remember:** Metric triangle inequality lets shortcutting an MST-plus-matching Eulerian walk give a 3/2 TSP tour.
 
-*Rules out counterexamples.* Rank \#4138. MSC 90B06 (Transportation, logistics and supply chain management), 90C59. arXiv cs.DS, math.OC. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#4358. MSC 90B06 (Transportation, logistics and supply chain management), 90C59. arXiv cs.DS, math.OC. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A travelling salesman instance is metric when inter-city distances are symmetric and satisfy the triangle inequality d(u, w) ≤ d(u, v) + d(v, w). Combining a minimum spanning tree with a minimum-weight matching on its odd-degree vertices produces an Eulerian multigraph.
 
@@ -237,7 +237,7 @@
 
 **Remember:** Doubly stochastic matrices have vertices at permutation matrices, so fractional assignment matches the cheapest matching.
 
-*True by definition.* Rank \#4879. MSC 90B80 (Discrete location and assignment). arXiv cs.DS. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5309. MSC 90B80 (Discrete location and assignment). arXiv cs.DS. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A whole assignment pairs each worker with a different job. A fractional assignment is a nonnegative square matrix whose rows and columns each sum to one, with one row per worker and one column per job.
 
@@ -253,7 +253,7 @@
 
 **Remember:** Skipping r candidates and picking the next record turns best-choice search into −x ln x, maximized at x = 1/e.
 
-*Makes the theorem clean to state or prove.* Rank \#4959. MSC 90B40 (Search theory), 60G40, 91A60. arXiv math.PR, math.OC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#3549. MSC 90B40 (Search theory), 60G40, 91A60. arXiv math.PR, math.OC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In the secretary problem, n rankable candidates arrive in uniformly random order without recall, and a threshold stopping rule skips the first r − 1 candidates and selects the first subsequent candidate who is the best seen so far.
 
@@ -271,7 +271,7 @@
 
 **Remember:** Splitting operation into i.i.d. renewal cycles makes long-run cost rate lim Y<sub>t</sub>/t equal E\[W<sub>1</sub>\]/E\[S<sub>1</sub>\] by SLLN.
 
-*True by definition.* Rank \#5034. MSC 90B25 (Reliability, availability, maintenance, inspection in operations research), 60K05. arXiv math.PR, math.OC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#3139. MSC 90B25 (Reliability, availability, maintenance, inspection in operations research), 60K05. arXiv math.PR, math.OC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A renewal-reward process records cumulative reward (or maintenance cost) Y<sub>t</sub> = ∑<sub>i=1</sub><sup>X<sub>t</sub></sup> W<sub>i</sub> earned over i.i.d. cycle lengths S<sub>i</sub> with finite expectations E\[S<sub>1</sub>\] &gt; 0 and E\[\|W<sub>1</sub>\|\] &lt; ∞.
 
@@ -290,7 +290,7 @@
 
 **Remember:** For B = I − A with A ≥ 0, positive leading minors are necessary and sufficient for B⁻¹ ≥ 0 and feasible output.
 
-*Makes the theorem clean to state or prove.* Rank \#6299. MSC 90B30 (Production models), 15B48, 91B66. arXiv econ.TH, math.OC. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#7766. MSC 90B30 (Production models), 15B48, 91B66. arXiv econ.TH, math.OC. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** In a Leontief input–output production model with nonnegative technology matrix A (where a<sub>ij</sub> is input i per unit of output j), gross output x satisfies (I − A)x = d for final demand d ≥ 0. The Hawkins–Simon condition requires all leading principal minors of B = I − A to be positive.
 
@@ -308,7 +308,7 @@
 
 **Remember:** Picking the farthest uncovered point yields k+1 points at distance ≥ R, so pigeonhole forces R ≤ 2 OPT.
 
-*True by definition.* Rank \#7130. MSC 90B80 (Discrete location and assignment), 90C59. arXiv cs.DS, math.OC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#7220. MSC 90B80 (Discrete location and assignment), 90C59. arXiv cs.DS, math.OC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** In the metric k-center problem on a finite metric space (V, d), one selects k facility locations C ⊆ V to minimize the maximum service radius r<sub>C</sub>(V) = max<sub>v∈V</sub> d(v, C). Farthest-first traversal iteratively adds the point farthest from the current centers.
 
@@ -326,7 +326,7 @@
 
 **Remember:** In a zero-buffer c-server loss queue, local balance gives Erlang-B blocking from offered load E alone.
 
-*Makes the theorem clean to state or prove.* Rank \#7205. MSC 90B18 (Communication networks in operations research), 90B22. arXiv math.PR, cs.NI. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#4827. MSC 90B18 (Communication networks in operations research), 90B22. arXiv math.PR, cs.NI. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In a c-server loss system (M/G/c/c) with Poisson arrival rate λ, mean service time 1/μ, and zero waiting room, offered load is E = λ/μ erlangs and arrivals finding all c servers busy are blocked and lost.
 
@@ -344,7 +344,7 @@
 
 **Remember:** Assigning each job to the least-loaded machine starts the last job at ≤ mean load, forcing makespan ≤ (2−1/m)OPT.
 
-*True by definition.* Rank \#7281. MSC 90B35 (Deterministic scheduling theory in operations research), 90C59. arXiv cs.DS, math.OC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#9250. MSC 90B35 (Deterministic scheduling theory in operations research), 90C59. arXiv cs.DS, math.OC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** List scheduling processes jobs in any fixed order on m identical parallel machines, greedily assigning each job to whichever machine currently has the smallest total assigned load (becomes available earliest).
 
@@ -362,7 +362,7 @@
 
 **Remember:** Shifting arc weights to w(u,v)+h(u)−h(v) telescopes along paths, fixing shortest paths while removing negatives.
 
-*True by definition.* Rank \#8072. MSC 90B10 (Deterministic network models in operations research), 90C35, 68R10. arXiv cs.DS, math.OC. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#5124. MSC 90B10 (Deterministic network models in operations research), 90C35, 68R10. arXiv cs.DS, math.OC. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Given vertex potentials h(v) on a directed graph with edge weights w(u, v), the reweighted arc length is w'(u, v) = w(u, v) + h(u) − h(v). Setting h(v) to the shortest-path distance from an added zero-cost source satisfies h(v) ≤ h(u) + w(u, v) whenever no negative cycle exists.
 
@@ -380,7 +380,7 @@
 
 **Remember:** Putting a<sub>j</sub> ≤ b<sub>j</sub> jobs first by ascending a<sub>j</sub> and the rest by descending b<sub>j</sub> minimizes two-machine makespan.
 
-*True by definition.* Rank \#8138. MSC 90B35 (Deterministic scheduling theory in operations research). arXiv cs.DS, math.OC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#7986. MSC 90B35 (Deterministic scheduling theory in operations research). arXiv cs.DS, math.OC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** In a two-machine flow shop where job j requires time a<sub>j</sub> on machine 1 followed by b<sub>j</sub> on machine 2, Johnson's rule puts jobs with a<sub>j</sub> ≤ b<sub>j</sub> first in ascending order of a<sub>j</sub>, followed by jobs with a<sub>j</sub> &gt; b<sub>j</sub> in descending order of b<sub>j</sub>.
 
@@ -398,7 +398,7 @@
 
 **Remember:** A centroidal Voronoi tessellation puts each site at its cell's centroid, giving quadratic location stationarity.
 
-*True by definition.* Rank \#8195. MSC 90B85 (Continuous location), 65D18. arXiv math.OC, math.NA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5873. MSC 90B85 (Continuous location), 65D18. arXiv math.OC, math.NA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A centroidal Voronoi tessellation (CVT) partitions a domain into nearest-generator Voronoi cells such that each generator x<sub>i</sub> coincides with the center of mass (centroid) of its own Voronoi cell V<sub>i</sub>.
 
@@ -416,7 +416,7 @@
 
 **Remember:** Putting transient staff grades in block Q makes N = ∑ Q<sup>k</sup> = (I − Q)⁻¹ give exact expected tenure per grade.
 
-*True by definition.* Rank \#8815. MSC 90B70 (Theory of organizations, manpower planning in operations research), 60J10. arXiv math.PR, math.OC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#4181. MSC 90B70 (Theory of organizations, manpower planning in operations research), 60J10. arXiv math.PR, math.OC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In a discrete-time absorbing Markov chain (such as Bartholomew's graded manpower model of promotions and attrition), ordering transient grades before absorbing exit states puts the transition matrix in block form P = \[\[Q, R\], \[0, I\]\] and defines the fundamental matrix N = (I − Q)⁻¹.
 
@@ -435,7 +435,7 @@
 
 **Remember:** Concave costs force optimal lot sizing to obey I<sub>t</sub> x<sub>t</sub> = 0, reducing the horizon to a shortest path.
 
-*Makes the theorem clean to state or prove.* Rank \#9253. MSC 90B05 (Inventory, storage, reservoirs), 90C39. arXiv math.OC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#9363. MSC 90B05 (Inventory, storage, reservoirs), 90C39. arXiv math.OC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In the Wagner–Whitin dynamic lot-size model with time-varying demands d<sub>t</sub>, setup costs s<sub>t</sub>, and holding costs i<sub>t</sub>, a zero-inventory policy orders x<sub>t</sub> &gt; 0 only when entering inventory I<sub>t</sub> equals zero (I<sub>t</sub> x<sub>t</sub> = 0 for every period t).
 
@@ -453,7 +453,7 @@
 
 **Remember:** EVPI = E\[max<sub>a</sub> u(a,S)\] − max<sub>a</sub> E\[u(a,S)\] is nonnegative and upper-bounds any partial signal by Jensen's inequality.
 
-*True by definition.* Rank \#9331. MSC 90B50 (Management decision making, including multiple objectives), 90C15. arXiv math.OC, stat.ME. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#8804. MSC 90B50 (Management decision making, including multiple objectives), 90C15. arXiv math.OC, stat.ME. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a decision under random state S with payoff u(a, S), the expected value of perfect information (EVPI) is the difference between the wait-and-see expected optimum E\[max<sub>a</sub> u(a, S)\] and the here-and-now optimum max<sub>a</sub> E\[u(a, S)\].
 
@@ -471,7 +471,7 @@
 
 **Remember:** Contiguous 1s per shift column make staffing matrices totally unimodular, so linear programming solves rostering.
 
-*Makes the theorem clean to state or prove.* Rank \#9405. MSC 90B70 (Theory of organizations, manpower planning in operations research), 90C10, 05C75. arXiv math.CO, math.OC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#5624. MSC 90B70 (Theory of organizations, manpower planning in operations research), 90C10, 05C75. arXiv math.CO, math.OC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** An interval graph arises from intersecting time intervals (such as contiguous work shifts), equivalently characterized by a linear ordering of its maximal cliques in which the cliques containing each vertex appear consecutively (the consecutive-ones property).
 
@@ -490,7 +490,7 @@
 
 **Remember:** Adding shortest paths for a min matching of odd vertices makes all degrees even, solving Chinese postman.
 
-*True by definition.* Rank \#10089. MSC 90B06 (Transportation, logistics and supply chain management), 90C27. arXiv math.CO, math.OC. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#5806. MSC 90B06 (Transportation, logistics and supply chain management), 90C27. arXiv math.CO, math.OC. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** In an undirected weighted connected graph, an Eulerian circuit visits every edge once and exists if and only if every vertex has even degree. A T-join for the set T of odd-degree vertices is a multiset of edges whose addition makes every vertex degree even.
 
@@ -508,7 +508,7 @@
 
 **Remember:** Encoding components as switches equates system survival to s–t paths, giving series–parallel and cut bounds.
 
-*True by definition.* Rank \#10159. MSC 90B25 (Reliability, availability, maintenance, inspection in operations research). arXiv math.PR, stat.AP. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#8607. MSC 90B25 (Reliability, availability, maintenance, inspection in operations research). arXiv math.PR, stat.AP. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A reliability block diagram models a multi-component system as a network of switches (one per component, closed when working and open when failed) such that the system operates if and only if at least one path connects input to output.
 
@@ -526,7 +526,7 @@
 
 **Remember:** Shifting payoffs by hindsight optima defines regret r(a,s) = max<sub>b</sub> u(b,s) − u(a,s), turning choice into minimax.
 
-*True by definition.* Rank \#10242. MSC 90B50 (Management decision making, including multiple objectives), 90C47. arXiv math.OC, econ.TH. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#7634. MSC 90B50 (Management decision making, including multiple objectives), 90C47. arXiv math.OC, econ.TH. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Given actions a and uncertain states s with payoff u(a, s), the regret (opportunity loss) of action a in state s is r(a, s) = sup<sub>b</sub> u(b, s) − u(a, s) ≥ 0, measuring shortfall from the hindsight-optimal action.
 
@@ -544,7 +544,7 @@
 
 **Remember:** Accepting low fare R<sub>2</sub> while R<sub>2</sub> ≥ R<sub>1</sub> P(D<sub>1</sub> &gt; x) gives optimal seat protection y\*<sub>1</sub> = F<sub>1</sub>⁻¹(1 − R<sub>2</sub>/R<sub>1</sub>).
 
-*True by definition.* Rank \#10312. MSC 90B90 (Case-oriented studies in operations research), 90B05. arXiv math.OC, econ.GN. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#10416. MSC 90B90 (Case-oriented studies in operations research), 90B05. arXiv math.OC, econ.GN. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In Littlewood's two-class revenue-management model with fares R<sub>1</sub> &gt; R<sub>2</sub>, low-fare demand arrives before random high-fare demand D<sub>1</sub>, and a protection level y<sub>1</sub> reserves y<sub>1</sub> seats exclusively for class 1.
 
@@ -563,7 +563,7 @@
 
 **Remember:** Alternating turnaround distances x<sub>k</sub> = 2<sup>k</sup> bounds worst-case line-search travel by a geometric sum ≤ 9d.
 
-*True by definition.* Rank \#10695. MSC 90B40 (Search theory), 68W27. arXiv cs.DS, math.OC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#7680. MSC 90B40 (Search theory), 68W27. arXiv cs.DS, math.OC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** In the linear search (cow-path) problem, a unit-speed searcher starts at the origin to locate an immobile target at unknown distance d ≥ 1 on the real line by alternating turnaround distances x<sub>1</sub>, x<sub>2</sub>, … in opposite directions.
 
@@ -582,7 +582,7 @@
 
 **Remember:** Writing demand slopes as dimensionless elasticities turns joint price–ad optimality into p<sub>A</sub> A/(pq) = e<sub>A</sub>/e<sub>p</sub>.
 
-*True by definition.* Rank \#10756. MSC 90B60 (Marketing, advertising), 91B24. arXiv econ.TH, math.OC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#8370. MSC 90B60 (Marketing, advertising), 91B24. arXiv econ.TH, math.OC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a firm choosing price p and advertising level A (at unit cost p<sub>A</sub>) facing demand q(p, A) with price elasticity e<sub>p</sub> = −(p/q)∂q/∂p and advertising elasticity e<sub>A</sub> = (A/q)∂q/∂A, profit is π = (p − c)q(p, A) − p<sub>A</sub> A.
 
@@ -600,7 +600,7 @@
 
 **Remember:** Taking the least x with F(x) ≥ p puts zero between left and right expected-cost slopes even for discrete demand.
 
-*Rules out counterexamples.* Rank \#11203. MSC 90B05 (Inventory, storage, reservoirs). arXiv math.OC. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#7947. MSC 90B05 (Inventory, storage, reservoirs). arXiv math.OC. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** For nonnegative demand D with distribution function F(x) = P(D ≤ x), the generalized quantile at level p in (0, 1) is the smallest x with F(x) ≥ p. It exists even where F jumps over p, so that no x has F(x) = p.
 
@@ -618,7 +618,7 @@
 
 **Remember:** Subtracting the running minimum from the walk of service minus interarrival times automatically clips idle waits to 0.
 
-*True by definition. Confidence: medium.* Rank \#11255. MSC 90B22 (Queues and service in operations research). arXiv math.PR. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition. Confidence: medium.* Rank \#9519. MSC 90B22 (Queues and service in operations research). arXiv math.PR. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Take a single-server queue that starts empty and serves in arrival order. Its walk adds each customer's service time and subtracts the time to the next arrival. The reflected walk is the walk minus its lowest value so far, including the starting zero.
 
@@ -636,7 +636,7 @@
 
 **Remember:** Linear hazard f(t)/(1−F(t)) = p + qF(t) gives a separable Riccati ODE with closed S-curve and peak ln(q/p)/(p+q).
 
-*True by definition.* Rank \#11296. MSC 90B60 (Marketing, advertising), 34A05. arXiv econ.GN, math.OC. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#6834. MSC 90B60 (Marketing, advertising), 34A05. arXiv econ.GN, math.OC. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In the Bass diffusion model, the conditional probability rate (hazard) that a remaining non-adopter buys at time t is linear in cumulative adoption fraction F(t): f(t)/(1 − F(t)) = p + q F(t), with innovation rate p &gt; 0 and imitation rate q ≥ 0.
 
@@ -654,7 +654,7 @@
 
 **Remember:** Hazard rate h(t) = f(t)/S(t) = −(log S)' recovers S(t) = exp(−∫h) directly and sums component rates in series.
 
-*True by definition.* Rank \#11561. MSC 90B25 (Reliability, availability, maintenance, inspection in operations research). arXiv math.PR, math.OC. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#2867. MSC 90B25 (Reliability, availability, maintenance, inspection in operations research). arXiv math.PR, math.OC. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a lifetime T with density f(t) and survival function S(t) = P(T &gt; t) &gt; 0, the hazard rate (failure rate) is h(t) = f(t)/S(t) = −d/dt log S(t), the instantaneous conditional failure rate among survivors.
 
@@ -672,7 +672,7 @@
 
 **Remember:** One weighted tree of n − 1 edges encodes all n(n − 1)/2 pairwise minimum cuts as lightest edges on tree paths.
 
-*Makes the theorem clean to state or prove.* Rank \#11893. MSC 90B10 (Deterministic network models in operations research), 90C35. arXiv cs.DS, math.CO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#8957. MSC 90B10 (Deterministic network models in operations research), 90C35. arXiv cs.DS, math.CO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A Gomory–Hu tree of an undirected capacitated graph G is a weighted tree T on the same vertices such that, for every pair s, t, the minimum edge weight on the s-t path in T equals the minimum s-t cut capacity in G, and deleting that edge splits the vertices into a minimum s-t cut.
 
@@ -690,7 +690,7 @@
 
 **Remember:** Costless pauses let an exchange move the soonest deadline first, meeting all deadlines whenever any schedule can.
 
-*Rules out counterexamples.* Rank \#11955. MSC 90B35 (Deterministic scheduling theory in operations research). arXiv cs.DS. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#8639. MSC 90B35 (Deterministic scheduling theory in operations research). arXiv cs.DS. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Independent jobs, each with a release time and a deadline, run on one processor. Preemption lets a job pause and resume at no cost, and the earliest deadline rule always runs a ready job with the earliest deadline.
 
@@ -708,7 +708,7 @@
 
 **Remember:** A\[i,j\] + A\[k,l\] ≤ A\[i,l\] + A\[k,j\] for i &lt; k, j &lt; l makes row minima monotone and greedy northwest transport optimal.
 
-*True by definition.* Rank \#12602. MSC 90B06 (Transportation, logistics and supply chain management), 90C27. arXiv cs.DS, math.OC. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#9901. MSC 90B06 (Transportation, logistics and supply chain management), 90C27. arXiv cs.DS, math.OC. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An m × n cost matrix A is a Monge array if A\[i, j\] + A\[k, l\] ≤ A\[i, l\] + A\[k, j\] whenever i &lt; k and j &lt; l (equivalently, on every adjacent 2 × 2 submatrix).
 
@@ -727,7 +727,7 @@
 
 **Remember:** The distance sum ∑‖x − a<sub>i</sub>‖ is strictly convex for non-collinear sites, guaranteeing a unique optimal location.
 
-*Rules out counterexamples.* Rank \#12915. MSC 90B85 (Continuous location), 90C25. arXiv math.OC. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#8053. MSC 90B85 (Continuous location), 90C25. arXiv math.OC. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The geometric median (Fermat–Weber point) of points a<sub>1</sub>, ..., a<sub>m</sub> in ℝ<sup>n</sup> is a point x minimizing the total Euclidean distance ∑<sub>i=1</sub><sup>m</sup> ‖x − a<sub>i</sub>‖.
 
@@ -745,7 +745,7 @@
 
 **Remember:** A feasible point with independent active columns is a vertex, reducing bounded linear programs to finite corner search.
 
-*Makes the theorem clean to state or prove.* Rank \#231. MSC 90C05 (Linear programming), 90C49. arXiv math.OC. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#198. MSC 90C05 (Linear programming), 90C49. arXiv math.OC. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A linear program in standard form minimizes cᵀx subject to Ax = b and x ≥ 0. A feasible point is basic if the columns of A at its positive entries are linearly independent.
 
@@ -761,7 +761,7 @@
 
 **Remember:** Every square submatrix having determinant 0 or ±1 lets Cramer's rule force every vertex of Ax ≤ b to be integral.
 
-*True by definition.* Rank \#317. MSC 90C10 (Integer programming), 90C57, 05B20. arXiv math.OC, math.CO. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#1583. MSC 90C10 (Integer programming), 90C57, 05B20. arXiv math.OC, math.CO. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A matrix is totally unimodular if every square submatrix has determinant 0, 1 or −1.
 
@@ -779,7 +779,7 @@
 
 **Remember:** Subtracting weighted constraints G(x) = 0 from f gives a Lagrangian whose zero gradient encodes constrained tangency.
 
-*Makes the theorem clean to state or prove.* Rank \#347. MSC 90C46 (Optimality conditions and duality in mathematical programming). arXiv math.OC. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#63. MSC 90C46 (Optimality conditions and duality in mathematical programming). arXiv math.OC. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For smooth equality constraints G(x) = 0, the Lagrangian is the objective minus a weighted sum of the constraint functions. The weights are called Lagrange multipliers.
 
@@ -795,7 +795,7 @@
 
 **Remember:** Defining value V(s) as optimal remaining payoff turns multi-stage optimization into the one-step Bellman recursion.
 
-*True by definition.* Rank \#363. MSC 90C39 (Dynamic programming), 49L20. arXiv math.OC, cs.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#1424. MSC 90C39 (Dynamic programming), 49L20. arXiv math.OC, cs.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a sequential decision process with Markov state s and additive stage payoffs r(s, a), the optimal value function V(s) is the supremum of total future payoff starting from s, obeying Bellman's principle that every tail of an optimal policy is itself optimal.
 
@@ -813,7 +813,7 @@
 
 **Remember:** Feasible x and λ ≥ 0 with zero Lagrangian gradient and λ<sub>i</sub> g<sub>i</sub>(x) = 0 certify a global minimum of any convex program.
 
-*Makes the theorem clean to state or prove.* Rank \#481. MSC 90C25 (Convex programming), 90C46. arXiv math.OC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#1697. MSC 90C25 (Convex programming), 90C46. arXiv math.OC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** To minimize f subject to gᵢ(x) ≤ 0 and hⱼ(x) = 0, form the Lagrangian f + ∑λᵢgᵢ + ∑μⱼhⱼ with weights λᵢ and μⱼ. The Karush–Kuhn–Tucker conditions ask for a feasible x and weights at which the Lagrangian has zero gradient in x. Each λᵢ must be nonnegative, and zero when gᵢ(x) &lt; 0.
 
@@ -829,7 +829,7 @@
 
 **Remember:** Discounting by γ ∈ \[0, 1) makes the Bellman backup a γ-contraction in max-norm, giving unique value iteration.
 
-*True by definition.* Rank \#500. MSC 90C40 (Markov and semi-Markov decision processes), 90C39, 93E20. arXiv math.OC, cs.LG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#493. MSC 90C40 (Markov and semi-Markov decision processes), 90C39, 93E20. arXiv math.OC, cs.LG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a Markov decision process with discount factor 0 ≤ γ &lt; 1, the Bellman optimality operator maps a value vector V to (TV)(s) = max<sub>a</sub> (r(s, a) + γ ∑<sub>s'</sub> P(s'\|s, a) V(s')).
 
@@ -848,7 +848,7 @@
 
 **Remember:** Since b·y − c·x = y·(b − Ax) + x·(Aᵀy − c) sums nonnegative products, zero gap holds iff every slack product vanishes.
 
-*True by definition.* Rank \#664. MSC 90C05 (Linear programming), 90C46. arXiv math.OC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#3293. MSC 90C05 (Linear programming), 90C46. arXiv math.OC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For maximizing c·x with Ax ≤ b, x ≥ 0, the dual minimizes b·y with Aᵀy ≥ c, y ≥ 0. The slacks are the unused margins b − Ax and Aᵀy − c. Each entry of b − Ax corresponds to an entry of y, and each entry of Aᵀy − c to an entry of x.
 
@@ -864,7 +864,7 @@
 
 **Remember:** Hereditary independence plus augmentation (\|A\| &gt; \|B\| extends B from A) makes greedy exact for every weight vector.
 
-*Rules out counterexamples.* Rank \#703. MSC 90C27 (Combinatorial optimization), 05B35, 51D10. arXiv math.CO, math.OC. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*Rules out counterexamples.* Rank \#643. MSC 90C27 (Combinatorial optimization), 05B35, 51D10. arXiv math.CO, math.OC. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A matroid is a finite ground set with a nonempty family of independent sets closed under taking subsets and satisfying augmentation: if A and B are independent with \|A\| &gt; \|B\|, some x ∈ A \\ B keeps B ∪ {x} independent.
 
@@ -883,7 +883,7 @@
 
 **Remember:** Prices Aᵀy = c on an optimal basis make reduced costs c − Aᵀy ≤ 0, directly giving a dual optimum with y·b = c·x.
 
-*True by definition.* Rank \#925. MSC 90C05 (Linear programming), 90C46. arXiv math.OC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#1900. MSC 90C05 (Linear programming), 90C46. arXiv math.OC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For maximizing c·x under Ax = b and x ≥ 0, with m independent rows, a basis is a set of m independent columns. Its basic solution sets the other variables to zero, and the basis is feasible if this solution is nonnegative. The basis prices y make Aᵀy equal to c on the basic columns, and the reduced costs are c − Aᵀy.
 
@@ -899,7 +899,7 @@
 
 **Remember:** Convexity of f(x) − (m/2)‖x‖² puts a quadratic bowl under every tangent, forcing a unique minimum and linear rates.
 
-*True by definition.* Rank \#972. MSC 90C25 (Convex programming). arXiv math.OC. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#2283. MSC 90C25 (Convex programming). arXiv math.OC. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A function f on a convex domain is m-strongly convex (m &gt; 0) if f(x) − (m/2)‖x‖² is convex; for differentiable f, equivalently f(y) ≥ f(x) + ∇f(x)·(y − x) + (m/2)‖y − x‖².
 
@@ -917,7 +917,7 @@
 
 **Remember:** Residual edges encode spare capacity and flow cancellation, so no s–t path means flow equals cut capacity.
 
-*True by definition.* Rank \#1019. MSC 90C35 (Programming involving graphs or networks). arXiv math.OC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#4280. MSC 90C35 (Programming involving graphs or networks). arXiv math.OC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The residual network of a flow has a forward edge wherever an edge has spare capacity, with the spare amount as its capacity. It has a backward edge wherever an edge carries flow, with that flow as its capacity. Backward edges let a path reroute flow sent earlier, which spare capacity alone would miss.
 
@@ -935,7 +935,7 @@
 
 **Remember:** When marginal gains shrink as sets grow, each greedy step closes 1/k of the gap, leaving at most 1/e after k picks.
 
-*Rules out counterexamples.* Rank \#1659. MSC 90C27 (Combinatorial optimization). arXiv cs.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#2729. MSC 90C27 (Combinatorial optimization). arXiv cs.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A nondecreasing set function has diminishing returns if adding an item outside B gains at least as much on A as on B whenever A ⊆ B. The greedy rule starts from the empty set and adds an item with the largest gain at each step.
 
@@ -954,7 +954,7 @@
 
 **Remember:** Fixing margin y<sub>i</sub>(w·x<sub>i</sub>+b) ≥ 1 turns max-margin 2/‖w‖ into a convex QP whose dual uses only inner products.
 
-*True by definition.* Rank \#2113. MSC 90C90 (Applications of mathematical programming), 90C20, 68T05. arXiv cs.LG, math.OC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#2864. MSC 90C90 (Applications of mathematical programming), 90C20, 68T05. arXiv cs.LG, math.OC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For linearly separable labeled points (x<sub>i</sub>, y<sub>i</sub>) with y<sub>i</sub> ∈ {−1, +1}, the hard-margin support vector machine fixes scale redundancy by requiring functional margin y<sub>i</sub>(w·x<sub>i</sub> + b) ≥ 1 so the geometric margin between classes equals 2/‖w‖.
 
@@ -972,7 +972,7 @@
 
 **Remember:** A saddle point minimizing L in x and maximizing in λ ≥ 0 forces feasibility and zero gap even without convexity.
 
-*True by definition.* Rank \#2573. MSC 90C46 (Optimality conditions and duality in mathematical programming), 90C25. arXiv math.OC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5478. MSC 90C46 (Optimality conditions and duality in mathematical programming), 90C25. arXiv math.OC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For minimizing f(x) under constraints gᵢ(x) ≤ 0, the Lagrangian is L(x, λ) = f(x) + ∑λᵢgᵢ(x) with all weights λᵢ ≥ 0. A saddle point is a pair (x, λ) where x minimizes L for those weights and λ maximizes L for that x.
 
@@ -988,7 +988,7 @@
 
 **Remember:** Allowing mass splitting turns optimal transport into a bipartite linear program with integral spanning-tree bases.
 
-*Makes the theorem clean to state or prove.* Rank \#2634. MSC 90C08 (Special problems of linear programming (transportation, multi-index, data envelopment analysis, etc.)), 90C05, 49Q22. arXiv math.OC. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#1934. MSC 90C08 (Special problems of linear programming (transportation, multi-index, data envelopment analysis, etc.)), 90C05, 49Q22. arXiv math.OC. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** In the Hitchcock–Koopmans / Kantorovich transportation problem, a transport plan x<sub>ij</sub> ≥ 0 splits supply a<sub>i</sub> across destinations j with demands b<sub>j</sub> (∑j x{ij} = a<sub>i</sub>, ∑i x{ij} = b<sub>j</sub>) to minimize total linear shipping cost ∑ c<sub>ij</sub> x<sub>ij</sub>.
 
@@ -1007,7 +1007,7 @@
 
 **Remember:** Bounding each search branch below by a relaxation lets any branch with LB ≥ incumbent be pruned with zero loss.
 
-*True by definition.* Rank \#2696. MSC 90C57 (Polyhedral combinatorics, branch-and-bound, branch-and-cut), 90C10, 90C11. arXiv math.OC, cs.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#2171. MSC 90C57 (Polyhedral combinatorics, branch-and-bound, branch-and-cut), 90C10, 90C11. arXiv math.OC, cs.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Branch-and-bound represents a discrete or nonconvex minimization over S as a rooted tree of subsets S<sub>i</sub> (branching) equipped with a valid lower bound LB(S<sub>i</sub>) ≤ inf<sub>x∈S<sub>i</sub></sub> f(x) (bounding) and the best feasible objective U found so far (incumbent).
 
@@ -1025,7 +1025,7 @@
 
 **Remember:** Giving reverse residual arcs cost −c makes a flow cheapest iff its residual graph contains no negative-cost cycle.
 
-*Makes the theorem clean to state or prove.* Rank \#4206. MSC 90C35 (Programming involving graphs or networks). arXiv cs.DS. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#4224. MSC 90C35 (Programming involving graphs or networks). arXiv cs.DS. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The residual graph of a flow has up to two edges for each edge with capacity u, flow f and unit cost c. If f &lt; u, it has a forward edge of capacity u − f and cost c. If f &gt; 0, it has a reverse edge of capacity f and cost −c, which refunds cost by cancelling flow.
 
@@ -1046,7 +1046,7 @@
 
 **Remember:** Defining projection p onto closed convex C by (x − p)·(z − p) ≤ 0 proves ‖p − q‖ ≤ ‖x − y‖ via Cauchy–Schwarz.
 
-*True by definition.* Rank \#4266. MSC 90C25 (Convex programming), 52A20. arXiv math.OC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#4371. MSC 90C25 (Convex programming), 52A20. arXiv math.OC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The projection of a point x onto a nonempty closed convex set C is the point p of C that satisfies the normal inequality. The normal inequality is (x − p)·(z − p) ≤ 0 for every z in C. It says that x − p makes no acute angle with any direction from p into C.
 
@@ -1062,7 +1062,7 @@
 
 **Remember:** Measuring portfolio risk by variance wᵀΣw turns diversification into a convex QP traced by a two-fund hyperbola.
 
-*True by definition.* Rank \#4332. MSC 90C90 (Applications of mathematical programming), 90C20, 91G10. arXiv q-fin.PM, math.OC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#3361. MSC 90C90 (Applications of mathematical programming), 90C20, 91G10. arXiv q-fin.PM, math.OC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In Markowitz mean–variance portfolio theory, a portfolio weight vector w (with 1ᵀw = 1) has expected return μᵀw and risk measured by the positive semidefinite quadratic form wᵀΣw, where Σ is the asset return covariance matrix.
 
@@ -1080,7 +1080,7 @@
 
 **Remember:** For integer x, any valid a·x ≤ b with integer a implies a·x ≤ ⌊b⌋, validly cutting off fractional LP vertices.
 
-*True by definition.* Rank \#6369. MSC 90C10 (Integer programming), 90C57. arXiv math.OC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#7083. MSC 90C10 (Integer programming), 90C57. arXiv math.OC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A Chvátal–Gomory cut is formed from a nonnegative combination of LP constraints that yields an integer vector a on the left (a·x ≤ b) by rounding the right-hand side down to a·x ≤ ⌊b⌋.
 
@@ -1099,7 +1099,7 @@
 
 **Remember:** Minimizing a new variable t subject to t ≥ f(x) preserves convexity while making the objective linear.
 
-*Makes the theorem clean to state or prove.* Rank \#7351. MSC 90C25 (Convex programming), 52A41. arXiv math.OC. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#5142. MSC 90C25 (Convex programming), 52A41. arXiv math.OC. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The epigraph of a function f is the set of pairs (x, t) with t ≥ f(x). The epigraph form of minimizing f adds the variable t and minimizes t subject to the old constraints and t ≥ f(x).
 
@@ -1115,7 +1115,7 @@
 
 **Remember:** Consistency h(u) ≤ c(u,v)+h(v) keeps reduced costs nonnegative, turning A\* into Dijkstra's algorithm.
 
-*Rules out counterexamples.* Rank \#7435. MSC 90C35 (Programming involving graphs or networks). arXiv cs.DS. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Rules out counterexamples.* Rank \#9703. MSC 90C35 (Programming involving graphs or networks). arXiv cs.DS. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A heuristic h estimates each vertex's remaining cost to a goal. It is consistent if it is zero at the goal and h(u) ≤ c(u,v) + h(v) for every edge from u to v, so it never drops by more than an edge's cost.
 
@@ -1133,7 +1133,7 @@
 
 **Remember:** Since the upper envelope sits above every choice curve and touches an optimum, their derivatives agree directly.
 
-*True by definition.* Rank \#8265. MSC 90C31 (Sensitivity, stability, parametric optimization), 91B02. arXiv math.OC, econ.TH. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#8480. MSC 90C31 (Sensitivity, stability, parametric optimization), 91B02. arXiv math.OC, econ.TH. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The value function, or upper envelope, gives at each parameter the supremum of the objective over a fixed set of feasible choices. So it lies on or above every choice's objective curve and touches the curve of any choice that attains it.
 
@@ -1151,7 +1151,7 @@
 
 **Remember:** Normalizing a unit's weighted input to 1 converts DEA efficiency ratios into a single linear program per unit.
 
-*True by definition.* Rank \#8879. MSC 90C08 (Special problems of linear programming (transportation, multi-index, data envelopment analysis, etc.)), 90C05. arXiv math.OC, econ.EM. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#6176. MSC 90C08 (Special problems of linear programming (transportation, multi-index, data envelopment analysis, etc.)), 90C05. arXiv math.OC, econ.EM. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In Data Envelopment Analysis (Charnes–Cooper–Rhodes model), a decision-making unit's efficiency is the maximum ratio of weighted outputs to weighted inputs subject to every observed unit having ratio at most 1 under the same nonnegative weights.
 
@@ -1169,7 +1169,7 @@
 
 **Remember:** Treating binding inequalities {i : g<sub>i</sub>(x)=0} as equalities reduces inequality QP to linear KKT subspace solves.
 
-*True by definition.* Rank \#9478. MSC 90C52 (Methods of reduced gradient type), 90C20. arXiv math.OC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#7574. MSC 90C52 (Methods of reduced gradient type), 90C20. arXiv math.OC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** At a feasible point x<sub>0</sub> of a constrained program with inequalities g<sub>i</sub>(x) ≥ 0, the active set is the index subset of binding constraints satisfying g<sub>i</sub>(x<sub>0</sub>) = 0 together with all equality constraints.
 
@@ -1187,7 +1187,7 @@
 
 **Remember:** When every sublevel set {f(x) ≤ t} is convex, bisecting on t solves global minimization via convex feasibility tests.
 
-*True by definition.* Rank \#10364. MSC 90C26 (Nonconvex programming, global optimization), 90C25. arXiv math.OC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#8497. MSC 90C26 (Nonconvex programming, global optimization), 90C25. arXiv math.OC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A real function f on a convex domain is quasiconvex if every sublevel set {x : f(x) ≤ t} is convex (equivalently, f((1−λ)x + λy) ≤ max(f(x), f(y)) on every segment).
 
@@ -1205,7 +1205,7 @@
 
 **Remember:** Optimal dual prices y stay feasible as limits b vary, giving v(b') ≤ v(b) + y·(b' − b) even at nondifferentiable corners.
 
-*True by definition.* Rank \#10824. MSC 90C05 (Linear programming), 90C46. arXiv math.OC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#3256. MSC 90C05 (Linear programming), 90C46. arXiv math.OC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For maximizing c·x under Ax ≤ b and x ≥ 0, the dual program minimizes b·y over y ≥ 0 with Aᵀy ≥ c. A shadow price vector is an optimal solution y of the dual program.
 
@@ -1221,7 +1221,7 @@
 
 **Remember:** Splitting any flow into s-t paths and cycles and dropping cycles equates max flow with max weighted path packing.
 
-*Makes the theorem clean to state or prove.* Rank \#12399. MSC 90C35 (Programming involving graphs or networks), 90C05. arXiv math.OC. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#9397. MSC 90C35 (Programming involving graphs or networks), 90C05. arXiv math.OC. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A path packing puts nonnegative weights on directed paths from source to sink. On each edge, the weights of the paths through it sum to at most its capacity.
 
@@ -1237,7 +1237,7 @@
 
 **Remember:** Setting t = 1/(d·x + β) and y = tx turns an affine ratio over a bounded polyhedron into a single linear program.
 
-*True by definition.* Rank \#12633. MSC 90C32 (Fractional programming). arXiv math.OC. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#6665. MSC 90C32 (Fractional programming). arXiv math.OC. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Charnes–Cooper transformation of an affine ratio (c·x + α)/(d·x + β) with positive denominator sets t = 1/(d·x + β) and y = tx. The ratio becomes c·y + αt, which is linear in y and t, and the denominator becomes the condition d·y + βt = 1.
 
@@ -1255,7 +1255,7 @@
 
 **Remember:** F(q) = min<sub>x</sub> (A(x) − qB(x)) for B &gt; 0 has its unique root at the minimum ratio q\*, trading division for subtraction.
 
-*True by definition.* Rank \#12766. MSC 90C32 (Fractional programming). arXiv math.OC. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#9454. MSC 90C32 (Fractional programming). arXiv math.OC. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a ratio A(x)/B(x) with B(x) &gt; 0, the parametric function F(q) of Dinkelbach's method is the minimum over x of A(x) − qB(x).
 
@@ -1273,7 +1273,7 @@
 
 **Remember:** A nondegenerate basis keeps every basic variable &gt; 0, forcing strict gain each pivot so no basis ever repeats.
 
-*Rules out counterexamples.* Rank \#13129. MSC 90C05 (Linear programming). arXiv math.OC. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#10825. MSC 90C05 (Linear programming). arXiv math.OC. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** For Ax = b with m linearly independent rows, a basis is a set of m independent columns. Setting the other variables to zero fixes the basic variables, and the basis is feasible if they are nonnegative. A feasible basis is nondegenerate if every basic variable is strictly positive.
 
@@ -1291,7 +1291,7 @@
 
 **Remember:** Scoring each arm by its peak discounted reward per discounted time makes always pulling the highest index optimal.
 
-*Makes the theorem clean to state or prove.* Rank \#3651. MSC 90B36 (Stochastic scheduling theory in operations research), 90C40, 62L05. arXiv math.OC, math.PR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#4993. MSC 90B36 (Stochastic scheduling theory in operations research), 90C40, 62L05. arXiv math.OC, math.PR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For an independent discounted Markov bandit arm in state s, its Gittins index is the supremum over stopping times τ ≥ 1 of expected discounted reward divided by expected discounted duration: sup\_τ 𝔼\[∑<sub>t=0</sub><sup>τ−1</sup> γ<sup>t</sup> R<sub>t</sub>\] / 𝔼\[∑<sub>t=0</sub><sup>τ−1</sup> γ<sup>t</sup>\].
 
@@ -1310,7 +1310,7 @@
 
 **Remember:** Maximizing queue-backlog differentials minimizes quadratic Lyapunov drift, stabilizing the whole capacity region.
 
-*Makes the theorem clean to state or prove.* Rank \#5274. MSC 90B15 (Stochastic network models in operations research), 90B18. arXiv cs.NI, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#10231. MSC 90B15 (Stochastic network models in operations research), 90B18. arXiv cs.NI, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a multi-hop queueing network with queue lengths Q<sub>i</sub>(t), the quadratic Lyapunov function is L(Q) = (1/2)∑ Q<sub>i</sub>² and its one-step drift is E\[L(Q(t+1)) − L(Q(t)) \| Q(t)\]. Backpressure routing chooses link transmissions maximizing the sum of queue-backlog differentials times link rates.
 
@@ -1328,7 +1328,7 @@
 
 **Remember:** Quasi-reversible nodes keep state independent of past departures, factoring Kelly/BCMP networks into products.
 
-*Makes the theorem clean to state or prove.* Rank \#5937. MSC 90B15 (Stochastic network models in operations research), 60K25. arXiv math.PR, math.OC. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#10446. MSC 90B15 (Stochastic network models in operations research), 60K25. arXiv math.PR, math.OC. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A queueing station in equilibrium is quasi-reversible if its state at time t is independent of both the Poisson arrival processes after time t and the departure processes prior to time t. Kelly and BCMP networks interconnect quasi-reversible multiclass stations under Markovian routing.
 
@@ -1347,7 +1347,7 @@
 
 **Remember:** Proportional fairness ∑(x<sub>r</sub> − x\*<sub>r</sub>)/x\*<sub>r</sub> ≤ 0 is literally first-order optimality of strictly concave ∑ log x<sub>r</sub>.
 
-*True by definition.* Rank \#6628. MSC 90B18 (Communication networks in operations research), 90C25. arXiv cs.NI, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#11182. MSC 90B18 (Communication networks in operations research), 90C25. arXiv cs.NI, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A feasible flow-rate allocation x\* on a capacity-constrained communication network is proportionally fair if any other feasible allocation x satisfies ∑<sub>r</sub> (x<sub>r</sub> − x\*<sub>r</sub>)/x\*<sub>r</sub> ≤ 0, meaning no alternative yields positive aggregate relative rate gain.
 
@@ -1365,7 +1365,7 @@
 
 **Remember:** Indexing variables by whole feasible roll-cutting patterns tightens the LP and reduces pricing to one knapsack.
 
-*Makes the theorem clean to state or prove.* Rank \#6694. MSC 90B90 (Case-oriented studies in operations research), 90C06, 90C10. arXiv math.OC. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#9155. MSC 90B90 (Case-oriented studies in operations research), 90C06, 90C10. arXiv math.OC. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** In the Gilmore–Gomory formulation of the cutting-stock problem, each decision variable x<sub>p</sub> counts how many stock rolls are cut using a feasible width-respecting pattern p = (a<sub>1p</sub>, …, a<sub>mp</sub>) rather than tracking individual item assignments.
 
@@ -1383,7 +1383,7 @@
 
 **Remember:** Allowing a chord slack K ≥ 0 survives expectation and Bellman updates, proving threshold (s, S) ordering optimal.
 
-*True by definition.* Rank \#7702. MSC 90B05 (Inventory, storage, reservoirs), 90C39. arXiv math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#12068. MSC 90B05 (Inventory, storage, reservoirs), 90C39. arXiv math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** For setup cost K ≥ 0, a function g: ℝ → ℝ is K-convex if, for all x ≤ y and λ ∈ \[0, 1\], g((1−λ)x + λy) ≤ (1−λ)g(x) + λ(g(y) + K) (equivalently, (x, g(x)) is visible from (y, g(y) + K)).
 
@@ -1401,7 +1401,7 @@
 
 **Remember:** Constant Poisson arrival rates ignore past queue states, so arriving customers see the same law as random times.
 
-*Rules out counterexamples.* Rank \#8526. MSC 90B22 (Queues and service in operations research). arXiv math.PR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#11675. MSC 90B22 (Queues and service in operations research). arXiv math.PR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Arrivals to a queue are Poisson, in the sense used here, if their instantaneous rate stays constant whatever the past history of the queue. Each arrival records the state of the queue just before it arrives.
 
@@ -1419,7 +1419,7 @@
 
 **Remember:** One interior point with slack in all nonaffine inequalities prevents a vertical separator, giving strong duality.
 
-*Rules out counterexamples.* Rank \#600. MSC 90C46 (Optimality conditions and duality in mathematical programming), 90C25, 49K27. arXiv math.OC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#874. MSC 90C46 (Optimality conditions and duality in mathematical programming), 90C25, 49K27. arXiv math.OC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Slater's condition asks a convex program, with convex inequalities and affine equations in finite dimensions, for one feasible point with slack in every nonaffine inequality (our own). The point must lie in the relative interior of the common domain, and affine inequalities may hold with equality (our own).
 
@@ -1438,7 +1438,7 @@
 
 **Remember:** Conjugation f\*(p) = sup<sub>x</sub>(⟨p,x⟩ − f(x)) makes inf(f − g) ≥ sup(g\* − f\*) immediate and exact under continuity.
 
-*True by definition.* Rank \#819. MSC 90C48 (Programming in abstract spaces), 90C46, 49N15. arXiv math.OC, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#2655. MSC 90C48 (Programming in abstract spaces), 90C46, 49N15. arXiv math.OC, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** On a real normed (or Euclidean) space X with dual X\*, the convex conjugate of proper convex f is f\*(p) = sup<sub>x</sub> (⟨p, x⟩ − f(x)), and the concave conjugate of proper concave g is g\*(p) = inf<sub>x</sub> (⟨p, x⟩ − g(x)).
 
@@ -1457,7 +1457,7 @@
 
 **Remember:** A hyperplane separating infeasible queries shrinks enclosing ellipsoid volume geometrically, yielding polytime optima.
 
-*Makes the theorem clean to state or prove.* Rank \#1154. MSC 90C60 (Abstract computational complexity for mathematical programming problems), 90C25. arXiv math.OC, cs.DS. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#4443. MSC 90C60 (Abstract computational complexity for mathematical programming problems), 90C25. arXiv math.OC, cs.DS. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A separation oracle for a convex set K takes any query point y ∈ ℝ<sup>n</sup> and either confirms y ∈ K or returns a vector a with a·y &gt; a·x for all x ∈ K.
 
@@ -1476,7 +1476,7 @@
 
 **Remember:** Adding −μ∑log(−g<sub>j</sub>(x)) repels iterates from the boundary and traces a smooth central path with duality gap ≤ mμ.
 
-*Makes the theorem clean to state or prove.* Rank \#1414. MSC 90C51 (Interior-point methods), 90C25. arXiv math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#5402. MSC 90C51 (Interior-point methods), 90C25. arXiv math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** For a convex program with inequalities g<sub>j</sub>(x) ≤ 0 (j = 1, ..., m), the logarithmic barrier is b(x) = −∑<sub>j=1</sub><sup>m</sup> log(−g<sub>j</sub>(x)) on the strict interior. The central path x\*(μ) minimizes f(x) + μ b(x) as μ &gt; 0 shrinks to 0.
 
@@ -1495,7 +1495,7 @@
 
 **Remember:** For A ≻ 0, \[\[A, B\], \[Bᵀ, C\]\] ≽ 0 holds iff C − BᵀA⁻¹B ≽ 0, turning convex quadratic constraints into linear SDPs.
 
-*True by definition.* Rank \#1460. MSC 90C22 (Semidefinite programming), 90C20. arXiv math.OC. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#1506. MSC 90C22 (Semidefinite programming), 90C20. arXiv math.OC. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For a symmetric block matrix M = \[\[A, B\], \[Bᵀ, C\]\] with A invertible, the Schur complement of A in M is M/A = C − Bᵀ A⁻¹ B.
 
@@ -1513,7 +1513,7 @@
 
 **Remember:** Independent active gradients match linearized directions to feasible curves, letting Farkas produce KKT multipliers.
 
-*Rules out counterexamples.* Rank \#1860. MSC 90C46 (Optimality conditions and duality in mathematical programming), 90C30. arXiv math.OC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#7296. MSC 90C46 (Optimality conditions and duality in mathematical programming), 90C30. arXiv math.OC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** At a point x, a smooth constraint is active if it is an equation hⱼ(x) = 0 or an inequality gᵢ(x) ≤ 0 that holds with equality. The linear independence constraint qualification requires the gradients of the active constraints at x to be linearly independent.
 
@@ -1531,7 +1531,7 @@
 
 **Remember:** Defining dual cone C\* = {y ∈ X\* : ⟨y,x⟩ ≥ 0 on C} makes conic weak duality immediate across LP, SOCP, and SDP.
 
-*True by definition.* Rank \#1916. MSC 90C48 (Programming in abstract spaces), 90C25, 90C22. arXiv math.OC, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#4932. MSC 90C48 (Programming in abstract spaces), 90C25, 90C22. arXiv math.OC, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A conic linear program minimizes a linear functional over the intersection of an affine subspace and a convex cone C in a real vector space X; the dual cone is C\* = {y ∈ X\* : ⟨y, x⟩ ≥ 0 for all x ∈ C}.
 
@@ -1550,7 +1550,7 @@
 
 **Remember:** Slicing the PSD cone by an affine space gives a spectrahedron—automatically convex and generalizing all polytopes.
 
-*True by definition.* Rank \#2337. MSC 90C22 (Semidefinite programming), 47L07. arXiv math.OC. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#5740. MSC 90C22 (Semidefinite programming), 47L07. arXiv math.OC. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A spectrahedron is a set {x ∈ ℝ<sup>m</sup> : A<sub>0</sub> + ∑<sub>i=1</sub><sup>m</sup> x<sub>i</sub> A<sub>i</sub> ≽ 0} defined by a linear matrix inequality (LMI) with symmetric matrices A<sub>i</sub>, equivalently an affine slice of the positive semidefinite cone.
 
@@ -1568,7 +1568,7 @@
 
 **Remember:** Compactness plus quasiconvex–quasiconcave structure keeps sublevel sets convex and proves min<sub>x</sub> max<sub>y</sub> = max<sub>y</sub> min<sub>x</sub>.
 
-*Rules out counterexamples.* Rank \#2911. MSC 90C47 (Minimax problems in mathematical programming), 49K35, 46N10. arXiv math.OC. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#7641. MSC 90C47 (Minimax problems in mathematical programming), 49K35, 46N10. arXiv math.OC. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A function f(x, y) on convex sets X × Y is quasiconvex–quasiconcave if f(·, y) is quasiconvex for each y and f(x, ·) is quasiconcave for each x.
 
@@ -1586,7 +1586,7 @@
 
 **Remember:** Averaging f over threshold sets {x<sub>i</sub> &gt; t} on \[0, 1\] preserves the minimum and is convex iff f is submodular.
 
-*True by definition. Confidence: medium.* Rank \#2991. MSC 90C27 (Combinatorial optimization). arXiv math.OC. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition. Confidence: medium.* Rank \#5197. MSC 90C27 (Combinatorial optimization). arXiv math.OC. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Lovász extension of a real score on subsets of a finite set, with score zero for the empty set, is a function on the unit cube. At a point x, each threshold t between zero and one picks the set of coordinates of x above t. The Lovász extension at x is the average score of these sets, with t chosen uniformly.
 
@@ -1604,7 +1604,7 @@
 
 **Remember:** Rank-two BFGS enforces B<sub>k+1</sub> s<sub>k</sub> = y<sub>k</sub> and keeps B<sub>k+1</sub> ≻ 0 when y<sub>k</sub>ᵀ s<sub>k</sub> &gt; 0, giving O(n²) superlinear steps.
 
-*Makes the theorem clean to state or prove.* Rank \#3070. MSC 90C53 (Methods of quasi-Newton type), 90C30, 65K10. arXiv math.OC, math.NA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#5289. MSC 90C53 (Methods of quasi-Newton type), 90C30, 65K10. arXiv math.OC, math.NA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** For displacement s<sub>k</sub> = x<sub>k+1</sub> − x<sub>k</sub> and gradient change y<sub>k</sub> = ∇f(x<sub>k+1</sub>) − ∇f(x<sub>k</sub>), the BFGS quasi-Newton update sets B<sub>k+1</sub> = B<sub>k</sub> + (y<sub>k</sub> y<sub>k</sub>ᵀ)/(y<sub>k</sub>ᵀ s<sub>k</sub>) − (B<sub>k</sub> s<sub>k</sub> s<sub>k</sub>ᵀ B<sub>k</sub>)/(s<sub>k</sub>ᵀ B<sub>k</sub> s<sub>k</sub>) to satisfy the secant condition B<sub>k+1</sub> s<sub>k</sub> = y<sub>k</sub>.
 
@@ -1623,7 +1623,7 @@
 
 **Remember:** Relaxing signs ±1 to unit vectors (PSD X<sub>ij</sub> = v<sub>i</sub>·v<sub>j</sub>) lets random hyperplane rounding achieve 0.878 of Max-Cut.
 
-*Makes the theorem clean to state or prove.* Rank \#3713. MSC 90C59 (Approximation methods and heuristics in mathematical programming), 90C22. arXiv cs.DS, math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#3791. MSC 90C59 (Approximation methods and heuristics in mathematical programming), 90C22. arXiv cs.DS, math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The Goemans–Williamson relaxation replaces binary signs x<sub>i</sub> ∈ {−1, 1} in Max-Cut by unit vectors v<sub>i</sub> ∈ S<sup>n−1</sup> (equivalently a positive semidefinite matrix X ≽ 0 with X<sub>ii</sub> = 1) maximizing ∑ w<sub>ij</sub>(1 − v<sub>i</sub>·v<sub>j</sub>)/2.
 
@@ -1641,7 +1641,7 @@
 
 **Remember:** Stepping toward argmin<sub>s∈D</sub> ⟨∇f(x<sub>k</sub>), s⟩ avoids projections and bounds suboptimality by ⟨∇f(x<sub>k</sub>), x<sub>k</sub> − s<sub>k</sub>⟩.
 
-*True by definition.* Rank \#3779. MSC 90C52 (Methods of reduced gradient type), 90C25, 49M05. arXiv math.OC, cs.LG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5811. MSC 90C52 (Methods of reduced gradient type), 90C25, 49M05. arXiv math.OC, cs.LG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For smooth convex minimization on a compact convex set D, the Frank–Wolfe (conditional gradient) method finds s<sub>k</sub> ∈ argmin<sub>s∈D</sub> ⟨∇f(x<sub>k</sub>), s⟩, updates x<sub>k+1</sub> = (1 − γ<sub>k</sub>) x<sub>k</sub> + γ<sub>k</sub> s<sub>k</sub>, and defines the Frank–Wolfe gap g(x<sub>k</sub>) = ⟨∇f(x<sub>k</sub>), x<sub>k</sub> − s<sub>k</sub>⟩.
 
@@ -1660,7 +1660,7 @@
 
 **Remember:** Adding (ρ/2)‖c(x)‖² to the Lagrangian locally convexifies it, giving exact feasibility at finite penalty ρ.
 
-*Makes the theorem clean to state or prove.* Rank \#3851. MSC 90C55 (Methods of successive quadratic programming type), 90C30, 49M29. arXiv math.OC. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#7331. MSC 90C55 (Methods of successive quadratic programming type), 90C30, 49M29. arXiv math.OC. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For minimizing f(x) subject to c(x) = 0, the augmented Lagrangian combines the ordinary Lagrangian with a quadratic feasibility penalty: L\_ρ(x, λ) = f(x) + λᵀ c(x) + (ρ/2)‖c(x)‖² for finite penalty weight ρ &gt; 0.
 
@@ -1679,7 +1679,7 @@
 
 **Remember:** Minimizing ‖x‖<sub>1</sub> under Ax = y splits x = u − v into an LP whose cross-polytope corners recover sparse signals.
 
-*Makes the theorem clean to state or prove.* Rank \#3942. MSC 90C90 (Applications of mathematical programming), 90C05, 94A12. arXiv math.OC, stat.ML. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#7008. MSC 90C90 (Applications of mathematical programming), 90C05, 94A12. arXiv math.OC, stat.ML. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Basis pursuit replaces the NP-hard minimum-support problem min ‖x‖<sub>0</sub> subject to Ax = y (for underdetermined A) with its tightest convex relaxation on the unit ball: min ‖x‖<sub>1</sub> subject to Ax = y.
 
@@ -1697,7 +1697,7 @@
 
 **Remember:** The tangent gap D<sub>F</sub>(x, y) = F(x) − F(y) − ∇F(y)·(x − y) obeys a Pythagorean law that telescopes mirror descent.
 
-*True by definition.* Rank \#4592. MSC 90C25 (Convex programming), 49M37, 65K10. arXiv math.OC, cs.LG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#5128. MSC 90C25 (Convex programming), 49M37, 65K10. arXiv math.OC, cs.LG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a differentiable strictly convex generator F, the Bregman divergence from y to x is D<sub>F</sub>(x, y) = F(x) − F(y) − ∇F(y)·(x − y), the error of F's first-order tangent approximation.
 
@@ -1715,7 +1715,7 @@
 
 **Remember:** F(x\*)·(y − x\*) ≥ 0 on K equals x\* = proj<sub>K</sub>(x\* − αF(x\*)), unifying convex optima, saddle points, and equilibria.
 
-*Makes the theorem clean to state or prove.* Rank \#5342. MSC 90C33 (Complementarity and equilibrium problems and variational inequalities (finite dimensions) (aspects of mathematical programming)), 90C46, 47J20. arXiv math.OC, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#2590. MSC 90C33 (Complementarity and equilibrium problems and variational inequalities (finite dimensions) (aspects of mathematical programming)), 90C46, 47J20. arXiv math.OC, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Given a closed convex set K in ℝ<sup>n</sup> and a map F: K → ℝ<sup>n</sup>, the variational inequality VI(K, F) seeks x\* ∈ K such that F(x\*)·(y − x\*) ≥ 0 for every y ∈ K.
 
@@ -1733,7 +1733,7 @@
 
 **Remember:** Integer dual optima for every integer objective make strong duality force integer maxima and an integral polyhedron.
 
-*Makes the theorem clean to state or prove.* Rank \#5417. MSC 90C10 (Integer programming), 90C46. arXiv math.OC. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#11438. MSC 90C10 (Integer programming), 90C46. arXiv math.OC. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A rational system Ax ≤ b is totally dual integral if the following holds for every integer vector c with finite maximum of c·x. The dual problem, minimizing b·y over y ≥ 0 with Aᵀy = c, has an integer optimal solution.
 
@@ -1751,7 +1751,7 @@
 
 **Remember:** CVaR\_α(L) = min\_γ { γ + 𝔼\[(L − γ)\_+\]/(1 − α) } bypasses quantiles and makes tail-risk optimization convex or linear.
 
-*True by definition.* Rank \#5492. MSC 90C15 (Stochastic programming), 90C25. arXiv math.OC, q-fin.RM. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#9014. MSC 90C15 (Stochastic programming), 90C25. arXiv math.OC, q-fin.RM. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a loss L(w, ξ) and confidence level α ∈ (0, 1), the Rockafellar–Uryasev auxiliary function is F\_α(w, γ) = γ + (1/(1 − α)) 𝔼\[max(L(w, ξ) − γ, 0)\].
 
@@ -1769,7 +1769,7 @@
 
 **Remember:** Moving limsup f°(x,v) is sublinear, yielding a nonempty convex Clarke subdifferential ∂°f(x) with 0 at minima.
 
-*Makes the theorem clean to state or prove.* Rank \#6020. MSC 90C56 (Derivative-free methods and methods using generalized derivatives), 49J52. arXiv math.OC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#9975. MSC 90C56 (Derivative-free methods and methods using generalized derivatives), 49J52. arXiv math.OC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a locally Lipschitz function f: ℝ<sup>n</sup> → ℝ, the Clarke generalized directional derivative is f°(x, v) = limsup<sub>y→x, h↓0</sub> (f(y + hv) − f(y))/h, and the Clarke generalized gradient is ∂°f(x) = {ξ ∈ ℝ<sup>n</sup> : ⟨ξ, v⟩ ≤ f°(x, v) for all v}.
 
@@ -1788,7 +1788,7 @@
 
 **Remember:** Minimizing f(y) + ‖x − y‖²/(2λ) creates a 1/λ-smooth convex surrogate with the exact same global minimizers as f.
 
-*True by definition.* Rank \#6764. MSC 90C25 (Convex programming), 49J52. arXiv math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#10076. MSC 90C25 (Convex programming), 49J52. arXiv math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** For a proper closed convex function f and λ &gt; 0, the Moreau envelope (Moreau–Yosida regularization) is M<sub>λf</sub>(x) = inf<sub>y</sub> (f(y) + ‖x − y‖²/(2λ)).
 
@@ -1806,7 +1806,7 @@
 
 **Remember:** ‖∇f(x)‖² ≥ 2μ(f(x) − f\*) makes every stationary point global and contracts gradient descent by (1 − μ/L) per step.
 
-*True by definition.* Rank \#6842. MSC 90C25 (Convex programming), 90C26. arXiv math.OC, cs.LG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#10015. MSC 90C25 (Convex programming), 90C26. arXiv math.OC, cs.LG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A differentiable function f with minimum value f\* satisfies the μ-Polyak–Łojasiewicz (PL) inequality (μ &gt; 0) if ‖∇f(x)‖²/2 ≥ μ(f(x) − f\*) for every x.
 
@@ -1825,7 +1825,7 @@
 
 **Remember:** Enforcing a·x ≤ b for all a ∈ U dualizes sup<sub>a ∈ U</sub> a·x into a single finite linear or second-order cone constraint.
 
-*Makes the theorem clean to state or prove.* Rank \#7783. MSC 90C17 (Robustness in mathematical programming), 90C25. arXiv math.OC. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#4680. MSC 90C17 (Robustness in mathematical programming), 90C25. arXiv math.OC. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The robust counterpart of an uncertain linear constraint a·x ≤ b over a compact uncertainty set U replaces infinitely many constraints with the single worst-case inequality sup<sub>a ∈ U</sub> a·x ≤ b.
 
@@ -1844,7 +1844,7 @@
 
 **Remember:** Pseudo-Boolean maps are unique multilinear polynomials; submodular ones minimize in P (via min-cut when quadratic).
 
-*Makes the theorem clean to state or prove.* Rank \#7856. MSC 90C09 (Boolean programming), 90C27. arXiv math.OC, cs.DS. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#10292. MSC 90C09 (Boolean programming), 90C27. arXiv math.OC, cs.DS. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A pseudo-Boolean function f: {0,1}<sup>n</sup> → ℝ admits a unique multilinear polynomial representation f(x) = a + ∑ a<sub>i</sub> x<sub>i</sub> + ∑<sub>i&lt;j</sub> a<sub>ij</sub> x<sub>i</sub> x<sub>j</sub> + ⋯ (using x<sub>i</sub>² = x<sub>i</sub>). It is submodular if f(x) + f(y) ≥ f(x ∧ y) + f(x ∨ y) for all x, y ∈ {0,1}<sup>n</sup>.
 
@@ -1862,7 +1862,7 @@
 
 **Remember:** An inextensible monotone graph makes the resolvent (I + λT)⁻¹ everywhere single-valued and firmly nonexpansive.
 
-*Rules out counterexamples.* Rank \#8590. MSC 90C33 (Complementarity and equilibrium problems and variational inequalities (finite dimensions) (aspects of mathematical programming)), 90C25, 47H05. arXiv math.OC, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#5471. MSC 90C33 (Complementarity and equilibrium problems and variational inequalities (finite dimensions) (aspects of mathematical programming)), 90C25, 47H05. arXiv math.OC, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A set-valued operator T on a Hilbert space is monotone if ⟨u − v, x − y⟩ ≥ 0 whenever u ∈ T(x) and v ∈ T(y), and maximal monotone if its graph is not properly contained in any larger monotone graph.
 
@@ -1881,7 +1881,7 @@
 
 **Remember:** When the cone image A(K) is closed, any infeasible b sits at positive distance and admits a separating certificate.
 
-*Rules out counterexamples.* Rank \#9686. MSC 90C46 (Optimality conditions and duality in mathematical programming). arXiv math.OC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#10959. MSC 90C46 (Optimality conditions and duality in mathematical programming). arXiv math.OC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A conic linear system asks for x in a nonempty convex cone K, in finite dimensions, with Ax = b. It is solvable exactly when b lies in the image cone A(K), the set of all Ax with x in K.
 
@@ -1897,7 +1897,7 @@
 
 **Remember:** With strict feasibility, q<sub>1</sub> ≤ 0 implies q<sub>2</sub> ≤ 0 iff some λ ≥ 0 makes q<sub>2</sub> − λq<sub>1</sub> ≤ 0 globally, yielding an LMI.
 
-*Rules out counterexamples.* Rank \#9760. MSC 90C20 (Quadratic programming), 90C22. arXiv math.OC. Level 3: graduate. Mechanism: Test Against Probes.
+*Rules out counterexamples.* Rank \#11740. MSC 90C20 (Quadratic programming), 90C22. arXiv math.OC. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Given two (possibly nonconvex) quadratic functions q<sub>1</sub>, q<sub>2</sub> on ℝ<sup>n</sup>, the S-procedure asks for a scalar λ ≥ 0 such that q<sub>2</sub>(x) − λ q<sub>1</sub>(x) ≤ 0 for all x ∈ ℝ<sup>n</sup> (a single linear matrix inequality in λ).
 
@@ -1916,7 +1916,7 @@
 
 **Remember:** Optimal linear recourse Q(x, ξ) is convex in first-stage x per scenario, keeping expected recourse convex.
 
-*True by definition.* Rank \#9833. MSC 90C15 (Stochastic programming), 90C05. arXiv math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#10757. MSC 90C15 (Stochastic programming), 90C05. arXiv math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In a two-stage stochastic linear program, a first-stage decision x is chosen before random data ξ is observed, incurring c·x plus expected optimal second-stage recourse 𝔼\[Q(x, ξ)\], where Q(x, ξ) = inf<sub>y</sub> { q(ξ)·y : W y = h(ξ) − T(ξ)x, y ≥ 0 }.
 
@@ -1935,7 +1935,7 @@
 
 **Remember:** Polling a positive basis of ℝ<sup>n</sup> ensures a direction with ⟨∇f, d⟩ &lt; 0 when ∇f ≠ 0, proving stationarity.
 
-*Rules out counterexamples.* Rank \#9901. MSC 90C56 (Derivative-free methods and methods using generalized derivatives), 90C30. arXiv math.OC, math.NA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#10188. MSC 90C56 (Derivative-free methods and methods using generalized derivatives), 90C30. arXiv math.OC, math.NA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A positive spanning set (positive basis when minimal, having n + 1 to 2n vectors) in ℝ<sup>n</sup> is a finite set of directions whose nonnegative linear combinations span all of ℝ<sup>n</sup>. Pattern (direct) search polls along a positive basis and shrinks the step size when no poll point improves f.
 
@@ -1954,7 +1954,7 @@
 
 **Remember:** Max-additivity Π(U ∪ V) = max(Π(U), Π(V)) reduces every event to singleton maxima, turning fuzzy constraints crisp.
 
-*True by definition.* Rank \#11720. MSC 90C70 (Fuzzy and other nonstochastic uncertainty mathematical programming), 90C29. arXiv math.OC, cs.AI. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#11104. MSC 90C70 (Fuzzy and other nonstochastic uncertainty mathematical programming), 90C29. arXiv math.OC, cs.AI. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** On a finite universe Ω, a possibility measure Π: 2<sup>Ω</sup> → \[0, 1\] satisfies Π(∅) = 0, Π(Ω) = 1, and max-additivity Π(U ∪ V) = max(Π(U), Π(V)), with dual necessity N(U) = 1 − Π(Ω \\ U).
 
@@ -1973,7 +1973,7 @@
 
 **Remember:** The supremum of all convex underestimators of f is convex and shares the exact same global infimum and minimizers.
 
-*True by definition.* Rank \#12092. MSC 90C26 (Nonconvex programming, global optimization), 90C25. arXiv math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#9348. MSC 90C26 (Nonconvex programming, global optimization), 90C25. arXiv math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The lower convex envelope f̆ of a real function f on a convex set is the pointwise supremum of all convex functions g satisfying g ≤ f everywhere.
 
@@ -1991,7 +1991,7 @@
 
 **Remember:** Positive asymptotic slope along every feasible ray rules out unbounded sublevel sets, forcing compact minimizer sets.
 
-*Makes the theorem clean to state or prove.* Rank \#12300. MSC 90C25 (Convex programming), 49J53. arXiv math.OC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#11052. MSC 90C25 (Convex programming), 49J53. arXiv math.OC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a finite convex cost f, the recession cost in direction d is the limit of (f(x + td) − f(x))/t as t grows, the cost's eventual slope along d. A recession direction of the feasible set is one in which every ray from a feasible point stays feasible.
 
@@ -2007,7 +2007,7 @@
 
 **Remember:** Every principal minor of M being positive (a P-matrix) is necessary and sufficient for LCP(M, q) to solve uniquely.
 
-*Rules out counterexamples.* Rank \#12507. MSC 90C33 (Complementarity and equilibrium problems and variational inequalities (finite dimensions) (aspects of mathematical programming)). arXiv math.OC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#6573. MSC 90C33 (Complementarity and equilibrium problems and variational inequalities (finite dimensions) (aspects of mathematical programming)). arXiv math.OC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A square matrix M is a P-matrix if every principal minor of M is strictly positive. The linear complementarity problem LCP(M, q) seeks z ≥ 0 with w = Mz + q ≥ 0 and w·z = 0.
 
@@ -2026,7 +2026,7 @@
 
 **Remember:** Strictly negative directional derivatives toward lower points rule out flat inflection traps, making ∇f = 0 global.
 
-*Rules out counterexamples.* Rank \#13074. MSC 90C26 (Nonconvex programming, global optimization). arXiv math.OC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#12160. MSC 90C26 (Nonconvex programming, global optimization). arXiv math.OC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A differentiable function on a convex domain is pseudoconvex if, at each point, the directional derivative toward any point of lower value is strictly negative.
 
@@ -2044,7 +2044,7 @@
 
 **Remember:** Closing the cone of nonnegative constraint combinations (a, b) and (0, −1) captures all consequences of an infinite LP.
 
-*Rules out counterexamples.* Rank \#13344. MSC 90C34 (Semi-infinite programming), 90C46. arXiv math.OC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#12268. MSC 90C34 (Semi-infinite programming), 90C46. arXiv math.OC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a system of linear constraints a·x ≥ b, possibly infinitely many, code each constraint as the pair (a, b). The characteristic cone consists of all finite nonnegative combinations of these pairs and the pair (0, −1), which codes 0 ≥ −1. The closed cone is its closure, so it also holds limits of combined inequalities.
 
@@ -2060,7 +2060,7 @@
 
 **Remember:** Min<sub>a ∈ A</sub> max<sub>i</sub>(y<sub>i</sub> − a<sub>i</sub>) is nonpositive iff some attainable point dominates target y, without convexity.
 
-*True by definition.* Rank \#13406. MSC 90C29 (Multi-objective and goal programming), 90C17. arXiv math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#12037. MSC 90C29 (Multi-objective and goal programming), 90C17. arXiv math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The score of a target y measures how far the best attainable vector falls short of y in its worst coordinate. For a nonempty compact set A of attainable vectors, it is the minimum over a in A of the largest coordinate of y − a.
 
@@ -2078,7 +2078,7 @@
 
 **Remember:** \|g'''\| ≤ M g''<sup>(3/2)</sup> along every line uses the intrinsic Hessian metric, giving affine-invariant polytime barriers.
 
-*True by definition.* Rank \#2652. MSC 90C51 (Interior-point methods), 90C25, 65K10. arXiv math.OC. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8925. MSC 90C51 (Interior-point methods), 90C25, 65K10. arXiv math.OC. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A convex, three times continuously differentiable f on an open convex set is self-concordant with constant M ≥ 0 if the following holds. For every point x and direction h, the function g(t) = f(x + th) satisfies \|g‴(0)\| ≤ M g″(0)³ᐟ². So the second derivative along each line bounds the third derivative along that line.
 
@@ -2096,7 +2096,7 @@
 
 **Remember:** p(x) = z(x)ᵀQz(x) with Q ≽ 0 certifies polynomial nonnegativity by an SDP, powering Lasserre's relaxation hierarchy.
 
-*Makes the theorem clean to state or prove.* Rank \#4976. MSC 90C23 (Polynomial optimization), 90C22, 14Q30. arXiv math.OC. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#12432. MSC 90C23 (Polynomial optimization), 90C22, 14Q30. arXiv math.OC. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A multivariate polynomial p(x) of degree 2d is a sum of squares (SOS) if p(x) = ∑<sub>k</sub> q<sub>k</sub>(x)² for polynomials q<sub>k</sub> of degree at most d.
 
@@ -2115,7 +2115,7 @@
 
 **Remember:** Projecting a higher-dimensional polytope Q onto P replaces optimizing over P with an LP having only Q's facets.
 
-*Makes the theorem clean to state or prove.* Rank \#11245. MSC 90C57 (Polyhedral combinatorics, branch-and-bound, branch-and-cut), 90C05. arXiv math.CO, math.OC. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#13435. MSC 90C57 (Polyhedral combinatorics, branch-and-bound, branch-and-cut), 90C05. arXiv math.CO, math.OC. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** An extended formulation of a polytope P is a higher-dimensional polytope Q with a linear projection π(Q) = P; the extension complexity of P is the minimum number of facets of any such Q.
 
@@ -2134,7 +2134,7 @@
 
 **Remember:** Convexity of Lh − f caps f by its tangent plus L times Bregman divergence, so step ≤ 1/L never raises f.
 
-*True by definition.* Rank \#12927. MSC 90C25 (Convex programming). arXiv math.OC. Level 4: research. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#13154. MSC 90C25 (Convex programming). arXiv math.OC. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** On an open convex domain, a differentiable f is L-smooth relative to a differentiable convex h if Lh − f is convex. The Bregman distance from x is the gap between h and its tangent at x. The Bregman gradient step from x minimizes the tangent estimate of f plus the Bregman distance from x divided by a positive step size.
 
@@ -2152,7 +2152,7 @@
 
 **Remember:** Closing x²/z at z = 0 as 0 (when x = 0) or ∞ gives the exact convex hull of an indicator-switched quadratic cost.
 
-*True by definition. Confidence: medium.* Rank \#13319. MSC 90C11 (Mixed integer programming), 90C20. arXiv math.OC. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*True by definition. Confidence: medium.* Rank \#13199. MSC 90C11 (Mixed integer programming), 90C20. arXiv math.OC. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An on–off unit with switch z, output x and cost t is either off or on. Off means z = x = 0 and t ≥ 0, and on means z = 1 and t ≥ x². The closed perspective is x²/z for z &gt; 0, and at z = 0 it is 0 for x = 0 and infinity otherwise.
 

@@ -2,7 +2,7 @@
 
 **Remember:** Defining D/Dt = ∂/∂t + u·∇ tracks a moving fluid parcel directly in fixed coordinates, yielding Euler's PDE.
 
-*True by definition.* Rank \#846. MSC 76A02 (Foundations of fluid mechanics), 74A05. arXiv physics.flu-dyn, physics.class-ph. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#960. MSC 76A02 (Foundations of fluid mechanics), 74A05. arXiv physics.flu-dyn, physics.class-ph. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a fluid field f(x, t) carried by velocity u(x, t), the material derivative is Df/Dt = ∂f/∂t + (u·∇)f. It is the time rate of change of f seen by an observer moving along a fluid parcel's trajectory.
 
@@ -20,7 +20,7 @@
 
 **Remember:** A flow map's Jacobian determinant tracks parcel volume; its rate equals divergence, so ∇·u = 0 fixes volume.
 
-*Makes the theorem clean to state or prove.* Rank \#860. MSC 76A02 (Foundations of fluid mechanics). arXiv physics.flu-dyn. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#1815. MSC 76A02 (Foundations of fluid mechanics). arXiv physics.flu-dyn. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A flow map sends each initial position to its position at time t. The local volume ratio is the determinant of its derivative in the initial position.
 
@@ -36,7 +36,7 @@
 
 **Remember:** Requiring viscous stress to be linear and rotation-invariant in strain rate collapses 81 constants to just 2.
 
-*Makes the theorem clean to state or prove.* Rank \#1261. MSC 76A02 (Foundations of fluid mechanics), 76D05. arXiv physics.flu-dyn. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#1608. MSC 76A02 (Foundations of fluid mechanics), 76D05. arXiv physics.flu-dyn. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An isotropic Newtonian fluid is one whose viscous stress tensor τ depends linearly on the symmetric rate-of-strain tensor E = ½(∇u + (∇u)ᵀ) with coefficients invariant under all spatial rotations.
 
@@ -54,7 +54,7 @@
 
 **Remember:** Splitting d/dt ∫<sub>Ω(t)</sub> f dV into local change plus boundary flux turns parcel laws into fixed-volume PDEs.
 
-*True by definition.* Rank \#1282. MSC 76A02 (Foundations of fluid mechanics), 74A05, 00A69. arXiv physics.flu-dyn, physics.class-ph. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1558. MSC 76A02 (Foundations of fluid mechanics), 74A05, 00A69. arXiv physics.flu-dyn, physics.class-ph. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a fluid field f(x, t) integrated over a material volume Ω(t) moving with velocity u, the Reynolds transport theorem sets d/dt ∫<sub>Ω(t)</sub> f dV = ∫<sub>Ω(t)</sub> (∂f/∂t) dV + ∫<sub>∂Ω(t)</sub> f (u·n) dS.
 
@@ -72,7 +72,7 @@
 
 **Remember:** Writing 2D velocity as u = (∂ψ/∂y, −∂ψ/∂x) turns flux across any curve into the endpoint difference Δψ.
 
-*True by definition.* Rank \#1564. MSC 76B99 (Incompressible inviscid fluids). arXiv physics.flu-dyn. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#2105. MSC 76B99 (Incompressible inviscid fluids). arXiv physics.flu-dyn. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In a two-dimensional flow, the stream function ψ is the scalar whose rotated gradient is the velocity: u = (∂ψ/∂y, −∂ψ/∂x).
 
@@ -88,7 +88,7 @@
 
 **Remember:** Zero curl kills the cross-stream gradient u × (∇×u) of Bernoulli's sum, making it uniform everywhere.
 
-*Rules out counterexamples.* Rank \#1585. MSC 76B99 (Incompressible inviscid fluids). arXiv physics.flu-dyn. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#1475. MSC 76B99 (Incompressible inviscid fluids). arXiv physics.flu-dyn. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Irrotational flow means the velocity field has zero curl. For constant density, the Bernoulli quantity is half the squared speed plus pressure over density plus potential energy per unit mass.
 
@@ -104,7 +104,7 @@
 
 **Remember:** Comparing flow speed to gravity-wave speed, Fr = u/√(gL), decides whether surface ripples can travel upstream.
 
-*True by definition.* Rank \#1899. MSC 76B07 (Free-surface potential flows for incompressible inviscid fluids), 76B20, 86A05. arXiv physics.flu-dyn. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#984. MSC 76B07 (Free-surface potential flows for incompressible inviscid fluids), 76B20, 86A05. arXiv physics.flu-dyn. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Froude number Fr = u/√(gL) is the dimensionless ratio of fluid inertia to gravitational restoring force, comparing flow speed u against the gravity-wave phase speed √(gL).
 
@@ -122,7 +122,7 @@
 
 **Remember:** Zero parallel shear and constant pressure on z = η(x, t) close free-surface potential flow as a moving-boundary PDE.
 
-*True by definition.* Rank \#5151. MSC 76B07 (Free-surface potential flows for incompressible inviscid fluids), 76B15. arXiv physics.flu-dyn. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#1935. MSC 76B07 (Free-surface potential flows for incompressible inviscid fluids), 76B15. arXiv physics.flu-dyn. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A free surface is a fluid boundary supporting zero tangential shear stress whose unknown shape z = η(x, t) moves with the fluid (kinematic condition D(z − η)/Dt = 0) while matching ambient atmospheric pressure plus surface tension.
 
@@ -140,7 +140,7 @@
 
 **Remember:** Fixing u = u<sub>wall</sub> at solid boundaries supplies the extra Dirichlet data required by the viscous Laplacian νΔu.
 
-*Rules out counterexamples.* Rank \#1915. MSC 76D03 (Existence, uniqueness, and regularity theory for incompressible viscous fluids), 76D05. arXiv physics.flu-dyn, math.AP. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#2292. MSC 76D03 (Existence, uniqueness, and regularity theory for incompressible viscous fluids), 76D05. arXiv physics.flu-dyn, math.AP. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The no-slip condition requires that at every solid boundary a viscous fluid matches the boundary's full velocity vector (both normal and tangential components), rather than only zero normal penetration.
 
@@ -158,7 +158,7 @@
 
 **Remember:** Dividing drag by ½ρU²A removes speed and density scaling, reducing high-Re wake resistance to one shape constant C<sub>D</sub>.
 
-*True by definition.* Rank \#3613. MSC 76D25 (Wakes and jets), 76D05. arXiv physics.flu-dyn. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#1707. MSC 76D25 (Wakes and jets), 76D05. arXiv physics.flu-dyn. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The drag coefficient C<sub>D</sub> = F<sub>D</sub> / (½ρU²A) normalizes total fluid drag force F<sub>D</sub> by dynamic pressure ½ρU² and a reference area A.
 
@@ -176,7 +176,7 @@
 
 **Remember:** Tangential motion between parallel plates kills advection and pressure gradients, leaving d²u/dy² = 0 and linear shear.
 
-*True by definition.* Rank \#4242. MSC 76D05 (Navier-Stokes equations for incompressible viscous fluids). arXiv physics.flu-dyn. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3585. MSC 76D05 (Navier-Stokes equations for incompressible viscous fluids). arXiv physics.flu-dyn. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Plane Couette flow is steady laminar flow of a viscous incompressible fluid confined between two infinite parallel plates moving tangentially relative to one another with zero imposed pressure gradient.
 
@@ -194,7 +194,7 @@
 
 **Remember:** Defining f<sub>D</sub> = Δp / ((L/D) ½ρV²) collapses all turbulent pipe pressure drops onto the universal Moody chart in (Re, ε/D).
 
-*True by definition.* Rank \#5172. MSC 76F40 (Turbulent boundary layers). arXiv physics.flu-dyn. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#3514. MSC 76F40 (Turbulent boundary layers). arXiv physics.flu-dyn. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Darcy–Weisbach friction factor f<sub>D</sub> relates pressure drop Δp along a pipe of length L and diameter D to mean velocity V via Δp/L = f<sub>D</sub> (ρV²)/(2D).
 
@@ -212,7 +212,7 @@
 
 **Remember:** The Mach cone of half-angle μ = arcsin(1/M) encloses all emitted sound spheres, leaving upstream flow untouched.
 
-*True by definition.* Rank \#12373. MSC 76J20 (Supersonic flows). arXiv physics.flu-dyn. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#8530. MSC 76J20 (Supersonic flows). arXiv physics.flu-dyn. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a small disturbance moving at supersonic Mach number M &gt; 1, the Mach cone is the trailing conical envelope of emitted acoustic wavefronts, with half-angle μ = arcsin(1/M) relative to the velocity vector.
 
@@ -230,7 +230,7 @@
 
 **Remember:** Rescaling Navier–Stokes leaves only Re = ρUL/μ, so equal Reynolds numbers give identical scaled flows.
 
-*Makes the theorem clean to state or prove.* Rank \#682. MSC 76M55 (Dimensional analysis and similarity applied to problems in fluid mechanics), 76D05. arXiv physics.flu-dyn. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#399. MSC 76M55 (Dimensional analysis and similarity applied to problems in fluid mechanics), 76D05. arXiv physics.flu-dyn. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Reynolds number Re = ρUL/μ is the ratio of inertial to viscous forces. Here ρ is the constant density, μ the viscosity, U a speed scale and L a length scale.
 
@@ -248,7 +248,7 @@
 
 **Remember:** Replacing n physical variables spanning k units with n − k dimensionless π-groups cuts problem dimension by k.
 
-*True by definition.* Rank \#1610. MSC 76M55 (Dimensional analysis and similarity applied to problems in fluid mechanics), 97M10, 70A05. arXiv physics.flu-dyn, math.HO. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#1534. MSC 76M55 (Dimensional analysis and similarity applied to problems in fluid mechanics), 97M10, 70A05. arXiv physics.flu-dyn, math.HO. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Buckingham π theorem states that any unit-invariant physical relation among n dimensional variables whose units span k independent base dimensions reduces to a relation among p = n − k independent dimensionless products π<sub>1</sub>, …, π<sub>p</sub>.
 
@@ -267,7 +267,7 @@
 
 **Remember:** Comparing flow speed to sound speed via M = u/c immediately classifies steady gas PDEs as elliptic or hyperbolic.
 
-*Makes the theorem clean to state or prove.* Rank \#1301. MSC 76N15 (Gas dynamics (general theory)), 76G25. arXiv physics.flu-dyn. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#554. MSC 76N15 (Gas dynamics (general theory)), 76G25. arXiv physics.flu-dyn. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The local Mach number M = u/c is the ratio of local flow speed u to the local speed of sound c in the fluid.
 
@@ -285,7 +285,7 @@
 
 **Remember:** Defining c = √(∂p/∂ρ)<sub>s</sub> pins down acoustic wave speed and the Euler eigenvalues u, u ± c for any fluid.
 
-*True by definition.* Rank \#2928. MSC 76N15 (Gas dynamics (general theory)), 76Q05. arXiv physics.flu-dyn. Level 1: early undergraduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#939. MSC 76N15 (Gas dynamics (general theory)), 76Q05. arXiv physics.flu-dyn. Level 1: early undergraduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The thermodynamic speed of sound c = √\[(∂p/∂ρ)<sub>s</sub>\] is the square root of the isentropic derivative of pressure with respect to density.
 
@@ -304,7 +304,7 @@
 
 **Remember:** Taking Kn = λ/L (mean free path over body size) cleanly decides when Navier–Stokes fails and Boltzmann rules.
 
-*True by definition.* Rank \#1932. MSC 76P05 (Rarefied gas flows, Boltzmann equation in fluid mechanics), 76M55. arXiv physics.flu-dyn, cond-mat.stat-mech. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#1174. MSC 76P05 (Rarefied gas flows, Boltzmann equation in fluid mechanics), 76M55. arXiv physics.flu-dyn, cond-mat.stat-mech. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The Knudsen number Kn = λ/L is the dimensionless ratio of the molecular mean free path λ to a characteristic macroscopic length scale L.
 
@@ -323,7 +323,7 @@
 
 **Remember:** Linearizing isentropic Euler flow around uniform rest reduces sound propagation to ∂<sup>2p</sup>/∂t<sup>2</sup> = c<sup>2</sup> ∇<sup>2p</sup>.
 
-*True by definition.* Rank \#1948. MSC 76Q05 (Hydro- and aero-acoustics), 35L05. arXiv physics.flu-dyn, physics.class-ph. Level 1: early undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#2281. MSC 76Q05 (Hydro- and aero-acoustics), 35L05. arXiv physics.flu-dyn, physics.class-ph. Level 1: early undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The linear acoustic wave equation ∂<sup>2p</sup>/∂t<sup>2</sup> = c<sup>2</sup> ∇<sup>2p</sup> (equivalently for velocity potential φ) governs infinitesimal adiabatic pressure and velocity fluctuations around a quiescent uniform fluid.
 
@@ -342,7 +342,7 @@
 
 **Remember:** Setting diffusive flux J = −D ∇c converts mass conservation into ∂c/∂t = D ∇<sup>2</sup> c with instant Gaussian smoothing.
 
-*True by definition.* Rank \#1321. MSC 76R50 (Diffusion), 35K05, 82C70. arXiv physics.flu-dyn, cond-mat.stat-mech. Level 1: early undergraduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#1255. MSC 76R50 (Diffusion), 35K05, 82C70. arXiv physics.flu-dyn, cond-mat.stat-mech. Level 1: early undergraduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Fick’s first law posits that diffusive mass flux is proportional to the negative concentration gradient J = −D ∇c; substituting into continuity ∂c/∂t + ∇·J = 0 yields Fick’s second law ∂c/∂t = D ∇<sup>2</sup> c.
 
@@ -361,7 +361,7 @@
 
 **Remember:** Taking Pr = ν/α (momentum over thermal diffusivity) sets thermal-to-viscous boundary-layer thickness as Pr<sup>−1/3</sup>.
 
-*True by definition.* Rank \#2372. MSC 76R05 (Forced convection), 76D10, 80A19. arXiv physics.flu-dyn. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#1904. MSC 76R05 (Forced convection), 76D10, 80A19. arXiv physics.flu-dyn. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Prandtl number Pr = ν/α = c<sub>p</sub> μ/k is the dimensionless fluid-property ratio of kinematic viscosity (momentum diffusivity) to thermal diffusivity.
 
@@ -380,7 +380,7 @@
 
 **Remember:** Rescaling advection-diffusion leaves Pe = UL/D, cleanly separating streamline transport from isotropic spreading.
 
-*Makes the theorem clean to state or prove.* Rank \#12383. MSC 76R05 (Forced convection), 76R50, 80A19. arXiv physics.flu-dyn. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#3007. MSC 76R05 (Forced convection), 76R50, 80A19. arXiv physics.flu-dyn. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Péclet number Pe = UL/D is the dimensionless ratio of the advective transport rate to the diffusive transport rate for a scalar with diffusivity D in a flow of speed U and length scale L.
 
@@ -398,7 +398,7 @@
 
 **Remember:** Adding elevation to pressure height in h = z + p/(ρg) makes hydrostatic head constant, giving zero seepage.
 
-*True by definition.* Rank \#6026. MSC 76S05 (Flows in porous media; filtration; seepage). arXiv physics.flu-dyn. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#4591. MSC 76S05 (Flows in porous media; filtration; seepage). arXiv physics.flu-dyn. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a liquid of constant density ρ under uniform gravity g, hydraulic head h = z + p/(ρg) adds elevation z and pressure height p/(ρg). Its gradient measures the combined push of pressure and gravity (our own).
 
@@ -414,7 +414,7 @@
 
 **Remember:** Solving axisymmetric creeping flow fixes sphere drag F = 6πμaU, immediately giving terminal settling speed U ∝ a².
 
-*Makes the theorem clean to state or prove.* Rank \#2954. MSC 76T20 (Suspensions), 76D07. arXiv physics.flu-dyn. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#2376. MSC 76T20 (Suspensions), 76D07. arXiv physics.flu-dyn. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Stokes's law gives the linear viscous drag force F = 6πμaU on a sphere of radius a moving at speed U through a quiescent Newtonian fluid of viscosity μ at vanishing Reynolds number.
 
@@ -432,7 +432,7 @@
 
 **Remember:** Axisymmetric laminar pipe flow gives Q = π R⁴ ΔP/(8μL), so small arteriolar radius shifts control blood flow.
 
-*Makes the theorem clean to state or prove.* Rank \#1965. MSC 76Z05 (Physiological flows), 76D05. arXiv physics.flu-dyn, physics.bio-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#1839. MSC 76Z05 (Physiological flows), 76D05. arXiv physics.flu-dyn, physics.bio-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Hagen–Poiseuille law relates volumetric flow rate Q to pressure drop ΔP along a rigid circular vessel of radius R and length L in steady laminar Newtonian flow: Q = π R⁴ ΔP / (8μL).
 
@@ -450,7 +450,7 @@
 
 **Remember:** Combining spring and dashpot rates into τ + λ ∂τ/∂t = 2μD yields exponential stress decay and fast elasticity.
 
-*Makes the theorem clean to state or prove.* Rank \#5372. MSC 76A10 (Viscoelastic fluids). arXiv physics.flu-dyn, cond-mat.soft. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#5319. MSC 76A10 (Viscoelastic fluids). arXiv physics.flu-dyn, cond-mat.soft. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Maxwell viscoelastic model relates stress τ and strain rate D by τ + λ (dτ/dt) = 2μ D, corresponding mechanically to an elastic spring and viscous dashpot connected in series with relaxation time λ = μ/G.
 
@@ -468,7 +468,7 @@
 
 **Remember:** Comparing material relaxation time to observation time, De = t<sub>c</sub>/t<sub>p</sub>, separates elastic solids from flowing liquids.
 
-*True by definition.* Rank \#6219. MSC 76A10 (Viscoelastic fluids), 86A60. arXiv physics.flu-dyn, cond-mat.soft. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#4203. MSC 76A10 (Viscoelastic fluids), 86A60. arXiv physics.flu-dyn, cond-mat.soft. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Deborah number De = t<sub>c</sub>/t<sub>p</sub> is the dimensionless ratio of a material's intrinsic stress-relaxation time t<sub>c</sub> to the characteristic time scale t<sub>p</sub> of the deformation or observation process.
 
@@ -486,7 +486,7 @@
 
 **Remember:** Specifying vehicle flux q = Q(ρ) as a concave function of density turns car conservation into a scalar hyperbolic PDE.
 
-*Makes the theorem clean to state or prove.* Rank \#7107. MSC 76A30 (Traffic and pedestrian flow models), 35L65, 90B20. arXiv physics.soc-ph, math.AP. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#5988. MSC 76A30 (Traffic and pedestrian flow models), 35L65, 90B20. arXiv physics.soc-ph, math.AP. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The fundamental diagram of traffic flow prescribes macroscopic road flux q = Q(ρ) = ρ V(ρ) as a concave constitutive function of vehicle density ρ, closing the 1D conservation law ∂ρ/∂t + ∂Q(ρ)/∂x = 0 (the Lighthill–Whitham–Richards model).
 
@@ -504,7 +504,7 @@
 
 **Remember:** Requiring \|τ\| ≤ τ<sub>0</sub> for zero strain rate turns viscoplastic flow into a convex variational inequality with plug zones.
 
-*Makes the theorem clean to state or prove.* Rank \#8288. MSC 76A05 (Non-Newtonian fluids), 49J40, 74C10. arXiv physics.flu-dyn, math.AP. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#5213. MSC 76A05 (Non-Newtonian fluids), 49J40, 74C10. arXiv physics.flu-dyn, math.AP. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A Bingham plastic is a viscoplastic medium that behaves as a rigid solid wherever the deviatoric stress norm stays below a yield stress τ<sub>0</sub> and flows linearly as τ = (τ<sub>0</sub>/\|D\| + 2μ) D once \|τ\| &gt; τ<sub>0</sub>.
 
@@ -522,7 +522,7 @@
 
 **Remember:** Representing rod alignment by a headless unit vector n ≡ −n reduces nematic elasticity to splay, twist, and bend.
 
-*Makes the theorem clean to state or prove.* Rank \#8315. MSC 76A15 (Liquid crystals), 82D30. arXiv cond-mat.soft, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#2463. MSC 76A15 (Liquid crystals), 82D30. arXiv cond-mat.soft, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In a uniaxial nematic liquid crystal, the director n(x, t) is a unit vector field (with n and −n identified) specifying the local preferred alignment axis of rod-like molecules.
 
@@ -540,7 +540,7 @@
 
 **Remember:** Setting Wi = λγ̇ compares polymer relaxation to shear rate, fixing normal-to-shear stress ratios directly.
 
-*True by definition.* Rank \#9184. MSC 76A10 (Viscoelastic fluids). arXiv physics.flu-dyn, cond-mat.soft. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#6779. MSC 76A10 (Viscoelastic fluids). arXiv physics.flu-dyn, cond-mat.soft. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Weissenberg number Wi = λγ̇ is the product of a viscoelastic fluid's stress relaxation time λ and the characteristic shear or deformation rate γ̇.
 
@@ -558,7 +558,7 @@
 
 **Remember:** Large quantum zero-point motion prevents helium-4 freezing at low pressure, unlocking macroscopic inviscid superflow.
 
-*Makes the theorem clean to state or prove.* Rank \#9204. MSC 76A25 (Superfluids (classical aspects)), 82D50. arXiv cond-mat.quant-gas, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#5992. MSC 76A25 (Superfluids (classical aspects)), 82D50. arXiv cond-mat.quant-gas, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Superfluid helium-4 (helium II) is the macroscopic quantum liquid phase formed below 2.17 K where zero-point energy suppresses crystallization and Bose condensation produces frictionless irrotational superflow.
 
@@ -576,7 +576,7 @@
 
 **Remember:** Setting shear stress τ = K \|γ̇\|<sup>n−1</sup> γ̇ replaces constant viscosity with one exponent n, yielding exact pipe profiles.
 
-*Makes the theorem clean to state or prove.* Rank \#10102. MSC 76A05 (Non-Newtonian fluids). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#7799. MSC 76A05 (Non-Newtonian fluids). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A power-law (Ostwald–de Waele) fluid is a generalized Newtonian fluid whose shear stress scales as τ = K \|γ̇\|<sup>n−1</sup> γ̇, with consistency K &gt; 0 and flow-behavior index n classifying shear-thinning (n &lt; 1), Newtonian (n = 1), and shear-thickening (n &gt; 1) response.
 
@@ -594,7 +594,7 @@
 
 **Remember:** Defining N<sub>1</sub> = τ<sub>xx</sub> − τ<sub>yy</sub> isolates hoop tension along curved streamlines, making rod climbing immediate.
 
-*Makes the theorem clean to state or prove.* Rank \#10895. MSC 76A05 (Non-Newtonian fluids), 76A10. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#8982. MSC 76A05 (Non-Newtonian fluids), 76A10. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In simple shear flow with flow direction x and velocity-gradient direction y, the first normal stress difference is N<sub>1</sub> = τ<sub>xx</sub> − τ<sub>yy</sub>, which vanishes identically for Newtonian fluids but is positive for elastic polymer liquids.
 
@@ -612,7 +612,7 @@
 
 **Remember:** Combining yield stress τ<sub>0</sub> with power-law τ = τ<sub>0</sub> + kγ̇<sup>n</sup> unifies Newtonian, Bingham, and shear-thinning slurries.
 
-*Makes the theorem clean to state or prove.* Rank \#11539. MSC 76A05 (Non-Newtonian fluids). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#9193. MSC 76A05 (Non-Newtonian fluids). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Herschel–Bulkley fluid is a three-parameter generalized non-Newtonian constitutive model satisfying \|τ\| = τ<sub>0</sub> + k \|γ̇\|<sup>n</sup> above the yield stress τ<sub>0</sub> and zero shear rate below it.
 
@@ -630,7 +630,7 @@
 
 **Remember:** Hydrostatic pressure p = ρg(η − z) eliminates vertical structure, turning long-wave water flow into a 2D hyperbolic system.
 
-*Makes the theorem clean to state or prove.* Rank \#2105. MSC 76B15 (Water waves, gravity waves; dispersion and scattering, nonlinear interaction), 35L65, 35Q35. arXiv physics.flu-dyn, math.AP. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#2551. MSC 76B15 (Water waves, gravity waves; dispersion and scattering, nonlinear interaction), 35L65, 35Q35. arXiv physics.flu-dyn, math.AP. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The shallow-water (Saint-Venant) equations are the depth-averaged mass and horizontal momentum equations obtained when wavelength greatly exceeds fluid depth so vertical acceleration is negligible and pressure is hydrostatic.
 
@@ -648,7 +648,7 @@
 
 **Remember:** Zero divergence of ω = ∇×u keeps vortex tube strength constant along its length, and Euler transport freezes it in.
 
-*True by definition.* Rank \#2121. MSC 76B47 (Vortex flows for incompressible inviscid fluids). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3284. MSC 76B47 (Vortex flows for incompressible inviscid fluids). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A vortex tube is the bundle of integral curves (vortex lines) of the vorticity field ω = ∇×u passing through a closed loop, with strength defined as the vorticity flux ∫ ω·n dS across any cross-section.
 
@@ -666,7 +666,7 @@
 
 **Remember:** Defining ω = ∇×u kills pressure via curl(∇p) = 0 and in 2D conserves scalar vorticity along particle paths.
 
-*Makes the theorem clean to state or prove.* Rank \#2532. MSC 76B03 (Existence, uniqueness, and regularity theory for incompressible inviscid fluids), 76B47. arXiv physics.flu-dyn, math.AP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#2421. MSC 76B03 (Existence, uniqueness, and regularity theory for incompressible inviscid fluids), 76B47. arXiv physics.flu-dyn, math.AP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The vorticity ω = ∇×u is the curl of the velocity field, automatically divergence-free (∇·ω = 0) and reducing in planar two-dimensional flows to a single scalar perpendicular to the flow plane.
 
@@ -684,7 +684,7 @@
 
 **Remember:** Linearizing free-surface boundary conditions at z = 0 diagonalizes water waves into ω² = gk tanh(kh).
 
-*Makes the theorem clean to state or prove.* Rank \#3162. MSC 76B15 (Water waves, gravity waves; dispersion and scattering, nonlinear interaction). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#3991. MSC 76B15 (Water waves, gravity waves; dispersion and scattering, nonlinear interaction). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Airy wave theory linearizes the incompressible irrotational free-surface Euler equations for small wave steepness around a flat equilibrium surface of uniform depth h.
 
@@ -702,7 +702,7 @@
 
 **Remember:** A global potential φ with u = ∇φ returns to its value around every loop, forcing zero circulation.
 
-*Rules out counterexamples.* Rank \#4438. MSC 76B47 (Vortex flows for incompressible inviscid fluids). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*Rules out counterexamples.* Rank \#3319. MSC 76B47 (Vortex flows for incompressible inviscid fluids). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A velocity potential is a scalar function whose gradient is the fluid velocity. It is single-valued if it is one function on the whole fluid region. The circulation around a closed loop is the line integral of velocity around it.
 
@@ -718,7 +718,7 @@
 
 **Remember:** Applying stationary phase to deep-water dispersion ω = √(gk) bounds every steady ship wake to half-angle arcsin(1/3).
 
-*Makes the theorem clean to state or prove.* Rank \#4461. MSC 76B20 (Ship waves), 76B15. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#6446. MSC 76B20 (Ship waves), 76B15. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Kelvin wake pattern is the steady V-shaped wave envelope generated by a moving source on deep water, formed by the caustic of transverse and divergent gravity waves satisfying the steady phase condition ω(k) = k·U.
 
@@ -736,7 +736,7 @@
 
 **Remember:** Convolving vorticity with the Biot–Savart kernel builds a divergence-free velocity, closing the vorticity PDE.
 
-*True by definition.* Rank \#5395. MSC 76B47 (Vortex flows for incompressible inviscid fluids). arXiv physics.flu-dyn, math.AP. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#3145. MSC 76B47 (Vortex flows for incompressible inviscid fluids). arXiv physics.flu-dyn, math.AP. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For a rapidly decaying vorticity field ω = ∇ × u in ℝ³, the Biot–Savart law defines the induced velocity u(x) = (1/4π) ∫ ω(y) × (x − y)/\|x − y\|³ dy, superposing the circular flow of every vortex element.
 
@@ -754,7 +754,7 @@
 
 **Remember:** Imposing body spin generates circulation Γ around a cylinder, yielding controllable transverse lift L = ρUΓ.
 
-*True by definition.* Rank \#5412. MSC 76B75 (Flow control and optimization for incompressible inviscid fluids), 76B10. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3683. MSC 76B75 (Flow control and optimization for incompressible inviscid fluids), 76B10. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Magnus effect is the transverse aerodynamic lift force generated on a spinning cylinder or sphere translating through a fluid, produced by the circulation Γ induced around the body by its surface rotation.
 
@@ -772,7 +772,7 @@
 
 **Remember:** Balancing depth-integrated momentum flux ρhu² + ½ρgh² across a jump fixes downstream depth h<sub>2</sub> from Fr<sub>1</sub> alone.
 
-*Makes the theorem clean to state or prove.* Rank \#6237. MSC 76B07 (Free-surface potential flows for incompressible inviscid fluids), 76L05. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#4643. MSC 76B07 (Free-surface potential flows for incompressible inviscid fluids), 76L05. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A hydraulic jump is a stationary or moving shock discontinuity in open-channel depth where supercritical flow (Fr<sub>1</sub> &gt; 1) transitions abruptly to subcritical flow (Fr<sub>2</sub> &lt; 1) with turbulent energy dissipation.
 
@@ -790,7 +790,7 @@
 
 **Remember:** With dispersion ω = N cos θ depending only on wave angle, group velocity ∇<sub>k</sub> ω is strictly orthogonal to k.
 
-*Makes the theorem clean to state or prove.* Rank \#6259. MSC 76B55 (Internal waves for incompressible inviscid fluids), 76B70. arXiv physics.flu-dyn, physics.ao-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#4980. MSC 76B55 (Internal waves for incompressible inviscid fluids), 76B70. arXiv physics.flu-dyn, physics.ao-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Internal gravity waves are buoyancy oscillations inside a continuously density-stratified fluid with Brunt–Väisälä frequency N, obeying the anisotropic dispersion law ω = N \|k<sub>h</sub>\|/\|k\| = N cos θ.
 
@@ -808,7 +808,7 @@
 
 **Remember:** Equating hydrostatic pressure ρgℓ to Laplace tension γ/ℓ defines ℓ<sub>c</sub> = √(γ/ρg), setting the minimum wave speed scale.
 
-*True by definition.* Rank \#7125. MSC 76B45 (Capillarity (surface tension) for incompressible inviscid fluids), 76B15. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#7569. MSC 76B45 (Capillarity (surface tension) for incompressible inviscid fluids), 76B15. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The capillary length ℓ<sub>c</sub> = √(γ/(ρg)) is the characteristic length scale at which Laplace surface-tension pressure balances gravitational hydrostatic pressure across a curved fluid interface.
 
@@ -826,7 +826,7 @@
 
 **Remember:** Subtracting Eulerian average from Lagrangian parcel velocity exposes net O(a²k²) mass transport by periodic waves.
 
-*True by definition.* Rank \#8338. MSC 76B15 (Water waves, gravity waves; dispersion and scattering, nonlinear interaction), 76B07. arXiv physics.flu-dyn, physics.ao-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#7091. MSC 76B15 (Water waves, gravity waves; dispersion and scattering, nonlinear interaction), 76B07. arXiv physics.flu-dyn, physics.ao-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Stokes drift velocity is the difference between the time-averaged Lagrangian velocity of a fluid parcel and the time-averaged Eulerian velocity at a fixed point over one wave period.
 
@@ -844,7 +844,7 @@
 
 **Remember:** Demanding finite speed at a sharp trailing cusp cancels the map-derivative zero, fixing a unique circulation.
 
-*Rules out counterexamples.* Rank \#9226. MSC 76B10 (Jets and cavities, cavitation, free-streamline theory, water-entry problems, airfoil and hydrofoil theory, sloshing), 76G25. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#7448. MSC 76B10 (Jets and cavities, cavitation, free-streamline theory, water-entry problems, airfoil and hydrofoil theory, sloshing), 76G25. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Circulation is the integral of tangential velocity around a wing section. The Kutta condition picks the circulation that keeps the flow speed finite at the section’s sharp rear tip.
 
@@ -860,7 +860,7 @@
 
 **Remember:** Surface-tension curvature gives ω² = (γ/ρ)k³, reversing gravity dispersion so ripples appear ahead of moving obstacles.
 
-*True by definition.* Rank \#9249. MSC 76B45 (Capillarity (surface tension) for incompressible inviscid fluids), 76B15. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#6134. MSC 76B45 (Capillarity (surface tension) for incompressible inviscid fluids), 76B15. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A capillary wave is a short-wavelength surface wave whose restoring force is dominated by surface tension γ rather than gravity, obeying the anomalous dispersion relation ω² = (γ/ρ)k³.
 
@@ -878,7 +878,7 @@
 
 **Remember:** Setting capillary jump Δp = −2γH equates static equilibrium interfaces to constant-mean-curvature surfaces.
 
-*True by definition.* Rank \#10122. MSC 76B45 (Capillarity (surface tension) for incompressible inviscid fluids). arXiv physics.flu-dyn, math.DG. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#6037. MSC 76B45 (Capillarity (surface tension) for incompressible inviscid fluids). arXiv physics.flu-dyn, math.DG. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Across a smooth interface between two static immiscible fluids with surface tension γ, the Young–Laplace law defines the capillary pressure jump as Δp = −2γH = −γ(1/R₁ + 1/R₂), where H is the mean curvature.
 
@@ -896,7 +896,7 @@
 
 **Remember:** When Bernoulli pressure drops below vapor pressure p<sub>v</sub>, liquid ruptures into constant-pressure vapor cavities.
 
-*Rules out counterexamples.* Rank \#10147. MSC 76B10 (Jets and cavities, cavitation, free-streamline theory, water-entry problems, airfoil and hydrofoil theory, sloshing). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#5277. MSC 76B10 (Jets and cavities, cavitation, free-streamline theory, water-entry problems, airfoil and hydrofoil theory, sloshing). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Cavitation is the nucleation of vapor-filled cavities inside a liquid whenever local static pressure falls below vapor pressure p<sub>v</sub>, governed by the dimensionless cavitation number σ = (p<sub>∞</sub> − p<sub>v</sub>)/(½ρU²).
 
@@ -914,7 +914,7 @@
 
 **Remember:** Equating work done by ship drag to energy radiated in its Kelvin wake fixes hull-speed resistance peaks near Fr ≈ 0.4.
 
-*Makes the theorem clean to state or prove.* Rank \#10913. MSC 76B20 (Ship waves), 76B07. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#8987. MSC 76B20 (Ship waves), 76B07. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Wave-making resistance is the inviscid drag force exerted on a surface vessel equal to the rate at which kinetic and potential energy is continuously radiated away into its trailing gravity-wave wake.
 
@@ -932,7 +932,7 @@
 
 **Remember:** Defining N² = −(g/ρ₀)dρ₀/dz splits stratification cleanly: N² &gt; 0 gives internal oscillations, N² &lt; 0 overturns.
 
-*Makes the theorem clean to state or prove.* Rank \#12468. MSC 76B70 (Stratification effects in inviscid fluids), 76B55. arXiv physics.flu-dyn, physics.ao-ph. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#8690. MSC 76B70 (Stratification effects in inviscid fluids), 76B55. arXiv physics.flu-dyn, physics.ao-ph. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** In a resting Boussinesq fluid with background density profile ρ₀(z), the squared Brunt–Väisälä (buoyancy) frequency is N² = −(g/ρ₀) dρ₀/dz, where g is gravity and z points upward.
 
@@ -950,7 +950,7 @@
 
 **Remember:** Stretching wall distance by Re¹/² drops x-diffusion and fixes pressure across the layer, giving parabolic PDEs.
 
-*Makes the theorem clean to state or prove.* Rank \#2135. MSC 76D10 (Boundary-layer theory, separation and reattachment, higher-order effects). arXiv physics.flu-dyn, math.AP. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#3198. MSC 76D10 (Boundary-layer theory, separation and reattachment, higher-order effects). arXiv physics.flu-dyn, math.AP. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Prandtl's boundary layer is the thin near-wall region of thickness δ \~ L Re⁻¹/² where normal coordinate Y = y Re¹/² and normal velocity V = v Re¹/² are rescaled so viscous shear matches inertia.
 
@@ -968,7 +968,7 @@
 
 **Remember:** Taking the curl of Navier–Stokes annihilates ∇p identically, yielding Dω/Dt = (ω·∇)u + νΔω.
 
-*True by definition.* Rank \#2558. MSC 76D05 (Navier-Stokes equations for incompressible viscous fluids), 76B47. arXiv physics.flu-dyn, math.AP. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#3003. MSC 76D05 (Navier-Stokes equations for incompressible viscous fluids), 76B47. arXiv physics.flu-dyn, math.AP. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The incompressible vorticity transport equation is Dω/Dt = (ω·∇)u + νΔω, obtained by taking the curl of the Navier–Stokes momentum equation for constant density and conservative body forces.
 
@@ -986,7 +986,7 @@
 
 **Remember:** Staggering counter-rotating wake vortices at spacing ratio h/a ≈ 0.281 makes the street linearly stable and fixes wake drag.
 
-*Makes the theorem clean to state or prove.* Rank \#3794. MSC 76D25 (Wakes and jets), 76D17. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#3511. MSC 76D25 (Wakes and jets), 76D17. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Kármán vortex street is the repeating staggered double row of alternating counter-rotating vortices shed into the wake behind a bluff body once Reynolds number exceeds the primary Hopf bifurcation threshold.
 
@@ -1004,7 +1004,7 @@
 
 **Remember:** Dropping inertia leaves linear time-free Stokes equations, so reversing boundary motion reverses every path.
 
-*Rules out counterexamples.* Rank \#4486. MSC 76D07 (Stokes and related (Oseen, etc.) flows). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#2102. MSC 76D07 (Stokes and related (Oseen, etc.) flows). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Creeping (Stokes) flow is incompressible Newtonian flow with inertia neglected: ∇·u = 0 and −∇p + μΔu + f = 0 at each instant. Here u is velocity, p pressure, μ constant viscosity and f body force per unit volume.
 
@@ -1020,7 +1020,7 @@
 
 **Remember:** Evaluating Prandtl's PDE at the wall gives μ u<sub>yy</sub>\|<sub>0</sub> = dp/dx, so dp/dx &gt; 0 forces an inflection and shear reversal.
 
-*Rules out counterexamples.* Rank \#4504. MSC 76D10 (Boundary-layer theory, separation and reattachment, higher-order effects). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#4340. MSC 76D10 (Boundary-layer theory, separation and reattachment, higher-order effects). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Boundary-layer flow separation is the detachment of near-wall fluid from a solid surface into a recirculating wake, marked in steady 2D flow by vanishing wall shear stress ∂u/∂y\|<sub>y=0</sub> = 0.
 
@@ -1038,7 +1038,7 @@
 
 **Remember:** Balancing tangential shear stress μ ∂u/∂n = ∇<sub>s</sub> γ turns temperature or surfactant gradients directly into fluid motion.
 
-*True by definition.* Rank \#6288. MSC 76D45 (Capillarity (surface tension) for incompressible viscous fluids), 76A20. arXiv physics.flu-dyn, cond-mat.soft. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#4526. MSC 76D45 (Capillarity (surface tension) for incompressible viscous fluids), 76A20. arXiv physics.flu-dyn, cond-mat.soft. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Marangoni effect is fluid motion along a liquid interface driven by tangential surface-tension gradients ∇<sub>s</sub> γ induced by variations in temperature or surfactant concentration.
 
@@ -1056,7 +1056,7 @@
 
 **Remember:** Rescaling power-law edge speed u<sub>e</sub> \~ x<sup>m</sup> collapses Prandtl's PDE into f‴ + ff″ + β(1 − f′²) = 0.
 
-*Makes the theorem clean to state or prove.* Rank \#7150. MSC 76D10 (Boundary-layer theory, separation and reattachment, higher-order effects). arXiv physics.flu-dyn, math.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#7367. MSC 76D10 (Boundary-layer theory, separation and reattachment, higher-order effects). arXiv physics.flu-dyn, math.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Falkner–Skan boundary layer is the family of self-similar laminar boundary-layer solutions for power-law outer speeds u<sub>e</sub>(x) = C x<sup>m</sup>, governed by the third-order ODE f‴ + ff″ + β(1 − f′²) = 0 with wedge parameter β = 2m/(m + 1).
 
@@ -1074,7 +1074,7 @@
 
 **Remember:** Balancing ∂u/∂t = ν ∂²u/∂y² at frequency ω fixes viscous wave decay to depth δ = √(2ν/ω) in exact closed form.
 
-*True by definition.* Rank \#7177. MSC 76D33 (Waves for incompressible viscous fluids), 76D10. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#8236. MSC 76D33 (Waves for incompressible viscous fluids), 76D10. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Stokes's second problem considers an infinite viscous fluid above a flat plate oscillating harmonically at frequency ω, whose exact Navier–Stokes solution decays exponentially over the Stokes boundary-layer thickness δ = √(2ν/ω).
 
@@ -1092,7 +1092,7 @@
 
 **Remember:** Balancing hydrostatic buoyancy g′h<sub>x</sub> against viscous shear gives Huppert's exact t<sup>1/5</sup> spreading law for dense currents.
 
-*Makes the theorem clean to state or prove.* Rank \#7198. MSC 76D50 (Stratification effects in viscous fluids), 76B70. arXiv physics.flu-dyn, physics.ao-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#6952. MSC 76D50 (Stratification effects in viscous fluids), 76B70. arXiv physics.flu-dyn, physics.ao-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A gravity (density) current is a primarily horizontal stratified flow driven by a density contrast Δρ along a floor or ceiling, obeying shallow hydrostatic pressure gradients balanced by inertia or viscous drag.
 
@@ -1110,7 +1110,7 @@
 
 **Remember:** Eliminating speed via Oh = √We/Re = μ/√(ρσL) separates inviscid capillary pinch-off from viscous thread thinning.
 
-*True by definition.* Rank \#8361. MSC 76D45 (Capillarity (surface tension) for incompressible viscous fluids). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#6411. MSC 76D45 (Capillarity (surface tension) for incompressible viscous fluids). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Ohnesorge number Oh = μ/√(ρσL) = √We/Re is the velocity-independent dimensionless ratio comparing viscous forces to the geometric mean of inertial and surface-tension forces for a drop or jet of size L.
 
@@ -1128,7 +1128,7 @@
 
 **Remember:** Conserving axial momentum flux J while ambient fluid is entrained forces a round jet to spread linearly and slow as 1/x.
 
-*Makes the theorem clean to state or prove.* Rank \#10168. MSC 76D25 (Wakes and jets). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#6977. MSC 76D25 (Wakes and jets). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A free fluid jet is a momentum-driven stream injected from a nozzle into a quiescent ambient fluid of the same density, growing downstream by viscous or turbulent entrainment across its shear edges.
 
@@ -1146,7 +1146,7 @@
 
 **Remember:** Asymmetric vortex-ring ejection versus radial suction turns zero-net-mass oscillation into steady flow-control thrust.
 
-*Makes the theorem clean to state or prove.* Rank \#10932. MSC 76D55 (Flow control and optimization for incompressible viscous fluids), 76D25. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#11085. MSC 76D55 (Flow control and optimization for incompressible viscous fluids), 76D25. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A synthetic jet is a zero-net-mass-flux fluid actuator formed by oscillating a diaphragm across an orifice so that each blowing stroke rolls up a self-propelling vortex ring while suction draws fluid radially from all sides.
 
@@ -1164,7 +1164,7 @@
 
 **Remember:** Grouping viscosity, speed, clearance, and load into S = (r/c)² μN/P collapses bearing lubrication onto one curve.
 
-*True by definition.* Rank \#11555. MSC 76D08 (Lubrication theory). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#8768. MSC 76D08 (Lubrication theory). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Sommerfeld number S = (r/c)² (μN/P) is the dimensionless bearing characteristic combining journal radius r, radial clearance c, dynamic viscosity μ, rotational speed N, and specific load P.
 
@@ -1182,7 +1182,7 @@
 
 **Remember:** In a thin gap h ≪ L, pressure is uniform across thickness and velocity is parabolic, yielding one 2D PDE for p.
 
-*Makes the theorem clean to state or prove.* Rank \#12996. MSC 76D08 (Lubrication theory). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#8886. MSC 76D08 (Lubrication theory). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The lubrication approximation rescales a thin viscous film of height h(x, y) ≪ L so cross-gap pressure gradients vanish and velocity reduces to a quadratic Poiseuille-Couette profile driven by wall sliding and ∇p.
 
@@ -1200,7 +1200,7 @@
 
 **Remember:** Averaging creeping flow between plates spaced by h gives ū = −(h²/12μ)∇p, so viscous flow obeys Laplace's PDE.
 
-*Makes the theorem clean to state or prove.* Rank \#13001. MSC 76D27 (Other free boundary flows; Hele-Shaw flows). arXiv physics.flu-dyn, math.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#9071. MSC 76D27 (Other free boundary flows; Hele-Shaw flows). arXiv physics.flu-dyn, math.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Hele-Shaw flow is low-inertia viscous flow confined between two flat parallel plates separated by a narrow gap h ≪ l with Re(h/l) ≪ 1, whose gap-averaged velocity satisfies ū = −(h²/12μ)∇p.
 
@@ -1218,7 +1218,7 @@
 
 **Remember:** Matching potential-flow pressures across a vortex sheet gives σ \~ k\|ΔU\|, destabilizing all short waves without tension.
 
-*Makes the theorem clean to state or prove.* Rank \#1144. MSC 76E17 (Interfacial stability and instability in hydrodynamic stability), 76E05. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#1365. MSC 76E17 (Interfacial stability and instability in hydrodynamic stability), 76E05. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Kelvin–Helmholtz instability is the shear instability of an interface separating two fluid layers moving at different tangential velocities U<sub>1</sub> ≠ U<sub>2</sub> (or a continuous shear layer).
 
@@ -1236,7 +1236,7 @@
 
 **Remember:** With Atwood number A = (ρ<sub>1</sub> − ρ<sub>2</sub>)/(ρ<sub>1</sub> + ρ<sub>2</sub>), inverted density interfaces grow exponentially at rate σ = √(Agk).
 
-*Makes the theorem clean to state or prove.* Rank \#1166. MSC 76E17 (Interfacial stability and instability in hydrodynamic stability). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#2213. MSC 76E17 (Interfacial stability and instability in hydrodynamic stability). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Rayleigh–Taylor instability is the interfacial instability that arises whenever a denser fluid (ρ<sub>1</sub>) is supported or accelerated by a lighter fluid (ρ<sub>2</sub> &lt; ρ<sub>1</sub>), governed by the dimensionless Atwood density ratio A = (ρ<sub>1</sub> − ρ<sub>2</sub>)/(ρ<sub>1</sub> + ρ<sub>2</sub>).
 
@@ -1254,7 +1254,7 @@
 
 **Remember:** Horizontal layer symmetry makes the Boussinesq onset operator self-adjoint, selecting finite-wavelength Bénard cells.
 
-*Makes the theorem clean to state or prove.* Rank \#2579. MSC 76E06 (Convection in hydrodynamic stability). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#2141. MSC 76E06 (Convection in hydrodynamic stability). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Rayleigh–Bénard convection is buoyancy-driven instability in a planar horizontal fluid layer heated uniformly from below, where the motionless conductive state bifurcates into spatially periodic convection rolls or hexagonal cells.
 
@@ -1272,7 +1272,7 @@
 
 **Remember:** Linearizing Euler–Poisson yields ω² = c<sub>s</sub>² k² − 4πGρ<sub>0</sub>, triggering gravitational collapse above the Jeans wavelength.
 
-*Makes the theorem clean to state or prove.* Rank \#3179. MSC 76E20 (Stability and instability of geophysical and astrophysical flows), 85A30. arXiv astro-ph.SR, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#2609. MSC 76E20 (Stability and instability of geophysical and astrophysical flows), 85A30. arXiv astro-ph.SR, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Jeans instability is the gravitational collapse instability of a self-gravitating compressible gas cloud governed by the Euler–Poisson equations, controlled by the Jeans length λ<sub>J</sub> = c<sub>s</sub> √(π/(Gρ<sub>0</sub>)).
 
@@ -1290,7 +1290,7 @@
 
 **Remember:** Weighing centrifugal inertia against viscosity gives Ta = 4Ω²d⁴/ν², matching Rayleigh–Bénard onset at Ta<sub>c</sub> ≈ 1708.
 
-*True by definition.* Rank \#5431. MSC 76E07 (Rotation in hydrodynamic stability). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#5183. MSC 76E07 (Rotation in hydrodynamic stability). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Taylor number Ta measures the ratio of centrifugal inertial forces due to differential fluid rotation to viscous damping across a gap of width d between concentric cylinders.
 
@@ -1308,7 +1308,7 @@
 
 **Remember:** Rescaling curved-pipe Navier–Stokes collapses curvature and viscosity into De = Re √(a/R), triggering secondary Dean cells.
 
-*True by definition.* Rank \#9271. MSC 76E09 (Stability and instability of nonparallel flows in hydrodynamic stability), 76E07. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#6491. MSC 76E09 (Stability and instability of nonparallel flows in hydrodynamic stability), 76E07. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Dean number De = Re √(a/R) combines the pipe Reynolds number Re with the square root of the curvature ratio a/R of pipe radius a to bend radius R.
 
@@ -1326,7 +1326,7 @@
 
 **Remember:** Tracking conserved angular momentum L = rv\_θ makes centrifugal stability one sign check: d(L²)/dr ≥ 0 everywhere.
 
-*Makes the theorem clean to state or prove.* Rank \#11573. MSC 76E07 (Rotation in hydrodynamic stability). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#8080. MSC 76E07 (Rotation in hydrodynamic stability). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For axisymmetric circular flow with azimuthal velocity v\_θ(r) at radius r, the Rayleigh discriminant is Φ(r) = (1/r³) d/dr((r v\_θ(r))²), measuring the outward radial gradient of squared specific angular momentum.
 
@@ -1344,7 +1344,7 @@
 
 **Remember:** Assuming inertial-range eddies depend only on wavenumber k and dissipation ε uniquely forces E(k) = C ε<sup>2/3</sup> k<sup>−5/3</sup>.
 
-*True by definition.* Rank \#790. MSC 76F05 (Isotropic turbulence; homogeneous turbulence). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#1482. MSC 76F05 (Isotropic turbulence; homogeneous turbulence). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Kolmogorov's 1941 second similarity hypothesis posits that in the inertial subrange (1/L ≪ k ≪ 1/η) of high-Reynolds-number turbulence, statistical energy distribution depends solely on wavenumber k and mean energy dissipation rate ε.
 
@@ -1362,7 +1362,7 @@
 
 **Remember:** Scale-local transfer passes energy from forcing L to viscous scale η at constant flux ε \~ U³/L independent of ν.
 
-*Makes the theorem clean to state or prove.* Rank \#1450. MSC 76F02 (Fundamentals of turbulence), 76F05. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#3136. MSC 76F02 (Fundamentals of turbulence), 76F05. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Richardson energy cascade is the scale-by-scale nonlinear transfer of kinetic energy from large energy-containing eddies down through an inviscid inertial range to tiny viscous Kolmogorov eddies at a constant mean flux rate ε.
 
@@ -1380,7 +1380,7 @@
 
 **Remember:** Truncating Rayleigh–Bénard convection to three Fourier modes proves deterministic fluid ODEs generate aperiodic chaos.
 
-*Makes the theorem clean to state or prove.* Rank \#1465. MSC 76F20 (Dynamical systems approach to turbulence), 37D45. arXiv nlin.CD, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#1490. MSC 76F20 (Dynamical systems approach to turbulence), 37D45. arXiv nlin.CD, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The Lorenz system is the three-mode Galerkin truncation of 2D Rayleigh–Bénard convection, dx/dt = σ(y − x), dy/dt = x(ρ − z) − y, dz/dt = xy − βz, tracking convection roll intensity and vertical thermal stratification.
 
@@ -1398,7 +1398,7 @@
 
 **Remember:** Time-averaging Navier–Stokes yields mean-flow PDEs differing from laminar flow solely by unclosed stress −ρ⟨u′<sub>i</sub> u′<sub>j</sub>⟩.
 
-*Makes the theorem clean to state or prove.* Rank \#2155. MSC 76F55 (Statistical turbulence modeling). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#2955. MSC 76F55 (Statistical turbulence modeling). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Reynolds-averaged Navier–Stokes (RANS) equations are the ensemble- or time-averaged momentum and continuity equations for mean velocity U and mean pressure P, containing the apparent Reynolds stress tensor −ρ⟨u′<sub>i</sub> u′<sub>j</sub>⟩.
 
@@ -1416,7 +1416,7 @@
 
 **Remember:** Combining viscosity ν and dissipation ε fixes unique length η = (ν³/ε)<sup>1/4</sup> where local Re = 1 ends the cascade.
 
-*Makes the theorem clean to state or prove.* Rank \#2596. MSC 76F05 (Isotropic turbulence; homogeneous turbulence). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#3602. MSC 76F05 (Isotropic turbulence; homogeneous turbulence). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Kolmogorov microscales are the unique length η = (ν³/ε)<sup>1/4</sup>, time τ\_η = (ν/ε)<sup>1/2</sup>, and velocity u\_η = (νε)<sup>1/4</sup> formed from kinematic viscosity ν and mean energy dissipation rate ε.
 
@@ -1434,7 +1434,7 @@
 
 **Remember:** Angular momentum conservation in (ω·∇)u spins stretched 3D vortex tubes faster and thinner, powering the forward cascade.
 
-*True by definition.* Rank \#2618. MSC 76F02 (Fundamentals of turbulence), 76B03. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4315. MSC 76F02 (Fundamentals of turbulence), 76B03. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Vortex stretching is the three-dimensional bilinear source term (ω·∇)u in the vorticity transport equation that elongates vortex filaments along positive strain directions while thinning their cores to preserve volume.
 
@@ -1452,7 +1452,7 @@
 
 **Remember:** Transporting energy k and dissipation ε fixes local scales √k and k<sup>3/2</sup>/ε, closing ν<sub>t</sub> = C\_μ k²/ε automatically.
 
-*Makes the theorem clean to state or prove.* Rank \#2633. MSC 76F60 (k-ε modeling in turbulence). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#4250. MSC 76F60 (k-ε modeling in turbulence). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The k–ε turbulence model is a two-equation RANS closure that solves coupled transport PDEs for turbulence kinetic energy k and its dissipation rate ε, setting eddy viscosity via the unique dimensional combination ν<sub>t</sub> = C\_μ k²/ε.
 
@@ -1470,7 +1470,7 @@
 
 **Remember:** Convolving Navier–Stokes with a width-Δ filter resolves large eddies directly and models only subgrid stress τ<sub>ij</sub>.
 
-*Makes the theorem clean to state or prove.* Rank \#2654. MSC 76F65 (Direct numerical and large eddy simulation of turbulence). arXiv physics.flu-dyn, physics.comp-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#3037. MSC 76F65 (Direct numerical and large eddy simulation of turbulence). arXiv physics.flu-dyn, physics.comp-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Large eddy simulation (LES) applies a spatial low-pass convolution filter of cutoff width Δ to the Navier–Stokes equations, computing large energy-carrying eddies directly while modeling the unresolved subgrid-scale (SGS) stress τ<sub>ij</sub> = ⟨u<sub>i</sub> u<sub>j</sub>⟩\_Δ − ū<sub>i</sub> ū<sub>j</sub>.
 
@@ -1488,7 +1488,7 @@
 
 **Remember:** Splitting u = ū + u′ with zero-mean u′ averages Navier–Stokes cleanly except for one Reynolds stress −ρ⟨u′<sub>i</sub> u′<sub>j</sub>⟩.
 
-*True by definition.* Rank \#3198. MSC 76F02 (Fundamentals of turbulence). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#4347. MSC 76F02 (Fundamentals of turbulence). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Reynolds decomposition splits a turbulent velocity field into its ensemble or time mean plus a zero-mean fluctuation, u = ū + u′, and defines the Reynolds stress tensor as R<sub>ij</sub> = ρ⟨u′<sub>i</sub> u′<sub>j</sub>⟩.
 
@@ -1506,7 +1506,7 @@
 
 **Remember:** Contracting fluctuating momentum with u′ collapses Reynolds stresses into one scalar PDE: Dk/Dt + ∇·T′ = P − ε.
 
-*True by definition.* Rank \#3213. MSC 76F02 (Fundamentals of turbulence), 76F55. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4636. MSC 76F02 (Fundamentals of turbulence), 76F55. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Turbulence kinetic energy (TKE) is half the mean squared velocity fluctuation, k = ½⟨u′·u′⟩, obeying the exact transport budget Dk/Dt + ∇·T′ = P − ε linking spatial transport T′, shear production P = −⟨u′<sub>i</sub> u′<sub>j</sub>⟩ ∂U<sub>i</sub>/∂x<sub>j</sub>, and viscous dissipation ε.
 
@@ -1524,7 +1524,7 @@
 
 **Remember:** Modeling −⟨u′<sub>i</sub> u′<sub>j</sub>⟩ = 2ν<sub>t</sub> S<sub>ij</sub> − (2/3)kδ<sub>ij</sub> collapses six Reynolds stresses into one scalar eddy viscosity ν<sub>t</sub>.
 
-*Makes the theorem clean to state or prove.* Rank \#3230. MSC 76F10 (Shear flows and turbulence), 76F55. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#5195. MSC 76F10 (Shear flows and turbulence), 76F55. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Boussinesq eddy-viscosity hypothesis models the deviatoric Reynolds stress tensor as linearly proportional to the mean rate-of-strain tensor S<sub>ij</sub> through a flow-dependent scalar turbulent (eddy) viscosity ν<sub>t</sub>.
 
@@ -1542,7 +1542,7 @@
 
 **Remember:** Obukhov length L = −u\_\*³/(κg⟨w′θ′⟩/θ) collapses stratified surface wind and heat gradients onto functions of z/L.
 
-*Makes the theorem clean to state or prove.* Rank \#3248. MSC 76F45 (Stratification effects in turbulence), 76F40. arXiv physics.ao-ph, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#4473. MSC 76F45 (Stratification effects in turbulence), 76F40. arXiv physics.ao-ph, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Monin–Obukhov similarity theory nondimensionalizes height z in a stratified turbulent surface layer by the Obukhov length L, the height where buoyant TKE production equals mechanical shear production.
 
@@ -1560,7 +1560,7 @@
 
 **Remember:** Resolving down to Kolmogorov scale η \~ L Re<sup>−3/4</sup> in each direction forces 3D DNS grid size N³ \~ (L/η)³ \~ Re<sup>9/4</sup>.
 
-*True by definition.* Rank \#3819. MSC 76F65 (Direct numerical and large eddy simulation of turbulence), 76M22. arXiv physics.flu-dyn, physics.comp-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#3820. MSC 76F65 (Direct numerical and large eddy simulation of turbulence), 76M22. arXiv physics.flu-dyn, physics.comp-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Direct numerical simulation (DNS) numerically integrates the unfiltered Navier–Stokes equations resolving every spatial and temporal turbulent scale from the outer integral length L down to the Kolmogorov microscale η = (ν³/ε)<sup>1/4</sup>.
 
@@ -1578,7 +1578,7 @@
 
 **Remember:** Viscosity shifts wall-layer phase to destabilize Blasius flow into traveling Orr–Sommerfeld eigenmodes above Re<sub>c</sub>.
 
-*Makes the theorem clean to state or prove.* Rank \#4531. MSC 76F06 (Transition to turbulence), 76E05. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#5765. MSC 76F06 (Transition to turbulence), 76E05. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A Tollmien–Schlichting (T–S) wave is the primary unstable two-dimensional streamwise traveling eigenmode of the Orr–Sommerfeld equation inside a laminar boundary layer or channel flow.
 
@@ -1596,7 +1596,7 @@
 
 **Remember:** Setting ν<sub>t</sub> = ℓ<sub>m</sub>² \|dU/dy\| with wall distance ℓ<sub>m</sub> = κy directly integrates constant shear stress to the logarithmic wall law.
 
-*Makes the theorem clean to state or prove.* Rank \#5455. MSC 76F10 (Shear flows and turbulence), 76F40. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#6006. MSC 76F10 (Shear flows and turbulence), 76F40. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Prandtl's mixing-length model expresses turbulent eddy viscosity in a shear layer as ν<sub>t</sub> = ℓ<sub>m</sub>² \|∂U/∂y\|, where the mixing length ℓ<sub>m</sub> is the typical transverse distance a fluid lump travels before blending with its surroundings.
 
@@ -1614,7 +1614,7 @@
 
 **Remember:** Conserving vertical buoyancy flux B<sub>0</sub> fixes turbulent plume width \~ z, speed \~ B<sub>0</sub><sup>1/3</sup> z<sup>−1/3</sup>, and rise height.
 
-*Makes the theorem clean to state or prove.* Rank \#5478. MSC 76F35 (Convective turbulence), 76F25. arXiv physics.flu-dyn, physics.ao-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#5408. MSC 76F35 (Convective turbulence), 76F25. arXiv physics.flu-dyn, physics.ao-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A pure turbulent plume is a vertical convective flow driven solely by a steady source of buoyancy flux B<sub>0</sub> (such as a fire, hydrothermal vent, or volcanic eruption) entraining ambient fluid as it rises.
 
@@ -1632,7 +1632,7 @@
 
 **Remember:** Integrating Lagrangian velocity correlations gives Taylor dispersion \~ 2K<sub>T</sub> t and Richardson pair separation \~ εt³.
 
-*Makes the theorem clean to state or prove.* Rank \#6306. MSC 76F25 (Turbulent transport, mixing). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#7804. MSC 76F25 (Turbulent transport, mixing). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Turbulent diffusion is the rapid transport of passive scalars, heat, or momentum by chaotic multiscale velocity fluctuations, governed on large times by Taylor's integral diffusivity K<sub>T</sub> = ∫<sub>0</sub><sup>∞</sup> ⟨v(0)v(t)⟩ dt and inside the inertial range by Richardson's pair-dispersion law ⟨r²⟩ ∝ ε t³.
 
@@ -1650,7 +1650,7 @@
 
 **Remember:** Swapping dissipation ε for inverse timescale ω \~ ε/k lets ν<sub>t</sub> = k/ω integrate straight through the viscous sublayer.
 
-*Makes the theorem clean to state or prove.* Rank \#6332. MSC 76F60 (k-ε modeling in turbulence). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#8197. MSC 76F60 (k-ε modeling in turbulence). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The k–ω turbulence model is a two-equation RANS closure solving transport PDEs for turbulence kinetic energy k and specific dissipation rate ω ∝ ε/k (having dimensions of inverse time), with eddy viscosity ν<sub>t</sub> = k/ω.
 
@@ -1668,7 +1668,7 @@
 
 **Remember:** Fitting an osculating parabola to the correlation peak defines λ, yielding exact isotropic dissipation ε = 15ν u′²/λ².
 
-*True by definition.* Rank \#7219. MSC 76F05 (Isotropic turbulence; homogeneous turbulence). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#7229. MSC 76F05 (Isotropic turbulence; homogeneous turbulence). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Taylor microscale λ is the intermediate turbulent length scale defined by the curvature of the longitudinal velocity autocorrelation f(r) at r = 0 via f″(0) = −1/λ², scaling as λ/L \~ Re<sup>−1/2</sup>.
 
@@ -1686,7 +1686,7 @@
 
 **Remember:** Balancing thermal diffusion α against reaction rate ω̇ fixes intrinsic flame speed s<sub>L</sub> \~ √(αω̇) to scale turbulent burning.
 
-*Makes the theorem clean to state or prove.* Rank \#7241. MSC 76F80 (Turbulent combustion; reactive turbulence), 80A25. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#9106. MSC 76F80 (Turbulent combustion; reactive turbulence), 80A25. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The laminar flame speed s<sub>L</sub> is the intrinsic speed at which an unstretched planar premixed flame propagates into quiescent reactants, scaling with thermal diffusivity α and reaction rate ω̇ as s<sub>L</sub> \~ √(α ω̇).
 
@@ -1704,7 +1704,7 @@
 
 **Remember:** Taylor's entrainment assumption u<sub>e</sub> = α U closes turbulent jet, plume, and gravity-current dilution in one scalar constant.
 
-*Makes the theorem clean to state or prove.* Rank \#8386. MSC 76F25 (Turbulent transport, mixing), 76F10. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#9230. MSC 76F25 (Turbulent transport, mixing), 76F10. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Turbulent entrainment is the transport of ambient irrotational fluid across a turbulent/non-turbulent interface into a jet, plume, or gravity current, parameterized by Taylor's entrainment velocity u<sub>e</sub> = α U proportional to the local mean velocity U.
 
@@ -1722,7 +1722,7 @@
 
 **Remember:** Confining exothermic chemistry to a thin propagating surface reduces turbulent premixed combustion to the G-equation.
 
-*Makes the theorem clean to state or prove.* Rank \#8405. MSC 76F80 (Turbulent combustion; reactive turbulence), 80A25. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#6836. MSC 76F80 (Turbulent combustion; reactive turbulence), 80A25. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A premixed flame is a self-sustaining exothermic reaction wave propagating through a homogeneous fuel–oxidizer mixture, whose chemistry concentrates in a thin interfacial front separating unburned reactants from hot products.
 
@@ -1740,7 +1740,7 @@
 
 **Remember:** Stretching dilute long-chain polymers absorbs near-wall vortex energy, cutting turbulent pipe drag by up to 80%.
 
-*Makes the theorem clean to state or prove.* Rank \#9299. MSC 76F70 (Control of turbulent flows), 76A10. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#10513. MSC 76F70 (Control of turbulent flows), 76A10. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Toms effect (polymer drag reduction) is the dramatic suppression of turbulent skin-friction drag in pipe and boundary-layer flows achieved by adding parts-per-million concentrations of high-molecular-weight flexible polymers.
 
@@ -1758,7 +1758,7 @@
 
 **Remember:** Defining Pr<sub>t</sub> = ν<sub>t</sub>/α<sub>t</sub> decouples turbulent thermal transport from molecular Pr, collapsing boundary layers near Pr<sub>t</sub> ≈ 0.85.
 
-*True by definition.* Rank \#10194. MSC 76F25 (Turbulent transport, mixing), 76F55. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#7835. MSC 76F25 (Turbulent transport, mixing), 76F55. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The turbulent Prandtl number Pr<sub>t</sub> = ν<sub>t</sub> / α<sub>t</sub> is the dimensionless ratio of turbulent eddy viscosity (momentum eddy diffusivity) to turbulent thermal eddy diffusivity.
 
@@ -1776,7 +1776,7 @@
 
 **Remember:** Small wall vanes shed streamwise vortices that pull high-speed outer air into the boundary layer to prevent separation.
 
-*Makes the theorem clean to state or prove.* Rank \#10950. MSC 76F70 (Control of turbulent flows), 76D55. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#7142. MSC 76F70 (Control of turbulent flows), 76D55. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A vortex generator is a small passive aerodynamic vane mounted inside a turbulent boundary layer to shed coherent streamwise vortices that enhance wall-normal momentum exchange.
 
@@ -1794,7 +1794,7 @@
 
 **Remember:** Scaling velocity by friction speed u\_τ = √(τ<sub>w</sub>/ρ) and distance by ν/u\_τ forces the overlap layer to be logarithmic.
 
-*Makes the theorem clean to state or prove.* Rank \#12480. MSC 76F40 (Turbulent boundary layers). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#9152. MSC 76F40 (Turbulent boundary layers). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Near a solid wall with shear stress τ<sub>w</sub>, friction velocity is u\_τ = √(τ<sub>w</sub>/ρ), dimensionless wall distance is y⁺ = y u\_τ/ν, and dimensionless mean speed is u⁺ = U/u\_τ.
 
@@ -1812,7 +1812,7 @@
 
 **Remember:** Favre mean U = E\[ρu\]/E\[ρ\] makes E\[ρu′\] = 0, eliminating messy density-velocity cross terms in averages.
 
-*True by definition.* Rank \#13010. MSC 76F50 (Compressibility effects in turbulence). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#10269. MSC 76F50 (Compressibility effects in turbulence). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For density ρ with positive mean E\[ρ\], the Favre mean velocity is the density-weighted mean U = E\[ρu\]/E\[ρ\]. The Favre fluctuation is u′ = u − U.
 
@@ -1830,7 +1830,7 @@
 
 **Remember:** Defining circulation Γ = ∮ u·dl around any enclosing loop fixes steady 2D inviscid lift as L′ = ρ U<sub>∞</sub> Γ.
 
-*True by definition.* Rank \#2672. MSC 76G25 (General aerodynamics and subsonic flows), 76B10. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2927. MSC 76G25 (General aerodynamics and subsonic flows), 76B10. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The circulation around a two-dimensional body is the line integral Γ = ∮ u · dl of the fluid velocity along any closed contour enclosing the body.
 
@@ -1849,7 +1849,7 @@
 
 **Remember:** Steady incompressible irrotational flow without wake shedding has time-reversal symmetry, forcing zero drag.
 
-*Rules out counterexamples.* Rank \#3839. MSC 76G25 (General aerodynamics and subsonic flows), 76B99. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#3758. MSC 76G25 (General aerodynamics and subsonic flows), 76B99. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Inviscid potential flow assumes zero viscosity and zero vorticity everywhere outside a closed body moving steadily through an unbounded incompressible fluid.
 
@@ -1868,7 +1868,7 @@
 
 **Remember:** The conformal map z = ζ + c<sup>2</sup>/ζ turns an off-center circle into a cambered airfoil with cylinder potential flow.
 
-*True by definition.* Rank \#5498. MSC 76G25 (General aerodynamics and subsonic flows), 76M40. arXiv physics.flu-dyn, math.CV. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4771. MSC 76G25 (General aerodynamics and subsonic flows), 76M40. arXiv physics.flu-dyn, math.CV. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Joukowsky transform is the conformal map z = ζ + c<sup>2</sup>/ζ sending the exterior of a circle passing through ζ = c and enclosing ζ = −c onto the exterior of a cambered airfoil with a cusped trailing edge.
 
@@ -1887,7 +1887,7 @@
 
 **Remember:** Defining the added-mass tensor from unit-speed potentials turns unsteady inviscid fluid forces into kinetic energy.
 
-*True by definition.* Rank \#7263. MSC 76G25 (General aerodynamics and subsonic flows), 76B99, 74F10. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#6010. MSC 76G25 (General aerodynamics and subsonic flows), 76B99, 74F10. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The added-mass (virtual-mass) tensor M<sub>ij</sub> = −ρ ∫ φ<sub>i</sub> (∂φ<sub>j</sub>/∂n) dS assigns an effective inertia matrix to a rigid body accelerating through an inviscid fluid via the unit-velocity potential fields φ<sub>i</sub>.
 
@@ -1906,7 +1906,7 @@
 
 **Remember:** Idealizing a rotor as a zero-thickness actuator disk caps open-flow wind power extraction at 16/27.
 
-*True by definition.* Rank \#9325. MSC 76G25 (General aerodynamics and subsonic flows), 76B99. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#6038. MSC 76G25 (General aerodynamics and subsonic flows), 76B99. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An actuator disk models a rotor or propeller as an infinitesimally thin permeable surface across which pressure jumps discontinuously while axial velocity remains continuous.
 
@@ -1925,7 +1925,7 @@
 
 **Remember:** Choosing the reference point where dC<sub>m</sub>/dC<sub>L</sub> = 0 decouples pitching moment from angle-of-attack changes.
 
-*True by definition.* Rank \#10220. MSC 76G25 (General aerodynamics and subsonic flows). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#7136. MSC 76G25 (General aerodynamics and subsonic flows). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The aerodynamic center of an airfoil is the chordwise reference point about which the pitching moment coefficient C<sub>m</sub> has zero derivative with respect to the lift coefficient C<sub>L</sub> (equivalently, angle of attack).
 
@@ -1944,7 +1944,7 @@
 
 **Remember:** Defining span efficiency e relative to elliptic lift makes C<sub>Di</sub> = C<sub>L</sub><sup>2</sup>/(π e AR) minimal at e = 1.
 
-*True by definition.* Rank \#10967. MSC 76G25 (General aerodynamics and subsonic flows). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#9134. MSC 76G25 (General aerodynamics and subsonic flows). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Oswald efficiency number e is the dimensionless ratio comparing the lift-induced drag of an elliptic spanwise lift distribution to that of a given finite wing of the same lift and aspect ratio AR.
 
@@ -1963,7 +1963,7 @@
 
 **Remember:** Stretching streamwise x by 1/√(1 − M<sub>∞</sub>²) turns linearized subsonic compressible flow back into Laplace's PDE.
 
-*True by definition.* Rank \#11584. MSC 76G25 (General aerodynamics and subsonic flows). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#8599. MSC 76G25 (General aerodynamics and subsonic flows). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For subsonic freestream Mach number M<sub>∞</sub> &lt; 1, the Prandtl–Glauert transformation defines β = √(1 − M<sub>∞</sub>²) and rescales streamwise position to x̄ = x/β (with ȳ = y, z̄ = z) and perturbation potential accordingly.
 
@@ -1981,7 +1981,7 @@
 
 **Remember:** Defining M<sub>cr</sub> where peak airfoil suction first hits local Mach 1 predicts shock onset from subsonic C<sub>p,min</sub>.
 
-*True by definition.* Rank \#11605. MSC 76G25 (General aerodynamics and subsonic flows), 76H05. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#7565. MSC 76G25 (General aerodynamics and subsonic flows), 76H05. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The critical Mach number M<sub>cr</sub> of an airfoil or wing is the lowest freestream Mach number at which the local flow speed first reaches Mach 1 at some point on the surface.
 
@@ -2000,7 +2000,7 @@
 
 **Remember:** Replacing a finite wing by one bound filament plus two trailing tip vortices yields 3D downwash directly.
 
-*True by definition.* Rank \#12258. MSC 76G25 (General aerodynamics and subsonic flows), 76B47. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#8734. MSC 76G25 (General aerodynamics and subsonic flows), 76B47. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A horseshoe vortex consists of a straight bound vortex filament along the wing span joined at both tips to two semi-infinite trailing vortex filaments extending downstream.
 
@@ -2019,7 +2019,7 @@
 
 **Remember:** The area–velocity law dA/A = (M<sup>2</sup> − 1) du/u forces smooth sonic acceleration to occur at a minimum throat.
 
-*True by definition.* Rank \#6352. MSC 76H05 (Transonic flows), 76N15. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#4700. MSC 76H05 (Transonic flows), 76N15. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A de Laval nozzle is a converging–diverging duct whose cross-sectional area A(x) reaches a strict minimum (the throat) between an intake and an expanding exhaust.
 
@@ -2038,7 +2038,7 @@
 
 **Remember:** Equating a 3D wing-body to a body of revolution with the same area distribution A(x) collapses transonic wave drag.
 
-*True by definition.* Rank \#8426. MSC 76H05 (Transonic flows), 76J20. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#3847. MSC 76H05 (Transonic flows), 76J20. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Whitcomb transonic area rule characterizes a slender three-dimensional aircraft near Mach 1 by its axial cross-sectional area distribution A(x) normal to the flight direction.
 
@@ -2057,7 +2057,7 @@
 
 **Remember:** Reaching M = 1 at a throat blocks upstream acoustic signals and locks mass flow at its maximum value.
 
-*True by definition.* Rank \#9344. MSC 76H05 (Transonic flows), 76N15. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#7065. MSC 76H05 (Transonic flows), 76N15. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Choked flow is the limiting compressible duct regime in which the fluid reaches local sonic velocity (M = 1) at the minimum-area constriction.
 
@@ -2076,7 +2076,7 @@
 
 **Remember:** Splitting freestream velocity into spanwise and normal parts lowers an infinite swept wing’s Mach number by cos Λ.
 
-*True by definition.* Rank \#10248. MSC 76H05 (Transonic flows), 76G25. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5958. MSC 76H05 (Transonic flows), 76G25. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Sweeping a wing backward or forward by angle Λ decomposes the freestream Mach number M<sub>∞</sub> into a spanwise component M<sub>∞</sub> sin Λ and a chordwise normal component M<sub>n</sub> = M<sub>∞</sub> cos Λ.
 
@@ -2095,7 +2095,7 @@
 
 **Remember:** Separating shock-induced wave drag from viscous friction explains why inviscid supersonic bodies feel drag.
 
-*True by definition.* Rank \#10980. MSC 76H05 (Transonic flows), 76J20. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#8719. MSC 76H05 (Transonic flows), 76J20. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Wave drag is the inviscid component of aerodynamic pressure drag generated by shock waves and irreversible entropy production (or radiated acoustic energy) in transonic and supersonic flows.
 
@@ -2114,7 +2114,7 @@
 
 **Remember:** The (1 − M<sup>2</sup>)<sup>−1/2</sup> blow-up at M = 1 proves linear potential scaling breaks down and nonlinear terms dominate.
 
-*Rules out counterexamples.* Rank \#11960. MSC 76H05 (Transonic flows), 76G25. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#7794. MSC 76H05 (Transonic flows), 76G25. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The Prandtl–Glauert singularity is the divergence of linearized compressible pressure scaling C<sub>p</sub> = C<sub>p0</sub>/√(1 − M<sub>∞</sub><sup>2</sup>) as the freestream Mach number M<sub>∞</sub> approaches 1.
 
@@ -2133,7 +2133,7 @@
 
 **Remember:** Defining M<sub>dd</sub> where dC<sub>D</sub>/dM surges sharply separates efficient subsonic cruise from shock-dominated drag.
 
-*True by definition.* Rank \#12263. MSC 76H05 (Transonic flows). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#10008. MSC 76H05 (Transonic flows). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The drag-divergence Mach number M<sub>dd</sub> is the freestream Mach number above M<sub>cr</sub> at which an airfoil’s drag coefficient begins its steep transonic rise (conventionally dC<sub>D</sub>/dM = 0.1).
 
@@ -2152,7 +2152,7 @@
 
 **Remember:** Flattening upper-surface curvature and adding aft camber weakens the terminating shock and raises M<sub>dd</sub>.
 
-*True by definition.* Rank \#12641. MSC 76H05 (Transonic flows). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#9047. MSC 76H05 (Transonic flows). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A supercritical airfoil pairs a flattened upper surface (minimizing supersonic acceleration) with a downward-cambered aft section that restores lift near the trailing edge.
 
@@ -2171,7 +2171,7 @@
 
 **Remember:** Tracing left- and right-running Mach lines reduces steady 2D supersonic Euler PDEs to algebraic compatibility.
 
-*True by definition.* Rank \#7282. MSC 76J20 (Supersonic flows), 76N30. arXiv physics.flu-dyn, math.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#6583. MSC 76J20 (Supersonic flows), 76N30. arXiv physics.flu-dyn, math.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For steady two-dimensional supersonic irrotational flow, the characteristic curves (Mach lines) have slopes dy/dx = tan(θ ± μ), where θ is flow deflection and μ = arcsin(1/M) is the Mach angle.
 
@@ -2190,7 +2190,7 @@
 
 **Remember:** Fixing mass flux and stagnation enthalpy on the Fanno curve puts maximum entropy at M = 1, choking rough ducts.
 
-*True by definition.* Rank \#9368. MSC 76J20 (Supersonic flows), 76N15. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#8002. MSC 76J20 (Supersonic flows), 76N15. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Fanno flow models steady adiabatic compressible flow in a constant-area duct with wall friction, constraining all thermodynamic states to the Fanno curve of fixed mass flux and total enthalpy.
 
@@ -2209,7 +2209,7 @@
 
 **Remember:** Fixing mass flux and momentum impulse on the Rayleigh curve peaks entropy at M = 1, choking heated ducts.
 
-*True by definition.* Rank \#9390. MSC 76J20 (Supersonic flows), 76N15. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#8356. MSC 76J20 (Supersonic flows), 76N15. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Rayleigh flow models steady frictionless compressible flow in a constant-area duct with heat transfer, restricting states to the Rayleigh curve of fixed mass flux and stream thrust p + ρ u<sup>2</sup>.
 
@@ -2228,7 +2228,7 @@
 
 **Remember:** Referencing duct area to the sonic throat area A\* makes A/A\* an explicit algebraic function of Mach number M.
 
-*True by definition.* Rank \#10269. MSC 76J20 (Supersonic flows), 76N15. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#9560. MSC 76J20 (Supersonic flows), 76N15. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Isentropic quasi-one-dimensional nozzle flow assumes frictionless, adiabatic, uniform cross-section flow whose local area A is normalized by the sonic throat area A\*.
 
@@ -2247,7 +2247,7 @@
 
 **Remember:** Nonlinear wave speed variation merges supersonic aircraft disturbances into a bow-and-tail two-shock N-wave.
 
-*True by definition.* Rank \#11975. MSC 76J20 (Supersonic flows), 76L05. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#5926. MSC 76J20 (Supersonic flows), 76L05. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A sonic boom is the coalesced acoustic shock-wave signature swept along the Mach cone of a body moving faster than the local speed of sound.
 
@@ -2266,7 +2266,7 @@
 
 **Remember:** Balancing normal-shock stagnation pressure loss at the inlet fixes the smallest throat that swallows the shock.
 
-*True by definition.* Rank \#12491. MSC 76J20 (Supersonic flows), 76L05. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#10477. MSC 76J20 (Supersonic flows), 76L05. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The Kantrowitz limit is the minimum throat-to-capture area ratio A<sub>t</sub>/A<sub>1</sub> that permits a supersonic internal-compression inlet to swallow a detached normal shock and establish supersonic flow.
 
@@ -2285,7 +2285,7 @@
 
 **Remember:** Free-jet constant-pressure boundaries reflect oblique shocks as expansion fans, forming periodic Mach diamonds.
 
-*True by definition.* Rank \#12648. MSC 76J20 (Supersonic flows), 76L05. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7528. MSC 76J20 (Supersonic flows), 76L05. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Shock diamonds (Mach diamonds) are standing periodic patterns of oblique shock waves and Prandtl–Meyer expansion fans formed inside an over- or under-expanded supersonic exhaust plume.
 
@@ -2304,7 +2304,7 @@
 
 **Remember:** Comparing delta sweep to the Mach cone separates subsonic vortex-lift edges from decoupled supersonic edges.
 
-*True by definition.* Rank \#12763. MSC 76J20 (Supersonic flows), 76G25. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#6461. MSC 76J20 (Supersonic flows), 76G25. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A supersonic delta wing has a subsonic leading edge when it lies inside the apex Mach cone (M<sub>∞</sub> cos Λ &lt; 1) and a supersonic leading edge when it protrudes outside (M<sub>∞</sub> cos Λ &gt; 1).
 
@@ -2323,7 +2323,7 @@
 
 **Remember:** Integrating Mach-wave turning into ν(M) solves any supersonic convex-corner expansion via ν(M₂) − ν(M₁) = Δθ.
 
-*True by definition.* Rank \#12904. MSC 76J20 (Supersonic flows). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#8713. MSC 76J20 (Supersonic flows). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Prandtl–Meyer function ν(M) = ∫₁ᴹ √(m² − 1) / (1 + ½(γ − 1)m²) dm/m measures the total angle through which a sonic flow expands isentropically to supersonic Mach number M.
 
@@ -2341,7 +2341,7 @@
 
 **Remember:** Equating momentum and heat eddy transport makes Stanton number equal half the skin-friction coefficient.
 
-*True by definition.* Rank \#9410. MSC 76K05 (Hypersonic flows), 76R05. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8165. MSC 76K05 (Hypersonic flows), 76R05. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Reynolds analogy identifies identical governing boundary-layer equations for streamwise momentum and stagnation enthalpy when Pr = 1 and pressure gradients vanish.
 
@@ -2360,7 +2360,7 @@
 
 **Remember:** When body turn angle exceeds θ<sub>max</sub>, no attached oblique shock exists and a detached bow shock forms ahead.
 
-*Rules out counterexamples.* Rank \#10286. MSC 76K05 (Hypersonic flows), 76L05. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#9679. MSC 76K05 (Hypersonic flows), 76L05. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A bow shock is a curved, detached shock wave standing ahead of a blunt body or large-angle wedge whose required flow deflection exceeds the maximum attached oblique-shock turn angle θ<sub>max</sub>.
 
@@ -2379,7 +2379,7 @@
 
 **Remember:** Defining St = h/(ρ c<sub>p</sub> U) compares wall heat transfer directly to convective enthalpy capacity of the stream.
 
-*True by definition.* Rank \#10997. MSC 76K05 (Hypersonic flows), 76R05. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#7133. MSC 76K05 (Hypersonic flows), 76R05. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Stanton number St = h/(ρ c<sub>p</sub> U) = Nu/(Re Pr) is the dimensionless ratio of heat transferred into a fluid at a wall to the thermal capacity flux of the oncoming flow.
 
@@ -2398,7 +2398,7 @@
 
 **Remember:** Blunting a hypersonic nose pushes the bow shock outward, cutting stagnation heat flux as R<sup>−1/2</sup>.
 
-*True by definition.* Rank \#11008. MSC 76K05 (Hypersonic flows), 76N20. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#7207. MSC 76K05 (Hypersonic flows), 76N20. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Aerodynamic heating is the conversion of high-speed freestream kinetic energy into thermal energy via shock compression and boundary-layer friction, quantified at a blunt stagnation point by heat flux q<sub>w</sub>.
 
@@ -2417,7 +2417,7 @@
 
 **Remember:** Grouping mass, drag, and area into β = m/(C<sub>D</sub> A) collapses hypersonic reentry trajectories onto one curve.
 
-*True by definition.* Rank \#11618. MSC 76K05 (Hypersonic flows), 76M55. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#6731. MSC 76K05 (Hypersonic flows), 76M55. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The ballistic coefficient β = m/(C<sub>D</sub> A) measures a vehicle’s mass per unit effective drag area, quantifying its resistance to aerodynamic deceleration.
 
@@ -2436,7 +2436,7 @@
 
 **Remember:** Weighing kinetic energy against enthalpy gap via Ec = u<sup>2</sup>/(c<sub>p</sub> ΔT) flags when frictional heating takes over.
 
-*True by definition.* Rank \#11992. MSC 76K05 (Hypersonic flows), 76N20. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#7712. MSC 76K05 (Hypersonic flows), 76N20. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The Eckert number Ec = u<sup>2</sup>/(c<sub>p</sub> ΔT) is the dimensionless ratio of a flow’s kinetic energy to the characteristic enthalpy difference across a boundary layer.
 
@@ -2455,7 +2455,7 @@
 
 **Remember:** Carving a wing directly from stream surfaces behind a known shock traps high-pressure compression lift exactly.
 
-*True by definition.* Rank \#12272. MSC 76K05 (Hypersonic flows), 76J20. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#8077. MSC 76K05 (Hypersonic flows), 76J20. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A waverider is a hypersonic lifting body constructed inversely by choosing a closed trailing-edge curve in a known analytical shock flow (such as wedge or conical flow) and tracing streamlines forward to the shock.
 
@@ -2474,7 +2474,7 @@
 
 **Remember:** Partitioning orbital kinetic energy into shock wave drag vs. wall friction bounds total reentry thermal load.
 
-*True by definition.* Rank \#12504. MSC 76K05 (Hypersonic flows). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#6255. MSC 76K05 (Hypersonic flows). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Atmospheric entry is the hypersonic deceleration of an orbital or interplanetary body through a planetary atmosphere, converting initial kinetic energy ½ m V<sub>0</sub><sup>2</sup> into air heating and surface heat flux.
 
@@ -2493,7 +2493,7 @@
 
 **Remember:** Taking M<sub>∞</sub> → ∞ and γ → 1 collapses the shock layer onto the body, fixing pressure Cp = 2 sin²θ from slope.
 
-*Makes the theorem clean to state or prove.* Rank \#13508. MSC 76K05 (Hypersonic flows). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#8501. MSC 76K05 (Hypersonic flows). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Newtonian hypersonic impact theory models fluid particles hitting a surface inclined at angle θ to the freestream as losing all normal momentum on contact while keeping tangential momentum unchanged.
 
@@ -2511,7 +2511,7 @@
 
 **Remember:** Balancing u u<sub>x</sub> steepening against ν u<sub>xx</sub> in ξ = x − s t gives an exact tanh shock profile converging as ν → 0.
 
-*True by definition.* Rank \#3264. MSC 76L05 (Shock waves and blast waves in fluid mechanics), 35L67. arXiv physics.flu-dyn, math.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4329. MSC 76L05 (Shock waves and blast waves in fluid mechanics), 35L67. arXiv physics.flu-dyn, math.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Viscous Burgers’ equation ∂u/∂t + ∂(u<sup>2</sup>/2)/∂x = ν ∂<sup>2u</sup>/∂x<sup>2</sup> is the canonical scalar conservation law combining quadratic convective steepening with linear viscous dissipation.
 
@@ -2530,7 +2530,7 @@
 
 **Remember:** Starting from one jump between constant states solves 1D Euler via scale-invariant fans of shocks and rarefactions.
 
-*True by definition.* Rank \#3863. MSC 76L05 (Shock waves and blast waves in fluid mechanics), 76N15, 35L65. arXiv physics.flu-dyn, math.AP. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#1704. MSC 76L05 (Shock waves and blast waves in fluid mechanics), 76N15, 35L65. arXiv physics.flu-dyn, math.AP. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A Riemann problem is the initial-value problem for a hyperbolic conservation law with piecewise-constant initial data separated by a single jump discontinuity at x = 0.
 
@@ -2549,7 +2549,7 @@
 
 **Remember:** Decomposing velocity normal and tangent to an oblique shock turns 2D compression into the algebraic θ–β–M law.
 
-*True by definition.* Rank \#5522. MSC 76L05 (Shock waves and blast waves in fluid mechanics), 76J20. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6113. MSC 76L05 (Shock waves and blast waves in fluid mechanics), 76J20. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An oblique shock is a stationary discontinuity inclined at angle β to an incoming supersonic stream of Mach number M<sub>1</sub>, deflecting streamlines uniformly by angle θ.
 
@@ -2568,7 +2568,7 @@
 
 **Remember:** Parametrizing normal-shock conservation by upstream M<sub>1</sub> fixes M<sub>2</sub> &lt; 1 and all jump ratios in closed form.
 
-*True by definition.* Rank \#10309. MSC 76L05 (Shock waves and blast waves in fluid mechanics), 76N15. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#9453. MSC 76L05 (Shock waves and blast waves in fluid mechanics), 76N15. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Normal-shock relations rewrite mass, momentum, and energy conservation across a perpendicular shock in an ideal gas purely as explicit algebraic functions of upstream Mach number M<sub>1</sub> and specific-heat ratio γ.
 
@@ -2587,7 +2587,7 @@
 
 **Remember:** Bursting a 1D tube diaphragm exposes shock, contact discontinuity, and rarefaction simultaneously in closed form.
 
-*True by definition.* Rank \#11020. MSC 76L05 (Shock waves and blast waves in fluid mechanics), 76M12. arXiv physics.flu-dyn, math.NA. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#10761. MSC 76L05 (Shock waves and blast waves in fluid mechanics), 76M12. arXiv physics.flu-dyn, math.NA. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The Sod shock tube is a canonical one-dimensional ideal-gas Riemann problem initialized at rest with higher pressure and density on the left than on the right.
 
@@ -2606,7 +2606,7 @@
 
 **Remember:** Grouping r, t, energy E, and density ρ₀ into ξ = r(ρ₀/(Et²))<sup>1/5</sup> fixes a strong blast radius as R(t) ∝ t<sup>2/5</sup>.
 
-*Makes the theorem clean to state or prove.* Rank \#12004. MSC 76L05 (Shock waves and blast waves in fluid mechanics), 76M55. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#9750. MSC 76L05 (Shock waves and blast waves in fluid mechanics), 76M55. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a strong point explosion releasing energy E into uniform gas of density ρ₀ (with ambient pressure negligible), the Sedov–Taylor similarity variable is ξ = r (ρ₀ / (E t²))<sup>1/5</sup>.
 
@@ -2624,7 +2624,7 @@
 
 **Remember:** Requiring Courant number C = cΔt/Δx ≤ 1 ensures an explicit stencil sees every physical wave reaching a node.
 
-*Rules out counterexamples.* Rank \#3896. MSC 76M20 (Finite difference methods applied to problems in fluid mechanics), 76M12, 74H15. arXiv math.NA, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#5766. MSC 76M20 (Finite difference methods applied to problems in fluid mechanics), 76M12, 74H15. arXiv math.NA, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For an explicit finite-difference or finite-volume scheme with grid spacing Δx and time step Δt solving a wave PDE of speed c, the Courant–Friedrichs–Lewy (CFL) number is C = c Δt / Δx.
 
@@ -2642,7 +2642,7 @@
 
 **Remember:** Pairing potential φ and stream function ψ into holomorphic w(z) = φ + iψ reduces 2D lift and drag to residues.
 
-*True by definition.* Rank \#4557. MSC 76M40 (Complex variables methods applied to problems in fluid mechanics), 76B99. arXiv physics.flu-dyn, math.CV. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#4983. MSC 76M40 (Complex variables methods applied to problems in fluid mechanics), 76B99. arXiv physics.flu-dyn, math.CV. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In steady 2D incompressible irrotational flow, the complex potential w(z) = φ(x, y) + iψ(x, y) combines velocity potential φ and stream function ψ into a holomorphic function whose derivative is dw/dz = u<sub>x</sub> − iu<sub>y</sub>.
 
@@ -2660,7 +2660,7 @@
 
 **Remember:** Combining space and time into one similarity variable η = x/t<sup>α</sup> collapses scale-free fluid PDEs into an ODE.
 
-*True by definition.* Rank \#6374. MSC 76M55 (Dimensional analysis and similarity applied to problems in fluid mechanics), 76D10. arXiv physics.flu-dyn, math.AP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4037. MSC 76M55 (Dimensional analysis and similarity applied to problems in fluid mechanics), 76D10. arXiv physics.flu-dyn, math.AP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A fluid flow is self-similar when spatial profiles at different times or downstream stations collapse onto a single master profile under rescaling of coordinates and amplitudes.
 
@@ -2679,7 +2679,7 @@
 
 **Remember:** Mapping the upper half-plane onto any polygon solves 2D potential corner, channel, and free-jet flows explicitly.
 
-*True by definition.* Rank \#7308. MSC 76M40 (Complex variables methods applied to problems in fluid mechanics), 30C20. arXiv math.CV, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#6700. MSC 76M40 (Complex variables methods applied to problems in fluid mechanics), 30C20. arXiv math.CV, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Schwarz–Christoffel formula constructs an explicit conformal map from the upper half-plane onto the interior of a simple polygon by integrating a product of power singularities matching the vertex turning angles.
 
@@ -2698,7 +2698,7 @@
 
 **Remember:** Adding f̄(a<sup>2</sup>/z) to any ambient complex potential f(z) makes the circle \|z\| = a an exact streamline immediately.
 
-*True by definition.* Rank \#8453. MSC 76M40 (Complex variables methods applied to problems in fluid mechanics), 76B99. arXiv physics.flu-dyn, math.CV. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8888. MSC 76M40 (Complex variables methods applied to problems in fluid mechanics), 76B99. arXiv physics.flu-dyn, math.CV. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Given any 2D incompressible irrotational complex potential f(z) whose singularities lie strictly outside \|z\| = a, the Milne-Thomson circle theorem forms the modified potential w(z) = f(z) + f̄(a<sup>2</sup>/z).
 
@@ -2717,7 +2717,7 @@
 
 **Remember:** Biasing spatial differences toward the upstream side of wave speed stabilizes hyperbolic advection under CFL.
 
-*True by definition.* Rank \#8480. MSC 76M20 (Finite difference methods applied to problems in fluid mechanics), 76M12. arXiv math.NA, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#10074. MSC 76M20 (Finite difference methods applied to problems in fluid mechanics), 76M12. arXiv math.NA, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An upwind finite-difference scheme approximates spatial advection derivatives using grid values biased to the upstream side from which characteristic information arrives.
 
@@ -2736,7 +2736,7 @@
 
 **Remember:** Averaging unresolved eddies into an effective tensor K<sub>e</sub> turns chaotic stirring into macroscopic diffusion.
 
-*True by definition.* Rank \#9428. MSC 76M50 (Homogenization applied to problems in fluid mechanics), 76R50, 76F25. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#6900. MSC 76M50 (Homogenization applied to problems in fluid mechanics), 76R50, 76F25. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Eddy diffusion models the net macroscopic mixing of a scalar (heat, salt, pollutant) by small-scale turbulent or cellular eddies as a down-gradient flux −K<sub>e</sub> ∇c̄ governed by an effective eddy diffusivity tensor K<sub>e</sub>.
 
@@ -2755,7 +2755,7 @@
 
 **Remember:** Tiling a thin wing with discrete horseshoe vortices turns 3D inviscid lift and induced drag into A Γ = b.
 
-*True by definition.* Rank \#11038. MSC 76M23 (Vortex methods applied to problems in fluid mechanics), 76G25. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#9909. MSC 76M23 (Vortex methods applied to problems in fluid mechanics), 76G25. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The vortex lattice method (VLM) discretizes a thin three-dimensional wing surface into panels, placing a horseshoe or vortex ring of unknown strength Γ<sub>j</sub> on each panel and enforcing no-penetration at control points.
 
@@ -2774,7 +2774,7 @@
 
 **Remember:** Spreading a singular line vortex into a Gaussian core r<sub>c</sub>(t) = √(4νt) removes blow-up and builds vortex blobs.
 
-*True by definition.* Rank \#11639. MSC 76M23 (Vortex methods applied to problems in fluid mechanics), 76B47. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#8757. MSC 76M23 (Vortex methods applied to problems in fluid mechanics), 76B47. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The Lamb–Oseen vortex is the exact axisymmetric Navier–Stokes solution for a line vortex of circulation Γ diffusing into a Gaussian vorticity core ω(r, t) = \[Γ/(4πνt)\] exp(−r<sup>2</sup>/(4νt)).
 
@@ -2793,7 +2793,7 @@
 
 **Remember:** When pressure depends only on density, −∇p/ρ is a gradient, so its loop integral vanishes in Kelvin's law.
 
-*Rules out counterexamples.* Rank \#2688. MSC 76N15 (Gas dynamics (general theory)), 76B47. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#4502. MSC 76N15 (Gas dynamics (general theory)), 76B47. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A fluid is barotropic when its pressure p is a differentiable function of density ρ alone.
 
@@ -2809,7 +2809,7 @@
 
 **Remember:** Writing compressible viscous mass, momentum, and total energy in divergence form guarantees global conservation.
 
-*True by definition.* Rank \#2707. MSC 76N06 (Compressible Navier-Stokes equations), 76N15. arXiv physics.flu-dyn, math.AP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#156. MSC 76N06 (Compressible Navier-Stokes equations), 76N15. arXiv physics.flu-dyn, math.AP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The conservative compressible Navier–Stokes equations express the time rates of density ρ, momentum ρu, and total energy ρE as divergences of convective, pressure, viscous stress, and heat-conduction fluxes.
 
@@ -2828,7 +2828,7 @@
 
 **Remember:** Combining speed and sound speed as u ± 2c/(γ − 1) diagonalizes 1D gas dynamics into constant wave invariants.
 
-*True by definition.* Rank \#3286. MSC 76N15 (Gas dynamics (general theory)), 76N30. arXiv physics.flu-dyn, math.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#2649. MSC 76N15 (Gas dynamics (general theory)), 76N30. arXiv physics.flu-dyn, math.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For 1D isentropic polytropic gas flow with velocity u, sound speed c, and adiabatic index γ &gt; 1, the Riemann invariants are R\_± = u ± 2c/(γ − 1).
 
@@ -2846,7 +2846,7 @@
 
 **Remember:** Combining static enthalpy and kinetic energy into h<sub>0</sub> = h + u<sup>2</sup>/2 stays constant across steady adiabatic shocks.
 
-*True by definition.* Rank \#3923. MSC 76N15 (Gas dynamics (general theory)). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5690. MSC 76N15 (Gas dynamics (general theory)). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The stagnation (total) enthalpy h<sub>0</sub> = h + ½ V<sup>2</sup> is the specific enthalpy a flowing gas would attain if brought to rest adiabatically without shaft work.
 
@@ -2865,7 +2865,7 @@
 
 **Remember:** Labeling 1D gas parcels by mass dm = ρ dx freezes contact waves and reduces Euler to the 2×2 p-system.
 
-*True by definition.* Rank \#6391. MSC 76N15 (Gas dynamics (general theory)), 76N30. arXiv physics.flu-dyn, math.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#5465. MSC 76N15 (Gas dynamics (general theory)), 76N30. arXiv physics.flu-dyn, math.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Lagrangian specification tracks individual fluid parcels; in 1D compressible gas dynamics, the Lagrangian mass coordinate m = ∫ ρ dx labels each parcel by the fluid mass to its left.
 
@@ -2884,7 +2884,7 @@
 
 **Remember:** Referencing flow to its reversible rest pressure p<sub>0</sub> turns entropy gain directly into p<sub>02</sub>/p<sub>01</sub> = e<sup>−Δs/R</sup>.
 
-*True by definition.* Rank \#7332. MSC 76N15 (Gas dynamics (general theory)), 76L05. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#5802. MSC 76N15 (Gas dynamics (general theory)), 76L05. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Stagnation (total) pressure p<sub>0</sub> is the pressure a compressible fluid parcel would reach if decelerated smoothly to zero speed through a reversible isentropic process.
 
@@ -2903,7 +2903,7 @@
 
 **Remember:** Shifting the body wall outward by the mass-flux deficit δ\* lets outer inviscid flow feel viscous blockage cleanly.
 
-*True by definition.* Rank \#7348. MSC 76N17 (Viscous-inviscid interaction for compressible fluids and gas dynamics), 76D10. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#6929. MSC 76N17 (Viscous-inviscid interaction for compressible fluids and gas dynamics), 76D10. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The boundary-layer displacement thickness δ\* = ∫<sub>0</sub><sup>∞</sup> \[1 − (ρ u)/(ρ<sub>e</sub> u<sub>e</sub>)\] dy is the distance by which an impermeable wall must be displaced into an inviscid stream to produce the same mass-flux deficit as the viscous layer.
 
@@ -2922,7 +2922,7 @@
 
 **Remember:** Referencing insulated wall temperature to T<sub>0</sub> = T<sub>e</sub>\[1 + ½(γ−1)M<sub>e</sub><sup>2</sup>\] bounds compressible frictional heating.
 
-*True by definition.* Rank \#9453. MSC 76N20 (Boundary-layer theory for compressible fluids and gas dynamics), 76K05. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#8023. MSC 76N20 (Boundary-layer theory for compressible fluids and gas dynamics), 76K05. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Stagnation (total) temperature T<sub>0</sub> is the temperature attained when a moving compressible fluid is brought to rest adiabatically, converting all kinetic energy into internal enthalpy.
 
@@ -2941,7 +2941,7 @@
 
 **Remember:** Separating bulk viscosity ζ = λ + 2μ/3 from shear viscosity μ governs compression damping and Stokes’s hypothesis.
 
-*True by definition.* Rank \#10326. MSC 76N06 (Compressible Navier-Stokes equations), 76Q05. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#7397. MSC 76N06 (Compressible Navier-Stokes equations), 76Q05. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Volume (bulk) viscosity ζ = λ + 2μ/3 measures a compressible Newtonian fluid’s irreversible mechanical resistance to pure isotropic expansion or compression (∇·u ≠ 0).
 
@@ -2960,7 +2960,7 @@
 
 **Remember:** Spreading an expansive jump across diverging x/t rays creates a continuous, isentropic centered rarefaction fan.
 
-*True by definition.* Rank \#10341. MSC 76N30 (Waves in compressible fluids), 76L05. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#10598. MSC 76N30 (Waves in compressible fluids), 76L05. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A rarefaction wave is a continuous expanding region of decreasing density and pressure bounded by diverging head and tail characteristic speeds.
 
@@ -2979,7 +2979,7 @@
 
 **Remember:** Combining enthalpy and kinetic energy in h₀ = h + ½\|u\|² writes Euler momentum as u × ω = ∇h₀ − T∇s.
 
-*Makes the theorem clean to state or prove.* Rank \#11052. MSC 76N15 (Gas dynamics (general theory)). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#8782. MSC 76N15 (Gas dynamics (general theory)). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The stagnation (total) enthalpy is h₀ = h + ½\|u\|², combining specific enthalpy h and kinetic energy per unit mass, paired with specific entropy s and temperature T via the Gibbs identity dh = T ds + dp/ρ.
 
@@ -2997,7 +2997,7 @@
 
 **Remember:** Splitting velocity into u = ∇φ + ∇×A decouples linear compressible perturbations into acoustic and vorticity modes.
 
-*True by definition.* Rank \#11066. MSC 76N17 (Viscous-inviscid interaction for compressible fluids and gas dynamics), 76Q05. arXiv physics.flu-dyn, math.AP. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#7522. MSC 76N17 (Viscous-inviscid interaction for compressible fluids and gas dynamics), 76Q05. arXiv physics.flu-dyn, math.AP. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Helmholtz decomposition resolves a smooth decaying velocity field uniquely into the sum of an irrotational (curl-free) gradient part ∇φ and a solenoidal (divergence-free) rotational part ∇×A.
 
@@ -3016,7 +3016,7 @@
 
 **Remember:** Scaling fractional density change as Δρ/ρ ≈ M<sup>2</sup>/2 sets M ≈ 0.3 as the threshold where thermal coupling activates.
 
-*True by definition.* Rank \#11086. MSC 76N20 (Boundary-layer theory for compressible fluids and gas dynamics), 76N15. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#4504. MSC 76N20 (Boundary-layer theory for compressible fluids and gas dynamics), 76N15. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Compressible flow analysis retains variable density ρ(p, T) coupled to momentum and energy; the standard low-Mach criterion compares fractional density change Δρ/ρ ≈ ½ M<sup>2</sup> against 5% (M ≈ 0.3).
 
@@ -3035,7 +3035,7 @@
 
 **Remember:** Uniform wall suction v<sub>w</sub> &lt; 0 locks boundary-layer thickness to ν/\|v<sub>w</sub>\| and sharply stabilizes laminar flow.
 
-*True by definition.* Rank \#12018. MSC 76N25 (Flow control and optimization for compressible fluids and gas dynamics), 76D10. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#9494. MSC 76N25 (Flow control and optimization for compressible fluids and gas dynamics), 76D10. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Boundary-layer suction extracts low-momentum fluid continuously through a porous wall at normal velocity v<sub>w</sub> &lt; 0.
 
@@ -3054,7 +3054,7 @@
 
 **Remember:** Energizing near-wall fluid by blowing or bleed keeps wall shear positive against shock adverse pressure gradients.
 
-*True by definition.* Rank \#12513. MSC 76N25 (Flow control and optimization for compressible fluids and gas dynamics), 76N17. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#9179. MSC 76N25 (Flow control and optimization for compressible fluids and gas dynamics), 76N17. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Boundary-layer control modifies near-wall momentum via tangential blowing, bleed ducts, or vortex generators to prevent boundary-layer separation under adverse pressure gradients.
 
@@ -3073,7 +3073,7 @@
 
 **Remember:** Setting Boltzmann’s collision integral to zero forces ln f to be an invariant, fixing the Gaussian Maxwellian.
 
-*True by definition.* Rank \#1174. MSC 76P05 (Rarefied gas flows, Boltzmann equation in fluid mechanics), 82C40. arXiv cond-mat.stat-mech, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#1448. MSC 76P05 (Rarefied gas flows, Boltzmann equation in fluid mechanics), 82C40. arXiv cond-mat.stat-mech, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Maxwell–Boltzmann distribution f<sub>M</sub>(v) = ρ(2πRT)<sup>−3/2</sup> exp(−\|v − u\|<sup>2</sup>/(2RT)) is the unique velocity distribution parameterized by local density ρ, bulk velocity u, and temperature T.
 
@@ -3092,7 +3092,7 @@
 
 **Remember:** Symmetrizing dH/dt for H = ∫ f ln f dv yields a nonpositive sign, proving entropy grows until f is Maxwellian.
 
-*Makes the theorem clean to state or prove.* Rank \#2731. MSC 76P05 (Rarefied gas flows, Boltzmann equation in fluid mechanics), 45K05. arXiv physics.flu-dyn, math.AP. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#4488. MSC 76P05 (Rarefied gas flows, Boltzmann equation in fluid mechanics), 45K05. arXiv physics.flu-dyn, math.AP. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a spatially homogeneous molecular velocity density f(v, t) &gt; 0, Boltzmann's H-functional is H(t) = ∫ f(v, t) ln f(v, t) dv, the negative of kinetic entropy.
 
@@ -3110,7 +3110,7 @@
 
 **Remember:** Testing Boltzmann's PDE against invariants (1, v, \|v\|²) kills the collision term, yielding fluid conservation.
 
-*True by definition.* Rank \#4573. MSC 76P05 (Rarefied gas flows, Boltzmann equation in fluid mechanics), 82C40. arXiv physics.flu-dyn, math.AP. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#3832. MSC 76P05 (Rarefied gas flows, Boltzmann equation in fluid mechanics), 82C40. arXiv physics.flu-dyn, math.AP. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A collision invariant is a function φ(v) of particle velocity conserved in every elastic binary collision: φ(v) + φ(v\_\*) = φ(v′) + φ(v′\_\*). Every continuous collision invariant is a linear combination of 1, v, and \|v\|².
 
@@ -3128,7 +3128,7 @@
 
 **Remember:** Dropping intermolecular collisions when Kn ≫ 1 turns rarefied gas flow into straight-line free-flight kinetics.
 
-*True by definition.* Rank \#9477. MSC 76P05 (Rarefied gas flows, Boltzmann equation in fluid mechanics). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#8204. MSC 76P05 (Rarefied gas flows, Boltzmann equation in fluid mechanics). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Free-molecular (Knudsen) flow is the ultra-rarefied regime (Kn &gt; 10) in which the molecular mean free path vastly exceeds body or channel dimensions so intermolecular collisions are negligible.
 
@@ -3147,7 +3147,7 @@
 
 **Remember:** Resolving the O(λ) kinetic Knudsen wall layer fixes macroscopic slip boundary conditions for Navier–Stokes.
 
-*True by definition.* Rank \#10357. MSC 76P05 (Rarefied gas flows, Boltzmann equation in fluid mechanics), 76M45. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#8723. MSC 76P05 (Rarefied gas flows, Boltzmann equation in fluid mechanics), 76M45. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Knudsen layer is the thin non-equilibrium kinetic region of thickness comparable to one molecular mean free path λ adjacent to a solid or liquid boundary where gas distribution functions deviate from Chapman–Enskog form.
 
@@ -3166,7 +3166,7 @@
 
 **Remember:** When pore diameter falls below mean free path, random wall reflections fix diffusivity D<sub>K</sub> = (d/3)√(8RT/(πM)).
 
-*True by definition.* Rank \#10370. MSC 76P05 (Rarefied gas flows, Boltzmann equation in fluid mechanics), 76R50. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#7445. MSC 76P05 (Rarefied gas flows, Boltzmann equation in fluid mechanics), 76R50. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Knudsen diffusion is mass transport of a rarefied gas inside narrow pores or capillaries whose diameter d is smaller than the molecular mean free path λ (Kn &gt; 1).
 
@@ -3185,7 +3185,7 @@
 
 **Remember:** Factoring e<sup>−iωt</sup> turns the acoustic wave PDE into the elliptic Helmholtz eigenvalue problem ∇<sup>2</sup> p + k<sup>2</sup> p = 0.
 
-*True by definition.* Rank \#3949. MSC 76Q05 (Hydro- and aero-acoustics), 35J05. arXiv physics.flu-dyn, math.AP. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#890. MSC 76Q05 (Hydro- and aero-acoustics), 35J05. arXiv physics.flu-dyn, math.AP. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Helmholtz equation (∇<sup>2</sup> + k<sup>2</sup>) p̂ = 0 with wavenumber k = ω/c is the spatial elliptic PDE obtained by Fourier-transforming the linear acoustic wave equation in time.
 
@@ -3204,7 +3204,7 @@
 
 **Remember:** Retaining Newtonian viscosity in the wave equation yields exponential damping with attenuation α = 2ηω<sup>2</sup>/(3ρc<sup>3</sup>).
 
-*True by definition.* Rank \#7378. MSC 76Q05 (Hydro- and aero-acoustics), 76N06. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#7266. MSC 76Q05 (Hydro- and aero-acoustics), 76N06. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Stokes’s law of sound attenuation quantifies the spatial decay rate α of a harmonic plane acoustic wave of angular frequency ω propagating through a viscous Newtonian fluid of viscosity η, density ρ, and sound speed c.
 
@@ -3223,7 +3223,7 @@
 
 **Remember:** Defining sound intensity I = p′ u′ gives an acoustic energy balance that forces 1/r<sup>2</sup> far-field decay.
 
-*True by definition.* Rank \#8497. MSC 76Q05 (Hydro- and aero-acoustics), 74J05. arXiv physics.flu-dyn, physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#4253. MSC 76Q05 (Hydro- and aero-acoustics), 74J05. arXiv physics.flu-dyn, physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Instantaneous acoustic intensity I = p′ u′ is the vector energy flux (power per unit area) carried by a sound wave with pressure perturbation p′ and particle velocity u′.
 
@@ -3242,7 +3242,7 @@
 
 **Remember:** Modeling a cavity neck as a rigid air slug and its volume as an adiabatic spring gives f = (c/2π)√(A/(VL)).
 
-*True by definition.* Rank \#9494. MSC 76Q05 (Hydro- and aero-acoustics). arXiv physics.flu-dyn, physics.class-ph. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#5573. MSC 76Q05 (Hydro- and aero-acoustics). arXiv physics.flu-dyn, physics.class-ph. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A Helmholtz resonator models a compact fluid cavity of volume V connected to the exterior by a narrow neck of area A and effective length L when acoustic wavelength λ greatly exceeds cavity dimensions.
 
@@ -3261,7 +3261,7 @@
 
 **Remember:** A depth minimum in ocean sound speed continuously bends rays back toward its axis, forming a basin-scale channel.
 
-*True by definition.* Rank \#9515. MSC 76Q05 (Hydro- and aero-acoustics), 76M45. arXiv physics.flu-dyn, physics.ao-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#6239. MSC 76Q05 (Hydro- and aero-acoustics), 76M45. arXiv physics.flu-dyn, physics.ao-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The SOFAR (deep sound) channel is the horizontal oceanic waveguide centered at the depth where competing temperature decrease and hydrostatic pressure increase produce a minimum in sound speed c(z).
 
@@ -3280,7 +3280,7 @@
 
 **Remember:** Keeping density constant everywhere except in gravity −ρ<sub>0</sub> α ΔT g filters out acoustics while keeping convection.
 
-*True by definition.* Rank \#1756. MSC 76R10 (Free convection), 76B70, 86A04. arXiv physics.flu-dyn, physics.ao-ph. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#2348. MSC 76R10 (Free convection), 76B70, 86A04. arXiv physics.flu-dyn, physics.ao-ph. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The Oberbeck–Boussinesq approximation treats fluid density as constant ρ<sub>0</sub> in inertia and continuity (∇·u = 0) while retaining linear thermal density variations ρ = ρ<sub>0</sub>\[1 − α(T − T<sub>0</sub>)\] solely in the gravitational buoyancy force.
 
@@ -3299,7 +3299,7 @@
 
 **Remember:** Weighing buoyancy against viscous and thermal damping via Ra = gαΔT L<sup>3</sup>/(να) fixes onset at critical Ra<sub>c</sub>.
 
-*True by definition.* Rank \#2178. MSC 76R10 (Free convection), 76E06, 86A04. arXiv physics.flu-dyn, physics.geo-ph. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#1028. MSC 76R10 (Free convection), 76E06, 86A04. arXiv physics.flu-dyn, physics.geo-ph. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The Rayleigh number Ra = g α ΔT L<sup>3</sup>/(ν κ) is the dimensionless ratio comparing buoyant driving against combined viscous and thermal diffusion in a fluid layer heated from below.
 
@@ -3318,7 +3318,7 @@
 
 **Remember:** Defining Nu = hL/k compares total convective heat flux to pure conduction, collapsing heat laws to Nu(Re, Pr, Ra).
 
-*True by definition.* Rank \#3974. MSC 76R05 (Forced convection), 76R10. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#3445. MSC 76R05 (Forced convection), 76R10. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Nusselt number Nu = h L/k is the dimensionless ratio of convective-plus-conductive heat transfer across a fluid layer to pure conductive heat transfer across the same thickness L.
 
@@ -3337,7 +3337,7 @@
 
 **Remember:** Weighing buoyancy potential energy against shear via Ri = Gr/Re<sup>2</sup> demarcates forced, mixed, and free convection.
 
-*True by definition.* Rank \#5542. MSC 76R10 (Free convection), 76R05, 76E05. arXiv physics.flu-dyn, physics.ao-ph. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#5332. MSC 76R10 (Free convection), 76R05, 76E05. arXiv physics.flu-dyn, physics.ao-ph. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The Richardson number Ri compares buoyancy stratification to shear inertia—globally as Gr/Re<sup>2</sup> = g α ΔT L/U<sup>2</sup> and locally as the gradient Richardson number N<sup>2</sup>/(∂u/∂z)<sup>2</sup>.
 
@@ -3356,7 +3356,7 @@
 
 **Remember:** Forming Gr = g α ΔT L<sup>3</sup>/ν<sup>2</sup> replaces Re<sup>2</sup> as the similarity parameter governing natural-convection boundary layers.
 
-*True by definition.* Rank \#6416. MSC 76R10 (Free convection), 76M55. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#4588. MSC 76R10 (Free convection), 76M55. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Grashof number Gr = g α ΔT L<sup>3</sup>/ν<sup>2</sup> = Ra/Pr is the dimensionless ratio of buoyancy force to viscous force acting on a fluid in natural convection.
 
@@ -3375,7 +3375,7 @@
 
 **Remember:** Comparing viscosity to mass diffusivity via Sc = ν/D makes mass-transfer boundary layers mirror thermal Pr laws.
 
-*True by definition.* Rank \#6434. MSC 76R50 (Diffusion), 76R05. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4918. MSC 76R50 (Diffusion), 76R05. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Schmidt number Sc = ν/D = Pe<sub>m</sub>/Re is the dimensionless ratio of momentum diffusivity (kinematic viscosity ν) to molecular mass diffusivity D.
 
@@ -3394,7 +3394,7 @@
 
 **Remember:** Scaling pipe distance via Gz = (D/L) Re Pr collapses laminar entrance heat transfer onto one Sturm–Liouville curve.
 
-*True by definition.* Rank \#11105. MSC 76R05 (Forced convection). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#7887. MSC 76R05 (Forced convection). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Graetz number Gz = (D<sub>H</sub>/L) Re Pr = (D<sub>H</sub>/L) Pe measures the ratio of axial convective thermal transport to radial conduction over pipe length L in laminar duct flow.
 
@@ -3413,7 +3413,7 @@
 
 **Remember:** Hydrostatic vertical head ∂h/∂z = 0 makes flux proportional to depth h, collapsing 3D seepage to a 2D PDE.
 
-*Makes the theorem clean to state or prove.* Rank \#9541. MSC 76S05 (Flows in porous media; filtration; seepage), 86A05. arXiv physics.flu-dyn, physics.geo-ph. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#9904. MSC 76S05 (Flows in porous media; filtration; seepage), 86A05. arXiv physics.flu-dyn, physics.geo-ph. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The Dupuit–Forchheimer assumption takes unconfined groundwater pressure to be hydrostatic so hydraulic head h(x, y, t) is independent of depth (∂h/∂z = 0) and horizontal discharge scales with saturated thickness h.
 
@@ -3431,7 +3431,7 @@
 
 **Remember:** Modeling a packed bed as tortuous Poiseuille tubes fixes permeability k ∝ φ³/(1 − φ)² from grain geometry alone.
 
-*Makes the theorem clean to state or prove.* Rank \#12031. MSC 76S05 (Flows in porous media; filtration; seepage), 76D07. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#8585. MSC 76S05 (Flows in porous media; filtration; seepage), 76D07. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Kozeny–Carman hydraulic-radius model replaces an irregular packed bed of porosity φ and specific surface area S<sub>0</sub> by a bundle of winding capillary tubes of effective hydraulic radius r<sub>h</sub> = φ/((1 − φ)S<sub>0</sub>).
 
@@ -3449,7 +3449,7 @@
 
 **Remember:** Multiplying rock permeability k by a saturation factor k<sub>r</sub>α(S) extends linear Darcy flux to co-flowing phases.
 
-*Makes the theorem clean to state or prove.* Rank \#12282. MSC 76S05 (Flows in porous media; filtration; seepage), 76T06. arXiv physics.flu-dyn, physics.geo-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#9419. MSC 76S05 (Flows in porous media; filtration; seepage), 76T06. arXiv physics.flu-dyn, physics.geo-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Relative permeability k<sub>r</sub>α(S) ∈ \[0, 1\] is the dimensionless ratio of a fluid phase's effective permeability at saturation S to the rock's single-phase intrinsic permeability k.
 
@@ -3467,7 +3467,7 @@
 
 **Remember:** Scaling capillary pressure by √(k/φ)/(σ cos θ) cancels pore size, collapsing rocks onto one curve J(S).
 
-*Makes the theorem clean to state or prove.* Rank \#12778. MSC 76S05 (Flows in porous media; filtration; seepage), 76M55. arXiv physics.flu-dyn, physics.geo-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#10531. MSC 76S05 (Flows in porous media; filtration; seepage), 76M55. arXiv physics.flu-dyn, physics.geo-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Leverett J-function normalizes capillary pressure p<sub>c</sub> by interfacial tension σ, wettability cos θ, and the characteristic pore radius √(k/φ): J(S) = (p<sub>c</sub> / (σ cos θ)) √(k/φ).
 
@@ -3485,7 +3485,7 @@
 
 **Remember:** Factoring Darcy conductivity as k/μ isolates pore geometry in k so one rock constant serves every fluid.
 
-*True by definition.* Rank \#13022. MSC 76S05 (Flows in porous media; filtration; seepage). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#7158. MSC 76S05 (Flows in porous media; filtration; seepage). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The intrinsic permeability k of a porous medium (units of area, m²) is the geometric proportionality constant in Darcy's law q = −(k/μ)∇p linking filtration flux q to pressure gradient divided by fluid viscosity μ.
 
@@ -3503,7 +3503,7 @@
 
 **Remember:** Forming Ca = μV/σ compares viscous stress to surface tension, dictating meniscus films and droplet breakup.
 
-*Makes the theorem clean to state or prove.* Rank \#7402. MSC 76T06 (Liquid-liquid two component flows), 76B45. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#5887. MSC 76T06 (Liquid-liquid two component flows), 76B45. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The capillary number Ca = μV/σ is the dimensionless ratio of viscous drag forces to interfacial surface-tension forces across a fluid-fluid interface moving at speed V.
 
@@ -3521,7 +3521,7 @@
 
 **Remember:** Absorbing displaced fluid inertia into a symmetric added-mass tensor reduces body acceleration to Newton’s law.
 
-*Makes the theorem clean to state or prove.* Rank \#7428. MSC 76T15 (Dusty-gas two-phase flows), 76B03. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#7857. MSC 76T15 (Dusty-gas two-phase flows), 76B03. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The added-mass (virtual-mass) tensor M<sub>ij</sub> is the symmetric tensor converting a body's acceleration into the inertial force needed to accelerate the surrounding incompressible fluid that must move out of its way.
 
@@ -3539,7 +3539,7 @@
 
 **Remember:** Normalizing density contrast as A = (ρ<sub>1</sub> − ρ<sub>2</sub>)/(ρ<sub>1</sub> + ρ<sub>2</sub>) fixes Rayleigh–Taylor and shock mixing rates.
 
-*Makes the theorem clean to state or prove.* Rank \#8524. MSC 76T17 (Two gas multicomponent flows), 76E17. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#6612. MSC 76T17 (Two gas multicomponent flows), 76E17. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Atwood number A = (ρ<sub>1</sub> − ρ<sub>2</sub>) / (ρ<sub>1</sub> + ρ<sub>2</sub>) ∈ \[0, 1\] is the dimensionless density contrast between a heavier fluid ρ<sub>1</sub> and a lighter fluid ρ<sub>2</sub> across an accelerated interface.
 
@@ -3557,7 +3557,7 @@
 
 **Remember:** Balancing three tensions at a triple line gives Young’s law γ<sub>SV</sub> = γ<sub>SL</sub> + γ<sub>LV</sub> cos θ<sub>C</sub> and spreading sign.
 
-*Makes the theorem clean to state or prove.* Rank \#8543. MSC 76T30 (Three or more component flows), 76B45. arXiv physics.flu-dyn, cond-mat.soft. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#2566. MSC 76T30 (Three or more component flows), 76B45. arXiv physics.flu-dyn, cond-mat.soft. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The equilibrium contact angle θ<sub>C</sub> is the tangent angle formed at the three-phase contact line where a liquid-vapor interface meets a solid or third immiscible fluid phase.
 
@@ -3575,7 +3575,7 @@
 
 **Remember:** Forming Sc = ν/D weighs momentum against mass diffusion, immediately fixing species boundary-layer thickness.
 
-*Makes the theorem clean to state or prove.* Rank \#9557. MSC 76T17 (Two gas multicomponent flows), 76R50. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#7545. MSC 76T17 (Two gas multicomponent flows), 76R50. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Schmidt number Sc = ν/D = μ/(ρD) is the dimensionless ratio of kinematic viscosity (momentum diffusivity) to binary molecular mass diffusivity D in a multicomponent fluid.
 
@@ -3593,7 +3593,7 @@
 
 **Remember:** Comparing dynamic pressure ρ v² to capillary pressure σ/L in We = ρ v² L/σ marks the critical breakup threshold.
 
-*Makes the theorem clean to state or prove.* Rank \#9576. MSC 76T10 (Liquid-gas two-phase flows, bubbly flows), 76T06. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#6448. MSC 76T10 (Liquid-gas two-phase flows, bubbly flows), 76T06. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Weber number We = ρ v² L/σ is the dimensionless ratio of fluid inertia to interfacial surface tension for a bubble, droplet, or curved liquid-gas interface of scale L.
 
@@ -3611,7 +3611,7 @@
 
 **Remember:** Comparing thermocapillary advection to thermal diffusion in Ma = −(∂σ/∂T)LΔT/(μα) sets Bénard–Marangoni onset.
 
-*Makes the theorem clean to state or prove.* Rank \#10391. MSC 76T06 (Liquid-liquid two component flows), 76E06. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#7410. MSC 76T06 (Liquid-liquid two component flows), 76E06. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Marangoni number Ma compares the rate of fluid transport driven by surface-tension gradients (thermocapillary or solutocapillary stress) to the diffusive dissipation rate of the temperature or surfactant gradient.
 
@@ -3629,7 +3629,7 @@
 
 **Remember:** Forming Ba = ρ d² λ<sup>1/2</sup> γ̇/μ splits linear viscous grain shear from quadratic Bagnold grain collisions.
 
-*Makes the theorem clean to state or prove.* Rank \#10403. MSC 76T25 (Granular flows), 76T20. arXiv physics.flu-dyn, cond-mat.soft. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#7421. MSC 76T25 (Granular flows), 76T20. arXiv physics.flu-dyn, cond-mat.soft. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Bagnold number Ba = ρ d² λ<sup>1/2</sup> γ̇ / μ is the ratio of inter-grain collisional momentum transfer to interstitial viscous fluid stress in a sheared grain-fluid mixture.
 
@@ -3647,7 +3647,7 @@
 
 **Remember:** Forming Eo = Δρ g L²/σ weighs buoyancy against Laplace pressure, sorting bubbles from spheres to spherical caps.
 
-*Makes the theorem clean to state or prove.* Rank \#11653. MSC 76T10 (Liquid-gas two-phase flows, bubbly flows), 76B45. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#7729. MSC 76T10 (Liquid-gas two-phase flows, bubbly flows), 76B45. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Eötvös number Eo (also called the Bond number Bo) is the dimensionless ratio Δρ g L²/σ of gravitational buoyancy forces to surface-tension forces acting on a bubble or drop of size L.
 
@@ -3665,7 +3665,7 @@
 
 **Remember:** Dividing bed shear stress by submerged grain weight in θ = τ/((ρ<sub>s</sub> − ρ)gD) isolates the onset of particle motion.
 
-*Makes the theorem clean to state or prove.* Rank \#11672. MSC 76T15 (Dusty-gas two-phase flows), 76T25, 92F05. arXiv physics.flu-dyn, physics.geo-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#10522. MSC 76T15 (Dusty-gas two-phase flows), 76T25, 92F05. arXiv physics.flu-dyn, physics.geo-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Shields parameter θ = τ / ((ρ<sub>s</sub> − ρ) g D) normalizes fluid bed shear stress τ by the submerged weight per unit area of a sediment grain of diameter D and density ρ<sub>s</sub>.
 
@@ -3683,7 +3683,7 @@
 
 **Remember:** Bounding disordered hard-sphere volume fraction at φ<sub>m</sub> ≈ 0.64 fixes where suspension viscosity diverges to jamming.
 
-*Makes the theorem clean to state or prove.* Rank \#12047. MSC 76T20 (Suspensions), 76T25. arXiv cond-mat.soft, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#8746. MSC 76T20 (Suspensions), 76T25. arXiv cond-mat.soft, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Random close-packing (RCP) is the maximal volume fraction φ<sub>m</sub> ≈ 0.64 that disordered identical hard spheres can attain without crystallizing into long-range order.
 
@@ -3701,7 +3701,7 @@
 
 **Remember:** Spherical incompressibility fixes u<sub>r</sub> = R²Ṙ/r², collapsing 3D cavitation bubble flow into one ODE for radius R(t).
 
-*Makes the theorem clean to state or prove.* Rank \#13179. MSC 76T10 (Liquid-gas two-phase flows, bubbly flows). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#8677. MSC 76T10 (Liquid-gas two-phase flows, bubbly flows). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Rayleigh–Plesset formulation parametrizes the entire 3D incompressible liquid outside a spherical bubble of radius R(t) by the single radial velocity profile u<sub>r</sub>(r, t) = R(t)² Ṙ(t) / r².
 
@@ -3719,7 +3719,7 @@
 
 **Remember:** Comparing particle lag to flow time via Stk = τ<sub>p</sub> U/L separates streamline tracers from ballistic impacts.
 
-*Makes the theorem clean to state or prove.* Rank \#13378. MSC 76T15 (Dusty-gas two-phase flows), 76T20. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#7807. MSC 76T15 (Dusty-gas two-phase flows), 76T20. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Stokes number Stk = τ<sub>p</sub> U/L is the dimensionless ratio of a suspended particle's viscous momentum relaxation time τ<sub>p</sub> to the characteristic flow advection time L/U.
 
@@ -3737,7 +3737,7 @@
 
 **Remember:** Setting L<sub>D</sub> = NH/f marks where gravity waves balance rotation, fixing cyclone size and coastal trapping.
 
-*Makes the theorem clean to state or prove.* Rank \#4597. MSC 76U60 (Geophysical flows), 76U05, 86A10. arXiv physics.ao-ph, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#4543. MSC 76U60 (Geophysical flows), 76U05, 86A10. arXiv physics.ao-ph, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Rossby radius of deformation is the horizontal length scale L<sub>R</sub> = √(gD)/f (barotropic) or L<sub>D</sub> = NH/(π f<sub>0</sub>) (baroclinic) at which planetary rotation matches gravity-wave buoyancy adjustment.
 
@@ -3755,7 +3755,7 @@
 
 **Remember:** Forming Ek = ν/(ΩL²) confines rotating friction to O(√Ek) Ekman layers whose pumping spins down the interior.
 
-*Makes the theorem clean to state or prove.* Rank \#6464. MSC 76U05 (General theory of rotating fluids), 76D10, 86A04. arXiv physics.flu-dyn, physics.ao-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#4790. MSC 76U05 (General theory of rotating fluids), 76D10, 86A04. arXiv physics.flu-dyn, physics.ao-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Ekman number Ek = ν / (Ω L²) is the dimensionless ratio of viscous forces to Coriolis forces in a fluid rotating at angular rate Ω.
 
@@ -3773,7 +3773,7 @@
 
 **Remember:** Cross-differentiating geostrophic and hydrostatic balances turns horizontal ∇<sub>h</sub> T directly into shear ∂<sub>z</sub> u<sub>g</sub>.
 
-*True by definition.* Rank \#6492. MSC 76U60 (Geophysical flows), 86A10. arXiv physics.ao-ph, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#4415. MSC 76U60 (Geophysical flows), 86A10. arXiv physics.ao-ph, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The thermal wind is the vertical shear of the geostrophic horizontal wind implied when a stratified rotating fluid simultaneously satisfies horizontal geostrophic balance and vertical hydrostatic balance.
 
@@ -3791,7 +3791,7 @@
 
 **Remember:** Ratioing flow time to reaction time in Da = τ<sub>flow</sub>/τ<sub>chem</sub> splits frozen flow (Da ≪ 1) from thin flames (Da ≫ 1).
 
-*Makes the theorem clean to state or prove.* Rank \#4618. MSC 76V05 (Reaction effects in flows), 80A25, 76K05. arXiv physics.flu-dyn, physics.chem-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#3674. MSC 76V05 (Reaction effects in flows), 80A25, 76K05. arXiv physics.flu-dyn, physics.chem-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Damköhler number Da = τ<sub>flow</sub> / τ<sub>chem</sub> is the dimensionless ratio of the characteristic convective or diffusive flow timescale to the chemical reaction timescale.
 
@@ -3809,7 +3809,7 @@
 
 **Remember:** Forming Le = α/D compares heat to mass diffusion, predicting cellular flames (Le &lt; 1) or pulsations (Le &gt; 1).
 
-*Makes the theorem clean to state or prove.* Rank \#7457. MSC 76V05 (Reaction effects in flows), 80A25. arXiv physics.flu-dyn, physics.chem-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#4914. MSC 76V05 (Reaction effects in flows), 80A25. arXiv physics.flu-dyn, physics.chem-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Lewis number Le = α/D is the dimensionless ratio of thermal diffusivity α to limiting-reactant mass diffusivity D in a reactive flow.
 
@@ -3827,7 +3827,7 @@
 
 **Remember:** Comparing flame time to Kolmogorov eddy time in Ka = t<sub>F</sub>/t\_η = (δ<sub>L</sub>/η)² marks when eddies penetrate the flame.
 
-*Makes the theorem clean to state or prove.* Rank \#11121. MSC 76V05 (Reaction effects in flows), 76F65. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#8856. MSC 76V05 (Reaction effects in flows), 76F65. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Karlovitz number Ka = t<sub>F</sub> / t\_η = (δ<sub>L</sub> / η)² is the dimensionless ratio of the laminar chemical flame timescale to the smallest turbulent Kolmogorov eddy turnover time.
 
@@ -3845,7 +3845,7 @@
 
 **Remember:** Writing J × B as ∇·(B⊗B/μ<sub>0</sub> − (B²/2μ<sub>0</sub>)I) splits Lorentz force into isotropic pressure and field-line tension.
 
-*Makes the theorem clean to state or prove.* Rank \#4001. MSC 76W05 (Magnetohydrodynamics and electrohydrodynamics), 78A25. arXiv physics.flu-dyn, physics.plasm-ph. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#4099. MSC 76W05 (Magnetohydrodynamics and electrohydrodynamics), 78A25. arXiv physics.flu-dyn, physics.plasm-ph. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Maxwell stress tensor σ<sub>ij</sub> = ε<sub>0</sub> E<sub>i</sub> E<sub>j</sub> + (1/μ<sub>0</sub>) B<sub>i</sub> B<sub>j</sub> − (½ ε<sub>0</sub> E² + B²/(2μ<sub>0</sub>)) δ<sub>ij</sub> expresses electromagnetic body forces as the divergence of a symmetric second-order stress tensor.
 
@@ -3863,7 +3863,7 @@
 
 **Remember:** Forming Ha = BL√(σ/μ) compares Lorentz drag to viscosity, flattening duct flow with O(1/Ha) wall layers.
 
-*Makes the theorem clean to state or prove.* Rank \#7482. MSC 76W05 (Magnetohydrodynamics and electrohydrodynamics), 76D10. arXiv physics.flu-dyn, physics.plasm-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#5969. MSC 76W05 (Magnetohydrodynamics and electrohydrodynamics), 76D10. arXiv physics.flu-dyn, physics.plasm-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Hartmann number Ha = B L √(σ/μ) is the dimensionless square root of the ratio of electromagnetic Lorentz drag to viscous forces in an electrically conducting fluid of conductivity σ.
 
@@ -3881,7 +3881,7 @@
 
 **Remember:** In the ideal Rm → ∞ limit, ∂<sub>t</sub> B = ∇ × (u × B) locks magnetic flux through every moving fluid loop.
 
-*Makes the theorem clean to state or prove.* Rank \#8563. MSC 76W05 (Magnetohydrodynamics and electrohydrodynamics). arXiv physics.flu-dyn, physics.plasm-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#7933. MSC 76W05 (Magnetohydrodynamics and electrohydrodynamics). arXiv physics.flu-dyn, physics.plasm-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The magnetic Reynolds number Rm = UL/η compares magnetic advection to resistive diffusion η, and ideal MHD is the Rm → ∞ limit governed by the induction equation ∂<sub>t</sub> B = ∇ × (u × B).
 
@@ -3899,7 +3899,7 @@
 
 **Remember:** Forming β = 2μ<sub>0</sub> p/B² compares gas to magnetic pressure, reducing low-β equilibria to force-free J × B = 0.
 
-*Makes the theorem clean to state or prove.* Rank \#8583. MSC 76W05 (Magnetohydrodynamics and electrohydrodynamics), 76X05. arXiv physics.plasm-ph, astro-ph.SR. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#7455. MSC 76W05 (Magnetohydrodynamics and electrohydrodynamics), 76X05. arXiv physics.plasm-ph, astro-ph.SR. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Plasma beta β = p / (B²/(2μ<sub>0</sub>)) is the dimensionless ratio of thermal gas pressure to magnetic pressure in a magnetized conducting fluid.
 
@@ -3917,7 +3917,7 @@
 
 **Remember:** Confining electric forcing to a thin Debye double layer creates uniform Helmholtz–Smoluchowski plug flow.
 
-*Makes the theorem clean to state or prove.* Rank \#11144. MSC 76W05 (Magnetohydrodynamics and electrohydrodynamics), 76D07. arXiv physics.flu-dyn, cond-mat.soft. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#6051. MSC 76W05 (Magnetohydrodynamics and electrohydrodynamics), 76D07. arXiv physics.flu-dyn, cond-mat.soft. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Electro-osmotic flow is the motion of an electrolyte induced by an applied tangential electric field acting on the net counter-ion charge inside the thin electrical double layer at a charged wall.
 
@@ -3935,7 +3935,7 @@
 
 **Remember:** Balancing electron inertia and Poisson’s field fixes ω<sub>pe</sub> = √(n<sub>e</sub> e²/(ε<sub>0</sub> m<sub>e</sub>)), reflecting waves with ω &lt; ω<sub>pe</sub>.
 
-*Makes the theorem clean to state or prove.* Rank \#4022. MSC 76X05 (Ionized gas flow in electromagnetic fields; plasmic flow), 78A40. arXiv physics.plasm-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#4192. MSC 76X05 (Ionized gas flow in electromagnetic fields; plasmic flow), 78A40. arXiv physics.plasm-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The electron plasma frequency ω<sub>pe</sub> = √(n<sub>e</sub> e² / (ε<sub>0</sub> m<sub>e</sub>)) is the natural electrostatic oscillation frequency of displaced electrons restoring quasi-neutrality against a stationary ion background.
 
@@ -3953,7 +3953,7 @@
 
 **Remember:** Averaging Lorentz orbits over one Larmor period collapses gyration into smooth E × B and gradient-B drifts.
 
-*Makes the theorem clean to state or prove.* Rank \#5566. MSC 76X05 (Ionized gas flow in electromagnetic fields; plasmic flow), 70H05. arXiv physics.plasm-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#3739. MSC 76X05 (Ionized gas flow in electromagnetic fields; plasmic flow), 70H05. arXiv physics.plasm-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The guiding center is the instantaneous center of a charged particle's fast circular gyromotion around a magnetic field line, evolving smoothly on timescales much longer than the cyclotron period.
 
@@ -3971,7 +3971,7 @@
 
 **Remember:** Pairing massless Boltzmann electrons with fluid ions yields plasma sound waves moving at c<sub>s</sub> = √(k<sub>B</sub> T<sub>e</sub>/m<sub>i</sub>).
 
-*Makes the theorem clean to state or prove.* Rank \#9594. MSC 76X05 (Ionized gas flow in electromagnetic fields; plasmic flow), 76Q05. arXiv physics.plasm-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#7831. MSC 76X05 (Ionized gas flow in electromagnetic fields; plasmic flow), 76Q05. arXiv physics.plasm-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** An ion acoustic wave is a low-frequency longitudinal plasma oscillation in which thermal electron pressure supplies the restoring force via electric fields while heavy ions supply the inertia.
 
@@ -3989,7 +3989,7 @@
 
 **Remember:** Requiring Λ = 4π n<sub>e</sub> λ<sub>D</sub>³ ≫ 1 makes collective fields overwhelm collisions, justifying Vlasov and fluid models.
 
-*Makes the theorem clean to state or prove.* Rank \#10416. MSC 76X05 (Ionized gas flow in electromagnetic fields; plasmic flow), 82D10. arXiv physics.plasm-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#8395. MSC 76X05 (Ionized gas flow in electromagnetic fields; plasmic flow), 82D10. arXiv physics.plasm-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The plasma parameter Λ = 4π n<sub>e</sub> λ<sub>D</sub>³ (three times the number of electrons inside a Debye sphere) is the dimensionless ratio of thermal kinetic energy to mean interparticle Coulomb potential energy, raised to the 3/2 power.
 
@@ -4007,7 +4007,7 @@
 
 **Remember:** Debye length λ<sub>D</sub> = √(ε₀k<sub>B</sub> T/(ne²)) screens point charges exponentially, justifying quasi-neutral flow for L ≫ λ<sub>D</sub>.
 
-*Makes the theorem clean to state or prove.* Rank \#11166. MSC 76X05 (Ionized gas flow in electromagnetic fields; plasmic flow). arXiv physics.plasm-ph, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#7580. MSC 76X05 (Ionized gas flow in electromagnetic fields; plasmic flow). arXiv physics.plasm-ph, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In a plasma of number density n, charge q, and temperature T, the Debye length λ<sub>D</sub> = √(ε₀ k<sub>B</sub> T / (n q²)) is the characteristic distance over which mobile charges screen a static electric potential.
 
@@ -4025,7 +4025,7 @@
 
 **Remember:** Splitting helium II into zero-entropy inviscid ρ<sub>s</sub> and viscous normal ρ<sub>n</sub> predicts fountain flow and counterflow.
 
-*Makes the theorem clean to state or prove.* Rank \#4645. MSC 76Y05 (Quantum hydrodynamics and relativistic hydrodynamics), 82D50. arXiv cond-mat.quant-gas, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#5489. MSC 76Y05 (Quantum hydrodynamics and relativistic hydrodynamics), 82D50. arXiv cond-mat.quant-gas, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Tisza–Landau two-fluid model decomposes a superfluid below its lambda transition into two interpenetrating velocity fields: an irrotational zero-entropy superfluid component ρ<sub>s</sub> and a viscous entropy-carrying normal component ρ<sub>n</sub>.
 
@@ -4043,7 +4043,7 @@
 
 **Remember:** Comoving density and isotropic pressure alone fix covariant perfect-fluid stress T<sup>μν</sup> = (ε+p)u<sup>μ</sup> u<sup>ν</sup> + p g<sup>μν</sup>.
 
-*True by definition.* Rank \#6513. MSC 76Y05 (Quantum hydrodynamics and relativistic hydrodynamics), 83C55. arXiv gr-qc, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1992. MSC 76Y05 (Quantum hydrodynamics and relativistic hydrodynamics), 83C55. arXiv gr-qc, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A relativistic perfect fluid is a continuum completely characterized in its local rest frame by scalar energy density ε (or mass density ρ) and isotropic pressure p, with zero shear stress and heat flux.
 
@@ -4061,7 +4061,7 @@
 
 **Remember:** Time-reversibility of inertia-free Stokes flow forces any reciprocal stroke to produce zero net swimming.
 
-*Rules out counterexamples.* Rank \#2197. MSC 76Z10 (Biopropulsion in water and in air), 76D07, 92C10. arXiv physics.flu-dyn, physics.bio-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#3596. MSC 76Z10 (Biopropulsion in water and in air), 76D07, 92C10. arXiv physics.flu-dyn, physics.bio-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A reciprocal swimming stroke is a periodic sequence of body shapes that retraces the exact same geometric path in reverse during the second half of the cycle (such as a one-hinge scallop).
 
@@ -4079,7 +4079,7 @@
 
 **Remember:** Minimizing Poiseuille power (\~ r<sup>−4</sup>) plus volume cost (\~ r²) forces arterial junctions to obey r<sub>0</sub>³ = r<sub>1</sub>³ + r<sub>2</sub>³.
 
-*Makes the theorem clean to state or prove.* Rank \#6540. MSC 76Z05 (Physiological flows), 92C35. arXiv physics.bio-ph, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#6415. MSC 76Z05 (Physiological flows), 92C35. arXiv physics.bio-ph, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Murray's law is the vascular branching relation r<sub>0</sub>³ = r<sub>1</sub>³ + r<sub>2</sub>³ connecting a parent vessel radius r<sub>0</sub> to its daughter radii r<sub>1</sub>, r<sub>2</sub> in an energy-optimal laminar transport network.
 
@@ -4097,7 +4097,7 @@
 
 **Remember:** Forming St = fA/U measures wake vortex spacing, collapsing efficient animal cruise into 0.2 &lt; St &lt; 0.4.
 
-*Makes the theorem clean to state or prove.* Rank \#7508. MSC 76Z10 (Biopropulsion in water and in air), 76B47, 92C10. arXiv physics.flu-dyn, physics.bio-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#4582. MSC 76Z10 (Biopropulsion in water and in air), 76B47, 92C10. arXiv physics.flu-dyn, physics.bio-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For flapping wings and undulating tails, the Strouhal number St = f A / U is the dimensionless ratio of stroke frequency f times peak-to-peak excursion amplitude A to forward cruising speed U.
 
@@ -4115,7 +4115,7 @@
 
 **Remember:** Coupling 1D blood momentum to elastic hoop compliance yields arterial pulse waves at speed c = √(Eh/(2ρr)).
 
-*Makes the theorem clean to state or prove.* Rank \#7535. MSC 76Z05 (Physiological flows), 74F10. arXiv physics.bio-ph, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#6946. MSC 76Z05 (Physiological flows), 74F10. arXiv physics.bio-ph, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Moens–Korteweg equation c = √(E h / (2 ρ r)) gives the inviscid pulse-wave speed in a fluid-filled thin-walled elastic artery of radius r, wall thickness h, and incremental Young's modulus E.
 
@@ -4133,7 +4133,7 @@
 
 **Remember:** Modeling wings or fins as a thin thrust disk bounds hover power P ≥ √(T³/(2ρA)) from momentum balance alone.
 
-*Makes the theorem clean to state or prove.* Rank \#8603. MSC 76Z10 (Biopropulsion in water and in air), 76B99. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#7560. MSC 76Z10 (Biopropulsion in water and in air), 76B99. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Rankine–Froude actuator-disk momentum theory idealizes a hovering wing, fin, or rotor as an infinitely thin permeable disk of area A imparting a uniform pressure jump and axial jet acceleration to an inviscid streamtube.
 
@@ -4151,7 +4151,7 @@
 
 **Remember:** Lumping aortic compliance C and arteriolar resistance R turns diastolic arterial pressure into e<sup>−t/(RC)</sup> decay.
 
-*Makes the theorem clean to state or prove.* Rank \#10432. MSC 76Z05 (Physiological flows), 92C35. arXiv physics.bio-ph, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#6328. MSC 76Z05 (Physiological flows), 92C35. arXiv physics.bio-ph, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Windkessel model lumps the entire arterial tree into an elastic storage capacitor (aortic compliance C = dV/dP) discharging through a peripheral hydraulic resistor R.
 
@@ -4169,7 +4169,7 @@
 
 **Remember:** Forming k = ωb/V compares wingbeat rate to transit speed, marking when shed wake memory dominates lift.
 
-*Makes the theorem clean to state or prove.* Rank \#11187. MSC 76Z10 (Biopropulsion in water and in air), 76G25. arXiv physics.flu-dyn, physics.bio-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#11164. MSC 76Z10 (Biopropulsion in water and in air), 76G25. arXiv physics.flu-dyn, physics.bio-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The reduced frequency k = ω b / V (with angular frequency ω, airfoil semi-chord b, and forward speed V) is the dimensionless measure of unsteadiness in oscillating airfoils and biological flapping flight.
 
@@ -4187,7 +4187,7 @@
 
 **Remember:** Placing Stokeslets along a filament centerline yields twice the normal drag as tangential, enabling swimming.
 
-*Makes the theorem clean to state or prove.* Rank \#13230. MSC 76Z10 (Biopropulsion in water and in air), 76D07. arXiv physics.flu-dyn, physics.bio-ph. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#11532. MSC 76Z10 (Biopropulsion in water and in air), 76D07. arXiv physics.flu-dyn, physics.bio-ph. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Slender-body theory approximates the creeping Stokes flow around a thin filament of radius a ≪ ℓ by a line distribution of point-force Stokeslets f(s) placed along its centerline.
 
@@ -4205,7 +4205,7 @@
 
 **Remember:** Grouping vessel radius and pulse frequency as α = R√(ω/ν) classifies pulsatile blood flow from parabolic to plug.
 
-*Makes the theorem clean to state or prove.* Rank \#13380. MSC 76Z05 (Physiological flows). arXiv physics.flu-dyn, physics.bio-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#8085. MSC 76Z05 (Physiological flows). arXiv physics.flu-dyn, physics.bio-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Womersley number α = R√(ω/ν) is the dimensionless ratio of transient pulsatile inertia to viscous diffusion across a vessel of radius R driven at angular frequency ω.
 
@@ -4223,7 +4223,7 @@
 
 **Remember:** Replacing unit vector n by traceless symmetric Q = S(n⊗n − I/3) removes ±n discontinuities and models biaxial cores.
 
-*Rules out counterexamples.* Rank \#7736. MSC 76A15 (Liquid crystals), 35Q35. arXiv cond-mat.soft, math.AP. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Rules out counterexamples.* Rank \#10379. MSC 76A15 (Liquid crystals), 35Q35. arXiv cond-mat.soft, math.AP. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Landau–de Gennes order parameter Q(x, t) is a symmetric, traceless 3×3 tensor encoding the second moment of the local molecular orientation distribution, vanishing in the isotropic phase and taking the form S(n⊗n − I/3) in uniaxial nematics.
 
@@ -4241,7 +4241,7 @@
 
 **Remember:** Dropping O(ε²) terms in thin-film aspect ratio reduces free-surface Navier–Stokes to ∂h/∂t + ∇·(h³∇Δh) = 0.
 
-*Makes the theorem clean to state or prove.* Rank \#7760. MSC 76A20 (Thin fluid films), 35K55. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#10651. MSC 76A20 (Thin fluid films), 35K55. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The thin-film equation is the degenerate fourth-order parabolic PDE for the thickness h(x, t) of a viscous liquid film on a substrate, obtained by retaining only leading terms in the small film aspect ratio ε ≪ 1 under surface-tension pressure p ≈ −γ Δh.
 
@@ -4259,7 +4259,7 @@
 
 **Remember:** Splitting stress into solvent 2η<sub>s</sub> D plus upper-convected polymer τ gives an objective, closed viscoelastic PDE.
 
-*Makes the theorem clean to state or prove.* Rank \#8811. MSC 76A10 (Viscoelastic fluids), 35Q35. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#11650. MSC 76A10 (Viscoelastic fluids), 35Q35. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Oldroyd-B constitutive model splits total deviatoric stress into a Newtonian solvent part and a polymeric stress, T = 2η<sub>s</sub> D + τ, where τ obeys τ + λ<sub>1</sub> τ∇ = 2η<sub>p</sub> D with upper-convected derivative τ∇.
 
@@ -4277,7 +4277,7 @@
 
 **Remember:** Requiring nonnegative local entropy production forces viscosities and thermal conductivities to be positive.
 
-*Rules out counterexamples.* Rank \#9767. MSC 76A02 (Foundations of fluid mechanics), 80A17. arXiv physics.flu-dyn, math-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#7862. MSC 76A02 (Foundations of fluid mechanics), 80A17. arXiv physics.flu-dyn, math-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Clausius–Duhem inequality states that at every point of a continuum the local rate of entropy production minus entropy supply and heat-flux divergence is nonnegative for every admissible process.
 
@@ -4295,7 +4295,7 @@
 
 **Remember:** Defining Π(h) = −∂G/∂h adds van der Waals forces straight into thin-film pressure, predicting spinodal film rupture.
 
-*Makes the theorem clean to state or prove.* Rank \#12132. MSC 76A20 (Thin fluid films), 76D45. arXiv physics.flu-dyn, cond-mat.soft. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#10668. MSC 76A20 (Thin fluid films), 76D45. arXiv physics.flu-dyn, cond-mat.soft. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Disjoining pressure Π(h) is the excess normal pressure in a thin fluid film relative to the bulk phase, equal to minus the derivative of the interfacial Gibbs energy per unit area with respect to film thickness h.
 
@@ -4313,7 +4313,7 @@
 
 **Remember:** Matching amplitude ε \~ (h/λ)² in a moving frame turns shallow water into u<sub>t</sub> + 6uu<sub>x</sub> + u<sub>xxx</sub> = 0 with elastic solitons.
 
-*Makes the theorem clean to state or prove.* Rank \#1070. MSC 76B25 (Solitary waves for incompressible inviscid fluids), 35Q53. arXiv physics.flu-dyn, nlin.SI. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#3159. MSC 76B25 (Solitary waves for incompressible inviscid fluids), 35Q53. arXiv physics.flu-dyn, nlin.SI. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Korteweg–de Vries (KdV) equation u<sub>t</sub> + 6uu<sub>x</sub> + u<sub>xxx</sub> = 0 is the asymptotic unidirectional shallow-water PDE obtained when weak nonlinearity balances weak frequency dispersion in a frame moving at speed √(gh).
 
@@ -4331,7 +4331,7 @@
 
 **Remember:** Integrating H = ∫ u·ω dV turns knottedness of vortex tubes into an exact 3D Euler invariant.
 
-*True by definition.* Rank \#4845. MSC 76B47 (Vortex flows for incompressible inviscid fluids), 57K10. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5831. MSC 76B47 (Vortex flows for incompressible inviscid fluids), 57K10. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The hydrodynamical helicity of a fluid domain V bounded by a vortex surface (n·ω = 0) is the volume integral H = ∫<sub>V</sub> u·ω dV of velocity dotted with vorticity.
 
@@ -4349,7 +4349,7 @@
 
 **Remember:** Expanding permanent periodic water waves in steepness ka yields c = √(g/k)(1 + ½(ka)²) and sharper crests than troughs.
 
-*Makes the theorem clean to state or prove.* Rank \#7782. MSC 76B15 (Water waves, gravity waves; dispersion and scattering, nonlinear interaction). arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#10925. MSC 76B15 (Water waves, gravity waves; dispersion and scattering, nonlinear interaction). arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A Stokes wave is a permanent-form nonlinear periodic surface gravity wave on constant-depth inviscid fluid constructed by expanding surface height, velocity potential, and phase speed in powers of wave steepness ka.
 
@@ -4367,7 +4367,7 @@
 
 **Remember:** Applying d to ∂ν/∂t + L<sub>u</sub> ν = db kills exact db since d² = 0, proving the flow carries dν unchanged.
 
-*True by definition.* Rank \#8833. MSC 76B47 (Vortex flows for incompressible inviscid fluids). arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#9860. MSC 76B47 (Vortex flows for incompressible inviscid fluids). arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The vorticity two-form is the exterior derivative dν of the velocity one-form ν. The integral of ν along a curve is the circulation of the velocity along that curve.
 
@@ -4385,7 +4385,7 @@
 
 **Remember:** Keeping O(h²/λ²) vertical velocity curvature adds bidirectional dispersion to shallow water, predicting wave solitons.
 
-*Makes the theorem clean to state or prove.* Rank \#8854. MSC 76B15 (Water waves, gravity waves; dispersion and scattering, nonlinear interaction), 76B25. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#10489. MSC 76B15 (Water waves, gravity waves; dispersion and scattering, nonlinear interaction), 76B25. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Boussinesq approximation for water waves expands vertical velocity polynomially in depth to retain leading-order non-hydrostatic pressure dispersion alongside weak nonlinearity for long surface waves.
 
@@ -4403,7 +4403,7 @@
 
 **Remember:** Mapping surface potential ψ to normal velocity G(η)ψ eliminates the bulk fluid and makes water waves Hamiltonian.
 
-*True by definition.* Rank \#12143. MSC 76B15 (Water waves, gravity waves; dispersion and scattering, nonlinear interaction). arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#13177. MSC 76B15 (Water waves, gravity waves; dispersion and scattering, nonlinear interaction). arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For an irrotational fluid bounded above by a free surface z = η(x, t), the Dirichlet–Neumann (Poincaré–Steklov) operator G(η) maps the surface velocity potential ψ to the scaled normal derivative of its harmonic extension into the fluid.
 
@@ -4421,7 +4421,7 @@
 
 **Remember:** Harmonic fields have zero curl and divergence, isolating the exact ambiguity in recovering flow from vorticity.
 
-*Makes the theorem clean to state or prove.* Rank \#12154. MSC 76B47 (Vortex flows for incompressible inviscid fluids), 58A14. arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#11334. MSC 76B47 (Vortex flows for incompressible inviscid fluids), 58A14. arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** On a compact oriented Riemannian surface without boundary, a smooth tangent field is harmonic if its divergence and curl both vanish. These are exactly the fields that can be added to a velocity without changing its divergence or its vorticity.
 
@@ -4439,7 +4439,7 @@
 
 **Remember:** Defining vorticity by ∫ u·curl φ dV turns tangential velocity jumps across a sheet into density n × \[u\].
 
-*True by definition.* Rank \#12820. MSC 76B47 (Vortex flows for incompressible inviscid fluids). arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#13134. MSC 76B47 (Vortex flows for incompressible inviscid fluids). arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The distributional vorticity ω of a locally integrable velocity u is its curl taken against test fields. That is, ⟨ω,φ⟩ = ∫u·curl φ dV for every smooth compactly supported field φ. Unlike the pointwise curl, it keeps the boundary terms that integration by parts produces where u jumps.
 
@@ -4455,7 +4455,7 @@
 
 **Remember:** Dividing wave energy by intrinsic frequency cancels current-exchange terms, restoring a conservation law.
 
-*Makes the theorem clean to state or prove.* Rank \#12958. MSC 76B15 (Water waves, gravity waves; dispersion and scattering, nonlinear interaction). arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#11297. MSC 76B15 (Water waves, gravity waves; dispersion and scattering, nonlinear interaction). arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Wave action density is wave energy density divided by the intrinsic angular frequency. The intrinsic frequency is the frequency seen by an observer moving with the local mean current.
 
@@ -4473,7 +4473,7 @@
 
 **Remember:** Scaling pulled-back velocity by det(DF)·DF⁻¹ preserves surface fluxes, carrying ∇·u = 0 to flat coordinates.
 
-*True by definition.* Rank \#13150. MSC 76B15 (Water waves, gravity waves; dispersion and scattering, nonlinear interaction). arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#12171. MSC 76B15 (Water waves, gravity waves; dispersion and scattering, nonlinear interaction). arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Let F be a smooth coordinate change from a flat reference region to the fluid region, with det DF &gt; 0. The Piola transform of a fluid velocity u is the reference field det DF(X) · DF(X)⁻¹ u(F(X)). Its flux through each reference surface equals the flux of u through the image surface (our own).
 
@@ -4491,7 +4491,7 @@
 
 **Remember:** Projecting orthogonally onto divergence-free fields kills ∇p, turning Navier–Stokes into an evolution for u.
 
-*True by definition.* Rank \#1911. MSC 76D05 (Navier-Stokes equations for incompressible viscous fluids), 35Q30, 42B15. arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#2690. MSC 76D05 (Navier-Stokes equations for incompressible viscous fluids), 35Q30, 42B15. arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Leray (Helmholtz–Leray) projection P maps any L² vector field u onto its divergence-free component v in the orthogonal splitting u = v + ∇q, given on ℝⁿ by P(u) = u − ∇Δ⁻¹(∇·u).
 
@@ -4509,7 +4509,7 @@
 
 **Remember:** Pairing any two Stokes flows via ∫ u·(σ′·n) dS = ∫ u′·(σ·n) dS computes drag and swimming speed directly.
 
-*True by definition.* Rank \#3494. MSC 76D07 (Stokes and related (Oseen, etc.) flows). arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#2819. MSC 76D07 (Stokes and related (Oseen, etc.) flows). arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The Lorentz reciprocal theorem is the symmetry identity ∫<sub>S</sub> u·(σ′·n) dS = ∫<sub>S</sub> u′·(σ·n) dS relating any two divergence-free solutions (u, σ) and (u′, σ′) of the homogeneous Stokes equations in the same domain.
 
@@ -4527,7 +4527,7 @@
 
 **Remember:** The point-force Green's tensor J(r) = (I/r + rr/r³)/(8πμ) solves arbitrary creeping flows via boundary integrals.
 
-*True by definition.* Rank \#4871. MSC 76D07 (Stokes and related (Oseen, etc.) flows), 35A08. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#8565. MSC 76D07 (Stokes and related (Oseen, etc.) flows), 35A08. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Oseen tensor J(r) = (1/(8πμ))(I/\|r\| + rr/\|r\|³) is the fundamental Green's function of the 3D incompressible Stokes equations, giving the Stokeslet velocity field F·J(r) driven by a point force F at the origin.
 
@@ -4545,7 +4545,7 @@
 
 **Remember:** Retaining uniform far-field advection ρ(U·∇)u cures the logarithmic infinity blocking 2D Stokes flow past a cylinder.
 
-*Rules out counterexamples.* Rank \#5775. MSC 76D07 (Stokes and related (Oseen, etc.) flows), 76M45. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Rules out counterexamples.* Rank \#7782. MSC 76D07 (Stokes and related (Oseen, etc.) flows), 76M45. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Oseen equations replace zero inertia in Stokes flow by the linearized uniform-stream advection term ρ(U·∇)u = −∇p + μΔu, retaining convection where far-field inertial and viscous forces become comparable.
 
@@ -4563,7 +4563,7 @@
 
 **Remember:** Concentrating domain perturbations onto normal boundary shifts yields Pironneau's shape gradient for minimum viscous drag.
 
-*Makes the theorem clean to state or prove.* Rank \#5796. MSC 76D55 (Flow control and optimization for incompressible viscous fluids), 49Q10. arXiv math.OC, physics.flu-dyn. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#6315. MSC 76D55 (Flow control and optimization for incompressible viscous fluids), 49Q10. arXiv math.OC, physics.flu-dyn. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Shape optimization for viscous flow minimizes a hydrodynamic cost functional (such as energy dissipation or drag) over admissible body domains Ω subject to the Stokes or Navier–Stokes PDE constraints.
 
@@ -4581,7 +4581,7 @@
 
 **Remember:** Superposing axisymmetric stagnation strain (−αr/2, 0, αz) onto a swirl tube locks vorticity into a steady Gaussian core.
 
-*Makes the theorem clean to state or prove.* Rank \#6730. MSC 76D17 (Viscous vortex flows), 76D05. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#8986. MSC 76D17 (Viscous vortex flows), 76D05. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Burgers (Burgers–Rott) vortex is an exact steady 3D Navier–Stokes solution combining axisymmetric straining flow u<sub>r</sub> = −αr/2, u<sub>z</sub> = αz with an azimuthal swirl whose Gaussian vorticity core has fixed width √(2ν/α).
 
@@ -4599,7 +4599,7 @@
 
 **Remember:** Defining Stokes operator A by ⟨Au, v⟩ = ∫ ∇u:∇v on solenoidal H¹₀ fields makes A⁻¹ compact and self-adjoint.
 
-*True by definition.* Rank \#7805. MSC 76D07 (Stokes and related (Oseen, etc.) flows), 35P05, 35Q30. arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#8988. MSC 76D07 (Stokes and related (Oseen, etc.) flows), 35P05, 35Q30. arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** On a bounded domain, let V be the divergence-free fields in H¹₀, the space of fields with square-integrable gradient and zero boundary values. Let H be the closure of V in L², the square-integrable fields. The Stokes operator A on H is defined by its energy form: ⟨Au, v⟩ = ∫∇u : ∇v for all v in V.
 
@@ -4615,7 +4615,7 @@
 
 **Remember:** Integrating squared vorticity E = ½∫\|ω\|² gives a non-increasing H¹ bound in 2D, blocking finite-time blow-up.
 
-*Makes the theorem clean to state or prove.* Rank \#7826. MSC 76D05 (Navier-Stokes equations for incompressible viscous fluids), 76B03. arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#8704. MSC 76D05 (Navier-Stokes equations for incompressible viscous fluids), 76B03. arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The enstrophy of an incompressible velocity field u is half the integrated squared vorticity, ℰ = ½∫\|∇ × u\|² dV, which equals the squared H¹ seminorm ½∫\|∇u\|² dV on periodic or whole-space domains.
 
@@ -4633,7 +4633,7 @@
 
 **Remember:** Enforcing u \~ 1/r scaling with conserved momentum flux solves 3D Navier–Stokes in closed form for a round jet.
 
-*Makes the theorem clean to state or prove.* Rank \#8869. MSC 76D25 (Wakes and jets), 76D05. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#11236. MSC 76D25 (Wakes and jets), 76D05. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Landau–Squire jet is the exact axisymmetric, scale-invariant (−1)-homogeneous solution of the steady 3D incompressible Navier–Stokes equations describing a submerged round jet issuing from a point source of momentum F.
 
@@ -4651,7 +4651,7 @@
 
 **Remember:** Stokes flow minimizes strictly convex viscous dissipation among matching solenoidal fields, forcing uniqueness.
 
-*True by definition.* Rank \#9788. MSC 76D07 (Stokes and related (Oseen, etc.) flows), 76M30. arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#6994. MSC 76D07 (Stokes and related (Oseen, etc.) flows), 76M30. arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Viscous dissipation of a velocity field is the integral of the squared symmetric part of its gradient, times a constant positive viscosity. For steady flow without body force, a Stokes velocity is a divergence-free field that minimizes dissipation among divergence-free fields with the same boundary values.
 
@@ -4667,7 +4667,7 @@
 
 **Remember:** Parabolic far-wake similarity solves viscous trailing-vortex decay and predicts an axial jet driven by core suction.
 
-*Makes the theorem clean to state or prove.* Rank \#11314. MSC 76D17 (Viscous vortex flows), 76D25. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#12060. MSC 76D17 (Viscous vortex flows), 76D25. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Batchelor (q-vortex) trailing vortex is the far-field axisymmetric viscous similarity solution coupling a Lamb–Oseen swirling core to an axial velocity deficit driven by radial pressure drop.
 
@@ -4685,7 +4685,7 @@
 
 **Remember:** Normal-mode Fourier ansatz reduces 3D viscous parallel shear stability to one fourth-order eigenvalue ODE.
 
-*Makes the theorem clean to state or prove.* Rank \#2386. MSC 76E05 (Parallel shear flows in hydrodynamic stability), 37L15. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#4179. MSC 76E05 (Parallel shear flows in hydrodynamic stability), 37L15. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Orr–Sommerfeld equation is the fourth-order linear ordinary differential eigenvalue equation (U − c)(φ″ − α²φ) − U″φ = (1/(iαRe))(φ″″ − 2α²φ″ + α⁴φ) governing 2D infinitesimal streamfunction modes exp(iα(x − ct))φ(y) on a parallel base shear U(y).
 
@@ -4703,7 +4703,7 @@
 
 **Remember:** Sloping density surfaces across pressure surfaces store available potential energy released as mid-latitude cyclones.
 
-*Makes the theorem clean to state or prove.* Rank \#2899. MSC 76E20 (Stability and instability of geophysical and astrophysical flows), 86A10. arXiv physics.ao-ph, physics.flu-dyn. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#6875. MSC 76E20 (Stability and instability of geophysical and astrophysical flows), 86A10. arXiv physics.ao-ph, physics.flu-dyn. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Baroclinic instability is the geophysical fluid instability of a rotating, stratified zonal flow in thermal-wind balance whose surfaces of constant density (isopycnals) intersect surfaces of constant pressure (isobars).
 
@@ -4721,7 +4721,7 @@
 
 **Remember:** Reducing near-critical flow to dA/dt = σA − l\|A\|²A lets Re(l) decide gentle saturation versus subcritical jump.
 
-*Makes the theorem clean to state or prove.* Rank \#3520. MSC 76E30 (Nonlinear effects in hydrodynamic stability), 37G15. arXiv physics.flu-dyn, nlin.PS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#7722. MSC 76E30 (Nonlinear effects in hydrodynamic stability), 37G15. arXiv physics.flu-dyn, nlin.PS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Stuart–Landau equation dA/dt = σA − (l/2) A\|A\|² is the universal weakly nonlinear normal-form ODE governing the complex amplitude A(t) of a single unstable hydrodynamic mode just beyond linear criticality.
 
@@ -4739,7 +4739,7 @@
 
 **Remember:** Adding N²/(U − c)² to Rayleigh's ODE unifies internal gravity waves and Kelvin–Helmholtz shear instability in one equation.
 
-*Makes the theorem clean to state or prove.* Rank \#4197. MSC 76E20 (Stability and instability of geophysical and astrophysical flows), 76E05. arXiv physics.flu-dyn, physics.ao-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#7688. MSC 76E20 (Stability and instability of geophysical and astrophysical flows), 76E05. arXiv physics.flu-dyn, physics.ao-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Taylor–Goldstein equation φ″ + \[N²/(U − c)² − U″/(U − c) − k²\]φ = 0 is the linear 2D normal-mode ODE for inviscid Boussinesq disturbances on a stratified parallel shear flow U(z) with buoyancy frequency N(z).
 
@@ -4757,7 +4757,7 @@
 
 **Remember:** Multiple-scale envelope expansion collapses weakly nonlinear dispersive waves into integrable iA<sub>t</sub> + αA<sub>xx</sub> + β\|A\|²A = 0.
 
-*Makes the theorem clean to state or prove.* Rank \#4217. MSC 76E30 (Nonlinear effects in hydrodynamic stability), 35Q55. arXiv physics.flu-dyn, nlin.SI. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#3410. MSC 76E30 (Nonlinear effects in hydrodynamic stability), 35Q55. arXiv physics.flu-dyn, nlin.SI. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The one-dimensional cubic nonlinear Schrödinger equation (NLSE) i ∂A/∂t + α ∂²A/∂x² + β \|A\|² A = 0 governs the slow space-time evolution of the complex amplitude envelope A of a quasi-monochromatic dispersive wave packet.
 
@@ -4775,7 +4775,7 @@
 
 **Remember:** Replacing eigenvalues by ε-pseudospectra ‖(A − λI)⁻¹‖ ≥ 1/ε explains huge O(Re) algebraic growth in stable shear.
 
-*Rules out counterexamples.* Rank \#4896. MSC 76E05 (Parallel shear flows in hydrodynamic stability), 47A10. arXiv physics.flu-dyn, math.SP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#7515. MSC 76E05 (Parallel shear flows in hydrodynamic stability), 47A10. arXiv physics.flu-dyn, math.SP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The ε-pseudospectrum of a linear stability operator A is the set of complex numbers λ where the resolvent norm satisfies ‖(A − λI)⁻¹‖ ≥ 1/ε, measuring sensitivity of eigenvalues and transient growth for non-normal operators.
 
@@ -4793,7 +4793,7 @@
 
 **Remember:** Shifting shear curvature by planetary vorticity gradient β proves zonal jets stay stable unless β − U″(y) changes sign.
 
-*Rules out counterexamples.* Rank \#4922. MSC 76E20 (Stability and instability of geophysical and astrophysical flows), 76E05. arXiv physics.ao-ph, physics.flu-dyn. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Rules out counterexamples.* Rank \#9680. MSC 76E20 (Stability and instability of geophysical and astrophysical flows), 76E05. arXiv physics.ao-ph, physics.flu-dyn. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Rayleigh–Kuo criterion states that a necessary condition for barotropic linear instability of a zonal jet U(y) on a rotating β-plane is that the meridional gradient of absolute vorticity, β − U″(y), changes sign inside the domain.
 
@@ -4811,7 +4811,7 @@
 
 **Remember:** Reducing deep-water wave packets to focusing NLS proves uniform Stokes wave trains break into sidebands for kh &gt; 1.363.
 
-*Makes the theorem clean to state or prove.* Rank \#4944. MSC 76E30 (Nonlinear effects in hydrodynamic stability), 76B15, 37K45. arXiv physics.flu-dyn, nlin.PS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#7016. MSC 76E30 (Nonlinear effects in hydrodynamic stability), 76B15, 37K45. arXiv physics.flu-dyn, nlin.PS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Modulational (Benjamin–Feir) instability is the nonlinear sideband instability of a uniform periodic deep-water Stokes wave train governed by the focusing cubic nonlinear Schrödinger (NLS) envelope equation.
 
@@ -4829,7 +4829,7 @@
 
 **Remember:** Keeping safety factor q &gt; 1 stops helical magnetic pinch forces from overpowering axial field tension into m = 1 kinks.
 
-*Rules out counterexamples.* Rank \#6749. MSC 76E25 (Stability and instability of magnetohydrodynamic and electrohydrodynamic flows), 76W05. arXiv physics.plasm-ph, physics.flu-dyn. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#11432. MSC 76E25 (Stability and instability of magnetohydrodynamic and electrohydrodynamic flows), 76W05. arXiv physics.plasm-ph, physics.flu-dyn. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Kruskal–Shafranov kink instability is the current-driven helical (m = 1) ideal MHD instability of a magnetized plasma column that occurs when the axial current exceeds the threshold where edge magnetic field lines twist more than once around the torus (safety factor q &lt; 1).
 
@@ -4847,7 +4847,7 @@
 
 **Remember:** Positive cycle integral ∫ p′q′ dt &gt; 0 pumps thermal energy in phase with pressure, exciting self-sustained acoustic waves.
 
-*True by definition.* Rank \#7848. MSC 76E19 (Compressibility effects in hydrodynamic stability), 76Q05. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#7880. MSC 76E19 (Compressibility effects in hydrodynamic stability), 76Q05. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Thermoacoustic instability is the spontaneous amplification of compressible acoustic oscillations in a gas with a steep temperature gradient (such as Taconis oscillations or Rijke tubes) whenever unsteady heat addition occurs in phase with pressure fluctuations.
 
@@ -4865,7 +4865,7 @@
 
 **Remember:** Matching ideal outer flux jump Δ′ to a thin resistive layer breaks frozen-in topology and grows islands at rate η<sup>3/5</sup>.
 
-*Rules out counterexamples.* Rank \#8887. MSC 76E25 (Stability and instability of magnetohydrodynamic and electrohydrodynamic flows), 76W05. arXiv physics.plasm-ph, physics.flu-dyn. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#12395. MSC 76E25 (Stability and instability of magnetohydrodynamic and electrohydrodynamic flows), 76W05. arXiv physics.plasm-ph, physics.flu-dyn. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A tearing mode is a resistive MHD instability in a sheared magnetic current sheet where finite electrical resistivity breaks Alfvén's frozen-in flux constraint inside a thin resonant layer, reconnecting field lines into magnetic islands.
 
@@ -4883,7 +4883,7 @@
 
 **Remember:** Checking dispersion saddle points dω/dk = 0 separates disturbances swept downstream from self-excited global modes.
 
-*Makes the theorem clean to state or prove.* Rank \#9809. MSC 76E15 (Absolute and convective instability and stability in hydrodynamic stability). arXiv physics.flu-dyn, physics.ao-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#9413. MSC 76E15 (Absolute and convective instability and stability in hydrodynamic stability). arXiv physics.flu-dyn, physics.ao-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** An unstable open flow is convectively unstable if every localized growing wavepacket is advected away so any fixed point eventually returns to rest, and absolutely unstable if disturbances grow in place at zero group velocity.
 
@@ -4901,7 +4901,7 @@
 
 **Remember:** Coupling duct acoustic eigenmodes to a delayed flame transfer function maps rocket and turbine stability boundaries.
 
-*Makes the theorem clean to state or prove.* Rank \#9834. MSC 76E19 (Compressibility effects in hydrodynamic stability), 76V05. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#12534. MSC 76E19 (Compressibility effects in hydrodynamic stability), 76V05. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Combustion instability is the self-excited resonant coupling between compressible acoustic pressure waves and unsteady exothermic heat release inside a reacting chamber such as a rocket engine or gas turbine.
 
@@ -4919,7 +4919,7 @@
 
 **Remember:** Rescaling oblique mode (α, β) to (k, 0) cuts Reynolds number by α/k ≤ 1, proving 2D modes go unstable first.
 
-*True by definition.* Rank \#10613. MSC 76E05 (Parallel shear flows in hydrodynamic stability). arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#12340. MSC 76E05 (Parallel shear flows in hydrodynamic stability). arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A disturbance mode has wave number α &gt; 0 along the flow and β across it. Squire’s transformation replaces (α, β) by (k, 0), where k = √(α² + β²). It keeps the complex phase speed and multiplies the Reynolds number by α/k ≤ 1.
 
@@ -4937,7 +4937,7 @@
 
 **Remember:** Combining boundary-layer Reynolds number and concave curvature into G = Re\_θ √(θ/R) marks counter-rotating vortex onset.
 
-*True by definition.* Rank \#11327. MSC 76E07 (Rotation in hydrodynamic stability), 76D10. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#10233. MSC 76E07 (Rotation in hydrodynamic stability), 76D10. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Görtler vortices are steady, streamwise-aligned, counter-rotating vortex pairs generated by centrifugal instability inside a viscous boundary layer flowing over a concave wall of curvature radius R, governed by the Görtler number G = (U<sub>e</sub> θ/ν) √(θ/R).
 
@@ -4955,7 +4955,7 @@
 
 **Remember:** Linearizing inviscid parallel shear into (U − c)(φ″ − k²φ) − U″φ = 0 forces any unstable flow to have U″ = 0.
 
-*Makes the theorem clean to state or prove.* Rank \#12163. MSC 76E05 (Parallel shear flows in hydrodynamic stability). arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#13366. MSC 76E05 (Parallel shear flows in hydrodynamic stability). arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Rayleigh's stability equation (U − c)(φ″ − k²φ) − U″φ = 0 is the normal-mode eigenvalue ODE for streamfunction amplitude φ(z) and complex phase speed c of a 2D disturbance on inviscid parallel shear flow U(z).
 
@@ -4973,7 +4973,7 @@
 
 **Remember:** Conserving both ∫ E(k) dk and ∫ k²E(k) dk forces 2D energy upscale (k<sup>−5/3</sup>) while enstrophy cascades downscale (k<sup>−3</sup>).
 
-*Makes the theorem clean to state or prove.* Rank \#3544. MSC 76F05 (Isotropic turbulence; homogeneous turbulence), 76B47. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#8610. MSC 76F05 (Isotropic turbulence; homogeneous turbulence), 76B47. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Two-dimensional Kraichnan–Batchelor turbulence is planar incompressible turbulence in which inviscid flow conserves both total kinetic energy E = ∫ E(k) dk and total enstrophy Z = ∫ k² E(k) dk simultaneously.
 
@@ -4991,7 +4991,7 @@
 
 **Remember:** Viscous phase-space contraction compresses fluid dynamics onto a compact fractal attractor after just a few bifurcations.
 
-*Makes the theorem clean to state or prove.* Rank \#4970. MSC 76F20 (Dynamical systems approach to turbulence), 37D45. arXiv nlin.CD, math.DS. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#7919. MSC 76F20 (Dynamical systems approach to turbulence), 37D45. arXiv nlin.CD, math.DS. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A strange attractor is a compact, invariant attracting set of a dissipative dynamical system that has non-integer fractal dimension and sensitive dependence on initial conditions for trajectories inside it.
 
@@ -5009,7 +5009,7 @@
 
 **Remember:** A vanishing tangent bifurcation leaves a narrow phase-space ghost channel causing long laminar waits between chaotic bursts.
 
-*Makes the theorem clean to state or prove.* Rank \#7874. MSC 76F20 (Dynamical systems approach to turbulence), 37D45. arXiv nlin.CD, physics.flu-dyn. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#8525. MSC 76F20 (Dynamical systems approach to turbulence), 37D45. arXiv nlin.CD, physics.flu-dyn. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Pomeau–Manneville intermittency is a dynamical route to turbulence in which a system alternates irregularly between long nearly periodic laminar phases and abrupt finite-amplitude chaotic bursts as a control parameter crosses a saddle-node, subcritical Hopf, or period-doubling bifurcation.
 
@@ -5027,7 +5027,7 @@
 
 **Remember:** Solving transport PDEs for all six ⟨u′<sub>i</sub> u′<sub>j</sub>⟩ terms keeps production exact and captures swirl and duct secondary flows.
 
-*Makes the theorem clean to state or prove.* Rank \#7890. MSC 76F55 (Statistical turbulence modeling). arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#11881. MSC 76F55 (Statistical turbulence modeling). arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Reynolds stress equation model (RSM / second-moment closure) abandons the scalar eddy-viscosity hypothesis and solves six coupled transport PDEs directly for the individual Reynolds stress components ⟨u′<sub>i</sub> u′<sub>j</sub>⟩ plus a scale-determining equation.
 
@@ -5045,7 +5045,7 @@
 
 **Remember:** Weak-nonlinearity closure turns resonant wave interactions into a kinetic PDE with exact Kolmogorov–Zakharov spectra.
 
-*Makes the theorem clean to state or prove.* Rank \#8905. MSC 76F02 (Fundamentals of turbulence), 76B15. arXiv physics.flu-dyn, nlin.CD. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#12122. MSC 76F02 (Fundamentals of turbulence), 76B15. arXiv physics.flu-dyn, nlin.CD. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Wave turbulence is the statistical regime of many weakly nonlinear dispersive waves (such as ocean surface gravity or capillary waves) whose spectral energy density evolves via resonant three- or four-wave interactions.
 
@@ -5063,7 +5063,7 @@
 
 **Remember:** Starting from one smooth trigonometric 3D mode produces rapid vortex stretching and breakdown without solid walls.
 
-*Makes the theorem clean to state or prove.* Rank \#9854. MSC 76F06 (Transition to turbulence), 76D05. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#10751. MSC 76F06 (Transition to turbulence), 76D05. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The Taylor–Green vortex is the spatially periodic sinusoidal initial velocity field u<sub>0</sub> = (sin x cos y cos z, −cos x sin y cos z, 0) in a periodic cube, which decays smoothly in 2D but breaks down violently into small eddies in 3D.
 
@@ -5081,7 +5081,7 @@
 
 **Remember:** Solving one PDE for wall-linearized ν̃ = ν<sub>t</sub>/f<sub>v1</sub> gives robust aerodynamic closures with smooth near-wall scaling.
 
-*Makes the theorem clean to state or prove.* Rank \#9874. MSC 76F55 (Statistical turbulence modeling), 76G25. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#12660. MSC 76F55 (Statistical turbulence modeling), 76G25. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Spalart–Allmaras turbulence model is a one-equation RANS closure solving a single transport PDE for a modified eddy-viscosity variable ν̃ that equals κ u\_\* y linearly all the way to a solid wall.
 
@@ -5099,7 +5099,7 @@
 
 **Remember:** Rotation invariance and ∇·u = 0 collapse the 9-component velocity correlation tensor into one scalar f(r, t).
 
-*Makes the theorem clean to state or prove.* Rank \#12824. MSC 76F05 (Isotropic turbulence; homogeneous turbulence). arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#12720. MSC 76F05 (Isotropic turbulence; homogeneous turbulence). arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In homogeneous isotropic turbulence, the longitudinal autocorrelation f(r, t) = ⟨u₁(x)u₁(x + re₁)⟩/u′² is the normalized two-point correlation of velocity components parallel to the separation vector r.
 
@@ -5117,7 +5117,7 @@
 
 **Remember:** Modeling a 3D wing by a bound vortex line shedding a trailing sheet proves elliptic lift minimizes induced drag.
 
-*Makes the theorem clean to state or prove.* Rank \#12833. MSC 76G25 (General aerodynamics and subsonic flows). arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#11570. MSC 76G25 (General aerodynamics and subsonic flows). arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Prandtl's lifting-line model replaces a high-aspect-ratio 3D wing by a spanwise bound vortex of circulation Γ(y) that sheds a continuous trailing vortex sheet of strength −dΓ/dy behind the trailing edge.
 
@@ -5135,7 +5135,7 @@
 
 **Remember:** Expanding cross-sectional slope A′(x) in a sine series fixes the unique minimum-wave-drag Sears–Haack body.
 
-*True by definition.* Rank \#11342. MSC 76H05 (Transonic flows), 76J20. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#11046. MSC 76H05 (Transonic flows), 76J20. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Sears–Haack body is the closed slender body of revolution of fixed length L and volume V whose cross-sectional area follows A(x) ∝ \[4(x/L)(1 − x/L)\]<sup>3/2</sup>.
 
@@ -5154,7 +5154,7 @@
 
 **Remember:** Setting p = −A/ρ makes sound speed proportional to 1/ρ, linearizing compressible flow and banishing shocks.
 
-*True by definition.* Rank \#11779. MSC 76H05 (Transonic flows), 76N15. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#11152. MSC 76H05 (Transonic flows), 76N15. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A Chaplygin gas is a barotropic fluid governed by the exotic equation of state p = B − A/ρ (with A &gt; 0), corresponding formally to adiabatic index γ = −1.
 
@@ -5173,7 +5173,7 @@
 
 **Remember:** Linearizing Chaplygin's PDE at Mach 1 gives u<sub>xx</sub> + x u<sub>yy</sub> = 0, isolating elliptic-to-hyperbolic sonic transition.
 
-*Makes the theorem clean to state or prove.* Rank \#13266. MSC 76H05 (Transonic flows), 35M10. arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#12464. MSC 76H05 (Transonic flows), 35M10. arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The Euler–Tricomi equation u<sub>xx</sub> + x u<sub>yy</sub> = 0 is the canonical linear mixed-type PDE obtained by expanding Chaplygin's hodograph equation to first order around the sonic line x = 0 (where local speed equals sound speed).
 
@@ -5191,7 +5191,7 @@
 
 **Remember:** Assuming flow variables depend only on polar ray angle θ reduces 3D supersonic cone flow to one ODE.
 
-*True by definition.* Rank \#11361. MSC 76J20 (Supersonic flows), 76M55. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#12883. MSC 76J20 (Supersonic flows), 76M55. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Taylor–Maccoll conical flow assumes an inviscid supersonic stream behind an attached conical shock has no radial length scale, so velocity, pressure, and density depend solely on polar angle θ from the cone axis.
 
@@ -5210,7 +5210,7 @@
 
 **Remember:** Opposing internal half-diamond airfoils cancel shock and expansion waves symmetrically for zero wave drag.
 
-*True by definition.* Rank \#12174. MSC 76J20 (Supersonic flows). arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#12074. MSC 76J20 (Supersonic flows). arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Busemann biplane places two thin mirror-symmetric half-diamond airfoils facing each other at a spacing tuned to the design supersonic Mach angle.
 
@@ -5229,7 +5229,7 @@
 
 **Remember:** Defining hypersonic speed where shock heating excites vibration and dissociation separates ideal from real gas.
 
-*True by definition.* Rank \#11790. MSC 76K05 (Hypersonic flows), 76N15. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#8047. MSC 76K05 (Hypersonic flows), 76N15. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Hypersonic flow is physically defined not by a sharp Mach cutoff (roughly M &gt; 5) but by the regime where shock-layer enthalpy excites vibrational modes, molecular dissociation, and variable specific heats.
 
@@ -5248,7 +5248,7 @@
 
 **Remember:** Grouping Mach number and body slope into K = M<sub>∞</sub> θ collapses slender hypersonic flows onto one parameter.
 
-*Makes the theorem clean to state or prove.* Rank \#13469. MSC 76K05 (Hypersonic flows). arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#10285. MSC 76K05 (Hypersonic flows). arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For hypersonic flow (M<sub>∞</sub> ≫ 1) past a slender body of thickness ratio or deflection angle θ ≪ 1, the hypersonic similarity parameter is K = M<sub>∞</sub> θ.
 
@@ -5266,7 +5266,7 @@
 
 **Remember:** Requiring characteristics to enter a shock from both sides, f′(u<sub>L</sub>) &gt; s &gt; f′(u<sub>R</sub>), makes weak shocks unique.
 
-*Rules out counterexamples.* Rank \#4990. MSC 76L05 (Shock waves and blast waves in fluid mechanics), 35L65. arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#9029. MSC 76L05 (Shock waves and blast waves in fluid mechanics), 35L65. arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** For a scalar conservation law ∂<sub>t</sub> u + ∂<sub>x</sub> f(u) = 0 with convex flux, a jump from u<sub>L</sub> to u<sub>R</sub> moving at Rankine–Hugoniot speed s satisfies the Lax entropy condition if f′(u<sub>L</sub>) &gt; s &gt; f′(u<sub>R</sub>).
 
@@ -5284,7 +5284,7 @@
 
 **Remember:** Crossing a corrugated density jump with a shock deposits baroclinic vorticity impulsively, driving linear growth.
 
-*True by definition.* Rank \#8928. MSC 76L05 (Shock waves and blast waves in fluid mechanics), 76E17. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#9989. MSC 76L05 (Shock waves and blast waves in fluid mechanics), 76E17. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The Richtmyer–Meshkov instability arises when a shock wave impulsively accelerates a perturbed interface separating two fluids of different densities (Atwood number A ≠ 0).
 
@@ -5303,7 +5303,7 @@
 
 **Remember:** Splitting a detonation into a nonreactive lead shock plus reaction zone reveals the von Neumann pressure peak.
 
-*True by definition.* Rank \#10632. MSC 76L05 (Shock waves and blast waves in fluid mechanics), 76V05. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#11825. MSC 76L05 (Shock waves and blast waves in fluid mechanics), 76V05. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The ZND (Zel’dovich–von Neumann–Döring) model represents a 1D detonation as an infinitesimally thin inert leading shock compressing unreacted explosive to the von Neumann spike, followed by a finite-rate exothermic reaction zone ending at the sonic plane.
 
@@ -5322,7 +5322,7 @@
 
 **Remember:** Joining incident, reflected, and Mach-stem shocks at one triple point explains reflection beyond detachment.
 
-*True by definition.* Rank \#11383. MSC 76L05 (Shock waves and blast waves in fluid mechanics). arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#10949. MSC 76L05 (Shock waves and blast waves in fluid mechanics). arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Mach reflection is a three-shock wave configuration in which an incident shock, a reflected shock, and a nearly normal Mach stem meet at a triple point above a wall, trailing a slipstream.
 
@@ -5341,7 +5341,7 @@
 
 **Remember:** Evaluating derivatives in Fourier space and nonlinear products on a physical grid achieves exponential accuracy.
 
-*True by definition.* Rank \#5014. MSC 76M22 (Spectral methods applied to problems in fluid mechanics), 65M70. arXiv math.NA, physics.flu-dyn. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#7356. MSC 76M22 (Spectral methods applied to problems in fluid mechanics), 65M70. arXiv math.NA, physics.flu-dyn. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A pseudo-spectral method expands smooth fluid fields in global orthogonal modes (Fourier or Chebyshev), computes spatial derivatives spectrally, and evaluates nonlinear convective products pointwise on collocation nodes via fast transforms.
 
@@ -5360,7 +5360,7 @@
 
 **Remember:** Evolving a stochastic particle’s PDF by the Fokker–Planck PDE equates random walks with advection–diffusion.
 
-*True by definition.* Rank \#5035. MSC 76M35 (Stochastic analysis applied to problems in fluid mechanics), 76R50, 60H10. arXiv math.PR, physics.flu-dyn. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#8015. MSC 76M35 (Stochastic analysis applied to problems in fluid mechanics), 76R50, 60H10. arXiv math.PR, physics.flu-dyn. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The Fokker–Planck (Kolmogorov forward) equation governs the deterministic time evolution of the probability density p(x, t) of a fluid parcel subject to mean drift u(x, t) and stochastic Brownian forcing.
 
@@ -5379,7 +5379,7 @@
 
 **Remember:** Computing continuous one-parameter Lie point symmetries turns ad-hoc similarity guesses into an algorithm.
 
-*True by definition.* Rank \#5055. MSC 76M60 (Symmetry analysis, Lie group and Lie algebra methods applied to problems in fluid mechanics), 35B06. arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#10193. MSC 76M60 (Symmetry analysis, Lie group and Lie algebra methods applied to problems in fluid mechanics), 35B06. arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Lie point symmetry of a fluid PDE is a continuous one-parameter group of smooth transformations of independent and dependent variables that maps every solution to another solution.
 
@@ -5398,7 +5398,7 @@
 
 **Remember:** Allowing jumps across element faces coupled by Riemann fluxes unites high-order polynomials with conservation.
 
-*True by definition.* Rank \#5813. MSC 76M10 (Finite element methods applied to problems in fluid mechanics), 76M12. arXiv math.NA, physics.flu-dyn. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#9041. MSC 76M10 (Finite element methods applied to problems in fluid mechanics), 76M12. arXiv math.NA, physics.flu-dyn. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Discontinuous Galerkin (DG) methods approximate fluid fields by piecewise polynomials that are completely discontinuous across element boundaries, coupling neighboring elements solely through single-valued numerical interface fluxes.
 
@@ -5417,7 +5417,7 @@
 
 **Remember:** Requiring TV(u<sup>n+1</sup>) ≤ TV(u<sup>n</sup>) forbids new extrema and guarantees non-oscillatory shock capturing.
 
-*Rules out counterexamples.* Rank \#5832. MSC 76M12 (Finite volume methods applied to problems in fluid mechanics), 65M08. arXiv math.NA, physics.flu-dyn. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#4655. MSC 76M12 (Finite volume methods applied to problems in fluid mechanics), 65M08. arXiv math.NA, physics.flu-dyn. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A finite-volume scheme is total variation diminishing (TVD) if the discrete spatial variation TV(u<sup>n</sup>) = ∑j \|u<sup>n{j+1}</sup> − u<sup>n</sup><sub>j</sub>\| never increases from one time step to the next.
 
@@ -5436,7 +5436,7 @@
 
 **Remember:** Storing pressure at cell centers and velocities on cell faces kills spurious checkerboard modes automatically.
 
-*Rules out counterexamples.* Rank \#6773. MSC 76M20 (Finite difference methods applied to problems in fluid mechanics), 76D05. arXiv math.NA, physics.flu-dyn. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Rules out counterexamples.* Rank \#10063. MSC 76M20 (Finite difference methods applied to problems in fluid mechanics), 76D05. arXiv math.NA, physics.flu-dyn. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Marker-and-Cell (MAC) staggered grid stores scalar pressure at cell centers while locating normal velocity components at the midpoints of the corresponding cell faces.
 
@@ -5455,7 +5455,7 @@
 
 **Remember:** Rewriting elliptic flow PDEs via Green’s identity eliminates volume meshes and solves only on body boundaries.
 
-*True by definition.* Rank \#6796. MSC 76M15 (Boundary element methods applied to problems in fluid mechanics), 65N38, 80M15. arXiv math.NA, physics.flu-dyn. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#9287. MSC 76M15 (Boundary element methods applied to problems in fluid mechanics), 65N38, 80M15. arXiv math.NA, physics.flu-dyn. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The boundary element method (BEM) reformulates linear elliptic fluid PDEs (potential flow, Helmholtz acoustics, Stokes flow) as integral equations over the domain boundary using their fundamental solution.
 
@@ -5474,7 +5474,7 @@
 
 **Remember:** Decoupling free molecular flight from stochastic cell collisions solves rarefied Boltzmann flow directly.
 
-*True by definition.* Rank \#7909. MSC 76M28 (Particle methods and lattice-gas methods), 76P05. arXiv physics.flu-dyn, cond-mat.stat-mech. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#9907. MSC 76M28 (Particle methods and lattice-gas methods), 76P05. arXiv physics.flu-dyn, cond-mat.stat-mech. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Direct Simulation Monte Carlo (DSMC) represents a rarefied gas by simulator molecules and advances each time step Δt &lt; τ<sub>coll</sub> by splitting deterministic free-stream motion from probabilistic pairwise collisions inside spatial cells.
 
@@ -5493,7 +5493,7 @@
 
 **Remember:** Integrating Bernoulli pressure over fluid depth yields an unconstrained action for nonlinear free-surface waves.
 
-*True by definition.* Rank \#7942. MSC 76M30 (Variational methods applied to problems in fluid mechanics), 76B15. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#11437. MSC 76M30 (Variational methods applied to problems in fluid mechanics), 76B15. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Luke’s variational principle takes the Lagrangian density to be the vertical integral of Bernoulli’s pressure expression −ρ ∫<sub>-h</sub><sup>η</sup> \[φ<sub>t</sub> + ½\|∇φ\|<sup>2</sup> + gz\] dz as a functional of velocity potential φ and surface elevation η.
 
@@ -5512,7 +5512,7 @@
 
 **Remember:** Diagonalizing two-point velocity covariance finds the empirical basis capturing maximal turbulent kinetic energy.
 
-*True by definition.* Rank \#7960. MSC 76M22 (Spectral methods applied to problems in fluid mechanics), 76F20. arXiv physics.flu-dyn, math.NA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#11002. MSC 76M22 (Spectral methods applied to problems in fluid mechanics), 76F20. arXiv physics.flu-dyn, math.NA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Proper orthogonal decomposition (POD) computes the orthogonal eigenfunctions of the spatial velocity correlation tensor from flow snapshots, ordered by descending mean kinetic energy.
 
@@ -5531,7 +5531,7 @@
 
 **Remember:** Minimizing model–observation misfit constrained by fluid dynamics reconstructs hidden initial flow fields.
 
-*True by definition.* Rank \#8944. MSC 76M21 (Inverse problems in fluid mechanics), 86A05. arXiv physics.ao-ph, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#4883. MSC 76M21 (Inverse problems in fluid mechanics), 86A05. arXiv physics.ao-ph, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Variational data assimilation (such as 4D-Var) poses state estimation as minimizing a weighted quadratic misfit between sparse noisy observations and a fluid-model trajectory over a time window.
 
@@ -5550,7 +5550,7 @@
 
 **Remember:** Treating pressure as a separate Lagrange multiplier space avoids volumetric locking in incompressible FEM.
 
-*True by definition.* Rank \#9894. MSC 76M10 (Finite element methods applied to problems in fluid mechanics), 65N30. arXiv math.NA, physics.flu-dyn. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#12845. MSC 76M10 (Finite element methods applied to problems in fluid mechanics), 65N30. arXiv math.NA, physics.flu-dyn. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A mixed finite element method for Stokes or Navier–Stokes flow introduces pressure as an independent finite-element space acting as the Lagrange multiplier for the weak incompressibility constraint ∫ q (∇·u) = 0.
 
@@ -5569,7 +5569,7 @@
 
 **Remember:** Writing velocity as v = ∇φ + ψ ∇χ restores canonical Hamiltonian variables for rotational ideal fluids.
 
-*True by definition.* Rank \#9913. MSC 76M30 (Variational methods applied to problems in fluid mechanics), 76B47. arXiv physics.flu-dyn, math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#12328. MSC 76M30 (Variational methods applied to problems in fluid mechanics), 76B47. arXiv physics.flu-dyn, math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Clebsch representation parameterizes a three-dimensional velocity field as v = ∇φ + ψ ∇χ using three scalar potentials whose vorticity is ω = ∇ψ × ∇χ.
 
@@ -5588,7 +5588,7 @@
 
 **Remember:** Choosing streamline-biased test functions distinct from trial spaces removes convection wiggles consistently.
 
-*True by definition.* Rank \#10653. MSC 76M10 (Finite element methods applied to problems in fluid mechanics), 65N30, 80M10. arXiv math.NA, physics.flu-dyn. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#11697. MSC 76M10 (Finite element methods applied to problems in fluid mechanics), 65N30, 80M10. arXiv math.NA, physics.flu-dyn. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A Petrov–Galerkin finite element method selects test functions from a space different from the trial solution space, such as adding streamline-upwind perturbations weighted by the PDE residual (SUPG).
 
@@ -5607,7 +5607,7 @@
 
 **Remember:** Filtering white noise along streamlines renders dense, seed-independent flow topology at every pixel.
 
-*True by definition.* Rank \#11401. MSC 76M27 (Visualization algorithms applied to problems in fluid mechanics). arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#10957. MSC 76M27 (Visualization algorithms applied to problems in fluid mechanics). arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Line integral convolution (LIC) produces an image intensity at every pixel by integrating a random white-noise input texture with a smoothing kernel along the local streamline curve of a velocity field.
 
@@ -5626,7 +5626,7 @@
 
 **Remember:** The invariant W = s<sub>n</sub><sup>2</sup> + s<sub>s</sub><sup>2</sup> − ω<sup>2</sup> splits 2D flow cleanly into elliptic eddies and hyperbolic saddles.
 
-*True by definition.* Rank \#12189. MSC 76M27 (Visualization algorithms applied to problems in fluid mechanics), 76U05. arXiv physics.flu-dyn, physics.ao-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#12823. MSC 76M27 (Visualization algorithms applied to problems in fluid mechanics), 76U05. arXiv physics.flu-dyn, physics.ao-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Okubo–Weiss parameter W = s<sub>n</sub><sup>2</sup> + s<sub>s</sub><sup>2</sup> − ω<sup>2</sup> = −4 det(∇u) subtracts squared vorticity from squared normal and shear strain rates in a two-dimensional incompressible flow.
 
@@ -5645,7 +5645,7 @@
 
 **Remember:** Integrating compressible Euler against smooth test functions defines global solutions after shocks form.
 
-*True by definition.* Rank \#4236. MSC 76N10 (Existence, uniqueness, and regularity theory for compressible fluids and gas dynamics), 76L05, 35L65. arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#6608. MSC 76N10 (Existence, uniqueness, and regularity theory for compressible fluids and gas dynamics), 76L05, 35L65. arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A weak (distributional) solution of a conservation law ∂<sub>t</sub> U + ∇·F(U) = 0 satisfies ∫∫ (U ∂<sub>t</sub> φ + F(U)·∇φ) dx dt = 0 for every smooth compactly supported test function φ.
 
@@ -5664,7 +5664,7 @@
 
 **Remember:** Real diagonalizable flux Jacobians ensure finite wave speed and local well-posedness of smooth Euler flow.
 
-*True by definition.* Rank \#5079. MSC 76N10 (Existence, uniqueness, and regularity theory for compressible fluids and gas dynamics), 35L45, 47F05. arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#6377. MSC 76N10 (Existence, uniqueness, and regularity theory for compressible fluids and gas dynamics), 35L45, 47F05. arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A first-order fluid system ∂<sub>t</sub> U + ∑ A<sub>j</sub>(U) ∂<sub>x<sub>j</sub></sub> U = 0 is hyperbolic (and Friedrichs-symmetrizable) when every directional matrix ∑ ξ<sub>j</sub> A<sub>j</sub> has real eigenvalues and a complete eigenvector basis (equivalently, a positive-definite symmetrizer A<sub>0</sub>).
 
@@ -5683,7 +5683,7 @@
 
 **Remember:** Factoring pre-collision pairs f<sub>2</sub> = f(v<sub>1</sub>)f(v<sub>2</sub>) closes the BBGKY chain into the irreversible Boltzmann PDE.
 
-*True by definition.* Rank \#3565. MSC 76P05 (Rarefied gas flows, Boltzmann equation in fluid mechanics), 82C40. arXiv cond-mat.stat-mech, math-ph. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#3221. MSC 76P05 (Rarefied gas flows, Boltzmann equation in fluid mechanics), 82C40. arXiv cond-mat.stat-mech, math-ph. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The molecular chaos hypothesis (Stosszahlansatz) assumes that the two-particle distribution function of particles about to collide factors into the product of single-particle distributions f<sub>2</sub>(x, v<sub>1</sub>, v<sub>2</sub>, t) = f(x, v<sub>1</sub>, t) f(x, v<sub>2</sub>, t).
 
@@ -5702,7 +5702,7 @@
 
 **Remember:** Integrating Liouville’s N-body PDE over extra particles couples each s-body density cleanly to s+1 collisions.
 
-*True by definition.* Rank \#4259. MSC 76P05 (Rarefied gas flows, Boltzmann equation in fluid mechanics), 82C05, 70F45. arXiv math-ph, cond-mat.stat-mech. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#4941. MSC 76P05 (Rarefied gas flows, Boltzmann equation in fluid mechanics), 82C05, 70F45. arXiv math-ph, cond-mat.stat-mech. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The BBGKY (Bogoliubov–Born–Green–Kirkwood–Yvon) hierarchy is the coupled chain of PDEs for s-particle marginal distributions f<sub>s</sub> obtained by integrating the N-particle Liouville equation over the remaining N − s particles.
 
@@ -5721,7 +5721,7 @@
 
 **Remember:** Replacing quadratic collisions with −(f − M\[f\])/τ keeps all five conservation laws and an exact H-theorem.
 
-*True by definition.* Rank \#5098. MSC 76P05 (Rarefied gas flows, Boltzmann equation in fluid mechanics), 82C40, 45K05. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#7469. MSC 76P05 (Rarefied gas flows, Boltzmann equation in fluid mechanics), 82C40, 45K05. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The Bhatnagar–Gross–Krook (BGK) collision operator replaces Boltzmann’s five-fold quadratic collision integral with linear relaxation Ω(f) = −(f − M\[f\])/τ toward the local Maxwellian M\[f\] sharing the same mass, momentum, and energy.
 
@@ -5740,7 +5740,7 @@
 
 **Remember:** Green’s identity for the Helmholtz PDE reconstructs exterior sound from surface pressure and normal velocity.
 
-*True by definition.* Rank \#5854. MSC 76Q05 (Hydro- and aero-acoustics), 76M15. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#10739. MSC 76Q05 (Hydro- and aero-acoustics), 76M15. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The Kirchhoff–Helmholtz integral formula represents the time-harmonic acoustic pressure at any point in a source-free region as a surface integral of boundary pressure p and its normal derivative ∂p/∂n weighted by the free-space Green’s function e<sup>ikR</sup>/(4πR).
 
@@ -5759,7 +5759,7 @@
 
 **Remember:** Retaining quadratic nonlinearity c + β u explains harmonic generation, acoustic shocks, and parametric beams.
 
-*True by definition.* Rank \#8963. MSC 76Q05 (Hydro- and aero-acoustics), 76L05. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#9293. MSC 76Q05 (Hydro- and aero-acoustics), 76L05. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Nonlinear acoustics retains quadratic convective and equation-of-state terms (parameter of nonlinearity β = 1 + B/(2A)) in the compressible wave equations for finite-amplitude sound.
 
@@ -5778,7 +5778,7 @@
 
 **Remember:** Time-averaging quadratic Reynolds stresses of attenuated sound waves drives a steady secondary fluid current.
 
-*True by definition.* Rank \#10671. MSC 76Q05 (Hydro- and aero-acoustics), 76D05. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#11956. MSC 76Q05 (Hydro- and aero-acoustics), 76D05. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Acoustic streaming is the steady second-order mean fluid flow generated by spatial momentum transfer when high-amplitude acoustic waves are attenuated in bulk fluid (Eckart streaming) or inside viscous Stokes wall layers (Rayleigh streaming).
 
@@ -5797,7 +5797,7 @@
 
 **Remember:** Moving non-acoustic terms into stress tensor T<sub>ij</sub> turns exact Navier–Stokes into a wave PDE giving U⁸ noise.
 
-*True by definition.* Rank \#11801. MSC 76Q05 (Hydro- and aero-acoustics). arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#9935. MSC 76Q05 (Hydro- and aero-acoustics). arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Lighthill's acoustic analogy defines the stress tensor T<sub>ij</sub> = ρu<sub>i</sub> u<sub>j</sub> + (p − c₀² ρ)δ<sub>ij</sub> − τ<sub>ij</sub> so that subtracting c₀²Δρ from ∂²ρ/∂t² rearranges exact fluid conservation into ∂²ρ/∂t² − c₀²Δρ = ∂²T<sub>ij</sub>/∂x<sub>i</sub>∂x<sub>j</sub>.
 
@@ -5815,7 +5815,7 @@
 
 **Remember:** Balancing Kolmogorov strain √(ε/ν) against scalar diffusivity D sets the finest scalar scale λ<sub>B</sub> = η/√Sc.
 
-*True by definition.* Rank \#6812. MSC 76R50 (Diffusion), 76F05. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#9695. MSC 76R50 (Diffusion), 76F05. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The Batchelor scale λ<sub>B</sub> = η/√Sc = (ν D<sup>2</sup>/ε)<sup>1/4</sup> is the smallest length scale at which scalar concentration fluctuations survive before molecular diffusion D smears them out in a turbulent flow with viscosity ν and dissipation rate ε.
 
@@ -5834,7 +5834,7 @@
 
 **Remember:** When heat diffuses much faster than salt (Le ≫ 1), a stably stratified fluid still destabilizes into salt fingers.
 
-*Rules out counterexamples.* Rank \#7989. MSC 76R50 (Diffusion), 76R10, 76E06. arXiv physics.flu-dyn, physics.ao-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#9540. MSC 76R50 (Diffusion), 76R10, 76E06. arXiv physics.flu-dyn, physics.ao-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Double-diffusive convection occurs when fluid density depends on two diffusing components with markedly different diffusivities—such as ocean temperature and salinity (Lewis number Le = κ<sub>T</sub>/κ<sub>S</sub> ≈ 100).
 
@@ -5853,7 +5853,7 @@
 
 **Remember:** Averaging pipe shear plus radial diffusion gives 1D diffusion with enhanced diffusivity D + U²a²/(48D).
 
-*Makes the theorem clean to state or prove.* Rank \#13152. MSC 76R50 (Diffusion), 76R05. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#12231. MSC 76R50 (Diffusion), 76R05. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Taylor dispersion defines the effective axial diffusivity D<sub>eff</sub> = D + U²a²/(48D) governing the cross-sectionally averaged concentration c̄(x, t) of a passive solute in Poiseuille pipe flow of mean speed U and radius a.
 
@@ -5871,7 +5871,7 @@
 
 **Remember:** Writing porous flow as ∂<sub>t</sub> u = ∇·(m u<sup>m−1</sup> ∇u) vanishes at u = 0, enforcing sharp compact fronts.
 
-*Makes the theorem clean to state or prove.* Rank \#3589. MSC 76S05 (Flows in porous media; filtration; seepage), 35K65. arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#4256. MSC 76S05 (Flows in porous media; filtration; seepage), 35K65. arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The porous medium equation ∂<sub>t</sub> u = Δ(u<sup>m</sup>) (m &gt; 1) recasts gas density seepage in divergence form ∂<sub>t</sub> u = ∇·(D(u) ∇u) with degenerate diffusivity D(u) = m u<sup>m−1</sup> that vanishes wherever u = 0.
 
@@ -5889,7 +5889,7 @@
 
 **Remember:** Linearizing Darcy jumps shows a less viscous fluid pushing a more viscous one amplifies every Fourier mode.
 
-*Makes the theorem clean to state or prove.* Rank \#6840. MSC 76S05 (Flows in porous media; filtration; seepage), 76E17. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#8553. MSC 76S05 (Flows in porous media; filtration; seepage), 76E17. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Saffman–Taylor mobility contrast compares the Darcy mobility k/μ of an invading fluid to that of the displaced fluid across a sharp porous-medium or Hele-Shaw interface.
 
@@ -5907,7 +5907,7 @@
 
 **Remember:** Letting conductivity K(θ) and capillary head h(θ) depend on saturation closes unsaturated soil seepage.
 
-*Makes the theorem clean to state or prove.* Rank \#11809. MSC 76S05 (Flows in porous media; filtration; seepage), 35K59. arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#9711. MSC 76S05 (Flows in porous media; filtration; seepage), 35K59. arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Darcy–Buckingham law replaces constant hydraulic conductivity by a saturation-dependent tensor K(θ) driven by negative matric pressure head h(θ) plus elevation z in partially saturated pores.
 
@@ -5925,7 +5925,7 @@
 
 **Remember:** Writing water flux share as S-shaped f<sub>w</sub>(S) reduces oil-water seepage to one scalar 1D conservation law.
 
-*True by definition.* Rank \#13315. MSC 76S05 (Flows in porous media; filtration; seepage), 76T06. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#11485. MSC 76S05 (Flows in porous media; filtration; seepage), 76T06. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In 1D immiscible two-phase Darcy flow without capillarity, the fractional flow function f<sub>w</sub>(S<sub>w</sub>) expresses the wetting phase's share of total volumetric flux purely as an S-shaped function of its saturation S<sub>w</sub>.
 
@@ -5943,7 +5943,7 @@
 
 **Remember:** Perturbing a cylinder of radius R shows surface area drops whenever wavelength exceeds 2πR, forcing jet breakup.
 
-*Makes the theorem clean to state or prove.* Rank \#5117. MSC 76T06 (Liquid-liquid two component flows), 76E17. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#6877. MSC 76T06 (Liquid-liquid two component flows), 76E17. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Plateau–Rayleigh dimensionless wavenumber kR compares the radius R of a cylindrical liquid thread to the axial wavelength λ = 2π/k of a volume-preserving varicose surface perturbation.
 
@@ -5961,7 +5961,7 @@
 
 **Remember:** Ratioing grain rearrangement time to shear rate in I = γ̇ d/√(P/ρ) collapses dense granular stress onto μ(I).
 
-*Makes the theorem clean to state or prove.* Rank \#5139. MSC 76T25 (Granular flows), 76A05. arXiv cond-mat.soft, physics.flu-dyn. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#10251. MSC 76T25 (Granular flows), 76A05. arXiv cond-mat.soft, physics.flu-dyn. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The inertial number I = γ̇ d / √(P/ρ) is the dimensionless ratio of the microscopic grain rearrangement time d/√(P/ρ) under confining pressure P to the macroscopic shear timescale 1/γ̇.
 
@@ -5979,7 +5979,7 @@
 
 **Remember:** Equating driving forces to pairwise inter-species drag fixes N-component fluxes and allows uphill diffusion.
 
-*Makes the theorem clean to state or prove.* Rank \#5160. MSC 76T30 (Three or more component flows), 76T17, 35K51. arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#6928. MSC 76T30 (Three or more component flows), 76T17, 35K51. arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Maxwell–Stefan diffusion law balances each species' thermodynamic driving force against the sum of binary frictional drags proportional to relative velocities x<sub>j</sub> (u<sub>i</sub> − u<sub>j</sub>) / D<sub>ij</sub> across all N ≥ 3 components.
 
@@ -5997,7 +5997,7 @@
 
 **Remember:** Lorentz reciprocity gives sphere Stokes drag directly from ambient flow and its Laplacian at the center.
 
-*Makes the theorem clean to state or prove.* Rank \#6870. MSC 76T20 (Suspensions), 76D07. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#9689. MSC 76T20 (Suspensions), 76D07. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Faxén's laws express the hydrodynamic force, torque, and stresslet on a rigid sphere of radius a in an arbitrary ambient Stokes flow u<sup>∞</sup> solely in terms of u<sup>∞</sup>, ∇ × u<sup>∞</sup>, ∇²u<sup>∞</sup>, and rate-of-strain derivatives at the sphere center.
 
@@ -6015,7 +6015,7 @@
 
 **Remember:** Adding Stokes drag, added mass, and a t<sup>−1/2</sup> Basset memory integral closes unsteady small-particle dynamics.
 
-*Makes the theorem clean to state or prove.* Rank \#9932. MSC 76T15 (Dusty-gas two-phase flows), 76D07. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#11538. MSC 76T15 (Dusty-gas two-phase flows), 76D07. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Basset–Boussinesq–Oseen (BBO) equation expresses the force on a small rigid sphere in an unsteady low-Reynolds-number flow as the sum of quasi-steady Stokes drag, added mass, fluid pressure-gradient acceleration, and the diffusive Basset history integral.
 
@@ -6033,7 +6033,7 @@
 
 **Remember:** When pore diameter falls below mean free path (Kn ≫ 1), wall collisions decouple gas species with D<sub>K</sub> ∝ d√(T/M).
 
-*Makes the theorem clean to state or prove.* Rank \#11418. MSC 76T17 (Two gas multicomponent flows), 76P05. arXiv physics.flu-dyn, cond-mat.stat-mech. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#10988. MSC 76T17 (Two gas multicomponent flows), 76P05. arXiv physics.flu-dyn, cond-mat.stat-mech. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Knudsen diffusion is the free-molecular gas transport regime (Knudsen number Kn = λ/d ≫ 1) in which molecules collide far more frequently with pore walls than with one another.
 
@@ -6051,7 +6051,7 @@
 
 **Remember:** Linearizing Rayleigh–Plesset sets bubble frequency f = (1/2πa)√(3γp<sub>A</sub>/ρ), collapsing bubbly sound speed.
 
-*Makes the theorem clean to state or prove.* Rank \#11820. MSC 76T10 (Liquid-gas two-phase flows, bubbly flows), 76Q05. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#11601. MSC 76T10 (Liquid-gas two-phase flows, bubbly flows), 76Q05. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Minnaert resonance frequency f = (1/(2πa)) √(3γ p<sub>A</sub> / ρ) is the monopole pulsation frequency of a spherical gas bubble of radius a oscillating against surrounding incompressible liquid of density ρ.
 
@@ -6069,7 +6069,7 @@
 
 **Remember:** Replacing sharp interfaces by a smooth order parameter minimizing double-well plus gradient energy handles breakup.
 
-*Makes the theorem clean to state or prove.* Rank \#12352. MSC 76T06 (Liquid-liquid two component flows). arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#12880. MSC 76T06 (Liquid-liquid two component flows). arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A Cahn–Hilliard phase-field model represents two immiscible fluids by a smooth concentration c(x, t) ≈ ±1 whose free energy ∫ (¼(c² − 1)² + ½γ\|∇c\|²) dV yields chemical potential μ = c³ − c − γΔc and evolution ∂<sub>t</sub> c = DΔμ.
 
@@ -6087,7 +6087,7 @@
 
 **Remember:** Expanding at Ro ≪ 1 expresses velocity, buoyancy, and vorticity from one streamfunction ψ advecting scalar QGPV.
 
-*Makes the theorem clean to state or prove.* Rank \#2404. MSC 76U60 (Geophysical flows), 76U05, 35Q86. arXiv physics.ao-ph, math.AP. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#4440. MSC 76U60 (Geophysical flows), 76U05, 35Q86. arXiv physics.ao-ph, math.AP. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Quasi-geostrophic (QG) theory expands the rotating stratified primitive equations in small Rossby number Ro ≪ 1 around geostrophic-hydrostatic balance, encoding horizontal velocity and buoyancy in one geostrophic streamfunction ψ.
 
@@ -6105,7 +6105,7 @@
 
 **Remember:** Conserving ζ + f spins poleward-displaced parcels anticyclonically, propagating Rossby crests strictly westward.
 
-*Makes the theorem clean to state or prove.* Rank \#2918. MSC 76U65 (Rossby waves), 76U60, 37N10. arXiv physics.ao-ph, physics.flu-dyn. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#3479. MSC 76U65 (Rossby waves), 76U60, 37N10. arXiv physics.ao-ph, physics.flu-dyn. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Rossby (planetary) waves are large-scale quasi-geostrophic waves whose restoring mechanism is the conservation of absolute vorticity ζ + f as fluid parcels move across latitude lines.
 
@@ -6123,7 +6123,7 @@
 
 **Remember:** Dotting absolute vorticity with ∇θ/ρ kills baroclinic torque ∇p × ∇ρ, conserving Ertel's PV along parcels.
 
-*Makes the theorem clean to state or prove.* Rank \#4276. MSC 76U60 (Geophysical flows), 92F05, 85A20. arXiv physics.flu-dyn, physics.ao-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#7638. MSC 76U60 (Geophysical flows), 92F05, 85A20. arXiv physics.flu-dyn, physics.ao-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Ertel’s potential vorticity is ωₐ·∇θ/ρ, for absolute vorticity ωₐ, potential temperature θ and density ρ. Absolute vorticity is the curl of velocity plus twice the frame’s angular velocity. Potential temperature is a function of pressure and density that each parcel keeps without heating.
 
@@ -6141,7 +6141,7 @@
 
 **Remember:** Geostrophic balance 2Ω × u = −∇p/ρ has zero curl at constant density, forcing (Ω·∇)u = 0 along the axis.
 
-*Makes the theorem clean to state or prove.* Rank \#6889. MSC 76U05 (General theory of rotating fluids). arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#8711. MSC 76U05 (General theory of rotating fluids). arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A velocity u is in geostrophic balance when the Coriolis force balances the pressure force. In symbols, 2Ω × u = −∇p/ρ at every point, for angular velocity Ω, pressure p and density ρ.
 
@@ -6157,7 +6157,7 @@
 
 **Remember:** Integrating linear vorticity vertically equates planetary βV directly to wind-stress curl, predicting ocean gyres.
 
-*Makes the theorem clean to state or prove.* Rank \#8007. MSC 76U60 (Geophysical flows), 86A05. arXiv physics.ao-ph, physics.flu-dyn. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#5325. MSC 76U60 (Geophysical flows), 86A05. arXiv physics.ao-ph, physics.flu-dyn. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Sverdrup balance β V = (1/ρ<sub>0</sub>) (∇ × τ)<sub>z</sub> equates the vertically integrated meridional mass transport V in the open ocean interior directly to the vertical curl of surface wind stress τ.
 
@@ -6175,7 +6175,7 @@
 
 **Remember:** Coriolis restoration yields ω = ±2Ω·k/\|k\|, making group velocity perpendicular to phase velocity and scale-free.
 
-*Makes the theorem clean to state or prove.* Rank \#8990. MSC 76U05 (General theory of rotating fluids), 35Q35. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#8326. MSC 76U05 (General theory of rotating fluids), 35Q35. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Inertial waves are transverse interior oscillations of a rotating homogeneous fluid restored solely by the Coriolis force, with dispersion relation ω = ±2 (Ω · k)/\|k\|.
 
@@ -6193,7 +6193,7 @@
 
 **Remember:** Setting f = βy turns meridional shallow-water waves into Hermite modes trapped along the equatorial waveguide.
 
-*Makes the theorem clean to state or prove.* Rank \#10690. MSC 76U65 (Rossby waves), 76U60. arXiv physics.ao-ph, physics.flu-dyn. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#11926. MSC 76U65 (Rossby waves), 76U60. arXiv physics.ao-ph, physics.flu-dyn. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Equatorial Rossby waves are low-frequency shallow-water planetary waves governed by the equatorial beta-plane approximation f = βy where the Coriolis parameter changes sign across the equator.
 
@@ -6211,7 +6211,7 @@
 
 **Remember:** Demanding burnt gas exit at local Mach 1 picks the tangent Rayleigh line, fixing detonation speed uniquely.
 
-*Makes the theorem clean to state or prove.* Rank \#3607. MSC 76V05 (Reaction effects in flows), 76L05, 80A25. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#5529. MSC 76V05 (Reaction effects in flows), 76L05, 80A25. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Chapman–Jouguet (CJ) condition selects the detonation state where the steady post-reaction gas flow reaches exact local sonic speed (M = 1) in the frame of the leading shock.
 
@@ -6229,7 +6229,7 @@
 
 **Remember:** Treating a premixed flame as a constant-speed density jump proves planar perturbations grow at every wavenumber.
 
-*Makes the theorem clean to state or prove.* Rank \#5872. MSC 76V05 (Reaction effects in flows), 76E17. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#9445. MSC 76V05 (Reaction effects in flows), 76E17. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Darrieus–Landau hydrodynamic flame model treats a premixed flame as an inviscid surface of discontinuity with density ratio σ = ρ<sub>u</sub> / ρ<sub>b</sub> &gt; 1 propagating at fixed normal burning speed S<sub>L</sub>.
 
@@ -6247,7 +6247,7 @@
 
 **Remember:** Large activation number β squeezes Arrhenius chemistry into an O(1/β) sheet, yielding laminar flame speed.
 
-*Makes the theorem clean to state or prove.* Rank \#6909. MSC 76V05 (Reaction effects in flows), 80A25. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#8110. MSC 76V05 (Reaction effects in flows), 80A25. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Zel'dovich number β = (E<sub>a</sub> / (R T<sub>b</sub>)) (T<sub>b</sub> − T<sub>u</sub>)/T<sub>b</sub> nondimensionalizes the Arrhenius activation energy E<sub>a</sub> using the burnt temperature T<sub>b</sub> and temperature jump across a flame.
 
@@ -6265,7 +6265,7 @@
 
 **Remember:** Splitting detonation into a frozen shock jump plus a 1D exothermic ODE resolves finite-rate wave structure.
 
-*Makes the theorem clean to state or prove.* Rank \#8032. MSC 76V05 (Reaction effects in flows), 76L05. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#9640. MSC 76V05 (Reaction effects in flows), 76L05. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The ZND (Zel'dovich–von Neumann–Döring) model decomposes a one-dimensional detonation into an infinitesimally thin inert shock wave followed by a finite-width exothermic reaction zone ending at the Chapman–Jouguet sonic plane.
 
@@ -6283,7 +6283,7 @@
 
 **Remember:** Linearizing the Arrhenius exponent gives Δθ + δ e<sup>θ</sup> = 0, setting a sharp threshold δ<sub>c</sub> for thermal explosion.
 
-*Makes the theorem clean to state or prove.* Rank \#8056. MSC 76V05 (Reaction effects in flows), 35J61, 80A25. arXiv math.AP, physics.chem-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#8913. MSC 76V05 (Reaction effects in flows), 35J61, 80A25. arXiv math.AP, physics.chem-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Frank-Kamenetskii parameter δ nondimensionalizes the ratio of exothermic Arrhenius heat generation to conductive wall cooling in the steady Gelfand–Bratu PDE Δθ + δ e<sup>θ</sup> = 0.
 
@@ -6301,7 +6301,7 @@
 
 **Remember:** Tracking a flame sheet as the zero level set of G(x, t) turns wrinkling and cusps into a Hamilton–Jacobi PDE.
 
-*Makes the theorem clean to state or prove.* Rank \#9952. MSC 76V05 (Reaction effects in flows), 35F21. arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#11038. MSC 76V05 (Reaction effects in flows), 35F21. arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The G-equation ∂<sub>t</sub> G + v · ∇G = s<sub>L</sub> \|∇G\| represents a thin premixed flame front implicitly as a level surface G(x, t) = G<sub>0</sub> advected by velocity v while propagating normal to itself at burning speed s<sub>L</sub>.
 
@@ -6319,7 +6319,7 @@
 
 **Remember:** Scaling stretch sensitivity by flame thickness δ<sub>L</sub> yields Markstein number ℳ, stabilizing short wrinkles.
 
-*Makes the theorem clean to state or prove.* Rank \#10713. MSC 76V05 (Reaction effects in flows), 76E17. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#10679. MSC 76V05 (Reaction effects in flows), 76E17. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The Markstein number ℳ = ℒ/δ<sub>L</sub> is the dimensionless ratio of the Markstein length ℒ (linear sensitivity of local burning speed to flame stretch or curvature) to the laminar flame thickness δ<sub>L</sub>.
 
@@ -6337,7 +6337,7 @@
 
 **Remember:** Defining fractional area rate K = (1/A) dA/dt merges flow strain and curvature into one local flame driver.
 
-*Makes the theorem clean to state or prove.* Rank \#11429. MSC 76V05 (Reaction effects in flows), 80A25. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#12067. MSC 76V05 (Reaction effects in flows), 80A25. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Flame stretch K = (1/A) dA/dt is the fractional rate of change of an infinitesimal material flame-surface area element moving with the front, equal to tangential flow strain plus propagation-weighted curvature.
 
@@ -6355,7 +6355,7 @@
 
 **Remember:** Combining fuel and oxidizer mass fractions cancels reaction terms, locating thin flames on level set Z = Z<sub>st</sub>.
 
-*True by definition.* Rank \#13318. MSC 76V05 (Reaction effects in flows). arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#9489. MSC 76V05 (Reaction effects in flows). arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** In non-premixed combustion of a fuel stream and an oxidizer stream with equal diffusivities, the mixture fraction Z ∈ \[0, 1\] is the normalized linear combination of species mass fractions whose chemical reaction terms cancel identically.
 
@@ -6373,7 +6373,7 @@
 
 **Remember:** Minimizing ∫ B²/2 at fixed magnetic helicity ∫ A·B yields Euler–Lagrange equation ∇ × B = αB with constant α.
 
-*Makes the theorem clean to state or prove.* Rank \#3633. MSC 76W05 (Magnetohydrodynamics and electrohydrodynamics), 49S05. arXiv physics.plasm-ph, math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#5643. MSC 76W05 (Magnetohydrodynamics and electrohydrodynamics), 49S05. arXiv physics.plasm-ph, math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A linear force-free (Beltrami or Taylor) magnetic field satisfies ∇ × B = α B with spatially uniform multiplier α, arising as the stationary point of magnetic energy under fixed global magnetic helicity.
 
@@ -6391,7 +6391,7 @@
 
 **Remember:** Comparing resistive diffusion to Alfvén transit in S = L v<sub>A</sub>/η fixes Sweet–Parker reconnection as S<sup>−1/2</sup>.
 
-*Makes the theorem clean to state or prove.* Rank \#5897. MSC 76W05 (Magnetohydrodynamics and electrohydrodynamics), 85A30. arXiv physics.plasm-ph, astro-ph.SR. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#7491. MSC 76W05 (Magnetohydrodynamics and electrohydrodynamics), 85A30. arXiv physics.plasm-ph, astro-ph.SR. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Lundquist number S = L v<sub>A</sub> / η is the dimensionless ratio of the resistive magnetic-diffusion timescale L²/η to the Alfvén-wave crossing timescale L/v<sub>A</sub>.
 
@@ -6409,7 +6409,7 @@
 
 **Remember:** Linearizing compressible MHD separates Alfvén modes from in-phase fast and anti-phase slow compressive waves.
 
-*Makes the theorem clean to state or prove.* Rank \#5917. MSC 76W05 (Magnetohydrodynamics and electrohydrodynamics), 76N15. arXiv physics.plasm-ph, physics.flu-dyn. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#7682. MSC 76W05 (Magnetohydrodynamics and electrohydrodynamics), 76N15. arXiv physics.plasm-ph, physics.flu-dyn. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Fast and slow magnetosonic waves are the two anisotropic compressive linear eigenmodes of ideal compressible MHD, characterized by gas-pressure and magnetic-pressure fluctuations oscillating in phase (fast) or out of phase (slow).
 
@@ -6427,7 +6427,7 @@
 
 **Remember:** Magnetic tethering swaps Rayleigh’s d(r²Ω)²/dr &lt; 0 rule for dΩ²/dr &lt; 0, destabilizing Keplerian disks.
 
-*Makes the theorem clean to state or prove.* Rank \#5934. MSC 76W05 (Magnetohydrodynamics and electrohydrodynamics), 76E25, 85A30. arXiv astro-ph.HE, physics.flu-dyn. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#7333. MSC 76W05 (Magnetohydrodynamics and electrohydrodynamics), 76E25, 85A30. arXiv astro-ph.HE, physics.flu-dyn. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The magnetorotational instability (MRI) is a linear MHD instability of differentially rotating conducting fluids threaded by a weak magnetic field whenever angular velocity Ω decreases outward (dΩ²/dr &lt; 0).
 
@@ -6445,7 +6445,7 @@
 
 **Remember:** Setting z<sup>±</sup> = u ± B/√(μ₀ρ) makes ideal MHD symmetric in z⁺ and z⁻, so pure z⁺ or z⁻ waves travel undistorted.
 
-*True by definition.* Rank \#10730. MSC 76W05 (Magnetohydrodynamics and electrohydrodynamics), 85A30. arXiv physics.flu-dyn, physics.plasm-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#10995. MSC 76W05 (Magnetohydrodynamics and electrohydrodynamics), 85A30. arXiv physics.flu-dyn, physics.plasm-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In incompressible magnetohydrodynamics with density ρ, the Elsässer variables are z<sup>±</sup> = u ± b, where b = B/√(μ₀ ρ) is the magnetic field written in Alfvén-velocity units.
 
@@ -6463,7 +6463,7 @@
 
 **Remember:** Equating Coulomb stress to conical Laplace curvature fixes the unique 49.3° equilibrium angle of charged drops.
 
-*Makes the theorem clean to state or prove.* Rank \#10749. MSC 76W05 (Magnetohydrodynamics and electrohydrodynamics), 76B45. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#10413. MSC 76W05 (Magnetohydrodynamics and electrohydrodynamics), 76B45. arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A Taylor cone is the static conical equilibrium of a conducting liquid meniscus under an electric field where outward electrostatic Maxwell pressure exactly balances inward Young–Laplace surface tension at every radius.
 
@@ -6481,7 +6481,7 @@
 
 **Remember:** Setting B·n = 0 kills the boundary term in ∫ ∇χ·B, making magnetic helicity ∫ A·B independent of gauge A.
 
-*Rules out counterexamples.* Rank \#12721. MSC 76W05 (Magnetohydrodynamics and electrohydrodynamics). arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#10176. MSC 76W05 (Magnetohydrodynamics and electrohydrodynamics). arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The magnetic helicity of a field B on a region is ∫A·B over the region, where A is any vector potential with curl A = B. The field is tangent to the boundary when B·n = 0 there, for the unit normal n.
 
@@ -6499,7 +6499,7 @@
 
 **Remember:** Deforming the Vlasov Laplace contour below the resonant pole v = ω/k proves plasma waves decay without collisions.
 
-*Makes the theorem clean to state or prove.* Rank \#1926. MSC 76X05 (Ionized gas flow in electromagnetic fields; plasmic flow), 35Q83, 82D10. arXiv physics.plasm-ph, math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#3133. MSC 76X05 (Ionized gas flow in electromagnetic fields; plasmic flow), 35Q83, 82D10. arXiv physics.plasm-ph, math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Landau damping is the collisionless exponential attenuation of electrostatic plasma waves via resonant energy exchange with particles moving near the wave phase velocity v = ω/k.
 
@@ -6518,7 +6518,7 @@
 
 **Remember:** Advecting f(x, v, t) along Lorentz characteristics conserves phase volume and generates plasma fluid moments.
 
-*Makes the theorem clean to state or prove.* Rank \#2943. MSC 76X05 (Ionized gas flow in electromagnetic fields; plasmic flow), 35Q83, 82C40. arXiv math.AP, physics.plasm-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#2685. MSC 76X05 (Ionized gas flow in electromagnetic fields; plasmic flow), 35Q83, 82C40. arXiv math.AP, physics.plasm-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Vlasov equation ∂<sub>t</sub> f + v · ∇<sub>x</sub> f + (q/m)(E + v × B) · ∇<sub>v</sub> f = 0 expresses conservation of the single-particle phase-space distribution f(x, v, t) under self-consistent collective electromagnetic fields.
 
@@ -6536,7 +6536,7 @@
 
 **Remember:** Conserving magnetic moment μ = m v\_⊥²/(2B) turns rising field strength into a mirror trapping sin²θ ≥ B<sub>0</sub>/B<sub>max</sub>.
 
-*Makes the theorem clean to state or prove.* Rank \#5967. MSC 76X05 (Ionized gas flow in electromagnetic fields; plasmic flow), 70H11. arXiv physics.plasm-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#6249. MSC 76X05 (Ionized gas flow in electromagnetic fields; plasmic flow), 70H11. arXiv physics.plasm-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The first adiabatic invariant μ = m v\_⊥² / (2B) is the magnetic moment of a gyrating plasma particle, conserved to all asymptotic orders in slowly varying magnetic fields.
 
@@ -6554,7 +6554,7 @@
 
 **Remember:** Counting toroidal-to-poloidal field windings in q(r) reduces helical external-kink stability in tokamaks to q &gt; 1.
 
-*Makes the theorem clean to state or prove.* Rank \#6934. MSC 76X05 (Ionized gas flow in electromagnetic fields; plasmic flow), 76W05, 76E25. arXiv physics.plasm-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#6186. MSC 76X05 (Ionized gas flow in electromagnetic fields; plasmic flow), 76W05, 76E25. arXiv physics.plasm-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The safety factor q(r) on a toroidal magnetic flux surface is the winding ratio measuring how many toroidal revolutions a helical field line completes per single poloidal revolution.
 
@@ -6572,7 +6572,7 @@
 
 **Remember:** Monotone shielding across a wall Debye sheath forces ions to enter at or above ion sound speed √(k<sub>B</sub> T<sub>e</sub>/m<sub>i</sub>).
 
-*Makes the theorem clean to state or prove.* Rank \#8081. MSC 76X05 (Ionized gas flow in electromagnetic fields; plasmic flow), 35Q83. arXiv physics.plasm-ph, math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#8800. MSC 76X05 (Ionized gas flow in electromagnetic fields; plasmic flow), 35Q83. arXiv physics.plasm-ph, math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Debye sheath is a thin, positively charged boundary layer of thickness several Debye lengths λ<sub>D</sub> that shields a negatively biased wall from the quasi-neutral plasma bulk.
 
@@ -6590,7 +6590,7 @@
 
 **Remember:** Equating electron and ion fluxes fixes an internal electric field locking both species to one diffusivity D<sub>a</sub>.
 
-*Makes the theorem clean to state or prove.* Rank \#11448. MSC 76X05 (Ionized gas flow in electromagnetic fields; plasmic flow), 76R50. arXiv physics.plasm-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#9847. MSC 76X05 (Ionized gas flow in electromagnetic fields; plasmic flow), 76R50. arXiv physics.plasm-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Ambipolar diffusion is the coupled transport of electrons and positive ions in a quasi-neutral plasma constrained by a self-consistent charge-separation electric field so both species diffuse at equal flux.
 
@@ -6608,7 +6608,7 @@
 
 **Remember:** Writing axisymmetric B via poloidal flux ψ(r, z) enforces ∇·B = 0 and reduces J × B = ∇p to one scalar PDE.
 
-*True by definition.* Rank \#12842. MSC 76X05 (Ionized gas flow in electromagnetic fields; plasmic flow), 76W05. arXiv physics.plasm-ph, math.AP. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#10717. MSC 76X05 (Ionized gas flow in electromagnetic fields; plasmic flow), 76W05. arXiv physics.plasm-ph, math.AP. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In cylindrical coordinates (r, θ, z), the poloidal magnetic flux function ψ(r, z) represents an axisymmetric divergence-free magnetic field as B = (1/r)∇ψ × ê\_θ + (F/r)ê\_θ.
 
@@ -6626,7 +6626,7 @@
 
 **Remember:** Static spherical symmetry collapses Einstein–Euler PDEs into the TOV pressure ODE, capping neutron-star mass.
 
-*Makes the theorem clean to state or prove.* Rank \#2967. MSC 76Y05 (Quantum hydrodynamics and relativistic hydrodynamics), 83C55. arXiv gr-qc, astro-ph.HE. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#4244. MSC 76Y05 (Quantum hydrodynamics and relativistic hydrodynamics), 83C55. arXiv gr-qc, astro-ph.HE. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Tolman–Oppenheimer–Volkoff (TOV) equation is the nonlinear first-order radial ODE governing hydrostatic pressure balance P(r) inside a static, spherically symmetric general-relativistic perfect fluid.
 
@@ -6644,7 +6644,7 @@
 
 **Remember:** Replacing N-boson scattering by a contact pseudopotential collapses condensate flow to one cubic Schrödinger PDE.
 
-*Makes the theorem clean to state or prove.* Rank \#3656. MSC 76Y05 (Quantum hydrodynamics and relativistic hydrodynamics), 35Q55, 81V73. arXiv cond-mat.quant-gas, math-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#4376. MSC 76Y05 (Quantum hydrodynamics and relativistic hydrodynamics), 35Q55, 81V73. arXiv cond-mat.quant-gas, math-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Gross–Pitaevskii equation iℏ ∂<sub>t</sub> ψ = (−(ℏ²/2m)∇² + V + g \|ψ\|²) ψ is the mean-field Hartree–Fock nonlinear Schrödinger equation for a dilute Bose–Einstein condensate with contact coupling g = 4πℏ² a<sub>s</sub> / m.
 
@@ -6662,7 +6662,7 @@
 
 **Remember:** Linearly mixing opposite-momentum boson operators diagonalizes the quadratic Hamiltonian into acoustic phonons.
 
-*Makes the theorem clean to state or prove.* Rank \#5988. MSC 76Y05 (Quantum hydrodynamics and relativistic hydrodynamics), 81V73. arXiv cond-mat.quant-gas, math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#5584. MSC 76Y05 (Quantum hydrodynamics and relativistic hydrodynamics), 81V73. arXiv cond-mat.quant-gas, math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Bogoliubov transformation is a canonical linear isomorphism mixing creation and annihilation operators of opposite momenta (a<sub>k</sub>, a<sub>−k</sub>†) into quasiparticle operators while preserving commutation relations.
 
@@ -6680,7 +6680,7 @@
 
 **Remember:** Out-of-phase normal and superfluid motion makes temperature obey a wave equation instead of heat diffusion.
 
-*Makes the theorem clean to state or prove.* Rank \#8104. MSC 76Y05 (Quantum hydrodynamics and relativistic hydrodynamics), 82D50. arXiv cond-mat.quant-gas, physics.flu-dyn. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#7629. MSC 76Y05 (Quantum hydrodynamics and relativistic hydrodynamics), 82D50. arXiv cond-mat.quant-gas, physics.flu-dyn. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Second sound is a propagating wave mode of temperature and entropy in a superfluid in which the normal and superfluid components oscillate strictly out of phase at nearly constant total mass density.
 
@@ -6698,7 +6698,7 @@
 
 **Remember:** Promoting heat flux to a relaxing variable restores hyperbolic subluminal signal speeds in relativistic fluids.
 
-*Rules out counterexamples.* Rank \#8123. MSC 76Y05 (Quantum hydrodynamics and relativistic hydrodynamics), 80A19, 35L60. arXiv gr-qc, physics.flu-dyn. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#9327. MSC 76Y05 (Quantum hydrodynamics and relativistic hydrodynamics), 80A19, 35L60. arXiv gr-qc, physics.flu-dyn. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Causal relativistic heat conduction (Cattaneo–Israel–Stewart extended thermodynamics) promotes heat flux and viscous stresses from instantaneous gradients to independent dynamical variables obeying finite-relaxation-time hyperbolic equations.
 
@@ -6716,7 +6716,7 @@
 
 **Remember:** Packing energy, pressure, and four-velocity into T<sup>μν</sup> = (e+p)u<sup>μ</sup> u<sup>ν</sup> + p g<sup>μν</sup> encodes Euler in ∇\_μ T<sup>μν</sup> = 0.
 
-*True by definition.* Rank \#9974. MSC 76Y05 (Quantum hydrodynamics and relativistic hydrodynamics). arXiv gr-qc, physics.flu-dyn. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#12325. MSC 76Y05 (Quantum hydrodynamics and relativistic hydrodynamics). arXiv gr-qc, physics.flu-dyn. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The stress–energy tensor of a relativistic perfect fluid with rest-frame energy density e, isotropic pressure p, and unit four-velocity u<sup>μ</sup> (c = 1) is T<sup>μν</sup> = (e + p)u<sup>μ</sup> u<sup>ν</sup> + p g<sup>μν</sup>.
 
@@ -6734,7 +6734,7 @@
 
 **Remember:** Defining superfluid speed u = (ℏ/m)∇φ from wavefunction phase φ quantizes vortex circulation in steps of h/m.
 
-*True by definition.* Rank \#12366. MSC 76Y05 (Quantum hydrodynamics and relativistic hydrodynamics), 76A25. arXiv cond-mat.quant-gas, physics.flu-dyn. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#10038. MSC 76Y05 (Quantum hydrodynamics and relativistic hydrodynamics), 76A25. arXiv cond-mat.quant-gas, physics.flu-dyn. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** In a superfluid described by a single-valued macroscopic wavefunction Ψ = √ρ e<sup>iφ</sup>, the superfluid velocity is defined as u = (ℏ/m)∇φ away from nodal vortex cores where ρ = 0.
 
@@ -6752,7 +6752,7 @@
 
 **Remember:** Writing ψ = √ρ e<sup>iS/ℏ</sup> splits Schrödinger's equation into continuity and Euler flow with Bohm pressure.
 
-*True by definition.* Rank \#13156. MSC 76Y05 (Quantum hydrodynamics and relativistic hydrodynamics). arXiv quant-ph, physics.flu-dyn. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#11807. MSC 76Y05 (Quantum hydrodynamics and relativistic hydrodynamics). arXiv quant-ph, physics.flu-dyn. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Madelung transformation writes a spinless wavefunction in polar form ψ = √ρ e<sup>iS/ℏ</sup>, defining probability fluid density ρ = \|ψ\|², velocity u = ∇S/m, and quantum potential Q = −(ℏ²/2m)(Δ√ρ)/√ρ.
 
@@ -6770,7 +6770,7 @@
 
 **Remember:** Legendre surface-slip modes fix Stokes swimming speed from B<sub>1</sub> and pusher/puller flow from β = B<sub>2</sub>/B<sub>1</sub>.
 
-*Makes the theorem clean to state or prove.* Rank \#9010. MSC 76Z10 (Biopropulsion in water and in air), 76D07. arXiv physics.flu-dyn, cond-mat.soft. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#12155. MSC 76Z10 (Biopropulsion in water and in air), 76D07. arXiv physics.flu-dyn, cond-mat.soft. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Lighthill–Blake squirmer models a ciliated or phoretic spherical microswimmer in Stokes flow by prescribing an axisymmetric tangential slip velocity expanded in associated Legendre modes B<sub>n</sub> on its surface.
 
@@ -6788,7 +6788,7 @@
 
 **Remember:** Stationary kinetic action on SDiff makes acceleration orthogonal to solenoidal fields, so it equals −∇p.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#6300. MSC 76A02 (Foundations of fluid mechanics), 58D05. arXiv physics.flu-dyn. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#8748. MSC 76A02 (Foundations of fluid mechanics), 58D05. arXiv physics.flu-dyn. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A parcel map is a volume-preserving diffeomorphism, a smooth map with smooth inverse, that sends each fluid parcel to its current position. A geodesic of parcel maps is a path of them whose action is stationary under variations with fixed endpoints. The action is the time integral of the kinetic energy ½∫\|parcel speed\|².
 
@@ -6806,7 +6806,7 @@
 
 **Remember:** Transported tangent Hölder derivatives stay bounded via log-Lipschitz bounds, keeping C<sup>1+γ</sup> patches smooth.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13306. MSC 76B47 (Vortex flows for incompressible inviscid fluids), 35Q31, 76B03. arXiv math.AP. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13269. MSC 76B47 (Vortex flows for incompressible inviscid fluids), 35Q31, 76B03. arXiv math.AP. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A vortex patch is a planar Euler flow whose vorticity is the indicator function of a bounded domain D(t). Take a Hölder vector field X tangent to the boundary of D(t). The patch has striated regularity if the derivative of the vorticity along X is a Hölder distribution of negative order.
 
@@ -6824,7 +6824,7 @@
 
 **Remember:** Splitting separation into Re<sup>−5/8</sup>, Re<sup>−1/2</sup>, and Re<sup>−3/8</sup> decks couples wall displacement back to outer pressure.
 
-*Rules out counterexamples.* Rank \#7251. MSC 76D09 (Viscous-inviscid interaction), 76D10. arXiv physics.flu-dyn, math.AP. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#12370. MSC 76D09 (Viscous-inviscid interaction), 76D10. arXiv physics.flu-dyn, math.AP. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Triple-deck theory is a matched asymptotic structure over streamwise length Re<sup>−3/8</sup> consisting of a viscous nonlinear lower deck (thickness Re<sup>−5/8</sup>), an inviscid rotational main deck (Re<sup>−1/2</sup>), and an irrotational upper deck (Re<sup>−3/8</sup>).
 
@@ -6842,7 +6842,7 @@
 
 **Remember:** Defining statistical solutions as invariant phase-space measures equates long-time flow averages to ensemble averages.
 
-*Makes the theorem clean to state or prove.* Rank \#9328. MSC 76D06 (Statistical solutions of Navier-Stokes and related equations), 37A30. arXiv math.AP, math.DS. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#9554. MSC 76D06 (Statistical solutions of Navier-Stokes and related equations), 37A30. arXiv math.AP, math.DS. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An ergodic invariant measure for a dissipative fluid flow is a probability measure on phase space preserved by the solution semigroup whose only invariant subsets have measure zero or one.
 
@@ -6860,7 +6860,7 @@
 
 **Remember:** Assigning fractal dimension D(h) to local Hölder exponent h yields nonlinear structure exponents ζ<sub>p</sub> = inf<sub>h</sub>(ph + 3 − D(h)).
 
-*Makes the theorem clean to state or prove.* Rank \#6327. MSC 76F05 (Isotropic turbulence; homogeneous turbulence), 28A80. arXiv physics.flu-dyn, nlin.CD. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#8763. MSC 76F05 (Isotropic turbulence; homogeneous turbulence), 28A80. arXiv physics.flu-dyn, nlin.CD. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Parisi–Frisch multifractal model assigns a continuous spectrum of local velocity Hölder exponents h (\|δu<sub>r</sub>\| \~ r<sup>h</sup>) supported on nested fractal sets of Hausdorff dimension D(h) rather than Kolmogorov's single exponent h = 1/3.
 
@@ -6878,7 +6878,7 @@
 
 **Remember:** Integrating out high-k velocity shells renormalizes viscosity into an infrared fixed point recovering Kolmogorov scaling.
 
-*Makes the theorem clean to state or prove.* Rank \#6341. MSC 76F30 (Renormalization and other field-theoretical methods for turbulence), 82B28. arXiv physics.flu-dyn, cond-mat.stat-mech. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#4201. MSC 76F30 (Renormalization and other field-theoretical methods for turbulence), 82B28. arXiv physics.flu-dyn, cond-mat.stat-mech. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The renormalization group (RG) in turbulence systematically coarse-grains stochastically forced Navier–Stokes equations by integrating out thin high-wavenumber shells and rescaling lengths, times, and effective viscosity.
 
@@ -6896,7 +6896,7 @@
 
 **Remember:** Treating laminar flow as an absorbing state maps splitting and decaying turbulent puffs onto directed percolation exponents.
 
-*Makes the theorem clean to state or prove.* Rank \#8413. MSC 76F06 (Transition to turbulence), 82B43. arXiv physics.flu-dyn, cond-mat.stat-mech. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#13077. MSC 76F06 (Transition to turbulence), 82B43. arXiv physics.flu-dyn, cond-mat.stat-mech. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Directed percolation (DP) is the canonical nonequilibrium universality class of continuous phase transitions from an active fluctuating phase into a unique absorbing state from which the system cannot escape spontaneously.
 
@@ -6914,7 +6914,7 @@
 
 **Remember:** Reconstructing discharge hu and total head keeps discrete steady currents exact across uneven beds.
 
-*Makes the theorem clean to state or prove.* Rank \#13135. MSC 76M12 (Finite volume methods applied to problems in fluid mechanics). arXiv math.NA, physics.flu-dyn. Level 4: research. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#13433. MSC 76M12 (Finite volume methods applied to problems in fluid mechanics). arXiv math.NA, physics.flu-dyn. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For one-dimensional shallow water, let h be depth, u velocity, b bed height and g gravity. The equilibrium variables are the discharge hu and the total head b + h + u²/(2g). A scheme that reconstructs them rebuilds point values from these two quantities, not from depth and velocity.
 
@@ -6932,7 +6932,7 @@
 
 **Remember:** Adding kinetic difference to the convex tangent gap of internal energy forces weak gas flows to match smooth ones.
 
-*Makes the theorem clean to state or prove.* Rank \#12025. MSC 76N10 (Existence, uniqueness, and regularity theory for compressible fluids and gas dynamics). arXiv math.AP, physics.flu-dyn. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#12992. MSC 76N10 (Existence, uniqueness, and regularity theory for compressible fluids and gas dynamics). arXiv math.AP, physics.flu-dyn. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The relative energy compares density ρ and velocity u with a comparison pair r, v. It is the integral of ρ\|u − v\|²/2 + H(ρ) − H(r) − H′(r)(ρ − r), with H the internal energy per volume. This adds the kinetic energy of the velocity difference to the gap between H and its tangent line at r.
 
@@ -6950,7 +6950,7 @@
 
 **Remember:** Subtracting surface-map distortion via G = Df − (∂<sub>z</sub> f)Dη prevents derivative loss in wave estimates.
 
-*True by definition.* Rank \#12037. MSC 76N30 (Waves in compressible fluids). arXiv math.AP, physics.flu-dyn. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#12936. MSC 76N30 (Waves in compressible fluids). arXiv math.AP, physics.flu-dyn. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The good unknown G = Df − (∂zf)Dη corrects the fourth-order tangential derivative Df of a field f in flattened coordinates. It removes the part (∂zf)Dη that comes from differentiating the vertical coordinate map η, where ∂zf is the physical vertical derivative.
 
@@ -6968,7 +6968,7 @@
 
 **Remember:** Writing transport as ∂<sub>x</sub>(AU) + A<sup>T</sup> ∂<sub>x</sub> U turns interior energy production into a pure boundary flux.
 
-*True by definition.* Rank \#12505. MSC 76N06 (Compressible Navier-Stokes equations). arXiv math.AP, physics.flu-dyn. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#13081. MSC 76N06 (Compressible Navier-Stokes equations). arXiv math.AP, physics.flu-dyn. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A transport term is in skew-symmetric form when it is written as ∂ₓ(AU) + Aᵀ∂ₓU, for state vector U and coefficient matrix A. The energy is quadratic: half the integral of UᵀU.
 
@@ -6986,7 +6986,7 @@
 
 **Remember:** Center velocity and relative speed stay fixed in collisions, so the operator acts on angle θ alone.
 
-*Makes the theorem clean to state or prove.* Rank \#13464. MSC 76P05 (Rarefied gas flows, Boltzmann equation in fluid mechanics). arXiv math.AP, physics.flu-dyn. Level 4: research. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#13362. MSC 76P05 (Rarefied gas flows, Boltzmann equation in fluid mechanics). arXiv math.AP, physics.flu-dyn. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The pair coordinates of two distinct planar velocities v, w are their average (v + w)/2, their relative speed \|v − w\| and the angle θ of v − w. Exchanging the particles shifts θ by π.
 
@@ -7004,7 +7004,7 @@
 
 **Remember:** Sorting density heaviest-at-bottom at fixed level-set volumes turns gravitational energy into a Lyapunov bound.
 
-*Makes the theorem clean to state or prove.* Rank \#12938. MSC 76S05 (Flows in porous media; filtration; seepage). arXiv math.AP, physics.flu-dyn. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#13413. MSC 76S05 (Flows in porous media; filtration; seepage). arXiv math.AP, physics.flu-dyn. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The sorted density rearranges the fluid vertically, heaviest at the bottom, keeping the volume of each density range. Excess energy is the gravitational energy above that of the sorted state, the lowest energy any volume-preserving transport can reach (our own).
 
@@ -7022,7 +7022,7 @@
 
 **Remember:** Non-increasing density and finite central pressure in the TOV ODE force compactness 2GM/(Rc²) &lt; 8/9 for stars.
 
-*Makes the theorem clean to state or prove.* Rank \#5466. MSC 76Y05 (Quantum hydrodynamics and relativistic hydrodynamics), 83C55, 85A15. arXiv gr-qc, math-ph. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#8863. MSC 76Y05 (Quantum hydrodynamics and relativistic hydrodynamics), 83C55, 85A15. arXiv gr-qc, math-ph. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Buchdahl's bound is the universal compactness inequality 2GM / (R c²) &lt; 8/9 satisfied by any static, spherically symmetric isotropic relativistic fluid with non-increasing radial density ρ′(r) ≤ 0 and finite central pressure.
 
@@ -7040,7 +7040,7 @@
 
 **Remember:** Packaging flow u and sound speed c into a Lorentzian metric g<sub>μν</sub> turns sound waves into curved-space scalars.
 
-*Makes the theorem clean to state or prove.* Rank \#8432. MSC 76Y05 (Quantum hydrodynamics and relativistic hydrodynamics), 76Q05, 83C57. arXiv gr-qc, physics.flu-dyn. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#12313. MSC 76Y05 (Quantum hydrodynamics and relativistic hydrodynamics), 76Q05, 83C57. arXiv gr-qc, physics.flu-dyn. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Unruh acoustic (sonic) metric is an effective (3+1)-dimensional Lorentzian metric constructed from a barotropic irrotational fluid's velocity u, density ρ, and local sound speed c.
 

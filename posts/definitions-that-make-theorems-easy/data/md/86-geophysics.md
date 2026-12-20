@@ -2,7 +2,7 @@
 
 **Remember:** Assigning each rigid plate an angular velocity ω gives v = ω × r, aligning transform faults to small circles.
 
-*True by definition.* Rank \#3788. MSC 86A60 (Geological problems), 86A30. arXiv physics.geo-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2033. MSC 86A60 (Geological problems), 86A30. arXiv physics.geo-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An Euler pole is the point where the rotation axis of a rigid spherical cap pierces Earth's surface, with plate motion specified by an angular velocity vector ω along that axis.
 
@@ -20,7 +20,7 @@
 
 **Remember:** S-waves travel at √(μ/ρ), so vanishing shear modulus μ = 0 in liquids blocks them across Earth's outer core.
 
-*True by definition.* Rank \#4867. MSC 86A15 (Seismology (including tsunami modeling), earthquakes), 74J10. arXiv physics.geo-ph. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#3014. MSC 86A15 (Seismology (including tsunami modeling), earthquakes), 74J10. arXiv physics.geo-ph. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An S wave (shear wave) is a transverse elastic body wave whose restoring force is shear stress, propagating in an isotropic solid of shear modulus μ and density ρ at speed β = √(μ/ρ).
 
@@ -38,7 +38,7 @@
 
 **Remember:** Hydraulic head h = z + p/(ρg) merges elevation and pressure so groundwater flows strictly down −∇h.
 
-*True by definition.* Rank \#6556. MSC 86A05 (Hydrology, hydrography, oceanography), 92F05. arXiv physics.geo-ph. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1604. MSC 86A05 (Hydrology, hydrography, oceanography), 92F05. arXiv physics.geo-ph. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The hydraulic head of slow-moving groundwater is h = z + p/(ρg), the sum of elevation head z and pressure head p/(ρg) measured in length units.
 
@@ -56,7 +56,7 @@
 
 **Remember:** Tidal force subtracts center-of-mass gravity from local pull, leaving symmetric stretching on both sides.
 
-*True by definition.* Rank \#8581. MSC 86A05 (Hydrology, hydrography, oceanography), 86A30. arXiv physics.geo-ph. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#3412. MSC 86A05 (Hydrology, hydrography, oceanography), 86A30. arXiv physics.geo-ph. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The tidal force at a point on Earth is the local gravitational pull of the Moon or Sun minus the gravitational pull at Earth's center of mass, equivalently the spatial gradient of that field.
 
@@ -74,7 +74,7 @@
 
 **Remember:** Seismic impedance Z = ρv packs density and speed together so normal reflection is (Z<sub>2</sub> − Z<sub>1</sub>)/(Z<sub>2</sub> + Z<sub>1</sub>).
 
-*True by definition.* Rank \#10441. MSC 86A15 (Seismology (including tsunami modeling), earthquakes), 86A20. arXiv physics.geo-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#4398. MSC 86A15 (Seismology (including tsunami modeling), earthquakes), 86A20. arXiv physics.geo-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The acoustic or seismic impedance of a rock layer is Z = ρv, the product of its mass density ρ and seismic wave velocity v.
 
@@ -92,7 +92,7 @@
 
 **Remember:** Equal pressure below a compensation depth fixes Airy mountain root depth directly to hρ<sub>c</sub>/(ρ<sub>m</sub> − ρ<sub>c</sub>).
 
-*True by definition.* Rank \#10589. MSC 86A20 (Potentials, prospecting), 86A60. arXiv physics.geo-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4050. MSC 86A20 (Potentials, prospecting), 86A60. arXiv physics.geo-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The isostatic depth of compensation is a horizontal depth below which hydrostatic pressure is uniform everywhere, so every vertical rock column above it has the same total mass per unit area.
 
@@ -110,7 +110,7 @@
 
 **Remember:** Planetary albedo α is the reflected fraction of sunlight, fixing radiative balance to (1 − α)S/4 = σT<sub>e</sub>⁴.
 
-*True by definition.* Rank \#10989. MSC 86A08 (Climate science and climate modeling), 86A10. arXiv physics.ao-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#3490. MSC 86A08 (Climate science and climate modeling), 86A10. arXiv physics.ao-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Planetary albedo α is the fraction of incoming solar radiation diffusely reflected back to space by a planet, ranging from 0 for a perfect absorber to 1 for a perfect reflector.
 
@@ -128,7 +128,7 @@
 
 **Remember:** Bouguer anomaly subtracts ellipsoid gravity, elevation, and rock slab so residuals reveal hidden mass.
 
-*True by definition.* Rank \#11928. MSC 86A20 (Potentials, prospecting), 86A30. arXiv physics.geo-ph. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#6616. MSC 86A20 (Potentials, prospecting), 86A30. arXiv physics.geo-ph. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Bouguer gravity anomaly is observed surface gravity minus normal reference-ellipsoid gravity, adjusted for measurement elevation (free-air correction) and the gravitational pull of rock between the station and sea level.
 
@@ -146,7 +146,7 @@
 
 **Remember:** Projecting a sphere from its center onto a tangent plane maps every central plane—every great circle—to a line.
 
-*True by definition.* Rank \#13370. MSC 86A30 (Geodesy, mapping problems). arXiv physics.geo-ph. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4103. MSC 86A30 (Geodesy, mapping problems). arXiv physics.geo-ph. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The gnomonic projection maps each point in an open hemisphere along the ray from the sphere's center onto a tangent plane.
 
@@ -164,7 +164,7 @@
 
 **Remember:** Rossby number Ro = U/(fL) weighs inertia against rotation, reducing Navier–Stokes to geostrophy when Ro ≪ 1.
 
-*True by definition.* Rank \#2809. MSC 86A04 (General questions in geophysics), 86A05, 86A10. arXiv physics.ao-ph, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#1199. MSC 86A04 (General questions in geophysics), 86A05, 86A10. arXiv physics.ao-ph, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Rossby number Ro = U/(fL) is the dimensionless ratio of inertial acceleration to Coriolis acceleration for a flow of speed U, length scale L, and Coriolis frequency f.
 
@@ -182,7 +182,7 @@
 
 **Remember:** Squared buoyancy frequency N² = −gρ′(z)/ρ<sub>0</sub> turns vertical motion into x″ = −N²x, separating waves from overturn.
 
-*True by definition.* Rank \#4577. MSC 86A10 (Meteorology and atmospheric physics), 86A05, 85A15. arXiv physics.ao-ph, astro-ph.SR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#3516. MSC 86A10 (Meteorology and atmospheric physics), 86A05, 85A15. arXiv physics.ao-ph, astro-ph.SR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** In a resting fluid with density ρ(z) at height z, the squared buoyancy frequency is N² = −gρ′(z)/ρ₀. Here g is gravitational acceleration and ρ₀ is a constant positive reference density for inertia. The quantity N² is the buoyant restoring acceleration per unit height on a parcel that is lifted while keeping its density (our own).
 
@@ -198,7 +198,7 @@
 
 **Remember:** Magnetic Reynolds number R<sub>m</sub> = UL/η pits induction against decay, freezing flux into fluid flow when R<sub>m</sub> ≫ 1.
 
-*True by definition.* Rank \#5494. MSC 86A25 (Geo-electricity and geomagnetism). arXiv physics.geo-ph, physics.plasm-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#1971. MSC 86A25 (Geo-electricity and geomagnetism). arXiv physics.geo-ph, physics.plasm-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The magnetic Reynolds number R<sub>m</sub> = UL/η is the dimensionless ratio of magnetic advection to magnetic diffusion in a conductor of speed U, scale L, and magnetic diffusivity η.
 
@@ -216,7 +216,7 @@
 
 **Remember:** Kriging minimizes estimation variance under ∑ w<sub>i</sub> = 1, yielding the unique best linear unbiased spatial predictor.
 
-*True by definition.* Rank \#5655. MSC 86A32 (Geostatistics). arXiv stat.ME, physics.geo-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#2975. MSC 86A32 (Geostatistics). arXiv stat.ME, physics.geo-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Ordinary kriging estimates a field at x<sub>0</sub> as ∑ w<sub>i</sub> Z(x<sub>i</sub>) with weights w<sub>i</sub> chosen to minimize expected squared error E\[(∑ w<sub>i</sub> Z(x<sub>i</sub>) − Z(x<sub>0</sub>))²\] subject to the unbiasedness constraint ∑ w<sub>i</sub> = 1.
 
@@ -234,7 +234,7 @@
 
 **Remember:** Slowness u = 1/v makes travel time T = ∫ u ds linear and keeps horizontal slowness u sin θ constant on rays.
 
-*True by definition.* Rank \#7344. MSC 86A15 (Seismology (including tsunami modeling), earthquakes), 86A22. arXiv physics.geo-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#7001. MSC 86A15 (Seismology (including tsunami modeling), earthquakes), 86A22. arXiv physics.geo-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In seismology, slowness is the reciprocal of wave velocity, u = 1/v, with dimensions of time per unit distance; the horizontal slowness (ray parameter) along a ray at incidence angle θ is p = u sin θ.
 
@@ -252,7 +252,7 @@
 
 **Remember:** Variogram 2γ(h) = E\[(Z(x + h) − Z(x))²\] uses increments so spatial correlation works without a known mean.
 
-*True by definition.* Rank \#7528. MSC 86A32 (Geostatistics). arXiv stat.ME, physics.geo-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#4222. MSC 86A32 (Geostatistics). arXiv stat.ME, physics.geo-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a spatial random field Z(x) with stationary increments, the variogram is 2γ(h) = E\[(Z(x + h) − Z(x))²\], and half of it is the semivariogram γ(h).
 
@@ -270,7 +270,7 @@
 
 **Remember:** Optical depth τ = ∫ α ds integrates extinction along a ray so transmittance becomes universal decay e<sup>(−τ)</sup>.
 
-*True by definition.* Rank \#7995. MSC 86A08 (Climate science and climate modeling), 86A10, 80A21. arXiv physics.ao-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1693. MSC 86A08 (Climate science and climate modeling), 86A10, 80A21. arXiv physics.ao-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The optical depth τ along a ray path is the line integral τ = ∫ α(s) ds of the local extinction coefficient (absorption plus scattering per unit length) through an atmosphere.
 
@@ -288,7 +288,7 @@
 
 **Remember:** The geoid is the gravity-plus-rotation equipotential fitting mean sea level, so plumb lines meet it orthogonally.
 
-*True by definition.* Rank \#8147. MSC 86A30 (Geodesy, mapping problems). arXiv physics.geo-ph. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#4359. MSC 86A30 (Geodesy, mapping problems). arXiv physics.geo-ph. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The geoid is the surface on which Earth's effective gravitational potential, including the effect of rotation, is constant, chosen to fit mean sea level.
 
@@ -304,7 +304,7 @@
 
 **Remember:** Radiative forcing ΔF measures flux imbalance at fixed surface temperature, making climate drivers additive.
 
-*True by definition.* Rank \#9359. MSC 86A08 (Climate science and climate modeling), 92F05. arXiv physics.ao-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#3909. MSC 86A08 (Climate science and climate modeling), 92F05. arXiv physics.ao-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Radiative forcing ΔF is the net change in downward minus upward radiative irradiance at the top of the atmosphere (or tropopause) caused by an imposed agent while surface temperature is held fixed.
 
@@ -322,7 +322,7 @@
 
 **Remember:** Mercator plots longitude against ∫ sec φ dφ to match horizontal stretch, turning compass courses into lines.
 
-*True by definition.* Rank \#9508. MSC 86A30 (Geodesy, mapping problems). arXiv physics.geo-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#2524. MSC 86A30 (Geodesy, mapping problems). arXiv physics.geo-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The spherical Mercator map uses longitude as its horizontal coordinate and the integral of the secant of latitude from the equator as its vertical coordinate.
 
@@ -340,7 +340,7 @@
 
 **Remember:** Geopotential height scales altitude by g/g<sub>0</sub>, canceling varying gravity so hydrostatic balance stays dp/dZ = −ρg<sub>0</sub>.
 
-*True by definition.* Rank \#11242. MSC 86A10 (Meteorology and atmospheric physics). arXiv physics.geo-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#6652. MSC 86A10 (Meteorology and atmospheric physics). arXiv physics.geo-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Geopotential height is the work per unit mass needed to lift air against gravity from a reference level, divided by a fixed standard gravity. Each step of it is the geometric step times local gravity over standard gravity (our own).
 
@@ -356,7 +356,7 @@
 
 **Remember:** Spherical-harmonic Gauss coefficients split core fields (r<sup>(−l−1)</sup>) from external currents (r<sup>l</sup>) cleanly.
 
-*True by definition.* Rank \#11660. MSC 86A25 (Geo-electricity and geomagnetism), 86A20. arXiv physics.geo-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#7521. MSC 86A25 (Geo-electricity and geomagnetism), 86A20. arXiv physics.geo-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** In Earth's nearly current-free atmosphere, the magnetic field is B = −∇V where the harmonic scalar potential V is expanded in spherical harmonics weighted by Gauss coefficients g<sub>l</sub><sup>m</sup> and h<sub>l</sub><sup>m</sup>.
 
@@ -374,7 +374,7 @@
 
 **Remember:** Radiative damping λ = −∂N/∂T sums additively across feedbacks and guarantees climate stability when λ &gt; 0.
 
-*True by definition.* Rank \#12252. MSC 86A08 (Climate science and climate modeling). arXiv physics.ao-ph. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#6726. MSC 86A08 (Climate science and climate modeling). arXiv physics.ao-ph. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The climate feedback parameter λ = −∂N/∂T is the net increase in outgoing top-of-atmosphere radiative flux per degree of global surface warming, decomposed as λ = ∑ λ<sub>i</sub> across Planck, water-vapor, cloud, and albedo feedbacks.
 
@@ -392,7 +392,7 @@
 
 **Remember:** Moist static energy c<sub>p</sub> T + gz + L<sub>v</sub> q trades latent heat for warmth, staying conserved even as vapor condenses.
 
-*True by definition.* Rank \#12442. MSC 86A10 (Meteorology and atmospheric physics). arXiv physics.ao-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#8697. MSC 86A10 (Meteorology and atmospheric physics). arXiv physics.ao-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The moist static energy of an air parcel is h = c<sub>p</sub> T + gz + L<sub>v</sub> q, combining sensible enthalpy c<sub>p</sub> T, gravitational potential energy gz, and latent heat L<sub>v</sub> q of water vapor specific humidity q.
 
@@ -410,7 +410,7 @@
 
 **Remember:** Disturbing potential T = W − U cancels Earth's spin, leaving a harmonic exterior field with geoid height T/γ.
 
-*True by definition.* Rank \#12518. MSC 86A20 (Potentials, prospecting), 86A30. arXiv physics.geo-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#6428. MSC 86A20 (Potentials, prospecting), 86A30. arXiv physics.geo-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The disturbing potential T = W − U is the difference between Earth's actual gravity potential W and the normal potential U of a rotating reference ellipsoid of equal mass and spin.
 
@@ -428,7 +428,7 @@
 
 **Remember:** Electromagnetic skin depth δ = √(2/(ωμσ)) grows at lower frequency, letting surface E/H ratios sound Earth's depth.
 
-*True by definition.* Rank \#12743. MSC 86A25 (Geo-electricity and geomagnetism), 86A20. arXiv physics.geo-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#7087. MSC 86A25 (Geo-electricity and geomagnetism), 86A20. arXiv physics.geo-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The electromagnetic skin depth δ = √(2/(ωμσ)) is the depth over which an oscillating electromagnetic field of angular frequency ω decays by 1/e inside a conductor of conductivity σ and permeability μ.
 
@@ -446,7 +446,7 @@
 
 **Remember:** Glen's power law ε̇<sub>e</sub> = Aτ<sub>e</sub><sup>n</sup> (n ≈ 3) turns ice flow into invariant viscosity concentrating shear at the bed.
 
-*True by definition.* Rank \#12793. MSC 86A40 (Glaciology). arXiv physics.geo-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#10756. MSC 86A40 (Glaciology). arXiv physics.geo-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Glen–Nye flow law models glacier ice as an isotropic incompressible power-law fluid relating effective strain rate ε̇<sub>e</sub> and effective deviatoric stress τ<sub>e</sub> via ε̇<sub>e</sub> = A τ<sub>e</sub><sup>n</sup>, with n ≈ 3.
 
@@ -464,7 +464,7 @@
 
 **Remember:** Tissot's ellipse maps a tiny circle with semiaxes a, b, directly testing conformality (a = b) and area (ab = 1).
 
-*True by definition.* Rank \#13209. MSC 86A30 (Geodesy, mapping problems). arXiv physics.geo-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#7009. MSC 86A30 (Geodesy, mapping problems). arXiv physics.geo-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Tissot's indicatrix at a point on a globe is the ellipse formed by the differential of a map projection acting on an infinitesimal unit circle, with semiaxes a and b equal to the extreme local scale factors.
 
@@ -482,7 +482,7 @@
 
 **Remember:** Ursell number (H/h)(λ/h)² pits nonlinearity against dispersion, marking where linear tsunamis turn into solitons.
 
-*True by definition.* Rank \#13308. MSC 86A15 (Seismology (including tsunami modeling), earthquakes), 86A05. arXiv physics.ao-ph, nlin.PS. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#7475. MSC 86A15 (Seismology (including tsunami modeling), earthquakes), 86A05. arXiv physics.ao-ph, nlin.PS. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For shallow-water surface gravity waves of height H and wavelength λ over water depth h, the Ursell number is U = (H/h)(λ/h)², the ratio of relative amplitude nonlinearity to relative depth-dispersion.
 
@@ -500,7 +500,7 @@
 
 **Remember:** Lambert azimuthal keeps bearings and sets map radius to sphere chords, matching cap area to disk area.
 
-*True by definition.* Rank \#13328. MSC 86A30 (Geodesy, mapping problems). arXiv physics.geo-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#7249. MSC 86A30 (Geodesy, mapping problems). arXiv physics.geo-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The spherical Lambert azimuthal equal-area map keeps each point's bearing from the center. It puts the point at map radius equal to the straight chord length to the center, not the distance along the surface.
 
@@ -518,7 +518,7 @@
 
 **Remember:** Bingham yield stress τ<sub>0</sub> keeps lava rigid below threshold, fixing stopped thickness on slope θ to τ<sub>0</sub>/(ρg sin θ).
 
-*True by definition.* Rank \#13409. MSC 86A70 (Vulcanology; magma and lava flow). arXiv physics.geo-ph. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#9075. MSC 86A70 (Vulcanology; magma and lava flow). arXiv physics.geo-ph. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A Bingham plastic is a viscoplastic fluid that deforms rigidly when shear stress satisfies \|τ\| ≤ τ<sub>0</sub> and shears linearly as \|τ\| = τ<sub>0</sub> + μ\|∂u/∂y\| once stress exceeds the yield stress τ<sub>0</sub>.
 
@@ -536,7 +536,7 @@
 
 **Remember:** Specific storage S<sub>s</sub> is release per unit head drop, turning confined aquifer flow into S<sub>s</sub> ∂h/∂t = K∇²h.
 
-*True by definition.* Rank \#13438. MSC 86A05 (Hydrology, hydrography, oceanography). arXiv physics.geo-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#9109. MSC 86A05 (Hydrology, hydrography, oceanography). arXiv physics.geo-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The specific storage S<sub>s</sub> of a saturated confined aquifer is the volume of water released from storage per unit aquifer volume per unit decline in hydraulic head.
 
@@ -554,7 +554,7 @@
 
 **Remember:** Point dilation at depth d yields uplift u<sub>z</sub> ∝ d/(r² + d²)<sup>(3/2)</sup>, reading magma chamber depth from surface width.
 
-*True by definition.* Rank \#13468. MSC 86A70 (Vulcanology; magma and lava flow), 86A30. arXiv physics.geo-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#9282. MSC 86A70 (Vulcanology; magma and lava flow), 86A30. arXiv physics.geo-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Mogi model idealizes a pressurized magma reservoir as a point center of dilatation at depth d inside a homogeneous isotropic elastic half-space.
 
@@ -572,7 +572,7 @@
 
 **Remember:** A unit hydrograph is a basin's runoff response to a unit rain pulse, turning any storm into convolution.
 
-*True by definition.* Rank \#13487. MSC 86A05 (Hydrology, hydrography, oceanography). arXiv physics.geo-ph. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#7240. MSC 86A05 (Hydrology, hydrography, oceanography). arXiv physics.geo-ph. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A unit hydrograph is the direct stream runoff curve produced by one unit of uniform effective rainfall falling over a drainage basin during a fixed unit duration.
 
@@ -590,7 +590,7 @@
 
 **Remember:** Authalic latitude matches equatorial band areas on an equal-area sphere, turning ellipsoid maps into spherical.
 
-*True by definition.* Rank \#13497. MSC 86A30 (Geodesy, mapping problems). arXiv physics.geo-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#3153. MSC 86A30 (Geodesy, mapping problems). arXiv physics.geo-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Take an ellipsoid of revolution and a sphere of equal total area. On either surface, the band of a latitude is the part between the equator and that latitude. The authalic latitude of an ellipsoid point is the sphere latitude, in the same hemisphere, whose band has the same area as the point’s.
 
@@ -608,7 +608,7 @@
 
 **Remember:** Buoyant eruption-column scaling links plume height to the fourth root of mass flux up to neutral buoyancy.
 
-*True by definition.* Rank \#13529. MSC 86A70 (Vulcanology; magma and lava flow), 86A10. arXiv physics.geo-ph, physics.ao-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#6863. MSC 86A70 (Vulcanology; magma and lava flow), 86A10. arXiv physics.geo-ph, physics.ao-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A buoyant volcanic eruption column is characterized by its source buoyancy flux B (proportional to mass eruption rate Q) rising through an atmosphere of stratification frequency N to its level of neutral buoyancy.
 
@@ -626,7 +626,7 @@
 
 **Remember:** Shallow-water potential vorticity (ζ + f)/h cancels vortex stretching against depth, staying constant on parcels.
 
-*True by definition.* Rank \#2565. MSC 86A05 (Hydrology, hydrography, oceanography). arXiv physics.geo-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2148. MSC 86A05 (Hydrology, hydrography, oceanography). arXiv physics.geo-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Shallow-water potential vorticity is absolute vorticity, the vertical curl of the horizontal velocity plus the planetary rotation term, divided by the water depth. Horizontal spreading lowers both by the same factor (our own).
 
@@ -644,7 +644,7 @@
 
 **Remember:** Linearizing f = f<sub>0</sub> + βy on a beta plane keeps flat coordinates while driving westward Rossby waves.
 
-*True by definition.* Rank \#3704. MSC 86A05 (Hydrology, hydrography, oceanography), 86A10, 76U65. arXiv physics.ao-ph, physics.flu-dyn. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#2367. MSC 86A05 (Hydrology, hydrography, oceanography), 86A10, 76U65. arXiv physics.ao-ph, physics.flu-dyn. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The beta-plane approximation replaces Earth's spherical geometry by a Cartesian plane on which the Coriolis parameter varies linearly with northward coordinate y as f = f<sub>0</sub> + βy.
 
@@ -662,7 +662,7 @@
 
 **Remember:** Kalman gain K = PHᵀ(HPHᵀ + R)⁻¹ weights forecast against innovation covariance to minimize posterior variance.
 
-*True by definition.* Rank \#4290. MSC 86A22 (Inverse problems in geophysics), 86A10. arXiv physics.ao-ph, stat.ME. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#4442. MSC 86A22 (Inverse problems in geophysics), 86A10. arXiv physics.ao-ph, stat.ME. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In linear sequential data assimilation with forecast error covariance P, observation operator H, and observation error covariance R, the Kalman gain is K = PHᵀ(HPHᵀ + R)⁻¹.
 
@@ -680,7 +680,7 @@
 
 **Remember:** Arrival-time phase \|∇T\| = 1/c(x) reduces short seismic waves to a first-order PDE along Fermat rays.
 
-*True by definition.* Rank \#6279. MSC 86A15 (Seismology (including tsunami modeling), earthquakes). arXiv physics.geo-ph, math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#1453. MSC 86A15 (Seismology (including tsunami modeling), earthquakes). arXiv physics.geo-ph, math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The eikonal equation \|∇T(x)\| = 1/c(x) defines the high-frequency wavefront arrival-time function T(x) in a medium of wave speed c(x), obtained from the leading-order WKB phase ansatz.
 
@@ -698,7 +698,7 @@
 
 **Remember:** A backward adjoint field driven by data misfits yields exact Earth-model gradients for all parameters in two runs.
 
-*Makes the theorem clean to state or prove.* Rank \#6432. MSC 86A22 (Inverse problems in geophysics), 86A15, 78M50. arXiv physics.geo-ph, math.OC. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#8764. MSC 86A22 (Inverse problems in geophysics), 86A15, 78M50. arXiv physics.geo-ph, math.OC. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** In PDE-constrained geophysical inversion, the adjoint state λ is the Lagrange multiplier enforcing the forward equation, solving the transpose backward PDE driven by data-misfit residuals at receiver locations.
 
@@ -716,7 +716,7 @@
 
 **Remember:** Richardson number Ri = N²/(∂u/∂z)² pits stratification against shear; Ri &gt; 1/4 everywhere ensures linear stability.
 
-*True by definition.* Rank \#7059. MSC 86A10 (Meteorology and atmospheric physics), 86A05, 76E05. arXiv physics.ao-ph, physics.flu-dyn. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#2965. MSC 86A10 (Meteorology and atmospheric physics), 86A05, 76E05. arXiv physics.ao-ph, physics.flu-dyn. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The gradient Richardson number of a stratified parallel shear flow u(z) with buoyancy frequency N(z) is the dimensionless ratio Ri = N²/(∂u/∂z)² of stabilizing buoyancy to destabilizing velocity shear.
 
@@ -734,7 +734,7 @@
 
 **Remember:** Depth-integrating boundary flow drops eddy viscosity, putting net Ekman transport 90° to surface wind stress.
 
-*True by definition.* Rank \#8470. MSC 86A05 (Hydrology, hydrography, oceanography). arXiv physics.ao-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#6443. MSC 86A05 (Hydrology, hydrography, oceanography). arXiv physics.ao-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Ekman transport is the depth integral of the horizontal ocean current in excess of the interior current. The interior current is the one that balances horizontal pressure forces against the effect of Earth’s rotation.
 
@@ -750,7 +750,7 @@
 
 **Remember:** Constant Coriolis parameter f on an f-plane makes geostrophic wind a rotated gradient, forcing zero divergence.
 
-*Rules out counterexamples.* Rank \#9069. MSC 86A10 (Meteorology and atmospheric physics). arXiv physics.geo-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#11237. MSC 86A10 (Meteorology and atmospheric physics). arXiv physics.geo-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An f-plane is a flat local model whose Coriolis parameter, the local strength of planetary rotation, is the same nonzero constant everywhere. The geostrophic wind is the horizontal wind that balances rotation against the pressure force.
 
@@ -766,7 +766,7 @@
 
 **Remember:** Geopotential thickness between pressure levels turns vertical geostrophic wind shear into a rotated gradient.
 
-*True by definition.* Rank \#10065. MSC 86A10 (Meteorology and atmospheric physics). arXiv physics.ao-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#6177. MSC 86A10 (Meteorology and atmospheric physics). arXiv physics.ao-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Geopotential is the work per unit mass needed to lift air against gravity. Geopotential thickness between two fixed pressure surfaces is the upper geopotential minus the lower one.
 
@@ -782,7 +782,7 @@
 
 **Remember:** The shear moment tensor a(nsᵀ + snᵀ) is symmetric in fault normal n and slip s, so either plane explains the waves.
 
-*True by definition.* Rank \#10229. MSC 86A15 (Seismology (including tsunami modeling), earthquakes), 74J15, 74L05. arXiv physics.geo-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7068. MSC 86A15 (Seismology (including tsunami modeling), earthquakes), 74J15, 74L05. arXiv physics.geo-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The moment tensor of slip on a flat fault in an isotropic elastic solid is the symmetric matrix M = a(nsᵀ + snᵀ). Here n is the unit normal to the fault, s is the unit slip direction in the fault plane, and a is the slip strength.
 
@@ -798,7 +798,7 @@
 
 **Remember:** Writing B = ∇×(Ψr) + ∇×∇×(Φr) enforces ∇·B = 0 identically and decouples spherical core–mantle boundary matching.
 
-*True by definition.* Rank \#10362. MSC 86A25 (Geo-electricity and geomagnetism), 86A04. arXiv physics.geo-ph, math-ph. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#9950. MSC 86A25 (Geo-electricity and geomagnetism), 86A04. arXiv physics.geo-ph, math-ph. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The poloidal–toroidal decomposition writes any divergence-free vector field on a spherical shell as B = ∇×(Ψr) + ∇×∇×(Φr) in terms of two scalar potentials Ψ (toroidal) and Φ (poloidal) with zero spherical average.
 
@@ -816,7 +816,7 @@
 
 **Remember:** EOFs are spatial covariance eigenvectors, giving orthogonal climate modes with uncorrelated maximal variance.
 
-*True by definition.* Rank \#11461. MSC 86A08 (Climate science and climate modeling), 86A10. arXiv physics.ao-ph, stat.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#10605. MSC 86A08 (Climate science and climate modeling), 86A10. arXiv physics.ao-ph, stat.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Empirical orthogonal functions (EOFs) of a spatiotemporal geophysical field are the orthogonal eigenvectors of its spatial covariance matrix, ordered by descending eigenvalue.
 
@@ -834,7 +834,7 @@
 
 **Remember:** Clairaut's invariant r sin α stays constant along ellipsoidal geodesics, reducing Earth navigation to quadrature.
 
-*True by definition.* Rank \#11840. MSC 86A30 (Geodesy, mapping problems). arXiv physics.geo-ph, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#10817. MSC 86A30 (Geodesy, mapping problems). arXiv physics.geo-ph, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** On a surface of revolution such as Earth's reference ellipsoid, Clairaut's constant of a curve is r sin α, the product of parallel circle radius r and the sine of the azimuth angle α against the meridian.
 
@@ -852,7 +852,7 @@
 
 **Remember:** Conditional negative definiteness ∑ w<sub>i</sub> w<sub>j</sub> γ(x<sub>i</sub> − x<sub>j</sub>) ≤ 0 for ∑ w<sub>i</sub> = 0 keeps all kriging variances nonnegative.
 
-*Rules out counterexamples.* Rank \#12642. MSC 86A32 (Geostatistics). arXiv stat.ME, math.PR. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#10143. MSC 86A32 (Geostatistics). arXiv stat.ME, math.PR. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A symmetric function γ(h) with γ(0) = 0 is conditionally negative definite if ∑<sub>i,j</sub> w<sub>i</sub> w<sub>j</sub> γ(x<sub>i</sub> − x<sub>j</sub>) ≤ 0 for every finite set of sites x<sub>i</sub> and zero-sum weights ∑ w<sub>i</sub> = 0.
 
@@ -870,7 +870,7 @@
 
 **Remember:** Elsasser number Λ = σB²/(ρΩ) compares Lorentz to Coriolis forces, marking the Λ \~ 1 magnetostrophic dynamo regime.
 
-*True by definition.* Rank \#12885. MSC 86A25 (Geo-electricity and geomagnetism). arXiv physics.geo-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#11030. MSC 86A25 (Geo-electricity and geomagnetism). arXiv physics.geo-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Elsasser number Λ = σB²/(ρΩ) is the dimensionless ratio of Lorentz magnetic force to Coriolis force in a rotating liquid core of conductivity σ, density ρ, rotation rate Ω, and magnetic field B.
 
@@ -888,7 +888,7 @@
 
 **Remember:** Dropping longitudinal stress for thin ice sheets (H/L ≪ 1) reduces 3D Stokes flow to nonlinear thickness diffusion.
 
-*True by definition.* Rank \#13015. MSC 86A40 (Glaciology). arXiv physics.geo-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#11114. MSC 86A40 (Glaciology). arXiv physics.geo-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The shallow-ice approximation (SIA) expands the Stokes equations of a grounded ice sheet in its tiny aspect ratio ε = H/L ≪ 1, keeping only vertical shear stress balanced by the local surface-slope driving stress −ρg(s − z)∇s.
 
@@ -906,7 +906,7 @@
 
 **Remember:** Love waves are trapped surface shear waves requiring a faster substratum, turning dispersion into a crustal probe.
 
-*True by definition.* Rank \#13134. MSC 86A15 (Seismology (including tsunami modeling), earthquakes). arXiv physics.geo-ph. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#10733. MSC 86A15 (Seismology (including tsunami modeling), earthquakes). arXiv physics.geo-ph. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Love waves are horizontally polarized surface shear waves (SH waves) guided by a shallow elastic layer overlying a half-space and decaying exponentially with depth below the layer.
 
@@ -924,7 +924,7 @@
 
 **Remember:** Equivalent elastic thickness T<sub>e</sub> turns bending into a beam ODE whose length \[4D/(Δρg)\]<sup>(1/4)</sup> sets basin width.
 
-*True by definition.* Rank \#13164. MSC 86A60 (Geological problems), 86A20. arXiv physics.geo-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#11212. MSC 86A60 (Geological problems), 86A20. arXiv physics.geo-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The equivalent elastic thickness T<sub>e</sub> of Earth's lithosphere is the thickness of a uniform thin elastic plate whose flexural rigidity D = ET<sub>e</sub>³/\[12(1 − ν²)\] matches the observed bending under surface loads over a fluid asthenosphere.
 
@@ -942,7 +942,7 @@
 
 **Remember:** Upward continuation by height z multiplies wavenumber k by e<sup>(−\|k\|z)</sup>, filtering shallow field noise cleanly.
 
-*True by definition.* Rank \#13264. MSC 86A20 (Potentials, prospecting). arXiv physics.geo-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#12691. MSC 86A20 (Potentials, prospecting). arXiv physics.geo-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Upward continuation computes a harmonic gravity or magnetic potential field at a higher elevation z &gt; 0 from measurements on the plane z = 0 using the exterior Dirichlet solution of Laplace's equation.
 
@@ -960,7 +960,7 @@
 
 **Remember:** Tokunaga side-branch ratios T(i, j) survive Horton river pruning exactly when they depend only on j − i.
 
-*True by definition.* Rank \#13539. MSC 86A05 (Hydrology, hydrography, oceanography). arXiv physics.geo-ph. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#13383. MSC 86A05 (Hydrology, hydrography, oceanography). arXiv physics.geo-ph. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Horton–Strahler order of a binary river tree gives headwaters order one. A junction takes the larger incoming order, adding one if the two orders match. For i &lt; j, the Tokunaga coefficient T(i,j) is the expected number of order-i side branches entering order-j branches, per order-j branch.
 

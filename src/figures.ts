@@ -23,7 +23,7 @@ export function figureHtml(kind: string, id: string, alt: string, caption: strin
 // to the page. Without the script, the reader gets the subject pages that the split post lists under "Sections".
 function definitionsFigure(id: string, alt: string, caption: string): string {
   const slug = id.replace(/-\d+$/, "");
-  const fallback = `<noscript><p>The searchable list needs JavaScript. Backing data: <a href="/essays/${slug}/data/entries.json">entries index (JSON)</a> and <a href="/api/${slug}/index.txt">plain-text section index</a>. Every entry is also on its subject page, listed under <a href="#sections">Sections</a>.</p></noscript>`;
+  const fallback = `<noscript><p>The searchable list needs JavaScript. Backing data: <a href="/essays/${slug}/data/entries.json">entries index (JSON)</a>, <a href="/essays/${slug}/data/msc3.json">top-down mastery rankings (JSON)</a>, and <a href="/api/${slug}/index.txt">plain-text section index</a>. Every entry is also on its subject page, listed under <a href="#sections">Sections</a>.</p></noscript>`;
   return `<figure id="${id}" data-kind="definitions" data-data="/essays/${slug}/data/"><div class="defs" role="region" aria-label="${escapeHtml(alt)}"><p class="muted defs-wait">Loading the list…</p>${fallback}</div><figcaption>${caption}</figcaption></figure>`;
 }
 

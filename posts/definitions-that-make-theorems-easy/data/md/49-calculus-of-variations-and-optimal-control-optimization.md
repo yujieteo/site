@@ -2,7 +2,7 @@
 
 **Remember:** Lifting f to its epigraph {(x, r) : r ≥ f(x)} turns convexity and lower semicontinuity into closed convex geometry.
 
-*True by definition.* Rank \#6617. MSC 49J52 (Nonsmooth analysis), 52A41. arXiv math.OC, math.CA. Level 1: early undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#907. MSC 49J52 (Nonsmooth analysis), 52A41. arXiv math.OC, math.CA. Level 1: early undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The epigraph of an extended real-valued function f : X → \[−∞, ∞\] is the set epi f = {(x, r) ∈ X × ℝ : r ≥ f(x)} of points on or above its graph. Unlike the graph, it cleanly handles points where f(x) = +∞.
 
@@ -20,7 +20,7 @@
 
 **Remember:** A profile where no player gains by unilateral deviation turns game equilibrium into a Kakutani fixed point.
 
-*True by definition.* Rank \#575. MSC 49N70 (Differential games and control), 91A10, 97M40. arXiv math.OC, cs.GT. Level 1: early undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#43. MSC 49N70 (Differential games and control), 91A10, 97M40. arXiv math.OC, cs.GT. Level 1: early undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** A Nash equilibrium of a multi-player game (static or differential) is a strategy tuple u\* = (u\*<sub>1</sub>, ..., u\*<sub>N</sub>) such that no player i can improve their own payoff by changing u<sub>i</sub> while all other players hold u\*<sub>−i</sub> fixed.
 
@@ -38,7 +38,7 @@
 
 **Remember:** Either Ax = b has x ≥ 0 or some y separates b from {Ax : x ≥ 0}, proving linear programming duality directly.
 
-*True by definition.* Rank \#1191. MSC 49N15 (Duality theory (optimization)), 90C05. arXiv math.OC. Level 1: early undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#1179. MSC 49N15 (Duality theory (optimization)), 90C05. arXiv math.OC. Level 1: early undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** Farkas' lemma is a theorem of the alternative: for matrix A and vector b, either there exists x ≥ 0 with Ax = b, or there exists y with Aᵀy ≥ 0 and bᵀy &lt; 0, but never both.
 
@@ -56,7 +56,7 @@
 
 **Remember:** The infimum d(λ) = infₓ L(x, λ) of affine functions is always concave and bounds every feasible primal cost.
 
-*True by definition.* Rank \#2666. MSC 49N15 (Duality theory (optimization)), 90C46. arXiv math.OC. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#1649. MSC 49N15 (Duality theory (optimization)), 90C46. arXiv math.OC. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For minimizing f(x) subject to h(x) = 0 and gᵢ(x) ≤ 0, the Lagrange dual function is d(λ, μ) = infₓ (f(x) + λᵀh(x) + μᵀg(x)) for μ ≥ 0. It is the pointwise infimum of a family of affine functions of the multipliers.
 
@@ -74,7 +74,7 @@
 
 **Remember:** Writing descent time as ∫√((1+y′²)/(2gy)) dx drops x-dependence so Beltrami's identity yields a cycloid.
 
-*Makes the theorem clean to state or prove.* Rank \#3154. MSC 49N90 (Applications of optimal control and differential games), 49K05. arXiv math.OC, math.HO. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#1439. MSC 49N90 (Applications of optimal control and differential games), 49K05. arXiv math.OC, math.HO. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The brachistochrone problem asks for the frictionless planar curve joining two points A and B along which a bead under uniform gravity descends from rest in the shortest time.
 
@@ -92,7 +92,7 @@
 
 **Remember:** Scale-invariant comparison 4πA ≤ L² proves circles uniquely enclose maximal area for a fixed perimeter.
 
-*Makes the theorem clean to state or prove.* Rank \#739. MSC 49Q10 (Optimization of shapes other than minimal surfaces), 52A40. arXiv math.MG, math.DG. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#131. MSC 49Q10 (Optimization of shapes other than minimal surfaces), 52A40. arXiv math.MG, math.DG. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The planar isoperimetric inequality compares the enclosed area A and boundary length L of any Jordan region via the dimensionless ratio 4πA ≤ L², with generalizations relating volume and surface area in ℝⁿ.
 
@@ -110,7 +110,7 @@
 
 **Remember:** Normalizing ⟨Ax, x⟩ by ⟨x, x⟩ makes the Rayleigh quotient achieve its minimum at the smallest eigenvalue λ<sub>min</sub>.
 
-*True by definition.* Rank \#1223. MSC 49R05 (Variational methods for eigenvalues of operators), 15A18. arXiv math.SP, math.OC. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#173. MSC 49R05 (Variational methods for eigenvalues of operators), 15A18. arXiv math.SP, math.OC. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a Hermitian matrix or symmetric operator A and nonzero vector x, the Rayleigh quotient is R(A, x) = ⟨Ax, x⟩ / ⟨x, x⟩. It is scale-invariant and equals λ whenever x is an eigenvector with eigenvalue λ.
 
@@ -128,7 +128,7 @@
 
 **Remember:** Stationarity of the scalar action ∫ L(q, q̇, t) dt yields equations of motion invariant under any coordinates.
 
-*Makes the theorem clean to state or prove.* Rank \#452. MSC 49S05 (Variational principles of physics), 70H03, 37J06. arXiv math.OC, math-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#946. MSC 49S05 (Variational principles of physics), 70H03, 37J06. arXiv math.OC, math-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The action functional of a path q(t) in configuration space is S\[q\] = ∫ L(q, q̇, t) dt, where the Lagrangian L is kinetic minus potential energy. Hamilton's principle states that physical trajectories between fixed endpoints are stationary points of S.
 
@@ -146,7 +146,7 @@
 
 **Remember:** Stationary optical travel time ∫ n(x) ds immediately derives both reflection and Snell's law of refraction.
 
-*True by definition.* Rank \#1263. MSC 49S05 (Variational principles of physics), 78A05. arXiv physics.optics, math-ph. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#463. MSC 49S05 (Variational principles of physics), 78A05. arXiv physics.optics, math-ph. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Fermat's principle states that the path taken by a light ray between two points makes the optical path length (travel time) ∫ n(x) ds stationary among nearby curves.
 
@@ -164,7 +164,7 @@
 
 **Remember:** Expanding any trial wavefunction in eigenstates makes ⟨ψ\|H\|ψ⟩ / ⟨ψ\|ψ⟩ ≥ E<sub>0</sub> for ground-state upper bounds.
 
-*True by definition.* Rank \#1319. MSC 49S05 (Variational principles of physics), 81Q10, 49R05. arXiv quant-ph, math-ph. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#1759. MSC 49S05 (Variational principles of physics), 81Q10, 49R05. arXiv quant-ph, math-ph. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a quantum Hamiltonian H bounded below with ground-state energy E<sub>0</sub>, the variational method minimizes the energy expectation ⟨ψ\|H\|ψ⟩ / ⟨ψ\|ψ⟩ over parameterized families of trial wavefunctions ψ.
 
@@ -182,7 +182,7 @@
 
 **Remember:** Minimizing Dirichlet energy ∫(½\|∇u\|² − fu) over Sobolev functions produces weak solutions of Poisson's PDE.
 
-*Makes the theorem clean to state or prove.* Rank \#1822. MSC 49J10 (Existence theories for free problems in two or more independent variables), 35J20. arXiv math.AP, math.OC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#2137. MSC 49J10 (Existence theories for free problems in two or more independent variables), 35J20. arXiv math.AP, math.OC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Dirichlet energy of a function u with prescribed boundary data on a domain Ω is ½∫\_Ω \|∇u\|² dx (minus ∫\_Ω fu dx for a source f). Dirichlet's principle seeks a minimizer of this convex functional over the admissible Sobolev class.
 
@@ -200,7 +200,7 @@
 
 **Remember:** A subgradient is a supporting slope below a convex graph, so zero lies in ∂f(x₀) exactly at a global minimum.
 
-*True by definition.* Rank \#2329. MSC 49J52 (Nonsmooth analysis), 26A51. arXiv math.OC, math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#3425. MSC 49J52 (Nonsmooth analysis), 26A51. arXiv math.OC, math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A subgradient of a convex function f at x₀ is a slope c whose line through (x₀, f(x₀)) lies below the graph: f(x) − f(x₀) ≥ c(x − x₀) for all x. The subdifferential is the set of all such slopes; for \|x\| at 0 it is \[−1, 1\].
 
@@ -218,7 +218,7 @@
 
 **Remember:** Compact sublevels {x : J(x) ≤ c} trap minimizing sequences so a subsequence converges and attains the infimum.
 
-*Rules out counterexamples.* Rank \#2871. MSC 49J27 (Existence theories for problems in abstract spaces). arXiv math.OC. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#6309. MSC 49J27 (Existence theories for problems in abstract spaces). arXiv math.OC. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A cost has compact sublevels if, for each real bound, the points costing at most that bound form a compact set. So every sequence with bounded cost lies in one compact set and has a convergent subsequence.
 
@@ -234,7 +234,7 @@
 
 **Remember:** A saddle point f(x, y\*) ≤ f(x\*, y\*) ≤ f(x\*, y) traps max-min and min-max together, proving minimax equality.
 
-*True by definition.* Rank \#4616. MSC 49J35 (Existence of solutions for minimax problems), 91A05. arXiv math.OC, math.GT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#5039. MSC 49J35 (Existence of solutions for minimax problems), 91A05. arXiv math.OC, math.GT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A pair (x\*, y\*) ∈ X × Y is a saddle point of f : X × Y → ℝ if f(x, y\*) ≤ f(x\*, y\*) ≤ f(x\*, y) for every x ∈ X and y ∈ Y. It simultaneously maximizes in x and minimizes in y.
 
@@ -252,7 +252,7 @@
 
 **Remember:** Growth J(u) → +∞ as ‖u‖ → ∞ bounds minimizing sequences so reflexive spaces yield weakly convergent subsequences.
 
-*Rules out counterexamples.* Rank \#6839. MSC 49J27 (Existence theories for problems in abstract spaces). arXiv math.OC, math.FA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#6539. MSC 49J27 (Existence theories for problems in abstract spaces). arXiv math.OC, math.FA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A functional J on a normed space X is coercive if J(u) → +∞ whenever ‖u‖ → ∞. More generally, a bilinear form a(u, u) ≥ c‖u‖² with c &gt; 0 is coercive.
 
@@ -270,7 +270,7 @@
 
 **Remember:** Extreme on–off controls span the full linear reachable set, so optimal controls exist in the bang–bang class.
 
-*Makes the theorem clean to state or prove.* Rank \#9089. MSC 49J30 (Existence of optimal solutions belonging to restricted classes (Lipschitz controls, bang-bang controls, etc.)), 49J15, 93B03. arXiv math.OC. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#6191. MSC 49J30 (Existence of optimal solutions belonging to restricted classes (Lipschitz controls, bang-bang controls, etc.)), 49J15, 93B03. arXiv math.OC. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A bang–bang control switches abruptly among the extreme vertices of a bounded control set rather than using intermediate values. For linear dynamics x′ = Ax + Bu with compact control bounds, bang–bang inputs represent extremal piecewise-constant steering.
 
@@ -288,7 +288,7 @@
 
 **Remember:** Requiring z ≥ 0, Mz + q ≥ 0, and zᵀ(Mz + q) = 0 unifies quadratic program KKT systems and unilateral contact.
 
-*Makes the theorem clean to state or prove.* Rank \#10860. MSC 49J21 (Existence theories for optimal control problems involving relations other than differential equations), 90C33. arXiv math.OC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#7965. MSC 49J21 (Existence theories for optimal control problems involving relations other than differential equations), 90C33. arXiv math.OC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Given a matrix M and vector q, the linear complementarity problem asks for z ≥ 0 such that w = Mz + q ≥ 0 and zᵀw = 0, so each pair of entries cannot both be strictly positive.
 
@@ -306,7 +306,7 @@
 
 **Remember:** Normal vectors make obtuse angles ⟨v, y − z⟩ ≤ 0 with Ω, so z is nearest to x exactly when x − z is normal.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12034. MSC 49J53 (Set-valued and variational analysis), 52A27, 90C25. arXiv math.OC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#8473. MSC 49J53 (Set-valued and variational analysis), 52A27, 90C25. arXiv math.OC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Let z be a point of a convex set Ω in ℝⁿ. The normal cone of Ω at z is the set of vectors v with ⟨v, y − z⟩ ≤ 0 for all y in Ω. So v makes an angle of at least 90° with every move from z into Ω.
 
@@ -324,7 +324,7 @@
 
 **Remember:** Requiring paths to equal the integral of their velocity excludes Cantor jumps and makes straight lines optimal.
 
-*Rules out counterexamples.* Rank \#12425. MSC 49J05 (Existence theories for free problems in one independent variable), 49K05. arXiv math.OC. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#1392. MSC 49J05 (Existence theories for free problems in one independent variable), 49K05. arXiv math.OC. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A real path on a closed interval is absolutely continuous if it equals its starting value plus the integral of an integrable velocity. Its velocity then integrates to its total change.
 
@@ -340,7 +340,7 @@
 
 **Remember:** Vanishing first variation ∫Gh dx for every fixed-end perturbation forces the Euler–Lagrange residual G = 0.
 
-*Makes the theorem clean to state or prove.* Rank \#35. MSC 49K05 (Optimality conditions for free problems in one independent variable). arXiv math.OC. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#1063. MSC 49K05 (Optimality conditions for free problems in one independent variable). arXiv math.OC. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The first variation of J\[y\] = ∫L(x,y,y′) dx, with smooth L, in direction h is the derivative of J\[y + εh\] at ε = 0. The variational derivative is the continuous function G with first variation ∫Gh dx for every h vanishing near both ends.
 
@@ -356,7 +356,7 @@
 
 **Remember:** Under a constraint qualification, local minima satisfy Lagrangian stationarity with nonnegative multipliers.
 
-*Rules out counterexamples.* Rank \#1064. MSC 49K27 (Optimality conditions for problems in abstract spaces), 90C46. arXiv math.OC. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#1189. MSC 49K27 (Optimality conditions for problems in abstract spaces), 90C46. arXiv math.OC. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The Karush–Kuhn–Tucker (KKT) conditions require primal feasibility, dual nonnegativity λ<sub>i</sub> ≥ 0, complementary slackness, and stationarity ∇f(x) + ∑λ<sub>i</sub> ∇g<sub>i</sub>(x) + ∑μ<sub>j</sub> ∇h<sub>j</sub>(x) = 0 under a regularity condition.
 
@@ -374,7 +374,7 @@
 
 **Remember:** Condition μᵢ ≥ 0 with μᵢ gᵢ(x\*) = 0 turns off inactive constraints, reducing inequalities to KKT stationarity.
 
-*Makes the theorem clean to state or prove.* Rank \#1869. MSC 49K27 (Optimality conditions for problems in abstract spaces), 90C46, 97N60. arXiv math.OC, math.HO. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#2876. MSC 49K27 (Optimality conditions for problems in abstract spaces), 90C46, 97N60. arXiv math.OC, math.HO. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** At a candidate optimum x\* for minimizing f(x) subject to gᵢ(x) ≤ 0 and hⱼ(x) = 0, the Karush–Kuhn–Tucker (KKT) conditions ask for dual feasibility μᵢ ≥ 0, complementary slackness μᵢ gᵢ(x\*) = 0, and stationarity ∇f(x\*) + ∑ μᵢ ∇gᵢ(x\*) + ∑ λⱼ ∇hⱼ(x\*) = 0.
 
@@ -392,7 +392,7 @@
 
 **Remember:** A nonzero Jacobi solution vanishing at a and c &lt; b would zero out the second variation with a forbidden kink.
 
-*Makes the theorem clean to state or prove.* Rank \#7510. MSC 49K05 (Optimality conditions for free problems in one independent variable). arXiv math.OC. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#6899. MSC 49K05 (Optimality conditions for free problems in one independent variable). arXiv math.OC. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Suppose the second variation along a perturbation h is ∫(P h′² + Q h²) dx on \[a,b\], with smooth P, Q and P &gt; 0. A point c &gt; a is conjugate to a if a nonzero solution of the Jacobi equation (P h′)′ = Q h vanishes at both a and c.
 
@@ -408,7 +408,7 @@
 
 **Remember:** Subtracting the path-independent Hilbert integral writes J\[z\] − J\[y\] as ∫E dx, so E ≥ 0 proves strong minimality.
 
-*Makes the theorem clean to state or prove.* Rank \#7576. MSC 49K05 (Optimality conditions for free problems in one independent variable). arXiv math.OC. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#6967. MSC 49K05 (Optimality conditions for free problems in one independent variable). arXiv math.OC. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Fix a smooth slope field v(x,y) and let p = ∂L/∂v at the field slope. The Weierstrass excess E = L(x,y,w) − L(x,y,v) − p(w − v) is how far the integrand at a competing slope w lies above its tangent at the field slope. The Hilbert integral of a curve is the integral of p dy + (L − vp) dx along it, with L at the field slope.
 
@@ -424,7 +424,7 @@
 
 **Remember:** A positive Jacobi field factors the second variation into a perfect square, proving strict weak local minimality.
 
-*Makes the theorem clean to state or prove.* Rank \#7635. MSC 49K05 (Optimality conditions for free problems in one independent variable). arXiv math.OC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#7031. MSC 49K05 (Optimality conditions for free problems in one independent variable). arXiv math.OC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** On \[a,b\], suppose the second variation along each fixed-end perturbation h is ∫(P h′² + Q h²) dx with smooth P, Q and P &gt; 0. A positive Jacobi field is a solution u of (P u′)′ = Q u with u &gt; 0 on all of \[a,b\].
 
@@ -440,7 +440,7 @@
 
 **Remember:** Because V(θ) = maxₓ f(x, θ) is the upper envelope of f(x, ·), the optimizer's drift dx\*/dθ vanishes at first order.
 
-*True by definition.* Rank \#9142. MSC 49K40 (Sensitivity, stability, well-posedness), 90C31. arXiv math.OC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#2319. MSC 49K40 (Sensitivity, stability, well-posedness), 90C31. arXiv math.OC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a parameterized optimization problem, the value function V(θ) = maxₓ f(x, θ) is the upper envelope of the family of functions θ ↦ f(x, θ) indexed by feasible choices x.
 
@@ -458,7 +458,7 @@
 
 **Remember:** Splitting the first variation at a free corner forces momentum p and Hamiltonian H to match across every kink.
 
-*Makes the theorem clean to state or prove.* Rank \#11398. MSC 49K05 (Optimality conditions for free problems in one independent variable). arXiv math.OC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#9073. MSC 49K05 (Optimality conditions for free problems in one independent variable). arXiv math.OC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a smooth integrand L(x,y,v) with slope v = y′, let p = ∂L/∂v and H = vp − L. The endpoint term of a displacement (δx, δy) is p δy − H δx at an upper end and −(p δy − H δx) at a lower end.
 
@@ -474,7 +474,7 @@
 
 **Remember:** Spiky perturbations of tiny width make velocity curvature dominate, forcing L<sub>v v</sub> ≥ 0 pointwise at any minimum.
 
-*Makes the theorem clean to state or prove.* Rank \#11741. MSC 49K05 (Optimality conditions for free problems in one independent variable). arXiv math.OC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#11368. MSC 49K05 (Optimality conditions for free problems in one independent variable). arXiv math.OC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Along a smooth curve y(t) for ∫ L(t, y, y′) dt, the Legendre–Clebsch condition asks that the velocity Hessian L<sub>y′y′</sub>(t, y(t), y′(t)) be positive semidefinite at every t.
 
@@ -492,7 +492,7 @@
 
 **Remember:** Testing against derivatives h′ shows corrected momentum p(x) − ∫ₐˣ q ds is constant, proving p is C¹ directly.
 
-*Makes the theorem clean to state or prove.* Rank \#12255. MSC 49K05 (Optimality conditions for free problems in one independent variable). arXiv math.OC. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#9585. MSC 49K05 (Optimality conditions for free problems in one independent variable). arXiv math.OC. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** For a C¹ curve y on \[a,b\] and a smooth integrand L, evaluate p = ∂L/∂y′ and q = ∂L/∂y along y. The corrected momentum is m(x) = p(x) − ∫ₐˣ q(s) ds, the momentum minus the accumulated force. The integrated Euler–Lagrange equation says that m is constant.
 
@@ -508,7 +508,7 @@
 
 **Remember:** An end shift (δx, δy) changes action by p δy − H δx, so free endpoints immediately force transversality.
 
-*Makes the theorem clean to state or prove.* Rank \#12276. MSC 49K05 (Optimality conditions for free problems in one independent variable), 70H03. arXiv math.OC. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#8955. MSC 49K05 (Optimality conditions for free problems in one independent variable), 70H03. arXiv math.OC. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** For a smooth integrand L(x,y,v) along a curve with slope v = y′, the momentum is p = ∂L/∂v and the energy is H = vp − L. The endpoint term of a displacement (δx, δy) of the upper end is p δy − H δx.
 
@@ -524,7 +524,7 @@
 
 **Remember:** Defining energy H = v ∂L/∂v − L collapses dH/dx to −∂L/∂x, conserving H whenever L ignores x.
 
-*Makes the theorem clean to state or prove.* Rank \#12453. MSC 49K05 (Optimality conditions for free problems in one independent variable), 70H03. arXiv math.OC. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#1781. MSC 49K05 (Optimality conditions for free problems in one independent variable), 70H03. arXiv math.OC. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For an integrand L(x,y,v) with v = y′, the momentum is ∂L/∂v and the energy is H = v ∂L/∂v − L. So the energy is slope times momentum minus the integrand.
 
@@ -540,7 +540,7 @@
 
 **Remember:** Strong minimality tests all C⁰-close curves regardless of slope, letting tiny steep spikes force convexity in v.
 
-*Rules out counterexamples.* Rank \#12482. MSC 49K05 (Optimality conditions for free problems in one independent variable). arXiv math.OC. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#3347. MSC 49K05 (Optimality conditions for free problems in one independent variable). arXiv math.OC. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A fixed-end curve y is a strong local minimizer if some δ &gt; 0 gives J\[z\] ≥ J\[y\] for every admissible piecewise smooth z with sup\|z − y\| &lt; δ, whatever the slopes of z. A weak local minimizer needs this only when the slopes also stay within δ uniformly wherever defined.
 
@@ -556,7 +556,7 @@
 
 **Remember:** Nonzero first variation of constraint K lets one constant λ absorb K into J + λK at any constrained minimum.
 
-*Rules out counterexamples.* Rank \#12650. MSC 49K21 (Optimality conditions for problems involving relations other than differential equations), 49K05. arXiv math.OC. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#10030. MSC 49K21 (Optimality conditions for problems involving relations other than differential equations), 49K05. arXiv math.OC. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An integral constraint K\[y\] = c is regular at y if some fixed-end perturbation changes K to first order, that is, gives a nonzero first derivative of K.
 
@@ -572,7 +572,7 @@
 
 **Remember:** Testing along shifts orthogonal to ∇g forces the Euler–Lagrange residual to be a multiple λ(x)∇g.
 
-*Makes the theorem clean to state or prove.* Rank \#12672. MSC 49K21 (Optimality conditions for problems involving relations other than differential equations), 70H03. arXiv math.OC. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#9166. MSC 49K21 (Optimality conditions for problems involving relations other than differential equations), 70H03. arXiv math.OC. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** At fixed x, a tangent variation to the surface g(x,y,z) = 0 is a displacement (δy, δz) perpendicular to the gradient of g in y and z.
 
@@ -588,7 +588,7 @@
 
 **Remember:** Positively 1-homogeneous F(q, sv) = sF(q, v) pulls reparametrization speeds out of the integral untouched.
 
-*Rules out counterexamples.* Rank \#13191. MSC 49K05 (Optimality conditions for free problems in one independent variable). arXiv math.OC. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#10304. MSC 49K05 (Optimality conditions for free problems in one independent variable). arXiv math.OC. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An integrand F(q,v) is positively homogeneous of degree one in velocity if F(q,sv) = sF(q,v) for every s &gt; 0, with no separate dependence on the curve parameter.
 
@@ -604,7 +604,7 @@
 
 **Remember:** Swapping velocity v for momentum p = ∂L/∂v via H = sup<sub>v</sub>(⟨p, v⟩ − L) yields symmetric first-order equations.
 
-*Makes the theorem clean to state or prove.* Rank \#1093. MSC 49L12 (Hamilton-Jacobi equations in optimal control and differential games), 70H05, 49N15. arXiv math.OC, math.SG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#2394. MSC 49L12 (Hamilton-Jacobi equations in optimal control and differential games), 70H05, 49N15. arXiv math.OC, math.SG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a convex smooth Lagrangian L(q, v), the Legendre transformation defines momentum p = ∂L/∂v and the Hamiltonian H(q, p) = ⟨p, v⟩ − L(q, v), or generally H(q, p) = sup<sub>v</sub> (⟨p, v⟩ − L(q, v)). It is an involution on closed convex functions.
 
@@ -622,7 +622,7 @@
 
 **Remember:** A state's best remaining reward splits multistep control into one first action plus the next state's value.
 
-*Makes the theorem clean to state or prove.* Rank \#1472. MSC 49L20 (Dynamic programming in optimal control and differential games), 90C39. arXiv math.OC, cs.SY. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#3358. MSC 49L20 (Dynamic programming in optimal control and differential games), 90C39. arXiv math.OC, cs.SY. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The continuation value of a state at a decision time is the best total reward still reachable from it: the supremum of rewards over its feasible remaining paths. This needs a state that alone determines future rewards and allowed actions.
 
@@ -640,7 +640,7 @@
 
 **Remember:** Viewing optimal action S(t, x) as an endpoint function turns extremal ODEs into ∂ₜS + H(x, ∇S) = 0.
 
-*Makes the theorem clean to state or prove.* Rank \#2380. MSC 49L12 (Hamilton-Jacobi equations in optimal control and differential games), 70H20. arXiv math.OC, math-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#3357. MSC 49L12 (Hamilton-Jacobi equations in optimal control and differential games), 70H20. arXiv math.OC, math-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Hamilton's principal function S(t, x) is the stationary action ∫₀ᵗ L(q, q̇) ds evaluated as a function of the endpoint (t, x). Its spatial gradient equals the terminal momentum p = ∇S and its time derivative equals −H.
 
@@ -658,7 +658,7 @@
 
 **Remember:** Discounting future value by 0 ≤ γ &lt; 1 contracts the Bellman update by γ, giving one fixed point by Banach.
 
-*Rules out counterexamples.* Rank \#9209. MSC 49L20 (Dynamic programming in optimal control and differential games), 93E20. arXiv math.OC, cs.SY. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#6774. MSC 49L20 (Dynamic programming in optimal control and differential games), 93E20. arXiv math.OC, cs.SY. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Fix a rule for choosing actions from the current state and a discount γ with 0 ≤ γ &lt; 1. A trial value assigns a real number to each state. The Bellman update replaces it, at each state, by the expected immediate reward plus γ times its expected value at the next state.
 
@@ -674,7 +674,7 @@
 
 **Remember:** Solving a finite-horizon constrained program at each step and applying the first move yields stable feedback.
 
-*Makes the theorem clean to state or prove.* Rank \#3347. MSC 49M25 (Discrete approximations in optimal control), 93B52, 93B45. arXiv math.OC, eess.SY. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#3066. MSC 49M25 (Discrete approximations in optimal control), 93B52, 93B45. arXiv math.OC, eess.SY. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Model predictive control (MPC) solves a finite-horizon constrained optimal control problem from the current measured state x<sub>k</sub>, applies only the first control move u<sub>k</sub>, and re-solves at the next time step.
 
@@ -692,7 +692,7 @@
 
 **Remember:** Minimizing a quadratic model inside an adaptive ball handles negative curvature with global convergence.
 
-*Rules out counterexamples.* Rank \#4680. MSC 49M37 (Numerical methods based on nonlinear programming), 90C30. arXiv math.OC, math.NA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#2803. MSC 49M37 (Numerical methods based on nonlinear programming), 90C30. arXiv math.OC, math.NA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A trust-region method minimizes a local quadratic model m<sub>k</sub>(p) subject to ‖p‖ ≤ Δ<sub>k</sub>, then expands or shrinks the trust radius Δ<sub>k</sub> according to the ratio of actual to predicted objective reduction.
 
@@ -710,7 +710,7 @@
 
 **Remember:** Minimizing a tangent upper-bound surrogate g(x \| x<sub>k</sub>) ≥ f(x) forces f(x<sub>k+1</sub>) ≤ f(x<sub>k</sub>) with no line search.
 
-*True by definition.* Rank \#6903. MSC 49M20 (Numerical methods of relaxation type), 90C30. arXiv math.OC, stat.CO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5414. MSC 49M20 (Numerical methods of relaxation type), 90C30. arXiv math.OC, stat.CO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** An MM (majorize–minimization) algorithm constructs at iterate x<sub>k</sub> a simpler surrogate g(x \| x<sub>k</sub>) satisfying g(x \| x<sub>k</sub>) ≥ f(x) everywhere and g(x<sub>k</sub> \| x<sub>k</sub>) = f(x<sub>k</sub>), then sets x<sub>k+1</sub> ∈ argmin<sub>x</sub> g(x \| x<sub>k</sub>).
 
@@ -728,7 +728,7 @@
 
 **Remember:** Each subgradient adds a supporting linear cut below convex f, tightening a piecewise-linear lower model.
 
-*Makes the theorem clean to state or prove.* Rank \#6970. MSC 49M29 (Numerical methods involving duality), 90C25. arXiv math.OC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#5671. MSC 49M29 (Numerical methods involving duality), 90C25. arXiv math.OC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A cutting-plane method replaces a nonsmooth convex function (or feasible set) by the maximum of finitely many affine minorants (cuts) generated from subgradients at previous iterates, solving a linear program at each step.
 
@@ -746,7 +746,7 @@
 
 **Remember:** Stepping opposite any subgradient shrinks distance to the optimum even when values rise at nonsmooth kinks.
 
-*Makes the theorem clean to state or prove.* Rank \#7699. MSC 49M37 (Numerical methods based on nonlinear programming), 90C25. arXiv math.OC. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#6640. MSC 49M37 (Numerical methods based on nonlinear programming), 90C25. arXiv math.OC. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The subgradient method updates x<sub>k+1</sub> = Π<sub>C</sub>(x<sub>k</sub> − α<sub>k</sub> g<sub>k</sub>) where g<sub>k</sub> ∈ ∂f(x<sub>k</sub>) is any subgradient and α<sub>k</sub> &gt; 0 is a nonsummable square-summable (or O(1/√k)) step size.
 
@@ -764,7 +764,7 @@
 
 **Remember:** Approximating the Hessian of ½‖r(x)‖² by JᵀJ drops second derivatives and guarantees descent at full rank.
 
-*Makes the theorem clean to state or prove.* Rank \#7768. MSC 49M15 (Newton-type methods), 65K10. arXiv math.NA, math.OC. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#5813. MSC 49M15 (Newton-type methods), 65K10. arXiv math.NA, math.OC. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** For minimizing a sum of squares ½‖r(x)‖², the Gauss–Newton method linearizes the residual r(x + p) ≈ r(x) + J(x)p and solves the normal equations JᵀJ p = −Jᵀ r without second derivatives of r.
 
@@ -782,7 +782,7 @@
 
 **Remember:** Minimizing one coordinate block at a time guarantees descent and converges for smooth plus separable costs.
 
-*Makes the theorem clean to state or prove.* Rank \#8577. MSC 49M20 (Numerical methods of relaxation type), 90C25. arXiv math.OC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#4631. MSC 49M20 (Numerical methods of relaxation type), 90C25. arXiv math.OC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Coordinate descent iteratively selects a single coordinate (or block) and minimizes the objective along that coordinate direction while holding all remaining variables fixed.
 
@@ -800,7 +800,7 @@
 
 **Remember:** A linear system x′ = Ax + Bu can steer between any two states exactly when \[B, AB, ..., A<sup>n−1</sup>B\] has full rank.
 
-*Makes the theorem clean to state or prove.* Rank \#1913. MSC 49N05 (Linear optimal control problems), 93B05. arXiv math.OC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#4765. MSC 49N05 (Linear optimal control problems), 93B05. arXiv math.OC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A control system is state controllable if every initial state can be driven to any target state in finite time by an admissible input. For x′ = Ax + Bu on ℝⁿ, the Kalman controllability matrix is \[B, AB, ..., A<sup>n−1</sup>B\].
 
@@ -818,7 +818,7 @@
 
 **Remember:** Transposing (A, C) to (Aᵀ, Cᵀ) turns state reconstruction from outputs into the exact dual of controllability.
 
-*True by definition.* Rank \#3805. MSC 49N05 (Linear optimal control problems), 93B07. arXiv math.OC. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#4263. MSC 49N05 (Linear optimal control problems), 93B07. arXiv math.OC. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A system x′ = Ax + Bu, y = Cx is observable if the initial state x(0) is uniquely determined by the input-output record over a finite time interval.
 
@@ -836,7 +836,7 @@
 
 **Remember:** Controllability converts x′ = Ax + Bu to companion form so u = −Kx places all closed-loop poles arbitrarily.
 
-*Makes the theorem clean to state or prove.* Rank \#4739. MSC 49N35 (Optimal feedback synthesis), 93B55. arXiv math.OC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#5035. MSC 49N35 (Optimal feedback synthesis), 93B55. arXiv math.OC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Full-state feedback sets u = −Kx for a linear plant x′ = Ax + Bu so that the closed-loop dynamics x′ = (A − BK)x have desired characteristic polynomial (pole locations).
 
@@ -854,7 +854,7 @@
 
 **Remember:** Discounted utility over capital accumulation yields a Keynes–Ramsey Hamiltonian with a unique saddle path.
 
-*Makes the theorem clean to state or prove.* Rank \#9266. MSC 49N90 (Applications of optimal control and differential games), 91B62, 49K15. arXiv math.OC, econ.TH. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#5314. MSC 49N90 (Applications of optimal control and differential games), 91B62, 49K15. arXiv math.OC, econ.TH. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Ramsey–Cass–Koopmans model maximizes discounted lifetime utility ∫<sub>0</sub><sup>∞</sup> e<sup>−ρt</sup> u(c(t)) dt subject to capital accumulation k′ = f(k) − c − δk.
 
@@ -872,7 +872,7 @@
 
 **Remember:** Letting the leader move first and anticipate the follower's best response resolves games by backward induction.
 
-*Makes the theorem clean to state or prove.* Rank \#9755. MSC 49N70 (Differential games and control), 91A65. arXiv math.OC, cs.GT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#6472. MSC 49N70 (Differential games and control), 91A65. arXiv math.OC, cs.GT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In a Stackelberg game, a leader commits to a strategy u<sub>L</sub> first, and a follower observes u<sub>L</sub> before choosing an optimal response u<sub>F</sub>\*(u<sub>L</sub>); the leader optimizes its objective along the follower's response map.
 
@@ -890,7 +890,7 @@
 
 **Remember:** Minimax capture time splits pursuit–evasion states into capture and escape zones separated by a barrier.
 
-*Makes the theorem clean to state or prove.* Rank \#10182. MSC 49N75 (Pursuit and evasion games), 91A24. arXiv math.OC, cs.GT. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#7075. MSC 49N75 (Pursuit and evasion games), 91A24. arXiv math.OC, cs.GT. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A pursuit–evasion game pits a pursuer minimizing time to reach a target capture set against an evader maximizing time to capture (or avoiding capture indefinitely) under geometric or differential motion constraints.
 
@@ -908,7 +908,7 @@
 
 **Remember:** Relaxing transport maps to joint probability plans with fixed marginals lets mass split and guarantees existence.
 
-*Makes the theorem clean to state or prove.* Rank \#2440. MSC 49Q22 (Optimal transportation). arXiv math.OC. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#1363. MSC 49Q22 (Optimal transportation). arXiv math.OC. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A transport plan from μ to ν is a probability measure on pairs with first marginal μ and second marginal ν. It may split the mass at one source point among many targets. A transport map is a measurable function T with μ(T⁻¹(B)) = ν(B) for every measurable B, so it sends all the mass at a point to one target.
 
@@ -924,7 +924,7 @@
 
 **Remember:** Normal variations change area by −2∫ H φ dA, so stationary area is equivalent to zero mean curvature H = 0.
 
-*True by definition.* Rank \#3416. MSC 49Q05 (Minimal surfaces and optimization), 53A10. arXiv math.DG, math.OC. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#821. MSC 49Q05 (Minimal surfaces and optimization), 53A10. arXiv math.DG, math.OC. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The mean curvature H of an immersed surface in ℝ³ is the average of its two principal curvatures. A minimal surface is a critical point of the area functional under compactly supported normal deformations.
 
@@ -942,7 +942,7 @@
 
 **Remember:** Min over k-planes of max Rayleigh quotient gives λₖ directly, making interlacing and Weyl's bound one-liners.
 
-*Makes the theorem clean to state or prove.* Rank \#1524. MSC 49R05 (Variational methods for eigenvalues of operators), 47A75, 58C40. arXiv math.SP, math.FA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#3088. MSC 49R05 (Variational methods for eigenvalues of operators), 47A75, 58C40. arXiv math.SP, math.FA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a Hermitian matrix or lower-bounded self-adjoint operator A, the Courant–Fischer variational formula defines the kth smallest eigenvalue as λₖ = min<sub>dim V = k</sub> max\_{x ∈ V ∖ {0}} ⟨Ax, x⟩/⟨x, x⟩.
 
@@ -960,7 +960,7 @@
 
 **Remember:** Intersecting trial subspaces in Courant–Fischer immediately bounds every eigenvalue shift of A + E by ‖E‖.
 
-*True by definition.* Rank \#2483. MSC 49R05 (Variational methods for eigenvalues of operators), 15A42, 47B06. arXiv math.SP, math.FA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#3155. MSC 49R05 (Variational methods for eigenvalues of operators), 15A42, 47B06. arXiv math.SP, math.FA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Weyl's inequality compares the ordered eigenvalues of two Hermitian operators A and B with those of their sum A + B: λ<sub>i+j−1</sub>(A + B) ≤ λ<sub>i</sub>(A) + λ<sub>j</sub>(B) (and \|λ<sub>k</sub>(A + E) − λ<sub>k</sub>(A)\| ≤ ‖E‖).
 
@@ -978,7 +978,7 @@
 
 **Remember:** Compressing a self-adjoint operator to a k-dim trial space gives Ritz upper bounds on the lowest eigenvalues.
 
-*True by definition.* Rank \#3490. MSC 49R05 (Variational methods for eigenvalues of operators), 65F15, 34L16. arXiv math.NA, math.SP. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5713. MSC 49R05 (Variational methods for eigenvalues of operators), 65F15, 34L16. arXiv math.NA, math.SP. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Rayleigh–Ritz method compresses a self-adjoint operator A onto a finite-dimensional trial subspace V<sub>m</sub> by forming the projected matrix P<sub>V<sub>m</sub></sub> A P<sub>V<sub>m</sub></sub> and computing its eigenvalues (Ritz values).
 
@@ -996,7 +996,7 @@
 
 **Remember:** Stationarity of the Rayleigh quotient at normalized modes gives dE/dλ = ⟨ψ, (∂H/∂λ)ψ⟩ with no ∂ψ/∂λ term.
 
-*True by definition.* Rank \#3869. MSC 49R05 (Variational methods for eigenvalues of operators), 81Q15. arXiv math.SP, quant-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#3359. MSC 49R05 (Variational methods for eigenvalues of operators), 81Q15. arXiv math.SP, quant-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a smoothly parameterized self-adjoint operator H(λ) with normalized eigenstate H(λ)ψ(λ) = E(λ)ψ(λ), the Hellmann–Feynman formula states dE/dλ = ⟨ψ(λ), (∂H/∂λ) ψ(λ)⟩.
 
@@ -1014,7 +1014,7 @@
 
 **Remember:** Zero boundary data on bounded Ω make the inverse Dirichlet Laplacian compact, giving discrete positive modes.
 
-*Makes the theorem clean to state or prove.* Rank \#5200. MSC 49R05 (Variational methods for eigenvalues of operators), 35P15. arXiv math.SP, math.AP. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#1689. MSC 49R05 (Variational methods for eigenvalues of operators), 35P15. arXiv math.SP, math.AP. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Dirichlet eigenvalue λ of a bounded domain Ω solves −Δu = λu in Ω with u = 0 on ∂Ω, equivalently a critical value of the Rayleigh quotient ∫\|∇u\|² / ∫u² on H<sub>0</sub>¹(Ω).
 
@@ -1032,7 +1032,7 @@
 
 **Remember:** Any continuous symmetry leaving the action invariant forces its boundary Noether charge to stay constant.
 
-*Makes the theorem clean to state or prove.* Rank \#36. MSC 49S05 (Variational principles of physics), 49K05, 70H33. arXiv math-ph, math.OC. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#656. MSC 49S05 (Variational principles of physics), 49K05, 70H33. arXiv math-ph, math.OC. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A continuous variational symmetry is a smooth one-parameter family of coordinate and time transformations that leaves the action integral ∫ L dt invariant up to a boundary term. Its infinitesimal generator describes how paths shift to first order.
 
@@ -1050,7 +1050,7 @@
 
 **Remember:** Maximizing −∑ p<sub>i</sub> log p<sub>i</sub> under moment constraints yields the Boltzmann–Gibbs exponential family in one step.
 
-*Makes the theorem clean to state or prove.* Rank \#2529. MSC 49S05 (Variational principles of physics), 82B03, 94A17. arXiv cond-mat.stat-mech, math-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#2824. MSC 49S05 (Variational principles of physics), 82B03, 94A17. arXiv cond-mat.stat-mech, math-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Jaynes's principle of maximum entropy selects the probability distribution p maximizing Shannon entropy H(p) = −∑ p<sub>i</sub> log p<sub>i</sub> subject to normalization and prescribed moment expectations ∑ p<sub>i</sub> f<sub>k</sub>(x<sub>i</sub>) = c<sub>k</sub>.
 
@@ -1068,7 +1068,7 @@
 
 **Remember:** Minimizing stored elastic energy minus external work yields equilibrium PDEs and finite-element convergence.
 
-*Makes the theorem clean to state or prove.* Rank \#3946. MSC 49S05 (Variational principles of physics), 74G65. arXiv math-ph, math.AP. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#6383. MSC 49S05 (Variational principles of physics), 74G65. arXiv math-ph, math.AP. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The total potential energy Π(u) of a conservative elastic body is its internal strain energy U(u) minus the work W(u) of external body and traction forces over kinematically admissible displacements u.
 
@@ -1086,7 +1086,7 @@
 
 **Remember:** Writing linear-elastic strain energy U(P) in applied loads makes the displacement under load P<sub>i</sub> equal ∂U/∂P<sub>i</sub>.
 
-*True by definition.* Rank \#9334. MSC 49S05 (Variational principles of physics), 74B05. arXiv physics.class-ph, math-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#6748. MSC 49S05 (Variational principles of physics), 74B05. arXiv physics.class-ph, math-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Castigliano's theorem expresses the strain energy (or complementary energy) U of a linear-elastic structure as a function of generalized external loads P<sub>1</sub>, ..., P<sub>m</sub> and takes its partial derivative ∂U/∂P<sub>i</sub>.
 
@@ -1104,7 +1104,7 @@
 
 **Remember:** Pairing a liminf bound along all xₙ → x with one recovery sequence makes limits of minimizers minimize the limit.
 
-*Rules out counterexamples.* Rank \#4172. MSC 49J45 (Methods involving semicontinuity and convergence; relaxation), 74Q05, 80M40. arXiv math.OC, math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#7674. MSC 49J45 (Methods involving semicontinuity and convergence; relaxation), 74Q05, 80M40. arXiv math.OC, math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Costs Fₙ Γ-converge to F on a metric space if, at every x, each sequence xₙ → x has liminfₙ Fₙ(xₙ) ≥ F(x), and some sequence xₙ → x has Fₙ(xₙ) → F(x). The tests use moving points xₙ, not only the fixed point x.
 
@@ -1120,7 +1120,7 @@
 
 **Remember:** Asking affine maps to minimize ∫f(A + ∇φ) on balls is both necessary and sufficient for weak lower semicontinuity.
 
-*Makes the theorem clean to state or prove.* Rank \#4224. MSC 49J45 (Methods involving semicontinuity and convergence; relaxation), 35A15, 35J50. arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove.* Rank \#7607. MSC 49J45 (Methods involving semicontinuity and convergence; relaxation), 35A15, 35J50. arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A function f on m×d matrices is quasiconvex if the average of f(A + ∇φ) over the unit ball is at least f(A). This must hold for every matrix A and every Lipschitz map φ that vanishes on the boundary of the ball. So the affine map x ↦ Ax has the least energy among maps with its boundary values.
 
@@ -1139,7 +1139,7 @@
 
 **Remember:** Minimizing Dirichlet energy instead of area yields a conformal minimal disk spanning any Jordan curve.
 
-*Makes the theorem clean to state or prove.* Rank \#4275. MSC 49J10 (Existence theories for free problems in two or more independent variables), 49Q05, 53A10. arXiv math.DG, math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#4722. MSC 49J10 (Existence theories for free problems in two or more independent variables), 49Q05, 53A10. arXiv math.DG, math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Plateau's problem asks for a surface of least area spanning a given closed boundary curve Γ in ℝ³. Replacing the degenerate area functional by the quadratic Dirichlet energy over disk maps removes reparameterization invariance.
 
@@ -1157,7 +1157,7 @@
 
 **Remember:** Compactness plus quasiconvexity in x and quasiconcavity in y forces max<sub>x</sub> min<sub>y</sub> f(x,y) to equal min<sub>y</sub> max<sub>x</sub> f(x,y).
 
-*Rules out counterexamples.* Rank \#4330. MSC 49J35 (Existence of solutions for minimax problems), 91A05. arXiv math.OC, math.FA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#2282. MSC 49J35 (Existence of solutions for minimax problems), 91A05. arXiv math.OC, math.FA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A minimax theorem gives topological and convexity hypotheses on sets X, Y and a payoff f(x, y) guaranteeing that max<sub>x∈X</sub> min<sub>y∈Y</sub> f(x, y) = min<sub>y∈Y</sub> max<sub>x∈X</sub> f(x, y), closing the always-true max–min inequality.
 
@@ -1175,7 +1175,7 @@
 
 **Remember:** Testing a PDE against Sobolev functions turns a coercive elliptic state equation into a Hilbert bijection.
 
-*Makes the theorem clean to state or prove.* Rank \#4991. MSC 49J20 (Existence theories for optimal control problems involving partial differential equations), 35J25. arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#5285. MSC 49J20 (Existence theories for optimal control problems involving partial differential equations), 35J25. arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A weak formulation replaces a pointwise PDE Lu = f by the integral identity a(u, v) = ⟨f, v⟩ for all test functions v in a Hilbert space V, where a is a continuous coercive bilinear form.
 
@@ -1193,7 +1193,7 @@
 
 **Remember:** Polyconvex energies are convex in matrix minors, passing to weak limits to guarantee hyperelastic minimizers.
 
-*Makes the theorem clean to state or prove.* Rank \#5433. MSC 49J45 (Methods involving semicontinuity and convergence; relaxation), 74B20, 35A15. arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#7964. MSC 49J45 (Methods involving semicontinuity and convergence; relaxation), 74B20, 35A15. arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A stored energy W on 3×3 matrices is polyconvex if W(F) = g(F, cof F, det F) for a convex g, possibly +∞. Here cof F is the cofactor matrix. Convexity is asked only in these minors, which pass to weak limits, so W may blow up as det F decreases to 0.
 
@@ -1211,7 +1211,7 @@
 
 **Remember:** Writing p ∈ ∂f(x) as f(x) + f\*(p) = ⟨p, x⟩ is symmetric in (f, x) and (f\*, p), inverting ∂f into ∂f\*.
 
-*True by definition.* Rank \#6142. MSC 49J52 (Nonsmooth analysis), 52A41. arXiv math.OC. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#10552. MSC 49J52 (Nonsmooth analysis), 52A41. arXiv math.OC. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let f be a proper closed convex function on ℝⁿ, with conjugate f⁎(p) = sup over z of ⟨p,z⟩ − f(z). A subgradient of f at a point x where f is finite is a vector p with f(z) ≥ f(x) + ⟨p, z − x⟩ for all z. Equivalently, x attains the supremum defining f⁎(p), so f(x) + f⁎(p) = ⟨p,x⟩.
 
@@ -1227,7 +1227,7 @@
 
 **Remember:** Sending x to argmin(f(p) + ‖p − x‖²/2) puts x − P(x) in ∂f(P(x)), making P firmly nonexpansive in one line.
 
-*True by definition.* Rank \#6192. MSC 49J52 (Nonsmooth analysis). arXiv math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#8089. MSC 49J52 (Nonsmooth analysis). arXiv math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The proximal map P of a function f sends x to the minimizer p = P(x) of f(p) + ‖p − x‖²/2. Equivalently, x − p is a subgradient of f at p: f(z) ≥ f(p) + ⟨x − p, z − p⟩ for all z.
 
@@ -1243,7 +1243,7 @@
 
 **Remember:** Minimizing Dirichlet energy over u ≥ φ solves the free-boundary obstacle PDE as a convex variational inequality.
 
-*Makes the theorem clean to state or prove.* Rank \#6247. MSC 49J40 (Variational inequalities), 35R35, 58E35. arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#2870. MSC 49J40 (Variational inequalities), 35R35, 58E35. arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The obstacle problem minimizes the Dirichlet energy ½∫\_Ω \|∇u\|² dx over Sobolev functions u with fixed boundary values constrained to lie above an obstacle φ(x). Its solution splits Ω into a contact set {u = φ} and a non-contact harmonic region {u &gt; φ}.
 
@@ -1261,7 +1261,7 @@
 
 **Remember:** Replacing x′ = f(t,x,u) by x′ ∈ F(t,x) with convex compact sets F makes reachable trajectories closed and optimal.
 
-*Makes the theorem clean to state or prove.* Rank \#8002. MSC 49J15 (Existence theories for optimal control problems involving ordinary differential equations), 34A60. arXiv math.OC, math.CA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#6056. MSC 49J15 (Existence theories for optimal control problems involving ordinary differential equations), 34A60. arXiv math.OC, math.CA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A differential inclusion replaces a controlled ODE x′(t) = f(t, x(t), u(t)) by the set-valued relation x′(t) ∈ F(t, x(t)), where F(t, x) is the set of admissible velocities.
 
@@ -1279,7 +1279,7 @@
 
 **Remember:** Letting the base point y → x move in limsup (f(y+hv) − f(y))/h defines Clarke subgradients where 0 lies at minima.
 
-*Rules out counterexamples.* Rank \#8822. MSC 49J52 (Nonsmooth analysis). arXiv math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#12323. MSC 49J52 (Nonsmooth analysis). arXiv math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** For locally Lipschitz f on ℝⁿ, the Clarke directional derivative f°(x,v) = limsup (f(y + hv) − f(y))/h over y → x and h ↓ 0 lets the base point move as well as the step. A Clarke subgradient at x is a vector p with ⟨p,v⟩ ≤ f°(x,v) for every v.
 
@@ -1297,7 +1297,7 @@
 
 **Remember:** Limiting secant rays into closed C form a tangent cone where ⟨∇f(x), v⟩ ≥ 0 at every local minimum.
 
-*Makes the theorem clean to state or prove.* Rank \#8870. MSC 49J53 (Set-valued and variational analysis), 49K27. arXiv math.OC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#4330. MSC 49J53 (Set-valued and variational analysis), 49K27. arXiv math.OC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Bouligand (contingent) tangent cone T<sub>C</sub>(x) of a set C at x consists of all limit vectors v = lim (x<sub>k</sub> − x)/t<sub>k</sub> with x<sub>k</sub> ∈ C and t<sub>k</sub> ↓ 0, extending tangent spaces to corners and singularities.
 
@@ -1315,7 +1315,7 @@
 
 **Remember:** Infimal convolution with ρ‖y − x‖²/2 overrides downward curvature m &lt; ρ, turning nonsmooth f into a C¹ envelope.
 
-*Makes the theorem clean to state or prove.* Rank \#10383. MSC 49J52 (Nonsmooth analysis), 90C26. arXiv math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#10403. MSC 49J52 (Nonsmooth analysis), 90C26. arXiv math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For m ≥ 0, a function f on ℝⁿ is m-weakly convex if f(x) + m‖x‖²/2 is convex, so it bends downward by at most m. Its Moreau envelope with parameter ρ &gt; 0 at x is the infimum over y of the inner cost f(y) + ρ‖y − x‖²/2.
 
@@ -1334,7 +1334,7 @@
 
 **Remember:** Recording the local limit law νₓ of fast oscillations gives a relaxed minimizer when no curve attains the infimum.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10421. MSC 49J45 (Methods involving semicontinuity and convergence; relaxation), 28A33. arXiv math.OC, math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#8611. MSC 49J45 (Methods involving semicontinuity and convergence; relaxation), 28A33. arXiv math.OC, math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A Young measure is a measurable family of probability measures νₓ on ℝ, one for each x in \[0,1\]. A uniformly bounded sequence of functions fₙ on \[0,1\] generates it if νₓ records the limiting distribution of the values of fₙ near x. Precisely, for every continuous F on ℝ, F(fₙ) converges weak-\* in L∞ to x ↦ ∫F(t) dνₓ(t) (our own).
 
@@ -1352,7 +1352,7 @@
 
 **Remember:** Averaging optimal recourse costs over scenarios yields a convex first-stage problem with optimal policies.
 
-*Makes the theorem clean to state or prove.* Rank \#10473. MSC 49J55 (Existence of optimal solutions to problems involving randomness), 90C15. arXiv math.OC. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#9076. MSC 49J55 (Existence of optimal solutions to problems involving randomness), 90C15. arXiv math.OC. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A two-stage stochastic program chooses a non-anticipative first-stage decision x before uncertainty ξ is realized, minimizing cᵀx + E\[Q(x, ξ)\] where Q(x, ξ) is the optimal second-stage recourse cost.
 
@@ -1370,7 +1370,7 @@
 
 **Remember:** Solutions of ⟨F(x), y − x⟩ ≥ 0 on compact convex K are fixed points of P<sub>K</sub>(x − F(x)), so Brouwer proves existence.
 
-*True by definition.* Rank \#11543. MSC 49J40 (Variational inequalities), 35J86. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#10544. MSC 49J40 (Variational inequalities), 35J86. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Let K be a compact convex set in ℝⁿ and F a continuous map from K to ℝⁿ. A solution of the variational inequality is a point x of K with ⟨F(x), y − x⟩ ≥ 0 for all y in K.
 
@@ -1388,7 +1388,7 @@
 
 **Remember:** Swapping F(x) for F(y) in ⟨F(y), y − x⟩ ≥ 0 turns solutions into an intersection of closed half-spaces in x.
 
-*True by definition.* Rank \#11583. MSC 49J40 (Variational inequalities). arXiv math.OC. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#11613. MSC 49J40 (Variational inequalities). arXiv math.OC. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Let C be a closed convex subset of a real Hilbert space and F map C into that space. The usual variational inequality asks for x ∈ C with ⟨F(x), y − x⟩ ≥ 0 for all y ∈ C. The Minty form asks for x ∈ C with ⟨F(y), y − x⟩ ≥ 0 for all y ∈ C instead.
 
@@ -1404,7 +1404,7 @@
 
 **Remember:** Replacing each instant's action by a probability measure embeds ordinary controls and closes fast-switching limits.
 
-*True by definition.* Rank \#12826. MSC 49J15 (Existence theories for optimal control problems involving ordinary differential equations). arXiv math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#12151. MSC 49J15 (Existence theories for optimal control problems involving ordinary differential equations). arXiv math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An ordinary control picks one action, measurably, at each time. A relaxed control picks a probability distribution on actions at each time, measurably in time. It uses the average velocity and running cost under that distribution, so a point mass at one action gives back an ordinary control.
 
@@ -1422,7 +1422,7 @@
 
 **Remember:** Mixing weak closedness with strong recovery defines Mosco set limits, making Hilbert projections converge in norm.
 
-*Makes the theorem clean to state or prove.* Rank \#12944. MSC 49J45 (Methods involving semicontinuity and convergence; relaxation), 49J53. arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#11962. MSC 49J45 (Methods involving semicontinuity and convergence; relaxation), 49J53. arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Closed convex sets Cₙ in a Hilbert space Mosco-converge to C if weak limits stay inside C and every point of C can be reached in norm. Precisely, whenever xₖ ∈ Cₙₖ for increasing nₖ converges weakly, its limit lies in C, and every x ∈ C is the norm limit of some xₙ ∈ Cₙ.
 
@@ -1440,7 +1440,7 @@
 
 **Remember:** When two convex sets share a relative interior point, their intersection's normal cone equals their sum.
 
-*Rules out counterexamples.* Rank \#13224. MSC 49J53 (Set-valued and variational analysis), 49J52. arXiv math.OC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#12582. MSC 49J53 (Set-valued and variational analysis), 49J52. arXiv math.OC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The relative interior of a convex set is its interior within its affine hull, the smallest affine subspace that contains it. At x ∈ C, the normal cone of C is the set of vectors p with ⟨p, y − x⟩ ≤ 0 for all y ∈ C.
 
@@ -1458,7 +1458,7 @@
 
 **Remember:** For geodesic-convex costs, the local descent slope equals the global supremum, so it is lower semicontinuous.
 
-*True by definition.* Rank \#13404. MSC 49J45 (Methods involving semicontinuity and convergence; relaxation). arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#12148. MSC 49J45 (Methods involving semicontinuity and convergence; relaxation). arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a finite function F on a metric space, let q(x,y) = max(0, F(x) − F(y))/d(x,y) be the rate of descent from x to y. The local slope at x is the limsup of q(x,y) as y → x, and the global slope is the supremum of q(x,y) over all y ≠ x. Each slope is zero when no such y exists.
 
@@ -1474,7 +1474,7 @@
 
 **Remember:** Control Hamiltonian H = ⟨p, f(x, u)⟩ − p₀ L turns constrained optimal control into pointwise maximization of H.
 
-*Makes the theorem clean to state or prove.* Rank \#937. MSC 49K15 (Optimality conditions for problems involving ordinary differential equations), 34H05, 93C15. arXiv math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#2794. MSC 49K15 (Optimality conditions for problems involving ordinary differential equations), 34H05, 93C15. arXiv math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For controlled dynamics ẋ = f(x, u) with running cost L(x, u) and controls u(t) ∈ U, the Pontryagin control Hamiltonian is H(x, u, p, p₀) = ⟨p, f(x, u)⟩ − p₀ L(x, u), pairing dynamics with an adjoint costate p.
 
@@ -1492,7 +1492,7 @@
 
 **Remember:** The directional derivative of max<sub>z∈Z</sub> φ(x,z) equals the max of derivatives over active maximizers.
 
-*Makes the theorem clean to state or prove.* Rank \#5495. MSC 49K35 (Optimality conditions for minimax problems), 49J52. arXiv math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#10758. MSC 49K35 (Optimality conditions for minimax problems), 49J52. arXiv math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a compact index set Z and continuous φ(x, z) differentiable in x, let Z\*(x) be the set of active maximizers attaining f(x) = max<sub>z∈Z</sub> φ(x, z). Danskin's formula expresses f′(x; d) = max<sub>z∈Z\*(x)</sub> ⟨∇<sub>x</sub> φ(x, z), d⟩.
 
@@ -1510,7 +1510,7 @@
 
 **Remember:** Adding an adjoint multiplier for the PDE constraint turns optimal control into a coupled KKT PDE system.
 
-*Makes the theorem clean to state or prove.* Rank \#6314. MSC 49K20 (Optimality conditions for problems involving partial differential equations), 49J20. arXiv math.OC, math.AP. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#6360. MSC 49K20 (Optimality conditions for problems involving partial differential equations), 49J20. arXiv math.OC, math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** PDE-constrained optimization minimizes a tracking and control-cost functional J(y, u) subject to a partial differential equation Dy = u and control bounds, introducing an adjoint state p as the Lagrange multiplier of the PDE.
 
@@ -1528,7 +1528,7 @@
 
 **Remember:** Requiring terminal costates to vanish along free state variations closes Pontryagin's boundary conditions.
 
-*Makes the theorem clean to state or prove.* Rank \#7202. MSC 49K15 (Optimality conditions for problems involving ordinary differential equations), 91B62. arXiv math.OC. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#6841. MSC 49K15 (Optimality conditions for problems involving ordinary differential equations), 91B62. arXiv math.OC. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** In finite- or infinite-horizon optimal control without fixed terminal states, the transversality condition specifies the terminal boundary behavior of the costate (shadow price) p(T), such as p(T) = ∇φ(x(T)) or lim<sub>t→∞</sub> p(t)·x(t) = 0.
 
@@ -1546,7 +1546,7 @@
 
 **Remember:** Testing field energy under spatial dilations u\_λ(x) = u(λx) immediately rules out static solitons in d ≥ 3.
 
-*True by definition.* Rank \#8066. MSC 49K10 (Optimality conditions for free problems in two or more independent variables), 35J20, 49S05. arXiv math.AP, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#10619. MSC 49K10 (Optimality conditions for free problems in two or more independent variables), 35J20, 49S05. arXiv math.AP, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Derrick's scaling test (and Pohozaev's identity) evaluates a multidimensional energy E\[u\] = ∫(½\|∇u\|² + V(u)) dx along spatial rescalings u\_λ(x) = u(λx), producing E(λ) = λ<sup>2−d</sup> T + λ<sup>−d</sup> U.
 
@@ -1564,7 +1564,7 @@
 
 **Remember:** Comparing payoff to Bellman continuation characterizes optimal stopping via value matching and smooth fit.
 
-*Makes the theorem clean to state or prove.* Rank \#8128. MSC 49K45 (Optimality conditions for problems involving randomness), 60G40, 49L20. arXiv math.PR, math.OC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#2830. MSC 49K45 (Optimality conditions for problems involving randomness), 60G40, 49L20. arXiv math.PR, math.OC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An optimal stopping problem chooses a stopping time τ maximizing expected payoff E\[g(X\_τ)\] for a Markov process X<sub>t</sub>, splitting state space into the continuation region {V &gt; g} and the stopping region {V = g}.
 
@@ -1582,7 +1582,7 @@
 
 **Remember:** Solving p′ = −Df(x)ᵀp backward from ∇C(x(T)) keeps ⟨p, δx⟩ constant, giving the initial-state gradient as p(0).
 
-*True by definition.* Rank \#10528. MSC 49K40 (Sensitivity, stability, well-posedness), 49K15. arXiv math.OC. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#10899. MSC 49K40 (Sensitivity, stability, well-posedness), 49K15. arXiv math.OC. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Along a solution of x′ = f(x) on \[0,T\], the adjoint p solves the linear equation p′ = −Df(x)ᵀp backward from p(T) = ∇C(x(T)), where C is the terminal cost.
 
@@ -1600,7 +1600,7 @@
 
 **Remember:** When a switching function φ vanishes on an interval, differentiating φ repeatedly exposes the singular arc.
 
-*Makes the theorem clean to state or prove.* Rank \#11033. MSC 49K15 (Optimality conditions for problems involving ordinary differential equations), 49K30. arXiv math.OC. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#12179. MSC 49K15 (Optimality conditions for problems involving ordinary differential equations), 49K30. arXiv math.OC. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** In a control-affine problem with Hamiltonian H = φ(x, λ, t)u + H<sub>0</sub>, a singular arc is a time interval on which the switching function φ(x, λ, t) vanishes identically so pointwise maximization of H fails to determine u.
 
@@ -1618,7 +1618,7 @@
 
 **Remember:** Replacing a convex follower problem by its KKT system converts bilevel optimization into one program.
 
-*Makes the theorem clean to state or prove.* Rank \#11078. MSC 49K35 (Optimality conditions for minimax problems), 90C46. arXiv math.OC. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#11346. MSC 49K35 (Optimality conditions for minimax problems), 90C46. arXiv math.OC. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A bilevel optimization problem minimizes an upper-level objective F(x, y) where y must solve a parameterized lower-level problem min<sub>y</sub> f(x, y) subject to constraints depending on x.
 
@@ -1636,7 +1636,7 @@
 
 **Remember:** When H is affine in u, the sign of its switching coefficient forces optimal controls onto extreme bounds.
 
-*True by definition.* Rank \#12141. MSC 49K30 (Optimality conditions for solutions belonging to restricted classes (Lipschitz controls, bang-bang controls, etc.)), 49K15. arXiv math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#11118. MSC 49K30 (Optimality conditions for solutions belonging to restricted classes (Lipschitz controls, bang-bang controls, etc.)), 49K15. arXiv math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In a control-affine system ẋ = f(x) + g(x)u with bounded scalar input u ∈ \[u<sub>min</sub>, u<sub>max</sub>\], the switching function is σ(t) = ⟨p(t), g(x(t))⟩, the coefficient of u in the control Hamiltonian. A bang–bang control takes only the extreme values u<sub>min</sub> and u<sub>max</sub>.
 
@@ -1654,7 +1654,7 @@
 
 **Remember:** When B, AB, …, Aⁿ⁻¹B span ℝⁿ, any zero-cost adjoint with pᵀB = 0 vanishes, ruling out abnormal multipliers.
 
-*Rules out counterexamples.* Rank \#12962. MSC 49K15 (Optimality conditions for problems involving ordinary differential equations). arXiv math.OC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#12329. MSC 49K15 (Optimality conditions for problems involving ordinary differential equations). arXiv math.OC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** In the maximum principle, a multiplier is a time-dependent adjoint vector p together with a scalar on the cost. It is abnormal when that scalar is zero, so the cost plays no role. For x′ = Ax + Bu with constant matrices, controllability means the columns of B, AB, …, Aⁿ⁻¹B span the n-dimensional state space.
 
@@ -1670,7 +1670,7 @@
 
 **Remember:** Testing PDE inequalities on smooth functions touching V from above or below makes the value function unique.
 
-*Makes the theorem clean to state or prove.* Rank \#977. MSC 49L25 (Viscosity solutions to Hamilton-Jacobi equations in optimal control and differential games), 49L20, 35F21. arXiv math.OC, math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#723. MSC 49L25 (Viscosity solutions to Hamilton-Jacobi equations in optimal control and differential games), 49L20, 35F21. arXiv math.OC, math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A continuous V is a viscosity solution when it satisfies the equation with ≤ at smooth φ touching it from above, and with ≥ from below. The value V(x, t) is the infimum over controls of ∫ℓ(y, a) up to time T plus g(y(T)), with y′ = f(y, a) and y(t) = x. It obeys the dynamic programming principle: V(x, t) is the least cost up to time t + h plus V at the state reached then.
 
@@ -1691,7 +1691,7 @@
 
 **Remember:** If smooth W solves −∂ₜW = inf<sub>u</sub>(L + ∇W·f) with terminal cost g, integrating dW/dt proves W is optimal globally.
 
-*Makes the theorem clean to state or prove.* Rank \#5551. MSC 49L20 (Dynamic programming in optimal control and differential games), 49L12. arXiv math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#8686. MSC 49L20 (Dynamic programming in optimal control and differential games), 49L12. arXiv math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For dynamics ẋ = f(x, u) and cost ∫ₜᵀ L(x, u) ds + g(x(T)), the Hamilton–Jacobi–Bellman (HJB) equation is −∂ₜW(t, x) = inf<sub>u ∈ U</sub> (L(x, u) + ∇<sub>x</sub> W(t, x)·f(x, u)) with terminal condition W(T, x) = g(x).
 
@@ -1709,7 +1709,7 @@
 
 **Remember:** Infimal convolution u(t, x) = inf<sub>y</sub>(g(y) + ‖x − y‖²/(2t)) writes u − ‖x‖²/(2t) as a concave infimum of planes.
 
-*True by definition. Confidence: medium.* Rank \#11636. MSC 49L25 (Viscosity solutions to Hamilton-Jacobi equations in optimal control and differential games), 49J45. arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition. Confidence: medium.* Rank \#11079. MSC 49L25 (Viscosity solutions to Hamilton-Jacobi equations in optimal control and differential games), 49J45. arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a bounded Lipschitz g on Euclidean space and t &gt; 0, the Hopf–Lax formula sets u(t,x) = inf over y of g(y) + ‖x − y‖²/(2t). It gives the viscosity solution of ∂u/∂t + ‖∇u‖²/2 = 0 with initial value g.
 
@@ -1727,7 +1727,7 @@
 
 **Remember:** Letting y → x move with k → ∞ in limsup uₖ(y) sends touching points to the limit, giving Barles–Perthame stability.
 
-*Makes the theorem clean to state or prove.* Rank \#12582. MSC 49L25 (Viscosity solutions to Hamilton-Jacobi equations in optimal control and differential games), 35D40. arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#10897. MSC 49L25 (Viscosity solutions to Hamilton-Jacobi equations in optimal control and differential games), 35D40. arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The upper half-relaxed limit of a sequence uₖ at x is the largest value that uₖ(y) can approach as k → ∞ and y → x together. A viscosity subsolution is an upper semicontinuous function such that, wherever a smooth test function touches it from above at x, H(x, ∇test(x)) ≤ 0.
 
@@ -1747,7 +1747,7 @@
 
 **Remember:** Logarithmic barriers replace sharp inequalities by a smooth interior central path solved in polynomial steps.
 
-*Makes the theorem clean to state or prove.* Rank \#1689. MSC 49M37 (Numerical methods based on nonlinear programming), 90C51. arXiv math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#3877. MSC 49M37 (Numerical methods based on nonlinear programming), 90C51. arXiv math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An interior-point (barrier) method adds a smooth self-concordant barrier −μ∑log(−g<sub>i</sub>(x)) that blows up at the constraint boundary and follows the central path x(μ) as μ ↓ 0 using damped Newton steps.
 
@@ -1765,7 +1765,7 @@
 
 **Remember:** Minimizing quadratic Lagrangian models over linearized constraints runs Newton directly on the KKT system.
 
-*Makes the theorem clean to state or prove.* Rank \#4388. MSC 49M15 (Newton-type methods), 90C55, 65K05. arXiv math.OC, math.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#6182. MSC 49M15 (Newton-type methods), 90C55, 65K05. arXiv math.OC, math.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Sequential quadratic programming (SQP) solves a constrained nonlinear program by iteratively solving a quadratic program that minimizes a quadratic model of the Lagrangian subject to linearized constraints.
 
@@ -1783,7 +1783,7 @@
 
 **Remember:** Encoding a domain as {φ &lt; 0} turns moving-boundary shape optimization into a fixed-grid Hamilton–Jacobi PDE.
 
-*Makes the theorem clean to state or prove.* Rank \#6371. MSC 49M41 (PDE constrained optimization (numerical aspects)), 49Q10, 74P15. arXiv math.NA, math.OC. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#9840. MSC 49M41 (PDE constrained optimization (numerical aspects)), 49Q10, 74P15. arXiv math.NA, math.OC. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The level-set method represents a moving domain Ω(t) implicitly as the sublevel set {x : φ(x, t) &lt; 0} of a scalar function φ on a fixed Cartesian grid, advancing boundaries by the Hamilton–Jacobi equation φ<sub>t</sub> + V<sub>n</sub> \|∇φ\| = 0.
 
@@ -1801,7 +1801,7 @@
 
 **Remember:** Fixing first-stage variables decomposes second-stage subproblems whose dual solutions supply exact Benders cuts.
 
-*Makes the theorem clean to state or prove.* Rank \#7267. MSC 49M27 (Decomposition methods), 90C06, 90C11. arXiv math.OC. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#8654. MSC 49M27 (Decomposition methods), 90C06, 90C11. arXiv math.OC. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Benders decomposition partitions variables into master variables x and subproblem variables y; for fixed x, solving the dual of the y-subproblem yields optimality or feasibility cuts in x added to the master problem.
 
@@ -1819,7 +1819,7 @@
 
 **Remember:** Quadratic Bellman expansion along a trajectory gives backward Riccati gains with quadratic convergence.
 
-*Makes the theorem clean to state or prove.* Rank \#8173. MSC 49M05 (Numerical methods based on necessary conditions), 49L20. arXiv math.OC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#10484. MSC 49M05 (Numerical methods based on necessary conditions), 49L20. arXiv math.OC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Differential dynamic programming (DDP) expands the dynamics and cost to second order along a nominal trajectory, computes affine feedback improvements via a backward Bellman pass, and rolls out the nonlinear dynamics forward.
 
@@ -1837,7 +1837,7 @@
 
 **Remember:** Writing each block polytope as convex combinations of vertices lets dual prices generate only improving columns.
 
-*Makes the theorem clean to state or prove.* Rank \#8220. MSC 49M27 (Decomposition methods), 90C06. arXiv math.OC. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#9480. MSC 49M27 (Decomposition methods), 90C06. arXiv math.OC. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Dantzig–Wolfe decomposition rewrites variables inside independent block constraints as convex combinations of each block's extreme points, solving a restricted master problem and generating new columns via pricing subproblems.
 
@@ -1855,7 +1855,7 @@
 
 **Remember:** Eliminating the primal variable turns saddle-point systems into dual gradient ascent on the Schur complement.
 
-*Makes the theorem clean to state or prove.* Rank \#10591. MSC 49M29 (Numerical methods involving duality), 65F10. arXiv math.NA, math.OC. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#11932. MSC 49M29 (Numerical methods involving duality), 65F10. arXiv math.NA, math.OC. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a strongly convex quadratic or saddle-point problem min<sub>x</sub> max<sub>y</sub> L(x, y), Uzawa's algorithm alternates solving the primal optimality equation for x<sub>k+1</sub> given y<sub>k</sub> and updating y<sub>k+1</sub> by dual gradient ascent on the constraint residual.
 
@@ -1873,7 +1873,7 @@
 
 **Remember:** Global polynomial collocation at Gauss–Lobatto nodes achieves spectral accuracy and exact costate mapping.
 
-*Makes the theorem clean to state or prove.* Rank \#10649. MSC 49M25 (Discrete approximations in optimal control), 65M70. arXiv math.OC, math.NA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#10818. MSC 49M25 (Discrete approximations in optimal control), 65M70. arXiv math.OC, math.NA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Pseudospectral optimal control approximates state and control trajectories by orthogonal polynomials at Gauss or Gauss–Lobatto quadrature nodes, converting ODE dynamics and cost integrals into compact algebraic constraints.
 
@@ -1891,7 +1891,7 @@
 
 **Remember:** Iterating prox<sub>αg</sub>(xₖ − α∇f(xₖ)) splits smooth f from nonsmooth g so fixed points equal exact minimizers.
 
-*True by definition.* Rank \#11128. MSC 49M27 (Decomposition methods), 90C25. arXiv math.OC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#11082. MSC 49M27 (Decomposition methods), 90C25. arXiv math.OC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For minimizing f(x) + g(x) with smooth L-Lipschitz-gradient convex f and nonsmooth convex g, the proximal gradient (forward–backward) update sets x<sub>k+1</sub> = prox<sub>αg</sub>(xₖ − α∇f(xₖ)).
 
@@ -1909,7 +1909,7 @@
 
 **Remember:** A proper function equals its biconjugate f\*\* iff it is convex and lower semicontinuous, making duality exact.
 
-*True by definition.* Rank \#2083. MSC 49N15 (Duality theory (optimization)), 52A41. arXiv math.OC, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#3710. MSC 49N15 (Duality theory (optimization)), 52A41. arXiv math.OC, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The convex conjugate of f is f\*(p) = sup<sub>x</sub> (⟨p, x⟩ − f(x)), and its biconjugate is f\*\*(x) = sup<sub>p</sub> (⟨p, x⟩ − f\*(p)), which is the pointwise supremum of all continuous affine minorants of f.
 
@@ -1927,7 +1927,7 @@
 
 **Remember:** Feeding the Kalman state estimate into the deterministic LQR gain is globally optimal for LQG output control.
 
-*Makes the theorem clean to state or prove.* Rank \#2124. MSC 49N30 (Problems with incomplete information (optimization)), 49N10, 93E20. arXiv math.OC. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#7234. MSC 49N30 (Problems with incomplete information (optimization)), 49N10, 93E20. arXiv math.OC. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The separation principle states that for a linear system with quadratic cost and additive Gaussian process and measurement noise, the optimal output-feedback controller splits into an independent Kalman filter and the deterministic LQR state-feedback gain.
 
@@ -1945,7 +1945,7 @@
 
 **Remember:** Ansatz V(x) = xᵀPx reduces the linear-quadratic HJB equation to one matrix equation AᵀP + PA − PBR⁻¹BᵀP + Q = 0.
 
-*Makes the theorem clean to state or prove.* Rank \#5047. MSC 49N10 (Linear-quadratic optimal control problems), 93B52, 34H05. arXiv math.OC. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#4420. MSC 49N10 (Linear-quadratic optimal control problems), 93B52, 34H05. arXiv math.OC. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For linear dynamics ẋ = Ax + Bu and quadratic cost ∫₀<sup>∞</sup> (xᵀQx + uᵀRu) dt with Q ≥ 0 and R &gt; 0, the continuous-time algebraic Riccati equation (CARE) is AᵀP + PA − PBR⁻¹BᵀP + Q = 0 for a symmetric positive semidefinite matrix P.
 
@@ -1963,7 +1963,7 @@
 
 **Remember:** Schur complements turn quadratic Riccati inequalities into convex positive-semidefinite matrix constraints.
 
-*Makes the theorem clean to state or prove.* Rank \#5618. MSC 49N10 (Linear-quadratic optimal control problems), 90C22, 93D05. arXiv math.OC. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#3657. MSC 49N10 (Linear-quadratic optimal control problems), 90C22, 93D05. arXiv math.OC. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A linear matrix inequality (LMI) is a constraint A<sub>0</sub> + ∑ y<sub>i</sub> A<sub>i</sub> ⪰ 0 requiring an affine combination of symmetric matrices to be positive semidefinite.
 
@@ -1981,7 +1981,7 @@
 
 **Remember:** Tracking the posterior belief over hidden states turns a partially observed control problem into a Markov MDP.
 
-*Makes the theorem clean to state or prove.* Rank \#6429. MSC 49N30 (Problems with incomplete information (optimization)), 93C41, 93E20. arXiv math.OC, cs.SY. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#7182. MSC 49N30 (Problems with incomplete information (optimization)), 93C41, 93E20. arXiv math.OC, cs.SY. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** In a partially observed Markov decision process, the belief is the vector of conditional probabilities of each hidden state given all past actions and observations.
 
@@ -1999,7 +1999,7 @@
 
 **Remember:** Minimizing the H<sub>∞</sub> gain casts robust stabilization as a zero-sum quadratic differential game solved by Riccati.
 
-*Makes the theorem clean to state or prove.* Rank \#6499. MSC 49N10 (Linear-quadratic optimal control problems), 93B36. arXiv math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#8397. MSC 49N10 (Linear-quadratic optimal control problems), 93B36. arXiv math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** H<sub>∞</sub> control minimizes the H<sub>∞</sub> norm (supremum over frequencies of the largest singular value, or worst-case L²-to-L² disturbance gain) of the closed-loop transfer matrix over all stabilizing controllers.
 
@@ -2017,7 +2017,7 @@
 
 **Remember:** Homothetic CRRA utility separates wealth from time in stochastic HJB, yielding a constant optimal stock share.
 
-*Makes the theorem clean to state or prove.* Rank \#8284. MSC 49N90 (Applications of optimal control and differential games), 91G10, 49L20. arXiv math.OC, q-fin.PM. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#9062. MSC 49N90 (Applications of optimal control and differential games), 91G10, 49L20. arXiv math.OC, q-fin.PM. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Merton's portfolio problem chooses consumption and the portfolio fraction π<sub>t</sub> invested in a risky geometric Brownian stock to maximize expected power or log utility of consumption and terminal wealth.
 
@@ -2035,7 +2035,7 @@
 
 **Remember:** Embedding f in F(x, y) makes the dual value the supremum at 0 of affine lower bounds on v(y) = infₓ F(x, y).
 
-*True by definition.* Rank \#8920. MSC 49N15 (Duality theory (optimization)), 90C46, 90C25. arXiv math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#10158. MSC 49N15 (Duality theory (optimization)), 90C46, 90C25. arXiv math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A perturbation function for the problem of minimizing f on ℝⁿ is a function F(x,y), with y ∈ ℝᵏ, such that F(x,0) = f(x). Its value function v(y) = infₓ F(x,y) is the optimal value at perturbation y. The perturbation dual value is the supremum of the values at zero of affine functions lying below v everywhere.
 
@@ -2053,7 +2053,7 @@
 
 **Remember:** Strict dissipativity keeps long-horizon optimal paths near an optimal steady state except at boundary layers.
 
-*Makes the theorem clean to state or prove.* Rank \#9555. MSC 49N20 (Periodic optimal control problems), 49K15. arXiv math.OC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#11851. MSC 49N20 (Periodic optimal control problems), 49K15. arXiv math.OC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The turnpike property states that as horizon T → ∞, optimal trajectories between arbitrary initial and terminal states stay within ε of an optimal steady state (or periodic turnpike) except during short initial and terminal boundary layers.
 
@@ -2071,7 +2071,7 @@
 
 **Remember:** Indexing paths by hybrid time (t, j) unites continuous flows and impulsive state jumps in one control model.
 
-*Makes the theorem clean to state or prove.* Rank \#10705. MSC 49N25 (Impulsive optimal control problems), 93C30. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#3611. MSC 49N25 (Impulsive optimal control problems), 93C30. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A hybrid system combines continuous flow dynamics x′ ∈ F(x, u) on a flow set with discrete jump maps x⁺ ∈ G(x, v) on a jump set, unifying switched and impulsive control.
 
@@ -2089,7 +2089,7 @@
 
 **Remember:** Bounded turning radius creates a semipermeable barrier dividing capture from escape in Isaacs' chauffeur game.
 
-*Rules out counterexamples.* Rank \#11186. MSC 49N75 (Pursuit and evasion games), 91A23. arXiv math.OC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#10626. MSC 49N75 (Pursuit and evasion games), 91A23. arXiv math.OC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Isaacs' homicidal chauffeur problem pits a fast pursuer with minimum turning radius against a slower agile evader with instant heading changes, studied in relative pursuer-centered coordinates.
 
@@ -2107,7 +2107,7 @@
 
 **Remember:** Boundary data sandwiched between K-slope planes trap minimizers between affine barriers, proving Lipschitz regularity.
 
-*True by definition.* Rank \#13234. MSC 49N60 (Regularity of solutions in optimal control), 35B65, 35J20. arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#11110. MSC 49N60 (Regularity of solutions in optimal control), 35B65, 35J20. arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let φ be a function on the boundary ∂Ω of a bounded open set Ω in ℝⁿ. It satisfies the bounded slope condition with constant K when each boundary point y has two affine functions equal to φ(y) at y, with gradients of length at most K. One lies above φ on all of ∂Ω, and the other lies below.
 
@@ -2125,7 +2125,7 @@
 
 **Remember:** Adding a sharp kink ρ max(0, g(x)) above the multiplier λ makes infeasible moves strictly costlier for finite ρ.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#13352. MSC 49N15 (Duality theory (optimization)), 49M37. arXiv math.OC. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples. Confidence: medium.* Rank \#11197. MSC 49N15 (Duality theory (optimization)), 49M37. arXiv math.OC. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The linear penalty for the constraint g(x) ≤ 0 adds ρ·max(0, g(x)) to the objective f, for a weight ρ &gt; 0. It is zero on feasible points and grows linearly with the violation. A quadratic penalty adds ρ·max(0, g(x))² instead.
 
@@ -2141,7 +2141,7 @@
 
 **Remember:** Slicing ∫\|∇u\| dx into ∫ Per({u &gt; t}) dt turns Sobolev and spectral bounds into isoperimetric inequalities.
 
-*Makes the theorem clean to state or prove.* Rank \#2177. MSC 49Q15 (Geometric measure and integration theory, integral and normal currents in optimization), 28A75. arXiv math.CA, math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#1849. MSC 49Q15 (Geometric measure and integration theory, integral and normal currents in optimization), 28A75. arXiv math.CA, math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a Lipschitz (or BV) function u on Ω ⊂ ℝⁿ and integrable g, Federer's coarea formula states ∫\_Ω g(x)\|∇u(x)\| dx = ∫\_ℝ (∫\_{u<sup>-1</sup>(t)} g dH<sup>n−1</sup>) dt.
 
@@ -2159,7 +2159,7 @@
 
 **Remember:** For quadratic cost, dual potentials ψ(x) + φ(y) ≤ \|x − y\|²/2 force optimal plans onto convex gradients ∇u.
 
-*True by definition.* Rank \#3115. MSC 49Q22 (Optimal transportation), 35J96. arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#2962. MSC 49Q22 (Optimal transportation), 35J96. arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Kantorovich’s dual problem for the cost \|x − y\|²/2 maximizes ∫ψ dμ + ∫φ dν over pairs of functions with ψ(x) + φ(y) ≤ \|x − y\|²/2. Its optimal pairs are called Kantorovich potentials, and they satisfy ψ(x) = inf over y of (\|x − y\|²/2 − φ(y)). So paraboloids touch the graph of ψ from above.
 
@@ -2179,7 +2179,7 @@
 
 **Remember:** Integrating a holomorphic–meromorphic pair (f, g) generates every simply connected minimal surface in ℝ³.
 
-*Makes the theorem clean to state or prove.* Rank \#4456. MSC 49Q05 (Minimal surfaces and optimization), 53A10. arXiv math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#7051. MSC 49Q05 (Minimal surfaces and optimization), 53A10. arXiv math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Weierstrass–Enneper representation builds a minimal surface X(ζ) in ℝ³ as the real part of ∫(½f(1 − g²), ½if(1 + g²), fg) dz from a holomorphic function f and meromorphic Gauss-map function g with fg² holomorphic.
 
@@ -2197,7 +2197,7 @@
 
 **Remember:** Geodesic shooting exp<sub>p</sub>(v) maps tangent descent steps back onto a manifold while staying first-order exact.
 
-*Makes the theorem clean to state or prove.* Rank \#5688. MSC 49Q12 (Sensitivity analysis for optimization problems on manifolds), 53C22, 90C30. arXiv math.DG, math.OC. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#1172. MSC 49Q12 (Sensitivity analysis for optimization problems on manifolds), 53C22, 90C30. arXiv math.DG, math.OC. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Riemannian exponential map exp<sub>p</sub> : T<sub>p</sub> M → M sends each tangent vector v to the point γ(1) along the unique unit-speed geodesic starting at p with initial velocity v.
 
@@ -2215,7 +2215,7 @@
 
 **Remember:** Writing W₁(μ, ν) as sup(∫f dμ − ∫f dν) over 1-Lipschitz f makes it a supremum of linear functionals, hence convex.
 
-*True by definition.* Rank \#6562. MSC 49Q22 (Optimal transportation), 60B10. arXiv math.PR, math.FA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#10159. MSC 49Q22 (Optimal transportation), 60B10. arXiv math.PR, math.FA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Let μ and ν be laws with finite first moments on a complete separable metric space. The Wasserstein distance W₁(μ,ν) is the supremum of ∫f dμ − ∫f dν over functions f with Lipschitz constant at most one.
 
@@ -2233,7 +2233,7 @@
 
 **Remember:** Hadamard's structure theorem concentrates first-order shape sensitivity onto normal velocity on ∂Ω.
 
-*Makes the theorem clean to state or prove.* Rank \#8346. MSC 49Q12 (Sensitivity analysis for optimization problems on manifolds), 49Q10, 74P20. arXiv math.OC, math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#10880. MSC 49Q12 (Sensitivity analysis for optimization problems on manifolds), 49Q10, 74P20. arXiv math.OC, math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In shape optimization, a cost functional J(Ω) depending on a variable domain Ω (often through a PDE state) is differentiated along domain-deforming velocity fields V to obtain the shape derivative dJ(Ω; V).
 
@@ -2251,7 +2251,7 @@
 
 **Remember:** A transport plan is optimal exactly when no finite cyclic swap of destinations can lower total transport cost.
 
-*Makes the theorem clean to state or prove.* Rank \#9969. MSC 49Q22 (Optimal transportation). arXiv math.OC. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#10536. MSC 49Q22 (Optimal transportation). arXiv math.OC. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A set of pairs is c-cyclically monotone if, for every finite list (x₁,y₁),…,(xₙ,yₙ) of its pairs, shifting the destinations cyclically never lowers the total cost. A transport plan from μ to ν is a probability measure on pairs with marginals μ and ν.
 
@@ -2270,7 +2270,7 @@
 
 **Remember:** Penalizing ∫\|∇u\|² plus jump length Hⁿ⁻¹(K) allows sharp edges while keeping compactness for segmentation.
 
-*Makes the theorem clean to state or prove.* Rank \#11866. MSC 49Q20 (Variational problems in a geometric measure-theoretic setting), 49J45. arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#11427. MSC 49Q20 (Variational problems in a geometric measure-theoretic setting), 49J45. arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For an observed image g on Ω ⊂ ℝⁿ, the Mumford–Shah functional pairs a closed jump set K with a smooth function u on Ω ∖ K and minimizes ∫<sub>Ω ∖ K</sub> \|∇u\|² dx + β Hⁿ⁻¹(K) + α ∫\_Ω (u − g)² dx.
 
@@ -2288,7 +2288,7 @@
 
 **Remember:** Taking ∇φ to be the Brenier map from μ to ξ\#μ factors any vector field ξ = (∇φ) ∘ σ with measure-preserving σ.
 
-*True by definition.* Rank \#12168. MSC 49Q22 (Optimal transportation), 35J96. arXiv math.AP. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#13303. MSC 49Q22 (Optimal transportation), 35J96. arXiv math.AP. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The Brenier map from μ to ν is the unique gradient of a convex function that pushes μ forward to ν, that is, carries μ onto ν.
 
@@ -2306,7 +2306,7 @@
 
 **Remember:** Bounding qth moments for q &gt; p controls pth-power tails uniformly, upgrading weak compactness to W<sub>p</sub> compactness.
 
-*Rules out counterexamples.* Rank \#13058. MSC 49Q22 (Optimal transportation). arXiv math.OC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#12203. MSC 49Q22 (Optimal transportation). arXiv math.OC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The p-Wasserstein distance between two probability measures is the pth root of the least mean pth power of travel distance over joint laws with those coordinate laws. The qth moment of a measure is the mean qth power of distance from the origin.
 
@@ -2322,7 +2322,7 @@
 
 **Remember:** Strict convexity of h makes ∇h invertible, uniquely solving ∇ψ(x) = ∇h(x − y) for a single optimal transport map.
 
-*Rules out counterexamples.* Rank \#13148. MSC 49Q22 (Optimal transportation). arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#11961. MSC 49Q22 (Optimal transportation). arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A transport cost is strictly convex if c(x, y) = h(x − y) for a strictly convex function h on ℝⁿ. A transport plan from μ to ν is a joint law of pairs (x, y) with marginals μ and ν, and its cost is the mean of c(x, y). A transport map T is a plan that sits on a graph y = T(x).
 
@@ -2340,7 +2340,7 @@
 
 **Remember:** Replacing level sets {u &gt; t} by same-volume balls keeps L² norm while lowering ∫\|∇u\|², proving Faber–Krahn.
 
-*Makes the theorem clean to state or prove.* Rank \#10017. MSC 49R05 (Variational methods for eigenvalues of operators), 49Q10, 35P15. arXiv math.AP, math.SP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#4957. MSC 49R05 (Variational methods for eigenvalues of operators), 49Q10, 35P15. arXiv math.AP, math.SP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The symmetric decreasing rearrangement u\* of a nonnegative function u on ℝⁿ is the unique radially symmetric, radially decreasing function whose superlevel sets {u\* &gt; t} are balls of the same volume as {u &gt; t}.
 
@@ -2359,7 +2359,7 @@
 
 **Remember:** Varying ∫ R √(−g) d⁴x over spacetime metrics forces Einstein's vacuum tensor G<sub>μν</sub> to vanish automatically.
 
-*Makes the theorem clean to state or prove.* Rank \#755. MSC 49S05 (Variational principles of physics), 83C05, 53Z05. arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#1190. MSC 49S05 (Variational principles of physics), 83C05, 53Z05. arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Einstein–Hilbert action integrates the Ricci scalar curvature R against the invariant spacetime volume form: S\[g\] = (1/(2κ)) ∫ R √(−g) d⁴x.
 
@@ -2377,7 +2377,7 @@
 
 **Remember:** Banach spaces whose separable subspaces have separable duals make convex functions generically Fréchet smooth.
 
-*Rules out counterexamples.* Rank \#11425. MSC 49J50 (Fréchet and Gateaux differentiability in optimization), 46B20, 49J52. arXiv math.FA, math.OC. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#12596. MSC 49J50 (Fréchet and Gateaux differentiability in optimization), 46B20, 49J52. arXiv math.FA, math.OC. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An Asplund space is a Banach space on which every continuous convex function defined on an open convex set is Fréchet differentiable on a dense G\_δ subset (equivalently, every separable subspace has a separable dual).
 
@@ -2395,7 +2395,7 @@
 
 **Remember:** Testing distance decay against every y lets two gradient flows test each other, giving exp(−λt) contraction.
 
-*True by definition.* Rank \#12081. MSC 49J45 (Methods involving semicontinuity and convergence; relaxation). arXiv math.AP, math.OC. Level 4: research. Mechanism: Test Against Probes.
+*True by definition.* Rank \#12914. MSC 49J45 (Methods involving semicontinuity and convergence; relaxation). arXiv math.AP, math.OC. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** A locally absolutely continuous path x in a metric space solves the evolution variational inequality for F and λ if, for every point y and almost every t &gt; 0, ½·d/dt d(x(t),y)² + (λ/2)·d(x(t),y)² ≤ F(y) − F(x(t)). So every comparison point y bounds how fast the squared distance to y can grow, by the energy gap F(y) − F(x(t)).
 
@@ -2411,7 +2411,7 @@
 
 **Remember:** Pairing costate p<sub>t</sub> with martingale diffusion q<sub>t</sub> in a backward SDE keeps stochastic costates adapted.
 
-*Makes the theorem clean to state or prove.* Rank \#6907. MSC 49K45 (Optimality conditions for problems involving randomness), 60H10, 93E20. arXiv math.OC, math.PR. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#11823. MSC 49K45 (Optimality conditions for problems involving randomness), 60H10, 93E20. arXiv math.OC, math.PR. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A backward stochastic differential equation (BSDE) specifies a terminal random variable Y<sub>T</sub> and seeks an adapted pair (Y<sub>t</sub>, Z<sub>t</sub>) solving dY<sub>t</sub> = −g(t, Y<sub>t</sub>, Z<sub>t</sub>) dt + Z<sub>t</sub> dW<sub>t</sub> with respect to a Brownian filtration.
 
@@ -2429,7 +2429,7 @@
 
 **Remember:** Elliott–Kalton strategies let upper and lower values solve Isaacs PDEs, so equal Hamiltonians force equal values.
 
-*Makes the theorem clean to state or prove.* Rank \#11463. MSC 49L25 (Viscosity solutions to Hamilton-Jacobi equations in optimal control and differential games), 49N70, 91A23. arXiv math.OC, math.AP. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#11923. MSC 49L25 (Viscosity solutions to Hamilton-Jacobi equations in optimal control and differential games), 49N70, 91A23. arXiv math.OC, math.AP. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In a two-player zero-sum differential game, an Elliott–Kalton strategy is a nonanticipating map from the opponent's controls to one's own. The response up to time s depends only on the opponent's control up to time s. The lower value lets the minimizer answer with such a strategy, and the upper value lets the maximizer answer.
 
@@ -2447,7 +2447,7 @@
 
 **Remember:** Demanding subsolution inside Ω and supersolution on its closure characterizes state-constrained value functions.
 
-*Makes the theorem clean to state or prove.* Rank \#13333. MSC 49L25 (Viscosity solutions to Hamilton-Jacobi equations in optimal control and differential games), 35F30, 49J15. arXiv math.OC, math.AP. Level 4: research. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove.* Rank \#12686. MSC 49L25 (Viscosity solutions to Hamilton-Jacobi equations in optimal control and differential games), 35F30, 49J15. arXiv math.OC, math.AP. Level 4: research. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** Let u be continuous on the closure of a bounded open set Ω. It is a constrained viscosity solution when it is a subsolution in Ω and a supersolution on the closure, boundary points included. No boundary values are prescribed: the supersolution test at boundary points replaces them.
 
@@ -2465,7 +2465,7 @@
 
 **Remember:** Uniform convexity of an analytic scalar Lagrangian bootstraps weak Sobolev minimizers to real-analytic ones.
 
-*Makes the theorem clean to state or prove.* Rank \#3436. MSC 49N60 (Regularity of solutions in optimal control), 35B65, 35J20. arXiv math.AP. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#4297. MSC 49N60 (Regularity of solutions in optimal control), 35B65, 35J20. arXiv math.AP. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Hilbert's nineteenth problem asks whether every minimizer of a regular (uniformly convex / elliptic) real-analytic variational integral ∫ L(∇u) dx is automatically smooth and real-analytic.
 
@@ -2483,7 +2483,7 @@
 
 **Remember:** Letting an SDE's drift and diffusion depend on its own law models the infinite-player mean-field limit.
 
-*Makes the theorem clean to state or prove.* Rank \#7637. MSC 49N80 (Mean field games and control), 60H10, 91A16. arXiv math.PR, math.OC. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#11657. MSC 49N80 (Mean field games and control), 60H10, 91A16. arXiv math.PR, math.OC. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A McKean–Vlasov process solves a stochastic differential equation dX<sub>t</sub> = b(X<sub>t</sub>, Law(X<sub>t</sub>), u<sub>t</sub>) dt + σ(X<sub>t</sub>, Law(X<sub>t</sub>), u<sub>t</sub>) dW<sub>t</sub> whose coefficients depend on the state's own probability law.
 
@@ -2501,7 +2501,7 @@
 
 **Remember:** Momentum m = ρv linearizes mass conservation ∂ₜρ + div m = 0 and makes kinetic energy \|m\|²/ρ jointly convex.
 
-*Makes the theorem clean to state or prove.* Rank \#6035. MSC 49Q22 (Optimal transportation). arXiv math.AP, math.OC. Level 4: research. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#12620. MSC 49Q22 (Optimal transportation). arXiv math.AP, math.OC. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The momentum of a path of measures with density ρ(t, x) and velocity field v(t, x) is m = ρv. In the variables (ρ, m), conservation of mass is the linear continuity equation ∂ₜρ + div m = 0, and the kinetic energy density is \|m\|²/ρ.
 
@@ -2519,7 +2519,7 @@
 
 **Remember:** Defining a k-surface as a functional T on k-forms with (∂T)(ω) = T(dω) gives compactness for Plateau's problem.
 
-*Makes the theorem clean to state or prove.* Rank \#6099. MSC 49Q15 (Geometric measure and integration theory, integral and normal currents in optimization), 49Q05, 28A75. arXiv math.DG, math.AP. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#10325. MSC 49Q15 (Geometric measure and integration theory, integral and normal currents in optimization), 49Q05, 28A75. arXiv math.DG, math.AP. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** A k-current T on a manifold M is a continuous linear functional on compactly supported smooth k-forms, generalizing integration over oriented k-submanifolds. Its boundary is defined dually by (∂T)(ω) = T(dω), and its mass M(T) is sup{T(ω) : \|ω\| ≤ 1}.
 
@@ -2537,7 +2537,7 @@
 
 **Remember:** Recording tangent planes in a measure V(x, S) makes ∫ div<sub>S</sub> X dV = 0 linear in V, so weak limits stay stationary.
 
-*True by definition. Confidence: medium.* Rank \#9869. MSC 49Q15 (Geometric measure and integration theory, integral and normal currents in optimization), 58E12. arXiv math.DG, math.AP. Level 4: research. Mechanism: Test Against Probes.
+*True by definition. Confidence: medium.* Rank \#11310. MSC 49Q15 (Geometric measure and integration theory, integral and normal currents in optimization), 58E12. arXiv math.DG, math.AP. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** A k-dimensional varifold on an open subset of ℝⁿ is a locally finite Radon measure V on pairs (x,S) of a point and an unoriented k-dimensional linear subspace. It is stationary if ∫ div<sub>S</sub> X(x) dV(x,S) = 0 for every smooth compactly supported vector field X. Here div<sub>S</sub> X is the trace of the derivative of X restricted to S.
 
@@ -2555,7 +2555,7 @@
 
 **Remember:** Varying metric g and connection Γ independently yields Einstein's equations algebraically and Levi-Civita Γ.
 
-*Makes the theorem clean to state or prove.* Rank \#8701. MSC 49S05 (Variational principles of physics), 83C05, 53C05. arXiv gr-qc, math-ph. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#11960. MSC 49S05 (Variational principles of physics), 83C05, 53C05. arXiv gr-qc, math-ph. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Palatini (first-order) formulation of general relativity treats the metric g<sub>μν</sub> and an affine connection Γ<sup>λ</sup><sub>μν</sub> as independent variables in the action S\[g, Γ\] = ∫ g<sup>μν</sup> R<sub>μν</sub>(Γ) √(−g) d⁴x.
 
@@ -2573,7 +2573,7 @@
 
 **Remember:** In the exact Euler–Lagrange complex, a field equation comes from a Lagrangian iff the Helmholtz operator kills it.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13202. MSC 49S05 (Variational principles of physics), 58A20, 58E30. arXiv math.DG, math-ph. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12661. MSC 49S05 (Variational principles of physics), 58A20, 58E30. arXiv math.DG, math-ph. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A source form encodes a system of differential equations for fields, as the Euler–Lagrange form of a Lagrangian does. In the Euler–Lagrange complex, one map sends each Lagrangian to its Euler–Lagrange source form, and the next map, the Helmholtz operator, acts on source forms. The composite of these two maps is zero, so the Helmholtz operator annihilates every Euler–Lagrange form.
 

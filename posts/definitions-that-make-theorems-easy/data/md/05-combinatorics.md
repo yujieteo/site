@@ -2,7 +2,7 @@
 
 **Remember:** Defining C(n, k) as the number of k-subsets of an n-set makes (x + y)ⁿ just choosing k factors for y.
 
-*True by definition.* Rank \#56. MSC 05A10 (Factorials, binomial coefficients, combinatorial functions), 05A19. arXiv math.CO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#39. MSC 05A10 (Factorials, binomial coefficients, combinatorial functions), 05A19. arXiv math.CO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** C(n,k) is the number of k-element subsets of an n-element set, such as the ways to pick which k of the n factors of (x + y)ⁿ supply y.
 
@@ -18,7 +18,7 @@
 
 **Remember:** Encoding subsets by 0–1 indicators 1<sub>A</sub> turns inclusion–exclusion into expanding ∏(1 − 1<sub>Aᵢ</sub>) = 0.
 
-*True by definition.* Rank \#130. MSC 05A19 (Combinatorial identities, bijective combinatorics). arXiv math.CO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#501. MSC 05A19 (Combinatorial identities, bijective combinatorics). arXiv math.CO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The indicator 1<sub>A</sub> of a set A is 1 on elements of A and 0 elsewhere. It turns set operations into arithmetic: 1 − 1<sub>A</sub> marks absence from A, and a product of indicators is the indicator of the intersection.
 
@@ -36,7 +36,7 @@
 
 **Remember:** Defining x⁰ = 1 as the empty product for all x makes the binomial theorem and power series valid at zero.
 
-*Makes the theorem clean to state or prove.* Rank \#1055. MSC 05A10 (Factorials, binomial coefficients, combinatorial functions), 13B25. arXiv math.CO, math.AC. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#1115. MSC 05A10 (Factorials, binomial coefficients, combinatorial functions), 13B25. arXiv math.CO, math.AC. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** x⁰ is the empty product, with no factors, so it equals 1 for every x. In algebra and combinatorics this includes 0⁰ = 1.
 
@@ -54,7 +54,7 @@
 
 **Remember:** Counting lattice paths from (0,0) to (n,n) staying below y = x yields Cₙ = C(2n,n)/(n+1) by reflecting bad paths.
 
-*Makes the theorem clean to state or prove.* Rank \#1078. MSC 05A15 (Exact enumeration problems, generating functions), 05A10. arXiv math.CO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#286. MSC 05A15 (Exact enumeration problems, generating functions), 05A10. arXiv math.CO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A Dyck path goes from (0,0) to (n,n) by unit steps right or up and never rises above the diagonal y = x. The Catalan number C(n) counts the Dyck paths. A bad path is a path between the same points that does rise above the diagonal.
 
@@ -72,7 +72,7 @@
 
 **Remember:** Requiring partition blocks to be nonempty and disjoint puts set partitions in exact bijection with equivalence relations.
 
-*Rules out counterexamples.* Rank \#2151. MSC 05A18 (Partitions of sets), 03E20. arXiv math.CO, math.LO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#672. MSC 05A18 (Partitions of sets), 03E20. arXiv math.CO, math.LO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A partition of a set X is a set of nonempty, pairwise disjoint subsets of X, called blocks, whose union is X. So each element lies in exactly one block.
 
@@ -90,7 +90,7 @@
 
 **Remember:** Defining sign by parity of even-length disjoint cycles makes every transposition flip it, proving parity invariance.
 
-*True by definition.* Rank \#3657. MSC 05A05 (Permutations, words, matrices). arXiv math.CO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#3006. MSC 05A05 (Permutations, words, matrices). arXiv math.CO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The sign of a permutation of a finite set is +1 if its disjoint cycle decomposition has an even number of cycles of even length, and −1 otherwise. Fixed points count as cycles of length 1.
 
@@ -106,7 +106,7 @@
 
 **Remember:** Define 0! = 1 as the empty product so n!/(k!(n−k)!) works at k = 0 and k = n without exceptions.
 
-*Makes the theorem clean to state or prove.* Rank \#4585. MSC 05A10 (Factorials, binomial coefficients, combinatorial functions). arXiv math.CO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#208. MSC 05A10 (Factorials, binomial coefficients, combinatorial functions). arXiv math.CO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The factorial n! is the product 1·2·…·n, the number of ways to arrange n objects. For n = 0 it is the empty product, with no factors, so 0! = 1.
 
@@ -122,7 +122,7 @@
 
 **Remember:** Setting C(n, k) = 0 for k &lt; 0 or k &gt; n lets Pascal's rule and Vandermonde sums run without edge cases.
 
-*Makes the theorem clean to state or prove.* Rank \#6991. MSC 05A10 (Factorials, binomial coefficients, combinatorial functions). arXiv math.CO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#418. MSC 05A10 (Factorials, binomial coefficients, combinatorial functions). arXiv math.CO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** C(n,k) is the number of k-element subsets of an n-element set, for every integer k. So C(n,k) = 0 when k &lt; 0 or k &gt; n, because no subset has that size.
 
@@ -138,7 +138,7 @@
 
 **Remember:** Using x(x − 1)⋯(x − m + 1) instead of xᵐ makes Δ(xᵐ̲) = m·x<sup>(m−1)̲</sup>, turning finite sums into integrals.
 
-*True by definition.* Rank \#8456. MSC 05A10 (Factorials, binomial coefficients, combinatorial functions). arXiv math.CO. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#5822. MSC 05A10 (Factorials, binomial coefficients, combinatorial functions). arXiv math.CO. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The falling factorial Fₘ(x) is the product of m consecutive factors x(x − 1)⋯(x − m + 1), with F₀(x) = 1.
 
@@ -154,7 +154,7 @@
 
 **Remember:** Coding n identical items in k bins as n stars and k − 1 bars makes multiset counts simply C(n + k − 1, k − 1).
 
-*True by definition.* Rank \#9168. MSC 05A15 (Exact enumeration problems, generating functions), 05A19. arXiv math.CO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#5373. MSC 05A15 (Exact enumeration problems, generating functions), 05A19. arXiv math.CO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** An allocation puts n identical objects into k labeled bins, and bins may be empty. Its stars-and-bars code is a row of n stars and k − 1 bars. The stars before the first bar go in bin 1, those between the first two bars in bin 2, and so on.
 
@@ -170,7 +170,7 @@
 
 **Remember:** Expanding each odd part's multiplicity in binary gives Glaisher's bijection between odd and distinct partitions.
 
-*True by definition.* Rank \#12209. MSC 05A17 (Combinatorial aspects of partitions of integers), 11P81. arXiv math.CO, math.NT. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#6526. MSC 05A17 (Combinatorial aspects of partitions of integers), 11P81. arXiv math.CO, math.NT. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Glaisher’s map acts on a partition of n into odd parts. For each odd part d, write the number of copies of d in binary. Replace those copies by one part d·2ⁱ for each binary digit 1 in position i.
 
@@ -186,7 +186,7 @@
 
 **Remember:** Requiring finitely many children per node forces an infinite rooted tree to keep stepping into infinite subtrees.
 
-*Rules out counterexamples.* Rank \#767. MSC 05C05 (Trees), 05C63. arXiv math.CO. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#1599. MSC 05C05 (Trees), 05C63. arXiv math.CO. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A rooted tree is finitely branching if each vertex has only finitely many children, its neighbors one step farther from the root.
 
@@ -202,7 +202,7 @@
 
 **Remember:** Forbidding loops and parallel edges gives every face ≥ 3 sides, so Euler's formula forces e ≤ 3v − 6 immediately.
 
-*Rules out counterexamples.* Rank \#1587. MSC 05C10 (Planar graphs; geometric and topological aspects of graph theory), 05C35. arXiv math.CO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#602. MSC 05C10 (Planar graphs; geometric and topological aspects of graph theory), 05C35. arXiv math.CO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A simple graph has no loops and no parallel edges. A face of a plane drawing is a region left by the drawing, and its sides are the edge sides on its boundary.
 
@@ -218,7 +218,7 @@
 
 **Remember:** Including the outer face and requiring connectedness makes every plane graph satisfy V − E + F = 2.
 
-*Rules out counterexamples.* Rank \#1629. MSC 05C10 (Planar graphs; geometric and topological aspects of graph theory). arXiv math.CO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#3150. MSC 05C10 (Planar graphs; geometric and topological aspects of graph theory). arXiv math.CO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A plane graph is a graph drawn in the plane without crossings. Its faces are the connected regions left when the drawing is removed, the unbounded outer region included.
 
@@ -234,7 +234,7 @@
 
 **Remember:** Encoding edges as a 0–1 matrix A makes entry (i, j) of Aⁿ count length-n walks from i to j by matrix multiplication.
 
-*True by definition.* Rank \#1653. MSC 05C50 (Graphs and linear algebra (matrices, eigenvalues, etc.)). arXiv math.CO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1005. MSC 05C50 (Graphs and linear algebra (matrices, eigenvalues, etc.)). arXiv math.CO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The adjacency matrix A of a finite simple graph has entry 1 when its row and column vertices share an edge, and 0 otherwise. So entry (i,j) of A counts walks of length one from i to j.
 
@@ -250,7 +250,7 @@
 
 **Remember:** Defining vertex degree by edge ends counts each loop as 2, so ∑ deg(v) = 2\|E\| holds for every multigraph.
 
-*True by definition.* Rank \#2198. MSC 05C07 (Vertex degrees), 97K30. arXiv math.CO, math.HO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#876. MSC 05C07 (Vertex degrees), 97K30. arXiv math.CO, math.HO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** In an undirected multigraph, the degree of a vertex counts the edge ends at that vertex. A loop has two ends at the same vertex, so it contributes 2.
 
@@ -266,7 +266,7 @@
 
 **Remember:** Grouping vertices by even/odd BFS distance gives a 2-coloring unless an edge inside one parity closes an odd cycle.
 
-*Rules out counterexamples.* Rank \#2244. MSC 05C38 (Paths and cycles). arXiv math.CO. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#215. MSC 05C38 (Paths and cycles). arXiv math.CO. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A graph is bipartite if its vertices split into two groups with every edge between groups. In each connected piece, the natural groups are the vertices at even and at odd distance from a chosen start.
 
@@ -284,7 +284,7 @@
 
 **Remember:** Requiring alternating paths to start and end at unmatched vertices gives Berge's exact optimality test.
 
-*Rules out counterexamples.* Rank \#2296. MSC 05C70 (Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)), 68R10, 68W05. arXiv math.CO, cs.DM. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#3302. MSC 05C70 (Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)), 68R10, 68W05. arXiv math.CO, cs.DM. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A matching is a set of edges with no shared vertices. An augmenting path joins two distinct unmatched vertices and alternates between edges outside and inside the matching.
 
@@ -302,7 +302,7 @@
 
 **Remember:** Defining u &lt; v by nonempty directed walks gives a strict poset iff acyclic, yielding topological order by peeling minima.
 
-*Rules out counterexamples.* Rank \#2953. MSC 05C20 (Directed graphs (digraphs), tournaments). arXiv math.CO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*Rules out counterexamples.* Rank \#3277. MSC 05C20 (Directed graphs (digraphs), tournaments). arXiv math.CO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** In a finite directed graph, one vertex precedes another if a nonempty directed walk leads from the first to the second.
 
@@ -320,7 +320,7 @@
 
 **Remember:** Letting geometric duals keep loops and parallel edges guarantees that the dual of the dual recovers G.
 
-*Makes the theorem clean to state or prove.* Rank \#3698. MSC 05C10 (Planar graphs; geometric and topological aspects of graph theory). arXiv math.CO. Level 1: early undergraduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#2136. MSC 05C10 (Planar graphs; geometric and topological aspects of graph theory). arXiv math.CO. Level 1: early undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** The geometric dual of a finite plane graph has one vertex in each face. Each original edge gets exactly one dual edge across it, joining the faces on its two sides, with no crossings. Loops and parallel edges are kept to make this possible.
 
@@ -338,7 +338,7 @@
 
 **Remember:** Splitting k-colorings of G − e by equal or distinct endpoints gives P(G) = P(G − e) − P(G / e) at once.
 
-*True by definition.* Rank \#3736. MSC 05C31 (Graph polynomials), 05C15. arXiv math.CO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#3857. MSC 05C31 (Graph polynomials), 05C15. arXiv math.CO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The chromatic polynomial P(G) of a finite simple graph G is the polynomial whose value at each positive integer k is a count. It counts the colorings with k colors that give adjacent vertices different colors.
 
@@ -354,7 +354,7 @@
 
 **Remember:** Requiring all edge weights distinct makes any symmetric difference have a unique lightest edge, ruling out two MSTs.
 
-*Rules out counterexamples.* Rank \#5354. MSC 05C05 (Trees), 05C22. arXiv math.CO. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#1382. MSC 05C05 (Trees), 05C22. arXiv math.CO. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A minimum spanning tree of a connected weighted graph connects every vertex without cycles and has least total edge weight. Distinct weights means no two edges weigh the same, so any set of edges has exactly one lightest edge.
 
@@ -370,7 +370,7 @@
 
 **Remember:** Making edges into vertices joined at shared endpoints turns matchings of G into independent sets of L(G) of equal size.
 
-*True by definition.* Rank \#6216. MSC 05C76 (Graph operations (line graphs, products, etc.)). arXiv math.CO. Level 1: early undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#2626. MSC 05C76 (Graph operations (line graphs, products, etc.)). arXiv math.CO. Level 1: early undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The line graph of a simple undirected graph G has one vertex for each edge of G, with two vertices adjacent exactly when their edges share an endpoint.
 
@@ -386,7 +386,7 @@
 
 **Remember:** Setting distance to min walk length (and ∞ across components) makes the triangle inequality hold by walk concatenation.
 
-*True by definition.* Rank \#7638. MSC 05C12 (Distance in graphs). arXiv math.CO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#2903. MSC 05C12 (Distance in graphs). arXiv math.CO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The distance between two vertices of a graph is the least number of edges in a walk that joins them. A walk may repeat vertices. If no walk joins them, the distance is ∞.
 
@@ -402,7 +402,7 @@
 
 **Remember:** Ignoring isolated vertices so all edges share one component makes even degrees exact for Euler tours.
 
-*Rules out counterexamples.* Rank \#8511. MSC 05C45 (Eulerian and Hamiltonian graphs), 05C40. arXiv math.CO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#2896. MSC 05C45 (Eulerian and Hamiltonian graphs), 05C40. arXiv math.CO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** An Euler tour is a closed walk that uses every edge exactly once. A graph’s edges lie in one connected component if any two vertices that have edges can reach each other, with isolated vertices ignored.
 
@@ -420,7 +420,7 @@
 
 **Remember:** Requiring a tree to have at least one vertex excludes K₀ so every finite tree satisfies \|E\| = \|V\| − 1.
 
-*Rules out counterexamples.* Rank \#11981. MSC 05C05 (Trees). arXiv math.CO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#1722. MSC 05C05 (Trees). arXiv math.CO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A tree is a connected graph with no cycles that has at least one vertex. So the graph with no vertices, though vacuously connected, is not a tree.
 
@@ -438,7 +438,7 @@
 
 **Remember:** Coloring edges uniformly at random gives expected monochromatic cliques &lt; 1, proving R(k, k) grows exponentially.
 
-*True by definition.* Rank \#343. MSC 05D10 (Ramsey theory), 05D40. arXiv math.CO. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#1966. MSC 05D10 (Ramsey theory), 05D40. arXiv math.CO. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Color each pair of n vertices red or blue independently, with equal chances. A bad set is a set of k vertices whose m = k(k − 1)/2 edges all share one color.
 
@@ -454,7 +454,7 @@
 
 **Remember:** Defining eₖ as the degree-k part of ∏(1 + rᵢ) reads polynomial coefficients straight off the roots.
 
-*True by definition.* Rank \#2338. MSC 05E05 (Symmetric functions and generalizations), 12D05. arXiv math.CO, math.AC. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1276. MSC 05E05 (Symmetric functions and generalizations), 12D05. arXiv math.CO, math.AC. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The elementary symmetric polynomial eₖ of n variables r₁, …, rₙ is the sum of the products of all choices of k of them. It is the degree-k part of (1 + r₁) ⋯ (1 + rₙ).
 
@@ -472,7 +472,7 @@
 
 **Remember:** Packing size-n counts into ∑ aₙxⁿ turns pairing additive combinatorial structures into power-series multiplication.
 
-*Makes the theorem clean to state or prove.* Rank \#51. MSC 05A15 (Exact enumeration problems, generating functions). arXiv math.CO. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#2223. MSC 05A15 (Exact enumeration problems, generating functions). arXiv math.CO. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** An ordinary generating function records the number of objects of size n as the coefficient of xⁿ, where sizes are nonnegative integers. An ordered pair gets the sum of its two sizes, so its power of x is the product of its members’ powers.
 
@@ -488,7 +488,7 @@
 
 **Remember:** Dividing size-n counts by n! in ∑ aₙxⁿ/n! absorbs binomial label splits so labeled products multiply.
 
-*True by definition.* Rank \#59. MSC 05A15 (Exact enumeration problems, generating functions), 05A10. arXiv math.CO. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#20. MSC 05A15 (Exact enumeration problems, generating functions), 05A10. arXiv math.CO. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** If a(n) is the finite number of structures on a set of n labels, its exponential generating function sums a(n)xⁿ/n! over n ≥ 0. The factorials make the product of two such series carry the binomial coefficient (n choose k) that chooses labels.
 
@@ -506,7 +506,7 @@
 
 **Remember:** Averaging cycle-length monomials over a group lets Pólya count colorings up to symmetry by substituting weight sums.
 
-*Makes the theorem clean to state or prove.* Rank \#868. MSC 05A15 (Exact enumeration problems, generating functions), 05E18, 20B05. arXiv math.CO. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#2542. MSC 05A15 (Exact enumeration problems, generating functions), 05E18, 20B05. arXiv math.CO. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The cycle index of a finite group that permutes a finite set of positions is a polynomial in variables u₁, u₂, …. For each group element, form the product of one factor uⱼ for each of its cycles of length j. The cycle index is the average of these products over the group.
 
@@ -522,7 +522,7 @@
 
 **Remember:** Grouping function inputs into nonempty fibers expands xⁿ directly as ∑ S(n, k) x(x − 1)⋯(x − k + 1).
 
-*Makes the theorem clean to state or prove.* Rank \#3980. MSC 05A10 (Factorials, binomial coefficients, combinatorial functions), 05A18. arXiv math.CO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#3812. MSC 05A10 (Factorials, binomial coefficients, combinatorial functions), 05A18. arXiv math.CO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A fiber of a function is the set of inputs with one given output. A function on n inputs amounts to a partition of the inputs into nonempty fibers, plus distinct outputs, one for each fiber.
 
@@ -540,7 +540,7 @@
 
 **Remember:** Inverting w ↦ w·eʷ gives T(x) = x·e<sup>T(x)</sup>, so Lagrange inversion immediately yields nⁿ⁻¹ rooted labelled trees.
 
-*True by definition.* Rank \#6431. MSC 05A15 (Exact enumeration problems, generating functions), 05C05, 30B10. arXiv math.CO, math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1301. MSC 05A15 (Exact enumeration problems, generating functions), 05C05, 30B10. arXiv math.CO, math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Lambert W function is the inverse of the map w ↦ w·exp(w), so W(x)·exp(W(x)) = x. Near x = 0 exactly one branch is analytic with W(0) = 0: the principal branch. The tree function is T(x) = −W(−x). It satisfies T = x·exp(T).
 
@@ -558,7 +558,7 @@
 
 **Remember:** Requiring a single pole ρ nearest zero makes all other poles exponentially smaller, giving \[zⁿ\]A(z) \~ Cρ⁻ⁿn<sup>m−1</sup>/(m−1)!.
 
-*Rules out counterexamples.* Rank \#7872. MSC 05A16 (Asymptotic enumeration). arXiv math.CO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#6567. MSC 05A16 (Asymptotic enumeration). arXiv math.CO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The poles of a rational generating function A(z) are the zeros of its denominator after cancellation. A dominant pole is one nearest zero, and it is unique when every other pole is strictly farther away.
 
@@ -576,7 +576,7 @@
 
 **Remember:** Summing q<sup>\|λ\|</sup> over partitions fitting in an m × n box makes the q-binomial coefficient manifestly a nonnegative polynomial.
 
-*True by definition.* Rank \#7913. MSC 05A30 (q-calculus and related topics), 05A17. arXiv math.CO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#9163. MSC 05A30 (q-calculus and related topics), 05A17. arXiv math.CO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For integers m, n ≥ 0, the Gaussian binomial adds qˢ for each partition in an m × n box, where s is the partition’s size. A partition fits the box when it has at most m parts, each at most n.
 
@@ -592,7 +592,7 @@
 
 **Remember:** Defining C(α, k) = α(α − 1)⋯(α − k + 1)/k! for any complex α turns (1 + x)<sup>α</sup> into Newton's binomial series.
 
-*Makes the theorem clean to state or prove.* Rank \#10516. MSC 05A10 (Factorials, binomial coefficients, combinatorial functions), 30B10. arXiv math.CO, math.CA. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#3679. MSC 05A10 (Factorials, binomial coefficients, combinatorial functions), 30B10. arXiv math.CO, math.CA. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** For any complex number α and nonnegative integer k, C(α,k) = α(α − 1)⋯(α − k + 1)/k!, a product of k factors falling by 1, divided by k!. The formula needs no counting, so α may be negative, fractional or complex.
 
@@ -608,7 +608,7 @@
 
 **Remember:** Defining c(n, k) as k-cycle permutations of n items makes placing element n yield c(n, k) = (n−1)c(n−1, k) + c(n−1, k−1).
 
-*True by definition.* Rank \#11484. MSC 05A10 (Factorials, binomial coefficients, combinatorial functions). arXiv math.CO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#6777. MSC 05A10 (Factorials, binomial coefficients, combinatorial functions). arXiv math.CO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The unsigned Stirling number c(n,k) counts the permutations of n elements with exactly k cycles, where a fixed element counts as a cycle of length one.
 
@@ -624,7 +624,7 @@
 
 **Remember:** Defining A(n, k) by permutations with k descents swaps descents with rises on reversal, giving A(n, k) = A(n, n−1−k).
 
-*True by definition.* Rank \#12644. MSC 05A05 (Permutations, words, matrices), 05A10. arXiv math.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7226. MSC 05A05 (Permutations, words, matrices), 05A10. arXiv math.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A descent of a permutation is a position whose next entry is smaller, and a rise is a position whose next entry is larger. The Eulerian number A(n,k) counts the permutations of 1 through n with exactly k descents.
 
@@ -640,7 +640,7 @@
 
 **Remember:** Adding the exchange axiom to a hereditary family characterizes precisely when greedy finds a maximum basis.
 
-*Makes the theorem clean to state or prove.* Rank \#52. MSC 05B35 (Combinatorial aspects of matroids and geometric lattices). arXiv math.CO, cs.DS. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#149. MSC 05B35 (Combinatorial aspects of matroids and geometric lattices). arXiv math.CO, cs.DS. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A matroid on a finite set is a nonempty family of subsets, called independent sets, that is closed under subsets and has the augmentation property. Augmentation says that if A and B are independent and \|A\| &lt; \|B\|, some x ∈ B ∖ A makes A ∪ {x} independent. The greedy algorithm on a family of sets adds, at each step, the heaviest element that keeps the set in the family.
 
@@ -659,7 +659,7 @@
 
 **Remember:** Defining dual bases as complements E ∖ B extends planar graph duality to every matroid, graphic or not.
 
-*Makes the theorem clean to state or prove.* Rank \#157. MSC 05B35 (Combinatorial aspects of matroids and geometric lattices), 05C10, 51D10. arXiv math.CO. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#426. MSC 05B35 (Combinatorial aspects of matroids and geometric lattices), 05C10, 51D10. arXiv math.CO. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A matroid on a finite set E is a nonempty family of subsets of E, called bases, with the exchange property. Exchange says that for bases B, C and e ∈ B ∖ C, some f ∈ C ∖ B makes (B ∖ {e}) ∪ {f} a basis. The dual matroid has the complements E ∖ B as its bases.
 
@@ -678,7 +678,7 @@
 
 **Remember:** Taking nonnegative matrices with all row and column sums equal to 1 makes permutation matrices the exact extreme points.
 
-*Makes the theorem clean to state or prove.* Rank \#561. MSC 05B20 (Combinatorial aspects of matrices (incidence, Hadamard, etc.)), 52B12, 15B51. arXiv math.CO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#2489. MSC 05B20 (Combinatorial aspects of matrices (incidence, Hadamard, etc.)), 52B12, 15B51. arXiv math.CO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** An n × n matrix is doubly stochastic if all entries are nonnegative real numbers and every row and column sums to 1. The set of all n × n doubly stochastic matrices is the Birkhoff polytope B<sub>n</sub>.
 
@@ -696,7 +696,7 @@
 
 **Remember:** Forbidding full-set blocks (k &lt; v) makes r &gt; λ, so MMᵀ is positive definite of rank v and Fisher's b ≥ v follows.
 
-*Rules out counterexamples.* Rank \#1212. MSC 05B05 (Combinatorial aspects of block designs). arXiv math.CO. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#885. MSC 05B05 (Combinatorial aspects of block designs). arXiv math.CO. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A balanced incomplete block design puts v points into b blocks of size k, with 1 ≤ k &lt; v, so no block holds every point. Each point lies in the same positive number r of blocks, and each pair of distinct points lies in exactly λ blocks.
 
@@ -714,7 +714,7 @@
 
 **Remember:** Banning loops and parallel pairs makes singletons lattice atoms, bijecting simple matroids with geometric lattices.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#2525. MSC 05B35 (Combinatorial aspects of matroids and geometric lattices). arXiv math.CO. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples. Confidence: medium.* Rank \#3744. MSC 05B35 (Combinatorial aspects of matroids and geometric lattices). arXiv math.CO. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A finite matroid is simple if every set of one or two elements is independent, so it has no loops and no parallel pairs. A flat is a set whose rank grows when any outside element is added. The flats, ordered by inclusion, form the lattice of flats.
 
@@ -732,7 +732,7 @@
 
 **Remember:** Packing disjoint radius-t Hamming balls proves the sphere-packing bound and defines perfect codes as exact tilings.
 
-*True by definition.* Rank \#3182. MSC 05B40 (Combinatorial aspects of packing and covering), 94B25. arXiv math.CO, cs.IT. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#4303. MSC 05B40 (Combinatorial aspects of packing and covering), 94B25. arXiv math.CO, cs.IT. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In the space of length-n words over a q-ary alphabet with Hamming distance, a t-error-correcting code C has minimum distance at least 2t + 1, so the Hamming balls of radius t around codewords are pairwise disjoint. C is a perfect code if those balls partition the entire space.
 
@@ -750,7 +750,7 @@
 
 **Remember:** Local edge-matching rules on two shapes force unique inflation hierarchy and rule out any periodic plane tiling.
 
-*True by definition.* Rank \#3219. MSC 05B45 (Combinatorial aspects of tessellation and tiling problems), 52C23. arXiv math.CO, math.MG. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#1741. MSC 05B45 (Combinatorial aspects of tessellation and tiling problems), 52C23. arXiv math.CO, math.MG. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A set of prototiles is aperiodic if copies of them can tile the plane without gaps or overlaps, yet no tiling they form has any nonzero translational symmetry. Penrose tilings use two shapes (such as kites and darts, or thick and thin rhombi) equipped with local edge-matching rules.
 
@@ -768,7 +768,7 @@
 
 **Remember:** Requiring ±1 entries with pairwise orthogonal rows makes HHᵀ = nI, hitting Hadamard's determinant bound n<sup>n/2</sup>.
 
-*True by definition.* Rank \#5576. MSC 05B20 (Combinatorial aspects of matrices (incidence, Hadamard, etc.)), 15B34, 51E05. arXiv math.CO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#1878. MSC 05B20 (Combinatorial aspects of matrices (incidence, Hadamard, etc.)), 15B34, 51E05. arXiv math.CO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A Hadamard matrix of order n is an n × n matrix H with entries in {+1, −1} whose rows are pairwise orthogonal, equivalently HHᵀ = nIₙ.
 
@@ -786,7 +786,7 @@
 
 **Remember:** Defining q − 1 squares by ax + y over 𝔽<sub>q</sub> turns orthogonality into solving two distinct linear equations.
 
-*True by definition.* Rank \#7216. MSC 05B15 (Orthogonal arrays, Latin squares, Room squares). arXiv math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#7975. MSC 05B15 (Orthogonal arrays, Latin squares, Room squares). arXiv math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let F be the field of q elements. For each nonzero a in F, the slope square of a has rows and columns labelled by F and holds ax + y in cell (x, y).
 
@@ -802,7 +802,7 @@
 
 **Remember:** Square v×v incidence matrices give (det M)² = k²(k − λ)<sup>(v−1)</sup>, forcing k − λ to be a square whenever v is even.
 
-*True by definition.* Rank \#8738. MSC 05B05 (Combinatorial aspects of block designs), 05B20. arXiv math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#7326. MSC 05B05 (Combinatorial aspects of block designs), 05B20. arXiv math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A symmetric 2-design has v points and v blocks of size k, with 2 ≤ k &lt; v, and each pair of distinct points lies in λ blocks. Its order is k − λ, and its square 0–1 incidence matrix M has an integer determinant.
 
@@ -820,7 +820,7 @@
 
 **Remember:** Encoding a Latin square as n² triples with no two agreeing twice lets any coordinate permutation stay a Latin square.
 
-*True by definition.* Rank \#8790. MSC 05B15 (Orthogonal arrays, Latin squares, Room squares). arXiv math.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3268. MSC 05B15 (Orthogonal arrays, Latin squares, Room squares). arXiv math.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Latin square of order n is a set of n² triples (row, column, symbol) with entries from 1 to n. No two distinct triples agree in two positions. A conjugate applies one permutation of the three positions to every triple.
 
@@ -836,7 +836,7 @@
 
 **Remember:** Joining rows to missing symbols turns Ryser's count ≥ r + s − n into Kőnig edge-coloring by n − s matchings.
 
-*True by definition.* Rank \#9399. MSC 05B15 (Orthogonal arrays, Latin squares, Room squares), 05D15. arXiv math.CO. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#7633. MSC 05B15 (Orthogonal arrays, Latin squares, Room squares), 05D15. arXiv math.CO. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** An r × s Latin rectangle on n symbols is an r × s array in which no symbol repeats in a row or a column. Its missing-symbol graph is the bipartite graph that joins each row to each symbol missing from that row.
 
@@ -852,7 +852,7 @@
 
 **Remember:** Encoding points and lines as a bipartite graph turns unique-line incidence into girth ≥ 6 and duality into a swap.
 
-*True by definition.* Rank \#9441. MSC 05B30 (Other designs, configurations), 05C62. arXiv math.CO. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#7449. MSC 05B30 (Other designs, configurations), 05C62. arXiv math.CO. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The Levi graph of a point–line configuration is the bipartite graph with one vertex per point, one vertex per line, and an edge joining each incident point–line pair.
 
@@ -870,7 +870,7 @@
 
 **Remember:** Adding one point at infinity per parallel direction and one line at infinity turns any affine plane into a projective plane.
 
-*True by definition.* Rank \#9967. MSC 05B25 (Combinatorial aspects of finite geometries), 05B05. arXiv math.CO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#3225. MSC 05B25 (Combinatorial aspects of finite geometries), 05B05. arXiv math.CO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** In an affine plane of order n, parallel lines form n + 1 classes, called directions. The projective completion adds one new point per direction, lying on every line of that direction, and one new line made of all the new points.
 
@@ -886,7 +886,7 @@
 
 **Remember:** Fixing polyomino orientation makes corner-to-corner gluing injective, so A<sub>m+n</sub> ≥ A<sub>m</sub> A<sub>n</sub> yields Klarner's constant.
 
-*True by definition.* Rank \#10007. MSC 05B50 (Polyominoes), 05A16. arXiv math.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5803. MSC 05B50 (Polyominoes), 05A16. arXiv math.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A fixed polyomino of size n is an edge-connected union of n unit grid squares considered distinct up to translation only (not rotation or reflection). Its upper-right square is the rightmost square in its top row, and its bottom-left square is the leftmost square in its bottom row.
 
@@ -904,7 +904,7 @@
 
 **Remember:** Taking 1D subspaces of 𝔽<sub>q</sub>³ as points and 2D subspaces as lines makes linear algebra satisfy all projective axioms.
 
-*True by definition. Confidence: medium.* Rank \#10566. MSC 05B25 (Combinatorial aspects of finite geometries), 05B05. arXiv math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition. Confidence: medium.* Rank \#1401. MSC 05B25 (Combinatorial aspects of finite geometries), 05B05. arXiv math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The projective plane over the field F of q elements has the one-dimensional subspaces of F³ as points and the two-dimensional subspaces as lines. A point lies on a line when the line contains it.
 
@@ -920,7 +920,7 @@
 
 **Remember:** When a 2-design has v = b, its square incidence matrix M commutes with J, so Mᵀ defines the dual symmetric design.
 
-*True by definition.* Rank \#11521. MSC 05B05 (Combinatorial aspects of block designs), 05B20. arXiv math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#9461. MSC 05B05 (Combinatorial aspects of block designs), 05B20. arXiv math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A symmetric 2-design has v points and v blocks, each block of size k, and each pair of distinct points lies in λ blocks. Its dual swaps the roles of points and blocks, which transposes the square 0–1 incidence matrix M.
 
@@ -936,7 +936,7 @@
 
 **Remember:** Packing unordered pairs into an n×n grid with each symbol once per row and column simultaneously schedules rounds and venues.
 
-*True by definition.* Rank \#11775. MSC 05B15 (Orthogonal arrays, Latin squares, Room squares). arXiv math.CO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#8799. MSC 05B15 (Orthogonal arrays, Latin squares, Room squares). arXiv math.CO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A Room square of side n is an n × n array on n + 1 symbols where every cell is empty or holds an unordered pair, every symbol appears once in each row and once in each column, and every unordered pair appears in exactly one cell.
 
@@ -954,7 +954,7 @@
 
 **Remember:** Stacking cell coordinates and symbols into an orthogonal array lets relabeling count at most n − 1 orthogonal squares.
 
-*True by definition.* Rank \#11799. MSC 05B15 (Orthogonal arrays, Latin squares, Room squares). arXiv math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#3906. MSC 05B15 (Orthogonal arrays, Latin squares, Room squares). arXiv math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The orthogonal array of a set of mutually orthogonal Latin squares of order n has one row for each cell. The row lists the row of the cell, its column and its symbol in each square.
 
@@ -970,7 +970,7 @@
 
 **Remember:** Defining x ⋆ y as the unique third point in the triple with x, y makes coordinatewise products build larger systems.
 
-*True by definition. Confidence: medium.* Rank \#13016. MSC 05B07 (Triple systems), 05B05. arXiv math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition. Confidence: medium.* Rank \#11488. MSC 05B07 (Triple systems), 05B05. arXiv math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In a Steiner triple system, each pair of distinct points lies in exactly one triple. Write x ⋆ y for the third point of the triple of x and y, and put x ⋆ x = x. The product of two such systems applies ⋆ in each coordinate of a pair, with triples {x, y, x ⋆ y} for distinct pairs x and y.
 
@@ -986,7 +986,7 @@
 
 **Remember:** Adding reverse arcs of capacity f(u,v) in the residual network turns no augmenting path into a saturated minimum cut.
 
-*True by definition.* Rank \#68. MSC 05C21 (Flows in graphs), 90C35, 68W05. arXiv math.CO, cs.DS. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#971. MSC 05C21 (Flows in graphs), 90C35, 68W05. arXiv math.CO, cs.DS. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Given a flow f on a directed network with capacities c(u, v), the residual network keeps every arc with positive residual capacity c<sub>f</sub>(u, v) = c(u, v) − f(u, v), including reverse arcs that cancel existing flow.
 
@@ -1004,7 +1004,7 @@
 
 **Remember:** Dropping one row of incidence matrix B makes maximal square minors ±1 on spanning trees and 0 else, via Cauchy–Binet.
 
-*True by definition.* Rank \#103. MSC 05C50 (Graphs and linear algebra (matrices, eigenvalues, etc.)), 05C05, 94C15. arXiv math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1353. MSC 05C50 (Graphs and linear algebra (matrices, eigenvalues, etc.)), 05C05, 94C15. arXiv math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Orient each edge of a graph. The reduced incidence matrix B has one column per edge, with −1 in the row of its tail and +1 in the row of its head. It has one row per vertex, except one chosen vertex whose row is left out.
 
@@ -1020,7 +1020,7 @@
 
 **Remember:** Writing L = BBᵀ from an oriented incidence matrix makes xᵀLx = ∑(x<sub>u</sub> − x<sub>v</sub>)² ≥ 0 and ties ker(L) to components.
 
-*True by definition.* Rank \#168. MSC 05C50 (Graphs and linear algebra (matrices, eigenvalues, etc.)). arXiv math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1521. MSC 05C50 (Graphs and linear algebra (matrices, eigenvalues, etc.)). arXiv math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Laplacian of a finite simple undirected graph is L = BBᵀ, where B is the incidence matrix of any orientation. The matrix B has one row per vertex and one column per edge, with +1 at one end of the edge and −1 at the other.
 
@@ -1036,7 +1036,7 @@
 
 **Remember:** Including each edge independently with probability p makes monotone graph properties couple smoothly across p.
 
-*Makes the theorem clean to state or prove.* Rank \#175. MSC 05C80 (Random graphs (graph-theoretic aspects)), 60C05. arXiv math.CO, math.PR. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#959. MSC 05C80 (Random graphs (graph-theoretic aspects)), 60C05. arXiv math.CO, math.PR. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Erdős–Rényi–Gilbert random graph G(n, p) has n labeled vertices and includes each of the C(n, 2) possible edges independently with probability p.
 
@@ -1055,7 +1055,7 @@
 
 **Remember:** Defining R(r,s) as the least N forcing red K<sub>r</sub> or blue K<sub>s</sub> lets one-vertex pigeonhole prove R(r,s) ≤ R(r−1,s)+R(r,s−1).
 
-*True by definition.* Rank \#261. MSC 05C55 (Generalized Ramsey theory), 05D10. arXiv math.CO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#494. MSC 05C55 (Generalized Ramsey theory), 05D10. arXiv math.CO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For positive integers r and s, the Ramsey number R(r, s) is the least integer N such that every red–blue edge coloring of the complete graph K<sub>N</sub> contains either a red K<sub>r</sub> or a blue K<sub>s</sub>.
 
@@ -1073,7 +1073,7 @@
 
 **Remember:** Allowing edges to be subdivided into paths lets Kuratowski characterize all planar graphs by forbidding K₅ and K₃,₃.
 
-*Makes the theorem clean to state or prove.* Rank \#271. MSC 05C10 (Planar graphs; geometric and topological aspects of graph theory). arXiv math.CO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#220. MSC 05C10 (Planar graphs; geometric and topological aspects of graph theory). arXiv math.CO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A subdivision replaces each edge of a graph by a path through new vertices, used by no other path. A subdivided K₅ (five vertices, all joined) or K₃,₃ (three joined to each of three) is a stretched copy that is still nonplanar.
 
@@ -1091,7 +1091,7 @@
 
 **Remember:** Defining left deficiency as max(\|S\| − \|N(S)\|) turns Hall's marriage theorem into checking deficiency zero.
 
-*Makes the theorem clean to state or prove.* Rank \#284. MSC 05C70 (Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)), 05C21. arXiv math.CO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#422. MSC 05C70 (Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)), 05C21. arXiv math.CO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The left deficiency d of a bipartite graph is the largest shortfall \|S\| − \|N(S)\| over all sets S of left vertices. Here N(S) is the set of neighbours of S. The empty set gives 0, so d ≥ 0.
 
@@ -1111,7 +1111,7 @@
 
 **Remember:** Counting odd-sized components of G − U pins down the exact obstruction to perfect matchings: odd(G − U) ≤ \|U\|.
 
-*Makes the theorem clean to state or prove.* Rank \#579. MSC 05C70 (Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)). arXiv math.CO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#1588. MSC 05C70 (Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)). arXiv math.CO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For a vertex subset U of a finite graph G, an odd component of G − U is a connected component with an odd number of vertices; write odd(G − U) for their number.
 
@@ -1129,7 +1129,7 @@
 
 **Remember:** Covering edges by tree-ordered vertex bags with width max\|bag\| − 1 makes trees have treewidth 1 and enables DP.
 
-*True by definition.* Rank \#596. MSC 05C83 (Graph minors), 05C75. arXiv math.CO, cs.DM. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#1840. MSC 05C83 (Graph minors), 05C75. arXiv math.CO, cs.DM. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A tree decomposition assigns vertex sets called bags to the nodes of a tree. Each graph vertex appears in a nonempty connected subtree of bags, and some bag contains both endpoints of each edge. Treewidth is the minimum, over decompositions, of the largest bag size minus one.
 
@@ -1148,7 +1148,7 @@
 
 **Remember:** Joining each g ∈ G to gs for generators s ∈ S makes left multiplication a transitive group of graph automorphisms.
 
-*True by definition.* Rank \#893. MSC 05C25 (Graphs and abstract algebra (groups, rings, fields, etc.)), 20F65. arXiv math.CO, math.GR. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#296. MSC 05C25 (Graphs and abstract algebra (groups, rings, fields, etc.)), 20F65. arXiv math.CO, math.GR. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Given a group G and a generating subset S, the Cayley graph Γ(G, S) has vertex set G and an edge labeled s from g to gs for every g ∈ G and s ∈ S.
 
@@ -1166,7 +1166,7 @@
 
 **Remember:** Complementing a vertex cover leaves an independent set, giving α + τ = \|V\| immediately and Kőnig duality via LP.
 
-*True by definition.* Rank \#1240. MSC 05C69 (Vertex subsets with special properties (dominating sets, independent sets, cliques, etc.)), 05C70. arXiv math.CO. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#1033. MSC 05C69 (Vertex subsets with special properties (dominating sets, independent sets, cliques, etc.)), 05C70. arXiv math.CO. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A vertex cover of a graph G is a vertex subset touching at least one endpoint of every edge; τ(G) is the minimum size of a vertex cover and α(G) is the maximum size of an independent set.
 
@@ -1184,7 +1184,7 @@
 
 **Remember:** Splitting each internal vertex into a unit-capacity arc reduces Menger's disjoint paths vs separators to max-flow min-cut.
 
-*True by definition.* Rank \#1278. MSC 05C40 (Connectivity), 05C21. arXiv math.CO. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#1862. MSC 05C40 (Connectivity), 05C21. arXiv math.CO. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The split network of a directed graph with n vertices splits each vertex other than s and t into an entrance and an exit. A gate, an arc of capacity one, runs from the entrance to the exit. Each edge from u to v becomes an arc of capacity n from the exit of u to the entrance of v (s and t serve as both).
 
@@ -1200,7 +1200,7 @@
 
 **Remember:** Forbidding multi-edges caps multiplicity μ = 1, turning Δ + μ into Vizing's sharp Δ + 1 edge-coloring bound.
 
-*Rules out counterexamples.* Rank \#2571. MSC 05C15 (Coloring of graphs and hypergraphs). arXiv math.CO. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#4323. MSC 05C15 (Coloring of graphs and hypergraphs). arXiv math.CO. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A simple graph has no loops and at most one edge between two vertices, so its largest edge multiplicity μ is at most 1. A proper edge colouring gives different colours to edges that share a vertex, and Δ is the largest degree.
 
@@ -1219,7 +1219,7 @@
 
 **Remember:** Detailed balance π(u)P(u,v) = π(v)P(v,u) makes graph walks self-adjoint, giving real eigenvalues and mixing bounds.
 
-*True by definition.* Rank \#2615. MSC 05C81 (Random walks on graphs), 60J10. arXiv math.CO, math.PR. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3369. MSC 05C81 (Random walks on graphs), 60J10. arXiv math.CO, math.PR. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A random walk on a connected graph G with stationary distribution π is reversible if it satisfies detailed balance π(u)P(u, v) = π(v)P(v, u) for all u, v. For the simple random walk, π(v) = deg(v)/(2\|E\|) satisfies this identically.
 
@@ -1237,7 +1237,7 @@
 
 **Remember:** Quotienting a directed graph by mutual reachability collapses all cycles into vertices, leaving an acyclic condensation DAG.
 
-*True by definition.* Rank \#3257. MSC 05C20 (Directed graphs (digraphs), tournaments), 05C85. arXiv math.CO, cs.DS. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#3044. MSC 05C20 (Directed graphs (digraphs), tournaments), 05C85. arXiv math.CO, cs.DS. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Two vertices of a directed graph are mutually reachable if directed paths run in both directions between them; the equivalence classes are its strongly connected components (SCCs). Contracting each SCC to one vertex forms the condensation digraph.
 
@@ -1255,7 +1255,7 @@
 
 **Remember:** Requiring every face to be an open disk reduces orientable surface embeddings to cyclic half-edge orders at vertices.
 
-*Makes the theorem clean to state or prove.* Rank \#3295. MSC 05C10 (Planar graphs; geometric and topological aspects of graph theory), 05C62. arXiv math.CO, math.GT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#2952. MSC 05C10 (Planar graphs; geometric and topological aspects of graph theory), 05C62. arXiv math.CO, math.GT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An embedding of a graph on a surface is cellular if every face is an open disk. A rotation system gives, at each vertex, a cyclic order of the edge ends at that vertex. The two ends of a loop count separately.
 
@@ -1274,7 +1274,7 @@
 
 **Remember:** Giving each vertex its own color list lets Thomassen strengthen the hypothesis and prove planar 5-coloring in one page.
 
-*Makes the theorem clean to state or prove.* Rank \#3342. MSC 05C15 (Coloring of graphs and hypergraphs), 05C10. arXiv math.CO. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove.* Rank \#5091. MSC 05C15 (Coloring of graphs and hypergraphs), 05C10. arXiv math.CO. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A list coloring assigns each vertex a color from its own prescribed list L(v) so adjacent vertices differ. A graph is k-choosable if every assignment of lists of size k admits a proper list coloring.
 
@@ -1292,7 +1292,7 @@
 
 **Remember:** Repeatedly recording the smallest leaf's neighbor bijects n-trees with length-(n−2) codes, proving Cayley's nⁿ⁻².
 
-*True by definition.* Rank \#4032. MSC 05C05 (Trees), 05C30. arXiv math.CO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#4324. MSC 05C05 (Trees), 05C30. arXiv math.CO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The Prüfer sequence of a tree on vertices labelled 1 to n, with n ≥ 2, is built by repeating one step. The step records the neighbour of the smallest-labelled leaf and then deletes that leaf. The steps stop when two vertices remain.
 
@@ -1308,7 +1308,7 @@
 
 **Remember:** Defining the cycle space as ker(∂) over 𝔽<sub>2</sub> applies rank–nullity to give dimension m − n + c immediately.
 
-*True by definition.* Rank \#4072. MSC 05C38 (Paths and cycles), 05C50. arXiv math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#4052. MSC 05C38 (Paths and cycles), 05C50. arXiv math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Regard the edge sets of a finite simple graph as vectors over the two-element field, with symmetric difference as addition. The boundary map sends an edge set to its set of odd-degree vertices. The cycle space is the kernel of the boundary map, the edge sets with even degree at every vertex.
 
@@ -1326,7 +1326,7 @@
 
 **Remember:** Requiring \|V\| ≥ 4 in 3-connected graphs rules out K<sub>3</sub>, matching planar 3-connected graphs exactly to 3D polytope skeletons.
 
-*Rules out counterexamples.* Rank \#4113. MSC 05C40 (Connectivity), 05C10, 52B10. arXiv math.CO, math.MG. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#2272. MSC 05C40 (Connectivity), 05C10, 52B10. arXiv math.CO, math.MG. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A graph is 3-connected if it has more than three vertices and stays connected after any two vertices are removed.
 
@@ -1345,7 +1345,7 @@
 
 **Remember:** Encoding length-n words as edges between (n−1)-overlaps turns de Bruijn sequence construction into an Euler tour.
 
-*True by definition.* Rank \#4159. MSC 05C90 (Applications of graph theory), 05C45, 68R05. arXiv math.CO, cs.DM. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#4236. MSC 05C90 (Applications of graph theory), 05C45, 68R05. arXiv math.CO, cs.DM. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The n-dimensional De Bruijn graph B(m, n) over an m-symbol alphabet has all m<sup>n</sup> length-n strings as vertices and a directed edge from (t<sub>1</sub>, …, t<sub>n</sub>) to (t<sub>2</sub>, …, t<sub>n</sub>, s) for each symbol s, representing length-(n + 1) words.
 
@@ -1363,7 +1363,7 @@
 
 **Remember:** Defining Property B as avoiding monochromatic edges lets a random 2-coloring union bound prove m(n) ≥ 2<sup>(n−1)</sup> at once.
 
-*True by definition.* Rank \#4204. MSC 05C65 (Hypergraphs), 05C15. arXiv math.CO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#7124. MSC 05C65 (Hypergraphs), 05C15. arXiv math.CO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A hypergraph (a family of subsets of a vertex set) has Property B, or is 2-colorable, if its vertices can be 2-colored so that no hyperedge is monochromatic.
 
@@ -1381,7 +1381,7 @@
 
 **Remember:** Working in multigraphs keeps parallel edges after contraction, so t(G) = t(G − e) + t(G / e) counts trees with no exceptions.
 
-*Makes the theorem clean to state or prove.* Rank \#4244. MSC 05C76 (Graph operations (line graphs, products, etc.)), 05C05, 05C31. arXiv math.CO. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#3209. MSC 05C76 (Graph operations (line graphs, products, etc.)), 05C05, 05C31. arXiv math.CO. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** Contracting an edge merges its two ends into one vertex and keeps every other edge, even when this creates parallel edges or loops. So we work with multigraphs, which allow both.
 
@@ -1400,7 +1400,7 @@
 
 **Remember:** Padding a bipartite graph to Δ-regularity lets Hall's theorem peel Δ perfect matchings, giving Kőnig's Δ-edge-coloring.
 
-*True by definition.* Rank \#4810. MSC 05C15 (Coloring of graphs and hypergraphs), 05C70. arXiv math.CO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#1050. MSC 05C15 (Coloring of graphs and hypergraphs), 05C70. arXiv math.CO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A regular completion of a bipartite graph with maximum degree Δ adds vertices and edges until every vertex has degree Δ. Parallel edges are allowed. A perfect matching is a set of edges that takes exactly one edge at every vertex.
 
@@ -1418,7 +1418,7 @@
 
 **Remember:** Requiring connectedness forces any (Δ+1)-chromatic piece to be all of G, leaving only complete graphs and odd cycles.
 
-*Rules out counterexamples.* Rank \#4866. MSC 05C15 (Coloring of graphs and hypergraphs). arXiv math.CO. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#5250. MSC 05C15 (Coloring of graphs and hypergraphs). arXiv math.CO. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A graph is connected if a path joins every pair of vertices, so it is a single component. It is simple if it has no loops or repeated edges. Its maximum degree Δ is the largest number of neighbours of a vertex.
 
@@ -1436,7 +1436,7 @@
 
 **Remember:** Writing cycle space as ker(B) and cut space as im(Bᵀ) over 𝔽<sub>2</sub> makes their orthogonality pure linear algebra.
 
-*True by definition.* Rank \#4923. MSC 05C50 (Graphs and linear algebra (matrices, eigenvalues, etc.)), 05C38. arXiv math.CO. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#5078. MSC 05C50 (Graphs and linear algebra (matrices, eigenvalues, etc.)), 05C38. arXiv math.CO. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** Over the two-element field, the boundary matrix B sends each edge to the sum of its two endpoints. Its transpose Bᵀ sends a vertex set to the set of edges with exactly one end in it (our own). The cycle space is the kernel of B, and the cut space is the image of Bᵀ.
 
@@ -1452,7 +1452,7 @@
 
 **Remember:** Ordering degrees non-increasingly lets Havel–Hakimi link the top vertex to the next d<sub>1</sub> vertices and reduce size by one.
 
-*True by definition.* Rank \#5628. MSC 05C07 (Vertex degrees). arXiv math.CO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#6067. MSC 05C07 (Vertex degrees). arXiv math.CO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A finite non-increasing sequence of nonnegative integers (d<sub>1</sub>, …, d<sub>n</sub>) is graphic if it is the degree sequence of a finite simple graph.
 
@@ -1470,7 +1470,7 @@
 
 **Remember:** Requiring simple graphs removes loops and parallel edges, the only obstructions to straight-line planar drawings.
 
-*Rules out counterexamples.* Rank \#5683. MSC 05C10 (Planar graphs; geometric and topological aspects of graph theory), 05C62. arXiv math.CO, cs.CG. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#2009. MSC 05C10 (Planar graphs; geometric and topological aspects of graph theory), 05C62. arXiv math.CO, cs.CG. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A simple graph has no loops and at most one edge between any two vertices, just as two points have one straight segment between them. A planar graph is one that can be drawn in the plane with no two edges crossing.
 
@@ -1489,7 +1489,7 @@
 
 **Remember:** Orienting every edge of K<sub>n</sub> lets any new vertex splice into an existing path, proving Rédei's theorem by induction.
 
-*True by definition.* Rank \#5735. MSC 05C20 (Directed graphs (digraphs), tournaments), 05C45. arXiv math.CO. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#5172. MSC 05C20 (Directed graphs (digraphs), tournaments), 05C45. arXiv math.CO. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A tournament on n vertices is a directed graph obtained by assigning exactly one direction to each edge of the complete graph K<sub>n</sub>.
 
@@ -1507,7 +1507,7 @@
 
 **Remember:** Declaring the empty graph K<sub>0</sub> disconnected keeps C(0) = 0, so G(x) = exp(C(x)) counts labelled graphs cleanly.
 
-*Rules out counterexamples.* Rank \#5784. MSC 05C40 (Connectivity), 05C30, 05A15. arXiv math.CO. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#1304. MSC 05C40 (Connectivity), 05C30, 05A15. arXiv math.CO. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A graph is connected if it has at least one vertex and any two vertices are joined by a path. So the empty graph K₀, with no vertices, is not connected.
 
@@ -1525,7 +1525,7 @@
 
 **Remember:** Maximizing ∑ x<sub>u</sub> x<sub>v</sub> over the simplex lets Motzkin–Straus concentrate weight onto a clique, proving Turán's theorem.
 
-*True by definition.* Rank \#5824. MSC 05C35 (Extremal problems in graph theory). arXiv math.CO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5653. MSC 05C35 (Extremal problems in graph theory). arXiv math.CO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A weighting of a graph gives its vertices nonnegative weights that sum to one. The edge sum of a weighting adds the product of the two endpoint weights over all edges.
 
@@ -1543,7 +1543,7 @@
 
 **Remember:** Joining pairs differing in only one coordinate makes A(G □ H) = A(G) ⊗ I + I ⊗ A(H), so eigenvalues and distances simply add.
 
-*True by definition.* Rank \#5869. MSC 05C76 (Graph operations (line graphs, products, etc.)), 05C50. arXiv math.CO. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#6023. MSC 05C76 (Graph operations (line graphs, products, etc.)), 05C50. arXiv math.CO. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Cartesian product G □ H has vertex set V(G) × V(H), with (u, v) adjacent to (u′, v′) if either u = u′ and vv′ ∈ E(H), or v = v′ and uu′ ∈ E(G).
 
@@ -1561,7 +1561,7 @@
 
 **Remember:** Defining d<sub>k</sub>(u,v) via internal vertices ≤ k splits optimal paths by whether they use k, yielding Floyd–Warshall at once.
 
-*True by definition.* Rank \#5916. MSC 05C85 (Graph algorithms (graph-theoretic aspects)), 68W05. arXiv cs.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#2648. MSC 05C85 (Graph algorithms (graph-theoretic aspects)), 68W05. arXiv cs.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Number the vertices of a finite directed graph with real edge weights and no negative cycles. The k-restricted distance dₖ(u, v) is the least cost of a walk from u to v whose interior vertices all have numbers at most k. An empty walk at a vertex is allowed, and the distance is infinity when no walk exists.
 
@@ -1579,7 +1579,7 @@
 
 **Remember:** Multiplying edge signs by vertex signs s(u)s(v) makes a signed graph balanced iff one switching makes every edge positive.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#6491. MSC 05C22 (Signed and weighted graphs). arXiv math.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#6071. MSC 05C22 (Signed and weighted graphs). arXiv math.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A signed graph gives each edge a sign +1 or −1 and is balanced if every cycle has sign product +1. Switching picks a sign s(v) at each vertex and multiplies the sign of each edge uv by s(u)s(v).
 
@@ -1597,7 +1597,7 @@
 
 **Remember:** Ordering vertices so later neighbors always form a clique makes backward greedy coloring match the clique number.
 
-*True by definition.* Rank \#6544. MSC 05C17 (Perfect graphs), 05C15. arXiv math.CO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#3313. MSC 05C17 (Perfect graphs), 05C15. arXiv math.CO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A graph is chordal if its vertices can be listed so that each vertex's later neighbours are pairwise adjacent, called a perfect elimination order. So each vertex forms a clique with its later neighbours.
 
@@ -1616,7 +1616,7 @@
 
 **Remember:** Repeatedly joining nonadjacent pairs with deg(u)+deg(v) ≥ n preserves Hamiltonicity and turns Ore's graph into K<sub>n</sub>.
 
-*True by definition.* Rank \#6597. MSC 05C45 (Eulerian and Hamiltonian graphs). arXiv math.CO. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#2374. MSC 05C45 (Eulerian and Hamiltonian graphs). arXiv math.CO. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** The Hamiltonian closure of a simple graph on n vertices is built by repeatedly joining two nonadjacent vertices whose current degrees sum to at least n. The joining stops when no such pair remains.
 
@@ -1636,7 +1636,7 @@
 
 **Remember:** Viewing a k-coloring as a homomorphism G → K<sub>k</sub> aligns color ordering with directed path lengths in acyclic orientations.
 
-*Makes the theorem clean to state or prove.* Rank \#6647. MSC 05C60 (Isomorphism problems in graph theory (reconstruction conjecture, etc.) and homomorphisms (subgraph embedding, etc.)), 05C15, 05C20. arXiv math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#5694. MSC 05C60 (Isomorphism problems in graph theory (reconstruction conjecture, etc.) and homomorphisms (subgraph embedding, etc.)), 05C15, 05C20. arXiv math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A homomorphism of graphs is a vertex map that sends every edge to an edge. A k-colouring of a graph is a homomorphism to Kₖ, the complete graph on k vertices, so adjacent vertices get different colours.
 
@@ -1654,7 +1654,7 @@
 
 **Remember:** Requiring a vertex joined to any finite U and avoiding disjoint finite V forces a back-and-forth isomorphism.
 
-*Makes the theorem clean to state or prove.* Rank \#6687. MSC 05C63 (Infinite graphs), 03C15, 05C80. arXiv math.CO, math.LO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#3546. MSC 05C63 (Infinite graphs), 03C15, 05C80. arXiv math.CO, math.LO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let U and V be disjoint finite sets of vertices of a graph. The extension property says that, for every such U and V, some other vertex is joined to all of U and to none of V. A Rado graph is a countably infinite graph with the extension property.
 
@@ -1673,7 +1673,7 @@
 
 **Remember:** Partitioning edges into perfect matchings lets polygon rotation decompose K<sub>2n</sub> into 2n − 1 rounds at once.
 
-*True by definition.* Rank \#7969. MSC 05C51 (Graph designs and isomorphic decomposition), 05C70. arXiv math.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4247. MSC 05C51 (Graph designs and isomorphic decomposition), 05C70. arXiv math.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A k-factor of a graph G is a spanning k-regular subgraph, and a k-factorization partitions the edge set of G into edge-disjoint k-factors. In particular, a 1-factor is a perfect matching, and a 1-factorization of a regular graph is a proper edge coloring with Δ colors.
 
@@ -1691,7 +1691,7 @@
 
 **Remember:** Transposing the incidence matrix swaps vertices and hyperedges, dualizing hitting sets into edge covers automatically.
 
-*True by definition.* Rank \#8836. MSC 05C65 (Hypergraphs), 05B30. arXiv math.CO. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#1776. MSC 05C65 (Hypergraphs), 05B30. arXiv math.CO. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A hypergraph H = (X, E) allows edges to be arbitrary subsets of X. Its dual hypergraph H\* exchanges vertices and edges: each old vertex x becomes the edge of all old edges containing x, so the incidence matrix of H\* is the transpose of that of H.
 
@@ -1709,7 +1709,7 @@
 
 **Remember:** Defining domination as touching every outside vertex makes an independent set dominating iff maximal: γ ≤ i ≤ α.
 
-*True by definition.* Rank \#8878. MSC 05C69 (Vertex subsets with special properties (dominating sets, independent sets, cliques, etc.)). arXiv math.CO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#2711. MSC 05C69 (Vertex subsets with special properties (dominating sets, independent sets, cliques, etc.)). arXiv math.CO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A dominating set of a graph G is a vertex subset D such that every vertex outside D has a neighbor in D. An independent set has no edges between its vertices; γ(G), i(G), and α(G) are the minimum dominating, minimum independent dominating, and maximum independent set sizes.
 
@@ -1727,7 +1727,7 @@
 
 **Remember:** Deleting hydrogens leaves a carbon skeleton whose adjacency eigenvalues give Hückel π-energies and 4n + 2 aromaticity.
 
-*True by definition.* Rank \#8916. MSC 05C92 (Chemical graph theory), 05C50. arXiv math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2517. MSC 05C92 (Chemical graph theory), 05C50. arXiv math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The hydrogen-depleted molecular graph of a conjugated hydrocarbon has one vertex per carbon atom and one edge per carbon–carbon bond. In Hückel theory, the π-electron Hamiltonian matrix is αI + βA, where A is the adjacency matrix of this graph.
 
@@ -1745,7 +1745,7 @@
 
 **Remember:** Minimizing maximum earlier neighbors over vertex orders defines colouring number col(G), giving χ(G) ≤ col(G) greedily.
 
-*True by definition.* Rank \#10050. MSC 05C15 (Coloring of graphs and hypergraphs). arXiv math.CO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#4688. MSC 05C15 (Coloring of graphs and hypergraphs). arXiv math.CO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The colouring number κ of a graph is the least integer such that some vertex order gives each vertex fewer than κ earlier neighbours.
 
@@ -1764,7 +1764,7 @@
 
 **Remember:** Labeling vertices in 0..m with edge differences 1..m yields Rosa's mod-4 test and cyclic decompositions of K<sub>2m+1</sub>.
 
-*True by definition.* Rank \#10098. MSC 05C78 (Graph labelling (graceful graphs, bandwidth, etc.)), 05C51. arXiv math.CO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#7561. MSC 05C78 (Graph labelling (graceful graphs, bandwidth, etc.)), 05C51. arXiv math.CO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A graceful labeling (or β-labeling) of a graph with m edges assigns distinct integers in {0, 1, …, m} to its vertices so that the absolute endpoint differences \|f(u) − f(v)\| over all edges are precisely 1, 2, …, m.
 
@@ -1782,7 +1782,7 @@
 
 **Remember:** Starting from a cycle and attaching internally disjoint paths between distinct vertices generates every 2-connected graph.
 
-*Makes the theorem clean to state or prove.* Rank \#10620. MSC 05C40 (Connectivity). arXiv math.CO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#5377. MSC 05C40 (Connectivity). arXiv math.CO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** An open ear decomposition builds a graph from a cycle by adding paths, called ears, until every edge is used. Each ear hangs from two distinct vertices already present and has only new vertices inside.
 
@@ -1798,7 +1798,7 @@
 
 **Remember:** Summing all pair distances makes each tree edge contribute n<sub>1</sub>(e)n<sub>2</sub>(e), so stars minimize and paths maximize W(T).
 
-*True by definition.* Rank \#11022. MSC 05C09 (Graphical indices (Wiener index, Zagreb index, Randi? index, etc.)), 05C92. arXiv math.CO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#9361. MSC 05C09 (Graphical indices (Wiener index, Zagreb index, Randi? index, etc.)), 05C92. arXiv math.CO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Wiener index W(G) of a connected graph G is the sum of shortest-path distances d(u, v) over all unordered pairs of vertices {u, v}.
 
@@ -1816,7 +1816,7 @@
 
 **Remember:** Bounding the largest shattered subset size d caps any set family on n points at ∑<sub>i≤d</sub> C(n, i) = O(nᵈ).
 
-*Makes the theorem clean to state or prove.* Rank \#181. MSC 05D05 (Extremal set theory), 68Q32. arXiv math.CO, cs.LG. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#1561. MSC 05D05 (Extremal set theory), 68Q32. arXiv math.CO, cs.LG. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A set family F shatters a subset S if every subset of S appears as A ∩ S for some A ∈ F. The Vapnik–Chervonenkis (VC) dimension of F is the maximum size of a shattered set.
 
@@ -1835,7 +1835,7 @@
 
 **Remember:** Since an antichain meets a uniform random maximal chain at most once, linearity of expectation yields ∑ 1/C(n,\|A\|) ≤ 1.
 
-*True by definition.* Rank \#1841. MSC 05D05 (Extremal set theory). arXiv math.CO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#3784. MSC 05D05 (Extremal set theory). arXiv math.CO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Shuffle the n points uniformly at random; the empty set and the successive initial segments of the shuffle form a random chain. The Lubell mass of a family is the expected number of its members on this chain.
 
@@ -1855,7 +1855,7 @@
 
 **Remember:** Restricting an intersecting k-family to k-intervals on a random cycle allows at most k sets, proving \|F\| ≤ C(n−1, k−1).
 
-*True by definition.* Rank \#4289. MSC 05D05 (Extremal set theory). arXiv math.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5488. MSC 05D05 (Extremal set theory). arXiv math.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Fix a cyclic order of the n points. A k-interval is a run of k consecutive points, wrapping past the end. An intersecting family is a family of sets with no two disjoint members.
 
@@ -1873,7 +1873,7 @@
 
 **Remember:** Capping set sizes at k prevents arbitrarily long chains, forcing every large family to contain an r-petal sunflower.
 
-*Rules out counterexamples.* Rank \#8021. MSC 05D05 (Extremal set theory). arXiv math.CO. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#7847. MSC 05D05 (Extremal set theory). arXiv math.CO. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A sunflower consists of distinct sets whose pairwise intersections are all the same set, called the core. A family of rank at most k has no set larger than k.
 
@@ -1889,7 +1889,7 @@
 
 **Remember:** Events 'all of Aᵢ precedes all of Bᵢ' in a random order are pairwise disjoint, summing to ∑ 1/C(\|Aᵢ\|+\|Bᵢ\|,\|Aᵢ\|) ≤ 1.
 
-*True by definition.* Rank \#10150. MSC 05D05 (Extremal set theory). arXiv math.CO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#8472. MSC 05D05 (Extremal set theory). arXiv math.CO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A Bollobás system is a finite list of pairs of finite sets (Aᵢ, Bᵢ) with Aᵢ ∩ Bⱼ empty exactly when i = j. Order all points uniformly at random. The precedence event of pair i says that every element of Aᵢ comes before every element of Bᵢ.
 
@@ -1905,7 +1905,7 @@
 
 **Remember:** Partitioning 2^\[n\] into chains symmetric around n/2 immediately bounds any (k+1)-chain-free family by k middle levels.
 
-*True by definition.* Rank \#11057. MSC 05D05 (Extremal set theory). arXiv math.CO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#7470. MSC 05D05 (Extremal set theory). arXiv math.CO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A symmetric chain is a chain of nested subsets of n points with exactly one set of every size from a to n − a, for some a. A symmetric chain decomposition splits all subsets of the n points into symmetric chains.
 
@@ -1921,7 +1921,7 @@
 
 **Remember:** Keeping every set Aᵢ finite makes the product space compact, lifting finite Hall matchings to infinite ones.
 
-*Rules out counterexamples.* Rank \#11098. MSC 05D15 (Transversal (matching) theory), 05C70. arXiv math.CO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#3025. MSC 05D15 (Transversal (matching) theory), 05C70. arXiv math.CO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A system of distinct representatives of a family (Aᵢ) picks a different element f(i) ∈ Aᵢ for each index i. The marriage condition says that the union of the sets over any finite set J of indices has at least \|J\| elements.
 
@@ -1940,7 +1940,7 @@
 
 **Remember:** Counting boxes right and below each cell defines hook lengths h(i,j), giving f<sup>λ</sup> = n! / ∏ h(i,j) tableaux.
 
-*True by definition.* Rank \#1873. MSC 05E10 (Combinatorial aspects of representation theory), 05A17, 20C30. arXiv math.CO, math.RT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#4407. MSC 05E10 (Combinatorial aspects of representation theory), 05A17, 20C30. arXiv math.CO, math.RT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** In the Young diagram of a partition λ of n, the hook of cell (i, j) consists of (i, j) together with all cells strictly to its right in row i and strictly below it in column j; its size is the hook length h\_λ(i, j).
 
@@ -1958,7 +1958,7 @@
 
 **Remember:** Since a permutation matrix's trace counts fixed points, averaging group matrices counts orbits as invariant dimension.
 
-*True by definition.* Rank \#2658. MSC 05E18 (Group actions on combinatorial structures), 20B05. arXiv math.CO, math.RT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2755. MSC 05E18 (Group actions on combinatorial structures), 20B05. arXiv math.CO, math.RT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a finite set S with an action of a group G, the permutation representation ℂ\[S\] is the complex vector space with basis S. Each g in G acts on it by permuting that basis.
 
@@ -1974,7 +1974,7 @@
 
 **Remember:** Taking E′(t)/E(t) of ∏(1 + r<sub>i</sub> t) expands as alternating power sums, making Newton's identities one multiplication.
 
-*True by definition.* Rank \#2694. MSC 05E05 (Symmetric functions and generalizations). arXiv math.CO, math.AC. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#3864. MSC 05E05 (Symmetric functions and generalizations). arXiv math.CO, math.AC. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a finite list of roots r, the root product E(t) is the product of the factors 1 + rt. Its coefficient of tᵏ is e(k), the k-th elementary symmetric polynomial of the roots. The power sum p(i) is the sum of the i-th powers of the roots.
 
@@ -1990,7 +1990,7 @@
 
 **Remember:** Counting common neighbors λ on edges and μ on non-edges yields A² + (μ−λ)A + (μ−k)I = μJ, forcing three eigenvalues.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#11142. MSC 05E30 (Association schemes, strongly regular graphs), 05C50. arXiv math.CO. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples. Confidence: medium.* Rank \#3340. MSC 05E30 (Association schemes, strongly regular graphs), 05C50. arXiv math.CO. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A finite simple graph is strongly regular if it is regular and two distinct vertices have exactly λ common neighbours if adjacent and exactly μ if not.
 
@@ -2008,7 +2008,7 @@
 
 **Remember:** Summing each distinct variable permutation once gives monomial symmetric polynomials m\_λ, a basis in every characteristic.
 
-*Rules out counterexamples.* Rank \#11825. MSC 05E05 (Symmetric functions and generalizations). arXiv math.CO, math.AC. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Rules out counterexamples.* Rank \#933. MSC 05E05 (Symmetric functions and generalizations). arXiv math.CO, math.AC. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A monomial symmetric polynomial is the sum of the distinct monomials obtained by permuting the variables in one monomial. Each such monomial is counted once, even if several permutations give it.
 
@@ -2024,7 +2024,7 @@
 
 **Remember:** Swapping tails after the first crossing pairs up intersecting path tuples with opposite signs, leaving only disjoint ones.
 
-*True by definition.* Rank \#672. MSC 05A19 (Combinatorial identities, bijective combinatorics), 05A15. arXiv math.CO. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#4899. MSC 05A19 (Combinatorial identities, bijective combinatorics), 05A15. arXiv math.CO. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** In a weighted directed acyclic graph with sources A = (a₁, …, aₙ) and sinks B = (b₁, …, bₙ), a path tuple (P₁, …, Pₙ) from A to a permutation of B is non-intersecting if no two paths share a vertex.
 
@@ -2042,7 +2042,7 @@
 
 **Remember:** Forbidding internal zeros makes log-concavity equivalent to nonnegative 2 × 2 Toeplitz minors, preserved by Cauchy–Binet.
 
-*Rules out counterexamples.* Rank \#9637. MSC 05A20 (Combinatorial inequalities). arXiv math.CO. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Rules out counterexamples.* Rank \#9802. MSC 05A20 (Combinatorial inequalities). arXiv math.CO. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A sequence of nonnegative numbers is log-concave without internal zeros if aⱼ² ≥ aⱼ₋₁aⱼ₊₁ for every j and no zero lies between two positive terms.
 
@@ -2060,7 +2060,7 @@
 
 **Remember:** Requiring pₙ(x + y) = ∑ C(n, k) pₖ(x) p<sub>n−k</sub>(y) pairs polynomial bases with shift-invariant delta operators.
 
-*True by definition.* Rank \#11298. MSC 05A40 (Umbral calculus), 44A40. arXiv math.CO. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5847. MSC 05A40 (Umbral calculus), 44A40. arXiv math.CO. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A sequence of polynomials pₙ(x) with deg(pₙ) = n is of binomial type if pₙ(x + y) = ∑<sub>k=0</sub><sup>n</sup> C(n, k) pₖ(x) p<sub>n−k</sub>(y) for every n ≥ 0.
 
@@ -2078,7 +2078,7 @@
 
 **Remember:** Sliding partition beads down by t on an abacus cleanly decomposes any partition into a t-core plus t quotient partitions.
 
-*Makes the theorem clean to state or prove.* Rank \#12364. MSC 05A17 (Combinatorial aspects of partitions of integers), 11P84. arXiv math.CO, math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#12212. MSC 05A17 (Combinatorial aspects of partitions of integers), 11P84. arXiv math.CO, math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Put a bead at the integer λᵢ − i for every row i ≥ 1 of a partition λ, where rows past the last have λᵢ = 0. Slide beads down in steps of t onto empty positions until no bead can move, and the final beads are those of the t-core. For each residue class modulo t, the step counts of its beads, from the top bead down, form a quotient partition.
 
@@ -2094,7 +2094,7 @@
 
 **Remember:** Summing (x − 1)<sup>r(E)−r(S)</sup>(y − 1)<sup>\|S\|−r(S)</sup> over S ⊆ E makes dualizing S ↦ E ∖ S simply swap x and y.
 
-*True by definition.* Rank \#704. MSC 05B35 (Combinatorial aspects of matroids and geometric lattices), 05C31. arXiv math.CO. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1462. MSC 05B35 (Combinatorial aspects of matroids and geometric lattices), 05C31. arXiv math.CO. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a finite matroid on E with rank r, assign each subset S the term (x − 1)<sup>(r(E) − r(S))</sup>(y − 1)<sup>(\|S\| − r(S))</sup>. The Tutte polynomial is the sum of these terms.
 
@@ -2112,7 +2112,7 @@
 
 **Remember:** Putting each t-subset in exactly one k-block makes Steiner systems attain C(n,t)/C(k,t) as both packing and covering.
 
-*True by definition.* Rank \#4517. MSC 05B40 (Combinatorial aspects of packing and covering), 05B05, 05B07. arXiv math.CO. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5975. MSC 05B40 (Combinatorial aspects of packing and covering), 05B05, 05B07. arXiv math.CO. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A Steiner system S(t, k, n) is a collection of k-element blocks of an n-element set such that every t-element subset lies in exactly one block.
 
@@ -2130,7 +2130,7 @@
 
 **Remember:** Defining matroids by monotone submodular rank r makes contracted rank r(A ∪ T) − r(T) inherit every axiom at once.
 
-*True by definition.* Rank \#5140. MSC 05B35 (Combinatorial aspects of matroids and geometric lattices). arXiv math.CO. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#3104. MSC 05B35 (Combinatorial aspects of matroids and geometric lattices). arXiv math.CO. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A matroid rank on a finite set E assigns each A ⊆ E an integer r(A) with 0 ≤ r(A) ≤ \|A\|. For all subsets A and B, the inclusion A ⊆ B implies r(A) ≤ r(B), and r(A ∪ B) + r(A ∩ B) ≤ r(A) + r(B).
 
@@ -2148,7 +2148,7 @@
 
 **Remember:** Taking indicator-vector convex hulls lets the e<sub>i</sub> − e<sub>j</sub> edge rule show max-weight matroid bases form a matroid.
 
-*True by definition.* Rank \#5189. MSC 05B35 (Combinatorial aspects of matroids and geometric lattices). arXiv math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#11550. MSC 05B35 (Combinatorial aspects of matroids and geometric lattices). arXiv math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The base polytope of a matroid is the convex hull of the indicator vectors of its bases.
 
@@ -2166,7 +2166,7 @@
 
 **Remember:** Defining a generalized n-gon by an incidence graph of diameter n and girth 2n unifies planes and quadrangles.
 
-*True by definition.* Rank \#6910. MSC 05B25 (Combinatorial aspects of finite geometries), 51E12. arXiv math.CO, math.GR. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#7973. MSC 05B25 (Combinatorial aspects of finite geometries), 51E12. arXiv math.CO, math.GR. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A generalized n-gon is a point–line incidence structure whose bipartite incidence graph has diameter n and girth 2n. Projective planes are generalized 3-gons and generalized quadrangles are generalized 4-gons.
 
@@ -2184,7 +2184,7 @@
 
 **Remember:** Defining dual independence via basis complements makes a connected graph's dual cycle matroid exactly its bond matroid.
 
-*True by definition. Confidence: medium.* Rank \#6964. MSC 05B35 (Combinatorial aspects of matroids and geometric lattices), 05C40. arXiv math.CO. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition. Confidence: medium.* Rank \#3593. MSC 05B35 (Combinatorial aspects of matroids and geometric lattices), 05C40. arXiv math.CO. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The cycle matroid of a connected graph has the edge sets with no cycle as its independent sets. The bond matroid has the minimal disconnecting edge sets as its circuits, which are its minimal dependent sets. In the dual of a matroid, a set is independent exactly when its complement contains a basis.
 
@@ -2200,7 +2200,7 @@
 
 **Remember:** Requiring finite averages on S<sup>d</sup> to match sphere integrals up to degree t gives harmonic Fisher-type size bounds.
 
-*True by definition.* Rank \#8218. MSC 05B30 (Other designs, configurations), 41A55. arXiv math.CO, math.MG. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#10204. MSC 05B30 (Other designs, configurations), 41A55. arXiv math.CO, math.MG. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A spherical t-design is a finite set X of N points on the unit d-sphere S<sup>d</sup> such that the average of every polynomial f of degree at most t over X equals the average integral of f over S<sup>d</sup>.
 
@@ -2218,7 +2218,7 @@
 
 **Remember:** Defining multipliers as shifts tD = g + D lets Hall's theorem force primes p &gt; λ dividing k − λ to act as symmetries.
 
-*Makes the theorem clean to state or prove.* Rank \#9680. MSC 05B10 (Combinatorial aspects of difference sets (number-theoretic, group-theoretic, etc.)), 05B05. arXiv math.CO. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#7637. MSC 05B10 (Combinatorial aspects of difference sets (number-theoretic, group-theoretic, etc.)), 05B05. arXiv math.CO. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In an abelian group G of order v, a (v, k, λ)-difference set is a k-subset D whose differences d<sub>1</sub> − d<sub>2</sub> represent every nonzero element of G exactly λ times. A numerical multiplier is an integer t coprime to v such that tD = g + D for some g in G.
 
@@ -2236,7 +2236,7 @@
 
 **Remember:** Pairing supermodular lower and submodular upper bounds makes generalized polymatroid Minkowski sums simply add bounds.
 
-*Makes the theorem clean to state or prove.* Rank \#9726. MSC 05B35 (Combinatorial aspects of matroids and geometric lattices), 90C27. arXiv math.OC, math.CO. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#9157. MSC 05B35 (Combinatorial aspects of matroids and geometric lattices), 90C27. arXiv math.OC, math.CO. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A function b on subsets of a finite set is submodular if always b(X) + b(Y) ≥ b(X ∩ Y) + b(X ∪ Y), and supermodular if the reverse holds. A paramodular pair is a supermodular p and a submodular b, both zero at ∅, with b(X) − p(Y) ≥ b(X∖Y) − p(Y∖X) for all X and Y. Its generalized polymatroid is the set of vectors whose coordinate sum over each subset Z lies between p(Z) and b(Z).
 
@@ -2255,7 +2255,7 @@
 
 **Remember:** Permitting an ε-fraction of irregular pairs lets every huge graph split into boundedly many pseudorandom bipartite parts.
 
-*Makes the theorem clean to state or prove.* Rank \#53. MSC 05C35 (Extremal problems in graph theory), 05C75. arXiv math.CO. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#1309. MSC 05C35 (Extremal problems in graph theory), 05C75. arXiv math.CO. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The density of two disjoint vertex sets is the number of edges between them divided by the product of their sizes. The pair A, B is ε-regular if all X ⊆ A, Y ⊆ B with \|X\| ≥ ε\|A\|, \|Y\| ≥ ε\|B\| have density within ε of that of A, B. An ε-regular partition has part sizes differing by at most one and lets up to ε times the number of part pairs be irregular.
 
@@ -2273,7 +2273,7 @@
 
 **Remember:** Allowing arbitrary edge contractions gives a well-quasi-order so every minor-closed class has finitely many obstructions.
 
-*Makes the theorem clean to state or prove.* Rank \#55. MSC 05C83 (Graph minors). arXiv math.CO. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#350. MSC 05C83 (Graph minors). arXiv math.CO. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A finite graph H is a minor of G if deleting vertices, deleting edges and contracting edges turns G into H. Contracting an edge merges its two ends into one vertex. A topological minor allows contraction only of an edge with an end of degree two.
 
@@ -2292,7 +2292,7 @@
 
 **Remember:** Measuring worst-case boundary-to-size ratio h(G) traps edge expansion between λ₂/2 and √(2dλ₂) by Cheeger's inequality.
 
-*Makes the theorem clean to state or prove.* Rank \#125. MSC 05C48 (Expander graphs), 05C50, 46E39. arXiv math.CO, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#770. MSC 05C48 (Expander graphs), 05C50, 46E39. arXiv math.CO, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Cheeger constant (edge expansion) h(G) of a finite graph G is the minimum of \|∂S\| / \|S\| over nonempty vertex subsets S with \|S\| ≤ \|V\|/2, where ∂S is the set of edges leaving S.
 
@@ -2310,7 +2310,7 @@
 
 **Remember:** Representing graphs as symmetric measurable kernels \[0,1\]² → \[0,1\] under cut distance makes the space compact.
 
-*Makes the theorem clean to state or prove.* Rank \#129. MSC 05C80 (Random graphs (graph-theoretic aspects)), 05C35, 60C05. arXiv math.CO, math.PR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#2654. MSC 05C80 (Random graphs (graph-theoretic aspects)), 05C35, 60C05. arXiv math.CO, math.PR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A graphon is a symmetric measurable function from \[0,1\]² to \[0,1\], and a finite graph becomes one by spreading its adjacency matrix over equal squares. Cut distance is the infimum, over measure-preserving relabelings, of the largest absolute integral of the difference of two graphons over a rectangle.
 
@@ -2329,7 +2329,7 @@
 
 **Remember:** Demanding χ(H) = ω(H) on all induced subgraphs closes perfection under replication and yields Lovász's complement theorem.
 
-*Makes the theorem clean to state or prove.* Rank \#340. MSC 05C17 (Perfect graphs). arXiv math.CO. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#921. MSC 05C17 (Perfect graphs). arXiv math.CO. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A finite simple graph is perfect if every induced subgraph has chromatic number (fewest colours needed) equal to clique number (most pairwise adjacent vertices).
 
@@ -2347,7 +2347,7 @@
 
 **Remember:** Assigning unit vectors orthogonal on non-edges creates a semidefinite relaxation ϑ(Ḡ) sandwiched between ω(G) and χ(G).
 
-*Makes the theorem clean to state or prove.* Rank \#461. MSC 05C72 (Fractional graph theory, fuzzy graph theory), 05C50, 94A24. arXiv math.CO, cs.IT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#3538. MSC 05C72 (Fractional graph theory, fuzzy graph theory), 05C50, 94A24. arXiv math.CO, cs.IT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An orthonormal representation of G assigns unit vectors uᵥ ∈ ℝᴺ so u<sub>i</sub> ⊥ u<sub>j</sub> whenever i and j are nonadjacent. The Lovász number ϑ(G) minimizes max<sub>v</sub> 1/(cᵀuᵥ)² over all orthonormal representations and unit handles c.
 
@@ -2365,7 +2365,7 @@
 
 **Remember:** Contracting odd alternating cycles (blossoms) preserves augmenting paths and makes general maximum matching polynomial.
 
-*True by definition.* Rank \#736. MSC 05C85 (Graph algorithms (graph-theoretic aspects)), 05C70. arXiv math.CO, cs.DS. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#3675. MSC 05C85 (Graph algorithms (graph-theoretic aspects)), 05C70. arXiv math.CO, cs.DS. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Given a matching M in a graph G, a blossom is an odd cycle of length 2k + 1 containing k edges of M, reached from an unmatched vertex by an alternating stem. Contracting a blossom merges its vertices into one pseudovertex.
 
@@ -2383,7 +2383,7 @@
 
 **Remember:** Viewing edges as 1-ohm resistors makes potentials harmonic and equates random-walk commute time with 2\|E\|·Ω(u,v).
 
-*True by definition.* Rank \#2038. MSC 05C81 (Random walks on graphs), 05C12, 31C20. arXiv math.CO, math.PR. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#5631. MSC 05C81 (Random walks on graphs), 05C12, 31C20. arXiv math.CO, math.PR. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The resistance distance Ω(u, v) between vertices u and v of a connected graph G is the effective electrical resistance between u and v when every edge is replaced by a 1-ohm resistor.
 
@@ -2401,7 +2401,7 @@
 
 **Remember:** Adding cyclic half-edge orders thickens graphs into surfaces, parametrizing M<sub>g,n</sub> × (0, ∞)ⁿ by positive edge lengths.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#2891. MSC 05C10 (Planar graphs; geometric and topological aspects of graph theory), 32G15, 57M15. arXiv math.GT, math.CO. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#4801. MSC 05C10 (Planar graphs; geometric and topological aspects of graph theory), 32G15, 57M15. arXiv math.GT, math.CO. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A ribbon graph is a finite connected graph, with loops and multiple edges allowed, and a cyclic order of the half-edges at each vertex. Thickening vertices to discs and edges to untwisted bands, in the cyclic order, gives an oriented surface whose boundary circles are the faces. In terms of half-edges, a face is a cycle of the rule: cross the edge to its other half-edge, then move to the next half-edge in the cyclic order. Gluing a disc to each face gives a closed surface of genus g with V − E + F = 2 − 2g.
 
@@ -2420,7 +2420,7 @@
 
 **Remember:** Since every forest has ≤ \|V\| − 1 edges, max ⌈\|E(H)\|/(\|V(H)\| − 1)⌉ bounds arboricity, and Nash–Williams proved it exact.
 
-*True by definition.* Rank \#2936. MSC 05C42 (Density (toughness, etc.)), 05C05. arXiv math.CO. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#6706. MSC 05C42 (Density (toughness, etc.)), 05C05. arXiv math.CO. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The arboricity a(G) of an undirected graph G is the minimum number of edge-disjoint forests whose union covers all edges of G.
 
@@ -2438,7 +2438,7 @@
 
 **Remember:** Pairwise touching connected subgraphs form a bramble whose hitting number exactly equals treewidth plus one.
 
-*Makes the theorem clean to state or prove.* Rank \#5235. MSC 05C83 (Graph minors). arXiv math.CO, cs.DM. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#6031. MSC 05C83 (Graph minors). arXiv math.CO, cs.DM. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A bramble in a finite graph is a nonempty family of connected subgraphs that pairwise touch, meaning any two share a vertex or are joined by an edge. Its order is the fewest vertices in a set that meets every member.
 
@@ -2458,7 +2458,7 @@
 
 **Remember:** Marking one root dart forces every map automorphism to fix all reachable darts, killing symmetry factors in counting.
 
-*True by definition.* Rank \#6153. MSC 05C10 (Planar graphs; geometric and topological aspects of graph theory), 05C30, 05A15. arXiv math.CO. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#10372. MSC 05C10 (Planar graphs; geometric and topological aspects of graph theory), 05C30, 05A15. arXiv math.CO. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A connected map is a set of darts (half-edges) with two permutations that together reach every dart from any one. One permutation turns darts around vertices, and a fixed-point-free involution pairs darts into edges. A rooted map marks one dart, the root, and its automorphisms are the dart bijections that commute with both permutations and fix the root.
 
@@ -2477,7 +2477,7 @@
 
 **Remember:** Orienting each edge toward its higher color pairs colorings with acyclic orientations, interpreting (−1)ⁿP<sub>G</sub>(−1).
 
-*Makes the theorem clean to state or prove.* Rank \#7451. MSC 05C31 (Graph polynomials), 06A07. arXiv math.CO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#8099. MSC 05C31 (Graph polynomials), 06A07. arXiv math.CO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** An acyclic orientation of a finite simple graph directs each edge so that no directed cycle arises. A proper colouring by 1 to k gives one: direct each edge toward its higher colour.
 
@@ -2495,7 +2495,7 @@
 
 **Remember:** Adjoining product G × H to exponential graph K<sub>k</sub><sup>G</sup> turns k-colorability of every product partner into coloring K<sub>k</sub><sup>G</sup> alone.
 
-*Makes the theorem clean to state or prove.* Rank \#7507. MSC 05C76 (Graph operations (line graphs, products, etc.)), 05C15, 05C60. arXiv math.CO. Level 3: graduate. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove.* Rank \#12783. MSC 05C76 (Graph operations (line graphs, products, etc.)), 05C15, 05C60. arXiv math.CO. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The exponential graph Kᴳ has the functions from V(G) to V(K) as vertices. Functions f, g are adjacent when f(u) and g(v) are adjacent in K for every edge uv of G, in both orders. The product G × H joins two pairs of vertices exactly when they are adjacent in both coordinates.
 
@@ -2515,7 +2515,7 @@
 
 **Remember:** Measuring min \|S\|/c(G − S) over separating sets immediately forces every Hamiltonian graph to be 1-tough.
 
-*True by definition.* Rank \#8267. MSC 05C42 (Density (toughness, etc.)), 05C45. arXiv math.CO. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#9953. MSC 05C42 (Density (toughness, etc.)), 05C45. arXiv math.CO. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A graph G is t-tough if removing any vertex set S that disconnects G into c(G − S) ≥ 2 components satisfies \|S\| ≥ t·c(G − S). The toughness of a non-complete graph is the largest such t.
 
@@ -2533,7 +2533,7 @@
 
 **Remember:** Requiring a unique shortest-path median forces any distance-preserving retraction to fix medians inside the retract.
 
-*True by definition.* Rank \#8321. MSC 05C12 (Distance in graphs), 05C60. arXiv math.CO. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#6224. MSC 05C12 (Distance in graphs), 05C60. arXiv math.CO. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A median graph is a connected graph in which every three vertices a, b, c have exactly one median m(a,b,c): a vertex that lies on a shortest path between each two of them. A retraction of a graph G is a graph homomorphism φ from G to itself with φ(v) = v for every vertex v of the image, and the image φ(G) is called a retract of G.
 
@@ -2551,7 +2551,7 @@
 
 **Remember:** Taking edge flows in any finite abelian group A makes the flow count depend only on \|A\| and simplifies Seymour's 6-flow.
 
-*Makes the theorem clean to state or prove.* Rank \#8374. MSC 05C21 (Flows in graphs). arXiv math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#8295. MSC 05C21 (Flows in graphs). arXiv math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A flow on an oriented finite graph gives each edge a value in an abelian group, such as ℤ₂ × ℤ₃, so that inflow equals outflow at every vertex. It is nowhere-zero if no edge gets zero, and an integer k-flow uses integers strictly between −k and k.
 
@@ -2571,7 +2571,7 @@
 
 **Remember:** Defining the sandpile group as ℤ<sup>n−1</sup> modulo the reduced Laplacian makes its order det(L′), the spanning-tree count.
 
-*True by definition.* Rank \#8424. MSC 05C50 (Graphs and linear algebra (matrices, eigenvalues, etc.)), 05C57. arXiv math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#7170. MSC 05C50 (Graphs and linear algebra (matrices, eigenvalues, etc.)), 05C57. arXiv math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Fix a sink vertex in a finite connected loopless graph. The reduced Laplacian Δ′ is the degree matrix minus the adjacency matrix, with the sink row and column removed. The sandpile group is the group of integer vectors indexed by the other vertices, modulo the integer span of the columns of Δ′.
 
@@ -2591,7 +2591,7 @@
 
 **Remember:** Pairing high clustering with O(log N) typical distance separates small-world graphs from grids and random graphs.
 
-*Makes the theorem clean to state or prove.* Rank \#9136. MSC 05C82 (Small world graphs, complex networks (graph-theoretic aspects)), 05C80. arXiv math.CO, cs.SI. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove.* Rank \#5088. MSC 05C82 (Small world graphs, complex networks (graph-theoretic aspects)), 05C80. arXiv math.CO, cs.SI. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A small-world network is a graph family whose typical shortest-path distance L grows logarithmically with vertex count N (L ∝ log N) while its clustering coefficient (fraction of closed triangles among length-2 paths) remains bounded away from zero.
 
@@ -2609,7 +2609,7 @@
 
 **Remember:** Minimizing max \|f(u) − f(v)\| over line layouts equates matrix bandwidth with proper-interval clique size minus one.
 
-*True by definition.* Rank \#10806. MSC 05C78 (Graph labelling (graceful graphs, bandwidth, etc.)), 05C83. arXiv math.CO, cs.DM. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#10457. MSC 05C78 (Graph labelling (graceful graphs, bandwidth, etc.)), 05C83. arXiv math.CO, cs.DM. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The bandwidth of a graph G is the minimum over all injective labelings f : V(G) → ℤ of the longest edge span max{\|f(u) − f(v)\| : uv ∈ E(G)}.
 
@@ -2627,7 +2627,7 @@
 
 **Remember:** Lifting walks to directed non-backtracking edges turns the infinite Ihara zeta prime-cycle product into 1/det(I − uM).
 
-*True by definition.* Rank \#11332. MSC 05C50 (Graphs and linear algebra (matrices, eigenvalues, etc.)), 05C30. arXiv math.CO. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#10573. MSC 05C50 (Graphs and linear algebra (matrices, eigenvalues, etc.)), 05C30. arXiv math.CO. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The edge matrix M of a finite simple graph is indexed by its directed edges. Its entry M(e,f) is 1 when f starts where e ends and is not the reverse of e, else 0. A prime cycle is a closed walk that never reverses an edge, even on closing, and is not a shorter walk repeated, taken up to its starting point.
 
@@ -2643,7 +2643,7 @@
 
 **Remember:** Recording local event dependencies in a sparse graph guarantees avoiding all bad events when ep(d + 1) ≤ 1.
 
-*Makes the theorem clean to state or prove.* Rank \#80. MSC 05D40 (Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)), 60C05. arXiv math.CO, math.PR. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#1292. MSC 05D40 (Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)), 60C05. arXiv math.CO, math.PR. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A dependency graph for events A₁, …, Aₙ joins edges so that each event Aᵢ is mutually independent of all events outside its closed neighborhood.
 
@@ -2661,7 +2661,7 @@
 
 **Remember:** Replacing wildcard coordinates in a cube \[k\]ⁿ defines combinatorial lines whose coloring theorem projects to Van der Waerden.
 
-*Makes the theorem clean to state or prove.* Rank \#476. MSC 05D10 (Ramsey theory). arXiv math.CO. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#2197. MSC 05D10 (Ramsey theory). arXiv math.CO. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A combinatorial line in the cube \[k\]ⁿ comes from a word of length n containing at least one wildcard x, obtained by substituting x = 1, 2, …, k simultaneously in all wildcard positions.
 
@@ -2679,7 +2679,7 @@
 
 **Remember:** Lagrange grid weights annihilate lower-degree monomials, forcing a polynomial with nonzero top term to survive on a grid.
 
-*True by definition.* Rank \#1437. MSC 05D40 (Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)). arXiv math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#3774. MSC 05D40 (Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)). arXiv math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Fix a grid S₁ × ⋯ × Sₙ of elements of a field, with \|Sᵢ\| = kᵢ + 1. The grid weight of a grid point s is the product over i of 1/∏(sᵢ − s′), where s′ runs over the other elements of Sᵢ. The weighted grid sum of a polynomial P is the sum over grid points s of P(s) times the grid weight of s.
 
@@ -2697,7 +2697,7 @@
 
 **Remember:** Ordering k-sets by largest differing element makes initial segments minimize the size of the (k − 1)-shadow.
 
-*Makes the theorem clean to state or prove.* Rank \#3591. MSC 05D05 (Extremal set theory). arXiv math.CO. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#6630. MSC 05D05 (Extremal set theory). arXiv math.CO. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Colex order compares two k-element sets of positive integers by the largest element in which they differ: the set containing it comes later. An initial colex segment is the family of the first m sets in this order, for some m. The lower shadow of a family is the set of (k − 1)-sets obtained by removing one element from a member.
 
@@ -2713,7 +2713,7 @@
 
 **Remember:** Forbidding upper-half-plane zeros of ∑ P(S)x<sup>S</sup> preserves stability under conditioning, giving negative dependence.
 
-*True by definition.* Rank \#5281. MSC 05D40 (Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)). arXiv math.CO. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#8067. MSC 05D40 (Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)). arXiv math.CO. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Encode a random subset of a finite set by its generating polynomial, the sum over subsets S of P(S) times the product of the variables xᵢ for i in S. The law is strongly Rayleigh when this polynomial is stable, that is, it has no zero with every variable in the open upper half-plane.
 
@@ -2729,7 +2729,7 @@
 
 **Remember:** Presenting groups by involutions (s<sub>i</sub> s<sub>j</sub>)<sup>m<sub>ij</sub></sup> = 1 gives word length and exchange unifying reflection groups.
 
-*True by definition.* Rank \#491. MSC 05E16 (Combinatorial aspects of groups and algebras), 20F55. arXiv math.CO, math.GR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#380. MSC 05E16 (Combinatorial aspects of groups and algebras), 20F55. arXiv math.CO, math.GR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Coxeter group is a group presented by generators s<sub>1</sub>, …, s<sub>n</sub> with relations s<sub>i</sub>² = 1 and (s<sub>i</sub> s<sub>j</sub>)<sup>m<sub>ij</sub></sup> = 1 for symmetric integers m<sub>ij</sub> ≥ 2 (or ∞). Its length ℓ(w) is the fewest generators needed to write w, and minimal expressions are reduced words.
 
@@ -2747,7 +2747,7 @@
 
 **Remember:** Bumping entries down rows into a tableau P while recording shapes in Q bijects Sₙ with pairs of same-shape SYT.
 
-*True by definition.* Rank \#764. MSC 05E10 (Combinatorial aspects of representation theory), 05A05. arXiv math.CO, math.RT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#3027. MSC 05E10 (Combinatorial aspects of representation theory), 05A05. arXiv math.CO, math.RT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Schensted insertion inserts a value x into a standard Young tableau by replacing the smallest larger entry in row 1 and bumping it into row 2, repeating until an entry appends to a row; a recording tableau tracks where each new box appears.
 
@@ -2765,7 +2765,7 @@
 
 **Remember:** Taking convex hulls of exponent vectors replaces Bézout's degree product with exact mixed volume for generic torus solutions.
 
-*True by definition.* Rank \#1024. MSC 05E14 (Combinatorial aspects of algebraic geometry), 52B20, 65H14. arXiv math.CO, math.AG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#4987. MSC 05E14 (Combinatorial aspects of algebraic geometry), 52B20, 65H14. arXiv math.CO, math.AG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Newton polytope of a Laurent polynomial f(x<sub>1</sub>, …, x<sub>n</sub>) = ∑ c\_α x<sup>α</sup> is the convex hull in ℝ<sup>n</sup> of the exponent vectors α with nonzero coefficient c\_α.
 
@@ -2783,7 +2783,7 @@
 
 **Remember:** Realizing s\_λ as irreducible GLₙ(ℂ) characters turns s\_λs\_μ expansion into tensor-product multiplicities, hence ≥ 0.
 
-*True by definition.* Rank \#1048. MSC 05E05 (Symmetric functions and generalizations), 05E10, 20G05. arXiv math.CO, math.RT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#3870. MSC 05E05 (Symmetric functions and generalizations), 05E10, 20G05. arXiv math.CO, math.RT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A polynomial representation of GLₙ(ℂ) is one whose matrix entries are polynomials in the entries of the group element. The irreducible ones correspond to the partitions λ with at most n parts. The Schur polynomial s\_λ is the character of the one for λ: the trace of the diagonal matrix with entries x₁, …, xₙ.
 
@@ -2799,7 +2799,7 @@
 
 **Remember:** Antisymmetrizing row tabloids along columns builds one Specht module S<sup>λ</sup> per partition, exhausting all S<sub>n</sub> irreps.
 
-*True by definition.* Rank \#1467. MSC 05E10 (Combinatorial aspects of representation theory), 20C30. arXiv math.CO, math.RT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#6003. MSC 05E10 (Combinatorial aspects of representation theory), 20C30. arXiv math.CO, math.RT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For a partition λ of n, a tabloid {T} is an equivalence class of Young tableaux of shape λ modulo row permutations. The polytabloid e<sub>T</sub> alternates {T} over the column stabilizer of T, and the Specht module S<sup>λ</sup> is the S<sub>n</sub>-span of all polytabloids of shape λ.
 
@@ -2817,7 +2817,7 @@
 
 **Remember:** Generating a ring by binomial seed mutations forces the Laurent phenomenon and classifies finite types by Dynkin diagrams.
 
-*Makes the theorem clean to state or prove.* Rank \#1510. MSC 05E16 (Combinatorial aspects of groups and algebras), 13F60. arXiv math.CO, math.RA. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#3281. MSC 05E16 (Combinatorial aspects of groups and algebras), 13F60. arXiv math.CO, math.RA. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A cluster algebra of rank n is a commutative integral domain generated by overlapping n-element subsets (clusters) linked by involutive seed mutations that replace one variable x<sub>k</sub> via a binomial exchange relation x<sub>k</sub> x<sub>k</sub>′ = M\_+ + M\_-.
 
@@ -2835,7 +2835,7 @@
 
 **Remember:** Defining s\_λ as the weight sum over semistandard tableaux makes Kostka coefficients K<sub>λμ</sub> manifestly nonnegative counts.
 
-*True by definition.* Rank \#1538. MSC 05E05 (Symmetric functions and generalizations), 05E10. arXiv math.CO, math.RT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#5829. MSC 05E05 (Symmetric functions and generalizations), 05E10. arXiv math.CO, math.RT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A semistandard tableau of shape λ fills the rows of λ with labels 1 to n, weakly increasing across rows and strictly increasing down columns. The Schur polynomial sums, over these tableaux, the monomial with one factor xᵢ for each label i.
 
@@ -2851,7 +2851,7 @@
 
 **Remember:** Modding out non-face squarefree monomials turns h-vectors into Hilbert functions, proving the Upper Bound Theorem.
 
-*Makes the theorem clean to state or prove.* Rank \#1578. MSC 05E40 (Combinatorial aspects of commutative algebra), 13F55, 52B22. arXiv math.CO, math.AC. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#2443. MSC 05E40 (Combinatorial aspects of commutative algebra), 13F55, 52B22. arXiv math.CO, math.AC. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Stanley–Reisner (face) ring k\[Δ\] of a finite simplicial complex Δ on vertices x₁, …, xₙ is the polynomial ring k\[x₁, …, xₙ\] modulo the squarefree monomials corresponding to non-faces of Δ.
 
@@ -2869,7 +2869,7 @@
 
 **Remember:** Defining s\_λ as sums over semistandard tableaux makes ∑ s\_λ(x)s\_λ(y) = ∏(1 − x<sub>i</sub> y<sub>j</sub>)⁻¹ match RSK integer matrices.
 
-*True by definition.* Rank \#2068. MSC 05E05 (Symmetric functions and generalizations). arXiv math.CO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#1525. MSC 05E05 (Symmetric functions and generalizations). arXiv math.CO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A semistandard filling of the shape of λ puts positive integers in its boxes, weakly increasing along rows and strictly increasing down columns. The Schur function s\_λ sums, over all such fillings, the product of the variables x<sub>i</sub> over the entries i.
 
@@ -2887,7 +2887,7 @@
 
 **Remember:** Applying divided differences ∂<sub>i</sub> recursively yields unique stable polynomials multiplying like flag Schubert classes.
 
-*True by definition.* Rank \#2108. MSC 05E14 (Combinatorial aspects of algebraic geometry), 14N15. arXiv math.CO, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#6645. MSC 05E14 (Combinatorial aspects of algebraic geometry), 14N15. arXiv math.CO, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Starting from the top permutation w<sub>0</sub> with 𝔖<sub>w<sub>0</sub></sub> = x<sub>1</sub><sup>(n−1)</sup> x<sub>2</sub><sup>(n−2)</sup> ⋯ x<sub>n−1</sub>, Schubert polynomials 𝔖<sub>w</sub> are defined recursively by divided difference operators ∂<sub>i</sub>(f) = (f − s<sub>i</sub> f)/(x<sub>i</sub> − x<sub>i+1</sub>) via 𝔖<sub>w s<sub>i</sub></sub> = ∂<sub>i</sub> 𝔖<sub>w</sub> whenever w(i) &gt; w(i + 1).
 
@@ -2905,7 +2905,7 @@
 
 **Remember:** Dividing det(xᵢ<sup>λⱼ+n−j</sup>) by the Vandermonde determinant cancels every variable-swap sign, yielding a symmetric polynomial.
 
-*True by definition.* Rank \#3636. MSC 05E05 (Symmetric functions and generalizations). arXiv math.CO. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#8745. MSC 05E05 (Symmetric functions and generalizations). arXiv math.CO. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Schur polynomial of a partition λ with at most n parts is the ratio of two alternating determinants: det(xᵢ<sup>(λⱼ + n − j)</sup>) divided by the Vandermonde determinant det(xᵢ<sup>(n − j)</sup>).
 
@@ -2923,7 +2923,7 @@
 
 **Remember:** Ordering facets so each attaches along codimension-1 faces makes every full-boundary facet add one sphere to a wedge.
 
-*Makes the theorem clean to state or prove.* Rank \#5335. MSC 05E45 (Combinatorial aspects of simplicial complexes), 55U10, 57Q05. arXiv math.CO, math.AT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#10394. MSC 05E45 (Combinatorial aspects of simplicial complexes), 55U10, 57Q05. arXiv math.CO, math.AT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A pure simplicial complex is shellable if its facets can be ordered F₁, …, F<sub>m</sub> so each F<sub>j</sub> meets F₁ ∪ ⋯ ∪ F<sub>j−1</sub> in a nonempty union of codimension-1 faces of F<sub>j</sub>.
 
@@ -2941,7 +2941,7 @@
 
 **Remember:** Uniform layer counts (b<sub>j</sub>, a<sub>j</sub>, c<sub>j</sub>) by distance put adjacency powers in a 3-term orthogonal-polynomial recurrence.
 
-*True by definition.* Rank \#6191. MSC 05E30 (Association schemes, strongly regular graphs), 05C12. arXiv math.CO. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#8693. MSC 05E30 (Association schemes, strongly regular graphs), 05C12. arXiv math.CO. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A connected graph of diameter d is distance-regular if for every distance j and every pair (u, v) at distance j, the numbers b<sub>j</sub> and c<sub>j</sub> of neighbors of u at distance j + 1 and j − 1 from v depend only on j. The tuple (b<sub>0</sub>, …, b<sub>d−1</sub>; c<sub>1</sub>, …, c<sub>d</sub>) is its intersection array.
 
@@ -2959,7 +2959,7 @@
 
 **Remember:** Slicing weakly increasing poset maps \[0,1\] by thresholds decomposes the order polytope into simplices of upper-set chains.
 
-*True by definition.* Rank \#10354. MSC 05E45 (Combinatorial aspects of simplicial complexes), 06A07. arXiv math.CO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#10368. MSC 05E45 (Combinatorial aspects of simplicial complexes), 06A07. arXiv math.CO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The order polytope of a finite poset is the set of maps from the poset to \[0,1\] that weakly increase along the order. An upper set contains every element above each of its elements. A threshold set of such a map is the upper set where its value is at least t, for some t in (0,1\].
 
@@ -2975,7 +2975,7 @@
 
 **Remember:** Placing one alphabet before another splits monomial quasisymmetric M\_α directly into deconcatenation tensors.
 
-*True by definition.* Rank \#12394. MSC 05E05 (Symmetric functions and generalizations). arXiv math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#11771. MSC 05E05 (Symmetric functions and generalizations). arXiv math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let α be a list of positive integers. The monomial quasisymmetric function M\_α sums all monomials that put the entries of α, in order, as exponents on variables with strictly increasing indices. Its coproduct substitutes two alphabets, all of the first before all of the second, and reads a product of monomials from the two alphabets as a tensor.
 
@@ -2991,7 +2991,7 @@
 
 **Remember:** Requiring M-convex support and at most one positive Hessian eigenvalue forces ultra-log-concavity across combinatorics.
 
-*Rules out counterexamples.* Rank \#2418. MSC 05A20 (Combinatorial inequalities). arXiv math.CO. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#6513. MSC 05A20 (Combinatorial inequalities). arXiv math.CO. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A homogeneous polynomial of degree d ≥ 2 with nonnegative coefficients is Lorentzian if two conditions hold. Every (d − 2)th partial derivative is a quadratic form with at most one positive eigenvalue. If exponent vectors α and β occur and αᵢ &gt; βᵢ, lowering αᵢ by one and raising by one some αⱼ with αⱼ &lt; βⱼ gives a vector that occurs.
 
@@ -3007,7 +3007,7 @@
 
 **Remember:** Pairing independent sets inside chains of proper flats yields a shellable complex whose spheres count matroid bases.
 
-*Makes the theorem clean to state or prove.* Rank \#12296. MSC 05B35 (Combinatorial aspects of matroids and geometric lattices), 05E45. arXiv math.CO. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#12884. MSC 05B35 (Combinatorial aspects of matroids and geometric lattices), 05E45. arXiv math.CO. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A flat of a finite matroid is a set whose rank rises when any further element is added. A face of the augmented Bergman complex is an independent set I with a nested chain of proper flats that each contain I. A proper flat is not the whole ground set, and the independent set or the chain may be empty.
 
@@ -3025,7 +3025,7 @@
 
 **Remember:** Multiplying rooted subgraph densities modulo vanishing overlaps converts Turán-type problems into positive algebra.
 
-*Makes the theorem clean to state or prove.* Rank \#4864. MSC 05C35 (Extremal problems in graph theory). arXiv math.CO. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#12611. MSC 05C35 (Extremal problems in graph theory). arXiv math.CO. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A flag is a graph with some vertices labeled so that they induce a fixed labeled graph, the type. The density of a flag F in a larger flag G is the chance that G's labels and uniformly random unlabeled vertices induce F. The product of two flags is the sum of the flags H of the combined size, each weighted by the chance that randomly splitting its unlabeled vertices induces both.
 
@@ -3043,7 +3043,7 @@
 
 **Remember:** Allowing each vertex in at most two H-models restores the packing-vs-hitting duality for nonplanar minors too.
 
-*Makes the theorem clean to state or prove.* Rank \#7857. MSC 05C83 (Graph minors), 05C35. arXiv math.CO. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#11065. MSC 05C83 (Graph minors), 05C35. arXiv math.CO. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A half-integral packing of models of H in G lets each vertex of G lie in at most two models. A model of H is a choice of disjoint connected vertex sets of G, one for each vertex of H, with an edge between the sets of adjacent vertices.
 
@@ -3062,7 +3062,7 @@
 
 **Remember:** Testing graphs by Hom(T, G) over all finite trees captures color refinement and fractional isomorphism exactly.
 
-*Makes the theorem clean to state or prove.* Rank \#10026. MSC 05C60 (Isomorphism problems in graph theory (reconstruction conjecture, etc.) and homomorphisms (subgraph embedding, etc.)), 68R10. arXiv cs.DS, cs.DM. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#11131. MSC 05C60 (Isomorphism problems in graph theory (reconstruction conjecture, etc.) and homomorphisms (subgraph embedding, etc.)), 68R10. arXiv cs.DS, cs.DM. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** The homomorphism count Hom(F,G) is the number of vertex maps from a graph F to a graph G that send edges to edges. Two graphs G and H are homomorphism-indistinguishable over a class of graphs when Hom(F,G) = Hom(F,H) for every F in the class.
 
@@ -3080,7 +3080,7 @@
 
 **Remember:** Writing edge resistances as diagonal entries of projection onto (ker ∂)⊥ makes Foster's sum equal trace = rank.
 
-*True by definition.* Rank \#7901. MSC 05E45 (Combinatorial aspects of simplicial complexes), 05C50, 55U10. arXiv math.CO, math.AT. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#10834. MSC 05E45 (Combinatorial aspects of simplicial complexes), 05C50, 55U10. arXiv math.CO, math.AT. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let a finite simplicial complex have a positive weight w(σ) on each p-simplex σ. Let P be the orthogonal projection of real p-chains, in the weighted inner product, onto the orthogonal complement of the kernel of the boundary map. The effective resistance of σ is r(σ) = P(σ,σ)/w(σ), where P(σ,σ) is the diagonal entry of P at σ.
 
@@ -3098,7 +3098,7 @@
 
 **Remember:** Evaluating a combinatorial generating polynomial f(q) at roots of unity ωʲ counts elements fixed by gʲ in a cyclic action.
 
-*Rules out counterexamples.* Rank \#11067. MSC 05E18 (Group actions on combinatorial structures), 05A15. arXiv math.CO. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Rules out counterexamples.* Rank \#13076. MSC 05E18 (Group actions on combinatorial structures), 05A15. arXiv math.CO. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Let a cyclic group of order m, generated by g, act on a finite set X, and let ω be a primitive m-th root of unity. A polynomial f exhibits cyclic sieving if f(ωʲ) is the number of points of X fixed by gʲ, for every integer j.
 

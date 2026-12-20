@@ -2,7 +2,7 @@
 
 **Remember:** Left translations are homeomorphisms, so an open subgroup's complement is a union of open cosets and hence closed.
 
-*True by definition.* Rank \#1461. MSC 22A05 (Structure of general topological groups), 54H11. arXiv math.GR, math.GN. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#32. MSC 22A05 (Structure of general topological groups), 54H11. arXiv math.GR, math.GN. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A topological group is a group G equipped with a topology making multiplication (x, y) ↦ xy and inversion x ↦ x⁻¹ continuous.
 
@@ -21,7 +21,7 @@
 
 **Remember:** O(n) = {A : AᵀA = I} is defined by polynomial equations with unit columns, so Heine–Borel makes it compact at once.
 
-*True by definition.* Rank \#3535. MSC 22C05 (Compact groups), 15B10, 20G20. arXiv math.GR, math.RA. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#121. MSC 22C05 (Compact groups), 15B10, 20G20. arXiv math.GR, math.RA. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The orthogonal group of a nondegenerate quadratic form consists of the invertible matrices that preserve the form. For the Euclidean form x<sub>1</sub><sup>2</sup> + ⋯ + x<sub>n</sub><sup>2</sup> on ℝ<sup>n</sup>, the condition is AᵀA = I, and the group is written O(n). The equation says that the columns of A are orthonormal.
 
@@ -37,7 +37,7 @@
 
 **Remember:** Defining U(n) by A\*A = I makes differentiating γ(t)\*γ(t) = I at t = 0 yield X\* + X = 0 in one line.
 
-*True by definition.* Rank \#3597. MSC 22C05 (Compact groups), 22E60, 15B57. arXiv math.GR, math.RT. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#294. MSC 22C05 (Compact groups), 22E60, 15B57. arXiv math.GR, math.RT. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The unitary group U(n) consists of all n × n complex matrices A satisfying A\*A = I, where A\* is the conjugate transpose. Its Lie algebra 𝔲(n) is the tangent space at the identity matrix I.
 
@@ -55,7 +55,7 @@
 
 **Remember:** A Lie group's smooth left translations push one basis of T<sub>e</sub> G everywhere, trivializing its tangent bundle globally.
 
-*True by definition.* Rank \#220. MSC 22E15 (General properties and structure of real Lie groups), 57R25, 57T10. arXiv math.DG, math.GR. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#15. MSC 22E15 (General properties and structure of real Lie groups), 57R25, 57T10. arXiv math.DG, math.GR. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Lie group is a smooth manifold G that is also a group such that multiplication G × G → G and inversion G → G are smooth maps.
 
@@ -74,7 +74,7 @@
 
 **Remember:** Continuity of xy⁻¹ supplies symmetric neighbourhoods V = V⁻¹ with V² ⊂ U, upgrading T₀ separation straight to Hausdorff.
 
-*True by definition.* Rank \#8290. MSC 22A05 (Structure of general topological groups), 54H11. arXiv math.GN, math.GR. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1317. MSC 22A05 (Structure of general topological groups), 54H11. arXiv math.GN, math.GR. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A topological group G is T₀ if any two distinct points have an open neighbourhood containing one but not the other. A neighbourhood V of the identity e is symmetric if V = V⁻¹.
 
@@ -93,7 +93,7 @@
 
 **Remember:** Defining G⁰ as the connected component of the identity makes conjugation fix it, so G/G⁰ is a group immediately.
 
-*True by definition.* Rank \#9160. MSC 22A05 (Structure of general topological groups), 22E15. arXiv math.GR. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#2001. MSC 22A05 (Structure of general topological groups), 22E15. arXiv math.GR. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The identity component G⁰ of a topological group G is the connected component that contains the identity. The component group is the quotient G/G⁰. Its elements are the connected components of G, each collapsed to one point. For the real orthogonal group O(n) with n ≥ 1, the identity component is SO(n), and the two components are the matrices of determinant +1 and the matrices of determinant −1.
 
@@ -109,7 +109,7 @@
 
 **Remember:** Haar scaling under multiplication turns a locally compact field into a valued local field and classifies all of them.
 
-*True by definition.* Rank \#9233. MSC 22A30 (Other topological algebraic systems and their representations), 12J05, 11S99. arXiv math.NT, math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#1408. MSC 22A30 (Other topological algebraic systems and their representations), 12J05, 11S99. arXiv math.NT, math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A topological ring (or field) has continuous addition and multiplication (and continuous inversion on nonzero elements). A locally compact field is a topological field whose topology is locally compact Hausdorff.
 
@@ -128,7 +128,7 @@
 
 **Remember:** In the quotient topology on G/N, the identity coset is closed iff N is closed, making G/N Hausdorff.
 
-*Rules out counterexamples.* Rank \#11690. MSC 22A05 (Structure of general topological groups). arXiv math.GR. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#7577. MSC 22A05 (Structure of general topological groups). arXiv math.GR. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Let N be a normal subgroup of a topological group G. In the quotient topology on G/N, a set is open exactly when its preimage in G is open.
 
@@ -144,7 +144,7 @@
 
 **Remember:** Defining Ĝ = Hom<sub>cont</sub>(G, 𝕋) with the compact-open topology makes evaluation G → Ĝ̂ a canonical isomorphism.
 
-*Makes the theorem clean to state or prove.* Rank \#422. MSC 22B05 (General properties and structure of LCA groups), 43A40, 20K45. arXiv math.FA, math.GR. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#574. MSC 22B05 (General properties and structure of LCA groups), 43A40, 20K45. arXiv math.FA, math.GR. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The Pontryagin dual Ĝ of a locally compact abelian group G is the group of continuous homomorphisms χ : G → 𝕋 (the unit circle), under pointwise multiplication and uniform convergence on compact sets.
 
@@ -163,7 +163,7 @@
 
 **Remember:** Even products of unit vectors in Cl(n) turn reflections into conjugation, building the universal double cover of SO(n).
 
-*Makes the theorem clean to state or prove.* Rank \#3821. MSC 22C05 (Compact groups), 15A66, 22E70. arXiv math.GR, math.DG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#762. MSC 22C05 (Compact groups), 15A66, 22E70. arXiv math.GR, math.DG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In the Clifford algebra Cl(n) of Euclidean ℝⁿ (where v² = −‖v‖²), the spin group Spin(n) is the multiplicative group of products v₁v₂⋯v<sub>2k</sub> of an even number of unit vectors, acting on ℝⁿ by twisted conjugation x ↦ gxg⁻¹.
 
@@ -181,7 +181,7 @@
 
 **Remember:** Defining Sp(n) as quaternionic matrices preserving ⟨x, y⟩ = ∑ x̄<sub>i</sub> y<sub>i</sub> makes it compact, simply connected, and Sp(1) ≅ S³.
 
-*True by definition.* Rank \#6046. MSC 22C05 (Compact groups), 22E15, 15B57. arXiv math.GR, math.RT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#832. MSC 22C05 (Compact groups), 22E15, 15B57. arXiv math.GR, math.RT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The compact symplectic group Sp(n) (also written USp(n)) is the group of n × n quaternionic matrices A satisfying A\*A = I, preserving the standard quaternionic Hermitian form ⟨x, y⟩ = ∑ x̄<sub>i</sub> y<sub>i</sub> on ℍⁿ.
 
@@ -200,7 +200,7 @@
 
 **Remember:** Asking a nonzero Radon measure on locally compact G to satisfy μ(gS) = μ(S) fixes it uniquely up to a positive scale.
 
-*Makes the theorem clean to state or prove.* Rank \#38. MSC 22D05 (General properties and structure of locally compact groups), 28C10, 54H11. arXiv math.FA, math.GR. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#21. MSC 22D05 (General properties and structure of locally compact groups), 28C10, 54H11. arXiv math.FA, math.GR. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A left Haar measure on a locally compact Hausdorff group G is a nonzero Radon measure μ on Borel sets such that μ(gS) = μ(S) for all g ∈ G and Borel S ⊆ G.
 
@@ -219,7 +219,7 @@
 
 **Remember:** Preserving a Hermitian inner product keeps orthogonal complements invariant, splitting finite reps into irreducibles.
 
-*True by definition.* Rank \#1312. MSC 22D10 (Unitary representations of locally compact groups), 20C15, 43A65. arXiv math.RT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#177. MSC 22D10 (Unitary representations of locally compact groups), 20C15, 43A65. arXiv math.RT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A finite-dimensional unitary representation of a compact group G is a continuous linear action preserving a positive definite Hermitian inner product.
 
@@ -235,7 +235,7 @@
 
 **Remember:** Setting exp(X) = γ<sub>X</sub>(1) for the unique homomorphism γ<sub>X</sub> : ℝ → G with velocity X makes φ(exp X) = exp(dφ(X)) instant.
 
-*True by definition.* Rank \#643. MSC 22E15 (General properties and structure of real Lie groups). arXiv math.DG, math.GR. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#182. MSC 22E15 (General properties and structure of real Lie groups). arXiv math.DG, math.GR. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** The exponential map of a Lie group G sends a tangent vector X at the identity to exp X = γ<sub>X</sub>(1). Here γ<sub>X</sub> is the unique smooth homomorphism from ℝ to G with initial velocity X, called a one-parameter subgroup.
 
@@ -251,7 +251,7 @@
 
 **Remember:** Identifying Lie(G) with left-invariant derivations with bracket XY − YX makes the Jacobi identity automatic.
 
-*True by definition.* Rank \#660. MSC 22E60 (Lie algebras of Lie groups), 17B66. arXiv math.DG, math.RT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#59. MSC 22E60 (Lie algebras of Lie groups), 17B66. arXiv math.DG, math.RT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Lie algebra of a Lie group G consists of its left-invariant vector fields, viewed as differential operators on smooth functions. Its bracket is the commutator \[X,Y\] = XY − YX.
 
@@ -267,7 +267,7 @@
 
 **Remember:** Asking only that H ≤ G be topologically closed forces H to be a smooth embedded Lie subgroup without checking charts.
 
-*Rules out counterexamples.* Rank \#1056. MSC 22E15 (General properties and structure of real Lie groups), 22E05. arXiv math.DG, math.GR. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#1326. MSC 22E15 (General properties and structure of real Lie groups), 22E05. arXiv math.DG, math.GR. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A closed subgroup of a Lie group G is an abstract subgroup H ⊆ G that is closed in the manifold topology of G.
 
@@ -285,7 +285,7 @@
 
 **Remember:** Acting by X ↦ AXA\* on 2×2 Hermitian matrices preserves det(X) = t² − x² − y² − z², building SL(2,ℂ) → SO⁺(1,3).
 
-*True by definition.* Rank \#2506. MSC 22E43 (Structure and representation of the Lorentz group), 81R05. arXiv math.RT, math-ph. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#2647. MSC 22E43 (Structure and representation of the Lorentz group), 81R05. arXiv math.RT, math-ph. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Identify a Minkowski vector (t, x, y, z) ∈ ℝ<sup>1,3</sup> with the 2 × 2 Hermitian matrix X = \[\[t + z, x − iy\], \[x + iy, t − z\]\], whose determinant is t² − x² − y² − z². The group SL(2, ℂ) acts on these matrices by X ↦ A X A\*.
 
@@ -304,7 +304,7 @@
 
 **Remember:** Defining the Poincaré group as ℝ<sup>1,3</sup> ⋊ O(1, 3) makes relativistic wave equations and field bundles equivariant invariants.
 
-*True by definition.* Rank \#3899. MSC 22E70 (Applications of Lie groups to the sciences; explicit representations), 22E43, 81R05. arXiv math-ph, math.RT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1510. MSC 22E70 (Applications of Lie groups to the sciences; explicit representations), 22E43, 81R05. arXiv math-ph, math.RT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Poincaré group is the 10-dimensional semidirect product ℝ<sup>1,3</sup> ⋊ O(1, 3), the full isometry group of Minkowski spacetime combining spacetime translations with homogeneous Lorentz transformations.
 
@@ -323,7 +323,7 @@
 
 **Remember:** Defining Lorentz maps as linear maps preserving Q(x) = x₀² − x₁² − x₂² − x₃² makes composition and inversion immediate.
 
-*True by definition. Confidence: medium.* Rank \#7404. MSC 22E43 (Structure and representation of the Lorentz group), 83A05. arXiv math-ph, gr-qc. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition. Confidence: medium.* Rank \#5932. MSC 22E43 (Structure and representation of the Lorentz group), 83A05. arXiv math-ph, gr-qc. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The spacetime interval of a vector x in ℝ⁴ is Q(x) = x₀² − x₁² − x₂² − x₃². A Lorentz transformation is a linear map L of ℝ⁴ with Q(Lx) = Q(x) for every x.
 
@@ -339,7 +339,7 @@
 
 **Remember:** Identifying a transitive G-space with cosets G/H of a stabilizer H reduces global geometry to H-actions at one point.
 
-*True by definition.* Rank \#2044. MSC 22F30 (Homogeneous spaces), 22E15. arXiv math.DG, math.GR. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#155. MSC 22F30 (Homogeneous spaces), 22E15. arXiv math.DG, math.GR. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A homogeneous space for a group G is a nonempty space X equipped with a transitive G-action. Fixing a basepoint x₀ ∈ X with stabilizer H = {g ∈ G : g·x₀ = x₀} gives the orbit map gH ↦ g·x₀ from G/H onto X.
 
@@ -357,7 +357,7 @@
 
 **Remember:** Making (g, x) ↦ (x, g·x) proper keeps orbits closed and M/G Hausdorff, turning free Lie actions into smooth bundles.
 
-*Rules out counterexamples.* Rank \#5233. MSC 22F05 (General theory of group and pseudogroup actions), 57S15. arXiv math.DG, math.GT. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#931. MSC 22F05 (General theory of group and pseudogroup actions), 57S15. arXiv math.DG, math.GT. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A continuous action of a topological group G on a space M is proper if the map G × M → M × M given by (g, x) ↦ (x, g·x) is proper (preimages of compact sets are compact). An action is free if every point stabilizer is trivial.
 
@@ -375,7 +375,7 @@
 
 **Remember:** Differentiating t ↦ exp(tX)·p sends 𝔤 into vector fields 𝔛(M), turning global group invariance into linear PDEs X<sub>M</sub>(f) = 0.
 
-*True by definition.* Rank \#6715. MSC 22F05 (General theory of group and pseudogroup actions), 22E60, 57S20. arXiv math.DG, math.GR. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#3932. MSC 22F05 (General theory of group and pseudogroup actions), 22E60, 57S20. arXiv math.DG, math.GR. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a smooth action of a Lie group G on a manifold M and X ∈ 𝔤, the fundamental vector field (infinitesimal generator) X<sub>M</sub> at p ∈ M is X<sub>M</sub>(p) = d/dt\|<sub>t=0</sub> (exp(tX)·p).
 
@@ -394,7 +394,7 @@
 
 **Remember:** A decreasing countable symmetric basis U<sub>n+1</sub>² ⊂ U<sub>n</sub> builds a dyadic subadditive gauge, giving a left-invariant metric.
 
-*True by definition.* Rank \#4660. MSC 22A05 (Structure of general topological groups), 54E35. arXiv math.GN, math.GR. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#1128. MSC 22A05 (Structure of general topological groups), 54E35. arXiv math.GN, math.GR. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A metric d on a topological group G is left-invariant if d(gx, gy) = d(x, y) for all g, x, y ∈ G. A group is first-countable if the identity e admits a countable neighbourhood basis.
 
@@ -413,7 +413,7 @@
 
 **Remember:** Requiring ∑ c<sub>i</sub> c̄<sub>j</sub> φ(g<sub>i</sub>⁻¹g<sub>j</sub>) ≥ 0 defines a G-invariant inner product on translates, building a unitary rep at once.
 
-*True by definition.* Rank \#5470. MSC 22A10 (Analysis on general topological groups), 22D10, 43A35. arXiv math.FA, math.RT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8667. MSC 22A10 (Analysis on general topological groups), 22D10, 43A35. arXiv math.FA, math.RT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A complex-valued function φ on a topological group G is positive-definite if ∑<sub>i,j=1</sub><sup>n</sup> c<sub>i</sub> c̄<sub>j</sub> φ(g<sub>i</sub>⁻¹g<sub>j</sub>) ≥ 0 for every finite choice of group elements g<sub>i</sub> ∈ G and scalars c<sub>i</sub> ∈ ℂ.
 
@@ -432,7 +432,7 @@
 
 **Remember:** Defining a projective rep as G → PGL(V) turns scalar phases c(g,h) into a 2-cocycle lifting to a central extension.
 
-*Makes the theorem clean to state or prove.* Rank \#7663. MSC 22A25 (Representations of general topological groups and semigroups), 22E41, 81R05. arXiv math.RT, math-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#2049. MSC 22A25 (Representations of general topological groups and semigroups), 22E41, 81R05. arXiv math.RT, math-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A projective representation of a topological group G on a vector space V (or Hilbert space H) is a continuous homomorphism from G to PGL(V) = GL(V)/F\* (or PU(H) = U(H)/S¹); lifted to operators, it obeys ρ(g)ρ(h) = c(g, h)ρ(gh) for scalars c(g, h).
 
@@ -451,7 +451,7 @@
 
 **Remember:** Defining almost periodicity by precompact orbits of translates in C<sub>b</sub>(G) yields a unique invariant mean on any group.
 
-*True by definition.* Rank \#8535. MSC 22A10 (Analysis on general topological groups), 43A60. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#9642. MSC 22A10 (Analysis on general topological groups), 43A60. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A bounded continuous function f on a topological group G is almost periodic (in von Neumann's sense) if the set of all its left translates {L<sub>g</sub> f : g ∈ G} is relatively compact in the supremum norm on C<sub>b</sub>(G).
 
@@ -469,7 +469,7 @@
 
 **Remember:** Polish completeness lets Baire category put an open ball in A⁻¹A, making Baire homomorphisms continuous.
 
-*True by definition.* Rank \#9467. MSC 22A05 (Structure of general topological groups), 54E52, 54H05. arXiv math.GN, math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#9535. MSC 22A05 (Structure of general topological groups), 54E52, 54H05. arXiv math.GN, math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Polish group is a topological group whose underlying topology is Polish, meaning separable and completely metrizable. A subset has the Baire property if it differs from an open set by a meager set.
 
@@ -488,7 +488,7 @@
 
 **Remember:** Requiring nets to be Cauchy for both left and right uniformities keeps inversion uniformly continuous on the completion.
 
-*Rules out counterexamples.* Rank \#10493. MSC 22A05 (Structure of general topological groups), 54E15. arXiv math.GN, math.GR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#10175. MSC 22A05 (Structure of general topological groups), 54E15. arXiv math.GN, math.GR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** On a topological group G, the two-sided (Raikov) uniformity is the coarsest uniformity finer than both the left uniformity (entourages {(x, y) : x⁻¹y ∈ U}) and the right uniformity (entourages {(x, y) : xy⁻¹ ∈ U}).
 
@@ -507,7 +507,7 @@
 
 **Remember:** In a compact Hausdorff right-topological semigroup, Zorn's lemma finds a minimal closed subsemigroup {p} with p² = p.
 
-*True by definition.* Rank \#12349. MSC 22A15 (Structure of topological semigroups), 54H15. arXiv math.GN, math.DS. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#12157. MSC 22A15 (Structure of topological semigroups), 54H15. arXiv math.GN, math.DS. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A compact right-topological semigroup is a nonempty compact Hausdorff space S with an associative multiplication such that x ↦ xs is continuous for every fixed s ∈ S.
 
@@ -526,7 +526,7 @@
 
 **Remember:** Pushing product measures forward along multiplication turns Radon measures on a compact semigroup into a convolution algebra.
 
-*True by definition.* Rank \#12385. MSC 22A20 (Analysis on topological semigroups), 43A10, 60B15. arXiv math.FA, math.PR. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2406. MSC 22A20 (Analysis on topological semigroups), 43A10, 60B15. arXiv math.FA, math.PR. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** On a compact Hausdorff topological semigroup S, the convolution μ \* ν of two finite Radon measures is the pushforward of the product measure μ × ν under multiplication (x, y) ↦ xy, so ∫ f d(μ \* ν) = ∬ f(xy) dμ(x) dν(y).
 
@@ -545,7 +545,7 @@
 
 **Remember:** Measuring closeness by x⁻¹y ∈ U lets any homomorphism continuous at one point transfer uniformity globally.
 
-*True by definition.* Rank \#13086. MSC 22A05 (Structure of general topological groups), 54E15, 54H11. arXiv math.GN, math.GR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2720. MSC 22A05 (Structure of general topological groups), 54E15, 54H11. arXiv math.GN, math.GR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The left uniformity on a topological group G calls x and y close when x⁻¹y lies in a small identity neighbourhood U. Its members are the subsets of G² containing {(x,y) ∣ x⁻¹y ∈ U} for some U.
 
@@ -561,7 +561,7 @@
 
 **Remember:** Making every source fibre of a Lie groupoid simply connected eliminates monodromy, integrating algebroid morphisms.
 
-*Rules out counterexamples.* Rank \#13243. MSC 22A22 (Topological groupoids (including differentiable and Lie groupoids)), 58H05. arXiv math.DG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Rules out counterexamples.* Rank \#10650. MSC 22A22 (Topological groupoids (including differentiable and Lie groupoids)), 58H05. arXiv math.DG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Lie groupoid is source-simply-connected when every source fibre, the set of arrows that start at one point, is connected and simply connected.
 
@@ -579,7 +579,7 @@
 
 **Remember:** Pairing Haar measure on G with its dual Haar measure on Ĝ makes f ↦ f̂ a unitary isomorphism L²(G) → L²(Ĝ).
 
-*True by definition.* Rank \#1784. MSC 22B05 (General properties and structure of LCA groups), 43A25. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#3204. MSC 22B05 (General properties and structure of LCA groups), 43A25. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For f ∈ L¹(G) on a locally compact abelian group G with Haar measure μ, the Fourier transform is f̂(χ) = ∫<sub>G</sub> f(x) χ̄(x) dμ(x) for χ ∈ Ĝ, and the dual Haar measure μ̂ on Ĝ is normalized to satisfy Fourier inversion.
 
@@ -598,7 +598,7 @@
 
 **Remember:** Integrating a function over a closed subgroup H projects it onto G/H, whose Fourier coefficients live on the annihilator H⊥.
 
-*True by definition.* Rank \#3166. MSC 22B05 (General properties and structure of LCA groups), 43A25, 11F72. arXiv math.CA, math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#4462. MSC 22B05 (General properties and structure of LCA groups), 43A25, 11F72. arXiv math.CA, math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a closed subgroup H of a locally compact abelian group G (such as a lattice Λ ⊂ ℝⁿ), the periodization of f ∈ L¹(G) is F(x + H) = ∫<sub>H</sub> f(x + h) dμ<sub>H</sub>(h), a function on the quotient G/H.
 
@@ -617,7 +617,7 @@
 
 **Remember:** Since Ĝ is the maximal ideal space of L¹(G), translates of f span L¹(G) iff f̂ never vanishes on Ĝ.
 
-*True by definition.* Rank \#4139. MSC 22B10 (Structure of group algebras of LCA groups), 43A45, 40E05. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#4489. MSC 22B10 (Structure of group algebras of LCA groups), 43A45, 40E05. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For f ∈ L¹(G) on an LCA group G, its Fourier transform f̂(χ) = ∫ f(x) χ̄(x) dx is a continuous function on Ĝ vanishing at infinity; its zero set Z(f) = {χ ∈ Ĝ : f̂(χ) = 0} is the hull of the closed ideal generated by f.
 
@@ -636,7 +636,7 @@
 
 **Remember:** Defining H⊥ = {χ ∈ Ĝ : χ(H) = 1} identifies (G/H)̂ ≅ H⊥ and Ĥ ≅ Ĝ/H⊥, making Pontryagin duality exact.
 
-*True by definition.* Rank \#5535. MSC 22B05 (General properties and structure of LCA groups), 43A40. arXiv math.GR, math.CA. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#2836. MSC 22B05 (General properties and structure of LCA groups), 43A40. arXiv math.GR, math.CA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** For a closed subgroup H of a locally compact abelian group G, the annihilator H⊥ is the closed subgroup of the Pontryagin dual Ĝ consisting of all continuous characters χ : G → S¹ that equal 1 on H.
 
@@ -655,7 +655,7 @@
 
 **Remember:** Requiring one compact generating set reduces any LCA group to ℝᵃ × ℤᵇ × K with K compact abelian.
 
-*True by definition.* Rank \#7738. MSC 22B05 (General properties and structure of LCA groups). arXiv math.GR, math.GN. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#9672. MSC 22B05 (General properties and structure of LCA groups). arXiv math.GR, math.GN. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A topological group G is compactly generated if it is algebraically generated by some compact subset C ⊂ G.
 
@@ -674,7 +674,7 @@
 
 **Remember:** Multiplying L¹(G) by Haar convolution makes Fourier evaluation f ↦ ∫ f(x)χ̄(x) dx match every character of L¹(G).
 
-*Makes the theorem clean to state or prove.* Rank \#8597. MSC 22B10 (Structure of group algebras of LCA groups), 43A20, 46J05. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#9129. MSC 22B10 (Structure of group algebras of LCA groups), 43A20, 46J05. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The group algebra L¹(G) of a locally compact abelian group G is the Banach space of Haar-integrable functions equipped with convolution (f ∗ h)(x) = ∫ f(y)h(x − y) dy as commutative multiplication.
 
@@ -693,7 +693,7 @@
 
 **Remember:** Every LCA group splits as ℝⁿ × G₀ where G₀ has a compact open subgroup, separating Euclidean from compact-discrete parts.
 
-*True by definition.* Rank \#8666. MSC 22B05 (General properties and structure of LCA groups). arXiv math.GR, math.GN. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#2529. MSC 22B05 (General properties and structure of LCA groups). arXiv math.GR, math.GN. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A compact open subgroup K of a locally compact abelian group G₀ is a subgroup that is both compact and open, so G₀/K is discrete while K is compact.
 
@@ -712,7 +712,7 @@
 
 **Remember:** Convolving all finite complex Radon measures embeds L¹(G) as a closed ideal inside a unital Banach algebra with unit δ<sub>e</sub>.
 
-*True by definition.* Rank \#9844. MSC 22B10 (Structure of group algebras of LCA groups), 43A10. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#1379. MSC 22B10 (Structure of group algebras of LCA groups), 43A10. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The measure algebra M(G) of an LCA group G is the Banach space of finite complex regular Borel (Radon) measures with total variation norm and convolution (μ \* ν)(E) = ∬ 1<sub>E</sub>(x + y) dμ(x) dν(y).
 
@@ -731,7 +731,7 @@
 
 **Remember:** When G is compact, compact-open convergence on Ĝ is uniform convergence on G, isolating the trivial character.
 
-*True by definition.* Rank \#11815. MSC 22B05 (General properties and structure of LCA groups), 43A40. arXiv math.GR, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#3430. MSC 22B05 (General properties and structure of LCA groups), 43A40. arXiv math.GR, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The Pontryagin dual Ĝ of a locally compact abelian group G carries the topology of uniform convergence on compact subsets of G: a basic neighbourhood of 1 in Ĝ asks \|χ(x) − 1\| &lt; ε on a compact set K ⊆ G.
 
@@ -749,7 +749,7 @@
 
 **Remember:** Functions g ↦ ℓ(π(g)v) close under products via tensor products, so Stone–Weierstrass makes them dense in C(G).
 
-*Makes the theorem clean to state or prove.* Rank \#958. MSC 22C05 (Compact groups). arXiv math.RT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#812. MSC 22C05 (Compact groups). arXiv math.RT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Let π be a finite-dimensional continuous complex representation of a group on V. A matrix coefficient of π is a function g ↦ ℓ(π(g)v), for v in V and a linear functional ℓ on V.
 
@@ -765,7 +765,7 @@
 
 **Remember:** Haar-averaging intertwiners makes irreducible matrix coefficients orthogonal in L²(G), splitting L²(G) = ⨁ V\_π ⊗ V\_π\*.
 
-*True by definition.* Rank \#2709. MSC 22C05 (Compact groups), 43A77. arXiv math.RT, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#2919. MSC 22C05 (Compact groups), 43A77. arXiv math.RT, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For an irreducible unitary representation π of a compact group G of dimension d\_π with orthonormal basis {e<sub>i</sub>}, its matrix coefficients are the functions π<sub>ij</sub>(g) = ⟨π(g)e<sub>j</sub>, e<sub>i</sub>⟩.
 
@@ -784,7 +784,7 @@
 
 **Remember:** Quotienting the normalizer N(T) by the maximal torus T makes each conjugacy class meet T in a single Weyl orbit.
 
-*Makes the theorem clean to state or prove.* Rank \#6956. MSC 22C05 (Compact groups). arXiv math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#2915. MSC 22C05 (Compact groups). arXiv math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Fix a maximal torus T in a compact connected Lie group G, a maximal subgroup isomorphic to a product of circles. The Weyl group is the group of elements whose conjugation maps T to itself, divided by T, and it acts on T by conjugation.
 
@@ -802,7 +802,7 @@
 
 **Remember:** Defining the Weyl group as N(T)/T makes conjugation by n ∈ N(T) carry each weight space isomorphically onto another.
 
-*True by definition. Confidence: medium.* Rank \#8745. MSC 22C05 (Compact groups), 17B10. arXiv math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition. Confidence: medium.* Rank \#1111. MSC 22C05 (Compact groups), 17B10. arXiv math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let T be a maximal torus of a compact connected Lie group G, a maximal subgroup isomorphic to a product of circles. The normalizer N(T) is the set of elements n of G with nTn⁻¹ = T. The Weyl group is the quotient N(T)/T.
 
@@ -820,7 +820,7 @@
 
 **Remember:** Asking λ(H) ∈ ℤ whenever exp(2πH) = 1 picks out exactly the weights that integrate to characters of the compact torus.
 
-*Makes the theorem clean to state or prove.* Rank \#8809. MSC 22C05 (Compact groups), 17B10. arXiv math.RT. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#10097. MSC 22C05 (Compact groups), 17B10. arXiv math.RT. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Let T be a maximal torus of a connected compact Lie group K, with Lie algebra 𝔱. A real linear functional λ on 𝔱 is analytically integral if λ(H) ∈ ℤ whenever exp(2πH) = 1, so that λ comes from a character of T. Lie algebra integrality only requires 2⟨λ,α⟩/⟨α,α⟩ ∈ ℤ for every root α.
 
@@ -838,7 +838,7 @@
 
 **Remember:** Inverse limits of finite groups have arbitrarily small open kernels, so continuous matrix reps factor finitely.
 
-*True by definition.* Rank \#9905. MSC 22C05 (Compact groups). arXiv math.RT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#4216. MSC 22C05 (Compact groups). arXiv math.RT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A profinite group is a topological group isomorphic to an inverse limit of finite discrete groups.
 
@@ -856,7 +856,7 @@
 
 **Remember:** Pushing compact Haar probability along the orbit map g ↦ gx gives the unique invariant regular probability measure.
 
-*True by definition.* Rank \#10553. MSC 22C05 (Compact groups). arXiv math.GR. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#8929. MSC 22C05 (Compact groups). arXiv math.GR. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Let a compact Hausdorff group G act continuously and transitively on a compact Hausdorff space X, and fix a point x. The orbit measure of a Borel set B is the Haar probability of the set of group elements g with gx ∈ B.
 
@@ -874,7 +874,7 @@
 
 **Remember:** Averaging π(hgh⁻¹) over compact G yields a scalar χ(g)/dim π by Schur's lemma, lifting Peter–Weyl to characters.
 
-*True by definition. Confidence: medium.* Rank \#12417. MSC 22C05 (Compact groups). arXiv math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition. Confidence: medium.* Rank \#5427. MSC 22C05 (Compact groups). arXiv math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let G be a compact Hausdorff group with Haar probability measure dh. The conjugation average of a continuous function f on G is the class function Af(g) = ∫ f(hgh⁻¹) dh. A matrix coefficient of a unitary representation π is a function g ↦ ⟨π(g)v,w⟩ for vectors v and w.
 
@@ -890,7 +890,7 @@
 
 **Remember:** Compact Hausdorff spaces have one uniformity, so matching left and right shifts yields conjugation-invariant hoods.
 
-*True by definition.* Rank \#13183. MSC 22C05 (Compact groups), 54E15. arXiv math.GN, math.GR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#2752. MSC 22C05 (Compact groups), 54E15. arXiv math.GN, math.GR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** In a topological group G, the left uniformity consists of the relations that contain {(x,y) ∈ G² ∣ x⁻¹y ∈ U} for some identity neighbourhood U. The right uniformity uses xy⁻¹ ∈ U instead.
 
@@ -906,7 +906,7 @@
 
 **Remember:** Forbidding nontrivial subgroups in one identity hood kills Gleason–Yamabe compact kernels, forcing G to be Lie.
 
-*True by definition.* Rank \#1469. MSC 22D05 (General properties and structure of locally compact groups), 22E15. arXiv math.GR, math.GN. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#2395. MSC 22D05 (General properties and structure of locally compact groups), 22E15. arXiv math.GR, math.GN. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A topological group has no small subgroups if some identity neighbourhood contains only one subgroup, the trivial subgroup.
 
@@ -926,7 +926,7 @@
 
 **Remember:** A left-invariant positive mean on L<sup>∞</sup>(G) forbids Banach–Tarski paradoxes and yields Day fixed points.
 
-*True by definition.* Rank \#1834. MSC 22D05 (General properties and structure of locally compact groups), 43A07. arXiv math.GR, math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#469. MSC 22D05 (General properties and structure of locally compact groups), 43A07. arXiv math.GR, math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A locally compact Hausdorff group G is amenable if L<sup>∞</sup>(G) admits a left-invariant mean: a positive linear functional m with m(1) = 1 and m(g·f) = m(f) for all g ∈ G.
 
@@ -945,7 +945,7 @@
 
 **Remember:** Pairing a unitary rep of N ⋊ H with a covariant spectral measure on N̂ reduces irreps to orbits and little groups.
 
-*Makes the theorem clean to state or prove.* Rank \#1882. MSC 22D30 (Induced representations for locally compact groups), 22E43, 81R05. arXiv math.RT, math-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#4047. MSC 22D30 (Induced representations for locally compact groups), 22E43, 81R05. arXiv math.RT, math-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Let G = N ⋊ H be a semidirect product with N abelian. The group H acts on the characters of N, the continuous homomorphisms from N to the unit circle. The little group H<sub>χ</sub> of a character χ is the subgroup of H that fixes χ. A system of imprimitivity for a unitary representation U of G is a projection-valued measure P on the characters with U(h)P(E)U(h)\* = P(h·E) for h in H.
 
@@ -964,7 +964,7 @@
 
 **Remember:** Integrating U into π<sub>U</sub>(f) = ∫ f(g) U(g) dμ(g) turns unitary group reps bijectively into nondegenerate L¹(G) \*-reps.
 
-*True by definition.* Rank \#3216. MSC 22D20 (Representations of group algebras), 22D10, 43A65. arXiv math.RT, math.FA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#4951. MSC 22D20 (Representations of group algebras), 22D10, 43A65. arXiv math.RT, math.FA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The integrated form of a strongly continuous unitary representation U : G → U(H) is the operator representation π<sub>U</sub>(f) = ∫<sub>G</sub> f(g) U(g) dμ(g) of L¹(G). A \*-representation π of L¹(G) is nondegenerate if {π(f)ξ : f ∈ L¹(G), ξ ∈ H} spans a dense subspace of H.
 
@@ -983,7 +983,7 @@
 
 **Remember:** Extreme normalized positive-definite functions separate points via Krein–Milman, giving separating irreducible unitary reps.
 
-*True by definition.* Rank \#4198. MSC 22D10 (Unitary representations of locally compact groups), 43A65. arXiv math.RT, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#7886. MSC 22D10 (Unitary representations of locally compact groups), 43A65. arXiv math.RT, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A unitary representation ρ : G → U(H) is irreducible if H has no nontrivial closed invariant subspace; a family of representations separates points of G if for every g ≠ h some ρ satisfies ρ(g) ≠ ρ(h).
 
@@ -1002,7 +1002,7 @@
 
 **Remember:** In a totally disconnected locally compact group, compact open sets near e shrink to compact open subgroups at every scale.
 
-*True by definition.* Rank \#4730. MSC 22D05 (General properties and structure of locally compact groups), 20E18. arXiv math.GR, math.GN. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#4195. MSC 22D05 (General properties and structure of locally compact groups), 20E18. arXiv math.GR, math.GN. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A topological group is totally disconnected if its connected components are single points. A compact open subgroup is a subgroup that is simultaneously compact and open (hence profinite).
 
@@ -1021,7 +1021,7 @@
 
 **Remember:** Recovering G as tensor automorphisms of the forgetful functor on Rep(G) extends Pontryagin duality to compact groups.
 
-*Makes the theorem clean to state or prove.* Rank \#4793. MSC 22D35 (Duality theorems for locally compact groups), 22C05, 18M05. arXiv math.RT, math.CT. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#6279. MSC 22D35 (Duality theorems for locally compact groups), 22C05, 18M05. arXiv math.RT, math.CT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** For a compact group G, let Rep(G) be the tensor category of finite-dimensional continuous unitary representations with forgetful functor F : Rep(G) → Vect. A tensor automorphism of F assigns to each representation π a linear map α\_π on V\_π commuting with intertwiners and satisfying α<sub>π⊗σ</sub> = α\_π ⊗ α\_σ.
 
@@ -1040,7 +1040,7 @@
 
 **Remember:** Infinite nontrivial conjugacy classes force central L(G) coefficients to vanish off e, making L(G) a II₁ factor.
 
-*True by definition.* Rank \#5607. MSC 22D25 (C<sup>\*-algebras</sup> and W<sup>\*-algebras</sup> in relation to group representations), 46L10. arXiv math.OA, math.GR. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#8123. MSC 22D25 (C<sup>\*-algebras</sup> and W<sup>\*-algebras</sup> in relation to group representations), 46L10. arXiv math.OA, math.GR. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A discrete group G has the infinite conjugacy class (ICC) property if the conjugacy class {hgh⁻¹ : h ∈ G} of every element g ≠ e is infinite. The group von Neumann algebra L(G) is the weak-operator closure of the left regular representation on ℓ²(G).
 
@@ -1059,7 +1059,7 @@
 
 **Remember:** Norming ℂ\[G\] by sup\_π ‖π(x)‖ over all unitary reps makes every unitary representation extend continuously to C\*(G).
 
-*True by definition.* Rank \#6274. MSC 22D25 (C<sup>\*-algebras</sup> and W<sup>\*-algebras</sup> in relation to group representations), 46L05. arXiv math.OA. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#10314. MSC 22D25 (C<sup>\*-algebras</sup> and W<sup>\*-algebras</sup> in relation to group representations), 46L05. arXiv math.OA. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The full group C\*-algebra C\*(G) of a discrete group G is the completion of the complex group algebra ℂ\[G\] in a norm. The norm of x is the supremum of ‖π(x)‖ over all unitary representations π of G, extended linearly to ℂ\[G\].
 
@@ -1075,7 +1075,7 @@
 
 **Remember:** A Kazhdan pair (Q, ε) with finite Q gives ⟨Q⟩-fixed vectors a G-invariant limit in ℓ²(G/⟨Q⟩), forcing finite index.
 
-*True by definition.* Rank \#6342. MSC 22D55 (Kazhdan's property (T), the Haagerup property, and generalizations), 20F05. arXiv math.GR, math.RT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#5867. MSC 22D55 (Kazhdan's property (T), the Haagerup property, and generalizations), 20F05. arXiv math.GR, math.RT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A countable discrete group G has property (T) if it has a Kazhdan pair (Q, ε): a finite set Q ⊂ G and a number ε &gt; 0 such that every unitary representation with a unit vector moved by less than ε by each element of Q has a nonzero invariant vector.
 
@@ -1094,7 +1094,7 @@
 
 **Remember:** Defining f\*(s) = Δ(s⁻¹) f̄(s⁻¹) compensates for Haar inversion so L¹(G) becomes an isometric involutive Banach algebra.
 
-*True by definition.* Rank \#7028. MSC 22D15 (Group algebras of locally compact groups), 43A20. arXiv math.FA, math.RT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#10415. MSC 22D15 (Group algebras of locally compact groups), 43A20. arXiv math.FA, math.RT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** On a locally compact group G with left Haar measure μ and modular function Δ, the involution on L¹(G) is defined by f\*(s) = Δ(s⁻¹) f̄(s⁻¹), paired with convolution (f \* g)(x) = ∫ f(y) g(y⁻¹x) dμ(y).
 
@@ -1113,7 +1113,7 @@
 
 **Remember:** Integrating measurable Hilbert spaces H(x) over Plancherel measure decomposes L²(G) even when no irreps sit inside.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#7095. MSC 22D10 (Unitary representations of locally compact groups), 43A30, 46C05. arXiv math.RT, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#3233. MSC 22D10 (Unitary representations of locally compact groups), 43A30, 46C05. arXiv math.RT, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A direct integral glues Hilbert spaces H(x), one for each point x of a measure space (X, μ) and varying measurably with x. Its vectors are the measurable choices s(x) ∈ H(x) with ∫ ‖s(x)‖² dμ(x) finite, where choices that agree almost everywhere are equal. The inner product of s and t is ∫ ⟨s(x), t(x)⟩ dμ(x).
 
@@ -1131,7 +1131,7 @@
 
 **Remember:** Property FH fixes a point x in a proper Hilbert action, so every g maps {x} to {x} and properness forces compactness.
 
-*True by definition.* Rank \#7162. MSC 22D55 (Kazhdan's property (T), the Haagerup property, and generalizations). arXiv math.GR, math.RT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#9117. MSC 22D55 (Kazhdan's property (T), the Haagerup property, and generalizations). arXiv math.GR, math.RT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A locally compact group has the Haagerup property (a-T-menability) if it has a proper continuous affine isometric action on a Hilbert space: for every bounded set B, the elements g with gB meeting B form a relatively compact set. It has property FH if every continuous affine isometric action on a real Hilbert space has a fixed point.
 
@@ -1150,7 +1150,7 @@
 
 **Remember:** Asking g ↦ π(g)v to be continuous for each vector v—not in operator norm—makes left translation on L²(G) continuous.
 
-*Makes the theorem clean to state or prove.* Rank \#8867. MSC 22D10 (Unitary representations of locally compact groups), 22D05. arXiv math.RT, math.FA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#9065. MSC 22D10 (Unitary representations of locally compact groups), 22D05. arXiv math.RT, math.FA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A unitary representation of a group G is a strongly continuous homomorphism π from G into the unitary operators on a Hilbert space. Strongly continuous means that g ↦ π(g)v is norm-continuous for each fixed vector v. Uniform continuity over all unit vectors is not required.
 
@@ -1166,7 +1166,7 @@
 
 **Remember:** Defining closure in Ĝ by compact-uniform limits of matrix coefficients matches the hull-kernel topology of C\*(G).
 
-*True by definition.* Rank \#8926. MSC 22D20 (Representations of group algebras), 22D25, 46L05. arXiv math.RT, math.OA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#10408. MSC 22D20 (Representations of group algebras), 22D25, 46L05. arXiv math.RT, math.OA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A unitary representation π of a locally compact group G is weakly contained in a set S of representations if every positive-definite function ⟨π(·)ξ, ξ⟩ is a uniform limit on compact sets of finite sums of functions ⟨σ(·)η, η⟩ with σ ∈ S. This closure operation defines the Fell topology on the unitary dual Ĝ.
 
@@ -1185,7 +1185,7 @@
 
 **Remember:** A finite G-invariant measure on G/Γ pushes log Δ to a translation-invariant probability on ℝ, forcing Δ ≡ 1.
 
-*Rules out counterexamples.* Rank \#9962. MSC 22D05 (General properties and structure of locally compact groups). arXiv math.GR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#9056. MSC 22D05 (General properties and structure of locally compact groups). arXiv math.GR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A lattice in a locally compact Hausdorff group G is a discrete subgroup Γ such that G/Γ admits a nonzero finite G-invariant Radon measure.
 
@@ -1201,7 +1201,7 @@
 
 **Remember:** Completing C<sub>c</sub>(G) in the left-regular norm on L²(G) gives C\*<sub>r</sub>(G), which equals the full C\*(G) iff G is amenable.
 
-*Makes the theorem clean to state or prove.* Rank \#10013. MSC 22D25 (C<sup>\*-algebras</sup> and W<sup>\*-algebras</sup> in relation to group representations), 46L05. arXiv math.OA, math.GR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#11871. MSC 22D25 (C<sup>\*-algebras</sup> and W<sup>\*-algebras</sup> in relation to group representations), 46L05. arXiv math.OA, math.GR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The reduced group C\*-algebra C\*<sub>r</sub>(G) of a locally compact group G is the norm closure of C<sub>c</sub>(G) acting by convolution operators on L²(G) via the left regular representation λ.
 
@@ -1220,7 +1220,7 @@
 
 **Remember:** An anti-involution preserving every double coset KgK fixes bi-K-invariant functions while reversing convolution.
 
-*True by definition.* Rank \#11027. MSC 22D15 (Group algebras of locally compact groups), 43A90. arXiv math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8035. MSC 22D15 (Group algebras of locally compact groups), 43A90. arXiv math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let K be a closed subgroup of a compact Hausdorff group G. The pair (G, K) is a Gelfand pair if convolution commutes on the continuous complex functions that are constant on each double coset KgK. Here (f ∗ h)(x) = ∫ f(y)h(y⁻¹x) dy for the Haar probability measure dy.
 
@@ -1236,7 +1236,7 @@
 
 **Remember:** Compact open subgroups map into the subgroup-free ball of GL<sub>n</sub>(ℂ), making every kernel open and rep smooth.
 
-*True by definition. Confidence: medium.* Rank \#11074. MSC 22D12 (Other representations of locally compact groups). arXiv math.RT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition. Confidence: medium.* Rank \#11631. MSC 22D12 (Other representations of locally compact groups). arXiv math.RT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A locally profinite group is a Hausdorff topological group in which every identity neighbourhood contains a compact open subgroup. A representation is smooth if every vector has an open stabilizer.
 
@@ -1252,7 +1252,7 @@
 
 **Remember:** If y<sub>n</sub> x y<sub>n</sub>⁻¹ → e in a unitary rep and π(y<sub>n</sub>)v = v, unitarity keeps ‖π(x)v − v‖ = ‖π(y<sub>n</sub> x y<sub>n</sub>⁻¹)v − v‖ → 0.
 
-*True by definition.* Rank \#11862. MSC 22D40 (Ergodic theory on groups), 22D10, 37A15. arXiv math.DS, math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#11303. MSC 22D40 (Ergodic theory on groups), 22D10, 37A15. arXiv math.DS, math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a subgroup H of a topological group G, the contracting (horospherical) set consists of elements x ∈ G such that y<sub>n</sub> x y<sub>n</sub>⁻¹ → e for some net (y<sub>n</sub>) in H.
 
@@ -1271,7 +1271,7 @@
 
 **Remember:** Finite-dimensional K-fixed spaces for all compact open K force every smoothed operator π(f) to have finite rank.
 
-*Rules out counterexamples.* Rank \#12113. MSC 22D12 (Other representations of locally compact groups). arXiv math.RT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#9356. MSC 22D12 (Other representations of locally compact groups). arXiv math.RT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let G be a totally disconnected locally compact Hausdorff group. A complex representation is smooth if every vector has an open stabilizer. It is admissible if the vectors fixed by each compact open subgroup form a finite-dimensional space.
 
@@ -1287,7 +1287,7 @@
 
 **Remember:** Defining the line bundle G ×<sub>H</sub> ℂ via (gh, z) \~ (g, χ(h)z) matches smooth sections to maps f(gh) = χ(h)⁻¹f(g).
 
-*True by definition.* Rank \#12447. MSC 22D30 (Induced representations for locally compact groups). arXiv math.RT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#11401. MSC 22D30 (Induced representations for locally compact groups). arXiv math.RT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Let χ be a smooth homomorphism from a closed subgroup H of a Lie group G to the nonzero complex numbers. The line bundle of χ over G/H consists of the pairs (g, z) in G × ℂ, with (gh, z) identified with (g, χ(h)z). A section chooses, for each coset gH, one class \[g, z\].
 
@@ -1303,7 +1303,7 @@
 
 **Remember:** Factoring all maps to compact groups through bG lets G/N inherit b(G/N) = bG / cl(i(N)) by universality alone.
 
-*True by definition.* Rank \#13100. MSC 22D05 (General properties and structure of locally compact groups). arXiv math.GR. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#9045. MSC 22D05 (General properties and structure of locally compact groups). arXiv math.GR. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The Bohr compactification of G consists of a compact Hausdorff group bG and a continuous homomorphism i from G with dense image in bG. Every continuous homomorphism f from G to a compact Hausdorff group factors uniquely as f = h ∘ i through a continuous homomorphism h.
 
@@ -1321,7 +1321,7 @@
 
 **Remember:** Topologizing all closed subgroups inside closed subsets of G ∪ {∞} keeps subgroup limits closed, giving compactness.
 
-*Rules out counterexamples.* Rank \#13112. MSC 22D05 (General properties and structure of locally compact groups). arXiv math.GR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#12076. MSC 22D05 (General properties and structure of locally compact groups). arXiv math.GR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The Chabauty space of a locally compact Hausdorff group G is the set of all its closed subgroups, discrete or not. Represent each H by the compact set H ∪ {∞} in the one-point compactification. Use the topology in which basic conditions ask a set to meet given open sets and miss given closed sets.
 
@@ -1340,7 +1340,7 @@
 
 **Remember:** Contracting every loop removes path monodromy, making G ↦ Lie(G) an equivalence on simply connected Lie groups.
 
-*Rules out counterexamples.* Rank \#792. MSC 22E15 (General properties and structure of real Lie groups), 22E60. arXiv math.GR, math.DG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Rules out counterexamples.* Rank \#377. MSC 22E15 (General properties and structure of real Lie groups), 22E60. arXiv math.GR, math.DG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Lie group is simply connected if it is connected and every loop in it contracts to a point.
 
@@ -1359,7 +1359,7 @@
 
 **Remember:** Shifting weights by ρ expresses χ\_λ as a ratio of alternating sums whose limit at the identity factors into dim V(λ).
 
-*Makes the theorem clean to state or prove.* Rank \#1198. MSC 22E46 (Semisimple Lie groups and their representations), 17B10. arXiv math.RT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#582. MSC 22E46 (Semisimple Lie groups and their representations), 17B10. arXiv math.RT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The character of a representation V of the unitary group U(n) sends g to the trace of g on V; its values at the diagonal matrices t, with entries t₁, …, tₙ, determine it. The irreducible representations V(λ) are indexed by their highest weights, integers λ₁ ≥ ⋯ ≥ λₙ. The Weyl character formula says that the character of V(λ) at t is a quotient of two n × n determinants, with (j, k) entry tⱼ<sup>λₖ+n−k</sup> above and tⱼ<sup>n−k</sup> below. For a compact connected Lie group it is the sum of sgn(w) e<sup>w(λ+ρ)</sup> over the Weyl group divided by the sum of sgn(w) e<sup>wρ</sup>, with ρ half the sum of the positive roots.
 
@@ -1378,7 +1378,7 @@
 
 **Remember:** The Jacobian D(t) = det(1 − Ad t)\|<sub>𝔤/𝔱</sub> = ∏\|t<sub>j</sub> − t<sub>k</sub>\|² turns class integrals on U(n) into torus integrals.
 
-*True by definition. Confidence: medium.* Rank \#1933. MSC 22E30 (Analysis on real and complex Lie groups), 28C10, 60B20. arXiv math.RT, math.PR. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition. Confidence: medium.* Rank \#4130. MSC 22E30 (Analysis on real and complex Lie groups), 28C10, 60B20. arXiv math.RT, math.PR. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Let G be a compact connected Lie group and T a maximal torus, each with its invariant measure of total mass 1. For the unitary group U(n), T is the group of diagonal matrices t with entries t₁, …, tₙ on the unit circle. Every element of G is conjugate to an element of T. The Weyl discriminant D(t) is the determinant of 1 − Ad(t) on the tangent space of G at 1 modulo that of T, where Ad(t) is conjugation by t. It is the Jacobian of the map (gT, t) ↦ gtg⁻¹ from (G/T) × T to G. For U(n), D(t) is the product of \|tⱼ − tₖ\|² over j &lt; k.
 
@@ -1397,7 +1397,7 @@
 
 **Remember:** Writing log(e<sup>X</sup> e<sup>Y</sup>) = X + Y + ½\[X,Y\] + ⋯ purely in iterated brackets shows Lie(G) determines G locally.
 
-*Makes the theorem clean to state or prove.* Rank \#2245. MSC 22E05 (Local Lie groups), 22E60, 20F40. arXiv math.GR, math.DG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#1825. MSC 22E05 (Local Lie groups), 22E60, 20F40. arXiv math.GR, math.DG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Baker–Campbell–Hausdorff series B(X, Y) = X + Y + ½\[X, Y\] + (1/12)\[X, \[X, Y\]\] + (1/12)\[Y, \[Y, X\]\] + ⋯ is the universal Lie-bracket expansion solving exp(X)exp(Y) = exp(B(X, Y)) for small X, Y ∈ 𝔤.
 
@@ -1416,7 +1416,7 @@
 
 **Remember:** Imposing the Weyl relation U(a)V(b) = e<sup>iℏa·b</sup>V(b)U(a) pins down the irreducible Heisenberg rep uniquely up to equivalence.
 
-*True by definition.* Rank \#2311. MSC 22E27 (Representations of nilpotent and solvable Lie groups (special orbital integrals, non-type I representations, etc.)), 81R05. arXiv math.RT, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4156. MSC 22E27 (Representations of nilpotent and solvable Lie groups (special orbital integrals, non-type I representations, etc.)), 81R05. arXiv math.RT, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In the real Heisenberg group H<sub>2n+1</sub>, the central elements commute with everything and satisfy the exponentiated canonical commutation (Weyl) relations U(a)V(b) = e<sup>iℏ a·b</sup> V(b)U(a) in a unitary representation with central character e<sup>iℏ z</sup>.
 
@@ -1435,7 +1435,7 @@
 
 **Remember:** Splitting 𝔤 = 𝔨 ⊕ 𝔭 by a Cartan involution makes (k, X) ↦ k exp(X) a global diffeomorphism K × 𝔭 → G.
 
-*True by definition.* Rank \#2774. MSC 22E15 (General properties and structure of real Lie groups), 22E46. arXiv math.DG, math.RT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1647. MSC 22E15 (General properties and structure of real Lie groups), 22E46. arXiv math.DG, math.RT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A Cartan involution θ of a real semisimple Lie algebra 𝔤 is an involution whose symmetric bilinear form B\_θ(X, Y) = −B(X, θY) (built from the Killing form B) is positive definite, splitting 𝔤 = 𝔨 ⊕ 𝔭 into +1 and −1 eigenspaces.
 
@@ -1454,7 +1454,7 @@
 
 **Remember:** Factoring connected semisimple G diffeomorphically as K × A × N contracts A and N, reducing G's topology to K.
 
-*Makes the theorem clean to state or prove.* Rank \#2837. MSC 22E15 (General properties and structure of real Lie groups), 22E46. arXiv math.RT, math.DG. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#3789. MSC 22E15 (General properties and structure of real Lie groups), 22E46. arXiv math.RT, math.DG. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** An Iwasawa decomposition of a connected semisimple Lie group G factors G = KAN, where K is a maximal compact subgroup (when Z(G) is finite), A ≅ ℝ<sup>r</sup> is an abelian vector subgroup, and N is a simply connected nilpotent subgroup (generalizing QR factorization of GL<sub>n</sub>(ℝ)).
 
@@ -1473,7 +1473,7 @@
 
 **Remember:** Pulling tangents to T<sub>e</sub> G via ω<sub>g</sub> = d(L<sub>g⁻¹</sub>) turns the Lie bracket into the flatness equation dω + ½\[ω, ω\] = 0.
 
-*True by definition.* Rank \#3267. MSC 22E15 (General properties and structure of real Lie groups), 22E60, 53C05. arXiv math.DG, math.GR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2714. MSC 22E15 (General properties and structure of real Lie groups), 22E60, 53C05. arXiv math.DG, math.GR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The left Maurer–Cartan form of a Lie group G is the 𝔤-valued 1-form ω on G defined by ω<sub>g</sub>(v) = d(L<sub>g⁻¹</sub>)<sub>g</sub>(v) ∈ T<sub>e</sub> G = 𝔤 (for matrix groups, ω = g⁻¹ dg).
 
@@ -1491,7 +1491,7 @@
 
 **Remember:** A compact real form K inside complex reductive G\_ℂ lets Haar averaging on K split every holomorphic rep of G\_ℂ.
 
-*True by definition.* Rank \#3326. MSC 22E10 (General properties and structure of complex Lie groups), 22E46. arXiv math.RT, math.GR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7267. MSC 22E10 (General properties and structure of complex Lie groups), 22E46. arXiv math.RT, math.GR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A compact real form of a complex Lie group G is a compact real Lie subgroup K whose Lie algebra 𝔨 satisfies 𝔤 = 𝔨 ⊕ i𝔨 (for example, SU(n) inside SL(n, ℂ)).
 
@@ -1510,7 +1510,7 @@
 
 **Remember:** Pairing orbit tangents by ω\_ξ(X♯, Y♯) = ξ(\[X, Y\]) kills the stabilizer and turns the Jacobi identity into dω = 0.
 
-*Makes the theorem clean to state or prove.* Rank \#3392. MSC 22E60 (Lie algebras of Lie groups). arXiv math.RT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#3844. MSC 22E60 (Lie algebras of Lie groups). arXiv math.RT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A coadjoint orbit is an orbit of a Lie group acting on the dual of its Lie algebra. Each Lie algebra element X generates a tangent vector X♯ at each point ξ of the orbit. The Kirillov–Kostant–Souriau form on the orbit is ω\_ξ(X♯,Y♯) = ξ(\[X,Y\]).
 
@@ -1526,7 +1526,7 @@
 
 **Remember:** Commensurability with G(ℤ) makes every semisimple ℚ-group produce a finite-covolume arithmetic lattice in G(ℝ).
 
-*True by definition.* Rank \#3468. MSC 22E40 (Discrete subgroups of Lie groups), 11F06, 20G30. arXiv math.GR, math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1530. MSC 22E40 (Discrete subgroups of Lie groups), 11F06, 20G30. arXiv math.GR, math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a linear algebraic group G defined over ℚ, a subgroup Γ ⊂ G(ℝ) is arithmetic if it is commensurable with the integer points G(ℤ) = G(ℝ) ∩ GL<sub>n</sub>(ℤ) (meaning Γ ∩ G(ℤ) has finite index in both).
 
@@ -1545,7 +1545,7 @@
 
 **Remember:** Isolating the maximal solvable ideal 𝔯 splits every Lie algebra as 𝔯 ⋊ 𝔰, lifting to R ⋊ S on simply connected Lie groups.
 
-*True by definition.* Rank \#4870. MSC 22E25 (Nilpotent and solvable Lie groups), 22E15, 17B05. arXiv math.GR, math.RT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#3883. MSC 22E25 (Nilpotent and solvable Lie groups), 22E15, 17B05. arXiv math.GR, math.RT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The radical 𝔯 of a finite-dimensional Lie algebra 𝔤 is its unique largest solvable ideal. A Levi subalgebra 𝔰 ⊂ 𝔤 is a complementary semisimple subalgebra with 𝔤 = 𝔯 ⊕ 𝔰.
 
@@ -1564,7 +1564,7 @@
 
 **Remember:** Any compact subgroup has bounded orbits in Hadamard G/K and fixes their circumcentre, lying in a conjugate of K.
 
-*True by definition.* Rank \#4940. MSC 22E46 (Semisimple Lie groups and their representations), 53C35. arXiv math.GR, math.DG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#1963. MSC 22E46 (Semisimple Lie groups and their representations), 53C35. arXiv math.GR, math.DG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A Hadamard manifold is a complete, simply connected Riemannian manifold of nonpositive sectional curvature. For a connected semisimple Lie group G with finite centre, let K be the compact subgroup fixed by a Cartan involution; for SL<sub>n</sub>(ℝ) the involution is the inverse transpose and K = SO(n). The symmetric space of G is G/K with a G-invariant Riemannian metric.
 
@@ -1582,7 +1582,7 @@
 
 **Remember:** Asking coordinates to lie in compact open K<sub>v</sub> almost everywhere keeps an infinite product locally compact.
 
-*True by definition.* Rank \#5010. MSC 22E55 (Representations of Lie and linear algebraic groups over global fields and adèle rings), 22D05, 11R56. arXiv math.NT, math.GR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#7193. MSC 22E55 (Representations of Lie and linear algebraic groups over global fields and adèle rings), 22D05, 11R56. arXiv math.NT, math.GR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Given locally compact groups G<sub>v</sub> with compact open subgroups K<sub>v</sub> for almost all v, the restricted direct product ∏′ G<sub>v</sub> consists of tuples (g<sub>v</sub>) with g<sub>v</sub> ∈ K<sub>v</sub> for all but finitely many v, topologized by basic open sets ∏ U<sub>v</sub> with U<sub>v</sub> = K<sub>v</sub> almost everywhere.
 
@@ -1600,7 +1600,7 @@
 
 **Remember:** When the lower central series hits zero, BCH terminates as a polynomial, making exp : 𝔫 → N a global diffeomorphism.
 
-*True by definition.* Rank \#6404. MSC 22E25 (Nilpotent and solvable Lie groups), 22E60. arXiv math.GR, math.DG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#8292. MSC 22E25 (Nilpotent and solvable Lie groups), 22E60. arXiv math.GR, math.DG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A Lie algebra 𝔫 is nilpotent if its lower central series 𝔫⁰ = 𝔫, 𝔫<sup>k+1</sup> = \[𝔫, 𝔫<sup>k</sup>\] vanishes for some k. A connected Lie group N is nilpotent if its Lie algebra is nilpotent.
 
@@ -1618,7 +1618,7 @@
 
 **Remember:** An open uniformly powerful pro-p subgroup yields convergent p-adic log/exp charts, characterizing p-adic Lie groups.
 
-*True by definition.* Rank \#7229. MSC 22E20 (General properties and structure of other Lie groups), 20E18. arXiv math.GR, math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#6512. MSC 22E20 (General properties and structure of other Lie groups), 20E18. arXiv math.GR, math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A p-adic Lie group is a topological group carrying a ℚ<sub>p</sub>-analytic manifold structure with analytic group operations. A finitely generated pro-p group is uniformly powerful if it is torsion-free and \[G, G\] ⊂ G<sup>p</sup> (or G<sup>4</sup> for p = 2).
 
@@ -1637,7 +1637,7 @@
 
 **Remember:** Allowing Lie subgroups with a finer topology lets Frobenius integrate every subalgebra—even dense irrational lines.
 
-*Makes the theorem clean to state or prove.* Rank \#8986. MSC 22E15 (General properties and structure of real Lie groups), 22E60. arXiv math.GR, math.DG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#7627. MSC 22E15 (General properties and structure of real Lie groups), 22E60. arXiv math.GR, math.DG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An immersed Lie subgroup of a Lie group G is a subgroup H with its own Lie group structure. The inclusion of H into G must be a smooth immersion, but the topology of H may be finer than the subspace topology. So a line of irrational slope wound densely in the two-torus counts.
 
@@ -1653,7 +1653,7 @@
 
 **Remember:** Connected groups centralize discrete normal kernels, so quotients G̃/D by discrete central D give all Lie groups.
 
-*Rules out counterexamples.* Rank \#10626. MSC 22E15 (General properties and structure of real Lie groups). arXiv math.GR. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#7450. MSC 22E15 (General properties and structure of real Lie groups). arXiv math.GR. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A subgroup D of a Lie group G is central if its elements commute with every element of G. It is discrete if some identity neighbourhood meets D only at the identity.
 
@@ -1669,7 +1669,7 @@
 
 **Remember:** Bi-K-invariant compactly supported functions form a commutative algebra whose scalar characters label spherical reps.
 
-*True by definition. Confidence: medium.* Rank \#10684. MSC 22E50 (Representations of Lie and linear algebraic groups over local fields), 11F70, 20G05. arXiv math.RT, math.NT. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition. Confidence: medium.* Rank \#11491. MSC 22E50 (Representations of Lie and linear algebraic groups over local fields), 11F70, 20G05. arXiv math.RT, math.NT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Let G = GLₙ(F) for a p-adic field F with integer ring O, and K = GLₙ(O). The spherical Hecke algebra H(G, K) consists of the compactly supported functions on G that are invariant under K on both sides, with convolution as product. A function f acts on any smooth representation by v ↦ ∫ f(g) gv dg, and this operator sends every vector to a K-fixed vector. So the owner's operators on K-fixed vectors are the action of this one algebra, which is the same for all representations.
 
@@ -1688,7 +1688,7 @@
 
 **Remember:** Defining \[X, Y\] as the derivative of Ad(exp(tX))Y at t = 0 makes dAd(X) = ad(X) immediate by the chain rule.
 
-*True by definition. Confidence: medium.* Rank \#11132. MSC 22E60 (Lie algebras of Lie groups), 22E15. arXiv math.DG, math.RT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition. Confidence: medium.* Rank \#9385. MSC 22E60 (Lie algebras of Lie groups), 22E15. arXiv math.DG, math.RT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For g in a Lie group G, the adjoint map Ad(g) is the derivative at the identity of h ↦ ghg⁻¹. The Lie bracket \[X,Y\] of tangent vectors X, Y at the identity is the derivative of Ad(exp(tX))Y at t = 0.
 
@@ -1704,7 +1704,7 @@
 
 **Remember:** Requiring \|⟨π(g)v, w⟩\| ∈ L²(G/Z) removes constant central phases so the Schrödinger rep becomes square-integrable.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#11436. MSC 22E27 (Representations of nilpotent and solvable Lie groups (special orbital integrals, non-type I representations, etc.)). arXiv math.RT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples. Confidence: medium.* Rank \#10832. MSC 22E27 (Representations of nilpotent and solvable Lie groups (special orbital integrals, non-type I representations, etc.)). arXiv math.RT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Let π be an irreducible unitary representation of a locally compact group G with center Z. The representation π is square integrable modulo the center if some nonzero coefficient g ↦ ⟨π(g)v,w⟩ has absolute value in L²(G/Z). This makes sense because central elements act by unit scalars, so the absolute value is constant along each coset of Z.
 
@@ -1720,7 +1720,7 @@
 
 **Remember:** Left- and right-invariance forces ∇<sub>X</sub> Y = ½\[X, Y\], so ∇<sub>X</sub> X = 0 and every one-parameter subgroup is a geodesic.
 
-*Rules out counterexamples.* Rank \#11912. MSC 22E15 (General properties and structure of real Lie groups). arXiv math.GR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#11189. MSC 22E15 (General properties and structure of real Lie groups). arXiv math.GR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A bi-invariant Riemannian metric on a Lie group is a metric that both left and right translations preserve.
 
@@ -1736,7 +1736,7 @@
 
 **Remember:** Haar volume scales by \|det Ad(g)\|; for nilpotent Lie groups ad(X) has trace 0, so det(exp ad X) = 1 automatically.
 
-*True by definition.* Rank \#12479. MSC 22E25 (Nilpotent and solvable Lie groups), 22E15, 28C10. arXiv math.GR, math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9774. MSC 22E25 (Nilpotent and solvable Lie groups), 22E15, 28C10. arXiv math.GR, math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Lie group is unimodular when conjugation by every element preserves Haar volume. This happens exactly when \|det Ad(g)\| = 1 for every g, where Ad(g) is the derivative of conjugation by g at the identity.
 
@@ -1752,7 +1752,7 @@
 
 **Remember:** Choosing positive roots via ℓ(α) &gt; 0 closes them under addition, making the +i eigenspace on G/T integrable.
 
-*Makes the theorem clean to state or prove.* Rank \#12779. MSC 22E15 (General properties and structure of real Lie groups), 22C05. arXiv math.RT. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#11523. MSC 22E15 (General properties and structure of real Lie groups), 22C05. arXiv math.RT. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** Let G be a compact connected Lie group with maximal torus T, whose roots are the nonzero weights of T on the complexified Lie algebra. Choose a real linear functional ℓ that is nonzero on every root, and call a root α positive when ℓ(α) &gt; 0.
 
@@ -1768,7 +1768,7 @@
 
 **Remember:** An isometry s<sub>p</sub> reversing tangent vectors at every p flips the sign of ∇R while preserving it, forcing ∇R = 0 in one line.
 
-*True by definition.* Rank \#2371. MSC 22F30 (Homogeneous spaces), 53C35, 22E46. arXiv math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#245. MSC 22F30 (Homogeneous spaces), 53C35, 22E46. arXiv math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Riemannian symmetric space is a connected Riemannian manifold M such that for every point p ∈ M there is an isometry s<sub>p</sub> fixing p whose differential at p is −I on T<sub>p</sub> M (reversing every geodesic through p).
 
@@ -1787,7 +1787,7 @@
 
 **Remember:** Encoding symplectic symmetries as an equivariant map μ : M → 𝔤\* with d⟨μ, X⟩ = ι<sub>X<sub>M</sub></sub>ω makes μ⁻¹(0)/G symplectic.
 
-*True by definition.* Rank \#3548. MSC 22F50 (Groups as automorphisms of other structures), 53D20. arXiv math.SG, math.DG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#6781. MSC 22F50 (Groups as automorphisms of other structures), 53D20. arXiv math.SG, math.DG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A symplectic Lie group action on (M, ω) is Hamiltonian if it admits a G-equivariant momentum (moment) map μ : M → 𝔤\* satisfying d⟨μ, X⟩ = ι<sub>X<sub>M</sub></sub> ω for every X ∈ 𝔤.
 
@@ -1806,7 +1806,7 @@
 
 **Remember:** A homogeneous space G/H carries a nonzero G-invariant Radon measure iff the modular function of G restricts to that of H.
 
-*True by definition.* Rank \#5681. MSC 22F30 (Homogeneous spaces), 22D05, 28C10. arXiv math.CA, math.GR. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#6651. MSC 22F30 (Homogeneous spaces), 22D05, 28C10. arXiv math.CA, math.GR. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a closed subgroup H of a locally compact group G, a G-invariant Radon measure μ on the homogeneous space G/H satisfies μ(gE) = μ(E) for all g ∈ G and Borel sets E ⊂ G/H.
 
@@ -1825,7 +1825,7 @@
 
 **Remember:** Angle preservation φ\*g = λg in dimension n ≥ 3 collapses conformal maps to finite-dimensional O⁺(n+1, 1).
 
-*True by definition.* Rank \#6476. MSC 22F50 (Groups as automorphisms of other structures), 53C18, 22E46. arXiv math.DG, math.GR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4333. MSC 22F50 (Groups as automorphisms of other structures), 53C18, 22E46. arXiv math.DG, math.GR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The conformal group of a Riemannian manifold (M, g) consists of diffeomorphisms φ satisfying φ\*g = λg for a positive smooth function λ (preserving angles without necessarily preserving lengths).
 
@@ -1844,7 +1844,7 @@
 
 **Remember:** Relaxing strict invariance to preserving null sets gives Radon–Nikodym cocycles and unitary reps on compact boundaries.
 
-*Makes the theorem clean to state or prove.* Rank \#7806. MSC 22F10 (Measurable group actions), 22D40, 28D15. arXiv math.DS, math.RT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#10532. MSC 22F10 (Measurable group actions), 22D40, 28D15. arXiv math.DS, math.RT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A measure μ on a G-space X is quasi-invariant if every translate g\_\*μ has the same null sets as μ (mutually absolutely continuous, g\_\*μ \~ μ), yielding the Radon–Nikodym cocycle ρ(g, x) = d(g\_\*μ)/dμ(x).
 
@@ -1863,7 +1863,7 @@
 
 **Remember:** Deriving the Bergman metric canonically from L² holomorphic functions turns every biholomorphism into a Riemannian isometry.
 
-*True by definition.* Rank \#7873. MSC 22F50 (Groups as automorphisms of other structures), 32M05, 32A25. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5298. MSC 22F50 (Groups as automorphisms of other structures), 32M05, 32A25. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** On a bounded domain Ω ⊂ ℂⁿ, the Bergman kernel K\_Ω(z, w) is the reproducing kernel of L² holomorphic functions, and the Bergman metric is the Hermitian metric g<sub>ij</sub> = ∂² log K\_Ω(z, z) / (∂z<sub>i</sub> ∂z̄<sub>j</sub>).
 
@@ -1882,7 +1882,7 @@
 
 **Remember:** Metric isometries of a connected Riemannian manifold with the compact-open topology automatically form a Lie group.
 
-*True by definition.* Rank \#10076. MSC 22F50 (Groups as automorphisms of other structures), 53C20, 22E15. arXiv math.DG, math.GR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9353. MSC 22F50 (Groups as automorphisms of other structures), 53C20, 22E15. arXiv math.DG, math.GR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a connected Riemannian manifold M with induced distance d, the isometry group Isom(M) is the group of all bijections f : M → M preserving d(f(x), f(y)) = d(x, y), equipped with the compact-open topology.
 
@@ -1900,7 +1900,7 @@
 
 **Remember:** Asking every continuous action on a compact space to fix a point equates extreme amenability of Aut(F) with Ramsey theory.
 
-*True by definition.* Rank \#10395. MSC 22A25 (Representations of general topological groups and semigroups), 37B05, 05D10. arXiv math.GR, math.LO. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#12451. MSC 22A25 (Representations of general topological groups and semigroups), 37B05, 05D10. arXiv math.GR, math.LO. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A topological group G is extremely amenable if every continuous action of G on a nonempty compact Hausdorff space X (a compact G-flow) has a global fixed point x ∈ X.
 
@@ -1919,7 +1919,7 @@
 
 **Remember:** Representing a complex contraction semigroup by Gaussian kernels extends the metaplectic rep into the complex plane.
 
-*True by definition.* Rank \#12267. MSC 22A20 (Analysis on topological semigroups), 22E46, 47D06. arXiv math.RT, math.FA. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#10353. MSC 22A20 (Analysis on topological semigroups), 22E46, 47D06. arXiv math.RT, math.FA. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Howe's oscillator semigroup is the complex Olshanski semigroup of symplectic transformations mapping the Siegel upper half-space into itself, represented on L²(ℝⁿ) by contraction operators with Gaussian integral kernels.
 
@@ -1938,7 +1938,7 @@
 
 **Remember:** Restricting the Kazhdan gap to reps factoring through finite quotients G/N<sub>i</sub> characterizes expander Cayley graphs.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10984. MSC 22D55 (Kazhdan's property (T), the Haagerup property, and generalizations), 05C48, 11F72. arXiv math.GR, math.NT. Level 4: research. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12341. MSC 22D55 (Kazhdan's property (T), the Haagerup property, and generalizations), 05C48, 11F72. arXiv math.GR, math.NT. Level 4: research. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** Let G be a group with finite generating set S, and let N<sub>i</sub> be a family of normal subgroups of finite index. G has property (τ) with respect to the N<sub>i</sub> if there is ε &gt; 0 such that, in every unitary representation of G that factors through some quotient G/N<sub>i</sub> and has no nonzero invariant vector, every unit vector is moved a distance at least ε by some element of S. Property (T) asks the same of all unitary representations of G.
 
@@ -1956,7 +1956,7 @@
 
 **Remember:** Defining a-T-menability by a proper affine isometric Hilbert action makes the orbit map g ↦ g·0 a coarse embedding.
 
-*True by definition.* Rank \#11671. MSC 22D55 (Kazhdan's property (T), the Haagerup property, and generalizations), 46B85, 20F65. arXiv math.GR, math.OA. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#12918. MSC 22D55 (Kazhdan's property (T), the Haagerup property, and generalizations), 46B85, 20F65. arXiv math.GR, math.OA. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A countable group is a-T-menable, or has the Haagerup property, if it has a proper affine isometric action on a Hilbert space: g·v = π(g)v + b(g) with π a unitary representation, and ‖b(g)‖ → ∞ as g leaves every finite set. A coarse embedding of a metric space into a Hilbert space is a map f with ρ\_−(d(x,y)) ≤ ‖f(x) − f(y)‖ ≤ ρ\_+(d(x,y)) for nondecreasing functions ρ\_− and ρ\_+, where ρ\_−(t) → ∞ as t → ∞.
 
@@ -1974,7 +1974,7 @@
 
 **Remember:** Embedding a tree isometrically into ℓ² of its oriented edges turns property FH into a fixed vertex (Serre's FA).
 
-*True by definition.* Rank \#12729. MSC 22D55 (Kazhdan's property (T), the Haagerup property, and generalizations), 20E08. arXiv math.GR. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#13320. MSC 22D55 (Kazhdan's property (T), the Haagerup property, and generalizations), 20E08. arXiv math.GR. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A group has property FH if every affine isometric action of it on a real Hilbert space has a fixed point; for countable groups this is equivalent to property (T), by the Delorme–Guichardet theorem. A group has Serre's property FA if every action of it on a tree that inverts no edge fixes a vertex.
 
@@ -1992,7 +1992,7 @@
 
 **Remember:** Minimizing \[xUx⁻¹ : xUx⁻¹ ∩ U\] over compact open U defines the scale s(x), making Δ(x) = s(x)/s(x⁻¹) a coset count.
 
-*True by definition. Confidence: medium.* Rank \#13297. MSC 22D45 (Automorphism groups of locally compact groups), 22D05. arXiv math.GR. Level 4: research. Mechanism: Cast as Extremal Principle.
+*True by definition. Confidence: medium.* Rank \#12287. MSC 22D45 (Automorphism groups of locally compact groups), 22D05. arXiv math.GR. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In a totally disconnected locally compact group G, the scale s(x) of an element x is the least value of the index \[xUx<sup>-1</sup> : xUx<sup>-1</sup> ∩ U\] over all compact open subgroups U. A compact open subgroup is tidy for x if it attains this least value.
 
@@ -2011,7 +2011,7 @@
 
 **Remember:** Covering a compact generating set by finitely many double cosets UsU builds a connected finite-valency graph on G/U.
 
-*Rules out counterexamples.* Rank \#13429. MSC 22D05 (General properties and structure of locally compact groups). arXiv math.GR. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#13322. MSC 22D05 (General properties and structure of locally compact groups). arXiv math.GR. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A group is compactly generated if some compact subset generates it as an abstract group. A Cayley–Abels graph of G is a connected graph of finite valency on which G acts transitively on vertices with compact open vertex stabilizers.
 
@@ -2027,7 +2027,7 @@
 
 **Remember:** Collecting g ∈ G where gΓg⁻¹ ∩ Γ has finite index in both lets Margulis characterize arithmetic lattices by density.
 
-*Makes the theorem clean to state or prove.* Rank \#4551. MSC 22E40 (Discrete subgroups of Lie groups), 20G30, 20F65. arXiv math.GR. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#8391. MSC 22E40 (Discrete subgroups of Lie groups), 20G30, 20F65. arXiv math.GR. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The commensurator of a subgroup Γ of a group G is Comm<sub>G</sub>(Γ) = {g ∈ G : gΓg<sup>−1</sup> ∩ Γ has finite index in both Γ and gΓg<sup>−1</sup>}. It is the set of elements whose conjugation changes Γ only up to finite index.
 
@@ -2045,7 +2045,7 @@
 
 **Remember:** Testing f ↦ tr(∫ f(g)π(g) dg) on smooth compactly supported f gives trace-class characters for infinite-dim reps.
 
-*Makes the theorem clean to state or prove.* Rank \#4612. MSC 22E46 (Semisimple Lie groups and their representations), 22E30. arXiv math.RT. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#6927. MSC 22E46 (Semisimple Lie groups and their representations), 22E30. arXiv math.RT. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** Let π be an irreducible unitary representation of a connected real semisimple Lie group G with finite centre. The distribution character of π sends each smooth compactly supported function f on G to tr(∫ f(g)π(g) dg), for a fixed Haar measure dg.
 
@@ -2064,7 +2064,7 @@
 
 **Remember:** Requiring ∫<sub>N(ℚ)\\N(𝔸)</sub> φ(ng) dn = 0 along proper unipotent radicals forces rapid decay and discrete L² decomposition.
 
-*Rules out counterexamples.* Rank \#5358. MSC 22E55 (Representations of Lie and linear algebraic groups over global fields and adèle rings), 11F70. arXiv math.NT, math.RT. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#884. MSC 22E55 (Representations of Lie and linear algebraic groups over global fields and adèle rings), 11F70. arXiv math.NT, math.RT. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An automorphic form φ on G(ℚ)\\G(𝔸) is cuspidal (a cusp form) if its constant term ∫<sub>N(ℚ)\\N(𝔸)</sub> φ(ng) dn vanishes identically for the unipotent radical N of every proper rational parabolic subgroup of G.
 
@@ -2083,7 +2083,7 @@
 
 **Remember:** Restricting a real reductive rep to K-finite vectors replaces Hilbert-space analysis by an algebraic (𝔤, K)-module.
 
-*Makes the theorem clean to state or prove.* Rank \#6038. MSC 22E47 (Representations of Lie and real algebraic groups: algebraic methods (Verma modules, etc.)), 22E46. arXiv math.RT. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#9425. MSC 22E47 (Representations of Lie and real algebraic groups: algebraic methods (Verma modules, etc.)), 22E46. arXiv math.RT. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a real reductive Lie group G with maximal compact subgroup K and complexified Lie algebra 𝔤, a (𝔤, K)-module is a vector space carrying compatible actions of 𝔤 and K such that every vector spans a finite-dimensional K-subspace whose differential agrees with the 𝔨-action.
 
@@ -2102,7 +2102,7 @@
 
 **Remember:** Defining discrete series as L²(G) summands lets Harish-Chandra characterize their existence by rank(G) = rank(K).
 
-*Makes the theorem clean to state or prove.* Rank \#6106. MSC 22E45 (Representations of Lie and linear algebraic groups over real fields: analytic methods), 22E46. arXiv math.RT. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#8327. MSC 22E45 (Representations of Lie and linear algebraic groups over real fields: analytic methods), 22E46. arXiv math.RT. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A discrete series representation of a unimodular locally compact group G is an irreducible unitary representation occurring as a direct summand of the left regular representation on L²(G) (equivalently, having square-integrable matrix coefficients).
 
@@ -2120,7 +2120,7 @@
 
 **Remember:** Equivariant perverse sheaves on the affine Grassmannian under convolution recover Rep(Ĝ) via their total cohomology.
 
-*Makes the theorem clean to state or prove.* Rank \#6168. MSC 22E57 (Geometric Langlands program: representation-theoretic aspects), 14M15, 14D24. arXiv math.RT, math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#10132. MSC 22E57 (Geometric Langlands program: representation-theoretic aspects), 14M15, 14D24. arXiv math.RT, math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** Let Gr be the affine Grassmannian of a connected complex reductive group G, and let G(𝒪) be the group of points of G in power series. The Satake category consists of the G(𝒪)-equivariant perverse sheaves on Gr, and its product is convolution, which comes from doing one modification after another. The geometric Satake equivalence identifies this category, with convolution, with the finite-dimensional representations of the Langlands dual group, with tensor product, and the total cohomology of a sheaf becomes the vector space of the representation.
 
@@ -2140,7 +2140,7 @@
 
 **Remember:** Inducing characters from a minimal parabolic P = MAN builds the principal series into which every admissible irrep embeds.
 
-*True by definition.* Rank \#6832. MSC 22E45 (Representations of Lie and linear algebraic groups over real fields: analytic methods), 22E46. arXiv math.RT. Level 4: research. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#12667. MSC 22E45 (Representations of Lie and linear algebraic groups over real fields: analytic methods), 22E46. arXiv math.RT. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For a real semisimple Lie group G with minimal parabolic subgroup P = MAN, a principal series representation is obtained by inducing a finite-dimensional representation σ ⊗ e<sup>ν</sup> ⊗ 1 of P to G (acting by right translation on equivariant functions on G, equivalently on compact K).
 
@@ -2159,7 +2159,7 @@
 
 **Remember:** Differentiating smooth group cochains at the identity gives the Van Est isomorphism H<sub>c</sub>\*(G, V) ≅ H\*(𝔤, 𝔨; V).
 
-*True by definition.* Rank \#8201. MSC 22E41 (Continuous cohomology of Lie groups), 17B56. arXiv math.DG, math.KT. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#10439. MSC 22E41 (Continuous cohomology of Lie groups), 17B56. arXiv math.DG, math.KT. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Van Est morphism differentiates smooth (differentiable) group cochains of a Lie group G (or Lie groupoid) with values in a representation V at the identity to produce relative Lie algebra cochains in H\*(𝔤, 𝔨; V), where K is maximal compact.
 
@@ -2178,7 +2178,7 @@
 
 **Remember:** Inducing from polarizing subalgebras at ξ ∈ 𝔤\* matches nilpotent Lie group irreps bijectively to coadjoint orbits.
 
-*Makes the theorem clean to state or prove.* Rank \#8268. MSC 22E27 (Representations of nilpotent and solvable Lie groups (special orbital integrals, non-type I representations, etc.)), 22E25. arXiv math.RT, math.SG. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#7306. MSC 22E27 (Representations of nilpotent and solvable Lie groups (special orbital integrals, non-type I representations, etc.)), 22E25. arXiv math.RT, math.SG. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** For a simply connected nilpotent Lie group G with Lie algebra 𝔤, a coadjoint orbit is an orbit of G on the dual 𝔤\* under the coadjoint action (Ad\*(g)ξ)(X) = ξ(Ad(g⁻¹)X).
 
@@ -2197,7 +2197,7 @@
 
 **Remember:** Taking a quasi-split group whose dual is a semisimple centralizer in Ĝ names the companion group for orbital transfer.
 
-*Makes the theorem clean to state or prove.* Rank \#8341. MSC 22E50 (Representations of Lie and linear algebraic groups over local fields), 11F72, 11F70. arXiv math.RT, math.NT. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#3316. MSC 22E50 (Representations of Lie and linear algebraic groups over local fields), 11F72, 11F70. arXiv math.RT, math.NT. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** Let G be a reductive group over a local field, with dual group Ĝ. Choose a semisimple element s of Ĝ, for example a diagonal matrix, and take the identity component of its centralizer. An endoscopic group H of G is a quasi-split group whose dual group is this identity component, with a matching action of the field symmetries. For s = diag(1, 1, −1) in GL₃(ℂ) the centralizer is the block group GL₂(ℂ) × GL₁(ℂ). When G is the unitary group U(3), whose dual group is GL₃(ℂ), this s gives the endoscopic group U(2) × U(1). In general H is not a subgroup of G.
 
@@ -2215,7 +2215,7 @@
 
 **Remember:** Centrally extending Diff⁺(S¹) by the Bott–Thurston cocycle builds the Virasoro group whose unitary reps govern 2D CFT.
 
-*Makes the theorem clean to state or prove.* Rank \#8408. MSC 22E66 (Analysis on and representations of infinite-dimensional Lie groups), 22E65, 17B68. arXiv math.RT, math-ph. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#9809. MSC 22E66 (Analysis on and representations of infinite-dimensional Lie groups), 22E65, 17B68. arXiv math.RT, math-ph. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Virasoro (or Bott–Virasoro) group is the universal central ℝ-extension of the orientation-preserving circle diffeomorphism group Diff⁺(S¹), defined by the Bott–Thurston 2-cocycle B(φ, ψ) = ∫<sub>S¹</sub> log(φ∘ψ)′ d log(ψ′).
 
@@ -2234,7 +2234,7 @@
 
 **Remember:** Requiring L(π(u)v) = χ(u)L(v) for a generic upper-unipotent character χ yields multiplicity at most one on GL<sub>n</sub>(F).
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9781. MSC 22E50 (Representations of Lie and linear algebraic groups over local fields), 11F70. arXiv math.RT, math.NT. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13093. MSC 22E50 (Representations of Lie and linear algebraic groups over local fields), 11F70. arXiv math.RT, math.NT. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Let F be a local field, U the group of upper triangular unipotent matrices in GL<sub>n</sub>(F), and ψ a nontrivial character of the additive group of F. Define a character χ of U by χ(u) = ψ(u<sub>12</sub> + u<sub>23</sub> + ⋯ + u<sub>n−1,n</sub>), using the entries just above the diagonal. A Whittaker functional on a representation π of GL<sub>n</sub>(F) is a linear functional L with L(π(u)v) = χ(u)L(v) for every u in U and every vector v; in short, L(uv) = ψ(u)L(v). Over ℝ or ℂ, L is defined on the smooth vectors and must be continuous. For a modular form the model is the functional that extracts the first Fourier coefficient.
 
@@ -2253,7 +2253,7 @@
 
 **Remember:** Locally constant test functions turn p-adic Hecke convolution into finite algebraic sums matching smooth reps.
 
-*True by definition.* Rank \#10436. MSC 22E35 (Analysis on p-adic Lie groups), 22E50. arXiv math.RT, math.NT. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#13475. MSC 22E35 (Analysis on p-adic Lie groups), 22E50. arXiv math.RT, math.NT. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** On a reductive p-adic group G (such as GL<sub>n</sub>(ℚ<sub>p</sub>)), the Hecke algebra H(G) = C<sub>c</sub><sup>∞</sup>(G) is the convolution algebra of locally constant, compactly supported complex functions, equipped with idempotents e<sub>K</sub> for compact open subgroups K.
 
@@ -2272,7 +2272,7 @@
 
 **Remember:** Grouping irreducible reps that share one Langlands parameter resolves L-indistinguishability into finite packets.
 
-*Makes the theorem clean to state or prove.* Rank \#11390. MSC 22E45 (Representations of Lie and linear algebraic groups over real fields: analytic methods), 22E50, 11F70. arXiv math.RT, math.NT. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#13163. MSC 22E45 (Representations of Lie and linear algebraic groups over real fields: analytic methods), 22E50, 11F70. arXiv math.RT, math.NT. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** An L-packet is the set of irreducible representations of a reductive group over a local field that have the same Langlands parameter. Each member of a packet is itself a representation. The elementary analogy is a set of matrices that share one invariant, such as the characteristic polynomial: the invariant does not tell the members apart. This is only an analogy. For GLₙ every packet has one member.
 
@@ -2291,7 +2291,7 @@
 
 **Remember:** Ordering tempered block twists by s₁ &gt; ⋯ &gt; sᵣ gives each standard module a unique irreducible Langlands quotient.
 
-*Rules out counterexamples.* Rank \#11706. MSC 22E50 (Representations of Lie and linear algebraic groups over local fields), 11F70. arXiv math.RT, math.NT. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#11892. MSC 22E50 (Representations of Lie and linear algebraic groups over local fields), 11F70. arXiv math.RT, math.NT. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A standard module for GLₙ over a p-adic field is a representation induced from an upper block triangular subgroup by normalized parabolic induction. The inducing data are irreducible tempered complex representations σ₁,…,σᵣ of the diagonal blocks, where tempered is a growth bound that we omit. Each σᵢ is twisted by \|det\| raised to a real exponent sᵢ, with s₁ &gt; ⋯ &gt; sᵣ.
 
@@ -2307,7 +2307,7 @@
 
 **Remember:** Matrices in GL₂(ℤₚ) upper-triangular mod p have two orbits on ℙ¹(ℚₚ), giving a 1D fixed line in the Steinberg rep.
 
-*True by definition. Confidence: medium.* Rank \#11749. MSC 22E50 (Representations of Lie and linear algebraic groups over local fields), 20G25, 20C08. arXiv math.RT, math.NT. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*True by definition. Confidence: medium.* Rank \#12955. MSC 22E50 (Representations of Lie and linear algebraic groups over local fields), 20G25, 20C08. arXiv math.RT, math.NT. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In GLₙ(ℚₚ), the standard Iwahori subgroup I is the set of matrices in GLₙ(ℤₚ) that are upper triangular modulo p. A parahoric subgroup of GLₙ(ℚₚ) is a conjugate of the inverse image in GLₙ(ℤₚ) of a group of block upper triangular matrices in GLₙ(𝔽ₚ). Write K for GLₙ(ℤₚ), the largest one. For a general reductive group the parahoric subgroups come from the facets of its Bruhat–Tits building.
 
@@ -2326,7 +2326,7 @@
 
 **Remember:** Allowing cochains smooth only on open covers lets H²(G, A) see nontrivial principal bundles like SU(2) → SO(3).
 
-*Makes the theorem clean to state or prove.* Rank \#12297. MSC 22E41 (Continuous cohomology of Lie groups), 20J06. arXiv math.GR, math.AT. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#3665. MSC 22E41 (Continuous cohomology of Lie groups), 20J06. arXiv math.GR, math.AT. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** Let A be an abelian Lie group with trivial action of a Lie group G. Smooth Lie group cohomology Hⁿ(G,A) uses cochains that are smooth only locally, on the sets of open covers of the powers Gᵖ. In technical terms, it is the sheaf hypercohomology of the simplicial manifold with pieces Gᵖ, with coefficients in smooth A-valued functions.
 
@@ -2345,7 +2345,7 @@
 
 **Remember:** Extending sheaves across two distinct points of a curve and colliding them makes swapping points prove commutativity.
 
-*True by definition.* Rank \#12319. MSC 22E57 (Geometric Langlands program: representation-theoretic aspects), 14D24, 14M15. arXiv math.RT, math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#11582. MSC 22E57 (Geometric Langlands program: representation-theoretic aspects), 14D24, 14M15. arXiv math.RT, math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** Let Gr = G(𝒦)/G(𝒪) be the affine Grassmannian, with 𝒪 = ℂ\[\[t\]\] and 𝒦 = ℂ((t)). Over two points x, y of a curve, the Beilinson–Drinfeld Grassmannian has fibre Gr × Gr when x ≠ y and Gr when x = y. The fusion product of two perverse sheaves on Gr extends their external product from the locus x ≠ y and restricts it to the diagonal.
 
@@ -2363,7 +2363,7 @@
 
 **Remember:** Replacing 𝔭 by i𝔭 gives a compact dual X<sub>u</sub> with identical invariant forms, injecting H\*(X<sub>u</sub>) into every H\*(Γ∖X).
 
-*True by definition. Confidence: medium.* Rank \#12745. MSC 22E40 (Discrete subgroups of Lie groups), 11F75, 22E46. arXiv math.RT, math.DG. Level 4: research. Mechanism: Test Against Probes.
+*True by definition. Confidence: medium.* Rank \#12410. MSC 22E40 (Discrete subgroups of Lie groups), 11F75, 22E46. arXiv math.RT, math.DG. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** Let G be a connected semisimple Lie group with finite centre, K a maximal compact subgroup, and X = G/K its symmetric space. Write the Lie algebra as 𝔤 = 𝔨 ⊕ 𝔭, where 𝔨 is the Lie algebra of K and 𝔭 is its orthogonal complement for the Killing form. The compact dual X<sub>u</sub> is the compact symmetric space G<sub>u</sub>/K, where G<sub>u</sub> is a compact group with Lie algebra 𝔨 ⊕ i𝔭. For the hyperbolic plane SL₂(ℝ)/SO(2), the compact dual is the sphere S² = SU(2)/SO(2). Matsushima's formula, for a discrete torsion-free subgroup Γ with Γ\\G compact, writes H<sup>i</sup>(Γ\\X; ℂ) as the direct sum over the irreducible unitary representations π of G of m(π) copies of the relative Lie algebra cohomology H<sup>i</sup>(𝔤, K; π), where m(π) is the multiplicity of π in L²(Γ\\G).
 
@@ -2383,7 +2383,7 @@
 
 **Remember:** Twisting parabolic induction by the modular square root δ<sub>B</sub><sup>1/2</sup> makes dualizing commute cleanly with induction.
 
-*Makes the theorem clean to state or prove.* Rank \#12869. MSC 22E50 (Representations of Lie and linear algebraic groups over local fields). arXiv math.RT. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#13375. MSC 22E50 (Representations of Lie and linear algebraic groups over local fields). arXiv math.RT. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Let B be the upper triangular subgroup of G = SL₂(F), for a nonarchimedean local field F. Normalized induction from a character χ of the diagonal subgroup is the space of locally constant f: G → ℂ with f(bg) = \|a\|χ(diag(a,a⁻¹))f(g). Here a is the first diagonal entry of b in B, and G acts by right translation.
 
@@ -2401,7 +2401,7 @@
 
 **Remember:** Integrating 1<sub>K</sub>(g⁻¹Ag) over centralizer cosets counts A-stable lattices g·ℤₚⁿ directly without coordinate integration.
 
-*True by definition. Confidence: medium.* Rank \#12978. MSC 22E35 (Analysis on p-adic Lie groups), 11F72, 22E50. arXiv math.RT, math.NT. Level 4: research. Mechanism: Quotient Out Redundancy.
+*True by definition. Confidence: medium.* Rank \#10111. MSC 22E35 (Analysis on p-adic Lie groups), 11F72, 22E50. arXiv math.RT, math.NT. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Let G be a group of invertible matrices, A an element of G and G<sub>A</sub> the centralizer of A. The orbital integral of a test function f at A is the integral of f(g⁻¹Ag) over the cosets G<sub>A</sub>·g, with an invariant measure. The matrix g⁻¹Ag is the same linear map written in the basis formed by the columns of g, so the integral adds up f over the ways to write A in different bases. For a finite group it is the sum of f over the conjugates of A. It is an average in the strict sense only when the set of conjugates has finite measure.
 

@@ -2,7 +2,7 @@
 
 **Remember:** Pure states are unit vectors with probabilities \|⟨φ, ψ⟩\|², so unitaries conserve total probability.
 
-*True by definition.* Rank \#213. MSC 81P16 (Quantum state spaces, operational and probabilistic concepts), 81P15. arXiv quant-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#648. MSC 81P16 (Quantum state spaces, operational and probabilistic concepts), 81P15. arXiv quant-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A pure quantum state is a unit vector ψ in a complex Hilbert space. Under the Born rule, measuring in an orthonormal basis {e<sub>k</sub>} yields outcome k with probability \|⟨e<sub>k</sub>, ψ⟩\|².
 
@@ -21,7 +21,7 @@
 
 **Remember:** A unitary cloner preserves overlaps, forcing ⟨ψ, φ⟩ = ⟨ψ, φ⟩², so only equal or orthogonal states copy.
 
-*True by definition.* Rank \#879. MSC 81P50 (Quantum state estimation, approximate cloning), 81P45. arXiv quant-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1043. MSC 81P50 (Quantum state estimation, approximate cloning), 81P45. arXiv quant-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A quantum cloner is a unitary operator U mapping \|ψ⟩ ⊗ \|e⟩ to \|ψ⟩ ⊗ \|ψ⟩ for every state \|ψ⟩ in a target set, using a fixed blank ancilla \|e⟩.
 
@@ -40,7 +40,7 @@
 
 **Remember:** Writing ρ = (I + r·σ)/2 gives eigenvalues (1 ± ‖r‖)/2, making states the unit ball and unitaries SO(3) rotations.
 
-*True by definition.* Rank \#3138. MSC 81P16 (Quantum state spaces, operational and probabilistic concepts), 81P65. arXiv quant-ph. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#2897. MSC 81P16 (Quantum state spaces, operational and probabilistic concepts), 81P65. arXiv quant-ph. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Bloch representation expands any 2×2 Hermitian trace-one matrix ρ as ρ = ½(I + r<sub>x</sub> σ<sub>x</sub> + r<sub>y</sub> σ<sub>y</sub> + r<sub>z</sub> σ<sub>z</sub>) with Bloch vector r ∈ ℝ³ and Pauli matrices σ.
 
@@ -58,7 +58,7 @@
 
 **Remember:** Joint ±1 eigenstates of X⊗X and Z⊗Z form an orthonormal Bell basis permuted transitively by local Paulis.
 
-*True by definition.* Rank \#5373. MSC 81P55 (Special bases (entangled, mutual unbiased, etc.)), 81P40. arXiv quant-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4169. MSC 81P55 (Special bases (entangled, mutual unbiased, etc.)), 81P40. arXiv quant-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The four Bell states \|Φ<sup>±⟩</sup> = (\|00⟩ ± \|11⟩)/√2 and \|Ψ<sup>±⟩</sup> = (\|01⟩ ± \|10⟩)/√2 are the four simultaneous ±1 eigenstates of the commuting two-qubit Pauli operators X ⊗ X and Z ⊗ Z.
 
@@ -76,7 +76,7 @@
 
 **Remember:** An observable satisfies ⟨Aψ, φ⟩ = ⟨ψ, Aφ⟩, forcing real eigenvalues and orthogonal eigenstates in one line.
 
-*True by definition.* Rank \#49. MSC 81Q10 (Selfadjoint operator theory in quantum theory, including spectral analysis), 81P15. arXiv quant-ph, math-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#428. MSC 81Q10 (Selfadjoint operator theory in quantum theory, including spectral analysis), 81P15. arXiv quant-ph, math-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A linear observable A on a Hilbert space is symmetric (and Hermitian in finite dimensions) when ⟨Aψ, φ⟩ = ⟨ψ, Aφ⟩ for all vectors ψ, φ in its domain. On infinite-dimensional spaces, self-adjointness further requires the domains of A and A\* to match.
 
@@ -95,7 +95,7 @@
 
 **Remember:** Defining a = (x + ip)/√2 gives \[a, a†\] = I and H = a†a + ½I, turning the oscillator spectrum into a unit ladder.
 
-*True by definition.* Rank \#1427. MSC 81Q05 (Closed and approximate solutions to the Schrödinger, Dirac, Klein-Gordon and other equations of quantum mechanics). arXiv quant-ph, math-ph. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2050. MSC 81Q05 (Closed and approximate solutions to the Schrödinger, Dirac, Klein-Gordon and other equations of quantum mechanics). arXiv quant-ph, math-ph. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For the harmonic oscillator in units m = ω = ℏ = 1, the lowering operator is a = (x + ip)/√2, and its adjoint a† is the raising operator. They satisfy aa† − a†a = I and factor the Hamiltonian as H = a†a + ½I.
 
@@ -111,7 +111,7 @@
 
 **Remember:** Imposing \[x, p\] = iℏI rules out finite matrices immediately because every matrix commutator has trace zero.
 
-*True by definition.* Rank \#442. MSC 81S05 (Commutation relations and statistics as related to quantum mechanics (general)). arXiv quant-ph, math-ph. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1002. MSC 81S05 (Commutation relations and statistics as related to quantum mechanics (general)). arXiv quant-ph, math-ph. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The canonical commutation relation requires position x and momentum p to obey \[x, p\] = xp − px = iℏI, where ℏ &gt; 0 is the reduced Planck constant and I is the identity operator.
 
@@ -130,7 +130,7 @@
 
 **Remember:** Defining ΔA = ‖(A − ⟨A⟩)ψ‖ turns ΔA ΔB ≥ ½\|⟨\[A, B\]⟩\| into one line of Cauchy–Schwarz on two centered vectors.
 
-*True by definition.* Rank \#541. MSC 81S07 (Uncertainty relations, also entropic), 81P15, 42A38. arXiv quant-ph, math-ph. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#872. MSC 81S07 (Uncertainty relations, also entropic), 81P15, 42A38. arXiv quant-ph, math-ph. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a symmetric observable A and unit state ψ, the standard deviation is ΔA = ‖(A − ⟨A⟩I)ψ‖, where ⟨A⟩ = ⟨ψ, Aψ⟩ is the expectation value.
 
@@ -149,7 +149,7 @@
 
 **Remember:** Positive trace-one operators close states under partial trace, giving every entangled subsystem its own state.
 
-*Makes the theorem clean to state or prove.* Rank \#400. MSC 81P16 (Quantum state spaces, operational and probabilistic concepts), 81S22, 81P40. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#922. MSC 81P16 (Quantum state spaces, operational and probabilistic concepts), 81S22, 81P40. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A density operator is a positive semidefinite operator of trace one on a system’s Hilbert space, such as the projection onto a unit vector ψ. The partial trace over part B of a composite system sends each density operator of the whole to an operator on part A. It is the operator that gives the same expectation as the whole state for every measurement on A alone.
 
@@ -168,7 +168,7 @@
 
 **Remember:** Defining S(ρ) = −Tr(ρ ln ρ) makes entropy unitarily invariant and zero precisely when ρ is a pure state.
 
-*True by definition.* Rank \#1004. MSC 81P17 (Quantum entropies), 81P45. arXiv quant-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#1328. MSC 81P17 (Quantum entropies), 81P45. arXiv quant-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a density operator ρ on a Hilbert space, the von Neumann entropy is S(ρ) = −Tr(ρ ln ρ), evaluated via the spectral decomposition as −∑<sub>j</sub> η<sub>j</sub> ln η<sub>j</sub> with 0 ln 0 = 0.
 
@@ -187,7 +187,7 @@
 
 **Remember:** Defining a symmetry as a bijection on rays preserving \|⟨φ, ψ⟩\| forces a unitary or antiunitary lift.
 
-*Makes the theorem clean to state or prove.* Rank \#1574. MSC 81P05 (General and philosophical questions in quantum theory), 81P16, 81R05. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#2652. MSC 81P05 (General and philosophical questions in quantum theory), 81P16, 81R05. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Wigner symmetry is a bijection on the projective Hilbert space of pure-state rays that preserves transition probabilities \|⟨φ, ψ⟩\|² for all pairs of unit vectors.
 
@@ -206,7 +206,7 @@
 
 **Remember:** Pure states are Hilbert rays modulo phase, so symmetries act projectively and allow spin-½ sign flips after 2π.
 
-*Makes the theorem clean to state or prove.* Rank \#2560. MSC 81P16 (Quantum state spaces, operational and probabilistic concepts), 81R05, 81R25. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#4025. MSC 81P16 (Quantum state spaces, operational and probabilistic concepts), 81R05, 81R25. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A pure state is a ray, a unit vector up to a phase, so a symmetry need only act on vectors up to phases. In a projective unitary representation, U(g)U(h) = ω(g,h)U(gh) with \|ω(g,h)\| = 1 for all g and h.
 
@@ -224,7 +224,7 @@
 
 **Remember:** Writing a bipartite pure state as ∑ s<sub>i</sub> u<sub>i</sub> ⊗ v<sub>i</sub> pairs orthonormal bases, giving both halves equal spectra s<sub>i</sub>².
 
-*True by definition.* Rank \#2584. MSC 81P40 (Quantum coherence, entanglement, quantum correlations). arXiv quant-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#4123. MSC 81P40 (Quantum coherence, entanglement, quantum correlations). arXiv quant-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A Schmidt form of a unit vector in a tensor product of two finite-dimensional spaces writes it as ∑ᵢ sᵢ uᵢ ⊗ vᵢ. Here each sᵢ &gt; 0, the uᵢ are orthonormal in the first space and the vᵢ are orthonormal in the second.
 
@@ -240,7 +240,7 @@
 
 **Remember:** Squaring B = A<sub>0</sub>(B<sub>0</sub>+B<sub>1</sub>) + A<sub>1</sub>(B<sub>0</sub>−B<sub>1</sub>) yields B² = 4I − \[A<sub>0</sub>, A<sub>1</sub>\]\[B<sub>0</sub>, B<sub>1</sub>\], capping ‖B‖ at 2√2.
 
-*Makes the theorem clean to state or prove.* Rank \#3301. MSC 81P40 (Quantum coherence, entanglement, quantum correlations), 81P13. arXiv quant-ph. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#5957. MSC 81P40 (Quantum coherence, entanglement, quantum correlations), 81P13. arXiv quant-ph. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For commuting ±1-valued Hermitian observables A<sub>0</sub>, A<sub>1</sub> on Alice and B<sub>0</sub>, B<sub>1</sub> on Bob (A<sub>i</sub>² = B<sub>j</sub>² = I), the CHSH Bell operator is B = A<sub>0</sub>(B<sub>0</sub> + B<sub>1</sub>) + A<sub>1</sub>(B<sub>0</sub> − B<sub>1</sub>).
 
@@ -258,7 +258,7 @@
 
 **Remember:** Composing oracle and mean reflections preserves a 2D plane and rotates the state by 2θ ≈ 2/√N each step.
 
-*True by definition.* Rank \#3330. MSC 81P68 (Quantum computation). arXiv quant-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#2096. MSC 81P68 (Quantum computation). arXiv quant-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In Grover's search over N items with one marked state \|w⟩ and uniform superposition \|s⟩, the Grover iterate is G = (2\|s⟩⟨s\| − I)(I − 2\|w⟩⟨w\|), a product of two reflections.
 
@@ -276,7 +276,7 @@
 
 **Remember:** Rewriting \|ψ⟩\|Φ<sup>+⟩</sup> in the four Bell states puts four Pauli-rotated copies of \|ψ⟩ on Bob's qubit directly.
 
-*True by definition.* Rank \#4003. MSC 81P48 (LOCC, teleportation, dense coding, remote state operations, distillation), 81P45. arXiv quant-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1976. MSC 81P48 (LOCC, teleportation, dense coding, remote state operations, distillation), 81P45. arXiv quant-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Quantum teleportation combines an unknown qubit \|ψ⟩<sub>A</sub> with a shared Bell pair \|Φ<sup>+⟩</sup><sub>A'B</sub> = (\|00⟩ + \|11⟩)/√2, measures AA' in the Bell basis {\|Φ<sup>±⟩</sup>, \|Ψ<sup>±⟩}</sup>, and sends the two classical outcome bits to Bob.
 
@@ -294,7 +294,7 @@
 
 **Remember:** Lifting ρ = ∑ p<sub>i</sub> \|i⟩⟨i\| to \|ψ⟩ = ∑ √p<sub>i</sub> \|i⟩\|i⟩<sub>E</sub> fixes every other purification up to an ancilla isometry.
 
-*Makes the theorem clean to state or prove.* Rank \#4033. MSC 81P16 (Quantum state spaces, operational and probabilistic concepts), 81P40. arXiv quant-ph. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#7628. MSC 81P16 (Quantum state spaces, operational and probabilistic concepts), 81P40. arXiv quant-ph. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A purification of a mixed density operator ρ on H<sub>A</sub> is a pure state \|ψ⟩ on H<sub>A</sub> ⊗ H<sub>E</sub> whose partial trace over the reference system E equals ρ: Tr<sub>E</sub> \|ψ⟩⟨ψ\| = ρ.
 
@@ -312,7 +312,7 @@
 
 **Remember:** Encoding bits randomly in unbiased Z and X bases makes any intercept-resend eavesdropper guess wrong half the time.
 
-*True by definition.* Rank \#4058. MSC 81P94 (Quantum cryptography (quantum-theoretic aspects)), 81P55. arXiv quant-ph, cs.CR. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3945. MSC 81P94 (Quantum cryptography (quantum-theoretic aspects)), 81P55. arXiv quant-ph, cs.CR. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In the BB84 protocol, Alice encodes each random bit in either the computational Z basis {\|0⟩, \|1⟩} or the Hadamard X basis {\|+⟩, \|−⟩}, Bob measures each qubit in a random basis, and they sift to matching bases over an authenticated channel.
 
@@ -331,7 +331,7 @@
 
 **Remember:** Bob's reduced state satisfies tr(σY) = tr(ρ(I ⊗ Y)), so any trace-preserving operation on Alice leaves σ fixed.
 
-*True by definition. Confidence: medium.* Rank \#4801. MSC 81P45 (Quantum information, communication, networks (quantum-theoretic aspects)), 81P40, 81P16. arXiv quant-ph. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition. Confidence: medium.* Rank \#5604. MSC 81P45 (Quantum information, communication, networks (quantum-theoretic aspects)), 81P40, 81P16. arXiv quant-ph. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** Bob’s reduced state σ is the partial trace of the joint state ρ over Alice’s space. It is the matrix on Bob’s space with trace(σY) = trace(ρ(I ⊗ Y)) for each observable Y of Bob. So σ records only the statistics of operators I ⊗ Y, which act trivially on Alice.
 
@@ -349,7 +349,7 @@
 
 **Remember:** The unitary DFT on 2ⁿ amplitudes factors into O(n²) gates and turns periodic states into sharp frequency peaks.
 
-*True by definition.* Rank \#4830. MSC 81P68 (Quantum computation), 81P65. arXiv quant-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#2925. MSC 81P68 (Quantum computation), 81P65. arXiv quant-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** On n qubits with N = 2ⁿ, the quantum Fourier transform is the unitary map sending basis state \|x⟩ to N<sup>−1/2</sup> ∑<sub>y=0</sub><sup>N−1</sup> exp(2πixy/N) \|y⟩.
 
@@ -368,7 +368,7 @@
 
 **Remember:** The GHZ state has XYY = YXY = YYX = −1 yet XXX = +1, forcing (+1) = (−1)³ on any local ±1 model.
 
-*Rules out counterexamples.* Rank \#4869. MSC 81P40 (Quantum coherence, entanglement, quantum correlations), 81P05. arXiv quant-ph. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#5419. MSC 81P40 (Quantum coherence, entanglement, quantum correlations), 81P05. arXiv quant-ph. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The three-qubit Greenberger–Horne–Zeilinger state \|GHZ⟩ = (\|000⟩ + \|111⟩)/√2 is the unique common eigenstate of the four commuting Pauli products XYY, YXY, YYX (eigenvalue −1) and XXX (eigenvalue +1).
 
@@ -386,7 +386,7 @@
 
 **Remember:** Phase kickback from controlled U<sup>2<sup>k</sup></sup> prepares the Fourier state of φ, so inverse QFT reads φ directly.
 
-*True by definition.* Rank \#4904. MSC 81P68 (Quantum computation), 81P65. arXiv quant-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#5231. MSC 81P68 (Quantum computation), 81P65. arXiv quant-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Given a unitary U with eigenstate U\|u⟩ = e<sup>2πiφ</sup>\|u⟩, quantum phase estimation applies controlled-U<sup>2<sup>k</sup></sup> from the k-th Hadamard-prepared ancilla qubit onto \|u⟩, followed by the inverse quantum Fourier transform on the ancilla register.
 
@@ -404,7 +404,7 @@
 
 **Remember:** Splitting Hilbert space into observable-invariant sectors zeroes all cross-terms, hiding relative phases.
 
-*True by definition.* Rank \#7376. MSC 81P05 (General and philosophical questions in quantum theory), 81R15. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#6742. MSC 81P05 (General and philosophical questions in quantum theory), 81R15. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Two orthogonal subspaces of a Hilbert space are separated by a superselection rule when ⟨ψ<sub>1</sub>\|A\|ψ<sub>2</sub>⟩ = 0 for every physical observable A. The irreducible invariant subspaces of the observable algebra are called superselection sectors.
 
@@ -422,7 +422,7 @@
 
 **Remember:** Acting with {I, X, Y, Z} on one half of \|Φ<sup>+⟩</sup> cycles through all four orthogonal Bell states, sending two bits.
 
-*True by definition.* Rank \#7409. MSC 81P48 (LOCC, teleportation, dense coding, remote state operations, distillation), 81P45. arXiv quant-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6214. MSC 81P48 (LOCC, teleportation, dense coding, remote state operations, distillation), 81P45. arXiv quant-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In superdense coding, Alice applies one of the four local Pauli gates {I, X, Z, iY} to her half of a shared Bell pair \|Φ<sup>+⟩</sup> and transmits that single qubit to Bob, who performs a joint Bell-basis measurement.
 
@@ -440,7 +440,7 @@
 
 **Remember:** Transposing only the second factor keeps every product A ⊗ Bᵀ positive, so negative eigenvalues witness entanglement.
 
-*True by definition.* Rank \#8347. MSC 81P42 (Entanglement measures, concurrencies, separability criteria). arXiv quant-ph. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#8275. MSC 81P42 (Entanglement measures, concurrencies, separability criteria). arXiv quant-ph. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The partial transpose transposes only the second factor: in a fixed basis it sends A ⊗ B to A ⊗ Bᵀ and extends linearly. A separable state is a probability mixture of product states A ⊗ B, with A and B density matrices.
 
@@ -458,7 +458,7 @@
 
 **Remember:** Unitary survival drops quadratically as 1 − (ΔH)²t²/ℏ², so N checks in time T raise survival to 1 − O(T²/N).
 
-*True by definition.* Rank \#9083. MSC 81P15 (Quantum measurement theory, state operations, state preparations), 81P05. arXiv quant-ph. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#7236. MSC 81P15 (Quantum measurement theory, state operations, state preparations), 81P05. arXiv quant-ph. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Under unitary evolution U(t) = e<sup>−iHt/ℏ</sup> from an initial state \|ψ⟩ with finite energy variance (ΔH)², the short-time survival probability after a projective check onto \|ψ⟩ is P(t) = \|⟨ψ\|U(t)\|ψ⟩\|² = 1 − (ΔH)² t²/ℏ² + O(t⁴).
 
@@ -476,7 +476,7 @@
 
 **Remember:** Requiring \|⟨e<sub>i</sub>, f<sub>j</sub>⟩\|² = 1/d makes traceless projectors Hilbert–Schmidt orthogonal, capping MUBs at d + 1.
 
-*True by definition.* Rank \#9114. MSC 81P55 (Special bases (entangled, mutual unbiased, etc.)), 81P16. arXiv quant-ph, math.CO. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#7313. MSC 81P55 (Special bases (entangled, mutual unbiased, etc.)), 81P16. arXiv quant-ph, math.CO. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Orthonormal bases {\|e<sub>i</sub>⟩} and {\|f<sub>j</sub>⟩} of ℂ<sup>d</sup> are mutually unbiased if \|⟨e<sub>i</sub>, f<sub>j</sub>⟩\|² = 1/d for all i, j, so preparing an eigenstate of one basis yields uniform outcomes in the other.
 
@@ -494,7 +494,7 @@
 
 **Remember:** Defining separable states as mixtures ∑ p<sub>i</sub> α<sub>i</sub> ⊗ β<sub>i</sub> matches local preparation using shared classical randomness.
 
-*True by definition.* Rank \#10505. MSC 81P42 (Entanglement measures, concurrencies, separability criteria), 81P48. arXiv quant-ph. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#8980. MSC 81P42 (Entanglement measures, concurrencies, separability criteria), 81P48. arXiv quant-ph. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A finite-dimensional bipartite state ρ is separable if it is a finite mixture of products, ρ = ∑ᵢ pᵢ αᵢ ⊗ βᵢ. Here the pᵢ are probabilities, and αᵢ and βᵢ are density operators of the two parties.
 
@@ -512,7 +512,7 @@
 
 **Remember:** Characterizing the ground energy as inf ⟨ψ, Hψ⟩/⟨ψ, ψ⟩ makes every trial wavefunction an exact upper bound.
 
-*True by definition.* Rank \#1605. MSC 81Q10 (Selfadjoint operator theory in quantum theory, including spectral analysis), 81Q15. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#2841. MSC 81Q10 (Selfadjoint operator theory in quantum theory, including spectral analysis), 81Q15. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a lower-bounded self-adjoint Hamiltonian H, the Rayleigh quotient of a nonzero trial vector ψ in its form domain is R(ψ) = ⟨ψ, Hψ⟩/⟨ψ, ψ⟩, and the ground-state energy is E<sub>0</sub> = inf<sub>ψ ≠ 0</sub> R(ψ).
 
@@ -531,7 +531,7 @@
 
 **Remember:** Setting-independent randomness fixes ±1 tables A, B, C, D with A(C+D) + B(C−D) = ±2, forcing CHSH ≤ 2.
 
-*Rules out counterexamples.* Rank \#1627. MSC 81Q65 (Alternative quantum mechanics (including hidden variables, etc.)). arXiv quant-ph. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Rules out counterexamples.* Rank \#3290. MSC 81Q65 (Alternative quantum mechanics (including hidden variables, etc.)). arXiv quant-ph. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** In a local hidden-variable model, two observers share randomness that is independent of their settings, and each setting is 0 or 1. Each observer outputs a sign, +1 or −1, that depends only on the shared randomness, their own setting and their own private randomness.
 
@@ -550,7 +550,7 @@
 
 **Remember:** Diagonalizing commuting lattice translations splits H into compact-resolvent fibers H(k) over the Brillouin torus.
 
-*True by definition.* Rank \#2611. MSC 81Q35 (Quantum mechanics on special spaces: manifolds, fractals, graphs, lattices), 81Q10. arXiv cond-mat.mtrl-sci, math-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#4996. MSC 81Q35 (Quantum mechanics on special spaces: manifolds, fractals, graphs, lattices), 81Q10. arXiv cond-mat.mtrl-sci, math-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a Hamiltonian H = −Δ + V(x) invariant under a Bravais lattice Λ, a Bloch state is a joint eigenfunction ψ<sub>n,k</sub>(x) = e<sup>ik·x</sup> u<sub>n,k</sub>(x) with u<sub>n,k</sub> Λ-periodic and crystal momentum k in the Brillouin zone torus.
 
@@ -569,7 +569,7 @@
 
 **Remember:** Continuing t = −iτ and k<sup>0</sup> = i k<sub>E</sub><sup>0</sup> turns −k² + m² − iε into positive k<sub>E</sub>² + m² with O(d) symmetry.
 
-*Makes the theorem clean to state or prove.* Rank \#4083. MSC 81Q30 (Feynman integrals and graphs; applications of algebraic topology and algebraic geometry), 81S40, 81T08. arXiv hep-th, math-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#2194. MSC 81Q30 (Feynman integrals and graphs; applications of algebraic topology and algebraic geometry), 81S40, 81T08. arXiv hep-th, math-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Wick rotation analytically continues real time t = −iτ (and energy k<sup>0</sup> = i k<sub>E</sub><sup>0</sup>) by 90 degrees in the complex plane, bypassing the Feynman iε poles located in the second and fourth quadrants.
 
@@ -587,7 +587,7 @@
 
 **Remember:** Kinetic momenta Π<sub>j</sub> = p<sub>j</sub> − qA<sub>j</sub> obey \[Π<sub>x</sub>, Π<sub>y</sub>\] = iℏqB, turning H = (Π<sub>x</sub>² + Π<sub>y</sub>²)/2m into an oscillator.
 
-*True by definition.* Rank \#4108. MSC 81Q35 (Quantum mechanics on special spaces: manifolds, fractals, graphs, lattices), 81Q05, 81V70. arXiv quant-ph, cond-mat.mes-hall. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#3937. MSC 81Q35 (Quantum mechanics on special spaces: manifolds, fractals, graphs, lattices), 81Q05, 81V70. arXiv quant-ph, cond-mat.mes-hall. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a charged particle in a uniform 2D magnetic field B = ∂<sub>x</sub> A<sub>y</sub> − ∂<sub>y</sub> A<sub>x</sub>, the gauge-covariant kinetic momenta are Π<sub>x</sub> = p<sub>x</sub> − q A<sub>x</sub> and Π<sub>y</sub> = p<sub>y</sub> − q A<sub>y</sub>, with Hamiltonian H = (Π<sub>x</sub>² + Π<sub>y</sub>²)/(2m).
 
@@ -605,7 +605,7 @@
 
 **Remember:** Rescaling the conserved Runge–Lenz vector M enlarges rotation symmetry to SO(4), fixing E<sub>n</sub> ∝ −1/n² by spin irreps.
 
-*Makes the theorem clean to state or prove.* Rank \#4938. MSC 81Q05 (Closed and approximate solutions to the Schrödinger, Dirac, Klein-Gordon and other equations of quantum mechanics), 81R05. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#3378. MSC 81Q05 (Closed and approximate solutions to the Schrödinger, Dirac, Klein-Gordon and other equations of quantum mechanics), 81R05. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In the quantum Coulomb problem H = p²/2m − κ/r, the symmetrized Laplace–Runge–Lenz vector is M = ½(p × L − L × p) − mκ r/r, which commutes with H.
 
@@ -623,7 +623,7 @@
 
 **Remember:** Writing ψ = A e<sup>iS/ℏ</sup> splits Schrödinger into Hamilton–Jacobi and transport, fixing actions at 2πℏ(n + 1/2).
 
-*Makes the theorem clean to state or prove.* Rank \#4973. MSC 81Q20 (Semiclassical techniques, including WKB and Maslov methods applied to problems in quantum theory), 34E20. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#4594. MSC 81Q20 (Semiclassical techniques, including WKB and Maslov methods applied to problems in quantum theory), 34E20. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The WKB ansatz writes a 1D wave function as ψ(x) = A(x) e<sup>i S(x)/ℏ</sup> and expands in powers of ℏ, yielding the eikonal equation (S′)² = 2m(E − V) and amplitude A ∝ \|S′\|<sup>−1/2</sup>.
 
@@ -641,7 +641,7 @@
 
 **Remember:** The Fubini–Study speed ds/dt equals ΔE/ℏ, so reaching an orthogonal state at angle π/2 takes at least πℏ/(2ΔE).
 
-*True by definition.* Rank \#6430. MSC 81Q93 (Quantum control), 81S07. arXiv quant-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#7845. MSC 81Q93 (Quantum control), 81S07. arXiv quant-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Along unitary evolution \|ψ(t)⟩ = e<sup>−iHt/ℏ</sup>\|ψ(0)⟩, the Bures–Fubini–Study angle from the initial state is θ(t) = arccos\|⟨ψ(0)\|ψ(t)⟩\| ∈ \[0, π/2\], and the energy spread is ΔE = √(⟨H²⟩ − ⟨H⟩²).
 
@@ -659,7 +659,7 @@
 
 **Remember:** Loop holonomy exp(iq∮ A·dℓ/ℏ) sees enclosed magnetic flux by Stokes's theorem even where B vanishes locally.
 
-*Makes the theorem clean to state or prove.* Rank \#7439. MSC 81Q70 (Differential geometric methods, including holonomy, Berry and Hannay phases, Aharonov-Bohm effect, etc. in quantum theory). arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#4656. MSC 81Q70 (Differential geometric methods, including holonomy, Berry and Hannay phases, Aharonov-Bohm effect, etc. in quantum theory). arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The holonomy of a charge q around an oriented closed loop C is the phase exp(iq∮<sub>C</sub> A·dℓ/ℏ), where A is the magnetic vector potential. It depends on A along the whole loop, not on the magnetic field at the loop.
 
@@ -677,7 +677,7 @@
 
 **Remember:** For unit eigenstates H(λ)ψ = Eψ, differentiating ⟨ψ, Hψ⟩ cancels ψ′ terms, giving dE/dλ = ⟨ψ, (∂H/∂λ)ψ⟩.
 
-*True by definition.* Rank \#10531. MSC 81Q15 (Perturbation theories for operators and differential equations in quantum theory), 81V55. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#7732. MSC 81Q15 (Perturbation theories for operators and differential equations in quantum theory), 81V55. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Consider a smooth family of self-adjoint Hamiltonians H(λ) with a smooth normalized eigenvector branch ψ(λ) satisfying H(λ)ψ(λ) = E(λ)ψ(λ) and ⟨ψ(λ), ψ(λ)⟩ = 1.
 
@@ -696,7 +696,7 @@
 
 **Remember:** Setting velocity v = (ℏ/m) Im(∇ψ/ψ) matches the Schrödinger probability current, preserving \|ψ\|² forever.
 
-*True by definition.* Rank \#10560. MSC 81Q65 (Alternative quantum mechanics (including hidden variables, etc.)), 81P05. arXiv quant-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6007. MSC 81Q65 (Alternative quantum mechanics (including hidden variables, etc.)), 81P05. arXiv quant-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In de Broglie–Bohm mechanics, N particles follow the deterministic guidance equation dq<sub>k</sub>/dt = (ℏ/m<sub>k</sub>) Im(∇<sub>k</sub> ψ / ψ) = ∇<sub>k</sub> S / m<sub>k</sub> driven by the wave function ψ = R e<sup>iS/ℏ</sup>.
 
@@ -715,7 +715,7 @@
 
 **Remember:** Confining a particle to bounded 3D Ω makes the Dirichlet resolvent compact, forcing discrete energy levels.
 
-*True by definition.* Rank \#12112. MSC 81Q37 (Quantum dots, waveguides, ratchets, etc.), 81Q10. arXiv cond-mat.mes-hall, quant-ph. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#4527. MSC 81Q37 (Quantum dots, waveguides, ratchets, etc.), 81Q10. arXiv cond-mat.mes-hall, quant-ph. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A quantum dot is modeled by the Dirichlet (or confining-potential) Schrödinger operator H = −(ℏ²/2m)Δ + V on a bounded three-dimensional region Ω ⊂ ℝ³.
 
@@ -733,7 +733,7 @@
 
 **Remember:** Factoring H\_− = A†A and H\_+ = AA† gives AH\_− = H\_+A, pairing every positive eigenvalue of H\_− and H\_+.
 
-*True by definition.* Rank \#12646. MSC 81Q60 (Supersymmetry and quantum mechanics), 81Q05. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#8242. MSC 81Q60 (Supersymmetry and quantum mechanics), 81Q05. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In supersymmetric quantum mechanics, a pair of partner Hamiltonians is defined from a single operator A = d/dx + W(x) (with superpotential W) as H\_− = A†A and H\_+ = AA†.
 
@@ -752,7 +752,7 @@
 
 **Remember:** Putting creation left of annihilation operators makes every nonempty word annihilate the vacuum on one side.
 
-*True by definition.* Rank \#12987. MSC 81Q12 (Nonselfadjoint operator theory in quantum theory including creation and destruction operators), 81T10. arXiv hep-th, math-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#4075. MSC 81Q12 (Nonselfadjoint operator theory in quantum theory including creation and destruction operators), 81T10. arXiv hep-th, math-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Normal ordering rewrites a product of creation and annihilation operators with all creation operators to the left of all annihilation operators. It adds no commutator terms, and it puts a minus sign for each exchange of two fermion operators. The vacuum is the state that every annihilation operator sends to zero.
 
@@ -770,7 +770,7 @@
 
 **Remember:** Requiring {γ<sup>μ</sup>, γ<sup>ν}</sup> = 2η<sup>μν</sup>I makes the first-order Dirac operator square directly to Klein–Gordon.
 
-*True by definition.* Rank \#798. MSC 81R20 (Covariant wave equations in quantum theory, relativistic quantum mechanics), 81R25, 15A66. arXiv hep-th, math-ph. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#373. MSC 81R20 (Covariant wave equations in quantum theory, relativistic quantum mechanics), 81R25, 15A66. arXiv hep-th, math-ph. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Dirac gamma matrices γ⁰, γ¹, γ², γ³ are 4×4 matrices generating the Clifford algebra Cl<sub>1,3</sub>(ℝ) via the anticommutation relation γ<sup>μ</sup> γ<sup>ν</sup> + γ<sup>ν</sup> γ<sup>μ</sup> = 2η<sup>μν</sup>I. The free Dirac equation is (iγ<sup>μ</sup> ∂\_μ − m)ψ = 0.
 
@@ -788,7 +788,7 @@
 
 **Remember:** Defining T<sub>q</sub><sup>(k)</sup> by SU(2) commutators makes T<sub>q</sub><sup>(k)</sup>\|j'm'⟩ an intertwiner, factoring Clebsch–Gordan out.
 
-*True by definition.* Rank \#2018. MSC 81R05 (Finite-dimensional groups and algebras motivated by physics and their representations), 22E70, 81V60. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2737. MSC 81R05 (Finite-dimensional groups and algebras motivated by physics and their representations), 22E70, 81V60. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A spherical tensor operator of rank k is a (2k + 1)-tuple {T<sub>q</sub><sup>(k)</sup>} satisfying the same su(2) commutation relations \[J<sub>z</sub>, T<sub>q</sub><sup>(k)</sup>\] = q T<sub>q</sub><sup>(k)</sup> and \[J\_±, T<sub>q</sub><sup>(k)</sup>\] = √(k(k+1) − q(q±1)) T<sub>q±1</sub><sup>(k)</sup> as angular-momentum states.
 
@@ -806,7 +806,7 @@
 
 **Remember:** Contracting generators with the inverse Killing form puts C = ∑ g<sup>ab</sup> T<sub>a</sub> T<sub>b</sub> in the center for Schur.
 
-*True by definition.* Rank \#2636. MSC 81R05 (Finite-dimensional groups and algebras motivated by physics and their representations), 17B35, 22E30. arXiv math-ph, math.RT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1142. MSC 81R05 (Finite-dimensional groups and algebras motivated by physics and their representations), 17B35, 22E30. arXiv math-ph, math.RT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a semisimple Lie algebra g with Killing form g<sub>ab</sub> and basis {T<sub>a</sub>}, the quadratic Casimir element is C = ∑ g<sup>ab</sup> T<sub>a</sub> T<sub>b</sub> in the center of the universal enveloping algebra U(g).
 
@@ -824,7 +824,7 @@
 
 **Remember:** Setting ψ̄ = ψ†γ<sup>0</sup> cancels non-unitary Lorentz boosts so j<sup>μ</sup> = ψ̄ γ<sup>μ</sup> ψ is covariant with j<sup>0</sup> = ψ†ψ ≥ 0.
 
-*True by definition.* Rank \#2665. MSC 81R20 (Covariant wave equations in quantum theory, relativistic quantum mechanics), 81R25. arXiv hep-th, quant-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#1315. MSC 81R20 (Covariant wave equations in quantum theory, relativistic quantum mechanics), 81R25. arXiv hep-th, quant-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a four-component Dirac spinor solving (iγ<sup>μ</sup> ∂\_μ − m)ψ = 0, the Dirac adjoint is ψ̄ = ψ† γ<sup>0</sup>, and the Dirac four-current is j<sup>μ</sup> = ψ̄ γ<sup>μ</sup> ψ.
 
@@ -842,7 +842,7 @@
 
 **Remember:** Defining angular momentum J<sub>k</sub> as iℏ times the infinitesimal rotation generator forces \[J<sub>i</sub>, J<sub>j</sub>\] = iℏε<sub>ijk</sub>J<sub>k</sub>.
 
-*True by definition.* Rank \#4140. MSC 81R05 (Finite-dimensional groups and algebras motivated by physics and their representations), 81S05, 22E70. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#3246. MSC 81R05 (Finite-dimensional groups and algebras motivated by physics and their representations), 81S05, 22E70. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Angular momentum about an axis is the generator of rotations: iħ times the derivative at zero angle of the unitary rotation operator about that axis. This definition covers spin as well as orbital motion.
 
@@ -858,7 +858,7 @@
 
 **Remember:** Counting total J<sub>z</sub> weights in V<sub>j<sub>1</sub></sub> ⊗ V<sub>j<sub>2</sub></sub> peels off highest weights to give ⊕ V<sub>j</sub> cleanly.
 
-*Makes the theorem clean to state or prove.* Rank \#5000. MSC 81R05 (Finite-dimensional groups and algebras motivated by physics and their representations), 22E70. arXiv quant-ph, math.RT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#3804. MSC 81R05 (Finite-dimensional groups and algebras motivated by physics and their representations), 22E70. arXiv quant-ph, math.RT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Clebsch–Gordan coefficients ⟨j<sub>1</sub> m<sub>1</sub>; j<sub>2</sub> m<sub>2</sub>\|j m⟩ are the entries of the unitary change of basis between the uncoupled product basis \|j<sub>1</sub> m<sub>1</sub>⟩ ⊗ \|j<sub>2</sub> m<sub>2</sub>⟩ and the coupled eigenstates of total J² and J<sub>z</sub> = J<sub>1z</sub> + J<sub>2z</sub>.
 
@@ -876,7 +876,7 @@
 
 **Remember:** Defining coherent states by a\|α⟩ = α\|α⟩ saturates uncertainty and orbits classically as α e<sup>−iωt</sup>.
 
-*True by definition.* Rank \#7481. MSC 81R30 (Coherent states), 81V80. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#5216. MSC 81R30 (Coherent states), 81V80. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A canonical coherent state \|α⟩ (for α ∈ ℂ) is a normalized eigenstate of the harmonic oscillator lowering operator: a\|α⟩ = α\|α⟩.
 
@@ -895,7 +895,7 @@
 
 **Remember:** Defining contraction A•B = T(AB) − :AB: as a scalar reduces any time-ordered product to pairwise sums by induction.
 
-*True by definition.* Rank \#2687. MSC 81S05 (Commutation relations and statistics as related to quantum mechanics (general)), 81T18. arXiv hep-th, quant-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#3583. MSC 81S05 (Commutation relations and statistics as related to quantum mechanics (general)), 81T18. arXiv hep-th, quant-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For free linear field operators (creation plus annihilation parts), the Wick contraction of two operators is the c-number difference A•B = T(AB) − :AB: between their time-ordered and normal-ordered products.
 
@@ -913,7 +913,7 @@
 
 **Remember:** Weighting every path by e<sup>i S\[q\]/ℏ</sup> cancels non-stationary oscillations as ℏ → 0, leaving Hamilton's δS = 0 paths.
 
-*Makes the theorem clean to state or prove.* Rank \#3357. MSC 81S40 (Path integrals in quantum mechanics), 81Q20. arXiv quant-ph, hep-th. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#3069. MSC 81S40 (Path integrals in quantum mechanics), 81Q20. arXiv quant-ph, hep-th. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In Feynman's path-integral formulation, the transition amplitude from q<sub>i</sub> to q<sub>f</sub> is the sum over all histories weighted by e<sup>i S\[q\]/ℏ</sup>, where S\[q\] = ∫ L(q, q̇) dt is the classical action.
 
@@ -932,7 +932,7 @@
 
 **Remember:** Defining dA/dt = (iℏ)⁻¹\[A, H\] makes Ehrenfest's theorem d⟨A⟩/dt = (iℏ)⁻¹⟨\[A, H\]⟩ mirror classical Poisson brackets.
 
-*True by definition.* Rank \#4168. MSC 81S08 (Canonical quantization), 81Q05. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#3540. MSC 81S08 (Canonical quantization), 81Q05. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In the Heisenberg picture, an observable A evolves by A(t) = e<sup>itH/ℏ</sup> A e<sup>−itH/ℏ</sup>, satisfying the Heisenberg equation of motion dA/dt = (iℏ)⁻¹\[A, H\] + ∂A/∂t.
 
@@ -950,7 +950,7 @@
 
 **Remember:** Building N-body Fock states via a<sub>k</sub>† makes one-body operators ∑ h<sub>ij</sub> a<sub>i</sub>† a<sub>j</sub> and conserves N visibly.
 
-*Makes the theorem clean to state or prove.* Rank \#4193. MSC 81S05 (Commutation relations and statistics as related to quantum mechanics (general)), 81V70. arXiv quant-ph, cond-mat.str-el. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#2494. MSC 81S05 (Commutation relations and statistics as related to quantum mechanics (general)), 81V70. arXiv quant-ph, cond-mat.str-el. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Second quantization represents indistinguishable many-body states in Fock space by applying mode creation operators a<sub>k</sub>† to the vacuum \|0⟩, lifting one-body operators to ∑ h<sub>ij</sub> a<sub>i</sub>† a<sub>j</sub> and pair interactions to ½ ∑ V<sub>ijkl</sub> a<sub>i</sub>† a<sub>j</sub>† a<sub>l</sub> a<sub>k</sub>.
 
@@ -968,7 +968,7 @@
 
 **Remember:** Splitting ⟨ΔA ψ, ΔB ψ⟩ into real anticommutator and imaginary commutator sharpens Cauchy–Schwarz cleanly.
 
-*True by definition.* Rank \#5573. MSC 81S07 (Uncertainty relations, also entropic), 81S30. arXiv quant-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#6439. MSC 81S07 (Uncertainty relations, also entropic), 81S30. arXiv quant-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For centered observables ΔA = A − ⟨A⟩ and ΔB = B − ⟨B⟩, their symmetrized covariance is Cov(A, B) = ½⟨{ΔA, ΔB}⟩, the real part of the complex inner product ⟨ΔA ψ, ΔB ψ⟩.
 
@@ -986,7 +986,7 @@
 
 **Remember:** Defining Q(α) = π⁻¹ ⟨α\|ρ\|α⟩ directly as a coherent-state expectation guarantees Q(α) ≥ 0 everywhere on phase space.
 
-*True by definition.* Rank \#9909. MSC 81S30 (Phase-space methods including Wigner distributions, etc. applied to problems in quantum mechanics), 81R30. arXiv quant-ph, physics.optics. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#9233. MSC 81S30 (Phase-space methods including Wigner distributions, etc. applied to problems in quantum mechanics), 81R30. arXiv quant-ph, physics.optics. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The Husimi Q representation of a bosonic density operator ρ is the phase-space function Q(α) = π⁻¹ ⟨α\|ρ\|α⟩ evaluated on canonical coherent states \|α⟩.
 
@@ -1004,7 +1004,7 @@
 
 **Remember:** Multiplying site j's lowering operator by earlier ±1 parity signs turns distant spin commutators into anticommutators.
 
-*Rules out counterexamples.* Rank \#12123. MSC 81T25 (Quantum field theory on lattices), 81R15, 82B23. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Rules out counterexamples.* Rank \#7974. MSC 81T25 (Quantum field theory on lattices), 81R15, 82B23. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** On an ordered finite chain of two-state spins, the Jordan–Wigner operator aⱼ is a product of operators at site j and at all earlier sites. At site j it is the lowering operator L, which sends the upper state to the lower state and the lower state to zero. At every earlier site it is the diagonal sign operator with entries +1 and −1.
 
@@ -1022,7 +1022,7 @@
 
 **Remember:** Taking the long-time sinc² limit over a continuum of final states reduces decay rates directly to (2π/ℏ)\|⟨f\|V\|i⟩\|² ρ(E<sub>f</sub>).
 
-*Makes the theorem clean to state or prove.* Rank \#2039. MSC 81U90 (Particle decays), 81Q15. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#2565. MSC 81U90 (Particle decays), 81Q15. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** In first-order time-dependent perturbation theory for a discrete state \|i⟩ weakly coupled by V to a continuum of final states with density ρ(E), Fermi's golden rule defines the transition rate as the long-time limit of P<sub>i→f</sub>(t)/t.
 
@@ -1040,7 +1040,7 @@
 
 **Remember:** Writing ψ = exp(iS/ℏ) makes classically forbidden barriers exponentially damped with transmission T ≈ exp(−2∫κ dx).
 
-*Makes the theorem clean to state or prove.* Rank \#4222. MSC 81U26 (Tunneling in quantum theory), 81Q20. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#6365. MSC 81U26 (Tunneling in quantum theory), 81Q20. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The WKB approximation represents the 1D Schrödinger wavefunction in exponential phase-amplitude form ψ(x) = exp(i S(x)/ℏ) and expands S(x) = S<sub>0</sub> + ℏ S<sub>1</sub> + ⋯ in powers of ℏ.
 
@@ -1058,7 +1058,7 @@
 
 **Remember:** Defining a by lim<sub>k→0</sub> k cot δ<sub>0</sub> = −1/a fixes the universal low-energy cross section σ = 4πa².
 
-*Makes the theorem clean to state or prove.* Rank \#9141. MSC 81U05 (2-body potential quantum scattering theory), 81V73. arXiv quant-ph, cond-mat.quant-gas. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#7573. MSC 81U05 (2-body potential quantum scattering theory), 81V73. arXiv quant-ph, cond-mat.quant-gas. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** For a short-range central potential decaying faster than r<sup>−3</sup>, the s-wave scattering length a is defined by the zero-energy limit −1/a = lim<sub>k→0</sub> k cot δ<sub>0</sub>(k) of the l = 0 phase shift.
 
@@ -1076,7 +1076,7 @@
 
 **Remember:** Substituting the free incident wave into Lippmann–Schwinger makes f(k′, k) proportional to the Fourier transform of V.
 
-*True by definition.* Rank \#9939. MSC 81U05 (2-body potential quantum scattering theory), 74J20. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#3955. MSC 81U05 (2-body potential quantum scattering theory), 74J20. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The first Born approximation replaces the unknown exact scattering state ψ(r) inside the Lippmann–Schwinger integral equation by the known incident plane wave e<sup>ik·r</sup>.
 
@@ -1094,7 +1094,7 @@
 
 **Remember:** Because unitary survival starts as 1 − (ΔE·t/ℏ)², N projective checks over time T keep survival at (1 − O(1/N²))<sup>N</sup> → 1.
 
-*True by definition.* Rank \#9965. MSC 81U90 (Particle decays), 81P15. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#5899. MSC 81U90 (Particle decays), 81P15. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** For an unstable state \|ψ<sub>0</sub>⟩ in the domain of a self-adjoint Hamiltonian H, the unitary survival probability is P(t) = \|⟨ψ<sub>0</sub>\|e<sup>−iHt/ℏ</sup>\|ψ<sub>0</sub>⟩\|², subjected to N repeated projective survival measurements at intervals τ = T/N.
 
@@ -1112,7 +1112,7 @@
 
 **Remember:** Replacing particle positions by hierarchical cluster-relative vectors eliminates cross-derivatives in the N-body Laplacian.
 
-*True by definition.* Rank \#10601. MSC 81U10 (n-body potential quantum scattering theory), 70F10. arXiv math-ph, quant-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#5896. MSC 81U10 (n-body potential quantum scattering theory), 70F10. arXiv math-ph, quant-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Jacobi coordinates for N particles replace individual positions x<sub>1</sub>, …, x<sub>N</sub> with the total center of mass R together with N − 1 translation-invariant relative vectors joining successive subcluster centers of mass.
 
@@ -1130,7 +1130,7 @@
 
 **Remember:** Rewriting Schrödinger as \|ψ±⟩ = \|φ⟩ + (E − H<sub>0</sub> ± iε)⁻¹V\|ψ±⟩ encodes outgoing waves and generates Born series.
 
-*Makes the theorem clean to state or prove.* Rank \#11112. MSC 81U05 (2-body potential quantum scattering theory). arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#7191. MSC 81U05 (2-body potential quantum scattering theory). arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For a Hamiltonian H = H<sub>0</sub> + V and free eigenstate H<sub>0</sub>\|φ⟩ = E\|φ⟩, the Lippmann–Schwinger equation is the integral equation \|ψ±⟩ = \|φ⟩ + (E − H<sub>0</sub> ± iε)⁻¹ V \|ψ±⟩ as ε ↓ 0.
 
@@ -1148,7 +1148,7 @@
 
 **Remember:** Each radial l-wave phase shift δ<sub>l</sub> makes S<sub>l</sub> = e<sup>2iδ<sub>l</sub></sup> unitary and bounds σ<sub>l</sub> ≤ 4π(2l + 1)/k².
 
-*True by definition.* Rank \#12765. MSC 81U05 (2-body potential quantum scattering theory). arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#8020. MSC 81U05 (2-body potential quantum scattering theory). arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** In central-potential scattering at wavenumber k, expanding the wave in spherical harmonics assigns each angular momentum l a real phase shift δ<sub>l</sub> via the asymptotic radial wave sin(kr − lπ/2 + δ<sub>l</sub>).
 
@@ -1166,7 +1166,7 @@
 
 **Remember:** Swapping two identical fermions negates the wavefunction, so any state with two equal orbitals must vanish.
 
-*True by definition.* Rank \#1226. MSC 81V74 (Fermionic systems in quantum theory), 81S05, 15A75. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1345. MSC 81V74 (Fermionic systems in quantum theory), 81S05, 15A75. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A state of N identical particles has one coefficient for each list of N one-particle basis labels. The state is antisymmetric if swapping two entries of the list reverses the sign of the coefficient. Identical fermions, such as electrons, have antisymmetric states.
 
@@ -1182,7 +1182,7 @@
 
 **Remember:** Replacing ∂\_μ with D\_μ = ∂\_μ + iqA\_μ builds the exact QED vertex and gauge-invariant currents with zero free couplings.
 
-*True by definition.* Rank \#2712. MSC 81V10 (Electromagnetic interaction; quantum electrodynamics), 81T13. arXiv hep-th, quant-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2751. MSC 81V10 (Electromagnetic interaction; quantum electrodynamics), 81T13. arXiv hep-th, quant-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Minimal coupling inserts the electromagnetic four-potential A\_μ into a free matter Lagrangian solely by replacing every spacetime derivative ∂\_μ with the U(1) gauge-covariant derivative D\_μ = ∂\_μ + iqA\_μ.
 
@@ -1200,7 +1200,7 @@
 
 **Remember:** Restricting N-fermion trial states to determinants det\[χ<sub>i</sub>(x<sub>j</sub>)\] enforces Pauli exclusion and exchange automatically.
 
-*True by definition.* Rank \#3395. MSC 81V45 (Atomic physics), 81V55, 81V74. arXiv physics.atom-ph, quant-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#3488. MSC 81V45 (Atomic physics), 81V55, 81V74. arXiv physics.atom-ph, quant-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A Slater determinant Ψ(x<sub>1</sub>, …, x<sub>N</sub>) = (N!)⁻¹/² det\[χ<sub>i</sub>(x<sub>j</sub>)\] constructs an antisymmetric N-fermion trial wavefunction from N orthonormal single-particle spin-orbitals χ<sub>1</sub>, …, χ<sub>N</sub>.
 
@@ -1218,7 +1218,7 @@
 
 **Remember:** Clamping heavy nuclear coordinates R turns electronic eigenvalues E<sub>n</sub>(R) into effective potentials for nuclear motion.
 
-*Makes the theorem clean to state or prove.* Rank \#3433. MSC 81V55 (Molecular physics). arXiv physics.chem-ph, math-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#3260. MSC 81V55 (Molecular physics). arXiv physics.chem-ph, math-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Born–Oppenheimer approximation factors a molecular wavefunction as Ψ(r, R) = χ(R) φ<sub>n</sub>(r; R), where φ<sub>n</sub>(r; R) is an eigenstate of the clamped-nuclei electronic Hamiltonian at fixed nuclear geometry R with energy E<sub>n</sub>(R).
 
@@ -1236,7 +1236,7 @@
 
 **Remember:** Requiring permutations to act by phases forces swap signs to square to 1 and be conjugate, leaving ±1.
 
-*True by definition. Confidence: medium.* Rank \#5605. MSC 81V72 (Particle exchange symmetries in quantum theory (general)), 81V73, 81V74. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition. Confidence: medium.* Rank \#4637. MSC 81V72 (Particle exchange symmetries in quantum theory (general)), 81V73, 81V74. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** N particles are indistinguishable if permuting the arguments of their nonzero wavefunction ψ only multiplies it by a phase. That is, σψ = s(σ)ψ with \|s(σ)\| = 1 for every permutation σ.
 
@@ -1254,7 +1254,7 @@
 
 **Remember:** Treating proton and neutron as an internal SU(2) doublet lets Clebsch–Gordan algebra predict mirror nuclei and ratios.
 
-*True by definition.* Rank \#5643. MSC 81V35 (Nuclear physics), 81R05. arXiv nucl-th, hep-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3793. MSC 81V35 (Nuclear physics), 81R05. arXiv nucl-th, hep-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Heisenberg's isospin formalism models the proton and neutron as the I<sub>3</sub> = +½ and I<sub>3</sub> = −½ states of a single nucleon doublet transforming under an internal SU(2) symmetry preserved by the strong nuclear force.
 
@@ -1272,7 +1272,7 @@
 
 **Remember:** Normalizing magnetism by orbital ratio μ = g(q/2m)S exposes g = 2 straight from squaring the minimal Dirac operator.
 
-*True by definition.* Rank \#6465. MSC 81V60 (Mono-, di- and multipole moments (EM and other), gyromagnetic relations), 81V10. arXiv quant-ph, hep-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#5104. MSC 81V60 (Mono-, di- and multipole moments (EM and other), gyromagnetic relations), 81V10. arXiv quant-ph, hep-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The dimensionless g-factor characterizes a particle's magnetic dipole moment μ = g (q/(2m)) S relative to the classical orbital magneton q/(2m) associated with its angular momentum S.
 
@@ -1290,7 +1290,7 @@
 
 **Remember:** Dropping counter-rotating terms conserves N = a†a + σ\_+σ\_−, splitting cavity QED into exact 2×2 Rabi-splitting blocks.
 
-*Makes the theorem clean to state or prove.* Rank \#7516. MSC 81V80 (Quantum optics). arXiv quant-ph, physics.optics. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#6410. MSC 81V80 (Quantum optics). arXiv quant-ph, physics.optics. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Jaynes–Cummings Hamiltonian H = ℏω a†a + ½ℏω<sub>0</sub> σ<sub>z</sub> + ℏg(a† σ\_− + a σ\_+) couples a two-level atom to a single quantized cavity mode under the rotating-wave approximation.
 
@@ -1308,7 +1308,7 @@
 
 **Remember:** Strong attractive −f(r) L·S coupling lowers high-j = l + ½ orbitals across shells, generating magic numbers 28–126.
 
-*Makes the theorem clean to state or prove.* Rank \#7555. MSC 81V35 (Nuclear physics). arXiv nucl-th. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#5394. MSC 81V35 (Nuclear physics). arXiv nucl-th. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The nuclear shell model treats nucleons as independent fermions moving in a central mean-field potential (such as Woods–Saxon) augmented by a strong attractive spin–orbit interaction −V<sub>so</sub>(r) L·S.
 
@@ -1326,7 +1326,7 @@
 
 **Remember:** Absorbing crystal bands into effective masses m<sub>e</sub>\*, m<sub>h</sub>\* and ε turns Wannier excitons into a rescaled hydrogen atom.
 
-*Makes the theorem clean to state or prove.* Rank \#9988. MSC 81V65 (Quantum dots as quasi particles), 81V70. arXiv cond-mat.mes-hall, cond-mat.mtrl-sci. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#5199. MSC 81V65 (Quantum dots as quasi particles), 81V70. arXiv cond-mat.mes-hall, cond-mat.mtrl-sci. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A Wannier–Mott exciton is an electrically neutral bound quasiparticle formed by a conduction-band electron of effective mass m<sub>e</sub>\* and a valence-band hole of effective mass m<sub>h</sub>\* interacting through a dielectric-screened Coulomb potential −e²/(4πεr).
 
@@ -1344,7 +1344,7 @@
 
 **Remember:** Confining carriers in all 3D makes the resolvent compact, replacing continuous bands with size-tunable atomic shells.
 
-*True by definition.* Rank \#10628. MSC 81V65 (Quantum dots as quasi particles). arXiv cond-mat.mes-hall, quant-ph. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#3243. MSC 81V65 (Quantum dots as quasi particles). arXiv cond-mat.mes-hall, quant-ph. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A quantum dot is a nanoscale semiconductor structure confining conduction electrons and valence holes in all three spatial dimensions on scales comparable to their de Broglie wavelength.
 
@@ -1362,7 +1362,7 @@
 
 **Remember:** Conjugating by S(r) = exp(r(a² − a†²)/2) scales X by e<sup>−r</sup> and Y by e<sup>r</sup>, beating shot noise at constant area.
 
-*True by definition.* Rank \#13290. MSC 81V80 (Quantum optics), 81R30. arXiv quant-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#7779. MSC 81V80 (Quantum optics), 81R30. arXiv quant-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For quadratures X = (a + a†)/2 and Y = (a − a†)/(2i), the real squeezing operator is S(r) = exp(r(a² − a†²)/2), and S(r)\|α⟩ is a squeezed coherent state.
 
@@ -1380,7 +1380,7 @@
 
 **Remember:** Requiring id<sub>k</sub> ⊗ Φ to preserve positivity for all ancillas makes the Choi matrix positive, giving ∑ E<sub>i</sub> X E<sub>i</sub>†.
 
-*Rules out counterexamples.* Rank \#1113. MSC 81P47 (Quantum channels, fidelity), 46L07, 15B48. arXiv quant-ph, math.OA. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#3971. MSC 81P47 (Quantum channels, fidelity), 46L07, 15B48. arXiv quant-ph, math.OA. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A linear map φ between matrix algebras is completely positive if it stays positive when applied to one part of a larger system. That is, id ⊗ φ sends positive semidefinite k×k block matrices to positive semidefinite ones, for every k. The Choi matrix of φ has (i, j) block φ(Eᵢⱼ), where Eᵢⱼ has entry 1 at (i, j) and 0 elsewhere.
 
@@ -1399,7 +1399,7 @@
 
 **Remember:** Every completely positive channel lifts to an isometry V into system plus environment, followed by partial trace.
 
-*Makes the theorem clean to state or prove.* Rank \#2200. MSC 81P47 (Quantum channels, fidelity), 81R15. arXiv quant-ph, math.OA. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#5759. MSC 81P47 (Quantum channels, fidelity), 81R15. arXiv quant-ph, math.OA. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Stinespring dilation of a completely positive trace-preserving map Φ on system A consists of an environment Hilbert space E and an isometry V : H<sub>A</sub> → H<sub>B</sub> ⊗ H<sub>E</sub> such that Φ(ρ) = Tr<sub>E</sub>(V ρ V†).
 
@@ -1417,7 +1417,7 @@
 
 **Remember:** Defining D(ρ‖σ) = Tr(ρ(log ρ − log σ)) makes subadditivity and Holevo's bound instant cases of monotonicity.
 
-*Makes the theorem clean to state or prove.* Rank \#2228. MSC 81P17 (Quantum entropies), 81P45. arXiv quant-ph, math-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#6251. MSC 81P17 (Quantum entropies), 81P45. arXiv quant-ph, math-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The quantum relative entropy (Umegaki divergence) between density operators ρ and σ is D(ρ‖σ) = Tr(ρ(log ρ − log σ)) when supp(ρ) ⊂ supp(σ), and +∞ otherwise.
 
@@ -1436,7 +1436,7 @@
 
 **Remember:** Writing I(A:C\|B) = S(AB) + S(BC) − S(B) − S(ABC) shows discarding C cannot raise mutual information.
 
-*Makes the theorem clean to state or prove.* Rank \#2895. MSC 81P17 (Quantum entropies), 81P45. arXiv quant-ph, math-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#7981. MSC 81P17 (Quantum entropies), 81P45. arXiv quant-ph, math-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a tripartite quantum state ρ<sub>ABC</sub>, the quantum conditional mutual information is I(A:C\|B) = S(AB) + S(BC) − S(B) − S(ABC), where S is the von Neumann entropy.
 
@@ -1454,7 +1454,7 @@
 
 **Remember:** Stacking Kraus matrices factors the single Choi matrix as AA† = BB†, relating Kraus lists by a unitary.
 
-*True by definition.* Rank \#2920. MSC 81P47 (Quantum channels, fidelity). arXiv quant-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5076. MSC 81P47 (Quantum channels, fidelity). arXiv quant-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Choi matrix of a linear map Φ on matrices, in a fixed input basis, is the block matrix whose (i, j) block is Φ(\|i⟩⟨j\|). A Kraus list for Φ is a finite list of matrices Eₖ with Φ(X) = ∑ₖ EₖXEₖ† for all X.
 
@@ -1472,7 +1472,7 @@
 
 **Remember:** Fixing a subspace by commuting Pauli checks makes any anticommuting error flip a check eigenvalue to −1.
 
-*True by definition.* Rank \#4411. MSC 81P73 (Computational stability and error-correcting codes for quantum computation and communication processing), 81P70. arXiv quant-ph, cs.IT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#7162. MSC 81P73 (Computational stability and error-correcting codes for quantum computation and communication processing), 81P70. arXiv quant-ph, cs.IT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Pauli operators on n qubits are tensor products of I, X, Y and Z, times ±1 or ±i. A stabilizer code is the space of n-qubit states fixed by every element of a commuting group of Pauli operators that excludes −I. Each element of the group is called a check, and it has value +1 on the code.
 
@@ -1488,7 +1488,7 @@
 
 **Remember:** Defining Clifford gates as the Pauli-group normalizer lets classical code track n stabilizer generators in poly(n).
 
-*True by definition.* Rank \#4445. MSC 81P65 (Quantum gates), 81P68. arXiv quant-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8261. MSC 81P65 (Quantum gates), 81P68. arXiv quant-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The n-qubit Clifford group is the normalizer of the n-qubit Pauli group inside U(2<sup>n</sup>), generated by Hadamard (H), phase (S), and CNOT gates. A stabilizer circuit applies Clifford gates and Pauli measurements to computational basis inputs.
 
@@ -1507,7 +1507,7 @@
 
 **Remember:** Requiring commuting observables to satisfy functional identities lets a finite orthogonal set yield a parity clash.
 
-*Rules out counterexamples.* Rank \#5197. MSC 81P13 (Contextuality in quantum theory), 81P10. arXiv quant-ph. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#8181. MSC 81P13 (Contextuality in quantum theory), 81P10. arXiv quant-ph. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A noncontextual hidden-variable assignment assigns each observable A a definite eigenvalue v(A) independently of which commuting observables are measured alongside it, preserving algebraic relations among commuting observables.
 
@@ -1526,7 +1526,7 @@
 
 **Remember:** Group commutators shrink error ε to O(ε<sup>3/2</sup>), so any inverse-closed dense SU(2) gate set hits ε in O(log<sup>c</sup>(1/ε)).
 
-*Makes the theorem clean to state or prove.* Rank \#5227. MSC 81P65 (Quantum gates), 81P68. arXiv quant-ph. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#9639. MSC 81P65 (Quantum gates), 81P68. arXiv quant-ph. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A finite inverse-closed subset G ⊂ SU(2) is universal if the subgroup it generates is dense in SU(2). A balanced group commutator of ε-close gates U, V is U V U† V†.
 
@@ -1545,7 +1545,7 @@
 
 **Remember:** Projecting ρ<sup>⊗n</sup> onto eigenstates near weight 2<sup>−nS(ρ)</sup> captures probability 1 − δ in 2<sup>n(S+ε)</sup> dimensions.
 
-*Makes the theorem clean to state or prove.* Rank \#5843. MSC 81P70 (Quantum coding (general)), 81P17. arXiv quant-ph, math.IT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#10702. MSC 81P70 (Quantum coding (general)), 81P17. arXiv quant-ph, math.IT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a density operator ρ = ∑ λ<sub>x</sub> \|x⟩⟨x\|, the ε-typical subspace T<sub>n,ε</sub> of H<sup>⊗n</sup> is spanned by eigenbasis strings \|x<sub>1</sub>⋯x<sub>n</sub>⟩ whose product probability λ<sub>x<sub>1</sub></sub>⋯λ<sub>x<sub>n</sub></sub> lies between 2<sup>−n(S(ρ)+ε)</sup> and 2<sup>−n(S(ρ)−ε)</sup>.
 
@@ -1563,7 +1563,7 @@
 
 **Remember:** Choosing classical codes C<sub>2</sub> ⊂ C<sub>1</sub> makes X-checks from C<sub>2</sub> and Z-checks from C<sub>1</sub>⊥ automatically commute.
 
-*True by definition.* Rank \#5866. MSC 81P73 (Computational stability and error-correcting codes for quantum computation and communication processing), 81P70, 94B05. arXiv quant-ph, cs.IT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#9309. MSC 81P73 (Computational stability and error-correcting codes for quantum computation and communication processing), 81P70, 94B05. arXiv quant-ph, cs.IT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Given binary linear codes C<sub>2</sub> ⊂ C<sub>1</sub> ⊂ 𝔽<sub>2</sub><sup>n</sup> (equivalently C<sub>1</sub>⊥ ⊂ C<sub>2</sub>⊥), the Calderbank–Shor–Steane (CSS) code is the stabilizer code with Z-checks from rows of H(C<sub>1</sub>) and X-checks from rows of H(C<sub>2</sub>⊥).
 
@@ -1582,7 +1582,7 @@
 
 **Remember:** A pure bipartite state \|Φ⟩⟨Φ\|<sub>AB</sub> forces every extension to factor as \|Φ⟩⟨Φ\| ⊗ ρ<sub>E</sub>, locking out Eve.
 
-*True by definition.* Rank \#5900. MSC 81P94 (Quantum cryptography (quantum-theoretic aspects)), 81P40, 81P42. arXiv quant-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#10090. MSC 81P94 (Quantum cryptography (quantum-theoretic aspects)), 81P40, 81P42. arXiv quant-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Entanglement monogamy restricts how entanglement is shared across subsystems: for three qubits, the Coffman–Kundu–Wootters tangle obeys τ(A:B) + τ(A:C) ≤ τ(A:BC), and maximally entangled pairs cannot share correlations with a third system.
 
@@ -1601,7 +1601,7 @@
 
 **Remember:** Extending noncontextual probabilities from projections to all effects 0 ≤ E ≤ I forces trace form even for qubits.
 
-*Rules out counterexamples.* Rank \#6674. MSC 81P15 (Quantum measurement theory, state operations, state preparations), 81P16. arXiv quant-ph. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#4831. MSC 81P15 (Quantum measurement theory, state operations, state preparations), 81P16. arXiv quant-ph. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** An effect is an operator E with 0 ≤ E ≤ I. A discrete POVM, a generalized measurement, is a finite or countable family of effects that sums weakly to I. A noncontextual probability rule assigns each effect one number in \[0,1\], whatever POVM contains it, and these numbers sum to one on each discrete POVM.
 
@@ -1620,7 +1620,7 @@
 
 **Remember:** Requiring PA†BP = c<sub>AB</sub>P for code projector P is bilinear in A and B, so correcting basis errors corrects their span.
 
-*True by definition.* Rank \#6700. MSC 81P73 (Computational stability and error-correcting codes for quantum computation and communication processing). arXiv quant-ph. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#9276. MSC 81P73 (Computational stability and error-correcting codes for quantum computation and communication processing). arXiv quant-ph. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Let P be the orthogonal projection onto a code, a subspace of the state space. A list of errors satisfies the Knill–Laflamme condition if PA†BP is a scalar multiple of P for all A, B in the list.
 
@@ -1638,7 +1638,7 @@
 
 **Remember:** Commuting vertex X and plaquette Z checks on a torus obey two global constraints, leaving 4 ground states.
 
-*True by definition.* Rank \#6735. MSC 81P73 (Computational stability and error-correcting codes for quantum computation and communication processing). arXiv quant-ph, cond-mat.str-el. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8808. MSC 81P73 (Computational stability and error-correcting codes for quantum computation and communication processing). arXiv quant-ph, cond-mat.str-el. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Put one qubit on each edge of a d × d square grid drawn on a torus, 2d<sup>2</sup> qubits in all. The vertex check A<sub>v</sub> is the product of the Pauli X operators on the four edges at the vertex v, and the plaquette check B<sub>p</sub> is the product of the Pauli Z operators on the four edges around the face p. The code space is the set of states that every check fixes.
 
@@ -1656,7 +1656,7 @@
 
 **Remember:** Lifting POVM effects E<sub>k</sub> = V† P<sub>k</sub> V via an isometry V reduces any generalized measurement to projections.
 
-*Makes the theorem clean to state or prove.* Rank \#6760. MSC 81P15 (Quantum measurement theory, state operations, state preparations), 47A20. arXiv quant-ph, math.FA. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#9895. MSC 81P15 (Quantum measurement theory, state operations, state preparations), 47A20. arXiv quant-ph, math.FA. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A positive operator-valued measure (POVM) is a family of positive operators {E<sub>k</sub>} on H summing to I. A Naimark dilation embeds H via an isometry V: H → K into a larger Hilbert space K carrying orthogonal projections {P<sub>k</sub>} with ∑ P<sub>k</sub> = I and E<sub>k</sub> = V† P<sub>k</sub> V.
 
@@ -1675,7 +1675,7 @@
 
 **Remember:** Ordering sorted Schmidt weights by partial-sum majorization λ(ψ) ≺ λ(φ) decides arbitrary multi-round LOCC.
 
-*Makes the theorem clean to state or prove.* Rank \#6794. MSC 81P48 (LOCC, teleportation, dense coding, remote state operations, distillation), 81P40. arXiv quant-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#8945. MSC 81P48 (LOCC, teleportation, dense coding, remote state operations, distillation), 81P40. arXiv quant-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Local operations and classical communication (LOCC) allow two parties to perform arbitrary sequences of local quantum measurements conditioned on classical messages. A sorted probability vector x is majorized by y (x ≺ y) if every leading partial sum of x is at most that of y.
 
@@ -1693,7 +1693,7 @@
 
 **Remember:** Solving ∂\_θ ρ = (Lρ + ρL)/2 defines F<sub>Q</sub> = Tr(ρ L²), bounding every estimator variance by Cauchy–Schwarz.
 
-*Makes the theorem clean to state or prove.* Rank \#6822. MSC 81P50 (Quantum state estimation, approximate cloning), 81P15. arXiv quant-ph, math.ST. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#11062. MSC 81P50 (Quantum state estimation, approximate cloning), 81P15. arXiv quant-ph, math.ST. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** For a smooth one-parameter family of states ρ(θ), the symmetric logarithmic derivative L is the Hermitian operator solving ∂\_θ ρ = ½(Lρ + ρL), and the quantum Fisher information is F<sub>Q</sub>(θ) = Tr(ρ L²).
 
@@ -1711,7 +1711,7 @@
 
 **Remember:** Defining I<sub>c</sub>(ρ, N) = S(N(ρ)) − S((N⊗id)ψ\_ρ) gives the converse by data processing and pins capacity.
 
-*Makes the theorem clean to state or prove.* Rank \#7764. MSC 81P45 (Quantum information, communication, networks (quantum-theoretic aspects)), 81P47. arXiv quant-ph, math.IT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#10128. MSC 81P45 (Quantum information, communication, networks (quantum-theoretic aspects)), 81P47. arXiv quant-ph, math.IT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The coherent information of a state ρ through a quantum channel N is I<sub>c</sub>(ρ, N) = S(N(ρ)) − S((N ⊗ id)(\|ψ\_ρ⟩⟨ψ\_ρ\|)), where \|ψ\_ρ⟩ purifies ρ and the second term is the entropy exchange with the environment.
 
@@ -1730,7 +1730,7 @@
 
 **Remember:** Replacing distributivity by b = a ∨ (b ∧ a⊥) for a ≤ b fits Hilbert space while keeping commuting tests Boolean.
 
-*Makes the theorem clean to state or prove.* Rank \#8555. MSC 81P10 (Logical foundations of quantum mechanics; quantum logic (quantum-theoretic aspects)), 06C15, 03G12. arXiv quant-ph, math.LO. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#2712. MSC 81P10 (Logical foundations of quantum mechanics; quantum logic (quantum-theoretic aspects)), 06C15, 03G12. arXiv quant-ph, math.LO. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An orthomodular lattice is an orthocomplemented lattice satisfying the orthomodular law: whenever a ≤ b, b = a ∨ (b ∧ a⊥). In Birkhoff–von Neumann quantum logic, propositions are closed subspaces of a Hilbert space ordered by inclusion.
 
@@ -1748,7 +1748,7 @@
 
 **Remember:** Separable states form a compact convex set, so Hahn–Banach gives a Hermitian W with Tr(Wσ) ≥ 0 &gt; Tr(Wρ).
 
-*True by definition.* Rank \#8582. MSC 81P42 (Entanglement measures, concurrencies, separability criteria), 46N50. arXiv quant-ph. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#9806. MSC 81P42 (Entanglement measures, concurrencies, separability criteria), 46N50. arXiv quant-ph. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** An entanglement witness is a Hermitian operator W on H<sub>A</sub> ⊗ H<sub>B</sub> such that Tr(Wσ) ≥ 0 for every separable state σ, while Tr(Wρ) &lt; 0 for at least one entangled state ρ.
 
@@ -1767,7 +1767,7 @@
 
 **Remember:** Defining trace distance as max measurement bias makes channels shrink it because pulled-back tests stay valid.
 
-*True by definition. Confidence: medium.* Rank \#9350. MSC 81P47 (Quantum channels, fidelity), 81P18. arXiv quant-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition. Confidence: medium.* Rank \#12447. MSC 81P47 (Quantum channels, fidelity), 81P18. arXiv quant-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The trace distance of two quantum states is the largest total variation distance between the outcome distributions of one measurement applied to both. Total variation is the largest difference between the probabilities of one event.
 
@@ -1783,7 +1783,7 @@
 
 **Remember:** Broadcasting matches both marginals via correlations, so commuting states copy in their shared eigenbasis.
 
-*Rules out counterexamples.* Rank \#9381. MSC 81P50 (Quantum state estimation, approximate cloning). arXiv quant-ph. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#12015. MSC 81P50 (Quantum state estimation, approximate cloning). arXiv quant-ph. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A channel broadcasts a family of states if, for every state ρ in the family, both reduced states of its two-part output equal ρ. The two parts of the output may be correlated.
 
@@ -1801,7 +1801,7 @@
 
 **Remember:** Requiring POVM effects {E<sub>k</sub>} to span End(H) makes the linear map ρ ↦ (Tr(E<sub>k</sub> ρ)) injective, enabling tomography.
 
-*True by definition.* Rank \#10174. MSC 81P18 (Quantum state tomography, quantum state discrimination), 81P15. arXiv quant-ph. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#11710. MSC 81P18 (Quantum state tomography, quantum state discrimination), 81P15. arXiv quant-ph. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A POVM {E<sub>k</sub>} on a d-dimensional Hilbert space is informationally complete (IC) if its effects span the d²-dimensional space of all linear operators. A SIC-POVM is a minimal symmetric IC-POVM of d² rank-one effects with equal pairwise overlaps.
 
@@ -1819,7 +1819,7 @@
 
 **Remember:** Banning −I leaves only I with nonzero trace, so averaging the Pauli stabilizer group traces to 2<sup>n</sup>/\|S\|.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#10212. MSC 81P73 (Computational stability and error-correcting codes for quantum computation and communication processing). arXiv quant-ph. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples. Confidence: medium.* Rank \#11902. MSC 81P73 (Computational stability and error-correcting codes for quantum computation and communication processing). arXiv quant-ph. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Pauli operators on n qubits are tensor products of I, X, Y and Z, times ±1 or ±i. A stabilizer group is a commuting group of n-qubit Pauli operators that does not contain −I. Its stabilizer code is the space of vectors fixed by every element of the group.
 
@@ -1837,7 +1837,7 @@
 
 **Remember:** Defining fidelity as max \|⟨u, v⟩\| over purifications lets Stinespring isometries preserve or raise overlap.
 
-*True by definition. Confidence: medium.* Rank \#10795. MSC 81P47 (Quantum channels, fidelity). arXiv quant-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition. Confidence: medium.* Rank \#10595. MSC 81P47 (Quantum channels, fidelity). arXiv quant-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A purification of a state is a unit vector on a larger system whose reduced state is the given state. The fidelity of two states is the largest overlap \|⟨u, v⟩\| between purifications u and v of the two states on one larger system.
 
@@ -1855,7 +1855,7 @@
 
 **Remember:** Defining N(ρ) = (‖ρ<sup>T<sub>B</sub></sup>‖<sub>1</sub> − 1)/2 measures PPT violation by one trace norm and cannot rise under LOCC.
 
-*True by definition.* Rank \#10828. MSC 81P42 (Entanglement measures, concurrencies, separability criteria). arXiv quant-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#12193. MSC 81P42 (Entanglement measures, concurrencies, separability criteria). arXiv quant-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The negativity of a bipartite state ρ is N(ρ) = (‖ρ<sup>T<sub>B</sub></sup>‖<sub>1</sub> − 1)/2, equal to the sum of magnitudes of the negative eigenvalues of its partial transpose ρ<sup>T<sub>B</sub></sup>.
 
@@ -1873,7 +1873,7 @@
 
 **Remember:** Preparing states solely from measurement outcomes makes every reference-coupled output a product mixture.
 
-*True by definition.* Rank \#10862. MSC 81P47 (Quantum channels, fidelity). arXiv quant-ph. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*True by definition.* Rank \#11887. MSC 81P47 (Quantum channels, fidelity). arXiv quant-ph. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A measure-and-prepare channel measures its input and then prepares an output state chosen only from the recorded classical outcome. A channel breaks entanglement if, for every untouched reference system, the joint output is a mixture of product states.
 
@@ -1891,7 +1891,7 @@
 
 **Remember:** Taking sup ‖(Φ ⊗ I<sub>n</sub>)(X)‖<sub>1</sub> over all idle sizes n makes channel distinguishability invariant under ancillas.
 
-*True by definition.* Rank \#11655. MSC 81P47 (Quantum channels, fidelity), 47L25. arXiv quant-ph. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*True by definition.* Rank \#11776. MSC 81P47 (Quantum channels, fidelity), 47L25. arXiv quant-ph. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** The diamond norm of a linear map Φ on matrices is the supremum of the trace norm of (Φ ⊗ Iₙ)(X). The supremum is over every size n of idle system and every X of trace norm at most one. Here Iₙ is the identity map on n-by-n matrices, and the trace norm is the sum of singular values.
 
@@ -1907,7 +1907,7 @@
 
 **Remember:** Subtracting measurement info J(A\|B) from I(A:B) vanishes iff ρ is classical-quantum, not merely separable.
 
-*True by definition.* Rank \#11676. MSC 81P43 (Quantum discord), 81P17. arXiv quant-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#11618. MSC 81P43 (Quantum discord), 81P17. arXiv quant-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The quantum discord D(A\|B) = I(A:B) − max<sub>Π<sub>B</sub></sub> J(A\|Π<sub>B</sub>) is the gap between total quantum mutual information and the maximum classical information gained about A by a projective measurement on B.
 
@@ -1925,7 +1925,7 @@
 
 **Remember:** Splitting forward and backward drifts into current v and osmotic u velocities turns diffusion into ψ = √ρ e<sup>iS/ℏ</sup>.
 
-*Makes the theorem clean to state or prove.* Rank \#12393. MSC 81P20 (Stochastic mechanics (including stochastic electrodynamics)), 60J60. arXiv quant-ph, math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#9751. MSC 81P20 (Stochastic mechanics (including stochastic electrodynamics)), 60J60. arXiv quant-ph, math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In Nelson's stochastic mechanics, a diffusion process with forward drift b\_+ and backward drift b\_− has current velocity v = (b\_+ + b\_−)/2 and osmotic velocity u = (b\_+ − b\_−)/2 = (ℏ/2m) ∇ log ρ.
 
@@ -1943,7 +1943,7 @@
 
 **Remember:** Giving each outcome a CP map outputting probability times conditional state makes sequential measurements compose.
 
-*True by definition.* Rank \#13040. MSC 81P15 (Quantum measurement theory, state operations, state preparations). arXiv quant-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#12566. MSC 81P15 (Quantum measurement theory, state operations, state preparations). arXiv quant-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A finite-outcome quantum instrument gives one completely positive linear map on density matrices per outcome, and these maps sum to a trace-preserving map. Completely positive means positive even when the map acts on part of a larger system. The output of each map is unnormalized: it is the outcome probability times the conditional state.
 
@@ -1961,7 +1961,7 @@
 
 **Remember:** Taking the infimum of average pure-state entropy over all decompositions guarantees mixing never raises entanglement.
 
-*True by definition.* Rank \#13195. MSC 81P42 (Entanglement measures, concurrencies, separability criteria). arXiv quant-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#13164. MSC 81P42 (Entanglement measures, concurrencies, separability criteria). arXiv quant-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A decomposition of a finite-dimensional bipartite state writes it as a probability mixture of pure states. The entanglement of formation of the state is the infimum, over all decompositions, of the average entanglement of the pure states. The entanglement of a pure state is the entropy −∑ p log₂ p of the eigenvalues p of either reduced state.
 
@@ -1979,7 +1979,7 @@
 
 **Remember:** Parallel transport P(t)ψ′(t) = 0 around a loop of eigenlines gives a phase independent of local gauge choices.
 
-*True by definition.* Rank \#2956. MSC 81Q70 (Differential geometric methods, including holonomy, Berry and Hannay phases, Aharonov-Bohm effect, etc. in quantum theory), 53C05, 53C80. arXiv quant-ph, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1570. MSC 81Q70 (Differential geometric methods, including holonomy, Berry and Hannay phases, Aharonov-Bohm effect, etc. in quantum theory), 53C05, 53C80. arXiv quant-ph, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Take a smooth closed loop of lines, each the eigenspace of an isolated simple eigenvalue, with P(t) the projection onto the line at parameter t. Berry transport moves a unit vector ψ(t) in the line so that P(t)ψ′(t) = 0. The Berry phase factor is the scalar by which the vector at the end of the loop differs from the starting vector.
 
@@ -1998,7 +1998,7 @@
 
 **Remember:** Defining the Kato adiabatic generator by \[P′, P\] intertwines instantaneous eigenspaces up to O(1/(T Δ²)) leakage.
 
-*Makes the theorem clean to state or prove.* Rank \#4482. MSC 81Q15 (Perturbation theories for operators and differential equations in quantum theory), 81Q70. arXiv quant-ph, math-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#6157. MSC 81Q15 (Perturbation theories for operators and differential equations in quantum theory), 81Q70. arXiv quant-ph, math-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a smooth time-dependent Hamiltonian H(s) (s = t/T) with spectral projection P(s) separated by gap Δ &gt; 0, the Kato adiabatic generator is H<sub>ad</sub>(s) = T H(s) + i\[P′(s), P(s)\], which evolves P(0) exactly to P(s).
 
@@ -2017,7 +2017,7 @@
 
 **Remember:** Writing P(λ) = −(2πi)⁻¹ ∮ (H(λ) − z)⁻¹ dz keeps rank P(λ) constant and makes Rayleigh–Schrödinger series converge.
 
-*Makes the theorem clean to state or prove.* Rank \#5925. MSC 81Q15 (Perturbation theories for operators and differential equations in quantum theory), 47A55. arXiv math.SP, math-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#7472. MSC 81Q15 (Perturbation theories for operators and differential equations in quantum theory), 47A55. arXiv math.SP, math-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For an isolated spectral subset separated by a closed contour Γ from the rest of σ(H(λ)), the Riesz spectral projection is the holomorphic functional calculus integral P(λ) = −(2πi)⁻¹ ∮\_Γ (H(λ) − z)⁻¹ dz.
 
@@ -2035,7 +2035,7 @@
 
 **Remember:** Diagonalizing invariant ensembles inserts the Vandermonde factor ∏ \|λ<sub>i</sub> − λ<sub>j</sub>\|<sup>β</sup>, forcing level repulsion.
 
-*True by definition.* Rank \#5960. MSC 81Q50 (Quantum chaos), 15B52. arXiv math-ph, nlin.CD. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#892. MSC 81Q50 (Quantum chaos), 15B52. arXiv math-ph, nlin.CD. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A Gaussian invariant random-matrix ensemble (GOE, GUE, GSE with Dyson index β = 1, 2, 4) assigns probability density proportional to exp(−c Tr H²) on real symmetric, complex Hermitian, or quaternionic self-dual matrices.
 
@@ -2054,7 +2054,7 @@
 
 **Remember:** Simplex-averaging 1/(A<sub>1</sub>⋯A<sub>n</sub>) into (n−1)! ∫ (∑ α<sub>i</sub> A<sub>i</sub>)<sup>−n</sup> dα collapses loop momenta into one shifted square.
 
-*Makes the theorem clean to state or prove.* Rank \#7798. MSC 81Q30 (Feynman integrals and graphs; applications of algebraic topology and algebraic geometry), 81T18. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#9409. MSC 81Q30 (Feynman integrals and graphs; applications of algebraic topology and algebraic geometry), 81T18. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Feynman parametrization rewrites a product of propagator denominators as 1/(A<sub>1</sub>⋯A<sub>n</sub>) = (n − 1)! ∫<sub>Δ</sub> dα<sub>1</sub>⋯dα<sub>n</sub> δ(1 − ∑ α<sub>i</sub>) (∑ α<sub>i</sub> A<sub>i</sub>)<sup>−n</sup> over the standard simplex.
 
@@ -2073,7 +2073,7 @@
 
 **Remember:** Weighting Tr(e<sup>−βH</sup>) by (−1)<sup>F</sup> cancels all excited boson–fermion pairs, leaving a β-invariant ground index.
 
-*True by definition.* Rank \#8611. MSC 81Q60 (Supersymmetry and quantum mechanics). arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#9195. MSC 81Q60 (Supersymmetry and quantum mechanics). arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** In supersymmetric quantum mechanics, the state space splits into orthogonal even and odd parts. A self-adjoint operator Q swaps the two parts, and Q² = H is the energy operator. The Witten index at inverse temperature β is the signed trace: the trace of exp(−βH) on even states minus that on odd states.
 
@@ -2091,7 +2091,7 @@
 
 **Remember:** Projecting ⟨dψ\|(1 − \|ψ⟩⟨ψ\|)\|dψ⟩ kills phase gauge shifts and unifies ray distance with Berry curvature.
 
-*True by definition.* Rank \#8644. MSC 81Q70 (Differential geometric methods, including holonomy, Berry and Hannay phases, Aharonov-Bohm effect, etc. in quantum theory), 53C55. arXiv quant-ph, math-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#3388. MSC 81Q70 (Differential geometric methods, including holonomy, Berry and Hannay phases, Aharonov-Bohm effect, etc. in quantum theory), 53C55. arXiv quant-ph, math-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** On projective ray space ℂℙ<sup>n</sup>, the quantum geometric tensor Q<sub>ij</sub> = ⟨∂<sub>i</sub> ψ\|(I − \|ψ⟩⟨ψ\|)\|∂j ψ⟩ is a Hermitian positive-semidefinite form whose real part is the Fubini–Study metric g{ij} and whose imaginary part is −½ times the Berry curvature Ω<sub>ij</sub>.
 
@@ -2109,7 +2109,7 @@
 
 **Remember:** Expressing lead current through the transmission block t of S quantizes ballistic conductance as (2e²/h) Tr(t†t).
 
-*Makes the theorem clean to state or prove.* Rank \#8679. MSC 81Q37 (Quantum dots, waveguides, ratchets, etc.), 81U05. arXiv cond-mat.mes-hall, quant-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#11453. MSC 81Q37 (Quantum dots, waveguides, ratchets, etc.), 81U05. arXiv cond-mat.mes-hall, quant-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** In a coherent two-terminal mesoscopic waveguide with scattering matrix S = \[\[r, t′\], \[t, r′\]\], the transmission eigenvalues T<sub>n</sub> ∈ \[0, 1\] are the eigenvalues of t†t.
 
@@ -2128,7 +2128,7 @@
 
 **Remember:** Antiunitary T with T² = −I gives ⟨Tψ, ψ⟩ = −⟨Tψ, ψ⟩ = 0, pairing every eigenstate with an orthogonal partner.
 
-*True by definition.* Rank \#9411. MSC 81Q10 (Selfadjoint operator theory in quantum theory, including spectral analysis), 81S05. arXiv quant-ph, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#10440. MSC 81Q10 (Selfadjoint operator theory in quantum theory, including spectral analysis), 81S05. arXiv quant-ph, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An antiunitary map is a conjugate-linear bijection T of a Hilbert space with ⟨Tu, Tw⟩ = ⟨w, u⟩ for all vectors u and w. Time reversal is an antiunitary map T.
 
@@ -2144,7 +2144,7 @@
 
 **Remember:** Nested commutators of iH<sub>0</sub> and iH<sub>k</sub> span the dynamical Lie algebra, making SU(d) control a rank test.
 
-*Makes the theorem clean to state or prove.* Rank \#10247. MSC 81Q93 (Quantum control), 93B05. arXiv quant-ph, math.OC. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#9460. MSC 81Q93 (Quantum control), 93B05. arXiv quant-ph, math.OC. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** For a controlled quantum system H(t) = H<sub>0</sub> + ∑<sub>k</sub> u<sub>k</sub>(t) H<sub>k</sub> on ℂ<sup>d</sup>, the dynamical Lie algebra g is the real Lie subalgebra of u(d) generated by {iH<sub>0</sub>, iH<sub>1</sub>, …, iH<sub>m</sub>} under nested commutators.
 
@@ -2163,7 +2163,7 @@
 
 **Remember:** Defining σ\_ε(A) by ‖(A − z)⁻¹‖ ≥ 1/ε equals the exact union of spectra of all ε-perturbations A + E.
 
-*True by definition.* Rank \#10279. MSC 81Q12 (Nonselfadjoint operator theory in quantum theory including creation and destruction operators), 47A10. arXiv math.SP, math-ph. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#12656. MSC 81Q12 (Nonselfadjoint operator theory in quantum theory including creation and destruction operators), 47A10. arXiv math.SP, math-ph. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The ε-pseudospectrum of a closed operator A is the set σ\_ε(A) = {z ∈ ℂ : ‖(A − zI)⁻¹‖ ≥ 1/ε} (taking the norm to be ∞ on the spectrum σ(A)).
 
@@ -2181,7 +2181,7 @@
 
 **Remember:** Isolating the two-particle irreducible kernel K resums all ladder exchanges into one integral equation.
 
-*Makes the theorem clean to state or prove.* Rank \#10898. MSC 81Q40 (Bethe-Salpeter and other integral equations arising in quantum theory), 81T18. arXiv hep-th, hep-ph. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#9665. MSC 81Q40 (Bethe-Salpeter and other integral equations arising in quantum theory), 81T18. arXiv hep-th, hep-ph. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** The Bethe–Salpeter equation writes the relativistic two-body bound-state amplitude Γ(P, p) as Γ(P, p) = ∫ (d⁴k/(2π)⁴) K(P, p, k) S<sub>1</sub>(k + P/2) Γ(P, k) S<sub>2</sub>(k − P/2), where K is the sum of two-particle irreducible interaction graphs.
 
@@ -2199,7 +2199,7 @@
 
 **Remember:** When partner potentials satisfy V\_+(x; a<sub>0</sub>) = V\_−(x; a<sub>1</sub>) + R(a<sub>1</sub>), every excited energy is simply ∑ R(a<sub>k</sub>).
 
-*True by definition.* Rank \#11270. MSC 81Q60 (Supersymmetry and quantum mechanics), 81Q05. arXiv quant-ph, math-ph. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#11245. MSC 81Q60 (Supersymmetry and quantum mechanics), 81Q05. arXiv quant-ph, math-ph. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A family of supersymmetric partner potentials V\_±(x; a) = W(x; a)² ± W′(x; a) is shape invariant if V\_+(x; a<sub>0</sub>) = V\_−(x; a<sub>1</sub>) + R(a<sub>1</sub>) for a shifted parameter a<sub>1</sub> = f(a<sub>0</sub>) and x-independent constant R(a<sub>1</sub>).
 
@@ -2218,7 +2218,7 @@
 
 **Remember:** When antilinear PT commutes with H and shares its eigenstate ψ, PT(Hψ) = λ\* PTψ = λ PTψ forces λ to be real.
 
-*True by definition.* Rank \#11695. MSC 81Q12 (Nonselfadjoint operator theory in quantum theory including creation and destruction operators), 81Q10. arXiv quant-ph, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#12780. MSC 81Q12 (Nonselfadjoint operator theory in quantum theory including creation and destruction operators), 81Q10. arXiv quant-ph, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A non-Hermitian Hamiltonian H is PT-symmetric if it commutes with the antilinear combined parity–time involution PT. Its PT symmetry is unbroken when every eigenstate ψ of H is simultaneously an eigenstate of PT.
 
@@ -2236,7 +2236,7 @@
 
 **Remember:** Defining the graph Laplacian via ∑∫\|f′\|² on vertex-continuous functions forces outgoing slopes to sum to 0.
 
-*True by definition.* Rank \#11710. MSC 81Q35 (Quantum mechanics on special spaces: manifolds, fractals, graphs, lattices), 81Q10. arXiv math-ph. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#11794. MSC 81Q35 (Quantum mechanics on special spaces: manifolds, fractals, graphs, lattices), 81Q10. arXiv math-ph. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** On a finite metric graph, whose edges are intervals of positive finite length, the energy of f is ∫\|f′\|² summed over edges. The energy is defined on functions with square-integrable derivatives that take one common value at each vertex. The associated operator A is defined by ⟨Af, g⟩ = ∫f′ conj(g′), summed over edges, for every such function g.
 
@@ -2254,7 +2254,7 @@
 
 **Remember:** Replacing invertible H by sign(H) = H\|H\|⁻¹ keeps every symmetry and deforms gapped phases to ±1 involutions.
 
-*True by definition.* Rank \#12218. MSC 81Q10 (Selfadjoint operator theory in quantum theory, including spectral analysis), 55R50. arXiv math-ph, cond-mat.mes-hall. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#12178. MSC 81Q10 (Selfadjoint operator theory in quantum theory, including spectral analysis), 55R50. arXiv math-ph, cond-mat.mes-hall. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The flattening of a gapped Hamiltonian, which is an invertible Hermitian matrix H, is sign(H) = H\|H\|⁻¹. It is +1 on eigenvectors with positive eigenvalue and −1 on the others. A symmetry class is a set of unitary or antiunitary operators that commute or anticommute with H.
 
@@ -2270,7 +2270,7 @@
 
 **Remember:** Counting caustic windings via the Maslov index μ shifts Bohr–Sommerfeld loops to ∮ p·dq = 2πℏ(n + μ/4).
 
-*Makes the theorem clean to state or prove.* Rank \#12551. MSC 81Q20 (Semiclassical techniques, including WKB and Maslov methods applied to problems in quantum theory), 81S10. arXiv math-ph, math.SG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#10201. MSC 81Q20 (Semiclassical techniques, including WKB and Maslov methods applied to problems in quantum theory), 81S10. arXiv math-ph, math.SG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Maslov index μ(γ) of a closed loop γ on a Lagrangian torus in phase space is the signed intersection count of its tangent Lagrangian planes with the caustic hypersurface where position projection drops rank.
 
@@ -2289,7 +2289,7 @@
 
 **Remember:** Defining a particle as a unitary Poincaré irrep classifies it by momentum orbit (mass) and little group (spin).
 
-*Makes the theorem clean to state or prove.* Rank \#1382. MSC 81R05 (Finite-dimensional groups and algebras motivated by physics and their representations), 81V25, 20C35. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#3732. MSC 81R05 (Finite-dimensional groups and algebras motivated by physics and their representations), 81V25, 20C35. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In Wigner's classification, an elementary relativistic particle is a positive-energy irreducible unitary projective representation of the Poincaré group, induced from a momentum orbit and an irreducible representation of its stabilizer (little group).
 
@@ -2307,7 +2307,7 @@
 
 **Remember:** Quotienting A by null ideal {a : ω(a\*a) = 0} turns any algebraic state ω into a cyclic vector ⟨Ω, π(a)Ω⟩.
 
-*True by definition.* Rank \#1402. MSC 81R15 (Operator algebra methods applied to problems in quantum theory), 46L05, 81T05. arXiv math.OA, math-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#4204. MSC 81R15 (Operator algebra methods applied to problems in quantum theory), 46L05, 81T05. arXiv math.OA, math-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Given a positive normalized linear functional (state) ω on a C\*-algebra A, the Gelfand–Naimark–Segal (GNS) Hilbert space H\_ω is the completion of A / N\_ω with inner product ⟨\[a\], \[b\]⟩ = ω(a\*b), where N\_ω = {a ∈ A : ω(a\*a) = 0}.
 
@@ -2326,7 +2326,7 @@
 
 **Remember:** Requiring R<sub>12</sub>R<sub>13</sub>R<sub>23</sub> = R<sub>23</sub>R<sub>13</sub>R<sub>12</sub> zips transfer matrices past each other, yielding commuting charges.
 
-*True by definition.* Rank \#2258. MSC 81R12 (Groups and algebras in quantum theory and relations with integrable systems), 81R50. arXiv math-ph, nlin.SI. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2559. MSC 81R12 (Groups and algebras in quantum theory and relations with integrable systems), 81R50. arXiv math-ph, nlin.SI. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An operator R(u) on V ⊗ V satisfies the Yang–Baxter equation when R<sub>12</sub>(u − v) R<sub>13</sub>(u) R<sub>23</sub>(v) = R<sub>23</sub>(v) R<sub>13</sub>(u) R<sub>12</sub>(u − v) on V ⊗ V ⊗ V.
 
@@ -2345,7 +2345,7 @@
 
 **Remember:** Expanding φ = (v + h)e<sup>iθ</sup> in unitary gauge turns \|D\_μ φ\|² directly into the gauge boson mass ½g²v²A².
 
-*True by definition.* Rank \#2989. MSC 81R40 (Symmetry breaking in quantum theory), 81T13. arXiv hep-th, hep-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#4971. MSC 81R40 (Symmetry breaking in quantum theory), 81T13. arXiv hep-th, hep-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** In the Higgs mechanism, a scalar field φ with gauge-covariant derivative D\_μ φ = (∂\_μ − ig A\_μ)φ minimizes a gauge-invariant potential at a nonzero vacuum expectation value \|⟨φ⟩\| = v &gt; 0.
 
@@ -2364,7 +2364,7 @@
 
 **Remember:** Centrally extending Witt algebra with (c/12)m(m² − 1)δ<sub>m+n,0</sub> linearizes projective 2D conformal symmetries.
 
-*True by definition.* Rank \#3650. MSC 81R10 (Infinite-dimensional groups and algebras motivated by physics, including Virasoro, Kac-Moody, W-algebras and other current algebras and their representations), 81T40, 17B68. arXiv hep-th, math.RT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#2644. MSC 81R10 (Infinite-dimensional groups and algebras motivated by physics, including Virasoro, Kac-Moody, W-algebras and other current algebras and their representations), 81T40, 17B68. arXiv hep-th, math.RT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Virasoro algebra is the unique nontrivial central extension of the Witt algebra of circle vector fields, with generators L<sub>m</sub> and central element c obeying \[L<sub>m</sub>, L<sub>n</sub>\] = (m − n)L<sub>m+n</sub> + (c/12)m(m² − 1)δ<sub>m+n,0</sub>.
 
@@ -2383,7 +2383,7 @@
 
 **Remember:** Adding coproduct Δ, counit ε, and antipode S automatically defines tensor, trivial, and dual modules.
 
-*True by definition.* Rank \#3679. MSC 81R50 (Quantum groups and related algebraic methods applied to problems in quantum theory), 16T05. arXiv math.QA, math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1995. MSC 81R50 (Quantum groups and related algebraic methods applied to problems in quantum theory), 16T05. arXiv math.QA, math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Hopf algebra is a unital associative algebra equipped with algebra homomorphisms Δ: H → H ⊗ H (coproduct) and ε: H → k (counit), plus an anti-homomorphism S: H → H (antipode) obeying m(S ⊗ id)Δ = ηε = m(id ⊗ S)Δ.
 
@@ -2402,7 +2402,7 @@
 
 **Remember:** When a continuous symmetry fixes H but rotates the vacuum, moving slowly along the vacuum orbit costs zero energy.
 
-*True by definition.* Rank \#4514. MSC 81R40 (Symmetry breaking in quantum theory), 81T10, 82D03. arXiv hep-th, cond-mat.stat-mech. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5274. MSC 81R40 (Symmetry breaking in quantum theory), 81T10, 82D03. arXiv hep-th, cond-mat.stat-mech. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A continuous global symmetry group G of a Hamiltonian or action is spontaneously broken when the ground state (vacuum) is invariant only under a proper subgroup H ⊂ G.
 
@@ -2421,7 +2421,7 @@
 
 **Remember:** Defining γ<sup>5</sup> = iγ<sup>0γ^1γ^2γ^3</sup> anticommutes with every γ<sup>μ</sup>, decoupling massless Dirac spinors via P\_± = (1 ± γ<sup>5</sup>)/2.
 
-*True by definition.* Rank \#6857. MSC 81R20 (Covariant wave equations in quantum theory, relativistic quantum mechanics), 81R25. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#7527. MSC 81R20 (Covariant wave equations in quantum theory, relativistic quantum mechanics), 81R25. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The chirality operator γ<sup>5</sup> = i γ<sup>0</sup> γ<sup>1</sup> γ<sup>2</sup> γ<sup>3</sup> squares to I and anticommutes with every γ<sup>μ</sup>, defining orthogonal chirality projectors P<sub>L</sub> = ½(I − γ<sup>5</sup>) and P<sub>R</sub> = ½(I + γ<sup>5</sup>).
 
@@ -2439,7 +2439,7 @@
 
 **Remember:** Requiring R<sub>12</sub> T<sub>1</sub>(u) T<sub>2</sub>(v) = T<sub>2</sub>(v) T<sub>1</sub>(u) R<sub>12</sub> makes tracing auxiliary spaces prove \[t(u), t(v)\] = 0.
 
-*True by definition.* Rank \#6891. MSC 81R12 (Groups and algebras in quantum theory and relations with integrable systems), 81R50. arXiv math-ph, nlin.SI. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#9716. MSC 81R12 (Groups and algebras in quantum theory and relations with integrable systems), 81R50. arXiv math-ph, nlin.SI. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In the quantum inverse scattering method, a monodromy matrix T(u) acting on auxiliary × quantum space obeys the RTT relation R<sub>12</sub>(u − v) T<sub>1</sub>(u) T<sub>2</sub>(v) = T<sub>2</sub>(v) T<sub>1</sub>(u) R<sub>12</sub>(u − v) for an invertible Yang–Baxter R-matrix.
 
@@ -2457,7 +2457,7 @@
 
 **Remember:** Requiring {a(f), a\*(g)} = ⟨f, g⟩ gives a\*(f)a(f) ≤ ‖f‖² I, forcing every fermionic field operator to be bounded.
 
-*True by definition.* Rank \#7822. MSC 81R15 (Operator algebra methods applied to problems in quantum theory), 81S05, 46L60. arXiv math-ph, math.OA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#9928. MSC 81R15 (Operator algebra methods applied to problems in quantum theory), 81S05, 46L60. arXiv math-ph, math.OA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The canonical anticommutation relations (CAR) C\*-algebra over a Hilbert space H is generated by operators a(f) (antilinear in f) satisfying {a(f), a(g)} = 0 and {a(f), a\*(g)} = ⟨f, g⟩ I.
 
@@ -2475,7 +2475,7 @@
 
 **Remember:** Integrating projectors U(g)\|ψ<sub>0</sub>⟩⟨ψ<sub>0</sub>\|U(g)† over an irrep's group orbit commutes with U(G), forcing a multiple of I.
 
-*Makes the theorem clean to state or prove.* Rank \#9438. MSC 81R30 (Coherent states), 22E70. arXiv quant-ph, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#8779. MSC 81R30 (Coherent states), 22E70. arXiv quant-ph, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a square-integrable unitary irreducible representation U of a Lie group G, Perelomov generalized coherent states are the orbit states \|g⟩ = U(g)\|ψ<sub>0</sub>⟩ modulo the stabilizer phase of a fiducial vector \|ψ<sub>0</sub>⟩.
 
@@ -2493,7 +2493,7 @@
 
 **Remember:** Drawing e<sub>i</sub> as non-crossing cup-cap tangles with loop factor δ makes e<sub>i</sub> e<sub>i±1</sub> e<sub>i</sub> = e<sub>i</sub> a string pull.
 
-*Makes the theorem clean to state or prove.* Rank \#9469. MSC 81R50 (Quantum groups and related algebraic methods applied to problems in quantum theory), 57K10, 82B23. arXiv math.QA, math-ph. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#9549. MSC 81R50 (Quantum groups and related algebraic methods applied to problems in quantum theory), 57K10, 82B23. arXiv math.QA, math-ph. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Temperley–Lieb algebra TL<sub>n</sub>(δ) is generated by e<sub>1</sub>, …, e<sub>n−1</sub> with relations e<sub>i</sub>² = δ e<sub>i</sub>, e<sub>i</sub> e<sub>i±1</sub> e<sub>i</sub> = e<sub>i</sub>, and e<sub>i</sub> e<sub>j</sub> = e<sub>j</sub> e<sub>i</sub> for \|i − j\| ≥ 2, realized diagrammatically by planar non-crossing matchings.
 
@@ -2512,7 +2512,7 @@
 
 **Remember:** Imaginary gamma matrices make iγ<sup>μ</sup> ∂\_μ − m real, admitting self-conjugate Majorana spinors ψ = ψ\*.
 
-*True by definition.* Rank \#10306. MSC 81R20 (Covariant wave equations in quantum theory, relativistic quantum mechanics), 81R25. arXiv hep-th, cond-mat.supr-con. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8433. MSC 81R20 (Covariant wave equations in quantum theory, relativistic quantum mechanics), 81R25. arXiv hep-th, cond-mat.supr-con. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Majorana spinor obeys the Lorentz-covariant reality constraint ψ = ψ<sup>c</sup> = C ψ̄<sup>T</sup> under charge conjugation; in a Majorana basis where all γ<sup>μ</sup> are purely imaginary, this simplifies to ψ = ψ\*.
 
@@ -2530,7 +2530,7 @@
 
 **Remember:** Extending the loop algebra 𝔤\[t, t⁻¹\] by a central level k enables positive-energy modules for 2D current algebras.
 
-*True by definition.* Rank \#11288. MSC 81R10 (Infinite-dimensional groups and algebras motivated by physics, including Virasoro, Kac-Moody, W-algebras and other current algebras and their representations), 81T40. arXiv math.RT, hep-th. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#4962. MSC 81R10 (Infinite-dimensional groups and algebras motivated by physics, including Virasoro, Kac-Moody, W-algebras and other current algebras and their representations), 81T40. arXiv math.RT, hep-th. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Given a finite-dimensional simple Lie algebra 𝔤 with invariant form (·,·), its affine Lie algebra 𝔤̂ is the central extension of the loop algebra 𝔤 ⊗ ℂ\[t, t⁻¹\] with bracket \[X t<sup>m</sup>, Y t<sup>n</sup>\] = \[X, Y\] t<sup>m+n</sup> + m(X, Y)δ<sub>m+n,0</sub> k.
 
@@ -2548,7 +2548,7 @@
 
 **Remember:** Imaginary time swaps oscillatory phases for Brownian motion, expressing e<sup>−tH</sup> rigorously as a Wiener expectation.
 
-*Makes the theorem clean to state or prove.* Rank \#1421. MSC 81S40 (Path integrals in quantum mechanics), 81Q10, 47N50. arXiv math-ph, math.PR. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#1865. MSC 81S40 (Path integrals in quantum mechanics), 81Q10, 47N50. arXiv math-ph, math.PR. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For H = −½Δ + V on L²(ℝ<sup>d</sup>), the Feynman–Kac formula defines the Euclidean propagator as (e<sup>−tH</sup>f)(x) = 𝔼<sub>x</sub>\[exp(−∫<sub>0</sub><sup>t</sup> V(B<sub>s</sub>) ds) f(B<sub>t</sub>)\], averaging over Brownian paths B<sub>s</sub> starting at x.
 
@@ -2567,7 +2567,7 @@
 
 **Remember:** Requiring bounded unitaries U(s)V(t) = e<sup>icst</sup>V(t)U(s) excludes domain pathologies and gives a unique irrep.
 
-*Rules out counterexamples.* Rank \#2289. MSC 81S05 (Commutation relations and statistics as related to quantum mechanics (general)), 81R15, 43A80. arXiv math-ph, quant-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Rules out counterexamples.* Rank \#7271. MSC 81S05 (Commutation relations and statistics as related to quantum mechanics (general)), 81R15, 43A80. arXiv math-ph, quant-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Weyl relations concern two one-parameter unitary groups U(s) and V(t), for position and momentum, each continuous on every vector. They require U(s)V(t) = exp(icst)V(t)U(s) for all real s and t, with a fixed real c ≠ 0.
 
@@ -2586,7 +2586,7 @@
 
 **Remember:** Slicing e<sup>−it(T+V)/ℏ</sup> as lim (e<sup>−i(t/N)T/ℏ</sup> e<sup>−i(t/N)V/ℏ</sup>)<sup>N</sup> inserts position bases to build Feynman's path sum.
 
-*Makes the theorem clean to state or prove.* Rank \#2321. MSC 81S40 (Path integrals in quantum mechanics), 47D03. arXiv math-ph, quant-ph. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#5576. MSC 81S40 (Path integrals in quantum mechanics), 47D03. arXiv math-ph, quant-ph. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Lie–Trotter product formula expresses the exponential of a sum of two operators as e<sup>t(A+B)</sup> = lim<sub>N→∞</sub> (e<sup>(t/N)A</sup> e<sup>(t/N)B</sup>)<sup>N</sup>, applied to H = T + V in quantum mechanics.
 
@@ -2605,7 +2605,7 @@
 
 **Remember:** Generators −i\[H, ρ\] + ∑(L<sub>k</sub> ρ L<sub>k</sub>† − ½{L<sub>k</sub>†L<sub>k</sub>, ρ}) characterize every CPTP quantum dynamical semigroup.
 
-*Rules out counterexamples.* Rank \#3024. MSC 81S22 (Open systems, reduced dynamics, master equations, decoherence), 81P47, 47N60. arXiv quant-ph, math-ph. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Rules out counterexamples.* Rank \#5477. MSC 81S22 (Open systems, reduced dynamics, master equations, decoherence), 81P47, 47N60. arXiv quant-ph, math-ph. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A Lindbladian (GKSL generator) on density matrices has the form ℒ(ρ) = −(i/ℏ)\[H, ρ\] + ∑<sub>k</sub> (L<sub>k</sub> ρ L<sub>k</sub>† − ½ L<sub>k</sub>†L<sub>k</sub> ρ − ½ ρ L<sub>k</sub>†L<sub>k</sub>) for self-adjoint H and jump operators L<sub>k</sub>.
 
@@ -2624,7 +2624,7 @@
 
 **Remember:** Setting ∫ dθ = 0 and ∫ θ dθ = 1 on anticommuting Grassmann variables makes ∫ e<sup>−θ̄ M θ</sup> dθ̄ dθ equal det(M).
 
-*True by definition.* Rank \#6924. MSC 81S40 (Path integrals in quantum mechanics), 81T18, 15A75. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#6352. MSC 81S40 (Path integrals in quantum mechanics), 81T18, 15A75. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For anticommuting Grassmann generators θ<sub>i</sub> θ<sub>j</sub> = −θ<sub>j</sub> θ<sub>i</sub> (so θ<sub>i</sub>² = 0), the Berezin integral is the linear functional defined on each generator by ∫ dθ<sub>i</sub> = 0 and ∫ θ<sub>i</sub> dθ<sub>i</sub> = 1.
 
@@ -2642,7 +2642,7 @@
 
 **Remember:** Bounding H(\|ψ\|²) + H(\|ψ̂\|²) ≥ 1 + log π via Hausdorff–Young avoids state-dependent vanishing commutators.
 
-*Rules out counterexamples.* Rank \#7855. MSC 81S07 (Uncertainty relations, also entropic), 81P17, 42A38. arXiv quant-ph, math.CA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#10259. MSC 81S07 (Uncertainty relations, also entropic), 81P17, 42A38. arXiv quant-ph, math.CA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Entropic uncertainty replaces variance products by the sum of differential Shannon entropies H(\|ψ\|²) + H(\|ψ̂\|²) of position and momentum densities (or discrete outcome entropies H(X) + H(Z) for two orthonormal bases).
 
@@ -2661,7 +2661,7 @@
 
 **Remember:** Quantizing two classical Poisson forms of q²p² differs by −ℏ²/3, blocking exact polynomial quantization.
 
-*Rules out counterexamples.* Rank \#7881. MSC 81S08 (Canonical quantization), 81S10. arXiv math-ph, quant-ph. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#8189. MSC 81S08 (Canonical quantization), 81S10. arXiv math-ph, quant-ph. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** An exact canonical quantization would be a linear map Q from phase-space polynomials to operators sending q ↦ x, p ↦ p̂ irreducibly and obeying Q({f, g}) = (iℏ)⁻¹\[Q(f), Q(g)\] for all polynomials f, g.
 
@@ -2680,7 +2680,7 @@
 
 **Remember:** Projecting ρ onto Pρ = (Tr<sub>B</sub> ρ) ⊗ ρ<sub>B</sub> eliminates bath modes into one exact memory-kernel master equation.
 
-*Makes the theorem clean to state or prove.* Rank \#8714. MSC 81S22 (Open systems, reduced dynamics, master equations, decoherence), 82C10. arXiv quant-ph, cond-mat.stat-mech. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#10546. MSC 81S22 (Open systems, reduced dynamics, master equations, decoherence), 82C10. arXiv quant-ph, cond-mat.stat-mech. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Given a system–bath Liouvillian L and an idempotent projection Pρ = (Tr<sub>B</sub> ρ) ⊗ ρ<sub>B</sub> onto product states with a fixed reference bath state ρ<sub>B</sub> (and complement Q = I − P), the Nakajima–Zwanzig equation solves for Qρ in terms of Pρ.
 
@@ -2699,7 +2699,7 @@
 
 **Remember:** Expanding ρ = ∫ P(α)\|α⟩⟨α\| d²α turns ⟨(a†)<sup>m</sup> a<sup>n⟩</sup> into classical integrals ∫ (α\*)<sup>m</sup> α<sup>n</sup> P(α) d²α in one line.
 
-*True by definition.* Rank \#9498. MSC 81S30 (Phase-space methods including Wigner distributions, etc. applied to problems in quantum mechanics), 81V80. arXiv quant-ph, physics.optics. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#11899. MSC 81S30 (Phase-space methods including Wigner distributions, etc. applied to problems in quantum mechanics), 81V80. arXiv quant-ph, physics.optics. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Glauber–Sudarshan P representation expands a bosonic density operator diagonally in coherent-state projectors as ρ = ∫ P(α) \|α⟩⟨α\| d²α.
 
@@ -2718,7 +2718,7 @@
 
 **Remember:** Integrating the symmetrized Fourier transform W(x, p) over p or x recovers \|ψ(x)\|² or \|ψ̂(p)\|² exactly.
 
-*True by definition.* Rank \#10922. MSC 81S30 (Phase-space methods including Wigner distributions, etc. applied to problems in quantum mechanics). arXiv math-ph, quant-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#10278. MSC 81S30 (Phase-space methods including Wigner distributions, etc. applied to problems in quantum mechanics). arXiv math-ph, quant-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Wigner function of a normalized smooth rapidly decaying wavefunction ψ on ℝ, in units ℏ = 1, is W(x,p) = (2π)⁻¹∫ exp(−ipy) ψ(x+y/2) conj(ψ(x−y/2)) dy. The two arguments sit symmetrically about x, so one Fourier integral sees both position and momentum.
 
@@ -2736,7 +2736,7 @@
 
 **Remember:** Requiring some power Φ<sup>N</sup> to send all states to full rank gives a unique fixed point via Perron–Frobenius.
 
-*Rules out counterexamples.* Rank \#11302. MSC 81S22 (Open systems, reduced dynamics, master equations, decoherence). arXiv quant-ph, math-ph. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#11835. MSC 81S22 (Open systems, reduced dynamics, master equations, decoherence). arXiv quant-ph, math-ph. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A quantum channel Φ is a completely positive trace-preserving linear map on matrices. It is primitive if one fixed number N of steps sends every state to a full-rank state. That is, Φᴺ(ρ) is positive definite for every state ρ.
 
@@ -2755,7 +2755,7 @@
 
 **Remember:** Defining f ⋆ g = W⁻¹(W(f)W(g)) under invertible Weyl quantization inherits associativity from operators.
 
-*True by definition.* Rank \#11942. MSC 81S30 (Phase-space methods including Wigner distributions, etc. applied to problems in quantum mechanics). arXiv math-ph, hep-th. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8531. MSC 81S30 (Phase-space methods including Wigner distributions, etc. applied to problems in quantum mechanics). arXiv math-ph, hep-th. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Weyl quantization W turns each smooth rapidly decaying function on phase space into an operator on wavefunctions, and W is one to one. The Moyal product of two such functions f and g is the function whose quantization is the composition of theirs. In symbols, f ⋆ g = W⁻¹(W(f)W(g)).
 
@@ -2773,7 +2773,7 @@
 
 **Remember:** Expanding a gauge-coupled scalar around a nonzero vacuum converts Goldstone modes into massive boson polarizations.
 
-*Makes the theorem clean to state or prove.* Rank \#695. MSC 81T13 (Yang-Mills and other gauge theories in quantum field theory), 81V15, 70S20. arXiv hep-th, hep-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#2008. MSC 81T13 (Yang-Mills and other gauge theories in quantum field theory), 81V15, 70S20. arXiv hep-th, hep-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** In the Higgs mechanism, a scalar field coupled to a gauge field via covariant derivatives D\_μ φ acquires a nonzero vacuum expectation value v that spontaneously breaks part of the gauge symmetry.
 
@@ -2791,7 +2791,7 @@
 
 **Remember:** Defining field strength as F<sub>ij</sub> = \[D<sub>i</sub>, D<sub>j</sub>\] makes it conjugate automatically as UFU⁻¹ under gauge changes.
 
-*True by definition.* Rank \#895. MSC 81T13 (Yang-Mills and other gauge theories in quantum field theory), 53C05. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4207. MSC 81T13 (Yang-Mills and other gauge theories in quantum field theory), 53C05. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A gauge change U is a position-dependent change of basis for the internal field values, and a covariant derivative D changes to UDU⁻¹ under it. The field strength F in two coordinate directions is the commutator DᵢDⱼ − DⱼDᵢ, which is a matrix acting at each point.
 
@@ -2807,7 +2807,7 @@
 
 **Remember:** Defining TQFT as a symmetric monoidal cobordism functor turns 2D surface gluings into Frobenius algebra axioms.
 
-*True by definition.* Rank \#909. MSC 81T45 (Topological field theories in quantum mechanics), 58Z05, 18M30. arXiv math.QA, math-ph. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#1055. MSC 81T45 (Topological field theories in quantum mechanics), 58Z05, 18M30. arXiv math.QA, math-ph. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** In Atiyah's axioms, an n-dimensional TQFT is a symmetric monoidal functor Z from the category of oriented n-dimensional cobordisms to vector spaces, sending disjoint unions to tensor products and gluing to composition.
 
@@ -2826,7 +2826,7 @@
 
 **Remember:** Setting μ d/dμ of bare correlators to zero produces a first-order PDE whose beta function governs running couplings.
 
-*True by definition.* Rank \#1440. MSC 81T17 (Renormalization group methods applied to problems in quantum field theory), 81T15. arXiv hep-th, hep-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4002. MSC 81T17 (Renormalization group methods applied to problems in quantum field theory), 81T15. arXiv hep-th, hep-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The renormalization-group beta function β(g) = μ ∂g/∂μ and anomalous dimension γ(g) = (μ/2) ∂ ln Z/∂μ encode how renormalized couplings and field normalizations compensate an arbitrary shift in the renormalization scale μ.
 
@@ -2844,7 +2844,7 @@
 
 **Remember:** Organizing local operators by scaling dimension in powers of E/Λ decouples heavy UV modes to any desired order.
 
-*Makes the theorem clean to state or prove.* Rank \#1789. MSC 81T12 (Effective quantum field theories), 81T17. arXiv hep-th, hep-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#3915. MSC 81T12 (Effective quantum field theories), 81T17. arXiv hep-th, hep-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An effective field theory (EFT) at energy scale E ≪ Λ keeps only light degrees of freedom and includes all symmetry-allowed local operators weighted by inverse powers of the UV cutoff Λ according to their scaling dimension.
 
@@ -2862,7 +2862,7 @@
 
 **Remember:** Matching modes across a collapsing horizon mixes creation and annihilation operators into a Planck spectrum.
 
-*Makes the theorem clean to state or prove.* Rank \#1809. MSC 81T20 (Quantum field theory on curved space or space-time backgrounds), 83C57. arXiv hep-th, gr-qc. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#2378. MSC 81T20 (Quantum field theory on curved space or space-time backgrounds), 83C57. arXiv hep-th, gr-qc. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In curved-spacetime QFT on a collapsing black hole background, the late-time outgoing field modes are related to the early-time free-falling vacuum modes by a linear Bogoliubov transformation mixing positive and negative frequencies.
 
@@ -2880,7 +2880,7 @@
 
 **Remember:** Replacing gauge parameters by anticommuting ghosts with Q² = 0 defines physical states cleanly as ker Q / im Q.
 
-*Makes the theorem clean to state or prove.* Rank \#1836. MSC 81T70 (Quantization in field theory; cohomological methods), 81T13, 58Z05. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#3922. MSC 81T70 (Quantization in field theory; cohomological methods), 81T13, 58Z05. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** BRST quantization replaces local gauge symmetry in a gauge-fixed Yang–Mills theory with a global fermionic symmetry generated by a nilpotent charge Q (Q² = 0) acting on gauge fields, auxiliary fields, and anticommuting Faddeev–Popov ghosts.
 
@@ -2898,7 +2898,7 @@
 
 **Remember:** Gauge transformations conjugate closed-loop holonomy at the basepoint, so taking its trace makes it invariant.
 
-*True by definition.* Rank \#2348. MSC 81T13 (Yang-Mills and other gauge theories in quantum field theory), 53C05, 70S15. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#3087. MSC 81T13 (Yang-Mills and other gauge theories in quantum field theory), 53C05, 70S15. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Parallel transport along a path is the linear map between the internal vector spaces at its ends given by a connection. A Wilson loop is the trace, in a chosen representation, of the parallel transport around a closed path.
 
@@ -2918,7 +2918,7 @@
 
 **Remember:** Continuing Feynman integrals to complex d = 4 − ε exposes UV 1/ε poles while keeping gauge Ward identities.
 
-*Makes the theorem clean to state or prove.* Rank \#2374. MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory), 81T13. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#5809. MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory), 81T13. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Dimensional regularization evaluates divergent Feynman loop integrals as meromorphic functions of a complex spacetime dimension d, converging for sufficiently small Re(d) and continued back toward d = 4.
 
@@ -2936,7 +2936,7 @@
 
 **Remember:** Placing compact group matrices U\_μ ∈ G on lattice edges makes Wilson plaquette actions gauge invariant without fixing.
 
-*Makes the theorem clean to state or prove.* Rank \#3056. MSC 81T25 (Quantum field theory on lattices), 81T13. arXiv hep-lat, hep-th. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#5554. MSC 81T25 (Quantum field theory on lattices), 81T13. arXiv hep-lat, hep-th. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In Wilson's lattice gauge theory, gauge fields are discretized as compact Lie-group elements U<sub>e</sub> ∈ G assigned to directed lattice edges, integrated against normalized Haar measure with action summed over traces of elementary square plaquettes.
 
@@ -2954,7 +2954,7 @@
 
 **Remember:** Taking W\[J\] = −i ln Z\[J\] drops disconnected graphs, and its Legendre transform Γ\[φ\] drops all 1-particle-reducible graphs.
 
-*True by definition.* Rank \#3090. MSC 81T18 (Feynman diagrams), 81T15. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#6811. MSC 81T18 (Feynman diagrams), 81T15. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Given the path-integral partition function Z\[J\] with external source J, the connected generator is W\[J\] = −i ln Z\[J\], and the quantum effective action is its Legendre transform Γ\[φ\] = W\[J\] − ∫ J(x)φ(x) dx with φ = δW/δJ.
 
@@ -2972,7 +2972,7 @@
 
 **Remember:** Taking a C\*-algebra as primary lets states build distinct GNS spaces, keeping inequivalent phases in one theory.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#3709. MSC 81T05 (Axiomatic quantum field theory; operator algebras), 46L60, 81R15. arXiv math-ph, math.OA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#5851. MSC 81T05 (Axiomatic quantum field theory; operator algebras), 46L60, 81R15. arXiv math-ph, math.OA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** In the algebraic approach, a quantum system is a C\*-algebra 𝔄 of observables, and a state is a positive linear functional of norm 1 on 𝔄. Each state gives a representation of 𝔄 on a Hilbert space by the Gelfand–Naimark–Segal construction, so the Hilbert space is derived and not chosen first. The older definition fixes one Hilbert space and the operators on it.
 
@@ -2991,7 +2991,7 @@
 
 **Remember:** Expanding O<sub>i</sub>(x)O<sub>j</sub>(0) = ∑ C<sub>ij</sub><sup>k</sup>(x) O<sub>k</sub>(0) replaces colliding field singularities by algebraic structure constants.
 
-*Makes the theorem clean to state or prove.* Rank \#3728. MSC 81T17 (Renormalization group methods applied to problems in quantum field theory), 81T40. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#6555. MSC 81T17 (Renormalization group methods applied to problems in quantum field theory), 81T40. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The operator product expansion (OPE) expresses the product of two local quantum fields at nearby points x and 0 inside correlation functions as an asymptotic (or convergent, in CFT) series ∑k C{ij}<sup>k</sup>(x) O<sub>k</sub>(0) of local operators weighted by c-number coefficient functions.
 
@@ -3009,7 +3009,7 @@
 
 **Remember:** Holding λ = g²N fixed weights every double-line ribbon graph by N<sup>2−2g</sup>, isolating planar diagrams as N → ∞.
 
-*Makes the theorem clean to state or prove.* Rank \#3758. MSC 81T32 (Matrix models and tensor models for quantum field theory), 81T13, 81T35. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#7041. MSC 81T32 (Matrix models and tensor models for quantum field theory), 81T13, 81T35. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In 't Hooft's 1/N expansion for SU(N) gauge or N×N matrix models, fields are drawn in double-line ribbon notation while N → ∞ with the 't Hooft coupling λ = g²N held fixed.
 
@@ -3027,7 +3027,7 @@
 
 **Remember:** Writing the full propagator as ∫ ρ(μ²)/(p² − μ² + iε) dμ² with ρ ≥ 0 forces field strength Z ≤ 1.
 
-*True by definition.* Rank \#4546. MSC 81T16 (Nonperturbative methods of renormalization applied to problems in quantum field theory), 81T05. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#6983. MSC 81T16 (Nonperturbative methods of renormalization applied to problems in quantum field theory), 81T05. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Källén–Lehmann spectral representation expresses the exact interacting time-ordered two-point function Δ(p) of a relativistic scalar field as an integral ∫<sub>0</sub><sup>∞</sup> dμ² ρ(μ²)/(p² − μ² + iε) weighted by the nonnegative spectral density ρ(μ²) ≥ 0.
 
@@ -3045,7 +3045,7 @@
 
 **Remember:** Pinning open-string ends to a p-submanifold makes T-duality swap Dp/D(p±1)-branes and yields U(N) gauge fields.
 
-*Makes the theorem clean to state or prove.* Rank \#4574. MSC 81T30 (String and superstring theories; other extended objects (e.g., branes) in quantum field theory), 83E30. arXiv hep-th. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#5614. MSC 81T30 (String and superstring theories; other extended objects (e.g., branes) in quantum field theory), 83E30. arXiv hep-th. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Dp-brane in string theory is a (p+1)-dimensional hypersurface on which open strings end with Dirichlet boundary conditions transverse to the brane and Neumann conditions along it.
 
@@ -3063,7 +3063,7 @@
 
 **Remember:** Regularizing the chiral Jacobian of the fermion path-integral measure reads the ABJ anomaly directly off Tr(γ<sub>5</sub> e<sup>−D²/M²</sup>).
 
-*True by definition.* Rank \#4606. MSC 81T50 (Anomalies in quantum field theory), 58J20, 58Z05. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#9277. MSC 81T50 (Anomalies in quantum field theory), 58J20, 58Z05. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** In Fujikawa's method, a local chiral rotation ψ → e<sup>iα(x)γ<sub>5</sub></sup> ψ leaves the classical massless Dirac action invariant up to ∂\_μ α J<sub>5</sub><sup>μ</sup>, but transforms the Grassmann path-integral measure Dψ Dψ̄ by a regularized functional determinant Jacobian.
 
@@ -3081,7 +3081,7 @@
 
 **Remember:** Large gauge shifts change the Chern–Simons action by 2πk, so integer level k leaves exp(iS<sub>k</sub>(A)) invariant.
 
-*Rules out counterexamples.* Rank \#5258. MSC 81T45 (Topological field theories in quantum mechanics), 81T13. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#5943. MSC 81T45 (Topological field theories in quantum mechanics), 81T13. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** On a closed oriented three-manifold, the Chern–Simons action of an SU(2) connection A at level k is Sₖ(A) = (k/4π)∫tr(A∧dA + ⅔A∧A∧A). The quantum phase of A is exp(iSₖ(A)). The theory requires the level k to be an integer.
 
@@ -3101,7 +3101,7 @@
 
 **Remember:** Inverting the running coupling g(μ) into an RG-invariant scale Λ = μ exp(−1/(2b<sub>0</sub> g²)) generates mass dynamically.
 
-*Makes the theorem clean to state or prove.* Rank \#5286. MSC 81T27 (Continuum limits in quantum field theory), 81T17, 81V05. arXiv hep-th, hep-lat. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#9753. MSC 81T27 (Continuum limits in quantum field theory), 81T17, 81V05. arXiv hep-th, hep-lat. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Dimensional transmutation replaces the classically dimensionless running coupling g(μ) of a scale-invariant 4D gauge theory by the renormalization-group-invariant mass scale Λ where the perturbative running coupling diverges.
 
@@ -3119,7 +3119,7 @@
 
 **Remember:** Wick-rotating to a thermal circle τ ∈ \[0, β\] turns Tr(e<sup>−βH</sup>) into a Euclidean path integral over discrete Matsubara modes.
 
-*True by definition.* Rank \#5996. MSC 81T28 (Thermal quantum field theory), 82B10. arXiv hep-th, cond-mat.stat-mech. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#7293. MSC 81T28 (Thermal quantum field theory), 82B10. arXiv hep-th, cond-mat.stat-mech. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In the Matsubara formalism of thermal quantum field theory, the canonical partition function Z(β) = Tr(e<sup>−βH</sup>) is represented as a Euclidean path integral over imaginary time τ ∈ \[0, β\] with periodic boundary conditions for bosons and antiperiodic ones for fermions.
 
@@ -3137,7 +3137,7 @@
 
 **Remember:** Adjoining Grassmann coordinates θ turns superfields into short polynomials whose ∫ dθ integrals are SUSY invariant.
 
-*Makes the theorem clean to state or prove.* Rank \#6031. MSC 81T60 (Supersymmetric field theories in quantum mechanics), 58A50. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#7549. MSC 81T60 (Supersymmetric field theories in quantum mechanics), 58A50. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Superspace extends spacetime coordinates x<sup>μ</sup> by anticommuting Grassmann spinor coordinates θ<sup>α</sup>, θ̄<sup>α̇</sup>, assembling bosonic and fermionic partner fields into the finite Taylor expansion of a single superfield Φ(x, θ, θ̄).
 
@@ -3155,7 +3155,7 @@
 
 **Remember:** Positivity {Q, Q†} ≥ 0 in extended SUSY forces M ≥ \|Z\| and locks saturated BPS states into short multiplets.
 
-*True by definition.* Rank \#6953. MSC 81T60 (Supersymmetric field theories in quantum mechanics), 81T13. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#7742. MSC 81T60 (Supersymmetric field theories in quantum mechanics), 81T13. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In extended supersymmetry with central charge Z, a BPS state is a state annihilated by a fraction of the supercharges, saturating the Bogomol'nyi–Prasad–Sommerfield bound M = \|Z\|.
 
@@ -3174,7 +3174,7 @@
 
 **Remember:** Fourier-expanding 5D fields on a circle S¹ turns extra shifts into U(1) gauge symmetry and Kaluza–Klein masses.
 
-*True by definition.* Rank \#6987. MSC 81T33 (Dimensional compactification in quantum field theory), 83E15. arXiv hep-th, gr-qc. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#5654. MSC 81T33 (Dimensional compactification in quantum field theory), 83E15. arXiv hep-th, gr-qc. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Kaluza–Klein compactification formulates field theory or gravity on M<sub>4</sub> × S¹ with a tiny circle of radius R, expanding all fields into discrete Fourier modes e<sup>in y/R</sup> along the periodic fifth coordinate y.
 
@@ -3192,7 +3192,7 @@
 
 **Remember:** Adding a quantized 3-form Wess–Zumino term cancels beta running and turns group sigma models into affine CFTs.
 
-*Makes the theorem clean to state or prove.* Rank \#7910. MSC 81T10 (Model quantum field theories), 81T40, 81R10. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#9682. MSC 81T10 (Model quantum field theories), 81T40, 81R10. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Wess–Zumino–Witten (WZW) model is a 2D nonlinear sigma model into a Lie group G whose action combines the kinetic term with an integer-level topological 3-form integrated over a 3-manifold bounding the worldsheet.
 
@@ -3210,7 +3210,7 @@
 
 **Remember:** If local A kills Ω, it commutes with dense spacelike BΩ (Reeh–Schlieder), forcing A = 0 immediately.
 
-*Rules out counterexamples.* Rank \#9526. MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 3: graduate. Mechanism: Test Against Probes.
+*Rules out counterexamples.* Rank \#10402. MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A local net assigns an algebra of bounded operators to each open region of spacetime, and the algebras of spacelike separated regions commute. The net is locally cyclic if the algebra of each nonempty open region, applied to the vacuum vector, gives a dense set of vectors.
 
@@ -3226,7 +3226,7 @@
 
 **Remember:** Encoding pions as Goldstone coset fields U(x) ∈ SU(N) makes soft-pion derivative suppression automatic.
 
-*Makes the theorem clean to state or prove.* Rank \#9556. MSC 81T12 (Effective quantum field theories), 81V05. arXiv hep-ph, hep-th. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#10502. MSC 81T12 (Effective quantum field theories), 81V05. arXiv hep-ph, hep-th. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Chiral perturbation theory is the low-energy effective field theory of QCD built from a unitary matrix field U(x) parametrizing the Goldstone coset of broken chiral symmetry, expanded systematically in derivatives and light quark masses.
 
@@ -3244,7 +3244,7 @@
 
 **Remember:** Subtracting free-space zero-point energy via zeta regularization leaves a finite attractive plate pressure −π²ℏc/(240a⁴).
 
-*Makes the theorem clean to state or prove.* Rank \#9582. MSC 81T55 (Casimir effect in quantum field theory), 81T20. arXiv hep-th, quant-ph. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#6861. MSC 81T55 (Casimir effect in quantum field theory), 81T20. arXiv hep-th, quant-ph. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The Casimir energy of a quantum field confined between macroscopic boundaries is the regularized difference between the zero-point vacuum energy ½ ∑ ℏω<sub>n</sub> with boundary conditions and the continuous free-space vacuum energy.
 
@@ -3262,7 +3262,7 @@
 
 **Remember:** Adding an auxiliary worldsheet metric h<sub>ab</sub> turns string area into a quadratic, Weyl-invariant 2D action.
 
-*Makes the theorem clean to state or prove.* Rank \#10327. MSC 81T30 (String and superstring theories; other extended objects (e.g., branes) in quantum field theory), 81T40, 83E30. arXiv hep-th. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#9611. MSC 81T30 (String and superstring theories; other extended objects (e.g., branes) in quantum field theory), 81T40, 83E30. arXiv hep-th. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Polyakov action for a string embedding X<sup>μ</sup>(σ) introduces an independent worldsheet metric h<sub>ab</sub> and sets S = (T/2) ∫ d²σ √(−h) h<sup>ab</sup> g<sub>μν</sub>(X) ∂<sub>a</sub> X<sup>μ</sup> ∂<sub>b</sub> X<sup>ν</sup>.
 
@@ -3281,7 +3281,7 @@
 
 **Remember:** Inserting a type I factor M ⊂ F ⊂ N splits space into tensor factors, giving uncorrelated product states.
 
-*Makes the theorem clean to state or prove.* Rank \#10349. MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#10741. MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A type I factor acts as all bounded operators on one tensor factor of the Hilbert space and trivially on the other. An inclusion M ⊂ N of von Neumann algebras is split if some type I factor F satisfies M ⊂ F ⊂ N. The commutant N′ is the set of bounded operators commuting with N.
 
@@ -3299,7 +3299,7 @@
 
 **Remember:** Confining momentum to the forward cone E ≥ ‖k‖ damps e<sup>ip·(x+iy)</sup>, giving analyticity on the forward tube.
 
-*Rules out counterexamples.* Rank \#11326. MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Rules out counterexamples.* Rank \#11123. MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Let U(x) = exp(iP·x) be a strongly continuous unitary representation of spacetime translations, with the pairing (E,k)·(s,v) = Es − ⟨k,v⟩. The spectrum condition requires every joint spectral value p = (E,k) of the generators P to lie in the forward cone E ≥ ‖k‖.
 
@@ -3315,7 +3315,7 @@
 
 **Remember:** Assigning operators to conformal annuli so gluing along circles composes maps turns 2D CFT into a semigroup.
 
-*True by definition.* Rank \#11353. MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics). arXiv math-ph. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#11520. MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics). arXiv math-ph. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A Segal theory without anomaly gives each parametrized circle a state space. It gives each annulus between two circles, up to conformal equivalence, a linear operator between their state spaces. Its sewing axiom says that sewing two annuli along a matching circle composes their operators.
 
@@ -3333,7 +3333,7 @@
 
 **Remember:** Setting \[φ(f), φ(g)\] = i⟨f, (G<sub>r</sub> − G<sub>a</sub>)g⟩I forces fields to commute whenever supports are causally separated.
 
-*True by definition.* Rank \#11962. MSC 81T05 (Axiomatic quantum field theory; operator algebras), 81T20. arXiv math-ph, hep-th. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#8724. MSC 81T05 (Axiomatic quantum field theory; operator algebras), 81T20. arXiv math-ph, hep-th. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The retarded and advanced propagators Gᵣ and Gₐ of the field equation spread a source only into its causal future and its causal past. The free scalar field is defined to satisfy \[φ(f), φ(g)\] = i⟨f,(Gᵣ−Gₐ)g⟩I, in units ℏ = 1. Here f and g are real smooth compactly supported tests, φ(f) is the field averaged against f, and ⟨,⟩ integrates over spacetime.
 
@@ -3351,7 +3351,7 @@
 
 **Remember:** An ℝ/ℤ loop phase matching magnetic flux mod ℤ on bounding surfaces forces closed-sphere flux to be integral.
 
-*Rules out counterexamples.* Rank \#12236. MSC 81T13 (Yang-Mills and other gauge theories in quantum field theory). arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Rules out counterexamples.* Rank \#8148. MSC 81T13 (Yang-Mills and other gauge theories in quantum field theory). arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Away from a magnetic source, a degree-two differential character assigns a phase in ℝ/ℤ to each smooth integral one-cycle, additively in the cycle. On a boundary, the phase must equal the normalized magnetic flux through the spanning chain, modulo integers.
 
@@ -3372,7 +3372,7 @@
 
 **Remember:** Replacing sphere coordinates by j-dimensional su(2) generators gives a finite UV regulator that keeps exact SO(3) symmetry.
 
-*Makes the theorem clean to state or prove.* Rank \#12249. MSC 81T75 (Noncommutative geometry methods in quantum field theory), 58B34. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#8919. MSC 81T75 (Noncommutative geometry methods in quantum field theory), 58B34. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The fuzzy sphere S²<sub>F</sub> is the noncommutative matrix algebra M<sub>j</sub>(ℂ) generated by the three spin-(j−1)/2 irreducible representation matrices J<sub>a</sub> of su(2), rescaled so J<sub>1</sub>² + J<sub>2</sub>² + J<sub>3</sub>² = R² I, truncating spherical harmonics at angular momentum l &lt; j.
 
@@ -3390,7 +3390,7 @@
 
 **Remember:** Building L<sub>−1</sub> quadratically from affine currents turns translation Ward identities into the KZ equations.
 
-*True by definition.* Rank \#12564. MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 17B67, 32G34. arXiv math.QA, math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#10410. MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 17B67, 32G34. arXiv math.QA, math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let Jᵃₘ be the modes of an affine Lie algebra at level k, for an orthonormal basis of 𝔤, and let h∨ be the dual Coxeter number. The Sugawara construction sets L₋₁ = (1/(k+h∨)) Σₐ Σₘ≥₀ Jᵃ₋₁₋ₘ Jᵃₘ, and this L₋₁ is the translation operator. A primary vector is a vector killed by all modes of positive index.
 
@@ -3408,7 +3408,7 @@
 
 **Remember:** Summing Z(g, h) over all commuting pairs (g, h) closes the torus sum under SL(2, ℤ) swaps, fixing modularity.
 
-*True by definition. Confidence: medium.* Rank \#12818. MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 81T30. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition. Confidence: medium.* Rank \#12901. MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 81T30. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let a finite group G act by symmetries on a two-dimensional conformal field theory. The orbifold theory keeps only the states that G fixes, and for each g in G it adds a twisted sector: states of a closed string whose field returns to itself only up to the action of g. Its partition function on the torus is Z = (1/\|G\|) Σ Z(g, h), a sum over the commuting pairs (g, h), where Z(g, h) is the trace over the sector twisted by g with h inserted.
 
@@ -3427,7 +3427,7 @@
 
 **Remember:** Subtracting the divergent mean from φ<sub>n</sub>(x)² cancels diagonal blow-up so integrated Wick squares converge in L².
 
-*Rules out counterexamples.* Rank \#12934. MSC 81T08 (Constructive quantum field theory). arXiv math-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Rules out counterexamples.* Rank \#12631. MSC 81T08 (Constructive quantum field theory). arXiv math-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** On a flat two-dimensional torus, take the centered Gaussian field with covariance (−Δ + m²)⁻¹, m &gt; 0. Let φₙ be this field cut off to Fourier frequencies of length at most n. The Wick square of φₙ at a point x is φₙ(x)² − 𝔼\[φₙ(x)²\], the square minus its mean.
 
@@ -3445,7 +3445,7 @@
 
 **Remember:** Viewing a diagram G as a pairing orbit makes orbit-stabilizer count its exact Wick weight as 1/\|Aut(G)\|.
 
-*True by definition.* Rank \#13140. MSC 81T18 (Feynman diagrams). arXiv math-ph, hep-th. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#5051. MSC 81T18 (Feynman diagrams). arXiv math-ph, hep-th. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The relabelling group permutes identical vertices and the ends at each vertex, and it fixes the external labels. A diagram G is an orbit of this group on pairings of field occurrences, and Aut(G) is the stabilizer of one pairing in G. The formal Gaussian expansion sums over pairings and divides by the order of the relabelling group.
 
@@ -3461,7 +3461,7 @@
 
 **Remember:** Defining the action via Tr f(D/Λ) from the spectrum of a Dirac operator D makes unitary conjugation leave it fixed.
 
-*True by definition.* Rank \#13251. MSC 81T75 (Noncommutative geometry methods in quantum field theory), 58B34. arXiv math-ph, math.OA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#8914. MSC 81T75 (Noncommutative geometry methods in quantum field theory), 58B34. arXiv math-ph, math.OA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The bosonic spectral action of a self-adjoint Dirac operator D at scale Λ &gt; 0 is the trace Tr f(D/Λ) of a function of D. Here f is a bounded Borel function for which f(D/Λ) is trace class, that is, its singular values have finite sum.
 
@@ -3479,7 +3479,7 @@
 
 **Remember:** Superposing permuted plane waves tied by two-body S-matrices collapses exponential 1D diagonalization into N Bethe equations.
 
-*Makes the theorem clean to state or prove.* Rank \#1857. MSC 81U15 (Exactly and quasi-solvable systems arising in quantum theory), 82B23, 81Q80. arXiv math-ph, cond-mat.str-el. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#1596. MSC 81U15 (Exactly and quasi-solvable systems arising in quantum theory), 82B23, 81Q80. arXiv math-ph, cond-mat.str-el. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The coordinate Bethe ansatz seeks N-particle eigenstates of an integrable 1D quantum system as a sum over all N! permutations P of quasimomenta k<sub>1</sub>, …, k<sub>N</sub> of plane waves exp(i ∑ k<sub>P(j)</sub> x<sub>j</sub>), with amplitudes related by exact two-body scattering phases.
 
@@ -3497,7 +3497,7 @@
 
 **Remember:** Amputating external propagators on mass shell turns time-ordered Green's functions straight into physical S-matrix elements.
 
-*Makes the theorem clean to state or prove.* Rank \#3125. MSC 81U20 (S-matrix theory, etc. in quantum theory), 81T15. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#5770. MSC 81U20 (S-matrix theory, etc. in quantum theory), 81T15. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The Lehmann–Symanzik–Zimmermann (LSZ) reduction formula expresses every S-matrix element between asymptotic particle states as the on-shell residue of the Fourier-transformed time-ordered correlation function multiplied by inverse Klein–Gordon operators (p<sub>i</sub>² − m²)/√Z.
 
@@ -3515,7 +3515,7 @@
 
 **Remember:** Writing S = I + iT for unitary scattering gives i(T† − T) = T†T, yielding the optical theorem in one line.
 
-*True by definition.* Rank \#3784. MSC 81U20 (S-matrix theory, etc. in quantum theory), 81U05. arXiv math-ph, hep-th. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1790. MSC 81U20 (S-matrix theory, etc. in quantum theory), 81U05. arXiv math-ph, hep-th. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The scattering matrix S is the unitary operator mapping asymptotically free incoming states at t → −∞ to outgoing states at t → +∞, split as S = I + iT where T is the transition amplitude.
 
@@ -3534,7 +3534,7 @@
 
 **Remember:** Vanishing response for t &lt; 0 makes f(ω) analytic in Im ω &gt; 0, so Cauchy's integral fixes Re f(ω) directly from Im f(ω).
 
-*True by definition.* Rank \#3814. MSC 81U30 (Dispersion theory, dispersion relations arising in quantum theory), 30E20, 82C05. arXiv math-ph, hep-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#4309. MSC 81U30 (Dispersion theory, dispersion relations arising in quantum theory), 30E20, 82C05. arXiv math-ph, hep-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A causal linear response or forward scattering amplitude f(ω) is the Fourier transform of a retarded response kernel supported strictly on t ≥ 0, hence holomorphic in the upper complex frequency half-plane Im ω &gt; 0.
 
@@ -3552,7 +3552,7 @@
 
 **Remember:** Splitting ψ = ψ<sub>1</sub> + ψ<sub>2</sub> + ψ<sub>3</sub> by pair removes disconnected delta kernels so the squared Faddeev kernel is compact.
 
-*Rules out counterexamples.* Rank \#5318. MSC 81U10 (n-body potential quantum scattering theory), 47A40, 81Q40. arXiv math-ph, nucl-th. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#7568. MSC 81U10 (n-body potential quantum scattering theory), 47A40, 81Q40. arXiv math-ph, nucl-th. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a three-body Hamiltonian H = H<sub>0</sub> + V<sub>1</sub> + V<sub>2</sub> + V<sub>3</sub>, the Faddeev equations decompose the scattering state into three components ψ<sub>i</sub> = G<sub>0</sub>(z) V<sub>i</sub> ψ and rewrite the coupled integral system in terms of two-body transition operators T<sub>i</sub>(z) with zeros on the diagonal.
 
@@ -3570,7 +3570,7 @@
 
 **Remember:** Using Lorentz invariants s = (p<sub>1</sub>+p<sub>2</sub>)², t = (p<sub>1</sub>−p<sub>3</sub>)², u = (p<sub>1</sub>−p<sub>4</sub>)² turns channel crossing into simple coordinate swaps.
 
-*Makes the theorem clean to state or prove.* Rank \#6064. MSC 81U20 (S-matrix theory, etc. in quantum theory), 81T18. arXiv hep-th, hep-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#8441. MSC 81U20 (S-matrix theory, etc. in quantum theory), 81T18. arXiv hep-th, hep-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For relativistic 2→2 scattering with incoming momenta p<sub>1</sub>, p<sub>2</sub> and outgoing p<sub>3</sub>, p<sub>4</sub>, the Mandelstam variables are the three Lorentz scalars s = (p<sub>1</sub> + p<sub>2</sub>)², t = (p<sub>1</sub> − p<sub>3</sub>)², and u = (p<sub>1</sub> − p<sub>4</sub>)², constrained by s + t + u = ∑ m<sub>i</sub>².
 
@@ -3588,7 +3588,7 @@
 
 **Remember:** Rewriting (H<sub>0</sub> − V)ψ = −Eψ as a compact operator K<sub>E</sub> φ = φ counts negative eigenvalues ≤ −E by eigenvalues ≥ 1 of K<sub>E</sub>.
 
-*Makes the theorem clean to state or prove.* Rank \#6098. MSC 81U05 (2-body potential quantum scattering theory), 81Q10, 47A75. arXiv math-ph, math.SP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#10329. MSC 81U05 (2-body potential quantum scattering theory), 81Q10, 47A75. arXiv math-ph, math.SP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a Schrödinger operator H = −Δ − V with V ≥ 0 and E &gt; 0, the Birman–Schwinger operator is the compact positive integral operator K<sub>E</sub> = V<sup>1/2</sup> (−Δ + E)⁻¹ V<sup>1/2</sup>.
 
@@ -3606,7 +3606,7 @@
 
 **Remember:** Analytically continuing one amplitude M(s, t, u) to negative energy turns incoming particles into outgoing antiparticles.
 
-*Makes the theorem clean to state or prove.* Rank \#7021. MSC 81U20 (S-matrix theory, etc. in quantum theory), 81U30. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#10643. MSC 81U20 (S-matrix theory, etc. in quantum theory), 81U30. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Crossing symmetry defines the scattering amplitudes for A + B → C + D and its crossed antiparticle reactions such as A + C̄ → B̄ + D as boundary values of a single analytic function M(s, t, u) evaluated in different physical kinematic domains.
 
@@ -3624,7 +3624,7 @@
 
 **Remember:** Splitting space into open P and closed Q channels eliminates Q into PHP + PHQ(E − QHQ)⁻¹QHP with explicit poles.
 
-*Makes the theorem clean to state or prove.* Rank \#7049. MSC 81U24 (Resonances in quantum scattering theory), 81U35. arXiv math-ph, nucl-th. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#11626. MSC 81U24 (Resonances in quantum scattering theory), 81U35. arXiv math-ph, nucl-th. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Feshbach–Fano partitioning decomposes the scattering Hilbert space via complementary orthogonal projections P + Q = I onto open continuum channels P and closed bound-state channels Q, eliminating Qψ via the Schur complement.
 
@@ -3642,7 +3642,7 @@
 
 **Remember:** Modeling a swept two-level crossing by H(t) = (vt/2)σ<sub>z</sub> + Δσ<sub>x</sub> yields exact diabatic transition probability exp(−2πΔ²/(ℏv)).
 
-*Makes the theorem clean to state or prove.* Rank \#7949. MSC 81U26 (Tunneling in quantum theory), 81Q20. arXiv quant-ph, math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#9337. MSC 81U26 (Tunneling in quantum theory), 81Q20. arXiv quant-ph, math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Landau–Zener model describes a two-state quantum system with constant off-diagonal coupling Δ and diabatic energy splitting swept linearly in time, H(t) = (αt/2) σ<sub>z</sub> + Δ σ<sub>x</sub>.
 
@@ -3660,7 +3660,7 @@
 
 **Remember:** Encoding 1/(x<sub>i</sub> − x<sub>j</sub>)² interactions in Lax or Dunkl operators yields N commuting charges and exact factorized spectra.
 
-*Makes the theorem clean to state or prove.* Rank \#7982. MSC 81U15 (Exactly and quasi-solvable systems arising in quantum theory), 37J35. arXiv math-ph, nlin.SI. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#10468. MSC 81U15 (Exactly and quasi-solvable systems arising in quantum theory), 37J35. arXiv math-ph, nlin.SI. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Calogero–Moser–Sutherland (CMS) model describes N quantum particles on a line or circle interacting via pairwise inverse-square (or inverse-sine-square) potentials g(g − 1)/(x<sub>i</sub> − x<sub>j</sub>)².
 
@@ -3678,7 +3678,7 @@
 
 **Remember:** Applying the argument principle to the analytic Jost function equates δ<sub>l</sub>(0) − δ<sub>l</sub>(∞) to π times the bound-state count.
 
-*Makes the theorem clean to state or prove.* Rank \#8750. MSC 81U05 (2-body potential quantum scattering theory), 34L25. arXiv math-ph, quant-ph. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#7858. MSC 81U05 (2-body potential quantum scattering theory), 34L25. arXiv math-ph, quant-ph. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The continuous l-th partial-wave phase shift δ<sub>l</sub>(k) is minus the argument of the analytic Jost function f<sub>l</sub>(k) along the positive real momentum axis k ∈ (0, ∞), normalized to vanish as k → ∞.
 
@@ -3696,7 +3696,7 @@
 
 **Remember:** Tuning a closed-channel bound state across an open threshold drives scattering length through a pole a<sub>bg</sub>(1 − Δ/(B−B<sub>0</sub>)).
 
-*Makes the theorem clean to state or prove.* Rank \#8784. MSC 81U35 (Inelastic and multichannel quantum scattering), 81V73. arXiv cond-mat.quant-gas, quant-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#8522. MSC 81U35 (Inelastic and multichannel quantum scattering), 81V73. arXiv cond-mat.quant-gas, quant-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A multichannel Feshbach resonance occurs when two colliding particles in an open entrance channel couple weakly to a discrete bound state in an energetically closed internal spin channel whose detuning is controlled by an external field B.
 
@@ -3714,7 +3714,7 @@
 
 **Remember:** Wick-rotating t → −iτ flips V → −V so quantum barrier tunneling becomes a classical bounce trajectory with rate ∝ e<sup>−S<sub>E</sub>/ℏ</sup>.
 
-*Makes the theorem clean to state or prove.* Rank \#8808. MSC 81U26 (Tunneling in quantum theory), 81T13. arXiv hep-th, quant-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#7517. MSC 81U26 (Tunneling in quantum theory), 81T13. arXiv hep-th, quant-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In Coleman's Euclidean bounce formalism, metastable false-vacuum decay is evaluated by Wick-rotating to imaginary time τ = it, where a bounce is a finite-action classical O(4)-symmetric solution of the inverted-potential equations starting and ending at the false vacuum.
 
@@ -3732,7 +3732,7 @@
 
 **Remember:** Taking the Wronskian of regular and e<sup>ikr</sup>-asymptotic Jost solutions makes S(k) = f(−k)/f(k) with bound states at f(iκ) = 0.
 
-*Makes the theorem clean to state or prove.* Rank \#9609. MSC 81U05 (2-body potential quantum scattering theory), 34L25, 37K15. arXiv math-ph, math.SP. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#10624. MSC 81U05 (2-body potential quantum scattering theory), 34L25, 37K15. arXiv math-ph, math.SP. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For a radial Schrödinger equation −ψ″ + V(r)ψ = k²ψ, the Jost solution f\_+(k, r) is the unique solution asymptotic to e<sup>ikr</sup> as r → ∞, and the Jost function f(k) is the Wronskian of f\_+(k, r) with the regular solution vanishing at r = 0.
 
@@ -3750,7 +3750,7 @@
 
 **Remember:** At resonant \|a\| = ∞, hyperspherical radius R sees an exact −(s<sub>0</sub>² + 1/4)/R² potential yielding geometric bound states.
 
-*Makes the theorem clean to state or prove.* Rank \#9633. MSC 81U10 (n-body potential quantum scattering theory), 81V73. arXiv quant-ph, cond-mat.quant-gas. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#9857. MSC 81U10 (n-body potential quantum scattering theory), 81V73. arXiv quant-ph, cond-mat.quant-gas. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In three-body hyperspherical coordinates with hyperradius R = √(ρ² + λ²), three identical bosons at infinite two-body scattering length (a → ±∞) experience an effective scale-invariant inverse-square radial potential −(s<sub>0</sub>² + 1/4)/R² with s<sub>0</sub> ≈ 1.00624.
 
@@ -3768,7 +3768,7 @@
 
 **Remember:** Encoding resonant-to-background ratio in q turns asymmetric interference cross sections into (q + ε)²/(1 + ε²).
 
-*Makes the theorem clean to state or prove.* Rank \#10946. MSC 81U24 (Resonances in quantum scattering theory), 81U35. arXiv quant-ph, physics.atom-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#9621. MSC 81U24 (Resonances in quantum scattering theory), 81U35. arXiv quant-ph, physics.atom-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In a Fano resonance, a discrete bound state couples to an overlapping scattering continuum, characterized by the reduced energy ε = 2(E − E<sub>0</sub>)/Γ and the Fano asymmetry parameter q measuring the ratio of resonant to direct background transition amplitudes.
 
@@ -3786,7 +3786,7 @@
 
 **Remember:** Continuing partial waves a<sub>l</sub>(t) to complex l turns the partial-wave sum into a contour integral dominated by s<sup>α(t)</sup> poles.
 
-*Makes the theorem clean to state or prove.* Rank \#10971. MSC 81U20 (S-matrix theory, etc. in quantum theory), 81U30. arXiv hep-ph, hep-th. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#9879. MSC 81U20 (S-matrix theory, etc. in quantum theory), 81U30. arXiv hep-ph, hep-th. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Regge theory analytically continues the partial-wave scattering amplitudes a<sub>l</sub>(t) from nonnegative integers l ∈ ℕ to complex angular momentum l ∈ ℂ using the Sommerfeld–Watson contour transformation.
 
@@ -3804,7 +3804,7 @@
 
 **Remember:** Setting r(k) = 0 collapses Marchenko's integral to a finite matrix, yielding reflectionless −n(n+1)sech²(x) potentials.
 
-*True by definition.* Rank \#11379. MSC 81U40 (Inverse scattering problems in quantum theory), 81U15, 37K15. arXiv math-ph, nlin.SI. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#10153. MSC 81U40 (Inverse scattering problems in quantum theory), 81U15, 37K15. arXiv math-ph, nlin.SI. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The symmetric Pöschl–Teller potential V\_λ(x) = −λ(λ + 1) sech²(x) is a 1D Schrödinger potential whose scattering reflection coefficient vanishes identically whenever λ = n is a positive integer.
 
@@ -3822,7 +3822,7 @@
 
 **Remember:** Writing a gauge-transformed Hamiltonian in sl(2) differential generators isolates a finite invariant polynomial subspace.
 
-*True by definition.* Rank \#11982. MSC 81U15 (Exactly and quasi-solvable systems arising in quantum theory), 81R05. arXiv math-ph, quant-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#12820. MSC 81U15 (Exactly and quasi-solvable systems arising in quantum theory), 81R05. arXiv math-ph, quant-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A linear Schrödinger operator H is quasi-exactly solvable (QES) if, after a gauge transformation, it preserves a finite-dimensional subspace V<sub>n</sub> of polynomials — typically because it is a polynomial in first-order differential generators of a finite-dimensional representation of sl(2).
 
@@ -3840,7 +3840,7 @@
 
 **Remember:** A simple S-matrix pole at E<sub>0</sub> − iΓ/2 gives both the Breit–Wigner peak and exponential decay with τ = ℏ/Γ.
 
-*Makes the theorem clean to state or prove.* Rank \#12943. MSC 81U24 (Resonances in quantum scattering theory), 81U90. arXiv math-ph, hep-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#9462. MSC 81U24 (Resonances in quantum scattering theory), 81U90. arXiv math-ph, hep-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A quantum scattering resonance is a pole of the meromorphically continued S-matrix or resolvent at a complex energy E<sub>res</sub> = E<sub>0</sub> − iΓ/2 in the lower half of the second sheet, with width Γ &gt; 0.
 
@@ -3859,7 +3859,7 @@
 
 **Remember:** Spacelike locality, positive norm, and complex Lorentz boosts force integer spins to be bosons and half-integers fermions.
 
-*Rules out counterexamples.* Rank \#719. MSC 81V72 (Particle exchange symmetries in quantum theory (general)), 81T05, 81S05. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#2641. MSC 81V72 (Particle exchange symmetries in quantum theory (general)), 81T05, 81S05. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In relativistic quantum field theory, a local covariant field transforms in a finite-dimensional representation of SL(2, ℂ) and either commutes or anticommutes at spacelike separation on a positive-definite Hilbert space with energy bounded below.
 
@@ -3877,7 +3877,7 @@
 
 **Remember:** Gluon antiscreening gives β(g) = −b<sub>0</sub> g³ &lt; 0 for N<sub>f</sub> &lt; 11N<sub>c</sub>/2, driving α<sub>s</sub>(Q²) → 0 at high energy.
 
-*True by definition.* Rank \#1130. MSC 81V05 (Strong interaction, including quantum chromodynamics), 81T17. arXiv hep-th, hep-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2866. MSC 81V05 (Strong interaction, including quantum chromodynamics), 81T17. arXiv hep-th, hep-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A four-dimensional quantum field theory is asymptotically free if its renormalization-group beta function β(g) = μ ∂g/∂μ is negative for small positive coupling g, making g = 0 an ultraviolet-stable fixed point.
 
@@ -3895,7 +3895,7 @@
 
 **Remember:** Taking \|BCS⟩ = ∏<sub>k</sub>(u<sub>k</sub> + v<sub>k</sub> c†<sub>k↑</sub> c†<sub>−k↓</sub>)\|0⟩ yields a gap Δ \~ ω<sub>D</sub> e<sup>−1/(N(0)V)</sup> for any weak attraction.
 
-*Makes the theorem clean to state or prove.* Rank \#1149. MSC 81V70 (Many-body theory; quantum Hall effect), 82D55. arXiv cond-mat.supr-con, math-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#2355. MSC 81V70 (Many-body theory; quantum Hall effect), 82D55. arXiv cond-mat.supr-con, math-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Bardeen–Cooper–Schrieffer (BCS) variational ground state \|Ψ<sub>BCS</sub>⟩ = ∏<sub>k</sub> (u<sub>k</sub> + v<sub>k</sub> c†<sub>k↑</sub> c†<sub>−k↓</sub>) \|0⟩ is a coherent product over time-reversed momentum–spin electron pairs (Cooper pairs) with \|u<sub>k</sub>\|² + \|v<sub>k</sub>\|² = 1.
 
@@ -3913,7 +3913,7 @@
 
 **Remember:** Analytically continuing SO⁺(1,3) to SO(4, ℂ) connects the identity to spacetime reflection −I, making CPT exact in local QFT.
 
-*True by definition.* Rank \#1462. MSC 81V25 (Other elementary particle theory in quantum theory), 81T05. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#1822. MSC 81V25 (Other elementary particle theory in quantum theory), 81T05. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** CPT symmetry is the combined antiunitary transformation of charge conjugation (C), spatial parity (P), and time reversal (T) acting on a Lorentz-invariant local quantum field theory with positive-energy spectrum.
 
@@ -3931,7 +3931,7 @@
 
 **Remember:** Putting left fermions in SU(2)<sub>L</sub> doublets and right fermions in singlets yields parity violation and m<sub>W</sub> = m<sub>Z</sub> cos θ<sub>W</sub>.
 
-*Makes the theorem clean to state or prove.* Rank \#1878. MSC 81V15 (Weak interaction in quantum theory), 81T13. arXiv hep-ph, hep-th. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#2993. MSC 81V15 (Weak interaction in quantum theory), 81T13. arXiv hep-ph, hep-th. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Glashow–Weinberg–Salam electroweak theory gauges SU(2)<sub>L</sub> × U(1)<sub>Y</sub> with left-handed fermions in weak-isospin doublets and right-handed fermions in singlets, broken to U(1)<sub>EM</sub> by a complex Higgs doublet.
 
@@ -3949,7 +3949,7 @@
 
 **Remember:** Writing Ψ<sub>m</sub> = ∏(z<sub>i</sub> − z<sub>j</sub>)<sup>m</sup> e<sup>−∑\|z<sub>k</sub>\|²/4ℓ²</sup> forces odd-m antisymmetry and maps \|Ψ<sub>m</sub>\|² to a plasma with e/m charges.
 
-*Makes the theorem clean to state or prove.* Rank \#1903. MSC 81V70 (Many-body theory; quantum Hall effect), 81V27. arXiv cond-mat.mes-hall, cond-mat.str-el. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#5525. MSC 81V70 (Many-body theory; quantum Hall effect), 81V27. arXiv cond-mat.mes-hall, cond-mat.str-el. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For odd integer m, the Laughlin wavefunction Ψ<sub>m</sub>(z<sub>1</sub>, …, z<sub>N</sub>) = ∏<sub>i&lt;j</sub> (z<sub>i</sub> − z<sub>j</sub>)<sup>m</sup> exp(−∑<sub>k</sub> \|z<sub>k</sub>\|² / (4ℓ<sub>B</sub>²)) is a lowest-Landau-level trial ground state at filling fraction ν = 1/m.
 
@@ -3967,7 +3967,7 @@
 
 **Remember:** Identifying horizon entropy S = k<sub>B</sub> A/(4ℓ<sub>P</sub>²) and temperature T = ℏκ/(2πk<sub>B</sub>) turns black hole mechanics into thermodynamics.
 
-*True by definition.* Rank \#1925. MSC 81V17 (Gravitational interaction in quantum theory), 83C57. arXiv gr-qc, hep-th. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#3026. MSC 81V17 (Gravitational interaction in quantum theory), 83C57. arXiv gr-qc, hep-th. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Black hole thermodynamics identifies the entropy of an event horizon of area A as S<sub>BH</sub> = k<sub>B</sub> c³ A / (4 G ℏ) and its temperature as T<sub>H</sub> = ℏκ / (2π k<sub>B</sub> c) in terms of the horizon surface gravity κ.
 
@@ -3985,7 +3985,7 @@
 
 **Remember:** Integrating Berry curvature over the Brillouin torus expresses Hall conductance as (e²/h) times an integer.
 
-*Makes the theorem clean to state or prove.* Rank \#2402. MSC 81V70 (Many-body theory; quantum Hall effect), 81Q70. arXiv cond-mat.mes-hall, math-ph. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#3598. MSC 81V70 (Many-body theory; quantum Hall effect), 81Q70. arXiv cond-mat.mes-hall, math-ph. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For an occupied gapped Bloch band over the 2D Brillouin torus T², the first Chern number is C = (1/2π) ∫<sub>T²</sub> Ω(k) d²k, where Ω is the Berry curvature 2-form of the eigenbundle.
 
@@ -4003,7 +4003,7 @@
 
 **Remember:** Encoding U(1) current conservation into Green's functions gives k\_μ Γ<sup>μ</sup> = S⁻¹(p+k) − S⁻¹(p), forcing Z<sub>1</sub> = Z<sub>2</sub> to all orders.
 
-*True by definition.* Rank \#2431. MSC 81V10 (Electromagnetic interaction; quantum electrodynamics), 81T15. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4871. MSC 81V10 (Electromagnetic interaction; quantum electrodynamics), 81T15. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Ward–Takahashi identity is the exact quantum relation k\_μ Γ<sup>μ</sup>(p + k, p) = S⁻¹(p + k) − S⁻¹(p) expressing U(1) gauge current conservation at the level of renormalized QED correlation functions.
 
@@ -4021,7 +4021,7 @@
 
 **Remember:** Bounding ∑ \|E<sub>j</sub>\| by L ∫ V\_−<sup>5/2</sup> dualizes directly into the Thomas–Fermi kinetic lower bound T ≥ K ∫ ρ<sup>5/3</sup> for fermions.
 
-*Makes the theorem clean to state or prove.* Rank \#2457. MSC 81V45 (Atomic physics), 81V70, 81Q10. arXiv math-ph, math.SP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#5068. MSC 81V45 (Atomic physics), 81V70, 81Q10. arXiv math-ph, math.SP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Lieb–Thirring inequality bounds the sum of γ-th powers of the negative eigenvalues of a d-dimensional Schrödinger operator −Δ + V by ∑ \|E<sub>j</sub>\|<sup>γ</sup> ≤ L<sub>γ,d</sub> ∫ V\_−(x)<sup>γ + d/2</sup> dx.
 
@@ -4039,7 +4039,7 @@
 
 **Remember:** Requiring asymptotic QCD states to be SU(3)<sub>c</sub> color singlets forbids free quarks and selects q q̄ mesons and qqq baryons.
 
-*Rules out counterexamples.* Rank \#3151. MSC 81V05 (Strong interaction, including quantum chromodynamics), 81T13. arXiv hep-ph, hep-th. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#4648. MSC 81V05 (Strong interaction, including quantum chromodynamics), 81T13. arXiv hep-ph, hep-th. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Color confinement in quantum chromodynamics (QCD) posits that every finite-energy asymptotic physical state transforms in the trivial (color-singlet) representation of the local SU(3)<sub>c</sub> color gauge group.
 
@@ -4057,7 +4057,7 @@
 
 **Remember:** Modding 2N − 1 quark phases out of an N×N unitary matrix leaves (N−1)(N−2)/2 CP phases: 0 for N=2, 1 for N=3.
 
-*True by definition.* Rank \#3845. MSC 81V15 (Weak interaction in quantum theory), 81V25. arXiv hep-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#5534. MSC 81V15 (Weak interaction in quantum theory), 81V25. arXiv hep-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Cabibbo–Kobayashi–Maskawa (CKM) matrix is the N×N unitary matrix V = U<sub>u</sub>† U<sub>d</sub> measuring the basis mismatch between the mass eigenstates and weak-interaction eigenstates of N quark generations.
 
@@ -4075,7 +4075,7 @@
 
 **Remember:** A nonzero condensate ⟨q̄q⟩ breaks SU(2)<sub>L</sub> × SU(2)<sub>R</sub> → SU(2)<sub>V</sub>, identifying pions as light pseudo-Goldstone bosons.
 
-*Makes the theorem clean to state or prove.* Rank \#4639. MSC 81V05 (Strong interaction, including quantum chromodynamics), 81R40. arXiv hep-ph, hep-th. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#7587. MSC 81V05 (Strong interaction, including quantum chromodynamics), 81R40. arXiv hep-ph, hep-th. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Spontaneous chiral symmetry breaking in QCD occurs when the strong vacuum acquires a nonzero scalar quark condensate ⟨0\|q̄<sub>L</sub> q<sub>R</sub> + q̄<sub>R</sub> q<sub>L</sub>\|0⟩ ≠ 0, breaking approximate SU(N<sub>f</sub>)<sub>L</sub> × SU(N<sub>f</sub>)<sub>R</sub> flavor symmetry down to its diagonal vector subgroup SU(N<sub>f</sub>)<sub>V</sub>.
 
@@ -4093,7 +4093,7 @@
 
 **Remember:** Grouping hadrons in SU(3) octets and decuplets with octet mass breaking predicts equal spacing and the Ω⁻ baryon.
 
-*Makes the theorem clean to state or prove.* Rank \#5351. MSC 81V25 (Other elementary particle theory in quantum theory), 81R05. arXiv hep-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#6725. MSC 81V25 (Other elementary particle theory in quantum theory), 81R05. arXiv hep-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Gell-Mann and Ne'eman's eightfold way classifies light mesons and baryons into irreducible representations (octets 8 and decuplets 10) of approximate SU(3) flavor symmetry, with symmetry breaking transforming as the hypercharge component of an octet.
 
@@ -4111,7 +4111,7 @@
 
 **Remember:** Defining exchange statistics as characters of planar braid loops B<sub>N</sub> permits any phase e<sup>iθ</sup>, unlike S<sub>N</sub> in 3D.
 
-*Makes the theorem clean to state or prove.* Rank \#6129. MSC 81V27 (Anyons). arXiv quant-ph, hep-th. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#7212. MSC 81V27 (Anyons). arXiv quant-ph, hep-th. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A braid is a motion of indistinguishable particles in the plane, up to deformation without collisions and with fixed endpoints. A scalar exchange rule gives each braid a unit complex number and multiplies these numbers when motions follow one another. Unlike a permutation, a braid remembers the direction of each exchange, so an exchange done twice is not undone.
 
@@ -4129,7 +4129,7 @@
 
 **Remember:** Attaching 2p magnetic flux quanta to each 2D electron cancels part of B, turning ν = n/(2pn ± 1) FQHE into integer QHE.
 
-*Makes the theorem clean to state or prove.* Rank \#6157. MSC 81V27 (Anyons), 81V70. arXiv cond-mat.mes-hall, cond-mat.str-el. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#8119. MSC 81V27 (Anyons), 81V70. arXiv cond-mat.mes-hall, cond-mat.str-el. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A composite fermion is a 2D electron bound to an even number 2p of magnetic flux quanta (quantum vortices) via a singular Chern–Simons gauge transformation, preserving fermionic exchange statistics.
 
@@ -4147,7 +4147,7 @@
 
 **Remember:** Putting SU(3)×SU(2)×U(1) inside simple SU(5) makes the electric charge generator traceless, forcing 3 Q<sub>d</sub> + Q<sub>e</sub> = 0.
 
-*True by definition.* Rank \#6183. MSC 81V22 (Unified quantum theories), 81R05. arXiv hep-ph, hep-th. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#7690. MSC 81V22 (Unified quantum theories), 81R05. arXiv hep-ph, hep-th. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Georgi–Glashow model embeds the Standard Model gauge group SU(3)×SU(2)×U(1) into the simple Lie group SU(5), assembling each fermion generation into the reducible representation 5̄ ⊕ 10.
 
@@ -4165,7 +4165,7 @@
 
 **Remember:** Approximating kinetic energy by ∫ c<sub>TF</sub> ρ<sup>5/3</sup> gives a convex functional yielding exact Z<sup>7/3</sup> energy as Z → ∞.
 
-*Makes the theorem clean to state or prove.* Rank \#7080. MSC 81V45 (Atomic physics), 81V70. arXiv math-ph, physics.atom-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#7931. MSC 81V45 (Atomic physics), 81V70. arXiv math-ph, physics.atom-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Thomas–Fermi functional expresses the ground-state energy of an atom of nuclear charge Z solely in terms of its electron density ρ(r) ≥ 0 as E<sub>TF</sub>\[ρ\] = c<sub>TF</sub> ∫ ρ<sup>5/3</sup> − Z ∫ ρ/\|r\| + ½ ∬ ρ(r)ρ(r′)/\|r − r′\|.
 
@@ -4183,7 +4183,7 @@
 
 **Remember:** Gauge transversality q\_μ Π<sup>μν</sup> = 0 factors out (q²g<sup>μν</sup> − q<sup>μq^ν</sup>)Π(q²), protecting m\_γ = 0 and yielding running α(q²).
 
-*True by definition.* Rank \#7110. MSC 81V10 (Electromagnetic interaction; quantum electrodynamics), 81T15. arXiv hep-th, hep-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7109. MSC 81V10 (Electromagnetic interaction; quantum electrodynamics), 81T15. arXiv hep-th, hep-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In QED, vacuum polarization is the 1PI photon self-energy tensor Π<sup>μν</sup>(q) arising from virtual charged particle–antiparticle loops, constrained by the Ward identity to the transverse form Π<sup>μν</sup>(q) = (q² g<sup>μν</sup> − q<sup>μ</sup> q<sup>ν</sup>) Π(q²).
 
@@ -4201,7 +4201,7 @@
 
 **Remember:** Packing all 15 Standard Model chiral fermions plus ν<sub>R</sub> into one Spin(10) 16-spinor cancels all gauge anomalies.
 
-*True by definition.* Rank \#7144. MSC 81V22 (Unified quantum theories), 81T50. arXiv hep-ph, hep-th. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#9765. MSC 81V22 (Unified quantum theories), 81T50. arXiv hep-ph, hep-th. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** SO(10) grand unification embeds the Standard Model gauge group into Spin(10) and places all 15 Weyl fermions of one generation plus a right-handed neutrino into a single irreducible 16-dimensional chiral spinor representation.
 
@@ -4219,7 +4219,7 @@
 
 **Remember:** Unitarity V†V = I kills tree-level flavor-changing neutral currents and suppresses ΔS = 2 loops by Δm²/m<sub>W</sub>².
 
-*True by definition.* Rank \#8017. MSC 81V15 (Weak interaction in quantum theory). arXiv hep-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9531. MSC 81V15 (Weak interaction in quantum theory). arXiv hep-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In the Glashow–Iliopoulos–Maiani (GIM) mechanism, down-type and up-type quarks form complete SU(2)<sub>L</sub> weak doublets rotated into mass eigenstates by a unitary mixing matrix V satisfying V†V = I.
 
@@ -4237,7 +4237,7 @@
 
 **Remember:** Expanding ρ = ∫ P(α)\|α⟩⟨α\| d²α makes normal-ordered counts classical averages, flagging nonclassical light when P &lt; 0.
 
-*True by definition.* Rank \#8050. MSC 81V80 (Quantum optics), 81S30. arXiv quant-ph, physics.optics. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#10729. MSC 81V80 (Quantum optics), 81S30. arXiv quant-ph, physics.optics. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The Glauber–Sudarshan P representation expands a quantized optical field's density operator diagonally over coherent-state projectors as ρ = ∫ P(α) \|α⟩⟨α\| d²α.
 
@@ -4255,7 +4255,7 @@
 
 **Remember:** Defining the interacting Fermi surface by Re G⁻¹(k, 0) = 0 turns total density into a topological phase winding invariant.
 
-*Makes the theorem clean to state or prove.* Rank \#8080. MSC 81V74 (Fermionic systems in quantum theory), 81V70. arXiv cond-mat.str-el, math-ph. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#10095. MSC 81V74 (Fermionic systems in quantum theory), 81V70. arXiv cond-mat.str-el, math-ph. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For an interacting translation-invariant Fermi liquid at T = 0, the Fermi surface is defined as the momentum-space locus where the inverse zero-frequency interacting single-particle Green's function changes sign, Re G⁻¹(k, 0) = 0.
 
@@ -4273,7 +4273,7 @@
 
 **Remember:** Contracting D×D tensors along a 1D chain caps Schmidt rank at D across every cut, bounding entanglement S ≤ ln D.
 
-*True by definition.* Rank \#8842. MSC 81V70 (Many-body theory; quantum Hall effect), 81P40. arXiv quant-ph, cond-mat.str-el. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#7304. MSC 81V70 (Many-body theory; quantum Hall effect), 81P40. arXiv quant-ph, cond-mat.str-el. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** An open-boundary matrix product state (MPS) of bond dimension D on N spins has amplitudes ⟨s<sub>1</sub>…s<sub>N</sub>\|Ψ⟩ = A<sub>1</sub>(s<sub>1</sub>)A<sub>2</sub>(s<sub>2</sub>)⋯A<sub>N</sub>(s<sub>N</sub>), where each A<sub>i</sub>(s<sub>i</sub>) is a matrix of size at most D × D.
 
@@ -4292,7 +4292,7 @@
 
 **Remember:** Subtracting the Dirac tree value via a = (g − 2)/2 isolates a pure UV-finite loop series starting at Schwinger's α/(2π).
 
-*Makes the theorem clean to state or prove.* Rank \#8864. MSC 81V60 (Mono-, di- and multipole moments (EM and other), gyromagnetic relations), 81V10. arXiv hep-ph, hep-th. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#8339. MSC 81V60 (Mono-, di- and multipole moments (EM and other), gyromagnetic relations), 81V10. arXiv hep-ph, hep-th. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The anomalous magnetic dipole moment a = (g − 2)/2 is the fractional shift of a spin-1/2 particle's gyromagnetic ratio away from the tree-level Dirac value g = 2, encoded by the Pauli form factor F<sub>2</sub>(0) in the electromagnetic vertex.
 
@@ -4310,7 +4310,7 @@
 
 **Remember:** Pairing Dirac mass m<sub>D</sub> with heavy Majorana mass M<sub>R</sub> in \[\[0, m<sub>D</sub>\], \[m<sub>D</sub>, M<sub>R</sub>\]\] gives light eigenvalue −m<sub>D</sub>²/M<sub>R</sub>.
 
-*True by definition.* Rank \#8888. MSC 81V19 (Other fundamental interactions in quantum theory), 81V15. arXiv hep-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#8831. MSC 81V19 (Other fundamental interactions in quantum theory), 81V15. arXiv hep-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Type-I seesaw mechanism couples left-handed active neutrinos to gauge-singlet right-handed neutrinos via a Dirac mass m<sub>D</sub> alongside a large Majorana mass M<sub>R</sub> ≫ m<sub>D</sub>, forming the 2×2 mass matrix \[\[0, m<sub>D</sub>\], \[m<sub>D</sub>, M<sub>R</sub>\]\].
 
@@ -4328,7 +4328,7 @@
 
 **Remember:** Canonical mixing b = ua + va† keeping \[b, b†\] = 1 cancels anomalous a² terms to diagonalize pairing Hamiltonians.
 
-*True by definition.* Rank \#9661. MSC 81V73 (Bosonic systems in quantum theory), 81V74. arXiv cond-mat.supr-con, math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#11824. MSC 81V73 (Bosonic systems in quantum theory), 81V74. arXiv cond-mat.supr-con, math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A Bogoliubov transformation is a linear map b<sub>k</sub> = u<sub>k</sub> a<sub>k</sub> + v<sub>k</sub> a<sub>−k</sub>† mixing creation and annihilation operators while preserving canonical commutation (\|u<sub>k</sub>\|² − \|v<sub>k</sub>\|² = 1) or anticommutation (\|u<sub>k</sub>\|² + \|v<sub>k</sub>\|² = 1) relations.
 
@@ -4346,7 +4346,7 @@
 
 **Remember:** Promoting the static CP-violating QCD θ parameter to a broken U(1)<sub>PQ</sub> Goldstone field lets vacuum energy relax θ<sub>eff</sub> to 0.
 
-*Makes the theorem clean to state or prove.* Rank \#9687. MSC 81V19 (Other fundamental interactions in quantum theory), 81V05. arXiv hep-ph, hep-th. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#9536. MSC 81V19 (Other fundamental interactions in quantum theory), 81V05. arXiv hep-ph, hep-th. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Peccei–Quinn mechanism introduces a global chiral U(1)<sub>PQ</sub> symmetry anomalous under QCD whose spontaneous breaking yields a pseudo-Goldstone boson — the axion a(x) — shifting the effective QCD vacuum angle θ<sub>eff</sub> = θ + a/f<sub>a</sub>.
 
@@ -4364,7 +4364,7 @@
 
 **Remember:** Occupation numbers on a union of bases split as pairs, naturally identifying Fock(H<sub>1</sub> ⊕ H<sub>2</sub>) ≅ Fock(H<sub>1</sub>) ⊗ Fock(H<sub>2</sub>).
 
-*True by definition. Confidence: medium.* Rank \#11405. MSC 81V73 (Bosonic systems in quantum theory). arXiv math-ph, quant-ph. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition. Confidence: medium.* Rank \#3926. MSC 81V73 (Bosonic systems in quantum theory). arXiv math-ph, quant-ph. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The bosonic Fock space of a one-particle Hilbert space is the Hilbert direct sum of its symmetric tensor powers, including degree zero. For an orthonormal basis of the one-particle space, it has an orthonormal basis of occupation vectors, which record how many particles occupy each basis state.
 
@@ -4380,7 +4380,7 @@
 
 **Remember:** Defining H<sub>min</sub>(X\|B) via best guessing probability means pulling measurements back through channels lowers it.
 
-*True by definition. Confidence: medium.* Rank \#11608. MSC 81P17 (Quantum entropies), 81P47. arXiv quant-ph, cs.IT. Level 4: research. Mechanism: Cast as Extremal Principle.
+*True by definition. Confidence: medium.* Rank \#12836. MSC 81P17 (Quantum entropies), 81P47. arXiv quant-ph, cs.IT. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Take a finite ensemble in which label x has probability pₓ and system B is then in state ρₓ. The conditional min-entropy Hₘᵢₙ(X\|B) = −log₂ max ∑ₓ pₓ tr(Mₓρₓ) is minus log₂ of the best chance of guessing x by measuring B. The maximum ranges over all families of positive operators Mₓ on B summing to the identity.
 
@@ -4398,7 +4398,7 @@
 
 **Remember:** Pairing channels with their prior and output states cancels intermediate √σ factors in Petz composition.
 
-*Makes the theorem clean to state or prove.* Rank \#12142. MSC 81P45 (Quantum information, communication, networks (quantum-theoretic aspects)), 18A22. arXiv quant-ph, math.CT. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#12983. MSC 81P45 (Quantum information, communication, networks (quantum-theoretic aspects)), 18A22. arXiv quant-ph, math.CT. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** Objects are finite-dimensional systems with a faithful prior state, and arrows from ρ to σ are quantum channels Φ with Φ(ρ) = σ. A retrodiction functor gives each arrow a reverse arrow from σ to ρ, preserving identities and reversing composition.
 
@@ -4416,7 +4416,7 @@
 
 **Remember:** Mapping commutative subalgebras to their characters recasts noncontextual valuations as global sections—none exist.
 
-*Makes the theorem clean to state or prove.* Rank \#13111. MSC 81P10 (Logical foundations of quantum mechanics; quantum logic (quantum-theoretic aspects)), 18B25, 46L05. arXiv quant-ph, math.OA. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#12769. MSC 81P10 (Logical foundations of quantum mechanics; quantum logic (quantum-theoretic aspects)), 18B25, 46L05. arXiv quant-ph, math.OA. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** The spectral presheaf of B(H) gives each unital commutative von Neumann subalgebra V its characters, the nonzero multiplicative linear maps V → ℂ. It restricts characters along inclusions, and a global element chooses one character on every V so that the choices agree under restriction.
 
@@ -4435,7 +4435,7 @@
 
 **Remember:** Testing eigenfunctions via pseudodifferential symbols turns Egorov flow invariance into Liouville equidistribution.
 
-*Makes the theorem clean to state or prove.* Rank \#8376. MSC 81Q50 (Quantum chaos), 58J51. arXiv math.AP, math-ph. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#12969. MSC 81Q50 (Quantum chaos), 58J51. arXiv math.AP, math-ph. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A sequence of normalized Laplacian eigenfunctions {φ<sub>j</sub>} on a compact Riemannian manifold M is quantum ergodic if, for every zeroth-order pseudodifferential observable A, the matrix elements ⟨φ<sub>j</sub>, A φ<sub>j</sub>⟩ converge along a density-one subsequence to the Liouville phase-space average of its principal symbol.
 
@@ -4454,7 +4454,7 @@
 
 **Remember:** Adding root reflections to ∂<sub>i</sub> builds commuting Dunkl operators T<sub>i</sub> whose square ∑ T<sub>i</sub>² is Calogero–Moser.
 
-*Makes the theorem clean to state or prove.* Rank \#11206. MSC 81Q80 (Special quantum systems, such as solvable systems), 33C52, 81R12. arXiv math-ph, math.RT. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#13061. MSC 81Q80 (Special quantum systems, such as solvable systems), 33C52, 81R12. arXiv math-ph, math.RT. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a Coxeter root system R with multiplicity k<sub>v</sub>, the Dunkl operator is T<sub>i</sub> f(x) = ∂<sub>i</sub> f(x) + ∑<sub>v ∈ R\_+</sub> k<sub>v</sub> (f(x) − f(x σ<sub>v</sub>))/⟨x, v⟩ v<sub>i</sub>, mixing differentiation with root reflections σ<sub>v</sub>.
 
@@ -4472,7 +4472,7 @@
 
 **Remember:** Generating A\_θ by unitaries UV = e<sup>2πiθ</sup>VU models magnetic flux θ and ties projection traces to Z + θZ in K<sub>0</sub>.
 
-*Makes the theorem clean to state or prove.* Rank \#9982. MSC 81R60 (Noncommutative geometry in quantum theory), 46L87, 81V70. arXiv math.OA, math-ph. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#11103. MSC 81R60 (Noncommutative geometry in quantum theory), 46L87, 81V70. arXiv math.OA, math-ph. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The noncommutative torus (irrational rotation C\*-algebra) A\_θ is the universal C\*-algebra generated by two unitaries U, V obeying the Weyl magnetic-translation relation UV = e<sup>2πiθ</sup> VU.
 
@@ -4491,7 +4491,7 @@
 
 **Remember:** Allowing normal-ordered composite fields in operator products lets spin-s currents extend Virasoro consistently.
 
-*Makes the theorem clean to state or prove.* Rank \#12155. MSC 81R10 (Infinite-dimensional groups and algebras motivated by physics, including Virasoro, Kac-Moody, W-algebras and other current algebras and their representations), 81T40, 17B69. arXiv hep-th, math.QA. Level 4: research. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#11452. MSC 81R10 (Infinite-dimensional groups and algebras motivated by physics, including Virasoro, Kac-Moody, W-algebras and other current algebras and their representations), 81T40, 17B69. arXiv hep-th, math.QA. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** A W-algebra is an associative vertex/chiral algebra extending the Virasoro stress tensor T(z) by higher-spin primary currents W<sup>(s)</sup>(z) whose operator product expansions close on normal-ordered polynomials in the currents.
 
@@ -4510,7 +4510,7 @@
 
 **Remember:** In Bargmann space, unitary metaplectic lifts act on orthogonal monomials by scaling each variable factor.
 
-*True by definition.* Rank \#12676. MSC 81R05 (Finite-dimensional groups and algebras motivated by physics and their representations), 81Q10. arXiv math-ph. Level 4: research. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#13142. MSC 81R05 (Finite-dimensional groups and algebras motivated by physics and their representations), 81Q10. arXiv math-ph. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Bargmann transform turns oscillator wavefunctions into holomorphic functions of z with a Gaussian norm, where the monomials form an orthogonal basis. A unitary matrix g acts by substituting g⁻¹z for z and multiplying by an inverse square root of det g. The two square roots give the two metaplectic lifts of g.
 
@@ -4528,7 +4528,7 @@
 
 **Remember:** Deforming fg into associative f ⋆ g = fg + (iℏ/2){f,g} + O(ℏ²) quantizes Poisson manifolds algebraically.
 
-*Makes the theorem clean to state or prove.* Rank \#5678. MSC 81S10 (Geometry and quantization, symplectic methods), 53D55. arXiv math.QA, math.SG. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#12014. MSC 81S10 (Geometry and quantization, symplectic methods), 53D55. arXiv math.QA, math.SG. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A formal star product on a Poisson manifold (M, {·, ·}) is an associative ℂ\[\[ℏ\]\]-bilinear product f ⋆ g = fg + ∑<sub>k≥1</sub> B<sub>k</sub>(f, g) ℏ<sup>k</sup> on C<sup>∞</sup>(M)\[\[ℏ\]\] with bidifferential operators B<sub>k</sub> satisfying (f ⋆ g − g ⋆ f)/(iℏ) = {f, g} + O(ℏ).
 
@@ -4547,7 +4547,7 @@
 
 **Remember:** Requiring a Hermitian bundle with curvature −iω/ℏ forces \[ω/(2πℏ)\] ∈ H²(M, ℤ) and lifts every bracket exactly.
 
-*Makes the theorem clean to state or prove.* Rank \#6502. MSC 81S10 (Geometry and quantization, symplectic methods), 53D50. arXiv math.SG, math-ph. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#12581. MSC 81S10 (Geometry and quantization, symplectic methods), 53D50. arXiv math.SG, math-ph. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A prequantum line bundle over a symplectic manifold (M, ω) is a complex Hermitian line bundle L → M with a unitary connection ∇ whose curvature equals −iω/ℏ. Each classical f lifts to Q(f) = −iℏ ∇<sub>X<sub>f</sub></sub> + f.
 
@@ -4566,7 +4566,7 @@
 
 **Remember:** Equipping Fock noise increments with Itô rule dA dA† = dt dilates Lindblad master equations unitarily.
 
-*True by definition.* Rank \#10002. MSC 81S25 (Quantum stochastic calculus), 81S22. arXiv quant-ph, math.PR. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#10436. MSC 81S25 (Quantum stochastic calculus), 81S22. arXiv quant-ph, math.PR. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In Hudson–Parthasarathy quantum stochastic calculus on H<sub>S</sub> ⊗ Γ(L²(ℝ\_+)), creation, annihilation, and gauge increments satisfy the quantum Itô table dA dA† = dt, dA dΛ = dA, dΛ dA† = dA†, dΛ dΛ = dΛ, with all other products zero.
 
@@ -4584,7 +4584,7 @@
 
 **Remember:** Sandwiching multiplication f by the Bergman projector T<sub>f</sub> = Π M<sub>f</sub> Π makes f ≥ 0 imply T<sub>f</sub> ≥ 0 automatically.
 
-*True by definition.* Rank \#11233. MSC 81S10 (Geometry and quantization, symplectic methods), 47B35, 32Q15. arXiv math.SG, math-ph. Level 4: research. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#8897. MSC 81S10 (Geometry and quantization, symplectic methods), 47B35, 32Q15. arXiv math.SG, math-ph. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** In Berezin–Toeplitz quantization on a Kähler manifold (or Hardy space), the Toeplitz operator of a classical observable f is T<sub>f</sub> = Π M<sub>f</sub> Π, compressing multiplication by f via the orthogonal projector Π onto holomorphic sections.
 
@@ -4603,7 +4603,7 @@
 
 **Remember:** Evolving ∂\_τ φ = −δS/δφ + η drives its Fokker–Planck equilibrium directly to e<sup>−S\[φ\]</sup> without fixing gauge.
 
-*Makes the theorem clean to state or prove.* Rank \#11633. MSC 81S20 (Stochastic quantization), 60H15. arXiv hep-th, math-ph. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#9905. MSC 81S20 (Stochastic quantization), 60H15. arXiv hep-th, math-ph. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** Parisi–Wu stochastic quantization adds a fictitious time τ and evolves fields by the Langevin equation ∂\_τ φ(x, τ) = −δS\[φ\]/δφ(x, τ) + η(x, τ), driven by white Gaussian noise ⟨η(x, τ)η(x′, τ′)⟩ = 2 δ(x − x′) δ(τ − τ′).
 
@@ -4621,7 +4621,7 @@
 
 **Remember:** Equating the bulk AdS partition function at boundary φ<sub>0</sub> to ⟨exp ∫ φ<sub>0</sub> O⟩ maps strong CFT correlators to gravity.
 
-*Makes the theorem clean to state or prove.* Rank \#874. MSC 81T35 (Correspondence, duality, holography (AdS/CFT, gauge/gravity, etc.)), 81T30, 83E05. arXiv hep-th. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#3219. MSC 81T35 (Correspondence, duality, holography (AdS/CFT, gauge/gravity, etc.)), 81T30, 83E05. arXiv hep-th. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** The Gubser–Klebanov–Polyakov–Witten AdS/CFT dictionary identifies the gravitational partition function Z<sub>AdS</sub>\[φ<sub>0</sub>\] on asymptotically anti-de Sitter space with prescribed boundary values φ<sub>0</sub> with the generating functional ⟨exp(∫ φ<sub>0</sub> O)⟩ of a dual conformal field theory on the conformal boundary.
 
@@ -4639,7 +4639,7 @@
 
 **Remember:** Encoding the N = 2 prepotential in periods of a family of elliptic curves gives exact instanton-summed BPS masses.
 
-*Makes the theorem clean to state or prove.* Rank \#3444. MSC 81T60 (Supersymmetric field theories in quantum mechanics), 81T13, 14H70. arXiv hep-th, math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#7914. MSC 81T60 (Supersymmetric field theories in quantum mechanics), 81T13, 14H70. arXiv hep-th, math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** In Seiberg–Witten theory, the exact low-energy effective action of 4D N = 2 SU(2) supersymmetric Yang–Mills on its Coulomb branch is determined by a holomorphic prepotential F(a) whose dual variables (a, a<sub>D</sub> = ∂F/∂a) are periods of a meromorphic 1-form on a family of elliptic curves.
 
@@ -4657,7 +4657,7 @@
 
 **Remember:** Requiring 𝔼\[conj(F ∘ θ)F\] ≥ 0 under time reflection θ creates a positive inner product whose quotient is Hilbert.
 
-*Rules out counterexamples.* Rank \#4978. MSC 81T08 (Constructive quantum field theory). arXiv math-ph, hep-th. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#5591. MSC 81T08 (Constructive quantum field theory). arXiv math-ph, hep-th. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For positive-time observables F, G, the reflected pairing is B(F,G) = 𝔼\[conj(F ∘ θ)G\], where θ reverses time. Reflection positivity requires B(F,F) ≥ 0 for every F in the complex vector space of positive-time observables.
 
@@ -4675,7 +4675,7 @@
 
 **Remember:** Equating s- and t-channel OPE blocks with positive squared coefficients carves exact islands for CFT dimensions.
 
-*Makes the theorem clean to state or prove.* Rank \#5715. MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 81T05. arXiv hep-th, cond-mat.stat-mech. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#11747. MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 81T05. arXiv hep-th, cond-mat.stat-mech. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The conformal bootstrap defines a conformal field theory nonperturbatively by its list of primary operator dimensions Δ<sub>i</sub>, spins ℓ<sub>i</sub>, and OPE coefficients λ<sub>ijk</sub> satisfying associativity (crossing symmetry) of four-point functions and unitarity positivity λ<sub>ijk</sub>² ≥ 0.
 
@@ -4693,7 +4693,7 @@
 
 **Remember:** Defining β-equilibrium by analyticity of φ(aα<sub>t</sub>(b)) on a width-β strip makes the boosted vacuum thermal.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#6534. MSC 81T05 (Axiomatic quantum field theory; operator algebras), 81T20, 46L60. arXiv math-ph, gr-qc. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#6942. MSC 81T05 (Axiomatic quantum field theory; operator algebras), 81T20, 46L60. arXiv math-ph, gr-qc. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A state φ is a KMS state at inverse temperature β for a one-parameter group of automorphisms α<sub>t</sub> if, for all a and b, the functions t ↦ φ(a α<sub>t</sub>(b)) and t ↦ φ(α<sub>t</sub>(b) a) are the two boundary values of one analytic function on a strip of width β. For a finite quantum system with energy operator H, this holds exactly for the Gibbs state, whose density operator is proportional to exp(−βH). Tomita–Takesaki theory gives each faithful normal state on a von Neumann algebra a one-parameter group, its modular flow.
 
@@ -4713,7 +4713,7 @@
 
 **Remember:** Defining the AKSZ action as Hamiltonian for d\_Σ + Q gives {S, S} = 0 straight from (d\_Σ + Q)² = 0.
 
-*True by definition.* Rank \#6572. MSC 81T70 (Quantization in field theory; cohomological methods), 58A50, 81T45. arXiv math-ph, hep-th. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8976. MSC 81T70 (Quantization in field theory; cohomological methods), 58A50, 81T45. arXiv math-ph, hep-th. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let Σ be a closed oriented (n+1)-manifold and X a graded manifold with a symplectic form ω of degree n and a homological vector field Q, one with Q² = 0, that preserves ω. The AKSZ field space is the graded mapping space Maps(T\[1\]Σ, X). Transgressing ω gives it a symplectic form of degree −1, and the AKSZ action S is a Hamiltonian for the vector field d\_Σ + Q.
 
@@ -4731,7 +4731,7 @@
 
 **Remember:** Equating holographic entropy to minimal bulk area Area(γ<sub>A</sub>)/4G<sub>N</sub> proves strong subadditivity by cutting surfaces.
 
-*True by definition.* Rank \#7478. MSC 81T35 (Correspondence, duality, holography (AdS/CFT, gauge/gravity, etc.)), 81P17, 83E05. arXiv hep-th, quant-ph. Level 4: research. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#11215. MSC 81T35 (Correspondence, duality, holography (AdS/CFT, gauge/gravity, etc.)), 81P17, 83E05. arXiv hep-th, quant-ph. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In AdS/CFT holography, the Ryu–Takayanagi formula defines the entanglement entropy of a static boundary region A as S(A) = Area(γ<sub>A</sub>)/(4G<sub>N</sub>), where γ<sub>A</sub> is the minimal-area bulk surface homologous to A.
 
@@ -4750,7 +4750,7 @@
 
 **Remember:** Defining the gauge anomaly by A(X) = X̂W makes \[X̂, Ŷ\]W = \[X, Y\]̂W directly turn consistency into a Lie 1-cocycle.
 
-*True by definition.* Rank \#8406. MSC 81T50 (Anomalies in quantum field theory), 17B56, 81T70. arXiv hep-th, math-ph. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#10591. MSC 81T50 (Anomalies in quantum field theory), 17B56, 81T70. arXiv hep-th, math-ph. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let the gauge Lie algebra 𝔤 act on the space 𝒜 of connections by vector fields X ↦ X̂, with signs chosen to preserve brackets. If W is the effective action, a function on 𝒜, its anomaly is A(X) = X̂W, the change of W under the infinitesimal gauge transformation X.
 
@@ -4768,7 +4768,7 @@
 
 **Remember:** Adding a quadratic IR regulator R<sub>k</sub> to the action makes ∂<sub>k</sub> Γ<sub>k</sub> equal an exact one-loop trace of (Γ<sub>k</sub><sup>(2)</sup> + R<sub>k</sub>)⁻¹.
 
-*Makes the theorem clean to state or prove.* Rank \#8435. MSC 81T16 (Nonperturbative methods of renormalization applied to problems in quantum field theory), 81T17, 82C28. arXiv hep-th, cond-mat.stat-mech. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#12810. MSC 81T16 (Nonperturbative methods of renormalization applied to problems in quantum field theory), 81T17, 82C28. arXiv hep-th, cond-mat.stat-mech. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** In the functional renormalization group, the effective average action Γ<sub>k</sub>\[φ\] is the modified Legendre transform of the generating functional augmented by a momentum-dependent quadratic infrared regulator ½ ∫ φ R<sub>k</sub> φ that suppresses modes with p &lt; k.
 
@@ -4786,7 +4786,7 @@
 
 **Remember:** Defining gauge level in H⁴(BG; ℤ) matches finite-group levels to H³(G; U(1)) twists via the Bockstein map.
 
-*True by definition.* Rank \#8472. MSC 81T45 (Topological field theories in quantum mechanics), 20J06, 55R35. arXiv math-ph, math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#10150. MSC 81T45 (Topological field theories in quantum mechanics), 20J06, 55R35. arXiv math-ph, math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The level of Chern–Simons theory with compact gauge group G is a class in H⁴(BG; ℤ), the degree-four integral cohomology of the classifying space BG. The same definition applies when G is finite.
 
@@ -4804,7 +4804,7 @@
 
 **Remember:** For odd bracket {S, S} = 0, graded Jacobi gives d²f = ½{{S, S}, f} = 0 for the BV differential d = {S, −}.
 
-*True by definition.* Rank \#9198. MSC 81T70 (Quantization in field theory; cohomological methods), 81T13. arXiv hep-th, math-ph. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#11789. MSC 81T70 (Quantization in field theory; cohomological methods), 81T13. arXiv hep-th, math-ph. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Take a real or complex graded algebra of classical observables with a degree-one odd Poisson bracket, and a degree-zero action S with {S,S} = 0. The Batalin–Vilkovisky differential d sends each observable f to df = {S,f}, and {S,S} = 0 is called the master equation.
 
@@ -4822,7 +4822,7 @@
 
 **Remember:** Treating anomaly cancellation as a null-homotopy makes any two choices differ by a bordism-character theory.
 
-*True by definition.* Rank \#9227. MSC 81T50 (Anomalies in quantum field theory), 55P42, 57R56. arXiv math-ph, math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#10755. MSC 81T50 (Anomalies in quantum field theory), 55P42, 57R56. arXiv math-ph, math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** In the Freed–Hopkins model, a topological anomaly theory for n-dimensional theories is a map of spectra α: MTH → Σⁿ⁺¹ I\_ℂˣ. Here MTH is the bordism spectrum for the structure H, and I\_ℂˣ is the spectrum with \[X, Σᵏ I\_ℂˣ\] = Hom(πₖX, ℂˣ). A cancellation, or trivialization, of α is a homotopy from α to the constant map.
 
@@ -4841,7 +4841,7 @@
 
 **Remember:** Defining a torsor by unique group transitions frames Epstein–Glaser renormalization freedom in one stroke.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10028. MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12386. MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A right torsor for a group G is a nonempty set X with a right G-action in which each point reaches each other point by exactly one group element. That is, for all x and y in X, exactly one g in G satisfies x·g = y.
 
@@ -4861,7 +4861,7 @@
 
 **Remember:** Factoring a graph Hopf character as φ = C⁻¹ ⋆ R cleanly splits UV counterterms C from finite values R(0).
 
-*Makes the theorem clean to state or prove.* Rank \#10612. MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#12591. MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A character of the connected graded Connes–Kreimer graph Hopf algebra assigns a Laurent series to each graph and turns disjoint unions into products. A minimal-subtraction factorization of a character φ is φ = C⁻¹ ⋆ R, with characters C and R and ⋆ the convolution product. On graphs of positive degree, C takes values in strict pole parts and R takes values in power series.
 
@@ -4879,7 +4879,7 @@
 
 **Remember:** Folding the time contour forward and back from ρ(t<sub>0</sub>) puts nonequilibrium expectation values into one path integral.
 
-*Makes the theorem clean to state or prove.* Rank \#10640. MSC 81T28 (Thermal quantum field theory), 82C10. arXiv hep-th, cond-mat.stat-mech. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#12274. MSC 81T28 (Thermal quantum field theory), 82C10. arXiv hep-th, cond-mat.stat-mech. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Schwinger–Keldysh (in–in) formalism doubles the field variables along a closed time contour running forward from t<sub>0</sub> to +∞ and backward to t<sub>0</sub>, weighting the initial state by a general density matrix ρ(t<sub>0</sub>).
 
@@ -4897,7 +4897,7 @@
 
 **Remember:** Confining two-point singularities to future null-geodesic pairs cancels singularities in state differences.
 
-*True by definition.* Rank \#11890. MSC 81T20 (Quantum field theory on curved space or space-time backgrounds). arXiv math-ph, hep-th. Level 4: research. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#12873. MSC 81T20 (Quantum field theory on curved space or space-time backgrounds). arXiv math-ph, hep-th. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A two-point distribution is Hadamard if its wave front set is exactly the pairs (x,k; y,−l) where a null geodesic joins x to y. Here k is future-directed and tangent to it, and l is the parallel transport of k to y. So its singular directions point to the future in the first argument and to the past in the second.
 
@@ -4915,7 +4915,7 @@
 
 **Remember:** Treating massless spin s &gt; 2 fields as gauge fields of an infinite symmetry algebra fixes AdS dynamics tightly.
 
-*Makes the theorem clean to state or prove.* Rank \#11917. MSC 81T11 (Higher spin theories), 81T35. arXiv hep-th. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#13289. MSC 81T11 (Higher spin theories), 81T35. arXiv hep-th. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A higher-spin theory is a relativistic field theory containing massless gauge fields of spin greater than two alongside a spin-two graviton, governed by an infinite-dimensional higher-spin gauge algebra.
 
@@ -4933,7 +4933,7 @@
 
 **Remember:** When local anomalies vanish, −1 holonomy of the flat fermion Pfaffian line around gauge loops flags global anomalies.
 
-*Makes the theorem clean to state or prove.* Rank \#12171. MSC 81T50 (Anomalies in quantum field theory). arXiv hep-th, math-ph. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#12543. MSC 81T50 (Anomalies in quantum field theory). arXiv hep-th, math-ph. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The sign holonomy of a flat real line bundle is the sign by which transport around a based loop acts on the base fiber. Flatness makes this sign depend only on the homotopy class of the loop. The Pfaffian line is the real line bundle over gauge fields modulo gauge transformations in which the fermion path integral takes its values.
 
@@ -4952,7 +4952,7 @@
 
 **Remember:** Nested interval isomorphisms plus coherent disjoint-interval multiplications yield an associative algebra on ℝ.
 
-*True by definition.* Rank \#12371. MSC 81T70 (Quantization in field theory; cohomological methods), 18M60. arXiv math.QA, math-ph. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#13008. MSC 81T70 (Quantization in field theory; cohomological methods), 18M60. arXiv math.QA, math-ph. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A prefactorization algebra F on ℝ gives a vector space F(U) for each open set U. It also gives a map F(U₁) ⊗ … ⊗ F(Uₙ) → F(V) whenever the Uᵢ are pairwise disjoint opens inside V, and these maps compose. F is locally constant if F(I) → F(J) is an isomorphism for every inclusion of open intervals I ⊂ J.
 
@@ -4970,7 +4970,7 @@
 
 **Remember:** Axiomatizing S(F + G) = S(F)S(G) on causally ordered supports builds renormalized products inductively.
 
-*True by definition.* Rank \#12535. MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#6780. MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A perturbative S-matrix maps local interactions to formal series of observables. Its causal factorization axiom requires S(F+G) = S(F)S(G) whenever no point of supp F lies in the causal past of supp G.
 
@@ -4988,7 +4988,7 @@
 
 **Remember:** Representing charges as localized endomorphisms fuses them by ordinary composition, which is associative.
 
-*True by definition.* Rank \#12688. MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#13096. MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A localized charge is a unital \*-endomorphism of the observable algebra that fixes every observable spacelike separated from some double cone. It is transportable if every double cone has an equivalent charge localized there. Fusion of charges is composition of these maps of one algebra to itself.
 
@@ -5006,7 +5006,7 @@
 
 **Remember:** Evenness fixes T-invariance and self-duality fixes S-invariance via Poisson summation, making torus sums modular.
 
-*Rules out counterexamples.* Rank \#12801. MSC 81T30 (String and superstring theories; other extended objects (e.g., branes) in quantum field theory), 81T40. arXiv hep-th. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#13422. MSC 81T30 (String and superstring theories; other extended objects (e.g., branes) in quantum field theory), 81T40. arXiv hep-th. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** On ℝᵈ × ℝᵈ use the form B((x,y),(u,v)) = x·u − y·v. A full lattice Λ is even if every B(a,a) is an even integer. It is self-dual if Λ is exactly the set of vectors b with B(a,b) ∈ ℤ for all a in Λ.
 
@@ -5024,7 +5024,7 @@
 
 **Remember:** Transporting d across contraction with e<sup>S/ℏ</sup>μ identifies degree-0 BV cohomology with top de Rham integration ⟨f⟩.
 
-*True by definition.* Rank \#12924. MSC 81T70 (Quantization in field theory; cohomological methods), 58A12. arXiv math-ph, math.DG. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#12805. MSC 81T70 (Quantization in field theory; cohomological methods), 58A12. arXiv math-ph, math.DG. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let X be a closed connected oriented n-manifold with volume form μ<sub>S</sub> = e<sup>S/ħ</sup>μ. Contraction with μ<sub>S</sub> matches k-vector fields with (n − k)-forms. The BV operator Δ on polyvector fields is the de Rham differential moved across this matching.
 
@@ -5040,7 +5040,7 @@
 
 **Remember:** Assigning fusion associator entries to tetrahedra makes the pentagon identity enforce the 2–3 Pachner move.
 
-*Makes the theorem clean to state or prove.* Rank \#13114. MSC 81T45 (Topological field theories in quantum mechanics). arXiv math.QA. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#13354. MSC 81T45 (Topological field theories in quantum mechanics). arXiv math.QA. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Turaev–Viro weight of a tetrahedron is a matrix coefficient of the associator, the map that rebrackets a triple tensor product. The category is spherical fusion over ℂ, with finitely many simple labels, duals and equal left and right traces. Trace pairings on triangle spaces normalize the weights.
 
@@ -5058,7 +5058,7 @@
 
 **Remember:** Requiring any Cauchy-surface neighborhood to generate the full algebra turns causal evolution into isomorphisms.
 
-*Makes the theorem clean to state or prove.* Rank \#13239. MSC 81T20 (Quantum field theory on curved space or space-time backgrounds), 81T05. arXiv math-ph. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#13367. MSC 81T20 (Quantum field theory on curved space or space-time backgrounds), 81T05. arXiv math-ph. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Consider a theory that assigns an algebra of observables to each spacetime and a map to each causal inclusion. The time slice axiom makes the inclusion map invertible whenever the smaller region contains a Cauchy surface of the larger. A Cauchy surface meets every inextendible causal path exactly once.
 
@@ -5076,7 +5076,7 @@
 
 **Remember:** Spec of G(𝒪)-equivariant Borel–Moore homology of BFN triples computes pure torus Coulomb branches directly as T\*T∨.
 
-*True by definition.* Rank \#13298. MSC 81T60 (Supersymmetric field theories in quantum mechanics), 55N91, 22E67. arXiv math.RT, hep-th. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#12675. MSC 81T60 (Supersymmetric field theories in quantum mechanics), 55N91, 22E67. arXiv math.RT, hep-th. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let G be a complex reductive group and N a representation, called the matter. Braverman, Finkelberg and Nakajima define the Coulomb branch as the spectrum of the G(𝒪)-equivariant Borel–Moore homology of a space ℛ of triples, with convolution product. For N = 0, ℛ is the affine Grassmannian of G.
 
@@ -5094,7 +5094,7 @@
 
 **Remember:** Summing edge products outside spanning trees makes scaling subgraph γ by t factor out t<sup>loops(γ)</sup> Ψ(γ)Ψ(G/γ).
 
-*True by definition.* Rank \#13431. MSC 81T18 (Feynman diagrams). arXiv math-ph, hep-th. Level 4: research. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#13324. MSC 81T18 (Feynman diagrams). arXiv math-ph, hep-th. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The first Symanzik polynomial Ψ of a finite connected graph G sums, over all spanning trees, the product of the edge variables outside the tree. For a connected subgraph γ, the quotient G/γ contracts γ to one vertex and discards its edges.
 
@@ -5113,7 +5113,7 @@
 
 **Remember:** Analyticity in the t-plane up to 4m\_π² forces high partial waves to decay exponentially, capping σ<sub>tot</sub>(s) ≤ C (ln s)².
 
-*Makes the theorem clean to state or prove.* Rank \#7513. MSC 81U30 (Dispersion theory, dispersion relations arising in quantum theory), 81U20. arXiv hep-th, math-ph. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#12788. MSC 81U30 (Dispersion theory, dispersion relations arising in quantum theory), 81U20. arXiv hep-th, math-ph. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** In massive relativistic scattering theory, Martin–Lehmann analyticity states that the scattering amplitude A(s, t) is holomorphic in the momentum-transfer variable t inside an ellipse extending to the lightest two-particle threshold t = 4m\_π².
 
@@ -5131,7 +5131,7 @@
 
 **Remember:** Trading the 3-metric and curvature for an SU(2) connection and densitized triad turns gravity constraints polynomial.
 
-*Makes the theorem clean to state or prove.* Rank \#6601. MSC 81V17 (Gravitational interaction in quantum theory), 83C45. arXiv gr-qc, math-ph. Level 4: research. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#9916. MSC 81V17 (Gravitational interaction in quantum theory), 83C45. arXiv gr-qc, math-ph. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Ashtekar's canonical variables replace the spatial 3-metric q<sub>ab</sub> and conjugate extrinsic curvature K<sub>ab</sub> of ADM gravity with an SU(2) gauge connection A<sub>a</sub><sup>i</sup> and its canonically conjugate densitized triad E<sub>i</sub><sup>a</sup>.
 
@@ -5149,7 +5149,7 @@
 
 **Remember:** Promoting the ADM Hamiltonian constraint to H\|Ψ\[g\]⟩ = 0 turns canonical quantum gravity into a timeless wave equation.
 
-*Makes the theorem clean to state or prove.* Rank \#7552. MSC 81V17 (Gravitational interaction in quantum theory), 83C45. arXiv gr-qc, hep-th. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#10386. MSC 81V17 (Gravitational interaction in quantum theory), 83C45. arXiv gr-qc, hep-th. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In canonical quantum gravity, the Wheeler–DeWitt equation Ĥ Ψ\[q<sub>ab</sub>\] = 0 imposes Dirac quantization of general relativity's ADM Hamiltonian constraint on wave functionals of the 3-dimensional spatial metric q<sub>ab</sub>.
 
@@ -5167,7 +5167,7 @@
 
 **Remember:** Labeling graph edges by SU(2) spins j<sub>e</sub> and vertices by intertwiners builds LQG states with discrete area √(j(j+1)).
 
-*Makes the theorem clean to state or prove.* Rank \#8501. MSC 81V17 (Gravitational interaction in quantum theory), 83C45. arXiv gr-qc, math-ph. Level 4: research. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#9365. MSC 81V17 (Gravitational interaction in quantum theory), 83C45. arXiv gr-qc, math-ph. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A spin network state in loop quantum gravity is a gauge-invariant functional of an SU(2) connection defined by an embedded graph whose edges carry irreducible SU(2) spin representations j<sub>e</sub> and whose vertices carry invariant intertwiners.
 

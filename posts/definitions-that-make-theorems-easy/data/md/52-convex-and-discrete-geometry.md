@@ -2,7 +2,7 @@
 
 **Remember:** Defining the convex hull as the intersection of all containing convex sets makes minimality instant.
 
-*True by definition.* Rank \#100. MSC 52A05 (Convex sets without dimension restrictions (aspects of convex geometry)), 52A20. arXiv math.MG. Level 1: early undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#46. MSC 52A05 (Convex sets without dimension restrictions (aspects of convex geometry)), 52A20. arXiv math.MG. Level 1: early undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** The convex hull of a set X is the intersection of all convex sets that contain X.
 
@@ -20,7 +20,7 @@
 
 **Remember:** A function is convex when its epigraph is convex, turning Jensen’s inequality into averaging points.
 
-*True by definition.* Rank \#140. MSC 52A41 (Convex functions and convex programs in convex geometry). arXiv math.OC. Level 1: early undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#195. MSC 52A41 (Convex functions and convex programs in convex geometry). arXiv math.OC. Level 1: early undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The epigraph of a real function f on a subset D of a real vector space is the region on or above its graph, the pairs (x,t) with x ∈ D and t ≥ f(x). The function is convex if its epigraph contains the segment between any two of its points.
 
@@ -38,7 +38,7 @@
 
 **Remember:** Requiring a spherical surface with disk faces bars torus and ring monsters, saving V − E + F = 2.
 
-*Rules out counterexamples.* Rank \#210. MSC 52B70 (Polyhedral manifolds), 52B05. arXiv math.MG, math.GT. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#1168. MSC 52B70 (Polyhedral manifolds), 52B05. arXiv math.MG, math.GT. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Here a polyhedron is a solid whose surface is homeomorphic to a sphere. The surface is divided into finitely many vertices, edges and polygon faces, and each face is homeomorphic to a disk.
 
@@ -56,7 +56,7 @@
 
 **Remember:** Setting vertex defect to 2π minus incident face angles turns Euler’s formula into Descartes’ 4π total defect.
 
-*True by definition.* Rank \#3409. MSC 52B70 (Polyhedral manifolds), 52B10. arXiv math.MG, math.GT. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#3366. MSC 52B70 (Polyhedral manifolds), 52B10. arXiv math.MG, math.GT. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** At each vertex v of a polyhedral surface, the angular defect δ(v) is 2π minus the sum of the interior angles of all polygonal faces meeting at v.
 
@@ -74,7 +74,7 @@
 
 **Remember:** Requiring a single non-crossing integer loop eliminates holes so area equals i + b/2 − 1.
 
-*Rules out counterexamples.* Rank \#7696. MSC 52B20 (Lattice polytopes in convex geometry (including relations with commutative algebra and algebraic geometry)), 51M25. arXiv math.MG, math.CO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#3648. MSC 52B20 (Lattice polytopes in convex geometry (including relations with commutative algebra and algebraic geometry)), 51M25. arXiv math.MG, math.CO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A simple lattice polygon is the region bounded by one closed polygonal path with integer vertices that never crosses or touches itself, so it has no holes.
 
@@ -92,7 +92,7 @@
 
 **Remember:** Placing a regular tetrahedron at the four unit basis vectors of ℝ⁴ turns its symmetries into S₄.
 
-*True by definition.* Rank \#13075. MSC 52B15 (Symmetry properties of polytopes), 20H15. arXiv math.GR, math.MG. Level 1: early undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#6061. MSC 52B15 (Symmetry properties of polytopes), 20H15. arXiv math.GR, math.MG. Level 1: early undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The coordinate model of the regular tetrahedron takes as its vertices the four coordinate unit vectors of ℝ⁴. These lie in the three-dimensional space where the coordinates sum to one, and every two of them are at distance √2 (our own).
 
@@ -108,7 +108,7 @@
 
 **Remember:** A lattice symmetry has integer entries in a lattice basis, forcing 2 cos θ ∈ ℤ and orders 1, 2, 3, 4, 6.
 
-*True by definition.* Rank \#6836. MSC 52C20 (Tilings in 2 dimensions (aspects of discrete geometry)), 52C07, 20H15. arXiv math.MG, math.GR. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#4671. MSC 52C20 (Tilings in 2 dimensions (aspects of discrete geometry)), 52C07, 20H15. arXiv math.MG, math.GR. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A lattice in ℝ² or ℝ³ is the set of all integer combinations of a basis of vectors, and a rotational symmetry of the lattice is an orthogonal rotation mapping the lattice onto itself.
 
@@ -126,7 +126,7 @@
 
 **Remember:** Picking the closest point and connecting line at positive distance makes that line ordinary at once.
 
-*Makes the theorem clean to state or prove.* Rank \#7777. MSC 52C10 (Erd?s problems and related topics of discrete geometry), 52C30. arXiv math.CO, math.MG. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#2761. MSC 52C10 (Erd?s problems and related topics of discrete geometry), 52C30. arXiv math.CO, math.MG. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a finite set S of points in the plane, a connecting line passes through at least two points of S, and an ordinary line passes through exactly two points of S.
 
@@ -144,7 +144,7 @@
 
 **Remember:** Points are in convex position iff every four form a convex quad, turning Erdős–Szekeres into Ramsey.
 
-*Makes the theorem clean to state or prove.* Rank \#11469. MSC 52C10 (Erd?s problems and related topics of discrete geometry), 52A37. arXiv math.CO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#5560. MSC 52C10 (Erd?s problems and related topics of discrete geometry), 52A37. arXiv math.CO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A finite set of points in the plane in general position (no three collinear) is in convex position if every point is a vertex of their convex hull, so they form the vertices of a convex polygon.
 
@@ -162,7 +162,7 @@
 
 **Remember:** A minimal empty-intersection family supplies one witness per set, turning Helly into Radon.
 
-*Makes the theorem clean to state or prove.* Rank \#479. MSC 52A35 (Helly-type theorems and geometric transversal theory), 52A20. arXiv math.MG. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#524. MSC 52A35 (Helly-type theorems and geometric transversal theory), 52A20. arXiv math.MG. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A family of sets is a minimal empty-intersection family if the sets have no common point but removing any one set leaves a common point. So each set has a witness point that lies in all the other sets but not in it (our own).
 
@@ -180,7 +180,7 @@
 
 **Remember:** Collecting all supporting hyperplane slopes into ∂f(x) makes x a global minimum iff 0 ∈ ∂f(x).
 
-*True by definition.* Rank \#499. MSC 52A41 (Convex functions and convex programs in convex geometry), 49J52, 26B25. arXiv math.OC, math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#1527. MSC 52A41 (Convex functions and convex programs in convex geometry), 49J52, 26B25. arXiv math.OC, math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A subgradient of a convex function f at x₀ is a vector g whose affine hyperplane supports the graph from below: f(y) ≥ f(x₀) + g·(y − x₀) for every y. The set of all such g is the subdifferential ∂f(x₀).
 
@@ -198,7 +198,7 @@
 
 **Remember:** Taking a convex combination with fewest positive weights drops any extra point beyond d + 1.
 
-*Makes the theorem clean to state or prove.* Rank \#659. MSC 52A37 (Other problems of combinatorial convexity), 52A20. arXiv math.MG. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#1421. MSC 52A37 (Other problems of combinatorial convexity), 52A20. arXiv math.MG. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The convex hull of a set is the set of finite weighted averages of its points, with nonnegative weights summing to one. So each point of the hull has an expression with the fewest positive weights.
 
@@ -214,7 +214,7 @@
 
 **Remember:** Testing a finitely generated cone by its dual cone turns linear infeasibility into a separating vector.
 
-*True by definition.* Rank \#967. MSC 52A20 (Convex sets in n dimensions (including convex hypersurfaces)), 90C05. arXiv math.OC, math.MG. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#1633. MSC 52A20 (Convex sets in n dimensions (including convex hypersurfaces)), 90C05. arXiv math.OC, math.MG. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The cone generated by vectors a₁, …, aₙ in ℝᵐ is all nonnegative combinations ∑ xᵢaᵢ with xᵢ ≥ 0. Its dual cone consists of all vectors y with aᵢ·y ≥ 0 for every generator aᵢ.
 
@@ -232,7 +232,7 @@
 
 **Remember:** A nearest point p ∈ C to x puts x − p in the normal cone, giving a strict separating hyperplane.
 
-*True by definition.* Rank \#1830. MSC 52A20 (Convex sets in n dimensions (including convex hypersurfaces)), 90C25. arXiv math.OC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#2305. MSC 52A20 (Convex sets in n dimensions (including convex hypersurfaces)), 90C25. arXiv math.OC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The normal cone of a convex set C at a point p consists of the vectors v with v·(z − p) ≤ 0 for all z ∈ C. So each such v gives a linear function z ↦ v·z that is largest on C at p.
 
@@ -248,7 +248,7 @@
 
 **Remember:** The one-sided polar {y : x·y ≤ 1} is an involution on closed convex sets containing the origin.
 
-*Rules out counterexamples.* Rank \#1881. MSC 52A20 (Convex sets in n dimensions (including convex hypersurfaces)). arXiv math.MG. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*Rules out counterexamples.* Rank \#2816. MSC 52A20 (Convex sets in n dimensions (including convex hypersurfaces)). arXiv math.MG. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The one-sided polar of a set A in Euclidean space is the set of vectors y with x·y ≤ 1 for every x in A. It is an intersection of closed half-spaces that all contain the origin.
 
@@ -264,7 +264,7 @@
 
 **Remember:** The gauge min{t ≥ 0 : x ∈ tK} turns any origin-symmetric convex body K into the unit ball of a norm.
 
-*Rules out counterexamples.* Rank \#2362. MSC 52A21 (Convexity and finite-dimensional Banach spaces (including special norms, zonoids, etc.) (aspects of convex geometry)), 52A20. arXiv math.MG. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#3089. MSC 52A21 (Convexity and finite-dimensional Banach spaces (including special norms, zonoids, etc.) (aspects of convex geometry)), 52A20. arXiv math.MG. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a compact convex set K with 0 in its interior, the gauge of x is the smallest t ≥ 0 with x ∈ tK, where 0K = {0}. It measures how far K must be enlarged to reach x.
 
@@ -280,7 +280,7 @@
 
 **Remember:** Centering every perpendicular slice on a line keeps area fixed while shortening boundary perimeter.
 
-*Makes the theorem clean to state or prove.* Rank \#2939. MSC 52A10 (Convex sets in 2 dimensions (including convex curves)), 52A40. arXiv math.MG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#5785. MSC 52A10 (Convex sets in 2 dimensions (including convex curves)), 52A40. arXiv math.MG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Steiner symmetrization about a line replaces each slice of a convex polygon perpendicular to the line by a segment of the same length centered on the line.
 
@@ -298,7 +298,7 @@
 
 **Remember:** Zero-sum affine weights on d + 2 points split by sign into two subsets with meeting convex hulls.
 
-*Makes the theorem clean to state or prove.* Rank \#4312. MSC 52A37 (Other problems of combinatorial convexity), 52A20. arXiv math.MG. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#2869. MSC 52A37 (Other problems of combinatorial convexity), 52A20. arXiv math.MG. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** An affine dependence of points is a list of weights, not all zero, with zero sum and zero weighted sum of the points. Because the weights sum to zero, the positive weights and the negative weights have the same total (our own).
 
@@ -316,7 +316,7 @@
 
 **Remember:** Maximizing u·x on A turns Minkowski sums into h(A + B) = h(A) + h(B), proving set cancellation.
 
-*True by definition.* Rank \#4382. MSC 52A20 (Convex sets in n dimensions (including convex hypersurfaces)), 52A41. arXiv math.MG. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#1096. MSC 52A20 (Convex sets in n dimensions (including convex hypersurfaces)), 52A41. arXiv math.MG. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** For nonempty A ⊆ ℝⁿ, the support function h(A,x) is the supremum of ⟨x,a⟩ over a in A, its farthest reach in direction x. The Minkowski sum A + B is the set of all sums a + b with a in A and b in B.
 
@@ -332,7 +332,7 @@
 
 **Remember:** Measuring planar lines by motion-invariant dp dφ turns arc length into average line crossings.
 
-*Makes the theorem clean to state or prove.* Rank \#5004. MSC 52A22 (Random convex sets and integral geometry (aspects of convex geometry)), 52A38, 53C65. arXiv math.MG, math.DG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#4833. MSC 52A22 (Random convex sets and integral geometry (aspects of convex geometry)), 52A38, 53C65. arXiv math.MG, math.DG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Parametrize an oriented line in the plane by its direction angle φ and signed distance p from the origin; the rigid-motion-invariant measure on lines is dp dφ.
 
@@ -350,7 +350,7 @@
 
 **Remember:** Product Hölder on the d coordinate-forgetting shadows πⱼ bounds vol(K)<sup>d−1</sup> directly by ∏ vol(πⱼ(K)).
 
-*Makes the theorem clean to state or prove.* Rank \#5076. MSC 52A38 (Length, area, volume and convex sets (aspects of convex geometry)), 52A40. arXiv math.MG, math.CO. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#6801. MSC 52A38 (Length, area, volume and convex sets (aspects of convex geometry)), 52A40. arXiv math.MG, math.CO. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** For a measurable set K ⊆ ℝᵈ, its j-th coordinate shadow is the image πⱼ(K) ⊆ ℝᵈ⁻¹ under the projection πⱼ(x₁, …, xᵈ) = (x₁, …, xⱼ₋₁, xⱼ₊₁, …, xᵈ) that forgets the j-th coordinate.
 
@@ -368,7 +368,7 @@
 
 **Remember:** Counting non-extreme summands via Carathéodory shows at most d sets need convexifying in any n-fold Minkowski sum.
 
-*True by definition.* Rank \#5814. MSC 52A27 (Approximation by convex sets), 52A20. arXiv math.MG, math.OC. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#3041. MSC 52A27 (Approximation by convex sets), 52A20. arXiv math.MG, math.OC. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** For nonempty subsets Q₁, …, Qₙ ⊆ ℝᵈ, a point in conv(∑ Qᵢ) = ∑ conv(Qᵢ) is represented with defect k if all but k of its summands are drawn directly from Qᵢ rather than conv(Qᵢ).
 
@@ -387,7 +387,7 @@
 
 **Remember:** A smallest ball of radius R covers K iff radius-R balls around points of K meet, yielding Jung’s √(d/(2d+2)) bound.
 
-*Makes the theorem clean to state or prove.* Rank \#6401. MSC 52A40 (Inequalities and extremum problems involving convexity in convex geometry), 52A37. arXiv math.MG. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#5527. MSC 52A40 (Inequalities and extremum problems involving convexity in convex geometry), 52A37. arXiv math.MG. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The diameter of a compact set K ⊆ ℝⁿ is D = max<sub>p,q ∈ K</sub> ‖p − q‖, and its circumradius is the smallest R such that some closed ball of radius R contains K.
 
@@ -405,7 +405,7 @@
 
 **Remember:** Requiring every sublevel set {f ≤ α} to be convex preserves quasiconvexity under any nondecreasing rescaling.
 
-*True by definition.* Rank \#7091. MSC 52A41 (Convex functions and convex programs in convex geometry), 90C25, 26B25. arXiv math.OC, math.MG. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#4666. MSC 52A41 (Convex functions and convex programs in convex geometry), 90C25, 26B25. arXiv math.OC, math.MG. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A real-valued function f on a convex set C is quasiconvex if every sublevel set S\_α(f) = {x ∈ C : f(x) ≤ α} is convex (equivalently, f(λx + (1 − λ)y) ≤ max(f(x), f(y))).
 
@@ -423,7 +423,7 @@
 
 **Remember:** Strict hyperplane separation turns each red or blue point into an open half-space, reducing separability to Helly.
 
-*Makes the theorem clean to state or prove.* Rank \#8027. MSC 52A35 (Helly-type theorems and geometric transversal theory), 52A37. arXiv math.MG, math.CO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#8177. MSC 52A35 (Helly-type theorems and geometric transversal theory), 52A37. arXiv math.MG, math.CO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Two finite point sets R and B in ℝᵈ are strictly linearly separable if there exists a hyperplane {x : a·x = b} with a·r &gt; b for all r ∈ R and a·b′ &lt; b for all b′ ∈ B.
 
@@ -441,7 +441,7 @@
 
 **Remember:** Taking interiors inside a set’s affine hull guarantees every nonempty convex set has an interior.
 
-*Rules out counterexamples.* Rank \#8538. MSC 52A20 (Convex sets in n dimensions (including convex hypersurfaces)). arXiv math.MG. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#3651. MSC 52A20 (Convex sets in n dimensions (including convex hypersurfaces)). arXiv math.MG. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The relative interior of a set consists of its points that have a neighborhood, within the set's affine hull, lying entirely in the set. The affine hull is the smallest flat, a translated subspace, that contains the set.
 
@@ -457,7 +457,7 @@
 
 **Remember:** Defining m-strong convexity via convexity of f(x) − (m/2)‖x‖² yields every gradient bound directly.
 
-*True by definition.* Rank \#8605. MSC 52A41 (Convex functions and convex programs in convex geometry), 90C25. arXiv math.OC. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#6720. MSC 52A41 (Convex functions and convex programs in convex geometry), 90C25. arXiv math.OC. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A function f on a convex Euclidean domain is m-strongly convex (m&gt;0) if it sags below each chord at least as much as (m/2)‖x‖². That is, f(θx+(1−θ)y) ≤ θf(x)+(1−θ)f(y)−(m/2)θ(1−θ)‖x−y‖² for all x, y in the domain and θ ∈ \[0,1\].
 
@@ -475,7 +475,7 @@
 
 **Remember:** Defining a face by swallowing any segment it meets inside makes faces transitive, unlike exposed faces.
 
-*True by definition.* Rank \#9128. MSC 52A20 (Convex sets in n dimensions (including convex hypersurfaces)). arXiv math.MG, math.OC. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#4508. MSC 52A20 (Convex sets in n dimensions (including convex hypersurfaces)). arXiv math.MG, math.OC. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A face of a convex set C is a convex subset F that swallows segments: if a point strictly inside a segment of C lies in F, both endpoints lie in F. An exposed face is the set where some linear function attains its maximum on C.
 
@@ -493,7 +493,7 @@
 
 **Remember:** Requiring a point in every half-space holding &gt; d/(d+1) of the points makes Helly yield a centerpoint.
 
-*Makes the theorem clean to state or prove.* Rank \#11638. MSC 52A35 (Helly-type theorems and geometric transversal theory), 52A37. arXiv math.MG, cs.CG. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#9326. MSC 52A35 (Helly-type theorems and geometric transversal theory), 52A37. arXiv math.MG, cs.CG. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A centerpoint of a finite set of n points in ℝᵈ is a point such that every closed half-space containing it contains at least n/(d + 1) of the points. Equivalently, it lies in every open half-space containing strictly more than dn/(d + 1) points (our own).
 
@@ -512,7 +512,7 @@
 
 **Remember:** Defining constant width by h(u) + h(−u) = w makes Barbier’s perimeter πw a one-line integral.
 
-*True by definition.* Rank \#11919. MSC 52A10 (Convex sets in 2 dimensions (including convex curves)), 52A38. arXiv math.MG. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#6745. MSC 52A10 (Convex sets in 2 dimensions (including convex curves)), 52A38. arXiv math.MG. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The width of a planar convex body K in a direction u is the distance h(u) + h(−u) between its two support lines perpendicular to u, where h(u) = max{x·u ∣ x ∈ K}. K has constant width w if this width is w in every direction.
 
@@ -528,7 +528,7 @@
 
 **Remember:** Multiplying each face’s area by its outward normal makes front and back shadows cancel to zero.
 
-*True by definition.* Rank \#12473. MSC 52A38 (Length, area, volume and convex sets (aspects of convex geometry)). arXiv math.MG. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#9207. MSC 52A38 (Length, area, volume and convex sets (aspects of convex geometry)). arXiv math.MG. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The vector area of a face is its area times its outward unit normal. Its component along a unit direction is the signed area of the face's shadow on the perpendicular plane. The sign is positive for faces that look forward and negative for faces that look back.
 
@@ -544,7 +544,7 @@
 
 **Remember:** Mapping each boundary point to its unit ray from an interior point identifies ∂K with Sᵈ⁻¹.
 
-*Makes the theorem clean to state or prove.* Rank \#13188. MSC 52A20 (Convex sets in n dimensions (including convex hypersurfaces)). arXiv math.MG. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#9868. MSC 52A20 (Convex sets in n dimensions (including convex hypersurfaces)). arXiv math.MG. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Radial projection from an interior point p of a convex set sends each boundary point x to the unit vector (x − p)/‖x − p‖, its direction from p.
 
@@ -560,7 +560,7 @@
 
 **Remember:** Intersecting inward edge half-planes defines a polygon’s guard kernel and makes it convex at once.
 
-*True by definition.* Rank \#13271. MSC 52A30 (Variants of convex sets (star-shaped, (m, n)-convex, etc.)). arXiv cs.CG. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#8149. MSC 52A30 (Variants of convex sets (star-shaped, (m, n)-convex, etc.)). arXiv cs.CG. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** The kernel of a simple polygon is the intersection of the closed half-planes to the left of its edges, with the boundary traversed counterclockwise. A point sees another point if the segment between them stays in the closed polygon.
 
@@ -578,7 +578,7 @@
 
 **Remember:** Summing length ⊗ angle in ℝ ⊗ (ℝ/2πℚ) zeros straight cuts and separates cubes from tetrahedra.
 
-*Makes the theorem clean to state or prove.* Rank \#265. MSC 52B45 (Dissections and valuations (Hilbert's third problem, etc.)), 51M20. arXiv math.MG, math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#1607. MSC 52B45 (Dissections and valuations (Hilbert's third problem, etc.)), 51M20. arXiv math.MG, math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Dehn invariant of a polyhedron adds (edge length) ⊗ (dihedral angle) over its edges, in the tensor product ℝ ⊗ (ℝ/2πℚ) over the integers. It is additive in lengths and in angles, and angles that are rational multiples of π count as zero.
 
@@ -597,7 +597,7 @@
 
 **Remember:** Requiring a finite half-space intersection to be bounded rules out rays, equating H- and V-polytopes.
 
-*Rules out counterexamples.* Rank \#1014. MSC 52B11 (n-dimensional polytopes), 52B05. arXiv math.MG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#1286. MSC 52B11 (n-dimensional polytopes), 52B05. arXiv math.MG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A polytope is a bounded intersection of finitely many closed half-spaces, so, unlike a general polyhedron, it contains no infinite ray.
 
@@ -613,7 +613,7 @@
 
 **Remember:** Defining polyhedral graphs as 3-connected planar graphs turns 3D polyhedra into pure graph theory.
 
-*Makes the theorem clean to state or prove.* Rank \#1388. MSC 52B10 (Three-dimensional polytopes), 52B05. arXiv math.CO, math.MG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#1785. MSC 52B10 (Three-dimensional polytopes), 52B05. arXiv math.CO, math.MG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A graph is planar if it embeds in the plane without crossing edges, and 3-vertex-connected if it has at least four vertices and stays connected after deleting any two vertices.
 
@@ -632,7 +632,7 @@
 
 **Remember:** Putting d − 1 cut vertices on a hyperplane lets linear ascent route every remaining vertex to the top or bottom.
 
-*Makes the theorem clean to state or prove.* Rank \#3668. MSC 52B05 (Combinatorial properties of polytopes and polyhedra (number of faces, shortest paths, etc.)), 52B11. arXiv math.CO, math.MG. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#4685. MSC 52B05 (Combinatorial properties of polytopes and polyhedra (number of faces, shortest paths, etc.)), 52B11. arXiv math.CO, math.MG. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The 1-skeleton (graph) of a convex d-polytope consists of its vertices and edges; a graph is d-vertex-connected if it has more than d vertices and remains connected after deleting any d − 1 vertices.
 
@@ -651,7 +651,7 @@
 
 **Remember:** Defining vertices as extreme points outside every open segment gives the unique minimal hull basis.
 
-*Makes the theorem clean to state or prove.* Rank \#4460. MSC 52B05 (Combinatorial properties of polytopes and polyhedra (number of faces, shortest paths, etc.)), 52A20. arXiv math.MG. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#674. MSC 52B05 (Combinatorial properties of polytopes and polyhedra (number of faces, shortest paths, etc.)), 52A20. arXiv math.MG. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A polytope is the convex hull of finitely many points. Its vertices are its extreme points, the points that lie strictly between no two distinct points of the polytope.
 
@@ -669,7 +669,7 @@
 
 **Remember:** Convexity forces four angle-sign flips per changed vertex, making rigid convex polyhedra unique.
 
-*Rules out counterexamples.* Rank \#5144. MSC 52B10 (Three-dimensional polytopes), 52C25. arXiv math.MG. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Rules out counterexamples.* Rank \#6728. MSC 52B10 (Three-dimensional polytopes), 52C25. arXiv math.MG. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A convex polyhedron contains the whole segment between any two of its points, so it has no inward dents. Two polyhedra are combinatorially equivalent if a bijection between their faces of all dimensions preserves inclusion in both directions.
 
@@ -687,7 +687,7 @@
 
 **Remember:** Equilateral and equiangular polygons equalize all sides and angles, forcing maximal area at fixed perimeter.
 
-*Makes the theorem clean to state or prove.* Rank \#5880. MSC 52B60 (Isoperimetric problems for polytopes), 52A40. arXiv math.MG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#5089. MSC 52B60 (Isoperimetric problems for polytopes), 52A40. arXiv math.MG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A regular n-gon is a convex n-sided polygon that is both equilateral (all sides have equal length) and equiangular (all interior angles are equal).
 
@@ -705,7 +705,7 @@
 
 **Remember:** Including the empty set and the whole polytope as faces guarantees every pair has a meet and join.
 
-*Rules out counterexamples.* Rank \#6482. MSC 52B05 (Combinatorial properties of polytopes and polyhedra (number of faces, shortest paths, etc.)), 06A07. arXiv math.MG, math.CO. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#305. MSC 52B05 (Combinatorial properties of polytopes and polyhedra (number of faces, shortest paths, etc.)), 06A07. arXiv math.MG, math.CO. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A nonempty face of a convex polytope P is where some linear function reaches its maximum on P, and the zero function gives P itself. The empty set also counts as a face, so any two faces have a common face below and a common face above.
 
@@ -724,7 +724,7 @@
 
 **Remember:** Placing vertices on (t, t², …, tᵈ) lets nonnegative polynomials expose any ≤ d/2 vertices as a face.
 
-*Makes the theorem clean to state or prove.* Rank \#6564. MSC 52B05 (Combinatorial properties of polytopes and polyhedra (number of faces, shortest paths, etc.)), 52B11. arXiv math.MG. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#4384. MSC 52B05 (Combinatorial properties of polytopes and polyhedra (number of faces, shortest paths, etc.)), 52B11. arXiv math.MG. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For d ≥ 2, a cyclic d-polytope is the convex hull of at least d+1 distinct points (t, t², …, tᵈ) of the moment curve.
 
@@ -740,7 +740,7 @@
 
 **Remember:** Defining a V-polytope as a finite convex hull makes affine images and Minkowski sums trivial.
 
-*True by definition.* Rank \#7169. MSC 52B11 (n-dimensional polytopes), 52B55. arXiv math.CO, math.MG. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#4982. MSC 52B11 (n-dimensional polytopes), 52B55. arXiv math.CO, math.MG. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Here a polytope is the convex hull of finitely many points, the set of their weighted averages with nonnegative weights that sum to 1.
 
@@ -756,7 +756,7 @@
 
 **Remember:** Monotone maps P → \[0, 1\] split into one 1/n!-volume simplex per linear extension of the poset.
 
-*True by definition.* Rank \#9202. MSC 52B20 (Lattice polytopes in convex geometry (including relations with commutative algebra and algebraic geometry)). arXiv math.CO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#6712. MSC 52B20 (Lattice polytopes in convex geometry (including relations with commutative algebra and algebraic geometry)). arXiv math.CO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The order polytope of a finite poset P is the set of functions f: P → \[0,1\] with f(a) ≤ f(b) whenever a ≤ b. A linear extension is a total order on P that keeps every comparison. Each one gives the region of the cube where the coordinates increase in that order.
 
@@ -774,7 +774,7 @@
 
 **Remember:** Simple (d facets per vertex) and simplicial (d vertices per facet) swap at once under polar duality.
 
-*True by definition.* Rank \#10045. MSC 52B05 (Combinatorial properties of polytopes and polyhedra (number of faces, shortest paths, etc.)), 52B11. arXiv math.MG. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#5148. MSC 52B05 (Combinatorial properties of polytopes and polyhedra (number of faces, shortest paths, etc.)), 52B11. arXiv math.MG. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A d-dimensional polytope is simple if exactly d facets, faces of dimension d − 1, pass through each vertex. It is simplicial if each facet has exactly d vertices, the same count with vertices and facets swapped.
 
@@ -790,7 +790,7 @@
 
 **Remember:** Defining a zonotope as an affine image of \[0, 1\]ⁿ makes every face the image of a cube face.
 
-*True by definition.* Rank \#10117. MSC 52B12 (Special polytopes (linear programming, centrally symmetric, etc.)). arXiv math.MG, math.CO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#7665. MSC 52B12 (Special polytopes (linear programming, centrally symmetric, etc.)). arXiv math.MG, math.CO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A zonotope is the image of a cube \[0, 1\]ⁿ under an affine map A. A face of a polytope is the set where some linear function ℓ is largest on the polytope.
 
@@ -806,7 +806,7 @@
 
 **Remember:** Defining regularity by transitive symmetry on nested face flags makes polar duals regular at once.
 
-*True by definition.* Rank \#11155. MSC 52B15 (Symmetry properties of polytopes), 51M20. arXiv math.MG, math.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1085. MSC 52B15 (Symmetry properties of polytopes), 51M20. arXiv math.MG, math.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A flag is a chain of nested faces with one face of each dimension. A full-dimensional convex polytope is regular if its symmetries carry any flag to any other. Its polar dual is the set of y with x·y ≤ 1 for all points x of the polytope.
 
@@ -822,7 +822,7 @@
 
 **Remember:** Realizing polygon triangulations as polytope vertices makes diagonal flips edges and proves connectivity.
 
-*Makes the theorem clean to state or prove.* Rank \#11684. MSC 52B12 (Special polytopes (linear programming, centrally symmetric, etc.)), 52B05. arXiv math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#10722. MSC 52B12 (Special polytopes (linear programming, centrally symmetric, etc.)), 52B05. arXiv math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The associahedron Kₙ is an (n − 2)-dimensional convex polytope whose vertices correspond to triangulations of a convex (n + 1)-gon (equivalently, parenthesizations of n factors) and whose edges correspond to single diagonal flips.
 
@@ -840,7 +840,7 @@
 
 **Remember:** Projecting a 3-polytope from just outside one facet draws its edge graph in the plane crossing-free.
 
-*Makes the theorem clean to state or prove.* Rank \#12244. MSC 52B10 (Three-dimensional polytopes), 52B35, 52B05. arXiv math.MG. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#5875. MSC 52B10 (Three-dimensional polytopes), 52B35, 52B05. arXiv math.MG. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Schlegel diagram projects the boundary of a convex polytope onto one facet from a point just beyond that facet. The point lies outside the half-space of that facet and strictly inside the half-spaces of all other facets.
 
@@ -856,7 +856,7 @@
 
 **Remember:** Origin symmetry and convexity turn a Blichfeldt overlap u − v in K/2 straight into a lattice point in K.
 
-*Rules out counterexamples.* Rank \#362. MSC 52C07 (Lattices and convex bodies in n dimensions (aspects of discrete geometry)), 52A20, 11H06. arXiv math.MG, math.NT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#940. MSC 52C07 (Lattices and convex bodies in n dimensions (aspects of discrete geometry)), 52A20, 11H06. arXiv math.MG, math.NT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An origin-symmetric convex body is a compact convex set with nonempty interior that contains −x whenever it contains x.
 
@@ -872,7 +872,7 @@
 
 **Remember:** The dual lattice {y : x·y ∈ ℤ ∀x ∈ L} slices L into parallel layers spaced 1/‖y‖ apart.
 
-*True by definition.* Rank \#1939. MSC 52C07 (Lattices and convex bodies in n dimensions (aspects of discrete geometry)), 11H06. arXiv math.MG, math.NT. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#1423. MSC 52C07 (Lattices and convex bodies in n dimensions (aspects of discrete geometry)), 11H06. arXiv math.MG, math.NT. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The dual lattice L\* of a full-rank lattice L ⊂ ℝⁿ is the set of all vectors y ∈ ℝⁿ whose inner product x·y is an integer for every x ∈ L.
 
@@ -890,7 +890,7 @@
 
 **Remember:** Minimizing edge crossings yields cr(G) ≥ e³/(64n²), proving Szemerédi–Trotter in five lines.
 
-*Makes the theorem clean to state or prove.* Rank \#2429. MSC 52C10 (Erd?s problems and related topics of discrete geometry), 05C10. arXiv math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#3419. MSC 52C10 (Erd?s problems and related topics of discrete geometry), 05C10. arXiv math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The crossing number cr(G) of a graph G is the minimum number of pairwise edge crossings over all drawings of G in the Euclidean plane.
 
@@ -908,7 +908,7 @@
 
 **Remember:** Comparing each disk to its Voronoi cell bounds planar packing density by the circumscribed hexagon’s π/(2√3).
 
-*Makes the theorem clean to state or prove.* Rank \#2487. MSC 52C15 (Packing and covering in 2 dimensions (aspects of discrete geometry)), 52C05. arXiv math.MG. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#1073. MSC 52C15 (Packing and covering in 2 dimensions (aspects of discrete geometry)), 52C05. arXiv math.MG. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In a packing of congruent unit disks in the plane, the packing density is the asymptotic fraction of area covered, and each disk sits inside its Voronoi cell of points closer to its center than to any other center.
 
@@ -927,7 +927,7 @@
 
 **Remember:** Wrapping a set of area &gt; 1 onto the unit torus forces overlap, giving two points that differ by a nonzero integer.
 
-*Makes the theorem clean to state or prove.* Rank \#3017. MSC 52C05 (Lattices and convex bodies in 2 dimensions (aspects of discrete geometry)), 52C07. arXiv math.MG, math.NT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#4931. MSC 52C05 (Lattices and convex bodies in 2 dimensions (aspects of discrete geometry)), 52C07. arXiv math.MG, math.NT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Reducing points of ℝ² modulo a lattice Λ maps every point into a fundamental cell F of area det(Λ), partitioning any measurable set S into lattice-translated pieces S ∩ (F + v) shifted back into F.
 
@@ -946,7 +946,7 @@
 
 **Remember:** Assigning curvature costs to mirrors, gyration cones, and glides reduces the 17 wallpaper groups to summing to 2.
 
-*True by definition.* Rank \#4535. MSC 52C20 (Tilings in 2 dimensions (aspects of discrete geometry)), 20H15. arXiv math.MG, math.GT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#4702. MSC 52C20 (Tilings in 2 dimensions (aspects of discrete geometry)), 20H15. arXiv math.MG, math.GT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The quotient of the Euclidean plane by a discrete cocompact isometry group G is a flat 2-orbifold, whose Conway orbifold signature lists its handles, cross-caps, mirror boundaries, gyration points of order p, and corner reflectors of order q, each with an explicit fractional Euler cost.
 
@@ -964,7 +964,7 @@
 
 **Remember:** Requiring ‖u‖ ≤ ‖v‖ and 2\|u·v\| ≤ ‖u‖² forces angle in \[π/3, 2π/3\], making u a shortest 2D lattice vector at once.
 
-*Makes the theorem clean to state or prove.* Rank \#5217. MSC 52C05 (Lattices and convex bodies in 2 dimensions (aspects of discrete geometry)), 11H06. arXiv math.NT, math.MG. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#5790. MSC 52C05 (Lattices and convex bodies in 2 dimensions (aspects of discrete geometry)), 11H06. arXiv math.NT, math.MG. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A basis (u, v) of a two-dimensional lattice Λ ⊆ ℝ² is Lagrange–Gauss reduced if ‖u‖ ≤ ‖v‖ and 2\|u · v\| ≤ ‖u‖² (equivalently, the angle between u and v lies in \[π/3, 2π/3\]).
 
@@ -982,7 +982,7 @@
 
 **Remember:** Swapping points and lines while preserving incidence lets every planar theorem prove its dual for free.
 
-*True by definition.* Rank \#5951. MSC 52C30 (Planar arrangements of lines and pseudolines (aspects of discrete geometry)), 51A05. arXiv math.MG, cs.CG. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#2504. MSC 52C30 (Planar arrangements of lines and pseudolines (aspects of discrete geometry)), 51A05. arXiv math.MG, cs.CG. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A plane duality in projective geometry is an incidence-preserving bijection exchanging points and lines, for instance mapping point (a, b) to line y = ax − b and vice versa.
 
@@ -1000,7 +1000,7 @@
 
 **Remember:** Bounding each Dirichlet cell inside its disk shows the hexagonal grid minimizes planar circle covering density.
 
-*Makes the theorem clean to state or prove.* Rank \#7240. MSC 52C15 (Packing and covering in 2 dimensions (aspects of discrete geometry)), 52C20. arXiv math.MG. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#7415. MSC 52C15 (Packing and covering in 2 dimensions (aspects of discrete geometry)), 52C20. arXiv math.MG. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A covering of the plane by congruent unit disks has covering density equal to the asymptotic ratio of total disk area to covered region area; every point belongs to the Dirichlet (Voronoi) cell of its nearest disk center, which lies wholly inside that disk.
 
@@ -1019,7 +1019,7 @@
 
 **Remember:** Binning connecting lines by point multiplicity turns Szemerédi–Trotter into Beck’s collinearity-or-Ω(n²) dichotomy.
 
-*Makes the theorem clean to state or prove.* Rank \#7315. MSC 52C10 (Erd?s problems and related topics of discrete geometry), 52C30. arXiv math.CO, cs.CG. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#7370. MSC 52C10 (Erd?s problems and related topics of discrete geometry), 52C30. arXiv math.CO, cs.CG. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A line is determined by a finite planar point set P if it passes through at least two points of P; a point pair is j-rich if its connecting line contains between 2ʲ and 2<sup>j+1</sup> points of P.
 
@@ -1037,7 +1037,7 @@
 
 **Remember:** Replacing lines by curves crossing once each separates combinatorial arrangement theorems from stretchability.
 
-*Makes the theorem clean to state or prove.* Rank \#9278. MSC 52C30 (Planar arrangements of lines and pseudolines (aspects of discrete geometry)), 52C40. arXiv math.CO, cs.CG. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#4620. MSC 52C30 (Planar arrangements of lines and pseudolines (aspects of discrete geometry)), 52C40. arXiv math.CO, cs.CG. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An arrangement of pseudolines in the real projective plane is a finite family of simple closed curves (non-contractible loops) any two of which intersect in exactly one crossing point.
 
@@ -1055,7 +1055,7 @@
 
 **Remember:** Isolating the cells cut by one new line proves their boundary complexity is O(n), not O(n²).
 
-*Makes the theorem clean to state or prove.* Rank \#10195. MSC 52C30 (Planar arrangements of lines and pseudolines (aspects of discrete geometry)), 52C45. arXiv cs.CG, math.CO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#9739. MSC 52C30 (Planar arrangements of lines and pseudolines (aspects of discrete geometry)), 52C45. arXiv cs.CG, math.CO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Given an arrangement of n lines in the plane and an additional line ℓ, the zone of ℓ is the collection of all faces of the arrangement intersected by ℓ, and its complexity is the total number of edges bounding those faces.
 
@@ -1073,7 +1073,7 @@
 
 **Remember:** Taking basis coefficients in \[0, 1) splits every point uniquely into lattice shift plus tile remainder.
 
-*True by definition. Confidence: medium.* Rank \#11224. MSC 52C07 (Lattices and convex bodies in n dimensions (aspects of discrete geometry)), 11H06. arXiv math.MG, math.NT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition. Confidence: medium.* Rank \#2765. MSC 52C07 (Lattices and convex bodies in n dimensions (aspects of discrete geometry)), 11H06. arXiv math.MG, math.NT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a lattice basis b₁, …, bₙ of ℝⁿ, the half-open parallelepiped is the set of points c₁b₁+⋯+cₙbₙ with each cᵢ in \[0, 1). Leaving out 1 stops neighbouring copies from sharing boundary faces.
 
@@ -1089,7 +1089,7 @@
 
 **Remember:** Lifting weighted sites to height √(K − wₚ) turns any power diagram into a Voronoi cross-section.
 
-*True by definition.* Rank \#12510. MSC 52C22 (Tilings in n dimensions (aspects of discrete geometry)). arXiv cs.CG. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#9697. MSC 52C22 (Tilings in n dimensions (aspects of discrete geometry)). arXiv cs.CG. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The power diagram of finitely many weighted sites assigns to each point x the sites p that minimize ‖x−p‖² − wₚ. Here wₚ is the real weight of the site p, and an ordinary Voronoi diagram is the case of equal weights.
 
@@ -1107,7 +1107,7 @@
 
 **Remember:** Each diagonal of a simple polygon splits it in two, making its triangulation’s dual graph a tree.
 
-*Rules out counterexamples.* Rank \#12695. MSC 52C20 (Tilings in 2 dimensions (aspects of discrete geometry)). arXiv cs.CG. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Rules out counterexamples.* Rank \#8629. MSC 52C20 (Tilings in 2 dimensions (aspects of discrete geometry)). arXiv cs.CG. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A triangulation of a simple polygon cuts it into triangles whose vertices are all vertices of the polygon. A simple polygon is bounded by a single closed chain with no crossings. The dual graph of the triangulation has one vertex per triangle and joins two triangles when they share an edge.
 
@@ -1123,7 +1123,7 @@
 
 **Remember:** Blocking an edge only for a strictly closer third site keeps every minimum spanning tree inside.
 
-*Rules out counterexamples.* Rank \#13383. MSC 52C45 (Combinatorial complexity of geometric structures). arXiv cs.CG. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#8992. MSC 52C45 (Combinatorial complexity of geometric structures). arXiv cs.CG. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The relative neighborhood graph joins two sites unless some third site is strictly closer to both of them than they are to each other.
 
@@ -1141,7 +1141,7 @@
 
 **Remember:** Defining f\*(p) = supₓ(⟨p, x⟩ − f(x)) as a supremum of affine functions makes f\* convex and closed.
 
-*True by definition.* Rank \#208. MSC 52A41 (Convex functions and convex programs in convex geometry), 26B25, 49N15. arXiv math.OC, math.FA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#919. MSC 52A41 (Convex functions and convex programs in convex geometry), 26B25, 49N15. arXiv math.OC, math.FA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The convex conjugate f⁎(p) is the supremum of ⟨p,x⟩ − f(x) over all x where f is finite. Here f on ℝⁿ is finite somewhere and never −∞. So f⁎ is a supremum of affine functions of p, one for each such x.
 
@@ -1157,7 +1157,7 @@
 
 **Remember:** Defining surface area as d/dt vol(K + tB) at 0 makes Brunn–Minkowski prove balls minimize area.
 
-*True by definition.* Rank \#595. MSC 52A40 (Inequalities and extremum problems involving convexity in convex geometry), 52A38. arXiv math.MG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#3016. MSC 52A40 (Inequalities and extremum problems involving convexity in convex geometry), 52A38. arXiv math.MG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a convex body K, let V(t) be the volume of the points within distance t of K. Its surface area is the right derivative V′(0), the rate at which volume grows as the body thickens.
 
@@ -1175,7 +1175,7 @@
 
 **Remember:** Points outside open chords form minimal faces; hyperplane separation shrinks faces to singletons for Krein–Milman.
 
-*True by definition.* Rank \#795. MSC 52A07 (Convex sets in topological vector spaces (aspects of convex geometry)), 46A55. arXiv math.FA, math.MG. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#1624. MSC 52A07 (Convex sets in topological vector spaces (aspects of convex geometry)), 46A55. arXiv math.FA, math.MG. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A point p of a convex set K in a locally convex topological vector space is an extreme point if it does not lie strictly between any two distinct points of K. An extreme subset is a nonempty closed face that swallows endpoints of any segment of K meeting it in the interior.
 
@@ -1194,7 +1194,7 @@
 
 **Remember:** Putting the unit ball as maximal inscribed ellipsoid gives contact vectors bounding K inside √n B.
 
-*True by definition.* Rank \#1145. MSC 52A40 (Inequalities and extremum problems involving convexity in convex geometry), 46B07. arXiv math.MG, math.FA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#4059. MSC 52A40 (Inequalities and extremum problems involving convexity in convex geometry), 46B07. arXiv math.MG, math.FA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A convex body symmetric about zero is in John’s position if the ellipsoid of largest volume inside it is the unit ball. A contact vector is a unit vector that lies on the boundary of the body.
 
@@ -1212,7 +1212,7 @@
 
 **Remember:** Taking log f concave turns convex indicators into functions whose integrals obey Prékopa–Leindler.
 
-*Makes the theorem clean to state or prove.* Rank \#1554. MSC 52A40 (Inequalities and extremum problems involving convexity in convex geometry), 52A23. arXiv math.MG, math.FA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#5050. MSC 52A40 (Inequalities and extremum problems involving convexity in convex geometry), 52A23. arXiv math.MG, math.FA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A nonnegative function f on ℝⁿ is log-concave if f(θx + (1 − θ)y) ≥ f(x)<sup>θ</sup> f(y)<sup>(1−θ)</sup> for all x, y and 0 &lt; θ &lt; 1, which includes 0–1 indicator functions of convex sets and Gaussians.
 
@@ -1231,7 +1231,7 @@
 
 **Remember:** Reading mixed volumes off the volume polynomial of ∑ tᵢKᵢ makes multilinearity pure algebra.
 
-*True by definition.* Rank \#2114. MSC 52A39 (Mixed volumes and related topics in convex geometry). arXiv math.MG. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#3470. MSC 52A39 (Mixed volumes and related topics in convex geometry). arXiv math.MG. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For convex bodies K₁, …, Kₙ in ℝⁿ, the volume of t₁K₁ + ⋯ + tₙKₙ is a polynomial in the nonnegative weights. Their mixed volume is the coefficient of t₁⋯tₙ divided by n!, the part using each weight once.
 
@@ -1247,7 +1247,7 @@
 
 **Remember:** Splitting (d+1)(r−1)+1 points into r parts with meeting hulls lifts Radon’s bipartition to Tverberg’s theorem.
 
-*Makes the theorem clean to state or prove.* Rank \#2695. MSC 52A37 (Other problems of combinatorial convexity), 52A35. arXiv math.CO, math.MG. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#5666. MSC 52A37 (Other problems of combinatorial convexity), 52A35. arXiv math.CO, math.MG. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A Tverberg r-partition of a finite point set P ⊆ ℝᵈ is a partition of P into r pairwise disjoint subsets P₁, …, Pᵣ whose convex hulls all share at least one common point.
 
@@ -1266,7 +1266,7 @@
 
 **Remember:** Identifying compact convex sets with Lipschitz support functions turns Blaschke selection into Arzelà–Ascoli.
 
-*Makes the theorem clean to state or prove.* Rank \#3916. MSC 52A27 (Approximation by convex sets). arXiv math.MG. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#2047. MSC 52A27 (Approximation by convex sets). arXiv math.MG. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The support function of a nonempty compact convex set gives its largest dot product with each unit direction. The Hausdorff distance between two such sets is the least r for which each set lies within distance r of the other.
 
@@ -1282,7 +1282,7 @@
 
 **Remember:** Defining Wⱼ(K) via the tʲ coefficient of vol(K + tB) makes motion invariance and scaling immediate.
 
-*True by definition.* Rank \#5457. MSC 52A39 (Mixed volumes and related topics in convex geometry), 52A22. arXiv math.MG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9027. MSC 52A39 (Mixed volumes and related topics in convex geometry), 52A22. arXiv math.MG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a convex body K in ℝⁿ, Steiner’s formula expresses the volume within distance t ≥ 0 of K as a polynomial in t. For 0 ≤ j ≤ n, the quermassintegral Wⱼ(K) is the coefficient of tʲ divided by the binomial coefficient n choose j.
 
@@ -1298,7 +1298,7 @@
 
 **Remember:** Replacing Gauss curvature by the normal-direction Borel measure solves Minkowski’s problem without smoothness.
 
-*Makes the theorem clean to state or prove.* Rank \#5531. MSC 52A39 (Mixed volumes and related topics in convex geometry), 35J96. arXiv math.MG, math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#7827. MSC 52A39 (Mixed volumes and related topics in convex geometry), 35J96. arXiv math.MG, math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The surface area measure of a convex body K gives each set of unit vectors the area of the boundary part with outer normals in it. It needs no smoothness.
 
@@ -1316,7 +1316,7 @@
 
 **Remember:** Multiplying vol(K)·vol(K°) cancels linear determinants, creating an invariant maximized by ellipsoids.
 
-*Makes the theorem clean to state or prove.* Rank \#9794. MSC 52A40 (Inequalities and extremum problems involving convexity in convex geometry), 52A21. arXiv math.MG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#10317. MSC 52A40 (Inequalities and extremum problems involving convexity in convex geometry), 52A21. arXiv math.MG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Mahler volume of an origin-symmetric convex body K in ℝⁿ is the dimensionless product M(K) = vol(K)·vol(K°), where K° = {y : x·y ≤ 1 for all x ∈ K} is the polar body of K.
 
@@ -1334,7 +1334,7 @@
 
 **Remember:** Nondegenerate distance critical points isolate minima, maxima, and saddles so Morse theory gives S + U − H = 2.
 
-*Rules out counterexamples.* Rank \#10400. MSC 52A15 (Convex sets in 3 dimensions (including convex surfaces)). arXiv math.MG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#10838. MSC 52A15 (Convex sets in 3 dimensions (including convex surfaces)). arXiv math.MG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Equilibria of a smooth convex body about an interior point c are the critical points on the boundary of the squared distance from c. One is nondegenerate if its second-derivative matrix in local surface coordinates has no zero eigenvalue, making it an isolated minimum (stable), maximum (unstable) or saddle.
 
@@ -1352,7 +1352,7 @@
 
 **Remember:** Hyperplane separation of every subfamily split blocks affine dependences, ruling out (k − 2)-flat transversals.
 
-*Makes the theorem clean to state or prove.* Rank \#10798. MSC 52A35 (Helly-type theorems and geometric transversal theory). arXiv cs.CG, math.MG. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#10320. MSC 52A35 (Helly-type theorems and geometric transversal theory). arXiv cs.CG, math.MG. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A family of k nonempty compact sets in ℝᵈ is well-separated if, for every split into two nonempty groups, a hyperplane puts the groups on opposite open sides.
 
@@ -1370,7 +1370,7 @@
 
 **Remember:** Barring opposite recession rays prevents summands from escaping to infinity, keeping A + B closed.
 
-*Rules out counterexamples.* Rank \#11387. MSC 52A20 (Convex sets in n dimensions (including convex hypersurfaces)), 49J53. arXiv math.OC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#11528. MSC 52A20 (Convex sets in n dimensions (including convex hypersurfaces)), 49J53. arXiv math.OC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A recession direction d of a set keeps x + td in the set for every member x and every t ≥ 0. For a nonempty closed convex set, one such ray is enough.
 
@@ -1386,7 +1386,7 @@
 
 **Remember:** Adding strict epigraphs makes infimal convolution a Minkowski sum, so its conjugate is f\* + g\*.
 
-*True by definition. Confidence: medium.* Rank \#11441. MSC 52A41 (Convex functions and convex programs in convex geometry), 49N15. arXiv math.OC. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition. Confidence: medium.* Rank \#12349. MSC 52A41 (Convex functions and convex programs in convex geometry), 49N15. arXiv math.OC. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For functions f and g on ℝⁿ, never −∞ and each finite somewhere, the infimal convolution is h(x) = infᵧ(f(x − y) + g(y)). The conjugate of a function F is F⋆(p) = supₓ(⟨p, x⟩ − F(x)). The strict epigraph of F is the set of pairs (x, t) with t &gt; F(x).
 
@@ -1404,7 +1404,7 @@
 
 **Remember:** Normalizing a volume-1 convex body to scalar covariance L<sub>K</sub>² I minimizes its second moment ∫‖x‖² dx.
 
-*Makes the theorem clean to state or prove.* Rank \#12328. MSC 52A23 (Asymptotic theory of convex bodies), 52A40. arXiv math.MG, math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#12790. MSC 52A23 (Asymptotic theory of convex bodies), 52A40. arXiv math.MG, math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A convex body K in ℝⁿ is in isotropic position if it has volume 1, barycenter at the origin, and covariance matrix ∫<sub>K</sub> x xᵀ dx = L<sub>K</sub>² I proportional to the identity matrix.
 
@@ -1422,7 +1422,7 @@
 
 **Remember:** Setting h(ΠK, u) to the shadow area of K makes every polytope’s projection body a sum of segments.
 
-*True by definition.* Rank \#12886. MSC 52A39 (Mixed volumes and related topics in convex geometry). arXiv math.MG. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#12299. MSC 52A39 (Mixed volumes and related topics in convex geometry). arXiv math.MG. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The projection body of a convex body in ℝᵈ is the convex body with the following support values, its largest dot products with unit vectors. In each unit direction u, its support value is the (d−1)-volume of the body's shadow on the hyperplane perpendicular to u.
 
@@ -1440,7 +1440,7 @@
 
 **Remember:** Requiring unique minimizing geodesics inside C keeps every local minimum global on curved spaces.
 
-*Makes the theorem clean to state or prove.* Rank \#12920. MSC 52A55 (Spherical and hyperbolic convexity), 53C22. arXiv math.DG, math.OC. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#9814. MSC 52A55 (Spherical and hyperbolic convexity), 53C22. arXiv math.DG, math.OC. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A subset C of a Riemannian manifold M is geodesically convex if every two points in C are joined by a unique minimizing geodesic lying inside C; a function on C is geodesically convex if its restriction to every geodesic arc in C is convex.
 
@@ -1458,7 +1458,7 @@
 
 **Remember:** Anti-exchange closure abstracts convex hulls so every closed set has a unique minimal extreme set.
 
-*Rules out counterexamples.* Rank \#13030. MSC 52A01 (Axiomatic and generalized convexity). arXiv math.CO. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Rules out counterexamples.* Rank \#12174. MSC 52A01 (Axiomatic and generalized convexity). arXiv math.CO. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A convex geometry is a closure operator cl on a finite set, enlarging, inclusion-preserving and idempotent, with cl(∅) = ∅. It has anti-exchange: for distinct x, y outside a closed set C, y ∈ cl(C ∪ {x}) implies x ∉ cl(C ∪ {y}).
 
@@ -1476,7 +1476,7 @@
 
 **Remember:** Requiring inclusion-exclusion v(S∪T)+v(S∩T)=v(S)+v(T) plus motion invariance leaves only quermassintegrals.
 
-*Makes the theorem clean to state or prove.* Rank \#817. MSC 52B45 (Dissections and valuations (Hilbert's third problem, etc.)), 52A39, 53C65. arXiv math.MG, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#3342. MSC 52B45 (Dissections and valuations (Hilbert's third problem, etc.)), 52A39, 53C65. arXiv math.MG, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A valuation on compact convex sets in ℝⁿ is a real function v with v(∅) = 0 and v(S ∪ T) + v(S ∩ T) = v(S) + v(T) whenever S ∪ T is convex. It is continuous if continuous in the Hausdorff metric and motion-invariant if unchanged by rigid motions.
 
@@ -1495,7 +1495,7 @@
 
 **Remember:** Including f₋₁ = 1 in the h-vector change of coordinates collapses all Dehn–Sommerville equations to hₖ = h\_(d−k).
 
-*Makes the theorem clean to state or prove.* Rank \#3247. MSC 52B05 (Combinatorial properties of polytopes and polyhedra (number of faces, shortest paths, etc.)), 52B11. arXiv math.CO, math.MG. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#4476. MSC 52B05 (Combinatorial properties of polytopes and polyhedra (number of faces, shortest paths, etc.)), 52B11. arXiv math.CO, math.MG. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A simplicial polytope is one whose proper faces are all simplices. Write fⱼ for its number of j-dimensional faces, with f₋₁ = 1 for the empty face. The h-vector (h₀, …, h<sub>d</sub>) of a d-dimensional simplicial polytope is defined by ∑ᵢ₌₀ᵈ hᵢ t<sup>(d−i)</sup> = ∑ᵢ₌₀ᵈ f\_(i−1)(t−1)<sup>(d−i)</sup>.
 
@@ -1513,7 +1513,7 @@
 
 **Remember:** Ordering facets so each meets earlier ones in a union of subfacets makes hᵢ count facets with i used faces.
 
-*Makes the theorem clean to state or prove.* Rank \#4000. MSC 52B22 (Shellability for polytopes and polyhedra), 52B05. arXiv math.CO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#9987. MSC 52B22 (Shellability for polytopes and polyhedra), 52B05. arXiv math.CO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A shelling of a pure simplicial complex (such as a simplicial polytope’s boundary) is an ordering F₁, …, Fₘ of its facets so that each Fₖ meets F₁ ∪ ⋯ ∪ Fₖ₋₁ in a nonempty union of codimension-1 faces of Fₖ.
 
@@ -1532,7 +1532,7 @@
 
 **Remember:** Taking the hull of basis 0/1-vectors characterizes matroids as 0/1-polytopes with all edges along eᵢ − eⱼ.
 
-*True by definition.* Rank \#7586. MSC 52B40 (Matroids in convex geometry (realizations in the context of convex polytopes, convexity in combinatorial structures, etc.)), 05B35. arXiv math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#10977. MSC 52B40 (Matroids in convex geometry (realizations in the context of convex polytopes, convexity in combinatorial structures, etc.)), 05B35. arXiv math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The matroid polytope P<sub>M</sub> of a matroid M on ground set E is the convex hull in ℝ<sup>E</sup> of the 0/1 indicator vectors of the bases of M.
 
@@ -1550,7 +1550,7 @@
 
 **Remember:** Grouping directions by maximized face builds a normal fan whose intersections give the sum’s fan.
 
-*Makes the theorem clean to state or prove.* Rank \#8246. MSC 52B11 (n-dimensional polytopes). arXiv cs.CG, math.MG. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#7242. MSC 52B11 (n-dimensional polytopes). arXiv cs.CG, math.MG. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The normal cone of a face F of a polytope is the set of directions whose dot product is maximized on all of F. The normal cones of all faces form the normal fan. The Minkowski sum P + Q is the set of sums of one point from each polytope.
 
@@ -1566,7 +1566,7 @@
 
 **Remember:** Lifting sites to height ‖p‖² makes the Delaunay triangulation the unique lower-hull energy minimizer.
 
-*True by definition.* Rank \#8858. MSC 52B55 (Computational aspects related to convexity). arXiv cs.CG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#9087. MSC 52B55 (Computational aspects related to convexity). arXiv cs.CG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The lifted surface of a triangulation assigns each site p height ‖p‖² and interpolates linearly on each simplex; its energy integrates its height above the paraboloid ‖x‖². A triangulation is Delaunay if no site lies strictly inside any simplex’s circumsphere.
 
@@ -1584,7 +1584,7 @@
 
 **Remember:** Making every facet tangent to one insphere equalizes support distances, solving Lindelöf’s polytope isoperimetry.
 
-*Makes the theorem clean to state or prove.* Rank \#8917. MSC 52B60 (Isoperimetric problems for polytopes), 52B11. arXiv math.MG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#3590. MSC 52B60 (Isoperimetric problems for polytopes), 52B11. arXiv math.MG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A convex polytope P ⊆ ℝⁿ is circumscribed about a sphere (tangential) if there exists an inscribed sphere inside P tangent to every facet of P, so every facet has the same support distance r (the inradius) from the sphere’s center.
 
@@ -1603,7 +1603,7 @@
 
 **Remember:** Encoding affine dependencies as Gale vectors turns face detection into positive sums on the complement.
 
-*True by definition.* Rank \#9865. MSC 52B35 (Gale and other diagrams). arXiv math.CO, math.MG. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#9084. MSC 52B35 (Gale and other diagrams). arXiv math.CO, math.MG. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Let a polytope have vertices v₁, …, vₙ. An affine dependency is a list of weights with zero sum and zero weighted sum of the vertices. The Gale vectors g₁, …, gₙ are the rows of a matrix whose columns form a basis of the affine dependencies.
 
@@ -1621,7 +1621,7 @@
 
 **Remember:** Deleting facets visible from an interior point splits a polytope so h\*ᵢ counts simplices with i missing facets.
 
-*True by definition.* Rank \#10877. MSC 52B20 (Lattice polytopes in convex geometry (including relations with commutative algebra and algebraic geometry)). arXiv math.CO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#9967. MSC 52B20 (Lattice polytopes in convex geometry (including relations with commutative algebra and algebraic geometry)). arXiv math.CO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A half-open decomposition takes a unimodular triangulation of a lattice d-polytope, picks a generic interior point q, and deletes from each simplex the facets separating it from q. The Ehrhart h\*-polynomial ∑ h\*ᵢ zⁱ is (1 − z)<sup>(d+1)</sup> ∑ L(t) zᵗ.
 
@@ -1639,7 +1639,7 @@
 
 **Remember:** Integral facet normals a·x ≤ 1 shift strict interior counts by 1, making Ehrhart numerators palindromic.
 
-*Rules out counterexamples.* Rank \#12067. MSC 52B20 (Lattice polytopes in convex geometry (including relations with commutative algebra and algebraic geometry)). arXiv math.CO. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#10980. MSC 52B20 (Lattice polytopes in convex geometry (including relations with commutative algebra and algebraic geometry)). arXiv math.CO. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A full-dimensional rational polytope P with 0 in its interior is rational reflexive if every facet inequality a·x ≤ 1 has an integer vector a. Its Ehrhart numerator is (1 − z<sup>q</sup>)<sup>(d+1)</sup> ∑ \|mP ∩ ℤᵈ\| zᵐ for the least integer q making qP integral.
 
@@ -1657,7 +1657,7 @@
 
 **Remember:** Axiomatizing polyhedra as self-dual ranked posets turns duality into reversing the order.
 
-*True by definition. Confidence: medium.* Rank \#12612. MSC 52B05 (Combinatorial properties of polytopes and polyhedra (number of faces, shortest paths, etc.)), 06A11. arXiv math.MG, math.CO. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition. Confidence: medium.* Rank \#5468. MSC 52B05 (Combinatorial properties of polytopes and polyhedra (number of faces, shortest paths, etc.)), 06A11. arXiv math.MG, math.CO. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An abstract polyhedron is a ranked partially ordered set with a least and a greatest element, whose maximal chains, the flags, have five elements. Between two elements two ranks apart lie exactly two elements, and in every interval any two flags are joined by changing one element at a time.
 
@@ -1675,7 +1675,7 @@
 
 **Remember:** Triangulating into lattice-basis simplices forces every point in mP to sum m lattice points of P.
 
-*Rules out counterexamples.* Rank \#13047. MSC 52B20 (Lattice polytopes in convex geometry (including relations with commutative algebra and algebraic geometry)). arXiv math.CO, math.MG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#11402. MSC 52B20 (Lattice polytopes in convex geometry (including relations with commutative algebra and algebraic geometry)). arXiv math.CO, math.MG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A unimodular triangulation divides a lattice polytope into simplices whose edge vectors from one vertex form a basis of the lattice.
 
@@ -1693,7 +1693,7 @@
 
 **Remember:** Size-reduced Gram–Schmidt projections plus Lovász’s swap condition find 2<sup>(n−1)/2</sup>-short vectors in poly time.
 
-*Makes the theorem clean to state or prove.* Rank \#1623. MSC 52C07 (Lattices and convex bodies in n dimensions (aspects of discrete geometry)), 11Y16. arXiv math.NT, cs.CG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#2533. MSC 52C07 (Lattices and convex bodies in n dimensions (aspects of discrete geometry)), 11Y16. arXiv math.NT, cs.CG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A lattice basis b₁, …, bₙ with Gram–Schmidt orthogonalization b₁\*, …, bₙ\* and coefficients μ<sub>i,j</sub> = ⟨bᵢ, bⱼ\*⟩ / ‖bⱼ\*‖² is δ-LLL-reduced (1/4 &lt; δ &lt; 1) if \|μ<sub>i,j</sub>\| ≤ 1/2 for all j &lt; i and δ‖b\*<sub>k−1</sub>‖² ≤ ‖b\*<sub>k</sub>‖² + μ²<sub>k,k−1</sub>‖b\*<sub>k−1</sub>‖² (the Lovász condition).
 
@@ -1711,7 +1711,7 @@
 
 **Remember:** Representing vertices by interior-disjoint tangent disks matches coin graphs exactly with simple planar graphs.
 
-*Makes the theorem clean to state or prove.* Rank \#1666. MSC 52C26 (Circle packings and discrete conformal geometry), 52B10. arXiv math.MG, math.CO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#2842. MSC 52C26 (Circle packings and discrete conformal geometry), 52B10. arXiv math.MG, math.CO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A coin graph is the tangency graph of a finite collection of interior-disjoint closed disks in the plane, with a vertex for each disk and an edge between every two tangent disks.
 
@@ -1729,7 +1729,7 @@
 
 **Remember:** Evaluating the intersection poset’s characteristic polynomial at ±1 counts all regions and bounded regions.
 
-*Makes the theorem clean to state or prove.* Rank \#2760. MSC 52C35 (Arrangements of points, flats, hyperplanes (aspects of discrete geometry)), 06A07, 14N20. arXiv math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#6096. MSC 52C35 (Arrangements of points, flats, hyperplanes (aspects of discrete geometry)), 06A07, 14N20. arXiv math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The intersection semilattice L(A) of a hyperplane arrangement A in ℝⁿ consists of all nonempty intersections of hyperplanes ordered by reverse inclusion; its characteristic polynomial is p<sub>A</sub>(t) = ∑ μ(ℝⁿ, x) t<sup>(dim x)</sup> via its Möbius function μ.
 
@@ -1747,7 +1747,7 @@
 
 **Remember:** Averaging lattice sums over all unimodular lattices guarantees a sphere packing of density at least ζ(n)/2<sup>n−1</sup>.
 
-*Makes the theorem clean to state or prove.* Rank \#3308. MSC 52C17 (Packing and covering in n dimensions (aspects of discrete geometry)), 52C07, 11H16. arXiv math.MG, math.NT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#8386. MSC 52C17 (Packing and covering in n dimensions (aspects of discrete geometry)), 52C07, 11H16. arXiv math.MG, math.NT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The moduli space SL<sub>n</sub>(ℝ)/SL<sub>n</sub>(ℤ) of unit-covolume lattices in ℝⁿ carries a unique invariant probability measure (Siegel’s measure), under which the expected number of nonzero lattice points in a symmetric body K equals vol(K).
 
@@ -1766,7 +1766,7 @@
 
 **Remember:** Quotienting the exterior algebra on hyperplanes by dependent circuit boundaries recovers H\*(M(A)) from L(A).
 
-*Makes the theorem clean to state or prove.* Rank \#3374. MSC 52C35 (Arrangements of points, flats, hyperplanes (aspects of discrete geometry)), 55N10, 14N20. arXiv math.CO, math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#6990. MSC 52C35 (Arrangements of points, flats, hyperplanes (aspects of discrete geometry)), 55N10, 14N20. arXiv math.CO, math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Given a hyperplane arrangement A with intersection semilattice L(A), its Orlik–Solomon algebra quotients the exterior algebra on generators e<sub>H</sub> (H ∈ A) by all products e<sub>H₁</sub> ∧ ⋯ ∧ e<sub>Hₚ</sub> whose hyperplanes have empty intersection and by all boundaries ∂(e<sub>H₁</sub> ∧ ⋯ ∧ e<sub>Hₚ</sub>) whose hyperplanes are linearly dependent.
 
@@ -1785,7 +1785,7 @@
 
 **Remember:** Tracking the smallest scale λₖ capturing k independent lattice vectors bounds ∏λₖ·vol(K) ≤ 2ⁿ det(Λ).
 
-*Makes the theorem clean to state or prove.* Rank \#4067. MSC 52C07 (Lattices and convex bodies in n dimensions (aspects of discrete geometry)), 11H06, 11J13. arXiv math.MG, math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#4694. MSC 52C07 (Lattices and convex bodies in n dimensions (aspects of discrete geometry)), 11H06, 11J13. arXiv math.MG, math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For an origin-symmetric convex body K and full-rank lattice Λ in ℝⁿ, the k-th successive minimum λₖ is the smallest λ &gt; 0 such that λK contains k linearly independent vectors of Λ.
 
@@ -1803,7 +1803,7 @@
 
 **Remember:** Bounding shattered subset size by VC-dimension d guarantees an ε-net of size O((d/ε) log(1/ε)) for any n.
 
-*Makes the theorem clean to state or prove.* Rank \#4127. MSC 52C45 (Combinatorial complexity of geometric structures), 52C10. arXiv cs.CG, math.CO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove.* Rank \#8656. MSC 52C45 (Combinatorial complexity of geometric structures), 52C10. arXiv cs.CG, math.CO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** For a range space (X, R), the VC-dimension d is the largest size of a subset shattered by R (every subset cut out by some range). An ε-net of a finite set P ⊆ X is a subset hitting every range containing at least ε\|P\| points of P.
 
@@ -1821,7 +1821,7 @@
 
 **Remember:** Minimal-norm shells of E₈ and the Leech lattice match Delsarte linear-program upper bounds at 240 and 196,560.
 
-*Makes the theorem clean to state or prove.* Rank \#4780. MSC 52C17 (Packing and covering in n dimensions (aspects of discrete geometry)), 52C07. arXiv math.MG, math.CO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#4881. MSC 52C17 (Packing and covering in n dimensions (aspects of discrete geometry)), 52C07. arXiv math.MG, math.CO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The kissing number τ(n) of ℝⁿ is the maximum number of non-overlapping unit spheres that can simultaneously touch a central unit sphere, equivalently the maximum spherical code of angular separation at least π/3 on Sⁿ⁻¹.
 
@@ -1839,7 +1839,7 @@
 
 **Remember:** Lifting circle and dual-circle reflections into ℍ³ turns sphere circle-packing uniqueness into Mostow rigidity.
 
-*True by definition. Confidence: medium.* Rank \#6205. MSC 52C26 (Circle packings and discrete conformal geometry), 57K32, 30F40. arXiv math.GT, math.MG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition. Confidence: medium.* Rank \#5313. MSC 52C26 (Circle packings and discrete conformal geometry), 57K32, 30F40. arXiv math.GT, math.MG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A circle packing of a sphere triangulation assigns vertices interior-disjoint discs touching along edges. Viewing the sphere as ∂ℍ³, reflections in the hyperbolic planes of the discs and triangle-tangency circles generate its reflection group.
 
@@ -1858,7 +1858,7 @@
 
 **Remember:** Axiomatizing sign vectors of linear dependencies captures hyperplane arrangements up to pseudospheres.
 
-*Makes the theorem clean to state or prove.* Rank \#6804. MSC 52C40 (Oriented matroids in discrete geometry), 05B35. arXiv math.CO, math.MG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#6907. MSC 52C40 (Oriented matroids in discrete geometry), 05B35. arXiv math.CO, math.MG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An oriented matroid abstracts the sign vectors in {+, −, 0}<sup>E</sup> of minimal linear dependencies (signed circuits) or linear functionals (covectors) of a real vector configuration via signed elimination axioms.
 
@@ -1877,7 +1877,7 @@
 
 **Remember:** Projecting a thin irrational strip of ℤ⁵ onto ℝ² automatically produces aperiodic five-fold Penrose tilings.
 
-*Makes the theorem clean to state or prove.* Rank \#7657. MSC 52C23 (Quasicrystals and aperiodic tilings in discrete geometry), 52C20. arXiv math.MG, math.CO. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#8418. MSC 52C23 (Quasicrystals and aperiodic tilings in discrete geometry), 52C20. arXiv math.MG, math.CO. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A cut-and-project scheme splits ℝⁿ = E ⊕ E⊥ into a physical plane E and an internal space E⊥, selects all lattice points of ℤⁿ whose E⊥-projection falls inside a bounded window W, and projects those points onto E.
 
@@ -1896,7 +1896,7 @@
 
 **Remember:** Testing generic placements rules out special alignments so 2n − 3 edges with ≤ 2k − 3 per subset is exact.
 
-*Rules out counterexamples.* Rank \#8324. MSC 52C25 (Rigidity and flexibility of structures (aspects of discrete geometry)), 05C10. arXiv math.CO, math.MG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#7731. MSC 52C25 (Rigidity and flexibility of structures (aspects of discrete geometry)), 05C10. arXiv math.CO, math.MG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A placement of a graph's vertices in the plane is rigid if every continuous motion keeping all edge lengths keeps the placement congruent to the start. A graph is generically minimally rigid if almost every placement is rigid but deleting any edge destroys this.
 
@@ -1916,7 +1916,7 @@
 
 **Remember:** A finite tile set admitting tilings but no periodic one forces global aperiodicity by local matching rules.
 
-*Rules out counterexamples.* Rank \#10451. MSC 52C23 (Quasicrystals and aperiodic tilings in discrete geometry), 52C20, 37B52. arXiv math.CO, math.MG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#5459. MSC 52C23 (Quasicrystals and aperiodic tilings in discrete geometry), 52C20, 37B52. arXiv math.CO, math.MG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An aperiodic set of prototiles is a finite collection of tile shapes that can tile the plane, yet every valid tiling they form lacks any nonzero translational symmetry.
 
@@ -1935,7 +1935,7 @@
 
 **Remember:** Each chamber off the hyperplanes u·vᵢ = 0 fixes signs of u·vᵢ, picking a unique zonotope vertex.
 
-*True by definition.* Rank \#10942. MSC 52C35 (Arrangements of points, flats, hyperplanes (aspects of discrete geometry)). arXiv cs.CG, math.MG. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#11172. MSC 52C35 (Arrangements of points, flats, hyperplanes (aspects of discrete geometry)). arXiv cs.CG, math.MG. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A zonotope is the sum of segments \[0, vᵢ\] for finitely many nonzero vectors vᵢ. A chamber is a connected region left after removing the hyperplanes through 0 perpendicular to the vᵢ, so inside it each u · vᵢ has a fixed nonzero sign.
 
@@ -1951,7 +1951,7 @@
 
 **Remember:** Encoding minimizing curves as alternation-free words bounds lower envelopes by near-linear O(n α(n)).
 
-*Makes the theorem clean to state or prove.* Rank \#10996. MSC 52C45 (Combinatorial complexity of geometric structures), 05A05. arXiv cs.CG, math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#8952. MSC 52C45 (Combinatorial complexity of geometric structures), 05A05. arXiv cs.CG, math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Davenport–Schinzel sequence DS(n, s) is a sequence over n symbols with no adjacent duplicates and no alternating subsequence a, b, a, b, … of length s + 2.
 
@@ -1969,7 +1969,7 @@
 
 **Remember:** Clipping each r-ball to its Voronoi cell gives convex pieces whose nerve has the ball union’s homotopy type.
 
-*Makes the theorem clean to state or prove.* Rank \#12099. MSC 52C22 (Tilings in n dimensions (aspects of discrete geometry)). arXiv cs.CG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#9785. MSC 52C22 (Tilings in n dimensions (aspects of discrete geometry)). arXiv cs.CG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For finite sites in ℝᵈ, each site’s clipped ball intersects its closed r-ball with its Voronoi cell. The alpha complex records a simplex for every subset of sites whose clipped balls share a common point.
 
@@ -1990,7 +1990,7 @@
 
 **Remember:** Requiring face-to-face translational tiling forces every parallelohedron and its facets to be centrally symmetric.
 
-*True by definition.* Rank \#12368. MSC 52C22 (Tilings in n dimensions (aspects of discrete geometry)), 52B11. arXiv math.MG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#10042. MSC 52C22 (Tilings in n dimensions (aspects of discrete geometry)), 52B11. arXiv math.MG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A parallelohedron is a convex polytope whose translates (without rotation) tile Euclidean space face-to-face.
 
@@ -2008,7 +2008,7 @@
 
 **Remember:** Requiring both X and X − X to be Delone captures almost-lattices and cut-and-project quasicrystals.
 
-*Makes the theorem clean to state or prove.* Rank \#12773. MSC 52C23 (Quasicrystals and aperiodic tilings in discrete geometry), 52C07. arXiv math.MG. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#12394. MSC 52C23 (Quasicrystals and aperiodic tilings in discrete geometry), 52C07. arXiv math.MG. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A subset X of ℝⁿ is Delone if it is uniformly discrete (minimum spacing &gt; 0) and relatively dense (bounded covering radius). It is a Meyer set if both X and its difference set X − X are Delone.
 
@@ -2026,7 +2026,7 @@
 
 **Remember:** Multilinear volume coefficients obey V(K₁,K₂,…)² ≥ V(K₁,K₁,…)V(K₂,K₂,…), unifying Brunn–Minkowski and isoperimetry.
 
-*Makes the theorem clean to state or prove.* Rank \#1032. MSC 52A39 (Mixed volumes and related topics in convex geometry), 52A40. arXiv math.MG, math.AG. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#3963. MSC 52A39 (Mixed volumes and related topics in convex geometry), 52A40. arXiv math.MG, math.AG. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The mixed volume V(K₁, …, Kₙ) of convex bodies in ℝⁿ is the symmetric multilinear coefficient of λ₁⋯λₙ in the homogeneous polynomial vol<sub>n</sub>(λ₁K₁ + ⋯ + λₙKₙ).
 
@@ -2044,7 +2044,7 @@
 
 **Remember:** Spherical measure concentration carves (1+ε)-ellipsoidal sections of dimension c log n from every symmetric body.
 
-*Makes the theorem clean to state or prove.* Rank \#1403. MSC 52A23 (Asymptotic theory of convex bodies), 52A21. arXiv math.MG, math.FA. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#6737. MSC 52A23 (Asymptotic theory of convex bodies), 52A21. arXiv math.MG, math.FA. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A k-dimensional subspace E of a normed space X is (1 + ε)-Euclidean if its multiplicative Banach–Mazur distance satisfies d(E, ℓ₂ᵏ) ≤ 1 + ε; geometrically, the section E ∩ B<sub>X</sub> lies between an ellipsoid and its (1 + ε)-dilation.
 
@@ -2063,7 +2063,7 @@
 
 **Remember:** Replacing finite averages by boundary integrals yields unique representing measures precisely on Choquet simplices.
 
-*Makes the theorem clean to state or prove.* Rank \#5895. MSC 52A07 (Convex sets in topological vector spaces (aspects of convex geometry)), 46A55. arXiv math.FA, math.MG. Level 4: research. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove.* Rank \#12142. MSC 52A07 (Convex sets in topological vector spaces (aspects of convex geometry)), 46A55. arXiv math.FA, math.MG. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** A probability measure μ on a compact convex set K represents a point x (its barycenter) if ∫ f dμ = f(x) for every continuous affine functional f. A Choquet simplex is a compact convex set whose generated cone in ℝ × V is a lattice cone.
 
@@ -2081,7 +2081,7 @@
 
 **Remember:** Defining log\[P\] = ∑ (−1)<sup>(j+1)</sup>(\[P\] − 1)ʲ/j in the polytope algebra makes \[nP\] = exp(n log\[P\]) polynomial.
 
-*True by definition.* Rank \#12260. MSC 52B45 (Dissections and valuations (Hilbert's third problem, etc.)). arXiv math.CO. Level 4: research. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#12563. MSC 52B45 (Dissections and valuations (Hilbert's third problem, etc.)). arXiv math.CO. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In McMullen’s rational polytope algebra, classes are translation-invariant with valuation \[P ∪ Q\] + \[P ∩ Q\] = \[P\] + \[Q\] and product \[P\]\[Q\] = \[P + Q\]. The logarithm of a nonempty polytope class a is p = ∑ⱼ₌₁ᵈ (−1)<sup>(j+1)</sup>(a − 1)ʲ/j.
 
@@ -2100,7 +2100,7 @@
 
 **Remember:** Requiring a unique rational form with recursive boundary residues makes a polytope’s form its dual volume.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13270. MSC 52B11 (n-dimensional polytopes), 14M15, 14P10. arXiv hep-th, math.CO. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12400. MSC 52B11 (n-dimensional polytopes), 14M15, 14P10. arXiv hep-th, math.CO. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A positive geometry is a closed real region of a projective variety with a unique rational top form Ω having only simple poles along boundary facets, whose residues recursively give the canonical forms of those facets (and ±1 at points).
 
@@ -2119,7 +2119,7 @@
 
 **Remember:** A radial function with f(x) ≤ 0 for \|x\| ≥ r and f̂ ≥ 0 turns Poisson summation into a sharp packing bound.
 
-*Makes the theorem clean to state or prove.* Rank \#1445. MSC 52C17 (Packing and covering in n dimensions (aspects of discrete geometry)), 11H31. arXiv math.MG, math.NT. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#6941. MSC 52C17 (Packing and covering in n dimensions (aspects of discrete geometry)), 11H31. arXiv math.MG, math.NT. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A Cohn–Elkies auxiliary function in ℝⁿ is a radial Schwartz function f with f(0) = f̂(0) &gt; 0, f(x) ≤ 0 for all \|x\| ≥ r, and Fourier transform f̂(y) ≥ 0 everywhere.
 
@@ -2138,7 +2138,7 @@
 
 **Remember:** Zero sets of degree-D polynomials cut ℝᵈ into O(Dᵈ) balanced cells, unlocking Guth–Katz’s Ω(n/log n) distances.
 
-*Makes the theorem clean to state or prove.* Rank \#2450. MSC 52C10 (Erd?s problems and related topics of discrete geometry), 52C45. arXiv math.CO, math.MG. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#10099. MSC 52C10 (Erd?s problems and related topics of discrete geometry), 52C45. arXiv math.CO, math.MG. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A degree-D partitioning polynomial for a finite set P ⊆ ℝᵈ is a nonzero polynomial f of degree at most D such that each connected component (cell) of ℝᵈ \\ Z(f) contains at most \|P\| / Dᵈ points of P.
 

@@ -2,7 +2,7 @@
 
 **Remember:** Ambient isotopy deforms all of ℝ³ continuously from the identity, so no knot can be pulled tight and undone.
 
-*Rules out counterexamples.* Rank \#10374. MSC 57K10 (Knot theory), 57N37. arXiv math.GT. Level 1: early undergraduate. Mechanism: Lift to Enriched Space.
+*Rules out counterexamples.* Rank \#924. MSC 57K10 (Knot theory), 57N37. arXiv math.GT. Level 1: early undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** An ambient isotopy is a continuous family of homeomorphisms of the whole surrounding space, starting at the identity. Two knots are equivalent when an ambient isotopy carries one onto the other.
 
@@ -18,7 +18,7 @@
 
 **Remember:** Polygonal tame knots have finite regular diagrams where three Reidemeister moves completely capture isotopy.
 
-*Rules out counterexamples.* Rank \#11018. MSC 57K10 (Knot theory), 57M30. arXiv math.GT. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#3433. MSC 57K10 (Knot theory), 57M30. arXiv math.GT. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A tame knot is a knot that an ambient isotopy carries onto a polygonal knot, a closed loop of finitely many straight segments in ℝ³. A regular diagram is a plane projection with finitely many crossings, each a double point marked over and under (our own).
 
@@ -37,7 +37,7 @@
 
 **Remember:** Connected sum deletes two disks and glues boundary circles, making χ(S₁ \# S₂) = χ(S₁) + χ(S₂) − 2 immediate.
 
-*True by definition.* Rank \#12446. MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)). arXiv math.GT. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#1447. MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)). arXiv math.GT. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The connected sum of two closed surfaces removes an open disk from each and glues the two boundary circles together. The Euler characteristic of a surface divided into polygons is vertices minus edges plus faces (our own).
 
@@ -53,7 +53,7 @@
 
 **Remember:** A topological manifold is locally ℝⁿ, Hausdorff, and second-countable, ruling out pathologies so metrics exist.
 
-*Rules out counterexamples.* Rank \#338. MSC 57N99 (Topological manifolds), 54E35. arXiv math.GT, math.GN. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#57. MSC 57N99 (Topological manifolds), 54E35. arXiv math.GT, math.GN. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A topological n-manifold is a Hausdorff, second-countable topological space in which every point has an open neighborhood homeomorphic to ℝⁿ.
 
@@ -71,7 +71,7 @@
 
 **Remember:** Charting boundary points onto Euclidean half-balls makes ∂M an intrinsic boundaryless (n−1)-manifold.
 
-*True by definition.* Rank \#9577. MSC 57N40 (Neighborhoods of submanifolds), 57N99. arXiv math.GT. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#727. MSC 57N40 (Neighborhoods of submanifolds), 57N99. arXiv math.GT. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** An n-manifold with boundary is a second-countable Hausdorff space where every point has a neighborhood homeomorphic either to an open n-ball or to a half n-ball {x ∈ Bⁿ : x<sub>1</sub> ≥ 0}.
 
@@ -89,7 +89,7 @@
 
 **Remember:** Defining an abstract simplicial complex as a subset-closed set family makes simplicial homology purely combinatorial.
 
-*True by definition.* Rank \#3265. MSC 57Q05 (General topology of complexes), 55U10. arXiv math.GT, math.CO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#689. MSC 57Q05 (General topology of complexes), 55U10. arXiv math.GT, math.CO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** An abstract simplicial complex is a collection of finite sets (simplices) closed under taking nonempty subsets, whose geometric realization embeds every k-element set as a geometric (k−1)-simplex.
 
@@ -107,7 +107,7 @@
 
 **Remember:** Smooth transition maps between Euclidean charts make differentiability intrinsic and chart-independent.
 
-*Makes the theorem clean to state or prove.* Rank \#25. MSC 57R10 (Smoothing in differential topology), 57R55. arXiv math.DG, math.GT. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#97. MSC 57R10 (Smoothing in differential topology), 57R55. arXiv math.DG, math.GT. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A smooth (differentiable) manifold is a topological manifold equipped with an atlas of Euclidean charts whose overlap transition maps are infinitely differentiable.
 
@@ -125,7 +125,7 @@
 
 **Remember:** A closed surface is a compact boundaryless 2-manifold, completely classified by Euler characteristic and orientability.
 
-*Makes the theorem clean to state or prove.* Rank \#1886. MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)). arXiv math.GT. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#397. MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)). arXiv math.GT. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A closed surface is a compact two-dimensional manifold without boundary. Examples are the sphere and the torus, but not the disk or the plane.
 
@@ -143,7 +143,7 @@
 
 **Remember:** Multiplying the Kauffman bracket by (−A³)<sup>(−w)</sup> cancels type-I curls and yields the Jones polynomial directly.
 
-*True by definition.* Rank \#2777. MSC 57K14 (Knot polynomials), 57K10. arXiv math.GT. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#564. MSC 57K14 (Knot polynomials), 57K10. arXiv math.GT. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The normalized bracket X(L) is the Kauffman bracket ⟨L⟩, a Laurent polynomial in A from smoothing each crossing two ways, times (−A³)⁻ʷ⁽ᴸ⁾. The writhe w(L) counts positive crossings minus negative crossings of the oriented diagram.
 
@@ -162,7 +162,7 @@
 
 **Remember:** Stacking monotone n-strand braids forms Artin's group B<sub>n</sub>, whose closures realize every link (Alexander).
 
-*True by definition.* Rank \#5941. MSC 57K10 (Knot theory), 20F36. arXiv math.GT, math.GR. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1057. MSC 57K10 (Knot theory), 20F36. arXiv math.GT, math.GR. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The n-strand braid group B<sub>n</sub> consists of ambient-isotopy classes of n monotone strands joining n top points to n bottom points, multiplied by vertical stacking; closing a braid joins each bottom endpoint back to the matching top endpoint.
 
@@ -180,7 +180,7 @@
 
 **Remember:** Minimizing genus over orientable spanning surfaces makes genus additive, proving no knot has a sum inverse.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#7705. MSC 57K10 (Knot theory), 57K14. arXiv math.GT. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#3295. MSC 57K10 (Knot theory), 57K14. arXiv math.GT. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The genus of a tame knot in S³ is the least genus of a compact connected orientable surface in S³ whose boundary is the knot.
 
@@ -198,7 +198,7 @@
 
 **Remember:** Defining linking number as the degree of the unit difference map T² → S² makes isotopy invariance immediate.
 
-*True by definition.* Rank \#11570. MSC 57K10 (Knot theory), 55M25. arXiv math.GT, math.AT. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#1366. MSC 57K10 (Knot theory), 55M25. arXiv math.GT, math.AT. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Take two disjoint oriented knots in space. The Gauss map sends a pair of points, one on each knot, to the unit vector from the second point to the first. The linking number is the degree of this map from the torus to the sphere, a signed count of preimages of a regular value.
 
@@ -216,7 +216,7 @@
 
 **Remember:** Two local orientations over each point form a double cover that is connected iff the manifold is non-orientable.
 
-*True by definition.* Rank \#11873. MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)). arXiv math.GT. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#3473. MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)). arXiv math.GT. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The orientation double cover of a surface has, over each point, its two local orientations, the two senses of rotation. Nearby choices lie on the same sheet when they give the same sense of rotation in a shared chart.
 
@@ -232,7 +232,7 @@
 
 **Remember:** Defining prime knots as nontrivial indivisible knots yields unique prime factorization under connected sum.
 
-*Makes the theorem clean to state or prove.* Rank \#12177. MSC 57K10 (Knot theory). arXiv math.GT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#6022. MSC 57K10 (Knot theory). arXiv math.GT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A prime knot is a nontrivial knot that is not a connected sum of two nontrivial knots. Connected sum places two oriented knots in separate balls, cuts a small arc from each, and joins the ends with matching orientations.
 
@@ -248,7 +248,7 @@
 
 **Remember:** Quotienting S³ ⊂ ℂ² by (z, w) ↦ (ζz, ζ<sup>q</sup> w) is free, giving the lens space L(p, q) fundamental group ℤ/pℤ.
 
-*True by definition.* Rank \#12540. MSC 57K30 (General topology of 3-manifolds), 57M10. arXiv math.GT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#10450. MSC 57K30 (General topology of 3-manifolds), 57M10. arXiv math.GT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For coprime integers p ≥ 2 and q, the lens space L(p;q) is the unit sphere S³ in ℂ² modulo the group generated by (z,w) ↦ (exp(2πi/p)z, exp(2πiq/p)w).
 
@@ -264,7 +264,7 @@
 
 **Remember:** Evenly covered neighborhoods split into disjoint homeomorphic sheets, giving unique path lifts and π₁-injection.
 
-*True by definition.* Rank \#899. MSC 57M10 (Covering spaces and low-dimensional topology), 55Q05, 54C10. arXiv math.AT, math.GN. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#492. MSC 57M10 (Covering spaces and low-dimensional topology), 55Q05, 54C10. arXiv math.AT, math.GN. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Let p : E → X be a continuous map. An open set U of X is evenly covered if p⁻¹(U) is a union of disjoint open sets of E, the sheets over U, each of which p maps homeomorphically onto U. The map p is a covering map if every point of X has an evenly covered open neighbourhood. Some books also require p to be onto. An example is the map ℝ → S¹ that sends t to (cos 2πt, sin 2πt).
 
@@ -282,7 +282,7 @@
 
 **Remember:** A simply connected covering space lifts uniquely onto every connected cover of the same base space.
 
-*True by definition.* Rank \#1910. MSC 57M10 (Covering spaces and low-dimensional topology), 55Q05. arXiv math.AT. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#112. MSC 57M10 (Covering spaces and low-dimensional topology), 55Q05. arXiv math.AT. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** A covering map p : E → X is a continuous map such that each point of X has an open neighbourhood whose preimage is a union of disjoint open sets, each mapped homeomorphically onto it. Then E is a covering space of X. A space is simply connected if it is path-connected and every loop in it deforms to a constant loop with its ends fixed. A universal covering space of X is a covering space that is simply connected. An example is ℝ over the circle S¹.
 
@@ -300,7 +300,7 @@
 
 **Remember:** Requiring small neighborhoods whose loops contract in X topologizes fixed-end path classes into a universal cover.
 
-*True by definition.* Rank \#5175. MSC 57M10 (Covering spaces and low-dimensional topology), 55Q05. arXiv math.AT. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#2873. MSC 57M10 (Covering spaces and low-dimensional topology), 55Q05. arXiv math.AT. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The space of path classes has as points the paths from a fixed point, identified when they deform into each other with both endpoints fixed. It projects each class to its endpoint. A basic open set around a class consists of its continuations by paths inside a path-connected open set whose loops contract in the space.
 
@@ -316,7 +316,7 @@
 
 **Remember:** Identifying fibers with cosets H\\π₁ makes the deck group N(H)/H and matches normal covers to normal subgroups.
 
-*True by definition.* Rank \#6727. MSC 57M10 (Covering spaces and low-dimensional topology). arXiv math.AT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#4252. MSC 57M10 (Covering spaces and low-dimensional topology). arXiv math.AT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a connected cover of a path-connected, locally path-connected base B, lifting loops makes G = π₁(B,b) act on the fiber. Choosing a point upstairs turns the fiber into the cosets Hg of its stabilizer H, with G acting by right multiplication. Deck transformations become the permutations of these cosets that commute with this action.
 
@@ -334,7 +334,7 @@
 
 **Remember:** Defining the knot group as π₁(S³ \\ K) makes it an immediate ambient-isotopy invariant with no Reidemeister check.
 
-*True by definition.* Rank \#7744. MSC 57M05 (Fundamental group, presentations, free differential calculus), 57K10. arXiv math.GT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3429. MSC 57M05 (Fundamental group, presentations, free differential calculus), 57K10. arXiv math.GT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The knot group is the fundamental group of the knot complement, the space left when the knot is removed from the 3-sphere. It is defined from that space alone, with no diagram.
 
@@ -350,7 +350,7 @@
 
 **Remember:** Requiring every point to have a neighborhood disjoint from its non-identity translates makes Y → Y/G a covering map.
 
-*Rules out counterexamples.* Rank \#7774. MSC 57M10 (Covering spaces and low-dimensional topology), 55Q05. arXiv math.AT. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#4969. MSC 57M10 (Covering spaces and low-dimensional topology), 55Q05. arXiv math.AT. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A covering space action is an action of a group on a space by homeomorphisms with disjoint translates. That is, each point has an open neighborhood U that meets none of its translates gU for g ≠ 1. The orbit space identifies points in the same orbit.
 
@@ -366,7 +366,7 @@
 
 **Remember:** Picking one connected polyhedral representative per orbit tiles space by group translates and reads off a group presentation.
 
-*True by definition.* Rank \#7807. MSC 57M60 (Group actions on manifolds and cell complexes in low dimensions), 20H15. arXiv math.GT, math.GR. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#735. MSC 57M60 (Group actions on manifolds and cell complexes in low dimensions), 20H15. arXiv math.GT, math.GR. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a group G acting on a topological space X, a fundamental domain is a connected region containing one representative of each orbit (up to boundary identifications) whose G-translates tile X.
 
@@ -384,7 +384,7 @@
 
 **Remember:** Infinitely branching clasped tubes embed S² in ℝ³ with non-simply-connected exterior, refuting naive 3D Schoenflies.
 
-*Rules out counterexamples.* Rank \#8913. MSC 57M30 (Wild embeddings), 57N45. arXiv math.GT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#5979. MSC 57M30 (Wild embeddings), 57N45. arXiv math.GT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The Alexander horned sphere is the topological 2-sphere in ℝ³ obtained by repeatedly pushing pairs of tubes out of a ball, hooking them near each other without touching, and taking the closure along the limit Cantor set.
 
@@ -402,7 +402,7 @@
 
 **Remember:** Giving each diagram arc a loop generator makes crossings conjugations, so abelianizing collapses all arcs to ℤ.
 
-*True by definition.* Rank \#9758. MSC 57M05 (Fundamental group, presentations, free differential calculus), 57K10. arXiv math.GT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#9656. MSC 57M05 (Fundamental group, presentations, free differential calculus), 57K10. arXiv math.GT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Wirtinger presentation of a knot group has one generator for each arc of a diagram, a loop circling that arc once. At each crossing, one underpassing generator is the other conjugated by the overpassing generator or its inverse.
 
@@ -418,7 +418,7 @@
 
 **Remember:** Defining Fox derivatives on ℤF by ∂(uv) = ∂u + u∂v turns group relators directly into Alexander ideals and polynomials.
 
-*True by definition.* Rank \#9790. MSC 57M05 (Fundamental group, presentations, free differential calculus), 20F05. arXiv math.GT, math.GR. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#7902. MSC 57M05 (Fundamental group, presentations, free differential calculus), 20F05. arXiv math.GT, math.GR. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a free group F with generators g<sub>i</sub>, the Fox derivative ∂/∂g<sub>i</sub> : F → ℤF satisfies ∂g<sub>j</sub>/∂g<sub>i</sub> = δ<sub>ij</sub>, ∂e/∂g<sub>i</sub> = 0, and the twisted product rule ∂(uv)/∂g<sub>i</sub> = ∂u/∂g<sub>i</sub> + u·∂v/∂g<sub>i</sub>.
 
@@ -436,7 +436,7 @@
 
 **Remember:** Gluing paired polygon edges to one vertex turns the boundary word into the single relator of π₁ of any closed surface.
 
-*True by definition.* Rank \#10540. MSC 57M05 (Fundamental group, presentations, free differential calculus), 57K20. arXiv math.GT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#2244. MSC 57M05 (Fundamental group, presentations, free differential calculus), 57K20. arXiv math.GT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A polygon presentation of a closed surface is a polygon whose edges are glued in pairs, with all vertices glued to one point. The edges then form one circle per pair, all meeting at that point, and the polygon is a disk glued along its boundary word. The boundary word lists the edges once around the polygon, with an inverse for an edge traversed against its arrow.
 
@@ -452,7 +452,7 @@
 
 **Remember:** Intersecting nested chains of linked solid tori yields a Cantor set in ℝ³ with non-simply-connected complement.
 
-*Rules out counterexamples.* Rank \#11898. MSC 57M30 (Wild embeddings), 54F65. arXiv math.GT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#7614. MSC 57M30 (Wild embeddings), 54F65. arXiv math.GT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Antoine's necklace is the compact totally disconnected perfect subset of ℝ³ formed as the intersection of nested chains of linked solid tori, each chain winding inside the tori of the previous stage.
 
@@ -470,7 +470,7 @@
 
 **Remember:** Equipping each vertex with a cyclic order of half-edges thickens any graph to a unique oriented surface.
 
-*True by definition.* Rank \#13181. MSC 57M15 (Relations of low-dimensional topology with graph theory), 05C10. arXiv math.GT, math.CO. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#6831. MSC 57M15 (Relations of low-dimensional topology with graph theory), 05C10. arXiv math.GT, math.CO. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A ribbon graph (or fatgraph) is a finite graph equipped with a cyclic ordering of the half-edges incident to each vertex, equivalently a compact oriented surface with boundary deformation-retracting onto the graph.
 
@@ -488,7 +488,7 @@
 
 **Remember:** Requiring injectivity and continuity on S¹ ↪︎ ℝ² splits the plane into bounded interior and unbounded exterior via duality.
 
-*Makes the theorem clean to state or prove.* Rank \#3478. MSC 57N50 (S<sup>n-1</sup>⊂ E<sup>n</sup>, Schoenflies problem), 57N65, 54F50. arXiv math.GT, math.AT. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#1269. MSC 57N50 (S<sup>n-1</sup>⊂ E<sup>n</sup>, Schoenflies problem), 57N65, 54F50. arXiv math.GT, math.AT. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A Jordan curve is the image of an injective continuous map S¹ → ℝ² (and more generally, a topological embedding S<sup>n−1</sup> → ℝⁿ in the Jordan–Brouwer theorem).
 
@@ -506,7 +506,7 @@
 
 **Remember:** Keeping only injective differentials lets immersions self-intersect and classifies them by bundle monomorphisms.
 
-*True by definition.* Rank \#7837. MSC 57N35 (Embeddings and immersions in topological manifolds), 57R42. arXiv math.GT. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#4133. MSC 57N35 (Embeddings and immersions in topological manifolds), 57R42. arXiv math.GT. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An immersion f : M → N is a map that is locally an embedding (in the smooth category, whose differential D<sub>p</sub> f : T<sub>p</sub> M → T<sub>f(p)</sub> N is injective at every point p ∈ M), without requiring global injectivity.
 
@@ -524,7 +524,7 @@
 
 **Remember:** Upgrading separation to an ambient homeomorphism f : ℝ² → ℝ² straightens every planar simple closed curve to the unit circle.
 
-*Makes the theorem clean to state or prove.* Rank \#8943. MSC 57N50 (S<sup>n-1</sup>⊂ E<sup>n</sup>, Schoenflies problem), 57K20. arXiv math.GT. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#6476. MSC 57N50 (S<sup>n-1</sup>⊂ E<sup>n</sup>, Schoenflies problem), 57K20. arXiv math.GT. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Jordan–Schoenflies property asks whether an embedding C ⊂ ℝ² of S¹ extends to a global homeomorphism f : ℝ² → ℝ² taking C onto the standard unit circle.
 
@@ -542,7 +542,7 @@
 
 **Remember:** Defining CW topology by closed-cell continuity lets maps and homotopies be built skeleton by skeleton.
 
-*True by definition.* Rank \#726. MSC 57Q05 (General topology of complexes), 54B17. arXiv math.AT, math.GN. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#79. MSC 57Q05 (General topology of complexes), 54B17. arXiv math.AT, math.GN. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A CW complex is a space X built in steps. Start with a discrete set X⁰, the 0-cells. Get the n-skeleton Xⁿ from Xⁿ⁻¹ by gluing copies of the closed disc Dⁿ along maps Sⁿ⁻¹ → Xⁿ⁻¹ of their boundary spheres. Each disc gives a map Φ : Dⁿ → X, its characteristic map, and the image of Φ is a closed cell. The space X is the union of the Xⁿ with the weak topology: a subset is closed exactly when it meets each closed cell in a closed set.
 
@@ -561,7 +561,7 @@
 
 **Remember:** Deforming any CW map to send n-skeleta into n-skeleta immediately proves every map S<sup>k</sup> → Sⁿ (k &lt; n) is null-homotopic.
 
-*Makes the theorem clean to state or prove.* Rank \#4385. MSC 57Q55 (Approximations in PL-topology), 55P99, 55Q05. arXiv math.AT, math.GT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#5546. MSC 57Q55 (Approximations in PL-topology), 55P99, 55Q05. arXiv math.AT, math.GT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A continuous map f : X → Y between CW complexes is cellular if f(Xⁿ) ⊆ Yⁿ for every n ≥ 0, mapping each n-skeleton into the target n-skeleton.
 
@@ -579,7 +579,7 @@
 
 **Remember:** Subdividing at face barycenters shrinks simplex diameter by n/(n+1), powering excision and simplicial approximation.
 
-*True by definition.* Rank \#5207. MSC 57Q05 (General topology of complexes), 55U10. arXiv math.AT, math.GT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#2636. MSC 57Q05 (General topology of complexes), 55U10. arXiv math.AT, math.GT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The barycentric subdivision of a geometric simplicial complex inserts the barycenter b\_Δ = (p<sub>0</sub> + ⋯ + p<sub>k</sub>)/(k+1) of every simplex Δ and forms new simplices from strictly nested chains of faces.
 
@@ -597,7 +597,7 @@
 
 **Remember:** Defining χ as the alternating sum of CW cell counts makes union and quotient formulas immediate cell counts.
 
-*True by definition.* Rank \#5978. MSC 57Q05 (General topology of complexes), 55N10. arXiv math.AT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#525. MSC 57Q05 (General topology of complexes), 55N10. arXiv math.AT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Euler characteristic χ of a finite CW complex is the alternating sum of its numbers of cells in each dimension. A subcomplex is a union of cells that contains the boundary of each of its cells.
 
@@ -613,7 +613,7 @@
 
 **Remember:** Deleting a free face together with its unique maximal coface yields a deformation retraction defining elementary collapses.
 
-*True by definition.* Rank \#6014. MSC 57Q05 (General topology of complexes), 55P10. arXiv math.GT, math.AT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#5960. MSC 57Q05 (General topology of complexes), 55P10. arXiv math.GT, math.AT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A face τ of a simplicial complex K is a free face if it is properly contained in a unique maximal simplex σ of K; an elementary collapse removes τ and σ (when dim τ = dim σ − 1) from K.
 
@@ -631,7 +631,7 @@
 
 **Remember:** Forbidding any k vertices from lying in a (k−2)-flat makes PL maps generic so every d-complex embeds in ℝ<sup>2d+1</sup>.
 
-*Rules out counterexamples.* Rank \#6757. MSC 57Q65 (General position and transversality), 52B05. arXiv math.GT, math.CO. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#4744. MSC 57Q65 (General position and transversality), 52B05. arXiv math.GT, math.CO. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A set of points in d-dimensional affine space ℝ<sup>d</sup> is in general linear position if for every 2 ≤ k ≤ d + 1, no k points lie in a common (k−2)-dimensional affine subspace.
 
@@ -649,7 +649,7 @@
 
 **Remember:** Taking a simplex's closed star and boundary link builds canonical regular neighborhoods and tests local manifold structure.
 
-*True by definition.* Rank \#7871. MSC 57Q40 (Regular neighborhoods in PL-topology), 57Q05. arXiv math.GT, math.CO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#583. MSC 57Q40 (Regular neighborhoods in PL-topology), 57Q05. arXiv math.GT, math.CO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In a simplicial complex K, the star st(S) of a subcomplex S consists of all simplices having a face in S, its closed star St(S) is the closure of st(S), and its link Lk(S) = Cl(st(S)) \\ st(Cl(S)) is the boundary of the closed star.
 
@@ -667,7 +667,7 @@
 
 **Remember:** Requiring images of every simplex's vertices to span a target simplex turns maps between complexes into finite vertex tables.
 
-*True by definition.* Rank \#7895. MSC 57Q55 (Approximations in PL-topology), 57Q05. arXiv math.AT, math.GT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#3881. MSC 57Q55 (Approximations in PL-topology), 57Q05. arXiv math.AT, math.GT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A simplicial map f : K → L between simplicial complexes is a function on vertices such that whenever {v<sub>0</sub>, …, v<sub>k</sub>} spans a simplex of K, {f(v<sub>0</sub>), …, f(v<sub>k</sub>)} spans a simplex of L, extended linearly on each simplex.
 
@@ -685,7 +685,7 @@
 
 **Remember:** Gluing X × \[0,1\] to Y along f replaces any map f : X → Y with a cofibration X ↪︎ M<sub>f</sub> deformation-retracting onto Y.
 
-*True by definition.* Rank \#8971. MSC 57Q40 (Regular neighborhoods in PL-topology), 55P05, 54B17. arXiv math.AT, math.GT. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#2165. MSC 57Q40 (Regular neighborhoods in PL-topology), 55P05, 54B17. arXiv math.AT, math.GT. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The mapping cylinder M<sub>f</sub> = ((\[0, 1\] × X) ⊔ Y) / ((0, x) \~ f(x)) glues one end of the cylinder X × \[0, 1\] to Y via f, embedding X as {1} × X and Y as the base.
 
@@ -703,7 +703,7 @@
 
 **Remember:** Subdividing until vertex stars map into target stars lets any continuous map deform linearly to a simplicial map.
 
-*True by definition.* Rank \#9819. MSC 57Q55 (Approximations in PL-topology), 55U10. arXiv math.AT, math.GT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#7283. MSC 57Q55 (Approximations in PL-topology), 55U10. arXiv math.AT, math.GT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A simplicial map g : K → L between simplicial complexes is a simplicial approximation to a continuous map f : \|K\| → \|L\| if for every vertex v of K, f maps the open star st(v) into the open star st(g(v)).
 
@@ -721,7 +721,7 @@
 
 **Remember:** Quotienting closed smooth forms by exact ones turns integration over cycles into an isomorphism with real cohomology.
 
-*Makes the theorem clean to state or prove.* Rank \#603. MSC 57R19 (Algebraic topology on manifolds and differential topology), 58A12. arXiv math.DG, math.AT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#29. MSC 57R19 (Algebraic topology on manifolds and differential topology), 58A12. arXiv math.DG, math.AT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The k-th de Rham cohomology group H<sup>k</sup><sub>dR</sub>(M) of a smooth manifold M is the quotient of closed differential k-forms (dω = 0) by exact k-forms (ω = dη).
 
@@ -739,7 +739,7 @@
 
 **Remember:** Locally finite nonnegative smooth functions summing to 1 patch local metrics, forms, and integrals globally.
 
-*True by definition.* Rank \#748. MSC 57R12 (Smooth approximations in differential topology), 57R10, 26B15. arXiv math.DG, math.GT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#174. MSC 57R12 (Smooth approximations in differential topology), 57R10, 26B15. arXiv math.DG, math.GT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A smooth partition of unity subordinate to an open cover {U\_α} of a manifold M is a locally finite family of smooth functions ρ\_α : M → \[0, 1\] with supp(ρ\_α) ⊂ U\_α and ∑\_α ρ\_α(x) = 1 everywhere.
 
@@ -757,7 +757,7 @@
 
 **Remember:** A regular value has surjective derivative at every preimage, ruling out crossings so fibers are smooth slices.
 
-*Rules out counterexamples.* Rank \#914. MSC 57R35 (Differentiable mappings in differential topology), 58A05, 58C25. arXiv math.DG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#40. MSC 57R35 (Differentiable mappings in differential topology), 58A05, 58C25. arXiv math.DG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A target point of a smooth map is a regular value if the derivative is onto the target tangent space at every preimage.
 
@@ -777,7 +777,7 @@
 
 **Remember:** Summing ±1 signs over a regular value's preimages defines degree, proving Brouwer's fixed-point theorem in lines.
 
-*True by definition.* Rank \#1101. MSC 57R19 (Algebraic topology on manifolds and differential topology), 55M25, 58C30. arXiv math.GT, math.AT. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#729. MSC 57R19 (Algebraic topology on manifolds and differential topology), 55M25, 58C30. arXiv math.GT, math.AT. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a smooth map f : M → N between compact oriented manifolds of equal dimension, the Brouwer degree deg(f) is the sum of ±1 signs of det(df<sub>x</sub>) over all preimages x ∈ f⁻¹(y) of any regular value y ∈ N.
 
@@ -795,7 +795,7 @@
 
 **Remember:** Requiring tangent spaces to span the ambient space at intersections makes the overlap a clean submanifold.
 
-*Rules out counterexamples.* Rank \#1116. MSC 57R35 (Differentiable mappings in differential topology), 57R40, 57N75. arXiv math.DG, math.GT. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#1847. MSC 57R35 (Differentiable mappings in differential topology), 57R40, 57N75. arXiv math.DG, math.GT. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Two embedded submanifolds meet transversely if, at every common point, their tangent spaces together span the ambient tangent space.
 
@@ -813,7 +813,7 @@
 
 **Remember:** Requiring Lie brackets of sections in a subbundle D ⊂ TM to stay inside D is the exact condition for integral submanifolds.
 
-*True by definition.* Rank \#1515. MSC 57R25 (Vector fields, frame fields in differential topology), 57R30. arXiv math.DG, math.GT. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#587. MSC 57R25 (Vector fields, frame fields in differential topology), 57R30. arXiv math.DG, math.GT. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A smooth k-dimensional distribution D ⊂ TM is involutive if the Lie bracket \[X, Y\] of any two smooth vector fields taking values in D again takes values in D.
 
@@ -831,7 +831,7 @@
 
 **Remember:** Approximating continuous maps by smooth ones inside a tubular neighborhood shows continuous and smooth homotopy agree.
 
-*Makes the theorem clean to state or prove.* Rank \#3517. MSC 57R12 (Smooth approximations in differential topology), 57R35. arXiv math.GT, math.DG. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#2679. MSC 57R12 (Smooth approximations in differential topology), 57R35. arXiv math.GT, math.DG. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A smooth approximation of a continuous map f: M → N between smooth manifolds is a smooth map g: M → N uniformly close to f in a metric on N (or in the Whitney C⁰ topology) and homotopic to f.
 
@@ -849,7 +849,7 @@
 
 **Remember:** Calling missed target points regular makes regular values dense everywhere, even when source dimension is smaller.
 
-*Makes the theorem clean to state or prove.* Rank \#3549. MSC 57R35 (Differentiable mappings in differential topology), 58K05. arXiv math.DG. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#391. MSC 57R35 (Differentiable mappings in differential topology), 58K05. arXiv math.DG. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A value of a smooth map is regular if the derivative is onto at every preimage. A point that the map misses has no preimages, so it is regular.
 
@@ -870,7 +870,7 @@
 
 **Remember:** Embedding ∂M × \[0, 1) smoothly along an inward vector field turns boundary gluing into matching standard coordinates.
 
-*Makes the theorem clean to state or prove.* Rank \#5239. MSC 57R10 (Smoothing in differential topology), 57R40. arXiv math.GT, math.DG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#3471. MSC 57R10 (Smoothing in differential topology), 57R40. arXiv math.GT, math.DG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A collar neighborhood of the boundary ∂M of a smooth manifold M is a smooth embedding of ∂M × \[0, 1) onto an open neighborhood of ∂M in M sending (x, 0) to x.
 
@@ -888,7 +888,7 @@
 
 **Remember:** Identifying a neighborhood of S ⊂ M with its normal bundle gives a deformation retraction and linearizes crossings.
 
-*True by definition.* Rank \#6053. MSC 57R40 (Embeddings in differential topology), 57N40. arXiv math.GT, math.DG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#2822. MSC 57R40 (Embeddings in differential topology), 57N40. arXiv math.GT, math.DG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A tubular neighborhood of a smooth submanifold S ⊂ M is a diffeomorphism from the normal bundle N(S) onto an open neighborhood U of S in M that sends the zero section to S.
 
@@ -906,7 +906,7 @@
 
 **Remember:** An embedded submanifold flattens in ambient charts to a coordinate slice, making smooth restrictions immediate.
 
-*True by definition.* Rank \#6789. MSC 57R40 (Embeddings in differential topology), 58A05. arXiv math.DG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#3763. MSC 57R40 (Embeddings in differential topology), 58A05. arXiv math.DG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** An embedded submanifold is a subset that, in suitable ambient coordinates near each of its points, becomes a slice where the extra coordinates are zero.
 
@@ -922,7 +922,7 @@
 
 **Remember:** Defining \[X, Y\] as the initial rate of Y pulled back along X's flow makes \[X, Y\] = 0 mean commuting flows.
 
-*True by definition.* Rank \#6818. MSC 57R25 (Vector fields, frame fields in differential topology), 58A05. arXiv math.DG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#6086. MSC 57R25 (Vector fields, frame fields in differential topology), 58A05. arXiv math.DG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Lie bracket \[X, Y\] is the rate of change at time zero of Y pulled back along the flow of X. So \[X, Y\] = 0 says that the flow of X does not change Y at its first instant.
 
@@ -938,7 +938,7 @@
 
 **Remember:** Vanishing outside a compact set traps trajectories in a bounded region, making the flow exist for all real time.
 
-*Rules out counterexamples.* Rank \#7932. MSC 57R25 (Vector fields, frame fields in differential topology), 58A05. arXiv math.DG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#188. MSC 57R25 (Vector fields, frame fields in differential topology), 58A05. arXiv math.DG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A vector field has compact support if it vanishes outside some compact set. The field is complete if the solution through every point exists for all real times.
 
@@ -954,7 +954,7 @@
 
 **Remember:** At a critical point df = 0 kills the second-derivative chain-rule term, making the Hessian coordinate-independent.
 
-*Rules out counterexamples.* Rank \#9852. MSC 57R70 (Critical points and critical submanifolds in differential topology), 58A05. arXiv math.DG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#1500. MSC 57R70 (Critical points and critical submanifolds in differential topology), 58A05. arXiv math.DG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A critical point of a smooth real function is a point where its first derivative vanishes. The Hessian of the function in given coordinates is the matrix of its second partial derivatives.
 
@@ -970,7 +970,7 @@
 
 **Remember:** Defining the normal bundle of X in Y as TY\|<sub>X</sub> / TX avoids metrics and yields exact sequences by linear algebra.
 
-*True by definition. Confidence: medium.* Rank \#11923. MSC 57R40 (Embeddings in differential topology), 57R22. arXiv math.DG, math.GT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition. Confidence: medium.* Rank \#1877. MSC 57R40 (Embeddings in differential topology), 57R22. arXiv math.DG, math.GT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The normal bundle of a submanifold X in Y is the quotient of TY restricted to X by TX. At each point, its fibre is the tangent vectors of Y modulo those tangent to X.
 
@@ -986,7 +986,7 @@
 
 **Remember:** Defining turning number as unit-tangent degree makes invariance through plane immersions immediate by homotopy.
 
-*True by definition.* Rank \#11949. MSC 57R42 (Immersions in differential topology), 55M25, 53A04. arXiv math.GT, math.DG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8207. MSC 57R42 (Immersions in differential topology), 55M25, 53A04. arXiv math.GT, math.DG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A smooth immersion γ: S¹ → ℝ² is a closed plane curve with nonzero velocity everywhere. Its turning number is the degree of the unit tangent map γ′/‖γ′‖: S¹ → S¹.
 
@@ -1002,7 +1002,7 @@
 
 **Remember:** Requiring compact sets to meet only finitely many translates makes free discrete quotients covering maps.
 
-*Rules out counterexamples.* Rank \#1936. MSC 57S30 (Discontinuous groups of transformations), 57M10, 22F05. arXiv math.GT. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#1388. MSC 57S30 (Discontinuous groups of transformations), 57M10, 22F05. arXiv math.GT. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An action of a discrete group Γ on a locally compact Hausdorff space X is properly discontinuous if for every compact subset K ⊂ X, the set {γ ∈ Γ : γK ∩ K ≠ ∅} is finite.
 
@@ -1020,7 +1020,7 @@
 
 **Remember:** Sending gG<sub>x</sub> ↦ g·x identifies every transitive Lie group orbit with the coset manifold G/G<sub>x</sub>.
 
-*True by definition.* Rank \#2806. MSC 57S20 (Noncompact Lie groups of transformations), 22F30. arXiv math.DG, math.GR. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#2520. MSC 57S20 (Noncompact Lie groups of transformations), 22F30. arXiv math.DG, math.GR. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Given a smooth action of a Lie group G on M and a point x ∈ M, the orbit G·x is the set of images of x, and the stabilizer G<sub>x</sub> is the closed Lie subgroup of elements fixing x.
 
@@ -1038,7 +1038,7 @@
 
 **Remember:** Subbasic sets sending compact sets into open sets make composition and inversion continuous on manifold homeomorphism groups.
 
-*Makes the theorem clean to state or prove.* Rank \#7966. MSC 57S05 (Topological properties of groups of homeomorphisms or diffeomorphisms), 54C35. arXiv math.GN, math.GT. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#2030. MSC 57S05 (Topological properties of groups of homeomorphisms or diffeomorphisms), 54C35. arXiv math.GN, math.GT. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The compact-open topology on the space C(X, Y) of continuous maps is generated by subbasic open sets M(K, U) = {f : f(K) ⊂ U} for compact K ⊂ X and open U ⊂ Y.
 
@@ -1056,7 +1056,7 @@
 
 **Remember:** Two unital operations where one distributes over the other automatically coincide and commute, making π<sub>n</sub> (n ≥ 2) abelian.
 
-*True by definition.* Rank \#2467. MSC 57T25 (Homology and cohomology of H-spaces), 55Q05. arXiv math.AT, math.CT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2734. MSC 57T25 (Homology and cohomology of H-spaces), 55Q05. arXiv math.AT, math.CT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Two unital binary operations ∗ and ∘ on a set (or homotopy category) satisfy the interchange law if (a ∗ b) ∘ (c ∗ d) = (a ∘ c) ∗ (b ∘ d) for all elements.
 
@@ -1074,7 +1074,7 @@
 
 **Remember:** Encoding linkage constraints as a smooth submanifold turns robot motion planning into path topology.
 
-*Makes the theorem clean to state or prove.* Rank \#5271. MSC 57Z20 (Relations of manifolds and cell complexes with engineering), 70B15. arXiv cs.RO, math.GT. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#1479. MSC 57Z20 (Relations of manifolds and cell complexes with engineering), 70B15. arXiv cs.RO, math.GT. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The configuration space of a mechanical linkage or robot is the set of all generalized coordinate tuples satisfying its geometric joint and collision constraints, typically forming a smooth manifold (or algebraic variety).
 
@@ -1092,7 +1092,7 @@
 
 **Remember:** Defining molecular chirality by failure of ambient isotopy to mirror images proves Möbius ladders chiral without centers.
 
-*True by definition.* Rank \#11181. MSC 57Z15 (Relations of manifolds and cell complexes with chemistry), 57K10. arXiv math.GT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4924. MSC 57Z15 (Relations of manifolds and cell complexes with chemistry), 57K10. arXiv math.GT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A spatial molecular graph embedded in ℝ³ is topologically chiral if it cannot be deformed by an orientation-preserving ambient isotopy of ℝ³ onto its mirror image, regardless of flexible bond rotations.
 
@@ -1110,7 +1110,7 @@
 
 **Remember:** Modeling interlocked macrocycles as nontrivial links explains permanent mechanical bonding with zero covalent cross-links.
 
-*True by definition.* Rank \#11586. MSC 57Z15 (Relations of manifolds and cell complexes with chemistry), 57K10. arXiv math.GT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#6131. MSC 57Z15 (Relations of manifolds and cell complexes with chemistry), 57K10. arXiv math.GT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A catenane is a supramolecular architecture of two or more cyclic polymers embedded in ℝ³ as a nontrivial topological link, so the component rings cannot be separated without breaking a covalent bond.
 
@@ -1128,7 +1128,7 @@
 
 **Remember:** Relaxing smoothness lets Freedman classify simply connected topological 4-manifolds by unimodular cup forms.
 
-*Makes the theorem clean to state or prove.* Rank \#1667. MSC 57K40 (General topology of 4-manifolds), 57K41. arXiv math.GT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#1760. MSC 57K40 (General topology of 4-manifolds), 57K41. arXiv math.GT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The intersection form of a closed oriented topological 4-manifold M pairs two integral degree-two classes, modulo torsion, by evaluating their cup product on \[M\]. Here M need only be a topological manifold, not a smooth one. A symmetric integer form is unimodular if its matrix has determinant ±1.
 
@@ -1147,7 +1147,7 @@
 
 **Remember:** Mod(S) quotients orientation-preserving surface homeomorphisms by isotopy, giving a symplectic map to Sp<sub>2g</sub>(ℤ).
 
-*True by definition.* Rank \#3740. MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)). arXiv math.GT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#4196. MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)). arXiv math.GT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The mapping class group of a closed connected oriented surface S is the group of orientation-preserving homeomorphisms of S up to isotopy. An isotopy is a continuous deformation through homeomorphisms.
 
@@ -1163,7 +1163,7 @@
 
 **Remember:** Gluing two genus-g handlebodies along their boundary builds every closed 3-manifold, uniquely up to stabilization.
 
-*Makes the theorem clean to state or prove.* Rank \#3765. MSC 57K30 (General topology of 3-manifolds), 57K20. arXiv math.GT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#6015. MSC 57K30 (General topology of 3-manifolds), 57K20. arXiv math.GT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A genus-g Heegaard splitting decomposes a closed orientable 3-manifold M into two genus-g handlebodies V and W glued along their common boundary surface Σ<sub>g</sub> by a homeomorphism φ ∈ Mod(Σ<sub>g</sub>).
 
@@ -1181,7 +1181,7 @@
 
 **Remember:** Presenting H₁ of the knot complement's infinite cyclic cover over ℤ\[t, t⁻¹\] makes Δ<sub>K</sub>(t) an automatic invariant.
 
-*True by definition.* Rank \#4598. MSC 57K14 (Knot polynomials), 57M10. arXiv math.GT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#5286. MSC 57K14 (Knot polynomials), 57M10. arXiv math.GT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Let X be the infinite cyclic cover of an oriented knot’s complement, and let t be the deck translation given by a positive meridian. The Alexander module is H₁(X; ℤ), viewed as a module over ℤ\[t, t⁻¹\]. The Alexander polynomial is the determinant of a square matrix over ℤ\[t, t⁻¹\] that presents this module.
 
@@ -1199,7 +1199,7 @@
 
 **Remember:** Dehn twists generate Mod(Σ) on thin bands, turning every closed orientable 3-manifold into ±1 link surgery.
 
-*True by definition.* Rank \#4630. MSC 57K30 (General topology of 3-manifolds), 57K20, 57R65. arXiv math.GT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#4633. MSC 57K30 (General topology of 3-manifolds), 57K20, 57R65. arXiv math.GT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A Dehn twist about a simple closed curve c on a surface is the homeomorphism that cuts the surface along c, turns one side by a full rotation and glues it back. It is the identity outside a thin band around c.
 
@@ -1217,7 +1217,7 @@
 
 **Remember:** Excluding S³ from prime summands makes every closed oriented 3-manifold factor uniquely into prime pieces.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#7032. MSC 57K30 (General topology of 3-manifolds). arXiv math.GT. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples. Confidence: medium.* Rank \#7891. MSC 57K30 (General topology of 3-manifolds). arXiv math.GT. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A closed connected oriented 3-manifold is prime if it is not S³ and each connected sum that equals it has S³ as a summand. S³ is the unit for connected sum, as 1 is for multiplying whole numbers.
 
@@ -1238,7 +1238,7 @@
 
 **Remember:** Normalizing a singular polynomial f/\|f\| on a small sphere fibers the complement of its higher-dimensional link over S¹.
 
-*True by definition.* Rank \#7069. MSC 57K45 (Higher-dimensional knots and links), 32S55. arXiv math.GT, math.AG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8684. MSC 57K45 (Higher-dimensional knots and links), 32S55. arXiv math.GT, math.AG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a non-constant complex polynomial f(z<sub>0</sub>, …, z<sub>n</sub>) with an isolated singularity at the origin and link K = V(f) ∩ S\_ε<sup>2n+1</sup>, the Milnor map sends x ∈ S\_ε<sup>2n+1</sup> \\ K to f(x)/\|f(x)\| ∈ S¹.
 
@@ -1256,7 +1256,7 @@
 
 **Remember:** Forbidding compressing disks makes two-sided surfaces π₁-injective and lets Haken 3-manifolds cut down to balls.
 
-*Rules out counterexamples.* Rank \#9178. MSC 57K30 (General topology of 3-manifolds). arXiv math.GT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#10234. MSC 57K30 (General topology of 3-manifolds). arXiv math.GT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A compressing disk for a surface S is an embedded disk that meets S only in its boundary, which bounds no disk in S. A closed connected locally flat surface S other than a sphere, in the interior of a 3-manifold, is incompressible if it has no compressing disk. It is two-sided if a neighborhood of S is S × (−1,1) with S as the middle slice.
 
@@ -1272,7 +1272,7 @@
 
 **Remember:** Completeness with curvature −1 makes ℍ³ the universal cover, so every hyperbolic 3-manifold is aspherical.
 
-*True by definition.* Rank \#9213. MSC 57K32 (Hyperbolic 3-manifolds), 57M50. arXiv math.GT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#5903. MSC 57K32 (Hyperbolic 3-manifolds), 57M50. arXiv math.GT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A complete hyperbolic 3-manifold is hyperbolic 3-space ℍ³ modulo a discrete group of isometries that acts freely. Freely means that no element other than the identity fixes a point. Equivalently, it is a complete Riemannian 3-manifold of constant curvature −1.
 
@@ -1288,7 +1288,7 @@
 
 **Remember:** Forbidding overtwisted disks separates Bennequin-obeying tight contact structures from homotopic overtwisted ones.
 
-*Rules out counterexamples.* Rank \#9246. MSC 57K33 (Contact structures in 3 dimensions), 57K10. arXiv math.GT, math.SG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#10984. MSC 57K33 (Contact structures in 3 dimensions), 57K10. arXiv math.GT, math.SG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A contact structure on a 3-manifold is tight when it contains no overtwisted disk. An overtwisted disk is an embedded disk whose boundary is tangent to the contact planes. Along that boundary the planes do not twist relative to the disk.
 
@@ -1306,7 +1306,7 @@
 
 **Remember:** Foliating a 3-manifold into circles modeled on fibered solid tori views it as an S¹-bundle over a 2-orbifold.
 
-*True by definition.* Rank \#10024. MSC 57K35 (Other geometric structures on 3-manifolds), 57K30. arXiv math.GT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#10235. MSC 57K35 (Other geometric structures on 3-manifolds), 57K30. arXiv math.GT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Seifert fibered space is a 3-manifold partitioned into disjoint circles such that every circle has a fibered solid-torus neighborhood formed by rotating a disk by 2πq/p before gluing its ends.
 
@@ -1324,7 +1324,7 @@
 
 **Remember:** Minimizing ∑ max(0, −χ(C)) over components representing a class in H₂(M) gives a seminorm governing fibrations.
 
-*Rules out counterexamples.* Rank \#10723. MSC 57K31 (Invariants of 3-manifolds (including skein modules, character varieties)), 57K30. arXiv math.GT. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#10503. MSC 57K31 (Invariants of 3-manifolds (including skein modules, character varieties)), 57K30. arXiv math.GT. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Let M be a compact oriented 3-manifold. The complexity of a closed embedded oriented surface is the sum of max(0, −χ(C)) over its components C, so spheres count zero. The Thurston norm of a class in H₂(M; ℤ) is the least complexity of a surface that represents it.
 
@@ -1344,7 +1344,7 @@
 
 **Remember:** Linking H₁(F) basis loops with positive push-offs computes Δ<sub>K</sub>(t) = det(V − tVᵀ) and knot signature directly.
 
-*Makes the theorem clean to state or prove.* Rank \#11315. MSC 57K10 (Knot theory), 57K14. arXiv math.GT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#9683. MSC 57K10 (Knot theory), 57K14. arXiv math.GT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Seifert surface for a tame oriented link in S³ is a compact connected oriented surface embedded in S³ whose oriented boundary is the link. Being oriented, it has a positive side, so each loop on it can be pushed off to that side. For basis loops of its first homology, the Seifert matrix entry Vᵢⱼ is the linking number of loop i with the pushed-off loop j.
 
@@ -1362,7 +1362,7 @@
 
 **Remember:** Quotienting open books by positive stabilization puts them in bijection with contact 3-manifolds up to isotopy.
 
-*Makes the theorem clean to state or prove.* Rank \#11334. MSC 57K33 (Contact structures in 3 dimensions), 57K30. arXiv math.GT, math.SG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#10632. MSC 57K33 (Contact structures in 3 dimensions), 57K30. arXiv math.GT, math.SG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** An open book is a link, the binding, whose complement fibers over the circle by surfaces, the pages, bounded by the binding. It supports a contact structure when some contact form for the structure is positive on the binding and has positive differential on each page. A positive stabilization adds a 1-handle to the page and a right-handed Dehn twist to the return map along a curve crossing the handle once.
 
@@ -1380,7 +1380,7 @@
 
 **Remember:** Requiring a 4-ball slice disk to have no interior radial maxima characterizes ribbon knots and immediately makes them slice.
 
-*True by definition.* Rank \#11718. MSC 57K45 (Higher-dimensional knots and links), 57K10. arXiv math.GT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#11073. MSC 57K45 (Higher-dimensional knots and links), 57K10. arXiv math.GT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A knot in S³ = ∂D⁴ is a ribbon knot if it bounds an immersed disk in S³ with only ribbon (slit) self-intersections, or equivalently a smoothly embedded disk M ⊂ D⁴ on which the radial function r² has no interior local maxima.
 
@@ -1398,7 +1398,7 @@
 
 **Remember:** Quotienting S³ by the perfect binary icosahedral group kills H₁ while keeping π₁ = 2I, separating homology from S³.
 
-*True by definition.* Rank \#12068. MSC 57K30 (General topology of 3-manifolds), 57M10. arXiv math.GT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#11322. MSC 57K30 (General topology of 3-manifolds), 57M10. arXiv math.GT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** View the 3-sphere as the group of unit quaternions, which maps two-to-one onto the rotations of 3-space. The binary icosahedral group is the set of 120 unit quaternions that map to the 60 rotations of an icosahedron. The Poincaré sphere is the quotient of the 3-sphere by left multiplication by this group.
 
@@ -1414,7 +1414,7 @@
 
 **Remember:** Blow-ups and handle slides on framed links completely capture when two surgeries give homeomorphic 3-manifolds.
 
-*Makes the theorem clean to state or prove.* Rank \#12264. MSC 57K40 (General topology of 4-manifolds), 57K30. arXiv math.GT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#11441. MSC 57K40 (General topology of 4-manifolds), 57K30. arXiv math.GT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A framed link in S³ specifies 2-handle attachments to B⁴ (and Dehn surgery on its boundary S³); Kirby's two moves are blowing up/down an unlinked ±1-framed unknot and sliding one component over another.
 
@@ -1432,7 +1432,7 @@
 
 **Remember:** Modeling critical points by z₁² + z₂² turns Lefschetz fibrations into positive Dehn-twist factorizations.
 
-*Makes the theorem clean to state or prove.* Rank \#12424. MSC 57K43 (Symplectic structures in 4 dimensions), 14D05, 57K20. arXiv math.GT, math.SG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#11358. MSC 57K43 (Symplectic structures in 4 dimensions), 14D05, 57K20. arXiv math.GT, math.SG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Lefschetz fibration maps a 4-manifold onto a surface. Near each critical point it is (z₁, z₂) ↦ z₁² + z₂² in complex charts that preserve orientation. The vanishing cycle is the circle in a nearby fiber that shrinks to the critical point.
 
@@ -1452,7 +1452,7 @@
 
 **Remember:** Linking a Legendrian knot with its vertical contact push-off computes tb(K) = w − c/2 straight from its front.
 
-*True by definition. Confidence: medium.* Rank \#12804. MSC 57K33 (Contact structures in 3 dimensions), 57K10. arXiv math.SG, math.GT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition. Confidence: medium.* Rank \#12448. MSC 57K33 (Contact structures in 3 dimensions), 57K10. arXiv math.SG, math.GT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A Legendrian knot K is tangent to the contact planes everywhere. Its Thurston–Bennequin number tb(K) is its linking number with a copy pushed slightly off those planes. In standard R³ the z direction leaves the contact planes, and pushing along it moves the front, the projection to the (x, z)-plane, straight up.
 
@@ -1468,7 +1468,7 @@
 
 **Remember:** Cutting along canonical spheres and incompressible tori splits every closed 3-manifold into pieces with Thurston geometries.
 
-*Makes the theorem clean to state or prove.* Rank \#1248. MSC 57M50 (General geometric structures on low-dimensional manifolds), 57K30. arXiv math.GT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#2304. MSC 57M50 (General geometric structures on low-dimensional manifolds), 57K30. arXiv math.GT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Thurston geometric structure on a 3-manifold is a complete locally homogeneous metric modeled on one of eight maximal 3-dimensional geometries (S³, ℝ³, ℍ³, S² × ℝ, ℍ² × ℝ, SL̃(2, ℝ), Nil, Sol).
 
@@ -1486,7 +1486,7 @@
 
 **Remember:** Encoding vertex and edge stabilizers in a graph of groups equates acting on a tree with amalgamated products and HNN splits.
 
-*True by definition.* Rank \#3798. MSC 57M07 (Topological methods in group theory), 20E08. arXiv math.GR, math.GT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5673. MSC 57M07 (Topological methods in group theory), 20E08. arXiv math.GR, math.GT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A graph of groups assigns a vertex group to each vertex and an edge group with monomorphisms into its endpoint vertex groups to each edge of a connected graph, defining a topological fundamental group of the graph of groups.
 
@@ -1504,7 +1504,7 @@
 
 **Remember:** Keeping all self-intersections strictly inside a PL disk's interior guarantees an embedded disk with the same boundary.
 
-*Rules out counterexamples.* Rank \#4659. MSC 57M05 (Fundamental group, presentations, free differential calculus), 57K30. arXiv math.GT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#6763. MSC 57M05 (Fundamental group, presentations, free differential calculus), 57K30. arXiv math.GT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A piecewise-linear map f : D² → M into a 3-manifold has interior-only singularities if no point of ∂D² shares its image with any other point of D².
 
@@ -1522,7 +1522,7 @@
 
 **Remember:** A finite-dimensional K(G, 1) passes to finite-dimensional covers for subgroups, ruling out cyclic torsion.
 
-*True by definition.* Rank \#8163. MSC 57M07 (Topological methods in group theory), 55P20, 20J06. arXiv math.GR, math.AT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#10303. MSC 57M07 (Topological methods in group theory), 55P20, 20J06. arXiv math.GR, math.AT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The geometric dimension of a group G is the least dimension of a classifying space K(G,1): a connected CW complex with fundamental group G and contractible universal cover. It is infinite if no classifying space of G has finite dimension.
 
@@ -1540,7 +1540,7 @@
 
 **Remember:** Lifting loops to fiber permutations matches n-sheeted coverings to conjugacy classes of homomorphisms π₁(X) → S<sub>n</sub>.
 
-*True by definition.* Rank \#9276. MSC 57M10 (Covering spaces and low-dimensional topology), 55R15. arXiv math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#6940. MSC 57M10 (Covering spaces and low-dimensional topology), 55R15. arXiv math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A covering map p : E → X is a continuous map such that each point of X has an open neighbourhood whose preimage is a union of disjoint open sets, each mapped homeomorphically onto it. Paths in X lift uniquely from a given starting point. For e over x₀ and a loop f at x₀, let e·\[f\] be the end of the lift of f that starts at e. It depends only on the class \[f\] in the fundamental group π₁(X, x₀) of loops up to deformation. This right action of π₁(X, x₀) on the fibre p⁻¹(x₀) is the monodromy action.
 
@@ -1558,7 +1558,7 @@
 
 **Remember:** Bounding minimal diagram area by word length makes the word problem solvable iff the Dehn function is recursive.
 
-*Makes the theorem clean to state or prove.* Rank \#9311. MSC 57M07 (Topological methods in group theory), 20F65. arXiv math.GR, math.GT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#9115. MSC 57M07 (Topological methods in group theory), 20F65. arXiv math.GR, math.GT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Dehn function of a finite group presentation maps n to the maximum number of defining relators (2-cells in a van Kampen diagram) needed to deduce w = 1 over all trivial words w of length at most n.
 
@@ -1576,7 +1576,7 @@
 
 **Remember:** Embedding a bipartite graph with disk faces on an oriented surface gives a combinatorial bijection with Belyi curves over Q̄.
 
-*True by definition.* Rank \#10751. MSC 57M15 (Relations of low-dimensional topology with graph theory), 14H57. arXiv math.GT, math.AG. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#7332. MSC 57M15 (Relations of low-dimensional topology with graph theory), 14H57. arXiv math.GT, math.AG. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A dessin d'enfant is a connected bipartite graph embedded in a closed oriented surface so that every complementary face is a topological disk, determined combinatorially by its cyclic vertex rotation system.
 
@@ -1594,7 +1594,7 @@
 
 **Remember:** Requiring every cycle to bound a disjoint disk makes linkless 3D embeddability minor-closed with the seven Petersen minors.
 
-*Makes the theorem clean to state or prove.* Rank \#11366. MSC 57M15 (Relations of low-dimensional topology with graph theory), 05C10. arXiv math.GT, math.CO. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#9196. MSC 57M15 (Relations of low-dimensional topology with graph theory), 05C10. arXiv math.GT, math.CO. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A linkless embedding of a graph in ℝ³ places its cycles so no two are topologically linked; a flat embedding requires every cycle to bound an embedded disk whose interior misses the graph.
 
@@ -1612,7 +1612,7 @@
 
 **Remember:** Letting sheets pinch along a codimension-2 branch locus gives Riemann–Hurwitz and 3-fold covers of S³.
 
-*True by definition.* Rank \#12082. MSC 57M12 (Low-dimensional topology of special (e.g., branched) coverings), 57K30. arXiv math.GT. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#9871. MSC 57M12 (Low-dimensional topology of special (e.g., branched) coverings), 57K30. arXiv math.GT. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A branched covering f : M → N is a finite-to-one continuous surjection that restricts to an ordinary covering map outside a nowhere-dense codimension-2 branch locus B ⊂ N, locally modeled on z ↦ z<sup>k</sup>.
 
@@ -1630,7 +1630,7 @@
 
 **Remember:** Continuous choices of generators in H<sub>n</sub>(M, M \\ {p}) orient topological manifolds without charts (mod 2 always).
 
-*Makes the theorem clean to state or prove.* Rank \#1686. MSC 57N65 (Algebraic topology of manifolds), 55N25, 55M05. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#686. MSC 57N65 (Algebraic topology of manifolds), 55N25, 55M05. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A local orientation at a point p of an n-manifold M without boundary is a generator of Hₙ(M, M ∖ p; ℤ) ≅ ℤ. The orientation cover is the space of all local orientations, a two-sheeted cover of M. An orientation of M is a continuous section of this cover.
 
@@ -1648,7 +1648,7 @@
 
 **Remember:** Capping with the relative class \[M, ∂M\] ∈ H<sub>n</sub>(M, ∂M) pairs H<sup>k</sup>(M) with H<sub>n−k</sub>(M, ∂M) on any compact manifold with boundary.
 
-*True by definition.* Rank \#2996. MSC 57N65 (Algebraic topology of manifolds), 55M05. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#5792. MSC 57N65 (Algebraic topology of manifolds), 55M05. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** For a compact orientable n-manifold M with boundary ∂M, the relative fundamental class \[M, ∂M\] ∈ H<sub>n</sub>(M, ∂M; ℤ) restricts to a generator of H<sub>n</sub>(M, M \\ {x}) at every interior point x.
 
@@ -1666,7 +1666,7 @@
 
 **Remember:** Relating H̃<sub>q</sub>(Sⁿ \\ X) ≅ H̃<sup>n−q−1</sup>(X) computes knot-complement homology and proves Jordan–Brouwer in a single line.
 
-*True by definition.* Rank \#3829. MSC 57N65 (Algebraic topology of manifolds), 55M05. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#3015. MSC 57N65 (Algebraic topology of manifolds), 55M05. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** For a nonempty compact locally contractible subspace X ⊂ Sⁿ, Alexander duality compares the reduced homology of the open complement Sⁿ \\ X with the reduced cohomology of X (or Čech cohomology for arbitrary compact X).
 
@@ -1684,7 +1684,7 @@
 
 **Remember:** Zero Riemann curvature lifts the universal cover to ℝⁿ and forces every compact flat manifold to be torus-covered.
 
-*Makes the theorem clean to state or prove.* Rank \#5471. MSC 57N16 (Geometric structures on manifolds of high or arbitrary dimension), 20H15. arXiv math.GT, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#3938. MSC 57N16 (Geometric structures on manifolds of high or arbitrary dimension), 20H15. arXiv math.GT, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A flat manifold is a complete Riemannian manifold whose Riemann curvature tensor vanishes identically, so its universal cover is isometric to Euclidean space ℝⁿ with deck group a Bieberbach (torsion-free crystallographic) group.
 
@@ -1702,7 +1702,7 @@
 
 **Remember:** Attaching thickened disks D<sup>i</sup> × D<sup>m−i</sup> gives manifolds a CW calculus whose slides and cancellations prove h-cobordism.
 
-*True by definition.* Rank \#5503. MSC 57N70 (Cobordism and concordance in topological manifolds), 57R65. arXiv math.GT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#7895. MSC 57N70 (Cobordism and concordance in topological manifolds), 57R65. arXiv math.GT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A handle decomposition of an m-manifold M is a filtration ∅ = M<sub>−1</sub> ⊂ M<sub>0</sub> ⊂ ⋯ ⊂ M<sub>m</sub> = M where each M<sub>i</sub> is formed from M<sub>i−1</sub> by attaching i-handles D<sup>i</sup> × D<sup>m−i</sup> along their attaching region S<sup>i−1</sup> × D<sup>m−i</sup> ⊂ ∂M<sub>i−1</sub>.
 
@@ -1720,7 +1720,7 @@
 
 **Remember:** Requiring a geodesic inversion at every point forces parallel curvature and realizes the manifold as a Lie quotient G/H.
 
-*True by definition.* Rank \#6244. MSC 57N16 (Geometric structures on manifolds of high or arbitrary dimension), 53C35. arXiv math.DG, math.GT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#734. MSC 57N16 (Geometric structures on manifolds of high or arbitrary dimension), 53C35. arXiv math.DG, math.GT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Riemannian symmetric space is a Riemannian manifold in which every point p admits a global isometry fixing p whose differential on T<sub>p</sub> M is minus the identity.
 
@@ -1738,7 +1738,7 @@
 
 **Remember:** Charting on infinite-dimensional Hilbert space trivializes all bundles and makes homotopy equivalences diffeomorphisms.
 
-*Makes the theorem clean to state or prove.* Rank \#7101. MSC 57N20 (Topology of infinite-dimensional manifolds), 58B05. arXiv math.GT, math.DG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#3863. MSC 57N20 (Topology of infinite-dimensional manifolds), 58B05. arXiv math.GT, math.DG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Hilbert manifold is a separable Hausdorff space in which every point has a neighborhood homeomorphic (or smoothly charted) to an infinite-dimensional Hilbert space.
 
@@ -1756,7 +1756,7 @@
 
 **Remember:** Regrouping an infinite shrinking connected sum proves A \# B = Sⁿ forces A = B = Sⁿ in Schoenflies and knot theory.
 
-*Makes the theorem clean to state or prove.* Rank \#7132. MSC 57N50 (S<sup>n-1</sup>⊂ E<sup>n</sup>, Schoenflies problem), 57N45. arXiv math.GT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#9940. MSC 57N50 (S<sup>n-1</sup>⊂ E<sup>n</sup>, Schoenflies problem), 57N45. arXiv math.GT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Eilenberg–Mazur swindle is an associative regrouping of a countable convergent connected sum (A \# B) \# (A \# B) \# ⋯ = A \# (B \# A) \# (B \# A) \# ⋯ converging to a single limit point.
 
@@ -1774,7 +1774,7 @@
 
 **Remember:** Requiring cocycles to vanish outside compact sets makes H<sub>c</sub><sup>k</sup>(M) ≅ H<sub>n−k</sub>(M) hold on every non-compact orientable manifold.
 
-*True by definition.* Rank \#7166. MSC 57N65 (Algebraic topology of manifolds), 55N10. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#5947. MSC 57N65 (Algebraic topology of manifolds), 55N10. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Cohomology with compact support H<sub>c</sub><sup>k</sup>(M) is the direct limit of relative groups H<sup>k</sup>(M, M \\ K) over all compact subsets K ⊂ M (or de Rham cohomology of compactly supported differential forms).
 
@@ -1792,7 +1792,7 @@
 
 **Remember:** The countable product \[0,1\]<sup>ℕ</sup> is a universal compactum homeomorphic to every infinite-dimensional convex compactum in ℓ².
 
-*Makes the theorem clean to state or prove.* Rank \#8185. MSC 57N17 (Topology of topological vector spaces), 54F45. arXiv math.GT, math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#5835. MSC 57N17 (Topology of topological vector spaces), 54F45. arXiv math.GT, math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The Hilbert cube Q is the countable topological product ∏<sub>n≥1</sub> \[0, 1/n\] ⊂ ℓ², homeomorphic to \[0, 1\]<sup>ℕ</sup>.
 
@@ -1810,7 +1810,7 @@
 
 **Remember:** Injectivity on open sets of ℝⁿ forces images to be open, proving topological invariance of dimension and boundary.
 
-*Makes the theorem clean to state or prove.* Rank \#8211. MSC 57N35 (Embeddings and immersions in topological manifolds), 57N65. arXiv math.GT, math.AT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#8105. MSC 57N35 (Embeddings and immersions in topological manifolds), 57N65. arXiv math.GT, math.AT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A continuous injection f : U → ℝⁿ on an open subset U ⊂ ℝⁿ is an injective continuous map without any assumed openness of its image or continuity of its inverse.
 
@@ -1828,7 +1828,7 @@
 
 **Remember:** Local (ℝⁿ, ℝ<sup>n−1</sup>) charts at every point guarantee a global product collar N × \[0,1\] with no smooth bundle needed.
 
-*Rules out counterexamples.* Rank \#8243. MSC 57N40 (Neighborhoods of submanifolds), 57N45. arXiv math.GT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#9962. MSC 57N40 (Neighborhoods of submanifolds), 57N45. arXiv math.GT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An embedded codimension-1 submanifold N ⊂ M is locally flat if every point of N has a neighborhood pair (U, U ∩ N) homeomorphic to (ℝⁿ, ℝ<sup>n−1</sup>) (or (ℝⁿ₊, ℝ<sup>n−1</sup>) on ∂M); it is collared if it has a neighborhood homeomorphic to N × \[0, 1\].
 
@@ -1846,7 +1846,7 @@
 
 **Remember:** Requiring every closed metric embedding to retract a neighborhood guarantees every ANR has the homotopy type of a CW complex.
 
-*Rules out counterexamples.* Rank \#9343. MSC 57N17 (Topology of topological vector spaces), 54C55, 55M15. arXiv math.GT, math.AT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#10812. MSC 57N17 (Topology of topological vector spaces), 54C55, 55M15. arXiv math.GT, math.AT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A metric space X is an absolute neighborhood retract (ANR) if for every closed embedding X ↪︎ Y into a metric space Y, X is a retract of some open neighborhood of X in Y.
 
@@ -1864,7 +1864,7 @@
 
 **Remember:** The signature of the cup form on H<sup>2k</sup>(M; ℝ) vanishes whenever M bounds a compact oriented (4k+1)-manifold.
 
-*True by definition.* Rank \#10052. MSC 57N65 (Algebraic topology of manifolds), 57R75, 55N45. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#10343. MSC 57N65 (Algebraic topology of manifolds), 57R75, 55N45. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Let M be a closed oriented manifold of dimension 4k: compact, without boundary, with a chosen orientation. The orientation gives a fundamental class \[M\] in H₄ₖ(M; ℝ). The cup product gives a bilinear form on H²ᵏ(M; ℝ): the pair (a, b) goes to the value of a ⌣ b on \[M\]. The form is symmetric, because classes of even degree commute. It is nondegenerate by Poincaré duality. In a suitable basis its matrix is diagonal with r entries 1 and s entries −1. The signature is σ(M) = r − s.
 
@@ -1883,7 +1883,7 @@
 
 **Remember:** Restricting atlas transitions to affine maps gives a unique flat torsion-free connection and affine holonomy representation.
 
-*True by definition.* Rank \#10781. MSC 57N16 (Geometric structures on manifolds of high or arbitrary dimension), 53C29. arXiv math.GT, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5570. MSC 57N16 (Geometric structures on manifolds of high or arbitrary dimension), 53C29. arXiv math.GT, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An affine manifold is a manifold equipped with an atlas whose transition maps are affine transformations of ℝⁿ (equivalently, a smooth manifold with a flat, torsion-free linear connection).
 
@@ -1901,7 +1901,7 @@
 
 **Remember:** Flattening a sphere in local charts excludes wild horned spheres and makes it bound two balls in Sⁿ (Brown).
 
-*Rules out counterexamples.* Rank \#11395. MSC 57N45 (Flatness and tameness of topological manifolds), 57N50. arXiv math.GT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#7699. MSC 57N45 (Flatness and tameness of topological manifolds), 57N50. arXiv math.GT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An embedded (n − 1)-sphere in Sⁿ is locally flat if, near each of its points, some chart of Sⁿ makes it a flat coordinate hyperplane.
 
@@ -1921,7 +1921,7 @@
 
 **Remember:** Requiring every (n−1)-simplex to lie in one or two n-simplices preserves orientation and degree despite singularities.
 
-*True by definition.* Rank \#11417. MSC 57N80 (Stratifications in topological manifolds), 57Q05. arXiv math.GT, math.AT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#10968. MSC 57N80 (Stratifications in topological manifolds), 57Q05. arXiv math.GT, math.AT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An n-dimensional pseudomanifold is a pure, strongly connected triangulated space in which every (n−1)-simplex is a face of at most two (and for closed pseudomanifolds, exactly two) n-simplices.
 
@@ -1939,7 +1939,7 @@
 
 **Remember:** Allowing homeomorphisms lets Alexander's coning isotopy shrink any boundary-fixing map of Dⁿ to the identity.
 
-*True by definition.* Rank \#11740. MSC 57N37 (Isotopy and pseudo-isotopy), 57K20, 57S05. arXiv math.GT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#12083. MSC 57N37 (Isotopy and pseudo-isotopy), 57K20, 57S05. arXiv math.GT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The mapping class group of the closed n-dimensional ball D<sup>n</sup> is the group of homeomorphisms of D<sup>n</sup> that fix every boundary point, modulo isotopy, which is a continuous path of such homeomorphisms. The maps need only be continuous with a continuous inverse; the smooth version of the definition uses diffeomorphisms instead.
 
@@ -1957,7 +1957,7 @@
 
 **Remember:** Demanding local (ℝⁿ, ℝ<sup>d</sup>) chart pairs isolates tame topological submanifolds and detects wildness at the cone over a knot.
 
-*Rules out counterexamples.* Rank \#11763. MSC 57N45 (Flatness and tameness of topological manifolds), 57N35. arXiv math.GT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#12265. MSC 57N45 (Flatness and tameness of topological manifolds), 57N35. arXiv math.GT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A d-manifold N ⊂ Mⁿ is locally flat at x ∈ N if some neighborhood U of x in M admits a homeomorphism of pairs (U, U ∩ N) ≅ (ℝⁿ, ℝ<sup>d</sup>) onto the standard subspace inclusion.
 
@@ -1975,7 +1975,7 @@
 
 **Remember:** Locally finite closed-support chains give non-compact oriented submanifolds and homology manifolds fundamental classes.
 
-*True by definition.* Rank \#7199. MSC 57P05 (Local properties of generalized manifolds), 55N35. arXiv math.GT, math.AT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#4844. MSC 57P05 (Local properties of generalized manifolds), 55N35. arXiv math.GT, math.AT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Borel–Moore homology H\_\*<sup>BM</sup>(X) of a locally compact space X is homology with closed supports, formed from locally finite (possibly infinite) chains or via sheaf duality; it agrees with ordinary homology when X is compact.
 
@@ -1993,7 +1993,7 @@
 
 **Remember:** Matching Sⁿ's integral homology with nontrivial π₁ gives links whose suspensions are non-manifold homology manifolds.
 
-*Rules out counterexamples.* Rank \#9380. MSC 57P05 (Local properties of generalized manifolds), 57K30. arXiv math.GT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#9444. MSC 57P05 (Local properties of generalized manifolds), 57K30. arXiv math.GT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** An integral homology n-sphere is a closed n-manifold X with H<sub>0</sub>(X; ℤ) ≅ H<sub>n</sub>(X; ℤ) ≅ ℤ and H<sub>i</sub>(X; ℤ) = 0 for all 0 &lt; i &lt; n, so its fundamental group is perfect (H<sub>1</sub> = 0) but need not be trivial.
 
@@ -2011,7 +2011,7 @@
 
 **Remember:** In dimension 3, Moise's theorem equates TOP, PL, and DIFF manifolds up to unique equivalence—unlike all dimensions ≥ 4.
 
-*Makes the theorem clean to state or prove.* Rank \#3862. MSC 57Q25 (Comparison of PL-structures: classification, Hauptvermutung), 57K30. arXiv math.GT. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#7033. MSC 57Q25 (Comparison of PL-structures: classification, Hauptvermutung), 57K30. arXiv math.GT. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A triangulable 3-manifold with a unique PL structure is one where every homeomorphism between triangulations can be approximated by a PL homeomorphism (uniqueness up to isotopy).
 
@@ -2029,7 +2029,7 @@
 
 **Remember:** Asking whether homeomorphic complexes share a subdivision holds in dim ≤ 3 but fails via Milnor torsion in higher dim.
 
-*Makes the theorem clean to state or prove.* Rank \#4696. MSC 57Q25 (Comparison of PL-structures: classification, Hauptvermutung), 57Q15. arXiv math.GT. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#7594. MSC 57Q25 (Comparison of PL-structures: classification, Hauptvermutung), 57Q15. arXiv math.GT. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The Hauptvermutung (Main Conjecture) of Steinitz and Tietze asks whether any two homeomorphic simplicial complexes admit isomorphic simplicial subdivisions.
 
@@ -2047,7 +2047,7 @@
 
 **Remember:** Generic maps embed an n-manifold in ℝ<sup>2n+1</sup> and—via Whitney's double-point trick—sharply into ℝ<sup>2n</sup> for all n ≥ 1.
 
-*Makes the theorem clean to state or prove.* Rank \#4724. MSC 57Q35 (Embeddings and immersions in PL-topology), 57R40. arXiv math.GT, math.DG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#6986. MSC 57Q35 (Embeddings and immersions in PL-topology), 57R40. arXiv math.GT, math.DG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** In general position, a map Mⁿ → ℝ<sup>m</sup> has double-point set of dimension 2n − m; for m = 2n, isolated transverse double points carry signs that can be paired and canceled along an embedded Whitney 2-disk when n ≥ 3.
 
@@ -2065,7 +2065,7 @@
 
 **Remember:** Requiring simplices to embed smoothly with nondegenerate tangents gives every smooth manifold a unique PL triangulation.
 
-*Makes the theorem clean to state or prove.* Rank \#5534. MSC 57Q15 (Triangulating manifolds), 57Q25. arXiv math.GT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#9963. MSC 57Q15 (Triangulating manifolds), 57Q25. arXiv math.GT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A C¹ triangulation of a smooth manifold M is a homeomorphism \|K\| → M from a simplicial complex that restricts on each simplex to a smooth embedding of full rank.
 
@@ -2083,7 +2083,7 @@
 
 **Remember:** Taking the determinant of an acyclic twisted chain complex distinguishes lens spaces and equals Ray–Singer torsion.
 
-*True by definition.* Rank \#6280. MSC 57Q10 (Simple homotopy type, Whitehead torsion, Reidemeister-Franz torsion, etc.), 57K31, 19J10. arXiv math.GT, math.KT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#7035. MSC 57Q10 (Simple homotopy type, Whitehead torsion, Reidemeister-Franz torsion, etc.), 57K31, 19J10. arXiv math.GT, math.KT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Reidemeister (or Reidemeister–Franz) torsion is the combinatorial invariant of a triangulated manifold with an acyclic orthogonal representation of π₁, computed as the alternating product of determinants of boundary matrices on the universal cover's chain complex.
 
@@ -2101,7 +2101,7 @@
 
 **Remember:** Restricting equivalences to cell expansions and collapses separates homotopy-equivalent lens spaces L(7;1) and L(7;2).
 
-*Makes the theorem clean to state or prove.* Rank \#7228. MSC 57Q10 (Simple homotopy type, Whitehead torsion, Reidemeister-Franz torsion, etc.), 57K31. arXiv math.GT, math.AT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#8389. MSC 57Q10 (Simple homotopy type, Whitehead torsion, Reidemeister-Franz torsion, etc.), 57K31. arXiv math.GT, math.AT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For coprime integers p ≥ 2 and q, the lens space L(p;q) is the unit sphere in ℂ² modulo the powers of one rotation. The rotation is (z,w) ↦ (ζz, ζ<sup>q</sup> w), where ζ = exp(2πi/p). A simple homotopy equivalence is a homotopy equivalence built from elementary expansions and collapses of cells.
 
@@ -2119,7 +2119,7 @@
 
 **Remember:** Modeling neighborhoods as quotients ℝⁿ/Γ by finite groups gives non-free proper actions smooth-like orbifold structure.
 
-*True by definition.* Rank \#7260. MSC 57Q91 (Equivariant PL-topology), 57M60. arXiv math.GT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#8001. MSC 57Q91 (Equivariant PL-topology), 57M60. arXiv math.GT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** An n-dimensional orbifold is a Hausdorff space locally modeled on quotients U/Γ of open subsets U ⊂ ℝⁿ by linear actions of finite groups Γ, with compatible equivariant transition charts.
 
@@ -2137,7 +2137,7 @@
 
 **Remember:** Swapping a subcomplex of ∂Δ<sup>n+1</sup> for its complement connects any two PL triangulations in finitely many local moves.
 
-*True by definition.* Rank \#8275. MSC 57Q15 (Triangulating manifolds), 57Q25. arXiv math.GT, math.CO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#9066. MSC 57Q15 (Triangulating manifolds), 57Q25. arXiv math.GT, math.CO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A Pachner move (bistellar flip) on a triangulated PL n-manifold replaces a codimension-0 subcomplex isomorphic to a proper part C of ∂Δ<sup>n+1</sup> with the complementary subcomplex ∂Δ<sup>n+1</sup> \\ C sharing the same boundary.
 
@@ -2155,7 +2155,7 @@
 
 **Remember:** Naturality and the Whitney sum formula determine Pontryagin classes in H<sup>4k</sup>, whose rational values are PL-invariant.
 
-*True by definition.* Rank \#8312. MSC 57Q20 (Cobordism in PL-topology), 57R20. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8251. MSC 57Q20 (Cobordism in PL-topology), 57R20. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Pontryagin classes p<sub>k</sub>(E) ∈ H<sup>4k</sup>(B; ℤ) of a real vector bundle E → B are natural characteristic classes satisfying the Whitney sum formula modulo 2-torsion, with rational classes p<sub>k</sub>(E; ℚ) ∈ H<sup>4k</sup>(B; ℚ).
 
@@ -2173,7 +2173,7 @@
 
 **Remember:** Embedded cylinders in N × \[0,1\] without level-preservation define concordance, turning knots into an abelian group.
 
-*True by definition.* Rank \#8343. MSC 57Q60 (Cobordism and concordance in PL-topology), 57K10. arXiv math.GT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#11806. MSC 57Q60 (Cobordism and concordance in PL-topology), 57K10. arXiv math.GT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Two links or submanifolds M<sub>0</sub>, M<sub>1</sub> ⊂ N are concordant if there is a properly embedded cylinder (or cobordism) W ⊂ N × \[0, 1\] meeting N × {0} in M<sub>0</sub> and N × {1} in M<sub>1</sub>, without requiring level-by-level slices to be submanifolds.
 
@@ -2191,7 +2191,7 @@
 
 **Remember:** Requiring f(g·x) = g·f(x) turns symmetries into bundle sections and forces every ℤ/2-equivariant map Sⁿ → ℝⁿ to vanish.
 
-*True by definition.* Rank \#8380. MSC 57Q91 (Equivariant PL-topology), 55P91. arXiv math.GT, math.AT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#10617. MSC 57Q91 (Equivariant PL-topology), 55P91. arXiv math.GT, math.AT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For topological spaces X, Y with actions of a group G, a G-equivariant map f : X →<sub>G</sub> Y satisfies f(g · x) = g · f(x) for all g ∈ G and x ∈ X, corresponding to a section of the induced bundle (X ×<sub>G</sub> Y) → X/G when G acts freely.
 
@@ -2209,7 +2209,7 @@
 
 **Remember:** Allowing at most one reversed face or coface value per cell turns any cell function into a Morse complex computing homology.
 
-*True by definition.* Rank \#9408. MSC 57Q70 (Discrete Morse theory and related ideas in manifold topology), 55U10. arXiv math.GT, math.CO. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#9822. MSC 57Q70 (Discrete Morse theory and related ideas in manifold topology), 55U10. arXiv math.GT, math.CO. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A discrete Morse function μ : 𝒳 → ℝ on the cells of a regular CW complex assigns a real value to each cell so that every cell σ has at most one boundary face τ with μ(τ) ≥ μ(σ) and at most one coface τ with μ(τ) ≤ μ(σ).
 
@@ -2227,7 +2227,7 @@
 
 **Remember:** Allowing linear maps after arbitrary simplicial refinement makes PL maps and PL homeomorphisms closed under composition.
 
-*True by definition.* Rank \#10086. MSC 57Q37 (Isotopy in PL-topology), 57Q25. arXiv math.GT. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#8869. MSC 57Q37 (Isotopy in PL-topology), 57Q25. arXiv math.GT. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A map f : \|K\| → \|L\| between polyhedra is piecewise linear (PL) if there exists a simplicial subdivision K′ of K on which f is affine-linear on every simplex (equivalently, simplicial from some subdivision K′ to some L′).
 
@@ -2245,7 +2245,7 @@
 
 **Remember:** Upgrading contractibility to simplicial collapsibility forces every collapsible PL n-manifold to be a PL n-ball.
 
-*True by definition.* Rank \#10808. MSC 57Q30 (Engulfing), 57Q05. arXiv math.GT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#12389. MSC 57Q30 (Engulfing), 57Q05. arXiv math.GT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A simplicial complex is collapsible if a finite sequence of elementary free-face collapses reduces it to a single vertex (a strictly stronger condition than contractibility, failing for Zeeman's dunce hat and Bing's house).
 
@@ -2263,7 +2263,7 @@
 
 **Remember:** Coning boundary homeomorphisms gives BTop(D<sup>n+1</sup>) ≃ BTop(Sⁿ), equating topological sphere bundles with disk bundles.
 
-*True by definition.* Rank \#10839. MSC 57Q50 (Microbundles and block bundles), 55R25. arXiv math.GT, math.AT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6119. MSC 57Q50 (Microbundles and block bundles), 55R25. arXiv math.GT, math.AT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A sphere bundle (or disk bundle) is a fiber bundle with fiber Sⁿ (or D<sup>n+1</sup>); relaxing local triviality to homotopy-equivalent sphere fibers defines a spherical fibration.
 
@@ -2281,7 +2281,7 @@
 
 **Remember:** Requiring every vertex link to be a PL (n−1)-sphere separates PL manifolds from arbitrary triangulated ones.
 
-*Rules out counterexamples.* Rank \#12278. MSC 57Q15 (Triangulating manifolds), 57Q25. arXiv math.GT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#12191. MSC 57Q15 (Triangulating manifolds), 57Q25. arXiv math.GT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The link of a vertex in a simplicial complex consists of the simplices that miss the vertex but lie in a simplex containing it. A combinatorial n-manifold is a simplicial complex in which every vertex link is a PL (piecewise linear) (n−1)-sphere. A triangulated manifold asks only that the whole space be a topological manifold.
 
@@ -2299,7 +2299,7 @@
 
 **Remember:** An acyclic matching of cells with cofaces cancels matched pairs, leaving a homotopy-equivalent critical complex.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13079. MSC 57Q70 (Discrete Morse theory and related ideas in manifold topology), 55U05. arXiv math.AT, math.CO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11937. MSC 57Q70 (Discrete Morse theory and related ideas in manifold topology), 55U05. arXiv math.AT, math.CO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A matching on a CW complex is a set of disjoint pairs, each a cell and a coface one dimension up. The coface’s attaching map must cover the open lower cell homeomorphically, and unmatched cells are called critical. The matching is acyclic if the graph of arrows from cells to their codimension-one faces, with matched arrows reversed, has no directed cycle.
 
@@ -2317,7 +2317,7 @@
 
 **Remember:** Collapsing everything outside a tubular neighborhood sends embedded manifolds to maps into Thom spaces, making Ω<sub>n</sub> = π<sub>n</sub>(MO).
 
-*Makes the theorem clean to state or prove.* Rank \#833. MSC 57R75 (O- and SO-cobordism), 55N22, 57Q20. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#526. MSC 57R75 (O- and SO-cobordism), 55N22, 57Q20. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a closed n-manifold M embedded in S<sup>n+k</sup> with normal bundle ν, the Pontryagin–Thom collapse map S<sup>n+k</sup> → Th(ν) → MO(k) maps the tubular neighborhood onto the disk bundle and sends the entire exterior to the basepoint.
 
@@ -2335,7 +2335,7 @@
 
 **Remember:** A cobordism with homotopy-equivalence ends is a cylinder when π₁ = 1 and n ≥ 5, proving generalized Poincaré.
 
-*Makes the theorem clean to state or prove.* Rank \#1270. MSC 57R80 (h- and s-cobordism), 57R60. arXiv math.GT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#1248. MSC 57R80 (h- and s-cobordism), 57R60. arXiv math.GT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An h-cobordism (W; M, N) is a compact (n+1)-manifold W with boundary M ⊔ N such that both inclusion maps M ↪︎ W and N ↪︎ W are homotopy equivalences.
 
@@ -2353,7 +2353,7 @@
 
 **Remember:** Pulling a complex bundle back along a cohomology-injective flag map splits it into lines, linearizing Chern rules.
 
-*True by definition.* Rank \#1299. MSC 57R20 (Characteristic classes and numbers in differential topology), 55R40, 55R20. arXiv math.AT, math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#807. MSC 57R20 (Characteristic classes and numbers in differential topology), 55R40, 55R20. arXiv math.AT, math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A complex vector bundle E over a paracompact space X has Chern classes c<sub>i</sub>(E) in H<sup>2i</sup>(X; ℤ). They commute with pullback, c₀(E) = 1, c<sub>i</sub>(E) = 0 when i is larger than the rank of E, and the total class c = 1 + c₁ + c₂ + … satisfies c(E ⊕ F) = c(E) ⌣ c(F). A line bundle is a bundle of rank 1. The splitting principle says: for E of rank n there are a space Y and a map p : Y → X such that p<sup>\*</sup> is injective on integral cohomology and p<sup>\*</sup>E is a direct sum of line bundles L₁ ⊕ … ⊕ Lₙ. So c(p<sup>\*</sup>E) is the product of the factors 1 + x<sub>i</sub>, with x<sub>i</sub> = c₁(L<sub>i</sub>).
 
@@ -2372,7 +2372,7 @@
 
 **Remember:** Generic projections hit ℝ<sup>2n+1</sup>, and Whitney's double-point disk trick cancels isolated self-intersections down to ℝ<sup>2n</sup>.
 
-*Makes the theorem clean to state or prove.* Rank \#1328. MSC 57R40 (Embeddings in differential topology). arXiv math.GT, math.DG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#1667. MSC 57R40 (Embeddings in differential topology). arXiv math.GT, math.DG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A smooth embedding of an n-manifold M into ℝ<sup>N</sup> is a smooth immersion M → ℝ<sup>N</sup> that is a homeomorphism onto its image with the subspace topology.
 
@@ -2390,7 +2390,7 @@
 
 **Remember:** Replacing S<sup>p</sup> × D<sup>q+1</sup> by D<sup>p+1</sup> × S<sup>q</sup> kills π<sub>p</sub> classes and mirrors attaching a smooth (p+1)-handle.
 
-*True by definition.* Rank \#1713. MSC 57R65 (Surgery and handlebodies), 57R67. arXiv math.GT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#2078. MSC 57R65 (Surgery and handlebodies), 57R67. arXiv math.GT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A p-surgery on an n-manifold M removes the interior of a framed embedded S<sup>p</sup> × D<sup>q+1</sup> (with p + q + 1 = n) and glues in D<sup>p+1</sup> × S<sup>q</sup> along their common boundary S<sup>p</sup> × S<sup>q</sup>.
 
@@ -2408,7 +2408,7 @@
 
 **Remember:** A locally trivial free G-space P → X decouples bundle topology from fiber representation, generating every associated bundle.
 
-*Makes the theorem clean to state or prove.* Rank \#1742. MSC 57R22 (Topology of vector bundles and fiber bundles), 55R10. arXiv math.DG, math.AT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#1459. MSC 57R22 (Topology of vector bundles and fiber bundles), 55R10. arXiv math.DG, math.AT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A principal G-bundle is a locally trivial fiber bundle π: P → X equipped with a continuous right action of a topological group G that preserves fibers and acts freely and transitively on each fiber.
 
@@ -2426,7 +2426,7 @@
 
 **Remember:** Trivializing the normal bundle of an embedded submanifold makes framed cobordism classes biject with π<sub>n+k</sub>(S<sup>k</sup>).
 
-*Makes the theorem clean to state or prove.* Rank \#1769. MSC 57R90 (Other types of cobordism), 55Q40. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#3845. MSC 57R90 (Other types of cobordism), 55Q40. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A framed submanifold of ℝ<sup>n+k</sup> (or S<sup>n+k</sup>) is a closed smooth n-dimensional submanifold equipped with an explicit trivialization (framing) of its normal bundle.
 
@@ -2444,7 +2444,7 @@
 
 **Remember:** Equating closed manifolds that together bound an (n+1)-manifold gives a ring computable via Thom spectra.
 
-*Makes the theorem clean to state or prove.* Rank \#2082. MSC 57R75 (O- and SO-cobordism), 55N22. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#1367. MSC 57R75 (O- and SO-cobordism), 55N22. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Two closed smooth n-manifolds are unoriented cobordant if their disjoint union is the boundary of a compact smooth (n+1)-manifold. The cobordism classes form a graded ring, the unoriented cobordism ring, with disjoint union as sum and Cartesian product as product.
 
@@ -2462,7 +2462,7 @@
 
 **Remember:** Whitney's sum rule gives w(TℝPⁿ) = (1 + a)ⁿ⁺¹, so ℝPⁿ can be parallelizable only when n + 1 is a power of 2.
 
-*True by definition. Confidence: medium.* Rank \#2104. MSC 57R20 (Characteristic classes and numbers in differential topology), 55R40, 57R25. arXiv math.AT, math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition. Confidence: medium.* Rank \#3498. MSC 57R20 (Characteristic classes and numbers in differential topology), 55R40, 57R25. arXiv math.AT, math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A real vector bundle E over a space X is a family of real vector spaces, one over each point, that is locally a product. Its Stiefel–Whitney classes w<sub>i</sub>(E) lie in Hⁱ(X; ℤ/2), for i ≥ 0. On paracompact spaces four rules determine them. First, w₀(E) = 1, and w<sub>i</sub>(E) = 0 when i is larger than the rank of E. Second, w<sub>i</sub>(f<sup>\*</sup>E) = f<sup>\*</sup>w<sub>i</sub>(E) for the pullback along a map f. Third, the total class w = 1 + w₁ + w₂ + … satisfies the Whitney sum formula w(E ⊕ F) = w(E) ⌣ w(F). Fourth, w₁ of the tautological line bundle over ℝP¹, the open Möbius band, is not zero.
 
@@ -2480,7 +2480,7 @@
 
 **Remember:** Collapsing the unit sphere bundle of a rank-k bundle to a point makes cupping with the Thom class a degree-k isomorphism.
 
-*Makes the theorem clean to state or prove.* Rank \#2126. MSC 57R22 (Topology of vector bundles and fiber bundles), 55R25. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#2464. MSC 57R22 (Topology of vector bundles and fiber bundles), 55R25. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Thom space Th(E) of a rank-k real vector bundle E → B with inner product is the quotient D(E)/S(E) of its unit disk bundle by its unit sphere bundle.
 
@@ -2498,7 +2498,7 @@
 
 **Remember:** Thickening i-cells into smooth i-handles D<sup>i</sup> × D<sup>m−i</sup> lets Morse theory build and simplify every manifold by handle moves.
 
-*Makes the theorem clean to state or prove.* Rank \#2147. MSC 57R65 (Surgery and handlebodies), 57R70. arXiv math.GT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#3901. MSC 57R65 (Surgery and handlebodies), 57R70. arXiv math.GT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** An i-handle on an m-manifold with boundary is a copy of D<sup>i</sup> × D<sup>m−i</sup> attached smoothly along S<sup>i−1</sup> × D<sup>m−i</sup> ⊂ ∂M; a handle decomposition builds M from the empty set by attaching finitely many handles.
 
@@ -2516,7 +2516,7 @@
 
 **Remember:** A symmetric monoidal functor 2Cob → Vect turns pants and caps directly into a commutative Frobenius algebra.
 
-*Makes the theorem clean to state or prove.* Rank \#3028. MSC 57R56 (Topological quantum field theories (aspects of differential topology)), 18M05. arXiv math.QA, math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#2029. MSC 57R56 (Topological quantum field theories (aspects of differential topology)), 18M05. arXiv math.QA, math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A two-dimensional topological field theory (2d TQFT) is a symmetric monoidal functor Z from 2Cob to vector spaces. The objects of 2Cob are unions of circles, its morphisms are oriented surfaces between them, and Z turns disjoint union into tensor product. A commutative Frobenius algebra is a finite-dimensional commutative algebra with a linear trace ε to the field such that the pairing ε(ab) is nondegenerate.
 
@@ -2535,7 +2535,7 @@
 
 **Remember:** Half-dimensional submanifolds where ω vanishes pair their tangent and normal bundles, modeling surroundings as T\*L.
 
-*Makes the theorem clean to state or prove.* Rank \#3066. MSC 57R17 (Symplectic and contact topology in high or arbitrary dimension), 53D12. arXiv math.SG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#990. MSC 57R17 (Symplectic and contact topology in high or arbitrary dimension), 53D12. arXiv math.SG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A Lagrangian submanifold L of a 2n-dimensional symplectic manifold (M, ω) is an n-dimensional submanifold on which the pullback of ω vanishes identically.
 
@@ -2553,7 +2553,7 @@
 
 **Remember:** Trivializing a bundle on both hemispheres of Sⁿ reduces bundle classification to equator maps in π<sub>n−1</sub>(GL).
 
-*True by definition.* Rank \#3100. MSC 57R22 (Topology of vector bundles and fiber bundles), 55R10, 55R25. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#6519. MSC 57R22 (Topology of vector bundles and fiber bundles), 55R10, 55R25. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A clutching function for a rank-k vector bundle over Sⁿ is a continuous map f: S<sup>n−1</sup> → GL(k) used to glue trivial bundles Dⁿ\_+ × F<sup>k</sup> and Dⁿ\_− × F<sup>k</sup> along their common equator S<sup>n−1</sup>.
 
@@ -2571,7 +2571,7 @@
 
 **Remember:** Distinguishing topological from smooth spheres shows why the generalized Poincaré theorem yields homeomorphism only.
 
-*Rules out counterexamples.* Rank \#3135. MSC 57R60 (Homotopy spheres, Poincaré conjecture), 57R55. arXiv math.GT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#2934. MSC 57R60 (Homotopy spheres, Poincaré conjecture), 57R55. arXiv math.GT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A homeomorphism is a continuous bijection with continuous inverse, while a diffeomorphism must be smooth both ways. An exotic n-sphere is a smooth manifold that is homeomorphic to Sⁿ but not diffeomorphic to it.
 
@@ -2590,7 +2590,7 @@
 
 **Remember:** Index-k critical points and signed flow lines form a chain complex computing H\_\*(M) and bounding Betti numbers.
 
-*True by definition.* Rank \#3910. MSC 57R70 (Critical points and critical submanifolds in differential topology), 58E05. arXiv math.GT, math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5153. MSC 57R70 (Critical points and critical submanifolds in differential topology), 58E05. arXiv math.GT, math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Morse function is a smooth function whose critical points all have invertible Hessian, and the index of a critical point counts negative Hessian eigenvalues. Over a field, its Morse complex on a closed manifold has one basis vector in degree k for each index-k critical point. The differential counts, with signs, the downward gradient flow lines of a generic metric between critical points whose indices differ by one.
 
@@ -2610,7 +2610,7 @@
 
 **Remember:** Requiring α ∧ (dα)ⁿ ≠ 0 makes contact distributions maximally twisted, yielding both local Darboux forms and Gray stability.
 
-*Makes the theorem clean to state or prove.* Rank \#3944. MSC 57R17 (Symplectic and contact topology in high or arbitrary dimension), 53D10. arXiv math.SG, math.GT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#3612. MSC 57R17 (Symplectic and contact topology in high or arbitrary dimension), 53D10. arXiv math.SG, math.GT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A contact structure on a (2n+1)-manifold M is a smooth hyperplane distribution ξ ⊂ TM locally given as ker α for a 1-form α satisfying α ∧ (dα)ⁿ ≠ 0 everywhere.
 
@@ -2628,7 +2628,7 @@
 
 **Remember:** Perturbing complementary submanifolds to meet transversely turns cup products into signed point counts.
 
-*Makes the theorem clean to state or prove.* Rank \#3981. MSC 57R19 (Algebraic topology on manifolds and differential topology), 57R35. arXiv math.GT, math.AT. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#1177. MSC 57R19 (Algebraic topology on manifolds and differential topology), 57R35. arXiv math.GT, math.AT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** For closed oriented submanifolds A and B of complementary dimensions meeting transversely in an oriented manifold M, the intersection number I(A, B) is the sum of signs ±1 according to whether T<sub>pA</sub> ⊕ T<sub>pB</sub> matches or reverses the orientation of T<sub>pM</sub>.
 
@@ -2646,7 +2646,7 @@
 
 **Remember:** Allowing self-intersections with injective differentials turns sphere eversion into π₂(SO(3)) = 0.
 
-*Makes the theorem clean to state or prove.* Rank \#4015. MSC 57R42 (Immersions in differential topology). arXiv math.GT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#2086. MSC 57R42 (Immersions in differential topology). arXiv math.GT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A regular homotopy between two immersions f₀, f₁: M → N is a smooth homotopy f<sub>t</sub>: M → N through immersions whose differentials df<sub>t</sub> vary continuously.
 
@@ -2664,7 +2664,7 @@
 
 **Remember:** Packaging k-th Taylor polynomials into jet manifolds turns higher-derivative avoidance into transversality.
 
-*Makes the theorem clean to state or prove.* Rank \#4047. MSC 57R45 (Singularities of differentiable mappings in differential topology), 58A20. arXiv math.DG, math.GT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#2279. MSC 57R45 (Singularities of differentiable mappings in differential topology), 58A20. arXiv math.DG, math.GT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The k-jet bundle J<sup>k</sup>(M, N) is the smooth manifold of equivalence classes of smooth map germs M → N that share the same Taylor polynomial of degree k in local coordinates, with the k-jet extension j<sup>k</sup> f: M → J<sup>k</sup>(M, N).
 
@@ -2682,7 +2682,7 @@
 
 **Remember:** Extending the velocity field of a compact submanifold's isotopy by a bump function integrates into a global diffeotopy.
 
-*Makes the theorem clean to state or prove.* Rank \#4070. MSC 57R52 (Isotopy in differential topology), 57R40. arXiv math.GT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#6550. MSC 57R52 (Isotopy in differential topology), 57R40. arXiv math.GT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** An ambient isotopy (diffeotopy) of M is a smooth 1-parameter family of diffeomorphisms F<sub>t</sub>: M → M starting at F₀ = Id, extending a smooth isotopy of embeddings g<sub>t</sub>: N → M when F<sub>t</sub> ∘ g₀ = g<sub>t</sub>.
 
@@ -2700,7 +2700,7 @@
 
 **Remember:** Homotopy n-spheres under connected sum modulo h-cobordism form a finite abelian group Θ<sub>n</sub> of exotic spheres.
 
-*Makes the theorem clean to state or prove.* Rank \#4758. MSC 57R60 (Homotopy spheres, Poincaré conjecture), 57R80. arXiv math.GT, math.AT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#3818. MSC 57R60 (Homotopy spheres, Poincaré conjecture), 57R80. arXiv math.GT, math.AT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** An oriented homotopy n-sphere is a closed oriented smooth manifold homotopy equivalent to Sⁿ. An h-cobordism is a compact oriented cobordism whose two boundary inclusions are homotopy equivalences. The set Θₙ consists of the oriented homotopy n-spheres up to h-cobordism, with connected sum as the operation.
 
@@ -2718,7 +2718,7 @@
 
 **Remember:** Asking only for a smooth tangent endomorphism J with J² = −I isolates the purely topological data of complex structure.
 
-*Makes the theorem clean to state or prove.* Rank \#4788. MSC 57R15 (Specialized structures on manifolds (spin manifolds, framed manifolds, etc.)), 32Q60. arXiv math.DG, math.SG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#4144. MSC 57R15 (Specialized structures on manifolds (spin manifolds, framed manifolds, etc.)), 32Q60. arXiv math.DG, math.SG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An almost complex structure on a smooth 2n-manifold M is a smooth bundle endomorphism J: TM → TM satisfying J² = −Id, giving each tangent space a complex vector space structure.
 
@@ -2736,7 +2736,7 @@
 
 **Remember:** Representing real Chern classes by polynomials in connection curvature makes flat bundles (Ω = 0) drop them at once.
 
-*True by definition.* Rank \#4824. MSC 57R20 (Characteristic classes and numbers in differential topology), 53C05. arXiv math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#529. MSC 57R20 (Characteristic classes and numbers in differential topology), 53C05. arXiv math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a smooth complex vector bundle whose connection has curvature Ω, the coefficient of tʲ in det(I + itΩ/2π) represents the jth real Chern class. A connection is flat if Ω vanishes everywhere.
 
@@ -2754,7 +2754,7 @@
 
 **Remember:** Treating signature and L-genus as ring maps on Ω<sup>SO</sup> reduces proving σ(M) = L(M) to checking generators ℂP<sup>2k</sup>.
 
-*True by definition.* Rank \#5568. MSC 57R20 (Characteristic classes and numbers in differential topology), 55N22, 58J20. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#6776. MSC 57R20 (Characteristic classes and numbers in differential topology), 55N22, 58J20. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A genus is a ring homomorphism from the oriented cobordism ring Ω<sup>SO</sup> to a ring. The L-genus is the genus with characteristic power series x/tanh x, so its value on M⁴ⁿ is ⟨Lₙ(p₁, …, pₙ), \[M\]⟩ in the Pontryagin classes.
 
@@ -2772,7 +2772,7 @@
 
 **Remember:** Defining w₁ as the classifying class of the determinant line bundle ∧ⁿE makes orientability equivalent to w₁ = 0.
 
-*True by definition.* Rank \#5603. MSC 57R20 (Characteristic classes and numbers in differential topology), 55R25. arXiv math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#9181. MSC 57R20 (Characteristic classes and numbers in differential topology), 55R25. arXiv math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a real rank-n bundle E over a CW complex X, the determinant line is the top exterior power ∧ⁿE. The first Stiefel–Whitney class w₁(E) in H¹(X; ℤ/2) classifies this line bundle, so it is zero exactly when the line is trivial. An orientation of E is the same as an orientation of ∧ⁿE.
 
@@ -2790,7 +2790,7 @@
 
 **Remember:** Evaluating Stiefel–Whitney products on the mod-2 fundamental class makes Stokes-type boundary vanishing immediate.
 
-*True by definition.* Rank \#6313. MSC 57R20 (Characteristic classes and numbers in differential topology), 57R75. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#5260. MSC 57R20 (Characteristic classes and numbers in differential topology), 57R75. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Let M be a closed smooth n-manifold with mod 2 fundamental class \[M\]. A Stiefel–Whitney number of M evaluates on \[M\] a product, of total degree n, of Stiefel–Whitney classes of TM.
 
@@ -2809,7 +2809,7 @@
 
 **Remember:** Calling a map stable when nearby maps match it after source and target diffeomorphisms singles out folds and cusps.
 
-*Makes the theorem clean to state or prove.* Rank \#6344. MSC 57R45 (Singularities of differentiable mappings in differential topology), 58K05. arXiv math.GT, math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#6340. MSC 57R45 (Singularities of differentiable mappings in differential topology), 58K05. arXiv math.GT, math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A smooth map f: M → N is stable if every sufficiently C<sup>∞</sup>-close map g is left-right equivalent to f, meaning g = ψ ∘ f ∘ φ⁻¹ for diffeomorphisms φ of M and ψ of N.
 
@@ -2827,7 +2827,7 @@
 
 **Remember:** Defining L<sub>X</sub> T as the t = 0 derivative of flow pullback φ<sub>t</sub>\*T makes L<sub>X</sub> T = 0 equivalent to flow invariance.
 
-*True by definition. Confidence: medium.* Rank \#7293. MSC 57R25 (Vector fields, frame fields in differential topology), 37C10. arXiv math.DG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition. Confidence: medium.* Rank \#1117. MSC 57R25 (Vector fields, frame fields in differential topology), 37C10. arXiv math.DG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Let X be a vector field with flow φₜ, and let T be a tensor field. The Lie derivative of T along X is the derivative at t = 0 of the pullback φₜ\*T. It is the rate at which T changes under the flow.
 
@@ -2843,7 +2843,7 @@
 
 **Remember:** Building a genus from a power series Q(z) applied to Pontryagin roots makes it multiply on manifold products.
 
-*True by definition.* Rank \#7324. MSC 57R75 (O- and SO-cobordism), 57R20, 55N22. arXiv math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8130. MSC 57R75 (O- and SO-cobordism), 57R20, 55N22. arXiv math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let Q be a rational power series with constant term 1. Its multiplicative sequence assigns to a real vector bundle the class ∏Q(zⱼ), where the total rational Pontryagin class is written formally as ∏(1+zⱼ). The genus of a closed oriented manifold is the top-degree part of this class for its tangent bundle, evaluated on the fundamental class.
 
@@ -2859,7 +2859,7 @@
 
 **Remember:** Setting p<sub>k</sub>(E) = (−1)<sup>k</sup> c<sub>2k</sub>(E ⊗ ℂ) derives real bundle stability and naturality straight from Chern classes.
 
-*True by definition.* Rank \#8409. MSC 57R20 (Characteristic classes and numbers in differential topology), 55R40. arXiv math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#6381. MSC 57R20 (Characteristic classes and numbers in differential topology), 55R40. arXiv math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Pontryagin class pₖ(F) of a real vector bundle F is (−1)ᵏc₂ₖ(F ⊗ ℂ), where F ⊗ ℂ extends each fiber to complex scalars.
 
@@ -2877,7 +2877,7 @@
 
 **Remember:** A spin structure is a null-homotopy of w₂ ∘ f : X → K(ℤ/2, 2), making w₂(M) = 0 the exact existence criterion.
 
-*True by definition. Confidence: medium.* Rank \#8438. MSC 57R15 (Specialized structures on manifolds (spin manifolds, framed manifolds, etc.)), 55R40, 55R15. arXiv math.DG, math.AT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition. Confidence: medium.* Rank \#2390. MSC 57R15 (Specialized structures on manifolds (spin manifolds, framed manifolds, etc.)), 55R40, 55R15. arXiv math.DG, math.AT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Let f: X → BSO classify the tangent bundle of an oriented smooth manifold X, and view w₂ as a map BSO → K(ℤ/2, 2). Here K(ℤ/2, 2) is the space whose homotopy classes of maps from X are the classes in H²(X; ℤ/2). A spin structure on X is a null-homotopy of w₂ ∘ f, a homotopy from w₂ ∘ f to a constant map.
 
@@ -2896,7 +2896,7 @@
 
 **Remember:** Requiring simplices to be smooth embeddings approximating tangent planes gives every smooth manifold a unique PL class.
 
-*Makes the theorem clean to state or prove.* Rank \#8481. MSC 57R05 (Triangulating), 57Q15. arXiv math.GT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#6818. MSC 57R05 (Triangulating), 57Q15. arXiv math.GT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A C¹-triangulation of a smooth manifold M is a homeomorphism from a simplicial complex K onto M that is a smooth embedding of full rank on each closed simplex. Two such triangulations are compatible if they admit a common subdivision.
 
@@ -2914,7 +2914,7 @@
 
 **Remember:** Encoding transverse return maps as a holonomy homomorphism from π₁(L) lets finite π₁ force nearby leaves to be compact.
 
-*Makes the theorem clean to state or prove.* Rank \#8510. MSC 57R30 (Foliations in differential topology; geometric theory), 37C86. arXiv math.GT, math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#9138. MSC 57R30 (Foliations in differential topology; geometric theory), 37C86. arXiv math.GT, math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The holonomy group of a leaf L of a foliation is the image of π₁(L) in the group of germs of diffeomorphisms of a transverse slice, obtained by sliding transversals around loops in L.
 
@@ -2932,7 +2932,7 @@
 
 **Remember:** Counting the fewest nullhomotopic open sets covering M bounds critical points of every smooth function.
 
-*Makes the theorem clean to state or prove.* Rank \#8540. MSC 57R70 (Critical points and critical submanifolds in differential topology), 55M30, 47J10. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#7393. MSC 57R70 (Critical points and critical submanifolds in differential topology), 55M30, 47J10. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Lusternik–Schnirelmann category cat(X) is the smallest integer k such that X can be covered by k open subsets each of which is nullhomotopic in X.
 
@@ -2950,7 +2950,7 @@
 
 **Remember:** Viewing a TQFT as a symmetric monoidal functor sends glued mapping tori directly to traces of induced maps.
 
-*True by definition.* Rank \#8568. MSC 57R56 (Topological quantum field theories (aspects of differential topology)). arXiv math.QA, math.GT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8392. MSC 57R56 (Topological quantum field theories (aspects of differential topology)). arXiv math.QA, math.GT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An oriented topological field theory is a symmetric monoidal functor Z from oriented bordisms to vector spaces. It turns gluing of bordisms into composition of linear maps, and disjoint union into tensor product. The mapping torus T(f) of a diffeomorphism f of Σ is Σ × \[0, 1\] with the two ends glued by f.
 
@@ -2968,7 +2968,7 @@
 
 **Remember:** Defining an embedding as an immersion homeomorphic onto its image turns every proper injective immersion into one.
 
-*True by definition.* Rank \#9435. MSC 57R40 (Embeddings in differential topology), 58A05. arXiv math.DG, math.GT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#7576. MSC 57R40 (Embeddings in differential topology), 58A05. arXiv math.DG, math.GT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An embedding is an immersion, a smooth map whose derivative is injective at every point, that is also a homeomorphism onto its image with the subspace topology.
 
@@ -2984,7 +2984,7 @@
 
 **Remember:** Defining an orbifold as a proper étale Lie groupoid keeps local symmetry groups intact while modeling quotients.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10114. MSC 57R18 (Topology and geometry of orbifolds), 58H05. arXiv math.DG, math.GT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10529. MSC 57R18 (Topology and geometry of orbifolds), 58H05. arXiv math.DG, math.GT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** An orbifold is a proper étale Lie groupoid up to Morita equivalence, which relates two groupoids that present the same orbit space and symmetry groups. Proper means the map from arrows to pairs of objects has compact preimages of compact sets, and étale means source and target are local diffeomorphisms. So each point keeps its finite group of symmetries, the arrows from the point to itself.
 
@@ -3003,7 +3003,7 @@
 
 **Remember:** Dropping closed components lets Gromov's h-principle deform any nondegenerate 2-form to an exact symplectic form.
 
-*Rules out counterexamples.* Rank \#10875. MSC 57R17 (Symplectic and contact topology in high or arbitrary dimension), 53D35, 58A20. arXiv math.SG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#6189. MSC 57R17 (Symplectic and contact topology in high or arbitrary dimension), 53D35, 58A20. arXiv math.SG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An open manifold is one with no compact component without boundary. A condition on derivatives satisfies the h-principle if every formal solution, with derivatives replaced by free variables, deforms to a true solution.
 
@@ -3023,7 +3023,7 @@
 
 **Remember:** Taking bordisms up to boundary-fixing diffeomorphism turns mapping cylinders into a mapping class group action.
 
-*True by definition.* Rank \#10908. MSC 57R56 (Topological quantum field theories (aspects of differential topology)), 57K20, 81T45. arXiv math.GT, math-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#10718. MSC 57R56 (Topological quantum field theories (aspects of differential topology)), 57K20, 81T45. arXiv math.GT, math-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A topological field theory Z is a symmetric monoidal functor from bordisms to vector spaces. Bordisms are taken up to diffeomorphism fixing the boundary, so a diffeomorphism f of a closed manifold Σ gives the mapping cylinder of f, a bordism from Σ to Σ.
 
@@ -3041,7 +3041,7 @@
 
 **Remember:** Defining v<sub>k</sub> by v<sub>k</sub> ⌣ x = Sq<sup>k</sup>(x) builds v<sub>k</sub> homotopy-invariantly, forcing w(TM) = Sq(v) to be homotopy invariant.
 
-*True by definition.* Rank \#11438. MSC 57R20 (Characteristic classes and numbers in differential topology), 55S10. arXiv math.AT. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#11579. MSC 57R20 (Characteristic classes and numbers in differential topology), 55S10. arXiv math.AT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Let M be a closed smooth n-manifold. Its Wu class vₖ is the unique mod 2 class of degree k with vₖ ⌣ x = Sqᵏ(x) for all x of degree n−k. Here Sqᵏ is the kth Steenrod square, a natural operation on mod 2 cohomology.
 
@@ -3061,7 +3061,7 @@
 
 **Remember:** Subtracting (1 − 1/m<sub>i</sub>) per cone point makes orbifold χ multiply under covers and classify 2-orbifold geometries.
 
-*Makes the theorem clean to state or prove.* Rank \#12812. MSC 57R18 (Topology and geometry of orbifolds), 57K20. arXiv math.GT, math.DG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#2500. MSC 57R18 (Topology and geometry of orbifolds), 57K20. arXiv math.GT, math.DG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A 2-orbifold is locally the plane modulo a finite group of rotations and reflections. Its underlying surface X₀ has cone points, from rotation groups of orders mᵢ, and corner reflectors, from dihedral groups of orders 2nᵢ. Its orbifold Euler characteristic is χ = χ(X₀) − Σ(1 − 1/nᵢ)/2 − Σ(1 − 1/mᵢ).
 
@@ -3079,7 +3079,7 @@
 
 **Remember:** Requiring an identity neighborhood with no nontrivial subgroups excludes Cantor-like wild groups and forces Lie smoothness.
 
-*Rules out counterexamples.* Rank \#1351. MSC 57S10 (Compact groups of homeomorphisms), 22E15. arXiv math.GR, math.GT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#1403. MSC 57S10 (Compact groups of homeomorphisms), 22E15. arXiv math.GR, math.GT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A topological group G has the no-small-subgroups (NSS) property if there exists a neighborhood U of the identity element containing no subgroup other than {e}.
 
@@ -3097,7 +3097,7 @@
 
 **Remember:** Exponentiating the normal space of an orbit turns its invariant neighborhood into the twisted product G ×<sub>G<sub>x</sub></sub> V.
 
-*Makes the theorem clean to state or prove.* Rank \#2182. MSC 57S15 (Compact Lie groups of differentiable transformations), 57S20. arXiv math.DG, math.GT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#1589. MSC 57S15 (Compact Lie groups of differentiable transformations), 57S20. arXiv math.DG, math.GT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A slice at x for a smooth G-action on M is a G<sub>x</sub>-invariant submanifold S through x transverse to the orbit G·x such that G ×<sub>G<sub>x</sub></sub> S → M maps equivariantly and diffeomorphically onto an open tube around G·x.
 
@@ -3115,7 +3115,7 @@
 
 **Remember:** Averaging a chart over Haar measure conjugates any smooth compact group action near a fixed point to its differential.
 
-*Makes the theorem clean to state or prove.* Rank \#4094. MSC 57S10 (Compact groups of homeomorphisms), 57S15. arXiv math.DG, math.GT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#538. MSC 57S10 (Compact groups of homeomorphisms), 57S15. arXiv math.DG, math.GT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a compact group G acting smoothly on M fixing p, the Bochner average of a chart φ: U → T<sub>pM</sub> (with dφ<sub>p</sub> = Id) is Φ(x) = ∫<sub>G</sub> (dg<sub>p</sub>)⁻¹ φ(g·x) dμ(g) using normalized Haar measure μ.
 
@@ -3133,7 +3133,7 @@
 
 **Remember:** Encoding torus orbit closures by a rational fan translates Betti numbers and cohomology rings into polytope face counts.
 
-*Makes the theorem clean to state or prove.* Rank \#4124. MSC 57S12 (Toric topology), 14M25. arXiv math.AG, math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#1705. MSC 57S12 (Toric topology), 14M25. arXiv math.AG, math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A toric variety is a normal algebraic variety containing an algebraic torus (ℂ\*)ⁿ as a dense open orbit whose action extends to the entire variety, completely specified by a rational polyhedral fan Σ.
 
@@ -3151,7 +3151,7 @@
 
 **Remember:** Requiring (g, x) ↦ (g·x, x) to be proper bans wild quotients and extends slices to noncompact Lie groups.
 
-*Rules out counterexamples.* Rank \#4858. MSC 57S20 (Noncompact Lie groups of transformations), 57S15. arXiv math.GT, math.DG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#2308. MSC 57S20 (Noncompact Lie groups of transformations), 57S15. arXiv math.GT, math.DG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A continuous action of a topological group G on a space X is proper if the shear map G × X → X × X sending (g, x) to (g·x, x) is a proper map (preimages of compact sets are compact).
 
@@ -3169,7 +3169,7 @@
 
 **Remember:** Splitting mod-p chains by (1 − g) and ∑ g forces finite p-group fixed sets in spheres to be mod-p spheres.
 
-*Makes the theorem clean to state or prove.* Rank \#4897. MSC 57S17 (Finite transformation groups), 55M35. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#6610. MSC 57S17 (Finite transformation groups), 55M35. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a cyclic group G = ℤ/p acting cellularly on a finite CW complex X, the Smith special complexes use the exact sequence induced by σ = 1 − g and τ = 1 + g + … + g<sup>p−1</sup> over 𝔽<sub>p</sub>, whose kernel-image gap isolates X<sup>G</sup>.
 
@@ -3187,7 +3187,7 @@
 
 **Remember:** Choosing a closed region whose Γ-translates tile X with disjoint interiors reads group relations off its faces.
 
-*Makes the theorem clean to state or prove.* Rank \#4931. MSC 57S30 (Discontinuous groups of transformations), 20H10. arXiv math.GT, math.GR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#1151. MSC 57S30 (Discontinuous groups of transformations), 20H10. arXiv math.GT, math.GR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A fundamental domain for a properly discontinuous group action of Γ on X is a closed subset D ⊂ X (often the closure of an open Dirichlet region) whose Γ-translates cover X and have pairwise disjoint interiors.
 
@@ -3205,7 +3205,7 @@
 
 **Remember:** Replacing a singular quotient X/G by EG ×<sub>G</sub> X restores a cohomology ring that localizes to fixed points.
 
-*True by definition.* Rank \#6376. MSC 57S15 (Compact Lie groups of differentiable transformations), 55N91, 58E40. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#2247. MSC 57S15 (Compact Lie groups of differentiable transformations), 55N91, 58E40. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For a topological group G acting on X, the Borel equivariant cohomology H\*<sub>G</sub>(X) is the ordinary cohomology of the homotopy quotient EG ×<sub>G</sub> X = (EG × X)/G, where EG is a contractible free G-space.
 
@@ -3223,7 +3223,7 @@
 
 **Remember:** Taking the Grothendieck group of G-equivariant vector bundles turns a point into R(G) and localizes topology to fixed points.
 
-*Makes the theorem clean to state or prove.* Rank \#6400. MSC 57S15 (Compact Lie groups of differentiable transformations), 19L47, 55R91. arXiv math.AT, math.KT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#9482. MSC 57S15 (Compact Lie groups of differentiable transformations), 19L47, 55R91. arXiv math.AT, math.KT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An equivariant vector bundle over a G-space X is a vector bundle E → X with a compatible G-action acting linearly on fibers; their Grothendieck group forms the equivariant K-theory ring K<sub>G</sub>(X).
 
@@ -3241,7 +3241,7 @@
 
 **Remember:** Controlling all derivatives simultaneously makes Diff(M) locally modeled on smooth vector fields via the exponential map.
 
-*Makes the theorem clean to state or prove.* Rank \#7353. MSC 57S05 (Topological properties of groups of homeomorphisms or diffeomorphisms), 58D05. arXiv math.GT, math.DG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#1310. MSC 57S05 (Topological properties of groups of homeomorphisms or diffeomorphisms), 58D05. arXiv math.GT, math.DG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The diffeomorphism group Diff(M) of a closed smooth manifold M is the group of smooth bijections with smooth inverses, endowed with the C<sup>∞</sup> topology of uniform convergence of all partial derivatives.
 
@@ -3259,7 +3259,7 @@
 
 **Remember:** Recording finite isotropy weights and Euler number over the orbit 2-orbifold classifies smooth S¹-actions on 3-manifolds.
 
-*Makes the theorem clean to state or prove.* Rank \#7390. MSC 57S25 (Groups acting on specific manifolds), 57K35, 55R55. arXiv math.GT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#7247. MSC 57S25 (Groups acting on specific manifolds), 57K35, 55R55. arXiv math.GT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A smooth effective S¹-action without fixed points on a closed oriented 3-manifold fibers it into circle orbits whose quotient is a 2-dimensional orbifold with cone points recording finite cyclic stabilizers.
 
@@ -3277,7 +3277,7 @@
 
 **Remember:** Modding out the path component Diff₀(M) collapses continuous deformations into the discrete group π₀(Diff(M)).
 
-*True by definition.* Rank \#9466. MSC 57S05 (Topological properties of groups of homeomorphisms or diffeomorphisms), 57R50. arXiv math.GT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#11033. MSC 57S05 (Topological properties of groups of homeomorphisms or diffeomorphisms), 57R50. arXiv math.GT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The smooth mapping class group of a smooth manifold M is the group of path components π₀(Diff(M)) = Diff(M)/Diff₀(M), where two diffeomorphisms are equivalent if joined by a smooth ambient isotopy.
 
@@ -3295,7 +3295,7 @@
 
 **Remember:** A proper Lie group action has compact stabilizers, letting slices linearize so fixed-point sets are submanifolds.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#11778. MSC 57S15 (Compact Lie groups of differentiable transformations), 57S20, 22F05. arXiv math.DG, math.GT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples. Confidence: medium.* Rank \#9684. MSC 57S15 (Compact Lie groups of differentiable transformations), 57S20, 22F05. arXiv math.DG, math.GT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A smooth action of a Lie group G on a manifold X is proper if the map (g,x) ↦ (g·x,x) is a proper map. A proper map is one for which the preimage of every compact set is compact.
 
@@ -3313,7 +3313,7 @@
 
 **Remember:** Morse theory on minimal geodesics in U(n) and O(n) proves Ω²U ≃ U and Ω⁸O ≃ O, stabilizing classical group homotopy.
 
-*Makes the theorem clean to state or prove.* Rank \#554. MSC 57T20 (Homotopy groups of topological groups and homogeneous spaces), 55Q52, 55R45. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#1239. MSC 57T20 (Homotopy groups of topological groups and homogeneous spaces), 55Q52, 55R45. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The stable unitary and orthogonal groups U = colim U(n) and O = colim O(n) stabilize the homotopy groups π<sub>i</sub>(U(n)) and π<sub>i</sub>(O(n)) once n is sufficiently large compared to i.
 
@@ -3331,7 +3331,7 @@
 
 **Remember:** Quotienting a contractible free G-space EG yields BG, classifying principal G-bundles over X as \[X, BG\].
 
-*True by definition.* Rank \#1041. MSC 57T30 (Bar and cobar constructions), 55R35. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#222. MSC 57T30 (Bar and cobar constructions), 55R35. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A classifying space BG of a topological group G is the quotient EG/G of a weakly contractible space EG carrying a free proper G-action, with universal bundle EG → BG.
 
@@ -3349,7 +3349,7 @@
 
 **Remember:** Restricting to a maximal torus T ⊂ G identifies H<sup>\*</sup>(BG; ℚ) with the Weyl-invariant polynomials H<sup>\*</sup>(BT; ℚ)<sup>W</sup>.
 
-*Makes the theorem clean to state or prove.* Rank \#1371. MSC 57T10 (Homology and cohomology of Lie groups), 22E46. arXiv math.AT, math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#705. MSC 57T10 (Homology and cohomology of Lie groups), 22E46. arXiv math.AT, math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A maximal torus T of a compact connected Lie group G is a maximal compact connected abelian subgroup; its normalizer quotient W = N<sub>G</sub>(T)/T is the finite Weyl group.
 
@@ -3367,7 +3367,7 @@
 
 **Remember:** Parameterizing k-planes in ℂⁿ builds a universal bundle whose limit Gr<sub>k</sub>(ℂ<sup>∞</sup>) = BU(k) carries Schubert-cell cohomology.
 
-*Makes the theorem clean to state or prove.* Rank \#1390. MSC 57T15 (Homology and cohomology of homogeneous spaces of Lie groups), 55R40, 55R15. arXiv math.AT, math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove.* Rank \#326. MSC 57T15 (Homology and cohomology of homogeneous spaces of Lie groups), 55R40, 55R15. arXiv math.AT, math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The Grassmannian Gr<sub>k</sub>(V) is the compact homogeneous manifold of all k-dimensional subspaces of an n-dimensional vector space V, carrying the tautological rank-k bundle whose fiber over W is W itself.
 
@@ -3385,7 +3385,7 @@
 
 **Remember:** Measuring cup squares in the mapping cone of a map S<sup>2n−1</sup> → Sⁿ shows only S¹, S³, and S⁷ admit H-space products.
 
-*Makes the theorem clean to state or prove.* Rank \#1409. MSC 57T25 (Homology and cohomology of H-spaces), 55Q25. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#1176. MSC 57T25 (Homology and cohomology of H-spaces), 55Q25. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Hopf invariant H(f) ∈ ℤ of a map f: S<sup>2n−1</sup> → Sⁿ is the integer satisfying α² = H(f)β in the cohomology of the two-cell mapping cone C<sub>f</sub> = Sⁿ ∪<sub>f</sub> D<sup>2n</sup>.
 
@@ -3403,7 +3403,7 @@
 
 **Remember:** Extracting elements with Δ(x) = x ⊗ 1 + 1 ⊗ x yields a graded Lie algebra whose enveloping algebra recovers H\_\*(ΩX; ℚ).
 
-*Makes the theorem clean to state or prove.* Rank \#2212. MSC 57T05 (Hopf algebras (aspects of homology and homotopy of topological groups)), 16T05. arXiv math.AT, math.QA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#4227. MSC 57T05 (Hopf algebras (aspects of homology and homotopy of topological groups)), 16T05. arXiv math.AT, math.QA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An element x of a graded connected Hopf algebra A is primitive if its comultiplication satisfies Δ(x) = x ⊗ 1 + 1 ⊗ x; the primitive elements P(A) form a graded Lie algebra under the graded commutator.
 
@@ -3421,7 +3421,7 @@
 
 **Remember:** Averaging forms over left and right translations reduces H<sup>\*</sup>(G; ℝ) to finite-dimensional Lie algebra cohomology.
 
-*Makes the theorem clean to state or prove.* Rank \#2241. MSC 57T10 (Homology and cohomology of Lie groups), 17B56. arXiv math.AT, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#1385. MSC 57T10 (Homology and cohomology of Lie groups), 17B56. arXiv math.AT, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Chevalley–Eilenberg complex ∧<sup>\*</sup> 𝔤\* of a Lie algebra 𝔤 computes Lie algebra cohomology H<sup>\*</sup>(𝔤; ℝ) using the exterior derivative of left-invariant differential forms on a Lie group G.
 
@@ -3439,7 +3439,7 @@
 
 **Remember:** Decomposing G/B into affine Bruhat cells BwB/B gives only even-dimensional cells, making H\_\*(G/B; ℤ) free with basis W.
 
-*Makes the theorem clean to state or prove.* Rank \#2272. MSC 57T15 (Homology and cohomology of homogeneous spaces of Lie groups), 14M15. arXiv math.AT, math.AG. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#3055. MSC 57T15 (Homology and cohomology of homogeneous spaces of Lie groups), 14M15. arXiv math.AT, math.AG. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For a reductive complex group G with Borel subgroup B and Weyl group W, the Bruhat decomposition partitions G/B into disjoint Schubert cells C<sub>w</sub> = BwB/B ≅ ℂ<sup>ℓ(w)</sup> indexed by elements w ∈ W.
 
@@ -3457,7 +3457,7 @@
 
 **Remember:** Group multiplication makes H\*(G; ℚ) a Hopf algebra, forcing it to be an exterior algebra on odd generators.
 
-*True by definition.* Rank \#2641. MSC 57T05 (Hopf algebras (aspects of homology and homotopy of topological groups)), 57T10, 55P45. arXiv math.AT, math.RT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#586. MSC 57T05 (Hopf algebras (aspects of homology and homotopy of topological groups)), 57T10, 55P45. arXiv math.AT, math.RT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A graded Hopf algebra over a field combines a graded-commutative associative algebra with a compatible algebra-homomorphism comultiplication Δ : H → H ⊗ H and counit.
 
@@ -3475,7 +3475,7 @@
 
 **Remember:** Quotienting polynomials on the maximal torus by positive-degree Weyl invariants yields the exact rational cohomology of G/T.
 
-*Makes the theorem clean to state or prove.* Rank \#3159. MSC 57T15 (Homology and cohomology of homogeneous spaces of Lie groups), 57T10. arXiv math.AT, math.CO. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#2986. MSC 57T15 (Homology and cohomology of homogeneous spaces of Lie groups), 57T10. arXiv math.AT, math.CO. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The flag manifold G/T of a compact connected Lie group G modulo a maximal torus T carries canonical line bundles indexed by weights in 𝔱\*, defining the characteristic homomorphism S(𝔱\*) → H<sup>\*</sup>(G/T; ℝ).
 
@@ -3493,7 +3493,7 @@
 
 **Remember:** Dropping one frame vector at a time fibers V<sub>k</sub>(ℝⁿ) over spheres, revealing its connectivity and mod-2 cohomology directly.
 
-*Makes the theorem clean to state or prove.* Rank \#4963. MSC 57T15 (Homology and cohomology of homogeneous spaces of Lie groups), 57R25, 55R25. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#4005. MSC 57T15 (Homology and cohomology of homogeneous spaces of Lie groups), 57R25, 55R25. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Stiefel manifold V<sub>k</sub>(ℝⁿ) = O(n)/O(n−k) is the compact homogeneous manifold of all orthonormal k-frames in ℝⁿ (with unitary and quaternionic analogues V<sub>k</sub>(ℂⁿ), V<sub>k</sub>(ℍⁿ)).
 
@@ -3511,7 +3511,7 @@
 
 **Remember:** Pushing homology cross-products forward along μ: G × G → G equips H\_\*(G) with an associative ring structure dual to Δ.
 
-*True by definition.* Rank \#5639. MSC 57T05 (Hopf algebras (aspects of homology and homotopy of topological groups)), 57T25, 55N45. arXiv math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5031. MSC 57T05 (Hopf algebras (aspects of homology and homotopy of topological groups)), 57T25, 55N45. arXiv math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For an H-space (G, μ), the Pontryagin product on homology is the map H<sub>p</sub>(G) ⊗ H<sub>q</sub>(G) → H<sub>p+q</sub>(G) defined by the composite μ\_\* ∘ × of the homology cross product and μ\_\*.
 
@@ -3529,7 +3529,7 @@
 
 **Remember:** Attaching maps of product cells (or commutators in ΩX) define a graded Lie bracket on π\_\*(X) that vanishes on H-spaces.
 
-*Makes the theorem clean to state or prove.* Rank \#8598. MSC 57T20 (Homotopy groups of topological groups and homogeneous spaces), 55Q15. arXiv math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#7663. MSC 57T20 (Homotopy groups of topological groups and homogeneous spaces), 55Q15. arXiv math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Whitehead product \[α, β\] ∈ π<sub>p+q−1</sub>(X) pulls back α ∨ β along the attaching map S<sup>p+q−1</sup> → S<sup>p</sup> ∨ S<sup>q</sup> of the top cell of S<sup>p</sup> × S<sup>q</sup>; adjointly on ΩX it is the Samelson commutator product.
 
@@ -3547,7 +3547,7 @@
 
 **Remember:** A homotopy-unital product alone gives an Eckmann–Hilton slide making π₁ abelian and H\*(X) a Hopf algebra.
 
-*True by definition.* Rank \#10148. MSC 57T25 (Homology and cohomology of H-spaces), 55P45. arXiv math.AT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#9994. MSC 57T25 (Homology and cohomology of H-spaces), 55P45. arXiv math.AT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An H-space is a pointed topological space (X, e) with a continuous multiplication μ : X × X → X such that x ↦ μ(x, e) and x ↦ μ(e, x) are each homotopic to the identity.
 
@@ -3565,7 +3565,7 @@
 
 **Remember:** Tracking homology generators across a nested filtration yields a multiset of birth-death bars stable under small data noise.
 
-*Makes the theorem clean to state or prove.* Rank \#1794. MSC 57Z25 (Relations of manifolds and cell complexes with computer and data science), 55N31, 62R40. arXiv math.AT, cs.CG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#953. MSC 57Z25 (Relations of manifolds and cell complexes with computer and data science), 55N31, 62R40. arXiv math.AT, cs.CG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a filtration K<sub>0</sub> ⊂ K<sub>1</sub> ⊂ … ⊂ K<sub>m</sub> of simplicial complexes, persistent homology records the images of inclusion-induced maps H<sub>p</sub>(K<sub>i</sub>) → H<sub>p</sub>(K<sub>j</sub>), decomposing over a field into a unique persistence barcode of birth-death intervals.
 
@@ -3583,7 +3583,7 @@
 
 **Remember:** Recording nonempty intersections of convex ε-balls builds a finite simplicial complex homotopy equivalent to their union.
 
-*Makes the theorem clean to state or prove.* Rank \#3185. MSC 57Z25 (Relations of manifolds and cell complexes with computer and data science), 55U10, 62R40. arXiv math.AT, cs.CG. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#660. MSC 57Z25 (Relations of manifolds and cell complexes with computer and data science), 55U10, 62R40. arXiv math.AT, cs.CG. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Čech complex Č\_ε(X) of a point cloud X ⊂ ℝ<sup>d</sup> is the nerve of the cover by closed ε-balls centered at points of X, having a simplex σ whenever the balls centered at vertices of σ share a common point.
 
@@ -3601,7 +3601,7 @@
 
 **Remember:** Gluing hemisphere U(1) gauge potentials around a magnetic monopole quantizes magnetic charge via c₁ on S².
 
-*Makes the theorem clean to state or prove.* Rank \#4155. MSC 57Z05 (Relations of manifolds and cell complexes with physics), 53C07. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#3020. MSC 57Z05 (Relations of manifolds and cell complexes with physics), 53C07. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Dirac magnetic monopole is a U(1) principal bundle with connection over ℝ³ ∖ {0} ≃ S² whose curvature 2-form F represents the radial magnetic field, glued along the equator by a gauge transition g: S¹ → U(1).
 
@@ -3619,7 +3619,7 @@
 
 **Remember:** Filling every clique of diameter ≤ δ builds a complex from pairwise distances alone, interleaving with Čech.
 
-*True by definition.* Rank \#4998. MSC 57Z25 (Relations of manifolds and cell complexes with computer and data science), 55N31, 62R40. arXiv cs.CG, math.AT. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#5817. MSC 57Z25 (Relations of manifolds and cell complexes with computer and data science), 55N31, 62R40. arXiv cs.CG, math.AT. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** The Vietoris–Rips complex VR\_δ(X) of a metric space X at scale δ is the abstract simplicial complex whose simplices are all finite subsets of X with pairwise distances at most δ.
 
@@ -3637,7 +3637,7 @@
 
 **Remember:** Enclosing a defect by a sphere S<sup>k</sup> maps into the vacuum manifold M, making π<sub>k</sub>(M) classify stable defects.
 
-*Makes the theorem clean to state or prove.* Rank \#5671. MSC 57Z05 (Relations of manifolds and cell complexes with physics), 82D30. arXiv cond-mat.soft, hep-th. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#5122. MSC 57Z05 (Relations of manifolds and cell complexes with physics), 82D30. arXiv cond-mat.soft, hep-th. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A topological defect of codimension k+1 in an ordered medium with order-parameter manifold M is a singularity whose field restricts on a linking k-sphere S<sup>k</sup> to a nontrivial homotopy class in π<sub>k</sub>(M).
 
@@ -3655,7 +3655,7 @@
 
 **Remember:** Testing whether the edge-length rigidity matrix has maximal rank turns planar bar-joint rigidity into Laman's subgraph count.
 
-*Makes the theorem clean to state or prove.* Rank \#8626. MSC 57Z20 (Relations of manifolds and cell complexes with engineering), 52C25. arXiv math.CO, math.MG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#11051. MSC 57Z20 (Relations of manifolds and cell complexes with engineering), 52C25. arXiv math.CO, math.MG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A bar-and-joint framework (G, p) in ℝ<sup>d</sup> is infinitesimally rigid if the kernel of the Jacobian of the squared edge-length map consists solely of trivial rigid motions of ℝ<sup>d</sup>.
 
@@ -3673,7 +3673,7 @@
 
 **Remember:** Quotienting each connected component of f⁻¹(c) to a single point compresses a manifold's Morse evolution into a 1D graph.
 
-*Makes the theorem clean to state or prove.* Rank \#8663. MSC 57Z25 (Relations of manifolds and cell complexes with computer and data science), 57R70. arXiv cs.CG, math.GT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#9013. MSC 57Z25 (Relations of manifolds and cell complexes with computer and data science), 57R70. arXiv cs.CG, math.GT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Reeb graph R(M, f) of a continuous real-valued function f: M → ℝ is the quotient space of M identifying two points whenever they lie in the same connected component of the same level set f⁻¹(c).
 
@@ -3691,7 +3691,7 @@
 
 **Remember:** Splitting enzyme-bound DNA into an outside substrate tangle plus an inside enzyme tangle solves strand-exchange topology.
 
-*Makes the theorem clean to state or prove.* Rank \#10934. MSC 57Z10 (Relations of manifolds and cell complexes with biology), 57K10. arXiv math.GT, q-bio.BM. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#10860. MSC 57Z10 (Relations of manifolds and cell complexes with biology), 57K10. arXiv math.GT, q-bio.BM. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Conway 2-tangle is a proper embedding of two disjoint arcs into a 3-ball with four fixed boundary endpoints, which models the enzyme-bound DNA synaptic complex while the exterior DNA forms a complementary tangle.
 
@@ -3709,7 +3709,7 @@
 
 **Remember:** Closing polymer backbones consistently lets knot polynomials classify trefoil and figure-eight folds in molecules.
 
-*Makes the theorem clean to state or prove.* Rank \#12292. MSC 57Z15 (Relations of manifolds and cell complexes with chemistry), 57Z10. arXiv q-bio.BM, math.GT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#9305. MSC 57Z15 (Relations of manifolds and cell complexes with chemistry), 57Z10. arXiv q-bio.BM, math.GT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A molecular knot is a single cyclic (or canonically closed) molecular backbone embedded in ℝ³ in a nontrivial knot type, classified by topological knot invariants such as the Alexander or Jones polynomial.
 
@@ -3727,7 +3727,7 @@
 
 **Remember:** Donaldson's theorem diagonalizes definite smooth 4-manifold forms over ℤ, proving Freedman's E₈ is non-smoothable.
 
-*Rules out counterexamples.* Rank \#1640. MSC 57K41 (Invariants of 4-manifolds (including Donaldson and Seiberg-Witten invariants)), 57R10. arXiv math.GT. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#1603. MSC 57K41 (Invariants of 4-manifolds (including Donaldson and Seiberg-Witten invariants)), 57R10. arXiv math.GT. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A smooth four-manifold is one with an atlas whose transition maps are smooth. The intersection form of a closed oriented four-manifold pairs second homology classes modulo torsion by signed intersection. The form is definite when all nonzero classes have squares of one strict sign.
 
@@ -3745,7 +3745,7 @@
 
 **Remember:** Lifting the Kauffman state cube to a bigraded homology recovers the Jones polynomial as χ and detects the unknot.
 
-*Makes the theorem clean to state or prove.* Rank \#3493. MSC 57K18 (Homology theories in knot theory (Khovanov, Heegaard-Floer, etc.)), 57K10, 57R58. arXiv math.GT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#4057. MSC 57K18 (Homology theories in knot theory (Khovanov, Heegaard-Floer, etc.)), 57K10, 57R58. arXiv math.GT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Take a knot diagram with n crossings. Each crossing can be smoothed in two ways, so there are 2ⁿ smoothings, each a set of circles, at the corners of a cube. Let V be the free abelian group on 1 and x. A corner gets one tensor factor V for each circle. Along an edge two circles merge or one splits. A merge maps 1 ⊗ 1 to 1, 1 ⊗ x and x ⊗ 1 to x, and x ⊗ x to 0. A split maps 1 to 1 ⊗ x + x ⊗ 1 and x to x ⊗ x. With signs these maps give a differential, and Khovanov homology is its homology. The reduced version keeps the terms in which a marked circle carries x.
 
@@ -3766,7 +3766,7 @@
 
 **Remember:** Filtering Heegaard Floer chains by a knot lifts Δ<sub>K</sub>(t) to bigraded groups whose top degree detects genus and fibering.
 
-*Makes the theorem clean to state or prove.* Rank \#4465. MSC 57K18 (Homology theories in knot theory (Khovanov, Heegaard-Floer, etc.)), 57K14. arXiv math.GT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#8317. MSC 57K18 (Homology theories in knot theory (Khovanov, Heegaard-Floer, etc.)), 57K14. arXiv math.GT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Knot Floer homology HFK̂(K) is a bigraded abelian group built from a doubly pointed Heegaard diagram for K by counting pseudoholomorphic disks in the symmetric product of the Heegaard surface.
 
@@ -3785,7 +3785,7 @@
 
 **Remember:** Compactifying Teichmüller space to a ball with projective foliations lets Brouwer's theorem classify Mod(S).
 
-*True by definition.* Rank \#5986. MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)), 37E30, 30F60. arXiv math.GT, math.DS. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#10226. MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)), 37E30, 30F60. arXiv math.GT, math.DS. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let S be a closed orientable surface of genus g ≥ 2. Its Teichmüller space T(S) is the space of hyperbolic metrics on S, those of constant curvature −1, up to isotopy, which is deformation by homeomorphisms that can be moved continuously to the identity. The Thurston compactification sends each metric to the function that gives the geodesic length of every simple closed curve, viewed up to scale, and takes the closure of the image.
 
@@ -3804,7 +3804,7 @@
 
 **Remember:** A pseudo-Anosov map stretches one transverse foliation by λ &gt; 1 and shrinks the other by 1/λ, fixing no curve.
 
-*True by definition.* Rank \#10415. MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)), 37E30. arXiv math.GT, math.DS. Level 4: research. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#10819. MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)), 37E30. arXiv math.GT, math.DS. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A measured foliation on a closed surface is a foliation by curves called leaves, with finitely many singular points, together with a transverse measure, which gives a width to each arc that crosses the leaves. A homeomorphism f of the surface is pseudo-Anosov if it preserves a transverse pair of measured foliations and multiplies their transverse measures by λ and 1/λ for some number λ &gt; 1.
 
@@ -3823,7 +3823,7 @@
 
 **Remember:** Restricting to simply connected smooth 5-manifolds reduces diffeomorphism completely to H₂(M; ℤ), its linking form, and w₂.
 
-*Makes the theorem clean to state or prove.* Rank \#10438. MSC 57K50 (Low-dimensional manifolds of specific dimension 5 or higher), 57R65. arXiv math.GT. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#7881. MSC 57K50 (Low-dimensional manifolds of specific dimension 5 or higher), 57R65. arXiv math.GT. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A closed simply connected smooth 5-manifold carries an integral second homology group H₂(M; ℤ), a skew-symmetric torsion linking form on Tor H₂(M; ℤ), and a second Stiefel–Whitney class w₂(M) ∈ H²(M; ℤ/2).
 
@@ -3841,7 +3841,7 @@
 
 **Remember:** Taking essential curves as vertices and disjoint collections as simplices builds a δ-hyperbolic complex for Mod(S).
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11164. MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)), 20F65, 20F67. arXiv math.GT, math.GR. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11690. MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)), 20F65, 20F67. arXiv math.GT, math.GR. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The curve complex C(S) of a surface S has a vertex for each essential simple closed curve up to homotopy; essential means that the curve bounds neither a disk nor a disk with one puncture. A finite set of vertices spans a simplex when the curves can be made pairwise disjoint.
 
@@ -3860,7 +3860,7 @@
 
 **Remember:** Weighting surgery links by quantum dimensions and dividing ±1-unknot factors cancels Kirby moves in RT theory.
 
-*True by definition.* Rank \#12226. MSC 57K16 (Finite-type and quantum invariants, topological quantum field theories (TQFT)), 81T45. arXiv math.QA. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#13358. MSC 57K16 (Finite-type and quantum invariants, topological quantum field theories (TQFT)), 81T45. arXiv math.QA. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Reshetikhin–Turaev link evaluation colors each component of a framed link by the sum of simple labels weighted by quantum dimension. Let u and v be its values on isolated unknots of framing +1 and −1, both nonzero. The normalized Reshetikhin–Turaev surgery value divides the link evaluation by u for each positive and by v for each negative eigenvalue of the linking matrix.
 
@@ -3878,7 +3878,7 @@
 
 **Remember:** Bounding a locally flat disk in B⁴ forces Δ<sub>K</sub>(t) = f(t)f(t⁻¹), making every topologically slice knot have square det.
 
-*Rules out counterexamples.* Rank \#12566. MSC 57K14 (Knot polynomials), 57K10. arXiv math.GT. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#11860. MSC 57K14 (Knot polynomials), 57K10. arXiv math.GT. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A knot is topologically slice if it bounds a locally flat disk in the four-ball that meets the boundary sphere exactly in the knot. Locally flat means that near each point the disk looks like a flat plane in four-space, or a half-plane at the boundary.
 
@@ -3896,7 +3896,7 @@
 
 **Remember:** Extending invariants via v(K×) = v(K₊) − v(K₋) makes order-n values on n-singular knots depend only on chords.
 
-*True by definition.* Rank \#12578. MSC 57K16 (Finite-type and quantum invariants, topological quantum field theories (TQFT)). arXiv math.GT. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#12784. MSC 57K16 (Finite-type and quantum invariants, topological quantum field theories (TQFT)). arXiv math.GT. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A knot invariant v extends to knots with double points by v(K×) = v(K₊) − v(K₋), the difference of the positive and negative resolutions. It has degree at most n if it vanishes on all knots with n + 1 double points. The chord diagram of a singular knot records which pairs of points on the circle its double points join.
 
@@ -3915,7 +3915,7 @@
 
 **Remember:** Averaging ⟨φ\*ω, \[M\]⟩ over φ : π₁(M) → G turns group 3-cocycles into triangulation-free 3-manifold invariants.
 
-*True by definition.* Rank \#13194. MSC 57K31 (Invariants of 3-manifolds (including skein modules, character varieties)), 20J06, 81T45. arXiv math.GT, hep-th. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#11707. MSC 57K31 (Invariants of 3-manifolds (including skein modules, character varieties)), 20J06, 81T45. arXiv math.GT, hep-th. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Fix a finite group G and a class ω ∈ H³(BG; U(1)). For a closed, connected, oriented 3-manifold M, set Z(M) = (1/\|G\|) Σ\_φ ⟨φ\*ω, \[M\]⟩. The sum runs over homomorphisms φ: π₁(M) → G, each read as a map M → BG, and \[M\] is the fundamental class.
 
@@ -3934,7 +3934,7 @@
 
 **Remember:** Virtual diagrams modulo detour moves match knots in thickened surfaces up to handle stabilization.
 
-*True by definition.* Rank \#13430. MSC 57K12 (Generalized knots (virtual knots, welded knots, quandles, etc.)). arXiv math.GT. Level 4: research. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#13072. MSC 57K12 (Generalized knots (virtual knots, welded knots, quandles, etc.)). arXiv math.GT. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A virtual link diagram marks each crossing as classical or virtual. Virtual isotopy is generated by classical Reidemeister moves and detours, which redraw an arc that meets only virtual crossings and mark every new crossing virtual. The surface link of a virtual diagram lives in a thickened surface, where an added handle carries one strand of each virtual crossing.
 
@@ -3952,7 +3952,7 @@
 
 **Remember:** Modulating volume-1 marked metric graphs builds a contractible Teichmüller analogue on which Out(F<sub>n</sub>) acts properly.
 
-*Makes the theorem clean to state or prove.* Rank \#10465. MSC 57M07 (Topological methods in group theory), 20F28. arXiv math.GR, math.GT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#10252. MSC 57M07 (Topological methods in group theory), 20F28. arXiv math.GR, math.GT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Culler–Vogtmann Outer space CV<sub>n</sub> is the space of volume-1 metric graphs equipped with a homotopy equivalence (marking) from a fixed rose with n petals, up to marking-preserving isometry.
 
@@ -3970,7 +3970,7 @@
 
 **Remember:** Requiring an orientation-preserving diffeomorphism of S³ to have finite order forces its fixed circle to be unknotted.
 
-*Makes the theorem clean to state or prove.* Rank \#10496. MSC 57M60 (Group actions on manifolds and cell complexes in low dimensions), 57S25. arXiv math.GT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#13480. MSC 57M60 (Group actions on manifolds and cell complexes in low dimensions), 57S25. arXiv math.GT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A periodic symmetry of S³ is a nontrivial orientation-preserving diffeomorphism f : S³ → S³ of finite order whose fixed-point set Fix(f), when nonempty, is by Smith theory a 1-dimensional circle.
 
@@ -3988,7 +3988,7 @@
 
 **Remember:** Merging parallel arcs at tangent switches with no bigon faces turns measured surface laminations into linear edge weights.
 
-*Makes the theorem clean to state or prove.* Rank \#11199. MSC 57M50 (General geometric structures on low-dimensional manifolds), 57K20. arXiv math.GT. Level 4: research. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#12666. MSC 57M50 (General geometric structures on low-dimensional manifolds), 57K20. arXiv math.GT. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A train track on a surface is an embedded graph whose edges meet tangentially at finite vertices called switches, with complementary regions excluding smooth disks, bigons, and nullgons.
 
@@ -4006,7 +4006,7 @@
 
 **Remember:** Infinite towers of self-plumbed disks turn out to be topological 2-handles D² × ℝ², classifying topological 4-manifolds.
 
-*Makes the theorem clean to state or prove.* Rank \#2556. MSC 57N70 (Cobordism and concordance in topological manifolds), 57K40. arXiv math.GT. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#8573. MSC 57N70 (Cobordism and concordance in topological manifolds), 57K40. arXiv math.GT. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Casson handle is an open 4-manifold constructed as the infinite union of kinky handles (disks with finitely many transverse self-intersections whose double-point loops are capped by further kinky handles at each stage).
 
@@ -4024,7 +4024,7 @@
 
 **Remember:** Stating the generalized Poincaré conjecture separately in TOP, PL, and DIFF explains why it holds in all dims for TOP.
 
-*Makes the theorem clean to state or prove.* Rank \#3530. MSC 57N30 (Engulfing in topological manifolds), 57N99. arXiv math.GT. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#8528. MSC 57N30 (Engulfing in topological manifolds), 57N99. arXiv math.GT. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** In a fixed category (TOP, PL, or DIFF), the generalized Poincaré conjecture asks whether every closed n-manifold homotopy equivalent to Sⁿ is isomorphic in that category to the standard n-sphere.
 
@@ -4042,7 +4042,7 @@
 
 **Remember:** Suspending a non-simply-connected homology sphere twice yields a genuine topological sphere whose triangulation is not PL.
 
-*Makes the theorem clean to state or prove.* Rank \#5307. MSC 57N60 (Cellularity in topological manifolds), 57Q15. arXiv math.GT. Level 4: research. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#10550. MSC 57N60 (Cellularity in topological manifolds), 57Q15. arXiv math.GT. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The double suspension Σ²X = S¹ \* X of a homology n-sphere X is the join of X with a circle, carrying a natural simplicial triangulation whenever X is triangulated.
 
@@ -4060,7 +4060,7 @@
 
 **Remember:** Requiring nested spheres to come from ball embeddings excludes wildness so the gap is always S<sup>n−1</sup> × \[0,1\].
 
-*Rules out counterexamples.* Rank \#6019. MSC 57N45 (Flatness and tameness of topological manifolds), 57N50. arXiv math.GT. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#12435. MSC 57N45 (Flatness and tameness of topological manifolds), 57N50. arXiv math.GT. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Given a homeomorphism h : ℝⁿ → ℝⁿ mapping the closed unit ball B into its interior, the region B \\ h(int B) is the topological shell trapped between the two locally flat spheres ∂B and h(∂B).
 
@@ -4078,7 +4078,7 @@
 
 **Remember:** Pulling smooth structures back along Tⁿ \\ Dⁿ ↪︎ ℝⁿ proves every orientation-preserving homeomorphism of ℝⁿ is stable.
 
-*Makes the theorem clean to state or prove.* Rank \#6733. MSC 57N37 (Isotopy and pseudo-isotopy), 57N45. arXiv math.GT. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#12853. MSC 57N37 (Isotopy and pseudo-isotopy), 57N45. arXiv math.GT. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A homeomorphism of ℝⁿ is stable if it is a finite composition of homeomorphisms each equal to the identity on some nonempty open set; Kirby's torus trick immerses Tⁿ \\ Dⁿ into ℝⁿ to pull back structures to a compact torus.
 
@@ -4096,7 +4096,7 @@
 
 **Remember:** Capping the E₈ plumbing with a fake 4-ball creates a closed topological 4-manifold with no smooth or simplicial structure.
 
-*Rules out counterexamples.* Rank \#6759. MSC 57N70 (Cobordism and concordance in topological manifolds), 57K40. arXiv math.GT. Level 4: research. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#10549. MSC 57N70 (Cobordism and concordance in topological manifolds), 57K40. arXiv math.GT. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The E₈ manifold is the unique closed, simply connected topological 4-manifold whose intersection form on H₂(M; ℤ) is the positive-definite even unimodular E₈ lattice of signature 8.
 
@@ -4114,7 +4114,7 @@
 
 **Remember:** Forgetting linear norms collapses every infinite-dimensional separable Banach or Fréchet space to the topology of ℓ².
 
-*Makes the theorem clean to state or prove.* Rank \#7741. MSC 57N17 (Topology of topological vector spaces), 46A04. arXiv math.GT, math.FA. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#11378. MSC 57N17 (Topology of topological vector spaces), 46A04. arXiv math.GT, math.FA. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A separable Fréchet space is a complete, metrizable, locally convex topological vector space containing a countable dense subset (including all separable infinite-dimensional Banach spaces).
 
@@ -4132,7 +4132,7 @@
 
 **Remember:** Shrinking every nondegenerate fiber arbitrarily small by ambient homeomorphisms proves a quotient X/G is homeomorphic to X.
 
-*Makes the theorem clean to state or prove.* Rank \#8964. MSC 57N60 (Cellularity in topological manifolds), 57N45. arXiv math.GT. Level 4: research. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove.* Rank \#13381. MSC 57N60 (Cellularity in topological manifolds), 57N45. arXiv math.GT. Level 4: research. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A decomposition G of a metric space X satisfies Bing's shrinking criterion if for every ε &gt; 0 and open saturated cover U of the nondegenerate elements, an ambient homeomorphism supported in U shrinks every element of G to diameter &lt; ε without moving points outside U by more than ε.
 
@@ -4150,7 +4150,7 @@
 
 **Remember:** Partitioning a singular space into manifold strata with tubular projections restores isotopy lemmas purely topologically.
 
-*Makes the theorem clean to state or prove.* Rank \#9746. MSC 57N80 (Stratifications in topological manifolds), 58A35. arXiv math.GT. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#13111. MSC 57N80 (Stratifications in topological manifolds), 58A35. arXiv math.GT. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Thom–Mather (abstract) stratified space is a topological space partitioned into manifold strata equipped with compatible tubular neighborhoods, projections, and radial distance functions governing how strata fit together.
 
@@ -4168,7 +4168,7 @@
 
 **Remember:** Exhausting by Whitehead-linked solid tori builds a contractible open 3-manifold that is not simply connected at infinity.
 
-*Rules out counterexamples.* Rank \#10522. MSC 57N30 (Engulfing in topological manifolds), 57N60. arXiv math.GT. Level 4: research. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#12058. MSC 57N30 (Engulfing in topological manifolds), 57N60. arXiv math.GT. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The Whitehead manifold is the union of an ascending chain of solid tori in S³ where each solid torus embeds inside the next as a Whitehead double (null-homotopic but not inside a 3-ball).
 
@@ -4186,7 +4186,7 @@
 
 **Remember:** Every n-microbundle contains a genuine fiber bundle with fiber ℝⁿ unique up to isotopy, turning tangent germs into bundles.
 
-*Makes the theorem clean to state or prove.* Rank \#10551. MSC 57N55 (Microbundles and block bundles), 57R22. arXiv math.GT. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#13472. MSC 57N55 (Microbundles and block bundles), 57R22. arXiv math.GT. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A refinement of an n-microbundle (E, i, p) over B is an open neighborhood V ⊂ E of the zero section i(B) on which p\|<sub>V</sub> : V → B is a locally trivial fiber bundle with fiber ℝⁿ and structure group Homeo(ℝⁿ, 0).
 
@@ -4204,7 +4204,7 @@
 
 **Remember:** Since TOP/PL ≃ K(ℤ/2, 3), one class κ(M) ∈ H⁴(M; ℤ/2) decides if a manifold (n ≥ 5) admits a PL structure.
 
-*Makes the theorem clean to state or prove.* Rank \#11221. MSC 57N70 (Cobordism and concordance in topological manifolds), 57Q25. arXiv math.GT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#12623. MSC 57N70 (Cobordism and concordance in topological manifolds), 57Q25. arXiv math.GT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The Kirby–Siebenmann class κ(M) ∈ H⁴(M; ℤ/2) of a topological manifold M is the cohomology class obstructing a lift of its stable tangent microbundle from BTOP to BPL.
 
@@ -4222,7 +4222,7 @@
 
 **Remember:** Algebraically canceling one 1-handle and 2-handle builds a contractible 4-manifold bounded by a nontrivial homology sphere.
 
-*Rules out counterexamples.* Rank \#11243. MSC 57N70 (Cobordism and concordance in topological manifolds), 57K40. arXiv math.GT. Level 4: research. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#13474. MSC 57N70 (Cobordism and concordance in topological manifolds), 57K40. arXiv math.GT. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A Mazur manifold is a compact contractible smooth 4-manifold with boundary built from a 0-handle by attaching one 1-handle and one 2-handle whose attaching curve wraps algebraically once (but geometrically more than once) around the 1-handle.
 
@@ -4240,7 +4240,7 @@
 
 **Remember:** Quotienting non-degenerate ε-quadratic forms over ℤ\[π₁\] by hyperbolic planes defines the exact 4-periodic surgery groups L<sub>n</sub>.
 
-*True by definition.* Rank \#5339. MSC 57P10 (Poincaré duality spaces), 19G24. arXiv math.GT, math.KT. Level 4: research. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#9532. MSC 57P10 (Poincaré duality spaces), 19G24. arXiv math.GT, math.KT. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a ring with involution R (especially ℤ\[π₁\]), the even Wall quadratic L-group L<sub>2k</sub>(R) is the Witt group of non-degenerate (−1)<sup>k-quadratic</sup> forms on finitely generated free R-modules modulo stabilization by hyperbolic forms.
 
@@ -4258,7 +4258,7 @@
 
 **Remember:** Embedding a Poincaré space in ℝᵐ yields a unique spherical fibration whose bundle lifts control manifold existence.
 
-*Makes the theorem clean to state or prove.* Rank \#6058. MSC 57P10 (Poincaré duality spaces), 57R67. arXiv math.GT, math.AT. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#8093. MSC 57P10 (Poincaré duality spaces), 57R67. arXiv math.GT, math.AT. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** For a finite n-dimensional Poincaré space X embedded in a high-dimensional Euclidean space ℝ<sup>n+k</sup>, the Spivak normal spherical fibration is the homotopy fiber of the boundary inclusion ∂N ↪︎ N of a regular neighborhood N of X.
 
@@ -4276,7 +4276,7 @@
 
 **Remember:** Pairing a degree-1 map M → X with a bundle cover turns manifold realization into computable normal invariants \[X, G/O\].
 
-*Makes the theorem clean to state or prove.* Rank \#6792. MSC 57P10 (Poincaré duality spaces), 57R67. arXiv math.GT. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#6559. MSC 57P10 (Poincaré duality spaces), 57R67. arXiv math.GT. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A degree-one normal map (f, b) : M → X to an n-dimensional Poincaré complex X consists of a degree-1 map f : M → X from a closed n-manifold together with a bundle map b covering f from the stable normal bundle of M to a bundle over X; cobordism classes of these form the normal invariants 𝒩(X).
 
@@ -4294,7 +4294,7 @@
 
 **Remember:** Treating a finite complex as stably dual to its complement in Sⁿ lifts Alexander duality to stable homotopy theory.
 
-*True by definition.* Rank \#9001. MSC 57P10 (Poincaré duality spaces), 55P25. arXiv math.AT, math.GT. Level 4: research. Mechanism: Test Against Probes.
+*True by definition.* Rank \#12063. MSC 57P10 (Poincaré duality spaces), 55P25. arXiv math.AT, math.GT. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** In the stable homotopy category, an n-dual D<sub>n</sub> X of a finite CW complex X ⊂ Sⁿ is a complex homotopy equivalent to Sⁿ \\ X (shifted by suspension), inducing a canonical pairing X ∧ D<sub>n</sub> X → Sⁿ.
 
@@ -4312,7 +4312,7 @@
 
 **Remember:** Collapsing a wild Cantor family of tame arcs in ℝ³ gives a non-manifold homology manifold whose product with ℝ is ℝ⁴.
 
-*Rules out counterexamples.* Rank \#9776. MSC 57P05 (Local properties of generalized manifolds), 57N60. arXiv math.GT. Level 4: research. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#13438. MSC 57P05 (Local properties of generalized manifolds), 57N60. arXiv math.GT. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Bing's dogbone space is the quotient of ℝ³ obtained by collapsing each component of an uncountable nested family of tame arcs (built from intertwined figure-eight handles) to a single point.
 
@@ -4330,7 +4330,7 @@
 
 **Remember:** Equipping a chain complex with a symmetric diagonal and cap duality class μ defines algebraic Poincaré complexes.
 
-*True by definition.* Rank \#9808. MSC 57P10 (Poincaré duality spaces), 57R67. arXiv math.GT, math.AT. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#13470. MSC 57P10 (Poincaré duality spaces), 57R67. arXiv math.GT, math.AT. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An algebraic n-dimensional Poincaré complex is a chain complex C with a homotopy-symmetric chain diagonal Δ : C → C ⊗ C and a class μ ∈ H<sub>n</sub>(C) whose cap product (⌢ μ) : H<sup>k</sup>(C) → H<sub>n−k</sub>(C) is an isomorphism for all 0 ≤ k ≤ n.
 
@@ -4348,7 +4348,7 @@
 
 **Remember:** Allowing local homology to vanish at boundary points keeps homology manifolds closed under boundaries and manifold factors.
 
-*Makes the theorem clean to state or prove.* Rank \#11974. MSC 57P05 (Local properties of generalized manifolds), 57N65. arXiv math.GT. Level 4: research. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#13209. MSC 57P05 (Local properties of generalized manifolds), 57N65. arXiv math.GT. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** A homology n-manifold with boundary is a locally compact finite-cohomological-dimension space whose local homology H\_\*(X, X \\ {x}) is either H\_\*(ℝⁿ, ℝⁿ \\ {0}) at interior points or zero at boundary points.
 
@@ -4366,7 +4366,7 @@
 
 **Remember:** Requiring local homology H\_\*(X, X \\ {x}) ≅ H\_\*(ℝⁿ, ℝⁿ \\ {0}) keeps Poincaré duality without Euclidean charts.
 
-*True by definition.* Rank \#13259. MSC 57P05 (Local properties of generalized manifolds), 57N65. arXiv math.GT. Level 4: research. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#13446. MSC 57P05 (Local properties of generalized manifolds), 57N65. arXiv math.GT. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An n-dimensional homology (generalized) manifold is a finite-dimensional locally compact space X whose local homology H<sub>p</sub>(X, X \\ {x}; ℤ) equals ℤ for p = n and 0 otherwise at every point x ∈ X.
 
@@ -4384,7 +4384,7 @@
 
 **Remember:** Accepting cone vertices in PL caps an h-cobordism cylinder into Sⁿ, whereas smoothing fails and creates exotic spheres.
 
-*Makes the theorem clean to state or prove.* Rank \#6093. MSC 57Q25 (Comparison of PL-structures: classification, Hauptvermutung), 57R60. arXiv math.GT. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#12679. MSC 57Q25 (Comparison of PL-structures: classification, Hauptvermutung), 57R60. arXiv math.GT. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** In the PL category, the cone over a PL (n−1)-sphere is a PL n-ball whose apex vertex has a PL-sphere link, whereas coning a diffeomorphism of S<sup>n−1</sup> loses differentiability at the origin.
 
@@ -4402,7 +4402,7 @@
 
 **Remember:** Ruling out an order-2 Rokhlin-1 homology 3-sphere proves non-triangulable topological manifolds exist in all dim ≥ 5.
 
-*Rules out counterexamples.* Rank \#6823. MSC 57Q15 (Triangulating manifolds), 57N60. arXiv math.GT. Level 4: research. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#12254. MSC 57Q15 (Triangulating manifolds), 57N60. arXiv math.GT. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A topological manifold M is triangulable if it is homeomorphic to the geometric realization of some simplicial complex (not necessarily a combinatorial PL triangulation).
 
@@ -4420,7 +4420,7 @@
 
 **Remember:** The Hopf construction sends orthogonal twists π<sub>r</sub>(SO) into π<sub>r</sub><sup>S</sup>, measuring exotic spheres modulo parallelizable ones.
 
-*True by definition.* Rank \#6859. MSC 57Q50 (Microbundles and block bundles), 55Q50. arXiv math.AT, math.GT. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#10588. MSC 57Q50 (Microbundles and block bundles), 55Q50. arXiv math.AT, math.GT. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Whitehead's J-homomorphism J : π<sub>r</sub>(SO(q)) → π<sub>r+q</sub>(S<sup>q</sup>) takes a map S<sup>r</sup> → SO(q), views it as S<sup>r</sup> × S<sup>q−1</sup> → S<sup>q−1</sup>, and applies the Hopf construction on the join S<sup>r</sup> \* S<sup>q−1</sup> = S<sup>r+q</sup> → S<sup>q</sup>; stabilizing yields J : π<sub>r</sub>(SO) → π<sub>r</sub><sup>S</sup>.
 
@@ -4438,7 +4438,7 @@
 
 **Remember:** Modding K₁(ℤπ₁) by ±π₁ isolates Wh(π₁), where τ(f) = 0 characterizes simple homotopy equivalence and vanishes for π₁ = 1.
 
-*True by definition.* Rank \#7772. MSC 57Q10 (Simple homotopy type, Whitehead torsion, Reidemeister-Franz torsion, etc.), 19B28. arXiv math.GT, math.KT. Level 4: research. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#7923. MSC 57Q10 (Simple homotopy type, Whitehead torsion, Reidemeister-Franz torsion, etc.), 19B28. arXiv math.GT, math.KT. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Whitehead group Wh(G) of a group G is the quotient of K₁(ℤG) = GL(ℤG)/\[GL(ℤG), GL(ℤG)\] by the subgroup of trivial units ±g (g ∈ G); every homotopy equivalence f : X → Y of finite CW complexes defines a torsion τ(f) ∈ Wh(π₁(Y)).
 
@@ -4456,7 +4456,7 @@
 
 **Remember:** Engulfing complementary dual skeleta into two PL balls proves every PL homotopy n-sphere (n ≥ 5) is PL-homeomorphic to Sⁿ.
 
-*Makes the theorem clean to state or prove.* Rank \#7804. MSC 57Q30 (Engulfing), 57Q25. arXiv math.GT. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#12664. MSC 57Q30 (Engulfing), 57Q25. arXiv math.GT. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** PL engulfing (Stallings–Zeeman) stretches a PL ball (or open collar) by ambient PL isotopy inside a k-connected PL n-manifold to swallow any subpolyhedron of dimension ≤ k when codimension ≥ 3.
 
@@ -4474,7 +4474,7 @@
 
 **Remember:** Gluing disk bundles over spheres by swapping base and fiber disks builds manifolds realizing any tree intersection form.
 
-*True by definition.* Rank \#7835. MSC 57Q35 (Embeddings and immersions in PL-topology), 57R65. arXiv math.GT. Level 4: research. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#12281. MSC 57Q35 (Embeddings and immersions in PL-topology), 57R65. arXiv math.GT. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Plumbing two rank-n disk bundles D(E<sub>1</sub>), D(E<sub>2</sub>) over n-manifolds identifies a product neighborhood Dⁿ × Dⁿ in one with Dⁿ × Dⁿ in the other via the coordinate swap (x, y) ↦ (y, x), straightening corners.
 
@@ -4492,7 +4492,7 @@
 
 **Remember:** A single class κ(f) ∈ H³(M; ℤ/2) vanishes iff a homeomorphism between PL manifolds (dim ≥ 5) is isotopic to a PL map.
 
-*Makes the theorem clean to state or prove.* Rank \#9843. MSC 57Q37 (Isotopy in PL-topology), 57Q25. arXiv math.GT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#13440. MSC 57Q37 (Isotopy in PL-topology), 57Q25. arXiv math.GT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For a homeomorphism f : N → M between m-dimensional PL manifolds (m ≥ 5), the relative Kirby–Siebenmann (Casson–Sullivan) invariant κ(f) ∈ H³(M; ℤ/2) measures the difference between the two PL structures via TOP/PL ≃ K(ℤ/2, 3).
 
@@ -4510,7 +4510,7 @@
 
 **Remember:** Taking dim ker D − dim coker D cancels dimension jumps, equating an elliptic operator's index to a topological integral.
 
-*Makes the theorem clean to state or prove.* Rank \#555. MSC 57R57 (Applications of global analysis to structures on manifolds), 58J20, 35J56. arXiv math.DG, math.AT. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#556. MSC 57R57 (Applications of global analysis to structures on manifolds), 58J20, 35J56. arXiv math.DG, math.AT. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The analytical index of an elliptic differential operator D between smooth vector bundles on a closed manifold M is ind(D) = dim ker(D) − dim coker(D), which is finite because elliptic operators are Fredholm.
 
@@ -4528,7 +4528,7 @@
 
 **Remember:** Counting finite-energy gradient flows between critical loops or connections builds homology despite infinite indices.
 
-*Makes the theorem clean to state or prove.* Rank \#2583. MSC 57R58 (Floer homology), 53D40. arXiv math.SG, math.GT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#1469. MSC 57R58 (Floer homology), 53D40. arXiv math.SG, math.GT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Floer homology forms a chain complex from critical points of an action functional (such as the symplectic or Chern–Simons functional), with differential counting rigid finite-energy gradient flow trajectories between them.
 
@@ -4546,7 +4546,7 @@
 
 **Remember:** A smooth manifold homeomorphic but not diffeomorphic to ℝ⁴ exists only in dim 4, exposing the topological-smooth gap.
 
-*Rules out counterexamples.* Rank \#2610. MSC 57R55 (Differentiable structures in differential topology), 57K41. arXiv math.GT. Level 4: research. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#5610. MSC 57R55 (Differentiable structures in differential topology), 57K41. arXiv math.GT. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** An exotic ℝ⁴ is a smooth 4-manifold that is homeomorphic to standard Euclidean 4-space ℝ⁴ yet admits no diffeomorphism onto ℝ⁴.
 
@@ -4564,7 +4564,7 @@
 
 **Remember:** Equipping stable normal bundles with complex structures makes the cobordism ring MU\_\* isomorphic to Lazard's universal ring.
 
-*Makes the theorem clean to state or prove.* Rank \#2919. MSC 57R77 (Complex cobordism (U- and SU-cobordism)), 55N22, 19L41. arXiv math.AT. Level 4: research. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove.* Rank \#1799. MSC 57R77 (Complex cobordism (U- and SU-cobordism)), 55N22, 19L41. arXiv math.AT. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** Complex cobordism Ω<sup>U\_\*</sup> = π\_\*(MU) classifies closed smooth manifolds whose stable normal bundle carries a complex vector bundle structure, up to stably almost complex cobordism.
 
@@ -4582,7 +4582,7 @@
 
 **Remember:** Quadratic forms over ℤ\[π\] modulo hyperbolic summands isolate the exact obstruction to surgering a normal map.
 
-*Makes the theorem clean to state or prove.* Rank \#3564. MSC 57R67 (Surgery obstructions, Wall groups), 19G24. arXiv math.GT, math.KT. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#5791. MSC 57R67 (Surgery obstructions, Wall groups), 19G24. arXiv math.GT, math.KT. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Wall's surgery obstruction group L<sub>n</sub>(ℤ\[π\]) is the Witt-type group of nonsingular quadratic forms (for n even) or formations (for n odd) over the group ring ℤ\[π\], defined modulo hyperbolic forms.
 
@@ -4600,7 +4600,7 @@
 
 **Remember:** Inverting equivariant Euler classes localizes integrals of equivariantly closed forms on torus manifolds to fixed points.
 
-*Makes the theorem clean to state or prove.* Rank \#4494. MSC 57R91 (Equivariant algebraic topology of manifolds), 53D20. arXiv math.SG, math.AT. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#10206. MSC 57R91 (Equivariant algebraic topology of manifolds), 53D20. arXiv math.SG, math.AT. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In the Cartan model of torus-equivariant cohomology, an equivariantly closed form α satisfies (d − ι<sub>X</sub>)α = 0 for the fundamental vector field X of a torus action on a closed manifold M.
 
@@ -4618,7 +4618,7 @@
 
 **Remember:** Taking the alternating cohomology trace on an elliptic complex localizes Lefschetz numbers to isolated fixed points.
 
-*Makes the theorem clean to state or prove.* Rank \#6125. MSC 57R57 (Applications of global analysis to structures on manifolds), 58J20. arXiv math.DG, math.GT. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#6718. MSC 57R57 (Applications of global analysis to structures on manifolds), 58J20. arXiv math.DG, math.GT. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a geometric endomorphism T lifting a map f: M → M with simple fixed points to an elliptic complex of bundles E•, the Lefschetz number is the alternating sum ∑ (−1)<sup>i</sup> Tr(T\* \| H<sup>i</sup>(E•)).
 
@@ -4636,7 +4636,7 @@
 
 **Remember:** Stratifying the function space by Morse and birth-death singularities turns 1-parameter handle moves into isotopy proofs.
 
-*Makes the theorem clean to state or prove.* Rank \#7868. MSC 57R50 (Differential topological aspects of diffeomorphisms), 57R70. arXiv math.GT. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#11834. MSC 57R50 (Differential topological aspects of diffeomorphisms), 57R70. arXiv math.GT. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Cerf theory analyzes generic 1-parameter families f<sub>t</sub>: M → ℝ of smooth functions by stratifying C<sup>∞</sup>(M, ℝ) into Morse functions (codimension 0) and walls of cubic birth-death singularities and handle-slide crossings (codimension 1).
 
@@ -4654,7 +4654,7 @@
 
 **Remember:** Lifting circle homeomorphisms to ℝ defines an integer Euler cocycle bounded by 1, giving \|e\| ≤ 2g − 2 at once.
 
-*True by definition.* Rank \#9029. MSC 57R22 (Topology of vector bundles and fiber bundles), 37E10, 20J06. arXiv math.GT, math.DS. Level 4: research. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#11665. MSC 57R22 (Topology of vector bundles and fiber bundles), 37E10, 20J06. arXiv math.GT, math.DS. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** Let a group G act on the circle ℝ/ℤ by orientation-preserving homeomorphisms, and lift each g to the homeomorphism g̃ of ℝ that commutes with x ↦ x + 1 and has 0 ≤ g̃(0) &lt; 1. The Euler cocycle is the integer c(g, h) with g̃h̃ = (gh)̃ + c(g, h). Its class in H<sup>2</sup>(G; ℤ) is the Euler class of the action, and for a surface group the Euler number e is the value of this class on the fundamental class of the surface.
 
@@ -4672,7 +4672,7 @@
 
 **Remember:** Transgressing from the tautological trivial connection on π\*P to the pullback yields Chern–Simons forms directly.
 
-*True by definition.* Rank \#9872. MSC 57R20 (Characteristic classes and numbers in differential topology), 53C08. arXiv math.DG, math.AT. Level 4: research. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#3931. MSC 57R20 (Characteristic classes and numbers in differential topology), 53C08. arXiv math.DG, math.AT. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Chern–Simons form of a connection on a principal bundle π: P → M is a form on the total space P. The pulled-back bundle π\*P = P ×<sub>M</sub> P has the tautological section p ↦ (p,p), which gives a trivial connection. The Chern–Simons form is the transgression form from that trivial connection to the pulled-back connection, whose derivative is the pulled-back characteristic form.
 
@@ -4692,7 +4692,7 @@
 
 **Remember:** Fully dualizable values at a point determine framed n-TQFTs (cobordism hypothesis), making natural maps invertible.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10587. MSC 57R56 (Topological quantum field theories (aspects of differential topology)), 18M05. arXiv math.QA, math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#8043. MSC 57R56 (Topological quantum field theories (aspects of differential topology)), 18M05. arXiv math.QA, math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A fully extended framed n-dimensional topological field theory (TQFT) is a symmetric monoidal functor from framed bordisms Bordₙ to a symmetric monoidal (∞,n)-category 𝒞. An (∞,n)-category has morphisms between morphisms at every level, and those above level n are invertible. A morphism of theories is a symmetric monoidal natural transformation.
 
@@ -4710,7 +4710,7 @@
 
 **Remember:** Integrating a curvature-weighted Gaussian over odd variables gives a Thom form whose zero-section pullback is Pf(Ω).
 
-*True by definition.* Rank \#10622. MSC 57R20 (Characteristic classes and numbers in differential topology), 58A50, 81T45. arXiv math.DG, math-ph. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#12236. MSC 57R20 (Characteristic classes and numbers in differential topology), 58A50, 81T45. arXiv math.DG, math-ph. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let E be an oriented Euclidean vector bundle of rank 2m with a metric connection of curvature Ω. The Mathai–Quillen form U is a Berezin integral over odd fibre variables of a Gaussian in the fibre point x, with Ω in the exponent. It is closed, decays like exp(−\|x\|²) on each fibre and has fibre integral one, so it represents the Thom class.
 
@@ -4728,7 +4728,7 @@
 
 **Remember:** Dropping submersion rank from foliation cocycles yields Haefliger structures with a classifying space BΓ<sub>q</sub>.
 
-*Makes the theorem clean to state or prove.* Rank \#10650. MSC 57R32 (Classifying spaces for foliations; Gelfand-Fuks cohomology), 57R30, 58H10. arXiv math.GT, math.AT. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#13098. MSC 57R32 (Classifying spaces for foliations; Gelfand-Fuks cohomology), 57R30, 58H10. arXiv math.GT, math.AT. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A codimension-q Haefliger structure on a space X is a 1-cocycle of local maps into ℝ<sup>q</sup> glued by germs of local diffeomorphisms of ℝ<sup>q</sup> (the groupoid Γ<sub>q</sub>), without requiring the local maps to be submersions.
 
@@ -4746,7 +4746,7 @@
 
 **Remember:** Extracting normal bundles of fixed-point strata reduces equivariant bordism of G-manifolds to computable bundle bordism.
 
-*Makes the theorem clean to state or prove.* Rank \#11259. MSC 57R85 (Equivariant cobordism), 57S15. arXiv math.AT, math.GT. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#13488. MSC 57R85 (Equivariant cobordism), 57S15. arXiv math.AT, math.GT. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Equivariant bordism Ω<sup>G</sup><sub>n</sub> classifies closed smooth G-manifolds up to G-equivariant cobordism, and the fixed-point homomorphism records the equivariant normal bundle of the fixed-point submanifold M<sup>G</sup>.
 
@@ -4764,7 +4764,7 @@
 
 **Remember:** Allowing limit sets of codimension ≥ 2 lets noncompact moduli spaces represent honest integral homology classes.
 
-*Makes the theorem clean to state or prove.* Rank \#11646. MSC 57R95 (Realizing cycles by submanifolds), 53D45. arXiv math.GT, math.SG. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#11694. MSC 57R95 (Realizing cycles by submanifolds), 53D45. arXiv math.GT, math.SG. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A pseudocycle is a smooth map f from an oriented manifold, with image of compact closure, whose limit set has codimension at least two. The limit set consists of the limits of f(xₙ) for sequences xₙ that leave every compact set. Codimension two means that smooth maps from manifolds at least two dimensions smaller cover it.
 
@@ -4782,7 +4782,7 @@
 
 **Remember:** Defining a string structure as a lift to the homotopy fiber of ½p₁ makes vanishing ½p₁ necessary and sufficient.
 
-*True by definition.* Rank \#12242. MSC 57R15 (Specialized structures on manifolds (spin manifolds, framed manifolds, etc.)), 55R40, 53C27. arXiv math.AT, math.DG. Level 4: research. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#11208. MSC 57R15 (Specialized structures on manifolds (spin manifolds, framed manifolds, etc.)), 55R40, 53C27. arXiv math.AT, math.DG. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A string structure on a spin manifold X is a homotopy lift of its spin classifying map f to BString(n). Here BString(n) is the homotopy fibre of a map λ from BSpin(n) to K(ℤ,4) that represents ½p₁, half the first Pontryagin class. Equivalently, a string structure is a chosen nullhomotopy of λ ∘ f.
 
@@ -4801,7 +4801,7 @@
 
 **Remember:** For a foliation ker α with dα = β ∧ α, integrating β ∧ dβ defines a secondary class obstructing foliated cobordism.
 
-*Makes the theorem clean to state or prove.* Rank \#13201. MSC 57R30 (Foliations in differential topology; geometric theory), 57R20. arXiv math.DG, math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#3862. MSC 57R30 (Foliations in differential topology; geometric theory), 57R20. arXiv math.DG, math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A cooriented codimension-one foliation is the kernel of a nowhere-zero one-form α, and dα = β ∧ α for some one-form β. Its Godbillon–Vey number, on a closed oriented three-manifold, is the integral of β ∧ dβ.
 
@@ -4819,7 +4819,7 @@
 
 **Remember:** By Newman's theorem and Gleason–Yamabe, faithful compact manifold actions are Lie groups iff no p-adic group ℤ<sub>p</sub> can act.
 
-*Rules out counterexamples.* Rank \#9067. MSC 57S10 (Compact groups of homeomorphisms), 57S17. arXiv math.GT, math.GR. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#11682. MSC 57S10 (Compact groups of homeomorphisms), 57S17. arXiv math.GT, math.GR. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Hilbert–Smith conjecture asserts that every locally compact topological group acting faithfully and continuously on a connected topological manifold must be a Lie group.
 
@@ -4837,7 +4837,7 @@
 
 **Remember:** Requiring a half-dimensional torus action to look locally like Tⁿ on ℂⁿ encodes cohomology in orbit polytopes.
 
-*Makes the theorem clean to state or prove.* Rank \#11670. MSC 57S12 (Toric topology), 57R91. arXiv math.AT, math.GT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#8366. MSC 57S12 (Toric topology), 57R91. arXiv math.AT, math.GT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A torus action of Tⁿ on a 2n-manifold M is locally standard if every point has a Tⁿ-invariant neighborhood equivariantly diffeomorphic to an open subset of the standard coordinate action of Tⁿ on ℂⁿ.
 
@@ -4855,7 +4855,7 @@
 
 **Remember:** Fibering contractible complex structures M(S) over contractible T(S) = M(S)/Diff₀(S) makes Diff₀(S) contractible.
 
-*True by definition.* Rank \#12905. MSC 57S05 (Topological properties of groups of homeomorphisms or diffeomorphisms), 30F60, 58D05. arXiv math.GT, math.DG. Level 4: research. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#2969. MSC 57S05 (Topological properties of groups of homeomorphisms or diffeomorphisms), 30F60, 58D05. arXiv math.GT, math.DG. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Let S be a closed oriented surface of genus g ≥ 2. Let M(S) be the space of all smooth complex structures on S that agree with its orientation, and let Diff<sub>0</sub>(S) be the group of diffeomorphisms of S isotopic to the identity, which acts on M(S) by pullback. Teichmüller space is defined as the quotient T(S) = M(S)/Diff<sub>0</sub>(S).
 
@@ -4874,7 +4874,7 @@
 
 **Remember:** A locally standard Tⁿ-action over a simple polytope makes equivariant cohomology its Stanley–Reisner face ring.
 
-*True by definition.* Rank \#13350. MSC 57S12 (Toric topology), 52B11. arXiv math.AT, math.GT. Level 4: research. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#13293. MSC 57S12 (Toric topology), 52B11. arXiv math.AT, math.GT. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A quasitoric manifold is a closed smooth 2n-manifold with a smooth, locally standard action of the n-torus Tⁿ whose orbit space is an n-dimensional simple convex polytope P.
 
@@ -4892,7 +4892,7 @@
 
 **Remember:** Simplicially gluing n-tuples \[g₁\|…\|g<sub>n</sub>\] builds a functorial model of BG whose cellular chains are the algebraic bar complex.
 
-*Makes the theorem clean to state or prove.* Rank \#3593. MSC 57T30 (Bar and cobar constructions), 55R35. arXiv math.AT. Level 4: research. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#4274. MSC 57T30 (Bar and cobar constructions), 55R35. arXiv math.AT. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The geometric bar construction BG = \|N•G\| is the geometric realization of the nerve of a topological group G, with n-simplices Gⁿ and face maps multiplying adjacent entries, mirrored algebraically by the Eilenberg–Mac Lane bar complex B(C\_\*(G)).
 
@@ -4910,7 +4910,7 @@
 
 **Remember:** Indexing higher associativity homotopies by convex associahedra K<sub>n</sub> characterizes exactly which spaces are loop spaces ΩX.
 
-*Makes the theorem clean to state or prove.* Rank \#4528. MSC 57T25 (Homology and cohomology of H-spaces), 55P48. arXiv math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#8816. MSC 57T25 (Homology and cohomology of H-spaces), 55P48. arXiv math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** An A<sub>∞</sub>-space is an H-space equipped with a coherent hierarchy of higher associativity homotopies parameterized by the Stasheff associahedra K<sub>n</sub>, whose vertices represent parenthesizations of n inputs.
 
@@ -4928,7 +4928,7 @@
 
 **Remember:** Taking derived Tor over H<sup>\*</sup>(B) builds a spectral sequence converging to the cohomology of any pullback fibration.
 
-*Makes the theorem clean to state or prove.* Rank \#4561. MSC 57T35 (Applications of Eilenberg-Moore spectral sequences), 55T20. arXiv math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#10373. MSC 57T35 (Applications of Eilenberg-Moore spectral sequences), 55T20. arXiv math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For a pullback square of a fibration p: E → B along f: X → B over a simply connected base B, the Eilenberg–Moore spectral sequence has E₂-page Tor<sup>-p,q</sup><sub>H<sup>\*</sup>(B)</sub>(H<sup>\*</sup>(X), H<sup>\*</sup>(E)) constructed from the two-sided bar complex.
 
@@ -4946,7 +4946,7 @@
 
 **Remember:** Compatible product and coproduct force commutative graded Hopf algebras over 𝔽<sub>p</sub> into monogenic tensor factors.
 
-*Makes the theorem clean to state or prove.* Rank \#6894. MSC 57T05 (Hopf algebras (aspects of homology and homotopy of topological groups)), 57T10. arXiv math.AT. Level 4: research. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#4396. MSC 57T05 (Hopf algebras (aspects of homology and homotopy of topological groups)), 57T10. arXiv math.AT. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A graded connected Hopf algebra over a field k is simultaneously a graded associative algebra and coassociative coalgebra whose comultiplication Δ: A → A ⊗ A is an algebra homomorphism, with an antipode.
 
@@ -4964,7 +4964,7 @@
 
 **Remember:** Classifying filled electron bands over the Brillouin torus by Chern or ℤ/2 bundle invariants forces gapless boundary modes.
 
-*Makes the theorem clean to state or prove.* Rank \#3621. MSC 57Z05 (Relations of manifolds and cell complexes with physics), 82D20. arXiv cond-mat.mes-hall, math-ph. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#4459. MSC 57Z05 (Relations of manifolds and cell complexes with physics), 82D20. arXiv cond-mat.mes-hall, math-ph. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A topological insulator is a gapped crystal whose bundle of occupied Bloch eigenstates over the Brillouin torus T<sup>d</sup> carries a nontrivial topological invariant (such as the first Chern number or Kane–Mele ℤ/2 index).
 

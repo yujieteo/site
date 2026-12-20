@@ -2,7 +2,7 @@
 
 **Remember:** Characters are homomorphisms G → 𝕋; shifting a nontrivial character rescales its sum, forcing orthogonality.
 
-*True by definition.* Rank \#1821. MSC 43A40 (Character groups and dual objects), 43A70. arXiv math.NT, math.FA. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#281. MSC 43A40 (Character groups and dual objects), 43A70. arXiv math.NT, math.FA. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A character of a finite abelian group G is a group homomorphism χ: G → 𝕋 into the unit circle of complex numbers. The character group Ĝ consists of all characters of G under pointwise multiplication.
 
@@ -20,7 +20,7 @@
 
 **Remember:** With no proper invariant subspaces, any intertwiner's kernel and image must be trivial or full (Schur's lemma).
 
-*True by definition.* Rank \#2148. MSC 43A65 (Representations of groups, semigroups, etc. (aspects of abstract harmonic analysis)). arXiv math.RT. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#595. MSC 43A65 (Representations of groups, semigroups, etc. (aspects of abstract harmonic analysis)). arXiv math.RT. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A representation V of a group G is irreducible if its only G-invariant subspaces are {0} and V. An intertwining map φ: M → N is a linear map satisfying φ(g·v) = g·φ(v) for all g ∈ G.
 
@@ -38,7 +38,7 @@
 
 **Remember:** Forming formal linear combinations ∑ f(g)g turns group convolution into associative algebra multiplication.
 
-*True by definition.* Rank \#5051. MSC 43A20 (L<sup>1-algebras</sup> on groups, semigroups, etc.). arXiv math.RT, math.FA. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#322. MSC 43A20 (L<sup>1-algebras</sup> on groups, semigroups, etc.). arXiv math.RT, math.FA. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The complex group algebra ℂ\[G\] of a finite group G is the free vector space with basis G, whose multiplication extends the group law by bilinearity. Under f ↦ ∑<sub>g ∈ G</sub> f(g)g, the product of two functions is their convolution (f ∗ h)(x) = ∑<sub>y ∈ G</sub> f(y)h(y⁻¹x).
 
@@ -56,7 +56,7 @@
 
 **Remember:** Integrating any inner product over a compact group's probability Haar measure makes every action unitary.
 
-*True by definition.* Rank \#3405. MSC 43A77 (Harmonic analysis on general compact groups), 43A65. arXiv math.RT, math.FA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#128. MSC 43A77 (Harmonic analysis on general compact groups), 43A65. arXiv math.RT, math.FA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** On a compact topological group K with normalized bi-invariant Haar probability measure dk, the averaged inner product of a continuous representation π on V is ⟨u, v⟩<sub>K</sub> = ∫<sub>K</sub> ⟨π(k)u, π(k)v⟩ dk.
 
@@ -74,7 +74,7 @@
 
 **Remember:** Using scaling-invariant measure dx/x and characters x<sup>iξ</sup>, x = e<sup>u</sup> turns Mellin convolution into Fourier products.
 
-*True by definition.* Rank \#12619. MSC 43A32 (Other transforms and operators of Fourier type), 43A70. arXiv math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4014. MSC 43A32 (Other transforms and operators of Fourier type), 43A70. arXiv math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Mellin convolution on the positive numbers is (f ∗ g)(x) = ∫f(y)g(x/y)dy/y, using the scaling-invariant measure dy/y. The Mellin transform of f at the imaginary point iξ is ∫f(x)x<sup>(iξ)</sup>dx/x.
 
@@ -90,7 +90,7 @@
 
 **Remember:** Uniqueness of left Haar measure forces right shifts to rescale it by a continuous homomorphism Δ: G → ℝ\_+<sup>×</sup>.
 
-*True by definition.* Rank \#857. MSC 43A05 (Measures on groups and semigroups, etc.), 28C10, 22D05. arXiv math.FA, math.GR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#92. MSC 43A05 (Measures on groups and semigroups, etc.), 28C10, 22D05. arXiv math.FA, math.GR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A left Haar measure μ on a locally compact Hausdorff group G is a nonzero Radon measure satisfying μ(gE) = μ(E) for all g ∈ G and Borel sets E. For each x ∈ G, the modular function Δ(x) &gt; 0 is the unique scalar with μ(Ex) = Δ(x)μ(E).
 
@@ -109,7 +109,7 @@
 
 **Remember:** Integrating against multiplicative characters χ(x+y) = χ(x)χ(y) splits L¹(G) convolution into pointwise products.
 
-*True by definition.* Rank \#1310. MSC 43A25 (Fourier and Fourier-Stieltjes transforms on locally compact and other abelian groups), 43A20. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#202. MSC 43A25 (Fourier and Fourier-Stieltjes transforms on locally compact and other abelian groups), 43A20. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** On a locally compact abelian group, a character χ is a continuous homomorphism to the unit circle, so χ(x+y) = χ(x)χ(y). The Fourier transform at χ integrates f against the conjugate of χ using Haar measure.
 
@@ -125,7 +125,7 @@
 
 **Remember:** Compact-group matrix coefficients form a point-separating \*-algebra, yielding the Peter–Weyl basis of L²(G).
 
-*True by definition.* Rank \#1413. MSC 43A77 (Harmonic analysis on general compact groups). arXiv math.RT, math.FA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#1478. MSC 43A77 (Harmonic analysis on general compact groups). arXiv math.RT, math.FA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The trigonometric polynomials on a compact group G are the finite linear combinations of matrix coefficients g ↦ ⟨π(g)u, v⟩ of finite-dimensional continuous unitary representations π of G.
 
@@ -143,7 +143,7 @@
 
 **Remember:** Requiring \[φ(x<sub>i</sub>−x<sub>j</sub>)\] ≥ 0 matches positive spectral weights on Ĝ, identifying φ with μ̂ for μ ≥ 0 (Bochner).
 
-*True by definition.* Rank \#1741. MSC 43A35 (Positive definite functions on groups, semigroups, etc.), 43A25, 22B10. arXiv math.FA, math.PR. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#1613. MSC 43A35 (Positive definite functions on groups, semigroups, etc.), 43A25, 22B10. arXiv math.FA, math.PR. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A continuous function φ on a locally compact abelian group G is positive definite if ∑<sub>i,j</sub> c<sub>i</sub> conj(c<sub>j</sub>) φ(x<sub>i</sub> − x<sub>j</sub>) ≥ 0 for every finite choice of x<sub>1</sub>,…,x<sub>n</sub> ∈ G and c<sub>1</sub>,…,c<sub>n</sub> ∈ ℂ.
 
@@ -162,7 +162,7 @@
 
 **Remember:** Viewing the Fourier transform as the Gelfand transform of L¹(G) proves Riemann–Lebesgue on every LCA group.
 
-*True by definition.* Rank \#2864. MSC 43A25 (Fourier and Fourier-Stieltjes transforms on locally compact and other abelian groups), 46J05. arXiv math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#4101. MSC 43A25 (Fourier and Fourier-Stieltjes transforms on locally compact and other abelian groups), 46J05. arXiv math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The spectrum of a commutative Banach algebra is the set of its nonzero multiplicative linear functionals, with the topology of pointwise convergence. The Gelfand transform of an element a is the function φ ↦ φ(a) on the spectrum.
 
@@ -178,7 +178,7 @@
 
 **Remember:** Calibrating the dual Haar measure μ̂ on Ĝ makes Fourier inversion exact and Plancherel unitary on every LCA group.
 
-*Makes the theorem clean to state or prove.* Rank \#3008. MSC 43A50 (Convergence of Fourier series and of inverse transforms), 43A25, 43A05. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#5072. MSC 43A50 (Convergence of Fourier series and of inverse transforms), 43A25, 43A05. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Given a Haar measure μ on a locally compact abelian group G, its dual (Plancherel) measure μ̂ is the unique Haar measure on the Pontryagin dual Ĝ for which the inversion integral ∫\_Ĝ f̂(χ) χ(x) dμ̂(χ) recovers f(x) without an extra constant factor.
 
@@ -197,7 +197,7 @@
 
 **Remember:** A left-invariant probability mean forces 1 ≥ 2 on any paradoxical decomposition, proving F₂ is non-amenable.
 
-*True by definition.* Rank \#3165. MSC 43A07 (Means on groups, semigroups, etc.; amenable groups), 20E05. arXiv math.GR. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#1545. MSC 43A07 (Means on groups, semigroups, etc.; amenable groups), 20E05. arXiv math.GR. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A discrete group G is amenable if it has an invariant mean: a finitely additive measure μ on all subsets of G with μ(G) = 1 and μ(gA) = μ(A) for every g in G. G is paradoxical if it has pairwise disjoint subsets A<sub>1</sub>, …, A<sub>n</sub>, B<sub>1</sub>, …, B<sub>m</sub> and elements g<sub>i</sub>, h<sub>j</sub> such that the sets g<sub>i</sub> A<sub>i</sub> cover G and the sets h<sub>j</sub> B<sub>j</sub> also cover G.
 
@@ -213,7 +213,7 @@
 
 **Remember:** Norm-≤1 bounds on L¹→L<sup>∞</sup> and L²→L² interpolate directly to ‖f̂‖<sub>p'</sub> ≤ ‖f‖<sub>p</sub> on every LCA group (Hausdorff–Young).
 
-*Makes the theorem clean to state or prove.* Rank \#4052. MSC 43A25 (Fourier and Fourier-Stieltjes transforms on locally compact and other abelian groups), 43A15, 42A38. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#5369. MSC 43A25 (Fourier and Fourier-Stieltjes transforms on locally compact and other abelian groups), 43A15, 42A38. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** On a locally compact abelian group G with dual Haar measure on Ĝ, the Fourier transform is viewed as a single linear operator acting simultaneously from L¹(G) to L<sup>∞</sup>(Ĝ) and from L²(G) to L²(Ĝ) with conjugate exponents 1/p + 1/p' = 1.
 
@@ -232,7 +232,7 @@
 
 **Remember:** Finite sets with \|gS △ S\| &lt; ε\|S\| certify amenability immediately for intervals in ℤ and balls of slow growth.
 
-*True by definition.* Rank \#4185. MSC 43A07 (Means on groups, semigroups, etc.; amenable groups), 20F69. arXiv math.GR. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#6161. MSC 43A07 (Means on groups, semigroups, etc.; amenable groups), 20F69. arXiv math.GR. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A discrete group is amenable, in Følner's form, if each finite set K and each ε &gt; 0 admit a Følner set S. A Følner set is a nonempty finite set with \|gS △ S\| &lt; ε\|S\| for every g ∈ K.
 
@@ -248,7 +248,7 @@
 
 **Remember:** Completing L¹(G) in sup\_π ‖π(f)‖ builds C\*(G), putting unitary G-actions in bijection with C\*-representations.
 
-*True by definition.* Rank \#4628. MSC 43A30 (Fourier and Fourier-Stieltjes transforms on nonabelian groups and on semigroups, etc.), 43A65, 22D25. arXiv math.OA, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#6554. MSC 43A30 (Fourier and Fourier-Stieltjes transforms on nonabelian groups and on semigroups, etc.), 43A65, 22D25. arXiv math.OA, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The full group C\*-algebra C\*(G) of a locally compact group G is the completion of L¹(G) under the universal C\*-norm ‖f‖<sub>C\*</sub> = sup\_π ‖π(f)‖, where π ranges over all strongly continuous unitary representations of G.
 
@@ -266,7 +266,7 @@
 
 **Remember:** Fixed-point amenability on compact convex sets immediately fixes a probability measure on any compact G-space.
 
-*True by definition.* Rank \#4778. MSC 43A07 (Means on groups, semigroups, etc.; amenable groups), 37A15. arXiv math.GR, math.DS. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#6408. MSC 43A07 (Means on groups, semigroups, etc.; amenable groups), 37A15. arXiv math.GR, math.DS. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A locally compact group G is amenable if each of its continuous affine actions on a compact convex set has a common fixed point. Here a compact convex set means a nonempty compact convex subset of a locally convex Hausdorff space.
 
@@ -284,7 +284,7 @@
 
 **Remember:** Applying an L¹ multiplier T to an approximate identity yields a weak-\* limit measure μ ∈ M(G) with Tf = μ ∗ f.
 
-*True by definition.* Rank \#5845. MSC 43A22 (Homomorphisms and multipliers of function spaces on groups, semigroups, etc.), 43A10, 43A25. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#8761. MSC 43A22 (Homomorphisms and multipliers of function spaces on groups, semigroups, etc.), 43A10, 43A25. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** An L¹(G) multiplier on a locally compact group G is a bounded linear operator T : L¹(G) → L¹(G) commuting with right translations (equivalently, on an LCA group, multiplying f̂ by a symbol m on Ĝ).
 
@@ -303,7 +303,7 @@
 
 **Remember:** SU(2)/SO(3) matrix entries D<sup>j</sup><sub>mm'</sub>(g) form a complete L² basis whose m'=0 column gives spherical harmonics.
 
-*True by definition.* Rank \#5998. MSC 43A75 (Harmonic analysis on specific compact groups), 43A77, 22E70. arXiv math.RT, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#4856. MSC 43A75 (Harmonic analysis on specific compact groups), 43A77, 22E70. arXiv math.RT, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Wigner D-matrix D<sup>j</sup>(g) of spin j ∈ (1/2)ℕ is the (2j + 1) × (2j + 1) unitary matrix representing g ∈ SU(2) (and SO(3) for integer j) in the standard angular-momentum eigenbasis \|j, m⟩.
 
@@ -322,7 +322,7 @@
 
 **Remember:** Defining Ind<sub>H</sub><sup>G</sup> as H-equivariant functions on G makes it adjoint to restriction (Frobenius reciprocity).
 
-*True by definition.* Rank \#6156. MSC 43A65 (Representations of groups, semigroups, etc. (aspects of abstract harmonic analysis)), 43A85. arXiv math.RT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#4421. MSC 43A65 (Representations of groups, semigroups, etc. (aspects of abstract harmonic analysis)), 43A85. arXiv math.RT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** For a representation (σ, V) of a subgroup H ≤ G, the induced representation Ind<sub>H</sub><sup>G</sup> σ acts by translation on H-equivariant functions f: G → V satisfying f(gh) = σ(h⁻¹)f(g) (square-integrable on G/H in the unitary setting).
 
@@ -341,7 +341,7 @@
 
 **Remember:** When every unitary π obeys ‖π(f)‖ ≤ ‖λ(f)‖ on L¹(G), full and reduced norms coincide, equating C\*(G) and C\*<sub>r</sub>(G).
 
-*True by definition.* Rank \#6298. MSC 43A07 (Means on groups, semigroups, etc.; amenable groups), 22D25. arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#9116. MSC 43A07 (Means on groups, semigroups, etc.; amenable groups), 22D25. arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The left regular representation λ of a locally compact group G acts on L²(G) by left translation. A unitary representation π is weakly contained in λ if ‖π(f)‖ ≤ ‖λ(f)‖ for all f ∈ L¹(G), where π(f) = ∫ f(g)π(g) dg. The full C\*-norm of f is the supremum of ‖π(f)‖ over all π, and the reduced norm is ‖λ(f)‖.
 
@@ -360,7 +360,7 @@
 
 **Remember:** Splitting f(y)g(y⁻¹x) into three Hölder factors with bi-invariant Haar measure yields ‖f∗g‖<sub>r</sub> ≤ ‖f‖<sub>p</sub> ‖g‖<sub>q</sub>.
 
-*True by definition.* Rank \#6751. MSC 43A15 (L<sup>p-spaces</sup> and other function spaces on groups, semigroups, etc.). arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#8163. MSC 43A15 (L<sup>p-spaces</sup> and other function spaces on groups, semigroups, etc.). arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** On a unimodular locally compact group G with bi-invariant Haar measure μ, the convolution of measurable functions is (f ∗ g)(x) = ∫<sub>G</sub> f(y) g(y⁻¹x) dμ(y), with conjugate exponents satisfying 1/p + 1/q = 1 + 1/r (1 ≤ p, q, r ≤ ∞).
 
@@ -378,7 +378,7 @@
 
 **Remember:** Left translation on L²(G) turns L¹(G) convolution into a faithful unitary \*-representation λ.
 
-*True by definition.* Rank \#6906. MSC 43A65 (Representations of groups, semigroups, etc. (aspects of abstract harmonic analysis)). arXiv math.FA, math.RT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2938. MSC 43A65 (Representations of groups, semigroups, etc. (aspects of abstract harmonic analysis)). arXiv math.FA, math.RT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The left regular representation λ of a locally compact group G acts on L²(G) by (λ(g)f)(x) = f(g⁻¹x), integrating to the convolution representation λ(h)f = h ∗ f for h ∈ L¹(G).
 
@@ -396,7 +396,7 @@
 
 **Remember:** Unit-integral nonnegative bumps in shrinking neighborhoods of e replace the missing Dirac unit in L¹(G).
 
-*True by definition.* Rank \#7695. MSC 43A20 (L<sup>1-algebras</sup> on groups, semigroups, etc.), 43A55, 22B10. arXiv math.FA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#2236. MSC 43A20 (L<sup>1-algebras</sup> on groups, semigroups, etc.), 43A55, 22B10. arXiv math.FA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An approximate identity in L¹(G) is a net {f<sub>V</sub>} of nonnegative continuous functions of integral 1, supported in shrinking compact neighborhoods V of the identity e of a locally compact group G.
 
@@ -414,7 +414,7 @@
 
 **Remember:** When π(G)v is dense, φ(h⁻¹g) = ⟨π(g)v, π(h)v⟩ fixes all inner products, making GNS realizations unique.
 
-*Rules out counterexamples.* Rank \#8154. MSC 43A35 (Positive definite functions on groups, semigroups, etc.), 43A65. arXiv math.RT. Level 3: graduate. Mechanism: Define by Universal Property.
+*Rules out counterexamples.* Rank \#11165. MSC 43A35 (Positive definite functions on groups, semigroups, etc.), 43A65. arXiv math.RT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A function φ on a group is positive definite if all matrices \[φ(xᵢ⁻¹xⱼ)\] are positive semidefinite. A realization of φ is a continuous unitary representation π with a vector v such that φ(g) = ⟨π(g)v,v⟩. It is cyclic if the translates π(g)v span a dense subspace.
 
@@ -430,7 +430,7 @@
 
 **Remember:** Factoring all compact-group maps through the universal Bohr compactification bG turns AP(G) into C(bG).
 
-*True by definition.* Rank \#8287. MSC 43A60 (Almost periodic functions on groups and semigroups and their generalizations (recurrent functions, distal functions, etc.); almost automorphic functions), 43A40, 42A75. arXiv math.FA, math.GR. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#2477. MSC 43A60 (Almost periodic functions on groups and semigroups and their generalizations (recurrent functions, distal functions, etc.); almost automorphic functions), 43A40, 42A75. arXiv math.FA, math.GR. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The Bohr compactification of a topological group G is a compact Hausdorff group bG with a continuous homomorphism ι: G → bG through which every continuous homomorphism from G to any compact Hausdorff group factors uniquely. For LCA groups, bG is the Pontryagin dual of Ĝ with the discrete topology.
 
@@ -448,7 +448,7 @@
 
 **Remember:** Central approximate identities lie in Z(L¹(G)), so Schur's lemma makes them scalar on every Peter–Weyl block.
 
-*True by definition.* Rank \#8445. MSC 43A55 (Summability methods on groups, semigroups, etc.), 43A77, 43A20. arXiv math.FA, math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5784. MSC 43A55 (Summability methods on groups, semigroups, etc.), 43A77, 43A20. arXiv math.FA, math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A class (central) function on a compact group G satisfies k(hgh⁻¹) = k(g) for all g, h ∈ G; a central summability kernel is a nonnegative unit-mass approximate identity (k<sub>n</sub>) consisting of class functions.
 
@@ -467,7 +467,7 @@
 
 **Remember:** Testing characters uniformly on all of compact G traps near-1 characters in a small circle arc, isolating them.
 
-*True by definition.* Rank \#9035. MSC 43A40 (Character groups and dual objects), 22B05. arXiv math.FA, math.GR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#8736. MSC 43A40 (Character groups and dual objects), 22B05. arXiv math.FA, math.GR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The dual of a topological abelian group G consists of its characters, the continuous homomorphisms to the unit circle 𝕋. In the compact-open topology, two characters are close when they differ by less than ε at every point of a chosen compact set K.
 
@@ -485,7 +485,7 @@
 
 **Remember:** On discrete G, compact-open convergence is pointwise, realizing Ĝ as a closed subspace of the compact torus 𝕋<sup>G</sup>.
 
-*True by definition.* Rank \#9192. MSC 43A40 (Character groups and dual objects), 22B05, 54D30. arXiv math.FA, math.GR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#8400. MSC 43A40 (Character groups and dual objects), 22B05, 54D30. arXiv math.FA, math.GR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A character of a discrete abelian group G is a homomorphism to the circle 𝕋, and the dual is the set of characters. The compact-open topology on the dual is pointwise convergence, because the compact subsets of G are the finite ones.
 
@@ -503,7 +503,7 @@
 
 **Remember:** Pushing a Følner set F into large finite quotients G/N<sub>i</sub> keeps its edge-to-size ratio &lt; \|S\|δ, killing Cheeger gaps.
 
-*True by definition. Confidence: medium.* Rank \#9349. MSC 43A07 (Means on groups, semigroups, etc.; amenable groups), 05C48, 20E26. arXiv math.GR, math.CO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition. Confidence: medium.* Rank \#3143. MSC 43A07 (Means on groups, semigroups, etc.; amenable groups), 05C48, 20E26. arXiv math.GR, math.CO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A group G with finite generating set S is amenable, in Følner's form, if for every δ &gt; 0 there is a finite nonempty set F ⊂ G such that fewer than δ\|F\| elements of SF lie outside F. A family of finite graphs of bounded degree is an expander family if their Cheeger constants are bounded below by a positive number; the Cheeger constant is the least ratio of the number of edges leaving a vertex set to its size, over sets with at most half the vertices.
 
@@ -521,7 +521,7 @@
 
 **Remember:** Requiring w(xy) ≤ w(x)w(y) makes ‖f ∗ g‖<sub>w</sub> ≤ ‖f‖<sub>w</sub>‖g‖<sub>w</sub> at once, putting weighted L¹<sub>w</sub>(G) inside Gelfand theory.
 
-*True by definition.* Rank \#9907. MSC 43A20 (L<sup>1-algebras</sup> on groups, semigroups, etc.), 43A10, 46J05. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#9673. MSC 43A20 (L<sup>1-algebras</sup> on groups, semigroups, etc.), 43A10, 46J05. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Beurling weight on a locally compact group G is a positive measurable function w with w(xy) ≤ w(x)w(y) (submultiplicativity); the Beurling algebra L¹<sub>w</sub>(G) consists of functions with finite weighted norm ‖f‖<sub>w</sub> = ∫ \|f(x)\| w(x) dx.
 
@@ -540,7 +540,7 @@
 
 **Remember:** Cayley-graph boundary ratios \|∂F\| ≤ ε\|F\| encode amenability geometrically and transfer across quasi-isometries.
 
-*True by definition. Confidence: medium.* Rank \#10036. MSC 43A07 (Means on groups, semigroups, etc.; amenable groups), 20F65, 51F30. arXiv math.GR, math.MG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition. Confidence: medium.* Rank \#881. MSC 43A07 (Means on groups, semigroups, etc.; amenable groups), 20F65, 51F30. arXiv math.GR, math.MG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A finitely generated group is amenable, in Følner's form, if for every ε &gt; 0 its Cayley graph has a finite nonempty set F of vertices whose boundary has at most ε\|F\| elements. The boundary of F is the set of vertices outside F that are joined to F by an edge.
 
@@ -558,7 +558,7 @@
 
 **Remember:** Averaging ⟨π(g)u, π(g)v⟩ against a right-invariant mean builds an equivalent G-invariant inner product.
 
-*True by definition.* Rank \#10184. MSC 43A07 (Means on groups, semigroups, etc.; amenable groups), 43A65. arXiv math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7868. MSC 43A07 (Means on groups, semigroups, etc.; amenable groups), 43A65. arXiv math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A right-invariant mean M on a locally compact group G is a positive linear functional on L∞(G) with M(1) = 1 that ignores right translation. An amenable group has one. The averaged inner product of a bounded representation π on a Hilbert space is \[u,v\] = M(g ↦ ⟨π(g)u,π(g)v⟩).
 
@@ -574,7 +574,7 @@
 
 **Remember:** Averaging over compact K projects onto the unique K-fixed line ℝv, factoring ∫<sub>K</sub> φ(xky) dk = φ(x)φ(y) in one line.
 
-*True by definition.* Rank \#11081. MSC 43A90 (Harmonic analysis and spherical functions), 43A65. arXiv math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9081. MSC 43A90 (Harmonic analysis and spherical functions), 43A65. arXiv math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let a locally compact group act continuously on a Hilbert space by unitary operators. Suppose the vectors fixed by a compact subgroup K form a line spanned by a unit vector v. The spherical function of this action is φ(x) = ⟨xv,v⟩.
 
@@ -590,7 +590,7 @@
 
 **Remember:** Locally constant compactly supported functions replace Schwartz space on local fields and stay Fourier self-dual.
 
-*True by definition.* Rank \#11623. MSC 43A70 (Analysis on specific locally compact and other abelian groups), 43A25. arXiv math.NT, math.FA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#1658. MSC 43A70 (Analysis on specific locally compact and other abelian groups), 43A25. arXiv math.NT, math.FA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A non-Archimedean local field F (such as ℚ<sub>p</sub>) is a locally compact field complete under a discrete valuation with finite residue field, whose valuation ring 𝒪<sub>F</sub> is open and compact. The Bruhat–Schwartz space consists of locally constant compactly supported functions on F.
 
@@ -608,7 +608,7 @@
 
 **Remember:** When left Haar measure is also right-invariant, inversion rescales it by c with c² = 1, forcing c = 1.
 
-*True by definition.* Rank \#11901. MSC 43A05 (Measures on groups and semigroups, etc.). arXiv math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9108. MSC 43A05 (Measures on groups and semigroups, etc.). arXiv math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A left Haar measure on a locally compact Hausdorff group is a nonzero regular Borel measure, finite on compact sets and invariant under left translations. The group is unimodular if that measure is also invariant under right translations.
 
@@ -624,7 +624,7 @@
 
 **Remember:** Inner products of simple tensors multiply, making pointwise products of unitary coefficients unitary again.
 
-*True by definition.* Rank \#12005. MSC 43A30 (Fourier and Fourier-Stieltjes transforms on nonabelian groups and on semigroups, etc.), 43A65. arXiv math.FA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#12587. MSC 43A30 (Fourier and Fourier-Stieltjes transforms on nonabelian groups and on semigroups, etc.), 43A65. arXiv math.FA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Fourier–Stieltjes algebra of a locally compact group consists of all coefficients g ↦ ⟨π(g)u,v⟩ of strongly continuous unitary representations π. Here u and v are vectors in the Hilbert space of π.
 
@@ -642,7 +642,7 @@
 
 **Remember:** Convolving μ with its reflected conjugate turns Cesàro averages of \|μ̂(n)\|² into ∑\|μ({z})\|² (Wiener's lemma).
 
-*True by definition.* Rank \#12422. MSC 43A10 (Measure algebras on groups, semigroups, etc.), 43A25. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#9616. MSC 43A10 (Measure algebras on groups, semigroups, etc.), 43A25. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a finite complex Borel measure μ on the circle 𝕋, its Fourier–Stieltjes coefficients are μ̂(n) = ∫\_𝕋 z<sup>−n</sup> dμ(z), and its reflected conjugate measure μ' satisfies μ'(B) = conj(μ(B⁻¹)).
 
@@ -660,7 +660,7 @@
 
 **Remember:** Setting f\*(x) = Δ(x⁻¹) conj(f(x⁻¹)) compensates for right Haar scaling so L¹(G) convolution adjoints match.
 
-*Rules out counterexamples.* Rank \#12493. MSC 43A20 (L<sup>1-algebras</sup> on groups, semigroups, etc.), 43A05. arXiv math.FA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Rules out counterexamples.* Rank \#12401. MSC 43A20 (L<sup>1-algebras</sup> on groups, semigroups, etc.), 43A05. arXiv math.FA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Let G be a locally compact group with left Haar measure μ and modular function Δ, where μ(Ex) = Δ(x)μ(E). The adjoint of f ∈ L¹(G) is f\*(x) = Δ(x⁻¹) times the conjugate of f(x⁻¹). Equivalently, f\*μ is the conjugate of the measure fμ reflected through inversion x ↦ x⁻¹.
 
@@ -678,7 +678,7 @@
 
 **Remember:** Defining μ∗ν as the pushforward of μ×ν under multiplication makes continuous homomorphisms preserve convolution.
 
-*True by definition. Confidence: medium.* Rank \#12959. MSC 43A10 (Measure algebras on groups, semigroups, etc.). arXiv math.FA. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition. Confidence: medium.* Rank \#10629. MSC 43A10 (Measure algebras on groups, semigroups, etc.). arXiv math.FA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The convolution μ∗ν of two finite positive regular Borel measures on a locally compact group is the image of μ×ν under multiplication (x,y) ↦ xy. Concretely, ∫ f d(μ∗ν) = ∫∫ f(xy) dμ(x) dν(y) for each continuous compactly supported f.
 
@@ -694,7 +694,7 @@
 
 **Remember:** A convolution unit must mimic the point mass at e, which has an L¹(G) density if and only if G is discrete.
 
-*Rules out counterexamples.* Rank \#12997. MSC 43A20 (L<sup>1-algebras</sup> on groups, semigroups, etc.), 43A10. arXiv math.FA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#13161. MSC 43A20 (L<sup>1-algebras</sup> on groups, semigroups, etc.), 43A10. arXiv math.FA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The group algebra L¹(G) of a locally compact group G consists of the functions integrable against left Haar measure. Its product is convolution, (f∗g)(x) = ∫ f(y)g(y⁻¹x) dy.
 
@@ -710,7 +710,7 @@
 
 **Remember:** Matrix coefficients ⟨λ(g)u, v⟩ vanish at infinity, so the constant 1 lies in A(G) if and only if G is compact.
 
-*Rules out counterexamples.* Rank \#13044. MSC 43A30 (Fourier and Fourier-Stieltjes transforms on nonabelian groups and on semigroups, etc.). arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#10469. MSC 43A30 (Fourier and Fourier-Stieltjes transforms on nonabelian groups and on semigroups, etc.). arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The Fourier algebra of a locally compact group consists of the coefficients g ↦ ⟨λ(g)u,v⟩ of square-integrable functions u and v. Here λ(g) is left translation by g, and the product is pointwise multiplication.
 
@@ -728,7 +728,7 @@
 
 **Remember:** Translating ⟨π(g)u, v⟩ stays in a weakly compact Hilbert ball, making B(G) weakly almost periodic.
 
-*True by definition.* Rank \#13367. MSC 43A60 (Almost periodic functions on groups and semigroups and their generalizations (recurrent functions, distal functions, etc.); almost automorphic functions), 43A30. arXiv math.FA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#11503. MSC 43A60 (Almost periodic functions on groups and semigroups and their generalizations (recurrent functions, distal functions, etc.); almost automorphic functions), 43A30. arXiv math.FA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A bounded continuous function on a group is weakly almost periodic if its translates lie in a weakly compact set of bounded continuous functions. Weakly refers to the topology tested by every bounded linear functional on that space. A Fourier–Stieltjes function is a coefficient g ↦ ⟨π(g)u,v⟩ of a continuous unitary representation π.
 
@@ -748,7 +748,7 @@
 
 **Remember:** Open normal kernels form a basis at e in a profinite group, forcing every continuous character to factor finitely.
 
-*True by definition. Confidence: medium.* Rank \#13415. MSC 43A40 (Character groups and dual objects), 20E18. arXiv math.GR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition. Confidence: medium.* Rank \#10442. MSC 43A40 (Character groups and dual objects), 20E18. arXiv math.GR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A profinite group is an inverse limit of finite discrete groups. The kernels of the maps to these finite groups are open normal subgroups and form a neighbourhood basis of the identity. A character is a continuous homomorphism to the circle ℝ/ℤ.
 
@@ -764,7 +764,7 @@
 
 **Remember:** The restricted-product adele ring 𝔸<sub>K</sub> is locally compact and self-dual with K discrete cocompact (Tate's thesis).
 
-*True by definition.* Rank \#5232. MSC 43A70 (Analysis on specific locally compact and other abelian groups), 43A25. arXiv math.NT, math.FA. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#3201. MSC 43A70 (Analysis on specific locally compact and other abelian groups), 43A25. arXiv math.NT, math.FA. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a global field K, the adele ring 𝔸<sub>K</sub> is the restricted direct product of all completions K<sub>v</sub> with respect to the valuation rings 𝒪<sub>v</sub> at non-Archimedean places v, meaning all but finitely many coordinates lie in 𝒪<sub>v</sub>.
 
@@ -782,7 +782,7 @@
 
 **Remember:** Grading a nilpotent Lie algebra by bracket depth gives automorphic dilations δ\_λ scaling the sub-Laplacian by λ².
 
-*Makes the theorem clean to state or prove.* Rank \#8881. MSC 43A80 (Analysis on other specific Lie groups), 22E25, 53C17. arXiv math.CA, math.DG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#8014. MSC 43A80 (Analysis on other specific Lie groups), 22E25, 53C17. arXiv math.CA, math.DG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Carnot (stratified) group of step k is a connected, simply connected nilpotent Lie group whose Lie algebra splits as 𝔤 = V<sub>1</sub> ⊕ ⋯ ⊕ V<sub>k</sub> with \[V<sub>1</sub>, V<sub>j</sub>\] = V<sub>j+1</sub> and \[V<sub>1</sub>, V<sub>k</sub>\] = 0; scaling V<sub>j</sub> by λ<sup>j</sup> exponentiates to intrinsic group-automorphism dilations δ\_λ : G → G.
 
@@ -801,7 +801,7 @@
 
 **Remember:** Weyl-invariant entire functions of type R let c-function contour shifts force compact ball support on G/K.
 
-*Makes the theorem clean to state or prove.* Rank \#9745. MSC 43A85 (Harmonic analysis on homogeneous spaces), 43A90, 22E46. arXiv math.RT, math.FA. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#10901. MSC 43A85 (Harmonic analysis on homogeneous spaces), 43A90, 22E46. arXiv math.RT, math.FA. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** On a Riemannian symmetric space G/K of noncompact type with Iwasawa subgroup A and Weyl group W, the spherical Paley–Wiener space PW<sub>R</sub>(𝔞\*)<sup>W</sup> consists of W-invariant entire functions on 𝔞\*\_ℂ that are rapidly decreasing along 𝔞\* and grow at most like exp(R \|Im λ\|).
 
@@ -820,7 +820,7 @@
 
 **Remember:** Pairing a unitary action with a covariant projection measure on G/H classifies induced actions bijectively.
 
-*True by definition.* Rank \#10822. MSC 43A65 (Representations of groups, semigroups, etc. (aspects of abstract harmonic analysis)), 43A85. arXiv math.RT, math.FA. Level 4: research. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#13075. MSC 43A65 (Representations of groups, semigroups, etc. (aspects of abstract harmonic analysis)), 43A85. arXiv math.RT, math.FA. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A system of imprimitivity for a locally compact group G based on a G-space X is a pair (U, P) of a strongly continuous unitary representation U of G and a projection-valued Borel measure P on X satisfying U(g) P(E) U(g)⁻¹ = P(g·E).
 
@@ -838,7 +838,7 @@
 
 **Remember:** Replacing point products by probability convolutions δ<sub>x</sub> ∗ δ<sub>y</sub> lets double cosets K∖G/K carry harmonic analysis.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10965. MSC 43A62 (Harmonic analysis on hypergroups), 43A90, 43A10. arXiv math.FA, math.CA. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13389. MSC 43A62 (Harmonic analysis on hypergroups), 43A90, 43A10. arXiv math.FA, math.CA. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A locally compact (Dunkl–Jewett–Spector) hypergroup equips a locally compact Hausdorff space H with an associative, continuous convolution of probability measures (x, y) ↦ δ<sub>x</sub> ∗ δ<sub>y</sub>, an identity element, and an involution, relaxing single-valued group multiplication to multi-valued probability averages.
 
@@ -857,7 +857,7 @@
 
 **Remember:** A translation-invariant positive cone Γ\_+ ⊂ Ĝ defines analytic Hardy spaces Hᵖ(G) beyond the circle.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11409. MSC 43A17 (Analysis on ordered groups, H<sup>p-theory</sup>), 43A40, 06F20. arXiv math.FA, math.CA. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12361. MSC 43A17 (Analysis on ordered groups, H<sup>p-theory</sup>), 43A40, 06F20. arXiv math.FA, math.CA. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A linearly ordered abelian group Γ is specified by a positive cone Γ\_+ with 0 ∈ Γ\_+, Γ\_+ + Γ\_+ ⊆ Γ\_+, Γ\_+ ∩ (−Γ\_+) = {0}, and Γ\_+ ∪ (−Γ\_+) = Γ; for a compact abelian group G with dual Ĝ = Γ, the generalized Hardy space Hᵖ(G) consists of f ∈ Lᵖ(G) whose Fourier coefficients vanish off Γ\_+.
 
@@ -876,7 +876,7 @@
 
 **Remember:** The leading asymptotic coefficient c(λ) of zonal spherical functions gives the Plancherel density \|c(λ)\|⁻² dλ.
 
-*True by definition.* Rank \#11498. MSC 43A90 (Harmonic analysis and spherical functions), 43A80. arXiv math.RT, math.FA. Level 4: research. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#12733. MSC 43A90 (Harmonic analysis and spherical functions), 43A80. arXiv math.RT, math.FA. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a real semisimple Lie group G with maximal compact subgroup K and Iwasawa decomposition G = KAN, Harish-Chandra's c-function c(λ) is the leading asymptotic coefficient of the zonal spherical function φ\_λ(a) as a goes to infinity in the positive Weyl chamber.
 
@@ -895,7 +895,7 @@
 
 **Remember:** A proper conditionally negative definite Ψ: G → ℝ\_+ defines the Haagerup property, negating Kazhdan's property (T).
 
-*True by definition.* Rank \#12331. MSC 43A65 (Representations of groups, semigroups, etc. (aspects of abstract harmonic analysis)), 43A35. arXiv math.GR, math.OA. Level 4: research. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#13411. MSC 43A65 (Representations of groups, semigroups, etc. (aspects of abstract harmonic analysis)), 43A35. arXiv math.GR, math.OA. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A second-countable locally compact group G has the Haagerup property (a-T-menability) if it admits a proper continuous conditionally negative definite function Ψ: G → \[0, ∞) (equivalently, a proper isometric affine action on a Hilbert space).
 
@@ -914,7 +914,7 @@
 
 **Remember:** Negative semidefiniteness on zero-sum vectors makes e<sup>−tψ</sup> positive definite for all t &gt; 0 (Schoenberg).
 
-*True by definition.* Rank \#12811. MSC 43A35 (Positive definite functions on groups, semigroups, etc.). arXiv math.FA, math.PR. Level 4: research. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#8778. MSC 43A35 (Positive definite functions on groups, semigroups, etc.). arXiv math.FA, math.PR. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A symmetric function ψ: X × X → ℝ (or ψ(g⁻¹h) on a group) is conditionally negative definite if ∑<sub>i,j</sub> c<sub>i</sub> c<sub>j</sub> ψ(x<sub>i</sub>, x<sub>j</sub>) ≤ 0 whenever ∑<sub>i</sub> c<sub>i</sub> = 0.
 
@@ -932,7 +932,7 @@
 
 **Remember:** Every closed set in an LCA group G admits spectral synthesis in A(G) if and only if G is discrete (Malliavin).
 
-*Rules out counterexamples.* Rank \#13198. MSC 43A45 (Spectral synthesis on groups, semigroups, etc.). arXiv math.FA. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#12881. MSC 43A45 (Spectral synthesis on groups, semigroups, etc.). arXiv math.FA. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** For a locally compact abelian group G, A(G) is the algebra of Fourier transforms of integrable functions on the dual group, with their L¹ norm. A closed set E admits spectral synthesis if each function in A(G) vanishing on E is a norm limit of approximants in A(G). Each approximant must have compact support disjoint from E.
 
@@ -950,7 +950,7 @@
 
 **Remember:** Mixed L<sup>p,q</sup> norms of the short-time Fourier transform give window-independent modulation spaces and S<sub>0</sub>.
 
-*True by definition.* Rank \#13272. MSC 43A15 (L<sup>p-spaces</sup> and other function spaces on groups, semigroups, etc.), 43A32. arXiv math.FA, math.CA. Level 4: research. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#13182. MSC 43A15 (L<sup>p-spaces</sup> and other function spaces on groups, semigroups, etc.), 43A32. arXiv math.FA, math.CA. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** For a nonzero Schwartz window g ∈ 𝒮(ℝ<sup>d</sup>), the short-time Fourier transform is V<sub>g</sub> f(x, ω) = ∫ f(t) conj(g(t−x)) e<sup>−2πit·ω</sup> dt. The modulation space M<sup>p,q</sup>(ℝ<sup>d</sup>) consists of tempered distributions with finite mixed norm ‖V<sub>g</sub> f‖\_{L<sup>p,q</sup>(ℝ<sup>2d</sup>)}, with M<sup>1,1</sup> being Feichtinger's algebra S<sub>0</sub>.
 
@@ -969,7 +969,7 @@
 
 **Remember:** A closed set E supporting a nonzero Rajchman measure (μ̂ → 0) immediately fails to be a set of uniqueness.
 
-*True by definition.* Rank \#13338. MSC 43A46 (Special sets (thin sets, Kronecker sets, Helson sets, Ditkin sets, Sidon sets, etc.)), 43A10. arXiv math.CA, math.FA. Level 4: research. Mechanism: Test Against Probes.
+*True by definition.* Rank \#13442. MSC 43A46 (Special sets (thin sets, Kronecker sets, Helson sets, Ditkin sets, Sidon sets, etc.)), 43A10. arXiv math.CA, math.FA. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** A subset E ⊂ 𝕋 is a set of uniqueness if every trigonometric series ∑ c<sub>n</sub> e<sup>inθ</sup> converging to 0 outside E has all c<sub>n</sub> = 0. A Rajchman measure is a regular Borel measure μ on 𝕋 whose Fourier–Stieltjes coefficients satisfy μ̂(n) → 0 as \|n\| → ∞.
 
@@ -987,7 +987,7 @@
 
 **Remember:** Fixing a probability measure on a G-boundary forces a point mass with dense orbit, collapsing it to one point.
 
-*True by definition. Confidence: medium.* Rank \#13465. MSC 43A07 (Means on groups, semigroups, etc.; amenable groups), 37B05. arXiv math.GR, math.DS. Level 4: research. Mechanism: Certify by Explicit Witness.
+*True by definition. Confidence: medium.* Rank \#9483. MSC 43A07 (Means on groups, semigroups, etc.; amenable groups), 37B05. arXiv math.GR, math.DS. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A group G is amenable if every continuous affine action of G on a nonempty compact convex subset of a locally convex space has a fixed point. A G-boundary, in Furstenberg's sense, is a compact Hausdorff G-space X in which every orbit is dense and the closure of the orbit of every probability measure on X contains a point mass.
 
@@ -1005,7 +1005,7 @@
 
 **Remember:** Each ⟨x, y⟩<sup>n</sup> is a tensor-power Gram matrix, so nonnegative series ∑ a<sub>n</sub> t<sup>n</sup> are positive definite on all spheres.
 
-*True by definition.* Rank \#13486. MSC 43A35 (Positive definite functions on groups, semigroups, etc.), 43A90. arXiv math.CA. Level 4: research. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#13029. MSC 43A35 (Positive definite functions on groups, semigroups, etc.), 43A90. arXiv math.CA. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A continuous F on \[−1,1\] is positive definite on a real unit sphere if each matrix \[F(⟨xᵢ,xⱼ⟩)\] is positive semidefinite, for points x₁,…,xₙ on the sphere.
 
@@ -1023,7 +1023,7 @@
 
 **Remember:** Defining sp(ψ) ⊆ A by ψ ∗ k = 0 for L¹ kernels supported off A makes spectral containment weak-star closed.
 
-*True by definition.* Rank \#13520. MSC 43A45 (Spectral synthesis on groups, semigroups, etc.), 43A25. arXiv math.FA. Level 4: research. Mechanism: Test Against Probes.
+*True by definition.* Rank \#13083. MSC 43A45 (Spectral synthesis on groups, semigroups, etc.), 43A25. arXiv math.FA. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** A bounded measurable ψ on a locally compact abelian group has spectrum in a closed set A if every suitable kernel kills it. Suitable means integrable, with Fourier transform of compact support disjoint from A, and killing means ψ∗k = 0.
 

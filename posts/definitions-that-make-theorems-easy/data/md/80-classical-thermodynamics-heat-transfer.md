@@ -2,7 +2,7 @@
 
 **Remember:** Using 1/T as an integrating factor sets dS = δQ<sub>rev</sub>/T, making entropy a state function that rises in isolation.
 
-*True by definition.* Rank \#684. MSC 80A05 (Foundations of thermodynamics and heat transfer), 80A10. arXiv physics.class-ph, cond-mat.stat-mech. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#2168. MSC 80A05 (Foundations of thermodynamics and heat transfer), 80A10. arXiv physics.class-ph, cond-mat.stat-mech. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Clausius entropy S is a state function whose change between equilibrium states is ΔS = ∫ δQ<sub>rev</sub>/T along any reversible path connecting them, where T is absolute temperature and δQ<sub>rev</sub> is infinitesimal reversible heat.
 
@@ -21,7 +21,7 @@
 
 **Remember:** Setting T₁/T₂ = Q₁/Q₂ from reversible-engine heats makes Carnot efficiency 1 − T<sub>C</sub>/T<sub>H</sub> substance-independent.
 
-*True by definition.* Rank \#1230. MSC 80A05 (Foundations of thermodynamics and heat transfer), 80A10. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1546. MSC 80A05 (Foundations of thermodynamics and heat transfer), 80A10. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Kelvin’s thermodynamic temperature is defined by reversible engines: if one takes heat Q₁ from a reservoir and gives heat Q₂ to another, then T₁/T₂ = Q₁/Q₂. One reference point fixes the unit.
 
@@ -39,7 +39,7 @@
 
 **Remember:** Thermal equilibrium is an equivalence relation by the zeroth law, so temperature is simply its equivalence class.
 
-*True by definition.* Rank \#1957. MSC 80A05 (Foundations of thermodynamics and heat transfer), 80A10. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#1911. MSC 80A05 (Foundations of thermodynamics and heat transfer), 80A10. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Thermal equilibrium is an equivalence relation on equilibrium states: reflexive, symmetric, and transitive by the zeroth law. The temperature of a state is its equivalence class, the set of all states in equilibrium with it.
 
@@ -57,7 +57,7 @@
 
 **Remember:** Enthalpy H = U + PV folds expansion work into energy, making constant-pressure heat equal ΔH.
 
-*True by definition.* Rank \#2424. MSC 80A10 (Classical and relativistic thermodynamics). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#1879. MSC 80A10 (Classical and relativistic thermodynamics). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Enthalpy H = U + PV is internal energy U plus pressure P times volume V.
 
@@ -73,7 +73,7 @@
 
 **Remember:** Combining conductivity, density, and specific heat into α = k/(ρc<sub>p</sub>) reduces conduction to ∂<sub>t</sub> T = α∇²T.
 
-*Makes the theorem clean to state or prove.* Rank \#4674. MSC 80A19 (Diffusive and convective heat and mass transfer, heat flow). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#1709. MSC 80A19 (Diffusive and convective heat and mass transfer, heat flow). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Thermal diffusivity is α = k/(ρc<sub>p</sub>), the ratio of thermal conductivity k to volumetric heat capacity ρc<sub>p</sub>.
 
@@ -91,7 +91,7 @@
 
 **Remember:** Defining a blackbody as a perfect absorber (α\_λ = 1) forces ε\_λ = α\_λ for every body in radiative equilibrium.
 
-*True by definition.* Rank \#5243. MSC 80A21 (Radiative heat transfer). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#3405. MSC 80A21 (Radiative heat transfer). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** A blackbody is an idealized body that absorbs all incident electromagnetic radiation at every wavelength and angle (absorptivity α\_λ = 1). A real body's spectral emissivity ε\_λ is its emitted power divided by that of a blackbody at the same temperature.
 
@@ -109,7 +109,7 @@
 
 **Remember:** Defining thermal resistance as ΔT/Q̇ makes steady series layers add like electrical resistors.
 
-*True by definition.* Rank \#8891. MSC 80A19 (Diffusive and convective heat and mass transfer, heat flow). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4699. MSC 80A19 (Diffusive and convective heat and mass transfer, heat flow). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A layer’s thermal resistance is its temperature drop divided by the heat flow rate through it, for nonzero steady flow. It is the analogue of voltage over current for an electrical resistor. For a uniform flat layer of thickness L, area A and constant conductivity k, it is L/(kA), a value also used at zero flow.
 
@@ -125,7 +125,7 @@
 
 **Remember:** Defining γ = C<sub>P</sub>/C<sub>V</sub> collapses reversible ideal-gas adiabats to the single power law PV<sup>γ</sup> = const.
 
-*Makes the theorem clean to state or prove.* Rank \#10570. MSC 80A10 (Classical and relativistic thermodynamics). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#5186. MSC 80A10 (Classical and relativistic thermodynamics). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The heat capacity ratio (adiabatic index) of a gas is γ = C<sub>P</sub>/C<sub>V</sub>, the ratio of its constant-pressure heat capacity C<sub>P</sub> to its constant-volume heat capacity C<sub>V</sub>.
 
@@ -143,7 +143,7 @@
 
 **Remember:** Biot number Bi = hL/k ratios internal to surface resistance; Bi ≪ 1 makes interior temperature uniform.
 
-*Makes the theorem clean to state or prove.* Rank \#11876. MSC 80A19 (Diffusive and convective heat and mass transfer, heat flow). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#5952. MSC 80A19 (Diffusive and convective heat and mass transfer, heat flow). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Biot number Bi = hL/k is the ratio of internal conductive resistance L/k to external convective resistance 1/h for a body of characteristic length L, conductivity k, and surface heat-transfer coefficient h.
 
@@ -161,7 +161,7 @@
 
 **Remember:** Gibbs energy G = U + PV − TS turns total entropy increase at fixed T and P into ΔG ≤ 0.
 
-*True by definition.* Rank \#1664. MSC 80A10 (Classical and relativistic thermodynamics). arXiv cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#1908. MSC 80A10 (Classical and relativistic thermodynamics). arXiv cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Gibbs energy G = U + PV − TS is defined for a closed system at the same temperature T and pressure P as its surroundings. Here U is internal energy, V volume and S entropy.
 
@@ -177,7 +177,7 @@
 
 **Remember:** Helmholtz energy F = U − TS subtracts bath-heat entropy TΔS, capping isothermal delivered work at −ΔF.
 
-*True by definition.* Rank \#2191. MSC 80A10 (Classical and relativistic thermodynamics). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#2487. MSC 80A10 (Classical and relativistic thermodynamics). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Helmholtz energy F = U − TS is internal energy U minus temperature T times entropy S. Here it is taken at equilibrium states of a closed system that exchanges heat with one bath at T. The term TS reflects the bound TΔS that the second law puts on heat drawn from the bath (our own).
 
@@ -193,7 +193,7 @@
 
 **Remember:** Legendre-transforming energy into natural variables turns equality of mixed partials into Maxwell relations.
 
-*True by definition.* Rank \#2681. MSC 80A10 (Classical and relativistic thermodynamics). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1882. MSC 80A10 (Classical and relativistic thermodynamics). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A thermodynamic potential of a simple compressible system of fixed composition is an energy function whose first derivatives in its own variables are measurable. For example, internal energy U(S,V) has derivatives T and −P, and F = U − TS has dF = −S dT − P dV. Enthalpy H = U + PV and Gibbs energy G = H − TS do the same for the pairs (S,P) and (T,P).
 
@@ -209,7 +209,7 @@
 
 **Remember:** Degree-one scaling of U(S,V,N) lets Euler's theorem force S dT − V dP + ∑ Nᵢ dμᵢ = 0.
 
-*True by definition.* Rank \#3741. MSC 80A10 (Classical and relativistic thermodynamics), 82B30. arXiv cond-mat.stat-mech, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3510. MSC 80A10 (Classical and relativistic thermodynamics), 82B30. arXiv cond-mat.stat-mech, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Internal energy U(S,V,N) is homogeneous of degree one if scaling the whole system scales its energy by the same factor. In symbols, U(λS,λV,λN) = λU(S,V,N) for every λ &gt; 0 and every admissible state. Here S is entropy, V volume and N the vector of particle numbers.
 
@@ -225,7 +225,7 @@
 
 **Remember:** Equating molar Gibbs energies g₁ = g₂ along a phase curve yields Clausius–Clapeyron dP/dT = Δs/Δv at once.
 
-*True by definition.* Rank \#4171. MSC 80A22 (Stefan problems, phase changes, etc.), 74A15. arXiv cond-mat.stat-mech, physics.class-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#2888. MSC 80A22 (Stefan problems, phase changes, etc.), 74A15. arXiv cond-mat.stat-mech, physics.class-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The molar Gibbs energy of a pure substance is g = u + Pv − Ts, with energy u, volume v and entropy s per mole. As a function of temperature T and pressure P it satisfies dg = v dP − s dT. Two phases coexist when their molar Gibbs energies are equal (our own account).
 
@@ -241,7 +241,7 @@
 
 **Remember:** Subtracting TS + μN from internal energy leaves Ω = U − TS − μN = −PV for any homogeneous bulk system.
 
-*True by definition.* Rank \#5972. MSC 80A10 (Classical and relativistic thermodynamics). arXiv cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#4380. MSC 80A10 (Classical and relativistic thermodynamics). arXiv cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For one species in equilibrium, the grand potential is Ω = U − TS − μN. Here U is internal energy, T temperature, S entropy, μ chemical potential and N particle number.
 
@@ -259,7 +259,7 @@
 
 **Remember:** Packaging standard Gibbs energy into K = exp(−ΔG°/RT) turns chemical equilibrium into ∏ aᵢ<sup>νᵢ</sup> = K.
 
-*True by definition.* Rank \#6537. MSC 80A50 (Chemistry (general) in thermodynamics and heat transfer), 80A10. arXiv physics.chem-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#2795. MSC 80A50 (Chemistry (general) in thermodynamics and heat transfer), 80A10. arXiv physics.chem-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a reaction with stoichiometric coefficients νᵢ and standard Gibbs energy change ΔG°(T), the equilibrium constant is K(T) = exp(−ΔG°/(RT)), matching the reaction quotient Q = ∏ᵢ aᵢ<sup>νᵢ</sup> at equilibrium.
 
@@ -277,7 +277,7 @@
 
 **Remember:** A logical reset maps two equally likely states to one, exporting entropy k ln 2 as at least kT ln 2 heat.
 
-*Rules out counterexamples.* Rank \#7828. MSC 80A05 (Foundations of thermodynamics and heat transfer). arXiv cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#5638. MSC 80A05 (Foundations of thermodynamics and heat transfer). arXiv cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A perfect reset sends both values of a bit to one fixed value. When the two values are equally likely, it removes entropy k ln 2, where k is Boltzmann’s constant (our own). We assume the values have equal internal entropy, kept by the final state, and no correlations with other systems.
 
@@ -295,7 +295,7 @@
 
 **Remember:** Setting dnᵢ = νᵢ dξ puts all stoichiometric mole changes on one coordinate, making equilibrium simply ∂G/∂ξ = 0.
 
-*Makes the theorem clean to state or prove.* Rank \#7959. MSC 80A30 (Chemical kinetics in thermodynamics and heat transfer), 80A50. arXiv physics.chem-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#6168. MSC 80A30 (Chemical kinetics in thermodynamics and heat transfer), 80A50. arXiv physics.chem-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The extent of reaction ξ (De Donder) is a single progress variable such that every species' mole number changes by dnᵢ = νᵢ dξ, where νᵢ is its signed stoichiometric coefficient.
 
@@ -313,7 +313,7 @@
 
 **Remember:** Scaling P, V, and T by critical values collapses two-parameter equations of state into one universal law.
 
-*Makes the theorem clean to state or prove.* Rank \#8515. MSC 80A10 (Classical and relativistic thermodynamics). arXiv physics.class-ph, cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#5719. MSC 80A10 (Classical and relativistic thermodynamics). arXiv physics.class-ph, cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The reduced pressure, volume, and temperature of a fluid are P<sub>r</sub> = P/P<sub>c</sub>, V<sub>r</sub> = V/V<sub>c</sub>, and T<sub>r</sub> = T/T<sub>c</sub>, obtained by dividing each state variable by its value at the liquid–vapor critical point.
 
@@ -332,7 +332,7 @@
 
 **Remember:** Requiring a unique nondegenerate ground state forces equilibrium entropy to k ln 1 = 0 as T → 0.
 
-*Rules out counterexamples.* Rank \#9599. MSC 80A10 (Classical and relativistic thermodynamics), 82B30. arXiv cond-mat.stat-mech, math-ph. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#4193. MSC 80A10 (Classical and relativistic thermodynamics), 82B30. arXiv cond-mat.stat-mech, math-ph. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A perfect crystal, for the third law, is an ordered, defect-free lattice with a nondegenerate ground state, meaning exactly one quantum state has the lowest energy.
 
@@ -350,7 +350,7 @@
 
 **Remember:** Effective concentration aᵢ with μᵢ = μᵢ° + RT ln aᵢ keeps ideal chemical-potential laws exact in real mixtures.
 
-*True by definition.* Rank \#9719. MSC 80A50 (Chemistry (general) in thermodynamics and heat transfer), 80A10. arXiv physics.chem-ph, cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#5219. MSC 80A50 (Chemistry (general) in thermodynamics and heat transfer), 80A10. arXiv physics.chem-ph, cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The thermodynamic activity aᵢ of species i in a mixture is the dimensionless effective concentration defined by μᵢ = μᵢ° + RT ln aᵢ relative to a chosen standard state μᵢ° (with fugacity playing the same role as effective pressure for real gases).
 
@@ -368,7 +368,7 @@
 
 **Remember:** Using β = (1/k)∂S/∂E orders hotness smoothly across β = 0, placing negative T above all positive T.
 
-*Makes the theorem clean to state or prove.* Rank \#10846. MSC 80A10 (Classical and relativistic thermodynamics), 82B30. arXiv cond-mat.stat-mech, math-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#5176. MSC 80A10 (Classical and relativistic thermodynamics), 82B30. arXiv cond-mat.stat-mech, math-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Coldness β = (1/k)∂S/∂E is the entropy a system gains per unit of energy it absorbs, with volume, particle numbers and other external parameters fixed. Here S is entropy, E energy and k Boltzmann’s constant, and β = 1/(kT) wherever temperature T is finite and nonzero.
 
@@ -387,7 +387,7 @@
 
 **Remember:** Partial molar X̄ᵢ = (∂X/∂nᵢ)<sub>T,P</sub> lets Euler's theorem decompose any extensive mixture property as X = ∑ nᵢ X̄ᵢ.
 
-*True by definition.* Rank \#10966. MSC 80A50 (Chemistry (general) in thermodynamics and heat transfer), 80A10. arXiv physics.chem-ph, cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#6493. MSC 80A50 (Chemistry (general) in thermodynamics and heat transfer), 80A10. arXiv physics.chem-ph, cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For any extensive property X(T, P, n₁, ..., n<sub>k</sub>) of a mixture, the partial molar property of species i is X̄ᵢ = (∂X/∂nᵢ) at constant temperature T, pressure P, and all other mole numbers n<sub>j</sub>.
 
@@ -405,7 +405,7 @@
 
 **Remember:** Dividing Gibbs energy by T makes ∂(G/T)/∂T = −H/T², canceling entropy cleanly in Gibbs–Helmholtz.
 
-*True by definition.* Rank \#12517. MSC 80A10 (Classical and relativistic thermodynamics). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#7232. MSC 80A10 (Classical and relativistic thermodynamics). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Reduced Gibbs energy is G/T, the Gibbs energy divided by positive absolute temperature T. Since G = H − TS, with enthalpy H and entropy S, it equals H/T − S.
 
@@ -421,7 +421,7 @@
 
 **Remember:** Weighting diffuse view factor F₁→₂ by emitting area A₁ yields a symmetric integral, forcing A₁F₁→₂ = A₂F₂→₁.
 
-*True by definition.* Rank \#12733. MSC 80A21 (Radiative heat transfer). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8805. MSC 80A21 (Radiative heat transfer). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The view factor from surface 1 to surface 2 is the fraction of the power emitted by surface 1 that reaches surface 2 directly. Surface 1 emits diffusely: equally per unit area, with cosine-law intensity, into transparent space.
 
@@ -437,7 +437,7 @@
 
 **Remember:** Lumping emitted and reflected flux into radiosity J turns diffuse enclosure radiation into an N×N linear system.
 
-*Makes the theorem clean to state or prove.* Rank \#12901. MSC 80A21 (Radiative heat transfer). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#8780. MSC 80A21 (Radiative heat transfer). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Radiosity is all radiant power leaving a surface per unit area, emitted plus reflected. A diffuse surface sends out radiation equally bright in every direction, whatever direction the incoming radiation came from.
 
@@ -453,7 +453,7 @@
 
 **Remember:** Stefan number Ste = c<sub>p</sub>ΔT/L ratios sensible to latent heat; Ste ≪ 1 makes melting temperature quasi-steady.
 
-*Makes the theorem clean to state or prove.* Rank \#13060. MSC 80A22 (Stefan problems, phase changes, etc.). arXiv physics.class-ph, math.AP. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#8661. MSC 80A22 (Stefan problems, phase changes, etc.). arXiv physics.class-ph, math.AP. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Stefan number Ste = c<sub>p</sub> ΔT / L is the dimensionless ratio of sensible heat c<sub>p</sub> ΔT across a phase to the latent heat of fusion L.
 
@@ -472,7 +472,7 @@
 
 **Remember:** The log mean (a − b)/ln(a/b) averages exponential temperature gaps, turning exchanger flow into UA times LMTD.
 
-*Makes the theorem clean to state or prove.* Rank \#13228. MSC 80A19 (Diffusive and convective heat and mass transfer, heat flow). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#10319. MSC 80A19 (Diffusive and convective heat and mass transfer, heat flow). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The logarithmic mean of the positive end temperature gaps a and b of a heat exchanger is (a − b)/ln(a/b), or a when a = b. It is the exact average of a gap that changes exponentially along the exchanger (our own).
 
@@ -488,7 +488,7 @@
 
 **Remember:** Effusivity e = √(kc) cancels √(πt) in half-space flux matching, setting contact T as an e-weighted mean.
 
-*Makes the theorem clean to state or prove.* Rank \#13396. MSC 80A19 (Diffusive and convective heat and mass transfer, heat flow). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#10497. MSC 80A19 (Diffusive and convective heat and mass transfer, heat flow). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Thermal effusivity is e = √(kc), for conductivity k and heat capacity per unit volume c. It measures how readily a material takes in or gives out heat at its surface.
 
@@ -504,7 +504,7 @@
 
 **Remember:** Steady conduction uniquely minimizes dissipation ∫ ½k\|∇T\|² dx, giving instant upper bounds on conductance.
 
-*Makes the theorem clean to state or prove.* Rank \#2802. MSC 80M30 (Variational methods applied to problems in thermodynamics and heat transfer), 80A19. arXiv math.AP, math-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#4550. MSC 80M30 (Variational methods applied to problems in thermodynamics and heat transfer), 80A19. arXiv math.AP, math-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Dirichlet thermal dissipation functional E\[T\] = ∫\_Ω ½k(x)\|∇T(x)\|² dx − ∫\_Ω f(x)T(x) dx assigns a convex scalar energy to every admissible temperature field matching prescribed boundary temperatures.
 
@@ -523,7 +523,7 @@
 
 **Remember:** Expanding temperature in Laplacian eigenfunctions turns ∂<sub>t</sub> u = αΔu into decoupled exponentials e^(−αλ<sub>n</sub> t).
 
-*Makes the theorem clean to state or prove.* Rank \#4284. MSC 80M22 (Spectral, collocation and related (meshless) methods applied to problems in thermodynamics and heat transfer), 80A19. arXiv math.AP, math-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#748. MSC 80M22 (Spectral, collocation and related (meshless) methods applied to problems in thermodynamics and heat transfer), 80A19. arXiv math.AP, math-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The eigenfunctions e<sub>n</sub> of the Laplacian on a domain Ω with homogeneous boundary conditions satisfy −Δe<sub>n</sub> = λ<sub>n</sub> e<sub>n</sub> and form an orthonormal basis for L²(Ω), generalizing Fourier's sine series on a rod.
 
@@ -541,7 +541,7 @@
 
 **Remember:** Reflecting a heat source across a wall enforces isothermal or adiabatic conditions by symmetry alone.
 
-*True by definition.* Rank \#9190. MSC 80M15 (Boundary element methods applied to problems in thermodynamics and heat transfer), 80A19. arXiv math-ph, math.AP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7588. MSC 80M15 (Boundary element methods applied to problems in thermodynamics and heat transfer), 80A19. arXiv math-ph, math.AP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The method of images constructs the Green's function for steady or transient heat conduction in a symmetric domain (such as a half-space or sphere) by placing weighted mirror singularities outside the physical body.
 
@@ -559,7 +559,7 @@
 
 **Remember:** Uniform-gradient arithmetic and uniform-flux harmonic means bracket effective conductivity of any composite.
 
-*True by definition.* Rank \#10109. MSC 80M40 (Homogenization for problems in thermodynamics and heat transfer), 80A19. arXiv cond-mat.mtrl-sci, math-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#9044. MSC 80M40 (Homogenization for problems in thermodynamics and heat transfer), 80A19. arXiv cond-mat.mtrl-sci, math-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a composite made of phases with thermal conductivities k<sub>i</sub> and volume fractions f<sub>i</sub>, the Voigt (parallel) average is the arithmetic mean k<sub>V</sub> = ∑ f<sub>i</sub> k<sub>i</sub> and the Reuss (series) average is the harmonic mean k<sub>R</sub> = (∑ f<sub>i</sub> / k<sub>i</sub>)<sup>−1</sup>.
 
@@ -578,7 +578,7 @@
 
 **Remember:** Evaluating convected face temperature upstream guarantees positive weights and no wiggles at any Péclet number.
 
-*Rules out counterexamples.* Rank \#11048. MSC 80M12 (Finite volume methods applied to problems in thermodynamics and heat transfer), 80A19, 65M08. arXiv math.NA, physics.comp-ph. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#9957. MSC 80M12 (Finite volume methods applied to problems in thermodynamics and heat transfer), 80A19, 65M08. arXiv math.NA, physics.comp-ph. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** In a finite-volume discretization of steady convective-diffusive heat transfer, the upwind differencing scheme sets the advected enthalpy at each cell face equal to the value in the cell immediately upstream of the local flow direction.
 
@@ -597,7 +597,7 @@
 
 **Remember:** Combining space and time into η = x/√t reduces nonlinear 1D diffusion to an ODE that reads off D(c) directly.
 
-*Makes the theorem clean to state or prove.* Rank \#11160. MSC 80M35 (Asymptotic analysis for problems in thermodynamics and heat transfer), 80A19, 80A23. arXiv math-ph, cond-mat.mtrl-sci. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#9433. MSC 80M35 (Asymptotic analysis for problems in thermodynamics and heat transfer), 80A19, 80A23. arXiv math-ph, cond-mat.mtrl-sci. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Boltzmann–Matano transformation introduces the self-similar coordinate η = x / √t (centered at the mass-conserving Matano interface) for 1D diffusion ∂<sub>t</sub> c = ∂<sub>x</sub>(D(c) ∂<sub>x</sub> c) in a semi-infinite couple with step initial data.
 
@@ -616,7 +616,7 @@
 
 **Remember:** Summing hot and cold streams into enthalpy curves locates the pinch bottleneck and fixes minimum utility heating.
 
-*Makes the theorem clean to state or prove.* Rank \#12072. MSC 80M50 (Optimization problems in thermodynamics and heat transfer), 80A10. arXiv physics.class-ph, math.OC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#7386. MSC 80M50 (Optimization problems in thermodynamics and heat transfer), 80A10. arXiv physics.class-ph, math.OC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Pinch analysis aggregates all process streams releasing heat into one hot composite enthalpy–temperature curve and all streams requiring heat into one cold composite curve, shifted horizontally until their closest vertical approach equals the minimum temperature difference ΔT<sub>min</sub>.
 
@@ -635,7 +635,7 @@
 
 **Remember:** Bounding grid Fourier number αΔt/h² ≤ 1/(2d) makes explicit FTCS updates convex averages, guaranteeing stability.
 
-*Rules out counterexamples.* Rank \#12265. MSC 80M20 (Finite difference methods applied to problems in thermodynamics and heat transfer), 80A19. arXiv math.NA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#9021. MSC 80M20 (Finite difference methods applied to problems in thermodynamics and heat transfer), 80A19. arXiv math.NA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In the forward-time centered-space (FTCS) finite-difference discretization of ∂<sub>t</sub> T = αΔT on a d-dimensional grid of spacing h, the mesh Fourier number is r = αΔt/h², updating each node by (1 − 2dr)T<sub>i</sub> + r ∑<sub>j\~i</sub> T<sub>j</sub>.
 
@@ -653,7 +653,7 @@
 
 **Remember:** An internally reversible engine with finite heat leaks attains Curzon–Ahlborn efficiency 1 − √(T<sub>L</sub>/T<sub>H</sub>) at max power.
 
-*Makes the theorem clean to state or prove.* Rank \#12777. MSC 80M50 (Optimization problems in thermodynamics and heat transfer), 80A10. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#10538. MSC 80M50 (Optimization problems in thermodynamics and heat transfer), 80A10. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** An endoreversible heat engine operates internally as a reversible Carnot cycle between working temperatures T'<sub>H</sub> and T'<sub>L</sub>, while irreversibility enters solely through finite-conductance heat transfers proportional to T<sub>H</sub> − T'<sub>H</sub> and T'<sub>L</sub> − T<sub>L</sub>.
 
@@ -671,7 +671,7 @@
 
 **Remember:** Choosing forces as gradients of ∂s/∂ρ writes entropy production as XᵀLX ≥ 0, making L's symmetric part positive.
 
-*True by definition.* Rank \#3349. MSC 80A17 (Thermodynamics of continua). arXiv cond-mat.stat-mech. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#6005. MSC 80A17 (Thermodynamics of continua). arXiv cond-mat.stat-mech. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A flux is the amount of a conserved quantity crossing unit area per unit time. Its thermodynamic force is the gradient of the derivative of entropy density with respect to that quantity’s density. For energy, the force is the gradient of 1/T, with T the temperature.
 
@@ -689,7 +689,7 @@
 
 **Remember:** Arbitrarily close adiabatically inaccessible states force the heat 1-form δQ to admit an integrating factor 1/T.
 
-*Makes the theorem clean to state or prove.* Rank \#4596. MSC 80A05 (Foundations of thermodynamics and heat transfer). arXiv math-ph, physics.class-ph. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#3946. MSC 80A05 (Foundations of thermodynamics and heat transfer). arXiv math-ph, physics.class-ph. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Carathéodory's principle states that in every neighborhood of any equilibrium state of an adiabatically enclosed system, there exist states inaccessible from it by any adiabatic process.
 
@@ -707,7 +707,7 @@
 
 **Remember:** Replacing f(v) by its lower convex envelope draws a common tangent whose slope satisfies Maxwell's equal-area rule.
 
-*True by definition.* Rank \#6271. MSC 80A22 (Stefan problems, phase changes, etc.). arXiv cond-mat.stat-mech. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#9516. MSC 80A22 (Stefan problems, phase changes, etc.). arXiv cond-mat.stat-mech. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** At fixed temperature, the convex envelope of the molar Helmholtz free energy f(v) is the largest convex function below its graph. It is the free energy when mixtures of phases are allowed. On a coexistence interval the envelope is a straight line that touches the graph at the two pure phases.
 
@@ -723,7 +723,7 @@
 
 **Remember:** Absorbing latent heat L into a jumping enthalpy density makes integral conservation yield the Stefan front law.
 
-*True by definition.* Rank \#6835. MSC 80A22 (Stefan problems, phase changes, etc.). arXiv physics.class-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#10997. MSC 80A22 (Stefan problems, phase changes, etc.). arXiv physics.class-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The enthalpy per unit volume is the conserved energy density of a melting material. At the melting temperature its liquid value exceeds its solid value by the latent heat L per unit volume. So melting a region costs L per unit volume even though its temperature does not change (our own).
 
@@ -739,7 +739,7 @@
 
 **Remember:** Requiring observer-independent free energy forces isotropic continuum laws to depend only on invariants of C = FᵀF.
 
-*True by definition.* Rank \#7275. MSC 80A17 (Thermodynamics of continua). arXiv math-ph, physics.class-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8974. MSC 80A17 (Thermodynamics of continua). arXiv math-ph, physics.class-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Material frame-indifference (objectivity) requires a continuum material's constitutive response—such as stored free energy W(F) under deformation gradient F—to remain unchanged under arbitrary superimposed rigid-body rotations Q: W(QF) = W(F).
 
@@ -757,7 +757,7 @@
 
 **Remember:** Independent components C = S − R remove reaction redundancies, yielding Gibbs's phase rule F = C − P + 2.
 
-*Rules out counterexamples.* Rank \#7412. MSC 80A22 (Stefan problems, phase changes, etc.). arXiv cond-mat.stat-mech. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#6862. MSC 80A22 (Stefan problems, phase changes, etc.). arXiv cond-mat.stat-mech. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The number of components C is the fewest independent chemical constituents that can express every phase’s composition. With S species, R independent reactions and no other composition constraints, C = S − R.
 
@@ -773,7 +773,7 @@
 
 **Remember:** Defining μ = δE/δc = f′(c) − κΔc turns flux −M∇μ into dE/dt = −∫ M\|∇μ\|² dV ≤ 0 automatically.
 
-*True by definition.* Rank \#8827. MSC 80A22 (Stefan problems, phase changes, etc.). arXiv cond-mat.stat-mech. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#10545. MSC 80A22 (Stefan problems, phase changes, etc.). arXiv cond-mat.stat-mech. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The free energy of a periodic concentration c is E(c) = ∫\[f(c) + κ\|∇c\|²/2\] dV, with differentiable f and constant κ &gt; 0. The chemical potential μ is the derivative of E: changing c by a small periodic h changes E by ∫μh dV to first order. Integration by parts gives μ = f′(c) − κΔc.
 
@@ -791,7 +791,7 @@
 
 **Remember:** Inverting strictly increasing concave S(E,x) swaps axes, turning entropy concavity into convexity of energy E(S,x).
 
-*Makes the theorem clean to state or prove.* Rank \#10382. MSC 80A05 (Foundations of thermodynamics and heat transfer). arXiv cond-mat.stat-mech. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#10428. MSC 80A05 (Foundations of thermodynamics and heat transfer). arXiv cond-mat.stat-mech. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Let equilibrium entropy S(E,x) increase strictly with energy E, with x the other variables. The inverse energy function E(S,x) is the energy at which the entropy equals S. Its graph is the entropy graph with the roles of energy and entropy swapped (our own).
 
@@ -809,7 +809,7 @@
 
 **Remember:** Shifting U + P₀V − T₀S by its ambient equilibrium turns lost useful work directly into T₀ times entropy generated.
 
-*True by definition.* Rank \#11673. MSC 80A10 (Classical and relativistic thermodynamics). arXiv physics.class-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#7704. MSC 80A10 (Classical and relativistic thermodynamics). arXiv physics.class-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Exergy of a closed system at rest, of fixed composition, is U + P₀V − T₀S minus its value at equilibrium with the surroundings. Here U, V and S are internal energy, volume and entropy, and T₀ and P₀ are the temperature and pressure of the surroundings. The term P₀V accounts for work against the surroundings, and T₀S for heat exchanged with them (our own).
 
@@ -827,7 +827,7 @@
 
 **Remember:** Stoichiometric fuel–oxidizer combinations cancel reaction sources, placing diffusion flames on Z = Z<sub>s</sub>.
 
-*Makes the theorem clean to state or prove.* Rank \#11750. MSC 80A25 (Combustion), 80A32. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#11333. MSC 80A25 (Combustion), 80A32. arXiv physics.flu-dyn, math.AP. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Shvab–Zeldovich conserved scalars (such as the normalized mixture fraction Z) are stoichiometric linear combinations of fuel mass fraction, oxidizer mass fraction, and enthalpy chosen so that their chemical production terms cancel identically.
 
@@ -846,7 +846,7 @@
 
 **Remember:** Adding a quadratic penalty λ‖Lu‖² to data misfit suppresses noise blow-up and stabilizes heat inversion.
 
-*Rules out counterexamples.* Rank \#12635. MSC 80A23 (Inverse problems in thermodynamics and heat transfer), 80M30. arXiv math.NA, math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#12944. MSC 80A23 (Inverse problems in thermodynamics and heat transfer), 80M30. arXiv math.NA, math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Explicit Tikhonov regularization replaces an ill-posed inverse heat problem Au = d with minimizing the penalized functional ‖Au − d‖² + λ‖Lu‖² (λ &gt; 0), penalizing rough or large temperature reconstructions.
 
@@ -865,7 +865,7 @@
 
 **Remember:** Positive interfacial energy σ<sub>sl</sub> shifts a small crystal's melting temperature down inversely with diameter d.
 
-*True by definition.* Rank \#12988. MSC 80A22 (Stefan problems, phase changes, etc.). arXiv cond-mat.stat-mech, physics.class-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#11161. MSC 80A22 (Stefan problems, phase changes, etc.). arXiv cond-mat.stat-mech, physics.class-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Interfacial free energy σ<sub>sl</sub> is the excess Gibbs energy per unit area of a curved solid–liquid boundary, raising the solid's chemical potential in proportion to its mean curvature (2/r for a sphere of radius r).
 
@@ -883,7 +883,7 @@
 
 **Remember:** Weighting inverse opacity κ\_ν<sup>(−1)</sup> by ∂B\_ν/∂T turns optically thick radiative transfer into Fourier heat diffusion.
 
-*Makes the theorem clean to state or prove.* Rank \#13186. MSC 80A21 (Radiative heat transfer). arXiv physics.class-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#9153. MSC 80A21 (Radiative heat transfer). arXiv physics.class-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Rosseland mean opacity κ<sub>R</sub> is the harmonic average of spectral opacity κ\_ν weighted by the temperature derivative of the Planck distribution ∂B\_ν(T)/∂T: 1/κ<sub>R</sub> = \[∫ κ\_ν<sup>(−1)</sup> (∂B\_ν/∂T) dν\] / \[∫ (∂B\_ν/∂T) dν\].
 
@@ -901,7 +901,7 @@
 
 **Remember:** Weighting local T by the timelike Killing norm ‖ξ‖ keeps T‖ξ‖ constant in relativistic thermal equilibrium.
 
-*Makes the theorem clean to state or prove.* Rank \#13342. MSC 80A10 (Classical and relativistic thermodynamics). arXiv gr-qc, physics.class-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#12006. MSC 80A10 (Classical and relativistic thermodynamics). arXiv gr-qc, physics.class-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In a stationary curved spacetime with timelike Killing vector field ξ (norm ‖ξ‖ = √(−g<sub>ab</sub> ξ<sup>a</sup> ξ<sup>b</sup>)), the redshifted temperature is T<sub>∞</sub> = T‖ξ‖, multiplying local proper temperature T by the gravitational redshift factor.
 
@@ -919,7 +919,7 @@
 
 **Remember:** Density-weighted averages ũ = ⟨ρu⟩/⟨ρ⟩ eliminate density-fluctuation correlations from turbulent convection.
 
-*Makes the theorem clean to state or prove.* Rank \#13361. MSC 80A32 (Chemically reacting flows). arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#12959. MSC 80A32 (Chemically reacting flows). arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Favre average of a field φ in a variable-density flow is the density-weighted mean φ̃ = ⟨ρφ⟩/⟨ρ⟩, decomposing φ = φ̃ + φ″ with ⟨ρφ″⟩ = 0.
 
@@ -937,7 +937,7 @@
 
 **Remember:** Extracting zⁿ coefficients of exp(zx + z²t) produces a polynomial basis satisfying ∂ₜu = ∂ₓ²u identically.
 
-*True by definition.* Rank \#13512. MSC 80A23 (Inverse problems in thermodynamics and heat transfer). arXiv math.NA, math-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#12258. MSC 80A23 (Inverse problems in thermodynamics and heat transfer). arXiv math.NA, math-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The nth heat polynomial is n factorial times the coefficient of zⁿ in the power series of exp(zx + z²t).
 
@@ -956,7 +956,7 @@
 
 **Remember:** Recasting Langevin noise as a probability-flux PDE makes e<sup>−U/(kT)</sup> its exact zero-current equilibrium.
 
-*Makes the theorem clean to state or prove.* Rank \#1907. MSC 80M60 (Stochastic analysis in thermodynamics and heat transfer), 82C31. arXiv cond-mat.stat-mech, math.PR. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#957. MSC 80M60 (Stochastic analysis in thermodynamics and heat transfer), 82C31. arXiv cond-mat.stat-mech, math.PR. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Fokker–Planck equation ∂<sub>t</sub> p = −∇·(μ p − D∇p) governs the deterministic evolution of the probability density p(x, t) of a thermally fluctuating system driven by potential drift and white noise.
 
@@ -975,7 +975,7 @@
 
 **Remember:** Averaging e<sup>−βW</sup> over arbitrary driven protocols equals e<sup>−βΔF</sup>, making ⟨W⟩ ≥ ΔF immediate via Jensen.
 
-*Makes the theorem clean to state or prove.* Rank \#3507. MSC 80M60 (Stochastic analysis in thermodynamics and heat transfer), 80A10, 82C35. arXiv cond-mat.stat-mech, physics.chem-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#5907. MSC 80M60 (Stochastic analysis in thermodynamics and heat transfer), 80A10, 82C35. arXiv cond-mat.stat-mech, physics.chem-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Jarzynski's nonequilibrium work relation considers the Boltzmann-weighted exponential average ⟨e<sup>−βW</sup>⟩ over all stochastic realizations of an arbitrary finite-speed protocol driving a system initially in thermal equilibrium at inverse temperature β.
 
@@ -993,7 +993,7 @@
 
 **Remember:** Comparing forward and time-reversed path probabilities yields P(σ)/P(−σ) = e<sup>σ</sup> straight from microreversibility.
 
-*Makes the theorem clean to state or prove.* Rank \#5164. MSC 80M60 (Stochastic analysis in thermodynamics and heat transfer), 82C35. arXiv cond-mat.stat-mech, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#7463. MSC 80M60 (Stochastic analysis in thermodynamics and heat transfer), 82C35. arXiv cond-mat.stat-mech, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In stochastic thermodynamics, the Crooks fluctuation theorem defines trajectory entropy production σ\[x(t)\] = ln(P<sub>F</sub>\[x(t)\] / P<sub>R</sub>\[x̃(t)\]) as the log-ratio of the probability of a forward driven trajectory to its time-reversed conjugate under the reversed protocol.
 
@@ -1012,7 +1012,7 @@
 
 **Remember:** Integrating −∇·(k∇T) = q against test functions handles jumping k(x) and gives Lax–Milgram well-posedness.
 
-*True by definition.* Rank \#7565. MSC 80M10 (Finite element, Galerkin and related methods applied to problems in thermodynamics and heat transfer), 80A19. arXiv math.NA, math.AP. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#11829. MSC 80M10 (Finite element, Galerkin and related methods applied to problems in thermodynamics and heat transfer), 80A19. arXiv math.NA, math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A weak solution T of steady heat conduction −∇·(k∇T) = q with zero boundary temperature lies in H₀¹(Ω) and satisfies ∫ k∇T·∇v dV = ∫ qv dV for every test function v in H₀¹(Ω).
 
@@ -1031,7 +1031,7 @@
 
 **Remember:** Encoding linear drag or thermal resistance in a quadratic function R puts irreversible laws in variational form.
 
-*Makes the theorem clean to state or prove.* Rank \#8245. MSC 80M30 (Variational methods applied to problems in thermodynamics and heat transfer), 80A17. arXiv math-ph, physics.class-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#10004. MSC 80M30 (Variational methods applied to problems in thermodynamics and heat transfer), 80A17. arXiv math-ph, physics.class-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Rayleigh dissipation function R(q̇) = ½ ∑ R<sub>ij</sub> q̇<sub>i</sub> q̇<sub>j</sub> is a positive-definite quadratic form equal to half the rate of energy dissipation (or entropy production) for linear velocity- or flux-proportional irreversible forces.
 
@@ -1050,7 +1050,7 @@
 
 **Remember:** Treating heat flux q = −k∇T as an extra finite-element field guarantees exact local energy balance across jumps.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10483. MSC 80M10 (Finite element, Galerkin and related methods applied to problems in thermodynamics and heat transfer), 80A19, 65N30. arXiv math.NA, physics.comp-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12677. MSC 80M10 (Finite element, Galerkin and related methods applied to problems in thermodynamics and heat transfer), 80A19, 65N30. arXiv math.NA, physics.comp-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A mixed finite-element formulation of steady heat conduction introduces the heat flux q = −k∇T as a primary unknown alongside temperature T, solving the coupled first-order system k⁻¹q + ∇T = 0 and ∇·q = f in a saddle-point weak form.
 
@@ -1068,7 +1068,7 @@
 
 **Remember:** Limiting high-order face enthalpy corrections by gradient ratios keeps thermal fronts TVD and wiggle-free.
 
-*Rules out counterexamples.* Rank \#11813. MSC 80M12 (Finite volume methods applied to problems in thermodynamics and heat transfer), 80A19, 65M08. arXiv math.NA, physics.comp-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#12758. MSC 80M12 (Finite volume methods applied to problems in thermodynamics and heat transfer), 80A19, 65M08. arXiv math.NA, physics.comp-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A flux limiter modifies a high-order finite-volume convective heat flux by multiplying its anti-diffusive correction by a nonlinear function φ(r) of consecutive temperature-gradient ratios, smoothly reverting to first-order upwinding near sharp jumps.
 
@@ -1087,7 +1087,7 @@
 
 **Remember:** Expanding temperature in distance-only kernels φ(‖x − x<sub>k</sub>‖) at scattered points solves conduction without a mesh.
 
-*Makes the theorem clean to state or prove.* Rank \#12395. MSC 80M22 (Spectral, collocation and related (meshless) methods applied to problems in thermodynamics and heat transfer), 80A19, 65M70. arXiv math.NA, physics.comp-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#11705. MSC 80M22 (Spectral, collocation and related (meshless) methods applied to problems in thermodynamics and heat transfer), 80A19, 65M70. arXiv math.NA, physics.comp-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Radial basis function (RBF) collocation approximates a temperature field as a linear combination T(x) = ∑ c<sub>k</sub> φ(‖x − x<sub>k</sub>‖) of radially symmetric kernels centered at unstructured scattered nodes x<sub>k</sub> in ℝ<sup>d</sup>.
 
@@ -1106,7 +1106,7 @@
 
 **Remember:** Jumping a random walker directly to uniform points on inscribed spheres estimates steady temperature mesh-free.
 
-*Makes the theorem clean to state or prove.* Rank \#13442. MSC 80M31 (Monte Carlo methods applied to problems in thermodynamics and heat transfer), 80A19. arXiv math.PR, math.NA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#13437. MSC 80M31 (Monte Carlo methods applied to problems in thermodynamics and heat transfer), 80A19. arXiv math.PR, math.NA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In the walk-on-spheres Monte Carlo algorithm, a random walk starting at x repeatedly jumps to a uniformly sampled point on the largest sphere centered at its current position contained inside the domain until it lands within ε of the boundary.
 
@@ -1124,7 +1124,7 @@
 
 **Remember:** Defining S(X) as the supremum λ with (1 − λ)A + λB ≺ X turns adiabatic reachability into S(X) ≤ S(Y).
 
-*Makes the theorem clean to state or prove.* Rank \#6009. MSC 80A05 (Foundations of thermodynamics and heat transfer). arXiv cond-mat.stat-mech. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#11318. MSC 80A05 (Foundations of thermodynamics and heat transfer). arXiv cond-mat.stat-mech. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Write X ≺ Y when state X can reach state Y adiabatically, by a process whose only external change is a weight displacement. Fix reference states A ≺ B such that B cannot reach A. For X between them, the entropy S(X) is the least upper bound of fractions λ such that (1 − λ) of A plus λ of B can reach X.
 
@@ -1142,7 +1142,7 @@
 
 **Remember:** Zero deficiency δ = n − l − s plus weak reversibility gives a global free-energy Lyapunov function for all rates.
 
-*Makes the theorem clean to state or prove.* Rank \#11560. MSC 80A30 (Chemical kinetics in thermodynamics and heat transfer). arXiv math.DS, physics.chem-ph. Level 4: research. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#12391. MSC 80A30 (Chemical kinetics in thermodynamics and heat transfer). arXiv math.DS, physics.chem-ph. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The deficiency of a chemical reaction network is the nonnegative integer δ = n − l − s, where n is the number of distinct reaction complexes, l is the number of connected linkage classes, and s is the dimension of the stoichiometric subspace.
 
@@ -1161,7 +1161,7 @@
 
 **Remember:** Time-integrating temperature above melting gives w ≥ 0 solving a parabolic obstacle problem with no tracked front.
 
-*Makes the theorem clean to state or prove.* Rank \#13317. MSC 80A22 (Stefan problems, phase changes, etc.). arXiv math.AP, math.PR. Level 4: research. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#13246. MSC 80A22 (Stefan problems, phase changes, etc.). arXiv math.AP, math.PR. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The integrated temperature w(t,x) of the paper’s melting solution is the temperature above melting at position x, integrated from time zero to t. It is positive exactly where melting has happened by time t, so the melted region is the set where w &gt; 0.
 

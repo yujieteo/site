@@ -2,7 +2,7 @@
 
 **Remember:** Packaging past memory into a state vector x turns higher-order MIMO dynamics into first-order matrix equations.
 
-*True by definition.* Rank \#848. MSC 93A05 (Axiomatic systems theory), 93C05. arXiv eess.SY, math.OC. Level 1: early undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#1133. MSC 93A05 (Axiomatic systems theory), 93C05. arXiv eess.SY, math.OC. Level 1: early undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A state-space representation introduces a state vector x(t) whose current value together with future inputs uniquely determines future states and outputs via first-order equations x′ = f(x, u), y = h(x, u) (for LTI systems, x′ = Ax + Bu, y = Cx + Du).
 
@@ -20,7 +20,7 @@
 
 **Remember:** Shift invariance forces every LTI system to act by convolution and makes complex exponentials its eigenfunctions.
 
-*True by definition.* Rank \#1544. MSC 93A10 (General systems), 93C05. arXiv eess.SY, math.OC. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1341. MSC 93A10 (General systems), 93C05. arXiv eess.SY, math.OC. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A system is linear if it preserves linear combinations of inputs, and time-invariant if delaying any input by τ delays the output by the same τ.
 
@@ -38,7 +38,7 @@
 
 **Remember:** An LTI system's impulse response h is its output to δ(t), so any input's output is just convolution h \* u.
 
-*True by definition.* Rank \#2161. MSC 93A05 (Axiomatic systems theory), 93C05. arXiv eess.SY, math.OC. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#325. MSC 93A05 (Axiomatic systems theory), 93C05. arXiv eess.SY, math.OC. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The impulse response h(t) of a linear time-invariant system is its output when driven from rest by the unit Dirac impulse δ(t) at time zero. Because any input signal decomposes as a continuous superposition of shifted impulses u(t) = ∫ u(τ) δ(t − τ) dτ, the response to a single impulse determines the entire operator.
 
@@ -56,7 +56,7 @@
 
 **Remember:** Feeding back β times the output divides plant variations by 1 + Aβ, locking closed-loop gain near 1/β.
 
-*True by definition.* Rank \#5352. MSC 93A10 (General systems), 93B35. arXiv eess.SY, cs.SY. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#2663. MSC 93A10 (General systems), 93B35. arXiv eess.SY, cs.SY. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A negative-feedback loop subtracts a scaled copy βy of the output from the reference input before driving a forward plant of gain A, yielding closed-loop gain T = A / (1 + Aβ). The return difference 1 + Aβ measures the loop-gain factor opposing deviations.
 
@@ -74,7 +74,7 @@
 
 **Remember:** A system is causal if y(t<sub>0</sub>) depends only on inputs for t ≤ t<sub>0</sub>, forcing its impulse response to vanish for t &lt; 0.
 
-*True by definition.* Rank \#6023. MSC 93A05 (Axiomatic systems theory), 93C05. arXiv eess.SY, math.OC. Level 1: early undergraduate. Mechanism: Tune the Quantifier Scope.
+*True by definition.* Rank \#3501. MSC 93A05 (Axiomatic systems theory), 93C05. arXiv eess.SY, math.OC. Level 1: early undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A system is causal (or nonanticipative) if at every time t<sub>0</sub> its output y(t<sub>0</sub>) depends only on input values u(t) for t ≤ t<sub>0</sub>, never on future inputs.
 
@@ -92,7 +92,7 @@
 
 **Remember:** Feeding back the time integral of tracking error forces steady-state error to zero at any stable equilibrium.
 
-*True by definition.* Rank \#2210. MSC 93B50 (Synthesis problems), 93B52. arXiv eess.SY, cs.SY. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#1323. MSC 93B50 (Synthesis problems), 93B52. arXiv eess.SY, cs.SY. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A PID controller forms the control signal u(t) = K<sub>p</sub> e(t) + K<sub>i</sub> ∫₀<sup>t</sup> e(τ) dτ + K<sub>d</sub> ė(t) from the tracking error e(t) = r − y(t). Its integral state ż = e(t) accumulates persistent offset.
 
@@ -110,7 +110,7 @@
 
 **Remember:** Taking the Laplace ratio G(s) = Y(s)/U(s) from rest turns convolutions and feedback loops into rational algebra.
 
-*True by definition.* Rank \#1236. MSC 93C05 (Linear systems in control theory), 93C80, 44A45. arXiv eess.SY, cs.SY. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#154. MSC 93C05 (Linear systems in control theory), 93C80, 44A45. arXiv eess.SY, cs.SY. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The transfer function G(s) of a linear time-invariant system is the ratio Y(s)/U(s) of the Laplace transforms of its output and input under zero initial conditions (equivalently, the Laplace transform of its impulse response).
 
@@ -128,7 +128,7 @@
 
 **Remember:** Plotting 20 log₁₀\|G(jω)\| vs. log ω turns transfer products into additive straight lines and relates gain to phase.
 
-*Makes the theorem clean to state or prove.* Rank \#3682. MSC 93C80 (Frequency-response methods in control theory), 93B51, 65S05. arXiv eess.SY, cs.SY. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#1745. MSC 93C80 (Frequency-response methods in control theory), 93B51, 65S05. arXiv eess.SY, cs.SY. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A Bode plot graphs log-magnitude 20 log₁₀ \|G(jω)\| (in decibels) and phase arg G(jω) versus logarithmic frequency log₁₀ ω. Taking logarithms turns products of pole and zero factors into sums of elementary straight-line slopes (±20 dB/decade per real pole/zero).
 
@@ -146,7 +146,7 @@
 
 **Remember:** Plotting numerator zeros and denominator poles on ℂ encodes gain, phase, damping, and stability geometrically.
 
-*Makes the theorem clean to state or prove.* Rank \#6082. MSC 93C80 (Frequency-response methods in control theory), 93C05. arXiv eess.SY, cs.SY. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#4174. MSC 93C80 (Frequency-response methods in control theory), 93C05. arXiv eess.SY, cs.SY. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A pole–zero plot displays the zeros z<sub>j</sub> (numerator roots) and poles p<sub>i</sub> (denominator roots) of a rational transfer function G(s) = K ∏(s − z<sub>j</sub>) / ∏(s − p<sub>i</sub>) in the complex s-plane (or z-plane for discrete time). At any frequency s = jω, \|G(jω)\| is the ratio of vector lengths from zeros over poles, and arg G(jω) is the difference of their angles.
 
@@ -164,7 +164,7 @@
 
 **Remember:** The flow Φ(t, t<sub>0</sub>) solving Φ′ = AΦ, Φ(t<sub>0</sub>, t<sub>0</sub>) = I gives every forced linear trajectory by variation of constants.
 
-*True by definition.* Rank \#7791. MSC 93C05 (Linear systems in control theory), 93C15. arXiv eess.SY, math.OC. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#3852. MSC 93C05 (Linear systems in control theory), 93C15. arXiv eess.SY, math.OC. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For a linear system x′(t) = A(t)x(t) + B(t)u(t), the state-transition matrix Φ(t, t<sub>0</sub>) is the unique matrix solution of ∂<sub>t</sub> Φ(t, t<sub>0</sub>) = A(t)Φ(t, t<sub>0</sub>) with Φ(t<sub>0</sub>, t<sub>0</sub>) = I (for constant A, Φ(t, t<sub>0</sub>) = exp(A(t − t<sub>0</sub>))).
 
@@ -182,7 +182,7 @@
 
 **Remember:** Injecting −G<sub>p</sub>⁻¹G<sub>d</sub> d from a measured upstream disturbance cancels its effect without moving closed-loop poles.
 
-*True by definition.* Rank \#7836. MSC 93C83 (Control/observation systems involving computers (process control, etc.)), 93B50. arXiv eess.SY, cs.SY. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#5206. MSC 93C83 (Control/observation systems involving computers (process control, etc.)), 93B50. arXiv eess.SY, cs.SY. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A feedforward compensator measures an external disturbance d (or reference r) before it corrupts the output and injects a model-based preemptive input u<sub>ff</sub> = G<sub>ff</sub>(s) d in parallel with a stabilizing feedback loop. The output becomes Y = (G<sub>d</sub> + G<sub>p</sub> G<sub>ff</sub>) d / (1 + G<sub>p</sub> K).
 
@@ -200,7 +200,7 @@
 
 **Remember:** Encoding sequences as ∑ x\[k\] z<sup>−k</sup> turns one-step delays into z<sup>−1</sup> and difference recurrences into algebra.
 
-*True by definition.* Rank \#9920. MSC 93C55 (Discrete-time control/observation systems), 93C80. arXiv eess.SY, cs.SY. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#4093. MSC 93C55 (Discrete-time control/observation systems), 93C80. arXiv eess.SY, cs.SY. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Z-transform maps a discrete-time signal x\[k\] to the Laurent series X(z) = ∑<sub>k</sub> x\[k\] z<sup>−k</sup> on its region of convergence in the complex z-plane.
 
@@ -218,7 +218,7 @@
 
 **Remember:** Phase margin is ∠L(jω<sub>c</sub>) + 180° at unit gain, directly giving the exact destabilizing pure loop delay PM/ω<sub>c</sub>.
 
-*True by definition.* Rank \#12848. MSC 93C80 (Frequency-response methods in control theory), 93B35. arXiv eess.SY, cs.SY. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#6822. MSC 93C80 (Frequency-response methods in control theory), 93B35. arXiv eess.SY, cs.SY. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** For an open-loop transfer function L(s) with gain crossover frequency ω<sub>c</sub> where \|L(jω<sub>c</sub>)\| = 1, the phase margin is PM = ∠L(jω<sub>c</sub>) − (−180°), the extra phase lag needed to hit the critical point −1.
 
@@ -236,7 +236,7 @@
 
 **Remember:** A positive-definite energy V with V′ ≤ 0 traps solutions in sublevel sets, proving stability without solving ODEs.
 
-*True by definition.* Rank \#680. MSC 93D05 (Lyapunov and other classical stabilities (Lagrange, Poisson, L<sup>p</sup>, l<sup>p</sup>, etc.) in control theory), 93D30, 37C25. arXiv math.OC, eess.SY. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#204. MSC 93D05 (Lyapunov and other classical stabilities (Lagrange, Poisson, L<sup>p</sup>, l<sup>p</sup>, etc.) in control theory), 93D30, 37C25. arXiv math.OC, eess.SY. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For x′ = f(x) with f(0) = 0, a Lyapunov function is a smooth scalar function V near 0 with V(0) = 0, V(x) &gt; 0 for x ≠ 0, and orbital derivative V′(x) = ∇V(x)·f(x) ≤ 0.
 
@@ -254,7 +254,7 @@
 
 **Remember:** A system is BIBO stable if bounded inputs give bounded outputs, which holds for LTI systems iff ∫\|h(t)\| dt &lt; ∞.
 
-*Rules out counterexamples.* Rank \#4111. MSC 93D25 (Input-output approaches in control theory), 93C05, 34D05. arXiv eess.SY, cs.SY. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#1543. MSC 93D25 (Input-output approaches in control theory), 93C05, 34D05. arXiv eess.SY, cs.SY. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A system is bounded-input, bounded-output (BIBO) stable if every bounded input signal produces a bounded output signal from rest.
 
@@ -272,7 +272,7 @@
 
 **Remember:** Nerode equivalence merges past inputs with identical future outputs, making the quotient automatically minimal.
 
-*True by definition.* Rank \#8061. MSC 93A05 (Axiomatic systems theory), 93B20. arXiv math.OC, cs.FL. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#3900. MSC 93A05 (Axiomatic systems theory), 93B20. arXiv math.OC, cs.FL. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Given an input-output map, two past input histories are Nerode equivalent if appending any future input continuation always produces the exact same future output. The Nerode state space is the set of all such equivalence classes.
 
@@ -290,7 +290,7 @@
 
 **Remember:** Doubly stochastic weights have row and column sums 1, preserving the state sum so consensus hits the average.
 
-*True by definition.* Rank \#8111. MSC 93A16 (Multi-agent systems), 93D50. arXiv cs.MA, eess.SY. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6230. MSC 93A16 (Multi-agent systems), 93D50. arXiv cs.MA, eess.SY. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A square nonnegative matrix W is doubly stochastic if every row and every column sums to 1, meaning W·1 = 1 and 1ᵀW = 1ᵀ. In discrete-time consensus x(k+1) = W x(k), each agent forms a convex combination of neighbor states.
 
@@ -308,7 +308,7 @@
 
 **Remember:** Graph Laplacian eigenvalue λ<sub>2</sub> &gt; 0 iff the network is connected, setting the exact multi-agent consensus rate.
 
-*True by definition.* Rank \#9130. MSC 93A16 (Multi-agent systems), 93D50. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#6318. MSC 93A16 (Multi-agent systems), 93D50. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For an undirected graph G with degree matrix D and adjacency matrix A, the graph Laplacian is L = D − A, and its algebraic connectivity (Fiedler value) is its second-smallest eigenvalue λ<sub>2</sub>(L).
 
@@ -327,7 +327,7 @@
 
 **Remember:** Pairing dual effort and flow variables whose product is power makes energy conservation hold at every junction.
 
-*Makes the theorem clean to state or prove.* Rank \#10747. MSC 93A10 (General systems), 93D25. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#5855. MSC 93A10 (General systems), 93D25. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A bond graph connects physical subsystems by directed power bonds carrying two conjugate variables, effort e and flow f (such as force and velocity, or voltage and current), whose product e·f equals instantaneous power. Ideal junctions constrain efforts to be equal with flows summing to zero, or dually.
 
@@ -345,7 +345,7 @@
 
 **Remember:** A signal-flow graph encodes linear couplings as weighted edges so non-touching loops yield the gain determinant.
 
-*Makes the theorem clean to state or prove.* Rank \#11313. MSC 93A05 (Axiomatic systems theory), 93C05. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#7354. MSC 93A05 (Axiomatic systems theory), 93C05. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A linear signal-flow graph represents system variables as nodes and linear transfer gains as directed weighted edges, with each node summing its incoming weighted signals. Its graph determinant Δ alternates sums of products of gains of pairwise node-disjoint directed cycles.
 
@@ -363,7 +363,7 @@
 
 **Remember:** Measuring set size by log-cardinality (variety) bounds output variety below by disturbance minus regulator variety.
 
-*True by definition.* Rank \#12333. MSC 93A10 (General systems), 93A05. arXiv cs.SY, eess.SY. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#7736. MSC 93A10 (General systems), 93A05. arXiv cs.SY, eess.SY. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The variety V(S) of a finite set of system states, disturbances, or control actions is the number of distinguishable elements (or its binary logarithm log₂ \|S\|). A deterministic regulator maps disturbances D and control choices R to outcomes E.
 
@@ -381,7 +381,7 @@
 
 **Remember:** Partitioning control into sparse local loops reduces stabilizability to avoiding decentralized fixed modes.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12925. MSC 93A14 (Decentralized systems), 93C83. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#6151. MSC 93A14 (Decentralized systems), 93C83. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A distributed control architecture partitions a large plant into local subsystems, each regulated by an autonomous controller using local measurements while exchanging low-rate setpoints and status over a supervisory network. Structurally, the feedback gain matrix is constrained to block-diagonal or sparsity-patterned form.
 
@@ -399,7 +399,7 @@
 
 **Remember:** Stacking \[B, AB, …, A<sup>n−1</sup>B\] spans all reachable states by Cayley–Hamilton, testing controllability by rank.
 
-*True by definition.* Rank \#1398. MSC 93B05 (Controllability), 93C05, 34H05. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#1800. MSC 93B05 (Controllability), 93C05, 34H05. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** For an n-state linear time-invariant system x′ = Ax + Bu (or x<sub>k+1</sub> = Ax<sub>k</sub> + Bu<sub>k</sub>), the controllability matrix is C = \[B, AB, …, A<sup>n−1</sup>B\].
 
@@ -417,7 +417,7 @@
 
 **Remember:** Positing quadratic cost-to-go V(x) = xᵀPx reduces LQR to one Riccati equation and linear gain u = −R⁻¹BᵀPx.
 
-*True by definition.* Rank \#1711. MSC 93B52 (Feedback control), 93E20, 70Q05. arXiv math.OC, eess.SY. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#1032. MSC 93B52 (Feedback control), 93E20, 70Q05. arXiv math.OC, eess.SY. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The linear–quadratic regulator (LQR) minimizes the quadratic cost J = ∫<sub>0</sub><sup>∞</sup> (xᵀQx + uᵀRu) dt (with Q ≥ 0, R &gt; 0) subject to linear dynamics x′ = Ax + Bu by positing a quadratic optimal cost-to-go V(x) = xᵀPx.
 
@@ -435,7 +435,7 @@
 
 **Remember:** Replacing (x, x̂) with (x, x − x̂) block-triangularizes the loop, splitting controller and observer eigenvalues.
 
-*True by definition.* Rank \#2743. MSC 93B52 (Feedback control), 93B53. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#2467. MSC 93B52 (Feedback control), 93B53. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The estimation error is e = x − x̂, the state x minus the observer's estimate x̂. Error coordinates describe the closed loop by x and e, instead of x and x̂.
 
@@ -453,7 +453,7 @@
 
 **Remember:** Stacking C, CA, …, CA<sup>n−1</sup> into the observability matrix reduces initial-state recovery to checking zero kernel.
 
-*True by definition.* Rank \#2792. MSC 93B07 (Observability), 93C05. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2200. MSC 93B07 (Observability), 93C05. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For an n-dimensional LTI system ẋ = Ax, y = Cx, the observability matrix is O = \[Cᵀ, (CA)ᵀ, …, (CA<sup>n−1</sup>)ᵀ\]ᵀ, whose rows collect the output and its first n − 1 time derivatives at t = 0. A state is unobservable if it produces zero output for all t ≥ 0.
 
@@ -471,7 +471,7 @@
 
 **Remember:** Integrating e<sup>At</sup>BBᵀe<sup>Aᵀt</sup> gives a positive definite Gramian whose inverse yields minimum-energy steering.
 
-*True by definition.* Rank \#3233. MSC 93B03 (Attainable sets, reachability), 93B05, 49N05. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#1039. MSC 93B03 (Attainable sets, reachability), 93B05, 49N05. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The finite-horizon controllability Gramian of ẋ = Ax + Bu on \[0, T\] is W<sub>c</sub>(T) = ∫₀<sup>T</sup> e<sup>Aτ</sup> B Bᵀ e<sup>Aᵀτ</sup> dτ. It is symmetric positive semidefinite and invertible if and only if (A, B) is controllable.
 
@@ -489,7 +489,7 @@
 
 **Remember:** Driving a plant copy with L(y − Cx̂) makes estimation error obey ė = (A − LC)e with freely assignable decay poles.
 
-*True by definition.* Rank \#3275. MSC 93B53 (Observers), 93B07, 49N30. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#1312. MSC 93B53 (Observers), 93B07, 49N30. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A Luenberger state observer for ẋ = Ax + Bu, y = Cx simulates a copy of the plant corrected by output-error injection: x̂̇ = Ax̂ + Bu + L(y − Cx̂). Subtracting from the true state defines the estimation error e = x − x̂.
 
@@ -507,7 +507,7 @@
 
 **Remember:** Splitting states by controllability and observability isolates the unique block seen by the transfer function.
 
-*True by definition.* Rank \#3900. MSC 93B10 (Canonical structure), 93B20. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#4100. MSC 93B10 (Canonical structure), 93B20. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Kalman decomposition chooses a state basis adapted to the reachable subspace R and the unobservable subspace N, partitioning the state into four blocks: (R ∩ N), controllable-and-observable, uncontrollable-and-observable, and uncontrollable-and-unobservable.
 
@@ -525,7 +525,7 @@
 
 **Remember:** Observability Gramian W satisfies xᵀWx = ∫‖y‖² dt, so W is invertible iff no nonzero state hides as zero output.
 
-*True by definition.* Rank \#4313. MSC 93B07 (Observability), 93C05. arXiv math.OC, eess.SY. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#2622. MSC 93B07 (Observability), 93C05. arXiv math.OC, eess.SY. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Fix a time interval of positive length. The observability Gramian W is the symmetric matrix for which xᵀWx is the integral of the squared output norm, when the system starts at x with zero input.
 
@@ -543,7 +543,7 @@
 
 **Remember:** A minimal realization is controllable and observable, ruling out hidden poles so BIBO equals internal stability.
 
-*Rules out counterexamples.* Rank \#4909. MSC 93B20 (Minimal systems representations), 93D25. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#4306. MSC 93B20 (Minimal systems representations), 93D25. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A realization of a transfer function is a state-space model with that input-output behavior. It is minimal if its input can reach every state and its output can distinguish all starting states.
 
@@ -559,7 +559,7 @@
 
 **Remember:** Transposing (A, B, C) into (Aᵀ, Cᵀ, Bᵀ) turns every controllability rank test directly into an observability test.
 
-*True by definition.* Rank \#5570. MSC 93B05 (Controllability), 93B07. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#1726. MSC 93B05 (Controllability), 93B07. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The dual of a continuous-time linear system x′ = Ax + Bu, y = Cx with constant real matrices transposes and swaps roles: it uses Aᵀ for dynamics, Cᵀ for input and Bᵀ for output.
 
@@ -575,7 +575,7 @@
 
 **Remember:** Controllable canonical form puts characteristic coefficients in row n, making pole placement simple subtraction.
 
-*True by definition.* Rank \#5620. MSC 93B10 (Canonical structure), 93B55. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#3888. MSC 93B10 (Canonical structure), 93B55. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a controllable single-input linear system, controllable canonical form is the basis in which A is a companion matrix (superdiagonal ones and negated characteristic coefficients in the bottom row) and B = \[0, …, 0, 1\]ᵀ.
 
@@ -593,7 +593,7 @@
 
 **Remember:** A linear system is stabilizable when every uncontrollable mode is stable, iff some feedback u = −Kx stabilizes.
 
-*Rules out counterexamples.* Rank \#7016. MSC 93B05 (Controllability), 93D15. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#7883. MSC 93B05 (Controllability), 93D15. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A linear time-invariant pair (A, B) is stabilizable if every uncontrollable eigenvalue of A lies in the open left half-plane (or inside the open unit disk in discrete time).
 
@@ -611,7 +611,7 @@
 
 **Remember:** Defining S = (1 + L)⁻¹ forces S + T = 1 and makes ∫ ln\|S(jω)\| dω = π ∑ Re p<sub>k</sub>, proving the waterbed tradeoff.
 
-*Makes the theorem clean to state or prove.* Rank \#7062. MSC 93B35 (Sensitivity (robustness)), 93C80. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#5889. MSC 93B35 (Sensitivity (robustness)), 93C80. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a feedback loop with open-loop transfer function L = PC, the sensitivity function is S = (1 + L)⁻¹ (mapping disturbances to output) and the complementary sensitivity is T = L(1 + L)⁻¹ (mapping sensor noise to output).
 
@@ -630,7 +630,7 @@
 
 **Remember:** Conjugating (A, B, C) by invertible T leaves transfer functions fixed, and all minimal realizations are similar.
 
-*True by definition.* Rank \#7109. MSC 93B17 (Transformations), 93B20. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#2302. MSC 93B17 (Transformations), 93B20. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Two state-space triples (A, B, C) and (Ā, B̄, C̄) are algebraically equivalent (similar) if an invertible matrix T satisfies Ā = T⁻¹AT, B̄ = T⁻¹B, and C̄ = CT, corresponding to the linear coordinate change z = T⁻¹x.
 
@@ -648,7 +648,7 @@
 
 **Remember:** Jordan blocks decouple linear dynamics into scalar chains whose bottom rows read off controllability directly.
 
-*Makes the theorem clean to state or prove.* Rank \#7160. MSC 93B10 (Canonical structure), 93B60. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#1418. MSC 93B10 (Canonical structure), 93B60. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Jordan normal form writes any complex n×n matrix A = T J T⁻¹ as a block-diagonal matrix of upper-bidiagonal Jordan blocks with eigenvalues λ<sub>i</sub> on the diagonal and ones on the superdiagonal. In modal coordinates z = T⁻¹ x, each Jordan chain evolves independently.
 
@@ -666,7 +666,7 @@
 
 **Remember:** Checking rank\[λI − A, B\] = n at each eigenvalue λ detects uncontrollable modes without taking matrix powers.
 
-*True by definition.* Rank \#9175. MSC 93B05 (Controllability), 93B60. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#8241. MSC 93B05 (Controllability), 93B60. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For an n-state pair (A, B), the Popov–Belevitch–Hautus (PBH) test checks whether the matrix \[λI − A, B\] has full row rank n at each complex eigenvalue λ of A.
 
@@ -684,7 +684,7 @@
 
 **Remember:** Evaluating target polynomial φ(A) on the controllability inverse yields the pole-placing gain directly.
 
-*True by definition.* Rank \#9222. MSC 93B52 (Feedback control), 93B55. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#7829. MSC 93B52 (Feedback control), 93B55. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a controllable single-input linear system ẋ = Ax + bu and desired monic closed-loop characteristic polynomial φ(s), Ackermann's formula defines the feedback gain K = \[0, …, 0, 1\] \[b, Ab, …, A<sup>n−1</sup>b\]⁻¹ φ(A).
 
@@ -702,7 +702,7 @@
 
 **Remember:** Steering to zero (null controllability) weakens reachability so singular discrete and PDE maps stay tractable.
 
-*True by definition.* Rank \#10112. MSC 93B05 (Controllability), 93C55. arXiv math.OC, eess.SY. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#9551. MSC 93B05 (Controllability), 93C55. arXiv math.OC, eess.SY. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A control system is null controllable in time T if every initial state x₀ can be steered to the origin x(T) = 0 by an admissible input, whereas reachability requires steering 0 to arbitrary targets. In discrete time x<sub>k+1</sub> = A x<sub>k</sub> + B u<sub>k</sub>, null controllability holds iff im(Aⁿ) ⊂ im(\[B, AB, …, A<sup>n−1</sup>B\]).
 
@@ -720,7 +720,7 @@
 
 **Remember:** Placing all discrete closed-loop poles at zero makes A − BK nilpotent, settling any state in at most n steps.
 
-*True by definition.* Rank \#10157. MSC 93B55 (Pole and zero placement problems), 93C55. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#7983. MSC 93B55 (Pole and zero placement problems), 93C55. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A deadbeat state-feedback controller for a discrete-time linear system x<sub>k+1</sub> = Ax<sub>k</sub> + Bu<sub>k</sub> chooses K so that the closed-loop characteristic polynomial is det(zI − (A − BK)) = zⁿ, placing all closed-loop poles at the origin of the z-plane.
 
@@ -738,7 +738,7 @@
 
 **Remember:** A linear system is detectable when every unobservable free motion decays, letting a convergent observer exist.
 
-*Rules out counterexamples.* Rank \#10786. MSC 93B07 (Observability), 93B53. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#9782. MSC 93B07 (Observability), 93B53. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A finite-dimensional continuous-time linear system with constant coefficients is detectable if every zero-input motion with identically zero output tends to zero. In words, whatever the output cannot see dies out by itself.
 
@@ -754,7 +754,7 @@
 
 **Remember:** Minimizing squared one-step-ahead prediction residuals yields consistent, efficient black-box plant estimates.
 
-*Makes the theorem clean to state or prove.* Rank \#10835. MSC 93B30 (System identification), 93E12. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#5819. MSC 93B30 (System identification), 93E12. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In prediction-error system identification, a parameterized plant-and-noise model (G(q, θ), H(q, θ)) defines the one-step-ahead predictor ŷ(t \| t − 1; θ) = H⁻¹ G u(t) + (1 − H⁻¹) y(t), and the estimate θ̂<sub>N</sub> minimizes the sample mean squared prediction error N⁻¹ ∑ (y(t) − ŷ(t \| t − 1; θ))².
 
@@ -772,7 +772,7 @@
 
 **Remember:** A real zero-pole pair (s+z)/(s+p) injects local phase lead or DC gain without disturbing distant frequencies.
 
-*Makes the theorem clean to state or prove.* Rank \#12125. MSC 93B51 (Design techniques (robust design, computer-aided design, etc.)), 93C80. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#7374. MSC 93B51 (Design techniques (robust design, computer-aided design, etc.)), 93C80. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A lead–lag compensator is a rational first-order block K (s + z)/(s + p) with positive real zero z and pole p: lead (z &lt; p) adds positive phase centered at √(zp), whereas lag (z &gt; p) raises low-frequency gain by z/p while leaving crossover phase nearly untouched.
 
@@ -790,7 +790,7 @@
 
 **Remember:** A strictly proper transfer function vanishes at ∞, removing direct feedthrough so feedback loops are well-posed.
 
-*Rules out counterexamples.* Rank \#13241. MSC 93B52 (Feedback control), 93C05. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#8806. MSC 93B52 (Feedback control), 93C05. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A scalar rational transfer function is proper if its numerator has degree at most that of its denominator. It is strictly proper if it is zero or its numerator has smaller degree than its denominator. Equivalently, a strictly proper transfer function tends to zero at high frequency.
 
@@ -806,7 +806,7 @@
 
 **Remember:** Sampling above twice signal bandwidth keeps spectral copies disjoint so sinc interpolation recovers x(t).
 
-*Rules out counterexamples.* Rank \#3316. MSC 93C57 (Sampled-data control/observation systems), 93C62. arXiv eess.SP, eess.SY. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Rules out counterexamples.* Rank \#3033. MSC 93C57 (Sampled-data control/observation systems), 93C62. arXiv eess.SP, eess.SY. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A continuous-time signal x(t) is bandlimited to B hertz if its Fourier transform X(f) vanishes for \|f\| &gt; B. Sampling uniformly at rate f<sub>s</sub> = 1/T replicates X(f) periodically at shifts k f<sub>s</sub>.
 
@@ -824,7 +824,7 @@
 
 **Remember:** Max and min singular values of G(jω) measure worst- and best-case directional gain for MIMO loop shaping.
 
-*True by definition.* Rank \#4358. MSC 93C35 (Multivariable systems, multidimensional control systems), 93B35. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#114. MSC 93C35 (Multivariable systems, multidimensional control systems), 93B35. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** At each frequency ω, the singular value decomposition G(jω) = U Σ V\* of a MIMO transfer matrix defines its principal gains σ<sub>max</sub>(G(jω)) = max<sub>‖u‖=1</sub> ‖G(jω)u‖ and σ<sub>min</sub>(G(jω)) = min<sub>‖u‖=1</sub> ‖G(jω)u‖, with right and left singular vectors giving input and output directions.
 
@@ -842,7 +842,7 @@
 
 **Remember:** Jury's recursive table tests whether all discrete poles lie inside the open unit disk from coefficients alone.
 
-*True by definition.* Rank \#7208. MSC 93C55 (Discrete-time control/observation systems), 93D05. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#6436. MSC 93C55 (Discrete-time control/observation systems), 93D05. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Given a real discrete-time characteristic polynomial p(z) = a<sub>n</sub> zⁿ + ⋯ + a₀, the Jury array constructs successively lower-degree polynomials via 2×2 determinants pairing coefficients with their reverse-order reflections, analogous to the Schur–Cohn reduction.
 
@@ -860,7 +860,7 @@
 
 **Remember:** Weighted Dirac delta inputs formalize instantaneous state jumps inside the linear variation-of-constants ODE.
 
-*Makes the theorem clean to state or prove.* Rank \#8146. MSC 93C27 (Impulsive control/observation systems), 93C30. arXiv math.OC, eess.SY. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#2025. MSC 93C27 (Impulsive control/observation systems), 93C30. arXiv math.OC, eess.SY. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** An impulsive control input u(t) = ∑<sub>k</sub> v<sub>k</sub> δ(t − t<sub>k</sub>) combines Dirac delta distributions at discrete impulse times t<sub>k</sub> with continuous flow ẋ = f(x) between impulses, inducing instantaneous state jumps Δx(t<sub>k</sub>) = B v<sub>k</sub>.
 
@@ -878,7 +878,7 @@
 
 **Remember:** Interpolating linearized controllers along slowly varying equilibria stabilizes across nonlinear envelopes.
 
-*Makes the theorem clean to state or prove.* Rank \#8181. MSC 93C10 (Nonlinear systems in control theory), 93B51. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#5571. MSC 93C10 (Nonlinear systems in control theory), 93B51. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Gain scheduling parameterizes a nonlinear plant's equilibrium manifold by measurable scheduling variables α (such as altitude and Mach number), designs a linear controller K(α) for each frozen-α linearization, and smoothly interpolates K(α(t)) online.
 
@@ -896,7 +896,7 @@
 
 **Remember:** Petri-net incidence matrices turn token flow into m′ = m + Cσ and conservation invariants into yᵀC = 0.
 
-*True by definition.* Rank \#8222. MSC 93C65 (Discrete event control/observation systems), 93A16, 00A71. arXiv cs.SY, cs.FL. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#3580. MSC 93C65 (Discrete event control/observation systems), 93A16, 00A71. arXiv cs.SY, cs.FL. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Petri net is a directed bipartite graph of places (holding nonnegative token counts m) and transitions whose firing updates the marking vector by the state equation m<sub>k+1</sub> = m<sub>k</sub> + C σ<sub>k</sub>, where C is the integer incidence matrix. A place invariant (P-invariant) is a nonnegative integer vector y satisfying yᵀ C = 0.
 
@@ -914,7 +914,7 @@
 
 **Remember:** Writing (q x)k = x{k+1} turns discrete difference equations into polynomials A(q)y = B(q)u for ring algebra.
 
-*True by definition.* Rank \#9268. MSC 93C55 (Discrete-time control/observation systems), 93B25. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2439. MSC 93C55 (Discrete-time control/observation systems), 93B25. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The forward shift operator q acts on a discrete-time sequence {x<sub>k</sub>} by (q x)k = x{k+1} (with backward lag operator q⁻¹ shifting to x<sub>k−1</sub>). Any constant-coefficient linear difference equation writes compactly as A(q) y<sub>k</sub> = B(q) u<sub>k</sub> for polynomials A, B.
 
@@ -932,7 +932,7 @@
 
 **Remember:** Collecting Laplace ratios into G(s) = C(sI−A)⁻¹B + D extends feedback algebra and Nyquist tests to MIMO.
 
-*Makes the theorem clean to state or prove.* Rank \#9326. MSC 93C35 (Multivariable systems, multidimensional control systems), 93C05. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#6915. MSC 93C35 (Multivariable systems, multidimensional control systems), 93C05. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a multi-input multi-output (MIMO) LTI system with m inputs and p outputs, the transfer function matrix G(s) = C(sI − A)⁻¹B + D is the p×m matrix of rational functions mapping Y(s) = G(s) U(s). Under negative feedback K(s), the sensitivity matrix is S(s) = (I + G(s)K(s))⁻¹.
 
@@ -950,7 +950,7 @@
 
 **Remember:** Inverting the kinematic Jacobian J(q) turns nonlinear end-effector tracking into linear velocity control J⁺ẋ<sub>d</sub>.
 
-*Makes the theorem clean to state or prove.* Rank \#10209. MSC 93C85 (Automated systems (robots, etc.) in control theory), 93B52. arXiv cs.RO, eess.SY. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#5463. MSC 93C85 (Automated systems (robots, etc.) in control theory), 93B52. arXiv cs.RO, eess.SY. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a manipulator whose forward kinematics x = f(q) maps joint angles q ∈ ℝⁿ to end-effector pose x ∈ ℝᵐ, inverse kinematics solves f(q) = x<sub>d</sub>. Differentiating yields the linear velocity map ẋ = J(q) q̇ via the geometric Jacobian J(q) = ∂f/∂q.
 
@@ -968,7 +968,7 @@
 
 **Remember:** The Hadamard product G ∘ (G⁻¹)ᵀ is unit-invariant and instantly rules out negative-RGA MIMO loop pairings.
 
-*True by definition.* Rank \#10886. MSC 93C35 (Multivariable systems, multidimensional control systems), 93C83. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8866. MSC 93C35 (Multivariable systems, multidimensional control systems), 93C83. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a nonsingular square steady-state gain matrix G = G(0), Bristol's relative gain array (RGA) is the entrywise (Hadamard) product Λ(G) = G ∘ (G⁻¹)ᵀ, where λ<sub>ij</sub> equals the ratio of open-loop gain (∂y<sub>i</sub>/∂u<sub>j</sub>)\_{u<sub>k≠j</sub>} to closed-loop gain (∂y<sub>i</sub>/∂u<sub>j</sub>)\_{y<sub>k≠i</sub>}. Every row and column of Λ sums to 1.
 
@@ -986,7 +986,7 @@
 
 **Remember:** Feeding back sinusoidal phase error turns oscillator locking into Adler's circle ODE θ̇ = Δω − K sin θ.
 
-*True by definition.* Rank \#10928. MSC 93C95 (Application models in control theory), 93C10. arXiv eess.SY, math.DS. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#4814. MSC 93C95 (Application models in control theory), 93C10. arXiv eess.SY, math.DS. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A phase-locked loop (PLL) compares the phase of an input signal against a voltage-controlled oscillator (VCO) via a phase detector, filters the error, and drives the VCO frequency. In its first-order baseband model, the phase error θ obeys Adler's equation θ̇ = Δω − K sin θ.
 
@@ -1004,7 +1004,7 @@
 
 **Remember:** Expanding x(t, ε) = x₀ + εx₁ + ⋯ reduces weakly perturbed nonlinear flows to linear variational ODEs.
 
-*Makes the theorem clean to state or prove.* Rank \#10964. MSC 93C73 (Perturbations in control/observation systems), 93C15. arXiv math.OC, math.CA. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#1234. MSC 93C73 (Perturbations in control/observation systems), 93C15. arXiv math.OC, math.CA. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** In regular perturbation theory for ẋ = f(t, x, ε) with small parameter ε, the trajectory is expanded as a power series x(t, ε) = x₀(t) + ε x₁(t) + ε² x₂(t) + ⋯. Equating coefficients of ε<sup>k</sup> produces a recursive cascade of linear time-varying ODEs for the sensitivity corrections x<sub>k</sub>(t).
 
@@ -1022,7 +1022,7 @@
 
 **Remember:** An upright pendulum creates an unstable real pole p = √(g/l), forcing minimum bandwidth and sensitivity peaks.
 
-*Makes the theorem clean to state or prove.* Rank \#11346. MSC 93C95 (Application models in control theory), 93D15. arXiv eess.SY, cs.RO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#3165. MSC 93C95 (Application models in control theory), 93D15. arXiv eess.SY, cs.RO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The cart-pole inverted pendulum balances a rod of length l above a horizontally actuated cart. Linearized around the upright equilibrium θ = 0, its transfer function has an unstable right-half-plane pole at s = +√(g/l) (and non-minimum-phase zero when regulating cart position).
 
@@ -1040,7 +1040,7 @@
 
 **Remember:** Replacing a static nonlinearity by its first-harmonic gain N(A) predicts limit cycles at G(jω) = −1/N(A).
 
-*Makes the theorem clean to state or prove.* Rank \#11386. MSC 93C10 (Nonlinear systems in control theory), 93C80, 70K40. arXiv eess.SY, math.DS. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#7013. MSC 93C10 (Nonlinear systems in control theory), 93C80, 70K40. arXiv eess.SY, math.DS. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The sinusoidal-input describing function N(A) of a static memoryless nonlinearity φ(·) is the complex ratio of the fundamental harmonic of φ(A sin ωt) to the input sinusoid A sin ωt. It approximates φ by an amplitude-dependent quasi-linear gain.
 
@@ -1058,7 +1058,7 @@
 
 **Remember:** Encoding n binary states as basis vectors in ℝ<sup>2ⁿ</sup> turns nonlinear Boolean gates into linear matrix updates.
 
-*True by definition.* Rank \#11423. MSC 93C29 (Boolean control/observation systems), 93C65. arXiv cs.SY, math.OC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#6715. MSC 93C29 (Boolean control/observation systems), 93C65. arXiv cs.SY, math.OC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Boolean control network updates n binary variables x<sub>i</sub>(t+1) = f<sub>i</sub>(x(t), u(t)) ∈ {0, 1} synchronously via Boolean logic gates. Mapping each binary state to a standard basis vector in ℝ<sup>2ⁿ</sup> (the semi-tensor product representation) writes the dynamics as a linear transition x(t+1) = L u(t) x(t) over a 2ⁿ-node state transition graph.
 
@@ -1076,7 +1076,7 @@
 
 **Remember:** Cascading second-order biquad sections cuts digital pole sensitivity and overflow cycles under finite precision.
 
-*Makes the theorem clean to state or prove.* Rank \#11791. MSC 93C62 (Digital control/observation systems), 93C57. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#6641. MSC 93C62 (Digital control/observation systems), 93C57. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A digital controller implements a discrete-time transfer function C(z) = B(z)/A(z) as a finite-precision software difference equation between an ADC and DAC. Factoring C(z) into parallel or cascaded second-order (biquad) state-space sections replaces a single high-order companion polynomial.
 
@@ -1094,7 +1094,7 @@
 
 **Remember:** Rational Padé approximants of e<sup>−sτ</sup> expose right-half-plane zeros that explain delay bandwidth limits.
 
-*Makes the theorem clean to state or prove.* Rank \#11810. MSC 93C43 (Delay control/observation systems), 93C80. arXiv eess.SY, math.NA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#8613. MSC 93C43 (Delay control/observation systems), 93C80. arXiv eess.SY, math.NA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The \[m/n\] Padé approximant of a pure time delay e<sup>−sτ</sup> is the unique rational function P<sub>m</sub>(s)/Q<sub>n</sub>(s) whose Maclaurin series matches e<sup>−sτ</sup> up to order m + n (for instance \[1/1\]: (1 − τs/2)/(1 + τs/2)).
 
@@ -1112,7 +1112,7 @@
 
 **Remember:** Accelerating proportionally to line-of-sight rate λ̇ nulls bearing rotation and solves intercept LQR optimally.
 
-*True by definition.* Rank \#11838. MSC 93C95 (Application models in control theory), 93B52. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7122. MSC 93C95 (Application models in control theory), 93B52. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Proportional navigation commands lateral pursuer acceleration a<sub>c</sub> = N V<sub>c</sub> λ̇ proportional to the closing speed V<sub>c</sub> and the angular rotation rate λ̇ of the line-of-sight (LOS) vector to the target, with navigation constant N &gt; 2.
 
@@ -1130,7 +1130,7 @@
 
 **Remember:** Convex-blending local linear plants with fuzzy weights lets a single common quadratic LMI prove stability.
 
-*Makes the theorem clean to state or prove.* Rank \#12358. MSC 93C42 (Fuzzy control/observation systems), 93C10. arXiv cs.SY, eess.SY. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#6312. MSC 93C42 (Fuzzy control/observation systems), 93C10. arXiv cs.SY, eess.SY. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A Takagi–Sugeno fuzzy control system writes nonlinear dynamics as a convex combination ẋ = ∑<sub>i</sub> h<sub>i</sub>(z) (A<sub>i</sub> x + B<sub>i</sub> u) of local linear models weighted by normalized fuzzy membership functions h<sub>i</sub>(z) ≥ 0, ∑ h<sub>i</sub>(z) = 1, paired with a parallel distributed compensator u = −∑<sub>j</sub> h<sub>j</sub>(z) K<sub>j</sub> x.
 
@@ -1148,7 +1148,7 @@
 
 **Remember:** Constant \|L/(1+L)\| contours on log-magnitude vs. phase read closed-loop resonance peaks directly from L(jω).
 
-*Makes the theorem clean to state or prove.* Rank \#12562. MSC 93C80 (Frequency-response methods in control theory), 93B51. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#7617. MSC 93C80 (Frequency-response methods in control theory), 93B51. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A Nichols chart plots open-loop log-magnitude 20 log₁₀ \|L(jω)\| vertically against open-loop phase arg L(jω) horizontally, overlaid with precomputed M-contours of constant closed-loop magnitude \|L/(1+L)\| and N-contours of constant closed-loop phase.
 
@@ -1166,7 +1166,7 @@
 
 **Remember:** Nesting a fast inner loop inside a slow outer loop rejects secondary disturbances before they hit the output.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12579. MSC 93C83 (Control/observation systems involving computers (process control, etc.)), 93A13. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#6053. MSC 93C83 (Control/observation systems involving computers (process control, etc.)), 93A13. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In industrial process control, cascade architecture nests a high-bandwidth inner (secondary) feedback loop regulating an intermediate variable (such as flow or actuator pressure) inside a slower outer (primary) loop whose output provides the inner loop's setpoint.
 
@@ -1184,7 +1184,7 @@
 
 **Remember:** A minimum-phase LTI system and its inverse are causal and BIBO stable, so series cascades compose reversibly.
 
-*Rules out counterexamples.* Rank \#12751. MSC 93C80 (Frequency-response methods in control theory), 93D25. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*Rules out counterexamples.* Rank \#3454. MSC 93C80 (Frequency-response methods in control theory), 93D25. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A discrete-time linear time-invariant system is minimum-phase if both it and its inverse are causal, using only current and past inputs, and stable, mapping bounded inputs to bounded outputs.
 
@@ -1200,7 +1200,7 @@
 
 **Remember:** Holding inputs constant over each step h discretizes x′ = Ax + Bu exactly via x<sub>k+1</sub> = e<sup>Ah</sup>x<sub>k</sub> + B<sub>d</sub> u<sub>k</sub>.
 
-*True by definition.* Rank \#13081. MSC 93C57 (Sampled-data control/observation systems), 93C55. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#7282. MSC 93C57 (Sampled-data control/observation systems), 93C55. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A zero-order hold converts a discrete control sequence u<sub>k</sub> into a continuous input u(t) = u<sub>k</sub> held constant on each sampling interval \[kh, (k + 1)h).
 
@@ -1218,7 +1218,7 @@
 
 **Remember:** Feeding back the difference of delay-free and delayed models cancels the time delay from closed-loop poles.
 
-*True by definition.* Rank \#13477. MSC 93C43 (Delay control/observation systems), 93B52. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#10053. MSC 93C43 (Delay control/observation systems), 93B52. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a delayed plant G(s)e<sup>−sτ</sup> and baseline controller C(s), the Smith predictor adds an internal feedback loop around C feeding back (1 − e<sup>−sτ</sup>)Ĝ(s), yielding effective controller C̄ = C / (1 + CĜ(1 − e<sup>−sτ</sup>)).
 
@@ -1236,7 +1236,7 @@
 
 **Remember:** Weakening V̇ &lt; 0 to V̇ ≤ 0 still proves asymptotic stability once only the equilibrium stays inside {V̇ = 0}.
 
-*True by definition.* Rank \#1974. MSC 93D05 (Lyapunov and other classical stabilities (Lagrange, Poisson, L<sup>p</sup>, l<sup>p</sup>, etc.) in control theory), 93D20, 70K20. arXiv math.OC, math.DS. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#2085. MSC 93D05 (Lyapunov and other classical stabilities (Lagrange, Poisson, L<sup>p</sup>, l<sup>p</sup>, etc.) in control theory), 93D20, 70K20. arXiv math.OC, math.DS. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** For an autonomous system ẋ = f(x) and a smooth Lyapunov function V with V̇(x) ≤ 0 on a compact positively invariant set Ω, the largest invariant subset M of E = {x ∈ Ω : V̇(x) = 0} consists of all points whose complete trajectories remain forever in E.
 
@@ -1254,7 +1254,7 @@
 
 **Remember:** Hurwitz principal minors and Routh first-column signs count right-half-plane roots directly from coefficients.
 
-*True by definition.* Rank \#2420. MSC 93D05 (Lyapunov and other classical stabilities (Lagrange, Poisson, L<sup>p</sup>, l<sup>p</sup>, etc.) in control theory), 93C05, 70J25. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1808. MSC 93D05 (Lyapunov and other classical stabilities (Lagrange, Poisson, L<sup>p</sup>, l<sup>p</sup>, etc.) in control theory), 93C05, 70J25. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Hurwitz matrix of a real polynomial p(s) = a<sub>n</sub> sⁿ + ⋯ + a₀ arranges its even and odd coefficients in shifted rows; the Routh array computes the same eliminations recursively via 2×2 determinants. A polynomial is Hurwitz if every root has strictly negative real part.
 
@@ -1272,7 +1272,7 @@
 
 **Remember:** Positing quadratic energy xᵀPx turns linear stability of x′ = Ax into one linear equation AᵀP + PA = −Q.
 
-*True by definition.* Rank \#3355. MSC 93D05 (Lyapunov and other classical stabilities (Lagrange, Poisson, L<sup>p</sup>, l<sup>p</sup>, etc.) in control theory), 93D23, 39B42. arXiv math.OC, eess.SY. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1358. MSC 93D05 (Lyapunov and other classical stabilities (Lagrange, Poisson, L<sup>p</sup>, l<sup>p</sup>, etc.) in control theory), 93D23, 39B42. arXiv math.OC, eess.SY. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a square matrix A and symmetric positive-definite Q, the continuous-time Lyapunov equation is AᵀP + PA + Q = 0 (and AᵀPA − P + Q = 0 in discrete time) for a symmetric matrix P.
 
@@ -1290,7 +1290,7 @@
 
 **Remember:** Requiring stored energy V′ ≤ uᵀy makes negative feedback of passive systems automatically passive by adding V.
 
-*True by definition.* Rank \#3411. MSC 93D25 (Input-output approaches in control theory), 93D30. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#2360. MSC 93D25 (Input-output approaches in control theory), 93D30. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A system with input u and output y of equal dimension is passive if there exists a nonnegative storage function V(x) such that V(x(t<sub>1</sub>)) − V(x(t<sub>0</sub>)) ≤ ∫<sub>t<sub>0</sub></sub><sup>t<sub>1</sub></sup> u(t)ᵀy(t) dt along every trajectory.
 
@@ -1308,7 +1308,7 @@
 
 **Remember:** For finite-dimensional LTI systems, open left-half-plane eigenvalues are equivalent to exponential decay.
 
-*True by definition.* Rank \#5672. MSC 93D23 (Exponential stability), 93C05. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#4539. MSC 93D23 (Exponential stability), 93C05. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A system is exponentially stable if every trajectory obeys ‖x(t)‖ ≤ M e<sup>−αt</sup> ‖x(0)‖ for fixed M ≥ 1 and decay rate α &gt; 0. For a continuous-time LTI system ẋ = Ax, the spectral abscissa is max<sub>i</sub> Re(λ<sub>i</sub>(A)).
 
@@ -1326,7 +1326,7 @@
 
 **Remember:** A bounded sublevel set {V ≤ c} inside {V̇ &lt; 0} cannot be escaped, certifying an inner region of attraction.
 
-*True by definition.* Rank \#8271. MSC 93D20 (Asymptotic stability in control theory), 93D30. arXiv math.OC, math.DS. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#7132. MSC 93D20 (Asymptotic stability in control theory), 93D30. arXiv math.OC, math.DS. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An attractor is a compact invariant set whose basin (region of attraction) consists of all initial states converging to it. Given a local Lyapunov function V with V̇ &lt; 0 on a domain D around an equilibrium, any compact connected sublevel set Ω<sub>c</sub> = {x : V(x) ≤ c} contained in D is positively invariant.
 
@@ -1344,7 +1344,7 @@
 
 **Remember:** Four corner Kharitonov polynomials certify Hurwitz stability for an entire box of interval polynomials.
 
-*True by definition.* Rank \#13092. MSC 93D09 (Robust stability), 93D05. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#8949. MSC 93D09 (Robust stability), 93D05. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For an interval family of real polynomials p(s) = ∑<sub>k=0</sub><sup>n</sup> a<sub>k</sub> s<sup>k</sup> with a<sub>k</sub> ∈ \[l<sub>k</sub>, u<sub>k</sub>\], the four Kharitonov polynomials choose lower and upper bounds in the repeating 4-periodic patterns (l,l,u,u), (u,u,l,l), (l,u,u,l), and (u,l,l,u).
 
@@ -1362,7 +1362,7 @@
 
 **Remember:** Kalman gain K<sub>k</sub> = P<sub>k\|k−1</sub>Hᵀ(HP<sub>k\|k−1</sub>Hᵀ + R)⁻¹ minimizes posterior error trace to update Gaussians in one step.
 
-*True by definition.* Rank \#1432. MSC 93E11 (Filtering in stochastic control theory), 93E10. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#1129. MSC 93E11 (Filtering in stochastic control theory), 93E10. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In a linear-Gaussian state-space model with predicted covariance P<sub>k\|k−1</sub>, observation matrix H, and noise covariance R, the optimal Kalman gain is K<sub>k</sub> = P<sub>k\|k−1</sub>Hᵀ(HP<sub>k\|k−1</sub>Hᵀ + R)⁻¹.
 
@@ -1380,7 +1380,7 @@
 
 **Remember:** Fisher information is the score's variance, so Cauchy–Schwarz lower-bounds every unbiased estimator's variance.
 
-*True by definition.* Rank \#2830. MSC 93E10 (Estimation and detection in stochastic control theory), 93E12. arXiv math.ST, eess.SP. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#1824. MSC 93E10 (Estimation and detection in stochastic control theory), 93E12. arXiv math.ST, eess.SP. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a parameterized observation density p(y \| θ), the score function is ∂/∂θ log p(y \| θ) and the Fisher information matrix is I(θ) = E\[(∂ log p / ∂θ)(∂ log p / ∂θ)ᵀ\]. An estimator θ̂(y) is unbiased if E\[θ̂(y)\] = θ for all θ.
 
@@ -1398,7 +1398,7 @@
 
 **Remember:** Defining the MMSE estimate as E\[X \| Y\] makes error orthogonal to every function of Y, proving global optimality.
 
-*True by definition.* Rank \#4955. MSC 93E10 (Estimation and detection in stochastic control theory), 93E11. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#4412. MSC 93E10 (Estimation and detection in stochastic control theory), 93E11. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The minimum mean-square error (MMSE) estimator of a square-integrable random vector X given observation Y is the measurable function X̂(Y) minimizing E\[‖X − X̂(Y)‖²\], which equals the conditional expectation E\[X \| Y\].
 
@@ -1416,7 +1416,7 @@
 
 **Remember:** Defining power spectral density as the Fourier transform of autocorrelation turns LTI noise shaping into \|H(jω)\|².
 
-*Makes the theorem clean to state or prove.* Rank \#5006. MSC 93E03 (Stochastic systems in control theory (general)), 93E11. arXiv eess.SP, math.PR. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#4986. MSC 93E03 (Stochastic systems in control theory (general)), 93E11. arXiv eess.SP, math.PR. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a wide-sense stationary random process x(t) with autocorrelation R<sub>xx</sub>(τ) = E\[x(t + τ) x(t)\], the power spectral density S<sub>xx</sub>(ω) is the Fourier transform of R<sub>xx</sub>(τ). Passing x through an LTI filter H(jω) produces output spectral density S<sub>yy</sub>(ω) = \|H(jω)\|² S<sub>xx</sub>(ω).
 
@@ -1434,7 +1434,7 @@
 
 **Remember:** Factoring past and future likelihoods at each state cuts exponential HMM smoothing down to two linear-time passes.
 
-*True by definition.* Rank \#7257. MSC 93E14 (Data smoothing in stochastic control theory), 93E11. arXiv eess.SP, cs.LG. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#4873. MSC 93E14 (Data smoothing in stochastic control theory), 93E11. arXiv eess.SP, cs.LG. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In a finite-state hidden Markov model, the forward message α<sub>t</sub>(i) = P(X<sub>t</sub> = i, y<sub>1:t</sub>) summarizes past observations up to t, while the backward message β<sub>t</sub>(i) = P(y<sub>t+1:T</sub> \| X<sub>t</sub> = i) summarizes future observations after t. Both obey simple matrix-vector recurrences.
 
@@ -1452,7 +1452,7 @@
 
 **Remember:** Storing a Gaussian as precision Σ⁻¹ and Σ⁻¹μ makes every independent linear sensor update simple addition.
 
-*True by definition.* Rank \#12768. MSC 93E11 (Filtering in stochastic control theory), 93E10. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#8990. MSC 93E11 (Filtering in stochastic control theory), 93E10. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The information form of a Gaussian with nonsingular covariance stores the precision matrix, the inverse covariance, and the information vector, the precision matrix times the mean. These are the coefficients of the quadratic and linear terms in the log density (our own).
 
@@ -1468,7 +1468,7 @@
 
 **Remember:** Tracking the inverse normal matrix P<sub>k</sub> via rank-one updates solves growing least squares online in O(p²) per step.
 
-*True by definition.* Rank \#13250. MSC 93E24 (Least squares and related methods for stochastic control systems), 93E12. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#7294. MSC 93E24 (Least squares and related methods for stochastic control systems), 93E12. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Recursive least squares (RLS) maintains the inverse sample Gram matrix P<sub>k</sub> = (∑<sub>i=1</sub><sup>k</sup> λ<sup>k−i</sup> φ<sub>i</sub> φ<sub>i</sub>ᵀ)⁻¹ alongside the parameter estimate θ̂<sub>k</sub> minimizing the exponentially weighted sum of squared prediction errors.
 
@@ -1486,7 +1486,7 @@
 
 **Remember:** Hiding controller 1's state from controller 2 breaks LQG separation, letting nonlinear signaling beat linear laws.
 
-*Rules out counterexamples.* Rank \#7493. MSC 93A14 (Decentralized systems), 93E20. arXiv math.OC, cs.SY. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#9382. MSC 93A14 (Decentralized systems), 93E20. arXiv math.OC, cs.SY. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A decentralized control problem has a non-classical information structure when a later decision maker does not know all information observed by an earlier decision maker whose action affects the state. Witsenhausen's two-stage LQG problem gives controller 1 the exact Gaussian initial state x₀ and controller 2 only a noisy observation of x₀ + u₁.
 
@@ -1504,7 +1504,7 @@
 
 **Remember:** An M-matrix has nonpositive off-diagonals and positive inverse, turning subsystem gains into a global Lyapunov sum.
 
-*True by definition.* Rank \#7551. MSC 93A15 (Large-scale systems), 93D05. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#2233. MSC 93A15 (Large-scale systems), 93D05. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A real square matrix M is a nonsingular M-matrix if its off-diagonal entries are nonpositive (a Z-matrix) and all its eigenvalues have strictly positive real parts. Equivalently, M is inverse-positive and admits a positive vector d &gt; 0 with Mᵀd &gt; 0.
 
@@ -1522,7 +1522,7 @@
 
 **Remember:** An infinitesimally rigid sensing graph makes the distance Jacobian full rank, so gradient flow locks the shape.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#11557. MSC 93A16 (Multi-agent systems), 93D15. arXiv cs.MA, math.OC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples. Confidence: medium.* Rank \#12771. MSC 93A16 (Multi-agent systems), 93D15. arXiv cs.MA, math.OC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A multi-agent formation graph in ℝᵈ is infinitesimally rigid if the only infinitesimal agent motions preserving all edge lengths are rigid translations and rotations, equivalently if the rigidity matrix R(p) = ∂e/∂p has maximal rank dN − d(d+1)/2. Gradient formation control moves each agent down the squared edge-length error potential V = ¼ ∑ (‖p<sub>i</sub> − p<sub>j</sub>‖² − d<sub>ij</sub>²)².
 
@@ -1540,7 +1540,7 @@
 
 **Remember:** Embedding the disturbance generator in the feedback loop guarantees structurally stable zero steady-state error.
 
-*Makes the theorem clean to state or prove.* Rank \#11990. MSC 93A10 (General systems), 93B50. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#7406. MSC 93A10 (General systems), 93B50. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A feedback controller incorporates an internal model of an external reference or disturbance generator when the controller's dynamics contain an exact copy of that generator's unstable modes (e.g., an integrator 1/s for step disturbances).
 
@@ -1559,7 +1559,7 @@
 
 **Remember:** A simulation relation matches every concrete move in an abstract model, so abstract safety automatically transfers.
 
-*True by definition.* Rank \#12455. MSC 93A13 (Hierarchical systems), 93C65. arXiv cs.SY, cs.LO. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#10774. MSC 93A13 (Hierarchical systems), 93C65. arXiv cs.SY, cs.LO. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A relation R between states of a concrete transition system C and an abstract system A is a simulation if whenever (x, y) ∈ R and x steps to x′ under an action, there exists a matching step y to y′ with (x′, y′) ∈ R. Unlike bisimulation, the match is required only in one direction.
 
@@ -1577,7 +1577,7 @@
 
 **Remember:** Defining a system as its trajectory set B (with no input-output split) turns interconnection into set intersection.
 
-*True by definition.* Rank \#12658. MSC 93A05 (Axiomatic systems theory), 93C05. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#10803. MSC 93A05 (Axiomatic systems theory), 93C05. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** In Willems' behavioral approach, a dynamical system is a triple (T, W, B), where the behavior B is the set of all trajectories w: T → W compatible with the system's laws, with no a priori split into inputs and outputs.
 
@@ -1595,7 +1595,7 @@
 
 **Remember:** A symmetric step-matching relation preserves all behaviors, letting controllers lift cleanly from finite quotients.
 
-*True by definition.* Rank \#13200. MSC 93A13 (Hierarchical systems), 93C65. arXiv cs.SY, eess.SY. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#11128. MSC 93A13 (Hierarchical systems), 93C65. arXiv cs.SY, eess.SY. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A bisimulation between two transition systems is a binary relation R on states such that related states produce matching outputs and every transition from one state can be matched by a transition from the other into an R-related state, and vice versa.
 
@@ -1613,7 +1613,7 @@
 
 **Remember:** The peak singular value of G ∈ H<sup>∞</sup> on Re s &gt; 0 equals its worst-case induced L² energy gain by Parseval.
 
-*True by definition.* Rank \#3041. MSC 93B36 (H<sup>∞</sup>-control), 93D25. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#3619. MSC 93B36 (H<sup>∞</sup>-control), 93D25. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Hardy space H<sup>∞</sup> consists of matrix-valued functions G(s) analytic and bounded on the open right half-plane Re s &gt; 0, with norm ‖G‖<sub>∞</sub> = sup<sub>Re s &gt; 0</sub> σ<sub>max</sub>(G(s)) = sup\_ω σ<sub>max</sub>(G(jω)).
 
@@ -1632,7 +1632,7 @@
 
 **Remember:** Parameterizing all stabilizing controllers by one free stable Q makes every closed-loop transfer map affine in Q.
 
-*True by definition.* Rank \#3648. MSC 93B50 (Synthesis problems), 93B52. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#5540. MSC 93B50 (Synthesis problems), 93B52. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Given a doubly coprime stable factorization P = ND⁻¹ of a plant and one stabilizing controller C<sub>0</sub> = YX⁻¹ with Bézout identity XN + YD = I, the Youla–Kučera parameterization writes C(Q) = (Y + DQ)(X − NQ)⁻¹ over all proper stable Q.
 
@@ -1650,7 +1650,7 @@
 
 **Remember:** Paley–Wiener identifies causal L² signals with H², turning causal LTI operators into H<sup>∞</sup> multiplication.
 
-*Makes the theorem clean to state or prove.* Rank \#4588. MSC 93B28 (Operator-theoretic methods), 93B36. arXiv math.OC, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#815. MSC 93B28 (Operator-theoretic methods), 93B36. arXiv math.OC, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Hardy space H²(ℂ₊) consists of functions analytic in the open right half-plane with uniformly bounded L² norm on vertical lines; H<sup>∞</sup>(ℂ₊) consists of bounded analytic functions there with norm ‖G‖<sub>∞</sub> = sup\_ω ‖G(jω)‖. By Paley–Wiener, the Laplace transform is an isometry from L²\[0, ∞) onto H²(ℂ₊).
 
@@ -1668,7 +1668,7 @@
 
 **Remember:** Pulling controllers and uncertain blocks into feedback LFTs puts every synthesis problem into one standard form.
 
-*Makes the theorem clean to state or prove.* Rank \#5220. MSC 93B50 (Synthesis problems), 93B35. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#2307. MSC 93B50 (Synthesis problems), 93B35. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The lower linear fractional transformation (LFT) F<sub>l</sub>(P, K) = P₁₁ + P₁₂ K (I − P₂₂ K)⁻¹ P₂₁ represents closing a feedback loop K around the lower channels of a partitioned operator P (and dually F<sub>u</sub>(P, Δ) closes an upper uncertainty block Δ).
 
@@ -1686,7 +1686,7 @@
 
 **Remember:** Stacking state and costate into a 2n×2n Hamiltonian matrix solves the Riccati equation via its stable subspace.
 
-*Makes the theorem clean to state or prove.* Rank \#5264. MSC 93B60 (Eigenvalue problems), 93B52. arXiv math.OC, math.NA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#3801. MSC 93B60 (Eigenvalue problems), 93B52. arXiv math.OC, math.NA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A 2n×2n matrix H is Hamiltonian if (JH)ᵀ = JH for J = \[\[0, I\], \[−I, 0\]\]. For LQR, stacking state x and costate p = Px gives the Hamiltonian matrix H = \[\[A, −BR⁻¹Bᵀ\], \[−Q, −Aᵀ\]\], whose spectrum is symmetric across the imaginary axis.
 
@@ -1704,7 +1704,7 @@
 
 **Remember:** Factoring G = N/D over stable functions with XN + YD = 1 turns internal stabilization into linear algebra.
 
-*True by definition.* Rank \#5882. MSC 93B25 (Algebraic methods), 93B50. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2612. MSC 93B25 (Algebraic methods), 93B50. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Over the ring RH<sup>∞</sup> of proper stable rational functions, a plant G = N D⁻¹ has a coprime factorization if N, D ∈ RH<sup>∞</sup> satisfy a Bézout identity X N + Y D = I for some X, Y ∈ RH<sup>∞</sup>. Coprimeness rules out unstable pole-zero cancellations between N and D.
 
@@ -1722,7 +1722,7 @@
 
 **Remember:** Wrapping modeling error in a norm ball reduces robust stability to a single frequency-domain μ peak test.
 
-*Makes the theorem clean to state or prove.* Rank \#6458. MSC 93B35 (Sensitivity (robustness)), 93D09. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#5615. MSC 93B35 (Sensitivity (robustness)), 93D09. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** In robust control, the true plant is modeled as a family P = {P₀ + W Δ : ‖Δ‖<sub>∞</sub> ≤ 1} (additive, multiplicative, or structured block-diagonal perturbations Δ around a nominal plant P₀). The structured singular value μ\_Δ(M) is the reciprocal of the smallest structured perturbation Δ making det(I − M Δ) = 0.
 
@@ -1740,7 +1740,7 @@
 
 **Remember:** Subspaces with AV ⊂ V + im(B) become (A+BF)-invariant, solving disturbance decoupling via im(E) ⊂ V\*.
 
-*True by definition.* Rank \#6512. MSC 93B27 (Geometric methods), 93B50. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#1441. MSC 93B27 (Geometric methods), 93B50. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A subspace V ⊂ ℝⁿ is (A, B)-invariant (controlled invariant) if A V ⊂ V + im(B), equivalently if there exists a state feedback matrix F such that (A + BF)V ⊂ V. Because controlled invariant subspaces inside ker(C) are closed under sums, a unique largest one V\* exists.
 
@@ -1758,7 +1758,7 @@
 
 **Remember:** Holding the output identically zero isolates the internal zero dynamics governing feedback-linearized stability.
 
-*True by definition.* Rank \#7593. MSC 93B27 (Geometric methods), 93C10. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#9965. MSC 93B27 (Geometric methods), 93C10. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a nonlinear system of relative degree r, the zero dynamics are the residual (n − r)-dimensional internal dynamics η̇ = q(0, η) obtained on the zero-output manifold Z\* = {x : h(x) = L<sub>f</sub> h(x) = ⋯ = L<sub>f</sub><sup>r−1</sup> h(x) = 0} under the unique input u\*(x) keeping y(t) ≡ 0.
 
@@ -1776,7 +1776,7 @@
 
 **Remember:** Requiring A − BR⁻¹BᵀP to be Hurwitz singles out at most one symmetric solution of the algebraic Riccati equation.
 
-*Rules out counterexamples.* Rank \#8499. MSC 93B52 (Feedback control), 93C05. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#11345. MSC 93B52 (Feedback control), 93C05. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The algebraic Riccati equation asks for a symmetric matrix P with AᵀP + PA − PGP + Q = 0. Here G = BR⁻¹Bᵀ, Q and R are symmetric, and R is positive definite. A solution P is stabilizing if every eigenvalue of A − GP has negative real part.
 
@@ -1792,7 +1792,7 @@
 
 **Remember:** Differentiating y until u appears at order r lets feedback cancel nonlinearities into an r-fold integrator chain.
 
-*True by definition.* Rank \#8547. MSC 93B18 (Linearizations), 93C10, 70Q05. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#7645. MSC 93B18 (Linearizations), 93C10, 70Q05. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A single-input nonlinear system x′ = f(x) + g(x)u, y = h(x) has relative degree r at x<sub>0</sub> if the Lie derivatives L<sub>g</sub> L<sub>f</sub><sup>k</sup> h vanish near x<sub>0</sub> for k &lt; r − 1 while L<sub>g</sub> L<sub>f</sub><sup>r−1</sup> h(x<sub>0</sub>) ≠ 0.
 
@@ -1810,7 +1810,7 @@
 
 **Remember:** Unimodular diagonalization into Smith–McMillan form reads off MIMO poles, zeros, and minimal order directly.
 
-*Makes the theorem clean to state or prove.* Rank \#8587. MSC 93B20 (Minimal systems representations), 93B25. arXiv math.OC, math.RA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#5818. MSC 93B20 (Minimal systems representations), 93B25. arXiv math.OC, math.RA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Over the principal ideal domain ℝ\[s\], the Smith normal form factors any polynomial matrix P(s) = U(s) Λ(s) V(s) with unimodular polynomial matrices U, V and diagonal invariant factors λ<sub>i</sub> \| λ<sub>i+1</sub>. Clearing a common denominator of a transfer matrix G(s) gives its Smith–McMillan form diag(ε<sub>i</sub>(s)/ψ<sub>i</sub>(s)).
 
@@ -1828,7 +1828,7 @@
 
 **Remember:** Mapping past inputs to future outputs via the Hankel operator makes optimal H<sup>∞</sup> matching equal its top σ.
 
-*True by definition.* Rank \#8632. MSC 93B28 (Operator-theoretic methods), 93B11. arXiv math.OC, math.FA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#4571. MSC 93B28 (Operator-theoretic methods), 93B11. arXiv math.OC, math.FA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a causal stable LTI system with impulse response h, the Hankel operator Γ<sub>G</sub> : L²(−∞, 0\] → L²\[0, ∞) maps a past input u(−τ) to the resulting future output (Γ<sub>G</sub> u)(t) = ∫₀<sup>∞</sup> h(t + τ) u(−τ) dτ (represented in discrete time by an infinite Hankel matrix with constant anti-diagonals).
 
@@ -1846,7 +1846,7 @@
 
 **Remember:** Replacing discontinuous switching velocities by their closed convex hull guarantees sliding solutions exist.
 
-*True by definition.* Rank \#8686. MSC 93B12 (Variable structure systems), 93C30, 34A60. arXiv math.OC, math.DS. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#4493. MSC 93B12 (Variable structure systems), 93C30, 34A60. arXiv math.OC, math.DS. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A differential inclusion ẋ(t) ∈ F(t, x(t)) replaces a single velocity vector by a set-valued map F. For a discontinuous switching law f(x), Filippov's regularization sets F(x) to the closed convex hull of all limiting velocities of f(y) as y → x outside measure-zero sets.
 
@@ -1864,7 +1864,7 @@
 
 **Remember:** Unstable modes expand volume by ∏\|λ<sub>i</sub>\|, so networked feedback stabilizes only above ∑ log₂\|λ<sub>i</sub>\| bits/step.
 
-*True by definition. Confidence: medium.* Rank \#8744. MSC 93B70 (Networked control), 93C62. arXiv eess.SY, cs.IT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition. Confidence: medium.* Rank \#8939. MSC 93B70 (Networked control), 93C62. arXiv eess.SY, cs.IT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A networked control system closes its feedback loop over a digital communication channel carrying R bits per sampling step (with possible quantization or packet drops). An unstable discrete linear plant x<sub>k+1</sub> = Ax<sub>k</sub> + Bu<sub>k</sub> expands volumes along unstable modes by factor ∏<sub>\|λ<sub>i</sub>\| ≥ 1</sub> \|λ<sub>i</sub>\| per step.
 
@@ -1882,7 +1882,7 @@
 
 **Remember:** The Hankel map sends past inputs to future outputs, so its rank equals the minimal state-space dimension.
 
-*Makes the theorem clean to state or prove.* Rank \#9530. MSC 93B20 (Minimal systems representations), 93B15. arXiv eess.SY, cs.SY. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#8254. MSC 93B20 (Minimal systems representations), 93B15. arXiv eess.SY, cs.SY. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Start a discrete-time linear system at zero and apply a finite input history. The Hankel map sends that history to all subsequent outputs when every subsequent input is zero. Its rank counts the independent future output sequences the past can produce.
 
@@ -1900,7 +1900,7 @@
 
 **Remember:** Differentiating outputs along drift and control fields builds the codistribution testing nonlinear observability.
 
-*True by definition.* Rank \#9575. MSC 93B07 (Observability), 93B27. arXiv math.OC, math.DG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#1986. MSC 93B07 (Observability), 93B27. arXiv math.OC, math.DG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For a smooth nonlinear system ẋ = f(x) + ∑ g<sub>i</sub>(x) u<sub>i</sub> with output y = h(x), the Lie derivative L<sub>f</sub> h(x) = ∇h(x)·f(x) computes the rate of change of h along f. The observability codistribution dO(x) is the span of differentials d(L<sub>v<sub>k</sub></sub> ⋯ L<sub>v<sub>1</sub></sub> h)(x) over all iterated directional derivatives.
 
@@ -1918,7 +1918,7 @@
 
 **Remember:** Projecting onto order-r input and output Krylov subspaces matches the first 2r transfer-function moments.
 
-*True by definition.* Rank \#9613. MSC 93B11 (System structure simplification), 93B15. arXiv math.NA, math.OC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#3362. MSC 93B11 (System structure simplification), 93B15. arXiv math.NA, math.OC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The order-r Krylov subspace K<sub>r</sub>(A, b) = span{b, Ab, …, A<sup>r−1</sup>b} collects the first r powers of A applied to b. Petrov–Galerkin projection using bases V for K<sub>r</sub>((s₀I − A)⁻¹ , (s₀I − A)⁻¹B) and W for the dual output Krylov subspace builds an r-dimensional reduced model.
 
@@ -1936,7 +1936,7 @@
 
 **Remember:** The Redheffer star product wires two-port blocks in feedback, composing LFTs associatively and contractively.
 
-*True by definition.* Rank \#9654. MSC 93B50 (Synthesis problems), 93B28. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#11305. MSC 93B50 (Synthesis problems), 93B28. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** Given two partitioned two-port operators P and Q, their Redheffer star product S(P, Q) is the combined two-port operator obtained by connecting the lower outputs/inputs of P to the upper inputs/outputs of Q, generalizing LFTs to symmetric block interconnection.
 
@@ -1954,7 +1954,7 @@
 
 **Remember:** Obliquely projecting future outputs onto past data extracts hidden states directly without nonlinear search.
 
-*Makes the theorem clean to state or prove.* Rank \#9692. MSC 93B15 (Realizations from input-output data), 93B30. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#11728. MSC 93B15 (Realizations from input-output data), 93B30. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Subspace identification (such as N4SID and MOESP) stacks measured inputs and outputs into past and future block Hankel matrices (U<sub>p</sub>, Y<sub>p</sub>, U<sub>f</sub>, Y<sub>f</sub>). Obliquely projecting Y<sub>f</sub> onto the past (U<sub>p</sub>, Y<sub>p</sub>) along the future input space U<sub>f</sub> isolates the product O<sub>i</sub> X<sub>f</sub> of the observability matrix and state sequence.
 
@@ -1972,7 +1972,7 @@
 
 **Remember:** Shaping open-loop singular values then maximizing coprime-factor margin solves H<sup>∞</sup> design in closed form.
 
-*Makes the theorem clean to state or prove.* Rank \#9736. MSC 93B36 (H<sup>∞</sup>-control), 93B51. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#10833. MSC 93B36 (H<sup>∞</sup>-control), 93B51. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** McFarlane–Glover H<sup>∞</sup> loop-shaping first weights the plant G<sub>s</sub> = W₂ G W₁ to match desired open-loop gain roll-off, then represents G<sub>s</sub> = M<sub>s</sub>⁻¹ N<sub>s</sub> as a normalized left coprime factorization and maximizes the perturbation radius ε for which all perturbed plants (M<sub>s</sub> + Δ<sub>M</sub>)⁻¹ (N<sub>s</sub> + Δ<sub>N</sub>) with ‖\[Δ<sub>N</sub>, Δ<sub>M</sub>\]‖<sub>∞</sub> &lt; ε remain stabilized.
 
@@ -1990,7 +1990,7 @@
 
 **Remember:** A flat output and finitely many derivatives give state and input explicitly, turning planning into curve fitting.
 
-*True by definition.* Rank \#10393. MSC 93B18 (Linearizations), 93C10. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#9618. MSC 93B18 (Linearizations), 93C10. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A flat output is a signal computed locally from the state, the input and finitely many input derivatives. It can be chosen freely within its domain, and it and finitely many of its derivatives determine the state and input by explicit formulas.
 
@@ -2008,7 +2008,7 @@
 
 **Remember:** Factoring the block Hankel matrix of impulse samples by SVD recovers (A, B, C) directly from shifted blocks.
 
-*True by definition.* Rank \#10419. MSC 93B15 (Realizations from input-output data), 93B20. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#10954. MSC 93B15 (Realizations from input-output data), 93B20. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Given discrete impulse-response Markov parameters H<sub>k</sub> = C A<sup>k−1</sup> B, the Ho–Kalman / Eigensystem Realization Algorithm (ERA) arranges them into a block Hankel matrix H₀ = O C and its time-shifted partner H₁ = O A C, then takes the thin SVD H₀ = U Σ Vᵀ.
 
@@ -2026,7 +2026,7 @@
 
 **Remember:** Column-reduced polynomial matrix fractions G = N(s)D(s)⁻¹ make MIMO minimal order and synthesis algebraic.
 
-*Makes the theorem clean to state or prove.* Rank \#10456. MSC 93B25 (Algebraic methods), 93C35. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#5946. MSC 93B25 (Algebraic methods), 93C35. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A right matrix fraction description (MFD) writes a rational transfer matrix as G(s) = N(s) D(s)⁻¹ where N(s) and D(s) are polynomial matrices in s with det D(s) ≢ 0. The factorization is right coprime if every common right divisor of N and D is unimodular, and D is column-reduced if its leading column-degree matrix is nonsingular.
 
@@ -2044,7 +2044,7 @@
 
 **Remember:** Truncating the SVD of trajectory snapshots yields the rank-r subspace capturing maximum L² state energy.
 
-*True by definition.* Rank \#10502. MSC 93B11 (System structure simplification), 93C20. arXiv math.NA, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#12247. MSC 93B11 (System structure simplification), 93C20. arXiv math.NA, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Proper orthogonal decomposition (POD) collects high-dimensional state snapshots into a data matrix X = \[x(t₁), …, x(t<sub>m</sub>)\] and retains its leading r left singular vectors U<sub>r</sub>. Galerkin projection onto U<sub>r</sub> produces an r-state reduced ODE ȧ = U<sub>r</sub>ᵀ f(U<sub>r</sub> a, u).
 
@@ -2062,7 +2062,7 @@
 
 **Remember:** Balanced Gramians diag(σ<sub>1</sub>, …, σ<sub>n</sub>) rank states by energy so truncating small σ<sub>i</sub> gives H<sup>∞</sup> error ≤ 2∑ σ<sub>i</sub>.
 
-*True by definition.* Rank \#11113. MSC 93B11 (System structure simplification), 93B20. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#10392. MSC 93B11 (System structure simplification), 93B20. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Hankel singular values σ<sub>1</sub> ≥ … ≥ σ<sub>n</sub> ≥ 0 of a stable LTI system are the square roots of the eigenvalues of the product W<sub>C</sub> W<sub>O</sub> of its controllability and observability Gramians; in balanced coordinates, W<sub>C</sub> = W<sub>O</sub> = diag(σ<sub>1</sub>, …, σ<sub>n</sub>).
 
@@ -2081,7 +2081,7 @@
 
 **Remember:** Updating each trial's input from the prior trial's error contracts periodic tracking error to zero.
 
-*True by definition.* Rank \#11153. MSC 93B47 (Iterative learning control), 93B52. arXiv eess.SY, cs.RO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#10211. MSC 93B47 (Iterative learning control), 93B52. arXiv eess.SY, cs.RO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a system executing the same finite-horizon task repeatedly from the same initial state, iterative learning control (ILC) updates the entire input trajectory between trials via u<sub>p+1</sub> = Q(u<sub>p</sub> + L e<sub>p</sub>), where e<sub>p</sub> = y<sub>d</sub> − y<sub>p</sub> is the tracking error on trial p and P is the lifted trial-domain plant operator.
 
@@ -2099,7 +2099,7 @@
 
 **Remember:** Ending an MPC plan in a control-invariant terminal set guarantees a feasible shifted plan at every next step.
 
-*True by definition.* Rank \#11589. MSC 93B45 (Model predictive control), 93C55. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#8420. MSC 93B45 (Model predictive control), 93C55. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A predictive controller requires its finite plan to end in a terminal set. The set is invariant if, from each of its points, some feedback move that obeys the constraints keeps the state in the set.
 
@@ -2119,7 +2119,7 @@
 
 **Remember:** Discontinuous switching forcing s s′ ≤ −η\|s\| reaches the surface s = 0 in finite time and rejects matched noise.
 
-*True by definition.* Rank \#12019. MSC 93B12 (Variable structure systems), 93D15, 70Q05. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#9733. MSC 93B12 (Variable structure systems), 93D15, 70Q05. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A sliding surface is a lower-dimensional manifold s(x) = 0 in state space paired with a discontinuous switching control law that drives trajectories toward s = 0 from both sides via the reaching inequality s(x)s′(x) ≤ −η\|s(x)\| (η &gt; 0).
 
@@ -2137,7 +2137,7 @@
 
 **Remember:** The Bouligand tangent cone collects first-order feasible directions (y − x)/t for Nagumo's exact invariance test.
 
-*Rules out counterexamples.* Rank \#12976. MSC 93B27 (Geometric methods), 93C10. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#11763. MSC 93B27 (Geometric methods), 93C10. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The tangent cone of a closed set at a point x holds the directions in which one can leave x and stay in the set to first order. Exactly, it contains the limits of (y − x)/t over points y of the set and times t &gt; 0 tending to zero.
 
@@ -2153,7 +2153,7 @@
 
 **Remember:** Euler–Lagrange robot equations make Ṁ − 2C skew-symmetric, so PD-plus-gravity feedback stabilizes globally.
 
-*True by definition.* Rank \#4634. MSC 93C85 (Automated systems (robots, etc.) in control theory), 93D25. arXiv cs.RO, math.OC. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4127. MSC 93C85 (Automated systems (robots, etc.) in control theory), 93D25. arXiv cs.RO, math.OC. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Derived from the Euler–Lagrange equations for L = ½ q̇ᵀ M(q) q̇ − U(q), a rigid robot manipulator obeys M(q) q̈ + C(q, q̇) q̇ + g(q) = τ. Choosing Christoffel symbols for the Coriolis matrix C ensures that Ṁ(q) − 2 C(q, q̇) is skew-symmetric for every state.
 
@@ -2171,7 +2171,7 @@
 
 **Remember:** Choosing the update θ̂̇ to cancel the indefinite θ̃ᵀ term in V̇ guarantees bounded tracking for unknown plants.
 
-*True by definition.* Rank \#5310. MSC 93C40 (Adaptive control/observation systems), 93D21. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#4697. MSC 93C40 (Adaptive control/observation systems), 93D21. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** In Model Reference Adaptive Control (MRAC), an unknown plant parameterized linearly by θ is steered to follow a stable reference model y<sub>m</sub> via control u = θ̂ᵀ ω, where the online estimate θ̂(t) evolves by a Lyapunov update law θ̂̇ = −Γ e ω driven by tracking error e = y − y<sub>m</sub>.
 
@@ -2189,7 +2189,7 @@
 
 **Remember:** Checking Re⟨Ax, x⟩ ≤ 0 and ran(λI − A) = H certifies that an unbounded operator generates a contraction.
 
-*True by definition.* Rank \#5360. MSC 93C25 (Control/observation systems in abstract spaces), 93C20. arXiv math.FA, math.OC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#7012. MSC 93C25 (Control/observation systems in abstract spaces), 93C20. arXiv math.FA, math.OC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A densely defined linear operator A on a Hilbert space H is dissipative if Re⟨Ax, x⟩ ≤ 0 for all x ∈ D(A) (equivalently ‖(λI − A)x‖ ≥ λ‖x‖ for all λ &gt; 0 on a Banach space). It is m-dissipative if in addition ran(λI − A) = H for some λ &gt; 0.
 
@@ -2207,7 +2207,7 @@
 
 **Remember:** Replacing (+, ×) by (max, +) makes synchronization and delay in timed event graphs linear: x(k+1) = A ⊗ x(k).
 
-*True by definition.* Rank \#5927. MSC 93C65 (Discrete event control/observation systems), 93B10. arXiv math.OC, cs.SY. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5936. MSC 93C65 (Discrete event control/observation systems), 93B10. arXiv math.OC, cs.SY. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The max-plus (tropical) semiring ℝ<sub>max</sub> = ℝ ∪ {−∞} equips real numbers with addition a ⊕ b = max(a, b) and multiplication a ⊗ b = a + b. In a timed event graph, each event waits for all predecessor events plus their travel delays, writing linearly as x(k+1) = A ⊗ x(k) in max-plus matrix algebra.
 
@@ -2225,7 +2225,7 @@
 
 **Remember:** A C<sub>0</sub>-semigroup T(t) generalizes e<sup>At</sup> to Banach spaces, giving mild variation-of-constants solutions for PDEs.
 
-*True by definition.* Rank \#6565. MSC 93C20 (Control/observation systems governed by partial differential equations), 93C25. arXiv math.OC, math.FA. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#9933. MSC 93C20 (Control/observation systems governed by partial differential equations), 93C25. arXiv math.OC, math.FA. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A C<sub>0</sub>-semigroup on a Banach space X is a family of bounded linear operators T(t) (t ≥ 0) satisfying T(0) = I, T(t + s) = T(t)T(s), and lim<sub>t→0+</sub> ‖T(t)x − x‖ = 0 for every x ∈ X, with infinitesimal generator Ax = lim<sub>t→0+</sub> (T(t)x − x)/t.
 
@@ -2243,7 +2243,7 @@
 
 **Remember:** Requiring only time measurability and state continuity guarantees ODE trajectories for rough bang–bang inputs.
 
-*Rules out counterexamples.* Rank \#6614. MSC 93C15 (Control/observation systems governed by ordinary differential equations), 93B03. arXiv math.OC, math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#7494. MSC 93C15 (Control/observation systems governed by ordinary differential equations), 93B03. arXiv math.OC, math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An ODE ẋ = f(t, x) satisfies Carathéodory conditions if f(t, x) is measurable in t for fixed x, continuous in x for fixed t, and dominated by an integrable bound ‖f(t, x)‖ ≤ m(t). A Carathéodory solution is an absolutely continuous curve satisfying x(t) = x₀ + ∫₀<sup>t</sup> f(s, x(s)) ds.
 
@@ -2261,7 +2261,7 @@
 
 **Remember:** The discrete Riccati fixed point P = AᵀPA − AᵀPB(R+BᵀPB)⁻¹BᵀPA + Q gives the unique stabilizing LQR gain.
 
-*True by definition.* Rank \#6660. MSC 93C55 (Discrete-time control/observation systems), 93B52. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#9126. MSC 93C55 (Discrete-time control/observation systems), 93B52. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For discrete-time dynamics x<sub>k+1</sub> = Ax<sub>k</sub> + Bu<sub>k</sub> with quadratic cost ∑ (x<sub>k</sub>ᵀ Q x<sub>k</sub> + u<sub>k</sub>ᵀ R u<sub>k</sub>) (Q ≽ 0, R ≻ 0), the discrete-time algebraic Riccati equation (DARE) is P = AᵀPA − (AᵀPB)(R + BᵀPB)⁻¹(BᵀPA) + Q.
 
@@ -2279,7 +2279,7 @@
 
 **Remember:** Treating disturbances as an adversary turns worst-case minimax control into a Hamilton–Jacobi–Isaacs saddle.
 
-*Makes the theorem clean to state or prove.* Rank \#6698. MSC 93C41 (Control/observation systems with incomplete information), 93B36. arXiv math.OC, math.GT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#3325. MSC 93C41 (Control/observation systems with incomplete information), 93B36. arXiv math.OC, math.GT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A two-player zero-sum differential game pits a minimizing controller u(t) against a maximizing disturbance adversary w(t) over ẋ = f(x, u, w) with cost J(u, w) = ∫ (‖z‖² − γ² ‖w‖²) dt. Isaacs's condition requires min<sub>u</sub> max<sub>w</sub> H(x, ∇V, u, w) = max<sub>w</sub> min<sub>u</sub> H(x, ∇V, u, w).
 
@@ -2297,7 +2297,7 @@
 
 **Remember:** Requiring det(sE − A) ≢ 0 puts a descriptor system in Weierstrass form, cleanly separating ODE and impulsive modes.
 
-*True by definition.* Rank \#7639. MSC 93C05 (Linear systems in control theory), 93B10. arXiv math.OC, math.NA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#8311. MSC 93C05 (Linear systems in control theory), 93B10. arXiv math.OC, math.NA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A linear differential-algebraic (descriptor) system E ẋ = A x + B u with possibly singular E is regular if its matrix pencil sE − A has det(sE − A) not identically zero. Left and right equivalence transforms reduce any regular pencil to Weierstrass canonical form \[\[I, 0\], \[0, N\]\] ẋ = \[\[J, 0\], \[0, I\]\] x with nilpotent N.
 
@@ -2315,7 +2315,7 @@
 
 **Remember:** Non-integrable velocity constraints allow Lie-bracket steering while Brockett's test bans smooth stabilizers.
 
-*Rules out counterexamples.* Rank \#7689. MSC 93C85 (Automated systems (robots, etc.) in control theory), 93B27. arXiv cs.RO, math.OC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#8617. MSC 93C85 (Automated systems (robots, etc.) in control theory), 93B27. arXiv cs.RO, math.OC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A nonholonomic robotic system (such as a rolling unicycle or car) obeys linear velocity constraints A(q) q̇ = 0 that cannot be integrated into position constraints h(q) = 0, giving driftless kinematics q̇ = ∑<sub>i=1</sub><sup>m</sup> g<sub>i</sub>(q) u<sub>i</sub> with m &lt; n.
 
@@ -2333,7 +2333,7 @@
 
 **Remember:** Treating spatial fields as Hilbert states casts PDE control as ż = Az + Bu with dual observability tests.
 
-*Makes the theorem clean to state or prove.* Rank \#8796. MSC 93C20 (Control/observation systems governed by partial differential equations), 93C25. arXiv math.OC, math.AP. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#9411. MSC 93C20 (Control/observation systems governed by partial differential equations), 93C25. arXiv math.OC, math.AP. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A distributed-parameter system models a spatially extended plant (governed by PDEs or delay equations) as an evolution equation ż(t) = A z(t) + B u(t) on an infinite-dimensional Hilbert or Banach state space Z, where A is a possibly unbounded differential operator.
 
@@ -2351,7 +2351,7 @@
 
 **Remember:** Hybrid quadruples (C, F, D, G) on (t, j) domains extend Lyapunov stability seamlessly across continuous jumps.
 
-*Makes the theorem clean to state or prove.* Rank \#8837. MSC 93C30 (Control/observation systems governed by functional relations other than differential equations (such as hybrid and switching systems)), 93D05. arXiv math.OC, cs.SY. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#6389. MSC 93C30 (Control/observation systems governed by functional relations other than differential equations (such as hybrid and switching systems)), 93D05. arXiv math.OC, cs.SY. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** In the Goebel–Sanfelice–Teel formalism, a hybrid dynamical system is a quadruple (C, F, D, G): state flows via ẋ ∈ F(x) on the flow set C and jumps via x⁺ ∈ G(x) on the jump set D, indexed by a hybrid time domain (t, j) counting both elapsed time t and jump number j.
 
@@ -2369,7 +2369,7 @@
 
 **Remember:** Propagating coupled lower and upper brackets \[x⁻, x⁺\] via interval arithmetic guarantees bounded-noise containment.
 
-*True by definition.* Rank \#8876. MSC 93C41 (Control/observation systems with incomplete information), 93D09. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#3341. MSC 93C41 (Control/observation systems with incomplete information), 93D09. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An interval observer (set-membership estimator) for a plant with unknown-but-bounded disturbances replaces a point estimate x̂(t) by two coupled trajectories x⁻(t) ≤ x(t) ≤ x⁺(t) whose dynamics are constructed via interval arithmetic and cooperative (Metzler) error matrices.
 
@@ -2387,7 +2387,7 @@
 
 **Remember:** Absorbing nonlinearities into a measurable polytope parameter ρ(t) turns nonlinear H<sup>∞</sup> design into vertex LMIs.
 
-*Makes the theorem clean to state or prove.* Rank \#9782. MSC 93C10 (Nonlinear systems in control theory), 93B51. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#9644. MSC 93C10 (Nonlinear systems in control theory), 93B51. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A linear parameter-varying (LPV) system has the state-space form ẋ = A(ρ(t)) x + B(ρ(t)) u, where the matrices depend affinely (or rationally) on a time-varying scheduling vector ρ(t) ranging inside a known compact polytope with vertices ρ<sub>1</sub>, …, ρ<sub>N</sub>.
 
@@ -2405,7 +2405,7 @@
 
 **Remember:** Expanding PDE states in a Riesz eigenbasis reduces infinite-dimensional controllability to moment problems.
 
-*Makes the theorem clean to state or prove.* Rank \#9832. MSC 93C25 (Control/observation systems in abstract spaces), 93B05. arXiv math.OC, math.FA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#10680. MSC 93C25 (Control/observation systems in abstract spaces), 93B05. arXiv math.OC, math.FA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A sequence {φ<sub>n</sub>} in a Hilbert space H is a Riesz basis if it is the image of an orthonormal basis under a bounded invertible operator, equivalently satisfying c ∑ \|a<sub>n</sub>\|² ≤ ‖∑ a<sub>n</sub> φ<sub>n</sub>‖² ≤ C ∑ \|a<sub>n</sub>\|² for fixed 0 &lt; c ≤ C &lt; ∞.
 
@@ -2423,7 +2423,7 @@
 
 **Remember:** Geometrically spaced quantizer levels obey a sector bound \|q(u)−u\| ≤ δ\|u\|, enabling quadratic stabilization.
 
-*True by definition.* Rank \#11202. MSC 93C62 (Digital control/observation systems), 93B70. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6716. MSC 93C62 (Digital control/observation systems), 93B70. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A quantizer maps continuous signals into a countable discrete set of levels. A logarithmic quantizer spaces its levels geometrically as ±ρ<sup>k</sup> u₀ (0 &lt; ρ &lt; 1), so the quantization error obeys the multiplicative sector bound \|q(u) − u\| ≤ δ \|u\| with δ = (1 − ρ)/(1 + ρ).
 
@@ -2441,7 +2441,7 @@
 
 **Remember:** Polyhedral partitions with affine dynamics let binary indicators encode hybrid MPC directly as MILP/MIQP.
 
-*Makes the theorem clean to state or prove.* Rank \#11627. MSC 93C30 (Control/observation systems governed by functional relations other than differential equations (such as hybrid and switching systems)), 93B45. arXiv math.OC, cs.SY. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#5652. MSC 93C30 (Control/observation systems governed by functional relations other than differential equations (such as hybrid and switching systems)), 93B45. arXiv math.OC, cs.SY. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A piecewise-affine (PWA) control system partitions state-input space into finitely many polyhedral cells {R<sub>i</sub>}, assigning linear dynamics x<sub>k+1</sub> = A<sub>i</sub> x<sub>k</sub> + B<sub>i</sub> u<sub>k</sub> + f<sub>i</sub> inside each cell R<sub>i</sub>. Using big-M inequalities with binary mode indicators δ<sub>i</sub> ∈ {0, 1} converts switching logic into mixed-integer linear constraints.
 
@@ -2459,7 +2459,7 @@
 
 **Remember:** Splitting state into horizontal and vertical shifts (Roesser model) lifts state-space control to 2D/nD fields.
 
-*Makes the theorem clean to state or prove.* Rank \#11663. MSC 93C35 (Multivariable systems, multidimensional control systems), 93C55. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#12335. MSC 93C35 (Multivariable systems, multidimensional control systems), 93C55. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A multidimensional (nD) discrete system evolves over several independent indices (such as space and time). Roesser's 2D state-space model splits the local state into horizontal x<sup>h</sup>(i+1, j) and vertical x<sup>v</sup>(i, j+1) components driven linearly by (x<sup>h</sup>(i, j), x<sup>v</sup>(i, j), u(i, j)), with 2D transfer function G(z₁, z₂).
 
@@ -2477,7 +2477,7 @@
 
 **Remember:** Setting ε = 0 and rescaling τ = t/ε splits stiff stability into a slow reduced manifold and fast boundary layer.
 
-*True by definition.* Rank \#12478. MSC 93C70 (Time-scale analysis and singular perturbations in control/observation systems), 93D20. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#11554. MSC 93C70 (Time-scale analysis and singular perturbations in control/observation systems), 93D20. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A singularly perturbed system x′ = f(x, z), ε z′ = g(x, z) (0 &lt; ε ≪ 1) defines a slow reduced system x′ = f(x, h(x)) on the quasi-steady manifold g(x, h(x)) = 0 and a fast boundary-layer system dz/dτ = g(x, z) in stretched time τ = t/ε with x frozen.
 
@@ -2496,7 +2496,7 @@
 
 **Remember:** Partitioning events into controllable and uncontrollable makes K̄Σ<sub>u</sub> ∩ L ⊆ K̄ the exact supervision criterion.
 
-*True by definition.* Rank \#12675. MSC 93C65 (Discrete event control/observation systems), 93B05. arXiv cs.SY, eess.SY. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#12028. MSC 93C65 (Discrete event control/observation systems), 93B05. arXiv cs.SY, eess.SY. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In Ramadge–Wonham supervisory control, the event alphabet Σ splits into controllable events Σ<sub>c</sub> (disableable by a supervisor) and uncontrollable events Σ<sub>u</sub>; a sublanguage K of the plant language L is controllable if K̄ Σ<sub>u</sub> ∩ L ⊆ K̄, where K̄ is its prefix closure.
 
@@ -2514,7 +2514,7 @@
 
 **Remember:** Pairing finite discrete locations and guard-reset jumps with ODEs unifies verification of cyber-physical systems.
 
-*Makes the theorem clean to state or prove.* Rank \#12989. MSC 93C30 (Control/observation systems governed by functional relations other than differential equations (such as hybrid and switching systems)), 93C65. arXiv cs.SY, eess.SY. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#12260. MSC 93C30 (Control/observation systems governed by functional relations other than differential equations (such as hybrid and switching systems)), 93C65. arXiv cs.SY, eess.SY. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A hybrid automaton pairs a finite directed graph of discrete modes with continuous state variables in ℝ<sup>n</sup>, assigning each mode a flow ODE and invariant set, and each discrete edge a guard condition and reset map.
 
@@ -2533,7 +2533,7 @@
 
 **Remember:** Shifting derivatives onto smooth interior test functions defines L² solutions as an intersection of closed kernels.
 
-*True by definition.* Rank \#13144. MSC 93C05 (Linear systems in control theory). arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#11420. MSC 93C05 (Linear systems in control theory). arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A weak solution of a homogeneous linear constant-coefficient differential system on an interval is a square-integrable signal that passes this test. Multiply the system by any smooth test function supported inside the interval, and move all derivatives onto the test function by integration by parts. Every resulting integral must vanish.
 
@@ -2551,7 +2551,7 @@
 
 **Remember:** Defining gain as the least finite-horizon output-to-input ratio makes γ<sub>1</sub> γ<sub>2</sub> &lt; 1 force feedback stability.
 
-*Rules out counterexamples.* Rank \#2133. MSC 93D25 (Input-output approaches in control theory), 93B52. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#4136. MSC 93D25 (Input-output approaches in control theory), 93B52. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The gain of a system is the least constant c with ‖output‖ ≤ c‖input‖ on every finite time interval, starting from rest. Connected inputs and outputs use compatible signal norms.
 
@@ -2569,7 +2569,7 @@
 
 **Remember:** Bounding \|x(t)\| ≤ β(\|x<sub>0</sub>\|, t) + γ(‖u‖<sub>∞</sub>) with decaying β makes cascades of stable nonlinear systems stable.
 
-*Rules out counterexamples.* Rank \#2180. MSC 93D25 (Input-output approaches in control theory), 93D20, 93A13. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#4283. MSC 93D25 (Input-output approaches in control theory), 93D20, 93A13. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A system is input-to-state stable if a decaying term in the initial state plus a gain of the input size bounds its state. In symbols, \|x(t)\| ≤ β(\|x₀\|,t) + γ(‖u‖∞) for every initial state x₀, essentially bounded input u and time t ≥ 0. Here β and γ are continuous, γ and each β(·,t) increase strictly from zero, and each β(r,t) decreases to zero as t grows.
 
@@ -2587,7 +2587,7 @@
 
 **Remember:** Positive realness Re G(s) ≥ 0 on Re s &gt; 0 is equivalent via KYP to a quadratic passive storage function xᵀPx.
 
-*True by definition.* Rank \#3690. MSC 93D10 (Popov-type stability of feedback systems), 93C80. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#5240. MSC 93D10 (Popov-type stability of feedback systems), 93C80. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A real rational transfer function G(s) is positive real if it is analytic for Re s &gt; 0 and satisfies Re G(s) ≥ 0 whenever Re s &gt; 0 (for Hurwitz A, equivalently Re G(jω) ≥ 0 for all real ω).
 
@@ -2606,7 +2606,7 @@
 
 **Remember:** A uniformly negative Jacobian logarithmic norm forces all trajectory pairs to contract without knowing equilibria.
 
-*True by definition.* Rank \#4118. MSC 93D23 (Exponential stability), 93D05. arXiv math.OC, math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#7004. MSC 93D23 (Exponential stability), 93D05. arXiv math.OC, math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The logarithmic norm (matrix measure) μ(A) = lim<sub>h→0⁺</sub> (‖I + hA‖ − 1)/h measures the infinitesimal expansion rate of a linear operator in any norm (in Euclidean norm, the largest eigenvalue of (A + Aᵀ)/2). A nonlinear system ẋ = f(x, t) is contracting if μ(∂f/∂x) ≤ −c &lt; 0 uniformly.
 
@@ -2624,7 +2624,7 @@
 
 **Remember:** Strictly increasing zero-anchored class K and KL functions state uniform asymptotic stability without ε-δ clutter.
 
-*Makes the theorem clean to state or prove.* Rank \#4685. MSC 93D20 (Asymptotic stability in control theory), 93D05. arXiv math.OC, math.DS. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#6688. MSC 93D20 (Asymptotic stability in control theory), 93D05. arXiv math.OC, math.DS. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A continuous function α : \[0, ∞) → \[0, ∞) belongs to class K if α(0) = 0 and α is strictly increasing (and to class K<sub>∞</sub> if α(r) → ∞ as r → ∞). A function β(r, t) belongs to class KL if it is class K in r and decreases to 0 as t → ∞.
 
@@ -2642,7 +2642,7 @@
 
 **Remember:** Replacing global polynomial nonnegativity by a sum-of-squares certificate turns Lyapunov synthesis into convex SDP.
 
-*Makes the theorem clean to state or prove.* Rank \#5976. MSC 93D30 (Lyapunov and storage functions), 93B51. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#8923. MSC 93D30 (Lyapunov and storage functions), 93B51. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A multivariate polynomial p(x) is a sum of squares (SOS) if p(x) = ∑ q<sub>k</sub>(x)², which holds if and only if p(x) = z(x)ᵀ Q z(x) for a positive semidefinite Gram matrix Q and monomial vector z(x). Requiring V(x) − ε‖x‖² and −∇V(x)·f(x) to be SOS relaxes polynomial Lyapunov search.
 
@@ -2660,7 +2660,7 @@
 
 **Remember:** Available storage is the supremum of extractable energy, making it automatically the smallest storage function.
 
-*True by definition.* Rank \#6744. MSC 93D30 (Lyapunov and storage functions), 93D25. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#6355. MSC 93D30 (Lyapunov and storage functions), 93D25. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A storage function assigns nonnegative energy to each time and state, and its increase along any trajectory is at most the net energy supplied. Available storage at a given time and state is the supremum of the net energy extracted, over all continuations. An immediate stop counts as a continuation that extracts zero.
 
@@ -2678,7 +2678,7 @@
 
 **Remember:** The ε-pseudospectrum collects eigenvalues of ε-close matrices, fixing the stability radius as 1/‖(jωI−A)⁻¹‖.
 
-*True by definition.* Rank \#6791. MSC 93D09 (Robust stability), 93B35. arXiv math.OC, math.SP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#10438. MSC 93D09 (Robust stability), 93B35. arXiv math.OC, math.SP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The ε-pseudospectrum Λ\_ε(A) of a matrix A is the set of eigenvalues of all perturbed matrices A + E with ‖E‖ ≤ ε, equivalently the region where the resolvent norm ‖(sI − A)⁻¹‖ ≥ 1/ε. The complex stability radius r\_ℂ(A) is the smallest ε for which Λ\_ε(A) touches the imaginary axis.
 
@@ -2696,7 +2696,7 @@
 
 **Remember:** Scaling a vector field with negative homogeneous degree yields V̇ ≤ −c V<sup>α</sup> (α &lt; 1), hitting zero in finite time.
 
-*True by definition.* Rank \#6838. MSC 93D40 (Finite-time stability), 93D30. arXiv math.OC, math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4433. MSC 93D40 (Finite-time stability), 93D30. arXiv math.OC, math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A continuous vector field f on ℝⁿ is homogeneous of degree k with respect to positive dilation weights r = (r₁, …, r<sub>n</sub>) if f<sub>i</sub>(λ<sup>r₁</sup>x₁, …, λ<sup>r<sub>n</sub></sup>x<sub>n</sub>) = λ<sup>r<sub>i</sub> + k</sup> f<sub>i</sub>(x) for all λ &gt; 0. Negative degree k &lt; 0 means trajectories speed up relative to scale as they approach the origin.
 
@@ -2714,7 +2714,7 @@
 
 **Remember:** Uniform continuity bans arbitrarily narrow spikes, so any signal with a finite improper integral must tend to zero.
 
-*Rules out counterexamples.* Rank \#7745. MSC 93D05 (Lyapunov and other classical stabilities (Lagrange, Poisson, L<sup>p</sup>, l<sup>p</sup>, etc.) in control theory), 93D20. arXiv math.OC, math.CA. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#1961. MSC 93D05 (Lyapunov and other classical stabilities (Lagrange, Poisson, L<sup>p</sup>, l<sup>p</sup>, etc.) in control theory), 93D20. arXiv math.OC, math.CA. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A function f : \[0, ∞) → ℝ is uniformly continuous if one modulus δ(ε) works globally at all times t, not just locally (for instance whenever ḟ is bounded). Barbalat's lemma combines uniform continuity with convergence of the integral ∫₀<sup>∞</sup> f(t) dt.
 
@@ -2732,7 +2732,7 @@
 
 **Remember:** A scrambling stochastic matrix gives every pair a common neighbor, strictly contracting disagreement in one step.
 
-*True by definition.* Rank \#8910. MSC 93D50 (Consensus), 93A16. arXiv cs.MA, math.OC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#2573. MSC 93D50 (Consensus), 93A16. arXiv cs.MA, math.OC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A row-stochastic matrix P has nonnegative entries with each row summing to 1, so P x replaces every agent's state by a convex combination of neighbor states. P is scrambling (Dobrushin ergodicity coefficient τ(P) &lt; 1) if every pair of rows shares a positive entry in at least one common column.
 
@@ -2750,7 +2750,7 @@
 
 **Remember:** Strict diagonal dominance keeps Gershgorin bands off the origin, letting scalar Nyquist tests stabilize MIMO.
 
-*True by definition.* Rank \#9875. MSC 93D21 (Adaptive or robust stabilization), 93C35. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#7559. MSC 93D21 (Adaptive or robust stabilization), 93C35. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A complex transfer matrix G(jω) is strictly diagonally dominant on a contour if at every frequency \|g<sub>ii</sub>(jω)\| &gt; ∑<sub>j≠i</sub> \|g<sub>ij</sub>(jω)\| (by rows or columns). Plotting the Gershgorin disks centered at each diagonal entry g<sub>ii</sub>(jω) forms a band around each scalar Nyquist curve.
 
@@ -2768,7 +2768,7 @@
 
 **Remember:** A smooth h ≥ 0 on the safe set with h′ ≥ 0 on h = 0 proves forward safety without integrating trajectories.
 
-*True by definition.* Rank \#10544. MSC 93D15 (Stabilization of systems by feedback), 93B27. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#11886. MSC 93D15 (Stabilization of systems by feedback), 93B27. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A zeroing barrier certificate for a safe set S = {x : h(x) ≥ 0} is a smooth scalar function h(x) whose time derivative satisfies h′(x) ≥ 0 on the boundary h(x) = 0 (or h′(x) ≥ −α(h(x)) on S for an extended class-K function α).
 
@@ -2787,7 +2787,7 @@
 
 **Remember:** Trapping a nonlinearity φ(y, t) between slopes μ<sub>1</sub> and μ<sub>2</sub> reduces absolute stability to avoiding a Nyquist disk.
 
-*True by definition.* Rank \#12049. MSC 93D10 (Popov-type stability of feedback systems), 93D25, 45M10. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#11328. MSC 93D10 (Popov-type stability of feedback systems), 93D25, 45M10. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A time-varying memoryless nonlinearity φ(y, t) belongs to the sector \[μ<sub>1</sub>, μ<sub>2</sub>\] if (φ(y, t) − μ<sub>1</sub> y)(μ<sub>2</sub> y − φ(y, t)) ≥ 0 for all y and t, trapping its graph inside a cone between lines of slope μ<sub>1</sub> and μ<sub>2</sub>.
 
@@ -2805,7 +2805,7 @@
 
 **Remember:** In a lower-triangular cascade, backstepping builds a global nonlinear Lyapunov controller one state at a time.
 
-*True by definition.* Rank \#12231. MSC 93D15 (Stabilization of systems by feedback), 93C10. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#12755. MSC 93D15 (Stabilization of systems by feedback), 93C10. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A nonlinear system is in strict-feedback (lower-triangular) form when x<sub>i</sub>′ = f<sub>i</sub>(x<sub>1</sub>, …, x<sub>i</sub>) + g<sub>i</sub>(x<sub>1</sub>, …, x<sub>i</sub>) x<sub>i+1</sub> for i &lt; n and x<sub>n</sub>′ = f<sub>n</sub>(x) + g<sub>n</sub>(x)u, with each g<sub>i</sub> nonzero.
 
@@ -2823,7 +2823,7 @@
 
 **Remember:** One quadratic form decaying along every mode guarantees exponential stability under any switching sequence.
 
-*True by definition.* Rank \#12696. MSC 93D23 (Exponential stability), 93C30. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#11384. MSC 93D23 (Exponential stability), 93C30. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A switched linear system follows, at each time, one of several linear equations called modes. A common quadratic Lyapunov function is one positive definite quadratic form whose derivative along every mode is negative away from zero.
 
@@ -2839,7 +2839,7 @@
 
 **Remember:** Adding a time-invariant sector integral ∫ φ(s) ds to energy relaxes the Nyquist disk test to a Popov line.
 
-*True by definition.* Rank \#12823. MSC 93D10 (Popov-type stability of feedback systems), 93D30. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#11222. MSC 93D10 (Popov-type stability of feedback systems), 93D30. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For a time-invariant nonlinearity φ satisfying the open sector condition 0 ≤ yφ(y) ≤ k y² (with φ(0) = 0), the Popov condition seeks a real multiplier q ≥ 0 such that Re\[(1 + jωq)G(jω)\] + 1/k &gt; 0 for all real ω.
 
@@ -2857,7 +2857,7 @@
 
 **Remember:** Bounding energy gain by ‖u‖² − ‖y‖² cancels internal signals when two scattering-passive systems connect.
 
-*True by definition.* Rank \#12840. MSC 93D25 (Input-output approaches in control theory), 93B52. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#11493. MSC 93D25 (Input-output approaches in control theory), 93B52. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A discrete-time system is scattering passive if it has a nonnegative stored energy that obeys one bound. At each step, the stored energy increases by at most the squared input norm minus the squared output norm.
 
@@ -2875,7 +2875,7 @@
 
 **Remember:** Requiring V to contract only over m-step blocks with bounded intermediate norms still proves convergence to zero.
 
-*True by definition.* Rank \#12998. MSC 93D15 (Stabilization of systems by feedback), 93B45. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#11640. MSC 93D15 (Stabilization of systems by feedback), 93B45. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A finite-step Lyapunov function V need not decrease every step, only over blocks of m steps (our own). Fix a, b, c &gt; 0, an integer m ≥ 1 and 0 &lt; q &lt; 1, with a‖x‖² ≤ V(x) ≤ b‖x‖² at every allowed x. Each allowed x admits a feasible m-step block that ends with V at most qV(x) and keeps every intermediate norm at most c‖x‖.
 
@@ -2893,7 +2893,7 @@
 
 **Remember:** Defining V(t, x) as minimal future cost from (t, x) turns global optimization into the local Bellman or HJB PDE.
 
-*True by definition.* Rank \#1247. MSC 93E20 (Optimal stochastic control), 93B52, 35Q93. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#2817. MSC 93E20 (Optimal stochastic control), 93B52, 35Q93. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The value function V(t, x) of a deterministic or stochastic optimal control problem is the infimum of the expected total cost over all admissible controls starting from state x at time t.
 
@@ -2911,7 +2911,7 @@
 
 **Remember:** Keeping (dW)² = dt in Itô's differential lets stochastic Lyapunov and HJB derivatives be computed algebraically.
 
-*True by definition.* Rank \#2603. MSC 93E03 (Stochastic systems in control theory (general)), 93E20. arXiv math.PR, math.OC. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#4514. MSC 93E03 (Stochastic systems in control theory (general)), 93E20. arXiv math.PR, math.OC. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For a controlled Itô diffusion dX<sub>t</sub> = b(X<sub>t</sub>, u<sub>t</sub>) dt + σ(X<sub>t</sub>, u<sub>t</sub>) dW<sub>t</sub> driven by Brownian motion W<sub>t</sub>, Itô's lemma expands dV(t, X<sub>t</sub>) to second order in X because quadratic variation satisfies (dW<sub>t</sub>)² = dt. The drift of dV equals ∂<sub>t</sub> V + ∇V·b + ½ tr(σᵀ ∇²V σ).
 
@@ -2929,7 +2929,7 @@
 
 **Remember:** In linear-Gaussian control, error ignores past controls, so Kalman filtering plus LQR is globally optimal.
 
-*True by definition.* Rank \#3097. MSC 93E20 (Optimal stochastic control), 93E11. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3544. MSC 93E20 (Optimal stochastic control), 93E11. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The linear–quadratic–Gaussian (LQG) problem minimizes expected quadratic cost E\[∫ (xᵀQx + uᵀRu) dt\] for a linear system driven by additive Gaussian process noise with partial Gaussian-noisy linear observations.
 
@@ -2947,7 +2947,7 @@
 
 **Remember:** Causal spectral factorization splits the observation spectrum to solve stationary MSE filtering in closed form.
 
-*Makes the theorem clean to state or prove.* Rank \#4729. MSC 93E11 (Filtering in stochastic control theory), 93B28. arXiv eess.SP, math.OC. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#3039. MSC 93E11 (Filtering in stochastic control theory), 93B28. arXiv eess.SP, math.OC. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For stationary signal and noisy observation processes with power spectra S<sub>xy</sub>(ω) and S<sub>yy</sub>(ω), spectral factorization writes S<sub>yy</sub>(s) = S<sup>+</sup>(s) S<sup>−</sup>(s) where S<sup>+</sup> and its inverse are analytic in the right half-plane (causal and minimum-phase). The causal Wiener filter projects \[S<sub>xy</sub>/S<sup>−</sup>\] onto its causal part before dividing by S<sup>+</sup>.
 
@@ -2965,7 +2965,7 @@
 
 **Remember:** Maximizing the expected complete-data log-likelihood via Kalman smoothing increases observed likelihood every step.
 
-*True by definition.* Rank \#6037. MSC 93E12 (Identification in stochastic control theory), 93E14. arXiv math.ST, eess.SY. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#4015. MSC 93E12 (Identification in stochastic control theory), 93E14. arXiv math.ST, eess.SY. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a state-space model with hidden states X and observed outputs Y, the EM auxiliary function Q(θ \| θ<sup>(k)</sup>) = E\[log p(X, Y \| θ) \| Y, θ<sup>(k)</sup>\] averages the complete-data log-likelihood over the smoothed posterior of X. Each iteration computes Q via a Kalman smoother (E-step) and maximizes Q over θ (M-step).
 
@@ -2983,7 +2983,7 @@
 
 **Remember:** Correlating residuals with noise-free instruments correlated with regressors eliminates identification bias.
 
-*Rules out counterexamples.* Rank \#7793. MSC 93E12 (Identification in stochastic control theory), 93B30. arXiv eess.SY, math.ST. Level 3: graduate. Mechanism: Test Against Probes.
+*Rules out counterexamples.* Rank \#5547. MSC 93E12 (Identification in stochastic control theory), 93B30. arXiv eess.SY, math.ST. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** In a linear regression y<sub>t</sub> = φ<sub>t</sub>ᵀ θ + v<sub>t</sub> where colored noise v<sub>t</sub> correlates with lagged outputs inside φ<sub>t</sub>, an instrumental variable vector ζ<sub>t</sub> is chosen to satisfy E\[ζ<sub>t</sub> v<sub>t</sub>\] = 0 while E\[ζ<sub>t</sub> φ<sub>t</sub>ᵀ\] is nonsingular. The IV estimator solves ∑ ζ<sub>t</sub> (y<sub>t</sub> − φ<sub>t</sub>ᵀ θ̂) = 0.
 
@@ -3001,7 +3001,7 @@
 
 **Remember:** Requiring Markov generator LV ≤ 0 makes V(X<sub>t</sub>) a nonnegative supermartingale, proving stochastic stability.
 
-*True by definition.* Rank \#8952. MSC 93E15 (Stochastic stability in control theory), 93D30. arXiv math.OC, math.PR. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#1371. MSC 93E15 (Stochastic stability in control theory), 93D30. arXiv math.OC, math.PR. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For a continuous-time Markov diffusion X<sub>t</sub> with infinitesimal generator L (encoding drift and Itô second-order diffusion terms), a stochastic Lyapunov function is a positive-definite smooth V with LV(x) ≤ 0.
 
@@ -3019,7 +3019,7 @@
 
 **Remember:** Propagating 2n + 1 moment-matched sigma points transforms nonlinear mean and covariance without Jacobians.
 
-*Makes the theorem clean to state or prove.* Rank \#9914. MSC 93E11 (Filtering in stochastic control theory), 93E10. arXiv eess.SY, cs.RO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#9521. MSC 93E11 (Filtering in stochastic control theory), 93E10. arXiv eess.SY, cs.RO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The unscented transform represents a random vector of mean μ and covariance P ∈ ℝ<sup>n×n</sup> by a deterministic set of 2n + 1 weighted sigma points placed symmetrically along the columns of √P, transforms each point directly through the nonlinear map g, and recombines their sample mean and covariance.
 
@@ -3037,7 +3037,7 @@
 
 **Remember:** Subtracting the predicted observation drift leaves the innovation, isolating fresh measurement information.
 
-*Makes the theorem clean to state or prove.* Rank \#10597. MSC 93E11 (Filtering in stochastic control theory). arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#8903. MSC 93E11 (Filtering in stochastic control theory). arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The innovation is the part of the observations that the current estimate did not predict: V(t) = Y(t) − ∫₀ᵗ(H(s)X̂(s) + h(s)) ds. Here Y starts at zero, its drift is H(t)X(t) + h(t), and X̂(t) is the conditional mean of X(t) given the observations through t.
 
@@ -3055,7 +3055,7 @@
 
 **Remember:** Step sizes with ∑ a<sub>n</sub> = ∞ and ∑ a<sub>n</sub>² &lt; ∞ cancel zero-mean noise while still traveling arbitrarily far to roots.
 
-*Rules out counterexamples.* Rank \#11688. MSC 93E35 (Stochastic learning and adaptive control), 93C40. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#5808. MSC 93E35 (Stochastic learning and adaptive control), 93C40. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** In stochastic approximation θ<sub>n+1</sub> = θ<sub>n</sub> − a<sub>n</sub> H(θ<sub>n</sub>, ξ<sub>n+1</sub>) estimating a root of M(θ) = E\[H(θ, ξ)\] = 0, the Robbins–Monro step-size condition requires positive gains a<sub>n</sub> &gt; 0 with ∑ a<sub>n</sub> = ∞ and ∑ a<sub>n</sub>² &lt; ∞.
 
@@ -3074,7 +3074,7 @@
 
 **Remember:** Counting a policy's expected state-action visits before stopping turns Markov dynamics into linear flow balance.
 
-*True by definition.* Rank \#13012. MSC 93E20 (Optimal stochastic control). arXiv math.OC, cs.SY. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#10512. MSC 93E20 (Optimal stochastic control). arXiv math.OC, cs.SY. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** In a Markov decision process, where the next state is random given the current state and action, run a rule until it reaches a target. Its occupation measure counts the expected visits to each set of state and action pairs before stopping.
 
@@ -3092,7 +3092,7 @@
 
 **Remember:** By Markov conditional independence, the RTS backward pass computes exact fixed-interval smoothing in O(N) time.
 
-*True by definition.* Rank \#13334. MSC 93E14 (Data smoothing in stochastic control theory), 93E11. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#6824. MSC 93E14 (Data smoothing in stochastic control theory), 93E11. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Rauch–Tung–Striebel (RTS) fixed-interval smoother computes the conditional mean x̂<sub>k\|N</sub> and covariance P<sub>k\|N</sub> given all observations y<sub>1:N</sub> by a forward Kalman filter followed by a backward linear correction pass from k = N − 1 down to 1.
 
@@ -3110,7 +3110,7 @@
 
 **Remember:** When length-(L + n) input windows span all sequences, recorded data windows generate every L-step linear motion.
 
-*Makes the theorem clean to state or prove.* Rank \#12357. MSC 93B30 (System identification), 93C55. arXiv eess.SY, math.OC. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#12750. MSC 93B30 (System identification), 93C55. arXiv eess.SY, math.OC. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An input record is persistently exciting of order q if its overlapping windows of q consecutive inputs span all input sequences of length q.
 
@@ -3128,7 +3128,7 @@
 
 **Remember:** Confining tracking error in a disturbance-invariant tube reduces robust MPC to planning a tightened nominal path.
 
-*True by definition.* Rank \#13374. MSC 93B45 (Model predictive control), 93D09. arXiv math.OC, eess.SY. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#13172. MSC 93B45 (Model predictive control), 93D09. arXiv math.OC, eess.SY. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A tube around a planned trajectory adds a fixed error set to each planned state. The error set is invariant if the tracking policy keeps the next error in the set whenever the current error is in it, for every allowed disturbance.
 
@@ -3146,7 +3146,7 @@
 
 **Remember:** Continuous jump tolerances ε(z) let homeomorphisms absorb distortion and preserve strong chain control sets.
 
-*Makes the theorem clean to state or prove.* Rank \#13379. MSC 93B24 (Topological methods), 93C10. arXiv math.OC, math.DS. Level 4: research. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove.* Rank \#13235. MSC 93B24 (Topological methods), 93C10. arXiv math.OC, math.DS. Level 4: research. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A strong chain control set is a maximal set E such that every point of E lies on a full controlled trajectory inside E. E must also have chains that join any two of its points, for every T &gt; 0 and every positive continuous function ε. A chain consists of trajectory pieces lasting at least T each, and a piece ending at z jumps less than ε(z) to the next piece.
 
@@ -3164,7 +3164,7 @@
 
 **Remember:** Allowing tiny jumps after duration T defines chain-reachable sets that absorb limits and are always closed.
 
-*True by definition.* Rank \#13525. MSC 93B03 (Attainable sets, reachability), 93B24. arXiv math.OC. Level 4: research. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#13345. MSC 93B03 (Attainable sets, reachability), 93B24. arXiv math.OC. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** In a metric state space, y is chain reachable from x if every ε,T &gt; 0 admit a finite chain from x to y. Each link follows an admissible trajectory for at least T, then jumps a distance less than ε.
 
@@ -3182,7 +3182,7 @@
 
 **Remember:** Gluing reset surfaces to their images turns jumps into crossings so hybrid Filippov solutions compare uniformly.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13324. MSC 93C30 (Control/observation systems governed by functional relations other than differential equations (such as hybrid and switching systems)), 34A36. arXiv math.DS, math.OC. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12745. MSC 93C30 (Control/observation systems governed by functional relations other than differential equations (such as hybrid and switching systems)), 34A36. arXiv math.DS, math.OC. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Glue each point of a switching surface to its reset image, so that a reset becomes an ordinary crossing in one space. A hybrid Filippov solution is an absolutely continuous curve there whose velocity almost everywhere lies in the Filippov set of the glued field. That set intersects, over all radii and all deletions of measure-zero sets, the closed convex hulls of nearby velocities.
 
@@ -3200,7 +3200,7 @@
 
 **Remember:** The worst asymptotic per-step norm growth of matrix products is below 1 iff a switched linear system decays.
 
-*Rules out counterexamples.* Rank \#12379. MSC 93D23 (Exponential stability), 93C30. arXiv eess.SY, math.OC. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#12947. MSC 93D23 (Exponential stability), 93C30. arXiv eess.SY, math.OC. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The joint spectral radius of a finite nonempty set of square matrices of one size is the worst long-run growth per step of their products (our own). Exactly, it is the limit of the kth roots of the largest operator norm among products of k factors.
 
@@ -3216,7 +3216,7 @@
 
 **Remember:** Measuring squared distance from a steady state pairs monotone damping with input-output deviations cleanly.
 
-*True by definition.* Rank \#13099. MSC 93D30 (Lyapunov and storage functions), 93D25. arXiv math.OC, eess.SY. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#13113. MSC 93D30 (Lyapunov and storage functions), 93D25. arXiv math.OC, eess.SY. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Shifted energy is half the squared distance of the state from a fixed steady state. A damping operator is monotone if the inner product of any state difference with the matching damping difference is nonnegative. It is maximally monotone if its graph has no proper monotone extension.
 
@@ -3234,7 +3234,7 @@
 
 **Remember:** Iterating b<sub>i+1</sub> = α<sub>i</sub>(b<sub>i</sub>) + inf<sub>u</sub> ḃ<sub>i</sub> builds an inner safe set where bounded braking keeps trajectories safe.
 
-*Rules out counterexamples.* Rank \#13246. MSC 93D15 (Stabilization of systems by feedback), 93C10. arXiv eess.SY, math.OC. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Rules out counterexamples.* Rank \#13290. MSC 93D15 (Stabilization of systems by feedback), 93C10. arXiv eess.SY, math.OC. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The inner safe set is built from a smooth safety test b₀ and increasing functions αᵢ that vanish at zero. Define bᵢ₊₁(x) as αᵢ(bᵢ(x)) plus the least rate of change of bᵢ at x over all allowed inputs. The inner safe set is the set of states where b₀, …, b<sub>N</sub> are all nonnegative, for a fixed depth N.
 
@@ -3252,7 +3252,7 @@
 
 **Remember:** Measuring contraction with a seminorm quotients out its kernel, certifying decay even when ignored modes grow.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13387. MSC 93D23 (Exponential stability), 93D30. arXiv cs.LG, math.OC. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13292. MSC 93D23 (Exponential stability), 93D30. arXiv cs.LG, math.OC. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A seminorm p on a finite-dimensional complex space is like a norm but may vanish on nonzero vectors, and those vectors form its kernel. The map A is stable in p if p(Aᵏx) ≤ cρᵏp(x) for every x and every integer k ≥ 0, with fixed c &gt; 0 and ρ ∈ (0,1).
 
@@ -3270,7 +3270,7 @@
 
 **Remember:** Eigenvalues whose ratios are roots of unity determine when periodic packet drops blind intermittent Kalman filters.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13258. MSC 93E11 (Filtering in stochastic control theory), 93E15, 93B60. arXiv math.OC, cs.SY. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12639. MSC 93E11 (Filtering in stochastic control theory), 93E15, 93B60. arXiv math.OC, cs.SY. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An eigenvalue cycle is a group of nonzero eigenvalues whose ratios are roots of unity, so their powers coincide again and again. Its period is the least n ≥ 1 for which all its eigenvalues have the same nth power (our own).
 
@@ -3288,7 +3288,7 @@
 
 **Remember:** Forcing occupation measures to vanish on unreachable states eliminates phantom self-loops from linear flow balance.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#13419. MSC 93E20 (Optimal stochastic control). arXiv math.OC, cs.SY. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples. Confidence: medium.* Rank \#12849. MSC 93E20 (Optimal stochastic control). arXiv math.OC, cs.SY. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Take a decision process with finitely many states and actions that starts from a fixed initial distribution and stops on reaching a target. A nonterminal state is reachable if some rule visits it with positive probability before stopping. A measure on nonterminal state and action pairs has reachable support if it vanishes at every unreachable state.
 

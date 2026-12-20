@@ -2,7 +2,7 @@
 
 **Remember:** Isolating five explicit postulates and common notions turns geometry from empirical rules into deductive proof.
 
-*Makes the theorem clean to state or prove.* Rank \#2591. MSC 01A05 (General histories, source books), 51M05. arXiv math.HO, math.MG. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#865. MSC 01A05 (General histories, source books), 51M05. arXiv math.HO, math.MG. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** In Euclid's Elements (c. 300 BCE), a mathematical theory is organized as a deductive system starting from explicitly listed definitions, common notions, and geometric postulates, from which every subsequent proposition must be derived by logical inference alone.
 
@@ -21,7 +21,7 @@
 
 **Remember:** Labeling each plane point by signed distances (x, y) from fixed axes turns curves and intersections into algebra.
 
-*Makes the theorem clean to state or prove.* Rank \#2921. MSC 01A45 (History of mathematics in the 17th century), 51N20, 97A30. arXiv math.HO, math.MG. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#870. MSC 01A45 (History of mathematics in the 17th century), 51N20, 97A30. arXiv math.HO, math.MG. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Introduced by René Descartes (La Géométrie, 1637) and Pierre de Fermat, a Cartesian coordinate system identifies each point in the plane with an ordered pair (x, y) of signed distances from two fixed perpendicular oriented axes meeting at the origin.
 
@@ -40,7 +40,7 @@
 
 **Remember:** Defining ℕ as generated from a base element by successor turns proving P(n) for all n into checking base and step.
 
-*True by definition.* Rank \#3045. MSC 01A05 (General histories, source books), 03F30. arXiv math.HO, math.LO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#974. MSC 01A05 (General histories, source books), 03F30. arXiv math.HO, math.LO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** In mathematical induction — traced across historical sourcebooks from Francesco Maurolico (1575) and Blaise Pascal (1654) to Giuseppe Peano (1889) — the natural numbers are characterized as the smallest set containing an initial number and closed under the successor operation k ↦ k + 1.
 
@@ -59,7 +59,7 @@
 
 **Remember:** Writing each integer as ∑ d<sub>k</sub> 10<sup>k</sup> with placeholder zero makes every power 10<sup>k</sup> ≡ 1 (mod 9), so digit sums match.
 
-*True by definition.* Rank \#3533. MSC 01A35 (History of mathematics in Late Antiquity and medieval Europe), 11A63, 97A30. arXiv math.HO, math.NT. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#2780. MSC 01A35 (History of mathematics in Late Antiquity and medieval Europe), 11A63, 97A30. arXiv math.HO, math.NT. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** In base-b positional notation, each digit position carries a fixed power b<sup>k</sup> and zero marks an empty place, so a numeral represents the finite sum ∑ d<sub>k</sub> b<sup>k</sup> with 0 ≤ d<sub>k</sub> &lt; b. In base 10 (the Hindu–Arabic system brought to Europe in Fibonacci's Liber Abaci), each symbol's value depends on both the digit and its place.
 
@@ -78,7 +78,7 @@
 
 **Remember:** Defining φ(n) as \|(ℤ/nℤ)<sup>×\|</sup>, the count of coprimes up to n, makes a<sup>φ(n)</sup> ≡ 1 (mod n) follow by Lagrange.
 
-*True by definition.* Rank \#3642. MSC 01A75 (Collected or selected works; reprintings or translations of classics), 11A25, 97F60. arXiv math.HO, math.NT. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1669. MSC 01A75 (Collected or selected works; reprintings or translations of classics), 11A25, 97F60. arXiv math.HO, math.NT. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Euler's totient function φ(n) — named and systematized in Carl Friedrich Gauss's Disquisitiones Arithmeticae (1801) — counts the positive integers k ≤ n satisfying gcd(k, n) = 1, i.e., the order of the multiplicative unit group (ℤ/nℤ)<sup>×</sup>.
 
@@ -97,7 +97,7 @@
 
 **Remember:** Defining zero as a − a and negative debts as genuine numbers closes subtraction and yields one quadratic formula.
 
-*Makes the theorem clean to state or prove.* Rank \#4383. MSC 01A32 (History of Indian mathematics), 11A05. arXiv math.HO. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#1074. MSC 01A32 (History of Indian mathematics), 11A05. arXiv math.HO. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** In the Brāhmasphuṭasiddhānta (628 CE), Brahmagupta defines zero (śūnya) as the difference of equal quantities and treats positive numbers (fortunes), negative numbers (debts), and zero as full numbers governed by explicit addition, subtraction, multiplication, and sign rules.
 
@@ -116,7 +116,7 @@
 
 **Remember:** Keeping only landmasses as vertices and bridges as edges makes any single-pass walk need at most two odd vertices.
 
-*True by definition.* Rank \#5070. MSC 01A50 (History of mathematics in the 18th century), 05C45. arXiv math.HO, math.CO. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#3254. MSC 01A50 (History of mathematics in the 18th century), 05C45. arXiv math.HO, math.CO. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In Leonhard Euler's 1736 solution to the Seven Bridges of Königsberg, all geometric shapes, lengths, and internal paths within each landmass are discarded, retaining only a finite set of vertices (landmasses) and edges (bridges) with the degree (incident edge count) of each vertex.
 
@@ -135,7 +135,7 @@
 
 **Remember:** Requiring some integer multiple na &gt; b rules out infinitesimals, forcing magnitudes within every ε &gt; 0 to agree.
 
-*Rules out counterexamples.* Rank \#5680. MSC 01A20 (History of Greek and Roman mathematics), 26A03. arXiv math.HO, math.CA. Level 1: early undergraduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#4102. MSC 01A20 (History of Greek and Roman mathematics), 26A03. arXiv math.HO, math.CA. Level 1: early undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** The Archimedean property (Eudoxus in Elements V Def. 4; Axiom V of Archimedes's On the Sphere and Cylinder) requires that for any two positive magnitudes x and y, there exists a positive integer n such that n x &gt; y.
 
@@ -154,7 +154,7 @@
 
 **Remember:** Using letters for known coefficients lets one expansion of ∏(x − r<sub>i</sub>) prove Vieta's root sums for all equations.
 
-*Makes the theorem clean to state or prove.* Rank \#6281. MSC 01A40 (History of mathematics in the 15th and 16th centuries, Renaissance), 12D10. arXiv math.HO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#2270. MSC 01A40 (History of mathematics in the 15th and 16th centuries, Renaissance), 12D10. arXiv math.HO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In Viète's Isagoge (1591), algebra shifts from numerical examples (logistica numerosa) to symbolic parameters (logistica speciosa), representing both unknowns and unspecified known coefficients by letters in a general polynomial a<sub>0</sub> x<sup>n</sup> + a<sub>1</sub> x<sup>n−1</sup> + ··· + a<sub>n</sub>.
 
@@ -173,7 +173,7 @@
 
 **Remember:** Defining a fair share as the mean of the two next-round shares solves the interrupted game by Pascal's triangle.
 
-*True by definition.* Rank \#6390. MSC 01A45 (History of mathematics in the 17th century), 60A05. arXiv math.HO, math.PR. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#7761. MSC 01A45 (History of mathematics in the 17th century), 60A05. arXiv math.HO, math.PR. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In the 1654 Pascal–Fermat correspondence on the problem of points, the fair value E(r, s) of a player needing r more wins while the opponent needs s more wins (in a fair coin-flip game) is defined recursively as the midpoint E(r, s) = (E(r − 1, s) + E(r, s − 1)) / 2 with boundary values E(0, s) = 1 and E(r, 0) = 0.
 
@@ -192,7 +192,7 @@
 
 **Remember:** Graphing velocity vertically over time turns the Merton mean speed theorem into triangle-equals-rectangle.
 
-*True by definition.* Rank \#7014. MSC 01A35 (History of mathematics in Late Antiquity and medieval Europe), 26A06. arXiv math.HO, math.CA. Level 1: early undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#6197. MSC 01A35 (History of mathematics in Late Antiquity and medieval Europe), 26A06. arXiv math.HO, math.CA. Level 1: early undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** In Nicole Oresme's Tractatus de configurationibus qualitatum et motuum (c. 1350), a changing quality or motion is represented as a two-dimensional geometric figure whose horizontal base (longitude) is time and whose vertical height (latitude) at each point is instantaneous speed, so total area represents total distance.
 
@@ -211,7 +211,7 @@
 
 **Remember:** Marking multiples of every prime p ≤ √N by stride p leaves all primes up to N without any trial division.
 
-*True by definition.* Rank \#7126. MSC 01A20 (History of Greek and Roman mathematics), 11A41. arXiv math.HO, math.NT. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#5455. MSC 01A20 (History of Greek and Roman mathematics), 11A41. arXiv math.HO, math.NT. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The sieve of Eratosthenes (3rd century BCE) defines the composite integers up to N operationally by stepping through each unmarked number p ≤ √N and marking all proper multiples 2p, 3p, ... (or p<sup>2</sup> + kp) up to N.
 
@@ -230,7 +230,7 @@
 
 **Remember:** Identifying a + bi with (a, b) makes multiplication scale lengths and add angles, turning rotations into products.
 
-*True by definition.* Rank \#7652. MSC 01A50 (History of mathematics in the 18th century), 30A05. arXiv math.HO, math.CV. Level 1: early undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#2615. MSC 01A50 (History of mathematics in the 18th century), 30A05. arXiv math.HO, math.CV. Level 1: early undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Formulated geometrically by Caspar Wessel (1797), Jean-Robert Argand (1806), and Gauss, the complex plane identifies each complex number a + bi with the point (a, b) in ℝ<sup>2</sup>, with real axis horizontally, imaginary axis vertically, modulus r = √(a<sup>2</sup> + b<sup>2</sup>), and argument θ.
 
@@ -249,7 +249,7 @@
 
 **Remember:** Extending base-10 place value to negative powers 10<sup>−k</sup> reduces fraction arithmetic to integer algorithms.
 
-*True by definition.* Rank \#7776. MSC 01A40 (History of mathematics in the 15th and 16th centuries, Renaissance), 11A63. arXiv math.HO, math.NT. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#11068. MSC 01A40 (History of mathematics in the 15th and 16th centuries, Renaissance), 11A63. arXiv math.HO, math.NT. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** In Simon Stevin's De Thiende (1585), positional base-10 notation is extended across a units separator to negative powers of ten, representing terminating decimal fractions as finite sums ∑ d<sub>k</sub> 10<sup>k</sup> over positive, zero, and negative integers k.
 
@@ -268,7 +268,7 @@
 
 **Remember:** Commensurable lengths share a common unit u, so any endless Euclidean subtraction proves their ratio is irrational.
 
-*True by definition.* Rank \#8251. MSC 01A20 (History of Greek and Roman mathematics), 11J70. arXiv math.HO, math.NT. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#1627. MSC 01A20 (History of Greek and Roman mathematics), 11J70. arXiv math.HO, math.NT. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** In Euclid's Elements Book X, two positive magnitudes a and b are commensurable if both are integer multiples of a common measure g (a = mg, b = ng); otherwise they are incommensurable. Alternating subtraction (anthyphairesis) repeatedly subtracts the smaller magnitude from the larger.
 
@@ -287,7 +287,7 @@
 
 **Remember:** Transposing negatives (al-jabr) and merging like terms (al-muqābala) reduces every quadratic to six standard forms.
 
-*True by definition.* Rank \#8871. MSC 01A30 (History of mathematics in the Golden Age of Islam), 12D05. arXiv math.HO. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#8107. MSC 01A30 (History of mathematics in the Golden Age of Islam), 12D05. arXiv math.HO. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In Al-Khwarizmi's Al-Jabr (c. 820 CE), every linear or quadratic equation is normalized using two primitive operations: restoration (al-jabr), eliminating subtracted terms by adding them to both sides, and balancing (al-muqābala), combining like terms of squares (x<sup>2</sup>), roots (x), and numbers (c) on opposite sides.
 
@@ -306,7 +306,7 @@
 
 **Remember:** Averaging x and S/x makes the error (x<sub>n+1</sub> − √S) equal (x<sub>n</sub> − √S)<sup>2</sup> / (2x<sub>n</sub>), doubling digits each step.
 
-*True by definition.* Rank \#8966. MSC 01A17 (History of Babylonian mathematics), 65D15. arXiv math.HO, math.NA. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#3730. MSC 01A17 (History of Babylonian mathematics), 65D15. arXiv math.HO, math.NA. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In the Babylonian (Heron) square-root method — reflected in the six-decimal-digit approximation to √2 on Old Babylonian tablet YBC 7289 — an estimate x &gt; 0 of √S is updated to the arithmetic mean x<sub>n+1</sub> = (x<sub>n</sub> + S / x<sub>n</sub>) / 2 of the two sides of a rectangle of area S.
 
@@ -325,7 +325,7 @@
 
 **Remember:** Coding gains and losses as red and black rods lets fangcheng column elimination run with no sign-case splits.
 
-*Makes the theorem clean to state or prove.* Rank \#9363. MSC 01A25 (History of Chinese mathematics), 15A06. arXiv math.HO. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#2797. MSC 01A25 (History of Chinese mathematics), 15A06. arXiv math.HO. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** In Chapter 8 (Fangcheng) of The Nine Chapters on the Mathematical Art and Liu Hui's commentary, linear system coefficients are arranged in columns of red rods for positive numbers (zheng) and black rods for negative numbers (fu), with uniform sign rules for adding and subtracting entries.
 
@@ -344,7 +344,7 @@
 
 **Remember:** Base-20 bar-dot place value with shell zero pairs 260- and 365-day cycles into an 18,980-day Calendar Round.
 
-*True by definition.* Rank \#9472. MSC 01A12 (History of mathematics of the indigenous cultures of the Americas), 01A07, 11A05. arXiv math.HO, math.NT. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#5143. MSC 01A12 (History of mathematics of the indigenous cultures of the Americas), 01A07, 11A05. arXiv math.HO, math.NT. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Maya numerals use a vigesimal (base-20) positional system built from just three symbols — a shell for zero, a dot for one, and a bar for five — stacked in vertical powers of 20 (with an 18 × 20 = 360 tun tier in the Long Count calendar).
 
@@ -363,7 +363,7 @@
 
 **Remember:** Replacing full chords by half-chords R sin θ of half-arcs matches right-triangle legs directly to tabular entries.
 
-*True by definition.* Rank \#10663. MSC 01A32 (History of Indian mathematics), 51M04. arXiv math.HO, math.MG. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#10745. MSC 01A32 (History of Indian mathematics), 51M04. arXiv math.HO, math.MG. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In the Surya Siddhanta and Aryabhata's Āryabhaṭīya (499 CE), the Indian sine (ardha-jyā or jyā) is defined as half the chord of double the arc, R sin θ, paired with the complementary half-chord koti-jyā (R cos θ) and versed sine utkrama-jyā (R(1 − cos θ)).
 
@@ -382,7 +382,7 @@
 
 **Remember:** Representing N as N identical notches makes comparing quantities mere pairing and addition mere concatenation.
 
-*True by definition.* Rank \#10760. MSC 01A10 (History of mathematics in Paleolithic and Neolithic times), 11A63. arXiv math.HO, math.NT. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#8036. MSC 01A10 (History of mathematics in Paleolithic and Neolithic times), 11A63. arXiv math.HO, math.NT. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** In the unary numeral system — realized physically by Paleolithic tally sticks such as the Lebombo and Ishango bones — a natural number N is represented by repeating a single unit mark N times, with zero represented by the empty mark.
 
@@ -401,7 +401,7 @@
 
 **Remember:** Pulverizing coefficients of ax + by = c by Euclidean division hits gcd 1 so back-substitution gives a root.
 
-*True by definition.* Rank \#11069. MSC 01A32 (History of Indian mathematics), 11D04. arXiv math.HO, math.NT. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#8556. MSC 01A32 (History of Indian mathematics), 11D04. arXiv math.HO, math.NT. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In Āryabhaṭa's Kuṭṭaka (pulverizer, Āryabhaṭīya, 499 CE, expounded by Bhāskara I), a linear Diophantine equation ax − by = c with coprime a, b is transformed recursively by Euclidean division a = qb + r into the smaller equation r x' − b y' = ±c with strictly smaller coefficients.
 
@@ -420,7 +420,7 @@
 
 **Remember:** Defining positive and negative powers x<sup>n</sup> with x<sup>m·x^n</sup> = x<sup>m+n</sup> lets polynomials multiply like decimals.
 
-*Makes the theorem clean to state or prove.* Rank \#11585. MSC 01A30 (History of mathematics in the Golden Age of Islam), 12D05. arXiv math.HO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#9043. MSC 01A30 (History of mathematics in the Golden Age of Islam), 12D05. arXiv math.HO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In Al-Fakhri (c. 1010), Al-Karaji defines an open-ended sequence of positive powers of the unknown (x, x<sup>2</sup>, x<sup>3</sup>, ...) and their reciprocals (1/x, 1/x<sup>2</sup>, ...), governed by the additive exponent rule for multiplying and dividing monomials.
 
@@ -439,7 +439,7 @@
 
 **Remember:** Defining crd(θ) on a fixed circle turns Ptolemy's cyclic-quad theorem into chord sum and difference laws.
 
-*True by definition.* Rank \#11978. MSC 01A20 (History of Greek and Roman mathematics), 51M04. arXiv math.HO, math.MG. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#11044. MSC 01A20 (History of Greek and Roman mathematics), 51M04. arXiv math.HO, math.MG. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In Book I of the Almagest, Ptolemy defines the chord function crd(θ) as the length of the straight segment subtending a central angle θ in a circle of fixed diameter D = 120 (in modern terms, crd(θ) = D sin(θ/2)).
 
@@ -458,7 +458,7 @@
 
 **Remember:** Shifting x = t − b/(3a) kills the quadratic term, reducing every cubic to t<sup>3</sup> + pt + q = 0 solved by a quadratic.
 
-*True by definition.* Rank \#12173. MSC 01A40 (History of mathematics in the 15th and 16th centuries, Renaissance), 12D05. arXiv math.HO. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#5601. MSC 01A40 (History of mathematics in the 15th and 16th centuries, Renaissance), 12D05. arXiv math.HO. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A depressed cubic is a monic cubic polynomial with zero quadratic term, t<sup>3</sup> + pt + q = 0, obtained from any general cubic ax<sup>3</sup> + bx<sup>2</sup> + cx + d = 0 by the linear shift t = x + b/(3a).
 
@@ -477,7 +477,7 @@
 
 **Remember:** Viewing h-index as the Durfee square side of the citation diagram immediately proves h<sup>2</sup> ≤ total citations C.
 
-*True by definition.* Rank \#12228. MSC 01A90 (Bibliographic studies), 05A17. arXiv math.HO, math.CO. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#7963. MSC 01A90 (Bibliographic studies), 05A17. arXiv math.HO, math.CO. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Proposed by Jorge E. Hirsch in 2005, an author's h-index is the largest integer h such that at least h papers have each received at least h citations — identically the side length of the Durfee square inside the Ferrers diagram of the sorted citation counts.
 
@@ -496,7 +496,7 @@
 
 **Remember:** Pairing an N-gon's perimeter with radius R gives Area(2N-gon) = (1/2) R · P<sub>N</sub>, proving Area = (1/2) R C directly.
 
-*True by definition.* Rank \#12492. MSC 01A25 (History of Chinese mathematics), 51M25. arXiv math.HO, math.MG. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#10804. MSC 01A25 (History of Chinese mathematics), 51M25. arXiv math.HO, math.MG. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In Liu Hui's 263 CE commentary on the Nine Chapters, a circle of radius R is exhausted by successively doubling inscribed regular N-gons, where each 2N-gon decomposes into N kites whose diagonals are a side s<sub>N</sub> of the N-gon and the circle's radius R.
 
@@ -515,7 +515,7 @@
 
 **Remember:** Encoding decimal tiers by knot type and summing pendant groups onto top cords makes Inca accounting self-checking.
 
-*True by definition. Confidence: medium.* Rank \#12760. MSC 01A12 (History of mathematics of the indigenous cultures of the Americas), 01A07, 11A63. arXiv math.HO, math.NT. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition. Confidence: medium.* Rank \#7935. MSC 01A12 (History of mathematics of the indigenous cultures of the Americas), 01A07, 11A63. arXiv math.HO, math.NT. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** An Inca quipu encodes nonnegative integers in base-10 positional notation along hanging knotted cords — using figure-eight knots for 1, long knots for 2–9 in the units place, clusters of single knots in higher decimal tiers, and empty space for zero — grouped beneath upward top cords that record subtotals.
 
@@ -534,7 +534,7 @@
 
 **Remember:** Decomposing a multiplier into distinct powers of 2 turns any product into summing selected doublings.
 
-*True by definition.* Rank \#12949. MSC 01A16 (History of Egyptian mathematics), 11A63. arXiv math.HO, math.NT. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#10022. MSC 01A16 (History of Egyptian mathematics), 11A63. arXiv math.HO, math.NT. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** In ancient Egyptian multiplication (Rhind Mathematical Papyrus), a positive integer multiplier m is expressed as a sum of distinct powers of two, m = ∑ 2<sup>e<sub>i</sub></sup>, paired with the successive doublings 2<sup>k</sup> · n of the multiplicand n.
 
@@ -553,7 +553,7 @@
 
 **Remember:** Defining the Erdős number as shortest-path distance in the coauthorship graph makes coauthors differ by at most 1.
 
-*True by definition. Confidence: medium.* Rank \#13108. MSC 01A80 (Sociology (and profession) of mathematics), 05C12. arXiv math.HO, math.CO. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition. Confidence: medium.* Rank \#6069. MSC 01A80 (Sociology (and profession) of mathematics), 05C12. arXiv math.HO, math.CO. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** In the mathematical collaboration graph (vertices = authors, edges = joint papers), an author's Erdős number is defined as the length of a shortest path to Paul Erdős (0 for Erdős himself, and ∞ if no path exists).
 
@@ -572,7 +572,7 @@
 
 **Remember:** A regular number has prime factors only in {2, 3, 5}, so 1/n terminates in base 60 iff n is regular.
 
-*True by definition.* Rank \#13236. MSC 01A17 (History of Babylonian mathematics), 11A05. arXiv math.HO, math.NT. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#8158. MSC 01A17 (History of Babylonian mathematics), 11A05. arXiv math.HO, math.NT. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** In Babylonian sexagesimal arithmetic, a positive integer n is called a regular (or 5-smooth) number if it evenly divides some power of 60 — equivalently, if its only prime divisors belong to {2, 3, 5}.
 
@@ -591,7 +591,7 @@
 
 **Remember:** Defining seked as horizontal palms per cubit rise (7 cot φ) turns any pyramid height-base problem into one ratio.
 
-*True by definition.* Rank \#13257. MSC 01A16 (History of Egyptian mathematics), 51M04. arXiv math.HO, math.MG. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#10952. MSC 01A16 (History of Egyptian mathematics), 51M04. arXiv math.HO, math.MG. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In ancient Egyptian geometry (Rhind Mathematical Papyrus, Problems 56–60), the seked of a right pyramid face is defined as the horizontal displacement in palms (and quarter-palm digits) for each 1 royal cubit (= 7 palms) of vertical rise, so s = 7 cot φ.
 
@@ -610,7 +610,7 @@
 
 **Remember:** Coding light and heavy syllables as binary bits maps n-syllable meters to 0..2<sup>n</sup> − 1 and weight counts to C(n, k).
 
-*True by definition.* Rank \#13314. MSC 01A32 (History of Indian mathematics), 05A10. arXiv math.HO, math.CO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#9633. MSC 01A32 (History of Indian mathematics), 05A10. arXiv math.HO, math.CO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In Pingala's Chandaḥśāstra (c. 3rd–2nd century BCE), each n-syllable Sanskrit meter is encoded as an n-bit sequence of light (laghu) and heavy (guru) syllables, ordered recursively in the prastāra table by prefixing light and heavy to all (n − 1)-syllable meters.
 
@@ -629,7 +629,7 @@
 
 **Remember:** Storing polynomial coefficients in a vertical rod column turns multiplying by x into a one-row shift.
 
-*True by definition.* Rank \#13433. MSC 01A25 (History of Chinese mathematics), 12D05. arXiv math.HO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#12363. MSC 01A25 (History of Chinese mathematics), 12D05. arXiv math.HO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In Song–Yuan Chinese algebra (tian yuan shu, "method of the celestial unknown", perfected by Li Zhi and Zhu Shijie), a polynomial in one unknown x is represented as a vertical column of counting-rod coefficients indexed by powers of x, with one marked marker row for the constant or linear term.
 
@@ -648,7 +648,7 @@
 
 **Remember:** Setting leg (x − 1/x)/2 and hypotenuse (x + 1/x)/2 for a regular pair (x, 1/x) satisfies a<sup>2</sup> + 1 = c<sup>2</sup> identically.
 
-*True by definition.* Rank \#13454. MSC 01A17 (History of Babylonian mathematics), 11D09. arXiv math.HO, math.NT. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#6886. MSC 01A17 (History of Babylonian mathematics), 11D09. arXiv math.HO, math.NT. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In the reciprocal-pair construction of the Old Babylonian tablet Plimpton 322, one starts from a regular sexagesimal fraction x &gt; 1 and its exact reciprocal 1/x, and defines the normalized triangle sides a = (x − 1/x)/2, b = 1, and c = (x + 1/x)/2.
 
@@ -667,7 +667,7 @@
 
 **Remember:** Fixing a geometry's transformation group makes any congruent shape's symmetries conjugate: g h g<sup>−1</sup>.
 
-*True by definition.* Rank \#5346. MSC 01A55 (History of mathematics in the 19th century), 51N25. arXiv math.HO, math.GR. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8350. MSC 01A55 (History of mathematics in the 19th century), 51N25. arXiv math.HO, math.GR. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A geometry, in Klein's Erlangen program, fixes one group of allowed transformations. The symmetries of a shape are the allowed transformations that carry the whole shape onto itself.
 
@@ -685,7 +685,7 @@
 
 **Remember:** Treating 'point' and 'line' as uninterpreted terms in Hilbert's 20 axioms lets counter-models prove independence.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#5456. MSC 01A73 (History of mathematics at specific universities), 51M05. arXiv math.HO, math.LO. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#4385. MSC 01A73 (History of mathematics at specific universities), 51M05. arXiv math.HO, math.LO. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** In David Hilbert's Grundlagen der Geometrie (University of Göttingen, 1899), 'point', 'line', and 'plane' are left as uninterpreted primitive terms constrained solely by 20 axioms grouped into incidence, order, congruence, parallels, and continuity.
 
@@ -704,7 +704,7 @@
 
 **Remember:** Defining a function as any single-valued correspondence x ↦ f(x) admits nowhere-continuous functions like 1\_ℚ.
 
-*Makes the theorem clean to state or prove.* Rank \#5950. MSC 01A55 (History of mathematics in the 19th century), 26A15. arXiv math.HO, math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#3907. MSC 01A55 (History of mathematics in the 19th century), 26A15. arXiv math.HO, math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Credited to Nikolai Lobachevsky (1834) and Peter Gustav Lejeune Dirichlet (1837), a function is defined as any correspondence assigning to each value x in a domain a unique value f(x), without requiring a single analytic formula or geometric curve.
 
@@ -723,7 +723,7 @@
 
 **Remember:** Adjoining formal square roots of −1 lets conjugate imaginary cube roots cancel to give all three real cubic roots.
 
-*Makes the theorem clean to state or prove.* Rank \#6685. MSC 01A40 (History of mathematics in the 15th and 16th centuries, Renaissance), 12D05. arXiv math.HO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#3174. MSC 01A40 (History of mathematics in the 15th and 16th centuries, Renaissance), 12D05. arXiv math.HO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** In L'Algebra (1572), Rafael Bombelli adjoins formal square roots of negative numbers (più di meno for +√−1 and meno di meno for −√−1) obeying ordinary distributive algebra together with the sign rule (√−1)(√−1) = −1.
 
@@ -742,7 +742,7 @@
 
 **Remember:** Expanding arctan x as ∑ (−1)<sup>k</sup> x<sup>2k+1</sup>/(2k+1) turns computing π/4 and trig tables into pure rational arithmetic.
 
-*True by definition.* Rank \#6790. MSC 01A72 (Schools of mathematics), 01A32, 40A05. arXiv math.HO, math.CA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#3189. MSC 01A72 (Schools of mathematics), 01A32, 40A05. arXiv math.HO, math.CA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** In the 14th–16th century Kerala school of astronomy and mathematics founded by Mādhava of Sangamagrama, the trigonometric and inverse-tangent functions are represented by their alternating Maclaurin power series: arctan x = ∑<sub>k=0</sub><sup>∞</sup> (−1)<sup>k</sup> x<sup>2k+1</sup> / (2k + 1) for \|x\| ≤ 1, along with the matching odd and even series for sin θ and cos θ.
 
@@ -761,7 +761,7 @@
 
 **Remember:** Coding logical classes and truth values as {0, 1} algebraic variables reduces syllogisms to equational elimination.
 
-*True by definition.* Rank \#7421. MSC 01A55 (History of mathematics in the 19th century), 03G05. arXiv math.HO, math.LO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1635. MSC 01A55 (History of mathematics in the 19th century), 03G05. arXiv math.HO, math.LO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In George Boole's Mathematical Analysis of Logic (1847) and The Laws of Thought (1854), logical propositions and classes are represented by algebraic variables taking truth values in {0, 1} (obeying x<sup>2</sup> = x), with conjunction as multiplication and negation as 1 − x.
 
@@ -780,7 +780,7 @@
 
 **Remember:** Equating volumes whenever horizontal cross-sections match gives the sphere's volume (4/3)πr<sup>3</sup> in one slice.
 
-*True by definition.* Rank \#8065. MSC 01A25 (History of Chinese mathematics), 01A45, 51M25. arXiv math.HO, math.MG. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#5446. MSC 01A25 (History of Chinese mathematics), 01A45, 51M25. arXiv math.HO, math.MG. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Formulated independently by Zu Chongzhi and Zu Gengzhi (5th century CE) and Bonaventura Cavalieri (1635), the equal-slice principle states that two solids bounded between parallel planes whose cross-sections at every height h have equal area must have equal volume.
 
@@ -799,7 +799,7 @@
 
 **Remember:** Coding plane points as nonzero triples \[X : Y : Z\] up to scale puts infinity at Z = 0 and symmetrizes duality.
 
-*Makes the theorem clean to state or prove.* Rank \#8546. MSC 01A55 (History of mathematics in the 19th century), 51N15. arXiv math.HO, math.AG. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#7303. MSC 01A55 (History of mathematics in the 19th century), 51N15. arXiv math.HO, math.AG. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Introduced by August Ferdinand Möbius (1827) and Julius Plücker (1831), homogeneous coordinates represent a point in the projective plane by a nonzero triple \[X : Y : Z\] modulo nonzero scalar multiples, embedding affine points as \[x : y : 1\] and points at infinity as \[X : Y : 0\].
 
@@ -818,7 +818,7 @@
 
 **Remember:** Measuring Bayes likelihood ratios in decibans (10 log<sub>10</sub>) turns sequential Enigma updating into plain sums.
 
-*True by definition.* Rank \#8653. MSC 01A74 (History of mathematics at institutions and academies (non-university)), 62B10. arXiv math.HO, math.ST. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#9322. MSC 01A74 (History of mathematics at institutions and academies (non-university)), 62B10. arXiv math.HO, math.ST. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** In Alan Turing's Banburismus process at Bletchley Park (1940), the weight of evidence in favor of a hypothesis H over ¬H from data E is measured in bans (and tenths of a ban, decibans): W(H : E) = 10 log<sub>10</sub> (P(E \| H) / P(E \| ¬H)).
 
@@ -837,7 +837,7 @@
 
 **Remember:** A discrete strip isometry group with one translation axis forces every band ornament into exactly seven classes.
 
-*True by definition.* Rank \#9722. MSC 01A07 (Ethnomathematics (general)), 20H15. arXiv math.HO, math.GR. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#10805. MSC 01A07 (Ethnomathematics (general)), 20H15. arXiv math.HO, math.GR. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A frieze group is the symmetry group of a two-dimensional repeating band pattern: a discrete subgroup of Euclidean plane isometries whose translational symmetries form an infinite cyclic group along one direction.
 
@@ -856,7 +856,7 @@
 
 **Remember:** Additive expected crossings scale strictly with length, so testing a diameter-t circle proves E = 2l / (πt).
 
-*True by definition.* Rank \#9831. MSC 01A50 (History of mathematics in the 18th century), 60D05. arXiv math.HO, math.PR. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#10050. MSC 01A50 (History of mathematics in the 18th century), 60D05. arXiv math.HO, math.PR. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In Buffon's needle problem (1777) and Barbier's noodle extension, a random plane curve of length l dropped onto parallel lines spaced distance t apart is assigned its expected crossing count E(l) — an additive functional over disjoint sub-arcs.
 
@@ -875,7 +875,7 @@
 
 **Remember:** Axiomatizing centroids by lever balance lets Archimedes weigh parallel slices to find parabola and sphere volumes.
 
-*True by definition.* Rank \#10295. MSC 01A20 (History of Greek and Roman mathematics), 28A75. arXiv math.HO, math.CA. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#9416. MSC 01A20 (History of Greek and Roman mathematics), 28A75. arXiv math.HO, math.CA. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** In On the Equilibrium of Planes and The Method of Mechanical Theorems, Archimedes defines the center of gravity via lever axioms: equal weights at equal distances balance, and any figure may be replaced by its total weight concentrated at its centroid, while solids are sliced into parallel indivisible cross-sections.
 
@@ -894,7 +894,7 @@
 
 **Remember:** Defining C(α, k) = α(α−1)···(α−k+1)/k! for any α turns (1 + x)<sup>α</sup> into one power series for all fractional roots.
 
-*True by definition.* Rank \#10376. MSC 01A45 (History of mathematics in the 17th century), 40A05. arXiv math.HO, math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#4020. MSC 01A45 (History of mathematics in the 17th century), 40A05. arXiv math.HO, math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Discovered by Isaac Newton (c. 1665, announced in his 1676 Epistola prior), the generalized binomial coefficient for any real or complex exponent α and nonnegative integer k is defined by C(α, k) = α(α − 1)···(α − k + 1) / k! (with C(α, 0) = 1).
 
@@ -913,7 +913,7 @@
 
 **Remember:** Two orthogonal order-n Latin squares hit every pair once, so M<sub>ij</sub> = n·A<sub>ij</sub> + B<sub>ij</sub> + 1 is a magic square.
 
-*True by definition.* Rank \#10459. MSC 01A29 (History of East and Southeast Asian mathematics (non-Chinese, non-Japanese)), 05B15. arXiv math.HO, math.CO. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#12284. MSC 01A29 (History of East and Southeast Asian mathematics (non-Chinese, non-Japanese)), 05B15. arXiv math.HO, math.CO. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Two order-n Latin squares A and B with entries in {0, ..., n − 1} are mutually orthogonal (introduced in Choi Seok-jeong's 1700 Korean treatise Gusuryak, 67 years before Euler) if the n<sup>2</sup> superimposed ordered pairs (A<sub>ij</sub>, B<sub>ij</sub>) are all distinct.
 
@@ -932,7 +932,7 @@
 
 **Remember:** Composing triples of x<sup>2</sup> − N y<sup>2</sup> = k multiplies their right-hand values k<sub>1</sub> k<sub>2</sub>, bootstrapping Pell solutions.
 
-*True by definition.* Rank \#11287. MSC 01A32 (History of Indian mathematics), 11D09. arXiv math.HO, math.NT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#10479. MSC 01A32 (History of Indian mathematics), 11D09. arXiv math.HO, math.NT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In Brahmagupta's Brāhmasphuṭasiddhānta (628 CE) and Jayadeva–Bhāskara II's chakravala method, the composition (bhāvanā / samāsa) of two solution triples (x<sub>1</sub>, y<sub>1</sub>, k<sub>1</sub>) and (x<sub>2</sub>, y<sub>2</sub>, k<sub>2</sub>) of x<sup>2</sup> − N y<sup>2</sup> = k is the new triple (x<sub>1</sub> x<sub>2</sub> + N y<sub>1</sub> y<sub>2</sub>, x<sub>1</sub> y<sub>2</sub> + x<sub>2</sub> y<sub>1</sub>, k<sub>1</sub> k<sub>2</sub>).
 
@@ -951,7 +951,7 @@
 
 **Remember:** Projecting 3D points orthogonally onto folded plan and elevation planes turns solid geometry into 2D drawings.
 
-*True by definition. Confidence: medium.* Rank \#11368. MSC 01A73 (History of mathematics at specific universities), 51N05. arXiv math.HO, math.MG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition. Confidence: medium.* Rank \#5951. MSC 01A73 (History of mathematics at specific universities), 51N05. arXiv math.HO, math.MG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In Gaspard Monge's descriptive geometry (taught at the founding of the École Polytechnique in 1795), every point P = (x, y, z) in space is uniquely encoded by its pair of orthographic projections (x, y) onto a horizontal plane and (x, z) onto a perpendicular vertical plane hinged flat along the ground line.
 
@@ -970,7 +970,7 @@
 
 **Remember:** Classifying a conic by whether y<sup>2</sup> equals, falls short of, or exceeds px unifies all three curves on one cone.
 
-*True by definition.* Rank \#11769. MSC 01A20 (History of Greek and Roman mathematics), 51N20. arXiv math.HO, math.MG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#2139. MSC 01A20 (History of Greek and Roman mathematics), 51N20. arXiv math.HO, math.MG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In Apollonius of Perga's Conics (Book I), any plane cutting a single oblique double cone defines a conic characterized by its symptom: comparing the square on the ordinate y<sup>2</sup> against the rectangle px on the abscissa x and latus rectum p gives equality (parabola), deficit (ellipse), or excess (hyperbola).
 
@@ -989,7 +989,7 @@
 
 **Remember:** Equating ratios by alternating-subtraction quotients proves √2 irrational in one periodic loop \[1; 2, 2, ...\].
 
-*True by definition. Confidence: medium.* Rank \#11823. MSC 01A85 (Historiography), 01A20, 11J70. arXiv math.HO, math.NT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition. Confidence: medium.* Rank \#12714. MSC 01A85 (Historiography), 01A20, 11J70. arXiv math.HO, math.NT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** In David Fowler's historiographical reconstruction of pre-Eudoxean Greek ratio theory (anthyphairesis), the ratio of two magnitudes a &gt; b is defined by the sequence of integer quotients \[q<sub>0</sub>; q<sub>1</sub>, q<sub>2</sub>, ...\] generated by repeatedly subtracting the smaller magnitude from the larger (the simple continued fraction of a/b).
 
@@ -1008,7 +1008,7 @@
 
 **Remember:** Setting f(x + e) adequal to f(x), dividing out e, and setting e = 0 finds polynomial extrema without limits.
 
-*True by definition.* Rank \#12330. MSC 01A45 (History of mathematics in the 17th century), 26A06. arXiv math.HO, math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#10060. MSC 01A45 (History of mathematics in the 17th century), 26A06. arXiv math.HO, math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** In Fermat's Methodus ad disquirendam maximam et minimam (c. 1636), an extremum of a polynomial f(x) is characterized by adequality: setting f(x + e) approximately equal to f(x), canceling identical terms, dividing both sides by the nonzero increment e, and finally discarding every remaining term containing e.
 
@@ -1027,7 +1027,7 @@
 
 **Remember:** Every triangle in a cyclic polygon shares circumradius R, so Carnot's identity makes total inradius invariant.
 
-*True by definition.* Rank \#12390. MSC 01A27 (History of Japanese mathematics), 51M04. arXiv math.HO, math.MG. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#10239. MSC 01A27 (History of Japanese mathematics), 51M04. arXiv math.HO, math.MG. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In Edo-period Japanese temple geometry (sangaku), a cyclic n-gon is a convex polygon whose vertices all lie on a single circumcircle of radius R, partitioned into n − 2 triangles by non-intersecting diagonals.
 
@@ -1046,7 +1046,7 @@
 
 **Remember:** Defining the determinant as a signed diagonal sum lets Seki eliminate a variable by testing one resultant = 0.
 
-*True by definition.* Rank \#12610. MSC 01A27 (History of Japanese mathematics), 15A15. arXiv math.HO. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#6719. MSC 01A27 (History of Japanese mathematics), 15A15. arXiv math.HO. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** In Kaifukudai no Hō (1683, predating Leibniz's 1693 letter), the Japanese wasan master Seki Takakazu defines the determinant of a square array of polynomial coefficients as a signed sum of products of entries chosen one from each row and column (crossed diagonals with signs).
 
@@ -1065,7 +1065,7 @@
 
 **Remember:** Modeling Chokwe sona sand drawings as 45° billiard paths on an m × n dot grid makes the loop count equal gcd(m, n).
 
-*True by definition. Confidence: medium.* Rank \#12647. MSC 01A11 (History of mathematics of the indigenous cultures of Africa, Asia, and Oceania), 01A07, 05C45. arXiv math.HO, math.CO. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition. Confidence: medium.* Rank \#11472. MSC 01A11 (History of mathematics of the indigenous cultures of Africa, Asia, and Oceania), 01A07, 05C45. arXiv math.HO, math.CO. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In Chokwe and Luchazi sona (singular lusona) sand drawings — formalized mathematically by Paulus Gerdes via mirror curves — a closed curve weaves at 45° around an m × n rectangular grid of dots, reflecting off the rectangle boundary like light rays off mirrors.
 
@@ -1084,7 +1084,7 @@
 
 **Remember:** Alternating over-under crossings along every strand make knot regions checkerboard 2-colorable and minimal.
 
-*True by definition.* Rank \#12690. MSC 01A15 (History of mathematics of the indigenous cultures of Europe (pre-Greek, etc.)), 57K10. arXiv math.HO, math.GT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#10611. MSC 01A15 (History of mathematics of the indigenous cultures of Europe (pre-Greek, etc.)), 57K10. arXiv math.HO, math.GT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** An alternating knot or link diagram — pervasive in Insular and Celtic interlaced knotwork — is a planar projection in which crossings strictly alternate over, under, over, under as one traverses every closed strand.
 
@@ -1103,7 +1103,7 @@
 
 **Remember:** Defining the limiting parallel angle Π(a) via tan(Π(a)/2) = e<sup>−a</sup> pairs lengths bijectively with angles.
 
-*True by definition.* Rank \#12839. MSC 01A55 (History of mathematics in the 19th century), 51M10. arXiv math.HO, math.MG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#8483. MSC 01A55 (History of mathematics in the 19th century), 51M10. arXiv math.HO, math.MG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In Nikolai Lobachevsky's hyperbolic geometry (1829), given a point at perpendicular distance a from a line L, the angle of parallelism Π(a) is the least angle with the perpendicular such that a ray through the point fails to intersect L, satisfying tan(Π(a)/2) = e<sup>−a</sup> (in curvature −1 units).
 
@@ -1122,7 +1122,7 @@
 
 **Remember:** Defining journal rank as the stationary vector of a teleporting citation walk guarantees uniqueness by Perron.
 
-*True by definition.* Rank \#12873. MSC 01A90 (Bibliographic studies), 15B51. arXiv math.HO, cs.DL. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#11356. MSC 01A90 (Bibliographic studies), 15B51. arXiv math.HO, cs.DL. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Eigenfactor score (Bergstrom and West, 2007) models a researcher hopping across the journal-to-journal citation matrix with zero self-citations and a small random-teleportation restart, defining each journal's influence as its component in the stationary eigenvector of this stochastic transition matrix.
 
@@ -1141,7 +1141,7 @@
 
 **Remember:** Reading positive cubic roots as abscissas where a parabola meets a circle or hyperbola solves all 14 cubic types.
 
-*True by definition.* Rank \#13024. MSC 01A30 (History of mathematics in the Golden Age of Islam), 14H50. arXiv math.HO, math.AG. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#3057. MSC 01A30 (History of mathematics in the Golden Age of Islam), 14H50. arXiv math.HO, math.AG. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** In Omar Khayyam's Treatise on Demonstration of Problems of Algebra (c. 1070), after fixing a unit length for dimensional homogeneity, the positive real roots of a cubic equation (such as x<sup>3</sup> + a<sup>2</sup> x = a<sup>2</sup> b) are defined geometrically as the x-coordinates of intersection points of two conic sections (here the parabola x<sup>2</sup> = ay and the circle x<sup>2</sup> + y<sup>2</sup> = bx).
 
@@ -1160,7 +1160,7 @@
 
 **Remember:** Encoding Aboriginal marriage sections as a permutation group reduces consistent cross-cousin rules to closure.
 
-*True by definition. Confidence: medium.* Rank \#13051. MSC 01A11 (History of mathematics of the indigenous cultures of Africa, Asia, and Oceania), 01A07, 20B05. arXiv math.HO, math.GR. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition. Confidence: medium.* Rank \#12456. MSC 01A11 (History of mathematics of the indigenous cultures of Africa, Asia, and Oceania), 01A07, 20B05. arXiv math.HO, math.GR. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In André Weil's group-theoretic formalization of Australian Aboriginal kinship systems (such as the four-section Kariera and eight-subsection Aranda/Warlpiri systems), marriage types form a finite set acted on by two permutations: mother-to-child and father-to-child descent.
 
@@ -1179,7 +1179,7 @@
 
 **Remember:** Defining p = 3·2<sup>n−1</sup> − 1, q = 3·2<sup>n</sup> − 1, r = 9·2<sup>2n−1</sup> − 1 forces σ(2<sup>n</sup> pq) = σ(2<sup>n</sup> r) = 2<sup>n</sup>(pq + r) when prime.
 
-*True by definition. Confidence: medium.* Rank \#13167. MSC 01A30 (History of mathematics in the Golden Age of Islam), 11A25. arXiv math.HO, math.NT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition. Confidence: medium.* Rank \#10622. MSC 01A30 (History of mathematics in the Golden Age of Islam), 11A25. arXiv math.HO, math.NT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A Thābit number (introduced by 9th-century Baghdadi mathematician Thābit ibn Qurra) is an integer of the form K<sub>n</sub> = 3 · 2<sup>n</sup> − 1, paired with K<sub>n−1</sub> = 3 · 2<sup>n−1</sup> − 1 and R<sub>n</sub> = 9 · 2<sup>2n−1</sup> − 1.
 
@@ -1198,7 +1198,7 @@
 
 **Remember:** Grouping manuscripts by shared scribal errors builds a descent tree where independent branches fix the archetype.
 
-*True by definition. Confidence: medium.* Rank \#13182. MSC 01A85 (Historiography), 05C05. arXiv math.HO, math.CO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition. Confidence: medium.* Rank \#8468. MSC 01A85 (Historiography), 05C05. arXiv math.HO, math.CO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In stemmatic textual criticism (Lachmann's method, fundamental to editing historical mathematical manuscripts such as Euclid, Archimedes, and Diophantus), witnesses are grouped into a directed family tree (stemma codicum) by shared conjunctive errors — non-trivial copying mistakes too unlikely to arise independently.
 
@@ -1217,7 +1217,7 @@
 
 **Remember:** Defining the evolute as the envelope of normals shows a cycloid's evolute is a congruent cycloid, giving isochrony.
 
-*True by definition.* Rank \#13355. MSC 01A45 (History of mathematics in the 17th century), 53A04. arXiv math.HO, math.DG. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#7171. MSC 01A45 (History of mathematics in the 17th century), 53A04. arXiv math.HO, math.DG. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Developed systematically by Christiaan Huygens in Horologium Oscillatorium (1673), the evolute of a smooth plane curve is the locus of its centers of curvature — equivalently, the envelope of its normal lines — and the original curve is an involute traced by the end of a taut string unwinding from the evolute.
 
@@ -1236,7 +1236,7 @@
 
 **Remember:** Modeling author productivity by p(n) = C / n<sup>2</sup> fixes C = 6/π<sup>2</sup> ≈ 60.8% directly from the Basel sum ∑ 1/n<sup>2</sup> = π<sup>2</sup>/6.
 
-*True by definition. Confidence: medium.* Rank \#13368. MSC 01A80 (Sociology (and profession) of mathematics), 62P25. arXiv math.HO, math.ST. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition. Confidence: medium.* Rank \#11425. MSC 01A80 (Sociology (and profession) of mathematics), 62P25. arXiv math.HO, math.ST. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Alfred J. Lotka's 1926 inverse-square law of scientific productivity models the proportion of publishing authors who contribute exactly n papers in a field as p(n) = C / n<sup>2</sup> (or more generally C / n<sup>α</sup>).
 
@@ -1254,7 +1254,7 @@
 
 **Remember:** Pairing vertices of Choi's honeycomb to sum to N + 1 forces every hexagon's six vertices to sum to 3(N + 1).
 
-*True by definition. Confidence: medium.* Rank \#13411. MSC 01A29 (History of East and Southeast Asian mathematics (non-Chinese, non-Japanese)), 05C78. arXiv math.HO, math.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition. Confidence: medium.* Rank \#12672. MSC 01A29 (History of East and Southeast Asian mathematics (non-Chinese, non-Japanese)), 05C78. arXiv math.HO, math.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In Choi Seok-jeong's hexagonal tortoise problem (Jisugwimundo, Gusuryak, 1700), the N vertices of a planar honeycomb of hexagons are labeled bijectively with 1..N so that each hexagon's six vertices decompose into three complementary pairs summing to N + 1.
 
@@ -1273,7 +1273,7 @@
 
 **Remember:** Defining a circle's bend as k = ±1/r (negative if enclosing, 0 for a line) turns four-circle tangency into one law.
 
-*True by definition.* Rank \#13444. MSC 01A45 (History of mathematics in the 17th century), 01A27, 51M04. arXiv math.HO, math.MG. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#11445. MSC 01A45 (History of mathematics in the 17th century), 01A27, 51M04. arXiv math.HO, math.MG. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** In Descartes's 1643 letter to Princess Elisabeth (and independently in Edo-period Japanese sangaku geometry and Frederick Soddy's 1936 formulation), the bend (signed curvature) of a circle of radius r is k = +1/r for external tangency, k = −1/r if it encloses the other circles, and k = 0 for a straight line.
 
@@ -1292,7 +1292,7 @@
 
 **Remember:** A point on a radius-r circle rolling inside a radius-2r circle traces a straight diameter from circular motion.
 
-*True by definition.* Rank \#13517. MSC 01A30 (History of mathematics in the Golden Age of Islam), 51N20. arXiv math.HO, math.MG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#10659. MSC 01A30 (History of mathematics in the Golden Age of Islam), 51N20. arXiv math.HO, math.MG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Introduced by Nasir al-Din al-Tusi in his 1247 Tahrir al-Majisti, a Tusi couple consists of a circle of radius r rolling without slipping inside a fixed circle of radius 2r, with a marked point P fixed on the circumference of the smaller circle.
 
@@ -1311,7 +1311,7 @@
 
 **Remember:** Points outside a disk equally far from circle and tangent are equidistant from center and shifted tangent.
 
-*True by definition.* Rank \#13536. MSC 01A20 (History of Greek and Roman mathematics), 51M04. arXiv math.HO, math.MG. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#12164. MSC 01A20 (History of Greek and Roman mathematics), 51M04. arXiv math.HO, math.MG. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A horn angle is formed by a circle and one of its tangent lines. Its metric bisector is the set of points equally far from the circle and the tangent. Only points outside the open disk, on the circle's side of the tangent or on the tangent, are taken.
 
@@ -1329,7 +1329,7 @@
 
 **Remember:** Defining a solvable group by a chain of abelian quotients reduces solvability by radicals to testing A<sub>5</sub>.
 
-*True by definition.* Rank \#2564. MSC 01A70 (Biographies, obituaries, personalia, bibliographies), 12F10. arXiv math.HO, math.GR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#1679. MSC 01A70 (Biographies, obituaries, personalia, bibliographies), 12F10. arXiv math.HO, math.GR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A finite group G is solvable (the structural criterion sketched in Évariste Galois's 1832 eve-of-duel testament) if it admits a subnormal series 1 = G<sub>0</sub> ◁ G<sub>1</sub> ◁ ... ◁ G<sub>k</sub> = G with every quotient G<sub>i</sub> / G<sub>i−1</sub> abelian — equivalently, if its derived series terminates at 1.
 
@@ -1348,7 +1348,7 @@
 
 **Remember:** A polynomial whose roots are the orbit of a G-invariant root expression has a rational root iff Gal(p) lies in G.
 
-*True by definition.* Rank \#10075. MSC 01A50 (History of mathematics in the 18th century), 12F10. arXiv math.HO, math.AC. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#12077. MSC 01A50 (History of mathematics in the 18th century), 12F10. arXiv math.HO, math.AC. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Introduced by Joseph-Louis Lagrange (1770) to unify cubic and quartic radical formulas, a resolvent of a polynomial p for a permutation subgroup G is a polynomial whose coefficients depend polynomially on those of p and whose roots are the orbit of an expression invariant under G.
 
@@ -1367,7 +1367,7 @@
 
 **Remember:** Defining fractals by Hausdorff dimension above topological dimension gives self-similar scaling log N / log(1/r).
 
-*Makes the theorem clean to state or prove.* Rank \#11551. MSC 01A60 (History of mathematics in the 20th century), 28A80. arXiv math.HO, math.MG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#3653. MSC 01A60 (History of mathematics in the 20th century), 28A80. arXiv math.HO, math.MG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Coined and systematized by Benoit Mandelbrot (1975), a fractal is a geometric set whose Hausdorff–Besicovitch scaling dimension strictly exceeds its integer topological dimension, capturing fine structure at arbitrarily small scales.
 
@@ -1386,7 +1386,7 @@
 
 **Remember:** Axiomatizing closure k as extensive, idempotent, and additive collapses every word in {k, c} to at most 14 sets.
 
-*True by definition.* Rank \#13226. MSC 01A60 (History of mathematics in the 20th century), 54A05. arXiv math.HO, math.GN. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#12069. MSC 01A60 (History of mathematics in the 20th century), 54A05. arXiv math.HO, math.GN. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** In Kazimierz Kuratowski's 1922 doctoral thesis, a topological space is defined by a closure operator k on subsets satisfying four axioms: k(∅) = ∅, S ⊂ k(S) (extensivity), k(k(S)) = k(S) (idempotence), and k(A ∪ B) = k(A) ∪ k(B) (finite additivity).
 
@@ -1405,7 +1405,7 @@
 
 **Remember:** Swapping roots and coroots and extending by the Galois group forms ^L G, making automorphic lifts functorial.
 
-*Makes the theorem clean to state or prove.* Rank \#3768. MSC 01A65 (Development of contemporary mathematics), 11S37. arXiv math.HO, math.NT. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#11219. MSC 01A65 (Development of contemporary mathematics), 11S37. arXiv math.HO, math.NT. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** Introduced by Robert Langlands in his 1967 letter to André Weil, the Langlands dual group ^L G of a reductive algebraic group G over a field k is the semidirect product of the complex dual group Ĝ (obtained by swapping roots and coroots in the root datum) with the Galois (or Weil) group of k.
 
@@ -1424,7 +1424,7 @@
 
 **Remember:** Defining analytic rank as the zero order of L(E, s) at s = 1 turns rational rank into a local derivative test.
 
-*Makes the theorem clean to state or prove.* Rank \#4648. MSC 01A67 (Future perspectives in mathematics), 11G40. arXiv math.HO, math.NT. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#5210. MSC 01A67 (Future perspectives in mathematics), 11G40. arXiv math.HO, math.NT. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For an elliptic curve E over ℚ, its Hasse–Weil L-function L(E, s) is defined as the Euler product over all primes p encoding the mod-p point counts \#E(𝔽<sub>p</sub>); the analytic rank of E is the order of vanishing ord<sub>s=1</sub> L(E, s) at the central point s = 1.
 
@@ -1443,7 +1443,7 @@
 
 **Remember:** Viewing types as spaces and equating equivalence with identity makes theorems transport across isomorphisms.
 
-*Makes the theorem clean to state or prove.* Rank \#6538. MSC 01A61 (History of mathematics in the 21st century), 03B38. arXiv math.HO, math.LO. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#6825. MSC 01A61 (History of mathematics in the 21st century), 03B38. arXiv math.HO, math.LO. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In Vladimir Voevodsky's univalent foundations (2006–2013) and homotopy type theory, mathematical objects are types interpreted as homotopy spaces, equality between elements corresponds to paths, and the univalence axiom identifies equality of types (A = B) with homotopy equivalence (A ≃ B).
 

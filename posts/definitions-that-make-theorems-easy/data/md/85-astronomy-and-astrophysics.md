@@ -2,7 +2,7 @@
 
 **Remember:** Defining the redshift factor 1 + z as received over emitted wavelength makes sequential shifts multiply cleanly.
 
-*True by definition.* Rank \#2640. MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1281. MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The redshift factor 1 + z is the received wavelength divided by the emitted wavelength, a ratio used instead of the fractional change z.
 
@@ -18,7 +18,7 @@
 
 **Remember:** Eccentric anomaly E on the auxiliary circle integrates Kepler's area law directly into M = E − e sin E.
 
-*True by definition.* Rank \#3189. MSC 85A05 (Galactic and stellar dynamics), 70F15, 70M20. arXiv astro-ph.EP. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1192. MSC 85A05 (Galactic and stellar dynamics), 70F15, 70M20. arXiv astro-ph.EP. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For an elliptic Kepler orbit of eccentricity e, the eccentric anomaly E is the central angle from periapsis to the point on the circumscribed auxiliary circle obtained by projecting the orbiting body perpendicular to the major axis. Mean anomaly M = 2π(t − t₀)/T grows linearly with time.
 
@@ -37,7 +37,7 @@
 
 **Remember:** Scale height H = k<sub>B</sub> T/(mg) turns isothermal hydrostatic balance into pure decay P(z) = P₀ exp(−z/H).
 
-*True by definition.* Rank \#7596. MSC 85A20 (Planetary atmospheres), 86A10. arXiv astro-ph.EP, physics.ao-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#2291. MSC 85A20 (Planetary atmospheres), 86A10. arXiv astro-ph.EP, physics.ao-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For an atmosphere of mean molecular mass m, temperature T, and gravitational acceleration g, the pressure scale height is H = k<sub>B</sub> T/(mg), the altitude increase over which pressure drops by a factor of e.
 
@@ -55,7 +55,7 @@
 
 **Remember:** Magnitudes go as −2.5 log₁₀ F, so distance modulus 5 log₁₀(D/10 pc) turns inverse-square dimming into addition.
 
-*True by definition.* Rank \#8903. MSC 85A04 (General questions in astronomy and astrophysics). arXiv astro-ph.SR, astro-ph.GA. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4332. MSC 85A04 (General questions in astronomy and astrophysics). arXiv astro-ph.SR, astro-ph.GA. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Magnitude is −2.5 log₁₀ of flux plus a constant: apparent magnitude uses the observed flux, absolute magnitude the flux at 10 parsecs. Luminosity distance D is the distance for which inverse-square dilution of the luminosity L gives the observed flux F = L/(4πD²). The distance modulus is 5 log₁₀(D/(10 parsecs)).
 
@@ -71,7 +71,7 @@
 
 **Remember:** Defining T<sub>eff</sub> by L = 4πR²σT<sub>eff</sub>⁴ makes constant-radius stars trace slope-4 lines in log L vs log T<sub>eff</sub>.
 
-*True by definition.* Rank \#12553. MSC 85A04 (General questions in astronomy and astrophysics), 85A15. arXiv astro-ph.SR. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4903. MSC 85A04 (General questions in astronomy and astrophysics), 85A15. arXiv astro-ph.SR. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The effective temperature T<sub>eff</sub> of a spherical star of radius R and bolometric luminosity L is the temperature of a black body of the same area radiating the same total power, so L = 4πR²σT<sub>eff</sub>⁴ with σ the Stefan–Boltzmann constant.
 
@@ -89,7 +89,7 @@
 
 **Remember:** Defining 1 parsec as the distance where 1 AU subtends 1 arcsecond turns parallax distance into d = 1/p.
 
-*True by definition.* Rank \#13285. MSC 85A04 (General questions in astronomy and astrophysics). arXiv astro-ph.SR, astro-ph.GA. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4076. MSC 85A04 (General questions in astronomy and astrophysics). arXiv astro-ph.SR, astro-ph.GA. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A parsec is the distance at which a baseline of one astronomical unit subtends a parallax angle of one arcsecond (1/3600 of a degree). For any distant star, its annual trigonometric parallax p is the half-angle of its apparent yearly ellipse measured in arcseconds.
 
@@ -107,7 +107,7 @@
 
 **Remember:** Bond albedo A<sub>B</sub> sums reflected light over all wavelengths and angles, fixing T<sub>eq</sub> ∝ (1 − A<sub>B</sub>)<sup>(1/4)</sup>.
 
-*True by definition.* Rank \#13301. MSC 85A20 (Planetary atmospheres), 85A04. arXiv astro-ph.EP. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#6329. MSC 85A20 (Planetary atmospheres), 85A04. arXiv astro-ph.EP. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Bond albedo A<sub>B</sub> of a planet is the fraction of total bolometric electromagnetic power incident from its star that is scattered back into space, integrated over all wavelengths and all outgoing phase angles.
 
@@ -125,7 +125,7 @@
 
 **Remember:** Scalar inertia moment I = ½ ∑ m<sub>k</sub> r<sub>k</sub>² obeys Ï = 2K + U, so bound stellar systems satisfy 2⟨K⟩ + ⟨U⟩ = 0.
 
-*Makes the theorem clean to state or prove.* Rank \#2417. MSC 85A05 (Galactic and stellar dynamics), 85A15. arXiv astro-ph.GA, astro-ph.SR. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#2253. MSC 85A05 (Galactic and stellar dynamics), 85A15. arXiv astro-ph.GA, astro-ph.SR. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a system of gravitating particles with masses m<sub>k</sub> and positions r<sub>k</sub>, the scalar moment of inertia is I = ½ ∑ m<sub>k</sub> \|r<sub>k</sub>\|² and the virial is ∑ F<sub>k</sub> · r<sub>k</sub>.
 
@@ -144,7 +144,7 @@
 
 **Remember:** Specific intensity I\_ν is power per area, frequency, and solid angle, staying constant along vacuum rays.
 
-*True by definition.* Rank \#3774. MSC 85A25 (Radiative transfer in astronomy and astrophysics). arXiv astro-ph.SR, astro-ph.HE. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2259. MSC 85A25 (Radiative transfer in astronomy and astrophysics). arXiv astro-ph.SR, astro-ph.HE. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Specific intensity (spectral radiance) I\_ν is the electromagnetic energy crossing a unit area perpendicular to the ray per unit time, per unit frequency, and per unit solid angle.
 
@@ -163,7 +163,7 @@
 
 **Remember:** Magnetic flux Φ<sub>B</sub> = ∫<sub>S</sub> B·dA through a comoving surface obeys dΦ<sub>B</sub>/dt = 0 in ideal MHD (Alfvén's theorem).
 
-*True by definition.* Rank \#3934. MSC 85A30 (Hydrodynamic and hydromagnetic problems in astronomy and astrophysics). arXiv astro-ph.SR, astro-ph.HE. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2166. MSC 85A30 (Hydrodynamic and hydromagnetic problems in astronomy and astrophysics). arXiv astro-ph.SR, astro-ph.HE. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The magnetic flux Φ<sub>B</sub>(t) = ∫<sub>S(t)</sub> B · dA is the surface integral of the magnetic field through a material surface S(t) carried along by a conducting fluid of velocity v.
 
@@ -181,7 +181,7 @@
 
 **Remember:** Comoving distance divides proper distance by the cosmic scale factor a(t), freezing Hubble-flow separations.
 
-*True by definition.* Rank \#4079. MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#2846. MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Comoving distance is proper distance on a constant cosmic time slice divided by the scale factor, the common factor by which expansion stretches every length.
 
@@ -197,7 +197,7 @@
 
 **Remember:** Optical depth τ = −ln(transmission) turns multiplied beam losses across layers into simple addition along rays.
 
-*True by definition.* Rank \#4498. MSC 85A25 (Radiative transfer in astronomy and astrophysics). arXiv astro-ph.SR. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#2430. MSC 85A25 (Radiative transfer in astronomy and astrophysics). arXiv astro-ph.SR. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Optical depth is minus the natural logarithm of transmission, the fraction of a beam's intensity at one wavelength that survives a region, for positive transmission. The logarithm turns multiplied fractions into added depths (our own).
 
@@ -213,7 +213,7 @@
 
 **Remember:** Jeans length λ<sub>J</sub> = c<sub>s</sub>√(π/(Gρ)) turns gravitational dispersion ω² = c<sub>s</sub>²k² − 4πGρ into collapse iff λ &gt; λ<sub>J</sub>.
 
-*True by definition.* Rank \#5242. MSC 85A15 (Galactic and stellar structure), 85A30. arXiv astro-ph.GA, astro-ph.SR. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#3959. MSC 85A15 (Galactic and stellar structure), 85A30. arXiv astro-ph.GA, astro-ph.SR. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a self-gravitating gas of sound speed c<sub>s</sub> and mean density ρ, the Jeans length is λ<sub>J</sub> = c<sub>s</sub> √(π/(Gρ)), the scale at which sound-crossing time matches gravitational free-fall time.
 
@@ -231,7 +231,7 @@
 
 **Remember:** Equation-of-state w = P/ε gives exact cosmic dilution ε ∝ a<sup>(−3(1+w))</sup> and acceleration iff w &lt; −1/3.
 
-*True by definition.* Rank \#5385. MSC 85A40 (Astrophysical cosmology), 83C56. arXiv astro-ph.CO. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#848. MSC 85A40 (Astrophysical cosmology), 83C56. arXiv astro-ph.CO. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In cosmology, the equation-of-state parameter w = P/ε of a homogeneous perfect fluid is the dimensionless ratio of its pressure P to its energy density ε.
 
@@ -249,7 +249,7 @@
 
 **Remember:** Source function S\_ν = j\_ν/α\_ν with optical depth τ\_ν collapses radiative transfer to dI\_ν/dτ\_ν = −I\_ν + S\_ν.
 
-*True by definition.* Rank \#5970. MSC 85A25 (Radiative transfer in astronomy and astrophysics). arXiv astro-ph.SR. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#6903. MSC 85A25 (Radiative transfer in astronomy and astrophysics). arXiv astro-ph.SR. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In an absorbing and emitting medium with absorption coefficient α\_ν &gt; 0 and emission coefficient j\_ν, the source function is their ratio S\_ν = j\_ν/α\_ν.
 
@@ -267,7 +267,7 @@
 
 **Remember:** Conserved Laplace–Runge–Lenz vector A = p × L − GMm²r̂ gives conic orbits r = p/(1 + e cos θ) by one dot product.
 
-*True by definition.* Rank \#6127. MSC 85A05 (Galactic and stellar dynamics). arXiv astro-ph.EP, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2225. MSC 85A05 (Galactic and stellar dynamics). arXiv astro-ph.EP, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a mass m orbiting a central mass M under inverse-square gravity, the Laplace–Runge–Lenz vector is A = p × L − GMm² r̂, where p is momentum, L = r × p is angular momentum, and r̂ = r/\|r\|.
 
@@ -286,7 +286,7 @@
 
 **Remember:** Orbit constants stay fixed along stellar trajectories, so any smooth function of them solves steady equilibria.
 
-*True by definition.* Rank \#6253. MSC 85A05 (Galactic and stellar dynamics). arXiv astro-ph.GA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5939. MSC 85A05 (Galactic and stellar dynamics). arXiv astro-ph.GA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An orbit constant, such as energy, is a function of position and velocity that keeps the same value all along each star’s orbit. The distribution of stars is their density in position and velocity.
 
@@ -302,7 +302,7 @@
 
 **Remember:** Potential temperature θ = T(P₀/P)^(R/c<sub>p</sub>) stays conserved adiabatically, reducing dry stability to ∂θ/∂z &gt; 0.
 
-*True by definition.* Rank \#6701. MSC 85A20 (Planetary atmospheres), 86A10, 92F05. arXiv astro-ph.EP, physics.geo-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2174. MSC 85A20 (Planetary atmospheres), 86A10, 92F05. arXiv astro-ph.EP, physics.geo-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The potential temperature θ = T(P₀/P)^(R/c<sub>p</sub>) of an ideal-gas parcel at pressure P and temperature T is the temperature it would reach if compressed or expanded adiabatically to a fixed reference pressure P₀.
 
@@ -320,7 +320,7 @@
 
 **Remember:** Eddington luminosity 4πGMc/κ cancels 1/r² geometry so radiation push over gravity equals L/L<sub>Edd</sub> everywhere.
 
-*True by definition.* Rank \#7914. MSC 85A25 (Radiative transfer in astronomy and astrophysics). arXiv astro-ph.SR, astro-ph.HE. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#3965. MSC 85A25 (Radiative transfer in astronomy and astrophysics). arXiv astro-ph.SR, astro-ph.HE. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a spherical source of mass M, the Eddington luminosity 4πGMc/κ is the radiated power at which light's outward push on gas balances gravity. Here κ is the opacity, the effective area per unit mass that light pushes on, and both push and pull fall as 1/r².
 
@@ -336,7 +336,7 @@
 
 **Remember:** Defining C<sub>J</sub> = 2Ω − v² in the corotating binary frame confines every three-body orbit strictly to 2Ω ≥ C<sub>J</sub>.
 
-*True by definition.* Rank \#8070. MSC 85A05 (Galactic and stellar dynamics). arXiv astro-ph.EP, astro-ph.SR. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6740. MSC 85A05 (Galactic and stellar dynamics). arXiv astro-ph.EP, astro-ph.SR. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In the circular restricted three-body problem viewed in the frame rotating with the two primaries, let Ω(x, y, z) be the combined gravitational plus centrifugal potential and v the corotating speed. The Jacobi integral is C<sub>J</sub> = 2Ω − v².
 
@@ -354,7 +354,7 @@
 
 **Remember:** Defining Alfvén speed v<sub>A</sub> = B/√(μ₀ρ) turns transverse MHD perturbations into dispersionless string waves ω = k·v<sub>A</sub>.
 
-*True by definition.* Rank \#8495. MSC 85A30 (Hydrodynamic and hydromagnetic problems in astronomy and astrophysics). arXiv astro-ph.SR, astro-ph.HE. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4461. MSC 85A30 (Hydrodynamic and hydromagnetic problems in astronomy and astrophysics). arXiv astro-ph.SR, astro-ph.HE. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In a conducting plasma of mass density ρ threaded by magnetic field B, the Alfvén velocity is v<sub>A</sub> = B/√(μ₀ρ), matching the wave speed √(tension/density) of a string with magnetic tension B²/μ₀.
 
@@ -372,7 +372,7 @@
 
 **Remember:** Stokes parameters (I, Q, U, V) encode polarization as intensities so incoherent beams simply add as vectors.
 
-*True by definition.* Rank \#9631. MSC 85A25 (Radiative transfer in astronomy and astrophysics), 85A04. arXiv astro-ph.IM, astro-ph.SR. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5321. MSC 85A25 (Radiative transfer in astronomy and astrophysics), 85A04. arXiv astro-ph.IM, astro-ph.SR. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Stokes vector (I, Q, U, V) describes a radiation beam by four quadratic intensity combinations: total intensity I, linear polarization differences Q and U along bases 45° apart, and circular polarization difference V.
 
@@ -391,7 +391,7 @@
 
 **Remember:** Density contrast δ = (ρ − ρ̄)/ρ̄ divides out cosmic expansion so linear matter perturbations grow as δ ∝ a.
 
-*True by definition.* Rank \#9764. MSC 85A40 (Astrophysical cosmology), 85A35. arXiv astro-ph.CO. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#4770. MSC 85A40 (Astrophysical cosmology), 85A35. arXiv astro-ph.CO. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The density contrast δ(x, t) = (ρ(x, t) − ρ̄(t))/ρ̄(t) is the dimensionless fractional excess of local matter density ρ over the cosmic mean density ρ̄(t).
 
@@ -409,7 +409,7 @@
 
 **Remember:** Enclosed mass m(r) puts any evolving star on the fixed interval \[0, M\] with mass continuity built in.
 
-*True by definition.* Rank \#11758. MSC 85A15 (Galactic and stellar structure). arXiv astro-ph.SR. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#3976. MSC 85A15 (Galactic and stellar structure). arXiv astro-ph.SR. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In a spherical star of total mass M, the Lagrangian mass coordinate m(r) = ∫₀ʳ 4πr′²ρ(r′) dr′ is the cumulative mass enclosed within radius r, replacing radius r as the independent variable.
 
@@ -427,7 +427,7 @@
 
 **Remember:** Bondi radius r<sub>B</sub> = 2GM/c<sub>s</sub>² matches escape and sound speeds, fixing the unique transonic spherical accretion rate.
 
-*True by definition.* Rank \#12170. MSC 85A30 (Hydrodynamic and hydromagnetic problems in astronomy and astrophysics). arXiv astro-ph.HE, astro-ph.GA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#7434. MSC 85A30 (Hydrodynamic and hydromagnetic problems in astronomy and astrophysics). arXiv astro-ph.HE, astro-ph.GA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For spherical gas accretion onto a mass M embedded in uniform gas of ambient sound speed c<sub>s</sub>, the Bondi radius is r<sub>B</sub> = 2GM/c<sub>s</sub>², the radius where gravitational escape speed equals c<sub>s</sub>.
 
@@ -445,7 +445,7 @@
 
 **Remember:** Pressure coordinate P eliminates density from hydrostatic mass conservation, yielding ∇<sub>P</sub>·u + ∂ω/∂P = 0.
 
-*True by definition.* Rank \#12668. MSC 85A20 (Planetary atmospheres). arXiv astro-ph.EP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#8767. MSC 85A20 (Planetary atmospheres). arXiv astro-ph.EP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In a hydrostatic planetary atmosphere, isobaric (pressure) coordinates replace geometric altitude z by pressure P as the vertical coordinate, with vertical velocity ω = dP/dt.
 
@@ -463,7 +463,7 @@
 
 **Remember:** Signed lens magnification is the image-to-source angular area ratio, giving 1/det(J) directly from the lens map.
 
-*True by definition.* Rank \#12851. MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#8868. MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A thin lens treats deflection as happening in one plane. Its lens map sends each observed image direction to the direction the source would have without deflection. Signed magnification is the local ratio of image to source angular area, taken negative when the lens map reverses orientation.
 
@@ -479,7 +479,7 @@
 
 **Remember:** Free-fall time t<sub>ff</sub> = √(3π/(32Gρ)) cancels initial radius so every uniform-cloud shell hits center together.
 
-*True by definition.* Rank \#12986. MSC 85A15 (Galactic and stellar structure). arXiv astro-ph.SR, astro-ph.GA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#7856. MSC 85A15 (Galactic and stellar structure). arXiv astro-ph.SR, astro-ph.GA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The free-fall time t<sub>ff</sub> = √(3π/(32Gρ₀)) is the collapse duration of a uniform, pressureless spherical mass of initial density ρ₀ under its own Newtonian gravity.
 
@@ -497,7 +497,7 @@
 
 **Remember:** Brightness temperature T<sub>b</sub> (I\_ν = 2k<sub>B</sub> T<sub>b</sub> ν²/c²) turns radio radiative transfer into linear temperature decay.
 
-*True by definition.* Rank \#13345. MSC 85A25 (Radiative transfer in astronomy and astrophysics), 85A04. arXiv astro-ph.GA, astro-ph.SR. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#7740. MSC 85A25 (Radiative transfer in astronomy and astrophysics), 85A04. arXiv astro-ph.GA, astro-ph.SR. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** At radio frequencies where hν ≪ k<sub>B</sub> T, the brightness temperature T<sub>b</sub> of specific intensity I\_ν is defined by the Rayleigh–Jeans relation I\_ν = 2k<sub>B</sub> T<sub>b</sub> ν²/c², the temperature a blackbody would need to match I\_ν.
 
@@ -515,7 +515,7 @@
 
 **Remember:** Dispersion measure DM = ∫ n<sub>e</sub> ds collapses interstellar plasma pulse delay into a single term ∝ DM/ν².
 
-*True by definition.* Rank \#13435. MSC 85A30 (Hydrodynamic and hydromagnetic problems in astronomy and astrophysics), 85A04. arXiv astro-ph.HE, astro-ph.GA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4866. MSC 85A30 (Hydrodynamic and hydromagnetic problems in astronomy and astrophysics), 85A04. arXiv astro-ph.HE, astro-ph.GA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The dispersion measure DM = ∫₀ᴰ n<sub>e</sub>(s) ds is the integrated column density of free electrons along the line of sight from a radio pulsar or fast radio burst to the observer.
 
@@ -533,7 +533,7 @@
 
 **Remember:** Oort constants A, B split V/R and dV/dR so local galactic shear is 2A, vorticity −2B, and κ² = −4B(A − B).
 
-*True by definition.* Rank \#13460. MSC 85A05 (Galactic and stellar dynamics). arXiv astro-ph.GA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#7770. MSC 85A05 (Galactic and stellar dynamics). arXiv astro-ph.GA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** At galactocentric radius R₀ in an axisymmetric disk with circular speed V(R), the Oort constants are A = ½(V₀/R₀ − dV/dR) and B = −½(V₀/R₀ + dV/dR), evaluated at R₀.
 
@@ -551,7 +551,7 @@
 
 **Remember:** Defining galaxy abundance Φ(L) ∝ (L/L\*)<sup>α</sup> exp(−L/L\*) makes total luminosity density exact: Φ\* L\* Γ(α + 2).
 
-*Makes the theorem clean to state or prove.* Rank \#13470. MSC 85A35 (Statistical astronomy), 85A40. arXiv astro-ph.GA, astro-ph.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#7796. MSC 85A35 (Statistical astronomy), 85A40. arXiv astro-ph.GA, astro-ph.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Schechter luminosity function models galaxy number density per unit luminosity as Φ(L) dL = Φ\* (L/L\*)<sup>α</sup> exp(−L/L\*) d(L/L\*), combining a faint-end power law of slope α with an exponential cutoff above knee luminosity L\*.
 
@@ -569,7 +569,7 @@
 
 **Remember:** Equivalent width W\_λ = ∫(1 − F\_λ/F<sub>c</sub>) dλ measures removed line area, invariant under spectrograph blur.
 
-*True by definition.* Rank \#13530. MSC 85A25 (Radiative transfer in astronomy and astrophysics), 85A04. arXiv astro-ph.SR. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#8605. MSC 85A25 (Radiative transfer in astronomy and astrophysics), 85A04. arXiv astro-ph.SR. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The equivalent width W\_λ of a spectral absorption line is the width of a rectangle reaching zero flux with the same area as the fractional dip below the continuum: W\_λ = ∫(1 − F\_λ/F<sub>c</sub>) dλ.
 
@@ -587,7 +587,7 @@
 
 **Remember:** AB magnitude scales every filter's mean frequency flux by one constant F₀, so flat spectra have zero AB color.
 
-*True by definition.* Rank \#13537. MSC 85A04 (General questions in astronomy and astrophysics). arXiv astro-ph.SR, astro-ph.GA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#8359. MSC 85A04 (General questions in astronomy and astrophysics). arXiv astro-ph.SR, astro-ph.GA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The AB magnitude in a filter is −2.5 log₁₀(F/F₀). Here F &gt; 0 is the flux density per unit frequency, averaged with the normalized filter response as weight. The reference F₀, about 3631 janskys, is the same for every filter (our own), and an AB color is the difference of two AB magnitudes.
 
@@ -605,7 +605,7 @@
 
 **Remember:** Ultra-relativistic electrons form an n = 3 polytrope P = Kρ<sup>(4/3)</sup>, cancelling central density to fix M<sub>Ch</sub>.
 
-*Makes the theorem clean to state or prove.* Rank \#3108. MSC 85A15 (Galactic and stellar structure). arXiv astro-ph.SR. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#2766. MSC 85A15 (Galactic and stellar structure). arXiv astro-ph.SR. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** An ultra-relativistic degenerate electron gas obeys the polytropic equation of state P = Kρ<sup>(4/3)</sup> (index n = 3), where K depends only on fundamental constants ħ, c, and mean molecular weight per electron μ<sub>e</sub>.
 
@@ -623,7 +623,7 @@
 
 **Remember:** Dividing energy density by critical density 3H²/(8πG) defines Ω so spatial flatness reduces to Ω = 1 at any epoch.
 
-*True by definition.* Rank \#4822. MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#3594. MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** With light speed one, the critical density is 3H²/(8πG), where the Hubble rate H is the relative growth rate of the scale factor. The density parameter Ω is total energy density, vacuum energy included, divided by critical density.
 
@@ -641,7 +641,7 @@
 
 **Remember:** Matter power P(k) Fourier-transforms correlation ξ(r), decoupling linear Gaussian cosmic modes by scale k.
 
-*True by definition.* Rank \#4981. MSC 85A35 (Statistical astronomy), 85A40. arXiv astro-ph.CO. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#7251. MSC 85A35 (Statistical astronomy), 85A40. arXiv astro-ph.CO. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a statistically homogeneous and isotropic cosmic density contrast field δ(x), the two-point correlation function is ξ(r) = ⟨δ(x)δ(x + r)⟩, and the matter power spectrum P(k) is its 3D Fourier transform, satisfying ⟨δ<sub>k</sub> δ\*<sub>k′</sub>⟩ = (2π)³ δ<sub>D</sub>(k − k′) P(k).
 
@@ -659,7 +659,7 @@
 
 **Remember:** Conformal time dη = dt/a scales out expansion so radial light crosses the flat comoving grid at constant speed c.
 
-*True by definition.* Rank \#5717. MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#5498. MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Conformal time η divides each tick of cosmic time t by the current scale factor a, so dη = dt/a. Comoving coordinates x divide the expansion out of the spatial grid.
 
@@ -675,7 +675,7 @@
 
 **Remember:** Angular power C\_ℓ averages E\[\|a<sub>ℓm</sub>\|²\] over m, diagonalizing isotropic sky covariance by harmonic degree ℓ.
 
-*Makes the theorem clean to state or prove.* Rank \#7327. MSC 85A35 (Statistical astronomy), 85A40. arXiv astro-ph.CO. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#7308. MSC 85A35 (Statistical astronomy), 85A40. arXiv astro-ph.CO. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Expand a square-integrable random sky in orthonormal spherical harmonics, with coefficient aℓₘ for degree ℓ and order m. The angular power spectrum Cℓ is the average of 𝔼\[\|aℓₘ\|²\] over the 2ℓ + 1 orders m from −ℓ through ℓ (our own).
 
@@ -691,7 +691,7 @@
 
 **Remember:** Sound horizon r<sub>s</sub> = ∫ c<sub>s</sub> dη in conformal time fixes one comoving standard ruler across CMB and galaxies.
 
-*True by definition.* Rank \#7489. MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#6650. MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The baryon acoustic sound horizon r<sub>s</sub> = ∫₀<sup>η\_\*</sup> c<sub>s</sub>(η) dη is the maximum comoving distance sound waves travel in the coupled photon–baryon plasma from the Big Bang until recombination at conformal time η\_\*.
 
@@ -710,7 +710,7 @@
 
 **Remember:** Similarity variable ξ = r(ρ₀/(Et²))<sup>(1/5)</sup> collapses blast-wave PDEs and gives R(t) ∝ (E/ρ₀)<sup>(1/5)</sup> t<sup>(2/5)</sup>.
 
-*True by definition.* Rank \#8819. MSC 85A30 (Hydrodynamic and hydromagnetic problems in astronomy and astrophysics). arXiv astro-ph.HE, astro-ph.GA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#8318. MSC 85A30 (Hydrodynamic and hydromagnetic problems in astronomy and astrophysics). arXiv astro-ph.HE, astro-ph.GA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a strong spherical explosion of energy E expanding into cold ambient gas of uniform density ρ₀, the Sedov–Taylor similarity variable is the unique dimensionless combination ξ = r(ρ₀/(E t²))<sup>(1/5)</sup>.
 
@@ -729,7 +729,7 @@
 
 **Remember:** Complex visibility correlates fields across baseline (u, v), equaling the 2D Fourier transform of sky brightness.
 
-*True by definition.* Rank \#10336. MSC 85A04 (General questions in astronomy and astrophysics), 85A35. arXiv astro-ph.IM, astro-ph.GA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#9370. MSC 85A04 (General questions in astronomy and astrophysics), 85A35. arXiv astro-ph.IM, astro-ph.GA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** In interferometry, the complex visibility V(u, v) is the time-averaged spatial cross-correlation of electric fields received by two antennas separated by baseline vector (u, v) in wavelengths.
 
@@ -748,7 +748,7 @@
 
 **Remember:** Toomre's Q = c<sub>s</sub> κ/(πGΣ) collapses disk dispersion stability across all radial wavelengths to the test Q ≥ 1.
 
-*Makes the theorem clean to state or prove.* Rank \#10429. MSC 85A05 (Galactic and stellar dynamics). arXiv astro-ph.GA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#10692. MSC 85A05 (Galactic and stellar dynamics). arXiv astro-ph.GA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a thin rotating gas disk, Toomre's ratio Q = cₛκ/(πGΣ) weighs the stabilizing effects of pressure and rotation against self-gravity. Here cₛ is sound speed, κ is the frequency of small radial oscillations about a circular orbit, and Σ is mass per unit area.
 
@@ -764,7 +764,7 @@
 
 **Remember:** Writing a spherical star's radial metric as dr²/(1 − 2m(r)/r) forces surface continuity to match m(R) = M.
 
-*True by definition.* Rank \#10559. MSC 85A15 (Galactic and stellar structure). arXiv astro-ph.SR, gr-qc. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#9297. MSC 85A15 (Galactic and stellar structure). arXiv astro-ph.SR, gr-qc. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Take a static spherical star with G = c = 1 and areal radius r, so that spheres have area 4πr². Its enclosed mass m(r) is defined by writing the radial metric term as (dr)²/(1 − 2m(r)/r). This is the same form as the exterior Schwarzschild term (dr)²/(1 − 2M/r), where M is the mass felt outside.
 
@@ -782,7 +782,7 @@
 
 **Remember:** Turbulent viscosity ν = α c<sub>s</sub> H closes thin-disk equations without microphysics, fixing T(r) ∝ (Ṁ/r³)<sup>(1/4)</sup>.
 
-*Makes the theorem clean to state or prove.* Rank \#10962. MSC 85A30 (Hydrodynamic and hydromagnetic problems in astronomy and astrophysics). arXiv astro-ph.HE, astro-ph.SR. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#6195. MSC 85A30 (Hydrodynamic and hydromagnetic problems in astronomy and astrophysics). arXiv astro-ph.HE, astro-ph.SR. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In a geometrically thin accretion disk with local sound speed c<sub>s</sub> and vertical scale height H, the Shakura–Sunyaev alpha prescription models turbulent kinematic viscosity as ν = α c<sub>s</sub> H with dimensionless parameter 0 &lt; α ≤ 1.
 
@@ -800,7 +800,7 @@
 
 **Remember:** Magnetic helicity H<sub>M</sub> = ∫ A·B dV measures field linkage, stays conserved in ideal MHD, and bounds energy.
 
-*True by definition.* Rank \#11055. MSC 85A30 (Hydrodynamic and hydromagnetic problems in astronomy and astrophysics), 78A25. arXiv astro-ph.SR, astro-ph.HE. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6300. MSC 85A30 (Hydrodynamic and hydromagnetic problems in astronomy and astrophysics), 78A25. arXiv astro-ph.SR, astro-ph.HE. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In a closed magnetic volume V where B · n = 0 on the boundary, magnetic helicity is H<sub>M</sub> = ∫<sub>V</sub> A · B dV, where B = ∇ × A is the curl of the vector potential A.
 
@@ -819,7 +819,7 @@
 
 **Remember:** Luminosity and angular distances D<sub>L</sub>, D<sub>A</sub> turn Etherington reciprocity directly into (1 + z)⁻⁴ surface dimming.
 
-*True by definition.* Rank \#11393. MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#12137. MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Luminosity distance Dₗ explains observed flux by inverse-square dilution of emitted power. Angular diameter distance Dₐ explains observed angular size: it is the square root of projected source area divided by observed solid angle.
 
@@ -837,7 +837,7 @@
 
 **Remember:** Thermal photon occupation 1/(exp(hν/(kT)) − 1) depends only on ν/T, so uniform redshift preserves a blackbody.
 
-*True by definition.* Rank \#11478. MSC 85A40 (Astrophysical cosmology), 85A25. arXiv astro-ph.CO. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5996. MSC 85A40 (Astrophysical cosmology), 85A25. arXiv astro-ph.CO. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The occupation number of thermal radiation is the mean number of photons in a state of frequency ν. At temperature T it is 1/(exp(hν/(kT)) − 1), with h and k Planck’s and Boltzmann’s constants. It depends on ν and T only through ν/T.
 
@@ -853,7 +853,7 @@
 
 **Remember:** Lens arrival-time surface τ(θ) = ½\|θ − β\|² − ψ(θ) makes images stationary points and forces odd image counts.
 
-*True by definition.* Rank \#11578. MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#11388. MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a thin gravitational lens with 2D deflection potential ψ(θ) and unlensed source position β, the dimensionless Fermat arrival-time surface is τ(θ) = ½\|θ − β\|² − ψ(θ).
 
@@ -871,7 +871,7 @@
 
 **Remember:** Linear intensity in μ = cos θ sets K\_ν = J\_ν/3, closing radiative moments to give T⁴(τ) = ¾T<sub>eff</sub>⁴(τ + ⅔).
 
-*Makes the theorem clean to state or prove.* Rank \#11950. MSC 85A25 (Radiative transfer in astronomy and astrophysics). arXiv astro-ph.SR. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#10077. MSC 85A25 (Radiative transfer in astronomy and astrophysics). arXiv astro-ph.SR. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The Eddington approximation assumes specific intensity in a plane-parallel atmosphere is linear in μ = cos θ, which forces the second angular moment K\_ν = ½ ∫ I\_ν μ² dμ to equal one-third of the mean intensity J\_ν = ½ ∫ I\_ν dμ.
 
@@ -889,7 +889,7 @@
 
 **Remember:** Doppler factor δ = \[γ(1 − β cos θ)\]⁻¹ turns Lorentz invariance of I\_ν/ν³ directly into jet boosting I\_ν = δ³I′.
 
-*True by definition.* Rank \#12437. MSC 85A30 (Hydrodynamic and hydromagnetic problems in astronomy and astrophysics), 85A25. arXiv astro-ph.HE. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9996. MSC 85A30 (Hydrodynamic and hydromagnetic problems in astronomy and astrophysics), 85A25. arXiv astro-ph.HE. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For an astrophysical jet moving at speed βc with Lorentz factor γ = (1 − β²)⁻¹/² at angle θ to the line of sight, the relativistic Doppler factor is δ = \[γ(1 − β cos θ)\]⁻¹, the ratio of observed to emitted photon frequency ν/ν′.
 
@@ -907,7 +907,7 @@
 
 **Remember:** Peak height ν = δ<sub>c</sub>/σ(M) collapses cosmic halo mass fractions to the universal Gaussian tail erfc(ν/√2).
 
-*Makes the theorem clean to state or prove.* Rank \#12501. MSC 85A35 (Statistical astronomy), 85A40. arXiv astro-ph.CO. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#11293. MSC 85A35 (Statistical astronomy), 85A40. arXiv astro-ph.CO. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Smooth the linear cosmic density contrast δ on mass scale M to obtain variance σ²(M), and let δ<sub>c</sub> ≈ 1.686 be the linear threshold for spherical collapse. The dimensionless peak height is ν = δ<sub>c</sub>/σ(M).
 
@@ -925,7 +925,7 @@
 
 **Remember:** Rosseland mean opacity takes the Planck-slope harmonic average of κ\_ν so a single number matches diffusive flux.
 
-*True by definition.* Rank \#12772. MSC 85A25 (Radiative transfer in astronomy and astrophysics). arXiv astro-ph.SR, astro-ph.HE. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#11173. MSC 85A25 (Radiative transfer in astronomy and astrophysics). arXiv astro-ph.SR, astro-ph.HE. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** At temperature T &gt; 0, let κν &gt; 0 be the opacity at frequency ν and w = ∂Bν(T)/∂T, with Bν the Planck spectrum. The Rosseland mean opacity is the reciprocal of the average of 1/κν over frequencies with weight w. For finite integrals, it is ∫w dν divided by ∫(w/κν) dν over positive frequencies.
 
@@ -941,7 +941,7 @@
 
 **Remember:** A frequency shift τ orthogonalizes cos and sin on uneven times, giving white noise an exact exponential null.
 
-*Makes the theorem clean to state or prove.* Rank \#13073. MSC 85A35 (Statistical astronomy), 85A04. arXiv astro-ph.IM, astro-ph.EP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#6782. MSC 85A35 (Statistical astronomy), 85A04. arXiv astro-ph.IM, astro-ph.EP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For unevenly spaced observation times t<sub>j</sub> and trial frequency ω, the Lomb–Scargle periodogram fits a sinusoid shifted by τ defined via tan(2ωτ) = (∑ sin 2ωt<sub>j</sub>)/(∑ cos 2ωt<sub>j</sub>), which forces ∑ cos(ω(t<sub>j</sub> − τ)) sin(ω(t<sub>j</sub> − τ)) = 0.
 
@@ -960,7 +960,7 @@
 
 **Remember:** Reduced shear γ/(1 − κ) is the shape-observable lens ratio, invariant under scaling κ and adding a mass sheet.
 
-*True by definition.* Rank \#13413. MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#13104. MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a gravitational lens, convergence κ measures local focusing and shear γ measures directional stretching of images. Reduced shear γ/(1 − κ), for κ ≠ 1, is the part of the distortion that image shapes reveal (our own).
 
@@ -978,7 +978,7 @@
 
 **Remember:** Lamb frequency S\_ℓ = √(ℓ(ℓ+1)) c<sub>s</sub>/r and buoyancy N split stellar oscillations into p- and g-mode cavities.
 
-*True by definition.* Rank \#13513. MSC 85A15 (Galactic and stellar structure). arXiv astro-ph.SR. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#9033. MSC 85A15 (Galactic and stellar structure). arXiv astro-ph.SR. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a non-radial stellar oscillation of spherical harmonic degree ℓ at radius r with sound speed c<sub>s</sub>, the Lamb acoustic frequency is S\_ℓ = √(ℓ(ℓ + 1)) c<sub>s</sub>/r, paired with the Brunt–Väisälä buoyancy frequency N.
 
@@ -996,7 +996,7 @@
 
 **Remember:** Gauge-invariant curvature ζ freezes outside the horizon, linking inflation to CMB across unknown reheating.
 
-*True by definition.* Rank \#9643. MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO, gr-qc. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#10135. MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO, gr-qc. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The comoving curvature perturbation ζ is the gauge-invariant spatial curvature perturbation on slices of uniform total energy density (or comoving fluid orthogonality), whose spectrum 𝒫\_ζ(k) ∝ k^(n<sub>s</sub> − 1) is scale-invariant at n<sub>s</sub> = 1.
 
@@ -1014,7 +1014,7 @@
 
 **Remember:** Gauge-invariant Bardeen potentials Φ, Ψ kill metric coordinate modes and restore Poisson's law in cosmology.
 
-*True by definition.* Rank \#12169. MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO, gr-qc. Level 4: research. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#11155. MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO, gr-qc. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In linearized cosmological perturbation theory around a flat FLRW metric, the Bardeen potentials Φ and Ψ are the unique linear combinations of scalar metric perturbations and their conformal-time derivatives that remain invariant under infinitesimal coordinate transformations.
 
@@ -1032,7 +1032,7 @@
 
 **Remember:** Layer-addition invariance defines H(μ) so semi-infinite diffuse reflection factors as H(μ)H(μ₀)/(μ + μ₀).
 
-*True by definition.* Rank \#13300. MSC 85A25 (Radiative transfer in astronomy and astrophysics). arXiv astro-ph.SR, math-ph. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#13342. MSC 85A25 (Radiative transfer in astronomy and astrophysics). arXiv astro-ph.SR, math-ph. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a semi-infinite plane-parallel scattering atmosphere with even characteristic function Ψ(μ), Chandrasekhar's H-function H(μ) on \[0, 1\] is the bounded solution of the nonlinear integral equation H(μ) = 1 + μ H(μ) ∫₀¹ Ψ(μ′) H(μ′)/(μ + μ′) dμ′.
 
@@ -1050,7 +1050,7 @@
 
 **Remember:** Force-free fields J × B = 0 (∇ × B = αB) identify linear Beltrami states as energy minima at fixed helicity.
 
-*True by definition.* Rank \#13496. MSC 85A30 (Hydrodynamic and hydromagnetic problems in astronomy and astrophysics). arXiv astro-ph.SR, astro-ph.HE. Level 4: research. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#13190. MSC 85A30 (Hydrodynamic and hydromagnetic problems in astronomy and astrophysics). arXiv astro-ph.SR, astro-ph.HE. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A magnetic field B in a low-beta astrophysical plasma is force-free if the Lorentz force vanishes identically, J × B = 0, equivalently ∇ × B = α(x) B for some scalar function α.
 

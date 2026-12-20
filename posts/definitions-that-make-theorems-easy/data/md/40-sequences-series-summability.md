@@ -2,7 +2,7 @@
 
 **Remember:** One cutoff N(ε) for all x lets the ε/3 argument prove every uniform limit of continuous functions is continuous.
 
-*Rules out counterexamples.* Rank \#677. MSC 40A30 (Convergence and divergence of series and sequences of functions), 26A15. arXiv math.CA. Level 1: early undergraduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#341. MSC 40A30 (Convergence and divergence of series and sequences of functions), 26A15. arXiv math.CA. Level 1: early undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A sequence of real functions on X converges uniformly to f if each ε &gt; 0 has one index N that works at every point: \|fₙ(x) − f(x)\| &lt; ε for all n ≥ N and all x ∈ X.
 
@@ -20,7 +20,7 @@
 
 **Remember:** A series ∑aₙ converges absolutely when ∑\|aₙ\| &lt; ∞, bounding omitted tails regardless of how terms are reordered.
 
-*Rules out counterexamples.* Rank \#861. MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#183. MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A series Σaₙ converges absolutely when the series of absolute values Σ\|aₙ\| converges, so the far-out terms have small total size, however they are arranged.
 
@@ -39,7 +39,7 @@
 
 **Remember:** Cauchy means \|xₙ − xₘ\| &lt; ε for all late pairs, so one convergent subsequence pulls every late term to its limit.
 
-*Rules out counterexamples.* Rank \#1063. MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#741. MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A sequence is Cauchy if for each positive ε, any two terms sufficiently far out differ by less than ε. This tests all late pairs, not just adjacent terms.
 
@@ -55,7 +55,7 @@
 
 **Remember:** Completeness gives a bounded nondecreasing sequence a supremum L, trapping every late term within ε of L.
 
-*True by definition.* Rank \#1924. MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#993. MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A real sequence (aₙ) is nondecreasing if aₙ ≤ aₙ₊₁ for all n, and bounded above if aₙ ≤ K for some constant K. By completeness of ℝ, its values have a least upper bound (supremum) L.
 
@@ -73,7 +73,7 @@
 
 **Remember:** The upper limit infₙ sup<sub>k≥n</sub> xₖ of a bounded sequence decreases to its largest subsequential limit.
 
-*Makes the theorem clean to state or prove.* Rank \#2392. MSC 40A05 (Convergence and divergence of series and sequences), 26A03. arXiv math.CA. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#1099. MSC 40A05 (Convergence and divergence of series and sequences), 26A03. arXiv math.CA. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The upper limit of a bounded real sequence is the greatest lower bound of its tail suprema, the least upper bounds of the terms from each index onward.
 
@@ -89,7 +89,7 @@
 
 **Remember:** Alternating signs with decreasing aₙ → 0 nest even and odd partial sums into shrinking intervals of width aₙ₊₁.
 
-*Rules out counterexamples.* Rank \#4903. MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Rules out counterexamples.* Rank \#2973. MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** An alternating series ∑(−1)ⁿaₙ has real magnitudes aₙ ≥ 0 that decrease monotonically (aₙ₊₁ ≤ aₙ) and tend to zero.
 
@@ -107,7 +107,7 @@
 
 **Remember:** The root test takes lim sup ⁿ√\|aₙ\|, comparing tails with geometric series without ever dividing by zero terms.
 
-*Makes the theorem clean to state or prove.* Rank \#4979. MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#2837. MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The root test looks at the upper limit of ⁿ√\|aₙ\|, the limit of the suprema of its tails. These roots are defined even at zero terms, where the ratios of the ratio test are not.
 
@@ -123,7 +123,7 @@
 
 **Remember:** A series satisfies the Cauchy condition when every late consecutive block has sum &lt; ε, ruling out harmonic drift.
 
-*Rules out counterexamples.* Rank \#7031. MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#4188. MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A series satisfies the Cauchy condition if, for every ε &gt; 0, every block of consecutive terms far enough out has a sum of size below ε.
 
@@ -139,7 +139,7 @@
 
 **Remember:** Decreasing f ≥ 0 traps each unit integral between f(n+1) and f(n), equating series and integral convergence.
 
-*True by definition.* Rank \#7103. MSC 40A10 (Convergence and divergence of integrals), 40A05. arXiv math.CA. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#3858. MSC 40A10 (Convergence and divergence of integrals), 40A05. arXiv math.CA. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Let f be nonnegative and monotonically decreasing on \[N, ∞). Each term f(n) forms a unit-width rectangle lying above f on \[n, n + 1\] and below f on \[n − 1, n\].
 
@@ -157,7 +157,7 @@
 
 **Remember:** A nonnegative series sums to the sup over all finite index sets, making termwise comparison immediate.
 
-*True by definition.* Rank \#8482. MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#4794. MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The sum of a series of nonnegative terms is the least upper bound of its sums over all finite sets of indices, or +∞ if these sums are unbounded.
 
@@ -173,7 +173,7 @@
 
 **Remember:** Cauchy's principal value integrates over ε &lt; \|x\| ≤ a as ε → 0, so symmetric halves cancel every odd integrand.
 
-*True by definition.* Rank \#10664. MSC 40A10 (Convergence and divergence of integrals). arXiv math.CA. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#992. MSC 40A10 (Convergence and divergence of integrals). arXiv math.CA. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Cauchy principal value of an integral over \[−a, a\] with a singularity at zero is the limit, as ε → 0, of the integral over the set where ε &lt; \|x\| ≤ a. This set is symmetric under x ↦ −x (our own).
 
@@ -189,7 +189,7 @@
 
 **Remember:** A product converges only if dropping finitely many zero factors leaves a nonzero limit, forcing factors aₖ → 1.
 
-*Rules out counterexamples.* Rank \#10726. MSC 40A20 (Convergence and divergence of infinite products). arXiv math.CA. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#2204. MSC 40A20 (Convergence and divergence of infinite products). arXiv math.CA. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A product with finitely many zero factors converges if, after leaving out the zero factors, the partial products have a finite nonzero limit. Its value is that limit, or zero if some factor is zero.
 
@@ -207,7 +207,7 @@
 
 **Remember:** xₙ → L means for every ε &gt; 0 only finitely many indices have \|xₙ − L\| ≥ ε, making limits permutation-invariant.
 
-*True by definition.* Rank \#11291. MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6357. MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A real sequence converges to L if, for every ε &gt; 0, only finitely many indices have terms at distance at least ε from L.
 
@@ -223,7 +223,7 @@
 
 **Remember:** For decreasing aₙ ≥ 0, the condensed series ∑2ᵏa<sub>2ᵏ</sub> bounds every dyadic block from both sides.
 
-*Rules out counterexamples.* Rank \#12271. MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#5909. MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Let aₙ, n ≥ 1, be nonincreasing and nonnegative. The condensed series is Σ 2ᵏa<sub>2ᵏ</sub>, summed over k ≥ 0. Its kth term replaces the block of indices from 2ᵏ to 2ᵏ⁺¹ − 1 by the block length times the first, largest term.
 
@@ -239,7 +239,7 @@
 
 **Remember:** Identifying a series with its partial sums makes terms consecutive differences, so telescoping sums collapse.
 
-*True by definition.* Rank \#12494. MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#822. MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** View a series as its sequence of partial sums, starting from the empty sum 0. Its terms are the differences of consecutive partial sums, and its sum is their limit.
 
@@ -255,7 +255,7 @@
 
 **Remember:** An improper integral on ℝ converges only if (−∞, 0\] and \[0, ∞) converge separately, removing cutoff dependence.
 
-*Rules out counterexamples.* Rank \#12526. MSC 40A10 (Convergence and divergence of integrals). arXiv math.CA. Level 1: early undergraduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#1769. MSC 40A10 (Convergence and divergence of integrals). arXiv math.CA. Level 1: early undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A locally integrable f on ℝ has a convergent improper integral if the integrals over \[−R, 0\] and over \[0, R\] each have a finite limit as R → ∞, separately. Its value is the sum of the two limits.
 
@@ -271,7 +271,7 @@
 
 **Remember:** A series over ℤ converges only if negative and nonnegative halves converge separately, blocking fake cancellation.
 
-*Rules out counterexamples.* Rank \#13347. MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#8243. MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A series over ℤ converges if its negative part and its nonnegative part, each summed from zero outward, converge separately. Its sum is the sum of the two limits.
 
@@ -287,7 +287,7 @@
 
 **Remember:** The Cesàro sum averages the first n partial sums, smoothing periodic oscillations down to their exact cycle mean.
 
-*Makes the theorem clean to state or prove.* Rank \#11683. MSC 40G05 (Cesàro, Euler, Nörlund and Hausdorff methods). arXiv math.CA. Level 1: early undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#3468. MSC 40G05 (Cesàro, Euler, Nörlund and Hausdorff methods). arXiv math.CA. Level 1: early undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The Cesàro sum of a series is the limit of the averages of its first n partial sums.
 
@@ -303,7 +303,7 @@
 
 **Remember:** f(x) − ∑<sub>k≤N</sub> aₖxᵏ = o(xᴺ) as x → 0 makes formal expansions unique and algebraic even when divergent.
 
-*Makes the theorem clean to state or prove.* Rank \#2101. MSC 40A25 (Approximation to limiting values (summation of series, etc.)), 41A60, 34E05. arXiv math.CA, math.CV. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#145. MSC 40A25 (Approximation to limiting values (summation of series, etc.)), 41A60, 34E05. arXiv math.CA, math.CV. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A formal power series ∑aₖxᵏ is a Poincaré asymptotic expansion of f(x) as x → 0 (along a sector or ray) if for every fixed N ≥ 0, f(x) − ∑<sub>k=0</sub><sup>N</sup> aₖxᵏ = o(xᴺ) as x → 0.
 
@@ -321,7 +321,7 @@
 
 **Remember:** If a<sub>m+n</sub> ≤ aₘ + aₙ for all m, n ≥ 1, dividing n by a fixed m forces lim aₙ/n = inf aₙ/n.
 
-*True by definition.* Rank \#3674. MSC 40A05 (Convergence and divergence of series and sequences), 97I70. arXiv math.CA, math.HO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#1555. MSC 40A05 (Convergence and divergence of series and sequences), 97I70. arXiv math.CA, math.HO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A real sequence (aₙ) for n ≥ 1 is subadditive if a<sub>m+n</sub> ≤ aₘ + aₙ for all positive integers m and n.
 
@@ -339,7 +339,7 @@
 
 **Remember:** Normal convergence ∑‖fₙ‖<sub>∞</sub> &lt; ∞ bounds all pointwise tails simultaneously, giving uniform convergence in one step.
 
-*Rules out counterexamples.* Rank \#3730. MSC 40A30 (Convergence and divergence of series and sequences of functions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#3722. MSC 40A30 (Convergence and divergence of series and sequences of functions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The supremum norm of a bounded function is the least upper bound of its magnitude over the domain. A series converges normally on a set if the sum of these norms is finite.
 
@@ -357,7 +357,7 @@
 
 **Remember:** 1/R = lim sup \|aₙ\|<sup>1/n</sup> gives the exact disk where ∑aₙzⁿ converges absolutely and outside which it diverges.
 
-*Makes the theorem clean to state or prove.* Rank \#3789. MSC 40A30 (Convergence and divergence of series and sequences of functions), 30B10. arXiv math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#2705. MSC 40A30 (Convergence and divergence of series and sequences of functions), 30B10. arXiv math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a complex power series ∑aₙ(z − z₀)ⁿ, the Cauchy–Hadamard radius of convergence R ∈ \[0, ∞\] is defined by 1/R = lim sup<sub>n→∞</sub> \|aₙ\|<sup>1/n</sup> (with 1/0 = ∞ and 1/∞ = 0).
 
@@ -375,7 +375,7 @@
 
 **Remember:** One shared δ(ε) across all fₙ spreads pointwise convergence on a dense net to uniform convergence everywhere.
 
-*Rules out counterexamples.* Rank \#4350. MSC 40A30 (Convergence and divergence of series and sequences of functions), 54C35. arXiv math.CA. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#1563. MSC 40A30 (Convergence and divergence of series and sequences of functions), 54C35. arXiv math.CA. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A family of real functions on a metric space X is uniformly equicontinuous if each ε &gt; 0 has one δ &gt; 0 that works for every member h: \|h(x) − h(y)\| &lt; ε whenever d(x, y) &lt; δ.
 
@@ -393,7 +393,7 @@
 
 **Remember:** Cauchy products weight one series's partial sums by the other's terms, so one absolute sum guarantees Mertens.
 
-*Rules out counterexamples.* Rank \#5728. MSC 40A05 (Convergence and divergence of series and sequences), 40B05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#2733. MSC 40A05 (Convergence and divergence of series and sequences), 40B05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The Cauchy product of Σaₙ and Σbₙ, indexed from zero, is the series with nth term a₀bₙ + a₁bₙ₋₁ + ⋯ + aₙb₀. A series Σaₙ converges absolutely if ∑\|aₙ\| is finite, so its terms have a small total size far out.
 
@@ -409,7 +409,7 @@
 
 **Remember:** Strictly increasing bₙ → ∞ makes long slopes weighted averages of local slopes (aₙ₊₁ − aₙ)/(bₙ₊₁ − bₙ).
 
-*Rules out counterexamples.* Rank \#8720. MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#5146. MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For real sequences aₙ and bₙ, with bₙ strictly increasing to infinity, the local slope at n is (aₙ₊₁ − aₙ)/(bₙ₊₁ − bₙ).
 
@@ -425,7 +425,7 @@
 
 **Remember:** Encoding convergents pₖ/qₖ in 2×2 determinant −1 matrices yields alternating gaps (−1)<sup>k+1</sup>/(qₖqₖ₋₁) → 0.
 
-*Makes the theorem clean to state or prove.* Rank \#9416. MSC 40A15 (Convergence and divergence of continued fractions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#6100. MSC 40A15 (Convergence and divergence of continued fractions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A simple continued fraction has an integer digit a₀ and positive integer digits a₁, a₂, …. Its kth convergent pₖ/qₖ is the value of the finite truncation a₀ + 1/(a₁ + 1/(⋯ + 1/aₖ)). The numbers pₖ and qₖ form the first column of the product of the matrices with rows (aⱼ, 1) and (1, 0), for j = 0 to k.
 
@@ -441,7 +441,7 @@
 
 **Remember:** Convergence is locally uniform iff uniform on every compact set, since finite subcovers merge local cutoffs.
 
-*Makes the theorem clean to state or prove.* Rank \#9482. MSC 40A30 (Convergence and divergence of series and sequences of functions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#6156. MSC 40A30 (Convergence and divergence of series and sequences of functions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Local uniform convergence means that every point has a neighborhood where convergence is uniform. Compact convergence means uniform convergence on each compact subset, which on the real line means a closed and bounded subset.
 
@@ -457,7 +457,7 @@
 
 **Remember:** Testing lim sup \|aₙ₊₁/aₙ\| &lt; 1 and lim inf \|aₙ₊₁/aₙ\| &gt; 1 decides convergence even when consecutive ratios oscillate.
 
-*Makes the theorem clean to state or prove.* Rank \#11811. MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#809. MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For ratios rₙ = \|aₙ₊₁\|/\|aₙ\|, the upper limit is the infimum of the tail suprema sup<sub>k≥n</sub> r<sub>k</sub>, and the lower limit is the supremum of the tail infima. Both may be infinite.
 
@@ -473,7 +473,7 @@
 
 **Remember:** Writing factors as 1 + tₙ with ∑\|tₙ\| &lt; ∞ makes ∑log(1 + tₙ) converge, keeping the product limit nonzero.
 
-*Rules out counterexamples.* Rank \#11857. MSC 40A20 (Convergence and divergence of infinite products). arXiv math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Rules out counterexamples.* Rank \#7920. MSC 40A20 (Convergence and divergence of infinite products). arXiv math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A real product of factors 1 + tₙ converges absolutely when ∑\|tₙ\| is finite, so the logarithms of its late factors have a finite sum.
 
@@ -489,7 +489,7 @@
 
 **Remember:** Cluster points are the intersection of all tail closures, immediately making subsequential limits a closed set.
 
-*True by definition.* Rank \#12367. MSC 40A05 (Convergence and divergence of series and sequences), 26A03. arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#7110. MSC 40A05 (Convergence and divergence of series and sequences), 26A03. arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A cluster point of a sequence is a point in the closure of every tail, so every open interval around it contains terms with arbitrarily late indices.
 
@@ -507,7 +507,7 @@
 
 **Remember:** One uniform bound on ∑\|wₙ₊₁(x) − wₙ(x)\| keeps summation by parts from amplifying uniformly small series tails.
 
-*Makes the theorem clean to state or prove.* Rank \#12407. MSC 40A30 (Convergence and divergence of series and sequences of functions), 30B10. arXiv math.CA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#7436. MSC 40A30 (Convergence and divergence of series and sequences of functions), 30B10. arXiv math.CA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Weights wₙ(x) on X have uniformly bounded variation if one finite constant bounds the total variation ∑ₙ \|wₙ₊₁(x) − wₙ(x)\| for every x ∈ X.
 
@@ -523,7 +523,7 @@
 
 **Remember:** Fitting three successive terms to L + Arʲ eliminates the geometric error in one step: L = y₀ − (Δy₀)²/Δ²y₀.
 
-*True by definition.* Rank \#12747. MSC 40A25 (Approximation to limiting values (summation of series, etc.)). arXiv math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#8692. MSC 40A25 (Approximation to limiting values (summation of series, etc.)). arXiv math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Aitken's step treats three successive values y₀, y₁, y₂ as a limit plus a geometric error, yⱼ = L + Arʲ for j = 0, 1, 2 with 0 &lt; \|r\| &lt; 1. When this fit has a unique constant L, the step returns L.
 
@@ -539,7 +539,7 @@
 
 **Remember:** One cutoff U keeping every ∫<sub>u</sub><sup>v</sup> fₙ below ε reduces limit interchange on \[a, ∞) to a single bounded interval.
 
-*Rules out counterexamples.* Rank \#13031. MSC 40A10 (Convergence and divergence of integrals), 26A42. arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#4689. MSC 40A10 (Convergence and divergence of integrals), 26A42. arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A sequence of functions has uniformly small integral tails if each ε &gt; 0 has one cutoff U that works for every function: each integral over \[u, v\] with U ≤ u &lt; v has size below ε.
 
@@ -555,7 +555,7 @@
 
 **Remember:** xₙ → L statistically when \#{k ≤ n : \|xₖ − L\| ≥ ε}/n → 0, matching ordinary convergence on a density-1 set.
 
-*Makes the theorem clean to state or prove.* Rank \#13046. MSC 40A35 (Ideal and statistical convergence), 11B05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#3273. MSC 40A35 (Ideal and statistical convergence), 11B05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A subset A ⊂ ℕ has natural density 0 if \|A ∩ {1, …, n}\|/n → 0 as n → ∞. A sequence (xₙ) converges statistically to L if for every ε &gt; 0 the exceptional set {k : \|xₖ − L\| ≥ ε} has natural density 0.
 
@@ -573,7 +573,7 @@
 
 **Remember:** Requiring ∫<sub>u</sub><sup>v</sup> to stay small for all v &gt; u lets integration by parts bound tails uniformly by 2Mg(u).
 
-*True by definition.* Rank \#13153. MSC 40A10 (Convergence and divergence of integrals), 26A42. arXiv math.CA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#4041. MSC 40A10 (Convergence and divergence of integrals), 26A42. arXiv math.CA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** In the Cauchy form of improper convergence, the integral over \[u, v\] must become small, for all v &gt; u at once, as u grows.
 
@@ -589,7 +589,7 @@
 
 **Remember:** Equating bounded sequences whose difference tends to 0 makes sum and product limit rules ring homomorphisms.
 
-*True by definition.* Rank \#13305. MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#8754. MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Two bounded real sequences are equivalent if their termwise difference tends to zero. A sequence converges to L exactly when it is equivalent to the constant sequence L (our own).
 
@@ -605,7 +605,7 @@
 
 **Remember:** Requiring \|bₙ\| ≥ \|aₙ\| + 1 makes denominators grow inductively, forcing absolute convergence to \|x\| ≤ 1.
 
-*Rules out counterexamples.* Rank \#13373. MSC 40A15 (Convergence and divergence of continued fractions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#9312. MSC 40A15 (Convergence and divergence of continued fractions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A generalized continued fraction a₁/(b₁ + a₂/(b₂ + ⋯)) satisfies the Śleszyński–Pringsheim condition if \|bₙ\| ≥ \|aₙ\| + 1 for every n ≥ 1.
 
@@ -623,7 +623,7 @@
 
 **Remember:** Nonnegative terms a<sub>m,n</sub> ≥ 0 cannot cancel, so ∑ₘ ∑ₙ a<sub>m,n</sub> = ∑ₙ ∑ₘ a<sub>m,n</sub> always holds in \[0, ∞\].
 
-*Rules out counterexamples.* Rank \#2905. MSC 40B05 (Multiple sequences and series), 28A35. arXiv math.CA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#2160. MSC 40B05 (Multiple sequences and series), 28A35. arXiv math.CA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A nonnegative double series ∑<sub>m,n</sub> a<sub>m,n</sub> has a<sub>m,n</sub> ≥ 0 for all m, n ∈ ℕ, with sums evaluated in the extended nonnegative reals \[0, ∞\].
 
@@ -641,7 +641,7 @@
 
 **Remember:** If ∑\|a<sub>m,n</sub>\| &lt; ∞, one finite rectangle leaves tiny tail, so rows, columns, and diagonals give the same sum.
 
-*Rules out counterexamples.* Rank \#3864. MSC 40B05 (Multiple sequences and series). arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#3741. MSC 40B05 (Multiple sequences and series). arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A double series ∑<sub>m,n≥1</sub> a<sub>m,n</sub> converges absolutely if the sums of \|a<sub>m,n</sub>\| over all finite subsets of ℕ × ℕ share a finite upper bound.
 
@@ -659,7 +659,7 @@
 
 **Remember:** If aₖ(n) → bₖ and \|aₖ(n)\| ≤ Mₖ with ∑ Mₖ &lt; ∞, the uniform tail bound lets limₙ ∑ aₖ(n) = ∑ bₖ.
 
-*Rules out counterexamples.* Rank \#4422. MSC 40B05 (Multiple sequences and series), 40A05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#5348. MSC 40B05 (Multiple sequences and series), 40A05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A double sequence aₖ(n) is dominated by a summable majorant if \|aₖ(n)\| ≤ Mₖ for all n and k with ∑<sub>k=0</sub><sup>∞</sup> Mₖ &lt; ∞, and aₖ(n) → bₖ as n → ∞ for each fixed k.
 
@@ -677,7 +677,7 @@
 
 **Remember:** Packaging α = (α₁,…,αₙ) with \|α\|, α!, and x<sup>α</sup> collapses multivariable Taylor and binomial series to 1D form.
 
-*Makes the theorem clean to state or prove.* Rank \#5790. MSC 40B05 (Multiple sequences and series), 26B05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#3715. MSC 40B05 (Multiple sequences and series), 26B05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An n-dimensional multi-index α = (α₁,…,αₙ) ∈ ℕ₀ⁿ defines length \|α\| = ∑ αᵢ, factorial α! = ∏ αᵢ!, power x<sup>α</sup> = ∏ xᵢ<sup>αᵢ</sup>, and partial derivative ∂<sup>α</sup> = ∏ ∂ᵢ<sup>αᵢ</sup>.
 
@@ -695,7 +695,7 @@
 
 **Remember:** Uniform convergence a<sub>n,m</sub> → bₘ in m plus pointwise a<sub>n,m</sub> → cₙ makes iterated limits equal the double limit.
 
-*Rules out counterexamples.* Rank \#6413. MSC 40B05 (Multiple sequences and series), 40A30. arXiv math.CA. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#3438. MSC 40B05 (Multiple sequences and series), 40A30. arXiv math.CA. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A double sequence (a<sub>n,m</sub>) converges uniformly in m to bₘ if each ε &gt; 0 has one N such that \|a<sub>n,m</sub> − bₘ\| &lt; ε for all n &gt; N and every m simultaneously.
 
@@ -713,7 +713,7 @@
 
 **Remember:** Cauchy products of two conditionally convergent series may diverge, yet Cesàro averaging always sums them to AB.
 
-*Makes the theorem clean to state or prove.* Rank \#9547. MSC 40B05 (Multiple sequences and series), 40G05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#4682. MSC 40B05 (Multiple sequences and series), 40G05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The Cauchy product of ∑<sub>i=0</sub><sup>∞</sup> aᵢ and ∑<sub>j=0</sub><sup>∞</sup> bⱼ is the discrete convolution series ∑<sub>k=0</sub><sup>∞</sup> cₖ with cₖ = ∑<sub>l=0</sub><sup>k</sup> a<sub>l</sub> b<sub>k−l</sub>.
 
@@ -731,7 +731,7 @@
 
 **Remember:** Requiring \|a<sub>n,m</sub> − L\| &lt; ε whenever both n, m &gt; N forces any existing row or column limits to approach L.
 
-*True by definition.* Rank \#11907. MSC 40B05 (Multiple sequences and series). arXiv math.CA. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
+*True by definition.* Rank \#6361. MSC 40B05 (Multiple sequences and series). arXiv math.CA. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A double sequence (a<sub>n,m</sub>) converges in Pringsheim's sense to L if for every ε &gt; 0 there is N such that \|a<sub>n,m</sub> − L\| &lt; ε whenever both n &gt; N and m &gt; N.
 
@@ -749,7 +749,7 @@
 
 **Remember:** A matrix preserves all limits iff columns tend to 0, row sums tend to 1, and row ℓ¹-norms stay uniformly bounded.
 
-*Rules out counterexamples.* Rank \#2146. MSC 40C05 (Matrix methods for summability). arXiv math.CA. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*Rules out counterexamples.* Rank \#3324. MSC 40C05 (Matrix methods for summability). arXiv math.CA. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A matrix A = (aₙₖ) defines a linear summability method yₙ = ∑ₖ aₙₖxₖ; it is regular if xₙ → L implies yₙ → L. The Silverman–Toeplitz conditions require every column to tend to 0, row sums ∑ₖ aₙₖ to tend to 1, and the row ℓ¹-norms ∑ₖ \|aₙₖ\| to have a single uniform bound M.
 
@@ -765,7 +765,7 @@
 
 **Remember:** Damping modes by r<sup>\|n\|</sup> convolves with the positive Poisson kernel Pᵣ, giving a harmonic Abel sum on the disk.
 
-*Makes the theorem clean to state or prove.* Rank \#3954. MSC 40C10 (Integral methods for summability), 42A24, 31A05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#982. MSC 40C10 (Integral methods for summability), 42A24, 31A05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Poisson kernel on the unit disk is Pᵣ(θ) = ∑<sub>n=−∞</sub><sup>∞</sup> r<sup>\|n\|</sup> e<sup>inθ</sup> = (1 − r²)/(1 − 2r cos θ + r²) for 0 ≤ r &lt; 1, which is positive, integrates to 1, and concentrates at θ = 0 as r → 1⁻.
 
@@ -783,7 +783,7 @@
 
 **Remember:** Kernels with ∫Kₙ = 1, bounded L¹ norm, and vanishing tails outside \|t\| &lt; δ force Kₙ \* f → f uniformly.
 
-*True by definition.* Rank \#5850. MSC 40C10 (Integral methods for summability), 42A24. arXiv math.CA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#3212. MSC 40C10 (Integral methods for summability), 42A24. arXiv math.CA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A sequence of integrable periodic (or real-line) functions (Kₙ) is a summability kernel (approximate identity) if ∫ Kₙ = 1, supₙ ∫ \|Kₙ\| &lt; ∞, and ∫<sub>\|t\|≥δ</sub> \|Kₙ(t)\| dt → 0 for every δ &gt; 0.
 
@@ -801,7 +801,7 @@
 
 **Remember:** Constant diagonals A<sub>i,j</sub> = a<sub>i−j</sub> turn matrix action into convolution, so Fourier symbols give exact ℓ² norms.
 
-*Makes the theorem clean to state or prove.* Rank \#6488. MSC 40C05 (Matrix methods for summability), 47B35. arXiv math.CA, math.FA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#961. MSC 40C05 (Matrix methods for summability), 47B35. arXiv math.CA, math.FA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Toeplitz matrix is a matrix whose entries are constant along every descending diagonal, A<sub>i,j</sub> = a<sub>i−j</sub>, depending only on the index difference i − j.
 
@@ -819,7 +819,7 @@
 
 **Remember:** The signed binomial matrix sₙ = ∑ (−1)ᵏ C(n, k) aₖ satisfies T² = I, inverting difference transforms instantly.
 
-*True by definition.* Rank \#10328. MSC 40C05 (Matrix methods for summability), 05A10. arXiv math.CO, math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3222. MSC 40C05 (Matrix methods for summability), 05A10. arXiv math.CO, math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The binomial transform is the lower-triangular sequence transformation mapping (aₙ) to sₙ = ∑<sub>k=0</sub><sup>n</sup> (−1)ᵏ C(n, k) aₖ (equivalently computing its n-th forward differences with alternating signs).
 
@@ -837,7 +837,7 @@
 
 **Remember:** Half-period phase cancellation bounds \|f̂(ξ)\| by ½ ∫ \|f(x) − f(x + π/ξ)\| dx, forcing every L¹ transform into c₀.
 
-*Makes the theorem clean to state or prove.* Rank \#2980. MSC 40D20 (Summability and bounded fields of methods), 42A16. arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#864. MSC 40D20 (Summability and bounded fields of methods), 42A16. arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The Riemann–Lebesgue lemma concerns the Fourier or Laplace transform f̂(ξ) = ∫ f(x) e<sup>−ix·ξ</sup> dx of any integrable function f ∈ L¹(ℝⁿ) (or periodic f ∈ L¹(𝕋)).
 
@@ -855,7 +855,7 @@
 
 **Remember:** Dirichlet kernel L¹ norms grow like (4/π²) log n, so Banach–Steinhaus forces continuous divergent Fourier series.
 
-*Rules out counterexamples.* Rank \#4493. MSC 40D10 (Tauberian constants and oscillation limits in summability theory), 42A20. arXiv math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#2164. MSC 40D10 (Tauberian constants and oscillation limits in summability theory), 42A20. arXiv math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The n-th Lebesgue constant for trigonometric partial sums is the L¹ norm Lₙ = (1/2π) ∫<sub>−π</sub><sup>π</sup> \|Dₙ(x)\| dx of the Dirichlet kernel Dₙ(x) = sin((n + 1/2)x)/sin(x/2), which equals the operator norm of Sₙ on C(𝕋).
 
@@ -873,7 +873,7 @@
 
 **Remember:** If ∑ xₖ converges and 0 &lt; bₙ ↑ ∞, summation by parts forces the weighted average (1/bₙ) ∑<sub>k=1</sub><sup>n</sup> bₖ xₖ → 0.
 
-*Makes the theorem clean to state or prove.* Rank \#5913. MSC 40D20 (Summability and bounded fields of methods), 40A05, 60F15. arXiv math.CA, math.PR. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#2787. MSC 40D20 (Summability and bounded fields of methods), 40A05, 60F15. arXiv math.CA, math.PR. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Kronecker's lemma relates a convergent series ∑<sub>k=1</sub><sup>∞</sup> xₖ to the weighted partial sums (1/bₙ) ∑<sub>k=1</sub><sup>n</sup> bₖ xₖ for any positive nondecreasing sequence bₙ → ∞.
 
@@ -891,7 +891,7 @@
 
 **Remember:** Near a jump discontinuity, Fourier partial sums overshoot by (1/π)∫₀<sup>π</sup> (sin t/t) dt − 1/2 ≈ 9% for every N → ∞.
 
-*Rules out counterexamples.* Rank \#6567. MSC 40D10 (Tauberian constants and oscillation limits in summability theory), 42A20. arXiv math.CA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#2479. MSC 40D10 (Tauberian constants and oscillation limits in summability theory), 42A20. arXiv math.CA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The Gibbs phenomenon is the non-vanishing uniform overshoot of partial Fourier sums S<sub>N</sub> f(x) near a jump discontinuity, approaching the universal Wilbraham–Gibbs constant (1/π) Si(π) − 1/2 ≈ 0.08949 of the jump height.
 
@@ -909,7 +909,7 @@
 
 **Remember:** Monotone bounded factors (bₙ) have summable differences ∑\|bₙ₊₁ − bₙ\| &lt; ∞, so summation by parts preserves ∑ aₙ bₙ.
 
-*Makes the theorem clean to state or prove.* Rank \#6634. MSC 40D15 (Convergence factors and summability factors), 40A05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#2984. MSC 40D15 (Convergence factors and summability factors), 40A05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A sequence (bₙ) is a convergence factor for convergent series if ∑ aₙ bₙ converges whenever ∑ aₙ converges; Abel's test states that any bounded monotone sequence (more generally, any sequence of bounded variation) has this property.
 
@@ -927,7 +927,7 @@
 
 **Remember:** Inserting smooth exponential weights e<sup>−λₙx</sup> with λₙ ↑ ∞ gives regular linear Abelian means as x → 0⁺.
 
-*Makes the theorem clean to state or prove.* Rank \#8798. MSC 40D15 (Convergence factors and summability factors), 40G10. arXiv math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#1859. MSC 40D15 (Convergence factors and summability factors), 40G10. arXiv math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Given strictly increasing weights 0 ≤ λ₀ &lt; λ₁ &lt; ⋯ → ∞, the Abelian mean A\_λ of ∑ aₙ inserts exponential convergence factors f(x) = ∑ aₙ e<sup>−λₙ x</sup> and takes A\_λ(s) = lim<sub>x→0⁺</sub> f(x).
 
@@ -945,7 +945,7 @@
 
 **Remember:** Summing by parts twice writes ∑aₙrⁿ = ∑(n+1)rⁿ(1−r)²cₙ, expressing Abel sums as regular averages of Cesàro means.
 
-*True by definition.* Rank \#9604. MSC 40D25 (Inclusion and equivalence theorems in summability theory), 40G05, 40G10. arXiv math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#4089. MSC 40D25 (Inclusion and equivalence theorems in summability theory), 40G05, 40G10. arXiv math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Let cₙ be the mean of the partial sums s₀, …, sₙ. For 0 &lt; r &lt; 1, give cₙ the Abel weight (n + 1)rⁿ(1 − r)². These weights are positive and sum to one, and each fixed weight tends to zero as r → 1.
 
@@ -961,7 +961,7 @@
 
 **Remember:** A permutation p preserves every convergent series iff every prefix p(\[1, n\]) splits into at most K intervals.
 
-*Rules out counterexamples.* Rank \#9664. MSC 40D09 (Structure of summability fields), 40A05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#8971. MSC 40D09 (Structure of summability fields), 40A05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A permutation p : ℕ → ℕ is an Agnew permutation if there exists a constant K ∈ ℕ such that for every n ≥ 1, the image p(\[1, n\]) is a union of at most K disjoint intervals of integers.
 
@@ -979,7 +979,7 @@
 
 **Remember:** Stability S(a) = a₀ + S(tail) plus linearity force G = c + rG, fixing every geometric series to c/(1 − r).
 
-*True by definition.* Rank \#10943. MSC 40D05 (General theorems on summability), 40A25. arXiv math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7072. MSC 40D05 (General theorems on summability), 40A25. arXiv math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A summation method S is linear if it is a linear functional on a vector space of term sequences. It is stable if its domain contains each tail and S(a) = a₀ + S(tail of a) for every sequence a in it.
 
@@ -995,7 +995,7 @@
 
 **Remember:** Requiring A(s) = B(s) on c<sub>A</sub> ∩ c<sub>B</sub> defines consistency, making method strength a coherent partial order.
 
-*Rules out counterexamples.* Rank \#10992. MSC 40D09 (Structure of summability fields), 40D25. arXiv math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#8443. MSC 40D09 (Structure of summability fields), 40D25. arXiv math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Two summability methods A and B are consistent if A(s) = B(s) for every sequence s belonging to both summability fields c<sub>A</sub> and c<sub>B</sub>; B is stronger than A if c<sub>A</sub> ⊂ c<sub>B</sub> and they are consistent.
 
@@ -1013,7 +1013,7 @@
 
 **Remember:** Binomial weights Aₙ<sup>α</sup> from (1 − x)<sup>−α−1</sup> make (C, α) imply (C, β) consistently for every β &gt; α &gt; −1.
 
-*Makes the theorem clean to state or prove.* Rank \#12117. MSC 40D25 (Inclusion and equivalence theorems in summability theory), 40G05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#5528. MSC 40D25 (Inclusion and equivalence theorems in summability theory), 40G05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For α &gt; −1, define Aₙ<sup>α</sup> as the nth coefficient of (1 − x)<sup>−α−1</sup> ∑ aₖxᵏ and Eₙ<sup>α</sup> = C(n + α, n) as the nth coefficient of (1 − x)<sup>−α−1</sup>. A series ∑aₖ is (C, α)-summable to L if Aₙ<sup>α</sup> / Eₙ<sup>α</sup> → L.
 
@@ -1031,7 +1031,7 @@
 
 **Remember:** Setting r = 1 − 1/n bounds \|sₙ − ∑aₖrᵏ\| by the mean and tail of \|k aₖ\|, giving Tauber's inversion theorem.
 
-*Rules out counterexamples.* Rank \#10373. MSC 40E05 (Tauberian theorems). arXiv math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#5029. MSC 40E05 (Tauberian theorems). arXiv math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The Abel sum of ∑aₙ is the limit of ∑aₙrⁿ as r increases to one.
 
@@ -1049,7 +1049,7 @@
 
 **Remember:** Rewriting ‖x‖ₚ = sup<sub>‖y‖<sub>q</sub>=1</sub> \|∑ xₖ yₖ\| (1/p + 1/q = 1) makes Minkowski's triangle inequality immediate.
 
-*True by definition.* Rank \#2216. MSC 40F05 (Absolute and strong summability), 26D15, 46B45. arXiv math.CA, math.FA. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#883. MSC 40F05 (Absolute and strong summability), 26D15, 46B45. arXiv math.CA, math.FA. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** For 1 ≤ p ≤ ∞, the ℓᵖ norm of a sequence x = (xₖ) is ‖x‖ₚ = (∑ \|xₖ\|ᵖ)<sup>1/p</sup> (or sup \|xₖ\| for p = ∞), equivalently characterized by the Hölder dual supremum sup<sub>‖y‖<sub>q</sub>=1</sub> \|∑ xₖ yₖ\| with 1/p + 1/q = 1.
 
@@ -1067,7 +1067,7 @@
 
 **Remember:** Finite total variation V(g) &lt; ∞ splits g into two monotone pieces and makes bv the space of absolute sums.
 
-*True by definition.* Rank \#4028. MSC 40F05 (Absolute and strong summability), 26A45. arXiv math.CA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#509. MSC 40F05 (Absolute and strong summability), 26A45. arXiv math.CA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A function g on \[a, b\] has bounded variation if its total variation sup ∑ \|g(tₖ) − g(tₖ₋₁)\| over all partitions is finite; for a sequence (sₙ), the discrete bv norm \|s₀\| + ∑ \|sₙ − sₙ₋₁\| &lt; ∞ is exact absolute convergence of its increments.
 
@@ -1085,7 +1085,7 @@
 
 **Remember:** Realizing 1/(r − s) as Fourier modes of the sawtooth i(π − t) bounds \|∑<sub>r≠s</sub> uᵣ ūₛ/(r − s)\| ≤ π ‖u‖₂² sharply.
 
-*Makes the theorem clean to state or prove.* Rank \#5211. MSC 40F05 (Absolute and strong summability), 26D15, 47B37. arXiv math.CA, math.FA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#3669. MSC 40F05 (Absolute and strong summability), 26D15, 47B37. arXiv math.CA, math.FA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Hilbert's inequality bounds the bilinear singular-kernel sum ∑<sub>r≠s</sub> uᵣ ūₛ/(r − s) (and the positive Hilbert matrix form ∑ uᵣ vₛ/(r + s)) in terms of ℓ² norms.
 
@@ -1103,7 +1103,7 @@
 
 **Remember:** Applying AM–GM to k·aₖ and telescoping ∑ 1/(n(n+1)) bounds ∑ (a₁⋯aₙ)<sup>1/n</sup> ≤ e ∑ aₙ with sharp constant e.
 
-*Makes the theorem clean to state or prove.* Rank \#6696. MSC 40F05 (Absolute and strong summability), 26D15. arXiv math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#4821. MSC 40F05 (Absolute and strong summability), 26D15. arXiv math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Carleman's inequality bounds the sum of the geometric means (a₁ a₂ ⋯ aₙ)<sup>1/n</sup> of a nonnegative sequence by e times its ℓ¹ sum ∑ aₙ.
 
@@ -1121,7 +1121,7 @@
 
 **Remember:** Strong Cesàro (1/n)∑\|sₖ − L\| → 0 implies (C, 1) and equals statistical convergence for bounded sequences.
 
-*Makes the theorem clean to state or prove.* Rank \#12771. MSC 40F05 (Absolute and strong summability), 40G15, 40A35. arXiv math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#8484. MSC 40F05 (Absolute and strong summability), 40G15, 40A35. arXiv math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A sequence (sₖ) is strongly Cesàro summable (or \[C, 1\]-summable) to L if the averages of its absolute errors satisfy (1/n) ∑<sub>k=1</sub><sup>n</sup> \|sₖ − L\| → 0 as n → ∞.
 
@@ -1139,7 +1139,7 @@
 
 **Remember:** Averaging Fourier partial sums replaces the oscillating Dirichlet kernel with the nonnegative Fejér kernel.
 
-*Makes the theorem clean to state or prove.* Rank \#1454. MSC 40G05 (Cesàro, Euler, Nörlund and Hausdorff methods), 42A24, 26D05. arXiv math.CA, math.NA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#1141. MSC 40G05 (Cesàro, Euler, Nörlund and Hausdorff methods), 42A24, 26D05. arXiv math.CA, math.NA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The nth Cesàro mean σₙ of a series is the average (s₀ + ⋯ + sₙ)/(n + 1) of its first n + 1 partial sums.
 
@@ -1157,7 +1157,7 @@
 
 **Remember:** Summing by parts turns ∑aₙrⁿ into ∑(1 − r)rⁿsₙ, a positive unit-sum average whose fixed weights vanish as r → 1⁻.
 
-*Makes the theorem clean to state or prove.* Rank \#3054. MSC 40G10 (Abel, Borel and power series methods). arXiv math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#2289. MSC 40G10 (Abel, Borel and power series methods). arXiv math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A series ∑aₙ has Abel sum L if ∑aₙrⁿ converges for 0 &lt; r &lt; 1 and tends to L as r increases to one.
 
@@ -1173,7 +1173,7 @@
 
 **Remember:** Euler summation rewrites ∑(−1)ⁿaₙ as ∑(−1)ⁿ(Δⁿa)₀/2ⁿ⁺¹, collapsing degree-d polynomials to d + 1 terms.
 
-*True by definition.* Rank \#12792. MSC 40G05 (Cesàro, Euler, Nörlund and Hausdorff methods). arXiv math.CA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#6951. MSC 40G05 (Cesàro, Euler, Nörlund and Hausdorff methods). arXiv math.CA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Euler sum of ∑(−1)ⁿaₙ is ∑(−1)ⁿ(Δⁿa)₀/2ⁿ⁺¹. Here Δ is the forward difference (Δa)ₖ = aₖ₊₁ − aₖ, and Δⁿ applies it n times.
 
@@ -1189,7 +1189,7 @@
 
 **Remember:** Orthogonality kills cross-terms so ‖∑<sub>k=m</sub><sup>n</sup> cₖ eₖ‖² = ∑ \|cₖ\|², reducing Hilbert-space convergence to ℓ².
 
-*True by definition.* Rank \#1726. MSC 40J05 (Summability in abstract structures), 46C05, 42C15. arXiv math.FA, math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#113. MSC 40J05 (Summability in abstract structures), 46C05, 42C15. arXiv math.FA, math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In a Hilbert space H with orthonormal basis (e\_α), Parseval's identity equates the squared norm ‖x‖² with the unordered ℓ² sum ∑\_α \|⟨x, e\_α⟩\|² of squared Fourier coefficients.
 
@@ -1207,7 +1207,7 @@
 
 **Remember:** Functionals f with ∑\|f(vₙ)\| &lt; ∞ cut out the exact affine subspace v + M of all rearrangement sums in ℝⁿ.
 
-*Makes the theorem clean to state or prove.* Rank \#5280. MSC 40J05 (Summability in abstract structures), 40A05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#5096. MSC 40J05 (Summability in abstract structures), 40A05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** For a series ∑ vₙ in ℝⁿ, let Γ be the subspace of linear functionals f ∈ (ℝⁿ)\* along which ∑ \|f(vₙ)\| &lt; ∞ converges absolutely; its annihilator M = Γ<sup>⊥</sup> is the set of directions of conditional oscillation.
 
@@ -1225,7 +1225,7 @@
 
 **Remember:** Unordered Cauchy bounds outside a finite set F pass directly to every subseries in a Banach space.
 
-*True by definition.* Rank \#11037. MSC 40J05 (Summability in abstract structures), 40A05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#7548. MSC 40J05 (Summability in abstract structures), 40A05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A series ∑xₙ in a normed space is unconditionally convergent if it converges under every rearrangement. It satisfies the unordered Cauchy condition if, for each ε &gt; 0, some finite index set F has this property. Every finite sum of terms with indices outside F has norm below ε.
 
@@ -1241,7 +1241,7 @@
 
 **Remember:** One finite bound M on all finite sums ∑\|xᵢ\| allows at most M/ε terms with \|xᵢ\| ≥ ε, forcing countable support.
 
-*True by definition.* Rank \#13070. MSC 40J05 (Summability in abstract structures), 40A05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#9570. MSC 40J05 (Summability in abstract structures), 40A05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A family (xᵢ) of real numbers is absolutely summable if the sums of \|xᵢ\| over finite sets of indices have a common upper bound M.
 
@@ -1257,7 +1257,7 @@
 
 **Remember:** A complete Reinhardt domain is invariant under coordinate rotations, making log-modulus convergence regions convex.
 
-*Makes the theorem clean to state or prove.* Rank \#7547. MSC 40B05 (Multiple sequences and series), 32A05, 32D05. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#4098. MSC 40B05 (Multiple sequences and series), 32A05, 32D05. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A domain D ⊂ ℂⁿ centered at a is a complete Reinhardt domain if whenever z⁰ ∈ D, the entire closed polydisk {z : \|z\_ν − a\_ν\| ≤ \|z\_ν⁰ − a\_ν\| for all ν} also lies in D.
 
@@ -1275,7 +1275,7 @@
 
 **Remember:** Splitting 1/r into a Gaussian-damped real sum plus a Poisson Fourier sum makes 3D lattice sums converge rapidly.
 
-*Makes the theorem clean to state or prove.* Rank \#8178. MSC 40B05 (Multiple sequences and series), 42B05, 82D25. arXiv math.CA, math-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#6319. MSC 40B05 (Multiple sequences and series), 42B05, 82D25. arXiv math.CA, math-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Ewald summation decomposes a conditionally convergent periodic lattice sum into a short-range real-space sum damped by erfc(α\|r\|) and a smooth long-range sum transformed into reciprocal space via Poisson summation.
 
@@ -1293,7 +1293,7 @@
 
 **Remember:** Summing over strictly ordered tuples n₁ &gt; ⋯ &gt; nₖ &gt; 0 gives multiple zeta series a linear product algebra.
 
-*Makes the theorem clean to state or prove.* Rank \#9009. MSC 40B05 (Multiple sequences and series), 11M32. arXiv math.NT, math.CA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#5229. MSC 40B05 (Multiple sequences and series), 11M32. arXiv math.NT, math.CA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For complex exponents s₁,…,sₖ with Re(s₁ + ⋯ + sᵢ) &gt; i for every i, the multiple zeta function is the nested multiple series ζ(s₁,…,sₖ) = ∑<sub>n₁ &gt; n₂ &gt; ⋯ &gt; nₖ &gt; 0</sub> n₁<sup>−s₁</sup>⋯nₖ<sup>−sₖ</sup>.
 
@@ -1311,7 +1311,7 @@
 
 **Remember:** Spherical weights (1 − \|k\|²/R²)\_+<sup>δ</sup> preserve rotation symmetry and make kernels L¹-integrable above (n−1)/2.
 
-*Makes the theorem clean to state or prove.* Rank \#9888. MSC 40B05 (Multiple sequences and series), 42B08. arXiv math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#11498. MSC 40B05 (Multiple sequences and series), 42B08. arXiv math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a periodic function f on 𝕋ⁿ with Fourier coefficients f̂(k) (k ∈ ℤⁿ), the Bochner–Riesz mean of order δ &gt; 0 is B<sub>R</sub><sup>δ</sup> f(θ) = ∑<sub>\|k\|≤R</sub> (1 − \|k\|²/R²)\_+<sup>δ</sup> f̂(k) e<sup>2πi k·θ</sup>.
 
@@ -1329,7 +1329,7 @@
 
 **Remember:** Intersecting half-planes cut perpendicular to rays to each singularity gives the exact Borel summability domain.
 
-*Makes the theorem clean to state or prove.* Rank \#9082. MSC 40C15 (Function-theoretic methods (including power series methods and semicontinuous methods) for summability), 40G10, 30B40. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#9018. MSC 40C15 (Function-theoretic methods (including power series methods and semicontinuous methods) for summability), 40G10, 30B40. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a power series A(z) with singularities S<sub>A</sub> on its Mittag-Leffler star, the Borel polygon Π<sub>A</sub> is the closure of the intersection over all P ∈ S<sub>A</sub> of the half-planes bounded by the perpendicular to segment OP through P containing 0.
 
@@ -1347,7 +1347,7 @@
 
 **Remember:** Taking the constant C in the Euler–Maclaurin expansion of ∑ f(k) strips off diverging integrals canonically.
 
-*True by definition.* Rank \#9949. MSC 40C15 (Function-theoretic methods (including power series methods and semicontinuous methods) for summability), 40G99. arXiv math.CA, math.NT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#8549. MSC 40C15 (Function-theoretic methods (including power series methods and semicontinuous methods) for summability), 40G99. arXiv math.CA, math.NT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Ramanujan sum of a series ∑<sub>k=1</sub><sup>∞</sup> f(k) is the unique constant C in the Euler–Maclaurin asymptotic relation ∑<sub>k=1</sub><sup>x</sup> f(k) = C + ∫₁<sup>x</sup> f(t) dt + (1/2)f(x) + ∑<sub>k=1</sub><sup>∞</sup> (B<sub>2k</sub>/(2k)!) f<sup>(2k−1)</sup>(x).
 
@@ -1365,7 +1365,7 @@
 
 **Remember:** Dividing aₙ by moments μₙ = ∫xⁿ dμ and integrating ∫(∑aₙxⁿ/μₙ) dμ sums divergent series in one framework.
 
-*True by definition.* Rank \#13337. MSC 40C15 (Function-theoretic methods (including power series methods and semicontinuous methods) for summability), 40G10. arXiv math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#9652. MSC 40C15 (Function-theoretic methods (including power series methods and semicontinuous methods) for summability), 40G10. arXiv math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Given a measure dμ on ℝ with finite nonzero moments μₙ = ∫ xⁿ dμ, the moment sum of ∑aₙ is ∫ (∑ aₙxⁿ/μₙ) dμ whenever the transformed series (or its analytic continuation) is μ-integrable.
 
@@ -1383,7 +1383,7 @@
 
 **Remember:** Euler disks (E, q) expand with q ≥ 0 up to Borel's half-plane, sitting strictly inside Borel yet missing Abel.
 
-*Makes the theorem clean to state or prove.* Rank \#11231. MSC 40D25 (Inclusion and equivalence theorems in summability theory), 40G05, 40G10. arXiv math.CA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#9991. MSC 40D25 (Inclusion and equivalence theorems in summability theory), 40G05, 40G10. arXiv math.CA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For q ≥ 0, the generalized Euler method (E, q) transforms partial sums by binomial weights (q + 1)<sup>−n</sup> ∑<sub>k=0</sub><sup>n</sup> C(n, k) q<sup>n−k</sup> sₖ, analytically continuing power series across the disk with diameter (−1/q + 1, 1).
 
@@ -1401,7 +1401,7 @@
 
 **Remember:** Integration by parts links weak Borel to integral Borel up to the single boundary tail e<sup>−t</sup> B<sub>A</sub>(tz).
 
-*Rules out counterexamples.* Rank \#11275. MSC 40D25 (Inclusion and equivalence theorems in summability theory), 40G10. arXiv math.CA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#7497. MSC 40D25 (Inclusion and equivalence theorems in summability theory), 40G10. arXiv math.CA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Weak Borel summation (wB) takes lim<sub>t→∞</sub> e<sup>−t</sup> ∑ sₙ tⁿ/n!, while integral Borel summation (B) evaluates ∫₀<sup>∞</sup> e<sup>−t</sup> B<sub>A</sub>(t) dt where B<sub>A</sub>(t) = ∑ aₙ tⁿ/n! is the Borel transform.
 
@@ -1419,7 +1419,7 @@
 
 **Remember:** Weighting aₙ by (n/x)⌊x/n⌋ sandwiches Ingham summability strictly between (C, −δ) and (C, δ) for every δ &gt; 0.
 
-*Makes the theorem clean to state or prove.* Rank \#11565. MSC 40D25 (Inclusion and equivalence theorems in summability theory), 40G05, 11N05. arXiv math.CA, math.NT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#10422. MSC 40D25 (Inclusion and equivalence theorems in summability theory), 40G05, 11N05. arXiv math.CA, math.NT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A series ∑<sub>n=1</sub><sup>∞</sup> aₙ is Ingham summable to s if lim<sub>x→∞</sub> ∑<sub>1≤n≤x</sub> aₙ (n/x) ⌊x/n⌋ = s.
 
@@ -1437,7 +1437,7 @@
 
 **Remember:** Iterating the Cesàro operator M gives Hölder means (H, k) = Mᵏ, matching (C, k) at every integer order.
 
-*True by definition.* Rank \#12951. MSC 40D25 (Inclusion and equivalence theorems in summability theory), 40G05. arXiv math.CA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#11361. MSC 40D25 (Inclusion and equivalence theorems in summability theory), 40G05. arXiv math.CA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Let M be the Cesàro averaging operator (Ms)ₙ = (s₁ + ⋯ + sₙ)/n on partial sums sₙ. The kth Hölder mean is Hₙᵏ = (Mᵏs)ₙ, and a series is (H, k)-summable to L if Hₙᵏ → L.
 
@@ -1455,7 +1455,7 @@
 
 **Remember:** If f̂(ξ) ≠ 0 everywhere, translates of f span L¹(ℝ), so f \* g → c∫f forces h \* g → c∫h for every h ∈ L¹.
 
-*Makes the theorem clean to state or prove.* Rank \#1919. MSC 40E05 (Tauberian theorems), 42A38, 43A45. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#2051. MSC 40E05 (Tauberian theorems), 42A38, 43A45. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A kernel f ∈ L¹(ℝ) satisfies Wiener's Tauberian condition if its Fourier transform f̂(ξ) = ∫<sub>−∞</sub><sup>∞</sup> f(x)e<sup>−iξx</sup> dx never vanishes for any real ξ.
 
@@ -1473,7 +1473,7 @@
 
 **Remember:** Positivity aₙ ≥ 0 lets polynomials sandwich a step cutoff, inverting ∑aₙe<sup>−ny</sup> \~ 1/y to ∑<sub>k≤n</sub> aₖ \~ n.
 
-*Rules out counterexamples.* Rank \#2749. MSC 40E05 (Tauberian theorems), 40G10, 44A10. arXiv math.CA. Level 3: graduate. Mechanism: Test Against Probes.
+*Rules out counterexamples.* Rank \#4177. MSC 40E05 (Tauberian theorems), 40G10, 44A10. arXiv math.CA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A series ∑aₙ satisfies the one-sided positivity (or Hardy–Littlewood) Tauberian condition if aₙ ≥ 0 (or, for convergence to L, n aₙ ≥ −C for a constant C).
 
@@ -1492,7 +1492,7 @@
 
 **Remember:** Relaxing Tauber's o(1/n) to scale-invariant O(1/n) still inverts Abel sums via polynomial approximation.
 
-*Rules out counterexamples.* Rank \#3272. MSC 40E05 (Tauberian theorems), 40G10. arXiv math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#6465. MSC 40E05 (Tauberian theorems), 40G10. arXiv math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A series ∑ aₙ satisfies Littlewood's O-Tauberian condition if n\|aₙ\| ≤ C for some constant C (or Hardy–Littlewood's one-sided condition n aₙ ≥ −C).
 
@@ -1511,7 +1511,7 @@
 
 **Remember:** If F(s) − A/(s − 1) extends continuously to Re(s) ≥ 1 for aₙ ≥ 0, then the partial sums satisfy ∑<sub>n≤x</sub> aₙ \~ Ax.
 
-*Makes the theorem clean to state or prove.* Rank \#4740. MSC 40E05 (Tauberian theorems), 11M45. arXiv math.NT, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#5762. MSC 40E05 (Tauberian theorems), 11M45. arXiv math.NT, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A Dirichlet series F(s) = ∑<sub>n=1</sub><sup>∞</sup> aₙn<sup>−s</sup> with aₙ ≥ 0 satisfies the Ikehara boundary condition if F(s) converges for Re(s) &gt; 1 and F(s) − A/(s − 1) extends continuously to the closed half-plane Re(s) ≥ 1.
 
@@ -1529,7 +1529,7 @@
 
 **Remember:** Mellin inversion writes ∑<sub>n≤x</sub> aₙ = (1/2πi) ∫ g(z) xᶻ dz/z, turning vertical growth into remainder bounds.
 
-*Makes the theorem clean to state or prove.* Rank \#4812. MSC 40E10 (Growth estimates), 11M41, 44A10. arXiv math.NT, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#4566. MSC 40E10 (Growth estimates), 11M41, 44A10. arXiv math.NT, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Perron's formula expresses the summatory function A(x) = ∑′<sub>n≤x</sub> aₙ of a Dirichlet series g(s) = ∑ aₙ n<sup>−s</sup> (converging for Re(s) &gt; σ) as the vertical Mellin-inversion integral (1/2πi) ∫<sub>c−i∞</sub><sup>c+i∞</sup> g(z) xᶻ z<sup>−1</sup> dz for c &gt; max(0, σ).
 
@@ -1547,7 +1547,7 @@
 
 **Remember:** If \|f(z)\| &lt; \|bₙ z\|ⁿ on a right half-disk and ∑ 1/bₙ = ∞, no flat function survives and resummation is unique.
 
-*Rules out counterexamples.* Rank \#6167. MSC 40E10 (Growth estimates), 30E15, 40G10. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#4401. MSC 40E10 (Growth estimates), 30E15, 40G10. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A sequence of growth bounds (bₙ) satisfies Carleman's quasi-analyticity condition if ∑<sub>n=0</sub><sup>∞</sup> 1/bₙ = ∞.
 
@@ -1565,7 +1565,7 @@
 
 **Remember:** Defining σ<sub>c</sub> = inf{σ : ∑ aₙ e<sup>−λₙ s</sup> converges for Re(s) &gt; σ} fixes the exact half-plane from partial sums.
 
-*True by definition.* Rank \#7610. MSC 40E10 (Growth estimates), 30B50. arXiv math.CA, math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5013. MSC 40E10 (Growth estimates), 30B50. arXiv math.CA, math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a general Dirichlet series ∑<sub>n=1</sub><sup>∞</sup> aₙ e<sup>−λₙ s</sup> (0 ≤ λ₁ &lt; λ₂ &lt; ⋯ → ∞), the abscissa of convergence is σ<sub>c</sub> = inf{σ ∈ ℝ : the series converges for all Re(s) &gt; σ}, equal to lim sup (log\|∑<sub>k≤n</sub> aₖ\|)/λₙ when σ<sub>c</sub> &gt; 0.
 
@@ -1583,7 +1583,7 @@
 
 **Remember:** Regular variation f(ax)/f(x) → a<sup>ρ</sup> gives exact scale symmetry that inverts cleanly through Laplace transforms.
 
-*Makes the theorem clean to state or prove.* Rank \#8238. MSC 40E05 (Tauberian theorems), 26A12. arXiv math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#8336. MSC 40E05 (Tauberian theorems), 26A12. arXiv math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A positive measurable function f on (0, ∞) is regularly varying of index ρ ∈ ℝ if f(ax)/f(x) → a<sup>ρ</sup> as x → ∞ for every a &gt; 0; when ρ = 0 it is slowly varying.
 
@@ -1601,7 +1601,7 @@
 
 **Remember:** Poisson weights e<sup>−t</sup>tᵏ/k! span width √t around t, so aₖ = O(k<sup>−1/2</sup>) inverts weak Borel sums to convergence.
 
-*Rules out counterexamples.* Rank \#8313. MSC 40E05 (Tauberian theorems), 40G10. arXiv math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#10615. MSC 40E05 (Tauberian theorems), 40G10. arXiv math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A series ∑ aₖ satisfies the Borel–Tauberian condition if its terms decay at the central-limit scale aₖ = O(k<sup>−1/2</sup>).
 
@@ -1619,7 +1619,7 @@
 
 **Remember:** Gevrey-1 bounds C<sup>n+1</sup>n!\|z\|ⁿ on \|arg z\| &lt; π/2 + ε force Borel inversion; exp(−1/z) proves π/2 is sharp.
 
-*Rules out counterexamples.* Rank \#8388. MSC 40E20 (Tauberian constants), 40E10, 40G10. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#10232. MSC 40E20 (Tauberian constants), 40E10, 40G10. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A function f satisfies Watson's Gevrey-1 sector condition if it is holomorphic in \|z\| &lt; R, \|arg z\| &lt; π/2 + ε with asymptotic remainder \|f(z) − ∑<sub>k=0</sub><sup>n−1</sup> aₖ zᵏ\| ≤ C<sup>n+1</sup> n! \|z\|ⁿ.
 
@@ -1638,7 +1638,7 @@
 
 **Remember:** Zero-density gaps lim sup k/nₖ = 0 still block analytic continuation across every boundary arc (Fabry).
 
-*Rules out counterexamples.* Rank \#9149. MSC 40E15 (Lacunary inversion theorems), 30B10, 30B30. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#9983. MSC 40E15 (Lacunary inversion theorems), 30B10, 30B30. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A power series ∑<sub>k=0</sub><sup>∞</sup> aₖ z<sup>nₖ</sup> satisfies the Fabry gap condition if its increasing integer exponents have upper density D = lim sup<sub>k→∞</sub> k/nₖ = 0 (equivalently nₖ/k → ∞).
 
@@ -1656,7 +1656,7 @@
 
 **Remember:** Forbidding duplicate sums aᵢ + aⱼ makes frequencies algebraically independent, driving Fourier L<sup>∞</sup> bounds into ℓ¹.
 
-*Rules out counterexamples.* Rank \#10005. MSC 40E15 (Lacunary inversion theorems), 43A46, 11B34. arXiv math.CA, math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#8912. MSC 40E15 (Lacunary inversion theorems), 43A46, 11B34. arXiv math.CA, math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Sidon sequence (or additive Sidon set) A = {a₀ &lt; a₁ &lt; ⋯} ⊂ ℕ has all pairwise sums aᵢ + aⱼ (i ≤ j) distinct; in harmonic analysis, a Sidon set E ⊂ ℤ is a spectrum where every continuous E-spectral function has ∑ \|f̂(n)\| &lt; ∞.
 
@@ -1674,7 +1674,7 @@
 
 **Remember:** Bounded n\|aₙ\| ≤ C caps Abel oscillation by T·C, while any unbounded multiplier \|cₙ\|/n allows divergent Abel sums.
 
-*Rules out counterexamples.* Rank \#10067. MSC 40E20 (Tauberian constants), 40E05. arXiv math.CA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#12211. MSC 40E20 (Tauberian constants), 40E05. arXiv math.CA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The sharp Tauberian scale for Abel summation is \|aₙ\| ≤ C/n: the worst-case oscillation ratio lim sup \|sₙ − A(e<sup>−α/n</sup>)\| / lim sup \|n aₙ\| is governed by a finite universal Tauberian constant T(α), whereas any factor cₙ → ∞ loses finite oscillation control.
 
@@ -1693,7 +1693,7 @@
 
 **Remember:** Hadamard gaps λ<sub>k+1</sub>/λₖ ≥ q &gt; 1 separate scales so Abel sums invert to ordinary convergence with no term bound.
 
-*Rules out counterexamples.* Rank \#12229. MSC 40E15 (Lacunary inversion theorems), 30B10. arXiv math.CA, math.CV. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#9872. MSC 40E15 (Lacunary inversion theorems), 30B10. arXiv math.CA, math.CV. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A sequence of exponents (λₖ) satisfies the Hadamard lacunary gap condition if λ<sub>k+1</sub>/λₖ ≥ q &gt; 1 for all k; a series ∑ cₖ z<sup>λₖ</sup> with such exponents is a lacunary series.
 
@@ -1712,7 +1712,7 @@
 
 **Remember:** Norming A(𝕋) by ∑\|f̂(n)\| makes it a Banach algebra whose maximal ideals are points, so f ≠ 0 gives 1/f ∈ A(𝕋).
 
-*Makes the theorem clean to state or prove.* Rank \#3332. MSC 40F05 (Absolute and strong summability), 42A16, 46J10. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#2880. MSC 40F05 (Absolute and strong summability), 42A16, 46J10. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Wiener algebra A(𝕋) is the space of periodic functions f with absolutely convergent Fourier series ‖f‖<sub>A</sub> = ∑<sub>n∈ℤ</sub> \|f̂(n)\| &lt; ∞, forming a commutative unital Banach algebra under pointwise multiplication.
 
@@ -1731,7 +1731,7 @@
 
 **Remember:** Integration by parts bounds \|(1/N)∑ f(xₙ) − ∫ f\| ≤ V<sub>HK</sub>(f) D<sub>N</sub>\*, separating uniformity from variation.
 
-*Makes the theorem clean to state or prove.* Rank \#6227. MSC 40F05 (Absolute and strong summability), 11K38, 65D30. arXiv math.CA, math.NT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#6760. MSC 40F05 (Absolute and strong summability), 11K38, 65D30. arXiv math.CA, math.NT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The star discrepancy D<sub>N</sub>\* of points x₁,…,x<sub>N</sub> ∈ \[0, 1\]ᵈ is the supremum over anchored boxes \[0, u) of \|(1/N)\#{n : xₙ ∈ \[0, u)} − vol(\[0, u))\|, paired with the Hardy–Krause bounded variation V<sub>HK</sub>(f).
 
@@ -1749,7 +1749,7 @@
 
 **Remember:** Averaging \|μ̂(n)\|² over \|n\| ≤ N kills continuous parts and converges to ∑ \|μ({zⱼ})\|², isolating point masses.
 
-*Makes the theorem clean to state or prove.* Rank \#6945. MSC 40F05 (Absolute and strong summability), 42A38, 28A33. arXiv math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#5228. MSC 40F05 (Absolute and strong summability), 42A38, 28A33. arXiv math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a finite complex Borel measure μ on 𝕋 with Fourier–Stieltjes coefficients μ̂(n) = ∫ z<sup>−n</sup> dμ(z), Wiener's lemma evaluates the strong quadratic Cesàro limit lim<sub>N→∞</sub> (1/(2N+1)) ∑<sub>n=−N</sub><sup>N</sup> \|μ̂(n)\|².
 
@@ -1767,7 +1767,7 @@
 
 **Remember:** The Luxemburg gauge inf{λ &gt; 0 : ∑ Φ(\|xₙ\|/λ) ≤ 1} turns any convex growth function Φ into a Banach space.
 
-*Makes the theorem clean to state or prove.* Rank \#7684. MSC 40F05 (Absolute and strong summability), 46A45, 46E30. arXiv math.FA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#7198. MSC 40F05 (Absolute and strong summability), 46A45, 46E30. arXiv math.FA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Given an increasing convex Orlicz function Φ with Φ(0) = 0, the Orlicz sequence space ℓ\_Φ consists of sequences x with ∑ Φ(\|xₙ\|/λ) &lt; ∞ for some λ &gt; 0, normed by the Luxemburg gauge inf{λ &gt; 0 : ∑ Φ(\|xₙ\|/λ) ≤ 1}.
 
@@ -1785,7 +1785,7 @@
 
 **Remember:** \|A\|-summability means f(r) = ∑aₙrⁿ has finite variation ∫₀¹ \|f′(r)\| dr &lt; ∞, linking absolute and Abel sums.
 
-*True by definition.* Rank \#13247. MSC 40F05 (Absolute and strong summability), 40G10. arXiv math.CA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#11209. MSC 40F05 (Absolute and strong summability), 40G10. arXiv math.CA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A series ∑aₙ is absolutely Abel summable, or \|A\|-summable, if f(r) = ∑<sub>n=0</sub><sup>∞</sup> aₙrⁿ converges for 0 ≤ r &lt; 1 and has finite total variation on \[0, 1), meaning ∫₀¹ \|f′(r)\| dr &lt; ∞.
 
@@ -1803,7 +1803,7 @@
 
 **Remember:** Dividing by n! and taking the Laplace integral ∫₀<sup>∞</sup> e<sup>−t/x</sup>B(t) dt converts x²y′ + y = x into (1 + t)B = 1.
 
-*True by definition.* Rank \#3401. MSC 40G10 (Abel, Borel and power series methods), 34M30, 44A10. arXiv math.CA, math.NA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#1119. MSC 40G10 (Abel, Borel and power series methods), 34M30, 44A10. arXiv math.CA, math.NA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Let ∑ aₙxⁿ⁺¹ (n ≥ 0) be a formal power series. Its Borel transform is B(t) = ∑ aₙtⁿ/n!. Suppose that B converges near 0, continues analytically along the positive real axis, and grows at most exponentially there. The Borel sum is then the Laplace integral f(x) = ∫₀<sup>∞</sup> exp(−t/x)B(t) dt for small x &gt; 0. The integral puts each n! back, because ∫₀<sup>∞</sup> exp(−t/x)tⁿ dt = n!·xⁿ⁺¹.
 
@@ -1822,7 +1822,7 @@
 
 **Remember:** Analytically continuing ∑aₙn<sup>−s</sup> to s = 0 assigns canonical values even where stable linear methods fail.
 
-*Makes the theorem clean to state or prove.* Rank \#10574. MSC 40G10 (Abel, Borel and power series methods), 11M06. arXiv math.CA, math.NT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#6659. MSC 40G10 (Abel, Borel and power series methods), 11M06. arXiv math.CA, math.NT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Given a sequence (aₙ) whose Dirichlet series D(s) = ∑<sub>n=1</sub><sup>∞</sup> aₙn<sup>−s</sup> converges for Re(s) large and continues meromorphically to s = 0, its zeta-regularized sum is the value D(0) (or ζ<sub>A</sub>(−1) for spectral sums ∑λₙ).
 
@@ -1840,7 +1840,7 @@
 
 **Remember:** Lambert weights n xⁿ log(1/x)/(1 − xⁿ) collapse Möbius sums to x and feed straight into Tauberian PNT proofs.
 
-*Makes the theorem clean to state or prove.* Rank \#11614. MSC 40G10 (Abel, Borel and power series methods), 40E05. arXiv math.NT, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#11578. MSC 40G10 (Abel, Borel and power series methods), 40E05. arXiv math.NT, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** With Lambert kernel L(t) = t log(1/t)/(1 − t) for 0 &lt; t &lt; 1, a series ∑aₙ is Lambert summable to A if ∑<sub>n=1</sub><sup>∞</sup> aₙ L(xⁿ) → A as x → 1⁻.
 
@@ -1858,7 +1858,7 @@
 
 **Remember:** Conjugating diagonal moments μ by the involution Δ gives H(μ) = ΔμΔ, making all Hausdorff methods commute.
 
-*True by definition.* Rank \#12259. MSC 40G05 (Cesàro, Euler, Nörlund and Hausdorff methods), 44A60. arXiv math.CA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#10884. MSC 40G05 (Cesàro, Euler, Nörlund and Hausdorff methods), 44A60. arXiv math.CA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let Δ be the involutive lower-triangular matrix Δ<sub>nk</sub> = (−1)ᵏ C(n, k). Given a sequence μ = (μₙ), the Hausdorff matrix H(μ) = Δ diag(μ) Δ transforms s into tₙ = ∑<sub>k=0</sub><sup>n</sup> C(n, k) (Δ<sup>n−k</sup>μ)ₖ sₖ.
 
@@ -1876,7 +1876,7 @@
 
 **Remember:** Weighting terms by (1 − λₙ/λ)<sup>δ</sup> smooths sharp cutoffs into Mellin integrals that sum general Dirichlet series.
 
-*Makes the theorem clean to state or prove.* Rank \#12678. MSC 40G05 (Cesàro, Euler, Nörlund and Hausdorff methods), 11M41. arXiv math.CA, math.NT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#6696. MSC 40G05 (Cesàro, Euler, Nörlund and Hausdorff methods), 11M41. arXiv math.CA, math.NT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Given increasing frequencies 0 ≤ λ₀ &lt; λ₁ &lt; ⋯ → ∞ and order δ &gt; 0, the Riesz typical mean of ∑aₙ is R\_δ(λ) = ∑<sub>λₙ ≤ λ</sub> (1 − λₙ/λ)<sup>δ</sup> aₙ. The series is (R, λ, δ)-summable to L if R\_δ(λ) → L as λ → ∞.
 
@@ -1894,7 +1894,7 @@
 
 **Remember:** Dividing by Γ(1 + αk) makes ∑aₖzᵏ/Γ(1 + αk) entire and converge as α → 0 across the Mittag-Leffler star.
 
-*Makes the theorem clean to state or prove.* Rank \#13190. MSC 40G10 (Abel, Borel and power series methods), 30B40. arXiv math.CA, math.CV. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#11893. MSC 40G10 (Abel, Borel and power series methods), 30B40. arXiv math.CA, math.CV. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a power series ∑aₖzᵏ with positive radius of convergence, the Mittag-Leffler transform is B\_α(z) = ∑ aₖzᵏ/Γ(1 + αk) for α &gt; 0, and the Mittag-Leffler sum is lim<sub>α→0⁺</sub> B\_α(z).
 
@@ -1912,7 +1912,7 @@
 
 **Remember:** Reversing positive weights p₀, …, pₙ in (pₙs₀ + ⋯ + p₀sₙ)/Pₙ preserves all limits iff pₙ/Pₙ → 0.
 
-*Rules out counterexamples.* Rank \#13263. MSC 40G05 (Cesàro, Euler, Nörlund and Hausdorff methods). arXiv math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#11510. MSC 40G05 (Cesàro, Euler, Nörlund and Hausdorff methods). arXiv math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Take positive weights p₀, p₁, … with totals Pₙ = p₀ + ⋯ + pₙ. The nth Nørlund mean of a sequence s₀, s₁, … is (pₙs₀ + pₙ₋₁s₁ + ⋯ + p₀sₙ)/Pₙ. The oldest term s₀ gets the share pₙ/Pₙ.
 
@@ -1930,7 +1930,7 @@
 
 **Remember:** Weak Borel summation averages partial sums with Poisson weights e<sup>−t</sup>tⁿ/n!, which sum to 1 and vanish termwise.
 
-*True by definition.* Rank \#13402. MSC 40G10 (Abel, Borel and power series methods). arXiv math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#9718. MSC 40G10 (Abel, Borel and power series methods). arXiv math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Weak Borel summation averages the partial sums sₙ with Poisson weights exp(−t)tⁿ/n!, which are nonnegative and sum to one, then lets t tend to infinity. Each fixed weight tends to zero as t grows.
 
@@ -1946,7 +1946,7 @@
 
 **Remember:** On a Banach space like c, pointwise convergence of row sums fₙ(x) = ∑ a<sub>nk</sub> xₖ forces supₙ ∑\|a<sub>nk</sub>\| &lt; ∞.
 
-*Makes the theorem clean to state or prove.* Rank \#1343. MSC 40H05 (Functional analytic methods in summability), 46A20. arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#650. MSC 40H05 (Functional analytic methods in summability), 46A20. arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The uniform boundedness principle (Banach–Steinhaus theorem) asserts that any pointwise bounded family {T\_α} of bounded linear operators from a Banach space X into a normed space Y is uniformly bounded in operator norm.
 
@@ -1964,7 +1964,7 @@
 
 **Remember:** Requiring every x to have a unique norm-convergent series ∑ cₙ eₙ makes partial-sum projections uniformly bounded.
 
-*True by definition.* Rank \#4892. MSC 40H05 (Functional analytic methods in summability), 46B15. arXiv math.FA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#1422. MSC 40H05 (Functional analytic methods in summability), 46B15. arXiv math.FA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A sequence (eₙ) in a Banach space X is a Schauder basis if every x ∈ X has a unique norm-convergent series representation x = ∑<sub>n=1</sub><sup>∞</sup> cₙ eₙ with scalar coefficients cₙ.
 
@@ -1982,7 +1982,7 @@
 
 **Remember:** A positive, shift-invariant linear extension of lim on ℓ<sup>∞</sup> forces every periodic sequence to equal its period mean.
 
-*True by definition.* Rank \#7012. MSC 40H05 (Functional analytic methods in summability). arXiv math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#5010. MSC 40H05 (Functional analytic methods in summability). arXiv math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A Banach limit is a linear functional on bounded real sequences that extends the ordinary limit and is unchanged when the sequence is shifted by one place. It is also positive: nonnegative sequences get nonnegative values.
 
@@ -1998,7 +1998,7 @@
 
 **Remember:** A Banach–Saks space extracts a norm-Cesàro-summable subsequence from every bounded sequence, forcing reflexivity.
 
-*Makes the theorem clean to state or prove.* Rank \#7758. MSC 40H05 (Functional analytic methods in summability), 46B20. arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#9347. MSC 40H05 (Functional analytic methods in summability), 46B20. arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Banach space has the Banach–Saks property if every bounded sequence (xₙ) contains a subsequence (x<sub>nₖ</sub>) whose Cesàro arithmetic means (x<sub>n₁</sub> + ⋯ + x<sub>n<sub>m</sub></sub>)/m converge in norm.
 
@@ -2016,7 +2016,7 @@
 
 **Remember:** Continuous coordinates on a Fréchet sequence space let Closed Graph make every matrix map automatically continuous.
 
-*True by definition.* Rank \#8454. MSC 40H05 (Functional analytic methods in summability), 46A45. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#9400. MSC 40H05 (Functional analytic methods in summability), 46A45. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An FK-space (Fréchet coordinate space) is a vector space of scalar sequences equipped with a complete metrizable locally convex topology in which every coordinate functional x ↦ xₙ is continuous.
 
@@ -2034,7 +2034,7 @@
 
 **Remember:** A Banach sequence space with continuous coordinates has a unique norm and makes every matrix map bounded.
 
-*True by definition.* Rank \#10137. MSC 40H05 (Functional analytic methods in summability), 46A45. arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#10882. MSC 40H05 (Functional analytic methods in summability), 46A45. arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A BK-space (Banach coordinate space) is a sequence space equipped with a complete norm under which every coordinate projection x ↦ xₖ is continuous—examples include c₀, c, ℓ<sup>∞</sup>, ℓᵖ (p ≥ 1), and bv.
 
@@ -2052,7 +2052,7 @@
 
 **Remember:** Schur's property equates weak and norm sequential convergence; ℓ¹ has it, characterizing all (ℓ<sup>∞</sup>, c) matrices.
 
-*Makes the theorem clean to state or prove.* Rank \#10643. MSC 40H05 (Functional analytic methods in summability), 46B45. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#10506. MSC 40H05 (Functional analytic methods in summability), 46B45. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A normed space X has Schur's property if every weakly convergent sequence (xₙ) in X converges in norm (‖xₙ − x‖ → 0).
 
@@ -2070,7 +2070,7 @@
 
 **Remember:** Every Banach limit assigns L iff long block averages converge to L uniformly over all starting indices.
 
-*Makes the theorem clean to state or prove.* Rank \#11668. MSC 40H05 (Functional analytic methods in summability), 40G05. arXiv math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#11606. MSC 40H05 (Functional analytic methods in summability), 40G05. arXiv math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A bounded real sequence is almost convergent to L if every Banach limit gives it the value L. A Banach limit is a positive linear functional on bounded real sequences that extends the ordinary limit and ignores shifts.
 
@@ -2088,7 +2088,7 @@
 
 **Remember:** Sectional convergence x<sup>\[n\]</sup> → x in an FK-space makes unit vectors eₖ a Schauder basis with dual = β-dual.
 
-*True by definition.* Rank \#12968. MSC 40H05 (Functional analytic methods in summability), 46A45. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#11591. MSC 40H05 (Functional analytic methods in summability), 46A45. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** An FK-space X containing all finitely supported sequences has the AK property (sectional convergence) if every x ∈ X is the limit in X of its finite sections x<sup>\[n\]</sup> = ∑<sub>k=1</sub><sup>n</sup> xₖeₖ.
 
@@ -2106,7 +2106,7 @@
 
 **Remember:** An amenable group carries a translation-invariant mean on ℓ<sup>∞</sup>(G), extending Banach limits via Følner sets.
 
-*True by definition.* Rank \#3485. MSC 40J05 (Summability in abstract structures), 43A07, 20F69. arXiv math.GR, math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#861. MSC 40J05 (Summability in abstract structures), 43A07, 20F69. arXiv math.GR, math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A discrete (or locally compact) group G is amenable if ℓ<sup>∞</sup>(G) admits a left-translation-invariant mean—a positive linear functional M with M(1) = 1 and M(g · f) = M(f) for all g ∈ G.
 
@@ -2124,7 +2124,7 @@
 
 **Remember:** Weak convergence of every subseries ∑x<sub>nₖ</sub> in a Banach space automatically upgrades to norm convergence.
 
-*Makes the theorem clean to state or prove.* Rank \#5520. MSC 40J05 (Summability in abstract structures), 46B15, 28B05. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#6028. MSC 40J05 (Summability in abstract structures), 46B15, 28B05. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A series ∑xₙ in a locally convex (or Banach) space X is weakly subseries convergent if every subseries ∑ x<sub>nₖ</sub> converges in the weak topology σ(X, X\*) to an element of X.
 
@@ -2142,7 +2142,7 @@
 
 **Remember:** Unconditional convergence ∑εₙxₙ strictly weakens absolute convergence ∑‖xₙ‖ &lt; ∞ in every ∞-dim Banach space.
 
-*Rules out counterexamples.* Rank \#7827. MSC 40J05 (Summability in abstract structures), 46B15. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#4973. MSC 40J05 (Summability in abstract structures), 46B15. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A series ∑xₙ in a Banach space X converges unconditionally if every rearrangement converges (equivalently, ∑εₙxₙ converges for every sign choice εₙ ∈ {−1, +1}), whereas it converges absolutely if ∑‖xₙ‖ &lt; ∞.
 
@@ -2160,7 +2160,7 @@
 
 **Remember:** A non-principal ultrafilter U on ℕ gives every bounded sequence a unique multiplicative limit extending lim.
 
-*True by definition.* Rank \#9220. MSC 40J05 (Summability in abstract structures), 40A35. arXiv math.CA, math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#1493. MSC 40J05 (Summability in abstract structures), 40A35. arXiv math.CA, math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A non-principal ultrafilter U on ℕ is a maximal family of infinite subsets closed under finite intersections and supersets. A sequence (xₙ) has ultralimit lim<sub>U</sub> xₙ = L if {n : \|xₙ − L\| &lt; ε} ∈ U for every ε &gt; 0.
 
@@ -2178,7 +2178,7 @@
 
 **Remember:** Defining ∑<sub>k∈K</sub> gₖ as the net limit over finite subsets F ⊂ K makes sums over disjoint index sets add immediately.
 
-*True by definition.* Rank \#13274. MSC 40J05 (Summability in abstract structures), 54A20, 54H15. arXiv math.CA, math.GN. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#10456. MSC 40J05 (Summability in abstract structures), 54A20, 54H15. arXiv math.CA, math.GN. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let (gₖ) be a family in a commutative topological semigroup G, indexed by a set K. Its generalized sum is the limit of the sums over nonempty finite subsets F of K, as F grows under inclusion. So each neighborhood of the limit contains the sum over every finite F that contains some fixed finite set.
 
@@ -2196,7 +2196,7 @@
 
 **Remember:** Ignoring index sets with ∑<sub>n∈A</sub> 1/n &lt; ∞ lets every convergent positive series satisfy n aₙ → 0 along the ideal.
 
-*True by definition.* Rank \#13519. MSC 40A35 (Ideal and statistical convergence), 26D15. arXiv math.CA. Level 4: research. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#12474. MSC 40A35 (Ideal and statistical convergence), 26D15. arXiv math.CA. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An ideal on ℕ is a family of index sets that contains every finite set but not ℕ, and is closed under subsets and finite unions. A sequence converges to L along an ideal I if each exceptional set {n : \|xₙ − L\| ≥ ε} lies in I. The summable ideal holds the sets A with finite harmonic sum ∑ over n ∈ A of 1/n.
 

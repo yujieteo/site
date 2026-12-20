@@ -2,7 +2,7 @@
 
 **Remember:** An ideal absorbs products by all ring scalars, making coset multiplication independent of choices.
 
-*Rules out counterexamples.* Rank \#21. MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AC. Level 1: early undergraduate. Mechanism: Close Under Key Operations.
+*Rules out counterexamples.* Rank \#453. MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AC. Level 1: early undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** An ideal I of a commutative ring R is an additive subgroup that absorbs multiplication. This means that rx lies in I for every x in I and r in R.
 
@@ -18,7 +18,7 @@
 
 **Remember:** Maps out of R/I match maps out of R killing I, making isomorphism theorems instant.
 
-*True by definition.* Rank \#196. MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AC, math.RA. Level 1: early undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#535. MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AC, math.RA. Level 1: early undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** The quotient R/I comes with a map from R that sends I to zero. Every ring map from R that sends I to zero factors through it in exactly one way.
 
@@ -34,7 +34,7 @@
 
 **Remember:** When p·1 = 0 for prime p, binomial middle terms vanish, making x ↦ xᵖ additive and multiplicative.
 
-*Rules out counterexamples.* Rank \#1412. MSC 13A35 (Characteristic p methods (Frobenius endomorphism) and reduction to characteristic p; tight closure). arXiv math.AC. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#1792. MSC 13A35 (Characteristic p methods (Frobenius endomorphism) and reduction to characteristic p; tight closure). arXiv math.AC. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A ring has characteristic p when p copies of 1 add to zero and no fewer do, so p times any element is zero. The Frobenius map raises each element to the power p.
 
@@ -50,7 +50,7 @@
 
 **Remember:** Dividing a product gives a factor; cancelling it in a domain forces the cofactor to be a unit.
 
-*Rules out counterexamples.* Rank \#3049. MSC 13A05 (Divisibility and factorizations in commutative rings). arXiv math.AC. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#2278. MSC 13A05 (Divisibility and factorizations in commutative rings). arXiv math.AC. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Work in an integral domain, a nonzero commutative ring with 1 where nonzero factors can be cancelled from products. A nonzero nonunit p is prime if p dividing ab forces p to divide a or b. It is irreducible if every factorization p = ab has a unit factor.
 
@@ -68,7 +68,7 @@
 
 **Remember:** No zero divisors makes ad = bc transitive on pairs a/b (b ≠ 0), embedding the domain into a field.
 
-*Rules out counterexamples.* Rank \#1002. MSC 13B30 (Rings of fractions and localization for commutative rings). arXiv math.AC. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#2256. MSC 13B30 (Rings of fractions and localization for commutative rings). arXiv math.AC. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An integral domain is a nonzero commutative ring with 1 in which a product of nonzero elements is never zero. Its fractions are a/b with b ≠ 0, where a/b = c/d when ad = bc.
 
@@ -84,7 +84,7 @@
 
 **Remember:** With no zero divisors, factoring out (x − r) for each root caps roots of f at deg(f).
 
-*Rules out counterexamples.* Rank \#3088. MSC 13B25 (Polynomials over commutative rings). arXiv math.AC. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#3519. MSC 13B25 (Polynomials over commutative rings). arXiv math.AC. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An integral domain is a nonzero commutative ring with 1 in which a product is zero only when a factor is zero.
 
@@ -102,7 +102,7 @@
 
 **Remember:** A leading coefficient of 1 needs no division in the base ring, so Euclid's division algorithm still terminates.
 
-*Rules out counterexamples.* Rank \#5691. MSC 13B25 (Polynomials over commutative rings). arXiv math.AC. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#4230. MSC 13B25 (Polynomials over commutative rings). arXiv math.AC. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A polynomial is monic if its leading coefficient is 1.
 
@@ -118,7 +118,7 @@
 
 **Remember:** Setting deg(0) = −∞ makes deg(fg) = deg(f) + deg(g) and deg(f+g) ≤ max hold without special cases.
 
-*Makes the theorem clean to state or prove.* Rank \#11603. MSC 13B25 (Polynomials over commutative rings). arXiv math.AC. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#3156. MSC 13B25 (Polynomials over commutative rings). arXiv math.AC. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Give the zero polynomial degree −∞, below every integer, with −∞ + a = −∞ for every a, including a = −∞. Nonzero polynomials keep their usual degree, the largest exponent with a nonzero coefficient.
 
@@ -136,7 +136,7 @@
 
 **Remember:** A polynomial ring R\[x\] is the free commutative R-algebra on x, turning values into ring maps.
 
-*True by definition. Confidence: medium.* Rank \#576. MSC 13F20 (Polynomial rings and ideals; rings of integer-valued polynomials). arXiv math.AC. Level 1: early undergraduate. Mechanism: Define by Universal Property.
+*True by definition. Confidence: medium.* Rank \#994. MSC 13F20 (Polynomial rings and ideals; rings of integer-valued polynomials). arXiv math.AC. Level 1: early undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** A formal polynomial over a commutative ring R in variables Xⱼ is a finite sum of coefficients in R times monomials in the Xⱼ. Two such sums are equal only when all their coefficients agree, and monomials multiply by adding exponents. Polynomials add termwise, and multiplication distributes over sums.
 
@@ -154,7 +154,7 @@
 
 **Remember:** An integral domain has 1 ≠ 0 and no nonzero zero divisors, so R/P is a domain iff P is prime.
 
-*Rules out counterexamples.* Rank \#286. MSC 13G05 (Integral domains), 13A15. arXiv math.AC. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#30. MSC 13G05 (Integral domains), 13A15. arXiv math.AC. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** An integral domain is a nonzero commutative ring with identity in which products of nonzero elements are nonzero. A prime ideal P is proper and satisfies ab ∈ P only if a ∈ P or b ∈ P, for all ring elements a,b.
 
@@ -170,7 +170,7 @@
 
 **Remember:** Quotienting R × (R \\ {0}) by ad = bc embeds any domain in its smallest field; no zero divisors ensures transitivity.
 
-*True by definition.* Rank \#294. MSC 13G05 (Integral domains), 13B30. arXiv math.AC. Level 1: early undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#412. MSC 13G05 (Integral domains), 13B30. arXiv math.AC. Level 1: early undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** For an integral domain R, the field of fractions Frac(R) consists of equivalence classes a/b of pairs (a, b) with b ≠ 0 under the relation (a, b) \~ (c, d) iff ad = bc, with componentwise fraction addition and multiplication.
 
@@ -188,7 +188,7 @@
 
 **Remember:** In an integral domain, multiplying by a ≠ 0 is injective, hence bijective on any finite set.
 
-*True by definition.* Rank \#6372. MSC 13G05 (Integral domains). arXiv math.AC. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#5303. MSC 13G05 (Integral domains). arXiv math.AC. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An integral domain is a nonzero commutative ring with 1 in which multiplication by a nonzero element is injective: ab = ac forces b = c. Equivalently, nonzero elements have nonzero products.
 
@@ -204,7 +204,7 @@
 
 **Remember:** With ab = 0 forcing a = 0 or b = 0, composite n·1 = 0 splits into zero divisors, so characteristic is 0 or prime.
 
-*Rules out counterexamples.* Rank \#6403. MSC 13G05 (Integral domains). arXiv math.AC. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#5649. MSC 13G05 (Integral domains). arXiv math.AC. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An integral domain is a commutative ring with 1 ≠ 0 in which ab = 0 forces a = 0 or b = 0. Its characteristic is the least n &gt; 0 with n·1 = 0, or 0 if there is none.
 
@@ -224,7 +224,7 @@
 
 **Remember:** Requiring a ≤ b ⇒ a + c ≤ b + c and a, b ≥ 0 ⇒ ab ≥ 0 forces x² ≥ 0 for every element and excludes finite characteristic.
 
-*True by definition.* Rank \#6439. MSC 13J25 (Ordered rings), 06F25. arXiv math.AC, math.RA. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#1692. MSC 13J25 (Ordered rings), 06F25. arXiv math.AC, math.RA. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An ordered ring is a ring R equipped with a total order ≤ such that a ≤ b implies a + c ≤ b + c for all c, and 0 ≤ a, 0 ≤ b implies 0 ≤ ab.
 
@@ -242,7 +242,7 @@
 
 **Remember:** An ideal M ⊊ R is maximal iff R/M has no proper nonzero ideals, meaning R/M is a field.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#158. MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples. Confidence: medium.* Rank \#14. MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** An ideal M of a commutative ring R with identity is maximal if M ≠ R and no ideal lies strictly between M and R.
 
@@ -258,7 +258,7 @@
 
 **Remember:** Ideals with I + J = R admit a + b = 1, directly building witnesses that split R/(I ∩ J) ≅ R/I × R/J.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#469. MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings), 11A07. arXiv math.AC, math.NT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#27. MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings), 11A07. arXiv math.AC, math.NT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Two two-sided ideals I and J of a ring R with identity are comaximal if I + J = R. Equivalently, a + b = 1 for some a in I and b in J.
 
@@ -276,7 +276,7 @@
 
 **Remember:** Nilpotent elements lie in every prime, and non-nilpotents avoid some prime maximal off {xⁿ}.
 
-*True by definition. Confidence: medium.* Rank \#835. MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition. Confidence: medium.* Rank \#2195. MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The nilradical of a commutative ring is the intersection of all its prime ideals. An element is nilpotent if some positive power of it is zero.
 
@@ -292,7 +292,7 @@
 
 **Remember:** Adding a variable t with tf = 1 turns vanishing of f on V(I) into an empty zero set, yielding fⁿ ∈ I.
 
-*Makes the theorem clean to state or prove.* Rank \#1114. MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AG. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#1011. MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AG. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Adjoining an inverse of a polynomial f means adding a new variable t and the equation ft = 1.
 
@@ -310,7 +310,7 @@
 
 **Remember:** In a ring with 1, proper ideals omit 1, so unions of chains stay proper and Zorn yields a maximal ideal.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#1559. MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#300. MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** An ideal of a ring is proper if it is not the whole ring. In a ring with identity 1, an ideal is proper exactly when it does not contain 1.
 
@@ -329,7 +329,7 @@
 
 **Remember:** Decomposing R = ⊕ Rᵢ with RᵢRⱼ ⊆ Rᵢ₊ⱼ reduces ideals and modules to finite-dimensional degree pieces.
 
-*Makes the theorem clean to state or prove.* Rank \#4048. MSC 13A02 (Graded rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#1355. MSC 13A02 (Graded rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A graded ring is a commutative ring decomposed as a direct sum R = ⊕ Rᵢ over a monoid (usually ℕ or ℤ) such that RᵢRⱼ ⊆ Rᵢ₊ⱼ. An ideal is homogeneous if it is generated by elements of pure degree.
 
@@ -348,7 +348,7 @@
 
 **Remember:** An element with e² = e makes e and 1 − e orthogonal projections, splitting R into eR × (1 − e)R.
 
-*Makes the theorem clean to state or prove.* Rank \#4912. MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#4570. MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** An idempotent of a ring is an element e with e² = e. It is nontrivial if it is neither 0 nor 1.
 
@@ -364,7 +364,7 @@
 
 **Remember:** Having no proper nonzero convex subgroup forces the value group to be Archimedean and embed in ℝ<sub>&gt;0</sub>.
 
-*Makes the theorem clean to state or prove.* Rank \#11380. MSC 13A18 (Valuations and their generalizations for commutative rings), 06F20, 12J20. arXiv math.AC, math.AG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#7438. MSC 13A18 (Valuations and their generalizations for commutative rings), 06F20, 12J20. arXiv math.AC, math.AG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Let Γ be the value group of a valuation: the totally ordered abelian group that its nonzero values generate, written as multiplication. A subgroup H of Γ is convex if each element of Γ that lies between two elements of H is in H. The rank of the valuation is the number of convex subgroups of Γ other than Γ itself. So rank 0 means that every nonzero value is 1, and rank 1 means that Γ ≠ 1 and the only convex subgroups are 1 and Γ.
 
@@ -384,7 +384,7 @@
 
 **Remember:** Joining nonzero zero divisors whenever xy = 0 yields a connected graph of diameter ≤ 3 and girth ≤ 4.
 
-*Makes the theorem clean to state or prove.* Rank \#12066. MSC 13A70 (General commutative ring theory and combinatorics (zero-divisor graphs, annihilating-ideal graphs, etc.)), 05C25. arXiv math.AC, math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#9942. MSC 13A70 (General commutative ring theory and combinatorics (zero-divisor graphs, annihilating-ideal graphs, etc.)), 05C25. arXiv math.AC, math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The zero-divisor graph Γ(R) of a commutative ring R has the nonzero zero divisors of R as its vertices, with an undirected edge between distinct vertices x and y whenever xy = 0.
 
@@ -402,7 +402,7 @@
 
 **Remember:** A → S⁻¹A universally inverts S, making successive localizations combine and domains embed in fraction fields.
 
-*True by definition. Confidence: medium.* Rank \#83. MSC 13B30 (Rings of fractions and localization for commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*True by definition. Confidence: medium.* Rank \#594. MSC 13B30 (Rings of fractions and localization for commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** Let S be a subset of a commutative ring A that contains 1 and is closed under products. A localization is a ring map A → S⁻¹A sending S to units, through which every ring map inverting S factors uniquely.
 
@@ -418,7 +418,7 @@
 
 **Remember:** Localizing R at S = R ∖ P makes every element outside P a unit, leaving P·R<sub>P</sub> the unique maximal ideal.
 
-*Makes the theorem clean to state or prove.* Rank \#484. MSC 13B30 (Rings of fractions and localization for commutative rings), 13A15. arXiv math.AC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#100. MSC 13B30 (Rings of fractions and localization for commutative rings), 13A15. arXiv math.AC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The localization of a commutative ring R with 1 at a prime ideal P is the ring of fractions a/s with a in R and s outside P.
 
@@ -434,7 +434,7 @@
 
 **Remember:** Calling x integral over A when x lies in a finite A-module subring makes sums, products, and towers integral.
 
-*True by definition.* Rank \#649. MSC 13B22 (Integral closure of commutative rings and ideals), 13B21. arXiv math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#456. MSC 13B22 (Integral closure of commutative rings and ideals), 13B21. arXiv math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let A be a subring of a commutative ring B. An element x of B is integral over A if x lies in a subring of B that is finitely generated as an A-module. Equivalently, x is a root of a monic polynomial over A, one with leading coefficient 1.
 
@@ -450,7 +450,7 @@
 
 **Remember:** A field finitely generated as a k-algebra is finite over k, reducing the weak Nullstellensatz to maximal quotients.
 
-*Makes the theorem clean to state or prove.* Rank \#1590. MSC 13B02 (Extension theory of commutative rings), 13A15. arXiv math.AC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#2328. MSC 13B02 (Extension theory of commutative rings), 13A15. arXiv math.AC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An algebra K over a field k is finitely generated (affine) if K = k\[a₁, …, aₙ\] for finitely many elements, and finite over k if K is finite-dimensional as a k-vector space.
 
@@ -468,7 +468,7 @@
 
 **Remember:** Clearing a single denominator witness in S⁻¹M lifts exactness from M, making every localization flat.
 
-*True by definition. Confidence: medium.* Rank \#1969. MSC 13B30 (Rings of fractions and localization for commutative rings), 13C11. arXiv math.AC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition. Confidence: medium.* Rank \#2262. MSC 13B30 (Rings of fractions and localization for commutative rings), 13C11. arXiv math.AC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Let M be a module over a commutative ring R, and let S ⊆ R contain 1 and be closed under products. The localized module S⁻¹M consists of fractions m/s with m in M and s in S. Two fractions m/s and m′/s′ are equal when some t in S kills s′m − sm′.
 
@@ -484,7 +484,7 @@
 
 **Remember:** Defining integrality via finitely generated subalgebras turns towers of integral extensions into products of bases.
 
-*True by definition. Confidence: medium.* Rank \#2702. MSC 13B21 (Integral dependence in commutative rings; going up, going down). arXiv math.AC. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*True by definition. Confidence: medium.* Rank \#2912. MSC 13B21 (Integral dependence in commutative rings; going up, going down). arXiv math.AC. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** An element of a commutative ring B is integral over a subring A if it lies in a subring that is a finitely generated A-module. Equivalently, it is a root of a monic polynomial over A (our own). The ring B is integral over A when every element of B is.
 
@@ -500,7 +500,7 @@
 
 **Remember:** If prime p divides all lower coefficients, not the lead, and p² ∤ a₀, mod-p factoring rules out splits.
 
-*True by definition.* Rank \#3269. MSC 13B25 (Polynomials over commutative rings), 13F15. arXiv math.AC, math.NT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#2645. MSC 13B25 (Polynomials over commutative rings), 13F15. arXiv math.AC, math.NT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A polynomial f(x) = aₙxⁿ + ⋯ + a₀ over a UFD R satisfies Eisenstein's criterion at a prime p if p ∤ aₙ, p \| aᵢ for all i &lt; n, and p² ∤ a₀.
 
@@ -518,7 +518,7 @@
 
 **Remember:** Unital ring maps pull proper ideals back to proper ideals, keeping prime preimages prime.
 
-*Rules out counterexamples.* Rank \#4076. MSC 13B10 (Morphisms of commutative rings), 13A15. arXiv math.AC. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*Rules out counterexamples.* Rank \#225. MSC 13B10 (Morphisms of commutative rings), 13A15. arXiv math.AC. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A ring homomorphism is a map between rings that keeps addition and multiplication and also sends 1 to 1.
 
@@ -534,7 +534,7 @@
 
 **Remember:** A polynomial is primitive when its coefficient gcd is 1; products stay primitive, so R\[x\] is a UFD.
 
-*Rules out counterexamples.* Rank \#4107. MSC 13B25 (Polynomials over commutative rings), 13A05. arXiv math.AC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#1541. MSC 13B25 (Polynomials over commutative rings), 13A05. arXiv math.AC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** An integer polynomial is primitive if the greatest common divisor of its coefficients is 1. Equivalently, no prime divides all its coefficients.
 
@@ -550,7 +550,7 @@
 
 **Remember:** Equating r₁/s₁ = r₂/s₂ when some t ∈ S kills s₁r₂ − s₂r₁ makes fraction equality transitive with zero divisors.
 
-*Rules out counterexamples.* Rank \#4144. MSC 13B30 (Rings of fractions and localization for commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#4321. MSC 13B30 (Rings of fractions and localization for commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Let S be a subset of a commutative ring R that contains 1 and is closed under products. The localization S⁻¹R consists of fractions r/s with r in R and s in S. Two fractions r₁/s₁ and r₂/s₂ are equal when some t in S has t(s₁r₂ − s₂r₁) = 0.
 
@@ -566,7 +566,7 @@
 
 **Remember:** Inverting all non-zero-divisors builds the largest localization into which a ring embeds injectively.
 
-*Rules out counterexamples.* Rank \#8387. MSC 13B30 (Rings of fractions and localization for commutative rings), 16P50, 16U20. arXiv math.AC, math.RA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#3690. MSC 13B30 (Rings of fractions and localization for commutative rings), 16P50, 16U20. arXiv math.AC, math.RA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The total ring of fractions Q(R) of a commutative ring R is the localization S⁻¹R where S is the set of all non-zero-divisors (regular elements) of R.
 
@@ -584,7 +584,7 @@
 
 **Remember:** Elements a in J(R) make 1 − ra a unit for all r, letting a minimal generator drop out whenever JM = M.
 
-*Rules out counterexamples.* Rank \#167. MSC 13C05 (Structure, classification theorems for modules and ideals in commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*Rules out counterexamples.* Rank \#731. MSC 13C05 (Structure, classification theorems for modules and ideals in commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** In a commutative ring R with identity, the Jacobson radical holds exactly the elements a for which 1 − ra is invertible for every r ∈ R.
 
@@ -602,7 +602,7 @@
 
 **Remember:** Writing a finite PID module as ⊕ R/(dᵢ) with d₁ \| d₂ \| … makes isomorphism and generator counts visible.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#855. MSC 13C05 (Structure, classification theorems for modules and ideals in commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#1404. MSC 13C05 (Structure, classification theorems for modules and ideals in commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Over a principal ideal domain R, the invariant factor decomposition writes a finitely generated module as a direct sum of nonzero cyclic modules R/(d). Each d divides the next, and d = 0 gives a free copy of R.
 
@@ -618,7 +618,7 @@
 
 **Remember:** Ideals generated by monomials turn ideal membership, sums, intersections, and colons into exponent lattice ops.
 
-*True by definition.* Rank \#4179. MSC 13C70 (Theory of modules and ideals in commutative rings described by combinatorial properties), 13F55. arXiv math.AC, math.CO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#3644. MSC 13C70 (Theory of modules and ideals in commutative rings described by combinatorial properties), 13F55. arXiv math.AC, math.CO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A monomial ideal in a polynomial ring k\[x₁, …, xₙ\] is an ideal generated by monomials x<sup>a</sup> = x₁<sup>a₁</sup>⋯xₙ<sup>aₙ</sup>; equivalently, it contains a polynomial iff it contains every monomial term of that polynomial.
 
@@ -636,7 +636,7 @@
 
 **Remember:** Sending r ↦ rx maps R onto a cyclic module Rx with kernel Ann(x), identifying Rx with R/Ann(x).
 
-*Makes the theorem clean to state or prove.* Rank \#5883. MSC 13C05 (Structure, classification theorems for modules and ideals in commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#4200. MSC 13C05 (Structure, classification theorems for modules and ideals in commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A cyclic module over a commutative ring R consists of the multiples rx of one generator x. Its annihilator is the ideal of scalars r with rx = 0.
 
@@ -652,7 +652,7 @@
 
 **Remember:** Letting x act as f turns M into a finite R\[x\]-module with xM = M, so Nakayama yields an inverse.
 
-*True by definition.* Rank \#6664. MSC 13C05 (Structure, classification theorems for modules and ideals in commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#6013. MSC 13C05 (Structure, classification theorems for modules and ideals in commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let f be an endomorphism of a module M over a commutative ring R. The polynomial action of f makes M a module over the polynomial ring R\[x\]: x acts as f, and a polynomial p acts as p(f).
 
@@ -668,7 +668,7 @@
 
 **Remember:** Reducing Rⁿ ≅ Rᵐ modulo a maximal ideal gives a vector-space isomorphism kⁿ ≅ kᵐ, forcing n = m.
 
-*Rules out counterexamples.* Rank \#9893. MSC 13C10 (Projective and free modules and ideals in commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*Rules out counterexamples.* Rank \#4988. MSC 13C10 (Projective and free modules and ideals in commutative rings). arXiv math.AC. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A ring R has invariant basis number if, for all nonnegative integers n,m, an R-module isomorphism Rⁿ ≅ Rᵐ implies n = m.
 
@@ -689,7 +689,7 @@
 
 **Remember:** Every ascending chain of ideals stabilizes iff all ideals are finitely generated, passing to extensions and R\[x\].
 
-*True by definition.* Rank \#22. MSC 13E05 (Commutative Noetherian rings and modules), 16P40. arXiv math.AC, math.RA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#515. MSC 13E05 (Commutative Noetherian rings and modules), 16P40. arXiv math.AC, math.RA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A module is Noetherian if every increasing chain of submodules eventually stops growing.
 
@@ -705,7 +705,7 @@
 
 **Remember:** Finite generation of all ideals in R lifts to R\[x\] by killing leading coefficients and inducting on degree.
 
-*Makes the theorem clean to state or prove.* Rank \#173. MSC 13E05 (Commutative Noetherian rings and modules), 13B25, 16S36. arXiv math.AC, math.RA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#55. MSC 13E05 (Commutative Noetherian rings and modules), 13B25, 16S36. arXiv math.AC, math.RA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A commutative ring R is Noetherian if every ideal of R is finitely generated (equivalently, every ascending chain of ideals stabilizes).
 
@@ -723,7 +723,7 @@
 
 **Remember:** Stopping descending ideal chains makes domains fields, primes maximal, and R a product of local factors.
 
-*True by definition.* Rank \#1133. MSC 13E10 (Commutative Artinian rings and modules, finite-dimensional algebras), 13A15. arXiv math.AC. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#610. MSC 13E10 (Commutative Artinian rings and modules, finite-dimensional algebras), 13A15. arXiv math.AC. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A commutative ring R is Artinian if every descending chain of ideals I₁ ⊇ I₂ ⊇ ⋯ stabilizes (equivalently, every nonempty set of ideals has a minimal element).
 
@@ -741,7 +741,7 @@
 
 **Remember:** Composition-series length ℓ(M) is finite iff M is Noetherian and Artinian, and additive on exact sequences.
 
-*True by definition.* Rank \#2733. MSC 13E10 (Commutative Artinian rings and modules, finite-dimensional algebras), 13C05. arXiv math.AC. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#3629. MSC 13E10 (Commutative Artinian rings and modules, finite-dimensional algebras), 13C05. arXiv math.AC. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The length ℓ(M) of an R-module M is the length of a composition series 0 = M₀ ⊂ M₁ ⊂ ⋯ ⊂ M<sub>n</sub> = M with simple quotients M<sub>i</sub>/M<sub>i−1</sub> (or ∞ if none exists).
 
@@ -759,7 +759,7 @@
 
 **Remember:** Every nonempty set of submodules having a maximal element turns failure into a maximal counterexample.
 
-*True by definition. Confidence: medium.* Rank \#4949. MSC 13E05 (Commutative Noetherian rings and modules). arXiv math.AC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition. Confidence: medium.* Rank \#5100. MSC 13E05 (Commutative Noetherian rings and modules). arXiv math.AC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A module is Noetherian if every nonempty family of submodules has a maximal member, one that no other member strictly contains. Equivalently, every increasing chain of submodules eventually stops.
 
@@ -775,7 +775,7 @@
 
 **Remember:** Noetherian, integrally closed, dimension-1 domains factor every nonzero ideal uniquely into prime ideals.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#243. MSC 13F05 (Dedekind, Prüfer, Krull and Mori rings and their generalizations), 11R27. arXiv math.AC, math.NT. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#60. MSC 13F05 (Dedekind, Prüfer, Krull and Mori rings and their generalizations), 11R27. arXiv math.AC, math.NT. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Dedekind domain is an integral domain with three properties. Every ideal is finitely generated, and every nonzero prime ideal is maximal. Every element of the fraction field that is a root of a monic polynomial over the domain lies in the domain.
 
@@ -793,7 +793,7 @@
 
 **Remember:** A UFD factors every nonzero nonunit into irreducibles uniquely up to order and unit multiples.
 
-*Makes the theorem clean to state or prove.* Rank \#493. MSC 13F15 (Commutative rings defined by factorization properties (e.g., atomic, factorial, half-factorial)), 13A05. arXiv math.AC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#216. MSC 13F15 (Commutative rings defined by factorization properties (e.g., atomic, factorial, half-factorial)), 13A05. arXiv math.AC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A unique factorization domain is an integral domain in which every nonzero nonunit is a product of irreducibles in exactly one way. An irreducible is a nonzero nonunit that is not a product of two nonunits. Two factorizations count as the same if reordering and multiplying factors by units, the invertible elements, turns one into the other.
 
@@ -809,7 +809,7 @@
 
 **Remember:** In a PID, an irreducible element generates a maximal ideal, making it prime and proving unique factorization.
 
-*True by definition.* Rank \#2000. MSC 13F10 (Principal ideal rings), 13F15. arXiv math.AC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#3054. MSC 13F10 (Principal ideal rings), 13F15. arXiv math.AC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A nonzero nonunit p of an integral domain is irreducible if p = ab forces a or b to be a unit. Equivalently, (p), the set of multiples of p, is maximal among proper principal ideals (our own).
 
@@ -825,7 +825,7 @@
 
 **Remember:** Factoring out the coefficient gcd splits polynomial primes into base primes and primitive irreducibles.
 
-*Makes the theorem clean to state or prove.* Rank \#2026. MSC 13F15 (Commutative rings defined by factorization properties (e.g., atomic, factorial, half-factorial)), 13F20. arXiv math.AC. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#1343. MSC 13F15 (Commutative rings defined by factorization properties (e.g., atomic, factorial, half-factorial)), 13F20. arXiv math.AC. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The content of a nonzero polynomial over a unique factorization domain is a greatest common divisor of its coefficients. The polynomial is its content times a primitive polynomial, one whose coefficients have no common nonunit factor.
 
@@ -843,7 +843,7 @@
 
 **Remember:** Minimizing the Euclidean size in a nonzero ideal forces every other element to leave remainder zero.
 
-*Makes the theorem clean to state or prove.* Rank \#2766. MSC 13F07 (Euclidean rings and generalizations), 13F10. arXiv math.AC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#795. MSC 13F07 (Euclidean rings and generalizations), 13F10. arXiv math.AC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A Euclidean domain is an integral domain with a size function f from its nonzero elements to the nonnegative integers. Division by any nonzero b leaves a smaller remainder. That is, for every a there are q,r with a = bq + r and either r = 0 or f(r) &lt; f(b).
 
@@ -861,7 +861,7 @@
 
 **Remember:** Clearing denominators in a monic equation forces any prime factor of the denominator to divide the numerator.
 
-*True by definition.* Rank \#5919. MSC 13F15 (Commutative rings defined by factorization properties (e.g., atomic, factorial, half-factorial)), 13B22. arXiv math.AC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#5636. MSC 13F15 (Commutative rings defined by factorization properties (e.g., atomic, factorial, half-factorial)), 13B22. arXiv math.AC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** An element of the fraction field of a domain R is integral over R if it is a root of a monic polynomial over R. A fraction a/b is in lowest terms if no prime element divides both a and b.
 
@@ -877,7 +877,7 @@
 
 **Remember:** Stopping strictly ascending principal ideal chains forces every nonzero nonunit to factor into irreducibles.
 
-*Rules out counterexamples.* Rank \#6695. MSC 13F15 (Commutative rings defined by factorization properties (e.g., atomic, factorial, half-factorial)), 13E05, 16U30. arXiv math.AC, math.RA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#3579. MSC 13F15 (Commutative rings defined by factorization properties (e.g., atomic, factorial, half-factorial)), 13E05, 16U30. arXiv math.AC, math.RA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A domain satisfies the ascending chain condition on principal ideals if every increasing chain (a₁) ⊆ (a₂) ⊆ … of principal ideals becomes constant.
 
@@ -896,7 +896,7 @@
 
 **Remember:** Rational polynomials integer-valued on ℤ form Int(ℤ), freely spanned over ℤ by binomial C(x, k).
 
-*Makes the theorem clean to state or prove.* Rank \#7543. MSC 13F20 (Polynomial rings and ideals; rings of integer-valued polynomials), 11C08. arXiv math.AC, math.NT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#3459. MSC 13F20 (Polynomial rings and ideals; rings of integer-valued polynomials), 11C08. arXiv math.AC, math.NT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The ring of integer-valued polynomials Int(ℤ) consists of all polynomials f ∈ ℚ\[x\] such that f(n) ∈ ℤ for every integer n ∈ ℤ.
 
@@ -914,7 +914,7 @@
 
 **Remember:** Existence of a minimal principal ideal above (a, b) makes irreducibles prime, so GCD + ACCP equals UFD.
 
-*True by definition.* Rank \#8421. MSC 13F15 (Commutative rings defined by factorization properties (e.g., atomic, factorial, half-factorial)), 13A05. arXiv math.AC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#7103. MSC 13F15 (Commutative rings defined by factorization properties (e.g., atomic, factorial, half-factorial)), 13A05. arXiv math.AC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A GCD domain is an integral domain in which every pair of elements a, b has a greatest common divisor—equivalently, a smallest principal ideal containing both a and b.
 
@@ -932,7 +932,7 @@
 
 **Remember:** Shrinking a non-multiple via 0 &lt; v(pa − bq) &lt; v(b) makes minimal-norm ideal elements generate every ideal.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#8460. MSC 13F10 (Principal ideal rings), 13A05. arXiv math.AC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#6683. MSC 13F10 (Principal ideal rings), 13A05. arXiv math.AC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A Dedekind–Hasse norm on a domain R is a function v from R to the nonnegative integers that is zero exactly at 0. If a nonzero b does not divide a, then 0 &lt; v(pa − bq) &lt; v(b) for some p, q in R.
 
@@ -950,7 +950,7 @@
 
 **Remember:** A minimal-norm nonunit gives a universal side divisor, proving PIDs like ℤ\[(1+√−19)/2\] are non-Euclidean.
 
-*Rules out counterexamples.* Rank \#9924. MSC 13F07 (Euclidean rings and generalizations), 13F10. arXiv math.AC, math.NT. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#2672. MSC 13F07 (Euclidean rings and generalizations), 13F10. arXiv math.AC, math.NT. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A universal side divisor in an integral domain R is a nonzero nonunit a such that every x ∈ R not divisible by a satisfies x = ay + u for some y ∈ R and unit u ∈ R×.
 
@@ -968,7 +968,7 @@
 
 **Remember:** Adjoining ε with ε² = 0 reads off the formal derivative f′(X) as the ε-coefficient of f(X + ε).
 
-*True by definition. Confidence: medium.* Rank \#11732. MSC 13F25 (Formal power series rings), 13N15. arXiv math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition. Confidence: medium.* Rank \#611. MSC 13F25 (Formal power series rings), 13N15. arXiv math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The formal derivative p′ of a power series p over a commutative ring R is defined by p(X + ε) = p(X) + p′(X)ε. Here ε is a new element with ε² = 0, as in the dual numbers R\[ε\].
 
@@ -984,7 +984,7 @@
 
 **Remember:** An integrally closed domain holds every monic fraction-field root over it, a test every UFD passes immediately.
 
-*True by definition.* Rank \#2051. MSC 13G05 (Integral domains), 13B22. arXiv math.AC. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#2019. MSC 13G05 (Integral domains), 13B22. arXiv math.AC. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** An integral domain A is integrally closed if every element x in its field of fractions Frac(A) that satisfies a monic polynomial xⁿ + a<sub>n−1</sub>x<sup>n−1</sup> + ⋯ + a<sub>0</sub> = 0 with coefficients a<sub>i</sub> ∈ A already lies in A.
 
@@ -1002,7 +1002,7 @@
 
 **Remember:** Requiring every pair of elements to have a greatest common divisor makes irreducibles prime without needing Noetherianity.
 
-*True by definition.* Rank \#8496. MSC 13G05 (Integral domains), 13A05. arXiv math.AC. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#8156. MSC 13G05 (Integral domains), 13A05. arXiv math.AC. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A GCD domain is an integral domain R in which every two elements a, b have a greatest common divisor — equivalently, a smallest principal ideal containing both a and b.
 
@@ -1020,7 +1020,7 @@
 
 **Remember:** Stopping strictly ascending chains of principal ideals halts splitting, forcing every nonzero nonunit to factor into atoms.
 
-*True by definition.* Rank \#10476. MSC 13G05 (Integral domains), 13A05. arXiv math.AC. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#9392. MSC 13G05 (Integral domains), 13A05. arXiv math.AC. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An integral domain satisfies the ascending chain condition on principal ideals (ACCP) if every ascending chain of principal ideals (a<sub>1</sub>) ⊆ (a<sub>2</sub>) ⊆ (a<sub>3</sub>) ⊆ ⋯ eventually stabilizes.
 
@@ -1038,7 +1038,7 @@
 
 **Remember:** In an integral domain, e = φ(1) satisfies e(e − 1) = 0, forcing e = 1 for every nonzero ring homomorphism.
 
-*Rules out counterexamples.* Rank \#12639. MSC 13G05 (Integral domains), 13B10. arXiv math.AC. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#9805. MSC 13G05 (Integral domains), 13B10. arXiv math.AC. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An integral domain is a commutative ring with 1 ≠ 0 in which ab = 0 forces a = 0 or b = 0.
 
@@ -1056,7 +1056,7 @@
 
 **Remember:** A local ring has exactly one maximal ideal (excluding 0 = 1), so non-units form an ideal.
 
-*Rules out counterexamples.* Rank \#502. MSC 13H99 (Local rings and semilocal rings), 14A15. arXiv math.AC, math.AG. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#1120. MSC 13H99 (Local rings and semilocal rings), 14A15. arXiv math.AC, math.AG. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A local ring is a ring with exactly one maximal ideal. The zero ring, where 0 = 1, has no maximal ideal, so it is not local.
 
@@ -1074,7 +1074,7 @@
 
 **Remember:** Having finitely many maximal ideals lets the Chinese remainder theorem split R/J(R) into a finite product of fields.
 
-*True by definition.* Rank \#7577. MSC 13H99 (Local rings and semilocal rings), 13A15. arXiv math.AC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#8729. MSC 13H99 (Local rings and semilocal rings), 13A15. arXiv math.AC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A commutative ring R is semilocal if it has only finitely many maximal ideals 𝔪<sub>1</sub>, …, 𝔪<sub>r</sub> (equivalently, R/J(R) is semisimple, where J(R) is the Jacobson radical).
 
@@ -1092,7 +1092,7 @@
 
 **Remember:** Defining ℤₚ as compatible sequences in ℤ/pᵏℤ makes ℤₚ/pⁿℤₚ ≅ ℤ/pⁿℤ and Hensel lifting immediate.
 
-*True by definition. Confidence: medium.* Rank \#1160. MSC 13J10 (Complete rings, completion), 11S99. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition. Confidence: medium.* Rank \#387. MSC 13J10 (Complete rings, completion), 11S99. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a prime p, a p-adic integer is a sequence of residues xₖ ∈ ℤ/pᵏℤ for k ≥ 1. Each xₖ₊₁ must reduce to xₖ modulo pᵏ, and ring operations act coordinatewise (our own).
 
@@ -1108,7 +1108,7 @@
 
 **Remember:** Requiring nx &gt; y for some n ∈ ℕ bans infinitesimals, embedding every Archimedean ordered field uniquely into ℝ.
 
-*Rules out counterexamples.* Rank \#4209. MSC 13J25 (Ordered rings), 12J15. arXiv math.AC, math.CA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#2889. MSC 13J25 (Ordered rings), 12J15. arXiv math.AC, math.CA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An ordered ring or field is Archimedean if for every two positive elements x, y &gt; 0 there exists a positive integer n such that nx &gt; y.
 
@@ -1126,7 +1126,7 @@
 
 **Remember:** Requiring continuous addition and multiplication preserves identities under limits, so ideal closures remain ideals.
 
-*True by definition.* Rank \#4983. MSC 13J20 (Global topological rings), 13J10. arXiv math.AC, math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#3966. MSC 13J20 (Global topological rings), 13J10. arXiv math.AC, math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A topological ring is a ring R endowed with a topology making addition (x, y) ↦ x + y, negation x ↦ −x, and multiplication (x, y) ↦ xy continuous maps.
 
@@ -1144,7 +1144,7 @@
 
 **Remember:** Descending chains on ideals hold in every finite commutative ring, splitting it uniquely into finite local rings.
 
-*True by definition.* Rank \#2077. MSC 13M05 (Structure of finite commutative rings), 13E10. arXiv math.AC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#3761. MSC 13M05 (Structure of finite commutative rings), 13E10. arXiv math.AC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A commutative ring is Artinian if it satisfies the descending chain condition on ideals: every descending chain I<sub>1</sub> ⊇ I<sub>2</sub> ⊇ ⋯ stabilizes. Every finite commutative ring is automatically Artinian.
 
@@ -1162,7 +1162,7 @@
 
 **Remember:** A primitive root mod n generates (ℤ/nℤ)×, classifying cyclic unit groups of ℤ/nℤ as n = 1, 2, 4, pᵏ, 2pᵏ.
 
-*True by definition.* Rank \#6734. MSC 13M05 (Structure of finite commutative rings), 11A07. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3879. MSC 13M05 (Structure of finite commutative rings), 11A07. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A primitive root modulo n is an element g ∈ (ℤ/nℤ)× whose powers generate the entire multiplicative group of units modulo n.
 
@@ -1180,7 +1180,7 @@
 
 **Remember:** Calling x nilpotent when xⁿ = 0 partitions every finite local ring cleanly into units and its nilpotent maximal ideal.
 
-*True by definition.* Rank \#9959. MSC 13M05 (Structure of finite commutative rings), 13A15. arXiv math.AC. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#715. MSC 13M05 (Structure of finite commutative rings), 13A15. arXiv math.AC. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An element x of a ring R is nilpotent if xⁿ = 0 for some positive integer n. In a finite commutative local ring (R, 𝔪), the maximal ideal 𝔪 is nilpotent (𝔪ᵏ = 0 for some k).
 
@@ -1198,7 +1198,7 @@
 
 **Remember:** A polynomial inducing a bijection x ↦ g(x) on a finite ring satisfies simple derivative and power-sum tests.
 
-*Makes the theorem clean to state or prove.* Rank \#13018. MSC 13M10 (Polynomials and finite commutative rings). arXiv math.AC, math.NT. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#11975. MSC 13M10 (Polynomials and finite commutative rings). arXiv math.AC, math.NT. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A permutation polynomial over a finite commutative ring R is a polynomial g ∈ R\[x\] such that the evaluation map x ↦ g(x) is a bijection from R to itself.
 
@@ -1217,7 +1217,7 @@
 
 **Remember:** A differential ring pairs a ring with an additive Leibniz derivation ∂, automatically making ker(∂) a subring of constants.
 
-*True by definition.* Rank \#5955. MSC 13N15 (Derivations and commutative rings), 12H05. arXiv math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1481. MSC 13N15 (Derivations and commutative rings), 12H05. arXiv math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A differential ring (R, ∂) is a commutative ring equipped with an additive map ∂: R → R obeying the Leibniz rule ∂(ab) = ∂(a)b + a∂(b). Its constants are the elements c ∈ R with ∂(c) = 0.
 
@@ -1235,7 +1235,7 @@
 
 **Remember:** When leading monomials of G generate the leading ideal of I, division by G leaves unique remainders.
 
-*True by definition.* Rank \#510. MSC 13P10 (Gröbner bases; other bases for ideals and modules (e.g., Janet and border bases)), 13A15, 14Q20. arXiv math.AG, math.AC. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#293. MSC 13P10 (Gröbner bases; other bases for ideals and modules (e.g., Janet and border bases)), 13A15, 14Q20. arXiv math.AG, math.AC. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Fix a monomial order on polynomials over a field. A Gröbner basis of an ideal I is a finite subset G of I whose leading monomials control those of I. That is, the leading monomial of every nonzero member of I is divisible by the leading monomial of some member of G.
 
@@ -1253,7 +1253,7 @@
 
 **Remember:** Coprime factors f ≡ gh (mod p) with sg + th ≡ 1 lift uniquely mod pᵏ, reducing integer factoring to modular factoring.
 
-*Makes the theorem clean to state or prove.* Rank \#3299. MSC 13P05 (Polynomials, factorization in commutative rings), 12D05. arXiv cs.SC, math.AC. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#3837. MSC 13P05 (Polynomials, factorization in commutative rings), 12D05. arXiv cs.SC, math.AC. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Hensel lifting starts from a factorization f ≡ g<sub>1</sub> h<sub>1</sub> (mod p) with Bézout cofactors s<sub>1</sub> g<sub>1</sub> + t<sub>1</sub> h<sub>1</sub> ≡ 1 (mod p) and iteratively updates (g<sub>k</sub>, h<sub>k</sub>) to satisfy f ≡ g<sub>k</sub> h<sub>k</sub> (mod pᵏ) (or quadratically mod p<sup>2ᵏ</sup>).
 
@@ -1271,7 +1271,7 @@
 
 **Remember:** Canceling pairwise leading terms via S-polynomials tests whether a basis is Gröbner in finitely many checks.
 
-*Makes the theorem clean to state or prove.* Rank \#4239. MSC 13P10 (Gröbner bases; other bases for ideals and modules (e.g., Janet and border bases)). arXiv math.AG. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#6601. MSC 13P10 (Gröbner bases; other bases for ideals and modules (e.g., Janet and border bases)). arXiv math.AG. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The S-polynomial of two nonzero polynomials f and g is uf − vg. Here u and v are the terms, scalars times monomials, that turn both leading terms into the least common multiple of the two leading monomials.
 
@@ -1289,7 +1289,7 @@
 
 **Remember:** The kernel of g ↦ g<sup>q</sup> − g in 𝔽<sub>q</sub>\[x\]/(f) counts irreducible factors by dimension and splits f via gcd(f, g − c).
 
-*Makes the theorem clean to state or prove.* Rank \#4272. MSC 13P05 (Polynomials, factorization in commutative rings), 11T06. arXiv cs.SC, math.NT. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#4168. MSC 13P05 (Polynomials, factorization in commutative rings), 11T06. arXiv cs.SC, math.NT. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a square-free polynomial f ∈ 𝔽<sub>q</sub>\[x\] of degree n, the Berlekamp subalgebra of R = 𝔽<sub>q</sub>\[x\]/(f) consists of all g ∈ R satisfying g<sup>q</sup> ≡ g (mod f), i.e., the nullspace of 𝒬 − I where 𝒬 is the matrix of the Frobenius map g ↦ g<sup>q</sup>.
 
@@ -1307,7 +1307,7 @@
 
 **Remember:** Ranking monomials with eliminated variables above kept-variable ones restricts a Gröbner basis to the elimination ideal.
 
-*Makes the theorem clean to state or prove.* Rank \#4309. MSC 13P10 (Gröbner bases; other bases for ideals and modules (e.g., Janet and border bases)), 13A15. arXiv math.AG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#1431. MSC 13P10 (Gröbner bases; other bases for ideals and modules (e.g., Janet and border bases)), 13A15. arXiv math.AG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Split the variables into removed variables and kept variables. An elimination order is a monomial order that ranks every monomial containing a removed variable above every monomial in the kept variables alone.
 
@@ -1323,7 +1323,7 @@
 
 **Remember:** A polynomial is square-free iff gcd(f, f') = 1, letting Euclidean gcds separate repeated factors without factoring.
 
-*True by definition.* Rank \#5021. MSC 13P05 (Polynomials, factorization in commutative rings), 12D05, 26C05. arXiv cs.SC, math.AC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#4259. MSC 13P05 (Polynomials, factorization in commutative rings), 12D05, 26C05. arXiv cs.SC, math.AC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A univariate polynomial f over a field is square-free if it has no repeated roots in an algebraic closure. Its square-free decomposition writes f = ∏<sub>k=1</sub>ⁿ a<sub>k</sub>ᵏ with pairwise coprime square-free factors a<sub>k</sub>.
 
@@ -1341,7 +1341,7 @@
 
 **Remember:** Requiring monic leading terms and inter-reduced tails gives each ideal one unique reduced Gröbner basis per order.
 
-*Rules out counterexamples.* Rank \#5054. MSC 13P10 (Gröbner bases; other bases for ideals and modules (e.g., Janet and border bases)). arXiv math.AC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#2613. MSC 13P10 (Gröbner bases; other bases for ideals and modules (e.g., Janet and border bases)). arXiv math.AC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A Gröbner basis of an ideal, for a fixed monomial order over a field k, is reduced if it meets two conditions. Each member has leading coefficient 1. No monomial of any member is divisible by the leading monomial of another member.
 
@@ -1359,7 +1359,7 @@
 
 **Remember:** Monomials outside the leading ideal of I give a vector-space basis of k\[x\]/I, directly counting its Hilbert function.
 
-*Makes the theorem clean to state or prove.* Rank \#5087. MSC 13P10 (Gröbner bases; other bases for ideals and modules (e.g., Janet and border bases)), 14A10. arXiv math.AG. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#6035. MSC 13P10 (Gröbner bases; other bases for ideals and modules (e.g., Janet and border bases)), 14A10. arXiv math.AG. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Fix a monomial order, so that each nonzero polynomial has a leading monomial, its greatest one. The standard monomials of an ideal I are the monomials not divisible by the leading monomial of any nonzero polynomial in I.
 
@@ -1375,7 +1375,7 @@
 
 **Remember:** Defining res(A, B) as aᵉbᵈ ∏(λ − μ) makes vanishing test common roots and res(A, BC) = res(A, B)res(A, C) immediate.
 
-*True by definition.* Rank \#6000. MSC 13P15 (Solving polynomial systems; resultants), 12E05. arXiv math.AC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#2157. MSC 13P15 (Solving polynomial systems; resultants), 12E05. arXiv math.AC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Let A and B be polynomials over a field, of positive degrees d and e, with leading coefficients a and b. Their resultant is aᵉbᵈ times the product of all differences λ − μ, for λ a root of A and μ a root of B. The roots are listed with multiplicity in a field where both polynomials split.
 
@@ -1391,7 +1391,7 @@
 
 **Remember:** Viewing the Sylvester matrix as (U, V) ↦ AU + BV lets the adjugate write res(A, B) = AU + BV inside the ideal (A, B).
 
-*True by definition.* Rank \#6765. MSC 13P15 (Solving polynomial systems; resultants). arXiv math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5885. MSC 13P15 (Solving polynomial systems; resultants). arXiv math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let A and B be polynomials of positive degrees d and e over a commutative ring with identity. Their Sylvester matrix is the matrix of the map (U, V) ↦ AU + BV in the monomial bases. Here U has degree below e and V has degree below d, and the resultant is the determinant.
 
@@ -1407,7 +1407,7 @@
 
 **Remember:** Up to sign and leading power, the discriminant equals Res(f, f′), vanishing iff f has a repeated root.
 
-*True by definition.* Rank \#8533. MSC 13P15 (Solving polynomial systems; resultants), 12D05. arXiv math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#6638. MSC 13P15 (Solving polynomial systems; resultants), 12D05. arXiv math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a monic complex polynomial f with roots r₁, …, rₙ listed with repetition, the discriminant is the product of (rᵢ − rⱼ)² over pairs i &lt; j. The resultant of f and g is the product of the values g(rᵢ).
 
@@ -1423,7 +1423,7 @@
 
 **Remember:** A primary ideal Q forces xy ∈ Q, x ∉ Q ⇒ yⁿ ∈ Q; irredundant intersections fix their prime radicals uniquely.
 
-*Rules out counterexamples.* Rank \#1307. MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings), 13E05. arXiv math.AC. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Rules out counterexamples.* Rank \#768. MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings), 13E05. arXiv math.AC. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A primary ideal Q is a proper ideal in which xy ∈ Q and x ∉ Q force yⁿ ∈ Q for some n &gt; 0. A primary decomposition, a finite intersection of primary ideals, is irredundant if no component can be deleted and the component radicals are distinct.
 
@@ -1442,7 +1442,7 @@
 
 **Remember:** Allowing a single denominator turns nonzero ideals into invertible fractional ideals forming a group.
 
-*Makes the theorem clean to state or prove.* Rank \#2259. MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings), 13F05, 13G05. arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#867. MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings), 13F05, 13G05. arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A fractional ideal of a domain R is an R-submodule I of the fraction field with a common denominator. That is, rI ⊆ R for some nonzero r in R. It is invertible if IJ = R for some fractional ideal J.
 
@@ -1458,7 +1458,7 @@
 
 **Remember:** Summing successive quotients gr<sub>I</sub>(R) = ⊕ Iⁿ/Iⁿ⁺¹ turns filtered local ideals into homogeneous graded rings.
 
-*Makes the theorem clean to state or prove.* Rank \#2959. MSC 13A30 (Associated graded rings of ideals (Rees ring, form ring), analytic spread and related topics), 13A02. arXiv math.AC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#6330. MSC 13A30 (Associated graded rings of ideals (Rees ring, form ring), analytic spread and related topics), 13A02. arXiv math.AC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The associated graded ring of a commutative ring R with respect to a proper ideal I is the graded ring gr<sub>I</sub>(R) = ⊕<sub>n ≥ 0</sub> Iⁿ/Iⁿ⁺¹, with multiplication induced from products in R. For an R-module M, gr<sub>I</sub>(M) = ⊕<sub>n ≥ 0</sub> IⁿM/Iⁿ⁺¹M is a graded module over gr<sub>I</sub>(R).
 
@@ -1476,7 +1476,7 @@
 
 **Remember:** Pseudoreflections (finite-order maps fixing a hyperplane) characterize finite groups with polynomial invariants.
 
-*Rules out counterexamples.* Rank \#2998. MSC 13A50 (Actions of groups on commutative rings; invariant theory), 20F55. arXiv math.AC, math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#4460. MSC 13A50 (Actions of groups on commutative rings; invariant theory), 20F55. arXiv math.AC, math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A pseudoreflection on a finite-dimensional complex vector space V is a linear transformation of finite order whose fixed-point subspace has codimension 1. A finite subgroup G ⊆ GL(V) acts on the polynomial ring S = Sym(V\*), with invariant subring S<sup>G</sup>.
 
@@ -1494,7 +1494,7 @@
 
 **Remember:** Packing powers Iⁿ into R\[It\] = ⊕ Iⁿtⁿ makes R\[It\] Noetherian, turning Artin–Rees into finite generation.
 
-*Makes the theorem clean to state or prove.* Rank \#3531. MSC 13A30 (Associated graded rings of ideals (Rees ring, form ring), analytic spread and related topics), 13E05. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#6717. MSC 13A30 (Associated graded rings of ideals (Rees ring, form ring), analytic spread and related topics), 13E05. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Rees algebra of an ideal I in a commutative ring R is the graded subring R\[It\] = ⊕<sub>n ≥ 0</sub> Iⁿtⁿ ⊆ R\[t\]. For an R-module M, the Rees module is ⊕<sub>n ≥ 0</sub> IⁿMtⁿ.
 
@@ -1513,7 +1513,7 @@
 
 **Remember:** Requiring every prime to intersect maximal ideals passes to affine algebras and lifts maximal preimages.
 
-*Makes the theorem clean to state or prove.* Rank \#5292. MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings), 13B10. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#7636. MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings), 13B10. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A commutative ring is a Jacobson ring (or Hilbert ring) if every prime ideal is an intersection of maximal ideals.
 
@@ -1532,7 +1532,7 @@
 
 **Remember:** An invariant projection obeying R(R(φ)ψ) = R(φ)R(ψ) pulls ideal generation back from A to A<sup>G</sup> (Hilbert finiteness).
 
-*Makes the theorem clean to state or prove.* Rank \#6209. MSC 13A50 (Actions of groups on commutative rings; invariant theory). arXiv math.AC, math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#7929. MSC 13A50 (Actions of groups on commutative rings; invariant theory). arXiv math.AC, math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a group G acting on a commutative algebra A, a Reynolds operator is a G-equivariant linear projection R: A → A<sup>G</sup> onto the invariant subring satisfying R(1) = 1 and the A<sup>G-module</sup> rule R(f·g) = f·R(g) for all f ∈ A<sup>G</sup> and g ∈ A.
 
@@ -1551,7 +1551,7 @@
 
 **Remember:** Sym(M) universally receives linear maps from M into commutative algebras, forcing Sym(M ⊕ N) ≅ Sym(M) ⊗ Sym(N).
 
-*True by definition. Confidence: medium.* Rank \#7796. MSC 13A02 (Graded rings), 15A69. arXiv math.AC. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition. Confidence: medium.* Rank \#2749. MSC 13A02 (Graded rings), 15A69. arXiv math.AC. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** For a module M over a commutative ring R, the symmetric algebra Sym(M) is the free commutative R-algebra on M. That is, every R-linear map from M to a commutative R-algebra A extends uniquely to an algebra map Sym(M) → A.
 
@@ -1567,7 +1567,7 @@
 
 **Remember:** Conjugation on diagonal matrices acts via the Weyl group Sₙ, making invariant polynomials symmetric.
 
-*Makes the theorem clean to state or prove.* Rank \#7832. MSC 13A50 (Actions of groups on commutative rings; invariant theory), 20G05, 20G20. arXiv math.RT, math.GR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#11023. MSC 13A50 (Actions of groups on commutative rings; invariant theory), 20G05, 20G20. arXiv math.RT, math.GR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let T be a maximal torus of a group G and N the group of elements g with gTg<sup>−1</sup> = T. The Weyl group is the quotient N/T. For GL<sub>n</sub> with T the diagonal matrices, N consists of the matrices with exactly one nonzero entry in each row and each column. So N/T is the group S<sub>n</sub> of permutations of the n coordinate directions, and it acts on a diagonal matrix by reordering its entries.
 
@@ -1583,7 +1583,7 @@
 
 **Remember:** Allowing \|a\| = 0 on a prime 𝔭 makes a valuation on A equivalent to 𝔭 plus a valuation ring of Frac(A/𝔭).
 
-*True by definition.* Rank \#12158. MSC 13A18 (Valuations and their generalizations for commutative rings), 13F30, 12J20. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#10214. MSC 13A18 (Valuations and their generalizations for commutative rings), 13F30, 12J20. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A valuation on a commutative ring A is a map \|·\| from A to Γ ∪ {0}. Here Γ is a totally ordered abelian group, written as multiplication, and 0 is an added element below every element of Γ. The map must satisfy \|ab\| = \|a\|\|b\|, \|a + b\| ≤ max(\|a\|, \|b\|), \|1\| = 1 and \|0\| = 0.
 
@@ -1603,7 +1603,7 @@
 
 **Remember:** Choosing algebraically independent y₁,…,y<sub>d</sub> making A finite over k\[y₁,…,y<sub>d</sub>\] transfers dimension and Nullstellensatz.
 
-*Makes the theorem clean to state or prove.* Rank \#760. MSC 13B02 (Extension theory of commutative rings), 13B21. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#3008. MSC 13B02 (Extension theory of commutative rings), 13B21. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A Noether normalization of a finitely generated commutative k-algebra A is a polynomial subalgebra S = k\[y₁, …, y<sub>d</sub>\] ⊆ A such that A is finitely generated as an S-module (hence integral over S).
 
@@ -1622,7 +1622,7 @@
 
 **Remember:** A coefficient field or Cohen ring inside a complete Noetherian local ring realizes it as a power series quotient.
 
-*Makes the theorem clean to state or prove.* Rank \#1341. MSC 13B35 (Completion of commutative rings), 13J10. arXiv math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#5750. MSC 13B35 (Completion of commutative rings), 13J10. arXiv math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A coefficient ring of a complete Noetherian local ring (R, 𝔪, k) is a subring mapping onto k—a field when char(R) = char(k), or a complete DVR with maximal ideal p when mixed characteristic.
 
@@ -1640,7 +1640,7 @@
 
 **Remember:** Integral equations lift prime chains upward (going-up) and, over normal domains, downward (going-down).
 
-*Makes the theorem clean to state or prove.* Rank \#1754. MSC 13B21 (Integral dependence in commutative rings; going up, going down), 13C15. arXiv math.AC. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#3124. MSC 13B21 (Integral dependence in commutative rings; going up, going down), 13C15. arXiv math.AC. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** An integral extension A ⊆ B has the going-up property if any inclusion 𝔭₁ ⊆ 𝔭₂ in A and prime 𝔮₁ lying over 𝔭₁ extend to 𝔮₁ ⊆ 𝔮₂ over 𝔭₂; going-down extends chains downward from 𝔮₂.
 
@@ -1658,7 +1658,7 @@
 
 **Remember:** I-adic completion packs compatible residues in R/Iⁿ; modulo nilpotent I/Iⁿ, units lift uniquely at every level.
 
-*True by definition. Confidence: medium.* Rank \#5333. MSC 13B35 (Completion of commutative rings), 13J10. arXiv math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition. Confidence: medium.* Rank \#6975. MSC 13B35 (Completion of commutative rings), 13J10. arXiv math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The I-adic completion of R is the ring of compatible systems of residues: one aₙ in R/Iⁿ for each n ≥ 1, with aₙ₊₁ reducing to aₙ (our own). Operations act on each residue separately (our own).
 
@@ -1674,7 +1674,7 @@
 
 **Remember:** A Noetherian ring is normal iff every height-1 local ring is regular (R₁) and depth ≥ min(2, ht 𝔭) (S₂).
 
-*Makes the theorem clean to state or prove.* Rank \#5371. MSC 13B22 (Integral closure of commutative rings and ideals), 13C15. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#10411. MSC 13B22 (Integral closure of commutative rings and ideals), 13C15. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a commutative Noetherian ring A, condition R<sub>k</sub> requires A\_𝔭 to be regular for every prime 𝔭 of height ≤ k, and condition S<sub>k</sub> requires depth(A\_𝔭) ≥ min(k, ht 𝔭) for every prime 𝔭.
 
@@ -1693,7 +1693,7 @@
 
 **Remember:** Lifting maps across nilpotent quotients C → C/N defines formal smoothness without coordinates or Jacobians.
 
-*True by definition.* Rank \#5406. MSC 13B40 (Étale and flat extensions; Henselization; Artin approximation), 14B25. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#8038. MSC 13B40 (Étale and flat extensions; Henselization; Artin approximation), 14B25. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A ring homomorphism A → B is formally smooth if for every A-algebra C and nilpotent ideal N ⊆ C, every A-algebra homomorphism B → C/N lifts to an A-algebra homomorphism B → C.
 
@@ -1711,7 +1711,7 @@
 
 **Remember:** An algebra is formally étale when maps lift uniquely modulo nilpotent ideals, which holds for every localization.
 
-*True by definition.* Rank \#7867. MSC 13B40 (Étale and flat extensions; Henselization; Artin approximation), 13B30. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#8558. MSC 13B40 (Étale and flat extensions; Henselization; Artin approximation), 13B30. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** An R-algebra A is formally étale if its maps lift uniquely across nilpotent thickenings. In detail, let I be a nilpotent ideal of an R-algebra B. Then each R-algebra map A → B/I lifts to exactly one R-algebra map A → B (our own).
 
@@ -1730,7 +1730,7 @@
 
 **Remember:** Testing r·t for integrality over R\[It\] puts all integral-closure elements into a subring, hence an ideal.
 
-*True by definition.* Rank \#9364. MSC 13B22 (Integral closure of commutative rings and ideals), 13A30. arXiv math.AC. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#12687. MSC 13B22 (Integral closure of commutative rings and ideals), 13A30. arXiv math.AC. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Rees algebra R\[It\] of an ideal I of R is the subring of R\[t\] generated by R and all a·t with a in I. The integral closure of I is the set of r in R for which r·t is integral over R\[It\]. Integral over a ring means being a root of a monic polynomial over it.
 
@@ -1746,7 +1746,7 @@
 
 **Remember:** The largest shared ideal 𝔣 = (R : R̃) inside a ring and its normalization isolates non-normal primes exactly.
 
-*Makes the theorem clean to state or prove.* Rank \#9401. MSC 13B22 (Integral closure of commutative rings and ideals), 13F05. arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#12439. MSC 13B22 (Integral closure of commutative rings and ideals), 13F05. arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For an extension of commutative rings R ⊆ S (typically S = R̃, the integral closure of R), the conductor ideal is 𝔣 = {r ∈ R : rS ⊆ R}, the largest ideal of S contained in R.
 
@@ -1764,7 +1764,7 @@
 
 **Remember:** Krull dimension is the supremum of lengths n of prime chains 𝔭₀ ⊊ … ⊊ 𝔭ₙ, matching algebraic variety dimension.
 
-*Makes the theorem clean to state or prove.* Rank \#141. MSC 13C15 (Dimension theory, depth, related commutative rings (catenary, etc.)). arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#115. MSC 13C15 (Dimension theory, depth, related commutative rings (catenary, etc.)). arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Krull dimension of a commutative ring R is the supremum of lengths n of strictly increasing chains of prime ideals 𝔭₀ ⊊ 𝔭₁ ⊊ … ⊊ 𝔭ₙ in R. The height of a prime 𝔭 is the Krull dimension of R\_𝔭.
 
@@ -1783,7 +1783,7 @@
 
 **Remember:** Faithfully flat S preserves exactness and kills no nonzero module under ⊗<sub>R</sub> S, so exactness descends.
 
-*True by definition. Confidence: medium.* Rank \#394. MSC 13C11 (Injective and flat modules and ideals in commutative rings), 13B40. arXiv math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition. Confidence: medium.* Rank \#2314. MSC 13C11 (Injective and flat modules and ideals in commutative rings), 13B40. arXiv math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An R-module S is faithfully flat if tensoring with S preserves exact sequences and kills no nonzero module, so N ⊗ S ≠ 0 whenever N ≠ 0 (our own).
 
@@ -1801,7 +1801,7 @@
 
 **Remember:** Each extra generator increases codimension by at most 1, so minimal primes over n generators have height at most n.
 
-*Makes the theorem clean to state or prove.* Rank \#404. MSC 13C15 (Dimension theory, depth, related commutative rings (catenary, etc.)), 13E05. arXiv math.AC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#2750. MSC 13C15 (Dimension theory, depth, related commutative rings (catenary, etc.)), 13E05. arXiv math.AC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The height ht(𝔭) of a prime ideal 𝔭 is the supremum of lengths of strictly ascending prime chains ending at 𝔭; a prime 𝔭 is minimal over an ideal I if no strictly smaller prime contains I.
 
@@ -1819,7 +1819,7 @@
 
 **Remember:** Associated primes are prime annihilators of module elements; over Noetherian rings their union is all zero divisors.
 
-*Makes the theorem clean to state or prove.* Rank \#1365. MSC 13C05 (Structure, classification theorems for modules and ideals in commutative rings), 13A15. arXiv math.AC. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#4296. MSC 13C05 (Structure, classification theorems for modules and ideals in commutative rings), 13A15. arXiv math.AC. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A prime ideal 𝔭 of a commutative ring R is an associated prime of an R-module M if 𝔭 = Ann(m) for some nonzero element m ∈ M (equivalently, R/𝔭 embeds in M).
 
@@ -1838,7 +1838,7 @@
 
 **Remember:** Testing injectivity only on ideals lets a map from a finite-gen ideal land in a finite subsum of injectives.
 
-*True by definition.* Rank \#1383. MSC 13C11 (Injective and flat modules and ideals in commutative rings), 13E05. arXiv math.AC. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*True by definition.* Rank \#5300. MSC 13C11 (Injective and flat modules and ideals in commutative rings), 13E05. arXiv math.AC. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A module Q over a ring R is injective if every map into Q from a submodule of a module extends to the whole module. Baer's test says that it is enough to extend every map from an ideal of R to all of R.
 
@@ -1854,7 +1854,7 @@
 
 **Remember:** Quillen patching reduces projective k\[x₁,…,xₙ\]-modules to local rings over monic steps, proving they are free.
 
-*Makes the theorem clean to state or prove.* Rank \#1785. MSC 13C10 (Projective and free modules and ideals in commutative rings), 13B25, 19A15. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#5056. MSC 13C10 (Projective and free modules and ideals in commutative rings), 13B25, 19A15. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A module P over a ring R is projective if it is a direct summand of a free R-module; over k\[x₁, …, xₙ\] these correspond geometrically to algebraic vector bundles on affine space 𝔸ⁿ.
 
@@ -1872,7 +1872,7 @@
 
 **Remember:** Depth is the least i with Extⁱ(R/I, M) ≠ 0; each regular element shifts it by 1, making maximal lengths equal.
 
-*True by definition.* Rank \#2298. MSC 13C15 (Dimension theory, depth, related commutative rings (catenary, etc.)), 13D07. arXiv math.AC. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#4154. MSC 13C15 (Dimension theory, depth, related commutative rings (catenary, etc.)), 13D07. arXiv math.AC. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Let M be a finitely generated module over a Noetherian ring R, and I an ideal with IM ≠ M. The depth of M in I is the first degree i with Extⁱ(R/I, M) ≠ 0 (our own). A sequence in I is M-regular if each element acts injectively on M modulo the earlier ones.
 
@@ -1892,7 +1892,7 @@
 
 **Remember:** Quotienting fractional ideals by principal ideals gives Cl(R), which is trivial iff a Dedekind domain is a UFD.
 
-*Makes the theorem clean to state or prove.* Rank \#3568. MSC 13C20 (Class groups), 13F05. arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#2036. MSC 13C20 (Class groups), 13F05. arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a Dedekind domain R with fraction field K, the ideal class group Cl(R) is the quotient J(R)/P(R) of the abelian group of nonzero fractional ideals (R-submodules I ⊆ K with rI ⊆ R for some r ≠ 0) by the subgroup of nonzero principal fractional ideals.
 
@@ -1911,7 +1911,7 @@
 
 **Remember:** Since pd + depth = depth R, a finite Cohen–Macaulay module over a regular subring has pd = 0, hence is free.
 
-*True by definition.* Rank \#3602. MSC 13C14 (Cohen-Macaulay modules), 13D05, 13H05. arXiv math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#1858. MSC 13C14 (Cohen-Macaulay modules), 13D05, 13H05. arXiv math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Noetherian local ring is Cohen–Macaulay when its depth, the length of a maximal regular sequence in its maximal ideal (our own), equals its Krull dimension. A sequence is regular if each element is a non-zero-divisor modulo the earlier ones.
 
@@ -1929,7 +1929,7 @@
 
 **Remember:** Primes with M\_𝔭 ≠ 0 form Supp(M) = V(Ann(M)), closed for finite modules and additive on exact sequences.
 
-*True by definition.* Rank \#3637. MSC 13C05 (Structure, classification theorems for modules and ideals in commutative rings), 13B30. arXiv math.AC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#6912. MSC 13C05 (Structure, classification theorems for modules and ideals in commutative rings), 13B30. arXiv math.AC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The support Supp(M) of an R-module M is the set of prime ideals 𝔭 of R for which the localization M\_𝔭 is nonzero.
 
@@ -1947,7 +1947,7 @@
 
 **Remember:** Rank-1 projective modules form an abelian group Pic(R) under ⊗<sub>R</sub> generalizing the ideal class group.
 
-*True by definition.* Rank \#3672. MSC 13C20 (Class groups), 13C10. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#710. MSC 13C20 (Class groups), 13C10. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An R-module L is invertible (locally free of rank 1) if L ⊗<sub>R</sub> M ≅ R for some R-module M. The Picard group Pic(R) is the abelian group of isomorphism classes of invertible R-modules under tensor product over R.
 
@@ -1965,7 +1965,7 @@
 
 **Remember:** Exactly d = dim(R) elements cutting an 𝔪-primary ideal realize Krull dimension via Artinian quotients.
 
-*True by definition.* Rank \#4524. MSC 13C15 (Dimension theory, depth, related commutative rings (catenary, etc.)), 13H99. arXiv math.AC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#7355. MSC 13C15 (Dimension theory, depth, related commutative rings (catenary, etc.)), 13H99. arXiv math.AC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In a Noetherian local ring (R, 𝔪) of Krull dimension d, a system of parameters is a sequence x₁, …, x<sub>d</sub> ∈ 𝔪 such that (x₁, …, x<sub>d</sub>) is 𝔪-primary (equivalently, R/(x₁, …, x<sub>d</sub>) is Artinian).
 
@@ -1983,7 +1983,7 @@
 
 **Remember:** Flat modules are exactly filtered colimits of finite free modules, making torsion-free PID modules flat.
 
-*True by definition. Confidence: medium.* Rank \#5437. MSC 13C11 (Injective and flat modules and ideals in commutative rings), 13D07. arXiv math.AC. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition. Confidence: medium.* Rank \#6229. MSC 13C11 (Injective and flat modules and ideals in commutative rings), 13D07. arXiv math.AC. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A module is flat if tensoring with it keeps exact sequences exact. By Lazard's criterion, an R-module is flat exactly when it is a filtered colimit, such as a directed union, of finitely generated free R-modules.
 
@@ -1999,7 +1999,7 @@
 
 **Remember:** Because every ideal of a PID is principal (a), extending maps from (a) reduces to dividing by a.
 
-*True by definition.* Rank \#5476. MSC 13C11 (Injective and flat modules and ideals in commutative rings), 13F10. arXiv math.AC. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#6286. MSC 13C11 (Injective and flat modules and ideals in commutative rings), 13F10. arXiv math.AC. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A module Q over a ring R is injective if every map into Q from a submodule of a module extends to the whole module. Baer's test says that it is enough to extend every map from an ideal of R to all of R. A module is divisible if multiplication by each nonzero scalar is onto.
 
@@ -2015,7 +2015,7 @@
 
 **Remember:** Equating local depth and dimension forces every associated prime to be minimal, ruling out embedded primes.
 
-*Rules out counterexamples.* Rank \#5512. MSC 13C14 (Cohen-Macaulay modules). arXiv math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#7686. MSC 13C14 (Cohen-Macaulay modules). arXiv math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A finitely generated module M over a Noetherian ring is Cohen–Macaulay if depth equals dimension for its localization at each prime of its support. The support is the set of primes where the localization is nonzero. Depth is the length of a longest sequence in the maximal ideal whose elements act injectively modulo the earlier ones.
 
@@ -2031,7 +2031,7 @@
 
 **Remember:** Over a complete local ring, Hom<sub>R</sub>(−, E(R/𝔪)) swaps Noetherian and Artinian modules with double dual R̂ = R.
 
-*Rules out counterexamples.* Rank \#6985. MSC 13C11 (Injective and flat modules and ideals in commutative rings), 13J10, 13D45. arXiv math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#10933. MSC 13C11 (Injective and flat modules and ideals in commutative rings), 13J10, 13D45. arXiv math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Noetherian local ring R with maximal ideal 𝔪 is complete if R equals its 𝔪-adic completion, the inverse limit of the rings R/𝔪ⁿ. The Matlis dual of a module M is D(M) = Hom<sub>R</sub>(M, E), with E an injective hull of R/𝔪 (our own).
 
@@ -2051,7 +2051,7 @@
 
 **Remember:** Equal lengths of saturated prime chains between 𝔭 ⊂ 𝔮 make codimension additive across quotients.
 
-*Rules out counterexamples.* Rank \#7024. MSC 13C15 (Dimension theory, depth, related commutative rings (catenary, etc.)), 13F40. arXiv math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#8822. MSC 13C15 (Dimension theory, depth, related commutative rings (catenary, etc.)), 13F40. arXiv math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A commutative ring R is catenary if for every pair of prime ideals 𝔭 ⊆ 𝔮, all maximal strictly increasing chains of prime ideals from 𝔭 to 𝔮 have the same finite length. R is universally catenary if every finitely generated R-algebra is catenary.
 
@@ -2069,7 +2069,7 @@
 
 **Remember:** Cutting a regular local ring by a regular sequence minimizes relations and forces Gorensteinness.
 
-*Makes the theorem clean to state or prove.* Rank \#7899. MSC 13C40 (Linkage, complete intersections and determinantal ideals), 13H10. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#9601. MSC 13C40 (Linkage, complete intersections and determinantal ideals), 13H10. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Noetherian local ring is a complete intersection ring if its completion is isomorphic to a regular local ring modulo an ideal generated by a regular sequence.
 
@@ -2088,7 +2088,7 @@
 
 **Remember:** Calling m torsion only when a non-zero-divisor kills it keeps free and flat modules torsion-free over all rings.
 
-*Rules out counterexamples.* Rank \#7943. MSC 13C12 (Torsion modules and ideals in commutative rings), 13C11. arXiv math.AC. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#9692. MSC 13C12 (Torsion modules and ideals in commutative rings), 13C11. arXiv math.AC. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** An element m of a module is torsion if rm = 0 for some ring element r that is not a zero divisor. The module is torsion-free if 0 is its only torsion element.
 
@@ -2104,7 +2104,7 @@
 
 **Remember:** Minors of order n − k of a presentation matrix give Fitₖ(M), characterizing locally free rank r by Fitᵣ = R, Fitᵣ₋₁ = 0.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11511. MSC 13C40 (Linkage, complete intersections and determinantal ideals), 14F06. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10070. MSC 13C40 (Linkage, complete intersections and determinantal ideals), 14F06. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Present a finitely generated module over a ring R by n generators and a matrix whose columns generate all relations among them. Its k-th Fitting ideal Fitₖ is generated by the minors of order n − k of this matrix. It is zero for k &lt; 0, and Fitₖ = R for k ≥ n (our own).
 
@@ -2122,7 +2122,7 @@
 
 **Remember:** Finiteness of projective dimension pins down pd<sub>R</sub>(M) + depth(M) = depth(R), bounding syzygy lengths by ring depth.
 
-*Makes the theorem clean to state or prove.* Rank \#773. MSC 13D05 (Homological dimension and commutative rings), 13C15. arXiv math.AC. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#4219. MSC 13D05 (Homological dimension and commutative rings), 13C15. arXiv math.AC. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Over a Noetherian local ring (R, 𝔪), the projective dimension pd<sub>R</sub>(M) is the shortest length of a projective resolution of M, and depth(M) is the length of a maximal M-regular sequence in 𝔪.
 
@@ -2140,7 +2140,7 @@
 
 **Remember:** Resolving M before tensoring defines Tor<sub>i</sub>(M, N), whose vanishing at i = 1 detects flatness homologically.
 
-*True by definition.* Rank \#1408. MSC 13D07 (Homological functors on modules of commutative rings (Tor, Ext, etc.)), 13C11. arXiv math.AC. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#4695. MSC 13D07 (Homological functors on modules of commutative rings (Tor, Ext, etc.)), 13C11. arXiv math.AC. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The Tor functors Tor<sub>i</sub><sup>R</sup>(M, N) are the left derived functors of the tensor product − ⊗R N, computed as the homology of P• ⊗R N for any projective resolution P• → M.
 
@@ -2158,7 +2158,7 @@
 
 **Remember:** Because pd(M) is the top i with Torᵢ(M, k) ≠ 0 and Koszul resolves k in n steps, every k\[x₁,…,xₙ\]-module has pd ≤ n.
 
-*True by definition.* Rank \#1810. MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 13D05. arXiv math.AC. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#2116. MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 13D05. arXiv math.AC. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Let S = k\[x₁,…,xₙ\] with k a field, and view k as the module S/(x₁,…,xₙ). The projective dimension of a nonzero finitely generated graded S-module M is the largest i with Torᵢ(M, k) ≠ 0, or infinity (our own).
 
@@ -2176,7 +2176,7 @@
 
 **Remember:** Calling a Noetherian local ring Gorenstein when id<sub>R</sub>(R) &lt; ∞ makes every regular ring Gorenstein via Serre.
 
-*True by definition.* Rank \#1843. MSC 13D07 (Homological functors on modules of commutative rings (Tor, Ext, etc.)), 13H10, 13D05. arXiv math.AC. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#2285. MSC 13D07 (Homological functors on modules of commutative rings (Tor, Ext, etc.)), 13H10, 13D05. arXiv math.AC. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A commutative Noetherian local ring R is Gorenstein if R, as a module over itself, has a finite injective resolution. A commutative Noetherian ring is Gorenstein if all its localizations at primes are (our own).
 
@@ -2196,7 +2196,7 @@
 
 **Remember:** Writing Γ<sub>a</sub>(M) = colim Hom(R/aⁿ, M) makes its derived functors Hⁱ<sub>a</sub>(M) equal colim Extⁱ(R/aⁿ, M).
 
-*True by definition.* Rank \#1867. MSC 13D45 (Local cohomology and commutative rings), 13D07. arXiv math.AC. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#1537. MSC 13D45 (Local cohomology and commutative rings), 13D07. arXiv math.AC. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For an ideal a of a ring A, the torsion functor Γₐ sends a module M to its elements killed by some power of a. This submodule is the union of the submodules Hom(A/aⁿ, M) (our own). Local cohomology Hⁱₐ is the i-th right derived functor of Γₐ.
 
@@ -2217,7 +2217,7 @@
 
 **Remember:** Tensoring the two-term complexes R → R (× fᵢ) builds K(f₁,…,fᵣ) as iterated cones with exact homology sequences.
 
-*True by definition.* Rank \#2330. MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 18G35. arXiv math.KT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#3771. MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 18G35. arXiv math.KT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Koszul complex of elements f₁, …, fᵣ of a commutative ring R is a tensor product over R of r two-term complexes. The i-th one is R → R, multiplication by fᵢ from degree one to degree zero (our own).
 
@@ -2233,7 +2233,7 @@
 
 **Remember:** Bounded complexes of finite projectives are exactly the objects of D(R) whose Hom commutes with all direct sums.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#2358. MSC 13D09 (Derived categories and commutative rings), 18G80. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#3686. MSC 13D09 (Derived categories and commutative rings), 18G80. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A complex of R-modules is perfect if it is quasi-isomorphic to a bounded complex of finite projective modules. An object K of the derived category D(R) is compact if maps out of K commute with arbitrary direct sums.
 
@@ -2252,7 +2252,7 @@
 
 **Remember:** Colengths ℓ(M/IⁿM) become polynomial for large n, with degree dim(M) and leading term giving multiplicity.
 
-*Makes the theorem clean to state or prove.* Rank \#2397. MSC 13D40 (Hilbert-Samuel and Hilbert-Kunz functions; Poincaré series), 13C15, 32S10. arXiv math.AC. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#5405. MSC 13D40 (Hilbert-Samuel and Hilbert-Kunz functions; Poincaré series), 13C15, 32S10. arXiv math.AC. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a finitely generated module M over a Noetherian local ring (R, 𝔪) and an 𝔪-primary ideal I, the Hilbert–Samuel function is χ<sub>M</sub><sup>I</sup>(n) = ℓ(M/IⁿM), the length of the Artinian quotient M/IⁿM.
 
@@ -2270,7 +2270,7 @@
 
 **Remember:** Deriving A ⊗<sub>A⊗A</sub> A gives Hochschild homology HH<sub>n</sub>(A/k), which equals Kähler n-forms Ωⁿ<sub>A/k</sub> for smooth algebras.
 
-*Makes the theorem clean to state or prove.* Rank \#2426. MSC 13D03 ((Co)homology of commutative rings and algebras (e.g., Hochschild, André-Quillen, cyclic, dihedral, etc.)), 13N05. arXiv math.AC, math.KT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#1827. MSC 13D03 ((Co)homology of commutative rings and algebras (e.g., Hochschild, André-Quillen, cyclic, dihedral, etc.)), 13N05. arXiv math.AC, math.KT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The Hochschild homology of a commutative k-algebra A is HH<sub>n</sub>(A/k) = Tor<sub>n</sub><sup>A ⊗<sub>k</sub> A</sup>(A, A) (when A is flat over k), computed by the bar complex with differential from alternating multiplications.
 
@@ -2288,7 +2288,7 @@
 
 **Remember:** Applying Ω(−/A) to a simplicial polynomial resolution of B defines L(B/A) and makes transitivity exact in all degrees.
 
-*Makes the theorem clean to state or prove.* Rank \#3035. MSC 13D03 ((Co)homology of commutative rings and algebras (e.g., Hochschild, André-Quillen, cyclic, dihedral, etc.)), 18G31. arXiv math.AC, math.CT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#1762. MSC 13D03 ((Co)homology of commutative rings and algebras (e.g., Hochschild, André-Quillen, cyclic, dihedral, etc.)), 18G31. arXiv math.AC, math.CT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The cotangent complex L(B/A) of an A-algebra B is the Kähler differentials of a resolution. Choose a cofibrant simplicial resolution P → B by polynomial A-algebras, and take the chain complex of Ω(P/A) ⊗<sub>P</sub> B (our own).
 
@@ -2309,7 +2309,7 @@
 
 **Remember:** Since Hⁱ\_𝔪(M) vanishes below depth and above dim and is nonzero at both, Cohen–Macaulay means one nonzero degree.
 
-*Makes the theorem clean to state or prove.* Rank \#3707. MSC 13D45 (Local cohomology and commutative rings), 13C14. arXiv math.AC. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#3935. MSC 13D45 (Local cohomology and commutative rings), 13C14. arXiv math.AC. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A nonzero finite module M over a Noetherian local ring is Cohen–Macaulay when its depth equals its dimension. The depth is the greatest length of a sequence in the maximal ideal 𝔪 whose terms are nonzerodivisors on M modulo the earlier terms. Local cohomology Hⁱ\_𝔪(M) is the i-th right derived functor of the functor of elements killed by a power of 𝔪.
 
@@ -2329,7 +2329,7 @@
 
 **Remember:** Requiring differential entries to lie in 𝔪 kills differentials mod 𝔪, making resolution length equal pd(M).
 
-*True by definition.* Rank \#5546. MSC 13D05 (Homological dimension and commutative rings). arXiv math.AC. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#8108. MSC 13D05 (Homological dimension and commutative rings). arXiv math.AC. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A free resolution over a Noetherian local ring is minimal if all matrix entries of its differentials lie in the maximal ideal (our own). Equivalently, each differential becomes zero after tensoring with the residue field (our own).
 
@@ -2345,7 +2345,7 @@
 
 **Remember:** Additivity of Hilbert series along a finite graded free resolution yields P(t)/(1 − t)ⁿ and the Hilbert polynomial.
 
-*Makes the theorem clean to state or prove.* Rank \#7057. MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 13D40. arXiv math.AC. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#6219. MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 13D40. arXiv math.AC. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Let S = k\[x₁,…,xₙ\] with k a field and each variable of degree one. The Hilbert series of a finitely generated graded S-module M is ∑ dimₖ(M<sub>d</sub>) tᵈ, where M<sub>d</sub> is the degree-d part (our own).
 
@@ -2363,7 +2363,7 @@
 
 **Remember:** Computing Hⁱ<sub>I</sub>(M) from the r-term Čech complex on I = (f₁,…,fᵣ) forces vanishing for all i &gt; r.
 
-*True by definition.* Rank \#7097. MSC 13D45 (Local cohomology and commutative rings). arXiv math.AC. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#9323. MSC 13D45 (Local cohomology and commutative rings). arXiv math.AC. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Let f₁,…,fᵣ generate an ideal of a ring, and let M be a module. The augmented Čech complex of M has in degree j the sum of the localizations of M at the products of j distinct generators. It has terms only for 0 ≤ j ≤ r, and its differentials are alternating sums of localization maps (our own).
 
@@ -2379,7 +2379,7 @@
 
 **Remember:** Dimensions μᵢ(𝔭, M) of Extⁱ(κ(𝔭), M\_𝔭) count copies of E(R/𝔭) in the i-th minimal injective term.
 
-*True by definition.* Rank \#7977. MSC 13D05 (Homological dimension and commutative rings), 13C11. arXiv math.AC. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#11229. MSC 13D05 (Homological dimension and commutative rings), 13C11. arXiv math.AC. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The i-th Bass number of a module M over a commutative Noetherian ring R at a prime 𝔭 is μᵢ(𝔭, M) = dim<sub>κ(𝔭)</sub> Extⁱ<sub>R\_𝔭</sub>(κ(𝔭), M\_𝔭), where κ(𝔭) is the residue field at 𝔭.
 
@@ -2397,7 +2397,7 @@
 
 **Remember:** Quotienting Mod(R) by a hereditary torsion class 𝒯 gives an abelian localization with exact projection.
 
-*True by definition.* Rank \#10673. MSC 13D30 (Torsion theory for commutative rings), 13C60. arXiv math.AC, math.CT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#12608. MSC 13D30 (Torsion theory for commutative rings), 13C60. arXiv math.AC, math.CT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A hereditary torsion class 𝒯 in Mod(R) is a full subcategory closed under submodules, quotients, extensions, and arbitrary direct sums (equivalently, a localizing Serre subcategory). Its Serre quotient Mod(R)/𝒯 formally inverts maps with kernel and cokernel in 𝒯.
 
@@ -2415,7 +2415,7 @@
 
 **Remember:** Grading Stanley–Reisner ring k\[Δ\] by ℕⁿ lets Hochster's formula read Torᵢ(k\[Δ\], k) off reduced simplicial homology.
 
-*Makes the theorem clean to state or prove.* Rank \#11139. MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 13F55, 05E45. arXiv math.AC, math.CO. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#8146. MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 13F55, 05E45. arXiv math.AC, math.CO. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The face ring k\[Δ\] of a simplicial complex Δ on n vertices is k\[x₁,…,xₙ\] modulo the squarefree monomials of nonfaces. Grade it finely, with xⱼ in its own degree eⱼ, and let β(i,b) be the dimension of Torᵢ(k\[Δ\], k) in degree b (our own).
 
@@ -2433,7 +2433,7 @@
 
 **Remember:** Buchsbaum–Eisenbud tests exactness of a finite free complex purely by rank sums and depths of minor ideals.
 
-*Makes the theorem clean to state or prove.* Rank \#11847. MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 13C15. arXiv math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#12023. MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 13C15. arXiv math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Let φ be a map of finite free modules over a nonzero commutative ring. Its rank is the largest size of a nonzero minor of its matrix, where the empty minor counts as 1. I(φ) is the ideal generated by the minors of that size (our own).
 
@@ -2451,7 +2451,7 @@
 
 **Remember:** Nilpotence of the Jacobson radical gives field-module layers, making Artinian iff Noetherian of dim 0.
 
-*Makes the theorem clean to state or prove.* Rank \#2461. MSC 13E10 (Commutative Artinian rings and modules, finite-dimensional algebras), 13E05. arXiv math.AC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#6087. MSC 13E10 (Commutative Artinian rings and modules, finite-dimensional algebras), 13E05. arXiv math.AC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A commutative ring R is Artinian if ideals satisfy DCC, Noetherian if ideals satisfy ACC, and of Krull dimension zero if every prime ideal of R is maximal.
 
@@ -2469,7 +2469,7 @@
 
 **Remember:** A maximal non-finitely-generated ideal must be prime, so testing only prime ideals certifies a ring is Noetherian.
 
-*Makes the theorem clean to state or prove.* Rank \#4560. MSC 13E05 (Commutative Noetherian rings and modules), 13A15. arXiv math.AC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#7366. MSC 13E05 (Commutative Noetherian rings and modules), 13A15. arXiv math.AC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A commutative ring R is Noetherian if every ideal of R is finitely generated; a prime ideal 𝔭 is proper with ab ∈ 𝔭 forcing a ∈ 𝔭 or b ∈ 𝔭.
 
@@ -2487,7 +2487,7 @@
 
 **Remember:** A finitely presented flat module is projective and locally free, linking flatness to vector bundles.
 
-*Rules out counterexamples.* Rank \#5583. MSC 13E15 (Commutative rings and modules of finite generation or presentation; number of generators), 13C11, 13C10. arXiv math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Rules out counterexamples.* Rank \#8192. MSC 13E15 (Commutative rings and modules of finite generation or presentation; number of generators), 13C11, 13C10. arXiv math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** An R-module is finitely presented if it is the cokernel of a map between finite free R-modules, and flat if tensoring with it preserves injections (our own).
 
@@ -2506,7 +2506,7 @@
 
 **Remember:** Finitely many generators and relations let Hom(N, −) commute with every filtered colimit of modules.
 
-*True by definition.* Rank \#5624. MSC 13E15 (Commutative rings and modules of finite generation or presentation; number of generators), 18A30. arXiv math.AC, math.CT. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#6832. MSC 13E15 (Commutative rings and modules of finite generation or presentation; number of generators), 18A30. arXiv math.AC, math.CT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** An R-module N is finitely presented if it is the cokernel of a map between two finite free R-modules. So a map out of N is fixed by finitely many generator images that satisfy finitely many relations.
 
@@ -2526,7 +2526,7 @@
 
 **Remember:** Collecting finitely many structure constants in B makes B a Noetherian subalgebra over which C is already finite.
 
-*Makes the theorem clean to state or prove.* Rank \#5663. MSC 13E15 (Commutative rings and modules of finite generation or presentation; number of generators), 13B02. arXiv math.AC. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#9571. MSC 13E15 (Commutative rings and modules of finite generation or presentation; number of generators), 13B02. arXiv math.AC. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For commutative algebras A ⊆ B ⊆ C, C is of finite type over A if C = A\[c₁, …, c<sub>m</sub>\] is a finitely generated A-algebra, and C is finite over B if C is a finitely generated B-module.
 
@@ -2544,7 +2544,7 @@
 
 **Remember:** When B is a Noetherian ring finite as an A-module, descending chain tests force the subring A to be Noetherian too.
 
-*Makes the theorem clean to state or prove.* Rank \#8753. MSC 13E05 (Commutative Noetherian rings and modules), 13B02. arXiv math.AC. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#12278. MSC 13E05 (Commutative Noetherian rings and modules), 13B02. arXiv math.AC. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A ring extension A ⊆ B is finite if B is finitely generated as an A-module.
 
@@ -2562,7 +2562,7 @@
 
 **Remember:** Maximizing local generator count μ(M\_𝔭) + dim(R/𝔭) over Supp(M) upper-bounds the global generators μ(M).
 
-*Makes the theorem clean to state or prove.* Rank \#8787. MSC 13E15 (Commutative rings and modules of finite generation or presentation; number of generators), 13C15, 19A15. arXiv math.AC, math.KT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#10481. MSC 13E15 (Commutative rings and modules of finite generation or presentation; number of generators), 13C15, 19A15. arXiv math.AC, math.KT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a finitely generated module M over a commutative Noetherian ring R, μ<sub>R</sub>(M) denotes the minimum number of generators of M, and μ(M\_𝔭) = dim<sub>κ(𝔭)</sub>(M\_𝔭/𝔭M\_𝔭) by Nakayama's lemma.
 
@@ -2580,7 +2580,7 @@
 
 **Remember:** A ring is coherent when every finitely generated ideal is finitely presented, keeping relation kernels finite.
 
-*True by definition. Confidence: medium.* Rank \#12178. MSC 13E15 (Commutative rings and modules of finite generation or presentation; number of generators), 13D02. arXiv math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition. Confidence: medium.* Rank \#12308. MSC 13E15 (Commutative rings and modules of finite generation or presentation; number of generators), 13D02. arXiv math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A commutative ring is coherent if every map between finitely presented modules, cokernels of maps between finite free modules, has a finitely presented kernel (our own).
 
@@ -2596,7 +2596,7 @@
 
 **Remember:** A ℤ-valued valuation v makes R = {v ≥ 0} a local PID whose every nonzero ideal is (πⁿ) for v(π) = 1.
 
-*True by definition. Confidence: medium.* Rank \#2485. MSC 13F30 (Valuation rings), 12J10. arXiv math.AC. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*True by definition. Confidence: medium.* Rank \#4803. MSC 13F30 (Valuation rings), 12J10. arXiv math.AC. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A discrete valuation on a field is a map v from the nonzero elements onto ℤ. It satisfies v(xy) = v(x) + v(y) and v(x + y) ≥ min(v(x), v(y)). Its discrete valuation ring is 0 together with the elements x with v(x) ≥ 0.
 
@@ -2612,7 +2612,7 @@
 
 **Remember:** A subring holding x or x⁻¹ for every nonzero x ∈ K has linearly ordered ideals and captures integral closure.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#3733. MSC 13F30 (Valuation rings), 13B22. arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#1673. MSC 13F30 (Valuation rings), 13B22. arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A valuation ring of a field K is a subring D such that, for every nonzero x in K, x or 1/x lies in D.
 
@@ -2630,7 +2630,7 @@
 
 **Remember:** In dim 1, finite colength of nonzero ideals keeps every overring in a finite field extension Noetherian.
 
-*Makes the theorem clean to state or prove.* Rank \#4593. MSC 13F05 (Dedekind, Prüfer, Krull and Mori rings and their generalizations), 13B22, 13E05. arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#8271. MSC 13F05 (Dedekind, Prüfer, Krull and Mori rings and their generalizations), 13B22, 13E05. arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An overring B of a one-dimensional reduced Noetherian ring A inside a finite extension L of its total ring of fractions is any intermediate subring A ⊆ B ⊆ L.
 
@@ -2648,7 +2648,7 @@
 
 **Remember:** Ordering K×/R× by divisibility in R builds a totally ordered value group whose nonnegative part is R.
 
-*True by definition.* Rank \#7134. MSC 13F30 (Valuation rings), 12J20. arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#2424. MSC 13F30 (Valuation rings), 12J20. arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A valuation on a field K is a homomorphism v from the multiplicative group K× to any totally ordered abelian group. It must satisfy v(x+y) ≥ min(v(x),v(y)), with v(0) = ∞ (our own). A valuation ring D of K is a subring that contains x or x⁻¹ for every x ∈ K×.
 
@@ -2666,7 +2666,7 @@
 
 **Remember:** Kernels of monomial maps are generated by binomials x<sup>u</sup> − x<sup>v</sup> encoding lattice relations of toric rings.
 
-*True by definition.* Rank \#7174. MSC 13F65 (Commutative rings defined by binomial ideals, toric rings, etc.), 14M25. arXiv math.AC, math.AG, math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#10616. MSC 13F65 (Commutative rings defined by binomial ideals, toric rings, etc.), 14M25. arXiv math.AC, math.AG, math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A toric ideal I<sub>A</sub> ⊆ k\[x₁, …, xₙ\] is the kernel of a k-algebra map k\[x₁, …, xₙ\] → k\[t₁<sup>±1</sup>, …, t<sub>d</sub><sup>±1</sup>\] sending each x<sub>i</sub> to a Laurent monomial t<sup>a<sub>i</sub></sup>; it is a prime ideal generated by differences of two monomials x<sup>u</sup> − x<sup>v</sup>.
 
@@ -2684,7 +2684,7 @@
 
 **Remember:** Allowing zero divisors in a principal ideal ring produces a finite product of PIDs and special local Artinian PIRs.
 
-*Makes the theorem clean to state or prove.* Rank \#8019. MSC 13F10 (Principal ideal rings), 13E10. arXiv math.AC. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#8961. MSC 13F10 (Principal ideal rings), 13E10. arXiv math.AC. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A commutative principal ideal ring (PIR) is a ring in which every ideal is generated by one element. A special principal ring is a local Artinian PIR, whose only ideals are powers of its maximal ideal (π).
 
@@ -2702,7 +2702,7 @@
 
 **Remember:** Making every two-generator ideal (a, b) principal preserves Bézout's identity and gcds without ACC.
 
-*True by definition.* Rank \#8057. MSC 13F05 (Dedekind, Prüfer, Krull and Mori rings and their generalizations), 13F10, 13G05. arXiv math.AC, math.RA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#8064. MSC 13F05 (Dedekind, Prüfer, Krull and Mori rings and their generalizations), 13F10, 13G05. arXiv math.AC, math.RA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A Bézout domain is an integral domain in which every finitely generated ideal is principal (equivalently, the sum of any two principal ideals is principal).
 
@@ -2720,7 +2720,7 @@
 
 **Remember:** Mapping sequences to ghost components wₙ = ∑<sub>d\|n</sub> d·a<sub>d</sub><sup>n/d</sup> turns Witt ring operations into entrywise arithmetic.
 
-*True by definition.* Rank \#8828. MSC 13F35 (Witt vectors and related rings). arXiv math.AC. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#9093. MSC 13F35 (Witt vectors and related rings). arXiv math.AC. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The big Witt vectors of a commutative ℚ-algebra A are the sequences (a₁,a₂,…) in A. The ghost components of a sequence are wₙ = ∑<sub>d∣n</sub> d·a<sub>d</sub><sup>(n/d)</sup>. Sequences add and multiply so that their ghost components add and multiply entrywise (our own).
 
@@ -2736,7 +2736,7 @@
 
 **Remember:** Invertible Frobenius lift plus p-completeness makes A ↦ A/p inverse to the Witt vector functor W.
 
-*Rules out counterexamples.* Rank \#8856. MSC 13F35 (Witt vectors and related rings), 13A35. arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#11113. MSC 13F35 (Witt vectors and related rings), 13A35. arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Fix a prime p. A δ-ring is a commutative ring A with a map δ, under rules that make φ(x) = xᵖ + pδ(x) a ring endomorphism. It is perfect if this Frobenius lift φ is bijective, and p-adically complete if the canonical map A → limₙ A/pⁿA is bijective.
 
@@ -2754,7 +2754,7 @@
 
 **Remember:** Intersecting height-one DVRs of finite character uniquely records every nonzero element's prime divisors up to units.
 
-*Makes the theorem clean to state or prove.* Rank \#9433. MSC 13F05 (Dedekind, Prüfer, Krull and Mori rings and their generalizations), 13A05. arXiv math.AC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#10534. MSC 13F05 (Dedekind, Prüfer, Krull and Mori rings and their generalizations), 13A05. arXiv math.AC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An integral domain A is a Krull domain if A\_𝔭 is a discrete valuation ring for every height-one prime 𝔭, A equals the intersection of all such A\_𝔭 in its fraction field, and every nonzero element lies in only finitely many height-one primes.
 
@@ -2773,7 +2773,7 @@
 
 **Remember:** Axiomatizing δ(x) = (φ(x) − xᵖ)/p makes φ(x) = xᵖ + pδ(x) a canonical Frobenius lift even with p-torsion.
 
-*True by definition.* Rank \#9470. MSC 13F35 (Witt vectors and related rings), 14F30. arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#10568. MSC 13F35 (Witt vectors and related rings), 14F30. arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Fix a prime p. A δ-ring is a commutative ring A with a map δ: A → A such that δ(0)=δ(1)=0, δ(x+y)=δ(x)+δ(y)+(xᵖ+yᵖ−(x+y)ᵖ)/p and δ(xy)=xᵖδ(y)+yᵖδ(x)+pδ(x)δ(y) (our own). The quotient by p is taken in ℤ\[x,y\], where p divides xᵖ+yᵖ−(x+y)ᵖ (our own).
 
@@ -2793,7 +2793,7 @@
 
 **Remember:** Defining Prüfer domains by flatness of torsion-free modules makes their tensor products stay torsion-free.
 
-*True by definition.* Rank \#9506. MSC 13F05 (Dedekind, Prüfer, Krull and Mori rings and their generalizations), 13C11. arXiv math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#10815. MSC 13F05 (Dedekind, Prüfer, Krull and Mori rings and their generalizations), 13C11. arXiv math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A module over an integral domain is torsion-free if multiplication by each nonzero scalar is injective, and flat if tensoring with it preserves injections. A Prüfer domain is an integral domain over which every torsion-free module is flat (our own).
 
@@ -2809,7 +2809,7 @@
 
 **Remember:** Finite integral closure for every quotient domain R/𝔭 in finite extensions survives all affine algebras.
 
-*Rules out counterexamples.* Rank \#9542. MSC 13F40 (Excellent rings), 13B22. arXiv math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Rules out counterexamples.* Rank \#11874. MSC 13F40 (Excellent rings), 13B22. arXiv math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** An integral domain A is Japanese (N-2) if its integral closure in every finite extension of its fraction field is a finite A-module. A Nagata ring (universally Japanese Noetherian ring) is a Noetherian ring R such that R/𝔭 is Japanese for every prime 𝔭.
 
@@ -2827,7 +2827,7 @@
 
 **Remember:** Regular formal fibers R\_𝔭 → R̂\_𝔭 make completion preserve normality, reducedness, and Cohen–Macaulayness.
 
-*Rules out counterexamples.* Rank \#10145. MSC 13F40 (Excellent rings), 13B35. arXiv math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#11590. MSC 13F40 (Excellent rings), 13B35. arXiv math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Noetherian ring R is a G-ring (Grothendieck ring) if for every prime ideal 𝔭, the completion map R\_𝔭 → R̂\_𝔭 is a regular homomorphism—flat with geometrically regular fibers over all primes of R\_𝔭.
 
@@ -2845,7 +2845,7 @@
 
 **Remember:** Requiring reduced R to solve s² = x, s³ = y whenever x³ = y² eliminates cusps and characterizes Pic(R) ≅ Pic(R\[t\]).
 
-*True by definition.* Rank \#10185. MSC 13F45 (Seminormal rings), 13C20, 14M05. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#10922. MSC 13F45 (Seminormal rings), 13C20, 14M05. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A commutative reduced ring R is seminormal if whenever x, y ∈ R satisfy x³ = y², there exists s ∈ R with s² = x and s³ = y (Swan's intrinsic characterization of Traverso's seminormality).
 
@@ -2863,7 +2863,7 @@
 
 **Remember:** Straightening incomparable poset products into smaller chains gives a standard monomial basis and CMness.
 
-*True by definition.* Rank \#10227. MSC 13F50 (Rings with straightening laws, Hodge algebras), 13C40. arXiv math.AC, math.CO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#12515. MSC 13F50 (Rings with straightening laws, Hodge algebras), 13C40. arXiv math.AC, math.CO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A Hodge algebra (or ring with straightening law) over a ring R is a commutative R-algebra generated by a finite poset H whose standard monomials (products along chains in H) form a free R-basis, with every incomparable product xy rewriting as a linear combination of strictly smaller standard monomials.
 
@@ -2881,7 +2881,7 @@
 
 **Remember:** Defining δ-rings via sections A → W₂(A) makes W(R) right adjoint to forgetting the δ-structure.
 
-*Makes the theorem clean to state or prove.* Rank \#10265. MSC 13F35 (Witt vectors and related rings). arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove.* Rank \#9437. MSC 13F35 (Witt vectors and related rings). arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** For a prime p, the length-two Witt vectors W₂(A) of a ring A are the pairs (a₀,a₁) in A, with Witt operations that we omit. A δ-ring is a commutative ring A with a ring map A → W₂(A) whose first coordinate is the identity (our own). A δ-ring map is a ring map that commutes with these maps.
 
@@ -2902,7 +2902,7 @@
 
 **Remember:** Universal catenarity, regular formal fibers, and open regular loci make normalization finite and well-behaved.
 
-*Rules out counterexamples.* Rank \#10709. MSC 13F40 (Excellent rings). arXiv math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Rules out counterexamples.* Rank \#7411. MSC 13F40 (Excellent rings). arXiv math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A Noetherian ring A is excellent when each local ring of A maps to its completion with geometrically regular fibers, a strong form of nonsingular. Also, in every finite type A-algebra, the primes with regular local ring must form an open set. Also, A must be universally catenary: in every finite type A-algebra, all saturated chains of primes between two fixed primes have the same length (our own).
 
@@ -2920,7 +2920,7 @@
 
 **Remember:** ACC on divisorial ideals I = (I⁻¹)⁻¹ unifies Noetherian and Krull domains and ensures atomic factorings.
 
-*True by definition.* Rank \#11172. MSC 13F05 (Dedekind, Prüfer, Krull and Mori rings and their generalizations). arXiv math.AC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#12807. MSC 13F05 (Dedekind, Prüfer, Krull and Mori rings and their generalizations). arXiv math.AC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A fractional ideal I of a domain R is divisorial if I = (R : (R : I)). A Mori domain is an integral domain satisfying the ascending chain condition on integral divisorial ideals.
 
@@ -2938,7 +2938,7 @@
 
 **Remember:** Requiring equal irreducible-factor lengths defines half-factorial domains, matching class number ≤ 2.
 
-*True by definition.* Rank \#11538. MSC 13F15 (Commutative rings defined by factorization properties (e.g., atomic, factorial, half-factorial)), 13F05. arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#11908. MSC 13F15 (Commutative rings defined by factorization properties (e.g., atomic, factorial, half-factorial)), 13F05. arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An atomic integral domain R is a half-factorial domain (HFD) if whenever p₁⋯p<sub>m</sub> = q₁⋯q<sub>n</sub> are two factorizations of a nonzero nonunit into irreducible elements, their lengths agree (m = n).
 
@@ -2956,7 +2956,7 @@
 
 **Remember:** Allowing only finitely many support exponents below each g ∈ G keeps every convolution sum finite.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#11869. MSC 13F25 (Formal power series rings), 12J25, 16W60. arXiv math.AC, math.SG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples. Confidence: medium.* Rank \#9614. MSC 13F25 (Formal power series rings), 12J25, 16W60. arXiv math.AC, math.SG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let G be a totally ordered abelian group and k a commutative ring. A Novikov series is a function G → k with left-finite support: below each element of G, only finitely many values are nonzero. Series add pointwise and multiply by convolution, (fg)(z) = ∑<sub>x+y=z</sub> f(x)g(y).
 
@@ -2972,7 +2972,7 @@
 
 **Remember:** Requiring every nonzero finitely generated ideal to be invertible makes every prime localization a valuation ring.
 
-*True by definition.* Rank \#8093. MSC 13G05 (Integral domains), 13F05. arXiv math.AC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#9191. MSC 13G05 (Integral domains), 13F05. arXiv math.AC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A Prüfer domain is an integral domain in which every nonzero finitely generated ideal I is invertible, meaning I · I⁻¹ = R where I⁻¹ = {x ∈ Frac(R) : xI ⊆ R}.
 
@@ -2990,7 +2990,7 @@
 
 **Remember:** A Noetherian local ring is regular when dim R equals the minimum generators of 𝔪, defining smoothness without embeddings.
 
-*True by definition.* Rank \#292. MSC 13H05 (Regular local rings), 14B05. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#775. MSC 13H05 (Regular local rings), 14B05. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Noetherian local ring is regular if its Krull dimension equals the minimum number of generators of its maximal ideal.
 
@@ -3009,7 +3009,7 @@
 
 **Remember:** Serre's theorem equates regularity with finite global dimension, immediately passing regularity to every localization.
 
-*True by definition.* Rank \#412. MSC 13H05 (Regular local rings), 13D05. arXiv math.AC. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#530. MSC 13H05 (Regular local rings), 13D05. arXiv math.AC. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A Noetherian local ring is regular if it has finite global dimension: every module has a projective resolution of length at most one fixed bound (our own).
 
@@ -3027,7 +3027,7 @@
 
 **Remember:** Requiring depth R = dim R forces every dim-dropping parameter sequence to be regular, ensuring unmixedness.
 
-*True by definition.* Rank \#975. MSC 13H10 (Special types (Cohen-Macaulay, Gorenstein, Buchsbaum, etc.)). arXiv math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#2392. MSC 13H10 (Special types (Cohen-Macaulay, Gorenstein, Buchsbaum, etc.)). arXiv math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** In a Noetherian local ring of dimension d, a system of parameters is d elements of the maximal ideal whose quotient has dimension zero. The ring is Cohen–Macaulay exactly when every system of parameters is a regular sequence, each element a nonzerodivisor modulo the earlier ones.
 
@@ -3043,7 +3043,7 @@
 
 **Remember:** A system of parameters is d = dim R elements with 𝔪-primary ideal, matching Krull dimension to minimal generator count.
 
-*True by definition.* Rank \#3075. MSC 13H05 (Regular local rings), 13C15. arXiv math.AC. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#5724. MSC 13H05 (Regular local rings), 13C15. arXiv math.AC. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** In a Noetherian local ring (R, 𝔪) of Krull dimension d, a system of parameters is a sequence x<sub>1</sub>, …, x<sub>d</sub> in 𝔪 whose ideal (x<sub>1</sub>, …, x<sub>d</sub>) is 𝔪-primary, meaning its radical is 𝔪 (equivalently, R/(x<sub>1</sub>, …, x<sub>d</sub>) is Artinian).
 
@@ -3061,7 +3061,7 @@
 
 **Remember:** Over a regular local ring, χ(M, N) = ∑ (−1)ⁱ length Torᵢ(M, N) corrects naive length by higher Tor error terms.
 
-*Rules out counterexamples.* Rank \#3763. MSC 13H15 (Multiplicity theory and related topics), 13D07, 14C17. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Rules out counterexamples.* Rank \#6723. MSC 13H15 (Multiplicity theory and related topics), 13D07, 14C17. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For finite modules M, N over a regular local ring A with M ⊗ N of finite length, Serre's multiplicity is χ(M,N) = ∑ᵢ (−1)ⁱ length<sub>A</sub> Torᵢᴬ(M,N). The sum is finite because Tor vanishes above dim A (our own).
 
@@ -3079,7 +3079,7 @@
 
 **Remember:** A canonical module ω<sub>R</sub> represents Matlis-dual top local cohomology, making a CM local ring Gorenstein iff ω<sub>R</sub> ≅ R.
 
-*True by definition.* Rank \#3799. MSC 13H10 (Special types (Cohen-Macaulay, Gorenstein, Buchsbaum, etc.)), 13D45, 13C13. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#9226. MSC 13H10 (Special types (Cohen-Macaulay, Gorenstein, Buchsbaum, etc.)), 13D45, 13C13. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Over a Cohen–Macaulay Noetherian local ring (R, 𝔪) of dimension d, a dualizing (or canonical) module ω<sub>R</sub> is a maximal Cohen–Macaulay module of finite injective dimension and type 1, equivalently satisfying Hom<sub>R</sub>(ω<sub>R</sub>, E(R/𝔪)) ≅ H\_𝔪ᵈ(R) after completion.
 
@@ -3097,7 +3097,7 @@
 
 **Remember:** A Noetherian local ring has finite ideal generation, making Artin–Rees and Nakayama force ⋂ 𝔪ⁿ = 0.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#4631. MSC 13H99 (Local rings and semilocal rings), 13J10. arXiv math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples. Confidence: medium.* Rank \#1207. MSC 13H99 (Local rings and semilocal rings), 13J10. arXiv math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Noetherian local ring is a commutative ring with exactly one maximal ideal in which every ideal is finitely generated. In the historical convention, this was simply called a local ring.
 
@@ -3115,7 +3115,7 @@
 
 **Remember:** Defining a ring as Cohen–Macaulay via depth = dim at every prime makes localizations automatically Cohen–Macaulay.
 
-*True by definition.* Rank \#6240. MSC 13H10 (Special types (Cohen-Macaulay, Gorenstein, Buchsbaum, etc.)), 13B30. arXiv math.AC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#8770. MSC 13H10 (Special types (Cohen-Macaulay, Gorenstein, Buchsbaum, etc.)), 13B30. arXiv math.AC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Noetherian ring R is Cohen–Macaulay if, for every prime 𝔭, the depth of the local ring R\_𝔭 equals its dimension. The depth is the greatest length of a sequence in the maximal ideal whose terms are nonzerodivisors modulo the earlier terms (our own).
 
@@ -3133,7 +3133,7 @@
 
 **Remember:** Defining Gorenstein local rings by a regular sequence leaving a 1-dimensional socle lets any regular quotient reuse it.
 
-*True by definition.* Rank \#7207. MSC 13H10 (Special types (Cohen-Macaulay, Gorenstein, Buchsbaum, etc.)). arXiv math.AC. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#8125. MSC 13H10 (Special types (Cohen-Macaulay, Gorenstein, Buchsbaum, etc.)). arXiv math.AC. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A Noetherian local ring is Gorenstein if some regular sequence in its maximal ideal leaves a quotient of dimension zero with a one-dimensional socle. The socle is the set of elements killed by the maximal ideal, and regular means each element is a nonzerodivisor modulo the earlier ones.
 
@@ -3153,7 +3153,7 @@
 
 **Remember:** Calling r integral over I when rⁿ + ∑ aᵢrⁿ⁻ⁱ = 0 (aᵢ ∈ Iⁱ) characterizes equal multiplicities in quasi-unmixed rings.
 
-*True by definition.* Rank \#8129. MSC 13H15 (Multiplicity theory and related topics), 13B22. arXiv math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#12057. MSC 13H15 (Multiplicity theory and related topics), 13B22. arXiv math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** An element r of a commutative ring R is integral over an ideal I if it satisfies an equation rⁿ + a<sub>1</sub> rⁿ⁻¹ + ⋯ + a<sub>n</sub> = 0 with a<sub>i</sub> ∈ Iⁱ for each i. The set of all such elements is an ideal Ī, the integral closure of I.
 
@@ -3171,7 +3171,7 @@
 
 **Remember:** Requiring almost all coordinates of an adele to lie in local integer rings makes 𝔸<sub>K</sub> locally compact and 𝔸<sub>K</sub>/K compact.
 
-*True by definition.* Rank \#1429. MSC 13J20 (Global topological rings), 11R56. arXiv math.NT, math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#1224. MSC 13J20 (Global topological rings), 11R56. arXiv math.NT, math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a global field K, the adele ring 𝔸<sub>K</sub> is the restricted direct product of all completions K<sub>v</sub> with respect to the local valuation rings 𝒪<sub>v</sub>: tuples (x<sub>v</sub>) with x<sub>v</sub> ∈ 𝒪<sub>v</sub> for all but finitely many non-Archimedean places v, given the restricted product topology.
 
@@ -3189,7 +3189,7 @@
 
 **Remember:** Closing inequality generators under sums, products, and squares builds a preorder certifying positivity algebraically.
 
-*Makes the theorem clean to state or prove.* Rank \#2511. MSC 13J30 (Real algebra), 14P10. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#6303. MSC 13J30 (Real algebra), 14P10. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** For finite polynomial sets F, G ⊂ R\[x<sub>1</sub>, …, x<sub>n</sub>\] over a real closed field R, the preorder P(F, G) = C(F) + I(G) adds the ideal generated by G to the cone C(F), the subsemiring generated by F and all squares of polynomials.
 
@@ -3207,7 +3207,7 @@
 
 **Remember:** Lifting simple monic roots across R → R/𝔪 turns reduction modulo 𝔪 into an equivalence on finite étale algebras.
 
-*True by definition.* Rank \#4670. MSC 13J15 (Henselian rings), 13B40, 14F20. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#5833. MSC 13J15 (Henselian rings), 13B40, 14F20. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Let R be a local ring with maximal ideal 𝔪 and residue field κ = R/𝔪. The ring R is henselian if simple roots lift: for every monic polynomial f in R\[T\] and every simple root a<sub>0</sub> in κ of f modulo 𝔪, some a in R has f(a) = 0 and reduction a<sub>0</sub>. A local map of local rings sends the maximal ideal into the maximal ideal. The henselization of R is a henselian local ring R<sup>h</sup> with a local map R → R<sup>h</sup> through which every local map from R to a henselian local ring factors in exactly one way.
 
@@ -3226,7 +3226,7 @@
 
 **Remember:** A local ring is henselian when simple residue roots of monic polynomials lift, extending to smooth scheme points.
 
-*True by definition.* Rank \#5705. MSC 13J15 (Henselian rings), 14B25, 14G20. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#6885. MSC 13J15 (Henselian rings), 14B25, 14G20. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A local ring (R, 𝔪, k) is henselian if every simple root a₀ ∈ k of a monic polynomial f ∈ R\[T\] (with f′(a₀) ≠ 0 in k) lifts to a root in R; equivalently, étale R-algebras lift k-points uniquely.
 
@@ -3244,7 +3244,7 @@
 
 **Remember:** Identifying functions that agree on some neighborhood of p turns holomorphic germs into a Henselian regular local UFD.
 
-*True by definition.* Rank \#7243. MSC 13J07 (Analytical algebras and rings), 32B05. arXiv math.CV, math.AC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#4209. MSC 13J07 (Analytical algebras and rings), 32B05. arXiv math.CV, math.AC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A germ of a holomorphic function at p ∈ ℂⁿ is an equivalence class of functions holomorphic on open neighborhoods of p, where two functions are equivalent if they agree on some smaller neighborhood of p. These germs form the convergent power series ring 𝒪<sub>ℂⁿ, p</sub> ≅ ℂ{z<sub>1</sub>, …, z<sub>n</sub>}.
 
@@ -3262,7 +3262,7 @@
 
 **Remember:** Requiring the topology ideal 𝔞 of a Noetherian ring to lie in J(A) makes every ideal closed and Â faithfully flat.
 
-*True by definition.* Rank \#8158. MSC 13J10 (Complete rings, completion), 13E05. arXiv math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#10719. MSC 13J10 (Complete rings, completion), 13E05. arXiv math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Zariski ring is a Noetherian commutative ring A equipped with the 𝔞-adic topology for an ideal 𝔞 contained in the Jacobson radical of A.
 
@@ -3280,7 +3280,7 @@
 
 **Remember:** Defining Henselian rings by finite algebras splitting into local products passes at once to finite local extensions.
 
-*True by definition.* Rank \#8182. MSC 13J15 (Henselian rings), 13B40. arXiv math.AC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#9729. MSC 13J15 (Henselian rings), 13B40. arXiv math.AC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A local ring R is henselian if every commutative R-algebra that is finite as an R-module is a finite product of local rings (our own).
 
@@ -3296,7 +3296,7 @@
 
 **Remember:** Elements x with {xⁿ} bounded equal the union of all rings of definition, making power-bounded elements A° a subring.
 
-*True by definition.* Rank \#10301. MSC 13J99 (Topological rings and modules), 14G22. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#9913. MSC 13J99 (Topological rings and modules), 14G22. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** Let A be a Huber ring: a topological ring with an open subring A<sub>0</sub>, called a ring of definition, whose topology is given by the powers of a finitely generated ideal. An element x of A is power-bounded if the set {x<sup>n</sup> : n ≥ 0} of its powers is bounded: for each open neighbourhood U of 0 there is an open neighbourhood V of 0 with V·x<sup>n</sup> ⊂ U for all n. The set of power-bounded elements is written A°.
 
@@ -3317,7 +3317,7 @@
 
 **Remember:** Closing an ideal I under f²ᵐ + ∑ hᵢ² ∈ I gives the real radical, matching polynomials vanishing on real zeros.
 
-*Makes the theorem clean to state or prove.* Rank \#10738. MSC 13J30 (Real algebra), 13A15, 14P05. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#12468. MSC 13J30 (Real algebra), 13A15, 14P05. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** The real radical I\_ℝ of an ideal I ⊆ ℝ\[x₁, …, xₙ\] consists of all polynomials f such that f²ᵐ + ∑ hᵢ² ∈ I for some integer m ≥ 1 and polynomials hᵢ ∈ ℝ\[x₁, …, xₙ\].
 
@@ -3336,7 +3336,7 @@
 
 **Remember:** A topologically nilpotent unit g makes topological boundedness in a Tate ring equivalent to S ⊂ g⁻ⁿA<sub>0</sub>.
 
-*True by definition.* Rank \#11566. MSC 13J99 (Topological rings and modules), 14G22, 46J05. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#9815. MSC 13J99 (Topological rings and modules), 14G22, 46J05. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A subset S of a topological ring A is bounded if for every open neighbourhood U of 0 there is an open neighbourhood V of 0 such that V·S ⊂ U, where V·S is the set of products vs with v in V and s in S. In words, multiplication by elements close enough to 0 moves all of S into any given neighbourhood of 0 at once. The definition uses only the topology, not a norm.
 
@@ -3355,7 +3355,7 @@
 
 **Remember:** If fⁿ → 0, some fⁿ enters open A⁺, and integral closure of A⁺ forces f ∈ A⁺, giving A°° ⊂ A⁺ ⊂ A°.
 
-*True by definition.* Rank \#11897. MSC 13J99 (Topological rings and modules), 13B22, 14G22. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#10511. MSC 13J99 (Topological rings and modules), 13B22, 14G22. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An element f of a topological ring A is topologically nilpotent if its powers f<sup>n</sup> tend to 0: every open neighbourhood of 0 contains f<sup>n</sup> for all large n. The set of these elements is written A°°. In the field ℚ<sub>p</sub> of p-adic numbers, the topologically nilpotent elements are the elements of absolute value less than 1, so they form the ideal pℤ<sub>p</sub> of ℤ<sub>p</sub>.
 
@@ -3374,7 +3374,7 @@
 
 **Remember:** The colimit R<sup>sh</sup> of local étale algebras over a henselian DVR is the unramified closure with Gal(k<sup>sep</sup>/k).
 
-*True by definition.* Rank \#12324. MSC 13J15 (Henselian rings), 11S15, 13B40. arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#9455. MSC 13J15 (Henselian rings), 11S15, 13B40. arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a henselian DVR (R, πR, k) with fixed separable closure k<sup>sep</sup>, the strict henselization R<sup>sh</sup> is the filtered colimit of local rings S\_𝔮 over étale R-algebras S and primes 𝔮 above πR with residue field embedded in k<sup>sep</sup>.
 
@@ -3394,7 +3394,7 @@
 
 **Remember:** A Huber ring has an open I-adic subring; its rings of definition are purely topological: open and bounded.
 
-*Makes the theorem clean to state or prove.* Rank \#12546. MSC 13J99 (Topological rings and modules), 14G22. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#10910. MSC 13J99 (Topological rings and modules), 14G22. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Huber ring is a topological ring A with an open subring A<sub>0</sub> and a finitely generated ideal I of A<sub>0</sub> whose powers I<sup>n</sup> form a basis of open neighbourhoods of 0 in A. A ring of definition of A is any subring A<sub>0</sub> that has this property for some ideal I. A subset S of A is bounded if for each open neighbourhood U of 0 there is an open neighbourhood V of 0 with V·S ⊂ U, where V·S is the set of products.
 
@@ -3412,7 +3412,7 @@
 
 **Remember:** Eliminating quantifiers in ACF reduces formulas to Boolean polynomial combinations, proving completeness of ACF<sub>p</sub>.
 
-*True by definition.* Rank \#998. MSC 13L05 (Applications of logic to commutative algebra), 03C10. arXiv math.LO, math.AC. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*True by definition.* Rank \#677. MSC 13L05 (Applications of logic to commutative algebra), 03C10. arXiv math.LO, math.AC. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A first-order theory T has quantifier elimination if every formula φ(x) is equivalent modulo T to a quantifier-free formula ψ(x) in the same free variables. For rings, quantifier-free formulas are finite Boolean combinations of polynomial equations.
 
@@ -3430,7 +3430,7 @@
 
 **Remember:** Closing Zariski opens under finite Boolean operations matches quantifier-free formulas, preserved by morphisms.
 
-*Makes the theorem clean to state or prove.* Rank \#7279. MSC 13L05 (Applications of logic to commutative algebra), 13B10, 14F45. arXiv math.AC, math.LO. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#5619. MSC 13L05 (Applications of logic to commutative algebra), 13B10, 14F45. arXiv math.AC, math.LO. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A subset of a Noetherian topological space (such as Spec R) is constructible if it is a finite Boolean combination of open sets (equivalently a finite union of locally closed sets); in general, the Boolean algebra generated by retrocompact opens.
 
@@ -3449,7 +3449,7 @@
 
 **Remember:** Requiring finitely solvable linear systems over R to have a global solution characterizes pure-injective modules.
 
-*True by definition.* Rank \#9574. MSC 13L05 (Applications of logic to commutative algebra), 13C11, 03C60. arXiv math.LO, math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#11933. MSC 13L05 (Applications of logic to commutative algebra), 13C11, 03C60. arXiv math.LO, math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An R-module M is algebraically compact (or pure-injective) if every system of linear equations over R with parameters in M whose finite subsystems are all solvable in M has a simultaneous solution in M.
 
@@ -3467,7 +3467,7 @@
 
 **Remember:** Ordering radicals of finitely generated ideals makes D(f) ≤ ∨ D(gᵢ) ⇔ fᵐ ∈ (g₁,…,gₙ) hold without prime ideals.
 
-*True by definition. Confidence: medium.* Rank \#12714. MSC 13L05 (Applications of logic to commutative algebra), 13A15, 06D50. arXiv math.AC, math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition. Confidence: medium.* Rank \#6118. MSC 13L05 (Applications of logic to commutative algebra), 13A15, 06D50. arXiv math.AC, math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Zariski frame Rad(R) orders radical ideals of R by inclusion, with meets as intersections and joins as radicals of sums. Its compact elements D(g₁) ∨ … ∨ D(gₙ) = √(g₁, …, gₙ) form Joyal's Zariski lattice.
 
@@ -3483,7 +3483,7 @@
 
 **Remember:** Linearly ordering all ideals of a finite local ring forces every ideal to be (πⁱ), defining finite chain rings.
 
-*True by definition.* Rank \#10769. MSC 13M05 (Structure of finite commutative rings), 13H10. arXiv math.AC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#13210. MSC 13M05 (Structure of finite commutative rings), 13H10. arXiv math.AC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A commutative ring is uniserial (or a chain ring) if its ideals are totally ordered by inclusion. A finite commutative chain ring is a finite local ring whose ideals form a single chain R ⊃ 𝔪 ⊃ 𝔪² ⊃ ⋯ ⊃ 𝔪ᵉ = 0.
 
@@ -3501,7 +3501,7 @@
 
 **Remember:** Defining D<sub>n</sub>(u + α/u, α) = uⁿ + (α/u)ⁿ makes D<sub>m</sub>(D<sub>n</sub>) = D<sub>mn</sub> and permutes 𝔽<sub>q</sub> iff gcd(n, q² − 1) = 1.
 
-*True by definition.* Rank \#11591. MSC 13M10 (Polynomials and finite commutative rings), 11T06, 12E10. arXiv math.NT, math.AC. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#9325. MSC 13M10 (Polynomials and finite commutative rings), 11T06, 12E10. arXiv math.NT, math.AC. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a parameter α in a finite field 𝔽<sub>q</sub>, the n-th Dickson polynomial D<sub>n</sub>(x, α) is the unique polynomial satisfying the functional identity D<sub>n</sub>(u + α/u, α) = uⁿ + (α/u)ⁿ.
 
@@ -3519,7 +3519,7 @@
 
 **Remember:** A commutative ring is Frobenius iff it is Artinian self-injective, splitting into local rings with unique minimal ideals.
 
-*Makes the theorem clean to state or prove.* Rank \#12340. MSC 13M05 (Structure of finite commutative rings), 13E10. arXiv math.AC. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#12189. MSC 13M05 (Structure of finite commutative rings), 13E10. arXiv math.AC. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A commutative ring R is Frobenius (equivalently quasi-Frobenius) if it is Artinian and self-injective as a module over itself.
 
@@ -3538,7 +3538,7 @@
 
 **Remember:** Connecting nonzero zero divisors with xy = 0 gives a connected graph that is finite iff the non-domain ring is finite.
 
-*Makes the theorem clean to state or prove.* Rank \#12730. MSC 13M05 (Structure of finite commutative rings), 05C25. arXiv math.AC, math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#12706. MSC 13M05 (Structure of finite commutative rings), 05C25. arXiv math.AC, math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The zero-divisor graph Γ(R) of a commutative ring R has the nonzero zero divisors of R as vertices, with an edge between distinct x and y whenever xy = 0.
 
@@ -3556,7 +3556,7 @@
 
 **Remember:** Ω(S/R) carries the universal R-derivation, so base change and exact sequences follow from tensor–Hom adjunction.
 
-*True by definition.* Rank \#1020. MSC 13N05 (Modules of differentials). arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#2007. MSC 13N05 (Modules of differentials). arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** Let R → S be a ring map and N an S-module. An R-derivation S → N is an additive map D that vanishes on the image of R, with D(ab) = a·D(b) + b·D(a). The module of differentials Ω(S/R) has a universal R-derivation: S-linear maps Ω(S/R) → N are the same as R-derivations S → N (our own).
 
@@ -3572,7 +3572,7 @@
 
 **Remember:** Defining order-k operators recursively by \[P, r\] having order ≤ k − 1 extends differential operators to any ring.
 
-*True by definition.* Rank \#3831. MSC 13N10 (Commutative rings of differential operators and their modules), 14F10. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#445. MSC 13N10 (Commutative rings of differential operators and their modules), 14F10. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Over a commutative k-algebra R, Grothendieck's k-linear differential operators of order ≤ 0 are multiplications by elements of R, and recursively P ∈ End<sub>k</sub>(R) has order ≤ m if for every r ∈ R the commutator \[P, r\](x) = P(rx) − rP(x) has order ≤ m − 1.
 
@@ -3590,7 +3590,7 @@
 
 **Remember:** Applying the universal derivation to I/I² yields I/I² → Ω<sub>B/A</sub> ⊗<sub>B</sub> B/I → Ω<sub>(B/I)/A</sub> → 0, giving the Jacobian presentation.
 
-*True by definition.* Rank \#4706. MSC 13N05 (Modules of differentials), 14F10. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#3493. MSC 13N05 (Modules of differentials), 14F10. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For an A-algebra B and an ideal I ⊆ B with C = B/I, the conormal module is I/I² (as a C-module), equipped with the C-linear map δ: I/I² → Ω<sub>B/A</sub> ⊗<sub>B</sub> C sending f̄ ↦ df ⊗ 1.
 
@@ -3608,7 +3608,7 @@
 
 **Remember:** Representing B-derivations via Ω<sub>C/B</sub> immediately identifies Ω<sub>C/B</sub> as Ω<sub>C/A</sub> modulo the differentials of B.
 
-*True by definition. Confidence: medium.* Rank \#6278. MSC 13N05 (Modules of differentials). arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition. Confidence: medium.* Rank \#7298. MSC 13N05 (Modules of differentials). arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** Let B → C be a ring map and N a C-module. A B-derivation C → N is an additive map that vanishes on the image of B and obeys the product rule. The module of differentials Ω(C/B) has a universal B-derivation d: C-linear maps Ω(C/B) → N are the same as B-derivations C → N (our own).
 
@@ -3624,7 +3624,7 @@
 
 **Remember:** Requiring every element to be killed by some power ∂ⁿ makes exp(t∂) finite, bijecting LNDs with 𝔾<sub>a</sub>-actions on Spec(A).
 
-*True by definition.* Rank \#8884. MSC 13N15 (Derivations and commutative rings), 14R20. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8330. MSC 13N15 (Derivations and commutative rings), 14R20. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A derivation ∂ on a commutative ring A is a locally nilpotent derivation (LND) if for every a ∈ A there exists n ≥ 1 with ∂ⁿ(a) = 0.
 
@@ -3642,7 +3642,7 @@
 
 **Remember:** Encoding higher derivatives as a ring map A → A\[\[t\]\] avoids dividing by n!, extending Taylor maps to characteristic p.
 
-*True by definition.* Rank \#9601. MSC 13N15 (Derivations and commutative rings), 13N05, 16W25. arXiv math.AC, math.RA. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#11634. MSC 13N15 (Derivations and commutative rings), 13N05, 16W25. arXiv math.AC, math.RA. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Hasse–Schmidt derivation of a B-algebra A is a sequence D = (D<sub>0</sub>, D<sub>1</sub>, D<sub>2</sub>, …) of B-linear maps A → A with D<sub>0</sub> = id satisfying the generalized Leibniz rule D<sub>n</sub>(ab) = ∑<sub>i+j=n</sub> D<sub>i</sub>(a)D<sub>j</sub>(b) — equivalently, a B-algebra homomorphism A → A\[\[t\]\] reducing to id mod t.
 
@@ -3660,7 +3660,7 @@
 
 **Remember:** Requiring smooth derivations to obey the full C∞ chain rule identifies Kähler C∞-differentials with smooth 1-forms.
 
-*Rules out counterexamples.* Rank \#10802. MSC 13N05 (Modules of differentials), 58A10, 58A40. arXiv math.DG, math.AC. Level 3: graduate. Mechanism: Define by Universal Property.
+*Rules out counterexamples.* Rank \#10389. MSC 13N05 (Modules of differentials), 58A10, 58A40. arXiv math.DG, math.AC. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A C∞-ring is a ring A on which every smooth function f: ℝⁿ → ℝ acts as an operation Aⁿ → A, as on C∞(M). A smooth derivation D from A to an A-module obeys the chain rule D(f(a)) = ∑ᵢ(∂ᵢf)(a)D(aᵢ) for all such f and all a ∈ Aⁿ. The Kähler C∞-differentials are the target of the universal smooth derivation, through which every such D factors uniquely by an A-linear map (our own).
 
@@ -3678,7 +3678,7 @@
 
 **Remember:** Closing an ideal under every derivation of a differential ring makes radical differential ideals finitely generated.
 
-*Makes the theorem clean to state or prove.* Rank \#11207. MSC 13N15 (Derivations and commutative rings). arXiv math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#13091. MSC 13N15 (Derivations and commutative rings). arXiv math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A differential ring is a commutative ring equipped with one or more derivations D obeying the Leibniz rule D(ab) = aD(b) + D(a)b. A differential ideal is an ideal I mapped into itself by every derivation.
 
@@ -3697,7 +3697,7 @@
 
 **Remember:** Bounding twists where Hⁱ(ℱ(r − i)) = 0 (or graded Betti shifts j − i ≤ r) caps generator, syzygy, and Gröbner basis degrees.
 
-*True by definition.* Rank \#2540. MSC 13P20 (Computational homological algebra), 13D02, 14F06. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#5149. MSC 13P20 (Computational homological algebra), 13D02, 14F06. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A coherent sheaf ℱ on ℙⁿ (or graded module M over k\[x<sub>0</sub>, …, x<sub>n</sub>\]) is r-regular if Hⁱ(ℙⁿ, ℱ(r − i)) = 0 for all i &gt; 0 (equivalently, all i-th syzygies of M are generated in degrees ≤ r + i). The Castelnuovo–Mumford regularity reg(M) is the smallest such integer r.
 
@@ -3715,7 +3715,7 @@
 
 **Remember:** On equal-degree irreducibles over odd 𝔽<sub>q</sub>, random b<sup>(qᵈ−1)/2</sup> takes ±1 independently mod each factor, splitting f by gcd.
 
-*Makes the theorem clean to state or prove.* Rank \#4741. MSC 13P05 (Polynomials, factorization in commutative rings), 11T06. arXiv cs.SC, math.NT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#6896. MSC 13P05 (Polynomials, factorization in commutative rings), 11T06. arXiv cs.SC, math.NT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** In equal-degree factorization over odd 𝔽<sub>q</sub>, given a square-free product f = f<sub>1</sub> ⋯ f<sub>r</sub> of distinct irreducibles of the same degree d, one chooses a random polynomial b of degree &lt; deg f and forms gcd(f, b<sup>(qᵈ−1)/2</sup> − 1).
 
@@ -3733,7 +3733,7 @@
 
 **Remember:** In a length-2 free resolution 0 → R<sup>n−1</sup> → Rⁿ → R → R/I → 0, I equals a regular element times the (n − 1)-minors.
 
-*Makes the theorem clean to state or prove.* Rank \#6322. MSC 13P20 (Computational homological algebra), 13D02, 13C40. arXiv math.AC. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#9467. MSC 13P20 (Computational homological algebra), 13D02, 13C40. arXiv math.AC. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Given a free resolution 0 → Rᵐ → Rⁿ → R → R/I → 0 of a cyclic quotient R/I of projective dimension 2, the presentation map φ: Rᵐ → Rⁿ is an n × m matrix over R whose maximal minors generate the first Fitting ideal of I.
 
@@ -3751,7 +3751,7 @@
 
 **Remember:** Defining the toric ideal I<sub>A</sub> as ker(x<sub>i</sub> ↦ t<sup>a<sub>i</sub></sup>) turns integer kernel moves Au = Av into binomials x<sup>u</sup> − x<sup>v</sup>.
 
-*True by definition.* Rank \#7320. MSC 13P25 (Applications of commutative algebra (e.g., to statistics, control theory, optimization, etc.)), 14M25. arXiv math.AC, math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#11431. MSC 13P25 (Applications of commutative algebra (e.g., to statistics, control theory, optimization, etc.)), 14M25. arXiv math.AC, math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Given an integer matrix A = (a<sub>1</sub>, …, a<sub>n</sub>), the toric ideal I<sub>A</sub> ⊂ k\[x<sub>1</sub>, …, x<sub>n</sub>\] is the kernel of the monomial map x<sub>i</sub> ↦ t<sup>a<sub>i</sub></sup>; equivalently, the prime ideal generated by all pure binomials x<sup>u</sup> − x<sup>v</sup> with Au = Av.
 
@@ -3769,7 +3769,7 @@
 
 **Remember:** Defining the syzygy module as ker(Rⁿ ↠ M) fixes it stably up to free summands and computes it from S-polynomials.
 
-*True by definition.* Rank \#8914. MSC 13P20 (Computational homological algebra), 13D02. arXiv math.AC, cs.SC. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#1860. MSC 13P20 (Computational homological algebra), 13D02. arXiv math.AC, cs.SC. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For a generating tuple (e<sub>1</sub>, …, e<sub>n</sub>) of an R-module M, the first syzygy module Syz<sub>1</sub>(M) is the kernel of the surjection Rⁿ → M, consisting of all tuples (f<sub>1</sub>, …, f<sub>n</sub>) ∈ Rⁿ with f<sub>1</sub> e<sub>1</sub> + ⋯ + f<sub>n</sub> e<sub>n</sub> = 0. Higher syzygies iterate Syz<sub>k</sub>(M) = Syz<sub>1</sub>(Syz<sub>k−1</sub>(M)).
 
@@ -3787,7 +3787,7 @@
 
 **Remember:** Sign-invariant cells whose projections match or stay disjoint make real quantifier elimination effectively decidable.
 
-*Makes the theorem clean to state or prove.* Rank \#9632. MSC 13P15 (Solving polynomial systems; resultants), 14P10, 68W30. arXiv cs.SC, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#11295. MSC 13P15 (Solving polynomial systems; resultants), 14P10, 68W30. arXiv cs.SC, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Given finite polynomials S ⊂ ℝ\[x<sub>1</sub>, …, x<sub>n</sub>\], a cylindrical algebraic decomposition (CAD) partitions ℝⁿ into connected semialgebraic cells on which every f ∈ S has constant sign (+, −, or 0) and whose coordinate projections to ℝ<sup>n−k</sup> are either identical or disjoint.
 
@@ -3805,7 +3805,7 @@
 
 **Remember:** Generating a discrete model's toric ideal yields Markov moves connecting every contingency table with fixed marginals.
 
-*Makes the theorem clean to state or prove.* Rank \#9665. MSC 13P25 (Applications of commutative algebra (e.g., to statistics, control theory, optimization, etc.)), 62R01. arXiv math.ST, math.AC. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#9925. MSC 13P25 (Applications of commutative algebra (e.g., to statistics, control theory, optimization, etc.)), 62R01. arXiv math.ST, math.AC. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a discrete exponential statistical model with sufficient-statistics matrix A, a Markov basis is a finite set of integer moves {m<sub>j</sub>} in ker\_ℤ(A) that connects every pair of nonnegative integer contingency tables sharing the same sufficient statistics Au = Av without leaving the nonnegative orthant.
 
@@ -3823,7 +3823,7 @@
 
 **Remember:** Pseudo-dividing by minimal triangular sets decomposes polynomial zero loci cleanly without computing Gröbner bases.
 
-*Makes the theorem clean to state or prove.* Rank \#10842. MSC 13P15 (Solving polynomial systems; resultants), 68W30. arXiv cs.SC, math.AC. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#11562. MSC 13P15 (Solving polynomial systems; resultants), 68W30. arXiv cs.SC, math.AC. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Fix a variable order x<sub>1</sub> &lt; ⋯ &lt; x<sub>n</sub>. A triangular set (ascending set) is a list of polynomials with strictly increasing main variables whose coefficients are reduced with respect to earlier members; a characteristic set of a polynomial set F is a minimal triangular set whose pseudo-remainders on F vanish.
 
@@ -3841,7 +3841,7 @@
 
 **Remember:** Splitting 𝒪<sub>X</sub> → F\_\*𝒪<sub>X</sub> lets iterates of Frobenius inject Hⁱ(L) into Hⁱ(L<sup>p<sup>e</sup></sup>), which Serre vanishing kills.
 
-*True by definition.* Rank \#9963. MSC 13A35 (Characteristic p methods (Frobenius endomorphism) and reduction to characteristic p; tight closure), 14F17. arXiv math.AC, math.AG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8367. MSC 13A35 (Characteristic p methods (Frobenius endomorphism) and reduction to characteristic p; tight closure), 14F17. arXiv math.AC, math.AG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Over a field of prime characteristic p, a ring R (or variety X) is Frobenius split if the Frobenius map R → F\_\*R (or 𝒪<sub>X</sub> → F\_\*𝒪<sub>X</sub>) admits an R-linear (or 𝒪<sub>X</sub>-linear) left inverse.
 
@@ -3859,7 +3859,7 @@
 
 **Remember:** Testing z ∈ I\* via c·z<sup>pᵉ</sup> ∈ I<sup>\[pᵉ\]</sup> for all large e makes regular rings tightly closed and unifies char-p proofs.
 
-*Makes the theorem clean to state or prove.* Rank \#10545. MSC 13A35 (Characteristic p methods (Frobenius endomorphism) and reduction to characteristic p; tight closure). arXiv math.AC. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#12996. MSC 13A35 (Characteristic p methods (Frobenius endomorphism) and reduction to characteristic p; tight closure). arXiv math.AC. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In a Noetherian ring R of prime characteristic p, an element z lies in the tight closure I\* of an ideal I if some c outside all minimal primes satisfies c·z<sup>pᵉ</sup> ∈ I<sup>\[pᵉ\]</sup> (the ideal of pᵉ-th powers of elements of I) for all sufficiently large e.
 
@@ -3878,7 +3878,7 @@
 
 **Remember:** Over a normal Noetherian domain, M is reflexive iff M = ⋂ M<sub>p</sub> (ht p = 1), so intersections stay reflexive.
 
-*True by definition. Confidence: medium.* Rank \#11426. MSC 13C13 (Other special types of modules and ideals in commutative rings). arXiv math.AC. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*True by definition. Confidence: medium.* Rank \#12731. MSC 13C13 (Other special types of modules and ideals in commutative rings). arXiv math.AC. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Let R be a Noetherian normal domain, that is, integrally closed, with fraction field K, and let M be a finite torsion-free R-module. The module M is reflexive if, inside M ⊗ K, it equals the intersection of its localizations at the height-one primes, the minimal nonzero primes.
 
@@ -3894,7 +3894,7 @@
 
 **Remember:** Dropping finite generation yields big Cohen–Macaulay algebras with regular parameter sequences, proving splits.
 
-*Makes the theorem clean to state or prove.* Rank \#4175. MSC 13D22 (Homological conjectures (intersection theorems) in commutative ring theory), 13C14. arXiv math.AC. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#11951. MSC 13D22 (Homological conjectures (intersection theorems) in commutative ring theory), 13C14. arXiv math.AC. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A balanced big Cohen–Macaulay module W over a Noetherian local ring (R, 𝔪) is a (not necessarily finitely generated) R-module with 𝔪W ≠ W on which every system of parameters of R forms a regular sequence.
 
@@ -3912,7 +3912,7 @@
 
 **Remember:** A bounded finite-injective complex with RHom(D, D) ≅ A forces A to be catenary and drives local duality.
 
-*Rules out counterexamples.* Rank \#6649. MSC 13D09 (Derived categories and commutative rings), 13D07, 13E05. arXiv math.AC, math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Rules out counterexamples.* Rank \#11012. MSC 13D09 (Derived categories and commutative rings), 13D07, 13E05. arXiv math.AC, math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A dualizing complex D over a Noetherian ring A is a bounded complex with finitely generated cohomology and finite injective dimension. Also, the natural map A → RHom<sub>A</sub>(D,D) must be an isomorphism in the derived category.
 
@@ -3930,7 +3930,7 @@
 
 **Remember:** A finite free complex 0 → G<sub>n</sub> → ⋯ → G<sub>0</sub> → 0 with nonzero finite-length homology forces dim(R) ≤ n.
 
-*Makes the theorem clean to state or prove.* Rank \#6682. MSC 13D22 (Homological conjectures (intersection theorems) in commutative ring theory), 13D02. arXiv math.AC. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#13234. MSC 13D22 (Homological conjectures (intersection theorems) in commutative ring theory), 13D02. arXiv math.AC. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Over a Noetherian local ring (R, 𝔪), a finite free complex 0 → G<sub>n</sub> → ⋯ → G<sub>0</sub> → 0 has finite-length homology if every H<sub>i</sub>(G<sub>•</sub>) is annihilated by a power of 𝔪 (and not all H<sub>i</sub> vanish).
 
@@ -3948,7 +3948,7 @@
 
 **Remember:** Four gluing axioms on fiber products of Artinian local rings give a formal deformation functor a miniversal hull.
 
-*True by definition.* Rank \#7666. MSC 13D10 (Deformations and infinitesimal methods in commutative ring theory), 14D15. arXiv math.AC, math.AG. Level 4: research. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#11288. MSC 13D10 (Deformations and infinitesimal methods in commutative ring theory), 14D15. arXiv math.AC, math.AG. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** A functor of Artin rings F: Art<sub>k</sub> → Set sends local Artinian k-algebras with residue field k to sets of infinitesimal deformations; Schlessinger's axioms (H1)–(H4) require F to commute (weakly or strictly) with small extensions and have finite-dimensional tangent space F(k\[ε\]/(ε²)).
 
@@ -3966,7 +3966,7 @@
 
 **Remember:** Resolving by complexes whose tensor preserves acyclicity makes L⊗ well-defined and associative on D(R).
 
-*True by definition.* Rank \#8513. MSC 13D09 (Derived categories and commutative rings), 18G80. arXiv math.KT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#11715. MSC 13D09 (Derived categories and commutative rings), 18G80. arXiv math.KT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A complex K over a commutative ring is K-flat if tensoring with K keeps every acyclic complex acyclic. The derived tensor product replaces both inputs by quasi-isomorphic K-flat complexes and tensors the replacements.
 
@@ -3984,7 +3984,7 @@
 
 **Remember:** Limiting ℓ(R/𝔪<sup>\[q\]</sup>)/q<sup>d</sup> along q = p<sup>e</sup> gives e<sub>HK</sub>(R) ≥ 1, equaling 1 iff unmixed R is regular.
 
-*Makes the theorem clean to state or prove.* Rank \#9235. MSC 13D40 (Hilbert-Samuel and Hilbert-Kunz functions; Poincaré series), 13A35. arXiv math.AC. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#13070. MSC 13D40 (Hilbert-Samuel and Hilbert-Kunz functions; Poincaré series), 13A35. arXiv math.AC. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a d-dimensional Noetherian local ring (R, 𝔪) of prime characteristic p, the Hilbert–Kunz function is f(q) = ℓ(R/𝔪<sup>\[q\]</sup>) where q = p<sup>e</sup> and 𝔪<sup>\[q\]</sup> is generated by q-th powers of elements of 𝔪; its limit e<sub>HK</sub>(R) = lim f(q)/q<sup>d</sup> is the Hilbert–Kunz multiplicity.
 
@@ -4002,7 +4002,7 @@
 
 **Remember:** Resolving by totally reflexive modules gives G-dim(M) + depth(M) = depth(R) and detects Gorenstein rings.
 
-*Makes the theorem clean to state or prove.* Rank \#10583. MSC 13D05 (Homological dimension and commutative rings), 13H10. arXiv math.AC. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#13000. MSC 13D05 (Homological dimension and commutative rings), 13H10. arXiv math.AC. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Over a Noetherian local ring R, write G\* = Hom(G,R). A finite module G is totally reflexive if G → G\*\* is an isomorphism and Extⁱ(G,R) = Extⁱ(G\*,R) = 0 for all i &gt; 0. The Gorenstein dimension of M is the shortest length of a resolution of M by such modules, or ∞.
 
@@ -4020,7 +4020,7 @@
 
 **Remember:** Pairs of square matrices with φψ = ψφ = f·I classify maximal Cohen–Macaulay modules and 2-periodic resolutions.
 
-*Makes the theorem clean to state or prove.* Rank \#11085. MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 13C14. arXiv math.AC. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#13108. MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 13C14. arXiv math.AC. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let A be a regular local ring with maximal ideal 𝔪, and let f be a nonzero element of 𝔪. A matrix factorization of f is a pair of square matrices φ, ψ over A with φψ = ψφ = fI, called reduced if all entries lie in 𝔪. A finite A/(f)-module is maximal Cohen–Macaulay if its depth equals the dimension of A/(f).
 
@@ -4038,7 +4038,7 @@
 
 **Remember:** Requiring M ≅ L₀(M) for derived I-adic completion closes complete modules under cokernels and extensions.
 
-*Makes the theorem clean to state or prove.* Rank \#11452. MSC 13D07 (Homological functors on modules of commutative rings (Tor, Ext, etc.)), 13B35, 13J10. arXiv math.AC. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#12852. MSC 13D07 (Homological functors on modules of commutative rings (Tor, Ext, etc.)), 13B35, 13J10. arXiv math.AC. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Let I be a finitely generated ideal of a ring R, and L₀ the zeroth left derived functor of I-adic completion. To find L₀(M), complete a projective resolution of M termwise and take zeroth homology. A module M is L-complete when the natural map M → L₀(M) is an isomorphism.
 
@@ -4057,7 +4057,7 @@
 
 **Remember:** Adjunction between derived a-torsion RΓ<sub>a</sub> and derived completion Λ<sub>a</sub> identifies torsion and complete complexes.
 
-*True by definition.* Rank \#12090. MSC 13D45 (Local cohomology and commutative rings), 13D09, 13B35. arXiv math.AC. Level 4: research. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#13245. MSC 13D45 (Local cohomology and commutative rings), 13D09, 13B35. arXiv math.AC. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** For a finitely generated ideal a of A, derived torsion RΓₐ is the right adjoint of the inclusion of complexes with a-power torsion cohomology. Derived completion Λ is the left adjoint of the inclusion of derived a-complete complexes K, those with RHom<sub>A</sub>(A\[1/f\],K) = 0 for every f ∈ a.
 
@@ -4076,7 +4076,7 @@
 
 **Remember:** Resolving A by a simplicial polynomial R-algebra P makes P ⊗<sub>R</sub> B a simplicial ring, giving Tor a ring product.
 
-*True by definition. Confidence: medium.* Rank \#12484. MSC 13D03 ((Co)homology of commutative rings and algebras (e.g., Hochschild, André-Quillen, cyclic, dihedral, etc.)), 13D07, 18G31. arXiv math.AC, math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
+*True by definition. Confidence: medium.* Rank \#12938. MSC 13D03 ((Co)homology of commutative rings and algebras (e.g., Hochschild, André-Quillen, cyclic, dihedral, etc.)), 13D07, 18G31. arXiv math.AC, math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** An animated commutative ring is a simplicial commutative ring considered up to weak equivalences (maps inducing isomorphisms on all homotopy groups πᵢ). Replacing A by a levelwise polynomial simplicial resolution P gives the derived tensor product P ⊗<sub>R</sub> B.
 
@@ -4095,7 +4095,7 @@
 
 **Remember:** A cluster algebra has finitely many variables iff some seed has Dynkin type, matching positive roots.
 
-*Makes the theorem clean to state or prove.* Rank \#9994. MSC 13F60 (Cluster algebras), 17B22. arXiv math.AC, math.CO, math.RT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#9398. MSC 13F60 (Cluster algebras), 17B22. arXiv math.AC, math.CO, math.RT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A cluster algebra is of finite type if iterative seed mutation produces only finitely many distinct cluster variables (equivalently, finitely many seeds).
 
@@ -4113,7 +4113,7 @@
 
 **Remember:** ACC on integral divisorial ideals defines Mori domains, which become Krull domains once completely integrally closed.
 
-*True by definition.* Rank \#12666. MSC 13G05 (Integral domains), 13F05. arXiv math.AC. Level 4: research. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#13526. MSC 13G05 (Integral domains), 13F05. arXiv math.AC. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A divisorial ideal (or v-ideal) of an integral domain R is an ideal equal to (I⁻¹)⁻¹. A Mori domain is an integral domain satisfying the ascending chain condition on integral divisorial ideals.
 
@@ -4131,7 +4131,7 @@
 
 **Remember:** Writing multiplicity as χ(x; R) = ∑ (−1)ⁱ ℓ(Hᵢ) makes e(x; R) ≤ ℓ(R/(x)) with equality iff R is Cohen–Macaulay.
 
-*True by definition. Confidence: medium.* Rank \#9269. MSC 13H15 (Multiplicity theory and related topics), 13D02, 13H10. arXiv math.AC. Level 4: research. Mechanism: Keep Derived Higher Data.
+*True by definition. Confidence: medium.* Rank \#12571. MSC 13H15 (Multiplicity theory and related topics), 13D02, 13H10. arXiv math.AC. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For a system of parameters x of a Noetherian local ring R, the Koszul Euler characteristic is χ(x;R) = ∑ᵢ (−1)ⁱ length Hᵢ(x;R). Here Hᵢ(x;R) is the homology of the Koszul complex of x, and H₀(x;R) = R/(x).
 
@@ -4149,7 +4149,7 @@
 
 **Remember:** Replacing zero colon ideals with 𝔪-annihilated colons defines Buchsbaum local rings, keeping ℓ(R/q) − e(q) independent of q.
 
-*True by definition.* Rank \#12508. MSC 13H10 (Special types (Cohen-Macaulay, Gorenstein, Buchsbaum, etc.)), 13H15. arXiv math.AC. Level 4: research. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#13397. MSC 13H10 (Special types (Cohen-Macaulay, Gorenstein, Buchsbaum, etc.)), 13H15. arXiv math.AC. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A sequence (a<sub>1</sub>, …, a<sub>r</sub>) in the maximal ideal 𝔪 of a Noetherian local ring R is a weak sequence if 𝔪 · ((a<sub>1</sub>, …, a<sub>i−1</sub>) : a<sub>i</sub>) ⊆ (a<sub>1</sub>, …, a<sub>i−1</sub>) for all i. The ring R is a Buchsbaum ring if every system of parameters is a weak sequence.
 
@@ -4167,7 +4167,7 @@
 
 **Remember:** Quotients of Tate algebras give rigid analytic spaces Noetherian Banach rings obeying Noether normalization.
 
-*True by definition.* Rank \#9312. MSC 13J07 (Analytical algebras and rings), 14G22. arXiv math.AG, math.AC. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#9442. MSC 13J07 (Analytical algebras and rings), 14G22. arXiv math.AG, math.AC. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An affinoid algebra over a complete non-Archimedean field K is a topological K-algebra isomorphic to a quotient K⟨T<sub>1</sub>, …, T<sub>n</sub>⟩/I of a Tate algebra by an ideal I, endowed with the residue Banach norm. Rigid analytic spaces are glued from the maximal spectra of affinoid algebras.
 
@@ -4185,7 +4185,7 @@
 
 **Remember:** Closing a subring of real closed field products under semialgebraic maps defines real closed rings as real-spectrum stalks.
 
-*True by definition.* Rank \#12103. MSC 13J30 (Real algebra), 14P10. arXiv math.AC, math.AG. Level 4: research. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#13250. MSC 13J30 (Real algebra), 14P10. arXiv math.AC, math.AG. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** A real closed ring is a commutative ring A isomorphic to a subring of a direct product of real closed fields that is closed under all continuous semialgebraic functions defined over ℤ.
 
@@ -4203,7 +4203,7 @@
 
 **Remember:** Equicharacteristic-0 Henselian axioms equate ultraproducts of ℚ<sub>p</sub> and 𝔽<sub>p</sub>((t)), transferring Artin's conjecture to large p.
 
-*Makes the theorem clean to state or prove.* Rank \#2835. MSC 13L05 (Applications of logic to commutative algebra), 11S99, 12J10. arXiv math.LO, math.NT. Level 4: research. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove.* Rank \#8878. MSC 13L05 (Applications of logic to commutative algebra), 11S99, 12J10. arXiv math.LO, math.NT. Level 4: research. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A Henselian valued field of equicharacteristic 0 is a valued field whose valuation ring is Henselian and whose residue field has characteristic 0. By the Ax–Kochen–Ershov principle, its first-order theory is completely determined by its residue field and value group.
 
@@ -4221,7 +4221,7 @@
 
 **Remember:** Defining PIDs as Bézout domains with stabilizing chains of finite ideals proves ℤ is a PID without excluded middle.
 
-*Makes the theorem clean to state or prove.* Rank \#13014. MSC 13L05 (Applications of logic to commutative algebra), 13F10, 03F65. arXiv math.AC, math.LO. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#1920. MSC 13L05 (Applications of logic to commutative algebra), 13F10, 03F65. arXiv math.AC, math.LO. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** In constructive mathematics, Lombardi and Quitté call a domain a principal ideal domain when it is Bézout and Noetherian. Bézout means that every finite list of elements generates a principal ideal. Noetherian means that every ascending sequence of finitely generated ideals has two consecutive equal terms.
 

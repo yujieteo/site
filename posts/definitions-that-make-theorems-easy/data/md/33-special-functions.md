@@ -2,7 +2,7 @@
 
 **Remember:** Putting (cos θ, sin θ) on the unit circle x² + y² = 1 makes cos²θ + sin²θ = 1 automatic.
 
-*True by definition.* Rank \#864. MSC 33B10 (Exponential and trigonometric functions), 97G60. arXiv math.CA, math.HO. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#70. MSC 33B10 (Exponential and trigonometric functions), 97G60. arXiv math.CA, math.HO. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Turn through θ radians from (1,0) around the unit circle x² + y² = 1, counterclockwise for positive θ. The endpoint is (cos θ, sin θ).
 
@@ -20,7 +20,7 @@
 
 **Remember:** Defining erf(z) = (2/√π) ∫₀<sup>z</sup> exp(−t²) dt makes it odd, entire, and directly equal to P(\|Y\| ≤ x).
 
-*True by definition.* Rank \#6174. MSC 33B20 (Incomplete beta and gamma functions (error functions, probability integral, Fresnel integrals)), 60E05. arXiv math.CA, math.PR. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#362. MSC 33B20 (Incomplete beta and gamma functions (error functions, probability integral, Fresnel integrals)), 60E05. arXiv math.CA, math.PR. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The error function is the normalized Gaussian integral erf(z) = (2/√π) ∫₀<sup>z</sup> exp(−t²) dt along any path in ℂ from 0 to z.
 
@@ -38,7 +38,7 @@
 
 **Remember:** Defining cosh and sinh as the even and odd parts of eᵗ turns their addition laws into eˣeʸ = eˣ⁺ʸ.
 
-*True by definition. Confidence: medium.* Rank \#10162. MSC 33B10 (Exponential and trigonometric functions), 26A09. arXiv math.CA. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition. Confidence: medium.* Rank \#1114. MSC 33B10 (Exponential and trigonometric functions), 26A09. arXiv math.CA. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For every real t, cosh t and sinh t are the even and odd parts of eᵗ: cosh t = (eᵗ + e⁻ᵗ)/2 and sinh t = (eᵗ − e⁻ᵗ)/2.
 
@@ -56,7 +56,7 @@
 
 **Remember:** Restricting w ↦ weʷ to w ≥ −1 makes it strictly increasing, giving a unique real inverse W₀(x).
 
-*Rules out counterexamples.* Rank \#13146. MSC 33E20 (Other functions defined by series and integrals). arXiv math.CA. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#5022. MSC 33E20 (Other functions defined by series and integrals). arXiv math.CA. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The principal Lambert branch W₀ is the inverse of w ↦ w exp(w) on w ≥ −1, where this function strictly increases from −1/e to infinity (our own).
 
@@ -76,7 +76,7 @@
 
 **Remember:** Defining cos t and sin t as Re and Im of exp(it) turns both addition laws into eⁱᵃeⁱᵇ = eⁱ⁽ᵃ⁺ᵇ⁾.
 
-*True by definition.* Rank \#781. MSC 33B10 (Exponential and trigonometric functions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#578. MSC 33B10 (Exponential and trigonometric functions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Define cos t and sin t as the real and imaginary parts of exp(it), where i² = −1, so that multiplying exponentials adds the angles.
 
@@ -92,7 +92,7 @@
 
 **Remember:** Characterizing Γ by log-convexity and Γ(x + 1) = xΓ(x) proves Gauss's multiplication law by uniqueness.
 
-*True by definition.* Rank \#1006. MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#567. MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** Define Γ as the only positive function on (0, ∞) with convex logarithm, Γ(1) = 1 and Γ(x + 1) = xΓ(x). So any positive log-convex function with this recurrence is a constant multiple of Γ.
 
@@ -108,7 +108,7 @@
 
 **Remember:** Inverting exp on the open strip \|Im z\| &lt; π gives a single-valued holomorphic log on ℂ ∖ (−∞, 0\].
 
-*Rules out counterexamples.* Rank \#1900. MSC 33B10 (Exponential and trigonometric functions). arXiv math.CV. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#1425. MSC 33B10 (Exponential and trigonometric functions). arXiv math.CV. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The principal logarithm is the inverse of the exponential restricted to the open strip −π &lt; Im z &lt; π. The exponential maps this strip one-to-one onto the slit plane, which is the plane minus the ray (−∞, 0\].
 
@@ -126,7 +126,7 @@
 
 **Remember:** Extending 1/Γ by 0 at poles 0, −1, … makes it entire and turns its Weierstrass product pole-free.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#3957. MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CV. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#3534. MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CV. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The reciprocal gamma function R is 1/Γ, extended by the value zero at the poles 0, −1, −2, …, which makes it entire.
 
@@ -142,7 +142,7 @@
 
 **Remember:** Continuing Γ(z) via Γ(z + m)/\[z⋯(z + m − 1)\] immediately reveals simple poles at −n with residue (−1)ⁿ/n!.
 
-*True by definition.* Rank \#4565. MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#2333. MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For Re z &gt; 0, Γ(z) = ∫₀<sup>∞</sup> tᶻ⁻¹ exp(−t) dt. Elsewhere, Γ(z) is Γ(z + m) divided by z(z + 1)⋯(z + m − 1), for any positive integer m with Re(z + m) &gt; 0. This defines Γ(z) except where a factor vanishes.
 
@@ -158,7 +158,7 @@
 
 **Remember:** Writing Γ(x) = ∫₀<sup>∞</sup> tˣ⁻¹e⁻ᵗ dt lets Hölder's inequality prove log-convexity in one line.
 
-*True by definition.* Rank \#6398. MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#3194. MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For x &gt; 0, Γ(x) = ∫₀<sup>∞</sup> tˣ⁻¹ exp(−t) dt, an integral of the functions tˣ⁻¹ = exp((x − 1) ln t), which are exponential in x.
 
@@ -176,7 +176,7 @@
 
 **Remember:** Symmetry of B(x, x) = ∫₀¹ (t(1 − t))ˣ⁻¹ dt about t = ½ folds into Legendre's gamma duplication law.
 
-*True by definition.* Rank \#8932. MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4616. MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For x, y &gt; 0, the beta function B(x,y) = ∫₀¹ tˣ⁻¹(1 − t)ʸ⁻¹ dt also equals Γ(x)Γ(y)/Γ(x + y). At equal arguments its integrand is (t(1 − t))ˣ⁻¹, which is symmetric about t = ½.
 
@@ -192,7 +192,7 @@
 
 **Remember:** Taking H(x) = γ + Γ′(x + 1)/Γ(x + 1) turns Γ(x + 1) = xΓ(x) into H(x + 1) − H(x) = 1/(x + 1).
 
-*True by definition.* Rank \#12819. MSC 33B15 (Gamma, beta and polygamma functions), 39B22. arXiv math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#6451. MSC 33B15 (Gamma, beta and polygamma functions), 39B22. arXiv math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For x ≥ 0, define H(x) = γ + Γ′(x + 1)/Γ(x + 1), the logarithmic derivative of the gamma function at x + 1 shifted by the Euler–Mascheroni constant γ.
 
@@ -208,7 +208,7 @@
 
 **Remember:** Defining sinc(z) as ∫ exp(2πizt) dt over \[−½, ½\] removes division by z and makes sinc entire.
 
-*True by definition.* Rank \#12974. MSC 33B10 (Exponential and trigonometric functions). arXiv math.CV. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#3807. MSC 33B10 (Exponential and trigonometric functions). arXiv math.CV. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Define normalized sinc(z) as the average of exp(2πizt) over t in \[−½, ½\], an integral with no division.
 
@@ -224,7 +224,7 @@
 
 **Remember:** Defining Q(n, x) as P(nth rate-1 arrival &gt; x) equates it directly to P(Poisson(x) &lt; n).
 
-*True by definition.* Rank \#13080. MSC 33B20 (Incomplete beta and gamma functions (error functions, probability integral, Fresnel integrals)), 60G55. arXiv math.CA, math.PR. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#3779. MSC 33B20 (Incomplete beta and gamma functions (error functions, probability integral, Fresnel integrals)), 60G55. arXiv math.CA, math.PR. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Let n be a positive integer and x ≥ 0. Define the regularized incomplete gamma function Q(n, x) as the probability that the nth arrival of a rate-one Poisson process comes after time x.
 
@@ -240,7 +240,7 @@
 
 **Remember:** Defining Iₓ(a, b) as the \[0, x\] share of the beta integral makes t ↦ 1 − t prove Iₓ(a, b) + I₁₋ₓ(b, a) = 1.
 
-*True by definition.* Rank \#13323. MSC 33B20 (Incomplete beta and gamma functions (error functions, probability integral, Fresnel integrals)). arXiv math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2123. MSC 33B20 (Incomplete beta and gamma functions (error functions, probability integral, Fresnel integrals)). arXiv math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Fix a, b &gt; 0 and 0 ≤ x ≤ 1. The regularized incomplete beta function Iₓ(a,b) is the fraction of the beta integral ∫₀¹ tᵃ⁻¹(1 − t)ᵇ⁻¹ dt that lies over \[0, x\].
 
@@ -256,7 +256,7 @@
 
 **Remember:** Writing ψₙ(x) = −∫₀¹ uˣ⁻¹(log u)ⁿ/(1 − u) du gives a signed integrand whose x-derivatives alternate.
 
-*True by definition.* Rank \#13390. MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#7658. MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For x &gt; 0 and an integer n ≥ 1, the polygamma function is ψₙ(x) = −∫₀¹ uˣ⁻¹(log u)ⁿ/(1 − u) du.
 
@@ -272,7 +272,7 @@
 
 **Remember:** Restricting harmonic degree-ℓ polynomials p = r<sup>ℓ</sup> Y to S² forces Δ<sub>S</sub> Y = −ℓ(ℓ + 1)Y immediately.
 
-*True by definition.* Rank \#1211. MSC 33C55 (Spherical harmonics), 35J05, 42C10. arXiv math.AP, math.CA. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#913. MSC 33C55 (Spherical harmonics), 35J05, 42C10. arXiv math.AP, math.CA. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A spherical harmonic of degree ℓ is the restriction Y to the unit sphere of a suitable polynomial p in three variables. The polynomial p must be harmonic, Δp = 0, and homogeneous of degree ℓ. So p is the ℓth power of the radius r times Y.
 
@@ -288,7 +288,7 @@
 
 **Remember:** Writing ₂F₁(a, b; c; z) as a beta average of (1 − zt)⁻ᵃ collapses z = 1 to one beta quotient.
 
-*True by definition.* Rank \#2356. MSC 33C05 (Classical hypergeometric functions, \_2F<sub>1</sub>). arXiv math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#1531. MSC 33C05 (Classical hypergeometric functions, \_2F<sub>1</sub>). arXiv math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For real a and c &gt; b &gt; 0, Euler’s integral defines ₂F₁(a,b;c;z) as an average of (1 − zt)⁻ᵃ over t in (0,1). The average uses the density proportional to tᵇ⁻¹(1 − t)ᶜ⁻ᵇ⁻¹, for real z ≤ 1 where the integral converges.
 
@@ -304,7 +304,7 @@
 
 **Remember:** Defining Tₙ(cos θ) = cos(nθ) makes all n roots cos((2k−1)π/(2n)) and the bound \|Tₙ(x)\| ≤ 1 immediate.
 
-*True by definition.* Rank \#2847. MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)), 26C10. arXiv math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#2725. MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)), 26C10. arXiv math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For each integer n ≥ 0, the Chebyshev polynomial Tₙ is the polynomial with Tₙ(cos θ) = cos(nθ) for every real θ. As θ runs over \[0,π\], x = cos θ runs once over \[−1,1\], strictly decreasing.
 
@@ -320,7 +320,7 @@
 
 **Remember:** Monic polynomials obeying pₙ₊₁ = (x − cₙ)pₙ − dₙpₙ₋₁ with dₙ &gt; 0 are orthogonal for a positive measure.
 
-*Makes the theorem clean to state or prove.* Rank \#3305. MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)), 42C05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove.* Rank \#3843. MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)), 42C05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** A monic polynomial sequence satisfies a Favard three-term recurrence if p₀ = 1, p₁ = x − c₀, and pₙ₊₁(x) = (x − cₙ)pₙ(x) − dₙpₙ₋₁(x) with real cₙ and dₙ &gt; 0.
 
@@ -338,7 +338,7 @@
 
 **Remember:** Defining \_pF<sub>q</sub> by term ratios rational in n unifies special functions and fixes convergence from p vs q + 1.
 
-*True by definition.* Rank \#4029. MSC 33C20 (Generalized hypergeometric series, \_pF<sub>q</sub>). arXiv math.CA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2023. MSC 33C20 (Generalized hypergeometric series, \_pF<sub>q</sub>). arXiv math.CA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A generalized hypergeometric series \_pF<sub>q</sub>(a₁,…,aₚ; b₁,…,b<sub>q</sub>; z) is a power series ∑ cₙ zⁿ whose successive ratio cₙ₊₁/cₙ = ∏(aᵢ + n)/\[(n + 1)∏(bⱼ + n)\] is a rational function of n.
 
@@ -356,7 +356,7 @@
 
 **Remember:** Defining Kₙ(x, y) = ∑ p<sub>k</sub>(x)p<sub>k</sub>(y)/h<sub>k</sub> makes the three-term recurrence telescope projection into one quotient.
 
-*True by definition.* Rank \#4084. MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)), 42C05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#3947. MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)), 42C05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** For orthogonal polynomials p<sub>k</sub> with squared norms h<sub>k</sub> = ∫ p<sub>k</sub>² dμ, the degree-n Christoffel–Darboux reproducing kernel is Kₙ(x, y) = ∑<sub>k=0</sub><sup>n</sup> p<sub>k</sub>(x) p<sub>k</sub>(y) / h<sub>k</sub>.
 
@@ -374,7 +374,7 @@
 
 **Remember:** Defining Pₙ as (x² − 1)ⁿ differentiated n times makes n integrations by parts kill every lower degree.
 
-*True by definition.* Rank \#4627. MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#2499. MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** By Rodrigues's formula, the Legendre polynomial Pₙ is the nth derivative of (x² − 1)ⁿ divided by 2ⁿn!. Since (x² − 1)ⁿ has zeros of order n at ±1, all its derivatives of order below n vanish at both endpoints.
 
@@ -390,7 +390,7 @@
 
 **Remember:** Writing e⁻ˣ²/² Hₙ(x) as ±(e⁻ˣ²/²)⁽ⁿ⁾ makes n integrations by parts prove Gaussian orthogonality.
 
-*True by definition.* Rank \#5202. MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#909. MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** By Rodrigues’s formula, the nth Hermite polynomial is Hₙ(x) = (−1)ⁿ exp(x²/2) times the nth derivative of exp(−x²/2). So the weight exp(−x²/2) times Hₙ is exactly ± the nth derivative of the Gaussian.
 
@@ -406,7 +406,7 @@
 
 **Remember:** Defining Jₙ(x) as the tⁿ coefficient of exp((x/2)(t − 1/t)) yields Jacobi–Anger at t = i exp(iθ).
 
-*True by definition.* Rank \#5272. MSC 33C10 (Bessel and Airy functions, cylinder functions, \_0F<sub>1</sub>). arXiv math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#5382. MSC 33C10 (Bessel and Airy functions, cylinder functions, \_0F<sub>1</sub>). arXiv math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For integer n, Jₙ(x) is the coefficient of tⁿ, with negative powers allowed, in the Laurent expansion of exp((x/2)(t − 1/t)).
 
@@ -422,7 +422,7 @@
 
 **Remember:** Defining Pₙ(u) as the tⁿ coefficient of (1 − 2tu + t²)⁻¹ᐟ² expands reciprocal distance into multipoles.
 
-*True by definition.* Rank \#6469. MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#5779. MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Legendre polynomial Pₙ(u) is the coefficient of tⁿ in (1 − 2tu + t²)⁻¹ᐟ². Here 1 − 2tu + t² is the squared distance from a unit vector to a vector of length t whose angle with it has cosine u (our own).
 
@@ -438,7 +438,7 @@
 
 **Remember:** Integrating f(r) against J\_ν(kr) r dr makes the radial transform self-inverse and diagonalizes Bessel's ODE.
 
-*True by definition.* Rank \#6546. MSC 33C10 (Bessel and Airy functions, cylinder functions, \_0F<sub>1</sub>), 44A15, 42B10. arXiv math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#3661. MSC 33C10 (Bessel and Airy functions, cylinder functions, \_0F<sub>1</sub>), 44A15, 42B10. arXiv math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For order ν ≥ −½, the Hankel (Fourier–Bessel) transform of f(r) on (0, ∞) is F\_ν(k) = ∫₀<sup>∞</sup> f(r) J\_ν(kr) r dr, expanding f into scaled Bessel functions J\_ν(kr) of fixed order ν.
 
@@ -456,7 +456,7 @@
 
 **Remember:** Demanding solutions of the general Legendre ODE stay nonsingular at ±1 forces integer ℓ ≥ \|m\| ≥ 0.
 
-*Rules out counterexamples.* Rank \#7250. MSC 33C55 (Spherical harmonics), 33C45. arXiv math.CA, math-ph. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#2637. MSC 33C55 (Spherical harmonics), 33C45. arXiv math.CA, math-ph. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The associated Legendre polynomials P\_ℓᵐ(x) are the canonical nonzero solutions of ((1 − x²) y′)′ + \[ℓ(ℓ + 1) − m²/(1 − x²)\] y = 0 that remain nonsingular on the closed interval \[−1, 1\].
 
@@ -474,7 +474,7 @@
 
 **Remember:** Multiplying radial Jacobi polynomials Rₙᵐ(ρ) by angular cos(mφ), sin(mφ) factors unit-disk orthogonality.
 
-*True by definition.* Rank \#7317. MSC 33C50 (Orthogonal polynomials and functions in several variables expressible in terms of special functions in one variable), 33C45. arXiv math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4581. MSC 33C50 (Orthogonal polynomials and functions in several variables expressible in terms of special functions in one variable), 33C45. arXiv math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Zernike polynomials on the unit disk {(ρ, φ) : 0 ≤ ρ ≤ 1} are products of radial polynomials Rₙᵐ(ρ) = (−1)<sup>((n−m)/2)</sup> ρᵐ P\_((n−m)/2)<sup>(m, 0)</sup>(1 − 2ρ²) and angular harmonics cos(mφ) or sin(mφ), for n ≥ m ≥ 0 with n − m even (our own).
 
@@ -493,7 +493,7 @@
 
 **Remember:** Defining Lₙ(x) = (eˣ/n!) dⁿ/dxⁿ(xⁿe⁻ˣ) makes n integrations by parts kill every lower degree on \[0, ∞).
 
-*True by definition.* Rank \#8995. MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#1836. MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The nth Laguerre polynomial is defined by Rodrigues's formula Lₙ(x) = (eˣ/n!) (dⁿ/dxⁿ)(e⁻ˣ xⁿ) for integers n ≥ 0.
 
@@ -511,7 +511,7 @@
 
 **Remember:** Using rising factorials (a)ₙ(b)ₙ/(c)ₙ in ₂F₁ turns termwise differentiation into a +1 shift of a, b, c.
 
-*True by definition.* Rank \#9059. MSC 33C05 (Classical hypergeometric functions, \_2F<sub>1</sub>). arXiv math.CA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#6253. MSC 33C05 (Classical hypergeometric functions, \_2F<sub>1</sub>). arXiv math.CA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For \|z\| &lt; 1 and c not a nonpositive integer, ₂F₁(a,b;c;z) is the power series with coefficient (a)ₙ(b)ₙ/((c)ₙ n!) at degree n. Here (a)ₙ = a(a + 1)⋯(a + n − 1), with (a)₀ = 1, so (a)ₙ = a·(a + 1)ₙ₋₁.
 
@@ -527,7 +527,7 @@
 
 **Remember:** Taking Y\_ν = \[cos(πν)J\_ν − J₋\_ν\]/sin(πν) and its limit at integers preserves independence for all ν.
 
-*Rules out counterexamples.* Rank \#9669. MSC 33C10 (Bessel and Airy functions, cylinder functions, \_0F<sub>1</sub>). arXiv math.CA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#2209. MSC 33C10 (Bessel and Airy functions, cylinder functions, \_0F<sub>1</sub>). arXiv math.CA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** For noninteger ν, the Bessel function of the second kind is Y(ν,x) = \[cos(πν)J(ν,x) − J(−ν,x)\]/sin(πν), where J is the first-kind Bessel function. At integer ν, take the limit in ν.
 
@@ -543,7 +543,7 @@
 
 **Remember:** Writing Jₙ(x) as the average of cos(nθ − x sin θ) on \[0, π\] immediately bounds \|Jₙ(x)\| ≤ 1 everywhere.
 
-*True by definition.* Rank \#10372. MSC 33C10 (Bessel and Airy functions, cylinder functions, \_0F<sub>1</sub>). arXiv math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#7000. MSC 33C10 (Bessel and Airy functions, cylinder functions, \_0F<sub>1</sub>). arXiv math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For integer n, Jₙ(x) is the average of cos(nθ − x sin θ) over θ in \[0, π\], an average of values between −1 and 1.
 
@@ -561,7 +561,7 @@
 
 **Remember:** Forming H\_α<sup>(1,2)</sup> = J\_α ± iY\_α separates Bessel solutions into pure outgoing and incoming waves e<sup>(±ix)</sup>.
 
-*True by definition.* Rank \#10936. MSC 33C10 (Bessel and Airy functions, cylinder functions, \_0F<sub>1</sub>), 35J05. arXiv math.CA, math.AP. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1070. MSC 33C10 (Bessel and Airy functions, cylinder functions, \_0F<sub>1</sub>), 35J05. arXiv math.CA, math.AP. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Hankel functions of the first and second kind are the complex linear combinations H\_α<sup>(1)</sup>(x) = J\_α(x) + iY\_α(x) and H\_α<sup>(2)</sup>(x) = J\_α(x) − iY\_α(x) of Bessel functions.
 
@@ -579,7 +579,7 @@
 
 **Remember:** Identifying K(k) = (π/2) ₂F₁(½, ½; 1; k²) hands elliptic periods Gauss's ODE and analytic continuation.
 
-*True by definition.* Rank \#12079. MSC 33C75 (Elliptic integrals as hypergeometric functions), 33E05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1146. MSC 33C75 (Elliptic integrals as hypergeometric functions), 33E05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For \|k\| &lt; 1, the complete elliptic integral of the first kind K(k) = ∫₀<sup>(π/2)</sup> dθ/√(1 − k²sin²θ) is expressed as the hypergeometric series (π/2) ₂F₁(½, ½; 1; k²).
 
@@ -597,7 +597,7 @@
 
 **Remember:** Expanding the Euler product (x; x)<sub>∞</sub> = ∑ (−1)<sup>k</sup> x<sup>(k(3k−1)/2)</sup> gives an O(√n)-term recurrence for p(n).
 
-*True by definition.* Rank \#1949. MSC 33D90 (Applications of basic hypergeometric functions), 05A17, 11P81. arXiv math.CO, math.NT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1711. MSC 33D90 (Applications of basic hypergeometric functions), 05A17, 11P81. arXiv math.CO, math.NT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Euler's function ϕ(x) = (x; x)<sub>∞</sub> = ∏<sub>n=1</sub><sup>∞</sup> (1 − xⁿ) is the reciprocal of the integer partition generating function ∑<sub>n≥0</sub> p(n) xⁿ.
 
@@ -615,7 +615,7 @@
 
 **Remember:** Interpreting \[n choose k\]<sub>q</sub> as the count of k-subspaces of 𝔽<sub>q</sub>ⁿ makes integrality and q-Pascal recurrences obvious.
 
-*True by definition.* Rank \#2898. MSC 33D15 (Basic hypergeometric functions in one variable, \_rφ<sub>s</sub>), 05A30, 51E20. arXiv math.CO, math.CA. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#2178. MSC 33D15 (Basic hypergeometric functions in one variable, \_rφ<sub>s</sub>), 05A30, 51E20. arXiv math.CO, math.CA. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The Gaussian binomial coefficient \[n choose k\]<sub>q</sub> is the ratio (q; q)ₙ / \[(q; q)<sub>k</sub> (q; q)<sub>n−k</sub>\], whose value at every prime power q counts the k-dimensional subspaces of 𝔽<sub>q</sub>ⁿ.
 
@@ -633,7 +633,7 @@
 
 **Remember:** Summing (1 − q) a ∑<sub>k≥0</sub> q<sup>k</sup> f(a q<sup>k</sup>) over a geometric mesh turns the q-fundamental theorem into telescoping.
 
-*True by definition.* Rank \#5781. MSC 33D60 (Basic hypergeometric integrals and functions defined by them), 33D05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#5549. MSC 33D60 (Basic hypergeometric integrals and functions defined by them), 33D05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For 0 &lt; q &lt; 1, the Jackson integral (q-integral) of f on \[0, a\] is the geometric series ∫₀<sup>a</sup> f(x) d<sub>q</sub> x = (1 − q) a ∑<sub>k=0</sub><sup>∞</sup> q<sup>k</sup> f(a q<sup>k</sup>) (our own).
 
@@ -652,7 +652,7 @@
 
 **Remember:** Defining (a; q)<sub>n</sub> = ∏<sub>k&lt;n</sub> (1 − aqᵏ) turns index shifts into single factors and extends analytically to (a; q)<sub>∞</sub>.
 
-*True by definition.* Rank \#6615. MSC 33D15 (Basic hypergeometric functions in one variable, \_rφ<sub>s</sub>), 05A30. arXiv math.CA, math.CO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#2365. MSC 33D15 (Basic hypergeometric functions in one variable, \_rφ<sub>s</sub>), 05A30. arXiv math.CA, math.CO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The q-Pochhammer symbol is (a; q)<sub>n</sub> = ∏<sub>k=0</sub><sup>n−1</sup> (1 − aqᵏ) with (a; q)<sub>0</sub> = 1, and for \|q\| &lt; 1 its infinite limit is (a; q)<sub>∞</sub> = ∏<sub>k≥0</sub> (1 − aqᵏ).
 
@@ -670,7 +670,7 @@
 
 **Remember:** Replacing the limit by D<sub>q</sub> f(x) = (f(qx) − f(x))/((q − 1)x) turns D<sub>q</sub> xⁿ directly into \[n\]<sub>q</sub> x<sup>(n−1)</sup>.
 
-*True by definition.* Rank \#8230. MSC 33D05 (q-gamma functions, q-beta functions and integrals), 39A13. arXiv math.CA, math.QA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#3239. MSC 33D05 (q-gamma functions, q-beta functions and integrals), 39A13. arXiv math.CA, math.QA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For q ≠ 1, the q-derivative (Jackson derivative) of f is the finite multiplicative difference quotient D<sub>q</sub> f(x) = (f(qx) − f(x)) / ((q − 1) x) (our own).
 
@@ -688,7 +688,7 @@
 
 **Remember:** Splitting 𝔽<sub>q</sub><sup>(m+n)</sup> into m- and n-blocks proves \[m+n choose k\]<sub>q</sub> = ∑ \[m choose k−j\]<sub>q</sub> \[n choose j\]<sub>q</sub> q<sup>(j(m−k+j))</sup>.
 
-*True by definition.* Rank \#9127. MSC 33D15 (Basic hypergeometric functions in one variable, \_rφ<sub>s</sub>), 05A30. arXiv math.CO, math.CA. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#6703. MSC 33D15 (Basic hypergeometric functions in one variable, \_rφ<sub>s</sub>), 05A30. arXiv math.CO, math.CA. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The q-Vandermonde identity expresses \[m + n choose k\]<sub>q</sub> as ∑<sub>j</sub> \[m choose k − j\]<sub>q</sub> \[n choose j\]<sub>q</sub> q<sup>(j(m − k + j))</sup>, equivalently evaluating a terminating ₂φ₁(q<sup>(−n)</sup>, b; c; q, q) series (our own).
 
@@ -706,7 +706,7 @@
 
 **Remember:** Defining e<sub>q</sub>(z) = 1/(z; q)<sub>∞</sub> and E<sub>q</sub>(z) = (−z; q)<sub>∞</sub> makes e<sub>q</sub>(z)E<sub>q</sub>(−z) = 1 and D<sub>q</sub> eigenfunctions immediate.
 
-*True by definition.* Rank \#12106. MSC 33D15 (Basic hypergeometric functions in one variable, \_rφ<sub>s</sub>). arXiv math.CA, math.QA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#7439. MSC 33D15 (Basic hypergeometric functions in one variable, \_rφ<sub>s</sub>). arXiv math.CA, math.QA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For \|q\| &lt; 1, the two classical q-exponentials are e<sub>q</sub>(z) = 1/(z; q)<sub>∞</sub> (for \|z\| &lt; 1) and E<sub>q</sub>(z) = (−z; q)<sub>∞</sub>, the eigenfunctions of the q-derivative.
 
@@ -724,7 +724,7 @@
 
 **Remember:** Defining Γ<sub>q</sub>(x) as (1 − q)¹⁻ˣ ∏ (1 − qⁿ⁺¹)/(1 − qⁿ⁺ˣ) makes Γ<sub>q</sub>(x + 1)/Γ<sub>q</sub>(x) telescope to \[x\]<sub>q</sub>.
 
-*True by definition.* Rank \#12662. MSC 33D05 (q-gamma functions, q-beta functions and integrals), 39A10. arXiv math.CA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#7401. MSC 33D05 (q-gamma functions, q-beta functions and integrals), 39A10. arXiv math.CA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Fix 0 &lt; q &lt; 1 and x &gt; 0. The q-gamma function is (1 − q)¹⁻ˣ times the infinite product of (1 − qⁿ⁺¹)/(1 − qⁿ⁺ˣ) over n ≥ 0.
 
@@ -740,7 +740,7 @@
 
 **Remember:** Two ℝ-independent periods map ℂ onto one compact parallelogram, so any pole-free elliptic function is bounded.
 
-*Rules out counterexamples.* Rank \#4146. MSC 33E05 (Elliptic functions and integrals), 30D30. arXiv math.CV. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#330. MSC 33E05 (Elliptic functions and integrals), 30D30. arXiv math.CV. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An elliptic function is a meromorphic function on ℂ with two periods whose ratio is not real. So every point of the plane is a lattice shift of a point in one closed period parallelogram, which is compact.
 
@@ -756,7 +756,7 @@
 
 **Remember:** Defining H\_α(x) via Bessel's ODE forced by 4(x/2)<sup>(α+1)</sup>/(√π Γ(α+½)) yields a closed particular solution.
 
-*True by definition.* Rank \#12140. MSC 33E20 (Other functions defined by series and integrals), 33C10. arXiv math.CA. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#6972. MSC 33E20 (Other functions defined by series and integrals), 33C10. arXiv math.CA. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Struve function H\_α(x) is the canonical particular solution of the inhomogeneous Bessel differential equation x² y″ + x y′ + (x² − α²) y = 4 (x/2)<sup>(α+1)</sup> / (√π Γ(α + ½)).
 
@@ -774,7 +774,7 @@
 
 **Remember:** Taking Re and Im of J\_ν(x e<sup>(3πi/4)</sup>) as ber\_ν, bei\_ν solves the real fourth-order skin-effect ODE directly.
 
-*True by definition.* Rank \#12838. MSC 33E20 (Other functions defined by series and integrals), 33C10. arXiv math.CA, math-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#7648. MSC 33E20 (Other functions defined by series and integrals), 33C10. arXiv math.CA, math-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For real x, the Kelvin functions ber\_ν(x) and bei\_ν(x) are the real and imaginary parts of J\_ν(x e<sup>(3πi/4)</sup>), while ker\_ν(x) and kei\_ν(x) are the real and imaginary parts of e<sup>(−νπi/2)</sup> K\_ν(x e<sup>(πi/4)</sup>).
 
@@ -792,7 +792,7 @@
 
 **Remember:** Defining R<sub>F</sub>(x, y, z) via ∫₀<sup>∞</sup> dt/√((t + x)(t + y)(t + z)) builds full S₃ symmetry straight into the integrand.
 
-*True by definition.* Rank \#13256. MSC 33E05 (Elliptic functions and integrals). arXiv math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9923. MSC 33E05 (Elliptic functions and integrals). arXiv math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For positive x, y and z, Carlson’s first symmetric elliptic integral is half the integral from 0 to ∞ of 1/√((t+x)(t+y)(t+z)). The three inputs enter only through this product.
 
@@ -810,7 +810,7 @@
 
 **Remember:** Matching a power series to order m + n with P<sub>m</sub>/Q<sub>n</sub> lets denominator zeros model poles past the Taylor disk.
 
-*True by definition.* Rank \#3365. MSC 33F05 (Numerical approximation and evaluation of special functions), 41A21, 65D15. arXiv math.NA, math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1261. MSC 33F05 (Numerical approximation and evaluation of special functions), 41A21, 65D15. arXiv math.NA, math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The \[m/n\] Padé approximant of a formal power series f(x) is the rational function P<sub>m</sub>(x)/Q<sub>n</sub>(x) (deg P<sub>m</sub> ≤ m, deg Q<sub>n</sub> ≤ n, Q<sub>n</sub>(0) = 1) whose Taylor expansion matches f(x) through order m + n (our own).
 
@@ -828,7 +828,7 @@
 
 **Remember:** Symmetrizing the three-term recurrence into a tridiagonal Jacobi matrix turns quadrature nodes into eigenvalues.
 
-*True by definition.* Rank \#4699. MSC 33F05 (Numerical approximation and evaluation of special functions), 65D32, 33C45. arXiv math.NA, math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#1215. MSC 33F05 (Numerical approximation and evaluation of special functions), 65D32, 33C45. arXiv math.NA, math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** In the Golub–Welsch algorithm, the symmetric tridiagonal Jacobi matrix J<sub>n</sub> packs the three-term recurrence coefficients of the orthonormal polynomials p₀, …, p<sub>n−1</sub> along its diagonal and off-diagonals.
 
@@ -846,7 +846,7 @@
 
 **Remember:** Starting from tail values at M ≫ N and stepping backward turns recessive Bessel solutions dominant and stable.
 
-*True by definition.* Rank \#7384. MSC 33F05 (Numerical approximation and evaluation of special functions), 33C10, 65D20. arXiv math.NA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#6741. MSC 33F05 (Numerical approximation and evaluation of special functions), 33C10, 65D20. arXiv math.NA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Miller's recurrence algorithm computes a rapidly decreasing (minimal) solution a₀, …, a<sub>N</sub> of a three-term recurrence by picking M ≫ N, initializing a<sub>M</sub> = 1, a<sub>M+1</sub> = 0, running the recurrence backward to 0, and rescaling by a known normalization.
 
@@ -864,7 +864,7 @@
 
 **Remember:** Characterizing best L<sup>∞</sup> approximations by alternating equal extrema lets Remez exchange converge quadratically.
 
-*True by definition.* Rank \#8300. MSC 33F05 (Numerical approximation and evaluation of special functions), 41A50, 65D15. arXiv math.NA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5700. MSC 33F05 (Numerical approximation and evaluation of special functions), 41A50, 65D15. arXiv math.NA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Remez exchange algorithm maintains a reference set of n + 2 points on \[a, b\], solves for the degree-n polynomial whose error alternates with equal magnitude ±E on that set, and swaps in the true error extrema.
 
@@ -882,7 +882,7 @@
 
 **Remember:** Multiplying Euler's products for Γ(z) and Γ(1 − z) cancels powers and leaves π/sin(πz).
 
-*True by definition.* Rank \#4364. MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA, math.CV. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#3626. MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA, math.CV. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Euler’s product defines Γ(z) as 1/z times the product of (1 + 1/n)ᶻ/(1 + z/n) over n ≥ 1. It is valid for every complex z other than 0, −1, −2, ….
 
@@ -898,7 +898,7 @@
 
 **Remember:** Reading D(z) as signed ideal hyperbolic tetrahedron volume turns 5-term cancellation into cutting one polytope.
 
-*True by definition.* Rank \#6010. MSC 33B30 (Higher logarithm functions), 51M10. arXiv math.CA, math.GT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#3646. MSC 33B30 (Higher logarithm functions), 51M10. arXiv math.CA, math.GT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Take four distinct points on the sphere at infinity of hyperbolic 3-space. Their shape is the fourth point after a fractional linear map sends the first three to ∞, 0, 1. The Bloch–Wigner dilogarithm D of the shape is the signed volume of their ideal tetrahedron, with sign given by the vertex order.
 
@@ -916,7 +916,7 @@
 
 **Remember:** Correcting Im Li₂(z) by arg(1 − z) log\|z\| cancels the branch jump across \[1, ∞) cleanly.
 
-*Makes the theorem clean to state or prove.* Rank \#7645. MSC 33B30 (Higher logarithm functions). arXiv math.CV. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#6339. MSC 33B30 (Higher logarithm functions). arXiv math.CV. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Bloch–Wigner dilogarithm is D(z) = Im Li₂(z) + arg(1 − z) log\|z\|, for z outside 0 and \[1,∞). Here Li₂ is the dilogarithm Σzⁿ/n², continued analytically to the plane cut along \[1,∞), and arg lies between −π and π.
 
@@ -936,7 +936,7 @@
 
 **Remember:** Defining ϕ(x) = ∏<sub>n≥0</sub>(1 − qⁿx) gives ϕ(x) = (1 − x)ϕ(qx) and proves the pentagon identity in three lines.
 
-*True by definition.* Rank \#8544. MSC 33B30 (Higher logarithm functions), 05A30, 17B37. arXiv math.QA, math-ph. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#8205. MSC 33B30 (Higher logarithm functions), 05A30, 17B37. arXiv math.QA, math-ph. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For \|q\| &lt; 1 or formal q, the quantum dilogarithm is the infinite product ϕ(x) = ∏<sub>n≥0</sub> (1 − qⁿx). Pulling out the n = 0 factor gives ϕ(x) = (1 − x)ϕ(qx).
 
@@ -954,7 +954,7 @@
 
 **Remember:** Defining Liₙ(z) = ∫₀<sup>z</sup> Liₙ₋₁(t) dt/t from −log(1 − z) lets induction read off monodromy around 1.
 
-*True by definition.* Rank \#9891. MSC 33B30 (Higher logarithm functions). arXiv math.CA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#7210. MSC 33B30 (Higher logarithm functions). arXiv math.CA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The polylogarithms Liₙ are defined near zero by nested integrals. Li₁(z) is −log(1 − z), and for n &gt; 1, Liₙ(z) is the integral of Liₙ₋₁(t)dt/t from 0 to z. Each Liₙ continues analytically along every path that avoids 0 and 1 (our own).
 
@@ -972,7 +972,7 @@
 
 **Remember:** Weighting the n-cube beta integral by ∏ \|t<sub>i</sub> − t<sub>j</sub>\|<sup>(2γ)</sup> preserves symmetry so the integral factors into 3n gammas.
 
-*True by definition.* Rank \#2562. MSC 33C70 (Other hypergeometric functions and integrals in several variables), 33B15, 60B20. arXiv math.CA, math.PR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3778. MSC 33C70 (Other hypergeometric functions and integrals in several variables), 33B15, 60B20. arXiv math.CA, math.PR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Selberg integral Sₙ(α, β, γ) integrates ∏<sub>i=1</sub><sup>n</sup> t<sub>i</sub><sup>(α−1)</sup> (1 − t<sub>i</sub>)<sup>(β−1)</sup> ∏<sub>1≤i&lt;j≤n</sub> \|t<sub>i</sub> − t<sub>j</sub>\|<sup>(2γ)</sup> over the unit n-cube \[0, 1\]ⁿ (our own).
 
@@ -990,7 +990,7 @@
 
 **Remember:** Encoding three singular points and six exponents in Riemann's P-symbol turns Kummer's 24 solutions into swaps.
 
-*Makes the theorem clean to state or prove.* Rank \#4952. MSC 33C05 (Classical hypergeometric functions, \_2F<sub>1</sub>), 34M35. arXiv math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#6989. MSC 33C05 (Classical hypergeometric functions, \_2F<sub>1</sub>), 34M35. arXiv math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Riemann's differential equation is the unique second-order Fuchsian ODE with three regular singular points a, b, c on the Riemann sphere and local exponents (α, α′), (β, β′), (γ, γ′) summing to 1; its solution space is denoted by Riemann's P-symbol.
 
@@ -1008,7 +1008,7 @@
 
 **Remember:** Integrating exp(t³/3 − zt) along decay rays makes Ai″ − z Ai the integral of a total t-derivative.
 
-*True by definition.* Rank \#7720. MSC 33C10 (Bessel and Airy functions, cylinder functions, \_0F<sub>1</sub>). arXiv math.CV. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#3912. MSC 33C10 (Bessel and Airy functions, cylinder functions, \_0F<sub>1</sub>). arXiv math.CV. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Airy function Ai(z) is 1/(2πi) times the integral of exp(t³/3 − zt) along a path from infinity at angle −π/3 to infinity at angle π/3. On both rays t³ is negative real, so the integrand decays fast at both ends.
 
@@ -1026,7 +1026,7 @@
 
 **Remember:** Averaging (1 − zt)<sup>(−a)</sup> over a beta law makes t ↦ 1 − t yield Pfaff's transformation in one substitution.
 
-*True by definition.* Rank \#7790. MSC 33C05 (Classical hypergeometric functions, \_2F<sub>1</sub>). arXiv math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2369. MSC 33C05 (Classical hypergeometric functions, \_2F<sub>1</sub>). arXiv math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let a be complex, z &lt; 1 real and 0 &lt; b &lt; c real. Euler’s integral defines the Gauss hypergeometric function F(a,b;c;z) as the average of (1 − zt)⁻ᵃ over 0 &lt; t &lt; 1. The average uses the beta density, which is proportional to tᵇ⁻¹(1 − t)ᶜ⁻ᵇ⁻¹.
 
@@ -1042,7 +1042,7 @@
 
 **Remember:** Symmetrizing Racah coefficients as a 6-j contraction of four 3-j symbols makes tetrahedral symmetry manifest.
 
-*True by definition.* Rank \#7853. MSC 33C80 (Connections of hypergeometric functions with groups and algebras, and related topics), 33C20, 81R05. arXiv math-ph, math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6492. MSC 33C80 (Connections of hypergeometric functions with groups and algebras, and related topics), 33C20, 81R05. arXiv math-ph, math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Wigner's 6-j symbol {j₁ j₂ j₃; j₄ j₅ j₆} is the signed sum over magnetic indices of products of four Wigner 3-j symbols, differing from Racah's recoupling coefficient W(j₁ j₂ j₅ j₄; j₃ j₆) only by the phase (−1)<sup>(j₁+j₂+j₄+j₅)</sup>.
 
@@ -1060,7 +1060,7 @@
 
 **Remember:** Taking the ratio of two ₂F₁ solutions makes the Schwarzian rational and maps H onto a circular-arc triangle.
 
-*True by definition.* Rank \#8604. MSC 33C05 (Classical hypergeometric functions, \_2F<sub>1</sub>), 30C20, 30F35. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#10247. MSC 33C05 (Classical hypergeometric functions, \_2F<sub>1</sub>), 30C20, 30F35. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Schwarz triangle function s(z) is the ratio y₁(z)/y₂(z) of two linearly independent solutions of Gauss's hypergeometric differential equation with real exponent differences (our own). Equivalently, it is the conformal map sending the upper half-plane onto a triangle bounded by circular arcs or line segments.
 
@@ -1079,7 +1079,7 @@
 
 **Remember:** Setting c = a + b + ½ lets ₂F₁(a, b; c; x)² satisfy the ₃F₂ ODE, giving positivity of hypergeometric sums.
 
-*True by definition.* Rank \#9372. MSC 33C20 (Generalized hypergeometric series, \_pF<sub>q</sub>), 33C05. arXiv math.CA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#9402. MSC 33C20 (Generalized hypergeometric series, \_pF<sub>q</sub>), 33C05. arXiv math.CA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Clausen's balanced parameter choice fixes the lower parameter of Gauss's hypergeometric series to c = a + b + ½, pairing ₂F₁(a, b; a + b + ½; x) with the generalized series ₃F₂(2a, 2b, a + b; a + b + ½, 2a + 2b; x).
 
@@ -1097,7 +1097,7 @@
 
 **Remember:** Evaluating balanced ₄F₃(−n, n+α+β+1, −x, x+γ+δ+1; …; 1) on a quadratic grid makes n and x self-dual.
 
-*True by definition.* Rank \#9950. MSC 33C47 (Other special orthogonal polynomials and functions), 33C20. arXiv math.CA, math.QA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9569. MSC 33C47 (Other special orthogonal polynomials and functions), 33C20. arXiv math.CA, math.QA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Racah polynomials pₙ(λ(x)) are defined on the quadratic lattice λ(x) = x(x + γ + δ + 1) by the terminating balanced series ₄F₃(−n, n + α + β + 1, −x, x + γ + δ + 1; α + 1, γ + 1, β + δ + 1; 1).
 
@@ -1115,7 +1115,7 @@
 
 **Remember:** Averaging exp(zt) over a Beta(a, b − a) density turns t ↦ 1 − t into M(a, b, z) = eᶻM(b − a, b, −z).
 
-*True by definition.* Rank \#10567. MSC 33C15 (Confluent hypergeometric functions, Whittaker functions, \_1F<sub>1</sub>). arXiv math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#10620. MSC 33C15 (Confluent hypergeometric functions, Whittaker functions, \_1F<sub>1</sub>). arXiv math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For real 0 &lt; a &lt; b, Kummer’s function M(a,b,z) is the mean of exp(zt) under the beta density on (0,1) proportional to tᵃ⁻¹(1 − t)ᵇ⁻ᵃ⁻¹.
 
@@ -1131,7 +1131,7 @@
 
 **Remember:** Realizing special functions as K-bi-invariant matrix entries on G/K turns addition laws into group multiplication.
 
-*True by definition.* Rank \#10633. MSC 33C80 (Connections of hypergeometric functions with groups and algebras, and related topics), 43A90. arXiv math.RT, math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7620. MSC 33C80 (Connections of hypergeometric functions with groups and algebras, and related topics), 43A90. arXiv math.RT, math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a locally compact group G with compact subgroup K, a zonal spherical function is the matrix coefficient φ(g) = ⟨π(g)v, v⟩ of a unit K-invariant vector v in an irreducible representation π of G.
 
@@ -1149,7 +1149,7 @@
 
 **Remember:** Defining Qₙ(x; α, β, N) = ₃F₂(−n, −x, n+α+β+1; α+1, −N+1; 1) unifies Krawtchouk, Meixner, and Charlier.
 
-*True by definition.* Rank \#11099. MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)), 33C20. arXiv math.CA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#9794. MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)), 33C20. arXiv math.CA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For integers 0 ≤ n ≤ N and parameters α, β &gt; −1, the Hahn polynomials are defined by the terminating hypergeometric series Qₙ(x; α, β, N) = ₃F₂(−n, −x, n + α + β + 1; α + 1, −N + 1; 1).
 
@@ -1167,7 +1167,7 @@
 
 **Remember:** Allowing positive slopes A<sub>j</sub>, B<sub>j</sub> in Mellin–Barnes gamma poles keeps Fox's H closed under powers z<sup>c</sup>.
 
-*True by definition.* Rank \#11157. MSC 33C60 (Hypergeometric integrals and functions defined by them (E, G, H and I functions)), 44A15. arXiv math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#10123. MSC 33C60 (Hypergeometric integrals and functions defined by them (E, G, H and I functions)), 44A15. arXiv math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Fox's H-function H<sub>p,q</sub><sup>m,n</sup>(z) is the Mellin–Barnes contour integral (1/(2πi)) ∫<sub>L</sub> \[∏<sub>j=1</sub><sup>m</sup> Γ(b<sub>j</sub> + B<sub>j</sub> s) ∏<sub>j=1</sub><sup>n</sup> Γ(1 − a<sub>j</sub> − A<sub>j</sub> s)\] / \[∏<sub>j=m+1</sub><sup>q</sup> Γ(1 − b<sub>j</sub> − B<sub>j</sub> s) ∏<sub>j=n+1</sub><sup>p</sup> Γ(a<sub>j</sub> + A<sub>j</sub> s)\] z<sup>(−s)</sup> ds, with positive scaling parameters A<sub>j</sub>, B<sub>j</sub>.
 
@@ -1185,7 +1185,7 @@
 
 **Remember:** Defining Wilson polynomials as (a+b)ₙ(a+c)ₙ(a+d)ₙ ₄F₃ makes them symmetric in a, b, c, d atop the Askey scheme.
 
-*True by definition.* Rank \#11553. MSC 33C47 (Other special orthogonal polynomials and functions), 33C45. arXiv math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#10412. MSC 33C47 (Other special orthogonal polynomials and functions), 33C45. arXiv math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Wilson polynomials are pₙ(t²; a, b, c, d) = (a + b)ₙ(a + c)ₙ(a + d)ₙ ₄F₃(−n, n + a + b + c + d − 1, a + it, a − it; a + b, a + c, a + d; 1).
 
@@ -1203,7 +1203,7 @@
 
 **Remember:** Defining Cₙ<sup>(λ)</sup>(x) via (1 − 2xt + t²)<sup>(−λ)</sup> turns x-differentiation directly into 2λ Cₙ₋₁<sup>(λ+1)</sup>(x).
 
-*True by definition.* Rank \#11601. MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8864. MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For λ &gt; 0, the Gegenbauer polynomial C(n; λ)(x) is the coefficient of tⁿ in the expansion of (1 − 2xt + t²) raised to the power −λ. This power of 1 − 2xt + t² is the generating function for λ.
 
@@ -1219,7 +1219,7 @@
 
 **Remember:** Coupling variables only via (a)<sub>∑i<sub>k</sub></sub>/(c)<sub>∑i<sub>k</sub></sub> collapses n-variable Lauricella F<sub>D</sub> to one beta integral.
 
-*True by definition.* Rank \#12250. MSC 33C65 (Appell, Horn and Lauricella functions), 33C05. arXiv math.CA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#10458. MSC 33C65 (Appell, Horn and Lauricella functions), 33C05. arXiv math.CA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Lauricella's fourth multivariable hypergeometric series F<sub>D</sub><sup>(n)</sup>(a, b₁, …, bₙ; c; x₁, …, xₙ) sums \[(a)<sub>i₁+…+iₙ</sub> / (c)<sub>i₁+…+iₙ</sub>\] ∏<sub>k=1</sub><sup>n</sup> ((b<sub>k</sub>)<sub>i<sub>k</sub></sub> x<sub>k</sub><sup>i<sub>k</sub></sup> / i<sub>k</sub>!) for \|x<sub>k</sub>\| &lt; 1.
 
@@ -1237,7 +1237,7 @@
 
 **Remember:** Gauge-scaling Kummer's ODE to w″ + (−¼ + κ/z + (¼ − μ²)/z²)w = 0 makes W<sub>κ,μ</sub> visibly even in μ.
 
-*True by definition.* Rank \#12463. MSC 33C15 (Confluent hypergeometric functions, Whittaker functions, \_1F<sub>1</sub>). arXiv math.CA, math.RT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#10525. MSC 33C15 (Confluent hypergeometric functions, Whittaker functions, \_1F<sub>1</sub>). arXiv math.CA, math.RT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Whittaker's functions M<sub>κ,μ</sub>(z) and W<sub>κ,μ</sub>(z) multiply Kummer's confluent solutions M and U by exp(−z/2) z<sup>(μ+1/2)</sup> to solve the first-derivative-free equation w″ + (−¼ + κ/z + (¼ − μ²)/z²)w = 0.
 
@@ -1255,7 +1255,7 @@
 
 **Remember:** Defining Pₙ<sup>(α,β)</sup> via n derivatives of (1 − x)<sup>(α+n)</sup>(1 + x)<sup>(β+n)</sup> turns x ↦ −x into swapping α and β.
 
-*True by definition.* Rank \#12497. MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8542. MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let w(x) = (1 − x)ᵅ(1 + x)ᵝ with α, β &gt; −1. Rodrigues’s formula defines the Jacobi polynomial P(n; α, β)(x) on (−1,1) as (−1)ⁿ/(2ⁿn!w(x)) times the nth derivative of w(x)(1 − x²)ⁿ.
 
@@ -1271,7 +1271,7 @@
 
 **Remember:** Defining Meijer's G as a Mellin–Barnes gamma-ratio integral turns multiplying by z<sup>h</sup> into shifting s ↦ s − h.
 
-*True by definition.* Rank \#12527. MSC 33C60 (Hypergeometric integrals and functions defined by them (E, G, H and I functions)). arXiv math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#9974. MSC 33C60 (Hypergeometric integrals and functions defined by them (E, G, H and I functions)). arXiv math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Meijer’s G-function is 1/(2πi) times an integral over s, along an admissible contour, of exp(s log z) times a quotient of gamma functions. The numerator is the product of Γ(bⱼ − s) for j ≤ m and Γ(1 − aⱼ + s) for j ≤ n. The denominator is the product of Γ(1 − bⱼ + s) for j &gt; m and Γ(aⱼ − s) for j &gt; n.
 
@@ -1287,7 +1287,7 @@
 
 **Remember:** Writing K\_ν(x) = ½ ∫\_ℝ exp(−x cosh t + νt) dt isolates ν linearly in the exponent for Hölder's inequality.
 
-*True by definition.* Rank \#13294. MSC 33C10 (Bessel and Airy functions, cylinder functions, \_0F<sub>1</sub>). arXiv math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#4625. MSC 33C10 (Bessel and Airy functions, cylinder functions, \_0F<sub>1</sub>). arXiv math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For x &gt; 0 and real ν, the modified Bessel function K of order ν at x is half the integral over all real t of exp(−x cosh t + νt). The order ν enters only through the factor exp(νt) of a positive integrand.
 
@@ -1303,7 +1303,7 @@
 
 **Remember:** Averaging (1 − xt)⁻ᵇ(1 − yt)⁻ᵇ′ against a beta weight collapses x = y straight into Euler's ₂F₁ integral.
 
-*True by definition.* Rank \#13357. MSC 33C65 (Appell, Horn and Lauricella functions). arXiv math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#12166. MSC 33C65 (Appell, Horn and Lauricella functions). arXiv math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Let c &gt; a &gt; 0 and b, b′ be real, and let \|x\|, \|y\| &lt; 1. Appell’s function F₁(a;b,b′;c;x,y) is the mean of (1 − xt) to the power −b times (1 − yt) to the power −b′ under the beta density. This density on (0,1) is proportional to tᵃ⁻¹(1 − t)ᶜ⁻ᵃ⁻¹, and the powers are principal powers.
 
@@ -1321,7 +1321,7 @@
 
 **Remember:** Replacing (c)ₙ with Γ(c + n) in ₂F₁ turns the series into an entire function of the parameter c.
 
-*True by definition.* Rank \#13498. MSC 33C05 (Classical hypergeometric functions, \_2F<sub>1</sub>). arXiv math.CV. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#5562. MSC 33C05 (Classical hypergeometric functions, \_2F<sub>1</sub>). arXiv math.CV. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** For \|z\| &lt; 1 and complex a, b, c, the regularized Gauss series is the power series with coefficient (a)ₙ(b)ₙ/(n!·Γ(c + n)) at zⁿ. Here (a)ₙ = a(a + 1)⋯(a + n − 1) and (a)₀ = 1. The ordinary Gauss series ₂F₁ has (c)ₙ in place of Γ(c + n).
 
@@ -1337,7 +1337,7 @@
 
 **Remember:** Reading q<sup>(n²)</sup>/(q; q)ₙ as Durfee-square partitions turns Rogers–Ramanujan into a mod-5 partition identity.
 
-*True by definition.* Rank \#1647. MSC 33D90 (Applications of basic hypergeometric functions), 11P84, 05A17. arXiv math.NT, math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2268. MSC 33D90 (Applications of basic hypergeometric functions), 11P84, 05A17. arXiv math.NT, math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The first Rogers–Ramanujan identity equates the basic hypergeometric series ∑<sub>n=0</sub><sup>∞</sup> q<sup>(n²)</sup> / (q; q)ₙ to the infinite product ∏<sub>k=0</sub><sup>∞</sup> \[(1 − q<sup>(5k+1)</sup>)(1 − q<sup>(5k+4)</sup>)\]<sup>(−1)</sup> (and its companion has q<sup>(n²+n)</sup> against parts ≡ ±2 mod 5) (our own).
 
@@ -1355,7 +1355,7 @@
 
 **Remember:** Replacing Coxeter involution s<sub>i</sub>² = 1 by (T<sub>i</sub> − q)(T<sub>i</sub> + 1) = 0 turns braid relations into a q-group algebra.
 
-*True by definition.* Rank \#3631. MSC 33D80 (Connections of basic hypergeometric functions with quantum groups, Chevalley groups, p-adic groups, Hecke algebras, and related topics), 20C08. arXiv math.RT, math.QA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2760. MSC 33D80 (Connections of basic hypergeometric functions with quantum groups, Chevalley groups, p-adic groups, Hecke algebras, and related topics), 20C08. arXiv math.RT, math.QA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Iwahori–Hecke algebra H<sub>q</sub>(W) of a Coxeter group W is the quotient of the braid group algebra by the quadratic deformation relation (T<sub>i</sub> − q)(T<sub>i</sub> + 1) = 0 for each simple generator T<sub>i</sub> (our own).
 
@@ -1373,7 +1373,7 @@
 
 **Remember:** Encoding βₙ = ∑ α<sub>r</sub>/((q; q)<sub>n−r</sub>(aq; q)<sub>n+r</sub>) lets Bailey's lemma iterate one seed into Rogers–Ramanujan.
 
-*True by definition.* Rank \#5510. MSC 33D15 (Basic hypergeometric functions in one variable, \_rφ<sub>s</sub>), 11P84. arXiv math.NT, math.CO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#8325. MSC 33D15 (Basic hypergeometric functions in one variable, \_rφ<sub>s</sub>), 11P84. arXiv math.NT, math.CO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Two sequences (αₙ, βₙ) form a Bailey pair relative to a if βₙ = ∑<sub>r=0</sub><sup>n</sup> α<sub>r</sub> / \[(q; q)<sub>n−r</sub> (aq; q)<sub>n+r</sub>\] for all n ≥ 0 (our own).
 
@@ -1391,7 +1391,7 @@
 
 **Remember:** Shifting z ↦ qz in F(z) = (az; q)<sub>∞</sub>/(z; q)<sub>∞</sub> gives (1 − z)F(z) = (1 − az)F(qz) and fixes every coefficient.
 
-*True by definition.* Rank \#6089. MSC 33D15 (Basic hypergeometric functions in one variable, \_rφ<sub>s</sub>). arXiv math.CA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#6566. MSC 33D15 (Basic hypergeometric functions in one variable, \_rφ<sub>s</sub>). arXiv math.CA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Let a and q be complex with 0 &lt; \|q\| &lt; 1. For \|z\| &lt; 1, let F(z) be the infinite product of (1 − aqʲz)/(1 − qʲz) over j ≥ 0. The q-binomial series is the power series whose coefficient of zⁿ is the product of (1 − aqʲ)/(1 − qʲ⁺¹) over 0 ≤ j &lt; n.
 
@@ -1407,7 +1407,7 @@
 
 **Remember:** Defining Cₙ(cos θ; β \| q) via ₂φ₁(q<sup>(−n)</sup>, β; …) gives a product generating function and A₁ Macdonald polynomials.
 
-*True by definition.* Rank \#9432. MSC 33D45 (Basic orthogonal polynomials and functions (Askey-Wilson polynomials, etc.)), 33D52. arXiv math.CA, math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8891. MSC 33D45 (Basic orthogonal polynomials and functions (Askey-Wilson polynomials, etc.)), 33D52. arXiv math.CA, math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Rogers (continuous q-ultraspherical) polynomials are defined at x = cos θ by Cₙ(x; β \| q) = \[(β; q)ₙ / (q; q)ₙ\] e<sup>(inθ)</sup> ₂φ₁(q<sup>(−n)</sup>, β; β<sup>(−1)</sup> q<sup>(1−n)</sup>; q, q β<sup>(−1)</sup> e<sup>(−2iθ)</sup>).
 
@@ -1425,7 +1425,7 @@
 
 **Remember:** Dropping the n ≥ 0 cutoff to sum over all n ∈ ℤ unifies q-binomial and Jacobi triple product inside ₁ψ₁.
 
-*Makes the theorem clean to state or prove.* Rank \#10004. MSC 33D15 (Basic hypergeometric functions in one variable, \_rφ<sub>s</sub>), 33C20. arXiv math.CA. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#10607. MSC 33D15 (Basic hypergeometric functions in one variable, \_rφ<sub>s</sub>), 33C20. arXiv math.CA. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A bilateral hypergeometric series ∑<sub>n=−∞</sub><sup>∞</sup> aₙ sums over all integers n ∈ ℤ with successive term ratio a<sub>n+1</sub>/aₙ a rational function of n (or of qⁿ in the basic bilateral series \_rψ<sub>s</sub>).
 
@@ -1443,7 +1443,7 @@
 
 **Remember:** Putting a balanced ₄φ₃ on the q-quadratic grid q<sup>(−x)</sup> + γδ q<sup>(x+1)</sup> makes discrete q-orthogonality self-dual.
 
-*True by definition.* Rank \#10689. MSC 33D45 (Basic orthogonal polynomials and functions (Askey-Wilson polynomials, etc.)), 33D80. arXiv math.CA, math.QA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#11095. MSC 33D45 (Basic orthogonal polynomials and functions (Askey-Wilson polynomials, etc.)), 33D80. arXiv math.CA, math.QA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The q-Racah polynomials Rₙ(μ(x); α, β, γ, δ \| q) are terminating balanced ₄φ₃(q<sup>(−n)</sup>, αβ q<sup>(n+1)</sup>, q<sup>(−x)</sup>, γδ q<sup>(x+1)</sup>; αq, βδq, γq; q, q) polynomials in the q-quadratic coordinate μ(x) = q<sup>(−x)</sup> + γδ q<sup>(x+1)</sup> (our own).
 
@@ -1461,7 +1461,7 @@
 
 **Remember:** Defining \_rφ<sub>s</sub> by term ratios rational in qⁿ with the extra q-quadratic factor preserves confluence and q → 1.
 
-*True by definition.* Rank \#11217. MSC 33D15 (Basic hypergeometric functions in one variable, \_rφ<sub>s</sub>). arXiv math.CA, math.QA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#10034. MSC 33D15 (Basic hypergeometric functions in one variable, \_rφ<sub>s</sub>). arXiv math.CA, math.QA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A basic hypergeometric series \_rφ<sub>s</sub> is a power series whose ratio of successive terms is a rational function of qⁿ, weighted by \[(-1)ⁿ q<sup>(n(n−1)/2)</sup>\]<sup>(1+s−r)</sup> so the series remains invariant under parameter limits.
 
@@ -1479,7 +1479,7 @@
 
 **Remember:** Splitting the infinite product for Γ<sub>q</sub>(nx) into mod-n index classes proves Gauss's q-multiplication law.
 
-*True by definition.* Rank \#11258. MSC 33D05 (q-gamma functions, q-beta functions and integrals), 39A13. arXiv math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#10155. MSC 33D05 (q-gamma functions, q-beta functions and integrals), 39A13. arXiv math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let 0 &lt; q &lt; 1 and x &gt; 0. The q-gamma function Γ<sub>q</sub>(x) is (1 − q)⁽¹⁻ˣ⁾ times the infinite product of (1 − qᵏ⁺¹)/(1 − qᵏ⁺ˣ) over k ≥ 0.
 
@@ -1495,7 +1495,7 @@
 
 **Remember:** Taking 2x Hₙ(x\|q) = H<sub>n+1</sub>(x\|q) + (1 − qⁿ) H<sub>n−1</sub>(x\|q) defines the base continuous q-Askey polynomials.
 
-*True by definition.* Rank \#11297. MSC 33D45 (Basic orthogonal polynomials and functions (Askey-Wilson polynomials, etc.)), 33D15. arXiv math.CA, math.PR. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#12235. MSC 33D45 (Basic orthogonal polynomials and functions (Askey-Wilson polynomials, etc.)), 33D15. arXiv math.CA, math.PR. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The continuous q-Hermite polynomials Hₙ(x \| q) are the parameter-free basic orthogonal polynomials generated by 2x Hₙ(x \| q) = H<sub>n+1</sub>(x \| q) + (1 − qⁿ) H<sub>n−1</sub>(x \| q) with H₀ = 1, H₁ = 2x (our own).
 
@@ -1513,7 +1513,7 @@
 
 **Remember:** Setting hₙ(x; q) = ∑ \[n choose k\]q x<sup>k</sup> gives unit-circle orthogonality and h{n+1} = (1 + x)hₙ + x(qⁿ − 1)h<sub>n−1</sub>.
 
-*True by definition.* Rank \#11915. MSC 33D45 (Basic orthogonal polynomials and functions (Askey-Wilson polynomials, etc.)), 42C05. arXiv math.CA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#10002. MSC 33D45 (Basic orthogonal polynomials and functions (Askey-Wilson polynomials, etc.)), 42C05. arXiv math.CA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Rogers–Szegő polynomials are defined by hₙ(x; q) = ∑<sub>k=0</sub><sup>n</sup> \[(q; q)ₙ / ((q; q)<sub>k</sub> (q; q)<sub>n−k</sub>)\] x<sup>k</sup> = ∑<sub>k=0</sub><sup>n</sup> \[n choose k\]<sub>q</sub> x<sup>k</sup>.
 
@@ -1531,7 +1531,7 @@
 
 **Remember:** Defining pₙ(x; a, b; q) = ₂φ₁(q<sup>(−n)</sup>, abq<sup>(n+1)</sup>; aq; q, qx) makes geometric-lattice orthogonality match SU<sub>q</sub>(2).
 
-*True by definition.* Rank \#12273. MSC 33D45 (Basic orthogonal polynomials and functions (Askey-Wilson polynomials, etc.)), 33D80. arXiv math.CA, math.QA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#11653. MSC 33D45 (Basic orthogonal polynomials and functions (Askey-Wilson polynomials, etc.)), 33D80. arXiv math.CA, math.QA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For 0 &lt; q &lt; 1 and 0 &lt; aq &lt; 1, bq &lt; 1, the little q-Jacobi polynomials are defined by pₙ(x; a, b; q) = ₂φ₁(q<sup>(−n)</sup>, ab q<sup>(n+1)</sup>; aq; q, qx) (our own).
 
@@ -1549,7 +1549,7 @@
 
 **Remember:** Subtracting 1/λ² from 1/(z − λ)² makes ℘ converge on ℂ ∖ Λ and forces (℘′)² = 4℘³ − g₂℘ − g₃.
 
-*Makes the theorem clean to state or prove.* Rank \#1389. MSC 33E05 (Elliptic functions and integrals), 30D30. arXiv math.CV. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#2169. MSC 33E05 (Elliptic functions and integrals), 30D30. arXiv math.CV. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Let Λ be a lattice, the set of integer combinations of two complex numbers independent over ℝ. The Weierstrass function is ℘(z) = 1/z² + ∑(1/(z − λ)² − 1/λ²), summed over nonzero λ in Λ.
 
@@ -1565,7 +1565,7 @@
 
 **Remember:** Summing exp(πin²τ + 2πinz) over all n ∈ ℤ turns z ↦ z + τ into shifting n ↦ n + 1.
 
-*True by definition.* Rank \#1692. MSC 33E05 (Elliptic functions and integrals). arXiv math.CV. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#938. MSC 33E05 (Elliptic functions and integrals). arXiv math.CV. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For τ in the upper half-plane and complex z, the Jacobi theta function θ(z,τ) is the sum of exp(πin²τ + 2πinz) over all integers n.
 
@@ -1583,7 +1583,7 @@
 
 **Remember:** Requiring all movable singularities of a nonlinear 2nd-order ODE to be poles isolates six Painlevé equations.
 
-*Rules out counterexamples.* Rank \#1753. MSC 33E17 (Painlevé-type functions), 34M55, 37J65. arXiv math.CA, nlin.SI. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#2606. MSC 33E17 (Painlevé-type functions), 34M55, 37J65. arXiv math.CA, nlin.SI. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A differential equation in the complex plane has the Painlevé property if every movable singularity (whose location depends on initial conditions) is at most a pole, with no movable branch points or essential singularities.
 
@@ -1602,7 +1602,7 @@
 
 **Remember:** Splitting any elliptic function into even and odd parts expresses it rationally in ℘ and ℘′.
 
-*Makes the theorem clean to state or prove.* Rank \#3150. MSC 33E05 (Elliptic functions and integrals), 30F10. arXiv math.CA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#663. MSC 33E05 (Elliptic functions and integrals), 30F10. arXiv math.CA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Fix a lattice Λ, the set of all integer combinations of two complex numbers independent over the reals. Its Weierstrass function ℘ is the even Λ-periodic meromorphic function with double poles exactly at Λ and with ℘(z) − 1/z² → 0 as z → 0.
 
@@ -1618,7 +1618,7 @@
 
 **Remember:** Putting u(x, t) = θ(x, 4πit) weights mode exp(2πinx) by exp(−4π²n²t), solving u<sub>t</sub> = u<sub>xx</sub> at once.
 
-*True by definition.* Rank \#6847. MSC 33E05 (Elliptic functions and integrals), 35K05. arXiv math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#1958. MSC 33E05 (Elliptic functions and integrals), 35K05. arXiv math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Jacobi theta function θ(z,τ) is the sum of exp(πin²τ + 2πinz) over all integers n, for Im τ &gt; 0. For x on the circle of circumference one and t &gt; 0, put u(x,t) = θ(x, 4πit), so the Fourier mode exp(2πinx) carries the weight exp(−4π²n²t).
 
@@ -1636,7 +1636,7 @@
 
 **Remember:** Separating the Laplacian in prolate spheroidal coordinates yields ODE eigenfunctions commuting with band-limiting.
 
-*True by definition.* Rank \#6915. MSC 33E10 (Lamé, Mathieu, and spheroidal wave functions), 42A38, 94A12. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7609. MSC 33E10 (Lamé, Mathieu, and spheroidal wave functions), 42A38, 94A12. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Prolate spheroidal wave functions (PSWFs) are the regular eigenfunctions of the Sturm–Liouville differential operator obtained by separating the Helmholtz/Laplace equation in prolate spheroidal coordinates.
 
@@ -1654,7 +1654,7 @@
 
 **Remember:** Iterating (a + b)/2 and √(ab) leaves I(a, b) = ∫ dt/√(a²cos²t + b²sin²t) invariant, giving K(k) = π/(2M(1, k′)).
 
-*Makes the theorem clean to state or prove.* Rank \#8677. MSC 33E05 (Elliptic functions and integrals). arXiv math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#9170. MSC 33E05 (Elliptic functions and integrals). arXiv math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The arithmetic–geometric mean of positive numbers a and b is the common limit of repeatedly replacing them by (a + b)/2 and √(ab).
 
@@ -1670,7 +1670,7 @@
 
 **Remember:** Expressing radial 1/r wavefunctions via confluent functions at 2iρ isolates the logarithmic Coulomb phase shift.
 
-*True by definition.* Rank \#10063. MSC 33E15 (Other wave functions), 33C15, 81Q05. arXiv math-ph, math.CA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#7808. MSC 33E15 (Other wave functions), 33C15, 81Q05. arXiv math-ph, math.CA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Coulomb wave functions F<sub>L</sub>(η, ρ) and G<sub>L</sub>(η, ρ) are the regular and irregular real solutions of the radial Coulomb wave equation d²w/dρ² + \[1 − 2η/ρ − L(L + 1)/ρ²\] w = 0, expressed via confluent hypergeometric or Whittaker functions of imaginary argument 2iρ.
 
@@ -1688,7 +1688,7 @@
 
 **Remember:** Replacing unit shifts in \_pF<sub>q</sub> by Γ(a<sub>i</sub> + A<sub>i</sub> n) unifies Mittag-Leffler, Wright, and hypergeometric series.
 
-*True by definition.* Rank \#11650. MSC 33E20 (Other functions defined by series and integrals), 33E12, 33C60. arXiv math.CA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#10281. MSC 33E20 (Other functions defined by series and integrals), 33E12, 33C60. arXiv math.CA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Fox–Wright function ₚΨ<sub>q</sub>(\[(a<sub>i</sub>, A<sub>i</sub>)\]; \[(b<sub>j</sub>, B<sub>j</sub>)\]; z) is the power series ∑<sub>n=0</sub><sup>∞</sup> \[∏<sub>i=1</sub><sup>p</sup> Γ(a<sub>i</sub> + A<sub>i</sub> n) / ∏<sub>j=1</sub><sup>q</sup> Γ(b<sub>j</sub> + B<sub>j</sub> n)\] zⁿ / n! with real scaling steps A<sub>i</sub>, B<sub>j</sub>.
 
@@ -1706,7 +1706,7 @@
 
 **Remember:** Defining E<sub>α,β</sub>(z) = ∑ zᵏ/Γ(αk + β) makes E\_α(λt<sup>α</sup>) the exact eigenfunction of the Caputo derivative D<sup>α</sup>.
 
-*True by definition.* Rank \#12557. MSC 33E12 (Mittag-Leffler functions and generalizations), 26A33, 34A08. arXiv math.CA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#8135. MSC 33E12 (Mittag-Leffler functions and generalizations), 26A33, 34A08. arXiv math.CA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** For Re α &gt; 0 and complex β, the Mittag-Leffler function is the entire Maclaurin series E<sub>α,β</sub>(z) = ∑<sub>k≥0</sub> zᵏ/Γ(αk + β), with E\_α = E<sub>α,1</sub>.
 
@@ -1724,7 +1724,7 @@
 
 **Remember:** Encoding lattice zeros in the Weierstrass product σ(u) matches zeros and poles of ℘(u) − ℘(v) cleanly.
 
-*Makes the theorem clean to state or prove.* Rank \#12739. MSC 33E05 (Elliptic functions and integrals). arXiv math.CA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#10331. MSC 33E05 (Elliptic functions and integrals). arXiv math.CA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Let Λ be a lattice, the set of integer combinations of two complex numbers independent over ℝ. The Weierstrass sigma function σ(u) is u times the product over nonzero λ in Λ of (1 − u/λ)exp(u/λ + u²/(2λ²)).
 
@@ -1740,7 +1740,7 @@
 
 **Remember:** Writing sn, cn, dn as ratios of entire theta functions makes them single-valued meromorphic on all of ℂ.
 
-*True by definition.* Rank \#12755. MSC 33E05 (Elliptic functions and integrals). arXiv math.CA. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#5709. MSC 33E05 (Elliptic functions and integrals). arXiv math.CA. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Jacobi's elliptic functions sn(u), cn(u), and dn(u) are defined as scaled ratios θ₁/θ₄, θ₂/θ₄, and θ₃/θ₄ of entire Jacobi theta functions evaluated at πu/(2K) with nome q = exp(−πK′/K), normalized so sn′(0) = cn(0) = dn(0) = 1.
 
@@ -1756,7 +1756,7 @@
 
 **Remember:** Giving G(1 + z) order-k zeros at −k via a genus-2 product makes G entire with G(z + 1) = Γ(z)G(z).
 
-*True by definition.* Rank \#13132. MSC 33E20 (Other functions defined by series and integrals), 33B15. arXiv math.CA, math.NT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#9393. MSC 33E20 (Other functions defined by series and integrals), 33B15. arXiv math.CA, math.NT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Barnes G-function is the entire function defined by the Weierstrass product G(1 + z) = (2π)<sup>(z/2)</sup> exp(−(z + z²(1 + γ))/2) ∏<sub>k≥1</sub> (1 + z/k)<sup>k</sup> exp(z²/(2k) − z).
 
@@ -1774,7 +1774,7 @@
 
 **Remember:** Separating Helmholtz in elliptic coordinates reduces periodic waves to Mathieu's y″ + (a − 2q cos 2x)y = 0.
 
-*True by definition.* Rank \#13207. MSC 33E10 (Lamé, Mathieu, and spheroidal wave functions), 34B30. arXiv math.CA, math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#11568. MSC 33E10 (Lamé, Mathieu, and spheroidal wave functions), 34B30. arXiv math.CA, math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Mathieu functions are the π- or 2π-periodic (and Floquet quasi-periodic) solutions of Mathieu's differential equation y″ + (a − 2q cos 2x)y = 0, parametrized by characteristic values a = aₙ(q), bₙ(q).
 
@@ -1792,7 +1792,7 @@
 
 **Remember:** Defining Γ(z; p, q) = ∏ (1 − pᵐ⁺¹qⁿ⁺¹/z)/(1 − pᵐqⁿz) swaps numerator and denominator under z ↦ pq/z.
 
-*True by definition.* Rank \#13474. MSC 33E05 (Elliptic functions and integrals), 33D65. arXiv math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#10850. MSC 33E05 (Elliptic functions and integrals), 33D65. arXiv math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For nonzero p, q with \|p\|, \|q\| &lt; 1, the elliptic gamma function Γ(z;p,q) is the product over m, n ≥ 0 of (1 − pᵐ⁺¹qⁿ⁺¹/z)/(1 − pᵐqⁿz). It is a meromorphic function of z ≠ 0.
 
@@ -1810,7 +1810,7 @@
 
 **Remember:** Exhibiting a WZ pair with F(n + 1, k) − F(n, k) = G(n, k + 1) − G(n, k) turns sum proofs into one rational check.
 
-*True by definition.* Rank \#2122. MSC 33F10 (Symbolic computation of special functions (Gosper and Zeilberger algorithms, etc.)), 05A19, 39A70. arXiv math.CO, cs.SC. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#3487. MSC 33F10 (Symbolic computation of special functions (Gosper and Zeilberger algorithms, etc.)), 05A19, 39A70. arXiv math.CO, cs.SC. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Two hypergeometric functions F(n, k) and G(n, k) form a Wilf–Zeilberger (WZ) pair if F(n + 1, k) − F(n, k) = G(n, k + 1) − G(n, k), with rational certificate R = G/F and G(n, k) → 0 as \|k\| → ∞.
 
@@ -1828,7 +1828,7 @@
 
 **Remember:** Defining holonomic functions by finite-rank D-ideals makes sums, products, and creative telescoping closed.
 
-*Makes the theorem clean to state or prove.* Rank \#2620. MSC 33F10 (Symbolic computation of special functions (Gosper and Zeilberger algorithms, etc.)), 32C38. arXiv math.CA, cs.SC. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#3525. MSC 33F10 (Symbolic computation of special functions (Gosper and Zeilberger algorithms, etc.)), 32C38. arXiv math.CA, cs.SC. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A smooth function is holonomic (or D-finite in one variable) if it satisfies a system of linear homogeneous differential equations with polynomial coefficients whose solution D-module has minimal dimension.
 
@@ -1846,7 +1846,7 @@
 
 **Remember:** Factoring term ratios into z·(a/b)·(c(n+1)/c(n)) lets Petkovšek's algorithm find every hypergeometric solution.
 
-*True by definition.* Rank \#5577. MSC 33F10 (Symbolic computation of special functions (Gosper and Zeilberger algorithms, etc.)), 39A06, 68W30. arXiv cs.SC, math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#6795. MSC 33F10 (Symbolic computation of special functions (Gosper and Zeilberger algorithms, etc.)), 39A06, 68W30. arXiv cs.SC, math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Petkovšek's algorithm (Hyper) writes any candidate hypergeometric term's ratio r(n) = t(n + 1)/t(n) in canonical form z · \[a(n)/b(n)\] · \[c(n + 1)/c(n)\] with gcd(a(n), b(n + k)) = 1 for all k ≥ 0, then tests the finitely many monic factors a, b of the recurrence's trailing and leading coefficients (our own).
 
@@ -1864,7 +1864,7 @@
 
 **Remember:** Packaging ∂, S, and q-shifts into one skew polynomial ring A\[∂; σ, δ\] unifies holonomic closure and telescoping.
 
-*Makes the theorem clean to state or prove.* Rank \#6983. MSC 33F10 (Symbolic computation of special functions (Gosper and Zeilberger algorithms, etc.)), 16S36, 68W30. arXiv cs.SC, math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#9258. MSC 33F10 (Symbolic computation of special functions (Gosper and Zeilberger algorithms, etc.)), 16S36, 68W30. arXiv cs.SC, math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An Ore algebra is an iterated skew polynomial ring A\[∂₁; σ₁, δ₁\]⋯\[∂<sub>r</sub>; σ<sub>r</sub>, δ<sub>r</sub>\] where each operator satisfies the commutation rule ∂ a = σ(a) ∂ + δ(a) for an endomorphism σ and σ-derivation δ (our own).
 
@@ -1882,7 +1882,7 @@
 
 **Remember:** Restricting summands to hypergeometric terms reduces indefinite summation ∑ a(k) to one polynomial equation.
 
-*Makes the theorem clean to state or prove.* Rank \#7917. MSC 33F10 (Symbolic computation of special functions (Gosper and Zeilberger algorithms, etc.)), 05A19, 39A70. arXiv math.CO, cs.SC. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#8608. MSC 33F10 (Symbolic computation of special functions (Gosper and Zeilberger algorithms, etc.)), 05A19, 39A70. arXiv math.CO, cs.SC. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A sequence a(n) is a hypergeometric term if a(n + 1)/a(n) is a rational function of n; Gosper's algorithm factors this ratio as \[p(n + 1)/p(n)\]·\[q(n)/r(n + 1)\] with gcd(q(n), r(n + j)) = 1 for all j ≥ 1.
 
@@ -1900,7 +1900,7 @@
 
 **Remember:** Shifting Stirling's base to (z + g + ½)<sup>(z+½)</sup> lets Chebyshev expansion compute Γ(z) rapidly in \~10 terms.
 
-*True by definition.* Rank \#9497. MSC 33F05 (Numerical approximation and evaluation of special functions), 33B15, 65D20. arXiv math.NA, math.CA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#9657. MSC 33F05 (Numerical approximation and evaluation of special functions), 33B15, 65D20. arXiv math.NA, math.CA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Lanczos approximation writes Γ(z + 1) = √(2π) (z + g + ½)<sup>(z+½)</sup> e<sup>(−(z+g+½))</sup> A<sub>g</sub>(z), where the correction series A<sub>g</sub>(z) = c₀ + ∑<sub>k=1</sub><sup>N</sup> c<sub>k</sub> / (z + k) is obtained by projecting a shifted exponential onto Chebyshev polynomials (our own).
 
@@ -1918,7 +1918,7 @@
 
 **Remember:** Iterating contiguous relations fᵢ₋₁ − fᵢ = kᵢ z fᵢ₊₁ expands ₂F₁ ratios as continued fractions on ℂ ∖ \[1, ∞).
 
-*True by definition.* Rank \#12923. MSC 33F05 (Numerical approximation and evaluation of special functions), 30B70. arXiv math.CA, math.NA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#6458. MSC 33F05 (Numerical approximation and evaluation of special functions), 30B70. arXiv math.CA, math.NA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Gauss's continued fraction expands the ratio ₂F₁(a, b + 1; c + 1; z)/₂F₁(a, b; c; z) (and its ₁F₁, ₀F₁ confluences) by repeatedly applying linear contiguous relations fᵢ₋₁ − fᵢ = kᵢ z fᵢ₊₁.
 
@@ -1936,7 +1936,7 @@
 
 **Remember:** Orthogonalizing Weyl-invariant exponentials on a root-system weight lifts Jack and Jacobi to all root systems.
 
-*True by definition.* Rank \#9011. MSC 33C67 (Hypergeometric functions associated with root systems), 33C52, 22E30. arXiv math.RT, math.CA. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#11757. MSC 33C67 (Hypergeometric functions associated with root systems), 33C52, 22E30. arXiv math.RT, math.CA. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a root system R with Weyl-invariant multiplicities k\_α ≥ 0, Heckman–Opdam polynomials P\_λ(x; k) are the unique Weyl-invariant trigonometric polynomials with leading monomial e<sup>λ</sup> that are orthogonal with respect to the root-system weight ∏<sub>α∈R</sub> \|e<sup>(α/2)</sup> − e<sup>(−α/2)</sup>\|<sup>(2k\_α)</sup> (our own).
 
@@ -1954,7 +1954,7 @@
 
 **Remember:** Expanding matrix \_pF<sub>q</sub> over partitions in zonal polynomials C\_κ(X) makes invariant matrix integrals termwise.
 
-*True by definition.* Rank \#10381. MSC 33C70 (Other hypergeometric functions and integrals in several variables), 62H10, 60B20. arXiv math.CA, math.ST. Level 4: research. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#11199. MSC 33C70 (Other hypergeometric functions and integrals in several variables), 62H10, 60B20. arXiv math.CA, math.ST. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For a symmetric m × m matrix X, the hypergeometric function of a matrix argument ₚF<sub>q</sub>(a₁, …, a<sub>p</sub>; b₁, …, b<sub>q</sub>; X) sums \[(a₁)\_κ ⋯ (a<sub>p</sub>)\_κ / ((b₁)\_κ ⋯ (b<sub>q</sub>)\_κ)\] C\_κ(X) / k! over all partitions κ of k ≥ 0, where C\_κ(X) are orthogonally invariant zonal polynomials (our own).
 
@@ -1972,7 +1972,7 @@
 
 **Remember:** Adding Coxeter divided-difference reflections to ∂/∂xᵢ yields commuting Dunkl operators generalizing derivatives.
 
-*True by definition.* Rank \#11845. MSC 33C52 (Orthogonal polynomials and functions associated with root systems), 33C80. arXiv math.CA, math.RT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#13285. MSC 33C52 (Orthogonal polynomials and functions associated with root systems), 33C80. arXiv math.CA, math.RT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a Coxeter group G with positive roots R⁺ and G-invariant multiplicities k<sub>v</sub>, the Dunkl operator is Tᵢ f(x) = ∂f/∂xᵢ + ∑<sub>v∈R⁺</sub> k<sub>v</sub> vᵢ \[f(x) − f(xσ<sub>v</sub>)\]/⟨x, v⟩.
 
@@ -1990,7 +1990,7 @@
 
 **Remember:** Deforming Laplace–Beltrami by α defines Jack polynomials unifying Schur (α = 1) and zonal (α = 2).
 
-*True by definition.* Rank \#12108. MSC 33C52 (Orthogonal polynomials and functions associated with root systems), 05E05. arXiv math.CO, math.CA. Level 4: research. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#12052. MSC 33C52 (Orthogonal polynomials and functions associated with root systems), 05E05. arXiv math.CO, math.CA. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For α &gt; 0 and each partition λ, the Jack polynomial J\_λ<sup>(α)</sup>(x) is the unique symmetric polynomial triangular in the monomial basis and orthogonal for the α-deformed Hall inner product (equivalently an eigenfunction of the Sekiguchi–Debiard operator).
 
@@ -2008,7 +2008,7 @@
 
 **Remember:** Supporting μ₁, …, μᵣ on disjoint intervals lets sign-change counts force nⱼ simple zeros in each interval.
 
-*Rules out counterexamples.* Rank \#13524. MSC 33C47 (Other special orthogonal polynomials and functions). arXiv math.CA. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#13282. MSC 33C47 (Other special orthogonal polynomials and functions). arXiv math.CA. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Take positive measures μ₁,…,μᵣ with all moments finite and infinite supports in disjoint closed real intervals. Their Angelesco polynomial P is monic of degree n₁ + ⋯ + nᵣ and, for each j, orthogonal in μⱼ to every polynomial of degree below nⱼ.
 
@@ -2026,7 +2026,7 @@
 
 **Remember:** Defining P\_λ as the eigenpolynomial of the self-adjoint q-shift operator D₁ forces orthogonality across λ.
 
-*True by definition.* Rank \#2452. MSC 33D52 (Basic orthogonal polynomials and functions associated with root systems (Macdonald polynomials, etc.)). arXiv math.CA. Level 4: research. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#5485. MSC 33D52 (Basic orthogonal polynomials and functions associated with root systems (Macdonald polynomials, etc.)). arXiv math.CA. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The first Macdonald operator D₁ sums q-shifts xᵢ ↦ qxᵢ weighted by ∏<sub>j≠i</sub> (txᵢ − xⱼ)/(xᵢ − xⱼ). For generic q, t and each partition λ, the Macdonald polynomial P\_λ is the unique symmetric eigenpolynomial of D₁ with leading monomial m\_λ and eigenvalue E\_λ = ∑ᵢ q<sup>(λᵢ)</sup>t<sup>(N−i)</sup>.
 
@@ -2042,7 +2042,7 @@
 
 **Remember:** Writing the Weyl denominator law for affine root systems unifies Jacobi's triple product and Dyson's eta powers.
 
-*True by definition.* Rank \#2933. MSC 33D67 (Basic hypergeometric functions associated with root systems), 17B67, 33D15. arXiv math.RT, math.CO. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4314. MSC 33D67 (Basic hypergeometric functions associated with root systems), 17B67, 33D15. arXiv math.RT, math.CO. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Macdonald's identities equate the infinite product over positive roots of an affine root system to an alternating sum over its affine Weyl group, generalizing Weyl's finite denominator formula.
 
@@ -2060,7 +2060,7 @@
 
 **Remember:** Defining a mock modular form as the holomorphic part of a harmonic weak Maass form explains mock theta modularity.
 
-*Makes the theorem clean to state or prove.* Rank \#3995. MSC 33D90 (Applications of basic hypergeometric functions), 11F37, 33D15. arXiv math.NT, math.HO. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#3766. MSC 33D90 (Applications of basic hypergeometric functions), 11F37, 33D15. arXiv math.NT, math.HO. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A mock modular form is the holomorphic part of a harmonic weak Maass form on the upper half-plane, and a mock theta function is a weight-½ mock modular form whose shadow is a unary theta series.
 
@@ -2079,7 +2079,7 @@
 
 **Remember:** Combining affine Weyl reflections and q-shifts in Cherednik's DAHA proves Macdonald's constant-term conjecture.
 
-*Makes the theorem clean to state or prove.* Rank \#5301. MSC 33D80 (Connections of basic hypergeometric functions with quantum groups, Chevalley groups, p-adic groups, Hecke algebras, and related topics), 33D52. arXiv math.QA, math.RT. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#10255. MSC 33D80 (Connections of basic hypergeometric functions with quantum groups, Chevalley groups, p-adic groups, Hecke algebras, and related topics), 33D52. arXiv math.QA, math.RT. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A double affine Hecke algebra (DAHA, or Cherednik algebra) is a quadratic Hecke quotient of the group algebra of the double affine braid group, combining affine Weyl generators with dual lattice translations.
 
@@ -2097,7 +2097,7 @@
 
 **Remember:** Attaching five parameters to the root orbits of (C∨ₙ, Cₙ) unifies all classical root-system Macdonald families.
 
-*True by definition.* Rank \#6425. MSC 33D67 (Basic hypergeometric functions associated with root systems), 33D52. arXiv math.QA, math.RT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#10037. MSC 33D67 (Basic hypergeometric functions associated with root systems), 33D52. arXiv math.QA, math.RT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Macdonald–Koornwinder polynomial P\_λ in n variables for partition λ is the unique Laurent polynomial invariant under permutations and inversions x<sub>i</sub> ↦ x<sub>i</sub><sup>(−1)</sup>, with leading monomial x<sup>λ</sup>, orthogonal under the five-parameter (C∨ₙ, Cₙ) affine root-system weight.
 
@@ -2116,7 +2116,7 @@
 
 **Remember:** Defining Askey–Wilson pₙ(cos θ) via balanced ₄φ₃ makes all four parameters symmetric atop the q-Askey scheme.
 
-*True by definition.* Rank \#7340. MSC 33D45 (Basic orthogonal polynomials and functions (Askey-Wilson polynomials, etc.)), 33D15. arXiv math.CA, math.QA. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9575. MSC 33D45 (Basic orthogonal polynomials and functions (Askey-Wilson polynomials, etc.)), 33D15. arXiv math.CA, math.QA. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** With x = cos θ, the Askey–Wilson polynomials are pₙ(x; a, b, c, d \| q) = a⁻ⁿ (ab, ac, ad; q)<sub>n</sub> ₄φ₃(q⁻ⁿ, abcdqⁿ⁻¹, ae<sup>(iθ)</sup>, ae<sup>(−iθ)</sup>; ab, ac, ad; q, q).
 
@@ -2134,7 +2134,7 @@
 
 **Remember:** Extracting the constant term of ∏(x<sub>i</sub>/x<sub>j</sub>; q)<sub>a<sub>i</sub></sub>(q x<sub>j</sub>/x<sub>i</sub>; q)<sub>a<sub>j</sub></sub> yields one closed q-multinomial ratio.
 
-*True by definition.* Rank \#8250. MSC 33D70 (Other basic hypergeometric functions and integrals in several variables), 05A30. arXiv math.CO, math.CA. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#10047. MSC 33D70 (Other basic hypergeometric functions and integrals in several variables), 05A30. arXiv math.CO, math.CA. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Andrews's q-Dyson constant-term functional extracts the coefficient of x₁⁰ ⋯ xₙ⁰ in the multivariable Laurent polynomial ∏<sub>1≤i&lt;j≤n</sub> (x<sub>i</sub>/x<sub>j</sub>; q)<sub>a<sub>i</sub></sub> (q x<sub>j</sub>/x<sub>i</sub>; q)<sub>a<sub>j</sub></sub> (our own).
 
@@ -2152,7 +2152,7 @@
 
 **Remember:** Requiring term ratios cₙ/c<sub>n−1</sub> to be elliptic in n with bases (q, p) lifts \_rφ<sub>s</sub> to modular identities.
 
-*Makes the theorem clean to state or prove.* Rank \#8323. MSC 33D65 (Bibasic functions and multiple bases), 33E05. arXiv math.CA, math.QA. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#11968. MSC 33D65 (Bibasic functions and multiple bases), 33E05. arXiv math.CA, math.QA. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** An elliptic hypergeometric series is a series ∑ cₙ whose successive term ratio cₙ/c<sub>n−1</sub> is an elliptic (doubly periodic meromorphic) function of the summation index n, built from theta functions with base q and elliptic nome p.
 
@@ -2171,7 +2171,7 @@
 
 **Remember:** Weighting symmetrization by ∏(xᵢ − txⱼ)/(xᵢ − xⱼ) defines Hall–Littlewood P\_λ(x; t) linking Schur and Hall.
 
-*True by definition.* Rank \#12420. MSC 33D52 (Basic orthogonal polynomials and functions associated with root systems (Macdonald polynomials, etc.)), 05E05. arXiv math.CO, math.RT. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#12359. MSC 33D52 (Basic orthogonal polynomials and functions associated with root systems (Macdonald polynomials, etc.)), 05E05. arXiv math.CO, math.RT. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Hall–Littlewood polynomial P\_λ(x; t) is the symmetric function obtained by symmetrizing x<sup>λ</sup> ∏<sub>i&lt;j</sub> (xᵢ − txⱼ)/(xᵢ − xⱼ) over Sₙ, normalized by the t-factorial of partition multiplicities.
 
@@ -2189,7 +2189,7 @@
 
 **Remember:** Setting pairwise coupling t = 1 turns n-variable Koornwinder polynomials into products of 1D Askey–Wilson.
 
-*True by definition. Confidence: medium.* Rank \#12681. MSC 33D50 (Orthogonal polynomials and functions in several variables expressible in terms of basic hypergeometric functions in one variable), 33D45, 33D52. arXiv math.CA, math.QA. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition. Confidence: medium.* Rank \#13202. MSC 33D50 (Orthogonal polynomials and functions in several variables expressible in terms of basic hypergeometric functions in one variable), 33D45, 33D52. arXiv math.CA, math.QA. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The n-variable Koornwinder polynomial P\_λ(x; q, t; a, b, c, d) has pairwise interaction parameter t multiplying the root factors (x<sub>i</sub><sup>±1</sup> x<sub>j</sub><sup>±1</sup>; q)<sub>∞</sub> / (t x<sub>i</sub><sup>±1</sup> x<sub>j</sub><sup>±1</sup>; q)<sub>∞</sub>; setting t = 1 decouples all pairwise factors (our own).
 
@@ -2207,7 +2207,7 @@
 
 **Remember:** Defining F₂(s) as the Airy-kernel Fredholm determinant expresses random-matrix edge statistics via Painlevé II.
 
-*True by definition.* Rank \#4056. MSC 33E17 (Painlevé-type functions), 60B20, 34M55. arXiv math.PR, math-ph. Level 4: research. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#3781. MSC 33E17 (Painlevé-type functions), 60B20, 34M55. arXiv math.PR, math-ph. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Tracy–Widom distribution F₂(s) is defined as the Fredholm determinant det(I − K<sub>Airy</sub>)<sub>L²(s, ∞)</sub> of the Airy integral kernel, which governs the rescaled largest eigenvalue of a random Hermitian matrix.
 
@@ -2225,7 +2225,7 @@
 
 **Remember:** Defining a<sup>(−s)</sup> on ℂ<sub>∞</sub><sup>×</sup> × ℤ<sub>p</sub> sums monic polynomials in 𝔽<sub>q</sub>\[T\] into an analytic characteristic-p zeta function.
 
-*Makes the theorem clean to state or prove.* Rank \#10990. MSC 33E50 (Special functions in characteristic p (gamma functions, etc.)), 11M38, 11G09. arXiv math.NT. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#12424. MSC 33E50 (Special functions in characteristic p (gamma functions, etc.)), 11M38, 11G09. arXiv math.NT. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Goss zeta function ζ<sub>A</sub>(s) for A = 𝔽<sub>q</sub>\[T\] sums a<sup>(−s)</sup> over all monic polynomials a ∈ A\_+, where s = (x, y) ∈ S<sub>∞</sub> = ℂ<sub>∞</sub><sup>×</sup> × ℤ<sub>p</sub> exponentiates a via x<sup>(−deg a)</sup> ⟨a⟩<sup>(−y)</sup> (our own).
 
@@ -2243,7 +2243,7 @@
 
 **Remember:** Placing four regular singular points at 0, 1, a, ∞ makes Heun's ODE subsume Lamé, Mathieu, and spheroidal waves.
 
-*Makes the theorem clean to state or prove.* Rank \#13265. MSC 33E30 (Other functions coming from differential, difference and integral equations), 34M35. arXiv math.CA, math-ph. Level 4: research. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove.* Rank \#12560. MSC 33E30 (Other functions coming from differential, difference and integral equations), 34M35. arXiv math.CA, math-ph. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** Heun's equation is the canonical second-order Fuchsian ODE with four regular singular points at 0, 1, a, ∞ and one accessory parameter q; its holomorphic solution normalized to 1 at 0 is the local Heun function Hℓ.
 
@@ -2261,7 +2261,7 @@
 
 **Remember:** Writing Lamé's ODE as −ψ″ + g(g + 1)k²sn²(x)ψ = Eψ exposes exactly g finite spectral gaps for integer g.
 
-*True by definition.* Rank \#13395. MSC 33E10 (Lamé, Mathieu, and spheroidal wave functions), 37K20. arXiv math.CA, math-ph. Level 4: research. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#11796. MSC 33E10 (Lamé, Mathieu, and spheroidal wave functions), 37K20. arXiv math.CA, math-ph. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A Lamé function is a solution of Lamé's elliptic-potential equation −ψ″(x) + g(g + 1)k² sn²(x, k)ψ(x) = Eψ(x) (equivalently with Weierstrass ℘), arising from separating Laplace's equation in ellipsoidal coordinates.
 
@@ -2279,7 +2279,7 @@
 
 **Remember:** Defining e<sub>C</sub>(z) = ∑ z<sup>(qᵏ)</sup>/Dₖ makes it 𝔽<sub>q</sub>-linear and satisfies e<sub>C</sub>(Tz) = T e<sub>C</sub>(z) + e<sub>C</sub>(z)<sup>q</sup> in characteristic p.
 
-*True by definition.* Rank \#13488. MSC 33E50 (Special functions in characteristic p (gamma functions, etc.)), 11G09. arXiv math.NT. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#13424. MSC 33E50 (Special functions in characteristic p (gamma functions, etc.)), 11G09. arXiv math.NT. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Over the completed algebraic closure ℂ<sub>∞</sub> of 𝔽<sub>q</sub>((T⁻¹)), the Carlitz exponential is the 𝔽<sub>q</sub>-linear entire series e<sub>C</sub>(z) = ∑<sub>k≥0</sub> z<sup>(qᵏ)</sup>/Dₖ, where D₀ = 1 and Dₖ = (T<sup>(qᵏ)</sup> − T)Dₖ₋₁<sup>q</sup>.
 

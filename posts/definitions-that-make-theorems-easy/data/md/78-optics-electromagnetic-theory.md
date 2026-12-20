@@ -2,7 +2,7 @@
 
 **Remember:** Writing static E = −∇φ makes work path-independent and reduces electrostatics to scalar Poisson PDEs.
 
-*True by definition.* Rank \#683. MSC 78A30 (Electro- and magnetostatics). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1370. MSC 78A30 (Electro- and magnetostatics). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The electrostatic potential φ is a scalar field giving potential energy per unit test charge, so the static electric field satisfies E = −∇φ.
 
@@ -20,7 +20,7 @@
 
 **Remember:** Defining electromagnetic power flux as S = E × H turns Maxwell's curl laws directly into local energy conservation.
 
-*True by definition.* Rank \#872. MSC 78A25 (Electromagnetic theory (general)). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#952. MSC 78A25 (Electromagnetic theory (general)). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Poynting vector S = E × H gives the directional energy flux density (power per unit area) carried by electric field E and magnetic field H.
 
@@ -38,7 +38,7 @@
 
 **Remember:** Adding displacement current ∂D/∂t to Ampère's law restores charge conservation and creates light waves.
 
-*Makes the theorem clean to state or prove.* Rank \#1394. MSC 78A25 (Electromagnetic theory (general)), 78A40. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#1949. MSC 78A25 (Electromagnetic theory (general)), 78A40. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The displacement current density is ∂D/∂t, the time rate of change of the electric displacement field added to conduction current J in the Ampère–Maxwell law ∇×H = J + ∂D/∂t.
 
@@ -56,7 +56,7 @@
 
 **Remember:** Defining rays by stationary rather than least travel time yields equal-angle reflection even on concave mirrors.
 
-*Makes the theorem clean to state or prove.* Rank \#1449. MSC 78A05 (Geometric optics), 49S05. arXiv physics.optics, math.OC. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#2014. MSC 78A05 (Geometric optics), 49S05. arXiv physics.optics, math.OC. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A geometric ray is a path whose travel time is stationary, meaning its first-order change vanishes under small path changes with fixed endpoints. This replaces the least-time rule, so it also covers rays whose time is not a minimum.
 
@@ -72,7 +72,7 @@
 
 **Remember:** Encoding a sinusoid as a complex amplitude times exp(−iωt) replaces every time derivative ∂/∂t with −iω.
 
-*True by definition.* Rank \#1732. MSC 78A40 (Waves and radiation in optics and electromagnetic theory), 78A55. arXiv physics.class-ph, physics.optics. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#1888. MSC 78A40 (Waves and radiation in optics and electromagnetic theory), 78A55. arXiv physics.class-ph, physics.optics. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A phasor is the complex amplitude E₀ of a single-frequency sinusoidal field E(r, t) = Re(E₀(r) exp(−iωt)), encoding both peak amplitude and initial phase in one complex quantity.
 
@@ -90,7 +90,7 @@
 
 **Remember:** Combining field and polarization into D = ε₀E + P cancels bound charges so Gauss's law sees only free charge.
 
-*True by definition.* Rank \#2831. MSC 78A25 (Electromagnetic theory (general)), 78A30. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#2380. MSC 78A25 (Electromagnetic theory (general)), 78A30. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The electric displacement field D = ε₀E + P adds the polarization density P to the vacuum electric flux ε₀E.
 
@@ -108,7 +108,7 @@
 
 **Remember:** Defining wave impedance Z = E\_⊥/H\_⊥ gives universal reflection (Z₂ − Z₁)/(Z₂ + Z₁), vanishing when Z₁ = Z₂.
 
-*True by definition.* Rank \#3921. MSC 78A40 (Waves and radiation in optics and electromagnetic theory), 78A50. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#2932. MSC 78A40 (Waves and radiation in optics and electromagnetic theory), 78A50. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The wave impedance Z of an electromagnetic wave is the ratio of its transverse electric field to its transverse magnetic field; for a plane wave in a homogeneous medium, Z = √(μ/ε).
 
@@ -126,7 +126,7 @@
 
 **Remember:** Defining group velocity as v<sub>g</sub> = dω/dk makes the envelope of a narrowband wave packet move rigidly at speed v<sub>g</sub>.
 
-*True by definition.* Rank \#4019. MSC 78A40 (Waves and radiation in optics and electromagnetic theory). arXiv physics.optics, physics.class-ph. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#943. MSC 78A40 (Waves and radiation in optics and electromagnetic theory). arXiv physics.optics, physics.class-ph. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The group velocity of a dispersive wave with dispersion relation ω(k) is the derivative v<sub>g</sub> = dω/dk (or gradient ∇<sub>k</sub> ω in higher dimensions).
 
@@ -144,7 +144,7 @@
 
 **Remember:** Placing fictitious charges outside the domain to match boundary potentials solves conductor PDEs by uniqueness.
 
-*True by definition.* Rank \#7345. MSC 78A30 (Electro- and magnetostatics). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#4975. MSC 78A30 (Electro- and magnetostatics). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The method of image charges replaces conducting boundaries with fictitious point or line charges placed outside the region of interest so their combined free-space potential matches the boundary conditions.
 
@@ -162,7 +162,7 @@
 
 **Remember:** Pairing complementary screens whose openings sum to an open plane equates their off-axis diffraction.
 
-*True by definition.* Rank \#9976. MSC 78A45 (Diffraction, scattering), 78A10. arXiv physics.optics. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6727. MSC 78A45 (Diffraction, scattering), 78A10. arXiv physics.optics. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Two flat diffracting screens are complementary if the open apertures of one coincide exactly with the opaque regions of the other.
 
@@ -180,7 +180,7 @@
 
 **Remember:** Measuring distances from unit-magnification principal planes reduces any lens stack to the thin-lens law.
 
-*True by definition.* Rank \#11450. MSC 78A05 (Geometric optics). arXiv physics.optics. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#5823. MSC 78A05 (Geometric optics). arXiv physics.optics. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In Gaussian optics, the two principal planes of a centered optical system are the pair of conjugate transverse planes with unit lateral magnification, and the focal points are where parallel rays focus.
 
@@ -198,7 +198,7 @@
 
 **Remember:** Slicing a wavefront into half-wavelength Fresnel zones makes adjacent rings cancel to half the first zone.
 
-*True by definition.* Rank \#11500. MSC 78A10 (Physical optics), 78A45. arXiv physics.optics. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#6048. MSC 78A10 (Physical optics), 78A45. arXiv physics.optics. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Fresnel zones partition a wavefront into concentric annular regions whose optical path length from source to receiver increases by half a wavelength λ/2 from each zone to the next.
 
@@ -216,7 +216,7 @@
 
 **Remember:** Mapping impedance z to reflection Γ = (z−1)/(z+1) maps passive lines to a disk where propagation rotates.
 
-*True by definition.* Rank \#12176. MSC 78A55 (Technical applications of optics and electromagnetic theory). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#6876. MSC 78A55 (Technical applications of optics and electromagnetic theory). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Smith chart maps the complex normalized impedance z (with Re z ≥ 0) onto the closed unit disk via the Möbius transformation Γ = (z − 1)/(z + 1), the complex reflection coefficient.
 
@@ -234,7 +234,7 @@
 
 **Remember:** Defining reflectance and transmittance as normal energy-flux fractions makes energy conservation read R + T = 1.
 
-*True by definition.* Rank \#12909. MSC 78A10 (Physical optics). arXiv physics.optics. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#6968. MSC 78A10 (Physical optics). arXiv physics.optics. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Reflectance and transmittance are the fractions of incident power that the interface reflects and transmits. Power here is normal power, the normal component of a wave’s time-averaged energy flow per unit area. Counting normal power, not field amplitude, includes the impedance and angle factors.
 
@@ -250,7 +250,7 @@
 
 **Remember:** Defining the field two-form as F = dA makes both homogeneous Maxwell equations hold automatically via d² = 0.
 
-*True by definition.* Rank \#1195. MSC 78A25 (Electromagnetic theory (general)), 35Q61, 58A10. arXiv math-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2163. MSC 78A25 (Electromagnetic theory (general)), 35Q61, 58A10. arXiv math-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The field strength of a smooth electromagnetic potential one-form A on spacetime is its exterior derivative F = dA.
 
@@ -268,7 +268,7 @@
 
 **Remember:** Packing E and B into one antisymmetric spacetime tensor F makes Maxwell's equations visibly Lorentz covariant.
 
-*True by definition.* Rank \#1241. MSC 78A25 (Electromagnetic theory (general)), 83A05. arXiv math-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2318. MSC 78A25 (Electromagnetic theory (general)), 83A05. arXiv math-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The electromagnetic tensor F is the antisymmetric tensor that holds the electric field E and the magnetic field B. In inertial coordinates with x⁰ = ct, F⁰ⁱ = Eᵢ/c and (F²³, F³¹, F¹²) = B. The four-current (cρ, j) holds the charge density ρ and the current density j.
 
@@ -284,7 +284,7 @@
 
 **Remember:** Fixing zero four-divergence ∇·A + (1/c²)∂φ/∂t = 0 decouples Maxwell's potential equations into covariant wave PDEs.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#2150. MSC 78A25 (Electromagnetic theory (general)), 78A40. arXiv physics.class-ph, math-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#3119. MSC 78A25 (Electromagnetic theory (general)), 78A40. arXiv physics.class-ph, math-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Lorenz gauge requires the four-potential to have zero four-divergence, ∇·A + (1/c²)∂φ/∂t = 0, for scalar potential φ and vector potential A.
 
@@ -302,7 +302,7 @@
 
 **Remember:** Packing quadratic E and B terms into Maxwell's stress tensor turns total Lorentz force into a surface flux.
 
-*True by definition.* Rank \#2497. MSC 78A25 (Electromagnetic theory (general)), 74F15. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2784. MSC 78A25 (Electromagnetic theory (general)), 74F15. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Maxwell stress tensor σ<sub>ij</sub> = ε₀E<sub>iE</sub><sub>j</sub> + (1/μ₀)B<sub>iB</sub><sub>j</sub> − ½(ε₀E² + B²/μ₀)δ<sub>ij</sub> encodes electromagnetic momentum flux and stress per unit area.
 
@@ -320,7 +320,7 @@
 
 **Remember:** Evaluating sources at retarded time t<sub>r</sub> = t − \|r − r′\|/c writes the exact causal wave-equation solution.
 
-*True by definition.* Rank \#3091. MSC 78A40 (Waves and radiation in optics and electromagnetic theory), 78A25. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#2440. MSC 78A40 (Waves and radiation in optics and electromagnetic theory), 78A25. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The retarded scalar and vector potentials integrate source densities ρ(r′, t<sub>r</sub>) and J(r′, t<sub>r</sub>) divided by 4π\|r − r′\| at the retarded time t<sub>r</sub> = t − \|r − r′\|/c.
 
@@ -338,7 +338,7 @@
 
 **Remember:** Expanding 1/\|r − r′\| in spherical harmonics separates source moments from exact far-field decay r⁻⁽ℓ⁺¹⁾.
 
-*True by definition.* Rank \#3442. MSC 78A30 (Electro- and magnetostatics), 78A25. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#1143. MSC 78A30 (Electro- and magnetostatics), 78A25. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The multipole expansion decomposes the potential of a localized charge or current distribution outside a bounding sphere into spherical harmonic terms weighted by multipole moments q<sub>ℓm</sub> integrated over the source.
 
@@ -356,7 +356,7 @@
 
 **Remember:** Defining wavefronts as level sets of S solving \|∇S\| = n makes rays orthogonal trajectories obeying the ray ODE.
 
-*True by definition.* Rank \#3543. MSC 78A05 (Geometric optics), 78M35. arXiv physics.optics, math-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5612. MSC 78A05 (Geometric optics), 78M35. arXiv physics.optics, math-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** An eikonal function S(r) in an isotropic medium of refractive index n(r) is a solution to the first-order nonlinear PDE \|∇S(r)\| = n(r), whose level sets are geometric wavefronts.
 
@@ -374,7 +374,7 @@
 
 **Remember:** Pairing one source with another's field in ∫ E₁·J₂ dV yields symmetry ∫ E₁·J₂ = ∫ E₂·J₁ for symmetric linear media.
 
-*True by definition.* Rank \#4723. MSC 78A25 (Electromagnetic theory (general)), 78A50. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#4891. MSC 78A25 (Electromagnetic theory (general)), 78A50. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** For two time-harmonic current distributions J₁, J₂ producing fields (E₁, H₁) and (E₂, H₂) in a linear medium with symmetric permittivity and permeability tensors, their reaction is the bilinear integral ∫ E₁·J₂ dV.
 
@@ -392,7 +392,7 @@
 
 **Remember:** Defining the forward scattering amplitude f(0) lets energy conservation equate total extinction to (4π/k) Im f(0).
 
-*True by definition.* Rank \#4819. MSC 78A45 (Diffraction, scattering), 74J20. arXiv physics.optics, physics.class-ph. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#4399. MSC 78A45 (Diffraction, scattering), 74J20. arXiv physics.optics, physics.class-ph. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The scattering amplitude f(r̂) is the directional complex coefficient of the outgoing spherical wave exp(ikr)/r produced by a unit incident plane wave; f(0) is its value in the exact forward direction.
 
@@ -410,7 +410,7 @@
 
 **Remember:** Treating each wavefront point as a coherent spherical wavelet turns diffraction and refraction into superposition.
 
-*Makes the theorem clean to state or prove.* Rank \#5773. MSC 78A97 (Mathematically heuristic optics and electromagnetic theory (must also be assigned at least one other classification number in Section 78-XX)), 78A10, 74J20. arXiv physics.optics, physics.class-ph. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#3086. MSC 78A97 (Mathematically heuristic optics and electromagnetic theory (must also be assigned at least one other classification number in Section 78-XX)), 78A10, 74J20. arXiv physics.optics, physics.class-ph. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Huygens–Fresnel principle models every point on an advancing optical wavefront as a coherent secondary source emitting spherical wavelets weighted by an obliquity factor, whose linear superposition forms the field ahead.
 
@@ -429,7 +429,7 @@
 
 **Remember:** Representing polarization elements as 2×2 Jones matrices turns any cascade of optics into matrix multiplication.
 
-*True by definition.* Rank \#7629. MSC 78A10 (Physical optics). arXiv physics.optics. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5557. MSC 78A10 (Physical optics). arXiv physics.optics. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Jones vector records the two complex transverse electric field amplitudes of a fully polarized beam at one frequency. A linear element that preserves full polarization acts on this vector as a 2 × 2 Jones matrix, that is, as a linear map.
 
@@ -447,7 +447,7 @@
 
 **Remember:** Averaging EE† into a positive semidefinite coherency matrix makes det C ≥ 0 enforce the Stokes bound.
 
-*Rules out counterexamples.* Rank \#8367. MSC 78A10 (Physical optics). arXiv physics.optics. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Rules out counterexamples.* Rank \#7426. MSC 78A10 (Physical optics). arXiv physics.optics. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The polarization matrix C is the average of EE† over the complex transverse field E, so it is positive semidefinite with trace equal to intensity. Its Stokes parameters are tr C, C₁₁ − C₂₂, 2 Re C₁₂ and 2 Im C₁₂, in one sign convention.
 
@@ -463,7 +463,7 @@
 
 **Remember:** Splitting waveguide fields into E<sub>z</sub> = 0 (TE) and H<sub>z</sub> = 0 (TM) collapses Maxwell to 2D scalar Helmholtz PDEs.
 
-*True by definition.* Rank \#8458. MSC 78A50 (Antennas, waveguides in optics and electromagnetic theory). arXiv physics.class-ph, physics.optics. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#5959. MSC 78A50 (Antennas, waveguides in optics and electromagnetic theory). arXiv physics.class-ph, physics.optics. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** In a uniform straight waveguide along z, a transverse electric (TE) mode has E<sub>z</sub> = 0 and a transverse magnetic (TM) mode has H<sub>z</sub> = 0, with all fields varying axially as exp(iβz).
 
@@ -481,7 +481,7 @@
 
 **Remember:** Placing surface currents n̂ × H and E × n̂ on a shell reproduces exact exterior fields with zero inside.
 
-*True by definition.* Rank \#9277. MSC 78A45 (Diffraction, scattering), 78A50. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#9068. MSC 78A45 (Diffraction, scattering), 78A50. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Given an electromagnetic field (E, H) outside a closed surface S with outward normal n̂, the equivalent electric and magnetic surface currents on S are J<sub>s</sub> = n̂ × H and M<sub>s</sub> = E × n̂.
 
@@ -499,7 +499,7 @@
 
 **Remember:** Packing curvature and spot size into 1/q = 1/R − iλ/(πw²) turns free-space Gaussian propagation into q ↦ q + d.
 
-*True by definition.* Rank \#10532. MSC 78A10 (Physical optics). arXiv physics.optics. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#5993. MSC 78A10 (Physical optics). arXiv physics.optics. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The complex beam parameter q of a Gaussian beam is defined by 1/q = 1/R − iλ/(πw²). Here w is the beam radius (intensity exp(−2) of the peak), R the wavefront curvature radius and λ the wavelength in the medium. Equivalently q = z + i z<sub>R</sub>, where z is the distance from the beam waist and z<sub>R</sub> is the fixed Rayleigh range.
 
@@ -517,7 +517,7 @@
 
 **Remember:** Dividing radiance by squared refractive index n² gives power per unit étendue, invariant along lossless rays.
 
-*True by definition.* Rank \#10623. MSC 78A05 (Geometric optics). arXiv physics.optics. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#6321. MSC 78A05 (Geometric optics). arXiv physics.optics. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Reduced radiance is radiance (power per projected area per solid angle) divided by the squared refractive index. This makes it power per unit étendue, the weighted size of a ray bundle.
 
@@ -533,7 +533,7 @@
 
 **Remember:** Defining perveance P = I / V<sup>3/2</sup> scales voltage out of space-charge flow, reducing Child–Langmuir to geometry.
 
-*True by definition.* Rank \#10702. MSC 78A20 (Space charge waves), 78A35. arXiv physics.acc-ph, physics.plasm-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#9511. MSC 78A20 (Space charge waves), 78A35. arXiv physics.acc-ph, physics.plasm-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The perveance of a nonrelativistic charged-particle diode or electron gun is the ratio P = I / V<sup>3/2</sup> of space-charge-limited beam current I to the three-halves power of the accelerating anode voltage V.
 
@@ -552,7 +552,7 @@
 
 **Remember:** Scaling port wave amplitudes so squared modulus equals power makes every lossless scattering matrix unitary.
 
-*True by definition.* Rank \#10779. MSC 78A55 (Technical applications of optics and electromagnetic theory). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#6783. MSC 78A55 (Technical applications of optics and electromagnetic theory). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Power amplitudes are the incoming and outgoing wave amplitudes at each port, scaled so that the squared magnitude of each is its power. The scattering matrix maps the vector of incoming power amplitudes to the vector of outgoing ones.
 
@@ -570,7 +570,7 @@
 
 **Remember:** Scaling distance by λ = √(r<sub>m</sub>/r<sub>i</sub>) turns steady cable equations into V<sub>XX</sub> = V, making exponential decay immediate.
 
-*True by definition.* Rank \#11162. MSC 78A70 (Biological applications of optics and electromagnetic theory), 92C20, 92C05. arXiv physics.bio-ph, q-bio.NC. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#6445. MSC 78A70 (Biological applications of optics and electromagnetic theory), 92C20, 92C05. arXiv physics.bio-ph, q-bio.NC. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In passive bioelectric cable theory, the electrotonic length constant is λ = √(r<sub>m</sub> / r<sub>i</sub>), where r<sub>m</sub> is membrane resistance times unit length and r<sub>i</sub> is axial intracellular resistance per unit length.
 
@@ -589,7 +589,7 @@
 
 **Remember:** Scaling by Debye length λ<sub>D</sub> turns linearized Poisson–Boltzmann into (∇² − λ<sub>D</sub>⁻²)φ = 0, proving screening.
 
-*True by definition.* Rank \#11679. MSC 78A57 (Electrochemistry), 78A30. arXiv physics.plasm-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#6117. MSC 78A57 (Electrochemistry), 78A30. arXiv physics.plasm-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Debye length λ<sub>D</sub> = √(ε₀k<sub>BT</sub>/(nq²)) is the characteristic length scale formed from permittivity ε₀, thermal energy k<sub>BT</sub>, carrier density n, and charge q in a plasma or electrolyte.
 
@@ -607,7 +607,7 @@
 
 **Remember:** Pairing height y with reduced angle nθ gives every paraxial optical element a determinant-one transfer matrix.
 
-*True by definition.* Rank \#11908. MSC 78A05 (Geometric optics). arXiv physics.optics. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#7177. MSC 78A05 (Geometric optics). arXiv physics.optics. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The reduced angle of a paraxial ray is nθ, the small angle θ to the axis times the refractive index n. Paraxial optics then describes the ray by its height and its reduced angle.
 
@@ -623,7 +623,7 @@
 
 **Remember:** Normalizing correlation as γ = ⟨E₁E₂\*⟩/√(I₁I₂) makes equal-intensity fringe visibility equal \|γ\|.
 
-*True by definition.* Rank \#11971. MSC 78A10 (Physical optics). arXiv physics.optics. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#5628. MSC 78A10 (Physical optics). arXiv physics.optics. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The degree of coherence γ of two complex fields is their averaged correlation ⟨E₁E₂\*⟩ divided by √(I₁I₂), for average intensities I₁ and I₂. Fringe visibility is (Iₘₐₓ − Iₘᵢₙ)/(Iₘₐₓ + Iₘᵢₙ), for the largest and smallest detected intensities as the relative phase varies.
 
@@ -639,7 +639,7 @@
 
 **Remember:** Expanding aberrations in polynomials orthogonal on the unit disk makes RMS error sum squared mode weights.
 
-*True by definition.* Rank \#12030. MSC 78A10 (Physical optics). arXiv physics.optics. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#8409. MSC 78A10 (Physical optics). arXiv physics.optics. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Zernike polynomials are a complete sequence of polynomials in polar coordinates (ρ, φ) orthogonal with respect to area measure on the unit disk.
 
@@ -657,7 +657,7 @@
 
 **Remember:** Factoring out exp(ikz) and dropping ∂²A/∂z² cuts the wave PDE to first order, giving paraxial and NLS laws.
 
-*Makes the theorem clean to state or prove.* Rank \#12075. MSC 78A60 (Lasers, masers, optical bistability, nonlinear optics), 78A40. arXiv physics.optics. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#9367. MSC 78A60 (Lasers, masers, optical bistability, nonlinear optics), 78A40. arXiv physics.optics. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The slowly varying envelope approximation writes a narrowband beam or pulse as A(r, t) exp(i(kz − ωt)) and neglects second-order envelope derivatives \|∂²A/∂z²\| ≪ k\|∂A/∂z\|.
 
@@ -675,7 +675,7 @@
 
 **Remember:** Expressing C ↦ JCJ† in real Stokes coordinates defines the Mueller matrix, canceling any global phase factor on J.
 
-*True by definition.* Rank \#12499. MSC 78A10 (Physical optics). arXiv physics.optics. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#7830. MSC 78A10 (Physical optics). arXiv physics.optics. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The coherency matrix C of a field E is the average of EE†, which pairs each field component with a conjugated one. A Jones matrix J acts on the field amplitudes, and it changes C by C ↦ JCJ† (our own). The Mueller matrix of J is this map written in the four real coordinates of C.
 
@@ -693,7 +693,7 @@
 
 **Remember:** Defining magnetic moment μ = mv\_⊥²/(2B) turns rising B into an effective barrier μB, giving the mirror cone.
 
-*True by definition.* Rank \#12653. MSC 78A35 (Motion of charged particles), 78A15. arXiv physics.plasm-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8116. MSC 78A35 (Motion of charged particles), 78A15. arXiv physics.plasm-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The magnetic moment of a charged particle gyrating in a slowly varying magnetic field B is μ = mv\_⊥²/(2B), where v\_⊥ is its speed perpendicular to the field lines.
 
@@ -711,7 +711,7 @@
 
 **Remember:** Requiring n<sub>o</sub> sin α<sub>o</sub> = \|M\| n<sub>i</sub> sin α<sub>i</sub> across all aperture angles eliminates off-axis coma in sharp lenses.
 
-*Rules out counterexamples.* Rank \#12684. MSC 78A05 (Geometric optics). arXiv physics.optics. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#8979. MSC 78A05 (Geometric optics). arXiv physics.optics. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An optical system imaging an axial point sharply satisfies the Abbe sine condition when the ratio sin α<sub>o</sub> / sin α<sub>i</sub> of object- to image-space ray angle sines equals the constant (n<sub>i</sub>/n<sub>o</sub>)\|M\| for all aperture angles.
 
@@ -729,7 +729,7 @@
 
 **Remember:** Defining g<sub>i</sub> = 1 − L/R<sub>i</sub> for two cavity mirrors compresses infinite-bounce paraxial stability into 0 ≤ g₁g₂ ≤ 1.
 
-*True by definition.* Rank \#12723. MSC 78A60 (Lasers, masers, optical bistability, nonlinear optics), 78A05. arXiv physics.optics. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#7046. MSC 78A60 (Lasers, masers, optical bistability, nonlinear optics), 78A05. arXiv physics.optics. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a two-mirror optical cavity of length L and mirror radii of curvature R₁ and R₂, the resonator stability parameters are g₁ = 1 − L/R₁ and g₂ = 1 − L/R₂.
 
@@ -747,7 +747,7 @@
 
 **Remember:** Factoring antenna far fields into element pattern times array factor turns beam steering into Fourier sums.
 
-*True by definition.* Rank \#12827. MSC 78A50 (Antennas, waveguides in optics and electromagnetic theory). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#11666. MSC 78A50 (Antennas, waveguides in optics and electromagnetic theory). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The array factor of an array of identically oriented antennas at positions r<sub>n</sub> with complex excitation weights w<sub>n</sub> is the trigonometric sum AF(r̂) = ∑ w<sub>n</sub> exp(−i k r̂·r<sub>n</sub>).
 
@@ -765,7 +765,7 @@
 
 **Remember:** Time-averaging RF quiver defines the ponderomotive potential Φ<sub>p</sub> ∝ \|E\|²/ω², trapping ions past Earnshaw.
 
-*True by definition.* Rank \#12979. MSC 78A37 (Ion traps), 78A35. arXiv physics.class-ph, physics.atom-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#7741. MSC 78A37 (Ion traps), 78A35. arXiv physics.class-ph, physics.atom-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The ponderomotive potential Φ<sub>p</sub> = q²\|E₀(r)\|²/(4mω²) is the cycle-averaged kinetic energy of a particle of charge q and mass m oscillating in an inhomogeneous field E₀(r)cos(ωt).
 
@@ -783,7 +783,7 @@
 
 **Remember:** Requiring transverse E and H forces a harmonic cross-section potential, banning TEM in single-wall pipes.
 
-*Rules out counterexamples.* Rank \#13000. MSC 78A50 (Antennas, waveguides in optics and electromagnetic theory). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Rules out counterexamples.* Rank \#8159. MSC 78A50 (Antennas, waveguides in optics and electromagnetic theory). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A transverse electromagnetic (TEM) mode of a waveguide is a wave whose electric and magnetic fields are both perpendicular to the guide axis.
 
@@ -799,7 +799,7 @@
 
 **Remember:** Making ε &lt; 0 and μ &lt; 0 flips (E, H, k) left-handed so energy opposes phase velocity, forcing negative index.
 
-*True by definition.* Rank \#13127. MSC 78A48 (Composite media; random media in optics and electromagnetic theory), 78A40. arXiv physics.optics. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#8543. MSC 78A48 (Composite media; random media in optics and electromagnetic theory), 78A40. arXiv physics.optics. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A left-handed (negative-index) medium is a material with simultaneously negative effective permittivity ε &lt; 0 and effective permeability μ &lt; 0 over a frequency band.
 
@@ -817,7 +817,7 @@
 
 **Remember:** Packing core radius, wavelength, and NA into V = (2πa/λ)NA certifies single-mode fiber when V &lt; 2.405.
 
-*True by definition.* Rank \#13408. MSC 78A50 (Antennas, waveguides in optics and electromagnetic theory). arXiv physics.optics. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#9934. MSC 78A50 (Antennas, waveguides in optics and electromagnetic theory). arXiv physics.optics. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The normalized frequency (V-number) of a step-index optical fiber of core radius a, wavelength λ, and numerical aperture NA = √(n₁² − n₂²) is the dimensionless parameter V = (2πa/λ) NA.
 
@@ -835,7 +835,7 @@
 
 **Remember:** Requiring the grid stencil to enclose the physical light cone gives the exact explicit FDTD time-step ceiling.
 
-*Rules out counterexamples.* Rank \#3630. MSC 78M20 (Finite difference methods applied to problems in optics and electromagnetic theory), 65M12. arXiv math.NA, physics.comp-ph. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#4395. MSC 78M20 (Finite difference methods applied to problems in optics and electromagnetic theory), 65M12. arXiv math.NA, physics.comp-ph. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The Courant–Friedrichs–Lewy (CFL) condition requires the discrete Courant number to satisfy c Δt √(Δx⁻² + Δy⁻² + Δz⁻²) ≤ 1 so that physical light rays cannot outrun information propagating across Yee grid cells.
 
@@ -854,7 +854,7 @@
 
 **Remember:** Writing ω² as the stationary ratio ∫\|∇×E\|²/∫εμ\|E\|² turns O(δ) trial-field errors into O(δ²) frequency error.
 
-*True by definition.* Rank \#4257. MSC 78M30 (Variational methods applied to problems in optics and electromagnetic theory), 78A50. arXiv math-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#1547. MSC 78M30 (Variational methods applied to problems in optics and electromagnetic theory), 78A50. arXiv math-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a lossless electromagnetic cavity, the Rayleigh quotient is the scale-invariant functional R(E) = (∫ μ⁻¹ \|∇ × E\|² dV) / (∫ ε \|E\|² dV) evaluated on admissible divergence-free trial fields E satisfying the cavity boundary conditions.
 
@@ -873,7 +873,7 @@
 
 **Remember:** Minimizing (1/2)∫ε\|∇φ\|² over voltage-matching potentials turns any test φ into an upper capacitance bound.
 
-*True by definition.* Rank \#4915. MSC 78M30 (Variational methods applied to problems in optics and electromagnetic theory), 78A30. arXiv math-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#6264. MSC 78M30 (Variational methods applied to problems in optics and electromagnetic theory), 78A30. arXiv math-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Dirichlet's principle characterizes the equilibrium electrostatic potential φ between conductors at fixed voltages as the unique minimizer of the electrostatic field energy E\[φ\] = (1/2) ∫ ε \|∇φ\|² dV over all smooth trial potentials matching the conductor voltages.
 
@@ -892,7 +892,7 @@
 
 **Remember:** Adding the spherical-cavity Lorentz field P/(3ε₀) to E turns microscopic polarizability into a closed-form ε<sub>r</sub>.
 
-*True by definition.* Rank \#5289. MSC 78M40 (Homogenization in optics and electromagnetic theory), 78A48. arXiv physics.class-ph, cond-mat.mtrl-sci. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#4135. MSC 78M40 (Homogenization in optics and electromagnetic theory), 78A48. arXiv physics.class-ph, cond-mat.mtrl-sci. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Clausius–Mossotti (and Maxwell Garnett) relation defines the local electric field acting on each polarizable atom or spherical inclusion as E<sub>loc</sub> = E + P/(3ε₀), adding the depolarizing field of a small spherical cavity to the macroscopic field E.
 
@@ -911,7 +911,7 @@
 
 **Remember:** Convolving surface densities with the radiating Green's function solves unbounded exterior PDEs on the boundary.
 
-*Makes the theorem clean to state or prove.* Rank \#5384. MSC 78M15 (Boundary element methods applied to problems in optics and electromagnetic theory), 65N38, 82M15. arXiv math.NA, physics.comp-ph. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#4055. MSC 78M15 (Boundary element methods applied to problems in optics and electromagnetic theory), 65N38, 82M15. arXiv math.NA, physics.comp-ph. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The boundary element method (BEM) rewrites a linear constant-coefficient exterior wave or Laplace PDE as an integral equation over the scatterer's boundary alone by pairing the field with the outgoing free-space Green's function.
 
@@ -930,7 +930,7 @@
 
 **Remember:** Expanding e<sup>ik·r</sup> as ∑ (2ℓ+1)i<sup>ℓ</sup> j\_ℓ(kr) P\_ℓ(k̂·r̂) decouples plane-wave scattering mode by spherical mode.
 
-*Makes the theorem clean to state or prove.* Rank \#6767. MSC 78M16 (Multipole methods applied to problems in optics and electromagnetic theory), 78A45. arXiv physics.optics, math-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#7391. MSC 78M16 (Multipole methods applied to problems in optics and electromagnetic theory), 78A45. arXiv physics.optics, math-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Rayleigh plane-wave expansion decomposes a plane wave e<sup>ik·r</sup> into an orthogonal sum of regular spherical waves ∑<sub>ℓ=0</sub><sup>∞</sup> (2ℓ+1) i<sup>ℓ</sup> j\_ℓ(kr) P\_ℓ(k̂·r̂) built from spherical Bessel functions j\_ℓ and Legendre polynomials P\_ℓ.
 
@@ -949,7 +949,7 @@
 
 **Remember:** Sampling random free paths and scatter angles for photon packets solves radiative transfer without 6D grids.
 
-*Makes the theorem clean to state or prove.* Rank \#9373. MSC 78M31 (Monte Carlo methods applied to problems in optics and electromagnetic theory), 78A70. arXiv physics.optics, physics.bio-ph. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#8772. MSC 78M31 (Monte Carlo methods applied to problems in optics and electromagnetic theory), 78A70. arXiv physics.optics, physics.bio-ph. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Monte Carlo photon transport models light in absorbing, scattering media by tracing stochastic photon packets whose step lengths follow the Beer–Lambert exponential distribution and whose scattering angles follow the medium's phase function.
 
@@ -968,7 +968,7 @@
 
 **Remember:** Equating an array factor to a Chebyshev polynomial T<sub>N−1</sub> makes all sidelobes equal and minimizes main-lobe width.
 
-*True by definition.* Rank \#9455. MSC 78M50 (Optimization problems in optics and electromagnetic theory), 78A50. arXiv physics.class-ph, eess.SP. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#3617. MSC 78M50 (Optimization problems in optics and electromagnetic theory), 78A50. arXiv physics.class-ph, eess.SP. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Dolph–Chebyshev antenna array weighting chooses the N symmetric element excitations so that the array factor polynomial matches the scaled Chebyshev polynomial T<sub>N−1</sub>(x₀ cos(ψ/2)), mapping all sidelobes onto the equiripple interval \[−1, 1\].
 
@@ -987,7 +987,7 @@
 
 **Remember:** Encoding antenna geometries as chromosomes evolved by radiation fitness searches nonconvex optima derivative-free.
 
-*Makes the theorem clean to state or prove.* Rank \#12289. MSC 78M32 (Neural and heuristic methods applied to problems in optics and electromagnetic theory), 78A50, 68W50. arXiv physics.comp-ph, cs.NE. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#5994. MSC 78M32 (Neural and heuristic methods applied to problems in optics and electromagnetic theory), 78A50, 68W50. arXiv physics.comp-ph, cs.NE. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A genetic algorithm for electromagnetic synthesis encodes discrete or continuous geometry parameters—such as wire-segment bends, array thinning masks, or layered-coating materials—as chromosomes updated across generations by fitness-proportionate selection, crossover, and mutation.
 
@@ -1006,7 +1006,7 @@
 
 **Remember:** Defining the Maxwell action from F ∧ ⋆F and A ∧ ⋆J yields inhomogeneous field equations and charge conservation.
 
-*True by definition.* Rank \#2723. MSC 78A02 (Foundations in optics and electromagnetic theory), 78A25. arXiv math-ph, physics.class-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#4743. MSC 78A02 (Foundations in optics and electromagnetic theory), 78A25. arXiv math-ph, physics.class-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The electromagnetic action functional integrates the gauge-invariant field Lagrangian −(1/2) F ∧ ⋆F minus the source coupling A ∧ ⋆J over spacetime, where F = dA is the field-strength 2-form and ⋆ is the Hodge star.
 
@@ -1025,7 +1025,7 @@
 
 **Remember:** Packing ρ and j into the current 3-form J = d⋆F makes local charge conservation dJ = 0 follow from d² = 0.
 
-*True by definition.* Rank \#6032. MSC 78A25 (Electromagnetic theory (general)), 35Q61. arXiv math-ph, physics.class-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#9470. MSC 78A25 (Electromagnetic theory (general)), 35Q61. arXiv math-ph, physics.class-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The current three-form is J = ρ dx∧dy∧dz − dt∧(jₓ dy∧dz + jᵧ dz∧dx + j<sub>z</sub> dx∧dy). It packs the charge density ρ and the current density j into one form.
 
@@ -1041,7 +1041,7 @@
 
 **Remember:** Defining étendue as ∫n²\|cos θ\| dA dΩ makes optical bundle conservation follow directly from Liouville's theorem.
 
-*True by definition.* Rank \#6126. MSC 78A05 (Geometric optics). arXiv physics.optics. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#7687. MSC 78A05 (Geometric optics). arXiv physics.optics. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The étendue of a ray bundle crossing a surface is ∫n²\|cos θ\| dA dΩ over its rays. Here n is the refractive index, dA area, dΩ solid angle and θ the angle to the normal. It equals the bundle’s volume in the phase space of ray positions and optical direction vectors (our own).
 
@@ -1057,7 +1057,7 @@
 
 **Remember:** Defining the 4D Lorentzian Hodge star ⋆ with ⋆⋆ = −1 swaps dF = 0 and d⋆F = 0, proving vacuum duality instantly.
 
-*True by definition.* Rank \#7035. MSC 78A25 (Electromagnetic theory (general)). arXiv physics.class-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7534. MSC 78A25 (Electromagnetic theory (general)). arXiv physics.class-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** On oriented four-dimensional Lorentzian spacetime, the Hodge star sends each two-form F to another two-form ⋆F. It is fixed by α ∧ ⋆F = ⟨α,F⟩ vol for every two-form α, with vol the volume form. The source-free Maxwell equations are dF = 0 and d⋆F = 0.
 
@@ -1073,7 +1073,7 @@
 
 **Remember:** Taking the 2D transverse Fourier transform reduces free-space propagation over z to multiplying by exp(iκz).
 
-*True by definition.* Rank \#9682. MSC 78A45 (Diffraction, scattering). arXiv physics.optics. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#10695. MSC 78A45 (Diffraction, scattering). arXiv physics.optics. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The angular spectrum of a scalar field on a plane is its two-dimensional Fourier transform. It writes the field as a sum of plane waves, one for each transverse spatial frequency.
 
@@ -1089,7 +1089,7 @@
 
 **Remember:** Normalizing the Fourier transform of point intensity turns image contrast into pupil autocorrelation.
 
-*True by definition.* Rank \#10363. MSC 78A10 (Physical optics). arXiv physics.optics. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#8927. MSC 78A10 (Physical optics). arXiv physics.optics. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The optical transfer function of incoherent imaging is the Fourier transform of the nonzero integrable point intensity response, divided by its value at zero frequency. The point intensity is the squared magnitude of the point amplitude, and the pupil function gives amplitude and phase across the aperture.
 
@@ -1105,7 +1105,7 @@
 
 **Remember:** Expanding fields in divergence-free vector spherical harmonics decouples sphere scattering mode by mode.
 
-*True by definition.* Rank \#11001. MSC 78A45 (Diffraction, scattering). arXiv physics.optics, math-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#7630. MSC 78A45 (Diffraction, scattering). arXiv physics.optics, math-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Vector spherical harmonics M<sub>ℓm</sub> and N<sub>ℓm</sub> are orthogonal divergence-free vector solutions of the vector Helmholtz equation built from spherical Bessel functions and spherical harmonics.
 
@@ -1123,7 +1123,7 @@
 
 **Remember:** Packing one-period field and slope evolution into a determinant-one matrix T makes \|tr T\| &gt; 2 mark every band gap.
 
-*Makes the theorem clean to state or prove.* Rank \#11341. MSC 78A48 (Composite media; random media in optics and electromagnetic theory). arXiv physics.optics. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#11391. MSC 78A48 (Composite media; random media in optics and electromagnetic theory). arXiv physics.optics. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The transfer matrix T of a periodic scalar wave equation maps the field and its slope across one period. Its eigenvalues are the growth factors per period. We assume T is real with determinant one.
 
@@ -1141,7 +1141,7 @@
 
 **Remember:** Writing periodic fields as exp(ik·r) u<sub>k</sub>(r) reduces photonic crystals to Hermitian unit-cell eigenproblems.
 
-*True by definition.* Rank \#11416. MSC 78A48 (Composite media; random media in optics and electromagnetic theory). arXiv physics.optics, math-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#7790. MSC 78A48 (Composite media; random media in optics and electromagnetic theory). arXiv physics.optics, math-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** In a medium with lattice-periodic permittivity ε(r + R) = ε(r), a Bloch mode is a field of the form H<sub>k</sub>(r) = exp(ik·r) u<sub>k</sub>(r) where u<sub>k</sub>(r) shares the crystal periodicity and k lies in the Brillouin zone.
 
@@ -1159,7 +1159,7 @@
 
 **Remember:** Packing F = E + icB collapses vacuum Maxwell to i∂<sub>t</sub> F = c∇×F and ∇·F = 0, making duality a phase shift.
 
-*True by definition.* Rank \#13218. MSC 78A25 (Electromagnetic theory (general)). arXiv math-ph, physics.class-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#11424. MSC 78A25 (Electromagnetic theory (general)). arXiv math-ph, physics.class-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Riemann–Silberstein vector is the complex three-dimensional vector field F = E + icB combining the electric field E and magnetic field B.
 
@@ -1177,7 +1177,7 @@
 
 **Remember:** Quotienting transverse amplitudes k·a = 0 by gauge multiples of null k cuts four components to two polarizations.
 
-*True by definition.* Rank \#13299. MSC 78A40 (Waves and radiation in optics and electromagnetic theory). arXiv physics.optics. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#12294. MSC 78A40 (Waves and radiation in optics and electromagnetic theory). arXiv physics.optics. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Let k be a nonzero lightlike wave vector in four-dimensional spacetime, so k·k = 0. A physical polarization at k is a complex four-vector amplitude a with k·a = 0. Two amplitudes that differ by a complex multiple of k count as the same polarization.
 
@@ -1193,7 +1193,7 @@
 
 **Remember:** Defining an outgoing wave's far-field pattern E∞(ŝ) lets Rellich's theorem prove zero far field means silence.
 
-*Rules out counterexamples.* Rank \#13313. MSC 78A40 (Waves and radiation in optics and electromagnetic theory), 78A46. arXiv physics.optics. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#12634. MSC 78A40 (Waves and radiation in optics and electromagnetic theory), 78A46. arXiv physics.optics. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A field is outgoing if it radiates away from its source in the following sense. Outside the source, E(rŝ) = exp(ikr)E∞(ŝ)/r + O(r⁻²) uniformly over unit directions ŝ, with time factor exp(−iωt) and wave number k &gt; 0. Its far-field pattern E∞(ŝ) is the amplitude it carries to infinity in direction ŝ.
 
@@ -1211,7 +1211,7 @@
 
 **Remember:** Defining a caustic as the ray family's envelope pinpoints where ray count jumps and intensity diverges.
 
-*True by definition.* Rank \#13366. MSC 78A05 (Geometric optics). arXiv physics.optics, math.SG. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#9092. MSC 78A05 (Geometric optics). arXiv physics.optics, math.SG. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** An optical caustic is the envelope curve or surface tangent to a family of reflected or refracted rays, equivalently the critical-value locus of the projection from the Lagrangian ray manifold to space.
 
@@ -1229,7 +1229,7 @@
 
 **Remember:** Specifying cycle integrals fixes the cohomology class, leaving a unique closed form F solving d⋆F = j.
 
-*Rules out counterexamples.* Rank \#13446. MSC 78A25 (Electromagnetic theory (general)). arXiv math-ph. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#12713. MSC 78A25 (Electromagnetic theory (general)). arXiv math-ph. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A closed form F is one with dF = 0. On a compact oriented Riemannian manifold without boundary, its fluxes are its integrals over all closed cycles of its degree.
 
@@ -1245,7 +1245,7 @@
 
 **Remember:** Translating octree multipole expansions to local expansions drops dense N-body EM products from O(N²) to O(N).
 
-*Makes the theorem clean to state or prove.* Rank \#2808. MSC 78M16 (Multipole methods applied to problems in optics and electromagnetic theory), 78M05. arXiv math.NA, physics.comp-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#7971. MSC 78M16 (Multipole methods applied to problems in optics and electromagnetic theory), 78M05. arXiv math.NA, physics.comp-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Fast Multipole Method (FMM) partitions sources into a spatial hierarchy of boxes, compresses each box's far field into a truncated multipole expansion, translates expansions between well-separated boxes into local expansions, and evaluates nearby pairs directly.
 
@@ -1264,7 +1264,7 @@
 
 **Remember:** Separating rapid phase e<sup>±ik₀∫n dz</sup> from slow amplitude n<sup>-1/2</sup> solves graded-index wave ODEs asymptotically.
 
-*Makes the theorem clean to state or prove.* Rank \#3880. MSC 78M35 (Asymptotic analysis in optics and electromagnetic theory), 78A40. arXiv math-ph, physics.optics. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#8331. MSC 78M35 (Asymptotic analysis in optics and electromagnetic theory), 78A40. arXiv math-ph, physics.optics. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The WKB (Liouville–Green) ansatz writes a short-wavelength field in a slowly varying refractive profile n(z) as u(z) = A(z) exp(i k₀ S(z)) and expands the phase S and amplitude A in inverse powers of the wavenumber k₀.
 
@@ -1283,7 +1283,7 @@
 
 **Remember:** Localizing oscillatory integrals ∫a(x)e<sup>ikφ(x)</sup>dx where ∇φ = 0 extracts ray amplitudes and caustic phase shifts.
 
-*Makes the theorem clean to state or prove.* Rank \#4518. MSC 78M35 (Asymptotic analysis in optics and electromagnetic theory), 41A60. arXiv math.CA, physics.optics. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#4879. MSC 78M35 (Asymptotic analysis in optics and electromagnetic theory), 41A60. arXiv math.CA, physics.optics. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The stationary-phase approximation evaluates an oscillatory diffraction integral ∫ a(x) e<sup>ikφ(x)</sup> dx as k → ∞ by expanding the phase φ(x) to quadratic order solely around its critical points where ∇φ(x₀) = 0.
 
@@ -1302,7 +1302,7 @@
 
 **Remember:** Choosing finite elements forming a commuting de Rham subcomplex guarantees Maxwell stability without fake modes.
 
-*True by definition.* Rank \#6202. MSC 78M10 (Finite element, Galerkin and related methods applied to problems in optics and electromagnetic theory). arXiv math.NA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#10763. MSC 78M10 (Finite element, Galerkin and related methods applied to problems in optics and electromagnetic theory). arXiv math.NA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Finite element exterior calculus chooses discrete finite-element spaces (such as Nédélec curl-conforming edge elements) forming a subcomplex of the de Rham complex connected by bounded commuting projections.
 
@@ -1320,7 +1320,7 @@
 
 **Remember:** Adding a scalar Lagrange multiplier enforces Gauss's law weakly, making the singular curl–curl system well-posed.
 
-*Rules out counterexamples.* Rank \#6292. MSC 78M10 (Finite element, Galerkin and related methods applied to problems in optics and electromagnetic theory), 65N30. arXiv math.NA, physics.comp-ph. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#10274. MSC 78M10 (Finite element, Galerkin and related methods applied to problems in optics and electromagnetic theory), 65N30. arXiv math.NA, physics.comp-ph. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The mixed finite element formulation of Maxwell's equations pairs the vector electric field in H(curl) with an auxiliary scalar Lagrange multiplier p in H¹ that enforces the weak divergence constraint ∇ · (εE) = ρ.
 
@@ -1339,7 +1339,7 @@
 
 **Remember:** Defining primal edge voltages and dual face fluxes turns Maxwell's integral laws into exact SC = 0 grid algebra.
 
-*True by definition.* Rank \#6379. MSC 78M12 (Finite volume methods, finite integration techniques applied to problems in optics and electromagnetic theory), 78M20. arXiv physics.comp-ph, math.NA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#7254. MSC 78M12 (Finite volume methods, finite integration techniques applied to problems in optics and electromagnetic theory), 78M20. arXiv physics.comp-ph, math.NA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Finite Integration Technique (FIT) replaces pointwise fields by exact line integrals (electric and magnetic grid voltages) and surface integrals (magnetic and electric fluxes) allocated on a primal-dual cell complex, linked by material matrices.
 
@@ -1358,7 +1358,7 @@
 
 **Remember:** Expanding periodic H-fields and ε⁻¹(r) in reciprocal plane waves turns photonic bands into Hermitian eigenproblems.
 
-*True by definition.* Rank \#6467. MSC 78M22 (Spectral, collocation and related methods applied to problems in optics and electromagnetic theory), 78A48. arXiv physics.optics, physics.comp-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#9581. MSC 78M22 (Spectral, collocation and related methods applied to problems in optics and electromagnetic theory), 78A48. arXiv physics.optics, physics.comp-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The plane-wave expansion method (PWEM) expresses the Bloch-periodic magnetic field H<sub>k</sub>(r) and inverse permittivity ε⁻¹(r) of a photonic crystal as truncated Fourier series over reciprocal lattice vectors G.
 
@@ -1377,7 +1377,7 @@
 
 **Remember:** Congruence-projecting Maxwell or RLC matrices onto an Arnoldi Krylov basis preserves both moments and passivity.
 
-*True by definition.* Rank \#6570. MSC 78M34 (Model reduction in optics and electromagnetic theory), 78A55. arXiv math.NA, physics.comp-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8622. MSC 78M34 (Model reduction in optics and electromagnetic theory), 78A55. arXiv math.NA, physics.comp-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Krylov-subspace model order reduction (such as PRIMA) constructs an orthonormal basis Q of the order-q Krylov subspace K<sub>q</sub>(A⁻¹, b) via the Arnoldi iteration and forms the reduced system by congruence transformation Qᵀ C Q and Qᵀ G Q.
 
@@ -1396,7 +1396,7 @@
 
 **Remember:** Choosing surface current bases with continuous normal flow across edges keeps surface divergence finite everywhere.
 
-*Rules out counterexamples.* Rank \#7128. MSC 78M05 (Method of moments applied to problems in optics and electromagnetic theory), 78M10. arXiv math.NA, physics.comp-ph. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Rules out counterexamples.* Rank \#11461. MSC 78M05 (Method of moments applied to problems in optics and electromagnetic theory), 78M10. arXiv math.NA, physics.comp-ph. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Raviart–Thomas (and on triangulated surfaces, Rao–Wilton–Glisson) basis functions are piecewise-polynomial vector fields attached to mesh edges whose normal component is continuous across every shared edge and vanishes on boundary edges.
 
@@ -1415,7 +1415,7 @@
 
 **Remember:** Dividing squared source projections by the bilinear form makes scattering amplitudes scale-free and stationary.
 
-*True by definition.* Rank \#7220. MSC 78M30 (Variational methods applied to problems in optics and electromagnetic theory), 78A45. arXiv math-ph, physics.class-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#11256. MSC 78M30 (Variational methods applied to problems in optics and electromagnetic theory), 78A45. arXiv math-ph, physics.class-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Schwinger variational principle expresses a scattering amplitude or waveguide-discontinuity admittance as the homogeneous ratio ⟨u<sub>in</sub>, J⟩ ⟨J̃, u<sub>out</sub>⟩ / ⟨J̃, L J⟩ of linear source projections to the integral-operator bilinear form.
 
@@ -1434,7 +1434,7 @@
 
 **Remember:** Weighting Keller's edge diffraction coefficients by Fresnel transition functions keeps shadow-boundary rays smooth.
 
-*Rules out counterexamples.* Rank \#7309. MSC 78M35 (Asymptotic analysis in optics and electromagnetic theory), 78A45. arXiv physics.optics, math-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#11699. MSC 78M35 (Asymptotic analysis in optics and electromagnetic theory), 78A45. arXiv physics.optics, math-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The uniform theory of diffraction (UTD) augments geometric optics with edge- and vertex-diffracted rays weighted by canonical wedge diffraction coefficients multiplied by Fresnel transition functions F(X).
 
@@ -1453,7 +1453,7 @@
 
 **Remember:** Splitting E = −iωA − ∇Φ in Lorenz gauge lets integration by parts shift derivatives, lowering the kernel to 1/R.
 
-*Makes the theorem clean to state or prove.* Rank \#7898. MSC 78M05 (Method of moments applied to problems in optics and electromagnetic theory), 78A45. arXiv physics.comp-ph, math.NA. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#10565. MSC 78M05 (Method of moments applied to problems in optics and electromagnetic theory), 78A45. arXiv physics.comp-ph, math.NA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The mixed-potential electric-field integral equation expresses the scattered electric field from surface current J through Lorenz-gauge vector and scalar potentials, E<sub>s</sub> = −iωA(J) − ∇Φ(∇<sub>s</sub> · J), each convolved with the 1/R Green's function.
 
@@ -1472,7 +1472,7 @@
 
 **Remember:** Mapping incident to scattered spherical-wave modes by one matrix T makes multi-angle scattering pure algebra.
 
-*True by definition.* Rank \#7993. MSC 78M16 (Multipole methods applied to problems in optics and electromagnetic theory), 78A45. arXiv physics.optics, physics.comp-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#9295. MSC 78M16 (Multipole methods applied to problems in optics and electromagnetic theory), 78A45. arXiv physics.optics, physics.comp-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Waterman's transition matrix (T-matrix) is the linear operator mapping the vector spherical-harmonic expansion coefficients of any incident electromagnetic wave to those of the scattered wave outside the particle's circumscribing sphere.
 
@@ -1491,7 +1491,7 @@
 
 **Remember:** Jumping uniformly to the largest inscribed sphere uses harmonic mean values to solve Laplace's equation grid-free.
 
-*Makes the theorem clean to state or prove.* Rank \#8090. MSC 78M31 (Monte Carlo methods applied to problems in optics and electromagnetic theory), 65C05. arXiv math.NA, math.PR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#10865. MSC 78M31 (Monte Carlo methods applied to problems in optics and electromagnetic theory), 65C05. arXiv math.NA, math.PR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The walk-on-spheres (WoS) algorithm evaluates the solution of Laplace's equation at a point x by repeatedly jumping to a uniformly random point on the largest sphere centered at x contained inside the domain until reaching an ε-shell around the boundary.
 
@@ -1510,7 +1510,7 @@
 
 **Remember:** Matching frequency moments to a rational Padé function captures resonant poles across a band from one solve.
 
-*Makes the theorem clean to state or prove.* Rank \#8164. MSC 78M34 (Model reduction in optics and electromagnetic theory), 41A21. arXiv math.NA, physics.comp-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#9995. MSC 78M34 (Model reduction in optics and electromagnetic theory), 41A21. arXiv math.NA, physics.comp-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Padé-based asymptotic waveform evaluation (AWE) expands an electromagnetic system's frequency-domain transfer function around a reference frequency s₀ in power-series moments and fits a low-order rational function P<sub>L</sub>(s)/Q<sub>M</sub>(s) matching the first L + M + 1 moments.
 
@@ -1529,7 +1529,7 @@
 
 **Remember:** Enforcing E<sub>t</sub> = Z<sub>s</sub>(n̂ × H<sub>t</sub>) on a conductor collapses skin-depth eddy currents into a local Robin condition.
 
-*Makes the theorem clean to state or prove.* Rank \#8725. MSC 78M15 (Boundary element methods applied to problems in optics and electromagnetic theory), 78A45. arXiv physics.class-ph, math.AP. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#11382. MSC 78M15 (Boundary element methods applied to problems in optics and electromagnetic theory), 78A45. arXiv physics.class-ph, math.AP. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Leontovich (Robin-type) surface impedance boundary condition constrains tangential fields on the surface of a good conductor by n̂ × (n̂ × E) = −Z<sub>s</sub> (n̂ × H), where Z<sub>s</sub> = √(iωμ/σ) is the surface impedance.
 
@@ -1548,7 +1548,7 @@
 
 **Remember:** Factoring out e<sup>ik<sub>0</sub> n<sub>0</sub> z</sup> and dropping ∂²/∂z² turns a 3D elliptic waveguide PDE into a 2D initial-value march.
 
-*Makes the theorem clean to state or prove.* Rank \#8817. MSC 78M20 (Finite difference methods applied to problems in optics and electromagnetic theory), 78A50. arXiv physics.optics, physics.comp-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#10441. MSC 78M20 (Finite difference methods applied to problems in optics and electromagnetic theory), 78A50. arXiv physics.optics, physics.comp-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The beam propagation method (BPM) extracts a reference axial carrier e<sup>ik₀n₀z</sup> from a guided optical field and replaces the second-order Helmholtz operator with a first-order paraxial (or Padé wide-angle) one-way equation in the propagation coordinate z.
 
@@ -1567,7 +1567,7 @@
 
 **Remember:** Evaluating spatial curls via FFT multiplication by ik while applying ε(x) on the grid removes grid dispersion.
 
-*Makes the theorem clean to state or prove.* Rank \#8890. MSC 78M22 (Spectral, collocation and related methods applied to problems in optics and electromagnetic theory), 65M70. arXiv math.NA, physics.comp-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#11670. MSC 78M22 (Spectral, collocation and related methods applied to problems in optics and electromagnetic theory), 65M70. arXiv math.NA, physics.comp-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A pseudospectral time-domain (PSTD) Maxwell solver stores fields on a spatial quadrature grid, evaluates spatial derivatives globally via fast Fourier transforms (multiplying by ik in wavenumber space), and multiplies spatially varying constitutive parameters pointwise on the grid.
 
@@ -1586,7 +1586,7 @@
 
 **Remember:** Taking leading singular vectors of field snapshots yields the L²-optimal low-rank Galerkin basis for EM sweeps.
 
-*True by definition.* Rank \#8967. MSC 78M34 (Model reduction in optics and electromagnetic theory), 65N30. arXiv math.NA, physics.comp-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#9799. MSC 78M34 (Model reduction in optics and electromagnetic theory), 65N30. arXiv math.NA, physics.comp-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Proper orthogonal decomposition (POD) forms a snapshot matrix of full-wave electromagnetic solutions sampled across time or design parameters and defines a reduced orthonormal basis from its leading r left singular vectors.
 
@@ -1605,7 +1605,7 @@
 
 **Remember:** Embedding every phase symmetrically in ε<sub>eff</sub> makes mean dipole polarization vanish and predicts percolation.
 
-*True by definition.* Rank \#9062. MSC 78M40 (Homogenization in optics and electromagnetic theory), 78A48, 74Q15. arXiv cond-mat.mtrl-sci, physics.optics. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9513. MSC 78M40 (Homogenization in optics and electromagnetic theory), 78A48, 74Q15. arXiv cond-mat.mtrl-sci, physics.optics. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Bruggeman's effective medium approximation embeds spheres of every constituent phase symmetrically in the unknown effective background ε<sub>eff</sub> and defines ε<sub>eff</sub> by requiring the volume-weighted average induced dipole polarization ∑ f<sub>i</sub> (ε<sub>i</sub> − ε<sub>eff</sub>)/(ε<sub>i</sub> + 2ε<sub>eff</sub>) = 0.
 
@@ -1624,7 +1624,7 @@
 
 **Remember:** Solving the local 1D Maxwell Riemann problem at each face splits incoming and outgoing waves for upwind stability.
 
-*True by definition.* Rank \#9768. MSC 78M12 (Finite volume methods, finite integration techniques applied to problems in optics and electromagnetic theory), 65M08. arXiv math.NA, physics.comp-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#10861. MSC 78M12 (Finite volume methods, finite integration techniques applied to problems in optics and electromagnetic theory), 65M08. arXiv math.NA, physics.comp-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Godunov's scheme for hyperbolic time-domain Maxwell equations defines the numerical flux across each cell interface as the exact solution of the 1D Riemann jump problem normal to that face using the characteristic wave speeds ±c.
 
@@ -1643,7 +1643,7 @@
 
 **Remember:** Replacing ∂/∂t by −iω on a Yee grid turns dispersive harmonic scattering into one sparse linear solve Ax = b.
 
-*True by definition.* Rank \#9855. MSC 78M20 (Finite difference methods applied to problems in optics and electromagnetic theory), 65N06. arXiv physics.comp-ph, physics.optics. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#11637. MSC 78M20 (Finite difference methods applied to problems in optics and electromagnetic theory), 65N06. arXiv physics.comp-ph, physics.optics. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The finite-difference frequency-domain (FDFD) method discretizes the time-harmonic curl operators ∇ × E = iωμH and ∇ × H = −iωε(ω)E on a staggered Yee grid, assembling a single sparse linear system Ax = b at fixed frequency ω.
 
@@ -1662,7 +1662,7 @@
 
 **Remember:** Penalizing automatic-differentiation Maxwell PDE residuals in the training loss enforces field laws mesh-free.
 
-*Makes the theorem clean to state or prove.* Rank \#9934. MSC 78M32 (Neural and heuristic methods applied to problems in optics and electromagnetic theory), 68T07. arXiv physics.comp-ph, cs.LG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#8049. MSC 78M32 (Neural and heuristic methods applied to problems in optics and electromagnetic theory), 68T07. arXiv physics.comp-ph, cs.LG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A physics-informed neural network (PINN) parameterizes electromagnetic fields as a smooth neural network of spacetime coordinates and minimizes a composite loss summing squared Maxwell PDE residuals (computed via automatic differentiation) with boundary and sensor data terms.
 
@@ -1681,7 +1681,7 @@
 
 **Remember:** Testing surface-current integral equations against basis functions reduces 3D scattering to a 2D matrix.
 
-*True by definition.* Rank \#12401. MSC 78M05 (Method of moments applied to problems in optics and electromagnetic theory), 78M15. arXiv math.NA, physics.comp-ph. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#7922. MSC 78M05 (Method of moments applied to problems in optics and electromagnetic theory), 78M15. arXiv math.NA, physics.comp-ph. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The method of moments expands unknown surface currents on a scatterer in boundary basis functions and tests the resulting electromagnetic integral equation against weighting functions via an inner product.
 
@@ -1699,7 +1699,7 @@
 
 **Remember:** Expanding periodic grating fields in spatial harmonics turns each uniform layer into a matrix eigenproblem.
 
-*True by definition.* Rank \#13375. MSC 78M22 (Spectral, collocation and related methods applied to problems in optics and electromagnetic theory), 78A45. arXiv physics.optics, math.NA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#12997. MSC 78M22 (Spectral, collocation and related methods applied to problems in optics and electromagnetic theory), 78A45. arXiv physics.optics, math.NA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Rigorous coupled-wave analysis (the Fourier modal method) expands electromagnetic fields and periodic permittivity inside each z-invariant grating layer into truncated spatial Fourier harmonics.
 
@@ -1717,7 +1717,7 @@
 
 **Remember:** Replacing interior fields by the incident wave linearizes scattering so detector spectra sample Fourier arcs.
 
-*Makes the theorem clean to state or prove.* Rank \#13139. MSC 78A46 (Inverse problems (including inverse scattering) in optics and electromagnetic theory). arXiv physics.optics. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#13347. MSC 78A46 (Inverse problems (including inverse scattering) in optics and electromagnetic theory). arXiv physics.optics. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Born approximation replaces the unknown total field inside the object by the known incoming plane wave. The resulting scattered field, the Born field, depends linearly on the contrast, the object’s departure from the background.
 
@@ -1735,7 +1735,7 @@
 
 **Remember:** Mapping sphere tangential E to outgoing tangential H truncates exterior Maxwell scattering exactly.
 
-*True by definition.* Rank \#13283. MSC 78A45 (Diffraction, scattering), 78M10. arXiv math.NA. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#13338. MSC 78A45 (Diffraction, scattering), 78M10. arXiv math.NA. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The transparent boundary map acts on tangential electric fields on a sphere. Given such a field, take the outgoing Maxwell field outside the sphere with that tangential electric trace, at the given frequency. The map returns the tangential magnetic trace of this outgoing field.
 
@@ -1753,7 +1753,7 @@
 
 **Remember:** A grid cup product obeying the Leibniz rule turns discrete Maxwell equations into exact energy balance.
 
-*True by definition.* Rank \#13528. MSC 78M20 (Finite difference methods applied to problems in optics and electromagnetic theory). arXiv physics.class-ph. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#13479. MSC 78M20 (Finite difference methods applied to problems in optics and electromagnetic theory). arXiv physics.class-ph. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A cochain assigns a number to each vertex, edge, face or cell of an oriented cubical grid. The discrete cup product ∪ multiplies cochains so that the grid derivative d obeys a product rule, d(a ∪ b) = da ∪ b ± a ∪ db (our own). Its exact formula, built from endpoint values on each edge and tensor products on cubes, is omitted here.
 

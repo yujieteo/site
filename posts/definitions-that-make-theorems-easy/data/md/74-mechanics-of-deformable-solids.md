@@ -2,7 +2,7 @@
 
 **Remember:** Cauchy’s stress tensor σ maps every surface normal n linearly to traction t(n) = σn via tetrahedron balance.
 
-*True by definition.* Rank \#681. MSC 74A10 (Stress), 76A02. arXiv physics.class-ph, physics.flu-dyn. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#623. MSC 74A10 (Stress), 76A02. arXiv physics.class-ph, physics.flu-dyn. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Cauchy stress tensor σ at a point is the unique linear map taking each unit surface normal n to the force per unit area, or traction t(n), acting across a plane with normal n.
 
@@ -21,7 +21,7 @@
 
 **Remember:** Equating internal stress work ∫ σ:ε(v) to external load work for all virtual v unifies PDE and traction BCs.
 
-*True by definition.* Rank \#1008. MSC 74A10 (Stress), 74G65. arXiv physics.class-ph, math.AP. Level 1: early undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#664. MSC 74A10 (Stress), 74G65. arXiv physics.class-ph, math.AP. Level 1: early undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A virtual displacement v is an arbitrary kinematically admissible displacement field vanishing on fixed supports. A stress field σ satisfies the principle of virtual work if ∫\_Ω σ : ε(v) dV equals the external work of body forces and surface tractions through v for every admissible v.
 
@@ -39,7 +39,7 @@
 
 **Remember:** Applying divergence theorem to traction σn converts integral momentum balance into universal PDE ρ Dv/Dt = div σ + b.
 
-*True by definition.* Rank \#1219. MSC 74A10 (Stress), 74H05. arXiv physics.class-ph, math.AP. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#1492. MSC 74A10 (Stress), 74H05. arXiv physics.class-ph, math.AP. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Cauchy momentum equation ρ Dv/Dt = div σ + b expresses local linear momentum balance for any continuum with mass density ρ, spatial velocity v, Cauchy stress σ, and body force density b.
 
@@ -57,7 +57,7 @@
 
 **Remember:** Splitting ∇u = ε + ω into symmetric strain and skew spin drops infinitesimal rigid rotation from linear energy.
 
-*True by definition.* Rank \#4807. MSC 74A05 (Kinematics of deformation), 74B05. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#3448. MSC 74A05 (Kinematics of deformation), 74B05. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In infinitesimal strain theory, the displacement gradient splits uniquely into symmetric strain ε = ½(∇u + ∇uᵀ) and skew-symmetric infinitesimal rotation ω = ½(∇u − ∇uᵀ).
 
@@ -75,7 +75,7 @@
 
 **Remember:** Plotting plane normal stress vs shear at doubled angle 2θ traces a circle giving principal stresses and max shear.
 
-*Makes the theorem clean to state or prove.* Rank \#6583. MSC 74A10 (Stress). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#4426. MSC 74A10 (Stress). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Mohr’s circle plots the normal traction σ<sub>n</sub> and shear traction τ<sub>n</sub> on every plane rotated by angle θ as the circle (σ<sub>n</sub> − σ<sub>m</sub>)² + τ<sub>n</sub>² = R² centered at σ<sub>m</sub> = ½(σ₁ + σ₂) with radius R = ½\|σ₁ − σ₂\|.
 
@@ -93,7 +93,7 @@
 
 **Remember:** Splitting isotropic strain into trace and deviatoric parts requires K &gt; 0 and μ &gt; 0, forcing −1 &lt; ν &lt; ½.
 
-*True by definition.* Rank \#1443. MSC 74B05 (Classical linear elasticity). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#1160. MSC 74B05 (Classical linear elasticity). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** In a homogeneous isotropic linear elastic solid, Hooke’s law σ = 2με + λ(tr ε)I splits orthogonally into volumetric and shear responses with bulk modulus K = λ + ⅔μ and shear modulus μ, where Poisson’s ratio ν = λ / (2(λ + μ)) measures transverse contraction per axial stretch.
 
@@ -111,7 +111,7 @@
 
 **Remember:** Pairing a Maxwell arm in parallel with an equilibrium spring is the minimal linear solid showing both creep and relaxation.
 
-*True by definition.* Rank \#9287. MSC 74D05 (Linear constitutive equations for materials with memory). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#7245. MSC 74D05 (Linear constitutive equations for materials with memory). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The standard linear solid (Zener model) places a Maxwell spring–dashpot arm in parallel with a second elastic spring, obeying σ + τ\_σ σ̇ = E<sub>∞</sub>(ε + τ\_ε ε̇) with retardation time τ\_ε &gt; relaxation time τ\_σ.
 
@@ -129,7 +129,7 @@
 
 **Remember:** Maxwell puts a spring and damper in series at shared stress, yielding exponential relaxation and steady creep.
 
-*True by definition.* Rank \#12837. MSC 74D05 (Linear constitutive equations for materials with memory). arXiv physics.class-ph, cond-mat.soft. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#8175. MSC 74D05 (Linear constitutive equations for materials with memory). arXiv physics.class-ph, cond-mat.soft. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Maxwell viscoelastic model connects a linear elastic spring of modulus E and a viscous damper of viscosity η in series, so both carry the same stress σ while total strain rate sums their rates: ε̇ = σ̇/E + σ/η.
 
@@ -147,7 +147,7 @@
 
 **Remember:** Bonding two layers of different α₁ ≠ α₂ forces uniform thermal curvature κ ∝ (α₂ − α₁) ΔT / h in Timoshenko’s beam formula.
 
-*True by definition.* Rank \#11175. MSC 74E05 (Inhomogeneity in solid mechanics), 74F05. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#5629. MSC 74E05 (Inhomogeneity in solid mechanics), 74F05. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A bimetallic strip bonds two elastic layers with distinct thermal expansion coefficients α₁ ≠ α₂ so that displacement continuity across the interface constrains their differential thermal growth.
 
@@ -165,7 +165,7 @@
 
 **Remember:** Total potential energy Π(u) = ½a(u,u) − ℓ(u) is strictly convex, making elastic equilibrium its unique minimizer.
 
-*True by definition.* Rank \#1023. MSC 74G65 (Energy minimization in equilibrium problems in solid mechanics), 74G30. arXiv physics.class-ph, math.AP. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#2013. MSC 74G65 (Energy minimization in equilibrium problems in solid mechanics), 74G30. arXiv physics.class-ph, math.AP. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Total potential energy Π(u) = ½a(u, u) − ℓ(u) subtracts the external dead-load work ℓ(u) from the quadratic elastic strain energy ½a(u, u) over kinematically admissible displacements u.
 
@@ -183,7 +183,7 @@
 
 **Remember:** Zero net axial force fixes the neutral axis at the centroid, splitting pure bending into tension and compression.
 
-*True by definition.* Rank \#10335. MSC 74G55 (Qualitative behavior of solutions of equilibrium problems in solid mechanics), 74K10. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#5710. MSC 74G55 (Qualitative behavior of solutions of equilibrium problems in solid mechanics), 74K10. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The neutral axis of a bent beam cross section is the locus of points where longitudinal normal strain and stress vanish identically.
 
@@ -201,7 +201,7 @@
 
 **Remember:** Characteristic coordinates ξ = x − ct, η = x + ct factor u<sub>tt</sub> − c²u<sub>xx</sub> = 0 into two counter-traveling waves.
 
-*True by definition.* Rank \#1724. MSC 74H05 (Explicit solutions of dynamical problems in solid mechanics), 74J05. arXiv physics.class-ph, math.AP. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1212. MSC 74H05 (Explicit solutions of dynamical problems in solid mechanics), 74J05. arXiv physics.class-ph, math.AP. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** d’Alembert’s formula writes the general solution of the 1D elastic rod or string wave equation u<sub>tt</sub> − c² u<sub>xx</sub> = 0 with initial displacement g(x) and velocity h(x) as ½\[g(x − ct) + g(x + ct)\] + (1/(2c)) ∫<sub>x−ct</sub><sup>x+ct</sup> h(s) ds.
 
@@ -219,7 +219,7 @@
 
 **Remember:** Defining Z = ρc sets stress proportional to velocity, giving normal reflection R = (Z₂ − Z₁)/(Z₂ + Z₁).
 
-*True by definition.* Rank \#3461. MSC 74J05 (Linear waves in solid mechanics), 74J20, 74M20. arXiv physics.class-ph, physics.flu-dyn. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1981. MSC 74J05 (Linear waves in solid mechanics), 74J20, 74M20. arXiv physics.class-ph, physics.flu-dyn. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The specific acoustic impedance Z = ρc of a homogeneous elastic medium is the ratio of wave stress magnitude to particle velocity amplitude in a progressive plane wave.
 
@@ -237,7 +237,7 @@
 
 **Remember:** Stability K &gt; 0 gives c<sub>P</sub>²/c<sub>S</sub>² = (K + 4μ/3)/μ &gt; 4/3, forcing longitudinal P-waves to arrive first always.
 
-*True by definition.* Rank \#4835. MSC 74J10 (Bulk waves in solid mechanics), 74B05. arXiv physics.geo-ph, physics.class-ph. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#2669. MSC 74J10 (Bulk waves in solid mechanics), 74B05. arXiv physics.geo-ph, physics.class-ph. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A longitudinal P-wave (compressional body wave) in an isotropic elastic solid propagates irrotationally with wave speed c<sub>P</sub> = √((λ + 2μ)/ρ) = √((K + 4μ/3)/ρ), whereas shear S-waves travel at c<sub>S</sub> = √(μ/ρ).
 
@@ -255,7 +255,7 @@
 
 **Remember:** Integrating y² dA over a cross section yields I, collapsing 3D beam bending directly into M = EI w″.
 
-*True by definition.* Rank \#5684. MSC 74K10 (Rods (beams, columns, shafts, arches, rings, etc.)). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#3180. MSC 74K10 (Rods (beams, columns, shafts, arches, rings, etc.)). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The second moment of area I = ∫<sub>A</sub> y² dA integrates squared distance from the neutral bending axis across a beam’s cross section A, giving flexural rigidity EI in Euler–Bernoulli beam theory.
 
@@ -273,7 +273,7 @@
 
 **Remember:** Idealizing truss junctions as frictionless pins removes end moments, leaving pure axial tension or compression.
 
-*True by definition.* Rank \#8334. MSC 74K30 (Junctions), 74K10. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#3699. MSC 74K30 (Junctions), 74K10. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** An ideal truss is a triangulated assembly of straight bars connected solely at frictionless pin joints (revolutes) with external loads applied exclusively at the nodes.
 
@@ -291,7 +291,7 @@
 
 **Remember:** Zero bending stiffness gives wave speed √(T/μ), fixing taut-string frequencies at n/(2L) √(T/μ).
 
-*True by definition.* Rank \#8363. MSC 74K05 (Strings), 74H45. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#6171. MSC 74K05 (Strings), 74H45. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Mersenne’s laws state the dependence of a taut flexible string’s fundamental vibration frequency f₁ = (1/(2L))√(T/μ) on its vibrating length L, tension T, and linear mass density μ.
 
@@ -309,7 +309,7 @@
 
 **Remember:** Normal pressure T dθ feeds friction μT dθ around a cylinder, giving exponential holding gain T = T₀ e<sup>μθ</sup>.
 
-*True by definition.* Rank \#9313. MSC 74K05 (Strings), 74M10. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#6426. MSC 74K05 (Strings), 74M10. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The capstan equation models a flexible inextensible rope of zero bending stiffness wrapped through total contact angle θ around a rough cylinder with friction coefficient μ.
 
@@ -327,7 +327,7 @@
 
 **Remember:** Comparing unknown bar forces and reactions against joint equilibrium separates determinate frames from redundant.
 
-*True by definition.* Rank \#10352. MSC 74K30 (Junctions), 74G22. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#4410. MSC 74K30 (Junctions), 74G22. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A structure is statically determinate if global and junction equilibrium equations alone uniquely determine all internal forces and support reactions, and statically indeterminate of degree r when r redundant constraints exceed equilibrium counts.
 
@@ -345,7 +345,7 @@
 
 **Remember:** Neglecting wall bending turns thin pressure vessels statically determinate, fixing hoop stress at pR/t (2× axial).
 
-*True by definition.* Rank \#10371. MSC 74K25 (Shells), 74G05. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#4658. MSC 74K25 (Shells), 74G05. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Thin-walled membrane shell theory models a pressure vessel of radius R and thickness t ≪ R as carrying only uniform in-plane tensile stresses with zero bending moments.
 
@@ -363,7 +363,7 @@
 
 **Remember:** An ideal string carries only tangential tension T(s), forcing any uniform hanging cable into a cosh catenary.
 
-*True by definition.* Rank \#13286. MSC 74K05 (Strings). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#7379. MSC 74K05 (Strings). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** An ideal flexible string is a one-dimensional inextensible curve with zero bending and shear rigidity, so its internal force at every arc-length s is a purely tangential tension vector T(s)t(s).
 
@@ -381,7 +381,7 @@
 
 **Remember:** Linear failure envelope \|τ\| = c + σ<sub>n</sub> tan φ makes Mohr’s circle tangent at the exact failure angle π/4 + φ/2.
 
-*True by definition.* Rank \#12529. MSC 74L10 (Soil and rock mechanics), 74C05, 86A60. arXiv physics.geo-ph, physics.class-ph. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5522. MSC 74L10 (Soil and rock mechanics), 74C05, 86A60. arXiv physics.geo-ph, physics.class-ph. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Mohr–Coulomb failure criterion states that a granular solid, rock, or soil fails on a plane when shear stress magnitude \|τ\| reaches cohesion c plus compressive normal stress σ<sub>n</sub> times tan φ, where φ is the internal friction angle.
 
@@ -399,7 +399,7 @@
 
 **Remember:** Zero surface shear sets one principal stress vertical, classifying faults as normal, reverse, or strike-slip.
 
-*True by definition.* Rank \#12543. MSC 74L05 (Geophysical solid mechanics), 74L10. arXiv physics.geo-ph, physics.class-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8791. MSC 74L05 (Geophysical solid mechanics), 74L10. arXiv physics.geo-ph, physics.class-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Anderson's stress regime assumes that near the traction-free Earth surface, the vertical direction is a principal axis of the Cauchy stress tensor, leaving three ordered configurations according to whether the vertical stress is the largest, intermediate, or smallest principal compression.
 
@@ -417,7 +417,7 @@
 
 **Remember:** Defining e = \|v<sub>sep</sub>\| / \|v<sub>app</sub>\| closes rigid impacts and ensures kinetic energy loss (1 − e²) ≥ 0 on \[0, 1\].
 
-*True by definition.* Rank \#9342. MSC 74M20 (Impact in solid mechanics), 70E55, 70F35. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#4404. MSC 74M20 (Impact in solid mechanics), 70E55, 70F35. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Newton's coefficient of restitution e ∈ \[0, 1\] is the ratio of post-impact relative normal separation speed to pre-impact relative normal approach speed of two colliding bodies along the contact normal.
 
@@ -435,7 +435,7 @@
 
 **Remember:** Tuning an auxiliary oscillator to the host natural frequency creates an antiresonance zero capping peak motion.
 
-*Makes the theorem clean to state or prove.* Rank \#12280. MSC 74M05 (Control, switches and devices (\`\`smart materials'') in solid mechanics), 74H45. arXiv physics.class-ph, math.OC. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#6661. MSC 74M05 (Control, switches and devices (\`\`smart materials'') in solid mechanics), 74H45. arXiv physics.class-ph, math.OC. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A tuned mass damper attaches a secondary mass m<sub>2</sub>, spring k<sub>2</sub>, and damper c<sub>2</sub> to a primary structure (m<sub>1</sub>, k<sub>1</sub>) with natural frequency ratio √(k<sub>2</sub>/m<sub>2</sub>) tuned near the primary resonant frequency √(k<sub>1</sub>/m<sub>1</sub>).
 
@@ -453,7 +453,7 @@
 
 **Remember:** Bounding tangential traction by \|σ<sub>T</sub>\| ≤ μ\|σ<sub>N</sub>\| defines a convex friction cone separating stick from sliding.
 
-*True by definition.* Rank \#12555. MSC 74M10 (Friction in solid mechanics), 74A55. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5416. MSC 74M10 (Friction in solid mechanics), 74A55. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Coulomb’s dry friction law restricts tangential contact traction σ<sub>T</sub> to the friction cone \|σ<sub>T</sub>\| ≤ μ\|σ<sub>N</sub>\|, where σ<sub>N</sub> ≤ 0 is compressive normal traction and μ ≥ 0 is the friction coefficient; slip occurs only on the cone boundary opposite to relative sliding velocity.
 
@@ -471,7 +471,7 @@
 
 **Remember:** Defining crystals as integer spans of primitive vectors classifies all 3D periodic lattices into 14 Bravais types.
 
-*True by definition.* Rank \#2957. MSC 74N05 (Crystals in solids), 74E15. arXiv cond-mat.mtrl-sci, math.MG. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#438. MSC 74N05 (Crystals in solids), 74E15. arXiv cond-mat.mtrl-sci, math.MG. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Bravais lattice in ℝ³ is the discrete set of points R = n<sub>1</sub> a<sub>1</sub> + n<sub>2</sub> a<sub>2</sub> + n<sub>3</sub> a<sub>3</sub> generated by all integer combinations of three linearly independent primitive translation vectors a<sub>1</sub>, a<sub>2</sub>, a<sub>3</sub>.
 
@@ -489,7 +489,7 @@
 
 **Remember:** Ratioing peak local stress to nominal stress defines K<sub>t</sub>, reducing notch design to minimizing peak hoop stress.
 
-*True by definition.* Rank \#12291. MSC 74P10 (Optimization of other properties in solid mechanics), 74G05. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#7045. MSC 74P10 (Optimization of other properties in solid mechanics), 74G05. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The theoretical stress concentration factor K<sub>t</sub> = σ<sub>max</sub> / σ<sub>nom</sub> is the dimensionless ratio of the maximum local elastic stress at a geometric discontinuity (hole, notch, or fillet) to the nominal reference far-field stress.
 
@@ -507,7 +507,7 @@
 
 **Remember:** Energy release rate G = −∂Π/∂A balances elastic unloading against surface energy G<sub>c</sub>, giving σ<sub>c</sub> ∝ 1/√a.
 
-*True by definition.* Rank \#2479. MSC 74R10 (Brittle fracture). arXiv physics.class-ph, cond-mat.mtrl-sci. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#2921. MSC 74R10 (Brittle fracture). arXiv physics.class-ph, cond-mat.mtrl-sci. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Griffith’s energy release rate G = −∂Π/∂A is the rate of decrease of total potential energy Π per unit new crack surface area A. Brittle fracture propagates when G reaches the material’s critical fracture energy G<sub>c</sub> = 2γ.
 
@@ -525,7 +525,7 @@
 
 **Remember:** Green–Lagrange strain E = ½(FᵀF − I) squares out rotations so rigid motions vanish identically.
 
-*True by definition.* Rank \#2162. MSC 74A05 (Kinematics of deformation). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#1848. MSC 74A05 (Kinematics of deformation). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Green–Lagrange strain is E = ½(FᵀF − I), where F is the derivative of the deformation map. It measures half the change in squared length: a small material vector dX has squared length dX · (FᵀF)dX after deformation.
 
@@ -543,7 +543,7 @@
 
 **Remember:** Characteristic coefficients (I₁, I₂, I₃) of σ are rotation-invariant, reducing every isotropic stress law to 3 scalars.
 
-*True by definition.* Rank \#2192. MSC 74A10 (Stress), 74A20. arXiv physics.class-ph, math.AP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1718. MSC 74A10 (Stress), 74A20. arXiv physics.class-ph, math.AP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The principal invariants (I₁, I₂, I₃) of a 3×3 symmetric tensor A are the elementary symmetric polynomials of its eigenvalues—namely tr A, ½((tr A)² − tr A²), and det A—appearing as coefficients of det(A − λI).
 
@@ -561,7 +561,7 @@
 
 **Remember:** Helmholtz free energy ψ = e − Tη makes the Clausius–Duhem inequality force P = ρ₀ ∂ψ/∂F and η = −∂ψ/∂T.
 
-*True by definition.* Rank \#3670. MSC 74A15 (Thermodynamics in solid mechanics), 74A20, 80A17. arXiv physics.class-ph, math-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#2994. MSC 74A15 (Thermodynamics in solid mechanics), 74A20, 80A17. arXiv physics.class-ph, math-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Helmholtz free energy density ψ = e − Tη Legendre-transforms internal energy e with respect to temperature T and entropy η. The Clausius–Duhem inequality requires internal dissipation P : Ḟ − ρ₀(ψ̇ + ηṪ) − (q·∇T)/T ≥ 0 in every admissible process.
 
@@ -579,7 +579,7 @@
 
 **Remember:** Defining polymer free energy from chain-conformation entropy −TS makes rubber shear modulus G = nk<sub>BT</sub> linear in temperature.
 
-*True by definition.* Rank \#5048. MSC 74A25 (Molecular, statistical, and kinetic theories in solid mechanics), 74B20. arXiv cond-mat.soft, physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#3856. MSC 74A25 (Molecular, statistical, and kinetic theories in solid mechanics), 74B20. arXiv cond-mat.soft, physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In statistical rubber elasticity, cross-linked polymer chains are modeled as freely jointed random walks whose internal energy is nearly stretch-independent, so Helmholtz free energy ψ = −T S(F) is purely entropic.
 
@@ -597,7 +597,7 @@
 
 **Remember:** Measuring critical mode-I K<sub>Ic</sub> under thick plane strain minimizes plastic yielding to yield a true material lower bound.
 
-*Rules out counterexamples.* Rank \#5876. MSC 74A45 (Theories of fracture and damage), 74R10. arXiv physics.class-ph, cond-mat.mtrl-sci. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#4334. MSC 74A45 (Theories of fracture and damage), 74R10. arXiv physics.class-ph, cond-mat.mtrl-sci. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Plane-strain fracture toughness K<sub>Ic</sub> is the critical opening-mode stress intensity factor at onset of rapid crack propagation in a specimen thick enough to enforce plane-strain constraint at the crack tip.
 
@@ -615,7 +615,7 @@
 
 **Remember:** Defining μ = ∂ψ/∂c makes open-solid diffusion equilibrium enforce uniform μ, coupling solute flow to hydrostatic stress.
 
-*True by definition.* Rank \#6770. MSC 74A65 (Reactive materials), 74F25. arXiv cond-mat.mtrl-sci, physics.chem-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#925. MSC 74A65 (Reactive materials), 74F25. arXiv cond-mat.mtrl-sci, physics.chem-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The chemical potential μ<sub>i</sub> = ∂ψ/∂c<sub>i</sub> of a mobile species i in a deformable solid is the partial derivative of free energy density with respect to its concentration c<sub>i</sub> at fixed deformation and temperature.
 
@@ -633,7 +633,7 @@
 
 **Remember:** Setting σ(x, t) = g(F(x, t)) drops path history and spatial nonlocality, separating Cauchy elasticity from hyperelasticity.
 
-*True by definition.* Rank \#9532. MSC 74A20 (Theory of constitutive functions in solid mechanics), 74B20. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#8323. MSC 74A20 (Theory of constitutive functions in solid mechanics), 74B20. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Cauchy-elastic (simple elastic) material defines the Cauchy stress at each material point as a function σ = g(F) solely of the current local deformation gradient F, independent of deformation history, strain rate, or higher spatial gradients.
 
@@ -651,7 +651,7 @@
 
 **Remember:** A friction drop dμ/dv &lt; 0 injects negative damping into an elastic slider, turning steady pulling into stick–slip cycles.
 
-*True by definition.* Rank \#11306. MSC 74A55 (Theories of friction (tribology)), 74M10. arXiv physics.class-ph, nlin.CD. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#6913. MSC 74A55 (Theories of friction (tribology)), 74M10. arXiv physics.class-ph, nlin.CD. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Velocity-weakening friction occurs when kinetic friction μ(v) decreases with sliding speed v (or drops sharply below static friction μ<sub>s</sub>), as in the boundary-to-mixed branch of the Stribeck curve.
 
@@ -669,7 +669,7 @@
 
 **Remember:** Setting real plastic asperity area A<sub>r</sub> = N/H makes adhesive wear volume V = K N L / H linear in normal load and distance.
 
-*True by definition.* Rank \#11707. MSC 74A55 (Theories of friction (tribology)), 74M10. arXiv physics.class-ph, cond-mat.mtrl-sci. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#8282. MSC 74A55 (Theories of friction (tribology)), 74M10. arXiv physics.class-ph, cond-mat.mtrl-sci. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Archard’s wear equation models dry sliding wear volume as V = K N L / H, proportional to normal load N and sliding distance L and inversely proportional to softer-surface indentation hardness H, via a dimensionless wear probability K.
 
@@ -687,7 +687,7 @@
 
 **Remember:** Pairing stoichiometric progress ξ with affinity A = −∑ ν<sub>i</sub> μ<sub>i</sub> reduces reactive second-law dissipation to A ξ̇ ≥ 0.
 
-*Makes the theorem clean to state or prove.* Rank \#11721. MSC 74A65 (Reactive materials), 74F25. arXiv physics.chem-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#8115. MSC 74A65 (Reactive materials), 74F25. arXiv physics.chem-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** De Donder’s extent of reaction ξ parameterizes mole-number changes of all species in a solid-state chemical reaction via dn<sub>i</sub> = ν<sub>i</sub> dξ with stoichiometric coefficients ν<sub>i</sub>, paired with chemical affinity A = −∑<sub>i</sub> ν<sub>i</sub> μ<sub>i</sub>.
 
@@ -705,7 +705,7 @@
 
 **Remember:** Reference density ρ₀ = ρ det F multiplies density by volume ratio, turning mass conservation into ∂ₜρ₀ = 0.
 
-*True by definition.* Rank \#13106. MSC 74A05 (Kinematics of deformation). arXiv physics.class-ph, math.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#9900. MSC 74A05 (Kinematics of deformation). arXiv physics.class-ph, math.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Label each parcel by its initial position X, with current position x(t, X). The reference density is mass per unit reference volume: the current density times the volume ratio det Dx(t, X).
 
@@ -723,7 +723,7 @@
 
 **Remember:** Central bond forces act equal and opposite along each deformed bond line, canceling total torque automatically.
 
-*Rules out counterexamples.* Rank \#13507. MSC 74A70 (Peridynamics). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#9524. MSC 74A70 (Peridynamics). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In a bond model of a solid, pairs of material points form bonds, and each bond carries a force on each of its two ends. The bond forces are central if the two end forces are equal and opposite and act along the line joining the deformed ends.
 
@@ -741,7 +741,7 @@
 
 **Remember:** Hyperelastic stress P = ∂W/∂F derives from one energy potential W, so closed deformation cycles do zero work.
 
-*True by definition.* Rank \#2222. MSC 74B20 (Nonlinear elasticity). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#2401. MSC 74B20 (Nonlinear elasticity). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A nominal stress law P is hyperelastic if P(F) = ∂W/∂F for one single-valued stored energy density W, at every admissible deformation gradient F.
 
@@ -757,7 +757,7 @@
 
 **Remember:** Symmetric energy form a(u, v) makes equilibrium testing swap two loads directly, giving Betti reciprocity.
 
-*True by definition.* Rank \#3170. MSC 74B05 (Classical linear elasticity). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#3146. MSC 74B05 (Classical linear elasticity). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The energy form a of a linear elastic body is the symmetric bilinear form for which ½a(u,u) is the stored energy of displacement u. A displacement u is in equilibrium under load P if a(u,v) = P(v), the work of P through v, for every allowed test displacement v.
 
@@ -773,7 +773,7 @@
 
 **Remember:** Elastic stiffness is the Hessian of energy on 6D symmetric strains, leaving at most 21 independent constants.
 
-*True by definition.* Rank \#3699. MSC 74B05 (Classical linear elasticity). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3380. MSC 74B05 (Classical linear elasticity). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The elastic stiffness is the matrix of second derivatives, or Hessian, of the stored energy, taken on the six-dimensional space of symmetric strains.
 
@@ -791,7 +791,7 @@
 
 **Remember:** Constraining det F = 1 with W = ½μ(tr(FᵀF) − 3) adds Lagrange pressure −pI and yields exact finite-stretch laws.
 
-*True by definition.* Rank \#4390. MSC 74B20 (Nonlinear elasticity). arXiv physics.class-ph, cond-mat.soft. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5683. MSC 74B20 (Nonlinear elasticity). arXiv physics.class-ph, cond-mat.soft. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** An incompressible neo-Hookean solid obeys det F = 1 with stored energy W = ½μ(I₁ − 3) linear in the first Cauchy–Green invariant I₁ = tr(FᵀF), giving Cauchy stress σ = −pI + μB with indeterminate hydrostatic pressure p.
 
@@ -809,7 +809,7 @@
 
 **Remember:** Airy’s potential φ sets σₓ = φ<sub>yy</sub>, σᵧ = φ<sub>xx</sub>, σₓᵧ = −φ<sub>xy</sub>, satisfying 2D equilibrium identically.
 
-*True by definition.* Rank \#5903. MSC 74B05 (Classical linear elasticity), 74G05. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#7201. MSC 74B05 (Classical linear elasticity), 74G05. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Airy’s stress function φ gives planar stresses as second derivatives in crossed directions: σₓ = ∂²φ/∂y², σᵧ = ∂²φ/∂x², and shear σₓᵧ = −∂²φ/∂x∂y.
 
@@ -825,7 +825,7 @@
 
 **Remember:** Adding C₂(I₂ − 3) to neo-Hookean energy stays polyconvex while capturing normal stresses in finite shear and biaxial stretch.
 
-*True by definition.* Rank \#5930. MSC 74B20 (Nonlinear elasticity). arXiv physics.class-ph, cond-mat.soft. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#5687. MSC 74B20 (Nonlinear elasticity). arXiv physics.class-ph, cond-mat.soft. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** An incompressible Mooney–Rivlin solid has stored energy W = C₁(I₁ − 3) + C₂(I₂ − 3), a linear combination of the first two invariants of the Cauchy–Green tensor B = FFᵀ with C₁ &gt; 0 and C₂ ≥ 0.
 
@@ -844,7 +844,7 @@
 
 **Remember:** Integrating x ⊗ div σ₀ over a traction-free body proves every self-equilibrated residual stress has zero volume average.
 
-*True by definition.* Rank \#7590. MSC 74B10 (Linear elasticity with initial stresses), 74A10. arXiv physics.class-ph, cond-mat.mtrl-sci. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#4451. MSC 74B10 (Linear elasticity with initial stresses), 74A10. arXiv physics.class-ph, cond-mat.mtrl-sci. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A residual stress σ₀ is an initial internal stress field persisting in an unloaded solid with zero body force (div σ₀ = 0 in Ω) and zero boundary traction (σ₀ n = 0 on ∂Ω).
 
@@ -862,7 +862,7 @@
 
 **Remember:** Complementarity λ̇ ≥ 0, f(σ) ≤ 0, λ̇ f = 0 with ε̇<sup>p</sup> = λ̇ ∂f/∂σ switches elastic unloading and plastic flow uniquely.
 
-*True by definition.* Rank \#3722. MSC 74C05 (Small-strain, rate-independent theories of plasticity (including rigid-plastic and elasto-plastic materials)). arXiv physics.class-ph, math.OC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#4097. MSC 74C05 (Small-strain, rate-independent theories of plasticity (including rigid-plastic and elasto-plastic materials)). arXiv physics.class-ph, math.OC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Associated flow plasticity pairs the normality rule ε̇<sup>p</sup> = λ̇ ∂f/∂σ with the Karush–Kuhn–Tucker complementarity conditions λ̇ ≥ 0, f(σ) ≤ 0, and λ̇ f(σ) = 0 (plus consistency λ̇ ḟ = 0).
 
@@ -880,7 +880,7 @@
 
 **Remember:** Deviatoric stress removes ⅓(tr σ)I, making von Mises yield completely independent of hydrostatic pressure.
 
-*True by definition.* Rank \#6801. MSC 74C05 (Small-strain, rate-independent theories of plasticity (including rigid-plastic and elasto-plastic materials)). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#5140. MSC 74C05 (Small-strain, rate-independent theories of plasticity (including rigid-plastic and elasto-plastic materials)). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The deviatoric stress is the stress minus its mean normal stress, one third of the trace, times the identity. The von Mises criterion predicts the onset of permanent deformation when the sum of squares of the deviatoric entries reaches a material threshold.
 
@@ -896,7 +896,7 @@
 
 **Remember:** Writing √J₂ + B I₁ ≤ A defines a smooth convex yield cone whose gradient is unique everywhere away from the apex.
 
-*True by definition.* Rank \#6828. MSC 74C05 (Small-strain, rate-independent theories of plasticity (including rigid-plastic and elasto-plastic materials)), 74E20. arXiv physics.class-ph, physics.geo-ph. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#5639. MSC 74C05 (Small-strain, rate-independent theories of plasticity (including rigid-plastic and elasto-plastic materials)), 74E20. arXiv physics.class-ph, physics.geo-ph. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The Drucker–Prager yield criterion bounds √J₂ − B I₁ ≤ A, coupling the second deviatoric stress invariant J₂ linearly to the hydrostatic trace I₁ = tr σ to model cohesive-frictional soils, rock, and concrete.
 
@@ -914,7 +914,7 @@
 
 **Remember:** Translating the yield surface by a backstress tensor α lowers reverse yield stress, explaining the Bauschinger effect.
 
-*True by definition.* Rank \#7613. MSC 74C05 (Small-strain, rate-independent theories of plasticity (including rigid-plastic and elasto-plastic materials)). arXiv cond-mat.mtrl-sci, physics.class-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#4863. MSC 74C05 (Small-strain, rate-independent theories of plasticity (including rigid-plastic and elasto-plastic materials)). arXiv cond-mat.mtrl-sci, physics.class-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Kinematic hardening introduces an internal backstress tensor α representing directional microstress from dislocation pile-ups, replacing σ by the shifted stress σ − α inside the yield criterion f(σ − α) ≤ 0.
 
@@ -932,7 +932,7 @@
 
 **Remember:** Setting steady creep rate ε̇<sup>c</sup> = A σ<sub>eq</sub><sup>(n−1)</sup> dev σ matches nonlinear elasticity with velocity replacing displacement.
 
-*True by definition.* Rank \#9559. MSC 74C10 (Small-strain, rate-dependent theories of plasticity (including theories of viscoplasticity)). arXiv cond-mat.mtrl-sci, physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4346. MSC 74C10 (Small-strain, rate-dependent theories of plasticity (including theories of viscoplasticity)). arXiv cond-mat.mtrl-sci, physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Norton–Bailey power-law creep relates steady-state secondary creep strain rate ε̇<sup>c</sup> to deviatoric stress by ε̇<sup>c</sup> = (3/2) A σ<sub>eq</sub><sup>(n−1)</sup> dev σ, deriving from a convex creep dissipation potential Ω(σ) = A σ<sub>eq</sub><sup>(n+1)</sup> / (n + 1).
 
@@ -950,7 +950,7 @@
 
 **Remember:** Drucker’s postulate requires nonnegative plastic work per stress cycle, forcing convex yield and normality.
 
-*True by definition.* Rank \#11328. MSC 74C05 (Small-strain, rate-independent theories of plasticity (including rigid-plastic and elasto-plastic materials)). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#10907. MSC 74C05 (Small-strain, rate-independent theories of plasticity (including rigid-plastic and elasto-plastic materials)). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A rate-independent elastoplastic material satisfies Drucker’s stability postulate if an external agency applying and removing any closed stress cycle starting from an elastic state σ\* performs nonnegative net work: ∮ (σ − σ\*) : dε ≥ 0.
 
@@ -968,7 +968,7 @@
 
 **Remember:** Statically safe stresses bound plastic collapse from below while kinematic mechanisms bound it from above.
 
-*True by definition.* Rank \#11744. MSC 74C05 (Small-strain, rate-independent theories of plasticity (including rigid-plastic and elasto-plastic materials)), 74G45. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#9807. MSC 74C05 (Small-strain, rate-independent theories of plasticity (including rigid-plastic and elasto-plastic materials)), 74G45. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For proportional load λP on a rigid-perfectly plastic structure, a load factor λ<sub>s</sub> is statically admissible if some equilibrium stress stays inside the yield surface, and λ<sub>k</sub> is kinematically admissible if external work matches internal plastic dissipation on a collapse velocity field.
 
@@ -986,7 +986,7 @@
 
 **Remember:** Laplace-transforming Boltzmann convolution into s G̃(s) ε̃(s) converts any static elastic solution into a viscoelastic one.
 
-*Makes the theorem clean to state or prove.* Rank \#3744. MSC 74D05 (Linear constitutive equations for materials with memory), 74B05. arXiv physics.class-ph, math.AP. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#2448. MSC 74D05 (Linear constitutive equations for materials with memory), 74B05. arXiv physics.class-ph, math.AP. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The elastic–viscoelastic correspondence principle replaces each constant elastic modulus in a quasistatic linear boundary value problem by the Carson transform s G̃(s) of the corresponding viscoelastic relaxation modulus in Laplace space.
 
@@ -1005,7 +1005,7 @@
 
 **Remember:** Rescaling time by a<sub>T</sub>(T) in thermorheologically simple polymers collapses decades of moduli onto one master curve.
 
-*True by definition.* Rank \#6861. MSC 74D05 (Linear constitutive equations for materials with memory), 74F05. arXiv cond-mat.soft, physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#5429. MSC 74D05 (Linear constitutive equations for materials with memory), 74F05. arXiv cond-mat.soft, physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A thermorheologically simple viscoelastic solid satisfies G(t, T) = G(t / a<sub>T</sub>(T), T<sub>r</sub>), where the temperature shift factor a<sub>T</sub>(T) rescales all molecular relaxation times uniformly—commonly via the Williams–Landel–Ferry (WLF) law.
 
@@ -1023,7 +1023,7 @@
 
 **Remember:** Expanding G(t) = G<sub>∞</sub> + ∑ G<sub>k</sub> e^(−t/τ<sub>k</sub>) replaces full-history memory convolutions with local internal-variable ODEs.
 
-*Makes the theorem clean to state or prove.* Rank \#7644. MSC 74D05 (Linear constitutive equations for materials with memory). arXiv physics.class-ph, math.NA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#7435. MSC 74D05 (Linear constitutive equations for materials with memory). arXiv physics.class-ph, math.NA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The generalized Maxwell (Maxwell–Wiechert) model places N Maxwell elements and an equilibrium spring in parallel, giving a Prony-series relaxation modulus G(t) = G<sub>∞</sub> + ∑<sub>k=1</sub><sup>N</sup> G<sub>k</sub> exp(−t/τ<sub>k</sub>).
 
@@ -1041,7 +1041,7 @@
 
 **Remember:** Compressing all past strain history into one scalar W<sub>max</sub> = max<sub>τ≤t</sub> W(τ) models nonlinear Mullins rubber softening.
 
-*True by definition.* Rank \#7678. MSC 74D10 (Nonlinear constitutive equations for materials with memory), 74B20. arXiv cond-mat.soft, physics.class-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#6174. MSC 74D10 (Nonlinear constitutive equations for materials with memory), 74B20. arXiv cond-mat.soft, physics.class-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Pseudo-elastic Mullins models summarize a rubber’s entire loading history by a single internal memory scalar W<sub>max</sub>(t) = max<sub>s≤t</sub> W₀(F(s)), scaling stored energy to η(W₀, W<sub>max</sub>) W₀(F) with η = 1 on primary loading and η &lt; 1 on unloading.
 
@@ -1059,7 +1059,7 @@
 
 **Remember:** Complex dynamic modulus G\*(ω) = G′ + iG″ separates elastic storage from viscous loss in harmonic oscillations.
 
-*True by definition.* Rank \#12769. MSC 74D05 (Linear constitutive equations for materials with memory). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#9833. MSC 74D05 (Linear constitutive equations for materials with memory). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Under harmonic strain ε(t) = Re(ε₀ e<sup>iωt</sup>), the complex dynamic modulus G\*(ω) = G′(ω) + iG″(ω) is the complex ratio of stress to strain amplitude, pairing storage modulus G′ with loss modulus G″.
 
@@ -1077,7 +1077,7 @@
 
 **Remember:** Kelvin–Voigt pairs a spring and damper in parallel, blocking instantaneous strain jumps under stress steps.
 
-*Rules out counterexamples.* Rank \#12900. MSC 74D05 (Linear constitutive equations for materials with memory). arXiv cond-mat.mtrl-sci. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Rules out counterexamples.* Rank \#9349. MSC 74D05 (Linear constitutive equations for materials with memory). arXiv cond-mat.mtrl-sci. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Kelvin–Voigt model puts a spring and a viscous damper in parallel, so both share one strain, a relative change in length. The total stress is the spring stress, proportional to strain, plus the damper stress, proportional to strain rate.
 
@@ -1093,7 +1093,7 @@
 
 **Remember:** Linear viscoelastic stress convolves strain rate with a relaxation kernel G(t), superposing all past strain steps.
 
-*True by definition.* Rank \#13180. MSC 74D05 (Linear constitutive equations for materials with memory). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#10738. MSC 74D05 (Linear constitutive equations for materials with memory). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A linear viscoelastic material with fading memory defines current stress by the Boltzmann hereditary integral σ(t) = ∫<sub>−∞</sub><sup>t</sup> G(t − s) ε̇(s) ds, where G(t) is the stress-relaxation modulus from a unit step strain.
 
@@ -1112,7 +1112,7 @@
 
 **Remember:** Requiring crystal property tensors to be point-group invariant immediately kills odd-rank tensors under inversion.
 
-*True by definition.* Rank \#3769. MSC 74E15 (Crystalline structure), 74E10. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1875. MSC 74E15 (Crystalline structure), 74E10. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A crystallographic point group is one of the 32 finite orthogonal groups compatible with a 3D crystal lattice; Neumann’s principle requires every macroscopic material property tensor of a crystal to be invariant under every operation of its point group.
 
@@ -1130,7 +1130,7 @@
 
 **Remember:** Piling n ∝ d(τ − τ₀) dislocations against an impenetrable grain boundary magnifies tip stress, giving σ<sub>y</sub> = σ₀ + k d<sup>(−1/2)</sup>.
 
-*True by definition.* Rank \#5080. MSC 74E15 (Crystalline structure), 74E25. arXiv cond-mat.mtrl-sci. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#3903. MSC 74E15 (Crystalline structure), 74E25. arXiv cond-mat.mtrl-sci. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Grain-boundary strengthening models grain boundaries as barriers that block dislocation glide, causing a single-ended pile-up of n dislocations across a grain of diameter d under effective shear stress τ − τ₀.
 
@@ -1149,7 +1149,7 @@
 
 **Remember:** Traceless symmetric strains span 5 dimensions, so polycrystals need 5 independent slip systems to deform without cracks.
 
-*True by definition.* Rank \#5104. MSC 74E25 (Texture in solid mechanics), 74E15, 74C05. arXiv cond-mat.mtrl-sci. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#4032. MSC 74E25 (Texture in solid mechanics), 74E15, 74C05. arXiv cond-mat.mtrl-sci. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A crystallographic slip system pairs a close-packed slip plane normal m and slip direction s with s · m = 0, generating a traceless symmetric plastic strain increment sym(s ⊗ m) dγ.
 
@@ -1168,7 +1168,7 @@
 
 **Remember:** Integrating ply stiffness Q(z) with weights 1, z, z² yields the ABD matrix, where even Q(−z) = Q(z) forces B = 0.
 
-*True by definition.* Rank \#5130. MSC 74E30 (Composite and mixture properties), 74K20. arXiv physics.class-ph, cond-mat.mtrl-sci. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5679. MSC 74E30 (Composite and mixture properties), 74K20. arXiv physics.class-ph, cond-mat.mtrl-sci. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Classical laminate theory integrates rotated orthotropic ply stiffnesses Q(z) across thickness \[−h/2, h/2\] into three 3×3 matrices: extensional A = ∫ Q dz, coupling B = ∫ z Q dz, and bending D = ∫ z² Q dz.
 
@@ -1186,7 +1186,7 @@
 
 **Remember:** Defining K<sub>t</sub> = σ<sub>max</sub>/σ<sub>∞</sub> isolates geometric inhomogeneity, showing a circular hole triples tension regardless of size.
 
-*True by definition.* Rank \#5963. MSC 74E05 (Inhomogeneity in solid mechanics), 74B05. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#3972. MSC 74E05 (Inhomogeneity in solid mechanics), 74B05. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The stress concentration factor K<sub>t</sub> = σ<sub>max</sub> / σ<sub>∞</sub> measures the dimensionless ratio of peak local stress near a geometric or material inhomogeneity (hole, notch, or cavity) to the nominal far-field stress σ<sub>∞</sub>.
 
@@ -1204,7 +1204,7 @@
 
 **Remember:** Non-overlapping rigid grains in dense packing must ride up over neighbors under shear, adding dilation angle ψ to friction.
 
-*True by definition.* Rank \#5995. MSC 74E20 (Granularity), 74L10. arXiv cond-mat.soft, physics.geo-ph. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#4792. MSC 74E20 (Granularity), 74L10. arXiv cond-mat.soft, physics.geo-ph. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Reynolds dilatancy is the kinematic coupling tan ψ = −dε<sub>v</sub> / dγ between volumetric expansion −dε<sub>v</sub> and shear strain dγ forced when densely packed rigid grains override one another to slide.
 
@@ -1222,7 +1222,7 @@
 
 **Remember:** Balancing dislocation line tension T ≈ ½μb² against Peach–Koehler bowing force τb yields multiplication stress τ<sub>c</sub> ≈ μb/L.
 
-*True by definition.* Rank \#6892. MSC 74E15 (Crystalline structure), 74C05. arXiv cond-mat.mtrl-sci. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5963. MSC 74E15 (Crystalline structure), 74C05. arXiv cond-mat.mtrl-sci. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A Frank–Read source is a dislocation segment of length L pinned at both ends in a slip plane, carrying line tension T ≈ ½μb² against resolved shear stress τ applying outward Peach–Koehler force τb per unit length.
 
@@ -1240,7 +1240,7 @@
 
 **Remember:** Defining the critical state curve (q = M p′, v = Γ − λ ln p′) separates contractive loose soils from dilative dense ones.
 
-*True by definition.* Rank \#6922. MSC 74E20 (Granularity), 74L10. arXiv physics.geo-ph, cond-mat.soft. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5929. MSC 74E20 (Granularity), 74L10. arXiv physics.geo-ph, cond-mat.soft. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In critical state soil mechanics, the critical state is the unique locus in mean effective stress p′, deviatoric stress q, and specific volume v space where continuous shear deformation proceeds at constant stress and zero volume change.
 
@@ -1258,7 +1258,7 @@
 
 **Remember:** Balancing Flory–Huggins mixing entropy against affine cross-link elasticity yields the Flory–Rehner equilibrium swelling law.
 
-*True by definition.* Rank \#6952. MSC 74E40 (Chemical structure in solid mechanics), 74F25. arXiv cond-mat.soft, physics.chem-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#4225. MSC 74E40 (Chemical structure in solid mechanics), 74F25. arXiv cond-mat.soft, physics.chem-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In Flory–Rehner network theory, a chemically cross-linked polymer gel’s free energy splits additively into Flory–Huggins polymer–solvent mixing energy and affine rubber elastic energy proportional to cross-link density n.
 
@@ -1276,7 +1276,7 @@
 
 **Remember:** Bounding F<sub>i</sub> σ<sub>i</sub> + F<sub>ij</sub> σ<sub>i</sub> σ<sub>j</sub> ≤ 1 with positive-definite F<sub>ij</sub> guarantees a closed convex anisotropic failure envelope.
 
-*True by definition.* Rank \#7708. MSC 74E30 (Composite and mixture properties), 74E10. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#6893. MSC 74E30 (Composite and mixture properties), 74E10. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The Tsai–Wu failure criterion defines the safe stress domain of an anisotropic composite lamina by the quadratic tensor inequality F<sub>i</sub> σ<sub>i</sub> + F<sub>ij</sub> σ<sub>i</sub> σ<sub>j</sub> ≤ 1 in Voigt stress components σ<sub>i</sub>.
 
@@ -1294,7 +1294,7 @@
 
 **Remember:** Invariance under three orthogonal reflections kills all normal-shear stiffness terms, leaving 9 engineering constants.
 
-*True by definition.* Rank \#8566. MSC 74E10 (Anisotropy in solid mechanics), 74B05. arXiv physics.class-ph, cond-mat.mtrl-sci. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5699. MSC 74E10 (Anisotropy in solid mechanics), 74B05. arXiv physics.class-ph, cond-mat.mtrl-sci. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An orthotropic solid possesses reflection symmetry across three mutually orthogonal material planes, aligning its principal material axes with those planes.
 
@@ -1312,7 +1312,7 @@
 
 **Remember:** Crossing glass transition T<sub>g</sub> unfreezes polymer chain mobility, dropping amorphous shear modulus by three decades.
 
-*True by definition.* Rank \#8589. MSC 74E40 (Chemical structure in solid mechanics), 74D05. arXiv cond-mat.soft, cond-mat.mtrl-sci. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#4432. MSC 74E40 (Chemical structure in solid mechanics), 74D05. arXiv cond-mat.soft, cond-mat.mtrl-sci. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The glass transition temperature T<sub>g</sub> marks the kinetic threshold where thermal energy unlocks cooperative segmental motion in an amorphous polymer or glass, switching it from a rigid energy-elastic glass to a compliant entropy-elastic rubber.
 
@@ -1330,7 +1330,7 @@
 
 **Remember:** Packing symmetric 3×3 stress and strain into 6-vectors turns 81-entry stiffness C<sub>ijkl</sub> into one symmetric 6×6 matrix.
 
-*Makes the theorem clean to state or prove.* Rank \#9581. MSC 74E10 (Anisotropy in solid mechanics), 74B05. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#6823. MSC 74E10 (Anisotropy in solid mechanics), 74B05. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Voigt notation maps each symmetric 3×3 stress σ and engineering strain ε (with doubled off-diagonal shear entries 2ε<sub>ij</sub>) to a 6-component vector so Hooke’s law becomes σ<sub>I</sub> = C<sub>IJ</sub> ε<sub>J</sub> with a symmetric 6×6 matrix C.
 
@@ -1348,7 +1348,7 @@
 
 **Remember:** The Burgers vector b = ∮ du is lattice-quantized, so dislocation lines cannot end inside a crystal.
 
-*True by definition.* Rank \#10527. MSC 74E15 (Crystalline structure), 74A05. arXiv cond-mat.mtrl-sci. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6366. MSC 74E15 (Crystalline structure), 74A05. arXiv cond-mat.mtrl-sci. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Burgers vector b of a crystal dislocation is the closure failure ∮<sub>C</sub> du obtained by integrating elastic displacement around a closed loop C encircling the dislocation line in the good crystal.
 
@@ -1366,7 +1366,7 @@
 
 **Remember:** Replacing a sharp bimaterial jump with smooth modulus grading E(x) removes singular free-edge delamination stresses.
 
-*Rules out counterexamples.* Rank \#10552. MSC 74E05 (Inhomogeneity in solid mechanics), 74E30. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#7778. MSC 74E05 (Inhomogeneity in solid mechanics), 74E30. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A functionally graded material (FGM) varies its composition, elastic stiffness C(x), and thermal expansion α(x) continuously across space rather than jumping discontinuously across bonded layers.
 
@@ -1384,7 +1384,7 @@
 
 **Remember:** Defining Zener’s ratio A = 2 C₄₄/(C₁₁ − C₁₂) compares the two cubic shear moduli, reducing isotropy testing to A = 1.
 
-*True by definition.* Rank \#10582. MSC 74E10 (Anisotropy in solid mechanics), 74E15. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#10010. MSC 74E10 (Anisotropy in solid mechanics), 74E15. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a cubic crystal with three elastic constants (C₁₁, C₁₂, C₄₄), the Zener anisotropy ratio A = 2 C₄₄ / (C₁₁ − C₁₂) is the ratio of shear resistance along cube faces to shear resistance along (110) planes.
 
@@ -1402,7 +1402,7 @@
 
 **Remember:** Linear alloy lattice scaling a(x) = (1−x)a<sub>A</sub> + x a<sub>B</sub> sets atomic size misfit δ = (da/dx)/a that pins dislocations.
 
-*True by definition.* Rank \#10617. MSC 74E40 (Chemical structure in solid mechanics), 74E15. arXiv cond-mat.mtrl-sci. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#7427. MSC 74E40 (Chemical structure in solid mechanics), 74E15. arXiv cond-mat.mtrl-sci. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Vegard’s law approximates a substitutional solid solution’s lattice parameter linearly in solute fraction x as a(x) = (1 − x)a<sub>A</sub> + x a<sub>B</sub>, defining the elastic size-misfit strain δ = (1/a) da/dx.
 
@@ -1420,7 +1420,7 @@
 
 **Remember:** Requiring stiffness invariance under a material’s symmetry group cuts 21 constants to 9, 5, 3, or 2 directly.
 
-*True by definition.* Rank \#12115. MSC 74E10 (Anisotropy in solid mechanics), 74B05. arXiv physics.class-ph, cond-mat.mtrl-sci. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8004. MSC 74E10 (Anisotropy in solid mechanics), 74B05. arXiv physics.class-ph, cond-mat.mtrl-sci. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The material symmetry group G ⊂ O(3) of an elastic solid consists of all orthogonal transformations Q leaving the stored energy unchanged: W(FQ) = W(F) for all deformation gradients F.
 
@@ -1438,7 +1438,7 @@
 
 **Remember:** Projecting stress onto slip plane n and direction s gives τ = σ:(s ⊗ n), predicting single-crystal slip.
 
-*True by definition.* Rank \#13360. MSC 74E15 (Crystalline structure), 74C05. arXiv cond-mat.mtrl-sci. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#10039. MSC 74E15 (Crystalline structure), 74C05. arXiv cond-mat.mtrl-sci. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a crystal slip system with unit plane normal n and orthogonal slip direction s, the resolved shear stress is τ = σ : (s ⊗ n). Under uniaxial tension σ, this equals σ cos φ cos λ, defining the Schmid factor m = cos φ cos λ.
 
@@ -1456,7 +1456,7 @@
 
 **Remember:** Subtracting pore fluid pressure σ′ = σ + pI (compression positive: σ − pI) makes saturated soil obey dry-skeleton laws.
 
-*True by definition.* Rank \#2246. MSC 74F10 (Fluid-solid interactions (including aero- and hydro-elasticity, porosity, etc.)), 74L10, 76S05. arXiv physics.geo-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#2134. MSC 74F10 (Fluid-solid interactions (including aero- and hydro-elasticity, porosity, etc.)), 74L10, 76S05. arXiv physics.geo-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Terzaghi’s effective stress σ′ = σ + pI (with tensile stress positive and pore fluid pressure p &gt; 0) isolates the stress transmitted through solid grain contacts from isotropic fluid pressure p.
 
@@ -1474,7 +1474,7 @@
 
 **Remember:** Setting relative fluid-solid flux q = −(k/η)∇p converts mixture drag balance into a parabolic pore-pressure diffusion PDE.
 
-*True by definition.* Rank \#3795. MSC 74F20 (Mixture effects in solid mechanics), 74F10. arXiv physics.flu-dyn, physics.geo-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#999. MSC 74F20 (Mixture effects in solid mechanics), 74F10. arXiv physics.flu-dyn, physics.geo-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In a deformable fluid–solid mixture, Darcy’s law relates relative volumetric seepage flux q = φ(v<sub>f</sub> − v<sub>s</sub>) linearly to the pore-pressure gradient via q = −(k/η) ∇p, where k is intrinsic permeability and η is fluid viscosity.
 
@@ -1492,7 +1492,7 @@
 
 **Remember:** Adding non-symmetric flow stiffness −qA to K predicts static divergence at det(K − qA) = 0 and dynamic flutter.
 
-*True by definition.* Rank \#5155. MSC 74F10 (Fluid-solid interactions (including aero- and hydro-elasticity, porosity, etc.)), 74H55. arXiv physics.flu-dyn, physics.class-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#3437. MSC 74F10 (Fluid-solid interactions (including aero- and hydro-elasticity, porosity, etc.)), 74H55. arXiv physics.flu-dyn, physics.class-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** In linear aeroelasticity, aerodynamic lift and moment proportional to dynamic pressure q = ½ρ U² add a non-conservative stiffness matrix −qA to structural stiffness K in the wing equation M ẍ + (K − qA)x = 0.
 
@@ -1510,7 +1510,7 @@
 
 **Remember:** Defining γ = α<sub>V</sub> K<sub>T</sub> / (ρ c<sub>v</sub>) ties thermal expansion directly to pressure–energy ratio V(∂P/∂E)<sub>V</sub> via Maxwell relations.
 
-*True by definition.* Rank \#6022. MSC 74F05 (Thermal effects in solid mechanics), 74A15. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#5038. MSC 74F05 (Thermal effects in solid mechanics), 74A15. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The thermodynamic Grüneisen parameter γ = V (∂P/∂E)<sub>V</sub> = α<sub>V</sub> K<sub>T</sub> / (ρ c<sub>v</sub>) is a dimensionless coupling constant linking volumetric thermal expansion α<sub>V</sub>, isothermal bulk modulus K<sub>T</sub>, density ρ, and specific heat c<sub>v</sub>.
 
@@ -1528,7 +1528,7 @@
 
 **Remember:** Mixed partials of magnetoelastic Gibbs energy equate magnetic-field strain (Joule) to stress-induced magnetization (Villari).
 
-*True by definition.* Rank \#7742. MSC 74F15 (Electromagnetic effects in solid mechanics). arXiv cond-mat.mtrl-sci, physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#3933. MSC 74F15 (Electromagnetic effects in solid mechanics). arXiv cond-mat.mtrl-sci, physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A reversible magnetostrictive solid is described by a magnetoelastic Gibbs free energy g(σ, H) whose partial derivatives give strain ε = −∂g/∂σ and magnetization μ₀ M = −∂g/∂H.
 
@@ -1546,7 +1546,7 @@
 
 **Remember:** Defining osmotic pressure Π = −Δμ<sub>s</sub> / v<sub>s</sub> balances solvent chemical potential directly against elastic network stress.
 
-*True by definition.* Rank \#7771. MSC 74F20 (Mixture effects in solid mechanics), 74E40. arXiv cond-mat.soft, physics.chem-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#2215. MSC 74F20 (Mixture effects in solid mechanics), 74E40. arXiv cond-mat.soft, physics.chem-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Osmotic pressure Π = −(μ<sub>s</sub> − μ<sub>s</sub>⁰) / v<sub>s</sub> converts the chemical-potential drop of a mobile solvent (molar volume v<sub>s</sub>) in a polymer–solvent mixture into an equivalent mechanical pressure.
 
@@ -1564,7 +1564,7 @@
 
 **Remember:** Corrosive species lower crack-tip surface energy, creating a subcritical threshold K<sub>Iscc</sub> ≪ K<sub>Ic</sub> for sustained crack growth.
 
-*True by definition.* Rank \#9605. MSC 74F25 (Chemical and reactive effects in solid mechanics), 74R10. arXiv cond-mat.mtrl-sci, physics.chem-ph. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#5782. MSC 74F25 (Chemical and reactive effects in solid mechanics), 74R10. arXiv cond-mat.mtrl-sci, physics.chem-ph. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The stress corrosion cracking threshold K<sub>Iscc</sub> is the minimum mode-I stress intensity factor above which chemically assisted subcritical crack propagation occurs in a given solid–environment pair.
 
@@ -1582,7 +1582,7 @@
 
 **Remember:** Subtracting free thermal strain αΔT I from total strain shows unconstrained linear heating is stress-free.
 
-*True by definition.* Rank \#12781. MSC 74F05 (Thermal effects in solid mechanics), 74B05. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#8206. MSC 74F05 (Thermal effects in solid mechanics), 74B05. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Duhamel–Neumann thermoelastic law defines elastic strain as total strain minus free thermal expansion, ε<sub>el</sub> = ε − α ΔT I, and computes stress from ε<sub>el</sub> via Hooke’s law: σ = C : (ε − α ΔT I).
 
@@ -1600,7 +1600,7 @@
 
 **Remember:** Forcing the equilibrium residual orthogonal to every test basis function turns any weak PDE into a finite matrix.
 
-*Makes the theorem clean to state or prove.* Rank \#2274. MSC 74G10 (Analytic approximation of solutions (perturbation methods, asymptotic methods, series, etc.) of equilibrium problems in solid mechanics), 74G15. arXiv math.NA, math.AP. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#856. MSC 74G10 (Analytic approximation of solutions (perturbation methods, asymptotic methods, series, etc.) of equilibrium problems in solid mechanics), 74G15. arXiv math.NA, math.AP. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The Galerkin method seeks an approximate displacement u<sub>h</sub> in a finite-dimensional subspace V<sub>h</sub> such that the weak residual satisfies a(u<sub>h</sub>, v<sub>h</sub>) = ℓ(v<sub>h</sub>) for every test function v<sub>h</sub> in V<sub>h</sub>.
 
@@ -1618,7 +1618,7 @@
 
 **Remember:** Minimizing potential energy over a finite trial subspace yields symmetric matrices and upper energy bounds.
 
-*True by definition.* Rank \#3194. MSC 74G10 (Analytic approximation of solutions (perturbation methods, asymptotic methods, series, etc.) of equilibrium problems in solid mechanics), 74G65. arXiv math.NA, physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#3469. MSC 74G10 (Analytic approximation of solutions (perturbation methods, asymptotic methods, series, etc.) of equilibrium problems in solid mechanics), 74G65. arXiv math.NA, physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Rayleigh–Ritz method restricts the total potential energy functional Π(u) to a finite-dimensional subspace V<sub>N</sub> = span{φ<sub>1</sub>, …, φ<sub>N</sub>} of kinematically admissible displacement fields.
 
@@ -1636,7 +1636,7 @@
 
 **Remember:** Adding local element stiffness matrices by shared nodal indices automatically enforces global force balance.
 
-*True by definition.* Rank \#3823. MSC 74G15 (Numerical approximation of solutions of equilibrium problems in solid mechanics), 74S05. arXiv math.NA, physics.comp-ph. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#3272. MSC 74G15 (Numerical approximation of solutions of equilibrium problems in solid mechanics), 74S05. arXiv math.NA, physics.comp-ph. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The direct stiffness method models a structure as elements meeting at nodes, computes each element’s local stiffness matrix K<sub>e</sub> mapping nodal displacements to nodal forces, and sums them into a global stiffness matrix K.
 
@@ -1654,7 +1654,7 @@
 
 **Remember:** Complementary energy U\*(F) = max<sub>q</sub>(Fq − U(q)) is the Legendre dual whose force derivative returns displacement.
 
-*True by definition.* Rank \#4424. MSC 74G65 (Energy minimization in equilibrium problems in solid mechanics). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#3638. MSC 74G65 (Energy minimization in equilibrium problems in solid mechanics). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Let U(q) be the stored energy at displacement q, with force F = U′(q). The complementary energy at load F is the maximum of Fq − U(q) over the chosen displacement interval, the Legendre transform of U.
 
@@ -1670,7 +1670,7 @@
 
 **Remember:** Subtracting two linear elastic equilibria leaves zero boundary work, forcing zero strain energy and rigid motion.
 
-*True by definition.* Rank \#4454. MSC 74G30 (Uniqueness of solutions of equilibrium problems in solid mechanics), 74B05. arXiv physics.class-ph, math.AP. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#2084. MSC 74G30 (Uniqueness of solutions of equilibrium problems in solid mechanics), 74B05. arXiv physics.class-ph, math.AP. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Kirchhoff’s uniqueness framework in linear elasticity assumes infinitesimal strains, linear stress-strain laws σ = C ε, and a strictly positive-definite elasticity tensor C so σ:ε &gt; 0 for every nonzero symmetric strain ε.
 
@@ -1688,7 +1688,7 @@
 
 **Remember:** Splitting uniaxial tension into 1 and cos(2θ) polar harmonics fixes the rim stress of any circular hole at 3σ<sub>∞</sub>.
 
-*True by definition.* Rank \#6059. MSC 74G70 (Stress concentrations, singularities in solid mechanics), 74G05. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#6299. MSC 74G70 (Stress concentrations, singularities in solid mechanics), 74G05. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Kirsch equations give the exact polar-coordinate linear-elastic stress field around a traction-free circular hole of radius a in an infinite plate under remote uniaxial tension σ<sub>∞</sub>.
 
@@ -1706,7 +1706,7 @@
 
 **Remember:** Subharmonicity of squared torsion shear stress \|∇φ\|² forces peak shear onto the shaft’s outer boundary.
 
-*True by definition.* Rank \#7799. MSC 74G45 (Bounds for solutions of equilibrium problems in solid mechanics), 74G55. arXiv math.AP, physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#1611. MSC 74G45 (Bounds for solutions of equilibrium problems in solid mechanics), 74G55. arXiv math.AP, physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A function satisfies the maximum principle on a domain D if its differential inequality (such as Δu ≥ 0 for subharmonic functions) prevents any strict interior local maximum, forcing extrema onto ∂D.
 
@@ -1724,7 +1724,7 @@
 
 **Remember:** Splitting end loads into resultant force-moment plus a self-equilibrated residual yields exponential decay.
 
-*Makes the theorem clean to state or prove.* Rank \#8620. MSC 74G50 (Saint-Venant's principle), 74G45. arXiv math.AP, physics.class-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#5774. MSC 74G50 (Saint-Venant's principle), 74G45. arXiv math.AP, physics.class-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Two traction distributions on a small end face of an elastic cylinder are statically equivalent if their difference is self-equilibrated, meaning its net force and net torque both vanish.
 
@@ -1743,7 +1743,7 @@
 
 **Remember:** Rotational symmetry collapses thick-walled cylinder equilibrium into radial ODEs giving σ = A ± B/r².
 
-*True by definition.* Rank \#8649. MSC 74G05 (Explicit solutions of equilibrium problems in solid mechanics), 74B05. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6368. MSC 74G05 (Explicit solutions of equilibrium problems in solid mechanics), 74B05. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An axisymmetric cylinder stress state assumes all displacements are purely radial u<sub>r</sub>(r) and all stresses depend only on radius r, splitting into radial stress σ<sub>r</sub>, hoop stress σ\_θ, and axial stress σ<sub>z</sub>.
 
@@ -1761,7 +1761,7 @@
 
 **Remember:** Unloaded solids retain nonzero residual stresses whenever plastic or thermal eigenstrains violate compatibility.
 
-*Rules out counterexamples.* Rank \#9629. MSC 74G55 (Qualitative behavior of solutions of equilibrium problems in solid mechanics), 74A05. arXiv physics.class-ph, cond-mat.mtrl-sci. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Rules out counterexamples.* Rank \#6722. MSC 74G55 (Qualitative behavior of solutions of equilibrium problems in solid mechanics), 74A05. arXiv physics.class-ph, cond-mat.mtrl-sci. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Residual stress is a self-equilibrated internal stress field (div σ = 0 inside, σn = 0 on ∂Ω) that persists in an unloaded body because total strain splits into an elastic part plus an incompatible plastic, thermal, or phase-change eigenstrain.
 
@@ -1779,7 +1779,7 @@
 
 **Remember:** Replacing Young’s modulus E by local stress-strain slope E<sub>t</sub> captures inelastic buckling beyond yield.
 
-*Makes the theorem clean to state or prove.* Rank \#10644. MSC 74G60 (Bifurcation and buckling), 74C05. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#9252. MSC 74G60 (Bifurcation and buckling), 74C05. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The tangent modulus E<sub>t</sub> = dσ/dε is the instantaneous slope of the uniaxial stress-strain curve at the current compressive stress, coinciding with Young’s modulus E below the proportional limit and dropping during plastic hardening.
 
@@ -1797,7 +1797,7 @@
 
 **Remember:** Effective length L<sub>e</sub> is the half-wavelength of the buckling moment, unifying all column loads as π²EI/L<sub>e</sub>².
 
-*Makes the theorem clean to state or prove.* Rank \#11352. MSC 74G60 (Bifurcation and buckling). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#7019. MSC 74G60 (Bifurcation and buckling). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For an ideal straight uniform column under axial compression, the first buckling mode has a sinusoidal bending moment. The effective length is half its wavelength, the gap between consecutive zeros, extending the sinusoid past the ends if needed.
 
@@ -1813,7 +1813,7 @@
 
 **Remember:** Factoring axial warping from uniform twist collapses 3D prismatic torsion into torque T = G J θ.
 
-*True by definition.* Rank \#11376. MSC 74G50 (Saint-Venant's principle), 74K10. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#8464. MSC 74G50 (Saint-Venant's principle), 74K10. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Saint-Venant torsion constant J of a prismatic cross section is the geometric factor (units of length⁴) relating applied torque T to twist per unit length θ via T = G J θ, accounting for out-of-plane warping.
 
@@ -1831,7 +1831,7 @@
 
 **Remember:** Prandtl’s scalar φ gives shear stresses (φ<sub>y</sub>, −φ<sub>x</sub>) and turns 3D shaft torsion into ∇²φ = −2Gθ with φ = 0 on ∂Ω.
 
-*True by definition.* Rank \#12129. MSC 74G05 (Explicit solutions of equilibrium problems in solid mechanics), 74B05. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5706. MSC 74G05 (Explicit solutions of equilibrium problems in solid mechanics), 74B05. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For uniform torsion of a cylindrical bar with cross section Ω and twist rate θ, the Prandtl stress function φ(x, y) defines shear stresses σ<sub>xz</sub> = ∂φ/∂y and σ<sub>yz</sub> = −∂φ/∂x with φ = 0 on the traction-free boundary ∂Ω.
 
@@ -1849,7 +1849,7 @@
 
 **Remember:** Plotting deflection δ against δ/P turns near-buckling hyperbolas into a straight line of inverse slope P<sub>cr</sub>.
 
-*Makes the theorem clean to state or prove.* Rank \#12146. MSC 74G60 (Bifurcation and buckling), 74G10. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#11278. MSC 74G60 (Bifurcation and buckling), 74G10. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Southwell plot graphs lateral deflection δ of an imperfect compressed column against the ratio δ/P (deflection divided by axial load P) in the subcritical regime P &lt; P<sub>cr</sub>.
 
@@ -1867,7 +1867,7 @@
 
 **Remember:** Setting δ∫(T − Π) dt = 0 yields exact elastodynamic PDEs and natural traction boundary conditions automatically.
 
-*True by definition.* Rank \#1129. MSC 74H80 (Energy minimization in dynamical problems in solid mechanics), 70S05. arXiv physics.class-ph, math.AP. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#1736. MSC 74H80 (Energy minimization in dynamical problems in solid mechanics), 70S05. arXiv physics.class-ph, math.AP. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Hamilton’s principle defines the action S\[u\] = ∫<sub>t₁</sub><sup>t₂</sup> (T\[u̇\] − Π\[u\]) dt as the time integral of kinetic energy minus total potential energy over admissible displacement histories fixed at t₁ and t₂.
 
@@ -1885,7 +1885,7 @@
 
 **Remember:** A positive-definite energy function nonincreasing along orbits certifies stability without integrating ODEs.
 
-*True by definition.* Rank \#1598. MSC 74H55 (Stability of dynamical problems in solid mechanics), 34D20, 70H14. arXiv math.DS, physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#1828. MSC 74H55 (Stability of dynamical problems in solid mechanics), 34D20, 70H14. arXiv math.DS, physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A Lyapunov function V(z) near an equilibrium z<sub>e</sub> is a continuously differentiable function with V(z<sub>e</sub>) = 0, V(z) &gt; 0 for z ≠ z<sub>e</sub>, and orbital derivative V̇(z) ≤ 0 along all trajectories.
 
@@ -1903,7 +1903,7 @@
 
 **Remember:** Stationarity of R(u) = (u<sup>T</sup> K u)/(u<sup>T</sup> M u) makes O(ε) mode-shape guesses yield O(ε²) upper bounds on ω₁².
 
-*True by definition.* Rank \#2653. MSC 74H05 (Explicit solutions of dynamical problems in solid mechanics), 74H45. arXiv physics.class-ph, math.SP. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#389. MSC 74H05 (Explicit solutions of dynamical problems in solid mechanics), 74H45. arXiv physics.class-ph, math.SP. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Rayleigh quotient R(u) = (u<sup>T</sup> K u) / (u<sup>T</sup> M u) divides maximum elastic strain energy by reference kinetic energy for any nonzero kinematically admissible displacement shape u.
 
@@ -1921,7 +1921,7 @@
 
 **Remember:** Sampling a driven beam once per cycle collapses continuous orbits into a 2D map revealing strange attractors.
 
-*Makes the theorem clean to state or prove.* Rank \#3214. MSC 74H65 (Chaotic behavior of solutions to dynamical problems in solid mechanics), 37E99. arXiv math.DS, nlin.CD. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#3035. MSC 74H65 (Chaotic behavior of solutions to dynamical problems in solid mechanics), 37E99. arXiv math.DS, nlin.CD. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A Poincaré map (stroboscopic section for T-periodic forcing) records the state (u(nT), u̇(nT)) of a continuous dynamical system each time a trajectory pierces a transverse phase-space hypersurface.
 
@@ -1939,7 +1939,7 @@
 
 **Remember:** Bounding energy growth by dE/dt ≤ C E forces E(t) ≤ E(0) e<sup>Ct</sup>, proving uniqueness even without conservation.
 
-*True by definition.* Rank \#3856. MSC 74H25 (Uniqueness of solutions of dynamical problems in solid mechanics), 34A12. arXiv math.AP, math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#2058. MSC 74H25 (Uniqueness of solutions of dynamical problems in solid mechanics), 34A12. arXiv math.AP, math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Grönwall’s inequality bounds any nonnegative function E(t) satisfying the differential inequality E′(t) ≤ α(t) E(t) by E(t) ≤ E(0) exp(∫₀ᵗ α(s) ds).
 
@@ -1957,7 +1957,7 @@
 
 **Remember:** Newmark averaging with γ = ½, β = ¼ yields unconditional stability and second-order accuracy in dynamics.
 
-*True by definition.* Rank \#3893. MSC 74H15 (Numerical approximation of solutions of dynamical problems in solid mechanics), 65L06, 74S20. arXiv math.NA, physics.comp-ph. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#3574. MSC 74H15 (Numerical approximation of solutions of dynamical problems in solid mechanics), 65L06, 74S20. arXiv math.NA, physics.comp-ph. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The Newmark-beta family integrates M ü + C u̇ + K u = F(t) using weighted-average step updates u̇<sub>n+1</sub> = u̇<sub>n</sub> + Δt\[(1−γ)ü<sub>n</sub> + γ ü<sub>n+1</sub>\] and u<sub>n+1</sub> = u<sub>n</sub> + Δt u̇<sub>n</sub> + Δt²\[(½−β)ü<sub>n</sub> + β ü<sub>n+1</sub>\].
 
@@ -1975,7 +1975,7 @@
 
 **Remember:** Cubic nonlinearity βx³ tilts the frequency-response peak so sweeps suffer saddle-node hysteresis and sudden jumps.
 
-*True by definition.* Rank \#5187. MSC 74H60 (Dynamical bifurcation of solutions to dynamical problems in solid mechanics), 74H45. arXiv nlin.CD, physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#3910. MSC 74H60 (Dynamical bifurcation of solutions to dynamical problems in solid mechanics), 74H45. arXiv nlin.CD, physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Duffing oscillator ẍ + δ ẋ + α x + β x³ = γ cos(ωt) is the canonical single-mode model of a clamped elastic beam or plate with geometric mid-plane stretching nonlinearity β x³.
 
@@ -1993,7 +1993,7 @@
 
 **Remember:** Summing kinetic ½ρ\|u̇\|² and positive strain energy ½σ:ε yields a conserved quadratic invariant proving uniqueness.
 
-*True by definition.* Rank \#7824. MSC 74H25 (Uniqueness of solutions of dynamical problems in solid mechanics), 74H55. arXiv math.AP, physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2336. MSC 74H25 (Uniqueness of solutions of dynamical problems in solid mechanics), 74H55. arXiv math.AP, physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The total elastodynamic energy E(t) = ∫\_Ω \[½ρ\|u̇\|² + ½ε(u):C:ε(u)\] dV sums kinetic energy and positive-definite elastic strain energy over the body.
 
@@ -2011,7 +2011,7 @@
 
 **Remember:** Transfer residues of H(ω) = ∑ φ<sub>r</sub> φ<sub>r</sub><sup>T</sup>/(ω<sub>r</sub>² − ω² + 2iζ<sub>r</sub> ω<sub>r</sub> ω) recover eigenmodes from measured peaks.
 
-*True by definition.* Rank \#8682. MSC 74H75 (Inverse problems in dynamical solid mechanics), 74H45. arXiv physics.class-ph, math.NA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#5886. MSC 74H75 (Inverse problems in dynamical solid mechanics), 74H45. arXiv physics.class-ph, math.NA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Experimental modal analysis measures the frequency response function matrix H(ω) relating harmonic input forces at actuator points to output accelerations or displacements across sensor locations.
 
@@ -2029,7 +2029,7 @@
 
 **Remember:** Summing flexibility-matrix diagonal terms tr(K⁻¹M) = ∑ 1/ω<sub>k</sub>² gives a guaranteed lower bound on ω₁.
 
-*True by definition.* Rank \#12156. MSC 74H45 (Vibrations in dynamical problems in solid mechanics), 74G45. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#10300. MSC 74H45 (Vibrations in dynamical problems in solid mechanics), 74G45. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Dunkerley’s formula approximates the fundamental natural frequency ω₁ of a multi-mass shaft or beam from individual single-mass frequencies ω<sub>ii</sub> via 1/ω<sub>D</sub>² = ∑<sub>i</sub> 1/ω<sub>ii</sub>².
 
@@ -2047,7 +2047,7 @@
 
 **Remember:** Integrating balance laws across a moving shock yields algebraic jumps U\[\[ε\]\] = −\[\[v\]\] and ρU\[\[v\]\] = −\[\[σ\]\].
 
-*True by definition.* Rank \#1887. MSC 74J40 (Shocks and related discontinuities in solid mechanics), 35L67, 74M20. arXiv math.AP, physics.class-ph. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#1685. MSC 74J40 (Shocks and related discontinuities in solid mechanics), 35L67, 74M20. arXiv math.AP, physics.class-ph. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The Rankine–Hugoniot jump conditions relate the shock propagation speed U to the discontinuities \[\[ε\]\], \[\[v\]\], \[\[σ\]\], and \[\[e\]\] of strain, particle velocity, stress, and internal energy across a shock front.
 
@@ -2065,7 +2065,7 @@
 
 **Remember:** Differentiating the dispersion law ω(k) gives group velocity v<sub>g</sub> = ∇<sub>k</sub> ω, tracking wave-packet energy speed.
 
-*True by definition.* Rank \#2301. MSC 74J05 (Linear waves in solid mechanics), 74K10. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#446. MSC 74J05 (Linear waves in solid mechanics), 74K10. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a linear elastic wave with dispersion relation ω = ω(k), the group velocity is the wavenumber gradient v<sub>g</sub> = ∇<sub>k</sub> ω(k), distinct from the phase velocity (ω/\|k\|) k̂ whenever ω is nonlinear in k.
 
@@ -2083,7 +2083,7 @@
 
 **Remember:** Parameterizing an inextensible rod by tangent angle θ(s) turns exact bending equilibrium into EI θ″ + P sin θ = 0.
 
-*Makes the theorem clean to state or prove.* Rank \#3927. MSC 74K10 (Rods (beams, columns, shafts, arches, rings, etc.)), 74G60. arXiv physics.class-ph, math.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#5070. MSC 74K10 (Rods (beams, columns, shafts, arches, rings, etc.)), 74G60. arXiv physics.class-ph, math.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Euler’s elastica models a slender inextensible elastic rod of flexural rigidity EI by its centerline arc-length tangent angle θ(s), whose stored bending energy is ½EI ∫ (θ′(s))² ds.
 
@@ -2101,7 +2101,7 @@
 
 **Remember:** Balancing film force against thick-substrate bending gives σ<sub>f</sub> = E<sub>s</sub> h<sub>s</sub>² κ/(6(1−ν<sub>s</sub>)h<sub>f</sub>) without film moduli.
 
-*True by definition.* Rank \#5218. MSC 74K35 (Thin films), 74K20. arXiv cond-mat.mtrl-sci, physics.app-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#997. MSC 74K35 (Thin films), 74K20. arXiv cond-mat.mtrl-sci, physics.app-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In a thin film of thickness h<sub>f</sub> bonded to a much thicker elastic substrate of thickness h<sub>s</sub> ≫ h<sub>f</sub>, Stoney’s model balances the film’s biaxial membrane force h<sub>f</sub> σ<sub>f</sub> against substrate plate bending curvature κ.
 
@@ -2119,7 +2119,7 @@
 
 **Remember:** Integrating plane-stress moments across thickness h gives flexural rigidity D = Eh³/(12(1−ν²)) and D ∇⁴w = q.
 
-*True by definition.* Rank \#6090. MSC 74K20 (Plates), 74G05. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#2785. MSC 74K20 (Plates), 74G05. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Classical isotropic plate theory defines bending stiffness D = Eh³ / (12(1 − ν²)) by integrating plane-stress moments linearly across thickness h under the Kirchhoff deflection kinematics w(x, y).
 
@@ -2137,7 +2137,7 @@
 
 **Remember:** Letting plate normals tilt independently of slope restores transverse shear and requires only C⁰ elements.
 
-*Makes the theorem clean to state or prove.* Rank \#6978. MSC 74K20 (Plates), 74S05. arXiv physics.class-ph, math.NA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#6077. MSC 74K20 (Plates), 74S05. arXiv physics.class-ph, math.NA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Reissner–Mindlin thick-plate theory keeps mid-surface normals straight after deformation but relaxes Kirchhoff normality, introducing independent rotation fields θ(x, y) distinct from the deflection gradient ∇w.
 
@@ -2155,7 +2155,7 @@
 
 **Remember:** Idealizing yielded junctions as constant-moment plastic hinges turns frame collapse into rigid-link work balance.
 
-*True by definition.* Rank \#7854. MSC 74K30 (Junctions), 74C05. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#7647. MSC 74K30 (Junctions), 74C05. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A plastic hinge is an idealized zero-length section of a beam or frame junction that rotates freely at a constant fully plastic bending moment M<sub>p</sub> once the entire cross section yields.
 
@@ -2173,7 +2173,7 @@
 
 **Remember:** Any equilibrium thrust line lying strictly inside a masonry arch guarantees stability with zero tensile stress.
 
-*True by definition.* Rank \#9656. MSC 74K10 (Rods (beams, columns, shafts, arches, rings, etc.)), 74G45. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#6280. MSC 74K10 (Rods (beams, columns, shafts, arches, rings, etc.)), 74G45. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The line of thrust of a curved arch is the funicular curve tracing the point of action of the resultant internal compressive force across every cross section of the arch.
 
@@ -2191,7 +2191,7 @@
 
 **Remember:** Polar separation of the 2D membrane wave equation yields Bessel-zero frequencies with non-integer overtone ratios.
 
-*True by definition.* Rank \#9678. MSC 74K15 (Membranes), 74H45. arXiv physics.class-ph, math.AP. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#7451. MSC 74K15 (Membranes), 74H45. arXiv physics.class-ph, math.AP. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A circular elastic membrane of radius R, uniform tension T, and surface density ρ clamped on its rim obeys the 2D wave equation u<sub>tt</sub> = c² Δu with Dirichlet condition u(R, θ, t) = 0.
 
@@ -2209,7 +2209,7 @@
 
 **Remember:** Timoshenko beams free section rotation from slope, isolating transverse shear strain as their difference.
 
-*Makes the theorem clean to state or prove.* Rank \#10667. MSC 74K10 (Rods (beams, columns, shafts, arches, rings, etc.)). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#6833. MSC 74K10 (Rods (beams, columns, shafts, arches, rings, etc.)). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** In a Timoshenko beam, cross-section rotation varies independently of centerline slope, and shear strain is the slope minus that rotation. The Euler–Bernoulli model sets the two equal, which makes the shear strain zero.
 
@@ -2225,7 +2225,7 @@
 
 **Remember:** Writing each beam end moment in terms of shared joint rotations reduces rigid-junction frames to nodal equations.
 
-*Makes the theorem clean to state or prove.* Rank \#11400. MSC 74K30 (Junctions), 74K10. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#8267. MSC 74K30 (Junctions), 74K10. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The slope-deflection method expresses the bending moments at the ends of every beam member as linear functions of the shared nodal rotations θ<sub>i</sub>, chord sway Δ, and fixed-end load moments.
 
@@ -2243,7 +2243,7 @@
 
 **Remember:** Unlocking one clamped junction at a time and carrying half-moments to neighbors converges to exact frame balance.
 
-*Makes the theorem clean to state or prove.* Rank \#12172. MSC 74K30 (Junctions), 74G15. arXiv physics.class-ph, math.NA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#7192. MSC 74K30 (Junctions), 74G15. arXiv physics.class-ph, math.NA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Hardy Cross’s moment distribution method locks all frame joints against rotation, computes fixed-end moments, and iteratively releases each joint to distribute unbalanced moment by relative bending stiffness with a ½ carry-over factor.
 
@@ -2261,7 +2261,7 @@
 
 **Remember:** Dropping bending rigidity in a thin curved membrane reduces normal balance algebraically to N₁/R₁ + N₂/R₂ = p.
 
-*True by definition.* Rank \#13363. MSC 74K15 (Membranes). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#8449. MSC 74K15 (Membranes). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** An ideal elastic membrane is a thin curved surface with zero bending moments and transverse shears, carrying only in-plane tension resultants N₁, N₂ along principal curvature directions with radii R₁, R₂.
 
@@ -2279,7 +2279,7 @@
 
 **Remember:** Pairing skeletal strain with pore-fluid storage turns saturated soil consolidation into a linear diffusion PDE.
 
-*Makes the theorem clean to state or prove.* Rank \#7008. MSC 74L10 (Soil and rock mechanics), 74F10. arXiv physics.geo-ph, math.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#5404. MSC 74L10 (Soil and rock mechanics), 74F10. arXiv physics.geo-ph, math.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Linear poroelasticity defines a coupled quadratic free energy in skeletal strain ε and fluid content increment ζ, yielding σ = C ε − α p I and ζ = α tr(ε) + p / M with Biot coefficient α and storage modulus M, closed by Darcy seepage.
 
@@ -2297,7 +2297,7 @@
 
 **Remember:** Seismic moment M₀ = μ A D encodes fault slip as a double-couple torque, making far-field waves linear in M₀.
 
-*True by definition.* Rank \#8716. MSC 74L05 (Geophysical solid mechanics), 86A15. arXiv physics.geo-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#3130. MSC 74L05 (Geophysical solid mechanics), 86A15. arXiv physics.geo-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The scalar seismic moment of a shear rupture on a fault of area A with average slip D in rock of shear modulus μ is M₀ = μ A D, representing the torque of each force couple in the equivalent double-couple point source.
 
@@ -2315,7 +2315,7 @@
 
 **Remember:** Replacing Mohr–Coulomb’s hexagon with the circular cone √J₂ = A + B I₁ makes pressure-sensitive yield smooth.
 
-*Makes the theorem clean to state or prove.* Rank \#11761. MSC 74L10 (Soil and rock mechanics), 74C05. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#9464. MSC 74L10 (Soil and rock mechanics), 74C05. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The Drucker–Prager yield function f(σ) = √J₂ − A − B I₁ defines a smooth circular cone in principal stress space using only the first stress invariant I₁ = tr σ and the second deviatoric stress invariant J₂.
 
@@ -2333,7 +2333,7 @@
 
 **Remember:** Linearizing arterial wall stiffness by E<sub>inc</sub> gives pulse wave velocity √(E<sub>inc</sub> h / (2 r ρ)) in one step.
 
-*True by definition.* Rank \#11776. MSC 74L15 (Biomechanical solid mechanics), 74J05. arXiv physics.bio-ph, physics.med-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#9496. MSC 74L15 (Biomechanical solid mechanics), 74J05. arXiv physics.bio-ph, physics.med-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The incremental elastic modulus E<sub>inc</sub> of a nonlinear elastic artery is the local tangent slope relating infinitesimal circumferential stress to circumferential strain at the operating mean blood pressure, defining arterial distensibility D = 2 r / (E<sub>inc</sub> h).
 
@@ -2351,7 +2351,7 @@
 
 **Remember:** Modeling the lithosphere as an elastic plate on fluid mantle turns regional isostasy into a fourth-order ODE.
 
-*Makes the theorem clean to state or prove.* Rank \#12190. MSC 74L05 (Geophysical solid mechanics), 74K20. arXiv physics.geo-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#7323. MSC 74L05 (Geophysical solid mechanics), 74K20. arXiv physics.geo-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In lithospheric flexure (regional isostasy), the Earth's outer layer is idealized as a thin elastic plate of flexural rigidity D = E T<sub>e</sub>³ / (12(1 − ν²)) resting on an inviscid fluid asthenosphere supplying buoyancy restoring pressure Δρ g w.
 
@@ -2369,7 +2369,7 @@
 
 **Remember:** Splitting muscle into contractile, series, and parallel springs unites active force-velocity and passive stretch.
 
-*Makes the theorem clean to state or prove.* Rank \#12787. MSC 74L15 (Biomechanical solid mechanics), 74D10. arXiv physics.bio-ph, q-bio.TO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#10169. MSC 74L15 (Biomechanical solid mechanics), 74D10. arXiv physics.bio-ph, q-bio.TO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Hill's three-element muscle model decomposes a musculotendon unit into an active contractile element obeying the hyperbolic force-velocity law (F + a)(v + b) = (F₀ + a)b in series with a tendon elastic spring and in parallel with a passive tissue spring.
 
@@ -2387,7 +2387,7 @@
 
 **Remember:** Ogden’s energy sums powers of principal stretches λ₁, λ₂, λ₃, keeping isotropy while fitting tissue stiffening.
 
-*True by definition.* Rank \#13452. MSC 74L15 (Biomechanical solid mechanics), 74B20. arXiv physics.bio-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#11280. MSC 74L15 (Biomechanical solid mechanics), 74B20. arXiv physics.bio-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Ogden hyperelastic model defines stored energy directly as a symmetric sum of power laws in the principal stretches λ₁, λ₂, λ₃: W = ∑ (μ<sub>p</sub>/α<sub>p</sub>)(λ₁<sup>α<sub>p</sub></sup> + λ₂<sup>α<sub>p</sub></sup> + λ₃<sup>α<sub>p</sub></sup> − 3).
 
@@ -2406,7 +2406,7 @@
 
 **Remember:** Replacing a 3D substrate by local springs p = k w reduces beams on elastic soil to a constant-coefficient ODE.
 
-*Makes the theorem clean to state or prove.* Rank \#11421. MSC 74M15 (Contact in solid mechanics), 74K10. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#7855. MSC 74M15 (Contact in solid mechanics), 74K10. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Winkler foundation models a deformable supporting medium as a dense bed of independent linear elastic springs with modulus k, so the contact reaction pressure at any point depends solely on the local deflection: p(x) = k w(x).
 
@@ -2424,7 +2424,7 @@
 
 **Remember:** Defining pseudoelasticity above austenite finish turns large transformation strains into closed recoverable loops.
 
-*True by definition.* Rank \#12202. MSC 74M05 (Control, switches and devices (\`\`smart materials'') in solid mechanics), 74N10. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5783. MSC 74M05 (Control, switches and devices (\`\`smart materials'') in solid mechanics), 74N10. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Pseudoelasticity (superelasticity) is the reversible, nonlinear mechanical response of a shape-memory alloy held above its austenite finish temperature A<sub>f</sub>, where applied stress stabilizes martensitic variants and unloading restores the parent austenite phase.
 
@@ -2442,7 +2442,7 @@
 
 **Remember:** Because quadratic coupling ε = Q E ⊗ E is inversion-invariant, electrostriction holds in every dielectric.
 
-*True by definition.* Rank \#12631. MSC 74M05 (Control, switches and devices (\`\`smart materials'') in solid mechanics), 74F15. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6938. MSC 74M05 (Control, switches and devices (\`\`smart materials'') in solid mechanics), 74F15. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Electrostriction is the quadratic electromechanical constitutive law ε<sub>ij</sub> = Q<sub>ijkl</sub> E<sub>k</sub> E<sub>l</sub> relating elastic strain ε to the square of an applied electric field E through a fourth-order electrostrictive tensor Q.
 
@@ -2460,7 +2460,7 @@
 
 **Remember:** Approximating contacting spheres by a quadratic gap yields an exact semi-ellipsoidal pressure and F ∝ δ<sup>3/2</sup>.
 
-*True by definition.* Rank \#12797. MSC 74M15 (Contact in solid mechanics). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#6515. MSC 74M15 (Contact in solid mechanics). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Hertzian contact models two smooth non-adhesive elastic solids touching over a small region by replacing each surface near contact with its quadratic paraboloid and treating each body as an elastic half-space.
 
@@ -2479,7 +2479,7 @@
 
 **Remember:** Architected solids with −1 &lt; ν &lt; 0 stay thermodynamically stable while expanding laterally under tension.
 
-*True by definition.* Rank \#12916. MSC 74M05 (Control, switches and devices (\`\`smart materials'') in solid mechanics), 74B05. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#6827. MSC 74M05 (Control, switches and devices (\`\`smart materials'') in solid mechanics), 74B05. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An auxetic material is a solid or architected metamaterial whose effective Poisson's ratio ν = −ε<sub>trans</sub> / ε<sub>axial</sub> is strictly negative within the isotropic stability range −1 &lt; ν &lt; 0, so uniaxial tension causes transverse expansion.
 
@@ -2497,7 +2497,7 @@
 
 **Remember:** Dualizing the Bravais lattice maps periodic crystal plane waves onto one compact primitive Brillouin zone.
 
-*True by definition.* Rank \#3960. MSC 74N05 (Crystals in solids), 74J05. arXiv cond-mat.mtrl-sci, math-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#670. MSC 74N05 (Crystals in solids), 74J05. arXiv cond-mat.mtrl-sci, math-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The reciprocal lattice consists of all wavevectors G satisfying e<sup>i G·R</sup> = 1 for every direct Bravais lattice vector R, and the first Brillouin zone is the Voronoi (Wigner–Seitz) cell around the origin of this reciprocal lattice.
 
@@ -2515,7 +2515,7 @@
 
 **Remember:** Integer-trace lattice rotations allow only orders 1, 2, 3, 4, and 6, restricting 3D crystals to 32 point groups.
 
-*Rules out counterexamples.* Rank \#6117. MSC 74N05 (Crystals in solids), 74E10. arXiv cond-mat.mtrl-sci, math.GR. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#3582. MSC 74N05 (Crystals in solids), 74E10. arXiv cond-mat.mtrl-sci, math.GR. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A crystallographic point group is a finite subgroup of O(3) that preserves a three-dimensional Bravais lattice, obtained from a crystal's space group by forgetting translational parts of its symmetries.
 
@@ -2533,7 +2533,7 @@
 
 **Remember:** Defining diffusion potential μ = δF/δc merges composition and stress gradients into one flux J = −M ∇μ.
 
-*True by definition.* Rank \#7036. MSC 74N25 (Transformations involving diffusion in solids), 74F20. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1302. MSC 74N25 (Transformations involving diffusion in solids), 74F20. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The chemical (diffusion) potential of a mobile species in a deformable solid is the variational derivative μ = δF/δc of total free energy with respect to species concentration c, governing diffusive flux via J = −M ∇μ.
 
@@ -2551,7 +2551,7 @@
 
 **Remember:** Shifting interfacial chemical potential in proportion to curvature κ explains undercooling and Ostwald ripening.
 
-*True by definition.* Rank \#8749. MSC 74N20 (Dynamics of phase boundaries in solids), 74N25. arXiv cond-mat.mtrl-sci, math.AP. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5799. MSC 74N20 (Dynamics of phase boundaries in solids), 74N25. arXiv cond-mat.mtrl-sci, math.AP. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Gibbs–Thomson relation shifts the equilibrium chemical potential (or melting temperature) across a curved phase interface of mean curvature κ and interfacial tension γ by Δμ = γ V<sub>m</sub> κ.
 
@@ -2569,7 +2569,7 @@
 
 **Remember:** Defining the spinodal locus by ∂²f/∂c² &lt; 0 pinpoints where infinitesimal composition modes grow barrier-free.
 
-*True by definition.* Rank \#9704. MSC 74N25 (Transformations involving diffusion in solids), 82C26. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#6892. MSC 74N25 (Transformations involving diffusion in solids), 82C26. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** In a binary solid solution with homogeneous free energy density f(c), the spinodal region is the concentration interval where f is strictly concave, ∂²f/∂c² &lt; 0, bounded by the inflection points ∂²f/∂c² = 0.
 
@@ -2587,7 +2587,7 @@
 
 **Remember:** Writing λ₁ = min (uᵀ K u / uᵀ M u) makes maximizing fundamental frequency or buckling load a concave problem.
 
-*True by definition.* Rank \#6148. MSC 74P10 (Optimization of other properties in solid mechanics), 74H45. arXiv math.OC, physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#1672. MSC 74P10 (Optimization of other properties in solid mechanics), 74H45. arXiv math.OC, physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The generalized Rayleigh quotient R(u; ρ) = (uᵀ K(ρ) u) / (uᵀ M(ρ) u) ratios elastic strain energy to kinetic (or geometric buckling) energy for a nonzero displacement mode u and structural material distribution ρ.
 
@@ -2605,7 +2605,7 @@
 
 **Remember:** Testing virtual work with radial scaling v(x) = x fixes ∑ l<sub>t</sub> f<sub>t</sub> − ∑ l<sub>c</sub> f<sub>c</sub> purely from applied loads.
 
-*True by definition.* Rank \#9731. MSC 74P05 (Compliance or weight optimization in solid mechanics), 74G65. arXiv math.OC, physics.class-ph. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#8594. MSC 74P05 (Compliance or weight optimization in solid mechanics), 74G65. arXiv math.OC, physics.class-ph. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The load path of a truss separates total tension force-length product ∑ l<sub>p</sub> f<sub>p</sub> from total compression force-length product ∑ l<sub>q</sub> f<sub>q</sub> across all members.
 
@@ -2623,7 +2623,7 @@
 
 **Remember:** Fixing a dense ground-structure bar graph turns minimum-weight plastic truss design into a linear program.
 
-*Makes the theorem clean to state or prove.* Rank \#10692. MSC 74P05 (Compliance or weight optimization in solid mechanics), 90C05. arXiv math.OC, cs.CE. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#508. MSC 74P05 (Compliance or weight optimization in solid mechanics), 90C05. arXiv math.OC, cs.CE. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A ground structure is a fixed dense network of candidate pin-jointed truss bars connecting a prescribed grid of nodes, with unknown bar cross-sectional areas a<sub>e</sub> ≥ 0 and axial forces q<sub>e</sub> constrained by nodal equilibrium B q = f and stress bounds −σ<sub>c</sub> a<sub>e</sub> ≤ q<sub>e</sub> ≤ σ<sub>t</sub> a<sub>e</sub>.
 
@@ -2641,7 +2641,7 @@
 
 **Remember:** Splitting total shape change into Eulerian derivative plus V·∇u decouples PDE differentiation from moving domains.
 
-*Makes the theorem clean to state or prove.* Rank \#10716. MSC 74P20 (Geometrical methods for optimization problems in solid mechanics), 74A05. arXiv math.OC, physics.class-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#5058. MSC 74P20 (Geometrical methods for optimization problems in solid mechanics), 74A05. arXiv math.OC, physics.class-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a field u(t, x) defined on a deforming domain Ω<sub>t</sub> transported by velocity field V, the material derivative is u̇ = ∂<sub>t</sub> u + V · ∇u, whereas the shape (Eulerian) derivative u′ = ∂<sub>t</sub> u measures change at fixed spatial coordinates.
 
@@ -2659,7 +2659,7 @@
 
 **Remember:** Defining compliance C(E) = ℓ(u<sub>E</sub>) = max<sub>v</sub>\[2ℓ(v) − a<sub>E</sub>(v,v)\] makes it convex in stiffness E for structural design.
 
-*True by definition.* Rank \#13185. MSC 74P05 (Compliance or weight optimization in solid mechanics), 74G65. arXiv math.OC, physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5805. MSC 74P05 (Compliance or weight optimization in solid mechanics), 74G65. arXiv math.OC, physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The structural compliance C(E) of a linearly elastic body with stiffness distribution E under fixed load ℓ is the external work ℓ(u<sub>E</sub>) evaluated at the equilibrium displacement u<sub>E</sub>.
 
@@ -2677,7 +2677,7 @@
 
 **Remember:** Testing potential energy with uniform strain and complementary energy with uniform stress gives Reuss ≤ C\* ≤ Voigt.
 
-*True by definition.* Rank \#7068. MSC 74Q20 (Bounds on effective properties in solid mechanics), 74E30. arXiv cond-mat.mtrl-sci, math.AP. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#6614. MSC 74Q20 (Bounds on effective properties in solid mechanics), 74E30. arXiv cond-mat.mtrl-sci, math.AP. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a heterogeneous elastic composite, the Voigt average C<sub>V</sub> = ⟨C⟩ takes the volume arithmetic mean of phase stiffnesses (uniform strain), while the Reuss average C<sub>R</sub> = ⟨C⁻¹⟩⁻¹ takes the harmonic mean (uniform stress).
 
@@ -2695,7 +2695,7 @@
 
 **Remember:** Integrating rotated ply stiffnesses against 1, z, and z² compresses any laminate into a single 6×6 ABD matrix.
 
-*True by definition.* Rank \#9762. MSC 74Q15 (Effective constitutive equations in solid mechanics), 74K20. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#9662. MSC 74Q15 (Effective constitutive equations in solid mechanics), 74K20. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In classical lamination theory, integrating the plane-stress stiffness matrix Q̄(z) across ply thickness with weights 1, z, and z² defines the extensional (A), coupling (B), and bending (D) stiffness matrices relating membrane forces N and moments M to mid-plane strain ε⁰ and curvature κ.
 
@@ -2713,7 +2713,7 @@
 
 **Remember:** Summing isolated spherical polarizations in a host matrix closes dilute moduli matching Hashin–Shtrikman bounds.
 
-*True by definition.* Rank \#11439. MSC 74Q15 (Effective constitutive equations in solid mechanics), 74M25. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#7432. MSC 74Q15 (Effective constitutive equations in solid mechanics), 74M25. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Maxwell Garnett (Clausius–Mossotti / Mori–Tanaka) effective medium approximation sums the dipole polarizations of non-interacting spherical inclusions of volume fraction f embedded in a continuous host matrix of known modulus.
 
@@ -2731,7 +2731,7 @@
 
 **Remember:** Expanding C(x) = C₀ + ε C₁(x) expresses second-order effective softening directly via two-point correlations.
 
-*Makes the theorem clean to state or prove.* Rank \#12370. MSC 74Q05 (Homogenization in equilibrium problems of solid mechanics), 74Q15. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#10203. MSC 74Q05 (Homogenization in equilibrium problems of solid mechanics), 74Q15. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** In weak-contrast perturbation homogenization, a heterogeneous elastic stiffness field is written as C(x) = ⟨C⟩ + ε δC(x) with small fluctuation amplitude ε ≪ 1, expanding strain ε(x) = ε₀ + ε ε₁(x) + … around the homogeneous reference medium ⟨C⟩.
 
@@ -2749,7 +2749,7 @@
 
 **Remember:** Equating Griffith energy release rate G = K<sub>I</sub>² / E′ to tip factor K<sub>I</sub> unifies energetic and stress fracture laws.
 
-*True by definition.* Rank \#2331. MSC 74R10 (Brittle fracture), 74B05. arXiv physics.class-ph, math.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1801. MSC 74R10 (Brittle fracture), 74B05. arXiv physics.class-ph, math.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Under linear elastic small-scale yielding, Irwin's equivalence relates the global strain energy release rate G directly to the local crack-tip stress intensity factors via G = (K<sub>I</sub>² + K<sub>II</sub>²)/E′ + K<sub>III</sub>²/(2μ), where E′ = E in plane stress and E/(1 − ν²) in plane strain.
 
@@ -2767,7 +2767,7 @@
 
 **Remember:** Multiplying survival over independent volume flaws yields Weibull’s exact brittle size-effect law σ<sub>f</sub> ∝ V<sup>−1/m</sup>.
 
-*True by definition.* Rank \#7098. MSC 74R05 (Brittle damage), 60G70, 74A45. arXiv cond-mat.mtrl-sci, math.PR. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#3649. MSC 74R05 (Brittle damage), 60G70, 74A45. arXiv cond-mat.mtrl-sci, math.PR. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Weibull's weakest-link brittle failure model defines the survival probability of a volume V under uniform tensile stress σ as P<sub>s</sub>(σ, V) = exp(−(V/V₀)(σ/σ₀)<sup>m</sup>), multiplying independent survival probabilities of infinitesimal material elements with power-law flaw-strength tail m.
 
@@ -2785,7 +2785,7 @@
 
 **Remember:** Indexing cyclic growth da/dN by ΔK = K<sub>max</sub> − K<sub>min</sub> reduces fatigue life prediction to integrating da / (C ΔK<sup>m</sup>).
 
-*True by definition.* Rank \#7879. MSC 74R20 (Anelastic fracture and damage), 74R10. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#6764. MSC 74R20 (Anelastic fracture and damage), 74R10. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Paris' law (the Paris–Erdogan equation) correlates fatigue crack extension per loading cycle da/dN solely with the cyclic stress intensity factor range ΔK = K<sub>max</sub> − K<sub>min</sub> via the power law da/dN = C (ΔK)<sup>m</sup>.
 
@@ -2803,7 +2803,7 @@
 
 **Remember:** Finite blunted tip opening δ<sub>t</sub> gives a geometry-independent ductile fracture criterion beyond singular K<sub>I</sub>.
 
-*Makes the theorem clean to state or prove.* Rank \#9789. MSC 74R20 (Anelastic fracture and damage), 74C05. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#9127. MSC 74R20 (Anelastic fracture and damage), 74C05. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The crack tip opening displacement (CTOD), denoted δ<sub>t</sub>, is the finite separation between the blunted crack faces at the original crack tip (conventionally measured by 45° intercept lines) under elastic-plastic yielding.
 
@@ -2821,7 +2821,7 @@
 
 **Remember:** Rising fracture resistance G<sub>R</sub>(Δa) turns unstable ductile tearing into the tangency G = G<sub>R</sub> and ∂G/∂a = ∂G<sub>R</sub>/∂a.
 
-*True by definition.* Rank \#10741. MSC 74R20 (Anelastic fracture and damage), 74R10. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#10332. MSC 74R20 (Anelastic fracture and damage), 74R10. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The crack growth resistance curve (R-curve) defines the material energy absorption rate G<sub>R</sub>(Δa) (or J<sub>R</sub>(Δa)) required to extend a crack as an increasing function of crack advance Δa due to growing plastic wakes and bridging zones.
 
@@ -2839,7 +2839,7 @@
 
 **Remember:** Kachanov’s effective stress σ̃ = σ/(1 − D) rescales load to intact area, preserving the undamaged strain law.
 
-*True by definition.* Rank \#13240. MSC 74R05 (Brittle damage). arXiv cond-mat.mtrl-sci, physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#8293. MSC 74R05 (Brittle damage). arXiv cond-mat.mtrl-sci, physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In isotropic continuum damage mechanics, a scalar damage variable D ∈ \[0, 1) represents the lost load-bearing cross-section fraction, defining effective stress σ̃ = σ / (1 − D). The principle of strain equivalence asserts that damaged strain responds to σ̃ identically to intact material.
 
@@ -2858,7 +2858,7 @@
 
 **Remember:** Integrating div σ + b = 0 over each cell makes shared-face numerical tractions cancel telescopically.
 
-*True by definition.* Rank \#4484. MSC 74S10 (Finite volume methods applied to problems in solid mechanics), 65N08. arXiv math.NA, physics.comp-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#3624. MSC 74S10 (Finite volume methods applied to problems in solid mechanics), 65N08. arXiv math.NA, physics.comp-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The finite volume method (FVM) for solid mechanics integrates momentum balance over every control volume V<sub>i</sub> and applies the divergence theorem to replace volume divergence by discrete boundary traction fluxes ∑<sub>f</sub> ∫<sub>f</sub> σ n dS + ∫<sub>V<sub>i</sub></sub> b dV = 0.
 
@@ -2876,7 +2876,7 @@
 
 **Remember:** Interleaving velocity and stress nodes by half a grid step makes discrete divergence skew-adjoint and mode-free.
 
-*Rules out counterexamples.* Rank \#7906. MSC 74S20 (Finite difference methods applied to problems in solid mechanics), 74J05. arXiv physics.geo-ph, math.NA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Rules out counterexamples.* Rank \#6435. MSC 74S20 (Finite difference methods applied to problems in solid mechanics), 74J05. arXiv physics.geo-ph, math.NA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A staggered finite-difference grid (Virieux / Yee / Arakawa C-grid) places particle velocity components and Cauchy stress components at interleaved half-integer spatial and temporal grid points rather than collocated at the same nodes.
 
@@ -2894,7 +2894,7 @@
 
 **Remember:** Factoring truss stiffness as K = Bᵀ D B guarantees symmetry, positive semidefiniteness, and rigid-motion kernel.
 
-*True by definition.* Rank \#7944. MSC 74S50 (Applications of graph theory in solid mechanics), 74K10. arXiv math.NA, cs.CE. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8172. MSC 74S50 (Applications of graph theory in solid mechanics), 74K10. arXiv math.NA, cs.CE. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In the direct stiffness method, a pin-jointed bar graph with geometric compatibility (oriented incidence) matrix B mapping nodal displacements u to bar elongations e = B u and positive diagonal bar-stiffness matrix D assembles global stiffness as the weighted graph-Laplacian-type product K = Bᵀ D B.
 
@@ -2912,7 +2912,7 @@
 
 **Remember:** Mapping a hole exterior conformally to the unit-disk exterior yields exact hoop stress factors like K<sub>t</sub> = 3.
 
-*Makes the theorem clean to state or prove.* Rank \#8778. MSC 74S70 (Complex-variable methods applied to problems in solid mechanics), 74G05. arXiv physics.class-ph, math.CV. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#1832. MSC 74S70 (Complex-variable methods applied to problems in solid mechanics), 74G05. arXiv physics.class-ph, math.CV. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In complex-variable plane elasticity, a holomorphic conformal map z = ω(ζ) transports the exterior of a curved cutout (such as a circle or ellipse) in the physical z-plane onto the exterior of the unit circle \|ζ\| ≥ 1, pulling Kolosov–Muskhelishvili potentials φ(ζ), ψ(ζ) back to Laurent series on the unit disk.
 
@@ -2930,7 +2930,7 @@
 
 **Remember:** Bounding energy error by element residuals and traction jumps directs mesh refinement straight to singularities.
 
-*Makes the theorem clean to state or prove.* Rank \#9813. MSC 74S05 (Finite element methods applied to problems in solid mechanics), 65N50. arXiv math.NA, cs.NA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#9088. MSC 74S05 (Finite element methods applied to problems in solid mechanics), 65N50. arXiv math.NA, cs.NA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A residual a posteriori error estimator computes element indicators η<sub>K</sub>² = h<sub>K</sub>² ‖div σ(u<sub>h</sub>) + b‖²<sub>L²(K)</sub> + h<sub>K</sub> ‖\[σ(u<sub>h</sub>) n\]‖²<sub>L²(∂K)</sub> measuring local equilibrium defect and inter-element traction jumps to guide adaptive mesh refinement (AMR).
 
@@ -2948,7 +2948,7 @@
 
 **Remember:** Mapping loads and strengths to standard normal space makes failure probability Φ(−β) the Euclidean distance β.
 
-*True by definition.* Rank \#9846. MSC 74S60 (Stochastic and other probabilistic methods applied to problems in solid mechanics), 62N05. arXiv stat.AP, cs.CE. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8246. MSC 74S60 (Stochastic and other probabilistic methods applied to problems in solid mechanics), 62N05. arXiv stat.AP, cs.CE. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In the first-order reliability method (FORM), basic random load and resistance variables are mapped to independent standard normal coordinates U \~ N(0, I), and the Hasofer–Lind reliability index β = min<sub>g(U) ≤ 0</sub> ‖U‖ is the shortest Euclidean distance from the origin to the limit-state failure surface {g(U) = 0}.
 
@@ -2966,7 +2966,7 @@
 
 **Remember:** Objective energy W(RF) = W(F) quotients out proper rotations so stored energy depends purely on stretch FᵀF.
 
-*True by definition. Confidence: medium.* Rank \#3396. MSC 74A20 (Theory of constitutive functions in solid mechanics), 74B20. arXiv physics.class-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition. Confidence: medium.* Rank \#4618. MSC 74A20 (Theory of constitutive functions in solid mechanics), 74B20. arXiv physics.class-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** An elastic energy W is objective if W(RF) = W(F) for every proper rotation R, where F is the derivative of the deformation map. The squared stretch matrix FᵀF records stretch and forgets any such rotation (our own).
 
@@ -2982,7 +2982,7 @@
 
 **Remember:** Deforming crystal lattice vectors affinely by F derives continuum strain energy W(F) directly from atomic potentials.
 
-*True by definition.* Rank \#4153. MSC 74A25 (Molecular, statistical, and kinetic theories in solid mechanics), 74E15, 74N05. arXiv cond-mat.mtrl-sci, math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#7851. MSC 74A25 (Molecular, statistical, and kinetic theories in solid mechanics), 74E15, 74N05. arXiv cond-mat.mtrl-sci, math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Cauchy–Born rule assumes that under a smooth macroscopic deformation gradient F, every atomic lattice vector r<sub>i</sub> in a simple Bravais crystal deforms affinely to F r<sub>i</sub>, defining continuum stored energy W(F) as the interatomic energy per reference unit-cell volume.
 
@@ -3001,7 +3001,7 @@
 
 **Remember:** Saint-Venant’s curl-curl equation vanishes iff strain integrates to a displacement on simply connected regions.
 
-*Rules out counterexamples.* Rank \#4693. MSC 74A05 (Kinematics of deformation), 74B05. arXiv math.AP, physics.class-ph. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*Rules out counterexamples.* Rank \#8906. MSC 74A05 (Kinematics of deformation), 74B05. arXiv math.AP, physics.class-ph. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A planar strain is compatible if it is the symmetric gradient of one single-valued displacement on the whole region. The Saint-Venant condition on a strain with diagonal entries a, b and off-diagonal entry c is ∂²a/∂y² + ∂²b/∂x² = 2∂²c/∂x∂y.
 
@@ -3019,7 +3019,7 @@
 
 **Remember:** Subtracting spin commutators σ̇ − Wσ + σW cancels rigid rotation so rate constitutive laws stay frame-indifferent.
 
-*Rules out counterexamples.* Rank \#4719. MSC 74A20 (Theory of constitutive functions in solid mechanics), 74A10. arXiv physics.class-ph, math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#6732. MSC 74A20 (Theory of constitutive functions in solid mechanics), 74A10. arXiv physics.class-ph, math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An objective (corotational) stress rate, such as the Jaumann rate σ̊ = σ̇ − Wσ + σW where W = ½(∇v − ∇vᵀ) is the spin tensor, modifies the material time derivative of Cauchy stress so that it transforms as Q σ̊ Qᵀ under time-dependent rigid rotations Q(t).
 
@@ -3037,7 +3037,7 @@
 
 **Remember:** Splitting ε = ε<sup>e</sup> + ε\* converts any thermal, plastic, or phase misfit into an equivalent body force −div(C:ε\*).
 
-*True by definition.* Rank \#4746. MSC 74A60 (Micromechanical theories), 74M25. arXiv physics.class-ph, cond-mat.mtrl-sci. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#7301. MSC 74A60 (Micromechanical theories), 74M25. arXiv physics.class-ph, cond-mat.mtrl-sci. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** An eigenstrain ε\*(x) is any stress-free inelastic strain—such as thermal expansion, phase transformation, plastic slip, or lattice misfit—leaving elastic strain ε<sup>e</sup> = ε − ε\* and stress σ = C : (ε − ε\*).
 
@@ -3055,7 +3055,7 @@
 
 **Remember:** Second Piola–Kirchhoff stress S = (det F)F⁻¹σF⁻ᵀ pulls both indices back, preserving symmetry under finite strain.
 
-*True by definition.* Rank \#5414. MSC 74A10 (Stress). arXiv physics.class-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7526. MSC 74A10 (Stress). arXiv physics.class-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let F be the invertible, orientation-preserving derivative of a deformation and σ the current stress matrix. The second Piola–Kirchhoff stress S = (det F)F⁻¹σF⁻ᵀ pulls both indices of σ back, with F⁻¹ and its transpose on the two sides.
 
@@ -3071,7 +3071,7 @@
 
 **Remember:** Averaging atomic momentum flux and r<sub>ij</sub> ⊗ f<sub>ij</sub> dyads equates molecular forces with macroscopic Cauchy stress.
 
-*True by definition.* Rank \#8141. MSC 74A25 (Molecular, statistical, and kinetic theories in solid mechanics), 74A10. arXiv cond-mat.stat-mech, cond-mat.mtrl-sci. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#9260. MSC 74A25 (Molecular, statistical, and kinetic theories in solid mechanics), 74A10. arXiv cond-mat.stat-mech, cond-mat.mtrl-sci. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The virial stress over a homogeneous volume V of interacting atoms is σ = −(1/V) ∑<sub>i</sub> m<sub>i</sub> v<sub>i</sub> ⊗ v<sub>i</sub> + (1/(2V)) ∑<sub>i≠j</sub> r<sub>ij</sub> ⊗ f<sub>ij</sub>, combining kinetic momentum flux and pairwise interatomic force dyads.
 
@@ -3089,7 +3089,7 @@
 
 **Remember:** Adding a finite nonlocal or fracture-zone length D₀ breaks local scale invariance and yields Bažant’s size-effect law.
 
-*Rules out counterexamples.* Rank \#8949. MSC 74A30 (Nonsimple materials), 74A45. arXiv physics.class-ph, cond-mat.mtrl-sci. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Rules out counterexamples.* Rank \#10459. MSC 74A30 (Nonsimple materials), 74A45. arXiv physics.class-ph, cond-mat.mtrl-sci. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A nonlocal or energetic-size-effect continuum introduces an intrinsic material length scale ℓ (such as a fracture process zone size or nonlocal averaging radius) into the constitutive law, departing from scale-free classical local simple materials.
 
@@ -3107,7 +3107,7 @@
 
 **Remember:** Embedding each phase in the unknown effective medium and demanding zero mean perturbation fixes composite stiffness.
 
-*True by definition.* Rank \#8978. MSC 74A40 (Random materials and composite materials), 74E30. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#11216. MSC 74A40 (Random materials and composite materials), 74E30. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The self-consistent effective medium approximation embeds a representative grain of each constituent phase directly into an infinite homogeneous matrix having the unknown effective stiffness C\*, and demands that volume-averaged inclusion strain equals the applied macro-strain.
 
@@ -3126,7 +3126,7 @@
 
 **Remember:** Counting like-signed dislocations ρ<sub>G</sub> ∝ \|∇ε<sup>p\|</sup>/b introduces a plastic length scale explaining why smaller wires are stronger.
 
-*Makes the theorem clean to state or prove.* Rank \#10012. MSC 74A30 (Nonsimple materials), 74E15, 74C05. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#10975. MSC 74A30 (Nonsimple materials), 74E15, 74C05. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Geometrically necessary dislocations (GNDs) are net like-signed dislocations required to preserve lattice compatibility under a nonuniform plastic strain gradient, with density ρ<sub>G</sub> proportional to \|∇ε<sup>p\|</sup>/b.
 
@@ -3145,7 +3145,7 @@
 
 **Remember:** Iterating convected derivatives on strain rate A₁ builds an objective tensor basis for all higher-rate constitutive laws.
 
-*True by definition.* Rank \#10927. MSC 74A20 (Theory of constitutive functions in solid mechanics), 74D10. arXiv physics.class-ph, physics.flu-dyn. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#11756. MSC 74A20 (Theory of constitutive functions in solid mechanics), 74D10. arXiv physics.class-ph, physics.flu-dyn. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Rivlin–Ericksen tensors A₁ = ∇v + ∇vᵀ and A<sub>n+1</sub> = DA<sub>n</sub>/Dt + A<sub>n</sub> ∇v + (∇v)ᵀ A<sub>n</sub> are recursively defined convected time derivatives of the right Cauchy–Green tensor evaluated at the current configuration.
 
@@ -3163,7 +3163,7 @@
 
 **Remember:** Distinguishing stretching work Υ = γI + ∂γ/∂ε<sub>s</sub> from creation energy γ explains solid capillary tractions and nano-stiffness.
 
-*Rules out counterexamples.* Rank \#10948. MSC 74A50 (Structured surfaces and interfaces, coexistent phases). arXiv cond-mat.mtrl-sci, physics.class-ph. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Rules out counterexamples.* Rank \#6132. MSC 74A50 (Structured surfaces and interfaces, coexistent phases). arXiv cond-mat.mtrl-sci, physics.class-ph. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Gibbs’s surface stress tensor Υ measures reversible work per unit area to elastically stretch a pre-existing solid interface, differing from surface free energy γ (work to create new surface) by Shuttleworth’s derivative Υ = γI + ∂γ/∂ε<sub>s</sub>.
 
@@ -3181,7 +3181,7 @@
 
 **Remember:** Integrating force states over a finite horizon δ avoids crack-tip derivatives and frees Poisson’s ratio.
 
-*Makes the theorem clean to state or prove.* Rank \#10970. MSC 74A70 (Peridynamics), 74R10. arXiv math.AP, physics.class-ph. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#12356. MSC 74A70 (Peridynamics), 74R10. arXiv math.AP, physics.class-ph. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** State-based peridynamics replaces the local divergence div σ in momentum balance by an integral ∫<sub>H\_δ(x)</sub> (T\[x\]⟨x′−x⟩ − T\[x′\]⟨x−x′⟩) dV′ of force states over a finite neighborhood horizon H\_δ(x), where each bond’s force depends collectively on all bonds in the horizon.
 
@@ -3199,7 +3199,7 @@
 
 **Remember:** Cosserat continua add independent microrotation and couple-stress M, balancing skew stress by div M.
 
-*True by definition.* Rank \#13443. MSC 74A35 (Polar materials). arXiv physics.class-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#12496. MSC 74A35 (Polar materials). arXiv physics.class-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Cosserat (micropolar) continuum equips each material point with an independent microrotation vector φ in addition to displacement u, introducing a couple-stress tensor M that transmits torque per unit area across surfaces.
 
@@ -3218,7 +3218,7 @@
 
 **Remember:** Clamped displacements vanish on the boundary, eliminating rigid rotations so symmetric strain bounds gradients.
 
-*Rules out counterexamples.* Rank \#2836. MSC 74B05 (Classical linear elasticity), 74G45. arXiv math.AP, physics.class-ph. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#5297. MSC 74B05 (Classical linear elasticity), 74G45. arXiv math.AP, physics.class-ph. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Infinitesimal strain is the symmetric part of the displacement gradient. A clamped displacement is a limit of smooth displacements that vanish near the boundary, in mean square for the field and its first derivatives.
 
@@ -3234,7 +3234,7 @@
 
 **Remember:** Measuring strain as distance to proper rotations SO(d) rules out orientation-reversing folds in geometric rigidity.
 
-*Rules out counterexamples.* Rank \#8165. MSC 74B20 (Nonlinear elasticity). arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#9603. MSC 74B20 (Nonlinear elasticity). arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The strain of a deformation is the distance from its deformation gradient to the proper rotations, the rotations with determinant one. The deformation gradient is the matrix of first derivatives of the new position.
 
@@ -3252,7 +3252,7 @@
 
 **Remember:** Rank-one convexity (a ⊗ n):D²W:(a ⊗ n) &gt; 0 keeps the acoustic tensor positive and linearized waves real.
 
-*True by definition.* Rank \#9007. MSC 74B15 (Equations linearized about a deformed state (small deformations superposed on large)), 74B20. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#12031. MSC 74B15 (Equations linearized about a deformed state (small deformations superposed on large)), 74B20. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A stored energy W(F) is rank-one convex if t ↦ W(F + t a ⊗ n) is convex along every rank-one matrix line a ⊗ n; strict positivity (a ⊗ n) : D²W(F) : (a ⊗ n) &gt; 0 for all nonzero a, n is the Legendre–Hadamard strong ellipticity condition.
 
@@ -3270,7 +3270,7 @@
 
 **Remember:** Writing u = 4(1−ν)Φ − ∇(x·Φ + χ) with harmonic Φ, χ reduces coupled 3D Navier elasticity to scalar Laplace equations.
 
-*True by definition.* Rank \#9036. MSC 74B05 (Classical linear elasticity), 74G05. arXiv math.AP, physics.class-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#11729. MSC 74B05 (Classical linear elasticity), 74G05. arXiv math.AP, physics.class-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Papkovich–Neuber representation expresses a 3D isotropic linear elastic displacement field u as u = 4(1 − ν)Φ − ∇(x · Φ + χ) in terms of a harmonic vector potential Φ and a harmonic scalar potential χ.
 
@@ -3288,7 +3288,7 @@
 
 **Remember:** Linearizing finite elasticity about a static prestress shifts acoustic tensor eigenvalues linearly in initial stress σ₀.
 
-*Makes the theorem clean to state or prove.* Rank \#9072. MSC 74B10 (Linear elasticity with initial stresses), 74B15, 74J05. arXiv physics.class-ph, cond-mat.mtrl-sci. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#10261. MSC 74B10 (Linear elasticity with initial stresses), 74B15, 74J05. arXiv physics.class-ph, cond-mat.mtrl-sci. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Acoustoelasticity linearizes nonlinear hyperelasticity around a finite statically prestressed state, yielding an incremental acoustic tensor Q(n; σ₀) that depends on both initial stress σ₀ and third-order elastic constants.
 
@@ -3307,7 +3307,7 @@
 
 **Remember:** A volume-only energy W(F) = h(det F) collapses polyconvexity, quasiconvexity, and rank-one convexity to convex h.
 
-*True by definition.* Rank \#10985. MSC 74B20 (Nonlinear elasticity). arXiv math.AP, physics.class-ph. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#11061. MSC 74B20 (Nonlinear elasticity). arXiv math.AP, physics.class-ph. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A volume-only energy has W(F) = h(det F) for every real square matrix F of a fixed size. W is polyconvex if it is a convex function of the list of all minors of F, which includes det F. W is rank-one convex if it is convex along every line whose direction is a matrix of rank one.
 
@@ -3325,7 +3325,7 @@
 
 **Remember:** Plane stress frees out-of-plane strain to minimize energy, guaranteeing lower stored energy than plane strain.
 
-*True by definition. Confidence: medium.* Rank \#13151. MSC 74B05 (Classical linear elasticity). arXiv physics.class-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition. Confidence: medium.* Rank \#11032. MSC 74B05 (Classical linear elasticity). arXiv physics.class-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Fix the in-plane strain components and let the out-of-plane strain components vary. Plane stress chooses them so that the force per unit area across the plane vanishes, and plane strain sets them to zero.
 
@@ -3341,7 +3341,7 @@
 
 **Remember:** Factoring F = F<sub>e</sub> F<sub>p</sub> introduces a stress-free intermediate lattice state that decouples hyperelasticity from plastic flow.
 
-*Makes the theorem clean to state or prove.* Rank \#2859. MSC 74C15 (Large-strain, rate-independent theories of plasticity (including nonlinear plasticity)), 74A05. arXiv physics.class-ph, math.AP. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#2548. MSC 74C15 (Large-strain, rate-independent theories of plasticity (including nonlinear plasticity)), 74A05. arXiv physics.class-ph, math.AP. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Kröner–Lee multiplicative decomposition factors the finite deformation gradient as F = F<sub>e</sub> F<sub>p</sub>, mapping the reference body plastically via F<sub>p</sub> to an incompatible stress-free intermediate configuration and then elastically via F<sub>e</sub> to the deformed state.
 
@@ -3360,7 +3360,7 @@
 
 **Remember:** Replacing rigid Schmid switching by smooth power-law slip γ̇<sup>α</sup> = γ̇₀\|τ<sup>α</sup>/g<sup>α\|^m</sup> sgn(τ<sup>α</sup>) fixes unique active slip.
 
-*Rules out counterexamples.* Rank \#5443. MSC 74C20 (Large-strain, rate-dependent theories of plasticity), 74E15. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#9384. MSC 74C20 (Large-strain, rate-dependent theories of plasticity), 74E15. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** In finite-strain rate-dependent crystal plasticity, plastic velocity gradient L<sub>p</sub> = ∑\_α γ̇<sup>α</sup> (s<sup>α</sup> ⊗ m<sup>α</sup>) sums shear rates over slip systems α driven by the smooth power law γ̇<sup>α</sup> = γ̇₀ \|τ<sup>α</sup> / g<sup>α\|^m</sup> sgn(τ<sup>α</sup>) of resolved shear stress τ<sup>α</sup>.
 
@@ -3378,7 +3378,7 @@
 
 **Remember:** If a fixed self-equilibrated residual stress keeps cyclic elastic stresses inside yield, plastic dissipation stays finite.
 
-*True by definition.* Rank \#6337. MSC 74C05 (Small-strain, rate-independent theories of plasticity (including rigid-plastic and elasto-plastic materials)). arXiv math.AP, physics.class-ph. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#8410. MSC 74C05 (Small-strain, rate-independent theories of plasticity (including rigid-plastic and elasto-plastic materials)). arXiv math.AP, physics.class-ph. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** An elastoplastic structure undergoes elastic shakedown under a cyclic load domain if after finite initial plastic work it develops a time-independent self-equilibrated residual stress ρ\* such that the subsequent response is purely elastic.
 
@@ -3397,7 +3397,7 @@
 
 **Remember:** Relating objective stress rate linearly to strain rate σ̊ = C(σ):D models flow but can violate zero-work cycles.
 
-*Rules out counterexamples.* Rank \#10041. MSC 74C15 (Large-strain, rate-independent theories of plasticity (including nonlinear plasticity)), 74A20. arXiv physics.class-ph, math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#10769. MSC 74C15 (Large-strain, rate-independent theories of plasticity (including nonlinear plasticity)), 74A20. arXiv physics.class-ph, math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A hypoelastic material prescribes an objective stress rate as a linear function of the Eulerian rate-of-deformation tensor D, written σ̊ = C(σ) : D, without postulating a finite-strain stored energy potential.
 
@@ -3416,7 +3416,7 @@
 
 **Remember:** Trapping plastic work as heat ∂T/∂t ∝ τ γ̇ flips net hardening dτ/dγ &lt; 0, triggering rapid adiabatic shear-band localization.
 
-*True by definition.* Rank \#11004. MSC 74C20 (Large-strain, rate-dependent theories of plasticity), 74F05. arXiv physics.class-ph, cond-mat.mtrl-sci. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#11385. MSC 74C20 (Large-strain, rate-dependent theories of plasticity), 74F05. arXiv physics.class-ph, cond-mat.mtrl-sci. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** An adiabatic viscoplastic shear process converts a Taylor–Quinney fraction β of plastic work τ γ̇ directly into local temperature rise ρ c<sub>p</sub> Ṫ = β τ γ̇ because deformation outpaces thermal conduction.
 
@@ -3434,7 +3434,7 @@
 
 **Remember:** Tresca bounds max shear uᵀSu − vᵀSv ≤ T for all unit u, v, intersecting half-spaces so yield stays convex.
 
-*True by definition.* Rank \#12459. MSC 74C05 (Small-strain, rate-independent theories of plasticity (including rigid-plastic and elasto-plastic materials)). arXiv cond-mat.mtrl-sci. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#10019. MSC 74C05 (Small-strain, rate-independent theories of plasticity (including rigid-plastic and elasto-plastic materials)). arXiv cond-mat.mtrl-sci. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A symmetric stress S is in the Tresca elastic region with threshold T ≥ 0 if its extreme eigenvalues differ by at most T. Equivalently, uᵀSu − vᵀSv ≤ T for all unit vectors u and v, a family of linear inequalities in S (our own).
 
@@ -3450,7 +3450,7 @@
 
 **Remember:** Subdifferential flow for convex dissipation D makes force-rate pairs monotone by adding two supporting bounds.
 
-*True by definition.* Rank \#12472. MSC 74C05 (Small-strain, rate-independent theories of plasticity (including rigid-plastic and elasto-plastic materials)). arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#12085. MSC 74C05 (Small-strain, rate-independent theories of plasticity (including rigid-plastic and elasto-plastic materials)). arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a convex dissipation potential D, a force ξ is allowed at rate v if the plane through D(v) with slope ξ lies below D. In symbols, D(w) ≥ D(v) + ξ·(w − v) for every rate w. The flow law requires the negative stored-energy gradient to be an allowed force at the actual rate, at almost every time.
 
@@ -3468,7 +3468,7 @@
 
 **Remember:** Pulling stress back to material fibers, differentiating, and pushing forward yields Oldroyd’s objective convected derivative.
 
-*True by definition.* Rank \#7299. MSC 74D10 (Nonlinear constitutive equations for materials with memory), 74A20, 76A10. arXiv physics.class-ph, physics.flu-dyn. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9017. MSC 74D10 (Nonlinear constitutive equations for materials with memory), 74A20, 76A10. arXiv physics.class-ph, physics.flu-dyn. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The upper-convected (Oldroyd) time derivative A▽ = DA/Dt − (∇v)A − A(∇v)ᵀ is the push-forward of the material time derivative of the pulled-back tensor F⁻¹ A F⁻ᵀ.
 
@@ -3486,7 +3486,7 @@
 
 **Remember:** Upgrading Maxwell relaxation to upper-convected T + λ₁ T▽ = 2η₀(D + λ₂ D▽) predicts quadratic normal stress differences.
 
-*True by definition.* Rank \#9098. MSC 74D10 (Nonlinear constitutive equations for materials with memory), 76A10. arXiv physics.flu-dyn, cond-mat.soft. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#7650. MSC 74D10 (Nonlinear constitutive equations for materials with memory), 76A10. arXiv physics.flu-dyn, cond-mat.soft. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Oldroyd-B viscoelastic constitutive law couples upper-convected stress and strain-rate derivatives via T + λ₁ T▽ = 2η₀(D + λ₂ D▽), representing an elastic network of Hookean dumbbells suspended in a viscous matrix.
 
@@ -3504,7 +3504,7 @@
 
 **Remember:** Below percolation threshold p<sub>c</sub> no spanning solid cluster exists, forcing macroscopic stiffness to vanish until p &gt; p<sub>c</sub>.
 
-*True by definition.* Rank \#3432. MSC 74E35 (Random structure in solid mechanics), 74A40, 74Q20. arXiv cond-mat.dis-nn, math.PR. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#3775. MSC 74E35 (Random structure in solid mechanics), 74A40, 74Q20. arXiv cond-mat.dis-nn, math.PR. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The percolation threshold p<sub>c</sub> of a random lattice or porous medium is the critical solid occupation probability where an infinite sample-spanning connected cluster first appears with probability one.
 
@@ -3522,7 +3522,7 @@
 
 **Remember:** Counting dN particle coordinates against ½zN central contacts shows frictionless packings jam and gain rigidity at z<sub>c</sub> = 2d.
 
-*True by definition.* Rank \#4771. MSC 74E35 (Random structure in solid mechanics), 74E20. arXiv cond-mat.soft, cond-mat.dis-nn. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#5592. MSC 74E35 (Random structure in solid mechanics), 74E20. arXiv cond-mat.soft, cond-mat.dis-nn. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A disordered packing of N frictionless particles in d dimensions is isostatic (at the jamming threshold) when its average coordination number z matches Maxwell’s constraint-counting value z<sub>c</sub> = 2d.
 
@@ -3540,7 +3540,7 @@
 
 **Remember:** Expanding grain orientation density f(g) on SO(3) in harmonics computes polycrystalline stiffness from finite texture modes.
 
-*True by definition.* Rank \#9123. MSC 74E25 (Texture in solid mechanics), 74E10. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#7759. MSC 74E25 (Texture in solid mechanics), 74E10. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Crystallographic texture is quantified by an orientation distribution function (ODF) f(g) on the rotation group SO(3) giving the volume fraction of grains with lattice orientation g ∈ SO(3).
 
@@ -3558,7 +3558,7 @@
 
 **Remember:** Unilateral compressive grain contacts organize loads into sparse arching force chains that redirect vertical weight to walls.
 
-*Makes the theorem clean to state or prove.* Rank \#10066. MSC 74E20 (Granularity), 74E35. arXiv cond-mat.soft, physics.class-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#11336. MSC 74E20 (Granularity), 74E35. arXiv cond-mat.soft, physics.class-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A force chain is a quasi-linear filament of compressed grains carrying contact forces well above the spatial mean, embedded within a network of weakly loaded spectator grains shielded by arching.
 
@@ -3576,7 +3576,7 @@
 
 **Remember:** Modeling micro-stiffness C(x, ω) as a stationary ergodic random field makes macro-limit effective stiffness deterministic.
 
-*True by definition.* Rank \#10094. MSC 74E35 (Random structure in solid mechanics), 74Q05. arXiv math.PR, math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#1349. MSC 74E35 (Random structure in solid mechanics), 74Q05. arXiv math.PR, math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A stationary ergodic random elasticity field C(x, ω) has spatial distribution invariant under translations and satisfies Birkhoff’s ergodic property that spatial volume averages converge almost surely to ensemble expectations.
 
@@ -3594,7 +3594,7 @@
 
 **Remember:** Generalized effective stress σ = C:ε − αpI with α = 1 − K/K<sub>s</sub> couples elastic deformation to Darcy pore-pressure diffusion.
 
-*True by definition.* Rank \#2878. MSC 74F10 (Fluid-solid interactions (including aero- and hydro-elasticity, porosity, etc.)), 74L10, 35G40. arXiv physics.geo-ph, math.AP. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#2862. MSC 74F10 (Fluid-solid interactions (including aero- and hydro-elasticity, porosity, etc.)), 74L10, 35G40. arXiv physics.geo-ph, math.AP. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Biot’s linear poroelasticity generalizes effective stress to σ = C:ε − αpI with Biot–Willis coefficient α = 1 − K/K<sub>s</sub> and fluid-content increment ζ = α tr ε + p/M, paired with Darcy’s seepage law.
 
@@ -3612,7 +3612,7 @@
 
 **Remember:** Adding ½κ\|∇c\|² and misfit elasticity to non-convex f(c) selects a finite spinodal wavelength and elastically soft alignment.
 
-*True by definition.* Rank \#3463. MSC 74F25 (Chemical and reactive effects in solid mechanics), 74N20. arXiv cond-mat.mtrl-sci, math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#4446. MSC 74F25 (Chemical and reactive effects in solid mechanics), 74N20. arXiv cond-mat.mtrl-sci, math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Cahn–Hilliard free energy ∫ (f(c) + ½κ\|∇c\|² + W<sub>el</sub>(ε, c)) dV adds interfacial gradient energy and coherent lattice-misfit elasticity to a double-well chemical energy f(c), driving conserved diffusion ∂c/∂t = div(M ∇μ) with μ = δF/δc.
 
@@ -3630,7 +3630,7 @@
 
 **Remember:** Fixed network charges and electroneutrality trap counterions, creating Donnan osmotic pressure swelling charged gels.
 
-*True by definition.* Rank \#7329. MSC 74F20 (Mixture effects in solid mechanics), 74L15. arXiv cond-mat.soft, physics.bio-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5841. MSC 74F20 (Mixture effects in solid mechanics), 74L15. arXiv cond-mat.soft, physics.bio-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In a charged hydrogel or biological tissue mixture containing immobile fixed charges c<sub>f</sub>, Gibbs–Donnan equilibrium enforces local electroneutrality c\_+ − c\_- = c<sub>f</sub> and equal electrochemical potentials of mobile cations and anions with an external salt bath c\*.
 
@@ -3648,7 +3648,7 @@
 
 **Remember:** Shifting boundary vacancy energy by −σ<sub>n</sub> Ω drives Fickian diffusion across grains, yielding linear creep ε̇ ∝ σ/d².
 
-*True by definition.* Rank \#7354. MSC 74F25 (Chemical and reactive effects in solid mechanics), 74C10, 74E15. arXiv cond-mat.mtrl-sci. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#9304. MSC 74F25 (Chemical and reactive effects in solid mechanics), 74C10, 74E15. arXiv cond-mat.mtrl-sci. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Nabarro–Herring diffusional creep models a stressed crystal grain of size d whose boundary vacancy chemical potential shifts by −σ<sub>n</sub> Ω under normal traction σ<sub>n</sub> (atomic volume Ω), driving bulk lattice diffusion (or grain-boundary Coble diffusion).
 
@@ -3666,7 +3666,7 @@
 
 **Remember:** Coupling polarization to strain gradient P<sub>i</sub> = μ<sub>ijkl</sub> ∂<sub>l</sub> ε<sub>jk</sub> uses an even rank-4 tensor allowed in every crystal.
 
-*True by definition.* Rank \#8183. MSC 74F15 (Electromagnetic effects in solid mechanics), 74A30. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8352. MSC 74F15 (Electromagnetic effects in solid mechanics), 74A30. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Flexoelectricity couples electric polarization linearly to spatial strain gradients via P<sub>i</sub> = μ<sub>ijkl</sub> ∂ε<sub>jk</sub>/∂x<sub>l</sub>, governed by a fourth-rank polar flexoelectric tensor μ<sub>ijkl</sub>.
 
@@ -3684,7 +3684,7 @@
 
 **Remember:** Coupling strain rate −β T₀ tr ε̇ into heat diffusion proves vibrating elastic beams irreversibly dissipate energy into heat.
 
-*True by definition.* Rank \#9153. MSC 74F05 (Thermal effects in solid mechanics), 74H45. arXiv physics.class-ph, cond-mat.mtrl-sci. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#11805. MSC 74F05 (Thermal effects in solid mechanics), 74H45. arXiv physics.class-ph, cond-mat.mtrl-sci. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Coupled linear thermoelasticity pairs Duhamel–Neumann stress σ = C:ε − β(T − T₀)I with the coupled heat equation ρ c<sub>v</sub> Ṫ + β T₀ tr ε̇ = k ΔT, where compression heats the solid and tension cools it.
 
@@ -3702,7 +3702,7 @@
 
 **Remember:** Electric enthalpy H(ε, E) = ½ε:C:ε − e:E:ε − ½E·κ·E forces direct and converse piezoelectric tensors to match.
 
-*True by definition.* Rank \#13069. MSC 74F15 (Electromagnetic effects in solid mechanics). arXiv physics.class-ph, cond-mat.mtrl-sci. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#6914. MSC 74F15 (Electromagnetic effects in solid mechanics). arXiv physics.class-ph, cond-mat.mtrl-sci. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In linear piezoelectricity, the electric enthalpy density H(ε, E) Legendre-transforms internal energy from electric displacement D to electric field E so that stress is σ = ∂H/∂ε and displacement is D = −∂H/∂E.
 
@@ -3721,7 +3721,7 @@
 
 **Remember:** Recasting elastic equilibrium as a coercive weak form on H¹ invokes Lax–Milgram for instant existence.
 
-*True by definition.* Rank \#1755. MSC 74G22 (Existence of solutions of equilibrium problems in solid mechanics), 74G30. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#2128. MSC 74G22 (Existence of solutions of equilibrium problems in solid mechanics), 74G30. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A weak formulation of linear elasticity asks for u in a Sobolev Hilbert space V such that the strain-energy bilinear form a(u, v) = ∫ σ(u):ε(v) dV equals the load functional ℓ(v) for all test fields v ∈ V.
 
@@ -3739,7 +3739,7 @@
 
 **Remember:** Bounding strain energy in W<sup>1,p</sup> automatically controls higher L<sup>q</sup> integrability or pointwise continuity.
 
-*Makes the theorem clean to state or prove.* Rank \#2900. MSC 74G40 (Regularity of solutions of equilibrium problems in solid mechanics), 46E35. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#4516. MSC 74G40 (Regularity of solutions of equilibrium problems in solid mechanics), 46E35. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Sobolev inequalities bound the L<sup>p\*</sup> norm (for p &lt; n) or Hölder continuity norm (for p &gt; n) of a displacement field u on an n-dimensional domain by its W<sup>1,p</sup> gradient norm.
 
@@ -3757,7 +3757,7 @@
 
 **Remember:** Varying displacement, strain, and stress independently via Lagrange multipliers recovers all three elasticity laws.
 
-*True by definition.* Rank \#5469. MSC 74G65 (Energy minimization in equilibrium problems in solid mechanics), 74S05. arXiv math.NA, physics.class-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#8340. MSC 74G65 (Energy minimization in equilibrium problems in solid mechanics), 74S05. arXiv math.NA, physics.class-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Hu–Washizu three-field variational principle defines a generalized functional of independent displacement u, strain ε, and stress σ fields by appending the strain-displacement constraint ε = sym(∇u) with stress σ as Lagrange multiplier.
 
@@ -3775,7 +3775,7 @@
 
 **Remember:** Expressing torsional rigidity as a variational supremum lets Schwarz symmetrization prove disks are stiffest.
 
-*True by definition.* Rank \#5499. MSC 74G45 (Bounds for solutions of equilibrium problems in solid mechanics), 74G65. arXiv math.AP, physics.class-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#7792. MSC 74G45 (Bounds for solutions of equilibrium problems in solid mechanics), 74G65. arXiv math.AP, physics.class-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Saint-Venant’s torsional rigidity P of a simply connected cross section D is the variational supremum 4 sup<sub>f ∈ H₀¹(D)</sub> (∫<sub>D</sub> f dA)² / ∫<sub>D</sub> \|∇f\|² dA of Prandtl stress-function trial fields.
 
@@ -3793,7 +3793,7 @@
 
 **Remember:** Pure-traction elasticity has a solution if and only if body and surface loads do zero work on rigid motions.
 
-*Rules out counterexamples.* Rank \#6362. MSC 74G22 (Existence of solutions of equilibrium problems in solid mechanics), 74B05. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#10610. MSC 74G22 (Existence of solutions of equilibrium problems in solid mechanics), 74B05. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In the pure-traction (Neumann) problem of linear elasticity, the six-dimensional space R of infinitesimal rigid displacements is the kernel of the strain operator, and loads orthogonal to R are called equilibrated.
 
@@ -3811,7 +3811,7 @@
 
 **Remember:** Reducing 2D elasticity to the elliptic biharmonic PDE ∇⁴φ = 0 guarantees analytic interior stress fields.
 
-*True by definition.* Rank \#10121. MSC 74G40 (Regularity of solutions of equilibrium problems in solid mechanics), 74G05. arXiv math.AP, physics.class-ph. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#6261. MSC 74G40 (Regularity of solutions of equilibrium problems in solid mechanics), 74G05. arXiv math.AP, physics.class-ph. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The biharmonic equation ∇⁴φ = Δ(Δφ) = 0 is the fourth-order elliptic PDE governing both the Airy stress function in unloaded 2D linear elasticity and the deflection of unloaded isotropic thin plates.
 
@@ -3829,7 +3829,7 @@
 
 **Remember:** Reducing degenerate elastic potentials to fold and cusp normal forms classifies snap-through multiplicity.
 
-*Makes the theorem clean to state or prove.* Rank \#10152. MSC 74G35 (Multiplicity of solutions of equilibrium problems in solid mechanics), 74G60. arXiv math.DS, physics.class-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#9472. MSC 74G35 (Multiplicity of solutions of equilibrium problems in solid mechanics), 74G60. arXiv math.DS, physics.class-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Elementary catastrophe theory classifies local critical-point degeneracies of smooth parametrized potential energies V(q; λ) up to smooth coordinate changes into universal polynomial normal forms such as the fold and cusp.
 
@@ -3847,7 +3847,7 @@
 
 **Remember:** Separating the biharmonic Airy function in polar Fourier modes solves every circular-arc 2D elasticity problem.
 
-*Makes the theorem clean to state or prove.* Rank \#11021. MSC 74G05 (Explicit solutions of equilibrium problems in solid mechanics), 74B05. arXiv physics.class-ph, math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#11517. MSC 74G05 (Explicit solutions of equilibrium problems in solid mechanics), 74B05. arXiv physics.class-ph, math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Michell solution is the complete separated polar-coordinate (r, θ) Fourier-series basis of biharmonic Airy stress functions φ(r, θ) satisfying ∇⁴φ = 0 in planar linear elasticity.
 
@@ -3865,7 +3865,7 @@
 
 **Remember:** Reproducing constant-strain states across arbitrary multi-element patches rules out non-convergent elements.
 
-*Rules out counterexamples.* Rank \#11885. MSC 74G15 (Numerical approximation of solutions of equilibrium problems in solid mechanics), 74S05. arXiv math.NA, physics.comp-ph. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#12383. MSC 74G15 (Numerical approximation of solutions of equilibrium problems in solid mechanics), 74S05. arXiv math.NA, physics.comp-ph. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Bruce Irons’s patch test applies linear boundary displacements corresponding to an arbitrary constant strain field to a small irregular patch of finite elements with at least one interior node, checking whether the discrete solver reproduces the exact constant stress.
 
@@ -3883,7 +3883,7 @@
 
 **Remember:** Kelvin’s Green tensor G(x) solves elasticity for a point load, building any bulk displacement by convolution.
 
-*True by definition.* Rank \#12485. MSC 74G05 (Explicit solutions of equilibrium problems in solid mechanics), 74B05. arXiv math.AP, physics.class-ph. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#3210. MSC 74G05 (Explicit solutions of equilibrium problems in solid mechanics), 74B05. arXiv math.AP, physics.class-ph. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Kelvin fundamental solution G(x) of 3D isotropic Navier elasticity is the decaying 3×3 matrix field satisfying −div(C : ε(G e<sub>k</sub>)) = δ(x) e<sub>k</sub> in ℝ³, explicitly G<sub>ij</sub>(x) = \[1/(16πμ(1 − ν)r)\]\[(3 − 4ν)δ<sub>ij</sub> + x<sub>i</sub> x<sub>j</sub> / r²\].
 
@@ -3901,7 +3901,7 @@
 
 **Remember:** Measuring full interior strains turns nonlinear elasticity inversion into a first-order transport PDE for μ(x).
 
-*Makes the theorem clean to state or prove.* Rank \#12503. MSC 74G75 (Inverse problems in equilibrium solid mechanics), 74L15. arXiv physics.med-ph, math.AP. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#9307. MSC 74G75 (Inverse problems in equilibrium solid mechanics), 74L15. arXiv physics.med-ph, math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Elastography is the inverse equilibrium problem of reconstructing the spatially varying shear modulus μ(x) of a soft solid from internal displacement fields measured under known static or low-frequency loading.
 
@@ -3919,7 +3919,7 @@
 
 **Remember:** Half boundary work maximizes load work minus energy, so stiffer solids reduce boundary compliance monotonically.
 
-*True by definition.* Rank \#13467. MSC 74G75 (Inverse problems in equilibrium solid mechanics), 74G65. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#12559. MSC 74G75 (Inverse problems in equilibrium solid mechanics), 74G65. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a fixed boundary force, the trial value of a displacement is the applied work of the force through it minus its stored energy. Trial displacements vanish on the clamped boundary. The work of the force is its work through the equilibrium displacement.
 
@@ -3935,7 +3935,7 @@
 
 **Remember:** Integrating energy over a backward cone of slope c<sub>P</sub> proves disturbances never outrun the fastest wave.
 
-*True by definition.* Rank \#3496. MSC 74H25 (Uniqueness of solutions of dynamical problems in solid mechanics), 74J05, 35L05. arXiv math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#2352. MSC 74H25 (Uniqueness of solutions of dynamical problems in solid mechanics), 74J05, 35L05. arXiv math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a hyperbolic elastodynamic system with maximum characteristic wave speed c<sub>P</sub>, the backward domain of dependence of (x₀, t₀) is the solid cone {(x, t) : \|x − x₀\| ≤ c<sub>P</sub>(t₀ − t)}.
 
@@ -3953,7 +3953,7 @@
 
 **Remember:** Fourier-transforming autocorrelation maps stationary random loads through \|H(ω)\|² to exact mean-square response.
 
-*True by definition.* Rank \#4181. MSC 74H50 (Random vibrations in dynamical problems in solid mechanics), 60G10. arXiv math.PR, physics.class-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#3427. MSC 74H50 (Random vibrations in dynamical problems in solid mechanics), 60G10. arXiv math.PR, physics.class-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Wiener–Khinchin theorem defines the power spectral density S<sub>X</sub>(ω) of a wide-sense stationary random excitation X(t) as the Fourier transform of its autocorrelation function R<sub>X</sub>(τ) = E\[X(t) X(t + τ)\].
 
@@ -3971,7 +3971,7 @@
 
 **Remember:** Self-adjoint 1D bar vibration operators produce complete orthogonal eigenbases whose two-BC spectra recover ρ(x).
 
-*Makes the theorem clean to state or prove.* Rank \#4806. MSC 74H75 (Inverse problems in dynamical solid mechanics), 34B24. arXiv math.SP, math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#6481. MSC 74H75 (Inverse problems in dynamical solid mechanics), 34B24. arXiv math.SP, math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A regular Sturm–Liouville problem −(p(x) y′)′ + q(x) y = λ w(x) y with separated endpoint conditions governs longitudinal and torsional vibrations of inhomogeneous elastic rods of stiffness p(x) and mass density w(x).
 
@@ -3989,7 +3989,7 @@
 
 **Remember:** In inviscid Burgers-type elasticity, faster compressed peaks overtake troughs so ∂u/∂x blows up in finite time.
 
-*Rules out counterexamples.* Rank \#5528. MSC 74H35 (Singularities, blow-up, stress concentrations for dynamical problems in solid mechanics), 74J40, 35L67. arXiv math.AP, physics.class-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Rules out counterexamples.* Rank \#2320. MSC 74H35 (Singularities, blow-up, stress concentrations for dynamical problems in solid mechanics), 74J40, 35L67. arXiv math.AP, physics.class-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The inviscid Burgers equation ∂<sub>t</sub> v + v ∂<sub>x</sub> v = 0 is the canonical simple-wave reduction of 1D nonlinear elastodynamics when local wave speed c(ε) varies genuinely with strain ε.
 
@@ -4007,7 +4007,7 @@
 
 **Remember:** Aerodynamic lift breaks stiffness symmetry, letting modes coalesce into flutter even without static buckling.
 
-*Rules out counterexamples.* Rank \#6389. MSC 74H55 (Stability of dynamical problems in solid mechanics), 74F10, 70J25. arXiv physics.flu-dyn, physics.class-ph. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#6592. MSC 74H55 (Stability of dynamical problems in solid mechanics), 74F10, 70J25. arXiv physics.flu-dyn, physics.class-ph. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Aeroelasticity couples structural inertia and elastic stiffness to non-conservative flow-induced aerodynamic loads, producing an unsymmetric effective stiffness matrix K − q A(U) depending on flow speed U.
 
@@ -4025,7 +4025,7 @@
 
 **Remember:** Lifting stochastic oscillators to a deterministic PDE for p(x, v, t) yields exact Gibbs stationary distributions.
 
-*Makes the theorem clean to state or prove.* Rank \#6417. MSC 74H50 (Random vibrations in dynamical problems in solid mechanics), 35Q84. arXiv math.PR, cond-mat.stat-mech. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#8335. MSC 74H50 (Random vibrations in dynamical problems in solid mechanics), 35Q84. arXiv math.PR, cond-mat.stat-mech. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Fokker–Planck (Kolmogorov forward) equation is the linear parabolic PDE governing the evolution of the joint phase-space probability density p(x, v, t) of a nonlinear mechanical oscillator driven by white-noise forcing.
 
@@ -4043,7 +4043,7 @@
 
 **Remember:** Integrating positive velocity flux ∫₀<sup>∞</sup> v p(u, v) dv gives the exact mean rate of random stress exceedances.
 
-*True by definition.* Rank \#8205. MSC 74H50 (Random vibrations in dynamical problems in solid mechanics), 60G15, 70L05. arXiv math.PR, physics.class-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#10046. MSC 74H50 (Random vibrations in dynamical problems in solid mechanics), 60G15, 70L05. arXiv math.PR, physics.class-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Rice’s upcrossing formula gives the expected number of upward crossings per unit time of a stress or deflection level u by a smooth stationary random vibration X(t) as ν⁺(u) = ∫₀<sup>∞</sup> v p<sub>X, Ẋ</sub>(u, v) dv.
 
@@ -4061,7 +4061,7 @@
 
 **Remember:** A load outrunning elastic wave speed c focuses wavelets onto a singular Mach cone of half-angle arcsin(c/v).
 
-*True by definition.* Rank \#11043. MSC 74H35 (Singularities, blow-up, stress concentrations for dynamical problems in solid mechanics), 74J10. arXiv physics.class-ph, math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#6532. MSC 74H35 (Singularities, blow-up, stress concentrations for dynamical problems in solid mechanics), 74J10. arXiv physics.class-ph, math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Mach wave (or Mach cone) in an elastic medium is the conical envelope of elementary wavelets radiated by a concentrated load moving at speed v exceeding the shear speed c<sub>S</sub> or longitudinal speed c<sub>P</sub>.
 
@@ -4079,7 +4079,7 @@
 
 **Remember:** Eliminating unloaded interior degrees of freedom via static stiffness slashes structural vibration model size.
 
-*Makes the theorem clean to state or prove.* Rank \#11910. MSC 74H15 (Numerical approximation of solutions of dynamical problems in solid mechanics), 74S05. arXiv math.NA, physics.comp-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#12129. MSC 74H15 (Numerical approximation of solutions of dynamical problems in solid mechanics), 74S05. arXiv math.NA, physics.comp-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Guyan (static) reduction partitions structural degrees of freedom into retained master coordinates u<sub>m</sub> and omitted slave coordinates u<sub>s</sub>, expressing u<sub>s</sub> = −K<sub>ss</sub>⁻¹ K<sub>sm</sub> u<sub>m</sub> by neglecting slave inertia in the partitioned stiffness block.
 
@@ -4097,7 +4097,7 @@
 
 **Remember:** Balancing nonlinear steepening u u<sub>x</sub> against geometric dispersion u<sub>xxx</sub> locks pulses into stable sech² solitons.
 
-*True by definition.* Rank \#2036. MSC 74J35 (Solitary waves in solid mechanics), 35Q53. arXiv nlin.SI, math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#2416. MSC 74J35 (Solitary waves in solid mechanics), 35Q53. arXiv nlin.SI, math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Korteweg–de Vries (KdV) equation u<sub>t</sub> + 6 u u<sub>x</sub> + u<sub>xxx</sub> = 0 is the universal long-wave, weak-nonlinearity reduction of dispersive elastic rods, shells, and nonlinear atomic chains.
 
@@ -4115,7 +4115,7 @@
 
 **Remember:** Factoring crystal waves as u(x) = e<sup>ik·x</sup> U(x) compresses an infinite lattice to one Brillouin-zone cell.
 
-*True by definition.* Rank \#2502. MSC 74J05 (Linear waves in solid mechanics), 74Q10. arXiv cond-mat.mtrl-sci, math.SP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2611. MSC 74J05 (Linear waves in solid mechanics), 74Q10. arXiv cond-mat.mtrl-sci, math.SP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Bloch’s theorem writes every time-harmonic elastic eigenwave in a spatially periodic composite or phononic crystal as a plane-wave phase e<sup>ik·x</sup> times a lattice-periodic amplitude U<sub>k</sub>(x).
 
@@ -4133,7 +4133,7 @@
 
 **Remember:** Requiring entropy growth across a shock forces characteristics to impinge from both sides, banning rarefactions.
 
-*Rules out counterexamples.* Rank \#4205. MSC 74J40 (Shocks and related discontinuities in solid mechanics), 35L65. arXiv math.AP, physics.class-ph. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#3099. MSC 74J40 (Shocks and related discontinuities in solid mechanics), 35L65. arXiv math.AP, physics.class-ph. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The thermodynamic shock admissibility (Lax entropy) condition requires a weak shock discontinuity to dissipate mechanical energy into positive entropy production \[\[s\]\] ≥ 0, equivalently c(ε<sub>R</sub>) &lt; U &lt; c(ε<sub>L</sub>) for convex stress-strain laws.
 
@@ -4151,7 +4151,7 @@
 
 **Remember:** Mid-plane reflection symmetry decouples guided plate waves into symmetric (S) and antisymmetric (A) Lamb modes.
 
-*True by definition.* Rank \#5555. MSC 74J15 (Surface waves in solid mechanics), 74K20. arXiv physics.class-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5991. MSC 74J15 (Surface waves in solid mechanics), 74K20. arXiv physics.class-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Rayleigh–Lamb waves are plane-strain guided elastic waves propagating along a traction-free elastic plate of thickness 2h, classified by mid-plane reflection parity into symmetric (extensional) and antisymmetric (flexural) modes.
 
@@ -4169,7 +4169,7 @@
 
 **Remember:** Integrating slowness 1/c along ray paths turns boundary arrival times into an invertible Radon transform.
 
-*Makes the theorem clean to state or prove.* Rank \#5585. MSC 74J25 (Inverse problems for waves in solid mechanics), 86A15. arXiv physics.geo-ph, math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#4574. MSC 74J25 (Inverse problems for waves in solid mechanics), 86A15. arXiv physics.geo-ph, math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Seismic travel-time tomography parameterizes an inhomogeneous solid by slowness s(x) = 1/c(x) so the arrival time along a ray γ equals the linear line integral T(γ) = ∫\_γ s(x) dℓ.
 
@@ -4187,7 +4187,7 @@
 
 **Remember:** Matching horizontal slowness and four continuity conditions fixes all reflected and transmitted P and S amplitudes.
 
-*True by definition.* Rank \#6443. MSC 74J20 (Wave scattering in solid mechanics), 86A15. arXiv physics.geo-ph, physics.class-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4934. MSC 74J20 (Wave scattering in solid mechanics), 86A15. arXiv physics.geo-ph, physics.class-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Zoeppritz equations are the 4×4 linear algebraic system equating normal and tangential displacements and tractions across a welded plane interface between two isotropic elastic half-spaces under an oblique plane wave.
 
@@ -4205,7 +4205,7 @@
 
 **Remember:** Harmonic atom springs on a periodic substrate yield sine-Gordon kink solitons modeling mobile dislocations.
 
-*True by definition.* Rank \#6478. MSC 74J35 (Solitary waves in solid mechanics), 74E15. arXiv cond-mat.mtrl-sci, nlin.PS. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#8840. MSC 74J35 (Solitary waves in solid mechanics), 74E15. arXiv cond-mat.mtrl-sci, nlin.PS. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Frenkel–Kontorova model couples a 1D chain of harmonically linked atoms to a sinusoidal substrate potential, whose continuum limit is the integrable sine-Gordon PDE φ<sub>tt</sub> − c² φ<sub>xx</sub> + ω₀² sin φ = 0.
 
@@ -4223,7 +4223,7 @@
 
 **Remember:** Second-order time invariance lets time-reversed boundary recordings retrace scatterers back onto an unknown source.
 
-*True by definition.* Rank \#6509. MSC 74J25 (Inverse problems for waves in solid mechanics), 74J20. arXiv physics.class-ph, math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8406. MSC 74J25 (Inverse problems for waves in solid mechanics), 74J20. arXiv physics.class-ph, math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A time-reversal mirror records elastic waves arriving at a boundary array over \[0, T\], reverses the recordings in time as u(x, T − t), and re-emits them into the same lossless heterogeneous solid.
 
@@ -4241,7 +4241,7 @@
 
 **Remember:** A slower surface layer over a stiff substrate traps SH waves by total reflection into dispersive Love modes.
 
-*Rules out counterexamples.* Rank \#8233. MSC 74J15 (Surface waves in solid mechanics), 86A15. arXiv physics.geo-ph, physics.class-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#6849. MSC 74J15 (Surface waves in solid mechanics), 86A15. arXiv physics.geo-ph, physics.class-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Love wave is a horizontally polarized transverse surface wave (SH mode) guided inside a surface layer of shear speed c₁ bonded to a faster elastic half-space of shear speed c₂ &gt; c₁.
 
@@ -4259,7 +4259,7 @@
 
 **Remember:** Helmholtz potentials split displacement into curl-free and div-free parts, decoupling P-waves and S-waves.
 
-*Makes the theorem clean to state or prove.* Rank \#10180. MSC 74J10 (Bulk waves in solid mechanics). arXiv math.AP. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#10594. MSC 74J10 (Bulk waves in solid mechanics). arXiv math.AP. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Helmholtz potentials of a planar displacement are two scalar functions that build it. The displacement is the gradient of the first plus the gradient of the second rotated through a right angle.
 
@@ -4275,7 +4275,7 @@
 
 **Remember:** Contracting stiffness with direction n gives symmetric Γ<sub>ik</sub> = C<sub>ijkl</sub> n<sub>j</sub> n<sub>l</sub> whose eigenpairs give wave speeds.
 
-*True by definition.* Rank \#10214. MSC 74J10 (Bulk waves in solid mechanics), 74E10. arXiv physics.class-ph, cond-mat.mtrl-sci. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#10966. MSC 74J10 (Bulk waves in solid mechanics), 74E10. arXiv physics.class-ph, cond-mat.mtrl-sci. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a plane wave propagating along unit direction n in an anisotropic elastic solid of stiffness C and density ρ, the Christoffel acoustic tensor is the 3×3 matrix Γ<sub>ik</sub>(n) = C<sub>ijkl</sub> n<sub>j</sub> n<sub>l</sub>.
 
@@ -4294,7 +4294,7 @@
 
 **Remember:** Quadratic elastic stress βε² lets a pure sine wave pump energy into a 2ω harmonic growing linearly in distance.
 
-*True by definition.* Rank \#11062. MSC 74J30 (Nonlinear waves in solid mechanics), 74B20. arXiv physics.class-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#10806. MSC 74J30 (Nonlinear waves in solid mechanics), 74B20. arXiv physics.class-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In weakly nonlinear elastodynamics, expanding stress as σ(ε) = E(ε + ½β ε²) introduces the acoustic nonlinearity parameter β measuring third-order elastic constants and lattice anharmonicity.
 
@@ -4312,7 +4312,7 @@
 
 **Remember:** Matching evanescent P and S potentials at a welded interface traps a Stoneley wave below both shear speeds.
 
-*True by definition.* Rank \#11562. MSC 74J15 (Surface waves in solid mechanics), 74F10. arXiv physics.class-ph, physics.geo-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#10454. MSC 74J15 (Surface waves in solid mechanics), 74F10. arXiv physics.class-ph, physics.geo-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Stoneley wave (or Scholte wave at a fluid-solid boundary) is an interface-guided elastic wave formed by coupling exponentially decaying P and S potentials on both sides of a bonded plane interface.
 
@@ -4330,7 +4330,7 @@
 
 **Remember:** Balancing linear-in-h misfit elastic energy against logarithmic dislocation energy fixes critical film thickness.
 
-*True by definition.* Rank \#9185. MSC 74K35 (Thin films), 74E15. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#6584. MSC 74K35 (Thin films), 74E15. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In coherent epitaxial growth, a crystalline thin film adopts the lattice spacing of its substrate, storing uniform elastic misfit strain ε<sub>m</sub> = (a<sub>s</sub> − a<sub>f</sub>)/a<sub>f</sub> proportional to thickness h.
 
@@ -4348,7 +4348,7 @@
 
 **Remember:** A compressed film buckles off its substrate and peels whenever blister energy release beats adhesion Γ.
 
-*True by definition.* Rank \#10249. MSC 74K35 (Thin films), 74R10. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#8298. MSC 74K35 (Thin films), 74R10. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Thin-film buckle-driven delamination couples clamped-plate buckling of a debonded compressed film strip (width 2b, thickness h) to interfacial fracture toughness Γ at the blister front.
 
@@ -4366,7 +4366,7 @@
 
 **Remember:** Adding ½∇w ⊗ ∇w to membrane strain turns zero stretching into det D²w = 0, forbidding double curvature.
 
-*Rules out counterexamples.* Rank \#12965. MSC 74K20 (Plates). arXiv math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Rules out counterexamples.* Rank \#12343. MSC 74K20 (Plates). arXiv math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a flat plate with in-plane displacement u and height w, membrane strain is the symmetric gradient of u plus ½∇w ⊗ ∇w, an outer product. The slope term records the stretching forced by bending the plate into the height w (our own).
 
@@ -4384,7 +4384,7 @@
 
 **Remember:** Measuring shell deformation by mid-surface metric and curvature splits energy into h-stretching and h³-bending.
 
-*True by definition.* Rank \#13277. MSC 74K25 (Shells). arXiv math.AP, physics.class-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#9856. MSC 74K25 (Shells). arXiv math.AP, physics.class-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In Koiter’s thin-shell model, deformation of a curved shell of thickness h is measured by the change of the mid-surface first fundamental form (membrane strain γ) and the change of its second fundamental form (bending curvature change ρ).
 
@@ -4403,7 +4403,7 @@
 
 **Remember:** Love numbers h, k, l ratio elastic uplift and gravity to tidal potential, making each harmonic mode algebraic.
 
-*True by definition.* Rank \#10277. MSC 74L05 (Geophysical solid mechanics), 86A20, 86A04. arXiv physics.geo-ph, astro-ph.EP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#8202. MSC 74L05 (Geophysical solid mechanics), 86A20, 86A04. arXiv physics.geo-ph, astro-ph.EP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The tidal Love numbers h<sub>n</sub>, k<sub>n</sub>, and l<sub>n</sub> are dimensionless proportionality constants relating the radial surface displacement, the additional gravitational potential from mass redistribution, and the horizontal displacement of a self-gravitating elastic sphere to a degree-n tidal potential U<sub>n</sub>.
 
@@ -4421,7 +4421,7 @@
 
 **Remember:** Signorini’s u<sub>n</sub> ≤ 0, σ<sub>n</sub> ≤ 0, u<sub>n</sub> σ<sub>n</sub> = 0 turns free-boundary contact into one convex variational inequality.
 
-*True by definition.* Rank \#5617. MSC 74M15 (Contact in solid mechanics), 74G22, 35L87. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#7151. MSC 74M15 (Contact in solid mechanics), 74G22, 35L87. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Signorini contact problem restricts admissible elastic displacements to the closed convex cone K = {v : v<sub>n</sub> ≤ 0 on Γ<sub>c</sub>}, encoding unilateral non-penetration, non-adhesive pressure σ<sub>n</sub> ≤ 0, and complementarity u<sub>n</sub> σ<sub>n</sub> = 0.
 
@@ -4440,7 +4440,7 @@
 
 **Remember:** Configurational force f = (σ·b) × s evaluates any crystal dislocation’s driving force by one cross product.
 
-*True by definition.* Rank \#7388. MSC 74M25 (Micromechanics of solids), 74E15. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#5506. MSC 74M25 (Micromechanics of solids), 74E15. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a crystal dislocation line with unit tangent sense vector s and Burgers vector b inside a Cauchy stress field σ, the Peach–Koehler force per unit length is f = (σ · b) × s.
 
@@ -4458,7 +4458,7 @@
 
 **Remember:** Assigning a uniform stress-free eigenstrain ε\* to an ellipsoid produces a constant interior strain ε = S : ε\*.
 
-*True by definition.* Rank \#9214. MSC 74M25 (Micromechanics of solids), 74E30. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#11775. MSC 74M25 (Micromechanics of solids), 74E30. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** An eigenstrain ε\* is a prescribed stress-free inelastic strain (such as thermal expansion or phase transformation) inside an ellipsoidal inclusion embedded in an infinite linear elastic matrix.
 
@@ -4476,7 +4476,7 @@
 
 **Remember:** Letting friction depend on slip speed v and contact age θ turns stick-slip onset into a stiffness threshold.
 
-*Makes the theorem clean to state or prove.* Rank \#10299. MSC 74M10 (Friction in solid mechanics), 74L05. arXiv physics.geo-ph, nlin.CD. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#10058. MSC 74M10 (Friction in solid mechanics), 74L05. arXiv physics.geo-ph, nlin.CD. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Dieterich–Ruina rate-and-state friction law defines the friction coefficient μ(v, θ) = μ₀ + a ln(v/v₀) + b ln(v₀ θ / D<sub>c</sub>) as a smooth function of instantaneous slip rate v and an evolving contact maturity state θ satisfying dθ/dt = 1 − v θ / D<sub>c</sub>.
 
@@ -4494,7 +4494,7 @@
 
 **Remember:** Rigid unilateral contact with Coulomb friction can lose existence or uniqueness, forcing compliance or impacts.
 
-*Rules out counterexamples.* Rank \#11084. MSC 74M10 (Friction in solid mechanics), 70E55, 70E18. arXiv physics.class-ph, math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#11168. MSC 74M10 (Friction in solid mechanics), 70E55, 70E18. arXiv physics.class-ph, math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Painlevé paradox occurs in a rigid body sliding with Coulomb friction against a unilateral obstacle when the kinematic coupling between tangential friction and normal acceleration makes the effective normal inertia coefficient negative.
 
@@ -4512,7 +4512,7 @@
 
 **Remember:** Adding −π a² Δγ adhesion to Hertz energy gives pull-off force (3/2)π R Δγ independent of elastic modulus.
 
-*True by definition.* Rank \#11110. MSC 74M15 (Contact in solid mechanics), 74R10. arXiv cond-mat.soft, physics.class-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#9103. MSC 74M15 (Contact in solid mechanics), 74R10. arXiv cond-mat.soft, physics.class-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Johnson–Kendall–Roberts (JKR) adhesive contact model adds a negative interfacial adhesion energy −π a² Δγ over the contact circle of radius a to the elastic strain energy of a Hertzian sphere plus a flat-punch tensile edge singularity.
 
@@ -4530,7 +4530,7 @@
 
 **Remember:** Subtracting an inner Hertz shear disk from the outer Coulomb limit solves Cattaneo–Mindlin partial slip.
 
-*Makes the theorem clean to state or prove.* Rank \#11932. MSC 74M10 (Friction in solid mechanics), 74M15. arXiv physics.class-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#10707. MSC 74M10 (Friction in solid mechanics), 74M15. arXiv physics.class-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** In the Cattaneo–Mindlin partial-slip problem, a Hertzian contact circle of radius a under normal load F<sub>n</sub> and sub-sliding tangential load F<sub>x</sub> &lt; μ F<sub>n</sub> is partitioned into a central circular stick zone r ≤ c and an outer slip annulus c &lt; r ≤ a where shear traction hits the Coulomb bound μ p(r).
 
@@ -4548,7 +4548,7 @@
 
 **Remember:** The L² gradient flow of Ginzburg–Landau energy gives Allen–Cahn flow, whose sharp limit is mean curvature flow.
 
-*True by definition.* Rank \#5649. MSC 74N20 (Dynamics of phase boundaries in solids), 35K57. arXiv math.AP, cond-mat.mtrl-sci. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#4467. MSC 74N20 (Dynamics of phase boundaries in solids), 35K57. arXiv math.AP, cond-mat.mtrl-sci. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Allen–Cahn equation ∂η/∂t = M \[ε² Δη − f′(η)\] is the L² gradient flow of the Ginzburg–Landau free energy ∫ (½ε² \|∇η\|² + f(η)) dx for a non-conserved phase order parameter η with double-well potential f.
 
@@ -4566,7 +4566,7 @@
 
 **Remember:** Intersecting half-spaces {x·n ≤ γ(n)} from surface energy γ(n) yields the exact minimum-energy crystal shape.
 
-*True by definition.* Rank \#7420. MSC 74N15 (Analysis of microstructure in solids), 49Q10, 82B24. arXiv math.AP, cond-mat.mtrl-sci. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#7134. MSC 74N15 (Analysis of microstructure in solids), 49Q10, 82B24. arXiv math.AP, cond-mat.mtrl-sci. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Given an orientation-dependent interfacial energy density γ(n) &gt; 0 on unit normals n ∈ S², the Wulff crystal W\_γ is the convex intersection of all closed half-spaces {x ∈ ℝ³ : x · n ≤ γ(n)}.
 
@@ -4584,7 +4584,7 @@
 
 **Remember:** Coherent continuity across a planar twin boundary holds iff two variants satisfy F₂ − F₁ = a ⊗ n.
 
-*True by definition.* Rank \#11135. MSC 74N10 (Displacive transformations in solids), 74B20. arXiv math.AP, cond-mat.mtrl-sci. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#7112. MSC 74N10 (Displacive transformations in solids), 74B20. arXiv math.AP, cond-mat.mtrl-sci. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Two constant deformation gradients F₁, F₂ of distinct crystal variants are rank-one compatible across a plane with unit normal n if F₂ − F₁ = a ⊗ n for some shear amplitude vector a.
 
@@ -4603,7 +4603,7 @@
 
 **Remember:** A velocity-homogeneous state ODE ż = A u̇ − β\|u̇\|\|z\|<sup>n−1</sup>z − γ u̇\|z\|<sup>n</sup> generates smooth rate-independent loops.
 
-*Makes the theorem clean to state or prove.* Rank \#12971. MSC 74N30 (Problems involving hysteresis in solids), 74H45. arXiv math.DS, physics.class-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#12699. MSC 74N30 (Problems involving hysteresis in solids), 74H45. arXiv math.DS, physics.class-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Bouc–Wen model augments a nonlinear oscillator with a single hysteretic internal variable z satisfying ż = A u̇ − β \|u̇\| \|z\|<sup>n−1</sup> z − γ u̇ \|z\|<sup>n</sup>, whose right-hand side is positively homogeneous of degree one in velocity u̇.
 
@@ -4621,7 +4621,7 @@
 
 **Remember:** Eshelby’s tensor Σ = WI − FᵀP makes its normal jump equal the driving force moving a phase boundary.
 
-*True by definition.* Rank \#13282. MSC 74N20 (Dynamics of phase boundaries in solids), 74A10. arXiv physics.class-ph, math.AP. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#13056. MSC 74N20 (Dynamics of phase boundaries in solids), 74A10. arXiv physics.class-ph, math.AP. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Eshelby energy-momentum (configurational stress) tensor is Σ = W I − Fᵀ P in reference coordinates, measuring how stored energy responds to shifting material inhomogeneities or interfaces rather than spatial positions.
 
@@ -4640,7 +4640,7 @@
 
 **Remember:** A virtual strain field with \|ε\| ≤ ε₀ matching bar signs certifies global minimum weight among all trusses.
 
-*True by definition.* Rank \#8263. MSC 74P05 (Compliance or weight optimization in solid mechanics), 74K10. arXiv math.OC, physics.class-ph. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#10879. MSC 74P05 (Compliance or weight optimization in solid mechanics), 74K10. arXiv math.OC, physics.class-ph. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A Michell strain field is a kinematically admissible virtual displacement field v whose principal strains stay within \[−ε₀, +ε₀\] everywhere in the design domain and attain +ε₀ along every tension bar and −ε₀ along every compression bar of a candidate truss.
 
@@ -4658,7 +4658,7 @@
 
 **Remember:** A unit dummy output load rewrites compliant-mechanism stroke as linear mutual strain energy via Betti reciprocity.
 
-*True by definition.* Rank \#11953. MSC 74P10 (Optimization of other properties in solid mechanics), 74P15. arXiv math.OC, physics.class-ph. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#9261. MSC 74P10 (Optimization of other properties in solid mechanics), 74P15. arXiv math.OC, physics.class-ph. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** In compliant mechanism synthesis, the mutual potential energy L(u<sub>1</sub>, u<sub>2</sub>) = ∫\_Ω σ(u<sub>1</sub>) : ε(u<sub>2</sub>) dV pairs the actual displacement u<sub>1</sub> under input load f<sub>in</sub> with the auxiliary displacement u<sub>2</sub> produced by a unit dummy force f<sub>out</sub> applied at the desired output port.
 
@@ -4676,7 +4676,7 @@
 
 **Remember:** Approximating compliance in shifted reciprocal variables 1/(U<sub>j</sub> − x<sub>j</sub>) gives convex separable topology subproblems.
 
-*Makes the theorem clean to state or prove.* Rank \#11969. MSC 74P15 (Topological methods for optimization problems in solid mechanics), 90C30. arXiv math.OC, cs.CE. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#10864. MSC 74P15 (Topological methods for optimization problems in solid mechanics), 90C30. arXiv math.OC, cs.CE. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The Method of Moving Asymptotes (MMA) replaces each nonconvex structural objective and constraint at iterate x<sup>(k)</sup> by a strictly convex, separable rational approximation ∑ (p<sub>ij</sub> / (U<sub>j</sub> − x<sub>j</sub>) + q<sub>ij</sub> / (x<sub>j</sub> − L<sub>j</sub>)) using dynamically adjusted lower and upper asymptotes L<sub>j</sub> &lt; x<sub>j</sub> &lt; U<sub>j</sub>.
 
@@ -4694,7 +4694,7 @@
 
 **Remember:** Optimizing homogenized stiffness on a periodic unit cell designs metamaterials reaching extremal elastic bounds.
 
-*Makes the theorem clean to state or prove.* Rank \#12699. MSC 74P10 (Optimization of other properties in solid mechanics), 74Q05. arXiv cond-mat.mtrl-sci, math.OC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#11815. MSC 74P10 (Optimization of other properties in solid mechanics), 74Q05. arXiv cond-mat.mtrl-sci, math.OC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Inverse homogenization defines the design variable as the material layout ρ(y) inside a single periodic unit cell Y, optimizing an objective built from the homogenized effective elasticity tensor C\*(ρ) computed by periodic cell problems.
 
@@ -4712,7 +4712,7 @@
 
 **Remember:** Relaxing 0–1 layout to ρ ∈ \[0,1\] with stiffness ρᵖ E₀ (p &gt; 1) enables gradients while penalizing gray densities.
 
-*True by definition.* Rank \#13385. MSC 74P15 (Topological methods for optimization problems in solid mechanics), 78M50. arXiv math.OC, physics.optics. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#9669. MSC 74P15 (Topological methods for optimization problems in solid mechanics), 78M50. arXiv math.OC, physics.optics. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** In density-based topology optimization (SIMP), discrete void-solid design variables are relaxed to a continuous density field ρ(x) ∈ \[0, 1\] whose local elastic stiffness is interpolated by E(ρ) = ρᵖ E₀ with penalty exponent p &gt; 1.
 
@@ -4731,7 +4731,7 @@
 
 **Remember:** The topological derivative D<sub>T</sub> J(x) expands objective change for a tiny hole of radius ε, pinpointing where to cut.
 
-*True by definition.* Rank \#13388. MSC 74P20 (Geometrical methods for optimization problems in solid mechanics), 74P15. arXiv math.OC, math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#12831. MSC 74P20 (Geometrical methods for optimization problems in solid mechanics), 74P15. arXiv math.OC, math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The topological derivative D<sub>T</sub> J(x) of a structural functional J(Ω) at an interior point x is the leading coefficient in J(Ω \\ B\_ε(x)) = J(Ω) + f(ε) D<sub>T</sub> J(x) + o(f(ε)) as the cavity radius ε → 0.
 
@@ -4750,7 +4750,7 @@
 
 **Remember:** Factoring periodic waves as u(x) = e<sup>i k·x</sup> p(x) collapses infinite composite dynamics onto one unit-cell problem.
 
-*True by definition.* Rank \#2929. MSC 74Q10 (Homogenization and oscillations in dynamical problems of solid mechanics), 74J05. arXiv math.AP, cond-mat.mtrl-sci. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#6364. MSC 74Q10 (Homogenization and oscillations in dynamical problems of solid mechanics), 74J05. arXiv math.AP, cond-mat.mtrl-sci. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A Bloch–Floquet wave in a lattice-periodic elastic medium takes the form u(x, t) = e<sup>i(k·x − ωt)</sup> p(x), where k is the Bloch wavevector in the Brillouin zone and p(x) shares the periodicity of the microstructure.
 
@@ -4768,7 +4768,7 @@
 
 **Remember:** Expanding u<sup>ε</sup>(x) = u₀(x) + ε u₁(x, x/ε) separates macro-equilibrium from a periodic cell problem defining C\*.
 
-*Makes the theorem clean to state or prove.* Rank \#4833. MSC 74Q05 (Homogenization in equilibrium problems of solid mechanics), 35B27, 74A40. arXiv math.AP, physics.class-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#6997. MSC 74Q05 (Homogenization in equilibrium problems of solid mechanics), 35B27, 74A40. arXiv math.AP, physics.class-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The two-scale asymptotic expansion represents the displacement in an ε-periodic composite as u<sup>ε</sup>(x) = u₀(x) + ε u₁(x, y) + ε² u₂(x, y) + … with fast variable y = x/ε periodic on the unit cell Y and spatial gradient split as ∇ = ∇<sub>x</sub> + ε⁻¹ ∇<sub>y</sub>.
 
@@ -4786,7 +4786,7 @@
 
 **Remember:** Frequency-dependent effective mass ρ<sub>eff</sub>(ω) captures sub-wavelength resonance and negative dynamic inertia.
 
-*Makes the theorem clean to state or prove.* Rank \#11158. MSC 74Q10 (Homogenization and oscillations in dynamical problems of solid mechanics), 74J20. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#9883. MSC 74Q10 (Homogenization and oscillations in dynamical problems of solid mechanics), 74J20. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** In a locally resonant acoustic metamaterial containing soft-coated heavy inclusions, dynamic homogenization defines a frequency-dependent effective mass density ρ<sub>eff</sub>(ω) = ρ<sub>0</sub> + ρ<sub>r</sub> ω<sub>0</sub>² / (ω<sub>0</sub>² − ω²) linking macroscopic momentum flux to host acceleration.
 
@@ -4804,7 +4804,7 @@
 
 **Remember:** Splitting C = C₀ + ΔC with polarization τ yields optimal Hashin–Shtrikman bounds for isotropic composites.
 
-*True by definition.* Rank \#11994. MSC 74Q20 (Bounds on effective properties in solid mechanics). arXiv cond-mat.mtrl-sci, math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#10021. MSC 74Q20 (Bounds on effective properties in solid mechanics). arXiv cond-mat.mtrl-sci, math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Hashin–Shtrikman variational principle introduces a homogeneous comparison stiffness C₀ and a stress polarization field τ = (C − C₀) : ε, reformulating effective elastic energy as an extremum over τ.
 
@@ -4823,7 +4823,7 @@
 
 **Remember:** Enforcing Hill–Mandel ⟨σ:ε⟩ = ⟨σ⟩:⟨ε⟩ on a representative cell defines effective elastic moduli consistently.
 
-*True by definition.* Rank \#13418. MSC 74Q15 (Effective constitutive equations in solid mechanics), 74E30. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#11683. MSC 74Q15 (Effective constitutive equations in solid mechanics), 74E30. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A representative elementary volume (REV) is a microscale sample cell large enough to capture composite statistics yet small compared to macroscopic gradients. The Hill–Mandel macro-homogeneity condition requires volume-averaged micro-work ⟨σ : ε⟩ to equal macro-work ⟨σ⟩ : ⟨ε⟩.
 
@@ -4841,7 +4841,7 @@
 
 **Remember:** Rice’s J-integral fluxes a divergence-free energy-momentum tensor around a crack tip, making it path independent.
 
-*True by definition.* Rank \#5682. MSC 74R10 (Brittle fracture), 74B20. arXiv physics.class-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7547. MSC 74R10 (Brittle fracture), 74B20. arXiv physics.class-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Rice’s J-integral is ∫\_Γ \[W nₓ − (Pn)·∂u/∂x\] ds over a contour Γ around a straight crack tip, from the lower to the upper face. Here W is stored energy density, P nominal stress, u displacement and n the outward unit normal, in reference coordinates with x along the crack.
 
@@ -4859,7 +4859,7 @@
 
 **Remember:** Dynamic Mode I energy flux G(v) vanishes at the Rayleigh wave speed c<sub>R</sub>, capping tensile cracks strictly below c<sub>R</sub>.
 
-*Rules out counterexamples.* Rank \#8296. MSC 74R15 (High-velocity fracture), 74J15. arXiv physics.class-ph, cond-mat.mtrl-sci. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#7024. MSC 74R15 (High-velocity fracture), 74J15. arXiv physics.class-ph, cond-mat.mtrl-sci. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** In linear elastodynamic fracture, the dynamic energy release rate of a tensile crack advancing at velocity v is G(v) = A<sub>I</sub>(v) K<sub>I</sub>(v)² / E′, where the universal kinematic factor g(v) = (1 − v/c<sub>R</sub>) f(v) vanishes linearly as v approaches the Rayleigh surface wave speed c<sub>R</sub>.
 
@@ -4877,7 +4877,7 @@
 
 **Remember:** For shear cracks, energy flux stays positive for c<sub>s</sub> &lt; v &lt; c<sub>p</sub>, enabling intersonic supershear Mach-cone rupture.
 
-*True by definition.* Rank \#10322. MSC 74R15 (High-velocity fracture), 74L05. arXiv physics.geo-ph, physics.class-ph. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#9270. MSC 74R15 (High-velocity fracture), 74L05. arXiv physics.geo-ph, physics.class-ph. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** An intersonic (supershear) Mode II shear crack propagates at a velocity v strictly between the shear wave speed c<sub>s</sub> and the longitudinal P-wave speed c<sub>p</sub>, bypassing the forbidden velocity band c<sub>R</sub> &lt; v &lt; c<sub>s</sub> where energy release rate is negative.
 
@@ -4895,7 +4895,7 @@
 
 **Remember:** Stress intensities extract 1/√r crack-tip mode coefficients, making singular loads additive by superposition.
 
-*True by definition. Confidence: medium.* Rank \#11581. MSC 74R10 (Brittle fracture). arXiv physics.class-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition. Confidence: medium.* Rank \#9060. MSC 74R10 (Brittle fracture). arXiv physics.class-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Near a sharp crack tip, the leading stress term is a sum of a few fixed angular patterns of opening or sliding. Each pattern grows like one over the square root of distance, and its stress intensity is its coefficient in this sum.
 
@@ -4911,7 +4911,7 @@
 
 **Remember:** A cohesive traction-separation law across a process zone cancels the 1/√r singularity while keeping total work G<sub>c</sub>.
 
-*True by definition.* Rank \#13154. MSC 74R20 (Anelastic fracture and damage), 74R10. arXiv physics.class-ph, cond-mat.mtrl-sci. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#11639. MSC 74R20 (Anelastic fracture and damage), 74R10. arXiv physics.class-ph, cond-mat.mtrl-sci. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A cohesive zone model replaces an idealized stress-free crack tip with a finite fracture process zone ahead of the tip where separating faces resist opening by a bounded traction-separation law T(δ) whose area ∫₀<sup>∞</sup> T(δ) dδ equals G<sub>c</sub>.
 
@@ -4930,7 +4930,7 @@
 
 **Remember:** Expanding far-field Kelvin kernels in tree multipoles cuts dense elastic BEM matrix products from O(N²) to O(N).
 
-*Makes the theorem clean to state or prove.* Rank \#4232. MSC 74S15 (Boundary element methods applied to problems in solid mechanics), 65N38. arXiv math.NA, cs.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#6322. MSC 74S15 (Boundary element methods applied to problems in solid mechanics), 65N38. arXiv math.NA, cs.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The fast multipole method (FMM) partitions boundary elements into a hierarchical octree and replaces direct pairwise evaluations of the far-field elastic Kelvin Green's tensor with low-rank truncated multipole-to-local series expansions.
 
@@ -4948,7 +4948,7 @@
 
 **Remember:** Requiring E = 2V − 3 and at most 2k − 3 bars per k-node subgraph characterizes minimally rigid planar trusses.
 
-*True by definition.* Rank \#6545. MSC 74S50 (Applications of graph theory in solid mechanics), 52C25. arXiv math.CO, cond-mat.soft. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#7460. MSC 74S50 (Applications of graph theory in solid mechanics), 52C25. arXiv math.CO, cond-mat.soft. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Laman graph on n ≥ 2 vertices is a graph with exactly 2n − 3 edges such that every induced subgraph on k ≥ 2 vertices contains at most 2k − 3 edges.
 
@@ -4966,7 +4966,7 @@
 
 **Remember:** Rewriting periodic composite balance via a reference Green operator replaces meshing with O(N log N) FFT loops.
 
-*Makes the theorem clean to state or prove.* Rank \#9245. MSC 74S25 (Spectral and related methods applied to problems in solid mechanics), 74Q05. arXiv physics.comp-ph, math.NA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#3782. MSC 74S25 (Spectral and related methods applied to problems in solid mechanics), 74Q05. arXiv physics.comp-ph, math.NA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The periodic Lippmann–Schwinger equation ε(x) = E − (Γ⁰ ∗ τ)(x) splits heterogeneous stress as σ(x) = C⁰ : ε(x) + τ(x) around a homogeneous reference stiffness C⁰ and applies the periodic Green strain operator Γ⁰ to the polarization τ = (C(x) − C⁰) : ε(x).
 
@@ -4984,7 +4984,7 @@
 
 **Remember:** Integrating the ordinary derivative defines Caputo’s D<sup>α</sup> u so fractional solids take classical initial data u(0).
 
-*Rules out counterexamples.* Rank \#9267. MSC 74S40 (Applications of fractional calculus in solid mechanics), 74D05. arXiv math.AP, physics.class-ph. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#8586. MSC 74S40 (Applications of fractional calculus in solid mechanics), 74D05. arXiv math.AP, physics.class-ph. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** For 0 &lt; α &lt; 1, the Caputo fractional derivative of order α is defined by applying the Riemann–Liouville fractional integral after ordinary differentiation: ^C D<sub>t</sub><sup>α</sup> f(t) = Γ(1 − α)⁻¹ ∫<sub>0</sub><sup>t</sup> (t − τ)<sup>−α</sup> f′(τ) dτ.
 
@@ -5002,7 +5002,7 @@
 
 **Remember:** Blending high- and low-order fluxes by a slope limiter φ(r) keeps second-order smoothness without shock wiggles.
 
-*Rules out counterexamples.* Rank \#11188. MSC 74S10 (Finite volume methods applied to problems in solid mechanics), 65M08. arXiv math.NA, physics.comp-ph. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#11746. MSC 74S10 (Finite volume methods applied to problems in solid mechanics), 65M08. arXiv math.NA, physics.comp-ph. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A flux limiter φ(r) is a nonlinear blending function of consecutive gradient ratios r that combines a low-order monotone upwind flux with a high-order flux correction across finite-volume cell faces so the scheme remains total-variation diminishing (TVD).
 
@@ -5020,7 +5020,7 @@
 
 **Remember:** Defining σ = c D<sup>α</sup> ε via a power-law fractional kernel bridges Hookean springs (α=0) and Newtonian dampers (α=1).
 
-*True by definition.* Rank \#11606. MSC 74S40 (Applications of fractional calculus in solid mechanics), 74D05. arXiv physics.class-ph, cond-mat.soft. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#12182. MSC 74S40 (Applications of fractional calculus in solid mechanics), 74D05. arXiv physics.class-ph, cond-mat.soft. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Scott-Blair fractional element (springpot) relates stress and strain by σ(t) = c\_α D<sub>t</sub><sup>α</sup> ε(t) (0 ≤ α ≤ 1), equivalently writing strain as a Riemann–Liouville fractional integral I<sub>t</sub><sup>α</sup> σ(t) / c\_α with power-law memory kernel (t − τ)<sup>α−1</sup> / Γ(α).
 
@@ -5038,7 +5038,7 @@
 
 **Remember:** Adding pressure p = −λ div u as an LBB-stable saddle variable prevents volumetric locking as Poisson’s ratio ν → ½.
 
-*Rules out counterexamples.* Rank \#12007. MSC 74S05 (Finite element methods applied to problems in solid mechanics), 74B05. arXiv math.NA. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Rules out counterexamples.* Rank \#13315. MSC 74S05 (Finite element methods applied to problems in solid mechanics), 74B05. arXiv math.NA. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** In mixed finite elements for nearly incompressible linear elasticity, hydrostatic pressure p = −λ div u is lifted to an independent variable paired with displacement u in discrete spaces (V<sub>h</sub>, Q<sub>h</sub>) satisfying the uniform Ladyzhenskaya–Babuška–Brezzi (inf-sup) condition.
 
@@ -5057,7 +5057,7 @@
 
 **Remember:** Requiring an arbitrary mesh patch to reproduce constant-strain states screens nonconforming finite elements.
 
-*Rules out counterexamples.* Rank \#12027. MSC 74S05 (Finite element methods applied to problems in solid mechanics), 65N30. arXiv math.NA, cs.CE. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#11254. MSC 74S05 (Finite element methods applied to problems in solid mechanics), 65N30. arXiv math.NA, cs.CE. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Irons' patch test prescribes linear boundary displacements corresponding to an arbitrary constant strain tensor on a small multi-element patch with at least one interior node, requiring the discrete finite-element equations to recover that exact constant strain throughout the patch.
 
@@ -5075,7 +5075,7 @@
 
 **Remember:** Elevating B-spline degree before knot insertion gives C<sup>p−1</sup> continuity for conforming Kirchhoff–Love shells.
 
-*True by definition.* Rank \#12046. MSC 74S22 (Isogeometric methods applied to problems in solid mechanics), 74K25. arXiv math.NA, cs.CE. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#7233. MSC 74S22 (Isogeometric methods applied to problems in solid mechanics), 74K25. arXiv math.NA, cs.CE. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** In isogeometric analysis, k-refinement applies polynomial degree elevation to a B-spline basis before inserting new knots of multiplicity one, producing basis functions of degree p with global C<sup>p−1</sup> continuity across every knot span.
 
@@ -5093,7 +5093,7 @@
 
 **Remember:** Plugging Kelvin’s tensor into Betti reciprocity gives Somigliana’s identity, solving elasticity on ∂Ω alone.
 
-*True by definition.* Rank \#12516. MSC 74S15 (Boundary element methods applied to problems in solid mechanics), 74G05. arXiv math.NA, physics.class-ph. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#12704. MSC 74S15 (Boundary element methods applied to problems in solid mechanics), 74G05. arXiv math.NA, physics.class-ph. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Somigliana’s boundary integral identity expresses interior linear elastic displacement u(x) exclusively in terms of boundary displacements u and tractions t on ∂Ω weighted by Kelvin’s fundamental tensor G and its traction kernel T.
 
@@ -5112,7 +5112,7 @@
 
 **Remember:** Terminating control-mesh rows at T-junctions enables local refinement while preserving exact NURBS CAD geometry.
 
-*Makes the theorem clean to state or prove.* Rank \#12530. MSC 74S22 (Isogeometric methods applied to problems in solid mechanics), 65D07. arXiv math.NA, cs.GR. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#11504. MSC 74S22 (Isogeometric methods applied to problems in solid mechanics), 65D07. arXiv math.NA, cs.GR. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A T-spline generalizes NURBS surfaces by defining each spline blending function from its own local knot vector inferred from a control mesh that permits partial rows of vertices terminating at T-junctions.
 
@@ -5130,7 +5130,7 @@
 
 **Remember:** Kolosov–Muskhelishvili writes Airy’s potential as Re(z̄φ(z) + χ(z)), solving 2D holes by complex analysis.
 
-*True by definition.* Rank \#12708. MSC 74S70 (Complex-variable methods applied to problems in solid mechanics), 74G05, 74G70. arXiv physics.class-ph, math.CV. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#11993. MSC 74S70 (Complex-variable methods applied to problems in solid mechanics), 74G05, 74G70. arXiv physics.class-ph, math.CV. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Kolosov–Muskhelishvili representation expresses any real biharmonic Airy stress function in 2D plane elasticity as φ<sub>Airy</sub> = Re\[z̄ φ(z) + χ(z)\] using two holomorphic functions φ(z) and ψ(z) = χ′(z) of z = x + iy.
 
@@ -5148,7 +5148,7 @@
 
 **Remember:** Epi-convergence of rescaled 3D energies forces 3D minimizers to converge to exact 2D plate equilibria.
 
-*Makes the theorem clean to state or prove.* Rank \#2309. MSC 74G65 (Energy minimization in equilibrium problems in solid mechanics), 74K20, 49J45. arXiv math.AP, math.OC. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#5786. MSC 74G65 (Energy minimization in equilibrium problems in solid mechanics), 74K20, 49J45. arXiv math.AP, math.OC. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A sequence of elastic energy functionals E<sub>h</sub> Γ-converges to E₀ if every converging sequence satisfies the liminf lower bound liminf E<sub>h</sub>(u<sub>h</sub>) ≥ E₀(u) and every limit state u admits a recovery sequence with lim E<sub>h</sub>(u<sub>h</sub>) = E₀(u).
 
@@ -5166,7 +5166,7 @@
 
 **Remember:** Splitting equilibrium into critical nullspace and range solves away stiff modes via the implicit function theorem.
 
-*Makes the theorem clean to state or prove.* Rank \#4545. MSC 74G60 (Bifurcation and buckling), 58E07. arXiv math.AP, math.DS. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#4624. MSC 74G60 (Bifurcation and buckling), 58E07. arXiv math.AP, math.DS. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Lyapunov–Schmidt reduction splits a nonlinear equilibrium equation F(u, λ) = 0 in Banach spaces into the finite-dimensional kernel K of the linearized stiffness D<sub>u</sub> F and its complementary range.
 
@@ -5184,7 +5184,7 @@
 
 **Remember:** A potential barrier separating two lower-energy states traps a minimax saddle equilibrium in between.
 
-*Makes the theorem clean to state or prove.* Rank \#5993. MSC 74G35 (Multiplicity of solutions of equilibrium problems in solid mechanics), 58E05. arXiv math.AP, math.OC. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#11914. MSC 74G35 (Multiplicity of solutions of equilibrium problems in solid mechanics), 58E05. arXiv math.AP, math.OC. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A potential energy functional Π has mountain-pass geometry if two equilibrium basins are separated by a closed barrier on which Π strictly exceeds both basin values, and Π satisfies the Palais–Smale compactness condition.
 
@@ -5202,7 +5202,7 @@
 
 **Remember:** Measuring loads in Hölder spaces C<sup>0,α</sup> lets elliptic Schauder bounds control C<sup>2,α</sup> displacements.
 
-*Makes the theorem clean to state or prove.* Rank \#6856. MSC 74G40 (Regularity of solutions of equilibrium problems in solid mechanics), 35B65. arXiv math.AP. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#9930. MSC 74G40 (Regularity of solutions of equilibrium problems in solid mechanics), 35B65. arXiv math.AP. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Schauder estimates are a priori inequalities bounding the C<sup>2,α</sup> Hölder norm of solutions to uniformly elliptic linear PDEs—including the Navier–Lamé equilibrium system—by the C<sup>0,α</sup> norm of the body force and boundary data.
 
@@ -5220,7 +5220,7 @@
 
 **Remember:** Coercive strictly monotone stress operators make nonlinear dead-load equilibrium both solvable and unique.
 
-*Rules out counterexamples.* Rank \#8610. MSC 74G30 (Uniqueness of solutions of equilibrium problems in solid mechanics), 74G22. arXiv math.AP, math.FA. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#13262. MSC 74G30 (Uniqueness of solutions of equilibrium problems in solid mechanics), 74G22. arXiv math.AP, math.FA. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A nonlinear elasticity operator T: X → X\* is strictly monotone if ⟨T(u) − T(v), u − v⟩ &gt; 0 for all distinct admissible displacements u ≠ v, corresponding to strictly increasing stress with strain.
 
@@ -5238,7 +5238,7 @@
 
 **Remember:** Rewriting elastodynamics as a maximal dissipative first-order generator guarantees a unique evolution semigroup.
 
-*Makes the theorem clean to state or prove.* Rank \#3237. MSC 74H20 (Existence of solutions of dynamical problems in solid mechanics), 47D06. arXiv math.AP, math.FA. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#8194. MSC 74H20 (Existence of solutions of dynamical problems in solid mechanics), 47D06. arXiv math.AP, math.FA. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Hille–Yosida (and Lumer–Phillips) theorem characterizes linear operators A on a Banach or Hilbert space that generate a strongly continuous contraction semigroup e<sup>tA</sup> via dissipativity and surjectivity of λI − A.
 
@@ -5256,7 +5256,7 @@
 
 **Remember:** Tracking position and singular Fourier direction forces elastodynamic singularities onto characteristic rays.
 
-*Makes the theorem clean to state or prove.* Rank \#6886. MSC 74H30 (Regularity of solutions of dynamical problems in solid mechanics), 35A27. arXiv math.AP. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#6496. MSC 74H30 (Regularity of solutions of dynamical problems in solid mechanics), 35A27. arXiv math.AP. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Hörmander’s wave front set WF(u) of a displacement distribution u collects pairs (x, ξ) of points x and nonzero cotangent directions ξ along which localized Fourier transforms fail to decay rapidly.
 
@@ -5274,7 +5274,7 @@
 
 **Remember:** Curvature of the elastic wave cone spreads energy, bounding mixed L<sup>q</sup><sub>t</sub> L<sup>r</sup><sub>x</sub> norms beyond Sobolev regularity.
 
-*Makes the theorem clean to state or prove.* Rank \#8635. MSC 74H30 (Regularity of solutions of dynamical problems in solid mechanics), 35L05. arXiv math.AP. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#11567. MSC 74H30 (Regularity of solutions of dynamical problems in solid mechanics), 35L05. arXiv math.AP. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Strichartz estimates are space-time mixed-norm inequalities bounding ‖u‖<sub>L<sup>q</sup><sub>t</sub> L<sup>r</sup><sub>x</sub></sub> for linear wave and elastodynamic equations directly by the energy norm of initial data.
 
@@ -5292,7 +5292,7 @@
 
 **Remember:** Strain-rate viscosity shifts high-frequency spectra into a left sector, smoothing rough initial states instantly.
 
-*True by definition.* Rank \#9573. MSC 74H30 (Regularity of solutions of dynamical problems in solid mechanics), 74D05, 47D06. arXiv math.AP, math.FA. Level 4: research. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#8027. MSC 74H30 (Regularity of solutions of dynamical problems in solid mechanics), 74D05, 47D06. arXiv math.AP, math.FA. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** An analytic semigroup e<sup>tA</sup> extends holomorphically to a complex sector around t &gt; 0, which holds for a viscoelastic Kelvin–Voigt operator ρ u<sub>tt</sub> = div(C ε(u) + D ε(u̇)) because viscous damping dominates at high wavenumbers.
 
@@ -5310,7 +5310,7 @@
 
 **Remember:** Deforming the slowness contour so phase equals real s·t lets Laplace inversion read exact seismic arrivals.
 
-*Makes the theorem clean to state or prove.* Rank \#10568. MSC 74H05 (Explicit solutions of dynamical problems in solid mechanics), 74J15. arXiv physics.geo-ph, math.AP. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#12911. MSC 74H05 (Explicit solutions of dynamical problems in solid mechanics), 74J15. arXiv physics.geo-ph, math.AP. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Cagniard–de Hoop method applies a unilateral real Laplace transform in time and a horizontal slowness transform in space, then deforms the complex slowness contour so the exponent becomes −s τ with real travel time τ.
 
@@ -5328,7 +5328,7 @@
 
 **Remember:** Correlating forward waves with time-reversed residual adjoint waves gives the exact gradient in just two solves.
 
-*Makes the theorem clean to state or prove.* Rank \#3261. MSC 74J25 (Inverse problems for waves in solid mechanics), 49Q12. arXiv math.OC, physics.geo-ph. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#9360. MSC 74J25 (Inverse problems for waves in solid mechanics), 49Q12. arXiv math.OC, physics.geo-ph. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** The adjoint-state method augments a waveform-misfit objective with the elastodynamic PDE constraint multiplied by an adjoint wavefield λ(x, t) driven backward in time by receiver data residuals.
 
@@ -5346,7 +5346,7 @@
 
 **Remember:** The Dirichlet-to-Neumann map gives outgoing exterior tractions, truncating elastic scattering to a sphere.
 
-*True by definition.* Rank \#13365. MSC 74J20 (Wave scattering in solid mechanics), 65N30. arXiv math.NA, math.AP. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#12928. MSC 74J20 (Wave scattering in solid mechanics), 65N30. arXiv math.NA, math.AP. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** On an artificial sphere around the obstacle, the Dirichlet-to-Neumann operator takes a boundary displacement g. It returns the traction, for the normal out of the sphere, of the outgoing solution of the homogeneous elastic wave equation outside with trace g. The transparent boundary condition requires the scattered field’s traction on the sphere to equal this operator applied to its trace (our own).
 
@@ -5364,7 +5364,7 @@
 
 **Remember:** Gradient Young measures ν<sub>x</sub> record limiting matrix distributions, attaining non-classical multi-well minima.
 
-*True by definition.* Rank \#12404. MSC 74N15 (Analysis of microstructure in solids), 74B20. arXiv math.AP. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#13211. MSC 74N15 (Analysis of microstructure in solids), 74B20. arXiv math.AP. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A gradient Young measure is a spatially parameterized family of probability measures ν<sub>x</sub> on matrices generated as the weak-star limit of local value distributions of a bounded sequence of deformation gradients ∇y<sub>k</sub>.
 
@@ -5383,7 +5383,7 @@
 
 **Remember:** Fixing affine boundary data lets optimal cell displacements glue without jumps, making cell energy subadditive.
 
-*True by definition.* Rank \#13483. MSC 74Q05 (Homogenization in equilibrium problems of solid mechanics). arXiv math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#13453. MSC 74Q05 (Homogenization in equilibrium problems of solid mechanics). arXiv math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Fix an affine displacement, a linear map plus a constant. A cell’s energy is the infimum of its bulk energy over displacements equal to this map near the cell’s boundary.
 
@@ -5401,7 +5401,7 @@
 
 **Remember:** A finite hyperelastic zone length χ lets local stiffening waves outrun ambient sound in supersonic cracks.
 
-*Makes the theorem clean to state or prove.* Rank \#12802. MSC 74R15 (High-velocity fracture), 74B20. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#13171. MSC 74R15 (High-velocity fracture), 74B20. arXiv cond-mat.mtrl-sci, physics.class-ph. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The hyperelastic characteristic length χ is the radius of the strongly strained near-tip zone where nonlinear bond stiffening raises the local tangent wave speed substantially above the linear far-field elastic wave speed.
 
@@ -5419,7 +5419,7 @@
 
 **Remember:** Ambrosio–Tortorelli replaces sharp crack area by a smooth phase-field functional Γ-converging to Griffith fracture.
 
-*True by definition.* Rank \#13261. MSC 74R10 (Brittle fracture), 74S05. arXiv math.AP, math.NA. Level 4: research. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#12943. MSC 74R10 (Brittle fracture), 74S05. arXiv math.AP, math.NA. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The Ambrosio–Tortorelli phase-field fracture energy replaces a sharp crack set Γ of area H<sup>d−1</sup>(Γ) with a smooth damage field v ∈ \[0, 1\] and regularization length ε &gt; 0 via ∫ \[v² W(ε(u)) + G<sub>c</sub>((1 − v)²/(4ε) + ε\|∇v\|²)\] dx.
 
@@ -5438,7 +5438,7 @@
 
 **Remember:** Tracking the divergence set U∞ lets detached pieces drift to infinity while preserving GSBD fracture compactness.
 
-*Makes the theorem clean to state or prove.* Rank \#13371. MSC 74R10 (Brittle fracture). arXiv math.AP. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#13451. MSC 74R10 (Brittle fracture). arXiv math.AP. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The divergence set U∞ of displacements uⱼ on a body U is the set of points where \|uⱼ\| tends to infinity. Convergence in measure to u outside U∞ means: for every ε &gt; 0, the volume outside U∞ where \|uⱼ − u\| &gt; ε tends to zero.
 

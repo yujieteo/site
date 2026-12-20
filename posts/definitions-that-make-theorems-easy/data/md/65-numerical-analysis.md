@@ -2,7 +2,7 @@
 
 **Remember:** Connecting consecutive table entries by a chord (1 − t)f<sub>0</sub> + t f<sub>1</sub> caps interpolation error at h² max\|f″\|/8.
 
-*True by definition.* Rank \#11624. MSC 65A05 (Tables in numerical analysis), 65D05. arXiv math.NA. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#778. MSC 65A05 (Tables in numerical analysis), 65D05. arXiv math.NA. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Linear interpolation between adjacent table entries (x<sub>0</sub>, f(x<sub>0</sub>)) and (x<sub>1</sub>, f(x<sub>1</sub>)) spaced by h = x<sub>1</sub> − x<sub>0</sub> defines L(x) = (1 − t)f(x<sub>0</sub>) + t f(x<sub>1</sub>), where t = (x − x<sub>0</sub>)/h ∈ \[0, 1\].
 
@@ -20,7 +20,7 @@
 
 **Remember:** Applying 1D linear interpolation first in x then in y gives a unique tensor-product table lookup independent of axis order.
 
-*True by definition.* Rank \#12488. MSC 65A05 (Tables in numerical analysis), 65D05. arXiv math.NA, cs.GR. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#5609. MSC 65A05 (Tables in numerical analysis), 65D05. arXiv math.NA, cs.GR. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** On a 2D rectilinear table cell \[x<sub>0</sub>, x<sub>1</sub>\] × \[y<sub>0</sub>, y<sub>1</sub>\], bilinear interpolation performs 1D linear interpolation along x on the top and bottom edges, then linearly interpolates those two results along y.
 
@@ -38,7 +38,7 @@
 
 **Remember:** Storing f(x<sub>k</sub>) in an array indexed by quantized k turns arbitrary function evaluation into O(1) lookup.
 
-*True by definition.* Rank \#12809. MSC 65A05 (Tables in numerical analysis), 65Y04. arXiv math.NA, cs.MS. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#2704. MSC 65A05 (Tables in numerical analysis), 65Y04. arXiv math.NA, cs.MS. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A lookup table (LUT) for a function f on a finite or quantized domain stores precomputed outputs T\[k\] = f(x<sub>k</sub>) in a contiguous array addressed directly by the index k, eliminating runtime arithmetic or search.
 
@@ -56,7 +56,7 @@
 
 **Remember:** Iterating Δf(x) = f(x + h) − f(x) drops polynomial degree by one each step, so Δ<sup>n</sup> is constant and Δ<sup>n+1</sup> = 0.
 
-*True by definition.* Rank \#12930. MSC 65A05 (Tables in numerical analysis), 65D25. arXiv math.NA. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#669. MSC 65A05 (Tables in numerical analysis), 65D25. arXiv math.NA. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For uniform spacing h, the forward difference operator is Δf(x) = f(x + h) − f(x), and a finite difference table lists successive columns Δ<sup>k</sup> f at grid points x<sub>0</sub> + jh.
 
@@ -74,7 +74,7 @@
 
 **Remember:** Applying F⁻¹(u) = inf{x : F(x) ≥ u} to U \~ Uniform(0, 1) produces a sample with exact distribution F.
 
-*True by definition.* Rank \#7664. MSC 65C10 (Random number generation in numerical analysis), 65C05. arXiv math.NA, stat.CO. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#5043. MSC 65C10 (Random number generation in numerical analysis), 65C05. arXiv math.NA, stat.CO. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For any cumulative distribution function F on ℝ, the generalized inverse is F⁻¹(u) = inf{x ∈ ℝ : F(x) ≥ u} for u ∈ (0, 1). Inverse transform sampling draws U uniformly on (0, 1) and outputs X = F⁻¹(U).
 
@@ -92,7 +92,7 @@
 
 **Remember:** Centering Simpson's nodes at −h, 0, h makes any cubic's interpolation error odd, so it integrates to zero.
 
-*True by definition.* Rank \#11643. MSC 65D32 (Numerical quadrature and cubature formulas), 65D30. arXiv math.NA. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3205. MSC 65D32 (Numerical quadrature and cubature formulas), 65D30. arXiv math.NA. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Simpson's one-panel rule integrates the quadratic that interpolates f at the two endpoints and the midpoint. Measured from the midpoint, the nodes −h, 0 and h are symmetric about zero.
 
@@ -108,7 +108,7 @@
 
 **Remember:** Integrating the degree &lt; n interpolant through n nodes makes quadrature exact on all polynomials of degree &lt; n.
 
-*True by definition.* Rank \#11929. MSC 65D32 (Numerical quadrature and cubature formulas), 65D30. arXiv math.NA. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#3701. MSC 65D32 (Numerical quadrature and cubature formulas), 65D30. arXiv math.NA. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** An interpolatory quadrature rule on a bounded interval samples f at n distinct points. It integrates the unique polynomial of degree at most n − 1 that matches those samples.
 
@@ -124,7 +124,7 @@
 
 **Remember:** Matching each node's value and slope across adjacent cubics builds a C¹ spline with zero corners.
 
-*True by definition.* Rank \#12935. MSC 65D07 (Numerical computation using splines). arXiv math.NA. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#6622. MSC 65D07 (Numerical computation using splines). arXiv math.NA. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A cubic Hermite spline uses a polynomial of degree at most three between each pair of neighboring nodes. At each node, both adjoining pieces take the same prescribed value and the same prescribed slope.
 
@@ -140,7 +140,7 @@
 
 **Remember:** Defining right-side backward error as min ‖Δb‖ with A v = b + Δb forces it to equal the residual norm ‖b − Av‖.
 
-*True by definition. Confidence: medium.* Rank \#12677. MSC 65F35 (Numerical computation of matrix norms, conditioning, scaling). arXiv math.NA. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition. Confidence: medium.* Rank \#8533. MSC 65F35 (Numerical computation of matrix norms, conditioning, scaling). arXiv math.NA. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Let v be a proposed solution of Ax = b, and fix a vector norm. The absolute right-side backward error of v is the smallest norm of a change to b alone that makes v an exact solution.
 
@@ -156,7 +156,7 @@
 
 **Remember:** Writing numbers as ±m × β<sup>e</sup> scales spacing with magnitude, keeping relative rounding error uniform across scales.
 
-*True by definition.* Rank \#3675. MSC 65G30 (Interval and finite arithmetic), 65G50. arXiv math.NA, cs.NA. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#2563. MSC 65G30 (Interval and finite arithmetic), 65G50. arXiv math.NA, cs.NA. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A normalized base-β floating-point number with precision p has the form ±(d<sub>0</sub>.d<sub>1</sub>…d<sub>p−1</sub>)\_β × β<sup>e</sup> with 1 ≤ d<sub>0</sub> &lt; β and bounded exponent e, approximating real operations by rounding each exact result to a nearby grid point.
 
@@ -174,7 +174,7 @@
 
 **Remember:** Subtracting nearby x̃ ≈ ỹ cancels matching leading digits, magnifying prior errors by \|x\|/\|x − y\|.
 
-*Rules out counterexamples.* Rank \#4868. MSC 65G50 (Roundoff error). arXiv math.NA. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#5672. MSC 65G50 (Roundoff error). arXiv math.NA. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Catastrophic cancellation occurs when two approximations x̃ = x(1 + δ<sub>1</sub>) and ỹ = y(1 + δ<sub>2</sub>) to nearly equal quantities x ≈ y are subtracted, leaving (x̃ − ỹ) − (x − y) = x δ<sub>1</sub> − y δ<sub>2</sub> divided by the tiny true difference x − y.
 
@@ -192,7 +192,7 @@
 
 **Remember:** Stepping to the tangent root x<sub>n</sub> − f(x<sub>n</sub>)/f′(x<sub>n</sub>) kills linear error at simple zeros, doubling digits per step.
 
-*True by definition.* Rank \#135. MSC 65H05 (Numerical computation of solutions to single equations), 97N40. arXiv math.NA, math.HO. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#91. MSC 65H05 (Numerical computation of solutions to single equations), 97N40. arXiv math.NA, math.HO. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Newton's method replaces f near x<sub>n</sub> by its tangent line f(x<sub>n</sub>) + f′(x<sub>n</sub>)(x − x<sub>n</sub>) and defines x<sub>n+1</sub> = x<sub>n</sub> − f(x<sub>n</sub>)/f′(x<sub>n</sub>) as the tangent's x-intercept.
 
@@ -210,7 +210,7 @@
 
 **Remember:** A sign bracket \[a, b\] with f(a)f(b) &lt; 0 traps a root inside, so halving it cuts the error bound in two.
 
-*Rules out counterexamples.* Rank \#9255. MSC 65H05 (Numerical computation of solutions to single equations). arXiv math.NA. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#3142. MSC 65H05 (Numerical computation of solutions to single equations). arXiv math.NA. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A sign bracket for a continuous real function is a closed interval whose endpoint values have opposite signs. Bisection keeps the half that is still a sign bracket, and stops if the midpoint is a root.
 
@@ -226,7 +226,7 @@
 
 **Remember:** Advancing y<sub>n+1</sub> = y<sub>n</sub> + h f(t<sub>n</sub>, y<sub>n</sub>) incurs O(h²) local Taylor error per step that sums over T/h steps to O(h).
 
-*True by definition.* Rank \#1982. MSC 65L05 (Numerical methods for initial value problems involving ordinary differential equations), 65L20. arXiv math.NA. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#1451. MSC 65L05 (Numerical methods for initial value problems involving ordinary differential equations), 65L20. arXiv math.NA. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Euler's method approximates the solution of y' = f(t, y), y(t<sub>0</sub>) = y<sub>0</sub> on a grid of step size h by taking a straight tangent step y<sub>n+1</sub> = y<sub>n</sub> + h f(t<sub>n</sub>, y<sub>n</sub>) at each node.
 
@@ -244,7 +244,7 @@
 
 **Remember:** Averaging four axis neighbors minus 4u<sub>i,j</sub> cancels odd Taylor terms and forms an inverse-positive M-matrix.
 
-*True by definition.* Rank \#2679. MSC 65N06 (Finite difference methods for boundary value problems involving PDEs), 65N12. arXiv math.NA. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#5264. MSC 65N06 (Finite difference methods for boundary value problems involving PDEs), 65N12. arXiv math.NA. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** On a uniform 2D grid of spacing h, the five-point stencil approximates −Δu at (x<sub>i</sub>, y<sub>j</sub>) by (4u<sub>i,j</sub> − u<sub>i+1,j</sub> − u<sub>i−1,j</sub> − u<sub>i,j+1</sub> − u<sub>i,j−1</sub>)/h². Applying it at interior nodes with Dirichlet boundary values yields a symmetric sparse linear system.
 
@@ -262,7 +262,7 @@
 
 **Remember:** Lifting a k-term linear recurrence to v<sub>n+1</sub> = C v<sub>n</sub> computes v<sub>n</sub> in O(k³ log n) steps by repeated squaring.
 
-*True by definition.* Rank \#3696. MSC 65Q30 (Numerical aspects of recurrence relations), 65Y20, 11B37. arXiv math.NA, cs.DS. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#3128. MSC 65Q30 (Numerical aspects of recurrence relations), 65Y20, 11B37. arXiv math.NA, cs.DS. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Writing a k-th order homogeneous linear recurrence as a first-order vector update v<sub>n+1</sub> = C v<sub>n</sub> using its k×k companion matrix C enables evaluating v<sub>n</sub> = C<sup>n</sup> v<sub>0</sub> via binary exponentiation by squaring along the bit expansion of n.
 
@@ -280,7 +280,7 @@
 
 **Remember:** Spacing ticks at log(x) makes sliding a ruler by log(a) add lengths to read ab with uniform relative accuracy.
 
-*True by definition.* Rank \#10910. MSC 65S05 (Graphical methods in numerical analysis), 65A05. arXiv math.NA, math.HO. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1407. MSC 65S05 (Graphical methods in numerical analysis), 65A05. arXiv math.NA, math.HO. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A slide rule places numbers x along two sliding scales at linear physical positions proportional to log(x), so aligning the origin of the moving scale with a reads ab opposite b.
 
@@ -298,7 +298,7 @@
 
 **Remember:** By Viviani's theorem, equilateral-triangle altitudes sum to a constant, encoding any a + b + c = 1 triple uniquely.
 
-*True by definition.* Rank \#11948. MSC 65S05 (Graphical methods in numerical analysis), 51N20. arXiv math.NA, math.MG. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#5252. MSC 65S05 (Graphical methods in numerical analysis), 51N20. arXiv math.NA, math.MG. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A ternary (simplex) plot represents any triple of nonnegative quantities (a, b, c) with constant sum a + b + c = K as the unique point inside an equilateral triangle whose three perpendicular distances to the sides are proportional to a, b, and c.
 
@@ -316,7 +316,7 @@
 
 **Remember:** Alternating vertical jumps to y = g(x) and horizontal jumps to y = x plots x<sub>n+1</sub> = g(x<sub>n</sub>) geometrically.
 
-*True by definition.* Rank \#13242. MSC 65S05 (Graphical methods in numerical analysis), 65H05. arXiv math.NA, math.DS. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#7837. MSC 65S05 (Graphical methods in numerical analysis), 65H05. arXiv math.NA, math.DS. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A cobweb plot of an iteration x<sub>n+1</sub> = g(x<sub>n</sub>) starts at (x<sub>0</sub>, x<sub>0</sub>) on the diagonal y = x and alternates vertical segments to the curve y = g(x) with horizontal segments back to the diagonal y = x.
 
@@ -334,7 +334,7 @@
 
 **Remember:** Computing (a<sub>1</sub> + a<sub>0</sub>)(b<sub>1</sub> + b<sub>0</sub>) − a<sub>1</sub> b<sub>1</sub> − a<sub>0</sub> b<sub>0</sub> trades four sub-products for three, giving O(n<sup>log<sub>2</sub> 3</sup>).
 
-*True by definition.* Rank \#1405. MSC 65Y04 (Numerical algorithms for computer arithmetic, etc.), 65Y20, 68W30. arXiv math.NA, cs.DS. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#1993. MSC 65Y04 (Numerical algorithms for computer arithmetic, etc.), 65Y20, 68W30. arXiv math.NA, cs.DS. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Karatsuba's algorithm splits two n-digit integers or degree-n polynomials into halves a = a<sub>1</sub> B + a<sub>0</sub> and b = b<sub>1</sub> B + b<sub>0</sub>, recovering the cross term a<sub>1</sub> b<sub>0</sub> + a<sub>0</sub> b<sub>1</sub> by subtracting a<sub>1</sub> b<sub>1</sub> and a<sub>0</sub> b<sub>0</sub> from the single product (a<sub>1</sub> + a<sub>0</sub>)(b<sub>1</sub> + b<sub>0</sub>).
 
@@ -352,7 +352,7 @@
 
 **Remember:** Indexing only nonzero values with column indices and row pointers drops PDE matrix storage and matvecs to O(nnz).
 
-*True by definition.* Rank \#2001. MSC 65Y15 (Packaged methods for numerical algorithms), 65F50. arXiv math.NA, cs.MS. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#858. MSC 65Y15 (Packaged methods for numerical algorithms), 65F50. arXiv math.NA, cs.MS. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Sparse matrix formats such as Compressed Sparse Row (CSR) omit zero entries completely, packing only the nnz nonzero values, their column indices, and an (n + 1)-entry row-offset array.
 
@@ -370,7 +370,7 @@
 
 **Remember:** Splitting time into serial fraction s and parallel 1 − s proves speedup 1/(s + (1 − s)/p) never exceeds 1/s.
 
-*True by definition.* Rank \#2698. MSC 65Y05 (Parallel numerical computation), 65Y20, 68M01. arXiv math.NA, cs.DC. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#2420. MSC 65Y05 (Parallel numerical computation), 65Y20, 68M01. arXiv math.NA, cs.DC. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Amdahl's law models the execution time of a fixed-size task on p processors as T(p) = T(1)(s + (1 − s)/p), where s ∈ \[0, 1\] is the fraction of work that cannot be parallelized.
 
@@ -388,7 +388,7 @@
 
 **Remember:** Nesting a<sub>0</sub> + x(a<sub>1</sub> + x(…)) evaluates a degree-n polynomial in n multiplies and yields synthetic division.
 
-*True by definition.* Rank \#5842. MSC 65Y04 (Numerical algorithms for computer arithmetic, etc.), 65D15, 97N70. arXiv math.NA, cs.NA. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#2032. MSC 65Y04 (Numerical algorithms for computer arithmetic, etc.), 65D15, 97N70. arXiv math.NA, cs.NA. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Horner's rule rewrites a degree-n polynomial a<sub>0</sub> + a<sub>1</sub> x + … + a<sub>n</sub> x<sup>n</sup> in nested form a<sub>0</sub> + x(a<sub>1</sub> + x(a<sub>2</sub> + … + x a<sub>n</sub>)…). Evaluating from the inside out accumulates b<sub>k</sub> = a<sub>k</sub> + x b<sub>k+1</sub> starting from b<sub>n</sub> = a<sub>n</sub>.
 
@@ -407,7 +407,7 @@
 
 **Remember:** Splitting angles into ±arctan(2⁻ᵏ) makes tan θ<sub>k</sub> = ±2⁻ᵏ, evaluating trig via a tiny table plus shifts and adds.
 
-*True by definition.* Rank \#8552. MSC 65A05 (Tables in numerical analysis), 65D20. arXiv math.NA, cs.AR. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#5632. MSC 65A05 (Tables in numerical analysis), 65D20. arXiv math.NA, cs.AR. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** CORDIC represents a target angle θ as a signed sum ∑ σ<sub>k</sub> arctan(2⁻ᵏ) with σ<sub>k</sub> ∈ {−1, +1}, using a small precomputed lookup table of α<sub>k</sub> = arctan(2⁻ᵏ). Each microrotation multiplies (x, y) by \[\[1, −σ<sub>k</sub> 2⁻ᵏ\], \[σ<sub>k</sub> 2⁻ᵏ, 1\]\] and absorbs the fixed scale ∏ cos α<sub>k</sub> once.
 
@@ -425,7 +425,7 @@
 
 **Remember:** Combining (t<sup>p</sup> A(h/t) − A(h))/(t<sup>p</sup> − 1) kills the c<sub>1</sub> h<sup>p</sup> error term cleanly whenever A(h) has an asymptotic power expansion.
 
-*True by definition.* Rank \#1540. MSC 65B05 (Extrapolation to the limit, deferred corrections), 97N40, 40A25. arXiv math.NA, math.HO. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#2296. MSC 65B05 (Extrapolation to the limit, deferred corrections), 97N40, 40A25. arXiv math.NA, math.HO. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Given an approximation A(h) = A\* + c<sub>1</sub> h<sup>p</sup> + c<sub>2</sub> h<sup>q</sup> + … with known leading exponent p &lt; q and refinement ratio t &gt; 1, Richardson extrapolation forms R(h) = (t<sup>p</sup> A(h/t) − A(h)) / (t<sup>p</sup> − 1).
 
@@ -443,7 +443,7 @@
 
 **Remember:** Chaining periodic mean-zero antiderivatives P<sub>j</sub>′ = j P<sub>j−1</sub> turns Euler–Maclaurin into integration by parts.
 
-*Makes the theorem clean to state or prove.* Rank \#3888. MSC 65B15 (Euler-Maclaurin formula in numerical analysis), 41A60. arXiv math.CA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#3336. MSC 65B15 (Euler-Maclaurin formula in numerical analysis), 41A60. arXiv math.CA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The periodized Bernoulli polynomials Pⱼ start from the sawtooth P₁(x), the fractional part of x minus ½. For j ≥ 2, Pⱼ is the continuous period-one function with mean zero and derivative jPⱼ₋₁ between consecutive integers.
 
@@ -461,7 +461,7 @@
 
 **Remember:** Rewriting ∑ (−1)<sup>n</sup> a<sub>n</sub> as ∑ (−1)<sup>k</sup> Δ<sup>k</sup> a<sub>0</sub> / 2<sup>k+1</sup> injects a 2⁻ᵏ decay factor that crushes alternating tails.
 
-*True by definition.* Rank \#7870. MSC 65B10 (Numerical summation of series). arXiv math.NA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#5282. MSC 65B10 (Numerical summation of series). arXiv math.NA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For an alternating series ∑<sub>n=0</sub><sup>∞</sup> (−1)<sup>n</sup> a<sub>n</sub>, Euler's transformation applies the binomial forward-difference transform to produce ∑<sub>k=0</sub><sup>∞</sup> (−1)<sup>k</sup> (Δ<sup>k</sup> a<sub>0</sub>) / 2<sup>k+1</sup>, where Δ<sup>k</sup> a<sub>0</sub> = ∑<sub>j=0</sub><sup>k</sup> (−1)<sup>k−j</sup> C(k, j) a<sub>j</sub>.
 
@@ -497,7 +497,7 @@
 
 **Remember:** Restarting from Aitken's Δ² after every two fixed-point steps lifts linear speed to derivative-free quadratic order.
 
-*True by definition.* Rank \#10543. MSC 65B05 (Extrapolation to the limit, deferred corrections), 65H05. arXiv math.NA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#9596. MSC 65B05 (Extrapolation to the limit, deferred corrections), 65H05. arXiv math.NA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Given a fixed-point map g(x) = x + f(x), Steffensen's method computes x<sub>n+1</sub> = x<sub>n</sub> − f(x<sub>n</sub>)² / (f(x<sub>n</sub> + f(x<sub>n</sub>)) − f(x<sub>n</sub>)), which applies Aitken's delta-squared formula to (x<sub>n</sub>, g(x<sub>n</sub>), g(g(x<sub>n</sub>))) and immediately restarts from the extrapolated point.
 
@@ -515,7 +515,7 @@
 
 **Remember:** Evaluating the degree-k polynomial through (h<sub>i</sub>², T(h<sub>i</sub>)) at h = 0 cancels all error powers through h<sup>2k</sup>.
 
-*True by definition. Confidence: medium.* Rank \#11045. MSC 65B05 (Extrapolation to the limit, deferred corrections), 65D32. arXiv math.NA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition. Confidence: medium.* Rank \#6985. MSC 65B05 (Extrapolation to the limit, deferred corrections), 65D32. arXiv math.NA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Let T(h) be the trapezoidal estimate of an integral with spacing h. For k + 1 distinct positive spacings hᵢ, let p be the polynomial of degree at most k with p(hᵢ²) = T(hᵢ). The Romberg estimate is p(0), the value at zero spacing.
 
@@ -533,7 +533,7 @@
 
 **Remember:** Subtracting a known-sum series ∑ b<sub>n</sub> with a<sub>n</sub>/b<sub>n</sub> → γ leaves ∑ (a<sub>n</sub> − γ b<sub>n</sub>) converging strictly faster than ∑ a<sub>n</sub>.
 
-*True by definition.* Rank \#11468. MSC 65B10 (Numerical summation of series). arXiv math.NA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#10146. MSC 65B10 (Numerical summation of series). arXiv math.NA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Given a convergent series ∑ a<sub>n</sub> and a comparison series ∑ b<sub>n</sub> with known exact sum B and nonzero limit γ = lim<sub>n→∞</sub> a<sub>n</sub> / b<sub>n</sub>, Kummer's transformation rewrites ∑ a<sub>n</sub> = γ B + ∑ (a<sub>n</sub> − γ b<sub>n</sub>).
 
@@ -551,7 +551,7 @@
 
 **Remember:** Solving ℓ + c q<sup>n+k</sup> = x<sub>n+k</sub> for the asymptote ℓ yields x<sub>n</sub> − (Δx<sub>n</sub>)²/Δ²x<sub>n</sub>, exact on geometric sequences.
 
-*True by definition.* Rank \#11760. MSC 65B05 (Extrapolation to the limit, deferred corrections), 65H05. arXiv math.NA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#9903. MSC 65B05 (Extrapolation to the limit, deferred corrections), 65H05. arXiv math.NA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Given a sequence (x<sub>n</sub>) with forward difference Δx<sub>n</sub> = x<sub>n+1</sub> − x<sub>n</sub> and Δ²x<sub>n</sub> = x<sub>n+2</sub> − 2x<sub>n+1</sub> + x<sub>n</sub> ≠ 0, Aitken's delta-squared transform produces a<sub>n</sub> = x<sub>n</sub> − (Δx<sub>n</sub>)²/Δ²x<sub>n</sub> = (x<sub>n</sub> x<sub>n+2</sub> − x<sub>n+1</sub>²)/(x<sub>n</sub> − 2x<sub>n+1</sub> + x<sub>n+2</sub>).
 
@@ -569,7 +569,7 @@
 
 **Remember:** Choosing Metropolis–Hastings acceptance so π(x)P(x → y) = π(y)P(y → x) guarantees πP = π by summing over x.
 
-*True by definition.* Rank \#492. MSC 65C40 (Numerical analysis or methods applied to Markov chains), 65C05, 82M31. arXiv stat.CO, math.NA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#328. MSC 65C40 (Numerical analysis or methods applied to Markov chains), 65C05, 82M31. arXiv stat.CO, math.NA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Markov transition kernel P satisfies detailed balance with respect to target distribution π if π(x)P(x → y) = π(y)P(y → x) for all states x, y. Metropolis–Hastings enforces this for proposal q by accepting y with probability min(1, π(y)q(x \| y)/(π(x)q(y \| x))).
 
@@ -588,7 +588,7 @@
 
 **Remember:** Redrawing each coordinate from its conditional p(x<sub>i</sub> \| x<sub>−i</sub>) preserves the joint law at acceptance rate 1.
 
-*True by definition.* Rank \#2141. MSC 65C40 (Numerical analysis or methods applied to Markov chains), 65C05. arXiv math.NA, stat.CO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#3742. MSC 65C40 (Numerical analysis or methods applied to Markov chains), 65C05. arXiv math.NA, stat.CO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Gibbs sampling generates a Markov chain for a multivariate target density π(x<sub>1</sub>, …, x<sub>d</sub>) by cycling (or randomly choosing) each coordinate i and redrawing x<sub>i</sub> from its exact full conditional distribution π(x<sub>i</sub> \| x<sub>−i</sub>).
 
@@ -606,7 +606,7 @@
 
 **Remember:** Accepting X \~ g when U ≤ f(X)/(M g(X)) samples uniformly under f's graph, returning exact draws from f at rate 1/M.
 
-*True by definition.* Rank \#2875. MSC 65C10 (Random number generation in numerical analysis), 62-08. arXiv math.NA, stat.CO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#3533. MSC 65C10 (Random number generation in numerical analysis), 62-08. arXiv math.NA, stat.CO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** To sample from a target density f on ℝ<sup>d</sup> using an easy proposal density g satisfying f(x) ≤ M g(x) everywhere, rejection sampling draws X \~ g and U \~ Uniform(0, 1) and accepts X iff U M g(X) ≤ f(X).
 
@@ -624,7 +624,7 @@
 
 **Remember:** Sampling from q and weighting by p(X)/q(X) preserves the exact mean while zeroing variance when q ∝ \|f\|p.
 
-*True by definition.* Rank \#3917. MSC 65C05 (Monte Carlo methods), 00A72, 62-08. arXiv math.NA, stat.CO. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#2490. MSC 65C05 (Monte Carlo methods), 00A72, 62-08. arXiv math.NA, stat.CO. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** To estimate E<sub>p</sub>\[f(X)\] = ∫ f(x)p(x) dx, importance sampling draws X<sub>1</sub>, …, X<sub>N</sub> from a proposal density q (positive wherever f p ≠ 0) and averages the reweighted samples f(X<sub>i</sub>) p(X<sub>i</sub>)/q(X<sub>i</sub>).
 
@@ -643,7 +643,7 @@
 
 **Remember:** Replacing X by X − c(Y − E\[Y\]) keeps expectation unchanged while cutting Monte Carlo variance by 1 − ρ² at optimal c\*.
 
-*True by definition.* Rank \#3945. MSC 65C05 (Monte Carlo methods), 91G60, 00A72. arXiv math.NA, stat.CO. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#4915. MSC 65C05 (Monte Carlo methods), 91G60, 00A72. arXiv math.NA, stat.CO. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Given an unbiased estimator X for μ and a correlated random variable Y with known mean τ = E\[Y\], the control-variate estimator is X(c) = X − c(Y − τ) for a chosen scalar c.
 
@@ -661,7 +661,7 @@
 
 **Remember:** Mapping uniforms (U<sub>1</sub>, U<sub>2</sub>) to radius √(−2 ln U<sub>1</sub>) and angle 2π U<sub>2</sub> yields exact independent Gaussians.
 
-*True by definition.* Rank \#6044. MSC 65C10 (Random number generation in numerical analysis). arXiv math.NA, stat.CO. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#3292. MSC 65C10 (Random number generation in numerical analysis). arXiv math.NA, stat.CO. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Given independent U<sub>1</sub>, U<sub>2</sub> \~ Uniform(0, 1), the Box–Muller transform sets R = √(−2 ln U<sub>1</sub>), Θ = 2π U<sub>2</sub>, and outputs Z<sub>1</sub> = R cos Θ and Z<sub>2</sub> = R sin Θ.
 
@@ -679,7 +679,7 @@
 
 **Remember:** Proportional sampling on disjoint strata kills the between-stratum term in the law of total variance.
 
-*True by definition.* Rank \#7046. MSC 65C05 (Monte Carlo methods), 97B10, 62D05. arXiv math.NA, stat.CO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#4382. MSC 65C05 (Monte Carlo methods), 97B10, 62D05. arXiv math.NA, stat.CO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Stratified sampling partitions the sample space into disjoint strata A<sub>1</sub>, …, A<sub>m</sub> of known probabilities p<sub>k</sub>, draws n<sub>k</sub> samples independently inside each stratum A<sub>k</sub>, and forms the weighted mean ∑ p<sub>k</sub> Ȳ<sub>k</sub>.
 
@@ -697,7 +697,7 @@
 
 **Remember:** Averaging f(U) with its reflection f(1 − U) forces Cov(f(U), f(1 − U)) ≤ 0 for monotone f, cutting variance cleanly.
 
-*True by definition.* Rank \#8594. MSC 65C05 (Monte Carlo methods). arXiv math.NA, stat.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9705. MSC 65C05 (Monte Carlo methods). arXiv math.NA, stat.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For uniform U on \[0, 1\] (or symmetric Gaussian Z), the antithetic-variates estimator pairs each draw with its reflection 1 − U (or −Z) and averages ½(f(U) + f(1 − U)).
 
@@ -715,7 +715,7 @@
 
 **Remember:** Iterating X<sub>n+1</sub> = (a X<sub>n</sub> + c) mod m hits full period m iff c ⊥ m and a − 1 inherits every prime factor of m (and 4 if 4\|m).
 
-*True by definition.* Rank \#11058. MSC 65C10 (Random number generation in numerical analysis). arXiv math.NA, cs.DS. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#3806. MSC 65C10 (Random number generation in numerical analysis). arXiv math.NA, cs.DS. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A linear congruential generator produces integer states by X<sub>n+1</sub> = (a X<sub>n</sub> + c) mod m for modulus m &gt; 0, multiplier 0 &lt; a &lt; m, and increment 0 ≤ c &lt; m.
 
@@ -733,7 +733,7 @@
 
 **Remember:** Placing n nodes at roots of orthogonal p<sub>n</sub> makes qp<sub>n</sub> integrate to zero, giving exactness through degree 2n − 1.
 
-*True by definition.* Rank \#233. MSC 65D32 (Numerical quadrature and cubature formulas), 41A55, 33C90. arXiv math.NA, math.CA. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#414. MSC 65D32 (Numerical quadrature and cubature formulas), 41A55, 33C90. arXiv math.NA, math.CA. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** For a positive weight on an interval with finite moments, let pₙ have degree n and be orthogonal to every polynomial of lower degree. The n-node Gaussian rule samples at the n roots of pₙ and integrates the degree-below-n interpolant against the weight.
 
@@ -751,7 +751,7 @@
 
 **Remember:** Setting x<sub>k</sub> = cos((2k − 1)π/(2n)) makes ∏(x − x<sub>k</sub>) = T<sub>n</sub>(x)/2<sup>n−1</sup>, minimizing its max on \[−1, 1\] to 2<sup>1−n</sup>.
 
-*True by definition.* Rank \#497. MSC 65D05 (Numerical interpolation), 41A05, 97N50. arXiv math.NA, math.HO. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#449. MSC 65D05 (Numerical interpolation), 41A05, 97N50. arXiv math.NA, math.HO. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The n Chebyshev nodes of the first kind on \[−1, 1\] are x<sub>k</sub> = cos((2k − 1)π/(2n)) for k = 1, …, n, obtained by projecting equally spaced points on the upper unit semicircle onto the diameter \[−1, 1\]. They are the roots of the Chebyshev polynomial T<sub>n</sub>(cos θ) = cos(nθ).
 
@@ -769,7 +769,7 @@
 
 **Remember:** Attaining ±‖f − p‖<sub>∞</sub> with alternating signs at n + 2 ordered points uniquely certifies the best degree-n uniform approximant.
 
-*True by definition.* Rank \#503. MSC 65D15 (Algorithms for approximation of functions), 41A50. arXiv math.NA, math.CA. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#1874. MSC 65D15 (Algorithms for approximation of functions), 41A50. arXiv math.NA, math.CA. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A degree-≤ n polynomial p satisfies the equioscillation condition for f ∈ C\[a, b\] if there exist n + 2 ordered points x<sub>0</sub> &lt; … &lt; x<sub>n+1</sub> in \[a, b\] where f(x<sub>i</sub>) − p(x<sub>i</sub>) = σ(−1)<sup>i</sup> ‖f − p‖<sub>∞</sub> for a fixed sign σ ∈ {±1}.
 
@@ -787,7 +787,7 @@
 
 **Remember:** Adjoining ε with ε² = 0 forces f(a + bε) = f(a) + f′(a)bε, turning ordinary code execution into exact differentiation.
 
-*True by definition.* Rank \#506. MSC 65D25 (Numerical differentiation), 68W30, 97N80. arXiv math.NA, cs.SC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#302. MSC 65D25 (Numerical differentiation), 68W30, 97N80. arXiv math.NA, cs.SC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The ring of dual numbers consists of expressions a + bε with a, b ∈ ℝ and ε ≠ 0 satisfying ε² = 0, so (a + bε)(c + dε) = ac + (ad + bc)ε. Forward-mode automatic differentiation evaluates any smooth program on dual-number inputs.
 
@@ -805,7 +805,7 @@
 
 **Remember:** Cox–de Boor convex blends of lower-degree B-splines automatically give local support, positivity, and sum 1.
 
-*True by definition.* Rank \#1557. MSC 65D07 (Numerical computation using splines), 65D17. arXiv math.NA, cs.GR. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#1524. MSC 65D07 (Numerical computation using splines), 65D17. arXiv math.NA, cs.GR. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Given nondecreasing knots t<sub>0</sub> ≤ t<sub>1</sub> ≤ …, the degree-0 B-spline B<sub>i,0</sub> is the indicator of \[t<sub>i</sub>, t<sub>i+1</sub>), and degree-p B-splines are defined recursively by B<sub>i,p</sub>(x) = ((x − t<sub>i</sub>)/(t<sub>i+p</sub> − t<sub>i</sub>))B<sub>i,p−1</sub>(x) + ((t<sub>i+p+1</sub> − x)/(t<sub>i+p+1</sub> − t<sub>i+1</sub>))B<sub>i+1,p−1</sub>(x).
 
@@ -824,7 +824,7 @@
 
 **Remember:** Intersecting half-spaces closer to each site makes Voronoi cells convex and dual to Delaunay triangulations.
 
-*True by definition.* Rank \#1576. MSC 65D18 (Numerical aspects of computer graphics, image analysis, and computational geometry), 52B55, 52C22. arXiv math.NA, cs.CG. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#1244. MSC 65D18 (Numerical aspects of computer graphics, image analysis, and computational geometry), 52B55, 52C22. arXiv math.NA, cs.CG. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** Given finite sites p<sub>1</sub>, …, p<sub>n</sub> in ℝ<sup>d</sup>, the Voronoi cell V(p<sub>i</sub>) consists of all points x closer to p<sub>i</sub> than to any other site: V(p<sub>i</sub>) = ⋂<sub>j≠i</sub> {x : ‖x − p<sub>i</sub>‖ ≤ ‖x − p<sub>j</sub>‖}.
 
@@ -842,7 +842,7 @@
 
 **Remember:** Forbidding any site inside a triangle's circumcircle forces every diagonal flip to raise the smallest angle.
 
-*True by definition.* Rank \#2163. MSC 65D18 (Numerical aspects of computer graphics, image analysis, and computational geometry), 65N50. arXiv cs.CG, math.NA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#893. MSC 65D18 (Numerical aspects of computer graphics, image analysis, and computational geometry), 65N50. arXiv cs.CG, math.NA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Delaunay triangulation of a planar point set (not all collinear) triangulates its convex hull so that the open circumcircle of every triangle contains no point of the set.
 
@@ -861,7 +861,7 @@
 
 **Remember:** Iterating (a + g)/2 and √(ag) preserves the elliptic integral identically while doubling digits every step.
 
-*True by definition.* Rank \#2185. MSC 65D20 (Computation of special functions and constants, construction of tables), 33E05. arXiv math.NA, math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1084. MSC 65D20 (Computation of special functions and constants, construction of tables), 33E05. arXiv math.NA, math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For positive reals a<sub>0</sub> ≥ g<sub>0</sub> &gt; 0, the arithmetic–geometric mean M(a<sub>0</sub>, g<sub>0</sub>) is the common limit of a<sub>n+1</sub> = (a<sub>n</sub> + g<sub>n</sub>)/2 and g<sub>n+1</sub> = √(a<sub>n</sub> g<sub>n</sub>).
 
@@ -879,7 +879,7 @@
 
 **Remember:** Integrating the interpolant at cosine nodes x<sub>k</sub> = cos(kπ/n) computes nested quadrature weights in O(n log n) via DCT.
 
-*True by definition.* Rank \#2893. MSC 65D30 (Numerical integration), 65D32, 41A55. arXiv math.NA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#4659. MSC 65D30 (Numerical integration), 65D32, 41A55. arXiv math.NA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Clenshaw–Curtis quadrature approximates ∫<sub>−1</sub><sup>1</sup> f(x) dx by interpolating f at the Chebyshev extrema x<sub>k</sub> = cos(kπ/n) (k = 0, …, n) in the Chebyshev basis T<sub>j</sub> and integrating each T<sub>j</sub> exactly.
 
@@ -897,7 +897,7 @@
 
 **Remember:** Encoding two-view epipolar geometry in a rank-2 3×3 matrix F collapses stereo correspondence to x′ᵀ F x = 0.
 
-*True by definition.* Rank \#5073. MSC 65D19 (Computational issues in computer and robotic vision), 68T45. arXiv math.NA, cs.CV. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1069. MSC 65D19 (Computational issues in computer and robotic vision), 68T45. arXiv math.NA, cs.CV. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In stereo vision, the fundamental matrix F is the 3×3 rank-2 matrix (defined up to scale) mapping homogeneous pixel coordinates x in one image to the epipolar line ℓ′ = F x in the second image on which its matching point x′ must lie.
 
@@ -915,7 +915,7 @@
 
 **Remember:** Encoding a shape by its signed boundary distance φ satisfies \|∇φ\| = 1, yielding unit normals and smooth merges.
 
-*True by definition.* Rank \#6073. MSC 65D18 (Numerical aspects of computer graphics, image analysis, and computational geometry), 65D17. arXiv math.NA, cs.CG. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#4884. MSC 65D18 (Numerical aspects of computer graphics, image analysis, and computational geometry), 65D17. arXiv math.NA, cs.CG. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The signed distance function (SDF) φ(x) of a domain Ω ⊂ ℝ<sup>d</sup> equals ±dist(x, ∂Ω), taking one sign inside Ω, zero on the boundary ∂Ω, and the opposite sign outside.
 
@@ -933,7 +933,7 @@
 
 **Remember:** Lifting 3D points to homogeneous (X, Y, Z, 1)ᵀ turns nonlinear perspective division into a single 3×4 matrix P = K\[R \| t\].
 
-*True by definition.* Rank \#7067. MSC 65D19 (Computational issues in computer and robotic vision), 65D18. arXiv math.NA, cs.CV. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#6991. MSC 65D19 (Computational issues in computer and robotic vision), 65D18. arXiv math.NA, cs.CV. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** In the pinhole camera model, lifting world point X ∈ ℝ³ and image pixel x ∈ ℝ² to homogeneous vectors (X, 1)ᵀ ∈ ℙ³ and (x, 1)ᵀ ∈ ℙ² writes perspective projection as λ x̃ = P X̃, where P = K\[R \| t\] combines intrinsic calibration K with rigid pose \[R \| t\].
 
@@ -951,7 +951,7 @@
 
 **Remember:** Because ℓ<sub>i</sub>² has degree 2n − 2 &lt; 2n, exactness gives w<sub>i</sub> = ∫ w ℓ<sub>i</sub>² &gt; 0 for every Gaussian quadrature node.
 
-*True by definition.* Rank \#7887. MSC 65D32 (Numerical quadrature and cubature formulas), 41A55. arXiv math.NA. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#4798. MSC 65D32 (Numerical quadrature and cubature formulas), 41A55. arXiv math.NA. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** In an n-node Gaussian rule for a positive weight function w on an interval, the weight of node i equals the integral of wℓᵢ². Here ℓᵢ is the polynomial of degree below n that is one at node i and zero at the other nodes.
 
@@ -967,7 +967,7 @@
 
 **Remember:** Defining f\[x<sub>0</sub>, …, x<sub>k</sub>\] as the interpolant's leading coefficient gives f(x) − p(x) = f\[x<sub>0</sub>, …, x<sub>n</sub>, x\]∏(x − x<sub>i</sub>).
 
-*True by definition.* Rank \#8617. MSC 65D05 (Numerical interpolation). arXiv math.NA. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#9431. MSC 65D05 (Numerical interpolation). arXiv math.NA. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The divided difference of f at k distinct nodes is the coefficient of xᵏ⁻¹ in the polynomial of degree below k that interpolates f there.
 
@@ -983,7 +983,7 @@
 
 **Remember:** Dividing ∑ f(t)w(t)/(x − t) by ∑ w(t)/(x − t) with w(t) = 1/ω′(t) cancels ω(x) and stays exact up to node limits.
 
-*True by definition.* Rank \#8641. MSC 65D05 (Numerical interpolation). arXiv math.NA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#4832. MSC 65D05 (Numerical interpolation). arXiv math.NA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** For distinct nodes, let ω(x) be the product of x − t over all nodes t, and give node t the weight w(t) = 1/ω′(t). The barycentric interpolant divides the sum of f(t)w(t)/(x − t) by the sum of w(t)/(x − t).
 
@@ -1001,7 +1001,7 @@
 
 **Remember:** Running the adjoint of a 3-term orthogonal recurrence backward collapses ∑ c<sub>k</sub> φ<sub>k</sub>(x) into one O(n) Horner-like loop.
 
-*True by definition.* Rank \#8667. MSC 65D15 (Algorithms for approximation of functions), 65D20, 33F05. arXiv math.NA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#7002. MSC 65D15 (Algorithms for approximation of functions), 65D20, 33F05. arXiv math.NA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Given functions satisfying φ<sub>k+1</sub>(x) = α<sub>k</sub>(x) φ<sub>k</sub>(x) + β<sub>k</sub>(x) φ<sub>k−1</sub>(x), Clenshaw's algorithm evaluates S(x) = ∑<sub>k=0</sub><sup>n</sup> c<sub>k</sub> φ<sub>k</sub>(x) by running b<sub>k</sub> = c<sub>k</sub> + α<sub>k</sub>(x) b<sub>k+1</sub> + β<sub>k+1</sub>(x) b<sub>k+2</sub> downward from b<sub>n+1</sub> = b<sub>n+2</sub> = 0.
 
@@ -1019,7 +1019,7 @@
 
 **Remember:** Setting s″(a) = s″(b) = 0 kills boundary terms in integration by parts, so natural cubic splines minimize ∫(g″)².
 
-*True by definition.* Rank \#9953. MSC 65D07 (Numerical computation using splines), 41A15, 97N50. arXiv math.NA, math.HO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#2820. MSC 65D07 (Numerical computation using splines), 41A15, 97N50. arXiv math.NA, math.HO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A natural cubic spline interpolating data at knots a = x<sub>0</sub> &lt; … &lt; x<sub>n</sub> = b is a C² piecewise cubic polynomial satisfying the natural boundary conditions s″(a) = s″(b) = 0.
 
@@ -1038,7 +1038,7 @@
 
 **Remember:** Prescribing value and m − 1 derivatives at each node makes any difference vanish to multiplicity m, forcing uniqueness.
 
-*True by definition.* Rank \#9979. MSC 65D05 (Numerical interpolation). arXiv math.NA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#5476. MSC 65D05 (Numerical interpolation). arXiv math.NA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Hermite interpolation prescribes, at a node of multiplicity m, the value and the first m − 1 derivatives of a polynomial, which is m conditions. With N conditions in total, the Hermite interpolating polynomial must have degree less than N.
 
@@ -1054,7 +1054,7 @@
 
 **Remember:** Defining f\[x<sub>0</sub>, …, x<sub>n</sub>\] as the x<sup>n</sup> coefficient of the unique interpolant makes permutation symmetry immediate.
 
-*True by definition. Confidence: medium.* Rank \#10569. MSC 65D05 (Numerical interpolation), 41A05. arXiv math.NA. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*True by definition. Confidence: medium.* Rank \#3373. MSC 65D05 (Numerical interpolation), 41A05. arXiv math.NA. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** Given n+1 distinct nodes x₀, …, xₙ, interpolate the data by the unique polynomial of degree at most n. Its coefficient of xⁿ defines the divided difference f\[x₀, …, xₙ\], including when that coefficient vanishes.
 
@@ -1070,7 +1070,7 @@
 
 **Remember:** Local degree-d least squares on uniform windows reduces smoothing to one fixed convolution preserving moments.
 
-*True by definition.* Rank \#11076. MSC 65D10 (Numerical smoothing, curve fitting), 65D25. arXiv math.NA, eess.SP. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#4619. MSC 65D10 (Numerical smoothing, curve fitting), 65D25. arXiv math.NA, eess.SP. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A Savitzky–Golay filter slides a symmetric window of 2m + 1 uniformly spaced samples across a signal, fits a degree-d polynomial by linear least squares inside each window, and outputs its central value (or derivative).
 
@@ -1088,7 +1088,7 @@
 
 **Remember:** Lifting control points P<sub>i</sub> to (w<sub>i</sub> P<sub>i</sub>, w<sub>i</sub>) turns projective maps on rational Bézier curves into linear maps.
 
-*True by definition.* Rank \#11774. MSC 65D17 (Computer-aided design (modeling of curves and surfaces)), 41A20. arXiv math.NA, cs.NA. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#4125. MSC 65D17 (Computer-aided design (modeling of curves and surfaces)), 41A20. arXiv math.NA, cs.NA. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A rational Bézier curve has control points Pᵢ with weights wᵢ &gt; 0. Lift each to the weighted vector (wᵢPᵢ, wᵢ), and take the ordinary Bézier curve of these vectors, built by repeated linear interpolation. The rational curve divides the first coordinates by the last, wherever the last is nonzero.
 
@@ -1104,7 +1104,7 @@
 
 **Remember:** Sampling f symmetrically at x ± h cancels the quadratic Taylor term, making \[f(x + h) − f(x − h)\]/(2h) O(h²).
 
-*True by definition.* Rank \#12574. MSC 65D25 (Numerical differentiation). arXiv math.NA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6597. MSC 65D25 (Numerical differentiation). arXiv math.NA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The centered difference quotient at x is \[f(x + h) − f(x − h)\]/(2h). It samples f equally far on both sides of x.
 
@@ -1120,7 +1120,7 @@
 
 **Remember:** Stacking iterated (1 − s)P + sQ averages reads off exact Bézier control polygons for \[0, s\] and \[s, 1\].
 
-*True by definition.* Rank \#12740. MSC 65D17 (Computer-aided design (modeling of curves and surfaces)). arXiv math.NA, cs.NA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#6668. MSC 65D17 (Computer-aided design (modeling of curves and surfaces)). arXiv math.NA, cs.NA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** De Casteljau's algorithm at parameter s replaces each adjacent pair P, Q of control points by (1−s)P + sQ, row after row. The de Casteljau triangle stacks these rows, with the control points on top. Subdivision uses its left edge, read downward, and its right edge, read upward, as two new control lists.
 
@@ -1136,7 +1136,7 @@
 
 **Remember:** Writing f<sup>(n)</sup>(z) = (n!/2πi) ∮ f(ζ)/(ζ − z)<sup>n+1</sup> dζ turns derivatives into exponential contour quadrature.
 
-*True by definition.* Rank \#334. MSC 65E05 (General theory of numerical methods in complex analysis (potential theory, etc.)), 30E20. arXiv math.NA, math.CV. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#36. MSC 65E05 (General theory of numerical methods in complex analysis (potential theory, etc.)), 30E20. arXiv math.NA, math.CV. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a function f holomorphic on and inside a positively oriented simple closed contour γ, Cauchy's integral formula represents every interior value and derivative by f<sup>(n)</sup>(z) = (n! / 2πi) ∮\_γ f(ζ) / (ζ − z)<sup>n+1</sup> dζ.
 
@@ -1154,7 +1154,7 @@
 
 **Remember:** Pinning f(z<sub>0</sub>) = 0 and f′(z<sub>0</sub>) &gt; 0 kills disk Möbius symmetries, isolating a unique Riemann mapping target.
 
-*Rules out counterexamples.* Rank \#711. MSC 65E10 (Numerical methods in conformal mappings), 30C35. arXiv math.NA, math.CV. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#1539. MSC 65E10 (Numerical methods in conformal mappings), 30C35. arXiv math.NA, math.CV. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a simply connected proper open subset U ⊊ ℂ and basepoint z<sub>0</sub> ∈ U, the normalized Riemann map is the biholomorphism f : U → 𝔻 satisfying f(z<sub>0</sub>) = 0 and f′(z<sub>0</sub>) &gt; 0.
 
@@ -1172,7 +1172,7 @@
 
 **Remember:** Integrating ∏ (ζ − a<sub>k</sub>)<sup>α<sub>k</sub> − 1</sup> dζ turns by (1 − α<sub>k</sub>)π at each prevertex, mapping half-planes onto polygons.
 
-*True by definition.* Rank \#1071. MSC 65E10 (Numerical methods in conformal mappings), 30C20. arXiv math.NA, math.CV. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#2677. MSC 65E10 (Numerical methods in conformal mappings), 30C20. arXiv math.NA, math.CV. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A Schwarz–Christoffel map is defined on the upper half-plane (or unit disk) by f(z) = A + C ∫<sup>z</sup> ∏<sub>k=1</sub><sup>n</sup> (ζ − a<sub>k</sub>)<sup>α<sub>k</sub> − 1</sup> dζ, where real prevertices a<sub>1</sub> &lt; … &lt; a<sub>n</sub> map to polygon vertices with interior angles α<sub>k</sub> π.
 
@@ -1190,7 +1190,7 @@
 
 **Remember:** A positive-scalar-times-rotation Jacobian equals Cauchy–Riemann in 2D, preserving harmonic functions exactly.
 
-*True by definition.* Rank \#5092. MSC 65E10 (Numerical methods in conformal mappings), 30C20. arXiv math.NA, math.CV. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#916. MSC 65E10 (Numerical methods in conformal mappings), 30C20. arXiv math.NA, math.CV. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A smooth map f : U → V in ℝ² is orientation-preserving conformal if at every point its Jacobian matrix Df is a positive scalar multiple of a 2×2 rotation matrix.
 
@@ -1208,7 +1208,7 @@
 
 **Remember:** Integrating (1/2πi) ∮ f′/f dz counts zeros minus poles inside C, enabling numerical contour rootfinding.
 
-*True by definition.* Rank \#10596. MSC 65E05 (General theory of numerical methods in complex analysis (potential theory, etc.)), 65H04. arXiv math.NA, math.CV. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#5608. MSC 65E05 (General theory of numerical methods in complex analysis (potential theory, etc.)), 65H04. arXiv math.NA, math.CV. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a meromorphic function f with no zeros or poles on a simple closed positively oriented contour C, its logarithmic-derivative integral is N = (1/2πi) ∮<sub>C</sub> (f′(z)/f(z)) dz, the winding number of f(C) about 0.
 
@@ -1226,7 +1226,7 @@
 
 **Remember:** Minimizing ½xᵀAx − bᵀx over x<sub>0</sub> + K<sub>k</sub> forces r<sub>k</sub> ⊥ K<sub>k</sub>, making all conjugate gradient residuals orthogonal.
 
-*True by definition.* Rank \#239. MSC 65F10 (Iterative numerical methods for linear systems). arXiv math.NA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#1585. MSC 65F10 (Iterative numerical methods for linear systems). arXiv math.NA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Let A be real symmetric positive definite, with energy F(x) = ½xᵀAx − bᵀx and starting residual r₀ = b − Ax₀. Step k of conjugate gradient minimizes F over x₀ plus the span of r₀, Ar₀, …, Aᵏ⁻¹r₀.
 
@@ -1244,7 +1244,7 @@
 
 **Remember:** Any rank-k matrix kills a unit vector in every (k + 1)-subspace, forcing ‖M − B‖₂ ≥ σ<sub>k+1</sub> (Eckart–Young).
 
-*True by definition. Confidence: medium.* Rank \#517. MSC 65F55 (Numerical methods for low-rank matrix approximation; matrix compression), 15A18. arXiv math.NA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition. Confidence: medium.* Rank \#1853. MSC 65F55 (Numerical methods for low-rank matrix approximation; matrix compression), 15A18. arXiv math.NA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Fix an n × n matrix M and 1 ≤ k ≤ n, and use the Euclidean norm. The kth singular value σₖ is the largest s such that some k-dimensional subspace has ‖Mx‖ ≥ s for all its unit vectors x.
 
@@ -1262,7 +1262,7 @@
 
 **Remember:** Factoring A = QR with orthonormal Q splits ‖Ax − b‖₂² into ‖Rx − Qᵀb‖₂² plus a constant, giving Rx = Qᵀb.
 
-*True by definition.* Rank \#727. MSC 65F20 (Numerical solutions to overdetermined systems, pseudoinverses). arXiv math.NA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1242. MSC 65F20 (Numerical solutions to overdetermined systems, pseudoinverses). arXiv math.NA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The reduced QR factorization of a real matrix A with independent columns writes A = QR. The columns of Q are perpendicular unit vectors that span the column space of A. The factor R is square, upper triangular and invertible.
 
@@ -1278,7 +1278,7 @@
 
 **Remember:** Requiring AA⁺A = A, A⁺AA⁺ = A⁺, and Hermitian AA⁺, A⁺A uniquely yields the minimum-norm least-squares inverse.
 
-*True by definition.* Rank \#1084. MSC 65F20 (Numerical solutions to overdetermined systems, pseudoinverses), 15A09, 47A52. arXiv math.NA, math.RA. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#803. MSC 65F20 (Numerical solutions to overdetermined systems, pseudoinverses), 15A09, 47A52. arXiv math.NA, math.RA. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** The Moore–Penrose pseudoinverse A⁺ of any complex m × n matrix A is the matrix satisfying AA⁺A = A, A⁺AA⁺ = A⁺, (AA⁺)\* = AA⁺, and (A⁺A)\* = A⁺A.
 
@@ -1297,7 +1297,7 @@
 
 **Remember:** Minimizing ‖Ax − b‖₂² + λ²‖x‖₂² replaces singular reciprocals 1/σ by σ/(σ² + λ²), curing ill-conditioning.
 
-*Rules out counterexamples.* Rank \#1096. MSC 65F22 (Ill-posedness and regularization problems in numerical linear algebra), 65J20, 49N45. arXiv math.NA, math.OC. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Rules out counterexamples.* Rank \#2149. MSC 65F22 (Ill-posedness and regularization problems in numerical linear algebra), 65J20, 49N45. arXiv math.NA, math.OC. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Given A, b, and regularization parameter λ &gt; 0, Tikhonov regularization replaces least squares with minimizing ‖Ax − b‖₂² + λ²‖x‖₂², whose normal equations are (AᵀA + λ²I)x = Aᵀb.
 
@@ -1316,7 +1316,7 @@
 
 **Remember:** Woodbury writes (A + UCV)⁻¹ via a k×k solve on C⁻¹ + V A⁻¹ U instead of refactoring the full n×n matrix.
 
-*True by definition.* Rank \#1108. MSC 65F05 (Direct numerical methods for linear systems and matrix inversion), 15A09. arXiv math.NA. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#1829. MSC 65F05 (Direct numerical methods for linear systems and matrix inversion), 15A09. arXiv math.NA. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For invertible A (n×n) and C (k×k) with conformable U (n×k) and V (k×n), the Sherman–Morrison–Woodbury identity expresses (A + U C V)⁻¹ = A⁻¹ − A⁻¹ U (C⁻¹ + V A⁻¹ U)⁻¹ V A⁻¹.
 
@@ -1334,7 +1334,7 @@
 
 **Remember:** Zeroing entries below the first subdiagonal is preserved by RQ = QᵀHQ, cutting each QR eigenvalue step to O(n²).
 
-*True by definition.* Rank \#1596. MSC 65F15 (Numerical computation of eigenvalues and eigenvectors of matrices). arXiv math.NA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1977. MSC 65F15 (Numerical computation of eigenvalues and eigenvectors of matrices). arXiv math.NA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A square matrix H is upper Hessenberg if h<sub>ij</sub> = 0 whenever i &gt; j + 1. One QR iteration step factors H = QR with orthogonal Q and upper triangular R, then forms the similar matrix H<sub>1</sub> = RQ = QᵀHQ.
 
@@ -1353,7 +1353,7 @@
 
 **Remember:** Completing the block square replaces C by S = C − BᵀA⁻¹B, splitting positive definiteness into A &gt; 0 and S &gt; 0.
 
-*True by definition.* Rank \#2211. MSC 65F05 (Direct numerical methods for linear systems and matrix inversion). arXiv math.NA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1153. MSC 65F05 (Direct numerical methods for linear systems and matrix inversion). arXiv math.NA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Take a real symmetric block matrix with invertible upper left block A, upper right block B, and lower right block C. Its Schur complement S = C − BᵀA⁻¹B is what remains of the quadratic form after completing the square in the first block variable (our own).
 
@@ -1371,7 +1371,7 @@
 
 **Remember:** Solving A\*P + PA = −Q for Q ≻ 0 yields P ≻ 0 iff A is Hurwitz-stable, certifying decay via x\*Px.
 
-*True by definition.* Rank \#5116. MSC 65F45 (Numerical methods for matrix equations), 93D05, 47N70. arXiv math.NA, math.OC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#2238. MSC 65F45 (Numerical methods for matrix equations), 93D05, 47N70. arXiv math.NA, math.OC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The continuous-time Lyapunov equation for a square matrix A and Hermitian Q is A\* P + P A = −Q (or dual form A X + X A\* + Q = 0), a symmetric special case of Sylvester's equation.
 
@@ -1389,7 +1389,7 @@
 
 **Remember:** Since κ(A) = σ<sub>max</sub>/σ<sub>min</sub> and AᵀA squares every singular value, forming normal equations squares κ(A) to κ(A)².
 
-*True by definition.* Rank \#6095. MSC 65F35 (Numerical computation of matrix norms, conditioning, scaling), 65F20. arXiv math.NA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#4058. MSC 65F35 (Numerical computation of matrix norms, conditioning, scaling), 65F20. arXiv math.NA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Euclidean condition number κ(A) of a matrix A with independent columns is its largest singular value divided by its smallest. It is the ratio of the largest and smallest stretches that A gives to unit vectors.
 
@@ -1405,7 +1405,7 @@
 
 **Remember:** Factoring det(A + uvᵀ) = det(A)(1 + vᵀ A⁻¹ u) updates determinants after rank-1 changes without refactoring A.
 
-*True by definition.* Rank \#6118. MSC 65F40 (Numerical computation of determinants), 15A15. arXiv math.NA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#4525. MSC 65F40 (Numerical computation of determinants), 15A15. arXiv math.NA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For an invertible n×n matrix A and column vectors u, v ∈ ℝ<sup>n</sup>, the matrix determinant lemma writes det(A + u vᵀ) = (1 + vᵀ A⁻¹ u) det(A), generalizing to det(A + U C V) = det(C⁻¹ + V A⁻¹ U) det(C) det(A).
 
@@ -1423,7 +1423,7 @@
 
 **Remember:** Rotating just coordinates (i, j) zeros one entry orthogonally while leaving all other rows and sparsity untouched.
 
-*True by definition.* Rank \#6140. MSC 65F25 (Orthogonalization in numerical linear algebra), 65F50, 15B10. arXiv math.NA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#5161. MSC 65F25 (Orthogonalization in numerical linear algebra), 65F50, 15B10. arXiv math.NA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Givens rotation G(i, j, θ) is the identity matrix modified in the 2×2 principal block (i, j) to a plane rotation \[\[c, s\], \[−s, c\]\] with c² + s² = 1, chosen so −s a + c b = 0.
 
@@ -1441,7 +1441,7 @@
 
 **Remember:** Orthogonalizing columns against prior spans writes each column in earlier basis vectors, making R upper triangular.
 
-*True by definition.* Rank \#7089. MSC 65F25 (Orthogonalization in numerical linear algebra), 65F05. arXiv math.NA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#6510. MSC 65F25 (Orthogonalization in numerical linear algebra), 65F05. arXiv math.NA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Gram–Schmidt takes linearly independent columns in order. From each it subtracts the orthogonal projection onto the span of the earlier columns, then divides the remainder by its length.
 
@@ -1457,7 +1457,7 @@
 
 **Remember:** When \|a<sub>ii</sub>\| &gt; ∑<sub>j≠i</sub>\|a<sub>ij</sub>\|, every Gershgorin disc misses zero, so the matrix is automatically invertible.
 
-*Rules out counterexamples.* Rank \#8694. MSC 65F15 (Numerical computation of eigenvalues and eigenvectors of matrices), 65F05. arXiv math.NA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#7821. MSC 65F15 (Numerical computation of eigenvalues and eigenvectors of matrices), 65F05. arXiv math.NA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A square matrix is strictly row diagonally dominant if each diagonal entry has magnitude larger than the sum of the other magnitudes in its row.
 
@@ -1473,7 +1473,7 @@
 
 **Remember:** Dividing each 2×2 elimination determinant by the previous pivot keeps Bareiss integer division exact.
 
-*True by definition.* Rank \#8722. MSC 65F40 (Numerical computation of determinants), 65F05. arXiv math.NA, cs.SC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#7350. MSC 65F40 (Numerical computation of determinants), 65F05. arXiv math.NA, cs.SC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Bareiss fraction-free elimination algorithm updates matrix entries over an integral domain by a<sub>ij</sub><sup>(k)</sup> = (a<sub>kk</sub><sup>(k−1)</sup> a<sub>ij</sub><sup>(k−1)</sup> − a<sub>ik</sub><sup>(k−1)</sup> a<sub>kj</sub><sup>(k−1)</sup>) / a<sub>k−1,k−1</sub><sup>(k−2)</sup>, with initial pivot a<sub>0,0</sub><sup>(−1)</sup> = 1.
 
@@ -1491,7 +1491,7 @@
 
 **Remember:** Stepping ω times to each coordinate minimum strictly decreases ½xᵀAx − bᵀx for SPD A iff 0 &lt; ω &lt; 2.
 
-*Rules out counterexamples.* Rank \#9451. MSC 65F10 (Iterative numerical methods for linear systems). arXiv math.NA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#7179. MSC 65F10 (Iterative numerical methods for linear systems). arXiv math.NA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Let A be symmetric positive definite and set F(x) = ½xᵀAx − bᵀx. Successive over-relaxation moves each coordinate in turn by ω times its displacement to the minimum of F along that coordinate.
 
@@ -1507,7 +1507,7 @@
 
 **Remember:** Solving M x<sub>k+1</sub> = N x<sub>k</sub> + b multiplies each error by M⁻¹N, so convergence is equivalent to ρ(M⁻¹N) &lt; 1.
 
-*Makes the theorem clean to state or prove.* Rank \#9996. MSC 65F10 (Iterative numerical methods for linear systems). arXiv math.NA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#6248. MSC 65F10 (Iterative numerical methods for linear systems). arXiv math.NA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A stationary iteration for Ax = b uses the same splitting A = M − N at every step, with A and M invertible. From a guess x, the next guess y solves My = Nx + b.
 
@@ -1523,7 +1523,7 @@
 
 **Remember:** Solving each row for its diagonal makes ‖D⁻¹(L + U)‖<sub>∞</sub> &lt; 1 under strict diagonal dominance, proving Jacobi convergence.
 
-*Rules out counterexamples.* Rank \#10011. MSC 65F10 (Iterative numerical methods for linear systems). arXiv math.NA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Rules out counterexamples.* Rank \#6480. MSC 65F10 (Iterative numerical methods for linear systems). arXiv math.NA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Jacobi iteration solves each row i of Ax = b for its diagonal variable, using the previous iterate for the other variables. A matrix is strictly row diagonally dominant if \|aᵢᵢ\| &gt; ∑ⱼ≠ᵢ \|aᵢⱼ\| for every row i.
 
@@ -1539,7 +1539,7 @@
 
 **Remember:** BFS level numbering by ascending degree, then reversing, compresses sparse bandwidth and Gaussian fill-in.
 
-*True by definition.* Rank \#10033. MSC 65F50 (Computational methods for sparse matrices). arXiv math.NA, cs.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#7250. MSC 65F50 (Computational methods for sparse matrices). arXiv math.NA, cs.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Cuthill–McKee algorithm relabels the vertices of a sparse symmetric matrix's adjacency graph via breadth-first search from a peripheral vertex, ordering neighbors at each level by increasing degree; Reverse Cuthill–McKee (RCM) reverses the resulting permutation.
 
@@ -1557,7 +1557,7 @@
 
 **Remember:** Reflecting x onto −sign(x<sub>1</sub>)‖x‖e<sub>1</sub> makes the first normal entry \|x<sub>1</sub>\| + ‖x‖, eliminating subtractive cancellation.
 
-*Rules out counterexamples.* Rank \#11096. MSC 65F25 (Orthogonalization in numerical linear algebra), 65G50. arXiv math.NA, cs.NA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#7743. MSC 65F25 (Orthogonalization in numerical linear algebra), 65G50. arXiv math.NA, cs.NA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** For a nonzero real vector x, the Householder normal is x minus a target on the first axis, either ‖x‖e₁ or −‖x‖e₁. The opposite-sign choice takes the target whose sign is opposite to that of x₁, and either target when x₁ = 0.
 
@@ -1573,7 +1573,7 @@
 
 **Remember:** Fixing L's diagonal to 1s removes diagonal rescaling freedom, so L<sub>1</sub>⁻¹ L<sub>2</sub> = U<sub>1</sub> U<sub>2</sub>⁻¹ forces both sides to be I.
 
-*Rules out counterexamples.* Rank \#11115. MSC 65F05 (Direct numerical methods for linear systems and matrix inversion). arXiv math.NA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#5439. MSC 65F05 (Direct numerical methods for linear systems and matrix inversion). arXiv math.NA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A unit LU factorization writes A = LU with U upper triangular and L lower triangular with every diagonal entry equal to one. The unit diagonal fixes how scale is shared between L and U.
 
@@ -1589,7 +1589,7 @@
 
 **Remember:** Each Gaussian pivot is the ratio of consecutive leading principal minors, so nonzero minors let LU finish.
 
-*Rules out counterexamples.* Rank \#11785. MSC 65F05 (Direct numerical methods for linear systems and matrix inversion). arXiv math.NA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#8471. MSC 65F05 (Direct numerical methods for linear systems and matrix inversion). arXiv math.NA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A leading principal minor of a square matrix is the determinant of a top-left square block. There is one for each block size, up to the whole matrix.
 
@@ -1605,7 +1605,7 @@
 
 **Remember:** Requiring L to have strictly positive diagonal entries kills sign flips and makes A = LLᵀ unique.
 
-*Rules out counterexamples.* Rank \#11795. MSC 65F05 (Direct numerical methods for linear systems and matrix inversion). arXiv math.NA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#4282. MSC 65F05 (Direct numerical methods for linear systems and matrix inversion). arXiv math.NA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Cholesky factor of a real symmetric positive definite A is the lower triangular L with A = LLᵀ and strictly positive diagonal entries. This picks the positive square root at each diagonal entry.
 
@@ -1623,7 +1623,7 @@
 
 **Remember:** Tracking the sign-ignoring line of A<sup>k</sup> v removes sign flips and makes the eigenvector angle decay as \|λ<sub>2</sub>/λ<sub>1</sub>\|<sup>k</sup>.
 
-*Makes the theorem clean to state or prove.* Rank \#12225. MSC 65F15 (Numerical computation of eigenvalues and eigenvectors of matrices). arXiv math.NA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#3208. MSC 65F15 (Numerical computation of eigenvalues and eigenvectors of matrices). arXiv math.NA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Power iteration repeatedly multiplies a starting vector by a matrix and normalizes the result. Its progress is measured between lines, not vectors: the angle between the line of the iterate and the line of the eigenvector, which ignores sign.
 
@@ -1639,7 +1639,7 @@
 
 **Remember:** Defining κ(f, x) = ‖Df(x)‖‖x‖/‖f(x)‖ turns the chain rule directly into κ(g ∘ f, x) ≤ κ(g, f(x)) κ(f, x).
 
-*True by definition. Confidence: medium.* Rank \#12580. MSC 65F35 (Numerical computation of matrix norms, conditioning, scaling), 15A12. arXiv math.NA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition. Confidence: medium.* Rank \#5602. MSC 65F35 (Numerical computation of matrix norms, conditioning, scaling), 15A12. arXiv math.NA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The relative condition number κ(f,x) = ‖Df(x)‖‖x‖/‖f(x)‖ measures how much f magnifies a small relative change in x. It needs f differentiable at x, x and f(x) nonzero, and ‖Df(x)‖ the operator norm induced by the input and output norms.
 
@@ -1655,7 +1655,7 @@
 
 **Remember:** Treating computed y\* as exact f(x + Δx) splits forward error into condition number κ times backward error η.
 
-*True by definition.* Rank \#113. MSC 65G50 (Roundoff error), 65F35, 97N10. arXiv math.NA, math.HO. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#152. MSC 65G50 (Roundoff error), 65F35, 97N10. arXiv math.NA, math.HO. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** For nonzero x and f(x), the relative backward error η of a computed answer y\* is the infimum of ‖d‖/‖x‖ over input changes d with f(x + d) = y\*. The relative condition number κ is the limit superior, as d tends to zero, of relative output change over relative input change. An algorithm is backward stable if η is at most a small multiple of unit roundoff for every admissible input.
 
@@ -1671,7 +1671,7 @@
 
 **Remember:** Swapping the largest column entry into the pivot forces \|l<sub>ij</sub>\| ≤ 1, isolating LU error in the growth factor.
 
-*Rules out counterexamples.* Rank \#1619. MSC 65G50 (Roundoff error), 65F05. arXiv math.NA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#2377. MSC 65G50 (Roundoff error), 65F05. arXiv math.NA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Partial pivoting in Gaussian elimination permutes the current column's largest-magnitude entry at or below the diagonal into the pivot position before eliminating entries below it, producing PA = LU with \|l<sub>ij</sub>\| ≤ 1.
 
@@ -1689,7 +1689,7 @@
 
 **Remember:** Defining unit roundoff u as half the gap above 1 bounds every normal rounding error by fl(x) = x(1 + δ), \|δ\| ≤ u.
 
-*Makes the theorem clean to state or prove.* Rank \#7116. MSC 65G50 (Roundoff error). arXiv math.NA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#7185. MSC 65G50 (Roundoff error). arXiv math.NA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Rounding to nearest sends each real number to a nearest representable number. Unit roundoff u is half the gap between 1 and the next larger representable number.
 
@@ -1705,7 +1705,7 @@
 
 **Remember:** Evaluating fl(a·b + c) with one rounding eliminates product cancellation and recovers exact product error.
 
-*True by definition.* Rank \#7908. MSC 65G30 (Interval and finite arithmetic), 65G50. arXiv math.NA, cs.AR. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#6123. MSC 65G30 (Interval and finite arithmetic), 65G50. arXiv math.NA, cs.AR. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A fused multiply-add (FMA) instruction computes fma(a, b, c) = round(a·b + c) by evaluating the exact product a·b and adding c before performing a single rounding to floating-point format.
 
@@ -1723,7 +1723,7 @@
 
 **Remember:** Storing each addition's lost bits in a running compensation c keeps summation error bounded by (2u + O(nu²))∑\|x<sub>i</sub>\|.
 
-*True by definition.* Rank \#8751. MSC 65G50 (Roundoff error), 65Y04, 97N20. arXiv math.NA, cs.NA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#5930. MSC 65G50 (Roundoff error), 65Y04, 97N20. arXiv math.NA, cs.NA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Kahan compensated summation maintains a running sum s and compensation c: each step forms y = x<sub>k</sub> − c, updates t = fl(s + y), extracts the lost low-order bits c = fl((t − s) − y), and sets s = t.
 
@@ -1742,7 +1742,7 @@
 
 **Remember:** Filling the gap near zero with uniformly spaced subnormals ensures x − y is exact whenever y/2 ≤ x ≤ 2y.
 
-*Rules out counterexamples.* Rank \#10053. MSC 65G30 (Interval and finite arithmetic), 65G50. arXiv math.NA, cs.NA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#9019. MSC 65G30 (Interval and finite arithmetic), 65G50. arXiv math.NA, cs.NA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Gradual underflow fills the gap between zero and the smallest positive normal number with subnormal numbers. These use the lowest normal exponent and a significand below the normalized range. They are symmetric about zero and share the spacing of the normal numbers just above them.
 
@@ -1761,7 +1761,7 @@
 
 **Remember:** Safeguarding secant/quadratic steps inside a sign bracket with bisection fallback guarantees speed and convergence.
 
-*Rules out counterexamples.* Rank \#3971. MSC 65H05 (Numerical computation of solutions to single equations). arXiv math.NA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#5558. MSC 65H05 (Numerical computation of solutions to single equations). arXiv math.NA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Brent's method maintains a sign-change bracket \[a, b\] and proposes a step via inverse quadratic interpolation (or secant step), automatically replacing it with a bisection step whenever the proposal leaves the bracket or fails to shrink recent steps fast enough.
 
@@ -1779,7 +1779,7 @@
 
 **Remember:** Coefficient sign changes V(p) cap positive real roots at V(p) with even gap, powering fast real-root isolation.
 
-*True by definition.* Rank \#3999. MSC 65H04 (Numerical computation of roots of polynomial equations), 26C10. arXiv math.NA, cs.SC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#3078. MSC 65H04 (Numerical computation of roots of polynomial equations), 26C10. arXiv math.NA, cs.SC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For a real polynomial p(x) = ∑ a<sub>k</sub> x<sup>k</sup>, the sign-variation count V(p) is the number of sign changes in the sequence of nonzero coefficients (a<sub>n</sub>, …, a<sub>0</sub>) ordered by descending degree.
 
@@ -1797,7 +1797,7 @@
 
 **Remember:** Replacing f′(x<sub>n</sub>) by the secant slope makes errors obey \|e<sub>n+1</sub>\| ≈ C\|e<sub>n</sub>\|\|e<sub>n−1</sub>\|, yielding Fibonacci order φ ≈ 1.618.
 
-*True by definition.* Rank \#5135. MSC 65H05 (Numerical computation of solutions to single equations). arXiv math.NA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#2882. MSC 65H05 (Numerical computation of solutions to single equations). arXiv math.NA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The secant method eliminates derivatives from Newton's iteration by taking the x-intercept of the chord through the last two iterates: x<sub>n+1</sub> = x<sub>n</sub> − f(x<sub>n</sub>)(x<sub>n</sub> − x<sub>n−1</sub>)/(f(x<sub>n</sub>) − f(x<sub>n−1</sub>)).
 
@@ -1815,7 +1815,7 @@
 
 **Remember:** Stacking \[x; λx; …; λ<sup>d−1</sup>x\] converts ∑<sub>k=0</sub><sup>d</sup> λ<sup>k</sup> A<sub>k</sub> x = 0 into a dn×dn linear pencil A − λB solvable by QZ.
 
-*True by definition.* Rank \#5157. MSC 65H17 (Numerical solution of nonlinear eigenvalue and eigenvector problems), 65F15. arXiv math.NA. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#8058. MSC 65H17 (Numerical solution of nonlinear eigenvalue and eigenvector problems), 65F15. arXiv math.NA. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For a degree-d matrix polynomial P(λ) = ∑<sub>k=0</sub><sup>d</sup> λ<sup>k</sup> A<sub>k</sub>, a companion linearization is a dn×dn linear pencil L(λ) = X − λY (built from identity subdiagonal blocks and the coefficient matrices A<sub>k</sub>) that is unimodularly equivalent to diag(P(λ), I<sub>(d−1)n</sub>).
 
@@ -1833,7 +1833,7 @@
 
 **Remember:** If \|g(x) − g(y)\| ≤ q\|x − y\| with q &lt; 1, summing geometric steps bounds \|x<sub>n</sub> − x\*\| ≤ q\|x<sub>n</sub> − x<sub>n−1</sub>\|/(1 − q).
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10077. MSC 65H05 (Numerical computation of solutions to single equations). arXiv math.NA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#8485. MSC 65H05 (Numerical computation of solutions to single equations). arXiv math.NA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Call g a contraction with factor q, where 0 ≤ q &lt; 1, if it shrinks every distance by at least that factor. In symbols, \|g(x) − g(y)\| ≤ q\|x − y\| for all x and y.
 
@@ -1849,7 +1849,7 @@
 
 **Remember:** Tracking the local inverse r(t) of f(x) = t yields the root condition number lim \|r(t) − r(0)\|/\|t\| = 1/\|f′(r)\| instantly.
 
-*True by definition. Confidence: medium.* Rank \#10619. MSC 65H05 (Numerical computation of solutions to single equations). arXiv math.NA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition. Confidence: medium.* Rank \#7718. MSC 65H05 (Numerical computation of solutions to single equations). arXiv math.NA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Shift the graph of f vertically by t and follow the nearby root r(t) of f(x) = t, which is the local inverse of f at t. The absolute condition number for vertical shifts is the limit of \|r(t) − r(0)\|/\|t\| as t tends to zero.
 
@@ -1865,7 +1865,7 @@
 
 **Remember:** Applying Newton's step to f / √\|f′\| kills curvature error, lifting simple-root convergence from order 2 to 3.
 
-*True by definition.* Rank \#10641. MSC 65H05 (Numerical computation of solutions to single equations). arXiv math.NA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#8134. MSC 65H05 (Numerical computation of solutions to single equations). arXiv math.NA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Halley's method updates x<sub>n+1</sub> = x<sub>n</sub> − 2 f(x<sub>n</sub>) f′(x<sub>n</sub>) / (2 f′(x<sub>n</sub>)² − f(x<sub>n</sub>) f″(x<sub>n</sub>)), equivalently Newton's step applied to h(x) = f(x)/√\|f′(x)\| or the root of the \[1/1\] Padé approximant to f at x<sub>n</sub>.
 
@@ -1883,7 +1883,7 @@
 
 **Remember:** Replacing f by f/f′ drops every root's multiplicity to one, restoring Newton's quadratic convergence.
 
-*Rules out counterexamples.* Rank \#12590. MSC 65H05 (Numerical computation of solutions to single equations). arXiv math.NA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#6530. MSC 65H05 (Numerical computation of solutions to single equations). arXiv math.NA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A root r of f has finite multiplicity m if f is (x − r)ᵐ times a smooth factor that is nonzero at r. The extended quotient of f is f/f′ near r, with the value zero at r.
 
@@ -1899,7 +1899,7 @@
 
 **Remember:** Forcing the residual Au<sub>n</sub> − f to be orthogonal to V<sub>n</sub> makes u<sub>n</sub> the exact energy-norm projection of u onto V<sub>n</sub>.
 
-*True by definition.* Rank \#344. MSC 65J10 (Numerical solutions to equations with linear operators), 65N30, 47A58. arXiv math.NA, math.FA. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#1273. MSC 65J10 (Numerical solutions to equations with linear operators), 65N30, 47A58. arXiv math.NA, math.FA. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** To solve Au = f in a Hilbert space H, the Bubnov–Galerkin method selects an n-dimensional subspace V<sub>n</sub> ⊂ H and seeks u<sub>n</sub> ∈ V<sub>n</sub> satisfying ⟨Au<sub>n</sub> − f, v⟩ = 0 for all v ∈ V<sub>n</sub>.
 
@@ -1917,7 +1917,7 @@
 
 **Remember:** Rewriting u̇ = f(t, u) as u = T(u) = u<sub>0</sub> + ∫ f(s, u(s)) ds turns Lipschitz dynamics into a contraction on C(\[0, T\]).
 
-*True by definition.* Rank \#744. MSC 65J15 (Numerical solutions to equations with nonlinear operators), 47H10. arXiv math.NA, math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#854. MSC 65J15 (Numerical solutions to equations with nonlinear operators), 47H10. arXiv math.NA, math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For an initial value problem u̇ = f(t, u), u(0) = u<sub>0</sub> with L-Lipschitz f, the Picard operator on the Banach space C(\[0, T\]) is (Tu)(t) = u<sub>0</sub> + ∫<sub>0</sub><sup>t</sup> f(s, u(s)) ds, equipped with the Bielecki weighted norm ‖u‖<sub>w</sub> = sup<sub>t</sub> e<sup>-wt</sup> \|u(t)\| (w &gt; L).
 
@@ -1935,7 +1935,7 @@
 
 **Remember:** Requiring existence, uniqueness, and continuity pinpoints why compact inverse operators fail without regularization.
 
-*Rules out counterexamples.* Rank \#757. MSC 65J20 (Numerical solutions of ill-posed problems in abstract spaces; regularization), 65J22, 47J06. arXiv math.NA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#3921. MSC 65J20 (Numerical solutions of ill-posed problems in abstract spaces; regularization), 65J22, 47J06. arXiv math.NA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A mathematical problem T(u) = y is well-posed in the sense of Hadamard if a solution u exists for all admissible data y, is unique, and depends continuously on y; violating any axiom makes it ill-posed.
 
@@ -1953,7 +1953,7 @@
 
 **Remember:** Orthogonally projecting onto each row hyperplane a<sub>i</sub>ᵀ x = b<sub>i</sub> cuts squared error by Pythagoras every step.
 
-*True by definition.* Rank \#6161. MSC 65J10 (Numerical solutions to equations with linear operators), 65F10. arXiv math.NA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#7118. MSC 65J10 (Numerical solutions to equations with linear operators), 65F10. arXiv math.NA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a consistent linear system A x = b with nonzero rows a<sub>i</sub>ᵀ, Kaczmarz's method updates x<sub>k+1</sub> = x<sub>k</sub> + ((b<sub>i</sub> − a<sub>i</sub>ᵀ x<sub>k</sub>) / ‖a<sub>i</sub>‖₂²) a<sub>i</sub>, projecting orthogonally onto hyperplane H<sub>i</sub> = {x : a<sub>i</sub>ᵀ x = b<sub>i</sub>}.
 
@@ -1971,7 +1971,7 @@
 
 **Remember:** Identifying polytope corners with invertible column bases lets the simplex method pivot finitely to the optimum.
 
-*Makes the theorem clean to state or prove.* Rank \#768. MSC 65K05 (Numerical mathematical programming methods), 90C05, 97N60. arXiv math.OC, math.NA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#845. MSC 65K05 (Numerical mathematical programming methods), 90C05, 97N60. arXiv math.OC, math.NA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a linear program min cᵀx subject to Ax = b, x ≥ 0 with A ∈ ℝ<sup>m×n</sup> of full row rank, a basic feasible solution sets n − m nonbasic variables to zero and solves an invertible m × m basis submatrix for the remaining nonnegative variables.
 
@@ -1989,7 +1989,7 @@
 
 **Remember:** Bounding ‖∇f(x) − ∇f(y)‖ ≤ L‖x − y‖ caps f by a quadratic, so step 1/L lowers f by at least ‖∇f‖²/(2L).
 
-*Rules out counterexamples.* Rank \#1635. MSC 65K10 (Numerical optimization and variational techniques), 90C30. arXiv math.OC, math.NA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#247. MSC 65K10 (Numerical optimization and variational techniques), 90C30. arXiv math.OC, math.NA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A differentiable function f on ℝ<sup>n</sup> is L-smooth if its gradient is L-Lipschitz: ‖∇f(x) − ∇f(y)‖ ≤ L‖x − y‖ for all x, y. Fixed-step gradient descent iterates x<sub>k+1</sub> = x<sub>k</sub> − η∇f(x<sub>k</sub>).
 
@@ -2008,7 +2008,7 @@
 
 **Remember:** Confining each step to ‖p‖ ≤ Δ and adjusting Δ by actual-to-predicted reduction guarantees convergence.
 
-*Rules out counterexamples.* Rank \#2910. MSC 65K10 (Numerical optimization and variational techniques), 90C30. arXiv math.OC, math.NA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#2040. MSC 65K10 (Numerical optimization and variational techniques), 90C30. arXiv math.OC, math.NA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A trust-region method minimizes a local quadratic model m<sub>k</sub>(p) over the ball ‖p‖ ≤ Δ<sub>k</sub>, computes the ratio ρ<sub>k</sub> = (f(x<sub>k</sub>) − f(x<sub>k</sub> + p<sub>k</sub>)) / (m<sub>k</sub>(0) − m<sub>k</sub>(p<sub>k</sub>)), accepts the step when ρ<sub>k</sub> exceeds a threshold, and shrinks or expands Δ<sub>k</sub> according to ρ<sub>k</sub>.
 
@@ -2026,7 +2026,7 @@
 
 **Remember:** Armijo decrease rules out tiny gains while the curvature bound keeps steps long and BFGS matrices positive definite.
 
-*Rules out counterexamples.* Rank \#4023. MSC 65K05 (Numerical mathematical programming methods), 90C30. arXiv math.OC, math.NA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#5312. MSC 65K05 (Numerical mathematical programming methods), 90C30. arXiv math.OC, math.NA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Given a descent direction p<sub>k</sub> at x<sub>k</sub>, a step length α &gt; 0 satisfies the Wolfe conditions if f(x<sub>k</sub> + α p<sub>k</sub>) ≤ f(x<sub>k</sub>) + c<sub>1</sub> α p<sub>k</sub>ᵀ ∇f(x<sub>k</sub>) (Armijo sufficient decrease) and p<sub>k</sub>ᵀ ∇f(x<sub>k</sub> + α p<sub>k</sub>) ≥ c<sub>2</sub> p<sub>k</sub>ᵀ ∇f(x<sub>k</sub>) (curvature condition) for fixed 0 &lt; c<sub>1</sub> &lt; c<sub>2</sub> &lt; 1.
 
@@ -2044,7 +2044,7 @@
 
 **Remember:** Solving (JᵀJ + λI)p = −Jᵀr keeps steps well-posed and smoothly bridges Gauss–Newton to steepest descent.
 
-*True by definition.* Rank \#4046. MSC 65K10 (Numerical optimization and variational techniques), 65F20. arXiv math.NA, math.OC. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#4173. MSC 65K10 (Numerical optimization and variational techniques), 65F20. arXiv math.NA, math.OC. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For nonlinear least squares min (1/2) ‖r(x)‖² with residual Jacobian J, the Levenberg–Marquardt step solves (JᵀJ + λI)p = −Jᵀr for a nonnegative damping parameter λ &gt; 0.
 
@@ -2062,7 +2062,7 @@
 
 **Remember:** Requiring ρ(z) = ∑ α<sub>j</sub> z<sup>j</sup> to have all roots in \|z\| ≤ 1 (unit roots simple) is equivalent to multistep convergence.
 
-*Makes the theorem clean to state or prove.* Rank \#352. MSC 65L20 (Stability and convergence of numerical methods for ordinary differential equations), 65L06. arXiv math.NA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#1138. MSC 65L20 (Stability and convergence of numerical methods for ordinary differential equations), 65L06. arXiv math.NA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a constant-step linear multistep method, let ρ(z) = ∑ⱼ αⱼzʲ, built from the coefficients αⱼ of yₙ₊ⱼ. The method is zero-stable when every root of ρ lies in the closed unit disk and every root on the unit circle is simple. This is called the root condition.
 
@@ -2080,7 +2080,7 @@
 
 **Remember:** Differentiating the past-value interpolant at t<sub>n+1</sub> builds implicit multistep methods stiffly stable up to order 6.
 
-*True by definition.* Rank \#1646. MSC 65L04 (Numerical methods for stiff equations), 65L06, 37M05. arXiv math.NA. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#3871. MSC 65L04 (Numerical methods for stiff equations), 65L06, 37M05. arXiv math.NA. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A k-step backward differentiation formula (BDF) interpolates the solution at t<sub>n+1−k</sub>, …, t<sub>n+1</sub> by a degree-k polynomial and enforces its derivative at the new endpoint t<sub>n+1</sub> to equal f(t<sub>n+1</sub>, y<sub>n+1</sub>).
 
@@ -2098,7 +2098,7 @@
 
 **Remember:** Stationarity of the Rayleigh quotient makes subspace eigenvalue errors O(ε²) from O(ε) eigenfunction error.
 
-*True by definition.* Rank \#1661. MSC 65L15 (Numerical solution of eigenvalue problems involving ordinary differential equations), 65L60, 65F15. arXiv math.NA, math.SP. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5868. MSC 65L15 (Numerical solution of eigenvalue problems involving ordinary differential equations), 65L60, 65F15. arXiv math.NA, math.SP. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Rayleigh–Ritz method restricts a self-adjoint operator A to a finite-dimensional trial subspace V<sub>n</sub> and solves the compressed generalized eigenproblem A<sub>n</sub> c = μ M<sub>n</sub> c arising from stationarity of the Rayleigh quotient ⟨Au, u⟩ / ⟨u, u⟩.
 
@@ -2116,7 +2116,7 @@
 
 **Remember:** Three-point ODE stencils are tridiagonal and diagonally dominant, so Thomas elimination runs stably in O(N).
 
-*True by definition.* Rank \#2935. MSC 65L12 (Finite difference and finite volume methods for ordinary differential equations), 65F05. arXiv math.NA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#4091. MSC 65L12 (Finite difference and finite volume methods for ordinary differential equations), 65F05. arXiv math.NA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Discretizing a second-order two-point ODE BVP with three-point finite differences yields a tridiagonal system a<sub>i</sub> x<sub>i−1</sub> + b<sub>i</sub> x<sub>i</sub> + c<sub>i</sub> x<sub>i+1</sub> = d<sub>i</sub>, solved by Thomas's single forward elimination and backward substitution sweep.
 
@@ -2134,7 +2134,7 @@
 
 **Remember:** Backward Euler evaluates the slope at the new step, giving multiplier 1/(1 − hλ) &lt; 1 on all decaying modes.
 
-*True by definition.* Rank \#2966. MSC 65L20 (Stability and convergence of numerical methods for ordinary differential equations), 65L04. arXiv math.NA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#3048. MSC 65L20 (Stability and convergence of numerical methods for ordinary differential equations), 65L04. arXiv math.NA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Backward Euler takes the slope at the new end of each step. On y′ = λy with step size h, this gives v = u + hλv, so each step multiplies by 1/(1 − hλ).
 
@@ -2150,7 +2150,7 @@
 
 **Remember:** Arranging stage coefficients into (A, b, c) reduces consistency, stability R(z), and symplecticity to matrix formulas.
 
-*Makes the theorem clean to state or prove.* Rank \#2987. MSC 65L06 (Multistep, Runge-Kutta and extrapolation methods for ordinary differential equations), 65L05. arXiv math.NA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#4578. MSC 65L06 (Multistep, Runge-Kutta and extrapolation methods for ordinary differential equations), 65L05. arXiv math.NA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Butcher tableau displays an s-stage Runge–Kutta method by its s × s stage coupling matrix A, output weight vector bᵀ, and node vector c = A1.
 
@@ -2168,7 +2168,7 @@
 
 **Remember:** Combining shared stages with two weight rows b and b\* gives orders p and p − 1 whose difference estimates error.
 
-*True by definition.* Rank \#3015. MSC 65L05 (Numerical methods for initial value problems involving ordinary differential equations), 65L50, 65L06. arXiv math.NA. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#5202. MSC 65L05 (Numerical methods for initial value problems involving ordinary differential equations), 65L50, 65L06. arXiv math.NA. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** An embedded Runge–Kutta pair (such as Dormand–Prince RK45) uses one Butcher matrix A to compute two updates y<sub>n+1</sub> = y<sub>n</sub> + h ∑ b<sub>i</sub> k<sub>i</sub> and y\*<sub>n+1</sub> = y<sub>n</sub> + h ∑ b\*<sub>i</sub> k<sub>i</sub> of consecutive orders p and p − 1 from the same stage slopes k<sub>i</sub>.
 
@@ -2186,7 +2186,7 @@
 
 **Remember:** Measuring one-step error from exact data isolates consistency (τ<sub>n</sub> = o(h)) from how steps amplify past errors.
 
-*Makes the theorem clean to state or prove.* Rank \#4064. MSC 65L70 (Error bounds for numerical methods for ordinary differential equations), 65L05. arXiv math.NA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#1899. MSC 65L70 (Error bounds for numerical methods for ordinary differential equations), 65L05. arXiv math.NA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For an ODE step y<sub>n</sub> = y<sub>n−1</sub> + h A(t<sub>n−1</sub>, y<sub>n−1</sub>, h, f), the local truncation error τ<sub>n</sub> is the residual incurred in one step starting from the exact solution y(t<sub>n−1</sub>), while the global truncation error is e<sub>n</sub> = y(t<sub>n</sub>) − y<sub>n</sub>.
 
@@ -2204,7 +2204,7 @@
 
 **Remember:** When trace(f'(u)) · T/d ≪ −1, explicit stability caps steps far below accuracy needs, requiring implicit solvers.
 
-*Rules out counterexamples.* Rank \#4082. MSC 65L04 (Numerical methods for stiff equations), 65L20. arXiv math.NA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#4352. MSC 65L04 (Numerical methods for stiff equations), 65L20. arXiv math.NA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** An ODE initial value problem u' = f(u) on \[0, T\] in ℝ<sup>d</sup> is stiff when fast-decaying Jacobian modes make (T/d) trace(f'(u)) ≪ −1 (or equivalently when step size is dictated by stability rather than accuracy).
 
@@ -2222,7 +2222,7 @@
 
 **Remember:** Rescaling h<sub>new</sub> = h (tol / err)<sup>1/(p+1)</sup> keeps local error near tolerance across wildly varying time scales.
 
-*Makes the theorem clean to state or prove.* Rank \#4103. MSC 65L50 (Mesh generation, refinement, and adaptive methods for ordinary differential equations), 65L05. arXiv math.NA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#4348. MSC 65L50 (Mesh generation, refinement, and adaptive methods for ordinary differential equations), 65L05. arXiv math.NA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Adaptive step-size control estimates the local truncation error e<sub>n</sub> = O(h<sup>p+1</sup>) at each step, rejects steps exceeding a prescribed tolerance, and sets the next step size via h<sub>new</sub> = θ h (tol / ‖e<sub>n</sub>‖)<sup>1/(p+1)</sup> with safety factor θ &lt; 1.
 
@@ -2240,7 +2240,7 @@
 
 **Remember:** Averaging slopes at t<sub>n</sub> and t<sub>n+1</sub> gives a time-symmetric A-stable rule with the smallest error constant.
 
-*True by definition.* Rank \#5180. MSC 65L04 (Numerical methods for stiff equations), 65L06. arXiv math.NA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4275. MSC 65L04 (Numerical methods for stiff equations), 65L06. arXiv math.NA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The trapezoidal rule for y' = f(t, y) advances by y<sub>n+1</sub> = y<sub>n</sub> + (h/2)(f(t<sub>n</sub>, y<sub>n</sub>) + f(t<sub>n+1</sub>, y<sub>n+1</sub>)), equivalently the one-step implicit Adams–Moulton method and a two-stage Lobatto IIIA Runge–Kutta method.
 
@@ -2258,7 +2258,7 @@
 
 **Remember:** Treating the unknown initial slope s as a root variable turns y'' = f(x, y, y'), y(a) = α, y(b) = β into F(s) = 0.
 
-*Makes the theorem clean to state or prove.* Rank \#6182. MSC 65L10 (Numerical solution of boundary value problems involving ordinary differential equations), 65H10, 49M05. arXiv math.NA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#3689. MSC 65L10 (Numerical solution of boundary value problems involving ordinary differential equations), 65H10, 49M05. arXiv math.NA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The shooting method solves a two-point boundary value problem on \[a, b\] by parametrizing the missing initial data at a with a vector s, integrating the resulting IVP to b, and solving the residual equation F(s) = B(y(b; s)) = 0.
 
@@ -2276,7 +2276,7 @@
 
 **Remember:** Averaging g(x)y with weights (1, 10, 1)/12 cancels the h⁴ term of y'' = −g(x)y on a 3-point stencil.
 
-*True by definition.* Rank \#7941. MSC 65L12 (Finite difference and finite volume methods for ordinary differential equations), 65L05. arXiv math.NA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#7513. MSC 65L12 (Finite difference and finite volume methods for ordinary differential equations), 65L05. arXiv math.NA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a second-order ODE y'' = −g(x)y with no first derivative, Numerov's method couples three consecutive points via (y<sub>n+1</sub> − 2y<sub>n</sub> + y<sub>n−1</sub>)/h² = −(1/12)(g<sub>n+1</sub>y<sub>n+1</sub> + 10 g<sub>n</sub> y<sub>n</sub> + g<sub>n−1</sub>y<sub>n−1</sub>).
 
@@ -2294,7 +2294,7 @@
 
 **Remember:** Seeding an order-p implicit corrector with an order-(p−1) explicit predictor hits order p in a single evaluation.
 
-*True by definition.* Rank \#8776. MSC 65L06 (Multistep, Runge-Kutta and extrapolation methods for ordinary differential equations), 65L05. arXiv math.NA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#4662. MSC 65L06 (Multistep, Runge-Kutta and extrapolation methods for ordinary differential equations), 65L05. arXiv math.NA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A PECE predictor–corrector method computes a provisional value y\*<sub>n+1</sub> by an explicit multistep predictor (such as Adams–Bashforth), evaluates f(t<sub>n+1</sub>, y\*<sub>n+1</sub>), applies one implicit corrector step (such as Adams–Moulton), and re-evaluates f.
 
@@ -2312,7 +2312,7 @@
 
 **Remember:** Evaluating f at the step midpoint (u + v)/2 matches the exact quadratic increment identity, preserving invariants.
 
-*True by definition.* Rank \#10660. MSC 65L06 (Multistep, Runge-Kutta and extrapolation methods for ordinary differential equations). arXiv math.NA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9272. MSC 65L06 (Multistep, Runge-Kutta and extrapolation methods for ordinary differential equations). arXiv math.NA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An implicit midpoint step of size h for y′ = f(t,y) moves from u to the v with v − u = h f(t + h/2, (u + v)/2). So the displacement is h times the field at the midpoint of the step.
 
@@ -2330,7 +2330,7 @@
 
 **Remember:** Every consistent explicit Runge–Kutta R(z) is a nonconstant polynomial, so \|R(z)\| → ∞ on the left half-plane.
 
-*Makes the theorem clean to state or prove.* Rank \#10681. MSC 65L20 (Stability and convergence of numerical methods for ordinary differential equations). arXiv math.NA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#3597. MSC 65L20 (Stability and convergence of numerical methods for ordinary differential equations). arXiv math.NA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** On y′ = λy, one step of size h of a Runge–Kutta method multiplies the current value by R(z), where z = hλ. The method is A-stable if \|R(z)\| &lt; 1 for every z with negative real part.
 
@@ -2346,7 +2346,7 @@
 
 **Remember:** Defining R(z) as the step multiplier on y′ = λy (z = hλ) decouples diagonalizable y′ = Ay into scalar modes.
 
-*Makes the theorem clean to state or prove.* Rank \#11808. MSC 65L20 (Stability and convergence of numerical methods for ordinary differential equations). arXiv math.NA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#9873. MSC 65L20 (Stability and convergence of numerical methods for ordinary differential equations). arXiv math.NA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The stability function R of a Runge–Kutta method is the factor by which one step multiplies the solution of y′ = λy. It is a function of z = hλ, where h is the step size.
 
@@ -2364,7 +2364,7 @@
 
 **Remember:** If the true wave outruns the stencil's causal cone, perturbing unseen initial data breaks convergence at once.
 
-*Rules out counterexamples.* Rank \#355. MSC 65M12 (Stability and convergence of numerical methods for initial value and initial-boundary value problems involving PDEs), 65M06. arXiv math.NA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#2098. MSC 65M12 (Stability and convergence of numerical methods for initial value and initial-boundary value problems involving PDEs), 65M06. arXiv math.NA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The numerical domain of dependence of a computed value is the set of initial grid points that can affect it. With a stencil of each point and its two neighbours, it grows by at most one grid interval per time step.
 
@@ -2382,7 +2382,7 @@
 
 **Remember:** Substituting e<sup>iξx</sup> reduces a constant-coefficient difference step to a factor G(ξ), stable iff \|G\| ≤ 1 + O(Δt).
 
-*True by definition.* Rank \#359. MSC 65M12 (Stability and convergence of numerical methods for initial value and initial-boundary value problems involving PDEs), 65M06, 39A14. arXiv math.NA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#1820. MSC 65M12 (Stability and convergence of numerical methods for initial value and initial-boundary value problems involving PDEs), 65M06, 39A14. arXiv math.NA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a linear constant-coefficient finite difference scheme on a uniform periodic grid, substituting a single Fourier mode e<sup>ijθ</sup> multiplies it each time step by the scalar amplification factor G(θ).
 
@@ -2401,7 +2401,7 @@
 
 **Remember:** Superposing shifted homogeneous propagators S(t − s)f(s) solves linear inhomogeneous PDEs directly.
 
-*True by definition.* Rank \#774. MSC 65M80 (Fundamental solutions, Green's function methods, etc. for initial value and initial-boundary value problems involving PDEs), 35K08, 45A05. arXiv math.AP, math.NA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#2465. MSC 65M80 (Fundamental solutions, Green's function methods, etc. for initial value and initial-boundary value problems involving PDEs), 35K08, 45A05. arXiv math.AP, math.NA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** If S(t) is the homogeneous solution propagator for u<sub>t</sub> = L u, Duhamel's principle writes the solution of u<sub>t</sub> = L u + f(t) with u(0) = u<sub>0</sub> as u(t) = S(t) u<sub>0</sub> + ∫<sub>0</sub><sup>t</sup> S(t − s) f(s) ds.
 
@@ -2419,7 +2419,7 @@
 
 **Remember:** Averaging explicit and implicit spatial stencils at n + 1/2 gives O(Δt² + Δx²) accuracy and unconditional stability.
 
-*True by definition.* Rank \#787. MSC 65M06 (Finite difference methods for initial value and initial-boundary value problems involving PDEs), 65M12, 80M20. arXiv math.NA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2248. MSC 65M06 (Finite difference methods for initial value and initial-boundary value problems involving PDEs), 65M12, 80M20. arXiv math.NA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Crank–Nicolson scheme discretizes u<sub>t</sub> = u<sub>xx</sub> by centering time at n + 1/2 and averaging the spatial second difference equally at time levels n and n + 1.
 
@@ -2437,7 +2437,7 @@
 
 **Remember:** Discretizing space first leaves a coupled ODE system U'(t) = L<sub>h</sub> U(t), importing all ODE stability and order theory.
 
-*Makes the theorem clean to state or prove.* Rank \#1121. MSC 65M20 (Method of lines for initial value and initial-boundary value problems involving PDEs), 65L05, 65N40. arXiv math.NA, math.AP. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#3399. MSC 65M20 (Method of lines for initial value and initial-boundary value problems involving PDEs), 65L05, 65N40. arXiv math.NA, math.AP. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The method of lines discretizes all spatial derivatives of a time-dependent PDE (via finite differences, volumes, elements, or spectral bases) while leaving time continuous, producing a large ODE or DAE system U'(t) = F<sub>h</sub>(t, U).
 
@@ -2455,7 +2455,7 @@
 
 **Remember:** Choosing the one-sided difference behind the flow velocity matches characteristics and makes advection L<sup>∞</sup>-stable.
 
-*True by definition.* Rank \#1132. MSC 65M06 (Finite difference methods for initial value and initial-boundary value problems involving PDEs), 65M12. arXiv math.NA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3989. MSC 65M06 (Finite difference methods for initial value and initial-boundary value problems involving PDEs), 65M12. arXiv math.NA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For linear advection u<sub>t</sub> + a u<sub>x</sub> = 0, the upwind scheme uses a backward difference (u<sub>j</sub> − u<sub>j−1</sub>)/Δx when a &gt; 0 and a forward difference (u<sub>j+1</sub> − u<sub>j</sub>)/Δx when a &lt; 0.
 
@@ -2473,7 +2473,7 @@
 
 **Remember:** Convolving initial data with the Gaussian kernel (4πt)<sup>−d/2</sup> exp(−\|x\|²/4t) yields instant smoothing and bounds.
 
-*True by definition.* Rank \#1679. MSC 65M80 (Fundamental solutions, Green's function methods, etc. for initial value and initial-boundary value problems involving PDEs), 35K08, 35K05. arXiv math.AP, math.NA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#878. MSC 65M80 (Fundamental solutions, Green's function methods, etc. for initial value and initial-boundary value problems involving PDEs), 35K08, 35K05. arXiv math.AP, math.NA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The heat kernel K(x, y, t) is the fundamental solution of u<sub>t</sub> = Δu with initial condition δ(x − y), given on ℝ<sup>d</sup> by (4πt)<sup>−d/2</sup> exp(−\|x − y\|² / (4t)).
 
@@ -2491,7 +2491,7 @@
 
 **Remember:** Substituting u<sub>t</sub> = −a u<sub>x</sub> and u<sub>tt</sub> = a² u<sub>xx</sub> into Taylor's series builds a stable 3-point order-2 wave scheme.
 
-*True by definition.* Rank \#2230. MSC 65M06 (Finite difference methods for initial value and initial-boundary value problems involving PDEs), 65M12. arXiv math.NA. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#4904. MSC 65M06 (Finite difference methods for initial value and initial-boundary value problems involving PDEs), 65M12. arXiv math.NA. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The Lax–Wendroff method expands u(x, t + Δt) to second order in Δt, replaces u<sub>t</sub> and u<sub>tt</sub> by spatial flux derivatives via the PDE u<sub>t</sub> + f(u)<sub>x</sub> = 0, and discretizes both spatial derivatives with centered differences.
 
@@ -2509,7 +2509,7 @@
 
 **Remember:** Reversing heat diffusion multiplies mode k by exp(+k²T), blowing up arbitrarily small final-data noise instantly.
 
-*Rules out counterexamples.* Rank \#3037. MSC 65M30 (Numerical methods for ill-posed problems for initial value and initial-boundary value problems involving PDEs), 35R25. arXiv math.AP, math.NA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Rules out counterexamples.* Rank \#6682. MSC 65M30 (Numerical methods for ill-posed problems for initial value and initial-boundary value problems involving PDEs), 35R25. arXiv math.AP, math.NA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The backward heat problem seeks the initial temperature u(x, 0) from final-time data u(x, T) under the parabolic diffusion equation u<sub>t</sub> = Δu.
 
@@ -2527,7 +2527,7 @@
 
 **Remember:** Replacing u<sub>j</sub><sup>n</sup> by (u<sub>j+1</sub><sup>n</sup> + u<sub>j−1</sub><sup>n</sup>)/2 injects Δx²/(2Δt) viscosity that turns FTCS into a monotone scheme.
 
-*True by definition.* Rank \#5205. MSC 65M12 (Stability and convergence of numerical methods for initial value and initial-boundary value problems involving PDEs), 65M06. arXiv math.NA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#6971. MSC 65M12 (Stability and convergence of numerical methods for initial value and initial-boundary value problems involving PDEs), 65M06. arXiv math.NA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Lax–Friedrichs scheme for u<sub>t</sub> + f(u)<sub>x</sub> = 0 replaces the center value u<sub>j</sub><sup>n</sup> in forward-time centered-space by the neighbor average (u<sub>j+1</sub><sup>n</sup> + u<sub>j−1</sub><sup>n</sup>)/2, equivalently adding a numerical viscosity term (Δx²/(2Δt)) u<sub>xx</sub>.
 
@@ -2545,7 +2545,7 @@
 
 **Remember:** Retaining the leading even-derivative truncation term reveals the exact artificial viscosity smearing sharp fronts.
 
-*Makes the theorem clean to state or prove.* Rank \#6197. MSC 65M15 (Error bounds for initial value and initial-boundary value problems involving PDEs), 65M12, 65M06. arXiv math.NA. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#6011. MSC 65M15 (Error bounds for initial value and initial-boundary value problems involving PDEs), 65M12, 65M06. arXiv math.NA. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Numerical diffusion (artificial viscosity) is the effective dissipative term ν<sub>num</sub> u<sub>xx</sub> (or higher even spatial derivative) that appears in the modified equation satisfied by a finite-difference or finite-volume scheme for a non-diffusive PDE.
 
@@ -2563,7 +2563,7 @@
 
 **Remember:** Substituting e<sup>i(kx − ωt)</sup> into a discrete wave stencil exposes wavenumber-dependent phase and group speed errors.
 
-*Makes the theorem clean to state or prove.* Rank \#6223. MSC 65M15 (Error bounds for initial value and initial-boundary value problems involving PDEs), 65M12, 65M06. arXiv math.NA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#7042. MSC 65M15 (Error bounds for initial value and initial-boundary value problems involving PDEs), 65M12, 65M06. arXiv math.NA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Numerical dispersion occurs when the discrete dispersion relation ω<sub>h</sub>(k) of a PDE scheme is nonlinear in wavenumber k even though the exact PDE has constant phase speed c = ω/k.
 
@@ -2581,7 +2581,7 @@
 
 **Remember:** Composing e<sup>(h/2)A</sup> e<sup>hB</sup> e<sup>(h/2)A</sup> is time-symmetric, automatically cancelling the \[A, B\] first-order error.
 
-*True by definition.* Rank \#7963. MSC 65M06 (Finite difference methods for initial value and initial-boundary value problems involving PDEs), 65L05. arXiv math.NA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#10297. MSC 65M06 (Finite difference methods for initial value and initial-boundary value problems involving PDEs), 65L05. arXiv math.NA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For an evolution equation u<sub>t</sub> = (A + B)u split into two subflows, Strang splitting advances by step h via the symmetric product S(h) = e<sup>(h/2)A</sup> e<sup>hB</sup> e<sup>(h/2)A</sup>.
 
@@ -2599,7 +2599,7 @@
 
 **Remember:** Monotone data attain the minimum total variation \|u<sub>N</sub> − u<sub>0</sub>\|, so any TVD update preserves monotonicity.
 
-*True by definition.* Rank \#10701. MSC 65M12 (Stability and convergence of numerical methods for initial value and initial-boundary value problems involving PDEs), 65M08. arXiv math.NA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#7416. MSC 65M12 (Stability and convergence of numerical methods for initial value and initial-boundary value problems involving PDEs), 65M08. arXiv math.NA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The total variation of grid values is the sum of the absolute jumps between neighbours. A variation-diminishing update never increases this sum.
 
@@ -2617,7 +2617,7 @@
 
 **Remember:** Solving LG(x, y) = δ(x − y) once yields u(x) = ∫ G(x, y)f(y) dy for every forcing term f by superposition.
 
-*True by definition.* Rank \#249. MSC 65N80 (Fundamental solutions, Green's function methods, etc. for boundary value problems involving PDEs), 35J08. arXiv math.NA, math.AP. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#157. MSC 65N80 (Fundamental solutions, Green's function methods, etc. for boundary value problems involving PDEs), 35J08. arXiv math.NA, math.AP. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A Green's function G(x, y) for a linear differential operator L with homogeneous boundary conditions on Ω is the distributional solution of L<sub>x</sub> G(x, y) = δ(x − y) satisfying the boundary conditions in x.
 
@@ -2635,7 +2635,7 @@
 
 **Remember:** Divergence-theorem face fluxes cancel across shared cell boundaries, guaranteeing exact local conservation.
 
-*True by definition.* Rank \#800. MSC 65N08 (Finite volume methods for boundary value problems involving PDEs), 65M08, 82M12. arXiv math.NA, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2003. MSC 65N08 (Finite volume methods for boundary value problems involving PDEs), 65M08, 82M12. arXiv math.NA, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The finite volume method integrates a conservation law over each control volume K and applies the divergence theorem to replace volume integrals of div F with sums of numerical fluxes across the faces of K, requiring opposite fluxes on shared faces to cancel identically.
 
@@ -2653,7 +2653,7 @@
 
 **Remember:** Refining only cells with large error indicators recovers optimal N<sup>−p/d</sup> convergence even at singularities.
 
-*Makes the theorem clean to state or prove.* Rank \#4121. MSC 65N50 (Mesh generation, refinement, and adaptive methods for boundary value problems involving PDEs), 65N15. arXiv math.NA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#4278. MSC 65N50 (Mesh generation, refinement, and adaptive methods for boundary value problems involving PDEs), 65N15. arXiv math.NA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Adaptive mesh refinement (AMR) drives a solve–estimate–mark–refine loop that evaluates local a posteriori error indicators on every cell and subdivides only the cells contributing most to the error.
 
@@ -2671,7 +2671,7 @@
 
 **Remember:** Odd-symmetric sine modes diagonalize the Dirichlet grid Laplacian, solving Poisson systems in O(N log N).
 
-*True by definition.* Rank \#5231. MSC 65N22 (Numerical solution of discretized equations for boundary value problems involving PDEs), 65T50. arXiv math.NA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#6082. MSC 65N22 (Numerical solution of discretized equations for boundary value problems involving PDEs), 65T50. arXiv math.NA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Type-I discrete sine transform (DST) expands a grid vector in the orthonormal basis sin(π j k / (n + 1)), matching odd reflection across Dirichlet zero endpoints and computable in O(n log n) via fast Fourier transforms.
 
@@ -2689,7 +2689,7 @@
 
 **Remember:** When each interior value is a nonnegative average of neighbors (M-matrix), no interior extremum can form.
 
-*True by definition.* Rank \#7141. MSC 65N06 (Finite difference methods for boundary value problems involving PDEs), 65N15. arXiv math.NA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#2434. MSC 65N06 (Finite difference methods for boundary value problems involving PDEs), 65N15. arXiv math.NA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A finite difference operator L<sub>h</sub> on a grid satisfies the discrete maximum principle if L<sub>h</sub> u ≤ 0 at all interior nodes forces u to attain its maximum on the boundary; this holds automatically when −L<sub>h</sub> is an M-matrix with nonnegative row sums.
 
@@ -2707,7 +2707,7 @@
 
 **Remember:** Sampling advective derivatives from upstream nodes preserves M-matrix positivity and kills spurious wiggles.
 
-*Rules out counterexamples.* Rank \#7163. MSC 65N08 (Finite volume methods for boundary value problems involving PDEs), 65N06. arXiv math.NA, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#10656. MSC 65N08 (Finite volume methods for boundary value problems involving PDEs), 65N06. arXiv math.NA, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An upwind scheme discretizes directional advection derivatives v · ∇u using grid points biased toward the upstream direction from which the flow velocity v arrives, rather than symmetric centered differences.
 
@@ -2725,7 +2725,7 @@
 
 **Remember:** An affine map on a face depends only on that face's vertices, so conforming simplicial pieces match seamlessly.
 
-*True by definition. Confidence: medium.* Rank \#11138. MSC 65N30 (Finite element, Rayleigh-Ritz and Galerkin methods for boundary value problems involving PDEs), 65D05. arXiv math.NA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition. Confidence: medium.* Rank \#2210. MSC 65N30 (Finite element, Rayleigh-Ritz and Galerkin methods for boundary value problems involving PDEs), 65D05. arXiv math.NA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A conforming simplicial mesh is one where two simplices meet, if at all, in a whole face of each. The piecewise linear function of given vertex values is, on each simplex, the unique affine function with those values at its vertices.
 
@@ -2741,7 +2741,7 @@
 
 **Remember:** Recursive optimal substructure makes the β-discounted Bellman operator a sup-norm contraction for value iteration.
 
-*True by definition.* Rank \#529. MSC 65Q20 (Numerical methods for functional equations), 49L20, 90C39. arXiv math.NA, math.OC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#336. MSC 65Q20 (Numerical methods for functional equations), 49L20, 90C39. arXiv math.NA, math.OC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Bellman's functional equation defines the optimal value function V(s) recursively as the supremum over immediate actions a of immediate payoff r(s, a) plus discounted future value β V(s′), expressing Bellman's principle of optimality.
 
@@ -2759,7 +2759,7 @@
 
 **Remember:** Summing X(z) = ∑ x<sub>n</sub> z<sup>−n</sup> turns shifts into powers of z and convolutions into rational transfer products.
 
-*True by definition.* Rank \#1698. MSC 65Q10 (Numerical methods for difference equations), 39A06, 44A10. arXiv math.NA, eess.SP. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#2045. MSC 65Q10 (Numerical methods for difference equations), 39A06, 44A10. arXiv math.NA, eess.SP. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Z-transform maps a discrete sequence {x<sub>n</sub>} to the Laurent series X(z) = ∑<sub>n</sub> x<sub>n</sub> z<sup>−n</sup> on its annular region of convergence in the complex z-plane.
 
@@ -2777,7 +2777,7 @@
 
 **Remember:** Bounding u<sub>n+1</sub> ≤ (1 + a<sub>n</sub>)u<sub>n</sub> + b<sub>n</sub> by exp(∑ a<sub>k</sub>) yields a priori numerical stability bounds in one line.
 
-*True by definition.* Rank \#2255. MSC 65Q10 (Numerical methods for difference equations), 65L20, 39A10. arXiv math.NA, math.CA. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#5775. MSC 65Q10 (Numerical methods for difference equations), 65L20, 39A10. arXiv math.NA, math.CA. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The discrete Grönwall inequality compares a nonnegative sequence satisfying u<sub>n</sub> ≤ c + ∑<sub>k=0</sub><sup>n−1</sup> a<sub>k</sub> u<sub>k</sub> (with a<sub>k</sub> ≥ 0) against the exact exponential upper envelope u<sub>n</sub> ≤ c ∏<sub>k=0</sub><sup>n−1</sup> (1 + a<sub>k</sub>) ≤ c exp(∑<sub>k=0</sub><sup>n−1</sup> a<sub>k</sub>).
 
@@ -2795,7 +2795,7 @@
 
 **Remember:** Substituting s = (2/h)(z − 1)/(z + 1) maps Re(s) &lt; 0 bijectively onto \|z\| &lt; 1, preserving linear stability.
 
-*True by definition.* Rank \#5253. MSC 65Q10 (Numerical methods for difference equations), 65L06, 93C55. arXiv math.NA, eess.SP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4530. MSC 65Q10 (Numerical methods for difference equations), 65L06, 93C55. arXiv math.NA, eess.SP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The bilinear (Tustin) transform substitutes s = (2/h)(z − 1)/(z + 1) into a continuous-time transfer function H<sub>a</sub>(s) to obtain a discrete-time difference equation H<sub>d</sub>(z), corresponding to trapezoidal time discretization.
 
@@ -2813,7 +2813,7 @@
 
 **Remember:** Evaluating ratios y<sub>n</sub>/y<sub>n−1</sub> as continued fractions prevents overflow and converges iff a minimal solution exists.
 
-*Makes the theorem clean to state or prove.* Rank \#5277. MSC 65Q30 (Numerical aspects of recurrence relations), 65D20, 40A15. arXiv math.NA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#954. MSC 65Q30 (Numerical aspects of recurrence relations), 65D20, 40A15. arXiv math.NA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A generalized continued fraction b<sub>0</sub> + a<sub>1</sub>/(b<sub>1</sub> + a<sub>2</sub>/(b<sub>2</sub> + ⋯)) has numerators A<sub>n</sub> and denominators B<sub>n</sub> satisfying the same three-term linear recurrence y<sub>n</sub> = b<sub>n</sub> y<sub>n−1</sub> + a<sub>n</sub> y<sub>n−2</sub>, with convergent ratios evaluated safely via Lentz's ratio iteration.
 
@@ -2831,7 +2831,7 @@
 
 **Remember:** Trying a<sub>n</sub> = r<sup>n</sup> converts a constant-coefficient recurrence into a polynomial whose roots span all solutions.
 
-*True by definition.* Rank \#11159. MSC 65Q10 (Numerical methods for difference equations), 39A06, 12H10. arXiv math.NA, math.CO. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#9824. MSC 65Q10 (Numerical methods for difference equations), 39A06, 12H10. arXiv math.NA, math.CO. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a homogeneous order-d linear recurrence a<sub>n+d</sub> + c<sub>d−1</sub>a<sub>n+d−1</sub> + … + c<sub>0</sub> a<sub>n</sub> = 0 with constant coefficients, its characteristic polynomial is p(r) = r<sup>d</sup> + c<sub>d−1</sub>r<sup>d−1</sup> + … + c<sub>0</sub>.
 
@@ -2849,7 +2849,7 @@
 
 **Remember:** Dropping singular modes below the noise threshold stops 1/σ<sub>k</sub> blow-up with an explicit bias-variance bound.
 
-*Rules out counterexamples.* Rank \#2277. MSC 65R30 (Numerical methods for ill-posed problems for integral equations), 65F22, 15A18. arXiv math.NA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Rules out counterexamples.* Rank \#295. MSC 65R30 (Numerical methods for ill-posed problems for integral equations), 65F22, 15A18. arXiv math.NA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Given the singular value decomposition A = U Σ V\* of a discretized first-kind integral operator, truncated SVD (TSVD) regularization approximates A⁻¹ b by summing only the first k spectral components ∑<sub>i=1</sub><sup>k</sup> (u<sub>i</sub>\* b / σ<sub>i</sub>) v<sub>i</sub>.
 
@@ -2867,7 +2867,7 @@
 
 **Remember:** Enforcing (I − K)u<sub>n</sub> = f at n nodes builds an n×n integral system using single integrals instead of double ones.
 
-*Makes the theorem clean to state or prove.* Rank \#7188. MSC 65R20 (Numerical methods for integral equations), 65N38, 45L05. arXiv math.NA. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#5030. MSC 65R20 (Numerical methods for integral equations), 65N38, 45L05. arXiv math.NA. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A collocation method for an integral equation (I − K)u = f seeks u<sub>n</sub> in an n-dimensional trial space (such as piecewise polynomials) by requiring the equation to hold pointwise at n chosen collocation nodes t<sub>1</sub>, …, t<sub>n</sub>.
 
@@ -2885,7 +2885,7 @@
 
 **Remember:** The open-loop curve's winding number around −1 counts unstable zeros of 1 + L(s) directly as Z = P + N.
 
-*True by definition.* Rank \#2300. MSC 65S05 (Graphical methods in numerical analysis), 93D15, 30E20. arXiv math.NA, math.OC. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2539. MSC 65S05 (Graphical methods in numerical analysis), 93D15, 30E20. arXiv math.NA, math.OC. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Nyquist stability criterion evaluates the open-loop frequency response L(s) along the closed Bromwich contour enclosing the right half-plane and counts the net clockwise encirclements N of the critical point −1 + 0i.
 
@@ -2903,7 +2903,7 @@
 
 **Remember:** Encoding 8 cube corner signs collapses all 256 local isosurface topologies to 15 symmetry cases for O(N) meshing.
 
-*True by definition.* Rank \#6243. MSC 65S05 (Graphical methods in numerical analysis), 65D18, 68U05. arXiv math.NA, cs.GR. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#4734. MSC 65S05 (Graphical methods in numerical analysis), 65D18, 68U05. arXiv math.NA, cs.GR. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Marching cubes extracts a triangulated level surface {f(x, y, z) = c} from a 3D scalar grid by thresholding the 8 corner values of each voxel cell into an 8-bit sign mask, looking up the local triangle topology from 15 rotation-reflection classes, and placing vertices along sign-changing edges by linear interpolation.
 
@@ -2921,7 +2921,7 @@
 
 **Remember:** A point s solves 1 + K G(s) = 0 iff angles from zeros minus poles equal an odd multiple of π, fixing all paths.
 
-*True by definition.* Rank \#8800. MSC 65S05 (Graphical methods in numerical analysis), 93B55, 65H04. arXiv math.NA, eess.SY. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#5480. MSC 65S05 (Graphical methods in numerical analysis), 93B55, 65H04. arXiv math.NA, eess.SY. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Root locus analysis graphs the trajectories of all roots of 1 + K G(s) = 0 in the complex s-plane as a scalar gain parameter K varies from 0 to ∞, characterized geometrically by the phase condition arg G(s) ≡ π (mod 2π).
 
@@ -2939,7 +2939,7 @@
 
 **Remember:** Curves where x′ = 0 and y′ = 0 meet at equilibria and fix flow quadrants in every region to build trapping sets.
 
-*True by definition.* Rank \#9474. MSC 65S05 (Graphical methods in numerical analysis), 34C05. arXiv math.NA, math.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#4639. MSC 65S05 (Graphical methods in numerical analysis), 34C05. arXiv math.NA, math.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a planar autonomous ODE system x′ = f(x, y), y′ = g(x, y), the x-nullcline {f = 0} and y-nullcline {g = 0} are the zero-growth curves along which trajectories move purely vertically or purely horizontally.
 
@@ -2957,7 +2957,7 @@
 
 **Remember:** Rotating a 2×2 symmetric tensor traces a circle in normal-shear space whose axis intercepts are its eigenvalues.
 
-*True by definition.* Rank \#9492. MSC 65S05 (Graphical methods in numerical analysis), 15A18, 74B05. arXiv math.NA, physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#3001. MSC 65S05 (Graphical methods in numerical analysis), 15A18, 74B05. arXiv math.NA, physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Mohr's circle plots the transformed normal and shear components (σ\_θ, τ\_θ) of a 2×2 symmetric tensor under plane rotation by angle θ as points on the circle centered at ((σ<sub>x</sub> + σ<sub>y</sub>)/2, 0) with radius √(((σ<sub>x</sub> − σ<sub>y</sub>)/2)² + τ<sub>xy</sub>²).
 
@@ -2975,7 +2975,7 @@
 
 **Remember:** Mapping Γ = (z − 1)/(z + 1) packs Re(z) ≥ 0 inside \|Γ\| ≤ 1 so transmission-line shifts become simple rotations.
 
-*True by definition.* Rank \#9516. MSC 65S05 (Graphical methods in numerical analysis), 30C20. arXiv math.NA, eess.SP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4877. MSC 65S05 (Graphical methods in numerical analysis), 30C20. arXiv math.NA, eess.SP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Smith chart is a circular graphical nomogram obtained by applying the Möbius transformation Γ = (z − 1)/(z + 1) to normalized complex impedance z = r + ix, mapping constant-resistance and constant-reactance lines into orthogonal circles inside the unit disk.
 
@@ -2993,7 +2993,7 @@
 
 **Remember:** An orthogonal wheel rolled around ∂Ω records ∮ (x dy − y dx)/2, reading exact 2D area from a 1D perimeter trace.
 
-*True by definition.* Rank \#10099. MSC 65S05 (Graphical methods in numerical analysis), 26B20, 65D30. arXiv math.NA, math.HO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3144. MSC 65S05 (Graphical methods in numerical analysis), 26B20, 65D30. arXiv math.NA, math.HO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A planimeter is a mechanical linkage whose tracing pin traverses the closed boundary ∂Ω of a planar region while a wheel oriented perpendicular to the tracer arm integrates the signed normal displacement along the loop.
 
@@ -3011,7 +3011,7 @@
 
 **Remember:** Encoding F(u, v, w) = 0 as det\[(x<sub>1</sub>(u), y<sub>1</sub>(u), 1); …\] = 0 makes solutions collinear points on three scales.
 
-*True by definition.* Rank \#13384. MSC 65S05 (Graphical methods in numerical analysis). arXiv math.NA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#3911. MSC 65S05 (Graphical methods in numerical analysis). arXiv math.NA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An alignment nomogram for F(u, v, w) = 0 plots three graduated curves (x<sub>1</sub>(u), y<sub>1</sub>(u)), (x<sub>2</sub>(v), y<sub>2</sub>(v)), and (x<sub>3</sub>(w), y<sub>3</sub>(w)) in the plane such that F(u, v, w) = 0 holds exactly when the 3 × 3 Massau determinant of their homogeneous coordinates (x<sub>i</sub>, y<sub>i</sub>, 1) vanishes.
 
@@ -3029,7 +3029,7 @@
 
 **Remember:** Factoring an N-point DFT into even- and odd-indexed half-size DFTs via root symmetry drops cost to O(N log N).
 
-*True by definition.* Rank \#116. MSC 65T50 (Numerical methods for discrete and fast Fourier transforms), 65Y20, 97N70. arXiv math.NA, cs.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#825. MSC 65T50 (Numerical methods for discrete and fast Fourier transforms), 65Y20, 97N70. arXiv math.NA, cs.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Cooley–Tukey radix-2 FFT splits an N-point discrete Fourier transform (N = 2M) into the M-point DFT of its even-indexed samples E<sub>k</sub> and odd-indexed samples O<sub>k</sub>, recombining X<sub>k</sub> = E<sub>k</sub> + ω<sub>N</sub><sup>k</sup> O<sub>k</sub> and X<sub>k+M</sub> = E<sub>k</sub> − ω<sub>N</sub><sup>k</sup> O<sub>k</sub>.
 
@@ -3047,7 +3047,7 @@
 
 **Remember:** Expanding a \[−B, B\]-bandlimited spectrum in Fourier series makes its inverse transform the exact cardinal sinc sum.
 
-*True by definition.* Rank \#166. MSC 65T40 (Numerical methods for trigonometric approximation and interpolation), 94A20, 42A38. arXiv math.NA, eess.SP. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#537. MSC 65T40 (Numerical methods for trigonometric approximation and interpolation), 94A20, 42A38. arXiv math.NA, eess.SP. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Nyquist–Shannon sampling theorem states that if a finite-energy signal f has Fourier transform supported inside \[−B, B\], then f is determined uniquely by its samples f(n/(2B)) via the Whittaker–Shannon sinc series f(t) = ∑<sub>n=−∞</sub><sup>∞</sup> f(n/(2B)) sinc(2Bt − n).
 
@@ -3065,7 +3065,7 @@
 
 **Remember:** Fourier vectors diagonalize cyclic shifts, turning N-point circular convolution into pointwise FFT products.
 
-*True by definition.* Rank \#535. MSC 65T50 (Numerical methods for discrete and fast Fourier transforms), 15B05, 65Y20. arXiv math.NA, eess.SP. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#1296. MSC 65T50 (Numerical methods for discrete and fast Fourier transforms), 15B05, 65Y20. arXiv math.NA, eess.SP. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The circular convolution (x ⊛ y)<sub>n</sub> = ∑<sub>m=0</sub><sup>N−1</sup> x<sub>m</sub> y<sub>(n−m) mod N</sub> is multiplication by a circulant matrix C<sub>x</sub> whose columns are cyclic shifts of x, which diagonalizes as C<sub>x</sub> = F\* diag(Fx) F under the unitary DFT F.
 
@@ -3083,7 +3083,7 @@
 
 **Remember:** Mirroring a block evenly removes periodic endpoint jumps, boosting decay from O(1/k) to O(1/k²) and powering JPEG.
 
-*True by definition.* Rank \#1146. MSC 65T50 (Numerical methods for discrete and fast Fourier transforms), 65T40, 94A08. arXiv math.NA, eess.SP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1093. MSC 65T50 (Numerical methods for discrete and fast Fourier transforms), 65T40, 94A08. arXiv math.NA, eess.SP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The discrete cosine transform (DCT-II) represents a finite real vector by projecting onto cosine modes cos(π(n + 1/2)k/N), equivalent to a real DFT of an even-symmetrically mirrored extension of double length.
 
@@ -3101,7 +3101,7 @@
 
 **Remember:** At N equispaced angles, complex exponentials stay orthogonal under finite sums, fixing interpolants via one FFT.
 
-*True by definition.* Rank \#3067. MSC 65T40 (Numerical methods for trigonometric approximation and interpolation), 42A15, 65T50. arXiv math.NA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#2811. MSC 65T40 (Numerical methods for trigonometric approximation and interpolation), 42A15, 65T50. arXiv math.NA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Trigonometric interpolation finds the unique trigonometric polynomial p(x) = ∑<sub>k=−n</sub><sup>n</sup> c<sub>k</sub> e<sup>ikx</sup> passing through N = 2n + 1 equispaced samples on \[0, 2π), computing its coefficients c<sub>k</sub> directly via the discrete Fourier transform.
 
@@ -3119,7 +3119,7 @@
 
 **Remember:** Scaling DFT entries by 1/√N gives orthonormal columns, making the adjoint the exact inverse and preserving energy.
 
-*True by definition.* Rank \#8824. MSC 65T50 (Numerical methods for discrete and fast Fourier transforms). arXiv math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8303. MSC 65T50 (Numerical methods for discrete and fast Fourier transforms). arXiv math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The unitary N-point discrete Fourier transform has entries exp(−2πijk/N)/√N for j and k from 0 to N − 1. The factor 1/√N, the square root of the usual 1/N, gives every column length one.
 
@@ -3135,7 +3135,7 @@
 
 **Remember:** Replaying a scalar program's chain-rule graph backward computes all n exact derivatives in ≤ 5× forward cost.
 
-*True by definition.* Rank \#368. MSC 65Y15 (Packaged methods for numerical algorithms), 65D25, 65K10. arXiv math.NA, cs.LG. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#1089. MSC 65Y15 (Packaged methods for numerical algorithms), 65D25, 65K10. arXiv math.NA, cs.LG. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** Reverse-mode automatic differentiation records the sequence of elementary operations of a scalar-valued program f: ℝ<sup>n</sup> → ℝ on a forward tape and propagates adjoint sensitivities ∂f/∂v<sub>i</sub> backward from the output to all n inputs via the chain rule.
 
@@ -3153,7 +3153,7 @@
 
 **Remember:** Associativity of ⊕ unlocks a two-pass binary tree scan computing all N prefixes in O(log N) depth and O(N) work.
 
-*True by definition.* Rank \#1717. MSC 65Y05 (Parallel numerical computation), 68W10. arXiv math.NA, cs.DC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#3062. MSC 65Y05 (Parallel numerical computation), 68W10. arXiv math.NA, cs.DC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Given an associative binary operator ⊕ on a sequence x<sub>0</sub>, …, x<sub>N−1</sub>, the Blelloch parallel prefix scan computes all partial reductions y<sub>k</sub> = x<sub>0</sub> ⊕ ⋯ ⊕ x<sub>k</sub> via an up-sweep binary reduction tree followed by a down-sweep prefix distribution tree.
 
@@ -3171,7 +3171,7 @@
 
 **Remember:** Computing a 2×2 block product with 7 instead of 8 recursive multiplications lowers complexity to O(n<sup>log<sub>2</sub> 7</sup>).
 
-*True by definition.* Rank \#2324. MSC 65Y20 (Complexity and performance of numerical algorithms), 65F05. arXiv cs.DS, math.NA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#3051. MSC 65Y20 (Complexity and performance of numerical algorithms), 65F05. arXiv cs.DS, math.NA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Strassen's algorithm partitions two 2m × 2m matrices into m × m blocks and forms the product blocks from seven linear-combination block products M<sub>1</sub>, …, M<sub>7</sub> instead of the standard eight, applying the rule recursively.
 
@@ -3189,7 +3189,7 @@
 
 **Remember:** Blocking loops into b×b cache tiles reuses each loaded word b ≈ √M times, matching Hong–Kung's I/O lower bound.
 
-*True by definition.* Rank \#4148. MSC 65Y10 (Numerical algorithms for specific classes of architectures), 65F05. arXiv math.NA, cs.AR. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#6692. MSC 65Y10 (Numerical algorithms for specific classes of architectures), 65F05. arXiv math.NA, cs.AR. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Loop tiling (blocking) restructures nested numerical loops such as matrix multiplication into outer loops over b×b tiles and inner loops that complete all 2b³ operations on three resident b×b blocks before evicting them from fast memory of size M.
 
@@ -3207,7 +3207,7 @@
 
 **Remember:** Scaling x to xR mod N lets adding mN zero low bits, turning division by odd N into power-of-two shifts.
 
-*True by definition.* Rank \#6268. MSC 65Y04 (Numerical algorithms for computer arithmetic, etc.), 11Y16. arXiv math.NA, cs.CR. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#5518. MSC 65Y04 (Numerical algorithms for computer arithmetic, etc.), 11Y16. arXiv math.NA, cs.CR. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For an odd modulus N and a power-of-two radix R &gt; N (with gcd(R, N) = 1), Montgomery form encodes each residue x as x̄ = xR mod N, defining Montgomery reduction REDC(t) = (t + ((t N′) mod R) N)/R mod N where N N′ ≡ −1 (mod R).
 
@@ -3225,7 +3225,7 @@
 
 **Remember:** Eliminating odd rows in parallel leaves a half-size tridiagonal system, cutting parallel depth to O(log N).
 
-*True by definition.* Rank \#6295. MSC 65Y05 (Parallel numerical computation), 65F05. arXiv math.NA, cs.DC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#6549. MSC 65Y05 (Parallel numerical computation), 65F05. arXiv math.NA, cs.DC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Cyclic reduction permutes a tridiagonal linear system into odd and even rows, eliminates all odd variables in parallel to form a Schur complement tridiagonal system of half the size on the even variables, and recurses until size 1 before back-substituting in parallel.
 
@@ -3243,7 +3243,7 @@
 
 **Remember:** Recasting LAPACK factorizations as blocked Level-3 GEMM calls delivers portable near-peak speed across hardware.
 
-*Makes the theorem clean to state or prove.* Rank \#7209. MSC 65Y15 (Packaged methods for numerical algorithms), 65F05. arXiv math.NA, cs.MS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#5725. MSC 65Y15 (Packaged methods for numerical algorithms), 65F05. arXiv math.NA, cs.MS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Basic Linear Algebra Subprograms (BLAS) stratify linear algebra primitives into Level 1 (O(n) vector-vector), Level 2 (O(n²) matrix-vector), and Level 3 (O(n³) matrix-matrix on O(n²) data) standard interfaces.
 
@@ -3261,7 +3261,7 @@
 
 **Remember:** Comparing flops-per-byte intensity I against peak/bandwidth immediately diagnoses memory- vs compute-bound kernels.
 
-*True by definition.* Rank \#7236. MSC 65Y20 (Complexity and performance of numerical algorithms), 65Y10. arXiv math.NA, cs.PF. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#8309. MSC 65Y20 (Complexity and performance of numerical algorithms), 65Y10. arXiv math.NA, cs.PF. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The roofline performance model bounds a numerical kernel's attainable floating-point throughput P (flops/sec) as a function of its operational intensity I (flops per byte transferred from memory) by P ≤ min(P<sub>peak</sub>, B<sub>peak</sub> × I).
 
@@ -3279,7 +3279,7 @@
 
 **Remember:** Pulsing matrix entries through a 2D multiply-add mesh computes AB and LU in O(n) cycles with O(1) wire length.
 
-*True by definition.* Rank \#7992. MSC 65Y10 (Numerical algorithms for specific classes of architectures), 65Y05, 68W35. arXiv math.NA, cs.AR. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#5211. MSC 65Y10 (Numerical algorithms for specific classes of architectures), 65Y05, 68W35. arXiv math.NA, cs.AR. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A systolic array is a regular 1D or 2D grid of simple processing cells where data streams rhythmically from nearest neighbor to nearest neighbor on each clock tick, performing local multiply-accumulate operations on every beat without global broadcast buses.
 
@@ -3297,7 +3297,7 @@
 
 **Remember:** Setting s = fl(a + b) and t = (a − (s − v)) + (b − v) with v = fl(s − a) yields exact a + b = s + t.
 
-*True by definition.* Rank \#12600. MSC 65Y04 (Numerical algorithms for computer arithmetic, etc.), 65G50. arXiv cs.NA, math.NA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#9894. MSC 65Y04 (Numerical algorithms for computer arithmetic, etc.), 65G50. arXiv cs.NA, math.NA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** In round-to-nearest floating-point arithmetic, Knuth's 2Sum algorithm computes s = fl(a + b), then v = fl(s − a) and t = fl((a − fl(s − v)) + (b − v)) using six additions and no branches.
 
@@ -3316,7 +3316,7 @@
 
 **Remember:** Because Gaussians stay closed under linear updates, propagating (mean, covariance) yields exact Bayesian inference.
 
-*True by definition.* Rank \#255. MSC 65Z05 (Applications to the sciences), 93E11, 62M20. arXiv math.NA, math.OC. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#214. MSC 65Z05 (Applications to the sciences), 93E11, 62M20. arXiv math.NA, math.OC. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** The Kalman filter tracks the hidden state of a linear-Gaussian dynamical system by alternating a predict step (propagating state mean and error covariance through dynamics) with a measurement update weighted by the optimal Kalman gain K = P Hᵀ (H P Hᵀ + R)⁻¹.
 
@@ -3334,7 +3334,7 @@
 
 **Remember:** Placing E on cell edges, H on faces, and leapfrogging half-steps makes discrete div(curl) = 0 hold identically.
 
-*True by definition.* Rank \#1735. MSC 65Z05 (Applications to the sciences), 65M06, 78M20. arXiv math.NA, physics.comp-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2791. MSC 65Z05 (Applications to the sciences), 65M06, 78M20. arXiv math.NA, physics.comp-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Yee's FDTD lattice staggers electric field components E along the edges of a Cartesian grid and magnetic field components H across the faces, updating E and H alternately at half-integer time steps via centered differences.
 
@@ -3352,7 +3352,7 @@
 
 **Remember:** Advancing x<sub>n+1</sub> = 2x<sub>n</sub> − x<sub>n−1</sub> + h²a(x<sub>n</sub>) is time-reversible, symplectic, and second-order in one force call.
 
-*True by definition.* Rank \#4170. MSC 65Z05 (Applications to the sciences), 65P10. arXiv math.NA, physics.comp-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3780. MSC 65Z05 (Applications to the sciences), 65P10. arXiv math.NA, physics.comp-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For Newton's equation x″ = a(x), Störmer–Verlet integration replaces x″ by the centered second difference: x<sub>n+1</sub> − 2x<sub>n</sub> + x<sub>n−1</sub> = h² a(x<sub>n</sub>), equivalently a kick–drift–kick split in velocity form.
 
@@ -3371,7 +3371,7 @@
 
 **Remember:** Storing pressure at centers and velocities on faces couples adjacent pressures over step h, killing checkerboards.
 
-*Rules out counterexamples.* Rank \#4187. MSC 65Z05 (Applications to the sciences), 65N06, 76M20. arXiv math.NA, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#7100. MSC 65Z05 (Applications to the sciences), 65N06, 76M20. arXiv math.NA, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Staggered fluid grids (such as the Arakawa C-grid and Marker-and-Cell grid) place scalar pressure/mass variables at cell centers while placing each velocity component on the cell faces perpendicular to that component.
 
@@ -3389,7 +3389,7 @@
 
 **Remember:** Zero column limits, row sums → 1, and bounded row ℓ¹ norms characterize all limit-preserving matrix transforms.
 
-*Rules out counterexamples.* Rank \#4372. MSC 65B10 (Numerical summation of series), 40C05. arXiv math.NA, math.CA. Level 3: graduate. Mechanism: Test Against Probes.
+*Rules out counterexamples.* Rank \#9094. MSC 65B10 (Numerical summation of series), 40C05. arXiv math.NA, math.CA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A matrix summability method transforms a sequence (s<sub>j</sub>) into t<sub>i</sub> = ∑j a{i,j} s<sub>j</sub>. It is regular if t<sub>i</sub> → L whenever s<sub>j</sub> → L. The Silverman–Toeplitz conditions require lim<sub>i→∞</sub> a<sub>i,j</sub> = 0 for each j, lim<sub>i→∞</sub> ∑j a{i,j} = 1, and sup<sub>i</sub> ∑j \|a{i,j}\| &lt; ∞.
 
@@ -3407,7 +3407,7 @@
 
 **Remember:** Integrating along the imaginary axis against (e<sup>2πt</sup> − 1)⁻¹ replaces divergent Euler–Maclaurin tails by an exact integral.
 
-*True by definition.* Rank \#7436. MSC 65B15 (Euler-Maclaurin formula in numerical analysis), 65B10, 40D05. arXiv math.NA, math.CV. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#5431. MSC 65B15 (Euler-Maclaurin formula in numerical analysis), 65B10, 40D05. arXiv math.NA, math.CV. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a function f holomorphic on Re(z) ≥ 0 with sub-exponential growth, the Abel–Plana formula writes ∑<sub>n=0</sub><sup>∞</sup> f(n) = ½ f(0) + ∫<sub>0</sub><sup>∞</sup> f(x) dx + i ∫<sub>0</sub><sup>∞</sup> (f(it) − f(−it)) / (e<sup>2πt</sup> − 1) dt.
 
@@ -3425,7 +3425,7 @@
 
 **Remember:** Choosing affine weights ∑ α<sub>i</sub> = 1 to minimize ‖∑ α<sub>i</sub> r<sub>k−i</sub>‖ turns sluggish fixed-point loops into a GMRES-like accelerator.
 
-*True by definition.* Rank \#8172. MSC 65B05 (Extrapolation to the limit, deferred corrections), 65H10. arXiv math.NA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#11301. MSC 65B05 (Extrapolation to the limit, deferred corrections), 65H10. arXiv math.NA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For fixed-point iteration x<sub>k+1</sub> = f(x<sub>k</sub>) with residual g<sub>k</sub> = f(x<sub>k</sub>) − x<sub>k</sub>, Anderson acceleration of depth m picks weights α<sub>0</sub>, …, α<sub>m</sub> summing to 1 that minimize ‖∑ α<sub>j</sub> g<sub>k−j</sub>‖<sub>2</sub> and sets x<sub>k+1</sub> = ∑ α<sub>j</sub> f(x<sub>k−j</sub>).
 
@@ -3443,7 +3443,7 @@
 
 **Remember:** Maximizing Q(θ\|θ<sub>t</sub>) = E\[log p(X, Z\|θ) \| X, θ<sub>t</sub>\] never decreases log p(X\|θ) because Jensen's gap is strictly nonnegative.
 
-*True by definition.* Rank \#1283. MSC 65C20 (Probabilistic models, generic numerical methods in probability and statistics), 62F10. arXiv math.NA, stat.CO. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#1751. MSC 65C20 (Probabilistic models, generic numerical methods in probability and statistics), 62F10. arXiv math.NA, stat.CO. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For observed data X and latent variables Z, the Expectation–Maximization (EM) algorithm alternates the E-step Q(θ \| θ<sub>t</sub>) = E<sub>Z\|X,θ<sub>t</sub></sub>\[log p(X, Z \| θ)\] and the M-step θ<sub>t+1</sub> = argmax\_θ Q(θ \| θ<sub>t</sub>).
 
@@ -3461,7 +3461,7 @@
 
 **Remember:** Telescoping E\[P<sub>0</sub>\] + ∑ E\[P\_ℓ − P<sub>ℓ−1</sub>\] on coupled Brownian paths cuts SDE Monte Carlo cost to O(ε⁻²).
 
-*True by definition.* Rank \#2494. MSC 65C05 (Monte Carlo methods), 65C30. arXiv math.NA, math.PR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#8490. MSC 65C05 (Monte Carlo methods), 65C30. arXiv math.NA, math.PR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Given a hierarchy of discretizations P<sub>0</sub>, …, P<sub>L</sub> with step sizes h\_ℓ = h<sub>0</sub> M⁻ˡ, multilevel Monte Carlo estimates E\[P<sub>L</sub>\] = E\[P<sub>0</sub>\] + ∑<sub>ℓ=1</sub><sup>L</sup> E\[P\_ℓ − P<sub>ℓ−1</sub>\] by sampling each difference P\_ℓ − P<sub>ℓ−1</sub> using the same underlying Brownian path.
 
@@ -3479,7 +3479,7 @@
 
 **Remember:** Stepping Y<sub>n+1</sub> = Y<sub>n</sub> + a(Y<sub>n</sub>)Δt + b(Y<sub>n</sub>)ΔW<sub>n</sub> with ΔW<sub>n</sub> \~ N(0, Δt) gives strong SDE order ½ and weak expectation order 1.
 
-*True by definition.* Rank \#3240. MSC 65C30 (Numerical solutions to stochastic differential and integral equations), 60H35. arXiv math.NA, math.PR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#5860. MSC 65C30 (Numerical solutions to stochastic differential and integral equations), 60H35. arXiv math.NA, math.PR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For an Itô SDE dX<sub>t</sub> = a(X<sub>t</sub>) dt + b(X<sub>t</sub>) dW<sub>t</sub>, the Euler–Maruyama method discretizes time with step Δt by Y<sub>n+1</sub> = Y<sub>n</sub> + a(Y<sub>n</sub>) Δt + b(Y<sub>n</sub>) ΔW<sub>n</sub>, where ΔW<sub>n</sub> = W\_{t<sub>n+1</sub>} − W<sub>t<sub>n</sub></sub> are independent N(0, Δt) increments.
 
@@ -3497,7 +3497,7 @@
 
 **Remember:** Coupling all states from −T until coalescence at t = 0 outputs an exact stationary draw with zero burn-in bias.
 
-*True by definition.* Rank \#4396. MSC 65C40 (Numerical analysis or methods applied to Markov chains), 60J10, 60J22. arXiv math.NA, math.PR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#9504. MSC 65C40 (Numerical analysis or methods applied to Markov chains), 60J10, 60J22. arXiv math.NA, math.PR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Coupling from the past (Propp–Wilson) evolves an ergodic finite Markov chain from every state simultaneously from time −T to 0 using shared random update maps φ<sub>t</sub>, doubling T while reusing the same maps at earlier times until all trajectories coalesce into a single state at t = 0.
 
@@ -3515,7 +3515,7 @@
 
 **Remember:** Bounding worst box-share error D\*<sub>N</sub> separates integrand variation from point quality: \|err\| ≤ V<sub>HK</sub>(f) D\*<sub>N</sub>.
 
-*Makes the theorem clean to state or prove.* Rank \#5468. MSC 65C05 (Monte Carlo methods), 65D30, 00A72. arXiv math.NA, math.NT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#10148. MSC 65C05 (Monte Carlo methods), 65D30, 00A72. arXiv math.NA, math.NT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For points x<sub>1</sub>, …, x<sub>N</sub> in \[0, 1\]<sup>d</sup>, the star discrepancy D\*<sub>N</sub> is the supremum over all origin-anchored boxes \[0, u) of \|(count of x<sub>i</sub> in \[0, u))/N − vol(\[0, u))\|. Low-discrepancy sequences achieve D\*<sub>N</sub> = O((log N)<sup>d</sup> / N).
 
@@ -3533,7 +3533,7 @@
 
 **Remember:** Representing posteriors as weighted Dirac particles ∑ w<sub>t</sub><sup>(i)</sup> δ\_{x<sub>t</sub><sup>(i)</sup>} and resampling prevents weight collapse.
 
-*True by definition.* Rank \#5496. MSC 65C35 (Stochastic particle methods), 62M20, 93E11. arXiv math.NA, stat.CO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#6802. MSC 65C35 (Stochastic particle methods), 62M20, 93E11. arXiv math.NA, stat.CO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A particle filter (sequential Monte Carlo method) approximates the posterior distribution of a hidden Markov state x<sub>t</sub> given observations y<sub>1:t</sub> by an empirical measure ∑<sub>i=1</sub><sup>N</sup> w<sub>t</sub><sup>(i)</sup> δ\_{x<sub>t</sub><sup>(i)</sup>}, propagating particles through the state transition, reweighting by observation likelihood, and resampling proportionally to weights.
 
@@ -3551,7 +3551,7 @@
 
 **Remember:** Jumping Brownian paths to random points on inscribed spheres preserves harmonicity and hits ∂Ω in O(log(1/ε)) steps.
 
-*True by definition.* Rank \#8991. MSC 65C35 (Stochastic particle methods), 65C05. arXiv math.NA, math.PR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#12484. MSC 65C35 (Stochastic particle methods), 65C05. arXiv math.NA, math.PR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** To solve Laplace's equation Δu = 0 on Ω with boundary data g, the walk-on-spheres (WoS) algorithm starts at x<sub>0</sub> = x, iteratively jumps to a uniformly random point x<sub>k+1</sub> on the largest sphere centered at x<sub>k</sub> contained in Ω, and stops once dist(x<sub>k</sub>, ∂Ω) &lt; ε to read off g.
 
@@ -3569,7 +3569,7 @@
 
 **Remember:** Applying an error functional L killing degree &lt; k to Taylor's integral remainder yields L(f) = ∫ K(t) f<sup>(k)</sup>(t) dt directly.
 
-*True by definition.* Rank \#1896. MSC 65D32 (Numerical quadrature and cubature formulas), 65D30, 65D05. arXiv math.NA. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#7317. MSC 65D32 (Numerical quadrature and cubature formulas), 65D30, 65D05. arXiv math.NA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** If a bounded linear error functional L on C<sup>k</sup>\[a, b\] vanishes on all polynomials of degree &lt; k, its Peano kernel is K(t) = L<sub>x</sub>\[(x − t)\_+<sup>k−1</sup> / (k − 1)!\], where (u)\_+ = max(u, 0).
 
@@ -3587,7 +3587,7 @@
 
 **Remember:** Projecting multiplication by x onto degree &lt; n orthogonal polynomials turns Gaussian nodes into matrix eigenvalues.
 
-*Makes the theorem clean to state or prove.* Rank \#3259. MSC 65D32 (Numerical quadrature and cubature formulas), 65F15. arXiv math.NA, cs.NA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#6356. MSC 65D32 (Numerical quadrature and cubature formulas), 65F15. arXiv math.NA, cs.NA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Take a positive integrable weight on a bounded interval of positive length. The Jacobi matrix is multiplication by x on polynomials of degree below n, projected back onto that space, in the degree-ordered orthonormal basis.
 
@@ -3605,7 +3605,7 @@
 
 **Remember:** Requiring φ(‖x<sub>i</sub> − x<sub>j</sub>‖) to be positive definite on any distinct sites makes scattered RBF interpolation uniquely solvable.
 
-*Rules out counterexamples.* Rank \#4416. MSC 65D12 (Numerical radial basis function approximation), 41A05, 41A30. arXiv math.NA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#8676. MSC 65D12 (Numerical radial basis function approximation), 41A05, 41A30. arXiv math.NA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A radial kernel φ is strictly positive definite if the matrix of φ at the distances between any finitely many distinct sites is positive definite. That is, its quadratic form is positive on every nonzero real vector.
 
@@ -3621,7 +3621,7 @@
 
 **Remember:** Minimizing ∑(y<sub>i</sub> − f(x<sub>i</sub>))² + λ∫(f″)² dx over H² forces the unique minimizer to be a natural cubic spline.
 
-*True by definition.* Rank \#4443. MSC 65D10 (Numerical smoothing, curve fitting), 65D07. arXiv math.NA, stat.ME. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#8548. MSC 65D10 (Numerical smoothing, curve fitting), 65D07. arXiv math.NA, stat.ME. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Given noisy data (x<sub>i</sub>, y<sub>i</sub>) and smoothing parameter λ &gt; 0, the cubic smoothing spline is the minimizer over the Sobolev space H²\[a, b\] of ∑<sub>i=1</sub><sup>n</sup> (y<sub>i</sub> − f(x<sub>i</sub>))² + λ ∫<sub>a</sub><sup>b</sup> (f″(x))² dx.
 
@@ -3639,7 +3639,7 @@
 
 **Remember:** Substituting x = tanh((π/2) sinh t) forces doubly exponential decay so plain trapezoids beat endpoint singularities.
 
-*True by definition.* Rank \#4471. MSC 65D30 (Numerical integration), 65D32. arXiv math.NA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#8616. MSC 65D30 (Numerical integration), 65D32. arXiv math.NA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Tanh–sinh (double exponential) quadrature transforms ∫<sub>−1</sub><sup>1</sup> f(x) dx to ∫<sub>−∞</sub><sup>∞</sup> f(φ(t)) φ′(t) dt via φ(t) = tanh((π/2) sinh t), then applies the uniform trapezoidal rule with step h.
 
@@ -3657,7 +3657,7 @@
 
 **Remember:** Augmenting φ(r) = r² ln r with affine terms solves Δ² f = 0 and minimizes 2D plate bending on scattered data.
 
-*True by definition.* Rank \#6497. MSC 65D12 (Numerical radial basis function approximation), 65D07. arXiv math.NA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#10798. MSC 65D12 (Numerical radial basis function approximation), 65D07. arXiv math.NA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A thin-plate spline interpolating scattered points x<sub>i</sub> ∈ ℝ² has the form s(x) = a<sub>0</sub> + a<sub>1</sub> x<sup>(1)</sup> + a<sub>2</sub> x<sup>(2)</sup> + ∑ c<sub>i</sub> φ(‖x − x<sub>i</sub>‖) with radial kernel φ(r) = r² ln r and side constraints ∑ c<sub>i</sub> = ∑ c<sub>i</sub> x<sub>i</sub> = 0.
 
@@ -3675,7 +3675,7 @@
 
 **Remember:** Choosing interior nodes orthogonal against (x − a)(b − x) maximizes endpoint-fixed quadrature exactness at 2n − 3.
 
-*True by definition.* Rank \#9015. MSC 65D32 (Numerical quadrature and cubature formulas). arXiv math.NA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#11031. MSC 65D32 (Numerical quadrature and cubature formulas). arXiv math.NA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The n-node Gauss–Lobatto rule on \[a,b\] uses both endpoints and integrates the interpolating polynomial of degree below n through its nodes. Its n − 2 interior nodes are the roots of the degree-(n − 2) orthogonal polynomial for the weight (x − a)(b − x).
 
@@ -3691,7 +3691,7 @@
 
 **Remember:** Summing hierarchical detail tensors only where level sums ≤ q cuts d-D points from O(N<sup>d</sup>) to O(N(log N)<sup>d−1</sup>).
 
-*Makes the theorem clean to state or prove.* Rank \#9681. MSC 65D40 (Numerical approximation of high-dimensional functions; sparse grids), 65D32, 41A63. arXiv math.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#11553. MSC 65D40 (Numerical approximation of high-dimensional functions; sparse grids), 65D32, 41A63. arXiv math.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Given nested 1D approximation operators U<sub>i</sub> and detail operators Δ<sub>i</sub> = U<sub>i</sub> − U<sub>i−1</sub>, the d-dimensional Smolyak sparse grid of level q sums Δ<sub>i<sub>1</sub></sub> ⊗ … ⊗ Δ<sub>i<sub>d</sub></sub> only over multi-indices with i<sub>1</sub> + … + i<sub>d</sub> ≤ q.
 
@@ -3710,7 +3710,7 @@
 
 **Remember:** Recursively placing face, edge, and weighted vertex averages refines any quad mesh into a smooth C²/C¹ limit surface.
 
-*True by definition.* Rank \#10294. MSC 65D17 (Computer-aided design (modeling of curves and surfaces)). arXiv math.NA, cs.GR. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#10219. MSC 65D17 (Computer-aided design (modeling of curves and surfaces)). arXiv math.NA, cs.GR. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Catmull–Clark subdivision refines a control mesh at each step by inserting a face point at each face average, an edge point averaging the edge endpoints and adjacent face points, and shifting each old vertex by a weighted average of its incident faces, edges, and old position.
 
@@ -3728,7 +3728,7 @@
 
 **Remember:** Defining Λ = ‖L‖<sub>∞</sub> as the interpolation operator norm makes ‖f − Lf‖ ≤ (1 + Λ) E<sub>n</sub>(f) a two-line triangle bound.
 
-*True by definition. Confidence: medium.* Rank \#10878. MSC 65D05 (Numerical interpolation), 41A05. arXiv math.NA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition. Confidence: medium.* Rank \#10216. MSC 65D05 (Numerical interpolation), 41A05. arXiv math.NA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Let L send each continuous function on a compact interval to its interpolating polynomial of degree at most n at n + 1 distinct nodes. The Lebesgue constant Λ is the operator norm of L in the supremum norm, the largest factor by which interpolation can enlarge a function.
 
@@ -3746,7 +3746,7 @@
 
 **Remember:** Matching hexagonal circle tangencies inside the unit disk builds discrete maps converging to the Riemann map.
 
-*True by definition.* Rank \#4491. MSC 65E10 (Numerical methods in conformal mappings), 52C26. arXiv math.NA, math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7797. MSC 65E10 (Numerical methods in conformal mappings), 52C26. arXiv math.NA, math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A circle packing is a collection of interior-disjoint circles whose tangency relations realize a planar triangulation G. Thurston's discrete conformal map pairs a fine hexagonal circle packing inside Ω with a combinatorially identical circle packing in the unit disk.
 
@@ -3764,7 +3764,7 @@
 
 **Remember:** Representing point evaluation as f(z) = ⟨f, K(·, z)⟩ in L²<sub>h</sub>(D) lets orthonormalization compute the Riemann map directly.
 
-*True by definition.* Rank \#4520. MSC 65E05 (General theory of numerical methods in complex analysis (potential theory, etc.)), 30C40. arXiv math.NA, math.CV. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#8487. MSC 65E05 (General theory of numerical methods in complex analysis (potential theory, etc.)), 30C40. arXiv math.NA, math.CV. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** On the Hilbert space L²<sub>h</sub>(D) of square-integrable holomorphic functions on a domain D, the Bergman kernel K(z, ζ) is the unique reproducing kernel satisfying f(z) = ∫<sub>D</sub> f(ζ) K̄(ζ, z) dμ(ζ) for every f ∈ L²<sub>h</sub>(D).
 
@@ -3782,7 +3782,7 @@
 
 **Remember:** Taking the polynomial part of Φ(z)<sup>m</sup> extends near-optimal Chebyshev approximation from disks to any continuum K.
 
-*True by definition.* Rank \#8190. MSC 65E05 (General theory of numerical methods in complex analysis (potential theory, etc.)), 30E10. arXiv math.NA, math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#10068. MSC 65E05 (General theory of numerical methods in complex analysis (potential theory, etc.)), 30E10. arXiv math.NA, math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Given a compact continuum K ⊂ ℂ with exterior conformal map Φ(z) = z/c + a<sub>0</sub> + a<sub>1</sub> z⁻¹ + … onto {\|w\| &gt; 1}, the m-th Faber polynomial F<sub>m</sub>(z) is the polynomial part of Φ(z)<sup>m</sup> (equivalently, F<sub>m</sub>(Ψ(w)) − w<sup>m</sup> → 0 as \|w\| → ∞ for Ψ = Φ⁻¹).
 
@@ -3800,7 +3800,7 @@
 
 **Remember:** Minimizing ∑ log(1/\|z<sub>i</sub> − z<sub>j</sub>\|) maximizes the Vandermonde determinant, keeping every Lagrange basis \|ℓ<sub>k</sub>\| ≤ 1.
 
-*True by definition.* Rank \#9037. MSC 65E05 (General theory of numerical methods in complex analysis (potential theory, etc.)), 65D05. arXiv math.NA, math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#11016. MSC 65E05 (General theory of numerical methods in complex analysis (potential theory, etc.)), 65D05. arXiv math.NA, math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a compact set K ⊂ ℂ (or on a sphere), N-point logarithmic Fekete points z<sub>1</sub>, …, z<sub>N</sub> ∈ K minimize the logarithmic energy ∑<sub>1≤i&lt;j≤N</sub> log ‖z<sub>i</sub> − z<sub>j</sub>‖⁻¹ (equivalently maximizing the Vandermonde determinant ∏<sub>i&lt;j</sub> \|z<sub>i</sub> − z<sub>j</sub>\|).
 
@@ -3818,7 +3818,7 @@
 
 **Remember:** Placing fundamental-solution poles outside Ω makes ∑ c<sub>j</sub> G(x, y<sub>j</sub>) harmonic inside, leaving boundary collocation.
 
-*True by definition.* Rank \#10318. MSC 65E05 (General theory of numerical methods in complex analysis (potential theory, etc.)), 65N35. arXiv math.NA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#11478. MSC 65E05 (General theory of numerical methods in complex analysis (potential theory, etc.)), 65N35. arXiv math.NA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The method of fundamental solutions (MFS) approximates a harmonic (or Helmholtz) PDE solution on Ω by u(x) = ∑<sub>j=1</sub><sup>N</sup> c<sub>j</sub> Φ(x − y<sub>j</sub>), where Φ is the free-space fundamental solution and source points y<sub>j</sub> lie on a fictitious curve outside Ω.
 
@@ -3836,7 +3836,7 @@
 
 **Remember:** Minimizing ‖b − Ax‖₂ over expanding Krylov subspaces x<sub>0</sub> + K<sub>n</sub> guarantees GMRES residuals never increase.
 
-*True by definition.* Rank \#889. MSC 65F10 (Iterative numerical methods for linear systems). arXiv math.NA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#2763. MSC 65F10 (Iterative numerical methods for linear systems). arXiv math.NA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The nth GMRES iterate xₙ minimizes the residual norm ‖b − Ax‖₂ over x₀ + Kₙ. Here Kₙ is spanned by r₀, Ar₀, …, Aⁿ⁻¹r₀, with r₀ = b − Ax₀ and K₀ = {0}, so each space contains the one before.
 
@@ -3854,7 +3854,7 @@
 
 **Remember:** Gram–Schmidt on Krylov vectors forces Aq<sub>j</sub> ∈ span(q<sub>1</sub>, …, q<sub>j+1</sub>), so Hermitian symmetry makes Q\*AQ tridiagonal.
 
-*True by definition. Confidence: medium.* Rank \#2512. MSC 65F15 (Numerical computation of eigenvalues and eigenvectors of matrices). arXiv math.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition. Confidence: medium.* Rank \#5599. MSC 65F15 (Numerical computation of eigenvalues and eigenvectors of matrices). arXiv math.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For Hermitian A with v, Av, …, Aᵐ⁻¹v linearly independent, the Lanczos vectors q₁, …, qₘ come from Gram–Schmidt on these vectors in order. So for each j, the vectors q₁, …, qⱼ span the same space as v, …, Aʲ⁻¹v.
 
@@ -3872,7 +3872,7 @@
 
 **Remember:** If c P ≤ A ≤ C P uniformly in mesh size h, preconditioned CG converges in O(√(C/c)) steps independent of h.
 
-*Makes the theorem clean to state or prove.* Rank \#3284. MSC 65F08 (Preconditioners for iterative methods), 65F10. arXiv math.NA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#6820. MSC 65F08 (Preconditioners for iterative methods), 65F10. arXiv math.NA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A symmetric positive definite preconditioner P is spectrally equivalent to a family of SPD matrices A<sub>h</sub> if positive constants c, C independent of h satisfy c xᵀP<sub>h</sub> x ≤ xᵀA<sub>h</sub> x ≤ C xᵀP<sub>h</sub> x for all vectors x.
 
@@ -3891,7 +3891,7 @@
 
 **Remember:** Defining θ<sub>k</sub>(V) as min<sub>dim S = k</sub> max<sub>x∈S</sub> (x\*Ax)/(x\*x) makes larger spaces W ⊇ V automatically lower θ<sub>k</sub>(W).
 
-*True by definition. Confidence: medium.* Rank \#3298. MSC 65F15 (Numerical computation of eigenvalues and eigenvectors of matrices), 15A42. arXiv math.NA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition. Confidence: medium.* Rank \#8756. MSC 65F15 (Numerical computation of eigenvalues and eigenvectors of matrices), 15A42. arXiv math.NA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Let A be Hermitian, V a subspace and 1 ≤ k ≤ dim V. The kth Ritz value θₖ(V) is the minimum, over k-dimensional subspaces S of V, of the largest Rayleigh quotient (x\*Ax)/(x\*x) on S.
 
@@ -3907,7 +3907,7 @@
 
 **Remember:** Schur forms of A and B reduce AX + XB = C to O(n³) triangular solves, unique iff σ(A) ∩ σ(−B) = ∅.
 
-*True by definition.* Rank \#3318. MSC 65F45 (Numerical methods for matrix equations). arXiv math.NA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#5512. MSC 65F45 (Numerical methods for matrix equations). arXiv math.NA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Bartels–Stewart algorithm computes real Schur decompositions A = U R Uᵀ and B = V S Vᵀ (orthogonal U, V and quasi-triangular R, S), transforming the Sylvester matrix equation A X + X B = C into R Y + Y S = Uᵀ C V with Y = Uᵀ X V.
 
@@ -3925,7 +3925,7 @@
 
 **Remember:** Defining f(A) via Hermite interpolation on A's spectrum (or Cauchy's integral) preserves scalar identities.
 
-*True by definition.* Rank \#3339. MSC 65F60 (Numerical computation of matrix exponential and similar matrix functions), 15A16. arXiv math.NA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#7372. MSC 65F60 (Numerical computation of matrix exponential and similar matrix functions), 15A16. arXiv math.NA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a scalar function f defined on the spectrum of A (with derivatives up to each Jordan block size minus one), the matrix function f(A) is defined equivalently as p(A) for the unique Hermite polynomial matching f on A's spectrum, or by Cauchy's integral (1/2πi) ∮ f(z)(zI − A)⁻¹ dz.
 
@@ -3943,7 +3943,7 @@
 
 **Remember:** Dropping LU entries outside a chosen pattern S keeps L and U sparse while M = LU clusters eigenvalues for Krylov solvers.
 
-*True by definition.* Rank \#4541. MSC 65F08 (Preconditioners for iterative methods), 65F50. arXiv math.NA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#9869. MSC 65F08 (Preconditioners for iterative methods), 65F50. arXiv math.NA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Given a sparse matrix A and sparsity pattern S (commonly the nonzero pattern of A, giving ILU(0)), an incomplete LU factorization computes triangular factors L, U supported only on S such that (A − LU)<sub>ij</sub> = 0 for all (i, j) ∈ S.
 
@@ -3961,7 +3961,7 @@
 
 **Remember:** The stable invariant subspace \[U<sub>1</sub>; U<sub>2</sub>\] of the 2n×2n Hamiltonian solves the Riccati equation as P = U<sub>2</sub> U<sub>1</sub>⁻¹.
 
-*True by definition.* Rank \#4566. MSC 65F45 (Numerical methods for matrix equations), 49N10. arXiv math.NA, math.OC. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#5516. MSC 65F45 (Numerical methods for matrix equations), 49N10. arXiv math.NA, math.OC. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For the continuous-time algebraic Riccati equation Aᵀ P + P A − P B R⁻¹ Bᵀ P + Q = 0, its associated 2n×2n Hamiltonian matrix is H = \[\[A, −B R⁻¹ Bᵀ\], \[−Q, −Aᵀ\]\].
 
@@ -3979,7 +3979,7 @@
 
 **Remember:** Writing A = sI − B with B ≥ 0 and s &gt; ρ(B) makes A⁻¹ = s⁻¹ ∑ (B/s)<sup>k</sup> ≥ 0, certifying monotonicity and splitting convergence.
 
-*Rules out counterexamples.* Rank \#5518. MSC 65F08 (Preconditioners for iterative methods), 65F10, 15B48. arXiv math.NA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#3181. MSC 65F08 (Preconditioners for iterative methods), 65F10, 15B48. arXiv math.NA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A real square matrix A is a nonsingular M-matrix if all off-diagonal entries are ≤ 0 (a Z-matrix) and all eigenvalues have strictly positive real part — equivalently, A = sI − B with entrywise B ≥ 0 and s &gt; ρ(B).
 
@@ -3997,7 +3997,7 @@
 
 **Remember:** Vector d is a Hermitian diagonal with spectrum λ iff d is majorized by λ, solving diagonal inverse eigenproblems.
 
-*True by definition.* Rank \#5538. MSC 65F18 (Numerical solutions to inverse eigenvalue problems), 15A42. arXiv math.NA, math.SP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5145. MSC 65F18 (Numerical solutions to inverse eigenvalue problems), 15A42. arXiv math.NA, math.SP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A real vector d = (d<sub>1</sub>, …, d<sub>n</sub>) is majorized by λ = (λ<sub>1</sub>, …, λ<sub>n</sub>) if their decreasing rearrangements satisfy ∑<sub>i=1</sub><sup>k</sup> d<sub>i</sub><sup>↓</sup> ≤ ∑<sub>i=1</sub><sup>k</sup> λ<sub>i</sub><sup>↓</sup> for all k &lt; n, with equality at k = n.
 
@@ -4015,7 +4015,7 @@
 
 **Remember:** Defining Λ\_ε(A) as spectra of all A + E (‖E‖ ≤ ε) makes ‖A − B‖ ≤ δ imply Λ\_ε(B) ⊆ Λ<sub>ε+δ</sub>(A) immediately.
 
-*True by definition. Confidence: medium.* Rank \#7468. MSC 65F15 (Numerical computation of eigenvalues and eigenvectors of matrices), 15A18. arXiv math.NA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition. Confidence: medium.* Rank \#12396. MSC 65F15 (Numerical computation of eigenvalues and eigenvectors of matrices), 15A18. arXiv math.NA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** For a complex square matrix A and ε ≥ 0, the ε-pseudospectrum Λ(A,ε) is the set of eigenvalues of all matrices A + E with Euclidean operator norm ‖E‖ ≤ ε.
 
@@ -4033,7 +4033,7 @@
 
 **Remember:** Minimizing ‖\[ΔA, Δb\]‖<sub>F</sub> reduces errors-in-variables fitting directly to the smallest right singular vector of \[A, b\].
 
-*True by definition.* Rank \#7499. MSC 65F20 (Numerical solutions to overdetermined systems, pseudoinverses), 65F55. arXiv math.NA, stat.CO. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#9578. MSC 65F20 (Numerical solutions to overdetermined systems, pseudoinverses), 65F55. arXiv math.NA, stat.CO. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Given an overdetermined system A x ≈ b with noise in both A and b, total least squares (TLS) minimizes the Frobenius norm ‖\[E, r\]‖<sub>F</sub> over perturbations making (A + E)x = b + r exact.
 
@@ -4051,7 +4051,7 @@
 
 **Remember:** Using exp(A) = (exp(A/2<sup>s</sup>))<sup>2<sup>s</sup></sup> shrinks ‖A/2<sup>s‖</sup> ≤ 1 for accurate Padé evaluation, then squares s times.
 
-*True by definition.* Rank \#8207. MSC 65F60 (Numerical computation of matrix exponential and similar matrix functions). arXiv math.NA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3854. MSC 65F60 (Numerical computation of matrix exponential and similar matrix functions). arXiv math.NA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The scaling and squaring method chooses integer s ≥ 0 so ‖A / 2<sup>s‖</sup> ≤ θ (typically ≤ 1), evaluates a low-degree diagonal Padé approximant r<sub>m</sub>(A / 2<sup>s</sup>) ≈ exp(A / 2<sup>s</sup>), and squares the result s times to approximate exp(A).
 
@@ -4070,7 +4070,7 @@
 
 **Remember:** Setting kᵀ = e<sub>n</sub>ᵀ C⁻¹ p(A) places all closed-loop eigenvalues of A − bkᵀ at the roots of p in closed form.
 
-*True by definition.* Rank \#10904. MSC 65F18 (Numerical solutions to inverse eigenvalue problems), 93B55. arXiv math.NA, math.OC. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#9220. MSC 65F18 (Numerical solutions to inverse eigenvalue problems), 93B55. arXiv math.NA, math.OC. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a controllable single-input pair (A, b) with controllability matrix C = \[b, Ab, …, A<sup>n−1</sup>b\] and desired characteristic polynomial p(λ), Ackermann's formula sets the feedback vector kᵀ = e<sub>n</sub>ᵀ C⁻¹ p(A).
 
@@ -4088,7 +4088,7 @@
 
 **Remember:** Eliminating vertices whose later neighbors form a clique adds no edges, guaranteeing zero Cholesky fill-in.
 
-*Rules out counterexamples.* Rank \#11295. MSC 65F50 (Computational methods for sparse matrices), 05C50. arXiv math.NA, cs.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#7315. MSC 65F50 (Computational methods for sparse matrices), 05C50. arXiv math.NA, cs.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The sparsity graph of a symmetric positive definite matrix A connects i and j when a<sub>ij</sub> ≠ 0. A vertex ordering is a perfect elimination ordering if, for every vertex, its later-numbered neighbors form a clique; graphs admitting one are exactly the chordal graphs.
 
@@ -4107,7 +4107,7 @@
 
 **Remember:** Verifying f<sub>i</sub> ≤ 0 on x<sub>i</sub> = −1 and f<sub>i</sub> ≥ 0 on x<sub>i</sub> = +1 via intervals certifies a zero of f = (f<sub>1</sub>, …, f<sub>n</sub>) inside \[−1, 1\]<sup>n</sup>.
 
-*True by definition.* Rank \#6519. MSC 65G20 (Algorithms with automatic result verification), 65H10. arXiv math.NA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#11882. MSC 65G20 (Algorithms with automatic result verification), 65H10. arXiv math.NA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The Poincaré–Miranda condition on a box \[−1, 1\]<sup>n</sup> for continuous f = (f<sub>1</sub>, …, f<sub>n</sub>) requires that each component f<sub>i</sub> be ≤ 0 on the face x<sub>i</sub> = −1 and ≥ 0 on the opposite face x<sub>i</sub> = +1.
 
@@ -4125,7 +4125,7 @@
 
 **Remember:** Representing x̂ = x<sub>0</sub> + ∑ x<sub>i</sub> ε<sub>i</sub> with shared noise symbols makes x̂ − x̂ = 0, canceling linear interval bloat.
 
-*True by definition.* Rank \#8231. MSC 65G40 (General methods in interval analysis), 65G30. arXiv math.NA. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#6735. MSC 65G40 (General methods in interval analysis), 65G30. arXiv math.NA. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Affine arithmetic represents each uncertain quantity as an affine form x̂ = x<sub>0</sub> + ∑<sub>i=1</sub><sup>n</sup> x<sub>i</sub> ε<sub>i</sub> where the noise symbols ε<sub>i</sub> ∈ \[−1, 1\] are shared across correlated variables, while nonlinear operations append one fresh noise symbol bounding their linearization error.
 
@@ -4143,7 +4143,7 @@
 
 **Remember:** Outward-rounded enclosures track every rounding and truncation error, turning machine runs into rigorous proofs.
 
-*True by definition.* Rank \#9066. MSC 65G20 (Algorithms with automatic result verification), 65G40. arXiv math.NA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#10671. MSC 65G20 (Algorithms with automatic result verification), 65G40. arXiv math.NA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Validated numerics (rigorous computation) represents every intermediate quantity by a machine-representable enclosure (typically outward-rounded intervals or balls) guaranteed to contain the exact real value across all rounding and truncation errors.
 
@@ -4161,7 +4161,7 @@
 
 **Remember:** Defining N(X) = m − f(m)/F′(X) traps every root of f in X inside N(X) ∩ X, so emptiness proves no root exists.
 
-*True by definition.* Rank \#12304. MSC 65G20 (Algorithms with automatic result verification), 65G40. arXiv math.NA, cs.NA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#11549. MSC 65G20 (Algorithms with automatic result verification), 65G40. arXiv math.NA, cs.NA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For a differentiable function f on an interval X with midpoint m and derivative enclosure F′(X) ⊇ f′(X) not containing zero, the interval Newton operator is N(X) = m − f(m)/F′(X), iterated via X<sub>k+1</sub> = X<sub>k</sub> ∩ N(X<sub>k</sub>).
 
@@ -4180,7 +4180,7 @@
 
 **Remember:** Defining X ∗ Y = {x ∗ y : x ∈ X, y ∈ Y} makes larger input intervals yield larger outputs by induction.
 
-*True by definition. Confidence: medium.* Rank \#12800. MSC 65G30 (Interval and finite arithmetic), 65G40. arXiv math.NA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition. Confidence: medium.* Rank \#12433. MSC 65G30 (Interval and finite arithmetic), 65G40. arXiv math.NA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For intervals X and Y, define X ∗ Y as the set of all results x ∗ y with x in X and y in Y. For the four arithmetic operations this set is again an interval, if division by an interval containing zero is excluded.
 
@@ -4196,7 +4196,7 @@
 
 **Remember:** Minimizing ‖B<sub>k+1</sub> − B<sub>k</sub>‖F subject to B{k+1} s<sub>k</sub> = y<sub>k</sub> updates the Jacobian by one rank-1 outer product in O(n²) flops.
 
-*True by definition.* Rank \#3360. MSC 65H10 (Numerical computation of solutions to systems of equations). arXiv math.NA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#6905. MSC 65H10 (Numerical computation of solutions to systems of equations). arXiv math.NA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Given step s<sub>k</sub> = x<sub>k+1</sub> − x<sub>k</sub> and residual change y<sub>k</sub> = F(x<sub>k+1</sub>) − F(x<sub>k</sub>), Broyden's method defines the next Jacobian approximation B<sub>k+1</sub> = B<sub>k</sub> + ((y<sub>k</sub> − B<sub>k</sub> s<sub>k</sub>) s<sub>k</sub>ᵀ) / (s<sub>k</sub>ᵀ s<sub>k</sub>).
 
@@ -4214,7 +4214,7 @@
 
 **Remember:** Directional differences J(x)v ≈ (F(x + εv) − F(x))/ε feed GMRES directly, keeping Newton speed without forming J.
 
-*True by definition.* Rank \#6549. MSC 65H10 (Numerical computation of solutions to systems of equations), 65F10. arXiv math.NA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#12132. MSC 65H10 (Numerical computation of solutions to systems of equations), 65F10. arXiv math.NA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A Jacobian-free Newton–Krylov (JFNK) method solves each Newton linear system J(x<sub>k</sub>) s<sub>k</sub> = −F(x<sub>k</sub>) inexactly by a Krylov method (such as GMRES) using finite-difference directional derivatives J(x<sub>k</sub>)v ≈ (F(x<sub>k</sub> + εv) − F(x<sub>k</sub>))/ε.
 
@@ -4232,7 +4232,7 @@
 
 **Remember:** Defining eigenpairs by M(λ)x = 0 (x ≠ 0) generalizes pencils to nonlinear λ, enabling contour and Newton solvers.
 
-*True by definition.* Rank \#6578. MSC 65H17 (Numerical solution of nonlinear eigenvalue and eigenvector problems), 65F15. arXiv math.NA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#9735. MSC 65H17 (Numerical solution of nonlinear eigenvalue and eigenvector problems), 65F15. arXiv math.NA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Given a holomorphic matrix-valued function M : Ω → ℂ<sup>n×n</sup>, a nonlinear eigenproblem seeks pairs (λ, x) with x ≠ 0 satisfying M(λ)x = 0 (so λ is a root of det M(λ) = 0 and x ∈ ker M(λ)).
 
@@ -4250,7 +4250,7 @@
 
 **Remember:** Subtracting ∑<sub>j≠i</sub> (z<sub>i</sub> − z<sub>j</sub>)⁻¹ from p′/p deflates rival estimates implicitly for cubic all-root convergence.
 
-*True by definition.* Rank \#9090. MSC 65H04 (Numerical computation of roots of polynomial equations). arXiv math.NA, cs.SC. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#11381. MSC 65H04 (Numerical computation of roots of polynomial equations). arXiv math.NA, cs.SC. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a degree-n polynomial p and simultaneous root estimates z<sub>1</sub>, …, z<sub>n</sub>, the Aberth–Ehrlich method updates each estimate by z<sub>i</sub> ← z<sub>i</sub> − (p(z<sub>i</sub>)/p′(z<sub>i</sub>)) / (1 − (p(z<sub>i</sub>)/p′(z<sub>i</sub>)) ∑<sub>j≠i</sub> (z<sub>i</sub> − z<sub>j</sub>)⁻¹).
 
@@ -4268,7 +4268,7 @@
 
 **Remember:** Lifting f(x) = 0 to H(x, t) = (1 − t)f(x) + γ t g(x) = 0 tracks smooth solution curves from easy roots of g.
 
-*Makes the theorem clean to state or prove.* Rank \#12138. MSC 65H20 (Global methods, including homotopy approaches to the numerical solution of nonlinear equations), 65H14. arXiv math.NA, math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#12618. MSC 65H20 (Global methods, including homotopy approaches to the numerical solution of nonlinear equations), 65H14. arXiv math.NA, math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A straight-line polynomial homotopy joins a target system f(x) = 0 to an easily solved start system g(x) = 0 via H(x, t) = (1 − t)f(x) + γ t g(x) = 0 for a generic complex constant γ and t running from 1 to 0.
 
@@ -4286,7 +4286,7 @@
 
 **Remember:** Representing multiplication by x mod p in a three-term recurrence basis makes the roots of p its eigenvalues.
 
-*True by definition.* Rank \#12921. MSC 65H04 (Numerical computation of roots of polynomial equations), 65F15, 15A18. arXiv math.NA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#10973. MSC 65H04 (Numerical computation of roots of polynomial equations), 65F15, 15A18. arXiv math.NA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a degree-n polynomial p, the generalized colleague matrix represents multiplication by x modulo p, up to transposition (our own interpretation). The basis is the first n elements of a three-term recurrence basis ordered by degree.
 
@@ -4305,7 +4305,7 @@
 
 **Remember:** Replacing Au = f by a(u, v) = ⟨f, v⟩ for all v ∈ V lowers regularity demands and makes Lax–Milgram yield unique solutions.
 
-*Makes the theorem clean to state or prove.* Rank \#420. MSC 65J05 (General theory of numerical analysis in abstract spaces), 65J10. arXiv math.NA, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#1696. MSC 65J05 (General theory of numerical analysis in abstract spaces), 65J10. arXiv math.NA, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A weak formulation of a linear operator equation casts it as finding u in a Hilbert space V such that a(u, v) = ℓ(v) for every test vector v ∈ V, where a is a bounded coercive bilinear form (\|a(u, v)\| ≤ M‖u‖‖v‖, a(v, v) ≥ α‖v‖²) and ℓ ∈ V\*.
 
@@ -4323,7 +4323,7 @@
 
 **Remember:** Spectral form A = ∫ λ dE(λ) reduces ‖f(A)‖ and iterative polynomial bounds to scalar suprema over σ(A).
 
-*True by definition.* Rank \#616. MSC 65J05 (General theory of numerical analysis in abstract spaces), 47B15. arXiv math.NA, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#219. MSC 65J05 (General theory of numerical analysis in abstract spaces), 47B15. arXiv math.NA, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The spectral theorem represents any self-adjoint operator A on a Hilbert space as unitary to a multiplication operator (equivalently A = ∫<sub>σ(A)</sub> λ dE(λ) against a projection-valued spectral measure E), defining f(A) = ∫ f(λ) dE(λ) with ‖f(A)‖ = sup<sub>λ∈σ(A)</sub> \|f(λ)\|.
 
@@ -4341,7 +4341,7 @@
 
 **Remember:** Bounding inf<sub>q</sub> sup<sub>v</sub> b(v, q)/(‖v‖‖q‖) ≥ β &gt; 0 uniformly in h guarantees unique, oscillation-free mixed solutions.
 
-*Rules out counterexamples.* Rank \#901. MSC 65J10 (Numerical solutions to equations with linear operators), 65N30. arXiv math.NA. Level 3: graduate. Mechanism: Test Against Probes.
+*Rules out counterexamples.* Rank \#6033. MSC 65J10 (Numerical solutions to equations with linear operators), 65N30. arXiv math.NA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A pair of discrete trial-and-test spaces (V<sub>h</sub>, Q<sub>h</sub>) with bilinear coupling b satisfies the Ladyzhenskaya–Babuška–Brezzi (inf-sup) condition if inf<sub>q∈Q<sub>h</sub></sub> sup<sub>v∈V<sub>h</sub></sub> b(v, q)/(‖v‖‖q‖) ≥ β &gt; 0 independently of mesh size h.
 
@@ -4360,7 +4360,7 @@
 
 **Remember:** Completeness turns pointwise boundedness into sup<sub>n</sub> ‖T<sub>n</sub>‖ &lt; ∞, proving stability is necessary for convergence.
 
-*Rules out counterexamples.* Rank \#1304. MSC 65J05 (General theory of numerical analysis in abstract spaces), 46B20. arXiv math.NA, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#1198. MSC 65J05 (General theory of numerical analysis in abstract spaces), 46B20. arXiv math.NA, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The uniform boundedness principle (Banach–Steinhaus theorem) states that for any family {T\_α} of bounded linear operators from a Banach space X into a normed space Y, pointwise boundedness (sup\_α ‖T\_α x‖ &lt; ∞ for every x ∈ X) implies uniform norm boundedness sup\_α ‖T\_α‖ &lt; ∞.
 
@@ -4378,7 +4378,7 @@
 
 **Remember:** For compact K, injectivity of I − K implies bounded invertibility, making projection schemes stable for large n.
 
-*True by definition.* Rank \#1324. MSC 65J10 (Numerical solutions to equations with linear operators), 47A53. arXiv math.NA, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#3918. MSC 65J10 (Numerical solutions to equations with linear operators), 47A53. arXiv math.NA, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A bounded linear operator K on a Banach space is compact if it maps bounded sets into relatively compact sets (equivalently, norm limits of finite-rank operators when a Schauder basis exists).
 
@@ -4396,7 +4396,7 @@
 
 **Remember:** Alternating flows (e<sup>tA/n</sup> e<sup>tB/n</sup>)<sup>n</sup> converges to e<sup>t(A+B)</sup> without commutativity, proving operator splitting.
 
-*True by definition.* Rank \#2530. MSC 65J08 (Numerical solutions to abstract evolution equations), 47D06. arXiv math.NA, math.FA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#8312. MSC 65J08 (Numerical solutions to abstract evolution equations), 47D06. arXiv math.NA, math.FA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For matrices or contraction-semigroup generators A, B whose closure A + B generates a semigroup, the Lie–Trotter product formula approximates the coupled evolution by alternating substeps (e<sup>tA/n</sup> e<sup>tB/n</sup>)<sup>n</sup>.
 
@@ -4414,7 +4414,7 @@
 
 **Remember:** Testing a(u<sub>h</sub>, w<sub>h</sub>) = ℓ(w<sub>h</sub>) on a distinct space W<sub>h</sub> ≠ V<sub>h</sub> creates stable oblique projections for nonsymmetric PDEs.
 
-*True by definition.* Rank \#5564. MSC 65J10 (Numerical solutions to equations with linear operators), 65N30. arXiv math.NA. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#11959. MSC 65J10 (Numerical solutions to equations with linear operators), 65N30. arXiv math.NA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The Petrov–Galerkin method approximates a(u, w) = ℓ(w) by choosing distinct finite-dimensional trial and test spaces V<sub>h</sub> and W<sub>h</sub> of equal dimension and solving a(u<sub>h</sub>, w<sub>h</sub>) = ℓ(w<sub>h</sub>) for all w<sub>h</sub> ∈ W<sub>h</sub>.
 
@@ -4432,7 +4432,7 @@
 
 **Remember:** Iterating nearest-point projections P<sub>C</sub> onto closed convex sets shrinks error monotonically to their intersection.
 
-*True by definition.* Rank \#5591. MSC 65J10 (Numerical solutions to equations with linear operators), 65J15, 47H09. arXiv math.NA, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#9328. MSC 65J10 (Numerical solutions to equations with linear operators), 65J15, 47H09. arXiv math.NA, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In a Hilbert space H, the metric projection P<sub>C</sub>(x) onto a nonempty closed convex set C is the unique point minimizing ‖x − y‖ over y ∈ C. Alternating projections (POCS) iterates x<sub>k+1</sub> = P<sub>C<sub>m</sub></sub> ⋯ P<sub>C<sub>1</sub></sub>(x<sub>k</sub>).
 
@@ -4450,7 +4450,7 @@
 
 **Remember:** Evolving stiff L exactly via Duhamel u(t+h) = e<sup>hL</sup>u(t) + ∫ e<sup>(h−s)L</sup>N(u) ds removes explicit CFL barriers.
 
-*True by definition.* Rank \#6596. MSC 65J08 (Numerical solutions to abstract evolution equations), 65L05, 37M05. arXiv math.NA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#10013. MSC 65J08 (Numerical solutions to abstract evolution equations), 65L05, 37M05. arXiv math.NA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a semilinear abstract evolution equation u̇ = Lu + N(u) with stiff linear generator L, an exponential integrator rewrites the exact step by Duhamel's variation-of-constants formula and approximates only the nonlinear term N(u) by polynomial interpolation, yielding exact φ<sub>k</sub>(hL) operator weights.
 
@@ -4468,7 +4468,7 @@
 
 **Remember:** The Cayley step (I + ½hA)(I − ½hA)⁻¹ maps dissipative A to contractions and skew-adjoint A to exact unitaries.
 
-*True by definition.* Rank \#6621. MSC 65J08 (Numerical solutions to abstract evolution equations), 65M06. arXiv math.NA, math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4859. MSC 65J08 (Numerical solutions to abstract evolution equations), 65M06. arXiv math.NA, math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Given step size h &gt; 0 and an operator A on a Hilbert space, the Cayley transform (Crank–Nicolson / implicit midpoint propagator) is C<sub>h</sub>(A) = (I + ½hA)(I − ½hA)⁻¹.
 
@@ -4486,7 +4486,7 @@
 
 **Remember:** Early-stopping x<sub>k+1</sub> = x<sub>k</sub> + ω T\*(y<sup>δ</sup> − T x<sub>k</sub>) acts as spectral filter 1 − (1 − ωσ²)<sup>k</sup> to suppress noise.
 
-*True by definition.* Rank \#6642. MSC 65J20 (Numerical solutions of ill-posed problems in abstract spaces; regularization), 65J22, 47J06. arXiv math.NA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#7763. MSC 65J20 (Numerical solutions of ill-posed problems in abstract spaces; regularization), 65J22, 47J06. arXiv math.NA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For an ill-posed linear operator equation Tx = y<sup>δ</sup> with 0 &lt; ω &lt; 2/‖T‖², Landweber iteration performs fixed-step gradient descent on ½‖Tx − y<sup>δ‖²</sup>: x<sub>k+1</sub> = x<sub>k</sub> + ω T\*(y<sup>δ</sup> − T x<sub>k</sub>) starting from x<sub>0</sub> = 0.
 
@@ -4504,7 +4504,7 @@
 
 **Remember:** Choosing weights so ∑ a<sub>i</sub> K<sub>i</sub>(r) ≈ δ(r − r<sub>0</sub>) balances spatial resolution against noise variance stably.
 
-*True by definition.* Rank \#10337. MSC 65J22 (Numerical solution to inverse problems in abstract spaces), 65J20, 45Q05. arXiv math.NA, physics.geo-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#11481. MSC 65J22 (Numerical solution to inverse problems in abstract spaces), 65J20, 45Q05. arXiv math.NA, physics.geo-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Given finitely many linear measurements y<sub>i</sub> = ∫ K<sub>i</sub>(r) u(r) dr of an unknown function u, the Backus–Gilbert method forms a localized average û(r<sub>0</sub>) = ∑ a<sub>i</sub>(r<sub>0</sub>) y<sub>i</sub> whose averaging kernel A(r<sub>0</sub>, r) = ∑ a<sub>i</sub> K<sub>i</sub>(r) has unit integral and minimizes spread plus noise variance.
 
@@ -4522,7 +4522,7 @@
 
 **Remember:** Giving trial u the output norm ‖Bu‖ and completing turns any dense-range operator equation into an isometry.
 
-*True by definition.* Rank \#13178. MSC 65J10 (Numerical solutions to equations with linear operators), 47A50, 46B04. arXiv math.NA, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#10350. MSC 65J10 (Numerical solutions to equations with linear operators), 47A50, 46B04. arXiv math.NA, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let B be an injective linear operator from a trial space into the dual V′ of a test space V. Give each trial function u the norm ‖Bu‖ in V′, which makes B an isometry by construction. Then complete the trial space in this norm and extend B continuously.
 
@@ -4540,7 +4540,7 @@
 
 **Remember:** Bounding a barrier's third derivative by its Hessian norm makes Newton steps scale-invariant and polynomial-time.
 
-*Makes the theorem clean to state or prove.* Rank \#912. MSC 65K05 (Numerical mathematical programming methods), 90C51. arXiv math.OC, math.NA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#4012. MSC 65K05 (Numerical mathematical programming methods), 90C51. arXiv math.OC, math.NA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A convex C³ barrier function f on the interior of a closed convex set C is self-concordant if \|f'''(x)\[u, u, u\]\| ≤ 2 (uᵀ f''(x) u)<sup>3/2</sup> for all u, and a ν-self-concordant barrier if also \|f'(x)\[u\]\| ≤ √ν (uᵀ f''(x) u)<sup>1/2</sup>.
 
@@ -4558,7 +4558,7 @@
 
 **Remember:** Defining prox<sub>f</sub>(v) = argmin<sub>x</sub> (f(x) + ½‖x − v‖²) is unique and has the exact minimizers of f as fixed points.
 
-*True by definition.* Rank \#1912. MSC 65K10 (Numerical optimization and variational techniques), 90C25, 47N10. arXiv math.OC, math.NA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#4528. MSC 65K10 (Numerical optimization and variational techniques), 90C25, 47N10. arXiv math.OC, math.NA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** For a proper lower semicontinuous convex function f on a Hilbert space, the proximal operator is prox<sub>f</sub>(v) = argmin<sub>x</sub> (f(x) + ½‖x − v‖²), characterized by v − p ∈ ∂f(p).
 
@@ -4577,7 +4577,7 @@
 
 **Remember:** Requiring z ≥ 0, Mz + q ≥ 0, and zᵀ(Mz + q) = 0 has a unique solution for every q iff M is a P-matrix.
 
-*True by definition.* Rank \#6663. MSC 65K15 (Numerical methods for variational inequalities and related problems), 90C33. arXiv math.OC, math.NA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#9674. MSC 65K15 (Numerical methods for variational inequalities and related problems), 90C33. arXiv math.OC, math.NA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Given M ∈ ℝ<sup>n×n</sup> and q ∈ ℝ<sup>n</sup>, the linear complementarity problem LCP(q, M) seeks z ≥ 0 such that w = Mz + q ≥ 0 and zᵀw = 0; M is a P-matrix if every principal minor of M is strictly positive.
 
@@ -4595,7 +4595,7 @@
 
 **Remember:** Demanding decay on y′ = λy for every Re(λ) &lt; 0 bars explicit multistep methods and caps implicit order at 2.
 
-*Makes the theorem clean to state or prove.* Rank \#1345. MSC 65L20 (Stability and convergence of numerical methods for ordinary differential equations), 65L06, 65L04. arXiv math.NA. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove.* Rank \#3589. MSC 65L20 (Stability and convergence of numerical methods for ordinary differential equations), 65L06, 65L04. arXiv math.NA. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** Apply the method with fixed step h &gt; 0 to y′ = λy. It is A-stable if every numerical solution tends to zero for every complex λ with Re(λ) &lt; 0, for all starting values.
 
@@ -4613,7 +4613,7 @@
 
 **Remember:** Keeping all characteristic roots inside the unit disk caps k-step linear multistep accuracy at k + 1 or k + 2.
 
-*Rules out counterexamples.* Rank \#1930. MSC 65L06 (Multistep, Runge-Kutta and extrapolation methods for ordinary differential equations), 65L20. arXiv math.NA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#6425. MSC 65L06 (Multistep, Runge-Kutta and extrapolation methods for ordinary differential equations), 65L20. arXiv math.NA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A linear k-step method ∑<sub>j=0</sub><sup>k</sup> α<sub>j</sub> y<sub>n+j</sub> = h ∑<sub>j=0</sub><sup>k</sup> β<sub>j</sub> f<sub>n+j</sub> has 2k + 1 free coefficients (after normalizing α<sub>k</sub> = 1), which could formally achieve order 2k if unconstrained by zero-stability.
 
@@ -4631,7 +4631,7 @@
 
 **Remember:** Enforcing u'(t<sub>n</sub> + c<sub>i</sub> h) = f on a degree-s polynomial builds an s-stage implicit RK method automatically.
 
-*Makes the theorem clean to state or prove.* Rank \#3389. MSC 65L60 (Finite element, Rayleigh-Ritz, Galerkin and collocation methods for ordinary differential equations), 65L06. arXiv math.NA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#6296. MSC 65L60 (Finite element, Rayleigh-Ritz, Galerkin and collocation methods for ordinary differential equations), 65L06. arXiv math.NA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An s-point ODE collocation method seeks a degree-s polynomial u on \[t<sub>n</sub>, t<sub>n</sub> + h\] matching u(t<sub>n</sub>) = y<sub>n</sub> and satisfying the ODE u'(t<sub>n</sub> + c<sub>i</sub> h) = f(t<sub>n</sub> + c<sub>i</sub> h, u(t<sub>n</sub> + c<sub>i</sub> h)) at s distinct nodes c<sub>1</sub>, …, c<sub>s</sub>.
 
@@ -4649,7 +4649,7 @@
 
 **Remember:** Counting differentiations needed to turn F(x', x, t) = 0 into an ODE predicts consistent data and order reduction.
 
-*Makes the theorem clean to state or prove.* Rank \#3418. MSC 65L80 (Numerical methods for differential-algebraic equations), 65L08, 34A09. arXiv math.NA, math.CA. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#6027. MSC 65L80 (Numerical methods for differential-algebraic equations), 65L08, 34A09. arXiv math.NA, math.CA. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A differential-algebraic equation (DAE) F(x', x, t) = 0 has singular Jacobian ∂F/∂x'; its differentiation index is the minimum number of time differentiations of F required to express x' uniquely as a continuous function of (x, t).
 
@@ -4667,7 +4667,7 @@
 
 **Remember:** Matching output weights to the last row of invertible A sends amplification R(z) to zero as \|z\| → ∞.
 
-*True by definition. Confidence: medium.* Rank \#5615. MSC 65L20 (Stability and convergence of numerical methods for ordinary differential equations), 65L04. arXiv math.NA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition. Confidence: medium.* Rank \#11832. MSC 65L20 (Stability and convergence of numerical methods for ordinary differential equations), 65L04. arXiv math.NA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A Runge–Kutta method with stage matrix A is stiffly accurate when its output weights equal the last row of A. On y′ = λy with step size h, one step multiplies the value by an amplification factor that depends on z = hλ.
 
@@ -4683,7 +4683,7 @@
 
 **Remember:** Time-symmetric midpoint stepping expands error in h², so Bulirsch–Stoer kills two error orders per extrapolation.
 
-*True by definition.* Rank \#5645. MSC 65L06 (Multistep, Runge-Kutta and extrapolation methods for ordinary differential equations), 65B05. arXiv math.NA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9172. MSC 65L06 (Multistep, Runge-Kutta and extrapolation methods for ordinary differential equations), 65B05. arXiv math.NA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Gragg's modified midpoint method advances across an interval H in n even substeps of size h = H/n using leapfrog midpoint steps followed by a symmetric smoothing average, and Bulirsch–Stoer extrapolates the result in h² to h → 0.
 
@@ -4701,7 +4701,7 @@
 
 **Remember:** Increasing λ increases zero counts monotonically, letting shooting isolate the n-th eigenvalue by bisection.
 
-*True by definition.* Rank \#5665. MSC 65L15 (Numerical solution of eigenvalue problems involving ordinary differential equations), 34C10. arXiv math.NA, math.SP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#9147. MSC 65L15 (Numerical solution of eigenvalue problems involving ordinary differential equations), 34C10. arXiv math.NA, math.SP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For two self-adjoint equations (p<sub>1</sub> y')' + q<sub>1</sub> y = 0 and (p<sub>2</sub> y')' + q<sub>2</sub> y = 0 with 0 &lt; p<sub>2</sub> ≤ p<sub>1</sub> and q<sub>1</sub> ≤ q<sub>2</sub>, the Sturm–Picone comparison theorem relates the zeros of their nontrivial solutions via Picone's identity.
 
@@ -4719,7 +4719,7 @@
 
 **Remember:** Splitting \[a, b\] into short IVP arcs with continuity matching cuts exponential growth e<sup>L(b−a)</sup> down to e<sup>Lh</sup>.
 
-*Rules out counterexamples.* Rank \#5698. MSC 65L10 (Numerical solution of boundary value problems involving ordinary differential equations), 65L08, 37M05. arXiv math.NA, math.OC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#9741. MSC 65L10 (Numerical solution of boundary value problems involving ordinary differential equations), 65L08, 37M05. arXiv math.NA, math.OC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Direct multiple shooting partitions \[a, b\] into subintervals \[t<sub>j</sub>, t<sub>j+1</sub>\], introduces unknown initial values s<sub>j</sub> on each piece, integrates independent short IVPs in parallel, and enforces continuity y(t<sub>j+1</sub>; s<sub>j</sub>) − s<sub>j+1</sub> = 0 together with the boundary conditions.
 
@@ -4737,7 +4737,7 @@
 
 **Remember:** Writing Y(t) = exp(Ω(t))Y<sub>0</sub> with Ω built from iterated commutators of A(t) preserves matrix Lie-group structure.
 
-*True by definition.* Rank \#6684. MSC 65L05 (Numerical methods for initial value problems involving ordinary differential equations), 65P10, 34A25. arXiv math.NA, math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9058. MSC 65L05 (Numerical methods for initial value problems involving ordinary differential equations), 65P10, 34A25. arXiv math.NA, math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a nonautonomous linear ODE Y'(t) = A(t)Y(t) where A(t) lies in a matrix Lie algebra g, the Magnus expansion writes the propagator as Y(t) = exp(Ω(t))Y(0), with Ω(t) = ∫ A + (1/2) ∬ \[A(t<sub>1</sub>), A(t<sub>2</sub>)\] + … built solely from integrals and commutators.
 
@@ -4755,7 +4755,7 @@
 
 **Remember:** Splitting solutions into forward- and backward-decaying subspaces certifies when a two-point BVP is well-conditioned.
 
-*Rules out counterexamples.* Rank \#6706. MSC 65L08 (Numerical solution of ill-posed problems involving ordinary differential equations), 65L10. arXiv math.NA, math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#8797. MSC 65L08 (Numerical solution of ill-posed problems involving ordinary differential equations), 65L10. arXiv math.NA, math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A linear ODE y' = A(t)y has an exponential dichotomy if a projection P splits its fundamental matrix into a stable subspace decaying exponentially as t → +∞ and an unstable subspace decaying exponentially as t → −∞.
 
@@ -4773,7 +4773,7 @@
 
 **Remember:** Coupling neighboring derivatives implicitly via α u'<sub>i−1</sub> + u'<sub>i</sub> + α u'<sub>i+1</sub> hits high order on a narrow stencil.
 
-*Makes the theorem clean to state or prove.* Rank \#9112. MSC 65L12 (Finite difference and finite volume methods for ordinary differential equations), 65M06. arXiv math.NA. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#11889. MSC 65L12 (Finite difference and finite volume methods for ordinary differential equations), 65M06. arXiv math.NA. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A compact (Padé or Hermitian) finite-difference scheme defines nodal derivatives implicitly through a banded linear relation ∑ α<sub>k</sub> u'<sub>i+k</sub> = h⁻¹ ∑ β<sub>k</sub> u<sub>i+k</sub> rather than an explicit weighted sum of function values alone.
 
@@ -4791,7 +4791,7 @@
 
 **Remember:** Bipartite matching spots minimally overdetermined subsets to differentiate, exposing hidden constraints systematically.
 
-*Makes the theorem clean to state or prove.* Rank \#9132. MSC 65L80 (Numerical methods for differential-algebraic equations), 65L04. arXiv math.NA. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#12824. MSC 65L80 (Numerical methods for differential-algebraic equations), 65L04. arXiv math.NA. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Pantelides' algorithm models the sparsity incidence of equations and highest derivatives in a DAE as a bipartite graph and repeatedly identifies minimal structurally singular subsets of equations to differentiate with respect to time.
 
@@ -4809,7 +4809,7 @@
 
 **Remember:** Defining μ(A) = max<sub>‖x‖=1</sub> Re⟨x, Ax⟩ bounds d/dt ‖x‖² ≤ 2μ(A)‖x‖², giving ‖e<sup>At</sup>‖ ≤ e<sup>μ(A)t</sup> directly.
 
-*True by definition.* Rank \#9701. MSC 65L20 (Stability and convergence of numerical methods for ordinary differential equations), 15A60. arXiv math.NA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#12868. MSC 65L20 (Stability and convergence of numerical methods for ordinary differential equations), 15A60. arXiv math.NA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a complex square matrix A with the Euclidean norm, the logarithmic norm μ(A) is the largest value of Re⟨x, Ax⟩ over unit vectors x.
 
@@ -4825,7 +4825,7 @@
 
 **Remember:** Writing each stage as a convex average of forward Euler steps carries any convex norm bound straight to the output.
 
-*True by definition.* Rank \#11599. MSC 65L20 (Stability and convergence of numerical methods for ordinary differential equations), 65L06. arXiv math.NA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#11903. MSC 65L20 (Stability and convergence of numerical methods for ordinary differential equations), 65L06. arXiv math.NA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A convex Euler representation writes each Runge–Kutta stage, and the output, as an average of forward Euler steps from earlier stages. Each Euler step adds a step length times the slope at its stage, and the average has nonnegative weights summing to one.
 
@@ -4841,7 +4841,7 @@
 
 **Remember:** Uniform bounds on S<sub>h</sub><sup>n</sup> up to time T make stability equivalent to convergence for consistent linear schemes.
 
-*Makes the theorem clean to state or prove.* Rank \#197. MSC 65M12 (Stability and convergence of numerical methods for initial value and initial-boundary value problems involving PDEs), 65M06, 35B30. arXiv math.NA, math.AP. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove.* Rank \#3351. MSC 65M12 (Stability and convergence of numerical methods for initial value and initial-boundary value problems involving PDEs), 65M06, 35B30. arXiv math.NA, math.AP. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A linear scheme with update Sₕ and time step τₕ is Lax–Richtmyer stable if, for each fixed T &gt; 0, the powers Sₕⁿ are bounded in norm uniformly. The bound must hold for all admissible grids and all n with 0 ≤ nτₕ ≤ T.
 
@@ -4859,7 +4859,7 @@
 
 **Remember:** Telescoping cell updates U<sub>i</sub><sup>n+1</sup> = U<sub>i</sub><sup>n</sup> − λ(F<sub>i+½</sub> − F<sub>i−½</sub>) sum by parts into weak solutions (Lax–Wendroff).
 
-*Rules out counterexamples.* Rank \#626. MSC 65M08 (Finite volume methods for initial value and initial-boundary value problems involving PDEs), 35L65, 65M12. arXiv math.NA, math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Rules out counterexamples.* Rank \#2199. MSC 65M08 (Finite volume methods for initial value and initial-boundary value problems involving PDEs), 35L65, 65M12. arXiv math.NA, math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A finite volume scheme is conservative if it updates cell averages by Uᵢⁿ⁺¹ = Uᵢⁿ − (Δt/Δx)(Fᵢ₊½ − Fᵢ₋½) with a consistent numerical flux F. What leaves one cell through an interface then enters the next one exactly.
 
@@ -4877,7 +4877,7 @@
 
 **Remember:** Dropping inter-element continuity makes mass matrices block-diagonal and couples elements by conservative fluxes.
 
-*Makes the theorem clean to state or prove.* Rank \#924. MSC 65M60 (Finite element, Rayleigh-Ritz and Galerkin methods for initial value and initial-boundary value problems involving PDEs), 65M08, 82M10. arXiv math.NA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#4349. MSC 65M60 (Finite element, Rayleigh-Ritz and Galerkin methods for initial value and initial-boundary value problems involving PDEs), 65M08, 82M10. arXiv math.NA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The Discontinuous Galerkin (DG) method approximates a PDE by piecewise polynomials that may jump across element faces, integrating by parts on each element and coupling neighbors solely through single-valued numerical fluxes on interfaces.
 
@@ -4895,7 +4895,7 @@
 
 **Remember:** Evolving cell averages by exact interface Riemann waves yields conservative, entropy-satisfying shock capture.
 
-*True by definition.* Rank \#938. MSC 65M08 (Finite volume methods for initial value and initial-boundary value problems involving PDEs), 65M12, 35L65. arXiv math.NA, math.AP. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#4452. MSC 65M08 (Finite volume methods for initial value and initial-boundary value problems involving PDEs), 65M12, 35L65. arXiv math.NA, math.AP. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Godunov's finite-volume scheme interprets cell averages as piecewise-constant data, solves the exact local Riemann problem at every cell interface over one CFL-limited time step, and averages the exact wave solution back onto each cell.
 
@@ -4913,7 +4913,7 @@
 
 **Remember:** Expanding smooth solutions in global Fourier or Chebyshev modes beats every finite order O(N<sup>−p</sup>) exponentially.
 
-*Makes the theorem clean to state or prove.* Rank \#1361. MSC 65M70 (Spectral, collocation and related methods for initial value and initial-boundary value problems involving PDEs), 65N35, 82M22. arXiv math.NA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#1542. MSC 65M70 (Spectral, collocation and related methods for initial value and initial-boundary value problems involving PDEs), 65N35, 82M22. arXiv math.NA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A spectral method expands the PDE solution in a global orthogonal basis (such as Fourier sinusoids on periodic domains or Chebyshev/Legendre polynomials on bounded intervals) and projects or collocates the residual.
 
@@ -4931,7 +4931,7 @@
 
 **Remember:** Pairing independent subdomain solves with a coarse global space keeps Krylov condition numbers mesh-independent.
 
-*Makes the theorem clean to state or prove.* Rank \#1947. MSC 65M55 (Multigrid methods; domain decomposition for initial value and initial-boundary value problems involving PDEs), 65N55. arXiv math.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#6901. MSC 65M55 (Multigrid methods; domain decomposition for initial value and initial-boundary value problems involving PDEs), 65N55. arXiv math.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Two-level overlapping Schwarz domain decomposition splits a PDE domain into overlapping subdomains Ω<sub>i</sub>, solves local boundary value problems independently on each Ω<sub>i</sub>, and adds a small coarse-grid global correction.
 
@@ -4949,7 +4949,7 @@
 
 **Remember:** Encoding a moving front as {φ(x, t) = 0} evolves corners and topology changes smoothly via φ<sub>t</sub> + F\|∇φ\| = 0.
 
-*Makes the theorem clean to state or prove.* Rank \#1966. MSC 65M25 (Numerical aspects of the method of characteristics for initial value and initial-boundary value problems involving PDEs), 65M06, 35R37. arXiv math.NA, math.AP. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#4802. MSC 65M25 (Numerical aspects of the method of characteristics for initial value and initial-boundary value problems involving PDEs), 65M06, 35R37. arXiv math.NA, math.AP. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The level-set method embeds a moving hypersurface Γ(t) as the zero contour {x : φ(x, t) = 0} of an ambient scalar function φ evolved on a fixed Cartesian grid by the Hamilton–Jacobi PDE φ<sub>t</sub> + F \|∇φ\| = 0.
 
@@ -4967,7 +4967,7 @@
 
 **Remember:** Advancing u\* then projecting onto divergence-free fields via Δp = ∇·u\* decouples velocity and pressure cleanly.
 
-*Makes the theorem clean to state or prove.* Rank \#1977. MSC 65M22 (Numerical solution of discretized equations for initial value and initial-boundary value problems involving PDEs), 76M20, 65Z05. arXiv math.NA, physics.flu-dyn. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#5647. MSC 65M22 (Numerical solution of discretized equations for initial value and initial-boundary value problems involving PDEs), 76M20, 65Z05. arXiv math.NA, physics.flu-dyn. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Chorin's projection method advances incompressible Navier–Stokes in two stages: first compute an intermediate velocity u\* ignoring pressure, then solve the pressure Poisson equation Δp = (1/Δt) ∇·u\* and project u<sup>n+1</sup> = u\* − Δt ∇p.
 
@@ -4985,7 +4985,7 @@
 
 **Remember:** Weighting high-order interface fluxes by a slope-ratio limiter φ(r) stays second-order smooth and oscillation-free.
 
-*True by definition.* Rank \#2550. MSC 65M08 (Finite volume methods for initial value and initial-boundary value problems involving PDEs), 65M12. arXiv math.NA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#7850. MSC 65M08 (Finite volume methods for initial value and initial-boundary value problems involving PDEs), 65M12. arXiv math.NA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A flux-limited (or MUSCL) high-resolution scheme writes each cell-face flux as F<sub>low</sub> + φ(r)(F<sub>high</sub> − F<sub>low</sub>), where r is the ratio of consecutive solution gradients and φ(r) lies inside Sweby's TVD limiter region with φ(1) = 1.
 
@@ -5003,7 +5003,7 @@
 
 **Remember:** Multiplying by ik in Fourier space and computing products on the grid cuts convolution from O(N²) to O(N log N).
 
-*True by definition.* Rank \#2577. MSC 65M70 (Spectral, collocation and related methods for initial value and initial-boundary value problems involving PDEs), 65T50. arXiv math.NA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#8180. MSC 65M70 (Spectral, collocation and related methods for initial value and initial-boundary value problems involving PDEs), 65T50. arXiv math.NA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A pseudospectral (collocation) method pairs a modal basis with a quadrature grid: derivatives are computed diagonally in spectral space while nonlinear products such as u · ∇u are multiplied pointwise in physical space via the FFT.
 
@@ -5021,7 +5021,7 @@
 
 **Remember:** Stretching coordinates into the complex plane damps outgoing waves exponentially with zero interface reflection.
 
-*True by definition.* Rank \#2594. MSC 65M80 (Fundamental solutions, Green's function methods, etc. for initial value and initial-boundary value problems involving PDEs), 65M06, 78A40. arXiv math.NA, physics.comp-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#5990. MSC 65M80 (Fundamental solutions, Green's function methods, etc. for initial value and initial-boundary value problems involving PDEs), 65M06, 78A40. arXiv math.NA, physics.comp-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A perfectly matched layer (PML) surrounds a finite wave-simulation domain with an artificial medium obtained by analytically continuing spatial coordinates x → x + (i/ω) ∫ σ(s) ds into the complex plane.
 
@@ -5039,7 +5039,7 @@
 
 **Remember:** Demanding nonnegative stencil weights preserves monotonicity but forces second-order consistency to fail (Godunov).
 
-*Rules out counterexamples.* Rank \#3446. MSC 65M12 (Stability and convergence of numerical methods for initial value and initial-boundary value problems involving PDEs), 65M08. arXiv math.NA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#9201. MSC 65M12 (Stability and convergence of numerical methods for initial value and initial-boundary value problems involving PDEs), 65M08. arXiv math.NA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A linear one-step finite difference scheme U<sub>j</sub><sup>n+1</sup> = ∑<sub>m</sub> c<sub>m</sub> U<sub>j+m</sub><sup>n</sup> for linear advection is monotone (monotonicity-preserving) if and only if every stencil weight satisfies c<sub>m</sub> ≥ 0.
 
@@ -5058,7 +5058,7 @@
 
 **Remember:** Convexly weighting candidate stencils inversely by oscillation indicators gives order 2k−1 smoothly and avoids shocks.
 
-*True by definition.* Rank \#3474. MSC 65M08 (Finite volume methods for initial value and initial-boundary value problems involving PDEs), 65M06, 76M12. arXiv math.NA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#8506. MSC 65M08 (Finite volume methods for initial value and initial-boundary value problems involving PDEs), 65M06, 76M12. arXiv math.NA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Weighted Essentially Non-Oscillatory (WENO) reconstruction forms a convex combination of k candidate k-point polynomial stencils using nonlinear weights ω<sub>j</sub> ∝ d<sub>j</sub> / (ε + β<sub>j</sub>)² built from L²-derivative smoothness indicators β<sub>j</sub>.
 
@@ -5076,7 +5076,7 @@
 
 **Remember:** Recursively nesting finer space-time subgrids where error spikes captures moving shocks at a fraction of uniform cost.
 
-*Makes the theorem clean to state or prove.* Rank \#3501. MSC 65M50 (Mesh generation, refinement, and adaptive methods for the numerical solution of initial value and initial-boundary value problems involving PDEs), 65M08. arXiv math.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#6403. MSC 65M50 (Mesh generation, refinement, and adaptive methods for the numerical solution of initial value and initial-boundary value problems involving PDEs), 65M08. arXiv math.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Adaptive mesh refinement (AMR) dynamically creates and removes nested finer grid patches (and proportional smaller local time steps) around regions where a posteriori error or gradient indicators exceed a threshold, synchronizing coarse-fine fluxes conservatively.
 
@@ -5094,7 +5094,7 @@
 
 **Remember:** Spreading elastic boundary forces onto a fixed Cartesian grid via regularized deltas eliminates remeshing.
 
-*Makes the theorem clean to state or prove.* Rank \#3527. MSC 65M85 (Fictitious domain methods for initial value and initial-boundary value problems involving PDEs), 76M20. arXiv math.NA, physics.flu-dyn. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#7328. MSC 65M85 (Fictitious domain methods for initial value and initial-boundary value problems involving PDEs), 76M20. arXiv math.NA, physics.flu-dyn. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Peskin's immersed boundary method tracks a moving elastic boundary by Lagrangian markers X(s, t) while solving fluid equations on a fixed Cartesian grid, exchanging forces and velocities through a regularized Dirac delta kernel δ<sub>h</sub>.
 
@@ -5112,7 +5112,7 @@
 
 **Remember:** Treating x implicitly on half-step one and y on half-step two keeps O(Δt²) stability via 1D tridiagonal sweeps.
 
-*True by definition.* Rank \#4590. MSC 65M06 (Finite difference methods for initial value and initial-boundary value problems involving PDEs), 65M22, 65N22. arXiv math.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#5760. MSC 65M06 (Finite difference methods for initial value and initial-boundary value problems involving PDEs), 65M22, 65N22. arXiv math.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Peaceman–Rachford ADI scheme splits each time step of u<sub>t</sub> = u<sub>xx</sub> + u<sub>yy</sub> into two half-steps: the first treats ∂<sub>xx</sub> implicitly and ∂<sub>yy</sub> explicitly, and the second reverses their roles.
 
@@ -5130,7 +5130,7 @@
 
 **Remember:** Choosing Ã(u<sub>L</sub>, u<sub>R</sub>) satisfying f(u<sub>R</sub>) − f(u<sub>L</sub>) = Ã(u<sub>R</sub> − u<sub>L</sub>) captures shocks without nonlinear Riemann solves.
 
-*True by definition.* Rank \#4610. MSC 65M08 (Finite volume methods for initial value and initial-boundary value problems involving PDEs), 35L65, 76M12. arXiv math.NA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#8940. MSC 65M08 (Finite volume methods for initial value and initial-boundary value problems involving PDEs), 35L65, 76M12. arXiv math.NA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Roe's approximate Riemann solver replaces a nonlinear hyperbolic system at each cell interface by a constant-coefficient linear system with matrix Ã(u<sub>L</sub>, u<sub>R</sub>) that is diagonalizable with real eigenvalues, consistent with f'(u), and obeys the Rankine–Hugoniot property f(u<sub>R</sub>) − f(u<sub>L</sub>) = Ã(u<sub>R</sub> − u<sub>L</sub>).
 
@@ -5148,7 +5148,7 @@
 
 **Remember:** Collocating Gauss–Lobatto quadrature with nodal Lagrange points diagonalizes the mass matrix at high order.
 
-*True by definition.* Rank \#4637. MSC 65M60 (Finite element, Rayleigh-Ritz and Galerkin methods for initial value and initial-boundary value problems involving PDEs), 65M70, 65N35. arXiv math.NA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#8837. MSC 65M60 (Finite element, Rayleigh-Ritz and Galerkin methods for initial value and initial-boundary value problems involving PDEs), 65M70, 65N35. arXiv math.NA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The spectral element method uses high-degree tensor-product Lagrange polynomials on Gauss–Lobatto–Legendre (GLL) nodes inside each element and evaluates element integrals by the matching GLL quadrature rule.
 
@@ -5166,7 +5166,7 @@
 
 **Remember:** Pairing implicit diffusion with explicit advection removes Δt \~ Δx² stiffness without nonlinear implicit solves.
 
-*True by definition.* Rank \#4655. MSC 65M22 (Numerical solution of discretized equations for initial value and initial-boundary value problems involving PDEs), 65M06, 65L04. arXiv math.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#5752. MSC 65M22 (Numerical solution of discretized equations for initial value and initial-boundary value problems involving PDEs), 65M06, 65L04. arXiv math.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An Implicit–Explicit (IMEX) time-stepping scheme splits an evolution equation u<sub>t</sub> = F<sub>E</sub>(u) + F<sub>I</sub>(u) into a nonstiff (often nonlinear) part advanced explicitly and a stiff (typically linear) part advanced implicitly.
 
@@ -5184,7 +5184,7 @@
 
 **Remember:** Adding a residual-weighted streamline test term τ(b·∇v) stabilizes convection without losing high-order consistency.
 
-*True by definition.* Rank \#4686. MSC 65M60 (Finite element, Rayleigh-Ritz and Galerkin methods for initial value and initial-boundary value problems involving PDEs), 65N30. arXiv math.NA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#10647. MSC 65M60 (Finite element, Rayleigh-Ritz and Galerkin methods for initial value and initial-boundary value problems involving PDEs), 65N30. arXiv math.NA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Streamline Upwind Petrov–Galerkin (SUPG), unified by the variational multiscale (VMS) framework, perturbs standard Galerkin test functions by τ (b·∇v<sub>h</sub>) weighted against the full strong PDE residual inside each element.
 
@@ -5202,7 +5202,7 @@
 
 **Remember:** Fixing the smallest trial arrival time first mirrors Dijkstra's algorithm to solve \|∇u\| = 1/f in O(N log N) time.
 
-*True by definition.* Rank \#4709. MSC 65M25 (Numerical aspects of the method of characteristics for initial value and initial-boundary value problems involving PDEs), 65N06. arXiv math.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#9424. MSC 65M25 (Numerical aspects of the method of characteristics for initial value and initial-boundary value problems involving PDEs), 65N06. arXiv math.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The fast marching method discretizes the Eikonal equation \|∇u\| = 1/f(x) (f &gt; 0) with a causal upwind finite-difference stencil and permanently accepts grid nodes one by one in strictly increasing order of arrival time u.
 
@@ -5220,7 +5220,7 @@
 
 **Remember:** Tracking an M-member forecast ensemble replaces intractable N × N PDE covariances with rank-M sample estimates.
 
-*Makes the theorem clean to state or prove.* Rank \#4732. MSC 65M32 (Numerical methods for inverse problems for initial value and initial-boundary value problems involving PDEs), 65C05. arXiv math.NA, math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#8068. MSC 65M32 (Numerical methods for inverse problems for initial value and initial-boundary value problems involving PDEs), 65C05. arXiv math.NA, math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The ensemble Kalman filter (EnKF) propagates M perturbed realizations of a nonlinear PDE model forward in time and computes Kalman assimilation updates using the empirical sample covariance of the ensemble instead of an explicit N × N covariance matrix.
 
@@ -5238,7 +5238,7 @@
 
 **Remember:** Relaxing discrete velocities locally and shifting along lattice links recovers fluid flow without Poisson solves.
 
-*Makes the theorem clean to state or prove.* Rank \#4752. MSC 65M75 (Probabilistic methods, particle methods, etc. for initial value and initial-boundary value problems involving PDEs), 76M28, 82M20. arXiv physics.flu-dyn, math.NA. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#5500. MSC 65M75 (Probabilistic methods, particle methods, etc. for initial value and initial-boundary value problems involving PDEs), 76M28, 82M20. arXiv physics.flu-dyn, math.NA. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The lattice Boltzmann method evolves discrete-velocity particle distributions f<sub>i</sub>(x, t) on a regular lattice through two simple steps: purely local BGK collision toward equilibrium f<sub>i</sub><sup>eq</sup> and exact shift streaming f<sub>i</sub>(x + c<sub>i</sub> Δt, t + Δt) = f<sub>i</sub>\*(x, t).
 
@@ -5256,7 +5256,7 @@
 
 **Remember:** Tracing characteristics backward from each fixed grid node and interpolating stays stable even at CFL ≫ 1.
 
-*True by definition.* Rank \#5726. MSC 65M25 (Numerical aspects of the method of characteristics for initial value and initial-boundary value problems involving PDEs), 65M06. arXiv math.NA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#10701. MSC 65M25 (Numerical aspects of the method of characteristics for initial value and initial-boundary value problems involving PDEs), 65M06. arXiv math.NA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A semi-Lagrangian advection scheme computes u(x<sub>j</sub>, t<sub>n+1</sub>) by tracing the characteristic backward over Δt from each fixed Eulerian grid point x<sub>j</sub> to its departure point x<sub>d</sub> and interpolating u<sup>n</sup> at x<sub>d</sub>.
 
@@ -5274,7 +5274,7 @@
 
 **Remember:** Extending a PDE onto a regular bounding box with a boundary Lagrange multiplier unlocks fast structured solvers.
 
-*Makes the theorem clean to state or prove.* Rank \#6728. MSC 65M85 (Fictitious domain methods for initial value and initial-boundary value problems involving PDEs), 65N85. arXiv math.NA. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#11013. MSC 65M85 (Fictitious domain methods for initial value and initial-boundary value problems involving PDEs), 65N85. arXiv math.NA. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A fictitious domain method embeds a geometrically complex physical domain Ω inside a simple regular box B ⊃ Ω, extends the PDE to B, and enforces the boundary condition on ∂Ω weakly via a distributed Lagrange multiplier or penalty.
 
@@ -5292,7 +5292,7 @@
 
 **Remember:** Depositing particle charges to a grid for O(N) field solves breaks the O(N<sub>p</sub>²) pairwise kinetic bottleneck.
 
-*Makes the theorem clean to state or prove.* Rank \#6750. MSC 65M75 (Probabilistic methods, particle methods, etc. for initial value and initial-boundary value problems involving PDEs), 82D10. arXiv physics.comp-ph, math.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#8412. MSC 65M75 (Probabilistic methods, particle methods, etc. for initial value and initial-boundary value problems involving PDEs), 82D10. arXiv physics.comp-ph, math.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The particle-in-cell (PIC) method solves Vlasov–Maxwell or Vlasov–Poisson PDEs by advancing Lagrangian macro-particles in continuous phase space while depositing charge/current onto an Eulerian mesh to solve field equations and interpolating forces back.
 
@@ -5310,7 +5310,7 @@
 
 **Remember:** Convolving fields with a compact kernel W<sub>h</sub> over moving Lagrangian particles moves derivatives onto W<sub>h</sub> cleanly.
 
-*Makes the theorem clean to state or prove.* Rank \#7522. MSC 65M75 (Probabilistic methods, particle methods, etc. for initial value and initial-boundary value problems involving PDEs), 76M28. arXiv physics.comp-ph, math.NA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#7225. MSC 65M75 (Probabilistic methods, particle methods, etc. for initial value and initial-boundary value problems involving PDEs), 76M28. arXiv physics.comp-ph, math.NA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Smoothed-particle hydrodynamics (SPH) represents a fluid by moving Lagrangian particles carrying mass m<sub>j</sub> and approximates field values and gradients by sums weighted by a compact smoothing kernel W<sub>h</sub>(x<sub>i</sub> − x<sub>j</sub>) and its exact gradient ∇W<sub>h</sub>.
 
@@ -5328,7 +5328,7 @@
 
 **Remember:** Iterating U<sub>j+1</sub><sup>k</sup> = G(U<sub>j</sub><sup>k</sup>) + F(U<sub>j</sub><sup>k−1</sup>) − G(U<sub>j</sub><sup>k−1</sup>) computes expensive fine slices F in parallel across time.
 
-*True by definition.* Rank \#7553. MSC 65M22 (Numerical solution of discretized equations for initial value and initial-boundary value problems involving PDEs), 65Y05, 37M05. arXiv math.NA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#11371. MSC 65M22 (Numerical solution of discretized equations for initial value and initial-boundary value problems involving PDEs), 65Y05, 37M05. arXiv math.NA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Parareal partitions \[0, T\] into N time slices, pairs a cheap sequential coarse propagator G with an accurate fine propagator F, and iterates U<sub>j+1</sub><sup>k</sup> = G(U<sub>j</sub><sup>k</sup>) + F(U<sub>j</sub><sup>k−1</sup>) − G(U<sub>j</sub><sup>k−1</sup>) with all fine slices F(U<sub>j</sub><sup>k−1</sup>) evaluated in parallel.
 
@@ -5346,7 +5346,7 @@
 
 **Remember:** Evaluating surface integrals at retarded time t − \|x − y\|/c solves unbounded wave problems on the boundary alone.
 
-*Makes the theorem clean to state or prove.* Rank \#8255. MSC 65M38 (Boundary element methods for initial value and initial-boundary value problems involving PDEs), 35L05. arXiv math.NA, math.AP. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#6482. MSC 65M38 (Boundary element methods for initial value and initial-boundary value problems involving PDEs), 35L05. arXiv math.NA, math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A retarded potential expresses the solution of the 3D wave equation at (x, t) as a boundary integral of surface densities evaluated at the causally delayed time t<sub>r</sub> = t − \|x − y\|/c.
 
@@ -5364,7 +5364,7 @@
 
 **Remember:** Galerkin orthogonality a(u − u<sub>h</sub>, v) = 0 plus coercivity bounds ‖u − u<sub>h</sub>‖ ≤ (γ/α) inf<sub>w∈V<sub>h</sub></sub> ‖u − w‖ in two lines.
 
-*True by definition.* Rank \#202. MSC 65N30 (Finite element, Rayleigh-Ritz and Galerkin methods for boundary value problems involving PDEs), 35A15, 74S05. arXiv math.NA, math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#1660. MSC 65N30 (Finite element, Rayleigh-Ritz and Galerkin methods for boundary value problems involving PDEs), 35A15, 74S05. arXiv math.NA, math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Let a be a bilinear form on a real Hilbert space that is coercive, a(v,v) ≥ α‖v‖², and bounded, \|a(v,w)\| ≤ γ‖v‖‖w‖, with α, γ &gt; 0. The Galerkin approximation uₕ in a finite-dimensional subspace Vₕ satisfies a(uₕ,v) = a(u,v) for every v in Vₕ, so a(u − uₕ, v) = 0 there.
 
@@ -5382,7 +5382,7 @@
 
 **Remember:** Damping high-frequency error by relaxation and resolving smooth error on a coarser grid yields O(N) PDE solves.
 
-*Makes the theorem clean to state or prove.* Rank \#428. MSC 65N55 (Multigrid methods; domain decomposition for boundary value problems involving PDEs), 65M55. arXiv math.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#2038. MSC 65N55 (Multigrid methods; domain decomposition for boundary value problems involving PDEs), 65M55. arXiv math.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A multigrid V-cycle combines a few steps of local relaxation (smoothing) on a fine grid with restriction of the residual to a coarser grid, recursive coarse-grid correction, and prolongation back to the fine grid.
 
@@ -5401,7 +5401,7 @@
 
 **Remember:** Quotienting Sobolev spaces by degree-(m−1) polynomials turns polynomial exactness into O(h<sup>m</sup>) FEM bounds.
 
-*Makes the theorem clean to state or prove.* Rank \#1372. MSC 65N15 (Error bounds for boundary value problems involving PDEs), 65N30, 46E35. arXiv math.NA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#5378. MSC 65N15 (Error bounds for boundary value problems involving PDEs), 65N30, 46E35. arXiv math.NA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Bramble–Hilbert lemma considers a bounded linear functional or operator on W<sup>m,p</sup>(Ω) over a Lipschitz domain Ω that vanishes on all polynomials of degree at most m − 1, bounding its action purely by the highest-order Sobolev seminorm \|u\|<sub>m,p</sub>.
 
@@ -5419,7 +5419,7 @@
 
 **Remember:** One backward adjoint PDE eliminates state sensitivities, giving exact gradients independent of parameter count.
 
-*True by definition.* Rank \#1386. MSC 65N21 (Numerical methods for inverse problems for boundary value problems involving PDEs), 49M41, 65L09. arXiv math.NA, math.OC. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#6334. MSC 65N21 (Numerical methods for inverse problems for boundary value problems involving PDEs), 49M41, 65L09. arXiv math.NA, math.OC. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Given an objective J(u(p), p) constrained by a PDE F(u, p) = 0, the adjoint state λ is defined as the solution to the linear dual PDE (∂F/∂u)\* λ = −(∂J/∂u)\*, allowing the reduced gradient dJ/dp to be evaluated as ∂J/∂p + λ\* (∂F/∂p).
 
@@ -5437,7 +5437,7 @@
 
 **Remember:** Continuous inf-sup bounds plus test nondegeneracy invert nonsymmetric weak bilinear forms uniquely.
 
-*Rules out counterexamples.* Rank \#1996. MSC 65N12 (Stability and convergence of numerical methods for boundary value problems involving PDEs), 65N30, 35J25. arXiv math.NA, math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#6275. MSC 65N12 (Stability and convergence of numerical methods for boundary value problems involving PDEs), 65N30, 35J25. arXiv math.NA, math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The Babuška–Lax–Milgram hypotheses require a continuous bilinear form B on Hilbert spaces U × V to satisfy an inf-sup lower bound inf<sub>u≠0</sub> sup<sub>v≠0</sub> \|B(u, v)\|/(‖u‖‖v‖) ≥ c &gt; 0 and nondegeneracy: for every nonzero v ∈ V there exists u ∈ U with B(u, v) ≠ 0.
 
@@ -5455,7 +5455,7 @@
 
 **Remember:** Eliminating subgraphs before their √N-size separator cuts 2D Cholesky fill to O(N log N) and flops to O(N<sup>3/2</sup>).
 
-*True by definition.* Rank \#2614. MSC 65N22 (Numerical solution of discretized equations for boundary value problems involving PDEs), 65F50, 05C85. arXiv math.NA, cs.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#8169. MSC 65N22 (Numerical solution of discretized equations for boundary value problems involving PDEs), 65F50, 05C85. arXiv math.NA, cs.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Nested dissection orders the unknowns of a sparse symmetric positive-definite PDE matrix by recursively finding small vertex separators of its adjacency graph, eliminating the decoupled subgraphs first and numbering separator vertices last.
 
@@ -5473,7 +5473,7 @@
 
 **Remember:** Representing a moving interface as {φ = 0} on a fixed grid turns merges, splits, and curvature into a smooth PDE.
 
-*Makes the theorem clean to state or prove.* Rank \#2632. MSC 65N21 (Numerical methods for inverse problems for boundary value problems involving PDEs), 65M06, 53E10. arXiv math.NA, math.AP. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#6325. MSC 65N21 (Numerical methods for inverse problems for boundary value problems involving PDEs), 65M06, 53E10. arXiv math.NA, math.AP. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The level-set method represents a moving codimension-1 interface Γ(t) implicitly as the zero contour {x : φ(x, t) = 0} of a higher-dimensional scalar function φ on a fixed Cartesian grid, evolving φ by the Hamilton–Jacobi equation φ<sub>t</sub> + v<sub>n</sub> \|∇φ\| = 0.
 
@@ -5491,7 +5491,7 @@
 
 **Remember:** Adding flux or pressure as an independent field yields direct flux accuracy and prevents incompressible locking.
 
-*Makes the theorem clean to state or prove.* Rank \#3550. MSC 65N30 (Finite element, Rayleigh-Ritz and Galerkin methods for boundary value problems involving PDEs), 65N12. arXiv math.NA. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#10859. MSC 65N30 (Finite element, Rayleigh-Ritz and Galerkin methods for boundary value problems involving PDEs), 65N12. arXiv math.NA. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A mixed finite element method rewrites a higher-order or constrained PDE as a first-order saddle-point system introducing an auxiliary physical field (such as flux σ = −k∇u or pressure p) and approximates both fields simultaneously in paired finite element spaces.
 
@@ -5509,7 +5509,7 @@
 
 **Remember:** Differentiating in mode space and multiplying nonlinearities on grid nodes avoids O(N²) convolutions.
 
-*Makes the theorem clean to state or prove.* Rank \#4774. MSC 65N35 (Spectral, collocation and related methods for boundary value problems involving PDEs), 65T50. arXiv math.NA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#11864. MSC 65N35 (Spectral, collocation and related methods for boundary value problems involving PDEs), 65T50. arXiv math.NA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A pseudospectral (collocation) method maintains a dual representation of fields by both spectral coefficients and values at quadrature nodes, switching via FFT to apply derivatives diagonally in frequency space and nonlinear products pointwise in physical space.
 
@@ -5527,7 +5527,7 @@
 
 **Remember:** Alternating Dirichlet solves on overlapping subdomains projects error orthogonally with overlap-governed decay.
 
-*True by definition.* Rank \#4804. MSC 65N55 (Multigrid methods; domain decomposition for boundary value problems involving PDEs), 65F10. arXiv math.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#8963. MSC 65N55 (Multigrid methods; domain decomposition for boundary value problems involving PDEs), 65F10. arXiv math.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Schwarz alternating method decomposes a domain Ω into overlapping subdomains Ω<sub>1</sub> ∪ Ω<sub>2</sub> and iteratively solves the boundary value problem on each subdomain using the latest boundary values from the other subdomain.
 
@@ -5545,7 +5545,7 @@
 
 **Remember:** Adjoint discrete delta kernels spread forces and interpolate velocities while conserving interface energy exactly.
 
-*Makes the theorem clean to state or prove.* Rank \#4826. MSC 65N85 (Fictitious domain methods for boundary value problems involving PDEs), 76M20. arXiv math.NA, physics.flu-dyn. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#9188. MSC 65N85 (Fictitious domain methods for boundary value problems involving PDEs), 76M20. arXiv math.NA, physics.flu-dyn. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Peskin's immersed boundary method represents an elastic structure as moving Lagrangian markers coupled to a fixed Eulerian Cartesian fluid grid via a discrete regularized Dirac delta kernel δ<sub>h</sub> that spreads forces to the grid and interpolates velocities back to markers.
 
@@ -5563,7 +5563,7 @@
 
 **Remember:** Causal upwind updates read only smaller arrival times, letting a Dijkstra heap solve Eikonal in O(N log N).
 
-*True by definition.* Rank \#5742. MSC 65N06 (Finite difference methods for boundary value problems involving PDEs), 65Y20. arXiv math.NA, cs.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#10465. MSC 65N06 (Finite difference methods for boundary value problems involving PDEs), 65Y20. arXiv math.NA, cs.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The fast marching method discretizes the Eikonal equation \|∇u(x)\| = 1/f(x) using causal upwind differences that depend solely on neighboring nodes with smaller values of u, and marches outward from the boundary by repeatedly accepting the smallest narrow-band candidate.
 
@@ -5581,7 +5581,7 @@
 
 **Remember:** Condensing non-overlapping subdomain interiors yields an SPD interface Schur system with O(H⁻¹ h⁻¹) conditioning.
 
-*True by definition.* Rank \#5764. MSC 65N55 (Multigrid methods; domain decomposition for boundary value problems involving PDEs), 65N22. arXiv math.NA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#11676. MSC 65N55 (Multigrid methods; domain decomposition for boundary value problems involving PDEs), 65N22. arXiv math.NA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Iterative substructuring (the Schur complement method) partitions a mesh into non-overlapping subdomains, eliminates all interior unknowns independently in parallel via local Dirichlet solves, and solves the resulting symmetric positive-definite Schur complement equation exclusively on the subdomain interfaces.
 
@@ -5599,7 +5599,7 @@
 
 **Remember:** Splitting 1/r into short erfc(αr)/r real sums and smooth Fourier sums makes periodic lattice sums exponential.
 
-*Makes the theorem clean to state or prove.* Rank \#5788. MSC 65N80 (Fundamental solutions, Green's function methods, etc. for boundary value problems involving PDEs), 65T50, 82M37. arXiv math.NA, physics.chem-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#8428. MSC 65N80 (Fundamental solutions, Green's function methods, etc. for boundary value problems involving PDEs), 65T50, 82M37. arXiv math.NA, physics.chem-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Ewald summation splits a slowly decaying periodic Green's kernel such as 1/r into a rapidly decaying singular short-range piece erfc(αr)/r summed in real space plus a smooth long-range piece erf(αr)/r summed in reciprocal Fourier space via Poisson summation.
 
@@ -5617,7 +5617,7 @@
 
 **Remember:** Normal-continuous vector polynomials P<sub>q</sub><sup>d</sup> + x P<sub>q</sub> satisfy div(RT<sub>q</sub>) = P<sub>q</sub> for exact cellwise conservation.
 
-*True by definition.* Rank \#5808. MSC 65N30 (Finite element, Rayleigh-Ritz and Galerkin methods for boundary value problems involving PDEs), 76S05. arXiv math.NA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#11560. MSC 65N30 (Finite element, Rayleigh-Ritz and Galerkin methods for boundary value problems involving PDEs), 76S05. arXiv math.NA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** On a simplex K, the Raviart–Thomas space RT<sub>q</sub> consists of vector polynomials of the form p(x) + x r(x) with p ∈ (P<sub>q</sub>)<sup>d</sup> and r ∈ P<sub>q</sub>, whose degrees of freedom fix normal components on faces so the global space lies in H(div).
 
@@ -5635,7 +5635,7 @@
 
 **Remember:** Grading h geometrically near corner singularities while raising degree p restores exponential convergence.
 
-*Makes the theorem clean to state or prove.* Rank \#6774. MSC 65N30 (Finite element, Rayleigh-Ritz and Galerkin methods for boundary value problems involving PDEs), 65N50, 65N15. arXiv math.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#11989. MSC 65N30 (Finite element, Rayleigh-Ritz and Galerkin methods for boundary value problems involving PDEs), 65N50, 65N15. arXiv math.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The hp-finite element method simultaneously adapts local element diameters h (h-refinement) and local polynomial degrees p (p-refinement), placing tiny low-order elements geometrically graded toward corner singularities and large high-order elements in smooth regions.
 
@@ -5653,7 +5653,7 @@
 
 **Remember:** Inserting circumcenters of skinny triangles enforces bounded minimum angles and size-optimal FEM meshes.
 
-*Rules out counterexamples.* Rank \#7573. MSC 65N50 (Mesh generation, refinement, and adaptive methods for boundary value problems involving PDEs), 65D18. arXiv math.NA, cs.CG. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#12105. MSC 65N50 (Mesh generation, refinement, and adaptive methods for boundary value problems involving PDEs), 65D18. arXiv math.NA, cs.CG. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Delaunay refinement (such as Chew's and Ruppert's algorithms) starts from a constrained Delaunay triangulation of a domain and iteratively inserts Steiner points at the circumcenters of triangles whose circumradius-to-shortest-edge ratio exceeds a threshold B.
 
@@ -5671,7 +5671,7 @@
 
 **Remember:** Multiplying nodal hat functions by Heaviside and crack-tip modes captures internal jumps on a fixed mesh.
 
-*Makes the theorem clean to state or prove.* Rank \#7600. MSC 65N85 (Fictitious domain methods for boundary value problems involving PDEs), 65N30, 74S05. arXiv math.NA. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#10322. MSC 65N85 (Fictitious domain methods for boundary value problems involving PDEs), 65N30, 74S05. arXiv math.NA. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The extended finite element method (XFEM) augments a standard finite element basis {N<sub>i</sub>} by multiplying nodal partition-of-unity functions near a discontinuity or crack tip by localized enrichment functions such as Heaviside jumps and asymptotic singular fields.
 
@@ -5689,7 +5689,7 @@
 
 **Remember:** Convolving fields with a smooth kernel shifts derivatives onto the kernel, handling free surfaces mesh-free.
 
-*Makes the theorem clean to state or prove.* Rank \#8279. MSC 65N75 (Probabilistic methods, particle methods, etc. for boundary value problems involving PDEs), 76M28. arXiv math.NA, physics.comp-ph. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#8787. MSC 65N75 (Probabilistic methods, particle methods, etc. for boundary value problems involving PDEs), 76M28. arXiv math.NA, physics.comp-ph. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Smoothed-particle hydrodynamics (SPH) discretizes a continuum into moving Lagrangian particles carrying mass and field values, approximating any function and its spatial gradient by summing neighboring particle values weighted by a smooth radial smoothing kernel W<sub>h</sub> and its exact analytic gradient ∇W<sub>h</sub>.
 
@@ -5707,7 +5707,7 @@
 
 **Remember:** Minimizing data misfit plus α times a Sobolev smoothness penalty restores continuous dependence in BVPs.
 
-*Rules out counterexamples.* Rank \#8306. MSC 65N20 (Numerical methods for ill-posed problems for boundary value problems involving PDEs), 65N21. arXiv math.NA, math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#12295. MSC 65N20 (Numerical methods for ill-posed problems for boundary value problems involving PDEs), 65N21. arXiv math.NA, math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Explicit variational regularization replaces an ill-posed boundary value or Cauchy continuation problem with the minimization of a data-misfit functional plus a positive parameter α multiplying a coercive smoothness penalty on the unknown field or boundary flux.
 
@@ -5725,7 +5725,7 @@
 
 **Remember:** Gluing torn Neumann subdomains via multipliers and rigid-mode coarse spaces yields O((1+log(H/h))²) conditioning.
 
-*Makes the theorem clean to state or prove.* Rank \#8329. MSC 65N55 (Multigrid methods; domain decomposition for boundary value problems involving PDEs), 65N30. arXiv math.NA. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#11264. MSC 65N55 (Multigrid methods; domain decomposition for boundary value problems involving PDEs), 65N30. arXiv math.NA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The Finite Element Tearing and Interconnecting (FETI) method decouples non-overlapping subdomains completely, imposes continuity across interfaces via Lagrange multipliers, and solves the dual interface problem using local Neumann solves plus a coarse projection onto subdomain rigid-body nullspaces.
 
@@ -5743,7 +5743,7 @@
 
 **Remember:** Defining discrete forms as simplex integrals makes d the coboundary transpose, enforcing d² = 0 identically.
 
-*True by definition.* Rank \#9155. MSC 65N30 (Finite element, Rayleigh-Ritz and Galerkin methods for boundary value problems involving PDEs), 58A10, 65N06. arXiv math.NA, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#11786. MSC 65N30 (Finite element, Rayleigh-Ritz and Galerkin methods for boundary value problems involving PDEs), 58A10, 65N06. arXiv math.NA, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Discrete exterior calculus (DEC) represents differential k-forms by their integrals over oriented k-simplices (cochains), defines the discrete exterior derivative d as the transpose of the topological boundary matrix ∂, and encodes metric geometry purely inside a diagonal Hodge star linking primal and circumcentric dual meshes.
 
@@ -5761,7 +5761,7 @@
 
 **Remember:** Packaging boundary voltage-to-current pairs into the Dirichlet-to-Neumann map determines interior conductivity.
 
-*Makes the theorem clean to state or prove.* Rank \#9183. MSC 65N21 (Numerical methods for inverse problems for boundary value problems involving PDEs), 35R30. arXiv math.NA, math.AP. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#9311. MSC 65N21 (Numerical methods for inverse problems for boundary value problems involving PDEs), 35R30. arXiv math.NA, math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** In electrical impedance tomography (Calderón's inverse problem), the boundary measurement operator Λ\_γ maps every prescribed boundary voltage f on ∂Ω to the resulting normal current flux γ ∂u/∂ν of the elliptic conductivity equation div(γ ∇u) = 0.
 
@@ -5779,7 +5779,7 @@
 
 **Remember:** Testing against Riesz representers Tu of b(u, ·) attains the continuous supremum, preserving inf-sup stability.
 
-*True by definition. Confidence: medium.* Rank \#9725. MSC 65N30 (Finite element, Rayleigh-Ritz and Galerkin methods for boundary value problems involving PDEs), 65J10, 65N12. arXiv math.NA. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition. Confidence: medium.* Rank \#11642. MSC 65N30 (Finite element, Rayleigh-Ritz and Galerkin methods for boundary value problems involving PDEs), 65J10, 65N12. arXiv math.NA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Let b be a bounded bilinear form on a real trial space U and a real Hilbert test space V. The optimal test function Tu of u is the Riesz representer of b(u,·), so ⟨Tu,v⟩ = b(u,v) for every v in V. A discrete trial space Uₕ is tested against T(Uₕ).
 
@@ -5798,7 +5798,7 @@
 
 **Remember:** Using CAD NURBS directly as Galerkin bases eliminates geometric meshing error and gives C<sup>p−1</sup> smoothness.
 
-*Makes the theorem clean to state or prove.* Rank \#9749. MSC 65N30 (Finite element, Rayleigh-Ritz and Galerkin methods for boundary value problems involving PDEs), 65D07, 74S22. arXiv math.NA, cs.NA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#10312. MSC 65N30 (Finite element, Rayleigh-Ritz and Galerkin methods for boundary value problems involving PDEs), 65D07, 74S22. arXiv math.NA, cs.NA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Isogeometric analysis (IGA) replaces standard C⁰ Lagrange finite element shape functions with the Non-Uniform Rational B-Splines (NURBS) already defining the computer-aided design geometry, applying the isoparametric paradigm directly on spline patches.
 
@@ -5816,7 +5816,7 @@
 
 **Remember:** Extending a PDE onto an enclosing box with boundary multipliers lets fast Cartesian grids solve irregular domains.
 
-*Makes the theorem clean to state or prove.* Rank \#9772. MSC 65N85 (Fictitious domain methods for boundary value problems involving PDEs), 65N30. arXiv math.NA. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#12473. MSC 65N85 (Fictitious domain methods for boundary value problems involving PDEs), 65N30. arXiv math.NA. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The fictitious domain method embeds a complex or moving physical domain Ω inside a simple enclosing box B, discretizes the PDE on a fixed structured Cartesian mesh of B, and enforces boundary conditions on ∂Ω through distributed Lagrange multipliers or penalty terms.
 
@@ -5834,7 +5834,7 @@
 
 **Remember:** Galerkin orthogonality makes nested errors perpendicular, giving ‖u − u<sub>1</sub>‖² = ‖u − u<sub>2</sub>‖² + ‖u<sub>2</sub> − u<sub>1</sub>‖².
 
-*True by definition. Confidence: medium.* Rank \#10351. MSC 65N30 (Finite element, Rayleigh-Ritz and Galerkin methods for boundary value problems involving PDEs), 65N15. arXiv math.NA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition. Confidence: medium.* Rank \#12234. MSC 65N30 (Finite element, Rayleigh-Ritz and Galerkin methods for boundary value problems involving PDEs), 65N15. arXiv math.NA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Let a be a symmetric coercive bilinear form on a real trial space, with energy norm ‖v‖ₐ = √a(v,v). For a finite-dimensional subspace V, the Galerkin projection of u is the element uᵥ in V satisfying a(u−uᵥ,v) = 0 for every v in V.
 
@@ -5850,7 +5850,7 @@
 
 **Remember:** Local elementwise Schur complements eliminate interior bubble modes in parallel without approximation.
 
-*True by definition.* Rank \#10367. MSC 65N22 (Numerical solution of discretized equations for boundary value problems involving PDEs), 65N30, 65F05. arXiv math.NA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#12998. MSC 65N22 (Numerical solution of discretized equations for boundary value problems involving PDEs), 65N30, 65F05. arXiv math.NA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Static condensation (Guyan reduction in static equilibrium) partitions degrees of freedom into element-interior modes and shared interface modes, expressing interior unknowns in terms of boundary unknowns locally via each element's Schur complement.
 
@@ -5868,7 +5868,7 @@
 
 **Remember:** Trial functions solving Lu = 0 locally drop all interior volume integrals, leaving boundary matching alone.
 
-*True by definition.* Rank \#10384. MSC 65N45 (Method of contraction of the boundary for boundary value problems involving PDEs), 65N30. arXiv math.NA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#12124. MSC 65N45 (Method of contraction of the boundary for boundary value problems involving PDEs), 65N30. arXiv math.NA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Trefftz method chooses elementwise trial basis functions (such as harmonic polynomials or plane waves) that satisfy the governing homogeneous linear PDE exactly inside each element, enforcing boundary conditions and inter-element continuity weakly along element edges.
 
@@ -5886,7 +5886,7 @@
 
 **Remember:** Coupling nodal derivatives via a tridiagonal stencil matches Padé Taylor terms on just three grid nodes.
 
-*Makes the theorem clean to state or prove.* Rank \#11310. MSC 65N06 (Finite difference methods for boundary value problems involving PDEs), 65D25. arXiv math.NA. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#12797. MSC 65N06 (Finite difference methods for boundary value problems involving PDEs), 65D25. arXiv math.NA. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A compact (Hermitian) finite difference scheme relates a linear combination of nodal derivatives at adjacent points to a combination of function values on the same narrow stencil, requiring a banded linear solve to evaluate derivatives.
 
@@ -5904,7 +5904,7 @@
 
 **Remember:** Requiring Φ<sub>h</sub>\*(dp ∧ dq) = dp ∧ dq makes numerical orbits follow a nearby modified Hamiltonian with no energy drift.
 
-*True by definition.* Rank \#634. MSC 65P10 (Numerical methods for Hamiltonian systems including symplectic integrators), 65L05, 37M15. arXiv math.NA, math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2068. MSC 65P10 (Numerical methods for Hamiltonian systems including symplectic integrators), 65L05, 37M15. arXiv math.NA, math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A one-step method Φ<sub>h</sub> for Hamilton's equations is a symplectic integrator if every step is a canonical transformation, preserving the symplectic 2-form dp ∧ dq (equivalently (DΦ<sub>h</sub>)ᵀ J DΦ<sub>h</sub> = J).
 
@@ -5922,7 +5922,7 @@
 
 **Remember:** Even if V̇ ≤ 0 vanishes off equilibrium, bounded orbits must converge to the largest invariant subset of {V̇ = 0}.
 
-*Makes the theorem clean to state or prove.* Rank \#2655. MSC 65P40 (Numerical nonlinear stabilities in dynamical systems), 34D20, 93D05. arXiv math.NA, math.DS. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#5154. MSC 65P40 (Numerical nonlinear stabilities in dynamical systems), 34D20, 93D05. arXiv math.NA, math.DS. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** LaSalle's invariance principle relaxes strict Lyapunov decrease to a negative semidefinite condition V̇(x) ≤ 0 (or ΔV ≤ 0) on a compact positively invariant set Ω, focusing on the largest invariant subset M contained in {x ∈ Ω : V̇(x) = 0}.
 
@@ -5940,7 +5940,7 @@
 
 **Remember:** Stationarity of a discrete action sum ∑ L<sub>d</sub>(q<sub>k</sub>, q<sub>k+1</sub>) guarantees exact symplecticity and Noether momentum.
 
-*True by definition.* Rank \#3575. MSC 65P10 (Numerical methods for Hamiltonian systems including symplectic integrators), 37M15, 70H03. arXiv math.NA, math.SG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#8637. MSC 65P10 (Numerical methods for Hamiltonian systems including symplectic integrators), 37M15, 70H03. arXiv math.NA, math.SG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A variational integrator replaces the continuous action integral ∫ L(q, q̇) dt by a discrete Lagrangian sum ∑ L<sub>d</sub>(q<sub>k</sub>, q<sub>k+1</sub>) and defines the time-stepping map by the discrete Euler–Lagrange stationarity equations D<sub>2</sub> L<sub>d</sub>(q<sub>k−1</sub>, q<sub>k</sub>) + D<sub>1</sub> L<sub>d</sub>(q<sub>k</sub>, q<sub>k+1</sub>) = 0.
 
@@ -5958,7 +5958,7 @@
 
 **Remember:** Composing exact kinetic and potential subflows stays symplectic while symmetric weights lift order systematically.
 
-*True by definition.* Rank \#4852. MSC 65P10 (Numerical methods for Hamiltonian systems including symplectic integrators), 37M15. arXiv math.NA, math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6129. MSC 65P10 (Numerical methods for Hamiltonian systems including symplectic integrators), 37M15. arXiv math.NA, math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A splitting symplectic integrator decomposes a separable Hamiltonian H(q, p) = T(p) + V(q) into explicitly integrable drift and kick subflows and advances by composing alternating canonical transformations Φ<sub>h</sub> = ∏ exp(c<sub>i</sub> h L<sub>T</sub>) exp(d<sub>i</sub> h L<sub>V</sub>).
 
@@ -5976,7 +5976,7 @@
 
 **Remember:** Adding lim<sub>z→∞</sub> φ(z) = 0 to A-stability kills persistent ±1 stiff oscillations in a single implicit step.
 
-*Rules out counterexamples.* Rank \#6798. MSC 65P40 (Numerical nonlinear stabilities in dynamical systems), 65L20. arXiv math.NA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#12819. MSC 65P40 (Numerical nonlinear stabilities in dynamical systems), 65L20. arXiv math.NA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A one-step numerical integrator with linear stability function φ(z) is L-stable if it is A-stable (\|φ(z)\| ≤ 1 for all Re z ≤ 0) and additionally satisfies lim<sub>\|z\|→∞</sub> φ(z) = 0.
 
@@ -5994,7 +5994,7 @@
 
 **Remember:** Frame-invariant ridges of the finite-time Cauchy–Green tensor reveal hidden transport barriers in unsteady flows.
 
-*Makes the theorem clean to state or prove.* Rank \#10399. MSC 65P20 (Numerical chaos), 37M25, 76F25. arXiv math.NA, nlin.CD. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#9608. MSC 65P20 (Numerical chaos), 37M25, 76F25. arXiv math.NA, nlin.CD. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Lagrangian coherent structures (LCSs) are locally most repelling, attracting, or shearing material surfaces over a finite time interval \[t<sub>0</sub>, t<sub>1</sub>\], identified numerically as ridges of the finite-time Lyapunov exponent (FTLE) computed from the largest eigenvalue of the right Cauchy–Green strain tensor (DΦ)\* DΦ.
 
@@ -6012,7 +6012,7 @@
 
 **Remember:** Shifting the initial state slightly lets a true orbit shadow every δ-noisy numerical path on hyperbolic sets.
 
-*Makes the theorem clean to state or prove.* Rank \#11616. MSC 65P20 (Numerical chaos), 37D05. arXiv math.DS, math.NA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#12180. MSC 65P20 (Numerical chaos), 37D05. arXiv math.DS, math.NA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A δ-pseudo-orbit of a map f is a sequence (x<sub>n</sub>) satisfying ‖x<sub>n+1</sub> − f(x<sub>n</sub>)‖ ≤ δ at every step, modeling a numerical trajectory with per-step rounding or discretization error δ.
 
@@ -6031,7 +6031,7 @@
 
 **Remember:** Defining φ(x) = 2 ∑ h<sub>k</sub> φ(2x − k) determines B-splines and wavelet scaling functions purely from a finite mask.
 
-*True by definition.* Rank \#8357. MSC 65Q20 (Numerical methods for functional equations), 65T60, 39B22. arXiv math.NA, math.CA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#10405. MSC 65Q20 (Numerical methods for functional equations), 65T60, 39B22. arXiv math.NA, math.CA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A refinable function φ satisfies a two-scale dilation (refinement) equation φ(x) = 2 ∑<sub>k=0</sub><sup>N−1</sup> h<sub>k</sub> φ(2x − k) for a finite sequence of filter weights {h<sub>k</sub>} normalized so ∑ h<sub>k</sub> = 1.
 
@@ -6049,7 +6049,7 @@
 
 **Remember:** Expanding continuous symmetric PSD kernels as ∑ λ<sub>k</sub> φ<sub>k</sub>(x)φ<sub>k</sub>(y) yields uniformly convergent optimal rank-r fits.
 
-*True by definition.* Rank \#950. MSC 65R15 (Numerical methods for eigenvalue problems in integral equations), 45C05, 47B34. arXiv math.NA, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#2659. MSC 65R15 (Numerical methods for eigenvalue problems in integral equations), 45C05, 47B34. arXiv math.NA, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a continuous symmetric positive-definite kernel K(x, y) on a compact domain, Mercer's theorem expands K(x, y) = ∑<sub>k=1</sub><sup>∞</sup> λ<sub>k</sub> φ<sub>k</sub>(x) φ<sub>k</sub>(y) in the orthonormal eigenfunctions φ<sub>k</sub> and nonnegative eigenvalues λ<sub>k</sub> of the integral operator T<sub>K</sub>.
 
@@ -6067,7 +6067,7 @@
 
 **Remember:** Equating 1D projection spectra with central 2D slices reduces Radon inversion to a \|ω\| ramp filter plus sum.
 
-*True by definition.* Rank \#1397. MSC 65R32 (Numerical methods for inverse problems for integral equations), 44A12, 65T50. arXiv math.NA, eess.IV. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#5293. MSC 65R32 (Numerical methods for inverse problems for integral equations), 44A12, 65T50. arXiv math.NA, eess.IV. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The projection-slice (Fourier slice) theorem states that the 1D Fourier transform of a parallel-beam Radon projection P\_θ f equals the 2D Fourier transform f̂ restricted to the central line through the origin at angle θ.
 
@@ -6085,7 +6085,7 @@
 
 **Remember:** As norm limits of finite-rank kernels, compact operators have discrete nonzero eigenvalues computable by matrices.
 
-*True by definition.* Rank \#3595. MSC 65R15 (Numerical methods for eigenvalue problems in integral equations), 47A75, 65J10. arXiv math.NA, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#9678. MSC 65R15 (Numerical methods for eigenvalue problems in integral equations), 47A75, 65J10. arXiv math.NA, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A compact linear operator K on a Hilbert space lies in the operator-norm closure of finite-rank operators (such as degenerate kernels ∑<sub>j=1</sub><sup>m</sup> a<sub>j</sub>(x) b<sub>j</sub>(y)), mapping bounded sets into precompact sets.
 
@@ -6103,7 +6103,7 @@
 
 **Remember:** Integrating up to t puts a 1/n! simplex factor in V<sup>n</sup>, giving spectral radius zero and unique solutions for all λ.
 
-*True by definition.* Rank \#3615. MSC 65R20 (Numerical methods for integral equations), 45D05. arXiv math.NA, math.FA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#2072. MSC 65R20 (Numerical methods for integral equations), 45D05. arXiv math.NA, math.FA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A linear Volterra integral equation of the second kind has the form x(t) = f(t) + λ ∫<sub>a</sub><sup>t</sup> K(t, s) x(s) ds with variable upper limit t, making the integral operator strictly lower-triangular in time.
 
@@ -6121,7 +6121,7 @@
 
 **Remember:** Approximating well-separated smooth kernel blocks at rank k runs dense integral matvecs and LU in O(N k² log² N).
 
-*Makes the theorem clean to state or prove.* Rank \#3643. MSC 65R20 (Numerical methods for integral equations), 65F55, 65N38. arXiv math.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#10134. MSC 65R20 (Numerical methods for integral equations), 65F55, 65N38. arXiv math.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A hierarchical matrix (H-matrix) partitions the index product of a dense integral-equation matrix via a cluster tree into near-field dense blocks and admissible far-field blocks (diam(τ) ≤ η dist(τ, σ)), approximating each admissible block by a low-rank outer product A B<sup>T</sup> of rank k.
 
@@ -6139,7 +6139,7 @@
 
 **Remember:** Weighting Fourier inversion by H\*/(\|H\|² + N/S) minimizes L² error by damping noise where signal-to-noise vanishes.
 
-*True by definition.* Rank \#4880. MSC 65R32 (Numerical methods for inverse problems for integral equations), 65R30, 94A12. arXiv math.NA, eess.SP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#8666. MSC 65R32 (Numerical methods for inverse problems for integral equations), 65R30, 94A12. arXiv math.NA, eess.SP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For an observed blurred and noisy signal y = h ∗ x + n, Wiener deconvolution defines the linear restoration filter in Fourier space as G(ω) = H\*(ω) / (\|H(ω)\|² + S<sub>n</sub>(ω)/S<sub>x</sub>(ω)), where S<sub>n</sub> and S<sub>x</sub> are the noise and signal power spectral densities.
 
@@ -6157,7 +6157,7 @@
 
 **Remember:** Integrating against x<sup>s−1</sup> diagonalizes multiplicative convolutions and reads asymptotic expansions from poles.
 
-*True by definition.* Rank \#5826. MSC 65R10 (Numerical methods for integral transforms), 44A15, 41A60. arXiv math.NA, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#3276. MSC 65R10 (Numerical methods for integral transforms), 44A15, 41A60. arXiv math.NA, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Mellin transform M{f}(s) = ∫<sub>0</sub><sup>∞</sup> x<sup>s−1</sup> f(x) dx integrates f against characters of the multiplicative group (ℝ\_+, ×) with Haar measure dx/x, inverting via a vertical Bromwich-type line integral.
 
@@ -6175,7 +6175,7 @@
 
 **Remember:** Deforming the Bromwich line into Re(s) → −∞ turns oscillating exp(st) into exponentially decaying integrands.
 
-*Makes the theorem clean to state or prove.* Rank \#6815. MSC 65R10 (Numerical methods for integral transforms), 44A10, 65D32. arXiv math.NA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#5157. MSC 65R10 (Numerical methods for integral transforms), 44A10, 65D32. arXiv math.NA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Bromwich inversion formula f(t) = (1/(2πi)) ∫<sub>c−i∞</sub><sup>c+i∞</sup> e<sup>st</sup> F(s) ds recovers f(t) uniquely from its Laplace transform F(s); Talbot and parabolic contour methods deform this vertical line into a Hankel-type contour wrapping into Re(s) → −∞ around all singularities of F.
 
@@ -6193,7 +6193,7 @@
 
 **Remember:** Squaring Abel's weakly singular kernel gives a full integral, so one half-integral plus derivative inverts it.
 
-*True by definition.* Rank \#7615. MSC 65R32 (Numerical methods for inverse problems for integral equations), 45E10, 44A15. arXiv math.NA, physics.data-an. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#8811. MSC 65R32 (Numerical methods for inverse problems for integral equations), 45E10, 44A15. arXiv math.NA, physics.data-an. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Abel transform F(y) = 2 ∫<sub>y</sub><sup>∞</sup> f(r) r / √(r² − y²) dr projects an axially symmetric radial profile f(r) onto parallel line integrals, with exact inverse f(r) = −(1/π) ∫<sub>r</sub><sup>∞</sup> (dF/dy) / √(y² − r²) dy.
 
@@ -6211,7 +6211,7 @@
 
 **Remember:** Setting r = r<sub>0</sub> e<sup>x</sup> and k = k<sub>0</sub> e<sup>y</sup> turns J\_ν(kr) into an additive shift computable in O(N log N) via FFT.
 
-*True by definition.* Rank \#9205. MSC 65R10 (Numerical methods for integral transforms), 65T50, 44A15. arXiv math.NA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#11929. MSC 65R10 (Numerical methods for integral transforms), 65T50, 44A15. arXiv math.NA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The order-ν Hankel (Fourier–Bessel) transform F\_ν(k) = ∫<sub>0</sub><sup>∞</sup> f(r) J\_ν(kr) r dr expands axisymmetric radial functions in Bessel functions; under logarithmic sampling r = r<sub>0</sub> e<sup>x</sup>, k = k<sub>0</sub> e<sup>y</sup>, the product kr becomes a shift in x + y.
 
@@ -6229,7 +6229,7 @@
 
 **Remember:** Smooth Fredholm kernels are compact with σ<sub>k</sub> → 0, so inverting Ku = g amplifies high-frequency noise wildly.
 
-*Rules out counterexamples.* Rank \#9797. MSC 65R30 (Numerical methods for ill-posed problems for integral equations), 65J22. arXiv math.NA, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Rules out counterexamples.* Rank \#4114. MSC 65R30 (Numerical methods for ill-posed problems for integral equations), 65J22. arXiv math.NA, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A Fredholm integral equation of the first kind Ku(x) = ∫ K(x, y)u(y) dy = g(x) with square-integrable kernel K defines a compact operator K on L², admitting a singular system (σ<sub>k</sub>, u<sub>k</sub>, v<sub>k</sub>) with σ<sub>k</sub> → 0.
 
@@ -6247,7 +6247,7 @@
 
 **Remember:** Replacing ∫ K(x, y)u(y)dy by ∑ w<sub>j</sub> K(x, x<sub>j</sub>)u<sub>j</sub> gives an n × n solve plus an automatic continuous interpolant.
 
-*True by definition.* Rank \#11323. MSC 65R20 (Numerical methods for integral equations), 45B05. arXiv math.NA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#12412. MSC 65R20 (Numerical methods for integral equations), 45B05. arXiv math.NA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For a Fredholm integral equation of the second kind u(x) − ∫ K(x, y)u(y) dy = f(x), the Nyström method replaces the integral by an n-point quadrature rule ∑ w<sub>j</sub> K(x, x<sub>j</sub>)u(x<sub>j</sub>) and collocates at x = x<sub>i</sub> to solve for u<sub>i</sub> = u(x<sub>i</sub>).
 
@@ -6266,7 +6266,7 @@
 
 **Remember:** Periodizing f at step h has Fourier modes equal to samples of f̂ at 2πk/h, quantifying aliasing and quadrature.
 
-*True by definition.* Rank \#438. MSC 65T40 (Numerical methods for trigonometric approximation and interpolation), 42A38, 65D32. arXiv math.NA, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#1026. MSC 65T40 (Numerical methods for trigonometric approximation and interpolation), 42A38, 65D32. arXiv math.NA, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Poisson summation formula equates the periodized sum ∑<sub>n∈ℤ</sub> f(x + nh) with the discrete spectral sum (1/h) ∑<sub>k∈ℤ</sub> f̂(2πk/h) e<sup>2πikx/h</sup> for rapidly decaying smooth functions f.
 
@@ -6284,7 +6284,7 @@
 
 **Remember:** Factoring (1 + e<sup>−iω</sup>)<sup>p</sup> into a finite low-pass filter and spectral factoring yields compact smooth wavelets.
 
-*True by definition.* Rank \#969. MSC 65T60 (Numerical methods for wavelets), 42C40. arXiv math.NA, math.CA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#3408. MSC 65T60 (Numerical methods for wavelets), 42C40. arXiv math.NA, math.CA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The Daubechies family db<sub>p</sub> constructs compactly supported orthonormal wavelets supported on \[0, 2p − 1\] by requiring the scaling filter m<sub>0</sub>(ω) to have p zeros at ω = π (giving p vanishing wavelet moments) while solving the minimal-degree orthogonality equation \|m<sub>0</sub>(ω)\|² + \|m<sub>0</sub>(ω + π)\|² = 1.
 
@@ -6302,7 +6302,7 @@
 
 **Remember:** Nested dyadic spaces V<sub>j</sub> ⊂ V<sub>j−1</sub> split V<sub>j−1</sub> = V<sub>j</sub> ⊕ W<sub>j</sub> into an orthogonal wavelet basis and O(N) pyramid.
 
-*True by definition.* Rank \#1416. MSC 65T60 (Numerical methods for wavelets), 42C40, 41A30. arXiv math.NA, math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#3828. MSC 65T60 (Numerical methods for wavelets), 42C40, 41A30. arXiv math.NA, math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A multiresolution analysis (MRA) of L²(ℝ) is a nested chain of closed subspaces … ⊂ V<sub>1</sub> ⊂ V<sub>0</sub> ⊂ V<sub>−1</sub> ⊂ … with dense union, trivial intersection, dyadic scaling f(x) ∈ V<sub>j</sub> ⇔ f(2x) ∈ V<sub>j−1</sub>, and a scaling function φ whose integer shifts form an orthonormal basis of V<sub>0</sub>.
 
@@ -6321,7 +6321,7 @@
 
 **Remember:** Factoring polyphase matrices into triangular shears halves DWT cost and makes inversion a trivial sign flip.
 
-*True by definition.* Rank \#5847. MSC 65T60 (Numerical methods for wavelets), 42C40, 94A08. arXiv math.NA, eess.SP. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#7873. MSC 65T60 (Numerical methods for wavelets), 42C40, 94A08. arXiv math.NA, eess.SP. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Sweldens's lifting scheme applies the Euclidean algorithm to factor any finite-filter wavelet polyphase matrix into a product of elementary upper and lower triangular shear matrices—alternating predict steps (subtracting predicted odd samples) and update steps (preserving moments on even samples).
 
@@ -6339,7 +6339,7 @@
 
 **Remember:** Pairing low-pass H<sub>0</sub> with its sign-flipped mirror H<sub>1</sub> cancels downsampling aliasing for O(N) exact reconstruction.
 
-*True by definition.* Rank \#6850. MSC 65T60 (Numerical methods for wavelets), 94A12. arXiv math.NA, eess.SP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#5634. MSC 65T60 (Numerical methods for wavelets), 94A12. arXiv math.NA, eess.SP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A conjugate quadrature mirror filter (QMF) bank pairs a low-pass analysis filter H<sub>0</sub>(z) with an alternating-sign high-pass mirror filter H<sub>1</sub>(z) obeying the power-complementary identity \|H<sub>0</sub>(e<sup>iω</sup>)\|² + \|H<sub>1</sub>(e<sup>iω</sup>)\|² = 1, downsampling each channel by 2.
 
@@ -6357,7 +6357,7 @@
 
 **Remember:** Writing nk = (n² + k² − (n − k)²)/2 turns any prime-length DFT or spiral Z-contour into a power-of-two convolution.
 
-*True by definition.* Rank \#7642. MSC 65T50 (Numerical methods for discrete and fast Fourier transforms), 65Y20. arXiv math.NA, eess.SP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#9010. MSC 65T50 (Numerical methods for discrete and fast Fourier transforms), 65Y20. arXiv math.NA, eess.SP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The chirp Z-transform (Bluestein's algorithm) evaluates ∑<sub>n=0</sub><sup>N−1</sup> x<sub>n</sub> A<sup>−n</sup> W<sup>nk</sup> along any logarithmic spiral in the Z-plane by substituting nk = (n² + k² − (n − k)²)/2 to rewrite the sum as a linear convolution of chirp-modulated sequences.
 
@@ -6375,7 +6375,7 @@
 
 **Remember:** Any Gabor Riesz basis at critical density has infinite time or frequency spread, forcing oversampled frames.
 
-*Rules out counterexamples.* Rank \#7668. MSC 65T60 (Numerical methods for wavelets), 42C15, 81S30. arXiv math.NA, math.CA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#10556. MSC 65T60 (Numerical methods for wavelets), 42C15, 81S30. arXiv math.NA, math.CA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Gabor system shifts and modulates a single window atom g on a time-frequency lattice {e<sup>2πimbx</sup> g(x − na)}<sub>m,n∈ℤ</sub>; the Balian–Low theorem states that at critical density ab = 1, no Riesz basis (or orthonormal basis) can satisfy both ∫ x²\|g(x)\|² dx &lt; ∞ and ∫ ω²\|ĝ(ω)\|² dω &lt; ∞.
 
@@ -6393,7 +6393,7 @@
 
 **Remember:** Spreading scattered points onto a 2× grid with a smooth window, running FFT, and deconvolving runs in O(N log N).
 
-*Makes the theorem clean to state or prove.* Rank \#8381. MSC 65T50 (Numerical methods for discrete and fast Fourier transforms), 65T40. arXiv math.NA, eess.SP. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#11159. MSC 65T50 (Numerical methods for discrete and fast Fourier transforms), 65T40. arXiv math.NA, eess.SP. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The non-uniform fast Fourier transform (NUFFT) computes ∑<sub>j</sub> c<sub>j</sub> e<sup>−i ω<sub>k</sub> x<sub>j</sub></sup> for arbitrary off-grid points x<sub>j</sub> by convolving point impulses with a compactly supported smooth window (such as Gaussian or Kaiser–Bessel) onto an oversampled uniform grid, applying an ordinary FFT, and dividing out the window's known Fourier transform.
 
@@ -6411,7 +6411,7 @@
 
 **Remember:** Recursively halving matrix and FFT dimensions automatically fits every cache size M without knowing M.
 
-*True by definition.* Rank \#2673. MSC 65Y10 (Numerical algorithms for specific classes of architectures), 65Y20, 68W40. arXiv math.NA, cs.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#5432. MSC 65Y10 (Numerical algorithms for specific classes of architectures), 65Y20, 68W40. arXiv math.NA, cs.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A cache-oblivious algorithm contains no machine-dependent cache-size parameter M or block-size parameter B, instead using recursive divide-and-conquer (such as eight-way recursive matrix multiplication or √N-split FFT) analyzed under the ideal-cache model.
 
@@ -6429,7 +6429,7 @@
 
 **Remember:** Factoring in low precision u<sub>low</sub> and correcting high-precision residuals recovers full accuracy if κ(A) u<sub>low</sub> &lt; 1.
 
-*Makes the theorem clean to state or prove.* Rank \#3663. MSC 65Y15 (Packaged methods for numerical algorithms), 65F05, 65G50. arXiv math.NA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#9329. MSC 65Y15 (Packaged methods for numerical algorithms), 65F05, 65G50. arXiv math.NA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Iterative refinement solves A x = b by computing an initial LU factorization in fast low precision u<sub>low</sub>, repeatedly forming the residual r<sub>k</sub> = b − A x<sub>k</sub> in higher precision u<sub>res</sub>, solving A d<sub>k</sub> = r<sub>k</sub> using the stored factors, and updating x<sub>k+1</sub> = x<sub>k</sub> + d<sub>k</sub>.
 
@@ -6447,7 +6447,7 @@
 
 **Remember:** Inputs sharing n linear measurements N(f) = N(g) are indistinguishable, bounding minimal error by Chebyshev radius.
 
-*True by definition.* Rank \#6875. MSC 65Y20 (Complexity and performance of numerical algorithms), 65D30, 41A46. arXiv math.NA, cs.CC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#10246. MSC 65Y20 (Complexity and performance of numerical algorithms), 65D30, 41A46. arXiv math.NA, cs.CC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In information-based complexity (IBC), an algorithm approximating a continuous solution operator S(f) on a class F using only partial information N(f) = (L<sub>1</sub>(f), …, L<sub>n</sub>(f)) has its best possible worst-case error controlled by the radius of information r(N) = sup<sub>y</sub> rad(S(N⁻¹(y) ∩ F)).
 
@@ -6465,7 +6465,7 @@
 
 **Remember:** Cyclic block skewing aligns A<sub>i,k</sub> and B<sub>k,j</sub> on a √P×√P torus for O(n²/P) memory and local-shift matmul.
 
-*True by definition.* Rank \#9230. MSC 65Y05 (Parallel numerical computation), 65F05. arXiv math.NA, cs.DC. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#10920. MSC 65Y05 (Parallel numerical computation), 65F05. arXiv math.NA, cs.DC. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Cannon's algorithm distributes n×n matrices A and B across a √P × √P toroidal mesh of processors, pre-shifts row i of A left by i steps and column j of B up by j steps, and then performs √P cycles of local block multiply-accumulate interleaved with unit cyclic shifts.
 
@@ -6483,7 +6483,7 @@
 
 **Remember:** Mapping interacting electrons to non-interacting orbitals with the same 3D density ρ(r) defeats the 3N curse.
 
-*Makes the theorem clean to state or prove.* Rank \#642. MSC 65Z05 (Applications to the sciences), 81V55, 65N25. arXiv math.NA, physics.chem-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#3050. MSC 65Z05 (Applications to the sciences), 81V55, 65N25. arXiv math.NA, physics.chem-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Kohn–Sham equations map an N-electron interacting quantum system onto N fictitious non-interacting single-particle orbitals ψ<sub>i</sub>(r) on ℝ³ solving a coupled nonlinear 3D eigenvalue PDE whose effective potential depends solely on the total electron density ρ(r) = ∑ \|ψ<sub>i</sub>(r)\|².
 
@@ -6501,7 +6501,7 @@
 
 **Remember:** Grouping well-separated sources into truncated p-term multipole expansions computes all N-body forces in O(N) work.
 
-*Makes the theorem clean to state or prove.* Rank \#986. MSC 65Z05 (Applications to the sciences), 65Y20, 65R20. arXiv math.NA, cs.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#4806. MSC 65Z05 (Applications to the sciences), 65Y20, 65R20. arXiv math.NA, cs.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The fast multipole method partitions space into a tree of boxes and expands the Green's function 1/\|x − y\| between well-separated boxes into truncated p-term multipole and local series, translating coefficients up and down the tree.
 
@@ -6519,7 +6519,7 @@
 
 **Remember:** Drawing jump times from Exp(∑ a<sub>j</sub>) and channels by a<sub>j</sub> samples continuous-time Chemical Master Equations exactly.
 
-*True by definition.* Rank \#2691. MSC 65Z05 (Applications to the sciences), 65C05, 92C42. arXiv math.NA, q-bio.MN. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#8557. MSC 65Z05 (Applications to the sciences), 65C05, 92C42. arXiv math.NA, q-bio.MN. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Gillespie's stochastic simulation algorithm (SSA) simulates a coupled continuous-time Markov jump process with propensities a<sub>j</sub>(x) by drawing the waiting time τ \~ Exp(a<sub>0</sub>) where a<sub>0</sub> = ∑ a<sub>j</sub>, selecting reaction μ with probability a\_μ/a<sub>0</sub>, and jumping directly to t + τ.
 
@@ -6537,7 +6537,7 @@
 
 **Remember:** Rejecting whenever F(F(x)) ≠ x forces implicit HMC moves to pair reversibly, preserving the exact target law.
 
-*Rules out counterexamples.* Rank \#13335. MSC 65C05 (Monte Carlo methods), 65C40, 65P10. arXiv math.NA, stat.CO. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#13323. MSC 65C05 (Monte Carlo methods), 65C40, 65P10. arXiv math.NA, stat.CO. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In Hamiltonian Monte Carlo, the proposal is F = R∘Φ, where Φ is a deterministic numerical Hamiltonian step and R flips the momentum. The reversibility check rejects the proposal when the solver fails or when F(F(x)) ≠ x for the current state x. Otherwise the step applies the Metropolis rule, which accepts F(x) with a probability set by the ratio of target densities.
 
@@ -6555,7 +6555,7 @@
 
 **Remember:** Bounding each leaf path by h rounded adds caps error at ((1 + u)<sup>h</sup> − 1)∑\|x<sub>j</sub>\|, giving pairwise O(u log n).
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11534. MSC 65G50 (Roundoff error). arXiv math.NA. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12935. MSC 65G50 (Roundoff error). arXiv math.NA. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A summation tree records the order of a floating-point sum, with one input at each leaf and one rounded addition at each internal node. Its height h is the largest number of additions on a path from a leaf to the root.
 
@@ -6573,7 +6573,7 @@
 
 **Remember:** Measuring relative error as rp(x̃, x) = \|ln(x̃/x)\| turns multiplicative error accumulation into the triangle inequality.
 
-*True by definition. Confidence: medium.* Rank \#12431. MSC 65G50 (Roundoff error). arXiv math.NA. Level 4: research. Mechanism: Reparametrize to Linearize.
+*True by definition. Confidence: medium.* Rank \#12986. MSC 65G50 (Roundoff error). arXiv math.NA. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Olver’s relative precision measures the error of an approximation x̃ to x by the logarithm of their ratio. It is rp(x̃,x) = \|ln(x̃/x)\|, for nonzero real numbers x and x̃ of the same sign.
 
@@ -6591,7 +6591,7 @@
 
 **Remember:** Indexing elementary differentials by rooted trees turns composition of ODE steps into summing admissible tree cuts.
 
-*Makes the theorem clean to state or prove.* Rank \#9531. MSC 65L06 (Multistep, Runge-Kutta and extrapolation methods for ordinary differential equations). arXiv math.NA. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#13318. MSC 65L06 (Multistep, Runge-Kutta and extrapolation methods for ordinary differential equations). arXiv math.NA. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A B-series step for y′ = f(y) with step size h adds to y the formal sum of a(t)hⁿF(t)(y)/σ(t) over nonempty unlabelled rooted trees t. Here n counts the vertices of t, σ(t) counts its root-preserving automorphisms, and a(t) is a scalar coefficient. The elementary differential F(t) nests derivatives of f along the tree: F(•) = f and F(\[t₁,…,tₖ\]) = f⁽ᵏ⁾(F(t₁),…,F(tₖ)).
 
@@ -6612,7 +6612,7 @@
 
 **Remember:** Requiring g(x, y)·(y − x) = E(y) − E(x) turns step y − x = τSg(x, y) into E(y) − E(x) = τ gᵀSg ≤ 0 in one line.
 
-*True by definition. Confidence: medium.* Rank \#12585. MSC 65L20 (Stability and convergence of numerical methods for ordinary differential equations), 65M12. arXiv math.NA. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition. Confidence: medium.* Rank \#13283. MSC 65L20 (Stability and convergence of numerical methods for ordinary differential equations), 65M12. arXiv math.NA. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A discrete gradient of an energy function E on ℝⁿ is a map g with g(x,y)·(y−x) = E(y)−E(x) for all x and y. It also satisfies g(x,x) = ∇E(x). A discrete gradient step solves y − x = τS g(x,y) for the next state y, with step size τ and fixed matrix S.
 
@@ -6630,7 +6630,7 @@
 
 **Remember:** Requiring HD = −DᵀH and D1 = 0 mirrors integration by parts discretely, keeping split-form totals constant.
 
-*True by definition.* Rank \#12594. MSC 65M06 (Finite difference methods for initial value and initial-boundary value problems involving PDEs), 65M12. arXiv math.NA. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#13405. MSC 65M06 (Finite difference methods for initial value and initial-boundary value problems involving PDEs), 65M12. arXiv math.NA. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A periodic summation-by-parts derivative is a matrix D with HD = −DᵀH for some positive diagonal matrix H. It also gives zero on the constant grid vector 1, that is, D1 = 0. The first condition says ⟨u,Dv⟩<sub>H</sub> = −⟨Du,v⟩<sub>H</sub>, where ⟨u,v⟩<sub>H</sub> = uᵀHv.
 
@@ -6648,7 +6648,7 @@
 
 **Remember:** Discrete subcomplexes with commuting projections preserve de Rham cohomology and eliminate spurious eigenmodes.
 
-*True by definition.* Rank \#3990. MSC 65N30 (Finite element, Rayleigh-Ritz and Galerkin methods for boundary value problems involving PDEs), 58A12, 65N25. arXiv math.NA, math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#11804. MSC 65N30 (Finite element, Rayleigh-Ritz and Galerkin methods for boundary value problems involving PDEs), 58A12, 65N25. arXiv math.NA, math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Finite element exterior calculus (FEEC) organizes finite element spaces for H¹, H(curl), H(div), and L² as a finite-dimensional subcomplex of the Hilbert de Rham complex equipped with bounded cochain projections commuting with exterior differentiation d.
 
@@ -6666,7 +6666,7 @@
 
 **Remember:** Putting div V<sub>h</sub> inside pressure space Q<sub>h</sub> lets you test ∫ q div v = 0 with q = div v itself, forcing div v = 0.
 
-*True by definition. Confidence: medium.* Rank \#12754. MSC 65N30 (Finite element, Rayleigh-Ritz and Galerkin methods for boundary value problems involving PDEs), 76D07. arXiv math.NA. Level 4: research. Mechanism: Tune the Quantifier Scope.
+*True by definition. Confidence: medium.* Rank \#13224. MSC 65N30 (Finite element, Rayleigh-Ritz and Galerkin methods for boundary value problems involving PDEs), 76D07. arXiv math.NA. Level 4: research. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A compatible pair is a velocity space Vₕ and a pressure space Qₕ such that Qₕ contains div v for every v in Vₕ. Here Vₕ is divergence-conforming, which means that each v in Vₕ has a square-integrable divergence.
 

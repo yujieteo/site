@@ -2,7 +2,7 @@
 
 **Remember:** Rewriting real partials as ∂/∂z<sub>j</sub> and ∂/∂z̄<sub>j</sub> turns the entire Cauchy–Riemann system into ∂f/∂z̄<sub>j</sub> = 0 for every j.
 
-*True by definition.* Rank \#715. MSC 32A10 (Holomorphic functions of several complex variables). arXiv math.CV. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1499. MSC 32A10 (Holomorphic functions of several complex variables). arXiv math.CV. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For z<sub>j</sub> = x<sub>j</sub> + i y<sub>j</sub> on ℂⁿ, the Wirtinger derivatives are ∂/∂z<sub>j</sub> = (1/2)(∂/∂x<sub>j</sub> − i ∂/∂y<sub>j</sub>) and ∂/∂z̄<sub>j</sub> = (1/2)(∂/∂x<sub>j</sub> + i ∂/∂y<sub>j</sub>). They treat z<sub>j</sub> and z̄<sub>j</sub> as formally independent coordinates satisfying the ordinary product and chain rules.
 
@@ -20,7 +20,7 @@
 
 **Remember:** Connectedness forces the clopen set where all Taylor derivatives vanish to cover the entire domain.
 
-*Rules out counterexamples.* Rank \#1518. MSC 32A10 (Holomorphic functions of several complex variables), 32A05. arXiv math.CV. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#3512. MSC 32A10 (Holomorphic functions of several complex variables), 32A05. arXiv math.CV. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A domain in ℂⁿ is a nonempty open connected subset. Two holomorphic functions f, g on a domain agree to infinite order at a point a if every partial derivative ∂<sup>α</sup>(f − g)(a) vanishes.
 
@@ -38,7 +38,7 @@
 
 **Remember:** Local uniform bounds control gradients via Cauchy estimates, making bounded holomorphic families normal.
 
-*Makes the theorem clean to state or prove.* Rank \#809. MSC 32A19 (Normal families of holomorphic functions, mappings of several complex variables, and related topics (taut manifolds etc.)), 32A10. arXiv math.CV. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#2632. MSC 32A19 (Normal families of holomorphic functions, mappings of several complex variables, and related topics (taut manifolds etc.)), 32A10. arXiv math.CV. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A family ℱ of holomorphic functions on a domain Ω ⊂ ℂⁿ is normal if every sequence in ℱ has a subsequence converging uniformly on every compact subset of Ω (or diverging uniformly to ∞).
 
@@ -56,7 +56,7 @@
 
 **Remember:** Completing ℂⁿ to projective space ℙⁿ catches roots at infinity so n transverse hypersurfaces meet in d<sub>1</sub>⋯d<sub>n</sub> points.
 
-*Rules out counterexamples.* Rank \#1100. MSC 32A08 (Polynomials and rational functions of several complex variables), 14N10. arXiv math.AG, math.CV. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#1777. MSC 32A08 (Polynomials and rational functions of several complex variables), 14N10. arXiv math.AG, math.CV. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The homogenization of a degree-d polynomial f(z<sub>1</sub>, …, z<sub>n</sub>) is the degree-d homogeneous polynomial F(z<sub>0</sub>, …, z<sub>n</sub>) = z<sub>0</sub><sup>d</sup> f(z<sub>1</sub>/z<sub>0</sub>, …, z<sub>n</sub>/z<sub>0</sub>), whose zero locus lives in complex projective space ℙⁿ.
 
@@ -74,7 +74,7 @@
 
 **Remember:** Forbidding non-contractible loops lets homotopies deform paths step by step, so analytic continuation never splits branches.
 
-*Rules out counterexamples.* Rank \#4027. MSC 32A12 (Multifunctions of several complex variables), 32D15. arXiv math.CV. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*Rules out counterexamples.* Rank \#6112. MSC 32A12 (Multifunctions of several complex variables), 32D15. arXiv math.CV. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** An analytic continuation of a holomorphic germ along a curve γ is a continuous family of convergent power-series germs along γ agreeing on overlaps. A domain is simply connected if every two paths with the same endpoints are homotopic inside it.
 
@@ -93,7 +93,7 @@
 
 **Remember:** A polydisc is a product of discs, letting 1D Cauchy integrals iterate into multi-variable Taylor series.
 
-*Makes the theorem clean to state or prove.* Rank \#5801. MSC 32A10 (Holomorphic functions of several complex variables), 32A05. arXiv math.CV. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#7485. MSC 32A10 (Holomorphic functions of several complex variables), 32A05. arXiv math.CV. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** An open polydisc in ℂⁿ is a Cartesian product D(z₁, r₁) × ⋯ × D(zₙ, rₙ) of open discs in the complex plane. Its distinguished boundary is the product of the boundary circles.
 
@@ -112,7 +112,7 @@
 
 **Remember:** Being holomorphic in each variable separately already forces joint continuity and holomorphicity on ℂⁿ.
 
-*Makes the theorem clean to state or prove.* Rank \#5816. MSC 32A10 (Holomorphic functions of several complex variables). arXiv math.CV. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove.* Rank \#4124. MSC 32A10 (Holomorphic functions of several complex variables). arXiv math.CV. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A function f on an open set in ℂⁿ is separately holomorphic if holding any n − 1 coordinates fixed leaves a holomorphic function of the remaining single complex variable.
 
@@ -130,7 +130,7 @@
 
 **Remember:** Local uniform limits preserve 1D winding numbers, so zero-free holomorphic sequences cannot create isolated zeros.
 
-*Rules out counterexamples.* Rank \#6560. MSC 32A60 (Zero sets of holomorphic functions of several complex variables), 32A10. arXiv math.CV. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#7536. MSC 32A60 (Zero sets of holomorphic functions of several complex variables), 32A10. arXiv math.CV. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A sequence of holomorphic functions {f<sub>k</sub>} on a connected domain Ω ⊂ ℂⁿ converges compactly (locally uniformly) to f if sup<sub>K</sub> \|f<sub>k</sub> − f\| → 0 on every compact subset K ⊂ Ω.
 
@@ -148,7 +148,7 @@
 
 **Remember:** Defining meromorphic functions as compatible local fractions f/g makes them a field on connected manifolds.
 
-*True by definition.* Rank \#7429. MSC 32A20 (Meromorphic functions of several complex variables), 32H04. arXiv math.CV. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#1162. MSC 32A20 (Meromorphic functions of several complex variables), 32H04. arXiv math.CV. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** A meromorphic function is given near each point by a fraction f/g of holomorphic functions, with g not identically zero on any connected neighborhood. Two fractions agree when f₁g₂ = f₂g₁, and the local fractions must agree on overlaps.
 
@@ -164,7 +164,7 @@
 
 **Remember:** Torus Fourier averages of holomorphic functions are radius-independent and give all Laurent coefficients.
 
-*Makes the theorem clean to state or prove.* Rank \#9861. MSC 32A05 (Power series, series of functions of several complex variables), 32Q02. arXiv math.CV. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#9244. MSC 32A05 (Power series, series of functions of several complex variables), 32Q02. arXiv math.CV. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Let f be holomorphic on a connected domain in (ℂ ∖ {0})ⁿ that is invariant under rotating each coordinate separately, and let α ∈ ℤⁿ. The scaled Fourier coefficient on the torus of radii r is the average over θ of f(r₁exp(iθ₁),…,rₙexp(iθₙ))·exp(−iα·θ), divided by r₁<sup>α₁⋯rₙ^αₙ</sup>.
 
@@ -182,7 +182,7 @@
 
 **Remember:** Replacing a branched multi-valued rule with its graph Γ<sub>f</sub> ⊂ X × Y avoids branch cuts and keeps continuation canonical.
 
-*Makes the theorem clean to state or prove.* Rank \#11082. MSC 32A12 (Multifunctions of several complex variables), 32A10. arXiv math.CV. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#8348. MSC 32A12 (Multifunctions of several complex variables), 32A10. arXiv math.CV. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A multivalued function (or multifunction) f : X → Y is defined by its graph Γ<sub>f</sub> ⊆ X × Y, assigning to each x ∈ X the fiber f(x) = {y ∈ Y : (x, y) ∈ Γ<sub>f</sub>}. In several complex variables, analytic multifunctions have analytic or pseudoconcave graphs.
 
@@ -200,7 +200,7 @@
 
 **Remember:** Factoring a regular germ into a unit times a monic Weierstrass polynomial makes its zero projection finite.
 
-*Makes the theorem clean to state or prove.* Rank \#435. MSC 32B05 (Analytic algebras and generalizations, preparation theorems). arXiv math.CV, math.AG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#2176. MSC 32B05 (Analytic algebras and generalizations, preparation theorems). arXiv math.CV, math.AG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A germ f is regular of order d in w when f(0,…,0,w) has a zero of order d at w = 0. A Weierstrass polynomial of degree d is monic in w, with holomorphic lower coefficients that vanish at the base origin.
 
@@ -216,7 +216,7 @@
 
 **Remember:** Holomorphic transition maps preserve (p,q)-forms and ∂̄ across overlaps, making complex geometry coordinate-free.
 
-*True by definition.* Rank \#586. MSC 32C25 (Analytic subsets and submanifolds), 32Q15. arXiv math.CV, math.DG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#211. MSC 32C25 (Analytic subsets and submanifolds), 32Q15. arXiv math.CV, math.DG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A complex manifold of dimension n is a manifold covered by open charts into ℂⁿ whose transition maps are biholomorphic. A complex submanifold is locally cut out by the vanishing of n − k holomorphic chart coordinates.
 
@@ -234,7 +234,7 @@
 
 **Remember:** Defining T<sub>p</sub> X = (𝔪<sub>p</sub>/𝔪<sub>p</sub>²)\* works identically at singular points and equals the minimal local embedding dimension in ℂ<sup>N</sup>.
 
-*True by definition.* Rank \#2149. MSC 32C15 (Complex spaces), 14B05. arXiv math.AG, math.CV. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#2077. MSC 32C15 (Complex spaces), 14B05. arXiv math.AG, math.CV. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** At a point p of a complex analytic space X with local ring (𝒪<sub>X,p</sub>, 𝔪<sub>p</sub>), the Zariski tangent space is the dual vector space T<sub>p</sub> X = Hom\_ℂ(𝔪<sub>p</sub>/𝔪<sub>p</sub>², ℂ), equivalently the space of ℂ-derivations 𝒪<sub>X,p</sub> → ℂ.
 
@@ -252,7 +252,7 @@
 
 **Remember:** A domain of holomorphy has no common extension patch, so Hartogs's extension immediately forbids compact holes.
 
-*Rules out counterexamples.* Rank \#441. MSC 32D05 (Domains of holomorphy). arXiv math.CV. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#791. MSC 32D05 (Domains of holomorphy). arXiv math.CV. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A domain of holomorphy has no common extension patch. Such a patch is a connected open set U, not inside the domain, with a fixed nonempty open part inside the domain. Every holomorphic function on the domain extends from that part to U.
 
@@ -268,7 +268,7 @@
 
 **Remember:** Requiring local boundedness near an analytic subset A excludes poles, letting Cauchy integrals erase A instantly.
 
-*Rules out counterexamples.* Rank \#2965. MSC 32D20 (Removable singularities in several complex variables), 32A10. arXiv math.CV. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#2673. MSC 32D20 (Removable singularities in several complex variables), 32A10. arXiv math.CV. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let A be a proper closed analytic subset of a domain U ⊂ ℂⁿ. A holomorphic function f on U ∖ A has a removable singularity along A if f extends to a holomorphic function on all of U.
 
@@ -286,7 +286,7 @@
 
 **Remember:** Defining the Fatou set as the largest open domain of normality cleanly isolates chaos onto its complement J(f).
 
-*True by definition.* Rank \#815. MSC 32H50 (Iteration of holomorphic maps, fixed points of holomorphic maps and related problems for several complex variables), 37F10. arXiv math.DS, math.CV. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#417. MSC 32H50 (Iteration of holomorphic maps, fixed points of holomorphic maps and related problems for several complex variables), 37F10. arXiv math.DS, math.CV. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a holomorphic endomorphism f: X → X of a compact complex manifold (such as ℙᵏ), the Fatou set F(f) is the maximal open set on which the family of iterates {fⁿ} is normal, and the Julia set J(f) = X ∖ F(f) is its complement.
 
@@ -304,7 +304,7 @@
 
 **Remember:** Comparing isotropy Lie groups SU(n,1) vs Aut(𝔻)ⁿ proves balls and polydiscs are never biholomorphic for n ≥ 2.
 
-*True by definition.* Rank \#1111. MSC 32H02 (Holomorphic mappings, (holomorphic) embeddings and related questions in several complex variables), 32M05. arXiv math.CV. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3093. MSC 32H02 (Holomorphic mappings, (holomorphic) embeddings and related questions in several complex variables), 32M05. arXiv math.CV. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In ℂⁿ, the open unit ball is Bⁿ = {z : ∑\|z<sub>k</sub>\|² &lt; 1} and the open unit polydisc is 𝔻ⁿ = {z : max<sub>k</sub> \|z<sub>k</sub>\| &lt; 1}. The automorphism group Aut(Ω) is the group of all biholomorphisms Ω → Ω.
 
@@ -322,7 +322,7 @@
 
 **Remember:** In ℂⁿ, injectivity of a holomorphic map already forces nonvanishing Jacobian, making its inverse holomorphic.
 
-*True by definition.* Rank \#2981. MSC 32H02 (Holomorphic mappings, (holomorphic) embeddings and related questions in several complex variables), 32A10, 32M17. arXiv math.CV. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#3017. MSC 32H02 (Holomorphic mappings, (holomorphic) embeddings and related questions in several complex variables), 32A10, 32M17. arXiv math.CV. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A biholomorphism between open sets U, V ⊂ ℂⁿ is a bijective holomorphic map f: U → V whose inverse f⁻¹: V → U is also holomorphic.
 
@@ -340,7 +340,7 @@
 
 **Remember:** Compactifying a domain by cross-cut prime ends makes biholomorphic maps extend continuously to Jordan boundaries.
 
-*Makes the theorem clean to state or prove.* Rank \#4790. MSC 32H40 (Boundary regularity of mappings in several complex variables), 30C35. arXiv math.CV. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#3530. MSC 32H40 (Boundary regularity of mappings in several complex variables), 30C35. arXiv math.CV. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A prime end of a simply connected domain is an equivalence class of nested cross-cuts shrinking to the boundary; for a Jordan domain, prime ends correspond bijectively to topological boundary points.
 
@@ -358,7 +358,7 @@
 
 **Remember:** Placing each subspace W over itself on a Grassmannian builds a universal bundle whose dual 𝒪(1) generates Pic(ℙⁿ).
 
-*True by definition.* Rank \#1657. MSC 32L05 (Holomorphic bundles and generalizations), 14F06. arXiv math.AG, math.CV. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#2340. MSC 32L05 (Holomorphic bundles and generalizations), 14F06. arXiv math.AG, math.CV. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** Over a Grassmannian of k-planes in V, the tautological bundle attaches the subspace W itself as the fiber over the point W. Over ℙⁿ this is the tautological line bundle 𝒪(−1), dual to the hyperplane bundle 𝒪(1).
 
@@ -376,7 +376,7 @@
 
 **Remember:** Demanding f'(a) ≢ 0 mod p lets ultrametric Newton iteration contract strictly, lifting a residual root uniquely to ℤ<sub>p</sub>.
 
-*Rules out counterexamples.* Rank \#451. MSC 32P05 (Non-Archimedean analysis), 11S05, 13J10. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#342. MSC 32P05 (Non-Archimedean analysis), 11S05, 13J10. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Over a complete discrete valuation ring like ℤ<sub>p</sub>, a residual root a₀ of f ∈ ℤ<sub>p</sub>\[x\] modulo p is simple if f'(a₀) is a unit modulo p (more generally, \|f(a₀)\| &lt; \|f'(a₀)\|²).
 
@@ -394,7 +394,7 @@
 
 **Remember:** In a complete non-Archimedean field, the strong triangle inequality makes ∑ a<sub>n</sub> converge iff a<sub>n</sub> → 0.
 
-*True by definition.* Rank \#2169. MSC 32P05 (Non-Archimedean analysis), 11S80, 46S10. arXiv math.NT, math.FA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#989. MSC 32P05 (Non-Archimedean analysis), 11S80, 46S10. arXiv math.NT, math.FA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A complete non-Archimedean valued field K carries an absolute value satisfying \|x + y\| ≤ max(\|x\|, \|y\|) and completeness for the induced ultrametric, such as ℚ<sub>p</sub> or ℂ<sub>p</sub>.
 
@@ -412,7 +412,7 @@
 
 **Remember:** Quotienting ℂ<sup>n+1</sup>\\{0} by ℂ\* builds compact Kähler ℂℙⁿ with Fubini–Study form, hosting every projective manifold.
 
-*True by definition.* Rank \#823. MSC 32Q40 (Embedding theorems for complex manifolds), 32Q10, 14N05. arXiv math.CV, math.AG. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#516. MSC 32Q40 (Embedding theorems for complex manifolds), 32Q10, 14N05. arXiv math.CV, math.AG. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Complex projective space ℂℙⁿ = (ℂ<sup>n+1</sup>\\{0})/ℂ\* is the compact complex manifold of complex lines through the origin in ℂ<sup>n+1</sup>, carrying the U(n+1)-invariant Fubini–Study Kähler metric of constant holomorphic sectional curvature.
 
@@ -430,7 +430,7 @@
 
 **Remember:** Replacing a center by its projectivized normal directions separates crossing branches by their distinct slopes.
 
-*True by definition.* Rank \#458. MSC 32S45 (Modifications; resolution of singularities (complex-analytic aspects)), 14E15, 58K45. arXiv math.AG, math.CV. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#158. MSC 32S45 (Modifications; resolution of singularities (complex-analytic aspects)), 14E15, 58K45. arXiv math.AG, math.CV. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The blowup of a complex manifold X along a smooth center Z replaces Z by the projectivized normal bundle ℙ(N<sub>Z/X</sub>), keeping X\\Z unchanged while remembering every direction of approach to Z.
 
@@ -448,7 +448,7 @@
 
 **Remember:** Using −log d(z, ∂Ω) gives an explicit psh exhaustion certifying pseudoconvexity without boundary smoothness.
 
-*True by definition.* Rank \#2186. MSC 32T05 (Domains of holomorphy), 32T35. arXiv math.CV. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#4772. MSC 32T05 (Domains of holomorphy), 32T35. arXiv math.CV. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For an open domain Ω ⊂ ℂⁿ, let d(z) denote the Euclidean distance from z to the boundary ∂Ω. The boundary log-distance function is −log d(z), which tends to +∞ as z approaches ∂Ω.
 
@@ -467,7 +467,7 @@
 
 **Remember:** Restricting the complex Hessian of a defining function to complex tangents makes its sign defining-function free.
 
-*True by definition. Confidence: medium.* Rank \#3007. MSC 32T05 (Domains of holomorphy). arXiv math.CV. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
+*True by definition. Confidence: medium.* Rank \#4183. MSC 32T05 (Domains of holomorphy). arXiv math.CV. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A defining function ρ of a smooth boundary vanishes on the boundary with nonzero gradient and is negative inside. A complex tangent vector w at a boundary point is one with ∑ (∂ρ/∂zⱼ) wⱼ = 0. The Levi form of ρ is its complex Hessian ∑ (∂²ρ/∂zⱼ∂z̄ₖ) wⱼ w̄ₖ restricted to complex tangent vectors.
 
@@ -483,7 +483,7 @@
 
 **Remember:** Writing a Hartogs fiber radius as exp(−u(z)) makes pseudoconvexity equivalent to u being plurisubharmonic.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13163. MSC 32T05 (Domains of holomorphy), 32T35. arXiv math.CV. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9889. MSC 32T05 (Domains of holomorphy), 32T35. arXiv math.CV. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A complete Hartogs domain over a base domain consists of the pairs (z,w) with z in the base and \|w\| &lt; exp(−u(z)). Here u is a continuous real function on the base, the negative logarithm of the fiber radius.
 
@@ -503,7 +503,7 @@
 
 **Remember:** Testing subharmonicity along every holomorphic disc makes plurisubharmonicity survive all holomorphic pullbacks.
 
-*True by definition.* Rank \#305. MSC 32U05 (Plurisubharmonic functions and generalizations), 31C10. arXiv math.CV. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#2205. MSC 32U05 (Plurisubharmonic functions and generalizations), 31C10. arXiv math.CV. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A function u from a complex domain to ℝ ∪ {−∞} is plurisubharmonic if it is upper semicontinuous and passes every disk test. A test disk is a holomorphic map φ from the unit disk into the domain. The test asks that u ∘ φ at the center of each closed subdisk is at most its average on the boundary of the subdisk.
 
@@ -519,7 +519,7 @@
 
 **Remember:** Testing positive semidefiniteness of (∂²f/∂z<sub>i</sub>∂z̄<sub>j</sub>) turns C² plurisubharmonicity into a pointwise matrix test.
 
-*True by definition.* Rank \#2208. MSC 32U05 (Plurisubharmonic functions and generalizations), 31C10. arXiv math.CV. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#4677. MSC 32U05 (Plurisubharmonic functions and generalizations), 31C10. arXiv math.CV. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a C² real-valued function f on an open set in ℂⁿ, its Levi matrix (complex Hessian) has entries λ<sub>ij</sub> = ∂²f/(∂z<sub>i</sub> ∂z̄<sub>j</sub>), equivalently encoded by the real (1,1)-form i∂∂̄f.
 
@@ -538,7 +538,7 @@
 
 **Remember:** Requiring harmonicity on every complex line makes pluriharmonicity biholomorphically invariant and locally Re(f).
 
-*True by definition.* Rank \#4815. MSC 32U05 (Plurisubharmonic functions and generalizations), 31C10, 32A17. arXiv math.CV. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6324. MSC 32U05 (Plurisubharmonic functions and generalizations), 31C10, 32A17. arXiv math.CV. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A function u on an open set G ⊂ ℂⁿ is pluriharmonic if its restriction to every complex line {a + bζ : ζ ∈ ℂ} ∩ G is harmonic (equivalently, u and −u are both plurisubharmonic, or ∂∂̄u = 0).
 
@@ -557,7 +557,7 @@
 
 **Remember:** Upper semicontinuity and disc submeans close psh functions under sums, maxima, convex maps, and decreasing limits.
 
-*True by definition.* Rank \#6581. MSC 32U05 (Plurisubharmonic functions and generalizations), 32U15. arXiv math.CV. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#10276. MSC 32U05 (Plurisubharmonic functions and generalizations), 32U15. arXiv math.CV. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A function f : G → ℝ ∪ {−∞} on G ⊂ ℂⁿ is plurisubharmonic if it is upper semicontinuous and subharmonic on every complex line slice.
 
@@ -576,7 +576,7 @@
 
 **Remember:** Defining the Bergman kernel as L² evaluation turns biholomorphism transformation into uniqueness of Riesz vectors.
 
-*True by definition.* Rank \#1231. MSC 32A25 (Integral representations; canonical kernels (Szeg?, Bergman, etc.)). arXiv math.CV. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#5093. MSC 32A25 (Integral representations; canonical kernels (Szeg?, Bergman, etc.)). arXiv math.CV. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The Bergman kernel K(·,w) of a domain in ℂⁿ is the square-integrable holomorphic function whose inner product with each such function f gives f(w).
 
@@ -592,7 +592,7 @@
 
 **Remember:** Adding target proximity m(r,a) to integrated zero count N(r,a) cancels the target a, giving Nevanlinna's First Main Theorem.
 
-*True by definition.* Rank \#1814. MSC 32A22 (Nevanlinna theory; growth estimates; other inequalities of several complex variables), 32H30. arXiv math.CV. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#6586. MSC 32A22 (Nevanlinna theory; growth estimates; other inequalities of several complex variables), 32H30. arXiv math.CV. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a meromorphic map or function f, the proximity function m(r, a) averages log⁺(1/\|f − a\|) on the radius-r sphere, the counting function N(r, a) integrates the a-point multiplicity count up to r, and the Nevanlinna characteristic is T(r, f) = m(r, ∞) + N(r, ∞).
 
@@ -610,7 +610,7 @@
 
 **Remember:** Riesz representation on the boundary Hardy space H²(∂Ω) turns interior evaluation into integration against the Szegő kernel.
 
-*True by definition.* Rank \#2393. MSC 32A25 (Integral representations; canonical kernels (Szeg?, Bergman, etc.)), 32A35, 30C40. arXiv math.CV, math.NA. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#6400. MSC 32A25 (Integral representations; canonical kernels (Szeg?, Bergman, etc.)), 32A35, 30C40. arXiv math.CV, math.NA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** On a bounded C² domain Ω ⊂ ℂⁿ, the Hardy space H²(∂Ω) is the L²(∂Ω)-closure of boundary values of functions in A(Ω). Its Szegő kernel S(z, ζ) is the unique conjugate-boundary kernel representing interior evaluation f(z) = ∫<sub>∂Ω</sub> f(ζ) S(z, ζ) dσ(ζ).
 
@@ -628,7 +628,7 @@
 
 **Remember:** Bounding ∫\|f(rζ)\|ᵖ dσ uniformly as r → 1 guarantees admissible boundary limits almost everywhere and Poisson recovery.
 
-*Makes the theorem clean to state or prove.* Rank \#2410. MSC 32A35 (H<sup>p-spaces</sup>, Nevanlinna spaces of functions in several complex variables), 32A40. arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#1622. MSC 32A35 (H<sup>p-spaces</sup>, Nevanlinna spaces of functions in several complex variables), 32A40. arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For 0 &lt; p &lt; ∞, the Hardy space Hᵖ(B<sub>n</sub>) consists of holomorphic functions f on the unit ball (or polydisc) whose Lᵖ norms over concentric spheres r ∂B<sub>n</sub> remain uniformly bounded as r → 1⁻.
 
@@ -646,7 +646,7 @@
 
 **Remember:** Identifying the Siegel domain boundary with the Heisenberg group turns Szegő and Kohn operators into group convolutions.
 
-*Makes the theorem clean to state or prove.* Rank \#3197. MSC 32A50 (Harmonic analysis of several complex variables), 32V05. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#2387. MSC 32A50 (Harmonic analysis of several complex variables), 32V05. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The (2n − 1)-dimensional Heisenberg group ℍ<sup>n−1</sup> is ℂ<sup>n−1</sup> × ℝ with non-commutative group law (z, t)·(w, s) = (z + w, t + s + 2 Im(z·w̄)), acting simply transitively on the boundary ∂𝒰<sub>n</sub> = {Im z<sub>n</sub> = \|z′\|²} of the Siegel upper half-space.
 
@@ -664,7 +664,7 @@
 
 **Remember:** Normalizing a generating form by η(w)(w−z) = 1 lets linear homotopy to Bochner–Martinelli preserve holomorphic reproduction.
 
-*Makes the theorem clean to state or prove.* Rank \#4200. MSC 32A26 (Integral representations, constructed kernels (e.g., Cauchy, Fantappiè-type kernels)), 32A25. arXiv math.CV. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#8981. MSC 32A26 (Integral representations, constructed kernels (e.g., Cauchy, Fantappiè-type kernels)), 32A25. arXiv math.CV. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A generating form for an interior point z is a smooth field of complex-linear functionals η(w) near the boundary, normalized by η(w)(w − z) = 1. Its Cauchy–Fantappiè kernel is η ∧ (∂̄<sub>w</sub> η)ⁿ⁻¹ / (2πi)ⁿ.
 
@@ -682,7 +682,7 @@
 
 **Remember:** Bounding μ over every boundary tent T(B) by C σ(B) makes the embedding Hᵖ(Ω) ↪︎ Lᵖ(Ω, dμ) bounded by one geometric check.
 
-*True by definition.* Rank \#4215. MSC 32A37 (Other spaces of holomorphic functions of several complex variables (e.g., bounded mean oscillation (BMOA), vanishing mean oscillation (VMOA))), 32A35. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#6556. MSC 32A37 (Other spaces of holomorphic functions of several complex variables (e.g., bounded mean oscillation (BMOA), vanishing mean oscillation (VMOA))), 32A35. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A positive Borel measure μ on the unit ball B<sub>n</sub> (or a smooth domain Ω) is a Carleson measure if μ(T(B)) ≤ C σ(B) for every boundary Korányi ball B and its associated interior tent T(B), where σ is boundary surface measure.
 
@@ -701,7 +701,7 @@
 
 **Remember:** The reproducing kernel turns point evaluation into an inner product, so K(w,w) is the sharp unit-ball sup of \|f(w)\|².
 
-*True by definition.* Rank \#5022. MSC 32A25 (Integral representations; canonical kernels (Szeg?, Bergman, etc.)), 32A36. arXiv math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#11202. MSC 32A25 (Integral representations; canonical kernels (Szeg?, Bergman, etc.)), 32A36. arXiv math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Bergman space of a domain in ℂⁿ holds the holomorphic functions with finite squared integral. Its kernel vector k at w is the element with ⟨f, k⟩ = f(w) for every f, and the kernel value K(w,w) is k(w).
 
@@ -717,7 +717,7 @@
 
 **Remember:** Factoring a simple-pole form as (df/f) ∧ η + β makes η\|<sub>X</sub> independent of choices, defining the Poincaré residue on X = {f=0}.
 
-*True by definition.* Rank \#5042. MSC 32A27 (Residues for several complex variables), 32C30. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#11146. MSC 32A27 (Residues for several complex variables), 32C30. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Let X ⊂ M be a smooth complex hypersurface locally cut out by f = 0, and let ω be a meromorphic p-form with a simple pole along X. Writing ω = (df/f) ∧ η + β with η, β holomorphic, the Poincaré residue is Res<sub>X</sub>(ω) = η\|<sub>X</sub>.
 
@@ -735,7 +735,7 @@
 
 **Remember:** Compressing multiplication by φ back onto the Hardy or Bergman space turns symbol boundary values into Fredholm spectra.
 
-*True by definition.* Rank \#5061. MSC 32A36 (Bergman spaces of functions in several complex variables), 47B35. arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#5098. MSC 32A36 (Bergman spaces of functions in several complex variables), 47B35. arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Given a bounded measurable symbol φ on a domain Ω (or its boundary), the Toeplitz operator T\_φ on the Bergman or Hardy space sends f to P(φf), where P is the orthogonal projection onto the holomorphic subspace.
 
@@ -753,7 +753,7 @@
 
 **Remember:** Additive Cauchy splitting on a thin strip iterates via Picard contraction to factor F = F′F″ on overlapping polydisc boxes.
 
-*Makes the theorem clean to state or prove.* Rank \#6006. MSC 32A26 (Integral representations, constructed kernels (e.g., Cauchy, Fantappiè-type kernels)), 32A10. arXiv math.CV. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#11009. MSC 32A26 (Integral representations, constructed kernels (e.g., Cauchy, Fantappiè-type kernels)), 32A10. arXiv math.CV. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Cartan pair of boxes K′, K″ in ℂⁿ splits one coordinate rectangle into two overlapping rectangles K′<sub>1</sub>, K″<sub>1</sub> while keeping the remaining simply connected factors identical. A holomorphic matrix factorization expresses an invertible matrix F on K′ ∩ K″ as F = F′F″ with F′, F″ invertible on K′, K″.
 
@@ -771,7 +771,7 @@
 
 **Remember:** Iterating the 1D maximum principle pushes every modulus peak onto the boundary torus, pinning down the Shilov boundary.
 
-*Makes the theorem clean to state or prove.* Rank \#6761. MSC 32A40 (Boundary behavior of holomorphic functions of several complex variables), 32Q02. arXiv math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#8581. MSC 32A40 (Boundary behavior of holomorphic functions of several complex variables), 32Q02. arXiv math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Shilov boundary of the closed unit polydisk is the smallest closed set on which every function holomorphic inside and continuous on the closure attains its maximum modulus.
 
@@ -787,7 +787,7 @@
 
 **Remember:** Forbidding zeros on an open half-plane product lets the Grace–Walsh–Szegő theorem match symmetric values to diagonal ones.
 
-*Rules out counterexamples.* Rank \#6783. MSC 32A08 (Polynomials and rational functions of several complex variables), 32A60. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#9359. MSC 32A08 (Polynomials and rational functions of several complex variables), 32A60. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A multivariate polynomial P(z<sub>1</sub>, …, z<sub>n</sub>) is Hurwitz-stable (or half-plane stable) if it has no zeros whenever all variables lie in a fixed open half-plane or circular region. A polynomial is multi-affine if it has degree at most one in each variable.
 
@@ -805,7 +805,7 @@
 
 **Remember:** Sup-norm closure, constants, and point separation make uniform algebras Banach algebras with Shilov boundaries.
 
-*Makes the theorem clean to state or prove.* Rank \#6803. MSC 32A38 (Algebras of holomorphic functions of several complex variables), 46J10, 30H50. arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#4121. MSC 32A38 (Algebras of holomorphic functions of several complex variables), 46J10, 30H50. arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A uniform algebra A on a compact Hausdorff space X is a uniformly closed subalgebra of C(X) that contains the constants and separates points of X. Examples include P(K) (uniform limits of polynomials) and A(Ω) (holomorphic on Ω, continuous on Ω̄).
 
@@ -824,7 +824,7 @@
 
 **Remember:** Orthogonality of f − Pf to the holomorphic kernel vector K(·,z) immediately turns projection Pf(z) into ⟨f, K(·,z)⟩.
 
-*True by definition. Confidence: medium.* Rank \#7636. MSC 32A36 (Bergman spaces of functions in several complex variables). arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition. Confidence: medium.* Rank \#12472. MSC 32A36 (Bergman spaces of functions in several complex variables). arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The Bergman projection P is the orthogonal projection of L² onto its closed subspace of square-integrable holomorphic functions. The kernel vector K(·,z) is the element of that subspace whose inner product with each holomorphic f in it gives f(z).
 
@@ -840,7 +840,7 @@
 
 **Remember:** Encoding prescribed zeros as local quotients f<sub>i</sub>/f<sub>j</sub> ∈ 𝒪<sup>\*</sup> turns the second Cousin problem into vanishing of H¹(M, 𝒪<sup>\*</sup>).
 
-*Makes the theorem clean to state or prove.* Rank \#7656. MSC 32A20 (Meromorphic functions of several complex variables), 32E10, 32H04. arXiv math.CV. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#10066. MSC 32A20 (Meromorphic functions of several complex variables), 32E10, 32H04. arXiv math.CV. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Second Cousin data on a complex manifold M consist of an open cover {U<sub>i</sub>} and nonzero meromorphic functions f<sub>i</sub> on U<sub>i</sub> such that each ratio g<sub>ij</sub> = f<sub>i</sub>/f<sub>j</sub> is holomorphic and nonvanishing on U<sub>i</sub> ∩ U<sub>j</sub>.
 
@@ -858,7 +858,7 @@
 
 **Remember:** Requiring a harmonic majorant for log⁺\|f\| defines the Nevanlinna class so boundary limits and ratios survive.
 
-*True by definition.* Rank \#8532. MSC 32A35 (H<sup>p-spaces</sup>, Nevanlinna spaces of functions in several complex variables), 32A22, 30H15. arXiv math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#11842. MSC 32A35 (H<sup>p-spaces</sup>, Nevanlinna spaces of functions in several complex variables), 32A22, 30H15. arXiv math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A holomorphic function f on a domain Ω belongs to the Nevanlinna class N(Ω) (functions of bounded type) if the subharmonic function log⁺\|f(z)\| = max(0, log\|f(z)\|) admits a harmonic (or pluriharmonic) majorant on Ω.
 
@@ -876,7 +876,7 @@
 
 **Remember:** Uniform L² bounds on slices x + iℝⁿ identify tube Hardy spaces with Laplace transforms supported on the dual cone.
 
-*Makes the theorem clean to state or prove.* Rank \#8554. MSC 32A35 (H<sup>p-spaces</sup>, Nevanlinna spaces of functions in several complex variables), 32A15, 32E35. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#9358. MSC 32A35 (H<sup>p-spaces</sup>, Nevanlinna spaces of functions in several complex variables), 32A15, 32E35. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For an open convex cone Γ ⊂ ℝⁿ, the Hardy space H²(T\_Γ) on the tube domain T\_Γ = ℝⁿ + iΓ consists of holomorphic functions F with sup<sub>y ∈ Γ</sub> ∫<sub>ℝⁿ</sub> \|F(x + iy)\|² dx &lt; ∞.
 
@@ -894,7 +894,7 @@
 
 **Remember:** Evaluating a product-domain function one variable at a time makes its Bergman kernel the product of factor kernels.
 
-*True by definition.* Rank \#9224. MSC 32A25 (Integral representations; canonical kernels (Szeg?, Bergman, etc.)), 32A36. arXiv math.CV. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#13037. MSC 32A25 (Integral representations; canonical kernels (Szeg?, Bergman, etc.)), 32A36. arXiv math.CV. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The Bergman kernel K(·,w) of a domain in ℂⁿ is the square-integrable holomorphic function whose inner product with each such f gives f(w).
 
@@ -910,7 +910,7 @@
 
 **Remember:** Weighting derivatives by the inverse hyperbolic metric makes the Bloch norm invariant under all ball automorphisms.
 
-*True by definition.* Rank \#9247. MSC 32A18 (Bloch functions, normal functions of several complex variables), 32A37. arXiv math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8893. MSC 32A18 (Bloch functions, normal functions of several complex variables), 32A37. arXiv math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A holomorphic function f on the unit ball B<sub>n</sub> (or unit disc D) belongs to the Bloch space ℬ if its invariant gradient sup<sub>z</sub> (1 − \|z\|²)\|∇f(z)\| (more precisely, the sup of its invariant Bergman-metric gradient) is finite.
 
@@ -928,7 +928,7 @@
 
 **Remember:** Bounding an entire function by C exp(A\|z\|) makes Cauchy's estimate force n!\|a<sub>n</sub>\| ≤ C(eA)<sup>n</sup>, so its Borel transform converges.
 
-*True by definition.* Rank \#10638. MSC 32A15 (Entire functions of several complex variables), 32A22. arXiv math.CV. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#3135. MSC 32A15 (Entire functions of several complex variables), 32A22. arXiv math.CV. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** An entire function f on ℂⁿ has exponential type at most A if \|f(z)\| ≤ C exp(A\|z\|) for some constant C and all z ∈ ℂⁿ. Its Borel transform divides each homogeneous Taylor term by the corresponding factorial.
 
@@ -947,7 +947,7 @@
 
 **Remember:** Coordinate rotations act by distinct characters, making admissible Laurent monomials an orthogonal Bergman basis.
 
-*Makes the theorem clean to state or prove.* Rank \#10656. MSC 32A36 (Bergman spaces of functions in several complex variables). arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#11565. MSC 32A36 (Bergman spaces of functions in several complex variables). arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Reinhardt domain is unchanged when each coordinate is rotated separately. Its admissible monomials are the products z<sup>α</sup> of integer powers of the coordinates that are holomorphic and square-integrable on it.
 
@@ -963,7 +963,7 @@
 
 **Remember:** Log-gradient ratios of the Bergman kernel cancel Jacobian factors, turning biholomorphisms into linear maps at a point.
 
-*True by definition.* Rank \#10672. MSC 32A25 (Integral representations; canonical kernels (Szeg?, Bergman, etc.)). arXiv math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#11809. MSC 32A25 (Integral representations; canonical kernels (Szeg?, Bergman, etc.)). arXiv math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Let K(z,w) be the Bergman kernel of a bounded domain, which reproduces square-integrable holomorphic functions, and fix a point a. The Bergman representative coordinates of z are the w̄-gradient at w = a of log(K(z,w)/K(a,w)), times the inverse Bergman metric at a. The Bergman metric is the matrix of mixed second derivatives of log K(z,z) in z and z̄.
 
@@ -981,7 +981,7 @@
 
 **Remember:** Contracting the radial 1/\|ζ−z\|<sup>(2n−1)</sup> field into volume gives one universal boundary kernel for all domains.
 
-*True by definition.* Rank \#11240. MSC 32A25 (Integral representations; canonical kernels (Szeg?, Bergman, etc.)). arXiv math.CV. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#12038. MSC 32A25 (Integral representations; canonical kernels (Szeg?, Bergman, etc.)). arXiv math.CV. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Bochner–Martinelli kernel at z comes from the radial field of magnitude \|ζ − z\|<sup>(1−2n)</sup> about z, contracted into Euclidean volume. Keep its part with n holomorphic and n − 1 antiholomorphic differentials, scaled to have integral one over each sphere about z.
 
@@ -1000,7 +1000,7 @@
 
 **Remember:** Negative Laurent powers fail to be L² near a hyperplane, so every Bergman-space function extends holomorphically across it.
 
-*Rules out counterexamples.* Rank \#11254. MSC 32A36 (Bergman spaces of functions in several complex variables). arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#13370. MSC 32A36 (Bergman spaces of functions in several complex variables). arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The Bergman space of a domain consists of the holomorphic functions whose squared absolute value has finite volume integral. The norm of such a function is the square root of that integral.
 
@@ -1016,7 +1016,7 @@
 
 **Remember:** Monotone extremal diagonals and normal families force Bergman kernels of exhausting domains to converge locally uniformly.
 
-*True by definition. Confidence: medium.* Rank \#11579. MSC 32A25 (Integral representations; canonical kernels (Szeg?, Bergman, etc.)). arXiv math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition. Confidence: medium.* Rank \#13309. MSC 32A25 (Integral representations; canonical kernels (Szeg?, Bergman, etc.)). arXiv math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Bergman diagonal K(z,z) of a bounded domain is the largest \|f(z)\|² among test functions, the holomorphic f with L² norm at most one. The Bergman kernel K(z,w) is the function, holomorphic in z and in w̄, with these values at w = z.
 
@@ -1032,7 +1032,7 @@
 
 **Remember:** Normalizing \|K(w,z)\|²/K(z,z) into a probability weight makes Berezin averaging contractive and fixes holomorphic f.
 
-*True by definition. Confidence: medium.* Rank \#11597. MSC 32A36 (Bergman spaces of functions in several complex variables). arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition. Confidence: medium.* Rank \#13170. MSC 32A36 (Bergman spaces of functions in several complex variables). arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Let K(·,z) be the Bergman kernel vector of a bounded domain, the square-integrable holomorphic function whose inner product with f gives f(z). The Berezin transform of a bounded function at z is its average over the domain with the weight \|K(w,z)\|²/K(z,z).
 
@@ -1048,7 +1048,7 @@
 
 **Remember:** Normalized high powers of a boundary peak function shrink in L² while approaching 1 at the point, driving K(z,z) to ∞.
 
-*True by definition. Confidence: medium.* Rank \#11878. MSC 32A25 (Integral representations; canonical kernels (Szeg?, Bergman, etc.)). arXiv math.CV. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition. Confidence: medium.* Rank \#12226. MSC 32A25 (Integral representations; canonical kernels (Szeg?, Bergman, etc.)). arXiv math.CV. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A peak function at a boundary point p is holomorphic on the domain, continuous on its closure, equal to 1 at p and of modulus less than 1 elsewhere. The Bergman diagonal K(z,z) is the largest \|f(z)\|² among holomorphic f with L² norm at most one.
 
@@ -1064,7 +1064,7 @@
 
 **Remember:** Using shifted Pochhammer products of m+n couples two variables into holonomic PDE systems with explicit Euler integrals.
 
-*Makes the theorem clean to state or prove.* Rank \#12524. MSC 32A17 (Special families of functions of several complex variables), 33C65. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#10570. MSC 32A17 (Special families of functions of several complex variables), 33C65. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The four Appell hypergeometric series F<sub>1</sub>, F<sub>2</sub>, F<sub>3</sub>, F<sub>4</sub> are double power series ∑ c<sub>m,n</sub> x<sup>m</sup> y<sup>n</sup>/(m!n!) built from rising factorials in m, n, and m + n, generalizing Gauss's ₂F₁ to two complex variables.
 
@@ -1082,7 +1082,7 @@
 
 **Remember:** Factoring germs into unit times Weierstrass polynomial reduces 𝒪ₙ to 𝒪ₙ₋₁\[w\], giving Noetherianity and UFD by induction.
 
-*Makes the theorem clean to state or prove.* Rank \#1242. MSC 32B05 (Analytic algebras and generalizations, preparation theorems), 13F25, 58K20. arXiv math.CV, math.AC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#4167. MSC 32B05 (Analytic algebras and generalizations, preparation theorems), 13F25, 58K20. arXiv math.CV, math.AC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The ring 𝒪ₙ = ℂ{z<sub>1</sub>, …, z<sub>n</sub>} consists of convergent power series in n variables at the origin. Weierstrass preparation writes any z<sub>n</sub>-regular germ as a unit times a monic polynomial in z<sub>n</sub> with non-unit coefficients in 𝒪ₙ₋₁.
 
@@ -1100,7 +1100,7 @@
 
 **Remember:** Real analyticity bans infinitely flat vanishing, bounding dist(x, Z)<sup>α</sup> ≤ C\|f(x)\| and forcing gradient-flow convergence.
 
-*Rules out counterexamples.* Rank \#1833. MSC 32B20 (Semi-analytic sets, subanalytic sets, and generalizations), 32C07, 14P15. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#5311. MSC 32B20 (Semi-analytic sets, subanalytic sets, and generalizations), 32C07, 14P15. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** For a real-analytic function f on an open set U ⊂ ℝⁿ with zero set Z, a Łojasiewicz inequality gives compact-set constants C, α &gt; 0 with dist(x, Z)<sup>α</sup> ≤ C\|f(x)\|, and the gradient form \|f(x) − f(p)\|<sup>θ</sup> ≤ c\|∇f(x)\| with θ ∈ (0, 1).
 
@@ -1118,7 +1118,7 @@
 
 **Remember:** Taking radicals of ideals in 𝒪ₙ sets up an exact bijection between radical ideals and germs of complex analytic sets.
 
-*Makes the theorem clean to state or prove.* Rank \#2428. MSC 32B10 (Germs of analytic sets, local parametrization), 32B05. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#1578. MSC 32B10 (Germs of analytic sets, local parametrization), 32B05. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For an ideal I ⊂ 𝒪ₙ, its zero germ V(I) is the germ of common zeros of functions in I, and I(V(I)) is the ideal of all holomorphic germs vanishing on V(I). The radical √I consists of germs having a positive power in I.
 
@@ -1136,7 +1136,7 @@
 
 **Remember:** Dividing by a degree-d Weierstrass polynomial leaves unique degree &lt; d remainders, making 𝒪ₙ/(f) free of rank d over 𝒪ₙ₋₁.
 
-*True by definition.* Rank \#3211. MSC 32B05 (Analytic algebras and generalizations, preparation theorems), 32B10. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#8827. MSC 32B05 (Analytic algebras and generalizations, preparation theorems), 32B10. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A Weierstrass polynomial of degree d in w is monic in w. Its lower coefficients are holomorphic germs in the other variables that vanish at the origin.
 
@@ -1152,7 +1152,7 @@
 
 **Remember:** A finite subring 𝒪<sub>d</sub> ↪︎ 𝒪ₙ/𝔭 turns every d-dimensional irreducible analytic germ into a finite branched cover of ℂ<sup>d</sup>.
 
-*Makes the theorem clean to state or prove.* Rank \#3224. MSC 32B10 (Germs of analytic sets, local parametrization), 32B05. arXiv math.CV, math.AC. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#7243. MSC 32B10 (Germs of analytic sets, local parametrization), 32B05. arXiv math.CV, math.AC. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Analytic Noether normalization (the local parametrization theorem) finds linear coordinates (z<sub>1</sub>, …, z<sub>d</sub>, z<sub>d+1</sub>, …, z<sub>n</sub>) so that a prime analytic algebra 𝒪ₙ/𝔭 is a finite module over 𝒪<sub>d</sub> = ℂ{z<sub>1</sub>, …, z<sub>d</sub>}.
 
@@ -1170,7 +1170,7 @@
 
 **Remember:** Requiring every branch of M to have dimension &gt; dim F blocks accumulation walls, so M̄ extends analytically across F.
 
-*Rules out counterexamples.* Rank \#3239. MSC 32B15 (Analytic subsets of affine space), 32D20. arXiv math.CV. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#9268. MSC 32B15 (Analytic subsets of affine space), 32D20. arXiv math.CV. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Let F be a closed complex analytic subset of a domain D ⊂ ℂⁿ of dimension &lt; k, and let M be a closed analytic subset of D ∖ F every irreducible component of which has dimension at least k.
 
@@ -1188,7 +1188,7 @@
 
 **Remember:** Extending Weierstrass division from analytic to C<sup>∞</sup> germs turns finite-codimension quotients into finite module generation.
 
-*Makes the theorem clean to state or prove.* Rank \#7680. MSC 32B05 (Analytic algebras and generalizations, preparation theorems), 58K40. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#7586. MSC 32B05 (Analytic algebras and generalizations, preparation theorems), 58K40. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The Malgrange preparation theorem states that if a smooth (C<sup>∞</sup>) germ f(x, t) vanishes to finite order k in t at the origin, every smooth germ g divides as g = qf + r with r polynomial in t of degree &lt; k.
 
@@ -1206,7 +1206,7 @@
 
 **Remember:** Vanishing of the polynomial discriminant marks colliding roots, so off its zero set a Weierstrass cover splits into sheets.
 
-*True by definition. Confidence: medium.* Rank \#8569. MSC 32B10 (Germs of analytic sets, local parametrization), 32B05. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition. Confidence: medium.* Rank \#3805. MSC 32B10 (Germs of analytic sets, local parametrization), 32B05. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The discriminant of a monic polynomial is the product of the squared differences of its roots, so it vanishes exactly when two roots collide. A Weierstrass polynomial is monic in w, and its lower coefficients are holomorphic in the other variables, the base, and vanish at the base origin.
 
@@ -1222,7 +1222,7 @@
 
 **Remember:** Requiring subanalyticity after compactifying ℝⁿ into (−1,1)ⁿ lets local finiteness and compactness bound total components.
 
-*Rules out counterexamples.* Rank \#10021. MSC 32B20 (Semi-analytic sets, subanalytic sets, and generalizations), 32B25. arXiv math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#11552. MSC 32B20 (Semi-analytic sets, subanalytic sets, and generalizations), 32B25. arXiv math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A set in ℝⁿ is globally subanalytic if it stays subanalytic, even at the walls, after x ↦ x/√(1 + x²) squeezes each coordinate into (−1, 1). Subanalytic means locally a projection of a bounded set cut out by finitely many real analytic equations and inequalities.
 
@@ -1238,7 +1238,7 @@
 
 **Remember:** Taking the determinant of multiplication by g modulo a Weierstrass polynomial P eliminates w to cut out the projected zeros.
 
-*True by definition. Confidence: medium.* Rank \#10687. MSC 32B05 (Analytic algebras and generalizations, preparation theorems), 32B10. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition. Confidence: medium.* Rank \#12833. MSC 32B05 (Analytic algebras and generalizations, preparation theorems), 32B10. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let P be a Weierstrass polynomial in w, monic with lower coefficients holomorphic on the base and vanishing at the origin. Multiplication by a holomorphic germ g on functions modulo P is a linear map over the base, and its determinant is the norm of g.
 
@@ -1254,7 +1254,7 @@
 
 **Remember:** Giving unions ideal I∩J and intersections ideal I+J makes compatible pairs glue uniquely by a one-line exact sequence.
 
-*Rules out counterexamples.* Rank \#11611. MSC 32B05 (Analytic algebras and generalizations, preparation theorems), 32C15. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Rules out counterexamples.* Rank \#11750. MSC 32B05 (Analytic algebras and generalizations, preparation theorems), 32C15. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For closed analytic subspaces with ideals I and J, the union has ideal I ∩ J and the intersection has ideal I + J, which can record tangency. Functions on a subspace are holomorphic functions modulo its ideal.
 
@@ -1270,7 +1270,7 @@
 
 **Remember:** Defining subanalytic sets as projections of relatively compact semianalytic sets closes the class under projection.
 
-*Rules out counterexamples.* Rank \#12682. MSC 32B20 (Semi-analytic sets, subanalytic sets, and generalizations), 32B25. arXiv math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#13398. MSC 32B20 (Semi-analytic sets, subanalytic sets, and generalizations), 32B25. arXiv math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A semianalytic set is locally cut out by finitely many real analytic equations and inequalities. A subanalytic set is locally the projection of a relatively compact semianalytic set, one whose closure is compact.
 
@@ -1288,7 +1288,7 @@
 
 **Remember:** Quotienting convergent power series by local equations turns germ maps into unital local ℂ-algebra maps.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12815. MSC 32B05 (Analytic algebras and generalizations, preparation theorems), 32B10. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12874. MSC 32B05 (Analytic algebras and generalizations, preparation theorems), 32B10. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The local algebra of a complex analytic germ is the ring of convergent power series modulo the equations of the space near the point. A local algebra map is complex-linear, multiplicative, sends 1 to 1, and sends functions vanishing at one point to functions vanishing at the other.
 
@@ -1304,7 +1304,7 @@
 
 **Remember:** Computing holomorphic form cohomology via ∂̄-closed (p,q)-forms turns abstract cup products into wedge products.
 
-*True by definition. Confidence: medium.* Rank \#253. MSC 32C35 (Analytic sheaves and cohomology groups), 32W05. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition. Confidence: medium.* Rank \#935. MSC 32C35 (Analytic sheaves and cohomology groups), 32W05. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Dolbeault cohomology of a complex manifold takes smooth forms of type (p,q), with p differentials dzⱼ and q differentials dz̄ₖ, that are killed by ∂̄. Two such forms give the same class when they differ by a form ∂̄γ.
 
@@ -1320,7 +1320,7 @@
 
 **Remember:** Local finite generation of holomorphic matrix kernels makes 𝒪<sub>ℂⁿ</sub> coherent, powering Cartan–Serre sheaf theory.
 
-*Makes the theorem clean to state or prove.* Rank \#259. MSC 32C35 (Analytic sheaves and cohomology groups), 32B05. arXiv math.CV. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#4393. MSC 32C35 (Analytic sheaves and cohomology groups), 32B05. arXiv math.CV. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A sheaf of 𝒪<sub>X</sub>-modules is coherent if it is locally finitely generated and the kernel of every local map 𝒪<sub>U</sub><sup>p</sup> → ℱ\|<sub>U</sub> is locally finitely generated. In particular, 𝒪<sub>ℂⁿ</sub> is coherent if the relation sheaf ker(𝒪<sub>U</sub><sup>p</sup> → 𝒪<sub>U</sub>) of any tuple of holomorphic functions is locally finitely generated.
 
@@ -1338,7 +1338,7 @@
 
 **Remember:** Wedging E-valued (0,q)-forms with E\*-valued (n,n−q)-forms and integrating makes H<sup>q</sup>(X,E)\* ≅ H<sup>n−q</sup>(X, E\* ⊗ K<sub>X</sub>).
 
-*Makes the theorem clean to state or prove.* Rank \#262. MSC 32C37 (Duality theorems for analytic spaces), 32C35. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#3652. MSC 32C37 (Duality theorems for analytic spaces), 32C35. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** On a compact complex manifold X of dimension n with canonical line bundle K<sub>X</sub> = Ωⁿ<sub>X</sub>, the Serre pairing sends Dolbeault classes \[α\] ∈ H<sup>0,q</sup>(X, E) and \[β\] ∈ H<sup>n,n−q</sup>(X, E\*) to the scalar ∫<sub>X</sub> ⟨α ∧ β⟩.
 
@@ -1356,7 +1356,7 @@
 
 **Remember:** Because X ∖ Y is Stein with handle indices ≤ n, hyperplane slicing fixes π<sub>k</sub> and H<sub>k</sub> below dim X − 1.
 
-*Makes the theorem clean to state or prove.* Rank \#928. MSC 32C18 (Topology of analytic spaces), 32J25. arXiv math.AG, math.AT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#5383. MSC 32C18 (Topology of analytic spaces), 32J25. arXiv math.AG, math.AT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For an n-dimensional smooth complex projective analytic space X ⊂ ℙ<sup>N</sup> and a hyperplane H ⊂ ℙ<sup>N</sup>, the hyperplane section is Y = X ∩ H, whose complement X ∖ Y is a closed analytic submanifold of affine space ℂ<sup>N</sup> (hence Stein).
 
@@ -1375,7 +1375,7 @@
 
 **Remember:** Holomorphic convexity and separation give every n-dimensional Stein manifold a proper embedding into ℂ<sup>2n+1</sup>.
 
-*Makes the theorem clean to state or prove.* Rank \#939. MSC 32C22 (Embedding of analytic spaces), 32E10, 32Q35. arXiv math.CV. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#2211. MSC 32C22 (Embedding of analytic spaces), 32E10, 32Q35. arXiv math.CV. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A complex manifold X is Stein if it is holomorphically convex, holomorphically separable, and has global holomorphic local coordinates at every point. A proper holomorphic embedding maps X biholomorphically onto a closed complex submanifold of ℂ<sup>N</sup>.
 
@@ -1393,7 +1393,7 @@
 
 **Remember:** Compactness of complex points powers Serre's GAGA: every global analytic section on a proper variety is algebraic.
 
-*Makes the theorem clean to state or prove.* Rank \#1258. MSC 32C35 (Analytic sheaves and cohomology groups), 14F06. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#1967. MSC 32C35 (Analytic sheaves and cohomology groups), 14F06. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A complex algebraic variety, separated and of finite type over ℂ, is proper if its complex points form a compact space in the usual topology.
 
@@ -1411,7 +1411,7 @@
 
 **Remember:** Modeling complex spaces as ringed spaces (V(I), 𝒪<sub>U</sub>/I) lets singular fibers and nilpotents behave functorially.
 
-*Makes the theorem clean to state or prove.* Rank \#1274. MSC 32C15 (Complex spaces), 32B10. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#2138. MSC 32C15 (Complex spaces), 32B10. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A complex analytic space (X, 𝒪<sub>X</sub>) is a locally ringed space locally isomorphic to a model space (V(I), (𝒪<sub>U</sub>/I)\|<sub>V(I)</sub>), where I is a coherent ideal sheaf of holomorphic functions on an open set U ⊂ ℂⁿ.
 
@@ -1429,7 +1429,7 @@
 
 **Remember:** Since ω<sup>k</sup>/k! is closed and equals volume only on complex k-planes, every complex submanifold minimizes volume.
 
-*True by definition.* Rank \#1291. MSC 32C25 (Analytic subsets and submanifolds), 32C30. arXiv math.DG, math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#4958. MSC 32C25 (Analytic subsets and submanifolds), 32C30. arXiv math.DG, math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** On a Kähler manifold (M, ω), Wirtinger's inequality states that for every oriented real 2k-plane P ⊂ T<sub>x</sub> M, (ω<sup>k</sup>/k!)\|<sub>P</sub> ≤ vol<sub>P</sub>, with equality if and only if P is a complex k-dimensional subspace with its canonical orientation.
 
@@ -1447,7 +1447,7 @@
 
 **Remember:** Viewing a k-variety as the functional φ ↦ ∫<sub>Z<sub>reg</sub></sub> φ makes singular varieties d-closed currents by Lelong.
 
-*Makes the theorem clean to state or prove.* Rank \#1850. MSC 32C30 (Integration on analytic sets and spaces, currents), 58A25. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#3077. MSC 32C30 (Integration on analytic sets and spaces, currents), 58A25. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A de Rham current of dimension 2k on a complex manifold M is a continuous linear functional on compactly supported smooth 2k-forms. For a pure k-dimensional analytic set Z ⊂ M, its integration current \[Z\] pairs a test form φ with ∫<sub>Z<sub>reg</sub></sub> φ.
 
@@ -1465,7 +1465,7 @@
 
 **Remember:** Cartan's theorem B kills higher cohomology on every Stein overlap, so Leray's theorem makes Čech cohomology exact.
 
-*Makes the theorem clean to state or prove.* Rank \#3255. MSC 32C35 (Analytic sheaves and cohomology groups), 32Q28. arXiv math.CV. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#9474. MSC 32C35 (Analytic sheaves and cohomology groups), 32Q28. arXiv math.CV. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A complex manifold is Stein if it embeds as a closed complex submanifold of some ℂᴺ. A Stein cover of a complex manifold is an open cover in which every nonempty finite intersection is Stein.
 
@@ -1481,7 +1481,7 @@
 
 **Remember:** Integrally closing local rings adjoins bounded weakly holomorphic germs, leaving singularities in codimension ≥ 2.
 
-*True by definition.* Rank \#4235. MSC 32C20 (Normal analytic spaces), 14E05. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#9661. MSC 32C20 (Normal analytic spaces), 14E05. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A reduced complex space X is normal if every local ring 𝒪<sub>X,p</sub> is integrally closed in its total ring of fractions. Its normalization ν : X̃ → X is the unique finite bimeromorphic map from a normal complex space X̃.
 
@@ -1499,7 +1499,7 @@
 
 **Remember:** Extending real-analytic charts to complex variables embeds every C<sup>ω</sup> manifold as a totally real slice of a tube.
 
-*Makes the theorem clean to state or prove.* Rank \#5081. MSC 32C05 (Real-analytic manifolds, real-analytic spaces), 32C15. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#2810. MSC 32C05 (Real-analytic manifolds, real-analytic spaces), 32C15. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Bruhat–Whitney complexification of a real-analytic manifold M is a complex manifold M<sup>ℂ</sup> containing M as a closed totally real submanifold of half real dimension, with an antiholomorphic involution fixing M.
 
@@ -1517,7 +1517,7 @@
 
 **Remember:** Compactness of proper complex varieties rules out punctured-space failures, equating algebraic and analytic Hᵏ for every k.
 
-*Rules out counterexamples.* Rank \#5095. MSC 32C35 (Analytic sheaves and cohomology groups), 14F06. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#7493. MSC 32C35 (Analytic sheaves and cohomology groups), 14F06. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A complex algebraic variety is proper if its complex points form a compact space in the usual topology.
 
@@ -1536,7 +1536,7 @@
 
 **Remember:** Partitioning a singular space into smooth strata defines constructible sheaves as locally constant on each piece.
 
-*Makes the theorem clean to state or prove.* Rank \#6027. MSC 32C18 (Topology of analytic spaces), 57N80. arXiv math.AT, math.CV. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#10858. MSC 32C18 (Topology of analytic spaces), 57N80. arXiv math.AT, math.CV. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A stratification of a complex analytic space X is a locally finite partition into disjoint smooth analytic submanifolds (strata) S\_α whose closures are unions of lower-dimensional strata. A sheaf on X is constructible if its restriction to each stratum is locally constant of finite rank.
 
@@ -1554,7 +1554,7 @@
 
 **Remember:** Writing restriction as F/IF puts extension obstructions in H¹(X, IF), which Cartan's theorem B kills on Stein manifolds.
 
-*Makes the theorem clean to state or prove.* Rank \#6050. MSC 32C35 (Analytic sheaves and cohomology groups), 32E10. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#7932. MSC 32C35 (Analytic sheaves and cohomology groups), 32E10. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For a closed analytic subspace Y with ideal sheaf I, the restriction of an analytic module F to Y is the quotient F/IF.
 
@@ -1570,7 +1570,7 @@
 
 **Remember:** Adjoining real-analytic algebraic branches closes polynomials under the implicit function theorem finitely.
 
-*Makes the theorem clean to state or prove.* Rank \#7698. MSC 32C07 (Real-analytic sets, complex Nash functions), 14P20, 58A07. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#9993. MSC 32C07 (Real-analytic sets, complex Nash functions), 14P20, 58A07. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A Nash function on an open semialgebraic subset U ⊂ ℝⁿ is a real-analytic function f : U → ℝ satisfying a nontrivial polynomial relation P(x, f(x)) = 0 identically on U.
 
@@ -1588,7 +1588,7 @@
 
 **Remember:** Coherence of an analytic subset's ideal sheaf lets Cartan's theorem A generate every stalk by global holomorphic functions.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#7722. MSC 32C35 (Analytic sheaves and cohomology groups), 32E10. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9854. MSC 32C35 (Analytic sheaves and cohomology groups), 32E10. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The ideal sheaf of a closed analytic subset A of a complex manifold consists of the local holomorphic functions that vanish on A.
 
@@ -1604,7 +1604,7 @@
 
 **Remember:** Normal spaces extend locally bounded functions across singularities, generalizing Riemann's removable theorem.
 
-*True by definition. Confidence: medium.* Rank \#8588. MSC 32C20 (Normal analytic spaces), 32D20. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition. Confidence: medium.* Rank \#10083. MSC 32C20 (Normal analytic spaces), 32D20. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** On a reduced complex space, a weakly holomorphic function is holomorphic on the smooth points and locally bounded near the singular points. The space is normal if every weakly holomorphic germ extends holomorphically across its base point.
 
@@ -1622,7 +1622,7 @@
 
 **Remember:** The real zero set x² − z y² = 0 grows a 1D handle z &lt; 0, forcing ideal generators to jump and breaking Cartan coherence.
 
-*Rules out counterexamples.* Rank \#9261. MSC 32C07 (Real-analytic sets, complex Nash functions), 32C05. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#10691. MSC 32C07 (Real-analytic sets, complex Nash functions), 32C05. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The Whitney (or Cartan) umbrella is the real-analytic surface S = {(x, y, z) ∈ ℝ³ : x² − z y² = 0} (or z(x² + y²) − x³ = 0), consisting of a 2D sheet in z ≥ 0 together with the 1D stick x = y = 0 along z &lt; 0.
 
@@ -1640,7 +1640,7 @@
 
 **Remember:** Characterizing Xᵃⁿ by morphisms from analytic spaces makes it a right adjoint shadow, so fiber products match by Yoneda.
 
-*True by definition.* Rank \#9288. MSC 32C15 (Complex spaces), 14A15. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#9316. MSC 32C15 (Complex spaces), 14A15. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The analytification Xᵃⁿ of a complex scheme X of finite type is its set of complex points with holomorphic local functions. It is fixed by maps into it: for every complex analytic space Z, maps Z → Xᵃⁿ correspond exactly to maps Z → X of locally ringed spaces over ℂ.
 
@@ -1656,7 +1656,7 @@
 
 **Remember:** Encoding thickened subspaces by coherent ideal sheaves lets GAGA match them bijectively with closed subschemes.
 
-*Makes the theorem clean to state or prove.* Rank \#9304. MSC 32C35 (Analytic sheaves and cohomology groups), 32J25, 14F06. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#10018. MSC 32C35 (Analytic sheaves and cohomology groups), 32J25, 14F06. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A closed analytic subspace is a coherent ideal sheaf of local holomorphic equations, with functions taken modulo that ideal. So y = 0 and y² = 0 are different subspaces with the same points (our own). Coherent means the equations and their relations have finite local generating lists.
 
@@ -1674,7 +1674,7 @@
 
 **Remember:** Oka coherence equals finite presentation, and pullback preserves cokernels, so pulled-back sheaves stay coherent.
 
-*True by definition.* Rank \#10040. MSC 32C35 (Analytic sheaves and cohomology groups). arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#10585. MSC 32C35 (Analytic sheaves and cohomology groups). arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A sheaf on a complex analytic space is finitely presented if near each point it is the cokernel of a finite matrix 𝒪ᵖ → 𝒪ⁿ of holomorphic functions.
 
@@ -1690,7 +1690,7 @@
 
 **Remember:** Projecting smooth k-forms to bidegree (0,k) converts d into ∂̄, identifying Hᵏ(X,ℂ) → Hᵏ(X,𝒪) with Hodge projection.
 
-*True by definition.* Rank \#10708. MSC 32C35 (Analytic sheaves and cohomology groups), 14F25. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#10581. MSC 32C35 (Analytic sheaves and cohomology groups), 14F25. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** On a complex manifold X, the (0, k) part of a smooth k-form keeps only its terms with no holomorphic differential dzⱼ. The cohomology Hᵏ(X, ℂ) is computed by smooth forms with d. The cohomology Hᵏ(X, 𝒪) of the sheaf 𝒪 of holomorphic functions is computed by (0, k)-forms with ∂̄.
 
@@ -1706,7 +1706,7 @@
 
 **Remember:** Quotienting local rings by nilpotents lets every map from a reduced space factor uniquely through the reduction.
 
-*True by definition. Confidence: medium.* Rank \#12320. MSC 32C15 (Complex spaces), 32B05. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition. Confidence: medium.* Rank \#6391. MSC 32C15 (Complex spaces), 32B05. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A complex analytic space is reduced if it has no nonzero nilpotent local functions, that is, no nonzero function with a power equal to zero. Its reduction keeps the points and divides each local ring by its nilpotents.
 
@@ -1722,7 +1722,7 @@
 
 **Remember:** Quotienting d-closed (p,q)-forms by ∂∂̄-exact forms yields classes mapping cleanly to both cohomologies.
 
-*True by definition.* Rank \#12326. MSC 32C35 (Analytic sheaves and cohomology groups). arXiv math.CV. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#12777. MSC 32C35 (Analytic sheaves and cohomology groups). arXiv math.CV. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** On a complex manifold the exterior derivative splits as d = ∂ + ∂̄. A Bott–Chern class is a form of type (p, q), with p holomorphic and q antiholomorphic differentials, killed by both ∂ and ∂̄. Two such forms give the same class when they differ by ∂∂̄β.
 
@@ -1738,7 +1738,7 @@
 
 **Remember:** Plurisubharmonic exhaustions make Ohsawa–Takegoshi L² extension from hyperplane slices work with bounds.
 
-*Rules out counterexamples.* Rank \#2449. MSC 32D15 (Continuation of analytic objects in several complex variables), 32T05. arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#5048. MSC 32D15 (Continuation of analytic objects in several complex variables), 32T05. arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A domain is pseudoconvex if it has a continuous plurisubharmonic exhaustion: a function, subharmonic on every complex line, whose sublevel sets are relatively compact.
 
@@ -1756,7 +1756,7 @@
 
 **Remember:** Tube domains B + iℝⁿ have imaginary invariance, forcing holomorphic envelopes to fill conv(B) + iℝⁿ.
 
-*Rules out counterexamples.* Rank \#4248. MSC 32D10 (Envelopes of holomorphy), 32Q02. arXiv math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#10088. MSC 32D10 (Envelopes of holomorphy), 32Q02. arXiv math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The tube over a connected open set B in ℝⁿ is B + iℝⁿ: all points whose real part lies in B, with any imaginary part.
 
@@ -1776,7 +1776,7 @@
 
 **Remember:** Requiring every branch of M to have dimension &gt; dim F makes the closure of M across F automatically analytic.
 
-*Rules out counterexamples.* Rank \#4265. MSC 32D15 (Continuation of analytic objects in several complex variables), 32C25. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#10474. MSC 32D15 (Continuation of analytic objects in several complex variables), 32C25. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** An analytic subset of a complex manifold D is locally the common zero locus of finitely many holomorphic functions, and its dimension is the maximal complex dimension of its smooth points. A pure-dimensional analytic set has all irreducible branches of the same dimension.
 
@@ -1794,7 +1794,7 @@
 
 **Remember:** Testing pseudoconvexity via −log d(z, ∂D) plurisubharmonic passes effortlessly to increasing unions.
 
-*True by definition.* Rank \#5115. MSC 32D05 (Domains of holomorphy), 32E40. arXiv math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#10625. MSC 32D05 (Domains of holomorphy), 32E40. arXiv math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A domain D other than ℂⁿ passes the distance test if −log of the distance to its complement is plurisubharmonic. Plurisubharmonic means subharmonic on every complex line.
 
@@ -1812,7 +1812,7 @@
 
 **Remember:** Testing a Riemann domain by plurisubharmonic −log d(z) turns the inverse Levi problem into one curvature sign.
 
-*True by definition.* Rank \#6078. MSC 32D26 (Riemann domains), 32E40. arXiv math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#10696. MSC 32D26 (Riemann domains), 32E40. arXiv math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** An unramified Riemann domain over ℂⁿ is a complex manifold X with a local biholomorphism π: X → ℂⁿ; its boundary distance d(z) is the radius of the largest open polydisc or Euclidean ball centered at π(z) that lifts homeomorphically to X around z.
 
@@ -1830,7 +1830,7 @@
 
 **Remember:** Solving ∂̄u = ω with compact support forces u = 0 near infinity and extends holomorphic functions across holes.
 
-*Makes the theorem clean to state or prove.* Rank \#6817. MSC 32D20 (Removable singularities in several complex variables), 32W05. arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#6326. MSC 32D20 (Removable singularities in several complex variables), 32W05. arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The first compactly supported Dolbeault group of ℂⁿ consists of smooth compactly supported ∂̄-closed (0,1)-forms ω, modulo ∂̄u for smooth compactly supported u. When it vanishes, every such ω equals ∂̄u for a u that is zero far away (our own).
 
@@ -1848,7 +1848,7 @@
 
 **Remember:** Defining holomorphic hulls by \|f(x)\| ≤ max<sub>K</sub> \|f\| keeps a compact set's hull equally far from ∂D.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#6844. MSC 32D05 (Domains of holomorphy). arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11585. MSC 32D05 (Domains of holomorphy). arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let K be a compact set in a domain D of ℂⁿ. Its holomorphic hull is the set of x in D with \|f(x)\| ≤ max<sub>K</sub> \|f\| for every holomorphic f on D.
 
@@ -1866,7 +1866,7 @@
 
 **Remember:** Restricting ∂̄ to complex tangents defines CR functions, which nonvanishing Levi curvature extends to one side.
 
-*Makes the theorem clean to state or prove.* Rank \#6868. MSC 32D15 (Continuation of analytic objects in several complex variables), 32V25. arXiv math.CV. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#11950. MSC 32D15 (Continuation of analytic objects in several complex variables), 32V25. arXiv math.CV. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** On a real hypersurface M ⊂ ℂⁿ, the CR structure L is the complex subbundle of holomorphic tangent vectors to M, and a CR function satisfies ∂̄<sub>b</sub> f = 0, meaning df vanishes on the conjugate bundle L̄.
 
@@ -1884,7 +1884,7 @@
 
 **Remember:** Analytic polyhedra {\|f<sub>j</sub>\| &lt; 1} with compact closure put a pole 1/(f<sub>j</sub> − α) at every boundary point.
 
-*True by definition.* Rank \#7746. MSC 32D05 (Domains of holomorphy). arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#10430. MSC 32D05 (Domains of holomorphy). arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let f₁, …, fₖ be holomorphic functions on an open set D of ℂⁿ. The set where every \|fⱼ\| &lt; 1 is an analytic polyhedron if its closure is a compact subset of D.
 
@@ -1900,7 +1900,7 @@
 
 **Remember:** Defining domains of holomorphy by local obstruction lets Baire category build totally singular functions.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9329. MSC 32D05 (Domains of holomorphy). arXiv math.CV. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#8846. MSC 32D05 (Domains of holomorphy). arXiv math.CV. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A domain of holomorphy D has no common extension across its boundary. For each ball B meeting the boundary and each nonempty open V in B ∩ D, some holomorphic function on D does not extend from V to B.
 
@@ -1918,7 +1918,7 @@
 
 **Remember:** Allowing locally biholomorphic sheets over ℂⁿ lets every domain admit a maximal envelope of holomorphy.
 
-*Makes the theorem clean to state or prove.* Rank \#10057. MSC 32D10 (Envelopes of holomorphy), 32D26. arXiv math.CV. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#11235. MSC 32D10 (Envelopes of holomorphy), 32D26. arXiv math.CV. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Riemann domain over ℂⁿ is a connected complex manifold with a holomorphic map to ℂⁿ that is locally biholomorphic. Unlike a subset of ℂⁿ, it can have several points, on different sheets, over the same point of ℂⁿ.
 
@@ -1936,7 +1936,7 @@
 
 **Remember:** Proving that 𝒪<sub>ℂⁿ</sub> is coherent ensures local relation sheaves stay finitely generated near every point.
 
-*Makes the theorem clean to state or prove.* Rank \#653. MSC 32E40 (The Levi problem), 32B10, 32C35. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#5475. MSC 32E40 (The Levi problem), 32B10, 32C35. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A sheaf of 𝒪<sub>X</sub>-modules is coherent if it is locally finitely generated and the kernel of every local morphism from a finite free sheaf 𝒪<sub>X</sub><sup>p</sup> is also locally finitely generated.
 
@@ -1954,7 +1954,7 @@
 
 **Remember:** A continuous plurisubharmonic exhaustion turns global domain-of-holomorphy into a checkable convexity test.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#947. MSC 32E40 (The Levi problem), 32U05, 32U10. arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#1932. MSC 32E40 (The Levi problem), 32U05, 32U10. arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A domain G in ℂⁿ is pseudoconvex if it has a continuous exhaustion function, one with relatively compact sublevel sets, that is subharmonic on every complex line.
 
@@ -1973,7 +1973,7 @@
 
 **Remember:** Testing H¹(X, ℱ) = 0 on ideal sheaves of discrete sets builds unbounded global functions, proving X is Stein.
 
-*True by definition.* Rank \#1861. MSC 32E10 (Stein spaces), 32C35. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#4761. MSC 32E10 (Stein spaces), 32C35. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A complex manifold X is cohomologically Stein (Serre's criterion) if H¹(X, ℱ) = 0 for every coherent analytic sheaf ℱ on X.
 
@@ -1991,7 +1991,7 @@
 
 **Remember:** Defining holomorphic convexity by compact max-modulus hulls makes products inherit it via coordinate projections.
 
-*True by definition.* Rank \#2466. MSC 32E05 (Holomorphically convex complex spaces, reduction theory), 32D05. arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#8225. MSC 32E05 (Holomorphically convex complex spaces, reduction theory), 32D05. arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let K be a compact set in a domain D of ℂⁿ. Its holomorphic hull is the set of x in D with \|f(x)\| ≤ max<sub>K</sub> \|f\| for every holomorphic f on D.
 
@@ -2009,7 +2009,7 @@
 
 **Remember:** Chaining Runge approximations along an increasing union G₁ ⊂ G₂ ⊂ ⋯ preserves holomorphic convexity in the limit.
 
-*Makes the theorem clean to state or prove.* Rank \#7765. MSC 32E05 (Holomorphically convex complex spaces, reduction theory), 32D05. arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#10498. MSC 32E05 (Holomorphically convex complex spaces, reduction theory), 32D05. arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An increasing exhaustion of a domain G ⊂ ℂⁿ is a nested sequence of open subsets G₁ ⊂ G₂ ⊂ ⋯ with union G; G is holomorphically convex if the holomorphic hull of every compact K ⊂ G is compact in G.
 
@@ -2027,7 +2027,7 @@
 
 **Remember:** Uniform L<sup>p</sup> bounds on parallel boundary shells define Hardy spaces H<sup>p</sup> with almost-everywhere boundary traces.
 
-*Rules out counterexamples.* Rank \#7784. MSC 32E35 (Global boundary behavior of holomorphic functions of several complex variables), 32A35. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#3224. MSC 32E35 (Global boundary behavior of holomorphic functions of several complex variables), 32A35. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** On a smoothly bounded domain Ω ⊂ ℂⁿ (such as the unit ball), the Hardy space H<sup>p</sup>(Ω) consists of holomorphic functions whose L<sup>p</sup> integrals over parallel inner boundary hypersurfaces remain uniformly bounded.
 
@@ -2045,7 +2045,7 @@
 
 **Remember:** Defining Steinness by vanishing coherent H<sup>q</sup> makes finite pushforwards exact, so finite covers stay Stein.
 
-*True by definition. Confidence: medium.* Rank \#8606. MSC 32E10 (Stein spaces). arXiv math.CV. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition. Confidence: medium.* Rank \#10026. MSC 32E10 (Stein spaces). arXiv math.CV. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Here a complex space is Stein if every coherent analytic sheaf on it has zero cohomology in all positive degrees. A coherent analytic sheaf is one with finite local presentations.
 
@@ -2063,7 +2063,7 @@
 
 **Remember:** Separating every outside point by \|p(z)\| &gt; max<sub>K</sub> \|p\| is the exact condition for Oka–Weil approximation.
 
-*Rules out counterexamples.* Rank \#10079. MSC 32E20 (Polynomial convexity, rational convexity, meromorphic convexity in several complex variables), 32E30, 46J30. arXiv math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#11846. MSC 32E20 (Polynomial convexity, rational convexity, meromorphic convexity in several complex variables), 32E30, 46J30. arXiv math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A compact set K in ℂⁿ is polynomially convex if for each point z outside K some polynomial p has \|p(z)\| &gt; max<sub>K</sub> \|p\|.
 
@@ -2079,7 +2079,7 @@
 
 **Remember:** Closing polynomials in sup norm makes the maximal ideal space of P(K) equal the polynomial hull K̂.
 
-*True by definition.* Rank \#10721. MSC 32E20 (Polynomial convexity, rational convexity, meromorphic convexity in several complex variables), 32E30. arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#7738. MSC 32E20 (Polynomial convexity, rational convexity, meromorphic convexity in several complex variables), 32E30. arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A uniform algebra A on a compact Hausdorff space X is a uniformly closed unital subalgebra of C(X) that separates points; it is natural when every maximal ideal consists of functions vanishing at a single point of X.
 
@@ -2097,7 +2097,7 @@
 
 **Remember:** Giving intersections the ideal sum I + J turns Stein function gluing into an exact Mayer–Vietoris sequence.
 
-*Rules out counterexamples.* Rank \#11625. MSC 32E10 (Stein spaces). arXiv math.CV. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Rules out counterexamples.* Rank \#12185. MSC 32E10 (Stein spaces). arXiv math.CV. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Two closed analytic subspaces with ideal sheaves I and J meet in the analytic intersection, whose ideal is I + J. Two functions agree on it when their local representatives differ by an element of I + J.
 
@@ -2115,7 +2115,7 @@
 
 **Remember:** A holomorphic retract r: 𝔻² → V extends every polynomial by pullback f ↦ f∘r without raising sup norm.
 
-*Makes the theorem clean to state or prove.* Rank \#11895. MSC 32E30 (Holomorphic, polynomial and rational approximation, and interpolation in several complex variables; Runge pairs), 32H02. arXiv math.CV. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#12087. MSC 32E30 (Holomorphic, polynomial and rational approximation, and interpolation in several complex variables; Runge pairs), 32H02. arXiv math.CV. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A holomorphic retract of the bidisk is the image V of a holomorphic map r from the bidisk to itself that fixes each point of V. The set V is relatively polynomially convex when each point of the bidisk outside V has a polynomial whose modulus there exceeds its supremum on V.
 
@@ -2133,7 +2133,7 @@
 
 **Remember:** Defining Runge pairs by uniform compact approximation makes transitivity V ⊂ U ⊂ X a two-step triangle estimate.
 
-*True by definition.* Rank \#12537. MSC 32E30 (Holomorphic, polynomial and rational approximation, and interpolation in several complex variables; Runge pairs), 32E10. arXiv math.CV. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#12149. MSC 32E30 (Holomorphic, polynomial and rational approximation, and interpolation in several complex variables; Runge pairs), 32E10. arXiv math.CV. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A Stein open subset U of a Stein space X is Runge in X if holomorphic functions on X approximate every holomorphic function on U. The approximation is uniform on each compact subset of U.
 
@@ -2151,7 +2151,7 @@
 
 **Remember:** Requiring uniform approximation on compacts lets increasing chains of Stein opens stay Stein at the limit.
 
-*Makes the theorem clean to state or prove.* Rank \#12694. MSC 32E30 (Holomorphic, polynomial and rational approximation, and interpolation in several complex variables; Runge pairs), 32Q28, 32E10. arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#12302. MSC 32E30 (Holomorphic, polynomial and rational approximation, and interpolation in several complex variables; Runge pairs), 32Q28, 32E10. arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Stein open subset U of a Stein space X is Runge in X if holomorphic functions on X approximate every holomorphic function on U. The approximation is uniform on each compact subset of U.
 
@@ -2170,7 +2170,7 @@
 
 **Remember:** Requiring positive curvature on L makes harmonic (n, q)-forms vanish, reducing h⁰(K<sub>X</sub> ⊗ L) to Riemann–Roch.
 
-*Rules out counterexamples.* Rank \#263. MSC 32F32 (Analytical consequences of geometric convexity (vanishing theorems, etc.)), 32L20. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#3951. MSC 32F32 (Analytical consequences of geometric convexity (vanishing theorems, etc.)), 32L20. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A holomorphic line bundle L on a compact complex manifold M is positive if it carries a Hermitian metric whose curvature (1,1)-form iΘ<sub>L</sub> is everywhere positive definite.
 
@@ -2188,7 +2188,7 @@
 
 **Remember:** Recognizing X ∖ Y as a Stein manifold bounds Morse indices by n, forcing homology isomorphism up to dim − 1.
 
-*Makes the theorem clean to state or prove.* Rank \#657. MSC 32F27 (Topological consequences of geometric convexity), 14F25. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#3916. MSC 32F27 (Topological consequences of geometric convexity), 14F25. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For a smooth n-dimensional complex projective variety X ⊂ ℙ<sup>N</sup> and a hyperplane section Y = X ∩ H, the complement U = X ∖ Y is a closed complex submanifold of ℂ<sup>N</sup> and therefore an n-dimensional Stein manifold.
 
@@ -2206,7 +2206,7 @@
 
 **Remember:** Writing Δ″ = Δ′ + \[iΘ, Λ\] exposes a nonnegative curvature operator that forces harmonic forms to vanish.
 
-*True by definition.* Rank \#964. MSC 32F32 (Analytical consequences of geometric convexity (vanishing theorems, etc.)), 32Q15, 32L20. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#5733. MSC 32F32 (Analytical consequences of geometric convexity (vanishing theorems, etc.)), 32Q15, 32L20. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a Hermitian holomorphic vector bundle E over a Kähler manifold, the Chern connection splits into (1,0) and (0,1) parts D′ and D″ with Laplacians Δ′ and Δ″, curvature Θ, and Kähler dual Lefschetz operator Λ.
 
@@ -2224,7 +2224,7 @@
 
 **Remember:** Defining the largest disc-contracting pseudometric makes every holomorphic map automatically distance-decreasing.
 
-*True by definition.* Rank \#1876. MSC 32F45 (Invariant metrics and pseudodistances in several complex variables), 32Q45. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#6541. MSC 32F45 (Invariant metrics and pseudodistances in several complex variables), 32Q45. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The Kobayashi pseudometric on a complex space X is the largest pseudometric for which every holomorphic map from the unit disc, with its Poincaré metric, into X is distance-decreasing. X is Kobayashi hyperbolic if this pseudometric is a true metric.
 
@@ -2242,7 +2242,7 @@
 
 **Remember:** Testing subharmonicity along holomorphic discs defines convexity intrinsically even on singular analytic spaces.
 
-*Makes the theorem clean to state or prove.* Rank \#5132. MSC 32F17 (Other notions of convexity in relation to several complex variables), 32U05. arXiv math.CV. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#6870. MSC 32F17 (Other notions of convexity in relation to several complex variables), 32U05. arXiv math.CV. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An upper semicontinuous function u: X → \[−∞, ∞) on a complex analytic space X is plurisubharmonic if its pullback u∘f to the unit disc is subharmonic for every holomorphic map f: 𝔻 → X (equivalently, locally the restriction of a plurisubharmonic function on an ambient ℂ<sup>N</sup>).
 
@@ -2260,7 +2260,7 @@
 
 **Remember:** Because unit discs are simply connected, Kobayashi disc chains lift uniquely across every holomorphic covering.
 
-*True by definition.* Rank \#7803. MSC 32F45 (Invariant metrics and pseudodistances in several complex variables), 32D26. arXiv math.CV. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#12847. MSC 32F45 (Invariant metrics and pseudodistances in several complex variables), 32D26. arXiv math.CV. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Kobayashi pseudodistance from x to y is the infimum of the total cost of chains of holomorphic disks from x to y. Each link is a holomorphic map from the unit disk through two consecutive points, costing the hyperbolic distance between their chosen preimages.
 
@@ -2276,7 +2276,7 @@
 
 **Remember:** Taking infimum over holomorphic discs lets convex combinations of discs prove Kobayashi balls are convex.
 
-*Makes the theorem clean to state or prove.* Rank \#8622. MSC 32F45 (Invariant metrics and pseudodistances in several complex variables). arXiv math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#13168. MSC 32F45 (Invariant metrics and pseudodistances in several complex variables). arXiv math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Lempert function of a domain at (x, y) is the infimum of the hyperbolic distance from a to b in the unit disc. The infimum runs over holomorphic discs f, maps from the unit disc into the domain, with f(a) = x and f(b) = y. The Kobayashi distance is the largest pseudodistance that is at most the Lempert function.
 
@@ -2295,7 +2295,7 @@
 
 **Remember:** Requiring normal-or-divergent disc sequences makes minimizing sequences converge to extremal Kobayashi discs.
 
-*Makes the theorem clean to state or prove.* Rank \#9348. MSC 32F45 (Invariant metrics and pseudodistances in several complex variables). arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#13258. MSC 32F45 (Invariant metrics and pseudodistances in several complex variables). arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A complex manifold X is taut if every sequence of holomorphic maps from the unit disc into X has a subsequence that converges locally uniformly or leaves every compact set. The Kobayashi length of a vector v at x is the infimum of \|a\| over discs f with f(0) = x and a f′(0) = v.
 
@@ -2313,7 +2313,7 @@
 
 **Remember:** Pulling back Fubini–Study via evaluation lines immediately makes the Bergman metric Kähler and invariant.
 
-*True by definition.* Rank \#10096. MSC 32F45 (Invariant metrics and pseudodistances in several complex variables), 32A25. arXiv math.CV. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#12695. MSC 32F45 (Invariant metrics and pseudodistances in several complex variables), 32A25. arXiv math.CV. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Bergman space of a bounded domain in ℂⁿ consists of its square-integrable holomorphic functions. Sending a point z to the line spanned by evaluation at z is a holomorphic map into the projective space of the dual space. The Bergman metric is the pullback along this map of the Fubini–Study metric, the standard Kähler metric of projective space.
 
@@ -2331,7 +2331,7 @@
 
 **Remember:** Unit Bergman vectors tending weakly to 0 at ∂Ω prevent projective limits, forcing Bergman completeness.
 
-*True by definition.* Rank \#10115. MSC 32F45 (Invariant metrics and pseudodistances in several complex variables), 32A25. arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#12977. MSC 32F45 (Invariant metrics and pseudodistances in several complex variables), 32A25. arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** On a bounded domain, the Bergman kernel vector k<sub>z</sub> represents evaluation at z on the square-integrable holomorphic functions. The unit vectors k<sub>z</sub>/‖k<sub>z</sub>‖ vanish weakly at the boundary if their inner product with each fixed function tends to zero as z approaches the boundary.
 
@@ -2349,7 +2349,7 @@
 
 **Remember:** Defining complex geodesics by Carathéodory isometry lets Schwarz–Pick promote one preserved pair to all pairs.
 
-*Makes the theorem clean to state or prove.* Rank \#10742. MSC 32F45 (Invariant metrics and pseudodistances in several complex variables). arXiv math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#13031. MSC 32F45 (Invariant metrics and pseudodistances in several complex variables). arXiv math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A holomorphic map φ from the unit disc into a domain is a Carathéodory geodesic if it keeps every distance. That is, for all w and z, the Carathéodory distance between φ(w) and φ(z) equals the Poincaré distance between w and z. The Carathéodory distance between two points is the supremum of the Poincaré distances between their images under holomorphic maps into the disc (our own).
 
@@ -2365,7 +2365,7 @@
 
 **Remember:** Taking the supremum of disc-map Poincaré distances turns two-point interpolation into a distance bound.
 
-*Makes the theorem clean to state or prove.* Rank \#12336. MSC 32F45 (Invariant metrics and pseudodistances in several complex variables). arXiv math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#12759. MSC 32F45 (Invariant metrics and pseudodistances in several complex variables). arXiv math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Carathéodory pseudodistance between two points of a domain is the supremum of the Poincaré (hyperbolic) distance between their images under holomorphic maps into the unit disc.
 
@@ -2383,7 +2383,7 @@
 
 **Remember:** Forbidding subbundles of larger degree-to-rank slope removes jumping families and yields Hausdorff bundle moduli.
 
-*Rules out counterexamples.* Rank \#667. MSC 32G08 (Deformations of fiber bundles), 14D20. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#3772. MSC 32G08 (Deformations of fiber bundles), 14D20. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The slope of a nonzero holomorphic vector bundle E over a compact Kähler manifold is μ(E) = deg(E)/rk(E). The bundle E is slope-stable (Mumford–Takemoto) if every proper nonzero coherent subsheaf F ⊂ E satisfies μ(F) &lt; μ(E).
 
@@ -2401,7 +2401,7 @@
 
 **Remember:** Stratifying closed subspaces by Hilbert polynomial makes each moduli component a projective fine parameter space.
 
-*True by definition.* Rank \#2475. MSC 32G10 (Deformations of submanifolds and subspaces), 14C05. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#2855. MSC 32G10 (Deformations of submanifolds and subspaces), 14C05. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Hilbert scheme Hilb<sup>P</sup>(X) (analytically, Douady's space of compact analytic subspaces) represents the functor of flat families of closed subspaces of X whose fibers have fixed Hilbert polynomial P.
 
@@ -2419,7 +2419,7 @@
 
 **Remember:** Bounding shortest geodesics from below via Fenchel–Nielsen coordinates makes the ε-thick part of M<sub>g</sub> compact.
 
-*True by definition.* Rank \#2492. MSC 32G15 (Moduli of Riemann surfaces, Teichmüller theory (complex-analytic aspects in several variables)), 30F60, 30F45. arXiv math.GT, math.DG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#6701. MSC 32G15 (Moduli of Riemann surfaces, Teichmüller theory (complex-analytic aspects in several variables)), 30F60, 30F45. arXiv math.GT, math.DG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The systole of a closed hyperbolic surface is the length of its shortest closed geodesic. The ε-thick part of the moduli space of closed hyperbolic surfaces of genus g ≥ 2, the space of these surfaces up to isometry, is the set of surfaces with systole at least ε. Fenchel–Nielsen coordinates describe a surface by a length ℓ<sub>i</sub> and a twist for each of the 3g − 3 curves of a pants decomposition, a set of disjoint curves that cut the surface into spheres with three holes.
 
@@ -2439,7 +2439,7 @@
 
 **Remember:** Gluing charts over ℂ\[ε\]/(ε²) turns first-order deformations of X directly into H¹(X, T<sub>X</sub>) cocycles.
 
-*True by definition.* Rank \#3273. MSC 32G05 (Deformations of complex structures). arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8870. MSC 32G05 (Deformations of complex structures). arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A first-order deformation of a complex manifold X glues its charts, extended by the dual numbers ℂ\[ε\]/(ε²), so that setting ε = 0 recovers X.
 
@@ -2455,7 +2455,7 @@
 
 **Remember:** Encoding deformed antiholomorphic bundles as graphs {v + μ(v)} turns integrability into ∂̄μ + ½\[μ,μ\] = 0.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#3288. MSC 32G05 (Deformations of complex structures). arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#4939. MSC 32G05 (Deformations of complex structures). arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Beltrami differential μ on a complex manifold is a smooth linear map from antiholomorphic tangent vectors to holomorphic ones. Its graph E is the set of vectors v + μ(v). When E and its conjugate are complementary, E proposes new antiholomorphic directions.
 
@@ -2473,7 +2473,7 @@
 
 **Remember:** Cutting out the Kuranishi base by an obstruction map into H²(X, T<sub>X</sub>) makes it smooth whenever H² vanishes.
 
-*True by definition.* Rank \#4283. MSC 32G05 (Deformations of complex structures). arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#7054. MSC 32G05 (Deformations of complex structures). arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For a compact complex manifold X, the Kuranishi base is the zero set, near the origin, of a holomorphic map called the obstruction map. This map goes from a neighborhood of 0 in H¹(X, T<sub>X</sub>) to H²(X, T<sub>X</sub>), where T<sub>X</sub> is the sheaf of holomorphic vector fields. The Kuranishi base parametrizes all small deformations of X with no redundant first-order parameters.
 
@@ -2492,7 +2492,7 @@
 
 **Remember:** Defining positive Lagrangians by Q = 0 and iQ(v, v̄) &gt; 0 identifies marked torus periods with Siegel space.
 
-*True by definition.* Rank \#4304. MSC 32G13 (Complex-analytic moduli problems), 32G20. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8022. MSC 32G13 (Complex-analytic moduli problems), 32G20. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let Q be the alternating form of a symplectic lattice, extended complex-bilinearly to the complexification of the lattice. A positive Lagrangian is a complex subspace of half the dimension on which Q vanishes and iQ(v,v̄) &gt; 0 for every nonzero v.
 
@@ -2508,7 +2508,7 @@
 
 **Remember:** Identifying Teichmüller tangents with H¹(X, Θ) computes dim 𝒯<sub>g</sub> = 3g − 3 straight from Riemann–Roch.
 
-*True by definition.* Rank \#5152. MSC 32G15 (Moduli of Riemann surfaces, Teichmüller theory (complex-analytic aspects in several variables)), 14H15, 32G05. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#5165. MSC 32G15 (Moduli of Riemann surfaces, Teichmüller theory (complex-analytic aspects in several variables)), 14H15, 32G05. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A first-order deformation of a compact Riemann surface X is a change, to first order, of the gluing maps between its coordinate charts. Kodaira and Spencer showed that these are classified by H<sup>1</sup>(X, Θ), the first cohomology of the sheaf Θ of holomorphic vector fields, and they take this space as the tangent space at X of the space of deformations of X, here the Teichmüller space of the genus of X.
 
@@ -2526,7 +2526,7 @@
 
 **Remember:** Summing (r,s)-types with r ≥ p into nested flags Fᵖ replaces non-holomorphic pieces with holomorphic period maps.
 
-*Makes the theorem clean to state or prove.* Rank \#5171. MSC 32G20 (Period matrices, variation of Hodge structure; degenerations). arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#11529. MSC 32G20 (Period matrices, variation of Hodge structure; degenerations). arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** On a smooth projective variety, a cohomology class of degree r + s has type (r, s) if a closed form with r holomorphic and s antiholomorphic differentials represents it. The Hodge filtration in degree k is the nested sequence of subspaces Fᵖ, where Fᵖ is the sum of the types (r, s) with r ≥ p. The local period map of a family records this flag, after parallel transport identifies nearby cohomology groups.
 
@@ -2544,7 +2544,7 @@
 
 **Remember:** Requiring a unique base derivative in a versal family makes Kuranishi base germs unique up to isomorphism.
 
-*True by definition.* Rank \#5193. MSC 32G05 (Deformations of complex structures). arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#7905. MSC 32G05 (Deformations of complex structures). arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A versal family of deformations of X₀ induces every nearby deformation by pulling back along some map of base germs. It is semiuniversal when the derivative of that map at the base point is unique, so first-order deformations match tangent vectors of the base one to one.
 
@@ -2562,7 +2562,7 @@
 
 **Remember:** Expanding Maurer–Cartan mod ε³ makes the first-order bracket \[α, α\] ∈ H²(X, T<sub>X</sub>) the exact obstruction.
 
-*True by definition.* Rank \#6094. MSC 32G05 (Deformations of complex structures). arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#7848. MSC 32G05 (Deformations of complex structures). arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A second-order Maurer–Cartan solution is μ = εα + ε²β, where α and β are smooth (0,1)-forms valued in the holomorphic tangent bundle. It satisfies ∂̄μ + ½\[μ,μ\] = 0 modulo ε³, using the bracket extending the vector field bracket.
 
@@ -2578,7 +2578,7 @@
 
 **Remember:** Fixing a symplectic basis of n-torsion (n ≥ 3) rigidifies polarized abelian varieties, killing all automorphisms.
 
-*Rules out counterexamples.* Rank \#7819. MSC 32G13 (Complex-analytic moduli problems). arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#12239. MSC 32G13 (Complex-analytic moduli problems). arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A principally polarized abelian variety is a complex torus ℂᵍ/Λ with a principal polarization, which gives a unimodular alternating pairing on the lattice Λ. Its points killed by n form a copy of the group Λ/nΛ. A full level n marking is a basis of this group that is standard for the pairing.
 
@@ -2594,7 +2594,7 @@
 
 **Remember:** Because the flat connection drops Hodge degree by at most one, it induces a commuting Higgs field on gradeds.
 
-*True by definition. Confidence: medium.* Rank \#9369. MSC 32G20 (Period matrices, variation of Hodge structure; degenerations). arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition. Confidence: medium.* Rank \#11449. MSC 32G20 (Period matrices, variation of Hodge structure; degenerations). arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A variation of Hodge structure includes a flat vector bundle with holomorphic subbundles Fᵖ, the Hodge filtration, that satisfy Griffiths transversality. Transversality says that the flat connection sends sections of Fᵖ to one-forms with values in Fᵖ⁻¹. The Higgs field θ is the map that the connection induces from each quotient Fᵖ/Fᵖ⁺¹ to one-forms with values in Fᵖ⁻¹/Fᵖ.
 
@@ -2612,7 +2612,7 @@
 
 **Remember:** Building translation surfaces from plane polygons glued by translations makes the SL(2,ℝ) action immediate.
 
-*True by definition.* Rank \#12345. MSC 32G15 (Moduli of Riemann surfaces, Teichmüller theory (complex-analytic aspects in several variables)), 37D40, 30F30. arXiv math.DS, math.GT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#9253. MSC 32G15 (Moduli of Riemann surfaces, Teichmüller theory (complex-analytic aspects in several variables)), 37D40, 30F30. arXiv math.DS, math.GT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A translation surface is a closed surface made from finitely many polygons in the plane by gluing their sides in pairs by translations. The other definition is a compact Riemann surface with a nonzero holomorphic 1-form.
 
@@ -2630,7 +2630,7 @@
 
 **Remember:** Fixing an ample class L restricts K3 periods to L⊥, cutting out a smooth 19-dimensional local moduli space.
 
-*True by definition.* Rank \#12356. MSC 32G13 (Complex-analytic moduli problems), 32G20. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7381. MSC 32G13 (Complex-analytic moduli problems), 32G20. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A polarized K3 surface is a K3 surface with an ample line bundle L. Here a K3 surface is a simply connected compact complex surface with a nowhere vanishing holomorphic two-form ω. A deformation of the pair deforms the surface and carries L along.
 
@@ -2648,7 +2648,7 @@
 
 **Remember:** Encoding Arnold's log-form identity into Drinfeld–Kohno commutators makes the KZ connection flat for all ħ.
 
-*True by definition.* Rank \#12544. MSC 32G34 (Moduli and deformations for ordinary differential equations (e.g., Knizhnik-Zamolodchikov equation)), 20F36, 17B81. arXiv math.QA, math.GT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#10509. MSC 32G34 (Moduli and deformations for ordinary differential equations (e.g., Knizhnik-Zamolodchikov equation)), 20F36, 17B81. arXiv math.QA, math.GT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Drinfeld–Kohno Lie algebra tₙ has generators tᵢⱼ = tⱼᵢ for i ≠ j. Its relations are \[tᵢⱼ, tₖₗ\] = 0 for four distinct indices and \[tᵢⱼ, tᵢₖ + tⱼₖ\] = 0 for three distinct indices. The universal Knizhnik–Zamolodchikov (KZ) form on the space Xₙ of n distinct points in ℂ is ω = Σᵢ&lt;ⱼ tᵢⱼ d log(zᵢ − zⱼ).
 
@@ -2666,7 +2666,7 @@
 
 **Remember:** Replacing an indeterminacy center with projectivized normal directions turns meromorphic maps holomorphic.
 
-*True by definition.* Rank \#1889. MSC 32H04 (Meromorphic mappings in several complex variables), 32S45. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#840. MSC 32H04 (Meromorphic mappings in several complex variables), 32S45. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Blowing up a complex submanifold Z ⊂ X replaces Z with the projectivization of its normal bundle, parametrizing limiting directions into Z, while leaving X ∖ Z unchanged.
 
@@ -2684,7 +2684,7 @@
 
 **Remember:** Estimating the squared energy \|∂f\|² via Hermitian curvature makes Yau's Schwarz lemma a maximum-principle check.
 
-*Makes the theorem clean to state or prove.* Rank \#2504. MSC 32H02 (Holomorphic mappings, (holomorphic) embeddings and related questions in several complex variables), 32Q05. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#4292. MSC 32H02 (Holomorphic mappings, (holomorphic) embeddings and related questions in several complex variables), 32Q05. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a holomorphic map f: (X, g<sub>X</sub>) → (Y, g<sub>Y</sub>) between Hermitian manifolds, the energy density is the squared norm \|∂f\|² of its differential with respect to g<sub>X</sub> and g<sub>Y</sub>.
 
@@ -2702,7 +2702,7 @@
 
 **Remember:** Omitting n + 2 general-position hyperplanes in ℙⁿ forces every entire curve into a proper hyperplane.
 
-*Rules out counterexamples.* Rank \#3307. MSC 32H25 (Picard-type theorems and generalizations for several complex variables), 32Q45. arXiv math.CV. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#5174. MSC 32H25 (Picard-type theorems and generalizations for several complex variables), 32Q45. arXiv math.CV. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Hyperplanes H₁, …, H<sub>q</sub> in ℙⁿ are in general position if no n + 1 of them share a common point. An entire curve is a holomorphic map f: ℂ → ℙⁿ.
 
@@ -2720,7 +2720,7 @@
 
 **Remember:** Compact preimages of compact sets prevent escaping sequences and keep holomorphic images closed analytic sets.
 
-*Rules out counterexamples.* Rank \#5210. MSC 32H35 (Proper holomorphic mappings, finiteness theorems), 32C25. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#8515. MSC 32H35 (Proper holomorphic mappings, finiteness theorems), 32C25. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A continuous map is proper if the inverse image of each compact set is compact. So no sequence can escape to infinity in the source while its images converge.
 
@@ -2738,7 +2738,7 @@
 
 **Remember:** Negative curvature or ample canonical bundle bounds degrees and kills deformations, making dominant maps finite.
 
-*Rules out counterexamples.* Rank \#5229. MSC 32H35 (Proper holomorphic mappings, finiteness theorems), 14H37. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#9749. MSC 32H35 (Proper holomorphic mappings, finiteness theorems), 14H37. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A compact complex manifold Y is of general type (for curves, genus g ≥ 2) if its canonical bundle K<sub>Y</sub> has maximal pluricanonical growth (Kodaira dimension equal to dim Y).
 
@@ -2756,7 +2756,7 @@
 
 **Remember:** Kobayashi horosphere contraction forces fixed-point-free ball self-maps to iterate to one boundary point.
 
-*Rules out counterexamples.* Rank \#6114. MSC 32H50 (Iteration of holomorphic maps, fixed points of holomorphic maps and related problems for several complex variables), 37F10. arXiv math.CV, math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#9961. MSC 32H50 (Iteration of holomorphic maps, fixed points of holomorphic maps and related problems for several complex variables), 37F10. arXiv math.CV, math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A horosphere at a boundary point ξ of the unit ball Bⁿ is a limit of Kobayashi balls expanding to touch ∂Bⁿ tangentially at ξ.
 
@@ -2774,7 +2774,7 @@
 
 **Remember:** Composing shears (x, y) ↦ (p(x) − ay, x) builds invertible ℂ² maps with pluripotential Green dynamics.
 
-*True by definition.* Rank \#6883. MSC 32H50 (Iteration of holomorphic maps, fixed points of holomorphic maps and related problems for several complex variables), 37F80. arXiv math.DS, math.CV. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#7836. MSC 32H50 (Iteration of holomorphic maps, fixed points of holomorphic maps and related problems for several complex variables), 37F80. arXiv math.DS, math.CV. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A generalized complex Hénon map is a polynomial automorphism of ℂ² of the form H(x, y) = (p(x) − ay, x) with deg p ≥ 2 and a ≠ 0 (whose Jacobian is constant a).
 
@@ -2792,7 +2792,7 @@
 
 **Remember:** Strict outward normal positivity at boundary maxima prevents boundary tangency and proves Burns–Krantz rigidity.
 
-*Rules out counterexamples.* Rank \#7843. MSC 32H12 (Boundary uniqueness of mappings in several complex variables), 35B50. arXiv math.CV, math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#7805. MSC 32H12 (Boundary uniqueness of mappings in several complex variables), 35B50. arXiv math.CV, math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The Hopf lemma asserts that a nonconstant subharmonic (or plurisubharmonic) function attaining a boundary maximum at a smooth point has strictly positive outward normal derivative there.
 
@@ -2810,7 +2810,7 @@
 
 **Remember:** Conjugating a neutral fixed point to an irrational rotation linearizes nonlinear iteration on a Siegel disc.
 
-*True by definition.* Rank \#7864. MSC 32H50 (Iteration of holomorphic maps, fixed points of holomorphic maps and related problems for several complex variables), 37F50. arXiv math.DS, math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#8995. MSC 32H50 (Iteration of holomorphic maps, fixed points of holomorphic maps and related problems for several complex variables), 37F50. arXiv math.DS, math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A Siegel disc (or higher-dimensional Siegel domain) of a holomorphic map f is a maximal invariant Fatou component around a fixed point on which f is biholomorphically conjugate to an irrational unitary rotation.
 
@@ -2828,7 +2828,7 @@
 
 **Remember:** Almost-everywhere boundary limits make vanishing on a positive-measure boundary set force global uniqueness.
 
-*Makes the theorem clean to state or prove.* Rank \#9384. MSC 32H12 (Boundary uniqueness of mappings in several complex variables), 32E35. arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#13217. MSC 32H12 (Boundary uniqueness of mappings in several complex variables), 32E35. arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The radial (or Korányi admissible) limit of a holomorphic map f on a domain Ω at a boundary point ζ ∈ ∂Ω is the limit of f(z) as z → ζ inside an approach region.
 
@@ -2846,7 +2846,7 @@
 
 **Remember:** Rescaling unbounded derivatives converts every global Liouville–Picard property into a local normality criterion.
 
-*Makes the theorem clean to state or prove.* Rank \#10138. MSC 32H25 (Picard-type theorems and generalizations for several complex variables), 32A19. arXiv math.CV. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#13099. MSC 32H25 (Picard-type theorems and generalizations for several complex variables), 32A19. arXiv math.CV. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A family ℱ of holomorphic maps U → X is normal if every sequence has a locally uniformly convergent subsequence; Bloch's principle asserts that a property forcing entire curves ℂ → X to be constant should make maps U → X normal.
 
@@ -2864,7 +2864,7 @@
 
 **Remember:** A proper subdomain of ℂⁿ biholomorphic to ℂⁿ shatters 1D intuitions about open holomorphic embeddings.
 
-*Rules out counterexamples.* Rank \#13192. MSC 32H02 (Holomorphic mappings, (holomorphic) embeddings and related questions in several complex variables), 32H50. arXiv math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Rules out counterexamples.* Rank \#11127. MSC 32H02 (Holomorphic mappings, (holomorphic) embeddings and related questions in several complex variables), 32H50. arXiv math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A Fatou–Bieberbach domain is a proper open subset Ω ⊊ ℂⁿ that is biholomorphically equivalent to all of ℂⁿ.
 
@@ -2882,7 +2882,7 @@
 
 **Remember:** Sorting minimal compact complex surfaces by Kodaira dimension κ and b₁ parity yields exactly ten classes.
 
-*Makes the theorem clean to state or prove.* Rank \#367. MSC 32J15 (Compact complex surfaces), 14J10, 32Q57. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#1687. MSC 32J15 (Compact complex surfaces), 14J10, 32Q57. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A compact complex surface is minimal if it contains no (−1)-curves; its coarse invariants are its Kodaira dimension κ ∈ {−∞, 0, 1, 2} and its first Betti number b₁ (even iff Kähler).
 
@@ -2900,7 +2900,7 @@
 
 **Remember:** Reading the exponential sheaf sequence against Hodge splitting identifies c₁(Pic X) with H²(X, ℤ) ∩ H<sup>1,1</sup>(X).
 
-*True by definition.* Rank \#369. MSC 32J25 (Transcendental methods of algebraic geometry (complex-analytic aspects)), 14C30. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#4475. MSC 32J25 (Transcendental methods of algebraic geometry (complex-analytic aspects)), 14C30. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** On a compact Kähler manifold X, the Néron–Severi group is the image of the first Chern class map c₁: H¹(X, 𝒪\*) → H²(X, ℤ) from the exponential sheaf sequence 0 → ℤ → 𝒪 → 𝒪\* → 1.
 
@@ -2918,7 +2918,7 @@
 
 **Remember:** Upgrading d-exact closed (p, q)-forms to ∂∂̄-exact kills higher Frölicher differentials and forces formality.
 
-*Makes the theorem clean to state or prove.* Rank \#673. MSC 32J27 (Compact Kähler manifolds: generalizations, classification), 32Q15. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#5541. MSC 32J27 (Compact Kähler manifolds: generalizations, classification), 32Q15. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A compact complex manifold satisfies the ∂∂̄-lemma if every form α that is both ∂-closed and ∂̄-closed and is exact for any of d, ∂, or ∂̄ can be written as α = ∂∂̄β for some global form β.
 
@@ -2936,7 +2936,7 @@
 
 **Remember:** Global closedness in compact ℂℙⁿ forces local holomorphic zero sets to be cut out by homogeneous polynomials.
 
-*Rules out counterexamples.* Rank \#1308. MSC 32J25 (Transcendental methods of algebraic geometry (complex-analytic aspects)), 14A10. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#2338. MSC 32J25 (Transcendental methods of algebraic geometry (complex-analytic aspects)), 14A10. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A closed analytic subset of complex projective space is a subset that is closed in the whole space, including at infinity. Near each of its points, it is the common zero set of finitely many holomorphic functions.
 
@@ -2954,7 +2954,7 @@
 
 **Remember:** Characterizing smooth rational curves with C² = −1 detects blowup divisors intrinsically, giving minimal models.
 
-*True by definition.* Rank \#1325. MSC 32J15 (Compact complex surfaces), 14E30. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#5585. MSC 32J15 (Compact complex surfaces), 14E30. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A (−1)-curve on a smooth compact complex surface X is a smooth rational curve C ≅ ℙ¹ with self-intersection number C·C = −1 (equivalently normal bundle 𝒪<sub>ℙ¹</sub>(−1)).
 
@@ -2972,7 +2972,7 @@
 
 **Remember:** Three quaternionic Kähler structures I, J, K restrict holonomy to Sp(n), forcing Ricci-flatness automatically.
 
-*True by definition.* Rank \#1342. MSC 32J18 (Compact complex n-folds), 53C26, 32Q25. arXiv math.DG, math.AG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1394. MSC 32J18 (Compact complex n-folds), 53C26, 32Q25. arXiv math.DG, math.AG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A hyperkähler manifold is a Riemannian 4n-manifold equipped with three integrable complex structures I, J, K that are Kähler for the same metric g and satisfy the quaternion relations I² = J² = K² = IJK = −1.
 
@@ -2990,7 +2990,7 @@
 
 **Remember:** Integrating holomorphic 1-forms modulo H₁(X, ℤ) periods builds the universal target torus Alb(X).
 
-*True by definition.* Rank \#2515. MSC 32J27 (Compact Kähler manifolds: generalizations, classification), 14K30. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#3849. MSC 32J27 (Compact Kähler manifolds: generalizations, classification), 14K30. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** For a compact Kähler manifold X with basepoint x₀, the Albanese torus is Alb(X) = H⁰(X, Ω¹<sub>X</sub>)\* / H₁(X, ℤ), with the Albanese map α(x)(ω) = ∫<sub>x₀</sub><sup>x</sup> ω.
 
@@ -3008,7 +3008,7 @@
 
 **Remember:** Defining a(M) = tr.deg ℳ(M) measures how algebraic a compact complex manifold is, bounded above by dim M.
 
-*Makes the theorem clean to state or prove.* Rank \#3321. MSC 32J10 (Algebraic dependence theorems), 32J25. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#8138. MSC 32J10 (Algebraic dependence theorems), 32J25. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The algebraic dimension a(M) of a connected compact complex manifold M is the transcendence degree over ℂ of its field ℳ(M) of global meromorphic functions.
 
@@ -3026,7 +3026,7 @@
 
 **Remember:** Contracting meromorphic forms with poles on X ⊂ ℙⁿ computes primitive Hodge cohomology algebraically.
 
-*True by definition.* Rank \#4322. MSC 32J25 (Transcendental methods of algebraic geometry (complex-analytic aspects)), 32C30. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#10229. MSC 32J25 (Transcendental methods of algebraic geometry (complex-analytic aspects)), 32C30. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For a smooth hypersurface X = {F = 0} ⊂ ℙⁿ, the Poincaré residue sends a meromorphic n-form ω = (P/F<sup>k</sup>) Ω on ℙⁿ to a cohomology class Res(ω) ∈ H<sup>n−1</sup>(X, ℂ) dual to integrating ω over tubes around cycles on X.
 
@@ -3044,7 +3044,7 @@
 
 **Remember:** Quotienting (ℂⁿ∖0)×(ℂᵐ∖0) by a free ℂ-action puts complex structures on S<sup>2n−1</sup> × S<sup>2m−1</sup> with H² = 0.
 
-*Rules out counterexamples.* Rank \#6905. MSC 32J18 (Compact complex n-folds), 32Q15. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#12116. MSC 32J18 (Compact complex n-folds), 32Q15. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For n, m ≥ 2 and α ∈ ℂ ∖ ℝ, the Calabi–Eckmann manifold is the quotient of (ℂⁿ ∖ {0}) × (ℂᵐ ∖ {0}) by the free holomorphic ℂ-action t·(x, y) = (e<sup>t</sup> x, e<sup>αt</sup> y), diffeomorphic to S<sup>2n−1</sup> × S<sup>2m−1</sup>.
 
@@ -3062,7 +3062,7 @@
 
 **Remember:** Free involutions of K3 surfaces give q = p<sub>g</sub> = 0 with 2K ≡ 0, refuting naïve rationality criteria.
 
-*Rules out counterexamples.* Rank \#9406. MSC 32J15 (Compact complex surfaces), 14J28. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#11376. MSC 32J15 (Compact complex surfaces), 14J28. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** An Enriques surface is a compact complex surface with irregularity q = h<sup>0,1</sup> = 0, geometric genus p<sub>g</sub> = h<sup>2,0</sup> = 0, and nontrivial canonical bundle K<sub>X</sub> whose square K<sub>X</sub><sup>⊗2</sup> is trivial.
 
@@ -3080,7 +3080,7 @@
 
 **Remember:** Quotienting a punctured line bundle over an elliptic curve produces κ = 0 surfaces with b₁ odd, hence non-Kähler.
 
-*Rules out counterexamples.* Rank \#10755. MSC 32J15 (Compact complex surfaces), 32J27. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#12899. MSC 32J15 (Compact complex surfaces), 32J27. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A primary Kodaira surface is a compact complex surface with trivial canonical bundle and first Betti number b₁ = 3 (constructed as an elliptic fiber bundle over an elliptic curve with nonzero Euler class); a secondary Kodaira surface is a free finite quotient of a primary one.
 
@@ -3098,7 +3098,7 @@
 
 **Remember:** Having n independent meromorphic functions plus a Kähler metric forces a compact complex n-fold to be projective.
 
-*Rules out counterexamples.* Rank \#11916. MSC 32J25 (Transcendental methods of algebraic geometry (complex-analytic aspects)). arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Rules out counterexamples.* Rank \#12592. MSC 32J25 (Transcendental methods of algebraic geometry (complex-analytic aspects)). arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A connected compact complex manifold of dimension n is Moishezon if it has n algebraically independent meromorphic functions, local quotients of holomorphic functions. A Kähler metric is a Hermitian metric whose associated two-form is closed.
 
@@ -3114,7 +3114,7 @@
 
 **Remember:** Quotienting ℂⁿ ∖ {0} by z ↦ 2z builds S<sup>2n−1</sup> × S¹, whose odd Betti number b₁ = 1 forbids any Kähler metric.
 
-*Rules out counterexamples.* Rank \#12703. MSC 32J15 (Compact complex surfaces), 32Q15. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#13173. MSC 32J15 (Compact complex surfaces), 32Q15. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A Hopf manifold is the quotient of ℂⁿ ∖ {0} (for n ≥ 2) by the free action of ℤ generated by a holomorphic contraction, such as z ↦ λz with 0 &lt; \|λ\| &lt; 1.
 
@@ -3132,7 +3132,7 @@
 
 **Remember:** Holomorphic Fredholm families I − K(z) are either never invertible or meromorphically invertible on D.
 
-*Rules out counterexamples.* Rank \#3337. MSC 32K12 (Holomorphic maps with infinite-dimensional arguments or values), 47A53. arXiv math.FA, math.CV. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#8376. MSC 32K12 (Holomorphic maps with infinite-dimensional arguments or values), 47A53. arXiv math.FA, math.CV. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An analytic Fredholm family is a holomorphic map z ↦ T(z) from a connected complex domain D into the Banach space of Fredholm operators (for example, I − K(z) with K(z) compact).
 
@@ -3150,7 +3150,7 @@
 
 **Remember:** Line-by-line Gâteaux holomorphy plus local boundedness automatically upgrades to Fréchet holomorphy.
 
-*Makes the theorem clean to state or prove.* Rank \#7878. MSC 32K12 (Holomorphic maps with infinite-dimensional arguments or values), 46G20. arXiv math.FA, math.CV. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove.* Rank \#9450. MSC 32K12 (Holomorphic maps with infinite-dimensional arguments or values), 46G20. arXiv math.FA, math.CV. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A map f: U → Y between complex Banach spaces is Gâteaux holomorphic if z ↦ f(a + zb) is holomorphic on every complex line through U, without assuming continuity in a and b.
 
@@ -3168,7 +3168,7 @@
 
 **Remember:** Modeling charts on Hilbert spaces makes every closed subspace orthogonally complemented, enabling Kähler geometry.
 
-*True by definition.* Rank \#9424. MSC 32K05 (Banach analytic manifolds and spaces), 58B10. arXiv math.DG, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#6170. MSC 32K05 (Banach analytic manifolds and spaces), 58B10. arXiv math.DG, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A complex Hilbert manifold is a Banach manifold modeled on complex Hilbert spaces, so every tangent space carries a continuous Hermitian inner product.
 
@@ -3186,7 +3186,7 @@
 
 **Remember:** Positive line-bundle curvature makes the Bochner–Kodaira–Nakano Laplacian strictly positive, killing H<sup>q</sup>(X, K<sub>X</sub>⊗L).
 
-*Rules out counterexamples.* Rank \#268. MSC 32L20 (Vanishing theorems), 32Q15. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#4484. MSC 32L20 (Vanishing theorems), 32Q15. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A holomorphic line bundle L on a compact Kähler manifold X is positive if it carries a Hermitian metric whose curvature form iΘ is a Kähler form, making every nonzero (n,q)-form see strictly positive curvature for q &gt; 0.
 
@@ -3205,7 +3205,7 @@
 
 **Remember:** Twisting the dual bundle by top holomorphic forms K<sub>X</sub> lets wedge-and-integrate pair H<sup>q</sup>(X,E) with H<sup>n−q</sup>(X,K<sub>X</sub>⊗E\*).
 
-*True by definition.* Rank \#515. MSC 32L10 (Sheaves and cohomology of sections of holomorphic vector bundles, general results), 32C37. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#951. MSC 32L10 (Sheaves and cohomology of sections of holomorphic vector bundles, general results), 32C37. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** On a compact complex n-manifold X with canonical line bundle K<sub>X</sub> = Ωⁿ<sub>X</sub>, the Serre pairing wedges a Dolbeault (0,q)-form valued in E with an (n, n−q)-form valued in E\* and integrates the resulting top (n,n)-form over X.
 
@@ -3224,7 +3224,7 @@
 
 **Remember:** Defining c₁ as the connecting map of 0 → ℤ → 𝒪 → 𝒪\* → 0 makes it add on tensor products automatically.
 
-*True by definition.* Rank \#1357. MSC 32L10 (Sheaves and cohomology of sections of holomorphic vector bundles, general results), 55R40. arXiv math.CV, math.AT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4577. MSC 32L10 (Sheaves and cohomology of sections of holomorphic vector bundles, general results), 55R40. arXiv math.CV, math.AT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** On a complex manifold M, the exponential sequence 0 → ℤ → 𝒪 → 𝒪\* → 0 sends a holomorphic function f to exp(2πif). The first Chern class c₁ sends a line bundle, a class in the group H¹(M, 𝒪\*), to H²(M, ℤ) by the connecting map, which is a group homomorphism.
 
@@ -3240,7 +3240,7 @@
 
 **Remember:** Fixing a metric-compatible connection's (0,1)-part to ∂̄ makes it unique and forces its curvature to be a (1,1)-form.
 
-*True by definition.* Rank \#1366. MSC 32L05 (Holomorphic bundles and generalizations), 53C07. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#5235. MSC 32L05 (Holomorphic bundles and generalizations), 53C07. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** On a Hermitian holomorphic vector bundle E over a complex manifold, the Chern connection is the unique connection compatible with the Hermitian metric whose (0,1)-part equals the bundle's Dolbeault operator ∂̄<sub>E</sub>.
 
@@ -3259,7 +3259,7 @@
 
 **Remember:** Collecting germs with \|f\|² exp(−2φ) locally integrable absorbs metric poles so Nadel vanishing holds.
 
-*Makes the theorem clean to state or prove.* Rank \#3356. MSC 32L20 (Vanishing theorems), 32Q15. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#9637. MSC 32L20 (Vanishing theorems), 32Q15. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A singular metric on a holomorphic line bundle measures squared lengths with a local weight exp(−2φ) that may blow up. Its multiplier ideal 𝒥 consists of the local holomorphic functions f with \|f\|² exp(−2φ) integrable near each point, the coefficients this weight allows in square-integrable forms.
 
@@ -3277,7 +3277,7 @@
 
 **Remember:** Defining positivity via positive-definite metric curvature iΘ makes curvature add, so tensor products stay positive.
 
-*True by definition.* Rank \#6929. MSC 32L05 (Holomorphic bundles and generalizations), 32Q40. arXiv math.DG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#9135. MSC 32L05 (Holomorphic bundles and generalizations), 32Q40. arXiv math.DG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A holomorphic line bundle is positive if it has a Hermitian metric whose curvature form, multiplied by i, is a positive definite (1,1)-form. Locally that form is −i∂∂̄ log\|e\|² for a holomorphic frame e, so it adds when metrics multiply (our own).
 
@@ -3293,7 +3293,7 @@
 
 **Remember:** Choosing a Hermitian line bundle with curvature −iω makes holomorphic sections quantize Kähler phase space cleanly.
 
-*Makes the theorem clean to state or prove.* Rank \#6946. MSC 32L81 (Applications of holomorphic fiber spaces to the sciences), 53D50, 32L05. arXiv math-ph, math.SG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#9423. MSC 32L81 (Applications of holomorphic fiber spaces to the sciences), 53D50, 32L05. arXiv math-ph, math.SG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** In Kähler geometric quantization of a symplectic manifold (M, ω), a prequantum line bundle is a Hermitian holomorphic line bundle L whose Chern curvature equals −iω, and the quantum Hilbert space is the space of L² holomorphic sections H⁰(M, L⊗ᵏ).
 
@@ -3312,7 +3312,7 @@
 
 **Remember:** Making a bundle's dual ample gives its total space a strictly psh exhaustion outside zero, contracting the zero section.
 
-*True by definition.* Rank \#7897. MSC 32L15 (Bundle convexity), 32L05. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#10734. MSC 32L15 (Bundle convexity), 32L05. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A holomorphic line bundle L on a compact complex manifold is ample (positive) if a positive power embeds X into projective space, and its dual L\* is Grauert-negative (weakly negative), admitting a smooth strictly plurisubharmonic exhaustion function on L\* minus the zero section.
 
@@ -3331,7 +3331,7 @@
 
 **Remember:** A ∂̄-operator D on a smooth bundle turns holomorphic sections into ker D and always integrates on curves.
 
-*True by definition.* Rank \#10777. MSC 32L05 (Holomorphic bundles and generalizations), 32W05. arXiv math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#11494. MSC 32L05 (Holomorphic bundles and generalizations), 32W05. arXiv math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A connection in conjugate directions on a smooth complex vector bundle E is a complex-linear operator D from sections to E-valued (0,1)-forms with D(fs) = (∂̄f)s + fD(s). A holomorphic structure on E is compatible with D if its holomorphic sections are the sections s with Ds = 0.
 
@@ -3347,7 +3347,7 @@
 
 **Remember:** Requiring curvature positivity on all tangent-tensor-fiber elements—not just simple tensors—forces Hᑫ(X, K⊗E) = 0.
 
-*Rules out counterexamples.* Rank \#10790. MSC 32L20 (Vanishing theorems), 32Q15. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#11909. MSC 32L20 (Vanishing theorems), 32Q15. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** The curvature of a Hermitian holomorphic bundle E gives, at each point, a Hermitian form on the tensor product of the tangent space with the fiber. E is Nakano positive if this form is positive on every nonzero tensor, and Griffiths positive if only on simple tensors.
 
@@ -3363,7 +3363,7 @@
 
 **Remember:** Bounding curvature lets the Bochner formula control \|∂f\|², making holomorphic self-maps and automorphisms rigid.
 
-*Makes the theorem clean to state or prove.* Rank \#2533. MSC 32M05 (Complex Lie groups, group actions on complex spaces), 32Q05, 32H02. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#5720. MSC 32M05 (Complex Lie groups, group actions on complex spaces), 32Q05, 32H02. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The differential-geometric Schwarz lemma estimates the squared energy density \|∂f\|² of a holomorphic map f: (X, g<sub>X</sub>) → (Y, g<sub>Y</sub>) between Hermitian manifolds by comparing the Ricci curvature of g<sub>X</sub> with the holomorphic bisectional or sectional curvature of g<sub>Y</sub>.
 
@@ -3381,7 +3381,7 @@
 
 **Remember:** Factoring G\_ℂ locally as P⁺·K\_ℂ·P⁻ embeds every noncompact Hermitian symmetric space as a bounded domain in ℂⁿ.
 
-*Makes the theorem clean to state or prove.* Rank \#3381. MSC 32M15 (Hermitian symmetric spaces, bounded symmetric domains, Jordan algebras (complex-analytic aspects)), 53C35, 22F30. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#3227. MSC 32M15 (Hermitian symmetric spaces, bounded symmetric domains, Jordan algebras (complex-analytic aspects)), 53C35, 22F30. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A Hermitian symmetric space is a Hermitian manifold admitting a holomorphic isometric inversion around every point; its noncompact type arises as G/K for a noncompact semisimple Lie group G with K having a 1-dimensional center.
 
@@ -3400,7 +3400,7 @@
 
 **Remember:** Minimizing the Riemann–Hurwitz quotient orbifold Euler characteristic at (2,3,7) caps \|Aut(X)\| at 84(g − 1).
 
-*Rules out counterexamples.* Rank \#3400. MSC 32M18 (Automorphism groups of other complex spaces), 30F10, 14H37. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#4249. MSC 32M18 (Automorphism groups of other complex spaces), 30F10, 14H37. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The automorphism group Aut(X) of a compact Riemann surface X of genus g ≥ 2 consists of all biholomorphic self-maps of X, acting faithfully on the quotient Riemann surface X/Aut(X) with finitely many branch points.
 
@@ -3418,7 +3418,7 @@
 
 **Remember:** Defining K\_ℂ by the universal property for holomorphic maps yields polar decomposition K·exp(i𝔨) and makes K\_ℂ Stein.
 
-*True by definition.* Rank \#5250. MSC 32M05 (Complex Lie groups, group actions on complex spaces), 22E46, 22E15. arXiv math.RT, math.CV. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#9707. MSC 32M05 (Complex Lie groups, group actions on complex spaces), 22E46, 22E15. arXiv math.RT, math.CV. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The universal complexification of a real Lie group K is a homomorphism K → K\_ℂ into a complex Lie group through which every continuous homomorphism from K to any complex Lie group factors uniquely as a holomorphic homomorphism.
 
@@ -3437,7 +3437,7 @@
 
 **Remember:** Writing H(x,y) = (p(x) − by, x) gives constant Jacobian b, classifying all dynamically nontrivial automorphisms of ℂ².
 
-*Makes the theorem clean to state or prove.* Rank \#5268. MSC 32M17 (Automorphism groups of ℂ<sup>n</sup> and affine manifolds), 37F10, 32H50. arXiv math.DS, math.CV. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#5575. MSC 32M17 (Automorphism groups of ℂ<sup>n</sup> and affine manifolds), 37F10, 32H50. arXiv math.DS, math.CV. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A generalized complex Hénon map on ℂ² has the form H(x, y) = (p(x) − by, x) for a polynomial p of degree d ≥ 2 and nonzero constant b ∈ ℂ\*, making it an explicit polynomial automorphism with constant Jacobian determinant b.
 
@@ -3455,7 +3455,7 @@
 
 **Remember:** Semisimplicity kills the radical and center obstruction, forcing every complex semisimple Lie group to be algebraic.
 
-*Rules out counterexamples.* Rank \#6134. MSC 32M05 (Complex Lie groups, group actions on complex spaces), 22E10. arXiv math.RT, math.CV. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Rules out counterexamples.* Rank \#6848. MSC 32M05 (Complex Lie groups, group actions on complex spaces), 22E10. arXiv math.RT, math.CV. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A complex Lie group is a complex manifold with holomorphic multiplication and inversion; it is semisimple if its complex Lie algebra has no nonzero abelian ideals.
 
@@ -3474,7 +3474,7 @@
 
 **Remember:** Quotienting the complex Heisenberg group by Gaussian integers gives a compact homogeneous non-Kähler 3-fold.
 
-*Rules out counterexamples.* Rank \#7921. MSC 32M10 (Homogeneous complex manifolds), 32Q15. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#11706. MSC 32M10 (Homogeneous complex manifolds), 32Q15. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Iwasawa manifold is the compact complex 3-fold obtained by quotienting the complex 3-dimensional Heisenberg group of upper-triangular unipotent matrices by its discrete Gaussian-integer lattice.
 
@@ -3492,7 +3492,7 @@
 
 **Remember:** Realizing a Hermitian symmetric domain as a bounded open set in ℂⁿ makes Liouville force every map from ℂⁿ constant.
 
-*True by definition.* Rank \#7945. MSC 32M15 (Hermitian symmetric spaces, bounded symmetric domains, Jordan algebras (complex-analytic aspects)), 32H02, 32A10. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#6729. MSC 32M15 (Hermitian symmetric spaces, bounded symmetric domains, Jordan algebras (complex-analytic aspects)), 32H02, 32A10. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A bounded symmetric domain is a bounded connected open subset Ω of ℂ<sup>n</sup> such that every point of Ω is an isolated fixed point of a holomorphic bijection s from Ω to Ω with s∘s equal to the identity. The unit disc is one: at the point 0 take s(z) = −z. A Hermitian symmetric domain is a complex manifold that is isomorphic to a bounded symmetric domain. The other definition does not use coordinates. A Hermitian symmetric space is a complex manifold with a Hermitian metric and, at every point, a holomorphic symmetry that preserves the metric. It is of noncompact type if its sectional curvature is nowhere positive and it has no flat factor ℂ<sup>k</sup>. The two definitions agree: the Harish-Chandra embedding carries every connected Hermitian symmetric space of noncompact type onto a bounded symmetric domain, and the Bergman metric makes every bounded symmetric domain such a space.
 
@@ -3511,7 +3511,7 @@
 
 **Remember:** Symplectic-positive complex structures make Siegel space one Sp(2g,ℝ)-orbit with stabilizer U(g).
 
-*True by definition.* Rank \#8646. MSC 32M15 (Hermitian symmetric spaces, bounded symmetric domains, Jordan algebras (complex-analytic aspects)), 14K10, 11F46. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9843. MSC 32M15 (Hermitian symmetric spaces, bounded symmetric domains, Jordan algebras (complex-analytic aspects)), 14K10, 11F46. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let V be a real vector space of dimension 2g with a symplectic form ψ, a bilinear form that is alternating and nondegenerate. The symplectic group Sp(ψ) is the group of linear maps g with ψ(gx, gy) = ψ(x, y). A complex structure on V is a linear map J with J² = −1. It is positive for ψ if ψ(Jx, Jy) = ψ(x, y) for all x and y, and ψ(x, Jx) &gt; 0 for x ≠ 0. The Siegel space X is the set of positive complex structures. The older definition is the set of symmetric complex g × g matrices with positive definite imaginary part.
 
@@ -3530,7 +3530,7 @@
 
 **Remember:** Mapping J to its i-eigenspace embeds Siegel space openly in its compact dual, making Sp act holomorphically.
 
-*True by definition. Confidence: medium.* Rank \#9442. MSC 32M15 (Hermitian symmetric spaces, bounded symmetric domains, Jordan algebras (complex-analytic aspects)), 14M15, 32M10. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition. Confidence: medium.* Rank \#11791. MSC 32M15 (Hermitian symmetric spaces, bounded symmetric domains, Jordan algebras (complex-analytic aspects)), 14M15, 32M10. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let ψ be a symplectic form on a real vector space V of dimension 2g. Let X be the set of linear maps J with J² = −1, ψ(Jx, Jy) = ψ(x, y) and ψ(x, Jx) &gt; 0 for x ≠ 0. This is the Siegel upper half-space, and for g = 1 it is the upper half-plane. Let V<sub>ℂ</sub> = V ⊗ ℂ and let L<sub>J</sub> be the subspace of V<sub>ℂ</sub> on which J acts as i. It has dimension g, and ψ vanishes on it. A subspace of V<sub>ℂ</sub> with these two properties is called Lagrangian. The compact dual of X is the set of all Lagrangian subspaces of V<sub>ℂ</sub>. It is a compact complex manifold. The Borel embedding sends J to L<sub>J</sub>. For g = 1 the compact dual is the projective line.
 
@@ -3549,7 +3549,7 @@
 
 **Remember:** Holomorphic group operations force the adjoint map on a compact connected complex Lie group to be constant.
 
-*True by definition.* Rank \#11263. MSC 32M05 (Complex Lie groups, group actions on complex spaces), 32M10. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9649. MSC 32M05 (Complex Lie groups, group actions on complex spaces), 32M10. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A complex Lie group is a complex manifold equipped with a group structure whose map (x, y) ↦ xy⁻¹ is holomorphic.
 
@@ -3567,7 +3567,7 @@
 
 **Remember:** An isometric holomorphic involution fixing p negates tangent vectors, forcing the 3-form dω to vanish.
 
-*True by definition.* Rank \#11930. MSC 32M15 (Hermitian symmetric spaces, bounded symmetric domains, Jordan algebras (complex-analytic aspects)), 53C35, 53C55. arXiv math.DG, math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9145. MSC 32M15 (Hermitian symmetric spaces, bounded symmetric domains, Jordan algebras (complex-analytic aspects)), 53C35, 53C55. arXiv math.DG, math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Hermitian manifold is a complex manifold M with an inner product g on each tangent space that varies smoothly and that multiplication by i, written J, preserves. Its 2-form is ω(u, v) = g(Ju, v). The manifold is Kähler if dω = 0. A Hermitian symmetric space is a connected Hermitian manifold in which every point p is an isolated fixed point of a symmetry s<sub>p</sub>: a holomorphic map from M to M that preserves g and has s<sub>p</sub>∘s<sub>p</sub> equal to the identity. Examples are ℂ with s<sub>p</sub>(z) = 2p − z, the Riemann sphere, and the upper half-plane with the metric (dx² + dy²)/y² and the symmetry −1/z at the point i.
 
@@ -3585,7 +3585,7 @@
 
 **Remember:** Demanding an alternating integral form E on Λ with E(i·,·) symmetric positive definite embeds ℂⁿ/Λ into ℙᴺ.
 
-*Rules out counterexamples.* Rank \#978. MSC 32N05 (General theory of automorphic functions of several complex variables), 14K05, 32Q40. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#1098. MSC 32N05 (General theory of automorphic functions of several complex variables), 14K05, 32Q40. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A polarization on a complex torus V/Λ is an alternating bilinear form E: Λ × Λ → ℤ whose ℝ-linear extension satisfies E(ix, iy) = E(x, y) and E(ix, x) &gt; 0 for all nonzero x ∈ V (the Riemann bilinear relations).
 
@@ -3604,7 +3604,7 @@
 
 **Remember:** Pairing a Hermitian form H (integral Im H on Λ) with a semicharacter α classifies every line bundle on ℂⁿ/Λ.
 
-*Makes the theorem clean to state or prove.* Rank \#2553. MSC 32N05 (General theory of automorphic functions of several complex variables), 14K05, 32L05. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#7184. MSC 32N05 (General theory of automorphic functions of several complex variables), 14K05, 32L05. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An Appell–Humbert datum on a complex torus V/Λ consists of a Hermitian form H on V whose imaginary part E = Im H takes integer values on Λ × Λ, together with a semicharacter α: Λ → U(1) satisfying α(λ + μ) = α(λ)α(μ) exp(iπ E(λ, μ)).
 
@@ -3623,7 +3623,7 @@
 
 **Remember:** Quotienting Siegel upper half-space ℍ<sub>g</sub> by Sp<sub>2g</sub>(ℤ) identifies period matrices with polarized abelian varieties.
 
-*True by definition.* Rank \#2574. MSC 32N15 (Automorphic functions in symmetric domains), 14K10, 32G20. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#2743. MSC 32N15 (Automorphic functions in symmetric domains), 14K10, 32G20. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Siegel modular variety 𝒜<sub>g</sub> = Sp<sub>2g</sub>(ℤ)\\ℍ<sub>g</sub> is the quotient of the Siegel upper half-space of symmetric g × g matrices with positive-definite imaginary part by the integral symplectic group.
 
@@ -3641,7 +3641,7 @@
 
 **Remember:** Enforcing the 1-cocycle law j(γ₁γ₂,z) = j(γ₁,γ₂z)j(γ₂,z) turns automorphic forms into sections of a line bundle on Γ\\D.
 
-*True by definition.* Rank \#5285. MSC 32N05 (General theory of automorphic functions of several complex variables), 32L05. arXiv math.NT, math.CV. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#8989. MSC 32N05 (General theory of automorphic functions of several complex variables), 32L05. arXiv math.NT, math.CV. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A factor of automorphy for a group Γ acting on a complex manifold D is a nowhere-zero holomorphic map j: Γ × D → ℂ\* obeying the cocycle identity j(γ₁γ₂, z) = j(γ₁, γ₂z) j(γ₂, z), such as a power of the Jacobian determinant.
 
@@ -3659,7 +3659,7 @@
 
 **Remember:** Averaging H(γz)(J\_γ(z))<sup>k</sup> over Γ builds weight-k automorphic forms automatically whenever the series converges.
 
-*True by definition.* Rank \#5306. MSC 32N10 (Automorphic forms in several complex variables), 32N15. arXiv math.CV, math.NT. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#10783. MSC 32N10 (Automorphic forms in several complex variables), 32N15. arXiv math.CV, math.NT. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** Given a discrete group Γ acting on a bounded complex domain D and a bounded holomorphic seed function H, the Poincaré series of weight k is θ<sub>k</sub>(z) = ∑<sub>γ ∈ Γ</sub> H(γz) (J\_γ(z))<sup>k</sup>, where J\_γ is the complex Jacobian determinant of γ.
 
@@ -3677,7 +3677,7 @@
 
 **Remember:** Transforming on ℍᵐ under SL₂(𝒪<sub>K</sub>) forces totally positive Fourier exponents, making cusp boundedness automatic for m ≥ 2.
 
-*True by definition.* Rank \#6967. MSC 32N10 (Automorphic forms in several complex variables), 11F41. arXiv math.NT, math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#10051. MSC 32N10 (Automorphic forms in several complex variables), 11F41. arXiv math.NT, math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a totally real number field K of degree m ≥ 2 with ring of integers 𝒪<sub>K</sub>, a Hilbert modular form of weight k is a holomorphic function on ℍᵐ transforming under SL₂(𝒪<sub>K</sub>) via the product of factors (c<sub>j</sub> z<sub>j</sub> + d<sub>j</sub>)<sup>k<sub>j</sub></sup> over all real embeddings.
 
@@ -3695,7 +3695,7 @@
 
 **Remember:** Requiring meromorphic invariance f(γz) = f(z) makes automorphic functions the function field of the quotient Γ\\D.
 
-*True by definition.* Rank \#7961. MSC 32N05 (General theory of automorphic functions of several complex variables), 11F03. arXiv math.CV, math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#6734. MSC 32N05 (General theory of automorphic functions of several complex variables), 11F03. arXiv math.CV, math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** An automorphic function for a discrete group Γ acting holomorphically on a complex domain D ⊂ ℂⁿ is a meromorphic function on D satisfying f(γz) = f(z) for all γ ∈ Γ (with meromorphicity at cusps).
 
@@ -3713,7 +3713,7 @@
 
 **Remember:** Summing exp(πi nᵀτn + 2πi nᵀz) over ℤᵍ produces quasi-periodic entire functions encoding line bundles on tori.
 
-*Makes the theorem clean to state or prove.* Rank \#8670. MSC 32N05 (General theory of automorphic functions of several complex variables), 14K25. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#3908. MSC 32N05 (General theory of automorphic functions of several complex variables), 14K25. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For z ∈ ℂᵍ and a period matrix τ in the Siegel upper half-space ℍ<sub>g</sub> (symmetric g × g matrices with positive definite imaginary part), the Riemann theta function is θ(z, τ) = ∑<sub>n ∈ ℤᵍ</sub> exp(πi nᵀτn + 2πi nᵀz).
 
@@ -3731,7 +3731,7 @@
 
 **Remember:** Symplectic automorphy on Siegel space ℍ<sub>g</sub> for g ≥ 2 forces Fourier positivity at cusps without extra hypotheses.
 
-*Makes the theorem clean to state or prove.* Rank \#11946. MSC 32N10 (Automorphic forms in several complex variables), 32N15. arXiv math.NT, math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#7544. MSC 32N10 (Automorphic forms in several complex variables), 32N15. arXiv math.NT, math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Siegel modular form of degree g ≥ 2 and weight k is a holomorphic function f on the Siegel upper half-space ℍ<sub>g</sub> satisfying f((AZ + B)(CZ + D)⁻¹) = det(CZ + D)<sup>k</sup> f(Z) for all matrices in Sp(2g, ℤ).
 
@@ -3750,7 +3750,7 @@
 
 **Remember:** Expanding f: ℤ<sub>p</sub> → ℚ<sub>p</sub> in integer-valued binomial polynomials C(x,n) equates continuity directly to a<sub>n</sub> → 0.
 
-*Makes the theorem clean to state or prove.* Rank \#4335. MSC 32P05 (Non-Archimedean analysis), 11S80, 46S10. arXiv math.NT, math.FA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#7864. MSC 32P05 (Non-Archimedean analysis), 11S80, 46S10. arXiv math.NT, math.FA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Mahler expansion of a function f: ℤ<sub>p</sub> → ℚ<sub>p</sub> is the series ∑<sub>n ≥ 0</sub> a<sub>n</sub> C(x, n) in the binomial polynomials C(x, n) = x(x−1)⋯(x−n+1)/n!, where a<sub>n</sub> = (Δⁿf)(0) is the nth forward difference at 0.
 
@@ -3769,7 +3769,7 @@
 
 **Remember:** Keeping β strictly closer to α than all conjugates of α forces every K(β)-automorphism to fix α, so K(α) ⊂ K(β).
 
-*Rules out counterexamples.* Rank \#5328. MSC 32P05 (Non-Archimedean analysis), 11S15. arXiv math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#6043. MSC 32P05 (Non-Archimedean analysis), 11S15. arXiv math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** In a complete non-Archimedean valued field K with algebraic closure K̄, an element β lies in the Krasner disc of a separable element α if \|β − α\| &lt; \|σ(α) − α\| for every K-conjugate σ(α) ≠ α.
 
@@ -3787,7 +3787,7 @@
 
 **Remember:** Requiring power-series coefficients to vanish at infinity gives Weierstrass division, making Tate algebras Noetherian UFDs.
 
-*True by definition.* Rank \#5344. MSC 32P05 (Non-Archimedean analysis), 13J07, 37P10. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#9728. MSC 32P05 (Non-Archimedean analysis), 13J07, 37P10. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The ring of restricted power series (Tate algebra) T<sub>n</sub> = K⟨x₁, …, x<sub>n</sub>⟩ over a complete non-Archimedean field K consists of formal power series ∑ a\_ν x<sup>ν</sup> whose coefficients \|a\_ν\| → 0 as \|ν\| → ∞.
 
@@ -3805,7 +3805,7 @@
 
 **Remember:** Taking the largest coefficient absolute value makes the Gauss norm multiplicative on Tate algebras.
 
-*True by definition.* Rank \#10812. MSC 32P05 (Non-Archimedean analysis), 12J25, 13J07. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#11901. MSC 32P05 (Non-Archimedean analysis), 12J25, 13J07. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Let K be a field that is complete for a nontrivial absolute value with \|a + b\| ≤ max(\|a\|, \|b\|). The Tate algebra K⟨T<sub>1</sub>, …, T<sub>n</sub>⟩ is the ring of power series ∑ a<sub>α</sub> T<sup>α</sup> whose coefficients tend to 0. The Gauss norm of such a series f is ‖f‖ = max<sub>α</sub> \|a<sub>α</sub>\|, the largest absolute value of a coefficient.
 
@@ -3826,7 +3826,7 @@
 
 **Remember:** Requiring the Hermitian 2-form to be closed equates all Laplacians and splits cohomology by (p,q)-type.
 
-*Makes the theorem clean to state or prove.* Rank \#136. MSC 32Q15 (Kähler manifolds), 53C55, 58A14. arXiv math.DG, math.CV. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#238. MSC 32Q15 (Kähler manifolds), 53C55, 58A14. arXiv math.DG, math.CV. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A Kähler manifold is a complex manifold with a Hermitian metric whose associated 2-form ω is closed. Equivalently, the complex structure is parallel for the Levi-Civita connection of the metric.
 
@@ -3844,7 +3844,7 @@
 
 **Remember:** Vanishing positive coherent cohomology makes global sections exact and lifts sections from subvarieties.
 
-*True by definition.* Rank \#274. MSC 32Q28 (Stein manifolds), 32C35. arXiv math.CV. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#1990. MSC 32Q28 (Stein manifolds), 32C35. arXiv math.CV. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The cohomological definition calls a complex manifold Stein when every coherent analytic sheaf, one locally given by finitely presented modules over holomorphic functions, has zero cohomology in all positive degrees.
 
@@ -3862,7 +3862,7 @@
 
 **Remember:** Requiring the Kähler 2-form to have integral periods yields an ample line bundle for Kodaira embedding.
 
-*Rules out counterexamples.* Rank \#375. MSC 32Q40 (Embedding theorems for complex manifolds), 32J27. arXiv math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Rules out counterexamples.* Rank \#3396. MSC 32Q40 (Embedding theorems for complex manifolds), 32J27. arXiv math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Hodge metric is a Kähler metric whose Kähler form, the closed positive two-form of the metric, has integer integrals over every integral two-cycle.
 
@@ -3882,7 +3882,7 @@
 
 **Remember:** Requiring compatible g, J, and closed ω forces ∇J = 0 and gives local Kähler potentials ω = i∂∂̄u.
 
-*True by definition.* Rank \#376. MSC 32Q15 (Kähler manifolds), 53C55, 51H25. arXiv math.DG, math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#419. MSC 32Q15 (Kähler manifolds), 53C55, 51H25. arXiv math.DG, math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Kähler manifold is a smooth manifold equipped with mutually compatible complex structure J, Riemannian metric g, and closed symplectic 2-form ω(u, v) = g(Ju, v).
 
@@ -3901,7 +3901,7 @@
 
 **Remember:** When ω(v, Jw) is a Riemannian metric, every closed J-curve has energy ω(A), giving Gromov compactness bounds.
 
-*True by definition.* Rank \#1378. MSC 32Q65 (Pseudoholomorphic curves), 53D45. arXiv math.SG, math.DG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#5692. MSC 32Q65 (Pseudoholomorphic curves), 53D45. arXiv math.SG, math.DG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An almost complex structure J squares to −1 on each tangent space. It is compatible with ω when g(v,w) = ω(v,Jw) is a Riemannian metric. A J-holomorphic curve is a map u from a Riemann surface with complex linear differential, and its energy is ½∫\|du\|² in g.
 
@@ -3922,7 +3922,7 @@
 
 **Remember:** Closing the Kähler two-form equates ∂ and ∂̄ Laplacians, so every exact pure-type form is globally ∂∂̄u.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#1391. MSC 32Q15 (Kähler manifolds). arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Rules out counterexamples. Confidence: medium.* Rank \#6158. MSC 32Q15 (Kähler manifolds). arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A Hermitian metric on a complex manifold is Kähler when its associated real two-form is closed.
 
@@ -3938,7 +3938,7 @@
 
 **Remember:** Measuring the polynomial growth rate of plurigenera h⁰(X, K<sub>X</sub><sup>⊗m</sup>) gives a bimeromorphic invariant κ(X) ∈ {−∞,0,…,n}.
 
-*Makes the theorem clean to state or prove.* Rank \#1400. MSC 32Q57 (Classification theorems for complex manifolds), 14E05, 32J18. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#1885. MSC 32Q57 (Classification theorems for complex manifolds), 14E05, 32J18. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Kodaira dimension κ(X) of a compact complex n-manifold X is −∞ if all plurigenera P<sub>m</sub> = h⁰(X, K<sub>X</sub><sup>⊗m</sup>) vanish, and otherwise the maximal dimension of the images of X under the m-canonical maps φ<sub>\|mK<sub>X</sub>\|</sub> (so P<sub>m</sub> grows like m<sup>κ(X)</sup>).
 
@@ -3956,7 +3956,7 @@
 
 **Remember:** Conjugation pairs harmonic (p,q)- and (q,p)-forms on compact Kähler manifolds, forcing every odd Betti number even.
 
-*Rules out counterexamples.* Rank \#1906. MSC 32Q15 (Kähler manifolds). arXiv math.CV. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Rules out counterexamples.* Rank \#1721. MSC 32Q15 (Kähler manifolds). arXiv math.CV. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A Hermitian metric on a complex manifold is Kähler when its imaginary part, a real two-form, is closed.
 
@@ -3972,7 +3972,7 @@
 
 **Remember:** Requiring −K<sub>X</sub> ample makes c₁(X) &gt; 0, forcing Fano manifolds to be simply connected, rationally connected, and bounded.
 
-*True by definition.* Rank \#1920. MSC 32Q10 (Positive curvature complex manifolds), 14J45. arXiv math.AG, math.DG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#4750. MSC 32Q10 (Positive curvature complex manifolds), 14J45. arXiv math.AG, math.DG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Fano manifold is a compact complex manifold X whose anticanonical line bundle K<sub>X</sub>\* = det(T<sub>X</sub>) is ample (equivalently, c₁(X) is represented by a Kähler form).
 
@@ -3990,7 +3990,7 @@
 
 **Remember:** Requiring K<sub>X</sub> ≅ 𝒪<sub>X</sub> and h¹(X,𝒪<sub>X</sub>) = 0 isolates K3 surfaces, which are all Kähler and belong to one diffeomorphism class.
 
-*True by definition.* Rank \#1937. MSC 32Q57 (Classification theorems for complex manifolds), 14J28, 32Q25. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#1259. MSC 32Q57 (Classification theorems for complex manifolds), 14J28, 32Q25. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A complex K3 surface is a compact connected complex surface X with trivial canonical bundle K<sub>X</sub> ≅ 𝒪<sub>X</sub> and vanishing irregularity h¹(X, 𝒪<sub>X</sub>) = 0 (equivalently, simply connected with trivial K<sub>X</sub>).
 
@@ -4009,7 +4009,7 @@
 
 **Remember:** Bounding target Gaussian curvature below −1 makes Δ log u ≥ 2(u − 1), forcing every disc map to shrink Poincaré distance.
 
-*Rules out counterexamples.* Rank \#2589. MSC 32Q05 (Negative curvature complex manifolds), 30C80, 32Q45. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#6713. MSC 32Q05 (Negative curvature complex manifolds), 30C80, 32Q45. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A Hermitian metric σ on a Riemann surface (or complex manifold) has Gaussian (or holomorphic sectional) curvature bounded above by −1 if its curvature is everywhere at least as negative as the Poincaré metric on the unit disc.
 
@@ -4027,7 +4027,7 @@
 
 **Remember:** Defining primitive harmonic forms as orthogonal to ω-wedges splits every Kähler class cleanly via Hard Lefschetz.
 
-*True by definition.* Rank \#3429. MSC 32Q15 (Kähler manifolds). arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#6258. MSC 32Q15 (Kähler manifolds). arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** On a compact Kähler manifold, let L be the operator that wedges a form with the Kähler form. A harmonic form is primitive when the adjoint of L kills it, that is, when it is orthogonal to the image of L. A cohomology class is primitive when its harmonic representative is.
 
@@ -4043,7 +4043,7 @@
 
 **Remember:** Translation invariance along iℝⁿ forces a tube domain's holomorphy envelope to be the tube over the convex hull.
 
-*True by definition.* Rank \#4361. MSC 32Q02 (Special domains (Reinhardt, Hartogs, circular, tube, etc.) in ℂ<sup>n</sup> and complex manifolds), 32D10, 32A10. arXiv math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#11383. MSC 32Q02 (Special domains (Reinhardt, Hartogs, circular, tube, etc.) in ℂ<sup>n</sup> and complex manifolds), 32D10, 32A10. arXiv math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A tube domain in ℂⁿ is an open set of the form T\_ω = ω + iℝⁿ built over a connected open base ω ⊂ ℝⁿ.
 
@@ -4061,7 +4061,7 @@
 
 **Remember:** Vanishing H¹(X,𝒪) and H²(X,𝒪) in the exponential sequence makes c₁ identify Stein line bundles with H²(X,ℤ).
 
-*True by definition.* Rank \#4375. MSC 32Q28 (Stein manifolds), 32E10. arXiv math.CV. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#6686. MSC 32Q28 (Stein manifolds), 32E10. arXiv math.CV. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The analytic Picard group of X is the group of holomorphic line bundles up to isomorphism under tensor product, equal to H¹(X,𝒪\*) for nowhere-zero holomorphic functions 𝒪\*. The exponential sequence makes H¹(X,𝒪) → Pic(X) → H²(X,ℤ) → H²(X,𝒪) exact, with the first Chern class as the middle map (our own).
 
@@ -4079,7 +4079,7 @@
 
 **Remember:** Orienting every J-complex line by (v, Jv) makes every isolated meeting of two J-curves in a 4-fold count positively.
 
-*Rules out counterexamples.* Rank \#4403. MSC 32Q65 (Pseudoholomorphic curves), 57K43. arXiv math.SG, math.GT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#7113. MSC 32Q65 (Pseudoholomorphic curves), 57K43. arXiv math.SG, math.GT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** On an almost complex 4-manifold, J gives a complex orientation to each tangent space and to each J-complex line in it: (v, Jv) is a positive basis of a line. Each tangent plane of a J-holomorphic curve is a J-complex line, so the curve carries this orientation.
 
@@ -4098,7 +4098,7 @@
 
 **Remember:** Relaxing holomorphic charts to pointwise J² = −Id splits T\_ℂM into ±i bundles, defining orientations and Chern classes.
 
-*True by definition.* Rank \#5370. MSC 32Q60 (Almost complex manifolds), 53C15. arXiv math.DG, math.SG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#9011. MSC 32Q60 (Almost complex manifolds), 53C15. arXiv math.DG, math.SG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An almost complex structure on a smooth 2n-manifold M is a smooth bundle endomorphism J: TM → TM satisfying J² = −Id, turning TM into a complex vector bundle of rank n without requiring holomorphic coordinate charts.
 
@@ -4116,7 +4116,7 @@
 
 **Remember:** Viewing bundle isomorphisms as sections of a homogeneous fiber bundle turns Grauert's Oka principle into uniqueness.
 
-*True by definition.* Rank \#5387. MSC 32Q56 (Oka principle and Oka manifolds). arXiv math.CV. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#11508. MSC 32Q56 (Oka principle and Oka manifolds). arXiv math.CV. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The isomorphism bundle of two holomorphic vector bundles of equal rank has, at each point, the invertible linear maps between their fibers. A continuous or holomorphic bundle isomorphism is exactly a continuous or holomorphic section of it (our own).
 
@@ -4135,7 +4135,7 @@
 
 **Remember:** A strictly plurisubharmonic exhaustion has no interior maximum on complex curves, ruling out compact submanifolds.
 
-*Rules out counterexamples.* Rank \#6152. MSC 32Q28 (Stein manifolds), 32U10. arXiv math.CV. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#12352. MSC 32Q28 (Stein manifolds), 32U10. arXiv math.CV. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A complex manifold is Stein if it admits a smooth exhaustion function, one with compact sublevel sets, that is strictly plurisubharmonic: its complex Hessian is positive definite everywhere.
 
@@ -4151,7 +4151,7 @@
 
 **Remember:** Bounding holomorphic sectional curvature below −c &lt; 0 bounds disc derivatives by Ahlfors–Schwarz, giving hyperbolicity.
 
-*Rules out counterexamples.* Rank \#6169. MSC 32Q45 (Hyperbolic and Kobayashi hyperbolic manifolds). arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#12156. MSC 32Q45 (Hyperbolic and Kobayashi hyperbolic manifolds). arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Let v be a tangent vector at a point x of a complex manifold. Its infinitesimal Kobayashi length is the infimum of 1/r over r &gt; 0 and holomorphic maps f from the unit disc with f(0) = x and f′(0) = rv. A vector is short exactly when some disc moves fast in its direction.
 
@@ -4167,7 +4167,7 @@
 
 **Remember:** Vanishing higher cohomology of holomorphic form sheaves turns global holomorphic de Rham cohomology into H\*(X,ℂ).
 
-*Makes the theorem clean to state or prove.* Rank \#6988. MSC 32Q28 (Stein manifolds), 32E10. arXiv math.CV. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#12498. MSC 32Q28 (Stein manifolds), 32E10. arXiv math.CV. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The holomorphic de Rham cohomology of a complex manifold is the cohomology of the complex of global holomorphic forms with the exterior derivative. In each degree it is the closed holomorphic forms modulo the derivatives of global holomorphic forms.
 
@@ -4185,7 +4185,7 @@
 
 **Remember:** Exponentiating Lie algebra flows builds a dominating spray on every homogeneous manifold, proving it is Oka.
 
-*Makes the theorem clean to state or prove.* Rank \#7004. MSC 32Q56 (Oka principle and Oka manifolds). arXiv math.CV. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#9266. MSC 32Q56 (Oka principle and Oka manifolds). arXiv math.CV. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A dominating spray on Y is a holomorphic map s from a holomorphic vector bundle over Y to Y, sending each zero vector over y to y. Its derivative along each fiber at zero must reach every tangent direction at y.
 
@@ -4203,7 +4203,7 @@
 
 **Remember:** Deforming ∂̄ + a linearly to a holomorphic ∂̄ keeps Fredholm index fixed, yielding the Riemann–Roch dimension formula.
 
-*True by definition.* Rank \#7027. MSC 32Q65 (Pseudoholomorphic curves), 58J20. arXiv math.SG, math.DG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#8880. MSC 32Q65 (Pseudoholomorphic curves), 58J20. arXiv math.SG, math.DG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A real linear Cauchy–Riemann operator on a complex bundle E over a Riemann surface has the form ∂̄ + a. Here ∂̄ comes from a holomorphic structure on E, and a is a real linear term with no derivatives. Any two such operators differ by such a term, so they form a convex space.
 
@@ -4221,7 +4221,7 @@
 
 **Remember:** Requiring ∫ω = 0 on all 2-spheres forbids positive-energy J-sphere bubbles, giving smooth convergence of J-curves.
 
-*Rules out counterexamples.* Rank \#7985. MSC 32Q65 (Pseudoholomorphic curves), 53D35. arXiv math.SG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#12565. MSC 32Q65 (Pseudoholomorphic curves), 53D35. arXiv math.SG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A symplectic manifold (M,ω) is symplectically aspherical when ω integrates to zero over every map of a 2-sphere into M. An almost complex structure J is ω-tame when ω(v,Jv) &gt; 0 for every nonzero tangent vector v.
 
@@ -4239,7 +4239,7 @@
 
 **Remember:** Reading overlap differences fᵢ − fⱼ as a cocycle in H¹(M, 𝒪) makes Stein vanishing solve additive Cousin data.
 
-*Makes the theorem clean to state or prove.* Rank \#8692. MSC 32Q28 (Stein manifolds), 32E10. arXiv math.CV. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#12865. MSC 32Q28 (Stein manifolds), 32E10. arXiv math.CV. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** First Cousin data on a complex manifold M are meromorphic functions fᵢ on the sets Uᵢ of an open cover whose differences fᵢ − fⱼ are holomorphic on overlaps. These differences form a cocycle, which has a class in H¹(M, 𝒪) for the sheaf 𝒪 of holomorphic functions.
 
@@ -4257,7 +4257,7 @@
 
 **Remember:** A compact manifold is Kobayashi hyperbolic iff it is Brody hyperbolic—carrying no nonconstant maps from ℂ.
 
-*Rules out counterexamples.* Rank \#9460. MSC 32Q45 (Hyperbolic and Kobayashi hyperbolic manifolds). arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#13332. MSC 32Q45 (Hyperbolic and Kobayashi hyperbolic manifolds). arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A complex manifold is Brody hyperbolic if every holomorphic map from ℂ into it is constant, and Kobayashi hyperbolic if its Kobayashi pseudodistance separates points. That pseudodistance is the infimum of total hyperbolic lengths of chains of holomorphic discs joining the two points.
 
@@ -4275,7 +4275,7 @@
 
 **Remember:** Projecting polynomial zeros by z ↦ log\|z\| aligns with Reinhardt domains of holomorphy, making complement pieces convex.
 
-*Makes the theorem clean to state or prove.* Rank \#9481. MSC 32Q02 (Special domains (Reinhardt, Hartogs, circular, tube, etc.) in ℂ<sup>n</sup> and complex manifolds), 32D10. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#10948. MSC 32Q02 (Special domains (Reinhardt, Hartogs, circular, tube, etc.) in ℂ<sup>n</sup> and complex manifolds), 32D10. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A Laurent polynomial p is a polynomial that also allows negative powers of the variables. Its amoeba is the image of its zeros with all coordinates nonzero under the map taking each coordinate z to log\|z\|. This map turns the absolute value of each monomial into the exponential of a linear function.
 
@@ -4291,7 +4291,7 @@
 
 **Remember:** Positive complex Hessians cap Morse indices at n, giving every Stein n-fold a cell complex of dimension ≤ n.
 
-*True by definition.* Rank \#10154. MSC 32Q28 (Stein manifolds), 32Q55. arXiv math.DG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#13013. MSC 32Q28 (Stein manifolds), 32Q55. arXiv math.DG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A complex manifold of dimension n is Stein if it has a smooth exhaustion function, one with compact sublevel sets, with nondegenerate critical points and positive definite complex Hessian.
 
@@ -4310,7 +4310,7 @@
 
 **Remember:** Keeping boundary points positively separated in Kobayashi distance extends punctured-disc maps across the puncture.
 
-*Rules out counterexamples.* Rank \#10177. MSC 32Q45 (Hyperbolic and Kobayashi hyperbolic manifolds). arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#11891. MSC 32Q45 (Hyperbolic and Kobayashi hyperbolic manifolds). arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let U be open in a compact complex manifold X, and let d be the Kobayashi distance of U, built from chains of holomorphic discs in U. U is hyperbolically embedded in X if any two distinct points of its closure have neighborhoods whose parts in U are a positive d-distance apart.
 
@@ -4329,7 +4329,7 @@
 
 **Remember:** Requiring one injective point rules out multiply covered curves and makes moduli spaces smooth for generic J.
 
-*Rules out counterexamples.* Rank \#11958. MSC 32Q65 (Pseudoholomorphic curves), 58D27. arXiv math.SG, math.DG. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#11580. MSC 32Q65 (Pseudoholomorphic curves), 58D27. arXiv math.SG, math.DG. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A J-holomorphic curve is simple, or somewhere injective, when some point z has du(z) ≠ 0 and is the only point mapped to u(z). Every nonconstant closed J-curve is a simple curve composed with a branched cover of Riemann surfaces.
 
@@ -4347,7 +4347,7 @@
 
 **Remember:** Quotienting ℂ² by finite subgroups of SU(2) yields rational double points whose minimal resolution trees are ADE diagrams.
 
-*Makes the theorem clean to state or prove.* Rank \#688. MSC 32S25 (Complex surface and hypersurface singularities), 14J17, 14B05. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#2621. MSC 32S25 (Complex surface and hypersurface singularities), 14J17, 14B05. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Du Val (Kleinian or simple) surface singularity is a 2-dimensional quotient singularity ℂ²/Γ for a finite subgroup Γ ⊂ SU(2), equivalently a rational double point (canonical surface singularity).
 
@@ -4365,7 +4365,7 @@
 
 **Remember:** Sweeping a pencil of hyperplane sections tracks vanishing spheres through nodes, yielding exact homology monodromy.
 
-*Makes the theorem clean to state or prove.* Rank \#992. MSC 32S50 (Topological aspects of complex singularities: Lefschetz theorems, topological classification, invariants), 32S30, 14D05. arXiv math.AG, math.GT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#4118. MSC 32S50 (Topological aspects of complex singularities: Lefschetz theorems, topological classification, invariants), 32S30, 14D05. arXiv math.AG, math.GT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Lefschetz pencil is a generic 1-parameter family of hyperplane sections of a projective manifold whose only singular fibers have ordinary double points (nondegenerate quadratic critical points).
 
@@ -4384,7 +4384,7 @@
 
 **Remember:** Recording how fibers or solutions transform along loops around singular loci turns multivaluedness into a π₁-representation.
 
-*True by definition.* Rank \#1415. MSC 32S40 (Monodromy; relations with differential equations and D-modules (complex-analytic aspects)), 32S55, 34M35. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1277. MSC 32S40 (Monodromy; relations with differential equations and D-modules (complex-analytic aspects)), 32S55, 34M35. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The monodromy representation of a locally trivial family or flat connection over a base S\\Σ sends each loop in π₁(S\\Σ) to the automorphism induced by parallel transport (analytic continuation) on a fixed reference fiber.
 
@@ -4403,7 +4403,7 @@
 
 **Remember:** Allowing simple poles in both ω and dω along a normal-crossings divisor D makes Ω\*(log D) compute H\*(X\\D, ℂ).
 
-*True by definition.* Rank \#1950. MSC 32S22 (Relations with arrangements of hyperplanes), 32S35, 14F40. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#6370. MSC 32S22 (Relations with arrangements of hyperplanes), 32S35, 14F40. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Given a reduced divisor D in a complex manifold X, a meromorphic p-form ω holomorphic on X\\D has a logarithmic pole along D (lies in Ω<sup>p</sup><sub>X</sub>(log D)) if both ω and dω have poles of order at most 1 along D.
 
@@ -4422,7 +4422,7 @@
 
 **Remember:** Intersecting a tiny nonzero level with a small ball makes an isolated critical point's Milnor fiber a sphere wedge.
 
-*Rules out counterexamples.* Rank \#2606. MSC 32S55 (Milnor fibration; relations with knot theory). arXiv math.CV. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#5059. MSC 32S55 (Milnor fibration; relations with knot theory). arXiv math.CV. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A holomorphic function f with f(0) = 0 has an isolated critical point at zero if its first derivatives vanish together there and nowhere else nearby. Its Milnor fiber is a small nonzero level set inside a small ball, with the ball chosen first.
 
@@ -4442,7 +4442,7 @@
 
 **Remember:** Demanding finitely many nearby isomorphism classes (0-modality) restricts all hypersurface germs to ADE normal forms.
 
-*Rules out counterexamples.* Rank \#2622. MSC 32S25 (Complex surface and hypersurface singularities), 32S30, 58K40. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#3827. MSC 32S25 (Complex surface and hypersurface singularities), 32S30, 58K40. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An isolated hypersurface singularity germ f: (ℂⁿ, 0) → (ℂ, 0) is simple (0-modal) if every sufficiently small perturbation of f falls into only finitely many right-equivalence isomorphism classes.
 
@@ -4460,7 +4460,7 @@
 
 **Remember:** Intersecting z₀<sup>a₀</sup> + ⋯ + z<sub>n</sub><sup>a<sub>n</sub></sup> = 0 with a sphere gives explicit algebraic links realizing exotic 7-spheres.
 
-*Makes the theorem clean to state or prove.* Rank \#2639. MSC 32S50 (Topological aspects of complex singularities: Lefschetz theorems, topological classification, invariants), 32S55, 57R55. arXiv math.GT, math.AG. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#5985. MSC 32S50 (Topological aspects of complex singularities: Lefschetz theorems, topological classification, invariants), 32S55, 57R55. arXiv math.GT, math.AG. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A Brieskorn–Pham manifold Σ(a₀, …, a<sub>n</sub>) is the smooth (2n−1)-dimensional link obtained by intersecting the complex hypersurface z₀<sup>a₀</sup> + z₁<sup>a₁</sup> + ⋯ + z<sub>n</sub><sup>a<sub>n</sub></sup> = 0 in ℂ<sup>n+1</sup> with a small sphere around the origin.
 
@@ -4479,7 +4479,7 @@
 
 **Remember:** Demanding R<sup>i</sup> f\_\* 𝒪<sub>Y</sub> = 0 (i &gt; 0) lets a singular variety inherit the holomorphic cohomology of its resolution.
 
-*True by definition.* Rank \#3453. MSC 32S20 (Global theory of complex singularities; cohomological properties), 14B05. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#9067. MSC 32S20 (Global theory of complex singularities; cohomological properties), 14B05. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A normal complex analytic variety X has rational singularities if for some (equivalently every) resolution of singularities f: Y → X, the higher direct image sheaves R<sup>i</sup> f\_\* 𝒪<sub>Y</sub> vanish for all i &gt; 0.
 
@@ -4498,7 +4498,7 @@
 
 **Remember:** Encoding hyperplane intersections in a poset L(𝒜) fixes the entire cohomology ring H\*(ℂⁿ\\⋃H<sub>i</sub>, ℤ) combinatorially.
 
-*Makes the theorem clean to state or prove.* Rank \#3473. MSC 32S22 (Relations with arrangements of hyperplanes), 52C35. arXiv math.CO, math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#9396. MSC 32S22 (Relations with arrangements of hyperplanes), 52C35. arXiv math.CO, math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The intersection semilattice L(𝒜) of a finite complex hyperplane arrangement 𝒜 in ℂⁿ is the set of all nonempty intersections (flats) of hyperplanes in 𝒜, ordered by reverse inclusion.
 
@@ -4517,7 +4517,7 @@
 
 **Remember:** Forbidding zero-real-part eigenvalues (or integer resonances) conjugates a vector field locally to its linear part.
 
-*Rules out counterexamples.* Rank \#3495. MSC 32S65 (Singularities of holomorphic vector fields and foliations), 37C15. arXiv math.DS, math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Rules out counterexamples.* Rank \#6955. MSC 32S65 (Singularities of holomorphic vector fields and foliations), 37C15. arXiv math.DS, math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** An isolated singularity (equilibrium) of a vector field is hyperbolic if no eigenvalue of its linear part has zero real part; in the holomorphic Poincaré domain (convex hull of eigenvalues avoiding 0), it is nonresonant if no λ<sub>i</sub> equals ∑ m<sub>j</sub> λ<sub>j</sub> for integers m<sub>j</sub> ≥ 0 with ∑ m<sub>j</sub> ≥ 2.
 
@@ -4536,7 +4536,7 @@
 
 **Remember:** Defining μ as dim 𝒪/(∂f) turns disjoint sums f + g into tensor products, so μ(f + g) = μ(f)μ(g) instantly.
 
-*True by definition.* Rank \#4419. MSC 32S05 (Local complex singularities). arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#11049. MSC 32S05 (Local complex singularities). arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** At an isolated critical point, the Milnor number μ is the complex dimension of the Jacobian algebra, the holomorphic germs modulo the ideal generated by the first partial derivatives.
 
@@ -4554,7 +4554,7 @@
 
 **Remember:** Computing the resolution graph's fundamental group makes a simply connected link force a normal surface germ smooth.
 
-*Rules out counterexamples.* Rank \#4440. MSC 32S25 (Complex surface and hypersurface singularities), 32S05. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#7899. MSC 32S25 (Complex surface and hypersurface singularities), 32S05. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A complex surface germ is normal if its local ring is a domain that contains every fraction satisfying a monic polynomial over the ring. Its link is its intersection with a small sphere centered at the point.
 
@@ -4572,7 +4572,7 @@
 
 **Remember:** Blowing up points until strict and exceptional branches cross normally turns any plane curve equation into a monomial.
 
-*Rules out counterexamples.* Rank \#5407. MSC 32S45 (Modifications; resolution of singularities (complex-analytic aspects)), 32S05. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#8569. MSC 32S45 (Modifications; resolution of singularities (complex-analytic aspects)), 32S05. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An embedded resolution of a reduced plane curve germ is a sequence of point blowups with the following property. The strict transform of the curve, the closure of its preimage away from the blown-up points, and the exceptional curves together form locally a union of coordinate axes. In particular, the strict transform is smooth and crosses each exceptional curve transversely.
 
@@ -4592,7 +4592,7 @@
 
 **Remember:** Tracking d intersection points of a moving line traces a braid in B<sub>d</sub> whose action presents π₁(ℂ²\\C).
 
-*Makes the theorem clean to state or prove.* Rank \#6184. MSC 32S50 (Topological aspects of complex singularities: Lefschetz theorems, topological classification, invariants), 20F36, 14H30. arXiv math.GT, math.AG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#3840. MSC 32S50 (Topological aspects of complex singularities: Lefschetz theorems, topological classification, invariants), 20F36, 14H30. arXiv math.GT, math.AG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Given a degree-d plane algebraic curve C ⊂ ℂ², a generic linear projection C → ℂ is a d-sheeted branched cover whose monodromy around the branch points assigns each loop a braid in the Artin braid group B<sub>d</sub>.
 
@@ -4611,7 +4611,7 @@
 
 **Remember:** Bounding dim(𝒪/J<sub>f</sub>) = μ forces 𝔪<sup>μ+1</sup> ⊂ 𝔪J<sub>f</sub>, so Taylor terms through degree μ+1 fix f up to coordinate change.
 
-*Rules out counterexamples.* Rank \#8005. MSC 32S05 (Local complex singularities). arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#10603. MSC 32S05 (Local complex singularities). arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A germ f is right determined to degree k if every germ with the same Taylor coefficients through degree k becomes f after a local coordinate change. The Milnor number μ of f is the dimension of the space of germs modulo the ideal of first derivatives of f.
 
@@ -4627,7 +4627,7 @@
 
 **Remember:** Euler's identity puts weighted homogeneous f inside its Jacobian ideal, forcing its Milnor and Tjurina numbers equal.
 
-*True by definition.* Rank \#8717. MSC 32S05 (Local complex singularities). arXiv math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#11018. MSC 32S05 (Local complex singularities). arXiv math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A polynomial f in x₁, …, xₙ is weighted homogeneous of degree d if there are positive integer weights wᵢ with f(tʷ¹x₁, …, tʷⁿxₙ) = tᵈ f(x) for every t. Equivalently, every monomial of f has the same weighted degree d.
 
@@ -4645,7 +4645,7 @@
 
 **Remember:** Monomializing f and the Jacobian on a log resolution turns the L² integrability threshold into min (k+1)/m.
 
-*True by definition.* Rank \#11640. MSC 32S05 (Local complex singularities). arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#11827. MSC 32S05 (Local complex singularities). arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The complex singularity exponent of a holomorphic germ f at zero is the supremum of real c ≥ 0 for which \|f\|⁻²ᶜ is integrable near zero. A log resolution π is a proper holomorphic map from a complex manifold that is an isomorphism away from the zero set of f. Near each point upstairs, f ∘ π and the Jacobian determinant of π are monomials times nonvanishing functions in one set of coordinates.
 
@@ -4664,7 +4664,7 @@
 
 **Remember:** Measuring δ = dim(B/𝒪) on a curve's integral closure makes union singularities satisfy δ(C∪D) = δ(C)+δ(D)+I(C,D).
 
-*Makes the theorem clean to state or prove.* Rank \#11970. MSC 32S05 (Local complex singularities). arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#12075. MSC 32S05 (Local complex singularities). arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let O be the local ring of a reduced complex curve germ, and B its integral closure in its total ring of fractions. B is the ring of the normalization of the curve. The delta invariant δ is the complex dimension of B/O, so it counts the functions that the normalization adds.
 
@@ -4680,7 +4680,7 @@
 
 **Remember:** Requiring compact holomorphic hulls K̂\_Ω turns maximal non-extendable domains into a checkable compactness test.
 
-*True by definition.* Rank \#1424. MSC 32T05 (Domains of holomorphy), 32E05. arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#3348. MSC 32T05 (Domains of holomorphy), 32E05. arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A domain Ω ⊂ ℂⁿ is holomorphically convex if for every compact subset K ⊂ Ω, its holomorphically convex hull {z ∈ Ω : \|f(z)\| ≤ sup<sub>K</sub> \|f\| for all holomorphic f on Ω} is compact in Ω. A domain of holomorphy is an open set admitting no larger connected domain to which every holomorphic function extends.
 
@@ -4699,7 +4699,7 @@
 
 **Remember:** Requiring a smooth exhaustion with i∂∂̄ψ &gt; 0 makes Stein manifolds equivalent to strict pseudoconvexity.
 
-*True by definition.* Rank \#3519. MSC 32T15 (Strongly pseudoconvex domains), 32Q28. arXiv math.CV. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#10888. MSC 32T15 (Strongly pseudoconvex domains), 32Q28. arXiv math.CV. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A complex manifold M is strongly (strictly) pseudoconvex if it admits a smooth exhaustion function ψ : M → ℝ (every sublevel {ψ ≤ c} is compact) that is strongly plurisubharmonic, meaning its Levi form i∂∂̄ψ is positive definite everywhere.
 
@@ -4717,7 +4717,7 @@
 
 **Remember:** A tube ω + iℝⁿ has boundary distance depending only on Re z, so Oka's log-distance makes ω convex.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#6196. MSC 32T05 (Domains of holomorphy), 32E40. arXiv math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12420. MSC 32T05 (Domains of holomorphy), 32E40. arXiv math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A tube is the set of all points of ℂⁿ whose real parts lie in a connected open subset of ℝⁿ, its base.
 
@@ -4733,7 +4733,7 @@
 
 **Remember:** Smoothing a psh exhaustion and cutting at regular values exhausts any pseudoconvex domain by strict ones.
 
-*True by definition.* Rank \#7048. MSC 32T05 (Domains of holomorphy), 32T15, 32T35. arXiv math.CV. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#11782. MSC 32T05 (Domains of holomorphy), 32T15, 32T35. arXiv math.CV. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A domain in ℂⁿ is pseudoconvex if it has a plurisubharmonic exhaustion, a continuous function with compact sublevel sets that is subharmonic on every complex line. A smooth function is strictly plurisubharmonic if its complex Hessian is positive definite everywhere, so its smooth level sets have positive Levi form.
 
@@ -4749,7 +4749,7 @@
 
 **Remember:** A peak function f(x) = 1 with \|f\| &lt; 1 elsewhere forces x into every maximizing set, pinning down Shilov's.
 
-*True by definition.* Rank \#7065. MSC 32T40 (Peak functions), 46J15. arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#6427. MSC 32T40 (Peak functions), 46J15. arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For a uniform algebra A ⊆ C(X) (such as A(Ω) = O(Ω) ∩ C(Ω̄) on a bounded domain Ω ⊂ ℂⁿ), a point x ∈ X is a peak point if some f ∈ A satisfies f(x) = 1 and \|f(y)\| &lt; 1 for all y ≠ x. The Shilov boundary is the smallest closed subset F ⊆ X on which every f ∈ A attains its maximum modulus.
 
@@ -4768,7 +4768,7 @@
 
 **Remember:** Characterizing domains of holomorphy by plurisubharmonic boundary distance makes increasing unions immediate.
 
-*Makes the theorem clean to state or prove.* Rank \#8025. MSC 32T05 (Domains of holomorphy), 32E40. arXiv math.CV. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#11506. MSC 32T05 (Domains of holomorphy), 32E40. arXiv math.CV. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** An increasing sequence of domains G<sub>1</sub> ⊂ G<sub>2</sub> ⊂ … in ℂⁿ is an exhaustion of their union G = ⋃<sub>k</sub> G<sub>k</sub>. Each G<sub>k</sub> is pseudoconvex when −log dist(z, ∂G<sub>k</sub>) is plurisubharmonic.
 
@@ -4786,7 +4786,7 @@
 
 **Remember:** Forcing a limit analytic disc to stay inside Ω whenever its rim does turns pseudoconvexity into a 1D disc test.
 
-*True by definition.* Rank \#8740. MSC 32T05 (Domains of holomorphy), 32T35. arXiv math.CV. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#8051. MSC 32T05 (Domains of holomorphy), 32T35. arXiv math.CV. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A continuous family of analytic discs Q(t) = {φ(u, t) : \|u\| ≤ 1} (holomorphic in \|u\| &lt; 1 for each t ∈ \[0,1\]) with boundary rims B(t) = {φ(u, t) : \|u\| = 1} is an Oka disc family in D if Q(t) ⊂ D for all t &gt; 0 and B(0) ⊂ D. The domain D is Oka pseudoconvex if Q(0) ⊂ D holds for every such family.
 
@@ -4805,7 +4805,7 @@
 
 **Remember:** A psh exhaustion attains maxima on disc rims, trapping every holomorphic disc inside one compact sublevel.
 
-*True by definition.* Rank \#8760. MSC 32T05 (Domains of holomorphy), 32T35. arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#12321. MSC 32T05 (Domains of holomorphy), 32T35. arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A domain is pseudoconvex if it has a plurisubharmonic exhaustion, a continuous real function with compact sublevel sets that satisfies the subharmonic mean inequality along holomorphic disks.
 
@@ -4825,7 +4825,7 @@
 
 **Remember:** Defining pseudoconvexity by a smooth psh exhaustion ψ with compact {ψ ≤ c} avoids boundary smoothness.
 
-*True by definition.* Rank \#9501. MSC 32T35 (Exhaustion functions), 32T05. arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#12494. MSC 32T35 (Exhaustion functions), 32T05. arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A domain X ⊂ ℂⁿ (or complex manifold) is weakly pseudoconvex if it admits a smooth (or continuous) plurisubharmonic exhaustion function ψ : X → ℝ such that every sublevel set {z ∈ X : ψ(z) ≤ c} is compact in X.
 
@@ -4844,7 +4844,7 @@
 
 **Remember:** Positive Levi Hessian on complex tangents forces a positive Laplacian along any boundary disc, ruling it out.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#9518. MSC 32T15 (Strongly pseudoconvex domains), 32T05. arXiv math.CV. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples. Confidence: medium.* Rank \#12727. MSC 32T15 (Strongly pseudoconvex domains), 32T05. arXiv math.CV. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Let a smooth boundary be ρ = 0, with ρ negative inside and with nonzero gradient. A complex tangent vector is a tangent vector to the boundary that stays tangent after multiplication by i. The boundary is strongly pseudoconvex if the complex Hessian of ρ is positive on every nonzero complex tangent vector.
 
@@ -4860,7 +4860,7 @@
 
 **Remember:** Cutting domains by finitely many \|f<sub>j</sub>\| &lt; 1 builds nested analytic polyhedra exhausting any holomorphy domain.
 
-*Makes the theorem clean to state or prove.* Rank \#10196. MSC 32T05 (Domains of holomorphy), 32E20. arXiv math.CV. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#11266. MSC 32T05 (Domains of holomorphy), 32E20. arXiv math.CV. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** An analytic polyhedron inside a domain D ⊂ ℂⁿ is a relatively compact union of connected components of {z ∈ D : \|f<sub>1</sub>(z)\| &lt; 1, …, \|f<sub>m</sub>(z)\| &lt; 1} for finitely many functions f<sub>j</sub> holomorphic on D.
 
@@ -4879,7 +4879,7 @@
 
 **Remember:** Positive Levi curvature on complex tangents bounds boundary L² norms directly by the ∂̄-Neumann energy.
 
-*Makes the theorem clean to state or prove.* Rank \#10221. MSC 32T15 (Strongly pseudoconvex domains), 32W05. arXiv math.CV, math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#10816. MSC 32T15 (Strongly pseudoconvex domains), 32W05. arXiv math.CV, math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A boundary is strongly pseudoconvex if its defining function ρ, zero on the boundary and negative inside with nonzero gradient, has complex Hessian positive on every nonzero complex tangent vector.
 
@@ -4897,7 +4897,7 @@
 
 **Remember:** Adding φ + ψ ∘ F from source and target psh exhaustions preserves pseudoconvexity on preimages.
 
-*True by definition.* Rank \#10832. MSC 32T05 (Domains of holomorphy), 32T35. arXiv math.CV. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#12749. MSC 32T05 (Domains of holomorphy), 32T35. arXiv math.CV. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A domain is pseudoconvex if it has a plurisubharmonic exhaustion φ. This is a continuous real function with compact sublevel sets {φ ≤ c} that satisfies the subharmonic mean inequality on every holomorphic disk.
 
@@ -4913,7 +4913,7 @@
 
 **Remember:** Asking each boundary point for a local non-extendable germ splits local geometry from global Levi gluing.
 
-*True by definition.* Rank \#10852. MSC 32T27 (Geometric and analytic invariants on weakly pseudoconvex boundaries), 32T05. arXiv math.CV. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#12551. MSC 32T27 (Geometric and analytic invariants on weakly pseudoconvex boundaries), 32T05. arXiv math.CV. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A domain Ω ⊂ ℂⁿ has the local Levi property (or is locally pseudoconvex) if every boundary point x ∈ ∂Ω has a neighborhood U admitting a holomorphic function on U ∩ Ω that cannot extend holomorphically across x.
 
@@ -4932,7 +4932,7 @@
 
 **Remember:** Splitting off the quadratic holomorphic Taylor part of ρ exposes strict convexity and builds a local peak.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11984. MSC 32T15 (Strongly pseudoconvex domains), 32T40. arXiv math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11862. MSC 32T15 (Strongly pseudoconvex domains), 32T40. arXiv math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** At a boundary point p, take a real boundary equation ρ that is negative inside with nonzero gradient. Its Levi polynomial P is the holomorphic part of its second-order Taylor expansion at p. Then ρ(z) = 2 Re P(z) + H(z − p) + o(\|z − p\|²), where H is the complex Hessian of ρ at p.
 
@@ -4948,7 +4948,7 @@
 
 **Remember:** Writing the zero current as (i/π)∂∂̄ log\|f\| makes divisor currents additive under multiplication by the log rule.
 
-*True by definition. Confidence: medium.* Rank \#2659. MSC 32U40 (Currents), 32A60. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition. Confidence: medium.* Rank \#5956. MSC 32U40 (Currents), 32A60. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The zero current of a nonzero holomorphic function f is (i/π)∂∂̄ log\|f\|, taken in the sense of distributions. It sends a test form ψ to (i/π)∫ ∂∂̄ log\|f\| ∧ ψ.
 
@@ -4964,7 +4964,7 @@
 
 **Remember:** Defining positive (p,p)-currents by pairing nonnegatively with positive test forms closes them under limits.
 
-*True by definition.* Rank \#3539. MSC 32U40 (Currents), 32C30. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#5953. MSC 32U40 (Currents), 32C30. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** On a complex n-manifold M, a (p,q)-current is a continuous linear functional on compactly supported smooth (n−p, n−q)-forms (equivalently a differential form with distribution coefficients). A positive current is a real (p,p)-current taking nonnegative values on all strongly positive compactly supported test forms.
 
@@ -4983,7 +4983,7 @@
 
 **Remember:** Capturing subsets of {u = −∞} for psh u ≢ −∞ defines pluripolar sets, the exact zero-measure negligible sets of ℂⁿ.
 
-*True by definition.* Rank \#4463. MSC 32U15 (General pluripotential theory), 32U05. arXiv math.CV. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#11545. MSC 32U15 (General pluripotential theory), 32U05. arXiv math.CV. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A subset P of a domain G ⊂ ℂⁿ is complete pluripolar if P = {z ∈ G : f(z) = −∞} for some plurisubharmonic function f ≢ −∞ on G, and pluripolar if it is contained in such a set.
 
@@ -5002,7 +5002,7 @@
 
 **Remember:** Defining ν(u,a) as lim inf u(z)/log\|z − a\| makes ν(log\|f\|,a) equal the exact vanishing order of holomorphic f.
 
-*True by definition.* Rank \#5426. MSC 32U25 (Lelong numbers), 32A60. arXiv math.CV. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#10852. MSC 32U25 (Lelong numbers), 32A60. arXiv math.CV. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Lelong number of a plurisubharmonic function u at a is the lower limit of u(z)/log\|z − a\| as z approaches a.
 
@@ -5018,7 +5018,7 @@
 
 **Remember:** A negative continuous psh exhaustion builds a barrier below G(z,a), forcing the Green function to 0 on ∂Ω.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#6220. MSC 32U10 (Plurisubharmonic exhaustion functions), 32U35, 32W20. arXiv math.CV. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples. Confidence: medium.* Rank \#10590. MSC 32U10 (Plurisubharmonic exhaustion functions), 32U35, 32W20. arXiv math.CV. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A bounded domain is hyperconvex if it has a negative continuous plurisubharmonic exhaustion. This is a function whose sublevel sets below each negative value have compact closure inside, so it tends to zero at every boundary point (our own). The Green function with pole a is the largest nonpositive plurisubharmonic function bounded above by log\|z − a\| plus a constant near a.
 
@@ -5036,7 +5036,7 @@
 
 **Remember:** Defining capacity via the minimum-energy obstacle potential makes negligible-set detection variational.
 
-*Makes the theorem clean to state or prove.* Rank \#6236. MSC 32U20 (Capacity theory and generalizations), 31C15. arXiv math.CV, math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#10871. MSC 32U20 (Capacity theory and generalizations), 31C15. arXiv math.CV, math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In classical potential theory (and its pluripotential counterpart, Bedford–Taylor Monge–Ampère capacity), the capacity of a set E relative to a domain D is the total mass of the equilibrium measure μ associated to the capacitary potential u solving the obstacle problem above 1<sub>E</sub> (or the supremum of ∫<sub>E</sub> (ddᶜv)ⁿ over psh v with −1 ≤ v ≤ 0, our own).
 
@@ -5055,7 +5055,7 @@
 
 **Remember:** Maximizing geometric-mean pairwise distances defines transfinite diameter and equates it with capacity.
 
-*True by definition.* Rank \#8782. MSC 32U20 (Capacity theory and generalizations), 32U35. arXiv math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#12896. MSC 32U20 (Capacity theory and generalizations), 32U35. arXiv math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a compact set D ⊂ ℂ (and analogously via Vandermonde determinants of monomials in ℂⁿ, our own), let d<sub>n</sub>(D) be the supremum of the geometric mean of pairwise distances among n points in D (attained by Fekete sets). The transfinite diameter (Fekete constant) is d(D) = lim<sub>n→∞</sub> d<sub>n</sub>(D).
 
@@ -5074,7 +5074,7 @@
 
 **Remember:** Defining G(z,a) as the supremum of negative psh functions with log poles makes holomorphic maps contract G.
 
-*True by definition. Confidence: medium.* Rank \#8803. MSC 32U35 (Plurisubharmonic extremal functions, pluricomplex Green functions), 32U05. arXiv math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition. Confidence: medium.* Rank \#11718. MSC 32U35 (Plurisubharmonic extremal functions, pluricomplex Green functions), 32U05. arXiv math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** On a bounded domain D in ℂⁿ, a test with pole a is a nonpositive plurisubharmonic function u. It must satisfy u(z) ≤ log\|z − a\| + C near a, for some constant C. The pluricomplex Green function G(z,a) of D is the supremum of all such tests.
 
@@ -5092,7 +5092,7 @@
 
 **Remember:** Taking max(φ₁, …, φ<sub>k</sub>) stays psh with compact sublevels, preserving pseudoconvexity on finite intersections.
 
-*True by definition.* Rank \#10243. MSC 32U10 (Plurisubharmonic exhaustion functions), 32T05. arXiv math.CV. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#12648. MSC 32U10 (Plurisubharmonic exhaustion functions), 32T05. arXiv math.CV. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A domain in ℂⁿ is pseudoconvex if it has a plurisubharmonic exhaustion. This is a continuous function with compact sublevel sets that satisfies the mean value inequality on every disk in every complex line.
 
@@ -5108,7 +5108,7 @@
 
 **Remember:** Defining the Lelong number as the local density of the Laplacian measure makes it additive on psh sums.
 
-*True by definition.* Rank \#10871. MSC 32U25 (Lelong numbers), 32U05. arXiv math.CV. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#13138. MSC 32U25 (Lelong numbers), 32U05. arXiv math.CV. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Let u be a plurisubharmonic function, finite somewhere on a domain in ℂⁿ, and let μ be its Laplacian measure. The Lelong number of u at a is the limit of a constant times μ(B(a,r))/r²ⁿ⁻² as r decreases to zero. The constant makes log\|z − a\| have Lelong number one.
 
@@ -5126,7 +5126,7 @@
 
 **Remember:** Taking the supremum of log-growth psh functions ≤ 0 on E scales by degree d under polynomial pullbacks.
 
-*True by definition.* Rank \#12709. MSC 32U35 (Plurisubharmonic extremal functions, pluricomplex Green functions), 32U05. arXiv math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#12879. MSC 32U35 (Plurisubharmonic extremal functions, pluricomplex Green functions), 32U05. arXiv math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The extremal function V(E) of a compact set E in ℂⁿ is the supremum of all tests for E. A test is a plurisubharmonic function u that is nonpositive on E and satisfies u(z) ≤ log\|z\| + C for large \|z\|. The constant C depends on u.
 
@@ -5145,7 +5145,7 @@
 
 **Remember:** Taking the largest negative psh function with a log pole forces its Monge–Ampère measure to vanish away from a.
 
-*True by definition.* Rank \#12720. MSC 32U35 (Plurisubharmonic extremal functions, pluricomplex Green functions), 32W20. arXiv math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#12886. MSC 32U35 (Plurisubharmonic extremal functions, pluricomplex Green functions), 32W20. arXiv math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A bounded domain is hyperconvex if it has a negative continuous plurisubharmonic exhaustion function. Its Green function with pole a is the largest nonpositive plurisubharmonic function that is at most log\|z − a\| plus a constant near a.
 
@@ -5164,7 +5164,7 @@
 
 **Remember:** Convergent power series let Cauchy–Kovalevskaya solve Lewy's tangential CR equation locally where smooth data fail.
 
-*Rules out counterexamples.* Rank \#3560. MSC 32V20 (Analysis on CR manifolds), 32V05. arXiv math.CV, math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#9318. MSC 32V20 (Analysis on CR manifolds), 32V05. arXiv math.CV, math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Take the hypersurface Im w = \|z\|² in ℂ², with coordinates z = x + iy and t = Re w. Its tangential Cauchy–Riemann operator is L = ∂/∂z̄ − iz ∂/∂t. A function f is real analytic if it has a convergent power series in x, y and t near each point.
 
@@ -5182,7 +5182,7 @@
 
 **Remember:** Defining CR functions as ker(∂̄<sub>b</sub>) via df\|<sub>L̄</sub> = 0 turns boundary holomorphic traces into an intrinsic algebra.
 
-*True by definition.* Rank \#4483. MSC 32V10 (CR functions), 32V05. arXiv math.CV. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#10221. MSC 32V10 (CR functions), 32V05. arXiv math.CV. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** On a CR manifold (M, L), the tangential Cauchy–Riemann operator ∂̄<sub>b</sub> maps a function f to the restriction ∂̄<sub>b</sub> f = df\|<sub>L̄</sub> on the conjugate subbundle L̄. A CR function is a solution of ∂̄<sub>b</sub> f = 0.
 
@@ -5201,7 +5201,7 @@
 
 **Remember:** Complexifying a real-analytic involutive CR bundle lets holomorphic Frobenius build local embedding charts.
 
-*Rules out counterexamples.* Rank \#6256. MSC 32V30 (Embeddings of CR manifolds), 32V05. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Rules out counterexamples.* Rank \#11599. MSC 32V30 (Embeddings of CR manifolds), 32V05. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Cauchy–Riemann structure is an involutive bundle L of complex tangent directions that meets its conjugate only at zero. It is real analytic if L has local bases whose coefficients are convergent power series.
 
@@ -5219,7 +5219,7 @@
 
 **Remember:** Requiring ∂F₁ ∧ … ∧ ∂F<sub>k</sub> ≠ 0 forces TM to span Tℂⁿ over ℂ, fixing constant CR dimension on submanifolds.
 
-*True by definition.* Rank \#7084. MSC 32V40 (Real submanifolds in complex manifolds), 32V05. arXiv math.CV. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#11955. MSC 32V40 (Real submanifolds in complex manifolds), 32V05. arXiv math.CV. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A smooth real submanifold M = {F<sub>1</sub> = … = F<sub>k</sub> = 0} ⊂ ℂⁿ of real codimension k is generic if the complex-linear differentials satisfy ∂F<sub>1</sub> ∧ … ∧ ∂F<sub>k</sub> ≠ 0 everywhere, equivalently T<sub>p</sub> M + i T<sub>p</sub> M = T<sub>p</sub> ℂⁿ at every p ∈ M.
 
@@ -5238,7 +5238,7 @@
 
 **Remember:** Analytic leaf coordinates of a real-analytic Levi-flat hypersurface complexify to flatten it to a hyperplane.
 
-*Rules out counterexamples.* Rank \#8049. MSC 32V40 (Real submanifolds in complex manifolds), 32V05. arXiv math.DG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Rules out counterexamples.* Rank \#10230. MSC 32V40 (Real submanifolds in complex manifolds), 32V05. arXiv math.DG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A real hypersurface in ℂⁿ is Levi-flat if it is locally foliated by complex hypersurfaces. It is real analytic if its local defining equations can be chosen as convergent real power series.
 
@@ -5254,7 +5254,7 @@
 
 **Remember:** Defining the Levi form by (1/2i)\[X,Ȳ\] mod (L + L̄) uses only L and brackets, making Levi rank CR-invariant.
 
-*True by definition.* Rank \#8821. MSC 32V05 (CR structures, CR operators, and generalizations). arXiv math.DG, math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#12131. MSC 32V05 (CR structures, CR operators, and generalizations). arXiv math.DG, math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let L be the bundle of type (1,0) tangent vectors on a smooth real hypersurface in ℂⁿ. To pair v, w in L at a point p, extend them to sections X, Y of L. The Levi form of v and w is (1/2i)\[X,Ȳ\] at p modulo L + L̄.
 
@@ -5270,7 +5270,7 @@
 
 **Remember:** Bracket-closure of L with L ∩ L̄ = 0 makes exterior differentiation descend to a square-zero ∂̄<sub>b</sub> complex.
 
-*True by definition.* Rank \#9538. MSC 32V05 (CR structures, CR operators, and generalizations). arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#12282. MSC 32V05 (CR structures, CR operators, and generalizations). arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Cauchy–Riemann structure is a bundle L of complex tangent directions that meets its conjugate only at zero and is involutive. Involutive means that brackets of fields in L stay in L. Tangential forms are complex forms restricted to L, that is, ordinary forms modulo those that vanish on L.
 
@@ -5286,7 +5286,7 @@
 
 **Remember:** Since brackets within L stay in L, spanning the missing normal direction at step two equals a nonzero Levi form.
 
-*True by definition.* Rank \#10261. MSC 32V35 (Finite-type conditions on CR manifolds), 32V05. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#12446. MSC 32V35 (Finite-type conditions on CR manifolds), 32V05. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Bracket type at p is the least bracket length at which complex tangent fields, their conjugates and their repeated brackets span the complexified tangent space. On a real hypersurface, the fields of both types span all but one direction, and the Levi form records the mixed brackets \[X,Ȳ\] modulo them.
 
@@ -5302,7 +5302,7 @@
 
 **Remember:** Real CR functions vanish under both L and L̄, so finite bracket generation kills their full differential.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#10897. MSC 32V10 (CR functions), 32V35. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Rules out counterexamples. Confidence: medium.* Rank \#11203. MSC 32V10 (CR functions), 32V35. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A Cauchy–Riemann function has derivative zero along every antiholomorphic tangent field. Finite bracket type means that those fields, their conjugates, and their repeated brackets span all complexified tangent directions at each point.
 
@@ -5318,7 +5318,7 @@
 
 **Remember:** A nonsingular Levi pairing dθ on (1,0) and (0,1) tangents forces complex tangents H = ker θ to be contact.
 
-*True by definition.* Rank \#11276. MSC 32V05 (CR structures, CR operators, and generalizations). arXiv math.DG, math.CV. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#12619. MSC 32V05 (CR structures, CR operators, and generalizations). arXiv math.DG, math.CV. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** On a smooth real hypersurface in ℂⁿ, let H be the bundle of complex tangent planes and θ a local real one-form with kernel H. The (1,0) directions are the complex vectors V − iJV with V in H, where J is multiplication by i. The hypersurface is Levi nondegenerate if dθ pairs the (1,0) directions with their conjugates nonsingularly.
 
@@ -5334,7 +5334,7 @@
 
 **Remember:** Defining Webster torsion as τ(T,X) makes vanishing torsion equivalent to the Reeb flow preserving the CR structure.
 
-*Makes the theorem clean to state or prove.* Rank \#11656. MSC 32V05 (CR structures, CR operators, and generalizations), 32V20. arXiv math.DG, math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#11277. MSC 32V05 (CR structures, CR operators, and generalizations), 32V20. arXiv math.DG, math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** On a strictly pseudoconvex Cauchy–Riemann manifold with contact form θ, let J be the complex structure on ker θ. Let T be the Reeb field, with θ(T) = 1 and dθ(T,·) = 0. Webster torsion is A(X) = τ(T,X), where τ is the torsion of the Tanaka–Webster connection, the canonical connection that preserves θ, J and T.
 
@@ -5352,7 +5352,7 @@
 
 **Remember:** Fixing torsion and preserving θ, J, and Reeb field T yields one canonical connection for CR invariants.
 
-*True by definition.* Rank \#12931. MSC 32V05 (CR structures, CR operators, and generalizations). arXiv math.DG, math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#11516. MSC 32V05 (CR structures, CR operators, and generalizations). arXiv math.DG, math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** On a strictly pseudoconvex Cauchy–Riemann manifold with contact form θ, let J be the complex structure on H = ker θ. Let T be the vector field with θ(T) = 1 and dθ(T,·) = 0. The Tanaka–Webster connection is the unique connection that preserves H, J, dθ and T and meets two torsion conditions stated with θ, J and T.
 
@@ -5370,7 +5370,7 @@
 
 **Remember:** Requiring \[X, Ȳ\] to stay inside complexified H triggers Frobenius and splits a hypersurface into complex leaves.
 
-*Makes the theorem clean to state or prove.* Rank \#13028. MSC 32V05 (CR structures, CR operators, and generalizations). arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#12892. MSC 32V05 (CR structures, CR operators, and generalizations). arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** On a smooth real hypersurface in ℂⁿ, J is multiplication by i, and H is the bundle of tangent vectors V with JV tangent. A field of type (1,0) is a complex field V − iJV with V in H. The hypersurface is Levi-flat if \[X,Ȳ\] takes values in the complexification of H for all fields X, Y of type (1,0).
 
@@ -5386,7 +5386,7 @@
 
 **Remember:** Treating z̄ as an independent variable w̄ gives complex varieties Q(w) preserved by every local holomorphic map.
 
-*True by definition. Confidence: medium.* Rank \#13033. MSC 32V05 (CR structures, CR operators, and generalizations). arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition. Confidence: medium.* Rank \#11534. MSC 32V05 (CR structures, CR operators, and generalizations). arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A smooth real analytic hypersurface has a real-valued analytic defining function ρ(z,z̄) with nonzero gradient. Its Segre variety Q(w) is the set of nearby z with ρ(z,w̄) = 0. Here w̄ replaces z̄ in the power series of ρ as an independent variable.
 
@@ -5404,7 +5404,7 @@
 
 **Remember:** Measuring ∂̄-closed forms by the inverse Hessian of a psh weight turns existence into an L² duality bound.
 
-*Makes the theorem clean to state or prove.* Rank \#1003. MSC 32W05 (∂̄ and ∂̄-Neumann operators). arXiv math.CV, math.AP. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#2552. MSC 32W05 (∂̄ and ∂̄-Neumann operators). arXiv math.CV, math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Let ϕ be a smooth real weight whose complex Hessian H = (∂²ϕ/∂zⱼ∂z̄ₖ) is positive definite. The dual norm of a (0,1)-form f measures f by the inverse Hessian: its square is ∫ ⟨H⁻¹f,f⟩ exp(−ϕ) dV.
 
@@ -5422,7 +5422,7 @@
 
 **Remember:** Splitting Δ″ into Δ′ plus curvature commutator turns bundle positivity directly into ∂̄ cohomology vanishing.
 
-*Makes the theorem clean to state or prove.* Rank \#1963. MSC 32W05 (∂̄ and ∂̄-Neumann operators), 32L20. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#4541. MSC 32W05 (∂̄ and ∂̄-Neumann operators), 32L20. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** On a Hermitian holomorphic vector bundle E over a Kähler (or Hermitian) manifold, the Bochner–Kodaira–Nakano identity expresses the antiholomorphic Laplacian Δ″ = ∂̄∂̄\* + ∂̄\*∂̄ in terms of the holomorphic Laplacian Δ′ plus the curvature commutator \[iΘ(E), Λ\] (and torsion terms in the non-Kähler case).
 
@@ -5441,7 +5441,7 @@
 
 **Remember:** Forming □<sub>b</sub> = ∂̄<sub>b</sub> ∂̄<sub>b</sub>\* + ∂̄<sub>b</sub>\* ∂̄<sub>b</sub> makes CR functions its kernel and turns ∂̄<sub>b</sub> solvability into closed range.
 
-*True by definition.* Rank \#3580. MSC 32W10 (∂̄<sub>b</sub> and ∂̄<sub>b</sub>-Neumann operators), 32V20. arXiv math.CV, math.AP. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5114. MSC 32W10 (∂̄<sub>b</sub> and ∂̄<sub>b</sub>-Neumann operators), 32V20. arXiv math.CV, math.AP. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** On a CR manifold M equipped with a contact-induced L² volume form, the Kohn Laplacian on (0,q)-forms is the formally self-adjoint nonnegative operator □<sub>b</sub> = ∂̄<sub>b</sub> ∂̄<sub>b</sub>\* + ∂̄<sub>b</sub>\* ∂̄<sub>b</sub> associated with the tangential Cauchy–Riemann complex.
 
@@ -5460,7 +5460,7 @@
 
 **Remember:** Analytic coefficients on noncharacteristic hypersurfaces make power-series recursion solve Cauchy PDEs locally.
 
-*Rules out counterexamples.* Rank \#4501. MSC 32W50 (Other partial differential equations of complex analysis in several variables), 35A10. arXiv math.AP, math.CV. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Rules out counterexamples.* Rank \#5757. MSC 32W50 (Other partial differential equations of complex analysis in several variables), 35A10. arXiv math.AP, math.CV. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A Cauchy problem for a partial differential equation in complex (or real-analytic) variables has analytic data on a noncharacteristic hypersurface when the highest normal derivative can be solved for explicitly as a convergent power series in the remaining derivatives and coordinates (our own).
 
@@ -5479,7 +5479,7 @@
 
 **Remember:** Defining ddᶜu ∧ T as ddᶜ(uT) extends complex Monge–Ampère operators cleanly to locally bounded psh functions.
 
-*True by definition.* Rank \#5441. MSC 32W20 (Complex Monge-Ampère operators). arXiv math.CV. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#8072. MSC 32W20 (Complex Monge-Ampère operators). arXiv math.CV. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Let u be a locally bounded plurisubharmonic function and T a closed positive current, a kind of differential form with distribution coefficients. The Bedford–Taylor product ddᶜu ∧ T is defined as ddᶜ(uT). A mixed product ddᶜu₁ ∧ … ∧ ddᶜuₖ is built by repeating this step.
 
@@ -5497,7 +5497,7 @@
 
 **Remember:** Weighting L² by exp(−φ) makes the commutator \[∂̄, ∂̄\*\_φ\] insert the complex Hessian of φ into the energy.
 
-*Makes the theorem clean to state or prove.* Rank \#5461. MSC 32W05 (∂̄ and ∂̄-Neumann operators). arXiv math.CV, math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#7842. MSC 32W05 (∂̄ and ∂̄-Neumann operators). arXiv math.CV, math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a smooth real weight ϕ on a domain in ℂⁿ, the weighted adjoint is the Hilbert adjoint of ∂̄ for the L² inner product with density exp(−ϕ).
 
@@ -5515,7 +5515,7 @@
 
 **Remember:** Osculating a CR boundary by the Heisenberg group splits □<sub>b</sub> = Δ<sub>b</sub> + inT with an explicit Folland parametrix.
 
-*Makes the theorem clean to state or prove.* Rank \#5484. MSC 32W10 (∂̄<sub>b</sub> and ∂̄<sub>b</sub>-Neumann operators), 35H10. arXiv math.CV, math.AP. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#3187. MSC 32W10 (∂̄<sub>b</sub> and ∂̄<sub>b</sub>-Neumann operators), 35H10. arXiv math.CV, math.AP. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** On the Heisenberg group ℍⁿ = ℂⁿ × ℝ with left-invariant CR fields L<sub>j</sub> = ∂/∂z<sub>j</sub> + iz̄<sub>j</sub> ∂/∂t and T = ∂/∂t, the Kohn Laplacian on functions splits as □<sub>b</sub> = Δ<sub>b</sub> + inT, where Δ<sub>b</sub> = −½ ∑ (L<sub>j</sub> L̄<sub>j</sub> + L̄<sub>j</sub> L<sub>j</sub>) is the real sub-Laplacian.
 
@@ -5533,7 +5533,7 @@
 
 **Remember:** Checking ∂f<sub>j</sub>/∂z̄<sub>k</sub> = ∂f<sub>k</sub>/∂z̄<sub>j</sub> gives the exact solvability test for ∂̄u = f on pseudoconvex domains.
 
-*Rules out counterexamples.* Rank \#6276. MSC 32W05 (∂̄ and ∂̄-Neumann operators). arXiv math.CV, math.AP. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Rules out counterexamples.* Rank \#8045. MSC 32W05 (∂̄ and ∂̄-Neumann operators). arXiv math.CV, math.AP. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A smooth (0,1)-form f = ∑ fⱼ dz̄ⱼ proposes the derivatives ∂u/∂z̄ⱼ of an unknown function u. It is ∂̄-closed when ∂fⱼ/∂z̄ₖ = ∂fₖ/∂z̄ⱼ for all j and k, the identities that mixed derivatives of u must satisfy.
 
@@ -5551,7 +5551,7 @@
 
 **Remember:** Defining N via Q(Nf, v) = ⟨f, v⟩ ties compactness of the ∂̄-Neumann inverse directly to the energy embedding.
 
-*True by definition.* Rank \#8838. MSC 32W05 (∂̄ and ∂̄-Neumann operators). arXiv math.CV, math.AP. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#9784. MSC 32W05 (∂̄ and ∂̄-Neumann operators). arXiv math.CV, math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** On a bounded pseudoconvex domain, the energy space holds the (0,1)-forms in the domains of both ∂̄ and its Hilbert adjoint ∂̄\*. Its squared norm is Q(u) = ‖∂̄u‖² + ‖∂̄\*u‖². The ∂̄-Neumann inverse N sends an L² form f to the energy-space form Nf with Q(Nf,v) = ⟨f,v⟩ for every v in that space (our own).
 
@@ -5569,7 +5569,7 @@
 
 **Remember:** Bounding ‖u‖² ≤ εQ(u) + C\_ε‖u‖₋₁² upgrades Rellich compactness to compact inclusion of energy into L².
 
-*Makes the theorem clean to state or prove.* Rank \#10911. MSC 32W05 (∂̄ and ∂̄-Neumann operators). arXiv math.CV, math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#10927. MSC 32W05 (∂̄ and ∂̄-Neumann operators). arXiv math.CV, math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let Q(u) = ‖∂̄u‖² + ‖∂̄\*u‖² be the energy of a form u in the L² domains of ∂̄ and its adjoint ∂̄\*. A compactness estimate gives, for each ε &gt; 0, a constant Cε with ‖u‖² ≤ εQ(u) + Cε‖u‖₋₁² for all such u. Here ‖u‖₋₁ is the weaker norm, the dual norm of the Sobolev space H₀¹ applied to each coefficient.
 
@@ -5585,7 +5585,7 @@
 
 **Remember:** Matching boundary values on a real edge ℝⁿ glues opposite-wedge holomorphic functions across a full ℂⁿ neighborhood.
 
-*Makes the theorem clean to state or prove.* Rank \#2925. MSC 32A40 (Boundary behavior of holomorphic functions of several complex variables), 32D15, 32V25. arXiv math.CV, math-ph. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#9866. MSC 32A40 (Boundary behavior of holomorphic functions of several complex variables), 32D15, 32V25. arXiv math.CV, math-ph. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** For an open set E ⊂ ℝⁿ and an open convex cone C ⊂ ℝⁿ, the opposite wedges are W\_+ = E + iC and W\_− = E − iC sharing the totally real edge E. Two holomorphic functions f\_± on W\_± match on E if they have the same continuous or distributional boundary value there.
 
@@ -5603,7 +5603,7 @@
 
 **Remember:** Viewing Kᵗ(z) as the dual norm squared of point evaluation makes log Kᵗ(z) plurisubharmonic in parameters by Berndtsson.
 
-*True by definition.* Rank \#3876. MSC 32A25 (Integral representations; canonical kernels (Szeg?, Bergman, etc.)), 32U05. arXiv math.CV. Level 4: research. Mechanism: Test Against Probes.
+*True by definition.* Rank \#9008. MSC 32A25 (Integral representations; canonical kernels (Szeg?, Bergman, etc.)), 32U05. arXiv math.CV. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** For a weight exp(−φ), the diagonal Bergman kernel K(z) is the largest \|f(z)\|² among holomorphic f with ∫\|f\|² exp(−φ) ≤ 1. So K(z) is the squared norm of the evaluation functional f ↦ f(z) on the weighted Bergman space.
 
@@ -5621,7 +5621,7 @@
 
 **Remember:** Defining hyperfunctions as 𝒪(V∖U)/𝒪(V) lets V = ℂ∖(ℝ∖U) represent every local section globally, making the sheaf flabby.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#3903. MSC 32A45 (Hyperfunctions), 35R50, 58J15. arXiv math.CV, math.AP. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#7679. MSC 32A45 (Hyperfunctions), 35R50, 58J15. arXiv math.CV, math.AP. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Let U ⊂ ℝ be open, and let V be an open subset of ℂ with V ∩ ℝ = U. A hyperfunction on U is a holomorphic function on V ∖ U modulo the functions holomorphic on V. Different choices of V give the same quotient (our own).
 
@@ -5639,7 +5639,7 @@
 
 **Remember:** Integrating g dz/(f<sub>1</sub>⋯f<sub>n</sub>) over the real n-torus \|f<sub>j</sub>\|=ε yields a nondegenerate local duality pairing on 𝒪<sub>0</sub>/(f<sub>1</sub>,…,f<sub>n</sub>).
 
-*Makes the theorem clean to state or prove.* Rank \#5802. MSC 32A27 (Residues for several complex variables), 32C37. arXiv math.CV, math.AG. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#11276. MSC 32A27 (Residues for several complex variables), 32C37. arXiv math.CV, math.AG. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** For holomorphic germs f<sub>1</sub>, …, f<sub>n</sub> at 0 ∈ ℂⁿ with an isolated common zero, the Grothendieck residue Res<sub>0</sub>(g dz<sub>1</sub> ∧ ⋯ ∧ dz<sub>n</sub> / (f<sub>1</sub>⋯f<sub>n</sub>)) integrates the meromorphic n-form over the cycle Γ\_ε = {\|f<sub>1</sub>\| = ε, …, \|f<sub>n</sub>\| = ε} divided by (2πi)ⁿ.
 
@@ -5658,7 +5658,7 @@
 
 **Remember:** Comparing Cauchy–Leray and Szegő projections yields a skew-adjoint defect A so S = C(I+A)⁻¹ with contractive inverse.
 
-*True by definition.* Rank \#9806. MSC 32A25 (Integral representations; canonical kernels (Szeg?, Bergman, etc.)). arXiv math.CV, math.FA. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#13193. MSC 32A25 (Integral representations; canonical kernels (Szeg?, Bergman, etc.)). arXiv math.CV, math.FA. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Hardy space is the closure in boundary L² of the boundary values of holomorphic functions. Let S be the orthogonal projection onto it, and C any bounded projection onto it, such as a Cauchy–Fantappiè integral. The Kerzman–Stein operator A = C − C\* measures how far C is from self-adjoint, and A\* = −A.
 
@@ -5676,7 +5676,7 @@
 
 **Remember:** Placing discs of area w(z) over a domain turns weighted L² norms into unweighted volume integrals, lifting weighted kernels.
 
-*True by definition.* Rank \#9826. MSC 32A36 (Bergman spaces of functions in several complex variables), 32A25. arXiv math.CV. Level 4: research. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#13511. MSC 32A36 (Bergman spaces of functions in several complex variables), 32A25. arXiv math.CV. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** Let w be a positive, continuous, bounded weight on a bounded domain D. The Forelli–Rudin domain puts above each point z of D a disc centered at zero with area w(z). The weighted Bergman space of D measures holomorphic functions by ∫ \|f\|² w dV.
 
@@ -5694,7 +5694,7 @@
 
 **Remember:** Averaging log\|P\| over log-modulus tori makes its gradient a winding-number average, hence affine and integral off the amoeba.
 
-*Rules out counterexamples.* Rank \#10495. MSC 32A60 (Zero sets of holomorphic functions of several complex variables), 11R06, 14T20. arXiv math.AG. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Rules out counterexamples.* Rank \#12785. MSC 32A60 (Zero sets of holomorphic functions of several complex variables), 11R06, 14T20. arXiv math.AG. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Ronkin function of a nonzero polynomial P averages log\|P\| over the torus of points with fixed log-moduli r = (log\|z₁\|,…,log\|zₙ\|). The amoeba is the set of r whose torus contains a zero of P.
 
@@ -5715,7 +5715,7 @@
 
 **Remember:** Requiring complex tangent hyperplanes to miss the domain keeps ⟨∂ρ(w), w−z⟩ nonzero, making Leray's kernel holomorphic in z.
 
-*Rules out counterexamples.* Rank \#11127. MSC 32A26 (Integral representations, constructed kernels (e.g., Cauchy, Fantappiè-type kernels)), 32A25. arXiv math.CV. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#13426. MSC 32A26 (Integral representations, constructed kernels (e.g., Cauchy, Fantappiè-type kernels)), 32A25. arXiv math.CV. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A smooth bounded domain is strictly complex linearly convex if each affine complex tangent hyperplane meets the closure only at its point of tangency. The Leray kernel at an interior point z and a boundary point w divides ∂ρ(w) by its pairing with w − z, for a defining function ρ.
 
@@ -5733,7 +5733,7 @@
 
 **Remember:** When det(g)/K(z,z) is constant, taking −∂∂̄ log turns the Ricci curvature of the Bergman metric directly into −g.
 
-*True by definition.* Rank \#11477. MSC 32A25 (Integral representations; canonical kernels (Szeg?, Bergman, etc.)). arXiv math.CV. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#13257. MSC 32A25 (Integral representations; canonical kernels (Szeg?, Bergman, etc.)). arXiv math.CV. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** On a bounded domain with Bergman kernel K, the Bergman metric g is the matrix of mixed complex second derivatives of log K(z,z). The Bergman invariant is B = det(g)/K(z,z), the ratio of the volume density of the metric to the kernel.
 
@@ -5751,7 +5751,7 @@
 
 **Remember:** Requiring K(z,w) ≠ 0 (Lu Qi-Keng) removes logarithmic poles so Calabi's Bergman diastasis stays real-analytic everywhere.
 
-*Rules out counterexamples.* Rank \#12652. MSC 32A25 (Integral representations; canonical kernels (Szeg?, Bergman, etc.)). arXiv math.CV. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#13537. MSC 32A25 (Integral representations; canonical kernels (Szeg?, Bergman, etc.)). arXiv math.CV. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A bounded domain is Lu Qi-Keng if its Bergman kernel K(z,w) has no zeros. The diastasis of the Bergman metric is the two-point function log(K(z,z)K(w,w)/\|K(z,w)\|²).
 
@@ -5769,7 +5769,7 @@
 
 **Remember:** Pulling an ideal I back to its normalized blowup makes I principal so integral elements divide cleanly by g.
 
-*True by definition.* Rank \#13426. MSC 32B05 (Analytic algebras and generalizations, preparation theorems), 32C20. arXiv math.CV, math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#13207. MSC 32B05 (Analytic algebras and generalizations, preparation theorems), 32C20. arXiv math.CV, math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A function h is integral over an ideal I if hᵐ + a₁hᵐ⁻¹ + … + aₘ = 0 for some m with each aⱼ in Iʲ. The normalized blowup of I is a normal space over the original one on which the pullback of I is locally generated by one function g.
 
@@ -5785,7 +5785,7 @@
 
 **Remember:** Encoding a PDE system P<sub>i</sub> u = 0 as the quotient module 𝒟<sub>X</sub>/(P<sub>1</sub>,…,P<sub>m</sub>) turns solution spaces into Hom<sub>𝒟<sub>X</sub></sub>(ℳ, 𝒪<sub>X</sub>).
 
-*True by definition.* Rank \#840. MSC 32C38 (Sheaves of differential operators and their modules, D-modules), 32S40. arXiv math.AG, math.CV. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1333. MSC 32C38 (Sheaves of differential operators and their modules, D-modules), 32S40. arXiv math.AG, math.CV. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** On a complex manifold X, 𝒟<sub>X</sub> is the sheaf of holomorphic linear differential operators. A system of linear PDEs ∑ P<sub>ij</sub> u<sub>j</sub> = 0 is encoded as the coherent left 𝒟<sub>X</sub>-module ℳ = 𝒟<sub>X</sub><sup>r</sup> / 𝒟<sub>X</sub><sup>s</sup> P.
 
@@ -5803,7 +5803,7 @@
 
 **Remember:** Principal-symbol zero loci in T\*X form an involutive characteristic variety of dimension at least dim X.
 
-*Makes the theorem clean to state or prove.* Rank \#2199. MSC 32C38 (Sheaves of differential operators and their modules, D-modules), 35A27. arXiv math.AG, math.CV. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#4402. MSC 32C38 (Sheaves of differential operators and their modules, D-modules), 35A27. arXiv math.AG, math.CV. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** Filtering a coherent D<sub>X</sub>-module ℳ by operator order produces a coherent sheaf gr(ℳ) on the cotangent bundle T\*X; its support Ch(ℳ) ⊂ T\*X is the characteristic variety, cut out by principal symbols.
 
@@ -5821,7 +5821,7 @@
 
 **Remember:** Replacing the canonical bundle by a dualizing complex ω•<sub>X</sub> restores Serre–Grothendieck duality on singular spaces.
 
-*Makes the theorem clean to state or prove.* Rank \#2951. MSC 32C37 (Duality theorems for analytic spaces), 14F06. arXiv math.AG, math.CV. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#7276. MSC 32C37 (Duality theorems for analytic spaces), 14F06. arXiv math.AG, math.CV. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** On a possibly singular complex analytic space X, the dualizing complex ω•<sub>X</sub> in the derived category D<sup>b</sup><sub>coh</sub>(X) is the unique complex (up to shift) for which RHom<sub>X</sub>(ℱ, ω•<sub>X</sub>) represents the dual of compactly supported hypercohomology H<sup>q</sup><sub>c</sub>(X, ℱ).
 
@@ -5839,7 +5839,7 @@
 
 **Remember:** Strictly psh exhaustion outside a compact set contracts a space's maximal compact subvariety to a Stein space.
 
-*Makes the theorem clean to state or prove.* Rank \#2968. MSC 32C55 (The Levi problem in complex spaces; generalizations), 32E10. arXiv math.CV. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#6471. MSC 32C55 (The Levi problem in complex spaces; generalizations), 32E10. arXiv math.CV. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A complex analytic space X is strongly pseudoconvex if it admits a continuous exhaustion φ : X → ℝ that is strictly plurisubharmonic outside a compact subset K ⊂ X. A Stein space is the singular analogue of a Stein manifold.
 
@@ -5857,7 +5857,7 @@
 
 **Remember:** Compactness of proper preimages is the exact hypothesis making Grauert's direct image of a coherent sheaf coherent.
 
-*Makes the theorem clean to state or prove.* Rank \#3924. MSC 32C35 (Analytic sheaves and cohomology groups), 32H35. arXiv math.CV, math.AG. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#2675. MSC 32C35 (Analytic sheaves and cohomology groups), 32H35. arXiv math.CV, math.AG. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The direct image of a sheaf under a holomorphic map assigns to each open set of the target the sections over its inverse image. The map is proper when inverse images of compact sets are compact.
 
@@ -5875,7 +5875,7 @@
 
 **Remember:** Surrounding M with a Stein complexification tube replaces missing analytic bumps to embed M properly in ℝ<sup>N</sup>.
 
-*Makes the theorem clean to state or prove.* Rank \#3948. MSC 32C09 (Embedding of real-analytic manifolds), 32C05. arXiv math.CV, math.DG. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#5881. MSC 32C09 (Embedding of real-analytic manifolds), 32C05. arXiv math.CV, math.DG. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A closed real-analytic embedding of a paracompact real-analytic manifold M into ℝ<sup>N</sup> is a proper real-analytic immersion that is a homeomorphism onto its image. Grauert's tube construction builds a Stein neighborhood U ⊂ M<sup>ℂ</sup> invariant under conjugation.
 
@@ -5893,7 +5893,7 @@
 
 **Remember:** Nonnegativity on positive (p,p)-forms gives currents measure coefficients and Siu analytic decompositions.
 
-*Makes the theorem clean to state or prove.* Rank \#3970. MSC 32C30 (Integration on analytic sets and spaces, currents), 32U40. arXiv math.CV. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#12170. MSC 32C30 (Integration on analytic sets and spaces, currents), 32U40. arXiv math.CV. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** A real current T of bidimension (p, p) on a complex manifold is positive if ⟨T, α⟩ ≥ 0 for every smooth compactly supported (p, p)-form α expressible as a positive sum of elementary wedge products (i/2)<sup>p</sup> α<sub>1</sub> ∧ ᾱ<sub>1</sub> ∧ ⋯ ∧ α<sub>p</sub> ∧ ᾱ<sub>p</sub>.
 
@@ -5911,7 +5911,7 @@
 
 **Remember:** Deriving sections supported on a closed subset Z puts Hartogs-type sheaf extension obstructions directly inside H<sup>k</sup><sub>Z</sub>(X, ℱ).
 
-*Makes the theorem clean to state or prove.* Rank \#3994. MSC 32C36 (Local cohomology of analytic spaces), 13D45. arXiv math.CV, math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#5627. MSC 32C36 (Local cohomology of analytic spaces), 13D45. arXiv math.CV, math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For a closed analytic subset Z ⊂ X and an analytic sheaf ℱ, the local cohomology groups H<sup>k</sup><sub>Z</sub>(X, ℱ) are the right derived functors of Γ<sub>Z</sub>(X, ℱ), the sections of ℱ supported in Z.
 
@@ -5929,7 +5929,7 @@
 
 **Remember:** Integrating twistor classes in H¹(ℙ𝕋, 𝒪(−2h−2)) over projective lines solves massless field PDEs automatically.
 
-*Makes the theorem clean to state or prove.* Rank \#4014. MSC 32C81 (Applications of analytic spaces to physics and other areas of science), 32L25, 58J72. arXiv math-ph, math.CV. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#4710. MSC 32C81 (Applications of analytic spaces to physics and other areas of science), 32L25, 58J72. arXiv math-ph, math.CV. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** Projective twistor space is ℙ𝕋 = ℙ³(ℂ), whose projective lines ℙ¹ ⊂ ℙ𝕋 correspond to points of complexified compactified Minkowski spacetime via the Klein quadric correspondence. The Penrose transform integrates H¹(U, 𝒪(−2h − 2)) along these lines.
 
@@ -5947,7 +5947,7 @@
 
 **Remember:** Representing fiber cohomology by finite holomorphic matrices turns dimension jumps into analytic rank-drop equations.
 
-*Makes the theorem clean to state or prove.* Rank \#4820. MSC 32C35 (Analytic sheaves and cohomology groups), 32H35. arXiv math.CV, math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#10577. MSC 32C35 (Analytic sheaves and cohomology groups), 32H35. arXiv math.CV, math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Let a sheaf live on the source of a proper holomorphic map. A Grauert complex on an open set of the base is a finite sequence of holomorphic matrices there, with consecutive products zero. At each base point, the evaluated matrices must form a complex whose cohomology is the sheaf cohomology of that fiber.
 
@@ -5965,7 +5965,7 @@
 
 **Remember:** Light-cone support makes Wightman functions boundary values on the future tube, giving PCT and spin-statistics.
 
-*Makes the theorem clean to state or prove.* Rank \#5817. MSC 32C81 (Applications of analytic spaces to physics and other areas of science), 81T05. arXiv math-ph, math.CV. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#9183. MSC 32C81 (Applications of analytic spaces to physics and other areas of science), 81T05. arXiv math-ph, math.CV. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** In axiomatic quantum field theory, Wightman distributions W<sub>n</sub>(x<sub>1</sub>, …, x<sub>n</sub>) are vacuum expectation values of field products whose Fourier supports lie in the forward light cone V\_+ by the spectrum condition. The future tube is T\_+ = ℝ<sup>4</sup> − iV\_+.
 
@@ -5983,7 +5983,7 @@
 
 **Remember:** Computing fiber cohomology from a locally constant finite complex cancels all matrix ranks in the alternating sum χ.
 
-*True by definition.* Rank \#6598. MSC 32C35 (Analytic sheaves and cohomology groups), 32H35. arXiv math.CV, math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#12702. MSC 32C35 (Analytic sheaves and cohomology groups), 32H35. arXiv math.CV, math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The fiber Euler characteristic is the alternating sum of the cohomology dimensions of the sheaf on a fiber. A Grauert complex near a base point is a finite complex of holomorphic vector bundles there that computes those cohomology groups on every nearby fiber.
 
@@ -6001,7 +6001,7 @@
 
 **Remember:** Modeling supermanifolds by sheaves 𝒪<sub>U</sub> ⊗ Λ(θ<sub>1</sub>,…,θ<sub>q</sub>) handles anticommuting variables intrinsically.
 
-*Makes the theorem clean to state or prove.* Rank \#8327. MSC 32C11 (Complex supergeometry), 58A50. arXiv math.DG, math-ph. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#13241. MSC 32C11 (Complex supergeometry), 58A50. arXiv math.DG, math-ph. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A complex supermanifold of dimension (p\|q) is a ℤ/2-graded locally ringed space (M, 𝒪<sub>M</sub>) whose structure sheaf is locally isomorphic to 𝒪<sub>ℂ<sup>p</sup></sub> ⊗\_ℂ Λ(θ<sub>1</sub>, …, θ<sub>q</sub>), where the odd coordinates θ<sub>j</sub> anticommute.
 
@@ -6019,7 +6019,7 @@
 
 **Remember:** Defining Ber(\[\[A,B\],\[C,D\]\]) = det(A − BD⁻¹C)/det(D) keeps multiplicativity and matches opposite odd-variable scaling.
 
-*True by definition.* Rank \#9120. MSC 32C11 (Complex supergeometry), 15A15. arXiv math-ph, math.DG. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#10295. MSC 32C11 (Complex supergeometry), 15A15. arXiv math-ph, math.DG. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For an invertible even block supermatrix X = \[\[A, B\], \[C, D\]\] over a supercommutative algebra, its Berezinian (superdeterminant) is Ber(X) = det(A − B D⁻¹ C) · det(D)⁻¹.
 
@@ -6037,7 +6037,7 @@
 
 **Remember:** Characterizing coherent complexes as nuclear and pseudocompact splits Grauert's proper direct image theorem into two checks.
 
-*True by definition. Confidence: medium.* Rank \#9848. MSC 32C35 (Analytic sheaves and cohomology groups), 32L10. arXiv math.CV, math.AG. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*True by definition. Confidence: medium.* Rank \#13372. MSC 32C35 (Analytic sheaves and cohomology groups), 32L10. arXiv math.CV, math.AG. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let M be a complex of liquid modules, which are the condensed-mathematics version of complete topological vector spaces. M is pseudocompact if it has a bounded-above model built from compact projective modules. M is nuclear if every map P → M from a compact P comes from an element of P∨ ⊗ M, where P∨ is the internal dual.
 
@@ -6055,7 +6055,7 @@
 
 **Remember:** Removing a closed hypersurface {h = 0} preserves holomorphy via 1/h, unlike deleting a codimension-2 point.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#11487. MSC 32D05 (Domains of holomorphy), 32D20, 32E10. arXiv math.CV. Level 4: research. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples. Confidence: medium.* Rank \#11663. MSC 32D05 (Domains of holomorphy), 32D20, 32E10. arXiv math.CV. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A domain in ℂⁿ is a domain of holomorphy if its holomorphic functions do not all extend across any part of its boundary. A closed analytic hypersurface is locally the zero set of one holomorphic function h that is not identically zero.
 
@@ -6071,7 +6071,7 @@
 
 **Remember:** Compactly supported (1,1) Bott–Chern vanishing turns ∂∂̄-closed cutoffs into Hartogs pluriharmonic extensions.
 
-*Makes the theorem clean to state or prove.* Rank \#12285. MSC 32D15 (Continuation of analytic objects in several complex variables), 32C35. arXiv math.CV. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#13221. MSC 32D15 (Continuation of analytic objects in several complex variables), 32C35. arXiv math.CV. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Compactly supported Bott–Chern cohomology in degree (1,1) is the space of closed compactly supported (1,1)-forms modulo ∂∂̄ of compactly supported functions. Its vanishing means each such form is ∂∂̄ψ for a compactly supported function ψ (our own).
 
@@ -6089,7 +6089,7 @@
 
 **Remember:** Pullback turns holomorphic maps X → Y into unital homomorphisms 𝒪(Y) → 𝒪(X) with an exact Stein duality.
 
-*Makes the theorem clean to state or prove.* Rank \#7397. MSC 32E10 (Stein spaces). arXiv math.CV, math.AG. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#11563. MSC 32E10 (Stein spaces). arXiv math.CV, math.AG. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** The Stein algebra of a Stein space X is the algebra 𝒪(X) of all its holomorphic functions. A holomorphic map f: X → Y gives the pullback homomorphism g ↦ g∘f from 𝒪(Y) to 𝒪(X), reversing direction.
 
@@ -6107,7 +6107,7 @@
 
 **Remember:** Requiring K = K̂ in an n-dimensional Stein space lets Morse handles kill H<sup>k</sup>(X, K; ℤ) for all k &gt; n.
 
-*Rules out counterexamples.* Rank \#11145. MSC 32E10 (Stein spaces). arXiv math.CV. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#13231. MSC 32E10 (Stein spaces). arXiv math.CV. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A compact subset K of a Stein space is holomorphically convex if it equals its holomorphic hull. The hull is the set of points x with \|f(x)\| ≤ max over K of \|f\| for every global holomorphic function f.
 
@@ -6125,7 +6125,7 @@
 
 **Remember:** Equipping 𝒪(X) with entire functional calculus presents closed Stein subspaces by their defining entire equations.
 
-*Makes the theorem clean to state or prove.* Rank \#11817. MSC 32E10 (Stein spaces). arXiv math.CV, math.AG. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#12906. MSC 32E10 (Stein spaces). arXiv math.CV, math.AG. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An algebra with entire functional calculus is a complex algebra in which each entire function of n variables acts on n-tuples of elements. The action must send coordinate functions to projections and respect substitution of entire functions.
 
@@ -6144,7 +6144,7 @@
 
 **Remember:** Requiring semipositive curvature that is strictly positive at one point kills higher direct images of K<sub>X</sub>.
 
-*Rules out counterexamples.* Rank \#6618. MSC 32F32 (Analytical consequences of geometric convexity (vanishing theorems, etc.)), 32L20. arXiv math.CV, math.AG. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#12698. MSC 32F32 (Analytical consequences of geometric convexity (vanishing theorems, etc.)), 32L20. arXiv math.CV, math.AG. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A Hermitian line bundle L on a compact complex manifold X is quasi-positive if its curvature form is everywhere positive semidefinite and strictly positive at least at one point.
 
@@ -6162,7 +6162,7 @@
 
 **Remember:** Requiring finitely many Lie brackets of L and L̄ to span TM defines finite type even where the Levi form vanishes.
 
-*True by definition.* Rank \#7422. MSC 32F18 (Finite-type conditions for the boundary of a domain), 32V05. arXiv math.CV, math.AP. Level 4: research. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#13032. MSC 32F18 (Finite-type conditions for the boundary of a domain), 32V05. arXiv math.CV, math.AP. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** On a smooth real hypersurface M ⊂ ℂⁿ with CR bundle L, a point p ∈ M has finite commutator (Kohn–Bloom–Graham) type m if iterated Lie brackets of sections of L and L̄ of length at most m span the missing real transverse direction in ℂTM<sub>p</sub>.
 
@@ -6180,7 +6180,7 @@
 
 **Remember:** Measuring the largest inscribed ball inside injective images into Bⁿ makes squeezing = 1 force a ball.
 
-*Makes the theorem clean to state or prove.* Rank \#11167. MSC 32F45 (Invariant metrics and pseudodistances in several complex variables). arXiv math.CV. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#13390. MSC 32F45 (Invariant metrics and pseudodistances in several complex variables). arXiv math.CV. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Let p be a point of a bounded domain in ℂⁿ. Take the injective holomorphic maps from the domain into the unit ball of ℂⁿ that send p to 0. The squeezing function at p is the supremum of the radii r such that some image contains the ball of radius r about 0.
 
@@ -6198,7 +6198,7 @@
 
 **Remember:** Weighting boundary area by J(ρ)<sup>1/(n+1)</sup>/\|∇ρ\| cancels Jacobians, making Szegő metrics biholomorphic invariants.
 
-*True by definition.* Rank \#11501. MSC 32F45 (Invariant metrics and pseudodistances in several complex variables), 32A25. arXiv math.CV. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#13521. MSC 32F45 (Invariant metrics and pseudodistances in several complex variables), 32A25. arXiv math.CV. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Let ρ be a defining function of a smooth strictly pseudoconvex domain in ℂⁿ. Let J(ρ) be the absolute determinant of the complex Hessian of ρ, bordered by its complex gradient, the conjugate gradient and a zero corner. Fefferman measure on the boundary is surface area times a constant times the (n+1)st root of J(ρ), divided by \|∇ρ\|.
 
@@ -6216,7 +6216,7 @@
 
 **Remember:** Requiring n − q + 1 positive Hessian eigenvalues on an inverse exhaustion makes low coherent cohomology finite.
 
-*Makes the theorem clean to state or prove.* Rank \#11515. MSC 32F10 (q-convexity, q-concavity), 32C35. arXiv math.CV, math.AG. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#13305. MSC 32F10 (q-convexity, q-concavity), 32C35. arXiv math.CV, math.AG. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A complex n-manifold X is q-pseudoconcave if it admits a smooth positive function φ → 0 at infinity whose complex Hessian has at least n − q + 1 positive eigenvalues outside a compact set (e.g., removing a low-dimensional subvariety from a compact manifold).
 
@@ -6234,7 +6234,7 @@
 
 **Remember:** An exhaustion whose Levi form has at most q−1 nonpositive eigenvalues bounds coherent cohomology above degree q.
 
-*Makes the theorem clean to state or prove.* Rank \#12910. MSC 32F10 (q-convexity, q-concavity), 32C35. arXiv math.CV. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#13501. MSC 32F10 (q-convexity, q-concavity), 32C35. arXiv math.CV. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A complex n-manifold X is q-convex (q-pseudoconvex) if it admits a smooth exhaustion function whose complex Hessian has at least n − q + 1 positive eigenvalues outside a compact subset; it is q-complete when this holds everywhere.
 
@@ -6252,7 +6252,7 @@
 
 **Remember:** Pairing an increasing weight filtration W with a Hodge filtration F extends Hodge theory to singular spaces.
 
-*Makes the theorem clean to state or prove.* Rank \#854. MSC 32G20 (Period matrices, variation of Hodge structure; degenerations), 14D07. arXiv math.AG, math.CV. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#3335. MSC 32G20 (Period matrices, variation of Hodge structure; degenerations), 14D07. arXiv math.AG, math.CV. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A mixed Hodge structure on a finite-dimensional rational vector space V consists of an increasing weight filtration W<sub>•</sub> on V and a decreasing Hodge filtration F<sup>•</sup> on V\_ℂ such that F<sup>•</sup> induces a pure weight-k Hodge structure on each graded piece Gr<sup>W</sup><sub>k</sub> V.
 
@@ -6270,7 +6270,7 @@
 
 **Remember:** Linking Kodaira–Spencer DGLAs by quasi-isomorphisms to abelian models makes Calabi–Yau deformations unobstructed.
 
-*True by definition.* Rank \#1651. MSC 32G05 (Deformations of complex structures), 32Q25. arXiv math.AG, math.CV. Level 4: research. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#9357. MSC 32G05 (Deformations of complex structures), 32Q25. arXiv math.AG, math.CV. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The Kodaira–Spencer algebra is the differential graded Lie algebra of tangent-valued (0,q)-forms that governs deformations of complex structure. A quasi-isomorphism is a map that preserves differential and bracket and induces isomorphisms on cohomology. The algebra is homotopy abelian if a chain of quasi-isomorphisms, each pointing either way, connects it to an algebra with zero bracket.
 
@@ -6288,7 +6288,7 @@
 
 **Remember:** Treating geodesic boundary lengths L<sub>i</sub> as free variables turns Weil–Petersson volumes into recursive polynomials.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#2220. MSC 32G15 (Moduli of Riemann surfaces, Teichmüller theory (complex-analytic aspects in several variables)), 14H10, 53D30. arXiv math.GT, math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#1226. MSC 32G15 (Moduli of Riemann surfaces, Teichmüller theory (complex-analytic aspects in several variables)), 14H10, 53D30. arXiv math.GT, math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** For numbers L<sub>1</sub>, …, L<sub>n</sub> ≥ 0, let M<sub>g,n</sub>(L) be the moduli space of hyperbolic surfaces of genus g with n boundary components that are closed geodesics of lengths L<sub>1</sub>, …, L<sub>n</sub>, up to isometry; a length 0 means a cusp. Let V<sub>g,n</sub>(L) be the volume of this space for the Weil–Petersson symplectic form, which is Σ dℓ<sub>i</sub> ∧ dτ<sub>i</sub> in the lengths and twists of a decomposition of the surface into pairs of pants, the spheres with three holes.
 
@@ -6308,7 +6308,7 @@
 
 **Remember:** Identifying Teichmüller distance with the intrinsic Kobayashi metric makes every biholomorphism an isometry.
 
-*True by definition.* Rank \#4034. MSC 32G15 (Moduli of Riemann surfaces, Teichmüller theory (complex-analytic aspects in several variables)), 32F45, 30F60. arXiv math.CV, math.GT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4668. MSC 32G15 (Moduli of Riemann surfaces, Teichmüller theory (complex-analytic aspects in several variables)), 32F45, 30F60. arXiv math.CV, math.GT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Define the Teichmüller metric as the Kobayashi metric of Teichmüller space, the complex manifold of marked Riemann surfaces of genus g ≥ 2. The Kobayashi metric is the largest distance for which no holomorphic map from the unit disc, with its hyperbolic metric \|dz\|/(1 − \|z\|<sup>2</sup>), increases distance. The classical definition is ½ log K, where K is the least dilatation, the largest stretch of small circles into ellipses, of a quasiconformal map between two marked surfaces in the isotopy class given by the markings.
 
@@ -6328,7 +6328,7 @@
 
 **Remember:** Multiplying lifted period flags by exp(−z log T) cancels monodromy and extends Hodge flags across punctures.
 
-*Makes the theorem clean to state or prove.* Rank \#4839. MSC 32G20 (Period matrices, variation of Hodge structure; degenerations). arXiv math.CV, math.AG. Level 4: research. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#9650. MSC 32G20 (Period matrices, variation of Hodge structure; degenerations). arXiv math.CV, math.AG. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A period flag Φ(z), lifted to z with t = exp(2πiz), changes to TΦ(z) when z goes to z + 1, where T is the monodromy. When T − I is nilpotent, the untwisted flag is Ψ(t) = exp(−z log T)Φ(z).
 
@@ -6346,7 +6346,7 @@
 
 **Remember:** Integrating q₁q̄₂/ρ² directly on the surface makes the Weil–Petersson metric invariant under mapping classes.
 
-*True by definition.* Rank \#5831. MSC 32G15 (Moduli of Riemann surfaces, Teichmüller theory (complex-analytic aspects in several variables)), 30F60, 53D30. arXiv math.DG, math.CV. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5580. MSC 32G15 (Moduli of Riemann surfaces, Teichmüller theory (complex-analytic aspects in several variables)), 30F60, 53D30. arXiv math.DG, math.CV. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The cotangent space of Teichmüller space at a marked Riemann surface X of genus g ≥ 2 is the space of holomorphic quadratic differentials on X, the expressions q(z) dz<sup>2</sup> with q holomorphic. Write the hyperbolic metric of X as ρ(z)<sup>2</sup> \|dz\|<sup>2</sup>. The Weil–Petersson pairing of q<sub>1</sub> and q<sub>2</sub> is the integral over X of q<sub>1</sub> q̄<sub>2</sub> / ρ<sup>2</sup>, which is an area form and so needs no choice of coordinates; the dual pairing on tangent vectors is the Weil–Petersson metric.
 
@@ -6366,7 +6366,7 @@
 
 **Remember:** Fixing an ample class h in H²(X, ℤ) breaks Weyl reflections, making the K3 global Torelli isomorphism unique.
 
-*Rules out counterexamples.* Rank \#6637. MSC 32G13 (Complex-analytic moduli problems), 32G20. arXiv math.AG, math.CV. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#8448. MSC 32G13 (Complex-analytic moduli problems), 32G20. arXiv math.AG, math.CV. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A polarized K3 surface carries a chosen ample class h in second integral cohomology, the first Chern class of a line bundle whose powers embed it in projective space.
 
@@ -6384,7 +6384,7 @@
 
 **Remember:** Defining Φ<sub>KZ</sub> = G₁⁻¹G₀ as regularized KZ transport turns Drinfeld's pentagon identity into a contractible loop.
 
-*True by definition. Confidence: medium.* Rank \#7445. MSC 32G34 (Moduli and deformations for ordinary differential equations (e.g., Knizhnik-Zamolodchikov equation)), 18M15, 17B37. arXiv math.QA, math.AG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition. Confidence: medium.* Rank \#9688. MSC 32G34 (Moduli and deformations for ordinary differential equations (e.g., Knizhnik-Zamolodchikov equation)), 18M15, 17B37. arXiv math.QA, math.AG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The KZ associator Φ<sub>KZ</sub> comes from the universal equation dG/dz = (a/z + b/(z − 1))G with noncommuting a and b. Let G₀ be the solution that behaves like zᵃ near 0 and G₁ the solution that behaves like (1 − z)ᵇ near 1. Then Φ<sub>KZ</sub> = G₁⁻¹G₀, a renormalized parallel transport from 0 to 1.
 
@@ -6400,7 +6400,7 @@
 
 **Remember:** Pinning logarithmic residue eigenvalues to \[0, 1) makes unipotent Deligne canonical extensions commute with ⊗.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#9866. MSC 32G20 (Period matrices, variation of Hodge structure; degenerations), 14D07. arXiv math.AG. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples. Confidence: medium.* Rank \#12613. MSC 32G20 (Period matrices, variation of Hodge structure; degenerations), 14D07. arXiv math.AG. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A logarithmic extension of a flat bundle across a puncture is a bundle over the full disc in which the connection has at most a simple pole. Deligne’s canonical extension is the unique logarithmic extension whose residue has eigenvalues with real parts in \[0,1). Monodromy T is unipotent if T − I is nilpotent.
 
@@ -6418,7 +6418,7 @@
 
 **Remember:** Jacobian transformation of the Bergman kernel K(z, w) turns biholomorphic boundary smoothness into asymptotics.
 
-*True by definition.* Rank \#2992. MSC 32H40 (Boundary regularity of mappings in several complex variables), 32A25. arXiv math.CV. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#11942. MSC 32H40 (Boundary regularity of mappings in several complex variables), 32A25. arXiv math.CV. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Bergman kernel K\_Ω(z, w) is the reproducing kernel of the Hilbert space L²<sub>h</sub>(Ω) of square-integrable holomorphic functions; under a biholomorphism F: Ω₁ → Ω₂ it satisfies K<sub>Ω₁</sub>(z, w) = K<sub>Ω₂</sub>(F(z), F(w)) det F′(z) det F̄′(w).
 
@@ -6436,7 +6436,7 @@
 
 **Remember:** Matching characteristic T<sub>f</sub>(r) with Weil height turns Carlson–Griffiths value distribution into Vojta's dictionary.
 
-*Makes the theorem clean to state or prove.* Rank \#4860. MSC 32H30 (Value distribution theory in higher dimensions), 11J97. arXiv math.CV, math.NT. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#11997. MSC 32H30 (Value distribution theory in higher dimensions), 11J97. arXiv math.CV, math.NT. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** For an equidimensional holomorphic map f: ℂⁿ → X into a projective n-manifold with a simple normal-crossings divisor D, the Carlson–Griffiths characteristic and counting functions integrate pullbacks of line-bundle curvature forms.
 
@@ -6454,7 +6454,7 @@
 
 **Remember:** Matching holomorphic functions on Y′ and their preimages in X leaves no room for disconnected fibers.
 
-*True by definition.* Rank \#10509. MSC 32H35 (Proper holomorphic mappings, finiteness theorems), 32C35. arXiv math.CV, math.AG. Level 4: research. Mechanism: Test Against Probes.
+*True by definition.* Rank \#12681. MSC 32H35 (Proper holomorphic mappings, finiteness theorems), 32C35. arXiv math.CV, math.AG. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** The Stein factorization of a proper holomorphic map X → Y writes it as X → Y′ → Y, with Y′ finite over Y. Its defining property is that the holomorphic functions on an open set of Y′ are exactly those on its inverse image in X (our own).
 
@@ -6472,7 +6472,7 @@
 
 **Remember:** If the Bergman projection preserves boundary smoothness, every biholomorphism extends smoothly to the boundary.
 
-*Makes the theorem clean to state or prove.* Rank \#13172. MSC 32H02 (Holomorphic mappings, (holomorphic) embeddings and related questions in several complex variables), 32A36. arXiv math.CV. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#13535. MSC 32H02 (Holomorphic mappings, (holomorphic) embeddings and related questions in several complex variables), 32A36. arXiv math.CV. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** The Bergman projection is the orthogonal projection of L² onto the square-integrable holomorphic functions. A domain satisfies Condition R if this projection maps functions smooth up to the boundary to functions smooth up to the boundary.
 
@@ -6491,7 +6491,7 @@
 
 **Remember:** SU(3) holonomy on a Ricci-flat Kähler 3-fold supplies a covariantly constant spinor, preserving 4D supersymmetry.
 
-*Makes the theorem clean to state or prove.* Rank \#2234. MSC 32J81 (Applications of compact analytic spaces to the sciences), 32Q25, 81T33. arXiv math.AG, math-ph. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#7801. MSC 32J81 (Applications of compact analytic spaces to the sciences), 32Q25, 81T33. arXiv math.AG, math-ph. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Calabi–Yau threefold is a compact Kähler manifold of complex dimension 3 with trivial canonical bundle (c₁ = 0) and holonomy contained in SU(3), carrying a unique Ricci-flat Kähler metric in each Kähler class.
 
@@ -6509,7 +6509,7 @@
 
 **Remember:** Modeling boundary neighborhoods on toric fans turns singular cusp compactifications into smooth normal crossings.
 
-*True by definition.* Rank \#4049. MSC 32J05 (Compactification of analytic spaces), 14M25. arXiv math.AG, math.CV. Level 4: research. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#11605. MSC 32J05 (Compactification of analytic spaces), 14M25. arXiv math.AG, math.CV. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A toroidal embedding U ↪︎ X is an open inclusion of analytic or algebraic spaces that is locally isomorphic to the inclusion of the algebraic torus (ℂ\*)ⁿ into a toric variety defined by a rational polyhedral fan.
 
@@ -6527,7 +6527,7 @@
 
 **Remember:** Fibering orthogonal complex structures over a 4-manifold encodes self-dual instantons as complex 3-folds.
 
-*True by definition.* Rank \#4066. MSC 32J17 (Compact complex 3-folds), 32L25. arXiv math.DG, math.CV. Level 4: research. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#11826. MSC 32J17 (Compact complex 3-folds), 32L25. arXiv math.DG, math.CV. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** The twistor space Z of an oriented Riemannian 4-manifold M is the ℙ¹-bundle of positively oriented orthogonal complex structures on tangent spaces of M (for M = S⁴, Z = ℙ³).
 
@@ -6545,7 +6545,7 @@
 
 **Remember:** Putting the filtration complex structure on H<sup>2p−1</sup>(M, ℝ)/ℤ makes intermediate Jacobians vary holomorphically.
 
-*True by definition.* Rank \#4080. MSC 32J25 (Transcendental methods of algebraic geometry (complex-analytic aspects)), 32G20. arXiv math.AG, math.CV. Level 4: research. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#9804. MSC 32J25 (Transcendental methods of algebraic geometry (complex-analytic aspects)), 32G20. arXiv math.AG, math.CV. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a compact Kähler manifold M, the p-th Griffiths intermediate Jacobian is the complex torus J<sup>p</sup>(M) = H<sup>2p−1</sup>(M, ℂ) / (F<sup>p</sup> H<sup>2p−1</sup>(M, ℂ) + H<sup>2p−1</sup>(M, ℤ)), where F<sup>p</sup> is the Hodge filtration.
 
@@ -6563,7 +6563,7 @@
 
 **Remember:** Closing compact Kähler manifolds under bimeromorphic equivalence preserves Hodge decomposition and the ∂∂̄-lemma.
 
-*True by definition.* Rank \#5851. MSC 32J27 (Compact Kähler manifolds: generalizations, classification), 32Q15. arXiv math.CV, math.AG. Level 4: research. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#12177. MSC 32J27 (Compact Kähler manifolds: generalizations, classification), 32Q15. arXiv math.CV, math.AG. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** A compact complex manifold X lies in Fujiki class 𝒞 if it is bimeromorphic to a compact Kähler manifold (equivalently, dominated by a compact Kähler manifold via a holomorphic modification).
 
@@ -6581,7 +6581,7 @@
 
 **Remember:** Allowing isolated nodes xy − zw = 0 connects distinct Calabi–Yau threefolds via resolution and smoothing.
 
-*Makes the theorem clean to state or prove.* Rank \#8351. MSC 32J17 (Compact complex 3-folds), 32S30. arXiv math.AG, math-ph. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#12475. MSC 32J17 (Compact complex 3-folds), 32S30. arXiv math.AG, math-ph. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A conifold is a complex 3-fold whose only singularities are ordinary double points (nodes) locally modeled on the quadric cone {xy − zw = 0} ⊂ ℂ⁴.
 
@@ -6599,7 +6599,7 @@
 
 **Remember:** Quotienting ℍ × ℂ by a unimodular affine matrix group builds compact surfaces with b₁ = 1, b₂ = 0, and zero curves.
 
-*Rules out counterexamples.* Rank \#10529. MSC 32J15 (Compact complex surfaces). arXiv math.CV, math.AG. Level 4: research. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#13248. MSC 32J15 (Compact complex surfaces). arXiv math.CV, math.AG. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** An Inoue surface is a quotient of ℍ × ℂ by a solvable discrete group of affine automorphisms generated by a unimodular integer matrix with irrational real eigenvalues, yielding a compact complex surface with b₁ = 1 and b₂ = 0.
 
@@ -6617,7 +6617,7 @@
 
 **Remember:** Dividing C<sup>∞</sup> germs by a finite-order function transfers Weierstrass algebra into smooth singularity theory.
 
-*Makes the theorem clean to state or prove.* Rank \#3014. MSC 32K15 (Differentiable functions on analytic spaces, differentiable spaces), 58C25. arXiv math.CV, math.DG. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#11317. MSC 32K15 (Differentiable functions on analytic spaces, differentiable spaces), 58C25. arXiv math.CV, math.DG. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A smooth germ f ∈ C<sup>∞</sup>(ℝ × ℝⁿ, 0) is regular of order k in t if f(t, 0) vanishes to exact order k at t = 0.
 
@@ -6635,7 +6635,7 @@
 
 **Remember:** Tensoring holomorphic sheaves with Grassmann algebras Λ(ξ₁,…,ξ<sub>q</sub>) encodes anticommuting odd coordinates rigorously.
 
-*True by definition.* Rank \#4888. MSC 32K07 (Formal and graded complex spaces), 58A50, 14M30. arXiv math.AG, math-ph. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#10172. MSC 32K07 (Formal and graded complex spaces), 58A50, 14M30. arXiv math.AG, math-ph. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A complex supermanifold of dimension (p\|q) is a locally ringed space (M, 𝒪<sub>M</sub>) whose structure sheaf of ℤ/2ℤ-graded supercommutative algebras is locally isomorphic to 𝒪<sub>ℂ<sup>p</sup></sub> ⊗ Λ(ξ₁, …, ξ<sub>q</sub>).
 
@@ -6653,7 +6653,7 @@
 
 **Remember:** Factoring loop groups LG\_ℂ = L⁺G\_ℂ · LG equips the loop Grassmannian with a Kähler Banach structure.
 
-*True by definition.* Rank \#5867. MSC 32K05 (Banach analytic manifolds and spaces), 22E67. arXiv math.DG, math.RT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8975. MSC 32K05 (Banach analytic manifolds and spaces), 22E67. arXiv math.DG, math.RT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a compact Lie group G with complexification G\_ℂ, the loop group LG = C<sup>∞</sup>(S¹, G) (or its Banach/analytic completion) acts pointwise, and the loop Grassmannian ΩG = LG/G ≅ LG\_ℂ/L⁺G\_ℂ parametrizes positive-loop quotients.
 
@@ -6671,7 +6671,7 @@
 
 **Remember:** Equipping a ℤ-graded sheaf with an odd derivation Q² = 0 turns Lie algebroids into geometric Q-manifolds.
 
-*Makes the theorem clean to state or prove.* Rank \#8369. MSC 32K07 (Formal and graded complex spaces), 58A50. arXiv math.DG, math.AG. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#8529. MSC 32K07 (Formal and graded complex spaces), 58A50. arXiv math.DG, math.AG. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A graded manifold (or differential graded manifold) is a manifold equipped with a sheaf of ℤ-graded commutative algebras locally generated by degree-0 coordinates and finitely many nonzero-degree variables, often paired with a homological vector field Q satisfying Q² = 0.
 
@@ -6689,7 +6689,7 @@
 
 **Remember:** Testing subbundle slopes turns the nonlinear Hermitian–Einstein curvature PDE into an algebraic stability check.
 
-*Makes the theorem clean to state or prove.* Rank \#866. MSC 32L05 (Holomorphic bundles and generalizations), 53C07. arXiv math.DG, math.CV. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#3561. MSC 32L05 (Holomorphic bundles and generalizations), 53C07. arXiv math.DG, math.CV. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A Hermitian metric on a holomorphic vector bundle E over a compact Kähler manifold is Hermitian–Einstein (or Hermitian Yang–Mills) if the contracted Chern curvature iΛΘ is a constant scalar multiple of the identity.
 
@@ -6708,7 +6708,7 @@
 
 **Remember:** Pairing a holomorphic bundle with a commuting End(E)-valued 1-form φ∧φ = 0 equates flat bundles to Higgs bundles.
 
-*Makes the theorem clean to state or prove.* Rank \#1183. MSC 32L05 (Holomorphic bundles and generalizations), 14D20, 32Q15. arXiv math.AG, math.DG. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#2904. MSC 32L05 (Holomorphic bundles and generalizations), 14D20, 32Q15. arXiv math.AG, math.DG. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Higgs bundle on a compact Kähler manifold is a pair (E, φ) of a holomorphic vector bundle E and a holomorphic End(E)-valued (1,0)-form φ satisfying the integrability condition φ ∧ φ = 0.
 
@@ -6727,7 +6727,7 @@
 
 **Remember:** Lifting anti-self-dual connections to ℙ³ yields holomorphic bundles trivial on real lines, turning instantons algebraic.
 
-*Makes the theorem clean to state or prove.* Rank \#3033. MSC 32L25 (Twistor theory, double fibrations (complex-analytic aspects)), 32L05, 53C07. arXiv math.DG, math-ph. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#9769. MSC 32L25 (Twistor theory, double fibrations (complex-analytic aspects)), 32L05, 53C07. arXiv math.DG, math-ph. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** Under the Penrose–Ward twistor correspondence, a connection on 4-dimensional Euclidean or complexified Minkowski space pulls back to twistor space ℙ³ along the twistor fibration, where anti-self-duality is equivalent to integrability of the pulled-back ∂̄-operator.
 
@@ -6746,7 +6746,7 @@
 
 **Remember:** Bounding curvature uniformly below by ε puts the L² ∂̄-Laplacian spectrum above qε on complete Kähler folds.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#11530. MSC 32L20 (Vanishing theorems), 32Q15. arXiv math.CV, math.AG. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples. Confidence: medium.* Rank \#13275. MSC 32L20 (Vanishing theorems), 32Q15. arXiv math.CV, math.AG. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let E be a Hermitian holomorphic bundle over a Kähler manifold, with curvature form Θ. E has a uniform Nakano lower bound ε &gt; 0 if iΘ(v,v) ≥ ε‖v‖² for every tensor v in (tangent space) ⊗ E. The same ε must serve at every point of the manifold.
 
@@ -6762,7 +6762,7 @@
 
 **Remember:** Filtering a bundle by flat unitary quotients makes tensor products inherit filtrations, staying numerically flat.
 
-*True by definition.* Rank \#12293. MSC 32L05 (Holomorphic bundles and generalizations), 32Q15. arXiv math.CV. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#13360. MSC 32L05 (Holomorphic bundles and generalizations), 32Q15. arXiv math.CV. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A holomorphic bundle on a compact Kähler manifold is numerically flat if it has a chain of holomorphic subbundles whose successive quotients are flat unitary. Flat unitary means carrying a flat connection that preserves a Hermitian metric.
 
@@ -6778,7 +6778,7 @@
 
 **Remember:** Minimizing a K-invariant norm along a complex G-orbit equates zeros of the moment map with closed polystable orbits.
 
-*Makes the theorem clean to state or prove.* Rank \#1669. MSC 32M05 (Complex Lie groups, group actions on complex spaces), 14L24, 53D20. arXiv math.AG, math.SG. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#7052. MSC 32M05 (Complex Lie groups, group actions on complex spaces), 14L24, 53D20. arXiv math.AG, math.SG. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a complex reductive group G = K\_ℂ acting linearly on a Hermitian vector space V or polarized projective manifold X, a point is Kempf–Ness critical if it minimizes the K-invariant norm along its G-orbit (equivalently, lies in the zero level μ⁻¹(0) of the moment map).
 
@@ -6797,7 +6797,7 @@
 
 **Remember:** Bounding irrational rotation multipliers away from rationals cancels small denominators, linearizing f on a Siegel disc.
 
-*Rules out counterexamples.* Rank \#6651. MSC 32M25 (Complex vector fields, holomorphic foliations, ℂ-actions), 37F50, 32H50. arXiv math.DS, math.CV. Level 4: research. Mechanism: Reparametrize to Linearize.
+*Rules out counterexamples.* Rank \#11797. MSC 32M25 (Complex vector fields, holomorphic foliations, ℂ-actions), 37F50, 32H50. arXiv math.DS, math.CV. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A Siegel disc of a holomorphic map f with fixed point f(0) = 0 and multiplier λ = f'(0) = e<sup>2πiα</sup> (α irrational) is a maximal Fatou component on which f is holomorphically conjugate to the linear rotation z ↦ λz.
 
@@ -6816,7 +6816,7 @@
 
 **Remember:** Fibered over a convex cone by a Hermitian form F(w,w), Siegel domains realize every homogeneous bounded domain.
 
-*Makes the theorem clean to state or prove.* Rank \#7471. MSC 32M10 (Homogeneous complex manifolds), 32M15, 32A17. arXiv math.CV, math.DG. Level 4: research. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#9859. MSC 32M10 (Homogeneous complex manifolds), 32M15, 32A17. arXiv math.CV, math.DG. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A Siegel domain of the second kind in ℂⁿ × ℂᵐ is the set of pairs (z, w) such that Im(z) − F(w, w) lies in a fixed open convex cone V ⊂ ℝⁿ containing no full straight line, where F is a V-Hermitian form.
 
@@ -6834,7 +6834,7 @@
 
 **Remember:** Encoding a symmetric domain's curvature in a trilinear Jordan product {x,y,z} turns its classification into algebra.
 
-*Makes the theorem clean to state or prove.* Rank \#8394. MSC 32M15 (Hermitian symmetric spaces, bounded symmetric domains, Jordan algebras (complex-analytic aspects)), 17C36, 46K70. arXiv math.CV, math.RA. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#6826. MSC 32M15 (Hermitian symmetric spaces, bounded symmetric domains, Jordan algebras (complex-analytic aspects)), 17C36, 46K70. arXiv math.CV, math.RA. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Jordan triple system is a vector space V equipped with a trilinear product (x, y, z) ↦ {x, y, z} symmetric in x, z and satisfying the Jordan triple derivation identity; in the complex Hermitian case it encodes the quadratic terms of holomorphic vector fields on a circular symmetric domain.
 
@@ -6853,7 +6853,7 @@
 
 **Remember:** Packaging a reductive group G with Hodge cocharacters X makes adelic quotients Sh<sub>K</sub>(G,X) descend to reflex number fields.
 
-*Makes the theorem clean to state or prove.* Rank \#1196. MSC 32N15 (Automorphic functions in symmetric domains), 11G18, 14G35. arXiv math.NT, math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#1348. MSC 32N15 (Automorphic functions in symmetric domains), 11G18, 14G35. arXiv math.NT, math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Shimura variety is a double-coset space Sh<sub>K</sub>(G, X) = G(ℚ)\\(X × G(𝔸<sub>f</sub>)/K) built from a reductive ℚ-group G, a G(ℝ)-conjugacy class X of Hermitian symmetric Hodge homomorphisms 𝕊 → G\_ℝ, and a compact open subgroup K ⊂ G(𝔸<sub>f</sub>).
 
@@ -6872,7 +6872,7 @@
 
 **Remember:** Adjoining rational boundary components and embedding by high-weight automorphic forms makes Γ\\D projective.
 
-*Makes the theorem clean to state or prove.* Rank \#1682. MSC 32N15 (Automorphic functions in symmetric domains), 14G35, 11F55. arXiv math.AG, math.NT. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#4320. MSC 32N15 (Automorphic functions in symmetric domains), 14G35, 11F55. arXiv math.AG, math.NT. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The Baily–Borel (Satake–Baily–Borel) compactification of an arithmetic quotient Γ\\D of a bounded symmetric domain D adjoins lower-dimensional quotients of rational boundary components and equips the union with the analytic structure generated by automorphic forms.
 
@@ -6890,7 +6890,7 @@
 
 **Remember:** Combining modular weights in τ with Heisenberg theta shifts in z organizes Siegel forms by Fourier–Jacobi expansion.
 
-*Makes the theorem clean to state or prove.* Rank \#7492. MSC 32N10 (Automorphic forms in several complex variables), 11F50. arXiv math.NT, math.CV. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#8477. MSC 32N10 (Automorphic forms in several complex variables), 11F50. arXiv math.NT, math.CV. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Jacobi form of weight k and index m is a holomorphic function φ(τ, z) on ℍ × ℂ transforming like a weight-k modular form under SL₂(ℤ) and like a level-2m theta function under the Heisenberg lattice ℤ², with bounded Fourier–Jacobi terms.
 
@@ -6908,7 +6908,7 @@
 
 **Remember:** Demanding surjective Frobenius on K°/p builds an inverse-limit tilt K<sup>♭</sup> equating mixed and positive characteristic sites.
 
-*Makes the theorem clean to state or prove.* Rank \#640. MSC 32P05 (Non-Archimedean analysis), 14G45, 14G22. arXiv math.AG, math.NT. Level 4: research. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#3374. MSC 32P05 (Non-Archimedean analysis), 14G45, 14G22. arXiv math.AG, math.NT. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A perfectoid field K is a complete non-Archimedean field of rank-1 nondiscrete valuation with residual characteristic p such that the Frobenius map x ↦ x<sup>p</sup> is surjective on K°/p; perfectoid spaces glue adic spectra of perfectoid algebras over K.
 
@@ -6926,7 +6926,7 @@
 
 **Remember:** Allowing only finite admissible affinoid coverings tames total disconnectedness so Tate's acyclicity and continuation hold.
 
-*Makes the theorem clean to state or prove.* Rank \#1696. MSC 32P05 (Non-Archimedean analysis), 14G22, 37P10. arXiv math.AG, math.NT. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#2838. MSC 32P05 (Non-Archimedean analysis), 14G22, 37P10. arXiv math.AG, math.NT. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A rigid analytic space over a non-Archimedean field is built by gluing affinoid spaces Sp(A) equipped with Tate's Grothendieck topology, whose admissible coverings are restricted to finite unions of rational subdomains (and refinements).
 
@@ -6945,7 +6945,7 @@
 
 **Remember:** Quotienting the rigid punctured plane K\* by q<sup>ℤ</sup> (\|q\| &lt; 1) parametrizes every split multiplicative elliptic curve.
 
-*Makes the theorem clean to state or prove.* Rank \#4098. MSC 32P05 (Non-Archimedean analysis), 11G07, 14G22. arXiv math.NT, math.AG. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#5776. MSC 32P05 (Non-Archimedean analysis), 11G07, 14G22. arXiv math.NT, math.AG. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For q ∈ K\* with \|q\| &lt; 1 over a complete non-Archimedean field K, the Tate curve E<sub>q</sub> is the rigid analytic quotient K\*/q<sup>ℤ</sup>, realized algebraically by explicit convergent q-series Weierstrass coordinates.
 
@@ -6964,7 +6964,7 @@
 
 **Remember:** Defining a Calabi–Yau manifold by c₁(X) = 0 guarantees one unique Ricci-flat Kähler metric in every Kähler class.
 
-*Makes the theorem clean to state or prove.* Rank \#485. MSC 32Q25 (Calabi-Yau theory (complex-analytic aspects)), 32Q20, 53C55. arXiv math.DG, math.AG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#4001. MSC 32Q25 (Calabi-Yau theory (complex-analytic aspects)), 32Q20, 53C55. arXiv math.DG, math.AG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Calabi–Yau manifold is a compact Kähler manifold with vanishing first Chern class c₁(X) = 0 in real cohomology (often also requiring trivial canonical bundle).
 
@@ -6983,7 +6983,7 @@
 
 **Remember:** Having c₁(X) &lt; 0 gives the Monge–Ampère PDE a coercive +u term, guaranteeing a unique Kähler–Einstein metric.
 
-*Rules out counterexamples.* Rank \#875. MSC 32Q20 (Kähler-Einstein manifolds), 32W20. arXiv math.DG, math.CV. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#2773. MSC 32Q20 (Kähler-Einstein manifolds), 32W20. arXiv math.DG, math.CV. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A Kähler–Einstein metric with negative scalar curvature satisfies Ric(ω) = −ω, existing in the canonical class c₁(K<sub>X</sub>) when the first Chern class c₁(X) = −c₁(K<sub>X</sub>) is negative (K<sub>X</sub> ample).
 
@@ -7002,7 +7002,7 @@
 
 **Remember:** Applying Berger's holonomy list to Yau's Ricci-flat metric splits c₁ = 0 Kähler folds into tori, Calabi–Yau, and hyperkähler.
 
-*Makes the theorem clean to state or prove.* Rank \#1710. MSC 32Q25 (Calabi-Yau theory (complex-analytic aspects)), 53C29. arXiv math.DG, math.AG. Level 4: research. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#1987. MSC 32Q25 (Calabi-Yau theory (complex-analytic aspects)), 53C29. arXiv math.DG, math.AG. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A strict Calabi–Yau manifold is a compact Kähler n-fold with SU(n) holonomy (hence trivial canonical bundle and Ricci-flat metric), forming one of the three irreducible Ricci-flat Kähler holonomy types alongside flat tori and Sp(m) hyperkähler manifolds.
 
@@ -7020,7 +7020,7 @@
 
 **Remember:** Strong negative curvature makes energy-minimizing harmonic maps unique and rigid, fixing geometry from π₁ alone.
 
-*Rules out counterexamples.* Rank \#1729. MSC 32Q05 (Negative curvature complex manifolds), 53C24, 32Q15. arXiv math.DG, math.GT. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#7542. MSC 32Q05 (Negative curvature complex manifolds), 53C24, 32Q15. arXiv math.DG, math.GT. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A compact locally symmetric or strongly negatively curved Kähler manifold of real dimension ≥ 3 has curvature operator sufficiently negative that its universal cover has rigid boundary and harmonic-map Bochner positivity.
 
@@ -7039,7 +7039,7 @@
 
 **Remember:** Positive bisectional curvature makes energy-minimizing 2-spheres holomorphic, forcing a closed Kähler fold to be ℂℙⁿ.
 
-*Rules out counterexamples.* Rank \#1748. MSC 32Q10 (Positive curvature complex manifolds), 32Q15, 53C55. arXiv math.DG, math.AG. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#9306. MSC 32Q10 (Positive curvature complex manifolds), 32Q15, 53C55. arXiv math.DG, math.AG. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A Kähler manifold has positive holomorphic bisectional curvature if R(X, X̄, Y, Ȳ) &gt; 0 for every pair of nonzero holomorphic tangent vectors X, Y at every point.
 
@@ -7058,7 +7058,7 @@
 
 **Remember:** Demanding Ric(ω) = λω inside a Kähler class turns the tensor Einstein system into one scalar Monge–Ampère PDE.
 
-*Makes the theorem clean to state or prove.* Rank \#2256. MSC 32Q20 (Kähler-Einstein manifolds), 32W20. arXiv math.DG, math.CV. Level 4: research. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#5630. MSC 32Q20 (Kähler-Einstein manifolds), 32W20. arXiv math.DG, math.CV. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A Kähler–Einstein metric on a complex manifold is a Kähler metric ω whose Ricci form is a constant multiple of the Kähler form: Ric(ω) = λω.
 
@@ -7077,7 +7077,7 @@
 
 **Remember:** Using the ∂∂̄-lemma to link de Rham forms to H\*(X) forces all higher Massey products on compact Kähler folds to vanish.
 
-*Rules out counterexamples.* Rank \#4115. MSC 32Q15 (Kähler manifolds), 55P62. arXiv math.AT, math.DG. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Rules out counterexamples.* Rank \#10012. MSC 32Q15 (Kähler manifolds), 55P62. arXiv math.AT, math.DG. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A Massey triple product ⟨a, b, c⟩ is a secondary cohomology operation defined when cup products ab = bc = 0, measuring obstruction to formality (quasi-isomorphism between the de Rham algebra and its cohomology with zero differential).
 
@@ -7095,7 +7095,7 @@
 
 **Remember:** Demanding constant scalar curvature picks canonical Kähler metrics in any polarization, matching K-polystability.
 
-*Makes the theorem clean to state or prove.* Rank \#4907. MSC 32Q20 (Kähler-Einstein manifolds), 32Q26, 53C55. arXiv math.DG, math.AG. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#11724. MSC 32Q20 (Kähler-Einstein manifolds), 32Q26, 53C55. arXiv math.DG, math.AG. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A constant scalar curvature Kähler (cscK) metric is a Kähler metric in a fixed cohomology class \[ω\] whose scalar curvature is constant, minimizing the Calabi L²-curvature functional ∫ S² ωⁿ.
 
@@ -7114,7 +7114,7 @@
 
 **Remember:** Approximating maps on convex compacts in ℂⁿ by entire maps lets every continuous Stein map deform holomorphically.
 
-*Makes the theorem clean to state or prove.* Rank \#8411. MSC 32Q56 (Oka principle and Oka manifolds), 32Q28. arXiv math.CV. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#12569. MSC 32Q56 (Oka principle and Oka manifolds), 32Q28. arXiv math.CV. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A complex manifold Y has the convex approximation property (CAP) if the following holds for every compact convex set K in every ℂⁿ. Every holomorphic map from a neighbourhood of K to Y is a uniform limit on K of holomorphic maps ℂⁿ → Y.
 
@@ -7133,7 +7133,7 @@
 
 **Remember:** Requiring ω = dβ with bounded β lets Lefschetz vanish off middle degree, confining L² harmonic forms to degree n.
 
-*True by definition.* Rank \#8429. MSC 32Q15 (Kähler manifolds). arXiv math.DG, math.CV. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#11644. MSC 32Q15 (Kähler manifolds). arXiv math.DG, math.CV. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Kähler form ω has a bounded primitive if ω = dβ for a one-form β of bounded pointwise length.
 
@@ -7151,7 +7151,7 @@
 
 **Remember:** Rescaling diverging disc derivatives extracts a unit-speed entire curve, making compact hyperbolicity open in families.
 
-*Makes the theorem clean to state or prove.* Rank \#9139. MSC 32Q45 (Hyperbolic and Kobayashi hyperbolic manifolds). arXiv math.CV, math.DG. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#13499. MSC 32Q45 (Hyperbolic and Kobayashi hyperbolic manifolds). arXiv math.CV, math.DG. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A normalized Brody curve is a holomorphic map from ℂ whose derivative has norm at most one everywhere and exactly one at zero, in a fixed smooth Hermitian metric.
 
@@ -7170,7 +7170,7 @@
 
 **Remember:** Deforming polyhedral families of continuous maps into holomorphic ones makes Hol(X,Y) → C(X,Y) a weak equivalence.
 
-*True by definition.* Rank \#9883. MSC 32Q56 (Oka principle and Oka manifolds). arXiv math.CV. Level 4: research. Mechanism: Tune the Quantifier Scope.
+*True by definition.* Rank \#12907. MSC 32Q56 (Oka principle and Oka manifolds). arXiv math.CV. Level 4: research. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** Let X be a Stein manifold and Y a complex manifold. The parametric Oka property concerns a continuous family of maps X → Y over a finite polyhedron P that is holomorphic over a subpolyhedron Q. It says that the family deforms, with the maps over Q fixed, into a family of holomorphic maps.
 
@@ -7186,7 +7186,7 @@
 
 **Remember:** Iterating smooth-center blowups resolves any characteristic-zero complex space into a smooth manifold.
 
-*Makes the theorem clean to state or prove.* Rank \#245. MSC 32S45 (Modifications; resolution of singularities (complex-analytic aspects)), 14E15. arXiv math.AG, math.CV. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#631. MSC 32S45 (Modifications; resolution of singularities (complex-analytic aspects)), 14E15. arXiv math.AG, math.CV. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A resolution of singularities of a reduced complex analytic space X is a proper bimeromorphic holomorphic map π: Y → X from a smooth complex manifold Y that is an isomorphism over the regular locus of X.
 
@@ -7205,7 +7205,7 @@
 
 **Remember:** Capping how deeply chains may intersect singular strata via middle perversity restores Poincaré duality and hard Lefschetz.
 
-*Rules out counterexamples.* Rank \#356. MSC 32S60 (Stratifications; constructible sheaves; intersection cohomology (complex-analytic aspects)), 55N33, 57N80. arXiv math.AT, math.AG. Level 4: research. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#3541. MSC 32S60 (Stratifications; constructible sheaves; intersection cohomology (complex-analytic aspects)), 55N33, 57N80. arXiv math.AT, math.AG. Level 4: research. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** Given a stratified pseudomanifold X and a perversity function p(c) bounding allowed intersection dimensions with codimension-c strata, intersection homology IH<sub>k</sub><sup>p</sup>(X) is the homology of chains whose intersections with every stratum and boundary obey the perversity cap.
 
@@ -7223,7 +7223,7 @@
 
 **Remember:** Pairing a weight filtration W with a Hodge filtration F whose graded pieces are pure makes singular cohomology rigid.
 
-*Makes the theorem clean to state or prove.* Rank \#490. MSC 32S35 (Mixed Hodge theory of singular varieties (complex-analytic aspects)), 14C30. arXiv math.AG, math.CV. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#2476. MSC 32S35 (Mixed Hodge theory of singular varieties (complex-analytic aspects)), 14C30. arXiv math.AG, math.CV. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A mixed Hodge structure on a finite-dimensional rational vector space H consists of an increasing weight filtration W<sub>•</sub> on H and a decreasing Hodge filtration F<sup>•</sup> on H\_ℂ such that F<sup>•</sup> induces a pure Hodge structure of weight k on every graded piece Gr<sup>W</sup><sub>k</sub> H.
 
@@ -7242,7 +7242,7 @@
 
 **Remember:** Symmetric degree bounds at −d on d-strata make middle perverse sheaves closed under Verdier duality.
 
-*True by definition. Confidence: medium.* Rank \#2275. MSC 32S60 (Stratifications; constructible sheaves; intersection cohomology (complex-analytic aspects)). arXiv math.AG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition. Confidence: medium.* Rank \#6676. MSC 32S60 (Stratifications; constructible sheaves; intersection cohomology (complex-analytic aspects)). arXiv math.AG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Take a bounded sheaf complex on a Whitney-stratified complex space whose cohomology sheaves are locally constant and finite-dimensional on each stratum. It is middle perverse if, on each stratum of complex dimension d, ordinary restriction has no cohomology above degree −d and restriction with supports has none below −d.
 
@@ -7258,7 +7258,7 @@
 
 **Remember:** Requiring discrepancies a<sub>i</sub> ≥ 0 (or &gt; 0) in K<sub>Y</sub> = π\*K<sub>X</sub> + ∑ a<sub>i</sub> E<sub>i</sub> isolates the mild singularities of minimal models.
 
-*Rules out counterexamples.* Rank \#3055. MSC 32S20 (Global theory of complex singularities; cohomological properties), 14E30, 14B05. arXiv math.AG. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#6939. MSC 32S20 (Global theory of complex singularities; cohomological properties), 14E30, 14B05. arXiv math.AG. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A normal complex variety X with ℚ-Cartier canonical divisor has canonical (resp. terminal) singularities if on a resolution π: Y → X, every exceptional divisor E<sub>i</sub> appears in K<sub>Y</sub> − π\*K<sub>X</sub> = ∑ a<sub>i</sub> E<sub>i</sub> with discrepancy a<sub>i</sub> ≥ 0 (resp. a<sub>i</sub> &gt; 0).
 
@@ -7277,7 +7277,7 @@
 
 **Remember:** Requiring local constancy on each analytic stratum closes constructible complexes under Grothendieck's six functors.
 
-*True by definition.* Rank \#3077. MSC 32S60 (Stratifications; constructible sheaves; intersection cohomology (complex-analytic aspects)), 32C38. arXiv math.AG, math.AT. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#11749. MSC 32S60 (Stratifications; constructible sheaves; intersection cohomology (complex-analytic aspects)), 32C38. arXiv math.AG, math.AT. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A sheaf (or complex of sheaves) on a complex analytic space X is constructible if there exists a complex analytic stratification of X into smooth strata such that its restriction to every stratum is locally constant with finite-dimensional stalks.
 
@@ -7296,7 +7296,7 @@
 
 **Remember:** Summing germs f(x) + g(y) in disjoint variables joins their Milnor fibers and tensors vanishing cycles and monodromy.
 
-*Makes the theorem clean to state or prove.* Rank \#4132. MSC 32S70 (Other operations on complex singularities), 32S55, 32S30. arXiv math.AG, math.CV. Level 4: research. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#12397. MSC 32S70 (Other operations on complex singularities), 32S55, 32S30. arXiv math.AG, math.CV. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Thom–Sebastiani direct sum of two isolated holomorphic singularity germs f₁(z₁) and f₂(z₂) in disjoint variable blocks is the germ (f₁ ⊕ f₂)(z₁, z₂) = f₁(z₁) + f₂(z₂).
 
@@ -7314,7 +7314,7 @@
 
 **Remember:** Keeping the Milnor number μ(f<sub>t</sub>) constant forbids vanishing cycles from escaping, preserving topological type for n ≠ 2.
 
-*Rules out counterexamples.* Rank \#5885. MSC 32S15 (Equisingularity (topological and analytic)), 32S55. arXiv math.AG, math.GT. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#13349. MSC 32S15 (Equisingularity (topological and analytic)), 32S55. arXiv math.AG, math.GT. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A deformation f<sub>t</sub> of an isolated hypersurface singularity at 0 ∈ ℂ<sup>n+1</sup> is μ-constant if the Milnor number μ(f<sub>t</sub>) = dim\_ℂ 𝒪/(∂f<sub>t</sub>) remains independent of the parameter t near 0.
 
@@ -7332,7 +7332,7 @@
 
 **Remember:** Taking the mapping cone of ℂ → ψ<sub>f</sub>ℂ isolates stalk cohomology directly as the reduced cohomology of the Milnor fiber.
 
-*True by definition.* Rank \#5906. MSC 32S30 (Deformations of complex singularities; vanishing cycles), 32S55. arXiv math.CV, math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#3764. MSC 32S30 (Deformations of complex singularities; vanishing cycles), 32S55. arXiv math.CV, math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The nearby cycles ψ<sub>f</sub>ℂ of a holomorphic function f are a complex of sheaves on the zero fiber of f. Its stalk at x computes the cohomology of the Milnor fiber F<sub>x</sub>, the nearby level set of f in a small ball at x (our own). The unshifted vanishing cycles of f are the mapping cone of the specialization map from the constant sheaf ℂ to ψ<sub>f</sub>ℂ.
 
@@ -7352,7 +7352,7 @@
 
 **Remember:** Tracking the circle that pinches to a node turns monodromy around xy = t into a single positive Dehn twist.
 
-*Makes the theorem clean to state or prove.* Rank \#6671. MSC 32S55 (Milnor fibration; relations with knot theory). arXiv math.CV. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#11859. MSC 32S55 (Milnor fibration; relations with knot theory). arXiv math.CV. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A geometric vanishing cycle is an embedded circle in a smooth complex curve fiber that shrinks to a point in a nearby singular fiber. Curves related by a deformation through embedded circles represent the same cycle.
 
@@ -7370,7 +7370,7 @@
 
 **Remember:** Requiring simple logarithmic poles with residues in \[0,1) excludes e<sup>z</sup> and makes monodromy determine connections.
 
-*Rules out counterexamples.* Rank \#7514. MSC 32S40 (Monodromy; relations with differential equations and D-modules (complex-analytic aspects)), 34M35, 14F10. arXiv math.AG, math.CA. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#13253. MSC 32S40 (Monodromy; relations with differential equations and D-modules (complex-analytic aspects)), 34M35, 14F10. arXiv math.AG, math.CA. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Let Y be a compact Riemann surface, S a finite subset and X = Y − S. A connection ∇ on an algebraic vector bundle on X differentiates sections, with ∇(fs) = df·s + f∇s; its horizontal sections solve ∇s = 0. It has a regular singularity at a point of S, with coordinate t, if the bundle extends over the point with a basis in which ∇ = d + A(t) dt/t, with A holomorphic at t = 0. Deligne's canonical extension is the one such extension in which every eigenvalue of A(0) has real part in \[0, 1).
 
@@ -7388,7 +7388,7 @@
 
 **Remember:** Requiring 𝒪<sub>X</sub> → Rπ\_\* 𝒪<sub>E</sub> to be a quasi-isomorphism keeps Hodge surjectivity and Kodaira vanishing on singular varieties.
 
-*True by definition.* Rank \#7540. MSC 32S20 (Global theory of complex singularities; cohomological properties), 32S35, 14B05. arXiv math.AG, math.CV. Level 4: research. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#12358. MSC 32S20 (Global theory of complex singularities; cohomological properties), 32S35, 14B05. arXiv math.AG, math.CV. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A reduced complex variety X embedded in smooth Y has Du Bois singularities if for a log resolution π: Z → Y (isomorphic outside X) with reduced preimage E = π⁻¹(X)<sub>red</sub>, the natural map 𝒪<sub>X</sub> → Rπ\_\* 𝒪<sub>E</sub> is a quasi-isomorphism.
 
@@ -7407,7 +7407,7 @@
 
 **Remember:** Identifying base tangents with functions on the critical locus gives miniversal unfolding bases a Frobenius product.
 
-*True by definition.* Rank \#7563. MSC 32S30 (Deformations of complex singularities; vanishing cycles), 53D45. arXiv math.AG, math.DG. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#12102. MSC 32S30 (Deformations of complex singularities; vanishing cycles), 53D45. arXiv math.AG, math.DG. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A miniversal unfolding of an isolated singularity f is a smallest family F(x, t) with F(x, 0) = f that induces every deformation of f. Its base M is the space of the parameters t, and its critical locus C is where all ∂F/∂xᵢ vanish. The Kodaira–Spencer map sends a tangent vector ∂/∂tⱼ of M to the function ∂F/∂tⱼ restricted to C.
 
@@ -7426,7 +7426,7 @@
 
 **Remember:** Pairing g and h by the Grothendieck residue of gh makes ⟨gh,k⟩ = ⟨g,hk⟩ nondegenerate, turning Jac(f) Frobenius.
 
-*True by definition. Confidence: medium.* Rank \#8451. MSC 32S05 (Local complex singularities), 14B05. arXiv math.AG, math.CV. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition. Confidence: medium.* Rank \#13208. MSC 32S05 (Local complex singularities), 14B05. arXiv math.AG, math.CV. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Let f be a holomorphic germ at 0 in ℂⁿ with an isolated critical point. Its Jacobian algebra Jac(f) is the ring of germs modulo the partial derivatives ∂ᵢf. Define ⟨g, h⟩ as the Grothendieck residue of gh dx₁∧⋯∧dxₙ with respect to ∂₁f, …, ∂ₙf.
 
@@ -7442,7 +7442,7 @@
 
 **Remember:** Forbidding off-axis critical points on face polynomials makes twice the Newton area minus intercepts plus 1 equal μ.
 
-*Rules out counterexamples.* Rank \#9157. MSC 32S05 (Local complex singularities). arXiv math.CV, math.AG. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#12744. MSC 32S05 (Local complex singularities). arXiv math.CV, math.AG. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The Newton polygon of a plane germ is the lower boundary of the convex hull of its exponents plus the positive quadrant. The germ is convenient if the polygon meets both axes. It is Newton nondegenerate if, on each compact face, the sum of its terms has no critical point with both coordinates nonzero.
 
@@ -7460,7 +7460,7 @@
 
 **Remember:** Pulling f back to normal crossings cancels crossings so A'Campo's zeta product runs purely over smooth divisor strata.
 
-*Makes the theorem clean to state or prove.* Rank \#9903. MSC 32S55 (Milnor fibration; relations with knot theory). arXiv math.CV, math.AG. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#12826. MSC 32S55 (Milnor fibration; relations with knot theory). arXiv math.CV, math.AG. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The monodromy zeta function of a holomorphic germ uses T, the action on nearby fiber cohomology of the return map after one turn around zero. It multiplies det(1 − tT) over even cohomology degrees and divides by it over odd degrees. A log resolution makes the pulled-back function locally a coordinate monomial times a nonvanishing factor.
 
@@ -7478,7 +7478,7 @@
 
 **Remember:** Viewing Q = 1 as a d-sheeted cover of the projective complement splits Milnor cohomology into rank-1 local systems.
 
-*True by definition.* Rank \#10548. MSC 32S55 (Milnor fibration; relations with knot theory). arXiv math.CV, math.AG. Level 4: research. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#10243. MSC 32S55 (Milnor fibration; relations with knot theory). arXiv math.CV, math.AG. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The global Milnor fiber of a reduced homogeneous polynomial Q of degree d &gt; 0 is the affine hypersurface Q = 1. Sending each point to its line maps it onto the projective complement of Q = 0, as a d-sheeted covering. The d-th roots of unity act on it by multiplication, and they form the deck group and give the monodromy.
 
@@ -7496,7 +7496,7 @@
 
 **Remember:** Normalizing all curve fibers at once by a single finite map makes a marked curve family locally topologically trivial.
 
-*True by definition.* Rank \#11544. MSC 32S15 (Equisingularity (topological and analytic)), 32S05. arXiv math.CV, math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#13128. MSC 32S15 (Equisingularity (topological and analytic)), 32S05. arXiv math.CV, math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A weak simultaneous resolution of a marked family of reduced curves uses one finite map to normalize every fiber, separating its branches into smooth curves. The normalized curves form a flat family, and the marked points above the section form disjoint copies of the base.
 
@@ -7514,7 +7514,7 @@
 
 **Remember:** Quotienting power series by (f, ∂f) mods out coordinate and unit changes to give a minimal deformation basis.
 
-*Makes the theorem clean to state or prove.* Rank \#11832. MSC 32S30 (Deformations of complex singularities; vanishing cycles), 32B05. arXiv math.CV, math.AG. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#13218. MSC 32S30 (Deformations of complex singularities; vanishing cycles), 32B05. arXiv math.CV, math.AG. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Tjurina algebra of a hypersurface equation f is the convergent power series modulo f and its first partial derivatives. It is the space of first-order changes f + εg modulo those made by coordinate changes and by multiplication by units (our own).
 
@@ -7530,7 +7530,7 @@
 
 **Remember:** Requiring iterated brackets of complex tangents to span ∂Ω fixes finite type and local subelliptic gain.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#8476. MSC 32T25 (Finite-type domains), 32W05. arXiv math.CV, math.AP. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13238. MSC 32T25 (Finite-type domains), 32W05. arXiv math.CV, math.AP. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** On a smooth weakly pseudoconvex boundary ∂Ω ⊂ ℂⁿ, vector fields satisfy Hörmander's bracket condition of finite length m if the fields and their iterated Lie brackets up to length m span the tangent space at every point. A boundary point has finite type when complex tangent fields (or normalized contact orders of holomorphic curves in Catlin–D'Angelo theory) fail to vanish to infinite order (our own).
 
@@ -7549,7 +7549,7 @@
 
 **Remember:** Winding a smooth boundary around an annulus (worm domains) breaks Stein bases and global psh exhaustions.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#9915. MSC 32T20 (Worm domains), 32T35. arXiv math.CV. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples. Confidence: medium.* Rank \#13256. MSC 32T20 (Worm domains), 32T35. arXiv math.CV. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A domain Ω in a complex manifold is locally pseudoconvex if every boundary point has a neighborhood U with U ∩ Ω Stein, and weakly 1-complete if Ω admits a smooth plurisubharmonic exhaustion. In ℂ², a Diederich–Fornæss worm domain winds a smooth pseudoconvex boundary by more than π radians around a complex annulus in its boundary (our own).
 
@@ -7568,7 +7568,7 @@
 
 **Remember:** Bounded \[0,1\] weights with arbitrarily large complex Hessian near ∂Ω rule out boundary discs by mean values.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#11844. MSC 32T27 (Geometric and analytic invariants on weakly pseudoconvex boundaries), 32W05. arXiv math.CV, math.AP. Level 4: research. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples. Confidence: medium.* Rank \#13017. MSC 32T27 (Geometric and analytic invariants on weakly pseudoconvex boundaries), 32W05. arXiv math.CV, math.AP. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The boundary of a domain in ℂⁿ has property P in degree one if the following holds for each M &gt; 0. Some smooth function near the boundary, valued in \[0,1\], has complex Hessian at least M times the identity on the boundary.
 
@@ -7584,7 +7584,7 @@
 
 **Remember:** Iteratively pruning Levi-kernel vectors off their remaining support still retains every boundary complex manifold.
 
-*True by definition.* Rank \#12495. MSC 32T27 (Geometric and analytic invariants on weakly pseudoconvex boundaries), 32W05. arXiv math.CV. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#13162. MSC 32T27 (Geometric and analytic invariants on weakly pseudoconvex boundaries), 32W05. arXiv math.CV. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Levi kernel of a boundary is the set of complex tangent directions on which the Levi form vanishes. The Levi core is what remains of this kernel after repeatedly keeping only the directions tangent to the support of what is left. A direction is tangent to this closed set of points if it kills every smooth function vanishing on it, and limit stages take intersections.
 
@@ -7602,7 +7602,7 @@
 
 **Remember:** Measuring density of a closed positive current via Lelong numbers turns every level set {ν(T,x) ≥ c} analytic.
 
-*Makes the theorem clean to state or prove.* Rank \#1765. MSC 32U25 (Lelong numbers), 32U40. arXiv math.CV, math.AG. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#9959. MSC 32U25 (Lelong numbers), 32U40. arXiv math.CV, math.AG. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a closed positive (p,p)-current T on a complex manifold X, the Lelong number ν(T, x) measures the local projective density of T at x (generalizing multiplicity of an analytic variety at x).
 
@@ -7621,7 +7621,7 @@
 
 **Remember:** A psh witness for a complete pluripolar set gives cutoffs extending finite-mass closed currents by zero.
 
-*Rules out counterexamples.* Rank \#4152. MSC 32U40 (Currents), 32U30. arXiv math.CV. Level 4: research. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#12822. MSC 32U40 (Currents), 32U30. arXiv math.CV. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A plurisubharmonic function is upper semicontinuous and subharmonic on complex lines. A closed set is locally complete pluripolar if near every point it is exactly the −∞ set of a plurisubharmonic function finite somewhere there.
 
@@ -7639,7 +7639,7 @@
 
 **Remember:** Defining c(φ,x) as the L² integrability threshold of exp(−2cφ) makes {c(φ,x) ≤ c} analytic via multiplier ideals.
 
-*Makes the theorem clean to state or prove.* Rank \#4928. MSC 32U05 (Plurisubharmonic functions and generalizations), 14F18. arXiv math.CV, math.AG. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#10100. MSC 32U05 (Plurisubharmonic functions and generalizations), 14F18. arXiv math.CV, math.AG. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A plurisubharmonic function φ is upper semicontinuous and subharmonic on complex lines. Its complex singularity exponent at x is the supremum of c ≥ 0 for which exp(−2cφ) is integrable near x.
 
@@ -7658,7 +7658,7 @@
 
 **Remember:** Keeping E outside every {u = −∞} bounds ω-psh competitors ≤ 0 on E so their regularized supremum stays finite.
 
-*Rules out counterexamples.* Rank \#9935. MSC 32U35 (Plurisubharmonic extremal functions, pluricomplex Green functions), 32U15. arXiv math.CV. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#13503. MSC 32U35 (Plurisubharmonic extremal functions, pluricomplex Green functions), 32U15. arXiv math.CV. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** On a compact connected Kähler manifold with form ω, an ω-potential is a function that becomes plurisubharmonic after adding a local potential for ω. The extremal envelope of a set E is the supremum of the ω-potentials that are at most zero on E. E is nonpluripolar if it does not lie locally in the −∞ set of a plurisubharmonic function finite somewhere.
 
@@ -7678,7 +7678,7 @@
 
 **Remember:** Dropping mass on the analytic singular locus extracts the absolutely continuous closed positive part of a current.
 
-*True by definition.* Rank \#10571. MSC 32U40 (Currents), 32U25. arXiv math.CV. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#13355. MSC 32U40 (Currents), 32U25. arXiv math.CV. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A closed positive (1,1)-current has analytic singularities if its local potentials are c log(∑\|fⱼ\|²) + h, with c &gt; 0, holomorphic fⱼ and smooth h. The current is then smooth off the common zero set of the fⱼ. Its nonpluripolar restriction keeps the current off that set and gives the set zero mass.
 
@@ -7694,7 +7694,7 @@
 
 **Remember:** Mixing competitors with ε times a polar witness shows adding a pluripolar set leaves envelopes unchanged.
 
-*True by definition.* Rank \#11183. MSC 32U35 (Plurisubharmonic extremal functions, pluricomplex Green functions), 32U15. arXiv math.CV. Level 4: research. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#13412. MSC 32U35 (Plurisubharmonic extremal functions, pluricomplex Green functions), 32U15. arXiv math.CV. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** On a compact Kähler manifold with Kähler form ω, a function is admissible if adding any smooth local potential of ω makes it plurisubharmonic. A polar set lies in the −∞ set of an admissible function that is not identically −∞.
 
@@ -7712,7 +7712,7 @@
 
 **Remember:** Testing pluriharmonic domination on complex (q+1)-plane balls keeps the boundary maximum principle for q-psh maps.
 
-*True by definition.* Rank \#12136. MSC 32U05 (Plurisubharmonic functions and generalizations), 32F10. arXiv math.CV. Level 4: research. Mechanism: Test Against Probes.
+*True by definition.* Rank \#13461. MSC 32U05 (Plurisubharmonic functions and generalizations), 32F10. arXiv math.CV. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** A q-plurisubharmonic function, for 0 ≤ q &lt; n, is an upper semicontinuous function u on a domain in ℂⁿ with this comparison property. On each closed ball of a complex affine (q+1)-plane in the domain, a pluriharmonic function above u on the boundary sphere stays above u inside. A pluriharmonic function is locally the real part of a holomorphic function.
 
@@ -7728,7 +7728,7 @@
 
 **Remember:** Being the exact −∞ locus of one psh function makes a compact set removable for all psh functions when n ≥ 2.
 
-*Rules out counterexamples.* Rank \#13293. MSC 32U30 (Removable sets in pluripotential theory), 32U05. arXiv math.CV. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#13510. MSC 32U30 (Removable sets in pluripotential theory), 32U05. arXiv math.CV. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A plurisubharmonic function is upper semicontinuous and satisfies the disk mean inequality on complex lines. A compact set is complete pluripolar if it is exactly the set where one plurisubharmonic function, finite somewhere, equals −∞.
 
@@ -7746,7 +7746,7 @@
 
 **Remember:** Requiring closed L² range of the Kohn Laplacian □<sub>b</sub> on functions is equivalent to global CR embeddability into ℂᴺ.
 
-*True by definition.* Rank \#2297. MSC 32V30 (Embeddings of CR manifolds), 32W10. arXiv math.CV, math.AP. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#6866. MSC 32V30 (Embeddings of CR manifolds), 32W10. arXiv math.CV, math.AP. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A compact strictly pseudoconvex abstract CR manifold M is globally CR embeddable if there exists a smooth embedding F : M ↪︎ ℂᴺ whose component functions are CR functions (∂̄<sub>b</sub> F<sub>j</sub> = 0). Its Kohn Laplacian □<sub>b</sub> = ∂̄<sub>b</sub> ∂̄<sub>b</sub>\* + ∂̄<sub>b</sub>\* ∂̄<sub>b</sub> has closed range in L² when its positive eigenvalues are bounded away from zero.
 
@@ -7765,7 +7765,7 @@
 
 **Remember:** Maximal CR dimension (hypersurface type) is the exact condition for compact odd-dim M ⊂ ℂⁿ to bound a variety.
 
-*True by definition.* Rank \#3099. MSC 32V15 (CR manifolds as boundaries of domains), 32V30. arXiv math.CV, math.DG. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#11029. MSC 32V15 (CR manifolds as boundaries of domains), 32V30. arXiv math.CV, math.DG. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A compact oriented smooth real submanifold M<sup>2p−1</sup> ⊂ ℂⁿ (p ≥ 2) is maximally complex if its complex tangent space T<sub>x</sub> M ∩ i T<sub>x</sub> M has maximal possible complex dimension p − 1 at every point (the intrinsic CR condition of a boundary of a p-dimensional complex variety, our own).
 
@@ -7783,7 +7783,7 @@
 
 **Remember:** Perturbing the Heisenberg field L̄ yields a 3D CR field P with only constant solutions, blocking local embedding.
 
-*Rules out counterexamples.* Rank \#4950. MSC 32V30 (Embeddings of CR manifolds), 32V20. arXiv math.CV, math.AP. Level 4: research. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#12589. MSC 32V30 (Embeddings of CR manifolds), 32V20. arXiv math.CV, math.AP. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A 3-dimensional abstract CR structure is given by a single nowhere-vanishing complex vector field P (automatically involutive since \[P, P\] = 0) with P and P̄ linearly independent. Local CR embeddability into ℂ² requires two functionally independent local solutions (first integrals) of Pu = 0.
 
@@ -7802,7 +7802,7 @@
 
 **Remember:** Iterated brackets spanning CT M remove free real directions so Tumanov extends CR functions into an analytic wedge.
 
-*Rules out counterexamples.* Rank \#5924. MSC 32V25 (Extension of functions and other analytic objects from CR manifolds), 32V35. arXiv math.CV, math.DG. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#10472. MSC 32V25 (Extension of functions and other analytic objects from CR manifolds), 32V35. arXiv math.CV, math.DG. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A real submanifold in complex space is generic when its tangent space spans the ambient space over ℂ at each point. Finite bracket type means that complex tangent fields, their conjugates, and their repeated brackets span the submanifold’s complexified tangent space at the point.
 
@@ -7820,7 +7820,7 @@
 
 **Remember:** Conformal covariance makes P<sub>4</sub> ≥ 0 for the CR Paneitz operator a CR invariant guaranteeing 3D embeddability.
 
-*Makes the theorem clean to state or prove.* Rank \#6688. MSC 32V20 (Analysis on CR manifolds), 32V30. arXiv math.CV, math.DG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#12970. MSC 32V20 (Analysis on CR manifolds), 32V30. arXiv math.CV, math.DG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** On a 3-dimensional strictly pseudoconvex CR manifold (M, θ, J), the Graham–Lee CR Paneitz operator P<sub>4</sub> is a real self-adjoint fourth-order differential operator built from the Kohn Laplacian □<sub>b</sub> and Tanaka–Webster torsion whose kernel contains all CR pluriharmonic functions.
 
@@ -7839,7 +7839,7 @@
 
 **Remember:** Nondegenerate Levi curvature pins down Chern–Moser normal forms so a local CR symmetry is fixed by its two-jet.
 
-*Rules out counterexamples.* Rank \#7580. MSC 32V40 (Real submanifolds in complex manifolds), 32V05. arXiv math.CV, math.DG. Level 4: research. Mechanism: Reparametrize to Linearize.
+*Rules out counterexamples.* Rank \#11476. MSC 32V40 (Real submanifolds in complex manifolds), 32V05. arXiv math.CV, math.DG. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A real hypersurface is Levi-nondegenerate when the complex Hessian of a defining function, restricted to complex tangent vectors, has zero kernel.
 
@@ -7857,7 +7857,7 @@
 
 **Remember:** Having both positive and negative Levi eigenvalues rules out both conormal signs, making CR distributions smooth.
 
-*Rules out counterexamples.* Rank \#8494. MSC 32V20 (Analysis on CR manifolds), 32V10. arXiv math.CV, math.DG. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#11947. MSC 32V20 (Analysis on CR manifolds), 32V10. arXiv math.CV, math.DG. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The complex tangent directions of a smooth real hypersurface are the tangent vectors v with iv also tangent. The Levi form at a point is the complex Hessian of a defining function, restricted to these directions. It has mixed signature when it has both a positive and a negative eigenvalue.
 
@@ -7875,7 +7875,7 @@
 
 **Remember:** Allowing singular holomorphic curves in contact order detects cuspidal tangencies that regular curves miss.
 
-*Rules out counterexamples.* Rank \#9951. MSC 32V35 (Finite-type conditions on CR manifolds), 32T25. arXiv math.CV. Level 4: research. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#12764. MSC 32V35 (Finite-type conditions on CR manifolds), 32T25. arXiv math.CV. Level 4: research. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** The D'Angelo type at a boundary point p is a supremum over nonconstant holomorphic curve germs through p. Each curve contributes its contact order with a local boundary equation divided by its multiplicity, the vanishing order of the curve minus p. Regular type takes the same supremum over curves with nonzero derivative only.
 
@@ -7895,7 +7895,7 @@
 
 **Remember:** Bounding normalized contact orders of all holomorphic curves at p gives a local Sobolev gain for ∂̄-Neumann.
 
-*Makes the theorem clean to state or prove.* Rank \#12663. MSC 32V35 (Finite-type conditions on CR manifolds), 32W05. arXiv math.CV, math.AP. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#12990. MSC 32V35 (Finite-type conditions on CR manifolds), 32W05. arXiv math.CV, math.AP. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The D'Angelo one-type at a boundary point p, for a defining function ρ, is a supremum over nonconstant holomorphic curves γ through p. Each curve contributes its normalized contact, the vanishing order of ρ∘γ divided by that of γ − p, which is infinite when ρ∘γ ≡ 0. Finite type means this supremum is finite.
 
@@ -7913,7 +7913,7 @@
 
 **Remember:** Requiring traced Chern curvature Λ\_ω F<sub>h</sub> = c·Id turns bundle polystability into one solvable elliptic PDE.
 
-*True by definition.* Rank \#3122. MSC 32W50 (Other partial differential equations of complex analysis in several variables), 53C07, 32L05. arXiv math.DG, math.AG. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#9548. MSC 32W50 (Other partial differential equations of complex analysis in several variables), 53C07, 32L05. arXiv math.DG, math.AG. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** On a holomorphic vector bundle E over a compact Kähler manifold (X, ω), a Hermitian metric h defines a unique Chern connection with curvature F<sub>h</sub>; it satisfies the Hermitian Yang–Mills (Hermite–Einstein) PDE if the Kähler contraction Λ\_ω F<sub>h</sub> is a constant multiple of the identity endomorphism.
 
@@ -7932,7 +7932,7 @@
 
 **Remember:** Requiring nonpluripolar Monge–Ampère mass ∫ ωⁿ stops mass loss to poles so comparison u ≤ v a.e. forces u ≤ v.
 
-*Rules out counterexamples.* Rank \#9179. MSC 32W20 (Complex Monge-Ampère operators), 32U15. arXiv math.CV. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#12450. MSC 32W20 (Complex Monge-Ampère operators), 32U15. arXiv math.CV. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** On a compact Kähler n-fold with form ω, an ω-plurisubharmonic potential is an upper semicontinuous function u with ω + ddᶜu ≥ 0. Its nonpluripolar Monge–Ampère measure is the increasing limit of (ω + ddᶜ max(u,−j))ⁿ restricted to {u &gt; −j}. The potential has full mass when this measure has the largest possible total mass, ∫ ωⁿ.
 
@@ -7950,7 +7950,7 @@
 
 **Remember:** Taking the regularized supremum of θ-potentials below h forces its Monge–Ampère measure to vanish where u &lt; h.
 
-*Makes the theorem clean to state or prove.* Rank \#9971. MSC 32W20 (Complex Monge-Ampère operators), 32U35. arXiv math.CV. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#12584. MSC 32W20 (Complex Monge-Ampère operators), 32U35. arXiv math.CV. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A θ-potential on a compact Kähler manifold with form θ is a function that becomes plurisubharmonic after adding a local potential of θ. The envelope of a continuous function h is the upper semicontinuous regularization of the supremum of all θ-potentials lying below h.
 
@@ -7968,7 +7968,7 @@
 
 **Remember:** Approximating u ≤ 0 by zero-boundary test functions of bounded mass defines a unique weak Monge–Ampère measure.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10588. MSC 32W20 (Complex Monge-Ampère operators), 32U10. arXiv math.CV. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12751. MSC 32W20 (Complex Monge-Ampère operators), 32U10. arXiv math.CV. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A bounded hyperconvex domain is one with a negative continuous plurisubharmonic exhaustion. On it, a test function is a bounded plurisubharmonic function with zero boundary values and finite total Monge–Ampère mass. Cegrell’s class consists of the nonpositive plurisubharmonic functions that are, near each point, decreasing limits of test functions with uniformly bounded mass.
 
@@ -7986,7 +7986,7 @@
 
 **Remember:** Lifting a path of Kähler potentials to a degenerate Monge–Ampère solution on X × annulus makes energy affine.
 
-*True by definition.* Rank \#12303. MSC 32W20 (Complex Monge-Ampère operators). arXiv math.CV. Level 4: research. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#6335. MSC 32W20 (Complex Monge-Ampère operators). arXiv math.CV. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A weak geodesic on a compact Kähler n-manifold X with form ω is a rotation-invariant function U on X times an annulus. Its corrected Hessian ω + ddᶜU is nonnegative, and the top power (ω + ddᶜU)ⁿ⁺¹ is zero. The Monge–Ampère energy is the function of potentials u on X whose derivative in each direction h is ∫ h(ω + ddᶜu)ⁿ.
 
@@ -8006,7 +8006,7 @@
 
 **Remember:** Bounded weights with arbitrarily large q-Hessian curvature near the boundary force ∂̄-Neumann compactness.
 
-*Makes the theorem clean to state or prove.* Rank \#13175. MSC 32W05 (∂̄ and ∂̄-Neumann operators). arXiv math.CV, math.AP. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#13021. MSC 32W05 (∂̄ and ∂̄-Neumann operators). arXiv math.CV, math.AP. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The boundary of a domain in ℂⁿ has property P in degree q if the following holds for each M &gt; 0. Some smooth function near the boundary, valued in \[0,1\], has complex Hessian whose every sum of q eigenvalues is at least M on the boundary.
 

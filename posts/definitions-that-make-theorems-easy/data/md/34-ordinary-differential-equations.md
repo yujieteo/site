@@ -2,7 +2,7 @@
 
 **Remember:** Uniform chord bound \|f(t,y₁) − f(t,y₂)\| ≤ L\|y₁ − y₂\| makes Picard's map contract to one solution.
 
-*Rules out counterexamples.* Rank \#99. MSC 34A12 (Initial value problems, existence, uniqueness, continuous dependence and continuation of solutions to ordinary differential equations), 26A16. arXiv math.CA. Level 1: early undergraduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#308. MSC 34A12 (Initial value problems, existence, uniqueness, continuous dependence and continuation of solutions to ordinary differential equations), 26A16. arXiv math.CA. Level 1: early undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A function f on a rectangle around (t₀,y₀) is Lipschitz in y if one constant L ≥ 0 bounds every chord slope in the y direction. That is, \|f(t,y₁) − f(t,y₂)\| ≤ L\|y₁ − y₂\| for all t, y₁, y₂ in the rectangle.
 
@@ -18,7 +18,7 @@
 
 **Remember:** Defining exp(tA) = ∑ tᵏAᵏ/k! satisfies (exp(tA))′ = A exp(tA), solving x′ = Ax by x(t) = exp(tA)x₀.
 
-*True by definition.* Rank \#186. MSC 34A30 (Linear ordinary differential equations and systems), 15A16. arXiv math.CA, math.DS. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#111. MSC 34A30 (Linear ordinary differential equations and systems), 15A16. arXiv math.CA, math.DS. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For an n × n matrix A, the matrix exponential exp(tA) is the convergent power series ∑<sub>k≥0</sub> (tᵏ/k!) Aᵏ, with A⁰ = I.
 
@@ -36,7 +36,7 @@
 
 **Remember:** Mapping y(t) to Y(s) = ∫₀<sup>∞</sup> e<sup>(−st)</sup>y(t) dt turns derivatives into sY(s) − y(0), solving IVPs algebraically.
 
-*True by definition.* Rank \#483. MSC 34A25 (Analytical theory of ordinary differential equations: series, transformations, transforms, operational calculus, etc.), 34A30, 44A10. arXiv math.CA. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#19. MSC 34A25 (Analytical theory of ordinary differential equations: series, transformations, transforms, operational calculus, etc.), 34A30, 44A10. arXiv math.CA. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a function y on \[0, ∞) of exponential order, its Laplace transform is Y(s) = ∫₀<sup>∞</sup> e<sup>(−st)</sup>y(t) dt for Re s large enough. Integration by parts maps y′ to sY(s) − y(0), folding initial values directly into multiplication by s.
 
@@ -55,7 +55,7 @@
 
 **Remember:** Writing a constant-coefficient ODE as p(D)y = 0 factors roots λ of multiplicity m into tʲe<sup>(λt)</sup>.
 
-*Makes the theorem clean to state or prove.* Rank \#818. MSC 34A30 (Linear ordinary differential equations and systems). arXiv math.CA. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#1458. MSC 34A30 (Linear ordinary differential equations and systems). arXiv math.CA. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let D mean differentiation with respect to t. A homogeneous linear equation with constant coefficients is p(D)y = 0, where the characteristic polynomial p carries the coefficients of the equation.
 
@@ -73,7 +73,7 @@
 
 **Remember:** Packing (y, y′, …, y⁽ⁿ⁻¹⁾) as a state vector reduces any order-n ODE to one first-order system.
 
-*Makes the theorem clean to state or prove.* Rank \#1875. MSC 34A12 (Initial value problems, existence, uniqueness, continuous dependence and continuation of solutions to ordinary differential equations), 34A30. arXiv math.CA. Level 1: early undergraduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#264. MSC 34A12 (Initial value problems, existence, uniqueness, continuous dependence and continuation of solutions to ordinary differential equations), 34A30. arXiv math.CA. Level 1: early undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For an equation of order n, the state vector is (y, y′, …, y⁽ⁿ⁻¹⁾), so the derivative of each coordinate is the next coordinate.
 
@@ -89,7 +89,7 @@
 
 **Remember:** Multiplying y′ + py = q by μ = exp(∫p) collapses the left side to (μy)′, leaving one integral.
 
-*True by definition.* Rank \#3443. MSC 34A30 (Linear ordinary differential equations and systems), 34A05. arXiv math.CA. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#2373. MSC 34A30 (Linear ordinary differential equations and systems), 34A05. arXiv math.CA. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For y′ + py = q, an integrating factor is a nowhere-zero function μ that turns the left side into a product derivative: μ(y′ + py) = (μy)′ for every differentiable y.
 
@@ -105,7 +105,7 @@
 
 **Remember:** Stacking derivatives in the Wronskian W makes W′ = −pW by determinant rules, proving Abel's formula.
 
-*Makes the theorem clean to state or prove.* Rank \#3469. MSC 34A30 (Linear ordinary differential equations and systems). arXiv math.CA. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#732. MSC 34A30 (Linear ordinary differential equations and systems). arXiv math.CA. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The Wronskian of n solutions of a homogeneous linear equation of order n is a determinant. Its rows list the solutions, then their first derivatives, and so on through order n − 1.
 
@@ -123,7 +123,7 @@
 
 **Remember:** Appending a clock state s with s′ = 1 converts x′ = f(t, x) into an autonomous system x′ = f(s, x).
 
-*Makes the theorem clean to state or prove.* Rank \#10281. MSC 34A26 (Geometric methods in ordinary differential equations), 34A12. arXiv math.DS, math.CA. Level 1: early undergraduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#1097. MSC 34A26 (Geometric methods in ordinary differential equations), 34A12. arXiv math.DS, math.CA. Level 1: early undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** An autonomous system gives each derivative as a function of the current state alone. For x′ = f(t,x), add a clock s to the state with s′ = 1 and x′ = f(s,x), so the rule reads time from the state.
 
@@ -139,7 +139,7 @@
 
 **Remember:** For separable y′ = g(t)h(y), integrating H(y) = ∫ 1/h turns H(y(t))′ = g(t) into direct quadrature.
 
-*Rules out counterexamples.* Rank \#11517. MSC 34A05 (Explicit solutions, first integrals of ordinary differential equations). arXiv math.CA. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*Rules out counterexamples.* Rank \#4129. MSC 34A05 (Explicit solutions, first integrals of ordinary differential equations). arXiv math.CA. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A separable equation has the form y′ = g(t)h(y). On an interval of y where h never vanishes, its reciprocal integral H(y) is the integral of 1/h from a fixed point a to y.
 
@@ -157,7 +157,7 @@
 
 **Remember:** M dx + N dy = 0 is exact when (M, N) = ∇f for a potential f, so df = 0 makes solutions level sets.
 
-*True by definition.* Rank \#12509. MSC 34A05 (Explicit solutions, first integrals of ordinary differential equations). arXiv math.CA. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#7554. MSC 34A05 (Explicit solutions, first integrals of ordinary differential equations). arXiv math.CA. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The equation M dx + N dy = 0 is exact if M and N are the partial derivatives ∂f/∂x and ∂f/∂y of one differentiable function f, its potential. Then the left side of the equation is the differential df.
 
@@ -173,7 +173,7 @@
 
 **Remember:** Given a nowhere-zero solution u of y″ + py′ + qy = 0, setting v = y/u drops the v term to order one.
 
-*Makes the theorem clean to state or prove.* Rank \#12692. MSC 34A30 (Linear ordinary differential equations and systems). arXiv math.CA. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#7286. MSC 34A30 (Linear ordinary differential equations and systems). arXiv math.CA. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Let u be a known solution of y″ + py′ + qy = 0 that has no zeros on the interval. Reduction of order takes the ratio v = y/u as the new unknown.
 
@@ -189,7 +189,7 @@
 
 **Remember:** For y′ + p(t)y = q(t)yⁿ (n ≠ 0, 1), setting u = y¹⁻ⁿ turns the nonlinear ODE linear in u.
 
-*Makes the theorem clean to state or prove.* Rank \#13096. MSC 34A05 (Explicit solutions, first integrals of ordinary differential equations), 34A30. arXiv math.CA. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#5689. MSC 34A05 (Explicit solutions, first integrals of ordinary differential equations), 34A30. arXiv math.CA. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A Bernoulli equation has the form y′ + p(t)y = q(t)yⁿ, where n is a real number other than zero or one. The Bernoulli substitution for a positive solution y is u = y¹⁻ⁿ.
 
@@ -205,7 +205,7 @@
 
 **Remember:** Setting t = log x turns the scaling operator xy′ into d/dt, giving constant coefficients.
 
-*True by definition.* Rank \#13233. MSC 34A25 (Analytical theory of ordinary differential equations: series, transformations, transforms, operational calculus, etc.), 34A30. arXiv math.CA. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#3751. MSC 34A25 (Analytical theory of ordinary differential equations: series, transformations, transforms, operational calculus, etc.), 34A30. arXiv math.CA. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For x &gt; 0, the Euler operator is Dy = xy′, the rate of change of y per unit of log x. A second-order Euler equation is x²y″ + axy′ + by = 0, with constants a and b.
 
@@ -221,7 +221,7 @@
 
 **Remember:** Lotka–Volterra admits the convex invariant V = δx − γ ln x + βy − α ln y, forcing all positive orbits to close.
 
-*True by definition.* Rank \#3502. MSC 34C60 (Qualitative investigation and simulation of ordinary differential equation models), 92D25. arXiv math.DS, q-bio.PE. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2710. MSC 34C60 (Qualitative investigation and simulation of ordinary differential equation models), 92D25. arXiv math.DS, q-bio.PE. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Lotka–Volterra predator–prey ODE x′ = αx − βxy, y′ = −γy + δxy on the positive quadrant admits the exact first integral V(x, y) = δx − γ ln x + βy − α ln y.
 
@@ -239,7 +239,7 @@
 
 **Remember:** Splitting populations into S, I, R compartments yields a conserved sum and outbreak threshold R<sub>0</sub> = βS<sub>0</sub>/γ.
 
-*Makes the theorem clean to state or prove.* Rank \#5308. MSC 34C60 (Qualitative investigation and simulation of ordinary differential equation models), 92D30. arXiv math.DS, q-bio.PE. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#4197. MSC 34C60 (Qualitative investigation and simulation of ordinary differential equation models), 92D30. arXiv math.DS, q-bio.PE. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Kermack–McKendrick SIR compartmental ODE divides a constant population into susceptible S, infectious I, and removed R classes evolving by S′ = −βSI, I′ = βSI − γI, R′ = γI.
 
@@ -257,7 +257,7 @@
 
 **Remember:** For a 2×2 Jacobian A, det A &lt; 0 gives a saddle while det A &gt; 0 splits sinks (tr A &lt; 0) from sources (tr A &gt; 0).
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#4256. MSC 34D20 (Stability of solutions to ordinary differential equations), 34C05. arXiv math.DS. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#4779. MSC 34D20 (Stability of solutions to ordinary differential equations), 34C05. arXiv math.DS. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** At an equilibrium of a continuously differentiable planar system, let A be the matrix of first derivatives of the field. Its trace and determinant are the sum and the product of its two eigenvalues.
 
@@ -273,7 +273,7 @@
 
 **Remember:** Multiplying by w(t) = exp(−∫₀ᵗ b) satisfies w′ = −bw, turning u′ ≤ bu into (wu)′ ≤ 0 immediately.
 
-*True by definition.* Rank \#297. MSC 34A40 (Differential inequalities involving functions of a single real variable), 26D10. arXiv math.CA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#914. MSC 34A40 (Differential inequalities involving functions of a single real variable), 26D10. arXiv math.CA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For continuous b ≥ 0 on \[0,T\], the weight w(t) = exp(−∫₀ᵗ b(s) ds) divides out the growth that u′ = bu would produce, since w′ = −bw.
 
@@ -291,7 +291,7 @@
 
 **Remember:** Writing x = U(t)c(t) in a fundamental basis U cancels Ax, reducing x′ = Ax + b to c′ = U⁻¹b.
 
-*True by definition.* Rank \#1170. MSC 34A30 (Linear ordinary differential equations and systems). arXiv math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#406. MSC 34A30 (Linear ordinary differential equations and systems). arXiv math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For x′ = A(t)x + b(t), a fundamental matrix U has columns that form a basis of solutions of x′ = A(t)x. Variation of parameters writes a solution as x = Uc, with moving coordinates c(t) = U(t)⁻¹x(t).
 
@@ -309,7 +309,7 @@
 
 **Remember:** Evaluating (y(s), …, y<sup>(n−1)</sup>(s)) maps order-n linear ODE solutions bijectively to ℝ<sup>n</sup>, fixing dimension n.
 
-*Makes the theorem clean to state or prove.* Rank \#2024. MSC 34A30 (Linear ordinary differential equations and systems), 34A12. arXiv math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#1671. MSC 34A30 (Linear ordinary differential equations and systems), 34A12. arXiv math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a real homogeneous linear equation of order n ≥ 1, fix a time s in its interval. The initial-data map sends each real solution y to (y(s), y′(s), …, y⁽ⁿ⁻¹⁾(s)) in ℝⁿ, and it is linear because differentiation and evaluation are.
 
@@ -325,7 +325,7 @@
 
 **Remember:** Flowing a transverse slice along a nonvanishing vector field builds flow-box coordinates where x′ = ∂/∂y<sub>1</sub>.
 
-*True by definition.* Rank \#2041. MSC 34A26 (Geometric methods in ordinary differential equations), 34C20. arXiv math.DS, math.DG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#2895. MSC 34A26 (Geometric methods in ordinary differential equations), 34C20. arXiv math.DS, math.DG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** At a regular point p where a smooth vector field X(p) ≠ 0, flow-box coordinates (y<sub>1</sub>, …, y<sub>n</sub>) are defined by transporting a local transverse hypersurface Σ along the flow Φ<sub>y<sub>1</sub></sub>(z) for z ∈ Σ.
 
@@ -343,7 +343,7 @@
 
 **Remember:** Setting Φ(t, s) = U(t)U(s)⁻¹ cancels the choice of fundamental basis and yields Φ(t, s)Φ(s, r) = Φ(t, r).
 
-*True by definition.* Rank \#2741. MSC 34A30 (Linear ordinary differential equations and systems). arXiv math.DS, math.CA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#3047. MSC 34A30 (Linear ordinary differential equations and systems). arXiv math.DS, math.CA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A fundamental matrix U(t) has columns forming a basis of solutions of x′ = A(t)x. Define Φ(t,s) = U(t)U(s)⁻¹ as the transition matrix that sends a state at s to its state at t.
 
@@ -361,7 +361,7 @@
 
 **Remember:** Rewriting IVPs as x(t) = x<sub>0</sub> + ∫<sub>0</sub><sup>t</sup> f(s, x) ds turns Lipschitz bounds via Grönwall into data sensitivity.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#2761. MSC 34A12 (Initial value problems, existence, uniqueness, continuous dependence and continuation of solutions to ordinary differential equations). arXiv math.CA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#4946. MSC 34A12 (Initial value problems, existence, uniqueness, continuous dependence and continuation of solutions to ordinary differential equations). arXiv math.CA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A continuous curve x on \[0,T\] is an integral solution with initial state x₀ if x(t)=x₀+∫₀ᵗ f(s,x(s)) ds for every t∈\[0,T\].
 
@@ -379,7 +379,7 @@
 
 **Remember:** Bounding \|f\| ≤ M makes Euler polygons uniformly M-Lipschitz, so Arzelà–Ascoli extracts a solution.
 
-*Makes the theorem clean to state or prove.* Rank \#4446. MSC 34A12 (Initial value problems, existence, uniqueness, continuous dependence and continuation of solutions to ordinary differential equations), 46B50. arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#2322. MSC 34A12 (Initial value problems, existence, uniqueness, continuous dependence and continuation of solutions to ordinary differential equations), 46B50. arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A family of curves on an interval is equicontinuous if one modulus of continuity bounds all curves simultaneously. For y′ = f(t, y) with continuous f bounded by M on a closed box, piecewise-linear Euler polygons have slopes at most M and hence share the common Lipschitz constant M.
 
@@ -398,7 +398,7 @@
 
 **Remember:** Bounding ‖f(t, x)‖ ≤ A + B‖x‖ lets Grönwall cap ‖x(t)‖ on bounded intervals, yielding global solutions.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#5509. MSC 34A12 (Initial value problems, existence, uniqueness, continuous dependence and continuation of solutions to ordinary differential equations). arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples. Confidence: medium.* Rank \#1397. MSC 34A12 (Initial value problems, existence, uniqueness, continuous dependence and continuation of solutions to ordinary differential equations). arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A right side f(t,x) has at most linear growth if ‖f(t,x)‖ ≤ A + B‖x‖ for every state x, with constants A, B ≥ 0. The constants may depend on the bounded closed time interval that contains t. So the speed of a solution grows at most in proportion to its distance from the origin.
 
@@ -414,7 +414,7 @@
 
 **Remember:** A maximal solution cannot extend further, so a finite endpoint forces it to leave every compact set.
 
-*Makes the theorem clean to state or prove.* Rank \#6456. MSC 34A12 (Initial value problems, existence, uniqueness, continuous dependence and continuation of solutions to ordinary differential equations). arXiv math.DS. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#4471. MSC 34A12 (Initial value problems, existence, uniqueness, continuous dependence and continuation of solutions to ordinary differential equations). arXiv math.DS. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A solution is maximal if no solution extends it to a strictly longer interval, so it can never be restarted near its end and continued further.
 
@@ -430,7 +430,7 @@
 
 **Remember:** Weighting sup-norm by exp(−kt) makes Picard's integral map shrink errors by L/k on all of \[0, T\].
 
-*True by definition. Confidence: medium.* Rank \#8266. MSC 34A12 (Initial value problems, existence, uniqueness, continuous dependence and continuation of solutions to ordinary differential equations). arXiv math.CA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition. Confidence: medium.* Rank \#3291. MSC 34A12 (Initial value problems, existence, uniqueness, continuous dependence and continuation of solutions to ordinary differential equations). arXiv math.CA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A Picard step sends a continuous curve x on \[0,T\] to the curve t ↦ y₀ + ∫₀ᵗ f(s,x(s)) ds. For a constant k &gt; 0, the weighted distance between two curves is the maximum over \[0,T\] of exp(−kt) times their separation. The weight discounts late times, where integral errors pile up.
 
@@ -448,7 +448,7 @@
 
 **Remember:** Ansatz tʳ∑ cₖtᵏ (c₀ ≠ 0) forces I(r) = 0 on the lowest power and generates all higher coefficients.
 
-*Makes the theorem clean to state or prove.* Rank \#8297. MSC 34A25 (Analytical theory of ordinary differential equations: series, transformations, transforms, operational calculus, etc.), 34A30. arXiv math.CA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#8789. MSC 34A25 (Analytical theory of ordinary differential equations: series, transformations, transforms, operational calculus, etc.), 34A30. arXiv math.CA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Consider t²y″ + tp(t)y′ + q(t)y = 0 with p and q convergent power series at zero. A Frobenius series is tʳ times a power series with nonzero constant term c₀, and r is its starting exponent. The indicial polynomial is I(r) = r(r − 1) + p(0)r + q(0).
 
@@ -466,7 +466,7 @@
 
 **Remember:** Lifting y = u/v to lines \[u:v\] on ℝP¹ replaces finite-time Riccati blow-up with a global linear flow.
 
-*Rules out counterexamples.* Rank \#9653. MSC 34A05 (Explicit solutions, first integrals of ordinary differential equations), 34A12. arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#1621. MSC 34A05 (Explicit solutions, first integrals of ordinary differential equations), 34A12. arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The projective line consists of the lines \[u:v\] through the origin of the plane, with coordinate y = u/v and with \[1:0\] as ∞. The projective Riccati equation is the motion of lines \[u:v\] induced by the linear system u′ = a₁u + a₀v, v′ = −a₂u (our own calculation). In the chart y it reads y′ = a₀ + a₁y + a₂y², and near ∞ the chart w = v/u gives a similar equation.
 
@@ -482,7 +482,7 @@
 
 **Remember:** Multiplying by t<sup>m</sup> for root multiplicity m makes p(D) invertible on exp(λt)t<sup>m</sup> Q(t) to solve forced ODEs.
 
-*Makes the theorem clean to state or prove.* Rank \#10418. MSC 34A30 (Linear ordinary differential equations and systems). arXiv math.CA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#6576. MSC 34A30 (Linear ordinary differential equations and systems). arXiv math.CA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Consider p(D)y = exp(λt)P(t), where p is a nonzero polynomial in D = d/dt and P is a polynomial of degree at most d. Let m be the multiplicity of λ as a root of p, which is zero if λ is not a root. The trial space is the set of all exp(λt)tᵐQ(t) with Q a polynomial of degree at most d.
 
@@ -498,7 +498,7 @@
 
 **Remember:** A singular solution is the tangent envelope of a solution family, explaining non-uniqueness on the discriminant.
 
-*Makes the theorem clean to state or prove.* Rank \#11654. MSC 34A09 (Implicit ordinary differential equations, differential-algebraic equations), 34A05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#5850. MSC 34A09 (Implicit ordinary differential equations, differential-algebraic equations), 34A05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A singular solution y<sub>s</sub> of an implicit ODE F(x, y, y′) = 0 is a solution where initial-value uniqueness fails at every point because y<sub>s</sub> is tangent to each curve in a one-parameter solution family y<sub>c</sub>, sharing both value and slope at the contact point.
 
@@ -516,7 +516,7 @@
 
 **Remember:** Encoding switches by Heaviside steps H(t − τ) and impulses by δ(t − τ) solves impulsive ODEs algebraically.
 
-*Makes the theorem clean to state or prove.* Rank \#12074. MSC 34A37 (Ordinary differential equations with impulses), 34A36. arXiv math.CA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#7102. MSC 34A37 (Ordinary differential equations with impulses), 34A36. arXiv math.CA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Heaviside step function H(t) equals 0 for t &lt; 0 and 1 for t &gt; 0; encoding piecewise forcing as combinations of shifted steps H(t − τ) and impulses as distributional jumps δ(t − τ) = H′(t − τ) unifies switched and impulsive ODEs.
 
@@ -534,7 +534,7 @@
 
 **Remember:** Requiring (b(x) − b(y))·(x − y) ≤ L‖x − y‖² bounds squared-distance growth and forces forward uniqueness.
 
-*True by definition.* Rank \#12884. MSC 34A12 (Initial value problems, existence, uniqueness, continuous dependence and continuation of solutions to ordinary differential equations). arXiv math.DS, math.AP. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#8235. MSC 34A12 (Initial value problems, existence, uniqueness, continuous dependence and continuation of solutions to ordinary differential equations). arXiv math.DS, math.AP. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A velocity field b on a Euclidean domain has forward one-sided Lipschitz bound L if (b(x) − b(y))·(x − y) ≤ L‖x − y‖² for all states x, y there. This bounds only the part of the velocity difference that pulls the two states apart.
 
@@ -552,7 +552,7 @@
 
 **Remember:** Given one solution u of y′ = ay² + by + c, setting v = 1/(y − u) turns the Riccati equation linear.
 
-*Makes the theorem clean to state or prove.* Rank \#13143. MSC 34A05 (Explicit solutions, first integrals of ordinary differential equations), 34A30. arXiv math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#2470. MSC 34A05 (Explicit solutions, first integrals of ordinary differential equations), 34A30. arXiv math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A Riccati equation has the form y′ = a(t)y² + b(t)y + c(t). Given one solution u, the reciprocal distance of another solution y from u is v = 1/(y − u).
 
@@ -568,7 +568,7 @@
 
 **Remember:** Positive continuous p, w on bounded \[a, b\] give a compact self-adjoint resolvent and full eigenbasis.
 
-*Rules out counterexamples.* Rank \#388. MSC 34B24 (Sturm-Liouville theory), 34B09. arXiv math.CA, math.SP. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#888. MSC 34B24 (Sturm-Liouville theory), 34B09. arXiv math.CA, math.SP. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A regular Sturm–Liouville problem is (py′)′ + qy = −λwy on a finite closed interval, with p, p′, q and w real and continuous and p, w positive. Its separated conditions impose one nontrivial real homogeneous linear relation on y and y′ at each endpoint independently.
 
@@ -584,7 +584,7 @@
 
 **Remember:** Building G(x, s) = u(min(x,s))v(max(x,s)) / pW from left/right solutions guarantees G(x, s) = G(s, x).
 
-*True by definition.* Rank \#693. MSC 34B27 (Green's functions for ordinary differential equations), 34B24. arXiv math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2081. MSC 34B27 (Green's functions for ordinary differential equations), 34B24. arXiv math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For −(py′)′ + qy = 0, take nonzero solutions u vanishing at the left end and v vanishing at the right end. The Dirichlet Green function is given by the product formula G(x,s) = u(min(x,s))v(max(x,s)) / p(u′v − uv′).
 
@@ -600,7 +600,7 @@
 
 **Remember:** Rewriting ay″ + by′ + cy as L(y) = (py′)′ + qy turns uLv − vLu into (p(uv′ − u′v))′, proving orthogonality.
 
-*True by definition.* Rank \#1192. MSC 34B24 (Sturm-Liouville theory), 34B05. arXiv math.CA, math.SP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1620. MSC 34B24 (Sturm-Liouville theory), 34B05. arXiv math.CA, math.SP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Multiplying ay″ + by′ + cy by p/a with p = exp(∫ b/a) puts any regular second-order linear ODE into self-adjoint Sturm–Liouville form Ly = (py′)′ + qy. Lagrange's identity states uLv − vLu = (p(uv′ − u′v))′.
 
@@ -619,7 +619,7 @@
 
 **Remember:** Inverting L via a compact Green map makes Ly = f either uniquely solvable or solvable iff f ⊥ ker(L\*).
 
-*Makes the theorem clean to state or prove.* Rank \#1205. MSC 34B05 (Linear boundary value problems for ordinary differential equations), 47A53. arXiv math.CA, math.FA. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#1010. MSC 34B05 (Linear boundary value problems for ordinary differential equations), 47A53. arXiv math.CA, math.FA. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** Rewriting a regular linear boundary value problem Ly = f via an invertible base operator reduces it to (I − K)y = g with a compact integral operator K, placing the BVP inside the Fredholm alternative.
 
@@ -637,7 +637,7 @@
 
 **Remember:** With c ≥ 0, a positive interior maximum of y″ − cy ≥ 0 contradicts concavity, forcing bounds from endpoints.
 
-*Rules out counterexamples.* Rank \#1591. MSC 34B05 (Linear boundary value problems for ordinary differential equations), 34B15. arXiv math.CA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#257. MSC 34B05 (Linear boundary value problems for ordinary differential equations), 34B15. arXiv math.CA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A second-order linear operator Ly = y″ + b(x)y′ − c(x)y with c(x) ≥ 0 satisfies the maximum principle on \[a, b\]: any C<sup>2</sup> function with Ly ≥ 0 cannot attain a strictly positive interior maximum unless it is constant.
 
@@ -655,7 +655,7 @@
 
 **Remember:** Casting eigenvalues as min-max of ∫(p(y′)² + qy²)/∫wy² makes one endpoint constraint interlace them.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#2053. MSC 34B24 (Sturm-Liouville theory), 34L15. arXiv math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#4240. MSC 34B24 (Sturm-Liouville theory), 34L15. arXiv math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For the Sturm–Liouville equation −(py′)′ + qy = λwy on \[a,b\], the Rayleigh quotient of a nonzero function y with square-integrable derivative is ∫(p(y′)² + qy²) divided by ∫wy². Its nth min-max value over a space of functions is the least possible maximum of the quotient over an n-dimensional subspace. Mixed eigenvalues are the min-max values over functions vanishing at a, and Dirichlet eigenvalues are those over functions vanishing at a and b.
 
@@ -671,7 +671,7 @@
 
 **Remember:** Dividing Bessel's ODE by x gives self-adjoint (xy′)′ + (x − α²/x)y = 0, making scaled J\_α modes orthogonal.
 
-*True by definition.* Rank \#2791. MSC 34B30 (Special ordinary differential equations (Mathieu, Hill, Bessel, etc.)), 33C10. arXiv math.CA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#312. MSC 34B30 (Special ordinary differential equations (Mathieu, Hill, Bessel, etc.)), 33C10. arXiv math.CA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Bessel's differential equation x<sup>2</sup> y″ + x y′ + (x<sup>2</sup> − α<sup>2</sup>)y = 0 reduces on \[0, 1\] with parameter λ via (xy′)′ − (α<sup>2</sup>/x)y = −λ<sup>2</sup> x y to a singular Sturm–Liouville eigenvalue problem with weight w(x) = x.
 
@@ -689,7 +689,7 @@
 
 **Remember:** Airy's ODE y″ − xy = 0 models a simple turning point, joining oscillatory (x &lt; 0) and exponential (x &gt; 0) regimes.
 
-*True by definition.* Rank \#4476. MSC 34B30 (Special ordinary differential equations (Mathieu, Hill, Bessel, etc.)), 34E20. arXiv math.CA, math-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#6518. MSC 34B30 (Special ordinary differential equations (Mathieu, Hill, Bessel, etc.)), 34E20. arXiv math.CA, math-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Airy's differential equation y″ − x y = 0 has two canonical linearly independent solutions Ai(x) and Bi(x), with Ai(x) decaying super-exponentially as x → +∞ and oscillating as x → −∞.
 
@@ -707,7 +707,7 @@
 
 **Remember:** Boundedness at singular ends ±1 of ((1 − x²)y′)′ + λy = 0 quantizes λ = n(n + 1) and selects Legendre polynomials.
 
-*Rules out counterexamples.* Rank \#5532. MSC 34B30 (Special ordinary differential equations (Mathieu, Hill, Bessel, etc.)), 33C45. arXiv math.CA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#718. MSC 34B30 (Special ordinary differential equations (Mathieu, Hill, Bessel, etc.)), 33C45. arXiv math.CA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Legendre's differential equation ((1 − x<sup>2</sup>)y′)′ + λy = 0 on (−1, 1) is a singular Sturm–Liouville problem whose leading coefficient p(x) = 1 − x<sup>2</sup> vanishes at both endpoints.
 
@@ -725,7 +725,7 @@
 
 **Remember:** Casting column buckling as EI y″″ + P y″ = 0 makes Euler's critical load P<sub>cr</sub> = π²EI/(KL)² its first eigenvalue.
 
-*True by definition.* Rank \#5557. MSC 34B60 (Applications of boundary value problems involving ordinary differential equations), 34B09. arXiv math.CA, math-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#5496. MSC 34B60 (Applications of boundary value problems involving ordinary differential equations), 34B09. arXiv math.CA, math-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A slender column of length L and flexural rigidity EI under axial compression P obeys the linear buckling eigenvalue problem EI y″″ + P y″ = 0 with end-support boundary conditions parameterized by effective length KL.
 
@@ -743,7 +743,7 @@
 
 **Remember:** Relating curvature to bending moment turns static beam equilibrium into the self-adjoint BVP (EI y″)″ = q(x).
 
-*Makes the theorem clean to state or prove.* Rank \#6486. MSC 34B60 (Applications of boundary value problems involving ordinary differential equations), 74K10. arXiv math.CA, math-ph. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#3823. MSC 34B60 (Applications of boundary value problems involving ordinary differential equations), 74K10. arXiv math.CA, math-ph. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Euler–Bernoulli beam theory models small static deflections y(x) of a slender beam under lateral load q(x) by the fourth-order BVP (EI(x) y″)″ = q(x), with two boundary conditions (deflection, slope, moment, or shear) at each support.
 
@@ -761,7 +761,7 @@
 
 **Remember:** Extending an eigenfunction by zero onto a larger interval keeps its Rayleigh quotient valid, strictly lowering λ<sub>1</sub>.
 
-*True by definition.* Rank \#6516. MSC 34B24 (Sturm-Liouville theory), 34L15. arXiv math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5607. MSC 34B24 (Sturm-Liouville theory), 34L15. arXiv math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The first Dirichlet eigenvalue of −(py′)′ + qy = λwy is the minimum of the Rayleigh quotient ∫(p(y′)² + qy²) / ∫wy². The minimum runs over nonzero continuous, piecewise smooth y vanishing at both ends.
 
@@ -779,7 +779,7 @@
 
 **Remember:** Imposing separate linear y, y′ relations at a and b forces any two eigenfunctions for one λ to have zero Wronskian.
 
-*Rules out counterexamples.* Rank \#7325. MSC 34B24 (Sturm-Liouville theory). arXiv math.SP. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#7431. MSC 34B24 (Sturm-Liouville theory). arXiv math.SP. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A regular Sturm–Liouville problem is −(py′)′ + qy = λwy on a finite closed interval, with p continuously differentiable, q and w real and continuous, and p, w positive. Separated conditions impose one nontrivial homogeneous linear relation between y and y′ at each endpoint separately.
 
@@ -797,7 +797,7 @@
 
 **Remember:** Identifying y(a) = y(b) and y′(a) = y′(b) glues the interval into a circle with double modes and Bloch bands.
 
-*True by definition.* Rank \#8919. MSC 34B09 (Boundary eigenvalue problems for ordinary differential equations), 34B24. arXiv math.CA, math.SP. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#3515. MSC 34B09 (Boundary eigenvalue problems for ordinary differential equations), 34B24. arXiv math.CA, math.SP. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Periodic boundary conditions on \[a, b\] equate y(a) = y(b) and p(a)y′(a) = p(b)y′(b), topologically identifying the endpoints into a circle S<sup>1</sup> while keeping the Sturm–Liouville operator self-adjoint.
 
@@ -815,7 +815,7 @@
 
 **Remember:** The polar angle θ of (py′, y) satisfies θ′ = 1/p &gt; 0 at zeros, so θ(b) = nπ counts n − 1 interior zeros.
 
-*Makes the theorem clean to state or prove.* Rank \#9673. MSC 34B24 (Sturm-Liouville theory), 34C10. arXiv math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#5797. MSC 34B24 (Sturm-Liouville theory), 34C10. arXiv math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Prüfer angle θ of a solution of −(py′)′ + qy = λwy is the continuous polar angle of the point (py′, y). It starts at θ(a) = 0 for the left solution, which is the solution with y(a) = 0 and p(a)y′(a) = 1.
 
@@ -834,7 +834,7 @@
 
 **Remember:** Imposing real αy + βy′ = 0 at each end zeroes the boundary Wronskian and keeps Sturm–Liouville self-adjoint.
 
-*True by definition.* Rank \#9693. MSC 34B05 (Linear boundary value problems for ordinary differential equations), 34B24. arXiv math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4162. MSC 34B05 (Linear boundary value problems for ordinary differential equations), 34B24. arXiv math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Robin (third-type) boundary condition prescribes a nontrivial real linear combination αy + βy′ = 0 at an endpoint, unifying Dirichlet (β = 0) and Neumann (α = 0) conditions and modeling convective heat flux.
 
@@ -852,7 +852,7 @@
 
 **Remember:** Integrating −(py′)′ = f with zero end flux forces ∫<sub>a</sub><sup>b</sup> f = 0, and zero-mean normalization gives uniqueness.
 
-*Rules out counterexamples.* Rank \#10435. MSC 34B05 (Linear boundary value problems for ordinary differential equations), 34B24. arXiv math.CA. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*Rules out counterexamples.* Rank \#8368. MSC 34B05 (Linear boundary value problems for ordinary differential equations), 34B24. arXiv math.CA. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The Neumann problem for −(py′)′ = f on \[a,b\] sets the flux py′ to zero at both ends. A solution is normalized when its own integral over \[a,b\] is zero, which removes the free constant.
 
@@ -868,7 +868,7 @@
 
 **Remember:** Shooting from y(a) = 0 with slope s makes the endpoint residual y(b) vanish at resonance iff ∫<sub>a</sub><sup>b</sup> h f = 0.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11675. MSC 34B24 (Sturm-Liouville theory), 34B05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#8916. MSC 34B24 (Sturm-Liouville theory), 34B05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** Shoot Ly = f, where Ly = −(py′)′ + qy on \[a,b\], from y(a) = 0 with initial flux p(a)y′(a) = s. The shooting residual is the final value y(b), so the problem y(a) = y(b) = 0 is solvable exactly when some s gives residual zero. Here p is positive and continuously differentiable, and q and f are real and continuous.
 
@@ -884,7 +884,7 @@
 
 **Remember:** The trace D(λ) of the unimodular transfer matrix detects periodic modes at D = 2 and antiperiodic at −2.
 
-*True by definition.* Rank \#12086. MSC 34B24 (Sturm-Liouville theory), 34B09. arXiv math.CA, math.DS. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#9378. MSC 34B24 (Sturm-Liouville theory), 34B09. arXiv math.CA, math.DS. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For the regular equation −(py′)′ + qy = λwy, the transfer matrix sends the left endpoint pair (y, py′) of each solution to its right endpoint pair. Its trace D is the Floquet discriminant.
 
@@ -902,7 +902,7 @@
 
 **Remember:** Fixing y at one end and y′ at the other removes free constants while keeping integration by parts symmetric.
 
-*Makes the theorem clean to state or prove.* Rank \#12096. MSC 34B05 (Linear boundary value problems for ordinary differential equations), 34B10. arXiv math.CA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#7863. MSC 34B05 (Linear boundary value problems for ordinary differential equations), 34B10. arXiv math.CA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A mixed boundary condition imposes Dirichlet data y(a) = y<sub>0</sub> on one part of the boundary and Neumann flux data y′(b) = g on the complementary part, partitioning the boundary into disjoint value and derivative segments.
 
@@ -920,7 +920,7 @@
 
 **Remember:** If no nonzero solution of y″ + py′ + qy = 0 has two zeros, endpoint evaluation is a bijection onto ℝ².
 
-*Rules out counterexamples.* Rank \#12891. MSC 34B05 (Linear boundary value problems for ordinary differential equations), 34C10. arXiv math.CA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#9653. MSC 34B05 (Linear boundary value problems for ordinary differential equations), 34C10. arXiv math.CA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A real equation y″ + py′ + qy = 0 is disconjugate on an interval if no nonzero solution vanishes at two distinct points there.
 
@@ -938,7 +938,7 @@
 
 **Remember:** In the plane, a compact forward-trapping set free of equilibria forces its ω-limit set to be a cycle.
 
-*Rules out counterexamples.* Rank \#397. MSC 34C05 (Topological structure of integral curves, singular points, limit cycles of ordinary differential equations), 37E35, 70K05. arXiv math.DS. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#1464. MSC 34C05 (Topological structure of integral curves, singular points, limit cycles of ordinary differential equations), 37E35, 70K05. arXiv math.DS. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A set is positively invariant if every forward solution starting in it stays in it while defined. The ω-limit set of a trajectory is the set of points that it keeps returning near as time tends to infinity.
 
@@ -956,7 +956,7 @@
 
 **Remember:** An equilibrium is hyperbolic if no Jacobian eigenvalue has zero real part, making Hartman–Grobman apply.
 
-*Rules out counterexamples.* Rank \#403. MSC 34C20 (Transformation and reduction of ordinary differential equations and systems, normal forms), 34D05, 37C15. arXiv math.DS. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#1615. MSC 34C20 (Transformation and reduction of ordinary differential equations and systems, normal forms), 34D05, 37C15. arXiv math.DS. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An equilibrium x₀ of a C¹ autonomous system x′ = f(x) is hyperbolic if every eigenvalue of the Jacobian Df(x₀) has nonzero real part, so there are no neutral center directions.
 
@@ -975,7 +975,7 @@
 
 **Remember:** Mapping each crossing of a transverse section to its next return turns periodic orbits into fixed points.
 
-*True by definition.* Rank \#706. MSC 34C25 (Periodic solutions to ordinary differential equations), 37C27, 37C05. arXiv math.DS, math.NA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#1576. MSC 34C25 (Periodic solutions to ordinary differential equations), 37C27, 37C05. arXiv math.DS, math.NA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Choose a small surface of codimension one that the velocity crosses transversely, meaning the velocity lies outside its tangent space. The first return map sends each returning point to its next crossing.
 
@@ -991,7 +991,7 @@
 
 **Remember:** A simple zero eigenvalue with nonzero quadratic term and parameter speed forces the fold normal form x′ = μ ± x².
 
-*Rules out counterexamples.* Rank \#1616. MSC 34C23 (Bifurcation theory for ordinary differential equations), 37G10. arXiv math.DS. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#2344. MSC 34C23 (Bifurcation theory for ordinary differential equations), 37G10. arXiv math.DS. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A saddle-node (fold) bifurcation occurs at an equilibrium with a simple zero eigenvalue when the center-manifold Taylor expansion satisfies the transversality condition ∂f/∂μ ≠ 0 and quadratic nondegeneracy ∂<sup>2</sup> f / ∂x<sup>2</sup> ≠ 0.
 
@@ -1009,7 +1009,7 @@
 
 **Remember:** Forward cluster points of a bounded orbit form a nonempty compact connected invariant ω-limit set.
 
-*Makes the theorem clean to state or prove.* Rank \#2073. MSC 34C05 (Topological structure of integral curves, singular points, limit cycles of ordinary differential equations), 37B25, 37B20. arXiv math.DS. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#542. MSC 34C05 (Topological structure of integral curves, singular points, limit cycles of ordinary differential equations), 37B25, 37B20. arXiv math.DS. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The ω-limit set ω(x) of a trajectory Φ<sub>t</sub>(x) is the set of all limit points of sequences Φ<sub>t<sub>k</sub></sub>(x) with t<sub>k</sub> → +∞, and the α-limit set α(x) is defined symmetrically as t<sub>k</sub> → −∞.
 
@@ -1027,7 +1027,7 @@
 
 **Remember:** Intertwining flows by a homeomorphism h ∘ Φ<sub>t</sub> = Ψ<sub>t</sub> ∘ h preserves equilibria, cycles, stability, and chaos.
 
-*True by definition.* Rank \#2093. MSC 34C41 (Equivalence and asymptotic equivalence of ordinary differential equations), 37C15. arXiv math.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1788. MSC 34C41 (Equivalence and asymptotic equivalence of ordinary differential equations), 37C15. arXiv math.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Two flows Φ<sub>t</sub> and Ψ<sub>t</sub> are topologically conjugate if there is a homeomorphism h with h(Φ<sub>t</sub>(x)) = Ψ<sub>t</sub>(h(x)) for all t, and topologically orbitally equivalent if h maps oriented orbits onto oriented orbits allowing time reparametrization.
 
@@ -1045,7 +1045,7 @@
 
 **Remember:** Damping −μ(1 − x²)x′ pumps small amplitudes and damps large ones, locking every nonzero orbit onto one cycle.
 
-*Makes the theorem clean to state or prove.* Rank \#3701. MSC 34C15 (Nonlinear oscillations and coupled oscillators for ordinary differential equations), 34C05, 37N20. arXiv math.DS, nlin.CD. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#1991. MSC 34C15 (Nonlinear oscillations and coupled oscillators for ordinary differential equations), 34C05, 37N20. arXiv math.DS, nlin.CD. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The Van der Pol oscillator x″ − μ(1 − x<sup>2</sup>)x′ + x = 0 (μ &gt; 0) pairs linear harmonic restoring force with amplitude-dependent damping that is negative for \|x\| &lt; 1 and positive for \|x\| &gt; 1.
 
@@ -1063,7 +1063,7 @@
 
 **Remember:** A Lie point symmetry maps solutions to solutions; straightening it to translation drops the ODE order by one.
 
-*Makes the theorem clean to state or prove.* Rank \#4499. MSC 34C14 (Symmetries, invariants of ordinary differential equations), 34A26, 22E70. arXiv math.CA, math.DG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#6658. MSC 34C14 (Symmetries, invariants of ordinary differential equations), 34A26, 22E70. arXiv math.CA, math.DG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A one-parameter Lie point symmetry of an ODE is a smooth local group of coordinate transformations (x, y) ↦ (X\_ε(x, y), Y\_ε(x, y)) that carries every solution curve to another solution curve. Canonical coordinates (r, s) straighten the group action to pure translation (r, s) ↦ (r, s + ε).
 
@@ -1082,7 +1082,7 @@
 
 **Remember:** Odd ℤ<sub>2</sub> symmetry kills quadratic terms at a zero eigenvalue, forcing generic branching into x′ = μx ± x³.
 
-*Rules out counterexamples.* Rank \#4527. MSC 34C23 (Bifurcation theory for ordinary differential equations), 37G10, 58E09. arXiv math.DS. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#2347. MSC 34C23 (Bifurcation theory for ordinary differential equations), 37G10, 58E09. arXiv math.DS. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A pitchfork bifurcation occurs in a ℤ<sub>2</sub>-equivariant flow f(−x, μ) = −f(x, μ) when a symmetric equilibrium crosses zero eigenvalue with nonzero cubic coefficient ∂<sup>3</sup> f/∂x<sup>3</sup> ≠ 0 and nonzero crossing speed ∂<sup>2</sup> f/(∂x ∂μ) ≠ 0.
 
@@ -1100,7 +1100,7 @@
 
 **Remember:** Odd F(x) = ∫<sub>0</sub><sup>x</sup> f with one positive zero and monotone growth to ∞ forces a unique limit cycle in Liénard's ODE.
 
-*Rules out counterexamples.* Rank \#5581. MSC 34C25 (Periodic solutions to ordinary differential equations), 34C05. arXiv math.DS. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#5633. MSC 34C25 (Periodic solutions to ordinary differential equations), 34C05. arXiv math.DS. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Liénard's equation x″ + f(x)x′ + g(x) = 0 is rewritten with F(x) = ∫<sub>0</sub><sup>x</sup> f(s) ds and G(x) = ∫<sub>0</sub><sup>x</sup> g(s) ds; Liénard's theorem imposes oddness of F and g, x g(x) &gt; 0, and a single positive zero a of F with F monotonically rising to ∞ past a.
 
@@ -1118,7 +1118,7 @@
 
 **Remember:** Orbits in W<sup>u</sup>(x<sub>0</sub>) ∩ W<sup>s</sup>(x<sub>1</sub>) join distinct equilibria, modeling traveling-wave fronts and switching networks.
 
-*True by definition.* Rank \#6542. MSC 34C37 (Homoclinic and heteroclinic solutions to ordinary differential equations), 37C29. arXiv math.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#6284. MSC 34C37 (Homoclinic and heteroclinic solutions to ordinary differential equations), 37C29. arXiv math.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A heteroclinic orbit (connection) of x′ = f(x) is a trajectory Φ(t) with Φ(t) → x<sub>0</sub> as t → −∞ and Φ(t) → x<sub>1</sub> as t → +∞ for two distinct equilibria x<sub>0</sub> ≠ x<sub>1</sub>, lying in W<sup>u</sup>(x<sub>0</sub>) ∩ W<sup>s</sup>(x<sub>1</sub>).
 
@@ -1136,7 +1136,7 @@
 
 **Remember:** Adding cubic stiffness βx³ bends forced resonance into S-shaped jump hysteresis and homoclinic horseshoe chaos.
 
-*Makes the theorem clean to state or prove.* Rank \#7346. MSC 34C15 (Nonlinear oscillations and coupled oscillators for ordinary differential equations), 34C28, 37N15. arXiv math.DS, nlin.CD. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#5934. MSC 34C15 (Nonlinear oscillations and coupled oscillators for ordinary differential equations), 34C28, 37N15. arXiv math.DS, nlin.CD. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The Duffing equation x″ + δx′ + αx + βx<sup>3</sup> = γ cos(ωt) is the canonical weakly or strongly nonlinear damped driven oscillator with a symmetric double-well (α &lt; 0, β &gt; 0) or hardening/softening spring potential.
 
@@ -1154,7 +1154,7 @@
 
 **Remember:** Along x′ = ∇f(x), f grows at rate \|∇f\|² &gt; 0 at every non-equilibrium, blocking any closed loop.
 
-*Rules out counterexamples.* Rank \#8322. MSC 34C25 (Periodic solutions to ordinary differential equations). arXiv math.DS. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#6770. MSC 34C25 (Periodic solutions to ordinary differential equations). arXiv math.DS. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A gradient system is x′ = ∇f(x) for a smooth real function f on an open subset of Euclidean space.
 
@@ -1170,7 +1170,7 @@
 
 **Remember:** Counting full turns of a planar vector field around a loop adds the indices of all enclosed equilibria.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#8348. MSC 34C05 (Topological structure of integral curves, singular points, limit cycles of ordinary differential equations). arXiv math.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#495. MSC 34C05 (Topological structure of integral curves, singular points, limit cycles of ordinary differential equations). arXiv math.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The index of a loop counts the net turns of a nonzero field’s direction during one counterclockwise circuit. The index of an isolated zero is the index of a small circle around it that encloses no other zero.
 
@@ -1186,7 +1186,7 @@
 
 **Remember:** Dividing y by a positive solution u gives z = y/u, whose Rolle derivative zeros prevent two zeros of y.
 
-*True by definition.* Rank \#8942. MSC 34C10 (Oscillation theory, zeros, disconjugacy and comparison theory for ordinary differential equations), 34B24. arXiv math.CA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#7582. MSC 34C10 (Oscillation theory, zeros, disconjugacy and comparison theory for ordinary differential equations), 34B24. arXiv math.CA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The equation −(py′)′ + qy = 0 is disconjugate on an interval if each nonzero real solution has at most one zero there. For a positive solution u, the quotient of a solution y by u is z = y/u.
 
@@ -1204,7 +1204,7 @@
 
 **Remember:** For (py′)′ + qy = 0, constancy of p(uv′ − u′v) forces opposite signs at consecutive zeros of u.
 
-*True by definition.* Rank \#9721. MSC 34C10 (Oscillation theory, zeros, disconjugacy and comparison theory for ordinary differential equations), 34B24. arXiv math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#10200. MSC 34C10 (Oscillation theory, zeros, disconjugacy and comparison theory for ordinary differential equations), 34B24. arXiv math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For two solutions u and v of (py′)′ + qy = 0 with p positive, the weighted Wronskian is p(uv′ − u′v).
 
@@ -1222,7 +1222,7 @@
 
 **Remember:** Energy H = v²/2 + U(x) stays constant along x″ = −U′(x), trapping orbits on closed ovals around minima.
 
-*Makes the theorem clean to state or prove.* Rank \#10458. MSC 34C05 (Topological structure of integral curves, singular points, limit cycles of ordinary differential equations). arXiv math.DS. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#1758. MSC 34C05 (Topological structure of integral curves, singular points, limit cycles of ordinary differential equations). arXiv math.DS. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For x″ = −U′(x), the energy of a state (x,v), with v = x′, is H(x,v) = v²/2 + U(x).
 
@@ -1240,7 +1240,7 @@
 
 **Remember:** When 1 is not an eigenvalue of the period map M, inverting I − M yields a unique T-periodic solution.
 
-*Rules out counterexamples.* Rank \#12588. MSC 34C25 (Periodic solutions to ordinary differential equations), 34A30. arXiv math.DS, math.CA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#9559. MSC 34C25 (Periodic solutions to ordinary differential equations), 34A30. arXiv math.DS, math.CA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** For a linear system x′ = A(t)x + f(t) with T-periodic A and f, the period map sends an initial state x to its state after time T. It has the form Mx + b, where M is the period map of x′ = A(t)x. The system is nonresonant when 1 is not an eigenvalue of M.
 
@@ -1258,7 +1258,7 @@
 
 **Remember:** On a level of conserved H with ∇H ≠ 0, continuity forces approaching orbits onto the same closed curve.
 
-*True by definition.* Rank \#12750. MSC 34C05 (Topological structure of integral curves, singular points, limit cycles of ordinary differential equations). arXiv math.DS. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#3406. MSC 34C05 (Topological structure of integral curves, singular points, limit cycles of ordinary differential equations). arXiv math.DS. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A first integral is a continuously differentiable function H that is constant on each trajectory. A periodic orbit lies on a regular level of H if the gradient of H is nonzero at every point of the orbit.
 
@@ -1274,7 +1274,7 @@
 
 **Remember:** Setting z = x′ + ∫₀ˣ f turns Liénard energy's derivative into −g(x)F(x), exposing damping sign directly.
 
-*True by definition.* Rank \#13027. MSC 34C05 (Topological structure of integral curves, singular points, limit cycles of ordinary differential equations), 34C25. arXiv math.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#9239. MSC 34C05 (Topological structure of integral curves, singular points, limit cycles of ordinary differential equations), 34C25. arXiv math.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For the Liénard equation x″ + f(x)x′ + g(x) = 0, let F(x) be the integral of f from zero to x. The Liénard coordinates are x and z = x′ + F(x), which turn the equation into x′ = z − F(x), z′ = −g(x). The Liénard energy is z²/2 + ∫₀ˣ g.
 
@@ -1290,7 +1290,7 @@
 
 **Remember:** A C¹ function V &gt; 0 around an equilibrium with V′ ≤ 0 traps orbits inside small sublevels forever.
 
-*True by definition.* Rank \#156. MSC 34D20 (Stability of solutions to ordinary differential equations). arXiv math.DS. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#950. MSC 34D20 (Stability of solutions to ordinary differential equations). arXiv math.DS. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A local Lyapunov function V is continuously differentiable near the equilibrium, zero there, positive at other nearby points, and nonincreasing along solutions. So a solution never reaches a point where V is larger than at its start.
 
@@ -1306,7 +1306,7 @@
 
 **Remember:** A compact invariant set attracting an open trapping basin compresses all dissipative limits onto one object.
 
-*True by definition.* Rank \#1632. MSC 34D45 (Attractors of solutions to ordinary differential equations), 37C70. arXiv math.DS. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#978. MSC 34D45 (Attractors of solutions to ordinary differential equations), 37C70. arXiv math.DS. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An attractor A of a flow Φ<sub>t</sub> is a compact invariant set with an open neighborhood (basin) U such that dist(Φ<sub>t</sub>(x), A) → 0 as t → ∞ for all x ∈ U, often required to be minimal or topologically transitive.
 
@@ -1324,7 +1324,7 @@
 
 **Remember:** Requiring V(x) → ∞ as ‖x‖ → ∞ makes every sublevel compact, so strict decrease gives global attraction.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#4558. MSC 34D23 (Global stability of solutions to ordinary differential equations), 34D20, 93D30. arXiv math.DS, math.OC. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples. Confidence: medium.* Rank \#1054. MSC 34D23 (Global stability of solutions to ordinary differential equations), 34D20, 93D30. arXiv math.DS, math.OC. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A function V on ℝⁿ is radially unbounded if V(x) → ∞ as ‖x‖ → ∞.
 
@@ -1340,7 +1340,7 @@
 
 **Remember:** Finding C¹ function V with V &gt; 0 and V′ &gt; 0 on one open wedge touching the equilibrium suffices to prove escape.
 
-*Makes the theorem clean to state or prove.* Rank \#5610. MSC 34D20 (Stability of solutions to ordinary differential equations), 34C05. arXiv math.DS, math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#8229. MSC 34D20 (Stability of solutions to ordinary differential equations), 34C05. arXiv math.DS, math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A Chetaev function for an equilibrium at the origin is a C<sup>1</sup> function V with V(0) = 0 such that the origin lies in the closure of G = {x : V(x) &gt; 0} and the orbital derivative V′(x) &gt; 0 everywhere on G ∩ U for some neighborhood U of 0.
 
@@ -1358,7 +1358,7 @@
 
 **Remember:** Requiring Lyapunov stability alongside attraction excludes Vinograd excursions and gives a strict V.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#7377. MSC 34D20 (Stability of solutions to ordinary differential equations), 37C75. arXiv math.DS, math.CA. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples. Confidence: medium.* Rank \#2461. MSC 34D20 (Stability of solutions to ordinary differential equations), 37C75. arXiv math.DS, math.CA. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** An equilibrium is stable if every neighborhood contains a smaller neighborhood whose trajectories stay in the first for all future time. It attracts locally if every trajectory starting in some neighborhood converges to it. Asymptotic stability requires both properties.
 
@@ -1377,7 +1377,7 @@
 
 **Remember:** Integrating V(x) = ∫₀<sup>∞</sup> ‖e<sup>(tA)</sup>x‖² dt automatically gives V′ = −‖x‖² whenever Re spec(A) &lt; 0.
 
-*True by definition.* Rank \#9742. MSC 34D20 (Stability of solutions to ordinary differential equations). arXiv math.DS. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#9660. MSC 34D20 (Stability of solutions to ordinary differential equations). arXiv math.DS. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For x′ = Ax, the accumulated squared motion V(x) is the integral, from time zero to infinity, of the squared length of the solution starting at x. Along a solution, V counts only the part of the path still ahead.
 
@@ -1393,7 +1393,7 @@
 
 **Remember:** When ε = 0 keeps the ODE order intact, expanding x = x<sub>0</sub> + εx<sub>1</sub> + … turns nonlinear ODEs into linear chains.
 
-*True by definition.* Rank \#3719. MSC 34E10 (Perturbations, asymptotics of solutions to ordinary differential equations), 34E05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#3914. MSC 34E10 (Perturbations, asymptotics of solutions to ordinary differential equations), 34E05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** An ODE x′ = f(t, x, ε) is a regular perturbation problem if setting ε = 0 preserves the differential order and boundary data, allowing a straightforward power-series ansatz x(t, ε) = x<sub>0</sub>(t) + εx<sub>1</sub>(t) + ε<sup>2</sup> x<sub>2</sub>(t) + ….
 
@@ -1412,7 +1412,7 @@
 
 **Remember:** Equating two leading ODE terms while dropping smaller ones exposes every boundary layer and singular scale.
 
-*Makes the theorem clean to state or prove.* Rank \#4578. MSC 34E05 (Asymptotic expansions of solutions to ordinary differential equations), 34E15. arXiv math.CA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#7272. MSC 34E05 (Asymptotic expansions of solutions to ordinary differential equations), 34E15. arXiv math.CA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The method of dominant balance selects two or more terms of a differential equation assumed to be of comparable leading order in an asymptotic limit, solves the reduced equation, and verifies that all omitted terms are strictly smaller.
 
@@ -1431,7 +1431,7 @@
 
 **Remember:** Expanding the frequency ω = ω<sub>0</sub> + εω<sub>1</sub> + … in τ = ωt cancels resonant t sin τ terms at every order.
 
-*True by definition.* Rank \#4601. MSC 34E10 (Perturbations, asymptotics of solutions to ordinary differential equations), 34E13, 34C25. arXiv math.CA, math.DS. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#6017. MSC 34E10 (Perturbations, asymptotics of solutions to ordinary differential equations), 34E13, 34C25. arXiv math.CA, math.DS. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Poincaré–Lindstedt method introduces strained time τ = ω(ε)t with an expanded frequency ω(ε) = ω<sub>0</sub> + εω<sub>1</sub> + ε<sup>2</sup> ω<sub>2</sub> + … alongside x(τ, ε) = x<sub>0</sub>(τ) + εx<sub>1</sub>(τ) + … when perturbing a periodic oscillator.
 
@@ -1450,7 +1450,7 @@
 
 **Remember:** When ε multiplies the highest derivative, setting ε = 0 loses boundary data and forces multi-scale layers.
 
-*Rules out counterexamples.* Rank \#4625. MSC 34E15 (Singular perturbations for ordinary differential equations), 65L11, 35B25. arXiv math.CA, math.NA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#1594. MSC 34E15 (Singular perturbations for ordinary differential equations), 65L11, 35B25. arXiv math.CA, math.NA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A singularly perturbed ODE is a parameter-dependent differential equation whose solution cannot be uniformly approximated by a single regular asymptotic series ∑ δ<sub>n</sub>(ε)ψ<sub>n</sub>(x) as ε → 0, typically because ε multiplies the highest derivative.
 
@@ -1469,7 +1469,7 @@
 
 **Remember:** Liénard slow–fast coordinates turn large-μ van der Pol into slow cubic creep plus O(ε) fold jumps.
 
-*Makes the theorem clean to state or prove.* Rank \#7407. MSC 34E15 (Singular perturbations for ordinary differential equations), 34C15, 34C05. arXiv math.DS, math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#7925. MSC 34E15 (Singular perturbations for ordinary differential equations), 34C15, 34C05. arXiv math.DS, math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Rewriting the strongly nonlinear van der Pol ODE x″ − μ(1 − x<sup>2</sup>)x′ + x = 0 (μ ≫ 1) in Liénard slow–fast coordinates εx′ = y − (x<sup>3</sup>/3 − x), y′ = −x (with ε = μ<sup>−2</sup>) yields an S-shaped cubic critical manifold y = x<sup>3</sup>/3 − x with attracting outer branches and two fold points.
 
@@ -1488,7 +1488,7 @@
 
 **Remember:** Equating coefficients of a truncated Fourier ansatz turns nonlinear periodic ODEs into algebraic equations.
 
-*True by definition.* Rank \#11685. MSC 34E13 (Multiple scale methods for ordinary differential equations), 34C25, 70K40. arXiv math.CA, math.DS. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#4598. MSC 34E13 (Multiple scale methods for ordinary differential equations), 34C25, 70K40. arXiv math.CA, math.DS. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The harmonic balance method seeks a T-periodic solution of a nonlinear ODE by substituting a truncated Fourier series x<sub>N</sub>(t) = a<sub>0</sub> + ∑<sub>k=1</sub><sup>N</sup> (a<sub>k</sub> cos kωt + b<sub>k</sub> sin kωt) and equating the first N harmonic components.
 
@@ -1507,7 +1507,7 @@
 
 **Remember:** Decomposing microscopic kicks into viscous drag −γv plus white noise turns random mechanics into a linear SDE.
 
-*Makes the theorem clean to state or prove.* Rank \#2112. MSC 34F05 (Ordinary differential equations and systems with randomness), 60H10. arXiv math.PR, math-ph. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#1102. MSC 34F05 (Ordinary differential equations and systems with randomness), 60H10. arXiv math.PR, math-ph. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Langevin equation m v′ = −γv + √(2D) ξ(t) (and its nonlinear generalization in a potential −U′(x)) models a macroscopic coordinate driven by deterministic friction plus delta-correlated Gaussian white noise ξ(t).
 
@@ -1526,7 +1526,7 @@
 
 **Remember:** Cayley–Hamilton collapses all reachable exp(tA)B directions into the finite column space of \[B, AB, …, A<sup>n−1</sup>B\].
 
-*True by definition.* Rank \#546. MSC 34H05 (Control problems involving ordinary differential equations), 93B05. arXiv math.OC, math.DS. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1352. MSC 34H05 (Control problems involving ordinary differential equations), 93B05. arXiv math.OC, math.DS. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A linear control ODE x′ = Ax + Bu on ℝ<sup>n</sup> is controllable on \[0, T\] if any initial state x<sub>0</sub> can be steered to any target x<sub>1</sub> by some input u; its controllability matrix is 𝒞 = \[B, AB, …, A<sup>n−1</sup>B\].
 
@@ -1545,7 +1545,7 @@
 
 **Remember:** Full rank of \[λI − A, B\] at every unstable eigenvalue λ characterizes exact linear feedback stabilizability.
 
-*True by definition.* Rank \#2127. MSC 34H15 (Stabilization of solutions to ordinary differential equations), 93D15, 93B05. arXiv math.OC, cs.SY. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#3346. MSC 34H15 (Stabilization of solutions to ordinary differential equations), 93D15, 93B05. arXiv math.OC, cs.SY. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A linear ODE x′ = Ax + Bu satisfies the Popov–Belevitch–Hautus (PBH) stabilizability test if rank(\[λI − A, B\]) = n for all λ ∈ ℂ with Re λ ≥ 0 (equivalently, no unstable left eigenvector v<sup>T</sup> A = λv<sup>T</sup> satisfies v<sup>T</sup> B = 0).
 
@@ -1564,7 +1564,7 @@
 
 **Remember:** Changing to (x, x − x̂) coordinates makes the combined observer-feedback ODE block-triangular.
 
-*True by definition.* Rank \#3737. MSC 34H15 (Stabilization of solutions to ordinary differential equations), 93B07, 34H05. arXiv math.OC, cs.SY. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4754. MSC 34H15 (Stabilization of solutions to ordinary differential equations), 93B07, 34H05. arXiv math.OC, cs.SY. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For x′ = Ax + Bu with output y = Cx, an observer-based dynamic stabilizer pairs a Luenberger state observer x̂′ = Ax̂ + Bu + L(y − Cx̂) with estimated-state feedback u = −Kx̂.
 
@@ -1583,7 +1583,7 @@
 
 **Remember:** Inferring x(0) from output y = Cx is dual to steering x′ = Aᵀx + Cᵀu, turning observability into rank.
 
-*True by definition.* Rank \#4650. MSC 34H05 (Control problems involving ordinary differential equations), 93B07. arXiv math.OC, math.DS. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#5746. MSC 34H05 (Control problems involving ordinary differential equations), 93B07. arXiv math.OC, math.DS. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A linear system x′ = Ax with output y = Cx is observable on \[0, T\] if the output trajectory y(t) uniquely determines the initial state x(0). Its dual control system is z′ = Aᵀz + Cᵀv.
 
@@ -1602,7 +1602,7 @@
 
 **Remember:** Subtracting a simulated delayed plant moves e<sup>−τs</sup> out of the denominator, reducing delay control to ODE design.
 
-*True by definition.* Rank \#2813. MSC 34K35 (Control problems for functional-differential equations), 93C43. arXiv math.OC, eess.SY. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#3622. MSC 34K35 (Control problems for functional-differential equations), 93C43. arXiv math.OC, eess.SY. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a stable linear plant G(s) e<sup>−τs</sup> with feedback delay τ, the Smith predictor wraps an internal feedback loop C<sub>0</sub>(s) / (1 + C<sub>0</sub>(s) G(s)(1 − e<sup>−τs</sup>)) around a nominal delay-free controller C<sub>0</sub>(s).
 
@@ -1620,7 +1620,7 @@
 
 **Remember:** Solving x′(t) = f(x(t), x(t−τ)) interval by interval on \[kτ, (k+1)τ\] turns DDEs into ODEs and proves smoothing.
 
-*True by definition.* Rank \#4679. MSC 34K05 (General theory of functional-differential equations), 65Q20, 65L03. arXiv math.CA, math.DS. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#4040. MSC 34K05 (General theory of functional-differential equations), 65Q20, 65L03. arXiv math.CA, math.DS. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The method of steps solves a discrete-delay equation x′(t) = f(x(t), x(t − τ)) sequentially on \[0, τ\], \[τ, 2τ\], …, replacing the delayed argument x(t − τ) on each interval by the already computed solution from the previous interval.
 
@@ -1638,7 +1638,7 @@
 
 **Remember:** Crossing aτ &gt; 1/e removes all real roots of λ + a e<sup>−λτ</sup> = 0, forcing all solutions of x′ + ax(t−τ) = 0 to oscillate.
 
-*True by definition.* Rank \#4705. MSC 34K11 (Oscillation theory of functional-differential equations), 34K06. arXiv math.CA, math.DS. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#5338. MSC 34K11 (Oscillation theory of functional-differential equations), 34K06. arXiv math.CA, math.DS. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A solution x(t) of a scalar FDE is oscillatory if it has arbitrarily large zeros on \[t<sub>0</sub>, ∞); for x′(t) + a x(t − τ) = 0 (a, τ &gt; 0), the oscillation threshold is the critical dimensionless delay aτ = 1/e.
 
@@ -1656,7 +1656,7 @@
 
 **Remember:** Adding maturation lag τ to logistic crowding N′ = rN(1 − N(t−τ)/K) spawns population cycles past rτ = π/2.
 
-*True by definition.* Rank \#4728. MSC 34K60 (Qualitative investigation and simulation of models involving functional-differential equations), 34K18, 92D25. arXiv q-bio.PE, math.DS. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#983. MSC 34K60 (Qualitative investigation and simulation of models involving functional-differential equations), 34K18, 92D25. arXiv q-bio.PE, math.DS. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Hutchinson–Wright delayed logistic equation N′(t) = r N(t)(1 − N(t − τ)/K) modifies the classical logistic growth law by evaluating resource crowding at an earlier generation time t − τ.
 
@@ -1675,7 +1675,7 @@
 
 **Remember:** Monotonicity of ∫ e<sup>−ra</sup> l(a)m(a) da = 1 pins down one dominant real growth rate r with sgn(r) = sgn(R<sub>0</sub> − 1).
 
-*True by definition.* Rank \#5642. MSC 34K60 (Qualitative investigation and simulation of models involving functional-differential equations), 34K06, 92D25. arXiv q-bio.PE, math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#5337. MSC 34K60 (Qualitative investigation and simulation of models involving functional-differential equations), 34K06, 92D25. arXiv q-bio.PE, math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** In age-structured population renewal B(t) = ∫<sub>0</sub><sup>∞</sup> B(t − a) l(a) m(a) da (with survival l(a) and fertility m(a) ≥ 0), substituting B(t) = e<sup>rt</sup> yields the Euler–Lotka characteristic equation ∫<sub>0</sub><sup>∞</sup> e<sup>−ra</sup> l(a) m(a) da = 1.
 
@@ -1693,7 +1693,7 @@
 
 **Remember:** Lifting the state of a delay-τ ODE to the segment x<sub>t</sub>(s) = x(t + s) on \[−τ, 0\] restores unique evolution.
 
-*Makes the theorem clean to state or prove.* Rank \#7434. MSC 34K05 (General theory of functional-differential equations), 45J05, 93C23. arXiv math.DS, math.CA. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#7369. MSC 34K05 (General theory of functional-differential equations), 45J05, 93C23. arXiv math.DS, math.CA. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For a delay τ &gt; 0, the state at time t is the whole history segment s ↦ x(t + s) on \[−τ,0\], because x′(t) needs the delayed value x(t − τ).
 
@@ -1709,7 +1709,7 @@
 
 **Remember:** Locating highest derivatives at present (retarded), past (neutral), or future (advanced) fixes well-posedness.
 
-*Rules out counterexamples.* Rank \#7464. MSC 34K05 (General theory of functional-differential equations), 34K40. arXiv math.CA, math.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#5981. MSC 34K05 (General theory of functional-differential equations), 34K40. arXiv math.CA, math.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A functional-differential equation is retarded if x′(t) depends only on past values x(s) (s ≤ t), neutral if it also depends on past derivatives x′(s) (s &lt; t), and advanced if it depends on future values x(s) (s &gt; t).
 
@@ -1727,7 +1727,7 @@
 
 **Remember:** Replacing an Erlang delay integral with p transit variables turns a distributed DDE into an exact finite ODE chain.
 
-*Makes the theorem clean to state or prove.* Rank \#8377. MSC 34K05 (General theory of functional-differential equations), 34K60. arXiv math.DS, q-bio.PE. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#9845. MSC 34K05 (General theory of functional-differential equations), 34K60. arXiv math.DS, q-bio.PE. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For a distributed delay with Erlang/gamma kernel g<sub>p</sub>(s) = (a<sup>p</sup> / (p−1)!) s<sup>p−1</sup> e<sup>−as</sup>, the linear chain trick introduces auxiliary state variables y<sub>k</sub>(t) = ∫<sub>0</sub><sup>∞</sup> g<sub>k</sub>(s) x(t − s) ds for k = 1, …, p.
 
@@ -1745,7 +1745,7 @@
 
 **Remember:** Inverting w e<sup>w</sup> = z gives every root of λ = a e<sup>−λτ</sup> as W<sub>k</sub>(aτ)/τ, with principal branch W<sub>0</sub> always rightmost.
 
-*True by definition.* Rank \#8400. MSC 34K06 (Linear functional-differential equations), 34K20. arXiv math.CA, math.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#2553. MSC 34K06 (Linear functional-differential equations), 34K20. arXiv math.CA, math.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The multivalued Lambert W function has branches W<sub>k</sub>(z) (k ∈ ℤ) solving W<sub>k</sub>(z) e<sup>W<sub>k</sub>(z)</sup> = z; for x′(t) = a x(t) + b x(t − τ), substituting w = (λ − a)τ yields every characteristic root explicitly as λ<sub>k</sub> = a + (1/τ) W<sub>k</sub>(bτ e<sup>−aτ</sup>).
 
@@ -1763,7 +1763,7 @@
 
 **Remember:** Diagonal \[m/m\] Padé approximants of e<sup>−τs</sup> preserve unit gain \|R(iω)\| = 1 and turn linear DDEs into finite ODEs.
 
-*Makes the theorem clean to state or prove.* Rank \#11703. MSC 34K07 (Theoretical approximation of solutions to functional-differential equations), 34K35, 41A21. arXiv math.NA, math.OC. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#7244. MSC 34K07 (Theoretical approximation of solutions to functional-differential equations), 34K35, 41A21. arXiv math.NA, math.OC. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The \[m/n\] Padé approximant to the delay transfer operator e<sup>−τs</sup> is the unique degree-(m, n) rational function P<sub>m</sub>(τs)/Q<sub>n</sub>(τs) matching the Taylor series of e<sup>−τs</sup> through order m + n at s = 0.
 
@@ -1781,7 +1781,7 @@
 
 **Remember:** Identifying autonomous DDE equilibria with constant histories φ ≡ x\* collapses fixed points to ODE algebra f(x\*)=0.
 
-*True by definition.* Rank \#12105. MSC 34K21 (Stationary solutions of functional-differential equations), 34K05. arXiv math.DS, math.CA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#11067. MSC 34K21 (Stationary solutions of functional-differential equations), 34K05. arXiv math.DS, math.CA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A stationary solution (equilibrium) of an autonomous FDE x′(t) = f(x<sub>t</sub>) is a constant function x(t) ≡ x\* ∈ ℝⁿ, corresponding to the constant history φ(s) ≡ x\* on \[−τ, 0\] satisfying f(x\*) = 0.
 
@@ -1799,7 +1799,7 @@
 
 **Remember:** Factoring −d²/dx² + x² as a†a + 1 with \[a, a†\] = 2 generates every Hermite eigenvalue 2n + 1 algebraically.
 
-*True by definition.* Rank \#2143. MSC 34L40 (Particular ordinary differential operators (Dirac, one-dimensional Schrödinger, etc.)), 81Q05. arXiv math.SP, math-ph. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2158. MSC 34L40 (Particular ordinary differential operators (Dirac, one-dimensional Schrödinger, etc.)), 81Q05. arXiv math.SP, math-ph. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For the 1D harmonic oscillator H = −d²/dx² + x², the annihilation and creation operators are a = d/dx + x and a† = −d/dx + x, satisfying H = a† a + 1 and the canonical commutator \[a, a†\] = 2.
 
@@ -1817,7 +1817,7 @@
 
 **Remember:** Setting ξ = ∫ √(w/p) dx and v = (pw)<sup>1/4</sup>u turns any Sturm–Liouville ODE into −v″ + qv = λv for Weyl asymptotics.
 
-*Makes the theorem clean to state or prove.* Rank \#3760. MSC 34L20 (Asymptotic distribution of eigenvalues, asymptotic theory of eigenfunctions for ordinary differential operators), 34B24. arXiv math.SP, math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#1906. MSC 34L20 (Asymptotic distribution of eigenvalues, asymptotic theory of eigenfunctions for ordinary differential operators), 34B24. arXiv math.SP, math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a regular Sturm–Liouville equation −(p u′)′ + r u = λ w u with smooth p, w &gt; 0, the Liouville transformation sets ξ(x) = ∫<sub>a</sub><sup>x</sup> √(w(t)/p(t)) dt and v(ξ) = (p(x)w(x))<sup>1/4</sup> u(x).
 
@@ -1835,7 +1835,7 @@
 
 **Remember:** Differentiating global Chebyshev interpolants at clustered nodes yields exponential convergence for ODE spectra.
 
-*Makes the theorem clean to state or prove.* Rank \#11089. MSC 34L16 (Numerical approximation of eigenvalues and of other parts of the spectrum of ordinary differential operators), 65L15. arXiv math.NA, math.SP. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#5182. MSC 34L16 (Numerical approximation of eigenvalues and of other parts of the spectrum of ordinary differential operators), 65L15. arXiv math.NA, math.SP. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A spectral collocation method represents eigenfunctions as degree-N global polynomials (such as Chebyshev expansions) and enforces L u<sub>N</sub> = λ u<sub>N</sub> at Chebyshev–Lobatto nodes x<sub>j</sub> = cos(jπ/N), turning L into a dense N × N differentiation matrix.
 
@@ -1853,7 +1853,7 @@
 
 **Remember:** Any unit trial vector u traps an eigenvalue of self-adjoint L within ‖(L − R(u))u‖ of its Rayleigh quotient R(u).
 
-*True by definition.* Rank \#11714. MSC 34L15 (Eigenvalues, estimation of eigenvalues, upper and lower bounds of ordinary differential operators), 47A75. arXiv math.SP, math.NA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#2354. MSC 34L15 (Eigenvalues, estimation of eigenvalues, upper and lower bounds of ordinary differential operators), 47A75. arXiv math.SP, math.NA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a self-adjoint differential operator L and unit vector u ∈ D(L), the Rayleigh quotient is μ = ⟨Lu, u⟩ and the residual norm is r = ‖(L − μ)u‖, measuring how closely u satisfies the eigenvalue equation.
 
@@ -1871,7 +1871,7 @@
 
 **Remember:** Separating fixed coefficient poles from movable initial-data singularities splits linear from nonlinear ODEs.
 
-*Makes the theorem clean to state or prove.* Rank \#6575. MSC 34M04 (Nonlinear ordinary differential equations and systems in the complex domain), 34M55. arXiv math.CA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#7541. MSC 34M04 (Nonlinear ordinary differential equations and systems in the complex domain), 34M55. arXiv math.CA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A singularity of a complex ODE solution is fixed if its location is determined solely by the singularities of the equation's coefficients, and movable if its position varies continuously with the initial condition.
 
@@ -1889,7 +1889,7 @@
 
 **Remember:** Growth order ρ = limsup (log log M(r))/log r lets polynomial ODE degrees dictate every possible solution order.
 
-*True by definition.* Rank \#10482. MSC 34M10 (Oscillation, growth of solutions to ordinary differential equations in the complex domain), 34M05. arXiv math.CA, math.CV. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#363. MSC 34M10 (Oscillation, growth of solutions to ordinary differential equations in the complex domain), 34M05. arXiv math.CA, math.CV. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The growth order of an entire function f with maximum modulus M(r) = max<sub>\|z\|=r</sub> \|f(z)\| is ρ(f) = limsup<sub>r→∞</sub> (log log M(r)) / log r, and its type for finite positive order is τ(f) = limsup<sub>r→∞</sub> (log M(r)) / r<sup>ρ</sup>.
 
@@ -1907,7 +1907,7 @@
 
 **Remember:** Linearizing f(σ(t)) − f(s) around σ(t) − s gives f′ on ℝ and Δf on ℤ with one product rule.
 
-*True by definition.* Rank \#7497. MSC 34N05 (Dynamic equations on time scales or measure chains), 26A24. arXiv math.CA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#7116. MSC 34N05 (Dynamic equations on time scales or measure chains), 26A24. arXiv math.CA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A function f : 𝕋 → ℝ has Hilger delta derivative f<sup>Δ</sup>(t) if for every ε &gt; 0 there is a neighborhood U of t in 𝕋 such that \|f(σ(t)) − f(s) − f<sup>Δ</sup>(t)(σ(t) − s)\| ≤ ε\|σ(t) − s\| for all s ∈ U.
 
@@ -1925,7 +1925,7 @@
 
 **Remember:** Requiring 1 + μ(t)p(t) &gt; 0 keeps e<sub>p</sub>(t, t<sub>0</sub>) strictly positive, so Grönwall's bound works on every time scale.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#12339. MSC 34N05 (Dynamic equations on time scales or measure chains), 34A40, 26D10. arXiv math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples. Confidence: medium.* Rank \#10932. MSC 34N05 (Dynamic equations on time scales or measure chains), 34A40, 26D10. arXiv math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A function p : 𝕋 → ℝ is positively regressive (p ∈ R<sup>+</sup>) if 1 + μ(t)p(t) &gt; 0 for every t ∈ 𝕋<sup>κ</sup>, ensuring that its time-scale exponential e<sub>p</sub>(t, t<sub>0</sub>) remains strictly positive everywhere.
 
@@ -1943,7 +1943,7 @@
 
 **Remember:** Continuity at right-dense points plus finite left limits guarantees every rd-continuous f has an integral.
 
-*Rules out counterexamples.* Rank \#12756. MSC 34N05 (Dynamic equations on time scales or measure chains), 26A42. arXiv math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#10844. MSC 34N05 (Dynamic equations on time scales or measure chains), 26A42. arXiv math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A function f : 𝕋 → ℝ is rd-continuous if it is continuous at every right-dense point of 𝕋 and has a finite left-sided limit at every left-dense point.
 
@@ -1961,7 +1961,7 @@
 
 **Remember:** Rewriting an ODE as L′ = \[P, L\] evolves L by similarity U L(0) U<sup>-1</sup>, making all eigenvalues exact invariants.
 
-*True by definition.* Rank \#1038. MSC 34A34 (Nonlinear ordinary differential equations and systems), 37J35. arXiv math.DS, nlin.SI. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#707. MSC 34A34 (Nonlinear ordinary differential equations and systems), 37J35. arXiv math.DS, nlin.SI. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Lax pair for a nonlinear differential system consists of two time-dependent matrices or operators L(t) and P(t) whose compatibility condition is the commutator equation dL/dt = \[P, L\] = PL − LP.
 
@@ -1979,7 +1979,7 @@
 
 **Remember:** Factoring Φ(t) = P(t)exp(tB) with T-periodic P(t) turns any T-periodic linear ODE into constant B.
 
-*True by definition.* Rank \#1356. MSC 34A30 (Linear ordinary differential equations and systems), 34C25. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1663. MSC 34A30 (Linear ordinary differential equations and systems), 34C25. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For x′ = A(t)x with continuous T-periodic A, let Φ(t) carry initial values at time zero to their values at time t. A Floquet normal form is a factorization Φ(t) = P(t)exp(tB), with B a constant complex matrix and P(t) invertible and T-periodic.
 
@@ -1997,7 +1997,7 @@
 
 **Remember:** Requiring only absolute continuity and y′ = f(t, y) a.e. lets measurable-in-t ODEs have solutions.
 
-*Makes the theorem clean to state or prove.* Rank \#9138. MSC 34A36 (Discontinuous ordinary differential equations), 34A12. arXiv math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#12223. MSC 34A36 (Discontinuous ordinary differential equations), 34A12. arXiv math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A Carathéodory solution, or solution in the extended sense, of y′ = f(t, y) is an absolutely continuous y that satisfies the equation almost everywhere. Absolutely continuous means that y is the Lebesgue integral of its own derivative. So y(t) is y(t₀) plus the integral of f(s, y(s)) from t₀ to t, which allows f to jump in t.
 
@@ -2013,7 +2013,7 @@
 
 **Remember:** When A(s)A(t) = A(t)A(s) for all s, t, matrix exponentials differentiate cleanly so x(t) = exp(∫<sub>0</sub><sup>t</sup> A(s) ds) x<sub>0</sub>.
 
-*Rules out counterexamples.* Rank \#9164. MSC 34A30 (Linear ordinary differential equations and systems). arXiv math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#11531. MSC 34A30 (Linear ordinary differential equations and systems). arXiv math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The coefficient matrices of x′ = A(t)x commute pairwise if A(s)A(t) = A(t)A(s) for all s and t.
 
@@ -2031,7 +2031,7 @@
 
 **Remember:** Iterating X(t) = I + ∫₀ᵗ A(s)X(s) ds builds a time-ordered series that converges uniformly for all A(t).
 
-*True by definition.* Rank \#11250. MSC 34A30 (Linear ordinary differential equations and systems), 34A25, 45F05. arXiv math.CA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#11246. MSC 34A30 (Linear ordinary differential equations and systems), 34A25, 45F05. arXiv math.CA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Peano–Baker series for x′ = A(t)x starts with the identity matrix. Each next term is the integral from zero to t of A(s) times the previous term at s. Its partial sums are the Picard iterates of X(t) = I + ∫₀ᵗ A(s)X(s) ds, with the factors kept in time order.
 
@@ -2051,7 +2051,7 @@
 
 **Remember:** A closed set K is viable for x′ ∈ F(x) iff F(x) meets the Bouligand tangent cone of K at every boundary point.
 
-*Rules out counterexamples.* Rank \#11261. MSC 34A60 (Ordinary differential inclusions), 34A36, 34G25. arXiv math.OC, math.CA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#11822. MSC 34A60 (Ordinary differential inclusions), 34A36, 34G25. arXiv math.OC, math.CA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A closed constraint set K is viable for a differential inclusion x′ ∈ F(x) if from every initial state in K there exists at least one solution remaining in K for all forward time, tested by F(x) ∩ T<sub>K</sub>(x) ≠ ∅ with the contingent tangent cone T<sub>K</sub>(x).
 
@@ -2069,7 +2069,7 @@
 
 **Remember:** Promoting all state monomials x<sup>α</sup> to coordinates embeds a polynomial ODE into an infinite linear system.
 
-*Makes the theorem clean to state or prove.* Rank \#11816. MSC 34A45 (Theoretical approximation of solutions to ordinary differential equations), 34A34. arXiv math.DS, math.NA. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#9497. MSC 34A45 (Theoretical approximation of solutions to ordinary differential equations), 34A34. arXiv math.DS, math.NA. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Carleman linearization replaces a finite-dimensional polynomial ODE x′ = P(x) by an infinite linear system y′ = A y for the stacked vector y of all monomials x<sup>α</sup> in the state variables.
 
@@ -2087,7 +2087,7 @@
 
 **Remember:** If ‖f(t,x) − f(t,y)‖ ≤ μ(‖x − y‖) with ∫₀<sup>ε</sup> 1/μ = ∞, separating from zero takes infinite time.
 
-*Rules out counterexamples.* Rank \#12430. MSC 34A12 (Initial value problems, existence, uniqueness, continuous dependence and continuation of solutions to ordinary differential equations). arXiv math.DS. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#7655. MSC 34A12 (Initial value problems, existence, uniqueness, continuous dependence and continuation of solutions to ordinary differential equations). arXiv math.DS. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** An Osgood modulus μ is a continuous nondecreasing function on \[0,∞) that is zero only at zero. Its reciprocal 1/μ must have infinite integral over (0,ε) for every ε &gt; 0. A field f has the Osgood bound μ if ‖f(t,x) − f(t,y)‖ ≤ μ(‖x − y‖) for all times t and states x, y.
 
@@ -2105,7 +2105,7 @@
 
 **Remember:** Gauge-dependent Kurzweil–Henstock integrals unify ODEs with jumps, measures, and wild oscillatory forcing.
 
-*Makes the theorem clean to state or prove.* Rank \#12441. MSC 34A06 (Generalized ordinary differential equations (measure-differential equations, set-valued differential equations, etc.)), 34A12. arXiv math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#8353. MSC 34A06 (Generalized ordinary differential equations (measure-differential equations, set-valued differential equations, etc.)), 34A12. arXiv math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A generalized ODE dx/dτ = DF(x, t) defines a solution x on \[a, b\] by x(s<sub>2</sub>) − x(s<sub>1</sub>) = ∫<sub>s<sub>1</sub></sub><sup>s<sub>2</sub></sup> DF(x(τ), t) using the Henstock–Kurzweil gauge integral, where partition mesh sizes vary pointwise via a gauge function δ(t) &gt; 0.
 
@@ -2123,7 +2123,7 @@
 
 **Remember:** Pairing a discrete state graph with per-mode ODEs, guards, and resets makes hybrid safety and Zeno limits crisp.
 
-*Makes the theorem clean to state or prove.* Rank \#12452. MSC 34A38 (Hybrid systems of ordinary differential equations), 34A37. arXiv math.DS, cs.SY. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#12966. MSC 34A38 (Hybrid systems of ordinary differential equations), 34A37. arXiv math.DS, cs.SY. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A hybrid automaton augments a finite-state machine with continuous variables evolving by a mode-dependent ODE x′ = f<sub>q</sub>(x) inside an invariant domain, together with transition guards and reset maps when discrete modes switch.
 
@@ -2141,7 +2141,7 @@
 
 **Remember:** Wedge products x₁ ∧ … ∧ x<sub>k</sub> evolve linearly under the kth additive compound of A, tracking k-volumes.
 
-*True by definition.* Rank \#12654. MSC 34A30 (Linear ordinary differential equations and systems), 15A75. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#9787. MSC 34A30 (Linear ordinary differential equations and systems), 15A75. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The exterior product x₁ ∧ … ∧ x<sub>k</sub> of k vectors records the oriented parallelepiped they span, and its norm is that k-dimensional volume. The kth additive compound of A acts on it by the product rule: apply A to each factor in turn and add the results.
 
@@ -2159,7 +2159,7 @@
 
 **Remember:** Interpreting a fuzzy ODE via its α-level cuts reduces fuzzy evolution to compact convex differential inclusions.
 
-*Makes the theorem clean to state or prove.* Rank \#13348. MSC 34A07 (Fuzzy ordinary differential equations), 34A60. arXiv math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#13326. MSC 34A07 (Fuzzy ordinary differential equations), 34A60. arXiv math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A fuzzy differential equation dx(t)/dt = F(t, x(t), α) for α ∈ \[0, 1\] interprets a fuzzy-valued trajectory via its family of nested compact convex α-level sets, evolving as a parameterized family of differential inclusions.
 
@@ -2177,7 +2177,7 @@
 
 **Remember:** Shifting f to f − f(a) inside the fractional derivative restores composition for continuous Caputo orders.
 
-*Rules out counterexamples.* Rank \#13403. MSC 34A08 (Fractional ordinary differential equations), 26A33. arXiv math.CA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Rules out counterexamples.* Rank \#10941. MSC 34A08 (Fractional ordinary differential equations), 26A33. arXiv math.CA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For order α in (0,1), the Caputo derivative of f on \[a,b\] is the Riemann–Liouville derivative of f − f(a). That is, integrate f − f(a) against (t − s)⁻ᵅ/Γ(1 − α) from a to t, then differentiate in t. The function is continuously Caputo differentiable if this derivative extends continuously to a.
 
@@ -2195,7 +2195,7 @@
 
 **Remember:** Homotopy invariance of Leray–Schauder degree for I − C turns boundary a priori bounds into BVP existence.
 
-*Makes the theorem clean to state or prove.* Rank \#2339. MSC 34B15 (Nonlinear boundary value problems for ordinary differential equations), 47H11. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#2699. MSC 34B15 (Nonlinear boundary value problems for ordinary differential equations), 47H11. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Leray–Schauder degree assigns an integer deg(I − C, Ω, 0) to compact perturbations of the identity on a bounded open Banach-space domain Ω whenever 0 ∉ (I − C)(∂Ω), extending Brouwer degree to infinite dimensions.
 
@@ -2213,7 +2213,7 @@
 
 **Remember:** Boundary values of Weyl's m-function yield a spectral measure ρ(λ) extending eigen-expansions to singular ends.
 
-*Makes the theorem clean to state or prove.* Rank \#2361. MSC 34B20 (Weyl theory and its generalizations for ordinary differential equations), 34L05. arXiv math.SP, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#3691. MSC 34B20 (Weyl theory and its generalizations for ordinary differential equations), 34L05. arXiv math.SP, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a singular Sturm–Liouville operator on a half-line or singular interval, the Titchmarsh–Kodaira formula extracts a nondecreasing spectral measure ρ(λ) from the imaginary part of the Weyl–Titchmarsh m-function m(λ + iε) as ε → 0+.
 
@@ -2231,7 +2231,7 @@
 
 **Remember:** Möbius maps send any three regular singular points to {0, 1, ∞}, turning every such ODE into hypergeometric.
 
-*Makes the theorem clean to state or prove.* Rank \#2385. MSC 34B30 (Special ordinary differential equations (Mathieu, Hill, Bessel, etc.)), 33C05. arXiv math.CA, math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#4478. MSC 34B30 (Special ordinary differential equations (Mathieu, Hill, Bessel, etc.)), 33C05. arXiv math.CA, math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Riemann's differential equation (Papperitz equation) is the general second-order linear ODE on the Riemann sphere with three regular singular points and local exponents obeying Fuchs's relation α + α′ + β + β′ + γ + γ′ = 1.
 
@@ -2249,7 +2249,7 @@
 
 **Remember:** Extending Perron–Frobenius to Banach cones, a strongly positive compact Green map has a positive eigenfunction.
 
-*Makes the theorem clean to state or prove.* Rank \#2997. MSC 34B18 (Positive solutions to nonlinear boundary value problems for ordinary differential equations), 47B65. arXiv math.FA, math.SP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#5418. MSC 34B18 (Positive solutions to nonlinear boundary value problems for ordinary differential equations), 47B65. arXiv math.FA, math.SP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A linear operator T on a Banach space with a solid positive cone K is strongly positive if T(K \\ {0}) lies in the interior of K; the Krein–Rutman theorem extends Perron–Frobenius theory to such compact operators.
 
@@ -2267,7 +2267,7 @@
 
 **Remember:** An end is limit-point if only one L² solution solves τu = λu (Im λ ≠ 0), so L² alone fixes self-adjointness.
 
-*Makes the theorem clean to state or prove.* Rank \#3988. MSC 34B20 (Weyl theory and its generalizations for ordinary differential equations), 34B24, 47E05. arXiv math.CA, math.SP. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#4342. MSC 34B20 (Weyl theory and its generalizations for ordinary differential equations), 34B24, 47E05. arXiv math.CA, math.SP. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Consider τu = (−(pu′)′ + qu)/r with real coefficients, p and r positive almost everywhere, and 1/p, q, r locally integrable. An endpoint is limit circle if, for nonreal λ, every solution of τu = λu is square integrable near it with weight r. It is limit point if only one independent solution is, so square integrability already acts as the boundary condition there (our own).
 
@@ -2287,7 +2287,7 @@
 
 **Remember:** Solving (p G′)′ + qG = δ<sub>s</sub> with continuous G fixes the slope jump G′(s+) − G′(s−) = 1/p(s) by integration.
 
-*True by definition.* Rank \#4941. MSC 34B27 (Green's functions for ordinary differential equations). arXiv math.SP. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#7967. MSC 34B27 (Green's functions for ordinary differential equations). arXiv math.SP. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Let Ly = (py′)′ + qy on a finite closed interval, with p smooth and positive and q continuous. Assume that only y = 0 solves Ly = 0 with zero endpoint values. The Green function G solves LG = δₛ with zero endpoint values, where δₛ is the unit point mass at an interior point s.
 
@@ -2303,7 +2303,7 @@
 
 **Remember:** Tracking \|Δ(λ)\| ≤ 2 for the Floquet discriminant splits Hill's periodic ODE into stability bands and gaps.
 
-*Makes the theorem clean to state or prove.* Rank \#5834. MSC 34B30 (Special ordinary differential equations (Mathieu, Hill, Bessel, etc.)), 34C25. arXiv math.SP, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#7901. MSC 34B30 (Special ordinary differential equations (Mathieu, Hill, Bessel, etc.)), 34C25. arXiv math.SP, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Hill's equation is the second-order linear ODE y″ + f(t)y = 0 with a real π-periodic coefficient f(t), analyzed through the trace Δ(λ) of its one-period monodromy matrix.
 
@@ -2321,7 +2321,7 @@
 
 **Remember:** Continuity and zero net outgoing slope at each vertex extend self-adjoint Sturm–Liouville theory to graphs.
 
-*True by definition.* Rank \#7700. MSC 34B45 (Boundary value problems on graphs and networks for ordinary differential equations), 34L05, 35R02. arXiv math.SP, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7962. MSC 34B45 (Boundary value problems on graphs and networks for ordinary differential equations), 34L05, 35R02. arXiv math.SP, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A quantum graph equips each edge of a graph with a length and a 1D differential operator −d<sup>2</sup>/dx<sup>2</sup> + q(x), coupled by Kirchhoff–Neumann vertex conditions requiring continuity of u and ∑ ∂u/∂x = 0 across incident edges.
 
@@ -2339,7 +2339,7 @@
 
 **Remember:** Similarity variable η = y/√(νx/U) turns boundary-layer flow into 2f‴ + ff″ = 0 on \[0, ∞), solved by scaling.
 
-*Makes the theorem clean to state or prove.* Rank \#8596. MSC 34B40 (Boundary value problems on infinite intervals for ordinary differential equations), 76D10. arXiv math.CA, physics.flu-dyn. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#5844. MSC 34B40 (Boundary value problems on infinite intervals for ordinary differential equations), 76D10. arXiv math.CA, physics.flu-dyn. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Blasius boundary-layer BVP is the third-order nonlinear ODE 2f‴ + f f″ = 0 on \[0, ∞) with f(0) = f′(0) = 0 and asymptotic condition f′(∞) = 1, obtained by similarity reduction of steady laminar flow over a flat plate.
 
@@ -2357,7 +2357,7 @@
 
 **Remember:** Periodic and antiperiodic curves a<sub>n</sub>(q), b<sub>n</sub>(q) carve the (a, q)-plane of Mathieu's ODE into resonance tongues.
 
-*Makes the theorem clean to state or prove.* Rank \#9189. MSC 34B30 (Special ordinary differential equations (Mathieu, Hill, Bessel, etc.)), 33E10, 70K28. arXiv math.CA, math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#8097. MSC 34B30 (Special ordinary differential equations (Mathieu, Hill, Bessel, etc.)), 33E10, 70K28. arXiv math.CA, math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Mathieu's differential equation y″ + (a − 2q cos(2x))y = 0 is the canonical single-harmonic Hill equation, whose even and odd π- or 2π-periodic solutions occur along characteristic curves a = a<sub>n</sub>(q) and a = b<sub>n</sub>(q).
 
@@ -2375,7 +2375,7 @@
 
 **Remember:** Dimensionless scaling turns polytropic stars into ξ<sup>-2</sup>(ξ²θ′)′ + θ<sup>n</sup> = 0, solved via Emden homology symmetry.
 
-*Makes the theorem clean to state or prove.* Rank \#9923. MSC 34B16 (Singular nonlinear boundary value problems for ordinary differential equations), 34B40, 85A15. arXiv math.CA, astro-ph.SR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#5205. MSC 34B16 (Singular nonlinear boundary value problems for ordinary differential equations), 34B40, 85A15. arXiv math.CA, astro-ph.SR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Lane–Emden equation ξ<sup>-2</sup> d/dξ (ξ<sup>2</sup> dθ/dξ) + θ<sup>n</sup> = 0 with singular center conditions θ(0) = 1, θ′(0) = 0 is the dimensionless spherical Poisson BVP for a polytropic self-gravitating fluid of index n.
 
@@ -2393,7 +2393,7 @@
 
 **Remember:** Doubling state space via y = λx turns the quadratic pencil (λ²M + λC + K)x = 0 into a linear eigenproblem.
 
-*True by definition.* Rank \#10665. MSC 34B07 (Linear boundary value problems for ordinary differential equations with nonlinear dependence on the spectral parameter), 15A18. arXiv math.SP, math.NA. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#10690. MSC 34B07 (Linear boundary value problems for ordinary differential equations with nonlinear dependence on the spectral parameter), 15A18. arXiv math.SP, math.NA. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A quadratic eigenvalue problem seeks λ and nonzero x with (λ<sup>2</sup> M + λ C + K)x = 0, arising from damped second-order ODE systems Mx″ + Cx′ + Kx = 0 and linearized by introducing y = λx.
 
@@ -2411,7 +2411,7 @@
 
 **Remember:** Additivity of the fixed-point index across cone shells locates multiple positive BVP solutions by compression.
 
-*Makes the theorem clean to state or prove.* Rank \#10685. MSC 34B18 (Positive solutions to nonlinear boundary value problems for ordinary differential equations), 47H10. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#8476. MSC 34B18 (Positive solutions to nonlinear boundary value problems for ordinary differential equations), 47H10. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a compact map T on a closed convex cone K in a Banach space, the fixed-point index i(T, U, K) counts fixed points in a relative open subset U ⊂ K with algebraic multiplicity, obeying homotopy invariance and excision.
 
@@ -2429,7 +2429,7 @@
 
 **Remember:** Scale symmetry of y″ = x<sup>-1/2</sup> y<sup>3/2</sup> isolates the unique decaying neutral-atom separatrix on \[0, ∞).
 
-*Makes the theorem clean to state or prove.* Rank \#10712. MSC 34B16 (Singular nonlinear boundary value problems for ordinary differential equations), 34B40. arXiv math.CA, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#10009. MSC 34B16 (Singular nonlinear boundary value problems for ordinary differential equations), 34B40. arXiv math.CA, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Thomas–Fermi ODE y″ = x<sup>-1/2</sup> y<sup>3/2</sup> on (0, ∞) with y(0) = 1 and y(∞) = 0 is a singular nonlinear half-line boundary value problem governing semiclassical atomic electron density.
 
@@ -2447,7 +2447,7 @@
 
 **Remember:** Encoding λ-dependent ODEs in a holomorphic pencil M(λ)x = 0 locates nonlinear eigenvalues where M(λ) is singular.
 
-*Makes the theorem clean to state or prove.* Rank \#11281. MSC 34B07 (Linear boundary value problems for ordinary differential equations with nonlinear dependence on the spectral parameter), 47A56. arXiv math.SP, math.CA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#10750. MSC 34B07 (Linear boundary value problems for ordinary differential equations with nonlinear dependence on the spectral parameter), 47A56. arXiv math.SP, math.CA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A nonlinear eigenproblem seeks scalars λ and nonzero vectors x solving M(λ)x = 0, where the operator or characteristic matrix M(λ) depends nonlinearly on the spectral parameter λ, as in BVPs with λ-dependent boundary conditions.
 
@@ -2465,7 +2465,7 @@
 
 **Remember:** Writing boundary conditions as Riemann–Stieltjes integrals ∫<sub>a</sub><sup>b</sup> y dα = 0 unifies multipoint and nonlocal BVPs.
 
-*Makes the theorem clean to state or prove.* Rank \#11833. MSC 34B10 (Nonlocal and multipoint boundary value problems for ordinary differential equations), 34B05, 34K10. arXiv math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#8076. MSC 34B10 (Nonlocal and multipoint boundary value problems for ordinary differential equations), 34B05, 34K10. arXiv math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A nonlocal linear boundary condition is expressed as a Riemann–Stieltjes integral ∫<sub>a</sub><sup>b</sup> y(x) dα(x) = 0 with α of bounded variation, specializing to multipoint conditions when α is a step function and integral conditions when α is smooth.
 
@@ -2483,7 +2483,7 @@
 
 **Remember:** Splitting \[a, b\] at impulse or mesh nodes turns impulsive and stiff BVPs into coupled IVPs with jump matching.
 
-*Makes the theorem clean to state or prove.* Rank \#11852. MSC 34B37 (Boundary value problems with impulses for ordinary differential equations), 34B10. arXiv math.NA, math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#12404. MSC 34B37 (Boundary value problems with impulses for ordinary differential equations), 34B10. arXiv math.NA, math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Multiple shooting divides \[a, b\] into subintervals \[t<sub>k</sub>, t<sub>k+1</sub>\], integrates an initial-value problem on each piece from unknown node states s<sub>k</sub>, and enforces continuity or impulsive jump matching y(t<sub>k</sub><sup>+</sup>) − y(t<sub>k</sub><sup>−</sup>) = I<sub>k</sub>(y(t<sub>k</sub><sup>−</sup>)) together with the boundary conditions.
 
@@ -2501,7 +2501,7 @@
 
 **Remember:** Log-density variables cast isothermal stars and thermal ignition into one singular exponential BVP with a spiral.
 
-*Makes the theorem clean to state or prove.* Rank \#12201. MSC 34B16 (Singular nonlinear boundary value problems for ordinary differential equations), 34B15. arXiv math.CA, math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#10703. MSC 34B16 (Singular nonlinear boundary value problems for ordinary differential equations), 34B15. arXiv math.CA, math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Emden–Chandrasekhar equation ξ<sup>-2</sup>(ξ<sup>2</sup> ψ′)′ = e<sup>−ψ</sup> with ψ(0) = 0, ψ′(0) = 0 models both isothermal self-gravitating spheres and steady thermal ignition in a spherical vessel.
 
@@ -2519,7 +2519,7 @@
 
 **Remember:** Near a hyperbolic equilibrium, forward and backward converging orbits form smooth manifolds tangent to eigenspaces.
 
-*Makes the theorem clean to state or prove.* Rank \#475. MSC 34C45 (Invariant manifolds for ordinary differential equations), 37D10. arXiv math.DS. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#1749. MSC 34C45 (Invariant manifolds for ordinary differential equations), 37D10. arXiv math.DS. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a C<sup>k</sup> ODE near a hyperbolic equilibrium p, the local stable manifold W<sup>s</sup><sub>loc</sub>(p) consists of points whose forward orbits remain in a neighborhood and converge to p, and W<sup>u</sup><sub>loc</sub>(p) consists of points converging to p in backward time.
 
@@ -2537,7 +2537,7 @@
 
 **Remember:** An invariant manifold tangent to the Re λ = 0 eigenspace captures all stability and bifurcations locally.
 
-*Makes the theorem clean to state or prove.* Rank \#806. MSC 34C45 (Invariant manifolds for ordinary differential equations), 34C23, 37D10. arXiv math.DS, math.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#1091. MSC 34C45 (Invariant manifolds for ordinary differential equations), 34C23, 37D10. arXiv math.DS, math.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** At an equilibrium of x′ = f(x), a center manifold is a locally invariant smooth manifold passing through the equilibrium and tangent to the center eigenspace of Jacobian eigenvalues with zero real part.
 
@@ -2556,7 +2556,7 @@
 
 **Remember:** When normal contraction/expansion beats all tangent rates, Fenichel's theorem keeps the manifold intact.
 
-*Rules out counterexamples.* Rank \#1049. MSC 34C45 (Invariant manifolds for ordinary differential equations), 34E15, 34D10. arXiv math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#4807. MSC 34C45 (Invariant manifolds for ordinary differential equations), 34E15, 34D10. arXiv math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An invariant manifold is normally hyperbolic when the linearized flow splits continuously into tangent, stable and unstable parts, and the normal parts contract or expand faster than any tangent rate. Precisely, uniform C, c &gt; 0 make the stable part S and tangent part T of the time-t flow satisfy ‖S‖ ≤ Ce⁻ᶜᵗ and ‖S‖‖T⁻¹‖ ≤ Ce⁻ᶜᵗ for t ≥ 0. The unstable part satisfies the same bounds backward in time.
 
@@ -2576,7 +2576,7 @@
 
 **Remember:** Action integrals I<sub>k</sub> = (1/2π)∮ p dq and angles θ<sub>k</sub> straighten integrable ODEs into torus drift I′ = 0, θ′ = ω(I).
 
-*True by definition.* Rank \#1369. MSC 34C46 (Multifrequency systems of ordinary differential equations), 37J35. arXiv math.DS, math.SG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1149. MSC 34C46 (Multifrequency systems of ordinary differential equations), 37J35. arXiv math.DS, math.SG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a completely integrable Hamiltonian system with n independent Poisson-commuting invariants and compact level sets, action-angle coordinates (I, θ) ∈ ℝ<sup>n</sup> × 𝕋<sup>n</sup> are canonical coordinates in which H = H(I) depends only on the actions.
 
@@ -2594,7 +2594,7 @@
 
 **Remember:** Near-identity polynomial maps kill nonresonant terms where m·λ ≠ λ<sub>j</sub>, leaving universal resonant normal forms.
 
-*Makes the theorem clean to state or prove.* Rank \#1788. MSC 34C20 (Transformation and reduction of ordinary differential equations and systems, normal forms), 34C23, 58K50. arXiv math.DS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#1191. MSC 34C20 (Transformation and reduction of ordinary differential equations and systems, normal forms), 34C23, 58K50. arXiv math.DS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A Poincaré–Dulac normal form simplifies x′ = Ax + f<sub>2</sub>(x) + f<sub>3</sub>(x) + … via near-identity polynomial changes x = y + h<sub>k</sub>(y) chosen to eliminate all nonresonant degree-k terms where the homological operator ad<sub>A</sub> is invertible.
 
@@ -2612,7 +2612,7 @@
 
 **Remember:** Asking for a degree bound H(n) on planar polynomial limit cycles frames global polynomial ODE theory.
 
-*Makes the theorem clean to state or prove.* Rank \#3022. MSC 34C07 (Theory of limit cycles of polynomial and analytic vector fields (existence, uniqueness, bounds, Hilbert's 16th problem and ramifications) for ordinary differential equations), 34C05. arXiv math.DS. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove.* Rank \#3169. MSC 34C07 (Theory of limit cycles of polynomial and analytic vector fields (existence, uniqueness, bounds, Hilbert's 16th problem and ramifications) for ordinary differential equations), 34C05. arXiv math.DS. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** The second part of Hilbert's sixteenth problem defines the Hilbert number H(n) as the supremum of the number of limit cycles over all planar polynomial ODEs x′ = P(x, y), y′ = Q(x, y) of degree at most n.
 
@@ -2630,7 +2630,7 @@
 
 **Remember:** Collapsing the exit set L of an isolating block N gives Conley index \[N/L\], detecting interior invariant sets.
 
-*Makes the theorem clean to state or prove.* Rank \#3048. MSC 34C40 (Ordinary differential equations and systems on manifolds), 37B30. arXiv math.DS, math.AT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#7138. MSC 34C40 (Ordinary differential equations and systems on manifolds), 37B30. arXiv math.DS, math.AT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For an isolated invariant set S inside an index pair (N, L) where L is the exit set of N, the Conley index h(S) is the homotopy type of the pointed quotient space N/L.
 
@@ -2648,7 +2648,7 @@
 
 **Remember:** The complex centroid r e<sup>iψ</sup> = (1/N)∑ e<sup>iθ<sub>j</sub></sup> decouples Kuramoto oscillators into mean-field phase locking.
 
-*True by definition.* Rank \#4012. MSC 34C15 (Nonlinear oscillations and coupled oscillators for ordinary differential equations), 34D06, 37N20. arXiv math.DS, nlin.AO. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4621. MSC 34C15 (Nonlinear oscillations and coupled oscillators for ordinary differential equations), 34D06, 37N20. arXiv math.DS, nlin.AO. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Kuramoto model θ<sub>i</sub>′ = ω<sub>i</sub> + (K/N)∑<sub>j=1</sub><sup>N</sup> sin(θ<sub>j</sub> − θ<sub>i</sub>) describes N phase oscillators with natural frequencies ω<sub>i</sub>, summarized by the complex centroid order parameter r e<sup>iψ</sup> = (1/N) ∑<sub>j=1</sub><sup>N</sup> e<sup>iθ<sub>j</sub></sup>.
 
@@ -2666,7 +2666,7 @@
 
 **Remember:** Unfolding a nondegenerate double-zero nilpotent equilibrium organizes fold, Hopf, and homoclinic curves together.
 
-*Makes the theorem clean to state or prove.* Rank \#4972. MSC 34C23 (Bifurcation theory for ordinary differential equations), 37G10. arXiv math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#9708. MSC 34C23 (Bifurcation theory for ordinary differential equations), 37G10. arXiv math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Bogdanov–Takens bifurcation occurs in a two-parameter ODE when an equilibrium has a non-semisimple double-zero Jacobian (one Jordan block) with nondegenerate quadratic coefficients, yielding the normal form y<sub>1</sub>′ = y<sub>2</sub>, y<sub>2</sub>′ = β<sub>1</sub> + β<sub>2</sub> y<sub>1</sub> + y<sub>1</sub><sup>2</sup> ± y<sub>1</sub> y<sub>2</sub>.
 
@@ -2684,7 +2684,7 @@
 
 **Remember:** Replacing a degenerate equilibrium by its direction circle and dividing out r<sup>k</sup> resolves planar singularities.
 
-*Makes the theorem clean to state or prove.* Rank \#4996. MSC 34C08 (Ordinary differential equations and connections with real algebraic geometry (fewnomials, desingularization, zeros of abelian integrals, etc.)), 34C05. arXiv math.DS, math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#1850. MSC 34C08 (Ordinary differential equations and connections with real algebraic geometry (fewnomials, desingularization, zeros of abelian integrals, etc.)), 34C05. arXiv math.DS, math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Blowing up a degenerate equilibrium of a planar analytic vector field replaces the origin with its projectivized tangent circle (polar or directional coordinates) and divides out the leading power of the radius to reveal the flow on the exceptional divisor.
 
@@ -2702,7 +2702,7 @@
 
 **Remember:** Points synchronizing with γ(t + θ) form isochrons on which flowing for time s shifts phase cleanly by s.
 
-*True by definition.* Rank \#5858. MSC 34C25 (Periodic solutions to ordinary differential equations), 34D35. arXiv math.DS. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#10764. MSC 34C25 (Periodic solutions to ordinary differential equations), 34D35. arXiv math.DS. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Fix a reference solution γ on an attracting cycle of least period T. A solution x has asymptotic phase θ modulo T if \|x(t) − γ(t + θ)\| → 0 as t → ∞, so it eventually moves in step with γ shifted by θ. An isochron is the set of starting points with one given phase.
 
@@ -2720,7 +2720,7 @@
 
 **Remember:** A point b is conjugate to a when a nonzero Jacobi solution vanishes at a and b, marking where minimality fails.
 
-*Rules out counterexamples.* Rank \#6758. MSC 34C10 (Oscillation theory, zeros, disconjugacy and comparison theory for ordinary differential equations), 53C22. arXiv math.CA, math.DG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#9374. MSC 34C10 (Oscillation theory, zeros, disconjugacy and comparison theory for ordinary differential equations), 53C22. arXiv math.CA, math.DG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Two points a &lt; b are conjugate for a linear second-order Jacobi or Sturm–Liouville ODE Ly = 0 if there exists a nontrivial solution y with y(a) = y(b) = 0, equivalently when a one-parameter variation of extremals focuses at b.
 
@@ -2738,7 +2738,7 @@
 
 **Remember:** A fast cubic voltage nullcline paired with slow linear recovery captures neural spiking as a 2D relaxation ODE.
 
-*Makes the theorem clean to state or prove.* Rank \#6784. MSC 34C26 (Relaxation oscillations for ordinary differential equations), 34C15. arXiv math.DS, q-bio.NC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#7320. MSC 34C26 (Relaxation oscillations for ordinary differential equations), 34C15. arXiv math.DS, q-bio.NC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The FitzHugh–Nagumo model v′ = v − v<sup>3</sup>/3 − w + I, τ w′ = v + a − bw (τ ≫ 1) is the canonical planar slow–fast relaxation oscillator with an S-shaped cubic critical manifold w = v − v<sup>3</sup>/3.
 
@@ -2756,7 +2756,7 @@
 
 **Remember:** Relatively dense ε-almost periods make translates precompact, unlocking Favard's theorem for almost periodic ODEs.
 
-*True by definition.* Rank \#6808. MSC 34C27 (Almost and pseudo-almost periodic solutions to ordinary differential equations), 42A75. arXiv math.CA, math.DS. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#5398. MSC 34C27 (Almost and pseudo-almost periodic solutions to ordinary differential equations), 42A75. arXiv math.CA, math.DS. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A continuous function f: ℝ → ℝ<sup>n</sup> is Bohr almost periodic if for every ε &gt; 0 there exists L &gt; 0 such that every interval of length L contains an ε-almost period τ satisfying sup<sub>t</sub> ‖f(t + τ) − f(t)‖ &lt; ε.
 
@@ -2774,7 +2774,7 @@
 
 **Remember:** Comparing q(t) in y″ + q(t)y = 0 against the Euler threshold 1/(4t²) separates oscillation from nonoscillation.
 
-*Rules out counterexamples.* Rank \#9948. MSC 34C10 (Oscillation theory, zeros, disconjugacy and comparison theory for ordinary differential equations), 34C11. arXiv math.CA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#11296. MSC 34C10 (Oscillation theory, zeros, disconjugacy and comparison theory for ordinary differential equations), 34C11. arXiv math.CA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** For y″ + q(t)y = 0 on \[t<sub>0</sub>, ∞), Kneser's criterion benchmarks t<sup>2</sup> q(t) against the sharp Cauchy–Euler critical value 1/4 where y″ + (1/(4t<sup>2</sup>))y = 0 switches from power solutions to oscillating √t cos(ω ln t).
 
@@ -2792,7 +2792,7 @@
 
 **Remember:** Averaging x<sub>i</sub>′ = ∑ a<sub>ij</sub>(x<sub>j</sub> − x<sub>i</sub>) with a<sub>ij</sub> ≥ 0 preserves order and shrinks the min–max spread to consensus.
 
-*True by definition.* Rank \#9973. MSC 34C12 (Monotone systems involving ordinary differential equations), 34D06. arXiv math.DS, cs.SY. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#10683. MSC 34C12 (Monotone systems involving ordinary differential equations), 34D06. arXiv math.DS, cs.SY. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Continuous-time consensus dynamics x<sub>i</sub>′ = ∑j a{ij}(x<sub>j</sub> − x<sub>i</sub>) with nonnegative weights a<sub>ij</sub> ≥ 0 is a cooperative (Kamke-monotone) linear or nonlinear ODE whose graph Laplacian has nonnegative off-diagonal entries.
 
@@ -2810,7 +2810,7 @@
 
 **Remember:** Requiring the vector field at every boundary point to lie in the tangent cone characterizes invariance.
 
-*Makes the theorem clean to state or prove.* Rank \#12213. MSC 34C05 (Topological structure of integral curves, singular points, limit cycles of ordinary differential equations). arXiv math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#11844. MSC 34C05 (Topological structure of integral curves, singular points, limit cycles of ordinary differential equations). arXiv math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Let x be a point of a closed convex set S in Euclidean space. The tangent cone at x is the closure of all nonnegative multiples of vectors from x to points of S. It lists the directions in which a path can leave x and stay in S, to first order.
 
@@ -2826,7 +2826,7 @@
 
 **Remember:** With V′ ≤ 0 on compact invariant K, LaSalle's principle sends every orbit to the largest invariant set in {V′ = 0}.
 
-*Rules out counterexamples.* Rank \#1062. MSC 34D20 (Stability of solutions to ordinary differential equations), 34D05, 93D20. arXiv math.DS, math.OC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#3647. MSC 34D20 (Stability of solutions to ordinary differential equations), 34D05, 93D20. arXiv math.DS, math.OC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let a smooth autonomous flow keep a compact set K forward invariant, and let V be continuously differentiable and nonincreasing along it. Let E be the set where V has zero derivative along the flow. The largest invariant subset S of E is the union of the complete trajectories that lie entirely in E.
 
@@ -2842,7 +2842,7 @@
 
 **Remember:** On compact surfaces, a flow is structurally stable iff equilibria and cycles are finite, hyperbolic, and unlinked.
 
-*Rules out counterexamples.* Rank \#1805. MSC 34D30 (Structural stability and analogous concepts of solutions to ordinary differential equations), 37C20. arXiv math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#5036. MSC 34D30 (Structural stability and analogous concepts of solutions to ordinary differential equations), 37C20. arXiv math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Peixoto's conditions for a C<sup>1</sup> vector field on a compact surface require finitely many hyperbolic equilibria and hyperbolic limit cycles, no saddle-to-saddle heteroclinic or homoclinic connections, and every ω- and α-limit set to be an equilibrium or cycle.
 
@@ -2860,7 +2860,7 @@
 
 **Remember:** Finite hyperbolic equilibria and cycles with transverse stable/unstable manifolds ensure structural stability.
 
-*Rules out counterexamples.* Rank \#2405. MSC 34D30 (Structural stability and analogous concepts of solutions to ordinary differential equations), 37D15. arXiv math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#6065. MSC 34D30 (Structural stability and analogous concepts of solutions to ordinary differential equations), 37D15. arXiv math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Morse–Smale flow on a compact manifold is a smooth ODE whose non-wandering set consists solely of finitely many hyperbolic equilibria and hyperbolic periodic orbits, with all stable and unstable manifolds intersecting transversely.
 
@@ -2878,7 +2878,7 @@
 
 **Remember:** A controllable transfer function is positive-real on iℝ iff a symmetric Lyapunov matrix P solves the Lur'e LMI.
 
-*Makes the theorem clean to state or prove.* Rank \#3076. MSC 34D23 (Global stability of solutions to ordinary differential equations), 93D05. arXiv math.OC, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#5461. MSC 34D23 (Global stability of solutions to ordinary differential equations), 93D05. arXiv math.OC, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Kalman–Yakubovich–Popov (KYP) lemma relates the frequency-domain inequality γ + 2 Re\[C<sup>T</sup> (iωI − A)<sup>-1</sup> B\] ≥ 0 for all ω ∈ ℝ to solvability of the state-space matrix equations A<sup>T</sup> P + PA = −QQ<sup>T</sup>, PB − C = √γ Q for symmetric P.
 
@@ -2896,7 +2896,7 @@
 
 **Remember:** Splitting states into forward-decaying P and backward-decaying Q integrates any bounded forcing uniquely.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#4037. MSC 34D09 (Dichotomy, trichotomy of solutions to ordinary differential equations), 34A30, 39A30. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples. Confidence: medium.* Rank \#4742. MSC 34D09 (Dichotomy, trichotomy of solutions to ordinary differential equations), 34A30, 39A30. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An exponential dichotomy splits the state space at each time s by complementary projections P(s) and Q(s), carried along by the evolution U(t,s). The P part decays forward: ‖U(t,s)P(s)‖ ≤ K exp(−α(t − s)) for t ≥ s. The Q part decays backward: ‖U(t,s)Q(s)‖ ≤ K exp(−α(s − t)) for t ≤ s, with fixed K, α &gt; 0.
 
@@ -2914,7 +2914,7 @@
 
 **Remember:** If fast root z = φ(x, t) of g = 0 is stable, solutions of x′ = f, μz′ = g collapse onto the reduced ODE as μ → 0.
 
-*Rules out counterexamples.* Rank \#5018. MSC 34D15 (Singular perturbations of ordinary differential equations), 34C45. arXiv math.CA, math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#10752. MSC 34D15 (Singular perturbations of ordinary differential equations), 34C45. arXiv math.CA, math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a singularly perturbed ODE x′ = f(x, z, t), μ z′ = g(x, z, t) with 0 &lt; μ ≪ 1, setting μ = 0 defines the algebraic manifold g(x, z, t) = 0 (slow root z = φ(x, t)) and the adjoined fast boundary-layer equation dz/dτ = g(x, z, t).
 
@@ -2932,7 +2932,7 @@
 
 **Remember:** Eigenvalues of the one-period evolution matrix govern n-period powers, so \|μ\| &lt; 1 gives decay.
 
-*Makes the theorem clean to state or prove.* Rank \#5879. MSC 34D20 (Stability of solutions to ordinary differential equations), 34A30. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#8010. MSC 34D20 (Stability of solutions to ordinary differential equations), 34A30. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For x′ = A(t)x with continuous T-periodic A, the Floquet multipliers are the eigenvalues of the period map, the matrix that moves each initial vector forward by time T. Running n periods applies this one matrix n times.
 
@@ -2948,7 +2948,7 @@
 
 **Remember:** A normally hyperbolic critical manifold persists as an O(ε)-close smooth slow manifold capturing slow dynamics.
 
-*Makes the theorem clean to state or prove.* Rank \#5904. MSC 34D15 (Singular perturbations of ordinary differential equations), 34C45, 70K70. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#6345. MSC 34D15 (Singular perturbations of ordinary differential equations), 34C45, 70K70. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A slow manifold of a multi-scale ODE is a smooth invariant manifold tangent to the slowest eigenspaces (or perturbing the critical manifold g(x, z) = 0 in Fenichel theory) on which evolution proceeds on an O(1) slow timescale.
 
@@ -2966,7 +2966,7 @@
 
 **Remember:** Keeping the Nyquist plot outside the \[−1/μ<sub>1</sub>, −1/μ<sub>2</sub>\] disk proves global stability for sector nonlinearities.
 
-*Makes the theorem clean to state or prove.* Rank \#5926. MSC 34D23 (Global stability of solutions to ordinary differential equations), 93D10. arXiv math.OC, math.DS. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#5125. MSC 34D23 (Global stability of solutions to ordinary differential equations), 93D10. arXiv math.OC, math.DS. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a linear system x′ = Ax + Bw, v = Cx with time-varying sector-bounded feedback μ<sub>1</sub> v ≤ φ(v, t) ≤ μ<sub>2</sub> v, the circle criterion tests that the Nyquist locus of G(iω) = C(iωI − A)<sup>-1</sup> B avoids the closed disk with diameter \[−1/μ<sub>1</sub>, −1/μ<sub>2</sub>\].
 
@@ -2984,7 +2984,7 @@
 
 **Remember:** Diagonalizing network coupling reduces N-oscillator sync stability to one master stability curve evaluated at σλ<sub>k</sub>.
 
-*Makes the theorem clean to state or prove.* Rank \#6833. MSC 34D06 (Synchronization of solutions to ordinary differential equations), 34C15, 34H10. arXiv math.DS, nlin.CD. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#10161. MSC 34D06 (Synchronization of solutions to ordinary differential equations), 34C15, 34H10. arXiv math.DS, nlin.CD. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For N identical coupled oscillators x<sub>i</sub>′ = f(x<sub>i</sub>) + σ ∑ A<sub>ij</sub> g(x<sub>j</sub>) with zero row sums, the master stability function Ψ(γ) maps γ ∈ ℂ to the largest Lyapunov exponent of the single parameterized variational ODE y′ = (Df(s(t)) + γ Dg(s(t)))y.
 
@@ -3002,7 +3002,7 @@
 
 **Remember:** Requiring perturbed orbits to stay near the whole invariant curve γ (ignoring phase drift) makes cycles stable.
 
-*Makes the theorem clean to state or prove.* Rank \#6862. MSC 34D35 (Stability of manifolds of solutions to ordinary differential equations), 34C25. arXiv math.DS. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#10055. MSC 34D35 (Stability of manifolds of solutions to ordinary differential equations), 34C25. arXiv math.DS. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An invariant periodic orbit or solitary wave γ is orbitally stable if for every ε &gt; 0 there exists δ &gt; 0 such that every trajectory starting within δ of γ remains within ε of the set γ for all t ≥ 0, allowing longitudinal phase shift.
 
@@ -3020,7 +3020,7 @@
 
 **Remember:** A flow is structurally stable if C¹-small perturbations keep orbit topology intact—on surfaces, Peixoto's rules.
 
-*Rules out counterexamples.* Rank \#7729. MSC 34D30 (Structural stability and analogous concepts of solutions to ordinary differential equations), 37C20. arXiv math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#7635. MSC 34D30 (Structural stability and analogous concepts of solutions to ordinary differential equations), 37C20. arXiv math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A C¹ vector field on a compact manifold is structurally stable if every sufficiently C¹-close vector field is topologically equivalent to it via a homeomorphism carrying oriented trajectories to oriented trajectories.
 
@@ -3039,7 +3039,7 @@
 
 **Remember:** The right derivative μ(A) = lim<sub>h→0+</sub> (‖I + hA‖ − 1)/h can be negative, giving sharp bounds exp(∫ μ(A) ds).
 
-*True by definition.* Rank \#7757. MSC 34D20 (Stability of solutions to ordinary differential equations), 34A40. arXiv math.CA, math.NA. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#11450. MSC 34D20 (Stability of solutions to ordinary differential equations), 34A40. arXiv math.CA, math.NA. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The logarithmic norm (matrix measure) of a linear operator A induced by a norm ‖·‖ is μ(A) = lim<sub>h→0+</sub> (‖I + hA‖ − 1)/h, which unlike ‖A‖ can take negative values and equals the largest eigenvalue of (A + A\*)/2 in Euclidean norm.
 
@@ -3057,7 +3057,7 @@
 
 **Remember:** Splitting tangent motion along and across the diagonal locks chaotic oscillators when transverse exponents &lt; 0.
 
-*Rules out counterexamples.* Rank \#9992. MSC 34D06 (Synchronization of solutions to ordinary differential equations), 34C28. arXiv math.DS, nlin.CD. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#11557. MSC 34D06 (Synchronization of solutions to ordinary differential equations), 34C28. arXiv math.DS, nlin.CD. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Complete synchronization of coupled dissipative chaotic ODEs occurs when trajectories converge onto the invariant diagonal manifold x<sub>1</sub> = x<sub>2</sub>, governed by the conditional (transverse) Lyapunov exponents of the difference variable e = x<sub>1</sub> − x<sub>2</sub>.
 
@@ -3075,7 +3075,7 @@
 
 **Remember:** Interpolating where ∑<sub>i≤j</sub> λ<sub>i</sub> turns negative gives Kaplan–Yorke dimension D<sub>KY</sub>, bounding attractor dimension.
 
-*True by definition.* Rank \#10008. MSC 34D45 (Attractors of solutions to ordinary differential equations), 34D08. arXiv math.DS, nlin.CD. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#8883. MSC 34D45 (Attractors of solutions to ordinary differential equations), 34D08. arXiv math.DS, nlin.CD. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Given ordered Lyapunov exponents λ<sub>1</sub> ≥ λ<sub>2</sub> ≥ … ≥ λ<sub>n</sub> with largest index j satisfying ∑<sub>i=1</sub><sup>j</sup> λ<sub>i</sub> ≥ 0, the Kaplan–Yorke Lyapunov dimension is D<sub>KY</sub> = j + (∑<sub>i=1</sub><sup>j</sup> λ<sub>i</sub>) / \|λ<sub>j+1</sub>\|.
 
@@ -3093,7 +3093,7 @@
 
 **Remember:** Transporting the monodromy stable, center, and unstable eigenspaces by Φ(t) gives T-periodic projections.
 
-*True by definition.* Rank \#10731. MSC 34D09 (Dichotomy, trichotomy of solutions to ordinary differential equations), 34C25. arXiv math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#11592. MSC 34D09 (Dichotomy, trichotomy of solutions to ordinary differential equations), 34C25. arXiv math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For x′ = A(t)x with continuous T-periodic A, let M be the one-period matrix. Its stable, center and unstable subspaces are the sums of the complex generalized eigenspaces with eigenvalue modulus below, equal to, or above one. The spectral projection at time t projects onto one of these subspaces, carried to time t by the flow, along the other two.
 
@@ -3109,7 +3109,7 @@
 
 **Remember:** When the linearized flow uniformly contracts tangent lengths by e<sup>(−ct)</sup>, geodesic distances shrink by e<sup>(−ct)</sup>.
 
-*Makes the theorem clean to state or prove.* Rank \#11865. MSC 34D20 (Stability of solutions to ordinary differential equations), 34C40. arXiv math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#12283. MSC 34D20 (Stability of solutions to ordinary differential equations), 34C40. arXiv math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A contraction metric gives each tangent vector a length, which can depend on its base point, that the derivative of the flow shrinks at a uniform rate. After time t ≥ 0, each transported vector has length at most exp(−ct) times its initial length, for one common c &gt; 0. The path distance between two points of a region is the infimum of the lengths of the piecewise smooth paths in the region that join them.
 
@@ -3125,7 +3125,7 @@
 
 **Remember:** An ODE is Hyers–Ulam stable when every ε-approximate solution \|y′ − f\| ≤ ε stays within Kε of an exact solution.
 
-*Makes the theorem clean to state or prove.* Rank \#11881. MSC 34D10 (Perturbations of ordinary differential equations), 39B82. arXiv math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#12762. MSC 34D10 (Perturbations of ordinary differential equations), 39B82. arXiv math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A differential equation is Hyers–Ulam stable on an interval I if there exists a constant K &gt; 0 such that whenever a differentiable function y satisfies \|L\[y\](t)\| ≤ ε on I, there exists an exact solution x with sup<sub>t∈I</sub> \|y(t) − x(t)\| ≤ Kε.
 
@@ -3143,7 +3143,7 @@
 
 **Remember:** Nonnegative off-diagonals make Av &lt; 0 (v &gt; 0) push every scaled Gershgorin disk into Re z &lt; 0.
 
-*Rules out counterexamples.* Rank \#13077. MSC 34D20 (Stability of solutions to ordinary differential equations). arXiv math.DS. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#12846. MSC 34D20 (Stability of solutions to ordinary differential equations). arXiv math.DS. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A real square matrix is Metzler if every entry off the main diagonal is nonnegative; the diagonal may have any sign. Then each row sum equals the diagonal entry plus the Gershgorin radius, the sum of the absolute values of the other entries in that row.
 
@@ -3159,7 +3159,7 @@
 
 **Remember:** When a Hamiltonian parameter drifts at rate ε, the phase-space action ∮ p dq stays within O(ε) over time 1/ε.
 
-*Makes the theorem clean to state or prove.* Rank \#2432. MSC 34E13 (Multiple scale methods for ordinary differential equations), 34E10, 70H05. arXiv math.DS, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#3472. MSC 34E13 (Multiple scale methods for ordinary differential equations), 34E10, 70H05. arXiv math.DS, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a 1-degree-of-freedom Hamiltonian ODE H(q, p; λ(εt)) with slowly varying parameter λ(εt), the action variable I = (2π)<sup>−1</sup> ∮ p dq is the phase-space area enclosed by a frozen-λ periodic orbit divided by 2π.
 
@@ -3178,7 +3178,7 @@
 
 **Remember:** Freezing slow states isolates the fast boundary layer, driving solutions onto the reduced algebraic ODE.
 
-*Makes the theorem clean to state or prove.* Rank \#2454. MSC 34E15 (Singular perturbations for ordinary differential equations), 34D05. arXiv math.CA, math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#7330. MSC 34E15 (Singular perturbations for ordinary differential equations), 34D05. arXiv math.CA, math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For the slow–fast system x′ = f(t, x, y), εy′ = g(t, x, y), setting ε = 0 gives the reduced system x′ = f(t, x, φ(t, x)) on a root y = φ(t, x) of g = 0, while rescaling τ = t/ε at frozen (t<sub>0</sub>, x<sub>0</sub>) gives the fast boundary-layer ODE dy/dτ = g(t<sub>0</sub>, x<sub>0</sub>, y).
 
@@ -3197,7 +3197,7 @@
 
 **Remember:** Rescaling ε<sup>2</sup> y″ = Q(x)y at a simple zero of Q yields y″ = xy, whose Airy functions connect WKB branches.
 
-*True by definition.* Rank \#2469. MSC 34E20 (Singular perturbations, turning point theory, WKB methods for ordinary differential equations), 33C10. arXiv math.CA, math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1807. MSC 34E20 (Singular perturbations, turning point theory, WKB methods for ordinary differential equations), 33C10. arXiv math.CA, math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** At a simple turning point x<sub>0</sub> where Q(x<sub>0</sub>) = 0 and Q′(x<sub>0</sub>) ≠ 0 in ε<sup>2</sup> y″ = Q(x)y, linearizing Q(x) ≈ α(x − x<sub>0</sub>) and rescaling z = (α/ε<sup>2</sup>)<sup>1/3</sup>(x − x<sub>0</sub>) reduces the ODE to Airy's equation d<sup>2</sup> y/dz<sup>2</sup> − zy = 0 with independent solutions Ai(z) and Bi(z).
 
@@ -3216,7 +3216,7 @@
 
 **Remember:** An invariant slow manifold O(ε)-close to {g = 0} captures long-term stiff ODE flow in lower dimension.
 
-*Makes the theorem clean to state or prove.* Rank \#4055. MSC 34E15 (Singular perturbations for ordinary differential equations), 34C45. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#5244. MSC 34E15 (Singular perturbations for ordinary differential equations), 34C45. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In a multi-scale ODE εy′ = g(x, y), x′ = f(x, y), a slow manifold is a smooth invariant manifold y = h\_ε(x) lying O(ε)-close to a branch of the critical manifold {g = 0} along which trajectories evolve on the slow time scale.
 
@@ -3235,7 +3235,7 @@
 
 **Remember:** Stretching a thin boundary layer by ξ = x/ε restores the highest derivative, then matches the outer ODE.
 
-*Makes the theorem clean to state or prove.* Rank \#5952. MSC 34E15 (Singular perturbations for ordinary differential equations), 34B08, 70K60. arXiv math.CA, math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#7924. MSC 34E15 (Singular perturbations for ordinary differential equations), 34B08, 70K60. arXiv math.CA, math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In a singularly perturbed BVP like εy″ + a(x)y′ + b(x)y = 0 on \[0, 1\], the outer expansion sets ε → 0 directly (dropping y″), while the inner expansion rescales the boundary layer by ξ = x/ε to restore the highest derivative; matching equates the outer limit as x → 0 with the inner limit as ξ → ∞.
 
@@ -3254,7 +3254,7 @@
 
 **Remember:** Adding a π/2 Maslov phase jump at each turning point makes the WKB action integral quantize eigenvalues.
 
-*True by definition.* Rank \#5981. MSC 34E20 (Singular perturbations, turning point theory, WKB methods for ordinary differential equations), 81Q20. arXiv math.CA, math-ph. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#6791. MSC 34E20 (Singular perturbations, turning point theory, WKB methods for ordinary differential equations), 81Q20. arXiv math.CA, math-ph. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** For a bound-state Sturm–Liouville or Schrödinger ODE ε<sup>2</sup> y″ + (E − V(x))y = 0 between two simple turning points a &lt; b, the Bohr–Sommerfeld / Einstein–Brillouin–Keller (EBK) condition requires ∫<sub>a</sub><sup>b</sup> √(E − V(x)) dx = (n + 1/2)πε (with general Maslov index μ/4 for caustic jumps).
 
@@ -3273,7 +3273,7 @@
 
 **Remember:** Solving a periodic fast-cell ODE in y = x/ε replaces a(x/ε) by its constant harmonic mean a\*.
 
-*True by definition.* Rank \#8619. MSC 34E13 (Multiple scale methods for ordinary differential equations), 35B27, 34E10. arXiv math.CA, math.AP. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#10608. MSC 34E13 (Multiple scale methods for ordinary differential equations), 35B27, 34E10. arXiv math.CA, math.AP. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For an ODE with rapidly oscillating periodic coefficient −(a(x/ε)u\_ε′)′ = f(x), asymptotic homogenization introduces the fast variable y = x/ε, expands u\_ε(x) = u<sub>0</sub>(x) + εu<sub>1</sub>(x, x/ε) + …, and defines the homogenized coefficient a\* from the periodic cell problem.
 
@@ -3292,7 +3292,7 @@
 
 **Remember:** Treating fast t and slow τ = εt as independent lets solvability conditions cancel secular t-growth.
 
-*Makes the theorem clean to state or prove.* Rank \#9216. MSC 34E13 (Multiple scale methods for ordinary differential equations), 34C15, 35B25. arXiv math.CA, math.DS. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#6551. MSC 34E13 (Multiple scale methods for ordinary differential equations), 34C15, 35B25. arXiv math.CA, math.DS. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Multiple-scale analysis lifts an ODE solution y(t; ε) to a function Y(t, τ; ε) of independent fast time t and slow time τ = εt, replacing d/dt by ∂<sub>t</sub> + ε∂\_τ in the perturbation expansion.
 
@@ -3311,7 +3311,7 @@
 
 **Remember:** Bounding \|a<sub>n</sub>\| ≤ C A<sup>n</sup> (n!)<sup>s</sup> pins down the exact k-summability level and exp(−c/ε<sup>1/s</sup>) truncation error.
 
-*Makes the theorem clean to state or prove.* Rank \#9244. MSC 34E05 (Asymptotic expansions of solutions to ordinary differential equations), 34M30. arXiv math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#13140. MSC 34E05 (Asymptotic expansions of solutions to ordinary differential equations), 34M30. arXiv math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A formal series ∑ a<sub>n</sub> ε<sup>n</sup> (or smooth function via its derivatives) has Gevrey order s &gt; 0 if \|a<sub>n</sub>\| ≤ C A<sup>n</sup> (n!)<sup>s</sup> for constants C, A &gt; 0, interpolating strictly between convergent analytic series (s = 0) and arbitrary smooth expansions.
 
@@ -3330,7 +3330,7 @@
 
 **Remember:** Nelson's I, S, T axioms let singular-perturbation ODE proofs work with one fixed infinitesimal ε &gt; 0.
 
-*Makes the theorem clean to state or prove.* Rank \#9263. MSC 34E18 (Methods of nonstandard analysis for ordinary differential equations), 03H05, 34E15. arXiv math.CA, math.LO. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#10380. MSC 34E18 (Methods of nonstandard analysis for ordinary differential equations), 03H05, 34E15. arXiv math.CA, math.LO. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Edward Nelson's Internal Set Theory (IST) enriches ZFC with the unary predicate 'standard' and the axioms of Idealization, Standardization, and Transfer, providing infinitesimal and unlimited reals directly inside ℝ without constructing ultrapowers.
 
@@ -3349,7 +3349,7 @@
 
 **Remember:** Rounding every limited hyperreal point to its nearest standard real turns a slow–fast orbit into its exact limit.
 
-*True by definition.* Rank \#10752. MSC 34E18 (Methods of nonstandard analysis for ordinary differential equations), 03H05, 34E15. arXiv math.CA, math.LO. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#7865. MSC 34E18 (Methods of nonstandard analysis for ordinary differential equations), 03H05, 34E15. arXiv math.CA, math.LO. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The standard part (or shadow) st(x) of a limited hyperreal number x ∈ \*ℝ is the unique standard real number infinitely close to x; the shadow of a limited trajectory Γ in \*ℝ<sup>n</sup> is the standard set {st(p) : p ∈ Γ}.
 
@@ -3368,7 +3368,7 @@
 
 **Remember:** The repelling middle branch of an excitable cubic nullcline acts as a canard separatrix for spike firing.
 
-*Makes the theorem clean to state or prove.* Rank \#11293. MSC 34E17 (Canard solutions to ordinary differential equations), 34E15. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#11999. MSC 34E17 (Canard solutions to ordinary differential equations), 34E15. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In the slow–fast FitzHugh–Nagumo ODE v′ = v − v<sup>3</sup>/3 − w + I, τw′ = v + a − bw (with τ ≫ 1), the middle repelling branch of the cubic v-nullcline perturbs to a repelling slow manifold separating immediate decay from large-amplitude excursions.
 
@@ -3387,7 +3387,7 @@
 
 **Remember:** An internal ODE bound valid on all infinitesimal times must spill over into an appreciable overlap region.
 
-*Makes the theorem clean to state or prove.* Rank \#11905. MSC 34E18 (Methods of nonstandard analysis for ordinary differential equations), 03H05, 34E15. arXiv math.CA, math.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove.* Rank \#12981. MSC 34E18 (Methods of nonstandard analysis for ordinary differential equations), 03H05, 34E15. arXiv math.CA, math.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** The overspill (Robinson's permanence) principle states that if an internal predicate holds for every infinitesimal positive number (or every standard natural number), then it must continue to hold up to some non-infinitesimal positive number (or unlimited hyperinteger).
 
@@ -3406,7 +3406,7 @@
 
 **Remember:** Defining (𝒜f)(x) = b·∇f + ½ Tr(σσ<sup>T</sup> D<sup>2</sup> f) makes u(t, x) = E<sub>x</sub>\[f(X<sub>t</sub>)\] solve ∂<sub>t</sub> u = 𝒜u.
 
-*True by definition.* Rank \#1823. MSC 34F05 (Ordinary differential equations and systems with randomness), 60J35, 60H10. arXiv math.PR, math.AP. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#1090. MSC 34F05 (Ordinary differential equations and systems with randomness), 60J35, 60H10. arXiv math.PR, math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The infinitesimal generator of a diffusion solving dX<sub>t</sub> = b(X<sub>t</sub>) dt + σ(X<sub>t</sub>) dW<sub>t</sub> is the second-order operator (𝒜f)(x) = lim<sub>t→0⁺</sub> (E<sub>x</sub>\[f(X<sub>t</sub>)\] − f(x))/t = b(x)·∇f(x) + ½ Tr(σ(x)σ(x)<sup>T</sup> D<sup>2</sup> f(x)).
 
@@ -3425,7 +3425,7 @@
 
 **Remember:** Almost-sure Oseledets subspaces give constant Lyapunov exponents whose sign flips mark D-bifurcations.
 
-*Makes the theorem clean to state or prove.* Rank \#3105. MSC 34F10 (Bifurcation of solutions to ordinary differential equations involving randomness), 37H15, 34D08. arXiv math.DS, math.PR. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#7616. MSC 34F10 (Bifurcation of solutions to ordinary differential equations involving randomness), 37H15, 34D08. arXiv math.DS, math.PR. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For the linearized cocycle Φ(t, ω) of a random ODE over an ergodic invariant measure, the Oseledets splitting decomposes ℝ<sup>n</sup> into covariant random subspaces E<sub>i</sub>(ω) on which t<sup>−1</sup> ln ‖Φ(t, ω)v‖ → λ<sub>i</sub> almost surely.
 
@@ -3444,7 +3444,7 @@
 
 **Remember:** Starting at t = −∞ with fixed present noise ω yields a compact random attractor tracking bifurcations.
 
-*Makes the theorem clean to state or prove.* Rank \#6888. MSC 34F10 (Bifurcation of solutions to ordinary differential equations involving randomness), 37H20, 34F05. arXiv math.DS, math.PR. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#10307. MSC 34F10 (Bifurcation of solutions to ordinary differential equations involving randomness), 37H20, 34F05. arXiv math.DS, math.PR. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a random dynamical system φ(t, ω), a pullback (random) attractor is a random compact invariant family A(ω) with φ(t, ω)A(ω) = A(θ<sub>t</sub> ω) such that dist(φ(t, θ<sub>−t</sub>ω)B, A(ω)) → 0 as t → ∞ for every bounded set B.
 
@@ -3463,7 +3463,7 @@
 
 **Remember:** Tuning noise so Kramers' well-switching rate equals half the forcing period maximizes weak-signal response.
 
-*Makes the theorem clean to state or prove.* Rank \#6914. MSC 34F15 (Resonance phenomena for ordinary differential equations involving randomness), 34F05, 37H20. arXiv math.DS, math-ph. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#6516. MSC 34F15 (Resonance phenomena for ordinary differential equations involving randomness), 34F05, 37H20. arXiv math.DS, math-ph. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Stochastic resonance is a cooperative effect in a periodically forced bistable random ODE dx = (−U′(x) + A cos Ωt) dt + √(2D) dW where weak forcing A cannot cross the potential barrier alone, but adding noise of intensity D synchronizes inter-well hops with the forcing.
 
@@ -3482,7 +3482,7 @@
 
 **Remember:** Expanding X(t, ξ) in polynomials orthogonal to the law of ξ turns a random ODE into deterministic mode ODEs.
 
-*True by definition.* Rank \#10032. MSC 34F05 (Ordinary differential equations and systems with randomness), 60H35, 74S60. arXiv math.NA, math.PR. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#9105. MSC 34F05 (Ordinary differential equations and systems with randomness), 60H35, 74S60. arXiv math.NA, math.PR. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For an ODE x′ = f(x, ξ) with random parameters ξ, a generalized polynomial chaos expansion writes x(t, ξ) = ∑<sub>k≥0</sub> c<sub>k</sub>(t) Ψ<sub>k</sub>(ξ), where {Ψ<sub>k</sub>} are polynomials orthogonal with respect to the probability distribution of ξ.
 
@@ -3501,7 +3501,7 @@
 
 **Remember:** Random stiffness fluctuations destabilize a damped oscillator through their spectral power at frequency 2ω<sub>0</sub>.
 
-*Makes the theorem clean to state or prove.* Rank \#11303. MSC 34F15 (Resonance phenomena for ordinary differential equations involving randomness), 34F05, 34D08. arXiv math.DS, math.PR. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#10101. MSC 34F15 (Resonance phenomena for ordinary differential equations involving randomness), 34F05, 34D08. arXiv math.DS, math.PR. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A stochastically pumped parametric oscillator x″ + 2ζω<sub>0</sub> x′ + ω<sub>0</sub><sup>2</sup>(1 + ε ξ(t))x = 0 modulates the restoring stiffness by a stationary random fluctuation ξ(t) with power spectral density S\_ξ(ω).
 
@@ -3520,7 +3520,7 @@
 
 **Remember:** Noise alone can drive the top Lyapunov exponent negative or split stationary densities cleanly.
 
-*Rules out counterexamples.* Rank \#11924. MSC 34F10 (Bifurcation of solutions to ordinary differential equations involving randomness), 37H20. arXiv math.DS, nlin.CD. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#11540. MSC 34F10 (Bifurcation of solutions to ordinary differential equations involving randomness), 37H20. arXiv math.DS, nlin.CD. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A noise-induced transition (including noise-induced order and stochastic P-bifurcations) occurs when varying noise intensity alone changes the sign of the top Lyapunov exponent or alters the modality of the stationary probability density.
 
@@ -3539,7 +3539,7 @@
 
 **Remember:** Requiring T(t)x → x pointwise as t → 0⁺ extends exp(tA) to unbounded generators via Hille–Yosida resolvents.
 
-*Makes the theorem clean to state or prove.* Rank \#628. MSC 34G10 (Linear differential equations in abstract spaces), 47D06. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#2998. MSC 34G10 (Linear differential equations in abstract spaces), 47D06. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A C₀-semigroup on a Banach space X is a family of bounded operators T(t) (t ≥ 0) with T(0) = I, T(t + s) = T(t)T(s), and ‖T(t)x − x‖ → 0 as t → 0⁺ for each x ∈ X. Its infinitesimal generator is Ax = lim<sub>t→0⁺</sub> (T(t)x − x)/t on the domain D(A) where this limit exists.
 
@@ -3558,7 +3558,7 @@
 
 **Remember:** Combining compact spatial embedding X<sub>0</sub> ↪︎↪︎ X with bounded u′ in X<sub>1</sub> gives strong L<sup>p</sup>(0, T; X) compactness.
 
-*Makes the theorem clean to state or prove.* Rank \#2490. MSC 34G20 (Nonlinear differential equations in abstract spaces), 46B50, 74H20. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#5343. MSC 34G20 (Nonlinear differential equations in abstract spaces), 46B50, 74H20. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Given Banach spaces X<sub>0</sub> ↪︎↪︎ X ↪︎ X<sub>1</sub> where the first embedding is compact and the second continuous, consider the Bochner-Sobolev space W = {u ∈ L<sup>p</sup>(0, T; X<sub>0</sub>) : u′ ∈ L<sup>q</sup>(0, T; X<sub>1</sub>)} (1 ≤ p &lt; ∞, q ≥ 1).
 
@@ -3577,7 +3577,7 @@
 
 **Remember:** Norming u : \[0, T\] → X by (∫ ‖u(t)‖<sub>X</sub><sup>p</sup> dt)<sup>1/p</sup> brings Banach fixed-point and weak-limit tools to evolutions.
 
-*Makes the theorem clean to state or prove.* Rank \#4074. MSC 34G20 (Nonlinear differential equations in abstract spaces), 46E40, 34G10. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#7592. MSC 34G20 (Nonlinear differential equations in abstract spaces), 46E40, 34G10. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For a Banach space X and 1 ≤ p ≤ ∞, the Bochner space L<sup>p</sup>(0, T; X) consists of strongly measurable maps u : \[0, T\] → X whose pointwise norm t ↦ ‖u(t)‖<sub>X</sub> belongs to L<sup>p</sup>(0, T), equipped with the norm ‖u‖<sub>L<sup>p</sup>(0,T;X)</sub> = ‖‖u(·)‖<sub>X</sub>‖<sub>L<sup>p</sup></sub>.
 
@@ -3596,7 +3596,7 @@
 
 **Remember:** Alternating short steps (e<sup>(t/n)A</sup> e<sup>(t/n)B</sup>)<sup>n</sup> recovers e<sup>t(A+B)</sup> for unbounded noncommuting generators.
 
-*Makes the theorem clean to state or prove.* Rank \#5046. MSC 34G10 (Linear differential equations in abstract spaces), 47D06. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#9793. MSC 34G10 (Linear differential equations in abstract spaces), 47D06. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For two C<sub>0</sub>-semigroup generators A and B on a Banach space X, the Lie–Trotter product approximates the combined evolution u′ = (A + B)u by alternating infinitesimal steps (T<sub>A</sub>(t/n) T<sub>B</sub>(t/n))<sup>n</sup> as n → ∞.
 
@@ -3615,7 +3615,7 @@
 
 **Remember:** Replacing u′ = Au + f(t, u) with u(t) = T(t)u₀ + ∫₀ᵗ T(t − s)f(s, u(s)) ds lets Banach fixed-point apply.
 
-*Makes the theorem clean to state or prove.* Rank \#6008. MSC 34G20 (Nonlinear differential equations in abstract spaces), 34G10, 35D35. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#10404. MSC 34G20 (Nonlinear differential equations in abstract spaces), 34G10, 35D35. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Given a C₀-semigroup T(t) generated by A, a continuous curve u on \[0, T\] is a mild solution of the abstract semilinear ODE u′ = Au + f(t, u), u(0) = u₀ if u(t) = T(t)u₀ + ∫₀ᵗ T(t − s)f(s, u(s)) ds.
 
@@ -3634,7 +3634,7 @@
 
 **Remember:** Infimal convolution φ\_λ replaces a set-valued subdifferential by a 1/λ-Lipschitz gradient ODE converging as λ → 0.
 
-*Makes the theorem clean to state or prove.* Rank \#6042. MSC 34G25 (Evolution inclusions), 49J52, 47H05. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#7538. MSC 34G25 (Evolution inclusions), 49J52, 47H05. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The Moreau envelope (Moreau–Yosida regularization) of a proper lower-semicontinuous convex functional φ on a Hilbert space H is φ\_λ(u) = inf<sub>v∈H</sub> {φ(v) + (2λ)<sup>−1</sup> ‖u − v‖<sup>2}</sup> (λ &gt; 0), whose Fréchet gradient ∇φ\_λ = λ<sup>−1</sup>(I − (I + λ∂φ)<sup>−1</sup>) is (1/λ)-Lipschitz.
 
@@ -3653,7 +3653,7 @@
 
 **Remember:** Testing ⟨u′ + Au − f, v − u⟩ ≥ 0 for all v ∈ K is identical to the normal-cone inclusion u′ + Au + N<sub>K</sub>(u) ∋ f.
 
-*True by definition.* Rank \#6941. MSC 34G25 (Evolution inclusions), 49J40. arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#1681. MSC 34G25 (Evolution inclusions), 49J40. arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** An evolution variational inequality seeks u(t) ∈ K (a closed convex constraint set in a Hilbert space) satisfying ⟨u′(t) + Au(t) − f(t), v − u(t)⟩ ≥ 0 for all v ∈ K, equivalently the evolution inclusion u′(t) + Au(t) + N<sub>K</sub>(u(t)) ∋ f(t) with normal cone N<sub>K</sub> = ∂I<sub>K</sub>.
 
@@ -3672,7 +3672,7 @@
 
 **Remember:** Small control loops move along Lie brackets \[f<sub>i</sub>, f<sub>j</sub>\], so bracket-generating fields steer everywhere.
 
-*True by definition.* Rank \#3132. MSC 34H05 (Control problems involving ordinary differential equations), 93B05, 93C10. arXiv math.OC, math.DG. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#6362. MSC 34H05 (Control problems involving ordinary differential equations), 93B05, 93C10. arXiv math.OC, math.DG. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** For a driftless nonlinear control ODE x′ = ∑<sub>i=1</sub><sup>m</sup> u<sub>i</sub> f<sub>i</sub>(x) on a connected manifold M, the control Lie algebra Lie(f<sub>1</sub>, …, f<sub>m</sub>) is the closure of {f<sub>1</sub>, …, f<sub>m</sub>} under iterated Lie brackets \[X, Y\] = (DY)X − (DX)Y.
 
@@ -3691,7 +3691,7 @@
 
 **Remember:** Requiring inf<sub>u</sub> (∇V·f(x, u)) &lt; 0 for x ≠ 0 guarantees a stabilizing feedback u(x) via Sontag's explicit formula.
 
-*Makes the theorem clean to state or prove.* Rank \#3153. MSC 34H15 (Stabilization of solutions to ordinary differential equations), 93D05, 93D15. arXiv math.OC, math.DS. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#6244. MSC 34H15 (Stabilization of solutions to ordinary differential equations), 93D05, 93D15. arXiv math.OC, math.DS. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A smooth positive-definite radially unbounded function V(x) is a control Lyapunov function (CLF) for x′ = f(x, u) if inf<sub>u</sub> (∇V(x)·f(x, u)) &lt; 0 for every x ≠ 0 (plus the small-control property as x → 0).
 
@@ -3710,7 +3710,7 @@
 
 **Remember:** A coordinate diffeomorphism plus invertible feedback cancels nonlinearities into a controllable linear ODE.
 
-*True by definition.* Rank \#5069. MSC 34H15 (Stabilization of solutions to ordinary differential equations), 93B18, 93C10. arXiv math.OC, cs.SY. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#3568. MSC 34H15 (Stabilization of solutions to ordinary differential equations), 93B18, 93C10. arXiv math.OC, cs.SY. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A control-affine ODE x′ = f(x) + g(x)u is feedback linearizable if there exist a diffeomorphism z = Φ(x) and invertible static feedback u = α(x) + β(x)v converting it identically into a controllable linear Brunovský integrator chain z′ = Az + Bv.
 
@@ -3729,7 +3729,7 @@
 
 **Remember:** Expressing x and u algebraically from a flat output y and its derivatives reduces planning to curve fitting.
 
-*True by definition.* Rank \#7781. MSC 34H05 (Control problems involving ordinary differential equations), 93C10. arXiv math.OC, cs.SY. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#8374. MSC 34H05 (Control problems involving ordinary differential equations), 93C10. arXiv math.OC, cs.SY. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A nonlinear control ODE x′ = f(x, u) with m inputs is differentially flat if there exists an m-dimensional flat output y = h(x, u, u′, …, u<sup>(r)</sup>) such that both x and u are explicit algebraic functions of y and finitely many of its time derivatives.
 
@@ -3748,7 +3748,7 @@
 
 **Remember:** Ergodic visits near an unstable periodic orbit let tiny Poincaré-map kicks hit its stable manifold.
 
-*Makes the theorem clean to state or prove.* Rank \#7810. MSC 34H10 (Chaos control for problems involving ordinary differential equations), 37D45. arXiv nlin.CD, math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#8016. MSC 34H10 (Chaos control for problems involving ordinary differential equations), 37D45. arXiv nlin.CD, math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Ott–Grebogi–Yorke (OGY) chaos-control method linearizes the Poincaré return map x<sub>n+1</sub> = F(x<sub>n</sub>, p) around a saddle fixed point x\*(p<sub>0</sub>) corresponding to an unstable periodic orbit and applies small parameter perturbations δp<sub>n</sub> so that x<sub>n+1</sub> lands on the local stable subspace.
 
@@ -3767,7 +3767,7 @@
 
 **Remember:** Discontinuous switching u = −M sgn(s) drives s(x) to 0 in finite time, locking trajectories onto a robust manifold.
 
-*Makes the theorem clean to state or prove.* Rank \#7833. MSC 34H15 (Stabilization of solutions to ordinary differential equations), 93B12, 34A36. arXiv math.OC, cs.SY. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#7462. MSC 34H15 (Stabilization of solutions to ordinary differential equations), 93B12, 34A36. arXiv math.OC, cs.SY. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Sliding mode control designs a stable lower-dimensional sliding manifold s(x) = 0 and applies a discontinuous feedback law (such as u = u<sub>eq</sub>(x) − M sgn(s(x))) enforcing the reachability inequality s(x) s′(x) ≤ −η\|s(x)\|.
 
@@ -3786,7 +3786,7 @@
 
 **Remember:** Treating each cascaded state as a virtual control for the layer above builds a global Lyapunov law by induction.
 
-*True by definition.* Rank \#8645. MSC 34H15 (Stabilization of solutions to ordinary differential equations), 93D15. arXiv math.OC, cs.SY. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#9523. MSC 34H15 (Stabilization of solutions to ordinary differential equations), 93D15. arXiv math.OC, cs.SY. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For a strict-feedback cascade x<sub>1</sub>′ = f<sub>1</sub>(x<sub>1</sub>) + g<sub>1</sub>(x<sub>1</sub>)x<sub>2</sub>, …, x<sub>n</sub>′ = f<sub>n</sub>(x) + g<sub>n</sub>(x)u, backstepping recursively chooses a virtual stabilizing control α<sub>k</sub>(x<sub>1</sub>, …, x<sub>k</sub>) for x<sub>k+1</sub> and augments the Lyapunov function by V<sub>k+1</sub> = V<sub>k</sub> + ½(x<sub>k+1</sub> − α<sub>k</sub>)<sup>2</sup>.
 
@@ -3805,7 +3805,7 @@
 
 **Remember:** Adding K(x(t − τ) − x(t)) at the target period τ vanishes on the orbit yet stabilizes chaos without a model.
 
-*True by definition.* Rank \#9293. MSC 34H10 (Chaos control for problems involving ordinary differential equations), 34K35. arXiv nlin.CD, math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#12084. MSC 34H10 (Chaos control for problems involving ordinary differential equations), 34K35. arXiv nlin.CD, math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Pyragas time-delayed feedback control injects the continuous noninvasive signal u(t) = K(x(t − τ) − x(t)) into a chaotic ODE x′ = f(x) + u(t), where τ is the period of a target unstable periodic orbit.
 
@@ -3824,7 +3824,7 @@
 
 **Remember:** Quadratic and cubic feedback directly assign resonant normal-form coefficients on the center manifold.
 
-*Makes the theorem clean to state or prove.* Rank \#9323. MSC 34H20 (Bifurcation control of ordinary differential equations), 34C23, 37G10. arXiv math.OC, math.DS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#3897. MSC 34H20 (Bifurcation control of ordinary differential equations), 34C23, 37G10. arXiv math.OC, math.DS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Near a nonhyperbolic bifurcation with uncontrollable critical eigenvalues, nonlinear bifurcation control applies purely nonlinear feedback u(x) = u<sub>2</sub>(x) + u<sub>3</sub>(x) to alter the resonant quadratic and cubic Poincaré–Dulac normal-form coefficients on the center manifold.
 
@@ -3843,7 +3843,7 @@
 
 **Remember:** Adding w′ = x − dw makes feedback u = h(x − dw) vanish at every equilibrium while taming bifurcations.
 
-*True by definition.* Rank \#10054. MSC 34H20 (Bifurcation control of ordinary differential equations), 34C23. arXiv math.OC, math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#12232. MSC 34H20 (Bifurcation control of ordinary differential equations), 34C23. arXiv math.OC, math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In bifurcation control, a washout-filter controller appends a stable high-pass filter w′ = x<sub>k</sub> − dw (d &gt; 0) with zero static gain and feeds back u = h(x<sub>k</sub> − dw) (where h(0) = 0) into the parameterized ODE x′ = f(x, μ, u).
 
@@ -3862,7 +3862,7 @@
 
 **Remember:** Encoding the delay rule in D(A) = {φ ∈ C¹ : φ′(0) = Lφ} of Aφ = φ′ turns a linear DDE into a C₀-semigroup.
 
-*Makes the theorem clean to state or prove.* Rank \#3173. MSC 34K08 (Spectral theory of functional-differential operators), 47D06. arXiv math.DS, math.FA. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#7498. MSC 34K08 (Spectral theory of functional-differential operators), 47D06. arXiv math.DS, math.FA. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The solution semigroup T(t)φ = x<sub>t</sub> of a linear autonomous retarded DDE x′(t) = L(x<sub>t</sub>) on C(\[−τ, 0\]; ℝⁿ) has infinitesimal generator (Aφ)(θ) = φ′(θ) with domain D(A) = {φ ∈ C¹(\[−τ, 0\]) : φ′(0) = L(φ)}.
 
@@ -3880,7 +3880,7 @@
 
 **Remember:** Writing neutral FDEs as (d/dt) D(x<sub>t</sub>) = f(x<sub>t</sub>) with D atomic at 0 avoids x′(t − τ) and restores C⁰ well-posedness.
 
-*Makes the theorem clean to state or prove.* Rank \#3195. MSC 34K40 (Neutral functional-differential equations), 34K05. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#4051. MSC 34K40 (Neutral functional-differential equations), 34K05. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Hale's canonical neutral functional-differential equation (NFDE) has the form (d/dt) D(x<sub>t</sub>) = f(t, x<sub>t</sub>), where the linear difference operator D(φ) = φ(0) − g(φ) is atomic at 0 (meaning g(φ) = ∫<sub>−τ</sub><sup>0</sup> dμ(θ) φ(θ) puts zero mass at θ = 0).
 
@@ -3898,7 +3898,7 @@
 
 **Remember:** Projecting a nonlinear DDE onto its center subspace via Hale's adjoint pairing yields finite ODE normal forms.
 
-*Makes the theorem clean to state or prove.* Rank \#4097. MSC 34K17 (Transformation and reduction of functional-differential equations and systems, normal forms), 34K18, 34K19. arXiv math.DS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#3394. MSC 34K17 (Transformation and reduction of functional-differential equations and systems, normal forms), 34K18, 34K19. arXiv math.DS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Writing x<sub>t</sub> = Φ z(t) + y<sub>t</sub> along the spectral splitting C = P<sub>0</sub> ⊕ Q<sub>0</sub> (where P<sub>0</sub> spans the finitely many imaginary eigenvalues), the reduced center-manifold ODE is z′ = B z + Ψ(0) f(Φ z + h(z)), where Ψ is the biorthogonal adjoint basis.
 
@@ -3916,7 +3916,7 @@
 
 **Remember:** Shifting to z(t) = x(t) + ∫<sub>t−τ</sub><sup>t</sup> e<sup>A(t−s−τ)</sup> Bu(s) ds turns input-delayed control into an exact delay-free ODE.
 
-*Makes the theorem clean to state or prove.* Rank \#4117. MSC 34K35 (Control problems for functional-differential equations), 93B52. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#8486. MSC 34K35 (Control problems for functional-differential equations), 93B52. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a linear control system with input delay x′(t) = A x(t) + B u(t − τ), Artstein's reduction defines the shifted predictor coordinate z(t) = x(t) + ∫<sub>t−τ</sub><sup>t</sup> e<sup>A(t − s − τ)</sup> B u(s) ds (equivalently e<sup>−Aτ</sup> x(t + τ)).
 
@@ -3935,7 +3935,7 @@
 
 **Remember:** Splitting C(\[−τ, 0\]) = P\_Λ ⊕ Q\_Λ separates all finitely many modes Re λ ≥ γ from the exponentially decaying tail.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#5089. MSC 34K08 (Spectral theory of functional-differential operators), 34K19. arXiv math.DS, math.FA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10452. MSC 34K08 (Spectral theory of functional-differential operators), 34K19. arXiv math.DS, math.FA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For any real cut-off γ, let Λ = {λ ∈ σ(A) : Re λ ≥ γ} (necessarily finite for retarded DDEs); the Riesz spectral projection onto Λ splits the history space as C = P\_Λ ⊕ Q\_Λ into T(t)-invariant subspaces with dim P\_Λ &lt; ∞.
 
@@ -3953,7 +3953,7 @@
 
 **Remember:** Graphing delay orbits over the finite-dimensional center/unstable subspace P\_Λ keeps invariant manifolds finite.
 
-*Makes the theorem clean to state or prove.* Rank \#5114. MSC 34K19 (Invariant manifolds of functional-differential equations), 37D10. arXiv math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#9550. MSC 34K19 (Invariant manifolds of functional-differential equations), 37D10. arXiv math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Near an equilibrium of a C<sup>k</sup> retarded DDE x′(t) = L(x<sub>t</sub>) + g(x<sub>t</sub>), a local center (or unstable) manifold is a positively invariant C<sup>k</sup> graph W = {φ<sub>P</sub> + h(φ<sub>P</sub>) : φ<sub>P</sub> ∈ P\_Λ} over the finite-dimensional spectral subspace P\_Λ ⊂ C(\[−τ, 0\]).
 
@@ -3971,7 +3971,7 @@
 
 **Remember:** Pairing linear decay with humped delayed feedback yields chaotic attractors whose Lyapunov dimension grows with τ.
 
-*Makes the theorem clean to state or prove.* Rank \#5136. MSC 34K23 (Complex (chaotic) behavior of solutions to functional-differential equations), 34K60, 37D45. arXiv math.DS, nlin.CD. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#9222. MSC 34K23 (Complex (chaotic) behavior of solutions to functional-differential equations), 34K60, 37D45. arXiv math.DS, nlin.CD. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Mackey–Glass equation P′(t) = β P(t − τ)/(1 + P(t − τ)<sup>n</sup>) − γ P(t) combines linear decay with a non-monotone (unimodal) delayed production term; its Kaplan–Yorke Lyapunov dimension D<sub>KY</sub> estimates the strange attractor's fractal dimension from its ordered Lyapunov exponents.
 
@@ -3990,7 +3990,7 @@
 
 **Remember:** Hale's bilinear pairing ⟨ψ, φ⟩ between backward and forward histories makes DDE spectral projections explicit.
 
-*Makes the theorem clean to state or prove.* Rank \#6071. MSC 34K06 (Linear functional-differential equations), 34K08. arXiv math.DS, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#10967. MSC 34K06 (Linear functional-differential equations), 34K08. arXiv math.DS, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** For x′(t) = ∫<sub>−τ</sub><sup>0</sup> dη(θ) x(t + θ), Hale's bilinear pairing between ψ ∈ C(\[0, τ\]; ℝ<sup>n\*</sup>) and φ ∈ C(\[−τ, 0\]; ℝⁿ) is ⟨ψ, φ⟩ = ψ(0)φ(0) − ∫<sub>−τ</sub><sup>0</sup> ∫<sub>0</sub><sup>θ</sup> ψ(ξ − θ) dη(θ) φ(ξ) dξ.
 
@@ -4008,7 +4008,7 @@
 
 **Remember:** If v′ ≤ −αv + β sup<sub>\[t−τ,t\]</sub> v (α &gt; β &gt; 0), then v decays exponentially at the positive root of γ = α − β e<sup>γτ</sup>.
 
-*True by definition.* Rank \#6096. MSC 34K12 (Growth, boundedness, comparison of solutions to functional-differential equations), 34K20, 34K38. arXiv math.CA, math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#10670. MSC 34K12 (Growth, boundedness, comparison of solutions to functional-differential equations), 34K20, 34K38. arXiv math.CA, math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Halanay's delay differential inequality is the scalar bound D⁺v(t) ≤ −α v(t) + β sup<sub>s ∈ \[t−τ, t\]</sub> v(s) for a nonnegative continuous function v(t) with constants α &gt; β &gt; 0.
 
@@ -4026,7 +4026,7 @@
 
 **Remember:** Writing u′ = Au + F(u<sub>t</sub>) via the C₀-semigroup Duhamel integral handles unbounded PDE operators with delay cleanly.
 
-*Makes the theorem clean to state or prove.* Rank \#6120. MSC 34K30 (Functional-differential equations in abstract spaces), 35R10, 47D06. arXiv math.AP, math.DS. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#9412. MSC 34K30 (Functional-differential equations in abstract spaces), 35R10, 47D06. arXiv math.AP, math.DS. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For an infinitesimal generator A of a C₀-semigroup S(t) on a Banach space X and a Lipschitz delay functional F : C(\[−τ, 0\]; X) → X, a mild solution of u′(t) = A u(t) + F(u<sub>t</sub>) satisfies u(t) = S(t)φ(0) + ∫<sub>0</sub><sup>t</sup> S(t − s) F(u<sub>s</sub>) ds.
 
@@ -4045,7 +4045,7 @@
 
 **Remember:** Solving X′ = L(X<sub>t</sub>) from the step jump X(0) = I solves every forced linear DDE by convolution ∫ X(t−s)g(s) ds.
 
-*Makes the theorem clean to state or prove.* Rank \#6968. MSC 34K06 (Linear functional-differential equations), 34K05. arXiv math.CA, math.DS. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#11865. MSC 34K06 (Linear functional-differential equations), 34K05. arXiv math.CA, math.DS. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For a linear autonomous DDE x′(t) = L(x<sub>t</sub>), the fundamental matrix solution X(t) solves X′(t) = L(X<sub>t</sub>) for t &gt; 0 with discontinuous initial matrix X(0) = I and X(s) = 0 for s ∈ \[−τ, 0).
 
@@ -4063,7 +4063,7 @@
 
 **Remember:** Choosing V(x<sub>t</sub>) = xᵀPx + ∫<sub>t−τ</sub><sup>t</sup> xᵀQx ds turns delay-stability verification into solving a finite convex LMI.
 
-*Makes the theorem clean to state or prove.* Rank \#6994. MSC 34K20 (Stability theory of functional-differential equations), 34K35, 93D09. arXiv math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#9627. MSC 34K20 (Stability theory of functional-differential equations), 34K35, 93D09. arXiv math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For x′(t) = A<sub>0</sub> x(t) + A<sub>1</sub> x(t − τ), the quadratic Lyapunov–Krasovskii functional V(x<sub>t</sub>) = x(t)ᵀ P x(t) + ∫<sub>t−τ</sub><sup>t</sup> x(s)ᵀ Q x(s) ds (with symmetric P, Q &gt; 0) has derivative V′(x<sub>t</sub>) = \[x(t); x(t − τ)\]ᵀ M(P, Q) \[x(t); x(t − τ)\].
 
@@ -4082,7 +4082,7 @@
 
 **Remember:** Sending ε → 0 in ε x′ = −x + f(x(t−1)) reduces a smooth DDE to the interval map x<sub>n+1</sub> = f(x<sub>n</sub>) and imports chaos.
 
-*Makes the theorem clean to state or prove.* Rank \#7022. MSC 34K23 (Complex (chaotic) behavior of solutions to functional-differential equations), 34K26, 37E05. arXiv math.DS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#10119. MSC 34K23 (Complex (chaotic) behavior of solutions to functional-differential equations), 34K26, 37E05. arXiv math.DS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In the singularly perturbed delay equation ε x′(t) = −x(t) + f(x(t − 1)) with 0 &lt; ε ≪ 1, setting ε = 0 yields the discrete-time continuous difference equation x(t) = f(x(t − 1)), iterating the 1D map f on each unit interval \[n, n + 1\].
 
@@ -4100,7 +4100,7 @@
 
 **Remember:** Adding K(x(t − T) − x(t)) vanishes on any T-periodic orbit while pushing its Floquet multipliers inside the disk.
 
-*True by definition.* Rank \#7045. MSC 34K35 (Control problems for functional-differential equations), 34K13, 37D45. arXiv nlin.CD, math.OC. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#6349. MSC 34K35 (Control problems for functional-differential equations), 34K13, 37D45. arXiv nlin.CD, math.OC. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Pyragas time-delayed feedback control modifies a dynamical system x′(t) = f(x(t)) to x′(t) = f(x(t)) + K(x(t − T) − x(t)), where T is the exact period of a target unstable periodic orbit x\*(t).
 
@@ -4119,7 +4119,7 @@
 
 **Remember:** Advancing histories by one period T ≥ τ defines a compact monodromy operator with isolated Floquet multipliers.
 
-*Makes the theorem clean to state or prove.* Rank \#7859. MSC 34K06 (Linear functional-differential equations), 34K13. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#6773. MSC 34K06 (Linear functional-differential equations), 34K13. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a T-periodic linear retarded DDE x′(t) = L(t) x<sub>t</sub>, the monodromy operator U(T) : C(\[−τ, 0\]) → C(\[−τ, 0\]) maps each initial history φ to the solution segment x<sub>T</sub>.
 
@@ -4137,7 +4137,7 @@
 
 **Remember:** Demanding f<sub>i</sub>(φ) ≤ f<sub>i</sub>(ψ) when φ ≤ ψ and φ<sub>i</sub>(0) = ψ<sub>i</sub>(0) preserves cone order for cooperative delay comparison.
 
-*True by definition.* Rank \#7877. MSC 34K12 (Growth, boundedness, comparison of solutions to functional-differential equations), 34C12. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3639. MSC 34K12 (Growth, boundedness, comparison of solutions to functional-differential equations), 34C12. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A delay system x′(t) = f(x<sub>t</sub>) satisfies the quasimonotone (Kamke–Smith) condition if whenever φ(s) ≤ ψ(s) componentwise on \[−τ, 0\] and φ<sub>i</sub>(0) = ψ<sub>i</sub>(0), we have f<sub>i</sub>(φ) ≤ f<sub>i</sub>(ψ).
 
@@ -4155,7 +4155,7 @@
 
 **Remember:** Requiring zeros to be spaced wider than τ isolates the unique fundamental periodic orbit of negative-feedback DDEs.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#7903. MSC 34K13 (Periodic solutions to functional-differential equations), 34K11. arXiv math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12270. MSC 34K13 (Periodic solutions to functional-differential equations), 34K11. arXiv math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A periodic solution x(t) of a scalar negative-feedback DDE x′(t) = −μ x(t) + f(x(t − τ)) (with u f(u) &lt; 0) is slowly oscillating (an SOP) if every pair of consecutive zeros z<sub>1</sub> &lt; z<sub>2</sub> satisfies z<sub>2</sub> − z<sub>1</sub> &gt; τ.
 
@@ -4173,7 +4173,7 @@
 
 **Remember:** Tracing det(iωI − A − B e<sup>−iωτ</sup>) = 0 splits parameter space into stability cells and locates stability switches.
 
-*Makes the theorem clean to state or prove.* Rank \#7929. MSC 34K18 (Bifurcation theory of functional-differential equations), 34K20. arXiv math.DS, math.OC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#5123. MSC 34K18 (Bifurcation theory of functional-differential equations), 34K20. arXiv math.DS, math.OC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The D-subdivision (stability-crossing) hypersurface of a linear DDE is the parameter locus where the characteristic quasipolynomial has a purely imaginary root λ = iω, partitioning parameter space into connected regions with constant numbers of unstable roots.
 
@@ -4192,7 +4192,7 @@
 
 **Remember:** Diagonalizing the graph Laplacian splits delay-network synchronization into one DDE per Laplacian eigenvalue.
 
-*Makes the theorem clean to state or prove.* Rank \#7956. MSC 34K24 (Synchronization of functional-differential equations), 34D06. arXiv math.DS, nlin.CD. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#9797. MSC 34K24 (Synchronization of functional-differential equations), 34D06. arXiv math.DS, nlin.CD. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For N identical oscillators coupled with delay τ via a graph Laplacian L, the delayed master stability function Λ(α) is the largest Lyapunov exponent of the single variational DDE δ′(t) = Df(s(t)) δ(t) − α Dg(s(t − τ)) δ(t − τ) evaluated at α = κ λ<sub>k</sub>.
 
@@ -4211,7 +4211,7 @@
 
 **Remember:** Checking rank\[λI − A<sub>0</sub> − A<sub>1</sub> e<sup>−λτ</sup>, B\] = n at all unstable roots Re λ ≥ 0 decides delay stabilizability exactly.
 
-*True by definition.* Rank \#7988. MSC 34K35 (Control problems for functional-differential equations), 93B05. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#11231. MSC 34K35 (Control problems for functional-differential equations), 93B05. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A linear delay control system x′(t) = A<sub>0</sub> x(t) + A<sub>1</sub> x(t − τ) + B u(t) is spectrally controllable if every finite-dimensional spectral projection onto an eigenvalue λ of the delay generator is controllable, equivalently rank\[λI − A<sub>0</sub> − A<sub>1</sub> e<sup>−λτ</sup>, B\] = n for all λ ∈ ℂ.
 
@@ -4229,7 +4229,7 @@
 
 **Remember:** Checking det(iωI − A<sub>0</sub> − A<sub>1</sub> e<sup>−iθ</sup>) ≠ 0 for all real ω, θ certifies stability for every τ ≥ 0 without knowing τ.
 
-*Rules out counterexamples.* Rank \#8675. MSC 34K20 (Stability theory of functional-differential equations), 34K06. arXiv math.OC, math.DS. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#11949. MSC 34K20 (Stability theory of functional-differential equations), 34K06. arXiv math.OC, math.DS. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A linear delay system x′(t) = A<sub>0</sub> x(t) + A<sub>1</sub> x(t − τ) is delay-independent stable if all characteristic roots lie in Re λ &lt; 0 for every τ ≥ 0, and delay-dependent stable if stability holds only on a bounded window 0 ≤ τ &lt; τ<sub>max</sub>.
 
@@ -4247,7 +4247,7 @@
 
 **Remember:** Excluding imaginary quasipolynomial roots conjugates a nonlinear DDE locally to its linear delay semigroup.
 
-*Rules out counterexamples.* Rank \#8704. MSC 34K25 (Asymptotic theory of functional-differential equations), 34K19. arXiv math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#11765. MSC 34K25 (Asymptotic theory of functional-differential equations), 34K19. arXiv math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An equilibrium x\* = 0 of a retarded DDE x′(t) = L(x<sub>t</sub>) + g(x<sub>t</sub>) is hyperbolic if its characteristic quasipolynomial det(λI − L(e<sup>λ·</sup>I)) = 0 has no roots on the imaginary axis Re λ = 0.
 
@@ -4265,7 +4265,7 @@
 
 **Remember:** Proportional scaling 0 &lt; q &lt; 1 in y′(t) = ay(t) + by(qt) creates unbounded delay governed by Dirichlet asymptotics.
 
-*Makes the theorem clean to state or prove.* Rank \#8729. MSC 34K25 (Asymptotic theory of functional-differential equations), 34K06. arXiv math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#12499. MSC 34K25 (Asymptotic theory of functional-differential equations), 34K06. arXiv math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The pantograph equation is the linear functional-differential equation y′(t) = a y(t) + b y(q t) with constant scaling 0 &lt; q &lt; 1, whose effective delay (1 − q)t grows linearly without bound as t → ∞.
 
@@ -4283,7 +4283,7 @@
 
 **Remember:** Applying the Itô generator LV to a history functional V(X<sub>t</sub>) proves mean-square and almost-sure SDDE decay.
 
-*Makes the theorem clean to state or prove.* Rank \#8758. MSC 34K50 (Stochastic functional-differential equations), 34K20, 60H10. arXiv math.PR, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#8200. MSC 34K50 (Stochastic functional-differential equations), 34K20, 60H10. arXiv math.PR, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For an Itô stochastic DDE dX(t) = f(X<sub>t</sub>) dt + g(X<sub>t</sub>) dW(t), the infinitesimal Itô operator LV(φ) adds the second-order trace term ½ tr(g(φ)ᵀ V<sub>xx</sub> g(φ)) to the deterministic Lyapunov–Krasovskii (or Razumikhin) derivative.
 
@@ -4301,7 +4301,7 @@
 
 **Remember:** Discretizing space into lattice ODEs u<sub>n</sub>′ = d Δ u<sub>n</sub> + f(u<sub>n</sub>) yields a mixed-type wave FDE exhibiting wave pinning.
 
-*Makes the theorem clean to state or prove.* Rank \#9345. MSC 34K31 (Lattice functional-differential equations), 34K16, 37L60. arXiv math.DS, math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#11120. MSC 34K31 (Lattice functional-differential equations), 34K16, 37L60. arXiv math.DS, math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A lattice differential equation evolves site states u<sub>n</sub>(t) (n ∈ ℤ) via nearest-neighbor or delayed coupling u<sub>n</sub>′(t) = d(u<sub>n+1</sub>(t) − 2u<sub>n</sub>(t) + u<sub>n−1</sub>(t)) + f(u<sub>n</sub>(t)), whose traveling waves u<sub>n</sub>(t) = φ(n − ct) satisfy a mixed-type advance-delay FDE.
 
@@ -4320,7 +4320,7 @@
 
 **Remember:** Point dissipativity plus Arzelà–Ascoli smoothing for t ≥ τ produces a compact absorbing set in C(\[−τ, 0\]).
 
-*Makes the theorem clean to state or prove.* Rank \#10081. MSC 34K12 (Growth, boundedness, comparison of solutions to functional-differential equations), 34K19. arXiv math.DS. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#11448. MSC 34K12 (Growth, boundedness, comparison of solutions to functional-differential equations), 34K19. arXiv math.DS. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A retarded DDE semiflow T(t) on C(\[−τ, 0\]) is point dissipative if there exists a bounded ball B ⊂ C(\[−τ, 0\]) such that every initial history φ eventually satisfies T(t)φ ∈ B for all large t.
 
@@ -4338,7 +4338,7 @@
 
 **Remember:** Uniform hyperbolic splittings on C(\[−τ, 0\]) survive small kernel perturbations and preserve unique bounded orbits.
 
-*Makes the theorem clean to state or prove.* Rank \#10103. MSC 34K27 (Perturbations of functional-differential equations), 34D09. arXiv math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#11648. MSC 34K27 (Perturbations of functional-differential equations), 34D09. arXiv math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A non-autonomous linear FDE evolution family U(t, s) on C(\[−τ, 0\]) has an exponential dichotomy on ℝ if projections P(t) split history space into a forward-decaying stable subspace and a backward-extendable, backward-decaying unstable subspace with uniform rate α &gt; 0.
 
@@ -4356,7 +4356,7 @@
 
 **Remember:** Using Caputo's derivative ^C D<sup>α</sup> keeps classical histories φ on \[−τ, 0\] and casts fractional DDEs in Volterra form.
 
-*Makes the theorem clean to state or prove.* Rank \#10125. MSC 34K37 (Functional-differential equations with fractional derivatives), 26A33. arXiv math.CA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#12238. MSC 34K37 (Functional-differential equations with fractional derivatives), 26A33. arXiv math.CA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A Caputo fractional delay differential equation ^C D<sub>0</sub><sup>α</sup> x(t) = f(t, x(t), x(t − τ)) (0 &lt; α ≤ 1) pairs the Caputo derivative (1/Γ(1 − α)) ∫<sub>0</sub><sup>t</sup> (t − s)<sup>−α</sup> x′(s) ds with a standard continuous initial history x(s) = φ(s) on \[−τ, 0\].
 
@@ -4374,7 +4374,7 @@
 
 **Remember:** Discretizing Aφ = φ′ on Chebyshev nodes with boundary row L(φ) yields spectrally accurate DDE characteristic roots.
 
-*Makes the theorem clean to state or prove.* Rank \#10776. MSC 34K07 (Theoretical approximation of solutions to functional-differential equations), 34K08, 65L03. arXiv math.NA, math.DS. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#11958. MSC 34K07 (Theoretical approximation of solutions to functional-differential equations), 34K08, 65L03. arXiv math.NA, math.DS. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Pseudospectral collocation for a linear DDE discretizes the infinitesimal generator (Aφ)(θ) = φ′(θ) on N + 1 Chebyshev nodes θ<sub>j</sub> ∈ \[−τ, 0\] using the polynomial differentiation matrix, replacing the top row at θ<sub>0</sub> = 0 by the boundary condition φ′(0) = L(φ).
 
@@ -4392,7 +4392,7 @@
 
 **Remember:** Putting lag τ into Kuramoto coupling turns collective frequency Ω into Ω = ω<sub>0</sub> − K sin(Ωτ) with multistability.
 
-*Makes the theorem clean to state or prove.* Rank \#10792. MSC 34K24 (Synchronization of functional-differential equations), 34C15. arXiv nlin.AO, math.DS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#9836. MSC 34K24 (Synchronization of functional-differential equations), 34C15. arXiv nlin.AO, math.DS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In the time-delayed Kuramoto model θ<sub>i</sub>′(t) = ω<sub>i</sub> + (K/N) ∑<sub>j</sub> sin(θ<sub>j</sub>(t − τ) − θ<sub>i</sub>(t)), a globally phase-locked state θ<sub>i</sub>(t) = Ω t + φ<sub>i</sub> satisfies the transcendental frequency-locking equation Ω = ω<sub>0</sub> − K sin(Ω τ).
 
@@ -4410,7 +4410,7 @@
 
 **Remember:** Separating fast ε y′ = g(x<sub>t</sub>, y<sub>t</sub>) from slow delay states collapses stiff DDEs onto an attracting slow manifold.
 
-*Makes the theorem clean to state or prove.* Rank \#10820. MSC 34K26 (Singular perturbations of functional-differential equations), 34E15. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#13148. MSC 34K26 (Singular perturbations of functional-differential equations), 34E15. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A singularly perturbed FDE splits into slow variables x′(t) = f(x<sub>t</sub>, y<sub>t</sub>) and fast variables ε y′(t) = g(x<sub>t</sub>, y<sub>t</sub>) (0 &lt; ε ≪ 1), whose formal ε = 0 limit couples a retarded DDE to an algebraic or continuous-time difference constraint 0 = g(x<sub>t</sub>, y<sub>t</sub>).
 
@@ -4428,7 +4428,7 @@
 
 **Remember:** Decomposing E x′ = Ax + Bx(t−τ) via its matrix pencil identifies consistent histories and impulse-free solutions.
 
-*Rules out counterexamples.* Rank \#10849. MSC 34K32 (Implicit functional-differential equations), 34A09. arXiv math.CA, math.NA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#12635. MSC 34K32 (Implicit functional-differential equations), 34A09. arXiv math.CA, math.NA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A linear delay differential-algebraic equation (delay DAE) has the implicit form E x′(t) = A x(t) + B x(t − τ) with singular leading matrix E, coupling differential variables with algebraic constraints that depend on delayed states.
 
@@ -4446,7 +4446,7 @@
 
 **Remember:** Averaging x′ = ε f(t, x<sub>t</sub>) freezes x<sub>t</sub> to constant x(t), approximating slow delay drift by an ODE for O(1/ε) time.
 
-*Makes the theorem clean to state or prove.* Rank \#10874. MSC 34K33 (Averaging for functional-differential equations), 34C29. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#11788. MSC 34K33 (Averaging for functional-differential equations), 34C29. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a slowly varying FDE x′(t) = ε f(t, x<sub>t</sub>) (0 &lt; ε ≪ 1), the averaged ODE is y′(t) = ε f̄(y(t)), where f̄(y) = lim<sub>T→∞</sub> (1/T) ∫<sub>0</sub><sup>T</sup> f(t, ŷ) dt evaluates f on the constant history ŷ(s) ≡ y.
 
@@ -4465,7 +4465,7 @@
 
 **Remember:** Enlarging state space to piecewise-continuous segments PC(\[−τ, 0\]) carries jump impulses through delay memory.
 
-*Makes the theorem clean to state or prove.* Rank \#10902. MSC 34K45 (Functional-differential equations with impulses), 34A37. arXiv math.CA, math.DS. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#11006. MSC 34K45 (Functional-differential equations with impulses), 34A37. arXiv math.CA, math.DS. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An impulsive FDE pairs continuous evolution x′(t) = f(t, x<sub>t</sub>) (t ≠ t<sub>k</sub>) with discrete state jumps Δx(t<sub>k</sub>) = I<sub>k</sub>(x<sub>t<sub>k</sub><sup>−</sup></sub>) at impulse times t<sub>k</sub>, evolving on the Banach space PC(\[−τ, 0\]) of piecewise-continuous functions with finite left and right limits.
 
@@ -4484,7 +4484,7 @@
 
 **Remember:** Augmenting Volterra's log Lyapunov function with a Krasovskii integral gives sharp delayed predator–prey bounds.
 
-*Makes the theorem clean to state or prove.* Rank \#10921. MSC 34K60 (Qualitative investigation and simulation of models involving functional-differential equations), 34K20, 92D25. arXiv q-bio.PE, math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#10527. MSC 34K60 (Qualitative investigation and simulation of models involving functional-differential equations), 34K20, 92D25. arXiv q-bio.PE, math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Volterra's integro-differential predator–prey system replaces instantaneous predation feedback with a distributed memory integral ∫<sub>−∞</sub><sup>t</sup> K(t − s) x(s) ds representing biomass conversion or maturation lags.
 
@@ -4503,7 +4503,7 @@
 
 **Remember:** Pairing Runge–Kutta steps with dense interpolants and breaking-point tracking preserves full order for DDEs.
 
-*Makes the theorem clean to state or prove.* Rank \#11322. MSC 34K07 (Theoretical approximation of solutions to functional-differential equations), 65L03. arXiv math.NA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#6111. MSC 34K07 (Theoretical approximation of solutions to functional-differential equations), 65L03. arXiv math.NA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A continuous Runge–Kutta method for DDEs pairs a discrete step formula with a uniform-order polynomial interpolant u(t<sub>n</sub> + θh) on \[t<sub>n</sub>, t<sub>n+1</sub>\] to evaluate delayed arguments x(t − τ) at arbitrary off-mesh times.
 
@@ -4521,7 +4521,7 @@
 
 **Remember:** Factoring out the Fredholm kernel ker L reduces resonant nonlinear functional BVPs to homotopy a priori bounds.
 
-*Makes the theorem clean to state or prove.* Rank \#11344. MSC 34K10 (Boundary value problems for functional-differential equations), 47H11. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#7585. MSC 34K10 (Boundary value problems for functional-differential equations), 47H11. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For a linear Fredholm operator L of index zero (such as x′ on periodic or boundary-constrained histories) and an L-compact nonlinear delay operator N, Mawhin's coincidence degree equals the Leray–Schauder degree of I − P − (J Q + K<sub>P</sub>(I − Q))N.
 
@@ -4539,7 +4539,7 @@
 
 **Remember:** Assuming an eventually positive tail forces monotone decay, letting delay-integral ratios prove oscillation.
 
-*True by definition. Confidence: medium.* Rank \#11367. MSC 34K11 (Oscillation theory of functional-differential equations). arXiv math.CA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition. Confidence: medium.* Rank \#10829. MSC 34K11 (Oscillation theory of functional-differential equations). arXiv math.CA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A solution x(t) is non-oscillatory if it is eventually strictly positive (x(t) &gt; 0 for all t ≥ T) or eventually strictly negative; for negative-feedback DDEs x′(t) + p(t) f(x(t − τ)) = 0 with u f(u) &gt; 0, eventual positivity forces x(t) to be eventually decreasing.
 
@@ -4557,7 +4557,7 @@
 
 **Remember:** Keeping nonzero hull solutions bounded off 0 lifts Bohr almost-periodic delay forcing to unique AP responses.
 
-*Rules out counterexamples.* Rank \#11388. MSC 34K14 (Almost and pseudo-almost periodic solutions to functional-differential equations), 34C27. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#12079. MSC 34K14 (Almost and pseudo-almost periodic solutions to functional-differential equations), 34C27. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A bounded continuous function f : ℝ → ℝⁿ is Bohr almost periodic if for every ε &gt; 0 its ε-translation set {ω : sup<sub>t</sub> \|f(t + ω) − f(t)\| &lt; ε} is relatively dense; a linear DDE satisfies Favard's separation condition if every nontrivial bounded solution of every equation in its hull has inf<sub>t</sub> ‖x<sub>t</sub>‖ &gt; 0.
 
@@ -4575,7 +4575,7 @@
 
 **Remember:** Bounding mode-switch rate by average dwell time τ<sub>a</sub> lets mode-wise Lyapunov–Krasovskii functionals prove stability.
 
-*Makes the theorem clean to state or prove.* Rank \#11411. MSC 34K34 (Hybrid systems of functional-differential equations), 93C30. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#9821. MSC 34K34 (Hybrid systems of functional-differential equations), 93C30. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A switched hybrid delay system x′(t) = f<sub>σ(t)</sub>(x<sub>t</sub>) toggles among subsystems indexed by a piecewise-constant switching signal σ(t); σ has average dwell time τ<sub>a</sub> if the switch count N\_σ(t, s) satisfies N\_σ(t, s) ≤ N<sub>0</sub> + (t − s)/τ<sub>a</sub>.
 
@@ -4593,7 +4593,7 @@
 
 **Remember:** Bounding D⁺V(x) ≤ g(t, V<sub>t</sub>) by a quasimonotone scalar DDE lifts scalar stability bounds straight to vector FDEs.
 
-*Makes the theorem clean to state or prove.* Rank \#11424. MSC 34K38 (Functional-differential inequalities), 34K12. arXiv math.CA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#12878. MSC 34K38 (Functional-differential inequalities), 34K12. arXiv math.CA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A functional-differential inequality takes the form D⁺m(t) ≤ g(t, m<sub>t</sub>) (using the upper right Dini derivative D⁺), where the scalar comparison functional g(t, φ) is nondecreasing in the delayed history φ(s) for s &lt; 0.
 
@@ -4611,7 +4611,7 @@
 
 **Remember:** Convexifying switching jumps in f(x<sub>t</sub>) into Filippov inclusions yields rigorous sliding-mode delay solutions.
 
-*Makes the theorem clean to state or prove.* Rank \#11443. MSC 34K39 (Discontinuous functional-differential equations), 34K09. arXiv math.DS, math.OC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#12199. MSC 34K39 (Discontinuous functional-differential equations), 34K09. arXiv math.DS, math.OC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a discontinuous delay equation x′(t) = f(x(t), x(t − τ)) (such as relay or sliding-mode feedback), Filippov regularization replaces f by the set-valued map F(φ) = ⋂<sub>δ&gt;0</sub> ⋂<sub>μ(N)=0</sub> cl conv f(B\_δ(φ) \\ N), forming a functional-differential inclusion.
 
@@ -4630,7 +4630,7 @@
 
 **Remember:** Testing e<sup>(λt)</sup> in a linear DDE yields an exponential polynomial with only finitely many roots right of any line.
 
-*Makes the theorem clean to state or prove.* Rank \#11945. MSC 34K06 (Linear functional-differential equations), 34K20. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#12917. MSC 34K06 (Linear functional-differential equations), 34K20. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a linear delay differential equation x′(t) = A₀x(t) + A₁x(t − τ), substituting x(t) = e<sup>(λt)</sup>v gives the characteristic equation det(λI − A₀ − A₁e<sup>(−λτ)</sup>) = 0, a transcendental quasipolynomial in λ and e<sup>(−λτ)</sup>.
 
@@ -4649,7 +4649,7 @@
 
 **Remember:** Compact convex upper-semicontinuous history maps F(t, φ) yield FDE inclusion solutions via Kakutani fixed points.
 
-*Rules out counterexamples.* Rank \#11961. MSC 34K09 (Functional-differential inclusions), 34A60. arXiv math.CA, math.OC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#10049. MSC 34K09 (Functional-differential inclusions), 34A60. arXiv math.CA, math.OC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A functional-differential inclusion x′(t) ∈ F(t, x<sub>t</sub>) assigns to each history segment φ a nonempty compact convex set F(t, φ) ⊂ ℝⁿ varying upper semicontinuously in φ and measurably in t.
 
@@ -4667,7 +4667,7 @@
 
 **Remember:** Demanding V′(x(t)) &lt; 0 only when V(x(t)) dominates past values proves DDE stability with a finite-dim V.
 
-*Makes the theorem clean to state or prove.* Rank \#12224. MSC 34K20 (Stability theory of functional-differential equations), 34D20. arXiv math.DS, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#11992. MSC 34K20 (Stability theory of functional-differential equations), 34D20. arXiv math.DS, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a delay equation x′(t) = f(x<sub>t</sub>), a Lyapunov–Krasovskii functional acts on the whole history segment x<sub>t</sub>, while a Razumikhin function is an ordinary function V(x) on ℝⁿ required to decrease only when V(x(t + s)) ≤ qV(x(t)) for all s ∈ \[−τ, 0\] (with some q &gt; 1).
 
@@ -4686,7 +4686,7 @@
 
 **Remember:** Extending Lie generators jointly to (t, x(t), x(t−τ)) isolates delay-preserving symmetries and invariant solutions.
 
-*Makes the theorem clean to state or prove.* Rank \#12237. MSC 34K04 (Symmetries, invariants of functional-differential equations), 34C14. arXiv math.CA, math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#13361. MSC 34K04 (Symmetries, invariants of functional-differential equations), 34C14. arXiv math.CA, math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Lie point symmetry of a delay differential equation x′(t) = f(t, x(t), x(t − τ)) is a one-parameter transformation group on (t, x) that preserves both the differential relation and the delay constraint t\_− = t − τ simultaneously.
 
@@ -4704,7 +4704,7 @@
 
 **Remember:** Requiring τ : 𝕋 → 𝕋 with τ(t) ≤ t to stay inside 𝕋 unifies continuous DDEs and k-step difference equations.
 
-*Makes the theorem clean to state or prove.* Rank \#12247. MSC 34K42 (Functional-differential equations on time scales or measure chains), 34N05. arXiv math.CA. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#13272. MSC 34K42 (Functional-differential equations on time scales or measure chains), 34N05. arXiv math.CA. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A delay dynamic equation on a time scale 𝕋 takes the form y<sup>Δ</sup>(t) = f(t, y(t), y(τ(t))), where the delay map τ : 𝕋 → 𝕋 is rd-continuous, nondecreasing, satisfies τ(t) ≤ t, and maps 𝕋 back into 𝕋.
 
@@ -4722,7 +4722,7 @@
 
 **Remember:** Measurability in t, continuity in φ, and an L¹ domination bound yield absolutely continuous Carathéodory DDEs.
 
-*Rules out counterexamples.* Rank \#12466. MSC 34K05 (General theory of functional-differential equations), 34A36. arXiv math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#13280. MSC 34K05 (General theory of functional-differential equations), 34A36. arXiv math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A delay equation x′(t) = f(t, x<sub>t</sub>) satisfies Carathéodory conditions if f(t, φ) is measurable in t, continuous in φ ∈ C(\[−τ, 0\]), and locally dominated by an integrable function m(t) ∈ L<sup>1</sup><sub>loc</sub>.
 
@@ -4740,7 +4740,7 @@
 
 **Remember:** A functional H(x<sub>t</sub>) with d/dt H(x<sub>t</sub>) = 0 traps delay orbits on level sets and proves boundedness without damping.
 
-*True by definition. Confidence: medium.* Rank \#12954. MSC 34K04 (Symmetries, invariants of functional-differential equations), 34K20. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition. Confidence: medium.* Rank \#11915. MSC 34K04 (Symmetries, invariants of functional-differential equations), 34K20. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A first integral (conserved functional) of an autonomous FDE x′(t) = f(x<sub>t</sub>) is a nonconstant continuous functional H : C(\[−τ, 0\]) → ℝ whose derivative along every solution satisfies (d/dt) H(x<sub>t</sub>) = 0 for all t ≥ 0.
 
@@ -4758,7 +4758,7 @@
 
 **Remember:** The coefficient m(z) making θ + m(z)φ ∈ L² is a Herglotz function whose boundary jumps give the spectral measure.
 
-*Makes the theorem clean to state or prove.* Rank \#1384. MSC 34L05 (General spectral theory of ordinary differential operators), 34B20. arXiv math.SP, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#986. MSC 34L05 (General spectral theory of ordinary differential operators), 34B20. arXiv math.SP, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a singular Sturm–Liouville equation on \[0, ∞) in the limit-point case with fundamental solutions θ(x, z), φ(x, z) at 0, the Weyl–Titchmarsh m-function is the unique holomorphic function on ℂ \\ ℝ such that ψ(x, z) = θ(x, z) + m(z)φ(x, z) belongs to L²(0, ∞).
 
@@ -4777,7 +4777,7 @@
 
 **Remember:** Integrating against generalized eigenfunctions with the Weyl measure turns any singular L into multiplication by λ.
 
-*Makes the theorem clean to state or prove.* Rank \#2508. MSC 34L10 (Eigenfunctions, eigenfunction expansions, completeness of eigenfunctions of ordinary differential operators), 34L05. arXiv math.SP, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#4745. MSC 34L10 (Eigenfunctions, eigenfunction expansions, completeness of eigenfunctions of ordinary differential operators), 34L05. arXiv math.SP, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Given the Weyl–Titchmarsh spectral measure dρ(λ) of a singular Sturm–Liouville operator L on \[0, ∞), the generalized Fourier transform maps f ∈ L²(0, ∞) to F(λ) = ∫<sub>0</sub><sup>∞</sup> f(x) φ(x, λ) dx in L²(ℝ, dρ).
 
@@ -4795,7 +4795,7 @@
 
 **Remember:** Closing τ on C<sub>c</sub><sup>∞</sup> and taking its adjoint traps every self-adjoint boundary realization between T<sub>min</sub> and T<sub>max</sub>.
 
-*Makes the theorem clean to state or prove.* Rank \#3212. MSC 34L05 (General spectral theory of ordinary differential operators), 47E05. arXiv math.SP, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#5315. MSC 34L05 (General spectral theory of ordinary differential operators), 47E05. arXiv math.SP, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** For a formally symmetric differential expression τ on (a, b), the maximal operator T<sub>max</sub> acts on all u ∈ L² with τu ∈ L², while the minimal operator T<sub>min</sub> is the closure of τ restricted to smooth compactly supported functions.
 
@@ -4814,7 +4814,7 @@
 
 **Remember:** Factoring periodic states as e<sup>ikx</sup>u(x) decomposes Hill's operator into compact fibers with band-gap spectra.
 
-*Makes the theorem clean to state or prove.* Rank \#3231. MSC 34L40 (Particular ordinary differential operators (Dirac, one-dimensional Schrödinger, etc.)), 34B30. arXiv math.SP, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#8187. MSC 34L40 (Particular ordinary differential operators (Dirac, one-dimensional Schrödinger, etc.)), 34B30. arXiv math.SP, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For Hill's operator H = −d²/dx² + q(x) with π-periodic real potential q, a Bloch wave has the quasi-periodic form ψ<sub>k</sub>(x) = e<sup>ikx</sup> u<sub>k</sub>(x) with u<sub>k</sub>(x + π) = u<sub>k</sub>(x) and quasimomentum k ∈ \[−1, 1\].
 
@@ -4833,7 +4833,7 @@
 
 **Remember:** Counting L² solutions of (τ ∓ i)u = 0 fixes n\_± ≤ order(τ) and tells instantly when self-adjoint extensions exist.
 
-*True by definition.* Rank \#4145. MSC 34L05 (General spectral theory of ordinary differential operators), 47B25. arXiv math.SP, math.FA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#7768. MSC 34L05 (General spectral theory of ordinary differential operators), 47B25. arXiv math.SP, math.FA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The deficiency indices of a closed symmetric differential operator T<sub>min</sub> of order n are n\_± = dim ker(T<sub>max</sub> ∓ iI), counting linearly independent L² solutions of τu = ±iu (always bounded above by n).
 
@@ -4851,7 +4851,7 @@
 
 **Remember:** Building the Green kernel of (L−z)⁻¹ from left and right L² solutions makes the resolvent compact on \[a, b\].
 
-*Makes the theorem clean to state or prove.* Rank \#5161. MSC 34L05 (General spectral theory of ordinary differential operators), 34B27. arXiv math.SP, math.CA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#7758. MSC 34L05 (General spectral theory of ordinary differential operators), 34B27. arXiv math.SP, math.CA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For z in the resolvent set of a Sturm–Liouville operator L, the resolvent (L − z)⁻¹ acts as an integral operator whose Green kernel G<sub>z</sub>(x, y) = u\_−(min(x, y), z) u\_+(max(x, y), z) / W(u\_+, u\_−) is built from left and right L² solutions and their Wronskian.
 
@@ -4869,7 +4869,7 @@
 
 **Remember:** The resolvent level set ‖(L−z)⁻¹‖ &gt; 1/ε reveals spectral sensitivity of non-normal ODEs missed by eigenvalues.
 
-*Makes the theorem clean to state or prove.* Rank \#5185. MSC 34L16 (Numerical approximation of eigenvalues and of other parts of the spectrum of ordinary differential operators), 34L05, 47A10. arXiv math.SP, math.NA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#8371. MSC 34L16 (Numerical approximation of eigenvalues and of other parts of the spectrum of ordinary differential operators), 34L05, 47A10. arXiv math.SP, math.NA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** For ε &gt; 0, the ε-pseudospectrum σ\_ε(L) of a closed differential operator L is the set of z ∈ ℂ with ‖(L − z)⁻¹‖ &gt; 1/ε, equivalently the union of spectra σ(L + E) over all perturbations with ‖E‖ &lt; ε.
 
@@ -4887,7 +4887,7 @@
 
 **Remember:** Relating incoming and outgoing waves at ±∞ via a 2×2 unitary S-matrix encodes flux conservation and bound states.
 
-*Makes the theorem clean to state or prove.* Rank \#7070. MSC 34L25 (Scattering theory, inverse scattering involving ordinary differential operators), 81U05. arXiv math.SP, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#2599. MSC 34L25 (Scattering theory, inverse scattering involving ordinary differential operators), 81U05. arXiv math.SP, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a short-range 1D potential V(x), matching scattering solutions of −ψ″ + Vψ = k²ψ to e<sup>±ikx</sup> as x → ±∞ defines the 2×2 scattering matrix S(k) with transmission amplitude T(k) and left/right reflection amplitudes R\_±(k).
 
@@ -4905,7 +4905,7 @@
 
 **Remember:** Factoring relativistic energy into a 2×2 first-order Dirac operator yields symmetric spectrum (−∞, −m\] ∪ \[m, ∞).
 
-*Makes the theorem clean to state or prove.* Rank \#7094. MSC 34L40 (Particular ordinary differential operators (Dirac, one-dimensional Schrödinger, etc.)), 81Q10. arXiv math.SP, math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#2544. MSC 34L40 (Particular ordinary differential operators (Dirac, one-dimensional Schrödinger, etc.)), 81Q10. arXiv math.SP, math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The one-dimensional Dirac operator on L²(ℝ; ℂ²) is the first-order matrix differential operator D = −i σ<sub>2</sub> d/dx + m σ<sub>3</sub> + V(x), built from Pauli matrices σ<sub>2</sub>, σ<sub>3</sub> so that the free operator squares to (−d²/dx² + m²)I.
 
@@ -4924,7 +4924,7 @@
 
 **Remember:** Counting Planck cells inside {p² + V(x) ≤ E} gives the exact semiclassical eigenvalue count N(E) of 1D Schrödinger.
 
-*Makes the theorem clean to state or prove.* Rank \#8010. MSC 34L20 (Asymptotic distribution of eigenvalues, asymptotic theory of eigenfunctions for ordinary differential operators), 34L40, 81Q20. arXiv math.SP, math-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#6054. MSC 34L20 (Asymptotic distribution of eigenvalues, asymptotic theory of eigenfunctions for ordinary differential operators), 34L40, 81Q20. arXiv math.SP, math-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a confining 1D Schrödinger operator H = −ℏ² d²/dx² + V(x) with V(x) → +∞ as \|x\| → ∞, the semiclassical phase-space counting function is W(E) = (1/(2πℏ)) ∬<sub>p² + V(x) ≤ E</sub> dx dp = (1/(πℏ)) ∫<sub>V(x)≤E</sub> √(E − V(x)) dx.
 
@@ -4943,7 +4943,7 @@
 
 **Remember:** Using −(\|u′\|<sup>p−2</sup>u′)′ keeps (p−1)-homogeneity so the W<sup>1,p</sup> Rayleigh quotient yields exact nonlinear eigenvalues.
 
-*Makes the theorem clean to state or prove.* Rank \#10153. MSC 34L30 (Nonlinear ordinary differential operators), 34B15. arXiv math.AP, math.CA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#7409. MSC 34L30 (Nonlinear ordinary differential operators), 34B15. arXiv math.AP, math.CA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For 1 &lt; p &lt; ∞, the one-dimensional p-Laplacian is the quasilinear differential operator Δ<sub>p</sub> u = (\|u′\|<sup>p−2</sup> u′)′, whose nonlinear eigenvalue problem −(\|u′\|<sup>p−2</sup> u′)′ = λ \|u\|<sup>p−2</sup> u is the Euler–Lagrange equation of ∫ \|u′\|<sup>p</sup> dx / ∫ \|u\|<sup>p</sup> dx.
 
@@ -4961,7 +4961,7 @@
 
 **Remember:** Relaxing orthonormality to bounded-invertible basis images restores stable expansions for non-self-adjoint ODEs.
 
-*Makes the theorem clean to state or prove.* Rank \#10941. MSC 34L10 (Eigenfunctions, eigenfunction expansions, completeness of eigenfunctions of ordinary differential operators), 47E05. arXiv math.SP, math.FA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#12374. MSC 34L10 (Eigenfunctions, eigenfunction expansions, completeness of eigenfunctions of ordinary differential operators), 47E05. arXiv math.SP, math.FA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A sequence (e<sub>n</sub>) in a Hilbert space H is a Riesz basis if e<sub>n</sub> = U u<sub>n</sub> for an orthonormal basis (u<sub>n</sub>) and a bounded invertible operator U, equivalently obeying c ∑ \|a<sub>n</sub>\|² ≤ ‖∑ a<sub>n</sub> e<sub>n</sub>‖² ≤ C ∑ \|a<sub>n</sub>\|².
 
@@ -4980,7 +4980,7 @@
 
 **Remember:** Matching the boundary Wronskian to det(I + V R<sub>0</sub>(λ)) makes zero order equal algebraic eigenvalue multiplicity.
 
-*True by definition.* Rank \#11456. MSC 34L10 (Eigenfunctions, eigenfunction expansions, completeness of eigenfunctions of ordinary differential operators), 34L15, 47B10. arXiv math.SP, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#7570. MSC 34L10 (Eigenfunctions, eigenfunction expansions, completeness of eigenfunctions of ordinary differential operators), 34L15, 47B10. arXiv math.SP, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a regular differential operator L with trace-class resolvent difference (L − λ)⁻¹ − (L<sub>0</sub> − λ)⁻¹, the perturbation determinant is the Fredholm determinant Δ(λ) = det(I + V(L<sub>0</sub> − λ)⁻¹), which agrees up to a nonzero factor with the boundary Wronskian.
 
@@ -4998,7 +4998,7 @@
 
 **Remember:** Swapping first-order factors in BA + λ to AB + λ satisfies A(BA + λ) = (AB + λ)A, transferring eigenfunctions.
 
-*True by definition. Confidence: medium.* Rank \#12476. MSC 34L10 (Eigenfunctions, eigenfunction expansions, completeness of eigenfunctions of ordinary differential operators). arXiv math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition. Confidence: medium.* Rank \#10979. MSC 34L10 (Eigenfunctions, eigenfunction expansions, completeness of eigenfunctions of ordinary differential operators). arXiv math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let a second-order operator factor as BA + λ, where A and B are first-order linear differential operators with smooth coefficients on an interval. Its Darboux partner AB + λ has the factors swapped, so A(BA + λ) = (AB + λ)A.
 
@@ -5016,7 +5016,7 @@
 
 **Remember:** Flat connections ∇v = 0 on a Riemann surface correspond equivalently to finite-dimensional π₁ representations.
 
-*Makes the theorem clean to state or prove.* Rank \#1396. MSC 34M03 (Linear ordinary differential equations and systems in the complex domain), 32L05. arXiv math.AG, math.CA. Level 3: graduate. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove.* Rank \#4882. MSC 34M03 (Linear ordinary differential equations and systems in the complex domain), 32L05. arXiv math.AG, math.CA. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A connection ∇ on a vector bundle differentiates sections and obeys the product rule ∇(fv) = f′v + f∇v. On a coordinate patch of a curve with a basis, it is ∇v = v′(x) + A(x)v(x) for a matrix of functions A(x), and a section is horizontal when v′(x) + A(x)v(x) = 0. The connection is flat when its curvature is zero, which means that transport of horizontal vectors around small loops is trivial. On a curve there is only one variable, so every holomorphic connection is flat.
 
@@ -5034,7 +5034,7 @@
 
 **Remember:** Splitting growth into m(r, f) + N(r, f) makes m(r, f′/f) = S(r, f) turn meromorphic ODE proofs into short bounds.
 
-*Makes the theorem clean to state or prove.* Rank \#1845. MSC 34M05 (Entire and meromorphic solutions to ordinary differential equations in the complex domain), 30D35. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#2496. MSC 34M05 (Entire and meromorphic solutions to ordinary differential equations in the complex domain), 30D35. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a meromorphic function f on ℂ, the Nevanlinna characteristic T(r, f) = m(r, f) + N(r, f) adds the boundary average m(r, f) of log⁺\|f\| on \|z\| = r to the integrated pole count N(r, f) inside \|z\| ≤ r.
 
@@ -5052,7 +5052,7 @@
 
 **Remember:** Building differential fields from integrals, exponentials, and roots turns quadrature solvability into algebra.
 
-*Makes the theorem clean to state or prove.* Rank \#1863. MSC 34M15 (Algebraic aspects (differential-algebraic, hypertranscendence, group-theoretical) of ordinary differential equations in the complex domain), 12H05. arXiv math.CA, math.AC. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#3711. MSC 34M15 (Algebraic aspects (differential-algebraic, hypertranscendence, group-theoretical) of ordinary differential equations in the complex domain), 12H05. arXiv math.CA, math.AC. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A differential field extension L/K is Liouvillian if it is built by a finite tower K = K<sub>0</sub> ⊂ K<sub>1</sub> ⊂ ⋯ ⊂ K<sub>m</sub> = L where each step adjoins an element algebraic over K<sub>i</sub>, an integral (u′ ∈ K<sub>i</sub>), or an exponential of an integral (u′/u ∈ K<sub>i</sub>).
 
@@ -5070,7 +5070,7 @@
 
 **Remember:** The Möbius-invariant Schwarzian {u<sub>1</sub>/u<sub>2</sub>, z} = 2Q(z) links 2nd-order ODEs directly to Schwarz triangle maps.
 
-*True by definition.* Rank \#2524. MSC 34M15 (Algebraic aspects (differential-algebraic, hypertranscendence, group-theoretical) of ordinary differential equations in the complex domain), 34M03, 30C20. arXiv math.CA, math.CV. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#1915. MSC 34M15 (Algebraic aspects (differential-algebraic, hypertranscendence, group-theoretical) of ordinary differential equations in the complex domain), 34M03, 30C20. arXiv math.CA, math.CV. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Schwarzian derivative of a locally injective holomorphic function f is {f, z} = (f″/f′)′ − ½(f″/f′)², which vanishes identically if and only if f is a Möbius transformation.
 
@@ -5088,7 +5088,7 @@
 
 **Remember:** Making every pole on ℙ¹ (including ∞) regular forces all local characteristic exponents to obey Fuchs's sum rule.
 
-*Rules out counterexamples.* Rank \#3250. MSC 34M03 (Linear ordinary differential equations and systems in the complex domain), 34M35. arXiv math.CA, math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#6698. MSC 34M03 (Linear ordinary differential equations and systems in the complex domain), 34M35. arXiv math.CA, math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A linear ODE on the Riemann sphere ℙ¹ is Fuchsian if every singular point (including z = ∞) is a regular singular point, meaning the coefficient of y<sup>(n−k)</sup> has poles of order at most k at each singularity.
 
@@ -5107,7 +5107,7 @@
 
 **Remember:** Flagging resonances λ<sub>j</sub> = ∑ m<sub>k</sub> λ<sub>k</sub> isolates the only nonlinear terms formal biholomorphisms cannot eliminate.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#3270. MSC 34M35 (Singularities, monodromy and local behavior of solutions to ordinary differential equations in the complex domain, normal forms), 34C20. arXiv math.DS, math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#4572. MSC 34M35 (Singularities, monodromy and local behavior of solutions to ordinary differential equations in the complex domain, normal forms), 34C20. arXiv math.DS, math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a holomorphic vector field z′ = Λ z + O(\|z\|²) near 0 ∈ ℂⁿ with eigenvalues λ<sub>1</sub>, …, λ<sub>n</sub>, a monomial z<sup>m</sup> e<sub>j</sub> (\|m\| ≥ 2) is resonant if the homological divisor λ<sub>j</sub> − ∑ m<sub>k</sub> λ<sub>k</sub> vanishes.
 
@@ -5126,7 +5126,7 @@
 
 **Remember:** Analytic continuation of local solutions around a loop defines monodromy; for v′ = (A/z)v it is exp(2πiA).
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#4166. MSC 34M35 (Singularities, monodromy and local behavior of solutions to ordinary differential equations in the complex domain, normal forms), 32S40. arXiv math.CA, math.AG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#2678. MSC 34M35 (Singularities, monodromy and local behavior of solutions to ordinary differential equations in the complex domain, normal forms), 32S40. arXiv math.CA, math.AG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Take a family of vector spaces with a rule for transporting vectors along paths, where transport depends only on the path up to deformation with fixed endpoints. Transport around a closed loop at x returns to the space at x, so the whole trip is one invertible linear map of that space, called the monodromy of the loop, and in a basis it is the monodromy matrix. For a linear differential equation the spaces are the local solutions, and transport is analytic continuation along the path.
 
@@ -5142,7 +5142,7 @@
 
 **Remember:** Capping poles of y″ + p(z)y′ + q(z)y = 0 at orders 1 and 2 guarantees algebraic growth in every sector.
 
-*Rules out counterexamples.* Rank \#6145. MSC 34M35 (Singularities, monodromy and local behavior of solutions to ordinary differential equations in the complex domain, normal forms). arXiv math.CA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#7111. MSC 34M35 (Singularities, monodromy and local behavior of solutions to ordinary differential equations in the complex domain, normal forms). arXiv math.CA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A singularity of y″ + p(z)y′ + q(z)y = 0 at zero is regular if p has at most a simple pole and q at most a double pole. Equivalently, zp(z) and z²q(z) extend analytically to zero.
 
@@ -5158,7 +5158,7 @@
 
 **Remember:** Listing 3 poles and 6 exponents in a 3×3 P-symbol fixes the ODE and turns Kummer's 24 solutions into shuffles.
 
-*Makes the theorem clean to state or prove.* Rank \#6165. MSC 34M03 (Linear ordinary differential equations and systems in the complex domain), 33C05. arXiv math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#10455. MSC 34M03 (Linear ordinary differential equations and systems in the complex domain), 33C05. arXiv math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Riemann's P-symbol P{a b c; α β γ; α′ β′ γ′; z} denotes the solution space of the unique second-order Fuchsian ODE on ℙ¹ with regular singularities at a, b, c and exponent pairs (α, α′), (β, β′), (γ, γ′) summing to 1.
 
@@ -5176,7 +5176,7 @@
 
 **Remember:** Using f<sup>(k)</sup> ≈ (ν(r)/z)<sup>k</sup> f near maximum-modulus points turns entire-solution ODEs into algebraic order equations.
 
-*Makes the theorem clean to state or prove.* Rank \#6188. MSC 34M05 (Entire and meromorphic solutions to ordinary differential equations in the complex domain), 34M10, 30D20. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#8960. MSC 34M05 (Entire and meromorphic solutions to ordinary differential equations in the complex domain), 34M10, 30D20. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For an entire function f(z) = ∑ a<sub>n</sub> z<sup>n</sup>, the central index ν(r) is the largest index n achieving the maximum term μ(r) = max<sub>k</sub> \|a<sub>k</sub>\| r<sup>k</sup> on the circle \|z\| = r.
 
@@ -5194,7 +5194,7 @@
 
 **Remember:** Defining hypertranscendence as obeying no polynomial ODE P(z, y, …, y<sup>(n)</sup>) = 0 makes Hölder's theorem testable.
 
-*True by definition.* Rank \#8035. MSC 34M15 (Algebraic aspects (differential-algebraic, hypertranscendence, group-theoretical) of ordinary differential equations in the complex domain), 33B15, 12H05. arXiv math.CA, math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5063. MSC 34M15 (Algebraic aspects (differential-algebraic, hypertranscendence, group-theoretical) of ordinary differential equations in the complex domain), 33B15, 12H05. arXiv math.CA, math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A meromorphic function f(z) is differentially algebraic if it satisfies a nontrivial polynomial ODE P(z, f, f′, …, f<sup>(n)</sup>) = 0 over ℂ; otherwise f is differentially transcendental (hypertranscendental).
 
@@ -5212,7 +5212,7 @@
 
 **Remember:** Imposing parity-time symmetry V(−z) = V̄(z̄) on Stokes wedges keeps complex non-Hermitian spectra purely real.
 
-*Makes the theorem clean to state or prove.* Rank \#8064. MSC 34M46 (Spectral theory for ordinary differential operators in the complex domain), 34L40, 81Q12. arXiv math.SP, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#8680. MSC 34M46 (Spectral theory for ordinary differential operators in the complex domain), 34L40, 81Q12. arXiv math.SP, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A complex 1D Schrödinger operator H = −d²/dz² + V(z) on a contour inside two Stokes wedges is PT-symmetric if it commutes with combined spatial reflection P (z ↦ −z) and complex conjugation T, i.e. V(−z) = V̄(z̄).
 
@@ -5231,7 +5231,7 @@
 
 **Remember:** Testing y-degree of y′ = R(z, y) forces any ODE with a transcendental meromorphic solution to be Riccati (deg ≤ 2).
 
-*Rules out counterexamples. Confidence: medium.* Rank \#9375. MSC 34M04 (Nonlinear ordinary differential equations and systems in the complex domain), 34M05. arXiv math.CA, math.CV. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples. Confidence: medium.* Rank \#11105. MSC 34M04 (Nonlinear ordinary differential equations and systems in the complex domain), 34M05. arXiv math.CA, math.CV. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** For a rational first-order ODE y′ = P(z, y)/Q(z, y) in lowest terms, its y-degree is max(deg<sub>y</sub> P, deg<sub>y</sub> Q), governing how fast the right-hand side grows relative to a meromorphic solution y.
 
@@ -5249,7 +5249,7 @@
 
 **Remember:** Measuring zero density λ(f) = inf{α : ∑\|z<sub>n</sub>\|<sup>−α</sup> &lt; ∞} turns Bank–Laine oscillation into a growth comparison.
 
-*Makes the theorem clean to state or prove.* Rank \#9400. MSC 34M10 (Oscillation, growth of solutions to ordinary differential equations in the complex domain), 30D15. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#10273. MSC 34M10 (Oscillation, growth of solutions to ordinary differential equations in the complex domain), 30D15. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For an entire solution f of w″ + A(z)w = 0 with nonzero zeros (z<sub>n</sub>), the exponent of convergence of zeros is λ(f) = inf{α &gt; 0 : ∑ \|z<sub>n</sub>\|<sup>−α</sup> &lt; ∞}, equaling limsup (log n(r, 1/f))/log r.
 
@@ -5267,7 +5267,7 @@
 
 **Remember:** Continuing a Frobenius basis at 0 into an asymptotic basis at ∞ turns special-function asymptotics into one matrix.
 
-*Makes the theorem clean to state or prove.* Rank \#9420. MSC 34M40 (Stokes phenomena and connection problems (linear and nonlinear) for ordinary differential equations in the complex domain), 33C10. arXiv math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#11811. MSC 34M40 (Stokes phenomena and connection problems (linear and nonlinear) for ordinary differential equations in the complex domain), 33C10. arXiv math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a linear ODE with a regular singularity at 0 and a singularity at ∞, the central connection matrix C is the constant invertible matrix expressing the analytic continuation of a canonical Frobenius basis at 0 in a canonical sectorial basis at ∞.
 
@@ -5285,7 +5285,7 @@
 
 **Remember:** Colliding two regular poles produces Kummer, Bessel, and Airy ODEs as confluent limits of the hypergeometric ODE.
 
-*Makes the theorem clean to state or prove.* Rank \#10179. MSC 34M03 (Linear ordinary differential equations and systems in the complex domain), 33C15. arXiv math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#9389. MSC 34M03 (Linear ordinary differential equations and systems in the complex domain), 33C15. arXiv math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Confluence is the limiting procedure of coalescing two or more regular singular points of a Fuchsian ODE (such as sending z = b → ∞ in the Gauss hypergeometric equation) to create an irregular singular point of higher Poincaré rank.
 
@@ -5303,7 +5303,7 @@
 
 **Remember:** Writing f<sup>n</sup> P(f) = Q(f) (deg Q ≤ n) forces m(r, P(f)) = S(r, f), giving Painlevé solutions infinitely many poles.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10208. MSC 34M05 (Entire and meromorphic solutions to ordinary differential equations in the complex domain), 30D35. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11077. MSC 34M05 (Entire and meromorphic solutions to ordinary differential equations in the complex domain), 30D35. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a meromorphic function f, a differential polynomial P(z, f) is a polynomial in f, f′, …, f<sup>(k)</sup> with small meromorphic coefficients (T(r, a) = S(r, f)); Clunie's condition writes an ODE as f<sup>n</sup> P(z, f) = Q(z, f) with total degree of Q at most n.
 
@@ -5322,7 +5322,7 @@
 
 **Remember:** Counting coefficients free of local exponents shows why 3 poles are rigid while 4 add Heun's accessory parameter.
 
-*Makes the theorem clean to state or prove.* Rank \#10960. MSC 34M03 (Linear ordinary differential equations and systems in the complex domain), 33E30. arXiv math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#9475. MSC 34M03 (Linear ordinary differential equations and systems in the complex domain), 33E30. arXiv math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In a Fuchsian ODE with four or more regular singularities, an accessory parameter (such as q in Heun's equation) is a coefficient not fixed by the positions of the singular points or their local characteristic exponents.
 
@@ -5340,7 +5340,7 @@
 
 **Remember:** Allowing regular poles where all solutions stay single-valued removes the rigidity blocking monodromy realization.
 
-*Rules out counterexamples.* Rank \#11470. MSC 34M35 (Singularities, monodromy and local behavior of solutions to ordinary differential equations in the complex domain, normal forms), 34M03. arXiv math.CA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#9232. MSC 34M35 (Singularities, monodromy and local behavior of solutions to ordinary differential equations in the complex domain, normal forms), 34M03. arXiv math.CA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A singular point z<sub>0</sub> of a linear ODE is an apparent singularity if the equation's coefficients have poles at z<sub>0</sub>, yet every local solution is meromorphic (or holomorphic) at z<sub>0</sub> with trivial local monodromy.
 
@@ -5359,7 +5359,7 @@
 
 **Remember:** Integrating ξ\_μ(p) = log(1 + μp)/μ defines e<sub>p</sub>(t, s), turning e<sub>p</sub>·e<sub>q</sub> = e<sub>p⊕q</sub> into a one-line identity.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9445. MSC 34N05 (Dynamic equations on time scales or measure chains), 33E99. arXiv math.CA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12345. MSC 34N05 (Dynamic equations on time scales or measure chains), 33E99. arXiv math.CA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For step size h &gt; 0, the Hilger cylinder transformation is ξ<sub>h</sub>(z) = (1/h) Log(1 + hz) (with ξ<sub>0</sub>(z) = z); for regressive p, the time-scale exponential is e<sub>p</sub>(t, s) = exp(∫<sub>s</sub><sup>t</sup> ξ<sub>μ(τ)</sub>(p(τ)) Δτ).
 
@@ -5377,7 +5377,7 @@
 
 **Remember:** Requiring 1 + μ(t)p(t) ≠ 0 makes y<sup>Δ</sup> = p y invertible and turns p ⊕ q = p + q + μpq into a group.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#10238. MSC 34N05 (Dynamic equations on time scales or measure chains), 39A10. arXiv math.CA, math.DS. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Rules out counterexamples. Confidence: medium.* Rank \#12444. MSC 34N05 (Dynamic equations on time scales or measure chains), 39A10. arXiv math.CA, math.DS. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A function p : 𝕋 → ℝ (or ℂ) is regressive if 1 + μ(t)p(t) ≠ 0 for all t ∈ 𝕋<sup>κ</sup>; on regressive functions, circle-plus addition is p ⊕ q = p + q + μpq and circle-minus inverse is ⊖p = −p/(1 + μp).
 
@@ -5395,7 +5395,7 @@
 
 **Remember:** Requiring \|1 + μλ\| &lt; 1 defines the Hilger disk, unifying Re λ &lt; 0 on ℝ and \|1 + λ\| &lt; 1 on ℤ.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10262. MSC 34N05 (Dynamic equations on time scales or measure chains), 34D20, 39A30. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10381. MSC 34N05 (Dynamic equations on time scales or measure chains), 34D20, 39A30. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a time scale with graininess μ(t), the Hilger stability region consists of eigenvalues λ ∈ ℂ satisfying lim<sub>t→∞</sub> (1/t) ∫<sub>t<sub>0</sub></sub><sup>t</sup> (1/μ(s)) log\|1 + μ(s)λ\| Δs &lt; 0, which for constant graininess μ &gt; 0 is the open disk \|1 + μλ\| &lt; 1.
 
@@ -5413,7 +5413,7 @@
 
 **Remember:** Integrating f(t) e<sub>⊖z</sub>(σ(t), 0) Δt converts linear dynamic IVPs into algebra, recovering Laplace and Z-transforms.
 
-*Makes the theorem clean to state or prove.* Rank \#11482. MSC 34N05 (Dynamic equations on time scales or measure chains), 44A10. arXiv math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#12835. MSC 34N05 (Dynamic equations on time scales or measure chains), 44A10. arXiv math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a function f of exponential type on a time scale 𝕋 unbounded above with 0 ∈ 𝕋, the Hilger–Bohner Laplace transform is L{f}(z) = ∫<sub>0</sub><sup>∞</sup> f(t) e<sub>⊖z</sub>(σ(t), 0) Δt for regressive z.
 
@@ -5431,7 +5431,7 @@
 
 **Remember:** Recursively defining h<sub>0</sub> = 1, h<sub>k+1</sub><sup>Δ</sup> = h<sub>k</sub> replaces broken powers (t−s)<sup>k</sup> with exact Taylor polynomials.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12667. MSC 34N05 (Dynamic equations on time scales or measure chains), 41A58. arXiv math.CA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#1235. MSC 34N05 (Dynamic equations on time scales or measure chains), 41A58. arXiv math.CA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The time-scale monomials h<sub>k</sub> : 𝕋 × 𝕋 → ℝ are defined recursively by h<sub>0</sub>(t, s) = 1 and h<sub>k+1</sub>(t, s) = ∫<sub>s</sub><sup>t</sup> h<sub>k</sub>(τ, s) Δτ for k ≥ 0, recovering (t − s)<sup>k</sup> / k! on ℝ and falling factorials on ℤ.
 
@@ -5449,7 +5449,7 @@
 
 **Remember:** Using backward jumps ρ(t) builds the nabla derivative, pairing symmetrically with delta in Euler–Lagrange ODEs.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12960. MSC 34N05 (Dynamic equations on time scales or measure chains), 49K05. arXiv math.CA, math.OC. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9213. MSC 34N05 (Dynamic equations on time scales or measure chains), 49K05. arXiv math.CA, math.OC. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Using backward jump ρ(t) and backward graininess ν(t) = t − ρ(t), the nabla derivative f<sup>∇</sup>(t) satisfies \|f(ρ(t)) − f(s) − f<sup>∇</sup>(t)(ρ(t) − s)\| ≤ ε\|ρ(t) − s\| near t, reducing to the backward difference f(t) − f(t − 1) on ℤ.
 
@@ -5467,7 +5467,7 @@
 
 **Remember:** Scaling a point spike by 1/μ(a) at scattered points and Dirac δ at dense points unifies impulse responses.
 
-*True by definition.* Rank \#13085. MSC 34N05 (Dynamic equations on time scales or measure chains), 46F10. arXiv math.CA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#13059. MSC 34N05 (Dynamic equations on time scales or measure chains), 46F10. arXiv math.CA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** At a point a ∈ 𝕋, the Hilger delta δ<sub>a</sub><sup>ℍ</sup> is defined as 1/μ(a) at t = a and 0 elsewhere when a is right-scattered, and as the distributional Dirac delta δ(t − a) when a is right-dense.
 
@@ -5485,7 +5485,7 @@
 
 **Remember:** A regular Lagrangian flow solves ẋ = b a.e. with bounded density pushforward, restoring BV uniqueness.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#7413. MSC 34A12 (Initial value problems, existence, uniqueness, continuous dependence and continuation of solutions to ordinary differential equations), 35F10. arXiv math.AP. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples. Confidence: medium.* Rank \#9085. MSC 34A12 (Initial value problems, existence, uniqueness, continuous dependence and continuation of solutions to ordinary differential equations), 35F10. arXiv math.AP. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A regular Lagrangian flow of a vector field b is a map X(t,x) such that, for almost every x, the path t ↦ X(t,x) solves ẋ = b(t,x). Also, X(t,·) carries Lebesgue measure to a measure with bounded density. This density bound stops the flow from squeezing a set of positive volume into a null set, where b carries no information.
 
@@ -5505,7 +5505,7 @@
 
 **Remember:** Limits of real-rooted polynomials form the Laguerre–Pólya class, defining infinite-order real-zero operators.
 
-*Rules out counterexamples.* Rank \#12897. MSC 34A35 (Ordinary differential equations of infinite order), 30D15. arXiv math.CA, math.CV. Level 4: research. Mechanism: Close Under Key Operations.
+*Rules out counterexamples.* Rank \#13388. MSC 34A35 (Ordinary differential equations of infinite order), 30D15. arXiv math.CA, math.CV. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** An entire function E(z) belongs to the Laguerre–Pólya class if it is the local uniform limit of polynomials with only real roots, equivalently having Hadamard factorization z<sup>m</sup> exp(a + bz + cz<sup>2</sup>) ∏ (1 − z/z<sub>n</sub>) exp(z/z<sub>n</sub>) with c ≤ 0 and real z<sub>n</sub>.
 
@@ -5523,7 +5523,7 @@
 
 **Remember:** Integrating a perturbation 1-form around algebraic ovals H = h gives an Abelian integral whose zeros yield cycles.
 
-*Makes the theorem clean to state or prove.* Rank \#6500. MSC 34C08 (Ordinary differential equations and connections with real algebraic geometry (fewnomials, desingularization, zeros of abelian integrals, etc.)), 34C07. arXiv math.DS, math.AG. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#5921. MSC 34C08 (Ordinary differential equations and connections with real algebraic geometry (fewnomials, desingularization, zeros of abelian integrals, etc.)), 34C07. arXiv math.DS, math.AG. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a perturbed planar polynomial Hamiltonian ODE dx = (H<sub>y</sub> + εP)dt, dy = (−H<sub>x</sub> + εQ)dt, the Poincaré–Pontryagin Abelian integral is I(h) = ∮<sub>H=h</sub> (P dy − Q dx) evaluated along closed algebraic level ovals.
 
@@ -5541,7 +5541,7 @@
 
 **Remember:** A periodic inverse factor V with dV/dθ = V ∂F/∂r obeys V(0, P(r)) = V(0, r)P′(r), encoding cycle stability.
 
-*True by definition. Confidence: medium.* Rank \#12365. MSC 34C07 (Theory of limit cycles of polynomial and analytic vector fields (existence, uniqueness, bounds, Hilbert's 16th problem and ramifications) for ordinary differential equations), 34C25. arXiv math.DS. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition. Confidence: medium.* Rank \#13149. MSC 34C07 (Theory of limit cycles of polynomial and analytic vector fields (existence, uniqueness, bounds, Hilbert's 16th problem and ramifications) for ordinary differential equations), 34C25. arXiv math.DS. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For dr/dθ = F(θ,r) with F smooth and T-periodic in θ, an inverse integrating factor is a nontrivial differentiable V with dV/dθ = V ∂F/∂r along solutions. This is the same linear equation that the derivative of a solution with respect to its initial value satisfies.
 
@@ -5559,7 +5559,7 @@
 
 **Remember:** For degree-d homogeneous ODEs, ρ = 1/\|x\| and ds/dt = \|x\|<sup>d−1</sup> put ∞ at ρ = 0 so exponential decay proves blow-up.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12605. MSC 34C11 (Growth and boundedness of solutions to ordinary differential equations), 34C40. arXiv math.DS. Level 4: research. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13260. MSC 34C11 (Growth and boundedness of solutions to ordinary differential equations), 34C40. arXiv math.DS. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Let x′ = F(x) with F homogeneous of degree d &gt; 1, meaning F(rx) = rᵈF(x) for r &gt; 0. Use the reciprocal radius ρ = 1/\|x\|, which puts infinity at ρ = 0. Rescale time by ds/dt = \|x\|ᵈ⁻¹, so the original time elapsed is the integral of ρᵈ⁻¹ ds.
 
@@ -5577,7 +5577,7 @@
 
 **Remember:** If every minor of the forward evolution matrix is positive, solution sign changes can never increase.
 
-*Rules out counterexamples.* Rank \#13327. MSC 34C12 (Monotone systems involving ordinary differential equations), 15B48. arXiv math.DS, math.CA. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#13006. MSC 34C12 (Monotone systems involving ordinary differential equations), 15B48. arXiv math.DS, math.CA. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A linear system is totally positive if, at every positive elapsed time, every minor of its forward evolution matrix is positive. A minor is the determinant of a square submatrix, and positive entries are only the one-by-one minors.
 
@@ -5595,7 +5595,7 @@
 
 **Remember:** Along μ-almost every orbit, Oseledets's theorem splits T<sub>x</sub> M = ⊕ E<sub>i</sub>(x) into subspaces growing at exact rates λ<sub>i</sub>.
 
-*Makes the theorem clean to state or prove.* Rank \#979. MSC 34D08 (Characteristic and Lyapunov exponents of ordinary differential equations), 37H15, 70L10. arXiv math.DS. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#5236. MSC 34D08 (Characteristic and Lyapunov exponents of ordinary differential equations), 37H15, 70L10. arXiv math.DS. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a cocycle DΦ<sub>t</sub> over a flow preserving an ergodic probability measure μ with integrable log-norm, Oseledets's multiplicative ergodic theorem defines the covariant Oseledets splitting T<sub>x</sub> M = E<sub>1</sub>(x) ⊕ … ⊕ E<sub>k</sub>(x) associated to distinct Lyapunov exponents λ<sub>1</sub> &gt; … &gt; λ<sub>k</sub>.
 
@@ -5613,7 +5613,7 @@
 
 **Remember:** A trajectory passing a fold and following a repelling slow branch for O(1) time explains canard explosions.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9718. MSC 34E17 (Canard solutions to ordinary differential equations), 34E15, 34C23. arXiv math.DS, math.CA. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13127. MSC 34E17 (Canard solutions to ordinary differential equations), 34E15, 34C23. arXiv math.DS, math.CA. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** In a planar slow–fast system such as the forced van der Pol ODE εx′ = y − (x<sup>3</sup>/3 − x), y′ = a − x, a canard solution is a trajectory that crosses a fold singularity and stays O(ε)-close to the repelling middle branch of the critical manifold for O(1) slow time.
 
@@ -5632,7 +5632,7 @@
 
 **Remember:** Restricting initial data to X<sub>f</sub> = {φ ∈ C¹ : φ′(0) = f(φ)} restores C¹ semiflows despite non-Lipschitz state delays.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#1634. MSC 34K43 (Functional-differential equations with state-dependent arguments), 34K05, 34K19. arXiv math.DS, math.CA. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples. Confidence: medium.* Rank \#7941. MSC 34K43 (Functional-differential equations with state-dependent arguments), 34K05, 34K19. arXiv math.DS, math.CA. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** For a state-dependent delay equation x′(t) = f(x<sub>t</sub>) (such as x′(t) = g(x(t − r(x(t))))), Walther's solution manifold is the codimension-n C¹ submanifold X<sub>f</sub> = {φ ∈ C¹(\[−h, 0\]; ℝⁿ) : φ′(0) = f(φ)} inside C¹(\[−h, 0\]).
 
@@ -5651,7 +5651,7 @@
 
 **Remember:** Sign changes V(x<sub>t</sub>) on \[t−τ, t\] never increase along negative-feedback DDEs, embedding every ω-limit set into ℝ².
 
-*Makes the theorem clean to state or prove.* Rank \#2092. MSC 34K13 (Periodic solutions to functional-differential equations), 34K19. arXiv math.DS. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#8294. MSC 34K13 (Periodic solutions to functional-differential equations), 34K19. arXiv math.DS. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a scalar monotone negative-feedback DDE x′(t) = f(x(t), x(t − τ)) with ∂<sub>2</sub> f &lt; 0, the Mallet-Paret–Sell discrete Lyapunov functional V(φ) counts the odd integer number of sign changes of φ on \[−τ, 0\].
 
@@ -5669,7 +5669,7 @@
 
 **Remember:** Embedding C(\[−τ, 0\]) into sun-star space X<sup>⊙\*</sup> = ℝⁿ × L<sup>∞</sup> makes f(x<sub>t</sub>)δ<sub>0</sub> a bounded variation-of-constants term.
 
-*Makes the theorem clean to state or prove.* Rank \#2811. MSC 34K17 (Transformation and reduction of functional-differential equations and systems, normal forms), 34K08, 47D06. arXiv math.DS, math.FA. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#9368. MSC 34K17 (Transformation and reduction of functional-differential equations and systems, normal forms), 34K08, 47D06. arXiv math.DS, math.FA. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** Given the shift semigroup T(t) on X = C(\[−τ, 0\]; ℝⁿ), let X<sup>⊙</sup> ⊂ X\* be the maximal subspace where T\*(t) is strongly continuous and X<sup>⊙\*</sup> = (X<sup>⊙</sup>)\* ≅ ℝⁿ × L<sup>∞</sup>(\[−τ, 0\]); the canonical embedding X ↪︎ X<sup>⊙\*</sup> sends φ to (φ(0), φ).
 
@@ -5687,7 +5687,7 @@
 
 **Remember:** Lifting a stochastic DDE to the C(\[−τ, 0\])-valued segment process X<sub>t</sub> restores the Feller–Markov property.
 
-*Makes the theorem clean to state or prove.* Rank \#3599. MSC 34K50 (Stochastic functional-differential equations), 60H10. arXiv math.PR, math.DS. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#1012. MSC 34K50 (Stochastic functional-differential equations), 60H10. arXiv math.PR, math.DS. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** An Itô stochastic delay differential equation dX(t) = f(X<sub>t</sub>) dt + g(X<sub>t</sub>) dW(t) has non-Markovian point state X(t) ∈ ℝⁿ, but its lifted trajectory segment X<sub>t</sub>(s) = X(t + s) (s ∈ \[−τ, 0\]) evolves in C(\[−τ, 0\]; ℝⁿ).
 
@@ -5706,7 +5706,7 @@
 
 **Remember:** Eventual compactness of DT(τ) contracts high-dim volumes, forcing retarded DDE global attractors to be finite-dim.
 
-*Makes the theorem clean to state or prove.* Rank \#4470. MSC 34K19 (Invariant manifolds of functional-differential equations), 37L30. arXiv math.DS. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#11490. MSC 34K19 (Invariant manifolds of functional-differential equations), 37L30. arXiv math.DS. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The global attractor A of a dissipative retarded DDE on C(\[−τ, 0\]) is the unique compact invariant set that attracts every bounded subset of C(\[−τ, 0\]) as t → ∞.
 
@@ -5724,7 +5724,7 @@
 
 **Remember:** Four Hale–Kato norm-translation axioms on (−∞, 0\] restore well-posedness and stability for infinite fading delays.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#4492. MSC 34K30 (Functional-differential equations in abstract spaces), 34K05. arXiv math.CA, math.DS. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10618. MSC 34K30 (Functional-differential equations in abstract spaces), 34K05. arXiv math.CA, math.DS. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A Hale–Kato admissible phase space B of functions on (−∞, 0\] is a seminormed space obeying four axioms: segment translation stays in B, ‖x<sub>t</sub>‖B ≤ K(t) sup{\[0,t\]} \|x\| + M(t) ‖x<sub>0</sub>‖<sub>B</sub>, point evaluation \|φ(0)\| ≤ H ‖φ‖<sub>B</sub> is bounded, and compactly supported perturbations live in B (e.g., weighted fading-memory space C\_γ with sup<sub>s≤0</sub> e<sup>γs</sup>\|φ(s)\|).
 
@@ -5743,7 +5743,7 @@
 
 **Remember:** Requiring D(x<sub>t</sub>) = 0 to be exponentially stable traps the neutral essential spectrum strictly inside Re λ &lt; 0.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#4523. MSC 34K40 (Neutral functional-differential equations), 34K08, 34K20. arXiv math.DS, math.FA. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples. Confidence: medium.* Rank \#6164. MSC 34K40 (Neutral functional-differential equations), 34K08, 34K20. arXiv math.DS, math.FA. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** For a linear neutral DDE (d/dt)(x(t) − C x(t − τ)) = A<sub>0</sub> x(t) + A<sub>1</sub> x(t − τ), the difference operator D(φ) = φ(0) − C φ(−τ) is stable if all roots of det(I − C e<sup>−λτ</sup>) = 0 satisfy Re λ ≤ −γ &lt; 0 (equivalently spectral radius ρ(C) &lt; 1).
 
@@ -5761,7 +5761,7 @@
 
 **Remember:** Showing 0 is an ejective fixed point of a compact cone return map forces a periodic orbit for Wright's DDE.
 
-*Rules out counterexamples.* Rank \#5497. MSC 34K13 (Periodic solutions to functional-differential equations), 47H10. arXiv math.DS, math.FA. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#11801. MSC 34K13 (Periodic solutions to functional-differential equations), 47H10. arXiv math.DS, math.FA. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A fixed point x<sub>0</sub> of a continuous map F : K → K on a closed convex cone K ⊂ C(\[−τ, 0\]) is ejective if there is an open neighborhood U of x<sub>0</sub> such that every x ∈ U \\ {x<sub>0</sub>} eventually exits U under iterates F<sup>n</sup>(x).
 
@@ -5780,7 +5780,7 @@
 
 **Remember:** Setting u(x, t) = φ(x − ct) in nonlocal or lattice flows turns wave fronts into mixed-type FDE heteroclinics.
 
-*Makes the theorem clean to state or prove.* Rank \#5524. MSC 34K16 (Heteroclinic and homoclinic orbits of functional-differential equations), 34K31, 35C07. arXiv math.DS, math.AP. Level 4: research. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#10533. MSC 34K16 (Heteroclinic and homoclinic orbits of functional-differential equations), 34K31, 35C07. arXiv math.DS, math.AP. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A traveling-wave profile φ(ξ) with speed c ≠ 0 for a spatially discrete lattice equation or nonlocal reaction-diffusion equation satisfies a mixed-type FDE −c φ′(ξ) = d(φ(ξ + 1) − 2φ(ξ) + φ(ξ − 1)) + f(φ(ξ)) connecting equilibria φ(−∞) = u\_− and φ(+∞) = u\_+.
 
@@ -5798,7 +5798,7 @@
 
 **Remember:** Nonzero solutions decaying faster than every e<sup>γt</sup> diagnose when generalized DDE eigenfunctions fail completeness.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#8355. MSC 34K08 (Spectral theory of functional-differential operators), 34K06. arXiv math.DS, math.FA. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples. Confidence: medium.* Rank \#13330. MSC 34K08 (Spectral theory of functional-differential operators), 34K06. arXiv math.DS, math.FA. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A solution x(t) of a linear autonomous DDE is a small solution if lim<sub>t→∞</sub> e<sup>kt</sup> x(t) = 0 for every real k; by Henry's theorem, every small solution actually vanishes identically after finite time t ≥ nτ.
 
@@ -5817,7 +5817,7 @@
 
 **Remember:** At an equilibrium x\*, (x\*)′ = 0 kills delay-variation terms, so linearization freezes the lag at τ\* = r(x\*).
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#8382. MSC 34K43 (Functional-differential equations with state-dependent arguments), 34K20. arXiv math.DS, math.CA. Level 4: research. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13130. MSC 34K43 (Functional-differential equations with state-dependent arguments), 34K20. arXiv math.DS, math.CA. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** At an equilibrium x(t) ≡ x\* of a state-dependent DDE x′(t) = g(x(t), x(t − r(x(t)))), formal linearization gives y′(t) = D<sub>1</sub> g(x\*, x\*) y(t) + D<sub>2</sub> g(x\*, x\*) y(t − r(x\*)), with the delay frozen at the constant value τ\* = r(x\*).
 
@@ -5835,7 +5835,7 @@
 
 **Remember:** Ordering invariant sets by discrete sign-change count builds a Morse decomposition forcing heteroclinic orbits.
 
-*Makes the theorem clean to state or prove.* Rank \#9741. MSC 34K16 (Heteroclinic and homoclinic orbits of functional-differential equations), 34K19, 37B30. arXiv math.DS. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#12770. MSC 34K16 (Heteroclinic and homoclinic orbits of functional-differential equations), 34K19, 37B30. arXiv math.DS. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a monotone negative-feedback DDE with global attractor A, the integer sign-change functional V partitions the equilibria and periodic orbits into ordered Morse sets M<sub>0</sub>, M<sub>1</sub>, …, M<sub>k</sub> whose Conley–Morse index tracks unstable dimension.
 
@@ -5853,7 +5853,7 @@
 
 **Remember:** Extending y′(z) = ay(qz) + by(z) to ℂ yields order-0 entire functions for \|q\| &lt; 1 and boundaries when \|q\| = 1.
 
-*Makes the theorem clean to state or prove.* Rank \#11693. MSC 34K41 (Functional-differential equations in the complex domain), 34M05. arXiv math.CV, math.CA. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#1496. MSC 34K41 (Functional-differential equations in the complex domain), 34M05. arXiv math.CV, math.CA. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The complex pantograph (q-difference-differential) equation y′(z) = a y(q z) + b y(z) for z ∈ ℂ and complex scaling parameter q links ordinary differentiation with multiplicative dilation z ↦ q z.
 
@@ -5871,7 +5871,7 @@
 
 **Remember:** Laplace phase factors e<sup>−sτ<sub>k</sub></sup> and persistent excitation identify unknown delays τ<sub>k</sub> and kernels from outputs.
 
-*Makes the theorem clean to state or prove.* Rank \#12377. MSC 34K29 (Inverse problems for functional-differential equations), 34A55. arXiv math.CA, math.OC. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#6001. MSC 34K29 (Inverse problems for functional-differential equations), 34A55. arXiv math.CA, math.OC. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** An inverse problem for an FDE x′(t) = A<sub>0</sub> x(t) + ∑ A<sub>k</sub> x(t − τ<sub>k</sub>) (or with distributed kernel K) asks whether unknown delays τ<sub>k</sub>, matrices A<sub>k</sub>, or kernel K(s) are uniquely determined from observed output trajectories or characteristic eigenvalues.
 
@@ -5889,7 +5889,7 @@
 
 **Remember:** Checking Nagumo tangency F(φ) ∩ T<sub>K</sub>(φ(0)) ≠ ∅ on histories in K characterizes viable delayed-inclusion constraints.
 
-*Makes the theorem clean to state or prove.* Rank \#12767. MSC 34K09 (Functional-differential inclusions), 34K35. arXiv math.OC, math.DS. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#13450. MSC 34K09 (Functional-differential inclusions), 34K35. arXiv math.OC, math.DS. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a closed constraint set K ⊂ ℝⁿ and a delay inclusion x′(t) ∈ F(x<sub>t</sub>), the history viability condition demands F(φ) ∩ T<sub>K</sub>(φ(0)) ≠ ∅ for every history segment φ ∈ C(\[−τ, 0\]; K) whose endpoint φ(0) lies on ∂K, where T<sub>K</sub> is the Bouligand contingent cone.
 
@@ -5907,7 +5907,7 @@
 
 **Remember:** Splitting forcing into AP ⊕ PAP₀ (almost periodic plus zero-mean transient) closes hyperbolic DDEs under shocks.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13043. MSC 34K14 (Almost and pseudo-almost periodic solutions to functional-differential equations), 42A75. arXiv math.CA, math.DS. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13169. MSC 34K14 (Almost and pseudo-almost periodic solutions to functional-differential equations), 42A75. arXiv math.CA, math.DS. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A bounded continuous function f on ℝ is pseudo-almost periodic (f ∈ PAP(ℝ)) if f = g + φ where g is Bohr almost periodic and φ ∈ PAP<sub>0</sub> satisfies lim<sub>T→∞</sub> (1/(2T)) ∫<sub>−T</sub><sup>T</sup> \|φ(t)\| dt = 0.
 
@@ -5925,7 +5925,7 @@
 
 **Remember:** Intertwining free waves with Jost states via kernel K(x, y) recovers V(x) = −2 K(x, x)′ from a linear integral ODE.
 
-*Makes the theorem clean to state or prove.* Rank \#993. MSC 34L25 (Scattering theory, inverse scattering involving ordinary differential operators), 34A55, 35Q53. arXiv math.SP, math-ph. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#2696. MSC 34L25 (Scattering theory, inverse scattering involving ordinary differential operators), 34A55, 35Q53. arXiv math.SP, math-ph. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Writing the perturbed Jost solution as f\_+(x, k) = e<sup>ikx</sup> + ∫<sub>x</sub><sup>∞</sup> K(x, y) e<sup>iky</sup> dy defines a triangular transformation kernel K(x, y) whose Fourier transform against the scattering data F(x + y) satisfies the linear Marchenko integral equation K(x, y) + F(x + y) + ∫<sub>x</sub><sup>∞</sup> K(x, z) F(z + y) dz = 0.
 
@@ -5944,7 +5944,7 @@
 
 **Remember:** Representing −u″ + qu via the closed lower-bounded form ∫\|u′\|² + ⟨q, \|u\|²⟩ on H¹ yields self-adjointness.
 
-*True by definition.* Rank \#12911. MSC 34L40 (Particular ordinary differential operators (Dirac, one-dimensional Schrödinger, etc.)), 47B25, 47A07. arXiv math.SP, math.FA. Level 4: research. Mechanism: Test Against Probes.
+*True by definition.* Rank \#12062. MSC 34L40 (Particular ordinary differential operators (Dirac, one-dimensional Schrödinger, etc.)), 47B25, 47A07. arXiv math.SP, math.FA. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** Let q be a real 1-periodic distribution in H⁻¹, which locally is the derivative of a square-integrable function. Its energy form is h\[u\] = ∫\|u′\|² + ⟨q,\|u\|²⟩ on H¹(ℝ), the square-integrable functions with square-integrable derivative. The form-sum operator for −u″ + qu is the operator that the representation theorem for closed forms bounded below attaches to h.
 
@@ -5962,7 +5962,7 @@
 
 **Remember:** Factoring a contour jump Y\_+ = Y\_− J(z) unifies inverse monodromy, inverse scattering, and Painlevé asymptotics.
 
-*Makes the theorem clean to state or prove.* Rank \#592. MSC 34M50 (Inverse problems (Riemann-Hilbert, inverse differential Galois, etc.) for ordinary differential equations in the complex domain), 30E25, 35Q15. arXiv math.CA, nlin.SI. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#2835. MSC 34M50 (Inverse problems (Riemann-Hilbert, inverse differential Galois, etc.) for ordinary differential equations in the complex domain), 30E25, 35Q15. arXiv math.CA, nlin.SI. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Given an oriented contour Σ ⊂ ℂ and an invertible jump matrix J : Σ → GL<sub>n</sub>(ℂ), a matrix Riemann–Hilbert problem asks for a holomorphic function Y : ℂ \\ Σ → GL<sub>n</sub>(ℂ) satisfying Y\_+(z) = Y\_−(z) J(z) on Σ and Y(z) → I as z → ∞.
 
@@ -5980,7 +5980,7 @@
 
 **Remember:** Differentiating cohomology classes of algebraic families yields a flat regular connection and Picard–Fuchs ODEs.
 
-*Makes the theorem clean to state or prove.* Rank \#1253. MSC 34M45 (Ordinary differential equations on complex manifolds), 14D07, 34M03. arXiv math.AG, math.CA. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#2865. MSC 34M45 (Ordinary differential equations on complex manifolds), 14D07, 34M03. arXiv math.AG, math.CA. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** Given a smooth family of algebraic varieties V<sub>s</sub> over a complex base curve S, the Gauss–Manin connection is the canonical flat connection on the cohomology vector bundle H<sub>dR</sub><sup>k</sup>(V<sub>s</sub>) induced by differentiating integrals over locally constant homology cycles.
 
@@ -5998,7 +5998,7 @@
 
 **Remember:** Extending flat bundles with log poles and residues in \[0, 1) yields Deligne's unique canonical extension.
 
-*Makes the theorem clean to state or prove.* Rank \#1643. MSC 34M45 (Ordinary differential equations on complex manifolds), 32S40, 14D05. arXiv math.AG, math.CV. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#5105. MSC 34M45 (Ordinary differential equations on complex manifolds), 32S40, 14D05. arXiv math.AG, math.CV. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A logarithmic connection on a holomorphic vector bundle E over a complex manifold X with divisor D is a map ∇ : E → E ⊗ Ω<sub>X</sub>¹(log D) having at most simple poles along D; Deligne's canonical extension fixes all residue eigenvalues in \[0, 1) (Re λ ∈ \[0, 1)).
 
@@ -6016,7 +6016,7 @@
 
 **Remember:** Keeping Fuchsian monodromy constant as poles move equals zero curvature, yielding Schlesinger's PDEs and P<sub>VI</sub>.
 
-*True by definition.* Rank \#1660. MSC 34M56 (Isomonodromic deformations for ordinary differential equations in the complex domain), 34M55, 32G34. arXiv math.CA, nlin.SI. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6738. MSC 34M56 (Isomonodromic deformations for ordinary differential equations in the complex domain), 34M55, 32G34. arXiv math.CA, nlin.SI. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An isomonodromic deformation varies the residue matrices A<sub>i</sub>(a) of a Fuchsian system ∂<sub>z</sub> Y = (∑ A<sub>i</sub>/(z − a<sub>i</sub>)) Y with respect to the pole locations a = (a<sub>1</sub>, …, a<sub>m</sub>) while keeping its monodromy representation fixed.
 
@@ -6035,7 +6035,7 @@
 
 **Remember:** Deforming Riemann–Hilbert contours onto steepest-descent paths shrinks jumps to I outside Airy/Bessel parametrices.
 
-*Makes the theorem clean to state or prove.* Rank \#1680. MSC 34M60 (Singular perturbation problems for ordinary differential equations in the complex domain (complex WKB, turning points, steepest descent)), 34M50, 34M55. arXiv math.CA, nlin.SI. Level 4: research. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#3250. MSC 34M60 (Singular perturbation problems for ordinary differential equations in the complex domain (complex WKB, turning points, steepest descent)), 34M50, 34M55. arXiv math.CA, nlin.SI. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Given an oscillatory matrix Riemann–Hilbert problem with jump entries e<sup>±i t θ(z)</sup>, the Deift–Zhou nonlinear steepest descent method factorizes the jump matrix into triangular pieces and opens lenses along curves where Re(i θ(z)) &lt; 0.
 
@@ -6053,7 +6053,7 @@
 
 **Remember:** The linear algebraic group of differential automorphisms of a Picard–Vessiot field is solvable iff closed-form.
 
-*Makes the theorem clean to state or prove.* Rank \#2829. MSC 34M15 (Algebraic aspects (differential-algebraic, hypertranscendence, group-theoretical) of ordinary differential equations in the complex domain), 12H05, 20G45. arXiv math.CA, math.AC. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#6844. MSC 34M15 (Algebraic aspects (differential-algebraic, hypertranscendence, group-theoretical) of ordinary differential equations in the complex domain), 12H05, 20G45. arXiv math.CA, math.AC. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Picard–Vessiot extension L/K of a linear ODE L(y) = 0 over a differential field K is the minimal differential field extension generated by a fundamental solution basis with no new constants. Its differential Galois group Gal\_∂(L/K) is the linear algebraic group of field automorphisms commuting with differentiation.
 
@@ -6072,7 +6072,7 @@
 
 **Remember:** Summing small divisors ∑ 2<sup>−k</sup> log(1/ω<sub>k</sub>) &lt; ∞ certifies convergent linearization even in the Siegel domain.
 
-*Rules out counterexamples.* Rank \#2849. MSC 34M35 (Singularities, monodromy and local behavior of solutions to ordinary differential equations in the complex domain, normal forms), 37F50. arXiv math.DS, math.CV. Level 4: research. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#7196. MSC 34M35 (Singularities, monodromy and local behavior of solutions to ordinary differential equations in the complex domain, normal forms), 37F50. arXiv math.DS, math.CV. Level 4: research. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** Eigenvalues λ<sub>1</sub>, …, λ<sub>n</sub> lie in the Siegel domain if 0 lies in their convex hull in ℂ; they satisfy the Brjuno condition if the smallest nonresonant divisors ω<sub>k</sub> = min<sub>2 ≤ \|m\| ≤ 2<sup>k</sup></sub> \|λ<sub>j</sub> − ∑ m<sub>i</sub> λ<sub>i</sub>\| obey ∑<sub>k≥0</sub> 2<sup>−k</sup> log(1/ω<sub>k</sub>) &lt; ∞.
 
@@ -6090,7 +6090,7 @@
 
 **Remember:** Filtering sector solutions by exponential growth e<sup>(−φ)</sup>y along each ray classifies irregular singularities.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#3624. MSC 34M40 (Stokes phenomena and connection problems (linear and nonlinear) for ordinary differential equations in the complex domain), 34M35, 33C10. arXiv math.CA, math.AG. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#7703. MSC 34M40 (Stokes phenomena and connection problems (linear and nonlinear) for ordinary differential equations in the complex domain), 34M35, 33C10. arXiv math.CA, math.AG. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Take a linear differential equation with a pole, here at z = ∞. Its formal solutions carry factors e<sup>φ</sup>, where each exponent φ is a polynomial in a root of z. For the Airy equation y″ = zy the exponents are ±(2/3)z<sup>3/2</sup>. For a direction θ and an exponent φ, let L(θ, φ) be the space of solutions y on a small sector around θ such that e<sup>−φ</sup>·y grows at most like a power of \|z\|. For fixed θ these spaces form the Stokes filtration. A Stokes filtered local system is a local system on the circle of directions with such a filtration at each θ that comes, near θ, from a splitting into pieces labelled by the exponents.
 
@@ -6110,7 +6110,7 @@
 
 **Remember:** The lower convex hull of pole valuations vs. derivative order reads off every irregular slope of formal solutions.
 
-*Makes the theorem clean to state or prove.* Rank \#3646. MSC 34M25 (Formal solutions and transform techniques for ordinary differential equations in the complex domain), 34M35. arXiv math.CA, math.AG. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#4667. MSC 34M25 (Formal solutions and transform techniques for ordinary differential equations in the complex domain), 34M35. arXiv math.CA, math.AG. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a linear differential operator L = ∑<sub>j=0</sub><sup>n</sup> a<sub>j</sub>(z) (z d/dz)<sup>j</sup> near z = 0, its Newton polygon is the lower convex hull of the quadrants {(u, v) : u ≤ j, v ≥ ord<sub>0</sub>(a<sub>j</sub>)}; its positive edge slopes k<sub>i</sub> ∈ ℚ<sub>&gt;0</sub> are the Katz–Poincaré irregular slopes.
 
@@ -6129,7 +6129,7 @@
 
 **Remember:** Unipotent transition matrices across Stokes rays package irregular singularities into finite algebraic invariants.
 
-*Makes the theorem clean to state or prove.* Rank \#3671. MSC 34M40 (Stokes phenomena and connection problems (linear and nonlinear) for ordinary differential equations in the complex domain), 34M35. arXiv math.CA, math.AG. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#10212. MSC 34M40 (Stokes phenomena and connection problems (linear and nonlinear) for ordinary differential equations in the complex domain), 34M35. arXiv math.CA, math.AG. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Across a Stokes ray where two formal exponential factors switch dominance (Re(q<sub>i</sub> − q<sub>j</sub>) = 0), the Stokes matrix S<sub>d</sub> is the unipotent transition matrix relating the canonical resummed fundamental solutions on the two adjacent sectors.
 
@@ -6147,7 +6147,7 @@
 
 **Remember:** Requiring irreducible monodromy guarantees a Fuchsian system realizes it, whereas reducible data can fail.
 
-*Rules out counterexamples.* Rank \#3694. MSC 34M50 (Inverse problems (Riemann-Hilbert, inverse differential Galois, etc.) for ordinary differential equations in the complex domain), 34M03, 34M35. arXiv math.CA, math.AG. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#5133. MSC 34M50 (Inverse problems (Riemann-Hilbert, inverse differential Galois, etc.) for ordinary differential equations in the complex domain), 34M03, 34M35. arXiv math.CA, math.AG. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Hilbert's 21st (Riemann–Hilbert) problem asks whether every representation ρ : π<sub>1</sub>(ℙ¹ \\ {a<sub>1</sub>, …, a<sub>m</sub>}) → GL<sub>n</sub>(ℂ) is the monodromy group of a Fuchsian system Y′ = (∑ A<sub>k</sub> / (z − a<sub>k</sub>)) Y with simple poles only at the a<sub>k</sub>.
 
@@ -6165,7 +6165,7 @@
 
 **Remember:** Integrating the closed 1-form d log τ = ω<sub>JMU</sub> defines a holomorphic tau function whose zeros locate Painlevé poles.
 
-*Makes the theorem clean to state or prove.* Rank \#3714. MSC 34M56 (Isomonodromic deformations for ordinary differential equations in the complex domain), 34M55, 37K20. arXiv math.CA, nlin.SI. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#5483. MSC 34M56 (Isomonodromic deformations for ordinary differential equations in the complex domain), 34M55, 37K20. arXiv math.CA, nlin.SI. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For an isomonodromic deformation of a meromorphic linear system, the Jimbo–Miwa–Ueno tau function τ(a) is defined up to a constant by the closed differential 1-form d log τ = ∑<sub>i&lt;j</sub> tr(A<sub>i</sub> A<sub>j</sub>) d log(a<sub>i</sub> − a<sub>j</sub>) (and its irregular residue analogue).
 
@@ -6184,7 +6184,7 @@
 
 **Remember:** Tracing Im ∫<sub>a</sub><sup>z</sup> √Q dt = 0 from turning points partitions ℂ into exact WKB cells joined by Airy connection jumps.
 
-*Makes the theorem clean to state or prove.* Rank \#3734. MSC 34M60 (Singular perturbation problems for ordinary differential equations in the complex domain (complex WKB, turning points, steepest descent)), 34E20, 34M40. arXiv math.CA, math-ph. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#10716. MSC 34M60 (Singular perturbation problems for ordinary differential equations in the complex domain (complex WKB, turning points, steepest descent)), 34E20, 34M40. arXiv math.CA, math-ph. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a singularly perturbed complex Schrödinger equation ε² ψ″ = Q(z) ψ, a turning point is a zero a of Q(z), and the Stokes curves emanating from a are the trajectories Im ∫<sub>a</sub><sup>z</sup> √Q(t) dt = 0 where the two WKB exponentials exchange dominance.
 
@@ -6203,7 +6203,7 @@
 
 **Remember:** Iterating Borel–Écalle acceleration across all Newton slopes resums every formal meromorphic ODE solution uniquely.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#4547. MSC 34M30 (Asymptotics and summation methods for ordinary differential equations in the complex domain), 34M25, 40G10. arXiv math.CA. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9826. MSC 34M30 (Asymptotics and summation methods for ordinary differential equations in the complex domain), 34M25, 40G10. arXiv math.CA. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Given ordered slopes 0 &lt; k<sub>1</sub> &lt; ⋯ &lt; k<sub>r</sub> of an ODE's Newton polygon, a formal series is (k<sub>1</sub>, …, k<sub>r</sub>)-multisummable along a non-singular direction d if iterated Borel–Écalle acceleration transforms map it to a Laplace-integrable function defining a unique sectorial sum.
 
@@ -6222,7 +6222,7 @@
 
 **Remember:** Summing Camacho–Sad residues along a blow-up divisor to its self-intersection proves a planar separatrix exists.
 
-*Makes the theorem clean to state or prove.* Rank \#5547. MSC 34M45 (Ordinary differential equations on complex manifolds), 32S65. arXiv math.CV, math.DS. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#4830. MSC 34M45 (Ordinary differential equations on complex manifolds), 32S65. arXiv math.CV, math.DS. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A singular holomorphic foliation on a complex surface is locally defined by a holomorphic 1-form ω = P dz + Q dw = 0 with isolated zeros; along a smooth invariant curve C, the Camacho–Sad index CS(ℱ, C, p) is the residue of the transverse holonomy 1-form at p ∈ C.
 
@@ -6240,7 +6240,7 @@
 
 **Remember:** Rotating x ↦ e<sup>iθ</sup>x tilts the continuous spectrum by −2θ, uncovering scattering resonances as L² eigenvalues.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#5574. MSC 34M46 (Spectral theory for ordinary differential operators in the complex domain), 34L25, 81U24. arXiv math.SP, math-ph. Level 4: research. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10348. MSC 34M46 (Spectral theory for ordinary differential operators in the complex domain), 34L25, 81U24. arXiv math.SP, math-ph. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a dilation-analytic 1D potential V(z), the complex-scaled Schrödinger operator is H\_θ = −e<sup>−2iθ</sup> d²/dx² + V(e<sup>iθ</sup> x), obtained by analytic continuation of the unitary dilation group (U\_θ ψ)(x) = e<sup>θ/2</sup> ψ(e<sup>iθ</sup> x).
 
@@ -6259,7 +6259,7 @@
 
 **Remember:** Lifting Painlevé parameter shifts to rational Bäcklund reflections realizes affine Weyl symmetries and hierarchies.
 
-*Makes the theorem clean to state or prove.* Rank \#5599. MSC 34M55 (Painlevé and other special ordinary differential equations in the complex domain; classification, hierarchies), 37K35. arXiv math.CA, nlin.SI. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#7860. MSC 34M55 (Painlevé and other special ordinary differential equations in the complex domain; classification, hierarchies), 37K35. arXiv math.CA, nlin.SI. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An auto-Bäcklund transformation of a Painlevé equation P<sub>II</sub>–P<sub>VI</sub> is an explicit birational map (q, p; α) ↦ (q̃, p̃; α̃) sending solutions at parameter α to solutions at a shifted parameter α̃.
 
@@ -6277,7 +6277,7 @@
 
 **Remember:** Bounding formal coefficients by C A<sup>n</sup> (n!)<sup>s</sup> matches Newton slope k = 1/s and gives k-summability on wide sectors.
 
-*True by definition.* Rank \#6527. MSC 34M25 (Formal solutions and transform techniques for ordinary differential equations in the complex domain), 34M30. arXiv math.CA. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#11940. MSC 34M25 (Formal solutions and transform techniques for ordinary differential equations in the complex domain), 34M30. arXiv math.CA. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A formal power series ∑ a<sub>n</sub> z<sup>n</sup> belongs to Gevrey class G<sup>s</sup> (with s = 1/k &gt; 0) if \|a<sub>n</sub>\| ≤ C A<sup>n</sup> (n!)<sup>s</sup> for all n ≥ 0, interpolating cleanly between convergent series (s = 0) and arbitrary formal series.
 
@@ -6295,7 +6295,7 @@
 
 **Remember:** Classifying closed subgroups of SL<sub>2</sub>(ℂ) into four cases makes Kovacic's algorithm decide Liouvillian ODEs finitely.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#6554. MSC 34M50 (Inverse problems (Riemann-Hilbert, inverse differential Galois, etc.) for ordinary differential equations in the complex domain), 34M15, 12H05. arXiv math.CA, cs.SC. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#5982. MSC 34M50 (Inverse problems (Riemann-Hilbert, inverse differential Galois, etc.) for ordinary differential equations in the complex domain), 34M15, 12H05. arXiv math.CA, cs.SC. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a second-order ODE y″ = r(z)y with rational r(z) ∈ ℂ(z), its differential Galois group G is a Zariski-closed subgroup of SL<sub>2</sub>(ℂ), which must be either triangulable, infinite dihedral, finite (tetrahedral/octahedral/icosahedral), or all of SL<sub>2</sub>(ℂ).
 
@@ -6313,7 +6313,7 @@
 
 **Remember:** Viewing trajectories as horizontal curves φ(z) dz² &gt; 0 splits Riemann surfaces into rings, strips, and graphs.
 
-*Makes the theorem clean to state or prove.* Rank \#6587. MSC 34M65 (Topological structure of trajectories of ordinary differential equations in the complex domain), 30F30. arXiv math.CV, math.DS. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#4894. MSC 34M65 (Topological structure of trajectories of ordinary differential equations in the complex domain), 30F30. arXiv math.CV, math.DS. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A meromorphic quadratic differential φ(z) dz² on a Riemann surface defines a singular measured foliation whose horizontal trajectories satisfy φ(z) (dz/dt)² &gt; 0 (matching Stokes curves of complex WKB equations and real-time orbits of z′ = 1/√φ).
 
@@ -6331,7 +6331,7 @@
 
 **Remember:** Analytically continuing the Borel transform ∑ aₙtⁿ/n! turns lateral-sum Stokes jumps into pole residues.
 
-*True by definition. Confidence: medium.* Rank \#7440. MSC 34M40 (Stokes phenomena and connection problems (linear and nonlinear) for ordinary differential equations in the complex domain), 34M30, 40G10. arXiv math.CA, math-ph. Level 4: research. Mechanism: Diagonalize via Transforms.
+*True by definition. Confidence: medium.* Rank \#9941. MSC 34M40 (Stokes phenomena and connection problems (linear and nonlinear) for ordinary differential equations in the complex domain), 34M30, 40G10. arXiv math.CA, math-ph. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Borel transform of a formal series ∑ aₙxⁿ⁺¹ is B(t) = ∑ aₙtⁿ/n!. The series is resurgent if B converges near 0 and continues analytically along every path that avoids a closed discrete set of singular points. Its Borel sum in the direction θ integrates exp(−t/x)B(t) along the ray of angle θ; it jumps when the ray crosses a singular point ω. The alien derivative at ω measures the singularity of B there; at a simple pole that is first on its ray it is 2πi times the residue (Écalle's normalisation). A trans-series is a formal sum of power series in x times terms exp(−ω/x).
 

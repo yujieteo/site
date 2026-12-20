@@ -2,7 +2,7 @@
 
 **Remember:** Defining log<sub>b</sub>(x) as the inverse of b<sup>y</sup> turns products into sums log(xy) = log x + log y and powers into multiples.
 
-*True by definition.* Rank \#3134. MSC 97A30 (History in mathematics education), 01A45, 26A09. arXiv math.HO, math.CA. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#733. MSC 97A30 (History in mathematics education), 01A45, 26A09. arXiv math.HO, math.CA. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The base-b logarithm log<sub>b</sub>(x) of a positive real number x (for base b &gt; 0, b ≠ 1) is the unique exponent y satisfying b<sup>y</sup> = x.
 
@@ -20,7 +20,7 @@
 
 **Remember:** Inscribing polygons whose gap to a shape shrinks to zero forces the area by ruling out larger or smaller rivals.
 
-*Makes the theorem clean to state or prove.* Rank \#9940. MSC 97A30 (History in mathematics education), 01A20. arXiv math.HO. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#7898. MSC 97A30 (History in mathematics education), 01A20. arXiv math.HO. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The method of exhaustion defines the area of a curved figure as the unique value trapped by a sequence of inscribed polygons whose leftover area becomes arbitrarily small.
 
@@ -38,7 +38,7 @@
 
 **Remember:** Writing pooled rates as subgroup-weighted averages shows how skewed group sizes invert every stratum's inequality.
 
-*Rules out counterexamples.* Rank \#9970. MSC 97A40 (Mathematics education and society), 62A01. arXiv stat.OT, math.HO. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#5732. MSC 97A40 (Mathematics education and society), 62A01. arXiv stat.OT, math.HO. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Simpson's paradox occurs when P(A \| B, C<sub>i</sub>) &gt; P(A \| B<sup>c</sup>, C<sub>i</sub>) holds in every stratum C<sub>i</sub>, yet the pooled rate reverses to P(A \| B) &lt; P(A \| B<sup>c</sup>).
 
@@ -56,7 +56,7 @@
 
 **Remember:** Matching every parallel cross-section of two solids proves they have equal volume without integrating.
 
-*True by definition.* Rank \#10714. MSC 97A30 (History in mathematics education), 97G30, 01A45. arXiv math.HO. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#8277. MSC 97A30 (History in mathematics education), 97G30, 01A45. arXiv math.HO. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Cavalieri's principle identifies two solids between parallel planes as volume-equivalent whenever every plane parallel to the bases cuts both solids in cross-sections of equal area.
 
@@ -74,7 +74,7 @@
 
 **Remember:** Summing linear ballot-rank weights yields transitive totals and blocks no-show and monotonicity paradoxes.
 
-*True by definition.* Rank \#12284. MSC 97A40 (Mathematics education and society), 91B12. arXiv math.HO, cs.GT. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#9224. MSC 97A40 (Mathematics education and society), 91B12. arXiv math.HO, cs.GT. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Borda count awards n − r points to a candidate ranked r-th on a ballot among n candidates, ranking candidates by their total score across all ballots.
 
@@ -92,7 +92,7 @@
 
 **Remember:** Requiring every agent to value their share at least as much as any other's forces v<sub>i</sub>(A<sub>i</sub>) ≥ v<sub>i</sub>(X)/n.
 
-*True by definition.* Rank \#13441. MSC 97A40 (Mathematics education and society), 91B32. arXiv math.HO, cs.GT. Level 1: early undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#12143. MSC 97A40 (Mathematics education and society), 91B32. arXiv math.HO, cs.GT. Level 1: early undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A division of a resource X into shares A<sub>1</sub>, …, A<sub>n</sub> is envy-free if each agent i values their own share at least as highly as every other agent's share: v<sub>i</sub>(A<sub>i</sub>) ≥ v<sub>i</sub>(A<sub>j</sub>) for all j.
 
@@ -110,7 +110,7 @@
 
 **Remember:** Normalizing positive course credits to sum to 1 traps every weighted GPA inside \[min, max\] and preserves linearity.
 
-*True by definition.* Rank \#12671. MSC 97B40 (Educational policy for higher education), 26D15. arXiv math.HO, stat.OT. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#8758. MSC 97B40 (Educational policy for higher education), 26D15. arXiv math.HO, stat.OT. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The weighted arithmetic mean of values x<sub>1</sub>, …, x<sub>n</sub> with positive weights w<sub>1</sub>, …, w<sub>n</sub> is (∑ w<sub>i</sub> x<sub>i</sub>) / (∑ w<sub>i</sub>), a convex combination of the data.
 
@@ -128,7 +128,7 @@
 
 **Remember:** Modeling task time as T(n) = T<sub>1</sub> n<sup>−b</sup> cuts unit time by a constant factor 2<sup>−b</sup> on every doubling of output.
 
-*True by definition.* Rank \#12947. MSC 97B30 (Educational policy for vocational education), 97C30. arXiv math.HO, q-bio.NC. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#9842. MSC 97B30 (Educational policy for vocational education), 97C30. arXiv math.HO, q-bio.NC. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Wright's power-law learning curve models the time or cost of the n-th vocational repetition as T(n) = T<sub>1</sub> n<sup>−b</sup> with learning rate r = 2<sup>−b</sup>.
 
@@ -146,7 +146,7 @@
 
 **Remember:** Converting nominal rate r compounded n times into (1 + r/n)<sup>n</sup> − 1 makes every loan strictly comparable.
 
-*True by definition.* Rank \#13055. MSC 97B60 (Educational policy for adult and further education), 97M30, 91G30. arXiv math.HO, econ.GN. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#10378. MSC 97B60 (Educational policy for adult and further education), 97M30, 91G30. arXiv math.HO, econ.GN. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The effective annual interest rate (EAR) for a nominal annual rate r compounded n times per year is r<sub>eff</sub> = (1 + r/n)<sup>n</sup> − 1.
 
@@ -164,7 +164,7 @@
 
 **Remember:** Replacing raw scores by the share of scores below them yields a standard invariant under all monotone curves.
 
-*True by definition.* Rank \#13165. MSC 97B70 (Syllabuses, educational standards), 62G30. arXiv stat.OT, math.HO. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#12168. MSC 97B70 (Syllabuses, educational standards), 62G30. arXiv stat.OT, math.HO. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The percentile rank of a score x in a distribution is the percentage of scores in the distribution that lie strictly below x (or with half-credit for ties).
 
@@ -182,7 +182,7 @@
 
 **Remember:** Writing total inventory cost as c<sub>1</sub>/Q + c<sub>2</sub> Q makes AM–GM yield the exact optimal order size without calculus.
 
-*True by definition.* Rank \#13171. MSC 97B30 (Educational policy for vocational education), 90B05. arXiv math.OC. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#11416. MSC 97B30 (Educational policy for vocational education), 90B05. arXiv math.OC. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The economic order quantity (EOQ) is the lot size Q &gt; 0 minimizing total annual inventory cost C(Q) = (D/Q)K + (Q/2)h for demand D, setup cost K, and holding cost h.
 
@@ -200,7 +200,7 @@
 
 **Remember:** Modeling recall probability as R(t) = e<sup>−t/S</sup> makes threshold review times scale linearly with memory strength S.
 
-*True by definition.* Rank \#13227. MSC 97B60 (Educational policy for adult and further education), 97C30. arXiv q-bio.NC, math.HO. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#10192. MSC 97B60 (Educational policy for adult and further education), 97C30. arXiv q-bio.NC, math.HO. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The exponential forgetting curve models recall probability after elapsed time t as R(t) = e<sup>−t/S</sup>, where S &gt; 0 is the memory stability constant.
 
@@ -218,7 +218,7 @@
 
 **Remember:** Defining h as max{k : c<sub>k</sub> ≥ k} makes an author's impact metric bounded by paper count and immune to one giant hit.
 
-*True by definition.* Rank \#13353. MSC 97B40 (Educational policy for higher education), 91B82. arXiv cs.DL, math.HO. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#10240. MSC 97B40 (Educational policy for higher education), 91B82. arXiv cs.DL, math.HO. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A scholar's h-index is the largest integer h such that at least h of their papers have each received at least h citations.
 
@@ -236,7 +236,7 @@
 
 **Remember:** Defining z = (x − μ)/σ cancels shifts and positive scales, keeping student rankings invariant across scales.
 
-*True by definition.* Rank \#13478. MSC 97B70 (Syllabuses, educational standards), 97K40, 62P15. arXiv math.HO, stat.AP. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9493. MSC 97B70 (Syllabuses, educational standards), 97K40, 62P15. arXiv math.HO, stat.AP. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The standard score (z-score) of a raw score x in a population with mean μ and standard deviation σ &gt; 0 is z = (x − μ)/σ.
 
@@ -254,7 +254,7 @@
 
 **Remember:** Applying Pearson correlation to score ranks detects any perfect monotone relation with ρ = ±1.
 
-*True by definition.* Rank \#12680. MSC 97C40 (Intelligence and aptitudes (aspects of mathematics education)), 62H20. arXiv stat.ME, stat.AP. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8911. MSC 97C40 (Intelligence and aptitudes (aspects of mathematics education)), 62H20. arXiv stat.ME, stat.AP. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Spearman's rank correlation coefficient ρ between two paired datasets is the Pearson correlation coefficient computed on their rank-transformed values.
 
@@ -272,7 +272,7 @@
 
 **Remember:** Measuring choice complexity in bits H = log₂(n + 1) turns hierarchical elimination into linear reaction time.
 
-*True by definition.* Rank \#13232. MSC 97C10 (Comprehensive works on psychology of mathematics education), 91E30, 94A17. arXiv q-bio.NC, math.IT. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#11106. MSC 97C10 (Comprehensive works on psychology of mathematics education), 91E30, 94A17. arXiv q-bio.NC, math.IT. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Hick's law defines the informational complexity of selecting among n equally likely alternatives (plus no response) as log₂(n + 1) bits, with reaction time affine in bits.
 
@@ -290,7 +290,7 @@
 
 **Remember:** Exhibiting a one-to-one correspondence between two finite families proves their counts equal without computation.
 
-*True by definition.* Rank \#6825. MSC 97D50 (Teaching mathematical problem solving and heuristic strategies), 05A19. arXiv math.CO, math.HO. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#8712. MSC 97D50 (Teaching mathematical problem solving and heuristic strategies), 05A19. arXiv math.CO, math.HO. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A bijective proof establishes \|A\| = \|B\| for two finite combinatorial sets A and B by constructing an explicit invertible map f: A → B.
 
@@ -308,7 +308,7 @@
 
 **Remember:** Reducing integers modulo 2 collapses arithmetic to two classes, proving impossible puzzles and swaps in one bit.
 
-*True by definition.* Rank \#7665. MSC 97D50 (Teaching mathematical problem solving and heuristic strategies), 11A07. arXiv math.HO, math.CO. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#2536. MSC 97D50 (Teaching mathematical problem solving and heuristic strategies), 11A07. arXiv math.HO, math.CO. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The parity of an integer is its equivalence class modulo 2—even (2k) or odd (2k + 1)—which respects addition and multiplication.
 
@@ -326,7 +326,7 @@
 
 **Remember:** Counting differing positions turns error correction into disjoint balls: distance d fixes ⌊(d − 1)/2⌋ errors.
 
-*True by definition.* Rank \#7704. MSC 97D70 (Learning difficulties and student errors (aspects of mathematics education)), 94B05. arXiv cs.IT, math.CO. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#7297. MSC 97D70 (Learning difficulties and student errors (aspects of mathematics education)), 94B05. arXiv cs.IT, math.CO. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The Hamming distance between two equal-length strings is the number of positions where their symbols differ, and a code's minimum distance d is the smallest distance between distinct codewords.
 
@@ -344,7 +344,7 @@
 
 **Remember:** A quantity unchanged by every legal move proves no move sequence can link states with different values.
 
-*True by definition.* Rank \#8600. MSC 97D50 (Teaching mathematical problem solving and heuristic strategies), 97U40. arXiv math.HO, math.CO. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3452. MSC 97D50 (Teaching mathematical problem solving and heuristic strategies), 97U40. arXiv math.HO, math.CO. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An invariant of a step-by-step process is a property or function of states that stays unchanged after every allowed move.
 
@@ -362,7 +362,7 @@
 
 **Remember:** Comparing tuples at their first differing slot preserves total order and well-ordering across finite products.
 
-*True by definition.* Rank \#11542. MSC 97D30 (Objectives and goals of mathematics teaching), 06A05. arXiv math.CO, math.HO. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#6382. MSC 97D30 (Objectives and goals of mathematics teaching), 06A05. arXiv math.CO, math.HO. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The lexicographic order on a product of totally ordered sets A<sub>1</sub> × … × A<sub>k</sub> sets (a<sub>1</sub>, …, a<sub>k</sub>) &lt; (b<sub>1</sub>, …, b<sub>k</sub>) iff a<sub>i</sub> &lt; b<sub>i</sub> at the first index i where the two tuples differ.
 
@@ -380,7 +380,7 @@
 
 **Remember:** Dividing the total sum of 1…n² by n rows fixes every normal magic square's constant at n(n² + 1)/2 immediately.
 
-*True by definition.* Rank \#13238. MSC 97D80 (Mathematics teaching units and draft lessons), 05B15. arXiv math.CO, math.HO. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5561. MSC 97D80 (Mathematics teaching units and draft lessons), 05B15. arXiv math.CO, math.HO. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A normal magic square of order n arranges the integers 1, 2, …, n² in an n × n grid so that every row, column, and main diagonal sums to the same magic constant M.
 
@@ -398,7 +398,7 @@
 
 **Remember:** Axiomatizing 0, injective successor S, and induction pins down ℕ uniquely up to isomorphism in second-order logic.
 
-*Makes the theorem clean to state or prove.* Rank \#3552. MSC 97E10 (Comprehensive works on education of foundations of mathematics), 03B30. arXiv math.LO, math.HO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#4035. MSC 97E10 (Comprehensive works on education of foundations of mathematics), 03B30. arXiv math.LO, math.HO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Peano axioms specify a set ℕ with an element 0 and an injective successor map S: ℕ → ℕ missing 0, such that any subset containing 0 and closed under S equals all of ℕ.
 
@@ -416,7 +416,7 @@
 
 **Remember:** Grouping elements into classes \[x\] = {y : y \~ x} makes overlapping classes identical, yielding a partition.
 
-*True by definition.* Rank \#4161. MSC 97E60 (Sets, relations, set theory (educational aspects)), 03E02. arXiv math.HO, math.LO. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#1181. MSC 97E60 (Sets, relations, set theory (educational aspects)), 03E02. arXiv math.HO, math.LO. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** An equivalence relation \~ on a set is reflexive, symmetric, and transitive. The equivalence class of x is \[x\] = {y : y \~ x}.
 
@@ -434,7 +434,7 @@
 
 **Remember:** Assuming ¬P and deriving a contradiction uses (¬P → ⊥) ⇔ P to prove irrationality and infinitude cleanly.
 
-*True by definition.* Rank \#4738. MSC 97E50 (Reasoning and proving in the mathematics classroom), 03B05. arXiv math.HO, math.LO. Level 1: early undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#5302. MSC 97E50 (Reasoning and proving in the mathematics classroom), 03B05. arXiv math.HO, math.LO. Level 1: early undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** Proof by contradiction (reductio ad absurdum) establishes a proposition P by assuming ¬P and deriving a logical contradiction Q ∧ ¬Q.
 
@@ -452,7 +452,7 @@
 
 **Remember:** Every nonempty set of natural numbers has a least element, so ruling out a least counterexample proves all.
 
-*True by definition.* Rank \#5329. MSC 97E50 (Reasoning and proving in the mathematics classroom), 03E10. arXiv math.HO, math.LO. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#4795. MSC 97E50 (Reasoning and proving in the mathematics classroom), 03E10. arXiv math.HO, math.LO. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The nonnegative integers ℕ are well-ordered: every nonempty subset of ℕ contains a least element.
 
@@ -470,7 +470,7 @@
 
 **Remember:** Pushing negation through ¬(A ∧ B) = ¬A ∨ ¬B turns every Boolean or set identity into its dual automatically.
 
-*True by definition.* Rank \#5368. MSC 97E30 (Logic (educational aspects)), 03B05, 06E05. arXiv math.LO, math.HO. Level 1: early undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#3387. MSC 97E30 (Logic (educational aspects)), 03B05, 06E05. arXiv math.LO, math.HO. Level 1: early undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** De Morgan's laws state that ¬(A ∧ B) ⇔ (¬A ∨ ¬B) and ¬(A ∨ B) ⇔ (¬A ∧ ¬B), and correspondingly (A ∩ B)<sup>c</sup> = A<sup>c</sup> ∪ B<sup>c</sup> and (A ∪ B)<sup>c</sup> = A<sup>c</sup> ∩ B<sup>c</sup> for sets.
 
@@ -488,7 +488,7 @@
 
 **Remember:** Bundling P(0) ∧ … ∧ P(n) into Q(n) makes strong induction equivalent to ordinary induction right away.
 
-*True by definition.* Rank \#5940. MSC 97E50 (Reasoning and proving in the mathematics classroom), 03E10. arXiv math.HO, math.LO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#2414. MSC 97E50 (Reasoning and proving in the mathematics classroom), 03E10. arXiv math.HO, math.LO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Strong (complete) induction proves P(n) for all n ∈ ℕ by showing that whenever P(k) holds for every k &lt; n, it also holds for n.
 
@@ -506,7 +506,7 @@
 
 **Remember:** Encoding subsets of S as binary vectors in {0, 1}<sup>S</sup> proves \|P(S)\| = 2<sup>\|S\|</sup> and turns set ops bitwise.
 
-*True by definition.* Rank \#5985. MSC 97E60 (Sets, relations, set theory (educational aspects)), 03E05. arXiv math.CO, math.LO. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#2358. MSC 97E60 (Sets, relations, set theory (educational aspects)), 03E05. arXiv math.CO, math.LO. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The power set P(S) of a set S is the set of all subsets of S, including ∅ and S itself.
 
@@ -524,7 +524,7 @@
 
 **Remember:** Dropping totality while keeping reflexivity, antisymmetry, and transitivity unifies ⊆, divisibility, and schedules.
 
-*True by definition.* Rank \#6869. MSC 97E60 (Sets, relations, set theory (educational aspects)), 06A06. arXiv math.CO, math.LO. Level 1: early undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#4151. MSC 97E60 (Sets, relations, set theory (educational aspects)), 06A06. arXiv math.CO, math.LO. Level 1: early undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A partially ordered set (poset) is a set P equipped with a binary relation ≤ that is reflexive, antisymmetric, and transitive, without requiring every pair to be comparable.
 
@@ -542,7 +542,7 @@
 
 **Remember:** Showing NAND expresses both NOT and AND proves one two-input gate builds every finite Boolean function.
 
-*True by definition.* Rank \#9999. MSC 97E30 (Logic (educational aspects)), 03B05, 06E05. arXiv cs.LO, math.LO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#11954. MSC 97E30 (Logic (educational aspects)), 03B05, 06E05. arXiv cs.LO, math.LO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A set of logical connectives is functionally complete if every n-ary Boolean truth function can be represented by a formula built solely from connectives in that set.
 
@@ -560,7 +560,7 @@
 
 **Remember:** Tracking which variables are bound by ∑, ∫, or ∀ guarantees alpha-renaming avoids variable capture bugs.
 
-*Rules out counterexamples.* Rank \#11569. MSC 97E40 (Language of mathematics (educational aspects)), 03B10. arXiv math.LO, cs.LO. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#7261. MSC 97E40 (Language of mathematics (educational aspects)), 03B10. arXiv math.LO, cs.LO. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A variable occurrence in a formula is bound if it lies within the scope of a quantifier or binder (such as ∀x, ∑<sub>x</sub>, ∫ dx) naming it, and free otherwise.
 
@@ -578,7 +578,7 @@
 
 **Remember:** Defining P → Q as true unless P holds and Q fails makes it equal to ¬P ∨ Q and to its contrapositive.
 
-*True by definition.* Rank \#11913. MSC 97E30 (Logic (educational aspects)), 03B05. arXiv math.HO, math.LO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8152. MSC 97E30 (Logic (educational aspects)), 03B05. arXiv math.HO, math.LO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The material conditional P → Q is the truth function that is false only when P is true and Q is false, which equals ¬P ∨ Q.
 
@@ -596,7 +596,7 @@
 
 **Remember:** Declaring ∀x ∈ ∅, P(x) true ensures ∅ ⊆ A for every set A and eliminates special cases in base steps.
 
-*True by definition.* Rank \#11938. MSC 97E50 (Reasoning and proving in the mathematics classroom), 97E60, 03B05. arXiv math.HO, math.LO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#10689. MSC 97E50 (Reasoning and proving in the mathematics classroom), 97E60, 03B05. arXiv math.HO, math.LO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A universal statement ∀x ∈ S, P(x) is vacuously true when the domain S is empty, because there exists no counterexample x ∈ S falsifying P(x).
 
@@ -614,7 +614,7 @@
 
 **Remember:** Putting fixed-arity operators before operands makes every valid expression parse uniquely with no parentheses.
 
-*True by definition.* Rank \#12512. MSC 97E40 (Language of mathematics (educational aspects)), 03B05, 68Q45. arXiv cs.FL, math.LO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#8276. MSC 97E40 (Language of mathematics (educational aspects)), 03B05, 68Q45. arXiv cs.FL, math.LO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** In Polish (prefix) notation, every operator of fixed arity k is written immediately before its k operands, with no grouping parentheses.
 
@@ -632,7 +632,7 @@
 
 **Remember:** Bounding remainders to 0 ≤ r &lt; \|b\| forces unique (q, r) in a = bq + r and drives base expansions and Euclid.
 
-*True by definition.* Rank \#4192. MSC 97F10 (Comprehensive works on education of arithmetic and number theory), 11A05. arXiv math.NT, math.HO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#2080. MSC 97F10 (Comprehensive works on education of arithmetic and number theory), 11A05. arXiv math.NT, math.HO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Euclidean division of an integer a by a nonzero integer b expresses a = bq + r with integer quotient q and remainder r satisfying 0 ≤ r &lt; \|b\|.
 
@@ -650,7 +650,7 @@
 
 **Remember:** Because common divisors of (a, b) equal those of (b, a mod b), Euclid's algorithm finds gcd in logarithmic steps.
 
-*True by definition.* Rank \#4227. MSC 97F30 (Natural numbers (educational aspects)), 11A05. arXiv math.NT, math.HO. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1677. MSC 97F30 (Natural numbers (educational aspects)), 11A05. arXiv math.NT, math.HO. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The greatest common divisor gcd(a, b) of integers not both zero is the largest positive integer dividing both a and b.
 
@@ -668,7 +668,7 @@
 
 **Remember:** Picking the least positive ax + by forces it to divide a and b, proving Bézout's identity and Euclid's lemma.
 
-*True by definition.* Rank \#4767. MSC 97F60 (Number theory (educational aspects)), 11A05. arXiv math.NT, math.HO. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#4936. MSC 97F60 (Number theory (educational aspects)), 11A05. arXiv math.NT, math.HO. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For integers a, b not both zero, the Bézout ideal is the set I = {ax + by : x, y ∈ ℤ} of all integer linear combinations of a and b.
 
@@ -686,7 +686,7 @@
 
 **Remember:** Defining a ≡ b (mod m) as m \| (a − b) lets sums and products reduce mod m at any step without remainders.
 
-*True by definition.* Rank \#6025. MSC 97F60 (Number theory (educational aspects)), 11A07. arXiv math.HO, math.NT. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#1505. MSC 97F60 (Number theory (educational aspects)), 11A07. arXiv math.HO, math.NT. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a positive integer m, integers a and b are congruent modulo m, written a ≡ b (mod m), if m divides a − b.
 
@@ -704,7 +704,7 @@
 
 **Remember:** Defining a/b \~ c/d by ad = bc with b, d ≠ 0 builds ℚ as an ordered field independent of fraction reduction.
 
-*True by definition.* Rank \#6070. MSC 97F40 (Integers, rational numbers (educational aspects)), 11A05. arXiv math.HO, math.NT. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#1300. MSC 97F40 (Integers, rational numbers (educational aspects)), 11A05. arXiv math.HO, math.NT. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A rational number is an equivalence class of integer pairs (p, q) with q ≠ 0 under the relation (p, q) \~ (r, s) if and only if ps = qr.
 
@@ -722,7 +722,7 @@
 
 **Remember:** Defining primes as integers &gt; 1 with no smaller nontrivial factors keeps 1 out so factorizations are unique.
 
-*Rules out counterexamples.* Rank \#6898. MSC 97F60 (Number theory (educational aspects)), 11A41. arXiv math.HO, math.NT. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#2462. MSC 97F60 (Number theory (educational aspects)), 11A41. arXiv math.HO, math.NT. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A prime number is a natural number greater than 1 that cannot be written as a product of two smaller natural numbers.
 
@@ -740,7 +740,7 @@
 
 **Remember:** Writing \|x\| = max(x, −x) proves −\|x\| ≤ x ≤ \|x\| and the triangle inequality \|x + y\| ≤ \|x\| + \|y\| with zero casework.
 
-*True by definition.* Rank \#7747. MSC 97F40 (Integers, rational numbers (educational aspects)), 26A06. arXiv math.HO, math.CA. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#3860. MSC 97F40 (Integers, rational numbers (educational aspects)), 26A06. arXiv math.HO, math.CA. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The absolute value of a real or rational number x is \|x\| = max(x, −x), equal to x when x ≥ 0 and −x when x &lt; 0.
 
@@ -758,7 +758,7 @@
 
 **Remember:** Flipping the sign of i makes z ↦ z̄ an automorphism with z·z̄ = \|z\|², pairing nonreal roots of real polynomials.
 
-*True by definition.* Rank \#7780. MSC 97F50 (Real numbers, complex numbers (educational aspects)), 30A99. arXiv math.HO, math.CV. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2845. MSC 97F50 (Real numbers, complex numbers (educational aspects)), 30A99. arXiv math.HO, math.CV. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The complex conjugate of z = a + bi (a, b ∈ ℝ) is z̄ = a − bi, flipping the sign of the imaginary part.
 
@@ -776,7 +776,7 @@
 
 **Remember:** Writing m \| n as ∃k ∈ ℤ (n = mk) avoids dividing by zero and proves linear-combination closure in one line.
 
-*Rules out counterexamples.* Rank \#8639. MSC 97F10 (Comprehensive works on education of arithmetic and number theory), 11A05. arXiv math.NT, math.HO. Level 1: early undergraduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#2881. MSC 97F10 (Comprehensive works on education of arithmetic and number theory), 11A05. arXiv math.NT, math.HO. Level 1: early undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An integer m divides an integer n (written m \| n) if there exists an integer k such that n = mk.
 
@@ -794,7 +794,7 @@
 
 **Remember:** Requiring physical laws to stay unchanged under unit rescaling reduces n variables to n − k dimensionless groups.
 
-*True by definition.* Rank \#8681. MSC 97F70 (Measures and units (educational aspects)), 97M50, 00A79. arXiv physics.ed-ph, math.HO. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4889. MSC 97F70 (Measures and units (educational aspects)), 97M50, 00A79. arXiv physics.ed-ph, math.HO. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Dimensional analysis assigns each physical quantity an exponent vector of base dimensions (such as M, L, T) and requires valid laws to be invariant under positive rescalings of every base unit.
 
@@ -812,7 +812,7 @@
 
 **Remember:** Defining the geometric mean as (∏ a<sub>i</sub>)<sup>1/n</sup> linearizes products via logs and puts it below the arithmetic mean.
 
-*True by definition.* Rank \#9371. MSC 97F80 (Ratio and proportion, percentages (educational aspects)), 26D15. arXiv math.HO, math.CA. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#6478. MSC 97F80 (Ratio and proportion, percentages (educational aspects)), 26D15. arXiv math.HO, math.CA. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The geometric mean of positive numbers a<sub>1</sub>, …, a<sub>n</sub> is (a<sub>1</sub> · … · a<sub>n</sub>)<sup>1/n</sup>, the unique constant factor whose n-fold product matches the product of the data.
 
@@ -830,7 +830,7 @@
 
 **Remember:** Mapping numbers to an oriented line turns order into left-right, addition into shifts, and \|a − b\| into length.
 
-*Makes the theorem clean to state or prove.* Rank \#10027. MSC 97F20 (Pre-numerical stage, concept of numbers), 97F50. arXiv math.HO. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#5917. MSC 97F20 (Pre-numerical stage, concept of numbers), 97F50. arXiv math.HO. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The real number line is an order-preserving bijection between ℝ and the points of an oriented Euclidean line with a fixed origin 0 and unit point 1.
 
@@ -848,7 +848,7 @@
 
 **Remember:** Taking min and max of prime exponents reduces gcd(a, b)·lcm(a, b) = ab to min(u, v) + max(u, v) = u + v.
 
-*True by definition.* Rank \#10060. MSC 97F30 (Natural numbers (educational aspects)), 11A05. arXiv math.NT, math.HO. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#2950. MSC 97F30 (Natural numbers (educational aspects)), 11A05. arXiv math.NT, math.HO. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The least common multiple lcm(a, b) of positive integers a and b is the smallest positive integer divisible by both a and b.
 
@@ -866,7 +866,7 @@
 
 **Remember:** Enforcing ∑ w<sub>i</sub> d<sub>i</sub> ≡ 0 (mod m) catches single typos and swaps when w<sub>i</sub> and w<sub>i</sub> − w<sub>i+1</sub> are coprime to m.
 
-*True by definition.* Rank \#11966. MSC 97F90 (Real-life mathematics, practical arithmetic (educational aspects)), 94B60, 11A07. arXiv math.HO, cs.IT. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8741. MSC 97F90 (Real-life mathematics, practical arithmetic (educational aspects)), 94B60, 11A07. arXiv math.HO, cs.IT. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A linear check digit appends one symbol d<sub>n</sub> to an identifier so that a weighted sum ∑ w<sub>i</sub> d<sub>i</sub> vanishes modulo a chosen modulus m (such as ISBN-10 modulo 11).
 
@@ -884,7 +884,7 @@
 
 **Remember:** Averaging reciprocals and inverting maps speeds to times-per-mile, giving exact round-trip speed and HM ≤ GM.
 
-*True by definition.* Rank \#12301. MSC 97F80 (Ratio and proportion, percentages (educational aspects)), 26D15. arXiv math.HO. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#5862. MSC 97F80 (Ratio and proportion, percentages (educational aspects)), 26D15. arXiv math.HO. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The harmonic mean of positive numbers x<sub>1</sub>, …, x<sub>n</sub> is n / (∑ 1/x<sub>i</sub>), the reciprocal of the arithmetic mean of their reciprocals.
 
@@ -902,7 +902,7 @@
 
 **Remember:** Measuring error as δ = \|x̂ − x\|/\|x\| makes products add relative errors and stay invariant under unit changes.
 
-*True by definition.* Rank \#12308. MSC 97F70 (Measures and units (educational aspects)), 65G50. arXiv math.NA, math.HO. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4026. MSC 97F70 (Measures and units (educational aspects)), 65G50. arXiv math.NA, math.HO. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a nonzero true value x and approximation x̂, the relative error is \|x̂ − x\| / \|x\|, writing x̂ = x(1 + ε) with \|ε\| measuring fractional error.
 
@@ -920,7 +920,7 @@
 
 **Remember:** Defining a product of zero factors as 1 gives a⁰ = 1 and 0! = 1 so power and factorial laws hold at zero.
 
-*Makes the theorem clean to state or prove.* Rank \#12698. MSC 97F30 (Natural numbers (educational aspects)), 97F40. arXiv math.HO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#10874. MSC 97F30 (Natural numbers (educational aspects)), 97F40. arXiv math.HO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The empty product of zero numerical factors is defined to be 1, the multiplicative identity. In particular, a⁰ = 1 for nonzero a and 0! = 1.
 
@@ -938,7 +938,7 @@
 
 **Remember:** Viewing a/b as vector (b, a) makes the mediant (a+c)/(b+d) the vector sum, minimizing denominators.
 
-*True by definition.* Rank \#13458. MSC 97F40 (Integers, rational numbers (educational aspects)), 11B57. arXiv math.HO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#11283. MSC 97F40 (Integers, rational numbers (educational aspects)), 11B57. arXiv math.HO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The mediant of two fractions a/b and c/d with positive denominators is (a + c)/(b + d). Treat each fraction a/b as the integer vector (b, a). Then the mediant is the sum of the two vectors.
 
@@ -954,7 +954,7 @@
 
 **Remember:** Measuring unit-circle points by turn angle mod 1 turns multiplication of nth roots into addition mod n.
 
-*True by definition.* Rank \#13481. MSC 97F50 (Real numbers, complex numbers (educational aspects)), 12D05. arXiv math.HO. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#10731. MSC 97F50 (Real numbers, complex numbers (educational aspects)), 12D05. arXiv math.HO. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The angle of a point on the unit circle of the complex plane is its counterclockwise angle from 1. Measure the angle in turns and count it modulo one turn.
 
@@ -970,7 +970,7 @@
 
 **Remember:** A terminating decimal is an integer divided by 10ᵏ, so reduced fractions terminate iff q divides 10ᵏ.
 
-*True by definition.* Rank \#13532. MSC 97F40 (Integers, rational numbers (educational aspects)), 11A63. arXiv math.HO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5426. MSC 97F40 (Integers, rational numbers (educational aspects)), 11A63. arXiv math.HO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A number has a terminating decimal if it equals an integer divided by 10ᵏ for some k ≥ 0. Its k decimal places then count units of 10⁻ᵏ.
 
@@ -988,7 +988,7 @@
 
 **Remember:** Reading ⌊x⌋ as the count of positive integers ≤ x splits ⌊nx⌋ by residue mod n into Hermite's sum.
 
-*True by definition.* Rank \#13533. MSC 97F40 (Integers, rational numbers (educational aspects)), 11A07. arXiv math.HO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#10802. MSC 97F40 (Integers, rational numbers (educational aspects)), 11A07. arXiv math.HO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For x ≥ 0, read ⌊x⌋ as the number of positive integers at most x.
 
@@ -1006,7 +1006,7 @@
 
 **Remember:** Drawing the unique parallel through a triangle vertex copies base angles to form a 180° straight line.
 
-*True by definition.* Rank \#3590. MSC 97G10 (Comprehensive works on geometry education), 51M04. arXiv math.HO, math.MG. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#1717. MSC 97G10 (Comprehensive works on geometry education), 51M04. arXiv math.HO, math.MG. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Euclid's parallel postulate (equivalently Playfair's axiom) asserts that through any point not on a given line there passes exactly one line in the plane parallel to it.
 
@@ -1024,7 +1024,7 @@
 
 **Remember:** Keeping χ = V − E + F invariant under edge contractions proves V − E + F = 2 and limits Platonic solids to five.
 
-*True by definition.* Rank \#3619. MSC 97G20 (Informal geometry (educational aspects)), 52B05, 57M15. arXiv math.CO, math.GT. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5726. MSC 97G20 (Informal geometry (educational aspects)), 52B05, 57M15. arXiv math.CO, math.GT. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Euler characteristic of a polyhedron or connected planar map with V vertices, E edges, and F faces is the alternating sum χ = V − E + F.
 
@@ -1042,7 +1042,7 @@
 
 **Remember:** Equating an inscribed angle to half its central arc makes Thales's theorem and cyclic angle sums instant.
 
-*True by definition.* Rank \#5402. MSC 97G40 (Plane and solid geometry (educational aspects)), 51M04. arXiv math.HO. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4079. MSC 97G40 (Plane and solid geometry (educational aspects)), 51M04. arXiv math.HO. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An inscribed angle in a circle is formed by two chords sharing an endpoint on the circle, subtending the arc between their other endpoints.
 
@@ -1060,7 +1060,7 @@
 
 **Remember:** Measuring angle as arc length divided by radius sets sector area to r²θ/2 and makes d/dθ(sin θ) = cos θ cleanly.
 
-*True by definition.* Rank \#5434. MSC 97G60 (Plane and spherical trigonometry (educational aspects)), 97I40, 26A06. arXiv math.HO, math.CA. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#3065. MSC 97G60 (Plane and spherical trigonometry (educational aspects)), 97I40, 26A06. arXiv math.HO, math.CA. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The radian measure of a central angle in a circle of radius r is the dimensionless ratio θ = s / r of subtended arc length s to radius r.
 
@@ -1078,7 +1078,7 @@
 
 **Remember:** Defining d(x, y) = √⟨x − y, x − y⟩ proves the n-D triangle inequality in two lines via Cauchy–Schwarz.
 
-*True by definition.* Rank \#6107. MSC 97G10 (Comprehensive works on geometry education), 51K05. arXiv math.HO, math.MG. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2466. MSC 97G10 (Comprehensive works on geometry education), 51K05. arXiv math.HO, math.MG. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Euclidean distance between points x, y ∈ ℝ<sup>n</sup> is d(x, y) = ‖x − y‖ = √(∑ (x<sub>i</sub> − y<sub>i</sub>)²).
 
@@ -1096,7 +1096,7 @@
 
 **Remember:** Defining a × b perpendicular to a and b with length ‖a‖‖b‖ sin θ computes plane normals and volumes in one product.
 
-*True by definition.* Rank \#6139. MSC 97G70 (Analytic geometry, vector algebra (educational aspects)), 15A72. arXiv math.HO, math.MG. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5060. MSC 97G70 (Analytic geometry, vector algebra (educational aspects)), 15A72. arXiv math.HO, math.MG. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The cross product a × b of two vectors in oriented 3D Euclidean space is the vector perpendicular to both a and b (by the right-hand rule) whose magnitude equals the parallelogram area ‖a‖‖b‖ sin θ.
 
@@ -1114,7 +1114,7 @@
 
 **Remember:** Fixing focus-to-directrix distance ratio e unifies circles, ellipses, parabolas, and hyperbolas in one formula.
 
-*True by definition.* Rank \#7815. MSC 97G70 (Analytic geometry, vector algebra (educational aspects)), 51N20. arXiv math.HO, math.MG. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4509. MSC 97G70 (Analytic geometry, vector algebra (educational aspects)), 51N20. arXiv math.HO, math.MG. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The eccentricity e ≥ 0 of a conic section is the constant ratio PF / d(P, L) between a point's distance to a focus F and its distance to the corresponding directrix line L.
 
@@ -1132,7 +1132,7 @@
 
 **Remember:** Characterizing a perpendicular bisector as {P : PA = PB} makes the three side bisectors concur at the circumcenter.
 
-*True by definition.* Rank \#10095. MSC 97G40 (Plane and solid geometry (educational aspects)), 51M04. arXiv math.HO. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#9406. MSC 97G40 (Plane and solid geometry (educational aspects)), 51M04. arXiv math.HO. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The perpendicular bisector of a line segment AB is the line through its midpoint perpendicular to AB, equivalently the locus of all points equidistant from A and B.
 
@@ -1150,7 +1150,7 @@
 
 **Remember:** Sliding lines parallel to a base has determinant 1, equating all equal-base, equal-height areas at once.
 
-*True by definition.* Rank \#11129. MSC 97G30 (Area and volume (educational aspects)), 51N20. arXiv math.HO, math.MG. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6837. MSC 97G30 (Area and volume (educational aspects)), 51N20. arXiv math.HO, math.MG. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A shear mapping in the plane displaces every point parallel to a fixed axis by an amount proportional to its signed distance from that axis, represented by a unit-determinant matrix \[\[1, k\], \[0, 1\]\].
 
@@ -1168,7 +1168,7 @@
 
 **Remember:** Defining (cos θ, sin θ) as the unit-circle point at angle θ handles all angles and gives cos²θ + sin²θ = 1.
 
-*True by definition.* Rank \#11987. MSC 97G60 (Plane and spherical trigonometry (educational aspects)), 97G70. arXiv math.HO. Level 1: early undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#6358. MSC 97G60 (Plane and spherical trigonometry (educational aspects)), 97G70. arXiv math.HO. Level 1: early undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For any real angle θ, cos θ and sin θ are the x- and y-coordinates of the point reached by turning counterclockwise by θ from (1, 0) on the unit circle x² + y² = 1.
 
@@ -1186,7 +1186,7 @@
 
 **Remember:** Fitting k regular n-gon angles around 360° reduces all regular plane tilings to (n − 2)(k − 2) = 4.
 
-*True by definition.* Rank \#12011. MSC 97G20 (Informal geometry (educational aspects)), 52C20. arXiv math.MG, math.HO. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#7349. MSC 97G20 (Informal geometry (educational aspects)), 52C20. arXiv math.MG, math.HO. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A regular edge-to-edge tiling of the Euclidean plane covers the plane without gaps or overlaps using congruent regular n-gons meeting k at every vertex.
 
@@ -1204,7 +1204,7 @@
 
 **Remember:** Orienting each triangle OP<sub>iP</sub><sub>i+1</sub> by determinant sign cancels interior edges and sums to polygon area.
 
-*Makes the theorem clean to state or prove.* Rank \#12528. MSC 97G30 (Area and volume (educational aspects)), 51N20, 01A50. arXiv math.HO. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#11632. MSC 97G30 (Area and volume (educational aspects)), 51N20, 01A50. arXiv math.HO. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The signed area of a triangle PQR is half the determinant of the vectors Q − P and R − P. It is positive when the vertices run counterclockwise and changes sign when their order reverses.
 
@@ -1220,7 +1220,7 @@
 
 **Remember:** Projecting onto two perpendicular planes keeps shared x-coordinates and recovers 3D true lengths planarly.
 
-*True by definition.* Rank \#12710. MSC 97G80 (Descriptive geometry (educational aspects)), 51N05. arXiv math.HO, cs.GR. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#8073. MSC 97G80 (Descriptive geometry (educational aspects)), 51N05. arXiv math.HO, cs.GR. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Monge's descriptive geometry represents a 3D point (x, y, z) on one drawing sheet by its paired orthogonal projections (x, y) on the horizontal plane and (x, z) on the vertical plane, unfolded along the ground line.
 
@@ -1238,7 +1238,7 @@
 
 **Remember:** Defining directed angles as ray-direction differences mod 360° makes angle sums telescope without cases.
 
-*True by definition. Confidence: medium.* Rank \#13358. MSC 97G60 (Plane and spherical trigonometry (educational aspects)), 51M04. arXiv math.HO. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition. Confidence: medium.* Rank \#2152. MSC 97G60 (Plane and spherical trigonometry (educational aspects)), 51M04. arXiv math.HO. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Give each ray from a common vertex a direction, its counterclockwise angle from one fixed ray. The directed angle from ray A to ray B is the direction of B minus the direction of A, modulo 360°.
 
@@ -1254,7 +1254,7 @@
 
 **Remember:** Testing perpendicularity by dot product ac + bd = 0 avoids division and works for vertical lines too.
 
-*True by definition.* Rank \#13392. MSC 97G70 (Analytic geometry, vector algebra (educational aspects)), 51N20. arXiv math.HO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#5623. MSC 97G70 (Analytic geometry, vector algebra (educational aspects)), 51N20. arXiv math.HO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The dot product of plane vectors (a, b) and (c, d) is ac + bd. A direction vector of a line is any nonzero vector along the line.
 
@@ -1270,7 +1270,7 @@
 
 **Remember:** Defining great circles by planes through the center makes nonantipodal pairs span a unique plane.
 
-*True by definition.* Rank \#13495. MSC 97G60 (Plane and spherical trigonometry (educational aspects)), 51M09. arXiv math.HO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#6287. MSC 97G60 (Plane and spherical trigonometry (educational aspects)), 51M09. arXiv math.HO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A great circle is the intersection of a sphere with a plane through its center. Antipodal points are the two ends of a diameter.
 
@@ -1286,7 +1286,7 @@
 
 **Remember:** Defining a rhombus as any equal-sided quadrilateral, squares included, makes the diagonal test exact.
 
-*Makes the theorem clean to state or prove.* Rank \#13514. MSC 97G40 (Plane and solid geometry (educational aspects)), 01A20, 51M04. arXiv math.HO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#4664. MSC 97G40 (Plane and solid geometry (educational aspects)), 01A20, 51M04. arXiv math.HO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A rhombus is a simple quadrilateral of positive area with four equal sides, squares included.
 
@@ -1306,7 +1306,7 @@
 
 **Remember:** Allowing scale factor 1 in dilations makes every figure similar to itself, giving an equivalence.
 
-*True by definition.* Rank \#13531. MSC 97G50 (Transformation geometry (educational aspects)), 51M05. arXiv math.HO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#6265. MSC 97G50 (Transformation geometry (educational aspects)), 51M05. arXiv math.HO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Two plane figures are similar if a dilation by some positive factor, possibly one, followed by a rigid motion maps one onto the other.
 
@@ -1322,7 +1322,7 @@
 
 **Remember:** Defining the Euler line via distinct circumcenter and centroid isolates equilateral exceptions cleanly.
 
-*Rules out counterexamples.* Rank \#13534. MSC 97G40 (Plane and solid geometry (educational aspects)), 01A50, 51M04. arXiv math.HO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#9114. MSC 97G40 (Plane and solid geometry (educational aspects)), 01A50, 51M04. arXiv math.HO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The circumcenter of a triangle is the center of the circle through its three vertices. The centroid is the average of the three vertices. The Euler line is the line through the circumcenter and the centroid, when these two points differ.
 
@@ -1338,7 +1338,7 @@
 
 **Remember:** Combining spanning with linear independence gives unique coordinates and locks every basis to the same size.
 
-*True by definition.* Rank \#2542. MSC 97H60 (Linear algebra (educational aspects)), 15A03. arXiv math.HO, math.RA. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#1498. MSC 97H60 (Linear algebra (educational aspects)), 15A03. arXiv math.HO, math.RA. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A basis of a vector space V is a linearly independent subset B that spans V, equivalently a subset such that every vector in V is a unique finite linear combination of elements of B.
 
@@ -1356,7 +1356,7 @@
 
 **Remember:** Dividing f(x) by x − a leaves remainder f(a), proving f(a) = 0 ⇔ (x − a) \| f(x) and capping roots at deg f.
 
-*True by definition.* Rank \#4809. MSC 97H20 (Elementary algebra (educational aspects)), 12E05. arXiv math.HO, math.AC. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#4769. MSC 97H20 (Elementary algebra (educational aspects)), 12E05. arXiv math.HO, math.AC. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a polynomial f(x) over a commutative ring and scalar a, division by the monic linear polynomial x − a writes f(x) = (x − a)q(x) + r with constant remainder r.
 
@@ -1374,7 +1374,7 @@
 
 **Remember:** Expanding a<sub>n</sub> ∏(x − r<sub>i</sub>) equates coefficients directly to elementary symmetric sums of the roots without solving.
 
-*True by definition.* Rank \#6939. MSC 97H20 (Elementary algebra (educational aspects)), 12E05. arXiv math.HO, math.AC. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4560. MSC 97H20 (Elementary algebra (educational aspects)), 12E05. arXiv math.HO, math.AC. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a degree-n polynomial a<sub>n</sub> x<sup>n</sup> + … + a<sub>0</sub> with roots r<sub>1</sub>, …, r<sub>n</sub>, Vieta's elementary symmetric polynomials are e<sub>k</sub> = ∑<sub>i<sub>1</sub> &lt; … &lt; i<sub>k</sub></sub> r<sub>i<sub>1</sub></sub> … r<sub>i<sub>k</sub></sub>.
 
@@ -1392,7 +1392,7 @@
 
 **Remember:** Defining rank as the smallest k with A = BC makes row and column rank equal just by transposing.
 
-*True by definition.* Rank \#10130. MSC 97H60 (Linear algebra (educational aspects)), 15A03. arXiv math.HO. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9587. MSC 97H60 (Linear algebra (educational aspects)), 15A03. arXiv math.HO. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The rank of a matrix A is the smallest k with A = BC, where B has k columns and C has k rows. Take k = 0 for the zero matrix.
 
@@ -1410,7 +1410,7 @@
 
 **Remember:** Evaluating e · e' both ways gives e = e · e' = e', proving neutral elements and inverses unique in one line.
 
-*True by definition.* Rank \#10166. MSC 97H10 (Comprehensive works on algebra education), 20M14. arXiv math.HO, math.GR. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5296. MSC 97H10 (Comprehensive works on algebra education), 20M14. arXiv math.HO, math.GR. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An identity (neutral) element e for a binary operation · on a set S satisfies e · x = x = x · e for every x ∈ S.
 
@@ -1428,7 +1428,7 @@
 
 **Remember:** Defining ker L = {v : L(v) = 0} makes a linear map injective iff ker L = {0}, testing one fiber instead of all.
 
-*True by definition.* Rank \#10744. MSC 97H60 (Linear algebra (educational aspects)), 15A04. arXiv math.HO, math.RA. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#5870. MSC 97H60 (Linear algebra (educational aspects)), 15A04. arXiv math.HO, math.RA. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The kernel (or null space) of a linear map L : V → W is ker(L) = {v ∈ V : L(v) = 0}.
 
@@ -1446,7 +1446,7 @@
 
 **Remember:** Shifting x to x − h turns ax² + bx + c into a(x − h)² + k, solving for roots and the vertex in one step.
 
-*True by definition.* Rank \#12032. MSC 97H20 (Elementary algebra (educational aspects)), 97H30. arXiv math.HO. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#7127. MSC 97H20 (Elementary algebra (educational aspects)), 97H30. arXiv math.HO. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Completing the square rewrites a quadratic polynomial ax² + bx + c (a ≠ 0) in vertex form a(x − h)² + k, eliminating the linear term.
 
@@ -1464,7 +1464,7 @@
 
 **Remember:** Defining lim f(x) = L by forcing \|f(x) − L\| &lt; ε on a punctured δ-ball turns limit laws into triangle inequalities.
 
-*True by definition.* Rank \#3659. MSC 97I10 (Comprehensive works on analysis education), 97I20, 26A03. arXiv math.HO, math.CA. Level 1: early undergraduate. Mechanism: Tune the Quantifier Scope.
+*True by definition.* Rank \#1710. MSC 97I10 (Comprehensive works on analysis education), 97I20, 26A03. arXiv math.HO, math.CA. Level 1: early undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A function f has limit L as x approaches p if for every ε &gt; 0 there exists δ &gt; 0 such that 0 &lt; \|x − p\| &lt; δ implies \|f(x) − L\| &lt; ε.
 
@@ -1482,7 +1482,7 @@
 
 **Remember:** Defining f(a + h) = f(a) + Lh + o(h) avoids dividing by zero increments so composing maps composes derivatives.
 
-*True by definition.* Rank \#5467. MSC 97I40 (Differential calculus (educational aspects)), 26A24. arXiv math.HO, math.CA. Level 1: early undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#4024. MSC 97I40 (Differential calculus (educational aspects)), 26A24. arXiv math.HO, math.CA. Level 1: early undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A function f is differentiable at a with derivative L if f(a + h) = f(a) + Lh + r(h) where the error satisfies r(h)/h → 0 as h → 0.
 
@@ -1500,7 +1500,7 @@
 
 **Remember:** Matching the first k derivatives at a forces the remainder's k derivatives to vanish, giving explicit error bounds.
 
-*True by definition.* Rank \#5505. MSC 97I40 (Differential calculus (educational aspects)), 26A24, 41A58. arXiv math.HO, math.CA. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#7215. MSC 97I40 (Differential calculus (educational aspects)), 26A24, 41A58. arXiv math.HO, math.CA. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The k-th Taylor polynomial of a k-times differentiable function f at a is P<sub>k</sub>(x) = ∑<sub>j=0</sub><sup>k</sup> f<sup>(j)</sup>(a)(x − a)<sup>j</sup> / j!, the unique degree-k polynomial matching f and its first k derivatives at a.
 
@@ -1518,7 +1518,7 @@
 
 **Remember:** An interior local extremum gives opposite signs to left and right secant slopes, forcing f'(c) = 0 and proving Rolle and MVT.
 
-*True by definition.* Rank \#6176. MSC 97I40 (Differential calculus (educational aspects)), 26A24. arXiv math.HO, math.CA. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#7181. MSC 97I40 (Differential calculus (educational aspects)), 26A24. arXiv math.HO, math.CA. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A point c in an open interval is a local extremum of f if f(c) ≥ f(x) (or f(c) ≤ f(x)) for all x in some neighborhood of c, and a stationary point if f'(c) = 0.
 
@@ -1536,7 +1536,7 @@
 
 **Remember:** Defining F(x) = ∫<sub>a</sub><sup>x</sup> f(t) dt traps F(x+h) − F(x) between min and max of f on \[x, x+h\], giving F'(x) = f(x).
 
-*True by definition.* Rank \#8723. MSC 97I50 (Integral calculus (educational aspects)), 26A36. arXiv math.HO, math.CA. Level 1: early undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#1870. MSC 97I50 (Integral calculus (educational aspects)), 26A36. arXiv math.HO, math.CA. Level 1: early undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Given a continuous function f on \[a, b\], its area accumulation function is F(x) = ∫<sub>a</sub><sup>x</sup> f(t) dt, the definite integral with variable upper limit x.
 
@@ -1554,7 +1554,7 @@
 
 **Remember:** Defining ∫a<sup>∞</sup> f as lim{b→∞} ∫<sub>a</sub><sup>b</sup> f turns convergence of positive unbounded integrals into monotone boundedness.
 
-*True by definition.* Rank \#12053. MSC 97I50 (Integral calculus (educational aspects)), 26A42. arXiv math.HO, math.CA. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#5437. MSC 97I50 (Integral calculus (educational aspects)), 26A42. arXiv math.HO, math.CA. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An improper Riemann integral over an unbounded ray \[a, ∞) (or toward a vertical asymptote) is defined as the limit lim<sub>b → ∞</sub> ∫<sub>a</sub><sup>b</sup> f(x) dx of proper integrals on compact subintervals.
 
@@ -1572,7 +1572,7 @@
 
 **Remember:** Defining L(f) = f'/f turns multiplication and powers into addition and scaling, simplifying many-factor derivatives.
 
-*True by definition.* Rank \#12323. MSC 97I40 (Differential calculus (educational aspects)), 26A06. arXiv math.HO, math.CA. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#8792. MSC 97I40 (Differential calculus (educational aspects)), 26A06. arXiv math.HO, math.CA. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The logarithmic derivative of a nonzero differentiable function f is the relative rate of change f'/f, equal to (ln \|f\|)'.
 
@@ -1590,7 +1590,7 @@
 
 **Remember:** Defining independence by P(A ∩ B) = P(A)P(B) makes E\[XY\] = E\[X\]E\[Y\] and powers binomial and product-space laws.
 
-*True by definition.* Rank \#4848. MSC 97K50 (Probability theory (educational aspects)), 60A05. arXiv math.HO, math.PR. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#6042. MSC 97K50 (Probability theory (educational aspects)), 60A05. arXiv math.HO, math.PR. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Events A and B are independent if P(A ∩ B) = P(A)P(B); random variables X and Y are independent if their joint distribution factors as the product of their marginals.
 
@@ -1608,7 +1608,7 @@
 
 **Remember:** Comparing \|domain\| &gt; \|codomain\| proves a function cannot be injective, forcing two objects into one bin instantly.
 
-*True by definition.* Rank \#6203. MSC 97K20 (Combinatorics (educational aspects)), 05A05. arXiv math.HO, math.CO. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#3685. MSC 97K20 (Combinatorics (educational aspects)), 05A05. arXiv math.HO, math.CO. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The pigeonhole principle states that for any map from a finite set of n items into m containers with n &gt; m, at least one container receives at least two items (and in general at least ⌈n/m⌉ items).
 
@@ -1626,7 +1626,7 @@
 
 **Remember:** Turning each event A into 1<sub>A</sub> ∈ {0, 1} with E\[1<sub>A</sub>\] = P(A) sums expectations even when events depend on each other.
 
-*True by definition.* Rank \#6975. MSC 97K50 (Probability theory (educational aspects)), 60C05. arXiv math.HO, math.PR. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2802. MSC 97K50 (Probability theory (educational aspects)), 60C05. arXiv math.HO, math.PR. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The indicator random variable 1<sub>A</sub> of an event A equals 1 when A occurs and 0 otherwise, so E\[1<sub>A</sub>\] = P(A).
 
@@ -1644,7 +1644,7 @@
 
 **Remember:** Expanding ∏(1 − 1<sub>A<sub>i</sub></sub>) counts elements outside all A<sub>i</sub> via alternating intersection sums, solving derangements fast.
 
-*True by definition.* Rank \#7013. MSC 97K20 (Combinatorics (educational aspects)), 05A19. arXiv math.HO, math.CO. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#6149. MSC 97K20 (Combinatorics (educational aspects)), 05A19. arXiv math.HO, math.CO. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The inclusion–exclusion principle expresses the size of a union (or its complement) as an alternating sum of sizes of all k-fold intersections: \|⋃ A<sub>i</sub>\| = ∑<sub>∅ ≠ S</sub> (−1)<sup>\|S\|−1</sup> \|⋂<sub>i ∈ S</sub> A<sub>i</sub>\|.
 
@@ -1662,7 +1662,7 @@
 
 **Remember:** Splitting vertices into two independent parts U, V turns 2-colorability into a parity check that rules out odd cycles.
 
-*True by definition.* Rank \#7852. MSC 97K30 (Graph theory (educational aspects)), 05C75. arXiv math.HO, math.CO. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#6563. MSC 97K30 (Graph theory (educational aspects)), 05C75. arXiv math.HO, math.CO. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A graph G = (V, E) is bipartite if its vertex set can be partitioned into two disjoint independent sets U and W so that every edge has one endpoint in U and one in W.
 
@@ -1680,7 +1680,7 @@
 
 **Remember:** Defining C(n, k) as the number of k-subsets splits subsets by whether element n is in or out for Pascal's rule.
 
-*True by definition.* Rank \#8763. MSC 97K20 (Combinatorics (educational aspects)), 05A10. arXiv math.HO, math.CO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#9477. MSC 97K20 (Combinatorics (educational aspects)), 05A10. arXiv math.HO, math.CO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The binomial coefficient C(n, k) is defined combinatorially as the number of k-element subsets of a fixed n-element set.
 
@@ -1698,7 +1698,7 @@
 
 **Remember:** Counting a set of pairs S ⊆ A × B by rows versus columns equates two sums directly without algebra or induction.
 
-*True by definition.* Rank \#8802. MSC 97K20 (Combinatorics (educational aspects)), 05A19, 00A07. arXiv math.HO, math.CO. Level 1: early undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#6346. MSC 97K20 (Combinatorics (educational aspects)), 05A19, 00A07. arXiv math.HO, math.CO. Level 1: early undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** Double counting counts the cardinality of a finite incidence set S ⊆ A × B in two ways—summing fiber sizes over a ∈ A and over b ∈ B—to deduce ∑<sub>a</sub> \|S<sub>a</sub>\| = ∑<sub>b</sub> \|S<sup>b\|</sup>.
 
@@ -1716,7 +1716,7 @@
 
 **Remember:** Pairing every entry edge with an exit edge makes a connected graph Eulerian iff every vertex has even degree.
 
-*True by definition.* Rank \#8834. MSC 97K30 (Graph theory (educational aspects)), 05C45. arXiv math.HO, math.CO. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#7153. MSC 97K30 (Graph theory (educational aspects)), 05C45. arXiv math.HO, math.CO. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An Eulerian circuit (or trail) in a finite graph is a closed (or open) walk that traverses every edge of the graph exactly once.
 
@@ -1734,7 +1734,7 @@
 
 **Remember:** Defining P(A \| B) = P(A ∩ B)/P(B) equates P(A \| B)P(B) and P(B \| A)P(A), giving Bayes' theorem in one line.
 
-*True by definition.* Rank \#9404. MSC 97K50 (Probability theory (educational aspects)), 60A05. arXiv math.HO, math.PR. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4869. MSC 97K50 (Probability theory (educational aspects)), 60A05. arXiv math.HO, math.PR. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For events A and B with P(B) &gt; 0, the conditional probability of A given B is P(A \| B) = P(A ∩ B) / P(B).
 
@@ -1752,7 +1752,7 @@
 
 **Remember:** Dividing covariance by σ<sub>X</sub> σ<sub>Y</sub> makes Pearson's r a cosine of centered vectors, forcing \|r\| ≤ 1 by Cauchy–Schwarz.
 
-*True by definition.* Rank \#10205. MSC 97K40 (Descriptive statistics (educational aspects)), 62H20. arXiv math.HO, stat.OT. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5729. MSC 97K40 (Descriptive statistics (educational aspects)), 62H20. arXiv math.HO, stat.OT. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Pearson correlation coefficient r(X, Y) is Cov(X, Y) / (σ<sub>X</sub> σ<sub>Y</sub>), the inner product of the centered, unit-norm standardized data vectors.
 
@@ -1770,7 +1770,7 @@
 
 **Remember:** Defining the median as the middle order statistic balances left and right counts so shifting away raises ∑\|x<sub>i</sub> − c\|.
 
-*True by definition.* Rank \#12069. MSC 97K40 (Descriptive statistics (educational aspects)), 62G05. arXiv math.HO, stat.OT. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#8612. MSC 97K40 (Descriptive statistics (educational aspects)), 62G05. arXiv math.HO, stat.OT. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The median of a finite data set (or probability distribution) is a value m such that at least half the observations satisfy x<sub>i</sub> ≤ m and at least half satisfy x<sub>i</sub> ≥ m.
 
@@ -1788,7 +1788,7 @@
 
 **Remember:** Rooting a tree pairs each nonroot vertex with its parent edge, proving n vertices have n − 1 edges.
 
-*True by definition.* Rank \#13072. MSC 97K30 (Graph theory (educational aspects)), 05C05. arXiv math.HO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#10909. MSC 97K30 (Graph theory (educational aspects)), 05C05. arXiv math.HO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Pick a root of a tree, and give each other vertex its parent edge, the first edge on its unique path to the root. This pairs each nonroot vertex with one edge.
 
@@ -1808,7 +1808,7 @@
 
 **Remember:** Encoding each odd part 2k + 1 as k dominoes then one square turns odd-part compositions into Fibonacci tilings.
 
-*True by definition.* Rank \#13292. MSC 97K20 (Combinatorics (educational aspects)), 11B39. arXiv math.HO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#11184. MSC 97K20 (Combinatorics (educational aspects)), 11B39. arXiv math.HO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A composition of n is a way to write n as an ordered sum of positive integers, called parts. A tiling of length n covers a row of n cells with squares of length one and dominoes of length two. Encode a composition into odd parts as a tiling: each part 2k + 1 becomes k dominoes followed by one square.
 
@@ -1826,7 +1826,7 @@
 
 **Remember:** Defining L = r × p makes central forces exert zero torque r × F = 0, locking orbital plane and areal velocity constant.
 
-*True by definition.* Rank \#7052. MSC 97M50 (Physics, astronomy, technology, engineering (aspects of mathematics education)), 70F05. arXiv math.HO, physics.class-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5756. MSC 97M50 (Physics, astronomy, technology, engineering (aspects of mathematics education)), 70F05. arXiv math.HO, physics.class-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The angular momentum of a particle of position r and momentum p = mv relative to an origin is the cross product L = r × p.
 
@@ -1844,7 +1844,7 @@
 
 **Remember:** Defining a Condorcet winner as beating every rival head-to-head reveals majority cycles and single-peaked stability.
 
-*True by definition.* Rank \#11161. MSC 97M70 (Behavioral and social sciences (aspects of mathematics education)), 91B12. arXiv math.HO, econ.TH. Level 1: early undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#9949. MSC 97M70 (Behavioral and social sciences (aspects of mathematics education)), 91B12. arXiv math.HO, econ.TH. Level 1: early undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A Condorcet winner in an election is a candidate who defeats every other candidate in a head-to-head majority vote.
 
@@ -1862,7 +1862,7 @@
 
 **Remember:** Defining Gini as twice the area between the diagonal and Lorenz curve bounds it in \[0, 1\] and makes transfers decrease it.
 
-*True by definition.* Rank \#12087. MSC 97M70 (Behavioral and social sciences (aspects of mathematics education)), 91B82. arXiv math.HO, econ.GN. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4796. MSC 97M70 (Behavioral and social sciences (aspects of mathematics education)), 91B82. arXiv math.HO, econ.GN. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Gini coefficient of an income distribution is twice the area between the 45° line of perfect equality and the Lorenz curve plotting cumulative income share against cumulative population share.
 
@@ -1880,7 +1880,7 @@
 
 **Remember:** Defining task slack as latest minus earliest start makes the longest dependency chain equal the minimum project time.
 
-*True by definition.* Rank \#12337. MSC 97M20 (Mathematics in vocational training and career education), 90B10. arXiv math.HO, math.CO. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#10553. MSC 97M20 (Mathematics in vocational training and career education), 90B10. arXiv math.HO, math.CO. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In a project dependency DAG with task durations, the critical path is a longest-duration path from start to finish; every task on it has zero slack (latest start equals earliest start).
 
@@ -1898,7 +1898,7 @@
 
 **Remember:** Spacing 12 semitones by 2<sup>1/12</sup> makes frequency ratios additive in ℤ/12ℤ so transposition preserves every chord.
 
-*True by definition.* Rank \#12545. MSC 97M80 (Arts, music, language, architecture (aspects of mathematics education)), 00A65. arXiv math.HO, math.GM. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#8993. MSC 97M80 (Arts, music, language, architecture (aspects of mathematics education)), 00A65. arXiv math.HO, math.GM. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Twelve-tone equal temperament divides the octave (frequency ratio 2) into 12 geometrically equal semitones, each with constant frequency ratio 2<sup>1/12</sup>.
 
@@ -1916,7 +1916,7 @@
 
 **Remember:** Setting upper and lower limits at μ ± 3σ/√n bounds false-alarm rates and signals when a process leaves statistical control.
 
-*True by definition.* Rank \#13078. MSC 97M20 (Mathematics in vocational training and career education), 62P30. arXiv math.HO, stat.AP. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#10923. MSC 97M20 (Mathematics in vocational training and career education), 62P30. arXiv math.HO, stat.AP. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A Shewhart control chart plots subgroup statistics over time against a center line μ and control limits μ ± kσ<sub>x</sub>̄ (typically k = 3) computed from in-control variation.
 
@@ -1934,7 +1934,7 @@
 
 **Remember:** Discounting date-t cash C to C/(1 + i)<sup>t</sup> aligns all dates at time 0, turning annuities into geometric sums.
 
-*True by definition.* Rank \#13397. MSC 97M30 (Financial and insurance mathematics (aspects of mathematics education)), 91G15. arXiv math.HO, q-fin.GN. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#9825. MSC 97M30 (Financial and insurance mathematics (aspects of mathematics education)), 91G15. arXiv math.HO, q-fin.GN. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** At periodic interest rate i &gt; 0, the present value of a payment C received n periods from now is PV = C / (1 + i)<sup>n</sup>.
 
@@ -1952,7 +1952,7 @@
 
 **Remember:** Building ℓ<sub>j</sub>(x) to equal 1 at x<sub>j</sub> and 0 at all other nodes writes the unique interpolant directly as ∑ y<sub>j</sub> ℓ<sub>j</sub>(x).
 
-*True by definition.* Rank \#7085. MSC 97N50 (Interpolation and approximation (educational aspects)), 65D05, 12E05. arXiv math.HO, math.NA. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#4603. MSC 97N50 (Interpolation and approximation (educational aspects)), 65D05, 12E05. arXiv math.HO, math.NA. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For distinct nodes x<sub>0</sub>, …, x<sub>k</sub>, the j-th Lagrange basis polynomial is ℓ<sub>j</sub>(x) = ∏<sub>m ≠ j</sub> (x − x<sub>m</sub>)/(x<sub>j</sub> − x<sub>m</sub>), satisfying ℓ<sub>j</sub>(x<sub>m</sub>) = δ<sub>jm</sub>.
 
@@ -1970,7 +1970,7 @@
 
 **Remember:** Bounding single-operation relative rounding by ε<sub>mach</sub> writes fl(a ∘ b) = (a ∘ b)(1 + δ) with \|δ\| ≤ ε<sub>mach</sub>.
 
-*True by definition.* Rank \#7884. MSC 97N20 (Rounding, estimation, theory of errors (educational aspects)), 65G50. arXiv math.HO, math.NA. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#9781. MSC 97N20 (Rounding, estimation, theory of errors (educational aspects)), 65G50. arXiv math.HO, math.NA. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Machine epsilon ε<sub>mach</sub> (unit roundoff) is the tight upper bound on the relative rounding error incurred when representing a real number or elementary arithmetic result in a floating-point system.
 
@@ -1988,7 +1988,7 @@
 
 **Remember:** Quotienting out constants via f(n) ≤ C g(n) for n ≥ n<sub>0</sub> makes complexity classes invariant across machines and compilers.
 
-*True by definition.* Rank \#4893. MSC 97P10 (Comprehensive works on computer science (educational aspects)), 68Q25. arXiv math.HO, cs.DS. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#8984. MSC 97P10 (Comprehensive works on computer science (educational aspects)), 68Q25. arXiv math.HO, cs.DS. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A function f(n) is O(g(n)) if there exist positive constants C and n<sub>0</sub> such that \|f(n)\| ≤ C\|g(n)\| for all n ≥ n<sub>0</sub>.
 
@@ -2006,7 +2006,7 @@
 
 **Remember:** Checking by cut-and-paste that optimal solutions contain optimal subsolutions validates memoized recurrences in one step.
 
-*True by definition.* Rank \#4930. MSC 97P50 (Programming techniques (educational aspects)), 90C39. arXiv math.HO, cs.DS. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#8776. MSC 97P50 (Programming techniques (educational aspects)), 90C39. arXiv math.HO, cs.DS. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An optimization problem exhibits optimal substructure if an optimal solution to the whole problem always incorporates optimal solutions to its constituent subproblems.
 
@@ -2024,7 +2024,7 @@
 
 **Remember:** Writing a base-b numeral as ∑ d<sub>k</sub> b<sup>k</sup> turns divisibility by b − 1 and b + 1 into evaluating at 1 and −1.
 
-*True by definition.* Rank \#7925. MSC 97U60 (Manipulative materials (aspects of mathematics education)), 97F40, 11A63. arXiv math.HO, math.NT. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#6344. MSC 97U60 (Manipulative materials (aspects of mathematics education)), 97F40, 11A63. arXiv math.HO, math.NT. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Positional (place-value) notation in base b ≥ 2 represents every nonnegative integer uniquely as a polynomial in b, N = ∑<sub>k=0</sub><sup>m</sup> d<sub>k</sub> b<sup>k</sup>, with digits 0 ≤ d<sub>k</sub> &lt; b.
 
@@ -2042,7 +2042,7 @@
 
 **Remember:** Requiring no directed cycles guarantees a zero-indegree starting node, so peeling sources builds a valid linear order.
 
-*True by definition.* Rank \#8862. MSC 97U30 (Teachers' manuals and planning aids (aspects of mathematics education)), 05C20, 68R10. arXiv math.HO, math.CO. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#9205. MSC 97U30 (Teachers' manuals and planning aids (aspects of mathematics education)), 05C20, 68R10. arXiv math.HO, math.CO. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A topological ordering of a directed graph is a linear sequence of its vertices in which every directed edge (u, v) has u appearing strictly before v.
 
@@ -2060,7 +2060,7 @@
 
 **Remember:** Listing a formula's output over all 2<sup>n</sup> Boolean inputs makes tautologies, De Morgan's laws, and entailment mechanical.
 
-*True by definition.* Rank \#9434. MSC 97U20 (Textbooks, textbook research (aspects of mathematics education)), 03B05. arXiv math.HO, math.LO. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#4968. MSC 97U20 (Textbooks, textbook research (aspects of mathematics education)), 03B05. arXiv math.HO, math.LO. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A truth table specifies a propositional formula as a finite Boolean function by tabulating its truth value on every one of the 2<sup>n</sup> truth assignments to its n atomic variables.
 
@@ -2078,7 +2078,7 @@
 
 **Remember:** Rewriting a summand as a<sub>k</sub> − a<sub>k−1</sub> makes every interior term cancel in pairs, collapsing ∑<sub>k=1</sub><sup>n</sup> to a<sub>n</sub> − a<sub>0</sub>.
 
-*True by definition.* Rank \#9473. MSC 97U40 (Problem books, competitions, examinations (aspects of mathematics education)), 40A05. arXiv math.HO, math.CA. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#8600. MSC 97U40 (Problem books, competitions, examinations (aspects of mathematics education)), 40A05. arXiv math.HO, math.CA. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A telescoping series is a sum whose k-th term is written as a consecutive difference t<sub>k</sub> = a<sub>k</sub> − a<sub>k−1</sub> of an auxiliary sequence (a<sub>k</sub>).
 
@@ -2096,7 +2096,7 @@
 
 **Remember:** Defining polygon equivalence by finite cut-and-reassemble maps every polygon to a unit-base rectangle of equal area.
 
-*True by definition.* Rank \#10252. MSC 97U60 (Manipulative materials (aspects of mathematics education)), 52B45. arXiv math.HO, math.MG. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#9238. MSC 97U60 (Manipulative materials (aspects of mathematics education)), 52B45. arXiv math.HO, math.MG. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Two polygons are equidecomposable (scissors-congruent) if one can be dissected into finitely many polygonal pieces that reassemble by rigid motions to form the other.
 
@@ -2114,7 +2114,7 @@
 
 **Remember:** Scaling from center S by ratio k sends lines to parallels and maps the circumcircle straight onto the nine-point circle.
 
-*True by definition.* Rank \#10772. MSC 97U40 (Problem books, competitions, examinations (aspects of mathematics education)), 51M04. arXiv math.HO, math.MG. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8268. MSC 97U40 (Problem books, competitions, examinations (aspects of mathematics education)), 51M04. arXiv math.HO, math.MG. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A homothety with center S and nonzero scale ratio k maps every point X to X' satisfying SX' = k · SX (in position vectors, x' = s + k(x − s)).
 
@@ -2132,7 +2132,7 @@
 
 **Remember:** Placing fixed-arity operators after operands encodes syntax trees uniquely and evaluates in one left-to-right stack pass.
 
-*True by definition.* Rank \#11201. MSC 97U70 (Technological tools, calculators (aspects of mathematics education)), 68Q42. arXiv math.HO, cs.PL. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#8086. MSC 97U70 (Technological tools, calculators (aspects of mathematics education)), 68Q42. arXiv math.HO, cs.PL. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Reverse Polish (postfix) notation places every k-ary operator immediately after its k operands (such as 3 4 + for 3 + 4), rather than between them.
 
@@ -2150,7 +2150,7 @@
 
 **Remember:** Summing signed origin-edge triangles ½(x<sub>i</sub> y<sub>i+1</sub> − x<sub>i+1</sub> y<sub>i</sub>) cancels exterior overlap to give exact polygon area.
 
-*True by definition.* Rank \#11225. MSC 97U20 (Textbooks, textbook research (aspects of mathematics education)), 51M25. arXiv math.HO, math.MG. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#8651. MSC 97U20 (Textbooks, textbook research (aspects of mathematics education)), 51M25. arXiv math.HO, math.MG. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The shoelace formula computes the signed area of a simple polygon with vertices (x<sub>1</sub>, y<sub>1</sub>), …, (x<sub>n</sub>, y<sub>n</sub>) in cyclic order as ½ ∑<sub>i=1</sub><sup>n</sup> (x<sub>i</sub> y<sub>i+1</sub> − x<sub>i+1</sub> y<sub>i</sub>) (with indices mod n).
 
@@ -2168,7 +2168,7 @@
 
 **Remember:** Drawing upward edges only for covering relations uniquely reconstructs any finite poset via upward reachability.
 
-*True by definition.* Rank \#11593. MSC 97U10 (Comprehensive works on educational material and media and educational technology in mathematics education), 06A06. arXiv math.HO, math.CO. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#10514. MSC 97U10 (Comprehensive works on educational material and media and educational technology in mathematics education), 06A06. arXiv math.HO, math.CO. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Hasse diagram of a finite partially ordered set (S, ≤) draws an upward edge from x to y only when y covers x (x &lt; y with no element z strictly between x and y).
 
@@ -2186,7 +2186,7 @@
 
 **Remember:** Requiring n curves to form all 2<sup>n</sup> nonempty intersection regions turns Boolean set identities into shading checks.
 
-*True by definition.* Rank \#12560. MSC 97U10 (Comprehensive works on educational material and media and educational technology in mathematics education), 03E20. arXiv math.HO, math.LO. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#7968. MSC 97U10 (Comprehensive works on educational material and media and educational technology in mathematics education), 03E20. arXiv math.HO, math.LO. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** An n-set Venn diagram is a collection of n simple closed curves in the plane whose interiors and exteriors partition the plane into all 2<sup>n</sup> possible nonempty Boolean regions.
 
@@ -2204,7 +2204,7 @@
 
 **Remember:** Defining circle power as \|PO\|² − r² cancels x² + y² between two circles, making their radical axis a line.
 
-*True by definition.* Rank \#13176. MSC 97U40 (Problem books, competitions, examinations (aspects of mathematics education)), 97G40, 51M04. arXiv math.HO, math.MG. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8552. MSC 97U40 (Problem books, competitions, examinations (aspects of mathematics education)), 97G40, 51M04. arXiv math.HO, math.MG. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The power of a point P with respect to a circle of center O and radius r is Π(P) = \|PO\|² − r².
 
@@ -2222,7 +2222,7 @@
 
 **Remember:** Triangulating a grid polygon into empty lattice triangles of area 1/2 turns Euler's formula into Pick's.
 
-*True by definition.* Rank \#13420. MSC 97U60 (Manipulative materials (aspects of mathematics education)), 97G30, 52B20. arXiv math.HO, math.CO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#12626. MSC 97U60 (Manipulative materials (aspects of mathematics education)), 97G30, 52B20. arXiv math.HO, math.CO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** An elementary lattice triangle on the integer grid ℤ² is a triangle whose vertices are integer points and that contains no other integer points in its interior or on its edges.
 
@@ -2240,7 +2240,7 @@
 
 **Remember:** Forcing A-vs-B rankings to ignore third options turns every Pareto social choice rule into a dictatorship.
 
-*Rules out counterexamples.* Rank \#6407. MSC 97A40 (Mathematics education and society), 91B14. arXiv econ.TH, math.HO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#9273. MSC 97A40 (Mathematics education and society), 91B14. arXiv econ.TH, math.HO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A voting rule satisfies independence of irrelevant alternatives (IIA) if the societal ranking between any two candidates A and B depends solely on voters' pairwise rankings of A versus B.
 
@@ -2258,7 +2258,7 @@
 
 **Remember:** Allocating seats by a monotone divisor priority queue makes house-size and population monotonicity automatic.
 
-*Rules out counterexamples.* Rank \#12181. MSC 97A40 (Mathematics education and society), 91B12. arXiv math.HO, cs.GT. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#11656. MSC 97A40 (Mathematics education and society), 91B12. arXiv math.HO, cs.GT. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A divisor (highest averages) apportionment method assigns seats sequentially by always awarding the next seat to the group with the largest priority quotient p<sub>i</sub> / d(s<sub>i</sub>), where d is an increasing divisor sequence.
 
@@ -2276,7 +2276,7 @@
 
 **Remember:** Defining a:b = c:d when every rational n/m sits on the same side of both handles incommensurables cleanly.
 
-*True by definition.* Rank \#12861. MSC 97A30 (History in mathematics education), 01A20, 97F50. arXiv math.HO. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#5922. MSC 97A30 (History in mathematics education), 01A20, 97F50. arXiv math.HO. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** By Eudoxus's definition in Euclid Book V, magnitudes satisfy a : b = c : d if for all positive integers m and n, ma &lt; nb iff mc &lt; nd, ma = nb iff mc = nd, and ma &gt; nb iff mc &gt; nd.
 
@@ -2294,7 +2294,7 @@
 
 **Remember:** Requiring truth to be a dominant strategy makes optimal reporting independent of what every other family does.
 
-*True by definition.* Rank \#10959. MSC 97B20 (Educational policy for general education), 91B03. arXiv cs.GT, econ.TH. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#11719. MSC 97B20 (Educational policy for general education), 91B03. arXiv cs.GT, econ.TH. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A mechanism is strategyproof if reporting one's true private preferences yields an outcome at least as good as any misreport, regardless of the reports submitted by all other participants.
 
@@ -2312,7 +2312,7 @@
 
 **Remember:** Plotting TPR against FPR across all cutoffs makes the enclosed area equal P(score+ &gt; score−) by one integral.
 
-*True by definition.* Rank \#10983. MSC 97B70 (Syllabuses, educational standards), 97D60, 62C99. arXiv stat.ME, cs.LG. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#10628. MSC 97B70 (Syllabuses, educational standards), 97D60, 62C99. arXiv stat.ME, cs.LG. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A receiver operating characteristic (ROC) curve plots a test's true positive rate TPR(t) against its false positive rate FPR(t) as the pass-fail cutoff t varies across all real numbers.
 
@@ -2330,7 +2330,7 @@
 
 **Remember:** Clearing cycles where students point to top schools and schools to top priorities produces the unique core match.
 
-*True by definition.* Rank \#11357. MSC 97B20 (Educational policy for general education), 91B68. arXiv econ.TH, cs.GT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#12183. MSC 97B20 (Educational policy for general education), 91B68. arXiv econ.TH, cs.GT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Top trading cycles (TTC) iteratively forms a directed graph where each agent points to their most preferred remaining seat and each seat points to its priority owner, assigning every cycle and removing it.
 
@@ -2348,7 +2348,7 @@
 
 **Remember:** Defining a matching as stable when no student and school mutually prefer each other proves deferred acceptance.
 
-*True by definition.* Rank \#12865. MSC 97B20 (Educational policy for general education), 97B40, 91B68. arXiv math.HO, cs.GT. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#10120. MSC 97B20 (Educational policy for general education), 97B40, 91B68. arXiv math.HO, cs.GT. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Given strict preference lists between students and schools, a matching is stable if there is no blocking pair (s, c) where s prefers c to s's assigned school and c prefers s to its assigned student.
 
@@ -2366,7 +2366,7 @@
 
 **Remember:** Comparing item-variance sums to total-score variance lower-bounds true reliability with zero retesting.
 
-*True by definition.* Rank \#12878. MSC 97B50 (Mathematics teacher education), 97D60, 62P15. arXiv stat.ME, stat.AP. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#10102. MSC 97B50 (Mathematics teacher education), 97D60, 62P15. arXiv stat.ME, stat.AP. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a k-item exam with total score X = ∑ X<sub>i</sub>, Cronbach's alpha is (k/(k − 1))(1 − (∑ Var(X<sub>i</sub>))/Var(X)).
 
@@ -2384,7 +2384,7 @@
 
 **Remember:** Scaling raw grader agreement by (p<sub>o</sub> − p<sub>e</sub>)/(1 − p<sub>e</sub>) anchors independent random grading at 0 and perfection at 1.
 
-*True by definition.* Rank \#13115. MSC 97B50 (Mathematics teacher education), 62H17. arXiv stat.AP, stat.ME. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#10337. MSC 97B50 (Mathematics teacher education), 62H17. arXiv stat.AP, stat.ME. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Cohen's kappa for two categorical raters is κ = (p<sub>o</sub> − p<sub>e</sub>)/(1 − p<sub>e</sub>), where p<sub>o</sub> is observed agreement and p<sub>e</sub> is expected agreement under independent rating with the same marginals.
 
@@ -2402,7 +2402,7 @@
 
 **Remember:** Measuring half-tolerance in 3σ units maps specification compliance straight to standard-normal tail probabilities.
 
-*True by definition.* Rank \#13316. MSC 97B30 (Educational policy for vocational education), 62P30. arXiv stat.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#11861. MSC 97B30 (Educational policy for vocational education), 62P30. arXiv stat.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For an in-control process with mean μ, standard deviation σ, and specification limits \[L, U\], the capability index C<sub>pk</sub> is min((U − μ)/(3σ), (μ − L)/(3σ)).
 
@@ -2420,7 +2420,7 @@
 
 **Remember:** Defining surprisal as −log₂ P(E) turns multiplicative independent probabilities into additive bit counts.
 
-*True by definition.* Rank \#7297. MSC 97C30 (Cognitive processes, learning theories (aspects of mathematics education)), 94A17. arXiv math.IT, cs.IT. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#8931. MSC 97C30 (Cognitive processes, learning theories (aspects of mathematics education)), 94A17. arXiv math.IT, cs.IT. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The information content (surprisal) of an event E with probability p &gt; 0 is I(E) = −log₂ p bits.
 
@@ -2438,7 +2438,7 @@
 
 **Remember:** Requiring preference order to survive lottery mixtures forces an affine utility function unique up to scale.
 
-*Makes the theorem clean to state or prove.* Rank \#8136. MSC 97C20 (Affective behavior and mathematics education), 91B16. arXiv econ.TH, math.PR. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#9770. MSC 97C20 (Affective behavior and mathematics education), 91B16. arXiv econ.TH, math.PR. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A preference relation over lotteries satisfies the von Neumann–Morgenstern axioms if it is complete, transitive, continuous, and invariant under mixing both lotteries with a third.
 
@@ -2456,7 +2456,7 @@
 
 **Remember:** Inverting (I − Q) on transient learning states gives exact expected visits and mastery probabilities at once.
 
-*True by definition.* Rank \#11723. MSC 97C30 (Cognitive processes, learning theories (aspects of mathematics education)), 60J10. arXiv math.PR, stat.AP. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#12953. MSC 97C30 (Cognitive processes, learning theories (aspects of mathematics education)), 60J10. arXiv math.PR, stat.AP. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An absorbing Markov chain has at least one absorbing state (p<sub>ii</sub> = 1) reachable from every state, with transient-to-transient block Q and fundamental matrix N = (I − Q)⁻¹.
 
@@ -2474,7 +2474,7 @@
 
 **Remember:** Equating risk aversion with concave utility makes the certainty-equivalent gap an instant case of Jensen's bound.
 
-*True by definition.* Rank \#12199. MSC 97C20 (Affective behavior and mathematics education), 91B16, 26A51. arXiv econ.TH. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#10877. MSC 97C20 (Affective behavior and mathematics education), 91B16, 26A51. arXiv econ.TH. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** An expected-utility decision maker is risk-averse if their utility function u is concave, and the certainty equivalent CE(X) satisfies u(CE(X)) = E\[u(X)\].
 
@@ -2492,7 +2492,7 @@
 
 **Remember:** Summing fractions of shortest paths passing through v makes Brandes's DAG recursion compute all centralities fast.
 
-*True by definition.* Rank \#12888. MSC 97C60 (Sociological aspects of learning (aspects of mathematics education)), 05C82, 91D30. arXiv cs.SI, math.CO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#10971. MSC 97C60 (Sociological aspects of learning (aspects of mathematics education)), 05C82, 91D30. arXiv cs.SI, math.CO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The betweenness centrality of a vertex v in a graph is ∑<sub>s≠v≠t</sub> σ<sub>st</sub>(v)/σ<sub>st</sub>, the sum over all pairs (s, t) of the fraction of shortest s–t paths passing through v.
 
@@ -2510,7 +2510,7 @@
 
 **Remember:** Counting closed triangles over connected triples exposes high local clustering even when graph density vanishes.
 
-*True by definition.* Rank \#12995. MSC 97C60 (Sociological aspects of learning (aspects of mathematics education)), 05C82, 91D30. arXiv cs.SI, physics.soc-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#10084. MSC 97C60 (Sociological aspects of learning (aspects of mathematics education)), 05C82, 91D30. arXiv cs.SI, physics.soc-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The global clustering coefficient (transitivity) of a graph is three times the number of triangles divided by the number of connected node triples; locally it is the edge density among a vertex's neighbors.
 
@@ -2528,7 +2528,7 @@
 
 **Remember:** Replacing exponential decay δ<sup>t</sup> by 1/(1 + kt) breaks time-shift invariance and predicts procrastination reversals.
 
-*Rules out counterexamples.* Rank \#13130. MSC 97C20 (Affective behavior and mathematics education), 91B16. arXiv econ.TH, q-bio.NC. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#11736. MSC 97C20 (Affective behavior and mathematics education), 91B16. arXiv econ.TH, q-bio.NC. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Hyperbolic discounting weights a reward delayed by t units using the factor D(t) = 1 / (1 + kt) with k &gt; 0 instead of an exponential factor δ<sup>t</sup>.
 
@@ -2546,7 +2546,7 @@
 
 **Remember:** Closing feasible skill sets under union and intersection turns knowledge states into a prerequisite preorder.
 
-*True by definition.* Rank \#13322. MSC 97C30 (Cognitive processes, learning theories (aspects of mathematics education)), 97U50, 06D05. arXiv math.HO, math.CO. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#13109. MSC 97C30 (Cognitive processes, learning theories (aspects of mathematics education)), 97U50, 06D05. arXiv math.HO, math.CO. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A knowledge space on a finite skill domain Q is a family of subsets containing ∅ and Q that is closed under unions; it is quasi-ordinal if it is also closed under intersections.
 
@@ -2564,7 +2564,7 @@
 
 **Remember:** Setting word probabilities p(r) ∝ r<sup>−s</sup> linearizes log-log frequency plots and bounds top-k coverage.
 
-*True by definition.* Rank \#13326. MSC 97C50 (Language and verbal communities (aspects of mathematics education)), 91F20. arXiv cs.CL, physics.soc-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#10820. MSC 97C50 (Language and verbal communities (aspects of mathematics education)), 91F20. arXiv cs.CL, physics.soc-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A Zipf distribution assigns the r-th most frequent word in a vocabulary of size N probability proportional to 1/r<sup>s</sup> (classically s = 1), normalized by the generalized harmonic number H<sub>N,s</sub>.
 
@@ -2582,7 +2582,7 @@
 
 **Remember:** Requiring every nonempty set to have an R-minimal element bars infinite descent and powers general induction.
 
-*True by definition.* Rank \#8166. MSC 97D50 (Teaching mathematical problem solving and heuristic strategies), 97E50, 06A06. arXiv math.LO, cs.LO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#10537. MSC 97D50 (Teaching mathematical problem solving and heuristic strategies), 97E50, 06A06. arXiv math.LO, cs.LO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A binary relation R on a set X is well-founded if every nonempty subset S ⊆ X contains an R-minimal element m with no s ∈ S satisfying s R m.
 
@@ -2600,7 +2600,7 @@
 
 **Remember:** Swapping the locally best step into any optimum without loss proves greedy heuristics globally optimal.
 
-*True by definition.* Rank \#9655. MSC 97D50 (Teaching mathematical problem solving and heuristic strategies), 90C27. arXiv cs.DS, math.OC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5857. MSC 97D50 (Teaching mathematical problem solving and heuristic strategies), 90C27. arXiv cs.DS, math.OC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A greedy algorithm builds a solution step by step by always selecting the choice that looks locally optimal at the current step without backtracking.
 
@@ -2618,7 +2618,7 @@
 
 **Remember:** Completing incomparable pairs without creating cycles guarantees every partial order embeds in a linear extension.
 
-*Makes the theorem clean to state or prove.* Rank \#10406. MSC 97D30 (Objectives and goals of mathematics teaching), 06A06. arXiv math.CO, math.LO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#9911. MSC 97D30 (Objectives and goals of mathematics teaching), 06A06. arXiv math.CO, math.LO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A linear extension of a partially ordered set (P, ≤) is a total order ≤\* on P that preserves every original relation: x ≤ y implies x ≤\* y.
 
@@ -2636,7 +2636,7 @@
 
 **Remember:** Writing standardized retest expectation as E\[Z<sub>2</sub> \| Z<sub>1</sub>\] = ρZ<sub>1</sub> proves extreme scores shrink whenever \|ρ\| &lt; 1.
 
-*True by definition.* Rank \#12216. MSC 97D70 (Learning difficulties and student errors (aspects of mathematics education)), 97D60, 62H20. arXiv stat.OT, stat.AP. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#4424. MSC 97D70 (Learning difficulties and student errors (aspects of mathematics education)), 97D60, 62H20. arXiv stat.OT, stat.AP. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Regression toward the mean is the conditional expectation law E\[Z<sub>2</sub> \| Z<sub>1</sub> = z\] = ρz for jointly standardized test-retest scores with correlation \|ρ\| &lt; 1.
 
@@ -2654,7 +2654,7 @@
 
 **Remember:** Defining ICC as σ<sub>b</sub>²/(σ<sub>b</sub>² + σ<sub>w</sub>²) inflates classroom-mean variance by the exact factor 1 + (m − 1)ρ.
 
-*True by definition.* Rank \#12776. MSC 97D10 (Comprehensive works and comparative studies on education and instruction in mathematics), 62J10. arXiv stat.ME, stat.AP. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#11497. MSC 97D10 (Comprehensive works and comparative studies on education and instruction in mathematics), 62J10. arXiv stat.ME, stat.AP. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The intraclass correlation coefficient ρ = σ<sub>b</sub>² / (σ<sub>b</sub>² + σ<sub>w</sub>²) is the share of total outcome variance attributable to differences between classrooms rather than students within a classroom.
 
@@ -2672,7 +2672,7 @@
 
 **Remember:** Combining k parallel forms scales true variance by k² and error by k, giving ρ<sub>k</sub> = kρ/(1 + (k − 1)ρ).
 
-*True by definition.* Rank \#13205. MSC 97D60 (Student assessment, achievement control, and rating (aspects of mathematics education)), 62P15. arXiv stat.AP, stat.ME. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#11981. MSC 97D60 (Student assessment, achievement control, and rating (aspects of mathematics education)), 62P15. arXiv stat.AP, stat.ME. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Spearman–Brown prediction formula gives the reliability ρ<sub>k</sub> = kρ / (1 + (k − 1)ρ) of a test formed by combining k parallel subtests of reliability ρ.
 
@@ -2690,7 +2690,7 @@
 
 **Remember:** Defining consistency as no provable contradiction lets one concrete model certify freedom from paradox.
 
-*True by definition.* Rank \#5133. MSC 97E10 (Comprehensive works on education of foundations of mathematics), 03C07. arXiv math.LO, math.HO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#4300. MSC 97E10 (Comprehensive works on education of foundations of mathematics), 03C07. arXiv math.LO, math.HO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A formal theory T is consistent if there is no sentence φ such that T proves both φ and ¬φ.
 
@@ -2708,7 +2708,7 @@
 
 **Remember:** Defining equal cardinality by a bijection makes Cantor's diagonal subset defeat any surjection A → P(A).
 
-*True by definition.* Rank \#6440. MSC 97E60 (Sets, relations, set theory (educational aspects)), 03E10. arXiv math.HO, math.LO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#2437. MSC 97E60 (Sets, relations, set theory (educational aspects)), 03E10. arXiv math.HO, math.LO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Two sets A and B have the same cardinality (are equinumerous) if there exists a bijection (one-to-one correspondence) between A and B.
 
@@ -2726,7 +2726,7 @@
 
 **Remember:** Defining A Δ B as exclusive-or membership makes (P(S), Δ, ∩) a Boolean ring where every set is its own inverse.
 
-*True by definition.* Rank \#11748. MSC 97E60 (Sets, relations, set theory (educational aspects)), 06E05. arXiv math.CO, math.HO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8408. MSC 97E60 (Sets, relations, set theory (educational aspects)), 06E05. arXiv math.CO, math.HO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The symmetric difference A Δ B of two sets is (A \\ B) ∪ (B \\ A), the set of elements belonging to exactly one of A or B.
 
@@ -2744,7 +2744,7 @@
 
 **Remember:** Defining each real as a downward-closed subset of ℚ makes the supremum of any bounded set simply its union.
 
-*True by definition.* Rank \#3302. MSC 97F50 (Real numbers, complex numbers (educational aspects)), 26A03. arXiv math.HO, math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#3321. MSC 97F50 (Real numbers, complex numbers (educational aspects)), 26A03. arXiv math.HO, math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Dedekind cut is a nonempty proper subset A ⊂ ℚ that is closed downward (if q ∈ A and r &lt; q then r ∈ A) and has no greatest element.
 
@@ -2762,7 +2762,7 @@
 
 **Remember:** Mapping x mod mn to (x mod m, x mod n) is an isomorphism for coprime m, n, splitting modular arithmetic cleanly.
 
-*True by definition.* Rank \#4428. MSC 97F60 (Number theory (educational aspects)), 11A07. arXiv math.NT, math.HO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#5912. MSC 97F60 (Number theory (educational aspects)), 11A07. arXiv math.NT, math.HO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For pairwise coprime moduli m<sub>1</sub>, …, m<sub>k</sub> with product M, the residue map sends x mod M to the tuple (x mod m<sub>1</sub>, …, x mod m<sub>k</sub>) in ∏ ℤ/m<sub>i</sub>ℤ.
 
@@ -2780,7 +2780,7 @@
 
 **Remember:** Fixing three noncollinear points pins down any plane isometry, so at most three reflections generate all motions.
 
-*True by definition.* Rank \#6483. MSC 97G50 (Transformation geometry (educational aspects)), 51F25. arXiv math.MG, math.HO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#2840. MSC 97G50 (Transformation geometry (educational aspects)), 51F25. arXiv math.MG, math.HO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** An isometry of the Euclidean plane is a transformation f: ℝ² → ℝ² that preserves all distances: d(f(P), f(Q)) = d(P, Q) for all points P, Q.
 
@@ -2798,7 +2798,7 @@
 
 **Remember:** Mapping x ↦ Ax + b maps ellipses to circles and preserves collinearity, midpoints, and area ratios in one step.
 
-*True by definition.* Rank \#7336. MSC 97G50 (Transformation geometry (educational aspects)), 51N10. arXiv math.MG, math.HO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#10593. MSC 97G50 (Transformation geometry (educational aspects)), 51N10. arXiv math.MG, math.HO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An affine transformation of ℝ<sup>n</sup> is a map f(x) = Ax + b combining an invertible linear transformation A with a translation b.
 
@@ -2816,7 +2816,7 @@
 
 **Remember:** Taking the ratio of ratios (AC·BD)/(BC·AD) cancels all ray lengths and stays unchanged under central projection.
 
-*True by definition.* Rank \#7374. MSC 97G80 (Descriptive geometry (educational aspects)), 51A05, 51N15. arXiv math.MG, math.HO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8139. MSC 97G80 (Descriptive geometry (educational aspects)), 51A05, 51N15. arXiv math.MG, math.HO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For four collinear points A, B, C, D, their cross-ratio is (A, B; C, D) = (AC · BD) / (BC · AD) using signed lengths along the line.
 
@@ -2834,7 +2834,7 @@
 
 **Remember:** Setting excess E = A + B + C − π matches overlapping lunes on the unit sphere to give Area = E in two lines.
 
-*True by definition.* Rank \#9053. MSC 97G60 (Plane and spherical trigonometry (educational aspects)), 51M09. arXiv math.MG, math.HO. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#7186. MSC 97G60 (Plane and spherical trigonometry (educational aspects)), 51M09. arXiv math.MG, math.HO. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** On a unit sphere, the spherical excess of a great-circle triangle with interior angles A, B, C (in radians) is E = A + B + C − π.
 
@@ -2852,7 +2852,7 @@
 
 **Remember:** Defining centroid distance x̄ = (∬ x dA)/A makes volume of revolution equal 2πx̄ · A in one rearrangement.
 
-*True by definition.* Rank \#11770. MSC 97G30 (Area and volume (educational aspects)), 51M25, 01A35. arXiv math.HO, math.CA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#6589. MSC 97G30 (Area and volume (educational aspects)), 51M25, 01A35. arXiv math.HO, math.CA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The centroid (geometric center) of a plane region R of area A is the point (x̄, ȳ) whose coordinate x̄ = (1/A) ∬<sub>R</sub> x dA is the area-weighted mean distance from the revolution axis.
 
@@ -2870,7 +2870,7 @@
 
 **Remember:** Requiring φ(ab) = φ(a)φ(b) automatically preserves identities, inverses, and normal-subgroup kernels.
 
-*True by definition.* Rank \#3850. MSC 97H10 (Comprehensive works on algebra education), 08A05. arXiv math.GR, math.RA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1897. MSC 97H10 (Comprehensive works on algebra education), 08A05. arXiv math.GR, math.RA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A homomorphism between two algebraic structures of the same type is a function φ that commutes with every defining operation, such as φ(ab) = φ(a)φ(b) for groups.
 
@@ -2888,7 +2888,7 @@
 
 **Remember:** Requiring gNg⁻¹ = N makes left and right cosets match so (aN)(bN) = abN is independent of representatives.
 
-*Rules out counterexamples.* Rank \#3897. MSC 97H40 (Groups, rings, fields (educational aspects)), 20D99. arXiv math.GR. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#3518. MSC 97H40 (Groups, rings, fields (educational aspects)), 20D99. arXiv math.GR. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A subgroup N of a group G is normal (N ◁ G) if gng⁻¹ ∈ N for all g ∈ G and n ∈ N, equivalently gN = Ng for every g ∈ G.
 
@@ -2906,7 +2906,7 @@
 
 **Remember:** Requiring rI ⊆ I and Ir ⊆ I absorbs cross terms in (a + I)(b + I) = ab + I, making quotient ring products valid.
 
-*Rules out counterexamples.* Rank \#3940. MSC 97H40 (Groups, rings, fields (educational aspects)), 13A15. arXiv math.RA, math.AC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#3334. MSC 97H40 (Groups, rings, fields (educational aspects)), 13A15. arXiv math.RA, math.AC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A two-sided ideal I of a ring R is an additive subgroup closed under multiplication by arbitrary ring elements: rI ⊆ I and Ir ⊆ I for all r ∈ R.
 
@@ -2924,7 +2924,7 @@
 
 **Remember:** Forbidding zero divisors (ab = 0 ⇒ a = 0 or b = 0) restores cancellation ab = ac ⇒ b = c in one subtraction.
 
-*Rules out counterexamples.* Rank \#7410. MSC 97H40 (Groups, rings, fields (educational aspects)), 13G05. arXiv math.AC, math.RA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#6936. MSC 97H40 (Groups, rings, fields (educational aspects)), 13G05. arXiv math.AC, math.RA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An integral domain is a nonzero commutative ring in which the product of any two nonzero elements is nonzero (no zero divisors).
 
@@ -2942,7 +2942,7 @@
 
 **Remember:** Closing positive elements under + and × proves x² ≥ 0, 1 &gt; 0, and shows ℂ admits no compatible total order.
 
-*True by definition.* Rank \#8191. MSC 97H50 (Ordered algebraic structures (educational aspects)), 12J15. arXiv math.RA, math.HO. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#7706. MSC 97H50 (Ordered algebraic structures (educational aspects)), 12J15. arXiv math.RA, math.HO. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** An ordered field is a field F equipped with a total order ≤ compatible with addition (a ≤ b ⇒ a + c ≤ b + c) and positive multiplication (0 ≤ a, 0 ≤ b ⇒ 0 ≤ ab).
 
@@ -2960,7 +2960,7 @@
 
 **Remember:** Defining a ≤ b as a ∧ b = a makes join/meet absorption axioms equivalent to a poset with pairwise sups and infs.
 
-*True by definition.* Rank \#9094. MSC 97H50 (Ordered algebraic structures (educational aspects)), 06B05. arXiv math.CO, math.LO. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#8682. MSC 97H50 (Ordered algebraic structures (educational aspects)), 06B05. arXiv math.CO, math.LO. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A lattice is a partially ordered set in which every pair of elements has a unique least upper bound (join a ∨ b) and greatest lower bound (meet a ∧ b), equivalently an algebra satisfying commutativity, associativity, and absorption.
 
@@ -2978,7 +2978,7 @@
 
 **Remember:** Translating a subgroup H to left cosets gH tiles G into equal-sized pieces, so \|H\| divides \|G\| at once.
 
-*True by definition.* Rank \#11389. MSC 97H40 (Groups, rings, fields (educational aspects)), 20D60. arXiv math.HO, math.GR. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#8250. MSC 97H40 (Groups, rings, fields (educational aspects)), 20D60. arXiv math.HO, math.GR. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a subgroup H of a group G and any g ∈ G, the left coset of H by g is the translated subset gH = {gh : h ∈ H}.
 
@@ -2996,7 +2996,7 @@
 
 **Remember:** Defining ‖x‖² = ⟨x, x⟩ expands ‖x ± y‖² so cross terms cancel, giving the parallelogram law in one line.
 
-*True by definition.* Rank \#11415. MSC 97H60 (Linear algebra (educational aspects)), 46C05. arXiv math.HO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#7942. MSC 97H60 (Linear algebra (educational aspects)), 46C05. arXiv math.HO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In an inner product space, the squared length ‖x‖² of a vector x is its inner product ⟨x, x⟩ with itself.
 
@@ -3016,7 +3016,7 @@
 
 **Remember:** Allowing a row permutation P in PA = LU guarantees a nonzero pivot for every invertible square matrix.
 
-*Makes the theorem clean to state or prove.* Rank \#13142. MSC 97H60 (Linear algebra (educational aspects)), 97N30, 15A23. arXiv math.HO. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#12080. MSC 97H60 (Linear algebra (educational aspects)), 97N30, 15A23. arXiv math.HO. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An LU factorization with row swaps of a square matrix A is an equation PA = LU. Here P is a permutation matrix, so PA is A with its rows reordered. L is lower triangular with ones on its diagonal, and U is upper triangular.
 
@@ -3036,7 +3036,7 @@
 
 **Remember:** Requiring every bounded nonempty set in ℝ to have a least upper bound hands monotone sequences their exact limit.
 
-*Makes the theorem clean to state or prove.* Rank \#3335. MSC 97I10 (Comprehensive works on analysis education), 26A03. arXiv math.HO, math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#3889. MSC 97I10 (Comprehensive works on analysis education), 26A03. arXiv math.HO, math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An ordered set has the least-upper-bound property (completeness) if every nonempty subset that is bounded above has a least upper bound (supremum) in the set.
 
@@ -3054,7 +3054,7 @@
 
 **Remember:** Isolating the (z − a)<sup>-1</sup> Laurent coefficient captures all integral contribution, turning contour integrals into 2πi ∑ Res.
 
-*True by definition.* Rank \#3987. MSC 97I80 (Complex analysis (educational aspects)), 30E20. arXiv math.HO, math.CV. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#3462. MSC 97I80 (Complex analysis (educational aspects)), 30E20. arXiv math.HO, math.CV. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The residue Res(f, a) of a meromorphic function f at an isolated singularity a is the coefficient c<sub>−1</sub> of (z − a)<sup>−1</sup> in its Laurent expansion around a.
 
@@ -3072,7 +3072,7 @@
 
 **Remember:** Replacing closeness to an unknown L with pairwise closeness \|a<sub>m</sub> − a<sub>n</sub>\| &lt; ε lets you prove convergence intrinsically.
 
-*Makes the theorem clean to state or prove.* Rank \#4468. MSC 97I30 (Sequences and series (educational aspects)), 40A05. arXiv math.HO, math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#3274. MSC 97I30 (Sequences and series (educational aspects)), 40A05. arXiv math.HO, math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A sequence (a<sub>n</sub>) is Cauchy if for every ε &gt; 0 there exists N such that \|a<sub>m</sub> − a<sub>n</sub>\| &lt; ε whenever m, n ≥ N.
 
@@ -3090,7 +3090,7 @@
 
 **Remember:** Matching horizontal and vertical complex limits forces u<sub>x</sub> = v<sub>y</sub> and u<sub>y</sub> = −v<sub>x</sub>, making u and v harmonic instantly.
 
-*True by definition.* Rank \#4502. MSC 97I80 (Complex analysis (educational aspects)), 30A05. arXiv math.HO, math.CV. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3486. MSC 97I80 (Complex analysis (educational aspects)), 30A05. arXiv math.HO, math.CV. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Cauchy–Riemann equations for f(x + iy) = u(x, y) + iv(x, y) are the partial differential equations ∂u/∂x = ∂v/∂y and ∂u/∂y = −∂v/∂x, expressing that the real Jacobian of f is a scaled rotation.
 
@@ -3108,7 +3108,7 @@
 
 **Remember:** Bounding sup<sub>x</sub> \|f<sub>n</sub>(x) − f(x)\| &lt; ε with one N for all x lets ε/3 proofs pass continuity and integrals to the limit.
 
-*True by definition.* Rank \#5170. MSC 97I30 (Sequences and series (educational aspects)), 26A15, 40A30. arXiv math.HO, math.CA. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
+*True by definition.* Rank \#3704. MSC 97I30 (Sequences and series (educational aspects)), 26A15, 40A30. arXiv math.HO, math.CA. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A sequence of functions (f<sub>n</sub>) converges uniformly to f on a set D if for every ε &gt; 0 there exists N such that \|f<sub>n</sub>(x) − f(x)\| &lt; ε for all n ≥ N and all x in D simultaneously.
 
@@ -3126,7 +3126,7 @@
 
 **Remember:** Defining J<sub>T</sub> = det(DT) captures local volume scaling so multivariable change of variables becomes ∫ f(T(u))\|J<sub>T</sub>\| du.
 
-*True by definition.* Rank \#5732. MSC 97I60 (Functions of several variables (educational aspects)), 26B15. arXiv math.HO, math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4325. MSC 97I60 (Functions of several variables (educational aspects)), 26B15. arXiv math.HO, math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a differentiable map T: ℝ<sup>n</sup> → ℝ<sup>n</sup>, the Jacobian matrix DT collects all first-order partial derivatives ∂T<sub>i</sub>/∂x<sub>j</sub>, and its determinant det(DT) is the Jacobian determinant.
 
@@ -3144,7 +3144,7 @@
 
 **Remember:** Choosing one δ for every x simultaneously forces Darboux oscillations below ε on any sufficiently fine partition.
 
-*True by definition.* Rank \#7458. MSC 97I20 (Mappings and functions (educational aspects)), 26A15. arXiv math.HO, math.CA. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
+*True by definition.* Rank \#10753. MSC 97I20 (Mappings and functions (educational aspects)), 26A15. arXiv math.HO, math.CA. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A function f is uniformly continuous on a set D if for every ε &gt; 0 there exists δ &gt; 0, independent of x and y, such that \|x − y\| &lt; δ implies \|f(x) − f(y)\| &lt; ε for all x, y in D.
 
@@ -3162,7 +3162,7 @@
 
 **Remember:** Requiring f((1−t)x + ty) ≤ (1−t)f(x) + tf(y) extends directly by induction to Jensen's inequality and AM–GM.
 
-*True by definition.* Rank \#8221. MSC 97I20 (Mappings and functions (educational aspects)), 26A51. arXiv math.HO, math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#10491. MSC 97I20 (Mappings and functions (educational aspects)), 26A51. arXiv math.HO, math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A real function f on an interval is convex if f((1 − t)x + ty) ≤ (1 − t)f(x) + tf(y) for all x, y in the interval and all t ∈ \[0, 1\].
 
@@ -3180,7 +3180,7 @@
 
 **Remember:** Bounding secant slopes by one constant K makes δ = ε/K work globally and turns Picard iteration into a contraction.
 
-*Rules out counterexamples.* Rank \#8257. MSC 97I20 (Mappings and functions (educational aspects)), 26A16, 34A12. arXiv math.HO, math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#11482. MSC 97I20 (Mappings and functions (educational aspects)), 26A16, 34A12. arXiv math.HO, math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A function f between metric spaces is Lipschitz continuous with constant K ≥ 0 if d(f(x), f(y)) ≤ K d(x, y) for all x and y in its domain.
 
@@ -3198,7 +3198,7 @@
 
 **Remember:** Requiring ∑\|a<sub>n</sub>\| &lt; ∞ traps tail sums uniformly so every permutation of terms converges to the same limit.
 
-*Rules out counterexamples.* Rank \#8298. MSC 97I30 (Sequences and series (educational aspects)), 40A05. arXiv math.HO, math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#12273. MSC 97I30 (Sequences and series (educational aspects)), 40A05. arXiv math.HO, math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A series ∑ a<sub>n</sub> converges absolutely if the series of absolute values ∑ \|a<sub>n</sub>\| converges to a finite real number.
 
@@ -3216,7 +3216,7 @@
 
 **Remember:** Packaging partial derivatives into ∇f writes directional derivatives as ∇f · u, so Cauchy–Schwarz locates steepest ascent.
 
-*True by definition.* Rank \#8335. MSC 97I60 (Functions of several variables (educational aspects)), 26B12. arXiv math.HO, math.CA. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#2894. MSC 97I60 (Functions of several variables (educational aspects)), 26B12. arXiv math.HO, math.CA. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The gradient ∇f(p) of a differentiable scalar function f: ℝ<sup>n</sup> → ℝ is the vector of partial derivatives (∂f/∂x<sub>1</sub>, …, ∂f/∂x<sub>n</sub>) at p, representing the total derivative via df<sub>p</sub>(u) = ∇f(p) · u.
 
@@ -3234,7 +3234,7 @@
 
 **Remember:** Defining R = 1 / limsup \|c<sub>n</sub>\|<sup>1/n</sup> gives geometric comparison on every compact subdisk, allowing termwise differentiation.
 
-*True by definition.* Rank \#9683. MSC 97I30 (Sequences and series (educational aspects)), 30B10. arXiv math.HO, math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#6520. MSC 97I30 (Sequences and series (educational aspects)), 30B10. arXiv math.HO, math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The radius of convergence R of a power series ∑ c<sub>n</sub> (x − a)<sup>n</sup> is the radius of the largest open disk centered at a on which the series converges, given by the Cauchy–Hadamard formula 1/R = limsup \|c<sub>n</sub>\|<sup>1/n</sup>.
 
@@ -3252,7 +3252,7 @@
 
 **Remember:** Additivity f(x + y) = f(x) + f(y) fixes f(qx) = qf(x) on ℚ, so adding continuity extends f(x) = cx to all of ℝ.
 
-*Rules out counterexamples.* Rank \#10428. MSC 97I70 (Functional equations (educational aspects)), 39B22. arXiv math.HO, math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#13027. MSC 97I70 (Functional equations (educational aspects)), 39B22. arXiv math.HO, math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An additive function f: ℝ → ℝ is a solution of Cauchy's functional equation f(x + y) = f(x) + f(y) for all real x and y.
 
@@ -3270,7 +3270,7 @@
 
 **Remember:** Defining a conservative field as F = ∇f turns ∫<sub>C</sub> F · dr into ∫ (f ∘ r)' dt = f(b) − f(a) for every path.
 
-*True by definition.* Rank \#11786. MSC 97I60 (Functions of several variables (educational aspects)), 26B15. arXiv math.HO, math.CA. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#7166. MSC 97I60 (Functions of several variables (educational aspects)), 26B15. arXiv math.HO, math.CA. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A vector field F on a domain is conservative if it is the gradient F = ∇f of some differentiable scalar potential function f.
 
@@ -3288,7 +3288,7 @@
 
 **Remember:** Order preservation forces left and right limits everywhere and puts a distinct rational inside every jump.
 
-*True by definition.* Rank \#11804. MSC 97I20 (Mappings and functions (educational aspects)), 26A48. arXiv math.HO, math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#11107. MSC 97I20 (Mappings and functions (educational aspects)), 26A48. arXiv math.HO, math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A real function f is monotonic (increasing or decreasing) on an interval if x ≤ y always implies f(x) ≤ f(y) (or always implies f(x) ≥ f(y)).
 
@@ -3306,7 +3306,7 @@
 
 **Remember:** Defining integrability by ∑ width × oscillation &lt; ε lets tiny end subintervals absorb bad endpoints.
 
-*True by definition.* Rank \#12906. MSC 97I50 (Integral calculus (educational aspects)), 26A42. arXiv math.HO. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#11309. MSC 97I50 (Integral calculus (educational aspects)), 26A42. arXiv math.HO. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The oscillation of a bounded function on an interval is its supremum minus its infimum there. For a finite partition of a closed interval, add up width times oscillation over the subintervals. The function is Darboux integrable if, for every ε &gt; 0, some partition makes this sum less than ε.
 
@@ -3322,7 +3322,7 @@
 
 **Remember:** Packing a sequence (a<sub>n</sub>) into ∑ a<sub>n</sub> x<sup>n</sup> converts shifts, convolutions, and recurrences into rational-function algebra.
 
-*True by definition.* Rank \#3368. MSC 97K10 (Comprehensive works on combinatorics, graph theory, and probability (educational aspects)), 97K20, 05A15. arXiv math.HO, math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5334. MSC 97K10 (Comprehensive works on combinatorics, graph theory, and probability (educational aspects)), 97K20, 05A15. arXiv math.HO, math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The ordinary generating function of a sequence (a<sub>n</sub>) is the formal power series A(x) = ∑<sub>n ≥ 0</sub> a<sub>n</sub> x<sup>n</sup> whose coefficients record the sequence terms.
 
@@ -3340,7 +3340,7 @@
 
 **Remember:** Dropping past history beyond the current state turns n-step transition probabilities into the n-th power P<sup>n</sup> of one matrix.
 
-*True by definition.* Rank \#4538. MSC 97K60 (Distributions and stochastic processes (educational aspects)), 60J10. arXiv math.HO, math.PR. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#7954. MSC 97K60 (Distributions and stochastic processes (educational aspects)), 60J10. arXiv math.HO, math.PR. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A discrete-time Markov chain is a sequence of random states (X<sub>n</sub>) where P(X<sub>n+1</sub> = j \| X<sub>n</sub> = i, X<sub>n−1</sub>, …, X<sub>0</sub>) = P(X<sub>n+1</sub> = j \| X<sub>n</sub> = i) = P<sub>ij</sub> depends only on the current state.
 
@@ -3358,7 +3358,7 @@
 
 **Remember:** Putting a probability distribution on structures proves a good object exists whenever P(good) &gt; 0 or E\[bad\] &lt; 1.
 
-*Makes the theorem clean to state or prove.* Rank \#5206. MSC 97K10 (Comprehensive works on combinatorics, graph theory, and probability (educational aspects)), 97K50, 05D40. arXiv math.HO, math.CO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#9206. MSC 97K10 (Comprehensive works on combinatorics, graph theory, and probability (educational aspects)), 97K50, 05D40. arXiv math.HO, math.CO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The probabilistic method places a probability space on a class of combinatorial objects and proves an object with property P exists by showing P(object has P) &gt; 0.
 
@@ -3376,7 +3376,7 @@
 
 **Remember:** Minimizing ‖y − Xβ‖<sup>2</sup> forces the residual orthogonal to col(X), yielding the normal equations X<sup>T</sup> X β = X<sup>T</sup> y at once.
 
-*True by definition.* Rank \#5765. MSC 97K80 (Applied statistics (educational aspects)), 62J05. arXiv math.HO, stat.ME. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#6581. MSC 97K80 (Applied statistics (educational aspects)), 62J05. arXiv math.HO, stat.ME. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Ordinary least squares chooses the coefficient vector β that minimizes the sum of squared residuals ‖y − Xβ‖<sup>2</sup> between observed outputs y and linear predictions Xβ.
 
@@ -3394,7 +3394,7 @@
 
 **Remember:** Bounding a nonnegative X from below by a · 1<sub>X ≥ a</sub> yields P(X ≥ a) ≤ E\[X\]/a and immediately proves Chebyshev's bound.
 
-*True by definition.* Rank \#6526. MSC 97K50 (Probability theory (educational aspects)), 60E15. arXiv math.HO, math.PR. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#7290. MSC 97K50 (Probability theory (educational aspects)), 60E15. arXiv math.HO, math.PR. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Markov's inequality bounds the upper tail of any nonnegative random variable X by P(X ≥ a) ≤ E\[X\]/a for every a &gt; 0, derived from the pointwise indicator bound a · 1<sub>X ≥ a</sub> ≤ X.
 
@@ -3412,7 +3412,7 @@
 
 **Remember:** Defining Var(X) = E\[(X − μ)²\] makes cross-terms vanish for uncorrelated variables, so Var(X+Y) = Var(X)+Var(Y).
 
-*True by definition.* Rank \#9716. MSC 97K70 (Foundations and methodology of statistics (educational aspects)), 97K50, 60E05. arXiv math.HO, math.PR. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2039. MSC 97K70 (Foundations and methodology of statistics (educational aspects)), 97K50, 60E05. arXiv math.HO, math.PR. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The variance of a random variable X with mean μ = E\[X\] is the expected squared deviation Var(X) = E\[(X − μ)²\].
 
@@ -3430,7 +3430,7 @@
 
 **Remember:** Requiring P(T &gt; s + t \| T &gt; s) = P(T &gt; t) makes survival multiplicative, forcing geometric or exponential waiting times.
 
-*True by definition.* Rank \#10457. MSC 97K60 (Distributions and stochastic processes (educational aspects)), 60E05. arXiv math.HO, math.PR. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7504. MSC 97K60 (Distributions and stochastic processes (educational aspects)), 60E05. arXiv math.HO, math.PR. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A nonnegative waiting time T is memoryless if P(T &gt; s + t \| T &gt; s) = P(T &gt; t) for all s, t ≥ 0, meaning elapsed waiting time carries no information about remaining waiting time.
 
@@ -3448,7 +3448,7 @@
 
 **Remember:** Defining L = T − V in generalized coordinates drops constraint forces and turns every symmetry into a conserved quantity.
 
-*True by definition.* Rank \#2729. MSC 97M50 (Physics, astronomy, technology, engineering (aspects of mathematics education)), 70H03. arXiv math.HO, physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#7408. MSC 97M50 (Physics, astronomy, technology, engineering (aspects of mathematics education)), 70H03. arXiv math.HO, physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Lagrangian L(q, q̇, t) = T − V is kinetic minus potential energy expressed in generalized coordinates q; physical trajectories make the action S = ∫ L dt stationary via the Euler–Lagrange equations.
 
@@ -3466,7 +3466,7 @@
 
 **Remember:** Assigning nonnegative multipliers y to Ax ≤ b gives c<sup>T</sup> x ≤ y<sup>T</sup> Ax ≤ y<sup>T</sup> b in one line, certifying optimality when equal.
 
-*True by definition.* Rank \#4020. MSC 97M40 (Operations research, economics (aspects of mathematics education)), 90C05. arXiv math.HO, math.OC. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#9902. MSC 97M40 (Operations research, economics (aspects of mathematics education)), 90C05. arXiv math.HO, math.OC. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The dual of the linear program max c<sup>T</sup> x subject to Ax ≤ b, x ≥ 0 is min b<sup>T</sup> y subject to A<sup>T</sup> y ≥ c, y ≥ 0, pairing each primal constraint with a dual variable (shadow price).
 
@@ -3484,7 +3484,7 @@
 
 **Remember:** Defining H(s) = Y(s)/U(s) via the Laplace transform turns convolution into multiplication and locates stability at its poles.
 
-*True by definition.* Rank \#8370. MSC 97M50 (Physics, astronomy, technology, engineering (aspects of mathematics education)), 93C05, 44A10. arXiv math.HO, eess.SY. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#11259. MSC 97M50 (Physics, astronomy, technology, engineering (aspects of mathematics education)), 93C05, 44A10. arXiv math.HO, eess.SY. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The transfer function H(s) = Y(s)/U(s) of a linear time-invariant system is the ratio of the Laplace transforms of output and input under zero initial conditions.
 
@@ -3502,7 +3502,7 @@
 
 **Remember:** Stacking position and derivatives into one state vector x turns any n-th-order linear ODE into x' = Ax + Bu.
 
-*True by definition.* Rank \#9126. MSC 97M10 (Modeling and interdisciplinarity (aspects of mathematics education)), 93B05, 34A30. arXiv math.HO, math.OC. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#11645. MSC 97M10 (Modeling and interdisciplinarity (aspects of mathematics education)), 93B05, 34A30. arXiv math.HO, math.OC. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A state-space representation encodes a dynamical system using a vector x(t) of internal state variables governed by a first-order vector differential (or difference) equation x' = f(x, u).
 
@@ -3520,7 +3520,7 @@
 
 **Remember:** Integrating customer presence by time versus by customer proves L = λW for any stationary queue regardless of distributions.
 
-*True by definition.* Rank \#9162. MSC 97M40 (Operations research, economics (aspects of mathematics education)), 60K25. arXiv math.HO, math.PR. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#11014. MSC 97M40 (Operations research, economics (aspects of mathematics education)), 60K25. arXiv math.HO, math.PR. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** In a stationary queueing system, Little's law relates long-run average occupancy L, effective arrival rate λ, and average sojourn time W by the distribution-free identity L = λW.
 
@@ -3538,7 +3538,7 @@
 
 **Remember:** Calling an allocation efficient when no one can gain without harming another avoids interpersonal utility sums.
 
-*True by definition.* Rank \#9750. MSC 97M40 (Operations research, economics (aspects of mathematics education)), 91B50. arXiv math.HO, econ.TH. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#9615. MSC 97M40 (Operations research, economics (aspects of mathematics education)), 91B50. arXiv math.HO, econ.TH. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An allocation is Pareto efficient (optimal) if no feasible reallocation makes at least one agent strictly better off without making at least one other agent strictly worse off.
 
@@ -3556,7 +3556,7 @@
 
 **Remember:** Classifying tilings by discrete planar isometry groups forces only 2-, 3-, 4-, and 6-fold rotations and exactly 17 groups.
 
-*True by definition.* Rank \#10490. MSC 97M80 (Arts, music, language, architecture (aspects of mathematics education)), 20H15. arXiv math.HO, math.GR. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#6872. MSC 97M80 (Arts, music, language, architecture (aspects of mathematics education)), 20H15. arXiv math.HO, math.GR. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A wallpaper group is a discrete group of Euclidean isometries of the plane whose translation subgroup spans two linearly independent directions.
 
@@ -3574,7 +3574,7 @@
 
 **Remember:** Setting d\[ES\]/dt = 0 and using enzyme conservation \[E\] + \[ES\] = E<sub>0</sub> reduces nonlinear kinetics to v = V<sub>max</sub> S/(K<sub>m</sub> + S).
 
-*True by definition.* Rank \#11440. MSC 97M60 (Biology, chemistry, medicine (aspects of mathematics education)), 92C45. arXiv math.HO, q-bio.MN. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#10390. MSC 97M60 (Biology, chemistry, medicine (aspects of mathematics education)), 92C45. arXiv math.HO, q-bio.MN. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Michaelis–Menten model describes enzyme-catalyzed conversion E + S ⇌ ES → E + P under the quasi-steady-state assumption that the intermediate complex concentration \[ES\] adjusts rapidly so d\[ES\]/dt ≈ 0.
 
@@ -3592,7 +3592,7 @@
 
 **Remember:** Defining Macaulay duration as the PV-weighted mean time turns −(dP/dy)/P directly into first-order interest-rate risk.
 
-*True by definition.* Rank \#12434. MSC 97M30 (Financial and insurance mathematics (aspects of mathematics education)), 91G30. arXiv math.HO, q-fin.PR. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#9732. MSC 97M30 (Financial and insurance mathematics (aspects of mathematics education)), 91G30. arXiv math.HO, q-fin.PR. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Macaulay duration of a fixed-income stream is the present-value-weighted average time to cash flows, ∑ t<sub>k</sub> PV(C<sub>k</sub>) / P; modified duration equals −(1/P)(dP/dy).
 
@@ -3610,7 +3610,7 @@
 
 **Remember:** Diagonalizing any m × n matrix as UΣV<sup>T</sup> reveals rank, norm, pseudoinverse, and optimal rank-k truncation at a glance.
 
-*True by definition.* Rank \#2416. MSC 97N30 (Numerical algebra (educational aspects)), 15A18, 65F55. arXiv math.HO, math.NA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4617. MSC 97N30 (Numerical algebra (educational aspects)), 15A18, 65F55. arXiv math.HO, math.NA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The singular value decomposition factors any m × n matrix A as A = UΣV<sup>T</sup> with orthogonal U, V and nonnegative diagonal singular values σ<sub>1</sub> ≥ σ<sub>2</sub> ≥ ⋯ ≥ 0 in Σ.
 
@@ -3628,7 +3628,7 @@
 
 **Remember:** Minimizing a convex function over a convex set forces chord values downward, making every local minimum globally optimal.
 
-*True by definition.* Rank \#3414. MSC 97N60 (Mathematical programming (educational aspects)), 90C25. arXiv math.HO, math.OC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#3331. MSC 97N60 (Mathematical programming (educational aspects)), 90C25. arXiv math.HO, math.OC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A convex optimization problem minimizes a convex objective f(x) (satisfying f(tx + (1 − t)y) ≤ t f(x) + (1 − t)f(y)) over a convex feasible set C (closed under line segments).
 
@@ -3646,7 +3646,7 @@
 
 **Remember:** Factoring A = QR with orthonormal Q preserves Euclidean norms so min ‖Ax − b‖ becomes triangular Rx = Q<sup>T</sup> b directly.
 
-*True by definition.* Rank \#4575. MSC 97N30 (Numerical algebra (educational aspects)), 65F20. arXiv math.HO, math.NA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5413. MSC 97N30 (Numerical algebra (educational aspects)), 65F20. arXiv math.HO, math.NA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A QR decomposition factors an m × n matrix A as A = QR where Q has orthonormal columns (Q<sup>T</sup> Q = I) and R is upper triangular.
 
@@ -3664,7 +3664,7 @@
 
 **Remember:** Drawing disks centered at a<sub>ii</sub> with radius ∑<sub>j≠i</sub> \|a<sub>ij</sub>\| traps every eigenvalue in their union in three lines.
 
-*True by definition.* Rank \#7501. MSC 97N30 (Numerical algebra (educational aspects)), 15A18, 65F15. arXiv math.HO, math.NA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#11313. MSC 97N30 (Numerical algebra (educational aspects)), 15A18, 65F15. arXiv math.HO, math.NA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The i-th Gershgorin disk of an n × n matrix A is the closed complex disk D<sub>i</sub> = {z ∈ ℂ : \|z − a<sub>ii</sub>\| ≤ ∑<sub>j ≠ i</sub> \|a<sub>ij</sub>\|} centered at the diagonal entry with radius equal to the off-diagonal row sum.
 
@@ -3682,7 +3682,7 @@
 
 **Remember:** Requiring \|a<sub>ii</sub>\| &gt; ∑<sub>j≠i</sub> \|a<sub>ij</sub>\| makes any nonzero vector's largest coordinate survive Ax, proving det A ≠ 0.
 
-*Rules out counterexamples.* Rank \#9785. MSC 97N30 (Numerical algebra (educational aspects)), 65F10. arXiv math.HO, math.NA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#11100. MSC 97N30 (Numerical algebra (educational aspects)), 65F10. arXiv math.HO, math.NA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A square matrix A is strictly diagonally dominant if \|a<sub>ii</sub>\| &gt; ∑<sub>j ≠ i</sub> \|a<sub>ij</sub>\| in every row i.
 
@@ -3700,7 +3700,7 @@
 
 **Remember:** Requiring d(f(x), f(y)) ≤ k d(x, y) with k &lt; 1 shrinks iterate steps geometrically, making them Cauchy.
 
-*True by definition.* Rank \#10521. MSC 97N40 (Numerical analysis (educational aspects)), 47H10, 54H25. arXiv math.HO, math.NA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#6643. MSC 97N40 (Numerical analysis (educational aspects)), 47H10, 54H25. arXiv math.HO, math.NA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A self-map f on a metric space (M, d) is a contraction mapping if there exists 0 ≤ k &lt; 1 such that d(f(x), f(y)) ≤ k d(x, y) for all x, y ∈ M.
 
@@ -3718,7 +3718,7 @@
 
 **Remember:** Defining order p via \|e<sub>n+1</sub>\| ≤ C\|e<sub>n</sub>\|<sup>p</sup> explains why linear methods add digits steadily while quadratic ones double them.
 
-*True by definition.* Rank \#11005. MSC 97N10 (Comprehensive works on education of numerical mathematics), 65B99. arXiv math.HO, math.NA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#4497. MSC 97N10 (Comprehensive works on education of numerical mathematics), 65B99. arXiv math.HO, math.NA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A sequence (x<sub>n</sub>) converging to x\* has order of convergence p ≥ 1 with rate μ &gt; 0 if lim \|x<sub>n+1</sub> − x\*\| / \|x<sub>n</sub> − x\*\|<sup>p</sup> = μ.
 
@@ -3736,7 +3736,7 @@
 
 **Remember:** Encoding any finite-state tape machine as a string lets a universal machine simulate it and diagonalize halting.
 
-*Makes the theorem clean to state or prove.* Rank \#2451. MSC 97P10 (Comprehensive works on computer science (educational aspects)), 97P20, 03D10. arXiv math.HO, cs.LO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#1467. MSC 97P10 (Comprehensive works on computer science (educational aspects)), 97P20, 03D10. arXiv math.HO, cs.LO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A Turing machine consists of a finite control state table and a read/write head moving left or right along an unbounded tape of discrete symbols.
 
@@ -3754,7 +3754,7 @@
 
 **Remember:** Defining H(X) = −∑ p<sub>i</sub> log<sub>2</sub> p<sub>i</sub> matches Kraft's inequality to bound average prefix-code length in \[H(X), H(X) + 1).
 
-*True by definition.* Rank \#3002. MSC 97P20 (Theoretical computer science (educational aspects)), 94A17. arXiv math.HO, cs.IT. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#2610. MSC 97P20 (Theoretical computer science (educational aspects)), 94A17. arXiv math.HO, cs.IT. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Shannon entropy of a discrete random variable X with probabilities p<sub>i</sub> is H(X) = −∑<sub>i</sub> p<sub>i</sub> log<sub>2</sub> p<sub>i</sub>, the expected surprisal in bits.
 
@@ -3772,7 +3772,7 @@
 
 **Remember:** Building terms from just variables, λx.e, and application makes β-reduction confluent (Church–Rosser) and Turing-complete.
 
-*True by definition.* Rank \#4611. MSC 97P40 (Programming languages (educational aspects)), 03B40, 68N18. arXiv math.HO, cs.PL. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#5046. MSC 97P40 (Programming languages (educational aspects)), 03B40, 68N18. arXiv math.HO, cs.PL. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The untyped lambda calculus builds every expression from variables, anonymous function abstraction λx.e, and function application (e<sub>1</sub> e<sub>2</sub>), evaluated solely by β-reduction (λx.e)a → e\[x := a\].
 
@@ -3790,7 +3790,7 @@
 
 **Remember:** Restricting memory to p states forces any string of length ≥ p to revisit a state, proving the Pumping Lemma immediately.
 
-*True by definition.* Rank \#6566. MSC 97P20 (Theoretical computer science (educational aspects)), 68Q45. arXiv math.HO, cs.FL. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#5018. MSC 97P20 (Theoretical computer science (educational aspects)), 68Q45. arXiv math.HO, cs.FL. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A deterministic finite automaton (DFA) is a finite set of states Q with a unique transition δ(q, a) for each state and input symbol, accepting strings that end in an accepting state.
 
@@ -3808,7 +3808,7 @@
 
 **Remember:** Defining amortized cost ĉ<sub>i</sub> = c<sub>i</sub> + Φ(D<sub>i</sub>) − Φ(D<sub>i−1</sub>) with Φ ≥ 0 telescopes to bound total real cost by ∑ ĉ<sub>i</sub>.
 
-*True by definition.* Rank \#6603. MSC 97P50 (Programming techniques (educational aspects)), 68W40, 00A35. arXiv math.HO, cs.DS. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#9376. MSC 97P50 (Programming techniques (educational aspects)), 68W40, 00A35. arXiv math.HO, cs.DS. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Tarjan's potential method assigns each data-structure state D<sub>i</sub> a nonnegative potential Φ(D<sub>i</sub>) with Φ(D<sub>0</sub>) = 0 and defines the amortized cost of operation i as ĉ<sub>i</sub> = c<sub>i</sub> + Φ(D<sub>i</sub>) − Φ(D<sub>i−1</sub>).
 
@@ -3826,7 +3826,7 @@
 
 **Remember:** Making each node conditionally independent of non-descendants given its DAG parents factors P(X) = ∏ P(X<sub>i</sub> \| Pa(X<sub>i</sub>)).
 
-*True by definition.* Rank \#6638. MSC 97P80 (Artificial intelligence (educational aspects)), 68T37, 62H22. arXiv math.HO, cs.AI. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#10893. MSC 97P80 (Artificial intelligence (educational aspects)), 68T37, 62H22. arXiv math.HO, cs.AI. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Bayesian network is a directed acyclic graph (DAG) whose nodes represent random variables satisfying the local Markov property: each variable is conditionally independent of its non-descendants given its parents.
 
@@ -3844,7 +3844,7 @@
 
 **Remember:** Allowing A → α regardless of neighbors turns derivations into independent parse subtrees and unlocks O(n<sup>3</sup>) CYK parsing.
 
-*True by definition.* Rank \#8407. MSC 97P20 (Theoretical computer science (educational aspects)), 68Q42. arXiv math.HO, cs.FL. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#5460. MSC 97P20 (Theoretical computer science (educational aspects)), 68Q42. arXiv math.HO, cs.FL. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A context-free grammar (CFG) is a set of rewrite rules A → α replacing a single nonterminal symbol A by a string α of terminals and nonterminals regardless of surrounding symbols.
 
@@ -3862,7 +3862,7 @@
 
 **Remember:** Updating C(e) = max(local, received) + 1 on each step guarantees every causal link a → b satisfies C(a) &lt; C(b).
 
-*True by definition.* Rank \#8444. MSC 97P30 (Systems, databases (educational aspects)), 68M14. arXiv math.HO, cs.DC. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#11060. MSC 97P30 (Systems, databases (educational aspects)), 68M14. arXiv math.HO, cs.DC. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Lamport timestamps assign each distributed event a scalar counter C(e) incremented on local steps and updated to max(C<sub>local</sub>, C<sub>msg</sub>) + 1 upon receiving a message carrying timestamp C<sub>msg</sub>.
 
@@ -3880,7 +3880,7 @@
 
 **Remember:** Defining selection, projection, and join as closed table operations lets optimizers push filters past joins safely.
 
-*True by definition.* Rank \#9200. MSC 97P30 (Systems, databases (educational aspects)), 68P15. arXiv math.HO, cs.DB. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#8322. MSC 97P30 (Systems, databases (educational aspects)), 68P15. arXiv math.HO, cs.DB. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** Relational algebra models database tables as finite sets of tuples equipped with closed operators—selection σ, projection π, union, difference, rename, and join ⋈—mapping relations to relations.
 
@@ -3898,7 +3898,7 @@
 
 **Remember:** Carrying guaranteed bounds \[α, β\] down a minimax tree cuts any branch once β ≤ α while preserving the exact root value.
 
-*True by definition.* Rank \#10556. MSC 97P80 (Artificial intelligence (educational aspects)), 68T20, 91A46. arXiv math.HO, cs.AI. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#10342. MSC 97P80 (Artificial intelligence (educational aspects)), 68T20, 91A46. arXiv math.HO, cs.AI. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Alpha–beta pruning augments minimax search with the best value α already guaranteed to MAX and the best value β already guaranteed to MIN along the path from the root, stopping exploration of a node whenever β ≤ α.
 
@@ -3916,7 +3916,7 @@
 
 **Remember:** Defining X → Y whenever equal X-values fix Y-values validates Armstrong's axioms and guarantees lossless BCNF splits.
 
-*True by definition.* Rank \#11460. MSC 97P30 (Systems, databases (educational aspects)), 68P15. arXiv math.HO, cs.DB. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#10306. MSC 97P30 (Systems, databases (educational aspects)), 68P15. arXiv math.HO, cs.DB. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A relation R satisfies the functional dependency X → Y between attribute sets X, Y if any two tuples of R agreeing on all attributes in X must also agree on all attributes in Y.
 
@@ -3934,7 +3934,7 @@
 
 **Remember:** Defining lists, trees, and formulas inductively by constructors lets global proofs check each constructor.
 
-*True by definition.* Rank \#13003. MSC 97P40 (Programming languages (educational aspects)), 68N15, 03B70. arXiv math.HO, cs.PL. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#7612. MSC 97P40 (Programming languages (educational aspects)), 68N15, 03B70. arXiv math.HO, cs.PL. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** An inductively defined recursive data type consists of minimal base objects together with finite constructor rules that build larger structures from immediate substructures.
 
@@ -3952,7 +3952,7 @@
 
 **Remember:** Requiring h(n) to never overestimate true remaining cost guarantees A\* never expands a suboptimal goal first.
 
-*True by definition.* Rank \#13330. MSC 97P80 (Artificial intelligence (educational aspects)), 68T20. arXiv math.HO, cs.AI. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#11630. MSC 97P80 (Artificial intelligence (educational aspects)), 68T20. arXiv math.HO, cs.AI. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In graph pathfinding, a heuristic h(n) is admissible if for every node n, h(n) ≤ h\*(n), where h\*(n) is the true minimum cost from n to a goal.
 
@@ -3970,7 +3970,7 @@
 
 **Remember:** Restricting a signal's Fourier spectrum to \[−B, B\] prevents aliasing at rate 2B so sinc interpolation recovers f(t) exactly.
 
-*True by definition.* Rank \#4053. MSC 97U80 (Audiovisual media (aspects of mathematics education)), 94A20, 42A38. arXiv math.HO, eess.SP. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#7824. MSC 97U80 (Audiovisual media (aspects of mathematics education)), 94A20, 42A38. arXiv math.HO, eess.SP. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A continuous-time signal f(t) is bandlimited to bandwidth B if its Fourier transform f̂(ξ) vanishes identically for all frequencies \|ξ\| &gt; B.
 
@@ -3988,7 +3988,7 @@
 
 **Remember:** Iterating x ↦ 1/(x − ⌊x⌋) produces convergents p<sub>n</sub>/q<sub>n</sub> with \|x − p<sub>n</sub>/q<sub>n</sub>\| &lt; 1/(q<sub>n</sub> q<sub>n+1</sub>), beating smaller denominators.
 
-*True by definition.* Rank \#5799. MSC 97U70 (Technological tools, calculators (aspects of mathematics education)), 11A55, 11J70. arXiv math.HO, math.NT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#10723. MSC 97U70 (Technological tools, calculators (aspects of mathematics education)), 11A55, 11J70. arXiv math.HO, math.NT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A simple continued fraction \[a<sub>0</sub>; a<sub>1</sub>, a<sub>2</sub>, …\] represents a real number x by recursively taking integer parts a<sub>k</sub> = ⌊x<sub>k</sub>⌋ and inverting remainders x<sub>k+1</sub> = 1/(x<sub>k</sub> − a<sub>k</sub>), producing rational convergents p<sub>n</sub>/q<sub>n</sub>.
 
@@ -4006,7 +4006,7 @@
 
 **Remember:** Inverting P to P' with OP · OP' = r<sup>2</sup> turns circles through O into lines while preserving angles, simplifying Ptolemy.
 
-*True by definition.* Rank \#6668. MSC 97U40 (Problem books, competitions, examinations (aspects of mathematics education)), 51M04. arXiv math.HO, math.MG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#5587. MSC 97U40 (Problem books, competitions, examinations (aspects of mathematics education)), 51M04. arXiv math.HO, math.MG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Inversion in a circle of center O and radius r maps each point P ≠ O to the point P' on ray OP satisfying OP · OP' = r<sup>2</sup>.
 
@@ -4024,7 +4024,7 @@
 
 **Remember:** Writing P = uA + vB + wC with u + v + w = 1 turns centroids, incenters, Ceva's theorem, and collinearity into determinants.
 
-*True by definition.* Rank \#9821. MSC 97U40 (Problem books, competitions, examinations (aspects of mathematics education)), 51N10. arXiv math.HO, math.MG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#5611. MSC 97U40 (Problem books, competitions, examinations (aspects of mathematics education)), 51N10. arXiv math.HO, math.MG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Barycentric coordinates specify a point P relative to triangle ABC by weights (u : v : w) with u + v + w ≠ 0 such that P = (uA + vB + wC)/(u + v + w), the center of mass of masses u, v, w at A, B, C.
 
@@ -4042,7 +4042,7 @@
 
 **Remember:** Axiom 6 folds two points onto two lines simultaneously, finding a common tangent to two parabolas and solving any cubic.
 
-*True by definition.* Rank \#10602. MSC 97U60 (Manipulative materials (aspects of mathematics education)), 51M15, 00A66. arXiv math.HO, math.MG. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#10361. MSC 97U60 (Manipulative materials (aspects of mathematics education)), 51M15, 00A66. arXiv math.HO, math.MG. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Huzita–Hatori axioms formalize the seven elementary single-crease paper folds, notably Axiom 6: placing two points P<sub>1</sub>, P<sub>2</sub> simultaneously onto two lines L<sub>1</sub>, L<sub>2</sub>.
 
@@ -4060,7 +4060,7 @@
 
 **Remember:** Choosing micro-rotations θ<sub>k</sub> = arctan(2<sup>−k</sup>) turns rotation steps into shifts and adds with one fixed scale factor.
 
-*True by definition.* Rank \#11819. MSC 97U70 (Technological tools, calculators (aspects of mathematics education)), 65D20. arXiv math.HO, math.NA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#11263. MSC 97U70 (Technological tools, calculators (aspects of mathematics education)), 65D20. arXiv math.HO, math.NA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** CORDIC expresses a rotation by angle θ as a product of micro-rotations by ±θ<sub>k</sub> = ±arctan(2<sup>−k</sup>), factoring out cos θ<sub>k</sub> so each step multiplies only by 1 and ±2<sup>−k</sup>.
 
@@ -4078,7 +4078,7 @@
 
 **Remember:** Tabulating all products g·h makes left and right cancellation ensure every group element appears once in each row and column.
 
-*True by definition.* Rank \#12233. MSC 97U30 (Teachers' manuals and planning aids (aspects of mathematics education)), 20D99. arXiv math.HO, math.GR. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7105. MSC 97U30 (Teachers' manuals and planning aids (aspects of mathematics education)), 20D99. arXiv math.HO, math.GR. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Cayley table of a finite group G is the \|G\| × \|G\| multiplication grid whose (g, h) entry is the group product g · h.
 
@@ -4096,7 +4096,7 @@
 
 **Remember:** Modeling mastery as a binary hidden Markov state with slip/guess rates lets each answer update mastery in one Bayes step.
 
-*True by definition.* Rank \#12448. MSC 97U50 (Computer-assisted instruction, e-learning (aspects of mathematics education)), 62P15. arXiv math.HO, cs.AI. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#12378. MSC 97U50 (Computer-assisted instruction, e-learning (aspects of mathematics education)), 62P15. arXiv math.HO, cs.AI. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Bayesian knowledge tracing (BKT) models a learner's mastery of a skill as a binary hidden Markov state (unmastered or mastered) with transition probability p(T) and noisy observation rates for guess p(G) and slip p(S).
 
@@ -4114,7 +4114,7 @@
 
 **Remember:** Defining Theil inequality as log-share redundancy splits total disparity additively into within and between terms.
 
-*True by definition.* Rank \#13067. MSC 97B20 (Educational policy for general education), 94A17. arXiv econ.GN, math.IT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#12133. MSC 97B20 (Educational policy for general education), 94A17. arXiv econ.GN, math.IT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Theil index of positive shares x<sub>i</sub> with mean μ is (1/n) ∑ (x<sub>i</sub>/μ) ln(x<sub>i</sub>/μ), which equals the Kullback–Leibler divergence from uniform allocation.
 
@@ -4132,7 +4132,7 @@
 
 **Remember:** Defining Fisher information as score variance makes the Cramér–Rao variance lower bound a one-line Cauchy–Schwarz.
 
-*True by definition.* Rank \#7717. MSC 97C40 (Intelligence and aptitudes (aspects of mathematics education)), 62B10, 62P15. arXiv stat.TH, math.ST. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#10836. MSC 97C40 (Intelligence and aptitudes (aspects of mathematics education)), 62B10, 62P15. arXiv stat.TH, math.ST. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a log-likelihood ℓ(θ; X), the Fisher information is I(θ) = Var(∂ℓ/∂θ), measuring the expected curvature of log-likelihood around the latent trait θ.
 
@@ -4150,7 +4150,7 @@
 
 **Remember:** Defining regret against the best fixed arm lets upper confidence indices cap learning loss at O(log T).
 
-*Makes the theorem clean to state or prove.* Rank \#11165. MSC 97C70 (Teaching-learning processes in mathematics education), 62L05, 68T05. arXiv cs.LG, stat.ML. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#12355. MSC 97C70 (Teaching-learning processes in mathematics education), 62L05, 68T05. arXiv cs.LG, stat.ML. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In a K-armed bandit problem, cumulative regret R<sub>T</sub> is T μ\* − ∑<sub>t=1</sub><sup>T</sup> μ<sub>A<sub>t</sub></sub>, the expected reward lost over T rounds relative to always pulling the best instructional arm.
 
@@ -4168,7 +4168,7 @@
 
 **Remember:** Modeling scores as LF + ε with Cov(F) = I makes LQQᵀF = LF, proving factor loadings are unique only up to rotation.
 
-*True by definition.* Rank \#13479. MSC 97C40 (Intelligence and aptitudes (aspects of mathematics education)), 62H25, 62P15. arXiv math.HO, stat.ME. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#11895. MSC 97C40 (Intelligence and aptitudes (aspects of mathematics education)), 62H25, 62P15. arXiv math.HO, stat.ME. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The orthogonal common-factor model expresses centered test scores as X − μ = LF + ε, where latent aptitude factors satisfy Cov(F) = I and unique errors ε have diagonal covariance Ψ uncorrelated with F.
 
@@ -4186,7 +4186,7 @@
 
 **Remember:** Interpreting P → Q as a proof-transforming function and ∃x P(x) as a witness pair extracts algorithms from proofs.
 
-*Makes the theorem clean to state or prove.* Rank \#9409. MSC 97E20 (Philosophy and mathematics (educational aspects)), 03F50. arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#13414. MSC 97E20 (Philosophy and mathematics (educational aspects)), 03F50. arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The Brouwer–Heyting–Kolmogorov (BHK) interpretation defines a proof of A ∧ B as a pair of proofs, A → B as a construction mapping proofs of A to proofs of B, and ∃x A(x) as a witness x together with a proof of A(x).
 
@@ -4204,7 +4204,7 @@
 
 **Remember:** Making P(X \| T(X), θ) free of θ lets Rao–Blackwell conditioning on T strictly improve any unbiased estimator.
 
-*True by definition.* Rank \#6878. MSC 97K70 (Foundations and methodology of statistics (educational aspects)), 62B05. arXiv math.HO, math.ST. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#12286. MSC 97K70 (Foundations and methodology of statistics (educational aspects)), 62B05. arXiv math.HO, math.ST. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A statistic T(X) is sufficient for a parameter θ if the conditional distribution of the full sample X given T(X) does not depend on θ (equivalently, the density factors as g(T(x), θ)h(x)).
 
@@ -4222,7 +4222,7 @@
 
 **Remember:** Rejecting H<sub>0</sub> where f<sub>1</sub>(x)/f<sub>0</sub>(x) ≥ k puts probability mass where alternative-to-null density is highest, maximizing power.
 
-*True by definition.* Rank \#8650. MSC 97K80 (Applied statistics (educational aspects)), 97K70, 62F03. arXiv math.HO, math.ST. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#11793. MSC 97K80 (Applied statistics (educational aspects)), 97K70, 62F03. arXiv math.HO, math.ST. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A likelihood-ratio test between simple hypotheses H<sub>0</sub>: f<sub>0</sub> and H<sub>1</sub>: f<sub>1</sub> rejects H<sub>0</sub> on the region where the likelihood ratio f<sub>1</sub>(x)/f<sub>0</sub>(x) exceeds a threshold k calibrated to significance level α.
 
@@ -4240,7 +4240,7 @@
 
 **Remember:** Reweighting probabilities so discounted prices satisfy E<sub>Q</sub>\[S<sub>T</sub> / B<sub>T</sub>\] = S<sub>0</sub> prices every derivative by one expectation.
 
-*True by definition.* Rank \#6002. MSC 97M30 (Financial and insurance mathematics (aspects of mathematics education)), 91G20. arXiv math.HO, q-fin.PR. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#10828. MSC 97M30 (Financial and insurance mathematics (aspects of mathematics education)), 91G20. arXiv math.HO, q-fin.PR. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A risk-neutral (equivalent martingale) measure Q is a probability measure equivalent to the real-world measure under which every discounted asset price is a martingale.
 

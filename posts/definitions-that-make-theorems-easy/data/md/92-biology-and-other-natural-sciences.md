@@ -2,7 +2,7 @@
 
 **Remember:** Assuming equal catchability equates sample mark share R/K to population share M/N, giving N = MK/R.
 
-*True by definition.* Rank \#10745. MSC 92B15 (General biostatistics), 92D25. arXiv q-bio.QM, stat.ME. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6517. MSC 92B15 (General biostatistics), 92D25. arXiv q-bio.QM, stat.ME. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In two-sample mark-and-recapture, M individuals are captured, marked, and released into a closed population of size N, and a second independent sample of size K contains R marked individuals; the Lincoln–Petersen estimator is N̂ = MK/R.
 
@@ -20,7 +20,7 @@
 
 **Remember:** Taking logs of trait size and body mass turns Y = aM<sup>b</sup> into a line whose slope is the scaling exponent b.
 
-*True by definition.* Rank \#13457. MSC 92B05 (General biology and biomathematics). arXiv q-bio.OT, q-bio.QM. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#5664. MSC 92B05 (General biology and biomathematics). arXiv q-bio.OT, q-bio.QM. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Allometry compares a biological trait Y against body mass M in log-log coordinates, modeling power-law scaling Y = a M<sup>b</sup> as ln Y = ln a + b ln M.
 
@@ -38,7 +38,7 @@
 
 **Remember:** Setting d\[ES\]/dt = 0 yields v = V<sub>max</sub>\[S\]/(K<sub>M</sub> + \[S\]), so K<sub>M</sub> is the exact half-maximal substrate concentration.
 
-*True by definition.* Rank \#5446. MSC 92C45 (Kinetics in biochemical problems (pharmacokinetics, enzyme kinetics, etc.)), 92C40. arXiv q-bio.MN, q-bio.BM. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#2686. MSC 92C45 (Kinetics in biochemical problems (pharmacokinetics, enzyme kinetics, etc.)), 92C40. arXiv q-bio.MN, q-bio.BM. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In single-substrate enzyme catalysis E + S ⇌ ES → E + P, the Briggs–Haldane quasi-steady-state assumption sets d\[ES\]/dt = 0 and defines the Michaelis constant K<sub>M</sub> = (k<sub>−1</sub> + k<sub>2</sub>)/k<sub>1</sub>.
 
@@ -57,7 +57,7 @@
 
 **Remember:** Linear RC voltage decay with a hard threshold and reset yields an exact closed-form neuron firing-rate curve.
 
-*True by definition.* Rank \#5965. MSC 92C20 (Neural biology), 92B20. arXiv q-bio.NC. Level 1: early undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#3667. MSC 92C20 (Neural biology), 92B20. arXiv q-bio.NC. Level 1: early undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The leaky integrate-and-fire (LIF) neuron models subthreshold membrane voltage by the linear RC equation τ<sub>m</sub> dV/dt = −(V − V<sub>rest</sub>) + RI, emitting a spike and resetting to V<sub>r</sub> whenever V reaches threshold V<sub>th</sub>.
 
@@ -75,7 +75,7 @@
 
 **Remember:** Defining absorbance A = −ln(I/I<sub>0</sub>) turns multiplicative X-ray absorption into a linear Radon line integral.
 
-*True by definition.* Rank \#6045. MSC 92C55 (Biomedical imaging and signal processing), 44A12. arXiv physics.med-ph, eess.IV. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#2472. MSC 92C55 (Biomedical imaging and signal processing), 44A12. arXiv physics.med-ph, eess.IV. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Beer–Lambert law defines absorbance as the negative logarithm of transmitted-to-incident intensity ratio, A = −ln(I/I<sub>0</sub>), for a beam traversing an absorbing medium with local linear attenuation coefficient μ(x).
 
@@ -93,7 +93,7 @@
 
 **Remember:** Parametrizing growth as μ(S) = μ<sub>max</sub> S/(K<sub>s</sub> + S) makes uptake strictly monotone with a unique break-even S\*.
 
-*True by definition.* Rank \#6851. MSC 92C70 (Microbiology), 92C45. arXiv q-bio.CB, q-bio.PE. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#4654. MSC 92C70 (Microbiology), 92C45. arXiv q-bio.CB, q-bio.PE. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Monod equation relates a microbe's specific growth rate μ to the concentration S of a single limiting substrate via μ(S) = μ<sub>max</sub> S / (K<sub>s</sub> + S), where μ<sub>max</sub> is maximal growth rate and K<sub>s</sub> is the half-velocity constant.
 
@@ -111,7 +111,7 @@
 
 **Remember:** Defining LR = P(T\|D)/P(T\|¬D) turns Bayes's rule into post-test odds = pre-test odds × LR in one product.
 
-*True by definition.* Rank \#8925. MSC 92C50 (Medical applications (general)), 92B15. arXiv stat.AP, q-bio.QM. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#5682. MSC 92C50 (Medical applications (general)), 92B15. arXiv stat.AP, q-bio.QM. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a diagnostic test result T, the likelihood ratio is LR(T) = P(T \| disease) / P(T \| no disease); for a binary test, LR+ = sensitivity / (1 − specificity) and LR− = (1 − sensitivity) / specificity.
 
@@ -129,7 +129,7 @@
 
 **Remember:** Balancing arterial inflow against venous outflow plus uptake V̇ fixes blood flow directly as Q = V̇/(C<sub>a</sub> − C<sub>v</sub>).
 
-*True by definition.* Rank \#8993. MSC 92C30 (Physiology (general)), 92C35. arXiv q-bio.TO, physics.med-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6009. MSC 92C30 (Physiology (general)), 92C35. arXiv q-bio.TO, physics.med-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Fick principle defines steady organ perfusion Q via conservation of a non-metabolized or consumed tracer with arterial concentration C<sub>a</sub>, venous concentration C<sub>v</sub>, and net organ uptake rate V̇.
 
@@ -147,7 +147,7 @@
 
 **Remember:** Taking −log<sub>10</sub> of acid equilibrium gives pH = pK<sub>a</sub> + log<sub>10</sub>(\[A⁻\]/\[HA\]), peaking buffer capacity at pH = pK<sub>a</sub>.
 
-*True by definition.* Rank \#9837. MSC 92C30 (Physiology (general)), 92C40. arXiv physics.chem-ph, q-bio.BM. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4423. MSC 92C30 (Physiology (general)), 92C40. arXiv physics.chem-ph, q-bio.BM. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Setting pH = −log<sub>10</sub>\[H⁺\] and pK<sub>a</sub> = −log<sub>10</sub> K<sub>a</sub> rewrites weak-acid dissociation equilibrium K<sub>a</sub> = \[H⁺\]\[A⁻\]/\[HA\] in the Henderson–Hasselbalch form pH = pK<sub>a</sub> + log<sub>10</sub>(\[A⁻\]/\[HA\]).
 
@@ -165,7 +165,7 @@
 
 **Remember:** Shifting tension and speed into (F + a)(v + b) = const turns muscle contraction into a hyperbola with peak power.
 
-*True by definition.* Rank \#11474. MSC 92C10 (Biomechanics), 92C30. arXiv physics.bio-ph, q-bio.TO. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#7894. MSC 92C10 (Biomechanics), 92C30. arXiv physics.bio-ph, q-bio.TO. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Hill's characteristic force–velocity relation models steady skeletal muscle shortening at tension F and speed v by the rectangular hyperbola (F + a)(v + b) = (F<sub>0</sub> + a)b, where F<sub>0</sub> is isometric force and a, b are thermal constants.
 
@@ -183,7 +183,7 @@
 
 **Remember:** Normalizing excess risk (I<sub>p</sub> − I<sub>u</sub>)/I<sub>p</sub> reduces preventable case share to Levin's p(RR−1)/(1 + p(RR−1)).
 
-*True by definition.* Rank \#11522. MSC 92C60 (Medical epidemiology), 92B15. arXiv stat.AP, q-bio.PE. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#8584. MSC 92C60 (Medical epidemiology), 92B15. arXiv stat.AP, q-bio.PE. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The population attributable fraction AF<sub>p</sub> = (I<sub>p</sub> − I<sub>u</sub>)/I<sub>p</sub> measures the proportion of total disease incidence I<sub>p</sub> that would disappear if every individual had the unexposed baseline incidence I<sub>u</sub>.
 
@@ -201,7 +201,7 @@
 
 **Remember:** Balancing electrical and chemical potential gives the Nernst voltage E = (RT/zF) ln(\[C\]<sub>out</sub>/\[C\]<sub>in</sub>) of zero flux.
 
-*True by definition.* Rank \#12215. MSC 92C05 (Biophysics), 92C20. arXiv q-bio.NC, physics.bio-ph. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#6626. MSC 92C05 (Biophysics), 92C20. arXiv q-bio.NC, physics.bio-ph. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a single ion of valence z across a permeable cell membrane, the reversal (Nernst equilibrium) potential E = (RT/zF) ln(\[C\]<sub>out</sub>/\[C\]<sub>in</sub>) is the voltage where electrical drift exactly balances diffusive flux.
 
@@ -219,7 +219,7 @@
 
 **Remember:** Plotting log-odds of bound occupancy ln(θ/(1 − θ)) against ln\[L\] turns Hill binding into a line of slope n<sub>H</sub>.
 
-*True by definition.* Rank \#13436. MSC 92C40 (Biochemistry, molecular biology), 92C45. arXiv q-bio.BM, physics.bio-ph. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#6812. MSC 92C40 (Biochemistry, molecular biology), 92C45. arXiv q-bio.BM, physics.bio-ph. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In the Hill binding model, fractional receptor occupancy is θ = \[L\]<sup>n</sup> / (K<sub>d</sub> + \[L\]<sup>n</sup>), where \[L\] is ligand concentration and n is the Hill coefficient. The Hill plot graphs ln(θ/(1 − θ)) against ln\[L\].
 
@@ -237,7 +237,7 @@
 
 **Remember:** Defining R<sub>0</sub> as secondary cases in a naive population makes immune share p block outbreaks iff p &gt; 1 − 1/R<sub>0</sub>.
 
-*True by definition.* Rank \#2251. MSC 92D30 (Epidemiology), 97M60, 60J85. arXiv q-bio.PE, math.HO. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#551. MSC 92D30 (Epidemiology), 97M60, 60J85. arXiv q-bio.PE, math.HO. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The basic reproduction number R<sub>0</sub> is the expected number of secondary infections caused by one infectious individual in a completely susceptible population.
 
@@ -255,7 +255,7 @@
 
 **Remember:** Random gamete pairing fixes genotypes at (p², 2pq, q²) in one generation, keeping allele shares constant forever.
 
-*True by definition.* Rank \#3623. MSC 92D10 (Genetics and epigenetics), 62P10, 97M60. arXiv q-bio.PE, math.HO. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1523. MSC 92D10 (Genetics and epigenetics), 62P10, 97M60. arXiv q-bio.PE, math.HO. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In a large randomly mating diploid population with no selection, mutation, migration, or drift, Hardy–Weinberg equilibrium sets genotype frequencies for alleles A, a (shares p, q = 1 − p) to p² for AA, 2pq for Aa, and q² for aa.
 
@@ -274,7 +274,7 @@
 
 **Remember:** Scaling per-capita growth by (1 − N/K) makes N' change sign only at K, so every positive population converges to K.
 
-*True by definition.* Rank \#9068. MSC 92D25 (Population dynamics (general)). arXiv q-bio.PE, math.DS. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#3788. MSC 92D25 (Population dynamics (general)). arXiv q-bio.PE, math.DS. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Verhulst logistic equation N' = rN(1 − N/K) with r, K &gt; 0 scales intrinsic per-capita growth linearly down to zero at the carrying capacity K.
 
@@ -292,7 +292,7 @@
 
 **Remember:** Setting the economic threshold where prevented crop loss equals control cost prevents wasteful spraying.
 
-*Makes the theorem clean to state or prove.* Rank \#12628. MSC 92D45 (Pest management), 92D25. arXiv q-bio.PE. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#9906. MSC 92D45 (Pest management), 92D25. arXiv q-bio.PE. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In integrated pest management, the economic injury level is the lowest pest population density whose crop damage equals the cost of control, and the economic threshold is the actionable density at which intervention prevents reaching that level.
 
@@ -310,7 +310,7 @@
 
 **Remember:** Tracking only the occupied patch fraction p gives p' = cp(1 − p) − ep, so persistence holds iff colonization c &gt; e.
 
-*True by definition.* Rank \#13407. MSC 92D40 (Ecology), 92D25. arXiv q-bio.PE. Level 1: early undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#6316. MSC 92D40 (Ecology), 92D25. arXiv q-bio.PE. Level 1: early undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Levins's metapopulation model ignores local population sizes and tracks only the fraction p of habitat patches occupied, obeying p' = cp(1 − p) − ep with colonization rate c and local extinction rate e.
 
@@ -328,7 +328,7 @@
 
 **Remember:** Plotting ln k against 1/T turns Arrhenius rate scaling k = A e<sup>−E<sub>a</sub>/RT</sup> into a line of slope −E<sub>a</sub>/R.
 
-*True by definition.* Rank \#6124. MSC 92E20 (Classical flows, reactions, etc. in chemistry), 80A30. arXiv physics.chem-ph. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#2777. MSC 92E20 (Classical flows, reactions, etc. in chemistry), 80A30. arXiv physics.chem-ph. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Arrhenius equation parametrizes the temperature dependence of a chemical rate constant as k(T) = A exp(−E<sub>a</sub> / (RT)), defining the activation energy E<sub>a</sub> = −R d(ln k)/d(1/T) and pre-exponential factor A.
 
@@ -346,7 +346,7 @@
 
 **Remember:** Comparing hydrogen count to a saturated tree gives IHD = C + 1 − (H + X − N)/2, counting rings plus π-bonds.
 
-*True by definition.* Rank \#10813. MSC 92E10 (Molecular structure (graph-theoretic methods, methods of differential topology, etc.)), 05C92. arXiv physics.chem-ph, math.CO. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5310. MSC 92E10 (Molecular structure (graph-theoretic methods, methods of differential topology, etc.)), 05C92. arXiv physics.chem-ph, math.CO. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For an organic molecule with C carbons, H hydrogens, N nitrogens, and X halogens at standard valences, the degree of unsaturation (index of hydrogen deficiency) is IHD = C + 1 − (H + X − N)/2.
 
@@ -364,7 +364,7 @@
 
 **Remember:** Equating adjacent crystal-plane path lag 2d sin θ to nλ reduces coherent X-ray diffraction to one angle law.
 
-*True by definition.* Rank \#3050. MSC 92F05 (Other natural sciences (mathematical treatment)), 78A45. arXiv cond-mat.mtrl-sci, physics.optics. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1598. MSC 92F05 (Other natural sciences (mathematical treatment)), 78A45. arXiv cond-mat.mtrl-sci, physics.optics. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Modeling coherent wave scattering from parallel crystal planes of spacing d at grazing incidence angle θ defines the optical path difference between adjacent planes as 2d sin θ.
 
@@ -382,7 +382,7 @@
 
 **Remember:** Measuring earthquake size on a log magnitude scale turns power-law hazards into the line log<sub>10</sub> N = a − bM.
 
-*True by definition.* Rank \#6927. MSC 92F05 (Other natural sciences (mathematical treatment)), 86A15. arXiv physics.geo-ph, stat.AP. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#3630. MSC 92F05 (Other natural sciences (mathematical treatment)), 86A15. arXiv physics.geo-ph, stat.AP. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Gutenberg–Richter relation models the cumulative count N(≥ M) of earthquakes of at least logarithmic magnitude M in a region and time window by log<sub>10</sub> N = a − bM, with productivity a and slope b ≈ 1.
 
@@ -400,7 +400,7 @@
 
 **Remember:** Expressing power ratios as 10 log<sub>10</sub>(P/P<sub>0</sub>) converts cascaded acoustic gains and inverse-square losses into sums.
 
-*True by definition.* Rank \#7844. MSC 92F05 (Other natural sciences (mathematical treatment)), 76Q05. arXiv physics.class-ph, eess.AS. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#2713. MSC 92F05 (Other natural sciences (mathematical treatment)), 76Q05. arXiv physics.class-ph, eess.AS. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The decibel expresses a power ratio P/P<sub>0</sub> as L<sub>P</sub> = 10 log<sub>10</sub>(P/P<sub>0</sub>) dB, and equivalently expresses a root-power (amplitude or sound-pressure) ratio A/A<sub>0</sub> as L<sub>A</sub> = 20 log<sub>10</sub>(A/A<sub>0</sub>) dB since P ∝ A<sup>2</sup>.
 
@@ -418,7 +418,7 @@
 
 **Remember:** Defining hydraulic radius R<sub>H</sub> = A/P forces steady open-channel wall shear to equal ρ g R<sub>H</sub> S for any shape.
 
-*True by definition.* Rank \#9906. MSC 92F05 (Other natural sciences (mathematical treatment)), 76D05. arXiv physics.flu-dyn, physics.geo-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#4512. MSC 92F05 (Other natural sciences (mathematical treatment)), 76D05. arXiv physics.flu-dyn, physics.geo-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For steady uniform flow in an open channel or non-circular duct of cross-sectional water area A and wetted boundary perimeter P, the hydraulic radius is R<sub>H</sub> = A/P (with hydraulic diameter D<sub>H</sub> = 4 R<sub>H</sub>).
 
@@ -436,7 +436,7 @@
 
 **Remember:** Raising stream order only where equal-order branches merge forces an order-k river to have ≥ 2<sup>k−1</sup> headwaters.
 
-*True by definition.* Rank \#13501. MSC 92F05 (Other natural sciences (mathematical treatment)), 92B10. arXiv physics.geo-ph, math.CO. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#6350. MSC 92F05 (Other natural sciences (mathematical treatment)), 92B10. arXiv physics.geo-ph, math.CO. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Assign every headwater leaf Strahler order 1; where tributaries join, the downstream branch gets the maximum incoming order, incremented by 1 only if two or more incoming branches tie for that maximum.
 
@@ -454,7 +454,7 @@
 
 **Remember:** Symmetric loopless weights and single-neuron flips strictly drop Hopfield energy on every move, preventing cycles.
 
-*Rules out counterexamples.* Rank \#4895. MSC 92B20 (Neural networks for/in biological studies, artificial life and related topics), 82C32. arXiv q-bio.NC, cond-mat.dis-nn. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#2703. MSC 92B20 (Neural networks for/in biological studies, artificial life and related topics), 82C32. arXiv q-bio.NC, cond-mat.dis-nn. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A Hopfield network has finitely many neurons with states ±1, symmetric weights between pairs, and no self-connections. An asynchronous update sets one neuron to the sign of its weighted input and keeps its state at zero input. The energy of a state is minus the sum, over pairs of neurons, of the weight times the product of the two states.
 
@@ -473,7 +473,7 @@
 
 **Remember:** Summing lengths of edges separating two tips makes two of every three four-point distance sums tie for largest.
 
-*True by definition.* Rank \#5704. MSC 92B10 (Taxonomy, cladistics, statistics in mathematical biology). arXiv q-bio.PE. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#4499. MSC 92B10 (Taxonomy, cladistics, statistics in mathematical biology). arXiv q-bio.PE. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The distance between two tips of an evolutionary tree is the total length of the edges on their path, that is, of the edges whose removal separates the two tips.
 
@@ -491,7 +491,7 @@
 
 **Remember:** Coarse-graining excitatory and inhibitory firing rates collapses spiking networks to a 2D phase plane.
 
-*Makes the theorem clean to state or prove.* Rank \#7179. MSC 92B20 (Neural networks for/in biological studies, artificial life and related topics), 92C20. arXiv q-bio.NC, math.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#7015. MSC 92B20 (Neural networks for/in biological studies, artificial life and related topics), 92C20. arXiv q-bio.NC, math.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Wilson–Cowan equations replace individual spiking neurons by the coarse-grained fractions E(t) and I(t) of excitatory and inhibitory cells firing per unit time, driven through a sigmoidal response function reduced by the refractory fraction.
 
@@ -509,7 +509,7 @@
 
 **Remember:** Defining risk h(t) = −S'(t)/S(t) integrates directly to S(t) = exp(−∫ h) and makes Cox covariate ratios multiply.
 
-*True by definition.* Rank \#9314. MSC 92B15 (General biostatistics). arXiv stat.ME, q-bio.QM. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#8728. MSC 92B15 (General biostatistics). arXiv stat.ME, q-bio.QM. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a lifetime with survival function S(t) = P(T &gt; t), the hazard rate is h(t) = −S'(t)/S(t), the instantaneous failure rate given survival past time t.
 
@@ -527,7 +527,7 @@
 
 **Remember:** Storing all cheapest root states per subtree lets Fitch's intersect/union rule count minimum changes in one pass.
 
-*True by definition.* Rank \#12307. MSC 92B10 (Taxonomy, cladistics, statistics in mathematical biology). arXiv q-bio.PE, q-bio.QM. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#8231. MSC 92B10 (Taxonomy, cladistics, statistics in mathematical biology). arXiv q-bio.PE, q-bio.QM. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Take a rooted binary tree with known leaf states, where a change is an edge whose two ends have different states. The Fitch set of a vertex holds every state that the vertex takes in some assignment with the fewest changes within its subtree.
 
@@ -545,7 +545,7 @@
 
 **Remember:** Placing all tips equidistant from the root forces the two largest distances in any triple to tie (ultrametric).
 
-*Rules out counterexamples.* Rank \#12956. MSC 92B10 (Taxonomy, cladistics, statistics in mathematical biology). arXiv q-bio.PE. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#10847. MSC 92B10 (Taxonomy, cladistics, statistics in mathematical biology). arXiv q-bio.PE. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A clock tree is a rooted tree with edge lengths in which every tip is at the same distance from the root. This models a strict evolutionary clock with all tips sampled at one time.
 
@@ -563,7 +563,7 @@
 
 **Remember:** Encoding each tree as its 0–1 vector of edge-cut tip splits turns symmetric split difference into a Hamming metric.
 
-*True by definition.* Rank \#13253. MSC 92B10 (Taxonomy, cladistics, statistics in mathematical biology). arXiv q-bio.PE. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#11480. MSC 92B10 (Taxonomy, cladistics, statistics in mathematical biology). arXiv q-bio.PE. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For two unrooted evolutionary trees on the same labeled tips, list each tree’s splits, the two-part partitions of the tips made by cutting one edge. The Robinson–Foulds distance is the number of splits that appear in exactly one list.
 
@@ -581,7 +581,7 @@
 
 **Remember:** Integrating field gradients into wavevector k(t) makes the MRI signal the exact Fourier transform of spin density.
 
-*True by definition.* Rank \#3852. MSC 92C55 (Biomedical imaging and signal processing), 42B10. arXiv physics.med-ph, eess.IV. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#3147. MSC 92C55 (Biomedical imaging and signal processing), 42B10. arXiv physics.med-ph, eess.IV. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** In magnetic resonance imaging, applying linear magnetic field gradients G(t) defines a spatial-frequency trajectory k(t) = (γ/2π) ∫<sub>0</sub><sup>t</sup> G(τ) dτ in reciprocal k-space.
 
@@ -599,7 +599,7 @@
 
 **Remember:** Comparing mutant colony variance against mean separates induced Poisson resistance (1) from jackpot clones (≫ 1).
 
-*Makes the theorem clean to state or prove.* Rank \#4355. MSC 92C70 (Microbiology), 92D10. arXiv q-bio.PE, math.PR. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#3296. MSC 92C70 (Microbiology), 92D10. arXiv q-bio.PE, math.PR. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The Luria–Delbrück fluctuation test measures the variance-to-mean ratio (Fano factor) of mutant colony counts across many parallel bacterial cultures grown from small wild-type inocula before applying selection.
 
@@ -617,7 +617,7 @@
 
 **Remember:** Factoring conductance into independent gate powers (m³h, n⁴) reduces voltage-clamped kinetics to linear ODEs.
 
-*Makes the theorem clean to state or prove.* Rank \#4974. MSC 92C20 (Neural biology). arXiv q-bio.NC. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#2326. MSC 92C20 (Neural biology). arXiv q-bio.NC. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Hodgkin–Huxley model expresses sodium and potassium conductances as g<sub>Na</sub> m³h and g<sub>K</sub> n⁴, where each gating variable x ∈ \[0, 1\] obeys x' = α<sub>x</sub>(V)(1 − x) − β<sub>x</sub>(V)x.
 
@@ -635,7 +635,7 @@
 
 **Remember:** Dividing dS/dt by dR/dt removes time from SIR and integrates to ln(S<sub>∞</sub>/S<sub>0</sub>) = −R<sub>0</sub>(1 − S<sub>∞</sub>/N), proving S<sub>∞</sub> &gt; 0.
 
-*True by definition.* Rank \#5044. MSC 92C60 (Medical epidemiology), 92D30. arXiv q-bio.PE, math.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#3637. MSC 92C60 (Medical epidemiology), 92D30. arXiv q-bio.PE, math.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In the closed Kermack–McKendrick SIR epidemic model (S′ = −βSI/N, I′ = βSI/N − γI, R′ = γI) with basic reproduction number R<sub>0</sub> = β/γ, the phase trajectory eliminates time by writing dS/dR = −(R<sub>0</sub>/N) S.
 
@@ -653,7 +653,7 @@
 
 **Remember:** Spacing primordia by the golden angle 2π/φ<sup>2</sup> forces opposing plant spiral counts to be consecutive Fibonacci numbers.
 
-*True by definition.* Rank \#5110. MSC 92C80 (Plant biology), 11B39. arXiv q-bio.TO, math.NT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2740. MSC 92C80 (Plant biology), 11B39. arXiv q-bio.TO, math.NT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In spiral phyllotaxis, successive leaves or florets emerge around a plant apex separated by a constant divergence angle α; the golden angle is α = 2π(1 − 1/φ) = 2π/φ<sup>2</sup> ≈ 137.5°, where φ = (1 + √5)/2.
 
@@ -671,7 +671,7 @@
 
 **Remember:** Requiring two independent allele hits turns sporadic cancer into quadratic hazard versus hereditary one-hit onset.
 
-*Makes the theorem clean to state or prove.* Rank \#5778. MSC 92C32 (Pathology, pathophysiology), 92C60. arXiv q-bio.PE, q-bio.TO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#3968. MSC 92C32 (Pathology, pathophysiology), 92C60. arXiv q-bio.PE, q-bio.TO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Knudson's two-hit model assumes a tumor suppressor requires inactivation of both alleles at constant somatic mutation rate; hereditary carriers inherit one disabled allele and need only one further hit, whereas sporadic cases require two.
 
@@ -689,7 +689,7 @@
 
 **Remember:** Forcing all n subunits to switch concertedly between T and R reduces cooperative binding to two binomial sums.
 
-*True by definition.* Rank \#6355. MSC 92C40 (Biochemistry, molecular biology), 92C45. arXiv q-bio.BM, physics.bio-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5655. MSC 92C40 (Biochemistry, molecular biology), 92C45. arXiv q-bio.BM, physics.bio-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Monod–Wyman–Changeux (MWC) model assumes an n-subunit oligomer switches as a symmetric whole between low-affinity T and high-affinity R states with equilibrium ratio L = \[T<sub>0</sub>\]/\[R<sub>0</sub>\] and dissociation ratio c = K<sub>R</sub>/K<sub>T</sub>.
 
@@ -707,7 +707,7 @@
 
 **Remember:** Defining fold depth c = LN/G for random shotgun reads makes the uncovered genome fraction exactly e<sup>−c</sup>.
 
-*True by definition.* Rank \#6422. MSC 92C75 (Biotechnology), 92D20. arXiv q-bio.GN, math.PR. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#5291. MSC 92C75 (Biotechnology), 92D20. arXiv q-bio.GN, math.PR. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In the Lander–Waterman shotgun sequencing model, N reads of length L are placed uniformly at random along a genome of length G, defining the coverage depth c = LN/G.
 
@@ -725,7 +725,7 @@
 
 **Remember:** A constant electric field integrates Nernst–Planck drift-diffusion into a closed multi-ion resting voltage.
 
-*True by definition.* Rank \#7245. MSC 92C05 (Biophysics), 92C20. arXiv physics.bio-ph, q-bio.NC. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#4938. MSC 92C05 (Biophysics), 92C20. arXiv physics.bio-ph, q-bio.NC. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The Goldman–Hodgkin–Katz (GHK) model approximates the transmembrane electric field as spatially constant inside a homogeneous lipid bilayer, assigning each monovalent ion species i an effective permeability P<sub>i</sub>.
 
@@ -743,7 +743,7 @@
 
 **Remember:** Summing voltage and scaled pH difference into Δp = Δψ − (2.3RT/F)ΔpH unifies proton free energy for ATP synthesis.
 
-*True by definition.* Rank \#7322. MSC 92C37 (Cell biology), 92C05. arXiv physics.bio-ph, q-bio.SC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#3964. MSC 92C37 (Cell biology), 92C05. arXiv physics.bio-ph, q-bio.SC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Mitchell's chemiosmotic theory defines the proton-motive force across an energy-transducing membrane as the electrochemical potential per unit charge, Δp = Δψ − (RT ln 10 / F) ΔpH.
 
@@ -761,7 +761,7 @@
 
 **Remember:** Defining flux control C<sub>i</sub><sup>J</sup> = ∂ ln J/∂ ln E<sub>i</sub> makes Euler's homogeneity theorem force ∑ C<sub>i</sub><sup>J</sup> = 1.
 
-*True by definition.* Rank \#7393. MSC 92C42 (Systems biology, networks), 92C45. arXiv q-bio.MN. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5691. MSC 92C42 (Systems biology, networks), 92C45. arXiv q-bio.MN. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In metabolic control analysis, the flux control coefficient of enzyme i with concentration E<sub>i</sub> on a steady-state pathway flux J is the dimensionless log-sensitivity C<sub>i</sub><sup>J</sup> = (E<sub>i</sub> / J)(∂J / ∂E<sub>i</sub>) = ∂ ln J / ∂ ln E<sub>i</sub>.
 
@@ -779,7 +779,7 @@
 
 **Remember:** Equating first-order adsorption and desorption on uniform sites yields hyperbolic coverage θ = c/(K<sub>d</sub> + c).
 
-*True by definition.* Rank \#8095. MSC 92C47 (Biosensors (not for medical applications)), 92E20. arXiv physics.bio-ph, physics.chem-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#5973. MSC 92C47 (Biosensors (not for medical applications)), 92E20. arXiv physics.bio-ph, physics.chem-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Langmuir model represents a biosensor surface as identical, independent binding sites of fractional occupancy θ obeying dθ/dt = k<sub>on</sub> c (1 − θ) − k<sub>off</sub> θ at bulk analyte concentration c, with affinity K<sub>d</sub> = k<sub>off</sub>/k<sub>on</sub>.
 
@@ -797,7 +797,7 @@
 
 **Remember:** Decay length λ = √(D/k) turns steady morphogen gradients into c<sub>0</sub> e<sup>−x/λ</sup>, mapping thresholds to domains.
 
-*True by definition.* Rank \#8160. MSC 92C15 (Developmental biology, pattern formation). arXiv q-bio.TO, q-bio.CB. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#6509. MSC 92C15 (Developmental biology, pattern formation). arXiv q-bio.TO, q-bio.CB. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In Wolpert's French flag model, a morphogen secreted at x = 0 diffuses with diffusivity D and degrades at rate k, establishing a decay length λ = √(D/k) and triggering distinct cell fates across concentration thresholds θ<sub>1</sub> &gt; θ<sub>2</sub>.
 
@@ -815,7 +815,7 @@
 
 **Remember:** Flipping spins by 180° at time τ reverses static frequency offsets, refocusing an echo at 2τ to measure true T<sub>2</sub>.
 
-*True by definition.* Rank \#8213. MSC 92C55 (Biomedical imaging and signal processing), 81V55. arXiv physics.med-ph, physics.chem-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4858. MSC 92C55 (Biomedical imaging and signal processing), 81V55. arXiv physics.med-ph, physics.chem-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Hahn spin echo applies a 90° excitation pulse at t = 0 followed by a 180° refocusing pulse at t = τ, reversing the accumulated precession phase φ(τ) = Δω τ of every spin in a static inhomogeneous field.
 
@@ -833,7 +833,7 @@
 
 **Remember:** Defining dilution rate D = F/V locks steady microbial growth μ(S\*) = D, making washout and exclusion immediate.
 
-*True by definition.* Rank \#8289. MSC 92C70 (Microbiology), 92D25. arXiv q-bio.PE, math.DS. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#5386. MSC 92C70 (Microbiology), 92D25. arXiv q-bio.PE, math.DS. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** In a well-mixed chemostat of volume V fed at flow rate F with nutrient concentration S<sub>in</sub>, the dilution rate D = F/V is the per-capita washout rate of both cells and medium.
 
@@ -851,7 +851,7 @@
 
 **Remember:** Rewriting every symbol in parallel generates fractal plant forms whose segment counts obey matrix powers.
 
-*Makes the theorem clean to state or prove.* Rank \#8366. MSC 92C80 (Plant biology), 68Q42. arXiv q-bio.TO, cs.FL. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#4248. MSC 92C80 (Plant biology), 68Q42. arXiv q-bio.TO, cs.FL. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A deterministic context-free Lindenmayer system (D0L-system) consists of an alphabet, an initial axiom string, and production rules applied simultaneously to every symbol in the current string at each developmental step.
 
@@ -869,7 +869,7 @@
 
 **Remember:** Combining hydrostatic and reflection-weighted oncotic drops makes capillary filtration linear in one force.
 
-*True by definition.* Rank \#9387. MSC 92C30 (Physiology (general)), 92C35, 76Z05. arXiv q-bio.TO, physics.bio-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#5807. MSC 92C30 (Physiology (general)), 92C35, 76Z05. arXiv q-bio.TO, physics.bio-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Starling equation models transcapillary water flux J<sub>v</sub> as proportional to net driving pressure (P<sub>c</sub> − P<sub>i</sub>) − σ(π<sub>c</sub> − π<sub>i</sub>), where P and π are hydrostatic and colloid oncotic pressures and σ ∈ \[0, 1\] is the Staverman reflection coefficient.
 
@@ -887,7 +887,7 @@
 
 **Remember:** Forming φ<sup>2</sup> = k L<sup>2</sup>/D<sub>eff</sub> collapses porous immobilized-enzyme efficiency to the exact factor η = (tanh φ)/φ.
 
-*True by definition.* Rank \#9456. MSC 92C75 (Biotechnology), 92E20. arXiv physics.chem-ph, q-bio.QM. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#7165. MSC 92C75 (Biotechnology), 92E20. arXiv physics.chem-ph, q-bio.QM. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a first-order reaction of rate constant k inside a porous biocatalyst slab of half-thickness L and effective diffusivity D<sub>eff</sub>, the Thiele modulus is the dimensionless ratio φ = L √(k / D<sub>eff</sub>).
 
@@ -905,7 +905,7 @@
 
 **Remember:** Trapping impermeant charge on one side forces mobile-ion product equality \[K⁺\]<sub>in</sub>\[Cl⁻\]<sub>in</sub> = \[K⁺\]<sub>out</sub>\[Cl⁻\]<sub>out</sub>.
 
-*True by definition.* Rank \#10118. MSC 92C05 (Biophysics), 92C30. arXiv physics.bio-ph, q-bio.CB. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5702. MSC 92C05 (Biophysics), 92C30. arXiv physics.bio-ph, q-bio.CB. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In Gibbs–Donnan equilibrium, a semipermeable membrane traps impermeant charged macromolecules on one side while small monovalent cations and anions equilibrate subject to bulk electroneutrality on each side.
 
@@ -923,7 +923,7 @@
 
 **Remember:** Dividing k<sub>cat</sub> by K<sub>M</sub> cancels free enzyme, fixing competing substrate rates in exact ratio (k<sub>cat</sub>/K<sub>M</sub>)<sub>i</sub>\[S<sub>i</sub>\].
 
-*True by definition.* Rank \#10193. MSC 92C45 (Kinetics in biochemical problems (pharmacokinetics, enzyme kinetics, etc.)), 92C40. arXiv q-bio.BM, physics.bio-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#8102. MSC 92C45 (Kinetics in biochemical problems (pharmacokinetics, enzyme kinetics, etc.)), 92C40. arXiv q-bio.BM, physics.bio-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a Michaelis–Menten enzyme with turnover number k<sub>cat</sub> and Michaelis constant K<sub>M</sub> = (k<sub>r</sub> + k<sub>cat</sub>)/k<sub>f</sub>, the specificity constant (catalytic efficiency) is the apparent second-order rate constant k<sub>cat</sub> / K<sub>M</sub>.
 
@@ -941,7 +941,7 @@
 
 **Remember:** Biasing Poisson tumble rates by temporal concentration change turns 1D random runs into drift along ∇c.
 
-*True by definition.* Rank \#10274. MSC 92C17 (Cell movement (chemotaxis, etc.)), 92C70. arXiv physics.bio-ph, q-bio.CB. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#9606. MSC 92C17 (Cell movement (chemotaxis, etc.)), 92C70. arXiv physics.bio-ph, q-bio.CB. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In run-and-tumble chemotaxis, a bacterium swims straight at speed v and randomly reorients at a Poisson tumbling rate λ that decreases when temporal concentration change dc/dt along its path is positive.
 
@@ -959,7 +959,7 @@
 
 **Remember:** Summing solute, pressure, matrix, and gravity terms into ψ makes passive plant water flow follow −∇ψ.
 
-*True by definition.* Rank \#10334. MSC 92C80 (Plant biology), 92C05. arXiv physics.bio-ph, q-bio.TO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#3616. MSC 92C80 (Plant biology), 92C05. arXiv physics.bio-ph, q-bio.TO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Water potential ψ is the chemical potential of water relative to pure reference water divided by its partial molar volume, decomposed additively as ψ = ψ<sub>s</sub> + ψ<sub>p</sub> + ψ<sub>m</sub> + ψ<sub>g</sub> (solute, pressure, matrix, and gravitational components).
 
@@ -977,7 +977,7 @@
 
 **Remember:** Exponentially decaying specific growth r<sub>0</sub> e<sup>−αt</sup> linearizes ln(K/N) and pins tumor inflection at K/e.
 
-*True by definition.* Rank \#11010. MSC 92C32 (Pathology, pathophysiology), 92D25. arXiv q-bio.TO, math.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4291. MSC 92C32 (Pathology, pathophysiology), 92D25. arXiv q-bio.TO, math.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Gompertz growth law models tumor size N(t) by dN/dt = r(t) N with exponentially decaying specific growth rate dr/dt = −α r, equivalently dN/dt = α N ln(K/N) for carrying capacity K.
 
@@ -995,7 +995,7 @@
 
 **Remember:** Zero surface concentration after a potential step solves 1D Fick diffusion in self-similar form, scaling i ∝ c<sub>0</sub> t<sup>−1/2</sup>.
 
-*True by definition.* Rank \#11059. MSC 92C47 (Biosensors (not for medical applications)), 92E20. arXiv physics.chem-ph, physics.app-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#8190. MSC 92C47 (Biosensors (not for medical applications)), 92E20. arXiv physics.chem-ph, physics.app-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In chronoamperometric biosensing, a diffusion-controlled planar electrode imposes a sudden potential step that drives analyte concentration to zero at the surface x = 0 while bulk concentration remains c<sub>0</sub>.
 
@@ -1013,7 +1013,7 @@
 
 **Remember:** Normalizing doses by single-agent equivalents makes non-interacting drug pairs satisfy d<sub>1</sub>/D<sub>1</sub> + d<sub>2</sub>/D<sub>2</sub> = 1.
 
-*True by definition.* Rank \#11117. MSC 92C50 (Medical applications (general)), 92C45. arXiv q-bio.QM, q-bio.TO. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#9458. MSC 92C50 (Medical applications (general)), 92C45. arXiv q-bio.QM, q-bio.TO. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Under Loewe additivity, doses (d<sub>1</sub>, d<sub>2</sub>) achieving effect e are normalized by the single-drug doses (D<sub>1</sub>, D<sub>2</sub>) achieving the same effect e alone, defining the combination index CI = d<sub>1</sub>/D<sub>1</sub> + d<sub>2</sub>/D<sub>2</sub>.
 
@@ -1031,7 +1031,7 @@
 
 **Remember:** Assigning interfacial tension γ<sub>AB</sub> to cell contacts turns embryonic cell sorting into energy minimization.
 
-*True by definition.* Rank \#11686. MSC 92C15 (Developmental biology, pattern formation), 92C37. arXiv q-bio.TO, physics.bio-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#10612. MSC 92C15 (Developmental biology, pattern formation), 92C37. arXiv q-bio.TO, physics.bio-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Steinberg's differential adhesion hypothesis assigns each cell–cell contact type a work of adhesion W<sub>ij</sub>, defining the effective tissue interfacial tension γ<sub>AB</sub> = (W<sub>AA</sub> + W<sub>BB</sub>)/2 − W<sub>AB</sub> as in immiscible liquids.
 
@@ -1049,7 +1049,7 @@
 
 **Remember:** Splitting capillary flow into a cell core and plasma annulus proves apparent blood viscosity falls in tiny vessels.
 
-*True by definition.* Rank \#11728. MSC 92C35 (Physiological flow), 76Z05. arXiv physics.bio-ph, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#7214. MSC 92C35 (Physiological flow), 76Z05. arXiv physics.bio-ph, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The two-phase core–annulus model of microvascular blood flow places a concentrated erythrocyte core of viscosity μ<sub>c</sub> inside radius r<sub>c</sub> = R − δ surrounded by a cell-free plasma sleeve of thickness δ and lower viscosity μ<sub>p</sub> &lt; μ<sub>c</sub>.
 
@@ -1067,7 +1067,7 @@
 
 **Remember:** Setting steady mass balance Sv = 0 restricts metabolic fluxes to a convex cone, turning optimal growth into an LP.
 
-*True by definition.* Rank \#12335. MSC 92C42 (Systems biology, networks), 92E20. arXiv q-bio.MN. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8535. MSC 92C42 (Systems biology, networks), 92E20. arXiv q-bio.MN. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In flux balance analysis, a metabolic network with stoichiometric matrix S and reaction flux vector v obeys the steady-state mass balance Sv = 0 subject to capacity bounds l ≤ v ≤ u.
 
@@ -1085,7 +1085,7 @@
 
 **Remember:** Forbidding crossing base pairs splits any RNA interval cleanly at paired positions, yielding O(n³) optimal folding.
 
-*Rules out counterexamples.* Rank \#12975. MSC 92C40 (Biochemistry, molecular biology), 92D20. arXiv q-bio.BM, q-bio.QM. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#9951. MSC 92C40 (Biochemistry, molecular biology), 92D20. arXiv q-bio.BM, q-bio.QM. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A pseudoknot-free RNA secondary structure is a matching of complementary bases along a sequence such that no two pairs (i, j) and (k, l) interleave as i &lt; k &lt; j &lt; l.
 
@@ -1103,7 +1103,7 @@
 
 **Remember:** Defining clearance as elimination rate over plasma concentration gives AUC = Dose/CL for any tissue layout.
 
-*True by definition.* Rank \#13421. MSC 92C45 (Kinetics in biochemical problems (pharmacokinetics, enzyme kinetics, etc.)). arXiv q-bio.TO, q-bio.QM. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#6766. MSC 92C45 (Kinetics in biochemical problems (pharmacokinetics, enzyme kinetics, etc.)). arXiv q-bio.TO, q-bio.QM. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Drug clearance CL is the elimination rate divided by plasma concentration C(t), so instantaneous removal is CL·C(t). Area under the curve is AUC = ∫<sub>0</sub><sup>∞</sup> C(t) dt.
 
@@ -1121,7 +1121,7 @@
 
 **Remember:** Dividing fitness by its mean splits trait change into fitness–trait covariance plus within-family transmission.
 
-*True by definition.* Rank \#3271. MSC 92D15 (Problems related to evolution). arXiv q-bio.PE. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#2920. MSC 92D15 (Problems related to evolution). arXiv q-bio.PE. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Assign each descendant to one ancestor, and assume at least one descendant exists. An ancestor’s relative fitness is its descendant count divided by the mean count per ancestor, so relative fitnesses average to one (our own).
 
@@ -1139,7 +1139,7 @@
 
 **Remember:** Neutral symmetry gives any mutant fixation chance 1/(2N), canceling 2N so substitution rate equals mutation rate μ.
 
-*True by definition.* Rank \#3943. MSC 92D15 (Problems related to evolution), 92D10. arXiv q-bio.PE. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#2732. MSC 92D15 (Problems related to evolution), 92D10. arXiv q-bio.PE. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A mutant allele is selectively neutral if all 2N gene copies in a diploid population have identical fitness distributions. The substitution rate K is the long-term rate at which new mutations reach fixation.
 
@@ -1157,7 +1157,7 @@
 
 **Remember:** Defining relatedness r as regression of recipient on actor genotype turns inclusive-fitness selection into rB &gt; C.
 
-*True by definition.* Rank \#6507. MSC 92D15 (Problems related to evolution). arXiv q-bio.PE. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#3694. MSC 92D15 (Problems related to evolution). arXiv q-bio.PE. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** Hamilton's genetic relatedness r is the linear regression slope Cov(G<sub>recipient</sub>, G<sub>actor</sub>) / Var(G<sub>actor</sub>) between social partners' breeding values for an altruistic trait.
 
@@ -1175,7 +1175,7 @@
 
 **Remember:** Defining F<sub>ST</sub> = (H<sub>T</sub> − H<sub>S</sub>)/H<sub>T</sub> equals Var(p)/\[p̄(1 − p̄)\], proving subdivision never increases heterozygosity.
 
-*True by definition.* Rank \#7483. MSC 92D10 (Genetics and epigenetics). arXiv q-bio.PE. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#6114. MSC 92D10 (Genetics and epigenetics). arXiv q-bio.PE. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a subdivided population with average subpopulation expected heterozygosity H<sub>S</sub> and pooled Hardy–Weinberg heterozygosity H<sub>T</sub> = 2p̄(1 − p̄), Wright's fixation index is F<sub>ST</sub> = (H<sub>T</sub> − H<sub>S</sub>)/H<sub>T</sub>.
 
@@ -1194,7 +1194,7 @@
 
 **Remember:** Storing best alignment score F(i, j) on prefixes of lengths i, j cuts exponential search to an O(mn) recurrence.
 
-*True by definition.* Rank \#7566. MSC 92D20 (Protein sequences, DNA sequences). arXiv q-bio.GN, q-bio.QM. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#4586. MSC 92D20 (Protein sequences, DNA sequences). arXiv q-bio.GN, q-bio.QM. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For sequences x\[1..m\] and y\[1..n\] with additive match/mismatch scores and gap penalty d, the Needleman–Wunsch table stores F(i, j), the optimal global alignment score of prefixes x\[1..i\] and y\[1..j\].
 
@@ -1212,7 +1212,7 @@
 
 **Remember:** Weighting age counts by the left eigenvector wA = λw makes total reproductive value grow by exactly λ every step.
 
-*True by definition.* Rank \#8437. MSC 92D25 (Population dynamics (general)). arXiv q-bio.PE, math.DS. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#6744. MSC 92D25 (Population dynamics (general)). arXiv q-bio.PE, math.DS. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** An age projection matrix A sends the vector of age counts at one step to the vector at the next step. Its reproductive values are the entries of a positive left eigenvector w for its dominant eigenvalue λ, so wA = λw (our own). The weighted total adds each age count times its reproductive value.
 
@@ -1231,7 +1231,7 @@
 
 **Remember:** Matching real drift to a Wright–Fisher size N<sub>e</sub> transfers neutral laws and gives the harmonic-mean bottleneck rule.
 
-*Makes the theorem clean to state or prove.* Rank \#10380. MSC 92D10 (Genetics and epigenetics). arXiv q-bio.PE. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#6030. MSC 92D10 (Genetics and epigenetics). arXiv q-bio.PE. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The effective population size N<sub>e</sub> of a real population is the size of an idealized Wright–Fisher population that undergoes the same one-generation rate of genetic drift (or heterozygosity loss 1/(2N<sub>e</sub>)).
 
@@ -1249,7 +1249,7 @@
 
 **Remember:** Discounting maternity ℓ(a)b(a) by λ<sup>−a</sup> makes ∑ λ<sup>−a</sup>ℓ(a)b(a) strictly monotone, fixing a unique growth rate λ.
 
-*True by definition.* Rank \#10430. MSC 92D25 (Population dynamics (general)). arXiv q-bio.PE. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#10649. MSC 92D25 (Population dynamics (general)). arXiv q-bio.PE. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For an age-structured population with survival ℓ(a) to age a and fertility b(a) at age a, the Euler–Lotka function is ψ(λ) = ∑<sub>a=1</sub><sup>ω</sup> λ<sup>−a</sup> ℓ(a) b(a).
 
@@ -1267,7 +1267,7 @@
 
 **Remember:** Setting R = βS/γ factors SIR growth as I' = γI(R − 1), locating the unique infection peak exactly when R = 1.
 
-*True by definition.* Rank \#10494. MSC 92D30 (Epidemiology). arXiv q-bio.PE. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#8503. MSC 92D30 (Epidemiology). arXiv q-bio.PE. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The closed SIR model is S′ = −βSI, I′ = βSI − γI, where S and I count susceptible and infected people and β, γ &gt; 0 are constants. Its effective reproduction number is R = βS/γ, the transmission rate per infected person divided by the recovery rate.
 
@@ -1285,7 +1285,7 @@
 
 **Remember:** Subtracting the independent product pq from joint haplotype share gives D, decaying cleanly as (1 − c)D per step.
 
-*True by definition.* Rank \#11773. MSC 92D10 (Genetics and epigenetics). arXiv q-bio.PE. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#6560. MSC 92D10 (Genetics and epigenetics). arXiv q-bio.PE. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Linkage disequilibrium D is the frequency of chromosomes carrying both chosen variants at two positions, minus the product of the two variants’ separate frequencies. It measures the excess over independent pairing.
 
@@ -1301,7 +1301,7 @@
 
 **Remember:** Log population sizes make self-term-free Lotka–Volterra flows divergence-free, preserving volume in log space.
 
-*True by definition.* Rank \#11807. MSC 92D25 (Population dynamics (general)). arXiv math.DS, q-bio.PE. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#8991. MSC 92D25 (Population dynamics (general)). arXiv math.DS, q-bio.PE. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In a Lotka–Volterra system, each species' per capita growth rate is a constant plus multiples of the species' sizes. Assume that no growth rate has a term in its own species' size. The log coordinates of the system are the logarithms of the population sizes.
 
@@ -1319,7 +1319,7 @@
 
 **Remember:** Defining R\* as the zero-growth resource level proves the lowest-R\* species starves every single-resource rival.
 
-*True by definition.* Rank \#12511. MSC 92D25 (Population dynamics (general)), 92D40. arXiv q-bio.PE. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#11294. MSC 92D25 (Population dynamics (general)), 92D40. arXiv q-bio.PE. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In a consumer–resource model where species i has increasing per-capita growth g<sub>i</sub>(R) − m<sub>i</sub> on a single limiting resource R, Tilman's R\*<sub>i</sub> is the unique resource level satisfying g<sub>i</sub>(R\*<sub>i</sub>) = m<sub>i</sub>.
 
@@ -1337,7 +1337,7 @@
 
 **Remember:** Measuring genetic distance as expected crossover count makes distances add across intervals, unlike recombination.
 
-*True by definition.* Rank \#12993. MSC 92D10 (Genetics and epigenetics). arXiv q-bio.GN, q-bio.PE. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#6570. MSC 92D10 (Genetics and epigenetics). arXiv q-bio.GN, q-bio.PE. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Genetic distance in morgans is the expected number of crossovers, exchanges of segments between paired chromosomes, between two markers on a transmitted chromosome. The recombination fraction is instead the probability that the two markers come from different parental chromosomes.
 
@@ -1353,7 +1353,7 @@
 
 **Remember:** Scoring residue pairs by log(p<sub>ab</sub>/(q<sub>a</sub> q<sub>b</sub>)) turns homologous-versus-random likelihood ratios into additive sums.
 
-*True by definition.* Rank \#13094. MSC 92D20 (Protein sequences, DNA sequences). arXiv q-bio.GN, q-bio.BM. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#7605. MSC 92D20 (Protein sequences, DNA sequences). arXiv q-bio.GN, q-bio.BM. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A log-odds substitution matrix (such as BLOSUM) assigns amino-acid pair (a, b) the score s(a, b) = c log(p<sub>ab</sub> / (q<sub>a</sub> q<sub>b</sub>)), comparing target alignment frequency p<sub>ab</sub> to independent background q<sub>a</sub> q<sub>b</sub>.
 
@@ -1371,7 +1371,7 @@
 
 **Remember:** Exponentiating Shannon entropy gives effective count exp(H), multiplying by m when pooling m disjoint copies.
 
-*True by definition.* Rank \#13267. MSC 92D40 (Ecology). arXiv q-bio.QM. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#7228. MSC 92D40 (Ecology). arXiv q-bio.QM. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For each species with positive frequency p, form −p ln p and sum over species to obtain Shannon entropy H. Define order-one Hill diversity as exp(H), the number of equally common species that would give the same entropy.
 
@@ -1389,7 +1389,7 @@
 
 **Remember:** Maximizing average intake g(t)/(τ + t) sets marginal patch gain g'(t) equal to the habitat's long-run average rate.
 
-*True by definition.* Rank \#13280. MSC 92D50 (Animal behavior), 92D40. arXiv q-bio.PE, q-bio.NC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#9579. MSC 92D50 (Animal behavior), 92D40. arXiv q-bio.PE, q-bio.NC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In Charnov's foraging model, a predator spends travel time τ between patches and harvests concave cumulative gain g(t) during residence time t in a depleting patch, giving long-run rate R(t) = g(t)/(τ + t).
 
@@ -1407,7 +1407,7 @@
 
 **Remember:** Splitting foraging into search plus handling time h turns attack rate aN into Holling's saturating aN/(1 + ahN).
 
-*True by definition.* Rank \#13377. MSC 92D40 (Ecology), 92D25. arXiv q-bio.PE. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#10699. MSC 92D40 (Ecology), 92D25. arXiv q-bio.PE. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Holling's type II functional response divides total foraging time T into search time T<sub>s</sub> and handling time h per captured prey, with captures C = a N T<sub>s</sub> proportional to prey density N.
 
@@ -1425,7 +1425,7 @@
 
 **Remember:** Quasi-equilibrating the saddle complex gives k = (κk<sub>BT</sub>/h)e<sup>−ΔG‡/RT</sup>, linearizing ln(k/T) vs 1/T into ΔH‡ and ΔS‡.
 
-*True by definition.* Rank \#8520. MSC 92E20 (Classical flows, reactions, etc. in chemistry), 80A30. arXiv physics.chem-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5326. MSC 92E20 (Classical flows, reactions, etc. in chemistry), 80A30. arXiv physics.chem-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Transition state theory defines an activated complex at the potential-energy saddle dividing reactants from products, assuming quasi-equilibrium with reactants and a universal crossing frequency k<sub>B</sub> T / h.
 
@@ -1443,7 +1443,7 @@
 
 **Remember:** Two-coloring a bipartite hydrocarbon flips eigenvector signs on one set, pairing orbital energies α ± xβ.
 
-*True by definition.* Rank \#11851. MSC 92E10 (Molecular structure (graph-theoretic methods, methods of differential topology, etc.)). arXiv physics.chem-ph, math.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9919. MSC 92E10 (Molecular structure (graph-theoretic methods, methods of differential topology, etc.)). arXiv physics.chem-ph, math.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An alternant hydrocarbon is a conjugated molecule whose carbon skeleton has no odd-membered rings, so its molecular graph is bipartite (atoms split into starred and unstarred sets with no same-set bonds).
 
@@ -1461,7 +1461,7 @@
 
 **Remember:** Cycle-graph eigenvalues give one bottom orbital plus degenerate pairs, closing aromatic shells at 4n + 2 electrons.
 
-*True by definition.* Rank \#13109. MSC 92E10 (Molecular structure (graph-theoretic methods, methods of differential topology, etc.)). arXiv physics.chem-ph, math.CO. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#6635. MSC 92E10 (Molecular structure (graph-theoretic methods, methods of differential topology, etc.)). arXiv physics.chem-ph, math.CO. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Hückel molecular orbital theory models a planar conjugated N-carbon ring by the adjacency matrix of the cycle graph C<sub>N</sub>, with orbital energies E<sub>k</sub> = α + 2β cos(2πk/N) (β &lt; 0).
 
@@ -1479,7 +1479,7 @@
 
 **Remember:** Summing tree distances equals ∑ n<sub>e</sub>(n − n<sub>e</sub>), uniquely minimized by the star and maximized by the path.
 
-*True by definition.* Rank \#13485. MSC 92E10 (Molecular structure (graph-theoretic methods, methods of differential topology, etc.)). arXiv math.CO, physics.chem-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#9284. MSC 92E10 (Molecular structure (graph-theoretic methods, methods of differential topology, etc.)). arXiv math.CO, physics.chem-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Wiener index W(G) of a connected molecular graph is the sum of shortest-path lengths over all unordered pairs of non-hydrogen atoms.
 
@@ -1497,7 +1497,7 @@
 
 **Remember:** Counting all bond matchings (including empty) obeys Z(G) = Z(G − e) + Z(G − u − v), giving Fibonacci alkane counts.
 
-*True by definition.* Rank \#13515. MSC 92E10 (Molecular structure (graph-theoretic methods, methods of differential topology, etc.)). arXiv math.CO, physics.chem-ph. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#9510. MSC 92E10 (Molecular structure (graph-theoretic methods, methods of differential topology, etc.)). arXiv math.CO, physics.chem-ph. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Hosoya index Z(G) of a molecular graph G is its total number of matchings (sets of pairwise disjoint edges), counting the empty matching as 1.
 
@@ -1515,7 +1515,7 @@
 
 **Remember:** Indexing crystal planes by coprime reciprocal coordinates (h k l) makes normals G<sub>hkl</sub> and spacing 1/\|G\| immediate.
 
-*True by definition.* Rank \#4024. MSC 92F05 (Other natural sciences (mathematical treatment)), 82D25. arXiv cond-mat.mtrl-sci, physics.chem-ph. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#2317. MSC 92F05 (Other natural sciences (mathematical treatment)), 82D25. arXiv cond-mat.mtrl-sci, physics.chem-ph. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** For a 3D Bravais crystal lattice with reciprocal basis b<sub>1</sub>, b<sub>2</sub>, b<sub>3</sub>, the Miller indices (h k l) of a family of parallel lattice planes are the coprime integers defining the shortest reciprocal vector G<sub>hkl</sub> = h b<sub>1</sub> + k b<sub>2</sub> + l b<sub>3</sub> normal to the planes.
 
@@ -1533,7 +1533,7 @@
 
 **Remember:** Normalizing daughter and parent by a stable isotope turns cogenetic minerals into a line of slope e<sup>λt</sup> − 1.
 
-*True by definition.* Rank \#5178. MSC 92F05 (Other natural sciences (mathematical treatment)), 86A99. arXiv physics.geo-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#4307. MSC 92F05 (Other natural sciences (mathematical treatment)), 86A99. arXiv physics.geo-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In radiometric isochron dating, each mineral's radiogenic daughter D and radioactive parent P are normalized by a non-radiogenic stable isotope D<sub>i</sub> of the same daughter element, plotting D/D<sub>i</sub> against P/D<sub>i</sub>.
 
@@ -1551,7 +1551,7 @@
 
 **Remember:** Balancing bed elevation against sediment flux divergence gives (1−λ<sub>p</sub>)∂η/∂t = −∇·q<sub>s</sub> and dune wave speeds.
 
-*True by definition.* Rank \#9524. MSC 92F05 (Other natural sciences (mathematical treatment)), 35L65. arXiv physics.geo-ph, math.AP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7129. MSC 92F05 (Other natural sciences (mathematical treatment)), 35L65. arXiv physics.geo-ph, math.AP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Exner equation expresses conservation of sediment volume in an alluvial bed of elevation η(x, t) and porosity λ<sub>p</sub> under volumetric bedload flux q<sub>s</sub> as (1 − λ<sub>p</sub>) ∂η/∂t = −∇·q<sub>s</sub>.
 
@@ -1569,7 +1569,7 @@
 
 **Remember:** Defining β = H/LE cancels turbulent eddy diffusivity, splitting surface radiation directly into LE = (R<sub>n</sub>−G)/(1+β).
 
-*True by definition.* Rank \#11185. MSC 92F05 (Other natural sciences (mathematical treatment)), 86A10. arXiv physics.ao-ph, physics.geo-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#6772. MSC 92F05 (Other natural sciences (mathematical treatment)), 86A10. arXiv physics.ao-ph, physics.geo-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Bowen ratio β = H / (LE) is the dimensionless ratio of upward sensible heat flux H to latent heat flux LE at a moist land or water surface, estimated from vertical temperature and humidity gradients via β = γ ΔT / Δe.
 
@@ -1587,7 +1587,7 @@
 
 **Remember:** Relating main-stream length to basin area via L = C A<sup>h</sup> proves basins elongate self-affinely whenever h &gt; 1/2.
 
-*True by definition.* Rank \#11241. MSC 92F05 (Other natural sciences (mathematical treatment)), 86A05. arXiv physics.geo-ph, nlin.AO. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#6829. MSC 92F05 (Other natural sciences (mathematical treatment)), 86A05. arXiv physics.geo-ph, nlin.AO. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Hack's law models the scaling between the longest stream length L in a drainage basin and its catchment area A by the power law L = C A<sup>h</sup>, with Hack exponent h typically near 0.56–0.60.
 
@@ -1605,7 +1605,7 @@
 
 **Remember:** Recording phase shift Z(φ) per impulse reduces weakly coupled limit-cycle oscillators to a 1D phase ODE.
 
-*True by definition.* Rank \#6746. MSC 92B25 (Biological rhythms and synchronization), 34C15. arXiv q-bio.NC, math.DS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#5135. MSC 92B25 (Biological rhythms and synchronization), 34C15. arXiv q-bio.NC, math.DS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a stable limit-cycle oscillator parametrized by phase φ ∈ \[0, T), the phase response curve (PRC) records the asymptotic phase shift Δφ caused by a brief perturbation delivered at phase φ, with infinitesimal sensitivity Z(φ) = ∇<sub>x</sub> φ on the cycle.
 
@@ -1623,7 +1623,7 @@
 
 **Remember:** Requiring every reaction to be catalyzed and food-generated gives a unique maximal RAF set in polynomial time.
 
-*Makes the theorem clean to state or prove.* Rank \#10718. MSC 92B05 (General biology and biomathematics), 92C42. arXiv q-bio.MN, q-bio.PE. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#9203. MSC 92B05 (General biology and biomathematics), 92C42. arXiv q-bio.MN, q-bio.PE. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** Given a food set F and a catalytic reaction network, a subset of reactions is reflexively autocatalytic and food-generated (an RAF set) if every reaction is catalyzed by some molecule present in the set or F, and every reactant can be built from F using reactions in the set.
 
@@ -1641,7 +1641,7 @@
 
 **Remember:** Caching subtree likelihoods conditioned on root states turns exponential ancestral sums into one linear tree pass.
 
-*True by definition.* Rank \#11410. MSC 92B10 (Taxonomy, cladistics, statistics in mathematical biology). arXiv q-bio.PE, q-bio.QM. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#12502. MSC 92B10 (Taxonomy, cladistics, statistics in mathematical biology). arXiv q-bio.PE, q-bio.QM. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a Markov substitution model on a rooted phylogenetic tree, Felsenstein's conditional likelihood L<sub>v</sub>(s) is the probability of observing the leaf data below vertex v given that v has state s.
 
@@ -1659,7 +1659,7 @@
 
 **Remember:** Inverse-variance sister contrasts and parent means cancel shared ancestry, turning tip traits into i.i.d. normals.
 
-*True by definition.* Rank \#12157. MSC 92B10 (Taxonomy, cladistics, statistics in mathematical biology), 92B15. arXiv q-bio.QM. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#10517. MSC 92B10 (Taxonomy, cladistics, statistics in mathematical biology), 92B15. arXiv q-bio.QM. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Independent contrasts are computed from the tips of a tree toward the root, where each branch adds trait variance equal to its length. For sister estimates x, y with variances a, b, the contrast is (x − y)/√(a + b). Their parent gets the weighted mean (bx + ay)/(a + b), with variance ab/(a + b) plus the variance of the branch above the parent.
 
@@ -1677,7 +1677,7 @@
 
 **Remember:** Grouping states that converge to the same limit-cycle point assigns a phase advancing at constant unit speed.
 
-*True by definition.* Rank \#12867. MSC 92B25 (Biological rhythms and synchronization), 92C20, 34C25. arXiv q-bio.NC, math.DS. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#12768. MSC 92B25 (Biological rhythms and synchronization), 92C20, 34C25. arXiv q-bio.NC, math.DS. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a hyperbolic attracting T-periodic limit cycle Γ, the isochron I(φ) of phase φ ∈ \[0, T) is the set of initial states x whose trajectories satisfy ‖x(t) − γ(φ + t)‖ → 0 as t → ∞.
 
@@ -1696,7 +1696,7 @@
 
 **Remember:** Subtracting y²w from Hebb's rule keeps weights on the unit sphere and converges to the top covariance eigenvector.
 
-*Rules out counterexamples.* Rank \#13356. MSC 92B20 (Neural networks for/in biological studies, artificial life and related topics). arXiv q-bio.NC, stat.ML. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Rules out counterexamples.* Rank \#12141. MSC 92B20 (Neural networks for/in biological studies, artificial life and related topics). arXiv q-bio.NC, stat.ML. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For linear neuron output y = w·x on zero-mean inputs x, Oja's rule updates synaptic weights by Δw = η(yx − y²w), adding a multiplicative decay term to Hebbian learning.
 
@@ -1714,7 +1714,7 @@
 
 **Remember:** Linearizing a stable reaction–diffusion system in wavenumber k isolates the exact band of Turing pattern modes.
 
-*True by definition.* Rank \#2952. MSC 92C15 (Developmental biology, pattern formation). arXiv q-bio.TO, nlin.PS. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#4576. MSC 92C15 (Developmental biology, pattern formation). arXiv q-bio.TO, nlin.PS. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A homogeneous steady state of a two-species reaction–diffusion system u<sub>t</sub> = D∇²u + f(u) exhibits Turing instability when the reaction Jacobian J is stable (tr J &lt; 0, det J &gt; 0) yet J − k²D has a positive eigenvalue for some wavenumber k &gt; 0.
 
@@ -1732,7 +1732,7 @@
 
 **Remember:** Splitting DNA linking number into local twist plus global writhe proves Lk = Tw + Wr is conserved without cuts.
 
-*True by definition.* Rank \#3030. MSC 92C40 (Biochemistry, molecular biology), 57K10. arXiv q-bio.BM, math.GT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2719. MSC 92C40 (Biochemistry, molecular biology), 57K10. arXiv q-bio.BM, math.GT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a covalently closed circular DNA double helix modeled as a closed ribbon, the linking number Lk is the Gauss integer winding of one strand around the other, twist Tw measures local helical turns, and writhe Wr measures 3D self-crossing of the duplex axis.
 
@@ -1750,7 +1750,7 @@
 
 **Remember:** Setting V = tan(θ/2) maps any SNIC excitable neuron onto S<sup>1</sup>, proving universal square-root firing onset √I/π.
 
-*True by definition.* Rank \#7816. MSC 92C20 (Neural biology), 34C23. arXiv q-bio.NC, math.DS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#8793. MSC 92C20 (Neural biology), 34C23. arXiv q-bio.NC, math.DS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Ermentrout–Kopell theta neuron transforms the quadratic integrate-and-fire normal form V′ = V<sup>2</sup> + I via V = tan(θ/2) onto the unit circle S<sup>1</sup>, where θ = π represents a spike.
 
@@ -1768,7 +1768,7 @@
 
 **Remember:** Defining persistence length P by ⟨cos θ(L)⟩ = e<sup>−L/P</sup> ties DNA bending rigidity κ = k<sub>B</sub> T P to coil size.
 
-*True by definition.* Rank \#8770. MSC 92C05 (Biophysics), 92C40. arXiv physics.bio-ph, cond-mat.soft. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#5596. MSC 92C05 (Biophysics), 92C40. arXiv physics.bio-ph, cond-mat.soft. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In the worm-like chain model of a semiflexible biopolymer, the persistence length P is the arc-length decay scale of unit tangent correlations, ⟨t(0)·t(L)⟩ = exp(−L/P), where bending energy is (κ/2) ∫ \|dt/ds\|<sup>2</sup> ds.
 
@@ -1786,7 +1786,7 @@
 
 **Remember:** Support-minimal steady fluxes in Nv = 0, v<sub>irr</sub> ≥ 0 decompose every viable metabolism into nonnegative pathways.
 
-*True by definition.* Rank \#8841. MSC 92C42 (Systems biology, networks), 52B11. arXiv q-bio.MN, math.CO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#10669. MSC 92C42 (Systems biology, networks), 52B11. arXiv q-bio.MN, math.CO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** An elementary flux mode of a metabolic network with stoichiometry matrix N is a nonzero steady-state vector v satisfying Nv = 0 and irreversibility constraints v<sub>irr</sub> ≥ 0 whose set of active reactions is inclusion-minimal.
 
@@ -1804,7 +1804,7 @@
 
 **Remember:** Switching between growth v\_+ and shrinkage v\_− at rates f<sub>c</sub>, f<sub>r</sub> yields a microtubule transition at v\_+f<sub>r</sub> = v\_−f<sub>c</sub>.
 
-*Makes the theorem clean to state or prove.* Rank \#9734. MSC 92C37 (Cell biology), 92C05. arXiv q-bio.SC, physics.bio-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#6085. MSC 92C37 (Cell biology), 92C05. arXiv q-bio.SC, physics.bio-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Dogterom–Leibler two-state model represents a microtubule tip as alternating stochastically between a growing state at speed v\_+ and a shrinking state at speed v\_−, with constant catastrophe rate f<sub>c</sub> and rescue rate f<sub>r</sub>.
 
@@ -1822,7 +1822,7 @@
 
 **Remember:** Encoding helix nucleation σ and extension s in a 2×2 transfer matrix solves polypeptide melting via two eigenvalues.
 
-*True by definition.* Rank \#9807. MSC 92C40 (Biochemistry, molecular biology), 82B23. arXiv q-bio.BM, cond-mat.stat-mech. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#10360. MSC 92C40 (Biochemistry, molecular biology), 82B23. arXiv q-bio.BM, cond-mat.stat-mech. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Zimm–Bragg model assigns each amino acid residue a binary coil/helix state, weighting helix initiation by nucleation factor σ ≪ 1 and helix extension by propagation factor s via a 2×2 transfer matrix W.
 
@@ -1840,7 +1840,7 @@
 
 **Remember:** Minimizing unpaired spikes plus q times shift over ordered pairings makes Victor–Purpura distance Lipschitz in q.
 
-*True by definition.* Rank \#13538. MSC 92C20 (Neural biology). arXiv q-bio.NC, q-bio.QM. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#12514. MSC 92C20 (Neural biology). arXiv q-bio.NC, q-bio.QM. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For two finite spike trains, pair any subsets of their spikes one-to-one in chronological order. The Victor–Purpura distance at q ≥ 0 minimizes the number of unpaired spikes plus q times total absolute timing displacement over all such pairings.
 
@@ -1858,7 +1858,7 @@
 
 **Remember:** Merging n lineages backward in pairs at rate k(k−1)/2 builds a universal gene tree before adding neutral mutations.
 
-*Makes the theorem clean to state or prove.* Rank \#2629. MSC 92D10 (Genetics and epigenetics), 92D15. arXiv q-bio.PE, math.PR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#3308. MSC 92D10 (Genetics and epigenetics), 92D15. arXiv q-bio.PE, math.PR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Kingman's n-coalescent is a continuous-time Markov chain on partitions of {1, …, n} starting at singletons, where each pair of the k current blocks merges independently at rate 1 (total rate k(k − 1)/2).
 
@@ -1876,7 +1876,7 @@
 
 **Remember:** Beating every tying mutant against that mutant makes an ESS locally asymptotically stable under replicator flow.
 
-*Rules out counterexamples.* Rank \#3534. MSC 92D15 (Problems related to evolution). arXiv q-bio.PE, math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#3608. MSC 92D15 (Problems related to evolution). arXiv q-bio.PE, math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A strategy of a symmetric game is evolutionarily stable if it earns more than each alternative in a population with a small enough positive share of that alternative. Equivalently, it does at least as well against itself as any alternative does, and in a tie it does strictly better against the alternative.
 
@@ -1895,7 +1895,7 @@
 
 **Remember:** Projecting fitness linearly onto allele counts defines additive variance, equaling fitness gain from selection.
 
-*True by definition.* Rank \#4609. MSC 92D15 (Problems related to evolution), 92D10. arXiv q-bio.PE. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#5698. MSC 92D15 (Problems related to evolution), 92D10. arXiv q-bio.PE. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The additive genetic value (breeding value) of a genotype is the least-squares linear projection of its fitness onto its allele counts; its variance across the population is the additive genetic variance V<sub>A</sub>.
 
@@ -1914,7 +1914,7 @@
 
 **Remember:** Splitting infection ODEs into new cases F and transitions V sets R<sub>0</sub> = ρ(FV⁻¹), governing disease-free stability.
 
-*True by definition.* Rank \#5427. MSC 92D30 (Epidemiology), 47N60. arXiv q-bio.PE, math.DS. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#4561. MSC 92D30 (Epidemiology), 47N60. arXiv q-bio.PE, math.DS. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Linearizing a multi-compartment epidemic model around its disease-free equilibrium as x' = (F − V)x separates new-infection rates F ≥ 0 from within-infected transitions V (an M-matrix). The next-generation matrix is K = F V⁻¹.
 
@@ -1933,7 +1933,7 @@
 
 **Remember:** Putting k-mers on edges between (k−1)-mer vertices turns NP-hard Hamiltonian assembly into linear Eulerian paths.
 
-*Makes the theorem clean to state or prove.* Rank \#12195. MSC 92D20 (Protein sequences, DNA sequences). arXiv q-bio.GN, math.CO. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#10962. MSC 92D20 (Protein sequences, DNA sequences). arXiv q-bio.GN, math.CO. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A sequencing De Bruijn graph represents each length-k read substring (k-mer) as a directed edge from its (k − 1)-prefix vertex to its (k − 1)-suffix vertex.
 
@@ -1951,7 +1951,7 @@
 
 **Remember:** Balancing error-free fidelity (1 − q)<sup>L</sup> against advantage σ caps maintainable genome length at L &lt; (ln σ)/q.
 
-*True by definition.* Rank \#12889. MSC 92D15 (Problems related to evolution), 92D20. arXiv q-bio.PE, q-bio.MN. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#9375. MSC 92D15 (Problems related to evolution), 92D20. arXiv q-bio.PE, q-bio.MN. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** In Eigen's sharp-peak quasispecies model, a length-L master sequence replicates σ &gt; 1 times faster than mutants with per-base error probability q and error-free copy fraction Q = (1 − q)<sup>L</sup>.
 
@@ -1969,7 +1969,7 @@
 
 **Remember:** Defining invasion fitness s<sub>x</sub>(y) as a rare mutant's growth in resident x directs trait evolution by ∂<sub>y</sub> s<sub>x</sub>.
 
-*True by definition.* Rank \#13161. MSC 92D15 (Problems related to evolution), 92D25. arXiv q-bio.PE, math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#11589. MSC 92D15 (Problems related to evolution), 92D25. arXiv q-bio.PE, math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In adaptive dynamics, the invasion fitness s<sub>x</sub>(y) is the initial exponential growth rate of a rare mutant with trait y introduced into the ecological attractor established by a resident with trait x.
 
@@ -1988,7 +1988,7 @@
 
 **Remember:** Classifying orbitals by conserved reflection or C<sub>2</sub> parity separates allowed pericyclic reactions in one sign check.
 
-*True by definition.* Rank \#3604. MSC 92E10 (Molecular structure (graph-theoretic methods, methods of differential topology, etc.)), 20C35. arXiv physics.chem-ph, quant-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3074. MSC 92E10 (Molecular structure (graph-theoretic methods, methods of differential topology, etc.)), 20C35. arXiv physics.chem-ph, quant-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In the Woodward–Hoffmann correlation method, every reactant and product molecular orbital along a concerted pericyclic reaction path is classified as symmetric (S) or antisymmetric (A) under a symmetry element preserved throughout the transition.
 
@@ -2006,7 +2006,7 @@
 
 **Remember:** Finding a non-totally-symmetric mode in \[Γ<sup>2</sup>\] proves every degenerate nonlinear molecule must distort.
 
-*True by definition.* Rank \#4688. MSC 92E10 (Molecular structure (graph-theoretic methods, methods of differential topology, etc.)), 81V55. arXiv physics.chem-ph, quant-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3572. MSC 92E10 (Molecular structure (graph-theoretic methods, methods of differential topology, etc.)), 81V55. arXiv physics.chem-ph, quant-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a nonlinear polyatomic molecule whose electronic ground state transforms as a degenerate irreducible representation Γ of its point group, first-order vibronic coupling is controlled by the symmetric tensor square \[Γ<sup>2</sup>\] relative to the vibrational representations.
 
@@ -2024,7 +2024,7 @@
 
 **Remember:** Putting every reaction arrow on a cycle ensures deficiency-zero mass-action networks have positive equilibria.
 
-*Rules out counterexamples.* Rank \#6813. MSC 92E20 (Classical flows, reactions, etc. in chemistry), 92C42. arXiv q-bio.MN. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#7518. MSC 92E20 (Classical flows, reactions, etc. in chemistry), 92C42. arXiv q-bio.MN. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A complex is the combination of species on one side of a reaction arrow. A reaction network is weakly reversible if every arrow between complexes lies on a directed cycle of arrows. Its deficiency is the number of complexes, minus the number of connected components of the reaction graph, minus the dimension spanned by the reaction change vectors.
 
@@ -2042,7 +2042,7 @@
 
 **Remember:** Balancing forward and reverse flux on every step holds iff forward-to-reverse rate ratios multiply to 1 on cycles.
 
-*True by definition.* Rank \#8898. MSC 92E20 (Classical flows, reactions, etc. in chemistry), 92C45, 80A30. arXiv physics.chem-ph, q-bio.MN. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2640. MSC 92E20 (Classical flows, reactions, etc. in chemistry), 92C45, 80A30. arXiv physics.chem-ph, q-bio.MN. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A reversible chemical reaction network satisfies detailed balance at a positive equilibrium c\* if every elementary pair i ⇌ j balances individually: k<sub>ij</sub> c\*i = k{ji} c\*<sub>j</sub> (for mass-action rates, forward equals reverse on every edge).
 
@@ -2060,7 +2060,7 @@
 
 **Remember:** Classifying states by point-group irreps forces forbidden spectroscopic transition integrals to vanish cleanly.
 
-*True by definition.* Rank \#12609. MSC 92E10 (Molecular structure (graph-theoretic methods, methods of differential topology, etc.)). arXiv physics.chem-ph, math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8094. MSC 92E10 (Molecular structure (graph-theoretic methods, methods of differential topology, etc.)). arXiv physics.chem-ph, math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A molecule's point group consists of all isometries (rotations, reflections, inversions) fixing its equilibrium nuclear geometry, acting linearly on its molecular orbitals and vibrational modes.
 
@@ -2078,7 +2078,7 @@
 
 **Remember:** Assigning each reaction channel hazard rate a<sub>j</sub>(x) yields exact exponential jump times with rate a<sub>0</sub> = ∑ a<sub>j</sub>(x).
 
-*True by definition.* Rank \#13215. MSC 92E20 (Classical flows, reactions, etc. in chemistry), 92C42. arXiv q-bio.MN, physics.chem-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#13400. MSC 92E20 (Classical flows, reactions, etc. in chemistry), 92C42. arXiv q-bio.MN, physics.chem-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a well-mixed system of molecular counts x, the propensity a<sub>j</sub>(x) of reaction channel j is its instantaneous hazard rate, so a<sub>j</sub>(x) dt is the probability that reaction j fires in \[t, t + dt).
 
@@ -2096,7 +2096,7 @@
 
 **Remember:** A firing shift map F(x) fixing 0 and 1 makes pulse-coupled synchrony stability the check \|F′(0)F′(1)\| &lt; 1.
 
-*Makes the theorem clean to state or prove.* Rank \#12834. MSC 92B25 (Biological rhythms and synchronization), 92C20. arXiv q-bio.NC. Level 4: research. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#13386. MSC 92B25 (Biological rhythms and synchronization), 92C20. arXiv q-bio.NC. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Two identical pulse-coupled oscillators advance uniformly in phase. When one reaches phase one, it fires, resets to zero and moves the other's phase from x to F(x) = x + g(x). The map F is increasing, fixes 0 and 1, and is differentiable on \[0, 1\], one-sided at the ends.
 
@@ -2114,7 +2114,7 @@
 
 **Remember:** Seeking fronts u(x − ct) of u<sub>t</sub> = Du<sub>xx</sub> + ru(1 − u) linearizes the leading tail to force minimal speed 2√(rD).
 
-*True by definition.* Rank \#11641. MSC 92D25 (Population dynamics (general)), 92D15. arXiv q-bio.PE, math.AP. Level 4: research. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#12614. MSC 92D25 (Population dynamics (general)), 92D15. arXiv q-bio.PE, math.AP. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A traveling-wave solution of the Fisher–KPP equation u<sub>t</sub> = D u<sub>xx</sub> + r u(1 − u) has the moving-frame form u(x, t) = U(x − ct) connecting the invaded state U(−∞) = 1 to the uninvaded state U(+∞) = 0.
 

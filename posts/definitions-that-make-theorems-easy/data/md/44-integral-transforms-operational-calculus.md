@@ -2,7 +2,7 @@
 
 **Remember:** Causal convolution (f ∗ g)(t) = ∫₀ᵗ f(τ)g(t − τ) dτ turns Laplace integrals into products L(f)L(g).
 
-*True by definition.* Rank \#678. MSC 44A35 (Convolution as an integral transform), 44A10. arXiv math.CA. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#1329. MSC 44A35 (Convolution as an integral transform), 44A10. arXiv math.CA. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For locally integrable functions f and g on \[0,∞), their causal convolution is (f ∗ g)(t) = ∫₀ᵗ f(τ)g(t − τ) dτ.
 
@@ -20,7 +20,7 @@
 
 **Remember:** Defining Γ(s) = ∫₀<sup>∞</sup> tˢ⁻¹e⁻ᵗ dt as the Mellin transform of e⁻ᵗ yields Γ(s+1) = sΓ(s) by one integration by parts.
 
-*True by definition.* Rank \#902. MSC 44A20 (Integral transforms of special functions), 33B15. arXiv math.CA. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#17. MSC 44A20 (Integral transforms of special functions), 33B15. arXiv math.CA. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For complex s with Re s &gt; 0, the gamma function is the Mellin transform of exponential decay: Γ(s) = ∫₀<sup>∞</sup> tˢ⁻¹e⁻ᵗ dt.
 
@@ -38,7 +38,7 @@
 
 **Remember:** Recognizing B(x,y) = ∫₀¹ tˣ⁻¹(1 − t)ʸ⁻¹ dt as a causal power convolution proves B = Γ(x)Γ(y)/Γ(x+y) by Laplace.
 
-*True by definition.* Rank \#4085. MSC 44A20 (Integral transforms of special functions), 44A35. arXiv math.CA. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#378. MSC 44A20 (Integral transforms of special functions), 44A35. arXiv math.CA. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For Re x &gt; 0 and Re y &gt; 0, the beta function is B(x,y) = ∫₀¹ tˣ⁻¹(1 − t)ʸ⁻¹ dt, which equals the causal convolution (tˣ⁻¹ ∗ tʸ⁻¹)(u) evaluated at u = 1.
 
@@ -56,7 +56,7 @@
 
 **Remember:** Defining a = inf{σ : ∫ exp(−σt)\|f(t)\| dt &lt; ∞} ensures F(s) is holomorphic on Re s &gt; a.
 
-*True by definition.* Rank \#4657. MSC 44A10 (Laplace transform). arXiv math.CA. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#3562. MSC 44A10 (Laplace transform). arXiv math.CA. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The abscissa of absolute convergence of a measurable function f on \[0,∞) is a = inf{σ ∈ ℝ : ∫₀<sup>∞</sup> exp(−σt)\|f(t)\| dt &lt; ∞}, which is finite whenever f has exponential order \|f(t)\| ≤ M exp(ct).
 
@@ -74,7 +74,7 @@
 
 **Remember:** Evaluating M<sub>X</sub>(t) = E\[exp(tX)\] turns independent sums into products and extracts E\[Xⁿ\] as the nth derivative at 0.
 
-*True by definition.* Rank \#6011. MSC 44A60 (Moment problems), 60E10, 97K60. arXiv math.PR, math.CA. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#434. MSC 44A60 (Moment problems), 60E10, 97K60. arXiv math.PR, math.CA. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The moment-generating function of a real random variable X is M<sub>X</sub>(t) = E\[exp(tX)\], the two-sided Laplace transform of its distribution evaluated at −t.
 
@@ -92,7 +92,7 @@
 
 **Remember:** Gating switched inputs with the unit step H(t − a) turns piecewise forcing into simple Laplace factors exp(−as).
 
-*True by definition.* Rank \#7369. MSC 44A45 (Classical operational calculus), 44A10. arXiv math.CA. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#3167. MSC 44A45 (Classical operational calculus), 44A10. arXiv math.CA. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Heaviside unit step function H(t) equals 0 for t &lt; 0 and 1 for t &gt; 0, so H(t − a)f(t − a) represents a signal f switched on at time a ≥ 0.
 
@@ -110,7 +110,7 @@
 
 **Remember:** Defining (Tf)(u) = ∫ K(t,u)f(t) dt with symmetric K(t,u) = K(u,t) makes ⟨Tf,g⟩ = ⟨f,Tg⟩ by Fubini.
 
-*True by definition.* Rank \#8748. MSC 44A05 (General integral transforms), 45B05. arXiv math.CA, math.FA. Level 1: early undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#424. MSC 44A05 (General integral transforms), 45B05. arXiv math.CA, math.FA. Level 1: early undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** An integral transform maps a function f to (Tf)(u) = ∫ K(t,u)f(t) dt using a two-variable kernel K. The kernel is symmetric when K(t,u) = K(u,t) (or Hermitian when K(t,u) = K̄(u,t)).
 
@@ -128,7 +128,7 @@
 
 **Remember:** Encoding constant-coefficient ODEs as P(D) in the commutative ring ℂ\[D\] makes P(D)(eᵃᵗu) = eᵃᵗP(D+a)u immediate.
 
-*True by definition.* Rank \#8886. MSC 44A45 (Classical operational calculus), 34A30. arXiv math.CA. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#205. MSC 44A45 (Classical operational calculus), 34A30. arXiv math.CA. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Writing D = d/dt turns any constant-coefficient linear differential operator into a polynomial P(D) = ∑ cₖDᵏ in the commutative subring of translation-invariant operators.
 
@@ -146,7 +146,7 @@
 
 **Remember:** Integrating on \[0,∞) against sin(ωt) or cos(ωt) picks out f(0) or f′(0) cleanly, solving half-line PDEs.
 
-*True by definition.* Rank \#11180. MSC 44A15 (Special integral transforms (Legendre, Hilbert, etc.)), 35C15. arXiv math.CA, math.AP. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4686. MSC 44A15 (Special integral transforms (Legendre, Hilbert, etc.)), 35C15. arXiv math.CA, math.AP. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Fourier sine and cosine transforms of f on \[0,∞) are F<sub>s</sub>(ω) = √(2/π) ∫₀<sup>∞</sup> f(t) sin(ωt) dt and F<sub>c</sub>(ω) = √(2/π) ∫₀<sup>∞</sup> f(t) cos(ωt) dt, matching odd and even extensions of f to ℝ.
 
@@ -164,7 +164,7 @@
 
 **Remember:** Substituting u = st turns sF(s) into ∫ f(u/s)e⁻ᵘ du, reading off initial and final values from s → ∞ and s → 0⁺.
 
-*True by definition.* Rank \#12396. MSC 44A10 (Laplace transform). arXiv math.CA. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#7384. MSC 44A10 (Laplace transform). arXiv math.CA. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a one-sided Laplace transform F(s) = ∫₀<sup>∞</sup> f(t)e⁻ˢᵗ dt, the rescaled product sF(s) = ∫₀<sup>∞</sup> f(u/s)e⁻ᵘ du averages f at scale 1/s against the unit exponential density e⁻ᵘ.
 
@@ -182,7 +182,7 @@
 
 **Remember:** Defining Radon data as the pushforward along x ↦ x·θ makes its 1D Fourier transform the slice f̂(rθ).
 
-*True by definition.* Rank \#1090. MSC 44A12 (Radon transform), 45Q05, 43A32. arXiv math.CA, math.AP. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#928. MSC 44A12 (Radon transform), 45Q05, 43A32. arXiv math.CA, math.AP. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a unit vector θ, the Radon transform of an integrable f on ℝⁿ in direction θ is a function on the line. It is the density of the mass f(x) dx pushed onto the line by x ↦ x·θ. For almost every s this density equals the integral of f over the hyperplane x·θ = s.
 
@@ -200,7 +200,7 @@
 
 **Remember:** Packing a causal sequence into ∑ x\[n\]wⁿ turns delays into powers of w, solving recurrences by division.
 
-*True by definition.* Rank \#2539. MSC 44A55 (Discrete operational calculus). arXiv math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#847. MSC 44A55 (Discrete operational calculus). arXiv math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a sequence x vanishing at negative indices, the formal Z-transform is the power series X(w) = ∑ x\[n\]wⁿ over n ≥ 0. Here w stands for 1/z, and no convergence is needed.
 
@@ -216,7 +216,7 @@
 
 **Remember:** Confining a measure to a compact interval lets Weierstrass polynomials pin it down from its moments.
 
-*Rules out counterexamples.* Rank \#2923. MSC 44A60 (Moment problems). arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#1008. MSC 44A60 (Moment problems). arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The moments of a measure on ℝ are its integrals of 1, t, t², and so on. The Hausdorff moment problem asks for a finite positive measure on a fixed closed bounded interval with a given sequence of moments.
 
@@ -232,7 +232,7 @@
 
 **Remember:** Defining Iᵅf as convolution with tᵅ⁻¹/Γ(α) turns the fractional semigroup law IᵅIᵝ = Iᵅ⁺ᵝ into s⁻ᵅ·s⁻ᵝ = s⁻ᵅ⁻ᵝ.
 
-*True by definition.* Rank \#4381. MSC 44A35 (Convolution as an integral transform), 26A33, 47G20. arXiv math.CA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#3785. MSC 44A35 (Convolution as an integral transform), 26A33, 47G20. arXiv math.CA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For α &gt; 0, the Riemann–Liouville fractional integral of f on \[0,∞) is (Iᵅf)(t) = (1/Γ(α)) ∫₀ᵗ (t − τ)ᵅ⁻¹f(τ) dτ, the causal convolution of f with tᵅ⁻¹/Γ(α).
 
@@ -250,7 +250,7 @@
 
 **Remember:** Integrating against the multiplicative character xˢ with Haar measure dx/x turns scaling f(ax) into a⁻ˢℳf(s).
 
-*True by definition.* Rank \#5587. MSC 44A15 (Special integral transforms (Legendre, Hilbert, etc.)). arXiv math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1285. MSC 44A15 (Special integral transforms (Legendre, Hilbert, etc.)). arXiv math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Mellin transform of f on the multiplicative group (0,∞) is (ℳf)(s) = ∫₀<sup>∞</sup> xˢ⁻¹f(x) dx = ∫₀<sup>∞</sup> f(x) xˢ (dx/x), defined on its strip of absolute convergence.
 
@@ -268,7 +268,7 @@
 
 **Remember:** Replacing f(t) dt by dα(t) in ∫₀<sup>∞</sup> e⁻ˢᵗ dα(t) puts Laplace transforms and Dirichlet series under one theory.
 
-*True by definition.* Rank \#6779. MSC 44A10 (Laplace transform), 11M41, 40C10. arXiv math.CA, math.NT. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#2221. MSC 44A10 (Laplace transform), 11M41, 40C10. arXiv math.CA, math.NT. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For a function α of bounded variation on every finite interval \[0,T\], its Laplace–Stieltjes transform is ∫₀<sup>∞</sup> exp(−st) dα(t) wherever the improper Stieltjes integral converges.
 
@@ -286,7 +286,7 @@
 
 **Remember:** Pairing ∑ x\[n\]z⁻ⁿ with its convergence annulus fixes x\[n\] uniquely and reads stability off \|z\| = 1.
 
-*Rules out counterexamples.* Rank \#7725. MSC 44A55 (Discrete operational calculus), 94A12. arXiv math.CA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#3513. MSC 44A55 (Discrete operational calculus), 94A12. arXiv math.CA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The bilateral Z-transform pairs the Laurent series X(z) = ∑<sub>n∈ℤ</sub> x\[n\]z⁻ⁿ with its region of convergence (ROC), the annulus r₁ &lt; \|z\| &lt; r₂ where ∑ \|x\[n\]\|\|z\|⁻ⁿ &lt; ∞.
 
@@ -304,7 +304,7 @@
 
 **Remember:** Fourier-transforming f(t)ḡ(t − τ) with a unit-norm window g makes V<sub>g</sub> an isometry from L²(ℝ) into L²(ℝ²).
 
-*True by definition.* Rank \#9626. MSC 44A15 (Special integral transforms (Legendre, Hilbert, etc.)), 42C15. arXiv math.FA, math.CA. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#1195. MSC 44A15 (Special integral transforms (Legendre, Hilbert, etc.)), 42C15. arXiv math.FA, math.CA. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For a nonzero window g ∈ L²(ℝ), the short-time Fourier transform (STFT) is V<sub>g</sub> f(τ,ω) = (2π)⁻¹/² ∫ f(t)ḡ(t − τ)e⁻ⁱωᵗ dt.
 
@@ -322,7 +322,7 @@
 
 **Remember:** Integrating along lines in ℝⁿ (n ≥ 3) gives an overdetermined family obeying John's PDE and slice inversion.
 
-*True by definition.* Rank \#9765. MSC 44A12 (Radon transform). arXiv math.CA, math.AP. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#5499. MSC 44A12 (Radon transform). arXiv math.CA, math.AP. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The X-ray transform (Xf)(L) = ∫\_ℝ f(x₀ + tθ) dt integrates a compactly supported function f on ℝⁿ along every straight line L = {x₀ + tθ : t ∈ ℝ}.
 
@@ -340,7 +340,7 @@
 
 **Remember:** Identifying the shift f(x + h) with exp(hD)f(x) turns finite differences Δ = eᴰ − 1 into power-series algebra.
 
-*True by definition.* Rank \#10175. MSC 44A45 (Classical operational calculus), 39A70. arXiv math.CA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8465. MSC 44A45 (Classical operational calculus), 39A70. arXiv math.CA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The shift (translation) operator T<sub>h</sub> sends f(x) to f(x + h); operationally, it is encoded by the formal exponential series exp(hD) = ∑ (hⁿ/n!)Dⁿ where D = d/dx.
 
@@ -358,7 +358,7 @@
 
 **Remember:** Convolving f with the unit-time Gaussian heat kernel acts as exp(D²/4), sending Hermite polynomials Hₙ(x/2) to xⁿ.
 
-*True by definition.* Rank \#10834. MSC 44A15 (Special integral transforms (Legendre, Hilbert, etc.)), 44A35. arXiv math.CA, math.AP. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#6392. MSC 44A15 (Special integral transforms (Legendre, Hilbert, etc.)), 44A35. arXiv math.CA, math.AP. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Weierstrass transform of f on ℝ is (Wf)(x) = (4π)⁻¹/² ∫ f(y) exp(−(x − y)²/4) dy, the convolution of f with the unit-time heat kernel.
 
@@ -376,7 +376,7 @@
 
 **Remember:** Averaging hyperplane data over all hyperplanes through x swaps point-hyperplane sums to transpose Radon.
 
-*True by definition. Confidence: medium.* Rank \#10972. MSC 44A12 (Radon transform). arXiv math.FA. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition. Confidence: medium.* Rank \#6107. MSC 44A12 (Radon transform). arXiv math.FA. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The Radon transform Rf(θ,t) integrates f over the hyperplane x·θ = t, for unit normals θ. The backprojection Bg(x) averages g(θ, x·θ) over directions θ with uniform probability, so it collects g over exactly the hyperplanes through x (our own).
 
@@ -392,7 +392,7 @@
 
 **Remember:** Substituting u = r² turns the chord projection F(y) = 2 ∫<sub>y</sub><sup>∞</sup> f(r)r(r² − y²)⁻¹/² dr into a half-order integral.
 
-*True by definition.* Rank \#11412. MSC 44A15 (Special integral transforms (Legendre, Hilbert, etc.)), 44A12. arXiv math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#6953. MSC 44A15 (Special integral transforms (Legendre, Hilbert, etc.)), 44A12. arXiv math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Abel transform of a radial function f(r) is F(y) = 2 ∫<sub>y</sub><sup>∞</sup> f(r) r (r² − y²)⁻¹/² dr, the line-integral projection of the planar radial function x ↦ f(\|x\|) at offset y ≥ 0.
 
@@ -410,7 +410,7 @@
 
 **Remember:** Using the real symmetric kernel cas(ωt) = cos(ωt) + sin(ωt) gives a real-valued transform that is its own inverse.
 
-*True by definition.* Rank \#13103. MSC 44A15 (Special integral transforms (Legendre, Hilbert, etc.)). arXiv math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7380. MSC 44A15 (Special integral transforms (Legendre, Hilbert, etc.)). arXiv math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Hartley transform of f on ℝ is (ℋf)(ω) = (1/√(2π)) ∫ f(t)(cos(ωt) + sin(ωt)) dt, using the real kernel cas(ωt) = cos(ωt) + sin(ωt).
 
@@ -428,7 +428,7 @@
 
 **Remember:** Requiring (−1)ⁿf⁽ⁿ⁾(x) ≥ 0 on (0,∞) characterizes exactly the Laplace transforms of positive Borel measures.
 
-*True by definition.* Rank \#1505. MSC 44A10 (Laplace transform), 44A60, 40E05. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#3138. MSC 44A10 (Laplace transform), 44A60, 40E05. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A smooth function f on (0,∞) is completely monotone if (−1)ⁿf⁽ⁿ⁾(x) ≥ 0 for every x &gt; 0 and every integer n ≥ 0.
 
@@ -447,7 +447,7 @@
 
 **Remember:** Reading F(c + iξ) as the Fourier transform of exp(−ct)f(t) makes vertical-line inversion pure Fourier.
 
-*True by definition.* Rank \#1846. MSC 44A10 (Laplace transform). arXiv math.CA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#572. MSC 44A10 (Laplace transform). arXiv math.CA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Laplace transform of a function f on the positive half-line is F(s) = ∫ exp(−st)f(t) dt over t ≥ 0. The damped function at a real c is exp(−ct)f(t), extended by zero to negative t.
 
@@ -463,7 +463,7 @@
 
 **Remember:** Backprojecting Radon data acts as Fourier multiplier C/\|ξ\|ⁿ⁻¹, so multiplying by \|ξ\|ⁿ⁻¹ inverts it.
 
-*Makes the theorem clean to state or prove.* Rank \#2167. MSC 44A12 (Radon transform), 45Q05. arXiv math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#1507. MSC 44A12 (Radon transform), 45Q05. arXiv math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Radon transform integrates a function over each hyperplane in ℝⁿ. Backprojection, its dual, sends hyperplane data to the function whose value at x is the average of the data over all hyperplanes through x.
 
@@ -481,7 +481,7 @@
 
 **Remember:** Packing moments into Hankel matrices H<sub>ij</sub> = m<sub>i+j</sub> turns real-line measure existence into Hₙ ⪰ 0.
 
-*True by definition.* Rank \#2319. MSC 44A60 (Moment problems), 47A57. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#4298. MSC 44A60 (Moment problems), 47A57. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** For a real sequence (mₙ)<sub>n≥0</sub>, the (n + 1) × (n + 1) Hankel matrix Hₙ has entries (Hₙ)<sub>ij</sub> = m<sub>i+j</sub>, representing the quadratic form ∑ cᵢcⱼm<sub>i+j</sub> = L(p²) on polynomials p(x) = ∑ cᵢxⁱ.
 
@@ -500,7 +500,7 @@
 
 **Remember:** Writing π⁻ˢ/²Γ(s/2)ζ(s) as the Mellin transform of (θ(t) − 1)/2 turns θ(1/t) = √t θ(t) into ξ(s) = ξ(1 − s).
 
-*True by definition.* Rank \#3242. MSC 44A20 (Integral transforms of special functions), 11M06. arXiv math.NT, math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#153. MSC 44A20 (Integral transforms of special functions), 11M06. arXiv math.NT, math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For Re s &gt; 1, the completed Riemann zeta function ξ(s) = π⁻ˢ/²Γ(s/2)ζ(s) equals the Mellin transform ∫₀<sup>∞</sup> tˢ/²⁻¹ ψ(t) dt of the theta tail ψ(t) = ∑<sub>n=1</sub><sup>∞</sup> exp(−πn²t) = (θ(t) − 1)/2.
 
@@ -518,7 +518,7 @@
 
 **Remember:** Showing inf supp(f ∗ g) = inf supp(f) + inf supp(g) rules out zero divisors and validates Mikusiński quotients.
 
-*True by definition.* Rank \#3687. MSC 44A35 (Convolution as an integral transform), 44A40, 45D05. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#6268. MSC 44A35 (Convolution as an integral transform), 44A40, 45D05. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** For locally integrable functions f and g supported on \[0,∞), the support infimum inf supp(f) is the earliest time t ≥ 0 such that f does not vanish almost everywhere on \[0, t + ε\] for any ε &gt; 0.
 
@@ -536,7 +536,7 @@
 
 **Remember:** Taking formal fractions in the causal convolution domain gives integration an inverse without transforms.
 
-*True by definition.* Rank \#3822. MSC 44A40 (Calculus of Mikusi?ski and other operational calculi). arXiv math.CA. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#7724. MSC 44A40 (Calculus of Mikusi?ski and other operational calculi). arXiv math.CA. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A convolution quotient is a formal quotient f/g of continuous functions on \[0,∞), with g not identically zero. Here the product is the convolution (f∗g)(t) = ∫₀ᵗ f(t − s)g(s) ds. As with fractions of integers, f/g = h/k when f∗k = h∗g, and products convolve numerators and denominators.
 
@@ -552,7 +552,7 @@
 
 **Remember:** Taking −Im G(x + iε)/π convolves μ with the Poisson kernel, recovering μ weakly as ε → 0⁺.
 
-*True by definition.* Rank \#4002. MSC 44A15 (Special integral transforms (Legendre, Hilbert, etc.)). arXiv math.CA. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#5739. MSC 44A15 (Special integral transforms (Legendre, Hilbert, etc.)). arXiv math.CA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The Stieltjes transform of a finite positive measure μ on ℝ is G(z) = ∫ 1/(z − t) dμ(t), for nonreal z. For ε &gt; 0, set pε(x) = −Im G(x + iε)/π.
 
@@ -570,7 +570,7 @@
 
 **Remember:** Defining the Hankel transform as the radial profile of a d-D Fourier transform makes H² = I automatic.
 
-*True by definition.* Rank \#5169. MSC 44A15 (Special integral transforms (Legendre, Hilbert, etc.)), 45H05, 43A32. arXiv math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4549. MSC 44A15 (Special integral transforms (Legendre, Hilbert, etc.)), 45H05, 43A32. arXiv math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Fix an integer d ≥ 2, and let h be a profile on (0,∞) that is square-integrable against rᵈ⁻¹ dr. The radial function x ↦ h(\|x\|) on ℝᵈ has a unitary Fourier transform that is again radial. The radial Hankel transform of h is the profile of that Fourier transform.
 
@@ -588,7 +588,7 @@
 
 **Remember:** Packing Fourier data into Hermitian Toeplitz matrices T<sub>jk</sub> = c<sub>j−k</sub> tests circle measures by Tₙ ⪰ 0.
 
-*True by definition.* Rank \#5316. MSC 44A60 (Moment problems), 42A82. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#7037. MSC 44A60 (Moment problems), 42A82. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Given complex numbers (cₖ)<sub>k≥0</sub> with c₋ₖ = c̄ₖ, the (n + 1) × (n + 1) Hermitian Toeplitz matrix Tₙ has entries (Tₙ)<sub>jk</sub> = c<sub>j−k</sub>, representing the form ∑ aⱼāₖ c<sub>j−k</sub> on trigonometric polynomials.
 
@@ -606,7 +606,7 @@
 
 **Remember:** Setting r = exp(x) turns the Mellin transform on a vertical line into a unitary Fourier transform.
 
-*True by definition.* Rank \#5909. MSC 44A15 (Special integral transforms (Legendre, Hilbert, etc.)). arXiv math.CA, math.AP. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#5062. MSC 44A15 (Special integral transforms (Legendre, Hilbert, etc.)). arXiv math.CA, math.AP. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a function f on (0,∞) and a real number c, set g(x) = exp(cx)f(exp(x)). The normalized Mellin transform of f at c + iξ is the unitary Fourier transform of g at −ξ. So it is a Fourier transform after the substitution r = exp(x).
 
@@ -624,7 +624,7 @@
 
 **Remember:** Requiring L(p²) &gt; 0 and L(xp²) &gt; 0 on polynomials pins a moment measure to the nonnegative half-line.
 
-*Rules out counterexamples.* Rank \#6511. MSC 44A60 (Moment problems). arXiv math.CA. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#8810. MSC 44A60 (Moment problems). arXiv math.CA. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** For a real sequence (mₙ) with m₀ = 1, let L be the linear map on real polynomials with L(xⁿ) = mₙ. The sequence passes the two Stieltjes tests when L(p²) &gt; 0 and L(xp²) &gt; 0 for every nonzero real polynomial p.
 
@@ -640,7 +640,7 @@
 
 **Remember:** Sending nth Hermite functions to zⁿ/√(n!) maps one orthonormal basis onto another, proving unitarity.
 
-*True by definition.* Rank \#7114. MSC 44A15 (Special integral transforms (Legendre, Hilbert, etc.)). arXiv math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#5501. MSC 44A15 (Special integral transforms (Legendre, Hilbert, etc.)). arXiv math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Bargmann transform sends the nth normalized Hermite function to the monomial zⁿ/√(n!), for n ≥ 0, and extends linearly and continuously to L²(ℝ). The Bargmann–Fock space holds the entire functions that are square integrable for exp(−\|z\|²) dA(z)/π, where dA is area.
 
@@ -658,7 +658,7 @@
 
 **Remember:** Iterated differences mₙ ↦ mₙ − mₙ₊₁ test moments against xⁿ(1−x)ᵏ, matching Bernstein positivity on \[0,1\].
 
-*Rules out counterexamples.* Rank \#7269. MSC 44A60 (Moment problems). arXiv math.CA. Level 3: graduate. Mechanism: Test Against Probes.
+*Rules out counterexamples.* Rank \#6888. MSC 44A60 (Moment problems). arXiv math.CA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A Hausdorff moment sequence is a sequence mₙ = ∫₀¹ xⁿ dμ, for n ≥ 0, with one finite positive measure μ on \[0,1\]. An iterated difference of a sequence applies the step mₙ ↦ mₙ − mₙ₊₁ a finite number of times.
 
@@ -677,7 +677,7 @@
 
 **Remember:** Pairing a two-sided Laplace formula with its convergence strip fixes a vertical line for Fourier uniqueness.
 
-*Rules out counterexamples.* Rank \#8325. MSC 44A10 (Laplace transform). arXiv math.CA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#2110. MSC 44A10 (Laplace transform). arXiv math.CA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The two-sided Laplace transform of a measurable f on ℝ is the formula F(s) = ∫ exp(−st)f(t) dt together with its region of absolute convergence. This region consists of the complex s with ∫ \|exp(−st)f(t)\| dt finite, and it says which vertical lines carry valid data (our own).
 
@@ -693,7 +693,7 @@
 
 **Remember:** Since t = x·θ on each slice, integrating tᵏ Rf(θ,t) yields a degree-k homogeneous polynomial in θ.
 
-*True by definition.* Rank \#8488. MSC 44A12 (Radon transform). arXiv math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7723. MSC 44A12 (Radon transform). arXiv math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Radon transform Rf(θ,t) integrates f over the hyperplane x · θ = t, where θ is a unit normal and t is a signed offset. So on that slice the offset t equals the dot product x · θ.
 
@@ -709,7 +709,7 @@
 
 **Remember:** Finite ∫ exp(ε\|x\|) dμ makes the Laplace transform analytic on a strip, fixing it from its moments at 0.
 
-*Rules out counterexamples.* Rank \#8625. MSC 44A60 (Moment problems), 44A10. arXiv math.CA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#6099. MSC 44A60 (Moment problems), 44A10. arXiv math.CA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A probability measure μ on ℝ has an exponential moment if ∫ exp(ε\|x\|) dμ(x) is finite for some ε &gt; 0.
 
@@ -727,7 +727,7 @@
 
 **Remember:** Gram–Schmidt orthonormalizing 1, x, x², … in L²(μ) makes multiplication by x a tridiagonal symmetric Jacobi matrix.
 
-*True by definition.* Rank \#9379. MSC 44A60 (Moment problems), 42C05, 39A27. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#10187. MSC 44A60 (Moment problems), 42C05, 39A27. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Given a positive Borel measure μ with finite moments and infinite support, Gram–Schmidt orthogonalization of 1, x, x², … yields orthonormal polynomials (pₙ), in which multiplication by x acts as an infinite symmetric tridiagonal Jacobi matrix J.
 
@@ -745,7 +745,7 @@
 
 **Remember:** Extending Re z across a convex cone Γ builds a tube domain whose Hardy space is the Laplace image of dual-cone L².
 
-*True by definition.* Rank \#10440. MSC 44A30 (Multiple integral transforms), 32A35. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#5357. MSC 44A30 (Multiple integral transforms), 32A35. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A tube domain over an open convex cone Γ ⊂ ℝⁿ is T\_Γ = {x + iy ∈ ℂⁿ : y ∈ Γ}, and the multivariate Fourier–Laplace transform F(z) = ∫<sub>Γ\*</sub> eⁱᶻ·ᵗ f(t) dt integrates over the dual cone Γ\* = {t : t·y ≥ 0 for all y ∈ Γ}.
 
@@ -763,7 +763,7 @@
 
 **Remember:** Requiring ∑ m<sub>2n</sub><sup>−1/(2n)</sup> = ∞ caps moment growth enough to force Hamburger uniqueness.
 
-*Rules out counterexamples.* Rank \#10581. MSC 44A60 (Moment problems). arXiv math.CA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#11759. MSC 44A60 (Moment problems). arXiv math.CA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A real moment sequence (mₙ) satisfies Carleman's condition when ∑<sub>n=1</sub><sup>∞</sup> m<sub>2n</sub><sup>−1/(2n)</sup> = ∞ (or ∑ mₙ<sup>−1/(2n)</sup> = ∞ for the Stieltjes half-line problem).
 
@@ -781,7 +781,7 @@
 
 **Remember:** Integrating f against sharply peaked gamma densities turns Laplace derivatives at n/t into point limits.
 
-*True by definition.* Rank \#11796. MSC 44A10 (Laplace transform). arXiv math.CA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#9709. MSC 44A10 (Laplace transform). arXiv math.CA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Fix t &gt; 0 and n ≥ 1. The gamma average Aₙ(t) of f is its integral against the probability density proportional to uⁿexp(−nu/t) on u ≥ 0.
 
@@ -799,7 +799,7 @@
 
 **Remember:** Great circles kill all odd sphere functions, leaving even spherical harmonics where Funk eigenvalues never vanish.
 
-*Rules out counterexamples.* Rank \#11888. MSC 44A12 (Radon transform). arXiv math.FA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#12628. MSC 44A12 (Radon transform). arXiv math.FA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Funk transform integrates a function on the unit sphere in ℝ³ over each great circle. A function on the sphere is even if its values agree at opposite points, and odd if they are negatives.
 
@@ -815,7 +815,7 @@
 
 **Remember:** Multiplying nth Hermite modes by exp(−iπαn/2) makes fractional Fourier transforms a unitary group.
 
-*True by definition.* Rank \#12148. MSC 44A15 (Special integral transforms (Legendre, Hilbert, etc.)). arXiv math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#9970. MSC 44A15 (Special integral transforms (Legendre, Hilbert, etc.)). arXiv math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The fractional Fourier transform of real order α acts on L²(ℝ) through the normalized Hermite basis, indexed by n ≥ 0. It multiplies the coefficient of the nth Hermite function by exp(−iπαn/2).
 
@@ -833,7 +833,7 @@
 
 **Remember:** Extending f by zero to t &lt; 0 packs f(0) into a Dirac jump so distributional derivatives multiply by s.
 
-*True by definition.* Rank \#12329. MSC 44A10 (Laplace transform), 44A45. arXiv math.CA. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#10091. MSC 44A10 (Laplace transform), 44A45. arXiv math.CA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The zero extension of a function f on \[0,∞) equals f for t ≥ 0 and zero for t &lt; 0. The distributional derivative of a function g pairs with a test function φ to give −∫gφ′.
 
@@ -849,7 +849,7 @@
 
 **Remember:** Indexing quadratic-phase integral kernels by SL(2,ℝ) matrices turns transform composition into 2×2 matrix products.
 
-*True by definition.* Rank \#12716. MSC 44A05 (General integral transforms), 44A15. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7183. MSC 44A05 (General integral transforms), 44A15. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A linear canonical transform (LCT) associated with M = (a,b; c,d) ∈ SL(2,ℝ) (with b ≠ 0) integrates f(t) against the quadratic-phase kernel (2πib)⁻¹/² exp((i/2b)(at² − 2tu + du²)).
 
@@ -867,7 +867,7 @@
 
 **Remember:** Compact support makes f̂ real analytic, so Fourier slices on any open angle wedge determine f uniquely.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#12892. MSC 44A12 (Radon transform). arXiv math.CA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples. Confidence: medium.* Rank \#12233. MSC 44A12 (Radon transform). arXiv math.CA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Limited-angle Radon data keep only the line integrals of a planar function whose unit normals lie in a fixed nonempty open arc shorter than a semicircle.
 
@@ -885,7 +885,7 @@
 
 **Remember:** Under u = log x, multiplicative convolution with measure dx/x becomes ordinary convolution on ℝ.
 
-*True by definition.* Rank \#13029. MSC 44A35 (Convolution as an integral transform). arXiv math.CA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#10705. MSC 44A35 (Convolution as an integral transform). arXiv math.CA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Mellin convolution of functions f and g on (0,∞) is h(x) = ∫₀<sup>∞</sup> f(x/y)g(y) dy/y. Every norm here uses the measure dx/x on (0,∞).
 
@@ -903,7 +903,7 @@
 
 **Remember:** Adding 1/t for \|t\| &gt; 1 accelerates Cauchy kernel decay to 1/t², making bounded inputs integrable.
 
-*Rules out counterexamples.* Rank \#13168. MSC 44A15 (Special integral transforms (Legendre, Hilbert, etc.)). arXiv math.CA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Rules out counterexamples.* Rank \#5567. MSC 44A15 (Special integral transforms (Legendre, Hilbert, etc.)). arXiv math.CA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The modified Hilbert transform of f at x is the principal value of ∫ f(t)(1/(x − t) + c(t)) dt/π over ℝ. Here c(t) = 1/t for \|t\| &gt; 1 and c(t) = 0 otherwise. The principal value omits \|t − x\| ≤ ε and lets ε decrease to zero.
 
@@ -921,7 +921,7 @@
 
 **Remember:** Sampling on a Cartesian product of countable sequences lets Fubini reduce n-D uniqueness one axis at a time.
 
-*Makes the theorem clean to state or prove.* Rank \#13456. MSC 44A30 (Multiple integral transforms). arXiv math.FA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#11291. MSC 44A30 (Multiple integral transforms). arXiv math.FA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A set of sample points is determining if the Laplace transform values there distinguish integrable functions up to equality almost everywhere. A product grid picks a countable sequence of complex numbers with positive real parts for each coordinate and takes every tuple with one entry from each sequence.
 
@@ -939,7 +939,7 @@
 
 **Remember:** Defining special functions as inverse Mellin integrals of Gamma ratios closes them under calculus and transforms.
 
-*True by definition.* Rank \#12835. MSC 44A20 (Integral transforms of special functions), 33C60. arXiv math.CA. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#12271. MSC 44A20 (Integral transforms of special functions), 33C60. arXiv math.CA. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Meijer G-function is an inverse Mellin–Barnes contour integral (1/2πi) ∫<sub>L</sub> R(s) zˢ ds where R(s) is a ratio of products of shifted gamma functions Γ(aⱼ − s) and Γ(bₖ + s).
 
@@ -957,7 +957,7 @@
 
 **Remember:** Light rays determine f̂ on the spacelike cone \|τ\| &lt; \|ξ\|, and compact support extends analytic f̂ everywhere.
 
-*Rules out counterexamples.* Rank \#13447. MSC 44A12 (Radon transform). arXiv math.AP, math.CA. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#12693. MSC 44A12 (Radon transform). arXiv math.AP, math.CA. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The light ray transform integrates a function on spacetime ℝ¹⁺ⁿ, with n ≥ 2, along every straight line that moves at unit spatial speed. A function has compact support if it vanishes outside a bounded set.
 
@@ -975,7 +975,7 @@
 
 **Remember:** Integrating against conical Legendre kernels P<sub>iτ−1/2</sub>(x) on \[1,∞) turns (d/dx)((x² − 1)d/dx) into −(τ² + 1/4).
 
-*True by definition.* Rank \#13484. MSC 44A15 (Special integral transforms (Legendre, Hilbert, etc.)), 33C55, 45F10. arXiv math.CA. Level 4: research. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#12757. MSC 44A15 (Special integral transforms (Legendre, Hilbert, etc.)), 33C55, 45F10. arXiv math.CA. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Mehler–Fock transform integrates f on \[1,∞) against the conical Legendre function P<sub>iτ−1/2</sub>(x), with inverse integrating over τ ≥ 0 against the spectral weight τ tanh(πτ) P<sub>iτ−1/2</sub>(x).
 
@@ -993,7 +993,7 @@
 
 **Remember:** Writing φᵖ⁻¹ as a positive hyperplane mixture turns Rφ ≤ Rψ straight into ‖φ‖ₚ ≤ ‖ψ‖ₚ by Hölder.
 
-*True by definition.* Rank \#13503. MSC 44A12 (Radon transform). arXiv math.FA. Level 4: research. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#12895. MSC 44A12 (Radon transform). arXiv math.FA. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Let Rh be the function that sends each hyperplane in ℝⁿ to the integral of h over it. A weight w has a positive backprojection if some nonnegative measure ν on hyperplanes gives ∫ wh dx = ∫ Rh dν for every measurable h ≥ 0. So integrals against w are positive combinations of hyperplane integrals (our own).
 
@@ -1011,7 +1011,7 @@
 
 **Remember:** Allowing any order α in ∫ (z + t)⁻ᵅ dμ lets the Beta average express products as order α + β transforms.
 
-*Makes the theorem clean to state or prove.* Rank \#13521. MSC 44A15 (Special integral transforms (Legendre, Hilbert, etc.)). arXiv math.CA. Level 4: research. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#13012. MSC 44A15 (Special integral transforms (Legendre, Hilbert, etc.)). arXiv math.CA. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For α &gt; 0 and a finite positive measure μ on \[0,∞), the generalized Stieltjes transform of order α is ∫ (z + t)⁻ᵅ dμ(t), for z &gt; 0.
 

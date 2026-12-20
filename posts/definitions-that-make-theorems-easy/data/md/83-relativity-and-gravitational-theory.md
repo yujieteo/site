@@ -2,7 +2,7 @@
 
 **Remember:** Defining Lorentz maps as linear isometries of c²t² − \|x\|² keeps light cones and c identical in every frame.
 
-*True by definition.* Rank \#1280. MSC 83A05 (Special relativity), 22E43. arXiv physics.class-ph, math-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#256. MSC 83A05 (Special relativity), 22E43. arXiv physics.class-ph, math-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Lorentz transformation is a linear map on four-dimensional spacetime that preserves the Minkowski quadratic form c²t² − x² − y² − z². Together these maps form the Lorentz group O(1,3).
 
@@ -20,7 +20,7 @@
 
 **Remember:** Defining invariant mass m²c⁴ = E² − \|p\|²c² as four-momentum length makes rest mass frame-invariant.
 
-*True by definition.* Rank \#3426. MSC 83A05 (Special relativity). arXiv physics.class-ph, math-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2120. MSC 83A05 (Special relativity). arXiv physics.class-ph, math-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The invariant mass is the nonnegative m with m²c⁴ = E² − \|p\|²c², where E and p are the total energy and momentum. Thus mc is the Minkowski length of the four-momentum (E/c, p) (our own).
 
@@ -38,7 +38,7 @@
 
 **Remember:** Measuring proper time as Minkowski arc length makes the straight inertial path longest via reversed triangle inequality.
 
-*True by definition.* Rank \#4105. MSC 83A05 (Special relativity), 53B30. arXiv gr-qc, physics.class-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#303. MSC 83A05 (Special relativity), 53B30. arXiv gr-qc, physics.class-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Proper time along a future-directed timelike path is the time a clock carried along it shows (our own): its Minkowski length divided by c. In an inertial frame it equals ∫√(1 − \|v\|²/c²) dt.
 
@@ -54,7 +54,7 @@
 
 **Remember:** Four-vector K<sup>μ</sup> = (ω/c, k) makes phase K\_μ x<sup>μ</sup> invariant, giving Doppler shift and aberration in one boost.
 
-*True by definition.* Rank \#5309. MSC 83A05 (Special relativity), 78A40. arXiv gr-qc, physics.class-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2438. MSC 83A05 (Special relativity), 78A40. arXiv gr-qc, physics.class-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The four-wavevector K<sup>μ</sup> = (ω/c, k) combines a plane wave's angular frequency ω and spatial wavevector k into a Minkowski four-vector so that the wave phase φ = K\_μ x<sup>μ</sup> = k·x − ωt is a Lorentz scalar.
 
@@ -73,7 +73,7 @@
 
 **Remember:** Defining spacelike pairs by c²Δt² − \|Δx\|² &lt; 0 immediately identifies events whose time order frames reverse.
 
-*True by definition.* Rank \#8204. MSC 83A05 (Special relativity), 01A60. arXiv physics.hist-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#838. MSC 83A05 (Special relativity), 01A60. arXiv physics.hist-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Two events are spacelike separated when their squared interval c²Δt² − \|Δx\|² is negative. Then no signal at or below light speed can travel from one to the other (our own).
 
@@ -91,7 +91,7 @@
 
 **Remember:** Setting tanh w = v/c turns Einstein's collinear velocity composition into ordinary addition w₁ + w₂.
 
-*True by definition.* Rank \#9107. MSC 83A05 (Special relativity), 51P05. arXiv physics.class-ph, math-ph. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#3934. MSC 83A05 (Special relativity), 51P05. arXiv physics.class-ph, math-ph. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For signed velocity v along an oriented line with \|v\| &lt; c, rapidity is the unique real w satisfying tanh w = v/c.
 
@@ -109,7 +109,7 @@
 
 **Remember:** Parametrizing paths by proper time fixes U·U = c², so differentiating forces four-acceleration A = dU/dτ ⊥ U.
 
-*True by definition.* Rank \#12230. MSC 83A05 (Special relativity), 70H40. arXiv physics.class-ph, gr-qc. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#3523. MSC 83A05 (Special relativity), 70H40. arXiv physics.class-ph, gr-qc. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Proper time τ along a future-directed timelike path X is defined by c²dτ² = c²dt² − \|dx\|². The four-velocity is U = dX/dτ, and the four-acceleration is A = dU/dτ.
 
@@ -125,7 +125,7 @@
 
 **Remember:** Using null axes x± = ct ± x turns boosts into rescalings x± ↦ e<sup>±w</sup> x±, giving Doppler shifts at sight.
 
-*True by definition.* Rank \#12782. MSC 83A05 (Special relativity). arXiv physics.class-ph, math-ph. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#7749. MSC 83A05 (Special relativity). arXiv physics.class-ph, math-ph. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In a (1+1)-dimensional spacetime plane, light-cone coordinates replace time t and space x with the null combinations x⁺ = ct + x and x⁻ = ct − x. The Minkowski interval becomes x⁺x⁻.
 
@@ -143,7 +143,7 @@
 
 **Remember:** Setting a distant clock to (τ₁ + τ₂)/2 on light reflection makes equal one-way light speeds a convention.
 
-*True by definition.* Rank \#13502. MSC 83A05 (Special relativity). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#6847. MSC 83A05 (Special relativity). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For two clocks at rest a fixed distance apart in an inertial frame, Einstein synchronisation gives a reflection the time midway between sending and return. If light leaves the first clock at τ₁ and comes back at τ₂, the second clock reads (τ₁ + τ₂)/2 when it reflects the light.
 
@@ -161,7 +161,7 @@
 
 **Remember:** Normalizing differential free fall η = 2\|a₁ − a₂\|/(a₁ + a₂) cancels field strength to test weak equivalence.
 
-*True by definition.* Rank \#9181. MSC 83B05 (Observational and experimental questions in relativity and gravitational theory). arXiv gr-qc, physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#3444. MSC 83B05 (Observational and experimental questions in relativity and gravitational theory). arXiv gr-qc, physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The dimensionless Eötvös parameter η(A, B) = 2\[(m<sub>g</sub>/m<sub>i</sub>)<sub>A</sub> − (m<sub>g</sub>/m<sub>i</sub>)<sub>B</sub>\]/\[(m<sub>g</sub>/m<sub>i</sub>)<sub>A</sub> + (m<sub>g</sub>/m<sub>i</sub>)<sub>B</sub>\] measures the fractional difference in gravitational-to-inertial mass ratio between two test bodies of different composition.
 
@@ -180,7 +180,7 @@
 
 **Remember:** Lorentz scalars s, t, u strip frames from 2-to-2 kinematics and satisfy s + t + u = ∑mᵢ² identically.
 
-*True by definition.* Rank \#6998. MSC 83A05 (Special relativity), 81U20. arXiv hep-ph, hep-th. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4087. MSC 83A05 (Special relativity), 81U20. arXiv hep-ph, hep-th. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a two-to-two relativistic scattering process with four-momenta p₁ + p₂ = p₃ + p₄, the Mandelstam variables are the Lorentz scalars s = (p₁ + p₂)², t = (p₁ − p₃)², and u = (p₁ − p₄)² (in c = 1 units).
 
@@ -198,7 +198,7 @@
 
 **Remember:** Polar decomposition Λ = RB exposes a Wigner rotation from non-collinear boosts, driving Thomas precession.
 
-*True by definition.* Rank \#8461. MSC 83A05 (Special relativity), 22E43. arXiv gr-qc, physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5137. MSC 83A05 (Special relativity), 22E43. arXiv gr-qc, physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Wigner rotation (or Thomas–Wigner rotation) is the residual spatial rotation R in the unique polar decomposition Λ = R B of a composition of two non-collinear pure Lorentz boosts.
 
@@ -217,7 +217,7 @@
 
 **Remember:** Setting X = x cosh(αt), T = x sinh(αt) makes constant-acceleration worldlines static with a horizon at x = 0.
 
-*True by definition.* Rank \#13310. MSC 83A05 (Special relativity), 83C47. arXiv gr-qc, physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#6865. MSC 83A05 (Special relativity), 83C47. arXiv gr-qc, physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Rindler coordinates (t, x, y, z) cover the wedge X &gt; \|T\| of flat Minkowski spacetime via X = x cosh(αt) and T = x sinh(αt) for x &gt; 0. Curves of constant x, y, z are worldlines of constant proper acceleration 1/x.
 
@@ -235,7 +235,7 @@
 
 **Remember:** Setting u = 1/r turns Schwarzschild orbits into u″ + u = M/L² + 3Mu², giving Mercury's precession in one step.
 
-*True by definition.* Rank \#5554. MSC 83B05 (Observational and experimental questions in relativity and gravitational theory), 83C10. arXiv gr-qc. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#3199. MSC 83B05 (Observational and experimental questions in relativity and gravitational theory), 83C10. arXiv gr-qc. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In Schwarzschild spacetime, introducing the Binet inverse-radius coordinate u(φ) = 1/r(φ) rewrites the radial geodesic equation as the forced anharmonic oscillator d²u/dφ² + u = GM/(c²L²) + (3GM/c²)u².
 
@@ -254,7 +254,7 @@
 
 **Remember:** Subtracting flat travel time from a grazing null geodesic yields logarithmic delay proportional to (1 + γ)GM/c³.
 
-*True by definition.* Rank \#9984. MSC 83B05 (Observational and experimental questions in relativity and gravitational theory), 83C15. arXiv gr-qc. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#5742. MSC 83B05 (Observational and experimental questions in relativity and gravitational theory), 83C15. arXiv gr-qc. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Shapiro time delay Δt is the excess round-trip coordinate travel time of a radar signal grazing a mass M at impact parameter b compared with its Euclidean straight-line travel time.
 
@@ -272,7 +272,7 @@
 
 **Remember:** Weak-field fields (E<sub>g</sub>, B<sub>g</sub>) cast slow-motion GR as Maxwell's laws, reading frame dragging straight off B<sub>g</sub>.
 
-*True by definition.* Rank \#11035. MSC 83B05 (Observational and experimental questions in relativity and gravitational theory), 83C25. arXiv gr-qc. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5487. MSC 83B05 (Observational and experimental questions in relativity and gravitational theory), 83C25. arXiv gr-qc. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Gravitoelectromagnetism (GEM) packages weak-field, slow-motion metric perturbations g₀₀ = −(1 + 2Φ/c²) and g₀ᵢ = −2A<sub>i</sub>/c² into gravitoelectric E<sub>g</sub> = −∇Φ and gravitomagnetic B<sub>g</sub> = ∇ × A<sub>g</sub> fields.
 
@@ -291,7 +291,7 @@
 
 **Remember:** Static time-translation symmetry fixes gravitational redshift z = Δλ/λ to √(g₀₀(r₂)/g₀₀(r₁)) − 1 directly.
 
-*True by definition.* Rank \#11527. MSC 83B05 (Observational and experimental questions in relativity and gravitational theory), 83C15. arXiv gr-qc, astro-ph.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2523. MSC 83B05 (Observational and experimental questions in relativity and gravitational theory), 83C15. arXiv gr-qc, astro-ph.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Gravitational redshift z = (λ<sub>o</sub> − λ<sub>e</sub>)/λ<sub>e</sub> is the fractional increase in wavelength of light emitted by one static observer and received by another higher in a static gravitational field.
 
@@ -309,7 +309,7 @@
 
 **Remember:** Spin holonomy around a static orbit gives geodetic precession 3πGM/(rc²), orthogonal to frame dragging.
 
-*True by definition.* Rank \#12321. MSC 83B05 (Observational and experimental questions in relativity and gravitational theory), 83C10. arXiv gr-qc. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#6765. MSC 83B05 (Observational and experimental questions in relativity and gravitational theory), 83C10. arXiv gr-qc. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Geodetic (de Sitter) precession is the net rotation of a freely falling gyroscope's spin vector obtained by parallel-transporting it around a closed orbit in the curved spacetime of a non-rotating central mass.
 
@@ -328,7 +328,7 @@
 
 **Remember:** Three boost parameters (α, β, δ) map Michelson–Morley, Kennedy–Thorndike, and Ives–Stilwell to orthogonal bounds.
 
-*True by definition.* Rank \#12570. MSC 83B05 (Observational and experimental questions in relativity and gravitational theory), 83A05. arXiv gr-qc, physics.class-ph. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#8238. MSC 83B05 (Observational and experimental questions in relativity and gravitational theory), 83A05. arXiv gr-qc, physics.class-ph. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The Robertson–Mansouri–Sexl test theory generalizes Lorentz transformations between a hypothetical preferred frame and a moving frame via three velocity-dependent parameters (α, β, δ) governing time dilation, longitudinal contraction, and transverse contraction.
 
@@ -347,7 +347,7 @@
 
 **Remember:** Scaling angles by the Einstein angle θ<sub>E</sub> turns point-mass lensing into β = θ − 1/θ, solving both images at once.
 
-*True by definition.* Rank \#13417. MSC 83B05 (Observational and experimental questions in relativity and gravitational theory). arXiv astro-ph.CO, gr-qc. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#7692. MSC 83B05 (Observational and experimental questions in relativity and gravitational theory). arXiv astro-ph.CO, gr-qc. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a point mass M at angular-diameter distance D<sub>L</sub> lensing a source at distance D<sub>S</sub> (with lens–source distance D<sub>LS</sub>), the Einstein angle is θ<sub>E</sub> = √(4GM D<sub>LS</sub> / (c² D<sub>L</sub> D<sub>S</sub>)), the angular radius of the ring formed by exact alignment.
 
@@ -365,7 +365,7 @@
 
 **Remember:** Packing E and B into 2-form F = dA reduces Maxwell's laws to dF = 0, d⋆F = ⋆J and makes charge conservation automatic.
 
-*True by definition.* Rank \#2541. MSC 83C50 (Electromagnetic fields in general relativity and gravitational theory), 83A05. arXiv physics.class-ph, gr-qc. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2187. MSC 83C50 (Electromagnetic fields in general relativity and gravitational theory), 83A05. arXiv physics.class-ph, gr-qc. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The electromagnetic field tensor (Faraday 2-form) F = dA is the exterior derivative of the four-potential 1-form A, assembling electric and magnetic components into a single antisymmetric rank-two tensor on spacetime.
 
@@ -383,7 +383,7 @@
 
 **Remember:** Defining free fall by zero covariant acceleration ∇<sub>u</sub> u = 0 omits mass, making all test bodies fall alike.
 
-*True by definition.* Rank \#2607. MSC 83C10 (Equations of motion in general relativity and gravitational theory), 53C22. arXiv gr-qc, math.DG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2263. MSC 83C10 (Equations of motion in general relativity and gravitational theory), 53C22. arXiv gr-qc, math.DG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A timelike geodesic is a path whose proper-time velocity has zero covariant derivative along the path. In general relativity, a test body, one with negligible self-gravity and internal structure, falls freely along a timelike geodesic. The geodesic equation involves only the metric and the body’s position and velocity, not its mass (our own).
 
@@ -399,7 +399,7 @@
 
 **Remember:** Using sphere area 4πr² as radial coordinate collapses any spherical vacuum metric to static Schwarzschild.
 
-*True by definition.* Rank \#5636. MSC 83C15 (Exact solutions to problems in general relativity and gravitational theory). arXiv gr-qc, math.DG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#3970. MSC 83C15 (Exact solutions to problems in general relativity and gravitational theory). arXiv gr-qc, math.DG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In a spherically symmetric spacetime, the areal radius r labels each symmetric two-sphere by √(A/(4π)), where A is its intrinsic surface area. This fixes the angular part of the metric to r²dΩ².
 
@@ -417,7 +417,7 @@
 
 **Remember:** Tracking separation ξ between nearby free-falling geodesics reads curvature straight off D²ξ/dτ² = R(u,ξ)u.
 
-*True by definition.* Rank \#6310. MSC 83C10 (Equations of motion in general relativity and gravitational theory), 53C22. arXiv gr-qc, math.DG. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#4646. MSC 83C10 (Equations of motion in general relativity and gravitational theory), 53C22. arXiv gr-qc, math.DG. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** Given a smooth one-parameter family of freely falling geodesics with tangent velocity u, the geodesic deviation (Jacobi) vector ξ connects neighboring trajectories at equal proper time.
 
@@ -435,7 +435,7 @@
 
 **Remember:** Writing T = (ρ + p)u ⊗ u + pg splits ∇·T = 0 directly into relativistic continuity and Euler's momentum law.
 
-*True by definition.* Rank \#10507. MSC 83C55 (Macroscopic interaction of the gravitational field with matter (hydrodynamics, etc.)). arXiv gr-qc, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3217. MSC 83C55 (Macroscopic interaction of the gravitational field with matter (hydrodynamics, etc.)). arXiv gr-qc, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A perfect fluid has zero viscosity and zero heat conduction, so in its rest frame it is fixed by energy density ρ and isotropic pressure p. Its covariant stress–energy tensor is T = (ρ + p)u ⊗ u + pg, where u is the fluid four-velocity.
 
@@ -453,7 +453,7 @@
 
 **Remember:** Writing null motion as (dr/dλ)² = E² − L²(1 − 2M/r)/r² locates the unstable photon sphere at V′(3M) = 0.
 
-*True by definition.* Rank \#13372. MSC 83C57 (Black holes). arXiv gr-qc, astro-ph.HE. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#7208. MSC 83C57 (Black holes). arXiv gr-qc, astro-ph.HE. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A light ray outside a Schwarzschild black hole of mass M has radial potential V(r) = L²(1 − 2M/r)/r². Here L is the ray’s angular momentum, r is the areal radius, with sphere area 4πr², and G = c = 1. The ray’s radius obeys (dr/dλ)² = E² − V(r), where λ is an affine parameter and E is the conserved energy (our own).
 
@@ -469,7 +469,7 @@
 
 **Remember:** Requiring real roots of r² − 2Mr + Q² = 0 immediately enforces \|Q\| ≤ M, with coinciding horizons at \|Q\| = M.
 
-*Rules out counterexamples.* Rank \#13448. MSC 83C57 (Black holes), 83C22. arXiv gr-qc, astro-ph.HE. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#6988. MSC 83C57 (Black holes), 83C22. arXiv gr-qc, astro-ph.HE. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A Reissner–Nordström black hole is a spherical, nonrotating charged mass, in Einstein–Maxwell theory with zero cosmological constant, that has an event horizon. The horizon is the boundary beyond which light cannot escape. In geometric units, with mass M &gt; 0 and charge Q, its possible radii solve r² − 2Mr + Q² = 0.
 
@@ -485,7 +485,7 @@
 
 **Remember:** Conformally flat metric g<sub>μν</sub> = φ²η<sub>μν</sub> keeps Minkowski null cones unchanged, forcing zero light bending.
 
-*True by definition.* Rank \#12596. MSC 83D05 (Relativistic gravitational theories other than Einstein's, including asymmetric field theories). arXiv gr-qc. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7557. MSC 83D05 (Relativistic gravitational theories other than Einstein's, including asymmetric field theories). arXiv gr-qc. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Nordström's second theory of gravitation encodes gravity in a single scalar field φ via a conformally flat spacetime metric g<sub>μν</sub> = φ² η<sub>μν</sub> satisfying the scalar curvature equation R = 24πG T / c⁴ and vanishing Weyl tensor C<sub>αβγδ</sub> = 0.
 
@@ -504,7 +504,7 @@
 
 **Remember:** Homogeneity and isotropy collapse ten metric functions into one scale factor a(t), reducing Einstein PDEs to ODEs.
 
-*True by definition.* Rank \#2031. MSC 83F05 (Relativistic cosmology), 83C15. arXiv gr-qc, astro-ph.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1695. MSC 83F05 (Relativistic cosmology), 83C15. arXiv gr-qc, astro-ph.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Friedmann–Lemaître–Robertson–Walker (FLRW) metric ds² = −c²dt² + a(t)²\[dr²/(1 − kr²) + r²dΩ²\] is the unique spacetime metric whose constant-time slices are homogeneous and isotropic, determined by one scale factor a(t) and spatial curvature constant k.
 
@@ -522,7 +522,7 @@
 
 **Remember:** Adding the unique conserved zero-derivative term Λg<sub>μν</sub> supplies vacuum energy p = −ρ driving de Sitter expansion.
 
-*True by definition.* Rank \#2085. MSC 83F05 (Relativistic cosmology), 83C05. arXiv gr-qc, astro-ph.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#937. MSC 83F05 (Relativistic cosmology), 83C05. arXiv gr-qc, astro-ph.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The cosmological constant Λ is the unique zero-derivative metric term Λ g<sub>μν</sub> that can be added to the Einstein tensor G<sub>μν</sub> + Λ g<sub>μν</sub> = 8πG T<sub>μν</sub> without breaking covariant stress–energy conservation.
 
@@ -541,7 +541,7 @@
 
 **Remember:** Dividing ρ by ρ<sub>c</sub> = 3H²/(8πG) rewrites Friedmann's law as Ω − 1 = kc²/(aH)², reading spatial geometry off Ω ≷ 1.
 
-*True by definition.* Rank \#10579. MSC 83F05 (Relativistic cosmology). arXiv astro-ph.CO, gr-qc. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#4768. MSC 83F05 (Relativistic cosmology). arXiv astro-ph.CO, gr-qc. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** With Hubble parameter H = a′/a, the critical density is ρ<sub>c</sub> = 3H²/(8πG), and the dimensionless density parameter is Ω = ρ/ρ<sub>c</sub>, the ratio of total energy density to critical density.
 
@@ -559,7 +559,7 @@
 
 **Remember:** Hubble radius R<sub>H</sub> = c/H marks where recession hits c; inflation solves the horizon problem by shrinking 1/(aH).
 
-*True by definition.* Rank \#10652. MSC 83F05 (Relativistic cosmology). arXiv astro-ph.CO, gr-qc. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#5821. MSC 83F05 (Relativistic cosmology). arXiv astro-ph.CO, gr-qc. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Hubble sphere (or Hubble volume) is the ball of proper radius R<sub>H</sub> = c/H(t) around an observer at which the Hubble–Lemaître recession speed v = H D equals the speed of light c.
 
@@ -578,7 +578,7 @@
 
 **Remember:** Normalizing −ä by aH² turns Friedmann's acceleration law into q = ½∑Ω<sub>i</sub>(1 + 3w<sub>i</sub>), diagnosing acceleration by sign.
 
-*True by definition.* Rank \#11090. MSC 83F05 (Relativistic cosmology). arXiv astro-ph.CO, gr-qc. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#6711. MSC 83F05 (Relativistic cosmology). arXiv astro-ph.CO, gr-qc. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The deceleration parameter of an FLRW universe with scale factor a(t) is the dimensionless ratio q = −ä a / ȧ² = −1 − Ḣ/H².
 
@@ -597,7 +597,7 @@
 
 **Remember:** Defining 1 + z = λ₀/λₑ equals a(t₀)/a(tₑ) in an FLRW universe, reading cosmic expansion straight from spectra.
 
-*True by definition.* Rank \#12629. MSC 83F05 (Relativistic cosmology). arXiv astro-ph.CO, gr-qc. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5669. MSC 83F05 (Relativistic cosmology). arXiv astro-ph.CO, gr-qc. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Cosmological redshift z is the fractional wavelength shift (λ<sub>o</sub> − λ<sub>e</sub>)/λ<sub>e</sub> of light traveling between comoving emitters and observers in an expanding FLRW universe.
 
@@ -615,7 +615,7 @@
 
 **Remember:** W\_μ = ½ε<sub>μνρσ</sub>J<sup>νρ</sup>P<sup>σ</sup> kills orbital angular momentum by antisymmetry, isolating invariant intrinsic spin.
 
-*True by definition.* Rank \#5062. MSC 83A05 (Special relativity), 81R05, 22E43. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#5563. MSC 83A05 (Special relativity), 81R05, 22E43. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Pauli–Lubanski pseudovector is W\_μ = ½ ε<sub>μνρσ</sub> J<sup>νρ</sup> P<sup>σ</sup>, built from the relativistic angular momentum tensor J<sup>νρ</sup> and four-momentum P<sup>σ</sup>.
 
@@ -634,7 +634,7 @@
 
 **Remember:** Chirp mass ℳ = (m₁m₂)<sup>3/5</sup>/(m₁+m₂)<sup>1/5</sup> collapses leading-order GW frequency evolution ḟ to one observable.
 
-*True by definition.* Rank \#6569. MSC 83B05 (Observational and experimental questions in relativity and gravitational theory), 83C35. arXiv gr-qc, astro-ph.HE. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#7474. MSC 83B05 (Observational and experimental questions in relativity and gravitational theory), 83C35. arXiv gr-qc, astro-ph.HE. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The chirp mass of a compact binary with component masses m₁ and m₂ is the symmetric mass combination ℳ = (m₁ m₂)<sup>3/5</sup> / (m₁ + m₂)<sup>1/5</sup>.
 
@@ -653,7 +653,7 @@
 
 **Remember:** Post-Keplerian parameters (ω̇, γ, Ṗ<sub>b</sub>, r, s) draw mass-plane curves; three meeting at one point test GR.
 
-*True by definition.* Rank \#7814. MSC 83B05 (Observational and experimental questions in relativity and gravitational theory), 83C35. arXiv gr-qc, astro-ph.HE. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#6138. MSC 83B05 (Observational and experimental questions in relativity and gravitational theory), 83C35. arXiv gr-qc, astro-ph.HE. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Post-Keplerian (PK) parameters are theory-independent phenomenological relativistic observables—periastron advance ω̇, time-dilation/redshift γ, orbital period decay Ṗ<sub>b</sub>, and Shapiro range/shape (r, s)—extracted from binary-pulsar arrival times.
 
@@ -672,7 +672,7 @@
 
 **Remember:** Dividing GW strain h ∝ ℳ<sup>5/3</sup>/d<sub>L</sub> by chirp-measured ℳ<sup>5/3</sup> cancels mass to give d<sub>L</sub> with no ladder.
 
-*True by definition.* Rank \#8709. MSC 83B05 (Observational and experimental questions in relativity and gravitational theory), 83F05, 83C35. arXiv gr-qc, astro-ph.CO. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#5695. MSC 83B05 (Observational and experimental questions in relativity and gravitational theory), 83F05, 83C35. arXiv gr-qc, astro-ph.CO. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A standard siren is a coalescing compact binary whose gravitational waveform encodes both its intrinsic chirp mass ℳ (via frequency evolution ḟ) and the ratio ℳ<sup>5/3</sup>/d<sub>L</sub> (via strain amplitude h and polarization inclination).
 
@@ -691,7 +691,7 @@
 
 **Remember:** Self-energy weight η<sub>N</sub> = 4β − γ − 3 turns Earth–Moon orbital polarization into a sharp SEP null test.
 
-*True by definition.* Rank \#11977. MSC 83B05 (Observational and experimental questions in relativity and gravitational theory), 83C25. arXiv gr-qc. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#10558. MSC 83B05 (Observational and experimental questions in relativity and gravitational theory), 83C25. arXiv gr-qc. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The Nordtvedt parameter η<sub>N</sub> quantifies any fractional discrepancy between the gravitational and inertial contributions of a massive body's gravitational self-energy Ω<sub>g</sub> via m<sub>g</sub>/m<sub>i</sub> = 1 + η<sub>N</sub> (Ω<sub>g</sub> / m c²).
 
@@ -710,7 +710,7 @@
 
 **Remember:** Expanding weak metrics in ten PPN parameters turns solar-system tests into linear bounds pinning down GR.
 
-*Makes the theorem clean to state or prove.* Rank \#13217. MSC 83B05 (Observational and experimental questions in relativity and gravitational theory), 83C25. arXiv gr-qc. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#9885. MSC 83B05 (Observational and experimental questions in relativity and gravitational theory), 83C25. arXiv gr-qc. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The parameterized post-Newtonian (PPN) formalism expands the weak-field, slow-motion spacetime metric of any metric theory of gravity in powers of v²/c² with ten dimensionless coefficients (notably γ for space curvature and β for nonlinearity).
 
@@ -728,7 +728,7 @@
 
 **Remember:** Setting G = Ric − ½Rg cancels the Bianchi divergence, so Einstein's equation G = 8πT forces ∇·T = 0.
 
-*True by definition.* Rank \#858. MSC 83C05 (Einstein's equations (general structure, canonical formalism, Cauchy problems)), 83C40, 53Z05. arXiv gr-qc, math.DG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#976. MSC 83C05 (Einstein's equations (general structure, canonical formalism, Cauchy problems)), 83C40, 53Z05. arXiv gr-qc, math.DG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Einstein tensor is G = Ric − ½Rg, where Ric is the Ricci curvature, R is its trace and g is the metric. Einstein’s equations set G proportional to the stress–energy tensor T, the density and flow of energy and momentum.
 
@@ -744,7 +744,7 @@
 
 **Remember:** Integrating scalar curvature R against metric volume √\|det g\| d⁴x makes gravity's action coordinate-invariant.
 
-*True by definition.* Rank \#1257. MSC 83C05 (Einstein's equations (general structure, canonical formalism, Cauchy problems)). arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1100. MSC 83C05 (Einstein's equations (general structure, canonical formalism, Cauchy problems)). arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Einstein–Hilbert action integrates the scalar curvature, the double trace of the curvature tensor, against the metric volume measure. In coordinates this measure is √\|det g\| times coordinate volume, so both pieces come from the metric alone.
 
@@ -760,7 +760,7 @@
 
 **Remember:** Requiring a Cauchy surface crossed once by every timelike path splits spacetime as ℝ × Σ with well-posed waves.
 
-*Makes the theorem clean to state or prove.* Rank \#1828. MSC 83C05 (Einstein's equations (general structure, canonical formalism, Cauchy problems)), 83C75. arXiv gr-qc, math.DG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#4007. MSC 83C05 (Einstein's equations (general structure, canonical formalism, Cauchy problems)), 83C75. arXiv gr-qc, math.DG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A spacetime is globally hyperbolic if it admits a Cauchy surface, an achronal hypersurface whose domain of dependence is the entire spacetime (equivalently, it is causal and all causal diamonds J⁺(p) ∩ J⁻(q) are compact).
 
@@ -779,7 +779,7 @@
 
 **Remember:** Splitting g into spatial γ<sub>ij</sub>, lapse N, and shift N<sup>i</sup> makes N, N<sup>i</sup> Lagrange multipliers enforcing constraints.
 
-*Makes the theorem clean to state or prove.* Rank \#1880. MSC 83C05 (Einstein's equations (general structure, canonical formalism, Cauchy problems)). arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#3259. MSC 83C05 (Einstein's equations (general structure, canonical formalism, Cauchy problems)). arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The ADM (3+1) decomposition foliates spacetime into spatial slices Σ<sub>t</sub> with induced 3-metric γ<sub>ij</sub>, encoding how slices weld together through the lapse function N (proper-time step) and shift vector N<sup>i</sup> (spatial coordinate drag).
 
@@ -797,7 +797,7 @@
 
 **Remember:** Defining a largest Cauchy development by embedding every other into it makes it unique up to isometry.
 
-*True by definition.* Rank \#2302. MSC 83C05 (Einstein's equations (general structure, canonical formalism, Cauchy problems)). arXiv gr-qc, math.DG. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#2493. MSC 83C05 (Einstein's equations (general structure, canonical formalism, Cauchy problems)). arXiv gr-qc, math.DG. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A vacuum development is a spacetime that solves Einstein’s vacuum equations and realizes given initial data on a Cauchy surface. A Cauchy surface is one crossed exactly once by every inextendible timelike path. A development is largest if every other development embeds into it, preserving the metric, the initial data and the time direction.
 
@@ -815,7 +815,7 @@
 
 **Remember:** Rescaling g by a vanishing factor in bounded coordinates maps infinity to a finite edge while fixing light cones.
 
-*Makes the theorem clean to state or prove.* Rank \#2369. MSC 83C30 (Asymptotic procedures (radiation, news functions, H -spaces, etc.) in general relativity and gravitational theory), 53C50. arXiv gr-qc, math.DG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#2511. MSC 83C30 (Asymptotic procedures (radiation, news functions, H -spaces, etc.) in general relativity and gravitational theory), 53C50. arXiv gr-qc, math.DG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A conformal diagram redraws a spacetime in coordinates of finite range and multiplies the metric by a positive function. The function is chosen so that the new metric extends smoothly to the boundary of that range, which stands for infinity. Light rays keep their directions, because the rescaling does not change which vectors are null.
 
@@ -835,7 +835,7 @@
 
 **Remember:** Coordinates solving □<sub>g</sub> x<sup>μ</sup> = 0 kill off-principal Ricci derivatives, turning Einstein's equations into wave PDEs.
 
-*Makes the theorem clean to state or prove.* Rank \#3196. MSC 83C05 (Einstein's equations (general structure, canonical formalism, Cauchy problems)), 35Q75. arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#2854. MSC 83C05 (Einstein's equations (general structure, canonical formalism, Cauchy problems)), 35Q75. arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Wave coordinates are coordinate functions that each solve the source-free scalar wave equation of the metric. Equivalently, the metric trace of the connection coefficients vanishes, and that trace carries the extra second derivatives that hide the wave operator (our own).
 
@@ -853,7 +853,7 @@
 
 **Remember:** Defining Killing fields by ∇<sub>a</sub> X<sub>b</sub> + ∇<sub>b</sub> X<sub>a</sub> = 0 makes J<sup>a</sup> = T<sup>ab</sup>X<sub>b</sub> identically divergence-free.
 
-*True by definition.* Rank \#3251. MSC 83C40 (Gravitational energy and conservation laws; groups of motions), 53C50. arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4053. MSC 83C40 (Gravitational energy and conservation laws; groups of motions), 53C50. arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Killing field X is a vector field whose flow preserves the metric. Equivalently, its dual covector has antisymmetric covariant derivative, ∇ₐXᵦ + ∇ᵦXₐ = 0.
 
@@ -869,7 +869,7 @@
 
 **Remember:** Reading mass from spatial metric decay at infinity defines a conserved invariant despite no local energy density.
 
-*Makes the theorem clean to state or prove.* Rank \#3315. MSC 83C40 (Gravitational energy and conservation laws; groups of motions), 83C05. arXiv gr-qc, math.DG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#5279. MSC 83C40 (Gravitational energy and conservation laws; groups of motions), 83C05. arXiv gr-qc, math.DG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For an asymptotically flat three-dimensional initial slice approaching Euclidean space at infinity, the ADM mass is the limiting two-sphere flux integral (16π)⁻¹ lim<sub>r→∞</sub> ∫ (∂j g{ij} − ∂i g{jj}) dS<sup>i</sup>.
 
@@ -888,7 +888,7 @@
 
 **Remember:** Exponentiating null coordinates U = −e<sup>-(t−r\*)/4M</sup>, V = e<sup>(t+r\*)/4M</sup> extends Schwarzschild smoothly past r = 2M.
 
-*True by definition.* Rank \#4515. MSC 83C57 (Black holes), 83C15. arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4158. MSC 83C57 (Black holes), 83C15. arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** With G = c = 1, set r\* = r + 2M ln(r/(2M) − 1) outside a Schwarzschild black hole of mass M. Kruskal coordinates replace the light coordinates t ∓ r\* by the exponentials U = −exp(−(t − r\*)/(4M)) and V = exp((t + r\*)/(4M)). The angles stay unchanged.
 
@@ -908,7 +908,7 @@
 
 **Remember:** Defining singularities by geodesics ending at finite parameter lets singularity theorems bypass curvature blow-up.
 
-*Makes the theorem clean to state or prove.* Rank \#4591. MSC 83C75 (Space-time singularities, cosmic censorship, etc.), 53C50. arXiv gr-qc, math.DG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#3409. MSC 83C75 (Space-time singularities, cosmic censorship, etc.), 53C50. arXiv gr-qc, math.DG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A geodesic is a path whose velocity stays parallel along it, in an affine parameter. A spacetime is geodesically incomplete if some geodesic stops at a finite parameter value and cannot be continued. The definition asks only that a path end, not that curvature blow up.
 
@@ -926,7 +926,7 @@
 
 **Remember:** Area expansion θ under Ric(k,k) ≥ 0 obeys θ′ ≤ −θ²/2, forcing focal points within affine length 2/\|θ₀\|.
 
-*Makes the theorem clean to state or prove.* Rank \#5128. MSC 83C75 (Space-time singularities, cosmic censorship, etc.). arXiv gr-qc. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#7275. MSC 83C75 (Space-time singularities, cosmic censorship, etc.). arXiv gr-qc. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The expansion θ of a family of light rays in four dimensions is the rate of change of the logarithm of their cross-sectional area density. The rate is taken along each ray in an affine parameter. Null convergence asks Ric(k,k) ≥ 0 for every null vector k.
 
@@ -944,7 +944,7 @@
 
 **Remember:** Making vacuum wave gauge purely spatial, transverse, and traceless isolates the two polarizations h₊ and h\_×.
 
-*True by definition.* Rank \#5877. MSC 83C35 (Gravitational waves), 83C25. arXiv gr-qc, astro-ph.HE. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#2372. MSC 83C35 (Gravitational waves), 83C25. arXiv gr-qc, astro-ph.HE. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In vacuum linearized gravity, the transverse-traceless (TT) gauge imposes h<sub>0μ</sub> = 0, ∂<sup>i</sup> h<sub>ij</sub> = 0, and h<sup>i</sup><sub>i</sub> = 0 on a wave solution of □h̄<sub>μν</sub> = 0.
 
@@ -962,7 +962,7 @@
 
 **Remember:** Defining the event horizon as the boundary of no escape to null infinity lets it form inside flat regions.
 
-*Makes the theorem clean to state or prove.* Rank \#5946. MSC 83C57 (Black holes), 83C75. arXiv gr-qc, math.DG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#7104. MSC 83C57 (Black holes), 83C75. arXiv gr-qc, math.DG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The event horizon of an asymptotically flat spacetime is the boundary of the black hole region. That region holds the events from which no future causal signal reaches future null infinity, where escaping light rays end. So the horizon depends on the whole future, not on the local geometry (our own).
 
@@ -978,7 +978,7 @@
 
 **Remember:** Factoring g<sub>μν</sub> = e<sup>a\_μ</sup> e<sup>b\_ν</sup> η<sub>ab</sub> via an orthonormal frame exposes local SO(1,3), enabling curved-space spinors.
 
-*Makes the theorem clean to state or prove.* Rank \#6641. MSC 83C60 (Spinor and twistor methods in general relativity and gravitational theory; Newman-Penrose formalism), 83C05. arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#7227. MSC 83C60 (Spinor and twistor methods in general relativity and gravitational theory; Newman-Penrose formalism), 83C05. arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A tetrad (vierbein or frame field) is a local basis of four orthonormal vector fields e<sub>a</sub> (a = 0,1,2,3) satisfying g(e<sub>a</sub>, e<sub>b</sub>) = η<sub>ab</sub>, reducing the metric locally to the Minkowski matrix η<sub>ab</sub>.
 
@@ -996,7 +996,7 @@
 
 **Remember:** Replacing weak perturbation h by h̄ = h − ½η tr(h) in Lorenz gauge collapses linearized gravity to □h̄ = −16πT.
 
-*True by definition.* Rank \#7246. MSC 83C25 (Approximation procedures, weak fields in general relativity and gravitational theory), 83C35. arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#6557. MSC 83C25 (Approximation procedures, weak fields in general relativity and gravitational theory), 83C35. arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a weak gravitational perturbation g = η + h around flat spacetime, the trace-reversed perturbation is h̄<sub>μν</sub> = h<sub>μν</sub> − ½η<sub>μν</sub>h, where h = η<sup>αβ</sup>h<sub>αβ</sub>.
 
@@ -1014,7 +1014,7 @@
 
 **Remember:** Embedding AdS<sub>n</sub> as −X₀² − X<sub>n</sub>² + ∑X<sub>i</sub>² = −L² in flat ℝ<sup>2,n−1</sup> gives constant negative curvature and O(2,n−1).
 
-*True by definition.* Rank \#7883. MSC 83C15 (Exact solutions to problems in general relativity and gravitational theory), 83C20. arXiv hep-th, gr-qc. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#3869. MSC 83C15 (Exact solutions to problems in general relativity and gravitational theory), 83C20. arXiv hep-th, gr-qc. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** n-dimensional Anti-de Sitter space AdS<sub>n</sub> of radius L is the hyperboloid −X₀² − X<sub>n</sub>² + X₁² + ... + X<sub>n−1</sub>² = −L² embedded in flat pseudo-Euclidean space ℝ<sup>2,n−1</sup> with its induced Lorentzian metric.
 
@@ -1032,7 +1032,7 @@
 
 **Remember:** Replacing Schwarzschild t by ingoing null time v = t + r\* keeps the metric smooth and invertible at r = 2M.
 
-*True by definition.* Rank \#7964. MSC 83C57 (Black holes). arXiv gr-qc, astro-ph.HE. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#8234. MSC 83C57 (Black holes). arXiv gr-qc, astro-ph.HE. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Outside a Schwarzschild black hole of mass M &gt; 0, use units with G = c = 1. Advanced time is v = t + r + 2M ln(r/(2M) − 1). It is constant along each ingoing radial light ray (our own), and it replaces t while the areal radius r and the angles stay.
 
@@ -1050,7 +1050,7 @@
 
 **Remember:** Mixing modes via b<sub>j</sub> = ∑(α\*<sub>jk</sub>a<sub>k</sub> − β\*<sub>jk</sub>a<sub>k</sub>†) gives particle count ∑\|β<sub>jk</sub>\|² in the a-vacuum immediately.
 
-*True by definition.* Rank \#8791. MSC 83C47 (Methods of quantum field theory in general relativity and gravitational theory), 83C57. arXiv gr-qc, hep-th. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#4687. MSC 83C47 (Methods of quantum field theory in general relativity and gravitational theory), 83C57. arXiv gr-qc, hep-th. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A Bogoliubov transformation is a canonical linear isomorphism relating two bases of creation and annihilation operators via b<sub>j</sub> = ∑<sub>k</sub> (α\*<sub>jk</sub> a<sub>k</sub> − β\*<sub>jk</sub> a<sub>k</sub>†) with \|α\|² − \|β\|² = 1.
 
@@ -1068,7 +1068,7 @@
 
 **Remember:** Adding 2∫ K √\|h\| on ∂M cancels normal δg derivatives in Einstein–Hilbert, making boundary variation well-posed.
 
-*Makes the theorem clean to state or prove.* Rank \#9583. MSC 83C05 (Einstein's equations (general structure, canonical formalism, Cauchy problems)), 83C45. arXiv gr-qc, hep-th. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#10301. MSC 83C05 (Einstein's equations (general structure, canonical formalism, Cauchy problems)), 83C45. arXiv gr-qc, hep-th. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** On a spacetime manifold M with boundary ∂M, induced metric h, and trace of extrinsic curvature K, the Gibbons–Hawking–York term adds 2∫<sub>∂M</sub> εK √\|h\| d³y to the Einstein–Hilbert action.
 
@@ -1087,7 +1087,7 @@
 
 **Remember:** Defining surface gravity κ on a Killing horizon by ∇<sub>K</sub> K = κK tests affine flow and extremality via κ = 0.
 
-*True by definition.* Rank \#9645. MSC 83C57 (Black holes). arXiv gr-qc. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2175. MSC 83C57 (Black holes). arXiv gr-qc. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Killing horizon is a null surface to which a Killing field K, a vector field whose flow preserves the metric, is normal. Its surface gravity κ is the factor in ∇ₖK = κK, wherever K ≠ 0. It measures how far the flow parameter of K is from an affine one, which has zero covariant acceleration.
 
@@ -1105,7 +1105,7 @@
 
 **Remember:** Aligning Kerr coordinates with ∂<sub>t</sub> and ∂\_φ leaves one dt dφ cross-term and separates geodesic Hamilton–Jacobi.
 
-*True by definition.* Rank \#10211. MSC 83C15 (Exact solutions to problems in general relativity and gravitational theory), 83C57. arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#9113. MSC 83C15 (Exact solutions to problems in general relativity and gravitational theory), 83C57. arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Boyer–Lindquist coordinates (t, r, θ, φ) generalize Schwarzschild coordinates to the rotating Kerr metric so that ∂<sub>t</sub> and ∂\_φ are Killing fields and g<sub>tφ</sub> is the sole off-diagonal metric component.
 
@@ -1123,7 +1123,7 @@
 
 **Remember:** Writing g = η + Hk ⊗ k with null k makes the update nilpotent, so the exact inverse is η⁻¹ − Hv ⊗ v.
 
-*True by definition.* Rank \#11280. MSC 83C20 (Classes of solutions; algebraically special solutions, metrics with symmetries for problems in general relativity and gravitational theory), 83C57. arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#9588. MSC 83C20 (Classes of solutions; algebraically special solutions, metrics with symmetries for problems in general relativity and gravitational theory), 83C57. arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Kerr–Schild metric is the flat metric η plus H k ⊗ k, for a scalar function H and a null covector k. Null means that k has zero squared length under the inverse of η.
 
@@ -1141,7 +1141,7 @@
 
 **Remember:** Symmetric K obeying (∇<sub>u</sub> K)(u,u) = 0 keeps K(u,u) constant along geodesics, giving Kerr's Carter constant.
 
-*True by definition.* Rank \#11320. MSC 83C57 (Black holes), 83C40. arXiv gr-qc, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8222. MSC 83C57 (Black holes), 83C40. arXiv gr-qc, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A rank-two Killing tensor is a symmetric tensor field K whose covariant derivative vanishes after symmetrizing over all three inputs. Equivalently, (∇ᵤK)(u,u) = 0 for every vector u (our own).
 
@@ -1162,7 +1162,7 @@
 
 **Remember:** Locating the outermost slice surface with zero outgoing expansion θ⁺ = 0 detects black holes without the future.
 
-*Makes the theorem clean to state or prove.* Rank \#11382. MSC 83C57 (Black holes), 83C05. arXiv gr-qc, math.DG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#10854. MSC 83C57 (Black holes), 83C05. arXiv gr-qc, math.DG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** On a spacelike hypersurface, an apparent horizon is the outermost marginally outer trapped surface—a closed 2-surface whose outgoing orthogonal light rays have zero expansion (θ⁺ = 0).
 
@@ -1180,7 +1180,7 @@
 
 **Remember:** Requiring a timelike Killing field orthogonal to spatial slices kills dt dx cross-terms, excluding Kerr.
 
-*Rules out counterexamples.* Rank \#12023. MSC 83C20 (Classes of solutions; algebraically special solutions, metrics with symmetries for problems in general relativity and gravitational theory). arXiv gr-qc. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#12219. MSC 83C20 (Classes of solutions; algebraically special solutions, metrics with symmetries for problems in general relativity and gravitational theory). arXiv gr-qc. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A spacetime region is stationary if a timelike field, one inside the light cone, has a flow that preserves the metric. It is static if such a field is also perpendicular to a family of hypersurfaces filling the region.
 
@@ -1198,7 +1198,7 @@
 
 **Remember:** Integrating ⋆dα for Killing dual α gives a vacuum-closed 2-form, so Stokes makes the flux surface-independent.
 
-*Makes the theorem clean to state or prove.* Rank \#12063. MSC 83C40 (Gravitational energy and conservation laws; groups of motions). arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#11477. MSC 83C40 (Gravitational energy and conservation laws; groups of motions). arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In an oriented four-dimensional stationary spacetime, let α be the one-form dual to the Killing field, the timelike vector field whose flow preserves the metric. The Komar flux through an oriented closed surface S is the integral over S of ⋆dα, up to normalization, with ⋆ the Hodge dual.
 
@@ -1216,7 +1216,7 @@
 
 **Remember:** Where the stationary Killing field ξ turns spacelike outside a Kerr horizon, Killing energy E = −p·ξ can be negative.
 
-*True by definition.* Rank \#12097. MSC 83C57 (Black holes). arXiv gr-qc, astro-ph.HE. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7756. MSC 83C57 (Black holes). arXiv gr-qc, astro-ph.HE. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The ergosphere of a rotating black hole is the region outside the event horizon where the stationary Killing vector field ξ = ∂<sub>t</sub> (timelike at infinity) becomes spacelike (g(ξ,ξ) &gt; 0).
 
@@ -1234,7 +1234,7 @@
 
 **Remember:** Setting M<sub>irr</sub> = √(A/16π) turns Hawking's area theorem into a lower bound on final mass after energy extraction.
 
-*True by definition.* Rank \#12130. MSC 83C57 (Black holes). arXiv gr-qc, astro-ph.HE. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#7394. MSC 83C57 (Black holes). arXiv gr-qc, astro-ph.HE. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The irreducible mass Mᵢᵣᵣ of a Kerr black hole is its horizon area A written as a mass. In units G = c = 1, it is √(A/(16π)).
 
@@ -1253,7 +1253,7 @@
 
 **Remember:** Bounding a slice's domain of dependence defines the Cauchy horizon, pinpointing where predictability stops.
 
-*Makes the theorem clean to state or prove.* Rank \#12165. MSC 83C75 (Space-time singularities, cosmic censorship, etc.), 83C57. arXiv gr-qc, math.DG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#9122. MSC 83C75 (Space-time singularities, cosmic censorship, etc.), 83C57. arXiv gr-qc, math.DG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For an achronal hypersurface Σ, the domain of dependence D(Σ) is the set of events all of whose inextendible causal curves intersect Σ; its boundary H(Σ) = ∂D(Σ) is the Cauchy horizon.
 
@@ -1271,7 +1271,7 @@
 
 **Remember:** In 4D, Maxwell's T<sub>μν</sub> = F<sub>μα</sub>F\_ν<sup>α</sup> − ¼g<sub>μν</sub>F² is trace-free, so tracing Einstein's equation forces R = 0.
 
-*True by definition.* Rank \#12713. MSC 83C22 (Einstein-Maxwell equations), 83C50. arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9812. MSC 83C22 (Einstein-Maxwell equations), 83C50. arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In four-dimensional spacetime, the electromagnetic stress–energy tensor is T<sub>μν</sub> = F<sub>μα</sub>F\_ν<sup>α</sup> − ¼g<sub>μν</sub>F<sub>αβ</sub>F<sup>αβ</sup> (in Heaviside–Lorentz units), encoding field energy density and momentum flux.
 
@@ -1289,7 +1289,7 @@
 
 **Remember:** A covariantly constant null vector puts g in Brinkmann form where exact vacuum Einstein gravity becomes Δ\_⊥H = 0.
 
-*True by definition.* Rank \#12736. MSC 83C20 (Classes of solutions; algebraically special solutions, metrics with symmetries for problems in general relativity and gravitational theory), 83C35. arXiv gr-qc, math.DG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#10662. MSC 83C20 (Classes of solutions; algebraically special solutions, metrics with symmetries for problems in general relativity and gravitational theory), 83C35. arXiv gr-qc, math.DG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A pp-wave spacetime is a Lorentzian manifold admitting a nonzero covariantly constant null vector field (∇k = 0, g(k,k) = 0). Locally it takes Brinkmann form ds² = H(u,x,y)du² + 2du dv + dx² + dy².
 
@@ -1308,7 +1308,7 @@
 
 **Remember:** Setting g<sub>rr</sub>⁻¹ = 1 − 2Gm/(rc²) via enclosed mass m(r) = ∫ 4πr²ρ dr closes stellar balance into one ODE.
 
-*True by definition.* Rank \#12753. MSC 83C55 (Macroscopic interaction of the gravitational field with matter (hydrodynamics, etc.)), 83C15. arXiv gr-qc, astro-ph.SR. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#12119. MSC 83C55 (Macroscopic interaction of the gravitational field with matter (hydrodynamics, etc.)), 83C15. arXiv gr-qc, astro-ph.SR. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Inside a static, spherically symmetric perfect-fluid star in areal radius r, the enclosed gravitational mass m(r) = ∫₀ʳ 4πr′²ρ(r′) dr′ parametrizes the radial metric coefficient as g<sub>rr</sub> = (1 − 2Gm(r)/(rc²))⁻¹.
 
@@ -1326,7 +1326,7 @@
 
 **Remember:** Contracting Riemann with itself gives scalar K = R<sub>abcd</sub>R<sup>abcd</sup>, whose blow-up certifies a genuine singularity.
 
-*True by definition.* Rank \#13032. MSC 83C15 (Exact solutions to problems in general relativity and gravitational theory), 83C75. arXiv gr-qc, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#11126. MSC 83C15 (Exact solutions to problems in general relativity and gravitational theory), 83C75. arXiv gr-qc, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Kretschmann scalar is the quadratic curvature invariant K = R<sub>abcd</sub>R<sup>abcd</sup>, obtained by contracting every index of the Riemann curvature tensor with itself via the metric.
 
@@ -1344,7 +1344,7 @@
 
 **Remember:** Projecting ∇\_ℓ ℓ onto complex null leg m defines κ = −g(m, ∇\_ℓ ℓ), testing geodesic congruences by κ = 0.
 
-*True by definition.* Rank \#13049. MSC 83C60 (Spinor and twistor methods in general relativity and gravitational theory; Newman-Penrose formalism). arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#10779. MSC 83C60 (Spinor and twistor methods in general relativity and gravitational theory; Newman-Penrose formalism). arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Pick real null vector fields ℓ, n with g(ℓ,n) = −1 and orthonormal spacelike fields e₁, e₂ perpendicular to both. Set m = (e₁ + i e₂)/√2. The spin coefficient κ = −g(m, ∇ₗℓ) records the two sideways components of the acceleration ∇ₗℓ, in one sign convention (our own).
 
@@ -1362,7 +1362,7 @@
 
 **Remember:** Putting curvature in simplex-hinge deficit angles ε<sub>h</sub> turns gravity into ∑A<sub>h</sub> ε<sub>h</sub> whose variation drops δε<sub>h</sub>.
 
-*True by definition.* Rank \#13076. MSC 83C27 (Lattice gravity, Regge calculus and other discrete methods in general relativity and gravitational theory). arXiv gr-qc, math.DG. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#10445. MSC 83C27 (Lattice gravity, Regge calculus and other discrete methods in general relativity and gravitational theory). arXiv gr-qc, math.DG. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** In Regge calculus, a piecewise-flat triangulated d-manifold encodes curvature in deficit angles ε<sub>h</sub> = 2π − ∑θ<sub>σh</sub> around (d−2)-simplices (hinges) h, where θ<sub>σh</sub> are dihedral angles determined by edge lengths.
 
@@ -1380,7 +1380,7 @@
 
 **Remember:** Adding boost g(A,X)U − g(U,X)A to parallel transport keeps an accelerated frame orthonormal along U.
 
-*True by definition.* Rank \#13231. MSC 83C10 (Equations of motion in general relativity and gravitational theory), 83A05. arXiv gr-qc, math.DG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#8818. MSC 83C10 (Equations of motion in general relativity and gravitational theory), 83A05. arXiv gr-qc, math.DG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Fermi–Walker transport moves a vector X along an observer with proper-time velocity U, normalized by g(U,U) = −1, and acceleration A. It adds a correction to parallel transport: ∇<sub>U</sub> X = g(A,X)U − g(U,X)A.
 
@@ -1396,7 +1396,7 @@
 
 **Remember:** Using the product θ\_ℓ θ<sub>n</sub> of reciprocal null expansions makes Hawking mass invariant under normal rescalings.
 
-*True by definition.* Rank \#13245. MSC 83C40 (Gravitational energy and conservation laws; groups of motions). arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#12013. MSC 83C40 (Gravitational energy and conservation laws; groups of motions). arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a closed spacelike surface of area A, take future null normals ℓ, n with g(ℓ,n) = −2. In geometric units the Hawking energy is √(A/(16π)) \[1 + (1/(16π))∫θℓθₙ dA\] (our own). The expansion θₖ of a normal k, the tangential trace of its covariant derivative, measures how fast area grows along k.
 
@@ -1414,7 +1414,7 @@
 
 **Remember:** Quotienting AdS₃ by a discrete boost builds a spinning 2+1D black hole even though 3D vacuum is locally AdS₃.
 
-*True by definition.* Rank \#13262. MSC 83C80 (Analogues of general relativity in lower dimensions), 83C57. arXiv gr-qc, hep-th. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#10526. MSC 83C80 (Analogues of general relativity in lower dimensions), 83C57. arXiv gr-qc, hep-th. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Bañados–Teitelboim–Zanelli (BTZ) black hole is the quotient of a causal region of three-dimensional Anti-de Sitter space AdS₃ by a discrete subgroup generated by a hyperbolic isometry.
 
@@ -1432,7 +1432,7 @@
 
 **Remember:** Defining Killing twist ω = ⋆(α ∧ dα) makes dω vanish when Ric(K,·) = 0, giving a local vacuum potential.
 
-*Makes the theorem clean to state or prove.* Rank \#13462. MSC 83C20 (Classes of solutions; algebraically special solutions, metrics with symmetries for problems in general relativity and gravitational theory). arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#11375. MSC 83C20 (Classes of solutions; algebraically special solutions, metrics with symmetries for problems in general relativity and gravitational theory). arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let K be a timelike Killing field, a vector field whose flow preserves the metric. Its twist is the one-form ⋆(α ∧ dα), with α the metric dual of K and ⋆ the Hodge dual in four oriented dimensions. The twist measures how the flow lines of K wind around each other (our own).
 
@@ -1448,7 +1448,7 @@
 
 **Remember:** Euler densities cancel higher metric derivatives, making Einstein + Λ unique in 4D and Gauss–Bonnet in D ≥ 5.
 
-*True by definition.* Rank \#3841. MSC 83D05 (Relativistic gravitational theories other than Einstein's, including asymmetric field theories), 53C21, 83E15. arXiv gr-qc, hep-th. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#5129. MSC 83D05 (Relativistic gravitational theories other than Einstein's, including asymmetric field theories), 53C21, 83E15. arXiv gr-qc, hep-th. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Lovelock gravity is defined by the sum of dimensional continuations of Euler densities ℒ<sub>k</sub> = 2⁻ᵏ δ<sup>μ₁ν₁…μ<sub>k</sub>ν<sub>k</sub></sup><sub>α₁β₁…α<sub>k</sub>β<sub>k</sub></sub> R<sup>α₁β₁</sup><sub>μ₁ν₁</sub> ⋯ R<sup>α<sub>k</sub>β<sub>k</sub></sup><sub>μ<sub>k</sub>ν<sub>k</sub></sub> integrated over a D-dimensional Lorentzian manifold.
 
@@ -1467,7 +1467,7 @@
 
 **Remember:** A flat tetrad connection with torsion T differs from Ricci R by a divergence, recasting GR as torsion gravity.
 
-*True by definition.* Rank \#10868. MSC 83D05 (Relativistic gravitational theories other than Einstein's, including asymmetric field theories), 53B05. arXiv gr-qc. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#8928. MSC 83D05 (Relativistic gravitational theories other than Einstein's, including asymmetric field theories), 53B05. arXiv gr-qc. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Teleparallel gravity replaces the torsion-free Levi-Civita connection with the curvature-free, metric-compatible Weitzenböck connection built from an orthonormal tetrad e<sup>a\_μ</sup>, encoding gravity entirely in its torsion tensor T<sup>λ</sup><sub>μν</sub> and quadratic torsion scalar T.
 
@@ -1486,7 +1486,7 @@
 
 **Remember:** Weyl-squared action ∫C²√\|−g\|d⁴x is 4D Weyl-invariant, making every conformally flat metric solve Bach's PDE.
 
-*True by definition.* Rank \#11691. MSC 83D05 (Relativistic gravitational theories other than Einstein's, including asymmetric field theories), 53C18. arXiv gr-qc, hep-th. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#10048. MSC 83D05 (Relativistic gravitational theories other than Einstein's, including asymmetric field theories), 53C18. arXiv gr-qc, hep-th. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Conformal (Weyl) gravity takes the dimensionless action S<sub>W</sub> = α ∫ C<sub>μνρσ</sub> C<sup>μνρσ</sup> √\|−g\| d⁴x, built from the conformally invariant Weyl curvature tensor C<sub>μνρσ</sub>.
 
@@ -1505,7 +1505,7 @@
 
 **Remember:** Constraining vector field u<sup>μ</sup> by g<sub>μν</sub>u<sup>μ</sup> u<sup>ν</sup> = −1 fixes a local rest frame while preserving covariance.
 
-*True by definition.* Rank \#12433. MSC 83D05 (Relativistic gravitational theories other than Einstein's, including asymmetric field theories), 83B05. arXiv gr-qc, hep-th. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#12422. MSC 83D05 (Relativistic gravitational theories other than Einstein's, including asymmetric field theories), 83B05. arXiv gr-qc, hep-th. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Einstein–aether theory couples the spacetime metric g<sub>μν</sub> to a dynamical vector field u<sup>μ</sup> subject to the unit timelike constraint g<sub>μν</sub> u<sup>μ</sup> u<sup>ν</sup> = −1 enforced by a Lagrange multiplier, with the most general two-derivative covariant action.
 
@@ -1524,7 +1524,7 @@
 
 **Remember:** Coupling a runaway scalar to matter density makes its mass huge in labs yet tiny in voids, screening forces.
 
-*True by definition.* Rank \#12894. MSC 83D05 (Relativistic gravitational theories other than Einstein's, including asymmetric field theories), 83F05. arXiv astro-ph.CO, gr-qc. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#9896. MSC 83D05 (Relativistic gravitational theories other than Einstein's, including asymmetric field theories), 83F05. arXiv astro-ph.CO, gr-qc. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A chameleon field is a light scalar coupled conformally to matter density ρ with a runaway self-interaction potential V(φ), giving an effective potential V<sub>eff</sub>(φ) = V(φ) + ρ e<sup>βφ/M<sub>Pl</sub></sup> whose curvature—and hence effective mass m<sub>eff</sub>(ρ)—increases with ambient density ρ.
 
@@ -1542,7 +1542,7 @@
 
 **Remember:** Dropping connection symmetry in Palatini gravity ties torsion linearly to spin density, leaving vacuum GR intact.
 
-*True by definition.* Rank \#13160. MSC 83D05 (Relativistic gravitational theories other than Einstein's, including asymmetric field theories). arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#9025. MSC 83D05 (Relativistic gravitational theories other than Einstein's, including asymmetric field theories). arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Einstein–Cartan theory generalizes general relativity to a Riemann–Cartan spacetime by allowing a metric-compatible affine connection with a nonzero antisymmetric part (the torsion tensor T<sup>λ</sup><sub>μν</sub> = Γ<sup>λ</sup><sub>μν</sub> − Γ<sup>λ</sup><sub>νμ</sub>).
 
@@ -1560,7 +1560,7 @@
 
 **Remember:** Dropping metric symmetry splits g<sub>μν</sub> = g<sub>(μν)</sub> + g<sub>\[μν\]</sub> into gravity plus an antisymmetric 2-form field.
 
-*True by definition.* Rank \#13273. MSC 83D05 (Relativistic gravitational theories other than Einstein's, including asymmetric field theories), 53B05. arXiv gr-qc. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#11151. MSC 83D05 (Relativistic gravitational theories other than Einstein's, including asymmetric field theories), 53B05. arXiv gr-qc. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Asymmetric (nonsymmetric) gravitational theories generalize the spacetime metric to a non-degenerate rank-2 tensor g<sub>μν</sub> = g<sub>(μν)</sub> + g<sub>\[μν\]</sub> with both a symmetric part g<sub>(μν)</sub> and an antisymmetric skew part g<sub>\[μν\]</sub>, paired with a nonsymmetric connection.
 
@@ -1579,7 +1579,7 @@
 
 **Remember:** Replacing 1/G by scalar φ with weight ω/φ yields a Machian gravity theory with PPN γ = (1 + ω)/(2 + ω) → 1.
 
-*True by definition.* Rank \#13339. MSC 83D05 (Relativistic gravitational theories other than Einstein's, including asymmetric field theories). arXiv gr-qc. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#9897. MSC 83D05 (Relativistic gravitational theories other than Einstein's, including asymmetric field theories). arXiv gr-qc. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Brans–Dicke theory replaces the inverse gravitational constant 1/G in the Einstein–Hilbert action with a dynamical scalar field φ coupled via action ∫ \[φR − (ω/φ)(∇φ)²\] √\|−g\| d⁴x, parameterized by a dimensionless constant ω.
 
@@ -1597,7 +1597,7 @@
 
 **Remember:** Rescaling g̃ = f′(R)g maps fourth-order f(R) modified gravity to standard Einstein gravity plus one scalar field.
 
-*True by definition.* Rank \#13399. MSC 83D05 (Relativistic gravitational theories other than Einstein's, including asymmetric field theories). arXiv gr-qc, hep-th. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#10328. MSC 83D05 (Relativistic gravitational theories other than Einstein's, including asymmetric field theories). arXiv gr-qc, hep-th. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** f(R) gravity replaces the Ricci scalar R in the Einstein–Hilbert Lagrangian by a nonlinear function f(R), producing fourth-order metric field equations; its Einstein frame rescales the metric by g̃<sub>μν</sub> = f′(R)g<sub>μν</sub>.
 
@@ -1615,7 +1615,7 @@
 
 **Remember:** Swapping momentum n and winding w leaves M² = (n/R)² + (wR/α′)² invariant under R ↔︎ α′/R, giving minimal length.
 
-*True by definition.* Rank \#4661. MSC 83E30 (String and superstring theories in gravitational theory), 81T30. arXiv hep-th. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#2512. MSC 83E30 (String and superstring theories in gravitational theory), 81T30. arXiv hep-th. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** T-duality is the exact equivalence of closed string theory compactified on a circle of radius R with string theory on a dual circle of radius α′/R, obtained by interchanging Kaluza–Klein momentum quanta n and string winding numbers w.
 
@@ -1634,7 +1634,7 @@
 
 **Remember:** Quotienting 3-metrics by 3-diffeomorphisms forms superspace, casting quantum gravity as timeless ĤΨ\[h\] = 0.
 
-*Makes the theorem clean to state or prove.* Rank \#8857. MSC 83E05 (Geometrodynamics and the holographic principle), 83C45. arXiv gr-qc, hep-th. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#7224. MSC 83E05 (Geometrodynamics and the holographic principle), 83C45. arXiv gr-qc, hep-th. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In geometrodynamics, Wheeler's superspace is the configuration space Riem(Σ)/Diff(Σ) of Riemannian 3-metrics h<sub>ij</sub> on a spatial 3-manifold Σ modulo 3-dimensional diffeomorphisms; quantizing the ADM Hamiltonian constraint on superspace yields the Wheeler–DeWitt equation Ĥ Ψ\[h<sub>ij</sub>\] = 0.
 
@@ -1653,7 +1653,7 @@
 
 **Remember:** Fourier modes on a compact circle of radius R turn internal momentum into masses m<sub>n</sub> = \|n\|/R, decoupling at E ≪ 1/R.
 
-*True by definition.* Rank \#9708. MSC 83E15 (Kaluza-Klein and other higher-dimensional theories). arXiv hep-th, gr-qc. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#2100. MSC 83E15 (Kaluza-Klein and other higher-dimensional theories). arXiv hep-th, gr-qc. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Kaluza–Klein compactification restricts an extra spatial coordinate y to a compact circle S¹ of radius R and decomposes each higher-dimensional field into Fourier harmonics φ(x, y) = ∑<sub>n</sub> φ<sub>n</sub>(x) e<sup>iny/R</sup>.
 
@@ -1672,7 +1672,7 @@
 
 **Remember:** Lifting g<sub>μν</sub> and A\_μ into a circle-invariant 5D metric splits 5D vacuum gravity into 4D GR plus Maxwell theory.
 
-*True by definition.* Rank \#10285. MSC 83E15 (Kaluza-Klein and other higher-dimensional theories). arXiv gr-qc, hep-th. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#8050. MSC 83E15 (Kaluza-Klein and other higher-dimensional theories). arXiv gr-qc, hep-th. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Kaluza–Klein ansatz packages a 4D metric g<sub>μν</sub>, an electromagnetic four-potential A\_μ, and a scalar φ into a five-dimensional metric independent of a compact circular fifth coordinate x⁵, with mixed block g<sub>μ5</sub> = φ²A\_μ.
 
@@ -1691,7 +1691,7 @@
 
 **Remember:** Warping 4D slices by e<sup>−2k\|y\|</sup> in an AdS₅ slice red-shifts Planck masses to TeV from modest separation kr<sub>c</sub>.
 
-*True by definition.* Rank \#10342. MSC 83E15 (Kaluza-Klein and other higher-dimensional theories), 83C15. arXiv hep-ph, hep-th. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#8834. MSC 83E15 (Kaluza-Klein and other higher-dimensional theories), 83C15. arXiv hep-ph, hep-th. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Randall–Sundrum (RS1) warped metric ds² = e<sup>−2k\|y\|</sup> η<sub>μν</sub> dx<sup>μ</sup> dx<sup>ν</sup> + dy² places a positive-tension Planck brane at y = 0 and a negative-tension TeV brane at y = πr<sub>c</sub> inside a slice of five-dimensional Anti-de Sitter space.
 
@@ -1709,7 +1709,7 @@
 
 **Remember:** Requiring a wormhole throat to flare outward (b′(r₀) &lt; 1) forces ρ + p<sub>r</sub> &lt; 0 directly from Einstein's equations.
 
-*True by definition.* Rank \#12204. MSC 83E05 (Geometrodynamics and the holographic principle), 83C15. arXiv gr-qc. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#6455. MSC 83E05 (Geometrodynamics and the holographic principle), 83C15. arXiv gr-qc. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A static spherically symmetric Morris–Thorne traversable wormhole is defined by ds² = −e<sup>2Φ(r)</sup> dt² + dr²/\[1 − b(r)/r\] + r² dΩ² with finite redshift Φ(r) and a throat at r = r₀ where b(r₀) = r₀ and the flare-out condition b′(r₀) &lt; 1 holds.
 
@@ -1728,7 +1728,7 @@
 
 **Remember:** Classifying real 3D isometry Lie algebras into Bianchi types I–IX reduces homogeneous anisotropic cosmologies to ODEs.
 
-*True by definition.* Rank \#8040. MSC 83F05 (Relativistic cosmology), 83C20, 17B30. arXiv gr-qc, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7089. MSC 83F05 (Relativistic cosmology), 83C20, 17B30. arXiv gr-qc, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Bianchi classification categorizes all three-dimensional real Lie algebras (types I through IX) acting simply transitively as spatial isometry groups of spatially homogeneous, generally anisotropic cosmological spacetimes.
 
@@ -1747,7 +1747,7 @@
 
 **Remember:** Intrinsic shift −⅔Φ plus gravitational redshift +Φ at last scattering yields large-angle CMB anisotropy ΔT/T = Φ/3.
 
-*True by definition.* Rank \#8915. MSC 83F05 (Relativistic cosmology). arXiv astro-ph.CO, gr-qc. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#7516. MSC 83F05 (Relativistic cosmology). arXiv astro-ph.CO, gr-qc. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The non-integrated Sachs–Wolfe effect is the super-horizon fractional temperature anisotropy (ΔT/T)<sub>SW</sub> = (ΔT/T)<sub>intrinsic</sub> + Φ = Φ/3 of cosmic microwave background photons emitted from primordial gravitational potential perturbations Φ at the surface of last scattering.
 
@@ -1765,7 +1765,7 @@
 
 **Remember:** Vacuum Einstein PDEs reduce ds² = −dt² + ∑t<sup>2p<sub>j</sub></sup>dx<sub>j</sub>² to ∑p<sub>j</sub> = ∑p<sub>j</sub>² = 1, forcing one axis to expand in collapse.
 
-*True by definition.* Rank \#9780. MSC 83F05 (Relativistic cosmology), 83C15, 83C75. arXiv gr-qc. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#9300. MSC 83F05 (Relativistic cosmology), 83C15, 83C75. arXiv gr-qc. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The Kasner metric ds² = −dt² + ∑<sub>j=1</sub><sup>D−1</sup> t<sup>2p<sub>j</sub></sup> (dx<sup>j</sup>)² is a spatially flat, anisotropic vacuum spacetime parametrized by constant Kasner exponents p₁, …, p<sub>D−1</sub>.
 
@@ -1784,7 +1784,7 @@
 
 **Remember:** Defining conformal time dη = dt/a(t) gives flat FLRW light \|dx/dη\| = 1, so the horizon equals elapsed η.
 
-*True by definition.* Rank \#11735. MSC 83F05 (Relativistic cosmology), 53C50. arXiv gr-qc, math.DG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#6854. MSC 83F05 (Relativistic cosmology), 53C50. arXiv gr-qc, math.DG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In a homogeneous, isotropic universe with scale factor a(t), conformal time η is defined by dη = dt/a(t), with light speed one. In a flat universe it makes the metric a²(−dη² + dx²), so time and fixed spatial coordinates carry the same factor (our own).
 
@@ -1804,7 +1804,7 @@
 
 **Remember:** Keeping inflaton kinetic energy tiny relative to V(φ) gives p ≈ −ρ, driving near-exponential expansion to flatness.
 
-*True by definition.* Rank \#12928. MSC 83F05 (Relativistic cosmology). arXiv astro-ph.CO, gr-qc. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#6618. MSC 83F05 (Relativistic cosmology). arXiv astro-ph.CO, gr-qc. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Slow-roll inflation models the early universe by a homogeneous scalar field φ whose kinetic energy ½(φ′)² is much smaller than its potential energy V(φ), giving a quasi-de Sitter equation of state p ≈ −ρ.
 
@@ -1822,7 +1822,7 @@
 
 **Remember:** Requiring θ⁺ &lt; 0 strictly on a compact surface excludes flat tori and triggers Penrose's incompleteness.
 
-*Rules out counterexamples.* Rank \#3118. MSC 83C75 (Space-time singularities, cosmic censorship, etc.), 83C57. arXiv gr-qc, math.DG. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#4354. MSC 83C75 (Space-time singularities, cosmic censorship, etc.), 83C57. arXiv gr-qc, math.DG. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Cauchy slice is a spacelike hypersurface that every inextendible timelike path crosses exactly once. In it, take a smooth compact surface without boundary that separates the slice, with a chosen outer side. The surface is outer trapped if its outgoing orthogonal light rays start with strictly shrinking area, that is, expansion θ⁺ &lt; 0 everywhere.
 
@@ -1840,7 +1840,7 @@
 
 **Remember:** Defining Bondi news N = ∂<sub>u</sub> C as shear rate makes Bondi energy loss equal −c∫\|N\|² dΩ, vanishing iff N = 0.
 
-*Makes the theorem clean to state or prove.* Rank \#4211. MSC 83C30 (Asymptotic procedures (radiation, news functions, H -spaces, etc.) in general relativity and gravitational theory), 83C40. arXiv gr-qc, math-ph. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#5754. MSC 83C30 (Asymptotic procedures (radiation, news functions, H -spaces, etc.) in general relativity and gravitational theory), 83C40. arXiv gr-qc, math-ph. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Bondi coordinates near outgoing light infinity give the angular metric r²q + rC + O(1), with q the unit sphere metric and C the shear. The Bondi news N = ∂ᵤC is the rate of change of the shear in retarded time u. Bondi energy is the sphere average of the mass aspect, a function read from the 1/r term of the metric (our own).
 
@@ -1859,7 +1859,7 @@
 
 **Remember:** Requiring local energy density μ ≥ \|J\| excludes negative-mass data and anchors the positive mass bound E ≥ \|P\|.
 
-*Rules out counterexamples.* Rank \#5491. MSC 83C40 (Gravitational energy and conservation laws; groups of motions), 83C05. arXiv gr-qc. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#7972. MSC 83C40 (Gravitational energy and conservation laws; groups of motions), 83C05. arXiv gr-qc. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Initial data, a spatial metric with its bending in spacetime, give an energy density μ and a momentum density J through the constraint equations. The dominant energy condition requires μ ≥ \|J\| everywhere, so local energy always covers local momentum.
 
@@ -1877,7 +1877,7 @@
 
 **Remember:** Crossing a spin 4-manifold with a finite noncommutative space derives the Standard Model from pure gravity.
 
-*True by definition.* Rank \#6318. MSC 83C65 (Methods of noncommutative geometry in general relativity), 58B34. arXiv gr-qc, hep-th. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#10885. MSC 83C65 (Methods of noncommutative geometry in general relativity), 58B34. arXiv gr-qc, hep-th. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In Connes and Chamseddine's noncommutative Standard Model, spacetime is modeled as the spectral-triple product of a compact four-dimensional spin manifold M with a finite noncommutative internal space F.
 
@@ -1895,7 +1895,7 @@
 
 **Remember:** Preserving the universal structure of null infinity yields angle-dependent supertranslations beyond Poincaré.
 
-*Makes the theorem clean to state or prove.* Rank \#8385. MSC 83C30 (Asymptotic procedures (radiation, news functions, H -spaces, etc.) in general relativity and gravitational theory), 83C40. arXiv gr-qc, hep-th. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#11221. MSC 83C30 (Asymptotic procedures (radiation, news functions, H -spaces, etc.) in general relativity and gravitational theory), 83C40. arXiv gr-qc, hep-th. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Bondi–Metzner–Sachs (BMS) group is the group of diffeomorphisms preserving the universal asymptotic metric structure at null infinity ℐ⁺ of an asymptotically flat four-dimensional spacetime.
 
@@ -1914,7 +1914,7 @@
 
 **Remember:** Encoding spacetime points as lines in ℂℙ³ converts massless field PDEs into unconstrained holomorphic cohomology.
 
-*Makes the theorem clean to state or prove.* Rank \#9270. MSC 83C60 (Spinor and twistor methods in general relativity and gravitational theory; Newman-Penrose formalism), 32L25. arXiv math.DG, hep-th. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#11837. MSC 83C60 (Spinor and twistor methods in general relativity and gravitational theory; Newman-Penrose formalism), 32L25. arXiv math.DG, hep-th. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Projective twistor space ℙ𝕋 = ℂℙ³ encodes points of complexified compactified Minkowski spacetime as projective lines ℂℙ¹ ⊂ ℂℙ³ via the incidence relation ω<sup>A</sup> = i x<sup>AA′</sup> π<sub>A′</sub>, with null rays corresponding to points of ℙ𝕋.
 
@@ -1932,7 +1932,7 @@
 
 **Remember:** Requiring Minkowski-like short-distance light-cone singularities singles out one unique de Sitter vacuum state.
 
-*Rules out counterexamples.* Rank \#12586. MSC 83C47 (Methods of quantum field theory in general relativity and gravitational theory), 83F05. arXiv gr-qc, hep-th. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#13467. MSC 83C47 (Methods of quantum field theory in general relativity and gravitational theory), 83F05. arXiv gr-qc, hep-th. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Among the family of de Sitter-invariant quantum states (α-vacua) for a free field on de Sitter space, the Bunch–Davies vacuum is the unique state satisfying the Hadamard condition, matching flat-space short-distance Green-function singularities.
 
@@ -1950,7 +1950,7 @@
 
 **Remember:** Curvature counterterms across (G₂, G₃, G₄, G₅) yield every ghost-free 4D scalar–tensor theory with 2nd-order PDEs.
 
-*True by definition.* Rank \#6386. MSC 83D05 (Relativistic gravitational theories other than Einstein's, including asymmetric field theories), 83F05. arXiv gr-qc, hep-th. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#9527. MSC 83D05 (Relativistic gravitational theories other than Einstein's, including asymmetric field theories), 83F05. arXiv gr-qc, hep-th. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Horndeski's theory is the four-term covariant scalar–tensor Lagrangian built from four arbitrary functions G₂, G₃, G₄, G₅ of a scalar field φ and its kinetic term X = −½ (∇φ)², with non-minimal curvature counterterms paired to second-derivative scalar invariants.
 
@@ -1969,7 +1969,7 @@
 
 **Remember:** Tuning the graviton mass term to m²(h<sub>μν</sub>h<sup>μν</sup> − h²) makes the trace algebraic, killing the sixth ghost.
 
-*Rules out counterexamples.* Rank \#9351. MSC 83D05 (Relativistic gravitational theories other than Einstein's, including asymmetric field theories), 81T13. arXiv hep-th, gr-qc. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#10400. MSC 83D05 (Relativistic gravitational theories other than Einstein's, including asymmetric field theories), 81T13. arXiv hep-th, gr-qc. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The Fierz–Pauli mass term adds −¼ m²(h<sub>μν</sub> h<sup>μν</sup> − h²) to the linearized Einstein–Hilbert action for a symmetric spin-2 perturbation h<sub>μν</sub> on flat spacetime (relative coefficient a = −b).
 
@@ -1988,7 +1988,7 @@
 
 **Remember:** Compactifying 10D strings on a 6-manifold of SU(3) holonomy gives one parallel spinor, preserving 4D N = 1 SUSY.
 
-*True by definition.* Rank \#3693. MSC 83E30 (String and superstring theories in gravitational theory), 53C25, 14J32. arXiv hep-th, math.DG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5618. MSC 83E30 (String and superstring theories in gravitational theory), 53C25, 14J32. arXiv hep-th, math.DG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Calabi–Yau string compactification factors ten-dimensional spacetime into M₄ × K₆ where the internal six-manifold K₆ is a compact Ricci-flat Kähler threefold whose Riemannian holonomy group reduces from SO(6) to SU(3).
 
@@ -2006,7 +2006,7 @@
 
 **Remember:** Shifting the 2-form strength by Chern–Simons terms cancels 10D anomalies uniquely for SO(32) or E₈ × E₈.
 
-*True by definition.* Rank \#4274. MSC 83E30 (String and superstring theories in gravitational theory), 83E50, 81T30. arXiv hep-th. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#8812. MSC 83E30 (String and superstring theories in gravitational theory), 83E50, 81T30. arXiv hep-th. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Green–Schwarz mechanism shifts the 3-form field strength H = dB − ω<sub>3Y</sub> + ω<sub>3L</sub> of the Kalb–Ramond 2-form B by Yang–Mills and Lorentz Chern–Simons 3-forms so that B transforms anomalously under gauge and local Lorentz transformations.
 
@@ -2024,7 +2024,7 @@
 
 **Remember:** Forbidding massless spins &gt; 2 caps supercharges at 32, leaving D = 11 supergravity (g, ψ, C₃) unique and maximal.
 
-*Rules out counterexamples.* Rank \#4345. MSC 83E50 (Supergravity), 83E30. arXiv hep-th, gr-qc. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#8574. MSC 83E50 (Supergravity), 83E30. arXiv hep-th, gr-qc. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Eleven-dimensional supergravity (Cremmer–Julia–Scherk) is the unique local N = 1 supersymmetric gravity theory in D = 11 spacetime dimensions, containing 128 bosonic degrees of freedom (44 graviton + 84 3-form C<sub>μνρ</sub>) matching 128 fermionic gravitino components.
 
@@ -2043,7 +2043,7 @@
 
 **Remember:** Bounding entropy on non-expanding null light-sheets makes S ≤ A/(4G) covariant across cosmology and collapse.
 
-*Rules out counterexamples.* Rank \#5563. MSC 83E05 (Geometrodynamics and the holographic principle), 83C57, 83C75. arXiv hep-th, gr-qc. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#10563. MSC 83E05 (Geometrodynamics and the holographic principle), 83C57, 83C75. arXiv hep-th, gr-qc. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A light-sheet L(B) of a spacelike codimension-2 surface B is a null hypersurface generated by orthogonal light rays leaving B whose expansion θ ≤ 0 remains non-positive until caustics or boundaries.
 
@@ -2062,7 +2062,7 @@
 
 **Remember:** Making supersymmetry local forces its commutators to generate local translations, so gravity arises automatically.
 
-*True by definition.* Rank \#7000. MSC 83E50 (Supergravity). arXiv hep-th, gr-qc. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6733. MSC 83E50 (Supergravity). arXiv hep-th, gr-qc. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Supergravity is the gauge field theory obtained by promoting the global supersymmetry of the super-Poincaré algebra to a local symmetry whose fermionic transformation parameter ε(x) varies from point to point.
 
@@ -2080,7 +2080,7 @@
 
 **Remember:** A 5D vacuum black ring with S¹ × S² horizon shares mass and spin with a spherical black hole, refuting uniqueness.
 
-*Rules out counterexamples.* Rank \#7633. MSC 83E15 (Kaluza-Klein and other higher-dimensional theories), 83C57. arXiv hep-th, gr-qc. Level 4: research. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#11583. MSC 83E15 (Kaluza-Klein and other higher-dimensional theories), 83C57. arXiv hep-th, gr-qc. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The Emparan–Reall black ring is an exact stationary, asymptotically flat vacuum solution of five-dimensional Einstein gravity whose event horizon has ring topology S¹ × S², balanced against self-gravitational collapse by rotation along the S¹.
 
@@ -2099,7 +2099,7 @@
 
 **Remember:** Requiring a spinor with vanishing gravitino shift δ\_ε ψ\_μ = 0 replaces 2nd-order Einstein PDEs by 1st-order BPS.
 
-*True by definition.* Rank \#7714. MSC 83E50 (Supergravity), 53C27, 83C20. arXiv hep-th, gr-qc, math.DG. Level 4: research. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#11609. MSC 83E50 (Supergravity), 53C27, 83C20. arXiv hep-th, gr-qc, math.DG. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A Killing spinor on a bosonic supergravity background is a nonzero spinor field ε satisfying the first-order vanishing gravitino-variation equation δ\_ε ψ\_μ = D̂\_μ ε = 0 (reducing to ∇\_μ ε = λ γ\_μ ε on pure Einstein manifolds).
 
@@ -2118,7 +2118,7 @@
 
 **Remember:** Local fermionic symmetry δψ\_μ = D\_μ ε kills negative-norm Rarita–Schwinger ghosts and forces coupling to GR.
 
-*Rules out counterexamples.* Rank \#8455. MSC 83E50 (Supergravity), 81T60, 81T11. arXiv hep-th, gr-qc. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#8052. MSC 83E50 (Supergravity), 81T60, 81T11. arXiv hep-th, gr-qc. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The gravitino is a massless spin-3/2 vector-spinor gauge field ψ\_μ<sup>α</sup> obeying the Rarita–Schwinger equation with local fermionic gauge invariance δψ\_μ = D\_μ ε(x) parameterized by an arbitrary spinor field ε(x).
 
@@ -2137,7 +2137,7 @@
 
 **Remember:** Isotropic collisionless radiation for every freely falling observer kills shear and vorticity, forcing exact FLRW.
 
-*True by definition.* Rank \#7076. MSC 83F05 (Relativistic cosmology), 83C55, 83C20. arXiv gr-qc, astro-ph.CO. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#12181. MSC 83F05 (Relativistic cosmology), 83C55, 83C20. arXiv gr-qc, astro-ph.CO. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An isotropic radiation universe is a spacetime admitting a congruence of freely falling observers u<sup>μ</sup> for whom the collisionless photon distribution function f(x, p) depends solely on observed photon energy E = −u\_μ p<sup>μ</sup>, with no directional dependence.
 

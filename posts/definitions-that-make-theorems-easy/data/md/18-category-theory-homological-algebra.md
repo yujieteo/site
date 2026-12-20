@@ -2,7 +2,7 @@
 
 **Remember:** A functor keeps identities and composition, so every two-sided inverse maps to a two-sided inverse.
 
-*True by definition.* Rank \#228. MSC 18A05 (Definitions and generalizations in theory of categories), 18A22. arXiv math.CT. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#141. MSC 18A05 (Definitions and generalizations in theory of categories), 18A22. arXiv math.CT. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A category has objects and composable arrows with identities and associative composition; an isomorphism is an arrow with a two-sided inverse. A functor F : C → D sends objects and arrows of C to D while preserving identities and composition: F(id) = id and F(g ∘ f) = F(g) ∘ F(f).
 
@@ -21,7 +21,7 @@
 
 **Remember:** A product P of X and Y receives a unique map from any Q with maps to X and Y, forcing uniqueness up to isomorphism.
 
-*True by definition.* Rank \#542. MSC 18A30 (Limits and colimits (products, sums, directed limits, pushouts, fiber products, equalizers, kernels, ends and coends, etc.)). arXiv math.CT. Level 1: early undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#826. MSC 18A30 (Limits and colimits (products, sums, directed limits, pushouts, fiber products, equalizers, kernels, ends and coends, etc.)). arXiv math.CT. Level 1: early undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** A product of objects X and Y is an object P with maps to X and to Y, called projections, that is universal. Universal means this: take any object Q with maps to X and to Y. Then exactly one map from Q to P, composed with the projections, gives the maps of Q.
 
@@ -39,7 +39,7 @@
 
 **Remember:** Monic means left-cancellable and epic right-cancellable, so reversing arrows swaps them and sections are monic.
 
-*True by definition.* Rank \#1552. MSC 18A20 (Epimorphisms, monomorphisms, special classes of morphisms, null morphisms). arXiv math.CT. Level 1: early undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#470. MSC 18A20 (Epimorphisms, monomorphisms, special classes of morphisms, null morphisms). arXiv math.CT. Level 1: early undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** An arrow f : X → Y in a category is a monomorphism if f ∘ g₁ = f ∘ g₂ implies g₁ = g₂ for all parallel arrows g₁, g₂ : Z → X. Dually, f is an epimorphism if h₁ ∘ f = h₂ ∘ f implies h₁ = h₂.
 
@@ -57,7 +57,7 @@
 
 **Remember:** An object that is both initial and terminal supplies unique zero arrows X → 0 → Y, letting kernels be equalizers with 0.
 
-*Makes the theorem clean to state or prove.* Rank \#4798. MSC 18A20 (Epimorphisms, monomorphisms, special classes of morphisms, null morphisms), 18A30. arXiv math.CT. Level 1: early undergraduate. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove.* Rank \#3152. MSC 18A20 (Epimorphisms, monomorphisms, special classes of morphisms, null morphisms), 18A30. arXiv math.CT. Level 1: early undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** A zero object in a category is an object 0 that is both initial and terminal, having a unique arrow to and from every object. The unique composite X → 0 → Y defines the zero morphism 0 : X → Y, independently of any additive structure.
 
@@ -75,7 +75,7 @@
 
 **Remember:** Taking vertices as objects and finite edge paths as morphisms gives the free category left adjoint to Cat → Quiv.
 
-*True by definition.* Rank \#5741. MSC 18A10 (Graphs, diagram schemes, precategories), 18A40. arXiv math.CT. Level 1: early undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#2240. MSC 18A10 (Graphs, diagram schemes, precategories), 18A40. arXiv math.CT. Level 1: early undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** A quiver is a directed multigraph with vertices and arrows, with no composition or identities. The free category (path category) on a quiver has the same vertices as objects and finite directed paths as morphisms, with empty paths as identities and concatenation as composition.
 
@@ -93,7 +93,7 @@
 
 **Remember:** Identifying isomorphic monomorphisms into A defines subobjects purely by arrows, matching subsets, subgroups, and ideals.
 
-*Makes the theorem clean to state or prove.* Rank \#5772. MSC 18A32 (Factorization systems, substructures, quotient structures, congruences, amalgams), 18A20. arXiv math.CT. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#2967. MSC 18A32 (Factorization systems, substructures, quotient structures, congruences, amalgams), 18A20. arXiv math.CT. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Two monomorphisms m₁ : S₁ ↪︎ A and m₂ : S₂ ↪︎ A are equivalent if each factors through the other (necessarily via an isomorphism S₁ ≅ S₂ over A). A subobject of A is an equivalence class of monomorphisms into A, ordered by factorization; dually, quotient objects are classes of epimorphisms out of A.
 
@@ -111,7 +111,7 @@
 
 **Remember:** In a groupoid every arrow is invertible; viewing a group as a one-object groupoid turns conjugations into natural maps.
 
-*True by definition.* Rank \#1579. MSC 18B40 (Groupoids, semigroupoids, semigroups, groups (viewed as categories)), 20L05. arXiv math.CT, math.GR. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#981. MSC 18B40 (Groupoids, semigroupoids, semigroups, groups (viewed as categories)), 20L05. arXiv math.CT, math.GR. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A groupoid is a category in which every morphism is an isomorphism. A group G is canonically identified with the one-object groupoid BG whose single object has automorphism group G under composition.
 
@@ -129,7 +129,7 @@
 
 **Remember:** Viewing a poset as a thin category makes any complete join-semilattice gain meets as right adjoints for free.
 
-*True by definition.* Rank \#8410. MSC 18B35 (Preorders, orders, domains and lattices (viewed as categories)), 06B23. arXiv math.CT, math.RA. Level 1: early undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#4287. MSC 18B35 (Preorders, orders, domains and lattices (viewed as categories)), 06B23. arXiv math.CT, math.RA. Level 1: early undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** Let f be a monotone map between ordered sets. A right adjoint of f is a monotone map g in the other direction such that f(x) ≤ y exactly when x ≤ g(y).
 
@@ -149,7 +149,7 @@
 
 **Remember:** Requiring im(f) = ker(g) in 0 → A → B → C → 0 makes rank–nullity add dimensions and multiply group orders.
 
-*True by definition.* Rank \#562. MSC 18E10 (Abelian categories, Grothendieck categories), 16D10. arXiv math.AC, math.CT. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#83. MSC 18E10 (Abelian categories, Grothendieck categories), 16D10. arXiv math.AC, math.CT. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A sequence of modules and module maps … → A → B → C → … is exact at B if the image of A → B equals the kernel of B → C. It is exact if it is exact at every place. A short exact sequence is an exact sequence 0 → A → B → C → 0. With f : A → B and g : B → C, this says three things: f is one-to-one, g is onto, and the image of f is the kernel of g. So f(A) ≅ A is a submodule of B, and C ≅ B/f(A).
 
@@ -165,7 +165,7 @@
 
 **Remember:** Natural maps from Hom(A, −) to F correspond to elements of F(A), so probing by Hom embeds any category faithfully.
 
-*True by definition.* Rank \#8. MSC 18A25 (Functor categories, comma categories), 18A22. arXiv math.CT. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#162. MSC 18A25 (Functor categories, comma categories), 18A22. arXiv math.CT. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** For an object A of a locally small category C, the representable functor h<sup>A</sup> = Hom(A, −) sends X to Hom(A, X). The Yoneda embedding sends A to h<sup>A</sup> (or contravariantly to Hom(−, A)) in the functor category Set<sup>C</sup>.
 
@@ -184,7 +184,7 @@
 
 **Remember:** Natural bijections Hom(FX, Y) ≅ Hom(X, GY) make right adjoints preserve limits and left adjoints preserve colimits.
 
-*True by definition. Confidence: medium.* Rank \#9. MSC 18A40 (Adjoint functors (universal constructions, reflective subcategories, Kan extensions, etc.)), 18A35. arXiv math.CT. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*True by definition. Confidence: medium.* Rank \#601. MSC 18A40 (Adjoint functors (universal constructions, reflective subcategories, Kan extensions, etc.)), 18A35. arXiv math.CT. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** L is left adjoint to R if there are bijections Hom(LX,Y) ≅ Hom(X,RY) for every X and Y, natural in both.
 
@@ -202,7 +202,7 @@
 
 **Remember:** Requiring α<sub>Y</sub> ∘ F(f) = G(f) ∘ α<sub>X</sub> for all arrows f separates coordinate-free V ≅ V\*\* from basis-dependent V ≅ V\*.
 
-*Makes the theorem clean to state or prove.* Rank \#190. MSC 18A23 (Natural morphisms, dinatural morphisms), 15A03. arXiv math.CT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#49. MSC 18A23 (Natural morphisms, dinatural morphisms), 15A03. arXiv math.CT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A natural transformation between functors F and G from C to D picks a map αₓ from F(x) to G(x) for each object x of C. These maps commute with every arrow: G(f)αₓ = αᵧF(f) for each f from x to y. It is a natural isomorphism when every αₓ is invertible.
 
@@ -220,7 +220,7 @@
 
 **Remember:** A pullback is the universal square over X → Z ← Y, so adjacent pullback squares paste automatically.
 
-*True by definition.* Rank \#638. MSC 18A30 (Limits and colimits (products, sums, directed limits, pushouts, fiber products, equalizers, kernels, ends and coends, etc.)). arXiv math.CT. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#172. MSC 18A30 (Limits and colimits (products, sums, directed limits, pushouts, fiber products, equalizers, kernels, ends and coends, etc.)). arXiv math.CT. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** The pullback of two arrows f : X → Z and g : Y → Z is an object P = X ×<sub>Z</sub> Y with projections to X and Y forming a commuting square, such that every commuting square over f and g factors uniquely through P.
 
@@ -239,7 +239,7 @@
 
 **Remember:** Asking FG ≅ id and GF ≅ id naturally makes equivalence coincide with fully faithful and essentially surjective.
 
-*Rules out counterexamples.* Rank \#646. MSC 18A22 (Special properties of functors (faithful, full, etc.)). arXiv math.CT. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#485. MSC 18A22 (Special properties of functors (faithful, full, etc.)). arXiv math.CT. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A functor F : C → D is an equivalence of categories if there is a functor G : D → C with natural isomorphisms FG ≅ id<sub>D</sub> and GF ≅ id<sub>C</sub>. It is fully faithful if it induces bijections on all Hom-sets, and essentially surjective if every object of D is isomorphic to some F(c).
 
@@ -257,7 +257,7 @@
 
 **Remember:** Cocones over all finite subdiagrams make filtered colimits commute with finite limits in Set and stay exact in Mod-R.
 
-*Rules out counterexamples.* Rank \#1284. MSC 18A30 (Limits and colimits (products, sums, directed limits, pushouts, fiber products, equalizers, kernels, ends and coends, etc.)), 18A35. arXiv math.CT. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#319. MSC 18A30 (Limits and colimits (products, sums, directed limits, pushouts, fiber products, equalizers, kernels, ends and coends, etc.)), 18A35. arXiv math.CT. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A small category J is filtered if it is nonempty, every pair of objects admits maps into a common object, and every parallel pair of arrows is equalized by some arrow; equivalently, every finite diagram in J admits a cocone. A filtered colimit (generalizing direct limits over directed sets) is a colimit over a filtered category.
 
@@ -275,7 +275,7 @@
 
 **Remember:** Viewing lim<sub>I</sub> as right adjoint to constant diagrams forces I-limits and J-limits to commute by limit preservation.
 
-*True by definition.* Rank \#1733. MSC 18A35 (Categories admitting limits (complete categories), functors preserving limits, completions), 18A40. arXiv math.CT. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#1361. MSC 18A35 (Categories admitting limits (complete categories), functors preserving limits, completions), 18A40. arXiv math.CT. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** For a small category I, the limit functor on I-shaped diagrams in C is a right adjoint to the constant-diagram functor from C.
 
@@ -291,7 +291,7 @@
 
 **Remember:** Left exact functors keep kernels and right exact ones keep cokernels, matching Hom(M, −) and M ⊗ − immediately.
 
-*True by definition.* Rank \#2116. MSC 18A22 (Special properties of functors (faithful, full, etc.)), 18E10, 16D40. arXiv math.CT, math.AC. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#800. MSC 18A22 (Special properties of functors (faithful, full, etc.)), 18E10, 16D40. arXiv math.CT, math.AC. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A sequence of modules is exact if at each place the image of the map coming in equals the kernel of the map going out. Let F be an additive functor between categories of modules: it sends modules to modules and maps to maps, and it keeps composites, identity maps and sums of maps. F is left exact if for every short exact sequence 0 → A → B → C → 0 the sequence 0 → F(A) → F(B) → F(C) is exact. F is right exact if F(A) → F(B) → F(C) → 0 is exact. F is exact if it is both.
 
@@ -309,7 +309,7 @@
 
 **Remember:** Naturality makes horizontal and vertical composition of natural transformations interchange, turning Cat into a 2-category.
 
-*True by definition.* Rank \#2738. MSC 18A23 (Natural morphisms, dinatural morphisms), 18N10. arXiv math.CT. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#370. MSC 18A23 (Natural morphisms, dinatural morphisms), 18N10. arXiv math.CT. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Given natural transformations α : F ⇒ F′ : C → D and β : G ⇒ G′ : D → E, their horizontal composite β ∗ α : GF ⇒ G′F′ has components β<sub>F′c</sub> ∘ G(α<sub>c</sub>) = G′(α<sub>c</sub>) ∘ β<sub>Fc</sub>. Together with vertical composition (β′ ∘ β) and (α′ ∘ α), it satisfies the interchange law (β′ ∘ β) ∗ (α′ ∘ α) = (β′ ∗ α′) ∘ (β ∗ α).
 
@@ -327,7 +327,7 @@
 
 **Remember:** Making arrows F(a) → G(b) objects of (F ↓ G) turns universal arrows into initial objects and unifies slices.
 
-*Makes the theorem clean to state or prove.* Rank \#4258. MSC 18A25 (Functor categories, comma categories), 18A30. arXiv math.CT. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#2646. MSC 18A25 (Functor categories, comma categories), 18A30. arXiv math.CT. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Given functors F : A → C and G : B → C, the comma category (F ↓ G) has triples (a, b, f : F(a) → G(b)) as objects and commuting squares (u : a → a′, v : b → b′) as morphisms. Choosing one functor to pick a single object yields slice and coslice categories.
 
@@ -345,7 +345,7 @@
 
 **Remember:** Defining a regular epimorphism as a coequalizer forces any monic regular epimorphism to be an isomorphism.
 
-*Rules out counterexamples.* Rank \#5959. MSC 18A20 (Epimorphisms, monomorphisms, special classes of morphisms, null morphisms), 18A30. arXiv math.CT. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#3962. MSC 18A20 (Epimorphisms, monomorphisms, special classes of morphisms, null morphisms), 18A30. arXiv math.CT. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An epimorphism f : X → Y is regular if it is the coequalizer of some pair of parallel morphisms g, h : W ⇉ X. Unlike general epimorphisms such as ℤ ↪︎ ℚ in rings or dense maps in Hausdorff spaces, regular epimorphisms capture quotient maps.
 
@@ -363,7 +363,7 @@
 
 **Remember:** A left adjoint reflector preserves colimits, so any reflective subcategory gets colimits by reflecting ambient ones.
 
-*True by definition. Confidence: medium.* Rank \#5994. MSC 18A40 (Adjoint functors (universal constructions, reflective subcategories, Kan extensions, etc.)), 18A35. arXiv math.CT. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*True by definition. Confidence: medium.* Rank \#2132. MSC 18A40 (Adjoint functors (universal constructions, reflective subcategories, Kan extensions, etc.)), 18A35. arXiv math.CT. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** A full subcategory D of C is reflective if every object X of C admits a map X → RX with RX in D. Every map from X to an object of D must factor uniquely through this map.
 
@@ -379,7 +379,7 @@
 
 **Remember:** A skeleton keeps one object per isomorphism class, so two categories are equivalent iff their skeletons are isomorphic.
 
-*Makes the theorem clean to state or prove.* Rank \#6829. MSC 18A22 (Special properties of functors (faithful, full, etc.)), 18A05. arXiv math.CT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#4657. MSC 18A22 (Special properties of functors (faithful, full, etc.)), 18A05. arXiv math.CT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A category is skeletal if isomorphic objects are equal. A skeleton of a category C is a full, skeletal subcategory that is equivalent to C, obtained by choosing one representative from each isomorphism class of objects.
 
@@ -397,7 +397,7 @@
 
 **Remember:** Treating the terminal object as the empty product reduces all finite limits to products and equalizers or pullbacks.
 
-*Makes the theorem clean to state or prove.* Rank \#7649. MSC 18A30 (Limits and colimits (products, sums, directed limits, pushouts, fiber products, equalizers, kernels, ends and coends, etc.)). arXiv math.CT. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#1125. MSC 18A30 (Limits and colimits (products, sums, directed limits, pushouts, fiber products, equalizers, kernels, ends and coends, etc.)). arXiv math.CT. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A terminal object receives exactly one arrow from each object. This is the universal property of the product of the empty family.
 
@@ -417,7 +417,7 @@
 
 **Remember:** A conservative functor reflects isomorphisms, so bijective homomorphisms of monadic algebras are automatically isomorphisms.
 
-*True by definition.* Rank \#8607. MSC 18A22 (Special properties of functors (faithful, full, etc.)), 18C15. arXiv math.CT. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#6209. MSC 18A22 (Special properties of functors (faithful, full, etc.)), 18C15. arXiv math.CT. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A functor F : C → D is conservative if it reflects isomorphisms: whenever F(f) is an isomorphism in D, the original morphism f is already an isomorphism in C.
 
@@ -435,7 +435,7 @@
 
 **Remember:** Adjoining formal images (X, e) of idempotents e² = e creates a universal completion where every idempotent splits.
 
-*True by definition.* Rank \#9302. MSC 18A35 (Categories admitting limits (complete categories), functors preserving limits, completions). arXiv math.CT. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#8466. MSC 18A35 (Categories admitting limits (complete categories), functors preserving limits, completions). arXiv math.CT. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The Karoubi envelope of C has objects (X,e) with e² = e on X. An arrow from (X,e) to (Y,f) is an arrow u in C satisfying fue = u. Composition comes from C, and e serves as the identity on (X,e).
 
@@ -451,7 +451,7 @@
 
 **Remember:** Taking binary relations as morphisms with converse as a dagger makes Rel self-dual and compact closed with self-dual objects.
 
-*True by definition.* Rank \#7683. MSC 18B10 (Categories of spans/cospans, relations, or partial maps), 18M10. arXiv math.CT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4194. MSC 18B10 (Categories of spans/cospans, relations, or partial maps), 18M10. arXiv math.CT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The category Rel has sets as objects and binary relations R ⊆ A × B as morphisms, composed by relational composition S ∘ R. Reversing pairs defines an identity-on-objects involution R ↦ R<sup>T</sup> called the converse or dagger.
 
@@ -469,7 +469,7 @@
 
 **Remember:** A faithful functor to Set defines concrete structured sets, letting Freyd prove hTop admits no such functor.
 
-*Makes the theorem clean to state or prove.* Rank \#7715. MSC 18B15 (Embedding theorems, universal categories), 18A22. arXiv math.CT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#3666. MSC 18B15 (Embedding theorems, universal categories), 18A22. arXiv math.CT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A concrete category is a pair (C, U) where U : C → Set is a faithful functor, thought of as assigning each object an underlying set and each morphism a structure-preserving function. A category is concretizable if it admits at least one faithful functor to Set.
 
@@ -487,7 +487,7 @@
 
 **Remember:** Summing 1/\|Aut(x)\| over orbits of the action groupoid X//G makes \|X//G\| = \|X\|/\|G\| even for non-free actions.
 
-*True by definition. Confidence: medium.* Rank \#8634. MSC 18B40 (Groupoids, semigroupoids, semigroups, groups (viewed as categories)), 20L05. arXiv math.CT, math.CO. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
+*True by definition. Confidence: medium.* Rank \#6044. MSC 18B40 (Groupoids, semigroupoids, semigroups, groups (viewed as categories)), 20L05. arXiv math.CT, math.CO. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The cardinality of a finite groupoid is the sum of 1/\|Aut(x)\| over one representative x of each isomorphism class. The action groupoid X//G of a group G on a set X has the points of X as objects. Each g in G gives an arrow x → gx.
 
@@ -503,7 +503,7 @@
 
 **Remember:** Cutting off a prefix u from a language S defines u⁻¹S, endowing all languages with the final DFA coalgebra structure.
 
-*True by definition.* Rank \#9335. MSC 18B20 (Categories of machines, automata), 68Q45. arXiv cs.FL, math.CT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#6838. MSC 18B20 (Categories of machines, automata), 68Q45. arXiv cs.FL, math.CT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For a formal language S ⊆ Σ\* and a string u ∈ Σ\*, the Brzozowski derivative is u⁻¹S = {v ∈ Σ\* \| uv ∈ S}. Pairing acceptance (ε ∈ S) with the letter derivatives a ↦ a⁻¹S equips the set of all languages with a deterministic automaton structure.
 
@@ -521,7 +521,7 @@
 
 **Remember:** Encoding left M-actions as functors BM → Set automatically makes M-sets a topos with invariant-subset classifier.
 
-*True by definition.* Rank \#9367. MSC 18B25 (Topoi), 37B02. arXiv math.CT, math.DS. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#6453. MSC 18B25 (Topoi), 37B02. arXiv math.CT, math.DS. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Regard a monoid M as a one-object category B whose composition is multiplication. A left M-action is a functor B → Set, and an equivariant map is a natural transformation.
 
@@ -537,7 +537,7 @@
 
 **Remember:** Requiring A × B + A × C ≅ A × (B + C) holds for free whenever A × − is a left adjoint, as in every CCC with sums.
 
-*True by definition.* Rank \#9398. MSC 18B50 (Extensive, distributive, and adhesive categories), 18D15. arXiv math.CT. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#10291. MSC 18B50 (Extensive, distributive, and adhesive categories), 18D15. arXiv math.CT. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** A category with finite products and finite coproducts is distributive if the canonical morphisms A × B + A × C → A × (B + C) and 0 → A × 0 are isomorphisms for all objects A, B, C.
 
@@ -555,7 +555,7 @@
 
 **Remember:** Requiring maps 1 → A to separate parallel arrows f ≠ g lets morphisms be tested pointwise as in Set.
 
-*True by definition.* Rank \#10087. MSC 18B05 (Categories of sets, characterizations), 18B25. arXiv math.CT. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#10870. MSC 18B05 (Categories of sets, characterizations), 18B25. arXiv math.CT. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A category with a terminal object 1 is well-pointed if for every pair of distinct parallel morphisms f, g : A → B there exists a global element p : 1 → A such that f ∘ p ≠ g ∘ p (i.e., 1 is a separator).
 
@@ -573,7 +573,7 @@
 
 **Remember:** Matching types with objects and function types with exponentials makes CCCs the exact semantics of simply typed λ-calculus.
 
-*Makes the theorem clean to state or prove.* Rank \#997. MSC 18C50 (Categorical semantics of formal languages), 03B40, 18D15. arXiv math.CT, cs.LO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#223. MSC 18C50 (Categorical semantics of formal languages), 03B40, 18D15. arXiv math.CT, cs.LO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Curry–Howard–Lambek correspondence identifies propositions of intuitionistic propositional logic with types of the simply typed λ-calculus and objects of a cartesian closed category, while proofs, λ-terms, and morphisms correspond under currying and evaluation.
 
@@ -591,7 +591,7 @@
 
 **Remember:** Defining multiplication, unit, and inverse as arrows makes Hom(−, G) group-valued and group objects in Grp abelian.
 
-*True by definition.* Rank \#2134. MSC 18C40 (Structured objects in a category (group objects, etc.)), 18A30. arXiv math.CT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1653. MSC 18C40 (Structured objects in a category (group objects, etc.)), 18A30. arXiv math.CT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In a category C with finite products, a group object is an object G with morphisms m : G × G → G, e : 1 → G, and inv : G → G satisfying the associative, unit, and inverse diagrams. Equivalently, Hom(−, G) lifts to a functor C<sup>op</sup> → Grp.
 
@@ -609,7 +609,7 @@
 
 **Remember:** Defining Y<sup>X</sup> as right adjoint to − × X makes currying natural and closes exponentiable objects under products.
 
-*True by definition.* Rank \#1311. MSC 18D15 (Closed categories (closed monoidal and Cartesian closed categories, etc.)), 18A40. arXiv math.CT. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#1020. MSC 18D15 (Closed categories (closed monoidal and Cartesian closed categories, etc.)), 18A40. arXiv math.CT. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** In a category with binary products, an exponential Yᴬ represents maps X × A → Y. This means that Hom(X,Yᴬ) ≅ Hom(X × A,Y) naturally in every X.
 
@@ -625,7 +625,7 @@
 
 **Remember:** Requiring Hom(A ⊗ B, C) ≅ Hom(A, B ⇒ C) makes tensoring a left adjoint, forcing ⊗ to preserve all colimits automatically.
 
-*True by definition.* Rank \#1337. MSC 18D15 (Closed categories (closed monoidal and Cartesian closed categories, etc.)), 18M05. arXiv math.CT. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#2063. MSC 18D15 (Closed categories (closed monoidal and Cartesian closed categories, etc.)), 18M05. arXiv math.CT. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** A monoidal category (C, ⊗, I) is closed if for every object B the tensor functor − ⊗ B has a right adjoint B ⇒ − (the internal Hom), giving natural currying bijections Hom(A ⊗ B, C) ≅ Hom(A, B ⇒ C).
 
@@ -643,7 +643,7 @@
 
 **Remember:** Having either a left inverse tf = id or right inverse gs = id immediately splits 0 → A → B → C → 0 as B ≅ A ⊕ C.
 
-*True by definition.* Rank \#1762. MSC 18E10 (Abelian categories, Grothendieck categories), 16D10, 20E22. arXiv math.AC, math.CT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#2403. MSC 18E10 (Abelian categories, Grothendieck categories), 16D10, 20E22. arXiv math.AC, math.CT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A short exact sequence of modules 0 → A → B → C → 0 has maps f : A → B and g : B → C, with f one-to-one, g onto, and the image of f equal to the kernel of g. It splits if an isomorphism B ≅ A ⊕ C turns f into the inclusion a ↦ (a, 0) and g into the projection (a, c) ↦ c. A left splitting is a map t : B → A with tf = id. A right splitting is a map s : C → B with gs = id.
 
@@ -661,7 +661,7 @@
 
 **Remember:** Abelian Hom-groups with bilinear composition turn rings into one-object Ab-categories and modules into additive functors.
 
-*True by definition.* Rank \#3399. MSC 18E05 (Preadditive, additive categories), 18D20, 16D90. arXiv math.CT, math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2366. MSC 18E05 (Preadditive, additive categories), 18D20, 16D90. arXiv math.CT, math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A preadditive category (or Ab-category) is a category enriched over abelian groups: each Hom(A, B) is an abelian group and composition is bilinear, distributing over addition on both sides.
 
@@ -679,7 +679,7 @@
 
 **Remember:** Asking finite products and coproducts to coincide forces a unique commutative monoid law on every Hom-set.
 
-*True by definition.* Rank \#6024. MSC 18E05 (Preadditive, additive categories), 18A30. arXiv math.CT. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#6648. MSC 18E05 (Preadditive, additive categories), 18A30. arXiv math.CT. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** A semiadditive category has a zero object, finite products and finite coproducts, and the two agree. That is, each canonical map A⊔B → A×B, with identities on the diagonal and zero maps off it, is invertible. So A⊕B is both, with a diagonal A → A⊕A and a codiagonal A⊕A → A.
 
@@ -697,7 +697,7 @@
 
 **Remember:** Requiring a simple object to be nonzero forces every nonzero endomorphism to be invertible, giving a division ring.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#6060. MSC 18E10 (Abelian categories, Grothendieck categories), 16D60. arXiv math.CT, math.RA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples. Confidence: medium.* Rank \#4653. MSC 18E10 (Abelian categories, Grothendieck categories), 16D60. arXiv math.CT, math.RA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** In an abelian category, a simple object is a nonzero object having only the zero subobject and the whole object as subobjects.
 
@@ -713,7 +713,7 @@
 
 **Remember:** Because every mono is a kernel and every epi a cokernel in an abelian category, any monic epic map is an isomorphism.
 
-*Rules out counterexamples.* Rank \#6092. MSC 18E10 (Abelian categories, Grothendieck categories), 18A20. arXiv math.CT. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#4741. MSC 18E10 (Abelian categories, Grothendieck categories), 18A20. arXiv math.CT. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An abelian category is an additive category with kernels and cokernels in which every monomorphism is a kernel and every epimorphism is a cokernel.
 
@@ -733,7 +733,7 @@
 
 **Remember:** A split short exact sequence is isomorphic to A → A ⊕ C → C, and additive functors keep biproducts automatically.
 
-*True by definition. Confidence: medium.* Rank \#6867. MSC 18E05 (Preadditive, additive categories), 18E10. arXiv math.KT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition. Confidence: medium.* Rank \#8625. MSC 18E05 (Preadditive, additive categories), 18E10. arXiv math.KT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A short exact sequence is split if it is isomorphic to A → A ⊕ C → C, with the inclusion of A and the projection onto C. So a split sequence is a direct sum together with its structure maps.
 
@@ -749,7 +749,7 @@
 
 **Remember:** A sheaf glues compatible local sections uniquely over covers, so sheaf morphisms are tested on stalks.
 
-*True by definition.* Rank \#28. MSC 18F20 (Presheaves and sheaves, stacks, descent conditions (category-theoretic aspects)), 14F06, 54B40. arXiv math.AG, math.CT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#105. MSC 18F20 (Presheaves and sheaves, stacks, descent conditions (category-theoretic aspects)), 14F06, 54B40. arXiv math.AG, math.CT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A presheaf F on a topological space assigns data F(U) to each open set U with restriction maps. It is a sheaf if for every open cover {U<sub>i</sub>} of U, sections agreeing on every U<sub>i</sub> are equal (locality), and pairwise compatible sections on the U<sub>i</sub> glue to a section on U (gluing).
 
@@ -768,7 +768,7 @@
 
 **Remember:** Modding out \[B\] = \[A\] + \[C\] for short exact sequences makes Euler characteristics and Riemann–Roch homomorphisms.
 
-*Makes the theorem clean to state or prove.* Rank \#1016. MSC 18F30 (Grothendieck groups (category-theoretic aspects)), 14C40. arXiv math.AG, math.KT. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove.* Rank \#1030. MSC 18F30 (Grothendieck groups (category-theoretic aspects)), 14C40. arXiv math.AG, math.KT. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** The Grothendieck group K₀(X) is the abelian group generated by the classes \[A\] of coherent sheaves A on X. It has one relation \[B\] = \[A\] + \[C\] for each short exact sequence 0 → A → B → C → 0.
 
@@ -789,7 +789,7 @@
 
 **Remember:** Requiring stalk maps to be local ring homomorphisms makes Spec right adjoint to Γ and dualizes affine schemes to rings.
 
-*Rules out counterexamples.* Rank \#1034. MSC 18F05 (Local categories and functors), 14A15. arXiv math.AG, math.CT. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*Rules out counterexamples.* Rank \#266. MSC 18F05 (Local categories and functors), 14A15. arXiv math.AG, math.CT. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** A locally ringed space is a topological space with a sheaf of commutative rings whose stalks are all local rings. A morphism of locally ringed spaces is a map of ringed spaces whose induced homomorphisms on stalks carry the maximal ideal into the maximal ideal.
 
@@ -808,7 +808,7 @@
 
 **Remember:** Defining homology as ker ∂ / im ∂ when ∂² = 0 cancels boundaries in pairs, keeping ∑(−1)ⁿ dim C<sub>n</sub> = ∑(−1)ⁿ dim H<sub>n</sub>.
 
-*True by definition. Confidence: medium.* Rank \#142. MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 55U15. arXiv math.AT, math.KT. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition. Confidence: medium.* Rank \#6. MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 55U15. arXiv math.AT, math.KT. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A chain complex C is a sequence of modules Cₙ, one for each integer n, with maps ∂ : Cₙ → Cₙ₋₁, called boundary maps, such that ∂∂ = 0. A cycle is an element of the kernel Zₙ of ∂ on Cₙ. A boundary is an element of the image Bₙ of ∂ : Cₙ₊₁ → Cₙ. Since ∂∂ = 0, every boundary is a cycle. The n-th homology group is Hₙ(C) = Zₙ/Bₙ. The complex is bounded if only finitely many Cₙ are nonzero.
 
@@ -827,7 +827,7 @@
 
 **Remember:** Chasing cycles across 0 → A → B → C → 0 builds a connecting map H<sub>n</sub>(C) → H<sub>n−1</sub>(A) yielding a long exact sequence.
 
-*Makes the theorem clean to state or prove.* Rank \#465. MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 18E10, 55N10. arXiv math.AT, math.KT. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#696. MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 18E10, 55N10. arXiv math.AT, math.KT. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A short exact sequence of chain complexes 0 → A → B → C → 0 is a sequence of chain maps that is short exact in every degree n. The connecting homomorphism δ : H<sub>n</sub>(C) → H<sub>n−1</sub>(A) lifts a cycle c ∈ C<sub>n</sub> to B<sub>n</sub>, applies ∂B, and pulls back into A{n−1}.
 
@@ -848,7 +848,7 @@
 
 **Remember:** Calling I injective when Hom(−, I) is exact makes right adjoints of exact functors preserve injectives.
 
-*True by definition.* Rank \#1359. MSC 18G05 (Projectives and injectives (category-theoretic aspects)), 18A40. arXiv math.KT. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#1742. MSC 18G05 (Projectives and injectives (category-theoretic aspects)), 18A40. arXiv math.KT. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** An object I is injective if the functor Hom(−,I) of maps into I is exact.
 
@@ -864,7 +864,7 @@
 
 **Remember:** Imposing just the pentagon and triangle axioms makes every formal diagram of associators and unitors commute.
 
-*Rules out counterexamples.* Rank \#474. MSC 18M05 (Monoidal categories, symmetric monoidal categories). arXiv math.CT. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#687. MSC 18M05 (Monoidal categories, symmetric monoidal categories). arXiv math.CT. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A formal monoidal diagram has bracketed words in variables and the unit as vertices, and composites and tensors of identities, associators, unitors and their inverses as arrows. Its vertices are words, not objects, so two different bracketings stay different even when they evaluate to the same object (our own).
 
@@ -882,7 +882,7 @@
 
 **Remember:** Compatible comultiplication, counit, and antipode on an algebra make its module category rigid monoidal automatically.
 
-*True by definition.* Rank \#2157. MSC 18M80 (Species, Hopf monoids, operads in combinatorics), 16T05, 18M05. arXiv math.QA, math.CT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#265. MSC 18M80 (Species, Hopf monoids, operads in combinatorics), 16T05, 18M05. arXiv math.QA, math.CT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Hopf algebra over a field k is a bialgebra (an associative unital algebra and coassociative counital coalgebra whose coproduct and counit are algebra maps) equipped with an antipode S: H → H satisfying μ(S ⊗ id)Δ = ηε = μ(id ⊗ S)Δ.
 
@@ -901,7 +901,7 @@
 
 **Remember:** Giving F coherence maps FA ⊗ FB → F(A ⊗ B) and I → FI—even non-invertible—lets F transport every monoid object automatically.
 
-*True by definition.* Rank \#2762. MSC 18M05 (Monoidal categories, symmetric monoidal categories), 18A22. arXiv math.CT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1884. MSC 18M05 (Monoidal categories, symmetric monoidal categories), 18A22. arXiv math.CT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A lax monoidal functor F: C → D between monoidal categories is a functor equipped with a unit map I<sub>D</sub> → F(I<sub>C</sub>) and natural maps φ<sub>A,B</sub>: F(A) ⊗ F(B) → F(A ⊗ B) coherent with associators and unitors.
 
@@ -920,7 +920,7 @@
 
 **Remember:** Lifting power series to functors on finite bijections turns series identities into natural isomorphisms.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10611. MSC 18M80 (Species, Hopf monoids, operads in combinatorics), 05A15. arXiv math.CO, math.CT. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#7373. MSC 18M80 (Species, Hopf monoids, operads in combinatorics), 05A15. arXiv math.CO, math.CT. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A species F assigns to each finite set the finite set of structures of some kind on it, and to each bijection the relabelling of structures. Its exponential generating function is ∑ₙ \|F(n)\| xⁿ/n!, which counts the labelled structures on n-element sets. The composition F∘G, for G with no empty structure, puts a G-structure on each block of a partition and an F-structure on the set of blocks.
 
@@ -938,7 +938,7 @@
 
 **Remember:** Defining left and right Kan extensions as adjoints to precomposition unifies limits, adjoints, and Yoneda at once.
 
-*True by definition. Confidence: medium.* Rank \#539. MSC 18A40 (Adjoint functors (universal constructions, reflective subcategories, Kan extensions, etc.)), 18F20. arXiv math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition. Confidence: medium.* Rank \#4081. MSC 18A40 (Adjoint functors (universal constructions, reflective subcategories, Kan extensions, etc.)), 18F20. arXiv math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** For a functor F between small categories, left Kan extension of Set-valued functors along F is left adjoint to restriction along F.
 
@@ -954,7 +954,7 @@
 
 **Remember:** Every presheaf is a colimit of representables, so maps C → D extend uniquely to colimit-preserving functors on PSh(C).
 
-*Makes the theorem clean to state or prove.* Rank \#892. MSC 18A25 (Functor categories, comma categories), 18A35, 18A40. arXiv math.CT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#2926. MSC 18A25 (Functor categories, comma categories), 18A35, 18A40. arXiv math.CT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a small category C, the presheaf category PSh(C) = Fun(C<sup>op</sup>, Set) receives the Yoneda embedding y : C → PSh(C). A presheaf F is canonically the colimit of representables y(c) indexed by its category of elements ∫F.
 
@@ -972,7 +972,7 @@
 
 **Remember:** A transitive set closed under pairs, powersets, and indexed unions forms a universe where all U-small sets form a set.
 
-*Rules out counterexamples.* Rank \#3618. MSC 18A15 (Foundations, relations to logic and deductive systems), 03E55. arXiv math.CT, math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#4984. MSC 18A15 (Foundations, relations to logic and deductive systems), 03E55. arXiv math.CT, math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Grothendieck universe U is a transitive set closed under unordered pairs, power sets, and unions indexed by elements of U. Sets belonging to U are called U-small, and the axiom of universes posits that every set lies in some Grothendieck universe.
 
@@ -990,7 +990,7 @@
 
 **Remember:** Defining the end ∫<sub>c</sub> F(c, c) as a right adjoint makes iterated ends commute and expresses natural maps as ends.
 
-*True by definition. Confidence: medium.* Rank \#7073. MSC 18A30 (Limits and colimits (products, sums, directed limits, pushouts, fiber products, equalizers, kernels, ends and coends, etc.)), 18A23. arXiv math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition. Confidence: medium.* Rank \#7442. MSC 18A30 (Limits and colimits (products, sums, directed limits, pushouts, fiber products, equalizers, kernels, ends and coends, etc.)), 18A23. arXiv math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A wedge from an object X to a functor T: Cᵒᵖ×C → D is a family of maps π<sub>c</sub>: X → T(c,c), one for each object c. The family must satisfy T(c,f)π<sub>c</sub> = T(f,d)π<sub>d</sub> for every f: c → d. The end of T is the universal wedge: maps from X to the end correspond naturally to wedges from X.
 
@@ -1006,7 +1006,7 @@
 
 **Remember:** Factoring arrows as M ∘ E with unique diagonal fillers makes both classes closed and factorizations functorial.
 
-*True by definition.* Rank \#7102. MSC 18A32 (Factorization systems, substructures, quotient structures, congruences, amalgams). arXiv math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#10787. MSC 18A32 (Factorization systems, substructures, quotient structures, congruences, amalgams). arXiv math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** An orthogonal factorization system (E, M) on a category consists of two morphism classes closed under isomorphism such that every arrow factors as m ∘ e (e ∈ E, m ∈ M) and every commuting square with e ∈ E on the left and m ∈ M on the right admits a unique diagonal filler.
 
@@ -1024,7 +1024,7 @@
 
 **Remember:** Requiring nested transition images to stabilize (not surject) kills lim¹ so inverse limits stay right exact.
 
-*Rules out counterexamples.* Rank \#9578. MSC 18A30 (Limits and colimits (products, sums, directed limits, pushouts, fiber products, equalizers, kernels, ends and coends, etc.)), 18G10. arXiv math.CT, math.AC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#1489. MSC 18A30 (Limits and colimits (products, sums, directed limits, pushouts, fiber products, equalizers, kernels, ends and coends, etc.)), 18G10. arXiv math.CT, math.AC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An inverse system (Aᵢ) is Mittag-Leffler if the images in each Aᵢ stop shrinking. That is, for every i some j ≥ i has the same image in Aᵢ as every Aₖ with k ≥ j.
 
@@ -1044,7 +1044,7 @@
 
 **Remember:** Pairing presheaves and copresheaves via natural maps to representables makes O ⊣ Spec hold by swapping variables.
 
-*True by definition. Confidence: medium.* Rank \#9603. MSC 18A40 (Adjoint functors (universal constructions, reflective subcategories, Kan extensions, etc.)), 18A25. arXiv math.CT. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition. Confidence: medium.* Rank \#12645. MSC 18A40 (Adjoint functors (universal constructions, reflective subcategories, Kan extensions, etc.)), 18A25. arXiv math.CT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** For a small category C, the functions on a presheaf X are O(X)(c) = Nat(X, C(−,c)), its natural transformations into representables. The points of a copresheaf A are Spec(A)(c) = Nat(A, C(c,−)), its natural transformations into corepresentables.
 
@@ -1062,7 +1062,7 @@
 
 **Remember:** Witnessing a coequalizer by pure equational sections forces every functor to preserve it, powering Beck monadicity.
 
-*True by definition.* Rank \#10289. MSC 18A30 (Limits and colimits (products, sums, directed limits, pushouts, fiber products, equalizers, kernels, ends and coends, etc.)). arXiv math.CT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#6962. MSC 18A30 (Limits and colimits (products, sums, directed limits, pushouts, fiber products, equalizers, kernels, ends and coends, etc.)). arXiv math.CT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A split coequalizer of f, g: A → B is an arrow e: B → C with ef = eg and two further arrows. These are s: C → B and t: B → A, and they satisfy es = id<sub>C</sub>, ft = id<sub>B</sub> and gt = se.
 
@@ -1078,7 +1078,7 @@
 
 **Remember:** Sifted diagrams commute with finite products in Set by definition, matching finality of the diagonal D → D × D.
 
-*True by definition.* Rank \#10785. MSC 18A30 (Limits and colimits (products, sums, directed limits, pushouts, fiber products, equalizers, kernels, ends and coends, etc.)), 18A35. arXiv math.CT. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#10704. MSC 18A30 (Limits and colimits (products, sums, directed limits, pushouts, fiber products, equalizers, kernels, ends and coends, etc.)), 18A35. arXiv math.CT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A small category D is sifted if colimits of D-shaped diagrams of sets commute with finite products, including the empty product. A functor is final if restriction along it does not change the colimit of any diagram.
 
@@ -1097,7 +1097,7 @@
 
 **Remember:** Grading a category C by a functor F : C → A (or a monoid of shift autoequivalences) forces composition to multiply degrees.
 
-*True by definition.* Rank \#11554. MSC 18A50 (Graded categories (general)), 18D20. arXiv math.CT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#13051. MSC 18A50 (Graded categories (general)), 18D20. arXiv math.CT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For a category A, an A-graded category is a category C equipped with a functor F : C → A; when A is a monoid or group viewed as a one-object category, each morphism carries a degree in A that multiplies under composition. Concretely, a G-graded abelian category pairs an abelian category with shift functors S<sub>g</sub> satisfying S<sub>1</sub> = id and S<sub>g</sub> S<sub>h</sub> = S<sub>gh</sub>.
 
@@ -1115,7 +1115,7 @@
 
 **Remember:** Requiring object identity types to match isomorphisms turns equivalence of categories into equality in HoTT.
 
-*Makes the theorem clean to state or prove.* Rank \#11934. MSC 18A05 (Definitions and generalizations in theory of categories), 03B38. arXiv math.CT, math.LO. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#8696. MSC 18A05 (Definitions and generalizations in theory of categories), 03B38. arXiv math.CT, math.LO. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A precategory in homotopy type theory is univalent if equality of objects is the same as isomorphism. That is, for all objects a, b, the canonical map from a = b to a ≅ b is an equivalence.
 
@@ -1136,7 +1136,7 @@
 
 **Remember:** A subobject classifier Ω pulls back true : 1 ↪︎ Ω uniquely to every subobject, turning subsets into maps X → Ω.
 
-*True by definition.* Rank \#560. MSC 18B25 (Topoi), 03G30. arXiv math.CT, math.LO. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#138. MSC 18B25 (Topoi), 03G30. arXiv math.CT, math.LO. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** In a category with finite limits, a subobject classifier is a monomorphism true : 1 ↪︎ Ω such that every monomorphism Y ↪︎ X is the pullback of true along a unique characteristic map χ : X → Ω. An elementary topos is a cartesian closed category with finite limits and a subobject classifier.
 
@@ -1155,7 +1155,7 @@
 
 **Remember:** Stating choice as every epimorphism splitting lets a choice function on a 2-element quotient decide any proposition P ∨ ¬P.
 
-*True by definition.* Rank \#2355. MSC 18B25 (Topoi), 03E25, 03G30. arXiv math.CT, math.LO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#4717. MSC 18B25 (Topoi), 03E25, 03G30. arXiv math.CT, math.LO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** In an elementary topos, the external (or internal) axiom of choice states that every epimorphism splits (admits a right inverse). A topos is Boolean when its subobject classifier satisfies the law of excluded middle P ∨ ¬P.
 
@@ -1173,7 +1173,7 @@
 
 **Remember:** A well-pointed topos with a natural numbers object and split epis (ETCS) captures bounded ZFC set theory purely via maps.
 
-*Makes the theorem clean to state or prove.* Rank \#2947. MSC 18B05 (Categories of sets, characterizations), 03E70. arXiv math.CT, math.LO. Level 3: graduate. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove.* Rank \#7486. MSC 18B05 (Categories of sets, characterizations), 03E70. arXiv math.CT, math.LO. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** Lawvere's Elementary Theory of the Category of Sets (ETCS) axiomatizes Set using only sets, functions, and composition: it is a well-pointed elementary topos with a natural numbers object in which every epimorphism splits (axiom of choice).
 
@@ -1191,7 +1191,7 @@
 
 **Remember:** Encoding machines as arrows X → F(X) makes coalgebra maps bisimulations and final coalgebras observable behavior.
 
-*Makes the theorem clean to state or prove.* Rank \#6282. MSC 18B20 (Categories of machines, automata), 18C40, 68Q85. arXiv math.CT, cs.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#7744. MSC 18B20 (Categories of machines, automata), 18C40, 68Q85. arXiv math.CT, cs.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For an endofunctor F : C → C, an F-coalgebra is an object X of states with a transition arrow α : X → F(X), and a coalgebra homomorphism preserves transitions via F(h) ∘ α = β ∘ h. For example, F(X) = P(A × X) gives labelled transition systems and F(X) = 2 × X<sup>A</sup> gives deterministic automata.
 
@@ -1209,7 +1209,7 @@
 
 **Remember:** Dropping monicity from relations gives spans A ← S → B composing by pullback into a bicategory whenever pullbacks exist.
 
-*Makes the theorem clean to state or prove.* Rank \#8850. MSC 18B10 (Categories of spans/cospans, relations, or partial maps), 18A30. arXiv math.CT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#10944. MSC 18B10 (Categories of spans/cospans, relations, or partial maps), 18A30. arXiv math.CT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A span (or roof) from A to B in a category C is an object S with a pair of morphisms A ← S → B. When C has pullbacks, spans A ← S → B and B ← T → C compose via the pullback S ×<sub>B</sub> T.
 
@@ -1227,7 +1227,7 @@
 
 **Remember:** A full reflective subcategory with left-exact reflector is automatically the localization inverting its reflected maps.
 
-*True by definition.* Rank \#9628. MSC 18B25 (Topoi), 18E35, 18A40. arXiv math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#10052. MSC 18B25 (Topoi), 18E35, 18A40. arXiv math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A subtopos of E is a full reflective subcategory whose reflector L preserves finite limits.
 
@@ -1243,7 +1243,7 @@
 
 **Remember:** Demanding C/X × C/Y ≃ C/(X + Y) automatically makes finite coproducts disjoint, universal, and well-behaved under pullback.
 
-*True by definition.* Rank \#9657. MSC 18B50 (Extensive, distributive, and adhesive categories), 18A30. arXiv math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#12606. MSC 18B50 (Extensive, distributive, and adhesive categories), 18A30. arXiv math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A category C with finite coproducts is extensive if it has pullbacks along coproduct injections and for all objects X, Y the coproduct functor + : C/X × C/Y → C/(X + Y) is an equivalence of categories.
 
@@ -1261,7 +1261,7 @@
 
 **Remember:** Decomposing every object into minimal nonzero atoms forces every subobject to be a summand, so the topos is Boolean.
 
-*True by definition.* Rank \#11576. MSC 18B25 (Topoi), 18F10. arXiv math.CT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#11175. MSC 18B25 (Topoi), 18F10. arXiv math.CT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** An atom is a noninitial object whose only subobjects are zero and the whole object. A Grothendieck topos is atomic if every object is a coproduct of atoms.
 
@@ -1277,7 +1277,7 @@
 
 **Remember:** Encoding coverings as one idempotent map j : Ω → Ω lets any elementary topos form its own sheaf subtopos.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11957. MSC 18B25 (Topoi), 18F10. arXiv math.CT, math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11144. MSC 18B25 (Topoi), 18F10. arXiv math.CT, math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Lawvere–Tierney topology on a topos E is an operator j: Ω → Ω on the object of truth values, read as ‘it is locally the case that’. It keeps truth, is idempotent and commutes with ‘and’: j ∘ true = true, j ∘ j = j and j ∘ ∧ = ∧ ∘ (j × j).
 
@@ -1295,7 +1295,7 @@
 
 **Remember:** Representing models of a geometric theory by one topos lets Barr's theorem lift classical proofs constructively.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11979. MSC 18B25 (Topoi), 18F10, 03F65. arXiv math.LO, math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10492. MSC 18B25 (Topoi), 18F10, 03F65. arXiv math.LO, math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A classifying topos for a geometric theory T carries a model U. Pullback of U gives an equivalence between geometric morphisms into this topos and T-models in each Grothendieck topos, naturally in that topos.
 
@@ -1313,7 +1313,7 @@
 
 **Remember:** An allegory adds meet and converse to a category, turning total single-valued relations into adjoints.
 
-*Makes the theorem clean to state or prove.* Rank \#12592. MSC 18B10 (Categories of spans/cospans, relations, or partial maps). arXiv math.CT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#12409. MSC 18B10 (Categories of spans/cospans, relations, or partial maps). arXiv math.CT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An allegory is a category whose Hom-sets are meet-semilattices equipped with an order-preserving involution (converse) R ↦ R° satisfying the modular law (R ∘ S) ∩ T ≤ (R ∩ (T ∘ S°)) ∘ S. It abstracts the category Rel of sets and binary relations.
 
@@ -1331,7 +1331,7 @@
 
 **Remember:** A monad is a monoid in endofunctors whose Eilenberg–Moore algebras are recognized by Beck's split-coequalizer test.
 
-*Makes the theorem clean to state or prove.* Rank \#407. MSC 18C15 (Monads (= standard construction, triple or triad), algebras for monads, homology and derived functors for monads), 18C20. arXiv math.CT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#2409. MSC 18C15 (Monads (= standard construction, triple or triad), algebras for monads, homology and derived functors for monads), 18C20. arXiv math.CT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A monad (T, η, μ) on a category D is an endofunctor T : D → D with natural unit η : id → T and associative multiplication μ : T² → T. An Eilenberg–Moore algebra is an object X with a structure map TX → X compatible with η and μ.
 
@@ -1350,7 +1350,7 @@
 
 **Remember:** Collecting all T-algebras makes C<sup>T</sup> the terminal adjunction for T, factoring every realization via a comparison functor.
 
-*True by definition.* Rank \#2977. MSC 18C20 (Eilenberg-Moore and Kleisli constructions for monads), 18C15. arXiv math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#7483. MSC 18C20 (Eilenberg-Moore and Kleisli constructions for monads), 18C15. arXiv math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** For a monad (T, η, μ) on C, the Eilenberg–Moore category C<sup>T</sup> has T-algebras (x, h : Tx → x) satisfying h ∘ η<sub>x</sub> = id and h ∘ Th = h ∘ μ<sub>x</sub> as objects, and algebra-preserving arrows as morphisms. Free algebras (TX, μ<sub>X</sub>) form the left adjoint to the forgetful functor U<sup>T</sup> : C<sup>T</sup> → C.
 
@@ -1368,7 +1368,7 @@
 
 **Remember:** A comonad is a monad in C<sup>op</sup>; dual Beck monadicity makes faithfully flat ring maps comonadic, proving module descent.
 
-*Makes the theorem clean to state or prove.* Rank \#3653. MSC 18C15 (Monads (= standard construction, triple or triad), algebras for monads, homology and derived functors for monads), 18C20, 14A20. arXiv math.CT, math.AG. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#5484. MSC 18C15 (Monads (= standard construction, triple or triad), algebras for monads, homology and derived functors for monads), 18C20, 14A20. arXiv math.CT, math.AG. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A comonad on a category C is a monad on C<sup>op</sup>: an endofunctor U : C → C with natural counit ε : U ⇒ id and comultiplication δ : U ⇒ U² satisfying coassociativity and counit laws. A coalgebra is an object X with a coaction X → U(X).
 
@@ -1386,7 +1386,7 @@
 
 **Remember:** Taking maps X → TY with Kleisli extension gives associative composition and the initial monad adjunction.
 
-*True by definition.* Rank \#5183. MSC 18C20 (Eilenberg-Moore and Kleisli constructions for monads), 18C15. arXiv math.CT, cs.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#7510. MSC 18C20 (Eilenberg-Moore and Kleisli constructions for monads), 18C15. arXiv math.CT, cs.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Kleisli triple gives an object TX for each X, a unit η<sub>X</sub>: X → TX, and an extension f♯: TX → TY of each f: X → TY. The laws are η<sub>X</sub>♯ = id, f♯∘η<sub>X</sub> = f and (g♯∘f)♯ = g♯∘f♯.
 
@@ -1404,7 +1404,7 @@
 
 **Remember:** Cocompleteness plus a set of compact generators makes every colimit-preserving functor a left adjoint.
 
-*Makes the theorem clean to state or prove.* Rank \#5214. MSC 18C35 (Accessible and locally presentable categories), 18A40. arXiv math.CT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#2179. MSC 18C35 (Accessible and locally presentable categories), 18A40. arXiv math.CT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A locally presentable category is a locally small, cocomplete category generated by a small set of small objects. Precisely, for some regular cardinal λ, every object is a λ-filtered colimit of objects from a small set of λ-presentable objects. An object A is λ-presentable if Hom(A,−) preserves λ-filtered colimits.
 
@@ -1422,7 +1422,7 @@
 
 **Remember:** Defining κ-presentability by Hom(X, −) keeping κ-directed colimits lets a small set of generators control all objects.
 
-*Makes the theorem clean to state or prove.* Rank \#6311. MSC 18C35 (Accessible and locally presentable categories), 18A30, 03C52. arXiv math.CT, math.LO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#8056. MSC 18C35 (Accessible and locally presentable categories), 18A30, 03C52. arXiv math.CT, math.LO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For a regular cardinal κ, an object X is κ-presentable if Hom(X, −) preserves κ-directed colimits. A category is κ-accessible if it has κ-directed colimits and a small set of κ-presentable objects whose κ-directed colimits generate every object.
 
@@ -1440,7 +1440,7 @@
 
 **Remember:** A final F-coalgebra receives a unique arrow from every coalgebra, giving streams by corecursion and equality by bisimulation.
 
-*True by definition.* Rank \#6340. MSC 18C40 (Structured objects in a category (group objects, etc.)), 68Q55. arXiv math.CT, cs.LO. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#7457. MSC 18C40 (Structured objects in a category (group objects, etc.)), 68Q55. arXiv math.CT, cs.LO. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A final F-coalgebra is a terminal object in the category of F-coalgebras: an object νF with destructor νF → F(νF) receiving a unique coalgebra homomorphism from every F-coalgebra X → F(X). Dual to structural induction on initial algebras, coinduction defines and equates infinite codata via their destructors.
 
@@ -1458,7 +1458,7 @@
 
 **Remember:** Encoding an algebraic theory as a finite-product category makes models simply product-preserving functors.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#7131. MSC 18C10 (Theories (e.g., algebraic theories), structure, and semantics), 18C40. arXiv math.CT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9754. MSC 18C10 (Theories (e.g., algebraic theories), structure, and semantics), 18C40. arXiv math.CT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Lawvere theory is a category T with finite products whose objects are the finite powers xⁿ of one object x. Its maps xⁿ → x are the n-ary operations, and its equalities of maps are the equations. A model of T in a category C with finite products is a product-preserving functor T → C.
 
@@ -1476,7 +1476,7 @@
 
 **Remember:** Ind(C) formally adjoins filtered colimits of compact objects, recovering all commutative rings from finitely presented ones.
 
-*True by definition. Confidence: medium.* Rank \#7161. MSC 18C35 (Accessible and locally presentable categories), 18A30, 13E15. arXiv math.CT, math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition. Confidence: medium.* Rank \#10355. MSC 18C35 (Accessible and locally presentable categories), 18A30, 13E15. arXiv math.CT, math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a small ∞-category C, Ind(C) is the free completion of C under filtered colimits: its objects are formal filtered colimits of objects of C, and each object of C is compact in Ind(C). Pro-objects are the dual notion, formal cofiltered limits, with Pro(C) = Ind(Cᵒᵖ)ᵒᵖ. If G is a small ∞-category with finite limits, then Ind(Gᵒᵖ) is the ∞-category of functors from G to spaces that preserve finite limits (Lurie, Higher Topos Theory, Section 5.3).
 
@@ -1494,7 +1494,7 @@
 
 **Remember:** A tensorial strength X ⊗ TY → T(X ⊗ Y) carries contexts inside a monad, matching contextual bind in effect semantics.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9679. MSC 18C15 (Monads (= standard construction, triple or triad), algebras for monads, homology and derived functors for monads), 18D25, 18C50. arXiv cs.LO, math.CT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9730. MSC 18C15 (Monads (= standard construction, triple or triad), algebras for monads, homology and derived functors for monads), 18D25, 18C50. arXiv cs.LO, math.CT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A strong monad on a category with a tensor product ⊗ is a monad T with natural maps s: X ⊗ TY → T(X ⊗ Y). These maps carry a context X into a computation. They satisfy the unit and associativity laws of a tensorial strength, and they are compatible with η and μ.
 
@@ -1513,7 +1513,7 @@
 
 **Remember:** When all operations commute with one another, pointwise algebra maps form an algebra, making models monoidal closed.
 
-*Makes the theorem clean to state or prove.* Rank \#10317. MSC 18C10 (Theories (e.g., algebraic theories), structure, and semantics), 18D15, 08A99. arXiv math.CT, math.RA. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#9403. MSC 18C10 (Theories (e.g., algebraic theories), structure, and semantics), 18D15, 08A99. arXiv math.CT, math.RA. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** An algebraic theory is commutative if any two of its operations commute with each other. Equivalently, in every algebra A, each n-ary operation Aⁿ → A is a homomorphism.
 
@@ -1532,7 +1532,7 @@
 
 **Remember:** When μ : T² → T is invertible, T-algebra structure reduces to a property: η<sub>X</sub> : X → TX being an isomorphism.
 
-*True by definition. Confidence: medium.* Rank \#10338. MSC 18C15 (Monads (= standard construction, triple or triad), algebras for monads, homology and derived functors for monads), 18A40. arXiv math.CT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition. Confidence: medium.* Rank \#10449. MSC 18C15 (Monads (= standard construction, triple or triad), algebras for monads, homology and derived functors for monads), 18A40. arXiv math.CT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A monad (T,η,μ) is idempotent if applying T twice gives nothing new: μ is invertible, equivalently Tη = ηT. An algebra action on X is a map a: TX → X with aη<sub>X</sub> = id<sub>X</sub> and aμ<sub>X</sub> = aT(a).
 
@@ -1548,7 +1548,7 @@
 
 **Remember:** Initiality of an F-algebra yields structural recursion (folds) and makes fold fusion a one-line check.
 
-*True by definition. Confidence: medium.* Rank \#10809. MSC 18C40 (Structured objects in a category (group objects, etc.)), 18A40, 68N18. arXiv cs.PL, math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition. Confidence: medium.* Rank \#9552. MSC 18C40 (Structured objects in a category (group objects, etc.)), 18A40, 68N18. arXiv cs.PL, math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The fold cata φ of an F-algebra φ: FA → A is the unique algebra map from the initial F-algebra to φ. An algebra map h from φ to ψ is an arrow with h∘φ = ψ∘Fh.
 
@@ -1566,7 +1566,7 @@
 
 **Remember:** Allowing an extra parameter A in the universal recursion arrow A × N → X yields primitive recursion in any product category.
 
-*Makes the theorem clean to state or prove.* Rank \#10838. MSC 18C40 (Structured objects in a category (group objects, etc.)), 03G30. arXiv math.CT, math.LO. Level 3: graduate. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove.* Rank \#6188. MSC 18C40 (Structured objects in a category (group objects, etc.)), 03G30. arXiv math.CT, math.LO. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A parametrized natural numbers object is an object N with a zero z: 1 → N and a successor s: N → N. For each f: A → X and g: X → X, exactly one map φ: A × N → X solves the recursion equations. The equations are φ(a, 0) = f(a) and φ(a, s(n)) = g(φ(a, n)).
 
@@ -1584,7 +1584,7 @@
 
 **Remember:** Defining ∃ and ∀ as left and right adjoints to pullback along projections turns first-order logic into adjunctions.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11197. MSC 18C50 (Categorical semantics of formal languages), 18D30. arXiv math.LO, math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#7676. MSC 18C50 (Categorical semantics of formal languages), 18D30. arXiv math.LO, math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A hyperdoctrine gives each object A a category P(A) of predicates, and each map f: A → B a reindexing functor P(f) from P(B) to P(A). Each P(f) has a left adjoint ∃<sub>f</sub> and a right adjoint ∀<sub>f</sub>, the quantifiers. The Beck–Chevalley condition says that quantifying commutes with reindexing around each pullback square.
 
@@ -1603,7 +1603,7 @@
 
 **Remember:** Iterating a comonad builds a simplicial resolution that contracts via an extra degeneracy after forgetting.
 
-*True by definition.* Rank \#11598. MSC 18C15 (Monads (= standard construction, triple or triad), algebras for monads, homology and derived functors for monads), 18G31. arXiv math.CT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#6412. MSC 18C15 (Monads (= standard construction, triple or triad), algebras for monads, homology and derived functors for monads), 18G31. arXiv math.CT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For an adjunction F ⊣ U, the standard resolution of an object G has (FU)ⁿ⁺¹G in degree n, augmented to G by the counit ε. Its faces apply ε at each of the n+1 positions, and its degeneracies insert the unit η between an F and a U.
 
@@ -1621,7 +1621,7 @@
 
 **Remember:** A coherent swap law λ : TS → ST is precisely the data needed to make ST a monad and lift T to S-algebras.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12207. MSC 18C15 (Monads (= standard construction, triple or triad), algebras for monads, homology and derived functors for monads), 18C20. arXiv math.CT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#4078. MSC 18C15 (Monads (= standard construction, triple or triad), algebras for monads, homology and derived functors for monads), 18C20. arXiv math.CT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A distributive law between monads S and T on one category is a natural transformation λ: ST → TS. It commutes with both units and both multiplications. Explicitly, λ∘ηˢT = Tηˢ, λ∘Sηᵀ = ηᵀS, λ∘μˢT = Tμˢ∘λS∘Sλ and λ∘Sμᵀ = μᵀS∘Tλ∘λT.
 
@@ -1639,7 +1639,7 @@
 
 **Remember:** Replacing Hom-sets with objects in a monoidal category V unifies additive, dg, topological, and metric categories.
 
-*Makes the theorem clean to state or prove.* Rank \#2383. MSC 18D20 (Enriched categories (over closed or monoidal categories)). arXiv math.CT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#3299. MSC 18D20 (Enriched categories (over closed or monoidal categories)). arXiv math.CT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Given a monoidal category (V, ⊗, I), a V-enriched category C assigns a hom-object C(x, y) in V to every pair of objects, with composition arrows C(y, z) ⊗ C(x, y) → C(x, z) and unit arrows I → C(x, x) satisfying associativity and unit laws.
 
@@ -1657,7 +1657,7 @@
 
 **Remember:** Stating F ⊣ G via 2-cells η, ε obeying triangle equations forces every 2-functor to preserve adjunctions automatically.
 
-*True by definition.* Rank \#2408. MSC 18D70 (Formal category theory), 18A40, 18N10. arXiv math.CT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#882. MSC 18D70 (Formal category theory), 18A40, 18N10. arXiv math.CT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** An internal adjunction in a 2-category consists of 1-cells F : D → C and G : C → D together with 2-cells η : 1<sub>D</sub> ⇒ GF (unit) and ε : FG ⇒ 1<sub>C</sub> (counit) satisfying the two triangle (zig-zag) identities εF ∘ Fη = id<sub>F</sub> and Gε ∘ ηG = id<sub>G</sub>.
 
@@ -1675,7 +1675,7 @@
 
 **Remember:** Replacing a pseudofunctor into Cat by a fibration of Cartesian arrows makes all coherence equations automatic.
 
-*True by definition. Confidence: medium.* Rank \#3009. MSC 18D30 (Fibered categories), 18N10. arXiv math.CT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition. Confidence: medium.* Rank \#3234. MSC 18D30 (Fibered categories), 18N10. arXiv math.CT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A fibration p: E → B lets you pull back every object e along every arrow f: b → p(e) by a cartesian arrow u above f. Cartesian means that every v above f∘h factors uniquely as u∘w with w above h.
 
@@ -1694,7 +1694,7 @@
 
 **Remember:** Requiring every slice C/Y to be cartesian closed gives every pullback functor p\* both left adjoint Σ<sub>p</sub> and right adjoint Π<sub>p</sub>.
 
-*True by definition.* Rank \#3680. MSC 18D15 (Closed categories (closed monoidal and Cartesian closed categories, etc.)), 18C50, 18B25. arXiv math.CT, math.LO. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#3416. MSC 18D15 (Closed categories (closed monoidal and Cartesian closed categories, etc.)), 18C50, 18B25. arXiv math.CT, math.LO. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A category C is locally cartesian closed if every slice category C/Y is cartesian closed; equivalently, C has pullbacks and every base-change functor p\* : C/Y → C/X admits a right adjoint Π<sub>p</sub>.
 
@@ -1712,7 +1712,7 @@
 
 **Remember:** Functors D<sup>op</sup> × C → Set compose by coends into a bicategory Prof where functors embed as left adjoint profunctors.
 
-*Makes the theorem clean to state or prove.* Rank \#3706. MSC 18D60 (Profunctors (= correspondences, distributors, modules)), 18A30. arXiv math.CT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#7677. MSC 18D60 (Profunctors (= correspondences, distributors, modules)), 18A30. arXiv math.CT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A profunctor (or distributor / bimodule) φ : C ↛ D between small categories is a functor D<sup>op</sup> × C → Set. Profunctors compose via the coend (ψ ∘ φ)(e, c) = ∫<sup>d</sup> ψ(e, d) × φ(d, c), generalizing both relation composition and tensor products of bimodules.
 
@@ -1730,7 +1730,7 @@
 
 **Remember:** Encoding objects, arrows, and pullback composition inside E unifies small categories, 2-categories, and Lie groupoids.
 
-*Makes the theorem clean to state or prove.* Rank \#4457. MSC 18D40 (Internal categories and groupoids), 18N10. arXiv math.CT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#9090. MSC 18D40 (Internal categories and groupoids), 18N10. arXiv math.CT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An internal category in a category E with pullbacks consists of an object of objects C₀ and an object of morphisms C₁ with source, target, identity, and composition morphisms C₁ ×<sub>C₀</sub> C₁ → C₁ in E satisfying the category axioms.
 
@@ -1748,7 +1748,7 @@
 
 **Remember:** Cartesian lifts unique up to isomorphism identify sections over C/U with objects in the fiber over U.
 
-*True by definition.* Rank \#6367. MSC 18D30 (Fibered categories), 14A20. arXiv math.CT, math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#6702. MSC 18D30 (Fibered categories), 14A20. arXiv math.CT, math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** Let p: 𝒮 → 𝒞 be a functor. An object or arrow of 𝒮 lies over its image under p. The category 𝒮 is fibred in groupoids over 𝒞 if two conditions hold. First, for every arrow f: V → U of 𝒞 and every object x over U, some arrow y → x lies over f. Second, for arrows y → x and z → x of 𝒮 and an arrow h: p(z) → p(y) that makes the triangle in 𝒞 commute, exactly one arrow z → y lies over h and makes the triangle in 𝒮 commute. The objects over U and the arrows over the identity of U form a groupoid, the fibre 𝒮(U).
 
@@ -1766,7 +1766,7 @@
 
 **Remember:** Adding a dualizing object ⊥ with A ≅ ((A ⇒ ⊥) ⇒ ⊥) makes a symmetric monoidal closed category self-dual for linear logic.
 
-*True by definition.* Rank \#7916. MSC 18D15 (Closed categories (closed monoidal and Cartesian closed categories, etc.)), 18M10, 03G30. arXiv math.CT, math.LO. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#9976. MSC 18D15 (Closed categories (closed monoidal and Cartesian closed categories, etc.)), 18M10, 03G30. arXiv math.CT, math.LO. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A \*-autonomous (star-autonomous) category is a symmetric monoidal closed category equipped with a dualizing object ⊥ such that the canonical morphism A → (A ⇒ ⊥) ⇒ ⊥ is an isomorphism for every object A.
 
@@ -1784,7 +1784,7 @@
 
 **Remember:** Applying a lax monoidal functor M → N to hom-objects converts M-categories into N-categories and gives underlying categories.
 
-*True by definition.* Rank \#7951. MSC 18D20 (Enriched categories (over closed or monoidal categories)), 18M05. arXiv math.CT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#7235. MSC 18D20 (Enriched categories (over closed or monoidal categories)), 18M05. arXiv math.CT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Given a lax monoidal functor Φ : M → N between monoidal categories, change of base sends an M-enriched category C to an N-enriched category Φ\_\*C with the same objects and hom-objects Φ(C(a, b)).
 
@@ -1802,7 +1802,7 @@
 
 **Remember:** An action functor S × X → X with coherent associator and unitor turns X into a module over the monoid S in Cat.
 
-*True by definition.* Rank \#9706. MSC 18D25 (Actions of a monoidal category, tensorial strength), 18M05. arXiv math.CT, math.QA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#12382. MSC 18D25 (Actions of a monoidal category, tensorial strength), 18M05. arXiv math.CT, math.QA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An action of a monoidal category (S, ⊗, e) on a category X (making X an S-actegory or module category) is a functor · : S × X → X with coherent natural isomorphisms s · (t · x) ≅ (s ⊗ t) · x and e · x ≅ x.
 
@@ -1820,7 +1820,7 @@
 
 **Remember:** Gluing a diagram of categories into one total category gives a classifying space matching its homotopy colimit.
 
-*True by definition. Confidence: medium.* Rank \#10360. MSC 18D30 (Fibered categories), 55U35, 18N50. arXiv math.CT, math.AT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition. Confidence: medium.* Rank \#9285. MSC 18D30 (Fibered categories), 55U35, 18N50. arXiv math.CT, math.AT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For a functor F : I → Cat, the Grothendieck construction ∫<sub>I</sub> F has pairs (i, x) with i ∈ I and x ∈ F(i) as objects; a morphism (i, x) → (j, y) is an arrow α : i → j in I paired with a map F(α)(x) → y in F(j).
 
@@ -1838,7 +1838,7 @@
 
 **Remember:** Choosing representing objects D(d, Fc) ≅ R(d, c) fixes the action of F on arrows and functoriality by Yoneda.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10377. MSC 18D60 (Profunctors (= correspondences, distributors, modules)), 18A05, 18A40. arXiv math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10165. MSC 18D60 (Profunctors (= correspondences, distributors, modules)), 18A05, 18A40. arXiv math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A right functor presentation of a profunctor R: Dᵒᵖ × C → Set chooses, for each c in C, an object Fc of D that represents R(−,c). That is, it gives bijections R(d,c) ≅ D(d,Fc) natural in d.
 
@@ -1856,7 +1856,7 @@
 
 **Remember:** Replacing cones by V-natural maps from a weight W : J → V defines enriched limits preserved by Yoneda.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11218. MSC 18D20 (Enriched categories (over closed or monoidal categories)), 18A30. arXiv math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10574. MSC 18D20 (Enriched categories (over closed or monoidal categories)), 18A30. arXiv math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** Let C be a category enriched over V, with a small enriched diagram F: K → C and a weight W: K → V. The weighted limit of F by W is an object L whose maps from c are the cones weighted by W. That is, C(c,L) ≅ \[K,V\](W, C(c,F−)) naturally in c.
 
@@ -1875,7 +1875,7 @@
 
 **Remember:** Pointwise evaluation forces every Set-functor to have one strength A × TX → T(A × X), so all Set-monads are strong.
 
-*True by definition. Confidence: medium.* Rank \#11998. MSC 18D25 (Actions of a monoidal category, tensorial strength), 18C15, 18C50. arXiv cs.LO, math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition. Confidence: medium.* Rank \#10794. MSC 18D25 (Actions of a monoidal category, tensorial strength), 18C15, 18C50. arXiv cs.LO, math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A strength for a set endofunctor T is a natural map s : A × TX → T(A × X) that carries a context value a in A inside T. It must agree with the unit 1 × X ≅ X and be compatible with products A × B.
 
@@ -1894,7 +1894,7 @@
 
 **Remember:** Viewing metric spaces as \[0, ∞\]-enriched categories turns the triangle inequality into composition.
 
-*Makes the theorem clean to state or prove.* Rank \#12220. MSC 18D20 (Enriched categories (over closed or monoidal categories)), 54E50. arXiv math.CT, math.MG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#1755. MSC 18D20 (Enriched categories (over closed or monoidal categories)), 54E50. arXiv math.CT, math.MG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Lawvere metric space is a category enriched in (\[0,∞\], ≥, +, 0): the distance d(x,y) in \[0,∞\] is the hom-object. Then d(x,x) = 0 is the identity axiom, and d(x,z) ≤ d(x,y) + d(y,z) is composition.
 
@@ -1912,7 +1912,7 @@
 
 **Remember:** Because abelian axioms are self-dual, reversing arrows turns every projective theorem into an injective one.
 
-*True by definition.* Rank \#128. MSC 18E10 (Abelian categories, Grothendieck categories), 18G05, 18G10. arXiv math.CT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#712. MSC 18E10 (Abelian categories, Grothendieck categories), 18G05, 18G10. arXiv math.CT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An abelian category is an additive category with kernels and cokernels in which each map from coimage to image is an isomorphism. This definition is self-dual, so the opposite of an abelian category is abelian.
 
@@ -1930,7 +1930,7 @@
 
 **Remember:** Every small abelian category embeds faithfully and exactly into R-modules, letting element chases prove lemmas.
 
-*Makes the theorem clean to state or prove.* Rank \#1488. MSC 18E10 (Abelian categories, Grothendieck categories), 18E20. arXiv math.CT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#1484. MSC 18E10 (Abelian categories, Grothendieck categories), 18E20. arXiv math.CT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An abelian category is an additive category in which every map has a kernel and a cokernel. Also, every monomorphism is the kernel of its cokernel, and every epimorphism is the cokernel of its kernel.
 
@@ -1950,7 +1950,7 @@
 
 **Remember:** Exact filtered colimits (AB5) plus a generator let Baer's criterion construct enough injectives everywhere.
 
-*Makes the theorem clean to state or prove.* Rank \#1921. MSC 18E10 (Abelian categories, Grothendieck categories), 18G05. arXiv math.CT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#5888. MSC 18E10 (Abelian categories, Grothendieck categories), 18G05. arXiv math.CT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A Grothendieck category is a cocomplete abelian category with exact filtered colimits and a generator G. A generator is an object for which Hom(G,−) is faithful.
 
@@ -1968,7 +1968,7 @@
 
 **Remember:** An object P whose Hom(P, −) is faithful, exact, and sum-preserving makes an abelian category equivalent to End(P)<sup>op-Mod</sup>.
 
-*Makes the theorem clean to state or prove.* Rank \#2438. MSC 18E10 (Abelian categories, Grothendieck categories), 16D90, 18E20. arXiv math.CT, math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#4142. MSC 18E10 (Abelian categories, Grothendieck categories), 16D90, 18E20. arXiv math.CT, math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In a cocomplete abelian category, a compact projective generator is an object P with three properties of the functor Hom(P,−). The functor is faithful (P is a generator), exact (P is projective) and preserves direct sums (P is compact).
 
@@ -1988,7 +1988,7 @@
 
 **Remember:** Axiomatizing finite-cover categories with a fiber functor unifies Galois extensions and covers as finite G-sets.
 
-*Makes the theorem clean to state or prove.* Rank \#3040. MSC 18E50 (Categorical Galois theory), 14F35, 20E18. arXiv math.AG, math.CT. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#2789. MSC 18E50 (Categorical Galois theory), 14F35, 20E18. arXiv math.AG, math.CT. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A Galois category has finite limits and finite colimits, and a fibre functor F to finite sets that preserves both and reflects isomorphisms. Every arrow factors as a strict epimorphism followed by the inclusion of a coproduct summand.
 
@@ -2007,7 +2007,7 @@
 
 **Remember:** Finite direct sums of objects with local endomorphism rings force indecomposable summands to be unique up to permutation.
 
-*Makes the theorem clean to state or prove.* Rank \#3726. MSC 18E10 (Abelian categories, Grothendieck categories), 16G10, 18E05. arXiv math.RT, math.CT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#6338. MSC 18E10 (Abelian categories, Grothendieck categories), 16G10, 18E05. arXiv math.RT, math.CT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** An additive category C is Krull–Schmidt if every object is isomorphic to a finite direct sum of objects whose endomorphism rings are local; equivalently, idempotents split and every endomorphism ring is semiperfect.
 
@@ -2025,7 +2025,7 @@
 
 **Remember:** Axiomatizing admissible short exact sequences lets every small exact category embed extension-closed in an abelian one.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#4488. MSC 18E20 (Categorical embedding theorems), 18E05, 18E10. arXiv math.CT, math.KT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#2324. MSC 18E20 (Categorical embedding theorems), 18E05, 18E10. arXiv math.CT, math.KT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An exact structure on an additive category is a class of kernel–cokernel pairs, called conflations, that contains all split pairs and is closed under isomorphism. Their first arrows compose and stay first arrows under pushout along any map. Their last arrows compose and stay last arrows under pullback along any map.
 
@@ -2043,7 +2043,7 @@
 
 **Remember:** Closing a subcategory under subobjects, quotients, and extensions makes it the exact kernel of a quotient A/S.
 
-*Rules out counterexamples.* Rank \#5245. MSC 18E10 (Abelian categories, Grothendieck categories), 18E35, 13C60. arXiv math.CT, math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Rules out counterexamples.* Rank \#8671. MSC 18E10 (Abelian categories, Grothendieck categories), 18E35, 13C60. arXiv math.CT, math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A Serre subcategory is a full subcategory containing zero, closed under isomorphisms, subobjects, quotients and extensions. A weak Serre subcategory instead requires extensions and the kernels and cokernels of maps between its objects.
 
@@ -2063,7 +2063,7 @@
 
 **Remember:** Imposing Ore pullback conditions on inverted arrows turns arbitrary zigzags in C\[W⁻¹\] into single fractions s⁻¹f.
 
-*Makes the theorem clean to state or prove.* Rank \#5273. MSC 18E35 (Localization of categories, calculus of fractions). arXiv math.CT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#6285. MSC 18E35 (Localization of categories, calculus of fractions). arXiv math.CT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A class W of arrows admits a calculus of right fractions if it contains identities, is closed under composition, and satisfies two conditions. Swap: for f and w ∈ W with a common target, some v ∈ W and g satisfy fv = wg. Cancel: if wf = wg with w ∈ W, then fv = gv for some v ∈ W.
 
@@ -2081,7 +2081,7 @@
 
 **Remember:** Requiring every equivalence relation in a regular category to be a kernel pair makes quotients exact without additivity.
 
-*Rules out counterexamples.* Rank \#6393. MSC 18E08 (Regular categories, Barr-exact categories), 18A32. arXiv math.CT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#6444. MSC 18E08 (Regular categories, Barr-exact categories), 18A32. arXiv math.CT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A regular category is Barr-exact (or effective regular) if every internal equivalence relation R ↪︎ X × X is effective, meaning it is the kernel pair (pullback of a morphism with itself) of its coequalizer X → X/R.
 
@@ -2099,7 +2099,7 @@
 
 **Remember:** When a Serre quotient T has a right adjoint section S, S embeds A/C fully as the C-closed objects.
 
-*Rules out counterexamples.* Rank \#7981. MSC 18E10 (Abelian categories, Grothendieck categories), 18E35, 18E40. arXiv math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
+*Rules out counterexamples.* Rank \#11129. MSC 18E10 (Abelian categories, Grothendieck categories), 18E35, 18E40. arXiv math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A Serre subcategory 𝒞 of an abelian category 𝒜 is a full subcategory closed under subobjects, quotients and extensions (our own). It is localizing when the quotient functor T : 𝒜 → 𝒜/𝒞 has a right adjoint S, the section functor. An object X is 𝒞-closed when the unit X → ST(X) is an isomorphism.
 
@@ -2119,7 +2119,7 @@
 
 **Remember:** Matching cones in thick subcategories with inverted arrows bijects them with saturated systems in Verdier localization.
 
-*Makes the theorem clean to state or prove.* Rank \#8013. MSC 18E35 (Localization of categories, calculus of fractions), 18G80. arXiv math.CT. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#9984. MSC 18E35 (Localization of categories, calculus of fractions), 18G80. arXiv math.CT. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A triangulated subcategory is thick if it contains every direct summand of its objects. A multiplicative system is saturated if it contains every map that its localization inverts. The cone of a map is the third object of its distinguished triangle (our own).
 
@@ -2135,7 +2135,7 @@
 
 **Remember:** Demanding every finitely generated subobject also be finitely presented closes coherent objects under kernels.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#8872. MSC 18E10 (Abelian categories, Grothendieck categories), 13E99. arXiv math.CT, math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Rules out counterexamples. Confidence: medium.* Rank \#12007. MSC 18E10 (Abelian categories, Grothendieck categories), 13E99. arXiv math.CT, math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** An object of a Grothendieck category is coherent when it is finitely presented and every finitely generated subobject of it is finitely presented too.
 
@@ -2153,7 +2153,7 @@
 
 **Remember:** Left Ore swap and cancellation collapse zigzags to single cospans, forcing localization S⁻¹C to keep finite colimits.
 
-*Makes the theorem clean to state or prove.* Rank \#8897. MSC 18E35 (Localization of categories, calculus of fractions), 18A35. arXiv math.CT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#8674. MSC 18E35 (Localization of categories, calculus of fractions), 18A35. arXiv math.CT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A left multiplicative system S is a class of arrows that contains identities, is closed under composition, and satisfies two conditions. Swap: for f and s ∈ S with a common source, some t ∈ S and g satisfy tf = gs. Cancel: if fs = gs with s ∈ S, then tf = tg for some t ∈ S.
 
@@ -2173,7 +2173,7 @@
 
 **Remember:** Closing a torsion class under subobjects makes it a Serre subcategory with coproducts, hence localizing.
 
-*Rules out counterexamples.* Rank \#8922. MSC 18E40 (Torsion theories, radicals), 18E10, 16S90. arXiv math.CT, math.RA. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Rules out counterexamples.* Rank \#11177. MSC 18E40 (Torsion theories, radicals), 18E10, 16S90. arXiv math.CT, math.RA. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** In a Grothendieck category, a torsion class is a full subcategory closed under isomorphisms, quotients, arbitrary coproducts and extensions. It is hereditary if it is also closed under subobjects.
 
@@ -2194,7 +2194,7 @@
 
 **Remember:** Testing pure embeddings by tensor exactness equates pure-injectivity with solving infinite linear systems via finite ones.
 
-*Makes the theorem clean to state or prove.* Rank \#8946. MSC 18E45 (Definable subcategories and connections with model theory), 16D90, 03C60. arXiv math.RA, math.LO. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#10985. MSC 18E45 (Definable subcategories and connections with model theory), 16D90, 03C60. arXiv math.RA, math.LO. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A submodule inclusion M ↪︎ K of left R-modules is pure if C ⊗<sub>R</sub> M → C ⊗<sub>R</sub> K stays injective for every right R-module C. A module M is pure-injective if every pure embedding M ↪︎ K splits, and algebraically compact if any infinite system of linear equations over M is solvable whenever every finite subsystem is.
 
@@ -2212,7 +2212,7 @@
 
 **Remember:** Pullback-stable regular epimorphisms supply canonical images so internal relations compose associatively.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11619. MSC 18E08 (Regular categories, Barr-exact categories), 18B10. arXiv math.CT. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9698. MSC 18E08 (Regular categories, Barr-exact categories), 18B10. arXiv math.CT. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A regular category has finite limits and images that survive pullback. Every map factors as a regular epimorphism (a coequalizer) followed by a monomorphism, and pullbacks of regular epimorphisms are regular epimorphisms.
 
@@ -2230,7 +2230,7 @@
 
 **Remember:** Defining (T, F) by mutual Hom-vanishing fits every object into a unique short exact sequence 0 → tX → X → X/tX → 0.
 
-*True by definition.* Rank \#11642. MSC 18E40 (Torsion theories, radicals), 18E10. arXiv math.CT, math.RT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#10878. MSC 18E40 (Torsion theories, radicals), 18E10. arXiv math.CT, math.RT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A torsion pair in an abelian category is two full subcategories, 𝒯 of torsion objects and ℱ of torsion-free objects. No nonzero map goes from an object of 𝒯 to an object of ℱ. Every object X has a subobject Y in 𝒯 with X/Y in ℱ.
 
@@ -2248,7 +2248,7 @@
 
 **Remember:** Combining Barr-exactness with protomodularity brings the snake and five lemmas to groups and Lie algebras.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12238. MSC 18E13 (Protomodular categories, semi-abelian categories, Mal'tsev categories), 18G50. arXiv math.CT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11738. MSC 18E13 (Protomodular categories, semi-abelian categories, Mal'tsev categories), 18G50. arXiv math.CT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A semi-abelian category has a zero object and finite coproducts, and is Barr-exact and protomodular. Barr-exact means regular, with every internal equivalence relation a kernel pair. Protomodular means that the split short five lemma holds.
 
@@ -2267,7 +2267,7 @@
 
 **Remember:** Replacing open covers by pullback-stable covering sieves transfers sheaf theory and cohomology to any site.
 
-*True by definition.* Rank \#314. MSC 18F10 (Grothendieck topologies and Grothendieck topoi). arXiv math.CT. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#1188. MSC 18F10 (Grothendieck topologies and Grothendieck topoi). arXiv math.CT. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A sieve on an object is a set of arrows into it that is closed under precomposition. A Grothendieck topology says which sieves cover each object, subject to three axioms. Maximal sieves cover, pullbacks of covers cover, and R covers if some cover S has f\*R covering for every f in S (our own).
 
@@ -2285,7 +2285,7 @@
 
 **Remember:** Defining a Grothendieck topos as a left-exact reflection of presheaves inherits exactness and effective quotients.
 
-*True by definition.* Rank \#905. MSC 18F10 (Grothendieck topologies and Grothendieck topoi), 18B25. arXiv math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#421. MSC 18F10 (Grothendieck topologies and Grothendieck topoi), 18B25. arXiv math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A Grothendieck topos is a category equivalent to a full subcategory of the Set-valued presheaves on a small category, with one condition. The inclusion has a left adjoint, called the reflector, that preserves finite limits.
 
@@ -2301,7 +2301,7 @@
 
 **Remember:** Replacing unique gluing of sets by coherent gluing of groupoids makes moduli of bundles representable.
 
-*True by definition. Confidence: medium.* Rank \#1138. MSC 18F20 (Presheaves and sheaves, stacks, descent conditions (category-theoretic aspects)), 14A20, 55R10. arXiv math.AG, math.CT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition. Confidence: medium.* Rank \#1512. MSC 18F20 (Presheaves and sheaves, stacks, descent conditions (category-theoretic aspects)), 14A20, 55R10. arXiv math.AG, math.CT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A stack is a category fibred in groupoids over a site where isomorphisms form a sheaf and every descent datum—local objects over a cover with cocycle-compatible transition isomorphisms on overlaps—glues to a global object.
 
@@ -2320,7 +2320,7 @@
 
 **Remember:** Exact categories keep only short exact sequences, and Q-construction spans make higher K-theory functorial by design.
 
-*True by definition.* Rank \#1942. MSC 18F25 (Algebraic K-theory and L-theory (category-theoretic aspects)), 19D10. arXiv math.KT, math.CT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#465. MSC 18F25 (Algebraic K-theory and L-theory (category-theoretic aspects)), 19D10. arXiv math.KT, math.CT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An exact category is an additive category equipped with a distinguished class of kernel-cokernel pairs (short exact sequences) closed under isomorphism, pushouts of admissible monics, and pullbacks of admissible epics. Quillen's category Q(P) has the same objects and morphisms given by isomorphism classes of spans M′ ↞ N ↣ M″.
 
@@ -2339,7 +2339,7 @@
 
 **Remember:** Inverse image f⁻¹G sheafifies colimits around f(U), so (f⁻¹G)x ≅ G{f(x)} and exactness follows stalkwise.
 
-*True by definition.* Rank \#2464. MSC 18F20 (Presheaves and sheaves, stacks, descent conditions (category-theoretic aspects)), 54B40, 55N30. arXiv math.AT, math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#2452. MSC 18F20 (Presheaves and sheaves, stacks, descent conditions (category-theoretic aspects)), 54B40, 55N30. arXiv math.AT, math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** Let f : X → Y be a continuous map. A sheaf gives a set of sections for each open set, and sections that agree on overlaps glue in exactly one way. The stalk at a point is the set of germs: sections near the point, counted as equal when they agree near it. The direct image of a sheaf F on X is the sheaf f<sub>\*</sub>F on Y with (f<sub>\*</sub>F)(V) = F(f⁻¹(V)). The inverse image f⁻¹G of a sheaf G on Y is the sheaf associated with the presheaf that sends U to the direct limit of G(V) over the open sets V that contain f(U). The associated sheaf is the nearest sheaf to a presheaf, and it has the same stalks. Maps f⁻¹G → F are the same as maps G → f<sub>\*</sub>F.
 
@@ -2359,7 +2359,7 @@
 
 **Remember:** Working directly with complete distributive frames of opens makes Tychonoff's theorem constructive without choice.
 
-*Makes the theorem clean to state or prove.* Rank \#3074. MSC 18F70 (Frames and locales, pointfree topology, Stone duality), 06D22, 54D30. arXiv math.GN, math.LO. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#2604. MSC 18F70 (Frames and locales, pointfree topology, Stone duality), 06D22, 54D30. arXiv math.GN, math.LO. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A locale is compact if every directed family of opens whose join is the top open contains the top open. Products of locales are coproducts of their frames, built from opens and not from points.
 
@@ -2377,7 +2377,7 @@
 
 **Remember:** Viewing a sheaf as an étalé space (a local homeomorphism E → X) turns sheafification into taking continuous sections.
 
-*Makes the theorem clean to state or prove.* Rank \#3754. MSC 18F05 (Local categories and functors), 18F20. arXiv math.CT, math.GN. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#2601. MSC 18F05 (Local categories and functors), 18F20. arXiv math.CT, math.GN. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** An étalé space over a topological space X is a topological space E equipped with a local homeomorphism p: E → X, meaning every point of E has an open neighborhood mapped homeomorphically onto an open subset of X.
 
@@ -2396,7 +2396,7 @@
 
 **Remember:** Building a simplicial category of cofibered flags encodes cofiber sequences so K-theory obeys additivity.
 
-*Makes the theorem clean to state or prove.* Rank \#3781. MSC 18F25 (Algebraic K-theory and L-theory (category-theoretic aspects)), 18N45. arXiv math.KT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#7452. MSC 18F25 (Algebraic K-theory and L-theory (category-theoretic aspects)), 18N45. arXiv math.KT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** In a Waldhausen category C, with cofibrations ↣ and weak equivalences, an n-simplex of S•C is a chain 0 ↣ A₁ ↣ ⋯ ↣ Aₙ with chosen quotients (our own). So a 2-simplex is a cofiber sequence A₁ ↣ A₂ ↠ A₂/A₁, and its three faces are A₂/A₁, A₂ and A₁ (our own). K(C) is the loop space of the realization of wS•C, the weak equivalences of S•C (our own).
 
@@ -2415,7 +2415,7 @@
 
 **Remember:** Sobriety forces every point of a frame to come from a unique point of Y, making maps X → Y match frame maps O(Y) → O(X).
 
-*True by definition.* Rank \#4519. MSC 18F70 (Frames and locales, pointfree topology, Stone duality), 06D22. arXiv math.GN, math.CT. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#4028. MSC 18F70 (Frames and locales, pointfree topology, Stone duality), 06D22. arXiv math.GN, math.CT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A frame homomorphism is a map between lattices of open sets that preserves arbitrary joins and finite meets (our own). A space X is sober if every frame homomorphism from its opens to the two truth values comes from exactly one point x. The point x gives the homomorphism that sends an open to true exactly when it contains x.
 
@@ -2434,7 +2434,7 @@
 
 **Remember:** A topos point is a geometric morphism Set → E, so its stalk p\* is a lex left adjoint preserving finite limits and colimits.
 
-*True by definition.* Rank \#5300. MSC 18F10 (Grothendieck topologies and Grothendieck topoi), 18F20. arXiv math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#3477. MSC 18F10 (Grothendieck topologies and Grothendieck topoi), 18F20. arXiv math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A point of a topos E is a geometric morphism from Set to E. Its stalk functor is the inverse image p\* : E → Set, which by definition is a left adjoint that preserves finite limits.
 
@@ -2452,7 +2452,7 @@
 
 **Remember:** A G-banded gerbe is a BG-torsor and H²(X, G) is maps X → BBG, making gerbe classification by H² a tautology.
 
-*True by definition.* Rank \#7191. MSC 18F20 (Presheaves and sheaves, stacks, descent conditions (category-theoretic aspects)), 55N30, 53C08. arXiv math.AG, math.AT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#6029. MSC 18F20 (Presheaves and sheaves, stacks, descent conditions (category-theoretic aspects)), 55N30, 53C08. arXiv math.AG, math.AT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For a sheaf G of abelian groups, 𝐁G denotes the stack of G-torsors, which is a group stack because G is abelian (our own). A G-banded gerbe over X is a torsor for 𝐁G, so locally it looks like 𝐁G acting on itself by translation (our own). The group H²(X,G) is defined as the homotopy classes of maps X → 𝐁𝐁G.
 
@@ -2471,7 +2471,7 @@
 
 **Remember:** Compactly generated spaces form a cartesian closed category where geometric realization preserves products.
 
-*Makes the theorem clean to state or prove.* Rank \#7223. MSC 18F60 (Categories of topological spaces and continuous mappings), 55U10, 54D50. arXiv math.GN, math.AT. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#1738. MSC 18F60 (Categories of topological spaces and continuous mappings), 55U10, 54D50. arXiv math.GN, math.AT. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A convenient category of spaces is a full subcategory of Top that contains all CW complexes, has all small limits and colimits, and is cartesian closed. Cartesian closed means X × − has a right adjoint, the mapping space, so products preserve colimits in each variable.
 
@@ -2489,7 +2489,7 @@
 
 **Remember:** Imposing \[B\] = \[A\] + \[C\] on distinguished triangles turns A → 0 → ΣA into \[ΣA\] = −\[A\], so every class is one object.
 
-*True by definition.* Rank \#7254. MSC 18F25 (Algebraic K-theory and L-theory (category-theoretic aspects)), 18G80. arXiv math.KT, math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#9756. MSC 18F25 (Algebraic K-theory and L-theory (category-theoretic aspects)), 18G80. arXiv math.KT, math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** For an essentially small triangulated category, K₀ has one abelian group generator per isomorphism class of objects. Impose \[B\] = \[A\] + \[C\] for every distinguished triangle A → B → C → ΣA.
 
@@ -2505,7 +2505,7 @@
 
 **Remember:** A canonical cover is a sieve whose pullbacks make every representable a sheaf, yielding the finest subcanonical topology.
 
-*True by definition.* Rank \#8043. MSC 18F10 (Grothendieck topologies and Grothendieck topoi). arXiv math.CT. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#4293. MSC 18F10 (Grothendieck topologies and Grothendieck topoi). arXiv math.CT. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A topology is subcanonical when every representable presheaf Hom(−,X) is a sheaf. In the canonical topology, a sieve covers exactly when every representable presheaf is a sheaf for it and for each of its pullbacks.
 
@@ -2521,7 +2521,7 @@
 
 **Remember:** Imposing \[X\] = \[Z\] + \[X\\Z\] and \[X × Y\] = \[X\]\[Y\] makes every additive multiplicative variety invariant factor through K₀(Var).
 
-*True by definition.* Rank \#8075. MSC 18F30 (Grothendieck groups (category-theoretic aspects)), 14E18. arXiv math.AG, math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#9986. MSC 18F30 (Grothendieck groups (category-theoretic aspects)), 14E18. arXiv math.AG, math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The Grothendieck ring of algebraic varieties K₀(Var<sub>k</sub>) is the free abelian group on isomorphism classes of varieties over k modulo the scissor relations \[X\] = \[Z\] + \[X \\ Z\] for closed subvarieties Z ⊂ X, with multiplication \[X\]·\[Y\] = \[X × Y\].
 
@@ -2540,7 +2540,7 @@
 
 **Remember:** Declaring smooth maps from open sets of ℝⁿ (plots) embeds manifolds into a complete, cocomplete, cartesian closed quasitopos.
 
-*Makes the theorem clean to state or prove.* Rank \#8976. MSC 18F15 (Abstract manifolds and fiber bundles (category-theoretic aspects)), 58A05. arXiv math.DG, math.CT. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#9344. MSC 18F15 (Abstract manifolds and fiber bundles (category-theoretic aspects)), 58A05. arXiv math.DG, math.CT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A diffeological space is a set X equipped with a family of maps (plots) from open subsets of ℝⁿ to X containing all constants, closed under smooth reparametrization, and satisfying a local gluing axiom. A map between diffeological spaces is smooth if it carries plots to plots.
 
@@ -2559,7 +2559,7 @@
 
 **Remember:** Sublocales correspond contravariantly to inflationary, idempotent, meet-preserving nuclei, so joins become pointwise meets.
 
-*True by definition. Confidence: medium.* Rank \#10398. MSC 18F70 (Frames and locales, pointfree topology, Stone duality), 06D22. arXiv math.CT, math.GN. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition. Confidence: medium.* Rank \#8747. MSC 18F70 (Frames and locales, pointfree topology, Stone duality), 06D22. arXiv math.CT, math.GN. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Sublocales of a frame correspond to nuclei, the inflationary, idempotent maps that preserve finite meets, with a larger sublocale for a smaller nucleus.
 
@@ -2577,7 +2577,7 @@
 
 **Remember:** A quantale is a monoid in Sup (sup-preserving product), extending frames to noncommutative C\*-algebras and linear logic.
 
-*Makes the theorem clean to state or prove.* Rank \#10417. MSC 18F75 (Quantales), 06F07. arXiv math.CT, math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#11980. MSC 18F75 (Quantales), 06F07. arXiv math.CT, math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A unital quantale is a complete join-semilattice equipped with an associative unital multiplication that distributes over arbitrary joins in both variables; equivalently, it is a monoid object in the monoidal category Sup of complete lattices and join-preserving maps.
 
@@ -2596,7 +2596,7 @@
 
 **Remember:** Refining covers simplicially at every overlap makes the colimit of Čech cohomology match true sheaf cohomology.
 
-*Makes the theorem clean to state or prove.* Rank \#10872. MSC 18F10 (Grothendieck topologies and Grothendieck topoi), 18G40, 14F20. arXiv math.AG, math.CT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#11138. MSC 18F10 (Grothendieck topologies and Grothendieck topoi), 18G40, 14F20. arXiv math.AG, math.CT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A hypercovering of U is a simplicial presheaf over U whose levels are coproducts of representables, with one covering condition. The 0-simplices cover U. For every n ≥ 1, the map from n-simplices to compatible families of boundary faces is locally surjective.
 
@@ -2616,7 +2616,7 @@
 
 **Remember:** Requiring every map from square-zero infinitesimals D to be uniquely affine makes the tangent bundle just M<sup>D</sup>.
 
-*True by definition.* Rank \#12405. MSC 18F40 (Synthetic differential geometry, tangent categories, differential categories), 58A03. arXiv math.CT, math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#9324. MSC 18F40 (Synthetic differential geometry, tangent categories, differential categories), 58A03. arXiv math.CT, math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Kock–Lawvere axiom says every map from the infinitesimals D = {ε ∈ R ∣ ε² = 0} to the line R is uniquely affine. That is, (a,b) ↦ (ε ↦ a + εb) is an isomorphism R × R → Rᴰ. The tangent bundle of X is the space Xᴰ of infinitesimal paths, mapped to X by evaluation at zero.
 
@@ -2634,7 +2634,7 @@
 
 **Remember:** Formally inverting all quasi-isomorphisms makes D(A) the universal home where homology and derived functors live.
 
-*True by definition. Confidence: medium.* Rank \#174. MSC 18G80 (Derived categories, triangulated categories), 18E35. arXiv math.KT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition. Confidence: medium.* Rank \#724. MSC 18G80 (Derived categories, triangulated categories), 18E35. arXiv math.KT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The derived category is obtained from chain complexes by making every quasi-isomorphism invertible, a quasi-isomorphism being a chain map that is an isomorphism on all homology groups. By its universal property, every functor that already sends quasi-isomorphisms to isomorphisms factors uniquely through it.
 
@@ -2652,7 +2652,7 @@
 
 **Remember:** Axiomatizing derived functors by effaceability and universality extends natural maps uniquely without resolutions.
 
-*True by definition. Confidence: medium.* Rank \#234. MSC 18G10 (Resolutions; derived functors (category-theoretic aspects)). arXiv math.KT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition. Confidence: medium.* Rank \#1327. MSC 18G10 (Resolutions; derived functors (category-theoretic aspects)). arXiv math.KT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A universal cohomological δ-functor T extending F has T⁰ = F and natural connecting maps giving long exact sequences for short exact sequences. For every cohomological δ-functor S, every natural map F → S⁰ extends uniquely to a morphism T → S respecting connecting maps (our own).
 
@@ -2670,7 +2670,7 @@
 
 **Remember:** Iterating derived exact couples (D, E) automatically enforces d² = 0 on every page of a spectral sequence.
 
-*True by definition.* Rank \#418. MSC 18G40 (Spectral sequences, hypercohomology), 55T05. arXiv math.KT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1362. MSC 18G40 (Spectral sequences, hypercohomology), 55T05. arXiv math.KT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An exact couple is a triangle of maps i : A → A, j : A → E and k : E → A, exact at each corner: each image is the kernel of the next map. Its differential on E is d = j ∘ k.
 
@@ -2686,7 +2686,7 @@
 
 **Remember:** Passing to homotopy classes of chain maps K(A) contracts Cone(id) to zero so cone triangles obey Verdier's axioms.
 
-*Rules out counterexamples.* Rank \#571. MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 18G80. arXiv math.CT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#1852. MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 18G80. arXiv math.CT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The homotopy category K(A) has chain complexes as objects and chain maps up to chain homotopy as morphisms. So a contractible complex, one whose identity is null-homotopic, becomes zero in K(A). The distinguished triangles of K(A) are those isomorphic to a cone triangle X → Y → C(f) → X\[1\] of a chain map f.
 
@@ -2704,7 +2704,7 @@
 
 **Remember:** Splitting a triangulated category into orthogonal aisles D<sup>≤0</sup> and D<sup>≥0</sup> gives truncations and a heart.
 
-*True by definition. Confidence: medium.* Rank \#1162. MSC 18G80 (Derived categories, triangulated categories), 18A40. arXiv math.KT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition. Confidence: medium.* Rank \#2521. MSC 18G80 (Derived categories, triangulated categories), 18A40. arXiv math.KT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A t-structure on a triangulated category is a pair of full isomorphism-closed subcategories L and H with L\[1\] ⊆ L and H\[−1\] ⊆ H (our own formulation). No nonzero map goes from an object of L to an object of H (our own formulation). Each object X sits in a triangle Lₓ → X → Hₓ → Lₓ\[1\] with a low part Lₓ in L and a high part Hₓ in H (our own formulation).
 
@@ -2720,7 +2720,7 @@
 
 **Remember:** Defining Extⁿ(A, B) via n-fold exact sequences works in any abelian category without projectives or injectives.
 
-*Makes the theorem clean to state or prove.* Rank \#1513. MSC 18G15 (Ext and Tor, generalizations, Künneth formula (category-theoretic aspects)). arXiv math.CT, math.RA. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#2839. MSC 18G15 (Ext and Tor, generalizations, Künneth formula (category-theoretic aspects)). arXiv math.CT, math.RA. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For n ≥ 1, an element of Yoneda Extⁿ(A,B) is an exact sequence 0 → B → E₁ → ⋯ → Eₙ → A → 0 (our own). Two sequences are identified when a zigzag of chain maps fixing A and B joins them, and Baer sum is the addition (our own). The definition uses only exact sequences, never projectives or injectives.
 
@@ -2738,7 +2738,7 @@
 
 **Remember:** Resolving a factor to form M ⊗<sup>L</sup> N defines Tor and generates the Künneth spectral sequence over arbitrary rings.
 
-*Makes the theorem clean to state or prove.* Rank \#1534. MSC 18G15 (Ext and Tor, generalizations, Künneth formula (category-theoretic aspects)), 18G40, 55U25. arXiv math.AC, math.CT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#1744. MSC 18G15 (Ext and Tor, generalizations, Künneth formula (category-theoretic aspects)), 18G40, 55U25. arXiv math.AC, math.CT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The derived tensor product K ⊗ᴸ L is the tensor product taken after replacing K by a flat resolution (our own). That is, choose a quasi-isomorphism P → K from a bounded-above complex P of flat modules, and set K ⊗ᴸ L = P ⊗ L (our own). A quasi-isomorphism is a chain map that induces isomorphisms on cohomology (our own).
 
@@ -2756,7 +2756,7 @@
 
 **Remember:** A double complex yields two spectral sequences converging to Tot; on a good cover one gives de Rham and the other Čech.
 
-*True by definition.* Rank \#1549. MSC 18G40 (Spectral sequences, hypercohomology), 58A12, 55N05. arXiv math.AT, math.DG. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#320. MSC 18G40 (Spectral sequences, hypercohomology), 58A12, 55N05. arXiv math.AT, math.DG. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A double complex is a grid of abelian groups K<sup>p,q</sup> with maps d′ : K<sup>p,q</sup> → K<sup>p+1,q</sup> and d″ : K<sup>p,q</sup> → K<sup>p,q+1</sup> such that d′ ∘ d′ = 0, d″ ∘ d″ = 0 and d′ ∘ d″ = d″ ∘ d′. Its total complex Tot has in degree n the sum of the K<sup>p,q</sup> with p + q = n, with differential d′ + (−1)<sup>p</sup> d″. Filtering Tot by p, or by q, gives two spectral sequences. The second page of one is the cohomology for d″ and then for d′. The other uses the opposite order. If K<sup>p,q</sup> = 0 unless p ≥ 0 and q ≥ 0, both converge to the cohomology of Tot: each final page lists the successive quotients of a finite chain of subgroups of Hⁿ(Tot).
 
@@ -2777,7 +2777,7 @@
 
 **Remember:** The mapping cone C(f) fits into a triangle whose connecting map is H(f), so f is a quasi-isomorphism iff C(f) is acyclic.
 
-*Makes the theorem clean to state or prove.* Rank \#1962. MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 18G80. arXiv math.CT, math.KT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#1378. MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 18G80. arXiv math.CT, math.KT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The mapping cone C(f) of a chain map f : A → B between cochain complexes glues a shifted copy of A onto B (our own). In degree n it is Aⁿ⁺¹ ⊕ Bⁿ, with differential (a, b) ↦ (−da, f(a) + db) (our own).
 
@@ -2797,7 +2797,7 @@
 
 **Remember:** Lifting a map across projective resolutions is unique up to homotopy, making derived functors independent.
 
-*True by definition.* Rank \#2481. MSC 18G10 (Resolutions; derived functors (category-theoretic aspects)), 18G05, 16E05. arXiv math.KT, math.AC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#3330. MSC 18G10 (Resolutions; derived functors (category-theoretic aspects)), 18G05, 16E05. arXiv math.KT, math.AC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A module P is projective if every map from P to the target of a surjection lifts through the surjection: for g : B → C onto and u : P → C there is v : P → B with gv = u. Free modules are projective. A projective resolution of a module M is an exact sequence … → P₂ → P₁ → P₀ → M → 0 in which every Pₙ is projective. Exact means that at each place the image of the map coming in equals the kernel of the map going out.
 
@@ -2816,7 +2816,7 @@
 
 **Remember:** Sending injectives to G-acyclics yields R<sup>p</sup> G(R<sup>q</sup> F) ⇒ R<sup>p+q</sup>(GF), unifying Leray and Hochschild–Serre.
 
-*Makes the theorem clean to state or prove.* Rank \#2501. MSC 18G40 (Spectral sequences, hypercohomology), 18G10. arXiv math.CT, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#3045. MSC 18G40 (Spectral sequences, hypercohomology), 18G10. arXiv math.CT, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a left exact functor G, an object M is G-acyclic if the derived functors RⁱG(M) vanish for all i &gt; 0. The key hypothesis on left exact functors F : A → B and G : B → C is that F sends injective objects to G-acyclic objects.
 
@@ -2836,7 +2836,7 @@
 
 **Remember:** Setting Extⁿ(A, B) = Hom<sub>D</sub>(A, B\[n\]) turns the Yoneda product into morphism composition, so associativity is free.
 
-*True by definition.* Rank \#2523. MSC 18G15 (Ext and Tor, generalizations, Künneth formula (category-theoretic aspects)), 18G80. arXiv math.KT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5772. MSC 18G15 (Ext and Tor, generalizations, Künneth formula (category-theoretic aspects)), 18G80. arXiv math.KT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Define Extⁿ(A,B) as the maps from A to B shifted by n in the derived category, Hom(A, B\[n\]). The product of α in Extⁿ(A,B) and β in Extᵐ(B,C) is the composite β\[n\] ∘ α.
 
@@ -2852,7 +2852,7 @@
 
 **Remember:** A K-injective complex kills maps from all acyclic complexes up to homotopy, making derived Hom and pushforward unbounded.
 
-*Makes the theorem clean to state or prove.* Rank \#3107. MSC 18G10 (Resolutions; derived functors (category-theoretic aspects)), 18G80, 18G35. arXiv math.CT, math.AC. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#4551. MSC 18G10 (Resolutions; derived functors (category-theoretic aspects)), 18G80, 18G35. arXiv math.CT, math.AC. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A complex I is K-injective if every chain map from an acyclic complex into I is homotopic to zero. An acyclic complex is one with zero cohomology (our own).
 
@@ -2871,7 +2871,7 @@
 
 **Remember:** Defining B/A by universally inverting maps with cones in A makes every exact functor killing A factor uniquely through B/A.
 
-*True by definition.* Rank \#3137. MSC 18G80 (Derived categories, triangulated categories), 18E35. arXiv math.KT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#3668. MSC 18G80 (Derived categories, triangulated categories), 18E35. arXiv math.KT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** For a triangulated subcategory A of a triangulated category B, the Verdier quotient B/A is the localization of B that makes invertible every map whose cone lies in A (our own). A localization is universal: every functor that makes these maps invertible factors uniquely through it.
 
@@ -2889,7 +2889,7 @@
 
 **Remember:** Normalizing a simplicial abelian group into its Moore chain complex turns simplicial homotopy groups into homology.
 
-*True by definition.* Rank \#3160. MSC 18G31 (Simplicial modules and Dold-Kan correspondence), 55U10. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2684. MSC 18G31 (Simplicial modules and Dold-Kan correspondence), 55U10. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Moore complex N A of a simplicial abelian group A keeps, in degree n, the simplices whose faces d₁, …, dₙ all vanish. So NₙA = ⋂₁≤ᵢ≤ₙ ker(dᵢ) and N₀A = A₀, and the differential is the remaining face d₀.
 
@@ -2909,7 +2909,7 @@
 
 **Remember:** Adjoining cyclic symmetries to Δ builds Connes's category Λ, making cyclic homology a derived functor with SBI.
 
-*Makes the theorem clean to state or prove.* Rank \#3183. MSC 18G90 (Other (co)homology theories (category-theoretic aspects)), 19D55. arXiv math.KT, math.CT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#1694. MSC 18G90 (Other (co)homology theories (category-theoretic aspects)), 19D55. arXiv math.KT, math.CT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Connes's cyclic category Λ extends the simplex category Δ by adjoining an order-(n+1) cyclic automorphism tₙ on each \[n\] compatible with faces and degeneracies. A cyclic object in an abelian category is a functor Λᵒᵖ → A.
 
@@ -2928,7 +2928,7 @@
 
 **Remember:** Both projective and injective resolutions give δ-functors vanishing on injectives, so universal uniqueness makes them agree.
 
-*True by definition.* Rank \#3808. MSC 18G15 (Ext and Tor, generalizations, Künneth formula (category-theoretic aspects)), 18G10. arXiv math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#2937. MSC 18G15 (Ext and Tor, generalizations, Künneth formula (category-theoretic aspects)), 18G10. arXiv math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A cohomological δ-functor is a family of functors Tⁿ, n ≥ 0, that turns each short exact sequence into a long exact sequence. It vanishes on injectives if Tⁿ(I) = 0 for every injective object I and every n &gt; 0.
 
@@ -2948,7 +2948,7 @@
 
 **Remember:** Defining SX to represent Hom(X, −)\* forces uniqueness by Yoneda and makes Serre functors automatically exact.
 
-*True by definition.* Rank \#3832. MSC 18G80 (Derived categories, triangulated categories), 14F08. arXiv math.CT, math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#2159. MSC 18G80 (Derived categories, triangulated categories), 14F08. arXiv math.CT, math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** In a k-linear triangulated category with finite-dimensional Hom spaces, a Serre functor is an autoequivalence S with isomorphisms Hom(Y, SX) ≅ Hom(X, Y)\*, natural in X and Y. Here \* is the dual vector space.
 
@@ -2968,7 +2968,7 @@
 
 **Remember:** Resolving terms, cycles, boundaries, and cohomology simultaneously by injectives makes E₂<sup>p,q</sup> = R<sup>pF</sup>(H<sup>qK</sup>) automatic.
 
-*True by definition.* Rank \#4550. MSC 18G40 (Spectral sequences, hypercohomology), 18G10. arXiv math.CT, math.AG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#5906. MSC 18G40 (Spectral sequences, hypercohomology), 18G10. arXiv math.CT, math.AG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A Cartan–Eilenberg injective resolution of a bounded-below complex K is an augmented double complex K → I of injectives that resolves everything at once. The terms, cycles, boundaries and cohomology objects of K are each resolved by the corresponding objects of I.
 
@@ -2988,7 +2988,7 @@
 
 **Remember:** Relaxing injectives to F-acyclic objects computes the same derived functors via dimension shifting.
 
-*Makes the theorem clean to state or prove.* Rank \#5332. MSC 18G10 (Resolutions; derived functors (category-theoretic aspects)). arXiv math.CT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#5360. MSC 18G10 (Resolutions; derived functors (category-theoretic aspects)). arXiv math.CT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** For a left exact additive functor F between abelian categories, an object J is F-acyclic when all its higher right derived functors RⁱF(J), i &gt; 0, vanish. Injective objects are F-acyclic, and so are many others, such as flasque sheaves for global sections.
 
@@ -3006,7 +3006,7 @@
 
 **Remember:** Setting Rlim K<sub>n</sub> = Cone(∂)\[−1\] on ∏ K<sub>n</sub> makes the Milnor 0 → lim¹ H<sup>k−1</sup> → H<sup>k</sup> → lim H<sup>k</sup> → 0 sequence immediate.
 
-*True by definition.* Rank \#5363. MSC 18G10 (Resolutions; derived functors (category-theoretic aspects)), 18G80. arXiv math.KT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#7314. MSC 18G10 (Resolutions; derived functors (category-theoretic aspects)), 18G80. arXiv math.KT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Let Kₙ be a countable tower of complexes with transition maps fₙ : Kₙ₊₁ → Kₙ. The difference map ∂ on ∏ₙ Kₙ is ∂(x)ₙ = xₙ − fₙ(xₙ₊₁) (our own). The derived limit of the tower is Cone(∂)\[−1\], the shifted cone of ∂ (our own).
 
@@ -3022,7 +3022,7 @@
 
 **Remember:** Enriching over chain complexes closed under shifts and cones repairs non-functorial cones and triangulates ho(A).
 
-*True by definition.* Rank \#5392. MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 18G80. arXiv math.CT, math.KT. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#5037. MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 18G80. arXiv math.CT, math.KT. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A dg category A is a category whose morphism sets are chain complexes, and its homotopy category ho(A) takes H⁰ of each morphism complex (our own). The dg Yoneda embedding sends each object X of A to the dg module Hom(−, X) (our own). The dg category A is pretriangulated when the image of this embedding contains zero and is closed, up to homotopy equivalence, under shifts and cones (our own).
 
@@ -3042,7 +3042,7 @@
 
 **Remember:** When projectives equal injectives, modding out maps through projectives makes cosyzygy Ω⁻¹ an invertible shift (Happel).
 
-*Makes the theorem clean to state or prove.* Rank \#5416. MSC 18G65 (Stable module categories), 16D50, 18G80. arXiv math.RT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#4377. MSC 18G65 (Stable module categories), 16D50, 18G80. arXiv math.RT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A finite-dimensional algebra is self-injective if its projective modules are exactly its injective modules (our own). Its stable module category has the same modules, with maps taken modulo those that factor through a projective module (our own). The cosyzygy Ω⁻¹X is the cokernel of an embedding of X into an injective module (our own).
 
@@ -3062,7 +3062,7 @@
 
 **Remember:** Dold–Kan sends simplicial abelian groups to chain complexes over ℤ, where splitting into homology gives ∏ K(πᵢA, i).
 
-*Makes the theorem clean to state or prove.* Rank \#6423. MSC 18G31 (Simplicial modules and Dold-Kan correspondence), 55P20. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#8425. MSC 18G31 (Simplicial modules and Dold-Kan correspondence), 55P20. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Dold–Kan correspondence is an equivalence between simplicial abelian groups and chain complexes of abelian groups in degrees ≥ 0. It sends πᵢ to Hᵢ and weak equivalences to quasi-isomorphisms, the chain maps inducing isomorphisms on homology (our own).
 
@@ -3082,7 +3082,7 @@
 
 **Remember:** Crossed 1-cocycles modulo coboundaries define H¹, classifying G-torsors and yielding a six-term exact sequence.
 
-*Makes the theorem clean to state or prove.* Rank \#7280. MSC 18G50 (Nonabelian homological algebra (category-theoretic aspects)), 20J06. arXiv math.CT, math.GR. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#11501. MSC 18G50 (Nonabelian homological algebra (category-theoretic aspects)), 20J06. arXiv math.CT, math.GR. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For a group or sheaf of nonabelian groups A acted on by G (or living on a site), the pointed set H¹(G, A) is the set of 1-cocycles f(gh) = f(g)·(g·f(h)) modulo the coboundary equivalence f \~ a⁻¹ f(g) (g·a).
 
@@ -3101,7 +3101,7 @@
 
 **Remember:** Defining global dimension as top nonvanishing Extⁿ makes projective and injective global dimensions equal.
 
-*True by definition.* Rank \#9733. MSC 18G20 (Homological dimension (category-theoretic aspects)), 16E10. arXiv math.RA, math.CT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8933. MSC 18G20 (Homological dimension (category-theoretic aspects)), 16E10. arXiv math.RA, math.CT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The global dimension of an abelian category is the largest degree in which some Ext group is nonzero. Precisely, it is the supremum of the i ≥ 0 with Extⁱ(M,N) ≠ 0 for some objects M and N, possibly infinity. This definition does not prefer either variable of Ext.
 
@@ -3117,7 +3117,7 @@
 
 **Remember:** Quotienting D<sup>b</sup>(R) by perfect complexes kills finite resolutions so D<sub>sg</sub>(R) vanishes iff R is regular.
 
-*True by definition.* Rank \#9766. MSC 18G65 (Stable module categories), 13D09, 13H05. arXiv math.AC, math.RT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#9630. MSC 18G65 (Stable module categories), 13D09, 13H05. arXiv math.AC, math.RT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The singularity category Dsg(R) of a commutative Noetherian ring R is the bounded derived category of finitely generated modules with all perfect complexes made zero. A perfect complex is one isomorphic to a bounded complex of finitely generated projective modules.
 
@@ -3135,7 +3135,7 @@
 
 **Remember:** A map d : H → G with a G-action obeying equivariance and Peiffer equals a strict 2-group and models 2-types.
 
-*Makes the theorem clean to state or prove.* Rank \#11239. MSC 18G45 (2-groups, crossed modules, crossed complexes), 55Q05. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#10054. MSC 18G45 (2-groups, crossed modules, crossed complexes), 55Q05. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A crossed module is a group homomorphism d : H → G together with a left action of G on H by automorphisms satisfying equivariance d(g · h) = g d(h) g⁻¹ and the Peiffer identity d(h₁) · h₂ = h₁ h₂ h₁⁻¹.
 
@@ -3154,7 +3154,7 @@
 
 **Remember:** Encoding n-ary operations as a substitution monoid turns algebraic theories into monads on sets or spaces.
 
-*True by definition.* Rank \#1182. MSC 18M60 (Operads (general)), 18C15. arXiv math.CT, math.QA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1022. MSC 18M60 (Operads (general)), 18C15. arXiv math.CT, math.QA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A set operad is a symmetric sequence P of sets, with P(n) the operations with n inputs, that is a monoid for substitution. Substitution P∘Q plugs one operation of Q into each input of an operation of P, up to relabelling. For a set X, P(X) is the set of operations of P with inputs labelled by elements of X, up to relabelling.
 
@@ -3172,7 +3172,7 @@
 
 **Remember:** Configurations of disjoint axis-aligned cubes in Iⁿ act naturally on ΩⁿY, characterizing connected n-fold loop spaces (May).
 
-*Makes the theorem clean to state or prove.* Rank \#1981. MSC 18M75 (Topological and simplicial operads), 55P48. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#2189. MSC 18M75 (Topological and simplicial operads), 55P48. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The little n-cubes operad Cₙ has as its k-ary space the configurations of k disjoint axis-aligned open subcubes inside the unit cube Iⁿ, with operadic composition given by affinely rescaling and substituting configurations into subcubes.
 
@@ -3191,7 +3191,7 @@
 
 **Remember:** Drawing objects as wires and arrows as boxes makes monoidal composites equal iff their string diagrams are isotopic.
 
-*Makes the theorem clean to state or prove.* Rank \#2549. MSC 18M30 (String diagrams and graphical calculi), 18M05. arXiv math.CT, math.QA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#6404. MSC 18M30 (String diagrams and graphical calculi), 18M05. arXiv math.CT, math.QA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A string diagram over a monoidal signature is a progressive planar graph whose edges are labeled by objects and vertices by generating morphisms, with vertical gluing for composition and horizontal juxtaposition for tensor product.
 
@@ -3210,7 +3210,7 @@
 
 **Remember:** Dropping c² = id from symmetric braiding makes the braid category free on one object, giving natural braid actions.
 
-*True by definition.* Rank \#3208. MSC 18M15 (Braided monoidal categories and ribbon categories), 20F36. arXiv math.QA, math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#3282. MSC 18M15 (Braided monoidal categories and ribbon categories), 20F36. arXiv math.QA, math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A braided monoidal category has natural exchange isomorphisms X ⊗ Y → Y ⊗ X that satisfy the hexagon identities. The braid category is the free braided strict monoidal category on one object, the generator. That is, each object X of a braided strict monoidal category gives a unique strict braided monoidal functor sending the generator to X.
 
@@ -3228,7 +3228,7 @@
 
 **Remember:** Keeping the exact monoidal fiber functor ω : C → Vect lets Aut<sup>⊗</sup>(ω) reconstruct the symmetry group scheme.
 
-*Rules out counterexamples.* Rank \#3228. MSC 18M25 (Tannakian categories), 18A23, 16T05. arXiv math.QA, math.CT. Level 3: graduate. Mechanism: Test Against Probes.
+*Rules out counterexamples.* Rank \#3539. MSC 18M25 (Tannakian categories), 18A23, 16T05. arXiv math.QA, math.CT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** For an algebra A over a field k, the fibre functor F sends each left A-module to its underlying vector space. End(F) is the algebra of families of linear maps, one on each module, that commute with every module map.
 
@@ -3247,7 +3247,7 @@
 
 **Remember:** Giving every object dual unit/counit maps obeying yanking laws makes internal Hom and categorical trace automatic.
 
-*True by definition.* Rank \#3867. MSC 18M10 (Traced monoidal categories, compact closed categories, star-autonomous categories), 18M05, 18D15. arXiv math.CT, math.QA. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#8829. MSC 18M10 (Traced monoidal categories, compact closed categories, star-autonomous categories), 18M05, 18D15. arXiv math.CT, math.QA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A symmetric monoidal category is compact closed if every object A has a dual object A\* with unit η<sub>A</sub>: I → A\* ⊗ A and counit ε<sub>A</sub>: A ⊗ A\* → I satisfying the two triangle (yanking) identities.
 
@@ -3266,7 +3266,7 @@
 
 **Remember:** Finite ordinals under ordinal sum carry a universal monoid on 1, so strict monoidal functors Δₐ → B classify all monoids.
 
-*Makes the theorem clean to state or prove.* Rank \#4576. MSC 18M05 (Monoidal categories, symmetric monoidal categories), 18C15, 18N50. arXiv math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove.* Rank \#9037. MSC 18M05 (Monoidal categories, symmetric monoidal categories), 18C15, 18N50. arXiv math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The augmented simplex category Δₐ has the finite ordinals, including the empty one, as objects and order-preserving maps as arrows. Ordinal sum, placing one ordinal before the other, makes it strict monoidal. The one-point ordinal 1 is a monoid in it, with the unique maps 1 + 1 → 1 and 0 → 1 as multiplication and unit (our own).
 
@@ -3284,7 +3284,7 @@
 
 **Remember:** Associahedra Kₙ index n-ary parenthesizations, and face gluing builds a contractible operad for homotopy associativity.
 
-*Makes the theorem clean to state or prove.* Rank \#4603. MSC 18M70 (Algebraic operads, cooperads, and Koszul duality), 18M75, 55P48. arXiv math.AT, math.CO. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#6497. MSC 18M70 (Algebraic operads, cooperads, and Koszul duality), 18M75, 55P48. arXiv math.AT, math.CO. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The n-th Stasheff associahedron Kₙ is the (n − 2)-dimensional convex polytope whose vertices are full parenthesizations of n letters (equivalently triangulations of an (n+1)-gon) and whose faces correspond to partial parenthesizations.
 
@@ -3303,7 +3303,7 @@
 
 **Remember:** Linking an involutive dagger † to compact duals makes teleportation diagrammatic and complete for FdHilb.
 
-*Makes the theorem clean to state or prove.* Rank \#5444. MSC 18M40 (Dagger categories, categorical quantum mechanics), 18M10, 81P45. arXiv quant-ph, math.CT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#6379. MSC 18M40 (Dagger categories, categorical quantum mechanics), 18M10, 81P45. arXiv quant-ph, math.CT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A dagger compact category is a compact closed category equipped with an involutive identity-on-objects contravariant functor †: Cᵒᵖ → C that is symmetric monoidal and links the compact unit and counit via ε<sub>A</sub> = η<sub>A</sub>† ∘ σ.
 
@@ -3322,7 +3322,7 @@
 
 **Remember:** Defining FPdim(X) as the spectral radius of tensoring by X uses nonnegative matrices to guarantee a positive ring character.
 
-*Makes the theorem clean to state or prove.* Rank \#5475. MSC 18M20 (Fusion categories, modular tensor categories, modular functors), 16T05. arXiv math.QA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#6018. MSC 18M20 (Fusion categories, modular tensor categories, modular functors), 16T05. arXiv math.QA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A fusion category is a semisimple tensor category with duals and finitely many simple objects, such as the complex representations of a finite group. Tensoring with an object X acts on its Grothendieck ring by a matrix with nonnegative integer entries in the basis of simple objects. The Frobenius–Perron dimension FPdim(X) is the spectral radius of this matrix, which measures how fast the tensor powers of X grow.
 
@@ -3341,7 +3341,7 @@
 
 **Remember:** Defining a P-algebra as an operad map P → End(A) turns pulling back algebras along Q → P into simple composition.
 
-*True by definition.* Rank \#5500. MSC 18M60 (Operads (general)). arXiv math.CT, math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#6159. MSC 18M60 (Operads (general)). arXiv math.CT, math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The endomorphism operad End(A) has as n-ary operations all maps from n copies of A to A, composed by plugging outputs into inputs. A P-algebra structure on A is an operad map P → End(A).
 
@@ -3359,7 +3359,7 @@
 
 **Remember:** A symmetric strict monoidal category on objects ℕ lets PROPs encode bialgebras and Frobenius algebras with multiple outputs.
 
-*Makes the theorem clean to state or prove.* Rank \#5533. MSC 18M85 (Polycategories/dioperads, properads, PROPs, cyclic operads, modular operads), 18M60. arXiv math.CT, math.QA. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#9315. MSC 18M85 (Polycategories/dioperads, properads, PROPs, cyclic operads, modular operads), 18M60. arXiv math.CT, math.QA. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A PROP (PROduct and Permutation category, Adams–Mac Lane) is a strict symmetric monoidal category whose objects are the natural numbers with tensor product m ⊗ n = m + n. An algebra over a PROP P in a symmetric monoidal category C is a strict symmetric monoidal functor P → C.
 
@@ -3378,7 +3378,7 @@
 
 **Remember:** Composing coevaluation and evaluation for a dualizable object turns dimension and Euler characteristic into Tr(id).
 
-*Makes the theorem clean to state or prove.* Rank \#6455. MSC 18M05 (Monoidal categories, symmetric monoidal categories), 18M10, 55N10. arXiv math.CT, math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#1584. MSC 18M05 (Monoidal categories, symmetric monoidal categories), 18M10, 55N10. arXiv math.CT, math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An object X of a symmetric monoidal category with unit I is dualizable if it has a dual X\*. The dual comes with a coevaluation I → X ⊗ X\* and an evaluation X\* ⊗ X → I that cancel each other. The Euler characteristic of X is the trace of the identity: coevaluation, then the swap, then evaluation.
 
@@ -3396,7 +3396,7 @@
 
 **Remember:** When tensor is the categorical product and unit is terminal, deletion and projections force the diagonal as unique comonoid.
 
-*True by definition.* Rank \#6494. MSC 18M05 (Monoidal categories, symmetric monoidal categories). arXiv math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#7666. MSC 18M05 (Monoidal categories, symmetric monoidal categories). arXiv math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** In a cartesian monoidal category the tensor is the product and the unit is terminal, so a map into X × X is a pair of maps into X. A comonoid on X is a coassociative copy map X → X × X with a deletion map X → I. Deleting either output after copying must give back the identity of X.
 
@@ -3414,7 +3414,7 @@
 
 **Remember:** Defining A\* = \[A, ⊥\] with A → A\*\* invertible gives involutive de Morgan duality and models multiplicative linear logic.
 
-*True by definition.* Rank \#6522. MSC 18M10 (Traced monoidal categories, compact closed categories, star-autonomous categories), 18M45. arXiv math.CT, math.LO. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#6432. MSC 18M10 (Traced monoidal categories, compact closed categories, star-autonomous categories), 18M45. arXiv math.CT, math.LO. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A \*-autonomous category (Barr) is a symmetric monoidal closed category equipped with a dualizing object ⊥ such that the canonical morphism A → \[\[A, ⊥\], ⊥\] is an isomorphism for every object A.
 
@@ -3433,7 +3433,7 @@
 
 **Remember:** Looping strands by simple objects identifies the fusion ring with End(id), diagonalizing fusion via the S-matrix (Verlinde).
 
-*True by definition.* Rank \#6555. MSC 18M20 (Fusion categories, modular tensor categories, modular functors), 81T40. arXiv math.QA, math-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#9853. MSC 18M20 (Fusion categories, modular tensor categories, modular functors), 81T40. arXiv math.QA, math-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** In a complex ribbon fusion category, the loop action of an object U encircles the strand of each object with a loop labelled U. It is a natural endomorphism of the identity functor. The category is modular when the loop action is an isomorphism from the fusion algebra, spanned by the simple objects, to these endomorphisms (our own formulation).
 
@@ -3451,7 +3451,7 @@
 
 **Remember:** Left Kan extending ⊗ from C to presheaves makes the Yoneda embedding strong monoidal with a closed tensor product.
 
-*True by definition. Confidence: medium.* Rank \#7310. MSC 18M05 (Monoidal categories, symmetric monoidal categories), 18F20. arXiv math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition. Confidence: medium.* Rank \#8388. MSC 18M05 (Monoidal categories, symmetric monoidal categories), 18F20. arXiv math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** Day convolution is the tensor product of set-valued presheaves on a small monoidal category C that preserves colimits in each variable. It sends the representables Hom(−, X) and Hom(−, Y) to Hom(−, X ⊗ Y), and its unit is Hom(−, I) for the unit I of C.
 
@@ -3467,7 +3467,7 @@
 
 **Remember:** Naturality of a cloning map d: V → V ⊗ V forces c²d = cd under scaling, killing d and proving categorical no-cloning.
 
-*Makes the theorem clean to state or prove.* Rank \#7339. MSC 18M40 (Dagger categories, categorical quantum mechanics), 81P45. arXiv quant-ph, math.CT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#5470. MSC 18M40 (Dagger categories, categorical quantum mechanics), 81P45. arXiv quant-ph, math.CT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A uniform cloning family is a linear map d(V): V → V ⊗ V for each complex vector space V, with (f ⊗ f)d(V) = d(W)f for every linear f: V → W. The maps must also be coassociative and cocommutative, with d(ℂ)(1) = 1 ⊗ 1 (our own).
 
@@ -3486,7 +3486,7 @@
 
 **Remember:** Factoring multimorphisms in any surrounding context gives associators and pentagon coherence for free in multicategories.
 
-*Makes the theorem clean to state or prove.* Rank \#7372. MSC 18M65 (Non-symmetric operads, multicategories, generalized multicategories), 18M05. arXiv math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove.* Rank \#3712. MSC 18M65 (Non-symmetric operads, multicategories, generalized multicategories), 18M05. arXiv math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** In a multicategory, a tensor of A and B is an object A ⊗ B with a map (A, B) → A ⊗ B. Every multimorphism with A, B as adjacent inputs must factor uniquely through it, whatever other inputs surround them. A representable multicategory has such a tensor for every pair, and a unit object that does the same for the empty list.
 
@@ -3505,7 +3505,7 @@
 
 **Remember:** Giving cofree !-coalgebras compatible comonoids makes all !-coalgebras cartesian monoidal and proves Seely's isomorphism.
 
-*Makes the theorem clean to state or prove.* Rank \#8107. MSC 18M45 (Categorical aspects of linear logic), 03B47, 18C15. arXiv math.LO, math.CT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#8011. MSC 18M45 (Categorical aspects of linear logic), 03B47, 18C15. arXiv math.LO, math.CT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A linear exponential comonad ! is a symmetric monoidal comonad whose cofree coalgebras !A carry natural commutative comonoids, a copy map !A → !A ⊗ !A and a deletion !A → I. These must be monoidal natural transformations and coalgebra maps, and the comultiplication !A → !!A must preserve them.
 
@@ -3523,7 +3523,7 @@
 
 **Remember:** Multiplying the associator of G-graded spaces by ω(g,h,k) turns the monoidal pentagon directly into the 3-cocycle identity.
 
-*True by definition.* Rank \#8132. MSC 18M20 (Fusion categories, modular tensor categories, modular functors), 20J06. arXiv math.QA, math.CT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#7907. MSC 18M20 (Fusion categories, modular tensor categories, modular functors), 20J06. arXiv math.QA, math.CT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Let G be a finite group and ω: G × G × G → ℂˣ a function. The category Vec<sub>G</sub><sup>ω</sup> has G-graded vector spaces as objects and the usual graded tensor product. Its associator on simple objects δ<sub>g</sub>, δ<sub>h</sub>, δ<sub>k</sub> is multiplication by ω(g, h, k).
 
@@ -3541,7 +3541,7 @@
 
 **Remember:** Coupling a monoid and comonoid by the Frobenius law builds evaluation and coevaluation, making it self-dual.
 
-*True by definition.* Rank \#9005. MSC 18M05 (Monoidal categories, symmetric monoidal categories), 16D40. arXiv math.CT, math.RA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#11741. MSC 18M05 (Monoidal categories, symmetric monoidal categories), 16D40. arXiv math.CT, math.RA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Frobenius monoid is an object with a monoid structure (μ, η) and a comonoid structure (δ, ε) satisfying the Frobenius law (1 ⊗ μ)(δ ⊗ 1) = δμ = (μ ⊗ 1)(1 ⊗ δ). Its pairing is εμ and its copairing is δη.
 
@@ -3557,7 +3557,7 @@
 
 **Remember:** Pairing objects with test objects via A ⊗ X → K embeds any closed category with pullbacks into a \*-autonomous one.
 
-*Makes the theorem clean to state or prove.* Rank \#9034. MSC 18M45 (Categorical aspects of linear logic), 18M10. arXiv math.CT, math.LO. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#11050. MSC 18M45 (Categorical aspects of linear logic), 18M10. arXiv math.CT, math.LO. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Given a symmetric monoidal closed category V with pullbacks and a fixed object K, the Chu category Chu(V, K) has objects (A, X, r: A ⊗ X → K) and morphisms (f: A → B, g: Y → X) satisfying r<sub>B</sub>(f ⊗ id) = r<sub>A</sub>(id ⊗ g).
 
@@ -3576,7 +3576,7 @@
 
 **Remember:** Axiomatizing coherent distributors A ⊗ (B ⊕ C) ≃ (A ⊗ B) ⊕ (A ⊗ C) lets every rig category strictify to a semi-strict one.
 
-*Makes the theorem clean to state or prove.* Rank \#9796. MSC 18M50 (Bimonoidal, skew-monoidal, duoidal categories), 18M05. arXiv math.CT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#12663. MSC 18M50 (Bimonoidal, skew-monoidal, duoidal categories), 18M05. arXiv math.CT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A rig (or bimonoidal) category is a category equipped with two monoidal structures (⊕, 0) and (⊗, 1), where ⊕ is symmetric, together with coherent natural distributivity isomorphisms A ⊗ (B ⊕ C) ≃ (A ⊗ B) ⊕ (A ⊗ C) and annihilators A ⊗ 0 ≃ 0.
 
@@ -3595,7 +3595,7 @@
 
 **Remember:** Taking places as objects and transitions as arrows turns a Petri net into a free symmetric monoidal category.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10439. MSC 18M35 (Categories of networks and processes, compositionality), 18M05. arXiv math.CT, cs.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#8774. MSC 18M35 (Categories of networks and processes, compositionality), 18M05. arXiv math.CT, cs.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Petri net is a directed bipartite graph of places (resources) and transitions (events consuming and producing multisets of tokens). Categorically, places generate objects and transitions generate morphisms of a free symmetric monoidal category (Meseguer–Montanari).
 
@@ -3614,7 +3614,7 @@
 
 **Remember:** Axiomatizing partial trace X ⊗ U → Y ⊗ U gives feedback loops and builds a free compact closure via Int(C).
 
-*Makes the theorem clean to state or prove.* Rank \#11667. MSC 18M10 (Traced monoidal categories, compact closed categories, star-autonomous categories). arXiv math.CT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#13090. MSC 18M10 (Traced monoidal categories, compact closed categories, star-autonomous categories). arXiv math.CT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A traced symmetric monoidal category equips a symmetric monoidal category C with a family of trace operations sending morphisms f : X ⊗ U → Y ⊗ U to Tr<sup>U</sup>(f) : X → Y obeying naturality, vanishing, superposing, and yanking axioms.
 
@@ -3632,7 +3632,7 @@
 
 **Remember:** Inner horn fillers Λⁿ<sub>k</sub> (0 &lt; k &lt; n) make composites exist uniquely up to a contractible space of choices.
 
-*True by definition.* Rank \#244. MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 55U10. arXiv math.CT, math.AT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#2182. MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 55U10. arXiv math.CT, math.AT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A quasi-category (or ∞-category) is a simplicial set in which every inner horn Λⁿ<sub>k</sub> → X (for 0 &lt; k &lt; n) admits a filler Δⁿ → X. When fillers are strictly unique, X is the nerve of an ordinary category.
 
@@ -3651,7 +3651,7 @@
 
 **Remember:** Packaging weak equivalences, fibrations, and cofibrations with lifting laws makes Ho(M) locally small.
 
-*Makes the theorem clean to state or prove.* Rank \#328. MSC 18N40 (Homotopical algebra, Quillen model categories, derivators), 18N55, 55U35. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#361. MSC 18N40 (Homotopical algebra, Quillen model categories, derivators), 18N55, 55U35. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** In a model category, an object X is fibrant-cofibrant if X → 1 is a fibration and 0 → X is a cofibration, for 1 terminal and 0 initial. Two maps X → Y are homotopic if one map from a cylinder object, a stand-in for X × \[0, 1\], restricts to both.
 
@@ -3669,7 +3669,7 @@
 
 **Remember:** A simplicial set is a functor Δ<sup>op</sup> → Set, replacing topology with algebraic face and degeneracy maps.
 
-*True by definition.* Rank \#921. MSC 18N50 (Simplicial sets, simplicial objects), 55U10. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#557. MSC 18N50 (Simplicial sets, simplicial objects), 55U10. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The simplex category Δ has finite nonempty ordinals \[n\] = {0 &lt; 1 &lt; ... &lt; n} and order-preserving maps. A simplicial set is a functor Δ<sup>op</sup> → Set, equivalently sets X<sub>n</sub> of n-simplices with face and degeneracy maps obeying the simplicial identities.
 
@@ -3687,7 +3687,7 @@
 
 **Remember:** Requiring every simplicial horn Λᵏₙ → X to fill to Δⁿ makes Kan complexes fibrant models of spaces with combinatorial πₙ.
 
-*Makes the theorem clean to state or prove.* Rank \#1571. MSC 18N50 (Simplicial sets, simplicial objects), 55U10. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#4413. MSC 18N50 (Simplicial sets, simplicial objects), 55U10. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Kan fibration of simplicial sets is a map with the right lifting property against all horn inclusions Λᵏₙ ↪︎ Δⁿ (0 ≤ k ≤ n). A Kan complex is a simplicial set X whose map to the point is a Kan fibration, meaning every horn in X extends to an n-simplex.
 
@@ -3706,7 +3706,7 @@
 
 **Remember:** Taking points, paths, and higher homotopies as invertible cells identifies weak ∞-groupoids with homotopy types.
 
-*Makes the theorem clean to state or prove.* Rank \#1597. MSC 18N20 (Tricategories, weak n-categories, coherence, semi-strictification), 18N60, 55P15. arXiv math.CT, math.AT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#6237. MSC 18N20 (Tricategories, weak n-categories, coherence, semi-strictification), 18N60, 55P15. arXiv math.CT, math.AT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** An ∞-groupoid is a weak ∞-category in which every k-morphism for k ≥ 1 is invertible up to higher equivalence; for any space X, its fundamental ∞-groupoid Π<sub>∞</sub>(X) has points as objects, paths as 1-morphisms, and higher homotopies as k-morphisms.
 
@@ -3725,7 +3725,7 @@
 
 **Remember:** The nerve N(C) of composable chains embeds Cat fully faithfully in sSet and turns natural maps into homotopies.
 
-*True by definition.* Rank \#2003. MSC 18N50 (Simplicial sets, simplicial objects), 18A05, 55R35. arXiv math.CT, math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#4524. MSC 18N50 (Simplicial sets, simplicial objects), 18A05, 55R35. arXiv math.CT, math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The nerve N(C) of a small category C is the simplicial set whose n-simplices are strings of n composable morphisms (functors \[n\] → C), with face maps given by composition or omission and degeneracies by inserting identities.
 
@@ -3744,7 +3744,7 @@
 
 **Remember:** Adjunction transposes lifting squares, so L preserving (acyclic) cofibrations matches R preserving (acyclic) fibrations.
 
-*True by definition.* Rank \#2025. MSC 18N40 (Homotopical algebra, Quillen model categories, derivators), 55U35. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#4034. MSC 18N40 (Homotopical algebra, Quillen model categories, derivators), 55U35. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A Quillen adjunction is an adjunction L ⊣ R between model categories whose left adjoint L preserves cofibrations and acyclic cofibrations, those that are also weak equivalences.
 
@@ -3764,7 +3764,7 @@
 
 **Remember:** Bicategories relax associativity to coherent 2-isomorphisms, yet every bicategory is biequivalent to a strict 2-category.
 
-*Makes the theorem clean to state or prove.* Rank \#2580. MSC 18N20 (Tricategories, weak n-categories, coherence, semi-strictification), 18N10. arXiv math.CT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#3885. MSC 18N20 (Tricategories, weak n-categories, coherence, semi-strictification), 18N10. arXiv math.CT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A strict 2-category is a category enriched over Cat, with strictly associative horizontal composition. A bicategory (weak 2-category, Bénabou) relaxes horizontal associativity and unit laws to coherent invertible 2-morphisms.
 
@@ -3783,7 +3783,7 @@
 
 **Remember:** Dropping uniqueness of lifting fillers gives weak factorization systems, compressing model axioms into two pairs.
 
-*True by definition.* Rank \#2602. MSC 18N45 (Categories of fibrations, relations to K-theory, relations to type theory), 18N40, 18A32. arXiv math.CT, math.AT. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#6162. MSC 18N45 (Categories of fibrations, relations to K-theory, relations to type theory), 18N40, 18A32. arXiv math.CT, math.AT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A weak factorization system (E, M) in a category C consists of two morphism classes such that every arrow factors as an E-map followed by an M-map, E is exactly the class with the left lifting property against M, and M has the right lifting property against E.
 
@@ -3802,7 +3802,7 @@
 
 **Remember:** Replacing numbers by objects and equations by coherent isomorphisms lifts invariants like Jones to functorial homology.
 
-*Makes the theorem clean to state or prove.* Rank \#3252. MSC 18N25 (Categorification), 18F30. arXiv math.QA, math.CT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#5816. MSC 18N25 (Categorification), 18F30. arXiv math.QA, math.CT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Categorification replaces sets with categories, functions with functors, and equalities with coherent natural isomorphisms whose decategorification (taking isomorphism classes or Grothendieck group K₀) recovers the original algebraic structure.
 
@@ -3821,7 +3821,7 @@
 
 **Remember:** Internalizing categories in Cat yields vertical arrows, horizontal arrows, and squares that host mates cleanly.
 
-*Makes the theorem clean to state or prove.* Rank \#3913. MSC 18N10 (2-categories, bicategories, double categories), 18D65. arXiv math.CT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#9693. MSC 18N10 (2-categories, bicategories, double categories), 18D65. arXiv math.CT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A double category (Ehresmann) is an internal category in Cat: it consists of objects, vertical morphisms, horizontal morphisms, and 2-cells filling squares bounded by two vertical and two horizontal arrows, composing compatibly in both directions.
 
@@ -3840,7 +3840,7 @@
 
 **Remember:** Lifting makes every weak equivalence between cofibrant-fibrant objects a genuine homotopy equivalence.
 
-*Makes the theorem clean to state or prove.* Rank \#3941. MSC 18N40 (Homotopical algebra, Quillen model categories, derivators), 55P10. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#5181. MSC 18N40 (Homotopical algebra, Quillen model categories, derivators), 55P10. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An object X of a model category is fibrant-cofibrant if its map to the terminal object is a fibration and its map from the initial object is a cofibration.
 
@@ -3859,7 +3859,7 @@
 
 **Remember:** Calling f : X → Y local when Map(f, Z) is an equivalence for local Z makes f invertible in the localization.
 
-*True by definition.* Rank \#3975. MSC 18N55 (Localizations (e.g., simplicial localization, Bousfield localization)), 55P60. arXiv math.CT, math.AT. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#4157. MSC 18N55 (Localizations (e.g., simplicial localization, Bousfield localization)), 55P60. arXiv math.CT, math.AT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Fix a set S of maps in an ∞-category. An object is S-local if every map in S looks invertible to it, that is, it induces an equivalence of mapping spaces into the object. An S-equivalence is a map that every S-local object sees as invertible in this way.
 
@@ -3877,7 +3877,7 @@
 
 **Remember:** Encoding homotopy coherent n-simplices via S\[Δⁿ\] turns Kan-enriched categories into quasi-categories with one nerve functor.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#4009. MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 18D20, 18N50. arXiv math.CT, math.AT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#4788. MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 18D20, 18N50. arXiv math.CT, math.AT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The homotopy coherent nerve N(C) of a simplicial category C has as n-simplices the n-simplex diagrams in C that commute up to homotopies, higher homotopies between these, and so on. Formally an n-simplex is a simplicial functor S\[Δⁿ\] → C. The maps from i to j in S\[Δⁿ\] form the nerve of the poset of subsets of \[i, j\] that contain i and j.
 
@@ -3895,7 +3895,7 @@
 
 **Remember:** Requiring pushout-products of cofibrations to be cofibrations derives tensor and internal Hom directly to Ho(M).
 
-*Makes the theorem clean to state or prove.* Rank \#4636. MSC 18N40 (Homotopical algebra, Quillen model categories, derivators), 18M05. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#5443. MSC 18N40 (Homotopical algebra, Quillen model categories, derivators), 18M05. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A monoidal model category is a closed monoidal category with a model structure in which the tensor respects cofibrations. The pushout-product of two cofibrations is a cofibration, acyclic if either input is acyclic. Tensoring a cofibrant replacement QI → I of the unit, on either side, with any cofibrant object gives a weak equivalence.
 
@@ -3915,7 +3915,7 @@
 
 **Remember:** Path objects and pullback-stable fibrations suffice to collapse all localization zigzags into single spans with acyclic legs.
 
-*Makes the theorem clean to state or prove.* Rank \#4663. MSC 18N45 (Categories of fibrations, relations to K-theory, relations to type theory), 18N55. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#5507. MSC 18N45 (Categories of fibrations, relations to K-theory, relations to type theory), 18N55. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A category of fibrant objects (Brown) has finite products, weak equivalences that contain the isomorphisms and satisfy two-out-of-three, and fibrations that compose and include every map to the terminal object. Fibrations and acyclic fibrations have pullbacks along any map, and these are again fibrations and acyclic fibrations. Every diagonal X → X × X factors as a weak equivalence followed by a fibration, giving a path object.
 
@@ -3933,7 +3933,7 @@
 
 **Remember:** Right properness preserves weak equivalences along fibrations, so ordinary pullbacks already compute homotopy ones.
 
-*Makes the theorem clean to state or prove.* Rank \#5561. MSC 18N40 (Homotopical algebra, Quillen model categories, derivators), 55U35. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#5935. MSC 18N40 (Homotopical algebra, Quillen model categories, derivators), 55U35. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A model category is right proper if pulling back a weak equivalence along a fibration gives a weak equivalence. It is left proper if, dually, pushing out a weak equivalence along a cofibration gives a weak equivalence.
 
@@ -3951,7 +3951,7 @@
 
 **Remember:** Declaring all objects local for ∞-connected maps turns Yoneda into Whitehead's theorem inside any hypercomplete ∞-topos.
 
-*True by definition.* Rank \#5594. MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 55P10. arXiv math.CT, math.AT. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#5866. MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 55P10. arXiv math.CT, math.AT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** An ∞-topos is hypercomplete if no object can tell an ∞-connected map from an equivalence: precomposing with such a map gives an equivalence of mapping spaces into every object. An ∞-connected map is one that induces isomorphisms on all homotopy sheaves, at every component and local basepoint.
 
@@ -3969,7 +3969,7 @@
 
 **Remember:** Gluing Xₙ × Δⁿ along face maps alone makes each stage a cofibration, keeping realization homotopy invariant.
 
-*Makes the theorem clean to state or prove.* Rank \#8155. MSC 18N50 (Simplicial sets, simplicial objects), 55U10. arXiv math.AT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#8646. MSC 18N50 (Simplicial sets, simplicial objects), 55U10. arXiv math.AT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The fat geometric realization ‖X•‖ of a simplicial space X• glues the pieces Xₙ × Δⁿ along the face maps only. Unlike the ordinary realization, it never collapses degenerate simplices.
 
@@ -3987,7 +3987,7 @@
 
 **Remember:** Adjusting one 2-isomorphism promotes any weak equivalence to an adjoint equivalence obeying triangle laws.
 
-*Makes the theorem clean to state or prove.* Rank \#9824. MSC 18N10 (2-categories, bicategories, double categories), 18A40. arXiv math.CT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#10597. MSC 18N10 (2-categories, bicategories, double categories), 18A40. arXiv math.CT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** An adjoint equivalence on a 1-cell f of a 2-category is a 1-cell g with invertible 2-cells η: 1 ≅ g f and ε: f g ≅ 1. These must satisfy the triangle identities of an adjunction.
 
@@ -4005,7 +4005,7 @@
 
 **Remember:** Replacing chosen images by spans of isomorphic values gives inverse anafunctors without invoking choice.
 
-*Rules out counterexamples.* Rank \#12354. MSC 18A22 (Special properties of functors (faithful, full, etc.)), 18B10, 03E25. arXiv math.CT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#12490. MSC 18A22 (Special properties of functors (faithful, full, etc.)), 18B10, 03E25. arXiv math.CT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An anafunctor F : C → D gives each object of C a non-empty set of 'specified values' in D, joined by specified isomorphisms, instead of one chosen value. Formally it is a span C ← F̄ → D of functors whose left leg is fully faithful and surjective on objects.
 
@@ -4023,7 +4023,7 @@
 
 **Remember:** A left adjoint to Yoneda makes every large-colimit-preserving functor a left adjoint with no solution-set check.
 
-*Makes the theorem clean to state or prove.* Rank \#12541. MSC 18A35 (Categories admitting limits (complete categories), functors preserving limits, completions), 18A40, 18D20. arXiv math.CT. Level 4: research. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove.* Rank \#12825. MSC 18A35 (Categories admitting limits (complete categories), functors preserving limits, completions), 18A40, 18D20. arXiv math.CT. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** A locally small category C is total if its Yoneda embedding has a left adjoint, so every presheaf W on C has a best approximation by an object of C. That object is the colimit of the identity functor weighted by W.
 
@@ -4042,7 +4042,7 @@
 
 **Remember:** Reflexive symmetric adjacency lets edges contract to vertices, turning simple graphs into a Grothendieck quasitopos.
 
-*True by definition.* Rank \#12821. MSC 18A10 (Graphs, diagram schemes, precategories), 18B25, 05C75. arXiv math.CT, math.CO. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#12108. MSC 18A10 (Graphs, diagram schemes, precategories), 18B25, 05C75. arXiv math.CT, math.CO. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A simple graph here is a set of vertices with a reflexive symmetric relation, so each vertex counts as adjacent to itself. A morphism preserves the relation, so it may send an edge onto a single vertex.
 
@@ -4060,7 +4060,7 @@
 
 **Remember:** Gluing a topos to Set along global sections makes 1 projective and connected, proving disjunction and existence.
 
-*Makes the theorem clean to state or prove.* Rank \#11451. MSC 18B25 (Topoi), 18A25, 03G30. arXiv math.LO, math.CT. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#12047. MSC 18B25 (Topoi), 18A25, 03G30. arXiv math.LO, math.CT. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Freyd cover of a locally small category T with terminal object 1 glues T to sets along its global sections Γ = Hom(1,−). Its objects are triples (X, U, u) with X a set, U an object of T, and u a function from X to Γ(U).
 
@@ -4078,7 +4078,7 @@
 
 **Remember:** Preserving weak pullbacks makes Barr relation lifting functorial, closing coalgebraic bisimulations under composition.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12554. MSC 18B10 (Categories of spans/cospans, relations, or partial maps), 18A35, 68Q85. arXiv cs.LO, math.CT. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12863. MSC 18B10 (Categories of spans/cospans, relations, or partial maps), 18A35, 68Q85. arXiv cs.LO, math.CT. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** Let F be an endofunctor of sets and R ⊆ X × Y a relation. The Barr lift of R relates u in FX and v in FY exactly when some element of F(R) projects to u and to v. A weak pullback is a square with the existence part of the pullback property but not the uniqueness part.
 
@@ -4096,7 +4096,7 @@
 
 **Remember:** Requiring pushouts along monomorphisms to be van Kampen cubes makes pushout complements unique in graph rewriting.
 
-*Makes the theorem clean to state or prove.* Rank \#13118. MSC 18B50 (Extensive, distributive, and adhesive categories), 68Q42. arXiv math.CT, cs.LO. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#12689. MSC 18B50 (Extensive, distributive, and adhesive categories), 68Q42. arXiv math.CT, cs.LO. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An adhesive category has pullbacks and pushouts along monomorphisms, and these pushouts behave like unions of sets by being van Kampen. That is, in every cube over such a pushout whose back and left faces are pullbacks, the top is a pushout exactly when the front and right faces are pullbacks.
 
@@ -4115,7 +4115,7 @@
 
 **Remember:** When initial algebras and final coalgebras coincide canonically, every mixed-variance equation X ≅ T(X, X) has a solution.
 
-*Makes the theorem clean to state or prove.* Rank \#11465. MSC 18C50 (Categorical semantics of formal languages), 18B35, 03B40. arXiv cs.LO, math.CT. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#11985. MSC 18C50 (Categorical semantics of formal languages), 18B35, 03B40. arXiv cs.LO, math.CT. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A category is algebraically compact if every endofunctor F has an initial algebra and a final coalgebra that are canonically isomorphic. An algebra is a map FX → X, and a coalgebra is a map X → FX. So one object is both the least and the greatest fixed point of F.
 
@@ -4133,7 +4133,7 @@
 
 **Remember:** Pullback-preserving monads with pullback unit and multiplication squares make T-spans compose into a bicategory.
 
-*Makes the theorem clean to state or prove.* Rank \#12153. MSC 18C15 (Monads (= standard construction, triple or triad), algebras for monads, homology and derived functors for monads), 18M65, 18N10. arXiv math.CT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#12989. MSC 18C15 (Monads (= standard construction, triple or triad), algebras for monads, homology and derived functors for monads), 18M65, 18N10. arXiv math.CT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A monad T on a category with pullbacks is cartesian if T preserves pullbacks and every naturality square of its unit and multiplication is a pullback. A T-span from E to E′ is a pair of maps TE ← M → E′.
 
@@ -4151,7 +4151,7 @@
 
 **Remember:** Requiring F ⊣ U ⊣ F makes every free T-algebra simultaneously cofree, matching algebra maps into FX with base maps.
 
-*True by definition. Confidence: medium.* Rank \#12164. MSC 18C15 (Monads (= standard construction, triple or triad), algebras for monads, homology and derived functors for monads), 18M05. arXiv math.CT, math.QA. Level 4: research. Mechanism: Define by Universal Property.
+*True by definition. Confidence: medium.* Rank \#12721. MSC 18C15 (Monads (= standard construction, triple or triad), algebras for monads, homology and derived functors for monads), 18M05. arXiv math.CT, math.QA. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** Write F for the free-algebra functor and U for the forgetful functor of a monad T. T is Frobenius when F is also right adjoint to U, so that F ⊣ U ⊣ F is an ambidextrous adjunction.
 
@@ -4169,7 +4169,7 @@
 
 **Remember:** Choosing reindexing pullbacks that strictly keep identities and composition models dependent type substitution coherently.
 
-*Rules out counterexamples.* Rank \#12372. MSC 18C50 (Categorical semantics of formal languages), 03B38, 18D30. arXiv math.LO, math.CT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Rules out counterexamples.* Rank \#12595. MSC 18C50 (Categorical semantics of formal languages), 03B38, 18D30. arXiv math.LO, math.CT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A comprehension category interprets types as a fibration over contexts, with substitution as reindexing and a comprehension functor taking Cartesian arrows to pullback squares. It is split when the chosen reindexings preserve identities and composition exactly, as substitution does in syntax.
 
@@ -4189,7 +4189,7 @@
 
 **Remember:** Setting T<sup>G</sup> = Ran<sub>G</sub> G gives the monad laws by universal property and recovers ultrafilters from FinSet.
 
-*True by definition.* Rank \#12705. MSC 18C15 (Monads (= standard construction, triple or triad), algebras for monads, homology and derived functors for monads), 18A40. arXiv math.CT. Level 4: research. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#12481. MSC 18C15 (Monads (= standard construction, triple or triad), algebras for monads, homology and derived functors for monads), 18A40. arXiv math.CT. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** The codensity monad of G : D → C is the right Kan extension T of G along itself, when it exists, with counit ε : TG → G. Its universal property says that transformations H → T are the same as transformations HG → G, matched by whiskering with G and composing with ε.
 
@@ -4207,7 +4207,7 @@
 
 **Remember:** Requiring unique difference quotients f(x+h) − f(x) = h·q yields sum, product, and chain rules purely algebraically.
 
-*True by definition.* Rank \#12718. MSC 18C10 (Theories (e.g., algebraic theories), structure, and semantics), 18F40. arXiv math.CT, math.DG. Level 4: research. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#12885. MSC 18C10 (Theories (e.g., algebraic theories), structure, and semantics), 18F40. arXiv math.CT, math.DG. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A Fermat theory is a Lawvere theory extending commutative rings in which every increment divides by its step: each operation f(x,z) has a unique operation q with f(x+h,z) − f(x,z) = h·q(x,h,z). The x-derivative of f is q(x,0,z).
 
@@ -4225,7 +4225,7 @@
 
 **Remember:** Allowing cartesian lifts to project to f only up to isomorphism makes fibrations invariant under categorical equivalence.
 
-*Makes the theorem clean to state or prove.* Rank \#11481. MSC 18D30 (Fibered categories), 18N10. arXiv math.CT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#12495. MSC 18D30 (Fibered categories), 18N10. arXiv math.CT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Street fibration is a functor p : E → B in which each arrow f into p(e) lifts up to isomorphism. That is, some Cartesian arrow u into e has p(u) = fh for an isomorphism h. Cartesian means that every arrow v into e with p(v) = p(u)g factors uniquely as v = uw with p(w) = g.
 
@@ -4244,7 +4244,7 @@
 
 **Remember:** Unique lax 2-cells on algebra maps force TA → A ⊣ η<sub>A</sub>, making pseudo-algebra structure unique up to isomorphism.
 
-*True by definition. Confidence: medium.* Rank \#11835. MSC 18D65 (Proarrow equipments, Yoneda structures, KZ doctrines (lax idempotent monads)), 18N15. arXiv math.CT. Level 4: research. Mechanism: Define by Universal Property.
+*True by definition. Confidence: medium.* Rank \#12555. MSC 18D65 (Proarrow equipments, Yoneda structures, KZ doctrines (lax idempotent monads)), 18N15. arXiv math.CT. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** A 2-monad T is lax-idempotent (Kock–Zöberlein) if every morphism f : A → B between T-algebras carries exactly one 2-cell making it a lax T-morphism. That 2-cell, not necessarily invertible, compares the two ways round the algebra square. Free cocompletion under a class of colimits is the model case, where the 2-cell is the comparison colim(F∘D) → F(colim D) (our own).
 
@@ -4263,7 +4263,7 @@
 
 **Remember:** Organizing objects and arrows over a base C without fibration lifts makes displayed categories match all of Cat/C.
 
-*Makes the theorem clean to state or prove.* Rank \#12184. MSC 18D30 (Fibered categories), 18D60, 18N10. arXiv math.CT. Level 4: research. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#12800. MSC 18D30 (Fibered categories), 18D60, 18N10. arXiv math.CT. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A displayed category over C gives a collection of objects over each object of C. For each arrow f of C and objects over its two ends, it gives a set of arrows over f. Identities and composition lie over those of C and satisfy the category laws, and no lifting condition is asked.
 
@@ -4281,7 +4281,7 @@
 
 **Remember:** Demanding each a\*a = b\*b in a Banach-enriched \*-category yields a faithful GNS representation into Hilbert spaces.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#12568. MSC 18D20 (Enriched categories (over closed or monoidal categories)), 46L05, 18M40. arXiv math.OA, math.CT. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples. Confidence: medium.* Rank \#12362. MSC 18D20 (Enriched categories (over closed or monoidal categories)), 46L05, 18M40. arXiv math.OA, math.CT. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A C\*-category is a complex Banach-enriched category with a conjugate-linear involution a ↦ a\* that fixes objects, reverses composition and satisfies ‖a\*a‖ = ‖a‖². It must also be positive: for every arrow a from x to y, a\*a = b\*b for some endomorphism b of x.
 
@@ -4299,7 +4299,7 @@
 
 **Remember:** Replacing composite proarrows by multi-input cells lets V-profunctors form a virtual equipment for any monoidal V.
 
-*Makes the theorem clean to state or prove.* Rank \#12728. MSC 18D65 (Proarrow equipments, Yoneda structures, KZ doctrines (lax idempotent monads)), 18D20, 18N10. arXiv math.CT. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#12940. MSC 18D65 (Proarrow equipments, Yoneda structures, KZ doctrines (lax idempotent monads)), 18D20, 18N10. arXiv math.CT. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A virtual equipment is a virtual double category, whose cells take a string of proarrows as input with no composite proarrow needed. It must also have units and restrictions, so that every proarrow can be pulled back along vertical arrows at both ends.
 
@@ -4317,7 +4317,7 @@
 
 **Remember:** Pairing tight functors with profunctors via companions turns pointwise Kan extensions into weighted limits.
 
-*Makes the theorem clean to state or prove.* Rank \#12829. MSC 18D65 (Proarrow equipments, Yoneda structures, KZ doctrines (lax idempotent monads)), 18A40, 18D20. arXiv math.CT. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#12965. MSC 18D65 (Proarrow equipments, Yoneda structures, KZ doctrines (lax idempotent monads)), 18A40, 18D20. arXiv math.CT. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A proarrow equipment has arrows, such as functors, and proarrows, such as profunctors. Each arrow k : D → A gives a proarrow A(1,k), which for enriched categories is the weight (a,d) ↦ A(a,kd). A pointwise right Kan extension along k is a limit weighted by A(1,k).
 
@@ -4336,7 +4336,7 @@
 
 **Remember:** Indecomposable injectives in QCoh(X) recover the topological space and structure sheaf of a noetherian scheme X.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#5907. MSC 18E10 (Abelian categories, Grothendieck categories), 14A15, 14A22. arXiv math.CT, math.AG. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10986. MSC 18E10 (Abelian categories, Grothendieck categories), 14A15, 14A22. arXiv math.CT, math.AG. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Gabriel spectrum of an abelian category is the set of isomorphism classes of its indecomposable injective objects. It is defined from the category alone.
 
@@ -4356,7 +4356,7 @@
 
 **Remember:** Every small regular category embeds fully and regularly into presheaves, transferring Set-valid regular sequents.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#8462. MSC 18E20 (Categorical embedding theorems), 18E08. arXiv math.CT, math.LO. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10992. MSC 18E20 (Categorical embedding theorems), 18E08. arXiv math.CT, math.LO. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A regular category has finite limits, and every arrow factors as a regular epimorphism followed by a monomorphism. A regular epimorphism is a coequalizer of some pair of arrows, and pullbacks must preserve regular epimorphisms. A regular functor preserves finite limits and regular epimorphisms, so it preserves these image factorizations.
 
@@ -4374,7 +4374,7 @@
 
 **Remember:** Basic opens from pp-formula pairs on indecomposable pure-injectives make closed sets match definable module subcategories.
 
-*Makes the theorem clean to state or prove.* Rank \#8493. MSC 18E45 (Definable subcategories and connections with model theory), 03C60, 16D90. arXiv math.RA, math.LO, math.CT. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#12728. MSC 18E45 (Definable subcategories and connections with model theory), 03C60, 16D90. arXiv math.RA, math.LO, math.CT. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The right Ziegler spectrum Zg<sub>R</sub> of a ring R is the topological space of isomorphism classes of indecomposable pure-injective right R-modules, with basic compact open sets (φ/ψ) consisting of modules N where the pp-definable subgroup φ(N) strictly contains φ(N) ∩ ψ(N).
 
@@ -4393,7 +4393,7 @@
 
 **Remember:** Every Grothendieck category with generator U embeds as a localizing Serre quotient of right End(U)-modules.
 
-*Makes the theorem clean to state or prove.* Rank \#9358. MSC 18E20 (Categorical embedding theorems), 18E10, 18E35. arXiv math.CT, math.RA. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#13185. MSC 18E20 (Categorical embedding theorems), 18E10, 18E35. arXiv math.CT, math.RA. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A Grothendieck category is an abelian category with all coproducts, exact filtered colimits and a generator U, an object such that Hom(U, −) is faithful. A Serre subcategory is closed under subobjects, quotients and extensions. A localizing subcategory ℬ of Mod(R) is a Serre subcategory whose quotient functor Mod(R) → Mod(R)/ℬ has a right adjoint.
 
@@ -4414,7 +4414,7 @@
 
 **Remember:** Redefining topological groups as sheaves on profinite sets repairs TopAb into an abelian category.
 
-*Rules out counterexamples.* Rank \#5001. MSC 18F10 (Grothendieck topologies and Grothendieck topoi), 18E10, 18F20. arXiv math.AG, math.CT. Level 4: research. Mechanism: Test Against Probes.
+*Rules out counterexamples.* Rank \#6599. MSC 18F10 (Grothendieck topologies and Grothendieck topoi), 18E10, 18F20. arXiv math.AG, math.CT. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** A condensed abelian group is a sheaf of abelian groups on profinite sets, where a cover is a finite family of maps that is jointly surjective. Profinite sets are the compact, Hausdorff, totally disconnected spaces.
 
@@ -4433,7 +4433,7 @@
 
 **Remember:** Sending split exact sequences to cofiber sequences yields a universal motive U(Sp<sup>ω</sup>) that corepresents connective K-theory.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#7716. MSC 18F25 (Algebraic K-theory and L-theory (category-theoretic aspects)), 18N60. arXiv math.KT, math.CT. Level 4: research. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11649. MSC 18F25 (Algebraic K-theory and L-theory (category-theoretic aspects)), 18N60. arXiv math.KT, math.CT. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** An additive invariant of small stable ∞-categories is a functor that inverts Morita equivalences, preserves filtered colimits, and sends split exact sequences to cofiber sequences. The universal one, U, sends each category to its motive, and every additive invariant factors uniquely through U by a colimit-preserving functor.
 
@@ -4451,7 +4451,7 @@
 
 **Remember:** Small presheaves are small colimits of representables, so Yoneda keeps Hom small and supplies the free cocompletion.
 
-*Makes the theorem clean to state or prove.* Rank \#10101. MSC 18F20 (Presheaves and sheaves, stacks, descent conditions (category-theoretic aspects)), 18A35, 18C35. arXiv math.CT. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#11767. MSC 18F20 (Presheaves and sheaves, stacks, descent conditions (category-theoretic aspects)), 18A35, 18C35. arXiv math.CT. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A small presheaf on a locally small category C is a functor Cᵒᵖ → Set isomorphic to a small colimit of representables.
 
@@ -4469,7 +4469,7 @@
 
 **Remember:** In a (2,1)-topos, a principal G-bundle satisfies P//G ≃ X, so pulling back along the cover P → X trivializes it at once.
 
-*True by definition. Confidence: medium.* Rank \#10728. MSC 18F15 (Abstract manifolds and fiber bundles (category-theoretic aspects)), 18N60, 18F20. arXiv math.CT, math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*True by definition. Confidence: medium.* Rank \#12729. MSC 18F15 (Abstract manifolds and fiber bundles (category-theoretic aspects)), 18N60, 18F20. arXiv math.CT, math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A (2,1)-topos is a category of stacks of groupoids on a site. For a group object G in it, a principal G-bundle over X is an object P with a G-action and a map P → X. The map must identify the homotopy quotient P//G with X.
 
@@ -4488,7 +4488,7 @@
 
 **Remember:** A C∞-ring interprets every smooth map ℝⁿ → ℝ, so its coproduct C∞(X) ⊗∞ C∞(Y) already captures all of C∞(X × Y).
 
-*Makes the theorem clean to state or prove.* Rank \#11101. MSC 18F40 (Synthetic differential geometry, tangent categories, differential categories), 46J05, 18C10. arXiv math.DG, math.CT. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#11253. MSC 18F40 (Synthetic differential geometry, tangent categories, differential categories), 46J05, 18C10. arXiv math.DG, math.CT. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A C∞-ring is a set A with an operation Aⁿ → A for every smooth function ℝⁿ → ℝ, such that composing smooth functions corresponds to composing operations. Equivalently, it is a product-preserving functor from Cartesian spaces ℝⁿ with smooth maps to sets.
 
@@ -4506,7 +4506,7 @@
 
 **Remember:** A Δ-generated space takes the final topology from maps Δⁿ → X, yielding a cartesian closed, locally presentable category.
 
-*Makes the theorem clean to state or prove.* Rank \#11130. MSC 18F60 (Categories of topological spaces and continuous mappings), 18C35. arXiv math.GN, math.CT. Level 4: research. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#11877. MSC 18F60 (Categories of topological spaces and continuous mappings), 18C35. arXiv math.GN, math.CT. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** A space X is Δ-generated if its topology is the final topology for all continuous maps from the topological simplices Δⁿ into X. In other words, a set is open when its preimage under every continuous map Δⁿ → X is open.
 
@@ -4525,7 +4525,7 @@
 
 **Remember:** A cohesive site has connected covers, global points, and sifted opposite, giving Π₀ ⊣ Disc ⊣ Γ ⊣ CoDisc automatically.
 
-*True by definition. Confidence: medium.* Rank \#11503. MSC 18F10 (Grothendieck topologies and Grothendieck topoi), 18B25. arXiv math.CT, math.LO. Level 4: research. Mechanism: Define by Universal Property.
+*True by definition. Confidence: medium.* Rank \#11936. MSC 18F10 (Grothendieck topologies and Grothendieck topoi), 18B25. arXiv math.CT, math.LO. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** A cohesive site is a small site with a terminal object, whose covering sieves are all connected and whose objects all have a global point. Its opposite category must also be sifted: colimits of that shape commute with finite products in sets.
 
@@ -4543,7 +4543,7 @@
 
 **Remember:** Requiring initial lifts for possibly large sinks makes a topological functor automatically faithful and dually final-lifting.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#11856. MSC 18F60 (Categories of topological spaces and continuous mappings), 18A22. arXiv math.CT, math.GN. Level 4: research. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples. Confidence: medium.* Rank \#12392. MSC 18F60 (Categories of topological spaces and continuous mappings), 18A22. arXiv math.CT, math.GN. Level 4: research. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A functor U is topological if every family of maps fᵢ: X → U(Sᵢ), even a large one, has an initial lift. A lift of the family is an object T with U(T) = X and maps gᵢ: T → Sᵢ with U(gᵢ) = fᵢ. It is initial if, given h: U(B) → X and lifts kᵢ of all fᵢh, exactly one lift k of h has gᵢk = kᵢ.
 
@@ -4561,7 +4561,7 @@
 
 **Remember:** Deriving Kähler differentials via free simplicial resolutions defines L<sub>B/A</sub>, giving transitivity and detecting smoothness.
 
-*Makes the theorem clean to state or prove.* Rank \#4297. MSC 18G90 (Other (co)homology theories (category-theoretic aspects)), 13D03. arXiv math.AC, math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#8836. MSC 18G90 (Other (co)homology theories (category-theoretic aspects)), 13D03. arXiv math.AC, math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The relative cotangent complex L<sub>B/A</sub> of a commutative ring map A → B is obtained by taking a cofibrant (free) simplicial A-algebra resolution P• → B and forming the normalized chain complex of Ω<sub>P•/A</sub> ⊗<sub>P•</sub> B. Its cohomology with coefficients in a B-module M is André–Quillen cohomology.
 
@@ -4580,7 +4580,7 @@
 
 **Remember:** A generating set of compact objects makes every sum-to-product cohomological functor representable by an object.
 
-*Makes the theorem clean to state or prove.* Rank \#5029. MSC 18G80 (Derived categories, triangulated categories), 55U35. arXiv math.CT, math.AT. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#2651. MSC 18G80 (Derived categories, triangulated categories), 55U35. arXiv math.CT, math.AT. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** An object C of a triangulated category D with direct sums is compact if every map from C into a direct sum factors through a finite subsum. D is compactly generated if a set of compact objects detects zero. That is, X = 0 whenever every map from every shift of an object in the set to X is zero.
 
@@ -4600,7 +4600,7 @@
 
 **Remember:** Encoding all mₙ as one D² = 0 coderivation on the bar coalgebra makes A∞-maps and homotopy transfer clean.
 
-*Makes the theorem clean to state or prove.* Rank \#5058. MSC 18G70 (A<sub>∞</sub>-categories, relations with homological mirror symmetry), 18M70. arXiv math.QA, math.KT. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#10040. MSC 18G70 (A<sub>∞</sub>-categories, relations with homological mirror symmetry), 18M70. arXiv math.QA, math.KT. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An A∞-algebra structure on a graded vector space A consists of degree 2 − n operations mₙ: A⊗ⁿ → A satisfying Stasheff's quadratic identities; equivalently, it is a single degree-1 coderivation D with D² = 0 on the reduced tensor coalgebra T̄ᶜ(sA).
 
@@ -4619,7 +4619,7 @@
 
 **Remember:** Being stable over a Frobenius category equips compact generators with dg Hom complexes, making D(A) ≃ T (Keller).
 
-*Rules out counterexamples.* Rank \#5931. MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 18G80, 55P42. arXiv math.CT, math.KT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Rules out counterexamples.* Rank \#11186. MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 18G80, 55P42. arXiv math.CT, math.KT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A triangulated category is algebraic if it is the stable category of a Frobenius exact category, one with enough projectives and injectives, which coincide. It is compactly generated if it has coproducts and a set of compact objects whose shifts detect every nonzero object. An object G is compact if Hom(G, −) preserves coproducts.
 
@@ -4642,7 +4642,7 @@
 
 **Remember:** A recollement pairs six adjoints across closed F and open U, letting t-structures on F and U glue canonically onto D.
 
-*Makes the theorem clean to state or prove.* Rank \#5971. MSC 18G80 (Derived categories, triangulated categories), 32S60. arXiv math.AG, math.CT. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#6317. MSC 18G80 (Derived categories, triangulated categories), 32S60. arXiv math.AG, math.CT. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A recollement glues a triangulated category D from a closed part F and an open part U. The glued D≤0 holds the objects K whose restriction j\*K to U lies in U≤0 and whose restriction i\*K to F lies in F≤0. The glued D≥0 holds the objects K with j\*K in U≥0 and with i!K, the other restriction to F, in F≥0.
 
@@ -4660,7 +4660,7 @@
 
 **Remember:** Pairing a bounded heart with a central charge and Harder–Narasimhan slicing makes stability a manifold.
 
-*Makes the theorem clean to state or prove.* Rank \#6873. MSC 18G80 (Derived categories, triangulated categories), 14F08. arXiv math.AG, math.CT. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#11225. MSC 18G80 (Derived categories, triangulated categories), 14F08. arXiv math.AG, math.CT. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A stability function on an abelian category A is a homomorphism Z: K₀(A) → ℂ that gives each nonzero object a phase in (0, 1\]. That is, Z(E) = r·exp(iπφ) with r &gt; 0 and phase φ, and E is semistable if no nonzero subobject has larger phase. Z has the Harder–Narasimhan property if every nonzero object has a finite filtration whose factors are semistable of strictly decreasing phase.
 
@@ -4680,7 +4680,7 @@
 
 **Remember:** Vertex-splitting on trivalent edge-ordered graphs defines GC₂, whose degree-zero cohomology is Drinfeld's Lie algebra grt₁.
 
-*Makes the theorem clean to state or prove.* Rank \#6896. MSC 18G85 (Graph complexes and graph homology), 53D55, 18M70. arXiv math.QA, math.AT. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#9887. MSC 18G85 (Graph complexes and graph homology), 53D55, 18M70. arXiv math.QA, math.AT. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Kontsevich's graph complex GC₂ is a complex of vector spaces over ℚ. It is spanned by connected graphs in which every vertex has at least three edges. Each graph carries an ordering of its edges, and an odd permutation of the ordering changes its sign; so a graph with a symmetry that permutes its edges oddly is 0. A graph with v vertices and e edges has degree 2(v − 1) − e. The differential, of degree 1, sends a graph to the signed sum of the graphs made by splitting one vertex into two joined by a new edge. Inserting one graph into a vertex of another gives a Lie bracket.
 
@@ -4698,7 +4698,7 @@
 
 **Remember:** Prime thick tensor ideals form Spc(K), the final space carrying a support classifying all radical ideals.
 
-*True by definition.* Rank \#8525. MSC 18G80 (Derived categories, triangulated categories), 14A30. arXiv math.CT, math.AG. Level 4: research. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#8967. MSC 18G80 (Derived categories, triangulated categories), 14A30. arXiv math.CT, math.AG. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** A support datum on a tensor triangulated category K is a space X with a closed subset σ(a) for each object a of K. It requires σ(0) = ∅, σ(1) = X, σ(a⊕b) = σ(a) ∪ σ(b), σ(a⊗b) = σ(a) ∩ σ(b) and σ(a\[1\]) = σ(a). Each triangle a → b → c → a\[1\] gives σ(b) ⊆ σ(a) ∪ σ(c).
 
@@ -4718,7 +4718,7 @@
 
 **Remember:** Keeping higher Massey products up to coherent homotopy lets twisted complexes generate a triangulated envelope.
 
-*Makes the theorem clean to state or prove.* Rank \#8550. MSC 18G70 (A<sub>∞</sub>-categories, relations with homological mirror symmetry), 18G35. arXiv math.CT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#12046. MSC 18G70 (A<sub>∞</sub>-categories, relations with homological mirror symmetry), 18G35. arXiv math.CT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A twisted complex over an A∞-category A is a finite sum of shifted objects of A with a strictly triangular matrix δ of degree-one morphisms. Here A has compositions mₙ for n ≥ 1 only, and δ must solve the Maurer–Cartan equation ∑ₙ≥₁ mₙ(δ,…,δ) = 0. Twisted complexes form an A∞-category Tw A (our own).
 
@@ -4736,7 +4736,7 @@
 
 **Remember:** Relaxing projective covers to flat covers allows direct limits, making flat covers exist uniquely over every ring.
 
-*Rules out counterexamples.* Rank \#9386. MSC 18G25 (Relative homological algebra, projective classes (category-theoretic aspects)), 16D40. arXiv math.RA, math.CT. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#9301. MSC 18G25 (Relative homological algebra, projective classes (category-theoretic aspects)), 16D40. arXiv math.RA, math.CT. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A flat cover of M is a map F → M, with F flat, through which every map from a flat module to M factors. Also, every endomorphism of F over M must be an automorphism. A projective cover of M is a surjection from a projective module P with superfluous kernel K: N + K = P forces N = P.
 
@@ -4754,7 +4754,7 @@
 
 **Remember:** A butterfly replaces a weak 2-functor of crossed modules with a single group extension P bridging both complexes cleanly.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11526. MSC 18G45 (2-groups, crossed modules, crossed complexes), 18N10, 20E22. arXiv math.CT, math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12025. MSC 18G45 (2-groups, crossed modules, crossed complexes), 18N10, 20E22. arXiv math.CT, math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A crossed module X is a group map X₁ → X₀ with a compatible action of X₀ on X₁ (our own). A butterfly from X to Y is a group P through which both factor: X₁ → P → X₀ and Y₁ → P → Y₀. Also Y₁ → P → X₀ is short exact, X₁ → P → Y₀ is trivial, and conjugation in P induces both actions.
 
@@ -4773,7 +4773,7 @@
 
 **Remember:** Characterizing cofibrant/fibrant objects by Ext¹-orthogonality matches model structures with cotorsion pairs.
 
-*Makes the theorem clean to state or prove.* Rank \#11874. MSC 18G25 (Relative homological algebra, projective classes (category-theoretic aspects)), 18N40. arXiv math.CT, math.RA. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#12674. MSC 18G25 (Relative homological algebra, projective classes (category-theoretic aspects)), 18N40. arXiv math.CT, math.RA. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** A model structure on a complete and cocomplete abelian category is abelian when two conditions hold. Cofibrations are exactly the monomorphisms with cofibrant cokernel, and fibrations are exactly the epimorphisms with fibrant kernel. So classes of objects fix the classes of maps: the cofibrant objects 𝒞, the fibrant objects ℱ and the trivial objects 𝒲.
 
@@ -4791,7 +4791,7 @@
 
 **Remember:** Quadratic operads have orthogonal Koszul duals P<sup>!</sup>, pairing Com ↔︎ Lie and building minimal resolutions Ω(P<sup>¡</sup>).
 
-*Makes the theorem clean to state or prove.* Rank \#2879. MSC 18M70 (Algebraic operads, cooperads, and Koszul duality), 18G35. arXiv math.QA, math.AT. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#6456. MSC 18M70 (Algebraic operads, cooperads, and Koszul duality), 18G35. arXiv math.QA, math.AT. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** A quadratic operad P = F(E)/(R) is generated by binary operations E modulo quadratic relations R ⊂ F(E)(3). Its Koszul dual operad P<sup>!</sup> has dual generators E\* and orthogonal relations R⊥, and P is Koszul when the cobar construction Ω(P<sup>¡</sup>) resolves P.
 
@@ -4810,7 +4810,7 @@
 
 **Remember:** Framed tangles form the free ribbon category on one point, so any object in a ribbon category generates a knot invariant.
 
-*True by definition.* Rank \#4323. MSC 18M15 (Braided monoidal categories and ribbon categories), 57K16. arXiv math.QA, math.GT. Level 4: research. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#5798. MSC 18M15 (Braided monoidal categories and ribbon categories), 57K16. arXiv math.QA, math.GT. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** The category of framed oriented tangles has finite sequences of oriented points as objects and isotopy classes of framed tangles between them as morphisms. Composition stacks tangles, and the tensor product places them side by side. A ribbon category is a braided monoidal category with duals and a compatible twist (our own).
 
@@ -4828,7 +4828,7 @@
 
 **Remember:** Bounding lengths of X⊗ⁿ exponentially inside a symmetric tensor category suffices for Deligne's supergroup reconstruction.
 
-*Makes the theorem clean to state or prove.* Rank \#4349. MSC 18M25 (Tannakian categories), 18M05. arXiv math.QA, math.CT. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#6558. MSC 18M25 (Tannakian categories), 18M05. arXiv math.QA, math.CT. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A tensor category has moderate growth if the lengths of the tensor powers of each object grow at most exponentially. That is, for every object X some real N ≥ 1 has length(X⊗ⁿ) ≤ Nⁿ for all n ≥ 1. Here a tensor category is a rigid symmetric k-linear abelian tensor category with finite-length objects, finite-dimensional morphism spaces and End(𝟙) = k.
 
@@ -4847,7 +4847,7 @@
 
 **Remember:** Trivial Müger center on a ribbon fusion category makes the S-matrix invertible so SL₂(ℤ) acts on the torus.
 
-*Makes the theorem clean to state or prove.* Rank \#5084. MSC 18M20 (Fusion categories, modular tensor categories, modular functors), 57K16, 81V27. arXiv math.QA, math.CT. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#11084. MSC 18M20 (Fusion categories, modular tensor categories, modular functors), 57K16, 81V27. arXiv math.QA, math.CT. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A modular tensor category is a ribbon fusion category over ℂ whose braiding is non-degenerate: the only objects braiding trivially with every object are direct sums of the monoidal unit.
 
@@ -4867,7 +4867,7 @@
 
 **Remember:** Replacing Com(n) by contractible free Sₙ-spaces gives E∞-operads recognizing infinite loop spaces and spectra.
 
-*Makes the theorem clean to state or prove.* Rank \#6003. MSC 18M75 (Topological and simplicial operads), 55P48. arXiv math.AT, math.CT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#12099. MSC 18M75 (Topological and simplicial operads), 55P48. arXiv math.AT, math.CT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** An E∞-operad is a symmetric topological (or simplicial) operad whose space of n-ary operations is contractible and carries a free action of the symmetric group Sₙ for every n ≥ 0, such as the colimit C<sub>∞</sub> of little n-cubes.
 
@@ -4886,7 +4886,7 @@
 
 **Remember:** Equipping every object with a special commutative Frobenius algebra fuses connected webs into spiders, yielding hypergraphs.
 
-*Makes the theorem clean to state or prove.* Rank \#7752. MSC 18M35 (Categories of networks and processes, compositionality), 18M30, 18M05. arXiv math.CT. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#10917. MSC 18M35 (Categories of networks and processes, compositionality), 18M30, 18M05. arXiv math.CT. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A special commutative Frobenius algebra on an object X is a commutative monoid structure and a cocommutative comonoid structure on X (our own). The two satisfy the Frobenius law, and comultiplication followed by multiplication is the identity (our own). A hypergraph category is a symmetric monoidal category with such an algebra on every object, compatible with tensor products and the unit.
 
@@ -4904,7 +4904,7 @@
 
 **Remember:** Declaring Drinfeld centers trivial makes reversed braiding the inverse of C, forming the Witt group of modular categories.
 
-*True by definition.* Rank \#7779. MSC 18M20 (Fusion categories, modular tensor categories, modular functors), 18M15, 11E81. arXiv math.QA, math.CT. Level 4: research. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#10657. MSC 18M20 (Fusion categories, modular tensor categories, modular functors), 18M15, 11E81. arXiv math.QA, math.CT. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Work over an algebraically closed field of characteristic 0. A fusion category is a semisimple tensor category with finitely many simple objects, duals and a simple unit. A braiding is a natural isomorphism X ⊗ Y → Y ⊗ X satisfying the hexagon axioms. It is non-degenerate if the unit is the only simple object whose double braiding with every Y is the identity. The Drinfeld centre Z(A) of a fusion category A has as objects the objects X of A with a compatible natural isomorphism X ⊗ Y → Y ⊗ X; it is non-degenerate braided. C and D are Witt equivalent if C ⊠ Z(A) ≃ D ⊠ Z(B) as braided categories for some fusion categories A, B; here ⊠ is the Deligne product.
 
@@ -4923,7 +4923,7 @@
 
 **Remember:** Equipping objects with natural half-braidings forms the Drinfeld center Z(C), whose braiding arises by interchange.
 
-*True by definition. Confidence: medium.* Rank \#8578. MSC 18M15 (Braided monoidal categories and ribbon categories), 18N10. arXiv math.CT, math.QA. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition. Confidence: medium.* Rank \#11760. MSC 18M15 (Braided monoidal categories and ribbon categories), 18N10. arXiv math.CT, math.QA. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Regard a monoidal category C as a bicategory BC with one object, whose composition is the tensor product. The Drinfeld center of C, in this form, has the pseudonatural transformations of the identity of BC as objects and modifications as morphisms. Such a transformation is an object X of C with coherent isomorphisms X⊗A ≅ A⊗X for all A, and transformations compose by tensor product (our own).
 
@@ -4941,7 +4941,7 @@
 
 **Remember:** Requiring left and right traces to agree in a pivotal category makes closed diagrams invariant under isotopy on S².
 
-*True by definition. Confidence: medium.* Rank \#8601. MSC 18M15 (Braided monoidal categories and ribbon categories). arXiv math.QA, math.CT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition. Confidence: medium.* Rank \#10994. MSC 18M15 (Braided monoidal categories and ribbon categories). arXiv math.QA, math.CT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A pivotal category is a monoidal category with duals and a monoidal isomorphism from each object to its double dual (our own). There an endomorphism has a left trace and a right trace, which close its strand by a loop on the left or on the right (our own). A spherical category is a pivotal category in which the two traces agree for every endomorphism.
 
@@ -4959,7 +4959,7 @@
 
 **Remember:** Gluing stable genus-0 curves gives the hypercommutative operad, whose cyclic algebras match solutions of the WDVV equations.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#8630. MSC 18M70 (Algebraic operads, cooperads, and Koszul duality), 14H10, 53D45. arXiv math.AG, math.QA. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10886. MSC 18M70 (Algebraic operads, cooperads, and Koszul duality), 14H10, 53D45. arXiv math.AG, math.QA. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A stable curve of genus 0 with n + 1 marked points is a tree of projective lines with n + 1 distinct marked points, where each line has at least three points that are marked or meet another line. These curves form the moduli space M̄<sub>0,n+1</sub>, a compact complex manifold of dimension n − 2. Their rational homology, with the maps that glue the last marked point of one curve to a marked point of another, is the hypercommutative operad. In an algebra over it, the fundamental class of M̄<sub>0,n+1</sub> gives a symmetric operation (x₁, …, xₙ) of degree 2(n − 2).
 
@@ -4978,7 +4978,7 @@
 
 **Remember:** Quasi-isomorphing little n-disks chains to their homology quantizes every Poisson n-algebra to an E<sub>n</sub>-algebra.
 
-*True by definition.* Rank \#9415. MSC 18M70 (Algebraic operads, cooperads, and Koszul duality), 55P48, 53D55. arXiv math.QA, math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#10488. MSC 18M70 (Algebraic operads, cooperads, and Koszul duality), 55P48, 53D55. arXiv math.QA, math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For n ≥ 2, the homology of the little n-disks operad Eₙ is the operad of Poisson n-algebras. These are commutative algebras with a Lie bracket of degree 1 − n acting by derivations. Eₙ is formal over a field of characteristic zero if its chain operad is quasi-isomorphic, as an operad, to its homology.
 
@@ -4997,7 +4997,7 @@
 
 **Remember:** Defining negligible maps as the trace-pairing kernel makes modding them out produce a nondegenerate semisimplification.
 
-*True by definition.* Rank \#10131. MSC 18M10 (Traced monoidal categories, compact closed categories, star-autonomous categories), 18M20. arXiv math.QA, math.CT. Level 4: research. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#12501. MSC 18M10 (Traced monoidal categories, compact closed categories, star-autonomous categories), 18M20. arXiv math.QA, math.CT. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A k-linear spherical category is a tensor category with duals in which the left and right traces of every endomorphism agree. A map f: X → Y in it is negligible if tr(g ∘ f) = 0 for every g: Y → X. The negligible quotient divides each morphism space by its subspace of negligible maps.
 
@@ -5015,7 +5015,7 @@
 
 **Remember:** An orthonormal qubit basis defines a special commutative Frobenius algebra whose normal form is spider fusion.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10163. MSC 18M40 (Dagger categories, categorical quantum mechanics), 18M30, 81P45. arXiv quant-ph, math.CT. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11507. MSC 18M40 (Dagger categories, categorical quantum mechanics), 18M30, 81P45. arXiv quant-ph, math.CT. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In the ZX-calculus, an orthonormal basis B of the qubit space gives a special commutative Frobenius algebra. Its comultiplication copies each basis vector, b ↦ b⊗b, and its counit deletes it, b ↦ 1. Its multiplication and unit are the adjoints of these two linear maps.
 
@@ -5033,7 +5033,7 @@
 
 **Remember:** Replacing linear chains Δ by rooted trees Ω yields dendroidal sets, whose inner horn fillers model homotopy-coherent operads.
 
-*Makes the theorem clean to state or prove.* Rank \#10192. MSC 18M75 (Topological and simplicial operads), 18N70. arXiv math.AT, math.CT. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#13441. MSC 18M75 (Topological and simplicial operads), 18N70. arXiv math.AT, math.CT. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Moerdijk–Weiss tree category Ω has finite rooted trees as objects and morphisms generated by operadic face and degeneracy maps of free symmetric operads. A dendroidal set is a presheaf Ωᵒᵖ → Set.
 
@@ -5052,7 +5052,7 @@
 
 **Remember:** Indexing k-cells by globular sets lets a contractible globular operad define weak ω-categories with all coherences.
 
-*Makes the theorem clean to state or prove.* Rank \#10228. MSC 18M90 (Globular operads), 18N20. arXiv math.CT. Level 4: research. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#13468. MSC 18M90 (Globular operads), 18N20. arXiv math.CT. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A globular set is a sequence of sets X₀, X₁, X₂, … with source and target maps sₙ, tₙ: Xₙ → Xₙ₋₁ obeying the globular identities s·s = s·t and t·s = t·t. A globular operad is a collection of operations indexed by globular pasting diagrams, acting on globular sets.
 
@@ -5071,7 +5071,7 @@
 
 **Remember:** Working in the double category Span(V, T) supplies vertical object maps, so monoid maps match T-multicategory functors.
 
-*Makes the theorem clean to state or prove.* Rank \#11154. MSC 18M65 (Non-symmetric operads, multicategories, generalized multicategories), 18C15, 18N10. arXiv math.CT. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#12754. MSC 18M65 (Non-symmetric operads, multicategories, generalized multicategories), 18C15, 18N10. arXiv math.CT. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let T be a cartesian monad on a category V with pullbacks. A T-multicategory is a monoid for composition of spans X ← R → TX, where R holds operations with sources in TX and targets in X. The double category Span(V,T) has these spans as horizontal arrows and the maps of V as vertical arrows.
 
@@ -5089,7 +5089,7 @@
 
 **Remember:** Using bi-initiality up to unique invertible 2-cell makes the groupoid of finite sets the initial symmetric rig category.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11900. MSC 18M50 (Bimonoidal, skew-monoidal, duoidal categories), 18N10. arXiv math.CT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13525. MSC 18M50 (Bimonoidal, skew-monoidal, duoidal categories), 18N10. arXiv math.CT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** An object I of a 2-category is bi-initial if each hom-category Hom(I,A) is equivalent to the terminal category. That is, every object A receives a 1-morphism from I, and exactly one 2-cell joins any two such 1-morphisms. This 2-cell is invertible.
 
@@ -5107,7 +5107,7 @@
 
 **Remember:** Requiring pullback and pushout squares to coincide makes fiber/cofiber sequences functorial and triangulates hC.
 
-*Makes the theorem clean to state or prove.* Rank \#884. MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 18G80. arXiv math.CT, math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#5170. MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 18G80. arXiv math.CT, math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A stable ∞-category has a zero object and all finite limits and colimits, and its pullback squares are exactly its pushout squares. The cone of a map X → Y is its pushout along the map X → 0 (our own).
 
@@ -5126,7 +5126,7 @@
 
 **Remember:** Axiomatizing universal colimits and effective groupoid objects guarantees descent (van Kampen) for every colimit.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#1407. MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 18A30. arXiv math.CT, math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#2509. MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 18A30. arXiv math.CT, math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A colimit is van Kampen if an object over the colimit is the same as a compatible family of objects over its pieces. Precisely, the slice functor x ↦ C/x takes it to a limit of categories.
 
@@ -5145,7 +5145,7 @@
 
 **Remember:** Simplicial localization L(C, W) inverts W up to homotopy, recovering Ho(C) on π₀ while keeping full mapping spaces.
 
-*Makes the theorem clean to state or prove.* Rank \#3585. MSC 18N55 (Localizations (e.g., simplicial localization, Bousfield localization)), 18N40. arXiv math.AT, math.CT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#11170. MSC 18N55 (Localizations (e.g., simplicial localization, Bousfield localization)), 18N40. arXiv math.AT, math.CT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Given a category C and a class W of weak equivalences, the Dwyer–Kan simplicial localization L(C, W) (or hammock localization Lᴴ(C, W)) is a simplicially enriched category obtained by freely resolving C and inverting W at every simplicial level.
 
@@ -5164,7 +5164,7 @@
 
 **Remember:** Keeping only interchange weak in a Gray-category preserves braidings while strictifying every other tricategory coherence.
 
-*Makes the theorem clean to state or prove.* Rank \#4376. MSC 18N20 (Tricategories, weak n-categories, coherence, semi-strictification). arXiv math.CT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#7168. MSC 18N20 (Tricategories, weak n-categories, coherence, semi-strictification). arXiv math.CT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A Gray-category is a 3-category that is strict except for the interchange law. Two 2-cells side by side slide past each other only up to a coherent isomorphism. Formally, it is a category enriched in strict 2-categories with the Gray tensor product.
 
@@ -5182,7 +5182,7 @@
 
 **Remember:** Refining a ring spectrum to an E∞-algebra gives a symmetric monoidal ∞-category of modules and power operations.
 
-*Makes the theorem clean to state or prove.* Rank \#4408. MSC 18N70 (∞-operads and higher algebra), 55P43. arXiv math.AT, math.CT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#10687. MSC 18N70 (∞-operads and higher algebra), 55P43. arXiv math.AT, math.CT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** An E∞-ring spectrum (highly structured commutative ring spectrum) is a spectrum equipped with an action of an E∞-operad—equivalently, a commutative algebra object in the symmetric monoidal ∞-category of spectra.
 
@@ -5201,7 +5201,7 @@
 
 **Remember:** Requiring duals plus adjoints for all evaluation maps up to dimension n classifies framed nD TQFTs by one object.
 
-*Makes the theorem clean to state or prove.* Rank \#5113. MSC 18N65 ((∞, n)-categories and (∞,∞)-categories), 57R56, 18M10. arXiv math.CT, math.AT. Level 4: research. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove.* Rank \#4913. MSC 18N65 ((∞, n)-categories and (∞,∞)-categories), 57R56, 18M10. arXiv math.CT, math.AT. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** In a symmetric monoidal (∞,n)-category, an object is fully dualizable if it has a dual and all the structure maps that arise have adjoints. That is, the evaluation and coevaluation maps have left and right adjoints, their units and counits have adjoints, and so on below dimension n.
 
@@ -5220,7 +5220,7 @@
 
 **Remember:** Encoding tensor products as a coCartesian fibration over Fin\_\* turns lax monoidal functors into fibration maps.
 
-*Makes the theorem clean to state or prove.* Rank \#5141. MSC 18N70 (∞-operads and higher algebra), 18M05, 18N60. arXiv math.CT, math.AT. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#9182. MSC 18N70 (∞-operads and higher algebra), 18M05, 18N60. arXiv math.CT, math.AT. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A symmetric monoidal ∞-category is a coCartesian fibration C<sup>⊗</sup> → Fin\_\* over finite pointed sets such that for each finite set I, the inert maps I\_+ → {i}\_+ induce an equivalence C<sup>⊗</sup><sub>I</sub> ≃ ∏<sub>i∈I</sub> C.
 
@@ -5238,7 +5238,7 @@
 
 **Remember:** A universal κ-compact map Û → U makes Map(X, U) equivalent to the ∞-groupoid of small families over X.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#6040. MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 03B38. arXiv math.CT, math.LO. Level 4: research. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#8424. MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 03B38. arXiv math.CT, math.LO. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** For a pullback-stable class S, an S-classifier is one map p: Û → U in S such that pulling back p turns maps X → U into S-maps over X. Precisely, for every X it identifies Map(X,U) with the maximal ∞-groupoid of S-maps over X.
 
@@ -5256,7 +5256,7 @@
 
 **Remember:** Using little k-cubes actions for k-tuply monoidal n-categories makes Baez–Dolan stabilization for k ≥ n + 2 a theorem.
 
-*Makes the theorem clean to state or prove.* Rank \#6072. MSC 18N65 ((∞, n)-categories and (∞,∞)-categories), 18N70. arXiv math.CT, math.AT. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#9168. MSC 18N65 ((∞, n)-categories and (∞,∞)-categories), 18N70. arXiv math.CT, math.AT. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A k-tuply monoidal n-category is an n-category with an action of the little k-cubes operad. Each way to place r disjoint, axis-aligned little cubes in the unit k-cube gives an r-fold product, and nesting configurations composes these products.
 
@@ -5276,7 +5276,7 @@
 
 **Remember:** Filling squares in A ⊗ B with invertible 2-cells turns pseudonatural transformations Ps(B, C) into the exact internal hom.
 
-*True by definition. Confidence: medium.* Rank \#6930. MSC 18N10 (2-categories, bicategories, double categories), 18D15, 18N20. arXiv math.CT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*True by definition. Confidence: medium.* Rank \#12387. MSC 18N10 (2-categories, bicategories, double categories), 18D15, 18N20. arXiv math.CT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A strict 2-category has objects, arrows, and 2-cells between parallel arrows. A pseudonatural transformation between 2-functors F, G: B → C gives an arrow F(b) → G(b) for each object b and an invertible 2-cell in the naturality square of each arrow of B, with coherence conditions. Ps(B, C) is the 2-category of 2-functors, pseudonatural transformations and the maps between these. The Gray tensor product A ⊗ B has arrows (f, b) and (a, g) for arrows f: a → a′ of A and g: b → b′ of B, and an invertible 2-cell between (f, b′)∘(a, g) and (a′, g)∘(f, b) for each such pair.
 
@@ -5297,7 +5297,7 @@
 
 **Remember:** Matching the object space to homotopy equivalences equates complete Segal spaces with quasi-categories.
 
-*Rules out counterexamples.* Rank \#6959. MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 18N50. arXiv math.CT, math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Rules out counterexamples.* Rank \#10154. MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 18N50. arXiv math.CT, math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A Segal space is a Reedy-fibrant simplicial space X whose Segal maps identify each Xₙ, up to weak equivalence, with strings of n composable arrows. It is complete if the degeneracy from the space of objects X₀ to the space of equivalences in X₁ is a weak equivalence.
 
@@ -5315,7 +5315,7 @@
 
 **Remember:** Straightening equates Cartesian fibrations over S with contravariant ∞-functors S<sup>op</sup> → Cat<sub>∞</sub> automatically.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#6992. MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 18D30. arXiv math.CT, math.AT. Level 4: research. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9999. MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 18D30. arXiv math.CT, math.AT. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** A Cartesian lift of a base arrow f : d₁ → d₂ at an object x over d₂ is a universal arrow over f ending at x. Universal means that maps into its source are, up to equivalence, maps into its target whose image factors through f. A Cartesian fibration of ∞-categories is an inner fibration in which every base arrow has a Cartesian lift at each object over its target.
 
@@ -5333,7 +5333,7 @@
 
 **Remember:** Tracking coherent diagram categories where pullbacks match pushouts equips Ho(C) with universal functorial cones.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#7811. MSC 18N40 (Homotopical algebra, Quillen model categories, derivators), 18G80, 55U35. arXiv math.CT, math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10014. MSC 18N40 (Homotopical algebra, Quillen model categories, derivators), 18G80, 55U35. arXiv math.CT, math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A derivator is a system of homotopy categories D(X) of diagrams of every shape X, with homotopy Kan extensions between them (our own). It is stable if it has a zero object and a coherent square is a homotopy pullback exactly when it is a homotopy pushout.
 
@@ -5351,7 +5351,7 @@
 
 **Remember:** Letting k-cell boundaries be composite (k−1)-cells makes computads the universal generators for free strict n-categories.
 
-*Makes the theorem clean to state or prove.* Rank \#8664. MSC 18N30 (Strict omega-categories, computads, polygraphs), 18N10. arXiv math.CT, cs.LO. Level 4: research. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#13277. MSC 18N30 (Strict omega-categories, computads, polygraphs), 18N10. arXiv math.CT, cs.LO. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** An n-computad (Street) or n-polygraph (Burroni) is defined inductively by adjoining generating k-cells whose sources and targets are arbitrary parallel composites in the free (k−1)-category generated by lower-dimensional cells.
 
@@ -5370,7 +5370,7 @@
 
 **Remember:** Marking composite simplices as thin with unique horn fillers picks out exactly the Street nerves of strict ω-categories.
 
-*Makes the theorem clean to state or prove.* Rank \#8702. MSC 18N30 (Strict omega-categories, computads, polygraphs), 18N50. arXiv math.CT, math.AT. Level 4: research. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#11428. MSC 18N30 (Strict omega-categories, computads, polygraphs), 18N50. arXiv math.CT, math.AT. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A stratified simplicial set marks some positive-dimensional simplices as thin, including every degenerate one, so that thin simplices stand for composites and identities. A strict complicial set is a stratified simplicial set in which every horn of a certain admissible kind has exactly one thin filler. It also satisfies thinness extension conditions that we omit.
 
@@ -5388,7 +5388,7 @@
 
 **Remember:** Factoring every map of finite pointed sets uniquely as inert then active isolates the Segal product axioms cleanly.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#8736. MSC 18N70 (∞-operads and higher algebra), 18A32, 55P48. arXiv math.CT, math.AT. Level 4: research. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11664. MSC 18N70 (∞-operads and higher algebra), 18A32, 55P48. arXiv math.CT, math.AT. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Let ⟨n⟩ be the set {∗, 1, …, n}, and take maps f: ⟨m⟩ → ⟨n⟩ with f(∗) = ∗. Say f throws i away if f(i) = ∗. The map f is inert if each of 1, …, n has exactly one preimage: f throws some elements away and renames the others. It is active if only ∗ goes to ∗: f throws nothing away, but can merge elements and miss elements. In the simplex category Δ, a map \[m\] → \[n\] is inert if it is an interval inclusion i ↦ i + a, and active if it sends 0 to 0 and m to n.
 
@@ -5407,7 +5407,7 @@
 
 **Remember:** Putting lax maps horizontally and colax maps vertically turns Kelly's doctrinal adjunction into conjunction creation.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9444. MSC 18N15 (2-dimensional monad theory), 18N10, 18A40. arXiv math.CT. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12240. MSC 18N15 (2-dimensional monad theory), 18N10, 18A40. arXiv math.CT. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let T be a 2-monad, with strict algebras a: TA → A and b: TB → B. A lax morphism is a map f: A → B with a coherent 2-cell b·Tf ⇒ f·a, and a colax morphism has the 2-cell reversed. The double category T-Alg has lax morphisms as horizontal arrows, colax morphisms as vertical arrows, and squares compatible with both 2-cells.
 

@@ -2,7 +2,7 @@
 
 **Remember:** Arc length is the supremum of lengths of inscribed polygons with vertices on the curve, ruling out jagged paths.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#5848. MSC 53A04 (Curves in Euclidean and related spaces), 51M25. arXiv math.DG, math.CA. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples. Confidence: medium.* Rank \#4855. MSC 53A04 (Curves in Euclidean and related spaces), 51M25. arXiv math.DG, math.CA. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The length of a continuous curve γ on \[a, b\] is the supremum of the lengths of its inscribed polygons. These are the chains through γ(t₀), …, γ(tₙ) for partitions a = t₀ &lt; ⋯ &lt; tₙ = b.
 
@@ -18,7 +18,7 @@
 
 **Remember:** A C¹ curve is regular when its velocity never vanishes, making arc length smoothly invertible for unit speed.
 
-*Rules out counterexamples.* Rank \#8260. MSC 53A04 (Curves in Euclidean and related spaces). arXiv math.DG. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#1254. MSC 53A04 (Curves in Euclidean and related spaces). arXiv math.DG. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A continuously differentiable curve is regular if its velocity is never zero.
 
@@ -34,7 +34,7 @@
 
 **Remember:** A regular patch is a C¹ homeomorphism with independent partials, so every curve velocity lies in their span.
 
-*Rules out counterexamples.* Rank \#8304. MSC 53A05 (Surfaces in Euclidean and related spaces). arXiv math.DG. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#2103. MSC 53A05 (Surfaces in Euclidean and related spaces). arXiv math.DG. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A regular surface patch is a continuously differentiable, one-to-one map from an open set in the plane into space, with continuous inverse on its image. Its two partial derivative vectors must be linearly independent at every point.
 
@@ -50,7 +50,7 @@
 
 **Remember:** Restricting the ambient dot product to tangent planes gives the first fundamental form, fixing lengths and angles.
 
-*True by definition.* Rank \#1256. MSC 53A05 (Surfaces in Euclidean and related spaces). arXiv math.DG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1227. MSC 53A05 (Surfaces in Euclidean and related spaces). arXiv math.DG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A smooth map between surfaces is a local isometry when its derivative keeps the dot product of tangent vectors, the first fundamental form.
 
@@ -66,7 +66,7 @@
 
 **Remember:** Symmetric S = −dN has eigenvalues κ₁, κ₂, turning normal curvature into v·Sv = κ₁cos²θ + κ₂sin²θ.
 
-*True by definition.* Rank \#1747. MSC 53A05 (Surfaces in Euclidean and related spaces). arXiv math.DG. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#753. MSC 53A05 (Surfaces in Euclidean and related spaces). arXiv math.DG. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The shape operator S is the negative derivative of the unit normal, and the normal curvature in a unit direction v is v·Sv. S is symmetric, so it has a perpendicular basis of eigenvectors, the principal directions, whose eigenvalues are the principal curvatures.
 
@@ -82,7 +82,7 @@
 
 **Remember:** Embedding ℍⁿ as ⟨x, x⟩ = −1 in Minkowski space makes isometries linear in O⁺(n,1) and geodesics plane slices.
 
-*True by definition.* Rank \#1783. MSC 53A35 (Non-Euclidean differential geometry), 51M10. arXiv math.DG, math.MG. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#1712. MSC 53A35 (Non-Euclidean differential geometry), 51M10. arXiv math.DG, math.MG. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The hyperboloid (Minkowski) model defines hyperbolic n-space ℍⁿ as the forward sheet S⁺ = {x ∈ ℝ<sup>n,1</sup> : −x₀² + x₁² + ⋯ + x<sub>n</sub>² = −1, x₀ &gt; 0} endowed with the induced Riemannian metric from Minkowski space.
 
@@ -100,7 +100,7 @@
 
 **Remember:** When κ &gt; 0, the orthonormal Frenet frame (T, N, B) turns κ and τ into a linear ODE fixing the curve rigidly.
 
-*True by definition.* Rank \#2316. MSC 53A04 (Curves in Euclidean and related spaces). arXiv math.DG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#2083. MSC 53A04 (Curves in Euclidean and related spaces). arXiv math.DG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** For a unit-speed space curve, let T be the velocity, N the acceleration scaled to unit length, and B = T × N. The curvature κ and the torsion τ are the coefficients in T′ = κN and B′ = −τN. This needs nonzero acceleration, which is the same as positive curvature.
 
@@ -116,7 +116,7 @@
 
 **Remember:** Extending the zero section of the normal bundle via normal geodesics embeds a collar that retracts onto S.
 
-*Makes the theorem clean to state or prove.* Rank \#2350. MSC 53A07 (Higher-dimensional and -codimensional surfaces in Euclidean and related n-spaces), 57R40. arXiv math.DG, math.GT. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#1164. MSC 53A07 (Higher-dimensional and -codimensional surfaces in Euclidean and related n-spaces), 57R40. arXiv math.DG, math.GT. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A tubular neighborhood of an embedded submanifold S ⊂ M is an open neighborhood T of S diffeomorphic to the normal bundle N of S via a map extending the zero section N<sub>0</sub> → S.
 
@@ -134,7 +134,7 @@
 
 **Remember:** Taking (f″/f′)′ − ½(f″/f′)² kills every Möbius map, giving the fundamental projective differential invariant on ℙ¹.
 
-*True by definition.* Rank \#2390. MSC 53A20 (Projective differential geometry), 30C55. arXiv math.DG, math.CV. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1106. MSC 53A20 (Projective differential geometry), 30C55. arXiv math.DG, math.CV. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Schwarzian derivative of a C³ or holomorphic function f with f′ ≠ 0 is (Sf)(z) = (f″/f′)′ − ½(f″/f′)² = f‴/f′ − (3/2)(f″/f′)².
 
@@ -152,7 +152,7 @@
 
 **Remember:** In isothermal coordinates g = φ(dx² + dy²), angles are Euclidean and every oriented surface is a Riemann surface.
 
-*Makes the theorem clean to state or prove.* Rank \#3111. MSC 53A05 (Surfaces in Euclidean and related spaces), 53A10. arXiv math.DG, math.CV. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#3081. MSC 53A05 (Surfaces in Euclidean and related spaces), 53A10. arXiv math.DG, math.CV. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Isothermal (conformal) coordinates on a Riemannian surface are local coordinates (x, y) in which the metric takes the diagonal scalar form g = φ(x, y)(dx² + dy²) for a positive smooth function φ.
 
@@ -171,7 +171,7 @@
 
 **Remember:** Projecting ambient derivatives into the normal bundle defines II(X, Y) in any codimension, unifying principal curvatures.
 
-*Makes the theorem clean to state or prove.* Rank \#3148. MSC 53A07 (Higher-dimensional and -codimensional surfaces in Euclidean and related n-spaces), 53B25. arXiv math.DG. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#1356. MSC 53A07 (Higher-dimensional and -codimensional surfaces in Euclidean and related n-spaces), 53B25. arXiv math.DG. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For an immersed submanifold S in a Riemannian manifold M, the second fundamental form II is the symmetric bilinear normal-bundle-valued tensor II(X, Y) = (∇̄<sub>X</sub> Y)<sup>⊥</sup> measuring how tangent vectors bend into the normal bundle.
 
@@ -189,7 +189,7 @@
 
 **Remember:** Defining K as the Jacobian of the unit-normal Gauss map makes ∫K dA equal 4π times its spherical degree.
 
-*True by definition. Confidence: medium.* Rank \#3745. MSC 53A05 (Surfaces in Euclidean and related spaces), 55M25. arXiv math.DG. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition. Confidence: medium.* Rank \#905. MSC 53A05 (Surfaces in Euclidean and related spaces), 55M25. arXiv math.DG. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For an oriented surface in ℝ³, the unit normal map sends each point to its unit normal on the sphere. Gaussian curvature is the Jacobian of this map, the signed factor by which the map scales area.
 
@@ -205,7 +205,7 @@
 
 **Remember:** A surface geodesic has acceleration normal to the tangent plane, so initial position and velocity fix it uniquely.
 
-*True by definition.* Rank \#5223. MSC 53A05 (Surfaces in Euclidean and related spaces). arXiv math.DG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#903. MSC 53A05 (Surfaces in Euclidean and related spaces). arXiv math.DG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** On a smooth surface in space, a geodesic is a parametrized curve whose acceleration is perpendicular to the tangent plane.
 
@@ -221,7 +221,7 @@
 
 **Remember:** Constant mean curvature H makes bubbles area-critical at fixed volume, forcing compact embedded ones to be spheres.
 
-*True by definition.* Rank \#6079. MSC 53A10 (Minimal surfaces in differential geometry, surfaces with prescribed mean curvature), 53C42. arXiv math.DG. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#7671. MSC 53A10 (Minimal surfaces in differential geometry, surfaces with prescribed mean curvature), 53C42. arXiv math.DG. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A constant-mean-curvature (CMC) surface in ℝ³ is an immersed surface whose mean curvature H = ½(κ₁ + κ₂) is constant everywhere, generalizing minimal surfaces (H = 0) to critical points of area under volume-preserving variations.
 
@@ -239,7 +239,7 @@
 
 **Remember:** Compactifying ℝⁿ to Sⁿ via ∞ turns lines into circles through ∞ and makes conformal maps act transitively on spheres.
 
-*Makes the theorem clean to state or prove.* Rank \#7624. MSC 53A31 (Differential geometry of submanifolds of Möbius space), 51B10. arXiv math.DG, math.MG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#7437. MSC 53A31 (Differential geometry of submanifolds of Möbius space), 51B10. arXiv math.DG, math.MG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Möbius geometry studies submanifolds of the conformal sphere Sⁿ = ℝⁿ ∪ {∞} modulo the Möbius group generated by inversions in spheres and reflections in hyperplanes.
 
@@ -257,7 +257,7 @@
 
 **Remember:** Taking the limit of tangent hyperbolic spheres as radius → ∞ yields horospheres that are intrinsically flat Euclidean spaces.
 
-*True by definition.* Rank \#7674. MSC 53A35 (Non-Euclidean differential geometry), 53C20. arXiv math.DG, math.GT. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#6749. MSC 53A35 (Non-Euclidean differential geometry), 53C20. arXiv math.DG, math.GT. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A horosphere in hyperbolic n-space ℍⁿ is the limit of a sequence of increasing hyperspheres sharing a fixed tangent hyperplane and point of tangency as their radii tend to infinity.
 
@@ -275,7 +275,7 @@
 
 **Remember:** Variational path energy ½∫\|γ′\|² dt makes rotational symmetry yield Clairaut's constant ρ sin ψ along geodesics.
 
-*True by definition.* Rank \#9377. MSC 53A05 (Surfaces in Euclidean and related spaces). arXiv math.DG. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#7783. MSC 53A05 (Surfaces in Euclidean and related spaces). arXiv math.DG. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The energy of a path is half the integral of its speed squared. Define a geodesic as a critical point of energy among paths with fixed endpoints.
 
@@ -291,7 +291,7 @@
 
 **Remember:** Pairing angular and linear velocity into a dual screw makes every 3D rigid motion a rotation plus slide on one axis.
 
-*True by definition.* Rank \#9414. MSC 53A17 (Differential geometric aspects in kinematics), 70B10. arXiv math.DG, cs.RO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5768. MSC 53A17 (Differential geometric aspects in kinematics), 70B10. arXiv math.DG, cs.RO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A screw (twist) in 3D rigid-body kinematics is a pair of vectors (ω, v) encoding a line's Plücker coordinates together with a pitch, unifying angular and linear velocities or forces and moments in one algebraic object.
 
@@ -309,7 +309,7 @@
 
 **Remember:** A surface in ℝ³ is minimal iff its coordinates are harmonic, so the maximum principle forbids compact ones.
 
-*True by definition.* Rank \#10078. MSC 53A10 (Minimal surfaces in differential geometry, surfaces with prescribed mean curvature), 53A05. arXiv math.DG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2427. MSC 53A10 (Minimal surfaces in differential geometry, surfaces with prescribed mean curvature), 53A05. arXiv math.DG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Call a surface in ℝ³ minimal when its three position coordinates are harmonic functions on it, that is, they solve the surface Laplace equation.
 
@@ -325,7 +325,7 @@
 
 **Remember:** Defining the Darboux vector ω = τT + κB turns all three Frenet–Serret equations into E′ = ω × E.
 
-*True by definition.* Rank \#10119. MSC 53A17 (Differential geometric aspects in kinematics), 53A04. arXiv math.DG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#9529. MSC 53A17 (Differential geometric aspects in kinematics), 53A04. arXiv math.DG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a unit-speed space curve with Frenet frame (T, N, B), curvature κ, and torsion τ, the Darboux vector is the angular velocity vector ω = τT + κB of the moving frame.
 
@@ -343,7 +343,7 @@
 
 **Remember:** Defining normal curvature as γ″·n makes it depend only on tangent direction, giving Meusnier's theorem at once.
 
-*True by definition.* Rank \#10164. MSC 53A05 (Surfaces in Euclidean and related spaces). arXiv math.DG. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#7978. MSC 53A05 (Surfaces in Euclidean and related spaces). arXiv math.DG. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a unit-speed curve γ on a surface with unit normal n, the normal curvature is γ″·n, the part of the acceleration along n.
 
@@ -359,7 +359,7 @@
 
 **Remember:** Defining ruled surfaces as one-parameter sweeps of lines immediately makes them projectively invariant with K ≤ 0.
 
-*True by definition.* Rank \#10210. MSC 53A25 (Differential line geometry), 53A05. arXiv math.DG. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#1565. MSC 53A25 (Differential line geometry), 53A05. arXiv math.DG. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A surface in ℝ³ (or ℙ³) is ruled if through every point lies a straight line contained in the surface, and doubly ruled if two distinct lines on the surface pass through each point.
 
@@ -377,7 +377,7 @@
 
 **Remember:** Signed curvature is the turning rate θ′ of a continuous tangent angle, fixing a plane curve even where κ = 0.
 
-*True by definition.* Rank \#10770. MSC 53A04 (Curves in Euclidean and related spaces). arXiv math.DG. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#1774. MSC 53A04 (Curves in Euclidean and related spaces). arXiv math.DG. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a unit-speed plane curve, let θ be a continuous angle of its unit tangent. Its signed curvature is θ′, the rate of turning with left turns positive, so it records which way the curve turns (our own).
 
@@ -393,7 +393,7 @@
 
 **Remember:** Defining stereographic projection as radius-√2 sphere inversion makes conformality follow from inversion.
 
-*True by definition.* Rank \#10810. MSC 53A05 (Surfaces in Euclidean and related spaces). arXiv math.DG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1474. MSC 53A05 (Surfaces in Euclidean and related spaces). arXiv math.DG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The inversion centred at a point N with radius √2 sends each point P ≠ N to N + 2(P − N)/\|P − N\|². Define stereographic projection from the pole N of the unit sphere as this inversion, restricted to the sphere minus N.
 
@@ -409,7 +409,7 @@
 
 **Remember:** Curves whose osculating plane matches the surface tangent plane have zero normal curvature and survive projective maps.
 
-*True by definition.* Rank \#10856. MSC 53A20 (Projective differential geometry), 53A05. arXiv math.DG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3475. MSC 53A20 (Projective differential geometry), 53A05. arXiv math.DG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An asymptotic curve on a surface is a curve everywhere tangent to an asymptotic direction—a direction of zero normal curvature, equivalently a curve whose osculating plane at each point coincides with the surface's tangent plane.
 
@@ -427,7 +427,7 @@
 
 **Remember:** Angular defect 2π − Σθ concentrates all Gaussian curvature at vertices, summing to 2πχ on closed polyhedra.
 
-*Makes the theorem clean to state or prove.* Rank \#11267. MSC 53A70 (Discrete differential geometry), 51M20, 52B70. arXiv math.DG, math.MG. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#7010. MSC 53A70 (Discrete differential geometry), 51M20, 52B70. arXiv math.DG, math.MG. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The angular defect at a vertex of a closed polyhedral surface is 2π minus the sum of the face angles there. It is the Gaussian curvature concentrated at that vertex, and the flat faces and edges carry none (our own).
 
@@ -443,7 +443,7 @@
 
 **Remember:** Defining a vertex by κ′ = 0 lets constant-curvature circles satisfy the four-vertex theorem automatically.
 
-*Makes the theorem clean to state or prove.* Rank \#11292. MSC 53A04 (Curves in Euclidean and related spaces). arXiv math.DG. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#4265. MSC 53A04 (Curves in Euclidean and related spaces). arXiv math.DG. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A vertex of a smooth regular plane curve is a point where the signed curvature has derivative zero with respect to arc length.
 
@@ -463,7 +463,7 @@
 
 **Remember:** Inverting a circular torus, cylinder, or cone produces every Dupin cyclide, preserving both families of tangent spheres.
 
-*True by definition.* Rank \#11632. MSC 53A31 (Differential geometry of submanifolds of Möbius space), 53A05. arXiv math.DG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7798. MSC 53A31 (Differential geometry of submanifolds of Möbius space), 53A05. arXiv math.DG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Dupin cyclide is any surface in ℝ³ ∪ {∞} obtained from a circular torus, cylinder, or double cone by geometric inversion in a sphere.
 
@@ -481,7 +481,7 @@
 
 **Remember:** Signed area ½∫(x dy − y dx) weights regions by winding number, so Green's theorem works on crossing loops.
 
-*Makes the theorem clean to state or prove.* Rank \#12737. MSC 53A04 (Curves in Euclidean and related spaces). arXiv math.DG. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#1557. MSC 53A04 (Curves in Euclidean and related spaces). arXiv math.DG. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The signed area A of a closed plane curve is half the integral of x dy − y dx once around it. It counts each region as many times as the curve winds around it, so it needs no inside.
 
@@ -497,7 +497,7 @@
 
 **Remember:** Defining polygon vertex curvature as the turning angle makes total curvature the spherical tangent-loop length.
 
-*Makes the theorem clean to state or prove.* Rank \#13019. MSC 53A04 (Curves in Euclidean and related spaces). arXiv math.DG, math.MG. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#8948. MSC 53A04 (Curves in Euclidean and related spaces). arXiv math.DG, math.MG. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The curvature of a polygon at a vertex is its turning angle, the angle between the incoming and outgoing edge directions. Its total curvature is the sum of its turning angles.
 
@@ -516,7 +516,7 @@
 
 **Remember:** A smooth inner product on each tangent space defines lengths, angles, volumes, and distance intrinsically.
 
-*True by definition.* Rank \#26. MSC 53B20 (Local Riemannian geometry), 53C20. arXiv math.DG. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#323. MSC 53B20 (Local Riemannian geometry), 53C20. arXiv math.DG. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A Riemannian metric g on a smooth manifold M is a smoothly varying positive-definite symmetric inner product g<sub>p</sub> on each tangent space T<sub>p</sub> M. The length of a smooth curve γ is ∫√g(γ′, γ′) dt, and Riemannian distance is the infimum of curve lengths between two points.
 
@@ -535,7 +535,7 @@
 
 **Remember:** Requiring a connection to preserve the metric and have zero torsion determines it uniquely via Koszul's formula.
 
-*Makes the theorem clean to state or prove.* Rank \#70. MSC 53B05 (Linear and affine connections), 53B20. arXiv math.DG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#137. MSC 53B05 (Linear and affine connections), 53B20. arXiv math.DG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A connection is metric-compatible when differentiating an inner product obeys the product rule, X(g(Y,Z)) = g(∇ₓY,Z) + g(Y,∇ₓZ). It is torsion-free when ∇ₓY − ∇ᵧX = \[X,Y\], the Lie bracket.
 
@@ -553,7 +553,7 @@
 
 **Remember:** Defining Gaussian curvature from the Levi-Civita connection makes invariance under local isometries automatic.
 
-*True by definition.* Rank \#72. MSC 53B20 (Local Riemannian geometry), 53A05, 74K25. arXiv math.DG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#189. MSC 53B20 (Local Riemannian geometry), 53A05, 74K25. arXiv math.DG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Levi-Civita connection of a surface is the rule for differentiating tangent vector fields that the metric alone determines. Define the Gaussian curvature of the surface as the sectional curvature of this connection, a function that the metric alone determines.
 
@@ -569,7 +569,7 @@
 
 **Remember:** Signature (−, +, …, +) splits tangent vectors intrinsically into timelike, null, and spacelike light cones.
 
-*True by definition.* Rank \#1290. MSC 53B30 (Local differential geometry of Lorentz metrics, indefinite metrics), 53C50. arXiv math.DG, gr-qc. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#1411. MSC 53B30 (Local differential geometry of Lorentz metrics, indefinite metrics), 53C50. arXiv math.DG, gr-qc. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A pseudo-Riemannian metric on a smooth manifold is a smoothly varying nondegenerate symmetric bilinear form on each tangent space. A Lorentzian metric has signature (−, +, …, +), classifying nonzero tangent vectors v as timelike (g(v,v) &lt; 0), null (g(v,v) = 0), or spacelike (g(v,v) &gt; 0).
 
@@ -587,7 +587,7 @@
 
 **Remember:** Adding signed exterior turning angles to boundary geodesic curvature extends Gauss–Bonnet to polygonal regions.
 
-*Makes the theorem clean to state or prove.* Rank \#5261. MSC 53B20 (Local Riemannian geometry), 53C21. arXiv math.DG. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#1625. MSC 53B20 (Local Riemannian geometry), 53C21. arXiv math.DG. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Orient a piecewise smooth regular boundary with the surface on its left. Its total geodesic curvature is the integral of signed geodesic curvature along smooth arcs plus the sum of signed exterior turning angles at corners.
 
@@ -603,7 +603,7 @@
 
 **Remember:** Defining finite strain from the metric pullback C = FᵀF cancels rigid rotations and vanishes iff the map is isometric.
 
-*True by definition.* Rank \#8528. MSC 53B50 (Applications of local differential geometry to the sciences), 74B20. arXiv math.DG, physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6250. MSC 53B50 (Applications of local differential geometry to the sciences), 74B20. arXiv math.DG, physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In finite-strain continuum mechanics of a smooth deformation χ: Ω → ℝ³, the deformation gradient is F = Dχ and the right Cauchy–Green tensor C = FᵀF is the pullback χ\*g<sub>Euc</sub> of the spatial Euclidean metric to the reference body.
 
@@ -621,7 +621,7 @@
 
 **Remember:** A connected Riemannian manifold is metrically complete iff all geodesics extend forever, giving shortest paths.
 
-*Makes the theorem clean to state or prove.* Rank \#137. MSC 53C22 (Geodesics in global differential geometry), 53C21. arXiv math.DG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#1732. MSC 53C22 (Geodesics in global differential geometry), 53C21. arXiv math.DG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A connected Riemannian manifold is metrically complete if every Cauchy sequence for its Riemannian distance converges in the manifold. It is geodesically complete if every geodesic extends to all values of its parameter.
 
@@ -640,7 +640,7 @@
 
 **Remember:** Energy ½∫\|γ′\|² penalizes uneven speed by Cauchy–Schwarz, so its critical points are constant-speed geodesics.
 
-*Makes the theorem clean to state or prove.* Rank \#730. MSC 53C22 (Geodesics in global differential geometry), 58E10. arXiv math.DG. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#53. MSC 53C22 (Geodesics in global differential geometry), 58E10. arXiv math.DG. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a piecewise smooth path γ on \[a,b\], the length is L = ∫\|γ′\| dt and the energy is E = ½∫\|γ′\|² dt. Length ignores the pace of the path, but energy penalizes uneven speed.
 
@@ -656,7 +656,7 @@
 
 **Remember:** Modeling closed DNA as a framed space-curve ribbon splits topological linking into geometric writhe plus twist: Lk = Wr + Tw.
 
-*True by definition.* Rank \#4362. MSC 53Z10 (Applications of differential geometry to biology), 53A04, 92C40. arXiv math.DG, q-bio.BM. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5971. MSC 53Z10 (Applications of differential geometry to biology), 53A04, 92C40. arXiv math.DG, q-bio.BM. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A smooth closed ribbon (X, U) pairs a closed space curve X(s) with a smooth unit normal vector field U(s) ⊥ X′(s), encoding two complementary edges X and X + εU (such as the two strands of circular DNA).
 
@@ -674,7 +674,7 @@
 
 **Remember:** Graphing electronic energy over mass-weighted nuclear coordinates makes molecules minima and transition states saddles.
 
-*Makes the theorem clean to state or prove.* Rank \#7721. MSC 53Z15 (Applications of differential geometry to chemistry), 81V55. arXiv math.DG, physics.chem-ph. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#3101. MSC 53Z15 (Applications of differential geometry to chemistry), 81V55. arXiv math.DG, physics.chem-ph. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A potential energy surface (PES) is the Born–Oppenheimer electronic energy function V(q) defined over the Riemannian configuration manifold of nuclear coordinates q (with mass-weighted kinetic metric).
 
@@ -692,7 +692,7 @@
 
 **Remember:** Combining \[t\]\_× and R into E = \[t\]\_×R turns stereo coplanarity into y′ᵀEy = 0, recovering 3D pose via SVD.
 
-*True by definition.* Rank \#8565. MSC 53Z30 (Applications of differential geometry to engineering), 68T45. arXiv math.DG, cs.CV. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#7070. MSC 53Z30 (Applications of differential geometry to engineering), 68T45. arXiv math.DG, cs.CV. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For two calibrated pinhole cameras related by rotation R ∈ SO(3) and translation t ∈ ℝ³, the essential matrix is the rank-2 3×3 matrix E = \[t\]\_× R relating normalized homogeneous image coordinates y and y′ of the same 3D scene point.
 
@@ -710,7 +710,7 @@
 
 **Remember:** Adapting a Lie-group moving frame to a submanifold pulls back the Maurer–Cartan form to a complete set of invariants.
 
-*Makes the theorem clean to state or prove.* Rank \#1439. MSC 53A55 (Differential invariants (local theory), geometric objects), 53C10. arXiv math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#749. MSC 53A55 (Differential invariants (local theory), geometric objects), 53C10. arXiv math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A moving frame along a submanifold M in a homogeneous space G/H is a smooth lift from M into the symmetry group G (an adapted frame bundle section), generalizing the Frenet–Serret frame of a Euclidean space curve.
 
@@ -728,7 +728,7 @@
 
 **Remember:** Choosing the unique volume-invariant Blaschke normal equips affine hypersurfaces with an equiaffine metric and cubic form.
 
-*Makes the theorem clean to state or prove.* Rank \#9606. MSC 53A15 (Affine differential geometry). arXiv math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#10792. MSC 53A15 (Affine differential geometry). arXiv math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In equiaffine differential geometry of a locally strongly convex hypersurface in ℝ<sup>n+1</sup>, the Blaschke (affine) normal is the unique transverse vector field preserved by volume-preserving affine maps that makes the induced volume form match the affine fundamental form.
 
@@ -746,7 +746,7 @@
 
 **Remember:** Treating points as radius-0 spheres and planes as radius-∞ spheres embeds all spheres on the Lie quadric, matching Plücker's.
 
-*Makes the theorem clean to state or prove.* Rank \#10389. MSC 53A40 (Other special differential geometries), 53A25, 51B25. arXiv math.DG, math.MG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#7036. MSC 53A40 (Other special differential geometries), 53A25, 51B25. arXiv math.DG, math.MG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Lie sphere geometry represents points, planes, and oriented spheres in ℝ³ uniformly as points on the Lie quadric in ℝℙ⁵ (signature (4, 2)), lifting surfaces to Legendrian contact elements to handle maps that send points to spheres.
 
@@ -764,7 +764,7 @@
 
 **Remember:** Requiring all Blaschke affine normals to meet at one point defines affine spheres, solving Monge–Ampère equations.
 
-*True by definition.* Rank \#11445. MSC 53A15 (Affine differential geometry), 35J96. arXiv math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#12421. MSC 53A15 (Affine differential geometry), 35J96. arXiv math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An affine sphere is a nondegenerate hypersurface in affine space whose Blaschke affine normals all pass through a single center point (proper) or are all parallel (improper, meeting on the hyperplane at infinity).
 
@@ -782,7 +782,7 @@
 
 **Remember:** Defining an orthogonal web as n mutually orthogonal codimension-1 foliations captures separable coordinates intrinsically.
 
-*Makes the theorem clean to state or prove.* Rank \#12254. MSC 53A60 (Differential geometry of webs), 53B20. arXiv math.DG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#13065. MSC 53A60 (Differential geometry of webs), 53B20. arXiv math.DG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** An orthogonal web (or Ricci grid) on an n-dimensional Riemannian manifold is a family of n pairwise transversal, mutually orthogonal codimension-1 foliations.
 
@@ -800,7 +800,7 @@
 
 **Remember:** Writing a minimal surface as Re(F) for holomorphic null F lets e<sup>iθ</sup>F rotate it through isometric surfaces.
 
-*True by definition. Confidence: medium.* Rank \#12643. MSC 53A10 (Minimal surfaces in differential geometry, surfaces with prescribed mean curvature), 58E12. arXiv math.DG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition. Confidence: medium.* Rank \#10770. MSC 53A10 (Minimal surfaces in differential geometry, surfaces with prescribed mean curvature), 58E12. arXiv math.DG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A null curve is a holomorphic map F from a domain of the complex plane to ℂ³ whose derivative F′ is nonzero and null. Null means that the squares of the three components of F′ sum to zero. Describe a conformal minimal surface in ℝ³ as the real part of a null curve.
 
@@ -816,7 +816,7 @@
 
 **Remember:** Subtracting ∇<sub>\[X,Y\]</sub> from \[∇<sub>X</sub>, ∇<sub>Y</sub>\] makes curvature R(X,Y)Z tensorial, vanishing iff locally Euclidean.
 
-*True by definition.* Rank \#64. MSC 53B20 (Local Riemannian geometry), 53C20. arXiv math.DG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#458. MSC 53B20 (Local Riemannian geometry), 53C20. arXiv math.DG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Riemann curvature tensor of a connection ∇ is R(X, Y)Z = ∇<sub>X</sub> ∇<sub>Y</sub> Z − ∇<sub>Y</sub> ∇<sub>X</sub> Z − ∇<sub>\[X, Y\]</sub> Z. Subtracting the Lie-bracket term cancels all derivatives of scalar coefficients, making R(X, Y)Z depend only on pointwise values of X, Y, Z.
 
@@ -835,7 +835,7 @@
 
 **Remember:** Normal coordinates via exp<sub>p</sub>⁻¹ make g<sub>ij</sub> = δ<sub>ij</sub> and Γ<sup>k</sup><sub>ij</sub> = 0 at p, reducing tensor identities to flat calculus.
 
-*True by definition.* Rank \#304. MSC 53B20 (Local Riemannian geometry). arXiv math.DG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#518. MSC 53B20 (Local Riemannian geometry). arXiv math.DG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Geodesic normal coordinates at p ∈ M identify a neighborhood of p with a ball in T<sub>p</sub> M ≅ ℝⁿ via the inverse exponential map exp<sub>p</sub>⁻¹ using an orthonormal basis of T<sub>p</sub> M. Radial lines through the origin correspond to geodesics through p.
 
@@ -853,7 +853,7 @@
 
 **Remember:** Tracing R into Ric(u,v) = tr(w ↦ R(w,u)v) averages sectional curvatures, bounding ball volumes and diameter.
 
-*True by definition.* Rank \#312. MSC 53B20 (Local Riemannian geometry), 53C20. arXiv math.DG. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#269. MSC 53B20 (Local Riemannian geometry), 53C20. arXiv math.DG. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Ricci curvature tensor is the symmetric trace Ric(u, v) = tr(w ↦ R(w, u)v), so for a unit vector u, Ric(u, u) sums the sectional curvatures of n − 1 orthogonal 2-planes containing u. Its further trace with the metric is the scalar curvature R.
 
@@ -872,7 +872,7 @@
 
 **Remember:** Removing Ricci traces from R leaves the trace-free Weyl tensor, conformally invariant and zero iff conformally flat.
 
-*True by definition.* Rank \#591. MSC 53B20 (Local Riemannian geometry), 53C18, 83C20. arXiv math.DG, gr-qc. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#857. MSC 53B20 (Local Riemannian geometry), 53C18, 83C20. arXiv math.DG, gr-qc. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Weyl curvature tensor W is obtained from the Riemann curvature tensor R by subtracting the Kulkarni–Nomizu product of the Schouten (Ricci-trace) tensor with the metric, leaving the unique completely trace-free part of R.
 
@@ -891,7 +891,7 @@
 
 **Remember:** Each 2-plane's geodesic-slice Gaussian curvature K(u∧v) determines the full Riemann curvature tensor uniquely.
 
-*True by definition.* Rank \#1060. MSC 53B20 (Local Riemannian geometry), 53C20. arXiv math.DG. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#439. MSC 53B20 (Local Riemannian geometry), 53C20. arXiv math.DG. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The sectional curvature K(σ) of a 2-plane σ = span(u, v) in T<sub>p</sub> M is ⟨R(u, v)v, u⟩ / (\|u\|²\|v\|² − ⟨u, v⟩²), equal to the Gaussian curvature at p of the surface exp<sub>p</sub>(σ). It depends only on the plane σ, not the basis.
 
@@ -909,7 +909,7 @@
 
 **Remember:** Encoding covariant derivatives in a matrix of 1-forms ω collapses curvature to the 2-form Ω = dω + ω ∧ ω.
 
-*Makes the theorem clean to state or prove.* Rank \#1082. MSC 53B05 (Linear and affine connections), 53C05. arXiv math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#2483. MSC 53B05 (Linear and affine connections), 53C05. arXiv math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Relative to a local frame of a vector bundle, a connection form is a matrix ω = (ω<sup>i</sup><sub>j</sub>) of 1-forms encoding covariant differentiation ∇e<sub>j</sub> = ∑ ω<sup>i</sup><sub>j</sub> e<sub>i</sub>, with tensorial curvature 2-form Ω = dω + ω ∧ ω.
 
@@ -927,7 +927,7 @@
 
 **Remember:** Splitting ∇̄<sub>X</sub> Y = ∇<sub>X</sub> Y + II(X,Y) into tangent and normal parts yields Gauss–Codazzi curvature equations at once.
 
-*True by definition.* Rank \#1466. MSC 53B25 (Local submanifolds), 53C40. arXiv math.DG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#955. MSC 53B25 (Local submanifolds), 53C40. arXiv math.DG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For an immersed submanifold M of a Riemannian manifold (M̄, g), the second fundamental form II(X, Y) = (∇̄<sub>X</sub> Y)⊥ is the normal component of the ambient Levi-Civita covariant derivative of tangent vector fields X, Y.
 
@@ -945,7 +945,7 @@
 
 **Remember:** A strictly plurisubharmonic scalar potential ρ encodes the entire local Kähler metric as ω = (i/2)∂∂̄ρ.
 
-*True by definition.* Rank \#1500. MSC 53B35 (Local differential geometry of Hermitian and Kählerian structures), 32Q15. arXiv math.DG, math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#5339. MSC 53B35 (Local differential geometry of Hermitian and Kählerian structures), 32Q15. arXiv math.DG, math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A Kähler potential on an open set of a complex manifold is a smooth real-valued strictly plurisubharmonic function ρ whose complex Hessian gives the Kähler form ω = (i/2)∂∂̄ρ.
 
@@ -963,7 +963,7 @@
 
 **Remember:** Decomposing the Riemann tensor into O(n)-irreducibles separates scalar, traceless Ricci, and Weyl curvature orthogonally.
 
-*True by definition.* Rank \#2570. MSC 53B20 (Local Riemannian geometry). arXiv math.DG. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#6525. MSC 53B20 (Local Riemannian geometry). arXiv math.DG. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Ricci decomposition expresses the algebraic Riemann curvature tensor as an orthogonal sum Rm = S + E + W of its scalar curvature part S, traceless Ricci part E (built from Z<sub>jk</sub> = R<sub>jk</sub> − (R/n)g<sub>jk</sub>), and trace-free Weyl part W.
 
@@ -981,7 +981,7 @@
 
 **Remember:** Requiring df to be an isometry on horizontal spaces ker(df)⊥ yields O'Neill's formula K<sub>N</sub> ≥ K<sub>M</sub> immediately.
 
-*True by definition.* Rank \#2605. MSC 53B25 (Local submanifolds), 53C20. arXiv math.DG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#6835. MSC 53B25 (Local submanifolds), 53C20. arXiv math.DG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A smooth surjective submersion f: (M, g) → (N, h) between Riemannian manifolds is a Riemannian submersion if df<sub>x</sub> maps the horizontal subspace (ker df<sub>x</sub>)<sup>⊥</sup> isometrically onto T<sub>f(x)</sub>N at every point x ∈ M.
 
@@ -999,7 +999,7 @@
 
 **Remember:** Decomposing ∇X into expansion θ, shear σ, and vorticity ω makes Ric(X,X) ≥ 0 force finite-time caustics via Raychaudhuri.
 
-*Makes the theorem clean to state or prove.* Rank \#2642. MSC 53B30 (Local differential geometry of Lorentz metrics, indefinite metrics), 83C75. arXiv math.DG, gr-qc. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#5004. MSC 53B30 (Local differential geometry of Lorentz metrics, indefinite metrics), 83C75. arXiv math.DG, gr-qc. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a timelike (or null) geodesic congruence with tangent field X, splitting the projected covariant derivative into trace (expansion θ), symmetric traceless (shear σ), and skew (vorticity ω) parts yields the Raychaudhuri equation θ̇ = −θ²/(D−1) − 2σ² + 2ω² − Ric(X, X).
 
@@ -1017,7 +1017,7 @@
 
 **Remember:** Metric compatibility and ∇<sup>0,1</sup> = ∂̄ uniquely fix the Chern connection and force pure (1,1)-curvature.
 
-*True by definition.* Rank \#2678. MSC 53B35 (Local differential geometry of Hermitian and Kählerian structures), 32L05. arXiv math.DG, math.CV. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#7187. MSC 53B35 (Local differential geometry of Hermitian and Kählerian structures), 32L05. arXiv math.DG, math.CV. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** On a holomorphic vector bundle E with Hermitian metric h over a complex manifold, the Chern connection is the unique connection compatible with h whose (0, 1)-part equals the Dolbeault operator ∂̄<sub>E</sub>.
 
@@ -1035,7 +1035,7 @@
 
 **Remember:** Demanding invariance under sufficient statistics uniquely fixes the Fisher metric, the Hessian of KL divergence.
 
-*True by definition.* Rank \#3982. MSC 53B12 (Differential geometric aspects of statistical manifolds and information geometry), 62B10. arXiv math.DG, math.ST. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6881. MSC 53B12 (Differential geometric aspects of statistical manifolds and information geometry), 62B10. arXiv math.DG, math.ST. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Fisher information metric on a smooth statistical manifold of probability distributions p(x\|θ) is the Riemannian metric g<sub>ij</sub>(θ) = E\[(∂<sub>i</sub> log p)(∂<sub>j</sub> log p)\], equal to the second derivative of Kullback–Leibler divergence along the diagonal.
 
@@ -1053,7 +1053,7 @@
 
 **Remember:** Shooting normal geodesics from a parallel-transported frame along γ kills every Γ<sup>a</sup><sub>bc</sub> along the whole geodesic.
 
-*Makes the theorem clean to state or prove.* Rank \#5474. MSC 53B21 (Methods of local Riemannian geometry), 53B20. arXiv math.DG, gr-qc. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#10698. MSC 53B21 (Methods of local Riemannian geometry), 53B20. arXiv math.DG, gr-qc. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Fermi coordinates along a geodesic γ(τ) are built by parallel-transporting an orthonormal normal frame along γ and assigning coordinates (τ, v¹, …, v<sup>n−1</sup>) to the endpoint exp<sub>γ(τ)</sub>(∑ v<sup>i</sup> e<sub>i</sub>(τ)).
 
@@ -1071,7 +1071,7 @@
 
 **Remember:** Defining divergence from a strictly convex potential gives statistical manifolds dual flat coordinates obeying Pythagoras.
 
-*True by definition.* Rank \#6273. MSC 53B12 (Differential geometric aspects of statistical manifolds and information geometry), 62B11. arXiv math.DG, math.ST. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#8538. MSC 53B12 (Differential geometric aspects of statistical manifolds and information geometry), 62B11. arXiv math.DG, math.ST. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a strictly convex differentiable potential F on a convex domain Ω, the Bregman divergence is D<sub>F</sub>(p ‖ q) = F(p) − F(q) − ⟨∇F(q), p − q⟩, which induces a Hessian Riemannian metric ∇²F together with dual flat connections (∇, ∇\*).
 
@@ -1089,7 +1089,7 @@
 
 **Remember:** Restricting sectional curvature to J-invariant complex lines gives holomorphic sectional curvature, constant = 4 on ℂℙⁿ.
 
-*True by definition.* Rank \#6325. MSC 53B35 (Local differential geometry of Hermitian and Kählerian structures), 53C55. arXiv math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4299. MSC 53B35 (Local differential geometry of Hermitian and Kählerian structures), 53C55. arXiv math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The holomorphic sectional curvature of a Kähler manifold along a nonzero tangent vector v is the sectional curvature of the J-invariant 2-plane span{v, Jv}; the Fubini–Study metric on ℂℙⁿ has constant holomorphic sectional curvature 4.
 
@@ -1107,7 +1107,7 @@
 
 **Remember:** Where Weyl curvature vanishes in 3D, antisymmetrizing ∇P on the Schouten tensor detects local conformal flatness.
 
-*Makes the theorem clean to state or prove.* Rank \#7006. MSC 53B20 (Local Riemannian geometry), 53C18. arXiv math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#9391. MSC 53B20 (Local Riemannian geometry), 53C18. arXiv math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Cotton tensor of an n-dimensional pseudo-Riemannian manifold (n ≥ 3) is the third-order tensor C<sub>ijk</sub> = ∇k P{ij} − ∇j P{ik}, the exterior covariant derivative of the Schouten tensor P<sub>ij</sub> = (R<sub>ij</sub> − R g<sub>ij</sub>/(2(n−1)))/(n−2).
 
@@ -1125,7 +1125,7 @@
 
 **Remember:** Factoring the 4D self-dual Weyl spinor into four null roots partitions every Lorentzian spacetime into six Petrov types.
 
-*True by definition.* Rank \#7938. MSC 53B30 (Local differential geometry of Lorentz metrics, indefinite metrics), 83C20, 83C60. arXiv math.DG, gr-qc. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#8098. MSC 53B30 (Local differential geometry of Lorentz metrics, indefinite metrics), 83C20, 83C60. arXiv math.DG, gr-qc. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Petrov classification classifies the algebraic symmetries of the Weyl curvature tensor at a point of a 4-dimensional Lorentzian manifold by the multiplicities of its four principal null directions (equivalently, Jordan forms of the complex self-dual Weyl operator).
 
@@ -1143,7 +1143,7 @@
 
 **Remember:** Modding out affine connections with the same unparametrized geodesics isolates straightness via projective curvature.
 
-*True by definition.* Rank \#8789. MSC 53B10 (Projective connections), 53C10. arXiv math.DG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#11323. MSC 53B10 (Projective connections), 53C10. arXiv math.DG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A projective connection (projective structure) on a smooth manifold is an equivalence class of torsion-free affine connections sharing the same unparametrized geodesics—equivalently, a normal Cartan connection modeled on projective space ℝℙⁿ.
 
@@ -1161,7 +1161,7 @@
 
 **Remember:** Relaxing ∇g = 0 to ∇g = α<sub>g</sub> ⊗ g gives a conformally invariant connection that is locally Levi-Civita iff dα<sub>g</sub> = 0.
 
-*True by definition.* Rank \#9644. MSC 53B15 (Other connections), 53C18. arXiv math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8554. MSC 53B15 (Other connections), 53C18. arXiv math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Weyl connection on a conformal manifold (M, \[g\]) is a torsion-free affine connection ∇ such that for each representative metric g ∈ \[g\] there is a 1-form α<sub>g</sub> satisfying ∇g = α<sub>g</sub> ⊗ g.
 
@@ -1179,7 +1179,7 @@
 
 **Remember:** Writing torsion as Θ = Dθ for the solder form θ turns the first Bianchi identity into DΘ = D²θ = R ∧ θ.
 
-*True by definition. Confidence: medium.* Rank \#11762. MSC 53B05 (Linear and affine connections), 53C05. arXiv math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition. Confidence: medium.* Rank \#6196. MSC 53B05 (Linear and affine connections), 53C05. arXiv math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The solder form θ is the identity map of the tangent bundle, viewed as a one-form with tangent-vector values. Define the torsion as Θ = Dθ, its exterior covariant derivative, which equals the usual ∇<sub>X</sub> Y − ∇<sub>Y</sub> X − \[X,Y\] (our own).
 
@@ -1195,7 +1195,7 @@
 
 **Remember:** A submanifold is totally geodesic if its geodesics stay ambient geodesics, making isometry fixed sets immediate.
 
-*True by definition.* Rank \#12042. MSC 53B25 (Local submanifolds), 53C22. arXiv math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#10946. MSC 53B25 (Local submanifolds), 53C22. arXiv math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Call a submanifold totally geodesic when each of its own geodesics is also a geodesic of the ambient manifold.
 
@@ -1211,7 +1211,7 @@
 
 **Remember:** Setting u<sub>i</sub> = √p<sub>i</sub> turns Fisher metric Σ dp<sub>i</sub>²/p<sub>i</sub> into 4Σ du<sub>i</sub>², making statistical distance a sphere angle.
 
-*True by definition.* Rank \#12268. MSC 53B12 (Differential geometric aspects of statistical manifolds and information geometry), 62B11. arXiv math.ST, math.DG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#11335. MSC 53B12 (Differential geometric aspects of statistical manifolds and information geometry), 62B11. arXiv math.ST, math.DG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Fisher metric on positive probability vectors gives a small change dp the squared length Σ dpᵢ²/pᵢ.
 
@@ -1227,7 +1227,7 @@
 
 **Remember:** Ad-invariant polynomials on curvature yield closed forms whose de Rham classes ignore the choice of connection.
 
-*True by definition.* Rank \#219. MSC 53C05 (Connections (general theory)), 57R20, 55R40. arXiv math.DG, math.AT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1445. MSC 53C05 (Connections (general theory)), 57R20, 55R40. arXiv math.DG, math.AT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a principal G-bundle P → M with connection curvature Ω and an Ad(G)-invariant polynomial P on 𝔤, the Chern–Weil homomorphism sends P to the de Rham cohomology class \[P(Ω)\] ∈ H\*(M; ℝ).
 
@@ -1246,7 +1246,7 @@
 
 **Remember:** On a Kähler manifold, ω(v, Jv) &gt; 0 is a metric, so ω stays nondegenerate on every complex submanifold.
 
-*Rules out counterexamples.* Rank \#229. MSC 53C55 (Global differential geometry of Hermitian and Kählerian manifolds), 53D05, 32Q15. arXiv math.SG, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#347. MSC 53C55 (Global differential geometry of Hermitian and Kählerian manifolds), 53D05, 32Q15. arXiv math.SG, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Kähler manifold is a symplectic manifold (M, ω), with ω a closed nondegenerate 2-form, that has an integrable compatible complex structure J. Compatible means that ω(u, Jv) is a Riemannian metric, so ω(v, Jv) &gt; 0 for every nonzero tangent vector v.
 
@@ -1262,7 +1262,7 @@
 
 **Remember:** exp<sub>p</sub> maps tangent spheres orthogonally to radial geodesics (Gauss's lemma), proving short geodesics minimize.
 
-*Makes the theorem clean to state or prove.* Rank \#329. MSC 53C22 (Geodesics in global differential geometry), 53C20. arXiv math.DG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#314. MSC 53C22 (Geodesics in global differential geometry), 53C20. arXiv math.DG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The exponential map exp<sub>p</sub> sends each tangent vector v near 0 in T<sub>p</sub> M to γ<sub>v</sub>(1), where γ<sub>v</sub> is the unique geodesic with γ<sub>v</sub>(0) = p and γ<sub>v</sub>′(0) = v. It is a local diffeomorphism from a neighborhood of 0 in T<sub>p</sub> M onto a neighborhood of p.
 
@@ -1281,7 +1281,7 @@
 
 **Remember:** A tangent distribution integrates locally into a foliation of leaves iff it is closed under the Lie bracket.
 
-*True by definition.* Rank \#440. MSC 53C12 (Foliations (differential geometric aspects)), 58A30, 57R30. arXiv math.DG, math.DS. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#1213. MSC 53C12 (Foliations (differential geometric aspects)), 58A30, 57R30. arXiv math.DG, math.DS. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A smooth k-dimensional distribution D ⊂ TM is involutive if the Lie bracket \[X, Y\] of any two vector fields tangent to D also lies in D. A foliation partitions M locally into parallel k-dimensional coordinate slices (leaves).
 
@@ -1300,7 +1300,7 @@
 
 **Remember:** Defining bundle curvature as F = D² makes DF = D∘D² − D²∘D = D³ − D³ = 0 immediate by associativity.
 
-*True by definition.* Rank \#456. MSC 53C05 (Connections (general theory)), 81T13. arXiv math.DG, hep-th. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#490. MSC 53C05 (Connections (general theory)), 81T13. arXiv math.DG, hep-th. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A connection gives an exterior covariant derivative D on forms with values in a bundle. Define its curvature F as D applied twice, F = D², which acts as multiplication by a two-form with values in linear maps (our own).
 
@@ -1318,7 +1318,7 @@
 
 **Remember:** Defining a connection as a horizontal subbundle makes curvature the Frobenius obstruction to horizontal leaves.
 
-*True by definition.* Rank \#606. MSC 53C05 (Connections (general theory)), 58A30. arXiv math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2070. MSC 53C05 (Connections (general theory)), 58A30. arXiv math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An Ehresmann connection on a smooth fibre bundle is a field of horizontal planes, a smooth subbundle complementary to the vertical tangent bundle. Its curvature takes two horizontal vector fields to the vertical part of their Lie bracket.
 
@@ -1336,7 +1336,7 @@
 
 **Remember:** The tensor N<sub>J</sub>(X,Y) = \[JX,JY\] − J\[JX,Y\] − J\[X,JY\] − \[X,Y\] vanishes iff an almost complex J comes from holomorphic charts.
 
-*Makes the theorem clean to state or prove.* Rank \#621. MSC 53C15 (General geometric structures on manifolds (almost complex, almost product structures, etc.)), 32Q60, 35N10. arXiv math.DG, math.CV. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#1587. MSC 53C15 (General geometric structures on manifolds (almost complex, almost product structures, etc.)), 32Q60, 35N10. arXiv math.DG, math.CV. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For an almost complex structure J (with J² = −I) on a smooth manifold M, its Nijenhuis tensor is N<sub>J</sub>(X, Y) = \[JX, JY\] − J\[JX, Y\] − J\[X, JY\] − \[X, Y\], equivalently ½\[J, J\] under the Frölicher–Nijenhuis bracket.
 
@@ -1354,7 +1354,7 @@
 
 **Remember:** Complete finite-volume hyperbolic metrics in dim ≥ 3 admit no deformations, so π₁ determines the geometry uniquely.
 
-*Rules out counterexamples.* Rank \#637. MSC 53C24 (Rigidity results), 57K32. arXiv math.DG, math.GT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#3421. MSC 53C24 (Rigidity results), 57K32. arXiv math.DG, math.GT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A hyperbolic n-manifold is a complete Riemannian manifold of constant sectional curvature −1; it is strongly rigid (Mostow–Prasad rigid) if every isomorphism of fundamental groups is induced by a unique isometry.
 
@@ -1372,7 +1372,7 @@
 
 **Remember:** Lichnerowicz's D² = ∇\*∇ + R/4 forces ker D = 0 when scalar curvature R &gt; 0, obstructing metrics when Â(M) ≠ 0.
 
-*True by definition.* Rank \#826. MSC 53C27 (Spin and Spin<sup>c</sup> geometry), 58J20. arXiv math.DG. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#408. MSC 53C27 (Spin and Spin<sup>c</sup> geometry), 58J20. arXiv math.DG. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** On a Riemannian spin manifold with spinor bundle S, the Dirac operator D = Σ e<sub>i</sub> · ∇<sub>e<sub>i</sub></sub> is a first-order elliptic self-adjoint operator whose square satisfies the Lichnerowicz formula D² = ∇\*∇ + (1/4) R, where R is scalar curvature.
 
@@ -1391,7 +1391,7 @@
 
 **Remember:** Splitting Δ = ∇\*∇ + Ric makes ∫(\|∇α\|² + Ric(α,α)) = 0 force harmonic 1-forms to be parallel when Ric ≥ 0.
 
-*True by definition.* Rank \#1102. MSC 53C21 (Methods of global Riemannian geometry, including PDE methods; curvature restrictions), 58A14. arXiv math.DG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#5962. MSC 53C21 (Methods of global Riemannian geometry, including PDE methods; curvature restrictions), 58A14. arXiv math.DG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The rough Laplacian ∇\*∇ is the covariant derivative ∇ followed by its adjoint ∇\*. The Weitzenböck formula says that on 1-forms the Hodge Laplacian dδ + δd equals ∇\*∇ + Ric (our own). A 1-form is harmonic when the Hodge Laplacian sends it to zero.
 
@@ -1409,7 +1409,7 @@
 
 **Remember:** Requiring strict quarter-pinching K ∈ (1, 4\] excludes ℂℙⁿ and forces every complete simply connected manifold to be a sphere.
 
-*Rules out counterexamples.* Rank \#1126. MSC 53C20 (Global Riemannian geometry, including pinching), 53C21. arXiv math.DG. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#3108. MSC 53C20 (Global Riemannian geometry, including pinching), 53C21. arXiv math.DG. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A Riemannian manifold is strictly quarter-pinched if at every point all sectional curvatures lie in an open-closed interval (δ, 4δ\] for some δ &gt; 0 (or pointwise K<sub>min</sub> &gt; ¼K<sub>max</sub>).
 
@@ -1427,7 +1427,7 @@
 
 **Remember:** Infimizing Hausdorff distance over isometric embeddings defines Gromov–Hausdorff distance on all metric spaces.
 
-*True by definition.* Rank \#1946. MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 54E35. arXiv math.MG, math.GN. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#3186. MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 54E35. arXiv math.MG, math.GN. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Hausdorff distance between two subsets is the infimum of the r such that each lies within distance r of the other. The Gromov–Hausdorff distance between two metric spaces is the infimum of Hausdorff distances between distance-preserving copies of them in any common metric space.
 
@@ -1445,7 +1445,7 @@
 
 **Remember:** Points joined by a nontrivial Jacobi field vanishing at both ends mark where the second energy variation turns negative.
 
-*True by definition.* Rank \#1972. MSC 53C20 (Global Riemannian geometry, including pinching), 53C22. arXiv math.DG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#6057. MSC 53C20 (Global Riemannian geometry, including pinching), 53C22. arXiv math.DG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Two points p = γ(0) and q = γ(b) along a geodesic γ are conjugate if there exists a nontrivial Jacobi field along γ vanishing at both 0 and b (equivalently, bγ′(0) is a critical point of exp<sub>p</sub>).
 
@@ -1463,7 +1463,7 @@
 
 **Remember:** Renormalizing ray distance via B\_γ(x) = lim(d(x, γ(t)) − t) yields a 1-Lipschitz potential driving splitting theorems.
 
-*Makes the theorem clean to state or prove.* Rank \#2006. MSC 53C20 (Global Riemannian geometry, including pinching), 53C23, 51F30. arXiv math.DG, math.MG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#4813. MSC 53C20 (Global Riemannian geometry, including pinching), 53C23, 51F30. arXiv math.DG, math.MG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Given a unit-speed geodesic ray γ: \[0, ∞) → X in a metric space, its Busemann function is B\_γ(x) = lim<sub>t → ∞</sub> (d(γ(t), x) − t), which exists everywhere by the triangle inequality.
 
@@ -1481,7 +1481,7 @@
 
 **Remember:** A closed k-form φ ≤ vol on unit k-planes makes any submanifold with φ = vol volume-minimizing by Stokes.
 
-*True by definition.* Rank \#2033. MSC 53C38 (Calibrations and calibrated geometries), 49Q15. arXiv math.DG. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#6208. MSC 53C38 (Calibrations and calibrated geometries), 49Q15. arXiv math.DG. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A calibration on a Riemannian manifold is a closed k-form φ whose value on every oriented unit tangent k-plane is at most one. An oriented k-dimensional submanifold is calibrated when φ restricts to its volume form.
 
@@ -1499,7 +1499,7 @@
 
 **Remember:** Requiring Ric = λg makes λ automatically constant in dim ≥ 3 by Bianchi, characterizing critical total scalar curvature.
 
-*True by definition.* Rank \#2708. MSC 53C25 (Special Riemannian manifolds (Einstein, Sasakian, etc.)), 53B20. arXiv math.DG, gr-qc. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3556. MSC 53C25 (Special Riemannian manifolds (Einstein, Sasakian, etc.)), 53B20. arXiv math.DG, gr-qc. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Riemannian or pseudo-Riemannian manifold (M, g) is an Einstein manifold if its Ricci tensor is proportional to the metric: Ric = λg for a scalar function λ.
 
@@ -1517,7 +1517,7 @@
 
 **Remember:** Removing the cut locus where shortest geodesics cease to be unique makes exp<sub>p</sub> a diffeomorphism onto M ∖ Cut(p).
 
-*True by definition.* Rank \#2747. MSC 53C20 (Global Riemannian geometry, including pinching), 53C22. arXiv math.DG. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#2935. MSC 53C20 (Global Riemannian geometry, including pinching), 53C22. arXiv math.DG. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The cut locus Cut(p) of a point p in a complete Riemannian manifold M is the closure of the set of points joined to p by at least two distinct minimizing geodesics (equivalently, the endpoints where radial geodesics from p stop minimizing).
 
@@ -1535,7 +1535,7 @@
 
 **Remember:** Shrinking Busemann superlevel sets yields a compact totally geodesic soul S whose normal bundle is diffeomorphic to M.
 
-*Makes the theorem clean to state or prove.* Rank \#2788. MSC 53C20 (Global Riemannian geometry, including pinching). arXiv math.DG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#6313. MSC 53C20 (Global Riemannian geometry, including pinching). arXiv math.DG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A soul of a complete noncompact Riemannian manifold M with nonnegative sectional curvature K ≥ 0 is a closed, totally convex, totally geodesic compact submanifold S ⊂ M obtained by iteratively minimizing the distance to the boundary of Busemann horoballs.
 
@@ -1553,7 +1553,7 @@
 
 **Remember:** Reducing the frame bundle to G ⊂ GL(n,ℝ) unifies metrics (O(n)), volumes (SL(n)), and almost complex structures.
 
-*True by definition.* Rank \#3324. MSC 53C10 (G-structures), 53C15, 58H05. arXiv math.DG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#6930. MSC 53C10 (G-structures), 53C15, 58H05. arXiv math.DG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For a Lie subgroup G ⊂ GL(n, ℝ), a G-structure on an n-manifold M is a principal G-subbundle P of the tangent frame bundle FM. Equivalently, it restricts transition maps between preferred frames to take values in G.
 
@@ -1572,7 +1572,7 @@
 
 **Remember:** Restricted holonomy uses only contractible loops, so flat bundles on any manifold have trivial holonomy.
 
-*Rules out counterexamples.* Rank \#3362. MSC 53C29 (Issues of holonomy in differential geometry), 53C05. arXiv math.DG. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#3397. MSC 53C29 (Issues of holonomy in differential geometry), 53C05. arXiv math.DG. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** The restricted holonomy group at x of a vector bundle connection consists of the parallel transports around piecewise smooth contractible loops based at x. Such loops bound disks, so they detect only curvature, while other loops can also detect topology.
 
@@ -1590,7 +1590,7 @@
 
 **Remember:** Identifying a geometry with a transitive Lie-group coset G/H reduces invariant tensors and connections to H-representations.
 
-*True by definition.* Rank \#3412. MSC 53C30 (Differential geometry of homogeneous manifolds), 51M10. arXiv math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5152. MSC 53C30 (Differential geometry of homogeneous manifolds), 51M10. arXiv math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Klein geometry is a homogeneous manifold X equipped with a transitive smooth action of a Lie group G, canonically identified with the coset space G/H where H is the stabilizer of a basepoint.
 
@@ -1608,7 +1608,7 @@
 
 **Remember:** A Killing field satisfies ℒ<sub>K</sub> g = 0, so its inner product g(K, γ′) remains constant along every geodesic.
 
-*True by definition. Confidence: medium.* Rank \#4025. MSC 53C22 (Geodesics in global differential geometry), 53C05, 83C40. arXiv math.DG, gr-qc. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition. Confidence: medium.* Rank \#2299. MSC 53C22 (Geodesics in global differential geometry), 53C05, 83C40. arXiv math.DG, gr-qc. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Killing field K is a vector field whose flow preserves the metric. Equivalently, its covariant derivative is antisymmetric, so g(∇<sub>U</sub> K, U) = 0 for every vector U.
 
@@ -1624,7 +1624,7 @@
 
 **Remember:** A symmetric space has a geodesic-reversing isometry at each point, extending every geodesic forever by reflection.
 
-*True by definition.* Rank \#4062. MSC 53C35 (Differential geometry of symmetric spaces), 53C30. arXiv math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1533. MSC 53C35 (Differential geometry of symmetric spaces), 53C30. arXiv math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A connected Riemannian manifold is symmetric if each point p has a point reflection. A point reflection at p is a global isometry that fixes p and has differential minus the identity at p.
 
@@ -1642,7 +1642,7 @@
 
 **Remember:** In 4D, anti-self-duality ⋆F = −F turns Yang–Mills d<sub>A</sub>⋆F = 0 into the automatic Bianchi identity −d<sub>A</sub> F = 0.
 
-*True by definition.* Rank \#4093. MSC 53C07 (Special connections and metrics on vector bundles (Hermite-Einstein, Yang-Mills)). arXiv math.DG, math-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#2850. MSC 53C07 (Special connections and metrics on vector bundles (Hermite-Einstein, Yang-Mills)). arXiv math.DG, math-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** On an oriented Riemannian four-manifold, a connection with compact structure group is anti-self-dual when its curvature F satisfies ⋆F = −F. Here ⋆ is the Hodge star on two-forms. A Yang–Mills connection satisfies dₐ⋆F = 0, where dₐ differentiates forms using the connection.
 
@@ -1660,7 +1660,7 @@
 
 **Remember:** Reducing at the common zero level μ⁻¹(0)/G of three Kähler moment maps preserves all three Kähler forms at once.
 
-*True by definition.* Rank \#4131. MSC 53C26 (Hyper-Kähler and quaternionic Kähler geometry, \`\`special'' geometry), 53D20. arXiv math.DG, math.SG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#6269. MSC 53C26 (Hyper-Kähler and quaternionic Kähler geometry, \`\`special'' geometry), 53D20. arXiv math.DG, math.SG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A moment map for a group action that preserves a Kähler form is a map to the dual Lie algebra whose components generate the action. A hyperkähler moment map μ = (μ₁, μ₂, μ₃) on a hyperkähler manifold M consists of equivariant moment maps for its three Kähler forms. For a compact group G acting on M, the hyperkähler quotient is μ⁻¹(0)/G.
 
@@ -1680,7 +1680,7 @@
 
 **Remember:** Thin CAT(0) triangles give every bounded set a unique circumcenter, fixed by any group with a bounded orbit.
 
-*True by definition.* Rank \#4586. MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 20F67. arXiv math.MG, math.GR. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#6924. MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 20F67. arXiv math.MG, math.GR. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The circumcentre of a bounded set S in a metric space is a point c that makes the radius sup{d(c,s) : s ∈ S} as small as possible. A complete CAT(0) space is a complete geodesic space whose triangles are no fatter than flat triangles with the same side lengths.
 
@@ -1699,7 +1699,7 @@
 
 **Remember:** Defining local symmetry by isometric geodesic reflections exp<sub>p</sub>(v) ↦ exp<sub>p</sub>(−v) forces ∇R = 0 by parity.
 
-*True by definition. Confidence: medium.* Rank \#4624. MSC 53C35 (Differential geometry of symmetric spaces), 53B20. arXiv math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition. Confidence: medium.* Rank \#7720. MSC 53C35 (Differential geometry of symmetric spaces), 53B20. arXiv math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Riemannian metric is locally symmetric if, near each point p, the geodesic reflection expₚ(v) ↦ expₚ(−v) is an isometry.
 
@@ -1715,7 +1715,7 @@
 
 **Remember:** Defining global hyperbolicity by a Cauchy surface guarantees unique Green operators and global wave solutions.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#4672. MSC 53C50 (Global differential geometry of Lorentz manifolds, manifolds with indefinite metrics), 35L20, 83C05. arXiv math.DG, math-ph. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#2581. MSC 53C50 (Global differential geometry of Lorentz manifolds, manifolds with indefinite metrics), 35L20, 83C05. arXiv math.DG, math-ph. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A spacetime is globally hyperbolic if it has a Cauchy surface, a hypersurface that every inextendible timelike curve meets exactly once.
 
@@ -1734,7 +1734,7 @@
 
 **Remember:** Local CAT(0) triangle comparison makes the universal cover contractible, so π₁(X) has no finite-order elements.
 
-*True by definition.* Rank \#4714. MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 20F67, 55P20. arXiv math.MG, math.GR. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#3740. MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 20F67, 55P20. arXiv math.MG, math.GR. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A metric space is nonpositively curved, or locally CAT(0), if each point has a neighbourhood in which any two points are joined by a geodesic and the CAT(0) midpoint inequality holds: d(z,m)<sup>2</sup> ≤ ½d(z,x)<sup>2</sup> + ½d(z,y)<sup>2</sup> − ¼d(x,y)<sup>2</sup>, where m is the midpoint of a geodesic from x to y.
 
@@ -1752,7 +1752,7 @@
 
 **Remember:** Defining a Jacobi field as the variation of a geodesic family makes restrictions of Killing fields Jacobi at once.
 
-*True by definition. Confidence: medium.* Rank \#5517. MSC 53C22 (Geodesics in global differential geometry), 53B20. arXiv math.DG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition. Confidence: medium.* Rank \#2349. MSC 53C22 (Geodesics in global differential geometry), 53B20. arXiv math.DG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Jacobi field along a geodesic γ is the variation field, the derivative in s, of a smooth family of geodesics γₛ with γ₀ = γ.
 
@@ -1768,7 +1768,7 @@
 
 **Remember:** Defining δ-hyperbolicity by (x\|z) ≥ min((x\|y),(y\|z)) − δ makes boundary equivalence of rays immediately transitive.
 
-*True by definition.* Rank \#5556. MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 20F67. arXiv math.MG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#10178. MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 20F67. arXiv math.MG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Fix a base point o in a metric space. The Gromov product (x\|y) = (d(o,x) + d(o,y) − d(x,y))/2 measures roughly how long paths from o to x and to y stay together. The space is δ-hyperbolic if (x\|z) ≥ min((x\|y), (y\|z)) − δ for all points x, y, z.
 
@@ -1784,7 +1784,7 @@
 
 **Remember:** Integrating \|κ\| ds equals the average number of projection extrema, giving 2π for closed curves and &gt; 4π for knotted ones.
 
-*True by definition.* Rank \#5601. MSC 53C42 (Differential geometry of immersions (minimal, prescribed curvature, tight, etc.)), 53A04. arXiv math.DG, math.GT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#6591. MSC 53C42 (Differential geometry of immersions (minimal, prescribed curvature, tight, etc.)), 53A04. arXiv math.DG, math.GT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The total absolute curvature of a closed smooth curve γ in ℝⁿ is ∫\_γ \|κ(s)\| ds (generalizing via the Gauss map to ∫ \|K\| dA for higher-dimensional submanifolds, whose minimum characterizes tight immersions).
 
@@ -1802,7 +1802,7 @@
 
 **Remember:** Dropping closedness dω = 0 gives Hermitian metrics on every complex manifold, linking U(n)-structures to Kähler geometry.
 
-*True by definition.* Rank \#5648. MSC 53C56 (Other complex differential geometry), 32Q15. arXiv math.DG, math.CV. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#4518. MSC 53C56 (Other complex differential geometry), 32Q15. arXiv math.DG, math.CV. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A Hermitian manifold is a complex manifold equipped with a smoothly varying Hermitian inner product on each holomorphic tangent space—equivalently, a Riemannian metric preserved by the integrable complex structure J, yielding a nondegenerate fundamental 2-form ω(X, Y) = g(JX, Y).
 
@@ -1820,7 +1820,7 @@
 
 **Remember:** A bracket-closed subbundle L ⊂ ℂTM with L ∩ L̄ = 0 defines a CR manifold and its tangential Cauchy–Riemann operator ∂̄<sub>b</sub>.
 
-*True by definition.* Rank \#6359. MSC 53C15 (General geometric structures on manifolds (almost complex, almost product structures, etc.)), 32V05. arXiv math.DG, math.CV. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8934. MSC 53C15 (General geometric structures on manifolds (almost complex, almost product structures, etc.)), 32V05. arXiv math.DG, math.CV. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A CR (Cauchy–Riemann) manifold is a smooth manifold M equipped with a complex subbundle L ⊂ ℂTM satisfying formal integrability \[L, L\] ⊆ L and L ∩ L̄ = {0}, which defines the tangential Cauchy–Riemann operator ∂̄<sub>b</sub> f = df\|<sub>L̄</sub>.
 
@@ -1838,7 +1838,7 @@
 
 **Remember:** In harmonic coordinates Δxⁱ = 0, Ric = −½Δg + lower terms becomes elliptic, so Einstein metrics are real-analytic.
 
-*Makes the theorem clean to state or prove.* Rank \#7051. MSC 53C21 (Methods of global Riemannian geometry, including PDE methods; curvature restrictions), 58J05, 53C25. arXiv math.DG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#5341. MSC 53C21 (Methods of global Riemannian geometry, including PDE methods; curvature restrictions), 58J05, 53C25. arXiv math.DG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Harmonic coordinates are local coordinates whose coordinate functions solve the Laplace equation of the metric.
 
@@ -1856,7 +1856,7 @@
 
 **Remember:** Globally hyperbolic spacetimes lack causal loops and have compact diamonds J⁺(p)∩J⁻(q), trapping longest paths.
 
-*Rules out counterexamples.* Rank \#7092. MSC 53C50 (Global differential geometry of Lorentz manifolds, manifolds with indefinite metrics). arXiv gr-qc. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#5242. MSC 53C50 (Global differential geometry of Lorentz manifolds, manifolds with indefinite metrics). arXiv gr-qc. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A spacetime is globally hyperbolic if it has no closed causal paths and every causal diamond is compact. A causal path moves toward the future at or below light speed. The causal diamond from p to q is the set of events on causal paths from p to q.
 
@@ -1872,7 +1872,7 @@
 
 **Remember:** Defining harmonic maps by vanishing tension trace(∇dφ) = 0 equates harmonic isometric immersions with H = 0.
 
-*True by definition.* Rank \#7138. MSC 53C43 (Differential geometric aspects of harmonic maps), 53C42. arXiv math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#4492. MSC 53C43 (Differential geometric aspects of harmonic maps), 53C42. arXiv math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A map φ between Riemannian manifolds is harmonic when its tension is zero. The tension is the trace of ∇dφ, the covariant derivative of the differential of φ.
 
@@ -1890,7 +1890,7 @@
 
 **Remember:** Closing x ↦ d(·, x) − d(x<sub>0</sub>, x) compactifies any proper metric space canonically and isometry-invariantly.
 
-*True by definition. Confidence: medium.* Rank \#7182. MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 20F67, 51F30. arXiv math.MG, math.GR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition. Confidence: medium.* Rank \#8564. MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 20F67, 51F30. arXiv math.MG, math.GR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let X be a proper geodesic metric space with base point x<sub>0</sub>, and send each point x to the function f<sub>x</sub>(y) = d(y,x) − d(x<sub>0</sub>,x). The horofunction compactification X̄ is the closure of these functions in the space of continuous functions on X, with uniform convergence on compact sets, and the horofunction boundary is ∂X = X̄ ∖ X.
 
@@ -1909,7 +1909,7 @@
 
 **Remember:** In 2D, conformal factors cancel in energy ½∫\|dφ\|² dA, so harmonic maps depend only on conformal structure.
 
-*True by definition. Confidence: medium.* Rank \#7979. MSC 53C43 (Differential geometric aspects of harmonic maps), 53C18. arXiv math.DG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition. Confidence: medium.* Rank \#5054. MSC 53C43 (Differential geometric aspects of harmonic maps), 53C18. arXiv math.DG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A harmonic map φ between Riemannian manifolds is a stationary point of the energy under compactly supported variations. The energy is half the integral of \|dφ\|² over the domain.
 
@@ -1927,7 +1927,7 @@
 
 **Remember:** Any bubbling point concentrates at least Sⁿ's Yamabe constant, so strict sub-sphere infima always attain minima.
 
-*Rules out counterexamples.* Rank \#8026. MSC 53C21 (Methods of global Riemannian geometry, including PDE methods; curvature restrictions), 35J61, 58E11. arXiv math.DG, math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#8384. MSC 53C21 (Methods of global Riemannian geometry, including PDE methods; curvature restrictions), 35J61, 58E11. arXiv math.DG, math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The Yamabe constant of a conformal class is the infimum over the class of total scalar curvature divided by volume to the power (n − 2)/n. For the round sphere Sⁿ it is 4(n − 1)/(n − 2) times the sharp Sobolev constant of ℝⁿ (our own). A bubble, a minimizing sequence that concentrates at a point, has quotient at least this value (our own).
 
@@ -1946,7 +1946,7 @@
 
 **Remember:** Integrating the cylinder Chern character modulo exact forms makes Chern–Simons transgressions additive.
 
-*True by definition.* Rank \#8832. MSC 53C05 (Connections (general theory)), 57R20. arXiv math.DG, math.AT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#8355. MSC 53C05 (Connections (general theory)), 57R20. arXiv math.DG, math.AT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Join two connections on a vector bundle by a smooth path, and form the cylinder connection, which has zero component along the interval. The Chern–Simons transgression is the integral of its Chern character form over the interval, taken modulo exact forms. The Chern character form of a connection is a closed form built from traces of powers of its curvature.
 
@@ -1964,7 +1964,7 @@
 
 **Remember:** Writing ℝ-invariant 4D connections as A + φ dt turns anti-self-duality directly into F<sub>A</sub> = ⋆d<sub>A</sub>φ.
 
-*True by definition.* Rank \#8863. MSC 53C07 (Special connections and metrics on vector bundles (Hermite-Einstein, Yang-Mills)). arXiv math.DG, math-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#9023. MSC 53C07 (Special connections and metrics on vector bundles (Hermite-Einstein, Yang-Mills)). arXiv math.DG, math-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** On ℝ × Y, for an oriented Riemannian three-manifold Y, a translation-invariant connection has the form A + φ dt. Here A is a connection on Y, and φ, the Higgs field, is a section of the adjoint bundle.
 
@@ -1982,7 +1982,7 @@
 
 **Remember:** Defining Hilbert distance as log cross-ratio along boundary chords makes every straight segment additive.
 
-*True by definition. Confidence: medium.* Rank \#8901. MSC 53C60 (Global differential geometry of Finsler spaces and generalizations (areal metrics)), 52A20. arXiv math.MG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition. Confidence: medium.* Rank \#11406. MSC 53C60 (Global differential geometry of Finsler spaces and generalizations (areal metrics)), 52A20. arXiv math.MG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Let Ω ⊂ ℝⁿ be a bounded open convex set. The line through distinct points A and B of Ω meets the boundary at X and Y, in the order X, A, B, Y. The Hilbert distance is d(A,B) = log((\|XB\|·\|AY\|)/(\|XA\|·\|BY\|)), the logarithm of a cross-ratio, and d(A,A) = 0.
 
@@ -2000,7 +2000,7 @@
 
 **Remember:** Requiring convex distance t ↦ d(c(t), c′(t)) between geodesics contracts any Busemann space continuously to a point.
 
-*True by definition. Confidence: medium.* Rank \#8935. MSC 53C70 (Direct methods (G-spaces of Busemann, etc.)), 53C23. arXiv math.MG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition. Confidence: medium.* Rank \#10213. MSC 53C70 (Direct methods (G-spaces of Busemann, etc.)), 53C23. arXiv math.MG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A geodesic space is Busemann convex if the distance between any two constant-speed geodesics is a convex function of time. That is, for geodesics c and c′ on \[0,1\], the function t ↦ d(c(t), c′(t)) is convex.
 
@@ -2016,7 +2016,7 @@
 
 **Remember:** Infimizing length along bracket-generating horizontal curves yields a finite Carnot–Carathéodory metric.
 
-*True by definition.* Rank \#9677. MSC 53C17 (Sub-Riemannian geometry). arXiv math.DG, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#9936. MSC 53C17 (Sub-Riemannian geometry). arXiv math.DG, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A sub-Riemannian manifold equips a manifold M with a horizontal subbundle H ⊂ TM and an inner product on H. Its Carnot–Carathéodory distance is the infimum of lengths of piecewise smooth curves everywhere tangent to H.
 
@@ -2035,7 +2035,7 @@
 
 **Remember:** Flat normal bundle plus constant principal curvatures along parallel normals yield rigid focal families stable under MCF.
 
-*True by definition.* Rank \#9720. MSC 53C40 (Global submanifolds), 53C42. arXiv math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#12609. MSC 53C40 (Global submanifolds), 53C42. arXiv math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An immersed submanifold of Euclidean space (or a sphere) is isoparametric if its normal bundle is flat and the principal curvatures along every parallel normal vector field are constant.
 
@@ -2053,7 +2053,7 @@
 
 **Remember:** Perturbing a Riemannian norm by a 1-form β (\|β\| &lt; 1) defines Randers metrics, whose geodesics solve Zermelo's wind problem.
 
-*True by definition.* Rank \#9761. MSC 53C60 (Global differential geometry of Finsler spaces and generalizations (areal metrics)), 53B40. arXiv math.DG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#11233. MSC 53C60 (Global differential geometry of Finsler spaces and generalizations (areal metrics)), 53B40. arXiv math.DG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A Randers metric on a manifold M is an asymmetric Finsler norm of the form F(x, v) = √(a<sub>x</sub>(v, v)) + β<sub>x</sub>(v), where a is a Riemannian metric and β is a 1-form with Riemannian norm strictly less than 1.
 
@@ -2071,7 +2071,7 @@
 
 **Remember:** Treating electromagnetism as a U(1)-connection makes enclosed magnetic flux ∫F/2π an integer first Chern number.
 
-*True by definition.* Rank \#10414. MSC 53C05 (Connections (general theory)), 81T13, 55R40. arXiv math-ph, math.DG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#8920. MSC 53C05 (Connections (general theory)), 81T13, 55R40. arXiv math-ph, math.DG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Away from the magnetic charges, model the electromagnetic field as a connection on a principal U(1)-bundle, with real curvature F and electric charge 1. The magnetic charge inside an oriented sphere S is ∫ₛ F/(2π).
 
@@ -2090,7 +2090,7 @@
 
 **Remember:** Comparing degree/rank slopes defines polystability, the exact algebraic criterion for Hermite–Einstein metrics.
 
-*Makes the theorem clean to state or prove.* Rank \#11016. MSC 53C07 (Special connections and metrics on vector bundles (Hermite-Einstein, Yang-Mills)), 32L05. arXiv math.DG, math.AG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#10339. MSC 53C07 (Special connections and metrics on vector bundles (Hermite-Einstein, Yang-Mills)), 32L05. arXiv math.DG, math.AG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Fix a Kähler form and define slope as degree with respect to that form divided by rank. A bundle is stable if every coherent subsheaf of positive smaller rank has strictly smaller slope. A polystable bundle is a direct sum of stable bundles of equal slope.
 
@@ -2109,7 +2109,7 @@
 
 **Remember:** Infimizing ℓ¹-norm over real fundamental cycles defines simplicial volume ‖M‖, giving ‖M‖ ≥ \|deg f\|·‖N‖ at once.
 
-*True by definition.* Rank \#11466. MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 57N65. arXiv math.GT, math.DG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#10821. MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 57N65. arXiv math.GT, math.DG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The norm of a real singular cycle is the sum of the absolute values of its coefficients. The simplicial volume ‖M‖ of a connected closed oriented manifold M is the infimum of the norms of cycles that represent its fundamental class.
 
@@ -2127,7 +2127,7 @@
 
 **Remember:** Packaging triple-overlap circles, overlap 1-forms, and patch 2-forms into Deligne cocycles classifies gerbes.
 
-*Makes the theorem clean to state or prove.* Rank \#12064. MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#11878. MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** On a good cover, a degree-two Deligne cocycle is the gluing data of a gerbe, a higher analogue of a line bundle. It has circle functions g on triple overlaps, real one-forms A on double overlaps, and two-forms B, the curving, on patches. With δ the alternating Čech coboundary, it satisfies δg = 1, δA = g⁻¹dg/(2πi) and δB = dA.
 
@@ -2146,7 +2146,7 @@
 
 **Remember:** Differential characters map cycles to ℝ/ℤ matching ∫ω mod ℤ on boundaries, forcing integral curvature periods.
 
-*True by definition.* Rank \#12941. MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG, math.AT. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#11355. MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG, math.AT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A degree-k differential character is an additive map h from smooth integral (k−1)-cycles to ℝ/ℤ. Its curvature is the k-form ω whose integral over each smooth integral k-chain C equals h(∂C) modulo integers.
 
@@ -2164,7 +2164,7 @@
 
 **Remember:** A symplectic 2-form is closed and nondegenerate, so Cartan's formula makes ℒ<sub>X<sub>H</sub></sub>ω = ι(X<sub>H</sub>)dω = 0 for every H.
 
-*True by definition.* Rank \#117. MSC 53D05 (Symplectic manifolds (general theory)), 37J06, 70G45. arXiv math.SG, math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2886. MSC 53D05 (Symplectic manifolds (general theory)), 37J06, 70G45. arXiv math.SG, math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A nondegenerate 2-form ω lets each smooth function H define a Hamiltonian vector field Vₕ by ι(Vₕ)ω = dH, where ι(V)ω means ω(V, ·). The form is symplectic when it is also closed, dω = 0.
 
@@ -2180,7 +2180,7 @@
 
 **Remember:** Darboux coordinates write any closed nondegenerate 2-form locally as Σ dx<sub>i</sub> ∧ dy<sub>i</sub>, leaving zero local invariants.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#470. MSC 53D05 (Symplectic manifolds (general theory)), 37J06, 37J39. arXiv math.SG, math.DS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#1645. MSC 53D05 (Symplectic manifolds (general theory)), 37J06, 37J39. arXiv math.SG, math.DS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A symplectic manifold is a manifold with a closed, nondegenerate 2-form ω. Darboux coordinates are local coordinates x₁, …, xₙ, y₁, …, yₙ in which ω = dx₁∧dy₁ + … + dxₙ∧dyₙ.
 
@@ -2198,7 +2198,7 @@
 
 **Remember:** Quotienting μ⁻¹(α) by stabilizer G\_α kills exactly the null directions of ω, yielding a symplectic quotient.
 
-*Rules out counterexamples.* Rank \#847. MSC 53D20 (Momentum maps; symplectic reduction), 70H33. arXiv math.SG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#2412. MSC 53D20 (Momentum maps; symplectic reduction), 70H33. arXiv math.SG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Let μ be an equivariant momentum map, a map to 𝔤\* that generates the action and satisfies μ(g·p) = Ad\*(g)μ(p). The reduced space at α in 𝔤\* is μ⁻¹(α)/Gα, where Gα is the subgroup of G that fixes α under the coadjoint action Ad\*.
 
@@ -2216,7 +2216,7 @@
 
 **Remember:** An invariant H has {Φ(ξ), H} = 0, so skew-symmetry gives {H, Φ(ξ)} = 0: the momentum map Φ is conserved at once.
 
-*True by definition.* Rank \#1152. MSC 53D20 (Momentum maps; symplectic reduction), 70H33. arXiv math.SG, math.MP. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2060. MSC 53D20 (Momentum maps; symplectic reduction), 70H33. arXiv math.SG, math.MP. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Hamiltonian Lie algebra action on a symplectic manifold assigns each element ξ a smooth function Φ(ξ) linearly. It satisfies {Φ(ξ),Φ(η)} = Φ(\[ξ,η\]) for all ξ and η, and ξ acts by the Hamiltonian vector field of Φ(ξ).
 
@@ -2234,7 +2234,7 @@
 
 **Remember:** Keeping \[ω<sub>t</sub>\] constant makes dω<sub>t</sub>/dt exact, so Moser's time-dependent flow pulls every ω<sub>t</sub> back to ω<sub>0</sub>.
 
-*Rules out counterexamples.* Rank \#1532. MSC 53D05 (Symplectic manifolds (general theory)). arXiv math.SG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Rules out counterexamples.* Rank \#3625. MSC 53D05 (Symplectic manifolds (general theory)). arXiv math.SG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A symplectic form is a closed nondegenerate two-form. A smooth path of symplectic forms ωₜ is cohomologous when every difference ωₜ − ωₛ is exact, that is, the derivative of a one-form.
 
@@ -2250,7 +2250,7 @@
 
 **Remember:** Defining θ\_α(v) = α(dπ(v)) on T\*M coordinate-freely makes every cotangent lift preserve both θ and ω = dθ.
 
-*True by definition. Confidence: medium.* Rank \#2061. MSC 53D05 (Symplectic manifolds (general theory)). arXiv math.SG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition. Confidence: medium.* Rank \#1733. MSC 53D05 (Symplectic manifolds (general theory)). arXiv math.SG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The tautological one-form θ on a cotangent bundle T\*M acts on a tangent vector v at a covector α by θ(v) = α(dπ(v)). Here π is the projection of T\*M to M, so θ feeds the projected vector to α itself. The canonical symplectic form is dθ.
 
@@ -2266,7 +2266,7 @@
 
 **Remember:** Equipping each coadjoint orbit O ⊂ 𝔤\* with the KKS form makes every transitive Hamiltonian space cover an orbit.
 
-*True by definition.* Rank \#2094. MSC 53D20 (Momentum maps; symplectic reduction), 22E60. arXiv math.SG, math.RT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#4286. MSC 53D20 (Momentum maps; symplectic reduction), 22E60. arXiv math.SG, math.RT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A coadjoint orbit O is an orbit of G in 𝔤\* under the coadjoint action, the dual of conjugation. Its Kirillov–Kostant–Souriau form is the unique symplectic form making the inclusion of O into 𝔤\* a momentum map. A momentum map μ for an action on (M, ω) satisfies d⟨μ, ξ⟩ = ω(ξ·p, ·), where ξ·p is the velocity of p under ξ.
 
@@ -2284,7 +2284,7 @@
 
 **Remember:** On a half-dimensional submanifold where ω = 0, ω identifies its normal bundle with T\*L, giving Weinstein's chart.
 
-*Makes the theorem clean to state or prove.* Rank \#2824. MSC 53D12 (Lagrangian submanifolds; Maslov index), 53D05. arXiv math.SG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#6577. MSC 53D12 (Lagrangian submanifolds; Maslov index), 53D05. arXiv math.SG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A symplectic manifold (M, ω) is a 2n-dimensional manifold with a closed 2-form ω that is nondegenerate at every point. A submanifold L is Lagrangian when it has dimension n and ω vanishes on its tangent spaces.
 
@@ -2304,7 +2304,7 @@
 
 **Remember:** Index-2 Floer cylinder moduli end in pairs of index-1 broken cylinders, so signed boundary counts force ∂² = 0.
 
-*Makes the theorem clean to state or prove.* Rank \#2860. MSC 53D40 (Symplectic aspects of Floer homology and cohomology), 57R58. arXiv math.SG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#6680. MSC 53D40 (Symplectic aspects of Floer homology and cohomology), 57R58. arXiv math.SG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Floer cylinder is a solution of Floer's equation on ℝ × S¹ that runs from one periodic orbit of a Hamiltonian to another. A broken Floer trajectory is a chain of Floer cylinders, each ending at the orbit where the next one starts. The Floer differential ∂ counts, up to translation along ℝ, the Floer cylinders from an orbit x to each orbit of index one less.
 
@@ -2322,7 +2322,7 @@
 
 **Remember:** Combining ω and Hamiltonian H into equivariantly closed ω + tH evaluates ∫ e<sup>(−tH)</sup> ωⁿ/n! purely at fixed points.
 
-*True by definition.* Rank \#2888. MSC 53D20 (Momentum maps; symplectic reduction), 55N91. arXiv math.SG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#7649. MSC 53D20 (Momentum maps; symplectic reduction), 55N91. arXiv math.SG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a circle action with Hamiltonian H on a symplectic manifold, the equivariant symplectic form is ω plus tH, up to sign. Here t is the coordinate on the Lie algebra of the circle.
 
@@ -2341,7 +2341,7 @@
 
 **Remember:** Restricting the tautological 1-form θ to UTM makes geodesic flow its Reeb flow, preserving Liouville volume.
 
-*True by definition.* Rank \#2927. MSC 53D25 (Geodesic flows in symplectic geometry and contact geometry), 53D10, 37D40. arXiv math.SG, math.DG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#2997. MSC 53D25 (Geodesic flows in symplectic geometry and contact geometry), 53D10, 37D40. arXiv math.SG, math.DG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** On the unit tangent bundle UTM = {(x, v) ∈ TM : \|v\|<sub>g</sub> = 1} of a Riemannian manifold, the metric induces a canonical contact 1-form θ<sub>u</sub>(V) = g(dπ(V), u) whose Reeb vector field is the geodesic spray.
 
@@ -2359,7 +2359,7 @@
 
 **Remember:** Monotone symplectic capacities giving πr² on balls and cylinders force r ≤ R whenever B(r) embeds into Z(R).
 
-*True by definition.* Rank \#3460. MSC 53D35 (Global theory of symplectic and contact manifolds). arXiv math.SG. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#5344. MSC 53D35 (Global theory of symplectic and contact manifolds). arXiv math.SG. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A normalized symplectic capacity gives each symplectic manifold of dimension 2n a size c in \[0,∞\]. If M embeds symplectically in N then c(M) ≤ c(N), and multiplying the form by a &gt; 0 multiplies c by a. The radius-r ball and the radius-r cylinder over a conjugate coordinate plane both have size πr².
 
@@ -2375,7 +2375,7 @@
 
 **Remember:** Endowing M × N with (−ω<sub>M</sub>) ⊕ ω<sub>N</sub> makes φ a symplectomorphism if and only if its graph is Lagrangian.
 
-*True by definition.* Rank \#3511. MSC 53D22 (Canonical transformations in symplectic and contact geometry). arXiv math.SG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#4977. MSC 53D22 (Canonical transformations in symplectic and contact geometry). arXiv math.SG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Lagrangian submanifold is a half-dimensional submanifold on which the symplectic form restricts to zero. On the product M × N, the difference form is the pullback of ω<sub>N</sub> minus the pullback of ω<sub>M</sub>.
 
@@ -2391,7 +2391,7 @@
 
 **Remember:** Generating HF(L₀, L₁) by L₀ ∩ L₁ forces HF(L, L) = 0 whenever L can be displaced, blocking Hamiltonian separation.
 
-*True by definition.* Rank \#3553. MSC 53D40 (Symplectic aspects of Floer homology and cohomology), 53D12. arXiv math.SG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#7553. MSC 53D40 (Symplectic aspects of Floer homology and cohomology), 53D12. arXiv math.SG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Lagrangian Floer cohomology HF(L₀,L₁) is the homology of a complex generated by the intersection points of L₀ and L₁. Its differential counts holomorphic strips, maps of ℝ × \[0,1\] with one edge on each Lagrangian.
 
@@ -2412,7 +2412,7 @@
 
 **Remember:** Since θ pulls back to β on graph(β), ω = dθ vanishes on graph(β) if and only if dβ = 0.
 
-*True by definition.* Rank \#4178. MSC 53D12 (Lagrangian submanifolds; Maslov index), 53D05. arXiv math.SG. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#8151. MSC 53D12 (Lagrangian submanifolds; Maslov index), 53D05. arXiv math.SG. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The tautological 1-form θ on T∗Q is the one 1-form whose pullback along the graph of every 1-form β on Q is β itself. The symplectic form on T∗Q is dθ.
 
@@ -2430,7 +2430,7 @@
 
 **Remember:** A contact hyperplane field ξ = ker α has nondegenerate dα on ξ, capping Legendrian submanifolds at dimension n.
 
-*True by definition.* Rank \#4751. MSC 53D10 (Contact manifolds (general theory)), 58A30. arXiv math.SG, math.DG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#7262. MSC 53D10 (Contact manifolds (general theory)), 58A30. arXiv math.SG, math.DG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A contact structure on a (2n + 1)-manifold is a hyperplane field ξ = ker α on which dα is nondegenerate. This is equivalent to the usual condition α∧(dα)ⁿ ≠ 0. So each hyperplane ξₚ with dα is a symplectic vector space, one with a nondegenerate antisymmetric form, of dimension 2n.
 
@@ -2448,7 +2448,7 @@
 
 **Remember:** Encoding Jacobi as the Schouten bracket \[π, π\] = 0 makes \[π, −\]² = 0 by graded Jacobi, defining Poisson cohomology.
 
-*True by definition. Confidence: medium.* Rank \#4791. MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids). arXiv math.SG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition. Confidence: medium.* Rank \#9046. MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids). arXiv math.SG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Poisson bivector is a bivector field π whose Schouten–Nijenhuis bracket with itself vanishes, \[π,π\] = 0. This bracket extends the Lie bracket of vector fields to multivector fields.
 
@@ -2466,7 +2466,7 @@
 
 **Remember:** Requiring ω(·, J·) to be a metric retracts compatible J onto convex metrics, making symplectic Chern classes unique.
 
-*True by definition.* Rank \#5699. MSC 53D05 (Symplectic manifolds (general theory)), 53C15. arXiv math.SG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#7882. MSC 53D05 (Symplectic manifolds (general theory)), 53C15. arXiv math.SG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An almost complex structure J is a field of linear maps on the tangent spaces with J² = −1. It is compatible with a symplectic form ω when ω(u, Jv) is a Riemannian metric.
 
@@ -2486,7 +2486,7 @@
 
 **Remember:** Defining action A<sub>H</sub>(γ) = −∫<sub>D</sub> ω − ∫ H(γ)dt makes 1-periodic orbits of X<sub>H</sub> precisely the critical points of A<sub>H</sub>.
 
-*Makes the theorem clean to state or prove.* Rank \#6397. MSC 53D40 (Symplectic aspects of Floer homology and cohomology), 37J46, 58E05. arXiv math.SG, math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#10197. MSC 53D40 (Symplectic aspects of Floer homology and cohomology), 37J46, 58E05. arXiv math.SG, math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The action functional of a Hamiltonian H is a function on contractible loops in M, each with a chosen disk that it bounds. Its value is minus the symplectic area of the disk minus the time integral of H along the loop, up to sign conventions.
 
@@ -2505,7 +2505,7 @@
 
 **Remember:** Dropping dω = 0 reduces Sp(2n, ℝ) to its maximal compact subgroup U(n), equating almost symplectic and almost complex.
 
-*True by definition.* Rank \#6436. MSC 53D15 (Almost contact and almost symplectic manifolds), 53D05, 32Q60. arXiv math.SG, math.DG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#9800. MSC 53D15 (Almost contact and almost symplectic manifolds), 53D05, 32Q60. arXiv math.SG, math.DG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An almost symplectic structure on a 2n-manifold is a nondegenerate 2-form, with no closedness condition. Equivalently, the tangent bundle gets transition maps in Sp(2n, ℝ), the group of linear maps that preserve a fixed nondegenerate 2-form.
 
@@ -2523,7 +2523,7 @@
 
 **Remember:** Integrating \[ω(X<sub>t</sub>, ·)\] ∈ H¹(M; ℝ) along isotopies identifies Hamiltonian diffeomorphisms as the zero-flux kernel.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#6489. MSC 53D35 (Global theory of symplectic and contact manifolds), 53D22. arXiv math.SG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#8972. MSC 53D35 (Global theory of symplectic and contact manifolds), 53D22. arXiv math.SG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The flux of a symplectic isotopy ψₜ with vector fields Xₜ is the class in H¹(M; ℝ) of the time integral of ω(Xₜ, ·). An isotopy is Hamiltonian when every ω(Xₜ, ·) is exact. A symplectomorphism is Hamiltonian when a Hamiltonian isotopy joins the identity to it.
 
@@ -2541,7 +2541,7 @@
 
 **Remember:** Twisting prequantum sections by square roots of canonical n-forms shifts Kähler oscillator levels to (n + ½)ħν.
 
-*Rules out counterexamples.* Rank \#6535. MSC 53D50 (Geometric quantization), 81S10. arXiv math.SG, math-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Rules out counterexamples.* Rank \#7995. MSC 53D50 (Geometric quantization), 81S10. arXiv math.SG, math-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A polarization picks half of the phase-space directions, and a quantum state must be constant along them. The half-form correction tensors the prequantum bundle by a square root of the polarization's canonical bundle, a bundle of n-forms on 2n-dimensional phase space. In the Kähler polarization of the plane this bundle is spanned by dz, and a quantum state becomes a holomorphic section times √dz.
 
@@ -2559,7 +2559,7 @@
 
 **Remember:** Maximal integral submanifolds of Hamiltonian fields form symplectic leaves where the Poisson bivector inverts.
 
-*Makes the theorem clean to state or prove.* Rank \#7221. MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids), 53C12. arXiv math.SG, math.DG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#2887. MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids), 53C12. arXiv math.SG, math.DG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A symplectic leaf of a Poisson manifold is a maximal connected immersed submanifold. At each point, its tangent space is spanned by the Hamiltonian vector fields there. The Hamiltonian vector field of f is the derivation g ↦ {f, g}.
 
@@ -2579,7 +2579,7 @@
 
 **Remember:** Defining symplectic eigenvalues as moduli of ±id<sub>j</sub> of ΩM uniquely diagonalizes positive quadratics under Sp(2n).
 
-*True by definition. Confidence: medium.* Rank \#7262. MSC 53D05 (Symplectic manifolds (general theory)), 15A21. arXiv math.SG. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition. Confidence: medium.* Rank \#11351. MSC 53D05 (Symplectic manifolds (general theory)), 15A21. arXiv math.SG. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Let M be a positive definite symmetric 2n × 2n matrix, and let Ω be the block matrix with rows (0, I) and (−I, 0). The eigenvalues of ΩM are ±i d₁, …, ±i dₙ, with each dⱼ &gt; 0. The numbers dⱼ are the symplectic eigenvalues of M (our own).
 
@@ -2597,7 +2597,7 @@
 
 **Remember:** Requiring the Reeb field to generate a free S¹-action makes Boothby–Wang quotients integral symplectic manifolds.
 
-*True by definition.* Rank \#8069. MSC 53D10 (Contact manifolds (general theory)), 53D05. arXiv math.SG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#10911. MSC 53D10 (Contact manifolds (general theory)), 53D05. arXiv math.SG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Reeb field R of a contact form α is fixed by α(R) = 1 and dα(R, ·) = 0. The weak definition calls α regular when the space of Reeb orbits is a manifold. The strong definition asks that R generate a free circle action.
 
@@ -2616,7 +2616,7 @@
 
 **Remember:** Requiring group multiplication to be a Poisson map differentiates to the Lie bialgebra cocycle on 𝔤.
 
-*Makes the theorem clean to state or prove.* Rank \#8113. MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids), 17B62. arXiv math.SG, math.QA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#5261. MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids), 17B62. arXiv math.SG, math.QA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Lie bialgebra is a Lie algebra 𝔤 with a Lie bracket on its dual 𝔤\*. Let δ: 𝔤 → 𝔤 ∧ 𝔤, the cobracket, be the transpose of that bracket. It must satisfy δ(\[x, y\]) = x · δ(y) − y · δ(x), where 𝔤 acts on 𝔤 ∧ 𝔤 by the adjoint action.
 
@@ -2637,7 +2637,7 @@
 
 **Remember:** A Delzant polytope has n edges at each vertex forming a ℤⁿ basis, classifying compact symplectic toric manifolds.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#8972. MSC 53D20 (Momentum maps; symplectic reduction), 52B20, 14M25. arXiv math.SG, math.CO. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples. Confidence: medium.* Rank \#11319. MSC 53D20 (Momentum maps; symplectic reduction), 52B20, 14M25. arXiv math.SG, math.CO. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A polytope in ℝⁿ is simple and rational when n edges meet at each vertex, each in the direction of an integer vector. A Delzant polytope is a simple rational polytope that is smooth: at each vertex the primitive edge vectors form a basis of the lattice ℤⁿ.
 
@@ -2656,7 +2656,7 @@
 
 **Remember:** Requiring all geodesics on S² to close with equal length defines Zoll surfaces, proving periodic flow need not be round.
 
-*Rules out counterexamples.* Rank \#9018. MSC 53D25 (Geodesic flows in symplectic geometry and contact geometry), 53C22. arXiv math.DG, math.SG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#10283. MSC 53D25 (Geodesic flows in symplectic geometry and contact geometry), 53C22. arXiv math.DG, math.SG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Zoll surface is a Riemannian 2-sphere (S², g) all of whose geodesics are simple closed curves of the same common length.
 
@@ -2674,7 +2674,7 @@
 
 **Remember:** A unitary connection of curvature iω/ħ makes Q(f) = −iħ∇<sub>X<sub>f</sub></sub> + f satisfy \[Q(f), Q(g)\] = iħ Q({f, g}) identically.
 
-*True by definition. Confidence: medium.* Rank \#9801. MSC 53D50 (Geometric quantization), 81S10. arXiv math.SG, math-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition. Confidence: medium.* Rank \#11514. MSC 53D50 (Geometric quantization), 81S10. arXiv math.SG, math-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A prequantum line bundle over (M,ω) is a Hermitian line bundle with a unitary connection ∇ of curvature iω/ħ in this convention. For smooth f, define X(f) by ι(X(f))ω = df and set Q(f) = −iħ∇ along X(f) plus multiplication by f.
 
@@ -2690,7 +2690,7 @@
 
 **Remember:** Pairing a hyperplane field Q, complex map J on Q, and transverse vector ξ reduces structure group to U(n) × 1 in dim 2n+1.
 
-*True by definition.* Rank \#9845. MSC 53D15 (Almost contact and almost symplectic manifolds), 53C15. arXiv math.DG, math.SG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#11248. MSC 53D15 (Almost contact and almost symplectic manifolds), 53C15. arXiv math.DG, math.SG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An almost contact structure on a (2n + 1)-dimensional manifold M is a triple (Q, J, ξ) consisting of a hyperplane distribution Q ⊂ TM, a linear complex structure J: Q → Q (J² = −I), and a transverse vector field ξ.
 
@@ -2708,7 +2708,7 @@
 
 **Remember:** A contact structure is ξ = ker α up to nonzero scale, making closed contact deformations isotopic by Gray.
 
-*Rules out counterexamples.* Rank \#11046. MSC 53D10 (Contact manifolds (general theory)), 57R17. arXiv math.SG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#12004. MSC 53D10 (Contact manifolds (general theory)), 57R17. arXiv math.SG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A contact structure on a (2n + 1)-manifold is a field ξ of tangent hyperplanes, locally ξ = ker α with α∧(dα)ⁿ nowhere zero. Only the hyperplanes count, so α is fixed only up to multiplication by a nowhere-zero function.
 
@@ -2727,7 +2727,7 @@
 
 **Remember:** Formal series fg + Σ ħᵏ B<sub>k</sub> with B₁ skew part i{f,g} quantize brackets without Hilbert-space obstructions.
 
-*Rules out counterexamples.* Rank \#11079. MSC 53D55 (Deformation quantization, star products), 81S10. arXiv math.SG, math.QA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#10305. MSC 53D55 (Deformation quantization, star products), 81S10. arXiv math.SG, math.QA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A differential star product is a unital associative formal product f ⋆ g = fg + ∑ ħᵏBₖ(f,g) on complex smooth functions. Each Bₖ, for k ≥ 1, is a bidifferential operator. The product quantizes a Poisson bracket when B₁(f,g) − B₁(g,f) = i{f,g}, with no condition on the higher terms.
 
@@ -2745,7 +2745,7 @@
 
 **Remember:** Hofer's norm infimizes ∫(max H − min H), and positive displacement energy of balls proves nondegeneracy on Ham(M).
 
-*True by definition.* Rank \#11493. MSC 53D35 (Global theory of symplectic and contact manifolds), 53D22. arXiv math.SG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#11685. MSC 53D35 (Global theory of symplectic and contact manifolds), 53D22. arXiv math.SG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A Hamiltonian diffeomorphism is the time-one map of the flow of a compactly supported, time-dependent function H. Its Hofer norm is the infimum, over all such H, of the time integral of max H − min H. The displacement energy e(A) of a set A is the infimum of the Hofer norms of maps that move A completely off itself.
 
@@ -2764,7 +2764,7 @@
 
 **Remember:** A Weinstein domain's Morse-gradient Liouville field expands ω, forcing stable manifolds to be isotropic of dim ≤ n.
 
-*True by definition.* Rank \#12664. MSC 53D42 (Symplectic field theory; contact homology), 57R17. arXiv math.SG, math.GT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#11069. MSC 53D42 (Symplectic field theory; contact homology), 57R17. arXiv math.SG, math.GT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A Weinstein domain is a compact symplectic manifold with a Liouville vector field X, whose time-t flow multiplies the symplectic form ω by eᵗ. The field X is gradient-like for a Morse function Ψ. So the flow expands ω while it climbs Ψ.
 
@@ -2782,7 +2782,7 @@
 
 **Remember:** Adding a Lie derivative to ∂g/∂t = −2Ric kills diffeomorphism degeneracy, turning Ricci flow into a parabolic PDE.
 
-*Makes the theorem clean to state or prove.* Rank \#647. MSC 53E20 (Ricci flows), 53C21, 35K45. arXiv math.DG, math.AP. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#2192. MSC 53E20 (Ricci flows), 53C21, 35K45. arXiv math.DG, math.AP. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Ricci flow evolves a Riemannian metric g by ∂g/∂t = −2 Ric(g). The Ricci–DeTurck flow adds to the right side the Lie derivative of g along a vector field W. Here W is the trace of the difference between the Levi-Civita connections of g and of a fixed background metric.
 
@@ -2800,7 +2800,7 @@
 
 **Remember:** Writing mean curvature flow as ∂F/∂t = ΔF lets the maximum principle trap hypersurfaces inside shrinking spheres.
 
-*True by definition.* Rank \#4841. MSC 53E10 (Flows related to mean curvature), 35K55. arXiv math.DG, math.AP. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#4372. MSC 53E10 (Flows related to mean curvature), 35K55. arXiv math.DG, math.AP. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Mean curvature flow of a closed hypersurface F(·,t) in ℝⁿ⁺¹ can be written ∂F/∂t = ΔF. Here Δ is the Laplace–Beltrami operator of the metric induced at time t. This agrees with the usual definition, because the Laplacian of the position of any submanifold is its mean curvature vector.
 
@@ -2818,7 +2818,7 @@
 
 **Remember:** Upgrading global symmetry to local G-invariance forces D = d + A, predicting gauge bosons and curvature F.
 
-*True by definition.* Rank \#346. MSC 53Z05 (Applications of differential geometry to physics), 53C05, 81T13. arXiv math.DG, hep-th. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#577. MSC 53Z05 (Applications of differential geometry to physics), 53C05, 81T13. arXiv math.DG, hep-th. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A gauge theory is a field theory whose Lagrangian is invariant under pointwise (local) transformations in a Lie group G, achieved by replacing ordinary derivatives with the gauge covariant derivative D<sub>A</sub> = d + A of a principal-bundle connection A.
 
@@ -2836,7 +2836,7 @@
 
 **Remember:** Modeling rolling or car steering as a non-integrable subbundle D ⊂ TM lets Lie brackets prove parallel-parking reachability.
 
-*True by definition.* Rank \#6586. MSC 53Z30 (Applications of differential geometry to engineering), 53C17, 70F25. arXiv math.DG, math.OC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#7263. MSC 53Z30 (Applications of differential geometry to engineering), 53C17, 70F25. arXiv math.DG, math.OC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A nonholonomic mechanical system has linear velocity constraints defined by a Pfaffian subbundle D ⊂ TM that is not Frobenius-integrable (so the constraints cannot be integrated to position equations).
 
@@ -2854,7 +2854,7 @@
 
 **Remember:** Viewing orthonormal k-frames XᵀX = I<sub>k</sub> as a homogeneous manifold replaces constrained matrix learning with geodesic descent.
 
-*Makes the theorem clean to state or prove.* Rank \#6624. MSC 53Z50 (Applications of differential geometry to data and computer science), 65K05, 53C30. arXiv math.DG, math.OC. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#6473. MSC 53Z50 (Applications of differential geometry to data and computer science), 65K05, 53C30. arXiv math.DG, math.OC. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The compact Stiefel manifold V<sub>k</sub>(ℝⁿ) = {X ∈ ℝ<sup>n×k</sup> : XᵀX = I<sub>k</sub>} ≅ O(n)/O(n − k) is the smooth homogeneous manifold of all ordered orthonormal k-frames in ℝⁿ.
 
@@ -2872,7 +2872,7 @@
 
 **Remember:** Mapping data to scaled graph-diffusion eigenvectors makes Euclidean distance match intrinsic diffusion distance.
 
-*True by definition.* Rank \#7303. MSC 53Z50 (Applications of differential geometry to data and computer science), 58J50, 68T09. arXiv math.DG, cs.LG. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#10003. MSC 53Z50 (Applications of differential geometry to data and computer science), 58J50, 68T09. arXiv math.DG, cs.LG. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A diffusion map embeds a point cloud sampled from an unknown submanifold M ⊂ ℝ<sup>D</sup> into ℝ<sup>k</sup> using the top nontrivial eigenfunctions (λ<sub>1</sub><sup>t</sup> ψ<sub>1</sub>(x), …, λ<sub>k</sub><sup>t</sup> ψ<sub>k</sub>(x)) of a normalized graph Markov diffusion operator approximating the heat kernel on M.
 
@@ -2890,7 +2890,7 @@
 
 **Remember:** Two-parameter eigenvalue degeneracies form codimension-2 seams inducing π Berry phase and ultrafast funnels.
 
-*True by definition.* Rank \#9061. MSC 53Z15 (Applications of differential geometry to chemistry), 81V55. arXiv math.DG, physics.chem-ph. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#9200. MSC 53Z15 (Applications of differential geometry to chemistry), 81V55. arXiv math.DG, physics.chem-ph. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A conical intersection is a codimension-2 seam (dimension 3N − 8 for N atoms) in nuclear configuration space where two Born–Oppenheimer potential energy surfaces meet conically in the remaining 2D branching plane.
 
@@ -2908,7 +2908,7 @@
 
 **Remember:** Modding out translation, scale, and rotation turns biological landmark sets into a Riemannian shape manifold for statistics.
 
-*Makes the theorem clean to state or prove.* Rank \#10448. MSC 53Z10 (Applications of differential geometry to biology), 53C30, 62H35. arXiv math.DG, stat.ME. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#10356. MSC 53Z10 (Applications of differential geometry to biology), 53C30, 62H35. arXiv math.DG, stat.ME. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In statistical shape analysis (Kendall's shape space), the shape of k labeled landmarks in ℝ<sup>m</sup> is the equivalence class of configurations after removing translation, uniform scaling, and rotation, endowed with the quotient Riemannian (Procrustes) metric.
 
@@ -2926,7 +2926,7 @@
 
 **Remember:** Imposing rank-3 lattice periodicity on H = 0 surfaces gives gyroid and Schwarz phases minimizing interfacial area.
 
-*True by definition.* Rank \#10486. MSC 53Z15 (Applications of differential geometry to chemistry), 53A10. arXiv math.DG, cond-mat.soft. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7440. MSC 53Z15 (Applications of differential geometry to chemistry), 53A10. arXiv math.DG, cond-mat.soft. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A triply periodic minimal surface (TPMS) is a minimal surface (zero mean curvature H = 0) in ℝ³ invariant under a rank-3 lattice of translations, dividing space into two interpenetrating labyrinths.
 
@@ -2944,7 +2944,7 @@
 
 **Remember:** Separating C¹ short maps from smooth free embeddings lets every Riemannian manifold embed isometrically in some ℝ<sup>N</sup>.
 
-*Makes the theorem clean to state or prove.* Rank \#1042. MSC 53C42 (Differential geometry of immersions (minimal, prescribed curvature, tight, etc.)), 53C21. arXiv math.DG, math.AP. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#4748. MSC 53C42 (Differential geometry of immersions (minimal, prescribed curvature, tight, etc.)), 53C21. arXiv math.DG, math.AP. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An isometric embedding of a Riemannian manifold (M, g) into ℝ<sup>N</sup> is a smooth (or C¹) embedding f: M → ℝ<sup>N</sup> whose induced Euclidean metric f\*g<sub>Euc</sub> equals g, i.e., every curve keeps its exact arc length.
 
@@ -2962,7 +2962,7 @@
 
 **Remember:** Defining ADM mass as a flux integral at infinity on asymptotically flat slices makes positive gravitational energy a theorem.
 
-*Makes the theorem clean to state or prove.* Rank \#1791. MSC 53C21 (Methods of global Riemannian geometry, including PDE methods; curvature restrictions), 83C40. arXiv math.DG, gr-qc. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#5872. MSC 53C21 (Methods of global Riemannian geometry, including PDE methods; curvature restrictions), 83C40. arXiv math.DG, gr-qc. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An asymptotically flat Riemannian 3-manifold approaches Euclidean ℝ³ at infinity fast enough that its Arnowitt–Deser–Misner (ADM) mass m = (1/16π) lim<sub>r→∞</sub> ∫<sub>S<sub>r</sub></sub> (∂j g{ij} − ∂i g{jj}) dS<sup>i</sup> converges to a coordinate-invariant number.
 
@@ -2980,7 +2980,7 @@
 
 **Remember:** Requiring Ric = λg on a Kähler manifold reduces existence to c₁ &lt; 0, c₁ = 0 (Calabi–Yau), or K-polystability when c₁ &gt; 0.
 
-*Makes the theorem clean to state or prove.* Rank \#1818. MSC 53C25 (Special Riemannian manifolds (Einstein, Sasakian, etc.)), 53C55, 32Q20. arXiv math.DG, math.AG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#4016. MSC 53C25 (Special Riemannian manifolds (Einstein, Sasakian, etc.)), 53C55, 32Q20. arXiv math.DG, math.AG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Kähler–Einstein metric on a complex manifold is a Kähler metric satisfying Ric(g) = λg for a constant λ ∈ ℝ, forcing the first Chern class c₁(M) to have definite sign (negative, zero, or positive).
 
@@ -2998,7 +2998,7 @@
 
 **Remember:** Defining special Lagrangians by ω\|<sub>L</sub> = 0 and Im(Ω)\|<sub>L</sub> = 0 makes Re(Ω) calibrate them, proving homological minimality.
 
-*True by definition.* Rank \#4490. MSC 53C38 (Calibrations and calibrated geometries), 53D12. arXiv math.DG, math.SG. Level 4: research. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#12314. MSC 53C38 (Calibrations and calibrated geometries), 53D12. arXiv math.DG, math.SG. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** On a Calabi–Yau n-fold (X, ω, Ω) with normalized holomorphic volume form Ω, a special Lagrangian submanifold is a real n-dimensional submanifold calibrated by Re(Ω)—equivalently, ω\|<sub>L</sub> = 0 and Im(Ω)\|<sub>L</sub> = 0.
 
@@ -3016,7 +3016,7 @@
 
 **Remember:** Projectivizing solutions of the conformal twistor equation turns 4D self-dual geometry into holomorphic data on ℂℙ³.
 
-*Makes the theorem clean to state or prove.* Rank \#5174. MSC 53C28 (Twistor methods in differential geometry), 32L25. arXiv math.DG, hep-th. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#3628. MSC 53C28 (Twistor methods in differential geometry), 32L25. arXiv math.DG, hep-th. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** Penrose's twistor space 𝕋 is the 4-dimensional complex vector space of solutions to the twistor equation ∇<sub>A′(A</sub>Ω<sub>B)</sub> = 0 on Minkowski space (or the complex 3-fold of compatible orthogonal complex structures on a self-dual Riemannian 4-manifold).
 
@@ -3034,7 +3034,7 @@
 
 **Remember:** A closed, coclosed octonionic 3-form φ on a 7-manifold restricts holonomy to G₂, giving calibrations and Ric = 0.
 
-*True by definition.* Rank \#5219. MSC 53C29 (Issues of holonomy in differential geometry), 53C38. arXiv math.DG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6857. MSC 53C29 (Issues of holonomy in differential geometry), 53C38. arXiv math.DG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A G₂-manifold (Joyce manifold) is a 7-dimensional Riemannian manifold whose holonomy group lies in the exceptional Lie group G₂ = Aut(𝕆), equivalently carrying a parallel nondegenerate associative 3-form φ (meaning dφ = 0 and d(⋆φ) = 0).
 
@@ -3052,7 +3052,7 @@
 
 **Remember:** Realizing an n-conformal manifold as the null boundary of a Ricci-flat (n+2)-metric linearizes conformal invariants.
 
-*Makes the theorem clean to state or prove.* Rank \#6016. MSC 53C18 (Conformal structures on manifolds), 53A31. arXiv math.DG. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#12867. MSC 53C18 (Conformal structures on manifolds), 53A31. arXiv math.DG. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Fefferman–Graham ambient construction embeds the metric bundle of an n-dimensional conformal manifold (M, \[g\]) as a null hypersurface in an (n + 2)-dimensional pseudo-Riemannian manifold with a homogeneous Ricci-flat ambient metric g̃.
 
@@ -3070,7 +3070,7 @@
 
 **Remember:** A closed 2-surface whose outgoing and ingoing light rays both converge forces null geodesic incompleteness.
 
-*Makes the theorem clean to state or prove.* Rank \#6949. MSC 53C50 (Global differential geometry of Lorentz manifolds, manifolds with indefinite metrics), 83C75. arXiv gr-qc, math.DG. Level 4: research. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#5259. MSC 53C50 (Global differential geometry of Lorentz manifolds, manifolds with indefinite metrics), 83C75. arXiv gr-qc, math.DG. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A closed trapped surface in a 4D spacetime is a compact spacelike 2-surface without boundary whose future-directed outgoing and ingoing orthogonal null geodesic congruences both have strictly negative expansion (decreasing area).
 
@@ -3089,7 +3089,7 @@
 
 **Remember:** Gauge-fixing d\*a = 0 makes the curvature equation elliptic, so small L<sup>n/2</sup> curvature bounds Sobolev norms of a.
 
-*Makes the theorem clean to state or prove.* Rank \#8418. MSC 53C07 (Special connections and metrics on vector bundles (Hermite-Einstein, Yang-Mills)), 58E15, 81T13. arXiv math.DG, math.AP. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#11855. MSC 53C07 (Special connections and metrics on vector bundles (Hermite-Einstein, Yang-Mills)), 58E15, 81T13. arXiv math.DG, math.AP. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A connection d + a over a ball is in Coulomb gauge when d\*a = 0. Uhlenbeck proved that if the curvature is small in Lⁿᐟ², the critical norm, a gauge change puts the connection in Coulomb gauge. Then, for n/2 ≤ p &lt; n, the W¹,ᵖ norm of a is at most a constant times the Lᵖ norm of the curvature.
 
@@ -3107,7 +3107,7 @@
 
 **Remember:** RCD(K, N) combines Wasserstein entropy convexity with quadratic Cheeger energy, surviving Gromov–Hausdorff limits.
 
-*Makes the theorem clean to state or prove.* Rank \#9393. MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 53C21, 49Q22. arXiv math.DG, math.MG. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#11502. MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 53C21, 49Q22. arXiv math.DG, math.MG. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A complete separable geodesic metric measure space is RCD(K,N) if it satisfies the Lott–Sturm–Villani condition CD(K,N) and its Cheeger energy Ch is quadratic. CD(K,N) is a convexity condition on entropy along optimal transport of measures. The Cheeger energy extends the Dirichlet energy, and quadratic means Ch(f+g) + Ch(f−g) = 2Ch(f) + 2Ch(g) for all f, g of finite energy.
 
@@ -3128,7 +3128,7 @@
 
 **Remember:** Associating a rank-(n+2) bundle to the conformal Cartan connection turns conformal PDEs into parallel-tractor equations.
 
-*Makes the theorem clean to state or prove.* Rank \#10133. MSC 53C18 (Conformal structures on manifolds), 53B15. arXiv math.DG. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#13452. MSC 53C18 (Conformal structures on manifolds), 53B15. arXiv math.DG. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** The standard tractor bundle on an n-dimensional conformal manifold is the rank-(n + 2) vector bundle associated to the normal conformal Cartan connection via the defining representation of O(n + 1, 1), endowed with a canonical linear tractor connection and bundle metric.
 
@@ -3146,7 +3146,7 @@
 
 **Remember:** The mod 2 Clifford-Dirac index α(M) ∈ ℤ/2 is metric-invariant, so α(M) ≠ 0 obstructs positive scalar curvature.
 
-*True by definition. Confidence: medium.* Rank \#10176. MSC 53C27 (Spin and Spin<sup>c</sup> geometry), 58J20, 53C21. arXiv math.DG, math.GT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*True by definition. Confidence: medium.* Rank \#2193. MSC 53C27 (Spin and Spin<sup>c</sup> geometry), 58J20, 53C21. arXiv math.DG, math.GT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Let M be a closed spin manifold of dimension 8k + 1 or 8k + 2. Hitchin's invariant α(M) in ℤ/2 is the mod 2 index of the real Clifford-linear Dirac operator. It is the parity of a suitable dimension of the space of harmonic spinors, the solutions of Dψ = 0.
 
@@ -3164,7 +3164,7 @@
 
 **Remember:** Defining 3-Sasakian manifolds by hyperkähler cones dr² + r²g makes them Ricci-flat-cone slices, hence Einstein.
 
-*True by definition.* Rank \#10780. MSC 53C25 (Special Riemannian manifolds (Einstein, Sasakian, etc.)), 53D10. arXiv math.DG, math.SG. Level 4: research. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#12009. MSC 53C25 (Special Riemannian manifolds (Einstein, Sasakian, etc.)), 53D10. arXiv math.DG, math.SG. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Riemannian manifold (M, g) is Sasakian when its metric cone (0, ∞) × M, with metric dr² + r²g, is Kähler. It is 3-Sasakian when the cone is hyperkähler, Kähler for three complex structures I, J, K with IJ = K.
 
@@ -3184,7 +3184,7 @@
 
 **Remember:** Quotienting paths by rank-≤1 thin homotopies makes connection holonomy a functor from paths to G-torsors.
 
-*Makes the theorem clean to state or prove.* Rank \#11317. MSC 53C05 (Connections (general theory)), 58H05. arXiv math.DG, math.CT. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#4684. MSC 53C05 (Connections (general theory)), 58H05. arXiv math.DG, math.CT. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Two paths with the same endpoints are thinly homotopic when a smooth homotopy with fixed endpoints and differential of rank at most one joins them. Such a homotopy sweeps out no area. The path groupoid of X has points as objects, smooth paths constant near their endpoints modulo thin homotopy as arrows, and concatenation as composition.
 
@@ -3203,7 +3203,7 @@
 
 **Remember:** Expressing Alexandrov curvature ≥ 0 as a pure four-point distance inequality makes it closed under metric limits.
 
-*True by definition. Confidence: medium.* Rank \#11959. MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 51F99. arXiv math.MG. Level 4: research. Mechanism: Test Against Probes.
+*True by definition. Confidence: medium.* Rank \#12673. MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 51F99. arXiv math.MG. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** A length space is a metric space in which distance is the infimum of path lengths. A complete length space has nonnegative Alexandrov curvature if every four points p, x, y, z satisfy one inequality among their six distances. The inequality is 3(\|px\|² + \|py\|² + \|pz\|²) ≥ \|xy\|² + \|yz\|² + \|zx\|².
 
@@ -3221,7 +3221,7 @@
 
 **Remember:** Taking uniform limits of smooth metrics with bounded ∫\|K\| lets any measure of mass 2πχ arise conformally.
 
-*Makes the theorem clean to state or prove.* Rank \#12214. MSC 53C45 (Global surface theory (convex surfaces à la A. D. Aleksandrov)), 53C23. arXiv math.DG, math.MG. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#12942. MSC 53C45 (Global surface theory (convex surfaces à la A. D. Aleksandrov)), 53C23. arXiv math.DG, math.MG. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A metric of bounded integral curvature on a closed surface is an intrinsic metric that is a uniform limit of smooth Riemannian distances. The total absolute Gaussian curvature of these Riemannian metrics must stay bounded. The curvature measure of the limit is the weak limit of their curvature measures, and it may have atoms at cone points.
 
@@ -3239,7 +3239,7 @@
 
 **Remember:** Defining a singular foliation as a bracket-closed C∞(M)-module guarantees a minimal holonomy groupoid.
 
-*Makes the theorem clean to state or prove.* Rank \#12410. MSC 53C12 (Foliations (differential geometric aspects)), 58H05. arXiv math.DG. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#12861. MSC 53C12 (Foliations (differential geometric aspects)), 58H05. arXiv math.DG. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A singular foliation on a smooth manifold M is a C∞(M)-submodule F of the compactly supported smooth vector fields on M. It must be locally finitely generated and closed under the Lie bracket.
 
@@ -3258,7 +3258,7 @@
 
 **Remember:** An enlargeable spin manifold admits ε-contracting maps to Sⁿ, contradicting Lichnerowicz's Dirac lower bound.
 
-*Makes the theorem clean to state or prove.* Rank \#12589. MSC 53C21 (Methods of global Riemannian geometry, including PDE methods; curvature restrictions), 58J22. arXiv math.DG, math.KT. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#1501. MSC 53C21 (Methods of global Riemannian geometry, including PDE methods; curvature restrictions), 58J22. arXiv math.DG, math.KT. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A closed oriented Riemannian n-manifold is enlargeable if, for every ε &gt; 0, some spin covering space has an ε-contracting map to the unit n-sphere. An ε-contracting map is smooth and multiplies distances, measured in the pulled-back metric, by at most ε. The map must have nonzero degree and be constant outside a compact set.
 
@@ -3278,7 +3278,7 @@
 
 **Remember:** Packing all S² complex structures of a hyperkähler manifold into M × ℂP¹ converts its metric into holomorphic data.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12606. MSC 53C26 (Hyper-Kähler and quaternionic Kähler geometry, \`\`special'' geometry), 53C28. arXiv math.DG, math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13476. MSC 53C26 (Hyper-Kähler and quaternionic Kähler geometry, \`\`special'' geometry), 53C28. arXiv math.DG, math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** The twistor space Z of a hyperkähler 4k-manifold M is M × S², where S² is the sphere of structures aI + bJ + cK. Its complex structure is L on the fibre over L and the standard one on S² = ℂP¹. On ℂP¹, O(m) is the line bundle whose sections are polynomials of degree m in the coordinate ζ.
 
@@ -3296,7 +3296,7 @@
 
 **Remember:** Maximal isotropic Courant-involutive subbundles of TM ⊕ T\*M capture closed 2-forms and Poisson bivectors as graphs.
 
-*Makes the theorem clean to state or prove.* Rank \#5257. MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids), 53D05. arXiv math.SG, math.DG. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#9333. MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids), 53D05. arXiv math.SG, math.DG. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Dirac structure on M is a subbundle of TM ⊕ T\*M, maximal isotropic for ⟨(v, α), (w, β)⟩ = α(w) + β(v). It must also be closed under the Courant bracket. This bracket on pairs combines the Lie bracket of vector fields with Lie derivatives of forms.
 
@@ -3314,7 +3314,7 @@
 
 **Remember:** Viewing Φ ∈ H⁰(End(F) ⊗ K) as a covector on bundle moduli embeds T\*N densely into Hitchin's integrable system.
 
-*True by definition.* Rank \#5299. MSC 53D30 (Symplectic structures of moduli spaces), 14H60, 37J35. arXiv math.AG, math.SG. Level 4: research. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#9878. MSC 53D30 (Symplectic structures of moduli spaces), 14H60, 37J35. arXiv math.AG, math.SG. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** Over a Riemann surface of genus g ≥ 2, a Higgs field on a bundle F is a holomorphic section Φ of End(F) ⊗ K. Here K is the bundle of (1,0)-forms, and F is stable when proper subbundles have smaller degree per rank.
 
@@ -3332,7 +3332,7 @@
 
 **Remember:** Allowing nodal domains with finite automorphisms compactifies curve moduli so Gromov–Witten counts are invariant.
 
-*Makes the theorem clean to state or prove.* Rank \#6067. MSC 53D45 (Gromov-Witten invariants, quantum cohomology, Frobenius manifolds). arXiv math.SG. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#7823. MSC 53D45 (Gromov-Witten invariants, quantum cohomology, Frobenius manifolds). arXiv math.SG. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A stable holomorphic map is a holomorphic map from a connected nodal curve with distinct smooth marked points. It has only finitely many automorphisms that preserve the map and fix each mark. So every constant sphere component carries at least three special points, counting marks and node branches.
 
@@ -3348,7 +3348,7 @@
 
 **Remember:** Adding z(X ∗ Y) to the flat connection on H\*(M) makes WDVV associativity equivalent to flatness for all z.
 
-*Makes the theorem clean to state or prove.* Rank \#6111. MSC 53D45 (Gromov-Witten invariants, quantum cohomology, Frobenius manifolds), 14N35. arXiv math.SG, math.AG. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#11198. MSC 53D45 (Gromov-Witten invariants, quantum cohomology, Frobenius manifolds), 14N35. arXiv math.SG, math.AG. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Dubrovin connection on the cohomology space H adds z times quantum multiplication to the flat connection. It sends Y along X to ∂Y/∂X + z X∗Y, where the product comes from a potential, the generating function of genus-zero invariants.
 
@@ -3366,7 +3366,7 @@
 
 **Remember:** Requiring m\*ω = pr₁\*ω + pr₂\*ω on a symplectic groupoid equips its base uniquely with a Poisson structure.
 
-*Makes the theorem clean to state or prove.* Rank \#7658. MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids), 22A22. arXiv math.SG, math.DG. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#12044. MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids), 22A22. arXiv math.SG, math.DG. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A symplectic groupoid is a Lie groupoid with a symplectic form on its arrows that is multiplicative. On composable pairs, its pullback by multiplication is the sum of its pullbacks by the two projections. An anti-Poisson map reverses the sign of brackets.
 
@@ -3384,7 +3384,7 @@
 
 **Remember:** Taking sup\_φ ∫ d(φ(a)α) in symplectizations ℝ × M ensures finite-energy punctures asymptote to closed Reeb orbits.
 
-*Makes the theorem clean to state or prove.* Rank \#7703. MSC 53D42 (Symplectic field theory; contact homology), 37J46. arXiv math.SG. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#10463. MSC 53D42 (Symplectic field theory; contact homology), 37J46. arXiv math.SG. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Let u = (a, f) be a holomorphic curve in the symplectization ℝ × M of a contact manifold with contact form α. Its Hofer energy is the supremum, over increasing functions φ from ℝ to \[0, 1\], of the integral of d(φ(a)α) over u. Unlike the area for d(eᵗα), it is finite on cylinders over closed Reeb orbits.
 
@@ -3404,7 +3404,7 @@
 
 **Remember:** Assigning a closed formal 2-form class \[Ω\]/ħ ∈ \[ω\]/ħ + H²(M)\[\[ħ\]\] classifies every symplectic star product.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#7753. MSC 53D55 (Deformation quantization, star products). arXiv math.SG, math.QA. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10697. MSC 53D55 (Deformation quantization, star products). arXiv math.SG, math.QA. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A star product on a symplectic manifold M is an associative product on formal series in ħ that deforms the product of functions. Fedosov's construction builds one from a symplectic connection and a series Ω = ω + ħΩ₁ + ħ²Ω₂ + ⋯ of closed 2-forms. The Fedosov class of that product is \[Ω\]/ħ, an element of \[ω\]/ħ + H²(M)\[\[ħ\]\].
 
@@ -3424,7 +3424,7 @@
 
 **Remember:** L∞ quasi-isomorphisms transport Maurer–Cartan solutions across dg Lie algebras, giving star products for any π.
 
-*Makes the theorem clean to state or prove.* Rank \#8465. MSC 53D55 (Deformation quantization, star products), 16E40, 17B55. arXiv math.QA, math.KT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#9947. MSC 53D55 (Deformation quantization, star products), 16E40, 17B55. arXiv math.QA, math.KT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** An L∞ morphism between differential graded Lie algebras is a sequence of multilinear maps that respects brackets and differentials up to coherent homotopies. Its first map is a chain map, and the morphism is a quasi-isomorphism if this map is an isomorphism on cohomology. A Maurer–Cartan element is a degree-one x with dx + ½\[x,x\] = 0.
 
@@ -3442,7 +3442,7 @@
 
 **Remember:** Encoding L ⊂ T\*N via a generating function quadratic at infinity bounds \#(L ∩ N) by cup-length(N) + 1.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9429. MSC 53D12 (Lagrangian submanifolds; Maslov index), 58E05. arXiv math.SG. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12095. MSC 53D12 (Lagrangian submanifolds; Maslov index), 58E05. arXiv math.SG. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A generating function for a Lagrangian L in T\*N is a function S(q, ξ) on N × ℝᵏ. The map (q, ξ) ↦ (q, ∂S/∂q) sends the set where ∂S/∂ξ = 0 one-to-one onto L. S is quadratic at infinity if it equals a fixed nondegenerate quadratic form in ξ outside a compact set.
 
@@ -3460,7 +3460,7 @@
 
 **Remember:** Counting holomorphic (d+1)-gons gives A∞ maps μᵈ whose boundary breaking forces associativity on cohomology.
 
-*True by definition. Confidence: medium.* Rank \#10819. MSC 53D37 (Symplectic aspects of mirror symmetry, homological mirror symmetry, and Fukaya category), 18G70. arXiv math.SG. Level 4: research. Mechanism: Keep Derived Higher Data.
+*True by definition. Confidence: medium.* Rank \#9817. MSC 53D37 (Symplectic aspects of mirror symmetry, homological mirror symmetry, and Fukaya category), 18G70. arXiv math.SG. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The Fukaya category is an A∞ category whose objects are Lagrangian submanifolds and whose maps μᵈ count holomorphic polygons with d + 1 corners. Lagrangian submanifolds are half-dimensional submanifolds on which the symplectic form vanishes. The A∞ relations are identities among the μᵈ, with one term for each way a family of polygons can break in two.
 
@@ -3478,7 +3478,7 @@
 
 **Remember:** Two commuting generalized complex structures with −𝒥₁𝒥₂ &gt; 0 cleanly encode bihermitian metrics with torsion.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10863. MSC 53D18 (Generalized geometries (à la Hitchin)), 53C55. arXiv math.DG. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11857. MSC 53D18 (Generalized geometries (à la Hitchin)), 53C55. arXiv math.DG. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A generalized Kähler structure is a pair of commuting generalized complex structures 𝒥₁ and 𝒥₂. The product −𝒥₁𝒥₂ must be a positive definite metric on TM ⊕ T\*M.
 
@@ -3497,7 +3497,7 @@
 
 **Remember:** An integrable orthogonal map 𝒥² = −1 on TM ⊕ T\*M interpolates smoothly between symplectic and complex structures.
 
-*Makes the theorem clean to state or prove.* Rank \#12880. MSC 53D18 (Generalized geometries (à la Hitchin)), 53D05, 32G07. arXiv math.DG, math.SG. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#8762. MSC 53D18 (Generalized geometries (à la Hitchin)), 53D05, 32G07. arXiv math.DG, math.SG. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A generalized complex structure is a map 𝒥 of TM ⊕ T\*M with 𝒥² = −1 that preserves the pairing. Its +i eigenbundle L, a subbundle of the complexified bundle, must be closed under the Courant bracket. So integrability is one bracket condition on L, whatever kind of structure 𝒥 comes from.
 
@@ -3518,7 +3518,7 @@
 
 **Remember:** Goldman's cup-product symplectic form turns geodesic length's Hamiltonian flow into Fenchel–Nielsen twists.
 
-*True by definition. Confidence: medium.* Rank \#12895. MSC 53D30 (Symplectic structures of moduli spaces), 30F60, 57K20. arXiv math.SG, math.GT. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition. Confidence: medium.* Rank \#11883. MSC 53D30 (Symplectic structures of moduli spaces), 30F60, 57K20. arXiv math.SG, math.GT. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** View the Teichmüller space of a closed surface S of genus g ≥ 2 as a space of representations ρ of the fundamental group of S in PSL<sub>2</sub>(ℝ), up to conjugation. Its tangent space at ρ is the first cohomology group of S with coefficients in the Lie algebra of PSL<sub>2</sub>(ℝ), twisted by ρ. Goldman's symplectic form pairs two such classes by the cup product, followed by the Killing form on the Lie algebra and by evaluation on the fundamental class of S.
 
@@ -3538,7 +3538,7 @@
 
 **Remember:** Expanding a surface outward at speed 1/H makes Hawking mass monotone under R ≥ 0, proving the Penrose inequality.
 
-*Makes the theorem clean to state or prove.* Rank \#1855. MSC 53E10 (Flows related to mean curvature), 53C21, 83C40. arXiv math.DG, gr-qc. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#8751. MSC 53E10 (Flows related to mean curvature), 53C21, 83C40. arXiv math.DG, gr-qc. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Inverse mean curvature flow (IMCF) evolves an immersed hypersurface with nonzero mean curvature H &gt; 0 outward along its normal with speed 1/H, i.e., ∂F/∂t = −H/\|H\|² (or weakly via level sets of a degenerate elliptic p-harmonic limit).
 
@@ -3556,7 +3556,7 @@
 
 **Remember:** Requiring balls with \|Rm\| ≤ r⁻² to have volume ≥ κrⁿ prevents collapse and feeds into Hamilton's compactness.
 
-*Rules out counterexamples.* Rank \#2395. MSC 53E20 (Ricci flows), 53C21. arXiv math.DG. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#8198. MSC 53E20 (Ricci flows), 53C21. arXiv math.DG. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Ricci flow is κ-noncollapsed at scale ρ if every ball of radius r &lt; ρ with \|Rm\| ≤ r⁻² has volume at least κrⁿ. Here Rm is the curvature tensor, bounded on the whole ball, and n is the dimension.
 
@@ -3574,7 +3574,7 @@
 
 **Remember:** Adding a Lie-derivative term Ric + ½ℒ<sub>V</sub> g = λg defines Ricci solitons, the exact self-similar blow-up limits of Ricci flow.
 
-*True by definition.* Rank \#2434. MSC 53E20 (Ricci flows), 53C25. arXiv math.DG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8969. MSC 53E20 (Ricci flows), 53C25. arXiv math.DG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A complete Riemannian manifold (M, g) is a Ricci soliton if Ric(g) + ½ℒ<sub>V</sub> g = λg for a constant λ ∈ ℝ and smooth vector field V (and a gradient Ricci soliton when V = ∇f, so Ric + ∇²f = λg).
 
@@ -3592,7 +3592,7 @@
 
 **Remember:** Restricting Ricci flow to Kähler metrics preserves dω = 0 and collapses the flow to a scalar Monge–Ampère PDE.
 
-*True by definition.* Rank \#3871. MSC 53E30 (Flows related to complex manifolds (e.g., Kähler-Ricci flows, Chern-Ricci flows)), 32Q20. arXiv math.DG, math.AG. Level 4: research. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#8604. MSC 53E30 (Flows related to complex manifolds (e.g., Kähler-Ricci flows, Chern-Ricci flows)), 32Q20. arXiv math.DG, math.AG. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Kähler–Ricci flow on a complex manifold evolves a Kähler form by ∂ω/∂t = −Ric(ω) (or normalized −Ric(ω) ± ω), reducing via the ∂∂̄-lemma to a scalar parabolic complex Monge–Ampère equation for the Kähler potential.
 
@@ -3610,7 +3610,7 @@
 
 **Remember:** In Kähler–Einstein spaces, mean curvature flow keeps ω\|<sub>L</sub> = 0 intact and seeks special Lagrangians in a class.
 
-*True by definition.* Rank \#5340. MSC 53E50 (Flows related to symplectic and contact structures), 53E10, 53D12. arXiv math.DG, math.SG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8195. MSC 53E50 (Flows related to symplectic and contact structures), 53E10, 53D12. arXiv math.DG, math.SG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Lagrangian mean curvature flow is the mean curvature flow ∂F/∂t = H applied to a Lagrangian submanifold L in a Kähler–Einstein (especially Calabi–Yau) manifold, where the mean curvature 1-form ω(H, ·) is closed.
 
@@ -3628,7 +3628,7 @@
 
 **Remember:** Defining entropy λ(M) as sup of Gaussian area over all centers and scales makes λ monotone under mean curvature flow.
 
-*True by definition.* Rank \#6151. MSC 53E10 (Flows related to mean curvature), 49Q20. arXiv math.DG. Level 4: research. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#10186. MSC 53E10 (Flows related to mean curvature), 49Q20. arXiv math.DG. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Gaussian area of a k-dimensional submanifold M of ℝᴺ at center x₀ and scale t₀ &gt; 0 is (4πt₀)⁻ᵏᐟ² ∫ exp(−\|x − x₀\|²/4t₀) over M. The Colding–Minicozzi entropy λ(M) is the supremum of these over all centers and scales. It is a supremum of the quantities in Huisken's monotonicity formula.
 
@@ -3646,7 +3646,7 @@
 
 **Remember:** Diffusion stays inside invariant convex curvature cones, reducing Ricci flow curvature preservation to an ODE.
 
-*Makes the theorem clean to state or prove.* Rank \#8506. MSC 53E20 (Ricci flows), 35B50, 53C21. arXiv math.DG, math.AP. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#11134. MSC 53E20 (Ricci flows), 35B50, 53C21. arXiv math.DG, math.AP. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Under Ricci flow the curvature operator Rm evolves by a heat equation with a reaction term Q(Rm), a quadratic expression without derivatives. A curvature condition is a closed convex set of curvature operators that is invariant under rotations of the tangent space. The ODE dRm/dt = Q(Rm) preserves the condition if its solutions that start in the set stay in the set.
 
@@ -3664,7 +3664,7 @@
 
 **Remember:** Evolving ∂g<sub>αβ̄</sub>/∂t = ∂²R<sub>g</sub> / ∂z<sup>α</sup> ∂z̄<sup>β</sup> fixes the Kähler class while decreasing the L² Calabi energy ∫ R² monotonically.
 
-*True by definition.* Rank \#8548. MSC 53E40 (Higher-order geometric flows), 53E30. arXiv math.DG. Level 4: research. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#11610. MSC 53E40 (Higher-order geometric flows), 53E30. arXiv math.DG. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Calabi flow on a compact Kähler manifold deforms a metric inside a fixed Kähler class by ∂g<sub>αβ̄</sub>/∂t = ∂²R<sub>g</sub> / (∂z<sup>α</sup> ∂z̄<sup>β</sup>), the fourth-order gradient flow of the Calabi functional ∫ R<sub>g</sub>² dV.
 
@@ -3682,7 +3682,7 @@
 
 **Remember:** Moving surfaces along the negative L²-gradient of ∫ H² dA converges smoothly to round spheres below energy 8π.
 
-*True by definition.* Rank \#9476. MSC 53E40 (Higher-order geometric flows), 53C42. arXiv math.DG, math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#12640. MSC 53E40 (Higher-order geometric flows), 53C42. arXiv math.DG, math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Willmore flow is the fourth-order geometric evolution equation given by the negative L²-gradient flow of the Willmore bending energy W(Σ) = ∫\_Σ H² dA, evolving with normal speed −Δ\_Σ H − 2H(H² − K).
 
@@ -3700,7 +3700,7 @@
 
 **Remember:** Evolving hypersurfaces as zero sets of a viscosity PDE uniquely continues mean curvature flow past singularities.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11988. MSC 53E10 (Flows related to mean curvature), 35D40. arXiv math.AP, math.DG. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12799. MSC 53E10 (Flows related to mean curvature), 35D40. arXiv math.AP, math.DG. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Take any continuous function u₀ with zero set Γ₀, and let u be the viscosity solution of uₜ = \|∇u\| div(∇u/\|∇u\|) from u₀. A viscosity solution is a weak solution, defined by comparison with smooth test functions. The level-set flow of Γ₀ is the family of zero sets of u(·, t).
 
@@ -3718,7 +3718,7 @@
 
 **Remember:** The Type I bound \|Rm\| ≤ C/(T−t) keeps rescaled curvature bounded, forcing blow-ups to be shrinking solitons.
 
-*Makes the theorem clean to state or prove.* Rank \#12423. MSC 53E20 (Ricci flows), 53C25. arXiv math.DG. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#12932. MSC 53E20 (Ricci flows), 53C25. arXiv math.DG. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A finite-time singularity at time T of a Ricci flow is of Type I if \|Rm\| ≤ C/(T − t) for some constant C. A gradient shrinking Ricci soliton is a metric with Ric + Hess f = λg for some λ &gt; 0. Under Ricci flow it moves only by shrinking and diffeomorphisms.
 

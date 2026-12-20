@@ -2,7 +2,7 @@
 
 **Remember:** The degree d of f : X → Y satisfies f\_\*\[X\] = d\[Y\] on top homology, making degree homotopy-invariant and multiplicative.
 
-*True by definition.* Rank \#844. MSC 55M25 (Degree, winding number), 57R19. arXiv math.AT, math.GT. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#645. MSC 55M25 (Degree, winding number), 57R19. arXiv math.AT, math.GT. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let X and Y be connected closed oriented n-manifolds, with fundamental classes \[X\] and \[Y\] in top homology. The degree of a continuous map f from X to Y is the integer d with f∗\[X\] = d\[Y\].
 
@@ -20,7 +20,7 @@
 
 **Remember:** Lifting a plane loop's angle continuously to ℝ counts integer net turns, proving the fundamental theorem of algebra.
 
-*True by definition.* Rank \#2378. MSC 55M25 (Degree, winding number), 30C15. arXiv math.AT, math.CV. Level 1: early undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#25. MSC 55M25 (Degree, winding number), 30C15. arXiv math.AT, math.CV. Level 1: early undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The winding number of a loop in the plane that avoids 0 is the net number of turns made by a continuous choice of its angle.
 
@@ -36,7 +36,7 @@
 
 **Remember:** Setting χ(X) = ∑ (−1)<sup>n</sup> dim H<sub>n</sub>(X; ℚ) frees the Euler characteristic from triangulations and makes it invariant.
 
-*Makes the theorem clean to state or prove.* Rank \#867. MSC 55N10 (Singular homology and cohomology theory), 57Q05. arXiv math.AT. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#50. MSC 55N10 (Singular homology and cohomology theory), 57Q05. arXiv math.AT. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Euler characteristic of a finite CW complex X is ∑ₙ (−1)ⁿ bₙ, where the Betti number bₙ = dim Hₙ(X; ℚ) counts the n-dimensional holes. Betti numbers depend only on the space, not on how it is cut into cells (our own).
 
@@ -52,7 +52,7 @@
 
 **Remember:** Maps with inverses up to continuous deformation become isomorphisms under any homotopy-invariant functor.
 
-*True by definition.* Rank \#63. MSC 55P10 (Homotopy equivalences in algebraic topology), 55N10. arXiv math.AT. Level 1: early undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#9. MSC 55P10 (Homotopy equivalences in algebraic topology), 55N10. arXiv math.AT. Level 1: early undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A homotopy between f, g : X → Y is a continuous map X × \[0, 1\] → Y connecting f at time 0 to g at time 1. A map f : X → Y is a homotopy equivalence if there is g : Y → X with g ∘ f ≃ id<sub>X</sub> and f ∘ g ≃ id<sub>Y</sub>.
 
@@ -70,7 +70,7 @@
 
 **Remember:** A retraction r : X → A fixing A pointwise makes H<sub>n</sub>(A) a direct summand of H<sub>n</sub>(X), ruling out boundary retractions.
 
-*True by definition. Confidence: medium.* Rank \#8206. MSC 55P10 (Homotopy equivalences in algebraic topology), 55N10. arXiv math.AT, math.GN. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition. Confidence: medium.* Rank \#7937. MSC 55P10 (Homotopy equivalences in algebraic topology), 55N10. arXiv math.AT, math.GN. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let A be a subspace of a space X, with inclusion i : A → X. A retraction of X onto A is a continuous map r : X → A with r(a) = a for all a in A, that is, r ∘ i = id<sub>A</sub>. If a retraction exists, A is a retract of X. The definition asks for no deformation: every point of a nonempty space is a retract of it.
 
@@ -89,7 +89,7 @@
 
 **Remember:** Taking loops at x<sub>0</sub> up to endpoint-fixed homotopy turns path concatenation into the fundamental group π<sub>1</sub>(X, x<sub>0</sub>).
 
-*Rules out counterexamples.* Rank \#23. MSC 55Q05 (Homotopy groups, general; sets of homotopy classes). arXiv math.AT. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#580. MSC 55Q05 (Homotopy groups, general; sets of homotopy classes). arXiv math.AT. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A based homotopy of loops at a point x deforms one loop into another while both ends stay at x throughout.
 
@@ -105,7 +105,7 @@
 
 **Remember:** Collapsing X × {1} in X × \[0, 1\] to a tip forms the cone CX, turning null-homotopies into extensions over CX.
 
-*True by definition.* Rank \#10051. MSC 55Q05 (Homotopy groups, general; sets of homotopy classes), 55P10. arXiv math.AT. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#8609. MSC 55Q05 (Homotopy groups, general; sets of homotopy classes), 55P10. arXiv math.AT. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The cone on X is X × \[0, 1\] with the top end X × {1} collapsed to one point, and its base is X × {0}.
 
@@ -121,7 +121,7 @@
 
 **Remember:** Summing faces of an ordered simplex with signs (−1)<sup>i</sup> cancels codimension-2 faces in pairs, forcing ∂<sup>2</sup> = 0.
 
-*Rules out counterexamples.* Rank \#326. MSC 55U10 (Simplicial sets and complexes in algebraic topology), 55N10. arXiv math.AT. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Rules out counterexamples.* Rank \#552. MSC 55U10 (Simplicial sets and complexes in algebraic topology), 55N10. arXiv math.AT. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The boundary of an ordered simplex v₀…vₙ with n ≥ 1 is the sum of its faces, the face that omits vᵢ having sign (−1)ⁱ. A vertex has boundary zero.
 
@@ -137,7 +137,7 @@
 
 **Remember:** Cap product with a closed oriented n-manifold's fundamental class \[M\] gives the duality isomorphism H<sup>k</sup>(M) ≅ H<sub>n−k</sub>(M).
 
-*True by definition.* Rank \#48. MSC 55M05 (Duality in algebraic topology), 55N45. arXiv math.AT. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#411. MSC 55M05 (Duality in algebraic topology), 55N45. arXiv math.AT. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** An orientation of a closed connected n-manifold M picks a fundamental class \[M\] ∈ H<sub>n</sub>(M; ℤ) restricting to a generator of local homology H<sub>n</sub>(M, M ∖ {x}; ℤ) at every point x. The cap product pairs α ∈ H<sup>k</sup>(M) with \[M\] to produce \[M\] ⌢ α ∈ H<sub>n−k</sub>(M).
 
@@ -155,7 +155,7 @@
 
 **Remember:** Top-homology degree is odd for every antipodal map S<sup>n</sup> → S<sup>n</sup>, forcing antipodal coincidences.
 
-*Makes the theorem clean to state or prove.* Rank \#987. MSC 55M25 (Degree, winding number), 55M20, 55N10. arXiv math.AT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#759. MSC 55M25 (Degree, winding number), 55M20, 55N10. arXiv math.AT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The degree of a continuous map from a sphere to itself is the integer by which it multiplies the top reduced homology group ℤ.
 
@@ -173,7 +173,7 @@
 
 **Remember:** Taking the small-sphere degree of (x − f(x))/‖x − f(x)‖ counts each fixed point locally and sums to the Lefschetz number.
 
-*True by definition.* Rank \#7461. MSC 55M20 (Fixed points and coincidences in algebraic topology), 55M25, 37C25. arXiv math.AT, math.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#4909. MSC 55M20 (Fixed points and coincidences in algebraic topology), 55M25, 37C25. arXiv math.AT, math.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** At an isolated fixed point x<sub>0</sub> of a continuous self-map f on ℝ<sup>n</sup> (or a manifold), the fixed-point index i(f, x<sub>0</sub>) is the Brouwer degree of g(x) = (x − f(x))/‖x − f(x)‖ on a small sphere around x<sub>0</sub>; on a compact ANR it extends uniquely by additivity and homotopy invariance.
 
@@ -191,7 +191,7 @@
 
 **Remember:** Counting regular-value preimages mod 2 ignores signs, making degree work on non-orientable manifolds.
 
-*Makes the theorem clean to state or prove.* Rank \#9021. MSC 55M25 (Degree, winding number), 57R35. arXiv math.DG. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#5278. MSC 55M25 (Degree, winding number), 57R35. arXiv math.DG. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Take a smooth map from a compact manifold to a connected manifold of the same dimension, both without boundary. Its degree modulo two is the parity of the number of preimages of a regular value, a point at whose preimages the derivative is invertible. The count uses no signs, so it needs no orientation.
 
@@ -209,7 +209,7 @@
 
 **Remember:** Requiring X to retract from every closed embedding makes all closed-subset maps extend and forces X contractible.
 
-*True by definition.* Rank \#11354. MSC 55M15 (Absolute neighborhood retracts), 54C55. arXiv math.AT, math.GN. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#9788. MSC 55M15 (Absolute neighborhood retracts), 54C55. arXiv math.AT, math.GN. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** A space X in a class C (such as normal or metrizable spaces) is an absolute retract, written AR(C), if whenever X embeds as a closed subspace of any Y in C, there is a continuous retraction r: Y → X fixing X pointwise.
 
@@ -227,7 +227,7 @@
 
 **Remember:** Allowing arbitrary continuous maps Δ<sup>n</sup> → X as chains lets every continuous map induce homomorphisms on H<sub>n</sub>.
 
-*True by definition.* Rank \#37. MSC 55N10 (Singular homology and cohomology theory), 55U15. arXiv math.AT. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#628. MSC 55N10 (Singular homology and cohomology theory), 55U15. arXiv math.AT. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A singular simplex in X is any continuous map from a standard simplex into X, with no condition that it be injective or fit a triangulation.
 
@@ -243,7 +243,7 @@
 
 **Remember:** Evaluating φ on the front p-face and ψ on the back q-face makes H<sup>\*</sup>(X; R) a graded-commutative ring.
 
-*True by definition.* Rank \#131. MSC 55N45 (Products and intersections in homology and cohomology), 55N10. arXiv math.AT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#164. MSC 55N45 (Products and intersections in homology and cohomology), 55N10. arXiv math.AT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a singular p-cochain φ and q-cochain ψ with values in a ring R, their cup product (φ ⌣ ψ)(σ) multiplies φ on the front p-face of σ by ψ on the back q-face of σ. This descends to an associative, graded-commutative product on H<sup>\*</sup>(X; R).
 
@@ -261,7 +261,7 @@
 
 **Remember:** Setting C<sub>•</sub>(X, A) = C<sub>•</sub>(X)/C<sub>•</sub>(A) builds a short exact sequence of chains, giving the pair long exact sequence at once.
 
-*True by definition.* Rank \#177. MSC 55N10 (Singular homology and cohomology theory). arXiv math.AT. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#233. MSC 55N10 (Singular homology and cohomology theory). arXiv math.AT. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For a subspace A of X, the relative singular chain complex C•(X, A) is the quotient C•(X)/C•(A), with boundary induced from X. Its homology is the relative homology Hₙ(X, A).
 
@@ -279,7 +279,7 @@
 
 **Remember:** Restricting to chains with simplices inside U or V makes C<sub>•</sub>(V, U ∩ V) equal to small C<sub>•</sub>(X, U) before subdividing.
 
-*True by definition.* Rank \#267. MSC 55N10 (Singular homology and cohomology theory). arXiv math.AT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#1999. MSC 55N10 (Singular homology and cohomology theory). arXiv math.AT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For open sets U and V covering X, a singular chain is small if each of its simplices lies in U or in V.
 
@@ -295,7 +295,7 @@
 
 **Remember:** Five axioms (homotopy, exactness, excision, additivity, dimension) fix ordinary homology and yield Mayer–Vietoris.
 
-*Makes the theorem clean to state or prove.* Rank \#279. MSC 55N40 (Axioms for homology theory and uniqueness theorems in algebraic topology), 55N10. arXiv math.AT. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove.* Rank \#1249. MSC 55N40 (Axioms for homology theory and uniqueness theorems in algebraic topology), 55N10. arXiv math.AT. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** An ordinary homology theory assigns graded abelian groups functorially to pairs of spaces, with natural boundary maps. It satisfies the Eilenberg–Steenrod axioms: homotopy invariance, exactness for pairs, excision, additivity and dimension, so any proof from the axioms holds in every such theory.
 
@@ -313,7 +313,7 @@
 
 **Remember:** Writing f − g = ∂P + P∂ for degree-raising maps P kills f\_\* − g\_\* on cycles modulo boundaries.
 
-*True by definition.* Rank \#690. MSC 55N10 (Singular homology and cohomology theory), 55U15. arXiv math.AT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1308. MSC 55N10 (Singular homology and cohomology theory), 55U15. arXiv math.AT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Two chain maps f and g are chain homotopic if f − g = ∂P + P∂ for some maps P that raise degree by one.
 
@@ -329,7 +329,7 @@
 
 **Remember:** Defining C<sub>n</sub>(X) = H<sub>n</sub>(X<sup>n</sup>, X<sup>n−1</sup>) with exact-sequence boundary makes ∂<sup>2</sup> = 0 automatic and computes CW homology.
 
-*True by definition.* Rank \#1363. MSC 55N10 (Singular homology and cohomology theory), 55U05. arXiv math.AT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#1354. MSC 55N10 (Singular homology and cohomology theory), 55U05. arXiv math.AT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The cellular chain group Cₙ of a CW complex X is Hₙ(Xⁿ, Xⁿ⁻¹), the homology of the n-skeleton relative to the (n − 1)-skeleton. The boundary is the connecting map into Hₙ₋₁(Xⁿ⁻¹) followed by the map into Hₙ₋₁(Xⁿ⁻¹, Xⁿ⁻²), both maps from exact sequences of pairs.
 
@@ -347,7 +347,7 @@
 
 **Remember:** Recording nonempty cover intersections as simplices makes a good cover's nerve homotopy equivalent to the union.
 
-*True by definition.* Rank \#2547. MSC 55N05 (?ech types), 55U10, 57Q05. arXiv math.AT, math.CO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#3230. MSC 55N05 (?ech types), 55U10, 57Q05. arXiv math.AT, math.CO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Given a family C = {U<sub>i</sub>}<sub>i∈I</sub> of subsets of X, its nerve N(C) is the abstract simplicial complex whose simplices are all finite subsets J ⊆ I with nonempty intersection ⋂<sub>i∈J</sub> U<sub>i</sub> ≠ ∅; the cover is good when every nonempty finite intersection is contractible (our own).
 
@@ -365,7 +365,7 @@
 
 **Remember:** Augmenting C<sub>0</sub>(X) → ℤ gives a point zero reduced homology so suspension shifts H̃<sub>n</sub> uniformly in all degrees.
 
-*Makes the theorem clean to state or prove.* Rank \#7503. MSC 55N10 (Singular homology and cohomology theory). arXiv math.AT. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#5019. MSC 55N10 (Singular homology and cohomology theory). arXiv math.AT. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Reduced homology extends the singular chain complex by ℤ in degree −1, sending each point to 1. The suspension of X collapses each end of X × \[0, 1\] to its own point, so it is two cones glued along X.
 
@@ -381,7 +381,7 @@
 
 **Remember:** Relative homology H<sub>n</sub>(X, X ∖ {x}) isolates local dimension at x, proving Brouwer's invariance of domain.
 
-*Makes the theorem clean to state or prove.* Rank \#9052. MSC 55N10 (Singular homology and cohomology theory). arXiv math.AT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#8714. MSC 55N10 (Singular homology and cohomology theory). arXiv math.AT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The local homology of X at a point x is the relative homology Hₙ(X, X ∖ {x}). In relative homology, chains that avoid x count as zero.
 
@@ -397,7 +397,7 @@
 
 **Remember:** Two unital operations obeying interchange (a ∘ b) ⊗ (c ∘ d) = (a ⊗ c) ∘ (b ⊗ d) collapse into one commutative monoid.
 
-*True by definition.* Rank \#1009. MSC 55P30 (Eckmann-Hilton duality), 55P45, 55Q05. arXiv math.AT, math.CT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#3393. MSC 55P30 (Eckmann-Hilton duality), 55P45, 55Q05. arXiv math.AT, math.CT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Two binary operations ∘ and ⊗ on a set X form an Eckmann–Hilton pair when each has a two-sided unit and they satisfy the interchange law (a ∘ b) ⊗ (c ∘ d) = (a ⊗ c) ∘ (b ⊗ d) (one is a homomorphism for the other).
 
@@ -415,7 +415,7 @@
 
 **Remember:** Based loops ΩY with the compact-open topology are right adjoint to reduced suspension Σ, shifting all homotopy groups.
 
-*True by definition.* Rank \#1898. MSC 55P35 (Loop spaces), 55P40, 55Q05. arXiv math.AT. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#853. MSC 55P35 (Loop spaces), 55P40, 55Q05. arXiv math.AT. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** The loop space ΩY of a pointed space (Y, y<sub>0</sub>) is the space of based loops \[0, 1\] → Y with the compact-open topology and constant loop as basepoint. Reduced suspension ΣX is S<sup>1</sup> ∧ X.
 
@@ -433,7 +433,7 @@
 
 **Remember:** A cofibration A ↪︎ X has the homotopy extension property, so quotienting a contractible A preserves homotopy type.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#2582. MSC 55P05 (Homotopy extension properties, cofibrations in algebraic topology), 55P10, 54C20. arXiv math.AT. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples. Confidence: medium.* Rank \#835. MSC 55P05 (Homotopy extension properties, cofibrations in algebraic topology), 55P10, 54C20. arXiv math.AT. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An inclusion A ↪︎ X is a cofibration (or (X, A) has the homotopy extension property) if every homotopy on A starting at the restriction of a map F : X → Y extends to a homotopy on all of X starting at F.
 
@@ -452,7 +452,7 @@
 
 **Remember:** Gluing CX onto Y along f turns f into a pair whose relative homology is H̃\_\*(C<sub>f</sub>), giving an exact test.
 
-*True by definition.* Rank \#3403. MSC 55P05 (Homotopy extension properties, cofibrations in algebraic topology), 55N10. arXiv math.AT. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#1641. MSC 55P05 (Homotopy extension properties, cofibrations in algebraic topology), 55N10. arXiv math.AT. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Let f : X → Y be a continuous map, with X nonempty. The cone CX is X × \[0, 1\] with the bottom end, the points (x, 0), collapsed to one point. The mapping cone C(f), also called the homotopy cofibre of f, is the disjoint union of CX and Y with each point (x, 1) identified with f(x). So C(f) contains Y, and a map out of C(f) is a map g out of Y together with a deformation of g ∘ f to a constant map.
 
@@ -471,7 +471,7 @@
 
 **Remember:** A homotopy unit e for μ: X × X → X lets loops slide past each other, forcing π<sub>1</sub>(X, e) abelian.
 
-*True by definition.* Rank \#5445. MSC 55P45 (H-spaces and duals), 55Q05, 55Q25. arXiv math.AT. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#5949. MSC 55P45 (H-spaces and duals), 55Q05, 55Q25. arXiv math.AT. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An H-space is a space X with a point e and a continuous map μ : X × X → X such that μ(e, e) = e, and the maps x ↦ μ(x, e) and x ↦ μ(e, x) are both homotopic to the identity of X through maps that send e to e. Homotopic means joined by a continuous deformation. So e is a two-sided unit up to homotopy. The definition asks neither for inverses nor for associativity. Some books ask that e is an exact unit; for a CW complex with e a 0-cell, the two definitions give the same spaces.
 
@@ -490,7 +490,7 @@
 
 **Remember:** Collapsing axes X ∨ Y inside X × Y matches (X × Y)<sup>+</sup> = X<sup>+</sup> ∧ Y<sup>+</sup>, proving S<sup>m</sup> ∧ S<sup>n</sup> ≅ S<sup>m+n</sup> at once.
 
-*True by definition.* Rank \#6602. MSC 55P40 (Suspensions), 54D35, 54B15. arXiv math.AT, math.GN. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#2442. MSC 55P40 (Suspensions), 54D35, 54B15. arXiv math.AT, math.GN. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Let X and Y be pointed spaces, that is, spaces with chosen base points x₀ and y₀. Inside X × Y, the two axes are the points (x, y₀) and the points (x₀, y). Together they form the wedge sum X ∨ Y, the two spaces glued at their base points. The smash product X ∧ Y is the quotient space (X × Y)/(X ∨ Y), in which the two axes become one point. That point is the base point of X ∧ Y.
 
@@ -509,7 +509,7 @@
 
 **Remember:** Gluing X × \[0, 1\] to Y along f turns any map f : X → Y into an inclusion X ↪︎ M<sub>f</sub> with M<sub>f</sub> ≃ Y.
 
-*True by definition.* Rank \#7545. MSC 55P10 (Homotopy equivalences in algebraic topology). arXiv math.AT. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#4013. MSC 55P10 (Homotopy equivalences in algebraic topology). arXiv math.AT. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The mapping cylinder of f from X to Y glues the bottom end of X × \[0, 1\] to Y by f. Its top end stays a free copy of X.
 
@@ -525,7 +525,7 @@
 
 **Remember:** Forgetting the basepoint turns maps S<sup>1</sup> → X into the free loop space LX whose components match π<sub>1</sub> conjugacy classes.
 
-*True by definition.* Rank \#9092. MSC 55P35 (Loop spaces), 55P50. arXiv math.AT, math.DG. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#5681. MSC 55P35 (Loop spaces), 55P50. arXiv math.AT, math.DG. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The free loop space LX = Map(S<sup>1</sup>, X) is the space of all continuous maps from S<sup>1</sup> to X without requiring a basepoint to be fixed, carrying a natural S<sup>1-rotation</sup> action.
 
@@ -543,7 +543,7 @@
 
 **Remember:** Defining π<sub>n</sub>(X) by maps \[0, 1\]<sup>n</sup> → X collapsing ∂\[0, 1\]<sup>n</sup> lets cubes slide past each other for n ≥ 2, forcing commutativity.
 
-*True by definition.* Rank \#383. MSC 55Q05 (Homotopy groups, general; sets of homotopy classes). arXiv math.AT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#130. MSC 55Q05 (Homotopy groups, general; sets of homotopy classes). arXiv math.AT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For n ≥ 1, πₙ(X) is the set of homotopy classes of maps from the cube \[0,1\]ⁿ to X that send the boundary to the base point, using homotopies that fix the boundary. Multiply two classes by placing their cubes side by side along a coordinate; when n ≥ 2 there are at least two coordinates to choose from.
 
@@ -561,7 +561,7 @@
 
 **Remember:** Sending \[f : S<sup>n</sup> → X\] to f\_\*\[S<sup>n</sup>\] abelianizes π<sub>1</sub> into H<sub>1</sub> and gives π<sub>n</sub> ≅ H<sub>n</sub> for (n − 1)-connected spaces.
 
-*Makes the theorem clean to state or prove.* Rank \#709. MSC 55Q05 (Homotopy groups, general; sets of homotopy classes), 55N10. arXiv math.AT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#1391. MSC 55Q05 (Homotopy groups, general; sets of homotopy classes), 55N10. arXiv math.AT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Hurewicz homomorphism h : π<sub>n</sub>(X, x<sub>0</sub>) → H<sub>n</sub>(X; ℤ) sends the homotopy class of f : S<sup>n</sup> → X to f\_\*(u<sub>n</sub>), where u<sub>n</sub> is a fixed generator of H<sub>n</sub>(S<sup>n</sup>; ℤ) ≅ ℤ.
 
@@ -579,7 +579,7 @@
 
 **Remember:** Defining π<sub>n</sub>(X, A) as maps (D<sup>n</sup>, S<sup>n−1</sup>) → (X, A) makes boundary restriction yield an exact sequence.
 
-*True by definition.* Rank \#1027. MSC 55Q05 (Homotopy groups, general; sets of homotopy classes). arXiv math.AT. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#364. MSC 55Q05 (Homotopy groups, general; sets of homotopy classes). arXiv math.AT. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Let A be a subspace of X, x₀ a point of A, and s₀ a point of the boundary sphere Sⁿ⁻¹ of the disc Dⁿ. For n ≥ 1, πₙ(X, A, x₀) is the set of maps Dⁿ → X that send Sⁿ⁻¹ into A and s₀ to x₀, up to homotopy through such maps. It is a group for n ≥ 2 and abelian for n ≥ 3. For n = 1 it is only a set with a base point, the class of the constant map. If A is the point x₀, it is the homotopy group πₙ(X, x₀) of classes of maps Sⁿ → X that send a chosen point to x₀.
 
@@ -597,7 +597,7 @@
 
 **Remember:** Keeping paths between a set A of basepoints gives Π<sub>1</sub>(X, A), making Van Kampen compute π<sub>1</sub>(S<sup>1</sup>) cleanly.
 
-*Makes the theorem clean to state or prove.* Rank \#1380. MSC 55Q05 (Homotopy groups, general; sets of homotopy classes), 18B40, 57M05. arXiv math.AT, math.CT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#1123. MSC 55Q05 (Homotopy groups, general; sets of homotopy classes), 18B40, 57M05. arXiv math.AT, math.CT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a set A of points of X, the fundamental groupoid Π₁(X, A) keeps only the paths that start and end in A, up to homotopy fixing both ends.
 
@@ -616,7 +616,7 @@
 
 **Remember:** Path and homotopy lifting through discrete fibers forces π<sub>n</sub>(E) ≅ π<sub>n</sub>(B) for n ≥ 2, killing π<sub>n</sub>(S<sup>1</sup>).
 
-*True by definition.* Rank \#1401. MSC 55Q05 (Homotopy groups, general; sets of homotopy classes), 55Q52, 57M10. arXiv math.AT. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#771. MSC 55Q05 (Homotopy groups, general; sets of homotopy classes), 55Q52, 57M10. arXiv math.AT. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Choose a point s₀ of the sphere Sⁿ and a point x₀ of a space X. For n ≥ 1, the homotopy group πₙ(X, x₀) is the set of maps Sⁿ → X that send s₀ to x₀, up to homotopy through such maps. To add two classes, collapse an equator through s₀ to a point, which gives two spheres joined at a point, and use one map on each sphere. For n = 1 this is the fundamental group. A map p : E → X induces a homomorphism p<sub>\*</sub> by composition.
 
@@ -634,7 +634,7 @@
 
 **Remember:** A spanning tree is contractible, so collapsing it turns any graph into a wedge of circles with free π<sub>1</sub>.
 
-*True by definition.* Rank \#3445. MSC 55Q05 (Homotopy groups, general; sets of homotopy classes). arXiv math.AT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#84. MSC 55Q05 (Homotopy groups, general; sets of homotopy classes). arXiv math.AT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A spanning tree of a connected graph is a connected subgraph without cycles that contains every vertex.
 
@@ -650,7 +650,7 @@
 
 **Remember:** Projecting unit vectors in ℂ<sup>2</sup> to complex lines in ℂP<sup>1</sup> ≅ S<sup>2</sup> builds an S<sup>1-bundle</sup> whose exact sequence gives π<sub>3</sub>(S<sup>2</sup>) ≅ ℤ.
 
-*True by definition.* Rank \#5482. MSC 55Q40 (Homotopy groups of spheres), 55R10, 55R25. arXiv math.AT. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#632. MSC 55Q40 (Homotopy groups of spheres), 55R10, 55R25. arXiv math.AT. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Hopf fibration p : S<sup>3</sup> → ℂP<sup>1</sup> ≅ S<sup>2</sup> maps each unit vector (z<sub>1</sub>, z<sub>2</sub>) ∈ S<sup>3</sup> ⊂ ℂ<sup>2</sup> to the complex line it spans, making S<sup>3</sup> a principal S<sup>1-bundle</sup> over S<sup>2</sup>.
 
@@ -669,7 +669,7 @@
 
 **Remember:** Writing ℂP<sup>n</sup> as S<sup>2n+1</sup>/S<sup>1</sup> puts S<sup>1</sup> in a fibration whose vanishing π<sub>k</sub> (k ≥ 2) forces π<sub>k</sub>(ℂP<sup>n</sup>) ≅ π<sub>k</sub>(S<sup>2n+1</sup>).
 
-*True by definition.* Rank \#7574. MSC 55Q52 (Homotopy groups of special spaces), 55R10. arXiv math.AT. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#1983. MSC 55Q52 (Homotopy groups of special spaces), 55R10. arXiv math.AT. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Complex projective space ℂP<sup>n</sup> is the quotient of the unit sphere S<sup>2n+1</sup> ⊂ ℂ<sup>n+1</sup> by the free scalar action of the unit circle S<sup>1</sup>, giving the generalized Hopf fibration S<sup>1</sup> → S<sup>2n+1</sup> → ℂP<sup>n</sup>.
 
@@ -687,7 +687,7 @@
 
 **Remember:** Requiring homotopies of disks D<sup>n</sup> to lift defines a Serre fibration, yielding a long exact sequence of homotopy groups.
 
-*True by definition.* Rank \#184. MSC 55R05 (Fiber spaces in algebraic topology), 55Q05, 57T20. arXiv math.AT. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#150. MSC 55R05 (Fiber spaces in algebraic topology), 55Q05, 57T20. arXiv math.AT. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A map p : E → B is a Serre fibration if every homotopy D<sup>n</sup> × \[0, 1\] → B whose restriction to D<sup>n</sup> × {0} lifts to E admits a full lift to E. (If this holds for all spaces, p is a Hurewicz fibration.)
 
@@ -706,7 +706,7 @@
 
 **Remember:** A free transitive fiberwise G-action lets any continuous section s : B → P trivialize the bundle via (b, g) ↦ s(b)·g.
 
-*True by definition.* Rank \#2609. MSC 55R10 (Fiber bundles in algebraic topology), 57R22. arXiv math.AT, math.DG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2426. MSC 55R10 (Fiber bundles in algebraic topology), 57R22. arXiv math.AT, math.DG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A principal G-bundle p : P → B is a locally trivial bundle with a continuous fiber-preserving right G-action that is locally G-equivariantly homeomorphic to U × G → U.
 
@@ -724,7 +724,7 @@
 
 **Remember:** Local product charts U × F → U let cube homotopies lift piece by piece, giving every fiber bundle a homotopy LES.
 
-*True by definition.* Rank \#3484. MSC 55R10 (Fiber bundles in algebraic topology), 55R05. arXiv math.AT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#203. MSC 55R10 (Fiber bundles in algebraic topology), 55R05. arXiv math.AT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A fibre bundle with fibre F is a map p : E → B such that every point of B has an open neighbourhood U and a homeomorphism φ : p⁻¹(U) → U × F whose first coordinate is p. Such a φ is a local trivialization. A fibre bundle with a discrete fibre is a covering map. A Serre fibration is a map p : E → B that lifts homotopies of discs: for every homotopy h : Dⁿ × \[0, 1\] → B and every map g : Dⁿ → E with p(g(x)) = h(x, 0), there is a homotopy in E that starts at g and that p sends to h.
 
@@ -743,7 +743,7 @@
 
 **Remember:** Forming P ×<sub>G</sub> F by gluing with the same G-valued cocycle lets one principal bundle control every fiber type.
 
-*True by definition.* Rank \#4391. MSC 55R10 (Fiber bundles in algebraic topology). arXiv math.AT, math.DG. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#1997. MSC 55R10 (Fiber bundles in algebraic topology). arXiv math.AT, math.DG. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Given a principal G-bundle P → B and a left G-space F, the associated bundle P ×<sub>G</sub> F is the quotient of P × F by (p·g, f) \~ (p, g·f). Equivalently, it is glued from local products U\_α × F using the exact same G-valued transition cocycle g<sub>αβ</sub> as P.
 
@@ -762,7 +762,7 @@
 
 **Remember:** Asking every point's small loops to contract in X is the exact condition for Galois classification of covers.
 
-*Rules out counterexamples.* Rank \#5515. MSC 55R15 (Classification of fiber spaces or bundles in algebraic topology), 57M10. arXiv math.AT, math.GT. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#4316. MSC 55R15 (Classification of fiber spaces or bundles in algebraic topology), 57M10. arXiv math.AT, math.GT. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A space X is semi-locally simply connected if each point x has a neighborhood U whose loops at x all contract in X. The contraction may leave U.
 
@@ -781,7 +781,7 @@
 
 **Remember:** Pairing x ∈ X with paths in Y starting at f(x) replaces f : X → Y by a fibration whose fiber gives a long exact sequence.
 
-*True by definition.* Rank \#5543. MSC 55R05 (Fiber spaces in algebraic topology), 55P35. arXiv math.AT. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#1126. MSC 55R05 (Fiber spaces in algebraic topology), 55P35. arXiv math.AT. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The mapping path space E<sub>f</sub> of f : X → Y consists of pairs (x, γ) where γ : \[0, 1\] → Y starts at f(x), projecting by (x, γ) ↦ γ(1). Its fiber over y<sub>0</sub> is the homotopy fiber F<sub>f</sub>.
 
@@ -799,7 +799,7 @@
 
 **Remember:** Viewing a section as a right inverse σ : B → E to π turns vector fields and bundle splittings into lifting problems.
 
-*True by definition.* Rank \#8417. MSC 55R70 (Fibrewise topology), 55R10. arXiv math.AT, math.DG. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#6305. MSC 55R70 (Fibrewise topology), 55R10. arXiv math.AT, math.DG. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A section of a fiber bundle or space over B, π : E → B, is a continuous map σ : B → E satisfying π ∘ σ = id<sub>B</sub>; equivalently, it is a morphism id<sub>B</sub> → π in the fibrewise category of spaces over B.
 
@@ -818,7 +818,7 @@
 
 **Remember:** Measuring how a map f : M<sup>n</sup> → S<sup>n</sup> scales top homology \[M\] ↦ deg(f)\[S<sup>n</sup>\] gives a bijection \[M<sup>n</sup>, S<sup>n</sup>\] ≅ ℤ.
 
-*Makes the theorem clean to state or prove.* Rank \#1046. MSC 55S37 (Classification of mappings in algebraic topology), 55M25. arXiv math.AT, math.GT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#3618. MSC 55S37 (Classification of mappings in algebraic topology), 55M25. arXiv math.AT, math.GT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a closed connected oriented n-manifold M<sup>n</sup> and a continuous map f : M<sup>n</sup> → S<sup>n</sup>, the topological degree deg(f) ∈ ℤ is the unique integer such that f\_\*(\[M\]) = deg(f)·\[S<sup>n</sup>\] in H<sub>n</sub>(S<sup>n</sup>; ℤ) ≅ ℤ.
 
@@ -837,7 +837,7 @@
 
 **Remember:** Asking homotopies on A ⊆ X to extend to X guarantees that whether f : A → Y extends to X depends only on \[f\].
 
-*True by definition.* Rank \#3522. MSC 55S36 (Extension and compression of mappings in algebraic topology), 55P05. arXiv math.AT. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#4245. MSC 55S36 (Extension and compression of mappings in algebraic topology), 55P05. arXiv math.AT. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A pair of spaces (X, A) has the homotopy extension property (HEP) if for every space Y, every map X → Y and homotopy A × \[0, 1\] → Y agreeing on A × {0} extend to a homotopy X × \[0, 1\] → Y (equivalently, X × {0} ∪ A × \[0, 1\] is a retract of X × \[0, 1\]).
 
@@ -855,7 +855,7 @@
 
 **Remember:** Turning f(x) ≠ f(−x) into an odd map S<sup>n</sup> → S<sup>n−1</sup> descends to ℝP<sup>n</sup> → ℝP<sup>n−1</sup>, which cohomology rings forbid.
 
-*Makes the theorem clean to state or prove.* Rank \#4430. MSC 55S36 (Extension and compression of mappings in algebraic topology), 55M20. arXiv math.AT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#5665. MSC 55S36 (Extension and compression of mappings in algebraic topology), 55M20. arXiv math.AT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A map g : S<sup>n</sup> → S<sup>m</sup> is antipodal (or odd) if g(−x) = −g(x) for all x ∈ S<sup>n</sup>; such maps descend to continuous maps between real projective spaces ℝP<sup>n</sup> → ℝP<sup>m</sup> preserving the fundamental class in H<sup>1</sup>(−; 𝔽<sub>2</sub>).
 
@@ -874,7 +874,7 @@
 
 **Remember:** Attaching balls by dimension with closure-finiteness and the weak topology makes weak equivalences homotopy equivalences.
 
-*Rules out counterexamples.* Rank \#95. MSC 55U05 (Abstract complexes in algebraic topology), 55P10. arXiv math.AT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Rules out counterexamples.* Rank \#191. MSC 55U05 (Abstract complexes in algebraic topology), 55P10. arXiv math.AT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A CW complex is a space built by gluing balls (cells) of rising dimension along their boundary spheres. Each cell closure meets only finitely many cells, and a set is closed when it meets each closed cell in a closed set.
 
@@ -892,7 +892,7 @@
 
 **Remember:** Free singular chains yield split exact sequences fixing H<sub>n</sub>(X; A) and H<sup>n</sup>(X; A) from H\_\*(X; ℤ) via Tor and Ext.
 
-*Makes the theorem clean to state or prove.* Rank \#1923. MSC 55U20 (Universal coefficient theorems, Bockstein operator), 55N10. arXiv math.AT. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#3423. MSC 55U20 (Universal coefficient theorems, Bockstein operator), 55N10. arXiv math.AT. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For a space X and abelian group A, homology and cohomology with coefficients A are computed from C<sub>•</sub>(X) ⊗ A and Hom(C<sub>•</sub>(X), A). The derived functors Tor<sub>1</sub>(−, A) and Ext<sup>1</sup>(−, A) measure the exact failure of tensoring and Hom to preserve exactness.
 
@@ -910,7 +910,7 @@
 
 **Remember:** Mapping each vertex's open star into its image's open star keeps f(x) and g(x) in one simplex for a linear homotopy.
 
-*True by definition.* Rank \#2637. MSC 55U10 (Simplicial sets and complexes in algebraic topology). arXiv math.AT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#4472. MSC 55U10 (Simplicial sets and complexes in algebraic topology). arXiv math.AT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A simplicial approximation to a continuous map f sends vertices to vertices and extends linearly over each simplex. The open star of a vertex v is the union of the open simplices that have v as a vertex. The approximation must satisfy the star condition: f sends the open star of each vertex v into the open star of the image of v.
 
@@ -926,7 +926,7 @@
 
 **Remember:** Capping with \[M\] ∈ H<sub>n</sub>(M, ∂M) equates H<sup>k</sup>(M, ∂M) with H<sub>n−k</sub>(M), forcing χ(∂M) even.
 
-*Makes the theorem clean to state or prove.* Rank \#2823. MSC 55M05 (Duality in algebraic topology), 57N65. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#3353. MSC 55M05 (Duality in algebraic topology), 57N65. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A compact n-manifold with boundary M is a compact Hausdorff space in which each point has a neighbourhood homeomorphic to ℝⁿ or to a closed half-space of ℝⁿ. The points with no neighbourhood of the first kind form the boundary ∂M, a closed (n − 1)-manifold. Relative homology Hₖ(M, ∂M) uses the chains of M modulo the chains of ∂M. An orientation of M is a consistent choice of generators of the local homology groups of M ∖ ∂M, and it gives a fundamental class \[M\] in Hₙ(M, ∂M; ℤ). Lefschetz duality says that the cap product with \[M\] gives isomorphisms Hᵏ(M, ∂M; ℤ) ≅ Hₙ₋ₖ(M; ℤ) and Hᵏ(M; ℤ) ≅ Hₙ₋ₖ(M, ∂M; ℤ).
 
@@ -945,7 +945,7 @@
 
 **Remember:** Defining a Poincaré space by a fundamental class giving cap-product duality lets surgery test manifold existence.
 
-*Makes the theorem clean to state or prove.* Rank \#9904. MSC 55M05 (Duality in algebraic topology), 57P10, 57R67. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#12347. MSC 55M05 (Duality in algebraic topology), 57P10, 57R67. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A Poincaré complex of formal dimension n is a finite CW complex (or chain complex) equipped with a fundamental class \[X\] in degree n whose cap product induces Poincaré duality isomorphisms H<sup>k</sup>(X; M) ≅ H<sub>n−k</sub>(X; M) for all local coefficient modules M.
 
@@ -963,7 +963,7 @@
 
 **Remember:** Quotienting S<sup>3</sup> by (z<sub>1</sub>, z<sub>2</sub>) ↦ (e<sup>2πi/p</sup> z<sub>1</sub>, e<sup>2πiq/p</sup> z<sub>2</sub>) gives manifolds with equal π<sub>1</sub> and H\_\* but distinct types.
 
-*Makes the theorem clean to state or prove.* Rank \#9931. MSC 55M35 (Finite groups of transformations in algebraic topology (including Smith theory)), 57K30. arXiv math.GT, math.AT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#5705. MSC 55M35 (Finite groups of transformations in algebraic topology (including Smith theory)), 57K30. arXiv math.GT, math.AT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For coprime integers p &gt; 1 and q, the 3-dimensional lens space L(p; q) is the quotient of S<sup>3</sup> ⊂ ℂ<sup>2</sup> by the free ℤ/p-action generated by (z<sub>1</sub>, z<sub>2</sub>) ↦ (e<sup>2πi/p</sup> z<sub>1</sub>, e<sup>2πiq/p</sup> z<sub>2</sub>) (our own).
 
@@ -981,7 +981,7 @@
 
 **Remember:** The fewest open sets of X × X admitting continuous path sections makes motion-planning complexity homotopy invariant.
 
-*True by definition.* Rank \#10394. MSC 55M30 (Lyusternik-Shnirel'man category of a space, topological complexity à la Farber, topological robotics (topological aspects)), 68T40, 57Z20. arXiv math.AT, cs.RO. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#9590. MSC 55M30 (Lyusternik-Shnirel'man category of a space, topological complexity à la Farber, topological robotics (topological aspects)), 68T40, 57Z20. arXiv math.AT, cs.RO. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Let PX be the space of continuous paths \[0, 1\] → X and π: PX → X × X the endpoint evaluation π(γ) = (γ(0), γ(1)). Farber's topological complexity TC(X) is the smallest k such that X × X admits an open cover U<sub>1</sub>, …, U<sub>k</sub> with a continuous section s<sub>i</sub>: U<sub>i</sub> → PX on each U<sub>i</sub>.
 
@@ -999,7 +999,7 @@
 
 **Remember:** If n open sets contractible in X cover X, every n-fold positive cup product vanishes, bounding LS category below.
 
-*True by definition.* Rank \#12384. MSC 55M30 (Lyusternik-Shnirel'man category of a space, topological complexity à la Farber, topological robotics (topological aspects)), 55N45. arXiv math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#7912. MSC 55M30 (Lyusternik-Shnirel'man category of a space, topological complexity à la Farber, topological robotics (topological aspects)), 55N45. arXiv math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Lusternik–Schnirelmann category cat(X) is the fewest open sets contractible in X needed to cover X. The cup length of X over a ring R is the maximum k for which positive-degree classes a<sub>1</sub>, …, a<sub>k</sub> ∈ H<sup>\*</sup>(X; R) have a<sub>1</sub> ⌣ ⋯ ⌣ a<sub>k</sub> ≠ 0.
 
@@ -1018,7 +1018,7 @@
 
 **Remember:** Requiring open refinements of multiplicity ≤ n + 1 defines covering dimension n, forcing H<sup>j</sup>(X, F) = 0 for all j &gt; n.
 
-*True by definition. Confidence: medium.* Rank \#12408. MSC 55M10 (Dimension theory in algebraic topology), 55N30, 54F45. arXiv math.AT, math.GN. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition. Confidence: medium.* Rank \#2186. MSC 55M10 (Dimension theory in algebraic topology), 55N30, 54F45. arXiv math.AT, math.GN. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A paracompact Hausdorff space has covering dimension at most n if every open cover has an open refinement in which each point lies in at most n + 1 sets. Its covering dimension is the least such n.
 
@@ -1037,7 +1037,7 @@
 
 **Remember:** Taking formal differences \[E\] − \[F\] of vector bundles over compact Hausdorff X turns stable isomorphism into K(X).
 
-*Rules out counterexamples. Confidence: medium.* Rank \#224. MSC 55N15 (Topological K-theory), 55R50. arXiv math.KT, math.AT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples. Confidence: medium.* Rank \#573. MSC 55N15 (Topological K-theory), 55R50. arXiv math.KT, math.AT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The topological K-theory K(X) of a compact Hausdorff space X is the Grothendieck group of vector bundles on X under direct sum. Its elements are formal differences \[E\] − \[F\] of isomorphism classes of bundles.
 
@@ -1055,7 +1055,7 @@
 
 **Remember:** Sending a line bundle L to exp(c<sub>1</sub>(L)) and summing Chern roots yields a ring isomorphism K<sup>\*</sup>(X) ⊗ ℚ ≅ H<sup>\*</sup>(X; ℚ).
 
-*True by definition.* Rank \#582. MSC 55N15 (Topological K-theory), 55R40. arXiv math.AT, math.KT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2519. MSC 55N15 (Topological K-theory), 55R40. arXiv math.AT, math.KT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a complex line bundle L, the Chern character is ch(L) = exp(c<sub>1</sub>(L)) = ∑ c<sub>1</sub>(L)<sup>m</sup> / m! in H<sup>even</sup>(X; ℚ); by the splitting principle, for a sum of line bundles with Chern roots x<sub>i</sub>, ch(E) = ∑ exp(x<sub>i</sub>), extending to a ring homomorphism ch: K<sup>\*</sup>(X) → H<sup>\*</sup>(X; ℚ).
 
@@ -1073,7 +1073,7 @@
 
 **Remember:** Setting ω<sub>X</sub> = p<sup>!k</sup> using the right adjoint of Rp\_! makes Verdier duality D(F) = RHom(F, ω<sub>X</sub>) exchange f\_\* and f\_!.
 
-*Makes the theorem clean to state or prove.* Rank \#810. MSC 55N30 (Sheaf cohomology in algebraic topology), 18F20. arXiv math.AT, math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove.* Rank \#930. MSC 55N30 (Sheaf cohomology in algebraic topology), 18F20. arXiv math.AT, math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** Let p map X to a point and let p⁽!⁾ be the right adjoint of compactly supported cohomology Rp₍!₎. The dualizing complex is ω(X) = p⁽!⁾k, and the Verdier dual of F is D(F) = RHom(F, ω(X)).
 
@@ -1092,7 +1092,7 @@
 
 **Remember:** A soft sheaf extends sections from every closed set; partitions of unity make smooth forms soft and prove de Rham's theorem.
 
-*Makes the theorem clean to state or prove.* Rank \#3721. MSC 55N30 (Sheaf cohomology in algebraic topology), 58A12. arXiv math.AT, math.DG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#5330. MSC 55N30 (Sheaf cohomology in algebraic topology), 58A12. arXiv math.AT, math.DG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A sheaf on a paracompact Hausdorff space is soft when every section over a closed subset extends to the whole space.
 
@@ -1112,7 +1112,7 @@
 
 **Remember:** Requiring every local section to extend globally kills higher sheaf cohomology, giving exact resolutions.
 
-*Makes the theorem clean to state or prove.* Rank \#3748. MSC 55N30 (Sheaf cohomology in algebraic topology), 18F20. arXiv math.AT, math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#316. MSC 55N30 (Sheaf cohomology in algebraic topology), 18F20. arXiv math.AT, math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An abelian sheaf F is flasque if every section over an open set extends to every larger open set, so all restriction maps are surjective.
 
@@ -1133,7 +1133,7 @@
 
 **Remember:** Cupping with the Euler class e links base and total cohomology of any oriented S<sup>k-bundle</sup> in one exact sequence.
 
-*Makes the theorem clean to state or prove.* Rank \#4644. MSC 55N45 (Products and intersections in homology and cohomology), 55R20. arXiv math.AT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#9051. MSC 55N45 (Products and intersections in homology and cohomology), 55R20. arXiv math.AT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For an oriented sphere bundle S<sup>k</sup> → E → M, the Euler class e ∈ H<sup>k+1</sup>(M) is the pullback of the Thom class along the zero section (or the transgression of the fiber generator); the Gysin sequence places cup product with e between π<sup>\*</sup>: H<sup>\*</sup>(M) → H<sup>\*</sup>(E) and fiber integration π\_!: H<sup>\*</sup>(E) → H<sup>\*−k</sup>(M).
 
@@ -1151,7 +1151,7 @@
 
 **Remember:** Allowing infinite chains that meet each compact set finitely makes proper maps push homology forward.
 
-*True by definition.* Rank \#4678. MSC 55N35 (Other homology theories in algebraic topology), 55P57. arXiv math.AT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#7358. MSC 55N35 (Other homology theories in algebraic topology), 55P57. arXiv math.AT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** On a locally compact Hausdorff space, a locally finite singular chain is a formal sum of singular simplices that may be infinite. Each compact set must meet only finitely many simplices with nonzero coefficient. The boundary is taken term by term, and the homology of these chains is Borel–Moore homology.
 
@@ -1169,7 +1169,7 @@
 
 **Remember:** Evaluating a ∪ b on \[M\] turns middle cohomology into a unimodular form fixed by graded commutativity.
 
-*True by definition.* Rank \#5767. MSC 55N45 (Products and intersections in homology and cohomology), 57N65. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#7085. MSC 55N45 (Products and intersections in homology and cohomology), 57N65. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** For a closed oriented 2n-manifold M, the intersection form pairs integral classes a, b ∈ Hⁿ(M) by evaluating the cup product a ⌣ b on the fundamental class \[M\].
 
@@ -1185,7 +1185,7 @@
 
 **Remember:** Picking an open cover whose finite overlaps are F-acyclic makes one Čech complex give H<sup>\*</sup>(X, F).
 
-*Makes the theorem clean to state or prove.* Rank \#5797. MSC 55N30 (Sheaf cohomology in algebraic topology), 55N05, 18G40. arXiv math.AT, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#671. MSC 55N30 (Sheaf cohomology in algebraic topology), 55N05, 18G40. arXiv math.AT, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An open cover is a Leray cover for a sheaf F when F has no higher cohomology on any finite intersection of cover sets. Its Čech complex uses only the sections of F over these intersections.
 
@@ -1205,7 +1205,7 @@
 
 **Remember:** Keeping homotopy, exactness, and excision without the dimension axiom unifies ordinary cohomology, K-theory, and cobordism.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#6799. MSC 55N20 (Generalized (extraordinary) homology and cohomology theories in algebraic topology), 55N40. arXiv math.AT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#8210. MSC 55N20 (Generalized (extraordinary) homology and cohomology theories in algebraic topology), 55N40. arXiv math.AT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A generalized cohomology theory is a functor that satisfies the Eilenberg–Steenrod axioms of homotopy invariance, exactness and excision, but not the dimension axiom. So the cohomology of a point may be non-zero in degrees other than 0.
 
@@ -1224,7 +1224,7 @@
 
 **Remember:** Ordinary cohomology of the homotopy quotient (X × EG)/G defines Borel equivariant cohomology, matching H<sup>\*</sup>(X/G) when free.
 
-*True by definition. Confidence: medium.* Rank \#6831. MSC 55N91 (Equivariant homology and cohomology in algebraic topology), 55R10. arXiv math.AT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition. Confidence: medium.* Rank \#4143. MSC 55N91 (Equivariant homology and cohomology in algebraic topology), 55R10. arXiv math.AT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The Borel construction of a G-space X is (X × EG)/G with the diagonal action, where EG is a contractible space with a free G-action. Borel equivariant cohomology of X is the ordinary cohomology of this space.
 
@@ -1240,7 +1240,7 @@
 
 **Remember:** Comparing Cℓ<sub>n+1</sub>- and Cℓ<sub>n</sub>-module bundles makes 8-fold real Bott periodicity follow from Clifford periodicity.
 
-*True by definition. Confidence: medium.* Rank \#6874. MSC 55N15 (Topological K-theory), 15A66. arXiv math.AT, math.KT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition. Confidence: medium.* Rank \#7094. MSC 55N15 (Topological K-theory), 15A66. arXiv math.AT, math.KT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let Cℓₙ be the real Clifford algebra on n anticommuting generators with square +1. Karoubi’s degree −n group of X is built only from restricting Cℓₙ₊₁-module bundles on X to Cℓₙ-module bundles. Precisely, it is π₀ of the homotopy fiber of this restriction on topological K-theory spectra (our own).
 
@@ -1258,7 +1258,7 @@
 
 **Remember:** Direct limits of nerve cohomology over refining open covers make Alexander duality hold for arbitrary compacta in S<sup>n</sup>.
 
-*Rules out counterexamples.* Rank \#8621. MSC 55N05 (?ech types), 55M05. arXiv math.AT. Level 3: graduate. Mechanism: Test Against Probes.
+*Rules out counterexamples.* Rank \#8240. MSC 55N05 (?ech types), 55M05. arXiv math.AT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Reduced Čech cohomology is the direct limit, over open covers ordered by refinement, of the reduced simplicial cohomology of their nerves. The nerve of a cover has a simplex for each finite family of members with a common point.
 
@@ -1276,7 +1276,7 @@
 
 **Remember:** Assigning path-homotopy-invariant fiber isomorphisms L<sub>x</sub> → L<sub>y</sub> identifies locally constant sheaves with π<sub>1</sub>-representations.
 
-*True by definition.* Rank \#8657. MSC 55N25 (Homology with local coefficients, equivariant cohomology), 14F35. arXiv math.AT, math.AG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3522. MSC 55N25 (Homology with local coefficients, equivariant cohomology), 14F35. arXiv math.AT, math.AG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A local system on X is a locally constant sheaf of vector spaces; equivalently, when X has a universal cover, it assigns a fiber L<sub>x</sub> to each point and composable path-homotopy-invariant isomorphisms L<sub>x</sub> → L<sub>y</sub>.
 
@@ -1292,7 +1292,7 @@
 
 **Remember:** Requiring E<sup>\*</sup>(∨ X<sub>i</sub>) ≅ ∏ E<sup>\*</sup>(X<sub>i</sub>) lets an isomorphism on S<sup>0</sup> determine the theory on all CW complexes.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#8696. MSC 55N20 (Generalized (extraordinary) homology and cohomology theories in algebraic topology), 55N40. arXiv math.AT. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples. Confidence: medium.* Rank \#9813. MSC 55N20 (Generalized (extraordinary) homology and cohomology theories in algebraic topology), 55N40. arXiv math.AT. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A reduced cohomology theory satisfies the wedge axiom if, for every family of pointed CW complexes Xᵢ and every degree n, restriction gives Ẽⁿ(∨ᵢ Xᵢ) ≅ ∏ᵢ Ẽⁿ(Xᵢ). So its value on an infinite wedge of spheres is fixed by its value on each sphere.
 
@@ -1311,7 +1311,7 @@
 
 **Remember:** Taking the direct limit of H<sup>k</sup>(M, M ∖ K) over compact K restores Poincaré duality H<sup>k</sup><sub>c</sub>(M) ≅ H<sub>n−k</sub>(M) without compactness.
 
-*Makes the theorem clean to state or prove.* Rank \#9296. MSC 55N10 (Singular homology and cohomology theory), 55M05, 57N65. arXiv math.AT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#4715. MSC 55N10 (Singular homology and cohomology theory), 55M05, 57N65. arXiv math.AT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a manifold M, compactly supported cohomology Hᵏ<sub>c</sub>(M) is the direct limit of Hᵏ(M, M ∖ K) over compact subsets K, ordered by inclusion. It keeps only the classes that vanish away from some compact set.
 
@@ -1329,7 +1329,7 @@
 
 **Remember:** Bounding how chains meet codimension-k strata by a perversity p(k) restores Poincaré duality on singular pseudomanifolds.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9333. MSC 55N33 (Intersection homology and cohomology in algebraic topology), 14F43, 14F08. arXiv math.AT, math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9966. MSC 55N33 (Intersection homology and cohomology in algebraic topology), 14F43, 14F08. arXiv math.AT, math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** On a stratified PL pseudomanifold, a perversity p gives an integer p(k) for each singular codimension k. Intersection homology is the homology of the i-chains that meet each codimension-k stratum in dimension at most i − k + p(k). The boundary of such a chain must obey the same bound with i − 1 in place of i.
 
@@ -1348,7 +1348,7 @@
 
 **Remember:** Treating H<sup>\*</sup><sub>T</sub>(M; ℚ) as an H<sup>\*</sup>(BT)-module lets inverting weights localize global invariants straight to fixed points.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10413. MSC 55N91 (Equivariant homology and cohomology in algebraic topology), 53D20. arXiv math.AT, math.SG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11800. MSC 55N91 (Equivariant homology and cohomology in algebraic topology), 53D20. arXiv math.AT, math.SG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a torus T, rational equivariant cohomology is a module over the polynomial ring H(BT), the equivariant cohomology of a point. This lets one discard torsion, the classes killed by some nonzero polynomial.
 
@@ -1366,7 +1366,7 @@
 
 **Remember:** Functions X<sup>p+1</sup> → G modulo locally zero ones give taut cohomology matching Čech without choosing covers.
 
-*True by definition.* Rank \#10437. MSC 55N35 (Other homology theories in algebraic topology), 55N05. arXiv math.AT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#8221. MSC 55N35 (Other homology theories in algebraic topology), 55N05. arXiv math.AT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** An Alexander–Spanier p-cochain on X is a function φ: X<sup>p+1</sup> → G with alternating coboundary dφ; φ is locally zero if some open cover {U} of X satisfies φ\|\_{U<sup>p+1</sup>} = 0 for all U. Alexander–Spanier cohomology is the cohomology of the quotient complex of cochains modulo locally zero cochains.
 
@@ -1384,7 +1384,7 @@
 
 **Remember:** Defining homology via regular cycles (or derived lim<sup>1</sup> corrections) fixes Čech's broken exactness on wild compacta.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#11012. MSC 55N07 (Steenrod-Sitnikov homologies), 55N05. arXiv math.AT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Rules out counterexamples. Confidence: medium.* Rank \#12176. MSC 55N07 (Steenrod-Sitnikov homologies), 55N05. arXiv math.AT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Steenrod homology H\_\*<sup>St</sup>(X) of a compact metric space X is defined from regular cycles — infinite simplicial chains on nerves whose simplex diameters shrink to zero — and is characterized by the Eilenberg–Steenrod axioms together with relative homeomorphism invariance and the cluster axiom (our own).
 
@@ -1402,7 +1402,7 @@
 
 **Remember:** Infimal ε-shifts between persistence modules equal barcode bottleneck distance, proving algebraic stability of persistence.
 
-*Makes the theorem clean to state or prove.* Rank \#12219. MSC 55N31 (Persistent homology and applications, topological data analysis). arXiv math.AT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#11530. MSC 55N31 (Persistent homology and applications, topological data analysis). arXiv math.AT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Persistence modules V and W are ε-interleaved if natural maps V(t) → W(t + ε) and W(t) → V(t + ε) compose to the structure maps from t to t + 2ε. Interleaving distance is the infimum of such ε, and bottleneck distance is the infimum of ε for which the barcodes have an ε-matching. An ε-matching moves matched endpoints by at most ε and leaves unmatched only intervals of length at most 2ε.
 
@@ -1422,7 +1422,7 @@
 
 **Remember:** Spaces E<sub>k</sub> with E<sub>k</sub> ≃ ΩE<sub>k+1</sub> stabilize π<sub>n</sub>(E) = π<sub>n+k</sub>(E<sub>k</sub>) and represent generalized cohomology.
 
-*True by definition.* Rank \#323. MSC 55P42 (Stable homotopy theory, spectra), 55N20. arXiv math.AT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#1998. MSC 55P42 (Stable homotopy theory, spectra), 55N20. arXiv math.AT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A spectrum E consists of pointed spaces E<sub>k</sub> with structure maps ΣE<sub>k</sub> → E<sub>k+1</sub>, and homotopy groups π<sub>n</sub>(E) = colim<sub>k</sub> π<sub>n+k</sub>(E<sub>k</sub>). It is an Ω-spectrum when every adjoint map E<sub>k</sub> → ΩE<sub>k+1</sub> is a weak homotopy equivalence.
 
@@ -1440,7 +1440,7 @@
 
 **Remember:** Concentrating all homotopy in π<sub>n</sub> = G builds K(G, n), unique up to homotopy with ΩK(G, n) ≃ K(G, n − 1).
 
-*True by definition.* Rank \#454. MSC 55P20 (Eilenberg-Mac Lane spaces), 55P35. arXiv math.AT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#1812. MSC 55P20 (Eilenberg-Mac Lane spaces), 55P35. arXiv math.AT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** An Eilenberg–MacLane space K(G, n) is a path-connected CW complex with π<sub>n</sub>(K(G, n)) ≅ G and π<sub>k</sub>(K(G, n)) = 0 for all k ≠ n.
 
@@ -1459,7 +1459,7 @@
 
 **Remember:** On connected pointed CW complexes, a functor turning wedges to products and pushouts to pullbacks is representable.
 
-*Makes the theorem clean to state or prove.* Rank \#598. MSC 55P65 (Homotopy functors in algebraic topology), 55N20. arXiv math.AT. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#1287. MSC 55P65 (Homotopy functors in algebraic topology), 55N20. arXiv math.AT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A Brown functor is a contravariant functor from the homotopy category of connected pointed CW complexes to pointed sets that turns arbitrary wedges into products. On every homotopy pushout, two elements that agree on the common part must both come from one element on the pushout.
 
@@ -1479,7 +1479,7 @@
 
 **Remember:** With π<sub>1</sub> = 0, relative Hurewicz turns H\_\*(C<sub>f</sub>) = 0 into π\_\*(f) bijections, triggering Whitehead's theorem.
 
-*Makes the theorem clean to state or prove.* Rank \#1548. MSC 55P10 (Homotopy equivalences in algebraic topology), 55N10. arXiv math.AT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#4809. MSC 55P10 (Homotopy equivalences in algebraic topology), 55N10. arXiv math.AT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A map f : X → Y is a homology equivalence if the induced map f<sub>\*</sub> : Hₙ(X) → Hₙ(Y) on homology with integer coefficients is an isomorphism for every n ≥ 0. A space X is acyclic if it is not empty and the map from X to a point is a homology equivalence: H₀(X) ≅ ℤ and Hₙ(X) = 0 for n ≥ 1. A homotopy equivalence is a map with an inverse up to homotopy (deformation of maps); it is always a homology equivalence.
 
@@ -1498,7 +1498,7 @@
 
 **Remember:** Lifting a ring R to its spectrum HR identifies HR-module spectra with unbounded chain complexes over R.
 
-*Makes the theorem clean to state or prove.* Rank \#1570. MSC 55P43 (Spectra with additional structure (E<sub>∞</sub>, A<sub>∞</sub>, ring spectra, etc.)), 18G80, 13D09. arXiv math.AT, math.KT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#1939. MSC 55P43 (Spectra with additional structure (E<sub>∞</sub>, A<sub>∞</sub>, ring spectra, etc.)), 18G80, 13D09. arXiv math.AT, math.KT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a ring R, the Eilenberg–MacLane ring spectrum HR has π₀HR = R and no other homotopy groups. A left HR-module is a spectrum M with a unital, coherently associative action HR ∧ M → M.
 
@@ -1517,7 +1517,7 @@
 
 **Remember:** A map inducing bijections on π<sub>0</sub> and all π<sub>n</sub> induces bijections \[Z, X\] → \[Z, Y\] for every CW complex Z.
 
-*True by definition. Confidence: medium.* Rank \#2070. MSC 55P10 (Homotopy equivalences in algebraic topology), 55Q05. arXiv math.AT. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition. Confidence: medium.* Rank \#6205. MSC 55P10 (Homotopy equivalences in algebraic topology), 55Q05. arXiv math.AT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A continuous map f : X → Y is a weak homotopy equivalence if it induces a bijection π<sub>0</sub>(X) → π<sub>0</sub>(Y) and isomorphisms π<sub>n</sub>(X, x) → π<sub>n</sub>(Y, f(x)) for every basepoint x and all n ≥ 1.
 
@@ -1535,7 +1535,7 @@
 
 **Remember:** Vanishing π<sub>n</sub> for n ≥ 2 makes the universal cover weakly contractible, so π<sub>1</sub> alone determines homotopy type.
 
-*True by definition.* Rank \#2097. MSC 55P20 (Eilenberg-Mac Lane spaces), 57M10. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#4937. MSC 55P20 (Eilenberg-Mac Lane spaces), 57M10. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The homotopy group πₙ(X) of a space X with a base point is the set of maps Sⁿ → X that respect base points, up to homotopy (deformation). A path-connected space X is aspherical if πₙ(X) = 0 for every n ≥ 2. A CW complex is a space built from cells. The universal cover of a connected CW complex X is a simply connected space (path-connected, with trivial π₁) with a covering map to X: each point of X has an open neighbourhood U whose preimage is a disjoint union of copies of U.
 
@@ -1553,7 +1553,7 @@
 
 **Remember:** Killing a perfect normal subgroup P ◁ π<sub>1</sub>(X) via 2- and 3-cells preserves H\_\*(X) and defines K<sub>n</sub>(R) = π<sub>n</sub>(BGL(R)<sup>+</sup>).
 
-*Makes the theorem clean to state or prove.* Rank \#2120. MSC 55P15 (Classification of homotopy type), 19D06. arXiv math.AT, math.KT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#2620. MSC 55P15 (Classification of homotopy type), 19D06. arXiv math.AT, math.KT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a connected CW complex X and a perfect normal subgroup P = \[P, P\] of π<sub>1</sub>(X), Quillen's plus construction is an acyclic map f: X → X<sup>+</sup> inducing an isomorphism on all homology with local coefficients from π<sub>1</sub>(X)/P and having ker(π<sub>1</sub>(f)) = P.
 
@@ -1571,7 +1571,7 @@
 
 **Remember:** Inductively attaching cells to kill π\_\* kernels builds a CW weak equivalent unique up to homotopy.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#2851. MSC 55P10 (Homotopy equivalences in algebraic topology), 57Q05, 55P15. arXiv math.AT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#6394. MSC 55P10 (Homotopy equivalences in algebraic topology), 57Q05, 55P15. arXiv math.AT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A CW complex is a space built by gluing discs along their boundary spheres, in order of dimension. The homotopy group πₙ(X, x) is the set of homotopy classes of maps Sⁿ → X that send the base point to x. A map f : Z → X is a weak homotopy equivalence if it induces a bijection on path components and a bijection πₙ(Z, z) → πₙ(X, f(z)) for every n ≥ 1 and every point z. A CW approximation of X is a weak homotopy equivalence f : Z → X from a CW complex Z.
 
@@ -1589,7 +1589,7 @@
 
 **Remember:** Reversing arrows in homotopy diagrams pairs Σ with Ω, cofibers with fibers, and Postnikov towers with Whitehead towers.
 
-*Makes the theorem clean to state or prove.* Rank \#3780. MSC 55P30 (Eckmann-Hilton duality), 55P05, 55R05. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#9694. MSC 55P30 (Eckmann-Hilton duality), 55P05, 55R05. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Eckmann–Hilton duality is the heuristic and structural correspondence in pointed homotopy theory obtained by reversing arrows in universal diagrams: exchanging coproducts (wedges) with products, pushouts (cofibers) with pullbacks (fibers), suspensions Σ with loops Ω, and K(G, n) with Moore spaces M(G, n).
 
@@ -1607,7 +1607,7 @@
 
 **Remember:** Taking words in X with basepoint e deleted builds J(X) ≃ ΩΣX, splitting ΣΩΣX into smash powers ⋁ ΣX<sup>∧k</sup>.
 
-*True by definition.* Rank \#3812. MSC 55P35 (Loop spaces), 55P40. arXiv math.AT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#9214. MSC 55P35 (Loop spaces), 55P40. arXiv math.AT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For a pointed space (X, e), the James reduced product J(X) is the quotient of ∐<sub>n≥0</sub> X<sup>n</sup> obtained by deleting any coordinate equal to the basepoint e; it is the free topological monoid generated by X with identity e.
 
@@ -1625,7 +1625,7 @@
 
 **Remember:** Suspension E : π<sub>k</sub>(X) → π<sub>k+1</sub>(ΣX) is an isomorphism for k &lt; 2n − 1 on (n − 1)-connected CW complexes.
 
-*Makes the theorem clean to state or prove.* Rank \#4713. MSC 55P40 (Suspensions), 55Q40. arXiv math.AT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#8423. MSC 55P40 (Suspensions), 55Q40. arXiv math.AT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The suspension homomorphism E : π<sub>k</sub>(X) → π<sub>k+1</sub>(ΣX) sends the homotopy class of f : S<sup>k</sup> → X to that of Σf : S<sup>k+1</sup> → ΣX.
 
@@ -1644,7 +1644,7 @@
 
 **Remember:** Pairing spectra X and D via D ∧ X → S and S → X ∧ D turns Alexander duality into a formal monoidal identity.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#4744. MSC 55P25 (Spanier-Whitehead duality), 55P42. arXiv math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#6644. MSC 55P25 (Spanier-Whitehead duality), 55P42. arXiv math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In a symmetric monoidal category, a dual of X is an object D with maps D ⊗ X → 1 and 1 → X ⊗ D whose two zigzag composites are the identities of X and D. Spanier–Whitehead duality is this duality for the smash product of spectra, with the sphere spectrum as unit. The trace of a map is coevaluation, then the map with a swap of factors, then evaluation (our own).
 
@@ -1663,7 +1663,7 @@
 
 **Remember:** Taking successive homotopy fibers over K(π<sub>n</sub>, n) kills π<sub>k</sub> for k &lt; n so Hurewicz reads off each next homotopy group.
 
-*True by definition.* Rank \#4775. MSC 55P15 (Classification of homotopy type), 55S45. arXiv math.AT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#6273. MSC 55P15 (Classification of homotopy type), 55S45. arXiv math.AT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Whitehead tower of a connected space X is a tower of fibrations ⋯ → X⟨n+1⟩ → X⟨n⟩ → ⋯ → X where each X⟨n⟩ is (n − 1)-connected, the map X⟨n⟩ → X induces isomorphisms on π<sub>k</sub> for all k ≥ n, and the fiber of X⟨n+1⟩ → X⟨n⟩ is K(π<sub>n</sub>(X), n − 1).
 
@@ -1681,7 +1681,7 @@
 
 **Remember:** Gluing rationalization S\_ℚ and profinite completion over their rational overlap recovers any spectrum X.
 
-*Makes the theorem clean to state or prove.* Rank \#4813. MSC 55P60 (Localization and completion in homotopy theory), 55P42. arXiv math.AT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#6752. MSC 55P60 (Localization and completion in homotopy theory), 55P42. arXiv math.AT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Rationalization is localization at the rational sphere Sℚ, and profinite completion is the product over all primes p of localizations at the mod-p Moore spectrum S/p. Here localization at E is the universal map from X to a spectrum Z with \[Y, Z\] = 0 whenever E ∧ Y ≃ 0.
 
@@ -1699,7 +1699,7 @@
 
 **Remember:** Gluing A and C to the ends of B × \[0, 1\] makes the pushout invariant under replacing A, B, or C by equivalent spaces.
 
-*Rules out counterexamples.* Rank \#5825. MSC 55P05 (Homotopy extension properties, cofibrations in algebraic topology), 55P10, 18A30. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Rules out counterexamples.* Rank \#11226. MSC 55P05 (Homotopy extension properties, cofibrations in algebraic topology), 55P10, 18A30. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The homotopy pushout (double mapping cylinder) of A ← B → C glues B × \[0, 1\] to A at B × {0} via f and to C at B × {1} via g.
 
@@ -1717,7 +1717,7 @@
 
 **Remember:** Pasting two homotopy pushout squares identifies the cofiber of Y → C<sub>f</sub> with ΣX, building Puppe sequences.
 
-*True by definition.* Rank \#5856. MSC 55P40 (Suspensions), 55P05. arXiv math.AT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#7802. MSC 55P40 (Suspensions), 55P05. arXiv math.AT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For a map f : X → Y of pointed spaces, the homotopy cofiber C(f) is the homotopy pushout of Y ← X → ∗. Concretely, attach the cone on X to Y along f.
 
@@ -1735,7 +1735,7 @@
 
 **Remember:** Asking for unit and counit maps with the sphere spectrum singles out finite CW spectra as the dualizables.
 
-*Makes the theorem clean to state or prove.* Rank \#5884. MSC 55P42 (Stable homotopy theory, spectra), 55P25, 18G80. arXiv math.AT. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#7299. MSC 55P42 (Stable homotopy theory, spectra), 55P25, 18G80. arXiv math.AT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A spectrum X is dualizable when it has a dual DX, with maps DX ∧ X → S and S → X ∧ DX for the sphere spectrum S that satisfy the two triangle identities. It is compact when maps out of it, \[X, −\], turn every wedge of spectra into the direct sum of the groups.
 
@@ -1751,7 +1751,7 @@
 
 **Remember:** A free graded-commutative ℚ-DGA with decomposable differential is unique and its degree-n generators dualize π<sub>n</sub>(X) ⊗ ℚ.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#6902. MSC 55P62 (Rational homotopy theory). arXiv math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#8918. MSC 55P62 (Rational homotopy theory). arXiv math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A simply connected minimal Sullivan algebra over ℚ is a free graded-commutative algebra on generators of degree at least 2, with a differential of degree +1 that squares to zero. The differential sends each generator to sums of products of at least two earlier generators, so it has no linear part.
 
@@ -1770,7 +1770,7 @@
 
 **Remember:** Endowing spectrum levels with continuous O(n)-actions fixes symmetric-spectrum defects so π\_\* detects equivalences.
 
-*Rules out counterexamples.* Rank \#7792. MSC 55P42 (Stable homotopy theory, spectra), 55Q10. arXiv math.AT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#9752. MSC 55P42 (Stable homotopy theory, spectra), 55Q10. arXiv math.AT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An orthogonal spectrum is a sequence of based spaces Xₙ with structure maps Xₙ ∧ Sᵐ → Xₙ₊ₘ. Each Xₙ has a continuous action of the orthogonal group O(n), not only of a discrete symmetric group. The structure maps are O(n) × O(m)-equivariant for the block-sum action, respect iteration, and are the identity for m = 0.
 
@@ -1789,7 +1789,7 @@
 
 **Remember:** A comultiplication X → X ∨ X with homotopy counit and coinverse turns \[X, Y\] into a natural group for every target Y.
 
-*True by definition.* Rank \#9964. MSC 55P45 (H-spaces and duals), 55P30. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#6292. MSC 55P45 (H-spaces and duals), 55P30. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** In the pointed homotopy category, a co-H-space (cogroup object when coassociative with coinverse) is a pointed space X equipped with a pinch map c: X → X ∨ X whose compositions with both projections to X are homotopic to id<sub>X</sub> (our own).
 
@@ -1807,7 +1807,7 @@
 
 **Remember:** When π<sub>1</sub> is nilpotent and acts nilpotently on all π<sub>n</sub>, a space localizes cleanly at any set of primes via Postnikov towers.
 
-*Makes the theorem clean to state or prove.* Rank \#10467. MSC 55P60 (Localization and completion in homotopy theory). arXiv math.AT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#11149. MSC 55P60 (Localization and completion in homotopy theory). arXiv math.AT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Fix a set T of primes. A nilpotent group is T-local when x ↦ x<sup>q</sup> is a bijection for every prime q outside T. A connected space is nilpotent when π₁ is nilpotent and acts nilpotently on each higher πₙ.
 
@@ -1826,7 +1826,7 @@
 
 **Remember:** Defining weak G-equivalences by weak equivalences on every H-fixed space models G-spaces as orbit-category presheaves.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11039. MSC 55P91 (Equivariant homotopy theory in algebraic topology), 18N40. arXiv math.AT. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10759. MSC 55P91 (Equivariant homotopy theory in algebraic topology), 18N40. arXiv math.AT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Fix a compact Lie group G. A G-map f is a weak G-equivalence when, for every closed subgroup H, its restriction fᴴ to the points fixed by H is a weak homotopy equivalence. These fixed points Xᴴ are the G-maps from G/H to X, so they form a presheaf on the orbits G/H (our own).
 
@@ -1844,7 +1844,7 @@
 
 **Remember:** Requiring H: X × \[0, 1\] → Y to have compact preimages stops mass escaping to infinity, preserving H<sup>\*</sup><sub>c</sub> and ends.
 
-*Rules out counterexamples.* Rank \#11061. MSC 55P57 (Proper homotopy theory), 54C10. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#5301. MSC 55P57 (Proper homotopy theory), 54C10. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A continuous map f: X → Y is proper when the preimage f<sup>−1</sup>(K) of every compact set K ⊆ Y is compact in X; a proper homotopy is a proper map H: X × \[0, 1\] → Y, defining proper homotopy equivalence on noncompact spaces (our own).
 
@@ -1862,7 +1862,7 @@
 
 **Remember:** A Moore space M(G, n) has sole reduced homology G in degree n, so wedges of M(G<sub>n</sub>, n) realize any homology sequence.
 
-*True by definition. Confidence: medium.* Rank \#12418. MSC 55P15 (Classification of homotopy type), 55N10. arXiv math.AT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition. Confidence: medium.* Rank \#9175. MSC 55P15 (Classification of homotopy type), 55N10. arXiv math.AT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For an abelian group G and n ≥ 1, a Moore space M(G, n) is a CW complex (simply connected if n ≥ 2) with H̃<sub>n</sub>(M(G, n)) ≅ G and H̃<sub>k</sub> = 0 for all k ≠ n.
 
@@ -1881,7 +1881,7 @@
 
 **Remember:** Replacing a compactum in the Hilbert cube by its pro-system of open neighborhoods fixes wild local pathologies.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13066. MSC 55P55 (Shape theory). arXiv math.AT, math.GN. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9414. MSC 55P55 (Shape theory). arXiv math.AT, math.GN. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Embed the compact metric space X in the Hilbert cube. Its shape is the system of homotopy types of its open neighbourhoods, linked by the inclusions of smaller into larger ones, taken as a pro-homotopy type.
 
@@ -1899,7 +1899,7 @@
 
 **Remember:** Working mod finite groups computes H<sup>\*</sup>(ΩS<sup>n</sup>; ℚ) and proves π<sub>k</sub>(S<sup>n</sup>) is finite except in degrees n and 2n − 1.
 
-*Makes the theorem clean to state or prove.* Rank \#230. MSC 55Q40 (Homotopy groups of spheres), 55T10. arXiv math.AT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#784. MSC 55Q40 (Homotopy groups of spheres), 55T10. arXiv math.AT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A Serre class C of abelian groups (such as all finite abelian groups) is closed under subgroups, quotients, and extensions; mod-C homology and homotopy isomorphisms ignore torsion and reduce rational homotopy groups of spheres to rational cohomology of loop spaces (our own).
 
@@ -1917,7 +1917,7 @@
 
 **Remember:** H(f) = 1 for S<sup>2n−1</sup> → S<sup>n</sup> holds only for n ∈ {1, 2, 4, 8}, classifying division algebras and H-space spheres.
 
-*Makes the theorem clean to state or prove.* Rank \#339. MSC 55Q25 (Hopf invariants), 55P45, 55N15. arXiv math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#2689. MSC 55Q25 (Hopf invariants), 55P45, 55N15. arXiv math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a map f: S<sup>2n−1</sup> → S<sup>n</sup>, the Hopf invariant H(f) ∈ ℤ is the integer with α<sup>2</sup> = H(f)β in the integral cohomology of the mapping cone C<sub>f</sub> = S<sup>n</sup> ∪<sub>f</sub> D<sup>2n</sup>; real division algebra multiplications on ℝ<sup>n</sup> produce maps with H(f) = 1 via the Hopf construction.
 
@@ -1935,7 +1935,7 @@
 
 **Remember:** Regular preimages of a framed point equate π<sub>n+k</sub>(S<sup>n</sup>) with framed k-manifolds, computing low stable stems.
 
-*True by definition.* Rank \#1156. MSC 55Q10 (Stable homotopy groups), 55Q45, 57R90. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#2878. MSC 55Q10 (Stable homotopy groups), 55Q45, 57R90. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A framed k-submanifold of S<sup>n+k</sup> is a closed smooth k-manifold equipped with a trivialization of its normal bundle; two framed k-manifolds are framed cobordant if they bound a framed (k + 1)-manifold in S<sup>n+k</sup> × \[0, 1\] (our own).
 
@@ -1953,7 +1953,7 @@
 
 **Remember:** Vanishing of triad groups π<sub>q</sub>(X; A, B) through m + n yields homotopy excision and Freudenthal suspension.
 
-*Makes the theorem clean to state or prove.* Rank \#2142. MSC 55Q20 (Homotopy groups of wedges, joins, and simple spaces), 55Q70, 55P40. arXiv math.AT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#8260. MSC 55Q20 (Homotopy groups of wedges, joins, and simple spaces), 55Q70, 55P40. arXiv math.AT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a pushout triad (X; A, B) with C = A ∩ B, the triad homotopy group π<sub>q</sub>(X; A, B) measures the kernel and cokernel of the excision map i\_\*: π<sub>q</sub>(A, C) → π<sub>q</sub>(X, B) (equivalently relative homotopy of the homotopy fiber of A → X relative to C → B) (our own).
 
@@ -1971,7 +1971,7 @@
 
 **Remember:** Passing to π<sub>n</sub><sup>s</sup>(X) = colim<sub>k</sub> π<sub>n+k</sub>(Σ<sup>k</sup> X) stabilizes homotopy groups so suspension becomes an isomorphism in every degree.
 
-*True by definition.* Rank \#4849. MSC 55Q10 (Stable homotopy groups), 55P40. arXiv math.AT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#6399. MSC 55Q10 (Stable homotopy groups), 55P40. arXiv math.AT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a based space X, the stable homotopy group πₙˢ(X) is the colimit of πₙ₊ₖ(ΣᵏX) under reduced suspension, over the k ≥ 0 with n + k ≥ 2.
 
@@ -1989,7 +1989,7 @@
 
 **Remember:** Indexing iterated Whitehead products by Hall basis words splits Ω(ΣX ∨ ΣY) into a weak product of ΩΣ(X<sup>∧i</sup> ∧ Y<sup>∧j</sup>).
 
-*Makes the theorem clean to state or prove.* Rank \#4890. MSC 55Q20 (Homotopy groups of wedges, joins, and simple spaces), 55P35, 55Q15. arXiv math.AT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#11093. MSC 55Q20 (Homotopy groups of wedges, joins, and simple spaces), 55P35, 55Q15. arXiv math.AT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For connected pointed CW complexes X and Y, the Hilton–Milnor splitting uses iterated Samelson/Whitehead products indexed by a Hall basis of the free Lie algebra on two generators to map the weak infinite product ∏ ΩΣ(X<sup>∧i</sup> ∧ Y<sup>∧j</sup>) into Ω(ΣX ∨ ΣY) (our own).
 
@@ -2007,7 +2007,7 @@
 
 **Remember:** Dragging the basepoint around a loop lets π<sub>1</sub> act on π<sub>n</sub> so \[S<sup>n</sup>, X\] = π<sub>n</sub>(X)/π<sub>1</sub>(X), trivial on simple spaces.
 
-*True by definition.* Rank \#5918. MSC 55Q05 (Homotopy groups, general; sets of homotopy classes), 55Q20, 55S37. arXiv math.AT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#8232. MSC 55Q05 (Homotopy groups, general; sets of homotopy classes), 55Q20, 55S37. arXiv math.AT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Let πₙ(X, x₀) be the classes of maps Sⁿ → X that send a chosen point s₀ to x₀, up to homotopies that keep s₀ at x₀; π₁ is the fundamental group. For a loop c at x₀ and such a map f, \[c\]·\[f\] is the class of a map g joined to f by a homotopy h<sub>t</sub> that moves the base point along c: h<sub>t</sub>(s₀) = c(t). This defines an action of π₁(X, x₀) on πₙ(X, x₀) by automorphisms; for n = 1 it is conjugation. A path-connected space is simple, or abelian, if the action is trivial for every n ≥ 1.
 
@@ -2025,7 +2025,7 @@
 
 **Remember:** Vanishing π<sub>k</sub> for k ≤ n lets every cell boundary extend over the next disk, contracting all ≤ n-dim maps.
 
-*True by definition.* Rank \#7818. MSC 55Q05 (Homotopy groups, general; sets of homotopy classes), 54C20. arXiv math.AT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#8641. MSC 55Q05 (Homotopy groups, general; sets of homotopy classes), 54C20. arXiv math.AT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Let n ≥ 0. A space X is n-connected if it is nonempty and πₖ(X, x₀) is trivial for all k ≤ n and all x₀. Here πₖ(X, x₀) is the set of classes of maps Sᵏ → X that send a chosen point to x₀, up to homotopies that keep doing so; π₀ is the set of path components. So 0-connected means path-connected. A map f : X → Y is n-connected if the induced map πₖ(X, x₀) → πₖ(Y, f(x₀)) is a bijection for k &lt; n and onto for k = n, for every x₀. This is the convention of the quote; some authors shift n by one.
 
@@ -2043,7 +2043,7 @@
 
 **Remember:** Mapping into S<sup>p</sup> defines π<sup>p</sup>(X) = \[X, S<sup>p</sup>\], a group for dim X ≤ 2p − 2 that matches H<sup>p</sup>(X) when dim X ≤ p.
 
-*True by definition.* Rank \#9370. MSC 55Q55 (Cohomotopy groups), 55P30. arXiv math.AT. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#11778. MSC 55Q55 (Cohomotopy groups), 55P30. arXiv math.AT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The p-th cohomotopy set of a pointed space X is π<sup>p</sup>(X) = \[X, S<sup>p</sup>\], the set of pointed homotopy classes of maps from X to the p-sphere; when dim(X) ≤ 2p − 2, cellular approximation factors X → S<sup>p</sup> × S<sup>p</sup> through S<sup>p</sup> ∨ S<sup>p</sup>, making π<sup>p</sup>(X) an abelian group (Borsuk–Spanier) (our own).
 
@@ -2061,7 +2061,7 @@
 
 **Remember:** Loop commutators on S<sup>p</sup> ∧ S<sup>q</sup> → ΩX define ⟨α, β⟩ adjoint to \[α, β\], making π\_\*(ΩX) a graded Lie ring.
 
-*True by definition.* Rank \#9402. MSC 55Q15 (Whitehead products and generalizations), 55P35. arXiv math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#12487. MSC 55Q15 (Whitehead products and generalizations), 55P35. arXiv math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For maps α: S<sup>p</sup> → ΩX and β: S<sup>q</sup> → ΩX, their commutator (s, t) ↦ α(s)β(t)α(s)<sup>−1</sup>β(t)<sup>−1</sup> is null-homotopic on S<sup>p</sup> ∨ S<sup>q</sup> and descends to a map S<sup>p</sup> ∧ S<sup>q</sup> → ΩX defining the Samelson product ⟨α, β⟩ ∈ π<sub>p+q</sub>(ΩX).
 
@@ -2079,7 +2079,7 @@
 
 **Remember:** Giving each path its own stopping time r ≥ 0 removes reparametrization homotopies and yields a strict category.
 
-*Makes the theorem clean to state or prove.* Rank \#10499. MSC 55Q05 (Homotopy groups, general; sets of homotopy classes), 55R05, 18F60. arXiv math.AT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#10145. MSC 55Q05 (Homotopy groups, general; sets of homotopy classes), 55R05, 18F60. arXiv math.AT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Moore path in X is a path with its own length r ≥ 0: a map γ from \[0,∞) to X that is constant on \[r,∞). Compose two paths with matching endpoints by running one after the other and adding their lengths.
 
@@ -2097,7 +2097,7 @@
 
 **Remember:** Replacing S<sup>i</sup> by the Moore space M(G, i) defines π<sub>i</sub>(X; G) = \[M(G, i), X\], giving a universal coefficient sequence.
 
-*True by definition.* Rank \#11091. MSC 55Q70 (Homotopy groups of special types), 55P15. arXiv math.AT. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#12462. MSC 55Q70 (Homotopy groups of special types), 55P15. arXiv math.AT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** For an abelian group G and i ≥ 2, the i-th homotopy group of a pointed space X with coefficients in G is π<sub>i</sub>(X; G) = \[M(G, i), X\], where M(G, i) is a Moore space with H̃<sub>i</sub> = G and all other reduced homology zero; it is a group for i ≥ 3 and abelian for i ≥ 4.
 
@@ -2115,7 +2115,7 @@
 
 **Remember:** Taking the inverse limit of π<sub>n</sub> over polyhedral neighborhoods replaces singular π<sub>n</sub> so the Warsaw circle gets π̌<sub>1</sub> ≅ ℤ.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#11722. MSC 55Q07 (Shape groups), 55P55. arXiv math.AT, math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples. Confidence: medium.* Rank \#12688. MSC 55Q07 (Shape groups), 55P55. arXiv math.AT, math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Approximating a compact metric space X by a nested inverse system of polyhedral or ANR neighborhoods {P\_α}, the n-th shape group (or Čech homotopy group) π̌<sub>n</sub>(X) is the inverse limit lim\_α π<sub>n</sub>(P\_α) (our own).
 
@@ -2133,7 +2133,7 @@
 
 **Remember:** Gluing null-homotopies of gf and hg defines the Toda bracket ⟨f, g, h⟩ as a coset constructing new stable stem elements.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11993. MSC 55Q45 (Stable homotopy of spheres), 55Q35. arXiv math.AT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12952. MSC 55Q45 (Stable homotopy of spheres), 55Q35. arXiv math.AT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Take composable based maps f: W → X, g: X → Y and h: Y → Z with gf and hg nullhomotopic, and choose a based nullhomotopy of each. Gluing h applied to the first with the second precomposed with f gives a map SW → Z. The Toda bracket ⟨f, g, h⟩ is the set of all such homotopy classes, over all choices.
 
@@ -2151,7 +2151,7 @@
 
 **Remember:** Composing f ∨ g with the attaching map of S<sup>m</sup> × S<sup>n</sup> defines \[f, g\], which vanishes iff f ∨ g extends to S<sup>m</sup> × S<sup>n</sup>.
 
-*True by definition.* Rank \#12614. MSC 55Q15 (Whitehead products and generalizations), 55S36. arXiv math.AT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#13228. MSC 55Q15 (Whitehead products and generalizations), 55S36. arXiv math.AT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The product Sᵐ × Sⁿ is the wedge Sᵐ ∨ Sⁿ with one cell of dimension m + n attached by a map w. For based maps f and g from these spheres to X, the Whitehead product \[f, g\] is the class of (f ∨ g) ∘ w.
 
@@ -2167,7 +2167,7 @@
 
 **Remember:** Requiring naturality, normalization on ℂP<sup>1</sup>, and c(E ⊕ F) = c(E)c(F) uniquely fixes Chern classes and H<sup>\*</sup>(BU(n); ℤ).
 
-*True by definition.* Rank \#607. MSC 55R40 (Homology of classifying spaces and characteristic classes in algebraic topology), 55R25. arXiv math.AT, math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#125. MSC 55R40 (Homology of classifying spaces and characteristic classes in algebraic topology), 55R25. arXiv math.AT, math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The total Chern class c(E) = 1 + c<sub>1</sub>(E) + ⋯ + c<sub>n</sub>(E) ∈ H<sup>2\*</sup>(X; ℤ) of a rank-n complex vector bundle E is uniquely determined by naturality under pullback, the Whitney sum formula c(E ⊕ F) = c(E) ⌣ c(F), vanishing for i &gt; n, and c<sub>1</sub>(γ<sup>1</sup>) = −\[ℂP<sup>1</sup>\]<sup>\*</sup> on ℂP<sup>1</sup>.
 
@@ -2186,7 +2186,7 @@
 
 **Remember:** Requiring characteristic classes to commute with pullback matches them bijectively with universal classes in H<sup>\*</sup>(BG).
 
-*True by definition.* Rank \#824. MSC 55R40 (Homology of classifying spaces and characteristic classes in algebraic topology), 55R35. arXiv math.AT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#553. MSC 55R40 (Homology of classifying spaces and characteristic classes in algebraic topology), 55R35. arXiv math.AT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** For a topological group G, the universal bundle over BG classifies principal G-bundles over CW complexes by pullback, along maps unique up to homotopy. A characteristic class assigns a cohomology class to each bundle and commutes with pullback.
 
@@ -2204,7 +2204,7 @@
 
 **Remember:** Imposing naturality, w(E ⊕ F) = w(E)w(F), and w<sub>1</sub>(γ<sup>1</sup>) ≠ 0 fixes H<sup>\*</sup>(BO(n); 𝔽<sub>2</sub>) and yields instant immersion bounds.
 
-*True by definition.* Rank \#1180. MSC 55R40 (Homology of classifying spaces and characteristic classes in algebraic topology), 55R25. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#2503. MSC 55R40 (Homology of classifying spaces and characteristic classes in algebraic topology), 55R25. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The total Stiefel–Whitney class w(E) = 1 + w<sub>1</sub>(E) + ⋯ + w<sub>n</sub>(E) ∈ H<sup>\*</sup>(X; 𝔽<sub>2</sub>) of a rank-n real vector bundle E is uniquely determined by naturality, the Whitney sum formula w(E ⊕ F) = w(E) ⌣ w(F), vanishing for i &gt; n, and w<sub>1</sub> ≠ 0 on the Möbius bundle over S<sup>1</sup>.
 
@@ -2222,7 +2222,7 @@
 
 **Remember:** Identifying c<sub>1</sub> : BU(1) → K(ℤ, 2) as a weak equivalence turns complex line bundles on CW complexes into H<sup>2</sup>(X; ℤ).
 
-*True by definition.* Rank \#1601. MSC 55R15 (Classification of fiber spaces or bundles in algebraic topology), 55R40, 55P20. arXiv math.AT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#437. MSC 55R15 (Classification of fiber spaces or bundles in algebraic topology), 55R40, 55P20. arXiv math.AT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The universal first Chern class c₁ is the generator of H²(BU(1); ℤ) that takes the value −1 on ℂP¹ for the tautological line bundle. Here BU(1) is the classifying space of complex line bundles. The first Chern class of a line bundle is the pullback of c₁ along a classifying map.
 
@@ -2238,7 +2238,7 @@
 
 **Remember:** Pulling E back along a homotopy H : A × \[0, 1\] → B reduces homotopy invariance to triviality over intervals.
 
-*True by definition. Confidence: medium.* Rank \#2176. MSC 55R25 (Sphere bundles and vector bundles in algebraic topology), 55R10, 57R22. arXiv math.AT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition. Confidence: medium.* Rank \#3839. MSC 55R25 (Sphere bundles and vector bundles in algebraic topology), 55R10, 57R22. arXiv math.AT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A real vector bundle of rank k over B is a map p : E → B whose fibres p⁻¹(b) are real vector spaces of dimension k, such that every point of B has an open neighbourhood U and a homeomorphism p⁻¹(U) → U × ℝᵏ over U that is linear on each fibre. For a map f : A → B, the pullback f<sup>\*</sup>E is the space of pairs (a, e) in A × E with f(a) = p(e), with the map (a, e) ↦ a to A. It is a vector bundle over A, and its fibre over a is the fibre of E over f(a). Two bundles over A are isomorphic if a homeomorphism between them respects the maps to A and is linear on each fibre.
 
@@ -2257,7 +2257,7 @@
 
 **Remember:** Requiring homotopy lifting for every space Y lets paths transport fibers into homotopy-equivalent fibers.
 
-*True by definition.* Rank \#2877. MSC 55R05 (Fiber spaces in algebraic topology). arXiv math.AT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#1743. MSC 55R05 (Fiber spaces in algebraic topology). arXiv math.AT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A continuous map p : E → B is a Hurewicz fibration if it satisfies the homotopy lifting property with respect to all topological spaces Y: every homotopy H : Y × \[0, 1\] → B whose start H(−, 0) lifts to E admits a continuous lift to E.
 
@@ -2276,7 +2276,7 @@
 
 **Remember:** Setting p<sub>k</sub>(E) = (−1)<sup>k</sup> c<sub>2k</sub>(E ⊗ ℂ) kills odd classes up to 2-torsion and yields rational cobordism invariants.
 
-*True by definition.* Rank \#3843. MSC 55R40 (Homology of classifying spaces and characteristic classes in algebraic topology), 57R20. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#2930. MSC 55R40 (Homology of classifying spaces and characteristic classes in algebraic topology), 57R20. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For a real vector bundle E → X, the k-th Pontryagin class is p<sub>k</sub>(E) = (−1)<sup>k</sup> c<sub>2k</sub>(E ⊗\_ℝ ℂ) ∈ H<sup>4k</sup>(X; ℤ), where E ⊗\_ℝ ℂ is the complexification of E.
 
@@ -2294,7 +2294,7 @@
 
 **Remember:** Deleting collision diagonals from ℂ<sup>n</sup> makes Conf<sub>n</sub>(ℂ)/Σ<sub>n</sub> a K(B<sub>n</sub>, 1) via Fadell–Neuwirth projections.
 
-*Makes the theorem clean to state or prove.* Rank \#4926. MSC 55R80 (Discriminantal varieties and configuration spaces in algebraic topology), 20F36, 58D29. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#688. MSC 55R80 (Discriminantal varieties and configuration spaces in algebraic topology), 20F36, 58D29. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The ordered configuration space Conf<sub>n</sub>(M) is the subspace of M<sup>n</sup> of n-tuples of pairwise distinct points; its quotient UConf<sub>n</sub>(M) = Conf<sub>n</sub>(M)/Σ<sub>n</sub> by the symmetric group parametrizes unordered n-point subsets.
 
@@ -2313,7 +2313,7 @@
 
 **Remember:** Asking each fiber to include weakly into its homotopy fiber preserves the homotopy exact sequence and proves Dold–Thom.
 
-*Rules out counterexamples.* Rank \#4960. MSC 55R65 (Generalizations of fiber spaces and bundles in algebraic topology), 55R05. arXiv math.AT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#10067. MSC 55R65 (Generalizations of fiber spaces and bundles in algebraic topology), 55R05. arXiv math.AT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A surjective map p : E → B is a quasifibration if for every b ∈ B and e ∈ p<sup>-1</sup>(b), the induced map p\_\* : π<sub>i</sub>(E, p<sup>-1</sup>(b), e) → π<sub>i</sub>(B, b) is an isomorphism for all i ≥ 0 (equivalently, each fiber includes by a weak equivalence into the homotopy fiber).
 
@@ -2331,7 +2331,7 @@
 
 **Remember:** Grading Clifford modules mod 8 mirrors Cl<sub>k+8</sub> Morita equivalence, giving an algebraic real Bott periodicity.
 
-*Makes the theorem clean to state or prove.* Rank \#5949. MSC 55R45 (Homology and homotopy of BO and BU; Bott periodicity), 55N15, 15A66. arXiv math.AT, math.KT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#8188. MSC 55R45 (Homology and homotopy of BO and BU; Bott periodicity), 55N15, 15A66. arXiv math.AT, math.KT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A graded Clifford module over Cl<sub>k</sub> is a ℤ/2-graded real representation of the Clifford algebra of ℝ<sup>k</sup> with negative-definite quadratic form. Let M<sub>k</sub> be the Grothendieck group of graded Cl<sub>k</sub>-modules and A<sub>k</sub> = M<sub>k</sub> / i<sup>\*</sup> M<sub>k+1</sub> the quotient by modules extending to Cl<sub>k+1</sub>.
 
@@ -2349,7 +2349,7 @@
 
 **Remember:** Packaging all ordered bases of E into a principal GL<sub>k</sub>-bundle turns H-structures into sections of the G/H-bundle.
 
-*True by definition.* Rank \#6937. MSC 55R10 (Fiber bundles in algebraic topology), 55R25. arXiv math.AT, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1728. MSC 55R10 (Fiber bundles in algebraic topology), 55R25. arXiv math.AT, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The frame bundle F(E) of a rank-k vector bundle E → B is the principal GL(k, ℝ)-bundle whose fiber over x is the set of ordered bases of E<sub>x</sub>. A reduction of the structure group of a principal G-bundle P to a closed subgroup H is a principal H-subbundle Q ⊆ P.
 
@@ -2368,7 +2368,7 @@
 
 **Remember:** Defining ker(f) = A ×<sub>B</sub> \* and ΩB = \* ×<sub>B</sub> \* makes pasting two pullbacks turn ker(ker(f)) into ΩB automatically.
 
-*True by definition. Confidence: medium.* Rank \#6974. MSC 55R05 (Fiber spaces in algebraic topology), 55P35, 18N60. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition. Confidence: medium.* Rank \#7115. MSC 55R05 (Fiber spaces in algebraic topology), 55P35, 18N60. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** In a pointed ∞-category with finite limits, the kernel of f: A → B is the homotopy pullback ker(f) = A ×<sub>B</sub> \*. The loop object ΩB is the base point pulled back along itself, \* ×<sub>B</sub> \*.
 
@@ -2386,7 +2386,7 @@
 
 **Remember:** Defining Th(V) as the one-point compactification of V makes Th(V ⊞ W) ≅ Th(V) ∧ Th(W) directly from V<sup>+</sup> × W<sup>+</sup>.
 
-*True by definition.* Rank \#7007. MSC 55R25 (Sphere bundles and vector bundles in algebraic topology), 55P40. arXiv math.AT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#9478. MSC 55R25 (Sphere bundles and vector bundles in algebraic topology), 55P40. arXiv math.AT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a finite-dimensional vector bundle V over a compact Hausdorff base, its Thom space Th(V) is the one-point compactification of the total space: V with one point at infinity added.
 
@@ -2402,7 +2402,7 @@
 
 **Remember:** Defining the homotopy fiber of g as the homotopy pullback of g along {d} → D lets pullback pasting preserve it.
 
-*True by definition.* Rank \#7860. MSC 55R05 (Fiber spaces in algebraic topology), 55U35. arXiv math.AT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#3061. MSC 55R05 (Fiber spaces in algebraic topology), 55U35. arXiv math.AT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For g: C → D and d ∈ D, the homotopy fiber over d is the homotopy pullback of C → D ← {d}. Its points are pairs (c,γ) with γ a path from g(c) to d.
 
@@ -2422,7 +2422,7 @@
 
 **Remember:** Slicing a variety by a nodal hyperplane pencil lets Picard–Lefschetz monodromy and vanishing cycles compute H\_\*(V).
 
-*Makes the theorem clean to state or prove.* Rank \#7885. MSC 55R55 (Fiberings with singularities in algebraic topology), 14D05. arXiv math.AT, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#7204. MSC 55R55 (Fiberings with singularities in algebraic topology), 14D05. arXiv math.AT, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Lefschetz pencil on a smooth projective variety V ⊆ ℙ<sup>N</sup> is a 1-parameter family of hyperplane sections parametrized by ℙ<sup>1</sup> whose base locus is smooth and every singular fiber has at most one ordinary double point (node).
 
@@ -2441,7 +2441,7 @@
 
 **Remember:** Requiring a partition of unity on the trivializing cover supplies weights for classifying maps B → BG over any base.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9431. MSC 55R15 (Classification of fiber spaces or bundles in algebraic topology), 55R10. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9512. MSC 55R15 (Classification of fiber spaces or bundles in algebraic topology), 55R10. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An open cover is numerable when it has a subordinate partition of unity. A fibre bundle is numerable when it is trivial over each set of some numerable open cover.
 
@@ -2459,7 +2459,7 @@
 
 **Remember:** Uniqueness of the fiberwise Thom class makes v ↦ −v send u to (−1)<sup>n</sup> u, forcing 2e(E) = 0 in odd rank.
 
-*True by definition. Confidence: medium.* Rank \#9990. MSC 55R25 (Sphere bundles and vector bundles in algebraic topology), 57R20, 55R40. arXiv math.AT, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition. Confidence: medium.* Rank \#3600. MSC 55R25 (Sphere bundles and vector bundles in algebraic topology), 57R20, 55R40. arXiv math.AT, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let π : E → B be a real vector bundle of rank n ≥ 1 with an orientation: an orientation of each fibre that matches the standard orientation of ℝⁿ in local product charts. Let E₀ be the set of nonzero vectors of E. A Thom class is a class u in Hⁿ(E, E₀; ℤ) that restricts, on each fibre F, to the generator of Hⁿ(F, F ∖ {0}; ℤ) ≅ ℤ given by the orientation. The Thom isomorphism theorem says that exactly one such u exists, and that b ↦ π<sup>\*</sup>b ⌣ u is an isomorphism Hᵏ(B; ℤ) → Hᵏ⁺ⁿ(E, E₀; ℤ). The Euler class e(E) in Hⁿ(B; ℤ) is the pullback of u along the zero section B → E.
 
@@ -2477,7 +2477,7 @@
 
 **Remember:** Partitioning \[0, 1\] by a cover schedule chains local lifts continuously, gluing local Hurewicz fibrations.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12012. MSC 55R05 (Fiber spaces in algebraic topology), 55R70. arXiv math.AT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11147. MSC 55R05 (Fiber spaces in algebraic topology), 55R70. arXiv math.AT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Fix an open cover of B. A schedule for a path on \[0,1\] splits \[0,1\] into successive closed intervals and assigns an open set of the cover to each. The path fits it when each interval of positive length maps into its assigned set.
 
@@ -2495,7 +2495,7 @@
 
 **Remember:** Summing all n lifts of each base simplex makes transfer-after-pullback multiply by n, isolating rational quotient invariants.
 
-*True by definition. Confidence: medium.* Rank \#12438. MSC 55R12 (Transfer for fiber spaces and bundles in algebraic topology), 57M10, 55N10. arXiv math.AT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition. Confidence: medium.* Rank \#9143. MSC 55R12 (Transfer for fiber spaces and bundles in algebraic topology), 57M10, 55N10. arXiv math.AT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For an n-sheeted covering map p : Y → X, the transfer homomorphism τ : C<sub>k</sub>(X) → C<sub>k</sub>(Y) sends each singular simplex in X to the sum of its n distinct lifts to Y, inducing maps on homology and cohomology.
 
@@ -2513,7 +2513,7 @@
 
 **Remember:** Newton polynomials in exterior powers give ring maps ψ<sup>k</sup> with ψ<sup>k</sup>(L) = L<sup>k</sup>, solving Hopf invariant one in half a page.
 
-*Makes the theorem clean to state or prove.* Rank \#839. MSC 55S25 (K-theory operations and generalized cohomology operations in algebraic topology), 55N15. arXiv math.AT, math.KT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#2153. MSC 55S25 (K-theory operations and generalized cohomology operations in algebraic topology), 55N15. arXiv math.AT, math.KT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For each integer k ≥ 1, the Adams operation ψ<sup>k</sup> : K(X) → K(X) is the unique natural ring homomorphism sending every complex line bundle L to its k-th tensor power L<sup>⊗k</sup>, constructed on general bundles via the k-th Newton polynomial in exterior powers Λ<sup>i</sup>(E).
 
@@ -2531,7 +2531,7 @@
 
 **Remember:** Taking the free commutative topological monoid SP<sup>∞</sup>(X) makes π<sub>k</sub>(SP<sup>∞</sup>(X)) satisfy the Eilenberg–Steenrod axioms for H̃<sub>k</sub>(X).
 
-*Makes the theorem clean to state or prove.* Rank \#1203. MSC 55S15 (Symmetric products and cyclic products in algebraic topology), 55N10, 55Q10. arXiv math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#1959. MSC 55S15 (Symmetric products and cyclic products in algebraic topology), 55N10, 55Q10. arXiv math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a pointed space (X, x<sub>0</sub>), the infinite symmetric product SP<sup>∞</sup>(X) is the colimit of the symmetric powers SP<sup>n</sup>(X) = X<sup>n</sup> / Σ<sub>n</sub> under adding x<sub>0</sub>; algebraically, it is the free commutative topological monoid on X with x<sub>0</sub> as identity.
 
@@ -2549,7 +2549,7 @@
 
 **Remember:** Writing a ∪ a = Sq<sup>n</sup>(a) mod 2 forces odd Hopf invariant maps to vanish whenever Adem relations decompose Sq<sup>n</sup>.
 
-*True by definition.* Rank \#1626. MSC 55S10 (Steenrod algebra), 55Q25. arXiv math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#4422. MSC 55S10 (Steenrod algebra), 55Q25. arXiv math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For n ≥ 2 and a map f: S²ⁿ⁻¹ → Sⁿ, let C be the space made by attaching a 2n-cell to Sⁿ along f. Let a and b generate the integral cohomology of C in degrees n and 2n. The Hopf invariant H(f) is the integer with a ∪ a = H(f)·b.
 
@@ -2568,7 +2568,7 @@
 
 **Remember:** Pulling the Thom class u back along a nowhere-zero section gives 0, making e(E) = s<sub>0</sub><sup>\*</sup>(u) the primary obstruction.
 
-*True by definition.* Rank \#1644. MSC 55S40 (Sectioning fiber spaces and bundles in algebraic topology), 55R40, 57R20. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#1193. MSC 55S40 (Sectioning fiber spaces and bundles in algebraic topology), 55R40, 57R20. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For an oriented rank-n real vector bundle E → B with nonzero-vector complement E<sub>0</sub> and Thom class u ∈ H<sup>n</sup>(E, E<sub>0</sub>; ℤ), the Euler class is e(E) = s<sub>0</sub><sup>\*</sup>(u) ∈ H<sup>n</sup>(B; ℤ), the pullback of u along the zero section s<sub>0</sub> : B → E.
 
@@ -2586,7 +2586,7 @@
 
 **Remember:** Packaging all Steenrod squares into Sq(a) = ∑ Sq<sup>i</sup>(a) turns Cartan's formula into a ring homomorphism.
 
-*True by definition.* Rank \#2207. MSC 55S10 (Steenrod algebra). arXiv math.AT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#6845. MSC 55S10 (Steenrod algebra). arXiv math.AT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The total square of a mod 2 cohomology class a is Sq(a) = ∑ᵢ Sqⁱ(a), the sum of all its Steenrod squares. The sum is finite, because Sqⁱ(a) vanishes when i exceeds the degree of a.
 
@@ -2602,7 +2602,7 @@
 
 **Remember:** Combining reduced p-th powers P<sup>i</sup> of degree 2i(p − 1) with the Bockstein β generates all stable mod-p operations.
 
-*Makes the theorem clean to state or prove.* Rank \#2902. MSC 55S10 (Steenrod algebra), 55S05. arXiv math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#8550. MSC 55S10 (Steenrod algebra), 55S05. arXiv math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For an odd prime p, the Steenrod reduced powers P<sup>i</sup> : H<sup>n</sup>(X; 𝔽<sub>p</sub>) → H<sup>n+2i(p−1)</sup>(X; 𝔽<sub>p</sub>) are stable cohomology operations satisfying P<sup>0</sup> = id, P<sup>i</sup>(x) = x<sup>p</sup> for deg(x) = 2i, P<sup>i</sup>(x) = 0 for deg(x) &lt; 2i, and the Cartan formula.
 
@@ -2620,7 +2620,7 @@
 
 **Remember:** Filtering Steenrod monomials by excess &lt; n removes redundant squares and produces a polynomial basis for K(ℤ/2, n).
 
-*Makes the theorem clean to state or prove.* Rank \#2937. MSC 55S10 (Steenrod algebra), 55P20. arXiv math.AT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#9738. MSC 55S10 (Steenrod algebra), 55P20. arXiv math.AT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A finite sequence I of positive integers is admissible when each term is at least twice the next. Its excess is the first term minus the sum of the others. Sqᴵ is the composite of the Steenrod squares with these exponents in order, and the empty sequence gives the identity, with excess zero.
 
@@ -2638,7 +2638,7 @@
 
 **Remember:** Taking a regular preimage f<sup>-1</sup>(p) with pulled-back normal framing bijects \[M<sup>m</sup>, S<sup>n</sup>\] with framed (m − n)-cobordism.
 
-*True by definition.* Rank \#2976. MSC 55S37 (Classification of mappings in algebraic topology), 55N22. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#5845. MSC 55S37 (Classification of mappings in algebraic topology), 55N22. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A framed submanifold of M<sup>m</sup> of codimension n is a closed submanifold N<sup>m−n</sup> ⊆ M equipped with a trivialization of its normal bundle. Given a smooth map f : M<sup>m</sup> → S<sup>n</sup> transverse to a point p ∈ S<sup>n</sup>, the preimage f<sup>-1</sup>(p) inherits a framing by pulling back a basis of T<sub>p</sub> S<sup>n</sup>.
 
@@ -2657,7 +2657,7 @@
 
 **Remember:** Truncating homotopy above degree n builds a tower ⋯ → X<sub>2</sub> → X<sub>1</sub> with Eilenberg–MacLane fibers K(π<sub>n</sub>, n).
 
-*True by definition.* Rank \#3884. MSC 55S45 (Postnikov systems, k-invariants), 55P20. arXiv math.AT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#4441. MSC 55S45 (Postnikov systems, k-invariants), 55P20. arXiv math.AT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Postnikov tower of a connected space X is a tower of fibrations ⋯ → X<sub>2</sub> → X<sub>1</sub> under X where X → X<sub>n</sub> induces isomorphisms on π<sub>i</sub> for i ≤ n and π<sub>i</sub>(X<sub>n</sub>) = 0 for i &gt; n.
 
@@ -2675,7 +2675,7 @@
 
 **Remember:** Pulling back the fundamental class ι<sub>n</sub> ∈ H<sup>n</sup>(Y; π<sub>n</sub>(Y)) identifies \[X<sup>n</sup>, Y\] ≅ H<sup>n</sup>(X; π<sub>n</sub>(Y)) for (n − 1)-connected Y.
 
-*Makes the theorem clean to state or prove.* Rank \#3928. MSC 55S37 (Classification of mappings in algebraic topology), 55S35. arXiv math.AT. Level 3: graduate. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove.* Rank \#9197. MSC 55S37 (Classification of mappings in algebraic topology), 55S35. arXiv math.AT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** For an (n − 1)-connected space Y (n ≥ 1), the Hurewicz isomorphism H<sub>n</sub>(Y) ≅ π<sub>n</sub>(Y) and universal coefficients yield a canonical fundamental class ι<sub>n</sub> ∈ H<sup>n</sup>(Y; π<sub>n</sub>(Y)) corresponding to the identity map of π<sub>n</sub>(Y).
 
@@ -2694,7 +2694,7 @@
 
 **Remember:** Splitting off k independent sections gives E ≅ E' ⊕ ε<sup>k</sup>, so Whitney sum immediately forces w<sub>i</sub>(E) = 0 for all i &gt; n − k.
 
-*Makes the theorem clean to state or prove.* Rank \#4995. MSC 55S40 (Sectioning fiber spaces and bundles in algebraic topology), 55R40. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#7622. MSC 55S40 (Sectioning fiber spaces and bundles in algebraic topology), 55R40. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A set of k everywhere linearly independent sections of a rank-n real vector bundle E → B defines a trivial rank-k subbundle ε<sup>k</sup> ⊆ E, and equivalently a global section of the associated Stiefel manifold bundle V<sub>k</sub>(E) → B.
 
@@ -2713,7 +2713,7 @@
 
 **Remember:** Killing π<sub>i</sub> for i ≤ n while keeping higher homotopy turns universal covers and the Hopf map into Whitehead stages.
 
-*True by definition.* Rank \#5992. MSC 55S45 (Postnikov systems, k-invariants), 57M10. arXiv math.AT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#8842. MSC 55S45 (Postnikov systems, k-invariants), 57M10. arXiv math.AT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The homotopy group πᵢ(X) of a space X with a base point is the set of maps Sⁱ → X that respect base points, up to homotopy (deformation). A space is n-connected if it is path-connected and πᵢ = 0 for 1 ≤ i ≤ n. An n-connected cover of a path-connected space X is a map X⟨n⟩ → X from an n-connected space that induces isomorphisms on πᵢ for all i &gt; n. Some authors write X⟨n + 1⟩ for this space. A Whitehead tower of X is a sequence of fibrations (maps along which homotopies lift) … → X⟨2⟩ → X⟨1⟩ → X in which each composite X⟨n⟩ → X is an n-connected cover.
 
@@ -2732,7 +2732,7 @@
 
 **Remember:** Classifying the principal K(π<sub>n</sub>, n)-fibration X<sub>n</sub> → X<sub>n−1</sub> by k<sub>n+1</sub> ∈ H<sup>n+1</sup>(X<sub>n−1</sub>; π<sub>n</sub>) records a space inductively.
 
-*True by definition.* Rank \#6029. MSC 55S45 (Postnikov systems, k-invariants), 55P20. arXiv math.AT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#10388. MSC 55S45 (Postnikov systems, k-invariants), 55P20. arXiv math.AT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** In a Postnikov tower ⋯ → X<sub>n</sub> → X<sub>n−1</sub> → ⋯ of a simple connected space X, the n-th k-invariant is the cohomology class k<sub>n+1</sub> ∈ H<sup>n+1</sup>(X<sub>n−1</sub>; π<sub>n</sub>(X)) corresponding to the classifying map X<sub>n−1</sub> → K(π<sub>n</sub>(X), n + 1) whose homotopy fiber is X<sub>n</sub>.
 
@@ -2751,7 +2751,7 @@
 
 **Remember:** Packaging exterior powers into λ<sub>t</sub>(E) = ∑ \[Λ<sup>i</sup> E\] t<sup>i</sup> makes λ<sub>t</sub>(E ⊕ F) = λ<sub>t</sub>(E)λ<sub>t</sub>(F) and generates all K-operations.
 
-*True by definition.* Rank \#7044. MSC 55S25 (K-theory operations and generalized cohomology operations in algebraic topology), 55N15. arXiv math.AT, math.KT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8619. MSC 55S25 (K-theory operations and generalized cohomology operations in algebraic topology), 55N15. arXiv math.AT, math.KT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A λ-ring is a commutative ring R equipped with operations λ<sup>n</sup> : R → R (n ≥ 0) such that λ<sup>0</sup>(x) = 1, λ<sup>1</sup>(x) = x, and λ<sub>t</sub>(x + y) = λ<sub>t</sub>(x) λ<sub>t</sub>(y) for the power series λ<sub>t</sub>(x) = ∑<sub>n≥0</sub> λ<sup>n</sup>(x) t<sup>n</sup>, obeying universal exterior-power identities for products and compositions.
 
@@ -2769,7 +2769,7 @@
 
 **Remember:** Because K(π, n) represents H<sup>n</sup>(−; π), every natural operation H<sup>n</sup>(−; π) → H<sup>m</sup>(−; G) is a single class in H<sup>m</sup>(K(π, n); G).
 
-*True by definition.* Rank \#8737. MSC 55S05 (Primary cohomology operations in algebraic topology), 55P20. arXiv math.AT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#4490. MSC 55S05 (Primary cohomology operations in algebraic topology), 55P20. arXiv math.AT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A cohomology operation is a natural map from one cohomology functor to another. The Eilenberg–MacLane space K(π,n) is a space whose only nonzero homotopy group is π in degree n. On CW complexes, degree n cohomology with coefficients π is the set of homotopy classes of maps to K(π,n).
 
@@ -2789,7 +2789,7 @@
 
 **Remember:** Lifting a mod-2 2n-cocycle to an integral cochain squares it mod 4 via u ⌣ u + u ⌣<sub>1</sub> δu, refining cup squares.
 
-*Makes the theorem clean to state or prove.* Rank \#8775. MSC 55S05 (Primary cohomology operations in algebraic topology). arXiv math.AT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#12670. MSC 55S05 (Primary cohomology operations in algebraic topology). arXiv math.AT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For a mod-2 cohomology class x ∈ H<sup>2n</sup>(X; ℤ/2) represented by an integral cochain lift u (with δu = 2v), the Pontryagin square 𝒫(x) ∈ H<sup>4n</sup>(X; ℤ/4) is the class of u ⌣ u + u ⌣<sub>1</sub> δu reduced modulo 4.
 
@@ -2808,7 +2808,7 @@
 
 **Remember:** Higher Massey products are quasi-isomorphism invariants vanishing on formal dg-algebras, obstructing Kähler metrics.
 
-*Makes the theorem clean to state or prove.* Rank \#8806. MSC 55S30 (Massey products), 55P62. arXiv math.AT, math.DG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#11409. MSC 55S30 (Massey products), 55P62. arXiv math.AT, math.DG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A differential graded algebra A is formal if it is connected by a zigzag of quasi-isomorphisms to its cohomology algebra H<sup>\*</sup>(A) with zero differential. Higher n-fold Massey products ⟨a<sub>1</sub>, …, a<sub>n</sub>⟩ are defined recursively when lower Massey products vanish, modulo indeterminacy.
 
@@ -2826,7 +2826,7 @@
 
 **Remember:** Extending a section cell by cell over a CW base turns each obstruction into a cohomology class in H<sup>n+1</sup>(B; π<sub>n</sub>(F)).
 
-*Makes the theorem clean to state or prove.* Rank \#9463. MSC 55S35 (Obstruction theory in algebraic topology), 55S40. arXiv math.AT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#4356. MSC 55S35 (Obstruction theory in algebraic topology), 55S40. arXiv math.AT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a fiber bundle F → E → B over a CW complex with a section s defined on the n-skeleton B<sup>n</sup>, the obstruction cochain c(s) ∈ C<sup>n+1</sup>(B; π<sub>n</sub>(F)) assigns to each (n + 1)-cell the homotopy class in π<sub>n</sub>(F) of s restricted to its boundary sphere in a local trivialization.
 
@@ -2845,7 +2845,7 @@
 
 **Remember:** Quotienting X<sup>n</sup> by Σ<sub>n</sub> filters SP<sup>∞</sup>(X) by finite unordered configurations, turning SP<sup>n</sup>(S<sup>2</sup>) into ℂP<sup>n</sup>.
 
-*Makes the theorem clean to state or prove.* Rank \#10016. MSC 55S15 (Symmetric products and cyclic products in algebraic topology), 55R80. arXiv math.AT, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#5237. MSC 55S15 (Symmetric products and cyclic products in algebraic topology), 55R80. arXiv math.AT, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The n-th symmetric product SP<sup>n</sup>(X) = X<sup>n</sup> / Σ<sub>n</sub> is the space of unordered n-tuples of points in X, with basepoint embeddings SP<sup>n</sup>(X) ↪︎ SP<sup>n+1</sup>(X) inserting the basepoint.
 
@@ -2864,7 +2864,7 @@
 
 **Remember:** Evaluating f on each (n + 1)-cell's boundary builds an obstruction cocycle vanishing iff f extends after editing n-cells.
 
-*True by definition. Confidence: medium.* Rank \#11116. MSC 55S35 (Obstruction theory in algebraic topology), 55S36. arXiv math.AT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition. Confidence: medium.* Rank \#11603. MSC 55S35 (Obstruction theory in algebraic topology), 55S36. arXiv math.AT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For a map f : X<sup>n</sup> → Y into an n-simple space, the obstruction cochain c(f) ∈ C<sup>n+1</sup>(X; π<sub>n</sub>(Y)) assigns each oriented (n + 1)-cell the homotopy class of f on its attaching S<sup>n</sup>.
 
@@ -2883,7 +2883,7 @@
 
 **Remember:** Defining n-truncation by the universal map into n-types makes τ<sub>≤m</sub> τ<sub>≤n</sub> X ≃ τ<sub>≤m</sub> X immediate for m ≤ n.
 
-*True by definition.* Rank \#11147. MSC 55S45 (Postnikov systems, k-invariants), 55P15. arXiv math.AT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#11433. MSC 55S45 (Postnikov systems, k-invariants), 55P15. arXiv math.AT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** An n-type is a space with no nonzero homotopy groups above degree n. The n-truncation of a space is its universal map to an n-type. That is, every map from the space to an n-type factors through it, uniquely up to homotopy.
 
@@ -2901,7 +2901,7 @@
 
 **Remember:** Requiring only natural set maps H<sup>n</sup>(−; π) → H<sup>m</sup>(−; G) admits the cup square x ↦ x ⌣ x even when not additive.
 
-*True by definition.* Rank \#11488. MSC 55S05 (Primary cohomology operations in algebraic topology), 55N10. arXiv math.AT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#13344. MSC 55S05 (Primary cohomology operations in algebraic topology), 55N10. arXiv math.AT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Write Hⁿ(X; π) for the cohomology of a space X in degree n with coefficients in an abelian group π. A cohomology operation is a natural transformation θ from the functor Hⁿ(−; π) to the functor Hᵐ(−; G), where both functors take values in sets. So θ gives a function Hⁿ(X; π) → Hᵐ(X; G) for every space X, and θ(f<sup>\*</sup>y) = f<sup>\*</sup>θ(y) for every map f : X → Y and every class y on Y. Here f<sup>\*</sup> is the map that f induces on cohomology. The definition does not ask that θ is a homomorphism of groups.
 
@@ -2919,7 +2919,7 @@
 
 **Remember:** When ab = bc = 0, choosing bounding cochains ds = αβ and dt = βγ yields ⟨a, b, c⟩ = \[sγ ± αt\], detecting the Borromean rings.
 
-*Makes the theorem clean to state or prove.* Rank \#11747. MSC 55S30 (Massey products), 57K10. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#12509. MSC 55S30 (Massey products), 57K10. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Let a, b, c be cohomology classes of a space with ab = 0 and bc = 0, and let p be the degree of a. Choose cocycles α, β, γ for them and cochains s and t with ds = αβ and dt = βγ. Then sγ − (−1)ᵖαt is a cocycle, and the triple Massey product ⟨a, b, c⟩ is its class. Other choices change the class by an element ax + yc, so ⟨a, b, c⟩ is defined up to such elements.
 
@@ -2937,7 +2937,7 @@
 
 **Remember:** A multiplicative spectral sequence obeys d(xy) = d(x)y + (−1)<sup>j</sup> x d(y), computing H<sup>\*</sup>(ℂP<sup>n</sup>) and loop spaces algebraically.
 
-*Makes the theorem clean to state or prove.* Rank \#619. MSC 55T10 (Serre spectral sequences), 55N45. arXiv math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#1319. MSC 55T10 (Serre spectral sequences), 55N45. arXiv math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A multiplicative cohomological spectral sequence has a bigraded algebra on each page, with product induced from the previous page. Each differential is a derivation: d(xy) = d(x)y + (−1)ʲx d(y) for x of total degree j.
 
@@ -2957,7 +2957,7 @@
 
 **Remember:** Global classes restricting to a basis of H<sup>\*</sup>(F; k) are permanent cycles, forcing every Serre differential to vanish.
 
-*Rules out counterexamples.* Rank \#1671. MSC 55T10 (Serre spectral sequences), 55R20. arXiv math.AT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#5192. MSC 55T10 (Serre spectral sequences), 55R20. arXiv math.AT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Let F → E → B be a fibre bundle over a connected base, with coefficients in a field k. The fibre is totally non-homologous to zero when the restriction H\*(E; k) → H\*(F; k) is onto. That is, some classes on E restrict to a basis of the cohomology of each fibre.
 
@@ -2977,7 +2977,7 @@
 
 **Remember:** Sending the fiber generator u ∈ H<sup>k</sup>(S<sup>k</sup>) to e = d<sub>k+1</sub>(u) unrolls the two-row Serre sequence into the Gysin LES.
 
-*True by definition.* Rank \#2235. MSC 55T10 (Serre spectral sequences), 55R25. arXiv math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#3134. MSC 55T10 (Serre spectral sequences), 55R25. arXiv math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let E → B be an oriented Sᵏ-bundle with k ≥ 1, and let u generate Hᵏ(Sᵏ) as the orientation prescribes. The Euler class e in Hᵏ⁺¹(B) is the image of u under the differential dₖ₊₁ of the cohomology Serre spectral sequence.
 
@@ -2995,7 +2995,7 @@
 
 **Remember:** Factoring Γ(X, ℱ) = Γ(Y, f\_\* ℱ) as a composite of left-exact functors gives E<sub>2</sub><sup>p,q</sup> = H<sup>p</sup>(Y; R<sup>q</sup> f\_\* ℱ) ⇒ H<sup>p+q</sup>(X; ℱ).
 
-*Makes the theorem clean to state or prove.* Rank \#3010. MSC 55T05 (General theory of spectral sequences in algebraic topology), 55N30. arXiv math.AT, math.AG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#2277. MSC 55T05 (General theory of spectral sequences in algebraic topology), 55N30. arXiv math.AT, math.AG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For a continuous map f : X → Y and a sheaf ℱ of abelian groups on X, the higher direct image R<sup>q</sup> f\_\* ℱ is the sheaf on Y associated to U ↦ H<sup>q</sup>(f<sup>-1</sup>(U); ℱ). The Leray spectral sequence is the Grothendieck composite-functor spectral sequence for Γ(X, −) = Γ(Y, −) ∘ f\_\*.
 
@@ -3014,7 +3014,7 @@
 
 **Remember:** Packaging fiber transport as a local system H<sup>q</sup>(F) absorbs π<sub>1</sub>(B)-monodromy so Serre's sequence needs no simple connectivity.
 
-*Makes the theorem clean to state or prove.* Rank \#3965. MSC 55T10 (Serre spectral sequences), 55N25. arXiv math.AT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#4906. MSC 55T10 (Serre spectral sequences), 55N25. arXiv math.AT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A local coefficient system on a space B assigns an abelian group to each point and an isomorphism to each homotopy class of paths. The isomorphisms respect constant paths and concatenation. For a fibration over B, the fibre cohomology Hᵗ(F) forms one by transport along paths, so it records how loops in the base act.
 
@@ -3034,7 +3034,7 @@
 
 **Remember:** An exact triangle A → A → C → A iterates derived couples on H(C, g∘h), mechanically generating spectral sequences.
 
-*True by definition.* Rank \#5025. MSC 55T05 (General theory of spectral sequences in algebraic topology), 55T10. arXiv math.AT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#527. MSC 55T05 (General theory of spectral sequences in algebraic topology), 55T10. arXiv math.AT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An exact couple (A, C, f, g, h) in an abelian category consists of two objects and three maps f : A → A, g : A → C, and h : C → A that are exact at every vertex of the triangle. Then d = g ∘ h satisfies d<sup>2</sup> = 0, and replacing A by im(f) and C by H(C, d) gives a new exact couple.
 
@@ -3053,7 +3053,7 @@
 
 **Remember:** Running the Serre spectral sequence on the contractible fibration ΩS<sup>n+1</sup> → PS<sup>n+1</sup> → S<sup>n+1</sup> forces H\_\*(ΩS<sup>n+1</sup>).
 
-*Makes the theorem clean to state or prove.* Rank \#5060. MSC 55T10 (Serre spectral sequences), 55P35. arXiv math.AT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#7006. MSC 55T10 (Serre spectral sequences), 55P35. arXiv math.AT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The path space PX of a pointed space X is the space of paths that start at the base point. Evaluating a path at its end point is a fibration PX → X whose fibre is the loop space ΩX.
 
@@ -3071,7 +3071,7 @@
 
 **Remember:** When odd-degree generators of H<sup>\*</sup>(F; k) transgress to the base row in a contractible total space, H<sup>\*</sup>(B; k) is polynomial.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#6069. MSC 55T10 (Serre spectral sequences), 55R40. arXiv math.AT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10748. MSC 55T10 (Serre spectral sequences), 55R40. arXiv math.AT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** In a fibration F → E → B, a class in Hᵗ(F) is transgressive when it survives to page t+1 of the Serre spectral sequence. Its differential there lands in the base row, and a base class that represents the image is a transgression of it. A simple system of generators is a set of classes whose ordered products over finite subsets, the empty one included, form a basis.
 
@@ -3090,7 +3090,7 @@
 
 **Remember:** Filtering a CW complex X by skeleta gives E<sub>2</sub><sup>p,q</sup> = H<sup>p</sup>(X; E<sup>q</sup>(pt)) converging to any generalized cohomology E<sup>p+q</sup>(X).
 
-*Makes the theorem clean to state or prove.* Rank \#7077. MSC 55T25 (Generalized cohomology and spectral sequences in algebraic topology), 55N20, 19L10. arXiv math.AT, math.KT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#9908. MSC 55T25 (Generalized cohomology and spectral sequences in algebraic topology), 55N20, 19L10. arXiv math.AT, math.KT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a CW complex X and a generalized cohomology theory E<sup>\*</sup>, filtering X by its n-skeleta X<sup>n</sup> produces an exact couple whose spectral sequence—the Atiyah–Hirzebruch spectral sequence—has E<sub>2</sub><sup>p,q</sup> = H<sup>p</sup>(X; E<sup>q</sup>(pt)).
 
@@ -3108,7 +3108,7 @@
 
 **Remember:** Filtering a fibration's total space by preimages of base skeleta B<sup>p</sup> yields E<sub>2</sub><sup>p,q</sup> = H<sup>p</sup>(B; E<sup>q</sup>(F)) ⇒ E<sup>p+q</sup>(X).
 
-*Makes the theorem clean to state or prove.* Rank \#7924. MSC 55T25 (Generalized cohomology and spectral sequences in algebraic topology), 55T10. arXiv math.AT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#11991. MSC 55T25 (Generalized cohomology and spectral sequences in algebraic topology), 55T10. arXiv math.AT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Given a Serre fibration F → X → B over a CW base B and a generalized cohomology theory E<sup>\*</sup>, filtering X by the preimages X<sub>p</sub> = π<sup>-1</sup>(B<sup>p</sup>) of the p-skeleta of B gives an exact couple whose spectral sequence is the Atiyah–Hirzebruch–Serre spectral sequence.
 
@@ -3127,7 +3127,7 @@
 
 **Remember:** Defining d<sup>r</sup>(c) = ∂c/p<sup>r</sup> mod p on mod-p homology pairs every ℤ/p<sup>r</sup> integral torsion summand on page r.
 
-*Makes the theorem clean to state or prove.* Rank \#8839. MSC 55T99 (Spectral sequences in algebraic topology), 55N10. arXiv math.AT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#10902. MSC 55T99 (Spectral sequences in algebraic topology), 55N10. arXiv math.AT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Fix a prime p and a chain complex C of torsion-free abelian groups. The Bockstein spectral sequence of C has first page E¹ = H\_∗(C/pC), the homology modulo p. Its rth differential dʳ takes a chain c with ∂c divisible by pʳ to the class of ∂c/pʳ modulo p.
 
@@ -3147,7 +3147,7 @@
 
 **Remember:** Closing a class 𝒞 of abelian groups under subgroups, quotients, and extensions yields Hurewicz mod 𝒞 and finite π<sub>k</sub>(S<sup>n</sup>).
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10530. MSC 55T10 (Serre spectral sequences), 55Q40. arXiv math.AT. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11417. MSC 55T10 (Serre spectral sequences), 55Q40. arXiv math.AT. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A Serre class is a family 𝒞 of abelian groups that contains 0 and is closed under subgroups, quotients and extensions. The finite abelian groups are an example. A map is an isomorphism modulo 𝒞 when its kernel and cokernel lie in 𝒞, so groups in 𝒞 count as zero.
 
@@ -3165,7 +3165,7 @@
 
 **Remember:** Axiomatizing weak equivalences, fibrations, and cofibrations via lifting and factorization builds Ho(𝒞) without topology.
 
-*True by definition.* Rank \#631. MSC 55U35 (Abstract and axiomatic homotopy theory in algebraic topology), 18N40. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#1413. MSC 55U35 (Abstract and axiomatic homotopy theory in algebraic topology), 18N40. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A model category is a bicomplete category equipped with three distinguished classes of morphisms—weak equivalences, fibrations, and cofibrations—satisfying the 2-out-of-3, retract, lifting (cofibrations against trivial fibrations and vice versa), and functorial factorization axioms.
 
@@ -3184,7 +3184,7 @@
 
 **Remember:** Modding out degenerate simplices turns simplicial abelian groups equivalently into chain complexes, matching π<sub>n</sub> with H<sub>n</sub>.
 
-*True by definition.* Rank \#1218. MSC 55U15 (Chain complexes in algebraic topology), 55U10. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#5456. MSC 55U15 (Chain complexes in algebraic topology), 55U10. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a simplicial abelian group A<sub>•</sub>, the normalized chain complex N(A) has degree-n group N(A)<sub>n</sub> = ⋂<sub>i&gt;0</sub> ker(d<sub>i</sub>) (equivalently A<sub>n</sub> modulo degenerate simplices) with differential d<sub>0</sub>.
 
@@ -3203,7 +3203,7 @@
 
 **Remember:** Requiring every horn Λ<sup>k</sup>\[n\] → X to fill into an n-simplex lets simplicial homotopy groups work combinatorially like spaces.
 
-*Makes the theorem clean to state or prove.* Rank \#1691. MSC 55U10 (Simplicial sets and complexes in algebraic topology), 18N50. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#788. MSC 55U10 (Simplicial sets and complexes in algebraic topology), 18N50. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A horn Λᵏ\[n\] is the boundary of the standard simplex Δ\[n\] without its k-th face. A Kan complex is a simplicial set X in which every horn has a filler: each map Λᵏ\[n\] → X extends to Δ\[n\]. The filler supplies the missing face, which serves as a composite of the given faces, as paths compose in a space.
 
@@ -3221,7 +3221,7 @@
 
 **Remember:** Modeling ∞-groupoids as Kan complexes or weak homotopy types makes the homotopy hypothesis tautological or a deep theorem.
 
-*True by definition.* Rank \#2270. MSC 55U10 (Simplicial sets and complexes in algebraic topology), 18N50, 55P15. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#4266. MSC 55U10 (Simplicial sets and complexes in algebraic topology), 18N50, 55P15. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** One model defines an ∞-groupoid to be a topological space, with weak homotopy equivalences inverted. Another defines it to be a Kan complex, a simplicial set in which every horn extends to a full simplex.
 
@@ -3240,7 +3240,7 @@
 
 **Remember:** A left adjoint F preserving cofibrations and trivial cofibrations automatically yields total derived functors LF ⊣ RG.
 
-*True by definition.* Rank \#3044. MSC 55U35 (Abstract and axiomatic homotopy theory in algebraic topology), 18N40. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#4362. MSC 55U35 (Abstract and axiomatic homotopy theory in algebraic topology), 18N40. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** An adjunction F : 𝒞 ⇄ 𝒟 : G between model categories is a Quillen adjunction if F preserves cofibrations and trivial cofibrations (equivalently, G preserves fibrations and trivial fibrations). It is a Quillen equivalence if for cofibrant X and fibrant Y, f : F(X) → Y is a weak equivalence iff its adjunct X → G(Y) is one.
 
@@ -3259,7 +3259,7 @@
 
 **Remember:** Defining \|K\| as the colimit-preserving extension of Δ\[n\] ↦ Δ<sup>n</sup> makes geometric realization left adjoint to Sing.
 
-*True by definition.* Rank \#4006. MSC 55U10 (Simplicial sets and complexes in algebraic topology). arXiv math.AT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#1648. MSC 55U10 (Simplicial sets and complexes in algebraic topology). arXiv math.AT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The geometric realization \|K\| of a simplicial set K glues one topological simplex Δⁿ for each n-simplex of K, along the face and degeneracy maps. Formally, it is the colimit-preserving functor that sends Δ\[n\] to Δⁿ. Sing X is the simplicial set whose n-simplices are the continuous maps Δⁿ → X.
 
@@ -3275,7 +3275,7 @@
 
 **Remember:** Taking right and left derived functors of lim and colim guarantees invariance under objectwise weak equivalences.
 
-*True by definition.* Rank \#4039. MSC 55U35 (Abstract and axiomatic homotopy theory in algebraic topology), 18N40, 18A30. arXiv math.AT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#4812. MSC 55U35 (Abstract and axiomatic homotopy theory in algebraic topology), 18N40, 18A30. arXiv math.AT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The homotopy category of diagrams is formed by inverting the objectwise weak equivalences. The homotopy limit is the right derived functor of the limit: the closest functor to the limit that is defined on this homotopy category. The homotopy colimit is the left derived functor of the colimit, defined in the same way.
 
@@ -3295,7 +3295,7 @@
 
 **Remember:** Free chain functors acyclic on model spaces Δ<sup>n</sup> force natural chain maps to agree up to natural chain homotopy.
 
-*Makes the theorem clean to state or prove.* Rank \#4065. MSC 55U15 (Chain complexes in algebraic topology), 55U25. arXiv math.AT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#10238. MSC 55U15 (Chain complexes in algebraic topology), 55U25. arXiv math.AT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Given a category 𝒞 with a set of model objects ℳ, a chain-complex functor F : 𝒞 → Ch<sub>≥0</sub> is free on ℳ if each F<sub>n</sub> is a direct sum of representables ℤ Hom\_𝒞(M\_α, −) for M\_α ∈ ℳ, and acyclic on ℳ if H<sub>k</sub>(F(M)) = 0 for all k &gt; 0 and M ∈ ℳ.
 
@@ -3314,7 +3314,7 @@
 
 **Remember:** Requiring closed cells to meet finitely many cells forces infinite cell-picking sets to be discrete, confining compacta.
 
-*Rules out counterexamples.* Rank \#5090. MSC 55U05 (Abstract complexes in algebraic topology), 55P10. arXiv math.AT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#2261. MSC 55U05 (Abstract complexes in algebraic topology), 55P10. arXiv math.AT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A CW complex is a space built from cells with two properties. It is closure-finite: the closure of every cell meets only finitely many cells. It has the weak topology: a set is closed exactly when it meets every cell closure in a closed set.
 
@@ -3332,7 +3332,7 @@
 
 **Remember:** Combining A\[1\] ⊕ B with differential (−∂<sub>A</sub>, ∂<sub>B</sub> + f) turns any chain map f into a long exact sequence and detects quasi-isos.
 
-*True by definition.* Rank \#5122. MSC 55U15 (Chain complexes in algebraic topology), 18G35. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#4110. MSC 55U15 (Chain complexes in algebraic topology), 18G35. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a chain map f : A<sub>•</sub> → B<sub>•</sub>, the algebraic mapping cone Cone(f) has degree-n group A<sub>n−1</sub> ⊕ B<sub>n</sub> and boundary ∂(a, b) = (−∂<sub>A</sub> a, ∂<sub>B</sub> b + f(a)).
 
@@ -3350,7 +3350,7 @@
 
 **Remember:** Defining homotopy finality by contractible comma nerves d ↓ F makes Quillen's Theorem A a one-line hocolim invariance.
 
-*True by definition. Confidence: medium.* Rank \#5154. MSC 55U35 (Abstract and axiomatic homotopy theory in algebraic topology), 18N40, 19D06. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition. Confidence: medium.* Rank \#8950. MSC 55U35 (Abstract and axiomatic homotopy theory in algebraic topology), 18N40, 19D06. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Let X be a diagram of spaces on a small category C. Its simplicial replacement has as n-simplices the disjoint union of one copy of X(c₀) for each string c₀ → c₁ → ⋯ → cₙ of arrows of C. The homotopy colimit of X is the geometric realization of the simplicial replacement (Bousfield and Kan). If every X(c) is a point, the simplicial replacement is the nerve of C and the homotopy colimit is the classifying space BC. A functor F: C → D is homotopy final if for each object d of D the comma category d ↓ F, of pairs of an object c and an arrow d → F(c), has a contractible classifying space.
 
@@ -3369,7 +3369,7 @@
 
 **Remember:** Singular chains C<sub>•</sub>(X × Y) are naturally chain homotopy equivalent to C<sub>•</sub>(X) ⊗ C<sub>•</sub>(Y), reducing product homology to Künneth.
 
-*True by definition.* Rank \#6102. MSC 55U25 (Homology of a product, Künneth formula), 55U15, 55N10. arXiv math.AT, math.KT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#6534. MSC 55U25 (Homology of a product, Künneth formula), 55U15, 55N10. arXiv math.AT, math.KT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The tensor product C<sub>•</sub>(X) ⊗ C<sub>•</sub>(Y) has degree-n group ⨁<sub>p+q=n</sub> C<sub>p</sub>(X) ⊗ C<sub>q</sub>(Y) with Leibniz boundary ∂(a ⊗ b) = ∂a ⊗ b + (−1)<sup>p</sup> a ⊗ ∂b.
 
@@ -3388,7 +3388,7 @@
 
 **Remember:** Defining a × b = p<sup>\*</sup>(a) ⌣ q<sup>\*</sup>(b) gives a ring map H<sup>\*</sup>(X; F) ⊗ H<sup>\*</sup>(Y; F) → H<sup>\*</sup>(X × Y; F) that is iso under finite type.
 
-*True by definition. Confidence: medium.* Rank \#6135. MSC 55U25 (Homology of a product, Künneth formula), 55N45. arXiv math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition. Confidence: medium.* Rank \#511. MSC 55U25 (Homology of a product, Künneth formula), 55N45. arXiv math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let F be a field, and let p and q be the projections of X × Y to X and to Y. The cross product of cohomology classes a on X and b on Y is a × b = p<sup>\*</sup>(a) ⌣ q<sup>\*</sup>(b). Here ⌣ is the cup product, and p<sup>\*</sup> and q<sup>\*</sup> are the induced maps. The cross product is bilinear, so it gives a map H<sup>\*</sup>(X; F) ⊗ H<sup>\*</sup>(Y; F) → H<sup>\*</sup>(X × Y; F). The tensor product is a graded ring with (a ⊗ b)(c ⊗ d) = (−1)<sup>jk</sup> ac ⊗ bd for b of degree j and c of degree k.
 
@@ -3406,7 +3406,7 @@
 
 **Remember:** Requiring − ⌢ \[X\] to induce H<sup>\*</sup>(X; M) ≅ H<sub>n−\*</sub>(X; M) for all local systems M axiomatizes manifold duality homotopically.
 
-*Makes the theorem clean to state or prove.* Rank \#6166. MSC 55U30 (Duality in applied homological algebra and category theory (aspects of algebraic topology)), 57P10. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#10711. MSC 55U30 (Duality in applied homological algebra and category theory (aspects of algebraic topology)), 57P10. arXiv math.AT, math.GT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A finite-type CW complex X is a Poincaré complex of formal dimension n if there exists a fundamental class \[X\] ∈ H<sub>n</sub>(X; ℤ<sup>w</sup>) (twisted by an orientation character w : π<sub>1</sub>(X) → {±1}) such that capping with \[X\] induces isomorphisms H<sup>k</sup>(X; M) → H<sub>n−k</sub>(X; M<sup>w</sup>) for all local coefficient modules M.
 
@@ -3425,7 +3425,7 @@
 
 **Remember:** Realizing composable arrow chains into BC makes natural transformations homotopies, so initial objects make BC contractible.
 
-*True by definition.* Rank \#7111. MSC 55U10 (Simplicial sets and complexes in algebraic topology), 18N50. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#9677. MSC 55U10 (Simplicial sets and complexes in algebraic topology), 18N50. arXiv math.AT, math.CT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The nerve N(C) of a small category C is the simplicial set whose n-simplices are chains of n composable arrows c<sub>0</sub> → ⋯ → c<sub>n</sub>. Its geometric realization is the classifying space BC.
 
@@ -3444,7 +3444,7 @@
 
 **Remember:** Working in cartesian closed compactly generated spaces makes − × B preserve quotients, forcing (A ∧ B) ∧ C ≅ A ∧ (B ∧ C).
 
-*True by definition.* Rank \#10565. MSC 55U40 (Topological categories, foundations of homotopy theory), 54D50, 18F60. arXiv math.AT, math.GN. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#5892. MSC 55U40 (Topological categories, foundations of homotopy theory), 54D50, 18F60. arXiv math.AT, math.GN. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** The smash product A ∧ B of pointed spaces is the quotient of A × B that collapses the pairs with at least one base point. A convenient category of spaces is, in particular, cartesian closed: each functor − × B has a right adjoint, the mapping space from B (our own).
 
@@ -3462,7 +3462,7 @@
 
 **Remember:** When every nonempty finite overlap of an open cover is contractible, its nerve is homotopy equivalent to X.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11179. MSC 55U10 (Simplicial sets and complexes in algebraic topology), 54D20. arXiv math.AT. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#6190. MSC 55U10 (Simplicial sets and complexes in algebraic topology), 54D20. arXiv math.AT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A good open cover of a space X is an open cover in which every set, and every nonempty finite intersection of sets, is contractible. The nerve of a cover has one vertex for each set and one simplex for each finite family of sets with nonempty intersection (our own).
 
@@ -3481,7 +3481,7 @@
 
 **Remember:** Lifting a mod p cycle to c and taking \[∂c/p\] gives the Bockstein, vanishing iff the class lifts integrally.
 
-*True by definition.* Rank \#12035. MSC 55U20 (Universal coefficient theorems, Bockstein operator), 55S05. arXiv math.AT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#8505. MSC 55U20 (Universal coefficient theorems, Bockstein operator), 55S05. arXiv math.AT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The short exact sequence 0 → ℤ → ℤ → ℤ/p → 0 (first map multiplication by p) induces a connecting homomorphism B : H<sub>n</sub>(X; ℤ/p) → H<sub>n−1</sub>(X; ℤ), the integral Bockstein, sending a mod p cycle lifted to c to \[∂c/p\].
 
@@ -3499,7 +3499,7 @@
 
 **Remember:** Extending the unit on ℂP<sup>1</sup> to E<sup>2</sup>(ℂP<sup>∞</sup>) gives a formal group law and corresponds bijectively to ring maps MU → E.
 
-*Makes the theorem clean to state or prove.* Rank \#3334. MSC 55N22 (Bordism and cobordism theories and formal group laws in algebraic topology), 55P43. arXiv math.AT. Level 4: research. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove.* Rank \#7602. MSC 55N22 (Bordism and cobordism theories and formal group laws in algebraic topology), 55P43. arXiv math.AT. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** A complex orientation of a homotopy commutative ring spectrum E is a class x ∈ Ẽ²(ℂℙ∞) whose restriction to ℂℙ¹ is the suspended unit. It serves as a universal first Chern class for E (our own).
 
@@ -3519,7 +3519,7 @@
 
 **Remember:** Restricting formal group logarithms to x<sup>p<sup>i</sup></sup> isolates BP as an idempotent summand of MU<sub>(p)</sub>.
 
-*Makes the theorem clean to state or prove.* Rank \#5472. MSC 55N22 (Bordism and cobordism theories and formal group laws in algebraic topology), 14L05. arXiv math.AT. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#11624. MSC 55N22 (Bordism and cobordism theories and formal group laws in algebraic topology), 14L05. arXiv math.AT. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Over a torsion-free ℤ₍ₚ₎-algebra R, the logarithm of a one-dimensional commutative formal group law is the power series over R ⊗ ℚ that turns the law into addition. The law is p-typical if its logarithm uses only the powers x<sup>(pⁱ)</sup>.
 
@@ -3540,7 +3540,7 @@
 
 **Remember:** Graded-field coefficients 𝔽<sub>p</sub>\[v<sub>n</sub>, v<sub>n</sub><sup>−1</sup>\] make Morava K(n) obey an exact Künneth isomorphism at height n.
 
-*True by definition.* Rank \#6480. MSC 55N22 (Bordism and cobordism theories and formal group laws in algebraic topology), 55N20. arXiv math.AT. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#11813. MSC 55N22 (Bordism and cobordism theories and formal group laws in algebraic topology), 55N20. arXiv math.AT. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Morava K-theory K(n), at a prime p and height n ≥ 1, has coefficients 𝔽ₚ\[vₙ, vₙ⁻¹\] with \|vₙ\| = 2(pⁿ − 1). This ring is a graded field: every nonzero homogeneous element is invertible, so every graded module over it is free (our own).
 
@@ -3560,7 +3560,7 @@
 
 **Remember:** When (p, v<sub>1</sub>, v<sub>2</sub>, …) is regular on R, Landweber exactness makes MU\_\*(X) ⊗<sub>MU\_\*</sub> R a homology theory.
 
-*Rules out counterexamples.* Rank \#8223. MSC 55N22 (Bordism and cobordism theories and formal group laws in algebraic topology), 14L05, 55N20. arXiv math.AT. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#10842. MSC 55N22 (Bordism and cobordism theories and formal group laws in algebraic topology), 14L05, 55N20. arXiv math.AT. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A one-dimensional commutative formal group law F over a graded ring R is Landweber exact if certain multiplication maps are injective for every prime p. The maps are multiplication by p on R and by vᵢ on R/(p, v₁, …, vᵢ₋₁) for each i ≥ 1. Here vᵢ is the coefficient of x<sup>(pⁱ)</sup> in the p-series \[p\]F(x), the p-fold formal sum of x.
 
@@ -3578,7 +3578,7 @@
 
 **Remember:** Choosing a Hirzebruch genus whose logarithm is an elliptic integral makes the genus a modular form rigid under S<sup>1-actions</sup>.
 
-*Makes the theorem clean to state or prove.* Rank \#8258. MSC 55N34 (Elliptic cohomology), 58J26, 55N22. arXiv math.AT, math.DG. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#12980. MSC 55N34 (Elliptic cohomology), 58J26, 55N22. arXiv math.AT, math.DG. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A Hirzebruch genus Φ: Ω\_\*<sup>SO</sup> → R is determined by its characteristic power series Q(z) = z/f(z); it is an elliptic genus when f satisfies the elliptic differential equation (f′)<sup>2</sup> = 1 − 2δ f<sup>2</sup> + ε f<sup>4</sup> (so its logarithm is an elliptic integral).
 
@@ -3596,7 +3596,7 @@
 
 **Remember:** Pairing orbifold points with stabilizer elements adds twisted sectors whose shifted cohomology restores duality.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9134. MSC 55N32 (Orbifold cohomology), 57R18. arXiv math.AT, math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13222. MSC 55N32 (Orbifold cohomology), 57R18. arXiv math.AT, math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** For an orbifold X modeled by a proper étale groupoid U, the inertia orbifold ΛX has objects consisting of pairs (x, g) with g ∈ Aut(x) and morphisms given by conjugation; Chen–Ruan orbifold cohomology H<sup>\*</sup><sub>orb</sub>(X) is the cohomology of ΛX with each twisted sector shifted by its age (our own).
 
@@ -3614,7 +3614,7 @@
 
 **Remember:** Connective global sections of O<sup>top</sup> on the compactified elliptic moduli stack turn cusp restriction into q-expansion.
 
-*True by definition. Confidence: medium.* Rank \#10325. MSC 55N34 (Elliptic cohomology), 55P43, 11F11. arXiv math.AT, math.AG. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*True by definition. Confidence: medium.* Rank \#11292. MSC 55N34 (Elliptic cohomology), 55P43, 11F11. arXiv math.AT, math.AG. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The spectrum tmf is the connective cover of the global sections of a sheaf O<sup>top</sup> of E∞ ring spectra on the compactified moduli stack of elliptic curves. The Tate curve is an elliptic curve over ℤ((q)). It extends to a generalized elliptic curve over ℤ\[\[q\]\], so it maps to a neighbourhood of the cusp.
 
@@ -3633,7 +3633,7 @@
 
 **Remember:** Pairing an E-cocycle, a closed curvature form, and a homotopy between their real images defines differential cohomology.
 
-*True by definition.* Rank \#11936. MSC 55N20 (Generalized (extraordinary) homology and cohomology theories in algebraic topology). arXiv math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#12746. MSC 55N20 (Generalized (extraordinary) homology and cohomology theories in algebraic topology). arXiv math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For a cohomology theory E, a Hopkins–Singer differential cocycle is a triple. It has a cocycle for an E-class, a closed differential form, and a path that joins their images. The path lies in the space that represents real cohomology with the real coefficients of E.
 
@@ -3651,7 +3651,7 @@
 
 **Remember:** Coherent higher commutativity in smash products lets structured cohomology theories glue by homotopy limits into tmf.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#1446. MSC 55P43 (Spectra with additional structure (E<sub>∞</sub>, A<sub>∞</sub>, ring spectra, etc.)), 55N34, 18N70. arXiv math.AT, math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#2813. MSC 55P43 (Spectra with additional structure (E<sub>∞</sub>, A<sub>∞</sub>, ring spectra, etc.)), 55N34, 18N70. arXiv math.AT, math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** An E∞-ring spectrum is a commutative algebra in the ∞-category of spectra under smash product, with commutativity holding up to all higher homotopies (our own).
 
@@ -3669,7 +3669,7 @@
 
 **Remember:** X is E-local when \[f, X\] is bijective for every E\_\*-isomorphism f, making E-equivalences invertible among local spectra.
 
-*Rules out counterexamples.* Rank \#1951. MSC 55P60 (Localization and completion in homotopy theory), 55P42. arXiv math.AT. Level 4: research. Mechanism: Define by Universal Property.
+*Rules out counterexamples.* Rank \#4211. MSC 55P60 (Localization and completion in homotopy theory), 55P42. arXiv math.AT. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** Fix a spectrum E. A map f is an E-equivalence when it is an isomorphism on E-homology. A spectrum X is E-local when every E-equivalence f induces a bijection \[f, X\] on homotopy classes of maps into X.
 
@@ -3687,7 +3687,7 @@
 
 **Remember:** Indexing associativity homotopies by Stasheff polytopes K<sub>n</sub> recognizes connected loop spaces ΩY as A<sub>∞</sub>-spaces.
 
-*Makes the theorem clean to state or prove.* Rank \#1970. MSC 55P48 (Loop space machines and operads in algebraic topology), 55P35, 55R35. arXiv math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#8345. MSC 55P48 (Loop space machines and operads in algebraic topology), 55P35, 55R35. arXiv math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** An A<sub>∞</sub>-operad is a nonsymmetric operad whose n-th space is contractible — classically realized by Stasheff's (n − 2)-dimensional associahedra K<sub>n</sub> — parameterizing a multiplication associative up to an infinite coherent hierarchy of higher homotopies.
 
@@ -3705,7 +3705,7 @@
 
 **Remember:** Group-completing finite sets ∐ BΣ<sub>n</sub> yields Q(S<sup>0</sup>) = Ω<sup>∞</sup>Σ<sup>∞</sup>S<sup>0</sup>, linking symmetric groups to stable stems.
 
-*Makes the theorem clean to state or prove.* Rank \#2557. MSC 55P47 (Infinite loop spaces), 55Q45, 19D23. arXiv math.AT, math.KT. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#8502. MSC 55P47 (Infinite loop spaces), 55Q45, 19D23. arXiv math.AT, math.KT. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The group completion of the topological monoid ∐<sub>n≥0</sub> BΣ<sub>n</sub> (under disjoint union of finite sets) is modeled either via Quillen's plus construction ℤ × BΣ<sub>∞</sub><sup>+</sup> or via an infinite loop space machine on finite sets.
 
@@ -3723,7 +3723,7 @@
 
 **Remember:** Little k-cubes operad actions whose π<sub>0</sub> is a group characterize k-fold loop spaces Ω<sup>k</sup> Y up to weak equivalence.
 
-*Makes the theorem clean to state or prove.* Rank \#3366. MSC 55P48 (Loop space machines and operads in algebraic topology), 55P35. arXiv math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#6380. MSC 55P48 (Loop space machines and operads in algebraic topology), 55P35. arXiv math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** An Eₖ-algebra is a space with a multiplication for every arrangement of disjoint small k-dimensional cubes inside one big cube, that is, an action of the little k-cubes operad. It is grouplike when its components π₀ form a group.
 
@@ -3742,7 +3742,7 @@
 
 **Remember:** Defining n-excisive functors via cartesian (n+1)-cubes builds a universal Taylor tower P<sub>n</sub> F whose fibers are spectra.
 
-*Makes the theorem clean to state or prove.* Rank \#3406. MSC 55P65 (Homotopy functors in algebraic topology), 55P42, 18F50. arXiv math.AT. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#10969. MSC 55P65 (Homotopy functors in algebraic topology), 55P42, 18F50. arXiv math.AT. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A homotopy functor F between spaces or spectra is n-excisive (polynomial of degree ≤ n) if it carries every strongly homotopy cocartesian (n + 1)-cube to a homotopy cartesian cube; its universal n-excisive approximation P<sub>n</sub> F fits into the Goodwillie Taylor tower F → ⋯ → P<sub>2</sub> F → P<sub>1</sub> F → P<sub>0</sub> F (our own).
 
@@ -3760,7 +3760,7 @@
 
 **Remember:** Completing formal differences of G-sets at the cardinality kernel I matches stable cohomotopy π<sup>0</sup><sub>s</sub>(BG\_+).
 
-*Makes the theorem clean to state or prove.* Rank \#3448. MSC 55P92 (Relations between equivariant and nonequivariant homotopy theory in algebraic topology), 55P91, 19A22. arXiv math.AT. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#10062. MSC 55P92 (Relations between equivariant and nonequivariant homotopy theory in algebraic topology), 55P91, 19A22. arXiv math.AT. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The Burnside ring A(G) of a finite group G is the ring of formal differences of finite G-sets (our own). Its augmentation ideal I is the kernel of the map to ℤ that counts the elements of a G-set. The I-adic completion of A(G) is the inverse limit of the rings A(G)/Iⁿ.
 
@@ -3779,7 +3779,7 @@
 
 **Remember:** Comparing X<sup>G</sup> to equivariant maps EG → X lets Miller–Carlsson–Lannes prove (X<sup>G</sup>)<sub>p</sub><sup>∧</sup> ≃ (X<sub>p</sub><sup>∧</sup>)<sup>hG</sup>.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#4360. MSC 55P92 (Relations between equivariant and nonequivariant homotopy theory in algebraic topology), 55P91, 55S10. arXiv math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12306. MSC 55P92 (Relations between equivariant and nonequivariant homotopy theory in algebraic topology), 55P91, 55S10. arXiv math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For a group G, choose a free contractible G-CW complex EG. The homotopy fixed points Xʰᴳ are the space of equivariant maps EG → X. Each actual fixed point gives a constant map, so Xᴳ maps to Xʰᴳ (our own).
 
@@ -3799,7 +3799,7 @@
 
 **Remember:** Giving π\_\*(ΩX) ⊗ ℚ the Whitehead bracket turns simply connected rational homotopy types into dg Lie algebras.
 
-*True by definition.* Rank \#5507. MSC 55P62 (Rational homotopy theory), 55Q15, 17B70. arXiv math.AT. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#7117. MSC 55P62 (Rational homotopy theory), 55Q15, 17B70. arXiv math.AT. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a simply connected space X, the rational homotopy Lie algebra is L<sub>X</sub> = π\_\*(ΩX) ⊗ ℚ (equivalently π<sub>\*+1</sub>(X) ⊗ ℚ) with Lie bracket given by the Samelson/Whitehead product; Quillen associates a reduced differential graded Lie algebra over ℚ whose homology is L<sub>X</sub>.
 
@@ -3817,7 +3817,7 @@
 
 **Remember:** Defining Mf as the colimit over X → BGL<sub>1</sub>(S) makes an E<sub>n</sub>-map automatically yield an E<sub>n</sub>-ring Thom spectrum.
 
-*True by definition.* Rank \#6518. MSC 55P43 (Spectra with additional structure (E<sub>∞</sub>, A<sub>∞</sub>, ring spectra, etc.)), 55R25, 55N22. arXiv math.AT. Level 4: research. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#6799. MSC 55P43 (Spectra with additional structure (E<sub>∞</sub>, A<sub>∞</sub>, ring spectra, etc.)), 55R25, 55N22. arXiv math.AT. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** Let BGL₁(S) be the classifying space for sphere lines, the S-modules equivalent to the sphere spectrum S (our own). The Thom spectrum Mf of a map f from a space X to BGL₁(S) is the colimit over X of the sphere lines that f classifies (our own).
 
@@ -3836,7 +3836,7 @@
 
 **Remember:** Keeping all higher cup-commutativity homotopies in C<sup>\*</sup>(X; ℤ) recovers nilpotent spaces (Mandell).
 
-*Makes the theorem clean to state or prove.* Rank \#6557. MSC 55P43 (Spectra with additional structure (E<sub>∞</sub>, A<sub>∞</sub>, ring spectra, etc.)), 55P15. arXiv math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#10609. MSC 55P43 (Spectra with additional structure (E<sub>∞</sub>, A<sub>∞</sub>, ring spectra, etc.)), 55P15. arXiv math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** An E∞ cochain algebra is a cochain complex with an action of an E∞ operad (our own). The action keeps all higher homotopies for the commutativity of the cup product, and so the Steenrod operations (our own).
 
@@ -3854,7 +3854,7 @@
 
 **Remember:** Indexing genuine G-spectra on all representations splits (Σ<sup>∞</sup><sub>G</sub> X)<sup>G</sup> into Weyl orbits over conjugacy classes.
 
-*Makes the theorem clean to state or prove.* Rank \#7441. MSC 55P91 (Equivariant homotopy theory in algebraic topology), 55P42. arXiv math.AT. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#11324. MSC 55P91 (Equivariant homotopy theory in algebraic topology), 55P42. arXiv math.AT. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A genuine G-spectrum, for a finite group G, is indexed on all representations, so every representation sphere is invertible (our own). This gives a transfer for every orbit G/H (our own). Its fixed point spectrum is the derived G-fixed points, and W(H) = N(H)/H is the Weyl group of H, where N(H) is its normalizer.
 
@@ -3873,7 +3873,7 @@
 
 **Remember:** Functors from finite pointed sets with X(n) ≃ X(1)<sup>n</sup> and group π<sub>0</sub> X(1) deloop canonically into all connective spectra.
 
-*Makes the theorem clean to state or prove.* Rank \#8295. MSC 55P47 (Infinite loop spaces), 55P48, 55P42. arXiv math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#11894. MSC 55P47 (Infinite loop spaces), 55P48, 55P42. arXiv math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A Γ-space X is a functor from finite pointed sets to spaces. It is special when the n collapse maps from n points to one point, each keeping one point, give weak equivalences X(n) → X(1)ⁿ for all n ≥ 0. It is very special when, in addition, π₀X(1) is a group under the induced multiplication.
 
@@ -3891,7 +3891,7 @@
 
 **Remember:** Smashing with ẼP kills proper-subgroup cells so Φ<sup>G</sup>(Σ<sup>∞</sup><sub>G</sub> X) ≃ Σ<sup>∞</sup>(X<sup>G</sup>) and stays symmetric monoidal.
 
-*True by definition.* Rank \#8328. MSC 55P91 (Equivariant homotopy theory in algebraic topology), 55P42. arXiv math.AT. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#11792. MSC 55P91 (Equivariant homotopy theory in algebraic topology), 55P42. arXiv math.AT. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** For a finite group G, the geometric fixed points ΦᴳX of a G-spectrum X are the derived categorical fixed points of ẼP ∧ X (our own). Here ẼP is a based G-space whose fixed points are S⁰ under G and contractible under every proper subgroup (our own).
 
@@ -3909,7 +3909,7 @@
 
 **Remember:** Requiring A ≃ B<sup>hG</sup> and B ∧<sub>A</sub> B ≃ ∏<sub>G</sub> B extends Galois theory to ring spectra so KO → KU is C<sub>2</sub>-Galois.
 
-*Makes the theorem clean to state or prove.* Rank \#9747. MSC 55P43 (Spectra with additional structure (E<sub>∞</sub>, A<sub>∞</sub>, ring spectra, etc.)), 55N15. arXiv math.AT, math.KT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#13415. MSC 55P43 (Spectra with additional structure (E<sub>∞</sub>, A<sub>∞</sub>, ring spectra, etc.)), 55N15. arXiv math.AT, math.KT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let a finite group G act on a commutative A-algebra B in spectra. B is G-Galois over A if A → Bʰᴳ is an equivalence and B ∧ₐ B splits as G copies of B (our own). The map to the copy for g multiplies the first factor by g applied to the second (our own).
 
@@ -3927,7 +3927,7 @@
 
 **Remember:** Because ℚ/ℤ is injective, X ↦ Hom(π<sub>0</sub> X, ℚ/ℤ) is exact and represented by a spectrum I<sub>ℚ/ℤ</sub>.
 
-*Rules out counterexamples.* Rank \#10853. MSC 55P42 (Stable homotopy theory, spectra), 55N20. arXiv math.AT. Level 4: research. Mechanism: Test Against Probes.
+*Rules out counterexamples.* Rank \#12950. MSC 55P42 (Stable homotopy theory, spectra), 55N20. arXiv math.AT. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** An abelian group A is injective if Hom(−, A) turns every short exact sequence into a short exact sequence with arrows reversed (our own). For example, ℚ/ℤ is injective because it is divisible (our own).
 
@@ -3945,7 +3945,7 @@
 
 **Remember:** Inverting all representation spheres makes π<sub>0</sub><sup>G</sup>(S) the Burnside ring A(G) of virtual finite G-sets under union and product.
 
-*Makes the theorem clean to state or prove.* Rank \#11407. MSC 55P91 (Equivariant homotopy theory in algebraic topology), 19A22. arXiv math.AT. Level 4: research. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove.* Rank \#12708. MSC 55P91 (Equivariant homotopy theory in algebraic topology), 19A22. arXiv math.AT. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** The Burnside ring A(G) of a finite group G is the group completion of isomorphism classes of finite G-sets under disjoint union, with product from cartesian product (our own). A G-set is determined by its marks, the numbers of points fixed by each subgroup (our own).
 
@@ -3963,7 +3963,7 @@
 
 **Remember:** Intersecting basepoints transversely and concatenating loops equips H\_\*(LM) of an oriented manifold with a BV algebra.
 
-*Makes the theorem clean to state or prove.* Rank \#12342. MSC 55P50 (String topology), 55P35. arXiv math.AT, math.GT. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#13264. MSC 55P50 (String topology), 55P35. arXiv math.AT, math.GT. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For an oriented d-manifold M, the Chas–Sullivan loop product pairs classes in H<sub>p</sub>(LM) and H<sub>q</sub>(LM) by intersecting their basepoint evaluations transversely in M and concatenating the matching loops to produce a class in H<sub>p+q−d</sub>(LM).
 
@@ -3981,7 +3981,7 @@
 
 **Remember:** Every element of ker(π\_\*R → MU\_\*(R)) is nilpotent, reducing homotopy nilpotence across all ring spectra to complex bordism.
 
-*Makes the theorem clean to state or prove.* Rank \#574. MSC 55Q51 (v<sub>n</sub>-periodicity), 55N22, 55P42. arXiv math.AT. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#6135. MSC 55Q51 (v<sub>n</sub>-periodicity), 55N22, 55P42. arXiv math.AT. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For any ring spectrum R, the complex bordism Hurewicz map h<sub>MU</sub>: π\_\*R → MU\_\*(R) tests homotopy elements against the universal complex-oriented homology theory MU.
 
@@ -3999,7 +3999,7 @@
 
 **Remember:** Every element α ∈ π<sub>k</sub><sup>s</sup> (k &gt; 0) satisfies α<sup>m</sup> = 0 for some m, revealing the global ring structure of stable sphere homotopy.
 
-*Makes the theorem clean to state or prove.* Rank \#2585. MSC 55Q45 (Stable homotopy of spheres), 55Q51. arXiv math.AT. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#10664. MSC 55Q45 (Stable homotopy of spheres), 55Q51. arXiv math.AT. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Composition of stable maps between spheres equips the stable stems π\_\*<sup>s</sup> = ⨁<sub>k≥0</sub> π<sub>k</sub><sup>s</sup> with a graded-commutative ring structure whose degree-0 part is ℤ and whose positive-degree elements are all torsion by Serre's theorem (our own).
 
@@ -4017,7 +4017,7 @@
 
 **Remember:** Classifying finite p-local spectra by their lowest nonvanishing K(n) arranges all thick subcategories into one chain.
 
-*Makes the theorem clean to state or prove.* Rank \#3487. MSC 55Q51 (v<sub>n</sub>-periodicity), 55P42. arXiv math.AT. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#9160. MSC 55Q51 (v<sub>n</sub>-periodicity), 55P42. arXiv math.AT. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A finite p-local spectrum X has type at least n when its Morava K-theory homology K(m)∗X vanishes for every finite m &lt; n (our own). A thick subcategory is a full triangulated subcategory closed under retracts (our own).
 
@@ -4038,7 +4038,7 @@
 
 **Remember:** The Arf invariant of the middle quadratic form detects framed (4k+2)-manifolds not cobordant to spheres.
 
-*True by definition.* Rank \#3525. MSC 55Q45 (Stable homotopy of spheres), 57R65, 55P91. arXiv math.AT, math.GT. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#7571. MSC 55Q45 (Stable homotopy of spheres), 57R65, 55P91. arXiv math.AT, math.GT. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a framed smooth (4k + 2)-manifold M, the Kervaire invariant Φ(M) ∈ ℤ/2 is the Arf invariant of the quadratic refinement of the mod-2 intersection pairing on H<sub>2k+1</sub>(M; ℤ/2), descending to a homomorphism Φ: π<sub>4k+2</sub><sup>s</sup> → ℤ/2.
 
@@ -4056,7 +4056,7 @@
 
 **Remember:** Trivializing ψ<sup>k</sup>(ξ) − ξ as a spherical fibration away from k pins down im(J) orders via Bernoulli numbers.
 
-*Makes the theorem clean to state or prove.* Rank \#4389. MSC 55Q50 (J-morphism), 55N15. arXiv math.AT. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#12443. MSC 55Q50 (J-morphism), 55N15. arXiv math.AT. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The stable J-homomorphism J: π<sub>r</sub>(SO) → π<sub>r</sub><sup>s</sup> maps a vector bundle framing to its stable sphere self-map; the Adams conjecture asserts that for any real vector bundle ξ and integer k, the virtual bundle ψ<sup>k</sup>(ξ) − ξ maps to 0 in J(X)\[1/k\] (stably fiber-homotopy trivial after inverting k) (our own).
 
@@ -4074,7 +4074,7 @@
 
 **Remember:** Tracking π<sub>n</sub><sup>H</sup>(X) for every H ≤ G with restrictions and transfers packages equivariant homotopy into Mackey functors.
 
-*Makes the theorem clean to state or prove.* Rank \#4429. MSC 55Q91 (Equivariant homotopy groups), 55P91, 19A22. arXiv math.AT, math.RT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#12115. MSC 55Q91 (Equivariant homotopy groups), 55P91, 19A22. arXiv math.AT, math.RT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a finite group G, a Mackey functor assigns an abelian group M(H) to each subgroup H ≤ G together with restriction maps M(K) → M(H) and transfer maps M(H) → M(K) for H ⊆ K obeying conjugation and the double-coset formula; the n-th equivariant homotopy groups π<sub>n</sub><sup>H</sup>(X) = \[G/H\_+ ∧ S<sup>n</sup>, X\]<sup>G</sup> of a genuine G-spectrum form a Mackey functor (our own).
 
@@ -4092,7 +4092,7 @@
 
 **Remember:** Restricting to finite p-local spectra makes X ≃ holim L<sub>n</sub> X hold, whereas infinite H𝔽<sub>p</sub> has zero tower.
 
-*Rules out counterexamples.* Rank \#5537. MSC 55Q51 (v<sub>n</sub>-periodicity), 55P60. arXiv math.AT. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#12467. MSC 55Q51 (v<sub>n</sub>-periodicity), 55P60. arXiv math.AT. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A finite p-local spectrum X is one built, up to retracts, from finitely many shifted p-local sphere cells (our own). Its chromatic tower is the sequence of localizations LₙX at Johnson–Wilson theory E(n), with a map from each Lₙ₊₁X to LₙX (our own).
 
@@ -4113,7 +4113,7 @@
 
 **Remember:** Prime retract-closed tensor ideals form a spectrum whose closed supports classify finite p-local spectra.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#6593. MSC 55Q51 (v<sub>n</sub>-periodicity), 18G80. arXiv math.AT. Level 4: research. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9620. MSC 55Q51 (v<sub>n</sub>-periodicity), 18G80. arXiv math.AT. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** In an essentially small tensor triangulated category, a thick tensor ideal is a triangulated subcategory closed under retracts and under tensoring with any object (our own). A prime is a proper thick tensor ideal P such that X ⊗ Y ∈ P forces X ∈ P or Y ∈ P (our own). The primes form the Balmer spectrum, with closed sets generated by the supports {P ∣ X ∉ P} (our own).
 
@@ -4133,7 +4133,7 @@
 
 **Remember:** The 2-local fibration S<sup>n</sup> → ΩS<sup>n+1</sup> → ΩS<sup>2n+1</sup> threads E, H, and P into an inductive engine for π\_\*(S<sup>n</sup>).
 
-*Makes the theorem clean to state or prove.* Rank \#7486. MSC 55Q35 (Operations in homotopy groups), 55Q40, 55T99. arXiv math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#12900. MSC 55Q35 (Operations in homotopy groups), 55Q40, 55T99. arXiv math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Localized at the prime 2, the James–Hopf invariant H: ΩS<sup>n+1</sup> → ΩS<sup>2n+1</sup> sits in a fiber sequence S<sup>n</sup><sub>(2)</sub> → ΩS<sup>n+1</sup><sub>(2)</sub> → ΩS<sup>2n+1</sup><sub>(2)</sub>; its long exact homotopy sequence is the EHP sequence with maps E (suspension), H (Hopf–James invariant), and P (Whitehead product).
 
@@ -4151,7 +4151,7 @@
 
 **Remember:** A self-map Σ<sup>k</sup> X → X that is a K(n)-isomorphism and K(m)-nilpotent for m ≠ n generates infinite periodic families in stems.
 
-*Makes the theorem clean to state or prove.* Rank \#8364. MSC 55Q51 (v<sub>n</sub>-periodicity), 55P42. arXiv math.AT. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#7146. MSC 55Q51 (v<sub>n</sub>-periodicity), 55P42. arXiv math.AT. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For n ≥ 1, a vₙ self-map of a finite p-local spectrum X is a map f: ΣᵏX → X with k &gt; 0 and two properties (our own). It is an isomorphism on K(n)-homology and nilpotent on K(m)-homology for every m ≠ n, where K(m) is Morava K-theory (our own).
 
@@ -4169,7 +4169,7 @@
 
 **Remember:** Reading the K-theory extension of a mapping cone in ℚ/ℤ splits odd stable stems into im(J) ⊕ ker(e).
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#8399. MSC 55Q45 (Stable homotopy of spheres), 55Q50. arXiv math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13261. MSC 55Q45 (Stable homotopy of spheres), 55Q50. arXiv math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Represent an odd stable stem class by f from S²ⁿ⁺²ᵐ⁻¹ to S²ⁿ, with n and m positive (our own). Its mapping cone has K-theory extending K̃⁰(S²ⁿ) by K̃⁰(S²ⁿ⁺²ᵐ), compatibly with Adams operations (our own). The e-invariant is this extension class, read in ℚ/ℤ by Adams's identification (our own).
 
@@ -4189,7 +4189,7 @@
 
 **Remember:** Taking the cofiber Cτ of the motivic map τ turns algebraic Novikov Ext groups into genuine homotopy groups.
 
-*Makes the theorem clean to state or prove.* Rank \#9779. MSC 55Q45 (Stable homotopy of spheres), 14F42, 55T15. arXiv math.AT, math.AG. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#8587. MSC 55Q45 (Stable homotopy of spheres), 14F42, 55T15. arXiv math.AT, math.AG. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Fix a prime p and work over ℂ with the p-completed motivic sphere spectrum. Write π<sub>s,w</sub> for maps from the sphere S<sup>s,w</sup>, where S<sup>p,q</sup> is the smash product of p − q simplicial circles and q copies of 𝔾<sub>m</sub>. The element τ is a map S<sup>0,−1</sup> → S<sup>0,0</sup> whose image in mod p motivic cohomology is the generator τ of H<sup>0,1</sup>(ℂ;ℤ/p). The cofiber of τ, written Cτ, is the spectrum in the cofiber sequence S<sup>0,−1</sup> → S<sup>0,0</sup> → Cτ. Complex Betti realization sends τ to an equivalence, so it sends Cτ to zero.
 
@@ -4209,7 +4209,7 @@
 
 **Remember:** Completing the representation ring R(G) at its augmentation ideal I identifies K<sup>\*</sup>(BG) ≅ R(G)<sup>∧</sup><sub>I</sub> via Borel projection.
 
-*Makes the theorem clean to state or prove.* Rank \#2616. MSC 55R37 (Maps between classifying spaces in algebraic topology), 55N15, 55R91. arXiv math.AT, math.KT. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#10663. MSC 55R37 (Maps between classifying spaces in algebraic topology), 55N15, 55R91. arXiv math.AT, math.KT. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a compact Lie group G, the representation ring R(G) is the Grothendieck ring of finite-dimensional complex G-representations, and its augmentation ideal I consists of virtual representations of virtual dimension zero. The I-adic completion R(G)<sup>∧</sup><sub>I</sub> is the inverse limit of R(G)/I<sup>n</sup>.
 
@@ -4227,7 +4227,7 @@
 
 **Remember:** Trivializing E ∧ S<sup>V</sup> over X as Σ<sup>n</sup> E makes taking colimits turn the Thom spectrum directly into Σ<sup>n</sup> E ∧ X\_+.
 
-*True by definition. Confidence: medium.* Rank \#6625. MSC 55R25 (Sphere bundles and vector bundles in algebraic topology), 55P43, 55N20. arXiv math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*True by definition. Confidence: medium.* Rank \#9890. MSC 55R25 (Sphere bundles and vector bundles in algebraic topology), 55P43, 55N20. arXiv math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Let E be a commutative ring spectrum and V a real vector bundle of rank n over X, with fiberwise one-point compactification Sⱽ. An E-orientation of V is a trivialization of the E-module bundle E ∧ Sⱽ. That is, it is an equivalence over X with the constant bundle of fiber ΣⁿE.
 
@@ -4245,7 +4245,7 @@
 
 **Remember:** Keeping only germs of a section and projection gives any topological manifold a tangent microbundle via M → M × M.
 
-*Makes the theorem clean to state or prove.* Rank \#7524. MSC 55R60 (Microbundles and block bundles in algebraic topology), 57N55. arXiv math.GT, math.AT. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#12776. MSC 55R60 (Microbundles and block bundles in algebraic topology), 57N55. arXiv math.GT, math.AT. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An n-dimensional microbundle over B consists of maps i : B → E and p : E → B with p ∘ i = id<sub>B</sub> that are locally modeled near i(B) on the zero section and projection of U × ℝ<sup>n</sup> → U. For any topological n-manifold M, the diagonal M → M × M and first projection define its tangent microbundle.
 
@@ -4264,7 +4264,7 @@
 
 **Remember:** Lifting PU(n)-cocycles to U(n) creates a U(1) 2-cocycle whose n-th power cobounds by taking determinants.
 
-*True by definition. Confidence: medium.* Rank \#10891. MSC 55R10 (Fiber bundles in algebraic topology), 46M20, 16K50. arXiv math.AT, math.KT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*True by definition. Confidence: medium.* Rank \#11258. MSC 55R10 (Fiber bundles in algebraic topology), 46M20, 16K50. arXiv math.AT, math.KT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Let X be a paracompact Hausdorff space. A bundle with fibre the projective space ℙ(ℂⁿ) is glued by maps g<sub>ij</sub> from Uᵢ ∩ U<sub>j</sub> to PU(n) = U(n)/U(1), the unitary matrices up to a phase. On a fine enough cover each g<sub>ij</sub> lifts to a map ĝ<sub>ij</sub> into U(n), and ĝ<sub>ij</sub> ĝ<sub>jk</sub> = c<sub>ijk</sub> ĝ<sub>ik</sub> for circle-valued functions c<sub>ijk</sub>. The c<sub>ijk</sub> form a Čech 2-cocycle. Its class δ in H² of the sheaf of continuous circle-valued functions, which is H³(X, ℤ), is the Dixmier–Douady class.
 
@@ -4283,7 +4283,7 @@
 
 **Remember:** Placing a line bundle with associative product over Y ×<sub>M</sub> Y realizes every integral H<sup>3</sup>(M; ℤ) class geometrically.
 
-*Makes the theorem clean to state or prove.* Rank \#10919. MSC 55R65 (Generalizations of fiber spaces and bundles in algebraic topology), 55R40. arXiv math.DG, math.AT. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#10006. MSC 55R65 (Generalizations of fiber spaces and bundles in algebraic topology), 55R40. arXiv math.DG, math.AT. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A bundle gerbe over M consists of a surjective submersion Y → M together with a Hermitian line bundle L → Y ×M Y and an associative bundle isomorphism L{(y<sub>1</sub>, y<sub>2</sub>)} ⊗ L<sub>(y<sub>2</sub>, y<sub>3</sub>)</sub> ≅ L<sub>(y<sub>1</sub>, y<sub>3</sub>)</sub> over the triple fiber product Y<sup>\[3\]</sup>.
 
@@ -4301,7 +4301,7 @@
 
 **Remember:** Defining equivariant Γ-bundles via the G-isomorphism P × Γ → P ×<sub>X</sub> P lets H-fixed points preserve the bundle.
 
-*True by definition.* Rank \#11427. MSC 55R91 (Equivariant fiber spaces and bundles in algebraic topology), 55P91. arXiv math.AT. Level 4: research. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#13536. MSC 55R91 (Equivariant fiber spaces and bundles in algebraic topology), 55P91. arXiv math.AT. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** Let Γ be a group object in G-spaces, that is, a topological group on which the group G acts by automorphisms (our own). An equivariant principal Γ-bundle is a G-map P → X with a G-equivariant right action of Γ on P over X (our own). The map (p,γ) ↦ (p,pγ) must be a G-isomorphism from P × Γ to P ×ₓ P, and fibers may be empty (our own).
 
@@ -4319,7 +4319,7 @@
 
 **Remember:** Tracking collision directions and scales compactifies k points in ℝ<sup>n</sup> into an operad giving associahedra for n = 1.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12185. MSC 55R80 (Discriminantal varieties and configuration spaces in algebraic topology), 18M75. arXiv math.AT, math.GT. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13175. MSC 55R80 (Discriminantal varieties and configuration spaces in algebraic topology), 18M75. arXiv math.AT, math.GT. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The Fulton–MacPherson compactification FM<sub>n</sub>(k) closes the configuration space of k ≥ 2 distinct points in ℝ<sup>n</sup> modulo translation and scaling by tracking pairwise unit directions and triple distance ratios.
 
@@ -4340,7 +4340,7 @@
 
 **Remember:** Requiring continuity of the division map (p, p·g) ↦ g characterizes when free Lie group actions are locally trivial.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12575. MSC 55R10 (Fiber bundles in algebraic topology), 54H15. arXiv math.GN, math.AT. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#4553. MSC 55R10 (Fiber bundles in algebraic topology), 54H15. arXiv math.GN, math.AT. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Let a locally compact group G act freely and continuously from the right on a completely regular space P. The division map P ×<sub>P/G</sub> P → G sends each pair (p,q) in one orbit to the unique g with p·g = q (our own). The action is a Cartan principal bundle when the division map is continuous (our own).
 
@@ -4358,7 +4358,7 @@
 
 **Remember:** For n = (2a + 1)2<sup>4b+c</sup>, Radon–Hurwitz ρ(n) = 8b + 2<sup>c</sup> and KO-operations fix max vector fields on S<sup>n−1</sup> at ρ(n) − 1.
 
-*Makes the theorem clean to state or prove.* Rank \#3559. MSC 55S40 (Sectioning fiber spaces and bundles in algebraic topology), 55R50, 55S25. arXiv math.AT, math.KT. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#11304. MSC 55S40 (Sectioning fiber spaces and bundles in algebraic topology), 55R50, 55S25. arXiv math.AT, math.KT. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** For a positive integer n = (2a + 1)2<sup>4b+c</sup> with 0 ≤ c ≤ 3, the Radon–Hurwitz number is ρ(n) = 8b + 2<sup>c</sup>. By James's theorem, k independent vector fields on S<sup>n−1</sup> exist if and only if the stunted projective space ℝP<sup>n−1</sup>/ℝP<sup>n−k−1</sup> splits off its top cell.
 
@@ -4376,7 +4376,7 @@
 
 **Remember:** Identifying ring maps from A\_\* with additive series x + ∑ a<sub>i</sub> x<sup>2<sup>i</sup></sup> turns composition into Milnor's coproduct.
 
-*True by definition.* Rank \#4466. MSC 55S10 (Steenrod algebra), 14L05. arXiv math.AT. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#12476. MSC 55S10 (Steenrod algebra), 14L05. arXiv math.AT. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A ring map from the dual Steenrod algebra to a commutative 𝔽₂-algebra R is an additive power series f(x) = x + a₁x² + a₂x⁴ + ⋯ over R (our own). Additive means f(x+y) = f(x) + f(y), and the generator ξᵢ reads off the coefficient aᵢ of x<sup>(2ⁱ)</sup> (our own). The coproduct is composition of series (our own).
 
@@ -4394,7 +4394,7 @@
 
 **Remember:** Turning an Adem relation ∑ a<sub>i</sub> b<sub>i</sub> = 0 into an operation on ⋂ ker(b<sub>i</sub>) mod ∑ im(a<sub>i</sub>) decomposes Sq<sup>2<sup>k</sup></sup> for k ≥ 4.
 
-*Makes the theorem clean to state or prove.* Rank \#4497. MSC 55S20 (Secondary and higher cohomology operations in algebraic topology), 55S10. arXiv math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#9726. MSC 55S20 (Secondary and higher cohomology operations in algebraic topology), 55S10. arXiv math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Given primary cohomology operations b<sub>i</sub> and a<sub>i</sub> satisfying a relation ∑ a<sub>i</sub> b<sub>i</sub> = 0, a secondary cohomology operation Φ is a natural transformation defined on classes x with all b<sub>i</sub>(x) = 0, taking values in a cohomology group modulo the indeterminacy ∑ im(a<sub>i</sub>).
 
@@ -4412,7 +4412,7 @@
 
 **Remember:** Pairing indecomposables I/I<sup>2</sup> dually with primitives ξ<sub>1</sub><sup>2<sup>i</sup></sup> proves immediately that Sq<sup>2<sup>i</sup></sup> generate A.
 
-*True by definition.* Rank \#5575. MSC 55S10 (Steenrod algebra), 16T05. arXiv math.AT. Level 4: research. Mechanism: Test Against Probes.
+*True by definition.* Rank \#13066. MSC 55S10 (Steenrod algebra), 16T05. arXiv math.AT. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** The indecomposables of the Steenrod algebra are its elements modulo sums of products of lower-degree elements, the quotient I/I² of the augmentation ideal I (our own). Under duality they pair with the primitives of the dual Hopf algebra, the x whose coproduct is x ⊗ 1 + 1 ⊗ x (our own).
 
@@ -4431,7 +4431,7 @@
 
 **Remember:** Evaluating D<sub>2</sub>(V) → V on x ⊗ x defines Steenrod and Dyer–Lashof operations together with universal Adem relations.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#6653. MSC 55S12 (Dyer-Lashof operations), 55S10. arXiv math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10835. MSC 55S12 (Dyer-Lashof operations), 55S10. arXiv math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For an 𝔽₂-chain complex V, the extended square D₂(V) is the homotopy quotient of V ⊗ V by the swap of factors (our own). A symmetric multiplication on V is a chain map D₂(V) → V. May's operations are its values on the homology classes of D₂(V) built from x ⊗ x (our own).
 
@@ -4449,7 +4449,7 @@
 
 **Remember:** Defining T as left adjoint to − ⊗ H<sup>\*</sup>(BV; 𝔽<sub>p</sub>) mirrors mapping spaces and computes H<sup>\*</sup>(Map(BV, X<sup>∧</sup><sub>p</sub>)).
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#6686. MSC 55S10 (Steenrod algebra), 55R35. arXiv math.AT. Level 4: research. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12259. MSC 55S10 (Steenrod algebra), 55R35. arXiv math.AT. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** For an elementary abelian p-group V, Lannes's T-functor on unstable mod p algebras is left adjoint to tensoring with H\*(BV; 𝔽ₚ) (our own). It mirrors how maps BV × Y → X match maps from Y to the space of maps from BV to X (our own).
 
@@ -4467,7 +4467,7 @@
 
 **Remember:** Dualizing the Cartan coproduct Sq<sup>k</sup> ↦ ∑ Sq<sup>i</sup> ⊗ Sq<sup>j</sup> turns Milnor's dual Steenrod algebra into a polynomial ring.
 
-*True by definition.* Rank \#8431. MSC 55S10 (Steenrod algebra), 16T05. arXiv math.AT. Level 4: research. Mechanism: Test Against Probes.
+*True by definition.* Rank \#13448. MSC 55S10 (Steenrod algebra), 16T05. arXiv math.AT. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** The Cartan coproduct on the mod 2 Steenrod algebra A is the algebra map ψ: A → A ⊗ A given by the Cartan formula. It sends each generator Sqᵏ to the sum of Sqⁱ ⊗ Sqʲ over i + j = k. The dual Steenrod algebra is the graded dual of A, with product dual to ψ.
 
@@ -4485,7 +4485,7 @@
 
 **Remember:** Taking orbit-category functors 𝒪<sub>G</sub><sup>op</sup> → Ab as coefficients defines Bredon cohomology for equivariant obstructions.
 
-*Makes the theorem clean to state or prove.* Rank \#8471. MSC 55S91 (Equivariant operations and obstructions in algebraic topology), 55N91, 55S35. arXiv math.AT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#13458. MSC 55S91 (Equivariant operations and obstructions in algebraic topology), 55N91, 55S35. arXiv math.AT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a group G, a coefficient system is a contravariant functor M : 𝒪<sub>G</sub><sup>op</sup> → Ab on the orbit category of homogeneous spaces G/H. Bredon cohomology H<sub>G</sub><sup>n</sup>(X; M) of a G-CW complex X is the cohomology of the cochain complex Hom<sub>𝒪<sub>G</sub></sub>(C<sub>n</sub><sup>G</sup>(X), M) built from equivariant cells G/H × D<sup>n</sup>.
 
@@ -4503,7 +4503,7 @@
 
 **Remember:** Packaging all Steenrod squares into P(t) = ∑ t<sup>i</sup> Sq<sup>i</sup> collapses every Adem relation into one s ↔︎ t symmetry.
 
-*Makes the theorem clean to state or prove.* Rank \#9811. MSC 55S10 (Steenrod algebra). arXiv math.AT. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#13527. MSC 55S10 (Steenrod algebra). arXiv math.AT. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The generating series of the Steenrod squares Sqⁱ, which are stable operations on mod 2 cohomology, is P(t) = Sq⁰ + tSq¹ + t²Sq² + ⋯. Its coefficients lie in the Steenrod algebra, and a product of series composes the operations.
 
@@ -4521,7 +4521,7 @@
 
 **Remember:** Identifying H<sup>\*</sup>(ko; 𝔽<sub>2</sub>) ≅ A ⊗<sub>A(1)</sub> 𝔽<sub>2</sub> applies change-of-rings to shrink its Adams E<sub>2</sub> page to 8-dimensional A(1).
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10949. MSC 55S10 (Steenrod algebra), 55T15. arXiv math.AT. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13533. MSC 55S10 (Steenrod algebra), 55T15. arXiv math.AT. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A(1) is the sub-Hopf algebra of the mod 2 Steenrod algebra A generated by Sq¹ and Sq²; it has dimension 8. The quotient A//A(1) is the A-module induced from the trivial A(1)-module 𝔽₂, that is, A tensored over A(1) with 𝔽₂.
 
@@ -4537,7 +4537,7 @@
 
 **Remember:** Factoring a map into s H𝔽<sub>p</sub>-trivial maps defines Adams filtration ≥ s, which adds under composition.
 
-*True by definition. Confidence: medium.* Rank \#1997. MSC 55T15 (Adams spectral sequences), 55Q45. arXiv math.AT. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*True by definition. Confidence: medium.* Rank \#5758. MSC 55T15 (Adams spectral sequences), 55Q45. arXiv math.AT. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A stable map has mod p Adams filtration at least s if it factors into s maps inducing zero on mod p cohomology (our own).
 
@@ -4555,7 +4555,7 @@
 
 **Remember:** Building the Adams–Novikov tower from S → MU uses π<sub>0</sub>(MU) = ℤ to converge integrally to π\_\*(X) without p-completion.
 
-*Makes the theorem clean to state or prove.* Rank \#2643. MSC 55T15 (Adams spectral sequences), 55N22. arXiv math.AT. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#5519. MSC 55T15 (Adams spectral sequences), 55N22. arXiv math.AT. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Adams–Novikov spectral sequence of a spectrum X is the Adams spectral sequence built from the unit S → MU of complex cobordism (our own). Its tower smashes X with successive smash powers of the fiber of that unit (our own).
 
@@ -4574,7 +4574,7 @@
 
 **Remember:** Requiring E\_\*E flat over π\_\*E splits E\_\*(E ∧ X) ≅ E\_\*E ⊗ E\_\*X, making the Adams E<sub>2</sub> page Ext over a Hopf algebroid.
 
-*Rules out counterexamples.* Rank \#7564. MSC 55T15 (Adams spectral sequences), 55S10. arXiv math.AT. Level 4: research. Mechanism: Close Under Key Operations.
+*Rules out counterexamples.* Rank \#11612. MSC 55T15 (Adams spectral sequences), 55S10. arXiv math.AT. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** Let E be a homotopy-commutative ring spectrum with coefficients π∗E and cooperations E∗E, the E-homology of E. Adams's condition asks that E∗E be flat over π∗E (our own). That is, tensoring with E∗E over π∗E keeps every short exact sequence of graded modules exact (our own).
 
@@ -4590,7 +4590,7 @@
 
 **Remember:** Filtering A by augmentation powers makes gr(A) primitively generated, letting May's spectral sequence compute Ext<sub>A</sub>.
 
-*Makes the theorem clean to state or prove.* Rank \#7597. MSC 55T15 (Adams spectral sequences), 55S10. arXiv math.AT. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#13395. MSC 55T15 (Adams spectral sequences), 55S10. arXiv math.AT. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The May filtration on the mod-2 Steenrod algebra A is the decreasing filtration by powers I<sup>n</sup> of its augmentation ideal I (equivalently, an increasing filtration on the dual A\_\*). Its associated graded Hopf algebra E<sub>0</sub> A is primitively generated, with dual a graded exterior algebra.
 
@@ -4609,7 +4609,7 @@
 
 **Remember:** Asking lim D<sup>s</sup> = lim<sup>1</sup> D<sup>s</sup> = 0 on the filtration tower lets Boardman's theorem upgrade cycle lim<sup>1</sup> = 0 to strong convergence.
 
-*Makes the theorem clean to state or prove.* Rank \#8505. MSC 55T05 (General theory of spectral sequences in algebraic topology), 18G40. arXiv math.AT. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#11395. MSC 55T05 (General theory of spectral sequences in algebraic topology), 18G40. arXiv math.AT. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A half-plane spectral sequence has a filtration tower of graded groups Dˢ over its specified target (our own). It converges conditionally to the target when lim Dˢ and lim¹ Dˢ vanish in every degree as s increases (our own).
 
@@ -4627,7 +4627,7 @@
 
 **Remember:** Requiring a finite filtration of H\_\*(F; k) with trivial π<sub>1</sub>(B)-quotients guarantees strong Eilenberg–Moore convergence.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#9851. MSC 55T20 (Eilenberg-Moore spectral sequences), 55R20. arXiv math.AT. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples. Confidence: medium.* Rank \#13502. MSC 55T20 (Eilenberg-Moore spectral sequences), 55R20. arXiv math.AT. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A module M over a group π is nilpotent when it has a finite filtration by submodules with π acting trivially on each successive quotient (our own). So M is built from trivial modules by finitely many extensions (our own).
 
@@ -4645,7 +4645,7 @@
 
 **Remember:** Filling only inner horns Λ<sup>k</sup>\[n\] (0 &lt; k &lt; n) in a simplicial set lets morphisms compose coherently without requiring inverses.
 
-*True by definition.* Rank \#1033. MSC 55U40 (Topological categories, foundations of homotopy theory), 18N60, 55U10. arXiv math.CT, math.AT. Level 4: research. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#5396. MSC 55U40 (Topological categories, foundations of homotopy theory), 18N60, 55U10. arXiv math.CT, math.AT. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A quasicategory (or weak Kan complex) is a simplicial set X in which every inner horn Λ<sup>k</sup>\[n\] → X with 0 &lt; k &lt; n extends to an n-simplex Δ\[n\] → X, dropping the outer horn fillers k = 0, n that would force morphisms to be invertible.
 
@@ -4664,7 +4664,7 @@
 
 **Remember:** Pairing a quadratic algebra A with its dual A<sup>!</sup> turns A ⊗ (A<sup>!</sup>)<sup>\*</sup> into a minimal resolution and equates derived categories.
 
-*Makes the theorem clean to state or prove.* Rank \#4533. MSC 55U30 (Duality in applied homological algebra and category theory (aspects of algebraic topology)), 18M70, 16S37. arXiv math.AT, math.QA. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#8170. MSC 55U30 (Duality in applied homological algebra and category theory (aspects of algebraic topology)), 18M70, 16S37. arXiv math.AT, math.QA. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** For a quadratic algebra A = T(V)/(R) with quadratic relations R ⊆ V ⊗ V, its Koszul dual algebra is A<sup>!</sup> = T(V<sup>\*</sup>)/(R<sup>⊥</sup>), and A is Koszul if the small twisted tensor complex A ⊗ (A<sup>!</sup>)<sup>\*</sup> is acyclic (resolving the ground field k).
 
@@ -4683,7 +4683,7 @@
 
 **Remember:** Taking maps inducing equivalences on Map(−, Z) for S-local Z as weak equivalences builds localized model structures.
 
-*Makes the theorem clean to state or prove.* Rank \#6719. MSC 55U35 (Abstract and axiomatic homotopy theory in algebraic topology), 55P60, 18N40. arXiv math.AT, math.CT. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#8733. MSC 55U35 (Abstract and axiomatic homotopy theory in algebraic topology), 55P60, 18N40. arXiv math.AT, math.CT. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a set S of morphisms in a model category 𝒞, an object Z is S-local if it is fibrant and every s : A → B in S induces a weak equivalence of homotopy mapping spaces Map(B, Z) → Map(A, Z). A map is an S-local equivalence if it induces equivalences on Map(−, Z) for all S-local Z.
 
@@ -4701,7 +4701,7 @@
 
 **Remember:** Adding max/min connection degeneracies to cubes fills open boxes in cubical groups and fixes product homotopy types.
 
-*Rules out counterexamples.* Rank \#10976. MSC 55U05 (Abstract complexes in algebraic topology), 18G45. arXiv math.AT. Level 4: research. Mechanism: Close Under Key Operations.
+*Rules out counterexamples.* Rank \#12516. MSC 55U05 (Abstract complexes in algebraic topology), 18G45. arXiv math.AT. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** A cubical set with connections is a cubical set with extra degeneracies, called connections (our own). A connection turns an n-cube into an (n+1)-cube by taking the maximum or minimum of two adjacent coordinates (our own). Formally, such a cubical set is a presheaf on the cube category generated by faces, coordinate deletions and these connections (our own).
 

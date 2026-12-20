@@ -2,7 +2,7 @@
 
 **Remember:** Deleting strictly dominated strategies never removes a Nash equilibrium and terminates independently of order.
 
-*True by definition.* Rank \#1494. MSC 91A06 (n-person games, n&gt;2), 91A10. arXiv cs.GT, econ.TH. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#1536. MSC 91A06 (n-person games, n&gt;2), 91A10. arXiv cs.GT, econ.TH. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In an n-player strategic game, a strategy s<sub>i</sub> is strictly dominated if another strategy (pure or mixed) gives player i a strictly higher payoff against every profile of opponents' strategies. Iterated elimination repeatedly deletes strictly dominated strategies from the surviving action sets.
 
@@ -21,7 +21,7 @@
 
 **Remember:** Finite height and singleton information sets let backward induction label every tree node win, loss, or draw.
 
-*True by definition.* Rank \#1801. MSC 91A18 (Games in extensive form), 91A46. arXiv cs.GT, math.CO. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#1925. MSC 91A18 (Games in extensive form), 91A46. arXiv cs.GT, math.CO. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A finite two-player zero-sum game of perfect information is a finite rooted tree where players move alternately with full knowledge of all prior moves, no chance moves occur, and every leaf is labeled as a win for player 1, win for player 2, or draw.
 
@@ -39,7 +39,7 @@
 
 **Remember:** An entry that is smallest in its row and largest in its column immediately forces maximin to equal minimax.
 
-*True by definition.* Rank \#2243. MSC 91A05 (2-person games). arXiv cs.GT, math.OC. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#69. MSC 91A05 (2-person games). arXiv cs.GT, math.OC. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In a two-player zero-sum game with payoff function f(x, y), a pair (x\*, y\*) is a saddle point if f(x, y\*) ≤ f(x\*, y\*) ≤ f(x\*, y) for all actions x and y. Neither player can improve their payoff by unilaterally deviating from (x\*, y\*).
 
@@ -58,7 +58,7 @@
 
 **Remember:** Assigning each position the smallest excluded option value (mex) turns impartial game sums into XOR.
 
-*True by definition.* Rank \#2845. MSC 91A46 (Combinatorial games), 00A08. arXiv math.CO, cs.GT. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2173. MSC 91A46 (Combinatorial games), 00A08. arXiv math.CO, cs.GT. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In a finite impartial normal-play game (where both players share the same moves and the last mover wins), the Grundy value or nimber of a position is the smallest nonnegative integer not occurring as the Grundy value of any option. Disjunctive sum plays several games in parallel, moving in one component per turn.
 
@@ -77,7 +77,7 @@
 
 **Remember:** In any symmetric game where an extra move never hurts, Player 1 steals Player 2's winning strategy for a contradiction.
 
-*True by definition.* Rank \#3504. MSC 91A43 (Games involving graphs), 91A46. arXiv math.CO, cs.GT. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3109. MSC 91A43 (Games involving graphs), 91A46. arXiv math.CO, cs.GT. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A two-player finite win–lose game is symmetric and monotone if both players have interchangeable roles and owning an extra move on the board can never turn a winning position into a losing one (as in Hex or Chomp).
 
@@ -95,7 +95,7 @@
 
 **Remember:** Grouping indistinguishable tree nodes into one information set makes pure strategies simply maps constant on each set.
 
-*Makes the theorem clean to state or prove.* Rank \#4302. MSC 91A18 (Games in extensive form). arXiv cs.GT, econ.TH. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#3391. MSC 91A18 (Games in extensive form). arXiv cs.GT, econ.TH. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In an extensive-form game tree, an information set for player i is a collection of player i's decision nodes that share the exact same available actions and cannot be distinguished by player i when moving. A pure strategy chooses one action per information set.
 
@@ -113,7 +113,7 @@
 
 **Remember:** Decoupling payment from one's own bid makes truthful bidding weakly dominate every other strategy.
 
-*True by definition.* Rank \#1831. MSC 91B26 (Auctions, bargaining, bidding and selling, and other market models), 91B03. arXiv econ.TH, cs.GT. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#1016. MSC 91B26 (Auctions, bargaining, bidding and selling, and other market models), 91B03. arXiv econ.TH, cs.GT. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In a sealed-bid second-price (Vickrey) auction for a single indivisible item, bidders submit bids simultaneously; the highest bidder wins the item and pays the highest competing bid.
 
@@ -131,7 +131,7 @@
 
 **Remember:** Comparing relative opportunity costs a<sub>1</sub>/a<sub>2</sub> proves trade benefits even an everywhere-better country.
 
-*True by definition.* Rank \#3541. MSC 91B60 (Trade models), 91B24. arXiv econ.TH. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#2091. MSC 91B60 (Trade models), 91B24. arXiv econ.TH. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Country A has a comparative advantage in good 1 over country B if its opportunity cost of producing good 1 in terms of forgone good 2 (the ratio of unit labor requirements a<sub>A1</sub>/a<sub>A2</sub>) is lower than B's ratio a<sub>B1</sub>/a<sub>B2</sub>.
 
@@ -149,7 +149,7 @@
 
 **Remember:** With tradable rights and zero bargaining friction, any inefficiency leaves a mutually profitable trade.
 
-*True by definition.* Rank \#3577. MSC 91B15 (Welfare economics), 91B26. arXiv econ.TH. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#2454. MSC 91B15 (Welfare economics), 91B26. arXiv econ.TH. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In an economy with an externality, well-defined property rights specify who owns the right to impose or block the externality, and zero transaction costs mean affected parties can costlessly negotiate and enforce side-payment contracts.
 
@@ -167,7 +167,7 @@
 
 **Remember:** Independent Bernoulli(p) votes let the law of large numbers send majority accuracy to 1 for p &gt; 1/2.
 
-*True by definition.* Rank \#6470. MSC 91B12 (Voting theory), 91B10, 97D40. arXiv econ.TH, math.PR. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#3821. MSC 91B12 (Voting theory), 91B10, 97D40. arXiv econ.TH, math.PR. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** In Condorcet's jury model, n voters choose between two states (one correct) by simple majority, and each voter independently casts the correct vote with fixed probability p.
 
@@ -185,7 +185,7 @@
 
 **Remember:** Simultaneous quantity choice turns oligopoly into intersecting best responses converging to MC as n → ∞.
 
-*Makes the theorem clean to state or prove.* Rank \#6510. MSC 91B54 (Special types of economic markets (including Cournot, Bertrand)), 91A10. arXiv econ.TH. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#4902. MSC 91B54 (Special types of economic markets (including Cournot, Bertrand)), 91A10. arXiv econ.TH. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** In Cournot oligopoly, n firms simultaneously choose output quantities q<sub>1</sub>, ..., q<sub>n</sub> for a homogeneous good whose market price P(Q) depends on total supply Q = ∑ q<sub>i</sub>, each maximizing q<sub>i</sub> P(Q) − C<sub>i</sub>(q<sub>i</sub>).
 
@@ -203,7 +203,7 @@
 
 **Remember:** Adding a per-unit tax equal to marginal external damage aligns private marginal cost with social marginal cost.
 
-*True by definition.* Rank \#8375. MSC 91B15 (Welfare economics), 91B76. arXiv econ.TH. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#4184. MSC 91B15 (Welfare economics), 91B76. arXiv econ.TH. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** When production or consumption of a good imposes an unpriced external cost E(q) on third parties, a Pigouvian tax levies a per-unit charge τ = E'(q\*) equal to the marginal external cost evaluated at the socially optimal output q\*.
 
@@ -221,7 +221,7 @@
 
 **Remember:** With homogeneous price competition, undercutting any price above MC by ε steals the entire market.
 
-*Rules out counterexamples.* Rank \#8412. MSC 91B54 (Special types of economic markets (including Cournot, Bertrand)), 91A10. arXiv econ.TH. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
+*Rules out counterexamples.* Rank \#7777. MSC 91B54 (Special types of economic markets (including Cournot, Bertrand)), 91A10. arXiv econ.TH. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** In Bertrand competition, two firms with identical constant marginal cost c and no capacity constraints simultaneously post prices p<sub>1</sub>, p<sub>2</sub> for a homogeneous good, and all buyers purchase from the cheaper firm (splitting demand if tied).
 
@@ -239,7 +239,7 @@
 
 **Remember:** Writing monopoly marginal revenue in elasticity coordinates collapses (P − MC)/P to −1/ε directly.
 
-*True by definition.* Rank \#10097. MSC 91B24 (Microeconomic theory (price theory and economic markets)), 91B38. arXiv econ.TH. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#5340. MSC 91B24 (Microeconomic theory (price theory and economic markets)), 91B38. arXiv econ.TH. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Lerner index of a firm's market power is the relative markup L = (P − MC)/P over marginal cost MC, and the price elasticity of demand is the dimensionless logarithmic derivative ε = (dQ/dP)(P/Q).
 
@@ -257,7 +257,7 @@
 
 **Remember:** Classifying scales by their symmetry group (monotone, affine, ratio) decides which statistics are invariant.
 
-*True by definition.* Rank \#13102. MSC 91C05 (Measurement theory in the social and behavioral sciences). arXiv math.ST, stat.OT. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4966. MSC 91C05 (Measurement theory in the social and behavioral sciences). arXiv math.ST, stat.OT. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In representational measurement theory, a scale's type is defined by its group of admissible transformations preserving empirical structure: bijections (nominal), increasing maps (ordinal), positive affine maps ax + b (interval), or positive dilations ax (ratio). A numerical statement is meaningful if its truth value is invariant under every admissible transformation.
 
@@ -276,7 +276,7 @@
 
 **Remember:** Half the L1 share difference D = (1/2)∑\|a<sub>i</sub>/A − b<sub>i</sub>/B\| equals the minimum fraction relocating for evenness.
 
-*True by definition.* Rank \#12569. MSC 91D25 (Spatial models in sociology), 91D20. arXiv physics.soc-ph, stat.AP. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#8781. MSC 91D25 (Spatial models in sociology), 91D20. arXiv physics.soc-ph, stat.AP. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For two demographic groups with counts a<sub>i</sub> and b<sub>i</sub> across neighborhoods i = 1, ..., m (totals A and B), the index of dissimilarity is half the L<sup>1</sup> distance between their spatial probability distributions: D = (1/2) ∑<sub>i</sub> \|a<sub>i</sub>/A − b<sub>i</sub>/B\|.
 
@@ -294,7 +294,7 @@
 
 **Remember:** Measuring choice uncertainty by entropy H = −∑ p<sub>i</sub> log<sub>2</sub> p<sub>i</sub> linearizes choice reaction time to a + b H.
 
-*True by definition.* Rank \#11442. MSC 91E10 (Cognitive psychology), 94A17. arXiv q-bio.NC, cs.IT. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#5108. MSC 91E10 (Cognitive psychology), 94A17. arXiv q-bio.NC, cs.IT. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a choice-reaction task with n stimulus-response alternatives occurring with probabilities p<sub>1</sub>, ..., p<sub>n</sub>, the stimulus information is the Shannon entropy H = −∑<sub>i=1</sub><sup>n</sup> p<sub>i</sub> log<sub>2</sub> p<sub>i</sub> (reducing to log<sub>2</sub> n when equiprobable).
 
@@ -312,7 +312,7 @@
 
 **Remember:** Defining index of difficulty ID = log<sub>2</sub>(2D/W) turns scale-invariant aiming into linear time MT = a + b ID.
 
-*True by definition.* Rank \#11462. MSC 91E30 (Psychophysics and psychophysiology; perception), 94A17. arXiv cs.HC, q-bio.NC. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4533. MSC 91E30 (Psychophysics and psychophysiology; perception), 94A17. arXiv cs.HC, q-bio.NC. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a rapid aimed movement to a target of width W at distance D, Fitts's index of difficulty is the dimensionless bit measure ID = log<sub>2</sub>(2D/W) (or Shannon form log<sub>2</sub>(D/W + 1)).
 
@@ -330,7 +330,7 @@
 
 **Remember:** Setting equal sensation steps dp = k dS/S integrates directly to logarithmic perception p = k ln(S/S<sub>0</sub>).
 
-*True by definition.* Rank \#13309. MSC 91E30 (Psychophysics and psychophysiology; perception), 97C10. arXiv q-bio.NC, physics.data-an. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4773. MSC 91E30 (Psychophysics and psychophysiology; perception), 97C10. arXiv q-bio.NC, physics.data-an. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Weber's law states that the just-noticeable stimulus increment ΔS is a constant fraction of the current stimulus S. Treating each just-noticeable step as an equal sensation unit gives the differential relation dp = k dS/S.
 
@@ -348,7 +348,7 @@
 
 **Remember:** Balancing coding cost against vocabulary entropy forces word frequencies into inverse-rank Zipf scaling.
 
-*True by definition.* Rank \#8448. MSC 91F20 (Linguistics), 60E05. arXiv cs.CL, physics.soc-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3278. MSC 91F20 (Linguistics), 60E05. arXiv cs.CL, physics.soc-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Zipf's law (and the Zipf–Mandelbrot generalization) states that when words in a natural-language corpus are ordered by decreasing frequency, the r-th most frequent word has frequency proportional to (r + b)<sup>−a</sup> with a ≈ 1.
 
@@ -366,7 +366,7 @@
 
 **Remember:** Averaging a voter's swing over all 2<sup>n−1</sup> coalitions measures independent power via generating polynomials.
 
-*True by definition.* Rank \#11771. MSC 91F10 (History, political science), 91A12. arXiv econ.TH, cs.GT. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#6217. MSC 91F10 (History, political science), 91A12. arXiv econ.TH, cs.GT. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** In a weighted voting game, a voter i is critical (a swing voter) in a winning coalition S if S \\ {i} is losing. The raw Banzhaf index β<sub>i</sub> is the fraction of all 2<sup>n−1</sup> coalitions without i in which i's vote flips the outcome, normalized by ∑ β<sub>j</sub>.
 
@@ -384,7 +384,7 @@
 
 **Remember:** Measuring a voter's chance of being pivotal in a random order automatically sums to 1 and exposes dummy seats.
 
-*True by definition.* Rank \#12983. MSC 91F10 (History, political science), 91A12. arXiv econ.TH, cs.GT. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#6685. MSC 91F10 (History, political science), 91A12. arXiv econ.TH, cs.GT. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A simple voting game assigns worth 1 to winning coalitions and 0 to losing ones. In a random ordering of all voters joining in favor, the pivotal voter is the first whose arrival turns the coalition from losing to winning; a voter's Shapley–Shubik power index is the probability of being pivotal.
 
@@ -402,7 +402,7 @@
 
 **Remember:** Because max(S−K, 0) − max(K−S, 0) = S − K identically, no-arbitrage forces C − P = S<sub>0</sub> − K e<sup>−rT</sup> model-free.
 
-*True by definition.* Rank \#5007. MSC 91G20 (Derivative securities (option pricing, hedging, etc.)), 97M30. arXiv q-fin.PR, math.HO. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#3262. MSC 91G20 (Derivative securities (option pricing, hedging, etc.)), 97M30. arXiv q-fin.PR, math.HO. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A European call gives payoff max(S<sub>T</sub> − K, 0) at expiry T, a European put gives max(K − S<sub>T</sub>, 0), and a forward contract pays S<sub>T</sub> − K. Forming a portfolio of one long call and one short put matches the forward payoff in every state.
 
@@ -420,7 +420,7 @@
 
 **Remember:** One upfront outflow then nonnegative inflows makes NPV strictly decrease, so IRR is unique.
 
-*Rules out counterexamples.* Rank \#13432. MSC 91G50 (Corporate finance (dividends, real options, etc.)). arXiv q-fin.MF. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
+*Rules out counterexamples.* Rank \#7412. MSC 91G50 (Corporate finance (dividends, real options, etc.)). arXiv q-fin.MF. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A cash stream is conventional if it starts with one outflow and has only inflows or zero payments afterwards. Its internal rate of return is a discount rate above minus one at which the discounted later inflows exactly repay the initial cost.
 
@@ -436,7 +436,7 @@
 
 **Remember:** Mixed strategies live on compact convex simplices, so Kakutani guarantees a Nash fixed point.
 
-*Rules out counterexamples.* Rank \#935. MSC 91A10 (Noncooperative games). arXiv econ.TH, cs.GT. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#334. MSC 91A10 (Noncooperative games). arXiv econ.TH, cs.GT. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A mixed strategy assigns probabilities to a player's pure strategies, so each player chooses from a compact convex simplex. A Nash equilibrium is one independent mixed strategy per player such that no player can raise their expected payoff by changing only their own strategy.
 
@@ -454,7 +454,7 @@
 
 **Remember:** Randomizing over actions turns strategy sets into compact convex simplices, yielding minimax.
 
-*Rules out counterexamples.* Rank \#1140. MSC 91A05 (2-person games), 90C47. arXiv econ.TH, math.OC. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#1159. MSC 91A05 (2-person games), 90C47. arXiv econ.TH, math.OC. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A mixed strategy is a probability vector over a player's actions, so each player's strategy set is a simplex. In a finite two-player zero-sum game with payoff matrix A, mixed strategies x and y give player one the expected payoff xᵀAy. Player two loses that amount.
 
@@ -472,7 +472,7 @@
 
 **Remember:** Requiring Nash equilibrium in every subtree kills non-credible threats and enables backward induction.
 
-*Rules out counterexamples.* Rank \#1984. MSC 91A11 (Equilibrium refinements), 91A18. arXiv econ.TH, cs.GT. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#2345. MSC 91A11 (Equilibrium refinements), 91A18. arXiv econ.TH, cs.GT. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A strategy profile is subgame perfect if it is a Nash equilibrium in every subgame, so each player must choose well even after histories the equilibrium never reaches. In a perfect-information game, a subgame is a decision node together with the whole tree below it.
 
@@ -491,7 +491,7 @@
 
 **Remember:** Encoding left and right moves as {G<sup>L</sup> \| G<sup>R}</sup> defines sum, negation, and order inductively so game sign decides winners.
 
-*True by definition.* Rank \#2011. MSC 91A46 (Combinatorial games), 03E10. arXiv math.CO, math.LO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#1550. MSC 91A46 (Combinatorial games), 03E10. arXiv math.CO, math.LO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Conway defines a partisan game inductively as a pair G = {G<sup>L</sup> \| G<sup>R}</sup> of sets of earlier games representing Left's and Right's legal options, with G ≥ 0 iff Left wins moving second, −G = {−G<sup>R</sup> \| −G<sup>L}</sup>, and G + H = {G<sup>L</sup> + H, G + H<sup>L</sup> \| G<sup>R</sup> + H, G + H<sup>R}</sup>. Restricting to G<sup>L</sup> &lt; G<sup>R</sup> produces the surreal numbers.
 
@@ -510,7 +510,7 @@
 
 **Remember:** Preserving lottery preferences under convex mixing with any third lottery forces parallel linear indifference hyperplanes.
 
-*Makes the theorem clean to state or prove.* Rank \#2035. MSC 91A30 (Utility theory for games), 91B16. arXiv econ.TH, cs.GT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#2698. MSC 91A30 (Utility theory for games), 91B16. arXiv econ.TH, cs.GT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The von Neumann–Morgenstern independence axiom requires that for any lotteries L, M, N and mixing weight p ∈ (0, 1\], L ≼ M holds if and only if the compound lottery pL + (1 − p)N ≼ pM + (1 − p)N.
 
@@ -528,7 +528,7 @@
 
 **Remember:** k-round Spoiler–Duplicator matching games characterize quantifier-rank-k first-order equivalence without compactness.
 
-*Makes the theorem clean to state or prove.* Rank \#2446. MSC 91A44 (Games involving topology, set theory, or logic), 03C13. arXiv math.LO, cs.LO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#2588. MSC 91A44 (Games involving topology, set theory, or logic), 03C13. arXiv math.LO, cs.LO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In the k-round Ehrenfeucht–Fraïssé game EF<sub>k</sub>(A, B) on two relational structures A and B, Spoiler picks one element from either structure in each round and Duplicator responds with an element from the other; Duplicator wins if the k chosen pairs form a partial isomorphism.
 
@@ -547,7 +547,7 @@
 
 **Remember:** Stationary subgames let Shaked–Sutton sandwich sup and inf shares to the unique split (1 − δ<sub>2</sub>)/(1 − δ<sub>1</sub> δ<sub>2</sub>).
 
-*Makes the theorem clean to state or prove.* Rank \#3047. MSC 91A50 (Discrete-time games), 91A18. arXiv econ.TH, cs.GT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#4408. MSC 91A50 (Discrete-time games), 91A18. arXiv econ.TH, cs.GT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In Rubinstein's discrete-time bargaining game, two players with discount factors δ<sub>1</sub>, δ<sub>2</sub> ∈ (0, 1) take turns proposing a split of a unit pie over infinitely many periods until one accepts; agreement at round t scales payoffs by δ<sub>i</sub><sup>t</sup>.
 
@@ -566,7 +566,7 @@
 
 **Remember:** Summing each resource's delay from load 1 to n<sub>e</sub> builds Rosenthal's potential, matching every player's switch cost exactly.
 
-*True by definition.* Rank \#3085. MSC 91A14 (Potential and congestion games), 91A10. arXiv cs.GT, econ.TH. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#3154. MSC 91A14 (Potential and congestion games), 91A10. arXiv cs.GT, econ.TH. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In a finite congestion game, each player selects a subset of shared resources, and each resource e incurs a cost c<sub>e</sub>(n<sub>e</sub>) depending only on the number n<sub>e</sub> of users choosing e. Rosenthal's potential is Φ(s) = ∑<sub>e</sub> ∑<sub>k=1</sub><sup>n<sub>e</sub>(s)</sup> c<sub>e</sub>(k).
 
@@ -585,7 +585,7 @@
 
 **Remember:** Committing observably to a strategy lets the leader optimize directly along the follower's best-response curve.
 
-*Makes the theorem clean to state or prove.* Rank \#3764. MSC 91A65 (Hierarchical games (including Stackelberg games)), 91A18. arXiv cs.GT, econ.TH. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#3098. MSC 91A65 (Hierarchical games (including Stackelberg games)), 91A18. arXiv cs.GT, econ.TH. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In a Stackelberg (leader–follower) game, the leader commits observably to a strategy s<sub>L</sub> first, and the follower then chooses a best response s<sub>F</sub> ∈ BR<sub>F</sub>(s<sub>L</sub>). A Stackelberg equilibrium optimizes the leader's payoff subject to s<sub>F</sub> ∈ BR<sub>F</sub>(s<sub>L</sub>).
 
@@ -604,7 +604,7 @@
 
 **Remember:** Setting x<sub>i</sub>' = x<sub>i</sub>((Ax)<sub>i</sub> − xᵀAx) preserves simplex faces and makes KL divergence a Lyapunov function at every ESS.
 
-*Makes the theorem clean to state or prove.* Rank \#3802. MSC 91A22 (Evolutionary games), 34C60. arXiv q-bio.PE, math.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#4596. MSC 91A22 (Evolutionary games), 34C60. arXiv q-bio.PE, math.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a symmetric matrix game with payoff matrix A, the replicator equation evolves population strategy shares x on the simplex via x<sub>i</sub>' = x<sub>i</sub>((Ax)<sub>i</sub> − xᵀAx), giving each type a per-capita growth rate equal to its fitness minus the population average.
 
@@ -623,7 +623,7 @@
 
 **Remember:** Requiring all used paths to share the minimum latency matches the KKT conditions of Beckmann's convex integral potential.
 
-*Makes the theorem clean to state or prove.* Rank \#5208. MSC 91A07 (Games with infinitely many players), 91A14, 90B20. arXiv cs.GT, math.OC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#3678. MSC 91A07 (Games with infinitely many players), 91A14, 90B20. arXiv cs.GT, math.OC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In a nonatomic network routing game with continuous edge latency functions l<sub>e</sub>(f<sub>e</sub>), a flow f is a Wardrop equilibrium if for every origin–destination pair, all paths carrying positive flow have equal travel time, and no unused path has strictly shorter travel time.
 
@@ -642,7 +642,7 @@
 
 **Remember:** When payoffs depend only on opponent strategies and not identities, Kakutani on the diagonal yields a symmetric equilibrium.
 
-*Makes the theorem clean to state or prove.* Rank \#5888. MSC 91A06 (n-person games, n&gt;2), 91A10. arXiv cs.GT, econ.TH. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#5082. MSC 91A06 (n-person games, n&gt;2), 91A10. arXiv cs.GT, econ.TH. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An n-player normal-form game is symmetric if all players share the same strategy set and permuting player identities leaves each player's payoff for a given strategy choice unchanged.
 
@@ -660,7 +660,7 @@
 
 **Remember:** Scoring live winning sets by ∑ 2<sup>−\|E\|</sup> lets Breaker greedily prevent the sum from ever reaching 1, blocking Maker.
 
-*Makes the theorem clean to state or prove.* Rank \#5922. MSC 91A24 (Positional games (pursuit and evasion, etc.)), 05D40. arXiv math.CO, cs.GT. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#6814. MSC 91A24 (Positional games (pursuit and evasion, etc.)), 05D40. arXiv math.CO, cs.GT. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In a Maker–Breaker positional game on a hypergraph (X, ℱ), two players alternately claim elements of X; Maker wins by claiming all elements of some E ∈ ℱ, and Breaker wins otherwise. The Erdős–Selfridge potential sums 2<sup>−\|E<sub>free</sub>\|</sup> over all surviving sets E not yet hit by Breaker.
 
@@ -678,7 +678,7 @@
 
 **Remember:** Best-responding to empirical move frequencies drives uncoupled play to minimax and potential equilibria.
 
-*Makes the theorem clean to state or prove.* Rank \#5958. MSC 91A26 (Rationality and learning in game theory), 91A10. arXiv cs.GT, econ.TH. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#5918. MSC 91A26 (Rationality and learning in game theory), 91A10. arXiv cs.GT, econ.TH. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In fictitious play (Brown 1951), each player in a repeated finite game forms an empirical distribution from the historical frequencies of opponents' past actions and chooses a myopic best response to those frequencies at every round.
 
@@ -697,7 +697,7 @@
 
 **Remember:** Checking only single-stage deviations suffices for subgame perfection when future payoffs are discounted.
 
-*Makes the theorem clean to state or prove.* Rank \#6720. MSC 91A20 (Multistage and repeated games), 91A11. arXiv econ.TH, cs.GT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#8390. MSC 91A20 (Multistage and repeated games), 91A11. arXiv econ.TH, cs.GT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A one-shot deviation alters a player's strategy at a single decision history while following the original plan everywhere afterward. A dynamic game is continuous at infinity (as in bounded payoffs with discount factor δ &lt; 1) when distant tail changes have vanishing payoff impact.
 
@@ -715,7 +715,7 @@
 
 **Remember:** Encoding connected cuts on the standard simplex lets Sperner's lemma yield an envy-free cake division.
 
-*Makes the theorem clean to state or prove.* Rank \#6753. MSC 91A40 (Other game-theoretic models), 91B32. arXiv math.CO, cs.GT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#6008. MSC 91A40 (Other game-theoretic models), 91B32. arXiv math.CO, cs.GT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An envy-free connected cake division cuts \[0, 1\] into n intervals of lengths x<sub>1</sub>, …, x<sub>n</sub> ≥ 0 summing to 1—a point of the standard (n − 1)-simplex Δ<sup>n−1</sup>—and assigns one piece to each agent so every agent weakly prefers their own piece to every other.
 
@@ -734,7 +734,7 @@
 
 **Remember:** Requiring expanding feasible sets with fixed utopia bounds to hurt neither player forces the ray from disagreement to utopia.
 
-*Makes the theorem clean to state or prove.* Rank \#7688. MSC 91A12 (Cooperative games), 91B26. arXiv econ.TH, cs.GT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#7820. MSC 91A12 (Cooperative games), 91B26. arXiv econ.TH, cs.GT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a two-player bargaining problem (S, d), the utopia point u(S, d) records each player's highest individually rational feasible payoff. Individual monotonicity requires that if the feasible set expands while player i's utopia payoff stays fixed, player j cannot become worse off.
 
@@ -752,7 +752,7 @@
 
 **Remember:** Threatening permanent reversion to a stage Nash equilibrium makes punishment automatically subgame-perfect for high δ.
 
-*Makes the theorem clean to state or prove.* Rank \#7730. MSC 91A20 (Multistage and repeated games), 91A11. arXiv econ.TH, cs.GT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#6602. MSC 91A20 (Multistage and repeated games), 91A11. arXiv econ.TH, cs.GT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** In an infinitely repeated discounted game, a grim trigger strategy plays a cooperative action profile as long as everyone has complied, and switches permanently to a fixed stage-game Nash equilibrium forever after any observed deviation.
 
@@ -770,7 +770,7 @@
 
 **Remember:** A corner vertex whose closed neighborhood lies in another's retracts cleanly, so cop-win equals dismantlable.
 
-*Makes the theorem clean to state or prove.* Rank \#7769. MSC 91A24 (Positional games (pursuit and evasion, etc.)), 05C57. arXiv math.CO, cs.GT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#5848. MSC 91A24 (Positional games (pursuit and evasion, etc.)), 05C57. arXiv math.CO, cs.GT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In a finite undirected graph G, a vertex u is dominated (a corner) by a vertex v if every neighbor of u, together with u itself, belongs to the closed neighborhood N\[v\]. A graph is dismantlable if repeatedly deleting corners reduces it to a single vertex.
 
@@ -788,7 +788,7 @@
 
 **Remember:** Rescaling the Nash-product maximizer to (1/2, 1/2) makes symmetry and IIA force uniqueness in one step.
 
-*True by definition.* Rank \#8651. MSC 91A12 (Cooperative games), 91B26. arXiv econ.TH, cs.GT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5801. MSC 91A12 (Cooperative games), 91B26. arXiv econ.TH, cs.GT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A two-person bargaining problem consists of a compact convex set S of feasible utility pairs and a disagreement point d in S. The Nash bargaining solution maximizes the product (u<sub>1</sub> − d<sub>1</sub>)(u<sub>2</sub> − d<sub>2</sub>) over feasible pairs dominating d.
 
@@ -806,7 +806,7 @@
 
 **Remember:** Maximizing the product of unilateral deviation losses picks the equilibrium with the larger basin of attraction.
 
-*Makes the theorem clean to state or prove.* Rank \#8690. MSC 91A10 (Noncooperative games), 91A11. arXiv econ.TH, cs.GT. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#7055. MSC 91A10 (Noncooperative games), 91A11. arXiv econ.TH, cs.GT. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In a 2×2 coordination game with two strict pure Nash equilibria, one equilibrium risk-dominates the other if it has the larger product of unilateral deviation losses (equivalently, the larger best-response basin of attraction under strategic uncertainty).
 
@@ -824,7 +824,7 @@
 
 **Remember:** Equating marginal waiting cost dt to rival exit hazard times prize V forces the exponential density (1/V)e<sup>−t/V</sup>.
 
-*Makes the theorem clean to state or prove.* Rank \#8733. MSC 91A55 (Games of timing), 91A22. arXiv econ.TH, q-bio.PE. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#6320. MSC 91A55 (Games of timing), 91A22. arXiv econ.TH, q-bio.PE. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In the symmetric war of attrition timing game, two players simultaneously choose stopping times t<sub>1</sub>, t<sub>2</sub> ≥ 0 while paying flow cost 1 per unit time until the first player quits, at which instant the survivor wins prize V &gt; 0 and both stop paying.
 
@@ -843,7 +843,7 @@
 
 **Remember:** Allowing ε-suboptimal best replies lets random k-samples approximate any mixed Nash equilibrium with O(log n / ε²) support.
 
-*Makes the theorem clean to state or prove.* Rank \#9688. MSC 91A10 (Noncooperative games), 91A68. arXiv cs.GT, econ.TH. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#7011. MSC 91A10 (Noncooperative games), 91A68. arXiv cs.GT, econ.TH. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** In a strategic game, a strategy profile σ is an ε-Nash equilibrium (or ε-equilibrium) if no player can gain strictly more than ε in expected payoff by unilaterally deviating to another strategy.
 
@@ -861,7 +861,7 @@
 
 **Remember:** Decomposing c(S) = max<sub>i ∈ S</sub> c<sub>i</sub> into incremental runway tiers splits each tier equally among all planes requiring it.
 
-*True by definition.* Rank \#10307. MSC 91A80 (Applications of game theory), 91A12. arXiv cs.GT, econ.TH. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#8521. MSC 91A80 (Applications of game theory), 91A12. arXiv cs.GT, econ.TH. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** In the Littlechild–Owen airport game, each aircraft i requires a runway of cost c<sub>i</sub> (ordered 0 = c<sub>0</sub> ≤ c<sub>1</sub> ≤ … ≤ c<sub>m</sub>), and the cost of serving any coalition S of flights is the maximum runway cost needed by its members, c(S) = max<sub>i ∈ S</sub> c<sub>i</sub>.
 
@@ -879,7 +879,7 @@
 
 **Remember:** Truncating reasoning at k steps above a level-0 anchor yields recursive closed-form predictions for experiments.
 
-*Makes the theorem clean to state or prove.* Rank \#11024. MSC 91A90 (Experimental studies), 91A26. arXiv econ.TH, cs.GT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#10248. MSC 91A90 (Experimental studies), 91A26. arXiv econ.TH, cs.GT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In the Camerer–Ho–Chong cognitive hierarchy model, players are stratified by integer reasoning depth k = 0, 1, 2, … drawn from a Poisson(τ) distribution: level-0 players randomize uniformly, and each level-k player best-responds to the normalized truncated distribution of lower levels 0, …, k − 1.
 
@@ -897,7 +897,7 @@
 
 **Remember:** Pairwise IIA turns decisive coalitions into a finite ultrafilter, which must be a single dictator.
 
-*Makes the theorem clean to state or prove.* Rank \#783. MSC 91B14 (Social choice), 91B12. arXiv econ.TH, cs.GT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#1428. MSC 91B14 (Social choice), 91B12. arXiv econ.TH, cs.GT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A social welfare function maps profiles of individual strict rankings over at least three alternatives to a transitive social ranking. Independence of irrelevant alternatives (IIA) requires the social ranking of x versus y to depend only on each voter's ranking of x versus y; a coalition G is decisive if unanimous preference in G forces the social order.
 
@@ -915,7 +915,7 @@
 
 **Remember:** Requiring an indifferent mixture pL + (1 − p)N for L ≼ M ≼ N rules out lexicographic scales.
 
-*Rules out counterexamples.* Rank \#1649. MSC 91B16 (Utility theory), 91B06. arXiv econ.TH. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Rules out counterexamples.* Rank \#3478. MSC 91B16 (Utility theory), 91B06. arXiv econ.TH. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A finite lottery assigns nonnegative probabilities summing to one to finitely many outcomes. A preference satisfies continuity if, whenever L ≼ M ≼ N, some mixture pL + (1−p)N with p in \[0,1\] is indifferent to M. So no lottery is infinitely better or worse than another.
 
@@ -933,7 +933,7 @@
 
 **Remember:** Allowing pairs only across two sides lets deferred acceptance terminate with no blocking pair.
 
-*Rules out counterexamples.* Rank \#2468. MSC 91B68 (Matching models). arXiv econ.TH. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Rules out counterexamples.* Rank \#3755. MSC 91B68 (Matching models). arXiv econ.TH. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A matching is stable if no two people would both rather pair with each other than keep their assigned partners. In the two-sided model only members of opposite sides can pair, so one side can propose while the other holds offers.
 
@@ -951,7 +951,7 @@
 
 **Remember:** Writing V(t) = max<sub>x</sub> f(x, t) makes each fixed-x curve tangent from below, so V'(t) = ∂<sub>t</sub> f(x\*(t), t) directly.
 
-*True by definition.* Rank \#2496. MSC 91B02 (Fundamental topics (basic mathematics, methodology; applicable to economics in general)), 90C31. arXiv econ.TH, math.OC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#2918. MSC 91B02 (Fundamental topics (basic mathematics, methodology; applicable to economics in general)), 90C31. arXiv econ.TH, math.OC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a parameterized optimization problem, the value function is V(t) = max<sub>x ∈ X</sub> f(x, t), the upper envelope of the family of parameter curves t ↦ f(x, t) indexed by fixed choices x.
 
@@ -969,7 +969,7 @@
 
 **Remember:** Differentiating h(p, u) = x(p, e(p, u)) splits price response into symmetric substitution minus income.
 
-*True by definition.* Rank \#3127. MSC 91B42 (Consumer behavior, demand theory), 91B16. arXiv econ.TH. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#2771. MSC 91B42 (Consumer behavior, demand theory), 91B16. arXiv econ.TH. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Marshallian demand x(p, w) maximizes utility given wealth w, while Hicksian compensated demand h(p, u) minimizes expenditure e(p, u) to reach utility u. By duality, they satisfy the identity h<sub>i</sub>(p, u) = x<sub>i</sub>(p, e(p, u)).
 
@@ -987,7 +987,7 @@
 
 **Remember:** Lining options so each voter's preference falls from one peak bans cycles and makes the median win.
 
-*Rules out counterexamples.* Rank \#3834. MSC 91B12 (Voting theory), 91B14. arXiv econ.TH. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Rules out counterexamples.* Rank \#3193. MSC 91B12 (Voting theory), 91B14. arXiv econ.TH. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Voters' strict rankings are single-peaked if the alternatives can be placed on one common line with the following property. Each voter has a favorite, called the peak, and on each side of the peak prefers the alternative nearer to it.
 
@@ -1006,7 +1006,7 @@
 
 **Remember:** Summing budgets gives p·z(p) = 0, letting Brouwer's theorem clear every market on the simplex.
 
-*True by definition.* Rank \#4516. MSC 91B50 (General equilibrium theory), 91B24. arXiv econ.TH. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3607. MSC 91B50 (General equilibrium theory), 91B24. arXiv econ.TH. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** At price vector p, the aggregate excess demand z(p) equals total market demand minus total supply. Walras's law is the identity p·z(p) = 0 holding at every price vector whenever all agents exhaust their budgets.
 
@@ -1024,7 +1024,7 @@
 
 **Remember:** Defining rational forecasts as E\[X \| F<sub>t</sub>\] makes forecast errors orthogonal to every known variable.
 
-*True by definition.* Rank \#4555. MSC 91B70 (Stochastic models in economics), 91B51. arXiv econ.TH, econ.EM. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#3028. MSC 91B70 (Stochastic models in economics), 91B51. arXiv econ.TH, econ.EM. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** Under Muth's rational expectations hypothesis, an agent's subjective forecast of a future economic variable X<sub>t+1</sub> coincides with the objective conditional expectation E\[X<sub>t+1</sub> \| F<sub>t</sub>\] generated by the model given current information F<sub>t</sub>.
 
@@ -1042,7 +1042,7 @@
 
 **Remember:** Dividing capital by effective labor AL reduces growth to one autonomous ODE k̇ = sf(k) − (n+g+δ)k.
 
-*Makes the theorem clean to state or prove.* Rank \#5247. MSC 91B62 (Economic growth models), 34C60. arXiv econ.TH, econ.GN. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#3158. MSC 91B62 (Economic growth models), 34C60. arXiv econ.TH, econ.GN. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In the Solow–Swan model with constant-returns output Y = F(K, AL), labor growth n, technology growth g, depreciation δ, and savings rate s, intensive capital is defined as capital per effective worker k = K/(AL) with intensive production f(k) = F(k, 1).
 
@@ -1060,7 +1060,7 @@
 
 **Remember:** Encoding hidden effort as incentive and participation constraints reduces contract design to a standard Lagrangian.
 
-*Makes the theorem clean to state or prove.* Rank \#5279. MSC 91B43 (Principal-agent models), 91B41. arXiv econ.TH. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#3650. MSC 91B43 (Principal-agent models), 91B41. arXiv econ.TH. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In a principal-agent model, a principal offers a payment contract w(y) contingent on observable output y to an agent who chooses hidden effort e. A contract is feasible if it satisfies individual rationality (expected utility meets the agent's reservation level) and incentive compatibility (the target effort maximizes the agent's expected utility).
 
@@ -1078,7 +1078,7 @@
 
 **Remember:** Maximizing ∏ u<sub>i</sub> is invariant to utility scales and guarantees both Pareto efficiency and EF1.
 
-*True by definition.* Rank \#6001. MSC 91B32 (Resource and cost allocation (including fair division, apportionment, etc.)), 91B15. arXiv econ.TH, cs.GT. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#7377. MSC 91B32 (Resource and cost allocation (including fair division, apportionment, etc.)), 91B15. arXiv econ.TH, cs.GT. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Nash social welfare of an allocation giving positive utilities u<sub>1</sub>, ..., u<sub>n</sub> is the product ∏<sub>i=1</sub><sup>n</sup> u<sub>i</sub> (equivalently its geometric mean or logarithmic sum ∑ ln u<sub>i</sub>).
 
@@ -1096,7 +1096,7 @@
 
 **Remember:** Defining higher risk as pushing mass out without shifting the mean matches adding conditional zero-mean noise.
 
-*True by definition.* Rank \#6787. MSC 91B05 (Risk models (general)), 91B06. arXiv econ.TH, math.PR. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#7311. MSC 91B05 (Risk models (general)), 91B06. arXiv econ.TH, math.PR. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A distribution B is a mean-preserving spread of A if B is obtained from A by shifting probability mass outward toward the tails without changing the mean, equivalently if Y = X + ε with E\[ε \| X\] = 0 for X \~ A and Y \~ B.
 
@@ -1114,7 +1114,7 @@
 
 **Remember:** Making utility linear in money x + v(y) removes wealth effects so Marshallian and Hicksian surplus coincide.
 
-*True by definition.* Rank \#6821. MSC 91B08 (Individual preferences), 91B42. arXiv econ.TH. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#6830. MSC 91B08 (Individual preferences), 91B42. arXiv econ.TH. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Preferences over a numeraire good x (money) and other goods y are quasilinear if they admit a utility representation u(x, y) = x + v(y) that is additively separable and linear in x.
 
@@ -1132,7 +1132,7 @@
 
 **Remember:** Equating route latencies under selfish flow lets a new shortcut trap drivers in slower equilibrium travel.
 
-*Rules out counterexamples.* Rank \#6863. MSC 91B74 (Economic models of real-world systems (e.g., electricity markets, etc.)), 91A43. arXiv econ.TH, cs.GT. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Rules out counterexamples.* Rank \#3451. MSC 91B74 (Economic models of real-world systems (e.g., electricity markets, etc.)), 91A43. arXiv econ.TH, cs.GT. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** In a congested network, a Wardrop user equilibrium assigns flows across origin–destination paths so that all used paths have equal travel latency and no unused path is strictly faster; unlike a social optimum, users equate average rather than marginal latencies.
 
@@ -1150,7 +1150,7 @@
 
 **Remember:** Lower marginal signaling cost for high types creates an education threshold that separates types.
 
-*Makes the theorem clean to state or prove.* Rank \#6897. MSC 91B39 (Labor markets), 91B44. arXiv econ.TH. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#5209. MSC 91B39 (Labor markets), 91B44. arXiv econ.TH. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** In Spence's job-market signaling model, workers privately know their productivity θ and choose an observable signal e (such as schooling) at cost c(e, θ) satisfying the single-crossing property: higher-productivity types have strictly lower marginal cost of acquiring e.
 
@@ -1168,7 +1168,7 @@
 
 **Remember:** Counting reachable outcomes instead of ballot names separates two-winner majority from manipulation.
 
-*Rules out counterexamples.* Rank \#7802. MSC 91B12 (Voting theory), 91B14. arXiv econ.TH, cs.GT. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Rules out counterexamples.* Rank \#7028. MSC 91B12 (Voting theory), 91B14. arXiv econ.TH, cs.GT. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A voting rule maps each list of voters' strict rankings to one winner, and its possible outcomes are the candidates that win for at least one list. The rule is manipulable if some voter can get a winner they prefer by reporting a false ranking.
 
@@ -1187,7 +1187,7 @@
 
 **Remember:** One public-good unit enters every utility at once, so Pareto efficiency equates ∑ MRS<sub>i</sub> to MRT.
 
-*True by definition.* Rank \#7838. MSC 91B18 (Public goods), 91B15. arXiv econ.TH. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#6442. MSC 91B18 (Public goods), 91B15. arXiv econ.TH. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A pure public good G is non-rival and non-excludable: the same total quantity G enters every consumer's utility u<sub>i</sub>(x<sub>i</sub>, G) simultaneously, while a private good is split as ∑ x<sub>i</sub> ≤ X with production frontier F(X, G) = 0.
 
@@ -1205,7 +1205,7 @@
 
 **Remember:** Ordering CDFs F ≤ G (or their integrals) certifies higher expected utility for all monotone (or concave) utilities.
 
-*True by definition.* Rank \#8774. MSC 91B06 (Decision theory), 91B16. arXiv econ.TH, q-fin.RM. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#5273. MSC 91B06 (Decision theory), 91B16. arXiv econ.TH, q-fin.RM. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** Lottery X first-order stochastically dominates Y if its CDF satisfies F<sub>X</sub>(t) ≤ F<sub>Y</sub>(t) for all t. It second-order dominates Y if the integrated CDF satisfies ∫<sub>-∞</sub><sup>x</sup> F<sub>X</sub>(t) dt ≤ ∫<sub>-∞</sub><sup>x</sup> F<sub>Y</sub>(t) dt for all x.
 
@@ -1224,7 +1224,7 @@
 
 **Remember:** Degree-1 homogeneity F(λK, λL) = λF(K, L) differentiates at λ = 1 directly into output exhaustion.
 
-*True by definition.* Rank \#8807. MSC 91B38 (Production theory, theory of the firm), 26B10. arXiv econ.TH. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4923. MSC 91B38 (Production theory, theory of the firm), 26B10. arXiv econ.TH. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A production function F(x<sub>1</sub>, ..., x<sub>m</sub>) exhibits constant returns to scale if it is positively homogeneous of degree one: scaling every input by any λ &gt; 0 scales output by the same factor, F(λx) = λF(x).
 
@@ -1242,7 +1242,7 @@
 
 **Remember:** Inverting the 2×2 cost-share matrix shows higher output prices magnify the intensive factor's real pay.
 
-*True by definition.* Rank \#8843. MSC 91B60 (Trade models), 91B50. arXiv econ.TH. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#6041. MSC 91B60 (Trade models), 91B50. arXiv econ.TH. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** In a competitive constant-returns two-good, two-factor Heckscher–Ohlin economy with no factor-intensity reversals, zero profit equates each good's price to its unit cost: p<sub>j</sub> = c<sub>j</sub>(w, r), where good 1 uses labor more intensively than good 2.
 
@@ -1260,7 +1260,7 @@
 
 **Remember:** Each bundle's cost p·x is linear in prices, so the infimum over a utility set is concave.
 
-*True by definition.* Rank \#8866. MSC 91B42 (Consumer behavior, demand theory). arXiv econ.TH. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#6289. MSC 91B42 (Consumer behavior, demand theory). arXiv econ.TH. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The expenditure function gives, at each price vector, the least cost of a bundle that reaches a fixed utility level. Precisely, it is the infimum over those bundles of price times quantity.
 
@@ -1276,7 +1276,7 @@
 
 **Remember:** Treating unextracted ore as a capital asset forces scarcity rent (price minus cost) to grow at the interest rate r.
 
-*True by definition.* Rank \#8899. MSC 91B76 (Environmental economics (natural resource models, harvesting, pollution, etc.)), 91B55. arXiv econ.TH. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#6819. MSC 91B76 (Environmental economics (natural resource models, harvesting, pollution, etc.)), 91B55. arXiv econ.TH. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a non-renewable natural resource with finite initial stock S<sub>0</sub>, market price p(t), and marginal extraction cost c, the scarcity (Hotelling) rent is the net unit profit π(t) = p(t) − c earned from extracting an extra unit at time t.
 
@@ -1294,7 +1294,7 @@
 
 **Remember:** Merging government and household budget constraints cancels debt timing so only spending value matters.
 
-*True by definition.* Rank \#9724. MSC 91B64 (Macroeconomic theory (monetary models, models of taxation)), 91B55. arXiv econ.TH, econ.GN. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#5556. MSC 91B64 (Macroeconomic theory (monetary models, models of taxation)), 91B55. arXiv econ.TH, econ.GN. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** With perfect credit markets, lump-sum taxes, and infinitely lived (or altruistically linked) households facing the same interest rate as the government, the government's intertemporal budget constraint equates the present value of taxes to initial debt plus the present value of spending.
 
@@ -1312,7 +1312,7 @@
 
 **Remember:** Fixing utility keeps the same feasible bundles at every price, so cost inequalities force Δp·Δh ≤ 0.
 
-*True by definition.* Rank \#10332. MSC 91B42 (Consumer behavior, demand theory). arXiv econ.TH. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#6721. MSC 91B42 (Consumer behavior, demand theory). arXiv econ.TH. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Compensated demand at a price vector is a cheapest bundle among those that reach a fixed level of satisfaction, called utility. The same set of bundles competes at every price vector (our own).
 
@@ -1328,7 +1328,7 @@
 
 **Remember:** When buyers pick the nearest vendor on \[0, 1\], sliding inward steals share until both meet at the median.
 
-*Makes the theorem clean to state or prove.* Rank \#10358. MSC 91B72 (Spatial models in economics), 91B54. arXiv econ.TH. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#6691. MSC 91B72 (Spatial models in economics), 91B54. arXiv econ.TH. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In Hotelling's linear city model, customers are distributed along an interval \[0, 1\] and each buys one unit from the nearest of two fixed-price firms located at x<sub>1</sub> ≤ x<sub>2</sub>, splitting the market at the midpoint (x<sub>1</sub> + x<sub>2</sub>)/2.
 
@@ -1346,7 +1346,7 @@
 
 **Remember:** With only two options no third alternative exists, so IIA holds trivially and majority wins.
 
-*Rules out counterexamples.* Rank \#11879. MSC 91B14 (Social choice), 91B12. arXiv econ.TH, cs.GT. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Rules out counterexamples.* Rank \#11096. MSC 91B14 (Social choice), 91B12. arXiv econ.TH, cs.GT. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A social welfare function turns every list of voters' rankings into one ranking for society. It satisfies independence of irrelevant alternatives if society's order of two alternatives depends only on the voters' orders of those two.
 
@@ -1365,7 +1365,7 @@
 
 **Remember:** Taking logs turns multiplicative size-independent shocks S<sub>t+1</sub> = (1+ε<sub>t</sub>)S<sub>t</sub> into a lognormal limit.
 
-*True by definition.* Rank \#11914. MSC 91B80 (Applications of statistical and quantum mechanics to economics (econophysics)), 60F05. arXiv econ.TH, physics.soc-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#8814. MSC 91B80 (Applications of statistical and quantum mechanics to economics (econophysics)), 60F05. arXiv econ.TH, physics.soc-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Gibrat's law of proportionate effect models the size S<sub>t</sub> of a firm or city as evolving by independent multiplicative shocks S<sub>t+1</sub> = (1 + ε<sub>t</sub>) S<sub>t</sub> whose growth-rate distribution does not depend on current size S<sub>t</sub>.
 
@@ -1383,7 +1383,7 @@
 
 **Remember:** Plotting cumulative poorest-fraction shares equates higher Lorenz curves with progressive transfers.
 
-*True by definition.* Rank \#13039. MSC 91B82 (Statistical methods; economic indices and measures), 91B15. arXiv econ.TH, stat.AP. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#7062. MSC 91B82 (Statistical methods; economic indices and measures), 91B15. arXiv econ.TH, stat.AP. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The Lorenz curve L(p) plots the cumulative share of total income held by the poorest fraction p of the population, rising convexly from (0, 0) to (1, 1). Distribution X Lorenz-dominates Y if L<sub>X</sub>(p) ≥ L<sub>Y</sub>(p) for every p in \[0, 1\].
 
@@ -1402,7 +1402,7 @@
 
 **Remember:** Giving each consumer a personalized public-good price converts public provision into an efficient private market.
 
-*Makes the theorem clean to state or prove.* Rank \#13206. MSC 91B18 (Public goods), 91B15. arXiv econ.TH. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#8162. MSC 91B18 (Public goods), 91B15. arXiv econ.TH. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** In a public-goods economy where everyone consumes the same quantity G, a Lindahl equilibrium assigns each consumer i a personalized price p<sub>i</sub> so that every consumer demands the same level G while total price ∑ p<sub>i</sub> matches the producer's marginal cost.
 
@@ -1421,7 +1421,7 @@
 
 **Remember:** Every pair of majority-dominating sets is nested, so a unique minimal Smith set always exists.
 
-*Makes the theorem clean to state or prove.* Rank \#13276. MSC 91B12 (Voting theory), 91B14. arXiv econ.TH, cs.GT. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#8042. MSC 91B12 (Voting theory), 91B14. arXiv econ.TH, cs.GT. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** In a finite election, a set of candidates is dominating if every member beats every outsider by majority vote. The Smith set is the least nonempty dominating set.
 
@@ -1439,7 +1439,7 @@
 
 **Remember:** Writing steady-state consumption as f(k) − (n + δ)k immediately puts the peak at f′(k\*) = n + δ.
 
-*True by definition.* Rank \#13284. MSC 91B62 (Economic growth models), 91B55. arXiv econ.GN, econ.TH. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#7828. MSC 91B62 (Economic growth models), 91B55. arXiv econ.GN, econ.TH. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In the Solow–Swan growth model with per-worker output f(k), labor growth n, and depreciation δ, a steady state holds capital per worker k constant by investing (n + δ)k. The Golden Rule savings rate is the saving fraction achieving the highest steady-state consumption per worker c(k) = f(k) − (n + δ)k.
 
@@ -1458,7 +1458,7 @@
 
 **Remember:** Requiring a countable order-dense subset between strict pairs exactly characterizes weak orders representable in ℝ.
 
-*Rules out counterexamples.* Rank \#10379. MSC 91C05 (Measurement theory in the social and behavioral sciences), 06A06. arXiv econ.TH, math.LO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#4147. MSC 91C05 (Measurement theory in the social and behavioral sciences), 06A06. arXiv econ.TH, math.LO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A weak ordering (total preorder) ⪰ on a set X is a complete, transitive ranking allowing ties. A subset Z ⊆ X is order-dense if whenever x ≻ y there exists z ∈ Z with x ⪰ z ⪰ y.
 
@@ -1476,7 +1476,7 @@
 
 **Remember:** Merging clusters by closest cross-pair runs Kruskal's rule, making the dendrogram the MST ultrametric.
 
-*True by definition.* Rank \#11047. MSC 91C20 (Clustering in the social and behavioral sciences), 05C05. arXiv stat.ML, cs.DS. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#7405. MSC 91C20 (Clustering in the social and behavioral sciences), 05C05. arXiv stat.ML, cs.DS. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Single-linkage agglomerative clustering begins with singleton clusters and repeatedly merges the two clusters minimizing the shortest pairwise distance d(A, B) = min<sub>a ∈ A, b ∈ B</sub> d(a, b) between their members.
 
@@ -1494,7 +1494,7 @@
 
 **Remember:** Inverse-marginal weighting embeds contingency tables in Euclidean space so SVD extracts chi-square inertia.
 
-*Makes the theorem clean to state or prove.* Rank \#11596. MSC 91C15 (One- and multidimensional scaling in the social and behavioral sciences), 62H25. arXiv stat.ME, stat.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#6106. MSC 91C15 (One- and multidimensional scaling in the social and behavioral sciences), 62H25. arXiv stat.ME, stat.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In correspondence analysis of a nonnegative contingency table P with row and column marginals r and c, the standardized residual matrix is S = D<sub>r</sub><sup>−1/2</sup>(P − r c')D<sub>c</sub><sup>−1/2</sup>, inducing the chi-square distance between row profiles.
 
@@ -1512,7 +1512,7 @@
 
 **Remember:** Minimizing stress over all monotone transforms recovers metric coordinates from rank-order dissimilarities.
 
-*Makes the theorem clean to state or prove.* Rank \#11937. MSC 91C15 (One- and multidimensional scaling in the social and behavioral sciences), 62H30. arXiv stat.ME, stat.AP. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#7378. MSC 91C15 (One- and multidimensional scaling in the social and behavioral sciences), 62H30. arXiv stat.ME, stat.AP. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Given pairwise dissimilarities δ<sub>ij</sub>, non-metric multidimensional scaling seeks points x<sub>1</sub>, ..., x<sub>n</sub> in ℝ<sup>d</sup> and a nondecreasing map f minimizing Kruskal's stress √(∑ (d<sub>ij</sub> − f(δ<sub>ij</sub>))<sup>2</sup> / ∑ d<sub>ij</sub><sup>2</sup>), where d<sub>ij</sub> = ‖x<sub>i</sub> − x<sub>j</sub>‖.
 
@@ -1530,7 +1530,7 @@
 
 **Remember:** Expanding ‖XR − Y‖<sub>F</sub><sup>2</sup> reduces orthogonal alignment to maximizing tr(R'X'Y), solved directly by the SVD factor UV'.
 
-*True by definition.* Rank \#12241. MSC 91C15 (One- and multidimensional scaling in the social and behavioral sciences), 15A18. arXiv stat.ME, math.NA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7910. MSC 91C15 (One- and multidimensional scaling in the social and behavioral sciences), 15A18. arXiv stat.ME, math.NA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The orthogonal Procrustes problem aligns a centered configuration matrix X to a target configuration Y by choosing an orthogonal matrix R (R'R = I) that minimizes the squared Frobenius distance ‖XR − Y‖<sub>F</sub><sup>2</sup>.
 
@@ -1548,7 +1548,7 @@
 
 **Remember:** Attaching new edges proportional to degree k<sub>i</sub> telescopes the degree recursion directly into P(k) \~ k<sup>−3</sup>.
 
-*True by definition.* Rank \#5312. MSC 91D30 (Social networks; opinion dynamics), 05C82. arXiv physics.soc-ph, cs.SI. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#3734. MSC 91D30 (Social networks; opinion dynamics), 05C82. arXiv physics.soc-ph, cs.SI. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** In the Barabási–Albert network growth model, each arriving node connects m edges to existing nodes chosen with probability Π(k<sub>i</sub>) = k<sub>i</sub> / ∑<sub>j</sub> k<sub>j</sub> proportional to their current degree.
 
@@ -1566,7 +1566,7 @@
 
 **Remember:** Rewiring a tiny fraction p of ring edges collapses path length to O(log n) while keeping high clustering.
 
-*Makes the theorem clean to state or prove.* Rank \#6041. MSC 91D30 (Social networks; opinion dynamics), 05C82. arXiv physics.soc-ph, cs.SI. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#2933. MSC 91D30 (Social networks; opinion dynamics), 05C82. arXiv physics.soc-ph, cs.SI. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The Watts–Strogatz model starts with an n-node ring lattice of local degree k (high clustering, diameter Θ(n)) and independently rewires each edge to a random node with probability p ∈ \[0, 1\].
 
@@ -1584,7 +1584,7 @@
 
 **Remember:** Unlike-neighbor edges act as a Lyapunov energy that drops on every move, locking mild bias into segregation.
 
-*Makes the theorem clean to state or prove.* Rank \#7875. MSC 91D10 (Models of societies, social and urban evolution), 91D25. arXiv physics.soc-ph, econ.TH. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#6919. MSC 91D10 (Models of societies, social and urban evolution), 91D25. arXiv physics.soc-ph, econ.TH. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In Schelling's spatial segregation model, agents of two types occupy a lattice and relocate whenever the fraction of same-type neighbors falls below a tolerance threshold τ (even mild values like τ = 1/3).
 
@@ -1602,7 +1602,7 @@
 
 **Remember:** Plugging B(t) = B<sub>0</sub> e<sup>rt</sup> into the birth renewal integral yields 1 = ∫ e<sup>−ra</sup> ℓ(a) b(a) da directly.
 
-*True by definition.* Rank \#8931. MSC 91D20 (Mathematical geography and demography), 92D25. arXiv q-bio.PE, math.DS. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#7651. MSC 91D20 (Mathematical geography and demography), 92D25. arXiv q-bio.PE, math.DS. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Given survival probability ℓ(a) to age a and age-specific fertility b(a), the Euler–Lotka equation 1 = ∑<sub>a</sub> λ<sup>−a</sup> ℓ(a) b(a) (or ∫<sub>0</sub><sup>∞</sup> e<sup>−ra</sup> ℓ(a) b(a) da = 1) relates the net maternity schedule to the intrinsic population growth factor λ = e<sup>r</sup>.
 
@@ -1620,7 +1620,7 @@
 
 **Remember:** Once public log-odds beat the strongest private signal, rational followers copy the herd and add zero news.
 
-*Rules out counterexamples.* Rank \#8955. MSC 91D15 (Social learning), 91B44. arXiv econ.TH, cs.SI. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#6220. MSC 91D15 (Social learning), 91B44. arXiv econ.TH, cs.SI. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In the Bikhchandani–Hirshleifer–Welch sequential learning model, agents receive private noisy signals about a binary state and observe only predecessors' discrete actions before choosing.
 
@@ -1638,7 +1638,7 @@
 
 **Remember:** Attenuating length-k walks by α<sup>k</sup> (α &lt; 1/ρ(A)) sums the Neumann series directly to (I − αA')<sup>−1</sup> 1.
 
-*True by definition.* Rank \#9756. MSC 91D30 (Social networks; opinion dynamics), 15A16. arXiv cs.SI, physics.soc-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#7970. MSC 91D30 (Social networks; opinion dynamics), 15A16. arXiv cs.SI, physics.soc-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a directed network with adjacency matrix A and attenuation factor α &gt; 0, the Katz centrality vector counts all walks arriving at each node weighted by α<sup>k</sup> per step: c = ∑<sub>k=1</sub><sup>∞</sup> α<sup>k</sup> (A')<sup>k</sup> 1 (or with baseline β 1).
 
@@ -1656,7 +1656,7 @@
 
 **Remember:** Ordering agents by threshold turns collective cascades into r<sub>t+1</sub> = F(r<sub>t</sub>), halting at the first crossing.
 
-*True by definition.* Rank \#10405. MSC 91D10 (Models of societies, social and urban evolution), 91D30. arXiv physics.soc-ph, cs.SI. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#6203. MSC 91D10 (Models of societies, social and urban evolution), 91D30. arXiv physics.soc-ph, cs.SI. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In Granovetter's threshold model of collective behavior, each individual joins an action once the participating fraction r reaches her personal threshold, and F(r) is the cumulative distribution function of thresholds across the population.
 
@@ -1674,7 +1674,7 @@
 
 **Remember:** Quotienting actors with identical neighbor profiles compresses a sociomatrix into a compact role algebra.
 
-*True by definition.* Rank \#10427. MSC 91D30 (Social networks; opinion dynamics), 05C50. arXiv cs.SI, physics.soc-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#6619. MSC 91D30 (Social networks; opinion dynamics), 05C50. arXiv cs.SI, physics.soc-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Two actors in a directed multirelational social network are structurally equivalent if they have identical ties to and from every other actor (or regularly equivalent if they relate to equivalent classes). A blockmodel partitions the adjacency matrix by these equivalence classes into zero-blocks and one-blocks.
 
@@ -1692,7 +1692,7 @@
 
 **Remember:** Writing Moran's I as (z'Wz)/(z'z) makes spatial autocorrelation a Rayleigh quotient inside W's spectrum.
 
-*True by definition.* Rank \#11621. MSC 91D25 (Spatial models in sociology), 62H11. arXiv stat.ME, physics.soc-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#6593. MSC 91D25 (Spatial models in sociology), 62H11. arXiv stat.ME, physics.soc-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For centered regional observations z<sub>i</sub> = x<sub>i</sub> − x̄ and spatial adjacency weights W = (w<sub>ij</sub>) summing to S<sub>0</sub> = ∑ w<sub>ij</sub>, Moran's I statistic is defined as I = (n / S<sub>0</sub>) · (z' W z) / (z' z).
 
@@ -1710,7 +1710,7 @@
 
 **Remember:** Maximizing trip entropy under marginals and distance cost uniquely yields T<sub>ij</sub> = A<sub>i</sub> B<sub>j</sub> O<sub>i</sub> D<sub>j</sub> e<sup>−β c<sub>ij</sub></sup>.
 
-*True by definition.* Rank \#11963. MSC 91D20 (Mathematical geography and demography), 91D25. arXiv physics.soc-ph, econ.GN. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#9079. MSC 91D20 (Mathematical geography and demography), 91D25. arXiv physics.soc-ph, econ.GN. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The gravity model predicts spatial interaction or migration flow T<sub>ij</sub> between origin i and destination j as proportional to origin mass O<sub>i</sub>, destination mass D<sub>j</sub>, and a decaying function f(d<sub>ij</sub>) of separation distance.
 
@@ -1728,7 +1728,7 @@
 
 **Remember:** Among equal-area plane tilings, regular hexagonal Voronoi cells uniquely minimize mean customer travel.
 
-*Makes the theorem clean to state or prove.* Rank \#11985. MSC 91D25 (Spatial models in sociology), 52C15. arXiv physics.soc-ph, math.MG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#5336. MSC 91D25 (Spatial models in sociology), 52C15. arXiv physics.soc-ph, math.MG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In Christaller's central place theory on a uniform isotropic plane, settlements serve customers inside their nearest-center Voronoi market areas of fixed equal area A.
 
@@ -1746,7 +1746,7 @@
 
 **Remember:** Tracking the moving empty slot instead of workers turns coupled promotions into a simple Markov chain.
 
-*Makes the theorem clean to state or prove.* Rank \#12009. MSC 91D35 (Manpower systems in sociology), 60J10. arXiv physics.soc-ph, math.PR. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#8059. MSC 91D35 (Manpower systems in sociology), 60J10. arXiv physics.soc-ph, math.PR. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** In Harrison White's vacancy chain model of organizational mobility, a newly created or vacated job moves downward through strata as each promoted worker leaves her previous slot empty, until an outside hire or abolished post absorbs the vacancy.
 
@@ -1764,7 +1764,7 @@
 
 **Remember:** Splitting grade transitions into transient Q and exit R gives exact expected tenure as N = (I − Q)<sup>−1</sup>.
 
-*True by definition.* Rank \#12257. MSC 91D35 (Manpower systems in sociology), 60J10. arXiv math.PR, stat.AP. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8871. MSC 91D35 (Manpower systems in sociology), 60J10. arXiv math.PR, stat.AP. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In Bartholomew's Markov manpower model, employees transition between organizational grades according to a transient submatrix Q while leaving via an absorbing wastage block R; the fundamental matrix is N = ∑<sub>k=0</sub><sup>∞</sup> Q<sup>k</sup> = (I − Q)<sup>−1</sup>.
 
@@ -1782,7 +1782,7 @@
 
 **Remember:** Positive cycle products keep tree-path signs consistent, splitting a balanced network into two factions.
 
-*True by definition.* Rank \#12440. MSC 91D30 (Social networks; opinion dynamics), 05C22. arXiv physics.soc-ph, cs.SI. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5452. MSC 91D30 (Social networks; opinion dynamics), 05C22. arXiv physics.soc-ph, cs.SI. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A signed social network labels each edge +1 (friend) or −1 (enemy). The signed graph is balanced if the product of edge signs around every cycle is +1, equivalently every cycle has an even number of negative edges.
 
@@ -1801,7 +1801,7 @@
 
 **Remember:** Updating opinions by a row-stochastic matrix T<sup>t</sup> p(0) makes consensus follow directly from Markov chain ergodicity.
 
-*True by definition.* Rank \#12784. MSC 91D30 (Social networks; opinion dynamics), 91D15. arXiv cs.SI, econ.TH. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#10796. MSC 91D30 (Social networks; opinion dynamics), 91D15. arXiv cs.SI, econ.TH. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** In DeGroot's social learning model, each agent updates her belief to a weighted average of neighbors' beliefs, p(t + 1) = T p(t), where T is a row-stochastic trust matrix with nonnegative rows summing to one.
 
@@ -1820,7 +1820,7 @@
 
 **Remember:** Setting prestige proportional to neighbors' total prestige yields a unique positive Perron eigenvector.
 
-*True by definition.* Rank \#12899. MSC 91D30 (Social networks; opinion dynamics), 05C50. arXiv cs.SI, physics.soc-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#8186. MSC 91D30 (Social networks; opinion dynamics), 05C50. arXiv cs.SI, physics.soc-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** On a network with nonnegative adjacency matrix A, eigenvector centrality assigns node scores x solving A x = λ x, making each node's prestige proportional to the sum of its neighbors' scores.
 
@@ -1839,7 +1839,7 @@
 
 **Remember:** Standardizing hit minus false-alarm z-scores d′ = z(Hit) − z(FA) cancels the observer's threshold bias.
 
-*True by definition.* Rank \#6081. MSC 91E30 (Psychophysics and psychophysiology; perception), 62C10, 97C10. arXiv q-bio.NC, stat.ME. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#3417. MSC 91E30 (Psychophysics and psychophysiology; perception), 62C10, 97C10. arXiv q-bio.NC, stat.ME. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In equal-variance Gaussian signal detection theory, noise trials follow N(0, 1) and signal trials follow N(d′, 1); the observer responds 'signal' when internal evidence exceeds a criterion λ, producing hit rate H = Φ(d′ − λ) and false-alarm rate F = Φ(−λ).
 
@@ -1857,7 +1857,7 @@
 
 **Remember:** Setting P(i &gt; j) = p<sub>i</sub>/(p<sub>i</sub> + p<sub>j</sub>) makes log-likelihood concave in ln p<sub>i</sub> with win counts sufficient.
 
-*True by definition.* Rank \#7904. MSC 91E45 (Measurement and performance in psychology), 62J15, 97B40. arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#5112. MSC 91E45 (Measurement and performance in psychology), 62J15, 97B40. arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Bradley–Terry model assigns each item or competitor i a positive strength parameter p<sub>i</sub> &gt; 0 (or log-strength β<sub>i</sub> = ln p<sub>i</sub>) so that i beats j in a pairwise comparison with probability P(i &gt; j) = p<sub>i</sub> / (p<sub>i</sub> + p<sub>j</sub>) = 1 / (1 + e<sup>β<sub>j</sub> − β<sub>i</sub></sup>).
 
@@ -1875,7 +1875,7 @@
 
 **Remember:** Updating each cue by pooled surprise (λ − ∑ V<sub>i</sub>) makes already-predicted rewards block learning new cues.
 
-*True by definition.* Rank \#8998. MSC 91E40 (Memory and learning in psychology), 92C20. arXiv q-bio.NC, cs.LG. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#5864. MSC 91E40 (Memory and learning in psychology), 92C20. arXiv q-bio.NC, cs.LG. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** In the Rescorla–Wagner model of classical conditioning, each present cue i updates its associative strength V<sub>i</sub> on trial t by ΔV<sub>i</sub> = α<sub>i</sub> β (λ − ∑<sub>j present</sub> V<sub>j</sub>), proportional to the summed prediction error λ − ∑ V<sub>j</sub>.
 
@@ -1893,7 +1893,7 @@
 
 **Remember:** Modeling item curves P<sub>i</sub>(θ) on a latent trait makes parameters sample-invariant and Fisher info additive.
 
-*Makes the theorem clean to state or prove.* Rank \#9028. MSC 91E45 (Measurement and performance in psychology), 62P15. arXiv stat.ME, stat.AP. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#3171. MSC 91E45 (Measurement and performance in psychology), 62P15. arXiv stat.ME, stat.AP. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** In item response theory (IRT), each test item i is specified by an item characteristic curve P<sub>i</sub>(θ) giving the probability of a correct response as an increasing function of a continuous latent trait θ (such as the logistic 2PL curve 1/(1 + e<sup>−a<sub>i</sub>(θ − b<sub>i</sub>)</sup>)), with responses conditionally independent given θ.
 
@@ -1911,7 +1911,7 @@
 
 **Remember:** Invariance of pairwise choice odds across menus immediately pins P(a \| A) = u(a) / ∑ u(b) up to a constant factor.
 
-*True by definition.* Rank \#10455. MSC 91E10 (Cognitive psychology), 91B08. arXiv econ.TH, stat.TH. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9174. MSC 91E10 (Cognitive psychology), 91B08. arXiv econ.TH, stat.TH. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Luce's choice axiom for positive choice probabilities states that the ratio P(a \| A) / P(b \| A) of choosing a over b from menu A is independent of what other alternatives appear in A (stochastic IIA).
 
@@ -1929,7 +1929,7 @@
 
 **Remember:** Equating local reward rates R<sub>1</sub>/B<sub>1</sub> = R<sub>2</sub>/B<sub>2</sub> immediately forces response shares to match reward shares.
 
-*True by definition.* Rank \#10488. MSC 91E40 (Memory and learning in psychology), 91E10. arXiv q-bio.NC, econ.TH. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#8956. MSC 91E40 (Memory and learning in psychology), 91E10. arXiv q-bio.NC, econ.TH. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Under concurrent variable-interval reinforcement schedules yielding rewards R<sub>1</sub>, R<sub>2</sub> from responses B<sub>1</sub>, B<sub>2</sub>, melioration adjusts response allocation toward whichever option currently delivers the higher local reinforcement rate R<sub>i</sub>/B<sub>i</sub>.
 
@@ -1947,7 +1947,7 @@
 
 **Remember:** Requiring ratio invariance ψ(cI) = g(c)ψ(I) solves Cauchy's functional equation directly to ψ(I) = k I<sup>a</sup>.
 
-*True by definition.* Rank \#11075. MSC 91E30 (Psychophysics and psychophysiology; perception), 39B22, 92F05. arXiv q-bio.NC, math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5375. MSC 91E30 (Psychophysics and psychophysiology; perception), 39B22, 92F05. arXiv q-bio.NC, math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Stevens's psychophysical principle states that equal ratios of physical stimulus intensity I produce equal ratios of perceived sensation magnitude ψ(I): scaling intensity by c &gt; 0 multiplies perceived magnitude by a factor g(c) independent of I.
 
@@ -1965,7 +1965,7 @@
 
 **Remember:** Applying Φ<sup>−1</sup> to paired-choice odds turns Gaussian latent noise directly into interval gaps μ<sub>i</sub> − μ<sub>j</sub>.
 
-*True by definition.* Rank \#11106. MSC 91E30 (Psychophysics and psychophysiology; perception), 91E45. arXiv stat.ME, q-bio.NC. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#8544. MSC 91E30 (Psychophysics and psychophysiology; perception), 91E45. arXiv stat.ME, q-bio.NC. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In Thurstone's law of comparative judgment (Case V), each stimulus i evokes an independent Gaussian perceptual value X<sub>i</sub> \~ N(μ<sub>i</sub>, σ<sup>2</sup>), and stimulus i is judged greater than j whenever X<sub>i</sub> &gt; X<sub>j</sub>.
 
@@ -1983,7 +1983,7 @@
 
 **Remember:** Constraining rewrite rules into four shapes matches formal language classes to four automaton memories.
 
-*Makes the theorem clean to state or prove.* Rank \#2521. MSC 91F20 (Linguistics), 68Q45. arXiv cs.CL, cs.FL. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#1082. MSC 91F20 (Linguistics), 68Q45. arXiv cs.CL, cs.FL. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A formal phrase-structure grammar rewrites strings via productions α → β. Progressively restricting production shapes defines four nested classes: Type 0 (unrestricted), Type 1 (non-contracting context-sensitive), Type 2 (single-nonterminal context-free A → γ), and Type 3 (right-linear regular A → aB).
 
@@ -2001,7 +2001,7 @@
 
 **Remember:** Single-peaked preferences on a line make the median beat every rival, pinning two-party platforms there.
 
-*True by definition.* Rank \#5348. MSC 91F10 (History, political science), 91B12, 97A40. arXiv econ.TH, cs.GT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#3432. MSC 91F10 (History, political science), 91B12, 97A40. arXiv econ.TH, cs.GT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In the one-dimensional spatial model of elections (Hotelling–Downs–Black), policies lie on ℝ and each voter has single-peaked utility declining away from an ideal point x<sub>i</sub>; two office-seeking candidates simultaneously choose platforms p<sub>1</sub>, p<sub>2</sub> ∈ ℝ.
 
@@ -2019,7 +2019,7 @@
 
 **Remember:** Avoiding the population paradox forces a divisor rule, which must sometimes violate the exact-quota bound.
 
-*Rules out counterexamples.* Rank \#9075. MSC 91F10 (History, political science), 91B32. arXiv econ.TH, math.CO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Rules out counterexamples.* Rank \#9760. MSC 91F10 (History, political science), 91B32. arXiv econ.TH, math.CO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An apportionment method assigns integer seat counts summing to H given state populations p<sub>1</sub>, ..., p<sub>n</sub>. It satisfies the quota rule if every state gets either ⌊q<sub>i</sub>⌋ or ⌈q<sub>i</sub>⌉ of its exact quota q<sub>i</sub> = H p<sub>i</sub> / ∑ p<sub>j</sub>, and avoids the population paradox if no faster-growing state loses a seat to a slower-growing state.
 
@@ -2037,7 +2037,7 @@
 
 **Remember:** Dividing dA/dt = −βB by dB/dt = −αA integrates directly to αA<sup>2</sup> − βB<sup>2</sup> = const, giving quadratic strength.
 
-*True by definition.* Rank \#10520. MSC 91F10 (History, political science), 34A30. arXiv physics.soc-ph, math.DS. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5542. MSC 91F10 (History, political science), 34A30. arXiv physics.soc-ph, math.DS. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Lanchester's aimed-fire attrition model describes two opposing forces of sizes A(t) and B(t) with per-unit kill rates α and β via the coupled linear ODEs dA/dt = −βB and dB/dt = −αA.
 
@@ -2055,7 +2055,7 @@
 
 **Remember:** Ranking violable constraints in a strict total order turns grammaticality into lexicographic optimization.
 
-*Makes the theorem clean to state or prove.* Rank \#12266. MSC 91F20 (Linguistics), 06A05. arXiv cs.CL. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#5865. MSC 91F20 (Linguistics), 06A05. arXiv cs.CL. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In Prince and Smolensky's Optimality Theory, a grammar consists of a universal set of violable constraints C<sub>1</sub> ≫ C<sub>2</sub> ≫ ... ≫ C<sub>k</sub> ranked in a strict dominance order; given an input, the grammatical output is the candidate minimizing the violation vector lexicographically.
 
@@ -2073,7 +2073,7 @@
 
 **Remember:** Dividing populations by one shared divisor d and rounding monotonically avoids apportionment paradoxes.
 
-*Rules out counterexamples.* Rank \#12918. MSC 91F10 (History, political science), 91B32. arXiv econ.TH, math.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#7099. MSC 91F10 (History, political science), 91B32. arXiv econ.TH, math.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A divisor (highest-averages) apportionment method chooses a single positive divisor d and assigns each state i with population p<sub>i</sub> a rounded integer r(p<sub>i</sub>/d) so that the seats sum to the house size H, using a fixed monotone rounding rule r.
 
@@ -2091,7 +2091,7 @@
 
 **Remember:** Reweighting positive states to make discounted prices martingales forces zero-cost trades to average zero.
 
-*True by definition.* Rank \#1168. MSC 91G15 (Financial markets). arXiv q-fin.MF. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#95. MSC 91G15 (Financial markets). arXiv q-fin.MF. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Risk-neutral probabilities make every asset price, in bank-account units, a fair game: it equals its expected next price given current information. They give positive weight to exactly the states that the original probabilities allow. The market has finitely many states and dates, a positive bank account and no dividends.
 
@@ -2111,7 +2111,7 @@
 
 **Remember:** Unit-payout single-state securities form a payoff basis, so no-arbitrage prices linearly by state.
 
-*True by definition.* Rank \#4589. MSC 91G30 (Interest rates, asset pricing, etc. (stochastic models)). arXiv q-fin.PR. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#4569. MSC 91G30 (Interest rates, asset pricing, etc. (stochastic models)). arXiv q-fin.PR. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A state security pays one unit in one specified state and nothing elsewhere, and its current cost is the state price. Any payoff is a bundle of state securities, holding as many units of each as the payoff pays in that state (our own).
 
@@ -2129,7 +2129,7 @@
 
 **Remember:** Setting u = 1/d = e<sup>σ√Δt</sup> makes binomial trees recombine in O(N<sup>2</sup>) nodes and converge to Black–Scholes.
 
-*True by definition.* Rank \#4621. MSC 91G60 (Numerical methods (including Monte Carlo methods)), 91G20. arXiv q-fin.CP, q-fin.PR. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#3824. MSC 91G60 (Numerical methods (including Monte Carlo methods)), 91G20. arXiv q-fin.CP, q-fin.PR. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** In the Cox–Ross–Rubinstein binomial model, a stock moves from S to uS or dS over each step Δt with d = 1/u = e<sup>−σ√Δt</sup>; at every node, stock plus riskless bond uniquely replicates any one-step derivative payoff using risk-neutral probability q = (e<sup>rΔt</sup> − d)/(u − d).
 
@@ -2147,7 +2147,7 @@
 
 **Remember:** A self-financing exact hedge is a martingale under any risk-neutral measure, fixing its initial cost.
 
-*True by definition.* Rank \#6115. MSC 91G20 (Derivative securities (option pricing, hedging, etc.)). arXiv q-fin.PR. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#5280. MSC 91G20 (Derivative securities (option pricing, hedging, etc.)). arXiv q-fin.PR. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A probability is risk-neutral if it keeps the same null events and makes each price a fair game. That is, each dividend-free price, in units of a positive bank account, equals its conditional expected next price. A self-financing exact hedge funds all trades internally and matches the claim at maturity in every possible state.
 
@@ -2165,7 +2165,7 @@
 
 **Remember:** Diversifying idiosyncratic noise kills zero-beta returns, forcing expected returns linear in factor loadings.
 
-*True by definition.* Rank \#6935. MSC 91G10 (Portfolio theory), 91G15. arXiv q-fin.PM, q-fin.PR. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#4613. MSC 91G10 (Portfolio theory), 91G15. arXiv q-fin.PM, q-fin.PR. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** In Ross's arbitrage pricing theory (APT), asset returns obey a k-factor linear model R<sub>i</sub> = E\[R<sub>i</sub>\] + ∑<sub>j=1</sub><sup>k</sup> b<sub>ij</sub> F<sub>j</sub> + ε<sub>i</sub> with uncorrelated idiosyncratic noises ε<sub>i</sub>, and no asymptotic arbitrage means diversified zero-cost, zero-factor-loading portfolios earn zero expected return.
 
@@ -2183,7 +2183,7 @@
 
 **Remember:** Taking logs converts compounded wealth into a sum of returns, so the law of large numbers applies.
 
-*True by definition.* Rank \#9105. MSC 91G10 (Portfolio theory), 91A60. arXiv q-fin.PM. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#3658. MSC 91G10 (Portfolio theory), 91A60. arXiv q-fin.PM. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The log return of a round is the logarithm of wealth after the round divided by wealth before it. The total log gain is the logarithm of final wealth divided by starting wealth.
 
@@ -2201,7 +2201,7 @@
 
 **Remember:** Beta = Cov(R<sub>i</sub>, R<sub>M</sub>)/Var(R<sub>M</sub>) projects returns onto the market, fixing excess return at β<sub>i</sub>(E\[R<sub>M</sub>\] − r<sub>f</sub>).
 
-*True by definition.* Rank \#9793. MSC 91G10 (Portfolio theory), 91G15. arXiv q-fin.PM, q-fin.PR. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#4849. MSC 91G10 (Portfolio theory), 91G15. arXiv q-fin.PM, q-fin.PR. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In a market with risk-free rate r<sub>f</sub> and market portfolio return R<sub>M</sub>, an asset's beta is β<sub>i</sub> = Cov(R<sub>i</sub>, R<sub>M</sub>) / Var(R<sub>M</sub>), measuring its marginal contribution to market variance.
 
@@ -2220,7 +2220,7 @@
 
 **Remember:** Positive definite covariance makes variance a squared norm, so two linear constraints cut out one line.
 
-*Makes the theorem clean to state or prove.* Rank \#10554. MSC 91G10 (Portfolio theory). arXiv q-fin.PM. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#8227. MSC 91G10 (Portfolio theory). arXiv q-fin.PM. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A portfolio is a weight vector summing to one, with negative weights allowed for short sales. A minimum-variance portfolio at a target expected return minimizes variance among portfolios with that expected return.
 
@@ -2238,7 +2238,7 @@
 
 **Remember:** Averaging top-α loss quantiles splits point-mass ties that break naive conditional tail averages.
 
-*Rules out counterexamples.* Rank \#10600. MSC 91G70 (Statistical methods; risk measures). arXiv q-fin.RM. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#10727. MSC 91G70 (Statistical methods; risk measures). arXiv q-fin.RM. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The loss quantile at level p is the smallest threshold with probability at least p that the loss is at or below it. Expected shortfall at a tail fraction averages the loss quantiles over that top fraction of probability levels.
 
@@ -2256,7 +2256,7 @@
 
 **Remember:** Total debt-plus-equity claims equal the unlevered firm's cash flows, so homemade leverage forces equal firm values.
 
-*True by definition.* Rank \#11137. MSC 91G50 (Corporate finance (dividends, real options, etc.)), 91G15. arXiv q-fin.GN, econ.TH. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6241. MSC 91G50 (Corporate finance (dividends, real options, etc.)), 91G15. arXiv q-fin.GN, econ.TH. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A firm's enterprise value V = D + E is the sum of its debt and equity market values, whose combined payouts equal the firm's operating cash flow X. Homemade leverage lets any investor borrow or lend at the same riskless rate to replicate levered equity from unlevered shares.
 
@@ -2274,7 +2274,7 @@
 
 **Remember:** Defining hazard μ(x) = −(d/dx) ln S(x) turns multiplicative survival into exp(−∫ μ), so independent hazards sum.
 
-*True by definition.* Rank \#12456. MSC 91G05 (Actuarial mathematics), 62N05. arXiv q-fin.RM, stat.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#7590. MSC 91G05 (Actuarial mathematics), 62N05. arXiv q-fin.RM, stat.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a lifetime random variable with survival function S(x) = P(T &gt; x), the force of mortality (hazard rate) is μ(x) = −S′(x)/S(x) = −(d/dx) ln S(x), the instantaneous death rate conditional on surviving to age x.
 
@@ -2292,7 +2292,7 @@
 
 **Remember:** Capturing total search problems backed by an unmatched directed sink makes Nash equilibrium PPAD-complete.
 
-*Makes the theorem clean to state or prove.* Rank \#2202. MSC 91A68 (Algorithmic game theory and complexity), 68Q15. arXiv cs.GT, cs.CC. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#3904. MSC 91A68 (Algorithmic game theory and complexity), 68Q15. arXiv cs.GT, cs.CC. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** PPAD (Polynomial Parity Arguments on Directed graphs, Papadimitriou 1994) is the class of total NP search problems reducible to End-of-the-Line: given an implicitly defined directed graph of in-degree and out-degree at most 1 and a known source, find another source or sink.
 
@@ -2311,7 +2311,7 @@
 
 **Remember:** Allowing correlated recommendations turns equilibrium into linear obedience inequalities on a simplex.
 
-*Makes the theorem clean to state or prove.* Rank \#2705. MSC 91A11 (Equilibrium refinements), 91A68. arXiv cs.GT, econ.TH. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#4003. MSC 91A11 (Equilibrium refinements), 91A68. arXiv cs.GT, econ.TH. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A correlated equilibrium of a finite game is a distribution over action profiles, from which each player is told only their own action. Obeying must pay: given any recommended action of positive probability, it yields at least the conditional expected payoff of every alternative action.
 
@@ -2330,7 +2330,7 @@
 
 **Remember:** Averaging marginal contributions over random arrivals telescopes each order to v(N) − v(∅) = v(N).
 
-*True by definition.* Rank \#2737. MSC 91A12 (Cooperative games), 97M70. arXiv cs.GT, econ.TH. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#3190. MSC 91A12 (Cooperative games), 97M70. arXiv cs.GT, econ.TH. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** In a finite cooperative game, v(S) is the worth of coalition S, with v(∅) = 0. Order the players uniformly at random, and let each join the players before them. A player's Shapley value is the expected increase in coalition worth when that player joins.
 
@@ -2348,7 +2348,7 @@
 
 **Remember:** Defining consistent beliefs as limits of Bayes updates under full-support trembles makes sequential equilibria always exist.
 
-*Rules out counterexamples.* Rank \#2770. MSC 91A11 (Equilibrium refinements), 91A18. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#4774. MSC 91A11 (Equilibrium refinements), 91A18. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An assessment (σ, μ) pairs a behavior strategy profile σ with beliefs μ over nodes at each information set. It is a sequential equilibrium (Kreps–Wilson) if σ is sequentially rational given μ at every information set and (σ, μ) is the limit of fully mixed strategy profiles with their exact Bayes-updated beliefs.
 
@@ -2366,7 +2366,7 @@
 
 **Remember:** Encoding private information as types drawn by Nature reduces Bayesian games to Nash's theorem.
 
-*Makes the theorem clean to state or prove.* Rank \#3294. MSC 91A27 (Games with incomplete information, Bayesian games), 91A18. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#4085. MSC 91A27 (Games with incomplete information, Bayesian games), 91A18. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** In a finite Bayesian game, Nature first draws a type profile from a known common prior and tells each player only their own type. A mixed strategy assigns a distribution over actions to each type of a player. At a Bayesian Nash equilibrium, each positive-probability type maximizes its conditional expected payoff, given the others' mixed strategies.
 
@@ -2384,7 +2384,7 @@
 
 **Remember:** Balancedness is the exact LP dual constraint for core feasibility, giving Bondareva–Shapley.
 
-*True by definition.* Rank \#3328. MSC 91A12 (Cooperative games), 90C46. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#3948. MSC 91A12 (Cooperative games), 90C46. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A finite cooperative game gives a worth v(S) to each coalition S of players in N, with v(∅) = 0. Its core is the set of payments to the players that total v(N) and give each coalition S at least v(S). The game is balanced if ∑ₛ α(S)v(S) ≤ v(N) for all nonnegative coalition weights α that add up to one at every player.
 
@@ -2402,7 +2402,7 @@
 
 **Remember:** Rescaling action weights by exp(η · payoff) bounds log-potential growth, driving time-averaged play to minimax equilibria.
 
-*Makes the theorem clean to state or prove.* Rank \#3359. MSC 91A26 (Rationality and learning in game theory), 91A68. arXiv cs.GT, cs.LG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#6272. MSC 91A26 (Rationality and learning in game theory), 91A68. arXiv cs.GT, cs.LG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The multiplicative weights update rule (Hedge) maintains nonnegative weights over n actions, plays proportionally to them each round, and multiplies each action's weight by exp(η · u<sub>t</sub>(a)) after observing round-t payoffs u<sub>t</sub>. External regret is the gap between the best fixed action in hindsight and total realized payoff.
 
@@ -2421,7 +2421,7 @@
 
 **Remember:** Defining common knowledge via the finest common coarsening forces equal posteriors on the meet cell.
 
-*Makes the theorem clean to state or prove.* Rank \#4068. MSC 91A27 (Games with incomplete information, Bayesian games), 03B42. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove.* Rank \#5422. MSC 91A27 (Games with incomplete information, Bayesian games), 03B42. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** Each agent learns only which cell of their own partition of a finite state space contains the true state. An event is common knowledge at a state if it contains that state's cell in the meet, the finest partition coarser than every agent's partition.
 
@@ -2439,7 +2439,7 @@
 
 **Remember:** Relaxing bilinearity to upper/lower semicontinuous quasiconcavity–quasiconvexity preserves minimax on compact convex sets.
 
-*Makes the theorem clean to state or prove.* Rank \#4096. MSC 91A05 (2-person games), 90C47. arXiv math.OC, cs.GT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#6562. MSC 91A05 (2-person games), 90C47. arXiv math.OC, cs.GT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A real function f(x, y) on convex sets X × Y is quasiconcave in x if every upper level set {x : f(x, y) ≥ c} is convex, and quasiconvex in y if every lower level set {y : f(x, y) ≤ c} is convex. Sion's condition pairs this level-set convexity with compactness of one domain and semicontinuity.
 
@@ -2457,7 +2457,7 @@
 
 **Remember:** Identifying signals with posterior splits averaging to the prior gives the concave envelope at the prior.
 
-*Makes the theorem clean to state or prove.* Rank \#4128. MSC 91A28 (Signaling and communication in game theory), 91A27. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#8328. MSC 91A28 (Signaling and communication in game theory), 91A27. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In Bayesian persuasion (Kamenica–Gentzkow), a sender commits to a signal experiment mapping an unknown state to messages. A distribution τ over posterior beliefs is Bayes-plausible if its expectation equals the common prior μ<sub>0</sub>.
 
@@ -2475,7 +2475,7 @@
 
 **Remember:** Lexicographically minimizing sorted coalition excesses picks a unique imputation inside every nonempty core.
 
-*Makes the theorem clean to state or prove.* Rank \#4162. MSC 91A12 (Cooperative games). arXiv cs.GT, econ.TH. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#7321. MSC 91A12 (Cooperative games). arXiv cs.GT, econ.TH. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a cooperative TU game (N, v) and an imputation x, the excess of coalition S is e(S, x) = v(S) − x(S) (or its negation x(S) − v(S), measuring satisfaction). The nucleolus (Schmeidler 1969) is the imputation that lexicographically minimizes the nonincreasing vector of coalition dissatisfactions (equivalently, maximizes the smallest satisfaction).
 
@@ -2493,7 +2493,7 @@
 
 **Remember:** Modeling negligible players by an atomless measure space convexifies aggregate action integrals, giving pure equilibria.
 
-*Makes the theorem clean to state or prove.* Rank \#4836. MSC 91A07 (Games with infinitely many players), 91A10. arXiv econ.TH, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#9003. MSC 91A07 (Games with infinitely many players), 91A10. arXiv econ.TH, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A nonatomic game models a continuum of players as a finite atomless measure space (T, Σ, μ) where each player chooses from a finite action set and payoffs depend on one's own action and the aggregate distribution of players' actions.
 
@@ -2511,7 +2511,7 @@
 
 **Remember:** Admissible risk points lie on the lower boundary of the convex risk set, so supporting hyperplanes supply Bayes priors.
 
-*Makes the theorem clean to state or prove.* Rank \#4878. MSC 91A35 (Decision theory for games), 62C15. arXiv math.ST, econ.TH. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#8917. MSC 91A35 (Decision theory for games), 62C15. arXiv math.ST, econ.TH. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A decision rule δ is admissible if no other decision rule δ′ achieves at least as small risk R(θ, δ′) ≤ R(θ, δ) for every state θ with strict inequality for at least one θ. A class of rules is complete if every rule outside it is dominated by one inside it.
 
@@ -2530,7 +2530,7 @@
 
 **Remember:** Quotienting out payoff-irrelevant history selects time-consistent equilibria governed by state-indexed Bellman equations.
 
-*Makes the theorem clean to state or prove.* Rank \#4919. MSC 91A25 (Dynamic games), 91A15. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#7618. MSC 91A25 (Dynamic games), 91A15. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In a dynamic stochastic game with state space S, a strategy is Markovian if actions depend only on the current payoff-relevant state (the coarsest summary of history that affects current payoffs and transitions). A Markov perfect equilibrium (Maskin–Tirole) is a subgame-perfect equilibrium in Markovian strategies.
 
@@ -2548,7 +2548,7 @@
 
 **Remember:** Scoring infinite plays by the parity of the highest recurring priority lets induction build positional strategies.
 
-*Makes the theorem clean to state or prove.* Rank \#4953. MSC 91A43 (Games involving graphs), 03D05. arXiv cs.LO, cs.GT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#4161. MSC 91A43 (Games involving graphs), 03D05. arXiv cs.LO, cs.GT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A parity game is a two-player infinite turn-based game on a directed graph whose vertices carry finitely many integer priorities; Player 0 wins an infinite play if the largest priority occurring infinitely often is even, and Player 1 wins if it is odd.
 
@@ -2566,7 +2566,7 @@
 
 **Remember:** A single scalar function rising on every unilateral improvement rules out cycles and stops at equilibrium.
 
-*True by definition.* Rank \#5553. MSC 91A14 (Potential and congestion games), 91A10. arXiv cs.GT, econ.TH. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#6308. MSC 91A14 (Potential and congestion games), 91A10. arXiv cs.GT, econ.TH. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A finite game has a generalized ordinal potential if some real function on pure profiles strictly increases whenever a unilateral move increases the mover's payoff.
 
@@ -2586,7 +2586,7 @@
 
 **Remember:** Dropping one label on best-response polytopes pairs the artificial origin with equilibria, proving existence and oddness.
 
-*Makes the theorem clean to state or prove.* Rank \#5596. MSC 91A05 (2-person games), 91A68. arXiv cs.GT, math.CO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#7341. MSC 91A05 (2-person games), 91A68. arXiv cs.GT, math.CO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For a nondegenerate m × n bimatrix game, the best-response polytopes P<sub>1</sub> ⊂ ℝ<sup>m</sup> and P<sub>2</sub> ⊂ ℝ<sup>n</sup> label each vertex by its zero probabilities and binding best-response inequalities from {1, …, m + n}. A vertex pair (v, w) is completely labeled if its labels cover all of {1, …, m + n}, and almost completely labeled if exactly one label g is missing.
 
@@ -2604,7 +2604,7 @@
 
 **Remember:** Lifting a finite game to continuous independent payoff perturbations turns mixed weights into strict pure threshold choices.
 
-*Makes the theorem clean to state or prove.* Rank \#5634. MSC 91A27 (Games with incomplete information, Bayesian games), 91A10. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#8843. MSC 91A27 (Games with incomplete information, Bayesian games), 91A10. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Harsanyi perturbation of a finite normal-form game adds ε times a continuously distributed, independent private payoff shock to each player's pure payoffs, turning it into a Bayesian game where players choose pure actions as functions of their realized shock.
 
@@ -2622,7 +2622,7 @@
 
 **Remember:** Remembering past choices lets a global mixed plan factor into local conditional action probabilities.
 
-*Rules out counterexamples.* Rank \#6312. MSC 91A18 (Games in extensive form), 91A10. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#8722. MSC 91A18 (Games in extensive form), 91A10. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An information set is a set of decision nodes that its player cannot tell apart. A player has perfect recall if any two nodes in one information set have the same sequence of that player's earlier information sets and actions. A mixed strategy randomizes over complete plans, and a behavior strategy randomizes independently at each information set.
 
@@ -2641,7 +2641,7 @@
 
 **Remember:** Any feasible payoff above every player's minimax level is sustained by patient punishment threats.
 
-*Makes the theorem clean to state or prove.* Rank \#6345. MSC 91A20 (Multistage and repeated games), 91A10. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#7217. MSC 91A20 (Multistage and repeated games), 91A10. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** In a repeated stage game, a player's minimax payoff is the lowest payoff opponents can hold that player to when the player best-responds. A payoff vector is feasible if it is a convex combination of stage payoffs, and strictly individually rational if it beats every player's minimax payoff.
 
@@ -2660,7 +2660,7 @@
 
 **Remember:** Poly-time potential evaluation and local improving moves make congestion pure Nash equilibrium PLS-complete.
 
-*Makes the theorem clean to state or prove.* Rank \#6381. MSC 91A68 (Algorithmic game theory and complexity), 91A14. arXiv cs.GT, cs.CC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#8416. MSC 91A68 (Algorithmic game theory and complexity), 91A14. arXiv cs.GT, cs.CC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** PLS (Polynomial Local Search, Johnson–Papadimitriou–Yannakakis 1988) is the class of total search problems defined by a polynomial-time computable objective (potential) function and neighborhood function, asking for any local optimum with no improving neighbor.
 
@@ -2679,7 +2679,7 @@
 
 **Remember:** Cooperative no-communication games turn Bell inequalities into sharp classical-vs-quantum win-rate gaps.
 
-*Makes the theorem clean to state or prove.* Rank \#6414. MSC 91A81 (Quantum games), 81P40. arXiv quant-ph, cs.GT. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#7511. MSC 91A81 (Quantum games), 81P40. arXiv quant-ph, cs.GT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A nonlocal game is a cooperative game where a referee sends correlated questions to non-communicating players and accepts or rejects based on their answers. A game exhibits quantum pseudo-telepathy if players sharing an entangled quantum state win with probability 1 while any classical (local hidden variable) strategy has winning probability strictly below 1.
 
@@ -2698,7 +2698,7 @@
 
 **Remember:** Alternately shrinking open sets makes Player II win iff the target is meager and Player I win iff Baire fails.
 
-*Makes the theorem clean to state or prove.* Rank \#7149. MSC 91A44 (Games involving topology, set theory, or logic), 54E52. arXiv math.GN, math.LO. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#5187. MSC 91A44 (Games involving topology, set theory, or logic), 54E52. arXiv math.GN, math.LO. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** In the Banach–Mazur game on a topological space X with target set A ⊂ X, Players I and II alternately choose nested nonempty open sets U<sub>0</sub> ⊃ V<sub>0</sub> ⊃ U<sub>1</sub> ⊃ V<sub>1</sub> ⊃ …; Player I wins if A ∩ ⋂<sub>n</sub> U<sub>n</sub> ≠ ∅, and Player II wins otherwise.
 
@@ -2716,7 +2716,7 @@
 
 **Remember:** Average graph payoffs reduce to simple-cycle means, yielding positional strategies matching finite cycle values.
 
-*Makes the theorem clean to state or prove.* Rank \#7186. MSC 91A43 (Games involving graphs), 91A15. arXiv cs.GT, math.CO. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#10827. MSC 91A43 (Games involving graphs), 91A15. arXiv cs.GT, math.CO. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A mean payoff game is a two-player zero-sum turn-based game on a finite edge-weighted directed graph where the Maximizer aims to maximize liminf (1/n) ∑<sub>k=1</sub><sup>n</sup> w(e<sub>k</sub>) over infinite paths and the Minimizer aims to minimize limsup.
 
@@ -2734,7 +2734,7 @@
 
 **Remember:** Adding small idiosyncratic state noise spreads dominance from extreme regions to a unique threshold equilibrium.
 
-*Rules out counterexamples.* Rank \#7222. MSC 91A27 (Games with incomplete information, Bayesian games), 91A10. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#10227. MSC 91A27 (Games with incomplete information, Bayesian games), 91A10. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A global game embeds a coordination game into a continuum of payoff states θ ∈ ℝ with extreme dominance regions where one action is strictly dominant, and gives each player a noisy private signal x<sub>i</sub> = θ + σ ε<sub>i</sub>.
 
@@ -2753,7 +2753,7 @@
 
 **Remember:** Splitting each coalition's Möbius dividend equally among its members makes all four Shapley axioms immediate.
 
-*True by definition. Confidence: medium.* Rank \#7258. MSC 91A12 (Cooperative games). arXiv cs.GT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition. Confidence: medium.* Rank \#8393. MSC 91A12 (Cooperative games). arXiv cs.GT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** In a finite cooperative game with worth v(S) for each coalition S and v(∅) = 0, Harsanyi dividends are defined by induction on coalition size. The dividend of S is v(S) minus the sum of the dividends of the proper subsets of S. A player's Shapley value is the sum, over coalitions containing that player, of the dividend divided by the coalition's size.
 
@@ -2769,7 +2769,7 @@
 
 **Remember:** Putting zero off-path belief on types that could never gain from a message leaves only the least-cost separating equilibrium.
 
-*Rules out counterexamples.* Rank \#7291. MSC 91A28 (Signaling and communication in game theory), 91A11. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#10105. MSC 91A28 (Signaling and communication in game theory), 91A11. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** In a signaling game, an off-equilibrium message m is equilibrium-dominated for sender type θ if θ's equilibrium payoff strictly exceeds the best payoff θ could ever get from m under any receiver best response. The Cho–Kreps intuitive criterion requires receiver beliefs after m to place zero probability on equilibrium-dominated types.
 
@@ -2787,7 +2787,7 @@
 
 **Remember:** Replacing argmax with logit probabilities traces a smooth equilibrium manifold from uniform play to a Nash limit.
 
-*Makes the theorem clean to state or prove.* Rank \#7328. MSC 91A90 (Experimental studies), 91A10. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#9310. MSC 91A90 (Experimental studies), 91A10. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** In a logit quantal response equilibrium (QRE, McKelvey–Palfrey) with precision parameter λ ≥ 0, each player chooses action a with probability proportional to exp(λ · E\[u<sub>i</sub>(a, σ<sub>−i</sub>)\]), where expectations use the equilibrium choice probabilities of others.
 
@@ -2805,7 +2805,7 @@
 
 **Remember:** Increasing differences on compact lattices make best responses order-preserving, so Tarski finds pure equilibria.
 
-*Makes the theorem clean to state or prove.* Rank \#8122. MSC 91A10 (Noncooperative games), 91B02. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#10345. MSC 91A10 (Noncooperative games), 91B02. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A function f on a lattice is supermodular if f(x ∨ y) + f(x ∧ y) ≥ f(x) + f(y), capturing strategic complementarity (increasing differences). A supermodular game equips each player with a compact lattice of strategies and payoffs that are supermodular in own strategy with increasing differences in opponents' strategies.
 
@@ -2824,7 +2824,7 @@
 
 **Remember:** Putting the one-step minimax inside a discounted Bellman map creates a contraction with stationary equilibria.
 
-*True by definition.* Rank \#8151. MSC 91A15 (Stochastic games, stochastic differential games), 91A05. arXiv econ.TH, math.OC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#8248. MSC 91A15 (Stochastic games, stochastic differential games), 91A05. arXiv econ.TH, math.OC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A discounted two-player zero-sum stochastic game moves between finitely many states according to transition probabilities set by both players' actions, with stage payoffs discounted by 0 &lt; β &lt; 1. The Shapley operator maps a continuation value vector v to the vector of matrix-game values val(r(s) + β E\[v(s′)\]).
 
@@ -2842,7 +2842,7 @@
 
 **Remember:** Zero message cost with fixed bias b &gt; 0 enforces a minimum step between induced actions, capping partitions.
 
-*Makes the theorem clean to state or prove.* Rank \#8175. MSC 91A28 (Signaling and communication in game theory), 91A27. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#7960. MSC 91A28 (Signaling and communication in game theory), 91A27. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Cheap talk is a signaling game in which messages are costless, non-binding, and unverifiable, so payoffs depend only on the true state θ and the receiver's action a, with misaligned ideal actions (e.g., a<sub>S</sub>(θ) = θ + b vs. a<sub>R</sub>(θ) = θ).
 
@@ -2860,7 +2860,7 @@
 
 **Remember:** Integrating capacity across level sets is comonotonically additive and equals the min core mean for convex games.
 
-*Makes the theorem clean to state or prove.* Rank \#8200. MSC 91A86 (Game theory and fuzziness), 91A12. arXiv econ.TH, math.FA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#8320. MSC 91A86 (Game theory and fuzziness), 91A12. arXiv econ.TH, math.FA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A fuzzy measure (or capacity) v on finite N replaces additivity with monotonicity (S ⊂ T ⇒ v(S) ≤ v(T), v(∅) = 0). The Choquet integral of a payoff vector f ≥ 0 with respect to v integrates the decumulative tail capacities: ∫ f dv = ∫<sub>0</sub><sup>∞</sup> v({i : f<sub>i</sub> ≥ t}) dt.
 
@@ -2879,7 +2879,7 @@
 
 **Remember:** Requiring worse actions to be played at most ε times as often as better ones guarantees existence and induces sequentiality.
 
-*Rules out counterexamples.* Rank \#9316. MSC 91A11 (Equilibrium refinements), 91A10. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#10011. MSC 91A11 (Equilibrium refinements), 91A10. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A completely mixed strategy profile σ is ε-proper if whenever action a yields strictly lower expected payoff than action b for player i, then σ<sub>i</sub>(a) ≤ ε · σ<sub>i</sub>(b). A proper equilibrium (Myerson) is a limit of ε-proper profiles as ε → 0.
 
@@ -2897,7 +2897,7 @@
 
 **Remember:** Evaluating the best equilibrium via Rosenthal's potential bounds cost-sharing inefficiency by H<sub>n</sub> directly.
 
-*Makes the theorem clean to state or prove.* Rank \#9353. MSC 91A68 (Algorithmic game theory and complexity), 91A14. arXiv cs.GT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#10451. MSC 91A68 (Algorithmic game theory and complexity), 91A14. arXiv cs.GT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The price of stability (PoS) of a game is the ratio between the social cost of its best Nash equilibrium and the globally optimal social cost (contrasting with the worst-equilibrium price of anarchy).
 
@@ -2915,7 +2915,7 @@
 
 **Remember:** Restricting worth to graph components lets fairness and component efficiency force the Myerson–Shapley value.
 
-*Makes the theorem clean to state or prove.* Rank \#9388. MSC 91A12 (Cooperative games), 91A43. arXiv cs.GT, econ.TH. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#11970. MSC 91A12 (Cooperative games), 91A43. arXiv cs.GT, econ.TH. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Given a cooperative game (N, v) and an undirected communication graph g on N, the graph-restricted game v<sup>g</sup> assigns each coalition S the sum of v(C) over the connected components C of S in g. The Myerson value is the Shapley value of v<sup>g</sup>.
 
@@ -2933,7 +2933,7 @@
 
 **Remember:** Pairing one fitness-weighted birth with one uniform death turns finite-population game selection into a 1D Markov chain.
 
-*Makes the theorem clean to state or prove.* Rank \#9423. MSC 91A22 (Evolutionary games), 92D25. arXiv q-bio.PE, math.PR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#9651. MSC 91A22 (Evolutionary games), 92D25. arXiv q-bio.PE, math.PR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Moran process models a finite population of fixed size N with two competing types A and B: at each step, one individual is chosen to reproduce with probability proportional to its game fitness, and one individual is chosen uniformly at random to die and be replaced.
 
@@ -2952,7 +2952,7 @@
 
 **Remember:** Demanding strict advantage against tiny mutant shares forces a Nash equilibrium with strict tie-breaking.
 
-*Rules out counterexamples.* Rank \#9983. MSC 91A22 (Evolutionary games). arXiv econ.TH. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#11674. MSC 91A22 (Evolutionary games). arXiv econ.TH. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A resident strategy is evolutionarily stable if every different mutant strategy, at every small enough positive population share, earns strictly less than the residents. Residents and mutants both meet opponents drawn from the mixed population, so a tie against residents is broken by play against mutants.
 
@@ -2970,7 +2970,7 @@
 
 **Remember:** Bounding unilateral switch costs by λC(b) + μC(a) immediately gives C(a)/C(b) ≤ λ/(1 − μ).
 
-*True by definition.* Rank \#10006. MSC 91A68 (Algorithmic game theory and complexity), 91A10. arXiv cs.GT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#10330. MSC 91A68 (Algorithmic game theory and complexity), 91A10. arXiv cs.GT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Let C(a) be the total cost of all players at outcome a. For outcomes a and b, let each player i in turn switch alone from aᵢ to bᵢ, and add up the switching players' resulting costs. A game is (λ, μ)-smooth, with λ ≥ 0 and μ &lt; 1, if this sum is at most λC(b) + μC(a) for all a and b.
 
@@ -2988,7 +2988,7 @@
 
 **Remember:** Additive battlefield scores depend only on univariate marginals, so uniform simplex marginals solve Blotto.
 
-*Makes the theorem clean to state or prove.* Rank \#10775. MSC 91A40 (Other game-theoretic models), 91A05. arXiv cs.GT, math.PR. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#9343. MSC 91A40 (Other game-theoretic models), 91A05. arXiv cs.GT, math.PR. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** In the continuous Colonel Blotto game, two players simultaneously divide fixed budgets X and Y across n ≥ 3 battlefields; each battlefield is won by the higher allocation, and total payoff is the number of battlefields won.
 
@@ -3007,7 +3007,7 @@
 
 **Remember:** Replacing classical moves with local SU(2) gates on an entangled state unlocks a Pareto-optimal quantum Nash equilibrium.
 
-*Makes the theorem clean to state or prove.* Rank \#10803. MSC 91A81 (Quantum games), 81P68. arXiv quant-ph, cs.GT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#8659. MSC 91A81 (Quantum games), 81P68. arXiv quant-ph, cs.GT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** In the Eisert–Wilkens–Lewenstein (EWL) quantum game protocol, two players receive qubits prepared in an entangled initial state J\|00⟩, apply local unitary strategy operators U<sub>1</sub> ⊗ U<sub>2</sub>, and receive classical payoffs after disentangling via J† and measuring.
 
@@ -3025,7 +3025,7 @@
 
 **Remember:** Swap regret caps every action-remapping gain across rounds, matching correlated equilibrium inequalities.
 
-*True by definition.* Rank \#11290. MSC 91A26 (Rationality and learning in game theory), 91A10, 68Q32. arXiv cs.GT, cs.LG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#10548. MSC 91A26 (Rationality and learning in game theory), 91A10, 68Q32. arXiv cs.GT, cs.LG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A swap rule replaces each of a player's actions by some action. Swap regret is the largest total gain a player could have had by applying one swap rule in every past round, with opponents' actions unchanged. An ε-correlated equilibrium is a joint distribution in which no swap rule gains any player more than ε in expectation.
 
@@ -3043,7 +3043,7 @@
 
 **Remember:** Quantifying no-deviation over all coalitions instead of single players makes Pareto efficiency the grand-coalition case.
 
-*True by definition.* Rank \#11304. MSC 91A06 (n-person games, n&gt;2), 91A10. arXiv cs.GT, econ.TH. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*True by definition.* Rank \#10349. MSC 91A06 (n-person games, n&gt;2), 91A10. arXiv cs.GT, econ.TH. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A strategy profile in an n-player game is a strong Nash equilibrium (Aumann 1959) if no nonempty coalition of players can jointly deviate to make every member of the coalition strictly better off while outsiders hold their strategies fixed.
 
@@ -3061,7 +3061,7 @@
 
 **Remember:** Ignoring outsider partitions lets top-coalition preferences yield core-stable coalition structures directly.
 
-*Makes the theorem clean to state or prove.* Rank \#11330. MSC 91A12 (Cooperative games), 91B68. arXiv cs.GT, econ.TH. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#12301. MSC 91A12 (Cooperative games), 91B68. arXiv cs.GT, econ.TH. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A hedonic game specifies a finite set of players and, for each player, a preference ranking solely over the coalitions containing that player, independent of how the remaining players are partitioned. An outcome is a partition of players into disjoint coalitions.
 
@@ -3080,7 +3080,7 @@
 
 **Remember:** If II always wins in finite time, I wins by staying safe whenever II cannot force a win.
 
-*Makes the theorem clean to state or prove.* Rank \#11751. MSC 91A44 (Games involving topology, set theory, or logic), 03E60. arXiv math.LO, cs.GT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#3640. MSC 91A44 (Games involving topology, set theory, or logic), 03E60. arXiv math.LO, cs.GT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In a Gale–Stewart game, two players alternate moves forever to form an infinite sequence, and player I wins if the sequence lies in a payoff set A. The set A is closed in the product topology if every play outside A is already doomed after some finite prefix.
 
@@ -3098,7 +3098,7 @@
 
 **Remember:** Forcing tiny positive mistakes makes weakly dominated actions strictly inferior and vanish in the limit.
 
-*Rules out counterexamples.* Rank \#12967. MSC 91A11 (Equilibrium refinements), 91A10. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#10242. MSC 91A11 (Equilibrium refinements), 91A10. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A perturbed game requires every pure action to get at least a positive minimum probability, where each player's minima sum to less than one. A perfect equilibrium, also called trembling-hand perfect, is a limit of equilibria of perturbed games as all minima tend to zero. A strategy is weakly dominated if another strategy never does worse and sometimes does better.
 
@@ -3117,7 +3117,7 @@
 
 **Remember:** Defining rationalizability via closed best-response sets makes Nash supports trivially rationalizable.
 
-*True by definition.* Rank \#13173. MSC 91A10 (Noncooperative games), 91A26. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#10636. MSC 91A10 (Noncooperative games), 91A26. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A best-response set picks a nonempty set of pure strategies for each player of a finite game, with the following property. Every included strategy is a best reply, among all pure strategies, to some independent mixtures of the opponents over their own sets. A strategy is rationalizable if it belongs to some best-response set.
 
@@ -3135,7 +3135,7 @@
 
 **Remember:** Normalizing prices to the simplex makes excess demand a tangent field with a market-clearing fixed point.
 
-*Makes the theorem clean to state or prove.* Rank \#1061. MSC 91B50 (General equilibrium theory), 47H10. arXiv econ.TH. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#2419. MSC 91B50 (General equilibrium theory), 47H10. arXiv econ.TH. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** In an Arrow–Debreu exchange economy, aggregate excess demand z(p) = ∑<sub>i</sub> (x<sub>i</sub>(p) − ω<sub>i</sub>) is continuous on positive prices, homogeneous of degree zero, and satisfies Walras's law p·z(p) = 0; prices can be normalized to the unit simplex Δ.
 
@@ -3153,7 +3153,7 @@
 
 **Remember:** Wanting slightly better nearby bundles forces better allocations to cost more, blocking Pareto gains.
 
-*Makes the theorem clean to state or prove.* Rank \#1519. MSC 91B08 (Individual preferences), 91B15, 91B50. arXiv econ.TH. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#2893. MSC 91B08 (Individual preferences), 91B15, 91B50. arXiv econ.TH. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A preference is locally nonsatiated if every bundle of goods has a strictly preferred bundle arbitrarily close to it. That is, for every bundle x and every ε &gt; 0, some bundle within distance ε of x is strictly preferred.
 
@@ -3171,7 +3171,7 @@
 
 **Remember:** Weak cost inequalities match separating hyperplanes directly, proving the second welfare theorem.
 
-*Makes the theorem clean to state or prove.* Rank \#2232. MSC 91B52 (Special types of economic equilibria), 91B15, 91B50. arXiv econ.TH. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#4132. MSC 91B52 (Special types of economic equilibria), 91B15, 91B50. arXiv econ.TH. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A price quasi-equilibrium with transfers is a feasible allocation with a nonzero price vector and a wealth level for each consumer. Every firm maximizes profit, and each consumer's bundle costs exactly her wealth. Every bundle that she strictly prefers costs at least her wealth, a weak inequality.
 
@@ -3189,7 +3189,7 @@
 
 **Remember:** Splitting set continuity into upper and lower hemicontinuity yields Berge's maximum theorem in two matching bounds.
 
-*Makes the theorem clean to state or prove.* Rank \#2269. MSC 91B02 (Fundamental topics (basic mathematics, methodology; applicable to economics in general)), 54C60, 26E25. arXiv econ.TH, math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#3287. MSC 91B02 (Fundamental topics (basic mathematics, methodology; applicable to economics in general)), 54C60, 26E25. arXiv econ.TH, math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A constraint correspondence Γ(t) is compact-valued and continuous if it is both upper hemicontinuous (sequences of feasible points keep limit points feasible) and lower hemicontinuous (every feasible point at t is approximated by feasible points for nearby parameters).
 
@@ -3207,7 +3207,7 @@
 
 **Remember:** Ignoring states where acts agree makes preferences separable, yielding unique subjective probabilities.
 
-*Makes the theorem clean to state or prove.* Rank \#2804. MSC 91B06 (Decision theory), 91B16, 91A30. arXiv econ.TH, math.ST. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#6933. MSC 91B06 (Decision theory), 91B16, 91A30. arXiv econ.TH, math.ST. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** In Savage's framework of acts mapping states to consequences, the sure-thing principle requires that if two acts yield identical consequences outside an event E, then ranking them depends only on their consequences on E and not on the shared outcomes outside E.
 
@@ -3225,7 +3225,7 @@
 
 **Remember:** Defining a stochastic discount factor via p = E\[mx\] unifies arbitrage-free pricing in one inner product.
 
-*True by definition.* Rank \#2839. MSC 91B51 (Dynamic stochastic general equilibrium theory), 91G30. arXiv econ.TH, q-fin.PR. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#4930. MSC 91B51 (Dynamic stochastic general equilibrium theory), 91G30. arXiv econ.TH, q-fin.PR. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A stochastic discount factor (or pricing kernel) is a random variable m such that every traded asset with end-of-period payoff x has current price p = E\[m x\]. In dynamic macroeconomic models, m = β u'(c<sub>t+1</sub>)/u'(c<sub>t</sub>) is the intertemporal marginal rate of substitution.
 
@@ -3243,7 +3243,7 @@
 
 **Remember:** Folding equilibrium strategies into a direct report map preserves incentives while making truth optimal.
 
-*Makes the theorem clean to state or prove.* Rank \#3402. MSC 91B03 (Mechanism design theory), 91B14. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#3746. MSC 91B03 (Mechanism design theory), 91B14. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A direct mechanism asks each player only to report a preference, then picks the outcome from the reports. It is incentive-compatible if truthful reporting is an equilibrium. A mechanism implements a social choice function, a rule from preference profiles to outcomes, if an equilibrium always yields the rule's outcome.
 
@@ -3262,7 +3262,7 @@
 
 **Remember:** Paying each agent the others' reported value aligns private payoff with total social welfare.
 
-*True by definition.* Rank \#3447. MSC 91B03 (Mechanism design theory), 91B16, 91B26. arXiv cs.GT, econ.TH. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#4989. MSC 91B03 (Mechanism design theory), 91B16, 91B26. arXiv cs.GT, econ.TH. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Under quasilinear utility, an agent's payoff is her value for the outcome plus the money she receives, vᵢ(x) + t. A VCG mechanism picks an outcome with the largest total reported value. It pays each agent the others' total reported value there, minus an amount that depends only on the others' reports.
 
@@ -3282,7 +3282,7 @@
 
 **Remember:** Lattice supermodularity replaces calculus with order inequalities so argmax rises with parameters.
 
-*Makes the theorem clean to state or prove.* Rank \#3491. MSC 91B02 (Fundamental topics (basic mathematics, methodology; applicable to economics in general)), 90C27. arXiv econ.TH, math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#7096. MSC 91B02 (Fundamental topics (basic mathematics, methodology; applicable to economics in general)), 90C27. arXiv econ.TH, math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A function f(x, t) on a lattice is supermodular in x if f(x ∨ y, t) + f(x ∧ y, t) ≥ f(x, t) + f(y, t), and has increasing differences in (x, t) if raising t increases f(x', t) − f(x, t) whenever x' ≥ x.
 
@@ -3300,7 +3300,7 @@
 
 **Remember:** Requiring upper and lower contour sets to be closed rules out lexicographic jumps so a continuous utility exists.
 
-*Rules out counterexamples.* Rank \#3528. MSC 91B08 (Individual preferences), 91B16. arXiv econ.TH, math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#6957. MSC 91B08 (Individual preferences), 91B16. arXiv econ.TH, math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A complete, transitive preference relation ⪰ on a topological consumption space X is continuous if for every bundle x, both the upper contour set {y : y ⪰ x} and lower contour set {y : x ⪰ y} are closed in X.
 
@@ -3318,7 +3318,7 @@
 
 **Remember:** Rewriting expected revenue as expected virtual value v − (1−F)/f lets the seller pick the top score.
 
-*Makes the theorem clean to state or prove.* Rank \#4194. MSC 91B26 (Auctions, bargaining, bidding and selling, and other market models), 91B03. arXiv cs.GT, econ.TH. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#8662. MSC 91B26 (Auctions, bargaining, bidding and selling, and other market models), 91B03. arXiv cs.GT, econ.TH. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a bidder whose value has distribution function F and positive density f on \[0,b\], the virtual value at v is v − (1 − F(v))/f(v). The virtual surplus of an auction outcome is the winner's virtual value, or zero with no sale.
 
@@ -3336,7 +3336,7 @@
 
 **Remember:** Expressing expected surplus through virtual values shows efficient voluntary bilateral trade always runs a deficit.
 
-*Rules out counterexamples.* Rank \#4992. MSC 91B03 (Mechanism design theory), 91B26. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#8450. MSC 91B03 (Mechanism design theory), 91B26. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A bilateral trading mechanism between a seller with private cost c and a buyer with private value v is ex-post efficient if trade occurs whenever v ≥ c, interim individually rational if every type expects nonnegative utility, and budget balanced if the buyer's payment covers the seller's receipt.
 
@@ -3354,7 +3354,7 @@
 
 **Remember:** Time-shift symmetry of alternating offers squeezes supremum and infimum payoffs to one unique split.
 
-*Makes the theorem clean to state or prove.* Rank \#5024. MSC 91B26 (Auctions, bargaining, bidding and selling, and other market models), 91A11. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#9097. MSC 91B26 (Auctions, bargaining, bidding and selling, and other market models), 91A11. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In Rubinstein's bargaining game, two players with discount factors δ<sub>1</sub>, δ<sub>2</sub> ∈ (0, 1) take turns proposing how to split a unit pie across an infinite horizon; every second period starts a subgame identical to the original.
 
@@ -3372,7 +3372,7 @@
 
 **Remember:** Respecting unanimous lottery indifference forces social utility into the span of individual utilities.
 
-*True by definition.* Rank \#5670. MSC 91B10 (Group preferences), 91B15. arXiv econ.TH. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#9302. MSC 91B10 (Group preferences), 91B15. arXiv econ.TH. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** In Harsanyi's aggregation problem, each individual i and society have von Neumann–Morgenstern expected-utility preferences over lotteries, represented by utilities u<sub>i</sub> and W. Pareto indifference demands that society be indifferent between any two lotteries whenever every individual is indifferent.
 
@@ -3390,7 +3390,7 @@
 
 **Remember:** Replacing signals with Bayes-plausible posterior laws turns persuasion into concave-hull evaluation.
 
-*True by definition.* Rank \#6449. MSC 91B44 (Economics of information), 91B06. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#10747. MSC 91B44 (Economics of information), 91B06. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In Bayesian persuasion, a sender commits to an information experiment generating posterior beliefs μ about an unknown state, and earns indirect utility v(μ) from the receiver's optimal action at belief μ. A distribution τ over posteriors is Bayes-plausible if its mean equals the prior μ<sub>0</sub>.
 
@@ -3408,7 +3408,7 @@
 
 **Remember:** e(p, a) = inf p·x touches linear cost q·x\* from below at p, so Shephard's lemma gives ∇e = x\*.
 
-*True by definition.* Rank \#7366. MSC 91B42 (Consumer behavior, demand theory). arXiv econ.TH. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#7918. MSC 91B42 (Consumer behavior, demand theory). arXiv econ.TH. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The expenditure e(p, a) at prices p is the least cost of reaching utility at least a, the infimum of p·x over bundles x with u(x) ≥ a.
 
@@ -3426,7 +3426,7 @@
 
 **Remember:** Envelope differentiation makes bidder surplus slope equal win probability, yielding revenue equivalence.
 
-*Makes the theorem clean to state or prove.* Rank \#7403. MSC 91B26 (Auctions, bargaining, bidding and selling, and other market models). arXiv econ.TH. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#9291. MSC 91B26 (Auctions, bargaining, bidding and selling, and other market models). arXiv econ.TH. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A bidder's win probability is her chance of winning as a function of her own private value, averaged over the other bidders' values and any randomness in the auction.
 
@@ -3444,7 +3444,7 @@
 
 **Remember:** Acyclic revealed preferences (GARP) yield linear Afriat inequalities building an explicit concave utility.
 
-*Makes the theorem clean to state or prove.* Rank \#8237. MSC 91B42 (Consumer behavior, demand theory), 91B08. arXiv econ.TH. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#7697. MSC 91B42 (Consumer behavior, demand theory), 91B08. arXiv econ.TH. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Given observed price–bundle pairs (p<sub>i</sub>, x<sub>i</sub>), bundle x<sub>i</sub> is directly revealed preferred to x<sub>j</sub> if p<sub>i</sub>·x<sub>i</sub> ≥ p<sub>i</sub>·x<sub>j</sub> (strictly if &gt;). The dataset satisfies the Generalized Axiom of Revealed Preference (GARP) if no chain of revealed preferences ends in a strict reversal.
 
@@ -3463,7 +3463,7 @@
 
 **Remember:** Comparing against doctor-optimal matching proves unfilled hospitals get the exact same resident set.
 
-*Makes the theorem clean to state or prove.* Rank \#8274. MSC 91B68 (Matching models), 05C70. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#10921. MSC 91B68 (Matching models), 05C70. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In a many-to-one matching market (doctors and hospitals with capacity quotas) with strict preferences, a matching is stable if it is individually rational and admits no doctor–hospital pair that strictly prefer each other over their current assignments.
 
@@ -3481,7 +3481,7 @@
 
 **Remember:** A degree-1 matching function M(u, v) makes job-finding and filling rates depend only on market tightness θ = v/u.
 
-*Makes the theorem clean to state or prove.* Rank \#8316. MSC 91B39 (Labor markets), 91B68. arXiv econ.TH, econ.GN. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#8475. MSC 91B39 (Labor markets), 91B68. arXiv econ.TH, econ.GN. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In Diamond–Mortensen–Pissarides search-and-matching theory, a constant-returns matching function M(u, v) gives the flow of new hires from unemployment u and vacancies v, with labor-market tightness defined as the ratio θ = v/u.
 
@@ -3499,7 +3499,7 @@
 
 **Remember:** Monotone score f<sub>e</sub>(x)/f(x) makes optimal marginal utility 1/u'(w(x)) rise monotonically with output.
 
-*Rules out counterexamples.* Rank \#8353. MSC 91B41 (Contract theory (moral hazard, adverse selection)), 91B43. arXiv econ.TH, math.ST. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#11369. MSC 91B41 (Contract theory (moral hazard, adverse selection)), 91B43. arXiv econ.TH, math.ST. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A family of output densities f(x \| e) parameterized by hidden effort e satisfies the monotone likelihood ratio property (MLRP) if the ratio f(x \| e<sub>H</sub>)/f(x \| e<sub>L</sub>) (or score ∂<sub>e</sub> ln f(x \| e)) is nondecreasing in output x whenever e<sub>H</sub> &gt; e<sub>L</sub>.
 
@@ -3517,7 +3517,7 @@
 
 **Remember:** When higher types value quality more, local first-order checks plus monotonicity ensure global truthfulness.
 
-*Makes the theorem clean to state or prove.* Rank \#9454. MSC 91B41 (Contract theory (moral hazard, adverse selection)), 91B03. arXiv econ.TH. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#12027. MSC 91B41 (Contract theory (moral hazard, adverse selection)), 91B03. arXiv econ.TH. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Payoff u(q, t) − p satisfies the Spence–Mirrlees single-crossing condition if the marginal rate of substitution ∂u/∂q strictly increases with private type t, so indifference curves of distinct types cross at most once.
 
@@ -3536,7 +3536,7 @@
 
 **Remember:** Dividing curvature by slope, −u″(c)/u′(c), cancels positive affine rescalings of expected utility.
 
-*True by definition.* Rank \#10039. MSC 91B16 (Utility theory), 91B06. arXiv econ.TH, q-fin.RM. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#3721. MSC 91B16 (Utility theory), 91B06. arXiv econ.TH, q-fin.RM. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a twice differentiable utility of wealth u with u′ &gt; 0, the Arrow–Pratt coefficient of absolute risk aversion at c is the curvature divided by the slope, −u″(c)/u′(c).
 
@@ -3554,7 +3554,7 @@
 
 **Remember:** Equating marginal deadweight loss per tax dollar forces optimal commodity markups to scale as 1/\|ε<sub>i</sub>\|.
 
-*True by definition.* Rank \#10070. MSC 91B64 (Macroeconomic theory (monetary models, models of taxation)), 91B15. arXiv econ.TH. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#9177. MSC 91B64 (Macroeconomic theory (monetary models, models of taxation)), 91B15. arXiv econ.TH. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Ramsey optimal-tax (or Ramsey–Boiteux pricing) problem chooses commodity taxes t<sub>i</sub> (or regulated markups p<sub>i</sub> − c<sub>i</sub>) to maximize consumer and producer surplus subject to raising a required revenue target R.
 
@@ -3572,7 +3572,7 @@
 
 **Remember:** If signal B adds state-free noise to signal A, A's user can simulate B and never do worse.
 
-*True by definition.* Rank \#10841. MSC 91B44 (Economics of information). arXiv econ.TH. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#11762. MSC 91B44 (Economics of information). arXiv econ.TH. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** An experiment is a signal whose distribution depends on a hidden state. One finite experiment is a garbling of another if its signal can be produced from the other's signal by a randomized map. The map must be the same in every state.
 
@@ -3588,7 +3588,7 @@
 
 **Remember:** Evaluating paths in von Neumann shadow prices penalizes every period spent off the fastest growth ray.
 
-*Makes the theorem clean to state or prove.* Rank \#10879. MSC 91B66 (Multisectoral models in economics), 91B62. arXiv econ.TH, math.OC. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#11055. MSC 91B66 (Multisectoral models in economics), 91B62. arXiv econ.TH, math.OC. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In a multisectoral capital-accumulation model, the von Neumann ray is the unique balanced-growth direction k\* achieving the maximum sustainable expansion rate α\*, supported by dual shadow prices p\* with p\*·k<sub>t+1</sub> ≤ α\* p\*·k<sub>t</sub> for every feasible step.
 
@@ -3606,7 +3606,7 @@
 
 **Remember:** Uninsurable income risk with borrowing limits drives precautionary saving that forces equilibrium r &lt; ρ.
 
-*Makes the theorem clean to state or prove.* Rank \#10914. MSC 91B69 (Heterogeneous agent models), 91B51. arXiv econ.TH, econ.GN. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#12525. MSC 91B69 (Heterogeneous agent models), 91B51. arXiv econ.TH, econ.GN. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** In a heterogeneous-agent Bewley–Huggett–Aiyagari economy, a continuum of households face uninsurable idiosyncratic income shocks and a borrowing constraint a ≥ b, choosing consumption and buffer-stock savings so that a stationary invariant wealth distribution clears the asset market.
 
@@ -3624,7 +3624,7 @@
 
 **Remember:** Writing profit as sup p·y over production Y makes it a supremum of linear maps, hence convex.
 
-*True by definition.* Rank \#11359. MSC 91B38 (Production theory, theory of the firm), 52A41. arXiv econ.TH, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#4030. MSC 91B38 (Production theory, theory of the firm), 52A41. arXiv econ.TH, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The profit function of a production set Y sends prices p to the supremum of p·y over all feasible net output vectors y in Y. This is the support function of Y, and no maximizer need exist.
 
@@ -3640,7 +3640,7 @@
 
 **Remember:** When raising some prices preserves demand for unchanged items, ascending prices reach equilibrium.
 
-*Makes the theorem clean to state or prove.* Rank \#12110. MSC 91B50 (General equilibrium theory). arXiv econ.TH. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#13436. MSC 91B50 (General equilibrium theory). arXiv econ.TH. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A buyer's best bundle maximizes value minus total price. A valuation has gross substitutes if, after any price increases, every formerly best bundle has some new best bundle that keeps all its items whose prices did not change.
 
@@ -3658,7 +3658,7 @@
 
 **Remember:** Forgiving one item of envy lets envy-cycle elimination allocate every good without creating blocks.
 
-*Rules out counterexamples.* Rank \#12344. MSC 91B32 (Resource and cost allocation (including fair division, apportionment, etc.)), 91A68. arXiv cs.GT, econ.TH. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#12035. MSC 91B32 (Resource and cost allocation (including fair division, apportionment, etc.)), 91A68. arXiv cs.GT, econ.TH. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An allocation of indivisible goods is envy-free up to one item if any envy of one agent for another ends when some one good is removed from the other's bundle. Here an agent envies another if she strictly prefers the other's bundle to her own.
 
@@ -3677,7 +3677,7 @@
 
 **Remember:** Supporting planes of a strictly convex potential define strictly proper rules where truth uniquely wins.
 
-*True by definition.* Rank \#12361. MSC 91B44 (Economics of information), 91B06, 97D60. arXiv econ.TH, stat.TH. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#10401. MSC 91B44 (Economics of information), 91B06, 97D60. arXiv econ.TH, stat.TH. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A scoring rule S(p, y) rewards a probabilistic forecast p after outcome y occurs. It is strictly proper if the expected score E<sub>q</sub>\[S(p, Y)\] under true distribution q is uniquely maximized at p = q.
 
@@ -3696,7 +3696,7 @@
 
 **Remember:** Defining v(p, w) over p·x ≤ w makes price-income scaling invariant and mixtures sublevel-contained.
 
-*True by definition.* Rank \#12550. MSC 91B42 (Consumer behavior, demand theory), 91B16. arXiv econ.TH. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#10118. MSC 91B42 (Consumer behavior, demand theory), 91B16. arXiv econ.TH. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The indirect utility v(p, w) at prices p and income w is the supremum of utility over the budget set, the bundles x with p·x ≤ w.
 
@@ -3712,7 +3712,7 @@
 
 **Remember:** Fractional shares make feasible utilities a polytope, equating Pareto optima to weighted sums.
 
-*Rules out counterexamples.* Rank \#12567. MSC 91B32 (Resource and cost allocation (including fair division, apportionment, etc.)). arXiv econ.TH. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#12061. MSC 91B32 (Resource and cost allocation (including fair division, apportionment, etc.)). arXiv econ.TH. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** With additive item values, an allocation is fractionally Pareto efficient if no allocation, even one that splits items, helps someone without hurting anyone. An agent values a fraction of an item at that fraction of the item's value.
 
@@ -3730,7 +3730,7 @@
 
 **Remember:** Under common prices and equal budgets, everyone could afford any rival's bundle, so nobody envies.
 
-*Rules out counterexamples.* Rank \#12704. MSC 91B32 (Resource and cost allocation (including fair division, apportionment, etc.)), 91B50, 91B15. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#6984. MSC 91B32 (Resource and cost allocation (including fair division, apportionment, etc.)), 91B50, 91B15. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An allocation is envy-free if no buyer strictly prefers another buyer's bundle. In a competitive equilibrium with equal incomes, all buyers face the same prices and have the same budget. Each buyer gets a best bundle among those that she can afford.
 
@@ -3748,7 +3748,7 @@
 
 **Remember:** With strict rankings, each top-choice cycle must trade internally, fixing a unique strict-core outcome.
 
-*Rules out counterexamples.* Rank \#12719. MSC 91B32 (Resource and cost allocation (including fair division, apportionment, etc.)). arXiv econ.TH. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#12678. MSC 91B32 (Resource and cost allocation (including fair division, apportionment, etc.)). arXiv econ.TH. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Each person owns one house and ranks the houses. A group blocks an assignment if it can reassign its members' original houses so that one member is better off and none is worse off. The strict core is the set of assignments that no group blocks.
 
@@ -3767,7 +3767,7 @@
 
 **Remember:** Defining conditional certainty equivalent via u⁻¹(E\[u(X)\|F\]) turns iterated evaluation into the tower property.
 
-*True by definition.* Rank \#12828. MSC 91B06 (Decision theory). arXiv econ.TH. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#12217. MSC 91B06 (Decision theory). arXiv econ.TH. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Fix a continuous, strictly increasing utility u. Given some information, the conditional certainty equivalent of a bounded risky payoff X is the unique amount, known from that information, whose utility equals E\[u(X) \| that information\].
 
@@ -3785,7 +3785,7 @@
 
 **Remember:** Forbidding two 4-element suborders (2+2 and 3+1) characterizes nontransitive-indifference threshold orders.
 
-*Rules out counterexamples.* Rank \#11394. MSC 91C05 (Measurement theory in the social and behavioral sciences), 06A06. arXiv math.CO, econ.TH. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#12066. MSC 91C05 (Measurement theory in the social and behavioral sciences), 06A06. arXiv math.CO, econ.TH. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A semiorder is a strict partial order ≻ on X that models a constant just-noticeable threshold: it forbids both the 2+2 suborder (two incomparable pairs of chains) and the 3+1 suborder (a three-element chain incomparable to a fourth item).
 
@@ -3803,7 +3803,7 @@
 
 **Remember:** Trade-off independence and double cancellation on two factors force an additive numerical scale φ₁(a) + φ₂(b).
 
-*Makes the theorem clean to state or prove.* Rank \#13359. MSC 91C05 (Measurement theory in the social and behavioral sciences), 91E45. arXiv stat.OT, econ.TH. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#12775. MSC 91C05 (Measurement theory in the social and behavioral sciences), 91E45. arXiv stat.OT, econ.TH. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In additive conjoint measurement, a weak order ≼ compares pairs (a, x) from two qualitative factors A × X. Independence requires each factor's ordering to hold regardless of the fixed level of the other, and double cancellation requires (a, y) ≼ (b, z) and (b, x) ≼ (c, y) to imply (a, x) ≼ (c, z).
 
@@ -3822,7 +3822,7 @@
 
 **Remember:** Setting logit P(X<sub>ni</sub>=1) = θ<sub>n</sub> − b<sub>i</sub> makes raw test scores sufficient statistics separating ability and item.
 
-*True by definition.* Rank \#7442. MSC 91E45 (Measurement and performance in psychology), 62P15, 97D60. arXiv stat.ME, stat.OT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#6660. MSC 91E45 (Measurement and performance in psychology), 62P15, 97D60. arXiv stat.ME, stat.OT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In the dichotomous Rasch model, the probability that examinee n of ability θ<sub>n</sub> answers item i of difficulty b<sub>i</sub> correctly is P(X<sub>ni</sub> = 1) = e<sup>θ<sub>n</sub> − b<sub>i</sub></sup> / (1 + e<sup>θ<sub>n</sub> − b<sub>i</sub></sup>), so log-odds are purely additive in θ<sub>n</sub> − b<sub>i</sub>.
 
@@ -3840,7 +3840,7 @@
 
 **Remember:** Bootstrapping TD error δ<sub>t</sub> = r<sub>t</sub> + γV(s<sub>t+1</sub>) − V(s<sub>t</sub>) updates values online to Bellman fixed points.
 
-*True by definition.* Rank \#8390. MSC 91E40 (Memory and learning in psychology), 68T05. arXiv q-bio.NC, cs.LG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#7131. MSC 91E40 (Memory and learning in psychology), 68T05. arXiv q-bio.NC, cs.LG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** In Sutton and Barto's temporal difference (TD) learning model of sequential conditioning, the value estimate V(s<sub>t</sub>) updates at every time step using the bootstrapped TD prediction error δ<sub>t</sub> = r<sub>t</sub> + γ V(s<sub>t+1</sub>) − V(s<sub>t</sub>): V(s<sub>t</sub>) ← V(s<sub>t</sub>) + α δ<sub>t</sub>.
 
@@ -3858,7 +3858,7 @@
 
 **Remember:** Drifting Brownian motion between barriers ±a yields closed-form two-choice accuracy and reaction time.
 
-*Makes the theorem clean to state or prove.* Rank \#9487. MSC 91E10 (Cognitive psychology), 60J65. arXiv q-bio.NC, math.PR. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#11227. MSC 91E10 (Cognitive psychology), 60J65. arXiv q-bio.NC, math.PR. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In Ratcliff's drift-diffusion model for two-alternative forced choice (2AFC), accumulated noisy evidence follows dX<sub>t</sub> = v dt + σ dW<sub>t</sub> starting at z ∈ (−a, a), triggering choice A or B upon first hitting +a or −a.
 
@@ -3876,7 +3876,7 @@
 
 **Remember:** Closing mastery sets under unions and single-step fringes yields a learning space for adaptive testing.
 
-*Makes the theorem clean to state or prove.* Rank \#12124. MSC 91E10 (Cognitive psychology), 06A07. arXiv math.CO, cs.AI. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#10785. MSC 91E10 (Cognitive psychology), 06A07. arXiv math.CO, cs.AI. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A knowledge space over a finite domain Q of problems is a family K of feasible mastery subsets (knowledge states) containing ∅ and Q that is closed under arbitrary unions; adding well-gradedness (learning one item at a time) yields a learning space (antimatroid).
 
@@ -3894,7 +3894,7 @@
 
 **Remember:** In ℝ<sup>d</sup> (d ≥ 2) without Plott symmetry, median hyperplanes miss a common point so majority cycles span ℝ<sup>d</sup>.
 
-*Rules out counterexamples.* Rank \#7488. MSC 91F10 (History, political science), 91B12. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*Rules out counterexamples.* Rank \#11922. MSC 91F10 (History, political science), 91B12. arXiv econ.TH, cs.GT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** In multidimensional spatial voting, voters have Euclidean ideal points x<sub>1</sub>, ..., x<sub>n</sub> ∈ ℝ<sup>d</sup> (d ≥ 2) and prefer whichever policy is closer to their ideal point; a Plott radial-symmetry point has every line through it dividing other voters into equal halves.
 
@@ -3912,7 +3912,7 @@
 
 **Remember:** Defining semantics as a homomorphism from syntax to typed lambda terms makes compositionality exact.
 
-*True by definition.* Rank \#9523. MSC 91F20 (Linguistics), 03B40. arXiv cs.CL, math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#9351. MSC 91F20 (Linguistics), 03B40. arXiv cs.CL, math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In Montague grammar, natural-language syntax is an algebra of expressions built by syntactic rules, and semantics is an algebra of higher-order intensional typed lambda-calculus denotations; interpretation is a homomorphism mapping each syntactic operation to a semantic function application.
 
@@ -3930,7 +3930,7 @@
 
 **Remember:** Holding Δ = ∂V/∂S shares cancels the dW<sub>t</sub> term in V − ΔS, forcing the riskless portfolio to earn r and obey a PDE.
 
-*True by definition.* Rank \#1820. MSC 91G20 (Derivative securities (option pricing, hedging, etc.)), 60H10, 35Q91. arXiv q-fin.PR, math.PR. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#3404. MSC 91G20 (Derivative securities (option pricing, hedging, etc.)), 60H10, 35Q91. arXiv q-fin.PR, math.PR. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a derivative price V(t, S) on a geometric Brownian stock S with volatility σ, its delta is Δ = ∂V/∂S. A delta-hedged portfolio holds the derivative minus Δ shares of stock, neutralizing instantaneous exposure to dS.
 
@@ -3949,7 +3949,7 @@
 
 **Remember:** Mapping marginals to Uniform\[0, 1\] isolates dependence into a copula C with F(x) = C(F<sub>1</sub>(x<sub>1</sub>), ..., F<sub>d</sub>(x<sub>d</sub>)).
 
-*Makes the theorem clean to state or prove.* Rank \#4228. MSC 91G80 (Financial applications of other theories), 62H05. arXiv q-fin.RM, math.PR. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#1476. MSC 91G80 (Financial applications of other theories), 62H05. arXiv q-fin.RM, math.PR. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A d-dimensional copula C : \[0, 1\]<sup>d</sup> → \[0, 1\] is a multivariate cumulative distribution function whose one-dimensional marginals are all uniform on \[0, 1\].
 
@@ -3967,7 +3967,7 @@
 
 **Remember:** Writing expected shortfall as sup E\[ZX\] over bounded densities makes subadditivity a one-line sum.
 
-*True by definition.* Rank \#5713. MSC 91G70 (Statistical methods; risk measures). arXiv q-fin.RM. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#4495. MSC 91G70 (Statistical methods; risk measures). arXiv q-fin.RM. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Fix a tail fraction α in (0,1). Expected shortfall of a loss X is its worst reweighted average, the maximum of E\[ZX\] over random weights Z with 0 ≤ Z ≤ 1/α and E\[Z\] = 1. This equals the average of the worst α fraction of losses, with just enough mass taken at a tied cutoff.
 
@@ -3987,7 +3987,7 @@
 
 **Remember:** Tilting measure by a traded numeraire cancels the unit change so asset ratios stay martingales.
 
-*True by definition.* Rank \#7531. MSC 91G30 (Interest rates, asset pricing, etc. (stochastic models)). arXiv q-fin.PR. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#8874. MSC 91G30 (Interest rates, asset pricing, etc. (stochastic models)). arXiv q-fin.PR. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A numeraire is a strictly positive traded asset used as the unit for quoting prices. A change of numeraire reweights the pricing probability: each outcome gets weight equal to the numeraire's final discounted price divided by its initial discounted price. Here a discounted price is a price divided by the bank account.
 
@@ -4005,7 +4005,7 @@
 
 **Remember:** Casting interbank clearing as monotone Φ(p) = min(p̄, e + Π'p) yields a unique fixed point via Tarski.
 
-*Makes the theorem clean to state or prove.* Rank \#9553. MSC 91G45 (Financial networks (including contagion, systemic risk, regulation)), 47H10. arXiv q-fin.RM, q-fin.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#7022. MSC 91G45 (Financial networks (including contagion, systemic risk, regulation)), 47H10. arXiv q-fin.RM, q-fin.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** In the Eisenberg–Noe financial network model of systemic risk, banks hold exogenous assets e<sub>i</sub> and owe interbank obligations p̄<sub>i</sub> distributed by relative liability matrix Π; a clearing payment vector satisfies limited liability and pro-rata priority: p = min(p̄, e + Π'p).
 
@@ -4023,7 +4023,7 @@
 
 **Remember:** Tilting a Lévy density by e<sup>hx</sup>/M(h) preserves independent increments and pins an arbitrage-free measure.
 
-*True by definition.* Rank \#10104. MSC 91G80 (Financial applications of other theories), 91G05. arXiv q-fin.PR, math.PR. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#12257. MSC 91G80 (Financial applications of other theories), 91G05. arXiv q-fin.PR, math.PR. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a random log-return X with density f(x) and moment generating function M(h) = E\[e<sup>h X</sup>\], the Esscher transform with parameter h defines the exponentially tilted density f(x; h) = e<sup>h x</sup> f(x) / M(h).
 
@@ -4041,7 +4041,7 @@
 
 **Remember:** Defining risk as infimum cash reaching a convex safe set directly yields convex capital requirements.
 
-*True by definition.* Rank \#11420. MSC 91G70 (Statistical methods; risk measures). arXiv q-fin.RM. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#11379. MSC 91G70 (Statistical methods; risk measures). arXiv q-fin.RM. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** An acceptance set lists the safe financial positions and stays safe when a payoff increases. The capital required for a position is the infimum of the cash amounts which, added to it, make it safe, and a negative amount means a withdrawal.
 
@@ -4057,7 +4057,7 @@
 
 **Remember:** Dividing an exchange option by the second asset turns max(S<sub>1</sub> − S<sub>2</sub>, 0) into a strike-1 call on the price ratio.
 
-*Makes the theorem clean to state or prove.* Rank \#11444. MSC 91G20 (Derivative securities (option pricing, hedging, etc.)). arXiv q-fin.PR. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#11739. MSC 91G20 (Derivative securities (option pricing, hedging, etc.)). arXiv q-fin.PR. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** An exchange option lets its holder give one unit of the second asset for one unit of the first at expiry. Its price in units of the second asset is its money price divided by the second asset's price.
 
@@ -4075,7 +4075,7 @@
 
 **Remember:** Defining the integrated tail law F<sub>I</sub>(x) = (1/μ)∫₀ˣ(1−F) expresses ruin probability as a geometric compound sum.
 
-*True by definition.* Rank \#12145. MSC 91G05 (Actuarial mathematics), 60K25. arXiv math.PR, q-fin.RM. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#12449. MSC 91G05 (Actuarial mathematics), 60K25. arXiv math.PR, q-fin.RM. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** In the Cramér–Lundberg risk model, surplus evolves as X<sub>t</sub> = x + ct − ∑<sub>i=1</sub><sup>N<sub>t</sub></sup> ξ<sub>i</sub> with Poisson claim rate λ, claim distribution F of mean μ, and positive safety loading c &gt; λμ. The integrated tail distribution is F<sub>I</sub>(x) = (1/μ) ∫<sub>0</sub><sup>x</sup> (1 − F(u)) du.
 
@@ -4094,7 +4094,7 @@
 
 **Remember:** Limited liability gives equity max(V<sub>T</sub> − D, 0), reducing defaultable debt to Black–Scholes pricing.
 
-*True by definition.* Rank \#12159. MSC 91G40 (Credit risk), 91G20. arXiv q-fin.PR, q-fin.RM. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#12621. MSC 91G40 (Credit risk), 91G20. arXiv q-fin.PR, q-fin.RM. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In Merton's structural credit model, a firm with asset value V<sub>t</sub> has a single zero-coupon debt of face value D due at T. By limited liability, equity pays E<sub>T</sub> = max(V<sub>T</sub> − D, 0) and risky debt pays B<sub>T</sub> = min(V<sub>T</sub>, D) = D − max(D − V<sub>T</sub>, 0).
 
@@ -4112,7 +4112,7 @@
 
 **Remember:** Comparing all convex expectations matches conditional Jensen, characterizing martingale couplings.
 
-*Makes the theorem clean to state or prove.* Rank \#12845. MSC 91G15 (Financial markets), 91G20. arXiv q-fin.MF. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#12198. MSC 91G15 (Financial markets), 91G20. arXiv q-fin.MF. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** One integrable law on ℝ lies below another in convex order if every convex function integrable under both has expectation no greater under the first. Roughly, the second law is a more spread-out version with the same mean (our own).
 
@@ -4130,7 +4130,7 @@
 
 **Remember:** When every wealth ratio to benchmark V\* is a supermartingale, Jensen's inequality makes V\* log-optimal.
 
-*True by definition.* Rank \#13090. MSC 91G10 (Portfolio theory), 91G15. arXiv q-fin.PM. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#12207. MSC 91G10 (Portfolio theory), 91G15. arXiv q-fin.PM. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A numeraire portfolio is an attainable portfolio with strictly positive wealth against which no allowed wealth process grows on average. That is, each process divided by its wealth has conditional expected future ratio at most its current ratio.
 
@@ -4146,7 +4146,7 @@
 
 **Remember:** Defining risk as ln(E\[exp(aX)\])/a turns independent product expectations into additive risk sums.
 
-*True by definition.* Rank \#13237. MSC 91G70 (Statistical methods; risk measures). arXiv q-fin.RM. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#13133. MSC 91G70 (Statistical methods; risk measures). arXiv q-fin.RM. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For risk aversion a &gt; 0, the entropic risk of a loss X is the sure loss with the same expected exponential disutility. Solving for it gives ln(E\[exp(aX)\])/a, where E means expectation.
 
@@ -4162,7 +4162,7 @@
 
 **Remember:** Taking logs turns a geometric mean of lognormal prices into an arithmetic average of Gaussians.
 
-*True by definition.* Rank \#13499. MSC 91G20 (Derivative securities (option pricing, hedging, etc.)). arXiv q-fin.PR. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#10523. MSC 91G20 (Derivative securities (option pricing, hedging, etc.)). arXiv q-fin.PR. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For positive prices S₁,…,Sₙ at n fixed dates, the geometric average is the positive nth root of S₁⋯Sₙ.
 
@@ -4180,7 +4180,7 @@
 
 **Remember:** Lifting a game tree through a covering map that makes its Borel payoff clopen reduces Borel determinacy to closed games.
 
-*Makes the theorem clean to state or prove.* Rank \#3158. MSC 91A44 (Games involving topology, set theory, or logic), 03E60. arXiv math.LO. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#9395. MSC 91A44 (Games involving topology, set theory, or logic), 03E60. arXiv math.LO. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A covering of a Gale–Stewart game tree T is a larger game tree T̃ equipped with a map π: T̃ → T that lifts strategies in both directions while keeping a finite initial segment fixed. A payoff set A ⊂ \[T\] is unraveled if π⁻¹(A) becomes clopen in \[T̃\].
 
@@ -4198,7 +4198,7 @@
 
 **Remember:** Letting N → ∞ replaces N coupled Nash equations by one backward HJB PDE coupled to one forward Fokker–Planck PDE.
 
-*Makes the theorem clean to state or prove.* Rank \#4552. MSC 91A16 (Mean field games (aspects of game theory)), 35Q89, 93A15. arXiv math.AP, math.OC. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#7508. MSC 91A16 (Mean field games (aspects of game theory)), 35Q89, 93A15. arXiv math.AP, math.OC. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A mean-field game replaces N symmetric interacting stochastic players by a single representative agent optimizing against a continuum population density m(t, x), where equilibrium requires m to be the law induced by the agent's own optimal control.
 
@@ -4217,7 +4217,7 @@
 
 **Remember:** Requiring one strategy pair be ε-optimal across all long horizons gives finite stochastic games a uniform value.
 
-*Makes the theorem clean to state or prove.* Rank \#6033. MSC 91A15 (Stochastic games, stochastic differential games). arXiv math.PR, cs.GT. Level 4: research. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove.* Rank \#10237. MSC 91A15 (Stochastic games, stochastic differential games). arXiv math.PR, cs.GT. Level 4: research. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** An undiscounted two-player zero-sum stochastic game has uniform value v<sub>∞</sub> if for every ε &gt; 0 there exist a horizon N and strategy pair (σ, τ) that guarantee each player within ε of v<sub>∞</sub> in every n-stage average game simultaneously for all n ≥ N.
 
@@ -4236,7 +4236,7 @@
 
 **Remember:** Refining connected equilibrium components over perturbed games achieves existence, invariance, and induction at once.
 
-*Makes the theorem clean to state or prove.* Rank \#6776. MSC 91A70 (Spaces of games), 91A11. arXiv econ.TH, math.AT. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#12357. MSC 91A70 (Spaces of games), 91A11. arXiv econ.TH, math.AT. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A Kohlberg–Mertens (or Mertens) stable set is a minimal closed set of Nash equilibria that contains an equilibrium close to it for every sufficiently small full-support perturbation of strategies (with Mertens adding a homological essentiality requirement on the projection from the equilibrium graph onto the space of games).
 
@@ -4255,7 +4255,7 @@
 
 **Remember:** Forbidding the infinite larger-number subgame characterizes finite-support minimax in every 0–1 subgame.
 
-*Makes the theorem clean to state or prove.* Rank \#13052. MSC 91A05 (2-person games), 68Q32. arXiv cs.LG, cs.GT. Level 4: research. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#13069. MSC 91A05 (2-person games), 68Q32. arXiv cs.LG, cs.GT. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A binary zero-sum game has payoffs 0 and 1, and a subgame restricts each player to a nonempty set of actions. An infinite triangular subgame is a copy of the game 'larger number wins'. It has distinct rows a₁, a₂, … and distinct columns b₁, b₂, …, with payoff one for i &lt; j and zero otherwise, or the reverse throughout.
 
@@ -4273,7 +4273,7 @@
 
 **Remember:** Requiring surjective conditional-belief maps yields types for every level, so compactness lifts to full hierarchies.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13158. MSC 91A27 (Games with incomplete information, Bayesian games), 91A44, 91B44. arXiv econ.TH. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13420. MSC 91A27 (Games with incomplete information, Bayesian games), 91A44, 91B44. arXiv econ.TH. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A conditional probability system gives a belief for each conditioning event, with the beliefs linked by Bayes' rule. A type structure gives each type of a player such a system about the basic uncertainty and the other players' types. It is complete if every such system is the belief of some type, so the belief maps are onto.
 
@@ -4291,7 +4291,7 @@
 
 **Remember:** If acceptability is preserved in larger restrictions, Tarski puts common-knowledge play in the greatest fixed point.
 
-*Makes the theorem clean to state or prove.* Rank \#13216. MSC 91A26 (Rationality and learning in game theory), 91A44, 03B42. arXiv econ.TH. Level 4: research. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#13284. MSC 91A26 (Rationality and learning in game theory), 91A44, 03B42. arXiv econ.TH. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** A rationality notion says which strategies are acceptable, given the strategies still available. It is monotone if a strategy acceptable in a restriction of the game stays acceptable in every larger restriction. Iterated elimination deletes unacceptable strategies and takes intersections at limit stages.
 
@@ -4309,7 +4309,7 @@
 
 **Remember:** Fixing message frequencies turns sender deviations into fixed-marginal couplings, tested by cyclical monotonicity.
 
-*Makes the theorem clean to state or prove.* Rank \#13289. MSC 91A28 (Signaling and communication in game theory), 91B44. arXiv econ.TH. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#13447. MSC 91A28 (Signaling and communication in game theory), 91B44. arXiv econ.TH. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** In Bayesian persuasion, a sender commits to a rule that sends messages depending on the state. The rule is credible if the sender cannot gain by reassigning states to messages while keeping each message's overall frequency. A distribution over state–action pairs is cyclically monotone if no cyclic swap of actions among its support pairs raises the sender's total payoff.
 
@@ -4327,7 +4327,7 @@
 
 **Remember:** Summing max unilateral cost savings makes V̂(x) ≥ 0, vanishing precisely at generalized Nash equilibria.
 
-*True by definition.* Rank \#13505. MSC 91A10 (Noncooperative games), 90C33, 90C11. arXiv econ.TH, math.OC. Level 4: research. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#13155. MSC 91A10 (Noncooperative games), 90C33, 90C11. arXiv econ.TH, math.OC. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In a generalized Nash game, each player's allowed strategies may depend on the other players' choices. The merit function V̂(x) is the largest total cost that the players could save, each switching alone to an allowed strategy, with the switches chosen separately.
 
@@ -4345,7 +4345,7 @@
 
 **Remember:** Aggregate rationality preserves only continuity, degree-0 homogeneity, and Walras's law—nothing else.
 
-*Rules out counterexamples.* Rank \#4580. MSC 91B50 (General equilibrium theory), 91B42. arXiv econ.TH. Level 4: research. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#8943. MSC 91B50 (General equilibrium theory), 91B42. arXiv econ.TH. Level 4: research. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** An aggregate excess demand function z(p) on the positive price simplex is admissible if it is continuous, homogeneous of degree zero, and orthogonal to prices (p·z(p) = 0, Walras's law).
 
@@ -4363,7 +4363,7 @@
 
 **Remember:** On a saturated trader space, infinite-dimensional Lyapunov collapses fuzzy coalitions to crisp ones.
 
-*Makes the theorem clean to state or prove.* Rank \#12808. MSC 91B50 (General equilibrium theory), 91A12, 28B05. arXiv econ.TH. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#13100. MSC 91B50 (General equilibrium theory), 91A12, 28B05. arXiv econ.TH. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A measure space of agents is saturated if, on every set of positive measure, the space L¹ of integrable functions has no countable norm-dense subset (our own). A fuzzy coalition joins a trade with measurable weights in \[0,1\] that are positive on a set of positive measure. An ordinary coalition is a set of positive measure that joins at full weight.
 
@@ -4381,7 +4381,7 @@
 
 **Remember:** Scoring edges by ±1/0 votes against M makes M popular iff it has maximum weight among all matchings.
 
-*True by definition.* Rank \#13526. MSC 91B68 (Matching models), 05C70, 90C27. arXiv econ.TH, cs.GT. Level 4: research. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#12850. MSC 91B68 (Matching models), 05C70, 90C27. arXiv econ.TH, cs.GT. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A matching M is popular if no rival matching wins more votes than M in a head-to-head vote. A vertex votes +1 for a partner better than its partner in M, −1 for a worse one and 0 for the same, where being unmatched is worst. Weight each edge by the sum of its endpoints' votes, and give each vertex a self-loop weighted by its vote for being unmatched.
 
@@ -4400,7 +4400,7 @@
 
 **Remember:** Closing bounded attainable gains in L∞ rules out vanishing-risk arbitrage, matching local martingales.
 
-*Makes the theorem clean to state or prove.* Rank \#4617. MSC 91G15 (Financial markets). arXiv q-fin.MF. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#7520. MSC 91G15 (Financial markets). arXiv q-fin.MF. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** No free lunch with vanishing risk says that trades cannot even approach a riskless profit. Take the bounded payoffs no greater than the final gains of zero-cost trades whose wealth stays bounded below, and add all their limits in the essential supremum norm. The condition holds when zero is the only payoff in this closed set that is nonnegative apart from events of probability zero.
 
@@ -4418,7 +4418,7 @@
 
 **Remember:** Making every discounted bond a martingale pins the forward-curve drift solely to its volatility integral.
 
-*Makes the theorem clean to state or prove.* Rank \#11940. MSC 91G30 (Interest rates, asset pricing, etc. (stochastic models)), 60H10. arXiv q-fin.PR, q-fin.MF. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#11900. MSC 91G30 (Interest rates, asset pricing, etc. (stochastic models)), 60H10. arXiv q-fin.PR, q-fin.MF. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The Heath–Jarrow–Morton (HJM) framework evolves the entire instantaneous forward-rate curve df(t, T) = α(t, T) dt + σ(t, T) dW<sub>t</sub>, determining zero-coupon bond prices P(t, T) = exp(−∫<sub>t</sub><sup>T</sup> f(t, u) du).
 

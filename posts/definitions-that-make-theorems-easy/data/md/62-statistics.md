@@ -2,7 +2,7 @@
 
 **Remember:** Defining likelihood L(θ) ∝ p(x \| θ) for fixed observed x lets inference ignore unobserved sampling plans.
 
-*Makes the theorem clean to state or prove.* Rank \#290. MSC 62A01 (Foundations and philosophical topics in statistics), 62F10. arXiv math.ST, stat.TH. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#694. MSC 62A01 (Foundations and philosophical topics in statistics), 62F10. arXiv math.ST, stat.TH. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Given observed data x from a model with densities or mass functions p(x \| θ), the likelihood function is L(θ) = c·p(x \| θ) viewed as a function of θ up to any positive constant c independent of θ.
 
@@ -21,7 +21,7 @@
 
 **Remember:** Plotting sample against model quantiles turns X = μ + σZ into y = μ + σx, exposing location and scale.
 
-*True by definition.* Rank \#11036. MSC 62A09 (Graphical methods in statistics), 62G30. arXiv stat.ME, math.ST. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#5464. MSC 62A09 (Graphical methods in statistics), 62G30. arXiv stat.ME, math.ST. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A Q–Q plot graphs the ordered quantiles Q<sub>2</sub>(p) of one distribution (or empirical sample) against the matching quantiles Q<sub>1</sub>(p) of a reference distribution as p ranges over (0, 1).
 
@@ -39,7 +39,7 @@
 
 **Remember:** Integrating the quantile function L(p) = (1/μ)∫₀ᵖ Q(u) du makes inequality convex and half the Gini index.
 
-*True by definition.* Rank \#11506. MSC 62A09 (Graphical methods in statistics), 62P20. arXiv stat.AP, econ.EM. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4166. MSC 62A09 (Graphical methods in statistics), 62P20. arXiv stat.AP, econ.EM. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a nonnegative random variable X with positive mean μ and quantile function Q, the Lorenz curve is L(p) = (1/μ) ∫₀ᵖ Q(u) du for p ∈ \[0, 1\], plotting the cumulative share of total value held by the bottom fraction p.
 
@@ -58,7 +58,7 @@
 
 **Remember:** Adding and subtracting E\[θ̂\] inside squared error cancels the cross term, giving MSE(θ̂) = Bias(θ̂)² + Var(θ̂).
 
-*True by definition.* Rank \#1502. MSC 62C05 (General considerations in statistical decision theory), 62F10. arXiv math.ST, stat.ML. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#1789. MSC 62C05 (General considerations in statistical decision theory), 62F10. arXiv math.ST, stat.ML. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For an estimator θ̂ of a parameter θ under squared error loss L(θ, a) = (a − θ)², its risk is the mean squared error MSE(θ̂) = E\_θ\[(θ̂ − θ)²\], with bias B(θ̂) = E\_θ\[θ̂\] − θ and variance Var\_θ(θ̂) = E\_θ\[(θ̂ − E\_θ\[θ̂\])²\].
 
@@ -76,7 +76,7 @@
 
 **Remember:** Equal size-n subset probabilities induce negative covariance, scaling Var(X̄) by (N − n)/(N − 1).
 
-*True by definition.* Rank \#10422. MSC 62D05 (Sampling theory, sample surveys). arXiv stat.ME, math.ST. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2826. MSC 62D05 (Sampling theory, sample surveys). arXiv stat.ME, math.ST. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A simple random sample without replacement (SRSWOR) of size n from a finite population of size N chooses each of the C(N, n) subsets of size n with equal probability 1/C(N, n).
 
@@ -94,7 +94,7 @@
 
 **Remember:** Passing X \~ F through its continuous CDF yields F(X) \~ Uniform(0, 1), reducing sampling and testing to U(0,1).
 
-*True by definition.* Rank \#1927. MSC 62E10 (Characterization and structure theory of statistical distributions), 62G10. arXiv math.ST, math.PR. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1773. MSC 62E10 (Characterization and structure theory of statistical distributions), 62G10. arXiv math.ST, math.PR. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a real random variable X with continuous cumulative distribution function F, the probability integral transform is U = F(X), and its inverse F⁻¹(U) generates X from a uniform draw.
 
@@ -112,7 +112,7 @@
 
 **Remember:** Generating a family via X = μ + σZ makes (X − μ)/σ an exact pivot and scales all quantiles linearly.
 
-*True by definition.* Rank \#11525. MSC 62E10 (Characterization and structure theory of statistical distributions), 62F25. arXiv math.ST, stat.TH. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7691. MSC 62E10 (Characterization and structure theory of statistical distributions), 62F25. arXiv math.ST, stat.TH. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A location–scale family consists of all distributions of X = μ + σZ for a fixed standard variable Z, location μ ∈ ℝ, and scale σ &gt; 0, so its CDF satisfies F<sub>μ,σ</sub>(x) = F<sub>0</sub>((x − μ)/σ).
 
@@ -130,7 +130,7 @@
 
 **Remember:** Placing mass 1/n at each observation builds a step CDF F̂<sub>n</sub> that converges uniformly to F almost surely.
 
-*True by definition.* Rank \#930. MSC 62G30 (Order statistics; empirical distribution functions), 62G05. arXiv math.ST, math.PR. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#927. MSC 62G30 (Order statistics; empirical distribution functions), 62G05. arXiv math.ST, math.PR. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For real observations X₁, …, X<sub>n</sub>, the empirical distribution function F̂<sub>n</sub>(x) is the fraction (1/n) ∑ 1(X<sub>i</sub> ≤ x) of observations at or below x, jumping by 1/n at each data point.
 
@@ -149,7 +149,7 @@
 
 **Remember:** Counting pairwise wins U = ∑ 1(X<sub>i</sub> &gt; Y<sub>j</sub>) uses only pooled ranks, giving exact null laws and 3/π efficiency.
 
-*True by definition.* Rank \#4500. MSC 62G10 (Nonparametric hypothesis testing), 62G30. arXiv math.ST, stat.ME. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2877. MSC 62G10 (Nonparametric hypothesis testing), 62G30. arXiv math.ST, stat.ME. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For two independent samples X₁, …, X<sub>m</sub> and Y₁, …, Y<sub>n</sub>, the Mann–Whitney U statistic counts ordered pairs with X<sub>i</sub> &gt; Y<sub>j</sub> (equivalently, the Wilcoxon rank-sum of X in the pooled sample minus m(m + 1)/2).
 
@@ -168,7 +168,7 @@
 
 **Remember:** Scoring a fitted learner on held-out folds removes optimism bias and estimates risk nonparametrically.
 
-*True by definition.* Rank \#4530. MSC 62G09 (Nonparametric statistical resampling methods), 62J20. arXiv stat.ME, stat.ML. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#1819. MSC 62G09 (Nonparametric statistical resampling methods), 62J20. arXiv stat.ME, stat.ML. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** K-fold cross-validation partitions n observations into K disjoint folds, fits the estimator f̂<sup>(−k)</sup> leaving out fold k, evaluates loss on the held-out fold, and averages the out-of-sample errors across all K folds.
 
@@ -187,7 +187,7 @@
 
 **Remember:** Summing ranks of \|X<sub>i</sub>\| weighted by signs gives a distribution-free symmetry test with 3/π normal efficiency.
 
-*True by definition.* Rank \#8997. MSC 62G10 (Nonparametric hypothesis testing), 62G30. arXiv math.ST, stat.ME. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4922. MSC 62G10 (Nonparametric hypothesis testing), 62G30. arXiv math.ST, stat.ME. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For continuous observations X₁, …, X<sub>n</sub> (or paired differences), the Wilcoxon signed-rank statistic W⁺ sums the ranks R<sub>i</sub> of \|X<sub>i</sub>\| over observations with X<sub>i</sub> &gt; 0.
 
@@ -205,7 +205,7 @@
 
 **Remember:** Discarding magnitudes to keep only 1(X<sub>i</sub> &gt; m₀) makes the median test exact Binomial(n, ½) for every continuous law.
 
-*True by definition.* Rank \#11053. MSC 62G10 (Nonparametric hypothesis testing). arXiv math.ST, stat.ME. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#3777. MSC 62G10 (Nonparametric hypothesis testing). arXiv math.ST, stat.ME. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** To test whether a continuous population (or paired difference) has median m₀, the sign test counts S = ∑ 1(X<sub>i</sub> &gt; m₀), retaining only the signs of X<sub>i</sub> − m₀.
 
@@ -224,7 +224,7 @@
 
 **Remember:** The kth order statistic is ≤ x iff at least k observations are ≤ x, giving exact binomial tail laws.
 
-*Makes the theorem clean to state or prove.* Rank \#11904. MSC 62G30 (Order statistics; empirical distribution functions), 60E05. arXiv math.PR. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#6657. MSC 62G30 (Order statistics; empirical distribution functions), 60E05. arXiv math.PR. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For 1 ≤ k ≤ n, the kth order statistic is the kth smallest of n observations, with each repeated value counted once for each occurrence. So it is at most x exactly when at least k observations are at most x.
 
@@ -240,7 +240,7 @@
 
 **Remember:** The smallest outlier share that breaks an estimator cleanly separates the median (50%) from the mean (0%).
 
-*Makes the theorem clean to state or prove.* Rank \#12744. MSC 62G35 (Nonparametric robustness), 62F35. arXiv math.ST, stat.ME. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#5901. MSC 62G35 (Nonparametric robustness), 62F35. arXiv math.ST, stat.ME. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The finite-sample breakdown point of an estimator on n points is the smallest fraction m/n of observations that, when replaced by arbitrary values, can push the estimate arbitrarily far from the uncontaminated value.
 
@@ -258,7 +258,7 @@
 
 **Remember:** Dividing (O<sub>i</sub> − E<sub>i</sub>)² by E<sub>i</sub> whitens multinomial counts onto a sphere, making X² converge to χ²<sub>k − 1 − s</sub>.
 
-*True by definition.* Rank \#2406. MSC 62H17 (Contingency tables), 62F05. arXiv math.ST, stat.ME. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#2280. MSC 62H17 (Contingency tables), 62F05. arXiv math.ST, stat.ME. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For observed cell counts O<sub>i</sub> and null expected counts E<sub>i</sub> = n p<sub>i</sub> across k categories (or an r × c contingency table), Pearson's chi-squared statistic is X² = ∑ (O<sub>i</sub> − E<sub>i</sub>)² / E<sub>i</sub>.
 
@@ -276,7 +276,7 @@
 
 **Remember:** Forming OR = (p₁₁p₂₂)/(p₁₂p₂₁) cancels row and column scaling, letting case-control studies match cohort odds.
 
-*True by definition.* Rank \#5447. MSC 62H17 (Contingency tables), 62P10, 92B15. arXiv stat.ME, stat.AP. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1158. MSC 62H17 (Contingency tables), 62P10, 92B15. arXiv stat.ME, stat.AP. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For two binary events A and B with joint cell probabilities p<sub>ij</sub>, the odds ratio is OR = \[P(A \| B)/P(A<sup>c</sup> \| B)\] / \[P(A \| B<sup>c</sup>)/P(A<sup>c</sup> \| B<sup>c</sup>)\] = (p₁₁ p₂₂) / (p₁₂ p₂₁).
 
@@ -295,7 +295,7 @@
 
 **Remember:** Measuring P((X₁ − X₂)(Y₁ − Y₂) &gt; 0) − P(&lt; 0) depends only on the copula, invariant to monotone marginal maps.
 
-*True by definition.* Rank \#8273. MSC 62H20 (Measures of association (correlation, canonical correlation, etc.)), 62G10. arXiv math.ST, stat.ME. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4854. MSC 62H20 (Measures of association (correlation, canonical correlation, etc.)), 62G10. arXiv math.ST, stat.ME. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For independent copies (X₁, Y₁) and (X₂, Y₂) from a continuous bivariate law, Kendall's rank correlation is τ = P((X₁ − X₂)(Y₁ − Y₂) &gt; 0) − P((X₁ − X₂)(Y₁ − Y₂) &lt; 0), estimated by the U-statistic of concordant minus discordant sample pairs divided by C(n, 2).
 
@@ -313,7 +313,7 @@
 
 **Remember:** Splitting SST = SSB + SSW orthogonally makes (SSB/(k−1))/(SSW/(n−k)) follow an exact F<sub>k−1, n−k</sub> null law.
 
-*True by definition.* Rank \#2435. MSC 62J10 (Analysis of variance and covariance (ANOVA)). arXiv stat.ME, math.ST. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#1044. MSC 62J10 (Analysis of variance and covariance (ANOVA)). arXiv stat.ME, math.ST. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** One-way analysis of variance (ANOVA) decomposes total variation ∑<sub>i,j</sub> (Y<sub>ij</sub> − Ȳ)² = ∑ n<sub>i</sub> (Ȳ<sub>i</sub> − Ȳ)² + ∑<sub>i,j</sub> (Y<sub>ij</sub> − Ȳ<sub>i</sub>)² into between-group sum of squares SSB and within-group sum of squares SSW, forming F = \[SSB/(k − 1)\] / \[SSW/(n − k)\].
 
@@ -332,7 +332,7 @@
 
 **Remember:** Testing every combination of coded factor levels makes main effects and interactions orthogonal in one experiment.
 
-*True by definition.* Rank \#3079. MSC 62K15 (Factorial statistical designs). arXiv stat.ME, stat.AP. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1655. MSC 62K15 (Factorial statistical designs). arXiv stat.ME, stat.AP. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A full factorial experiment tests every possible combination of levels across multiple factors simultaneously, rather than varying one factor at a time.
 
@@ -350,7 +350,7 @@
 
 **Remember:** Randomizing treatments inside homogeneous blocks makes block effects orthogonal to contrasts and cuts error variance.
 
-*True by definition.* Rank \#4559. MSC 62K10 (Statistical block designs). arXiv stat.ME, stat.AP. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#2782. MSC 62K10 (Statistical block designs). arXiv stat.ME, stat.AP. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Blocking partitions experimental units into homogeneous groups (blocks) based on nuisance variables and assigns treatments independently within each block.
 
@@ -368,7 +368,7 @@
 
 **Remember:** Replacing pass/fail tolerance steps with squared target deviation turns expected quality loss into bias² plus variance.
 
-*True by definition.* Rank \#10447. MSC 62K25 (Robust parameter designs), 62P30. arXiv stat.ME, stat.AP. Level 1: early undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#7484. MSC 62K25 (Robust parameter designs), 62P30. arXiv stat.ME, stat.AP. Level 1: early undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The Taguchi loss function models quality loss as a smooth quadratic function L(y) = k(y − τ)² of deviation from the target value τ, rather than a zero–one step at specification limits.
 
@@ -386,7 +386,7 @@
 
 **Remember:** Defining reliability R(t) = P(T &gt; t) lets independent series and parallel systems compose by products and complements.
 
-*True by definition.* Rank \#9882. MSC 62N05 (Reliability and life testing). arXiv stat.AP, stat.ME. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#4537. MSC 62N05 (Reliability and life testing). arXiv stat.AP, stat.ME. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The reliability function R(t) is the probability that a component or system performs its intended function without failure throughout the interval \[0, t\].
 
@@ -404,7 +404,7 @@
 
 **Remember:** Integrating the survival curve gives MTTF = ∫₀<sup>∞</sup> R(t) dt, collapsing to 1/λ for constant-hazard repairable systems.
 
-*True by definition.* Rank \#11926. MSC 62N05 (Reliability and life testing). arXiv stat.AP. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#5412. MSC 62N05 (Reliability and life testing). arXiv stat.AP. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Mean time between failures (MTBF) is the expected operating time between consecutive failures of a repairable system, while mean time to failure (MTTF) is the expected lifetime ∫₀<sup>∞</sup> R(t) dt of a non-repairable item.
 
@@ -422,7 +422,7 @@
 
 **Remember:** Partitioning hazard rates into decreasing burn-in, flat useful life, and rising wear-out guides optimal replacement.
 
-*Makes the theorem clean to state or prove.* Rank \#12206. MSC 62N05 (Reliability and life testing). arXiv stat.AP. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#6430. MSC 62N05 (Reliability and life testing). arXiv stat.AP. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A bathtub curve models a component's instantaneous failure rate over its lifecycle in three regimes: decreasing early-life (infant mortality), nearly constant mid-life (random failures), and increasing late-life (wear-out).
 
@@ -440,7 +440,7 @@
 
 **Remember:** Weighting independent study estimates by their reciprocal variances achieves minimum-variance unbiased meta-analytic pooling.
 
-*True by definition.* Rank \#4582. MSC 62P10 (Applications of statistics to biology and medical sciences; meta analysis), 62F10, 97D10. arXiv stat.ME, stat.AP. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#4601. MSC 62P10 (Applications of statistics to biology and medical sciences; meta analysis), 62F10, 97D10. arXiv stat.ME, stat.AP. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Inverse-variance weighting pools independent unbiased effect estimates Y<sub>i</sub> with variances σ<sub>i</sub>² via the precision-weighted average (∑ Y<sub>i</sub> / σ<sub>i</sub>²) / (∑ 1 / σ<sub>i</sub>²).
 
@@ -458,7 +458,7 @@
 
 **Remember:** Plotting subgroup statistics against ±3σ limits separates random common-cause noise from assignable shifts.
 
-*Makes the theorem clean to state or prove.* Rank \#6305. MSC 62P30 (Applications of statistics in engineering and industry; control charts). arXiv stat.AP, stat.ME. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#3795. MSC 62P30 (Applications of statistics in engineering and industry; control charts). arXiv stat.AP, stat.ME. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Shewhart control chart plots sequential subgroup statistics (such as sample means or ranges) against a center line and upper/lower control limits (typically ±3 standard errors) to test whether a process stays in statistical control.
 
@@ -476,7 +476,7 @@
 
 **Remember:** Equating the recaptured marked fraction to the population marked fraction estimates total wildlife size without a census.
 
-*True by definition.* Rank \#9025. MSC 62P12 (Applications of statistics to environmental and related topics), 62D05. arXiv stat.AP, q-bio.PE. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#5017. MSC 62P12 (Applications of statistics to environmental and related topics), 62D05. arXiv stat.AP, q-bio.PE. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Mark–recapture (Lincoln–Petersen estimation) captures and marks M individuals from a closed population of unknown size N, releases them, and draws an independent second sample of size C containing R marked recaptures, estimating N̂ = MC/R.
 
@@ -494,7 +494,7 @@
 
 **Remember:** Plotting sensitivity against false-positive rate across thresholds makes AUC equal P(X₁ &gt; X₀).
 
-*True by definition.* Rank \#12875. MSC 62P10 (Applications of statistics to biology and medical sciences; meta analysis), 62G10. arXiv stat.AP, stat.ME. Level 1: early undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#5393. MSC 62P10 (Applications of statistics to biology and medical sciences; meta analysis), 62G10. arXiv stat.AP, stat.ME. Level 1: early undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** For a real-valued classifier score X with continuous distributions F₁ on positives and F₀ on negatives, the ROC curve plots true-positive rate 1 − F₁(t) against false-positive rate 1 − F₀(t) as threshold t varies, and AUC is the area under it.
 
@@ -512,7 +512,7 @@
 
 **Remember:** Applying any continuous variable's own CDF yields Uniform(0,1), letting one uniform table simulate or test any law.
 
-*True by definition.* Rank \#1526. MSC 62Q05 (Statistical tables), 62E10. arXiv math.ST, stat.CO. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1409. MSC 62Q05 (Statistical tables), 62E10. arXiv math.ST, stat.CO. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The probability integral transform maps a continuous random variable X with strictly increasing CDF F to U = F(X), and inversely generates X = F⁻¹(U) from a standard uniform variable U \~ Uniform(0, 1).
 
@@ -530,7 +530,7 @@
 
 **Remember:** Standardizing Z = (X − μ)/σ reduces all infinite normal distributions to one universal cumulative table Φ(z).
 
-*True by definition.* Rank \#3110. MSC 62Q05 (Statistical tables), 62E15. arXiv stat.OT, stat.ME. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#3226. MSC 62Q05 (Statistical tables), 62E15. arXiv stat.OT, stat.ME. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A standard normal table tabulates the cumulative distribution function Φ(z) = P(Z ≤ z) for the single centered, unit-variance normal distribution N(0, 1), accessed for any N(μ, σ²) via the z-score Z = (X − μ)/σ.
 
@@ -548,7 +548,7 @@
 
 **Remember:** Conditionality (ignoring unrealized draws) plus sufficiency forces equal likelihoods to carry equal evidence.
 
-*True by definition.* Rank \#2600. MSC 62A01 (Foundations and philosophical topics in statistics), 62B05. arXiv math.ST, stat.TH. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#4187. MSC 62A01 (Foundations and philosophical topics in statistics), 62B05. arXiv math.ST, stat.TH. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The conditionality principle states that if an experiment is chosen at random independently of θ from two candidate experiments, the evidential meaning of the outcome depends only on the experiment actually performed. The sufficiency principle states that outcomes sharing the same value of a sufficient statistic carry identical evidence.
 
@@ -566,7 +566,7 @@
 
 **Remember:** A statistic whose law ignores θ carries zero parameter info, so conditioning isolates realized precision.
 
-*Makes the theorem clean to state or prove.* Rank \#9223. MSC 62A01 (Foundations and philosophical topics in statistics), 62B05. arXiv math.ST, stat.TH. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#4585. MSC 62A01 (Foundations and philosophical topics in statistics), 62B05. arXiv math.ST, stat.TH. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A statistic A(X) is ancillary for a parametric model {P\_θ} if its sampling distribution does not depend on θ. For example, in a location family, the sample range X\_(n) − X\_(1) is ancillary.
 
@@ -585,7 +585,7 @@
 
 **Remember:** Factoring Y ≈ G Hᵀ plots rows as points and columns as arrows whose inner products reconstruct every entry.
 
-*True by definition.* Rank \#12052. MSC 62A09 (Graphical methods in statistics), 62H25. arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#5748. MSC 62A09 (Graphical methods in statistics), 62H25. arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A biplot of an n × p data matrix Y uses a rank-2 approximation Y ≈ G Hᵀ (typically from its SVD U D Vᵀ) to plot each row i as a point g<sub>i</sub> ∈ ℝ² and each column j as a vector h<sub>j</sub> ∈ ℝ² in the same plane.
 
@@ -603,7 +603,7 @@
 
 **Remember:** A statistic T is sufficient when the data law given T ignores θ, making Rao–Blackwell estimators computable.
 
-*True by definition.* Rank \#41. MSC 62B05 (Sufficient statistics and fields), 62F10. arXiv math.ST. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#2274. MSC 62B05 (Sufficient statistics and fields), 62F10. arXiv math.ST. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A statistic T(X) is sufficient for θ when the conditional law of the data X given T(X) does not depend on θ.
 
@@ -623,7 +623,7 @@
 
 **Remember:** Writing densities as h(x) exp(η·T(x) − A(η)) makes sufficient statistics add across independent draws.
 
-*True by definition.* Rank \#522. MSC 62B05 (Sufficient statistics and fields), 62E10. arXiv math.ST. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#477. MSC 62B05 (Sufficient statistics and fields), 62E10. arXiv math.ST. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** An exponential family in natural form has density h(x) exp\[η·T(x) − A(η)\], so the parameter η meets the data only through the summary T(x). Here A(η) makes the density integrate to one.
 
@@ -639,7 +639,7 @@
 
 **Remember:** Defining D<sub>KL</sub>(P‖Q) = E<sub>P</sub>\[log(p/q)\] gives nonnegativity by Jensen and makes MLE minimize empirical KL.
 
-*True by definition.* Rank \#533. MSC 62B10 (Statistical aspects of information-theoretic topics), 62F12. arXiv math.ST, stat.TH. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#272. MSC 62B10 (Statistical aspects of information-theoretic topics), 62F12. arXiv math.ST, stat.TH. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For probability laws P and Q with P absolutely continuous with respect to Q and densities p, q, the Kullback–Leibler divergence is D<sub>KL</sub>(P‖Q) = E<sub>P</sub>\[log(p(X)/q(X))\].
 
@@ -657,7 +657,7 @@
 
 **Remember:** Defining Fisher information as expected curvature −E\_θ\[∂² log f\] makes independent samples add.
 
-*True by definition.* Rank \#652. MSC 62B10 (Statistical aspects of information-theoretic topics), 62F10. arXiv math.ST. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#402. MSC 62B10 (Statistical aspects of information-theoretic topics), 62F10. arXiv math.ST. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a scalar parameter, Fisher information is the expected downward curvature of the log likelihood, I(θ) = −Eθ\[∂²θ log f(X; θ)\].
 
@@ -675,7 +675,7 @@
 
 **Remember:** Fixed support and integral differentiation give zero-mean score and turn Cauchy–Schwarz into Var(T) ≥ 1/I(θ).
 
-*Rules out counterexamples.* Rank \#662. MSC 62B10 (Statistical aspects of information-theoretic topics), 62F10. arXiv stat.TH, math.ST. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#197. MSC 62B10 (Statistical aspects of information-theoretic topics), 62F10. arXiv stat.TH, math.ST. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A regular model has densities pθ, for θ in an open interval, on one positive support that does not move with θ. The densities are differentiable in θ, and ∫pθ = 1 can be differentiated under the integral sign. Its Fisher information Iθ, the mean square of the score ∂θ log pθ(X), must be positive and finite.
 
@@ -693,7 +693,7 @@
 
 **Remember:** Factoring densities as h(x)g(θ, T(x)) with h free of θ forces maximum likelihood to depend only on T.
 
-*True by definition.* Rank \#828. MSC 62B05 (Sufficient statistics and fields), 62F10. arXiv math.ST. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#533. MSC 62B05 (Sufficient statistics and fields), 62F10. arXiv math.ST. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In a model with densities relative to one measure, T is sufficient when the density factors as f(x; θ) = h(x)·g(θ, T(x)), with h and g nonnegative and h free of θ. By the Fisher–Neyman theorem, this agrees with the conditional-law definition.
 
@@ -711,7 +711,7 @@
 
 **Remember:** A statistic T is sufficient iff p\_θ(x) = h(x)g(θ, T(x)), because θ-dependent factors cancel on {T = t}.
 
-*Makes the theorem clean to state or prove.* Rank \#1052. MSC 62B05 (Sufficient statistics and fields). arXiv math.ST. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#834. MSC 62B05 (Sufficient statistics and fields). arXiv math.ST. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For countable data X, a statistic T is sufficient if the conditional probability Pθ(X = x ∣ T = t) does not depend on θ. This is required for each t and each θ with Pθ(T = t) &gt; 0.
 
@@ -729,7 +729,7 @@
 
 **Remember:** Completeness forces E\_θ\[g(T)\] = 0 for all θ to imply g(T) = 0 a.s., making the UMVUE unique.
 
-*Makes the theorem clean to state or prove.* Rank \#1269. MSC 62B05 (Sufficient statistics and fields), 62F10. arXiv math.ST. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#1602. MSC 62B05 (Sufficient statistics and fields), 62F10. arXiv math.ST. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A statistic T is complete if no non-zero function of T is unbiased for zero. That is, whenever Eθ\[g(T)\] = 0 for every θ, g(T) = 0 almost surely under every θ. So two unbiased estimators of the same quantity that are both functions of T agree almost surely (our own).
 
@@ -745,7 +745,7 @@
 
 **Remember:** A model is identifiable when distinct parameters give distinct laws, the condition needed for consistency.
 
-*Rules out counterexamples.* Rank \#2069. MSC 62B15 (Theory of statistical experiments), 62F12. arXiv stat.TH, math.ST. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#649. MSC 62B15 (Theory of statistical experiments), 62F12. arXiv stat.TH, math.ST. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A statistical model is identifiable when different parameter values give different laws of the data, so the map from θ to its law is one-to-one.
 
@@ -763,7 +763,7 @@
 
 **Remember:** Averaging loss over prior and data lets Fubini reduce Bayes optimality to pointwise posterior minimization.
 
-*True by definition.* Rank \#1673. MSC 62C10 (Bayesian problems; characterization of Bayes procedures), 62F10. arXiv math.ST. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#902. MSC 62C10 (Bayesian problems; characterization of Bayes procedures), 62F10. arXiv math.ST. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Bayes risk of a decision rule δ is the average of the loss L(θ, δ(X)) over the prior on θ and the data X. The posterior expected loss of an action a at an observation x is E\[L(θ, a) ∣ X = x\].
 
@@ -779,7 +779,7 @@
 
 **Remember:** Minimizing posterior E\[\|θ − a\| \| x\] differentiates to P(θ ≤ a \| x) = ½, so L₁ loss picks the posterior median.
 
-*True by definition.* Rank \#5654. MSC 62C10 (Bayesian problems; characterization of Bayes procedures), 62F15. arXiv math.ST, stat.TH. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#2662. MSC 62C10 (Bayesian problems; characterization of Bayes procedures), 62F15. arXiv math.ST, stat.TH. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A Bayes estimator under absolute error loss L(θ, a) = \|θ − a\| chooses a(x) minimizing the posterior expected absolute deviation ∫ \|θ − a\| dπ(θ \| x).
 
@@ -797,7 +797,7 @@
 
 **Remember:** A rule is admissible iff no competitor has ≤ risk everywhere and &lt; risk somewhere, screening dominated rules.
 
-*True by definition.* Rank \#7475. MSC 62C15 (Admissibility in statistical decision theory), 62C05. arXiv math.ST, stat.TH. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#6089. MSC 62C15 (Admissibility in statistical decision theory), 62C05. arXiv math.ST, stat.TH. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A decision rule δ is admissible if there exists no competitor δ' with R(θ, δ') ≤ R(θ, δ) for all θ ∈ Θ and strict inequality for at least one θ.
 
@@ -815,7 +815,7 @@
 
 **Remember:** Calling a rule admissible when no competitor dominates its risk makes every unique Bayes rule admissible.
 
-*True by definition.* Rank \#8485. MSC 62C15 (Admissibility in statistical decision theory), 62C10. arXiv math.ST, stat.TH. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#7579. MSC 62C15 (Admissibility in statistical decision theory), 62C10. arXiv math.ST, stat.TH. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A decision rule δ dominates δ' if its risk satisfies R(θ, δ) ≤ R(θ, δ') for all θ with strict inequality for at least one θ; a rule is admissible if no rule dominates it.
 
@@ -834,7 +834,7 @@
 
 **Remember:** Ordering, continuity, and independence represent rational lottery preferences as E\[u(X)\] uniquely up to scale.
 
-*True by definition.* Rank \#10631. MSC 62C05 (General considerations in statistical decision theory), 91B06. arXiv math.ST, econ.TH. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5130. MSC 62C05 (General considerations in statistical decision theory), 91B06. arXiv math.ST, econ.TH. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In the von Neumann–Morgenstern framework, a preference relation over probability lotteries is rational if it is complete, transitive, continuous in mixtures, and satisfies the independence axiom (mixing two lotteries with a third preserves preference).
 
@@ -852,7 +852,7 @@
 
 **Remember:** Scoring each action purely by its worst payoff inf<sub>s</sub> u(a, s) ranks decisions without needing any prior.
 
-*True by definition.* Rank \#12065. MSC 62C20 (Minimax procedures in statistical decision theory), 91B06. arXiv math.ST, econ.TH. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#7950. MSC 62C20 (Minimax procedures in statistical decision theory), 91B06. arXiv math.ST, econ.TH. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Wald's maximin model evaluates each decision a under severe, non-probabilistic uncertainty over states s ∈ S by its worst-case outcome v(a) = inf<sub>s ∈ S</sub> u(a, s) and chooses an action maximizing v(a).
 
@@ -870,7 +870,7 @@
 
 **Remember:** Lifting each unit to counterfactuals (Y(0), Y(1)) turns causal identification into a missing-data problem.
 
-*Makes the theorem clean to state or prove.* Rank \#2091. MSC 62D20 (Causal inference from observational studies). arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#2939. MSC 62D20 (Causal inference from observational studies). arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** In the Neyman–Rubin potential outcomes model, each unit i possesses two potential outcomes Y<sub>i</sub>(1) under treatment and Y<sub>i</sub>(0) under control, with only Y<sub>i</sub> = Z<sub>i</sub> Y<sub>i</sub>(1) + (1 − Z<sub>i</sub>) Y<sub>i</sub>(0) observed under assignment Z<sub>i</sub> ∈ {0, 1} and no interference (SUTVA).
 
@@ -889,7 +889,7 @@
 
 **Remember:** Weighting by p(x)/q(x) rewrites E<sub>p</sub>\[f(X)\] as E<sub>q</sub>\[f(X)p/q\], letting any covering proposal estimate target means.
 
-*True by definition.* Rank \#3989. MSC 62D05 (Sampling theory, sample surveys), 65C05. arXiv stat.CO, math.ST. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#1889. MSC 62D05 (Sampling theory, sample surveys), 65C05. arXiv stat.CO, math.ST. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Given a target density p and a proposal density q with q(x) &gt; 0 whenever f(x)p(x) ≠ 0, importance sampling draws X₁, …, X<sub>n</sub> \~ q and estimates E<sub>p</sub>\[f(X)\] by the weighted average (1/n) ∑ f(X<sub>i</sub>) p(X<sub>i</sub>)/q(X<sub>i</sub>).
 
@@ -908,7 +908,7 @@
 
 **Remember:** Equal untreated trends make double differencing across groups and time cancel additive hidden confounding.
 
-*True by definition.* Rank \#6508. MSC 62D20 (Causal inference from observational studies), 62P20. arXiv econ.EM, stat.ME. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#5998. MSC 62D20 (Causal inference from observational studies), 62P20. arXiv econ.EM, stat.ME. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Difference-in-differences (DiD) estimates the average treatment effect on the treated by contrasting the before-after change in the treated group against the before-after change in an untreated control group: (Ȳ<sub>1,post</sub> − Ȳ<sub>1,pre</sub>) − (Ȳ<sub>0,post</sub> − Ȳ<sub>0,pre</sub>).
 
@@ -927,7 +927,7 @@
 
 **Remember:** Assigning treatment at cutoff X ≥ c makes the jump in E\[Y \| X\] at c equal the local causal treatment effect.
 
-*True by definition.* Rank \#9250. MSC 62D20 (Causal inference from observational studies), 62G08. arXiv econ.EM, stat.ME. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#7400. MSC 62D20 (Causal inference from observational studies), 62G08. arXiv econ.EM, stat.ME. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In a sharp regression discontinuity design (RDD), treatment is assigned by a deterministic threshold rule Z = 1(X ≥ c) on a running variable X, and the local effect is estimated by the discontinuity lim<sub>x↓c</sub> E\[Y \| X = x\] − lim<sub>x↑c</sub> E\[Y \| X = x\].
 
@@ -946,7 +946,7 @@
 
 **Remember:** Combining m posterior imputations adds (1 + 1/m)B to within-variance W to restore valid confidence intervals.
 
-*Makes the theorem clean to state or prove.* Rank \#10655. MSC 62D10 (Missing data). arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#6511. MSC 62D10 (Missing data). arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Multiple imputation replaces missing entries with m independent draws from their posterior predictive distribution, computes complete-data estimates Q̂<sub>k</sub> and variances U<sub>k</sub> on each filled dataset, and combines them via Q̄ = (1/m) ∑ Q̂<sub>k</sub> and total variance T = W̄ + (1 + 1/m) B.
 
@@ -964,7 +964,7 @@
 
 **Remember:** Comparing complex-design variance to SRS defines Deff = 1 + (m − 1)ρ, giving exact effective sample size n/Deff.
 
-*Makes the theorem clean to state or prove.* Rank \#11219. MSC 62D05 (Sampling theory, sample surveys). arXiv stat.ME, stat.AP. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#4559. MSC 62D05 (Sampling theory, sample surveys). arXiv stat.ME, stat.AP. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The design effect Deff of a survey sampling plan is the ratio Var<sub>design</sub>(θ̂) / Var<sub>SRS</sub>(θ̂) of an estimator's variance under the actual design to its variance under simple random sampling of the same total sample size n.
 
@@ -982,7 +982,7 @@
 
 **Remember:** Missing completely at random makes observation independent of data, so complete cases keep the true law.
 
-*Rules out counterexamples.* Rank \#11665. MSC 62D10 (Missing data). arXiv stat.ME, stat.AP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#4411. MSC 62D10 (Missing data). arXiv stat.ME, stat.AP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Data are missing completely at random when whether values are missing is independent of all the data, including the values that would have been recorded.
 
@@ -1000,7 +1000,7 @@
 
 **Remember:** Dividing each sampled value by its inclusion probability gives an unbiased population total under any design.
 
-*True by definition.* Rank \#12286. MSC 62D05 (Sampling theory, sample surveys). arXiv stat.ME, stat.AP. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#8850. MSC 62D05 (Sampling theory, sample surveys). arXiv stat.ME, stat.AP. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Horvitz–Thompson estimator of a population total divides each sampled member’s value by its inclusion probability and adds the results. The inclusion probability of a member is its chance of entering the sample.
 
@@ -1018,7 +1018,7 @@
 
 **Remember:** Letting missingness depend only on observed data makes the missingness factor drop out of the observed likelihood.
 
-*Rules out counterexamples.* Rank \#12657. MSC 62D10 (Missing data), 62F10. arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#6122. MSC 62D10 (Missing data), 62F10. arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Data are missing at random (MAR) if the probability of the observed missingness pattern R given full data (Y<sub>obs</sub>, Y<sub>mis</sub>) depends only on the observed part Y<sub>obs</sub> and not on the unobserved values Y<sub>mis</sub>.
 
@@ -1036,7 +1036,7 @@
 
 **Remember:** Combining X<sub>n</sub> ⇒ X with Y<sub>n</sub> → c in probability gives joint (X<sub>n</sub>, Y<sub>n</sub>) ⇒ (X, c), validating plug-in scales.
 
-*True by definition.* Rank \#2111. MSC 62E20 (Asymptotic distribution theory in statistics), 60F05. arXiv math.ST, math.PR. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#1554. MSC 62E20 (Asymptotic distribution theory in statistics), 60F05. arXiv math.ST, math.PR. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** Slutsky's theorem states that if X<sub>n</sub> converges in distribution to X and Y<sub>n</sub> converges in probability to a constant c, then X<sub>n</sub> + Y<sub>n</sub> ⇒ X + c, X<sub>n</sub> Y<sub>n</sub> ⇒ cX, and X<sub>n</sub> / Y<sub>n</sub> ⇒ X/c (for c ≠ 0).
 
@@ -1054,7 +1054,7 @@
 
 **Remember:** Differentiability of g at θ turns √n(T<sub>n</sub> − θ) → N(0, σ²) into √n(g(T<sub>n</sub>) − g(θ)) → N(0, g'(θ)²σ²).
 
-*Makes the theorem clean to state or prove.* Rank \#2624. MSC 62E20 (Asymptotic distribution theory in statistics), 62F12. arXiv math.ST, stat.TH. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#1634. MSC 62E20 (Asymptotic distribution theory in statistics), 62F12. arXiv math.ST, stat.TH. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A map g is differentiable at θ if g(θ + h) − g(θ) = g'(θ)h + o(h); the delta method applies this local linearization to a sequence of estimators satisfying √n(T<sub>n</sub> − θ) → N(0, σ²) in distribution.
 
@@ -1072,7 +1072,7 @@
 
 **Remember:** Defining χ²(k) as the sum of k squared standard normals makes independent chi-squared variables add.
 
-*True by definition.* Rank \#3280. MSC 62E15 (Exact distribution theory in statistics), 60E05. arXiv math.ST, math.PR. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#752. MSC 62E15 (Exact distribution theory in statistics), 60E05. arXiv math.ST, math.PR. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For each positive integer k, the chi-squared law with k degrees of freedom is the law of ∑ⱼ Zⱼ² for k independent standard normal variables.
 
@@ -1088,7 +1088,7 @@
 
 **Remember:** Defining t(k) as Z/√(V/k) for independent normal Z and χ²(k) variable V gives the one-sample t law.
 
-*True by definition.* Rank \#4016. MSC 62E15 (Exact distribution theory in statistics), 62F03. arXiv math.ST. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#1018. MSC 62E15 (Exact distribution theory in statistics), 62F03. arXiv math.ST. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Student’s t with k degrees of freedom is the law of Z/√(V/k), with Z standard normal. Here V is independent of Z and chi-squared with k degrees of freedom, a sum of k squared standard normals.
 
@@ -1104,7 +1104,7 @@
 
 **Remember:** Taking K(t) = log E\[e<sup>tX</sup>\] makes independent sums add cumulants, with κ<sub>n</sub> = 0 for n ≥ 3 iff X is normal.
 
-*True by definition.* Rank \#4044. MSC 62E10 (Characterization and structure theory of statistical distributions), 60E10. arXiv math.ST, math.PR. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#3058. MSC 62E10 (Characterization and structure theory of statistical distributions), 60E10. arXiv math.ST, math.PR. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The cumulant-generating function of X is K<sub>X</sub>(t) = log E\[e<sup>tX</sup>\], and its Taylor coefficients κ<sub>n</sub> = K<sub>X</sub><sup>(n)</sup>(0) are the cumulants of X (with κ₁ = mean, κ₂ = variance, κ₃ = third central moment).
 
@@ -1123,7 +1123,7 @@
 
 **Remember:** Defining F as (X/d₁)/(Y/d₂) of independent chi-squares makes 1/F swap degrees of freedom and T² \~ F(1, n).
 
-*True by definition.* Rank \#7509. MSC 62E15 (Exact distribution theory in statistics), 60E05. arXiv math.ST. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2290. MSC 62E15 (Exact distribution theory in statistics), 60E05. arXiv math.ST. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The F law with degrees of freedom (d₁, d₂) is the law of the ratio (X/d₁)/(Y/d₂) of independent chi-squared variables with those degrees of freedom. Student’s t law with n degrees of freedom is the law of Z/√(V/n), with Z standard normal and V independent chi-squared with n degrees of freedom.
 
@@ -1139,7 +1139,7 @@
 
 **Remember:** Orthogonal rotation collapses ∑(Z<sub>i</sub> + μ<sub>i</sub>)² to depend only on k and λ = ‖μ‖², giving exact test power laws.
 
-*True by definition.* Rank \#9283. MSC 62E15 (Exact distribution theory in statistics), 62F03. arXiv math.ST, stat.TH. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6786. MSC 62E15 (Exact distribution theory in statistics), 62F03. arXiv math.ST, stat.TH. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For independent standard normal variables Z₁, …, Z<sub>k</sub> and means μ₁, …, μ<sub>k</sub>, the noncentral chi-squared distribution χ²<sub>k</sub>(λ) is the law of ∑ (Z<sub>i</sub> + μ<sub>i</sub>)² with noncentrality parameter λ = ∑ μ<sub>i</sub>².
 
@@ -1158,7 +1158,7 @@
 
 **Remember:** Thresholding f₁/f₀ maximizes power minus c times size pointwise, proving the Neyman–Pearson lemma.
 
-*True by definition.* Rank \#421. MSC 62F03 (Parametric hypothesis testing), 94A13. arXiv math.ST, cs.IT. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#963. MSC 62F03 (Parametric hypothesis testing), 94A13. arXiv math.ST, cs.IT. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Let f₀ and f₁ be the data densities under a fixed null and a fixed alternative. For c ≥ 0, the likelihood ratio cutoff test rejects where f₁ &gt; cf₀, accepts where f₁ &lt; cf₀, and may randomize on ties. Its size and power are its rejection probabilities under f₀ and f₁.
 
@@ -1176,7 +1176,7 @@
 
 **Remember:** Expanding −2 log Λ quadratically around an interior MLE collapses nested likelihood ratios to χ²<sub>d</sub> (Wilks).
 
-*True by definition.* Rank \#1295. MSC 62F05 (Asymptotic properties of parametric tests), 62F03. arXiv math.ST, stat.TH. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#2052. MSC 62F05 (Asymptotic properties of parametric tests), 62F03. arXiv math.ST, stat.TH. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For a nested null hypothesis Θ₀ ⊂ Θ of codimension d, the likelihood-ratio test statistic is −2 log Λ = 2\[ℓ(θ̂) − ℓ(θ̂₀)\], comparing the unrestricted and restricted maximum log-likelihoods.
 
@@ -1194,7 +1194,7 @@
 
 **Remember:** Collecting all parameters not rejected by level-α tests guarantees exact 1 − α coverage by duality.
 
-*True by definition.* Rank \#1688. MSC 62F25 (Parametric tolerance and confidence regions), 62F03. arXiv math.ST. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#3168. MSC 62F25 (Parametric tolerance and confidence regions), 62F03. arXiv math.ST. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The confidence set from a family of tests keeps every parameter value whose test of “this value is true” does not reject. So the set misses the true value exactly when the true value’s own test rejects.
 
@@ -1213,7 +1213,7 @@
 
 **Remember:** Minimizing ḡ<sub>n</sub>(θ)ᵀ W ḡ<sub>n</sub>(θ) for zero-mean moments gives consistent, efficient semiparametric GMM estimates.
 
-*True by definition.* Rank \#3297. MSC 62F10 (Point estimation), 62P20. arXiv econ.EM, math.ST. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#2127. MSC 62F10 (Point estimation), 62P20. arXiv econ.EM, math.ST. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Given moment conditions E\[g(X, θ₀)\] = 0, the generalized method of moments (GMM) estimator minimizes the weighted quadratic norm ḡ<sub>n</sub>(θ)ᵀ W<sub>n</sub> ḡ<sub>n</sub>(θ) of sample averages ḡ<sub>n</sub>(θ) = (1/n) ∑ g(X<sub>i</sub>, θ), reducing to Pearson's method of moments when the system is exactly identified.
 
@@ -1232,7 +1232,7 @@
 
 **Remember:** Defining the p-value as the smallest level whose nested test rejects bounds null false rejections by α.
 
-*True by definition.* Rank \#4063. MSC 62F03 (Parametric hypothesis testing), 62A01. arXiv math.ST. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#1854. MSC 62F03 (Parametric hypothesis testing), 62A01. arXiv math.ST. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Take nested rejection regions Rα that grow with α, with P(Rα) ≤ α for every null law P and R₁ the whole sample space. The p-value at x is the smallest level that rejects x, the infimum of all α with x in Rα.
 
@@ -1248,7 +1248,7 @@
 
 **Remember:** Switching from ½r² to linear δ(\|r\| − ½δ) caps the score at ±δ for minimax robustness under ε-contamination.
 
-*True by definition.* Rank \#4784. MSC 62F35 (Robustness and adaptive procedures (parametric inference)), 62G35. arXiv math.ST, stat.ME. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#4789. MSC 62F35 (Robustness and adaptive procedures (parametric inference)), 62G35. arXiv math.ST, stat.ME. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** For threshold δ &gt; 0, the Huber loss is L\_δ(r) = ½r² for \|r\| ≤ δ and δ(\|r\| − ½δ) for \|r\| &gt; δ, yielding a continuous, convex loss whose derivative ψ\_δ(r) = clip(r, −δ, δ) is bounded.
 
@@ -1267,7 +1267,7 @@
 
 **Remember:** Defining TV(P₀, P₁) as sup<sub>A</sub> \|P₁(A) − P₀(A)\| makes 1 − TV the exact minimum sum of testing errors.
 
-*True by definition.* Rank \#5690. MSC 62F03 (Parametric hypothesis testing), 62B10. arXiv math.ST. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5224. MSC 62F03 (Parametric hypothesis testing), 62B10. arXiv math.ST. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The total variation distance between laws P₀ and P₁ is the largest value of \|P₁(A) − P₀(A)\| over events A.
 
@@ -1283,7 +1283,7 @@
 
 **Remember:** Choosing a prior matching the exponential-family form turns Bayesian updating into adding counts and totals.
 
-*True by definition.* Rank \#5719. MSC 62F15 (Bayesian inference), 62E10, 97C30. arXiv math.ST, stat.ME. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#2600. MSC 62F15 (Bayesian inference), 62E10, 97C30. arXiv math.ST, stat.ME. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** For densities h(x) exp(η · T(x) − A(η)), the conjugate prior has density proportional to exp(η · χ − νA(η)), provided its integral is finite and positive. It looks like the likelihood of ν pseudo-observations whose statistics T add up to χ (our own).
 
@@ -1301,7 +1301,7 @@
 
 **Remember:** Testing U(θ̂₀)ᵀ I(θ̂₀)⁻¹ U(θ̂₀) evaluates the gradient only at the null fit yet matches the LRT asymptotically.
 
-*True by definition.* Rank \#5744. MSC 62F05 (Asymptotic properties of parametric tests), 62F03. arXiv math.ST, stat.TH. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#5814. MSC 62F05 (Asymptotic properties of parametric tests), 62F03. arXiv math.ST, stat.TH. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Rao's score test (or Lagrange multiplier test) evaluates the log-likelihood gradient U(θ̂₀) = ∇ℓ(θ̂₀) at the null-restricted MLE θ̂₀ and forms the quadratic statistic S = U(θ̂₀)ᵀ I(θ̂₀)⁻¹ U(θ̂₀).
 
@@ -1319,7 +1319,7 @@
 
 **Remember:** Weighting (θ̂ − θ₀) by estimated precision V̂⁻¹ gives a χ²<sub>d</sub> test using only the unrestricted model fit.
 
-*True by definition.* Rank \#6541. MSC 62F05 (Asymptotic properties of parametric tests), 62F03. arXiv math.ST, stat.TH. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1947. MSC 62F05 (Asymptotic properties of parametric tests), 62F03. arXiv math.ST, stat.TH. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Given an asymptotically normal unrestricted estimator θ̂ with estimated covariance V̂, the Wald test of H₀ : R(θ) = 0 uses the precision-weighted quadratic distance W = R(θ̂)ᵀ \[∇R(θ̂) V̂ ∇R(θ̂)ᵀ\]⁻¹ R(θ̂).
 
@@ -1337,7 +1337,7 @@
 
 **Remember:** Conditioning on total successes turns equal-probability Bernoulli counts into a parameter-free hypergeometric law.
 
-*True by definition.* Rank \#6579. MSC 62F03 (Parametric hypothesis testing), 62B05. arXiv math.ST. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#4892. MSC 62F03 (Parametric hypothesis testing), 62B05. arXiv math.ST. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Fisher’s upper-tail test compares two groups of fixed sizes and conditions on the total number of successes. It rejects when the conditional chance of at least the first group’s observed count is at most the chosen level (our own).
 
@@ -1353,7 +1353,7 @@
 
 **Remember:** Combining full θ̂ with leave-one-out average θ̄\_(·) via nθ̂ − (n − 1)θ̄\_(·) cancels O(1/n) bias identically.
 
-*True by definition.* Rank \#7544. MSC 62F40 (Bootstrap, jackknife and other resampling methods), 62G09. arXiv math.ST, stat.ME. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#5781. MSC 62F40 (Bootstrap, jackknife and other resampling methods), 62G09. arXiv math.ST, stat.ME. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Given an estimator θ̂ on n observations and leave-one-out estimates θ̂\_(−i) dropping observation i, the Quenouille–Tukey jackknife estimator is θ̂<sub>jack</sub> = nθ̂ − (n − 1)θ̄\_(·), with variance estimate ((n − 1)/n) ∑ (θ̂\_(−i) − θ̄\_(·))².
 
@@ -1372,7 +1372,7 @@
 
 **Remember:** A data-and-parameter pivot with a θ-free law inverts fixed quantiles into exact confidence regions.
 
-*True by definition.* Rank \#8512. MSC 62F25 (Parametric tolerance and confidence regions). arXiv math.ST. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#7934. MSC 62F25 (Parametric tolerance and confidence regions). arXiv math.ST. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A pivot is a function of data and parameter whose law is the same for every parameter value. The confidence set keeps every parameter value that puts the observed pivot in a fixed acceptance region. It covers the true parameter exactly when the pivot at that parameter lands in the region.
 
@@ -1388,7 +1388,7 @@
 
 **Remember:** Collecting all θ with posterior density π(θ \| x) ≥ c produces the minimum-volume credible region of mass γ.
 
-*True by definition.* Rank \#10048. MSC 62F15 (Bayesian inference), 62F25. arXiv math.ST, stat.ME. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#6333. MSC 62F15 (Bayesian inference), 62F25. arXiv math.ST, stat.ME. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A γ-credible region C satisfies P(θ ∈ C \| x) = γ under the posterior distribution; a highest posterior density (HPD) region chooses C = {θ : π(θ \| x) ≥ c\_γ} for the threshold c\_γ achieving posterior mass γ.
 
@@ -1406,7 +1406,7 @@
 
 **Remember:** Beta(a, b) as a uniform order statistic converts binomial tail equations into exact Clopper–Pearson quantiles.
 
-*True by definition.* Rank \#10074. MSC 62F25 (Parametric tolerance and confidence regions), 62F03. arXiv math.ST. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#5353. MSC 62F25 (Parametric tolerance and confidence regions), 62F03. arXiv math.ST. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For positive integers a and b, Beta(a, b) is the law of the ath smallest of a + b − 1 independent uniform draws on \[0, 1\].
 
@@ -1426,7 +1426,7 @@
 
 **Remember:** Requiring an interior null avoids boundary truncation that breaks Wilks' chi-squared likelihood-ratio law.
 
-*Rules out counterexamples.* Rank \#11238. MSC 62F03 (Parametric hypothesis testing). arXiv math.ST. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#8369. MSC 62F03 (Parametric hypothesis testing). arXiv math.ST. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The likelihood ratio statistic is twice the gap between the largest log likelihood over the allowed means and the log likelihood at the null mean. A null mean is interior if an open interval around it lies among the allowed means. At a boundary null, the fitted mean can move only one way (our own).
 
@@ -1445,7 +1445,7 @@
 
 **Remember:** Defining unbiasedness by P\_θ(T ≤ θ) ≥ ½ and P\_θ(T ≥ θ) ≥ ½ makes it invariant under monotone maps.
 
-*True by definition.* Rank \#11256. MSC 62F10 (Point estimation). arXiv stat.TH. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2860. MSC 62F10 (Point estimation). arXiv stat.TH. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An estimator T is median-unbiased if, for every true value θ, both Pθ(T ≤ θ) and Pθ(T ≥ θ) are at least one half.
 
@@ -1461,7 +1461,7 @@
 
 **Remember:** Requiring P<sub>X</sub>(F(I(X)) ≥ p) ≥ 1 − α separates sampling confidence (1 − α) from population coverage content (p).
 
-*True by definition.* Rank \#11680. MSC 62F25 (Parametric tolerance and confidence regions), 62G15. arXiv math.ST, stat.ME. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
+*True by definition.* Rank \#8447. MSC 62F25 (Parametric tolerance and confidence regions), 62G15. arXiv math.ST, stat.ME. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A (p, 1 − α) tolerance interval I(X) constructed from a random sample X satisfies P<sub>X</sub>(F(I(X)) ≥ p) ≥ 1 − α: with sampling confidence at least 1 − α, the random interval covers at least a proportion p of the underlying population.
 
@@ -1480,7 +1480,7 @@
 
 **Remember:** Defining the Bayes factor as p(x \| M₁)/p(x \| M₀) multiplies prior odds into posterior odds cleanly.
 
-*True by definition.* Rank \#12298. MSC 62F15 (Bayesian inference), 62F03. arXiv stat.TH, math.ST. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#4450. MSC 62F15 (Bayesian inference), 62F03. arXiv stat.TH, math.ST. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Bayes factor comparing models M₁ and M₀ on data x is the ratio of their marginal (prior-integrated) likelihoods BF₁₀ = p(x \| M₁)/p(x \| M₀), where p(x \| M<sub>i</sub>) = ∫ p(x \| θ, M<sub>i</sub>) π<sub>i</sub>(θ) dθ.
 
@@ -1499,7 +1499,7 @@
 
 **Remember:** Drawing with replacement from the empirical CDF F̂<sub>n</sub> approximates any statistic's sampling law by plug-in.
 
-*True by definition.* Rank \#1320. MSC 62G09 (Nonparametric statistical resampling methods), 62F40, 65C20. arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#934. MSC 62G09 (Nonparametric statistical resampling methods), 62F40, 65C20. arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Given a sample X₁, …, X<sub>n</sub> with empirical distribution F̂<sub>n</sub>, Efron's nonparametric bootstrap draws independent resamples X₁\*, …, X<sub>n</sub>\* from F̂<sub>n</sub> and uses the distribution of T(X\*) − T(X) to approximate T(X) − θ(F).
 
@@ -1517,7 +1517,7 @@
 
 **Remember:** Minimizing check loss ρ\_τ(u) = u(τ − 1(u &lt; 0)) turns conditional τ-quantile regression into a linear program.
 
-*True by definition.* Rank \#4086. MSC 62G08 (Nonparametric regression and quantile regression), 62J05. arXiv stat.ME, econ.EM. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#3920. MSC 62G08 (Nonparametric regression and quantile regression), 62J05. arXiv stat.ME, econ.EM. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For τ ∈ (0, 1), Koenker–Bassett quantile regression estimates conditional τ-quantiles Q\_τ(Y \| X = x) = xᵀβ(τ) by minimizing ∑ ρ\_τ(Y<sub>i</sub> − x<sub>i</sub>ᵀβ) under the asymmetric check loss ρ\_τ(u) = u(τ − 1(u &lt; 0)).
 
@@ -1536,7 +1536,7 @@
 
 **Remember:** Taking sup<sub>x</sub> \|F̂<sub>n</sub>(x) − F(x)\| makes the null test law completely free of continuous F via F(X) \~ Unif(0,1).
 
-*True by definition.* Rank \#4818. MSC 62G10 (Nonparametric hypothesis testing), 62G30. arXiv math.ST, stat.TH. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2226. MSC 62G10 (Nonparametric hypothesis testing), 62G30. arXiv math.ST, stat.TH. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For an empirical distribution function F̂<sub>n</sub> and a continuous reference CDF F, the one-sample Kolmogorov–Smirnov statistic is the uniform distance D<sub>n</sub> = sup<sub>x</sub> \|F̂<sub>n</sub>(x) − F(x)\|.
 
@@ -1554,7 +1554,7 @@
 
 **Remember:** Integrating E\[(f̂<sub>n</sub> − f)²\] splits KDE error into O(h⁴) bias² + O((nh)⁻¹) variance, pinning h\* ≍ n<sup>-1/5</sup>.
 
-*True by definition.* Rank \#7568. MSC 62G07 (Density estimation), 62G20. arXiv math.ST, stat.ME. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#5109. MSC 62G07 (Density estimation), 62G20. arXiv math.ST, stat.ME. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The mean integrated squared error (MISE) of a density estimator f̂<sub>n</sub> is E\[∫ (f̂<sub>n</sub>(x) − f(x))² dx\] = ∫ Bias²(f̂<sub>n</sub>(x)) dx + ∫ Var(f̂<sub>n</sub>(x)) dx.
 
@@ -1573,7 +1573,7 @@
 
 **Remember:** Including the observed score among permuted scores makes exchangeability yield exact finite-sample validity.
 
-*Rules out counterexamples.* Rank \#8534. MSC 62G10 (Nonparametric hypothesis testing). arXiv stat.ME. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#7893. MSC 62G10 (Nonparametric hypothesis testing). arXiv stat.ME. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Monte Carlo p-value compares an observed score with one score per simulation. It is the fraction of all these scores, the observed one included, that are at least as large as the observed score.
 
@@ -1592,7 +1592,7 @@
 
 **Remember:** Fitting local weighted constants or lines adapts to any smooth curve m(x), with local lines fixing edge bias.
 
-*True by definition.* Rank \#8561. MSC 62G08 (Nonparametric regression and quantile regression). arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#4375. MSC 62G08 (Nonparametric regression and quantile regression). arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Nadaraya–Watson kernel regression estimates m(x) = E\[Y \| X = x\] by the locally weighted average ∑ K((x − X<sub>i</sub>)/h) Y<sub>i</sub> / ∑ K((x − X<sub>i</sub>)/h), while local polynomial regression (LOESS) fits a weighted degree-p polynomial around each x.
 
@@ -1611,7 +1611,7 @@
 
 **Remember:** Integrating (F̂<sub>n</sub> − F)² w(F) dF yields distribution-free Cramér–von Mises tests with explicit bridge eigenvalues.
 
-*True by definition.* Rank \#9309. MSC 62G10 (Nonparametric hypothesis testing), 62G30. arXiv math.ST, math.PR. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#4049. MSC 62G10 (Nonparametric hypothesis testing), 62G30. arXiv math.ST, math.PR. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Given empirical CDF F̂<sub>n</sub> and continuous null CDF F\*, the Cramér–von Mises statistic is n ∫ (F̂<sub>n</sub>(x) − F\*(x))² dF\*(x), and the Anderson–Darling statistic weights the integrand by \[F\*(x)(1 − F\*(x))\]⁻¹ to emphasize the tails.
 
@@ -1630,7 +1630,7 @@
 
 **Remember:** Taking the median of pairwise slopes (Y<sub>j</sub> − Y<sub>i</sub>)/(X<sub>j</sub> − X<sub>i</sub>) zeroes Kendall's τ and resists 29.3% outliers.
 
-*True by definition.* Rank \#9339. MSC 62G35 (Nonparametric robustness), 62G08. arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#7546. MSC 62G35 (Nonparametric robustness), 62G08. arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Given planar points (X₁, Y₁), …, (X<sub>n</sub>, Y<sub>n</sub>), the Theil–Sen estimator sets the slope β̂ to the median of all pairwise slopes (Y<sub>j</sub> − Y<sub>i</sub>)/(X<sub>j</sub> − X<sub>i</sub>) for X<sub>j</sub> ≠ X<sub>i</sub>, and the intercept to median(Y<sub>i</sub> − β̂ X<sub>i</sub>).
 
@@ -1649,7 +1649,7 @@
 
 **Remember:** Inverting the Wilcoxon signed-rank test gives median{(X<sub>i</sub> + X<sub>j</sub>)/2}, with 29.3% breakdown and 3/π efficiency.
 
-*True by definition.* Rank \#10100. MSC 62G35 (Nonparametric robustness), 62G05. arXiv math.ST, stat.ME. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#7495. MSC 62G35 (Nonparametric robustness), 62G05. arXiv math.ST, stat.ME. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** For a sample X₁, …, X<sub>n</sub>, the one-sample Hodges–Lehmann location estimator is the median of all Walsh averages (X<sub>i</sub> + X<sub>j</sub>)/2 over 1 ≤ i ≤ j ≤ n (and in two samples, the median of all pairwise differences X<sub>i</sub> − Y<sub>j</sub>).
 
@@ -1667,7 +1667,7 @@
 
 **Remember:** Weighting sorted data ∑ c<sub>i</sub> X\_(i) unifies means, medians, and α-trimmed means with breakdown point α.
 
-*True by definition.* Rank \#10680. MSC 62G30 (Order statistics; empirical distribution functions), 62G35. arXiv math.ST, stat.ME. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#8536. MSC 62G30 (Order statistics; empirical distribution functions), 62G35. arXiv math.ST, stat.ME. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** An L-estimator is a linear combination T<sub>n</sub> = ∑<sub>i=1</sub><sup>n</sup> c<sub>n,i</sub> X\_(i) of the order statistics X\_(1) ≤ ⋯ ≤ X\_(n), commonly generated by a weight function J(u) on \[0, 1\] via ∫₀¹ J(u) F̂<sub>n</sub>⁻¹(u) du.
 
@@ -1686,7 +1686,7 @@
 
 **Remember:** Convolving the empirical point masses with a scaled kernel K<sub>h</sub> gives a smooth density with explicit bias-variance.
 
-*True by definition.* Rank \#11273. MSC 62G07 (Density estimation). arXiv math.ST, stat.ME. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#7530. MSC 62G07 (Density estimation). arXiv math.ST, stat.ME. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Given observations X₁, …, X<sub>n</sub>, a kernel K integrating to 1, and bandwidth h &gt; 0, the Parzen–Rosenblatt kernel density estimator is f̂<sub>h</sub>(x) = (1/(nh)) ∑ K((x − X<sub>i</sub>)/h).
 
@@ -1705,7 +1705,7 @@
 
 **Remember:** Check loss q(x − t)₊ + (1 − q)(t − x)₊ makes the sample q-quantile an exact convex minimizer.
 
-*True by definition.* Rank \#12306. MSC 62G30 (Order statistics; empirical distribution functions), 62G08. arXiv cs.LG, stat.TH. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#9158. MSC 62G30 (Order statistics; empirical distribution functions), 62G08. arXiv cs.LG, stat.TH. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For 0 &lt; q &lt; 1, the check loss at threshold t charges q(x − t) for an observation x ≥ t and (1 − q)(t − x) for x &lt; t. A sample q-quantile is a value t with at most a fraction q of the sample below t. At least a fraction q of the sample must also be at or below t.
 
@@ -1724,7 +1724,7 @@
 
 **Remember:** Averaging a symmetric kernel over distinct k-tuples avoids diagonal bias and gives unbiased U-statistics.
 
-*Rules out counterexamples.* Rank \#12475. MSC 62G05 (Nonparametric estimation). arXiv stat.TH. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#9186. MSC 62G05 (Nonparametric estimation). arXiv stat.TH. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A U-statistic estimates the mean of a symmetric function of k independent draws. It averages that function over all sets of k distinct sample indices.
 
@@ -1740,7 +1740,7 @@
 
 **Remember:** Calling X multivariate normal iff every linear projection aᵀX is univariate normal makes affine closure instant.
 
-*True by definition.* Rank \#841. MSC 62H05 (Characterization and structure theory for multivariate probability distributions; copulas), 60E05. arXiv math.ST, math.PR. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#1368. MSC 62H05 (Characterization and structure theory for multivariate probability distributions; copulas), 60E05. arXiv math.ST, math.PR. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A random vector X in ℝᵈ is multivariate normal if every scalar linear combination aᵀX (for a ∈ ℝᵈ) has a univariate normal distribution (allowing degenerate point masses of variance 0).
 
@@ -1758,7 +1758,7 @@
 
 **Remember:** Choosing orthogonal unit directions of maximal projected variance reduces PCA to eigenvectors of the covariance.
 
-*True by definition.* Rank \#1065. MSC 62H25 (Factor analysis and principal components; correspondence analysis), 62H10. arXiv stat.ME, stat.ML. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#898. MSC 62H25 (Factor analysis and principal components; correspondence analysis), 62H10. arXiv stat.ME, stat.ML. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Principal component analysis defines successive unit vectors v₁, …, v<sub>k</sub> orthogonal to previous ones that maximize the projected variance vᵀΣv (equivalently minimizing average squared perpendicular reconstruction error).
 
@@ -1777,7 +1777,7 @@
 
 **Remember:** Minimizing ½‖w‖² subject to y<sub>i</sub>(wᵀx<sub>i</sub> + b) ≥ 1 yields a convex dual built solely from support-vector kernels.
 
-*True by definition.* Rank \#1709. MSC 62H30 (Classification and discrimination; cluster analysis (statistical aspects)), 68T05. arXiv stat.ML, cs.LG. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#1612. MSC 62H30 (Classification and discrimination; cluster analysis (statistical aspects)), 68T05. arXiv stat.ML, cs.LG. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A hard-margin support vector machine (SVM) seeks a hyperplane wᵀx + b = 0 maximizing the geometric margin 2/‖w‖ separating labeled classes y<sub>i</sub> ∈ {−1, +1}, equivalently minimizing ½‖w‖² subject to y<sub>i</sub>(wᵀx<sub>i</sub> + b) ≥ 1 (with hinge slacks in the soft-margin case).
 
@@ -1796,7 +1796,7 @@
 
 **Remember:** Factoring p(x) = ∏ p(x<sub>v</sub> \| x<sub>pa(v)</sub>) along a DAG equates the local Markov property with global d-separation.
 
-*True by definition.* Rank \#2129. MSC 62H22 (Probabilistic graphical models), 62D20. arXiv stat.ML, cs.AI. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#1109. MSC 62H22 (Probabilistic graphical models), 62D20. arXiv stat.ML, cs.AI. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A Bayesian network pairs a directed acyclic graph (DAG) G with a joint distribution that factors recursively along parents as p(x₁, …, x<sub>d</sub>) = ∏<sub>v</sub> p(x<sub>v</sub> \| x<sub>pa(v)</sub>).
 
@@ -1815,7 +1815,7 @@
 
 **Remember:** Inverting Σ to Ω = Σ⁻¹ makes Ω<sub>ij</sub> = 0 equivalent to X<sub>i</sub> ⊥ X<sub>j</sub> given all remaining Gaussian coordinates.
 
-*True by definition.* Rank \#3322. MSC 62H05 (Characterization and structure theory for multivariate probability distributions; copulas), 62H22. arXiv math.ST, stat.ML. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4888. MSC 62H05 (Characterization and structure theory for multivariate probability distributions; copulas), 62H22. arXiv math.ST, stat.ML. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a nondegenerate multivariate normal vector X \~ N(μ, Σ), the precision (or concentration) matrix is Ω = Σ⁻¹, which appears directly as the quadratic-form coefficients in the log-density −½(x − μ)ᵀ Ω (x − μ).
 
@@ -1834,7 +1834,7 @@
 
 **Remember:** Minimizing ∑‖x − μ<sub>j</sub>‖² forces Voronoi clusters and mean centers, making Lloyd's steps strictly descend.
 
-*True by definition.* Rank \#4106. MSC 62H30 (Classification and discrimination; cluster analysis (statistical aspects)), 91C20. arXiv stat.ML, cs.LG. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#1698. MSC 62H30 (Classification and discrimination; cluster analysis (statistical aspects)), 91C20. arXiv stat.ML, cs.LG. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The k-means clustering objective partitions observations x₁, …, x<sub>n</sub> ∈ ℝ<sup>d</sup> into k clusters C₁, …, C<sub>k</sub> with centers μ₁, …, μ<sub>k</sub> minimizing total within-cluster squared Euclidean distance ∑<sub>j=1</sub><sup>k</sup> ∑<sub>x<sub>i</sub> ∈ C<sub>j</sub></sub> ‖x<sub>i</sub> − μ<sub>j</sub>‖².
 
@@ -1853,7 +1853,7 @@
 
 **Remember:** Forming T² = n(X̄ − μ₀)ᵀ S⁻¹ (X̄ − μ₀) cancels unknown Σ, yielding an exact F<sub>p, n−p</sub> multivariate mean test.
 
-*True by definition.* Rank \#4847. MSC 62H10 (Multivariate distribution of statistics), 62H15. arXiv math.ST, stat.ME. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4485. MSC 62H10 (Multivariate distribution of statistics), 62H15. arXiv math.ST, stat.ME. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For n i.i.d. observations from N<sub>p</sub>(μ, Σ) with sample mean X̄ and sample covariance S, Hotelling's T² statistic is T² = n (X̄ − μ₀)ᵀ S⁻¹ (X̄ − μ₀), generalizing the squared univariate Student t-statistic to p dimensions.
 
@@ -1872,7 +1872,7 @@
 
 **Remember:** Whitening X and Y reduces maximizing Corr(aᵀX, bᵀY) to the singular values of Σ<sub>XX</sub><sup>-1/2</sup> Σ<sub>XY</sub> Σ<sub>YY</sub><sup>-1/2</sup>.
 
-*True by definition.* Rank \#4875. MSC 62H20 (Measures of association (correlation, canonical correlation, etc.)). arXiv math.ST, stat.ME. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#2498. MSC 62H20 (Measures of association (correlation, canonical correlation, etc.)). arXiv math.ST, stat.ME. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Given random vectors X ∈ ℝ<sup>p</sup> and Y ∈ ℝ<sup>q</sup>, canonical correlation analysis (CCA) sequentially seeks unit-variance linear combinations U<sub>k</sub> = a<sub>k</sub>ᵀ X and V<sub>k</sub> = b<sub>k</sub>ᵀ Y uncorrelated with earlier pairs that maximize Corr(U<sub>k</sub>, V<sub>k</sub>).
 
@@ -1890,7 +1890,7 @@
 
 **Remember:** Modeling X = μ + ΛF + ε with diagonal Cov(ε) = Ψ splits Σ = ΛΛᵀ + Ψ into shared factors and unique noise.
 
-*True by definition.* Rank \#5768. MSC 62H25 (Factor analysis and principal components; correspondence analysis). arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#3465. MSC 62H25 (Factor analysis and principal components; correspondence analysis). arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The k-factor model represents observed variables as X = μ + Λ F + ε, where F ∈ ℝ<sup>k</sup> are uncorrelated unit-variance latent common factors, Λ is the p × k loading matrix, and ε has diagonal covariance Ψ of unique variances.
 
@@ -1909,7 +1909,7 @@
 
 **Remember:** Replacing scalar sums of squares by matrices H and E reduces multivariate group comparison to eigenvalues of E⁻¹H.
 
-*True by definition.* Rank \#7599. MSC 62H15 (Hypothesis testing in multivariate analysis), 62J10. arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#6110. MSC 62H15 (Hypothesis testing in multivariate analysis), 62J10. arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Multivariate analysis of variance (MANOVA) partitions the total p × p sum-of-squares-and-cross-products matrix T = H + E into between-group hypothesis scatter H and within-group error scatter E to test equality of group mean vectors μ₁ = ⋯ = μ<sub>g</sub>.
 
@@ -1928,7 +1928,7 @@
 
 **Remember:** Correlating residuals after regressing out Z removes linear bias and equals Gaussian conditional correlation.
 
-*True by definition.* Rank \#9366. MSC 62H20 (Measures of association (correlation, canonical correlation, etc.)), 62J05. arXiv math.ST, stat.ME. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#5712. MSC 62H20 (Measures of association (correlation, canonical correlation, etc.)), 62J05. arXiv math.ST, stat.ME. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The partial correlation ρ<sub>XY·Z</sub> between X and Y controlling for a vector Z is the Pearson correlation between the linear regression residuals e<sub>X</sub> = X − Proj<sub>Z</sub>(X) and e<sub>Y</sub> = Y − Proj<sub>Z</sub>(Y).
 
@@ -1946,7 +1946,7 @@
 
 **Remember:** Putting f(θ) ∝ exp(κ cos(θ − μ)) makes the sample mean direction the exact MLE and maximizes entropy on the circle.
 
-*True by definition.* Rank \#10126. MSC 62H11 (Directional data; spatial statistics), 62E10. arXiv math.ST, stat.ME. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4862. MSC 62H11 (Directional data; spatial statistics), 62E10. arXiv math.ST, stat.ME. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The von Mises distribution on the circle \[−π, π) has density f(θ; μ, κ) = exp(κ cos(θ − μ)) / (2π I₀(κ)), where μ is the mean direction, κ ≥ 0 is concentration, and I₀ is the modified Bessel function.
 
@@ -1965,7 +1965,7 @@
 
 **Remember:** Writing log μ<sub>ijk</sub> as main plus interaction terms turns multiway table independence into Poisson GLM subspaces.
 
-*True by definition.* Rank \#10155. MSC 62H17 (Contingency tables), 62J12. arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#8017. MSC 62H17 (Contingency tables), 62J12. arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A hierarchical log-linear model for a multiway contingency table expresses log expected cell counts log μ<sub>ijk…</sub> as a sum of main effects and interaction terms, where omitting an interaction term encodes conditional independence.
 
@@ -1984,7 +1984,7 @@
 
 **Remember:** The weighted Rayleigh quotient (N/S₀)(zᵀWz)/(zᵀz) turns any spatial graph W into a scale-free correlation test.
 
-*True by definition.* Rank \#10706. MSC 62H11 (Directional data; spatial statistics), 62M30. arXiv stat.ME, stat.AP. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8164. MSC 62H11 (Directional data; spatial statistics), 62M30. arXiv stat.ME, stat.AP. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Given observations x₁, …, x<sub>N</sub> with deviations z<sub>i</sub> = x<sub>i</sub> − x̄ and spatial weight matrix W = (w<sub>ij</sub>) summing to S₀ = ∑<sub>i,j</sub> w<sub>ij</sub>, Moran's I is I = (N / S₀) · (zᵀ W z) / (zᵀ z).
 
@@ -2003,7 +2003,7 @@
 
 **Remember:** Maximizing (wᵀ(μ₁ − μ₀))² / (wᵀΣ<sub>W</sub> w) solves linear discriminant analysis in closed form via Σ<sub>W</sub>⁻¹(μ₁ − μ₀).
 
-*True by definition.* Rank \#11289. MSC 62H30 (Classification and discrimination; cluster analysis (statistical aspects)). arXiv stat.ML, stat.ME. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5853. MSC 62H30 (Classification and discrimination; cluster analysis (statistical aspects)). arXiv stat.ML, stat.ME. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Fisher's linear discriminant seeks the projection vector w maximizing the separation ratio (wᵀ(μ₁ − μ₀))² / (wᵀΣ<sub>W</sub> w) of squared projected mean difference to within-class variance.
 
@@ -2021,7 +2021,7 @@
 
 **Remember:** Relaxing binary cluster labels to u<sub>ij</sub> ∈ \[0, 1\] with fuzzifier m &gt; 1 yields closed-form alternating updates.
 
-*True by definition.* Rank \#11697. MSC 62H86 (Multivariate analysis and fuzziness), 62H30. arXiv stat.ML, cs.LG. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#7025. MSC 62H86 (Multivariate analysis and fuzziness), 62H30. arXiv stat.ML, cs.LG. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Fuzzy c-means minimizes ∑<sub>i</sub> ∑j u{ij}<sup>m</sup> ‖x<sub>i</sub> − c<sub>j</sub>‖² over cluster centers c<sub>j</sub> and soft memberships u<sub>ij</sub> ∈ \[0, 1\] satisfying ∑j u{ij} = 1, with fuzzifier exponent m &gt; 1 (reducing to hard k-means as m ↓ 1).
 
@@ -2040,7 +2040,7 @@
 
 **Remember:** Measuring squared distance as (x − μ)ᵀΣ⁻¹(x − μ) whitens correlations and stays invariant under affine maps.
 
-*True by definition.* Rank \#12669. MSC 62H10 (Multivariate distribution of statistics), 62H30, 97C40. arXiv math.ST, stat.ME. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#5834. MSC 62H10 (Multivariate distribution of statistics), 62H30, 97C40. arXiv math.ST, stat.ME. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a distribution with mean μ and positive definite covariance Σ, the Mahalanobis distance of x from μ is √((x − μ)ᵀΣ⁻¹(x − μ)), the Euclidean norm of the whitened vector Σ⁻¹/²(x − μ).
 
@@ -2058,7 +2058,7 @@
 
 **Remember:** Normalizing independent unit-scale gammas makes Dirichlet laws closed under merging coordinates.
 
-*True by definition.* Rank \#13147. MSC 62H05 (Characterization and structure theory for multivariate probability distributions; copulas), 62E15. arXiv math.ST, math.PR. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#4290. MSC 62H05 (Characterization and structure theory for multivariate probability distributions; copulas), 62E15. arXiv math.ST, math.PR. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Take independent gamma variables Y₁, …, Yₖ with positive shapes α₁, …, αₖ and common scale 1. The Dirichlet law with these parameters is the distribution of (Y₁/S, …, Yₖ/S), where S is their sum.
 
@@ -2074,7 +2074,7 @@
 
 **Remember:** Projecting y orthogonally onto the column span makes OLS minimum variance among linear unbiased fits.
 
-*True by definition.* Rank \#671. MSC 62J05 (Linear regression; mixed models), 62F10, 93E24. arXiv math.ST. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#962. MSC 62J05 (Linear regression; mixed models), 62F10, 93E24. arXiv math.ST. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The least squares fit projects the response onto the span of the predictor columns, leaving an error vector perpendicular to that span.
 
@@ -2090,7 +2090,7 @@
 
 **Remember:** Controlling expected false-discovery share E\[V/max(R,1)\] instead of FWER scales power to thousands of tests.
 
-*Makes the theorem clean to state or prove.* Rank \#1731. MSC 62J15 (Paired and multiple comparisons; multiple testing), 62F03. arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#2706. MSC 62J15 (Paired and multiple comparisons; multiple testing), 62F03. arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** For m simultaneous tests with V false rejections among R total rejections, the false discovery rate is FDR = E\[V / max(R, 1)\], the expected proportion of rejected hypotheses that are true nulls.
 
@@ -2108,7 +2108,7 @@
 
 **Remember:** Projecting a Gaussian vector onto orthogonal subspaces gives independent chi-squared sums of squares.
 
-*Rules out counterexamples.* Rank \#2647. MSC 62J10 (Analysis of variance and covariance (ANOVA)). arXiv math.ST. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Rules out counterexamples.* Rank \#3560. MSC 62J10 (Analysis of variance and covariance (ANOVA)). arXiv math.ST. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Orthogonal sums of squares are the squared lengths of the projections of one observation vector onto mutually orthogonal subspaces of positive dimension.
 
@@ -2124,7 +2124,7 @@
 
 **Remember:** Adding λ‖β‖₂² shifts every eigenvalue of XᵀX up by λ &gt; 0, making collinear normal equations uniquely invertible.
 
-*True by definition.* Rank \#4133. MSC 62J07 (Ridge regression; shrinkage estimators (Lasso)), 62J05. arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#4758. MSC 62J07 (Ridge regression; shrinkage estimators (Lasso)), 62J05. arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For penalty λ &gt; 0, ridge regression minimizes the penalized sum of squares ‖y − Xβ‖₂² + λ‖β‖₂², yielding the closed-form estimator β̂\_λ = (XᵀX + λI)⁻¹Xᵀy.
 
@@ -2142,7 +2142,7 @@
 
 **Remember:** Comparing sorted p\_(k) against α/(m + 1 − k) keeps union-bound FWER ≤ α under any dependence with more power.
 
-*True by definition.* Rank \#4911. MSC 62J15 (Paired and multiple comparisons; multiple testing). arXiv math.ST, stat.ME. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
+*True by definition.* Rank \#2701. MSC 62J15 (Paired and multiple comparisons; multiple testing). arXiv math.ST, stat.ME. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** Given m p-values sorted as p\_(1) ≤ ⋯ ≤ p\_(m), the Holm–Bonferroni step-down method rejects H\_(1), …, H\_(k−1) up to the first index k with p\_(k) &gt; α / (m + 1 − k), strictly relaxing Bonferroni's flat cutoff α/m.
 
@@ -2160,7 +2160,7 @@
 
 **Remember:** Linearizing f(x<sub>i</sub>; θ) by Jacobian J solves nonlinear least squares via OLS steps with variance σ²(JᵀJ)⁻¹.
 
-*True by definition.* Rank \#5793. MSC 62J02 (General nonlinear regression), 65K10. arXiv stat.ME, math.NA. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#3939. MSC 62J02 (General nonlinear regression), 65K10. arXiv stat.ME, math.NA. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Nonlinear least squares estimates θ ∈ ℝ<sup>p</sup> in Y<sub>i</sub> = f(x<sub>i</sub>; θ) + ε<sub>i</sub> by minimizing ∑ (Y<sub>i</sub> − f(x<sub>i</sub>; θ))². Starting from θ<sup>(k)</sup>, the Gauss–Newton step replaces f by its tangent approximation f(θ<sup>(k)</sup>) + J<sub>k</sub>(θ − θ<sup>(k)</sup>) and solves the resulting linear least squares problem.
 
@@ -2179,7 +2179,7 @@
 
 **Remember:** Defining D = 2φ\[ℓ<sub>sat</sub> − ℓ(μ̂)\] turns Gaussian RSS into a KL-based goodness-of-fit statistic for every GLM.
 
-*True by definition.* Rank \#5821. MSC 62J12 (Generalized linear models (logistic models)). arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#3830. MSC 62J12 (Generalized linear models (logistic models)). arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** In a generalized linear model with dispersion φ, the deviance of fitted means μ̂ is D(y; μ̂) = 2φ \[ℓ(y; y) − ℓ(μ̂; y)\], twice the log-likelihood gap between the saturated model (one parameter per observation) and the fitted model.
 
@@ -2198,7 +2198,7 @@
 
 **Remember:** Projecting errors onto the (n − p)-dimensional orthogonal complement makes RSS/(n − p) unbiased for σ².
 
-*True by definition. Confidence: medium.* Rank \#6599. MSC 62J05 (Linear regression; mixed models), 62F10. arXiv math.ST. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition. Confidence: medium.* Rank \#3178. MSC 62J05 (Linear regression; mixed models), 62F10. arXiv math.ST. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For n observations and a predictor span of dimension p, the residual degrees of freedom are n − p. This is the dimension of the space perpendicular to the predictor span.
 
@@ -2214,7 +2214,7 @@
 
 **Remember:** Projecting out other predictors turns a multiple regression coefficient into a simple regression of residuals.
 
-*True by definition.* Rank \#8585. MSC 62J05 (Linear regression; mixed models), 62F10. arXiv math.ST. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#7519. MSC 62J05 (Linear regression; mixed models), 62F10. arXiv math.ST. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Partialling out the other predictors from a variable replaces it by its least squares residual on them, the part perpendicular to their span. The response residual and the predictor residual are the results for the response and for the selected predictor.
 
@@ -2233,7 +2233,7 @@
 
 **Remember:** Bounding max \|Ȳ<sub>i</sub> − Ȳj\|/SE by studentized range q{k, ν, α} covers every pairwise mean gap at exact level 1 − α.
 
-*True by definition.* Rank \#9391. MSC 62J15 (Paired and multiple comparisons; multiple testing), 62J10. arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#6789. MSC 62J15 (Paired and multiple comparisons; multiple testing), 62J10. arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Tukey's honestly significant difference (HSD) procedure forms simultaneous confidence intervals (Ȳ<sub>i</sub> − Ȳj) ± (q{k, ν, α}/√2) s √(2/n) using the upper α-quantile of the studentized range Q = (max<sub>i</sub> Z<sub>i</sub> − min<sub>i</sub> Z<sub>i</sub>) / √(V/ν).
 
@@ -2251,7 +2251,7 @@
 
 **Remember:** Projecting the joint F ellipsoid onto every direction c via Cauchy–Schwarz covers all contrasts simultaneously.
 
-*True by definition.* Rank \#10187. MSC 62J15 (Paired and multiple comparisons; multiple testing), 62J10. arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#7625. MSC 62J15 (Paired and multiple comparisons; multiple testing), 62J10. arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** Scheffé's method constructs simultaneous confidence intervals cᵀβ̂ ± √((k − 1) F<sub>k−1, n−k, α</sub>) · SE(cᵀβ̂) for every linear contrast cᵀμ (with ∑ c<sub>i</sub> = 0) in a linear model or ANOVA.
 
@@ -2269,7 +2269,7 @@
 
 **Remember:** Fitted shift ‖ŷ − ŷ\_(−i)‖²/(p s²) simplifies via rank-1 updates to (r<sub>i</sub>²/p)·h<sub>ii</sub>/(1 − h<sub>ii</sub>) without refitting.
 
-*True by definition.* Rank \#10729. MSC 62J20 (Diagnostics, and linear inference and regression). arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#7098. MSC 62J20 (Diagnostics, and linear inference and regression). arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Cook's distance for observation i in OLS regression is D<sub>i</sub> = (β̂ − β̂\_(−i))ᵀ (XᵀX) (β̂ − β̂\_(−i)) / (p s²) = ‖ŷ − ŷ\_(−i)‖² / (p s²), measuring the normalized shift in all fitted values when point i is deleted.
 
@@ -2287,7 +2287,7 @@
 
 **Remember:** Regressing X<sub>j</sub> on other predictors splits Var(β̂<sub>j</sub>) by exact factor VIF<sub>j</sub> = 1/(1 − R<sub>j</sub>²), measuring collinearity.
 
-*True by definition.* Rank \#11299. MSC 62J20 (Diagnostics, and linear inference and regression), 62J05. arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#6960. MSC 62J20 (Diagnostics, and linear inference and regression), 62J05. arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The variance inflation factor (VIF) of predictor j in multiple linear regression is VIF<sub>j</sub> = 1 / (1 − R<sub>j</sub>²), where R<sub>j</sub>² is the coefficient of determination from regressing column X<sub>j</sub> onto all other predictors.
 
@@ -2305,7 +2305,7 @@
 
 **Remember:** Encoding OLS as the symmetric idempotent projection H = X(XᵀX)⁻¹Xᵀ gives Var(e<sub>i</sub>) = (1 − h<sub>ii</sub>)σ² and LOO shortcut.
 
-*True by definition.* Rank \#11712. MSC 62J20 (Diagnostics, and linear inference and regression), 62J05. arXiv math.ST, stat.ME. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5730. MSC 62J20 (Diagnostics, and linear inference and regression), 62J05. arXiv math.ST, stat.ME. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In full-rank linear regression, the hat (projection) matrix H = X(XᵀX)⁻¹Xᵀ maps responses y to fitted values ŷ = Hy, with diagonal entries h<sub>ii</sub> called leverages.
 
@@ -2323,7 +2323,7 @@
 
 **Remember:** Whitening correlated errors by Ω⁻¹/² turns generalized least squares directly into ordinary least squares.
 
-*True by definition.* Rank \#11726. MSC 62J05 (Linear regression; mixed models), 62F10. arXiv math.ST. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#7390. MSC 62J05 (Linear regression; mixed models), 62F10. arXiv math.ST. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Generalized least squares, for errors with a known positive definite covariance matrix Ω, minimizes rᵀΩ⁻¹r for the residual vector r instead of rᵀr.
 
@@ -2339,7 +2339,7 @@
 
 **Remember:** Choosing a subgroup fraction via defining relations maps exact aliasing so low-order effects stay unconfounded.
 
-*True by definition.* Rank \#4158. MSC 62K15 (Factorial statistical designs). arXiv stat.ME. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5333. MSC 62K15 (Factorial statistical designs). arXiv stat.ME. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A fractional factorial design runs a carefully chosen algebraic fraction (such as 2<sup>k−p</sup>) of a full factorial experiment defined by equating higher-order interaction contrasts to ±1.
 
@@ -2357,7 +2357,7 @@
 
 **Remember:** Placing each of n treatments once per row and column cancels two crossed nuisance factors in only n² runs.
 
-*True by definition.* Rank \#8613. MSC 62K10 (Statistical block designs), 05B15, 97D40. arXiv stat.ME, math.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1600. MSC 62K10 (Statistical block designs), 05B15, 97D40. arXiv stat.ME, math.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Latin square design is an n × n array of n treatment symbols in which every symbol appears exactly once in each row and exactly once in each column.
 
@@ -2375,7 +2375,7 @@
 
 **Remember:** Placing one point per equiprobable stratum on every axis makes Latin hypercube sampling beat simple random sampling.
 
-*True by definition.* Rank \#9417. MSC 62K05 (Optimal statistical designs), 65C05. arXiv stat.ME, stat.CO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#7719. MSC 62K05 (Optimal statistical designs), 65C05. arXiv stat.ME, stat.CO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Latin hypercube sample divides each of N input variables into M equally probable intervals and places M points so that every axis-aligned hyperplane contains exactly one sample point.
 
@@ -2393,7 +2393,7 @@
 
 **Remember:** Orthogonal ±1 columns of an N×N Hadamard matrix estimate N − 1 main effects with minimal variance in N runs.
 
-*True by definition.* Rank \#10216. MSC 62K15 (Factorial statistical designs), 05B20. arXiv stat.ME, math.CO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#7558. MSC 62K15 (Factorial statistical designs), 05B20. arXiv stat.ME, math.CO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A two-level Plackett–Burman design uses the N − 1 non-constant orthogonal ±1 columns of an N × N Hadamard matrix (with N a multiple of 4) as a screening design for N − 1 factors in N runs.
 
@@ -2411,7 +2411,7 @@
 
 **Remember:** Augmenting a 2<sup>k</sup> cube with axial star and center points fits full quadratics without a costly 3<sup>k</sup> factorial.
 
-*True by definition.* Rank \#10250. MSC 62K20 (Response surface designs). arXiv stat.ME. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#10667. MSC 62K20 (Response surface designs). arXiv stat.ME. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A central composite design (CCD) combines an embedded two-level factorial (or fractional factorial) cube with center-point replicates and 2k axial star points placed at distance α along each coordinate axis.
 
@@ -2429,7 +2429,7 @@
 
 **Remember:** Sequential first- and second-degree polynomial fits locate process optima without needing a mechanistic model.
 
-*Makes the theorem clean to state or prove.* Rank \#10750. MSC 62K20 (Response surface designs). arXiv stat.ME, stat.AP. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#7563. MSC 62K20 (Response surface designs). arXiv stat.ME, stat.AP. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Response surface methodology (RSM) models an unknown smooth input–output relationship locally by sequential first-order (linear) and second-order (quadratic) polynomial designs to navigate toward an optimal operating point.
 
@@ -2447,7 +2447,7 @@
 
 **Remember:** Giving each subject a balanced sequence of treatments eliminates between-subject variance within every contrast.
 
-*True by definition.* Rank \#11319. MSC 62K10 (Statistical block designs), 62P10. arXiv stat.ME, stat.AP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7728. MSC 62K10 (Statistical block designs), 62P10. arXiv stat.ME, stat.AP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A balanced crossover design assigns each participant a sequence of two or more treatments over successive periods so that every subject receives the same treatments in a balanced, randomized order.
 
@@ -2465,7 +2465,7 @@
 
 **Remember:** Crossing controllable factors with an outer noise array finds settings insensitive to uncontrollable field variation.
 
-*Makes the theorem clean to state or prove.* Rank \#11339. MSC 62K25 (Robust parameter designs). arXiv stat.ME, stat.AP. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#6851. MSC 62K25 (Robust parameter designs). arXiv stat.ME, stat.AP. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Taguchi's robust parameter design partitions experimental variables into controllable design factors (inner array) and hard-to-control environmental or manufacturing noise factors (outer array), testing them together.
 
@@ -2483,7 +2483,7 @@
 
 **Remember:** Placing three-level runs on edge midpoints plus the center fits quadratics spherically while avoiding extreme corners.
 
-*True by definition.* Rank \#12076. MSC 62K20 (Response surface designs). arXiv stat.ME. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9159. MSC 62K20 (Response surface designs). arXiv stat.ME. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Box–Behnken design is a three-level (−1, 0, +1) response surface design built by combining balanced incomplete block designs with 2² factorials at edge midpoints plus center replicates, omitting all cube corners.
 
@@ -2501,7 +2501,7 @@
 
 **Remember:** Requiring every pair of treatments to share exactly λ blocks makes all pairwise contrasts equally precise.
 
-*True by definition.* Rank \#13275. MSC 62K10 (Statistical block designs). arXiv math.ST, stat.ME. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6503. MSC 62K10 (Statistical block designs). arXiv math.ST, stat.ME. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A balanced incomplete block design (BIBD) arranges v treatments in b blocks of size k &lt; v so that each treatment appears in r blocks and every pair of distinct treatments appears together in exactly λ blocks.
 
@@ -2520,7 +2520,7 @@
 
 **Remember:** Replacing binary {0,1} indicators by \[0,1\] membership functions extends factor-level analysis to imprecise observations.
 
-*True by definition.* Rank \#13331. MSC 62K86 (Fuzziness and design of statistical experiments), 03E72. arXiv stat.ME, math.LO. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#5486. MSC 62K86 (Fuzziness and design of statistical experiments), 03E72. arXiv stat.ME, math.LO. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A fuzzy set replaces a crisp indicator function valued in {0, 1} by a membership function μ : X → \[0, 1\] assigning each outcome a continuous degree of membership, decomposing into nested crisp α-cuts {x : μ(x) ≥ α}.
 
@@ -2538,7 +2538,7 @@
 
 **Remember:** Replacing full-sample gradients with unbiased noisy minibatch estimates cuts step cost to O(1) while preserving convergence.
 
-*True by definition.* Rank \#1760. MSC 62L20 (Stochastic approximation), 90C15. arXiv stat.ML, math.OC. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#1970. MSC 62L20 (Stochastic approximation), 90C15. arXiv stat.ML, math.OC. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Stochastic gradient descent (SGD) updates parameters along the negative gradient of a randomly sampled datum or minibatch—an unbiased stochastic estimate of the true population or empirical gradient—using diminishing step sizes.
 
@@ -2557,7 +2557,7 @@
 
 **Remember:** Benchmarking sequential arm rewards against the unknown best arm yields sharp O(log T) exploration bounds.
 
-*Makes the theorem clean to state or prove.* Rank \#2669. MSC 62L05 (Sequential statistical design), 68T05. arXiv stat.ML, math.ST. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#1046. MSC 62L05 (Sequential statistical design), 68T05. arXiv stat.ML, math.ST. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** In a multi-armed bandit problem, a decision maker iteratively selects one of K arms with unknown reward distributions; cumulative regret is the expected total reward gap relative to always pulling the single optimal arm.
 
@@ -2575,7 +2575,7 @@
 
 **Remember:** Requiring a stopping time not to peek ahead makes expected stopped i.i.d. sums factor cleanly as E\[N\]·E\[X₁\].
 
-*True by definition.* Rank \#3345. MSC 62L10 (Sequential statistical analysis), 60G40. arXiv math.PR, math.ST. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#3633. MSC 62L10 (Sequential statistical analysis), 60G40. arXiv math.PR, math.ST. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A random sample size N is a stopping time if the event {N ≥ k} depends only on X₁, …, X<sub>k−1</sub> and is therefore independent of the k-th increment X<sub>k</sub>; Wald's equation states E\[∑<sub>k=1</sub><sup>N</sup> X<sub>k</sub>\] = E\[N\]·E\[X₁\].
 
@@ -2593,7 +2593,7 @@
 
 **Remember:** Allocating error boundaries across staged interim analyses permits ethical early stopping without inflating false positives.
 
-*Makes the theorem clean to state or prove.* Rank \#10771. MSC 62L05 (Sequential statistical design), 62L10. arXiv stat.ME, stat.AP. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#9486. MSC 62L05 (Sequential statistical design), 62L10. arXiv stat.ME, stat.AP. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An interim analysis evaluates accumulating trial data at pre-planned stages before enrollment or follow-up completes, applying group-sequential stopping boundaries for clear efficacy, harm, or futility.
 
@@ -2611,7 +2611,7 @@
 
 **Remember:** Locking adaptation rules in the protocol before unblinding lets trials adjust dose or sample size without Type-I inflation.
 
-*Rules out counterexamples.* Rank \#11365. MSC 62L05 (Sequential statistical design), 62P10. arXiv stat.ME, stat.AP. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#9439. MSC 62L05 (Sequential statistical design), 62P10. arXiv stat.ME, stat.AP. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An adaptive clinical trial design pre-specifies in the initial protocol how interim data analyses may modify ongoing trial parameters—such as sample size, dosage, arm dropping, or patient enrichment—while the study continues.
 
@@ -2629,7 +2629,7 @@
 
 **Remember:** Putting AR and MA lag polynomial roots outside the unit circle yields unique causal and invertible stationary models.
 
-*True by definition.* Rank \#2689. MSC 62M10 (Time series, auto-correlation, regression, etc. in statistics (GARCH)). arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2823. MSC 62M10 (Time series, auto-correlation, regression, etc. in statistics (GARCH)). arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An ARMA(p, q) model relates a weakly stationary series X<sub>t</sub> to white noise ε<sub>t</sub> by φ(B)X<sub>t</sub> = θ(B)ε<sub>t</sub>, where φ and θ are polynomials of degrees p and q in the backshift operator B.
 
@@ -2647,7 +2647,7 @@
 
 **Remember:** Markov conditional independence gives optimal substructure, reducing K<sup>T</sup> path maximization to O(T·K²) Viterbi steps.
 
-*True by definition.* Rank \#3372. MSC 62M05 (Markov processes: estimation; hidden Markov models), 90C39. arXiv stat.ML, cs.IT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#1754. MSC 62M05 (Markov processes: estimation; hidden Markov models), 90C39. arXiv stat.ML, cs.IT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Viterbi algorithm computes the single most probable hidden state sequence (the Viterbi path) explaining an observation sequence by tracking, for each time t and state k, the highest-probability path ending in state k.
 
@@ -2665,7 +2665,7 @@
 
 **Remember:** Squaring the discrete Fourier transform estimates spectral density unbiasedly while decoupling Fourier frequencies.
 
-*True by definition.* Rank \#5841. MSC 62M15 (Inference from stochastic processes and spectral analysis). arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#5526. MSC 62M15 (Inference from stochastic processes and spectral analysis). arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The periodogram I<sub>n</sub>(ω) = (1/n)\|∑<sub>t=1</sub><sup>n</sup> X<sub>t</sub> e<sup>−iωt</sup>\|² is the squared modulus of the discrete Fourier transform of a length-n time series, equal to the Fourier transform of the sample autocovariance.
 
@@ -2683,7 +2683,7 @@
 
 **Remember:** Defining causality by reduced forecast MSE given past history reduces testing in VARs to zero restrictions on lag blocks.
 
-*True by definition.* Rank \#6626. MSC 62M10 (Time series, auto-correlation, regression, etc. in statistics (GARCH)), 62P20. arXiv econ.EM, stat.ME. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#4791. MSC 62M10 (Time series, auto-correlation, regression, etc. in statistics (GARCH)), 62P20. arXiv econ.EM, stat.ME. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A time series X Granger-causes Y if conditioning on past values of both X and Y produces strictly better predictions of future Y than conditioning on past values of Y (and other background variables) alone.
 
@@ -2701,7 +2701,7 @@
 
 **Remember:** Projecting out lags 1 to k−1 makes partial autocorrelation vanish identically beyond lag p for any causal AR(p).
 
-*True by definition.* Rank \#7616. MSC 62M10 (Time series, auto-correlation, regression, etc. in statistics (GARCH)). arXiv stat.ME. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#7167. MSC 62M10 (Time series, auto-correlation, regression, etc. in statistics (GARCH)). arXiv stat.ME. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The partial autocorrelation function (PACF) at lag k is the correlation between X<sub>t</sub> and X<sub>t−k</sub> after removing their best linear predictions from all intermediate observations X<sub>t−1</sub>, …, X<sub>t−k+1</sub>.
 
@@ -2719,7 +2719,7 @@
 
 **Remember:** Constant mean and lag-only covariance γ(h) make covariance matrices Toeplitz and yield Yule–Walker equations.
 
-*True by definition.* Rank \#8637. MSC 62M10 (Time series, auto-correlation, regression, etc. in statistics (GARCH)). arXiv math.ST, stat.ME. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6387. MSC 62M10 (Time series, auto-correlation, regression, etc. in statistics (GARCH)). arXiv math.ST, stat.ME. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A second-order time series (X<sub>t</sub>) is weakly stationary if E\[X<sub>t</sub>\] = μ is constant and Cov(X<sub>t</sub>, X<sub>t+h</sub>) = γ(h) depends only on the lag h, not on the time index t.
 
@@ -2737,7 +2737,7 @@
 
 **Remember:** Weighting squared sample autocorrelations by n(n+2)/(n−k) restores an accurate χ² null test for overall serial dependence.
 
-*True by definition.* Rank \#10276. MSC 62M07 (Non-Markovian processes: hypothesis testing), 62M10. arXiv stat.ME, econ.EM. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#6911. MSC 62M07 (Non-Markovian processes: hypothesis testing), 62M10. arXiv stat.ME, econ.EM. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Ljung–Box Q statistic sums squared sample autocorrelations across lags k = 1, …, h with finite-sample weights n(n + 2)/(n − k) to test overall randomness against general serial correlation.
 
@@ -2755,7 +2755,7 @@
 
 **Remember:** Normalizing spatial-weight quadratic forms by total variance tests multi-directional clustering without a grid order.
 
-*True by definition.* Rank \#11391. MSC 62M30 (Inference from spatial processes). arXiv stat.ME, stat.AP. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#10096. MSC 62M30 (Inference from spatial processes). arXiv stat.ME, stat.AP. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** Moran's I measures spatial autocorrelation across irregular locations by normalizing the neighbor-weighted quadratic form ∑<sub>i,j</sub> w<sub>ij</sub>(x<sub>i</sub> − x̄)(x<sub>j</sub> − x̄) by total variance and weight sum.
 
@@ -2773,7 +2773,7 @@
 
 **Remember:** Multiplying conditional step survivals (1 − d<sub>i</sub>/n<sub>i</sub>) across event times estimates S(t) under right censoring.
 
-*True by definition.* Rank \#3408. MSC 62N02 (Estimation in survival analysis and censored data), 62G05, 92B15. arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#1851. MSC 62N02 (Estimation in survival analysis and censored data), 62G05, 92B15. arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For event times t₁ &lt; t₂ &lt; … with d<sub>i</sub> events among n<sub>i</sub> subjects still alive and uncensored just before t<sub>i</sub>, the Kaplan–Meier product-limit estimator is Ŝ(t) = ∏<sub>t<sub>i</sub> ≤ t</sub> (1 − d<sub>i</sub>/n<sub>i</sub>).
 
@@ -2791,7 +2791,7 @@
 
 **Remember:** When censoring is independent of failure times, each censored unit contributes only S(c) and the censoring law factors out.
 
-*Rules out counterexamples.* Rank \#4937. MSC 62N01 (Censored data models). arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#4841. MSC 62N01 (Censored data models). arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Right-censoring records min(T, C) and an event indicator 1<sub>T ≤ C</sub>, knowing only that a censored lifetime exceeds C; censoring is non-informative when C is independent of T (given covariates) and its distribution shares no parameters with T.
 
@@ -2809,7 +2809,7 @@
 
 **Remember:** Power-law survival exp(−(t/λ)<sup>k</sup>) unifies infant mortality (k&lt;1), memoryless (k=1), and wear-out (k&gt;1) laws in one family.
 
-*True by definition.* Rank \#4966. MSC 62N05 (Reliability and life testing), 62E10. arXiv stat.ME, stat.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4567. MSC 62N05 (Reliability and life testing), 62E10. arXiv stat.ME, stat.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Weibull distribution has survival function S(t) = exp(−(t/λ)<sup>k</sup>) for scale λ &gt; 0 and shape k &gt; 0, giving power-law hazard rate h(t) = (k/λ)(t/λ)<sup>k−1</sup>.
 
@@ -2827,7 +2827,7 @@
 
 **Remember:** Summing observed event-to-risk-set ratios d<sub>i</sub>/n<sub>i</sub> estimates cumulative hazard nonparametrically under right-censoring.
 
-*True by definition.* Rank \#4993. MSC 62N02 (Estimation in survival analysis and censored data). arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#7714. MSC 62N02 (Estimation in survival analysis and censored data). arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Nelson–Aalen estimator of the cumulative hazard function H(t) = ∫₀<sup>t</sup> λ(u) du sums the observed jump ratios H̃(t) = ∑<sub>t<sub>i</sub> ≤ t</sub> d<sub>i</sub> / n<sub>i</sub>, where d<sub>i</sub> events occur among n<sub>i</sub> individuals at risk at time t<sub>i</sub>.
 
@@ -2846,7 +2846,7 @@
 
 **Remember:** Assuming covariates scale the baseline hazard by a time-constant factor reduces group comparison to one scalar ratio test.
 
-*True by definition.* Rank \#5865. MSC 62N03 (Testing in survival analysis and censored data), 62N02. arXiv stat.ME, stat.AP. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#4838. MSC 62N03 (Testing in survival analysis and censored data), 62N02. arXiv stat.ME, stat.AP. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A proportional hazards model assumes that the hazard rate λ(t \| X) = λ₀(t) exp(βᵀX) factors into an arbitrary baseline time function λ₀(t) multiplied by a time-constant covariate hazard ratio.
 
@@ -2864,7 +2864,7 @@
 
 **Remember:** Modeling covariates as accelerating or slowing biological time turns survival regression into linear regression on log T.
 
-*True by definition.* Rank \#7648. MSC 62N02 (Estimation in survival analysis and censored data). arXiv stat.ME. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#7875. MSC 62N02 (Estimation in survival analysis and censored data). arXiv stat.ME. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** An accelerated failure time (AFT) model specifies that covariates X multiply survival time directly—S(t \| X) = S₀(t · exp(βᵀX))—equivalently writing log T = −βᵀX + ε for a baseline error distribution.
 
@@ -2882,7 +2882,7 @@
 
 **Remember:** Defining hazard h(t) = −d/dt log S(t) writes survival as exp(−∫h) and turns independent competing risks into sums.
 
-*True by definition.* Rank \#9443. MSC 62N01 (Censored data models), 62N05. arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#5226. MSC 62N01 (Censored data models), 62N05. arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a positive lifetime T with survival function S(t) = P(T &gt; t) and density f(t), the hazard function is h(t) = f(t)/S(t) = −d/dt log S(t), with cumulative hazard H(t) = ∫₀ᵗ h(u) du.
 
@@ -2900,7 +2900,7 @@
 
 **Remember:** Conditioning each truncated lifetime on exceeding its entry threshold eliminates length-biased survival distortion.
 
-*Rules out counterexamples.* Rank \#9468. MSC 62N01 (Censored data models). arXiv stat.ME. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#9632. MSC 62N01 (Censored data models). arXiv stat.ME. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Left truncation (delayed entry) omits every subject whose failure time T falls below an entry threshold L completely from the sample, observing only pairs (L, T) conditional on T &gt; L.
 
@@ -2918,7 +2918,7 @@
 
 **Remember:** Dividing patient survival by matched population survival separates excess disease mortality without cause-of-death labels.
 
-*True by definition.* Rank \#12088. MSC 62N01 (Censored data models), 62P10. arXiv stat.AP, stat.ME. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#9737. MSC 62N01 (Censored data models), 62P10. arXiv stat.AP, stat.ME. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Relative survival is the ratio S<sub>obs</sub>(t)/S<sub>exp</sub>(t) of observed overall survival in a patient cohort to the expected survival of a demographically matched general population free of the disease.
 
@@ -2936,7 +2936,7 @@
 
 **Remember:** Under parallel untreated trends, subtracting control-group changes from treated changes cancels group gaps and time shocks.
 
-*Rules out counterexamples.* Rank \#2710. MSC 62P20 (Applications of statistics to economics), 62D20, 97B10. arXiv econ.EM, stat.ME. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Rules out counterexamples.* Rank \#2899. MSC 62P20 (Applications of statistics to economics), 62D20, 97B10. arXiv econ.EM, stat.ME. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Difference-in-differences (DiD) estimates the average treatment effect on the treated by subtracting the pre-to-post average outcome change in an untreated control group from the corresponding change in the treated group.
 
@@ -2954,7 +2954,7 @@
 
 **Remember:** A variable shifting treatment X while orthogonal to error ε identifies causal slope β as Cov(Z,Y)/Cov(Z,X).
 
-*True by definition.* Rank \#5890. MSC 62P20 (Applications of statistics to economics), 62D20. arXiv econ.EM, stat.ME. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#2793. MSC 62P20 (Applications of statistics to economics), 62D20. arXiv econ.EM, stat.ME. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** In a linear model Y = α + βX + ε where X may correlate with unobserved error ε, an instrumental variable Z satisfies relevance (Cov(Z, X) ≠ 0) and exclusion/exogeneity (Cov(Z, ε) = 0).
 
@@ -2973,7 +2973,7 @@
 
 **Remember:** Subtracting each panel unit's time mean eliminates arbitrary unobserved fixed confounders correlated with regressors.
 
-*True by definition.* Rank \#5915. MSC 62P20 (Applications of statistics to economics), 62J05. arXiv econ.EM, stat.ME. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#5472. MSC 62P20 (Applications of statistics to economics), 62J05. arXiv econ.EM, stat.ME. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A panel fixed-effects model assigns each longitudinal subject i an unrestricted time-invariant intercept α<sub>i</sub> in y<sub>it</sub> = α<sub>i</sub> + x<sub>it</sub>ᵀβ + ε<sub>it</sub>, estimated by applying OLS to within-subject time-demeaned variables.
 
@@ -2991,7 +2991,7 @@
 
 **Remember:** Plotting cumulative income against population share gives a scale-free order equivalent to Pigou–Dalton transfers.
 
-*True by definition.* Rank \#7679. MSC 62P25 (Applications of statistics to social sciences), 62P20. arXiv econ.GN, stat.AP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3056. MSC 62P25 (Applications of statistics to social sciences), 62P20. arXiv econ.GN, stat.AP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Lorenz curve L(p) plots the cumulative share of total income or wealth held by the poorest fraction p ∈ \[0, 1\] of a population, with twice the area between L(p) and the equality diagonal y = p equal to the Gini coefficient.
 
@@ -3009,7 +3009,7 @@
 
 **Remember:** Summing centered 2×2 cell counts across matched strata tests common association consistently even in sparse tables.
 
-*True by definition.* Rank \#7709. MSC 62P10 (Applications of statistics to biology and medical sciences; meta analysis), 62H17. arXiv stat.ME, stat.AP. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#6908. MSC 62P10 (Applications of statistics to biology and medical sciences; meta analysis), 62H17. arXiv stat.ME, stat.AP. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Cochran–Mantel–Haenszel (CMH) test sums the differences between observed and null-expected counts across K stratified 2 × 2 contingency tables, normalized by the sum of their exact hypergeometric variances.
 
@@ -3027,7 +3027,7 @@
 
 **Remember:** Separating Gaussian distribution gap d′ from decision threshold c decouples perceptual accuracy from criterion bias.
 
-*True by definition.* Rank \#9493. MSC 62P15 (Applications of statistics to psychology), 62F03. arXiv stat.AP, q-bio.NC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#6828. MSC 62P15 (Applications of statistics to psychology), 62F03. arXiv stat.AP, q-bio.NC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Signal detection theory models binary perceptual decisions as comparing a noisy internal variable (normal under noise vs shifted normal under signal) against an adjustable criterion threshold c, summarizing discriminability by d′ = Φ⁻¹(Hit) − Φ⁻¹(FA).
 
@@ -3045,7 +3045,7 @@
 
 **Remember:** Splitting observed test scores into true score plus uncorrelated error expresses reliability directly from variance ratios.
 
-*True by definition.* Rank \#10296. MSC 62P15 (Applications of statistics to psychology), 91C05, 97D60. arXiv stat.AP, stat.ME. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#5365. MSC 62P15 (Applications of statistics to psychology), 91C05, 97D60. arXiv stat.AP, stat.ME. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Classical test theory decomposes an examinee's observed score X = T + E into a true score T = E\[X\] and a zero-mean measurement error E uncorrelated with T and with errors on parallel tests, defining reliability as ρ = Var(T)/Var(X).
 
@@ -3063,7 +3063,7 @@
 
 **Remember:** Accepting a lot iff sample defects ≤ c defines an exact OC curve controlling both producer and consumer defect risks.
 
-*True by definition.* Rank \#11746. MSC 62P30 (Applications of statistics in engineering and industry; control charts), 62D05. arXiv stat.AP, stat.ME. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
+*True by definition.* Rank \#8362. MSC 62P30 (Applications of statistics in engineering and industry; control charts), 62D05. arXiv stat.AP, stat.ME. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** An acceptance sampling plan draws a random sample of size n from a production lot and accepts the lot if and only if the number of defective items does not exceed a pre-specified acceptance number c.
 
@@ -3081,7 +3081,7 @@
 
 **Remember:** When diseased and healthy test rates satisfy p ≠ h, inverting r = h + (p − h)q identifies prevalence unbiasedly.
 
-*Rules out counterexamples.* Rank \#13041. MSC 62P10 (Applications of statistics to biology and medical sciences; meta analysis). arXiv stat.AP, stat.ME. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#10087. MSC 62P10 (Applications of statistics to biology and medical sciences; meta analysis). arXiv stat.AP, stat.ME. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Suppose a reading falls in a chosen set with known chance p for diseased people and h for healthy people, where p ≠ h. The prevalence estimate is (observed fraction in the set − h)/(p − h).
 
@@ -3099,7 +3099,7 @@
 
 **Remember:** Taking the ratio of two independent mean-squares cancels σ² identically into one pivotal table indexed by (d₁, d₂).
 
-*True by definition.* Rank \#3439. MSC 62Q05 (Statistical tables), 62E15. arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#1831. MSC 62Q05 (Statistical tables), 62E15. arXiv stat.ME, math.ST. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Snedecor's F-distribution with (d₁, d₂) degrees of freedom is the law of (U/d₁)/(V/d₂), where U \~ χ²<sub>d₁</sub> and V \~ χ²<sub>d₂</sub> are independent chi-squared random variables.
 
@@ -3117,7 +3117,7 @@
 
 **Remember:** Dividing the max–min sample mean range by pooled standard error gives one pivotal table controlling all k(k−1)/2 pairs.
 
-*True by definition.* Rank \#7740. MSC 62Q05 (Statistical tables), 62J15. arXiv stat.ME. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#9463. MSC 62Q05 (Statistical tables), 62J15. arXiv stat.ME. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Studentized range statistic q = (ȳ<sub>max</sub> − ȳ<sub>min</sub>) / (s/√n) divides the range of k independent normal sample means by an independent pooled root-mean-square standard error s/√n.
 
@@ -3135,7 +3135,7 @@
 
 **Remember:** Dividing the normal survival tail by its density cancels exp(−x²/2) and gives elementary bounds x/(x²+1) &lt; m(x) &lt; 1/x.
 
-*True by definition.* Rank \#8671. MSC 62Q05 (Statistical tables), 60E15. arXiv math.PR, stat.OT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#7375. MSC 62Q05 (Statistical tables), 60E15. arXiv math.PR, stat.OT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Mills ratio of a continuous random variable X with density f and survival function F̄ is m(x) = F̄(x)/f(x), the exact reciprocal of the hazard rate.
 
@@ -3153,7 +3153,7 @@
 
 **Remember:** Double-centering squared distances turns Euclidean dissimilarities into a Gram matrix whose eigenvectors recover points.
 
-*True by definition.* Rank \#7767. MSC 62R20 (Statistics on metric spaces), 62H25, 91C15. arXiv stat.ME, stat.ML. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#5020. MSC 62R20 (Statistics on metric spaces), 62H25, 91C15. arXiv stat.ME, stat.ML. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Classical multidimensional scaling (MDS) maps an n × n dissimilarity matrix D into low-dimensional Euclidean coordinates by forming the double-centered matrix B = −(1/2) H D<sup>(2)</sup> H and taking its top eigenvectors.
 
@@ -3171,7 +3171,7 @@
 
 **Remember:** Basis splines of minimal local support uniquely span every spline space while keeping functional regression matrices banded.
 
-*True by definition.* Rank \#8703. MSC 62R10 (Functional data analysis), 65D07. arXiv stat.ME, math.NA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#3509. MSC 62R10 (Functional data analysis), 65D07. arXiv stat.ME, math.NA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A B-spline of order n is a nonnegative piecewise polynomial of degree n − 1 over a knot sequence constructed to have the smallest possible compact support consistent with its smoothness.
 
@@ -3189,7 +3189,7 @@
 
 **Remember:** Hashing stream items into d counter rows and taking the minimum bounds frequency overestimation in sublinear memory.
 
-*True by definition.* Rank \#9521. MSC 62R07 (Statistical aspects of big data and data science), 68W20. arXiv cs.DS, stat.CO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#8898. MSC 62R07 (Statistical aspects of big data and data science), 68W20. arXiv cs.DS, stat.CO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A Count–Min sketch maintains a d × w table of counters indexed by d independent hash functions; each arriving item increments its d hashed cells, and its frequency estimate is the minimum across those d counters.
 
@@ -3207,7 +3207,7 @@
 
 **Remember:** Enforcing pairwise reversibility π(x)P(x, y) = π(y)P(y, x) preserves π while cancelling its normalizing constant.
 
-*True by definition.* Rank \#1184. MSC 62-08 (Computational methods for problems pertaining to statistics), 62F15. arXiv stat.CO, stat.ME. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5057. MSC 62-08 (Computational methods for problems pertaining to statistics), 62F15. arXiv stat.CO, stat.ME. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Markov transition kernel P satisfies detailed balance for π if π(x)P(x, y) = π(y)P(y, x) for all x, y; Metropolis–Hastings enforces this by accepting proposal y \~ q(·\|x) with probability min(1, π(y)q(x\|y)/(π(x)q(y\|x))).
 
@@ -3225,7 +3225,7 @@
 
 **Remember:** Finite permutation invariance makes an infinite sequence a conditionally i.i.d. mixture over a latent prior.
 
-*True by definition.* Rank \#952. MSC 62A01 (Foundations and philosophical topics in statistics), 60G09, 62F15. arXiv math.ST, math.PR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2812. MSC 62A01 (Foundations and philosophical topics in statistics), 60G09, 62F15. arXiv math.ST, math.PR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An infinite sequence of random variables X₁, X₂, … is exchangeable if every finite permutation of its indices leaves its joint distribution unchanged.
 
@@ -3244,7 +3244,7 @@
 
 **Remember:** Measuring model quality by universal code length turns statistical model selection into lossless data compression.
 
-*Makes the theorem clean to state or prove.* Rank \#7967. MSC 62A01 (Foundations and philosophical topics in statistics), 62B10, 68Q32. arXiv math.ST, cs.LG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#7479. MSC 62A01 (Foundations and philosophical topics in statistics), 62B10, 68Q32. arXiv math.ST, cs.LG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The minimum description length (MDL) principle assigns each model class M a universal code length L<sub>M</sub>(x<sup>n</sup>) = −log p<sub>M</sub>(x<sup>n</sup>) (such as normalized maximum likelihood or a two-part code encoding parameters plus residuals) and selects the model minimizing total description length.
 
@@ -3263,7 +3263,7 @@
 
 **Remember:** Taking a closed convex set of probability laws reduces imprecise lower expectations to minima over extreme points.
 
-*True by definition.* Rank \#11853. MSC 62A01 (Foundations and philosophical topics in statistics), 62C10. arXiv math.ST, stat.TH. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#8752. MSC 62A01 (Foundations and philosophical topics in statistics), 62C10. arXiv math.ST, stat.TH. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A credal set K(X) is a closed convex set of probability distributions representing partial or imprecise belief about X. Its lower and upper previsions for a gamble f are E\_\[f\] = inf<sub>μ ∈ K(X)</sub> ∫ f dμ and E‾\[f\] = sup<sub>μ ∈ K(X)</sub> ∫ f dμ.
 
@@ -3282,7 +3282,7 @@
 
 **Remember:** Assigning mass m(B) to subsets splits probability into Bel(A) ≤ Pl(A) without forcing prior ignorance.
 
-*True by definition.* Rank \#12179. MSC 62A01 (Foundations and philosophical topics in statistics), 62A86. arXiv math.ST, cs.AI. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#10505. MSC 62A01 (Foundations and philosophical topics in statistics), 62A86. arXiv math.ST, cs.AI. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** In Dempster–Shafer theory, a basic probability assignment distributes total mass 1 over nonempty subsets B of a frame Ω. The belief Bel(A) sums m(B) over subsets B ⊆ A, while plausibility Pl(A) sums m(B) over subsets intersecting A.
 
@@ -3301,7 +3301,7 @@
 
 **Remember:** An ancillary statistic's θ-free law forces independence from every boundedly complete sufficient statistic.
 
-*Rules out counterexamples.* Rank \#2889. MSC 62B05 (Sufficient statistics and fields). arXiv stat.TH, math.ST. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#4326. MSC 62B05 (Sufficient statistics and fields). arXiv stat.TH, math.ST. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A statistic T is sufficient if the conditional law of the data given T is the same for all θ. It is boundedly complete if every bounded g with Eθ\[g(T)\] = 0 for all θ has g(T) = 0 almost surely under every θ. An ancillary statistic has the same law under every θ.
 
@@ -3319,7 +3319,7 @@
 
 **Remember:** Defining D<sub>f</sub>(P ‖ Q) = ∫ f(dP/dQ) dQ for convex f (f(1)=0) gives nonnegativity and data processing by Jensen.
 
-*True by definition.* Rank \#2913. MSC 62B10 (Statistical aspects of information-theoretic topics), 94A17. arXiv math.ST, math.IT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#3767. MSC 62B10 (Statistical aspects of information-theoretic topics), 94A17. arXiv math.ST, math.IT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a convex function f : (0, ∞) → ℝ with f(1) = 0, the Csiszár f-divergence between probability measures P ≪ Q is D<sub>f</sub>(P ‖ Q) = ∫ f(dP/dQ) dQ, encompassing KL divergence (t log t), total variation (\|t − 1\|/2), squared Hellinger ((√t − 1)²), and χ² ((t − 1)²).
 
@@ -3338,7 +3338,7 @@
 
 **Remember:** Experiment Q₁ dominates Q₂ for every decision task iff Q₂ is a random garbling of Q₁'s signal.
 
-*Makes the theorem clean to state or prove.* Rank \#6811. MSC 62B15 (Theory of statistical experiments), 62C05. arXiv math.OC, math.ST. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#7213. MSC 62B15 (Theory of statistical experiments), 62C05. arXiv math.OC, math.ST. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** An observation channel gives, for each hidden state, a probability distribution on signals. Q₂ is a garbling of Q₁ if Q₂ comes from passing the signal of Q₁ through a second random map that does not see the state.
 
@@ -3357,7 +3357,7 @@
 
 **Remember:** The likelihood-ratio vector collapses every redundant data feature, giving a minimal sufficient statistic.
 
-*True by definition.* Rank \#11867. MSC 62B05 (Sufficient statistics and fields). arXiv stat.TH. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#7611. MSC 62B05 (Sufficient statistics and fields). arXiv stat.TH. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a finite family of strictly positive densities f₀, …, fₖ relative to one measure, the likelihood ratio vector at x has entries fᵢ(x)/f₀(x) for i = 1, …, k. It keeps the relative likelihoods and drops the common scale f₀(x) (our own).
 
@@ -3373,7 +3373,7 @@
 
 **Remember:** Invariance under all permutations makes the sorted sample sufficient, even when observations repeat.
 
-*True by definition.* Rank \#11887. MSC 62B05 (Sufficient statistics and fields), 62G30, 60G09. arXiv math.ST, math.PR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9636. MSC 62B05 (Sufficient statistics and fields), 62G30, 60G09. arXiv math.ST, math.PR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Random variables X₁, …, Xₙ are exchangeable if every reordering of them has the same joint law, so the law cannot favour one order of the observed values over another.
 
@@ -3391,7 +3391,7 @@
 
 **Remember:** Embedding densities as √p in L² gives Hellinger distance ‖√p − √q‖₂/√2 its triangle inequality.
 
-*True by definition.* Rank \#12735. MSC 62B10 (Statistical aspects of information-theoretic topics), 60B10. arXiv math.ST, math.PR. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#7376. MSC 62B10 (Statistical aspects of information-theoretic topics), 60B10. arXiv math.ST, math.PR. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Choose densities p and q of P and Q relative to a common reference measure. The Hellinger distance is H(P, Q) = ‖√p − √q‖₂/√2, the L² distance between the square roots of the densities, scaled by 1/√2.
 
@@ -3407,7 +3407,7 @@
 
 **Remember:** Stein's identity E\[(X − θ)g(X)\] = σ²E\[g'(X)\] gives an unbiased risk estimate proving inadmissibility for d ≥ 3.
 
-*Makes the theorem clean to state or prove.* Rank \#1451. MSC 62C15 (Admissibility in statistical decision theory), 62H12. arXiv math.ST, stat.TH. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#2631. MSC 62C15 (Admissibility in statistical decision theory), 62H12. arXiv math.ST, stat.TH. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Stein's lemma states that for X \~ N(θ, σ²) and weakly differentiable g with E\|g'(X)\| &lt; ∞, Cov(X, g(X)) = σ²E\[g'(X)\]; in ℝᵈ this defines Stein's unbiased risk estimate (SURE) for X + g(X).
 
@@ -3426,7 +3426,7 @@
 
 **Remember:** Defining complete classes via dominance lets convex separation prove Bayes rules and their limits suffice.
 
-*True by definition.* Rank \#3655. MSC 62C07 (Complete class results in statistical decision theory), 62C15. arXiv math.ST, stat.TH. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#9336. MSC 62C07 (Complete class results in statistical decision theory), 62C15. arXiv math.ST, stat.TH. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A class C of decision rules is complete if every rule outside C is strictly dominated in risk by some rule in C, and essentially complete if every outside rule is matched or improved by a rule in C.
 
@@ -3445,7 +3445,7 @@
 
 **Remember:** Adding 2σ²∇·g(X) to ‖g(X)‖² turns Gaussian integration by parts into an exact unbiased MSE estimate.
 
-*True by definition.* Rank \#3678. MSC 62C12 (Empirical decision procedures; empirical Bayes procedures), 62C15. arXiv math.ST, stat.TH. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#8644. MSC 62C12 (Empirical decision procedures; empirical Bayes procedures), 62C15. arXiv math.ST, stat.TH. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For X \~ N(θ, σ² I<sub>d</sub>) and an estimator θ̂(X) = X + g(X) with weakly differentiable g, Stein's unbiased risk estimate (SURE) is SURE(X) = dσ² + ‖g(X)‖² + 2σ² ∑ ∂g<sub>i</sub>/∂X<sub>i</sub>.
 
@@ -3463,7 +3463,7 @@
 
 **Remember:** Defining D\_φ(x, y) via a strictly convex tangent gap makes E\[Y \| X\] the unique Bayes predictor.
 
-*True by definition.* Rank \#4338. MSC 62C05 (General considerations in statistical decision theory), 62B10. arXiv math.ST, cs.LG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#6020. MSC 62C05 (General considerations in statistical decision theory), 62B10. arXiv math.ST, cs.LG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a differentiable strictly convex function φ, the Bregman divergence is D\_φ(x, y) = φ(x) − φ(y) − ⟨∇φ(y), x − y⟩, measuring the vertical gap between φ and its first-order Taylor expansion at y.
 
@@ -3482,7 +3482,7 @@
 
 **Remember:** Minimizing sup\_θ R(θ, δ) turns estimation into a zero-sum game matching the supremum of Bayes risks.
 
-*True by definition.* Rank \#4369. MSC 62C20 (Minimax procedures in statistical decision theory), 62C10. arXiv math.ST, stat.TH. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#9070. MSC 62C20 (Minimax procedures in statistical decision theory), 62C10. arXiv math.ST, stat.TH. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A decision rule δ<sub>M</sub> is minimax if it minimizes the worst-case risk sup<sub>θ ∈ Θ</sub> R(θ, δ) over all decision rules δ, attaining the minimax risk R\* = inf\_δ sup\_θ R(θ, δ).
 
@@ -3501,7 +3501,7 @@
 
 **Remember:** Expressing posterior means via the marginal density lets pooled data match the oracle Bayes rule without a prior.
 
-*True by definition.* Rank \#5184. MSC 62C12 (Empirical decision procedures; empirical Bayes procedures), 62F15. arXiv stat.TH, math.ST. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#8669. MSC 62C12 (Empirical decision procedures; empirical Bayes procedures), 62F15. arXiv stat.TH, math.ST. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** An empirical Bayes procedure handles parallel estimation tasks (θ<sub>i</sub>, X<sub>i</sub>) with unknown common prior G by estimating G—or the resulting Bayes rule directly—from the pooled marginal distribution of X₁, …, X<sub>n</sub>.
 
@@ -3520,7 +3520,7 @@
 
 **Remember:** Under convex loss, replacing δ(X) by E\[δ(X) \| T\] never raises risk, making T-based rules essentially complete.
 
-*True by definition.* Rank \#5213. MSC 62C07 (Complete class results in statistical decision theory), 62B05. arXiv math.ST, stat.TH. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#6141. MSC 62C07 (Complete class results in statistical decision theory), 62B05. arXiv math.ST, stat.TH. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Given a sufficient statistic T(X) and a decision rule δ(X) taking values in a convex action space, its Rao–Blackwellization is δ\*(T) = E\[δ(X) \| T(X)\], which is a valid estimator independent of θ by sufficiency.
 
@@ -3539,7 +3539,7 @@
 
 **Remember:** A Bayes rule with constant risk across all parameters automatically minimizes worst-case risk.
 
-*True by definition.* Rank \#6848. MSC 62C20 (Minimax procedures in statistical decision theory), 62C10. arXiv stat.TH. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#11722. MSC 62C20 (Minimax procedures in statistical decision theory), 62C10. arXiv stat.TH. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** An equalizer is a decision rule whose risk, or expected loss, is the same at every parameter value. A Bayes rule for a prior is a decision rule that minimizes the average risk under that prior.
 
@@ -3555,7 +3555,7 @@
 
 **Remember:** Averaging loss across n parallel tasks turns the empirical parameter law into a prior for borrowing strength.
 
-*Makes the theorem clean to state or prove.* Rank \#6876. MSC 62C25 (Compound decision problems in statistical decision theory), 62C12. arXiv math.ST, stat.TH. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#7481. MSC 62C25 (Compound decision problems in statistical decision theory), 62C12. arXiv math.ST, stat.TH. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** In Robbins' compound decision problem, one observes independent data X₁, …, X<sub>n</sub> with arbitrary unknown parameters θ₁, …, θ<sub>n</sub> and evaluates a joint rule δ = (δ₁, …, δ<sub>n</sub>) by average component loss (1/n) ∑ L(θ<sub>i</sub>, δ<sub>i</sub>(X)).
 
@@ -3574,7 +3574,7 @@
 
 **Remember:** Reducing estimation to discrete hypothesis packing lets Fano's inequality turn KL caps into minimax bounds.
 
-*Makes the theorem clean to state or prove.* Rank \#6900. MSC 62C20 (Minimax procedures in statistical decision theory), 62B10, 94A17. arXiv math.ST, math.IT. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#8695. MSC 62C20 (Minimax procedures in statistical decision theory), 62B10, 94A17. arXiv math.ST, math.IT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** For a discrete message V ∈ {1, …, M} observed through data X and reconstructed as V̂(X), Fano's inequality bounds the misclassification probability by P(V̂ ≠ V) ≥ 1 − (I(V; X) + log 2)/log M.
 
@@ -3593,7 +3593,7 @@
 
 **Remember:** Requiring δ(g·x) = ḡ·δ(x) under a transitive group makes risk constant in θ, reducing optimality to one point.
 
-*True by definition.* Rank \#7994. MSC 62C05 (General considerations in statistical decision theory), 62F10. arXiv math.ST, stat.TH. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#10432. MSC 62C05 (General considerations in statistical decision theory), 62F10. arXiv math.ST, stat.TH. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In a decision problem invariant under a group G acting on data X and parameters Θ with loss L(ḡθ, g̃a) = L(θ, a), an estimator δ is equivariant if δ(g·x) = g̃·δ(x) for every g ∈ G.
 
@@ -3612,7 +3612,7 @@
 
 **Remember:** Integrating survival capacities ∫ ν(u ≥ t) dt generalizes expected utility and reconciles Ellsberg's paradox.
 
-*True by definition.* Rank \#11512. MSC 62C86 (Statistical decision theory and fuzziness), 62C05, 28E10. arXiv math.ST, econ.TH. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#12430. MSC 62C86 (Statistical decision theory and fuzziness), 62C05, 28E10. arXiv math.ST, econ.TH. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** For a nonnegative function f and a monotone capacity ν (a non-additive set function with ν(∅) = 0), the Choquet integral is ∫ f dν = ∫₀<sup>∞</sup> ν({x : f(x) ≥ t}) dt, reducing to Lebesgue integration when ν is additive.
 
@@ -3631,7 +3631,7 @@
 
 **Remember:** Minimizing sup<sub>π ∈ Γ</sub> r(π, δ) interpolates smoothly between exact Bayes (singleton Γ) and full minimax.
 
-*True by definition.* Rank \#11911. MSC 62C20 (Minimax procedures in statistical decision theory), 62C10. arXiv math.ST, stat.TH. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#12875. MSC 62C20 (Minimax procedures in statistical decision theory), 62C10. arXiv math.ST, stat.TH. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Given a class Γ of plausible prior distributions reflecting partial prior knowledge, a Γ-minimax decision rule minimizes the worst-case Bayes risk sup<sub>π ∈ Γ</sub> r(π, δ) over all decision rules δ.
 
@@ -3650,7 +3650,7 @@
 
 **Remember:** Supporting planes of convex functions on the simplex characterize every proper probabilistic scoring rule.
 
-*True by definition.* Rank \#12391. MSC 62C05 (General considerations in statistical decision theory), 91B06. arXiv stat.TH, econ.TH. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#11354. MSC 62C05 (General considerations in statistical decision theory), 91B06. arXiv stat.TH, econ.TH. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Let H be a convex function on probability vectors. A supporting plane of H at p is an affine function Lₚ that touches H at p and stays below H everywhere. The score built from H pays Lₚ(eᵢ) for the report p when outcome i occurs, where eᵢ puts probability one on i.
 
@@ -3669,7 +3669,7 @@
 
 **Remember:** Preferring A when P(\|A − θ\| &lt; \|B − θ\|) ≥ ½ compares estimators without needing finite moments or loss scales.
 
-*Makes the theorem clean to state or prove.* Rank \#12565. MSC 62C05 (General considerations in statistical decision theory), 62F10. arXiv math.ST, stat.TH. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#12921. MSC 62C05 (General considerations in statistical decision theory), 62F10. arXiv math.ST, stat.TH. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Under the Pitman closeness criterion, estimator A is Pitman-closer than B for θ if P\_θ(\|A − θ\| &lt; \|B − θ\|) ≥ P\_θ(\|B − θ\| &lt; \|A − θ\|) for all θ (strictly for some θ), using Mahalanobis distance in higher dimensions.
 
@@ -3688,7 +3688,7 @@
 
 **Remember:** A covariate set Z blocking all backdoor paths into X identifies P(Y \| do(X)) by simple stratification.
 
-*True by definition.* Rank \#2941. MSC 62D20 (Causal inference from observational studies), 62H22. arXiv stat.ME, stat.TH. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#4437. MSC 62D20 (Causal inference from observational studies), 62H22. arXiv stat.ME, stat.TH. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** In a causal directed acyclic graph, a set Z satisfies the backdoor criterion relative to (X, Y) if no node in Z is a descendant of X and Z d-separates (blocks) every path between X and Y that begins with an arrow into X.
 
@@ -3707,7 +3707,7 @@
 
 **Remember:** Adding inverse-propensity weighted residuals to an outcome fit stays consistent if either model is right.
 
-*True by definition.* Rank \#5238. MSC 62D20 (Causal inference from observational studies). arXiv stat.ME, stat.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#6233. MSC 62D20 (Causal inference from observational studies). arXiv stat.ME, stat.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The doubly robust formula averages over everyone a prediction plus a correction, m(X) + A(Y − m(X))/g(X). Here A indicates treatment, Y is the outcome, and X holds the pretreatment measurements. The function m predicts the outcome of treated people from X, and g(X) &gt; 0 estimates the treatment probability given X (our own).
 
@@ -3725,7 +3725,7 @@
 
 **Remember:** Conditioning on treatment probability given covariates balances all measured confounders in one scalar.
 
-*True by definition.* Rank \#6931. MSC 62D20 (Causal inference from observational studies), 97B10. arXiv stat.ME, stat.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#7343. MSC 62D20 (Causal inference from observational studies), 97B10. arXiv stat.ME, stat.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The propensity score is a person’s probability of receiving the first of two treatments given their pretreatment measurements.
 
@@ -3743,7 +3743,7 @@
 
 **Remember:** The log-partition function A(η) of an exponential family generates every cumulant of T by differentiation.
 
-*True by definition.* Rank \#2322. MSC 62E10 (Characterization and structure theory of statistical distributions), 62B05. arXiv stat.TH, math.ST. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#1513. MSC 62E10 (Characterization and structure theory of statistical distributions), 62B05. arXiv stat.TH, math.ST. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** In a natural exponential family with density h(x) exp(η·T(x) − A(η)), the log-partition function A(η) is the logarithm of ∫ h(x) exp(η·T(x)) dx.
 
@@ -3759,7 +3759,7 @@
 
 **Remember:** Bounding E\[e<sup>tX</sup>\] ≤ exp(σ²t²/2) keeps independent sums sub-Gaussian with additive ∑σ<sub>i</sub>² and Chernoff tails.
 
-*True by definition.* Rank \#3703. MSC 62E10 (Characterization and structure theory of statistical distributions), 60E15. arXiv math.ST, math.PR. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5764. MSC 62E10 (Characterization and structure theory of statistical distributions), 60E15. arXiv math.ST, math.PR. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A centered random variable X is sub-Gaussian with variance proxy σ² if its moment-generating function satisfies E\[e<sup>tX</sup>\] ≤ exp(σ²t²/2) for all t ∈ ℝ (equivalently, P(\|X\| ≥ u) ≤ 2 exp(−u²/C²)).
 
@@ -3778,7 +3778,7 @@
 
 **Remember:** A natural parameter space with nonempty interior makes the Laplace transform force ∑T to be complete.
 
-*Rules out counterexamples.* Rank \#5265. MSC 62E10 (Characterization and structure theory of statistical distributions), 62B05. arXiv stat.TH, math.ST. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#4693. MSC 62E10 (Characterization and structure theory of statistical distributions), 62B05. arXiv stat.TH, math.ST. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A natural exponential family has densities h(x) exp(θ · T(x) − A(θ)) relative to a common measure. Its parameter set has nonempty interior if it contains an open ball in ℝᵏ. A statistic S is complete if every function g with Eθ\[g(S)\] = 0 for all θ has g(S) = 0 almost surely.
 
@@ -3794,7 +3794,7 @@
 
 **Remember:** Tilting f by e<sup>sx − K(s)</sup> moves the mean to x so a local CLT achieves O(1/n) relative error even in far tails.
 
-*Makes the theorem clean to state or prove.* Rank \#6955. MSC 62E17 (Approximations to statistical distributions (nonasymptotic)). arXiv math.ST, stat.TH. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#9648. MSC 62E17 (Approximations to statistical distributions (nonasymptotic)). arXiv math.ST, stat.TH. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For an average X̄<sub>n</sub> of n i.i.d. draws with cumulant-generating function K(t), the saddlepoint approximation picks the tilt ŝ solving K'(ŝ) = x and approximates its density by √(n / (2π K''(ŝ))) exp(n\[K(ŝ) − ŝx\]).
 
@@ -3813,7 +3813,7 @@
 
 **Remember:** Uniformity along convergent paths (Hadamard) is the exact derivative needed for the functional delta method.
 
-*Rules out counterexamples.* Rank \#8024. MSC 62E20 (Asymptotic distribution theory in statistics), 62G20. arXiv math.ST, stat.TH. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#5714. MSC 62E20 (Asymptotic distribution theory in statistics), 62G20. arXiv math.ST, stat.TH. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A map φ between normed spaces is Hadamard differentiable at θ tangentially to a subspace D₀ if there is a continuous linear map φ'\_θ such that (φ(θ + t<sub>n</sub> h<sub>n</sub>) − φ(θ))/t<sub>n</sub> → φ'\_θ(h) whenever t<sub>n</sub> → 0 and h<sub>n</sub> → h ∈ D₀.
 
@@ -3832,7 +3832,7 @@
 
 **Remember:** Expanding characteristic functions in cumulant powers of n<sup>-1/2</sup> yields Hermite corrections to the CLT.
 
-*Makes the theorem clean to state or prove.* Rank \#9689. MSC 62E17 (Approximations to statistical distributions (nonasymptotic)), 62E20. arXiv math.ST, math.PR. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#7248. MSC 62E17 (Approximations to statistical distributions (nonasymptotic)), 62E20. arXiv math.ST, math.PR. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** An Edgeworth series expands the density or CDF of a standardized sum S<sub>n</sub> = n<sup>-1/2</sup> ∑ (X<sub>i</sub> − μ)/σ in powers of n<sup>-1/2</sup> as φ(x)\[1 + (κ₃/(6√n)) H₃(x) + O(1/n)\], weighting Hermite polynomials by normalized cumulants.
 
@@ -3850,7 +3850,7 @@
 
 **Remember:** Inverting Edgeworth series expresses non-normal quantiles x<sub>p</sub> directly as a cumulant polynomial in z<sub>p</sub>.
 
-*True by definition.* Rank \#10955. MSC 62E17 (Approximations to statistical distributions (nonasymptotic)). arXiv math.ST, stat.TH. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#11586. MSC 62E17 (Approximations to statistical distributions (nonasymptotic)). arXiv math.ST, stat.TH. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Cornish–Fisher expansion expresses the p-quantile x<sub>p</sub> of a standardized distribution in terms of the standard normal quantile z<sub>p</sub> and its skewness κ₃ and excess kurtosis κ₄: x<sub>p</sub> ≈ z<sub>p</sub> + (z<sub>p</sub>² − 1)κ₃/6 + (z<sub>p</sub>³ − 3z<sub>p</sub>)κ₄/24 − (2z<sub>p</sub>³ − 5z<sub>p</sub>)κ₃²/36.
 
@@ -3868,7 +3868,7 @@
 
 **Remember:** Maximizing expected complete-data log-likelihood given observed data guarantees monotone likelihood ascent.
 
-*True by definition.* Rank \#1468. MSC 62F10 (Point estimation), 62-08. arXiv stat.CO, stat.ME. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#2181. MSC 62F10 (Point estimation), 62-08. arXiv stat.CO, stat.ME. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** An EM-type update averages the complete-data log likelihood over the missing values, using their current conditional law given the observations. It then picks a new parameter that does not lower this average.
 
@@ -3887,7 +3887,7 @@
 
 **Remember:** A smooth prior positive at θ₀ looks flat at O(n<sup>-1/2</sup>) scale, merging credible sets with confidence sets.
 
-*Rules out counterexamples.* Rank \#2347. MSC 62F12 (Asymptotic properties of parametric estimators), 62F15. arXiv math.ST, stat.TH. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#3506. MSC 62F12 (Asymptotic properties of parametric estimators), 62F15. arXiv math.ST, stat.TH. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In a locally asymptotically normal parametric model, a regular prior puts continuous, strictly positive density π(θ₀) &gt; 0 around the true parameter θ₀.
 
@@ -3906,7 +3906,7 @@
 
 **Remember:** Bounding log p(x) by E<sub>q</sub>\[log(p(x, z)/q(z))\] leaves gap D<sub>KL</sub>(q ‖ p(·\|x)), tightening exactly at the posterior.
 
-*True by definition.* Rank \#2970. MSC 62F15 (Bayesian inference). arXiv stat.ML. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#6708. MSC 62F15 (Bayesian inference). arXiv stat.ML. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For fixed data x and a trial density q on the hidden variable z, the variational lower bound is the q-average of log(p(x,z)/q(z)). Here p(x,z) is the joint density of the data and the hidden variable.
 
@@ -3922,7 +3922,7 @@
 
 **Remember:** Defining estimators as zeros of sample averages ∑ψ(X<sub>i</sub>, θ) = 0 gives one unified sandwich asymptotic variance.
 
-*Makes the theorem clean to state or prove.* Rank \#4399. MSC 62F10 (Point estimation), 62F35. arXiv math.ST, stat.TH. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#7152. MSC 62F10 (Point estimation), 62F35. arXiv math.ST, stat.TH. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An M-estimator θ̂ solves an empirical estimating equation (1/n) ∑ ψ(X<sub>i</sub>, θ̂) = 0 (often the first-order condition for minimizing an empirical risk (1/n) ∑ ρ(X<sub>i</sub>, θ)), without requiring ψ to be a true log-likelihood score.
 
@@ -3940,7 +3940,7 @@
 
 **Remember:** Requiring uniform limit laws along θ + h/√n rules out Hodges' superefficient counterexample.
 
-*Rules out counterexamples.* Rank \#5290. MSC 62F12 (Asymptotic properties of parametric estimators). arXiv math.ST. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#9743. MSC 62F12 (Asymptotic properties of parametric estimators). arXiv math.ST. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** Fix an interior scalar parameter θ and, for each fixed real h, the local truth θₙ = θ + h/√n. An estimator Tₙ is regular at θ if √n(Tₙ − θₙ) converges under every local truth to one law that does not depend on h.
 
@@ -3958,7 +3958,7 @@
 
 **Remember:** Likelihood ratios increasing in T(x) make one-sided cutoff tests uniformly most powerful for composite nulls.
 
-*Makes the theorem clean to state or prove.* Rank \#6989. MSC 62F03 (Parametric hypothesis testing). arXiv stat.TH, math.ST. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#7600. MSC 62F03 (Parametric hypothesis testing). arXiv stat.TH, math.ST. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A family has a monotone likelihood ratio in T if, for every θ₁ &lt; θ₂, the ratio fθ₂(x)/fθ₁(x) is a nondecreasing function of T(x), so larger T always favours larger θ. The ratio is taken where either density is positive, with value ∞ where only fθ₁ vanishes.
 
@@ -3976,7 +3976,7 @@
 
 **Remember:** A nonnegative e-variable with null mean ≤ 1 stays valid when multiplied across sequential studies.
 
-*True by definition.* Rank \#7015. MSC 62F03 (Parametric hypothesis testing), 62L10. arXiv math.ST, stat.ME. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#10721. MSC 62F03 (Parametric hypothesis testing), 62L10. arXiv math.ST, stat.ME. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An e-variable is a bet against the null hypothesis: a nonnegative statistic whose expected payout is at most 1 under every null law.
 
@@ -3994,7 +3994,7 @@
 
 **Remember:** Minimizing ∑ w<sub>i</sub>(y<sub>i</sub> − θ<sub>i</sub>)² over θ₁ ≤ ⋯ ≤ θ<sub>n</sub> projects onto the monotone cone, solved in O(n) by pooling.
 
-*True by definition.* Rank \#7041. MSC 62F30 (Parametric inference under constraints), 62G08. arXiv math.ST, stat.ME. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5622. MSC 62F30 (Parametric inference under constraints), 62G08. arXiv math.ST, stat.ME. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Isotonic regression estimates a vector θ = (θ₁, …, θ<sub>n</sub>) minimizing the weighted squared error ∑ w<sub>i</sub> (y<sub>i</sub> − θ<sub>i</sub>)² subject to the nondecreasing order constraint θ₁ ≤ θ₂ ≤ ⋯ ≤ θ<sub>n</sub>.
 
@@ -4012,7 +4012,7 @@
 
 **Remember:** Projecting y onto Kᵀy with KᵀX = 0 eliminates fixed effects β, yielding unbiased variance-component estimates.
 
-*True by definition.* Rank \#8053. MSC 62F30 (Parametric inference under constraints), 62J05. arXiv stat.ME, math.ST. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#11679. MSC 62F30 (Parametric inference under constraints), 62J05. arXiv stat.ME, math.ST. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In a linear mixed model y = Xβ + ε with ε \~ N(0, V(θ)), restricted maximum likelihood (REML) maximizes the marginal log-likelihood of Kᵀy for a full-rank matrix K whose columns span the orthogonal complement of X (so KᵀX = 0).
 
@@ -4031,7 +4031,7 @@
 
 **Remember:** Choosing prior density proportional to √det I(θ) cancels Jacobians for reparameterization-invariant inference.
 
-*True by definition.* Rank \#9714. MSC 62F15 (Bayesian inference), 62B11. arXiv math.ST. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9466. MSC 62F15 (Bayesian inference), 62B11. arXiv math.ST. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In a regular model, the Jeffreys prior has density proportional to √det I(θ). Here the Fisher information I(θ) is the expected outer product of the log-density gradient with itself.
 
@@ -4049,7 +4049,7 @@
 
 **Remember:** Focusing solely on terminal selection lets adaptive elimination match inverse-gap-squared sample complexity.
 
-*True by definition.* Rank \#10977. MSC 62F07 (Statistical ranking and selection procedures), 62L05. arXiv stat.ML, cs.LG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#7632. MSC 62F07 (Statistical ranking and selection procedures), 62L05. arXiv stat.ML, cs.LG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In best arm identification (statistical ranking and selection), an agent sequentially samples K populations (arms) with unknown means μ₁, …, μ<sub>K</sub> and stops at a random time τ to output the arm with largest mean with error probability at most δ.
 
@@ -4068,7 +4068,7 @@
 
 **Remember:** Maximizing out nuisance parameters at each α = g(θ) preserves the global MLE under any parameter map.
 
-*True by definition.* Rank \#12741. MSC 62F10 (Point estimation). arXiv math.ST. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#4823. MSC 62F10 (Point estimation). arXiv math.ST. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** To estimate α = g(θ), the profile likelihood at α is the largest likelihood L(θ) among parameters θ with g(θ) = α, the supremum over that group.
 
@@ -4086,7 +4086,7 @@
 
 **Remember:** Replacing {0, 1} indicators with membership maps μ : X → \[0, 1\] extends crisp parametric rules to fuzzy events.
 
-*True by definition.* Rank \#13091. MSC 62F86 (Parametric inference and fuzziness), 62A86. arXiv math.ST, cs.LO. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#5423. MSC 62F86 (Parametric inference and fuzziness), 62A86. arXiv math.ST, cs.LO. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A fuzzy set A on a universe X is defined by a membership function μ<sub>A</sub> : X → \[0, 1\] generalizing crisp indicator functions, with Zadeh's probability of a fuzzy event defined as P(A) = ∫ μ<sub>A</sub>(x) dP(x).
 
@@ -4105,7 +4105,7 @@
 
 **Remember:** Viewing √n(F̂<sub>n</sub> − F) in Skorokhod space lets Donsker's theorem yield all EDF test limits at once.
 
-*Makes the theorem clean to state or prove.* Rank \#1917. MSC 62G20 (Asymptotic properties of nonparametric inference), 60F17. arXiv math.ST, math.PR. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#1816. MSC 62G20 (Asymptotic properties of nonparametric inference), 60F17. arXiv math.ST, math.PR. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The empirical process indexed by a function class ℱ is G<sub>n</sub>(f) = √n (P<sub>n</sub> f − P f); for indicator functions of half-lines, it is √n(F̂<sub>n</sub>(x) − F(x)). A class ℱ is Donsker if G<sub>n</sub> converges weakly in ℓ<sup>∞</sup>(ℱ) to a tight Gaussian process.
 
@@ -4124,7 +4124,7 @@
 
 **Remember:** Penalizing empirical risk by an RKHS norm forces the infinite-dimensional minimizer into span{k(x<sub>i</sub>, ·)}.
 
-*True by definition.* Rank \#2368. MSC 62G08 (Nonparametric regression and quantile regression), 46E22. arXiv stat.ML, math.ST. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#5399. MSC 62G08 (Nonparametric regression and quantile regression), 46E22. arXiv stat.ML, math.ST. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A reproducing kernel Hilbert space (RKHS) H with positive-definite kernel k satisfies the reproducing property f(x) = ⟨f, k(x, ·)⟩<sub>H</sub> for every f ∈ H. Kernel ridge regression and SVMs minimize ∑ L(y<sub>i</sub>, f(x<sub>i</sub>)) + Ω(‖f‖<sub>H</sub>).
 
@@ -4143,7 +4143,7 @@
 
 **Remember:** Bounding the largest shattered set (VC dimension d) caps patterns at O(n<sup>d</sup>) for distribution-free uniform LLNs.
 
-*True by definition.* Rank \#3001. MSC 62G20 (Asymptotic properties of nonparametric inference), 68Q32. arXiv math.ST, cs.LG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#4540. MSC 62G20 (Asymptotic properties of nonparametric inference), 68Q32. arXiv math.ST, cs.LG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The Vapnik–Chervonenkis (VC) dimension of a collection C of subsets is the largest integer d for which some d points can be shattered—meaning C cuts out all 2<sup>d</sup> subsets of those points.
 
@@ -4161,7 +4161,7 @@
 
 **Remember:** Bounding P(sup \|F̂<sub>n</sub> − F\| &gt; ε) ≤ 2 e<sup>−2nε²</sup> gives an exact distribution-free simultaneous band for F.
 
-*True by definition.* Rank \#4426. MSC 62G15 (Nonparametric tolerance and confidence regions), 62G30. arXiv math.ST, math.PR. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#7710. MSC 62G15 (Nonparametric tolerance and confidence regions), 62G30. arXiv math.ST, math.PR. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For an empirical CDF F̂<sub>n</sub> of n i.i.d. draws from any CDF F, the DKW–Massart confidence band of level 1 − α sets L(x) = max(F̂<sub>n</sub>(x) − ε<sub>n</sub>, 0) and U(x) = min(F̂<sub>n</sub>(x) + ε<sub>n</sub>, 1) with half-width ε<sub>n</sub> = √(log(2/α)/(2n)).
 
@@ -4180,7 +4180,7 @@
 
 **Remember:** Maximizing ∏ p<sub>i</sub> on data weights subject to ∑ p<sub>i</sub> g(X<sub>i</sub>, θ) = 0 yields a nonparametric χ²<sub>d</sub> likelihood ratio.
 
-*True by definition.* Rank \#6132. MSC 62G05 (Nonparametric estimation), 62G15. arXiv math.ST, stat.TH. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#9506. MSC 62G05 (Nonparametric estimation), 62G15. arXiv math.ST, stat.TH. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For i.i.d. data X₁, …, X<sub>n</sub> and moment equations E\[g(X, θ)\] = 0, Owen's empirical likelihood ratio is R(θ) = sup {∏ (n p<sub>i</sub>) : p<sub>i</sub> ≥ 0, ∑ p<sub>i</sub> = 1, ∑ p<sub>i</sub> g(X<sub>i</sub>, θ) = 0}, profiling multinomial weights supported on the sample.
 
@@ -4199,7 +4199,7 @@
 
 **Remember:** Conditioning excesses X − u given X &gt; u collapses every extreme-value tail to one generalized Pareto family.
 
-*True by definition.* Rank \#6159. MSC 62G32 (Statistics of extreme values; tail inference), 60G70, 62P12. arXiv math.ST, math.PR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8065. MSC 62G32 (Statistics of extreme values; tail inference), 60G70, 62P12. arXiv math.ST, math.PR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a distribution F and high threshold u, the excess distribution is F<sub>u</sub>(y) = P(X − u ≤ y \| X &gt; u). The generalized Pareto distribution (GPD) has survival function (1 + ξ y / σ)\_+<sup>-1/ξ</sup> (and exp(−y/σ) when ξ = 0).
 
@@ -4218,7 +4218,7 @@
 
 **Remember:** Penalizing λ∫(f'')² reduces an infinite-dimensional Sobolev regression problem to a finite natural cubic spline.
 
-*True by definition.* Rank \#8082. MSC 62G08 (Nonparametric regression and quantile regression), 62J05. arXiv math.ST, stat.ME. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#10760. MSC 62G08 (Nonparametric regression and quantile regression), 62J05. arXiv math.ST, stat.ME. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Given data (x₁, y₁), …, (x<sub>n</sub>, y<sub>n</sub>) with distinct x<sub>i</sub> and λ &gt; 0, the cubic smoothing spline minimizes ∑(y<sub>i</sub> − f(x<sub>i</sub>))² + λ ∫ (f''(x))² dx over all functions f with square-integrable second derivative.
 
@@ -4237,7 +4237,7 @@
 
 **Remember:** Differentiating T((1 − ε)F + εδ<sub>x</sub>) at ε = 0 measures outlier bias and gives asymptotic variance E\[IF²\].
 
-*Makes the theorem clean to state or prove.* Rank \#8109. MSC 62G35 (Nonparametric robustness), 62F35. arXiv math.ST, stat.TH. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#8718. MSC 62G35 (Nonparametric robustness), 62F35. arXiv math.ST, stat.TH. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a statistical functional T defined on distributions, Hampel's influence function at distribution F and point x is the directional derivative IF(x; T, F) = lim<sub>t → 0⁺</sub> \[T((1 − t)F + tδ<sub>x</sub>) − T(F)\] / t.
 
@@ -4255,7 +4255,7 @@
 
 **Remember:** Thresholding at the ⌈(1 − α)(n + 1)⌉ calibration rank gives distribution-free predictive coverage.
 
-*True by definition.* Rank \#9740. MSC 62G15 (Nonparametric tolerance and confidence regions), 62G30. arXiv stat.ME, stat.TH. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#10137. MSC 62G15 (Nonparametric tolerance and confidence regions), 62G30. arXiv stat.ME, stat.TH. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Split conformal prediction, for n calibration scores and 0 &lt; α &lt; 1, puts k = ⌈(1−α)(n+1)⌉. It accepts a candidate whose score is at most the kth smallest calibration score, or every candidate if k = n+1. The coverage fraction is the fraction of m future cases whose true score is accepted.
 
@@ -4273,7 +4273,7 @@
 
 **Remember:** Requiring normalized maxima to be max-stable pins down all limit laws to the three-parameter GEV family.
 
-*True by definition.* Rank \#9769. MSC 62G32 (Statistics of extreme values; tail inference), 60G70. arXiv math.ST, math.PR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8315. MSC 62G32 (Statistics of extreme values; tail inference), 60G70. arXiv math.ST, math.PR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A nondegenerate distribution G is max-stable if for every n ≥ 1 there exist a<sub>n</sub> &gt; 0 and b<sub>n</sub> ∈ ℝ such that G(a<sub>n</sub> x + b<sub>n</sub>)ⁿ = G(x); the generalized extreme value (GEV) family unifies all such laws via one shape parameter ξ.
 
@@ -4292,7 +4292,7 @@
 
 **Remember:** Bracketing set X by equivalence classes inside (lower) and meeting X (upper) models vagueness nonparametrically.
 
-*True by definition.* Rank \#12847. MSC 62G86 (Nonparametric inference and fuzziness), 62A86. arXiv cs.AI, math.ST. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#10250. MSC 62G86 (Nonparametric inference and fuzziness), 62A86. arXiv cs.AI, math.ST. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Given an indiscernibility equivalence relation R partitioning a universe U into equivalence classes \[x\]R, Pawlak's rough set approximates any subset X ⊆ U by its lower approximation R\*(X) = {x : \[x\]<sub>R</sub> ⊆ X} and upper approximation R<sup>\*</sup>(X) = {x : \[x\]<sub>R</sub> ∩ X ≠ ∅}.
 
@@ -4310,7 +4310,7 @@
 
 **Remember:** Taking the median of disjoint block averages achieves sub-Gaussian tails using only finite variance.
 
-*True by definition.* Rank \#13229. MSC 62G35 (Nonparametric robustness). arXiv stat.TH, stat.ME. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#11890. MSC 62G35 (Nonparametric robustness). arXiv stat.TH, stat.ME. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The median-of-means estimator splits independent observations into equal blocks and takes the median of the block means.
 
@@ -4328,7 +4328,7 @@
 
 **Remember:** Strict positivity lets Hammersley–Clifford equate undirected Markov properties with clique factorizations.
 
-*Rules out counterexamples.* Rank \#3029. MSC 62H22 (Probabilistic graphical models), 60K35. arXiv math.ST, stat.ML. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#1978. MSC 62H22 (Probabilistic graphical models), 60K35. arXiv math.ST, stat.ML. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Markov random field on an undirected graph G is a joint law where non-adjacent variables are conditionally independent given all others; a Gibbs field factors its density as a product of nonnegative functions over cliques of G.
 
@@ -4347,7 +4347,7 @@
 
 **Remember:** As p/n → γ &gt; 0, sample covariance eigenvalues converge to the Marchenko–Pastur bulk \[σ²(1 − √γ)², σ²(1 + √γ)²\].
 
-*Makes the theorem clean to state or prove.* Rank \#3062. MSC 62H10 (Multivariate distribution of statistics), 60B20. arXiv math.ST, math.PR. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#5294. MSC 62H10 (Multivariate distribution of statistics), 60B20. arXiv math.ST, math.PR. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For an n × p data matrix X with i.i.d. mean-zero variance-σ² entries, the empirical spectral distribution μ<sub>p</sub> places mass 1/p at each eigenvalue of S<sub>n</sub> = (1/n) Xᵀ X, studied in the proportional regime p/n → γ ∈ (0, ∞).
 
@@ -4366,7 +4366,7 @@
 
 **Remember:** Maximizing log det Ω − tr(SΩ) − λ‖Ω‖₁ over Ω ≻ 0 stays convex and learns sparse Gaussian graphs for p &gt; n.
 
-*True by definition.* Rank \#5317. MSC 62H12 (Estimation in multivariate analysis), 62H22. arXiv stat.ML, math.ST. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#9048. MSC 62H12 (Estimation in multivariate analysis), 62H22. arXiv stat.ML, math.ST. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Given sample covariance S, the graphical lasso estimates the precision matrix Ω = Σ⁻¹ by minimizing −log det Ω + tr(SΩ) + λ ‖Ω‖₁ over symmetric positive-definite matrices Ω ≻ 0.
 
@@ -4385,7 +4385,7 @@
 
 **Remember:** Arranging triangulated cliques into a running-intersection tree makes two-pass exact marginalization local.
 
-*True by definition.* Rank \#7071. MSC 62H22 (Probabilistic graphical models), 68T37. arXiv cs.AI, stat.ML. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#8054. MSC 62H22 (Probabilistic graphical models), 68T37. arXiv cs.AI, stat.ML. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A junction tree (clique tree) of a triangulated graphical model organizes its maximal cliques into a tree satisfying the running-intersection property: every variable appears in a connected subtree of cliques.
 
@@ -4403,7 +4403,7 @@
 
 **Remember:** Allowing at most one Gaussian source lets ICA recover the mixing matrix up to scale and permutation.
 
-*Rules out counterexamples.* Rank \#7099. MSC 62H25 (Factor analysis and principal components; correspondence analysis). arXiv stat.ML, eess.SP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#4692. MSC 62H25 (Factor analysis and principal components; correspondence analysis). arXiv stat.ML, eess.SP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Independent component analysis (ICA) models observed mixtures X = A S as a nonsingular linear transform of statistically independent latent sources S₁, …, S<sub>p</sub> where at most one source is Gaussian.
 
@@ -4422,7 +4422,7 @@
 
 **Remember:** Transforming continuous margins to uniform coordinates isolates dependence in a unique copula on \[0, 1\]ᵈ.
 
-*Rules out counterexamples.* Rank \#8133. MSC 62H05 (Characterization and structure theory for multivariate probability distributions; copulas), 60E05. arXiv math.ST, math.PR. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Rules out counterexamples.* Rank \#3893. MSC 62H05 (Characterization and structure theory for multivariate probability distributions; copulas), 60E05. arXiv math.ST, math.PR. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A copula C is a joint distribution function on the unit cube whose coordinates are each uniform. It is a copula of the joint distribution function H with margins F₁, …, F<sub>d</sub> if H(x) = C(F₁(x₁), …, F<sub>d</sub>(x<sub>d</sub>)) for all x.
 
@@ -4438,7 +4438,7 @@
 
 **Remember:** Defining characteristic functions via exp(itᵀμ)ψ(tᵀΣt) keeps elliptical laws closed under linear projections.
 
-*True by definition.* Rank \#8889. MSC 62H05 (Characterization and structure theory for multivariate probability distributions; copulas). arXiv math.ST, math.PR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#10202. MSC 62H05 (Characterization and structure theory for multivariate probability distributions; copulas). arXiv math.ST, math.PR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A random vector X ∈ ℝ<sup>d</sup> has an elliptical distribution E<sub>d</sub>(μ, Σ, ψ) if its characteristic function takes the form φ<sub>X</sub>(t) = exp(i tᵀ μ) ψ(tᵀ Σ t) (so any density depends on x solely through the Mahalanobis form (x − μ)ᵀ Σ⁻¹ (x − μ)).
 
@@ -4456,7 +4456,7 @@
 
 **Remember:** Scoring x by minimum closed-halfspace mass yields affine-equivariant Tukey depth contours and medians.
 
-*True by definition.* Rank \#9795. MSC 62H05 (Characterization and structure theory for multivariate probability distributions; copulas), 62G35. arXiv math.ST, cs.CG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#11547. MSC 62H05 (Characterization and structure theory for multivariate probability distributions; copulas), 62G35. arXiv math.ST, cs.CG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a distribution P on ℝ<sup>d</sup>, the Tukey (halfspace) depth of x ∈ ℝ<sup>d</sup> is D(x; P) = inf {P(H) : H is a closed halfspace with x ∈ H}.
 
@@ -4475,7 +4475,7 @@
 
 **Remember:** Taking Λ = det(E)/det(E + H) cancels Σ and factors into independent Betas, giving the exact MANOVA LRT.
 
-*True by definition.* Rank \#9820. MSC 62H10 (Multivariate distribution of statistics), 62H15. arXiv math.ST, stat.ME. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#10117. MSC 62H10 (Multivariate distribution of statistics), 62H15. arXiv math.ST, stat.ME. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For independent p × p Wishart matrices E \~ W<sub>p</sub>(Σ, n<sub>e</sub>) (within-group error) and H \~ W<sub>p</sub>(Σ, n<sub>h</sub>) (hypothesis effect), Wilks' lambda is the determinant ratio Λ = det(E) / det(E + H) = ∏ (1 + λ<sub>i</sub>)⁻¹, where λ<sub>i</sub> are eigenvalues of E⁻¹H.
 
@@ -4494,7 +4494,7 @@
 
 **Remember:** Defining Wishart matrices as sums of Gaussian outer products keeps linear transforms BWBᵀ Wishart.
 
-*True by definition.* Rank \#12576. MSC 62H10 (Multivariate distribution of statistics), 62H05. arXiv math.ST. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#9534. MSC 62H10 (Multivariate distribution of statistics), 62H05. arXiv math.ST. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Wishart law with scale V and n degrees of freedom is the law of ∑ GᵢGᵢᵀ, the sum of outer products of n independent centered normal vectors Gᵢ with covariance V. The scale V may be singular.
 
@@ -4512,7 +4512,7 @@
 
 **Remember:** Integrating weighted characteristic-function gaps makes distance covariance vanish iff variables are independent.
 
-*True by definition.* Rank \#13302. MSC 62H20 (Measures of association (correlation, canonical correlation, etc.)), 60E10. arXiv math.ST, math.PR. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#11042. MSC 62H20 (Measures of association (correlation, canonical correlation, etc.)), 60E10. arXiv math.ST, math.PR. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Squared distance covariance integrates \|φ₍X,Y₎(t,s) − φₓ(t)φᵧ(s)\|², the gap between the joint characteristic function and the product of the marginal ones, over all nonzero frequencies t and s. The weight is the positive function 1/\[c(p)c(q)‖t‖ᵖ⁺¹‖s‖ᑫ⁺¹\], with c(k) = π⁽ᵏ⁺¹⁾ᐟ²/Γ((k+1)/2) for dimensions p and q (our own).
 
@@ -4531,7 +4531,7 @@
 
 **Remember:** Penalizing ‖β‖₁ replaces a smooth sphere with a pointed polytope, forcing exact zeros for sparse selection.
 
-*True by definition.* Rank \#1938. MSC 62J07 (Ridge regression; shrinkage estimators (Lasso)). arXiv stat.ME, stat.ML. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#3641. MSC 62J07 (Ridge regression; shrinkage estimators (Lasso)). arXiv stat.ME, stat.ML. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For regularization parameter λ &gt; 0, the Lasso estimator minimizes the convex objective (1/2)‖y − Xβ‖₂² + λ‖β‖₁, equivalent to minimizing squared error inside an L₁ ball ‖β‖₁ ≤ t.
 
@@ -4549,7 +4549,7 @@
 
 **Remember:** Linking the exponential family's natural parameter to η = Xβ makes GLM log-likelihood concave with score Xᵀ(y − μ).
 
-*True by definition.* Rank \#2396. MSC 62J12 (Generalized linear models (logistic models)), 62B05. arXiv math.ST, stat.ME. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#3547. MSC 62J12 (Generalized linear models (logistic models)), 62B05. arXiv math.ST, stat.ME. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A generalized linear model links the mean μ of an exponential-family response to a linear predictor η = Xβ via g(μ) = η; the canonical link sets η directly equal to the family's natural parameter θ.
 
@@ -4568,7 +4568,7 @@
 
 **Remember:** Minimizing MSE over unbiased linear predictors in y = Xβ + Zu + ε yields Henderson's equations and shrinkage.
 
-*True by definition.* Rank \#4453. MSC 62J05 (Linear regression; mixed models). arXiv stat.ME, math.ST. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#3855. MSC 62J05 (Linear regression; mixed models). arXiv stat.ME, math.ST. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In the linear mixed model y = Xβ + Zu + ε with fixed effects β, random effects u \~ (0, G), and errors ε \~ (0, R), the Best Linear Unbiased Predictor (BLUP) of kᵀβ + mᵀu minimizes expected squared prediction error E\[(ŵ − (kᵀβ + mᵀu))²\] among all linear predictors with zero bias.
 
@@ -4587,7 +4587,7 @@
 
 **Remember:** Plugging diag(e<sub>i</sub>²) into (XᵀX)⁻¹(XᵀΩX)(XᵀX)⁻¹ estimates Cov(β̂<sub>OLS</sub>) consistently without equal error variance.
 
-*True by definition.* Rank \#5345. MSC 62J05 (Linear regression; mixed models), 62F12. arXiv econ.EM, stat.ME. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#8274. MSC 62J05 (Linear regression; mixed models), 62F12. arXiv econ.EM, stat.ME. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** For OLS regression y = Xβ + ε with independent errors of unknown varying variances σ<sub>i</sub>², the Eicker–Huber–White sandwich covariance estimator is V̂<sub>HC</sub> = (XᵀX)⁻¹ (∑ e<sub>i</sub>² x<sub>i</sub> x<sub>i</sub>ᵀ) (XᵀX)⁻¹, where e<sub>i</sub> = y<sub>i</sub> − x<sub>i</sub>ᵀβ̂.
 
@@ -4606,7 +4606,7 @@
 
 **Remember:** Modeling g(E\[Y\]) = β₀ + ∑ f<sub>j</sub>(x<sub>j</sub>) keeps 1D rate n<sup>-4/5</sup> in any dimension p and fits cleanly by backfitting.
 
-*True by definition.* Rank \#5375. MSC 62J02 (General nonlinear regression), 62G08, 62J12. arXiv stat.ME, stat.ML. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#7156. MSC 62J02 (General nonlinear regression), 62G08, 62J12. arXiv stat.ME, stat.ML. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A generalized additive model (GAM) links an exponential-family mean to predictors through a sum of unknown univariate smooth functions g(E\[Y \| X\]) = β₀ + f₁(X₁) + ⋯ + f<sub>p</sub>(X<sub>p</sub>), constrained by E\[f<sub>j</sub>(X<sub>j</sub>)\] = 0 for identifiability.
 
@@ -4625,7 +4625,7 @@
 
 **Remember:** Adding λ₁‖β‖₁ + λ₂‖β‖₂² keeps sparse Lasso corners while L₂ strict convexity selects correlated columns together.
 
-*True by definition.* Rank \#7124. MSC 62J07 (Ridge regression; shrinkage estimators (Lasso)). arXiv stat.ME, stat.ML. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#9032. MSC 62J07 (Ridge regression; shrinkage estimators (Lasso)). arXiv stat.ME, stat.ML. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The elastic net estimates regression coefficients β by minimizing ½ ‖y − Xβ‖₂² + λ₁ ‖β‖₁ + (λ₂/2) ‖β‖₂², linearly combining the Lasso L₁ penalty and Ridge L₂ penalty.
 
@@ -4643,7 +4643,7 @@
 
 **Remember:** Solving DᵀV(μ)⁻¹(y − μ) = 0 uses only two moments, staying consistent under overdispersion or wrong correlation.
 
-*True by definition.* Rank \#8911. MSC 62J12 (Generalized linear models (logistic models)), 62F10. arXiv stat.ME, math.ST. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#10263. MSC 62J12 (Generalized linear models (logistic models)), 62F10. arXiv stat.ME, math.ST. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Wedderburn's quasi-likelihood (and its longitudinal extension, Liang–Zeger generalized estimating equations, GEE) defines regression estimates by solving the quasi-score equations D(β)ᵀ V(μ)⁻¹ (y − μ(β)) = 0 using only a mean function μ(β) and working variance-covariance V(μ).
 
@@ -4662,7 +4662,7 @@
 
 **Remember:** Requiring no hyperplane to separate the two classes forces logistic log-likelihood to decay at infinity.
 
-*Rules out counterexamples.* Rank \#8939. MSC 62J12 (Generalized linear models (logistic models)). arXiv stat.ME, stat.TH. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#12246. MSC 62J12 (Generalized linear models (logistic models)). arXiv stat.ME, stat.TH. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** In binary logistic regression, give each observation the signed score ±xᵢ·β, with the plus sign for outcome one. The sample overlaps if no coefficient vector β makes every signed score nonnegative and at least one positive, so no direction separates the outcomes.
 
@@ -4680,7 +4680,7 @@
 
 **Remember:** Requiring every containing intersection hypothesis to reject controls family-wise error without extra penalty.
 
-*Rules out counterexamples.* Rank \#12985. MSC 62J15 (Paired and multiple comparisons; multiple testing). arXiv stat.TH. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Rules out counterexamples.* Rank \#12296. MSC 62J15 (Paired and multiple comparisons; multiple testing). arXiv stat.TH. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** Closed testing tests at level α, for each nonempty subset of a finite family of hypotheses, the claim that all its members are true. It rejects an original hypothesis only if every such claim containing it is rejected.
 
@@ -4699,7 +4699,7 @@
 
 **Remember:** Weighting local linear fits ∑ w̄<sub>k</sub>(x)(a<sub>k</sub>ᵀx + b<sub>k</sub>) by fuzzy rules yields universal smooth approximators.
 
-*True by definition.* Rank \#12990. MSC 62J86 (Fuzziness, and linear inference and regression), 62J02. arXiv cs.LG, stat.ML. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#10376. MSC 62J86 (Fuzziness, and linear inference and regression), 62J02. arXiv cs.LG, stat.ML. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A Takagi–Sugeno (TS) fuzzy regression model (implemented adaptively in ANFIS) assigns each fuzzy rule k a normalized firing weight w̄<sub>k</sub>(x) ∈ \[0, 1\] (∑ w̄<sub>k</sub> = 1) and outputs the convex blend ŷ(x) = ∑ w̄<sub>k</sub>(x) (a<sub>k</sub>ᵀ x + b<sub>k</sub>) of local linear functions.
 
@@ -4718,7 +4718,7 @@
 
 **Remember:** Replacing discrete run counts by a design measure makes information matrices convex and bounds support size.
 
-*True by definition.* Rank \#7152. MSC 62K05 (Optimal statistical designs). arXiv stat.ME, math.ST. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#5966. MSC 62K05 (Optimal statistical designs). arXiv stat.ME, math.ST. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An optimal experimental design minimizes a scalar criterion of the estimator covariance matrix over probability measures (approximate designs) on the experimental region rather than only integer run counts.
 
@@ -4736,7 +4736,7 @@
 
 **Remember:** Equal frequency of every ordered t-tuple in any t columns makes all effects up to order ⌊t/2⌋ orthogonal.
 
-*True by definition.* Rank \#8153. MSC 62K15 (Factorial statistical designs), 05B15. arXiv stat.ME, math.CO. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5697. MSC 62K15 (Factorial statistical designs), 05B15. arXiv stat.ME, math.CO. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An orthogonal array of strength t is a table over a finite symbol set in which, for every choice of t columns, every ordered t-tuple of symbols appears the same number of times across the rows.
 
@@ -4754,7 +4754,7 @@
 
 **Remember:** Superimposing Latin squares so every symbol pair appears once removes three or more nuisance factors without confounding.
 
-*True by definition.* Rank \#12194. MSC 62K10 (Statistical block designs), 05B15. arXiv stat.ME, math.CO. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7642. MSC 62K10 (Statistical block designs), 05B15. arXiv stat.ME, math.CO. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Two Latin squares of order n are orthogonal (forming a Graeco–Latin square) if superimposing them produces all n² ordered pairs of symbols exactly once; a set of mutually orthogonal Latin squares has every pair orthogonal.
 
@@ -4772,7 +4772,7 @@
 
 **Remember:** Discarding allocations that fail a covariate-balance cutoff trims estimator variance while preserving randomization tests.
 
-*Rules out counterexamples.* Rank \#12587. MSC 62K05 (Optimal statistical designs), 62D20. arXiv stat.ME. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#12026. MSC 62K05 (Optimal statistical designs), 62D20. arXiv stat.ME. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** Restricted randomization (rerandomization) draws random treatment allocations repeatedly until a pre-specified covariate-balance criterion between treatment and control groups is satisfied.
 
@@ -4790,7 +4790,7 @@
 
 **Remember:** Maximizing det M(ξ) minimizes confidence ellipsoid volume and max prediction variance by Kiefer–Wolfowitz.
 
-*True by definition.* Rank \#13097. MSC 62K05 (Optimal statistical designs). arXiv math.ST, stat.ME. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#9555. MSC 62K05 (Optimal statistical designs). arXiv math.ST, stat.ME. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a linear regression design measure ξ with p×p information matrix M(ξ) = ∫ f(x)f(x)ᵀ dξ(x), a D-optimal design maximizes det M(ξ) (equivalently log det M(ξ)).
 
@@ -4808,7 +4808,7 @@
 
 **Remember:** Under uniform integrability, stopping a martingale at any non-anticipating time preserves its initial expectation.
 
-*Rules out counterexamples.* Rank \#1492. MSC 62L10 (Sequential statistical analysis), 60G40. arXiv math.PR, math.ST. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#2156. MSC 62L10 (Sequential statistical analysis), 60G40. arXiv math.PR, math.ST. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Doob's optional stopping theorem asserts that for a martingale (M<sub>n</sub>) and a stopping time τ satisfying regularity (such as boundedness or uniform integrability), the stopped expectation satisfies E\[M\_τ\] = E\[M₀\].
 
@@ -4826,7 +4826,7 @@
 
 **Remember:** Flooring a running log-likelihood sum at zero turns quickest change detection into a minimax-optimal reflecting walk.
 
-*True by definition.* Rank \#5401. MSC 62L10 (Sequential statistical analysis), 62P30, 93E10. arXiv math.ST, stat.ME. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#6693. MSC 62L10 (Sequential statistical analysis), 62P30, 93E10. arXiv math.ST, stat.ME. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Page's cumulative sum (CUSUM) statistic updates S<sub>n</sub> = max(0, S<sub>n−1</sub> + log(f₁(X<sub>n</sub>)/f₀(X<sub>n</sub>))) recursively and raises a change-point alarm the first time S<sub>n</sub> exceeds a threshold h.
 
@@ -4845,7 +4845,7 @@
 
 **Remember:** Stopping when the running likelihood ratio crosses A or B minimizes expected sample size among all valid tests.
 
-*True by definition.* Rank \#6181. MSC 62L10 (Sequential statistical analysis), 62F03. arXiv math.ST, stat.TH. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5327. MSC 62L10 (Sequential statistical analysis), 62F03. arXiv math.ST, stat.TH. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Wald's sequential probability ratio test (SPRT) observes i.i.d. data sequentially and stops at the first time the cumulative likelihood ratio Λ<sub>n</sub> = ∏ f₁(X<sub>i</sub>)/f₀(X<sub>i</sub>) falls outside (B, A), rejecting H₀ if Λ<sub>n</sub> ≥ A and accepting if Λ<sub>n</sub> ≤ B.
 
@@ -4864,7 +4864,7 @@
 
 **Remember:** Sampling parameters from the posterior and acting greedily explores uncertain arms automatically with optimal regret.
 
-*True by definition.* Rank \#6199. MSC 62L05 (Sequential statistical design), 62F15. arXiv stat.ML, stat.ME. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#8942. MSC 62L05 (Sequential statistical design), 62F15. arXiv stat.ML, stat.ME. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Thompson sampling selects each action sequentially by drawing a parameter vector from the current Bayesian posterior distribution and choosing the action that maximizes expected reward under that sampled parameter.
 
@@ -4882,7 +4882,7 @@
 
 **Remember:** Choosing step sizes with ∑a<sub>n</sub> = ∞ and ∑a<sub>n</sub>² &lt; ∞ makes Robbins–Monro noisy iterates converge to the true root.
 
-*Rules out counterexamples.* Rank \#8174. MSC 62L20 (Stochastic approximation). arXiv math.ST, math.PR. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#10453. MSC 62L20 (Stochastic approximation). arXiv math.ST, math.PR. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** To solve M(θ) = α using only noisy evaluations Y<sub>n</sub> with E\[Y<sub>n</sub> \| θ<sub>n</sub>\] = M(θ<sub>n</sub>), the Robbins–Monro iteration updates θ<sub>n+1</sub> = θ<sub>n</sub> − a<sub>n</sub>(Y<sub>n</sub> − α) using positive step sizes satisfying ∑ a<sub>n</sub> = ∞ and ∑ a<sub>n</sub>² &lt; ∞.
 
@@ -4900,7 +4900,7 @@
 
 **Remember:** Factoring state evolution and observations via Markov independence updates posterior estimates recursively online.
 
-*True by definition.* Rank \#8192. MSC 62L12 (Sequential estimation), 62M20. arXiv stat.ME, math.ST. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#10853. MSC 62L12 (Sequential estimation), 62M20. arXiv stat.ME, math.ST. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Sequential Bayesian estimation models an evolving parameter or state as a Markov chain observed through conditionally independent measurements, propagating the posterior density forward by predict-and-update recursions.
 
@@ -4918,7 +4918,7 @@
 
 **Remember:** Stopping at the first draw exceeding half the prophet's expected maximum guarantees at least half the offline optimum.
 
-*True by definition.* Rank \#8961. MSC 62L15 (Optimal stopping in statistics), 60G40. arXiv math.PR, cs.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#11327. MSC 62L15 (Optimal stopping in statistics), 60G40. arXiv math.PR, cs.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A prophet inequality compares the expected payoff of an online stopping rule observing independent random draws X₁, …, X<sub>n</sub> sequentially from known distributions against E\[max<sub>i</sub> X<sub>i</sub>\], the payoff of a prophet who sees all realizations in advance.
 
@@ -4937,7 +4937,7 @@
 
 **Remember:** Sampling until a running variance criterion triggers delivers fixed-width confidence intervals impossible at fixed n.
 
-*Makes the theorem clean to state or prove.* Rank \#9850. MSC 62L12 (Sequential estimation). arXiv math.ST, stat.ME. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#9308. MSC 62L12 (Sequential estimation). arXiv math.ST, stat.ME. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A sequential estimation procedure uses a pre-defined stopping rule N that monitors running sample statistics (such as sample variance s<sub>n</sub>²) and halts sampling once target precision is reached.
 
@@ -4956,7 +4956,7 @@
 
 **Remember:** Demanding P\_θ(θ ∈ C<sub>t</sub> for all t) ≥ 1 − α lets analysts peek and stop adaptively without error inflation.
 
-*True by definition.* Rank \#12859. MSC 62L10 (Sequential statistical analysis). arXiv stat.ME, stat.TH. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*True by definition.* Rank \#12244. MSC 62L10 (Sequential statistical analysis). arXiv stat.ME, stat.TH. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A confidence sequence at level 1−α is a sequence of random sets Cₜ that, with probability at least 1−α, all contain the true parameter at once. In symbols, Pθ(θ ∈ Cₜ for every t) ≥ 1−α for every θ.
 
@@ -4974,7 +4974,7 @@
 
 **Remember:** Splitting any stationary process into deterministic plus causal white-noise MA(∞) gives exact linear prediction.
 
-*True by definition.* Rank \#2419. MSC 62M20 (Inference from stochastic processes and prediction), 60G10. arXiv math.PR, math.ST. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#2963. MSC 62M20 (Inference from stochastic processes and prediction), 60G10. arXiv math.PR, math.ST. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Wold's representation theorem decomposes any covariance-stationary process uniquely as Y<sub>t</sub> = ∑<sub>j=0</sub><sup>∞</sup> b<sub>j</sub> ε<sub>t−j</sub> + η<sub>t</sub>, an orthogonal sum of a causal square-summable moving average of one-step innovations ε<sub>t</sub> and a linearly deterministic process η<sub>t</sub>.
 
@@ -4992,7 +4992,7 @@
 
 **Remember:** A stationary linear combination of integrated series eliminates spurious regression and equates to error correction.
 
-*True by definition.* Rank \#3086. MSC 62M10 (Time series, auto-correlation, regression, etc. in statistics (GARCH)), 62P20, 91B84. arXiv econ.EM, math.ST. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#4261. MSC 62M10 (Time series, auto-correlation, regression, etc. in statistics (GARCH)), 62P20, 91B84. arXiv econ.EM, math.ST. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Several time series that are each integrated of order d (requiring d differences to become stationary) are cointegrated if a nontrivial linear combination of them is integrated of a strictly lower order (such as stationary I(0)).
 
@@ -5010,7 +5010,7 @@
 
 **Remember:** Letting conditional variance evolve linearly in past squared shocks captures volatility clustering with uncorrelated errors.
 
-*True by definition.* Rank \#3723. MSC 62M10 (Time series, auto-correlation, regression, etc. in statistics (GARCH)), 62P05. arXiv econ.EM, q-fin.ST. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#4705. MSC 62M10 (Time series, auto-correlation, regression, etc. in statistics (GARCH)), 62P05. arXiv econ.EM, q-fin.ST. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An ARCH/GARCH model specifies innovations ε<sub>t</sub> = σ<sub>t</sub> z<sub>t</sub> with i.i.d. standardized shocks z<sub>t</sub> and conditional variance σ<sub>t</sub>² evolving linearly in past squared innovations ε<sub>t−i</sub>² and past conditional variances σ<sub>t−j</sub>².
 
@@ -5029,7 +5029,7 @@
 
 **Remember:** Transforming Wiener–Hopf orthogonality into frequency space yields the optimal stationary filter as a spectral ratio.
 
-*True by definition.* Rank \#4479. MSC 62M20 (Inference from stochastic processes and prediction), 62M15. arXiv math.ST, stat.ME. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#4663. MSC 62M20 (Inference from stochastic processes and prediction), 62M15. arXiv math.ST, stat.ME. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Wiener filter is the linear time-invariant filter applied to a noisy stationary observation that minimizes mean squared error relative to an unobserved target stationary process with known signal and noise spectra.
 
@@ -5047,7 +5047,7 @@
 
 **Remember:** Besag's pseudolikelihood multiplies full local conditionals, bypassing intractable Gibbs partition functions consistently.
 
-*True by definition.* Rank \#4507. MSC 62M40 (Random fields; image analysis), 62F10. arXiv stat.ME, math.ST. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#5815. MSC 62M40 (Random fields; image analysis), 62F10. arXiv stat.ME, math.ST. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Besag's pseudolikelihood approximates the joint likelihood of a spatial Markov random field by the product ∏<sub>i</sub> p\_θ(x<sub>i</sub> \| x<sub>−i</sub>) of each site's full conditional probability given its neighbors.
 
@@ -5065,7 +5065,7 @@
 
 **Remember:** Combining forward–backward state posteriors with closed-form M-steps guarantees monotone HMM likelihood ascent.
 
-*True by definition.* Rank \#5428. MSC 62M05 (Markov processes: estimation; hidden Markov models), 62F10. arXiv stat.ME, stat.ML. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#6337. MSC 62M05 (Markov processes: estimation; hidden Markov models), 62F10. arXiv stat.ME, stat.ML. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Baum–Welch algorithm is the expectation–maximization (EM) procedure for hidden Markov models, computing posterior state and transition occupancy counts via the forward–backward recursion and re-estimating parameters by normalization.
 
@@ -5083,7 +5083,7 @@
 
 **Remember:** Propagating weighted state particles with resampling generalizes Kalman filtering to nonlinear non-Gaussian systems.
 
-*True by definition.* Rank \#5454. MSC 62M20 (Inference from stochastic processes and prediction), 65C05. arXiv stat.CO, stat.ME. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#5424. MSC 62M20 (Inference from stochastic processes and prediction), 65C05. arXiv stat.CO, stat.ME. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A particle filter (sequential Monte Carlo method) approximates the sequence of filtering posteriors of a general nonlinear, non-Gaussian state-space model by a cloud of weighted random particles updated via proposal propagation, likelihood weighting, and resampling.
 
@@ -5102,7 +5102,7 @@
 
 **Remember:** Defining spectral density as the Fourier transform of autocovariance turns linear filters into pointwise products.
 
-*True by definition.* Rank \#6226. MSC 62M15 (Inference from stochastic processes and spectral analysis), 62M10, 70L05. arXiv math.ST, stat.TH. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#1400. MSC 62M15 (Inference from stochastic processes and spectral analysis), 62M10, 70L05. arXiv math.ST, stat.TH. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a weakly stationary series with summable autocovariance γ(h), the spectral density is f(ω) = (1/(2π)) ∑<sub>h</sub> γ(h) exp(−iωh), recovering γ(h) = ∫<sub>−π</sub><sup>π</sup> exp(iωh) f(ω) dω.
 
@@ -5121,7 +5121,7 @@
 
 **Remember:** Conditioning observations on a latent Markov chain turns exponential path sums into linear-time recursions.
 
-*True by definition.* Rank \#6250. MSC 62M05 (Markov processes: estimation; hidden Markov models). arXiv stat.ME, stat.ML. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#4780. MSC 62M05 (Markov processes: estimation; hidden Markov models). arXiv stat.ME, stat.ML. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A hidden Markov model pairs an unobserved Markov chain (X<sub>t</sub>) on K states with observations (Y<sub>t</sub>) that are conditionally independent given (X<sub>t</sub>), each Y<sub>t</sub> depending solely on the current state X<sub>t</sub>.
 
@@ -5139,7 +5139,7 @@
 
 **Remember:** Requiring every finite spatial slice to be Gaussian makes conditioning, marginalization, and interpolation closed form.
 
-*True by definition.* Rank \#6284. MSC 62M40 (Random fields; image analysis), 60G15. arXiv math.PR, stat.ME. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#4641. MSC 62M40 (Random fields; image analysis), 60G15. arXiv math.PR, stat.ME. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Gaussian random field (GRF) over a multidimensional spatial domain is a random function f(x) whose values at every finite collection of locations have a joint multivariate normal distribution determined solely by mean and covariance functions.
 
@@ -5157,7 +5157,7 @@
 
 **Remember:** Reparametrizing AR(1) in first differences tests the unit-root boundary ρ = 1 via a pivotal Brownian functional.
 
-*Makes the theorem clean to state or prove.* Rank \#7183. MSC 62M02 (Markov processes: hypothesis testing), 62M10. arXiv econ.EM, math.ST. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#7615. MSC 62M02 (Markov processes: hypothesis testing), 62M10. arXiv econ.EM, math.ST. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Dickey–Fuller test rewrites the Markovian AR(1) model Y<sub>t</sub> = ρY<sub>t−1</sub> + ε<sub>t</sub> as ΔY<sub>t</sub> = (ρ − 1)Y<sub>t−1</sub> + ε<sub>t</sub> and tests the unit-root null hypothesis ρ = 1 against stationarity \|ρ\| &lt; 1.
 
@@ -5175,7 +5175,7 @@
 
 **Remember:** Approximating Toeplitz log-likelihoods via periodogram ratios replaces O(n³) inversions with O(n log n) sums.
 
-*True by definition.* Rank \#7203. MSC 62M15 (Inference from stochastic processes and spectral analysis), 62M10. arXiv math.ST, stat.ME. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#10139. MSC 62M15 (Inference from stochastic processes and spectral analysis), 62M10. arXiv math.ST, stat.ME. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Whittle log-likelihood replaces the exact Gaussian time-domain quadratic form xᵀΣ(θ)⁻¹x + log det Σ(θ) by the frequency-domain sum ∑<sub>k</sub> \[log f\_θ(ω<sub>k</sub>) + I<sub>n</sub>(ω<sub>k</sub>)/f\_θ(ω<sub>k</sub>)\] over Fourier frequencies.
 
@@ -5193,7 +5193,7 @@
 
 **Remember:** Summing past excitation kernels maps self-exciting Hawkes arrivals to a branching process stable iff ∫φ &lt; 1.
 
-*True by definition.* Rank \#8215. MSC 62M09 (Non-Markovian processes: estimation), 60G55. arXiv math.PR, stat.ME. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#10025. MSC 62M09 (Non-Markovian processes: estimation), 60G55. arXiv math.PR, stat.ME. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A linear Hawkes process is a self-exciting point process whose conditional intensity at time t equals a baseline rate μ(t) plus the sum ∑<sub>t<sub>k</sub> &lt; t</sub> φ(t − t<sub>k</sub>) of nonnegative excitation kernels triggered by all past arrivals.
 
@@ -5211,7 +5211,7 @@
 
 **Remember:** A single Matérn parameter ν tunes spatial covariance so a Gaussian field is exactly m-times differentiable iff ν &gt; m.
 
-*True by definition.* Rank \#8244. MSC 62M30 (Inference from spatial processes), 60G15, 86A32. arXiv stat.ME, math.ST. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#9007. MSC 62M30 (Inference from spatial processes), 60G15, 86A32. arXiv stat.ME, math.ST. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Matérn covariance function specifies stationary isotropic spatial covariance between points at distance d using modified Bessel functions with scale ρ and smoothness parameter ν &gt; 0, interpolating between exponential (ν = 1/2) and Gaussian (ν → ∞) kernels.
 
@@ -5229,7 +5229,7 @@
 
 **Remember:** Adding lagged first differences absorbs higher-order autocorrelation so unit-root testing keeps one universal limit law.
 
-*True by definition.* Rank \#9873. MSC 62M07 (Non-Markovian processes: hypothesis testing), 62M10. arXiv econ.EM, stat.ME. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#9422. MSC 62M07 (Non-Markovian processes: hypothesis testing), 62M10. arXiv econ.EM, stat.ME. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Augmented Dickey–Fuller (ADF) test augments the unit-root regression ΔY<sub>t</sub> = δY<sub>t−1</sub> + ε<sub>t</sub> with p − 1 lagged differences ΔY<sub>t−1</sub>, …, ΔY<sub>t−p+1</sub> to test for a unit root in general AR(p) or non-Markovian linear processes.
 
@@ -5247,7 +5247,7 @@
 
 **Remember:** Taking trend-stationarity as the null via squared partial sums cleanly separates transitory shocks from unit roots.
 
-*Makes the theorem clean to state or prove.* Rank \#10991. MSC 62M07 (Non-Markovian processes: hypothesis testing), 62M10. arXiv econ.EM, stat.ME. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#11041. MSC 62M07 (Non-Markovian processes: hypothesis testing), 62M10. arXiv econ.EM, stat.ME. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The Kwiatkowski–Phillips–Schmidt–Shin (KPSS) test specifies trend-stationarity as the null hypothesis against a random-walk unit-root alternative, measuring the normalized average squared partial sum of detrended residuals.
 
@@ -5265,7 +5265,7 @@
 
 **Remember:** Modeling increment variance 2γ(h) = Var(Z(x + h) − Z(x)) yields BLUP kriging without assuming a known global mean.
 
-*True by definition.* Rank \#13104. MSC 62M30 (Inference from spatial processes), 62H11. arXiv stat.ME, stat.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#9955. MSC 62M30 (Inference from spatial processes), 62H11. arXiv stat.ME, stat.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** An intrinsically stationary random field Z(x) has constant mean and increment variance 2γ(h) = Var(Z(x + h) − Z(x)) depending only on spatial lag h, where γ(h) is the semivariogram; ordinary kriging predicts Z(x₀) by ∑ w<sub>i</sub> Z(x<sub>i</sub>) with ∑ w<sub>i</sub> = 1.
 
@@ -5284,7 +5284,7 @@
 
 **Remember:** Requiring convex normalized membership on ℝ reduces fuzzy time-series operations cleanly to α-cut interval arithmetic.
 
-*True by definition.* Rank \#13405. MSC 62M86 (Inference from stochastic processes and fuzziness), 03E72. arXiv stat.ME, math.ST. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#10955. MSC 62M86 (Inference from stochastic processes and fuzziness), 03E72. arXiv stat.ME, math.ST. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A fuzzy number is a convex, normalized fuzzy set on the real line ℝ whose α-cuts form a nested family of closed real intervals encoding imprecise numerical observations in a stochastic process.
 
@@ -5302,7 +5302,7 @@
 
 **Remember:** Subtracting integrated predictable intensity from a counting process makes survival residuals zero-mean martingales.
 
-*True by definition.* Rank \#2447. MSC 62N01 (Censored data models), 60G55. arXiv math.ST, math.PR. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#4716. MSC 62N01 (Censored data models), 60G55. arXiv math.ST, math.PR. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A counting process N(t) tracks cumulative non-decreasing integer event counts over time; subtracting its predictable compensator A(t) = ∫₀<sup>t</sup> Y(s)λ(s) ds yields a zero-mean local martingale M(t) = N(t) − A(t).
 
@@ -5320,7 +5320,7 @@
 
 **Remember:** Conditioning on the risk set at each event time cancels the unknown baseline hazard in Cox partial likelihood.
 
-*True by definition.* Rank \#3746. MSC 62N02 (Estimation in survival analysis and censored data), 62P10. arXiv stat.AP, stat.ME. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#6235. MSC 62N02 (Estimation in survival analysis and censored data), 62P10. arXiv stat.AP, stat.ME. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In a proportional hazards model, subject i has event rate λ₀(t)rᵢ at time t, a common baseline rate λ₀(t) times the subject’s own multiplier rᵢ. The risk set at time t is the set of subjects who have not yet had the event.
 
@@ -5338,7 +5338,7 @@
 
 **Remember:** Conditioning on the first replacement time gives a recursive renewal equation whose long-run failure rate is always 1/μ.
 
-*True by definition.* Rank \#4537. MSC 62N05 (Reliability and life testing), 60K05. arXiv math.PR, stat.ME. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#5075. MSC 62N05 (Reliability and life testing), 60K05. arXiv math.PR, stat.ME. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A renewal process counts successive component replacements separated by i.i.d. positive lifetimes with finite mean μ; its expected count m(t) = E\[N(t)\] satisfies the renewal integral equation m(t) = F(t) + (m \* F)(t).
 
@@ -5356,7 +5356,7 @@
 
 **Remember:** Conditioning on risk sets at each event time sums uncorrelated hypergeometric scores to test survival equality.
 
-*True by definition.* Rank \#12862. MSC 62N03 (Testing in survival analysis and censored data), 62G10. arXiv stat.ME, math.ST. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#10686. MSC 62N03 (Testing in survival analysis and censored data), 62G10. arXiv stat.ME, math.ST. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** At each observed event time t<sub>j</sub> with d<sub>j</sub> total events among n<sub>j</sub> at-risk subjects (n<sub>1j</sub> in group 1), the log-rank statistic sums the centered group-1 event counts O<sub>1j</sub> − E<sub>1j</sub>, where E<sub>1j</sub> = d<sub>j</sub> n<sub>1j</sub>/n<sub>j</sub>.
 
@@ -5375,7 +5375,7 @@
 
 **Remember:** Relaxing probability additivity to monotonicity yields fuzzy measures whose Choquet integrals bound vague lifetimes.
 
-*True by definition.* Rank \#13235. MSC 62N86 (Fuzziness, and survival analysis and censored data), 28E10. arXiv math.ST, stat.ME. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#11137. MSC 62N86 (Fuzziness, and survival analysis and censored data), 28E10. arXiv math.ST, stat.ME. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A fuzzy measure (Choquet capacity) is a normalized set function g with g(∅) = 0, g(Ω) = 1 satisfying monotonicity (A ⊂ B ⇒ g(A) ≤ g(B)) in place of classical probability additivity.
 
@@ -5393,7 +5393,7 @@
 
 **Remember:** Minimizing an inverse-covariance quadratic norm of zero-mean moments achieves semiparametric efficiency without a likelihood.
 
-*True by definition.* Rank \#3121. MSC 62P20 (Applications of statistics to economics), 62F12. arXiv econ.EM, math.ST. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5087. MSC 62P20 (Applications of statistics to economics), 62F12. arXiv econ.EM, math.ST. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Hansen's Generalized Method of Moments (GMM) estimates θ from overidentified zero-mean moment conditions E\[g(X, θ₀)\] = 0 by minimizing the weighted quadratic form ḡ<sub>n</sub>(θ)ᵀ W ḡ<sub>n</sub>(θ) of sample moment averages.
 
@@ -5411,7 +5411,7 @@
 
 **Remember:** Continuity of potential outcomes across an assignment threshold identifies causal effects locally as a jump limit.
 
-*Rules out counterexamples.* Rank \#3766. MSC 62P20 (Applications of statistics to economics), 62D20. arXiv econ.EM, stat.ME. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#5723. MSC 62P20 (Applications of statistics to economics), 62D20. arXiv econ.EM, stat.ME. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A sharp regression discontinuity design (RDD) assigns treatment deterministically whenever a running score X crosses a cutoff c, identifying the local average treatment effect at X = c as the jump lim<sub>x↓c</sub> E\[Y\|X=x\] − lim<sub>x↑c</sub> E\[Y\|X=x\].
 
@@ -5429,7 +5429,7 @@
 
 **Remember:** Fixing edge probabilities purely by latent node communities turns network clustering into exact spectral threshold theory.
 
-*True by definition.* Rank \#5480. MSC 62P25 (Applications of statistics to social sciences), 62R07. arXiv stat.ML, math.ST. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#7252. MSC 62P25 (Applications of statistics to social sciences), 62R07. arXiv stat.ML, math.ST. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A stochastic block model (SBM) partitions n graph vertices into k latent communities and generates edges independently with probabilities P<sub>ab</sub> depending only on the community memberships of the endpoints.
 
@@ -5448,7 +5448,7 @@
 
 **Remember:** The fraction of singly observed species N₁/n estimates the missing probability mass of all unseen species nonparametrically.
 
-*True by definition.* Rank \#6308. MSC 62P12 (Applications of statistics to environmental and related topics), 62G05. arXiv math.ST, stat.ME. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#8621. MSC 62P12 (Applications of statistics to environmental and related topics), 62G05. arXiv math.ST, stat.ME. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Good–Turing frequency estimation adjusts the estimated probability of species seen r times to (r + 1)N<sub>r+1</sub>/(n N<sub>r</sub>), and estimates the total probability mass of all hitherto unseen species by the singleton proportion N₁/n.
 
@@ -5466,7 +5466,7 @@
 
 **Remember:** Solving the Lundberg moment-generating equation bounds ultimate insurer ruin exponentially by e<sup>−Ru</sup>.
 
-*True by definition.* Rank \#7235. MSC 62P05 (Applications of statistics to actuarial sciences and financial mathematics), 60K05. arXiv q-fin.RM, math.PR. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#8890. MSC 62P05 (Applications of statistics to actuarial sciences and financial mathematics), 60K05. arXiv q-fin.RM, math.PR. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** In collective risk ruin theory (the Cramér–Lundberg model), an insurer's surplus U(t) = u + ct − ∑<sub>i=1</sub><sup>N(t)</sup> X<sub>i</sub> starts at capital u, collects premium at rate c, and pays compound-Poisson claims X<sub>i</sub>.
 
@@ -5484,7 +5484,7 @@
 
 **Remember:** Projecting the Bayesian predictive mean onto linear rules blends individual and collective claims by variance ratio.
 
-*True by definition.* Rank \#8269. MSC 62P05 (Applications of statistics to actuarial sciences and financial mathematics), 62C10, 91G05. arXiv q-fin.RM, stat.ME. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#9089. MSC 62P05 (Applications of statistics to actuarial sciences and financial mathematics), 62C10, 91G05. arXiv q-fin.RM, stat.ME. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Bühlmann's credibility estimator sets the risk premium to μ̂ = z x̄ + (1 − z)μ, the minimum-MSE linear approximation to the Bayes predictive mean, with credibility weight z = n/(n + v/a) determined by within-risk variance v and between-risk variance a.
 
@@ -5502,7 +5502,7 @@
 
 **Remember:** Adjusting local p-values by the global upcrossing rate prevents parameter scans from mistaking noise for physics.
 
-*Rules out counterexamples.* Rank \#11007. MSC 62P35 (Applications of statistics to physics), 62J15. arXiv physics.data-an, stat.AP. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#11907. MSC 62P35 (Applications of statistics to physics), 62J15. arXiv physics.data-an, stat.AP. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** The look-elsewhere effect is the inflation of false-discovery probability when maximizing a test statistic across an unknown nuisance parameter (such as particle mass), quantified by the global p-value versus local p-value ratio (the trials factor).
 
@@ -5520,7 +5520,7 @@
 
 **Remember:** Averaging losses past the α-quantile stays subadditive and convex, fixing Value-at-Risk's diversification flaw.
 
-*True by definition.* Rank \#12597. MSC 62P05 (Applications of statistics to actuarial sciences and financial mathematics), 62C05. arXiv stat.AP, stat.ME. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#7849. MSC 62P05 (Applications of statistics to actuarial sciences and financial mathematics), 62C05. arXiv stat.AP, stat.ME. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A risk measure ρ is coherent if it is monotone, translation-invariant, positively homogeneous, and subadditive (ρ(X + Y) ≤ ρ(X) + ρ(Y)); expected shortfall ES\_α averages the α-worst tail quantiles (1/α) ∫₀<sup>α</sup> VaR<sub>u</sub>(X) du.
 
@@ -5539,7 +5539,7 @@
 
 **Remember:** Expanding arbitrary quantiles as Hermite polynomials in normal quantiles corrects normal tables for skewness and kurtosis.
 
-*True by definition.* Rank \#9898. MSC 62Q05 (Statistical tables), 62E20. arXiv math.ST, stat.CO. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#10475. MSC 62Q05 (Statistical tables), 62E20. arXiv math.ST, stat.CO. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Cornish–Fisher expansion expresses the α-quantile of a standardized random variable asymptotically as a polynomial in the standard normal quantile z\_α weighted by the distribution's skewness, excess kurtosis, and higher cumulants.
 
@@ -5557,7 +5557,7 @@
 
 **Remember:** Bounding output probability ratios across neighboring datasets makes ε-privacy immune to post-processing and composable.
 
-*True by definition.* Rank \#1514. MSC 62R07 (Statistical aspects of big data and data science), 68P27. arXiv cs.CR, stat.ML. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2908. MSC 62R07 (Statistical aspects of big data and data science), 68P27. arXiv cs.CR, stat.ML. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A randomized mechanism M is ε-differentially private if for every pair of datasets D, D′ differing in one individual record and every measurable output set S, P(M(D) ∈ S) ≤ e<sup>ε</sup> P(M(D′) ∈ S).
 
@@ -5575,7 +5575,7 @@
 
 **Remember:** Diagonalizing a random function's covariance operator yields uncorrelated scores and minimal finite-rank L² error.
 
-*True by definition.* Rank \#3792. MSC 62R10 (Functional data analysis), 60G12. arXiv stat.ME, math.ST. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#7952. MSC 62R10 (Functional data analysis), 60G12. arXiv stat.ME, math.ST. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Functional principal component analysis (FPCA) expands a square-integrable random function X(t) in the orthonormal L² eigenfunctions φ<sub>k</sub>(t) of its integral covariance operator (the Karhunen–Loève basis).
 
@@ -5593,7 +5593,7 @@
 
 **Remember:** Expanding log cell probabilities additively maps discrete interaction models onto toric varieties with marginal sufficiency.
 
-*True by definition.* Rank \#7261. MSC 62R01 (Algebraic statistics), 62H17. arXiv stat.ME, math.ST. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#10078. MSC 62R01 (Algebraic statistics), 62H17. arXiv stat.ME, math.ST. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A hierarchical log-linear model represents the logarithms of multi-way contingency-table cell probabilities as a linear combination of main-effect and interaction terms over subsets of categorical variables.
 
@@ -5611,7 +5611,7 @@
 
 **Remember:** Aligning landmark configurations by optimal orthogonal matrices factors out rigid poses to define Riemannian shape distance.
 
-*True by definition.* Rank \#7284. MSC 62R30 (Statistics on manifolds), 62H11. arXiv stat.ME, math.ST. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#10103. MSC 62R30 (Statistics on manifolds), 62H11. arXiv stat.ME, math.ST. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Procrustes analysis defines statistical shape as the equivalence class of landmark configurations modulo translation, isotropic scaling, and rotation, superimposing two shapes by minimizing Frobenius distance over orthogonal transformations.
 
@@ -5629,7 +5629,7 @@
 
 **Remember:** Projecting an isotropic Gaussian onto S<sup>p−1</sup> yields a spherical exponential family whose resultant vector is sufficient.
 
-*True by definition.* Rank \#8302. MSC 62R30 (Statistics on manifolds), 62H11. arXiv stat.ME, math.ST. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9886. MSC 62R30 (Statistics on manifolds), 62H11. arXiv stat.ME, math.ST. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The von Mises–Fisher distribution on the unit sphere S<sup>p−1</sup> ⊂ ℝ<sup>p</sup> has density f(x; μ, κ) = C<sub>p</sub>(κ) exp(κ μᵀx) with mean direction μ ∈ S<sup>p−1</sup> and concentration parameter κ ≥ 0.
 
@@ -5647,7 +5647,7 @@
 
 **Remember:** Defining the Fréchet mean as argmin<sub>p</sub> E\[d(p, X)²\] extends averaging and laws of large numbers to curved spaces.
 
-*True by definition.* Rank \#12870. MSC 62R20 (Statistics on metric spaces), 62R30. arXiv math.ST, stat.TH. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#9005. MSC 62R20 (Statistics on metric spaces), 62R30. arXiv math.ST, stat.TH. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a random element X in a metric space (M, d), a Fréchet (or Karcher) mean is any point p ∈ M minimizing the expected squared distance F(p) = E\[d(p, X)²\], with sample Fréchet mean minimizing (1/n) ∑ d(p, X<sub>i</sub>)².
 
@@ -5666,7 +5666,7 @@
 
 **Remember:** Measuring how closely a Markov kernel garbles E into F metrizes experiments so equivalence transfers risk.
 
-*Makes the theorem clean to state or prove.* Rank \#6635. MSC 62B15 (Theory of statistical experiments), 62C05. arXiv math.ST, stat.TH. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#11978. MSC 62B15 (Theory of statistical experiments), 62C05. arXiv math.ST, stat.TH. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The Le Cam deficiency δ(E, F) of statistical experiment E = {P\_θ} relative to F = {Q\_θ} is inf<sub>K</sub> sup\_θ ‖K P\_θ − Q\_θ‖<sub>TV</sub> over all Markov kernels K, and the Le Cam distance is Δ(E, F) = max(δ(E, F), δ(F, E)).
 
@@ -5685,7 +5685,7 @@
 
 **Remember:** Endowing {p\_θ} with the Fisher metric and dual connections gives exponential families a Pythagorean KL law.
 
-*Makes the theorem clean to state or prove.* Rank \#7620. MSC 62B11 (Information geometry (statistical aspects)), 53B12. arXiv math.ST, math.DG. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#4565. MSC 62B11 (Information geometry (statistical aspects)), 53B12. arXiv math.ST, math.DG. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A statistical manifold is a smooth manifold of probability distributions equipped with the Fisher information Riemannian metric g<sub>ij</sub>(θ) = E\_θ\[∂<sub>i</sub> log p\_θ · ∂<sub>j</sub> log p\_θ\] together with Amari's dual affine connections (e- and m-connections).
 
@@ -5703,7 +5703,7 @@
 
 **Remember:** The Fisher inner product defines the unique Riemannian metric on models invariant under sufficient statistics.
 
-*True by definition.* Rank \#9281. MSC 62B11 (Information geometry (statistical aspects)), 62B10. arXiv math.ST, stat.TH. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#13310. MSC 62B11 (Information geometry (statistical aspects)), 62B10. arXiv math.ST, stat.TH. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** On a smooth parametric manifold of distributions p(x \| θ), the Fisher–Rao metric is the Riemannian inner product g<sub>ij</sub>(θ) = E\_θ\[∂<sub>i</sub> log p(X \| θ) · ∂<sub>j</sub> log p(X \| θ)\], equal to the local Hessian of KL divergence.
 
@@ -5722,7 +5722,7 @@
 
 **Remember:** Defining excess risk under log loss turns the gap to an oracle knowing W into I(W; Y \| X, Z<sup>n</sup>).
 
-*True by definition.* Rank \#11248. MSC 62C10 (Bayesian problems; characterization of Bayes procedures), 94A17. arXiv cs.LG, cs.IT. Level 4: research. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#12488. MSC 62C10 (Bayesian problems; characterization of Bayes procedures), 94A17. arXiv cs.LG, cs.IT. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Let W be the unknown model parameter, Zⁿ the training data, X a new input and Y its outcome. Log loss charges minus the log of the forecast probability of the observed outcome. Minimum excess risk is the best expected loss for Y using (X,Zⁿ) minus the best using (X,Zⁿ,W), each best taken over all forecast rules.
 
@@ -5740,7 +5740,7 @@
 
 **Remember:** Requiring P<sub>n</sub>(A<sub>n</sub>) → 0 to imply Q<sub>n</sub>(A<sub>n</sub>) → 0 lets Le Cam's third lemma shift null Gaussian limits to alternatives.
 
-*Makes the theorem clean to state or prove.* Rank \#10696. MSC 62E20 (Asymptotic distribution theory in statistics), 62F05. arXiv math.ST, stat.TH. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#10140. MSC 62E20 (Asymptotic distribution theory in statistics), 62F05. arXiv math.ST, stat.TH. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A sequence of probability measures Q<sub>n</sub> is contiguous to P<sub>n</sub> (Q<sub>n</sub> ◁ P<sub>n</sub>) if for every sequence of measurable events A<sub>n</sub>, P<sub>n</sub>(A<sub>n</sub>) → 0 implies Q<sub>n</sub>(A<sub>n</sub>) → 0—an asymptotic version of absolute continuity.
 
@@ -5759,7 +5759,7 @@
 
 **Remember:** Expanding local log-likelihood ratios quadratically around θ + h/√n reduces efficiency to a Gaussian shift model.
 
-*Makes the theorem clean to state or prove.* Rank \#4122. MSC 62F12 (Asymptotic properties of parametric estimators), 62B15. arXiv math.ST, stat.TH. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#9712. MSC 62F12 (Asymptotic properties of parametric estimators), 62B15. arXiv math.ST, stat.TH. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A sequence of models is locally asymptotically normal (LAN) at θ if the local log-likelihood ratio log(dP<sub>n, θ+h/√n</sub>/dP<sub>n, θ</sub>) expands as hᵀΔ<sub>n</sub> − (1/2)hᵀI\_θ h + o<sub>P</sub>(1) with Δ<sub>n</sub> → N(0, I\_θ).
 
@@ -5778,7 +5778,7 @@
 
 **Remember:** Embedding laws into an RKHS makes HSIC vanish iff the joint law equals the product of its marginals.
 
-*True by definition.* Rank \#9305. MSC 62H20 (Measures of association (correlation, canonical correlation, etc.)), 46E22, 62H15. arXiv stat.ML, math.ST. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#10965. MSC 62H20 (Measures of association (correlation, canonical correlation, etc.)), 46E22, 62H15. arXiv stat.ML, math.ST. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A kernel sends each probability law to a mean feature vector in a Hilbert space, and it is characteristic if distinct laws get distinct means. A kernel on a product space is ℐ-characteristic if each joint law that differs from the product of its marginals has a different mean. The Hilbert–Schmidt independence criterion is the squared distance between the mean of a joint law and the mean of the product of its marginals.
 
@@ -5797,7 +5797,7 @@
 
 **Remember:** Swap-invariant knockoff copies give null feature scores independent fair signs for exact finite-sample FDR control.
 
-*True by definition.* Rank \#13214. MSC 62J15 (Paired and multiple comparisons; multiple testing). arXiv stat.ME. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#13274. MSC 62J15 (Paired and multiple comparisons; multiple testing). arXiv stat.ME. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Knockoffs are copies of the inputs, one each, whose joint law with the inputs is unchanged by swapping any set of inputs with their copies. The copies are conditionally independent of the outcome given the original inputs. Each pair gets one score, and swapping that pair flips the sign of its score and leaves the other scores unchanged.
 
@@ -5815,7 +5815,7 @@
 
 **Remember:** An e-variable S ≥ 0 with null E\[S\] ≤ 1 bounding every task's loss controls Type-I risk even for data-chosen tasks.
 
-*True by definition.* Rank \#11262. MSC 62L10 (Sequential statistical analysis), 62C05. arXiv stat.TH. Level 4: research. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#13181. MSC 62L10 (Sequential statistical analysis), 62C05. arXiv stat.TH. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** An e-variable is a nonnegative statistic S whose expectation is at most one under every law in the null hypothesis. A decision rule is compatible with S if, for every decision task, the loss of the rule's decision under the null is at most S.
 
@@ -5833,7 +5833,7 @@
 
 **Remember:** Shifting drift via the stochastic exponential turns diffusion hypothesis testing into an explicit likelihood ratio.
 
-*True by definition.* Rank \#1757. MSC 62M02 (Markov processes: hypothesis testing), 60H10. arXiv math.PR, math.ST. Level 4: research. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#6999. MSC 62M02 (Markov processes: hypothesis testing), 60H10. arXiv math.PR, math.ST. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Girsanov's theorem characterizes equivalent changes of probability measure P ↦ Q on path space via the Doléans–Dade stochastic exponential Radon–Nikodym derivative, transforming a Brownian motion with drift into a Q-Brownian motion.
 
@@ -5852,7 +5852,7 @@
 
 **Remember:** Splitting Brier score into calibration plus refinement lets running bin averages eliminate calibration penalty.
 
-*Makes the theorem clean to state or prove.* Rank \#12313. MSC 62M20 (Inference from stochastic processes and prediction), 91A26. arXiv econ.TH, stat.ML. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#12740. MSC 62M20 (Inference from stochastic processes and prediction), 91A26. arXiv econ.TH, stat.ML. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Group the rounds into bins by forecast value. The Brier score is the average squared gap between forecast and outcome. The refinement score is the average squared deviation of each outcome from the mean outcome of its bin.
 
@@ -5870,7 +5870,7 @@
 
 **Remember:** Near-isometry on 2s-sparse vectors lets convex ℓ₁ minimization recover exact s-sparse signals from few measurements.
 
-*True by definition.* Rank \#2171. MSC 62R07 (Statistical aspects of big data and data science), 94A12. arXiv math.ST, cs.IT. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#3660. MSC 62R07 (Statistical aspects of big data and data science), 94A12. arXiv math.ST, cs.IT. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A sensing matrix A satisfies the Restricted Isometry Property (RIP) of order s with constant δ<sub>s</sub> ∈ (0, 1) if (1 − δ<sub>s</sub>)‖x‖₂² ≤ ‖Ax‖₂² ≤ (1 + δ<sub>s</sub>)‖x‖₂² holds for every vector x with at most s nonzero entries.
 
@@ -5888,7 +5888,7 @@
 
 **Remember:** Projecting a positive operator onto the span of training differences keeps all distances and makes learning finite.
 
-*True by definition.* Rank \#12532. MSC 62R07 (Statistical aspects of big data and data science). arXiv stat.ML. Level 4: research. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#13368. MSC 62R07 (Statistical aspects of big data and data science). arXiv stat.ML. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A learned metric on a real Hilbert space sets the squared distance of a difference v to ⟨v, Av⟩. Here A is a bounded self-adjoint operator that is strictly positive on nonzero vectors. The compression of A to the training span, which contains every training difference, sends each v there to the orthogonal projection of Av onto it.
 
@@ -5906,7 +5906,7 @@
 
 **Remember:** Multiscale topological birth–death diagrams are Lipschitz-stable under data noise in bottleneck distance.
 
-*Makes the theorem clean to state or prove.* Rank \#13287. MSC 62R40 (Topological data analysis). arXiv stat.TH, math.ST. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#11099. MSC 62R40 (Topological data analysis). arXiv stat.TH, math.ST. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A persistence diagram encodes a nested filtration of simplicial complexes by the multiset of birth–death pairs (b, d) of homological features (plus the diagonal b = d); bottleneck distance is W<sub>∞</sub>(X, Y) = inf\_φ sup<sub>x</sub> ‖x − φ(x)‖<sub>∞</sub> over bijections φ.
 

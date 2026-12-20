@@ -20,6 +20,71 @@ type Entry = [
   learn?: number,
 ];
 
+interface MasteryStep {
+  step: number;
+  c3: string;
+  name: string;
+  role: "apex" | "core";
+  n: number;
+  lvl: number;
+  up: number;
+  dn: number;
+  cumPct: number;
+  why: string;
+}
+
+interface AnchorDef {
+  step: number;
+  idx: number;
+  rank: number;
+  c3: string;
+  lvl: number;
+  role: "apex" | "core";
+  title: string;
+  why: string;
+}
+
+type Msc3Row = [
+  c3: string,
+  name: string,
+  n: number,
+  lvl: number,
+  depth: number,
+  up: number,
+  dn: number,
+  apexScore: number,
+  apexRank: number,
+  incompScore: number,
+  incompRank: number,
+  ml4: number,
+];
+
+interface Msc3Data {
+  mastery: MasteryStep[];
+  anchors: AnchorDef[];
+  codes: Msc3Row[];
+}
+
+type GuideMode = "mastery" | "anchors" | "all";
+
+const GUIDE_MODES: { key: GuideMode; label: string; desc: string }[] = [
+  {
+    key: "mastery",
+    label: "Mastery sequence",
+    desc: "18-step top-down compression order for readers with mathematical background: 10 generative apexes that collapse whole fields downstream, paired with 8 incompressible cores that resist reduction. Click any code to filter the list below.",
+  },
+  {
+    key: "anchors",
+    label: "25 anchor definitions",
+    desc: "Specific deep definitions from the list (15 unifying apexes and 10 incompressible cores) to study closely so the surrounding theory follows as corollaries. Click any definition to open it immediately.",
+  },
+  {
+    key: "all",
+    label: "All 533 sub-subjects",
+    desc: "Every substantive three-character MSC2020 sub-subject ranked by bidirectional apex power (advanced depth, upstream subsumption, and downstream cross-subject reach). Toggle incompressibility to surface orthogonal deep cores.",
+  },
+];
+
 interface Data {
   subjects: [id: string, title: string][];
   msc: Record<string, string>;
@@ -84,6 +149,30 @@ const RULES = `
 .defs-body { padding: 0 0 16px 20px; }
 .defs-more-wrap { margin: 16px 0 8px; }
 .defs-notes { width: 100%; min-height: 160px; font: 12px/1.5 ui-monospace, monospace; }
+.defs-start { margin: 0 0 16px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--chip); padding: 10px 12px; }
+.defs-start > summary { list-style: none; cursor: pointer; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px; font-size: var(--small); font-weight: 550; color: var(--ink); }
+.defs-start > summary::-webkit-details-marker { display: none; }
+.defs-start-sub { font-weight: 400; color: var(--muted); }
+.defs-start-body { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line); }
+.defs-guide-bar { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 0 0 8px; }
+.defs-guide-modes { display: inline-flex; flex-wrap: wrap; gap: 4px; }
+.defs-guide-desc { margin: 0 0 8px; font-size: var(--small); line-height: var(--leading); color: var(--muted); }
+.defs-guide-list { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); }
+.defs-guide-list > li { border-bottom: 1px solid var(--line); }
+.defs-guide-list > li.defs-guide-head { padding: 8px 6px 4px; font-size: var(--code); font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; background: var(--chip); }
+.defs-guide-row { width: 100%; margin: 0; padding: 8px 6px; background: transparent; border: 0; border-radius: 4px; color: var(--ink); font: var(--small)/var(--leading) var(--sans); text-align: left; cursor: pointer; display: flex; flex-direction: column; gap: 2px; transition: transform var(--press-duration) var(--ease-out), background-color var(--fade-duration); }
+@media (hover: hover) and (pointer: fine) { .defs-guide-row:hover { background: var(--hover); } }
+.defs-guide-row[data-active=true] { background: var(--gray3); }
+.defs-guide-row:focus-visible { outline: 2px solid transparent; box-shadow: var(--focus-ring); }
+.defs-guide-top { width: 100%; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px; }
+.defs-guide-left { display: flex; align-items: baseline; gap: 8px; min-width: 0; flex: 1 1 240px; }
+.defs-guide-rk { font-family: var(--mono); font-size: var(--code); font-variant-numeric: tabular-nums; color: var(--muted); min-width: 28px; flex: none; }
+.defs-guide-code { font-family: var(--mono); font-size: var(--code); font-weight: 600; color: var(--ink); flex: none; }
+.defs-guide-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.defs-guide-name-wrap { font-weight: 500; }
+.defs-guide-meta { font-family: var(--mono); font-size: var(--code); font-variant-numeric: tabular-nums; color: var(--muted); white-space: nowrap; flex: none; }
+.defs-guide-why { padding-left: 36px; font-size: var(--small); line-height: var(--leading); color: var(--muted); }
+.defs-guide-foot { margin-top: 8px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
 .defs [hidden] { display: none !important; }
 `;
 
@@ -150,10 +239,17 @@ async function wire(figure: HTMLElement): Promise<void> {
   if (!box || base === "") return;
   const post = base.replace(/data\/$/, "");
   let data: Data;
+  let msc3Data: Msc3Data | null = null;
   try {
-    const answer = await fetch(`${base}entries.json`);
+    const [answer, msc3Ans] = await Promise.all([
+      fetch(`${base}entries.json`),
+      fetch(`${base}msc3.json`).catch(() => null),
+    ]);
     if (!answer.ok) throw new Error(String(answer.status));
     data = (await answer.json()) as Data;
+    if (msc3Ans && msc3Ans.ok) {
+      msc3Data = (await msc3Ans.json()) as Msc3Data;
+    }
   } catch {
     const wait = box.querySelector(".defs-wait");
     if (wait) wait.textContent = "The list did not load. Every entry is also on its subject page, listed under Sections below.";
@@ -259,7 +355,42 @@ async function wire(figure: HTMLElement): Promise<void> {
     const words = clean(`${entry[1]} ${entry[2]} ${entry[5]} ${entry[6]} ${subjTitle} ${mechName} #${rank}`);
     rows.push({ entry, place, rank, learn, words, loaded: false });
   }
-  box.replaceChildren(tools, shown, order, mechNote, notes, pickBox, list, moreWrap);
+  const startDetails = make("details", "defs-start");
+  const startSummary = make("summary");
+  startSummary.append(
+    document.createTextNode("Top-down mastery: apexes and incompressible cores"),
+    make("span", "defs-start-sub", msc3Data ? `${msc3Data.mastery.length} sub-subjects · ${msc3Data.anchors.length} anchor definitions` : ""),
+  );
+  const startBody = make("div", "defs-start-body");
+  const guideBar = make("div", "defs-guide-bar");
+  const guideModes = make("span", "defs-guide-modes");
+  guideModes.setAttribute("role", "group");
+  guideModes.setAttribute("aria-label", "Top-down mastery view");
+  const guideBtns = GUIDE_MODES.map((gm) => {
+    const b = make("button", "button defs-sort", gm.label);
+    b.type = "button";
+    b.dataset.guide = gm.key;
+    return b;
+  });
+  guideModes.append(...guideBtns);
+  const incompBtn = make("button", "button defs-sort", "Sort by incompressibility");
+  incompBtn.type = "button";
+  incompBtn.title = "Rank all 533 sub-subjects by orthogonal incompressibility relative to the top 10 generative apexes";
+  guideBar.append(guideModes, incompBtn);
+  const guideDesc = make("p", "defs-guide-desc");
+  const guideList = make("ol", "defs-guide-list");
+  const guideFoot = make("div", "defs-guide-foot");
+  const guideMoreBtn = make("button", "button", "Show all");
+  guideMoreBtn.type = "button";
+  const guideClearBtn = make("button", "button", "Clear MSC filter");
+  guideClearBtn.type = "button";
+  guideClearBtn.hidden = true;
+  guideFoot.append(guideMoreBtn, guideClearBtn);
+  startBody.append(guideBar, guideDesc, guideList, guideFoot);
+  startDetails.append(startSummary, startBody);
+  startDetails.hidden = msc3Data === null;
+
+  box.replaceChildren(startDetails, tools, shown, order, mechNote, notes, pickBox, list, moreWrap);
 
   function buildDetails(row: Row): HTMLDetailsElement {
     const entry = row.entry;
@@ -300,6 +431,181 @@ async function wire(figure: HTMLElement): Promise<void> {
   }
   const initSort = params.get("sort");
   let manualSort: "" | "rank" | "learn" = initSort === "rank" || initSort === "learn" ? initSort : "";
+  const initGuide = params.get("guide");
+  let guideMode: GuideMode = initGuide === "mastery" || initGuide === "anchors" || initGuide === "all" ? initGuide : "mastery";
+  let incompOnly = params.get("incomp") === "1";
+  let guideExpanded = false;
+  let allLimit = 10;
+  let activeAnchorIdx = -1;
+  startDetails.open = msc.value === "" && search.value.trim() === "" && mech.value === "";
+
+  function openAnchorEntry(anchor: AnchorDef): void {
+    const row = rows[anchor.idx];
+    if (!row) return;
+    activeAnchorIdx = anchor.idx;
+    renderGuide();
+    const details = buildDetails(row);
+    details.open = true;
+    const roleLabel = anchor.role === "apex" ? "Unifying apex" : "Incompressible core";
+    pickBox.replaceChildren(
+      make("p", "defs-pick-label", `Anchor #${anchor.step} (${roleLabel} · MSC ${anchor.c3}):`),
+      details,
+    );
+    pickBox.hidden = false;
+    void loadInto(row, details);
+    pickBox.scrollIntoView({ block: "nearest" });
+  }
+
+  function renderGuide(): void {
+    if (!msc3Data) return;
+    guideBtns.forEach((b) => {
+      const on = b.dataset.guide === guideMode;
+      b.dataset.active = String(on);
+      b.setAttribute("aria-pressed", String(on));
+    });
+    incompBtn.hidden = guideMode !== "all";
+    incompBtn.dataset.active = String(incompOnly);
+    incompBtn.setAttribute("aria-pressed", String(incompOnly));
+    const metaMode = GUIDE_MODES.find((g) => g.key === guideMode) ?? GUIDE_MODES[0]!;
+    guideDesc.textContent = metaMode.desc;
+    guideClearBtn.hidden = msc.value === "";
+
+    const frag = document.createDocumentFragment();
+    if (guideMode === "mastery") {
+      const apexes = msc3Data.mastery.filter((s) => s.role === "apex");
+      const cores = msc3Data.mastery.filter((s) => s.role === "core");
+      const groups: [string, MasteryStep[]][] = [
+        [`Generative apexes (${apexes.length})`, guideExpanded ? apexes : apexes.slice(0, 5)],
+        [`Incompressible cores (${cores.length})`, guideExpanded ? cores : cores.slice(0, 5)],
+      ];
+      for (const [heading, items] of groups) {
+        frag.append(make("li", "defs-guide-head", heading));
+        for (const step of items) {
+          const li = make("li");
+          const btn = make("button", "defs-guide-row");
+          btn.type = "button";
+          btn.dataset.active = String(msc.value === step.c3);
+          const top = make("span", "defs-guide-top");
+          const left = make("span", "defs-guide-left");
+          left.append(
+            make("span", "defs-guide-rk", `#${step.step}`),
+            make("span", "defs-guide-code", step.c3),
+            make("span", "defs-guide-name", step.name),
+          );
+          const right = make("span", "defs-guide-meta", `${step.up}→${step.dn} subjs · L${step.lvl.toFixed(1)} · ${step.n}e`);
+          top.append(left, right);
+          btn.append(top, make("span", "defs-guide-why", step.why));
+          btn.addEventListener("click", () => {
+            msc.value = msc.value === step.c3 ? "" : step.c3;
+            manualSort = "";
+            apply();
+          });
+          li.append(btn);
+          frag.append(li);
+        }
+      }
+      guideMoreBtn.hidden = false;
+      guideMoreBtn.textContent = guideExpanded ? "Show top 5 of each tier" : `Show all ${msc3Data.mastery.length} sub-subjects`;
+    } else if (guideMode === "anchors") {
+      const apexes = msc3Data.anchors.filter((a) => a.role === "apex");
+      const cores = msc3Data.anchors.filter((a) => a.role === "core");
+      const groups: [string, AnchorDef[]][] = [
+        [`Unifying apex definitions (${apexes.length})`, guideExpanded ? apexes : apexes.slice(0, 5)],
+        [`Incompressible core definitions (${cores.length})`, guideExpanded ? cores : cores.slice(0, 5)],
+      ];
+      for (const [heading, items] of groups) {
+        frag.append(make("li", "defs-guide-head", heading));
+        for (const a of items) {
+          const li = make("li");
+          const btn = make("button", "defs-guide-row");
+          btn.type = "button";
+          btn.dataset.active = String(activeAnchorIdx === a.idx);
+          const top = make("span", "defs-guide-top");
+          const left = make("span", "defs-guide-left");
+          left.append(
+            make("span", "defs-guide-rk", `#${a.step}`),
+            make("span", "defs-guide-code", a.c3),
+            make("span", "defs-guide-name-wrap", a.title),
+          );
+          const right = make("span", "defs-guide-meta", `rank #${a.rank} · L${a.lvl}`);
+          top.append(left, right);
+          btn.append(top, make("span", "defs-guide-why", a.why));
+          btn.addEventListener("click", () => openAnchorEntry(a));
+          li.append(btn);
+          frag.append(li);
+        }
+      }
+      guideMoreBtn.hidden = false;
+      guideMoreBtn.textContent = guideExpanded ? "Show top 5 of each tier" : `Show all ${msc3Data.anchors.length} anchor definitions`;
+    } else {
+      const rankIdx = incompOnly ? 10 : 8;
+      const scoreIdx = incompOnly ? 9 : 7;
+      const pool = [...msc3Data.codes].sort((a, b) => (a[rankIdx] as number) - (b[rankIdx] as number));
+      const items = pool.slice(0, allLimit);
+      for (const r of items) {
+        const c3 = r[0];
+        const li = make("li");
+        const btn = make("button", "defs-guide-row");
+        btn.type = "button";
+        btn.dataset.active = String(msc.value === c3);
+        const top = make("span", "defs-guide-top");
+        const left = make("span", "defs-guide-left");
+        left.append(
+          make("span", "defs-guide-rk", `#${r[rankIdx]}`),
+          make("span", "defs-guide-code", c3),
+          make("span", "defs-guide-name", r[1]),
+        );
+        const sc = (r[scoreIdx] as number).toFixed(1);
+        const metaText = incompOnly
+          ? `incomp ${sc} · L${r[3].toFixed(1)} · d${r[4].toFixed(2)} · ${r[2]}e`
+          : `apex ${sc} · ${r[5]}→${r[6]} subjs · L${r[3].toFixed(1)} · ${r[2]}e`;
+        top.append(left, make("span", "defs-guide-meta", metaText));
+        btn.append(top);
+        btn.addEventListener("click", () => {
+          msc.value = msc.value === c3 ? "" : c3;
+          manualSort = "";
+          apply();
+        });
+        li.append(btn);
+        frag.append(li);
+      }
+      const total = pool.length;
+      guideMoreBtn.hidden = total <= 10;
+      guideMoreBtn.textContent = allLimit >= total ? "Show top 10" : allLimit < 30 ? `Show top 30 of ${total}` : `Show all ${total}`;
+    }
+    guideList.replaceChildren(frag);
+  }
+
+  guideBtns.forEach((b) =>
+    b.addEventListener("click", () => {
+      guideMode = (b.dataset.guide as GuideMode) ?? "mastery";
+      guideExpanded = false;
+      allLimit = 10;
+      renderGuide();
+      syncUrl();
+    }),
+  );
+  incompBtn.addEventListener("click", () => {
+    incompOnly = !incompOnly;
+    allLimit = 10;
+    renderGuide();
+    syncUrl();
+  });
+  guideMoreBtn.addEventListener("click", () => {
+    if (!msc3Data) return;
+    if (guideMode === "all") {
+      const total = msc3Data.codes.length;
+      allLimit = allLimit >= total ? 10 : allLimit < 30 ? 30 : total;
+    } else {
+      guideExpanded = !guideExpanded;
+    }
+    renderGuide();
+  });
+  guideClearBtn.addEventListener("click", () => {
+    msc.value = "";
+    manualSort = "";
+    apply();
+  });
   const hide = params.get("hide") ?? "";
   const off = new Set(hide === "" ? [] : hide.split(",").map(Number).filter((n) => Number.isInteger(n) && n >= 0 && n < KINDS.length));
   function paintKinds(): void {
@@ -376,13 +682,31 @@ async function wire(figure: HTMLElement): Promise<void> {
     io.observe(moreBtn);
   }
 
+  function syncUrl(): void {
+    const next = new URLSearchParams();
+    if (search.value.trim() !== "") next.set("q", search.value.trim());
+    if (mech.value !== "") next.set("mech", mech.value);
+    if (msc.value !== "") next.set("msc", msc.value);
+    if (arxiv.value !== "") next.set("arxiv", arxiv.value);
+    if (level.value !== "") next.set("level", level.value);
+    if (source.value !== "") next.set("src", source.value);
+    if (off.size > 0) next.set("hide", [...off].sort().join(","));
+    if (manualSort !== "") next.set("sort", manualSort);
+    if (guideMode !== "mastery") next.set("guide", guideMode);
+    if (incompOnly && guideMode === "all") next.set("incomp", "1");
+    const query = next.toString();
+    history.replaceState(null, "", `${location.pathname}${query === "" ? "" : `?${query}`}${location.hash}`);
+  }
+
   function apply(): void {
     const words = clean(search.value).split(" ").filter((w) => w !== "");
     const bit = SOURCES.find((s) => s.key === source.value)?.bit ?? 0;
     const mechIdx = mech.value === "" ? -1 : mechanisms.findIndex(([id]) => id === mech.value);
     const filtered = isFiltered();
     activeSort = manualSort !== "" ? manualSort : filtered ? "learn" : "rank";
+    activeAnchorIdx = -1;
     paintSort();
+    renderGuide();
 
     const openSubjects = new Set<number>();
     const matched: Row[] = [];
@@ -431,17 +755,7 @@ async function wire(figure: HTMLElement): Promise<void> {
     }
     copy.disabled = n === 0;
     random.disabled = n === 0;
-    const next = new URLSearchParams();
-    if (search.value.trim() !== "") next.set("q", search.value.trim());
-    if (mech.value !== "") next.set("mech", mech.value);
-    if (msc.value !== "") next.set("msc", msc.value);
-    if (arxiv.value !== "") next.set("arxiv", arxiv.value);
-    if (level.value !== "") next.set("level", level.value);
-    if (source.value !== "") next.set("src", source.value);
-    if (off.size > 0) next.set("hide", [...off].sort().join(","));
-    if (manualSort !== "") next.set("sort", manualSort);
-    const query = next.toString();
-    history.replaceState(null, "", `${location.pathname}${query === "" ? "" : `?${query}`}${location.hash}`);
+    syncUrl();
   }
 
   let typing: ReturnType<typeof setTimeout> | undefined;

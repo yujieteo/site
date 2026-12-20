@@ -2,7 +2,7 @@
 
 **Remember:** Requiring the error x − m to be orthogonal to a closed subspace makes best L² approximation linear and unique.
 
-*True by definition.* Rank \#903. MSC 41A45 (Approximation by arbitrary linear expressions), 41A50, 46C05. arXiv math.FA, math.NA. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#944. MSC 41A45 (Approximation by arbitrary linear expressions), 41A50, 46C05. arXiv math.FA, math.NA. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In a Hilbert space H, the orthogonal projection of x onto a closed subspace C is the unique vector m ∈ C such that x − m is orthogonal to every vector in C.
 
@@ -20,7 +20,7 @@
 
 **Remember:** Writing Rₙ(x) as (1/n!)∫ₐˣ(x − t)ⁿf⁽ⁿ⁺¹⁾(t) dt reduces exact Taylor bounds to one integral estimate.
 
-*True by definition.* Rank \#1243. MSC 41A80 (Remainders in approximation formulas), 41A58. arXiv math.CA. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#410. MSC 41A80 (Remainders in approximation formulas), 41A58. arXiv math.CA. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For a function f with absolutely continuous nth derivative between a and x, the integral form of the Taylor remainder expresses f(x) minus its degree-n Taylor polynomial at a as (1/n!)∫ₐˣ(x − t)ⁿf⁽ⁿ⁺¹⁾(t) dt.
 
@@ -38,7 +38,7 @@
 
 **Remember:** Lagrange basis polynomials equal 1 at one node and 0 at all others, so data values read off directly.
 
-*True by definition.* Rank \#2012. MSC 41A05 (Interpolation in approximation theory), 15A03. arXiv math.CA. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#1386. MSC 41A05 (Interpolation in approximation theory), 15A03. arXiv math.CA. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For n + 1 distinct nodes, the Lagrange basis polynomial of the node xᵢ is the product of (x − xⱼ)/(xᵢ − xⱼ) over the other nodes xⱼ. It has degree n and equals 1 at xᵢ, and it equals 0 at every other node (our own).
 
@@ -54,7 +54,7 @@
 
 **Remember:** Writing f = O(g) when \|f\| ≤ C\|g\| eventually lets sums and products of errors combine without tracking constants.
 
-*True by definition.* Rank \#3459. MSC 41A60 (Asymptotic approximations, asymptotic expansions (steepest descent, etc.)), 26A12. arXiv math.CA. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#3305. MSC 41A60 (Asymptotic approximations, asymptotic expansions (steepest descent, etc.)), 26A12. arXiv math.CA. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A function f is O(g) along a limit when \|f(x)\| ≤ C\|g(x)\| for some constant C &gt; 0 and all x sufficiently close to the limit point. The notation groups all functions bounded by a constant multiple of \|g\| into one order class.
 
@@ -72,7 +72,7 @@
 
 **Remember:** Defining ω(f, δ) = sup<sub>\|s−t\|≤δ</sub> \|f(s) − f(t)\| makes ω(f, λδ) ≤ (1 + λ)ω(f, δ) turn moment bounds into rates.
 
-*True by definition.* Rank \#4939. MSC 41A25 (Rate of convergence, degree of approximation), 26A15. arXiv math.CA. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#1072. MSC 41A25 (Rate of convergence, degree of approximation), 26A15. arXiv math.CA. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The modulus of continuity of a function f on an interval is ω(f, δ) = sup{\|f(s) − f(t)\| : \|s − t\| ≤ δ}. It measures the worst-case oscillation of f over any step of size at most δ.
 
@@ -90,7 +90,7 @@
 
 **Remember:** Writing f ∼ g for f/g → 1 reduces products and quotients of asymptotics directly to limit laws.
 
-*True by definition.* Rank \#5519. MSC 41A60 (Asymptotic approximations, asymptotic expansions (steepest descent, etc.)). arXiv math.CA. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#1107. MSC 41A60 (Asymptotic approximations, asymptotic expansions (steepest descent, etc.)). arXiv math.CA. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Two functions are asymptotically equivalent, written f ∼ g, if g is eventually nonzero and the ratio f/g tends to 1. All limits are taken at the same point or at infinity.
 
@@ -106,7 +106,7 @@
 
 **Remember:** Subtracting (Rₙ(x)/W(x))W(t) creates n + 2 zeros so Rolle's theorem yields f⁽ⁿ⁺¹⁾(ξ)W(x)/(n+1)! instantly.
 
-*True by definition.* Rank \#5966. MSC 41A80 (Remainders in approximation formulas), 41A05. arXiv math.NA, math.CA. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#1894. MSC 41A80 (Remainders in approximation formulas), 41A05. arXiv math.NA, math.CA. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For interpolation error Rₙ(t) = f(t) − pₙ(t) at nodes x₀, …, xₙ and nodal polynomial W(t) = ∏<sub>i=0</sub><sup>n</sup>(t − xᵢ), fix x ≠ xᵢ and define the auxiliary witness Y(t) = Rₙ(t) − (Rₙ(x)/W(x))W(t).
 
@@ -124,7 +124,7 @@
 
 **Remember:** Basis polynomials ∏<sub>j&lt;k</sub>(x − xⱼ) vanish at all earlier nodes, so adding a node appends one single term.
 
-*True by definition.* Rank \#8344. MSC 41A05 (Interpolation in approximation theory), 65D05. arXiv math.NA. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#2486. MSC 41A05 (Interpolation in approximation theory), 65D05. arXiv math.NA. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For nodes x₀, …, xₙ, the Newton basis polynomials are nₖ(x) = ∏<sub>j=0</sub><sup>k−1</sup>(x − xⱼ) with n₀(x) = 1. The Newton form writes the interpolant as ∑<sub>k=0</sub><sup>n</sup> f\[x₀, …, xₖ\] nₖ(x), where f\[x₀, …, xₖ\] is the kth divided difference.
 
@@ -142,7 +142,7 @@
 
 **Remember:** Bernstein weights are binomial probabilities summing to 1, so averaging never expands uniform error.
 
-*True by definition.* Rank \#9773. MSC 41A36 (Approximation by positive operators), 41A10. arXiv math.CA. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#2639. MSC 41A36 (Approximation by positive operators), 41A10. arXiv math.CA. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The nth Bernstein polynomial of f at x in \[0, 1\] is a weighted average of the samples f(k/n), 0 ≤ k ≤ n. The weight on f(k/n) is the probability of exactly k successes in n independent trials with success probability x, so the weights are nonnegative and total one.
 
@@ -158,7 +158,7 @@
 
 **Remember:** Defining γ as ∑(1/k − log((k+1)/k)) makes each positive tail telescope below 1/n immediately.
 
-*True by definition.* Rank \#13472. MSC 41A60 (Asymptotic approximations, asymptotic expansions (steepest descent, etc.)), 40A25. arXiv math.CA. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#7872. MSC 41A60 (Asymptotic approximations, asymptotic expansions (steepest descent, etc.)), 40A25. arXiv math.CA. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Euler's constant γ is the sum over k ≥ 1 of the excess e(k) = 1/k − log((k + 1)/k). Here e(k) is the area by which the rectangle of height 1/k over \[k, k + 1\] exceeds the area under 1/x.
 
@@ -174,7 +174,7 @@
 
 **Remember:** Setting Tₙ(cos θ) = cos(nθ) gives n + 1 alternating ±1 peaks, blocking any smaller monic rival.
 
-*True by definition.* Rank \#780. MSC 41A50 (Best approximation, Chebyshev systems), 33C45, 26C05. arXiv math.CA, math.NA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#159. MSC 41A50 (Best approximation, Chebyshev systems), 33C45, 26C05. arXiv math.CA, math.NA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Chebyshev polynomial Tₙ is the polynomial of degree n defined by Tₙ(cos θ) = cos(nθ). For n ≥ 1 its leading coefficient is 2ⁿ⁻¹, so 2¹⁻ⁿTₙ is monic, which means that its leading coefficient is 1.
 
@@ -190,7 +190,7 @@
 
 **Remember:** Viewing Bernstein polynomials as E\[f(K/n)\] turns Weierstrass approximation into the law of large numbers.
 
-*Makes the theorem clean to state or prove.* Rank \#1085. MSC 41A10 (Approximation by polynomials), 41A36, 26C05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#474. MSC 41A10 (Approximation by polynomials), 41A36, 26C05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The nth Bernstein polynomial of f at x in \[0, 1\] is the expected value of f(K/n), where K counts successes in n independent trials with success probability x.
 
@@ -210,7 +210,7 @@
 
 **Remember:** Alternating max errors at n + 2 points force any better degree-n rival to have n + 1 impossible zeros.
 
-*True by definition.* Rank \#1471. MSC 41A50 (Best approximation, Chebyshev systems), 65D15. arXiv math.NA. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#3161. MSC 41A50 (Best approximation, Chebyshev systems), 65D15. arXiv math.NA. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A polynomial p of degree at most n has alternating extremes for a continuous real function f on a compact interval if the error f − p reaches its largest absolute value at n + 2 increasing points, with alternating signs.
 
@@ -226,7 +226,7 @@
 
 **Remember:** Positivity lets ε + C(t − x)² turn uniform convergence on {1, x, x²} into convergence on all C\[a, b\].
 
-*True by definition.* Rank \#1812. MSC 41A36 (Approximation by positive operators), 41A10. arXiv math.CA, math.FA. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#3446. MSC 41A36 (Approximation by positive operators), 41A10. arXiv math.CA, math.FA. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A linear operator L on C\[a, b\] is positive if f ≥ 0 implies Lf ≥ 0. A Korovkin test set is a finite set of functions, classically {1, x, x²}, whose uniform approximation under positive operators forces convergence for every continuous function.
 
@@ -244,7 +244,7 @@
 
 **Remember:** Divided differences of truncated powers cancel tails, yielding nonnegative locally supported B-splines.
 
-*True by definition.* Rank \#2662. MSC 41A15 (Spline approximation), 65D07. arXiv math.NA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#988. MSC 41A15 (Spline approximation), 65D07. arXiv math.NA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** On a knot sequence t₀ ≤ t₁ ≤ ⋯, the degree-k B-spline Bᵢ,ₖ(x) is the minimal-support spline vanishing outside \[tᵢ, tᵢ₊ₖ₊₁\], constructed equivalently as a scaled (k + 1)th divided difference of (t − x)\_+ᵏ or by the Cox–de Boor convex-combination recursion.
 
@@ -262,7 +262,7 @@
 
 **Remember:** Setting u = ±√(2(h(x) − h(x₀))) turns exp(−λh(x)) into an exact Gaussian centered at the minimum.
 
-*True by definition.* Rank \#3072. MSC 41A60 (Asymptotic approximations, asymptotic expansions (steepest descent, etc.)). arXiv math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#2364. MSC 41A60 (Asymptotic approximations, asymptotic expansions (steepest descent, etc.)). arXiv math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Near a strict minimum x₀ of h with h″(x₀) &gt; 0, use the coordinate u = ±√(2(h(x) − h(x₀))), negative left of x₀ and positive right of it. Then h(x) = h(x₀) + u²/2 exactly, so the exponential in the integrand is a Gaussian in u.
 
@@ -278,7 +278,7 @@
 
 **Remember:** Cosine-spaced Chebyshev nodes shrink the nodal product to 2⁻ⁿ, forcing analytic interpolants to converge.
 
-*Rules out counterexamples.* Rank \#4356. MSC 41A05 (Interpolation in approximation theory). arXiv math.NA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Rules out counterexamples.* Rank \#1719. MSC 41A05 (Interpolation in approximation theory). arXiv math.NA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The n + 1 Chebyshev nodes are the cosines of the midpoints of n + 1 equal subintervals of \[0, π\]. Equal angle spacing crowds the nodes near ±1, where equally spaced nodes let interpolation errors grow (our own).
 
@@ -298,7 +298,7 @@
 
 **Remember:** Because a projection P fixes every v ∈ V, writing f − Pf = (I − P)(f − v) yields ‖f − Pf‖ ≤ (1 + ‖P‖)dist(f, V).
 
-*True by definition.* Rank \#4505. MSC 41A45 (Approximation by arbitrary linear expressions), 41A05. arXiv math.NA, math.FA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#4414. MSC 41A45 (Approximation by arbitrary linear expressions), 41A05. arXiv math.NA, math.FA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A bounded linear projection P onto a subspace V of a normed space X is a bounded linear operator mapping X into V that satisfies Pv = v for every v ∈ V.
 
@@ -316,7 +316,7 @@
 
 **Remember:** The Lebesgue constant max ∑\|Lⱼ\| equals the interpolation norm because ±1 samples realize the worst signs.
 
-*True by definition.* Rank \#7025. MSC 41A05 (Interpolation in approximation theory). arXiv math.NA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#4857. MSC 41A05 (Interpolation in approximation theory). arXiv math.NA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For distinct nodes in a compact real interval, the Lebesgue constant is the largest value over the interval of the sum of the absolute values of the Lagrange basis polynomials. These are the polynomials of degree below the node count that equal one at one node and zero at the others.
 
@@ -334,7 +334,7 @@
 
 **Remember:** With φₖ₊₁/φₖ → 0 and o(φ<sub>N</sub>) remainders, the first disagreeing coefficient must vanish immediately.
 
-*True by definition.* Rank \#7176. MSC 41A60 (Asymptotic approximations, asymptotic expansions (steepest descent, etc.)). arXiv math.CA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#3257. MSC 41A60 (Asymptotic approximations, asymptotic expansions (steepest descent, etc.)). arXiv math.CA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An asymptotic scale is a list of eventually nonzero functions φ₀, φ₁, …, each negligible against the one before: φₖ₊₁/φₖ → 0 along the given limit. Coefficients aₖ give an expansion of f if, for every N ≥ 0, the remainder f − ∑ₖ₌₀ᴺ aₖφₖ is negligible against φ<sub>N</sub>.
 
@@ -352,7 +352,7 @@
 
 **Remember:** If midpoints of distinct unit vectors lie inside the ball, tied closest points have a strictly closer average.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#8660. MSC 41A52 (Uniqueness of best approximation). arXiv math.NA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples. Confidence: medium.* Rank \#6632. MSC 41A52 (Uniqueness of best approximation). arXiv math.NA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A norm is strictly convex if the midpoint of two distinct unit vectors has norm less than one, so the unit sphere has no flat piece.
 
@@ -368,7 +368,7 @@
 
 **Remember:** Factoring out tᵅ near 0 integrates each Taylor term of g against exp(−xt) into a gamma function.
 
-*Makes the theorem clean to state or prove.* Rank \#8816. MSC 41A60 (Asymptotic approximations, asymptotic expansions (steepest descent, etc.)), 33B15. arXiv math.CA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#8555. MSC 41A60 (Asymptotic approximations, asymptotic expansions (steepest descent, etc.)), 33B15. arXiv math.CA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Laplace integral with endpoint power α &gt; −1 is ∫₀ᵀ exp(−xt)tᵅg(t) dt, where T &gt; 0 and g is continuous on \[0, T\]. The power tᵅ is written apart from the factor g, which has N + 1 continuous derivatives near t = 0.
 
@@ -384,7 +384,7 @@
 
 **Remember:** Defining Taylor polynomials as unique o(\|x − c\|ⁿ) fits turns composition into simple truncation.
 
-*True by definition. Confidence: medium.* Rank \#10343. MSC 41A58 (Series expansions (e.g., Taylor, Lidstone series, but not Fourier series)), 26A24. arXiv math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition. Confidence: medium.* Rank \#3943. MSC 41A58 (Series expansions (e.g., Taylor, Lidstone series, but not Fourier series)), 26A24. arXiv math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An order n approximation to f at c is a polynomial P of degree at most n with f(x) − P(x) = o(\|x − c\|ⁿ) as x → c.
 
@@ -402,7 +402,7 @@
 
 **Remember:** Two type-(m, n) Padé fits differ by a degree-(m + n) numerator with m + n + 1 zeros, so they agree.
 
-*True by definition.* Rank \#10445. MSC 41A21 (Padé approximation). arXiv math.NA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#4785. MSC 41A21 (Padé approximation). arXiv math.NA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Padé approximant of type (m, n) is a ratio p/q with deg p ≤ m, deg q ≤ n and q nonzero at the expansion point. Its Taylor expansion matches the target's first m + n + 1 coefficients.
 
@@ -418,7 +418,7 @@
 
 **Remember:** Substituting t = nx in Γ(n + 1) exposes a single sharp minimum of x − log x at x = 1.
 
-*True by definition.* Rank \#11211. MSC 41A60 (Asymptotic approximations, asymptotic expansions (steepest descent, etc.)), 33B15. arXiv math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4739. MSC 41A60 (Asymptotic approximations, asymptotic expansions (steepest descent, etc.)), 33B15. arXiv math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The gamma integral is Γ(n + 1) = ∫₀∞ tⁿexp(−t) dt, which equals n! for each integer n ≥ 0. The substitution t = nx gives its Laplace form, nⁿ⁺¹ times ∫₀∞ exp(−n(x − log x)) dx.
 
@@ -436,7 +436,7 @@
 
 **Remember:** Adding (x − tᵢ)\_+ᵏ gives an independent kth-derivative jump at knot tᵢ, pinning down the spline space dimension.
 
-*True by definition.* Rank \#12144. MSC 41A15 (Spline approximation), 65D07. arXiv math.NA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#8478. MSC 41A15 (Spline approximation), 65D07. arXiv math.NA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The truncated power function of degree k at knot t is (x − t)\_+ᵏ = (x − t)ᵏ for x &gt; t and 0 for x ≤ t. It is C<sup>k−1</sup> everywhere with a single jump of k! in its kth derivative at t.
 
@@ -454,7 +454,7 @@
 
 **Remember:** Counting derivative matches as node multiplicities totaling n gives a unique degree-(n − 1) Hermite fit.
 
-*True by definition.* Rank \#12467. MSC 41A05 (Interpolation in approximation theory), 65D05. arXiv math.NA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#3573. MSC 41A05 (Interpolation in approximation theory), 65D05. arXiv math.NA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Given m distinct nodes x₁, …, xₘ with prescribed values of f and its first kᵢ − 1 derivatives at xᵢ, the Hermite interpolant is the polynomial of degree below n = ∑kᵢ matching all n conditions, equivalently agreeing with each Taylor jet modulo (x − xᵢ)<sup>kᵢ</sup>.
 
@@ -472,7 +472,7 @@
 
 **Remember:** Continuant recurrences force AₙBₙ₋₁ − Aₙ₋₁Bₙ = (−1)ⁿ⁻¹∏aₖ, collapsing successive convergent gaps at once.
 
-*True by definition.* Rank \#12539. MSC 41A21 (Padé approximation), 40A15. arXiv math.CA, math.NT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#2131. MSC 41A21 (Padé approximation), 40A15. arXiv math.CA, math.NT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For a continued fraction b₀ + a₁/(b₁ + a₂/(b₂ + ⋯)), its nth convergent Aₙ/Bₙ is generated by the three-term recurrence Aₙ = bₙAₙ₋₁ + aₙAₙ₋₂ and Bₙ = bₙBₙ₋₁ + aₙBₙ₋₂.
 
@@ -490,7 +490,7 @@
 
 **Remember:** Averaging f⁽ⁿ⁾ over the convex simplex of nodes extends divided differences smoothly to repeated nodes.
 
-*True by definition. Confidence: medium.* Rank \#13059. MSC 41A05 (Interpolation in approximation theory), 26A24. arXiv math.CA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition. Confidence: medium.* Rank \#4171. MSC 41A05 (Interpolation in approximation theory), 26A24. arXiv math.CA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** For nodes x₀, …, xₙ where f has n continuous derivatives, the order n divided difference integrates f⁽ⁿ⁾(∑tᵢxᵢ) over all weights tᵢ ≥ 0 with ∑tᵢ = 1. Volume is measured in t₁, …, tₙ, so this simplex of weights has volume 1/n!.
 
@@ -506,7 +506,7 @@
 
 **Remember:** Convolving with normalized (1 − t²)ⁿ keeps outputs polynomial while concentrating mass at zero.
 
-*True by definition. Confidence: medium.* Rank \#13098. MSC 41A10 (Approximation by polynomials). arXiv math.NA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition. Confidence: medium.* Rank \#8647. MSC 41A10 (Approximation by polynomials). arXiv math.NA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Landau kernels are the polynomials (1 − t²)ⁿ on \[−1, 1\], scaled to integral 1 and set to zero outside \[−1, 1\]. The nth Landau average of a function on \[0, 1\] is the convolution of its zero extension with the nth kernel, restricted to \[0, 1\].
 
@@ -522,7 +522,7 @@
 
 **Remember:** Calling X unisolvent when evaluation is injective on W isolates the exact geometric condition for unique fits.
 
-*True by definition.* Rank \#13187. MSC 41A63 (Multidimensional problems), 41A05. arXiv math.NA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#11364. MSC 41A63 (Multidimensional problems), 41A05. arXiv math.NA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A finite point set X ⊂ ℝᵈ is unisolvent for a finite-dimensional function space W of dimension \|X\| if the only function in W vanishing at every point of X is the zero function.
 
@@ -540,7 +540,7 @@
 
 **Remember:** A concave modulus lets Jensen's inequality bound Bernstein error directly by the binomial standard deviation.
 
-*True by definition. Confidence: medium.* Rank \#13389. MSC 41A25 (Rate of convergence, degree of approximation), 41A36. arXiv math.NA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition. Confidence: medium.* Rank \#10270. MSC 41A25 (Rate of convergence, degree of approximation), 41A36. arXiv math.NA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A concave modulus for f on \[0, 1\] is a concave bound on how much f can change over a distance. It is a nondecreasing concave function ω on \[0, 1\] with ω(0) = 0 and ω(δ) → 0 as δ ↓ 0. It must satisfy \|f(s) − f(t)\| ≤ ω(\|s − t\|) for all s, t in \[0, 1\].
 
@@ -556,7 +556,7 @@
 
 **Remember:** Setting Rₙ(x) = Tₙ((x − 1)/(x + 1)) transports Chebyshev orthogonality and rapid convergence onto \[0, ∞).
 
-*True by definition.* Rank \#13451. MSC 41A20 (Approximation by rational functions), 33C45. arXiv math.NA, math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#8755. MSC 41A20 (Approximation by rational functions), 33C45. arXiv math.NA, math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Chebyshev rational functions on \[0, ∞) are defined by Rₙ(x) = Tₙ((x − 1)/(x + 1)), pulling back the first-kind Chebyshev polynomials along the Möbius bijection x ↦ (x − 1)/(x + 1) from \[0, ∞) to \[−1, 1).
 
@@ -574,7 +574,7 @@
 
 **Remember:** Squaring the Fejér kernel concentrates mass within 1/n, turning Cʳ smoothness into O(n⁻ʳω(f⁽ʳ⁾, 1/n)) error.
 
-*True by definition.* Rank \#2436. MSC 41A25 (Rate of convergence, degree of approximation), 41A10, 42A10. arXiv math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#4548. MSC 41A25 (Rate of convergence, degree of approximation), 41A10, 42A10. arXiv math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Jackson kernel Jₙ(t) normalizes the square of the Fejér kernel, (sin(mt/2)/sin(t/2))⁴, to a nonnegative trigonometric polynomial of degree ≤ n with unit integral and first moment O(1/n).
 
@@ -592,7 +592,7 @@
 
 **Remember:** Bounding degree-n polynomials on the rotation-invariant unit circle caps \|P′\| at n times max\|P\|, sharp at zⁿ.
 
-*True by definition.* Rank \#3350. MSC 41A17 (Inequalities in approximation (Bernstein, Jackson, Nikol'ski?-type inequalities)), 30C10. arXiv math.CA, math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5989. MSC 41A17 (Inequalities in approximation (Bernstein, Jackson, Nikol'ski?-type inequalities)), 30C10. arXiv math.CA, math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** On the unit circle \|z\| = 1 (equivalently for degree-n trigonometric polynomials on ℝ/2πℤ), the Bernstein norm ratio compares max<sub>\|z\|=1</sub>\|P′(z)\| against max<sub>\|z\|=1</sub>\|P(z)\| across all polynomials P of degree at most n.
 
@@ -610,7 +610,7 @@
 
 **Remember:** Telescoping f = P₁ + ∑(P<sub>2ᵏ</sub> − P<sub>2ᵏ⁻¹</sub>) with Bernstein's derivative bound converts O(n⁻ʳ⁻ᵅ) error into C<sup>r,α</sup>.
 
-*True by definition.* Rank \#5421. MSC 41A27 (Inverse theorems in approximation theory), 41A25. arXiv math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#9612. MSC 41A27 (Inverse theorems in approximation theory), 41A25. arXiv math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The dyadic telescoping decomposition of f from its best degree-n trigonometric approximations Pₙ writes f = P₁ + ∑<sub>k=1</sub><sup>∞</sup> Δₖ with Δₖ = P<sub>2ᵏ</sub> − P<sub>2ᵏ⁻¹</sub> of degree at most 2ᵏ.
 
@@ -628,7 +628,7 @@
 
 **Remember:** Pulling P(cos θ) back to the circle gives n/√(1 − x²) inside and sharp n² at the endpoints via Chebyshev Tₙ.
 
-*True by definition.* Rank \#6452. MSC 41A17 (Inequalities in approximation (Bernstein, Jackson, Nikol'ski?-type inequalities)), 41A10. arXiv math.CA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#7550. MSC 41A17 (Inequalities in approximation (Bernstein, Jackson, Nikol'ski?-type inequalities)), 41A10. arXiv math.CA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Markov brothers' bound measures the worst-case kth derivative max<sub>x∈\[−1,1\]</sub>\|P⁽ᵏ⁾(x)\| among algebraic polynomials P of degree at most n bounded by 1 on \[−1, 1\].
 
@@ -646,7 +646,7 @@
 
 **Remember:** A discriminatory activation annihilated only by the zero measure makes shallow ridge sums dense via Hahn–Banach.
 
-*True by definition.* Rank \#6613. MSC 41A30 (Approximation by other special function classes), 41A63. arXiv math.FA, cs.LG. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#6906. MSC 41A30 (Approximation by other special function classes), 41A63. arXiv math.FA, cs.LG. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A continuous activation function σ : ℝ → ℝ is discriminatory on \[0, 1\]ᵈ if the only signed Borel measure μ satisfying ∫σ(w·x + b) dμ(x) = 0 for all w ∈ ℝᵈ and b ∈ ℝ is μ = 0; equivalently (for continuous σ), σ is not a polynomial.
 
@@ -665,7 +665,7 @@
 
 **Remember:** Testing against unit functionals vanishing on M turns inf<sub>m∈M</sub> ‖z − m‖ into max{f(z) : ‖f‖ ≤ 1, f\|<sub>M</sub> = 0}.
 
-*True by definition.* Rank \#6743. MSC 41A65 (Abstract approximation theory (approximation in normed linear spaces and other abstract spaces)), 46B10. arXiv math.FA. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#2754. MSC 41A65 (Abstract approximation theory (approximation in normed linear spaces and other abstract spaces)), 46B10. arXiv math.FA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** For a subspace M of a normed space X, its annihilator M⊥ consists of all continuous linear functionals f ∈ X∗ satisfying f(m) = 0 for every m ∈ M.
 
@@ -683,7 +683,7 @@
 
 **Remember:** Counting the fewest ε-balls covering K sandwiches packing numbers M(2ε) ≤ N(ε) ≤ M(ε) and fixes bit-complexity.
 
-*True by definition.* Rank \#7821. MSC 41A46 (Approximation by arbitrary nonlinear expressions; widths and entropy), 54E35. arXiv math.FA, math.PR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#5777. MSC 41A46 (Approximation by arbitrary nonlinear expressions; widths and entropy), 54E35. arXiv math.FA, math.PR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a totally bounded subset K of a metric space and ε &gt; 0, the covering number N(K, ε) is the minimum number of ε-balls needed to cover K, and log₂ N(K, ε) is its metric entropy; the packing number M(K, ε) is the maximum number of ε-separated points in K.
 
@@ -701,7 +701,7 @@
 
 **Remember:** Solving p(xᵢ) + (−1)ⁱE = f(xᵢ) on n + 2 reference nodes certifies \|E\| ≤ Eₙ(f) and iterates to equioscillation.
 
-*True by definition.* Rank \#7968. MSC 41A50 (Best approximation, Chebyshev systems), 65D15. arXiv math.NA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#9699. MSC 41A50 (Best approximation, Chebyshev systems), 65D15. arXiv math.NA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** On n + 2 ordered reference points x₀ &lt; ⋯ &lt; x<sub>n+1</sub> in \[a, b\], the Remez step solves the linear system p(xᵢ) + (−1)ⁱE = f(xᵢ) for a degree-n polynomial p and leveled error E, then exchanges the reference points for the alternating extrema of f − p.
 
@@ -719,7 +719,7 @@
 
 **Remember:** Invertible r-row minors force any two tied uniform fits matching on r extreme rows to coincide.
 
-*Rules out counterexamples.* Rank \#8117. MSC 41A52 (Uniqueness of best approximation), 41A50. arXiv math.NA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#7961. MSC 41A52 (Uniqueness of best approximation), 41A50. arXiv math.NA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Let A be a real matrix with n rows and r columns, where n &gt; r ≥ 1. Its columns form a Haar system if every choice of r rows gives an invertible matrix. A fit of a data vector b is a coefficient vector c, and its residual is b − Ac.
 
@@ -737,7 +737,7 @@
 
 **Remember:** Flowing along steepest descent of Re S keeps Im S constant, killing oscillation for Laplace's method.
 
-*True by definition. Confidence: medium.* Rank \#8234. MSC 41A60 (Asymptotic approximations, asymptotic expansions (steepest descent, etc.)), 33C10, 58K05. arXiv math.CA, hep-th. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition. Confidence: medium.* Rank \#7795. MSC 41A60 (Asymptotic approximations, asymptotic expansions (steepest descent, etc.)), 33C10, 58K05. arXiv math.CA, hep-th. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Let S be a polynomial in one complex variable t, and let p be a critical point with S″(p) ≠ 0. The Lefschetz thimble J<sub>p</sub> is the curve of points whose path of steepest descent for Re S tends to p. Along such a path Im S stays constant, by the Cauchy–Riemann equations. So on J<sub>p</sub> the number S − S(p) is real and at least 0, and exp(−S) has constant phase.
 
@@ -755,7 +755,7 @@
 
 **Remember:** Substituting y = exp((1/ε)∑εⁿSₙ(x)) cancels the exponential and turns ε²y″ = Qy into simple first-order integrals.
 
-*True by definition.* Rank \#9110. MSC 41A60 (Asymptotic approximations, asymptotic expansions (steepest descent, etc.)), 34E20. arXiv math.CA, math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#10424. MSC 41A60 (Asymptotic approximations, asymptotic expansions (steepest descent, etc.)), 34E20. arXiv math.CA, math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The WKB (Liouville–Green) ansatz represents solutions of a singularly perturbed linear ODE ε²y″ = Q(x)y as y(x) ∼ exp((1/ε)(S₀(x) + εS₁(x) + ε²S₂(x) + ⋯)) as ε → 0.
 
@@ -773,7 +773,7 @@
 
 **Remember:** Minimizing ‖f − g‖<sub>X₀</sub> + t‖g‖<sub>X₁</sub> trades rough error against smooth norm, matching smoothness moduli.
 
-*True by definition.* Rank \#9551. MSC 41A25 (Rate of convergence, degree of approximation), 46B70. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#10676. MSC 41A25 (Rate of convergence, degree of approximation), 46B70. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a Banach space X₀ containing a smoother subspace X₁, Peetre's K-functional is K(f, t; X₀, X₁) = inf<sub>g∈X₁</sub> (‖f − g‖<sub>X₀</sub> + t‖g‖<sub>X₁</sub>) for t &gt; 0.
 
@@ -791,7 +791,7 @@
 
 **Remember:** Relaxing nonconvex sparsity ‖x‖₀ to the convex ℓ¹ norm recovers s-sparse vectors exactly under incoherent sensing.
 
-*True by definition.* Rank \#9671. MSC 41A46 (Approximation by arbitrary nonlinear expressions; widths and entropy), 94A20. arXiv math.NA, math.ST. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#5569. MSC 41A46 (Approximation by arbitrary nonlinear expressions; widths and entropy), 94A20. arXiv math.NA, math.ST. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A vector x ∈ ℝᴺ is s-sparse if it has at most s nonzero entries; compressed sensing replaces combinatorial ℓ⁰ minimization subject to Φx = y with its convex relaxation, minimizing ‖x‖₁ subject to Φx = y.
 
@@ -810,7 +810,7 @@
 
 **Remember:** Fixing fitted knot values leaves pure bending minimization, so every smoothing minimizer is a natural spline.
 
-*True by definition.* Rank \#10995. MSC 41A15 (Spline approximation). arXiv math.NA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#12373. MSC 41A15 (Spline approximation). arXiv math.NA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The smoothing spline of data at given sites minimizes the sum of squared data errors plus a positive multiple of the bending term ∫(f″)². It minimizes over functions on the interval between the outer sites with absolutely continuous f′ and square-integrable f″.
 
@@ -826,7 +826,7 @@
 
 **Remember:** Testing a dual measure via ∫tᶻ dμ turns density of {1, x<sup>λₖ</sup>} into the Blaschke zero sum ∑1/λₖ = ∞.
 
-*True by definition.* Rank \#11631. MSC 41A10 (Approximation by polynomials), 30E10. arXiv math.CA, math.CV. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#10094. MSC 41A10 (Approximation by polynomials), 30E10. arXiv math.CA, math.CV. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** For an increasing sequence 0 &lt; λ₁ &lt; λ₂ &lt; ⋯, the Müntz system is the span of {1, x<sup>λ₁</sup>, x<sup>λ₂</sup>, …} on \[0, 1\], governed by the reciprocal sum ∑<sub>k=1</sub><sup>∞</sup> 1/λₖ.
 
@@ -844,7 +844,7 @@
 
 **Remember:** Writing f as ∑Φ<sub>q</sub>(∑ϕ<sub>q,p</sub>(x<sub>p</sub>)) reduces every continuous multivariate function to sums and 1D maps.
 
-*True by definition.* Rank \#11717. MSC 41A63 (Multidimensional problems), 41A30, 26B40. arXiv math.CA, math.GN. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#9040. MSC 41A63 (Multidimensional problems), 41A30, 26B40. arXiv math.CA, math.GN. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A Kolmogorov–Arnold superposition expresses a multivariate function f : \[0, 1\]ⁿ → ℝ as ∑<sub>q=0</sub><sup>2n</sup> Φ<sub>q</sub>(∑<sub>p=1</sub><sup>n</sup> ϕ<sub>q,p</sub>(x<sub>p</sub>)), using fixed universal continuous univariate inner maps ϕ<sub>q,p</sub> and f-dependent continuous univariate outer maps Φ<sub>q</sub>.
 
@@ -862,7 +862,7 @@
 
 **Remember:** Splitting one box into two half-boxes expands the (p + 1)-fold B-spline convolution binomially.
 
-*True by definition. Confidence: medium.* Rank \#11999. MSC 41A15 (Spline approximation). arXiv math.CA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition. Confidence: medium.* Rank \#7657. MSC 41A15 (Spline approximation). arXiv math.CA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Let χ be the indicator of \[0, 1). The cardinal B-spline B of degree p is the convolution of p + 1 copies of χ.
 
@@ -878,7 +878,7 @@
 
 **Remember:** Maximizing \|det A\| makes each Lagrange basis ratio of determinants stay at most 1 everywhere.
 
-*True by definition.* Rank \#12281. MSC 41A05 (Interpolation in approximation theory), 65D05. arXiv math.NA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#9610. MSC 41A05 (Interpolation in approximation theory), 65D05. arXiv math.NA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Fix a basis of the polynomials of degree below r, where r ≥ 1. Fekete points are r points of a compact interval of positive length that maximize \|det A\|, where row i of A lists the basis values at point i. So moving any one point can never raise \|det A\|.
 
@@ -896,7 +896,7 @@
 
 **Remember:** Requiring every square minor to be nonnegative makes matrix multiplication never increase sign changes.
 
-*True by definition.* Rank \#12805. MSC 41A29 (Approximation with constraints), 15B48. arXiv math.CA, math.NA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#11755. MSC 41A29 (Approximation with constraints), 15B48. arXiv math.CA, math.NA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A real matrix (or collocation kernel) is totally positive if every square submatrix has positive determinant, and totally nonnegative if every minor is nonnegative.
 
@@ -914,7 +914,7 @@
 
 **Remember:** Evaluation reproduction makes every unit-value rival orthogonal to the normalized kernel, so Pythagoras wins.
 
-*True by definition. Confidence: medium.* Rank \#12942. MSC 41A50 (Best approximation, Chebyshev systems). arXiv math.NA. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition. Confidence: medium.* Rank \#11912. MSC 41A50 (Best approximation, Chebyshev systems). arXiv math.NA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Let p₀, …, pₙ be the first orthonormal polynomials of a finite positive measure μ with infinite support on a compact real interval. The reproducing kernel is K(a, x) = p₀(a)p₀(x) + ⋯ + pₙ(a)pₙ(x). At a real point a, the normalized kernel is K(a, x)/K(a, a), where K(a, a) &gt; 0.
 
@@ -930,7 +930,7 @@
 
 **Remember:** Requiring ∑ m<sub>2n</sub><sup>−1/(2n)</sup> = ∞ forces a unique moment measure and makes polynomials dense in L²(ℝ, dμ).
 
-*True by definition.* Rank \#12981. MSC 41A81 (Weighted approximation), 44A60. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#10737. MSC 41A81 (Weighted approximation), 44A60. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a positive Borel measure μ on ℝ with finite moments mₖ = ∫xᵏ dμ(x), Carleman's condition requires the series ∑<sub>n=1</sub><sup>∞</sup> m<sub>2n</sub><sup>−1/(2n)</sup> to diverge (or ∑mₙ<sup>−1/(2n)</sup> = ∞ on \[0, ∞)).
 
@@ -948,7 +948,7 @@
 
 **Remember:** Reproducing degree-m polynomials subtracts the local Taylor jet, leaving O(hᵐ⁺¹) weighted remainders.
 
-*True by definition.* Rank \#13354. MSC 41A25 (Rate of convergence, degree of approximation). arXiv math.NA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#11546. MSC 41A25 (Rate of convergence, degree of approximation). arXiv math.NA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Let X be a finite sample set in a bounded domain Ω, and let h = supₓ∈Ω minᵧ∈X \|x − y\|, the largest distance from a point to its nearest sample. A weighted sum ∑ᵧwᵧ(x)f(y) reproduces degree m if it returns p(x) for every polynomial p of degree at most m. Its weights must also satisfy ∑ᵧ\|wᵧ(x)\|\|x − y\|ᵐ⁺¹ ≤ Chᵐ⁺¹, with one constant C for all x and all sample sets considered.
 
@@ -966,7 +966,7 @@
 
 **Remember:** Averaging f(k/n) against Poisson(nx) probabilities lifts Bernstein positive approximation from \[0, 1\] to \[0, ∞).
 
-*True by definition.* Rank \#13491. MSC 41A36 (Approximation by positive operators), 41A40. arXiv math.CA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#13094. MSC 41A36 (Approximation by positive operators), 41A40. arXiv math.CA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The nth Szász–Mirakyan operator on \[0, ∞) maps f to Sₙ(f)(x) = e⁻ⁿˣ ∑<sub>k=0</sub><sup>∞</sup> ((nx)ᵏ/k!) f(k/n), the expectation E\[f(N/n)\] for a Poisson random variable N of mean nx.
 
@@ -984,7 +984,7 @@
 
 **Remember:** Recording prescribed derivatives in a 0-1 incidence matrix reduces Birkhoff uniqueness to Pólya column counts.
 
-*True by definition.* Rank \#13510. MSC 41A28 (Simultaneous approximation), 41A05. arXiv math.CA, math.NA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#11723. MSC 41A28 (Simultaneous approximation), 41A05. arXiv math.CA, math.NA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Birkhoff interpolation problem specifies selected derivatives P⁽ʲ⁾(xᵢ) = y<sub>i,j</sub> (possibly skipping lower derivatives) encoded by a 0-1 incidence matrix E whose (i, j) entry is 1 when derivative j is prescribed at node xᵢ.
 
@@ -1002,7 +1002,7 @@
 
 **Remember:** Connected ℂ ∖ K characterizes exactly when continuous functions holomorphic on int(K) are polynomial limits.
 
-*True by definition.* Rank \#5126. MSC 41A10 (Approximation by polynomials), 30E10. arXiv math.CV. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#10326. MSC 41A10 (Approximation by polynomials), 30E10. arXiv math.CV. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a compact set K ⊂ ℂ, the algebra A(K) consists of all continuous complex functions on K that are holomorphic on the interior int(K); K has no holes when ℂ ∖ K is connected.
 
@@ -1020,7 +1020,7 @@
 
 **Remember:** Encoding negative Fourier modes in a Hankel operator makes best degree-n rational L<sup>∞</sup> error equal σ<sub>n+1</sub>.
 
-*True by definition.* Rank \#12461. MSC 41A20 (Approximation by rational functions), 47B35. arXiv math.FA, math.NA. Level 4: research. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#7683. MSC 41A20 (Approximation by rational functions), 47B35. arXiv math.FA, math.NA. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Given a symbol f on the unit circle with negative Fourier coefficients {cₖ}<sub>k≥1</sub>, its Hankel operator H<sub>f</sub> is represented by the infinite Hankel matrix (c<sub>i+j−1</sub>)<sub>i,j≥1</sub>, whose singular values are σ₁ ≥ σ₂ ≥ ⋯.
 
@@ -1038,7 +1038,7 @@
 
 **Remember:** Favard's alternating sum Kᵣ = (4/π)∑(−1)<sup>k(r+1)</sup>/(2k+1)<sup>r+1</sup> gives exact worst-case errors on Sobolev balls.
 
-*True by definition.* Rank \#12748. MSC 41A44 (Best constants in approximation theory), 41A46, 41A17. arXiv math.CA. Level 4: research. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#12541. MSC 41A44 (Best constants in approximation theory), 41A46, 41A17. arXiv math.CA. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The rth Favard constant is Kᵣ = (4/π)∑<sub>k=0</sub><sup>∞</sup> (−1)<sup>k(r+1)</sup>/(2k + 1)<sup>r+1</sup> (with K₀ = 1, K₁ = π/2, K₂ = π²/8), attained by the rth periodic antiderivative of the alternating square wave sgn(sin nx).
 
@@ -1056,7 +1056,7 @@
 
 **Remember:** Rearranging the small-value set E onto \[−1, 1\] makes Chebyshev Tₙ give the exact worst-case growth on \[−1, 1 + σ\].
 
-*True by definition.* Rank \#13325. MSC 41A17 (Inequalities in approximation (Bernstein, Jackson, Nikol'ski?-type inequalities)), 41A10. arXiv math.CA. Level 4: research. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#13335. MSC 41A17 (Inequalities in approximation (Bernstein, Jackson, Nikol'ski?-type inequalities)), 41A10. arXiv math.CA. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Remez extremal class πₙ(σ) consists of all real polynomials of degree at most n satisfying \|p(x)\| ≤ 1 on some measurable subset E ⊂ \[−1, 1 + σ\] of Lebesgue measure at least 2.
 

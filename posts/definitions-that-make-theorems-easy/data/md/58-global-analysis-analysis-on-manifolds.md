@@ -2,7 +2,7 @@
 
 **Remember:** Alternating k-linear fields on tangent spaces unify line, flux, and volume integrals under one Stokes theorem.
 
-*Makes the theorem clean to state or prove.* Rank \#11. MSC 58A10 (Differential forms in global analysis), 26B20. arXiv math.DG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#383. MSC 58A10 (Differential forms in global analysis), 26B20. arXiv math.DG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A smooth differential k-form assigns to each tangent space an alternating k-linear function, with smooth coefficients in every chart. So it is something that can be integrated over oriented k-dimensional pieces, and functions, line elements, flux elements and volume elements are all forms.
 
@@ -18,7 +18,7 @@
 
 **Remember:** A tangent vector at x is a derivation D : C∞(M) → ℝ obeying the product rule, so pushforward is composition.
 
-*True by definition. Confidence: medium.* Rank \#65. MSC 58A05 (Differentiable manifolds, foundations), 57R35. arXiv math.DG. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition. Confidence: medium.* Rank \#310. MSC 58A05 (Differentiable manifolds, foundations), 57R35. arXiv math.DG. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A tangent vector at x is a derivation at x: an ℝ-linear map D: C∞(M) → ℝ that obeys the product rule D(fg) = g(x)D(f) + f(x)D(g).
 
@@ -34,7 +34,7 @@
 
 **Remember:** The single exterior derivative d encodes grad, curl, and div, so d² = 0 proves curl(grad) = 0 and div(curl) = 0.
 
-*True by definition.* Rank \#67. MSC 58A10 (Differential forms in global analysis). arXiv math.DG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#673. MSC 58A10 (Differential forms in global analysis). arXiv math.DG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The exterior derivative d sends forms of degree k to forms of degree k + 1. In ℝ³ the forms of degrees 0 to 3 are functions, dot-product forms v ↦ F · v, flux forms (u,v) ↦ det(F,u,v), and multiples of the volume form. On them d acts as gradient, then curl, then divergence.
 
@@ -52,7 +52,7 @@
 
 **Remember:** Quotienting closed forms (dω = 0) by exact forms (ω = dη) detects global holes via path and surface integrals.
 
-*True by definition.* Rank \#82. MSC 58A12 (de Rham theory in global analysis), 58A10. arXiv math.DG, math.AT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#1136. MSC 58A12 (de Rham theory in global analysis), 58A10. arXiv math.DG, math.AT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Let M be a smooth manifold. The exterior derivative d sends k-forms to (k + 1)-forms, and d ∘ d = 0. A k-form ω is closed if dω = 0. It is exact if ω = dη for some (k − 1)-form η. Every exact form is closed. The k-th de Rham cohomology Hᵏ(M) is the real vector space of closed k-forms modulo the exact k-forms.
 
@@ -70,7 +70,7 @@
 
 **Remember:** Requiring Hausdorff and paracompact topology guarantees smooth partitions of unity to glue local data globally.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#226. MSC 58A05 (Differentiable manifolds, foundations), 54D20. arXiv math.DG, math.GT. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples. Confidence: medium.* Rank \#702. MSC 58A05 (Differentiable manifolds, foundations), 54D20. arXiv math.DG, math.GT. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Here a manifold is a space locally homeomorphic to ℝⁿ with two extra conditions. It is Hausdorff, so distinct points have disjoint neighborhoods, and paracompact, so every open cover has a locally finite open refinement.
 
@@ -88,7 +88,7 @@
 
 **Remember:** With interior contraction ι<sub>X</sub>, Cartan's formula ℒ<sub>X</sub> = dι<sub>X</sub> + ι<sub>Xd</sub> makes Lie derivatives exact on closed forms.
 
-*True by definition.* Rank \#501. MSC 58A10 (Differential forms in global analysis), 58A12. arXiv math.DG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1463. MSC 58A10 (Differential forms in global analysis), 58A12. arXiv math.DG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The interior product ι<sub>X</sub> ω of a k-form ω with a vector field X is the (k − 1)-form inserting X into the first slot of ω. Cartan's magic formula expresses the Lie derivative as the graded anticommutator ℒ<sub>X</sub> = d ι<sub>X</sub> + ι<sub>X</sub> d.
 
@@ -107,7 +107,7 @@
 
 **Remember:** Completing a smooth atlas with every smoothly compatible chart yields a unique maximal smooth structure.
 
-*True by definition.* Rank \#1395. MSC 58A05 (Differentiable manifolds, foundations). arXiv math.DG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#1306. MSC 58A05 (Differentiable manifolds, foundations). arXiv math.DG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A smooth atlas covers a manifold by charts whose coordinate changes are smooth in both directions. Its completion is the set of all charts that are smoothly compatible with every chart of the atlas.
 
@@ -123,7 +123,7 @@
 
 **Remember:** A manifold is orientable iff it admits a nowhere-zero top n-form declaring which tangent bases are positive.
 
-*True by definition.* Rank \#1985. MSC 58A10 (Differential forms in global analysis). arXiv math.DG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#433. MSC 58A10 (Differential forms in global analysis). arXiv math.DG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A volume form on an n-dimensional manifold is a smooth n-form that is nonzero at every point. Declare an ordered tangent basis positive when the form evaluates to a positive number on it.
 
@@ -139,7 +139,7 @@
 
 **Remember:** Defining T\*ₓM = Iₓ/Iₓ² kills quadratic remainders, making d(fg) = f(x)dg + g(x)df immediate.
 
-*True by definition. Confidence: medium.* Rank \#3336. MSC 58A05 (Differentiable manifolds, foundations), 14A15. arXiv math.DG, math.AG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition. Confidence: medium.* Rank \#736. MSC 58A05 (Differentiable manifolds, foundations), 14A15. arXiv math.DG, math.AG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The cotangent space at x is Iₓ/Iₓ², the smooth functions vanishing at x modulo sums of products of two such functions. The differential df is the class of f − f(x), so it keeps the first-order part of f and drops all second-order terms.
 
@@ -155,7 +155,7 @@
 
 **Remember:** Integrating a pullback along radial segments gives K with dK + Kd = id, making closed forms exact on star sets.
 
-*True by definition.* Rank \#3375. MSC 58A10 (Differential forms in global analysis). arXiv math.DG. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#5613. MSC 58A10 (Differential forms in global analysis). arXiv math.DG. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** An open set in ℝⁿ is star-shaped about a if it contains the segment from a to each of its points. The radial homotopy operator K acts on a form ω on such a set. It pulls ω back along H(t,x) = a + t(x − a), inserts the time direction first, and integrates over t from 0 to 1.
 
@@ -171,7 +171,7 @@
 
 **Remember:** Prepending any outward vector to a boundary basis defines boundary orientation, making Stokes metric-free.
 
-*True by definition.* Rank \#4380. MSC 58A05 (Differentiable manifolds, foundations), 57R19. arXiv math.DG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3748. MSC 58A05 (Differentiable manifolds, foundations), 57R19. arXiv math.DG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An orientation consistently picks out the positive ordered bases of each tangent space. An outward vector at a boundary point has negative last coordinate in a half-space chart. A boundary basis is positive when putting an outward vector in front of it gives a positive basis of the manifold.
 
@@ -189,7 +189,7 @@
 
 **Remember:** Using half-space charts whose overlaps extend smoothly makes the boundary a smooth (n−1)-manifold automatically.
 
-*True by definition.* Rank \#5158. MSC 58A05 (Differentiable manifolds, foundations), 57R40. arXiv math.DG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1180. MSC 58A05 (Differentiable manifolds, foundations), 57R40. arXiv math.DG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A smooth manifold with boundary has charts onto open subsets of the closed half-space, where the last coordinate is at least zero. Chart changes must extend smoothly to open sets of ℝⁿ. Its boundary is the set of points that charts send to the flat face, where the last coordinate is zero.
 
@@ -207,7 +207,7 @@
 
 **Remember:** Requiring a countable basis lets partitions of unity separate points, so ℝ-algebra maps C∞(N) → C∞(M) come from maps.
 
-*Rules out counterexamples.* Rank \#5196. MSC 58A05 (Differentiable manifolds, foundations), 54D70, 26E10. arXiv math.DG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#5276. MSC 58A05 (Differentiable manifolds, foundations), 54D70, 26E10. arXiv math.DG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A smooth manifold is second countable if its topology has a countable base. Here every manifold is finite-dimensional, Hausdorff and second countable.
 
@@ -226,7 +226,7 @@
 
 **Remember:** Map f is transverse to submanifold Z if im(df) + TZ spans TN, making f⁻¹(Z) a smooth submanifold.
 
-*Makes the theorem clean to state or prove.* Rank \#118. MSC 58C25 (Differentiable maps on manifolds), 57R40. arXiv math.DG, math.GT. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#1288. MSC 58C25 (Differentiable maps on manifolds), 57R40. arXiv math.DG, math.GT. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A smooth map f : M → N is transverse to a submanifold Z ⊂ N if dfₓ(TₓM) + T<sub>f(x)</sub>Z = T<sub>f(x)</sub>N at every x ∈ f⁻¹(Z). Two submanifolds meet transversely when their tangent spaces span the ambient tangent space at every intersection point.
 
@@ -245,7 +245,7 @@
 
 **Remember:** When df<sub>p</sub> is an invertible linear map, Banach contraction on x − df<sub>p</sub>⁻¹(f(x) − y) builds a smooth local inverse.
 
-*Makes the theorem clean to state or prove.* Rank \#164. MSC 58C15 (Implicit function theorems; global Newton methods on manifolds), 26B10. arXiv math.CA, math.DG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#351. MSC 58C15 (Implicit function theorems; global Newton methods on manifolds), 26B10. arXiv math.CA, math.DG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A C¹ map f : M → N between manifolds (or Banach spaces) is locally invertible at p if an open neighborhood of p maps diffeomorphically onto an open neighborhood of f(p).
 
@@ -263,7 +263,7 @@
 
 **Remember:** Requiring an invertible Hessian at every critical point turns a smooth function's sublevel jumps into handle attachments.
 
-*Makes the theorem clean to state or prove.* Rank \#235. MSC 58C05 (Real-valued functions on manifolds), 57R70. arXiv math.GT, math.DG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#889. MSC 58C05 (Real-valued functions on manifolds), 57R70. arXiv math.GT, math.DG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Morse function on a smooth manifold is a smooth real-valued function whose critical points are all nondegenerate, meaning the Hessian matrix is invertible at every critical point.
 
@@ -281,7 +281,7 @@
 
 **Remember:** Alternating face signs (−1)ⁱ⁻¹ on cubes reduce Stokes' theorem directly to Fubini and one-variable FTC.
 
-*True by definition.* Rank \#360. MSC 58C35 (Integration on manifolds; measures on manifolds), 58A10. arXiv math.DG. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#1173. MSC 58C35 (Integration on manifolds; measures on manifolds), 58A10. arXiv math.DG. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The boundary of a k-cube is the signed sum of its faces, each parametrized by the other coordinates in order. In direction i, the upper face gets sign (−1)ⁱ⁻¹ and the lower face the opposite sign. The exterior derivative is written d(f dx<sub>I</sub>) = df ∧ dx<sub>I</sub>, with the differential in front.
 
@@ -299,7 +299,7 @@
 
 **Remember:** A surjective differential straightens f locally into (x₁,…,x<sub>m</sub>) ↦ (x₁,…,x<sub>n</sub>), making fibers smooth manifolds.
 
-*Makes the theorem clean to state or prove.* Rank \#669. MSC 58C25 (Differentiable maps on manifolds), 57R35. arXiv math.DG, math.GT. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#1175. MSC 58C25 (Differentiable maps on manifolds), 57R35. arXiv math.DG, math.GT. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A smooth map f : M → N is a submersion if its differential df<sub>p</sub> : T<sub>p</sub> M → T<sub>f(p)</sub> N is surjective at every point p ∈ M.
 
@@ -317,7 +317,7 @@
 
 **Remember:** An injective differential lets the inverse function theorem straighten f locally into (x₁,…,x<sub>m</sub>) ↦ (x₁,…,x<sub>m</sub>, 0,…,0).
 
-*Makes the theorem clean to state or prove.* Rank \#2522. MSC 58C25 (Differentiable maps on manifolds), 57R42. arXiv math.DG, math.GT. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#1768. MSC 58C25 (Differentiable maps on manifolds), 57R42. arXiv math.DG, math.GT. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A smooth map f : M → N is an immersion if its differential df<sub>p</sub> : T<sub>p</sub> M → T<sub>f(p)</sub> N is injective at every point p ∈ M.
 
@@ -335,7 +335,7 @@
 
 **Remember:** Integrating d/dt f(tx) from 0 to 1 writes f(x) = f(0) + ∑ x<sub>i</sub> g<sub>i</sub>(x) smoothly, proving derivations are tangent vectors.
 
-*True by definition.* Rank \#3420. MSC 58C05 (Real-valued functions on manifolds), 58A05. arXiv math.DG, math.CA. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#5514. MSC 58C05 (Real-valued functions on manifolds), 58A05. arXiv math.DG, math.CA. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Hadamard's lemma writes any smooth function f on a star-shaped neighborhood of 0 in ℝⁿ as f(x) = f(0) + ∑ x<sub>i</sub> g<sub>i</sub>(x), where g<sub>i</sub>(x) = ∫<sub>0</sub><sup>1</sup> (∂<sub>i</sub> f)(tx) dt are explicit smooth functions with g<sub>i</sub>(0) = ∂<sub>i</sub> f(0).
 
@@ -353,7 +353,7 @@
 
 **Remember:** Requiring compact preimages of compact sets prevents escaping sheets, making proper local diffeomorphisms coverings.
 
-*Rules out counterexamples.* Rank \#3462. MSC 58C07 (Continuity properties of mappings on manifolds), 58C15. arXiv math.DG, math.GT. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#8153. MSC 58C07 (Continuity properties of mappings on manifolds), 58C15. arXiv math.DG, math.GT. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A continuous map f : M → N between manifolds is proper if f⁻¹(K) is compact whenever K ⊂ N is compact.
 
@@ -371,7 +371,7 @@
 
 **Remember:** A set on a manifold is null if every chart maps it to a Lebesgue-null set, making measure zero coordinate-free.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#7485. MSC 58C35 (Integration on manifolds; measures on manifolds), 58C25. arXiv math.DG, math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples. Confidence: medium.* Rank \#6564. MSC 58C35 (Integration on manifolds; measures on manifolds), 58C25. arXiv math.DG, math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In a smooth n-manifold, a set A is null if every chart sends its part in the chart domain to a Lebesgue-null set in ℝⁿ. A is full if its complement is null.
 
@@ -389,7 +389,7 @@
 
 **Remember:** A top density transforms by \|det J\| across charts, matching change of variables without needing an orientation.
 
-*Rules out counterexamples.* Rank \#8291. MSC 58C35 (Integration on manifolds; measures on manifolds), 58A10. arXiv math.DG. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Rules out counterexamples.* Rank \#7499. MSC 58C35 (Integration on manifolds; measures on manifolds), 58A10. arXiv math.DG. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A top-degree pseudoform gives a coefficient ρₓ in each coordinate chart x. On overlaps with coordinates y it changes by the absolute Jacobian, ρᵧ(y) = ρₓ(x(y)) \|det(∂x/∂y)\|, which is exactly the factor in the change-of-variables formula.
 
@@ -407,7 +407,7 @@
 
 **Remember:** Testing an action integral against compactly supported variations integrates by parts into a local PDE.
 
-*True by definition.* Rank \#122. MSC 58E30 (Variational principles in infinite-dimensional spaces), 49S05, 70S05. arXiv math.DG, math-ph. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#719. MSC 58E30 (Variational principles in infinite-dimensional spaces), 49S05, 70S05. arXiv math.DG, math-ph. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** For an action functional J\[u\] = ∫ L(x, u, Du) dx, its first variation at u in direction η is δJ\[u\](η) = d/dε\|<sub>ε=0</sub> J\[u + εη\]. A critical point satisfies δJ\[u\](η) = 0 for all smooth compactly supported test variations η.
 
@@ -426,7 +426,7 @@
 
 **Remember:** Calling a state Pareto efficient if no goal improves without hurting another defines multiobjective optima intrinsically.
 
-*True by definition.* Rank \#3508. MSC 58E17 (Multiobjective variational problems, Pareto optimality, applications to economics, etc.), 90C29. arXiv math.OC. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#6052. MSC 58E17 (Multiobjective variational problems, Pareto optimality, applications to economics, etc.), 90C29. arXiv math.OC. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** In a multiobjective problem minimizing F = (f₁,…,f<sub>k</sub>) on a feasible set X, a point x\* ∈ X is Pareto efficient (on the Pareto frontier) if no x ∈ X satisfies f<sub>i</sub>(x) ≤ f<sub>i</sub>(x\*) for all i with at least one strict inequality.
 
@@ -444,7 +444,7 @@
 
 **Remember:** Packaging E and B as a spacetime 2-form F collapses Maxwell's PDEs to dF = 0, d\*F = J, making conservation d² = 0.
 
-*Makes the theorem clean to state or prove.* Rank \#692. MSC 58J90 (Applications of PDEs on manifolds), 78A25, 58A10. arXiv math-ph, math.DG. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#2923. MSC 58J90 (Applications of PDEs on manifolds), 78A25, 58A10. arXiv math-ph, math.DG. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** On a 4-dimensional Lorentzian spacetime, the Faraday 2-form F assembles the electric and magnetic fields into a single antisymmetric 2-form, and the current 3-form J encodes charge and current density.
 
@@ -462,7 +462,7 @@
 
 **Remember:** An invertible Hessian puts f locally in signed-squares form (Morse lemma), making sublevel crossings attach index-λ handles.
 
-*Makes the theorem clean to state or prove.* Rank \#248. MSC 58K05 (Critical points of functions and mappings on manifolds), 57R70. arXiv math.GT, math.DG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#1271. MSC 58K05 (Critical points of functions and mappings on manifolds), 57R70. arXiv math.GT, math.DG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A critical point p of a smooth function f : M → ℝ is nondegenerate if its Hessian matrix (∂²f/∂x<sub>i</sub>∂x<sub>j</sub>)(p) is invertible; its Morse index λ is the dimension of the maximal subspace on which the Hessian is negative definite.
 
@@ -480,7 +480,7 @@
 
 **Remember:** Defining a zero's index as the degree of v/‖v‖ on a small sphere makes the index sum equal χ(M) for every vector field.
 
-*Makes the theorem clean to state or prove.* Rank \#258. MSC 58K45 (Singularities of vector fields, topological aspects), 57R25, 55M25. arXiv math.GT, math.DG. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#887. MSC 58K45 (Singularities of vector fields, topological aspects), 57R25, 55M25. arXiv math.GT, math.DG. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** At an isolated zero p of a continuous vector field v on an n-manifold M, the local Poincaré–Hopf index ind<sub>p</sub>(v) ∈ ℤ is the Brouwer degree of the normalized Gauss map x ↦ v(x)/‖v(x)‖ from a small coordinate sphere around p to S<sup>n−1</sup>.
 
@@ -498,7 +498,7 @@
 
 **Remember:** Defining harmonic as dω = 0 and d\*ω = 0 makes harmonic forms orthogonal to exact forms and unique L² minimizers.
 
-*True by definition.* Rank \#199. MSC 58A14 (Hodge theory in global analysis). arXiv math.DG, math.SP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#2246. MSC 58A14 (Hodge theory in global analysis). arXiv math.DG, math.SP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** On a closed Riemannian manifold, a form ω is harmonic when dω = 0 and d\*ω = 0. Here d\* is the adjoint of d for the L² inner product, so the second condition says that ω is L²-orthogonal to every exact form dα.
 
@@ -514,7 +514,7 @@
 
 **Remember:** The Hodge star α ∧ ⋆β = ⟨α,β⟩ vol splits middle 4m-forms into ⋆ = ±1 eigenspaces computing the signature.
 
-*True by definition.* Rank \#802. MSC 58A14 (Hodge theory in global analysis). arXiv math.DG, math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#5121. MSC 58A14 (Hodge theory in global analysis). arXiv math.DG, math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Hodge star ⋆ on an oriented Riemannian manifold is defined by α ∧ ⋆β = ⟨α,β⟩ vol, with vol the metric volume form. In middle degree on a 4m-manifold it squares to one. A middle-degree form α is self-dual if ⋆α = α and anti-self-dual if ⋆α = −α.
 
@@ -530,7 +530,7 @@
 
 **Remember:** Splitting a form on U ∩ V with a partition of unity makes 0 → Ω(M) → Ω(U) ⊕ Ω(V) → Ω(U ∩ V) → 0 exact.
 
-*True by definition.* Rank \#1542. MSC 58A12 (de Rham theory in global analysis), 58A10. arXiv math.DG, math.AT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#1079. MSC 58A12 (de Rham theory in global analysis), 58A10. arXiv math.DG, math.AT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Let M be a smooth manifold and U, V open subsets with M = U ∪ V. Write Ωᵏ(W) for the smooth k-forms on W. The Mayer–Vietoris sequence of forms is 0 → Ωᵏ(M) → Ωᵏ(U) ⊕ Ωᵏ(V) → Ωᵏ(U ∩ V) → 0. The first map restricts a form to U and to V. The second map sends (α, β) to β − α on U ∩ V. A sequence is exact if the image of each map is the kernel of the next map. The de Rham cohomology Hᵏ is the closed k-forms (dω = 0) modulo the exact ones (ω = dη).
 
@@ -548,7 +548,7 @@
 
 **Remember:** A distribution is Frobenius-integrable iff the differential ideal of 1-forms vanishing on it is closed under d.
 
-*Rules out counterexamples.* Rank \#1569. MSC 58A17 (Pfaffian systems). arXiv math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Rules out counterexamples.* Rank \#2788. MSC 58A17 (Pfaffian systems). arXiv math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A distribution E of constant rank is a smooth choice of a subspace, called a plane, in each tangent space. Its ideal consists of the differential forms generated locally by the one-forms that vanish on E. The ideal is closed under d when dα vanishes on pairs of vectors in E for each such one-form α.
 
@@ -564,7 +564,7 @@
 
 **Remember:** Requiring α ∧ (dα)ⁿ ≠ 0 makes a hyperplane field maximally non-integrable so all contact manifolds look flat.
 
-*Makes the theorem clean to state or prove.* Rank \#1607. MSC 58A30 (Vector distributions (subbundles of the tangent bundles)), 53D10, 58A17. arXiv math.SG, math.DG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#2603. MSC 58A30 (Vector distributions (subbundles of the tangent bundles)), 53D10, 58A17. arXiv math.SG, math.DG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A contact structure on a (2n + 1)-manifold is a hyperplane distribution locally given as ker α for a 1-form α satisfying the maximal non-integrability condition α ∧ (dα)ⁿ ≠ 0 everywhere.
 
@@ -583,7 +583,7 @@
 
 **Remember:** Defining currents as functionals on forms with ∂T(ω) = T(dω) gives ∂² = 0 and f♯∂ = ∂f♯ by pure duality.
 
-*True by definition. Confidence: medium.* Rank \#2706. MSC 58A25 (Currents in global analysis), 49Q15. arXiv math.DG. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition. Confidence: medium.* Rank \#4929. MSC 58A25 (Currents in global analysis), 49Q15. arXiv math.DG. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A current is a continuous linear functional on compactly supported smooth forms, and both its boundary and its pushforward act by changing the test form. So ∂T(ω) = T(dω), and for a proper smooth map f, f♯T(η) = T(f\*η), where properness keeps f\*η compactly supported.
 
@@ -599,7 +599,7 @@
 
 **Remember:** Closing an exterior differential ideal under d and checking regular polar flags yields analytic integral manifolds.
 
-*Makes the theorem clean to state or prove.* Rank \#2739. MSC 58A15 (Exterior differential systems (Cartan theory)), 35N10. arXiv math.DG, math.AP. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#4947. MSC 58A15 (Exterior differential systems (Cartan theory)), 35N10. arXiv math.DG, math.AP. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** An exterior differential system (M, I) is a manifold with a graded ideal I of differential forms closed under exterior differentiation d; an integral manifold is a submanifold on which every form in I pulls back to zero.
 
@@ -617,7 +617,7 @@
 
 **Remember:** When iterated Lie brackets of horizontal vector fields span TM, horizontal paths reach every point on a connected manifold.
 
-*Makes the theorem clean to state or prove.* Rank \#2776. MSC 58A30 (Vector distributions (subbundles of the tangent bundles)), 53C17, 57R27. arXiv math.DG, math.OC. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#8738. MSC 58A30 (Vector distributions (subbundles of the tangent bundles)), 53C17, 57R27. arXiv math.DG, math.OC. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A vector distribution D ⊂ TM is bracket-generating (Hörmander's condition) if the sections of D and their iterated Lie brackets span every tangent space T<sub>p</sub> M.
 
@@ -635,7 +635,7 @@
 
 **Remember:** Left-translating tangent vectors to T<sub>e</sub> G gives a 𝔤-valued 1-form ω whose pullbacks classify maps up to left translation.
 
-*True by definition.* Rank \#3712. MSC 58A15 (Exterior differential systems (Cartan theory)), 53C10. arXiv math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5164. MSC 58A15 (Exterior differential systems (Cartan theory)), 53C10. arXiv math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Maurer–Cartan form ω on a Lie group G is the canonical left-invariant 𝔤-valued 1-form that translates each tangent vector at g back to the Lie algebra T<sub>e</sub> G via dL<sub>g⁻¹</sub>.
 
@@ -653,7 +653,7 @@
 
 **Remember:** Covering a set up to null measure by countably many Lipschitz images restores approximate tangent planes almost everywhere.
 
-*Makes the theorem clean to state or prove.* Rank \#3742. MSC 58A25 (Currents in global analysis), 49Q15. arXiv math.DG, math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#6604. MSC 58A25 (Currents in global analysis), 49Q15. arXiv math.DG, math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A k-rectifiable set in ℝⁿ is a subset covered, up to k-dimensional Hausdorff measure zero, by countably many Lipschitz images of subsets of ℝᵏ.
 
@@ -671,7 +671,7 @@
 
 **Remember:** Requiring transition maps to equal local Taylor series makes vanishing on an open set force global vanishing.
 
-*Rules out counterexamples.* Rank \#5408. MSC 58A07 (Real-analytic and Nash manifolds), 32C05. arXiv math.DG, math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#9146. MSC 58A07 (Real-analytic and Nash manifolds), 32C05. arXiv math.DG, math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A real-analytic (C<sup>ω</sup>) manifold is a differentiable manifold whose chart transitions are real-analytic—locally equal to their convergent Taylor series at every point.
 
@@ -689,7 +689,7 @@
 
 **Remember:** Defining div X by ℒ<sub>X</sub> μ = (div X)μ turns Liouville's volume-preservation theorem into integrating zero.
 
-*True by definition.* Rank \#5440. MSC 58A10 (Differential forms in global analysis), 37C10, 53A45. arXiv math.DS, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2485. MSC 58A10 (Differential forms in global analysis), 37C10, 53A45. arXiv math.DS, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The divergence of a smooth vector field X relative to a nowhere-zero top form μ is the function div X with ℒₓμ = (div X)μ. Here ℒₓμ is the rate at which μ changes when pulled back along the flow, so divergence is the rate of change of volume.
 
@@ -705,7 +705,7 @@
 
 **Remember:** Controlling limiting tangent planes and secants between strata forces stratified spaces to be locally trivial products.
 
-*Rules out counterexamples.* Rank \#5479. MSC 58A35 (Stratified sets), 57N80, 32K15. arXiv math.GT, math.DG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#10205. MSC 58A35 (Stratified sets), 57N80, 32K15. arXiv math.GT, math.DG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Whitney stratification partitions a space into smooth manifold strata such that whenever a sequence in a larger stratum Y approaches a smaller stratum X, the limiting tangent plane contains both T<sub>x</sub> X (condition A) and every limiting secant line (condition B).
 
@@ -723,7 +723,7 @@
 
 **Remember:** Defining ℒ<sub>X</sub> ω as d/dt\|<sub>t=0</sub> φₜ\*ω makes the Leibniz rule for wedge products follow from pullback multiplicativity.
 
-*True by definition. Confidence: medium.* Rank \#6207. MSC 58A10 (Differential forms in global analysis), 57R25. arXiv math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition. Confidence: medium.* Rank \#3344. MSC 58A10 (Differential forms in global analysis), 57R25. arXiv math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Lie derivative ℒₓω is the rate of change of ω as it is pulled back along the flow φₜ of the vector field X. Precisely, it is the derivative of φₜ\*ω at t = 0.
 
@@ -741,7 +741,7 @@
 
 **Remember:** A k-jet bundles a map's Taylor derivatives, turning any order-k PDE into a coordinate-free submanifold.
 
-*Makes the theorem clean to state or prove.* Rank \#6239. MSC 58A20 (Jets in global analysis), 58A15. arXiv math.DG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#9380. MSC 58A20 (Jets in global analysis), 58A15. arXiv math.DG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Two smooth sections of a fiber bundle have the same k-jet at x if their values and partial derivatives through order k agree at x in any chart. Collecting all k-jets forms the k-jet bundle JᵏE, and each section s lifts to its k-jet prolongation jᵏs.
 
@@ -760,7 +760,7 @@
 
 **Remember:** Modeling singularities on ℝⁿ/G for finite G lets group averaging preserve forms, de Rham cohomology, and duality.
 
-*Makes the theorem clean to state or prove.* Rank \#6277. MSC 58A40 (Differential spaces), 57R18. arXiv math.DG, math.GT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#6540. MSC 58A40 (Differential spaces), 57R18. arXiv math.DG, math.GT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** An orbifold (Satake's V-manifold) is a Hausdorff space locally modeled on quotients U/G of open Euclidean balls by smooth actions of finite groups G, with compatible equivariant embeddings on overlaps.
 
@@ -779,7 +779,7 @@
 
 **Remember:** Lifting a G-structure to adapted coframes reduces diffeomorphism equivalence to comparing exterior derivatives.
 
-*Makes the theorem clean to state or prove.* Rank \#6976. MSC 58A17 (Pfaffian systems), 58A15. arXiv math.DG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#9069. MSC 58A17 (Pfaffian systems), 58A15. arXiv math.DG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Cartan's equivalence method lifts a geometric structure on M to a G-bundle of adapted coframes carrying a tautological 1-form, then normalizes structure-group parameters by absorbing torsion.
 
@@ -797,7 +797,7 @@
 
 **Remember:** Defining a supermanifold by a structure sheaf locally C∞(ℝᵖ) ⊗ Λ(ξ₁,…,ξ<sub>q</sub>) handles odd coordinates globally.
 
-*Makes the theorem clean to state or prove.* Rank \#7018. MSC 58A50 (Supermanifolds and graded manifolds), 58C50. arXiv math.DG, math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#11821. MSC 58A50 (Supermanifolds and graded manifolds), 58C50. arXiv math.DG, math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A smooth supermanifold of dimension p\|q is a locally ringed space whose structure sheaf is locally isomorphic to C∞(ℝᵖ) ⊗ Λ(ξ₁,…,ξ<sub>q</sub>), adjoining q anticommuting odd coordinates to ordinary smooth functions.
 
@@ -815,7 +815,7 @@
 
 **Remember:** Scaling by \|det J\|<sup>1/2</sup> under coordinate changes makes inner products metric-free and pullbacks unitary.
 
-*True by definition.* Rank \#7706. MSC 58A32 (Natural bundles). arXiv math.DG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#8687. MSC 58A32 (Natural bundles). arXiv math.DG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A half-density is a quantity that a coordinate change multiplies by the square root of the absolute Jacobian determinant. So the product of a half-density with the conjugate of another is a density, which one can integrate without choosing a measure.
 
@@ -831,7 +831,7 @@
 
 **Remember:** Enlarging manifolds into a topos with nilpotent line D makes tangent spaces Mᴰ and derivatives pure algebra.
 
-*Makes the theorem clean to state or prove.* Rank \#9081. MSC 58A03 (Topos-theoretic approach to differentiable manifolds), 18F15. arXiv math.DG, math.CT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#7999. MSC 58A03 (Topos-theoretic approach to differentiable manifolds), 18F15. arXiv math.DG, math.CT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Synthetic differential geometry embeds smooth manifolds into a topos containing an infinitesimal object D of square-zero elements, representing dual numbers so that every map D → R is uniquely affine.
 
@@ -849,7 +849,7 @@
 
 **Remember:** Requiring a bundle to lift local diffeomorphisms functorially forces its transitions to depend only on finite r-jets.
 
-*True by definition.* Rank \#9119. MSC 58A32 (Natural bundles), 58A20. arXiv math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#11140. MSC 58A32 (Natural bundles), 58A20. arXiv math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A natural bundle is a functor assigning a fiber bundle F(M) → M to every n-manifold and lifting every local diffeomorphism φ : M → N to a bundle map F(φ) : F(M) → F(N), equivalently associated to an rth-order frame bundle Fʳ(M).
 
@@ -867,7 +867,7 @@
 
 **Remember:** On circle-invariant forms tensored with ℝ\[u\], D = d − uι obeys D² = −uℒ<sub>X</sub> = 0, defining equivariant cohomology.
 
-*Rules out counterexamples.* Rank \#11947. MSC 58A12 (de Rham theory in global analysis). arXiv math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Rules out counterexamples.* Rank \#11350. MSC 58A12 (de Rham theory in global analysis). arXiv math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a circle acting smoothly on a manifold, take polynomials in a degree-two variable u whose coefficients are differential forms fixed by the action. The Cartan differential on them is D = d − uι, where ι inserts the vector field generated by the rotation.
 
@@ -883,7 +883,7 @@
 
 **Remember:** Defining smoothness by smooth plots from Euclidean domains makes C∞(X,Y) and quotients smooth automatically.
 
-*Makes the theorem clean to state or prove.* Rank \#11972. MSC 58A40 (Differential spaces), 18F15. arXiv math.DG, math.CT. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#6961. MSC 58A40 (Differential spaces), 18F15. arXiv math.DG, math.CT. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A diffeological space is a set with chosen plots, which are maps from open subsets of Euclidean spaces that count as smooth. A map of such spaces is smooth if it sends plots to plots. In the functional diffeology on C∞(X,Y), a family p: U → C∞(X,Y) is a plot exactly when (u,x) ↦ p(u)(x) is smooth.
 
@@ -902,7 +902,7 @@
 
 **Remember:** Charts into \[0,∞)ᵏ × ℝⁿ⁻ᵏ make products of manifolds with boundary smooth manifolds with corners.
 
-*True by definition. Confidence: medium.* Rank \#12490. MSC 58A05 (Differentiable manifolds, foundations), 57R55. arXiv math.DG, math.GT. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition. Confidence: medium.* Rank \#2634. MSC 58A05 (Differentiable manifolds, foundations), 57R55. arXiv math.DG, math.GT. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A smooth n-manifold with corners is a second-countable Hausdorff space with charts onto relatively open subsets of the models \[0,∞)ᵏ × ℝⁿ⁻ᵏ, for 0 ≤ k ≤ n. Chart changes extend smoothly near each point to open sets of ℝⁿ. A product of two such models is again such a model, after reordering coordinates.
 
@@ -920,7 +920,7 @@
 
 **Remember:** In an infinite-dimensional separable Hilbert space, GL(H) is contractible, so every Hilbert vector bundle trivializes.
 
-*Makes the theorem clean to state or prove.* Rank \#1633. MSC 58B05 (Homotopy and topological questions for infinite-dimensional manifolds), 46T05, 46M20. arXiv math.AT, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#6062. MSC 58B05 (Homotopy and topological questions for infinite-dimensional manifolds), 46T05, 46M20. arXiv math.AT, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For an infinite-dimensional separable real or complex Hilbert space H, GL(H) is the group of bounded invertible linear operators on H with the operator norm topology.
 
@@ -938,7 +938,7 @@
 
 **Remember:** Pointwise multiplication makes LG = C∞(S¹, G) a Fréchet Lie group whose central extensions classify Kac–Moody algebras.
 
-*Makes the theorem clean to state or prove.* Rank \#2810. MSC 58B25 (Group structures and generalizations on infinite-dimensional manifolds), 22E67. arXiv math.DG, math.RT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#4554. MSC 58B25 (Group structures and generalizations on infinite-dimensional manifolds), 22E67. arXiv math.DG, math.RT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For a compact Lie group G, the loop group LG = C∞(S¹, G) is the infinite-dimensional Fréchet Lie group of smooth maps S¹ → G under pointwise multiplication, with Lie algebra L𝔤 = C∞(S¹, 𝔤).
 
@@ -956,7 +956,7 @@
 
 **Remember:** Requiring each differential to have finite kernel and cokernel lifts Sard's theorem to infinite dimensions.
 
-*Makes the theorem clean to state or prove.* Rank \#4599. MSC 58B15 (Fredholm structures on infinite-dimensional manifolds), 58C25, 32K05. arXiv math.FA, math.DG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#2717. MSC 58B15 (Fredholm structures on infinite-dimensional manifolds), 58C25, 32K05. arXiv math.FA, math.DG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A smooth map f : X → Y between Banach manifolds is a Fredholm map if at every x ∈ X its derivative dfₓ : TₓX → T<sub>f(x)</sub>Y is a bounded linear operator with finite-dimensional kernel and finite-dimensional cokernel; its index is dim ker dfₓ − dim coker dfₓ.
 
@@ -975,7 +975,7 @@
 
 **Remember:** Equipping each tangent space with a positively homogeneous Minkowski norm keeps curve length, geodesics, and Hopf–Rinow.
 
-*Makes the theorem clean to state or prove.* Rank \#5516. MSC 58B20 (Riemannian, Finsler and other geometric structures on infinite-dimensional manifolds), 53B40. arXiv math.DG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#4776. MSC 58B20 (Riemannian, Finsler and other geometric structures on infinite-dimensional manifolds), 53B40. arXiv math.DG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A Finsler manifold is a smooth manifold equipped with a smoothly varying (possibly asymmetric) Minkowski norm F(x, v) on each tangent space, defining curve length as ∫ F(γ(t), γ′(t)) dt.
 
@@ -993,7 +993,7 @@
 
 **Remember:** Modeling a manifold on separable Hilbert space gives enough room that homotopy equivalence implies diffeomorphism.
 
-*Makes the theorem clean to state or prove.* Rank \#6321. MSC 58B05 (Homotopy and topological questions for infinite-dimensional manifolds), 57N20. arXiv math.GT, math.DG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#8788. MSC 58B05 (Homotopy and topological questions for infinite-dimensional manifolds), 57N20. arXiv math.GT, math.DG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Hilbert manifold is a separable Hausdorff manifold whose coordinate charts map open neighborhoods homeomorphically onto open subsets of an infinite-dimensional Hilbert space, with smooth transition maps.
 
@@ -1011,7 +1011,7 @@
 
 **Remember:** Modeling manifold charts on complete normed spaces preserves unique local flows and the inverse function theorem.
 
-*Rules out counterexamples.* Rank \#7055. MSC 58B10 (Differentiability questions for infinite-dimensional manifolds). arXiv math.DG, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#12194. MSC 58B10 (Differentiability questions for infinite-dimensional manifolds). arXiv math.DG, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Banach space is a complete normed vector space. A smooth Banach manifold is a Hausdorff space covered by charts onto open subsets of Banach spaces, with smooth transition maps. Here smooth means that Fréchet derivatives of every order exist and are continuous.
 
@@ -1029,7 +1029,7 @@
 
 **Remember:** Replacing a single norm by a countable family of seminorms lets Fréchet atlases chart C∞ mapping and diffeomorphism spaces.
 
-*Makes the theorem clean to state or prove.* Rank \#7749. MSC 58B10 (Differentiability questions for infinite-dimensional manifolds), 46T05, 32K05. arXiv math.DG, math.FA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#6351. MSC 58B10 (Differentiability questions for infinite-dimensional manifolds), 46T05, 32K05. arXiv math.DG, math.FA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A Fréchet manifold is a Hausdorff space covered by coordinate charts valued in complete metrizable locally convex spaces (Fréchet spaces) whose transition maps are smooth.
 
@@ -1047,7 +1047,7 @@
 
 **Remember:** Admitting a Fréchet-smooth bump function separates Hilbert and L²ᵏ spaces from C\[0,1\] for Banach partitions of unity.
 
-*Rules out counterexamples.* Rank \#9154. MSC 58B10 (Differentiability questions for infinite-dimensional manifolds), 46B20. arXiv math.FA, math.DG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#5238. MSC 58B10 (Differentiability questions for infinite-dimensional manifolds), 46B20. arXiv math.FA, math.DG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Cᵏ bump function on a Banach space E is a nonzero k-times Fréchet-differentiable real function with bounded support; a Banach manifold admits Cᵏ partitions of unity when its model space has Cᵏ bump functions and is separable.
 
@@ -1065,7 +1065,7 @@
 
 **Remember:** Requiring complex-linear differentials in Banach charts makes every holomorphic map automatically C∞ and analytic.
 
-*True by definition.* Rank \#9783. MSC 58B12 (Questions of holomorphy and infinite-dimensional manifolds), 32K05. arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#7596. MSC 58B12 (Questions of holomorphy and infinite-dimensional manifolds), 32K05. arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A holomorphic map between complex Banach manifolds is a map whose chart representations are Fréchet complex-differentiable at every point, matching a bounded ℂ-linear differential.
 
@@ -1083,7 +1083,7 @@
 
 **Remember:** A Hilbert metric whose inner product induces the tangent topology lets Riesz duality define smooth gradients.
 
-*Rules out counterexamples.* Rank \#12312. MSC 58B20 (Riemannian, Finsler and other geometric structures on infinite-dimensional manifolds), 58B10. arXiv math.DG, math.FA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#11973. MSC 58B20 (Riemannian, Finsler and other geometric structures on infinite-dimensional manifolds), 58B10. arXiv math.DG, math.FA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A strong Riemannian metric on a Hilbert manifold is a smooth choice of inner products whose norms give each tangent space its own topology. So sending each tangent vector v to the functional ⟨v,·⟩ is a bundle isomorphism onto the cotangent bundle.
 
@@ -1101,7 +1101,7 @@
 
 **Remember:** The Lefschetz number ∑(−1)ᵏ Tr(f\_\* \| H<sub>k</sub>) equals the signed fixed-point count, forcing a fixed point whenever it is nonzero.
 
-*Makes the theorem clean to state or prove.* Rank \#813. MSC 58C30 (Fixed-point theorems on manifolds), 55M20, 37C25. arXiv math.AT, math.DS. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#2943. MSC 58C30 (Fixed-point theorems on manifolds), 55M20, 37C25. arXiv math.AT, math.DS. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Lefschetz number Λ(f) of a continuous self-map f : X → X on a compact manifold or finite complex is the alternating sum ∑k (−1)<sup>k</sup> Tr(f\* : H<sub>k</sub>(X; ℚ) → H<sub>k</sub>(X; ℚ)).
 
@@ -1119,7 +1119,7 @@
 
 **Remember:** Grading complex forms by (p,q) splits d = ∂ + ∂̄ with ∂̄² = 0, computing sheaf cohomology of holomorphic p-forms.
 
-*True by definition.* Rank \#1650. MSC 58C10 (Holomorphic maps on manifolds), 32C35. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#1390. MSC 58C10 (Holomorphic maps on manifolds), 32C35. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** On a complex manifold M, complex k-forms split into (p, q)-forms and d = ∂ + ∂̄; Dolbeault cohomology H<sup>p,q</sup>(M) is ker ∂̄ / im ∂̄ on (p, q)-forms.
 
@@ -1137,7 +1137,7 @@
 
 **Remember:** Properness keeps horizontal lifts complete, turning every proper surjective submersion into a fiber bundle.
 
-*Rules out counterexamples.* Rank \#1678. MSC 58C25 (Differentiable maps on manifolds), 55R10, 58K15. arXiv math.DG, math.GT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#6173. MSC 58C25 (Differentiable maps on manifolds), 55R10, 58K15. arXiv math.DG, math.GT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A proper surjective submersion f : M → N is a smooth map whose differential is everywhere surjective and whose preimages of compact sets are compact.
 
@@ -1155,7 +1155,7 @@
 
 **Remember:** Inserting \|∇u\| inside ∫\_Ω g \|∇u\| dx slices any manifold integral cleanly into fiber integrals ∫\_ℝ (∫<sub>u=t</sub> g dℋⁿ⁻¹) dt.
 
-*Makes the theorem clean to state or prove.* Rank \#2136. MSC 58C35 (Integration on manifolds; measures on manifolds), 28A75. arXiv math.CA, math.DG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#7811. MSC 58C35 (Integration on manifolds; measures on manifolds), 28A75. arXiv math.CA, math.DG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a locally Lipschitz function u : Ω ⊂ ℝⁿ → ℝ (or map between Riemannian manifolds), the coarea factor \|∇u\| (or normal Jacobian J<sub>u</sub>) measures how fast level sets u⁻¹(t) spread apart.
 
@@ -1173,7 +1173,7 @@
 
 **Remember:** A Whitney jet satisfies uniform Taylor remainder bounds across a closed set, guaranteeing a global Cᵐ extension.
 
-*Makes the theorem clean to state or prove.* Rank \#2842. MSC 58C05 (Real-valued functions on manifolds), 26B05, 32K15. arXiv math.CA, math.DG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#6414. MSC 58C05 (Real-valued functions on manifolds), 26B05, 32K15. arXiv math.CA, math.DG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Whitney Cᵐ-jet on a closed subset A ⊂ ℝⁿ is a collection of continuous functions {f<sup>α}</sup><sub>\|α\|≤m</sub> on A whose Taylor remainders between nearby points x, y ∈ A vanish as o(\|x − y\|<sup>m−\|α\|</sup>).
 
@@ -1191,7 +1191,7 @@
 
 **Remember:** Bounding ‖DF(x₀)⁻¹F(x₀)‖ times the Lipschitz constant below ½ traps Newton iterates inside a ball with quadratic convergence.
 
-*Makes the theorem clean to state or prove.* Rank \#4640. MSC 58C15 (Implicit function theorems; global Newton methods on manifolds), 47J07. arXiv math.NA, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#6175. MSC 58C15 (Implicit function theorems; global Newton methods on manifolds), 47J07. arXiv math.NA, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The Kantorovich parameter h = η L β pairs the initial Newton step η = ‖DF(x₀)⁻¹F(x₀)‖ with the inverse-derivative norm β and Lipschitz constant L of DF on a Banach space.
 
@@ -1209,7 +1209,7 @@
 
 **Remember:** Setting ∫ 1 dθ = 0 and ∫ θ dθ = 1 makes Grassmann integrals shift-invariant and turns Gaussians into Pfaffians.
 
-*True by definition.* Rank \#5549. MSC 58C50 (Analysis on supermanifolds or graded manifolds), 58A50, 46S60. arXiv math-ph, math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#6761. MSC 58C50 (Analysis on supermanifolds or graded manifolds), 58A50, 46S60. arXiv math-ph, math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Berezin integral on a Grassmann algebra Λ(θ₁,…,θ<sub>n</sub>) is the linear functional extracting the top-degree coefficient θ<sub>n</sub> ⋯ θ₁, equivalently acting as ∂/∂θ₁ ⋯ ∂/∂θ<sub>n</sub>.
 
@@ -1227,7 +1227,7 @@
 
 **Remember:** Requiring subharmonicity along every complex line makes plurisubharmonicity biholomorphic and detects Stein domains.
 
-*Makes the theorem clean to state or prove.* Rank \#6351. MSC 58C10 (Holomorphic maps on manifolds), 32U05. arXiv math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#12012. MSC 58C10 (Holomorphic maps on manifolds), 32U05. arXiv math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An upper semicontinuous function u on a complex manifold is plurisubharmonic if its restriction to every local complex line is subharmonic (for smooth u, the Levi form i∂∂̄u is positive semidefinite).
 
@@ -1245,7 +1245,7 @@
 
 **Remember:** Scaling p-frames by \|det A\| defines absolute forms \|ω\|, making \|∫<sub>R</sub> ω\| ≤ ∫\_\|R\| \|ω\| immediate without orientation.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10392. MSC 58C35 (Integration on manifolds; measures on manifolds), 58A10. arXiv math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10866. MSC 58C35 (Integration on manifolds; measures on manifolds), 58A10. arXiv math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An absolute p-form assigns a scalar to each ordered tangent p-frame and vanishes on dependent tuples. It changes by the factor \|det A\| when the frame changes by a matrix A. So it ignores orientation, and \|ω\|, the absolute value of an ordinary form ω taken on each frame, is an absolute form.
 
@@ -1263,7 +1263,7 @@
 
 **Remember:** Under an h-principle, any formal bundle solution deforms into a genuine solution, turning sphere eversion into homotopy.
 
-*Makes the theorem clean to state or prove.* Rank \#1707. MSC 58D10 (Spaces of embeddings and immersions), 57R42. arXiv math.GT, math.DG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#5688. MSC 58D10 (Spaces of embeddings and immersions), 57R42. arXiv math.GT, math.DG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A partial differential relation R ⊂ Jʳ(M, N) satisfies the homotopy principle (h-principle) if the inclusion of genuine solutions (holonomic sections) into formal sections of R is a weak homotopy equivalence.
 
@@ -1282,7 +1282,7 @@
 
 **Remember:** Choosing kp &gt; dim M makes W<sup>k,p</sup> maps continuous, so target coordinate charts turn W<sup>k,p</sup>(M, N) into a Banach manifold.
 
-*Rules out counterexamples.* Rank \#2168. MSC 58D15 (Manifolds of mappings), 46E35. arXiv math.DG, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#1272. MSC 58D15 (Manifolds of mappings), 46E35. arXiv math.DG, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Sobolev space W<sup>k,p</sup>(M, N) consists of maps whose weak derivatives up to order k are Lᵖ-integrable; in the supercritical regime kp &gt; dim M, every element has a continuous representative.
 
@@ -1300,7 +1300,7 @@
 
 **Remember:** Exponentiating the normal bundle to an orbit builds a G<sub>x</sub>-invariant slice, making free proper quotients smooth manifolds.
 
-*Makes the theorem clean to state or prove.* Rank \#2868. MSC 58D19 (Group actions and symmetry properties), 57S15, 58K70. arXiv math.DG, math.GT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#9264. MSC 58D19 (Group actions and symmetry properties), 57S15, 58K70. arXiv math.DG, math.GT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A slice at x for a proper Lie group action of G on M is a G<sub>x</sub>-invariant submanifold S through x such that G ×<sub>G<sub>x</sub></sub> S embeds equivariantly onto an open neighborhood of the orbit G·x.
 
@@ -1318,7 +1318,7 @@
 
 **Remember:** Requiring φ\*ω = ω makes Symp(M, ω) a Fréchet Lie group whose C⁰-closure still preserves ω by Gromov–Eliashberg.
 
-*Makes the theorem clean to state or prove.* Rank \#3771. MSC 58D05 (Groups of diffeomorphisms and homeomorphisms as manifolds), 53D05. arXiv math.SG, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#2916. MSC 58D05 (Groups of diffeomorphisms and homeomorphisms as manifolds), 53D05. arXiv math.SG, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A symplectomorphism of a symplectic manifold (M, ω) is a diffeomorphism φ : M → M satisfying φ\*ω = ω; the group Symp(M, ω) has Lie algebra equal to closed 1-forms (symplectic vector fields).
 
@@ -1336,7 +1336,7 @@
 
 **Remember:** Integrating exp(iS\[γ\]/ℏ) over path space recovers classical paths by stationary phase with manifest symmetries.
 
-*Makes the theorem clean to state or prove.* Rank \#3810. MSC 58D30 (Applications of manifolds of mappings to the sciences), 81S40. arXiv math-ph, quant-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#5830. MSC 58D30 (Applications of manifolds of mappings to the sciences), 81S40. arXiv math-ph, quant-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Feynman path integral expresses a quantum transition amplitude as a formal functional integral ∫ exp(iS\[γ\]/ℏ) 𝒟γ over the infinite-dimensional space of paths (or fields) with fixed boundary conditions.
 
@@ -1354,7 +1354,7 @@
 
 **Remember:** Convexity of positive-definite 2-tensors makes Riemannian metrics Met(M) a contractible cone with an L² slice.
 
-*True by definition.* Rank \#4677. MSC 58D17 (Manifolds of metrics (especially Riemannian)), 53C20. arXiv math.DG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#2924. MSC 58D17 (Manifolds of metrics (especially Riemannian)), 53C20. arXiv math.DG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The space Met(M) of Riemannian metrics on a compact smooth manifold M is the open convex cone of smooth positive-definite symmetric (0, 2)-tensor fields inside the Fréchet space of all symmetric 2-tensors.
 
@@ -1372,7 +1372,7 @@
 
 **Remember:** An absorbing ball plus asymptotic compactness guarantees a compact global attractor of finite Hausdorff dimension.
 
-*Makes the theorem clean to state or prove.* Rank \#6387. MSC 58D25 (Equations in function spaces; evolution equations), 37L30, 74H40. arXiv math.DS, math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#9131. MSC 58D25 (Equations in function spaces; evolution equations), 37L30, 74H40. arXiv math.DS, math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The global attractor 𝒜 of a dissipative semiflow S(t) on a Banach or metric space is the unique compact invariant set S(t)𝒜 = 𝒜 that uniformly attracts every bounded subset as t → ∞.
 
@@ -1390,7 +1390,7 @@
 
 **Remember:** Quotienting velocity 1-forms by exact differentials erases pressure, so Euler flow pulls momentum back unchanged.
 
-*True by definition. Confidence: medium.* Rank \#9194. MSC 58D05 (Groups of diffeomorphisms and homeomorphisms as manifolds). arXiv math.DG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition. Confidence: medium.* Rank \#10742. MSC 58D05 (Groups of diffeomorphisms and homeomorphisms as manifolds). arXiv math.DG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The metric dual of a velocity field is the one-form that takes the inner product with it. The momentum class of the velocity is this one-form modulo differentials of functions.
 
@@ -1408,7 +1408,7 @@
 
 **Remember:** A local addition charts nearby maps via short tangent vectors, making T<sub>f</sub> C∞(M,N) pointwise fields along f.
 
-*True by definition.* Rank \#12166. MSC 58D15 (Manifolds of mappings), 58B10. arXiv math.DG, math.FA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#11242. MSC 58D15 (Manifolds of mappings), 58B10. arXiv math.DG, math.FA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A local addition on N is a smooth map Σ from a neighborhood of the zero section of TN to N with Σ(0ᵧ) = y. With the bundle projection π, the pair (π,Σ) must map that neighborhood diffeomorphically onto a neighborhood of the diagonal in N × N. It charts the mapping space near f by sending a small vector field ξ along f to the map Σ ∘ ξ.
 
@@ -1426,7 +1426,7 @@
 
 **Remember:** Coercivity traps minimizing sequences in a weakly compact ball, and weak lower semicontinuity keeps the limit at the infimum.
 
-*Makes the theorem clean to state or prove.* Rank \#417. MSC 58E30 (Variational principles in infinite-dimensional spaces), 49J45, 35A15. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#3605. MSC 58E30 (Variational principles in infinite-dimensional spaces), 49J45, 35A15. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A functional I : X → ℝ ∪ {+∞} on a reflexive Banach space is coercive if I(u) → +∞ as ‖u‖ → ∞, and sequentially weakly lower semicontinuous if u<sub>n</sub> ⇀ u implies I(u) ≤ lim inf I(u<sub>n</sub>).
 
@@ -1444,7 +1444,7 @@
 
 **Remember:** Requiring sequences with f → c and ‖df‖ → 0 to have convergent subsequences guarantees critical points exist.
 
-*Rules out counterexamples.* Rank \#585. MSC 58E05 (Abstract critical point theory (Morse theory, Lyusternik-Shnirel'man theory, etc.) in infinite-dimensional spaces), 49J27, 47J30. arXiv math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#3756. MSC 58E05 (Abstract critical point theory (Morse theory, Lyusternik-Shnirel'man theory, etc.) in infinite-dimensional spaces), 49J27, 47J30. arXiv math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A differentiable function f satisfies the Palais–Smale condition at height c if every Palais–Smale sequence at c has a convergent subsequence. Such a sequence has values of f tending to c and derivative norms tending to zero.
 
@@ -1463,7 +1463,7 @@
 
 **Remember:** A high barrier ring separating two valleys forces a saddle critical point at the lowest peak over joining paths.
 
-*Makes the theorem clean to state or prove.* Rank \#830. MSC 58E05 (Abstract critical point theory (Morse theory, Lyusternik-Shnirel'man theory, etc.) in infinite-dimensional spaces), 35J20, 49J27. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#4481. MSC 58E05 (Abstract critical point theory (Morse theory, Lyusternik-Shnirel'man theory, etc.) in infinite-dimensional spaces), 35J20, 49J27. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A C¹ functional I on a Banach space has mountain pass geometry if two points u₀, u₁ are separated by a closed barrier sphere on which I ≥ α &gt; max(I(u₀), I(u₁)). The mountain pass level is c = inf\_γ max<sub>t</sub> I(γ(t)) over all continuous paths γ from u₀ to u₁.
 
@@ -1482,7 +1482,7 @@
 
 **Remember:** Following minus Dirichlet gradient deforms any map into a curvature ≤ 0 target smoothly to a harmonic map.
 
-*Rules out counterexamples.* Rank \#852. MSC 58E20 (Harmonic maps, etc.), 53E99, 35K55. arXiv math.DG, math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#772. MSC 58E20 (Harmonic maps, etc.), 53E99, 35K55. arXiv math.DG, math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The harmonic map heat flow moves a map in the direction of its tension field, the negative gradient of the Dirichlet energy. Let the target have nonpositive sectional curvature. Then the energy density e satisfies (∂/∂t − Δ)e ≤ Ce along the flow, where C bounds the negative part of the domain's Ricci curvature.
 
@@ -1501,7 +1501,7 @@
 
 **Remember:** Tilting a lower semicontinuous energy by ε d(x, x\_ε) yields a perturbed minimizer with slope ≤ ε, no compactness needed.
 
-*Makes the theorem clean to state or prove.* Rank \#1106. MSC 58E30 (Variational principles in infinite-dimensional spaces), 49J53, 47J30. arXiv math.FA, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#4096. MSC 58E30 (Variational principles in infinite-dimensional spaces), 49J53, 47J30. arXiv math.FA, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Ekeland's variational principle considers a lower semicontinuous function f : X → ℝ ∪ {+∞} bounded below on a complete metric space (X, d), and tilts it by small cone penalties ε d(·, x).
 
@@ -1519,7 +1519,7 @@
 
 **Remember:** Defining V(x, t) as optimal remaining cost turns Bellman's principle into a first-order PDE synthesizing controls.
 
-*Makes the theorem clean to state or prove.* Rank \#1736. MSC 58E25 (Applications of variational problems to control theory), 49L20. arXiv math.OC, math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#4590. MSC 58E25 (Applications of variational problems to control theory), 49L20. arXiv math.OC, math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The value function V(x, t) of an optimal control problem is the infimum of total running plus terminal cost starting from state x at time t; it obeys the Hamilton–Jacobi–Bellman (HJB) equation ∂<sub>t</sub> V + inf<sub>u</sub> (L(x, u) + ⟨∇V, f(x, u)⟩) = 0.
 
@@ -1537,7 +1537,7 @@
 
 **Remember:** Dividing ∫R dV by Vol<sup>(n−2)/n</sup> removes scaling so its exact critical metrics are the Einstein metrics.
 
-*Makes the theorem clean to state or prove.* Rank \#2897. MSC 58E11 (Critical metrics), 53C25, 53C21. arXiv math.DG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#8968. MSC 58E11 (Critical metrics), 53C25, 53C21. arXiv math.DG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** On a closed n-manifold, the normalized total scalar curvature of g is ∫R dV divided by the volume to the power (n − 2)/n. The power is chosen so that multiplying g by a constant does not change the value.
 
@@ -1555,7 +1555,7 @@
 
 **Remember:** Requiring a(u, v − u) ≥ ⟨f, v − u⟩ for all v in a convex set K generalizes Lax–Milgram to unilateral constraints.
 
-*Makes the theorem clean to state or prove.* Rank \#2932. MSC 58E35 (Variational inequalities (global problems) in infinite-dimensional spaces), 49J40, 65K15. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#911. MSC 58E35 (Variational inequalities (global problems) in infinite-dimensional spaces), 49J40, 65K15. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A variational inequality on a closed convex subset K of a Hilbert space H seeks u ∈ K such that a(u, v − u) ≥ ⟨f, v − u⟩ for all v ∈ K, where a is a continuous coercive bilinear form.
 
@@ -1573,7 +1573,7 @@
 
 **Remember:** Coupling ψ to a U(1) gauge field in ∫(\|∇<sub>A</sub> ψ\|² + \|F<sub>A</sub>\|² + λ(\|ψ\|² − 1)²) forces integer-quantized vortices.
 
-*Makes the theorem clean to state or prove.* Rank \#2972. MSC 58E50 (Applications of variational problems in infinite-dimensional spaces to the sciences), 35Q56. arXiv math.AP, math-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#4681. MSC 58E50 (Applications of variational problems in infinite-dimensional spaces to the sciences), 35Q56. arXiv math.AP, math-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Ginzburg–Landau functional couples a complex order-parameter section ψ and a U(1) gauge connection A via E(ψ, A) = ½∫(\|∇<sub>A</sub> ψ\|² + \|F<sub>A</sub>\|² + (λ/2)(\|ψ\|² − 1)²).
 
@@ -1592,7 +1592,7 @@
 
 **Remember:** When a simple zero eigenvalue crosses transversely, dividing out the trivial branch yields a smooth bifurcation curve.
 
-*Makes the theorem clean to state or prove.* Rank \#3846. MSC 58E07 (Variational problems in abstract bifurcation theory in infinite-dimensional spaces), 47J15, 35B32. arXiv math.AP, math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#3984. MSC 58E07 (Variational problems in abstract bifurcation theory in infinite-dimensional spaces), 47J15, 35B32. arXiv math.AP, math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A bifurcation point (0, λ₀) of F(x, λ) = 0 with F(0, λ) ≡ 0 is a parameter value where nontrivial solutions branch off the trivial curve; the Crandall–Rabinowitz condition asks that D<sub>x</sub> F(0, λ₀) have a 1D kernel and codimension-1 range with D<sub>xλ</sub> F(0, λ₀)v₀ ∉ ran D<sub>x</sub> F(0, λ₀).
 
@@ -1610,7 +1610,7 @@
 
 **Remember:** Integrating H² dA gives a Möbius-invariant bending energy bounded below by 4π, uniquely minimized by round spheres.
 
-*Makes the theorem clean to state or prove.* Rank \#3891. MSC 58E15 (Variational problems concerning extremal problems in several variables; Yang-Mills functionals), 53A10, 35G20. arXiv math.DG, math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#4445. MSC 58E15 (Variational problems concerning extremal problems in several variables; Yang-Mills functionals), 53A10, 35G20. arXiv math.DG, math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Willmore energy of a closed immersed surface Σ ⊂ ℝ³ is W(Σ) = ∫\_Σ H² dA (equivalently ∫\_Σ (H² − K) dA + 2πχ(Σ)), measuring squared mean-curvature deviation from a round sphere.
 
@@ -1629,7 +1629,7 @@
 
 **Remember:** Splitting energy into ∂̄-energy plus a topological Kähler integral proves every holomorphic map minimizes energy.
 
-*True by definition. Confidence: medium.* Rank \#3935. MSC 58E20 (Harmonic maps, etc.). arXiv math.DG, math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition. Confidence: medium.* Rank \#10215. MSC 58E20 (Harmonic maps, etc.). arXiv math.DG, math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Let u map a Riemann surface with a compatible metric to a Kähler manifold with Kähler form ω(v,w) = g(Jv,w). Let a and b be the derivatives of u along a positively oriented orthonormal frame. The antiholomorphic energy of u is ∫ ½\|b − Ja\|², and u is holomorphic exactly when b = Ja.
 
@@ -1645,7 +1645,7 @@
 
 **Remember:** Counting conjugate points (kernels of d exp) along a geodesic equals the negative index of the energy Hessian.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#4717. MSC 58E10 (Variational problems in applications to the theory of geodesics (problems in one independent variable)). arXiv math.DG. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#7871. MSC 58E10 (Variational problems in applications to the theory of geodesics (problems in one independent variable)). arXiv math.DG. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The exponential map sends an initial velocity v to the point at time one on the geodesic with that velocity. The conjugate multiplicity at v is the dimension of the kernel of the derivative of this map at v. The kernel consists of the changes of initial velocity that leave the endpoint fixed to first order (our own).
 
@@ -1664,7 +1664,7 @@
 
 **Remember:** A minimal surface has zero first area variation; nonnegative second variation forces topological rigidity.
 
-*True by definition.* Rank \#4748. MSC 58E12 (Variational problems concerning minimal surfaces (problems in two independent variables)). arXiv math.DG, math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#7388. MSC 58E12 (Variational problems concerning minimal surfaces (problems in two independent variables)). arXiv math.DG, math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A minimal surface, one with zero first variation of area, is two-sided if it has a continuous unit normal. A two-sided minimal surface is stable if every normal variation has nonnegative second derivative of area.
 
@@ -1682,7 +1682,7 @@
 
 **Remember:** Restricting equivariant equations to a 1D fixed subspace Fix(Σ) collapses symmetry breaking to 1D bifurcation.
 
-*Makes the theorem clean to state or prove.* Rank \#4781. MSC 58E09 (Group-invariant bifurcation theory in infinite-dimensional spaces), 58E40. arXiv math.DS, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#2978. MSC 58E09 (Group-invariant bifurcation theory in infinite-dimensional spaces), 58E40. arXiv math.DS, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Spontaneous symmetry breaking occurs when a G-invariant energy functional or G-equivariant equation admits solutions whose isotropy subgroup Σ ⊊ G is strictly smaller than G; Σ is axial if dim Fix(Σ) = 1 in the critical kernel.
 
@@ -1700,7 +1700,7 @@
 
 **Remember:** Pinning three boundary points kills Möbius rescalings, making energy-bounded Plateau disks precompact.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#4825. MSC 58E12 (Variational problems concerning minimal surfaces (problems in two independent variables)). arXiv math.DG, math.AP. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples. Confidence: medium.* Rank \#3367. MSC 58E12 (Variational problems concerning minimal surfaces (problems in two independent variables)). arXiv math.DG, math.AP. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A Plateau disk for a simple closed curve Γ in Euclidean space is the harmonic extension of a boundary map from the circle onto Γ. The boundary map must be a uniform limit of homeomorphisms that run around Γ in one direction. The disk is normalized if it sends three fixed points of the circle to three prescribed points of Γ in the same cyclic order.
 
@@ -1718,7 +1718,7 @@
 
 **Remember:** Requiring the Hessian to be invertible normal to a critical submanifold extends Morse theory to symmetric energies.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#6419. MSC 58E10 (Variational problems in applications to the theory of geodesics (problems in one independent variable)). arXiv math.DG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#2681. MSC 58E10 (Variational problems in applications to the theory of geodesics (problems in one independent variable)). arXiv math.DG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A submanifold C of minima is Morse–Bott if, at each x in C, the Hessian vanishes exactly on the directions along C and is nondegenerate across C. That is, it has kernel TₓC and gives a bounded isomorphism from the orthogonal complement of TₓC onto that complement's dual.
 
@@ -1737,7 +1737,7 @@
 
 **Remember:** Restricting to nonzero u where ⟨f′(u), u⟩ = 0 picks each ray's peak, reducing mountain-pass minimax to infimum.
 
-*True by definition.* Rank \#6461. MSC 58E05 (Abstract critical point theory (Morse theory, Lyusternik-Shnirel'man theory, etc.) in infinite-dimensional spaces). arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#9149. MSC 58E05 (Abstract critical point theory (Morse theory, Lyusternik-Shnirel'man theory, etc.) in infinite-dimensional spaces). arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Let f(u) = ‖u‖²/2 − B(u)/p be an energy on a nonzero real Banach space, with p &gt; 2. Here B is continuous, positive away from zero, and satisfies B(tu) = tᵖB(u) for t &gt; 0. The Nehari set is the set of nonzero u with ‖u‖² = B(u).
 
@@ -1755,7 +1755,7 @@
 
 **Remember:** Forbidding nontrivial periodic Jacobi fields makes every closed geodesic nondegenerate, hence finitely many per length.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#7090. MSC 58E10 (Variational problems in applications to the theory of geodesics (problems in one independent variable)). arXiv math.DG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples. Confidence: medium.* Rank \#9865. MSC 58E10 (Variational problems in applications to the theory of geodesics (problems in one independent variable)). arXiv math.DG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Jacobi field along a geodesic is a solution of the linearized geodesic equation. A metric is bumpy if, on every nonconstant closed geodesic, each periodic Jacobi field is a constant multiple of the velocity.
 
@@ -1774,7 +1774,7 @@
 
 **Remember:** The fewest contractible open sets covering a manifold gives a topology-only lower bound on critical points.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#7785. MSC 58E05 (Abstract critical point theory (Morse theory, Lyusternik-Shnirel'man theory, etc.) in infinite-dimensional spaces). arXiv math.DG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9373. MSC 58E05 (Abstract critical point theory (Morse theory, Lyusternik-Shnirel'man theory, etc.) in infinite-dimensional spaces). arXiv math.DG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Lusternik–Schnirelmann category of a manifold is the least number of open sets covering it that can each contract to a point inside the manifold. It is infinite if no finite cover works. A function satisfies the Palais–Smale condition if every sequence with bounded values and derivative norms tending to zero has a convergent subsequence.
 
@@ -1793,7 +1793,7 @@
 
 **Remember:** Minimizing positive sums ∑ w<sub>i</sub> f<sub>i</sub> reduces convex multiobjective optimization to scalar variational problems.
 
-*Makes the theorem clean to state or prove.* Rank \#7817. MSC 58E17 (Multiobjective variational problems, Pareto optimality, applications to economics, etc.), 90C29. arXiv math.OC. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#4725. MSC 58E17 (Multiobjective variational problems, Pareto optimality, applications to economics, etc.), 90C29. arXiv math.OC. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Linear scalarization replaces a vector objective (f₁,…,f<sub>k</sub>) by the scalar functional ∑<sub>i=1</sub><sup>k</sup> w<sub>i</sub> f<sub>i</sub>(x) with weights w<sub>i</sub> ≥ 0 (not all zero).
 
@@ -1811,7 +1811,7 @@
 
 **Remember:** For a group-invariant functional, vanishing along fixed-subspace directions implies criticality on the whole space.
 
-*Makes the theorem clean to state or prove.* Rank \#8508. MSC 58E05 (Abstract critical point theory (Morse theory, Lyusternik-Shnirel'man theory, etc.) in infinite-dimensional spaces). arXiv math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#10431. MSC 58E05 (Abstract critical point theory (Morse theory, Lyusternik-Shnirel'man theory, etc.) in infinite-dimensional spaces). arXiv math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The fixed subspace of a group of linear symmetries consists of the vectors that every group element leaves unchanged. An invariant function takes the same value after any symmetry.
 
@@ -1830,7 +1830,7 @@
 
 **Remember:** The dz² part of a harmonic map's pullback metric is holomorphic, so on S² it vanishes and makes the map conformal.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#8545. MSC 58E20 (Harmonic maps, etc.). arXiv math.DG, math.AP. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10016. MSC 58E20 (Harmonic maps, etc.). arXiv math.DG, math.AP. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Hopf differential of a surface map u is the dz² part of the pulled-back metric in a complex coordinate z. It vanishes exactly where the derivative scales all directions equally, possibly by zero, so it measures the failure of weak conformality (our own explanation).
 
@@ -1846,7 +1846,7 @@
 
 **Remember:** Piecewise shortest geodesics deform sublevel path spaces onto finite-dimensional manifolds of breakpoints.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10920. MSC 58E10 (Variational problems in applications to the theory of geodesics (problems in one independent variable)). arXiv math.DG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#2666. MSC 58E10 (Variational problems in applications to the theory of geodesics (problems in one independent variable)). arXiv math.DG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Fix a partition of the time interval. A broken geodesic is a path that, on each interval of the partition, is the shortest geodesic at constant speed between its two end values.
 
@@ -1865,7 +1865,7 @@
 
 **Remember:** A bundle bracket plus anchor ρ: A → TM obeying a Leibniz rule linearizes Lie groupoids, foliations, and Poisson manifolds.
 
-*Makes the theorem clean to state or prove.* Rank \#3979. MSC 58H05 (Pseudogroups and differentiable groupoids), 53D17, 20L05. arXiv math.DG, math.SG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#2525. MSC 58H05 (Pseudogroups and differentiable groupoids), 53D17, 20L05. arXiv math.DG, math.SG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A Lie algebroid over a manifold M is a vector bundle A → M equipped with a Lie bracket on its smooth sections Γ(A) and a bundle map ρ : A → TM (the anchor) satisfying the Leibniz rule \[X, fY\] = f\[X, Y\] + (ρ(X)f)Y.
 
@@ -1883,7 +1883,7 @@
 
 **Remember:** Closing local homeomorphisms under restriction, composition, inverses, and gluing axiomatizes geometric atlases.
 
-*Makes the theorem clean to state or prove.* Rank \#9822. MSC 58H05 (Pseudogroups and differentiable groupoids), 22F05. arXiv math.DG. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#10710. MSC 58H05 (Pseudogroups and differentiable groupoids), 22F05. arXiv math.DG. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A pseudogroup on a space X is a collection of homeomorphisms between open subsets of X containing the identity and closed under restriction to open subsets, composition where defined, inversion, and gluing across open covers.
 
@@ -1902,7 +1902,7 @@
 
 **Remember:** Writing Δ = d\*d gives ∫(Δf)g = ∫⟨df, dg⟩, proving symmetry and nonnegativity immediately without Green's formula.
 
-*True by definition.* Rank \#301. MSC 58J05 (Elliptic equations on manifolds, general theory), 35J05. arXiv math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2035. MSC 58J05 (Elliptic equations on manifolds, general theory), 35J05. arXiv math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Define the nonnegative Laplacian as Δ = d\*d, where d sends a function to its differential and d\* is its formal adjoint. So ∫ (Δf) g = ∫ ⟨df, dg⟩ for compactly supported smooth f and g (our own).
 
@@ -1918,7 +1918,7 @@
 
 **Remember:** Pushing an elliptic symbol's K-theory class into K<sub>c</sub>(ℝ²ᴺ) ≅ ℤ defines the topological index intrinsically.
 
-*True by definition.* Rank \#308. MSC 58J20 (Index theory and related fixed-point theorems on manifolds), 19L64. arXiv math.DG, math.KT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#1015. MSC 58J20 (Index theory and related fixed-point theorems on manifolds), 19L64. arXiv math.DG, math.KT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Embed the closed manifold X in some ℝᴺ, so T⁎X sits in T⁎ℝᴺ = ℝ²ᴺ. The topological index pushes the compactly supported K-theory class of the elliptic symbol into ℝ²ᴺ, by the normal Thom map and extension by zero. Bott periodicity, K<sub>c</sub>(ℝ²ᴺ) ≅ ℤ, turns the result into an integer.
 
@@ -1936,7 +1936,7 @@
 
 **Remember:** A pseudodifferential operator with invertible principal symbol off ξ = 0 admits a parametrix and is Fredholm.
 
-*Makes the theorem clean to state or prove.* Rank \#430. MSC 58J40 (Pseudodifferential and Fourier integral operators on manifolds). arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#1956. MSC 58J40 (Pseudodifferential and Fourier integral operators on manifolds). arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A classical pseudodifferential operator is elliptic when its leading symbol is invertible at every nonzero covector. The leading symbol is the top-order term of the operator in the frequency variable.
 
@@ -1954,7 +1954,7 @@
 
 **Remember:** Tracking position and bad frequencies in T\*M \\ 0 tells exactly when distributions pull back or multiply.
 
-*Makes the theorem clean to state or prove.* Rank \#445. MSC 58J47 (Propagation of singularities; initial value problems on manifolds), 35A27, 32A45. arXiv math.AP, math.DG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#1457. MSC 58J47 (Propagation of singularities; initial value problems on manifolds), 35A27, 32A45. arXiv math.AP, math.DG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The wave front set WF(u) ⊂ T\*M \\ 0 of a distribution u consists of covectors (x, ξ) near which no smooth cutoff φu has rapid Fourier decay in a conic neighborhood of ξ. Its base projection is the classical singular support.
 
@@ -1973,7 +1973,7 @@
 
 **Remember:** Counting Laplacian eigenvalues N(λ) below λ asymptotically matches phase-space volume (2π)<sup>−d</sup> ω<sub>d</sub> vol(M) λ<sup>d/2</sup>.
 
-*Makes the theorem clean to state or prove.* Rank \#601. MSC 58J50 (Spectral problems; spectral geometry; scattering theory on manifolds), 35P20. arXiv math.SP, math.DG. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#3980. MSC 58J50 (Spectral problems; spectral geometry; scattering theory on manifolds), 35P20. arXiv math.SP, math.DG. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For the nonnegative Laplace–Beltrami operator Δ on a compact d-dimensional Riemannian manifold M (or bounded domain with Dirichlet boundary), the eigenvalue counting function is N(λ) = \#{k : λ<sub>k</sub> ≤ λ}, counted with multiplicity.
 
@@ -1991,7 +1991,7 @@
 
 **Remember:** Scaling λ-eigenmodes by e<sup>−tλ</sup> defines heat trace ∑ e<sup>−tλ</sup>, multiplying on products with local t → 0 terms.
 
-*True by definition. Confidence: medium.* Rank \#871. MSC 58J35 (Heat and other parabolic equation methods for PDEs on manifolds). arXiv math.SP, math.DG. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition. Confidence: medium.* Rank \#1656. MSC 58J35 (Heat and other parabolic equation methods for PDEs on manifolds). arXiv math.SP, math.DG. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The heat operator at time t multiplies each Laplace eigenfunction of eigenvalue λ by exp(−tλ). Its heat kernel is ∑ exp(−tλ)φ(x)φ(y) over an orthonormal eigenbasis φ. The heat trace is ∑ exp(−tλ), the integral of the heat kernel over the diagonal x = y.
 
@@ -2007,7 +2007,7 @@
 
 **Remember:** Squaring D to ∇\*∇ + R/4 forces harmonic spinors and the Â-genus to vanish whenever scalar curvature is positive.
 
-*True by definition.* Rank \#888. MSC 58J20 (Index theory and related fixed-point theorems on manifolds). arXiv math.DG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5473. MSC 58J20 (Index theory and related fixed-point theorems on manifolds). arXiv math.DG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** On a closed even-dimensional spin manifold, the Dirac operator D is a first-order operator on spinors that exchanges positive and negative spinors. The chiral Dirac operator D⁺ is D restricted to positive spinors.
 
@@ -2025,7 +2025,7 @@
 
 **Remember:** Requiring σ(ξ)² = −\|ξ\|² gives explicit inverse −σ(ξ)/\|ξ\|², making every Riemannian Dirac operator elliptic.
 
-*True by definition. Confidence: medium.* Rank \#1127. MSC 58J05 (Elliptic equations on manifolds, general theory). arXiv math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition. Confidence: medium.* Rank \#1427. MSC 58J05 (Elliptic equations on manifolds, general theory). arXiv math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The principal symbol σ(ξ) of a first-order operator replaces its derivatives by a covector ξ, here without a factor of i. The operator is Dirac-type if σ(ξ)² = −\|ξ\|² times the identity for every covector ξ.
 
@@ -2041,7 +2041,7 @@
 
 **Remember:** Integrating by parts into a coercive bilinear form on H¹₀ turns elliptic boundary value problems into unique weak solutions.
 
-*True by definition.* Rank \#1770. MSC 58J32 (Boundary value problems on manifolds), 35J25. arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#2562. MSC 58J32 (Boundary value problems on manifolds), 35J25. arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** For a second-order elliptic PDE on a domain Ω with zero Dirichlet boundary data, the weak formulation seeks u ∈ H¹₀(Ω) such that A(u, φ) = F(φ) for all test functions φ ∈ H¹₀(Ω). The bilinear form A is coercive if A(u, u) ≥ α‖u‖²<sub>H¹</sub> for some constant α &gt; 0.
 
@@ -2059,7 +2059,7 @@
 
 **Remember:** Packaging d + d\* from even to odd forms matches its analytic index to the alternating Betti sum χ(M).
 
-*True by definition.* Rank \#1798. MSC 58J20 (Index theory and related fixed-point theorems on manifolds), 58J10. arXiv math.DG, math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#3068. MSC 58J20 (Index theory and related fixed-point theorems on manifolds), 58J10. arXiv math.DG, math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The even-to-odd Hodge–Dirac operator is d + d⁎ on even-degree forms, with values in odd-degree forms. Its kernel is the even harmonic forms, and the kernel of its adjoint is the odd harmonic forms.
 
@@ -2075,7 +2075,7 @@
 
 **Remember:** Minimizing cut-area over smaller-side volume defines h(M) and immediately bounds the spectral gap via λ₁ ≥ h(M)²/4.
 
-*Makes the theorem clean to state or prove.* Rank \#1829. MSC 58J50 (Spectral problems; spectral geometry; scattering theory on manifolds), 53C20, 49R05. arXiv math.DG, math.SP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#2260. MSC 58J50 (Spectral problems; spectral geometry; scattering theory on manifolds), 53C20, 49R05. arXiv math.DG, math.SP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Cheeger constant of a closed Riemannian manifold M is h(M) = inf<sub>S</sub> area(S) / min(vol(A), vol(B)), where S ranges over all smooth hypersurfaces dividing M into two disjoint open pieces A and B.
 
@@ -2093,7 +2093,7 @@
 
 **Remember:** Lifting frames from SO(n) to Spin(n) builds a chiral Dirac operator whose integer index equals the Â-genus.
 
-*Rules out counterexamples.* Rank \#2204. MSC 58J20 (Index theory and related fixed-point theorems on manifolds). arXiv math.DG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Rules out counterexamples.* Rank \#4895. MSC 58J20 (Index theory and related fixed-point theorems on manifolds). arXiv math.DG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A spin structure on an oriented Riemannian n-manifold lifts its oriented orthonormal frame bundle through the double cover Spin(n) → SO(n). The lift supplies spinor bundles and so a Dirac operator, whose index is an integer.
 
@@ -2111,7 +2111,7 @@
 
 **Remember:** A differential complex is elliptic if its leading symbols are exact off ξ = 0, making DD\* + D\*D elliptic.
 
-*True by definition.* Rank \#3012. MSC 58J10 (Differential complexes). arXiv math.AP, math.DG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#8698. MSC 58J10 (Differential complexes). arXiv math.AP, math.DG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The principal symbol of a differential operator at a covector ξ is its top-order part with each derivative replaced by ξ. A differential complex is elliptic when its sequence of principal symbols is exact at every nonzero covector. That is, each symbol image equals the next symbol kernel.
 
@@ -2127,7 +2127,7 @@
 
 **Remember:** Quaternionic structure on 4D spinors makes the chiral Dirac index even, forcing the signature to be divisible by 16.
 
-*True by definition.* Rank \#3051. MSC 58J20 (Index theory and related fixed-point theorems on manifolds). arXiv math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6454. MSC 58J20 (Index theory and related fixed-point theorems on manifolds). arXiv math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** On a closed spin four-manifold, the spinor bundles carry quaternionic structures: the quaternions act on each fiber. The chiral Dirac operator, which maps positive spinors to negative spinors, commutes with this action.
 
@@ -2145,7 +2145,7 @@
 
 **Remember:** The characteristic set where the leading symbol vanishes bounds WF(u) \\ WF(Au), giving microlocal elliptic regularity.
 
-*Makes the theorem clean to state or prove.* Rank \#4018. MSC 58J40 (Pseudodifferential and Fourier integral operators on manifolds). arXiv math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#7144. MSC 58J40 (Pseudodifferential and Fourier integral operators on manifolds). arXiv math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The characteristic set of a pseudodifferential operator A is the set of nonzero covectors where its leading symbol vanishes. The leading symbol is the top-order term of A in the frequency variable.
 
@@ -2163,7 +2163,7 @@
 
 **Remember:** Defining σ<sub>D</sub>(x, df)u = \[D, f\]u cancels lower terms and makes the principal symbol intrinsically coordinate-free.
 
-*True by definition. Confidence: medium.* Rank \#4865. MSC 58J05 (Elliptic equations on manifolds, general theory), 35S05. arXiv math.AP, math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition. Confidence: medium.* Rank \#5997. MSC 58J05 (Elliptic equations on manifolds, general theory), 35S05. arXiv math.AP, math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The symbol of a first-order linear differential operator D on sections of a vector bundle E is its commutator with multiplication by a function. At a point x, for a covector ξ, choose f with dfₓ = ξ; then σ<sub>D</sub>(x,ξ)u(x) = D(fu)(x) − f(x)Du(x) for every smooth section u.
 
@@ -2179,7 +2179,7 @@
 
 **Remember:** Stationary-phase covectors of a Fourier integral kernel form a Lagrangian relation that maps input wavefront sets to outputs.
 
-*Makes the theorem clean to state or prove.* Rank \#4910. MSC 58J40 (Pseudodifferential and Fourier integral operators on manifolds). arXiv math.AP. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#8048. MSC 58J40 (Pseudodifferential and Fourier integral operators on manifolds). arXiv math.AP. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Fourier integral operator A has kernel ∫ exp(iφ(x,y,θ)) a(x,y,θ) dθ, an oscillatory integral with a nondegenerate phase φ that is homogeneous in θ. Its stationary points are the points where ∂θφ = 0 and θ ≠ 0. Its canonical relation C pairs the output covector (x,∂ₓφ) with the input covector (y,−∂ᵧφ) at those points.
 
@@ -2197,7 +2197,7 @@
 
 **Remember:** Prolonging infinitesimal point transformations to jet space makes PDE symmetry conditions an overdetermined linear system.
 
-*Makes the theorem clean to state or prove.* Rank \#5590. MSC 58J70 (Invariance and symmetry properties for PDEs on manifolds), 35A30, 58A20. arXiv math.AP, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#11839. MSC 58J70 (Invariance and symmetry properties for PDEs on manifolds), 35A30, 58A20. arXiv math.AP, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Lie point symmetry of a differential equation is a local one-parameter group of smooth transformations of independent and dependent variables that maps every solution to another solution. Infinitesimally, its generator X prolongs uniquely to a vector field pr<sup>(k)</sup>X on the k-jet bundle tangent to the equation submanifold.
 
@@ -2215,7 +2215,7 @@
 
 **Remember:** Positivity of the leading symbol's real part on unit covectors turns compactness into Gårding's lower energy inequality.
 
-*Rules out counterexamples.* Rank \#5629. MSC 58J40 (Pseudodifferential and Fourier integral operators on manifolds). arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#8832. MSC 58J40 (Pseudodifferential and Fourier integral operators on manifolds). arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A scalar classical operator of order 2m is strongly elliptic when the real part of its leading symbol is positive on every unit covector. Since unit covectors form a compact set, this real part is then at least some c &gt; 0 there.
 
@@ -2231,7 +2231,7 @@
 
 **Remember:** When a real principal symbol's Hamiltonian flow is non-radial, wave front sets propagate along bicharacteristics.
 
-*Makes the theorem clean to state or prove.* Rank \#6506. MSC 58J47 (Propagation of singularities; initial value problems on manifolds), 58J40. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#9251. MSC 58J47 (Propagation of singularities; initial value problems on manifolds), 58J40. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The wave front set of u lists the positions and directions where u is not smooth. A real leading symbol p generates the Hamiltonian flow with velocity (∂ξp, −∂ₓp), which keeps p constant. Real principal type asks that this velocity never point in the radial frequency direction where p = 0 at nonzero frequency.
 
@@ -2249,7 +2249,7 @@
 
 **Remember:** Bakry–Émery's Γ₂(f) = ½(L\|∇f\|² − 2⟨∇f, ∇Lf⟩) encodes Ricci lower bounds directly in the heat generator.
 
-*True by definition.* Rank \#7862. MSC 58J35 (Heat and other parabolic equation methods for PDEs on manifolds). arXiv math.SP, math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#9426. MSC 58J35 (Heat and other parabolic equation methods for PDEs on manifolds). arXiv math.SP, math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let Lf = div(∇f) − ⟨∇V,∇f⟩ generate the heat flow Pₜ on a closed Riemannian manifold with smooth weight V. The gradient energy is Γ(f) = \|∇f\|², and its iteration is Γ₂(f) = ½(LΓ(f) − 2⟨∇f,∇Lf⟩). The iteration measures how the heat flow changes the gradient energy.
 
@@ -2265,7 +2265,7 @@
 
 **Remember:** Defining semiclassical measures via symbol expectations turns \[P<sub>h</sub>, Op<sub>h</sub>(a)\] = (h/i){p,a} into immediate flow invariance.
 
-*Makes the theorem clean to state or prove.* Rank \#7892. MSC 58J40 (Pseudodifferential and Fourier integral operators on manifolds), 81Q20, 35S05. arXiv math.AP, math-ph. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#8459. MSC 58J40 (Pseudodifferential and Fourier integral operators on manifolds), 81Q20, 35S05. arXiv math.AP, math-ph. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A semiclassical measure of a bounded family uₕ in L² is a measure μ on the cotangent bundle T\*M, the phase space. It satisfies (Opₕ(a)uₕ, uₕ) → ∫ a dμ along a subsequence h → 0, for every compactly supported symbol a. Here Opₕ(a) quantizes a with Planck constant h.
 
@@ -2284,7 +2284,7 @@
 
 **Remember:** Ordering form domains H¹₀ ⊂ H¹(M) ⊂ H¹(M\\Σ) makes min-max immediately sandwich closed-manifold eigenvalues between cuts.
 
-*True by definition. Confidence: medium.* Rank \#7931. MSC 58J50 (Spectral problems; spectral geometry; scattering theory on manifolds). arXiv math.SP, math.DG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition. Confidence: medium.* Rank \#11638. MSC 58J50 (Spectral problems; spectral geometry; scattering theory on manifolds). arXiv math.SP, math.DG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Define each Laplacian by the gradient energy ∫\|∇f\|² on a domain of functions. The Neumann domain is all square-integrable functions with square-integrable weak first derivatives; the Dirichlet domain keeps those with zero boundary trace.
 
@@ -2300,7 +2300,7 @@
 
 **Remember:** Complete metrics admit bounded-gradient cutoffs, forcing minimal and maximal L² exterior derivatives to coincide.
 
-*Rules out counterexamples.* Rank \#8580. MSC 58J10 (Differential complexes). arXiv math.AP, math.DG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#10179. MSC 58J10 (Differential complexes). arXiv math.AP, math.DG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The maximal exterior derivative acts on every L² form whose weak derivative is also L². The minimal one acts only on L² limits of compactly supported smooth forms whose derivatives also converge in L².
 
@@ -2318,7 +2318,7 @@
 
 **Remember:** Taking G = G⁺ − G⁻ on a globally hyperbolic spacetime yields a formally skew-adjoint propagator encoding all wave solutions.
 
-*True by definition.* Rank \#9232. MSC 58J45 (Hyperbolic equations on manifolds). arXiv math.DG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#10085. MSC 58J45 (Hyperbolic equations on manifolds). arXiv math.DG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A retarded Green operator G⁺ of a differential operator P satisfies PG⁺f = G⁺Pf = f for compactly supported smooth f. Also G⁺f is supported in the causal future of the support of f. The advanced operator G⁻ uses the causal past instead, and the causal propagator is G⁺ − G⁻.
 
@@ -2336,7 +2336,7 @@
 
 **Remember:** Requiring graph-bounded sequences to be precompact makes Hilbert complexes have closed range and finite cohomology.
 
-*Rules out counterexamples.* Rank \#10412. MSC 58J10 (Differential complexes). arXiv math.AP, math.DG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#11040. MSC 58J10 (Differential complexes). arXiv math.AP, math.DG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Hilbert complex is a chain of Hilbert spaces linked by closed, densely defined maps d with d² = 0. It is compact when every sequence x with x, dx and d⁎x all bounded has a convergent subsequence, where d⁎ is the adjoint of d.
 
@@ -2354,7 +2354,7 @@
 
 **Remember:** Subgroups meeting every conjugacy class equally force their quotient covers to share identical Laplace spectra.
 
-*True by definition.* Rank \#10953. MSC 58J53 (Isospectrality). arXiv math.SP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#12090. MSC 58J53 (Isospectrality). arXiv math.SP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let a finite group G act freely by isometries on a closed hyperbolic surface X. Subgroups H and J are almost conjugate if they contain the same number of elements of each conjugacy class of G.
 
@@ -2372,7 +2372,7 @@
 
 **Remember:** Rapid oscillations cancel away from ∇f = 0, localizing ∫ g e<sup>ikf</sup> to O(k<sup>−n/2</sup>) sums weighted by \|det Hess f\|<sup>−1/2</sup>.
 
-*Makes the theorem clean to state or prove.* Rank \#1147. MSC 58K55 (Asymptotic behavior of solutions to equations on manifolds), 41A60, 58J37. arXiv math.CA, math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#2382. MSC 58K55 (Asymptotic behavior of solutions to equations on manifolds), 41A60, 58J37. arXiv math.CA, math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An oscillatory integral I(k) = ∫<sub>M</sub> g(x) exp(i k f(x)) dx has stationary points where the phase gradient ∇f vanishes. A stationary point x<sub>0</sub> is nondegenerate if det Hess f(x<sub>0</sub>) ≠ 0, with Hessian signature sgn Hess f(x<sub>0</sub>).
 
@@ -2390,7 +2390,7 @@
 
 **Remember:** Smooth division with polynomial remainder makes smooth germ modules finitely generated, powering Mather's stability theorems.
 
-*Makes the theorem clean to state or prove.* Rank \#3093. MSC 58K20 (Algebraic and analytic properties of mappings on manifolds), 58K25. arXiv math.DG, math.CA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#9198. MSC 58K20 (Algebraic and analytic properties of mappings on manifolds), 58K25. arXiv math.DG, math.CA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Given a smooth germ f(t, x) with f(t, 0) vanishing to finite order k at t = 0, the Mather division / Malgrange preparation property writes any smooth germ g(t, x) as q(t, x)f(t, x) + r(t, x) where r is a polynomial in t of degree &lt; k with smooth coefficients in x.
 
@@ -2408,7 +2408,7 @@
 
 **Remember:** Structural stability with ≤ 4 control parameters restricts all generic gradient bifurcations to seven explicit polynomials.
 
-*Makes the theorem clean to state or prove.* Rank \#3131. MSC 58K35 (Catastrophe theory), 58K60. arXiv math.DG, math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#3188. MSC 58K35 (Catastrophe theory), 58K60. arXiv math.DG, math.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In catastrophe theory, an elementary catastrophe is a structurally stable r-parameter unfolding V(x; c) of a degenerate critical point of a smooth potential function V : ℝ<sup>n</sup> → ℝ, studied up to parameter-dependent diffeomorphism.
 
@@ -2426,7 +2426,7 @@
 
 **Remember:** Splitting off nondegenerate Hessian directions writes any germ as a Morse quadratic plus a higher-order residual.
 
-*Makes the theorem clean to state or prove.* Rank \#4051. MSC 58K05 (Critical points of functions and mappings on manifolds), 58K40. arXiv math.DG, math.AG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#5637. MSC 58K05 (Critical points of functions and mappings on manifolds), 58K40. arXiv math.DG, math.AG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Given a smooth function germ f : (ℝ<sup>n</sup>, 0) → (ℝ, 0) with a degenerate critical point at 0 whose Hessian has kernel W of dimension c (the corank) and complementary nondegenerate subspace V, a splitting coordinates diffeomorphism Φ(x, y) = (ϕ(x, y), y) decouples V from W.
 
@@ -2444,7 +2444,7 @@
 
 **Remember:** For a surface mapped to ℝ², restricting kernel tangencies to at most first order leaves only folds and cusps.
 
-*Makes the theorem clean to state or prove.* Rank \#4081. MSC 58K30 (Global theory of singularities), 58K40. arXiv math.DG, math.GT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#3834. MSC 58K30 (Global theory of singularities), 58K40. arXiv math.DG, math.GT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a smooth map f : M² → ℝ², a fold point has local form (x, y) ↦ (x, y²), while a cusp (pleat) point has local form (x, y) ↦ (x, xy + y³), where the derivative kernel becomes simply tangent to the fold curve and the image curve reverses direction in a cusp.
 
@@ -2462,7 +2462,7 @@
 
 **Remember:** The cross-cap map (u, v) ↦ (u, uv, v²) is smoothly stable and models every generic rank-1 singularity of a surface in ℝ³.
 
-*Makes the theorem clean to state or prove.* Rank \#7973. MSC 58K25 (Stability theory for manifolds), 58K40. arXiv math.DG, math.GT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#8862. MSC 58K25 (Stability theory for manifolds), 58K40. arXiv math.DG, math.GT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The Whitney umbrella (cross-cap) is the singular surface in ℝ³ parametrized by (u, v) ↦ (u, uv, v²), cutting out the implicit locus x²z = y² where a line of double points terminates at an isolated pinch point at the origin.
 
@@ -2480,7 +2480,7 @@
 
 **Remember:** Requiring Morse critical points to take distinct values prevents target collisions, making excellent Morse functions stable.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#9265. MSC 58K25 (Stability theory for manifolds), 58K05. arXiv math.DG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples. Confidence: medium.* Rank \#12256. MSC 58K25 (Stability theory for manifolds), 58K05. arXiv math.DG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An excellent Morse function has an invertible Hessian at every critical point and gives distinct critical points distinct values.
 
@@ -2498,7 +2498,7 @@
 
 **Remember:** Evaluating maps on tuples of distinct points lets diagonal transversality rule out quadruple points of surfaces in ℝ³.
 
-*Rules out counterexamples.* Rank \#9308. MSC 58K30 (Global theory of singularities), 57R35. arXiv math.GT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Rules out counterexamples.* Rank \#9861. MSC 58K30 (Global theory of singularities), 57R35. arXiv math.GT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The four-point multijet of order zero records the values of a map at four distinct ordered source points. A quadruple point is where all four values agree, so the multijet lands in the diagonal of the fourth power of the target.
 
@@ -2516,7 +2516,7 @@
 
 **Remember:** Invertibility of the fiber Hessian makes critical points a smooth graph and puts F(u,x) into parameter-fixing Morse form.
 
-*Rules out counterexamples.* Rank \#9858. MSC 58K05 (Critical points of functions and mappings on manifolds). arXiv math.DG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#9744. MSC 58K05 (Critical points of functions and mappings on manifolds). arXiv math.DG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Let F(u,x) be a smooth real function of a parameter u and a variable x. A fiber critical point is a critical point of x ↦ F(u,x) for fixed u. It is fiberwise nondegenerate if the Hessian of F in x alone is invertible there.
 
@@ -2534,7 +2534,7 @@
 
 **Remember:** Restricting d²f to kernel and cokernel gives an intrinsic Hessian whose invertibility characterizes fold points.
 
-*Rules out counterexamples.* Rank \#9890. MSC 58K40 (Classification; finite determinacy of map germs). arXiv math.DG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#11306. MSC 58K40 (Classification; finite determinacy of map germs). arXiv math.DG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Let a smooth map go from dimension n to dimension p ≤ n, with derivative of rank p − 1 at a point. Its intrinsic second derivative is the second derivative on kernel directions, read modulo the image of the first derivative. The point is a fold if this quadratic form is nondegenerate.
 
@@ -2552,7 +2552,7 @@
 
 **Remember:** Introducing dᶜ = i(∂̄ − ∂) links a compact Kähler manifold's de Rham algebra directly to its cohomology.
 
-*True by definition.* Rank \#7424. MSC 58A14 (Hodge theory in global analysis). arXiv math.DG, math.AP. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#3940. MSC 58A14 (Hodge theory in global analysis). arXiv math.DG, math.AP. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** On a complex manifold put dᶜ = i(∂̄ − ∂). The dᶜ-closed forms are an algebra with differential d, which maps into all forms by inclusion and onto dᶜ-cohomology by projection. An algebra is formal when maps like these, preserving products and inducing isomorphisms on cohomology, link it to its cohomology.
 
@@ -2570,7 +2570,7 @@
 
 **Remember:** Requiring rank invariance along local flows extends Frobenius integrability to variable-rank distributions.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#9611. MSC 58A30 (Vector distributions (subbundles of the tangent bundles)), 53C12. arXiv math.DG. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples. Confidence: medium.* Rank \#11708. MSC 58A30 (Vector distributions (subbundles of the tangent bundles)), 53C12. arXiv math.DG. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A smooth singular distribution D assigns to each point a tangent subspace, spanned locally by smooth vector fields that lie in D. It has constant rank along flows if dim D stays constant along each integral curve of each such vector field.
 
@@ -2588,7 +2588,7 @@
 
 **Remember:** A smooth set is a sheaf on Cartesian spaces ℝᵏ; an n-form is a map to Ωⁿ, so Yoneda makes id\_Ωⁿ universal.
 
-*True by definition.* Rank \#10183. MSC 58A03 (Topos-theoretic approach to differentiable manifolds), 58A10. arXiv math.DG, math.CT. Level 4: research. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#11693. MSC 58A03 (Topos-theoretic approach to differentiable manifolds), 58A10. arXiv math.DG, math.CT. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** A smooth set is a sheaf on the Cartesian spaces ℝᵏ and the smooth maps between them. The sheaf Ωⁿ assigns to each Cartesian space its smooth n-forms, with pullback along smooth maps. An n-form on a smooth set X is a morphism of sheaves X → Ωⁿ, and the identity of Ωⁿ is the universal n-form.
 
@@ -2606,7 +2606,7 @@
 
 **Remember:** Pulling J∞E back along jet comultiplication extracts infinite prolongations, making formal solutions universal.
 
-*True by definition.* Rank \#10699. MSC 58A20 (Jets in global analysis). arXiv math.DG. Level 4: research. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#12381. MSC 58A20 (Jets in global analysis). arXiv math.DG. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** Let J∞Y be the bundle of infinite jets, the formal Taylor series of sections of a bundle Y. The infinite prolongation of an equation E ⊆ J∞Y is the pullback of J∞E → J∞J∞Y along the jet comultiplication J∞Y → J∞J∞Y. Its points are the infinite jets whose own jet lies in J∞E, so the equation and all its derivatives hold.
 
@@ -2624,7 +2624,7 @@
 
 **Remember:** Taking homotopy pullbacks in derived smooth manifolds makes \[A\] ⌣ \[B\] = \[A ×ʰ<sub>X</sub> B\] hold with no transversality.
 
-*Makes the theorem clean to state or prove.* Rank \#11767. MSC 58A05 (Differentiable manifolds, foundations), 14A30, 55N22. arXiv math.DG, math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#11423. MSC 58A05 (Differentiable manifolds, foundations), 14A30, 55N22. arXiv math.DG, math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For embeddings A → X and B → X, their derived intersection A ×ʰ<sub>X</sub> B is the homotopy pullback in derived smooth manifolds. It always exists, and it is the ordinary intersection when A and B are transverse.
 
@@ -2642,7 +2642,7 @@
 
 **Remember:** Berezinian-bundle sections scale by the superdeterminant, giving coordinate-free integrals on supermanifolds.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11784. MSC 58A50 (Supermanifolds and graded manifolds), 58C35. arXiv math.DG, math-ph. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12415. MSC 58A50 (Supermanifolds and graded manifolds), 58C35. arXiv math.DG, math-ph. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** On a smooth supermanifold, a top integral form is a section of the Berezinian bundle. Locally it is one coefficient function, which changes by the Berezinian, the super-determinant, of each coordinate change. Berezin integration integrates the coefficient of the product of all odd coordinates over the even ones.
 
@@ -2660,7 +2660,7 @@
 
 **Remember:** Packaging an algebra A, Hilbert space H, and Dirac operator D with compact resolvent encodes spin geometry algebraically.
 
-*Makes the theorem clean to state or prove.* Rank \#1381. MSC 58B34 (Noncommutative geometry (à la Connes)), 46L87, 58J42. arXiv math.OA, math.DG. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#4874. MSC 58B34 (Noncommutative geometry (à la Connes)), 46L87, 58J42. arXiv math.OA, math.DG. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A spectral triple (A, H, D) consists of an involutive algebra A represented on a Hilbert space H together with an unbounded self-adjoint operator D having compact resolvent and bounded commutators \[D, a\] for all a ∈ A.
 
@@ -2679,7 +2679,7 @@
 
 **Remember:** For order −n pseudodifferential operators, the singular Dixmier trace equals the local cosphere symbol residue.
 
-*Makes the theorem clean to state or prove.* Rank \#5943. MSC 58B34 (Noncommutative geometry (à la Connes)), 58J42, 46L51. arXiv math.OA, math.DG. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#9228. MSC 58B34 (Noncommutative geometry (à la Connes)), 58J42, 46L51. arXiv math.OA, math.DG. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Take a scalar classical pseudodifferential operator of order −n on a closed n-manifold. Its residue is the integral of its symbol term of homogeneous degree −n over the unit cosphere bundle. The integral uses the canonical density and no factor (2π)⁻ⁿ, and it sees only that one symbol term.
 
@@ -2698,7 +2698,7 @@
 
 **Remember:** Axiomatizing a unital C\*-algebra with a coassociative dense-cancellation coproduct guarantees a unique Haar state.
 
-*Makes the theorem clean to state or prove.* Rank \#5990. MSC 58B32 (Geometry of quantum groups), 46L67. arXiv math.OA, math.QA. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#10433. MSC 58B32 (Geometry of quantum groups), 46L67. arXiv math.OA, math.QA. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** A compact quantum group (Woronowicz) is a unital C\*-algebra A with a unital \*-homomorphism Δ : A → A ⊗ A that is coassociative and satisfies the cancellation density conditions Δ(A)(1 ⊗ A) and Δ(A)(A ⊗ 1) dense in A ⊗ A.
 
@@ -2716,7 +2716,7 @@
 
 **Remember:** Poles of zeta traces Tr(b\|D\|⁻ᶻ) localize the Chern character into residues, giving an algebraic index formula.
 
-*Makes the theorem clean to state or prove.* Rank \#6826. MSC 58B34 (Noncommutative geometry (à la Connes)), 19K56, 58J20. arXiv math.OA, math.KT. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#3874. MSC 58B34 (Noncommutative geometry (à la Connes)), 19K56, 58J20. arXiv math.OA, math.KT. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The dimension spectrum of a spectral triple (A,H,D) is the set of poles of the zeta functions z ↦ Tr(b\|D\|⁻ᶻ). Here b runs over the algebra generated by A, \[D,A\] and their iterated commutators with \|D\|, and \|D\|⁻ᶻ is taken off the kernel of D. The dimension spectrum is simple and discrete if these poles are simple and form a discrete set.
 
@@ -2734,7 +2734,7 @@
 
 **Remember:** Summing a cutoff f(D/Λ) over Dirac eigenvalues expands asymptotically into volume plus Einstein–Hilbert gravity.
 
-*Makes the theorem clean to state or prove.* Rank \#7469. MSC 58B34 (Noncommutative geometry (à la Connes)), 58J35, 81T75. arXiv math.MP, math.DG. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#7700. MSC 58B34 (Noncommutative geometry (à la Connes)), 58J35, 81T75. arXiv math.MP, math.DG. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The spectral action of a Dirac operator D is Tr f(D/Λ), for a positive even Schwartz function f and an energy scale Λ &gt; 0. It counts the eigenvalues of D up to about Λ with smooth weights, so it depends only on the spectrum.
 
@@ -2752,7 +2752,7 @@
 
 **Remember:** Requiring v ↦ ω(v, ·) to invert onto T\*M lets Moser's flow straighten closed 2-forms in Banach charts.
 
-*Rules out counterexamples.* Rank \#8896. MSC 58B20 (Riemannian, Finsler and other geometric structures on infinite-dimensional manifolds), 53D05. arXiv math.DG, math.FA. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#5083. MSC 58B20 (Riemannian, Finsler and other geometric structures on infinite-dimensional manifolds), 53D05. arXiv math.DG, math.FA. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A closed two-form ω on a Banach manifold is strongly symplectic if the pairing map v ↦ ω(v, ·) is an isomorphism at each point. It must map the tangent space onto its continuous dual, with bounded inverse. So every one-form α equals ω(X, ·) for exactly one vector field X.
 
@@ -2770,7 +2770,7 @@
 
 **Remember:** Defining tangent vectors as smooth curve velocities rather than derivations keeps T<sub>x</sub> H isomorphic to H.
 
-*Rules out counterexamples.* Rank \#11195. MSC 58B10 (Differentiability questions for infinite-dimensional manifolds). arXiv math.DG, math.FA. Level 4: research. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#12804. MSC 58B10 (Differentiability questions for infinite-dimensional manifolds). arXiv math.DG, math.FA. Level 4: research. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A kinematic tangent vector at a point is the velocity of a smooth curve through it. An operational tangent vector is a derivation there. A derivation is a bounded linear functional on germs of smooth functions at the point that obeys the product rule.
 
@@ -2788,7 +2788,7 @@
 
 **Remember:** A bicolinear splitting ℓ: H → A ⊗ A builds an explicit idempotent, making associated quantum modules projective.
 
-*True by definition. Confidence: medium.* Rank \#11803. MSC 58B32 (Geometry of quantum groups), 16T05, 16D40. arXiv math.QA. Level 4: research. Mechanism: Certify by Explicit Witness.
+*True by definition. Confidence: medium.* Rank \#12828. MSC 58B32 (Geometry of quantum groups), 16T05, 16D40. arXiv math.QA. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Let A be a right H-comodule algebra with coaction δ and coinvariants B, where the Hopf algebra H has bijective antipode. A strong connection is a unital linear map ℓ: H → A ⊗ A that is colinear on both sides. It must satisfy (m ⊗ id)(id ⊗ δ)ℓ(h) = 1 ⊗ h for every h, where m is multiplication.
 
@@ -2806,7 +2806,7 @@
 
 **Remember:** Requiring (a ⊗ 1)δ(b) to span densely captures free principal actions purely in C\*-algebraic terms.
 
-*Makes the theorem clean to state or prove.* Rank \#13124. MSC 58B32 (Geometry of quantum groups), 46L55, 46L85. arXiv math.OA, math.QA. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#12848. MSC 58B32 (Geometry of quantum groups), 46L55, 46L85. arXiv math.OA, math.QA. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let δ: A → A ⊗ C(G) be a coaction of a compact quantum group on a unital C\*-algebra A. It satisfies the Ellwood condition when the products (a ⊗ 1)δ(b) span a dense subspace of A ⊗ C(G). For a group G acting on a space X, these products are the functions (x,g) ↦ f(x)h(xg) on X × G.
 
@@ -2824,7 +2824,7 @@
 
 **Remember:** Bounding derivative loss linearly across Sobolev scales lets Nash–Moser iteration invert nonlinear Fréchet maps.
 
-*Makes the theorem clean to state or prove.* Rank \#2500. MSC 58C15 (Implicit function theorems; global Newton methods on manifolds), 58B10, 46A61. arXiv math.FA, math.DG. Level 4: research. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove.* Rank \#4786. MSC 58C15 (Implicit function theorems; global Newton methods on manifolds), 58B10, 46A61. arXiv math.FA, math.DG. Level 4: research. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** On smooth periodic functions, let ‖f‖ₙ be the largest absolute value of f and its first n derivatives. A map P is tame if it loses at most a fixed number r of derivatives: locally ‖P(f)‖ₙ ≤ Cₙ(1 + ‖f‖ₙ₊ᵣ) for all large n. A smooth tame map has such bounds for itself and all its derivatives.
 
@@ -2842,7 +2842,7 @@
 
 **Remember:** Doubling fields by opposite-parity antifields gives an odd Laplacian Δ² = 0 whose master equation encodes gauge invariance.
 
-*Makes the theorem clean to state or prove.* Rank \#8272. MSC 58C50 (Analysis on supermanifolds or graded manifolds), 81T70. arXiv math-ph, math.SG. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#11735. MSC 58C50 (Analysis on supermanifolds or graded manifolds), 81T70. arXiv math-ph, math.SG. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Batalin–Vilkovisky (BV) formalism equips an odd symplectic supermanifold of fields and antifields with an odd Poisson antibracket (·, ·) and second-order square-zero odd Laplacian Δ.
 
@@ -2860,7 +2860,7 @@
 
 **Remember:** A tamed J bounds energy by topological area, compactifying J-holomorphic curves modulo nodal sphere bubbles.
 
-*Makes the theorem clean to state or prove.* Rank \#1076. MSC 58D27 (Moduli problems for differential geometric structures), 53D45. arXiv math.SG, math.DG. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#5479. MSC 58D27 (Moduli problems for differential geometric structures), 53D45. arXiv math.SG, math.DG. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A pseudoholomorphic (J-holomorphic) curve is a smooth map u : (Σ, j) → (M, J) from a Riemann surface to an almost complex manifold obeying the nonlinear Cauchy–Riemann equation du + J ∘ du ∘ j = 0.
 
@@ -2879,7 +2879,7 @@
 
 **Remember:** Discarding reducible connections removes stabilizer jumps so the gauge quotient 𝒜\*/𝒢 is a smooth Banach manifold.
 
-*Rules out counterexamples.* Rank \#1406. MSC 58D27 (Moduli problems for differential geometric structures), 58E15, 57K41. arXiv math.DG, math.GT. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#4709. MSC 58D27 (Moduli problems for differential geometric structures), 58E15, 57K41. arXiv math.DG, math.GT. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** On a principal G-bundle P → X, a connection A ∈ 𝒜 is irreducible if its stabilizer in the gauge group 𝒢 equals the center of G. The irreducible orbit space ℬ\* = 𝒜\*/𝒢 quotients irreducible connections by 𝒢/Z(G), and the instanton moduli space ℳ\* sits inside it.
 
@@ -2898,7 +2898,7 @@
 
 **Remember:** Quotienting finite-action self-dual connections by gauge equivalence yields finite-dimensional moduli probing 4-manifolds.
 
-*Makes the theorem clean to state or prove.* Rank \#2527. MSC 58D27 (Moduli problems for differential geometric structures), 57K41. arXiv math.DG, math.GT. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#5945. MSC 58D27 (Moduli problems for differential geometric structures), 57K41. arXiv math.DG, math.GT. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** An instanton on a Riemannian 4-manifold is a finite-action solution of the self-dual (or anti-self-dual) Yang–Mills equation \*F<sub>A</sub> = ±F<sub>A</sub>; its moduli space ℳ quotients these connections by the gauge group.
 
@@ -2916,7 +2916,7 @@
 
 **Remember:** Differentiating Wiener functionals along Cameron–Martin paths yields an integration-by-parts formula certifying smooth laws.
 
-*Makes the theorem clean to state or prove.* Rank \#3424. MSC 58D20 (Measures (Gaussian, cylindrical, etc.) on manifolds of maps), 60H07, 35R60. arXiv math.PR, math.AP. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#5203. MSC 58D20 (Measures (Gaussian, cylindrical, etc.) on manifolds of maps), 60H07, 35R60. arXiv math.PR, math.AP. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** Malliavin calculus defines a Sobolev derivative D along Cameron–Martin directions on Wiener space together with its L²-adjoint divergence δ (Skorokhod integral) and the Malliavin covariance matrix σ<sub>F</sub> = ⟨DF, DF⟩<sub>H</sub>.
 
@@ -2934,7 +2934,7 @@
 
 **Remember:** Requiring smooth curves in the Lie algebra to integrate smoothly makes Diff(M) act like a finite Lie group.
 
-*Makes the theorem clean to state or prove.* Rank \#9639. MSC 58D05 (Groups of diffeomorphisms and homeomorphisms as manifolds). arXiv math.DG. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#13531. MSC 58D05 (Groups of diffeomorphisms and homeomorphisms as manifolds). arXiv math.DG. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Lie group is regular if each smooth curve X(t) in its Lie algebra, the tangent space at the identity, integrates to a curve g(t). This means g(0) is the identity and the velocity of g at time t, right translated to the identity, is X(t). Also g(1) must depend smoothly on X.
 
@@ -2952,7 +2952,7 @@
 
 **Remember:** Right-invariant Sobolev metrics on Diff(Ω) induce a genuine distance on shape orbits, matching anatomy by geodesic shooting.
 
-*Makes the theorem clean to state or prove.* Rank \#9672. MSC 58D30 (Applications of manifolds of mappings to the sciences), 58D05. arXiv math.DG, cs.CV. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#13271. MSC 58D30 (Applications of manifolds of mappings to the sciences), 58D05. arXiv math.DG, cs.CV. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Large deformation diffeomorphic metric mapping (LDDMM) equips the diffeomorphism group Diff(Ω) with a right-invariant Riemannian metric derived from a reproducing-kernel Hilbert space of velocity fields, inducing a quotient metric on orbits of images or shapes.
 
@@ -2970,7 +2970,7 @@
 
 **Remember:** Commuting with the right G-action cuts out bundle automorphisms as a submanifold of Diff(P) with invariant charts.
 
-*Makes the theorem clean to state or prove.* Rank \#10224. MSC 58D05 (Groups of diffeomorphisms and homeomorphisms as manifolds). arXiv math.DG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#12855. MSC 58D05 (Groups of diffeomorphisms and homeomorphisms as manifolds). arXiv math.DG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A principal bundle automorphism is a diffeomorphism Φ of the total space that commutes with the action of the structure group G. That is, Φ(pg) = Φ(p)g for all points p and all g in G.
 
@@ -2988,7 +2988,7 @@
 
 **Remember:** Taking s &gt; n/2 + 1 gives Sobolev diffeomorphisms 𝒟ˢ a Hilbert manifold structure with smooth composition.
 
-*Rules out counterexamples.* Rank \#10732. MSC 58D05 (Groups of diffeomorphisms and homeomorphisms as manifolds). arXiv math.DG. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#13074. MSC 58D05 (Groups of diffeomorphisms and homeomorphisms as manifolds). arXiv math.DG. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** On a closed n-manifold, fix an integer s &gt; n/2 + 1. The Sobolev diffeomorphism group 𝒟ˢ consists of the diffeomorphisms that, with their inverses, have square-integrable weak derivatives through order s.
 
@@ -3006,7 +3006,7 @@
 
 **Remember:** Restricting to diffeomorphisms with φ\*μ = μ carves out a submanifold whose geodesics are ideal Euler fluid flows.
 
-*Makes the theorem clean to state or prove.* Rank \#10764. MSC 58D05 (Groups of diffeomorphisms and homeomorphisms as manifolds). arXiv math.DG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#10020. MSC 58D05 (Groups of diffeomorphisms and homeomorphisms as manifolds). arXiv math.DG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The μ-preserving subgroup, for a fixed positive volume form μ, consists of the diffeomorphisms φ whose pullback φ∗μ equals μ. For an orientation-preserving φ, the form φ∗μ is positive and has the same total volume as μ (our own).
 
@@ -3024,7 +3024,7 @@
 
 **Remember:** Topologizing Diff<sub>c</sub>(M) as an inductive limit over compact sets forces every smooth path to stay in one compact set.
 
-*True by definition.* Rank \#11223. MSC 58D05 (Groups of diffeomorphisms and homeomorphisms as manifolds), 46A13. arXiv math.DG. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#12377. MSC 58D05 (Groups of diffeomorphisms and homeomorphisms as manifolds), 46A13. arXiv math.DG. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A compactly supported diffeomorphism equals the identity outside some compact set. The group of these maps has charts in the space of compactly supported vector fields with the inductive limit topology. This is the finest locally convex topology that makes continuous each inclusion of the fields supported in a fixed compact set.
 
@@ -3042,7 +3042,7 @@
 
 **Remember:** Matching local additions along p: M → N makes postcomposition g ↦ p ∘ g a submersion in local charts.
 
-*Makes the theorem clean to state or prove.* Rank \#11492. MSC 58D15 (Manifolds of mappings), 58B10. arXiv math.DG, math.FA. Level 4: research. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#12898. MSC 58D15 (Manifolds of mappings), 58B10. arXiv math.DG, math.FA. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A local addition η on M maps small tangent vectors of M smoothly to M and sends each zero vector to its base point. Paired with the tangent projection, it must be a diffeomorphism onto a neighborhood of the diagonal in M × M. Local additions η on M and θ on N are compatible with a map p from M to N if p(η(v)) = θ(Tp(v)) for small v.
 
@@ -3060,7 +3060,7 @@
 
 **Remember:** A stabilizer-invariant local slice models orbit spaces and proves trivial-symmetry configurations are open.
 
-*True by definition.* Rank \#11818. MSC 58D19 (Group actions and symmetry properties), 58D05. arXiv math.DG. Level 4: research. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#13121. MSC 58D19 (Group actions and symmetry properties), 58D05. arXiv math.DG. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A slice at a configuration x, for a group action, is a local submanifold through x that the stabilizer of x preserves. The stabilizer consists of the group elements that fix x. The translates of the slice fill a neighborhood of x, and only stabilizer elements move the slice to meet itself.
 
@@ -3078,7 +3078,7 @@
 
 **Remember:** Displacing along small normal fields charts unparametrized submanifolds as the base of the embedding bundle.
 
-*Makes the theorem clean to state or prove.* Rank \#12624. MSC 58D10 (Spaces of embeddings and immersions), 58D05. arXiv math.DG. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#13539. MSC 58D10 (Spaces of embeddings and immersions), 58D05. arXiv math.DG. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A normal graph over a compact embedded submanifold is the set reached by moving each point along a short normal vector, inside a tubular neighborhood. The normal vectors form a small normal field, which also gives a parametrization of the graph.
 
@@ -3096,7 +3096,7 @@
 
 **Remember:** Requiring F<sub>A</sub> = ±⋆F<sub>A</sub> solves Yang–Mills by Bianchi and hits the topological lower bound on curvature energy.
 
-*True by definition.* Rank \#749. MSC 58E15 (Variational problems concerning extremal problems in several variables; Yang-Mills functionals), 53C07, 58D27. arXiv math.DG, math-ph. Level 4: research. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#2790. MSC 58E15 (Variational problems concerning extremal problems in several variables; Yang-Mills functionals), 53C07, 58D27. arXiv math.DG, math-ph. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** On an oriented Riemannian 4-manifold, a connection A on a principal G-bundle is self-dual if its curvature satisfies F<sub>A</sub> = ⋆F<sub>A</sub>, and anti-self-dual (an instanton) if F<sub>A</sub> = −⋆F<sub>A</sub>.
 
@@ -3115,7 +3115,7 @@
 
 **Remember:** Coupling metrics with a density f makes Ricci flow a gradient flow of Perelman's ℱ-functional, ruling out breathers.
 
-*Makes the theorem clean to state or prove.* Rank \#1426. MSC 58E11 (Critical metrics), 53E20. arXiv math.DG. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#4397. MSC 58E11 (Critical metrics), 53E20. arXiv math.DG. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Ricci flow evolves a Riemannian metric by ∂<sub>t</sub> g = −2 Ric(g); Perelman's ℱ-functional ∫ (R + \|∇f\|²) e⁻ᶠ dV (and scale-invariant 𝒲-entropy) pairs g with a volume density e⁻ᶠ.
 
@@ -3133,7 +3133,7 @@
 
 **Remember:** Replacing smooth surfaces by measure-valued varifolds restores compactness so sweepouts build minimal hypersurfaces.
 
-*Makes the theorem clean to state or prove.* Rank \#2563. MSC 58E12 (Variational problems concerning minimal surfaces (problems in two independent variables)), 49Q15. arXiv math.DG. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#9485. MSC 58E12 (Variational problems concerning minimal surfaces (problems in two independent variables)), 49Q15. arXiv math.DG. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A varifold is a Radon measure on the Grassmannian bundle of tangent k-planes of a manifold; Almgren–Pitts min-max theory minimizes maximal area over homotopy classes of sweepouts of cycles, extracting a stationary integral varifold.
 
@@ -3151,7 +3151,7 @@
 
 **Remember:** Scaling energy by r²⁻ⁿ makes it monotone in r, forcing blow-up tangent maps to be cones and bounding singular dimension.
 
-*Makes the theorem clean to state or prove.* Rank \#3465. MSC 58E20 (Harmonic maps, etc.), 35B65, 49Q20. arXiv math.AP, math.DG. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#7026. MSC 58E20 (Harmonic maps, etc.), 35B65, 49Q20. arXiv math.AP, math.DG. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** An energy-minimizing map u on an n-dimensional domain minimizes the Dirichlet energy among maps with the same boundary values. Its normalized energy at x and radius r is r²⁻ⁿ times the energy in the ball B(x, r). A tangent map at x is a limit of the rescaled maps y ↦ u(x + ry) as r → 0.
 
@@ -3169,7 +3169,7 @@
 
 **Remember:** Minimizing ∫ S(ω)² ωⁿ over a Kähler class yields extremal metrics, unifying Kähler–Einstein and cscK metrics.
 
-*Makes the theorem clean to state or prove.* Rank \#4379. MSC 58E11 (Critical metrics), 32Q15. arXiv math.DG, math.AG. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#10766. MSC 58E11 (Critical metrics), 32Q15. arXiv math.DG, math.AG. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Calabi functional assigns ∫<sub>M</sub> S(ω)² ωⁿ/n! to every Kähler metric ω in a fixed cohomology class; its critical points are extremal Kähler metrics, with constant scalar curvature Kähler (cscK) metrics as absolute minimizers when obstructions vanish.
 
@@ -3187,7 +3187,7 @@
 
 **Remember:** Attaching rescaled harmonic spheres at blowup points preserves total Dirichlet energy in surface map limits.
 
-*Makes the theorem clean to state or prove.* Rank \#6034. MSC 58E20 (Harmonic maps, etc.). arXiv math.DG, math.AP. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#10521. MSC 58E20 (Harmonic maps, etc.). arXiv math.DG, math.AP. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A harmonic map is a critical point of Dirichlet energy. A harmonic bubble tree is a harmonic map on the original surface together with finitely many harmonic maps from spheres, attached at points. The maps agree at each attachment point, and the energy of the tree is the sum of their energies.
 
@@ -3205,7 +3205,7 @@
 
 **Remember:** Measuring odd-map dimension of symmetric sets forces a continuum of critical points whenever genus levels coincide.
 
-*Makes the theorem clean to state or prove.* Rank \#8314. MSC 58E05 (Abstract critical point theory (Morse theory, Lyusternik-Shnirel'man theory, etc.) in infinite-dimensional spaces). arXiv math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#12230. MSC 58E05 (Abstract critical point theory (Morse theory, Lyusternik-Shnirel'man theory, etc.) in infinite-dimensional spaces). arXiv math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The genus of a symmetric set A without 0 is the least k with a continuous odd map h from A into ℝᵏ minus 0. Odd means h(−x) = −h(x), and the genus is 0 for the empty set and infinite if no k works. The kth genus level of f is the infimum of max f over compact symmetric sets of genus at least k that avoid 0.
 
@@ -3224,7 +3224,7 @@
 
 **Remember:** Splitting variations by roots-of-unity monodromy V(1) = zV(0) writes the m-fold geodesic index as a finite sum.
 
-*True by definition.* Rank \#8930. MSC 58E10 (Variational problems in applications to the theory of geodesics (problems in one independent variable)). arXiv math.DG. Level 4: research. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#4556. MSC 58E10 (Variational problems in applications to the theory of geodesics (problems in one independent variable)). arXiv math.DG. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a unit complex number z, a z-twisted field along a closed geodesic is a complex variation field V over one period with V(1) = zV(0). The z-twisted index is the number of negative directions of the second derivative of the energy on these fields.
 
@@ -3242,7 +3242,7 @@
 
 **Remember:** Encoding deformations by dα + ½\[α,α\] = 0 modulo gauge makes deformation functors quasi-isomorphism invariant.
 
-*Makes the theorem clean to state or prove.* Rank \#2595. MSC 58H15 (Deformations of general structures on manifolds), 13D10, 32G05. arXiv math.AG, math.DG. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#3762. MSC 58H15 (Deformations of general structures on manifolds), 13D10, 32G05. arXiv math.AG, math.DG. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A differential graded Lie algebra (DGLA) is a graded vector space L = ⊕ L<sup>k</sup> with a degree-+1 differential d (d² = 0) and a graded Lie bracket obeying the graded Leibniz rule. Its Maurer–Cartan elements α ∈ L¹ satisfy dα + ½\[α, α\] = 0, acted on by the gauge group exp(L⁰).
 
@@ -3260,7 +3260,7 @@
 
 **Remember:** Differentiating transition functions sends deformation velocities into H¹(X, TX), controlling rigidity and moduli.
 
-*Makes the theorem clean to state or prove.* Rank \#6076. MSC 58H15 (Deformations of general structures on manifolds), 32G05. arXiv math.AG, math.DG. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#10646. MSC 58H15 (Deformations of general structures on manifolds), 32G05. arXiv math.AG, math.DG. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For a smooth family of complex manifolds over a base B with central fiber X, the Kodaira–Spencer map sends each tangent vector v ∈ T₀B to the Čech 1-cocycle in H¹(X, TX) obtained by differentiating the holomorphic coordinate transitions along v.
 
@@ -3279,7 +3279,7 @@
 
 **Remember:** Cohomology of the formal symbol complex (Spencer δ-cohomology) turns formal PDE integrability into linear algebra.
 
-*Makes the theorem clean to state or prove.* Rank \#8959. MSC 58H10 (Cohomology of classifying spaces for pseudogroup structures (Spencer, Gelfand-Fuks, etc.)), 58A20. arXiv math.DG, math.AP. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#10130. MSC 58H10 (Cohomology of classifying spaces for pseudogroup structures (Spencer, Gelfand-Fuks, etc.)), 58A20. arXiv math.DG, math.AP. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Given a linear differential equation R<sub>k</sub> ⊂ J<sup>kE</sup> inside a jet bundle, its Spencer δ-complex applies formal differentiation across symmetric powers of T\*M to the symbol subspaces g<sub>k+r</sub>. Spencer cohomology H<sup>m,j</sup>(g<sub>k</sub>) is the cohomology of this algebraic symbol complex.
 
@@ -3297,7 +3297,7 @@
 
 **Remember:** Restricting vector-field cochains to continuous forms makes H\*(Vect(M)) computable and yields foliation classes.
 
-*Makes the theorem clean to state or prove.* Rank \#9705. MSC 58H10 (Cohomology of classifying spaces for pseudogroup structures (Spencer, Gelfand-Fuks, etc.)), 57R32. arXiv math.AT, math.DG. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#13298. MSC 58H10 (Cohomology of classifying spaces for pseudogroup structures (Spencer, Gelfand-Fuks, etc.)), 57R32. arXiv math.AT, math.DG. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** The Gelfand–Fuks cohomology of a smooth manifold M is the Chevalley–Eilenberg Lie algebra cohomology of the infinite-dimensional Lie algebra of smooth vector fields Vect(M), computed using continuous ℝ-multilinear alternating cochains in the C<sup>∞</sup> topology.
 
@@ -3315,7 +3315,7 @@
 
 **Remember:** Equipping TM ⊕ T\*M with a pairing and bracket unites symplectic, Poisson, and foliation geometries as Dirac subbundles.
 
-*Makes the theorem clean to state or prove.* Rank \#10264. MSC 58H05 (Pseudogroups and differentiable groupoids), 53D17. arXiv math.DG, math.SG. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#12334. MSC 58H05 (Pseudogroups and differentiable groupoids), 53D17. arXiv math.DG, math.SG. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Courant algebroid is a vector bundle E → M (prototypically TM ⊕ T\*M) with a nondegenerate symmetric pairing, an anchor E → TM, and a bilinear bracket satisfying a Jacobi-like Leibniz identity and metric compatibility. A Dirac structure is a maximal isotropic subbundle closed under the bracket.
 
@@ -3333,7 +3333,7 @@
 
 **Remember:** Viewing a Lie groupoid via its principal bundles makes Morita-equivalent groupoids present equivalent stacks.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11518. MSC 58H05 (Pseudogroups and differentiable groupoids), 18F20. arXiv math.DG, math.CT. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#3925. MSC 58H05 (Pseudogroups and differentiable groupoids), 18F20. arXiv math.DG, math.CT. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** The stack presented by a Lie groupoid G sends each manifold S to the groupoid of principal G-bundles over S, with pullback along smooth maps. A differentiable stack is a stack equivalent to one of this form. A bibundle between two Lie groupoids is a manifold with commuting actions of both, called right-principal if it is a principal bundle for the second.
 
@@ -3351,7 +3351,7 @@
 
 **Remember:** An orbit-constant groupoid function is Morse when its Hessian kernel equals the orbit tangent, preserving Morita invariance.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12454. MSC 58H05 (Pseudogroups and differentiable groupoids), 57R70. arXiv math.DG. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13340. MSC 58H05 (Pseudogroups and differentiable groupoids), 57R70. arXiv math.DG. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Lie groupoid morphism to ℝ is a smooth function on the base that is constant on each orbit. Its Hessian at a critical point therefore vanishes along the orbit. The morphism is Morse when, at each critical point, the kernel of the Hessian is exactly the tangent space to the orbit.
 
@@ -3369,7 +3369,7 @@
 
 **Remember:** Evolving metrics by ∂<sub>t</sub> g = −2 Ric(g) makes curvature obey a reaction-diffusion PDE that uniformizes 3-manifolds and spheres.
 
-*Makes the theorem clean to state or prove.* Rank \#402. MSC 58J60 (Relations of PDEs with special manifold structures (Riemannian, Finsler, etc.)), 53E20, 35K55. arXiv math.DG, math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#1466. MSC 58J60 (Relations of PDEs with special manifold structures (Riemannian, Finsler, etc.)), 53E20, 35K55. arXiv math.DG, math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Hamilton's Ricci flow evolves a Riemannian metric g(t) by the geometric evolution equation ∂t g = −2 Ric(g), which in harmonic coordinates has leading term equal to the heat operator Δ g{ij}.
 
@@ -3387,7 +3387,7 @@
 
 **Remember:** Taking even minus odd heat trace cancels all positive eigenvalues pairwise, equaling the index at every t &gt; 0.
 
-*True by definition.* Rank \#565. MSC 58J20 (Index theory and related fixed-point theorems on manifolds). arXiv math.SP. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#2892. MSC 58J20 (Index theory and related fixed-point theorems on manifolds). arXiv math.SP. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Split a space of sections into an even part and an odd part. The supertrace of an operator that preserves both parts, and has a trace on each, is the even trace minus the odd trace.
 
@@ -3406,7 +3406,7 @@
 
 **Remember:** Evaluating an invariant kernel's trace spectrally and over conjugacy classes equates eigenvalues to geodesic lengths.
 
-*Makes the theorem clean to state or prove.* Rank \#1095. MSC 58J50 (Spectral problems; spectral geometry; scattering theory on manifolds), 11F72. arXiv math.SP, math.NT. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#1988. MSC 58J50 (Spectral problems; spectral geometry; scattering theory on manifolds), 11F72. arXiv math.SP, math.NT. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** On a compact hyperbolic surface Γ \\ ℍ², an invariant integral operator with radial kernel k(d(x, y)) descends by periodization ∑<sub>γ∈Γ</sub> k(d(x, γy)). Its trace can be evaluated either as a sum ∑ h(r<sub>j</sub>) over Laplacian eigenvalues or by grouping Γ into conjugacy classes (each corresponding to a closed geodesic).
 
@@ -3424,7 +3424,7 @@
 
 **Remember:** Conjugating d<sub>t</sub> = e<sup>−tf</sup> d e<sup>tf</sup> preserves cohomology while trapping low eigenforms at critical points as t → ∞.
 
-*True by definition.* Rank \#1447. MSC 58J10 (Differential complexes). arXiv math.DG, math.SP. Level 4: research. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4456. MSC 58J10 (Differential complexes). arXiv math.DG, math.SP. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Witten differential is the exterior derivative d conjugated by multiplication by exp(tf): dₜω = exp(−tf)d(exp(tf)ω), for a smooth real function f and a real parameter t.
 
@@ -3442,7 +3442,7 @@
 
 **Remember:** Restricting holonomic D-modules to regular singularities makes the solution functor an equivalence with perverse sheaves.
 
-*Makes the theorem clean to state or prove.* Rank \#1473. MSC 58J15 (Relations of PDEs on manifolds with hyperfunctions), 32C38, 14F10. arXiv math.AG, math.RT. Level 4: research. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove.* Rank \#8539. MSC 58J15 (Relations of PDEs on manifolds with hyperfunctions), 32C38, 14F10. arXiv math.AG, math.RT. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** A holonomic D-module on a complex manifold X has regular singularities if its solutions exhibit at most moderate (polynomial) growth near singular strata, generalizing Fuchsian ODEs. Its de Rham functor DR(ℳ) sends ℳ to its complex of holomorphic horizontal sections.
 
@@ -3460,7 +3460,7 @@
 
 **Remember:** Analytically continuing ∑ sign(λ)\|λ\|<sup>−s</sup> to s = 0 captures spectral asymmetry for the APS index theorem.
 
-*Makes the theorem clean to state or prove.* Rank \#2065. MSC 58J28 (Eta-invariants, Chern-Simons invariants). arXiv math.DG. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#10104. MSC 58J28 (Eta-invariants, Chern-Simons invariants). arXiv math.DG. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The eta invariant η of the odd signature operator on even-degree boundary forms measures how far its spectrum is from symmetric. It is the value at zero of the analytic continuation of ∑ sign(λ)/\|λ\|ˢ over nonzero eigenvalues, with multiplicities.
 
@@ -3478,7 +3478,7 @@
 
 **Remember:** Grading derivatives and Clifford variables turns the t → 0 Dirac heat kernel into a harmonic oscillator giving Â.
 
-*True by definition. Confidence: medium.* Rank \#2628. MSC 58J20 (Index theory and related fixed-point theorems on manifolds), 58J35, 53C27. arXiv math.DG, math-ph. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*True by definition. Confidence: medium.* Rank \#7551. MSC 58J20 (Index theory and related fixed-point theorems on manifolds), 58J35, 53C27. arXiv math.DG, math-ph. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Getzler's grading gives each derivative and each Clifford multiplication degree one, each coordinate degree minus one, and time degree two. Under it a Clifford element is weighed like a differential form of the same degree. The supertrace on spinors, the trace on even spinors minus the trace on odd spinors, sees only the top-degree Clifford part.
 
@@ -3496,7 +3496,7 @@
 
 **Remember:** Zeroing all nonnegative eigenmodes of the boundary Dirac operator yields a Fredholm problem when local BCs fail.
 
-*Makes the theorem clean to state or prove.* Rank \#2660. MSC 58J32 (Boundary value problems on manifolds), 58J20. arXiv math.DG, math.AP. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#8534. MSC 58J32 (Boundary value problems on manifolds), 58J20. arXiv math.DG, math.AP. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a Dirac-type operator D = ∂<sub>u</sub> + A near the boundary ∂M of a compact manifold M with boundary operator A, the Atiyah–Patodi–Singer (APS) boundary condition requires the boundary value of a section to lie in the negative eigenspace of A.
 
@@ -3515,7 +3515,7 @@
 
 **Remember:** The wave trace ∑ e<sup>−itλⱼ</sup> is smooth away from closed-geodesic lengths, linking Laplace spectra to geometry.
 
-*Makes the theorem clean to state or prove.* Rank \#4418. MSC 58J50 (Spectral problems; spectral geometry; scattering theory on manifolds), 58J40, 35P20. arXiv math.AP, math.SP. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#8398. MSC 58J50 (Spectral problems; spectral geometry; scattering theory on manifolds), 58J40, 35P20. arXiv math.AP, math.SP. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The wave trace S(t) = ∑ⱼ exp(−itλⱼ) is the trace of the wave group exp(−it√Δ), where λⱼ² are the Laplace eigenvalues of a compact manifold.
 
@@ -3533,7 +3533,7 @@
 
 **Remember:** Setting det A = exp(−ζ′(0)) from ζ(s) = ∑ λ⁻ˢ assigns a finite, smooth determinant to elliptic Laplacians.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#4458. MSC 58J52 (Determinants and determinant bundles, analytic torsion). arXiv math.SP, math.DG. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10487. MSC 58J52 (Determinants and determinant bundles, analytic torsion). arXiv math.SP, math.DG. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Let A have discrete positive eigenvalues aₙ, counted with multiplicity, and let ζ(s) = ∑ aₙ⁻ˢ for large real s, continued meromorphically and regular at zero. The zeta-regularized determinant is exp(−ζ′(0)), which is the ordinary product when the list is finite. For a nonnegative Laplacian, omit the kernel.
 
@@ -3551,7 +3551,7 @@
 
 **Remember:** Requiring det(I − Df) ≠ 0 at fixed points lets the Atiyah–Bott formula compute Lefschetz traces by finite local weights.
 
-*Rules out counterexamples.* Rank \#4496. MSC 58J20 (Index theory and related fixed-point theorems on manifolds), 58J10. arXiv math.AP, math.DG. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#9565. MSC 58J20 (Index theory and related fixed-point theorems on manifolds), 58J10. arXiv math.AP, math.DG. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A fixed point x of a smooth map f is nondegenerate when I − Df is invertible on the tangent space at x. Equivalently, det(I − Df) is nonzero at x.
 
@@ -3569,7 +3569,7 @@
 
 **Remember:** Counting signed intersections of a Lagrangian loop with the vertical fiber gives the exact π/2 phase jumps across caustics.
 
-*Makes the theorem clean to state or prove.* Rank \#5230. MSC 58J37 (Perturbations of PDEs on manifolds; asymptotics), 53D12, 58J40. arXiv math.SG, math.AP. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#8588. MSC 58J37 (Perturbations of PDEs on manifolds; asymptotics), 53D12, 58J40. arXiv math.SG, math.AP. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** In a symplectic vector space, the Maslov index of a path or loop of Lagrangian subspaces is its signed intersection number with the Maslov cycle of subspaces failing to be transverse to a fixed reference Lagrangian (such as the vertical fiber of T\*M).
 
@@ -3587,7 +3587,7 @@
 
 **Remember:** Adding a finite-dimensional space F covering coker D<sub>t</sub> patches determinant lines smoothly across kernel dimension jumps.
 
-*True by definition.* Rank \#5266. MSC 58J52 (Determinants and determinant bundles, analytic torsion), 47A53. arXiv math.DG, math.FA. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#12034. MSC 58J52 (Determinants and determinant bundles, analytic torsion), 47A53. arXiv math.DG, math.FA. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The determinant line of a Fredholm operator D: H₀ → H₁ is det D = Λᵗᵒᵖ ker D ⊗ (Λᵗᵒᵖ coker D)\*. Let F ⊂ H₁ be a finite-dimensional subspace with im D + F = H₁. The exact sequence 0 → ker D → D⁻¹(F) → F → coker D → 0 gives a canonical isomorphism det D ≅ Λᵗᵒᵖ D⁻¹(F) ⊗ (Λᵗᵒᵖ F)\*.
 
@@ -3605,7 +3605,7 @@
 
 **Remember:** Combining Laplace zeta determinants across degrees via ½∑(−1)ᵖp ζₚ′(0) recovers Reidemeister torsion analytically.
 
-*Rules out counterexamples.* Rank \#6112. MSC 58J52 (Determinants and determinant bundles, analytic torsion). arXiv math.DG. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*Rules out counterexamples.* Rank \#12544. MSC 58J52 (Determinants and determinant bundles, analytic torsion). arXiv math.DG. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The cohomology determinant line tensors the top exterior powers of even cohomology groups with the duals of those in odd degrees. Its Ray–Singer norm is the harmonic norm divided by the analytic torsion T. Here log T = ½∑ₚ(−1)ᵖp ζₚ′(0), with ζₚ the zeta function of the positive degree-p Laplace eigenvalues.
 
@@ -3623,7 +3623,7 @@
 
 **Remember:** Integrating a symbol's order-(−n) homogeneous term over the cosphere bundle defines the unique trace on classical ΨDOs.
 
-*True by definition.* Rank \#6149. MSC 58J42 (Noncommutative global analysis, noncommutative residues), 58J40. arXiv math.DG, math.OA. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#12968. MSC 58J42 (Noncommutative global analysis, noncommutative residues), 58J40. arXiv math.DG, math.OA. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a classical pseudodifferential operator A on a closed n-manifold M with asymptotic symbol expansion ∑ a<sub>j</sub>(x, ξ), its Wodzicki (noncommutative) residue density is (2π)<sup>−n</sup> (∫<sub>S\*xM</sub> a{−n}(x, ξ) σ\_ξ) dx, and its residue Res(A) is the integral of this density over M.
 
@@ -3641,7 +3641,7 @@
 
 **Remember:** When periodic geodesic directions have measure zero, Duistermaat–Guillemin shrinks the Weyl remainder to o(λ<sup>(n−1)/2</sup>).
 
-*Rules out counterexamples.* Rank \#6871. MSC 58J50 (Spectral problems; spectral geometry; scattering theory on manifolds). arXiv math.SP, math.DG. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#10241. MSC 58J50 (Spectral problems; spectral geometry; scattering theory on manifolds). arXiv math.SP, math.DG. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A unit tangent vector is periodic if its geodesic returns to that same vector after some positive time. Periodic directions are negligible if they form a set of Liouville measure zero in the unit tangent bundle. Then almost no geodesic closes up, unlike on a round sphere.
 
@@ -3659,7 +3659,7 @@
 
 **Remember:** On a complete Riemannian manifold, finite wave speed traps compact data so Δ has a unique self-adjoint closure.
 
-*Rules out counterexamples.* Rank \#7511. MSC 58J45 (Hyperbolic equations on manifolds), 47B25, 35L05. arXiv math.AP, math.SP. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#10473. MSC 58J45 (Hyperbolic equations on manifolds), 47B25, 35L05. arXiv math.AP, math.SP. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Riemannian manifold is complete when its closed bounded sets are compact.
 
@@ -3677,7 +3677,7 @@
 
 **Remember:** Allowing a density-zero exceptional subsequence lets ergodic geodesic flows force eigenfunction equidistribution.
 
-*Rules out counterexamples.* Rank \#7556. MSC 58J51 (Relations between spectral theory and ergodic theory, e.g., quantum unique ergodicity), 81Q50, 58J40. arXiv math.AP, math.SP. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#8737. MSC 58J51 (Relations between spectral theory and ergodic theory, e.g., quantum unique ergodicity), 81Q50, 58J40. arXiv math.AP, math.SP. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A subsequence of eigenvalues has density one when the proportion of the first N eigenvalues that it contains tends to 1. Eigenfunctions φⱼ equidistribute when (Op(a)φⱼ, φⱼ) tends to the average of a's principal symbol over unit covectors, for every order-zero pseudodifferential operator Op(a).
 
@@ -3699,7 +3699,7 @@
 
 **Remember:** Integrating a projection's diagonal kernel over one fundamental domain defines finite L² indices on Galois covers.
 
-*Makes the theorem clean to state or prove.* Rank \#8354. MSC 58J22 (Exotic index theories on manifolds), 58J20. arXiv math.DG, math.OA. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#11831. MSC 58J22 (Exotic index theories on manifolds), 58J20. arXiv math.DG, math.OA. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a Galois cover with deck group Γ, the Γ-dimension of a closed Γ-invariant L² subspace measures its size per fundamental domain. It is the Γ-trace of the orthogonal projection, which for a smoothing projection integrates the diagonal fiber trace of its kernel over one fundamental domain.
 
@@ -3717,7 +3717,7 @@
 
 **Remember:** Splitting d = d<sub>H</sub> + d<sub>V</sub> on jet space puts Lagrangians, Euler–Lagrange forms, and conservation laws in one exact bicomplex.
 
-*Makes the theorem clean to state or prove.* Rank \#8393. MSC 58J70 (Invariance and symmetry properties for PDEs on manifolds), 58A20, 58E30. arXiv math.DG, math-ph. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#10460. MSC 58J70 (Invariance and symmetry properties for PDEs on manifolds), 58A20, 58E30. arXiv math.DG, math-ph. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** On the infinite jet bundle J<sup>∞</sup>E of a fiber bundle E → M, the exterior derivative splits canonically into horizontal and vertical differentials d = d<sub>H</sub> + d<sub>V</sub> satisfying d<sub>H</sub>² = d<sub>V</sub>² = d<sub>Hd</sub><sub>V</sub> + d<sub>Vd</sub><sub>H</sub> = 0, forming the variational bicomplex Ω<sup>p,q</sup>(J<sup>∞</sup>E).
 
@@ -3735,7 +3735,7 @@
 
 **Remember:** When the local anomaly polynomial vanishes, Dai–Freed's exp(−2πiξ) loses metric dependence and becomes a bordism invariant.
 
-*True by definition.* Rank \#9000. MSC 58J28 (Eta-invariants, Chern-Simons invariants), 81T50, 55N22. arXiv math-ph, hep-th. Level 4: research. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#9245. MSC 58J28 (Eta-invariants, Chern-Simons invariants), 81T50, 55N22. arXiv math-ph, hep-th. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a system of fermions in n dimensions, the anomaly theory assigns to a closed (n+1)-manifold Y the phase exp(−2πiξ(Y)). Here ξ = (η + dim ker)/2 for the Dirac operator on Y, and η is its eta invariant. The anomaly polynomial I is the index density of degree n + 2, Â times the Chern character, summed over the fermions.
 
@@ -3754,7 +3754,7 @@
 
 **Remember:** Pairing a coarse Dirac index with a hypersurface transfers noncompact positive-scalar-curvature obstructions to it.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9739. MSC 58J22 (Exotic index theories on manifolds), 19K56, 53C21. arXiv math.DG, math.KT. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11403. MSC 58J22 (Exotic index theories on manifolds), 19K56, 53C21. arXiv math.DG, math.KT. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Let a compact hypersurface N split a complete odd-dimensional Riemannian manifold M with Dirac operator D into two parts. The coarse index of D is a class in the K-theory of the Roe algebra of M, an algebra that records M at large scale. The partitioned index is the image of the coarse index under the coarse Mayer–Vietoris boundary map of the splitting, an integer because N is compact.
 
@@ -3773,7 +3773,7 @@
 
 **Remember:** Requiring ∫ p<sub>t</sub>(x, y) dy = 1 guarantees no heat leaks to infinity, forcing bounded heat-equation solutions to be unique.
 
-*Rules out counterexamples.* Rank \#10298. MSC 58J35 (Heat and other parabolic equation methods for PDEs on manifolds). arXiv math.DG. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#12889. MSC 58J35 (Heat and other parabolic equation methods for PDEs on manifolds). arXiv math.DG. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Riemannian manifold is stochastically complete when no heat is lost to infinity. That is, the minimal heat evolution, the limit of heat flow on expanding bounded regions with boundary temperature zero, preserves the constant function one.
 
@@ -3791,7 +3791,7 @@
 
 **Remember:** Lifting Euclidean Brownian motion horizontally to the frame bundle builds Δ<sub>M</sub>-diffusion without charts.
 
-*Makes the theorem clean to state or prove.* Rank \#10791. MSC 58J65 (Diffusion processes and stochastic analysis on manifolds), 60J65. arXiv math.PR, math.DG. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#9405. MSC 58J65 (Diffusion processes and stochastic analysis on manifolds), 60J65. arXiv math.PR, math.DG. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Eells–Elworthy–Malliavin stochastic development solves the canonical Stratonovich SDE driven by ℝⁿ Brownian motion along the n horizontal vector fields of the Levi-Civita connection on the orthonormal frame bundle O(M), then projects to M.
 
@@ -3810,7 +3810,7 @@
 
 **Remember:** Writing the Witten genus logarithm via Eisenstein series makes vanishing p₁ cancel the quasi-modular E₂ anomaly.
 
-*True by definition.* Rank \#10833. MSC 58J26 (Elliptic genera), 11F11, 57R20. arXiv math.AT, math.NT. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#13288. MSC 58J26 (Elliptic genera), 11F11, 57R20. arXiv math.AT, math.NT. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Witten genus is the genus with characteristic series (z/2)/sinh(z/2) times the product over n ≥ 1 of (1 − qⁿ)²/((1 − qⁿeᶻ)(1 − qⁿe⁻ᶻ)). The logarithm of this series is the sum over k ≥ 1 of 2G₂ₖ(q)z²ᵏ/(2k)!, where G₂ₖ is the Eisenstein series of weight 2k. Here a genus is a ring map from a cobordism ring, computed from a power series by the splitting principle.
 
@@ -3828,7 +3828,7 @@
 
 **Remember:** Summing local jumps of \[0, a)-spectral projections along a self-adjoint Fredholm path makes spectral flow additive.
 
-*True by definition.* Rank \#11249. MSC 58J30 (Spectral flows). arXiv math.SP, math.FA. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#12478. MSC 58J30 (Spectral flows). arXiv math.SP, math.FA. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Spectral flow is the signed count of eigenvalues crossing zero along a norm-continuous path of bounded self-adjoint Fredholm operators. Subdivide the path so that each piece has a cutoff a &gt; 0 with ±a outside the spectrum and finite-rank spectral projection onto \[−a,a\] throughout. Spectral flow is the sum, over pieces, of the final rank minus the initial rank of the projection onto \[0,a).
 
@@ -3846,7 +3846,7 @@
 
 **Remember:** Adding a potential Φ whose square outweighs \[D, Φ\] at infinity restores Fredholmness for Dirac operators on open manifolds.
 
-*Rules out counterexamples.* Rank \#11272. MSC 58J20 (Index theory and related fixed-point theorems on manifolds), 58J05. arXiv math.DG, math-ph. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*Rules out counterexamples.* Rank \#12893. MSC 58J20 (Index theory and related fixed-point theorems on manifolds), 58J05. arXiv math.DG, math-ph. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Let D be a Dirac operator on a complete Riemannian manifold, and Φ a self-adjoint potential whose commutator \[D, Φ\] is a bundle map. The Callias operator is the self-adjoint operator on pairs of sections with off-diagonal entries D + iΦ and D − iΦ. The potential Φ dominates at infinity if Φ² ≥ (‖\[D, Φ\]‖ + c)I outside a compact set, for some c &gt; 0.
 
@@ -3864,7 +3864,7 @@
 
 **Remember:** Defining the Witten genus as a q-series of twisted Dirac indices makes every q-coefficient automatically integral.
 
-*True by definition.* Rank \#11846. MSC 58J26 (Elliptic genera), 58J20. arXiv math.AT, math.DG. Level 4: research. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#12659. MSC 58J26 (Elliptic genera), 58J20. arXiv math.AT, math.DG. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Let M be a closed spin manifold of dimension d, and write Sym(t; V) = ∑ tʲ Symʲ(V). Define the Witten genus as the q-series of Dirac indices twisted by the tensor product over n ≥ 1 of Sym(qⁿ; T\_ℂM − d). So the coefficient of qᵐ is the Dirac index twisted by an explicit virtual vector bundle Eₘ.
 
@@ -3882,7 +3882,7 @@
 
 **Remember:** Freezing tip coefficients into an indicial family makes cone operators Fredholm away from discrete critical weights.
 
-*Rules out counterexamples.* Rank \#12137. MSC 58J05 (Elliptic equations on manifolds, general theory), 58J40. arXiv math.AP. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Rules out counterexamples.* Rank \#13244. MSC 58J05 (Elliptic equations on manifolds, general theory), 58J40. arXiv math.AP. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The tip model of an operator on a cone freezes coefficients at the tip and replaces the radial derivative −t∂ₜ by a complex number z. The operator is cone elliptic at weight γ when its leading frequency symbol is invertible, in the interior and after radial rescaling at the tip. Also the tip model must be invertible for every z on the weight line Re z = d/2 − γ, where d is the cone dimension.
 
@@ -3898,7 +3898,7 @@
 
 **Remember:** Requiring a critical point to have only finitely many nearby equivalence classes restricts it exactly to the ADE polynomials.
 
-*Makes the theorem clean to state or prove.* Rank \#1504. MSC 58K40 (Classification; finite determinacy of map germs), 14B05, 32S25. arXiv math.AG, math.DG. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#4752. MSC 58K40 (Classification; finite determinacy of map germs), 14B05, 32S25. arXiv math.AG, math.DG. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A holomorphic function germ f : (ℂ<sup>n</sup>, 0) → (ℂ, 0) with an isolated critical point is simple (zero-modality) if a small neighborhood of f in germ space intersects only finitely many right-equivalence orbits.
 
@@ -3916,7 +3916,7 @@
 
 **Remember:** Tracking the sphere δ that shrinks to a complex Morse node turns loop monodromy into the reflection γ ↦ γ ± ⟨γ, δ⟩δ.
 
-*Makes the theorem clean to state or prove.* Rank \#3510. MSC 58K10 (Monodromy on manifolds), 14D05, 32S30. arXiv math.AG, math.SG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#9446. MSC 58K10 (Monodromy on manifolds), 14D05, 32S30. arXiv math.AG, math.SG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a holomorphic function f on a (k+1)-dimensional complex manifold with a nondegenerate critical point at 0, the vanishing cycle δ ∈ H<sub>k</sub>(Y<sub>c</sub>) is the k-sphere in a nearby regular fiber Y<sub>c</sub> that collapses to the critical point as c → 0.
 
@@ -3934,7 +3934,7 @@
 
 **Remember:** The local fibration f/\|f\| : S\_ε \\ f⁻¹(0) → S¹ has fiber homotopy equivalent to a wedge of μ = dim 𝒪/(∂f) spheres.
 
-*Makes the theorem clean to state or prove.* Rank \#4534. MSC 58K10 (Monodromy on manifolds), 32S55, 14B05. arXiv math.AG, math.GT. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#8120. MSC 58K10 (Monodromy on manifolds), 32S55, 14B05. arXiv math.AG, math.GT. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a holomorphic function f : (ℂⁿ, 0) → (ℂ, 0) with an isolated critical point at 0, the Milnor fiber F is the smooth level set f⁻¹(c) ∩ B\_ε for 0 &lt; \|c\| ≪ ε ≪ 1, and the Milnor number μ(f) is the complex dimension of the Jacobian quotient ℂ{z₁,…,zₙ}/(∂f/∂z₁,…,∂f/∂zₙ).
 
@@ -3953,7 +3953,7 @@
 
 **Remember:** Proper maps that are submersions on every stratum of a Whitney stratified set are locally trivial fibrations.
 
-*Makes the theorem clean to state or prove.* Rank \#5302. MSC 58K15 (Topological properties of mappings on manifolds), 57N80, 32S60. arXiv math.GT, math.AG. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#11917. MSC 58K15 (Topological properties of mappings on manifolds), 57N80, 32S60. arXiv math.GT, math.AG. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a closed Whitney stratified subset S ⊂ M and a smooth map f : M → N, f\|<sub>S</sub> is a stratified submersion if its restriction f\|<sub>A</sub> : A → N to every individual smooth stratum A of S is a submersion.
 
@@ -3971,7 +3971,7 @@
 
 **Remember:** The minimal polynomial b(s) in P(s)f<sup>s+1</sup> = b(s)f<sup>s</sup> shifts exponents upward, giving meromorphic continuation of f<sup>s</sup>.
 
-*True by definition.* Rank \#6179. MSC 58K20 (Algebraic and analytic properties of mappings on manifolds), 32S40, 14F10. arXiv math.AG, math.AP. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#7441. MSC 58K20 (Algebraic and analytic properties of mappings on manifolds), 32S40, 14F10. arXiv math.AG, math.AP. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a polynomial (or analytic germ) f(x), the Bernstein–Sato polynomial (b-function) is the monic polynomial b(s) of minimal degree admitting a differential operator P(s) with polynomial coefficients such that P(s) f(x)<sup>s+1</sup> = b(s) f(x)<sup>s</sup>.
 
@@ -3989,7 +3989,7 @@
 
 **Remember:** Allowing cubic x³ birth–death points makes generalized Morse functions dense along paths connecting Morse functions.
 
-*Makes the theorem clean to state or prove.* Rank \#6901. MSC 58K05 (Critical points of functions and mappings on manifolds). arXiv math.GT. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#10873. MSC 58K05 (Critical points of functions and mappings on manifolds). arXiv math.GT. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A generalized Morse function allows two kinds of critical point. At a Morse point the Hessian is invertible. At a birth–death point the Hessian has a one-dimensional kernel along which the third derivative is nonzero, as for x³ at zero.
 
@@ -4007,7 +4007,7 @@
 
 **Remember:** Viewing caustics as critical values of Lagrangian projections classifies generic optical envelopes by generating families.
 
-*Makes the theorem clean to state or prove.* Rank \#6944. MSC 58K35 (Catastrophe theory), 53D12, 58K40. arXiv math.SG, math.DG. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#10121. MSC 58K35 (Catastrophe theory), 53D12, 58K40. arXiv math.SG, math.DG. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Lagrangian map is the composition π ∘ i : L → B of a Lagrangian immersion i : L ↪︎ T\*B with the cotangent projection π : T\*B → B. Its caustic is the set of critical values of π ∘ i in B, where rays focus into an envelope.
 
@@ -4025,7 +4025,7 @@
 
 **Remember:** A smooth map f is infinitesimally stable if every field along f splits as df(X) + Y ∘ f, implying global stability.
 
-*Makes the theorem clean to state or prove.* Rank \#7592. MSC 58K25 (Stability theory for manifolds). arXiv math.DG. Level 4: research. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#11880. MSC 58K25 (Stability theory for manifolds). arXiv math.DG. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A smooth map f is infinitesimally stable if first-order coordinate changes absorb every first-order change of f, a smooth vector field w along f. That is, w = df(X) + Y ∘ f for some vector field X on the source and Y on the target.
 
@@ -4043,7 +4043,7 @@
 
 **Remember:** Quotienting germs by component ideals makes contact equivalence match algebra isomorphism for finitely determined germs.
 
-*Makes the theorem clean to state or prove.* Rank \#7619. MSC 58K40 (Classification; finite determinacy of map germs). arXiv math.CV. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#11920. MSC 58K40 (Classification; finite determinacy of map germs). arXiv math.CV. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The local algebra of a holomorphic map germ is the ring of holomorphic function germs at the source origin modulo the ideal of its components. Contact equivalence changes source coordinates and multiplies the components by an invertible matrix of holomorphic functions.
 
@@ -4059,7 +4059,7 @@
 
 **Remember:** Because stable unfoldings are unique, coarser contact equivalence (or local algebra) suffices to classify stable map germs.
 
-*Rules out counterexamples.* Rank \#8425. MSC 58K40 (Classification; finite determinacy of map germs). arXiv math.CV. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#12438. MSC 58K40 (Classification; finite determinacy of map germs). arXiv math.CV. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A holomorphic map germ is stable if every unfolding, a family of maps through it, is trivial up to parameter-preserving coordinate changes. Contact equivalence is coarser than equivalence by coordinate changes: it changes source coordinates and multiplies the components by an invertible matrix of holomorphic functions.
 
@@ -4075,7 +4075,7 @@
 
 **Remember:** Stratifying jets by iterated kernel ranks lets transverse maps cut out smooth singularity loci of exact codimension.
 
-*Rules out counterexamples.* Rank \#9033. MSC 58K05 (Critical points of functions and mappings on manifolds). arXiv math.DG. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#12601. MSC 58K05 (Critical points of functions and mappings on manifolds). arXiv math.DG. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Boardman strata sort jets, a map’s values and derivatives through a fixed order, by the kernel dimensions of the derivative and its successive restrictions. A Thom–Boardman map has a jet extension that meets each stratum transversely, so its derivative supplies every direction normal to the stratum.
 
@@ -4093,7 +4093,7 @@
 
 **Remember:** Requiring limit tangent planes to contain lower strata makes transversality open on stratified singular spaces.
 
-*True by definition.* Rank \#10329. MSC 58K05 (Critical points of functions and mappings on manifolds). arXiv math.DG. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#12761. MSC 58K05 (Critical points of functions and mappings on manifolds). arXiv math.DG. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A stratification divides a closed set into locally finitely many smooth strata, whose boundaries consist of lower strata. Whitney condition A requires that, at points of a higher stratum approaching a lower one, every limit of tangent planes contains the lower tangent space.
 
@@ -4111,7 +4111,7 @@
 
 **Remember:** Quotienting vector germs along f by df(X), component ideals, and constants counts minimal stable-unfolding parameters.
 
-*Makes the theorem clean to state or prove.* Rank \#10355. MSC 58K60 (Deformation of singularities), 58K25, 58K40. arXiv math.DG. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#12839. MSC 58K60 (Deformation of singularities), 58K25, 58K40. arXiv math.DG. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a smooth map germ f, the space N is a quotient of the vector-valued germs along f. It removes three kinds of variation: derivatives df(X) along source vector fields X, vectors with entries in the ideal of f’s components, and constant vectors. So N holds the changes that neither coordinate changes nor target translations can absorb (our own).
 
@@ -4129,7 +4129,7 @@
 
 **Remember:** An unfolding whose parameter derivatives span fields modulo df(X) + Y ∘ f captures every perturbation minimally.
 
-*Makes the theorem clean to state or prove.* Rank \#10870. MSC 58K60 (Deformation of singularities), 58K40. arXiv math.AG. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#12941. MSC 58K60 (Deformation of singularities), 58K40. arXiv math.AG. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a formal map germ f at zero over ℂ, quotient the vector-valued series along f by all df(X) + Y ∘ f. Here X and Y are formal source and target vector fields, constants included. An unfolding, a family of maps through f, is infinitesimally versal if its parameter derivatives at f span this quotient.
 
@@ -4147,7 +4147,7 @@
 
 **Remember:** A k-determined germ depends only on its order-k Taylor polynomial, so formal equivalence forces smooth equivalence.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#11545. MSC 58K40 (Classification; finite determinacy of map germs). arXiv math.DG. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples. Confidence: medium.* Rank \#13494. MSC 58K40 (Classification; finite determinacy of map germs). arXiv math.DG. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A smooth map germ is k-determined if every smooth germ with the same value and derivatives through order k is left–right equivalent to it. Left–right equivalent means that smooth source and target coordinate changes near zero carry one germ to the other.
 
@@ -4163,7 +4163,7 @@
 
 **Remember:** The universal jet-bundle class of a singularity pulls back to compute the dual class for any generic map.
 
-*True by definition.* Rank \#11868. MSC 58K65 (Topological invariants on manifolds), 58K05. arXiv math.AG, math.AT. Level 4: research. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#12866. MSC 58K65 (Topological invariants on manifolds), 58K05. arXiv math.AG, math.AT. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** Take a closed complex algebraic locus of jets, the values and derivatives through a fixed order, of pure codimension and preserved by coordinate changes. Its Thom polynomial is the cohomology class dual to the locus in the universal bundle of jets.
 
@@ -4179,7 +4179,7 @@
 
 **Remember:** Lifting a surface to an immersed unit-normal front identifies cuspidal edges where the kernel crosses the singular curve.
 
-*Rules out counterexamples.* Rank \#11896. MSC 58K40 (Classification; finite determinacy of map germs). arXiv math.DG. Level 4: research. Mechanism: Lift to Enriched Space.
+*Rules out counterexamples.* Rank \#13232. MSC 58K40 (Classification; finite determinacy of map germs). arXiv math.DG. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A front is a surface map f into three-space with a smooth unit normal ν such that the lift (f,ν) is an immersion. So the normal still moves where f loses rank. A singular point is nondegenerate if the signed area density det(fₓ,fᵧ,ν) has nonzero derivative there.
 
@@ -4195,7 +4195,7 @@
 
 **Remember:** Coupling a Spinᶜ spinor to self-dual curvature gives an L<sup>∞</sup> bound keeping monopole moduli compact without bubbling.
 
-*Rules out counterexamples.* Rank \#765. MSC 58Z05 (Applications of global analysis to the sciences), 57K41, 58D27. arXiv math.DG, math.GT. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#4816. MSC 58Z05 (Applications of global analysis to the sciences), 57K41, 58D27. arXiv math.DG, math.GT. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** On a closed oriented Riemannian 4-manifold X with a Spinᶜ structure, the Seiberg–Witten equations pair a U(1) connection A and a positive spinor ψ by D<sub>A</sub> ψ = 0 and F<sub>A</sub><sup>+</sup> = q(ψ), where q(ψ) is a quadratic self-dual 2-form.
 
@@ -4213,7 +4213,7 @@
 
 **Remember:** Integrating the 3-form tr(A ∧ dA + (2/3)A³) needs no metric, and its critical points are exactly flat connections.
 
-*True by definition.* Rank \#2095. MSC 58Z05 (Applications of global analysis to the sciences), 58J28, 57K16. arXiv math-ph, math.GT. Level 4: research. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#6945. MSC 58Z05 (Applications of global analysis to the sciences), 58J28, 57K16. arXiv math-ph, math.GT. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a connection 1-form A on a trivialized principal G-bundle over a closed oriented 3-manifold M, the Chern–Simons action is CS(A) = (1/4π) ∫<sub>M</sub> tr(A ∧ dA + (2/3) A ∧ A ∧ A), well-defined modulo integers under gauge transformations.
 

@@ -2,7 +2,7 @@
 
 **Remember:** A well-order gives every nonempty subset a least element, so any failure set has a first counterexample.
 
-*Rules out counterexamples.* Rank \#214. MSC 06A05 (Total orders). arXiv math.LO. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#102. MSC 06A05 (Total orders). arXiv math.LO. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A well-order is a total order in which every nonempty subset has a least element.
 
@@ -20,7 +20,7 @@
 
 **Remember:** Reversing every comparison yields the dual poset Pᵒᵖ, turning every order theorem into its dual statement for free.
 
-*True by definition.* Rank \#1558. MSC 06A06 (Partial orders, general). arXiv math.CO. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3728. MSC 06A06 (Partial orders, general). arXiv math.CO. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The dual of a partially ordered set P is the same set with every comparison reversed, and it is again a partially ordered set. The dual of a statement reverses every order relation and swaps each notion for its dual, such as join for meet.
 
@@ -36,7 +36,7 @@
 
 **Remember:** A partial order is reflexive, transitive, and antisymmetric (x ≤ y, y ≤ x ⇒ x = y), making least elements unique.
 
-*Rules out counterexamples.* Rank \#3178. MSC 06A06 (Partial orders, general). arXiv math.LO. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#839. MSC 06A06 (Partial orders, general). arXiv math.LO. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A partial order is a reflexive, transitive relation that is antisymmetric: x ≤ y and y ≤ x force x = y.
 
@@ -54,7 +54,7 @@
 
 **Remember:** Sending x to its down-set {y : y ≤ x} includes x itself, turning any partial order into subset inclusion.
 
-*Rules out counterexamples.* Rank \#5562. MSC 06A06 (Partial orders, general). arXiv math.LO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*Rules out counterexamples.* Rank \#4628. MSC 06A06 (Partial orders, general). arXiv math.LO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The down set of x is the set of all y with y ≤ x, including x itself, so the down set remembers x.
 
@@ -70,7 +70,7 @@
 
 **Remember:** Grouping finite-poset points by height (longest chain ending at x) splits it into antichains, proving Mirsky.
 
-*True by definition.* Rank \#5630. MSC 06A07 (Combinatorics of partially ordered sets). arXiv math.CO. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#6416. MSC 06A07 (Combinatorics of partially ordered sets). arXiv math.CO. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In a finite partially ordered set, the height of a point is the number of points in a longest chain, a set of pairwise comparable points, ending at it.
 
@@ -88,7 +88,7 @@
 
 **Remember:** Setting x ≤ y iff x ∨ y = y turns any associative, commutative, idempotent operation into a join-semilattice order.
 
-*True by definition.* Rank \#7383. MSC 06A12 (Semilattices). arXiv math.CO, math.RA. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#4338. MSC 06A12 (Semilattices). arXiv math.CO, math.RA. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A join-semilattice is a poset in which every pair has a least upper bound; algebraically, it is a set with an associative, commutative, idempotent binary operation ∨.
 
@@ -106,7 +106,7 @@
 
 **Remember:** Quotienting a preorder by mutual comparison (x ≤ y and y ≤ x) makes antisymmetry hold on equivalence classes.
 
-*True by definition.* Rank \#8270. MSC 06A06 (Partial orders, general). arXiv math.LO. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#6108. MSC 06A06 (Partial orders, general). arXiv math.LO. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** From a preorder, a reflexive and transitive relation, put x and y in one class when x ≤ y and y ≤ x, and compare classes through their members.
 
@@ -122,7 +122,7 @@
 
 **Remember:** In a finite poset, Hasse covers (x &lt; y with nothing between) recover all strict comparisons as cover paths.
 
-*Rules out counterexamples.* Rank \#11719. MSC 06A07 (Combinatorics of partially ordered sets). arXiv math.CO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*Rules out counterexamples.* Rank \#3301. MSC 06A07 (Combinatorics of partially ordered sets). arXiv math.CO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** In a partially ordered set, y covers x when x &lt; y and nothing lies strictly between them. A Hasse diagram keeps only these cover steps.
 
@@ -140,7 +140,7 @@
 
 **Remember:** Absorption links commutative, associative, idempotent ∧ and ∨ so x ∧ y = x iff x ∨ y = y, giving one order.
 
-*Rules out counterexamples.* Rank \#829. MSC 06B05 (Structure theory of lattices). arXiv math.RA. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*Rules out counterexamples.* Rank \#1081. MSC 06B05 (Structure theory of lattices). arXiv math.RA. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A lattice, defined algebraically, has two commutative, associative operations ∧ and ∨ with x ∧ x = x ∨ x = x. The absorption laws x ∧ (x ∨ y) = x and x ∨ (x ∧ y) = x link them.
 
@@ -158,7 +158,7 @@
 
 **Remember:** Ordering pairs coordinatewise, (a, b) ≤ (c, d) iff a ≤ c and b ≤ d, makes lattice joins and meets componentwise.
 
-*True by definition.* Rank \#10143. MSC 06B05 (Structure theory of lattices). arXiv math.LO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#7287. MSC 06B05 (Structure theory of lattices). arXiv math.LO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The product of two lattices is the set of pairs, ordered coordinate by coordinate: (a, b) ≤ (c, d) when a ≤ c and b ≤ d.
 
@@ -176,7 +176,7 @@
 
 **Remember:** Requiring a sublattice to close under the ambient ∧ and ∨ guarantees it inherits identities like distributivity.
 
-*Rules out counterexamples.* Rank \#12039. MSC 06B05 (Structure theory of lattices). arXiv math.LO. Level 1: early undergraduate. Mechanism: Close Under Key Operations.
+*Rules out counterexamples.* Rank \#3049. MSC 06B05 (Structure theory of lattices). arXiv math.LO. Level 1: early undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A sublattice of a lattice is a nonempty subset that contains the original meet and the original join of each pair of its elements, so it computes with the same operations.
 
@@ -192,7 +192,7 @@
 
 **Remember:** In the incidence algebra of interval functions, inverting the zeta function ζ = 1 unifies Möbius inversion.
 
-*Makes the theorem clean to state or prove.* Rank \#170. MSC 06A07 (Combinatorics of partially ordered sets), 06A11, 16S50. arXiv math.CO, math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#1076. MSC 06A07 (Combinatorics of partially ordered sets), 06A11, 16S50. arXiv math.CO, math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A poset is locally finite if every interval, the set of z with x ≤ z ≤ y, is finite. Functions of intervals multiply by (f ∗ g)(x, y) = ∑ f(x, z)g(z, y), summed over x ≤ z ≤ y. The Möbius function μ is the inverse, under this product, of the zeta function ζ, which is 1 on every interval.
 
@@ -210,7 +210,7 @@
 
 **Remember:** Order-reversing maps f, g with p ≤ g(q) iff q ≤ f(p) restrict to inverse bijections between closed elements.
 
-*True by definition.* Rank \#180. MSC 06A15 (Galois correspondences, closure operators (in relation to ordered sets)), 18A40. arXiv math.CT, math.RA. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#110. MSC 06A15 (Galois correspondences, closure operators (in relation to ordered sets)), 18A40. arXiv math.CT, math.RA. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** Let f map a poset P to a poset Q, and let g map Q back to P, both reversing order. The pair is a Galois connection if p ≤ g(q) exactly when q ≤ f(p), for all p and q. An element of P is closed if g∘f fixes it, and an element of Q is closed if f∘g fixes it.
 
@@ -228,7 +228,7 @@
 
 **Remember:** Density plus no endpoints leaves room anywhere in a countable linear order, making back-and-forth match it to ℚ.
 
-*Rules out counterexamples.* Rank \#366. MSC 06A05 (Total orders), 03C15, 03C35. arXiv math.LO. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#1664. MSC 06A05 (Total orders), 03C15, 03C35. arXiv math.LO. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A linear order is dense when every x &lt; y has some z with x &lt; z &lt; y. It has no endpoints when it has no least and no greatest element.
 
@@ -246,7 +246,7 @@
 
 **Remember:** When F(a) ≤ b iff a ≤ G(b), moving F across ≤ makes lower adjoints preserve every existing join immediately.
 
-*True by definition.* Rank \#378. MSC 06A15 (Galois correspondences, closure operators (in relation to ordered sets)). arXiv math.CO, math.CT. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#1116. MSC 06A15 (Galois correspondences, closure operators (in relation to ordered sets)). arXiv math.CO, math.CT. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** Maps F from a poset A to a poset B and G back are adjoint when F(a) ≤ b exactly when a ≤ G(b), for all a and b. So F can move across a comparison: b bounds F(a) above exactly when G(b) bounds a above. F is the lower adjoint and G the upper adjoint.
 
@@ -264,7 +264,7 @@
 
 **Remember:** Splitting a poset into left/right copies joined when x &lt; y turns Dilworth chain covers into König matchings.
 
-*True by definition.* Rank \#713. MSC 06A07 (Combinatorics of partially ordered sets). arXiv math.CO. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#1298. MSC 06A07 (Combinatorics of partially ordered sets). arXiv math.CO. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** From a finite partially ordered set, build a bipartite graph with a left and a right copy of each point. Join left x to right y exactly when x &lt; y. A matching, a set of edges with no shared ends, then links points into chains, each edge saying that y follows x.
 
@@ -285,7 +285,7 @@
 
 **Remember:** Dedekind completeness gives every bounded nonempty set a supremum, eliminating order gaps so Heine–Borel holds.
 
-*Rules out counterexamples.* Rank \#959. MSC 06A05 (Total orders), 06B23, 54D30. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#1783. MSC 06A05 (Total orders), 06B23, 54D30. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A linearly ordered space is a totally ordered set with the order topology, generated by open rays. It is Dedekind complete when every nonempty subset that is bounded above has a least upper bound, so the order has no gaps.
 
@@ -303,7 +303,7 @@
 
 **Remember:** On a complete lattice, setting g(y) = ⋁{x : f(x) ≤ y} constructs a right adjoint for any join-preserving map f.
 
-*True by definition.* Rank \#2649. MSC 06A15 (Galois correspondences, closure operators (in relation to ordered sets)), 06A06. arXiv math.LO. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#3236. MSC 06A15 (Galois correspondences, closure operators (in relation to ordered sets)), 06A06. arXiv math.LO. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** A right adjoint of a map f between partially ordered sets is a map g with f(x) ≤ y exactly when x ≤ g(y). When f is defined on a complete lattice, where every subset has a join, the candidate g(y) is the join of all x with f(x) ≤ y.
 
@@ -319,7 +319,7 @@
 
 **Remember:** A graded poset is Sperner when a rank level maximizes antichains; counting chains proves it for Boolean lattices.
 
-*Makes the theorem clean to state or prove.* Rank \#3382. MSC 06A07 (Combinatorics of partially ordered sets). arXiv math.CO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#6274. MSC 06A07 (Combinatorics of partially ordered sets). arXiv math.CO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A finite graded poset has the Sperner property if no antichain is larger than its largest rank level. Since every rank level is an antichain, this says some rank level attains the maximum antichain size.
 
@@ -338,7 +338,7 @@
 
 **Remember:** Any family of subsets closed under arbitrary intersections (including X) is automatically a complete lattice.
 
-*True by definition.* Rank \#5003. MSC 06A15 (Galois correspondences, closure operators (in relation to ordered sets)), 06B23, 08A30. arXiv math.RA. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#3500. MSC 06A15 (Galois correspondences, closure operators (in relation to ordered sets)), 06B23, 08A30. arXiv math.RA. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A Moore family on a set X is a collection of subsets of X closed under all intersections, including the empty intersection X.
 
@@ -356,7 +356,7 @@
 
 **Remember:** Order dimension—the fewest linear extensions intersecting to P—equals embedding dimension into chain products.
 
-*True by definition.* Rank \#7640. MSC 06A07 (Combinatorics of partially ordered sets), 06A06. arXiv math.CO. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#4793. MSC 06A07 (Combinatorics of partially ordered sets), 06A06. arXiv math.CO. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A linear extension of a poset P is a total order containing P, and a realizer of P is a family of linear extensions whose intersection equals P. The order dimension of P is the smallest size of a realizer.
 
@@ -375,7 +375,7 @@
 
 **Remember:** A countable poset is an interval precedence order iff it avoids 2+2, linearly ordering its predecessor sets.
 
-*Rules out counterexamples.* Rank \#12686. MSC 06A75 (Generalizations of ordered sets), 06A07. arXiv math.CO. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#10648. MSC 06A75 (Generalizations of ordered sets), 06A07. arXiv math.CO. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An interval order represents elements by real intervals with x &lt; y when x's interval lies completely left of y's. A poset is (2+2)-free if a &gt; b and c &gt; d always force a &gt; d or c &gt; b.
 
@@ -393,7 +393,7 @@
 
 **Remember:** In a complete lattice, the join of all x ≤ f(x) is the greatest fixed point—characterizing completeness via Tarski.
 
-*Makes the theorem clean to state or prove.* Rank \#111. MSC 06B23 (Complete lattices, completions), 47H10. arXiv math.CO, math.LO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#1477. MSC 06B23 (Complete lattices, completions), 47H10. arXiv math.CO, math.LO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A complete lattice is a partially ordered set in which every subset, the empty set included, has a supremum and an infimum.
 
@@ -412,7 +412,7 @@
 
 **Remember:** A lattice is modular iff it omits the pentagon N₅, and distributive iff it omits both N₅ and the diamond M₃.
 
-*Rules out counterexamples.* Rank \#496. MSC 06B20 (Varieties of lattices), 06D05, 06C05. arXiv math.CO, math.RA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#3382. MSC 06B20 (Varieties of lattices), 06D05, 06C05. arXiv math.CO, math.RA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The pentagon N₅ is the 5-element non-modular lattice (0 &lt; x &lt; b &lt; 1 with a incomparable to x, b); the diamond M₃ has 0, 1 and three incomparable middle elements. A sublattice closes under ambient ∧ and ∨.
 
@@ -431,7 +431,7 @@
 
 **Remember:** When every subset (including ∅) has a join, the join of a set's lower bounds automatically supplies its meet.
 
-*True by definition.* Rank \#2062. MSC 06B23 (Complete lattices, completions). arXiv math.CO. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#432. MSC 06B23 (Complete lattices, completions). arXiv math.CO. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A complete lattice is a partially ordered set in which every subset, ∅ included, has both a join and a meet.
 
@@ -447,7 +447,7 @@
 
 **Remember:** Defining μf as the meet of all prefixed points f(x) ≤ x makes Park induction (f(x) ≤ x ⇒ μf ≤ x) immediate.
 
-*True by definition.* Rank \#2110. MSC 06B23 (Complete lattices, completions), 03B70. arXiv cs.LO, math.LO. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#4760. MSC 06B23 (Complete lattices, completions), 03B70. arXiv cs.LO, math.LO. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** Let f preserve order on a complete lattice, one where every subset has a meet and a join. A prefixed point is an x with f(x) ≤ x, and μf is the meet of all prefixed points, so μf lies below each of them.
 
@@ -465,7 +465,7 @@
 
 **Remember:** Ordering partitions by refinement makes two-element merges atoms, yielding the geometric lattice of the complete graph.
 
-*True by definition.* Rank \#6676. MSC 06B05 (Structure theory of lattices), 06C10. arXiv math.CO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#2591. MSC 06B05 (Structure theory of lattices), 06C10. arXiv math.CO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The partition lattice Π<sub>n</sub> orders all partitions of an n-element set X by refinement: π ≤ σ when every block of π is contained in a block of σ. Its atoms are the partitions with one two-element block and n − 2 singletons.
 
@@ -483,7 +483,7 @@
 
 **Remember:** Taking finite nonempty subsets under union makes any map f: X → L extend uniquely to a join homomorphism via ⋁<sub>x∈S</sub> f(x).
 
-*True by definition.* Rank \#8518. MSC 06B25 (Free lattices, projective lattices, word problems), 06A12. arXiv math.CO. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#9720. MSC 06B25 (Free lattices, projective lattices, word problems), 06A12. arXiv math.CO. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** For a set X, the free join-semilattice F\_∨(X) is the set of all finite nonempty subsets of X under ordinary set union, equipped with the singleton insertion η(x) = {x}.
 
@@ -501,7 +501,7 @@
 
 **Remember:** Ordering binary bracketings by rightward moves ((xy)z) → (x(yz)) turns the associahedron skeleton into a lattice.
 
-*Makes the theorem clean to state or prove.* Rank \#9440. MSC 06B05 (Structure theory of lattices), 05A19. arXiv math.CO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#8334. MSC 06B05 (Structure theory of lattices), 05A19. arXiv math.CO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Tamari lattice T<sub>n</sub> is the partial order on all ways of fully parenthesizing n + 1 letters generated by rightward applications of the associative law ((xy)z) → (x(yz)).
 
@@ -519,7 +519,7 @@
 
 **Remember:** Grading with ρ(a) + ρ(b) = ρ(a ∨ b) + ρ(a ∧ b) captures finite modularity just as dim(U + V) + dim(U ∩ V) does.
 
-*True by definition.* Rank \#3455. MSC 06C05 (Modular lattices, Desarguesian lattices), 06C10. arXiv math.CO. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#1989. MSC 06C05 (Modular lattices, Desarguesian lattices), 06C10. arXiv math.CO. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A finite lattice L is graded with rank function ρ if ρ(0) = 0 and ρ(y) = ρ(x) + 1 whenever y covers x. The rank function is a modular valuation if ρ(a) + ρ(b) = ρ(a ∨ b) + ρ(a ∧ b) for all a, b ∈ L.
 
@@ -537,7 +537,7 @@
 
 **Remember:** Defining modularity by inverse interval maps \[a, a∨b\] ↔︎ \[a∧b, b\] makes self-duality of modular lattices immediate.
 
-*True by definition.* Rank \#4134. MSC 06C05 (Modular lattices, Desarguesian lattices), 06A15. arXiv math.RA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3241. MSC 06C05 (Modular lattices, Desarguesian lattices), 06A15. arXiv math.RA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A lattice is modular when, for every pair a, b, the intervals \[a, a ∨ b\] and \[a ∧ b, b\] are matched by inverse maps. The map z ↦ z ∧ b goes down, and w ↦ a ∨ w comes back.
 
@@ -555,7 +555,7 @@
 
 **Remember:** Writing modularity as the identity (a ∧ c) ∨ (b ∧ c) = ((a ∧ c) ∨ b) ∧ c eliminates the premise a ≤ c, making it a variety.
 
-*True by definition.* Rank \#4191. MSC 06C05 (Modular lattices, Desarguesian lattices), 06B20. arXiv math.LO. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#613. MSC 06C05 (Modular lattices, Desarguesian lattices), 06B20. arXiv math.LO. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A lattice is modular if it satisfies the unconditional identity (a ∧ c) ∨ (b ∧ c) = ((a ∧ c) ∨ b) ∧ c for all a, b, c, which is equivalent to the implication a ≤ c ⇒ a ∨ (b ∧ c) = (a ∨ b) ∧ c.
 
@@ -573,7 +573,7 @@
 
 **Remember:** Pairing upper covering semimodularity with its order dual forces rank to be both submodular and supermodular, hence modular.
 
-*Makes the theorem clean to state or prove.* Rank \#5065. MSC 06C10 (Semimodular lattices, geometric lattices), 06C05. arXiv math.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#7161. MSC 06C10 (Semimodular lattices, geometric lattices), 06C05. arXiv math.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A lattice is upper semimodular if a ∧ b ⋖ a implies b ⋖ a ∨ b (where x ⋖ y means y covers x), and lower semimodular if its order dual is upper semimodular: a ⋖ a ∨ b implies a ∧ b ⋖ b.
 
@@ -591,7 +591,7 @@
 
 **Remember:** When a ∧ b &lt;: a forces b &lt;: a ∨ b, every maximal chain between two elements in a finite lattice has equal length.
 
-*True by definition.* Rank \#9503. MSC 06C10 (Semimodular lattices, geometric lattices). arXiv math.CO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#9758. MSC 06C10 (Semimodular lattices, geometric lattices). arXiv math.CO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A lattice is upper semimodular if whenever a covers a ∧ b (written a ∧ b &lt;: a), then a ∨ b covers b (b &lt;: a ∨ b).
 
@@ -610,7 +610,7 @@
 
 **Remember:** Demanding complements inside every interval \[c, d\] prevents global complements from breaking when passing to intervals.
 
-*Rules out counterexamples.* Rank \#9560. MSC 06C15 (Complemented lattices, orthocomplemented lattices and posets), 06C05. arXiv math.LO. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*Rules out counterexamples.* Rank \#9225. MSC 06C15 (Complemented lattices, orthocomplemented lattices and posets), 06C05. arXiv math.LO. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A lattice is relatively complemented if every closed interval \[c, d\], viewed as a bounded lattice with bottom c and top d, is complemented: for every a in \[c, d\] there exists b with a ∨ b = d and a ∧ b = c.
 
@@ -628,7 +628,7 @@
 
 **Remember:** Taking subspace join as A + B makes the modular law (A + B) ∩ C = A + (B ∩ C) for A ⊆ C a single subtraction.
 
-*True by definition.* Rank \#12150. MSC 06C05 (Modular lattices, Desarguesian lattices), 06B05. arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#10572. MSC 06C05 (Modular lattices, Desarguesian lattices), 06B05. arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** In the lattice of subspaces of a vector space, the join of A and B is the sum A + B. This sum is the set of all a + b with a ∈ A and b ∈ B. The meet is A ∩ B.
 
@@ -646,7 +646,7 @@
 
 **Remember:** Excluding bottom as the empty join matches finite distributive lattices to lower sets of join-irreducibles.
 
-*Rules out counterexamples.* Rank \#273. MSC 06D05 (Structure and representation theory of distributive lattices), 06B15. arXiv math.CO. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#1791. MSC 06D05 (Structure and representation theory of distributive lattices), 06B15. arXiv math.CO. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** An element of a lattice is join-irreducible when it is not the join of a finite set of other elements. The bottom is the join of the empty set, so it is excluded, just as 1 is not a prime.
 
@@ -664,7 +664,7 @@
 
 **Remember:** Because {0, 1} is the only subdirectly irreducible distributive lattice, every distributive lattice embeds in a power set.
 
-*Makes the theorem clean to state or prove.* Rank \#2699. MSC 06D05 (Structure and representation theory of distributive lattices), 08B26. arXiv math.LO. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#609. MSC 06D05 (Structure and representation theory of distributive lattices), 08B26. arXiv math.LO. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** An algebra is subdirectly irreducible if it cannot be embedded as a subdirect product of strictly smaller quotients. A distributive lattice satisfies x ∧ (y ∨ z) = (x ∧ y) ∨ (x ∧ z).
 
@@ -682,7 +682,7 @@
 
 **Remember:** Distributivity turns p ≤ a ∨ b into p = (p ∧ a) ∨ (p ∧ b), making join-irreducibility imply join-primality.
 
-*Rules out counterexamples.* Rank \#5124. MSC 06D05 (Structure and representation theory of distributive lattices), 06B05. arXiv math.LO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#6238. MSC 06D05 (Structure and representation theory of distributive lattices), 06B05. arXiv math.LO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Take an element p above the bottom of a lattice. It is join-prime if p ≤ a ∨ b forces p ≤ a or p ≤ b, and join-irreducible if p = a ∨ b forces p = a or p = b.
 
@@ -698,7 +698,7 @@
 
 **Remember:** Equating (a∧b)∨(a∧c)∨(b∧c) with (a∨b)∧(a∨c)∧(b∨c) defines distributivity in one visibly self-dual identity.
 
-*True by definition.* Rank \#6737. MSC 06D05 (Structure and representation theory of distributive lattices). arXiv math.RA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4331. MSC 06D05 (Structure and representation theory of distributive lattices). arXiv math.RA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A lattice is distributive, in the median form of the definition, if (a∧b)∨(a∧c)∨(b∧c) = (a∨b)∧(a∨c)∧(b∨c) for all a, b, c.
 
@@ -716,7 +716,7 @@
 
 **Remember:** Identifying free distributive terms with monotone Boolean functions or subset antichains proves finiteness with size M(n).
 
-*True by definition.* Rank \#7711. MSC 06D05 (Structure and representation theory of distributive lattices), 06B25, 05A15. arXiv math.CO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#6073. MSC 06D05 (Structure and representation theory of distributive lattices), 06B25, 05A15. arXiv math.CO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The n-th Dedekind number M(n) counts the monotone Boolean functions of n variables—equivalently, the antichains of subsets of an n-element set.
 
@@ -734,7 +734,7 @@
 
 **Remember:** A bounded distributive lattice with involutive anti-automorphism ¬ obeys De Morgan laws without x ∨ ¬x = 1.
 
-*True by definition.* Rank \#12950. MSC 06D30 (De Morgan algebras, ?ukasiewicz algebras (lattice-theoretic aspects)). arXiv math.LO, math.RA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8551. MSC 06D30 (De Morgan algebras, ?ukasiewicz algebras (lattice-theoretic aspects)). arXiv math.LO, math.RA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A De Morgan algebra is a bounded distributive lattice equipped with an involution ¬ (¬¬x = x) satisfying ¬(x ∧ y) = ¬x ∨ ¬y (equivalently, an involutive order-reversing map).
 
@@ -752,7 +752,7 @@
 
 **Remember:** Viewing ultrafilters as homomorphisms B → {0, 1} makes Stone's representation preserve ∧, ∨, and ¬ directly.
 
-*True by definition.* Rank \#123. MSC 06E15 (Stone spaces (Boolean spaces) and related structures), 03G05. arXiv math.LO, math.GN. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#912. MSC 06E15 (Stone spaces (Boolean spaces) and related structures), 03G05. arXiv math.LO, math.GN. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** An ultrafilter on a Boolean algebra is the set of elements sent to 1 by a homomorphism to the two-element Boolean algebra. Equivalently, it is a filter that is maximal among the filters that omit 0.
 
@@ -770,7 +770,7 @@
 
 **Remember:** Requiring atoms a &gt; 0 with nothing below excludes 0, making finite Boolean algebras power sets of their atoms.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#1001. MSC 06E05 (Structure theory of Boolean algebras), 06B05. arXiv math.CO, math.LO. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples. Confidence: medium.* Rank \#274. MSC 06E05 (Structure theory of Boolean algebras), 06B05. arXiv math.CO, math.LO. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** In a partially ordered set with least element 0, an atom is an element a &gt; 0 with nothing strictly between 0 and a. Atoms play the part of singletons, and 0, like the empty set, is not one.
 
@@ -788,7 +788,7 @@
 
 **Remember:** Using meet as product and symmetric difference as sum turns Boolean algebras into rings with the exact same ideals.
 
-*Makes the theorem clean to state or prove.* Rank \#1246. MSC 06E20 (Ring-theoretic properties of Boolean algebras), 06E15. arXiv math.CO, math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#430. MSC 06E20 (Ring-theoretic properties of Boolean algebras), 06E15. arXiv math.CO, math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Boolean ring of a Boolean algebra has meet as multiplication and symmetric difference, x + y = (x ∧ ¬y) ∨ (¬x ∧ y), as addition. In this ring, x ∨ y = x + y + xy, and y ≤ x exactly when y = xy.
 
@@ -806,7 +806,7 @@
 
 **Remember:** Defining ultrafilters as maximal proper filters lets Zorn's lemma extend every proper filter into an ultrafilter.
 
-*True by definition.* Rank \#1298. MSC 06E05 (Structure theory of Boolean algebras), 03E25. arXiv math.LO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#2027. MSC 06E05 (Structure theory of Boolean algebras), 03E25. arXiv math.LO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** An ultrafilter is a proper filter, an upward-closed set closed under pairwise meets that contains 1 but not 0, that no larger proper filter contains.
 
@@ -822,7 +822,7 @@
 
 **Remember:** In a bounded distributive lattice, meeting with complements proves uniqueness, making ¬ a single operation.
 
-*Rules out counterexamples.* Rank \#2755. MSC 06E05 (Structure theory of Boolean algebras), 06B05. arXiv math.CO, math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Rules out counterexamples.* Rank \#5869. MSC 06E05 (Structure theory of Boolean algebras), 06B05. arXiv math.CO, math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A bounded lattice has a least element 0 and a greatest element 1. A complement of a is an element b with a ∧ b = 0 and a ∨ b = 1. A lattice is distributive if x ∧ (y ∨ z) = (x ∧ y) ∨ (x ∧ z) for all x, y and z.
 
@@ -838,7 +838,7 @@
 
 **Remember:** A prime filter contains x or ¬x from x ∨ ¬x = 1, so any larger filter hits x ∧ ¬x = 0 and ceases to be proper.
 
-*Rules out counterexamples.* Rank \#4243. MSC 06E05 (Structure theory of Boolean algebras). arXiv math.LO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#5003. MSC 06E05 (Structure theory of Boolean algebras). arXiv math.LO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A proper filter of a lattice is an upward-closed set, closed under pairwise meets, that contains 1 but not 0. It is prime if it contains x or y whenever it contains x ∨ y.
 
@@ -854,7 +854,7 @@
 
 **Remember:** In a Boolean ring (x² = x), x ∨ y = x + y + xy absorbs both x and y, making every finitely generated ideal principal.
 
-*True by definition.* Rank \#5181. MSC 06E20 (Ring-theoretic properties of Boolean algebras), 06E05. arXiv math.LO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5217. MSC 06E20 (Ring-theoretic properties of Boolean algebras), 06E05. arXiv math.LO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Boolean ring is a ring with x² = x for every x. The join of two elements x and y of a Boolean ring is x ∨ y = x + y + xy.
 
@@ -872,7 +872,7 @@
 
 **Remember:** Each full literal conjunction picks one truth-table row, so joining true rows uniquely represents any Boolean function.
 
-*True by definition.* Rank \#5861. MSC 06E30 (Boolean functions), 03B05, 97E30. arXiv math.LO, cs.LO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#531. MSC 06E30 (Boolean functions), 03B05, 97E30. arXiv math.LO, cs.LO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A minterm in k Boolean variables is a conjunction containing every variable either unnegated or negated. The full (canonical) disjunctive normal form of a Boolean function f: {0, 1}<sup>k</sup> → {0, 1} is the disjunction of all minterms on which f evaluates to 1.
 
@@ -890,7 +890,7 @@
 
 **Remember:** Realizing the free Boolean algebra on n generators as truth tables {0,1}ⁿ → {0,1} makes its size 2<sup>(2ⁿ)</sup> obvious.
 
-*True by definition. Confidence: medium.* Rank \#7778. MSC 06E05 (Structure theory of Boolean algebras), 03G05. arXiv math.LO, math.RA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition. Confidence: medium.* Rank \#4547. MSC 06E05 (Structure theory of Boolean algebras), 03G05. arXiv math.LO, math.RA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A truth table on n inputs is a function from {0,1}ⁿ to {0,1}. For finite n, the free Boolean algebra on n generators is the algebra of all truth tables on n inputs, with pointwise operations. Its generators are the n coordinate projections.
 
@@ -906,7 +906,7 @@
 
 **Remember:** Defining ∂f/∂x<sub>i</sub> as the XOR of the x<sub>i</sub> = 0 and x<sub>i</sub> = 1 cofactors outputs 1 precisely when flipping x<sub>i</sub> changes f.
 
-*True by definition.* Rank \#7839. MSC 06E30 (Boolean functions), 94D10. arXiv math.CO, cs.DM. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#1041. MSC 06E30 (Boolean functions), 94D10. arXiv math.CO, cs.DM. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Boolean derivative of a k-ary Boolean function f with respect to variable x<sub>i</sub> is the (k − 1)-ary function ∂f/∂x<sub>i</sub> = f\|<sub>x<sub>i</sub>=0</sub> ⊕ f\|<sub>x<sub>i</sub>=1</sub>, the exclusive-OR of its two Shannon cofactors.
 
@@ -924,7 +924,7 @@
 
 **Remember:** Requiring some aⁿ &gt; b for all a, b &gt; e rules out infinitesimals, embedding a linearly ordered group into (ℝ, +).
 
-*Rules out counterexamples.* Rank \#1744. MSC 06F15 (Ordered groups). arXiv math.GR. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#5158. MSC 06F15 (Ordered groups). arXiv math.GR. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A linearly ordered group (G, ·, ≤) is Archimedean if for every a, b &gt; e there exists a positive integer n with b &lt; aⁿ, ruling out infinitesimal and infinitely large elements.
 
@@ -942,7 +942,7 @@
 
 **Remember:** Defining x ≤ y by y − x ∈ P puts compatible ring orders in bijection with pointed subsets closed under + and ·.
 
-*True by definition.* Rank \#5248. MSC 06F25 (Ordered rings, algebras, modules), 13J25. arXiv math.RA. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#4241. MSC 06F25 (Ordered rings, algebras, modules), 13J25. arXiv math.RA. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A partially ordered ring (A, +, ·, ≤) has a partial order preserved by addition and positive multiplication (0 ≤ x, 0 ≤ y ⇒ 0 ≤ xy). Its positive cone P = {x ∈ A : 0 ≤ x} satisfies 0 ∈ P, P ∩ (−P) = {0}, P + P ⊆ P, and P · P ⊆ P.
 
@@ -960,7 +960,7 @@
 
 **Remember:** Generating a topology from open rays {x : a &lt; x} and {x : x &lt; b} makes any total order completely normal Hausdorff.
 
-*True by definition.* Rank \#5921. MSC 06F30 (Ordered topological structures), 54F05. arXiv math.GN. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#1632. MSC 06F30 (Ordered topological structures), 54F05. arXiv math.GN. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** On a totally ordered set X, the order topology is generated by the subbase of open rays {x ∈ X : a &lt; x} and {x ∈ X : x &lt; b} for all a, b ∈ X, giving a base of open intervals (a, b) and rays.
 
@@ -978,7 +978,7 @@
 
 **Remember:** Left translation invariance turns 1 &lt; g into 1 &lt; g &lt; g² &lt; … &lt; g<sup>n</sup>, immediately forbidding nontrivial finite-order elements.
 
-*Rules out counterexamples.* Rank \#6797. MSC 06F15 (Ordered groups), 20F60. arXiv math.GR. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#6502. MSC 06F15 (Ordered groups), 20F60. arXiv math.GR. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A group G is left-ordered if it carries a total order ≤ preserved by left multiplication: a ≤ b implies ca ≤ cb for all a, b, c ∈ G. It is bi-ordered if ≤ is preserved on both sides.
 
@@ -996,7 +996,7 @@
 
 **Remember:** Two-sided monotonicity makes multiplication a bifunctor, turning every pomonoid into a thin monoidal category.
 
-*True by definition.* Rank \#8574. MSC 06F05 (Ordered semigroups and monoids), 18M05. arXiv math.CT, math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8402. MSC 06F05 (Ordered semigroups and monoids), 18M05. arXiv math.CT, math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An ordered semigroup (S, ·, ≤) is a semigroup with a partial order compatible with multiplication: x ≤ y implies z · x ≤ z · y and x · z ≤ y · z. When S has an identity element 1, it is a partially ordered monoid (pomonoid).
 
@@ -1014,7 +1014,7 @@
 
 **Remember:** Translation invariance encodes a ≤ b as −a + b ∈ G⁺, reducing group partial orders to four positive-cone axioms.
 
-*True by definition.* Rank \#9614. MSC 06F15 (Ordered groups). arXiv math.GR, math.RA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7737. MSC 06F15 (Ordered groups). arXiv math.GR, math.RA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A partially ordered group is a group with a translation-invariant partial order ≤. Its positive cone is G⁺ = {x ∈ G : 0 ≤ x}, a conjugation-invariant submonoid satisfying G⁺ ∩ (−G⁺) = {0}.
 
@@ -1032,7 +1032,7 @@
 
 **Remember:** Forbidding infinite descending chains and antichains keeps the induced quasi-order on subsets well-founded.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#2327. MSC 06A07 (Combinatorics of partially ordered sets), 03E05. arXiv math.CO, math.LO. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Rules out counterexamples. Confidence: medium.* Rank \#5407. MSC 06A07 (Combinatorics of partially ordered sets), 03E05. arXiv math.CO, math.LO. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A well-quasi-order is a reflexive, transitive relation ≤ in which every infinite sequence x₁, x₂, … has indices i &lt; j with xᵢ ≤ xⱼ. So it has no infinite strictly descending sequence and no infinite antichain.
 
@@ -1048,7 +1048,7 @@
 
 **Remember:** Writing ζ = δ + η makes μ = (δ + η)⁻¹ = ∑ (−1)ᵏ ηᵏ count signed chains—Philip Hall's theorem.
 
-*True by definition.* Rank \#5483. MSC 06A11 (Algebraic aspects of posets), 06A07. arXiv math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5894. MSC 06A11 (Algebraic aspects of posets), 06A07. arXiv math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Möbius function μ of a finite poset is the inverse of the matrix ζ = δ + η, whose rows and columns are indexed by the elements. Here δ is the identity matrix, and η(x, y) = 1 exactly when x &lt; y, else 0.
 
@@ -1069,7 +1069,7 @@
 
 **Remember:** When every chain has a supremum, any inflationary map f(x) ≥ x climbs to a fixed point without the axiom of choice.
 
-*Makes the theorem clean to state or prove.* Rank \#7040. MSC 06A06 (Partial orders, general), 03E25. arXiv math.LO, math.CO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#9083. MSC 06A06 (Partial orders, general), 03E25. arXiv math.LO, math.CO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A partially ordered set is chain complete if every chain, a totally ordered subset, has a least upper bound. A map f is inflationary if f(x) ≥ x for every x, so iterating f only climbs.
 
@@ -1088,7 +1088,7 @@
 
 **Remember:** Taking finite chains as simplices builds the order complex, turning Möbius values into Euler characteristics.
 
-*Makes the theorem clean to state or prove.* Rank \#9827. MSC 06A11 (Algebraic aspects of posets). arXiv math.CO, math.AT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#12665. MSC 06A11 (Algebraic aspects of posets). arXiv math.CO, math.AT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The order complex Δ(P) of a poset P is the abstract simplicial complex whose vertices are the elements of P and whose simplices are the finite nonempty chains of P.
 
@@ -1107,7 +1107,7 @@
 
 **Remember:** Balanced even and odd ranks in every interval extend Dehn–Sommerville h-vector symmetry beyond polytopes.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11661. MSC 06A07 (Combinatorics of partially ordered sets), 52B05. arXiv math.CO. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#6278. MSC 06A07 (Combinatorics of partially ordered sets), 52B05. arXiv math.CO. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A finite graded poset with a bottom and a top is Eulerian if every nontrivial closed interval has equally many even-rank and odd-rank elements.
 
@@ -1125,7 +1125,7 @@
 
 **Remember:** Requiring cover operators to satisfy DU − UD = I forces exactly n! up-down paths of length n from bottom.
 
-*True by definition.* Rank \#12558. MSC 06A07 (Combinatorics of partially ordered sets), 05A19. arXiv math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#12523. MSC 06A07 (Combinatorics of partially ordered sets), 05A19. arXiv math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A graded poset with a least element and finite ranks is 1-differential if DU − UD is the identity. Here U sends each element to the formal sum of the elements covering it, and D sends it to the sum of the elements it covers.
 
@@ -1143,7 +1143,7 @@
 
 **Remember:** Using only Scott-continuous self-maps bypasses Cantor's obstruction and builds D∞ ≅ \[D∞ → D∞\] for λ-calculus.
 
-*Makes the theorem clean to state or prove.* Rank \#587. MSC 06B35 (Continuous lattices and posets, applications), 03B40, 18C50. arXiv cs.LO, math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#4105. MSC 06B35 (Continuous lattices and posets, applications), 03B40, 18C50. arXiv cs.LO, math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A map between complete lattices is Scott-continuous if it preserves order and suprema of directed sets. The function space \[D → D\] of a complete lattice D is the set of Scott-continuous maps from D to itself, ordered pointwise.
 
@@ -1161,7 +1161,7 @@
 
 **Remember:** Preserving directed joins makes the supremum of iterates fⁿ(⊥) the least fixed point (Kleene's theorem).
 
-*True by definition.* Rank \#821. MSC 06B35 (Continuous lattices and posets, applications), 47H10, 68Q55. arXiv cs.LO, math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#3269. MSC 06B35 (Continuous lattices and posets, applications), 47H10, 68Q55. arXiv cs.LO, math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A directed set is nonempty and holds an upper bound of any two members. In a directed-complete partial order, every directed set has a least upper bound. A map f is Scott-continuous if it preserves order and least upper bounds of directed sets.
 
@@ -1177,7 +1177,7 @@
 
 **Remember:** Congruence distributivity lets ultrafilters lift the monolith, forcing every subdirect irreducible of V(K) into HSP<sub>U</sub>(K).
 
-*Makes the theorem clean to state or prove.* Rank \#1459. MSC 06B20 (Varieties of lattices), 08B10. arXiv math.LO. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#8142. MSC 06B20 (Varieties of lattices), 08B10. arXiv math.LO. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** An algebra A is subdirectly irreducible if Con A has a least non-identity congruence (a monolith). A variety V is congruence-distributive if Con A is a distributive lattice for every A in V—which holds automatically for every variety of lattices.
 
@@ -1195,7 +1195,7 @@
 
 **Remember:** Scott-open up-sets meet any directed set joining into them, equating continuity with directed-join preservation.
 
-*True by definition. Confidence: medium.* Rank \#1509. MSC 06B35 (Continuous lattices and posets, applications), 54H12, 18B35. arXiv math.GN, cs.LO. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition. Confidence: medium.* Rank \#1430. MSC 06B35 (Continuous lattices and posets, applications), 54H12, 18B35. arXiv math.GN, cs.LO. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A subset of a preorder is Scott-open if it is upward closed and cannot be reached only in the limit. So any directed set whose join exists and lies in it already has a member in it. A directed set is nonempty and holds an upper bound of each pair of members.
 
@@ -1213,7 +1213,7 @@
 
 **Remember:** Taking subsets equal to lower bounds of their upper bounds embeds any poset into its smallest complete lattice.
 
-*Makes the theorem clean to state or prove.* Rank \#1928. MSC 06B23 (Complete lattices, completions), 06A15. arXiv math.CO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#6916. MSC 06B23 (Complete lattices, completions), 06A15. arXiv math.CO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a subset A of a partially ordered set, take its set of upper bounds, then the set of lower bounds of that. The Dedekind–MacNeille completion is the set of all A that equal this double set, ordered by inclusion.
 
@@ -1231,7 +1231,7 @@
 
 **Remember:** Pairing maximal object extents with shared attribute intents turns any relation into a complete lattice, capturing all.
 
-*True by definition.* Rank \#2382. MSC 06B15 (Representation theory of lattices), 06B23, 68T30. arXiv math.CO, cs.AI. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#4107. MSC 06B15 (Representation theory of lattices), 06B23, 68T30. arXiv math.CO, cs.AI. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A formal context is a binary incidence relation between a set of objects and a set of attributes. A formal concept is a pair (A, B) where B is the set of all attributes shared by objects in A and A is the set of all objects possessing every attribute in B, ordered by inclusion of extents A.
 
@@ -1249,7 +1249,7 @@
 
 **Remember:** Defining compact elements via finite subcovers of joins makes finitely generated congruences purely lattice-theoretic.
 
-*True by definition.* Rank \#3697. MSC 06B10 (Lattice ideals, congruence relations), 08A30. arXiv math.LO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#7531. MSC 06B10 (Lattice ideals, congruence relations), 08A30. arXiv math.LO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In a complete lattice, an element c is compact if whenever c ≤ ⋁S, there is a finite subset F ⊆ S with c ≤ ⋁F. A complete lattice is algebraic if every element is a join of compact elements.
 
@@ -1267,7 +1267,7 @@
 
 **Remember:** Congruences respect ∧ and ∨, so the median polynomial forces Con(L) to be distributive even when L is not.
 
-*True by definition.* Rank \#4478. MSC 06B10 (Lattice ideals, congruence relations), 08B10. arXiv math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8640. MSC 06B10 (Lattice ideals, congruence relations), 08B10. arXiv math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A congruence on a lattice L is an equivalence relation compatible with meet and join. Ordered by inclusion, all congruences on L form the complete lattice Con(L).
 
@@ -1285,7 +1285,7 @@
 
 **Remember:** Requiring every element to be a join of compact elements pins down exactly the congruence lattices of algebras.
 
-*Makes the theorem clean to state or prove.* Rank \#5539. MSC 06B15 (Representation theory of lattices), 06B10, 08A30. arXiv math.LO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#10198. MSC 06B15 (Representation theory of lattices), 06B10, 08A30. arXiv math.LO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** An algebraic lattice is a complete lattice in which every element is the join of the compact elements below it; equivalently, it is isomorphic to the ideal lattice of its join-semilattice of compact elements.
 
@@ -1303,7 +1303,7 @@
 
 **Remember:** Ordering directed lower sets (ideals) by inclusion makes any monotone map into a dcpo extend uniquely by joins.
 
-*True by definition.* Rank \#6170. MSC 06B35 (Continuous lattices and posets, applications), 06A06. arXiv cs.LO, math.LO. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#8583. MSC 06B35 (Continuous lattices and posets, applications), 06A06. arXiv cs.LO, math.LO. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** An ideal of a poset is a nonempty lower set in which any two members have an upper bound inside the set. The principal ideal of x is the set of elements at or below x. A Scott-continuous map between directed-complete orders, where every directed set has a join, preserves order and joins of directed sets.
 
@@ -1321,7 +1321,7 @@
 
 **Remember:** Refining the Scott topology with lower-topology complements turns continuous lattices into compact Hausdorff spaces.
 
-*Makes the theorem clean to state or prove.* Rank \#8083. MSC 06B30 (Topological lattices), 06B35, 54F05. arXiv math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#12054. MSC 06B30 (Topological lattices), 06B35, 54F05. arXiv math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** On a poset P, the lower topology is generated by the subbasis of complements of principal filters ↑x. The Lawson topology on P is the smallest common refinement of the Scott topology and the lower topology.
 
@@ -1339,7 +1339,7 @@
 
 **Remember:** Equational axioms put lattices in a Birkhoff variety, guaranteeing free lattices on every nonempty generator set.
 
-*True by definition.* Rank \#8823. MSC 06B25 (Free lattices, projective lattices, word problems), 08B20. arXiv math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8033. MSC 06B25 (Free lattices, projective lattices, word problems), 08B20. arXiv math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A lattice is a set with two operations, meet ∧ and join ∨, that are associative, commutative and idempotent. They also satisfy the absorption laws a ∧ (a ∨ b) = a = a ∨ (a ∧ b).
 
@@ -1357,7 +1357,7 @@
 
 **Remember:** Preserving directed joins lets pairwise upper bounds collapse double joins, so separate Scott continuity is joint.
 
-*True by definition.* Rank \#9887. MSC 06B35 (Continuous lattices and posets, applications), 68Q55. arXiv cs.LO, math.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*True by definition.* Rank \#10367. MSC 06B35 (Continuous lattices and posets, applications), 68Q55. arXiv cs.LO, math.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A directed set is a nonempty set that contains an upper bound of any two of its members. A partial order is directed-complete if every directed set has a join. A map between directed-complete partial orders is Scott continuous if it preserves order and joins of directed sets.
 
@@ -1375,7 +1375,7 @@
 
 **Remember:** Dropping commutativity and modding out Green's relation x D y turns every skew lattice into a lattice of rectangular bands.
 
-*Makes the theorem clean to state or prove.* Rank \#10986. MSC 06B75 (Generalizations of lattices), 06B05. arXiv math.RA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#12710. MSC 06B75 (Generalizations of lattices), 06B05. arXiv math.RA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A skew lattice (S, ∧, ∨) has two associative, idempotent binary operations linked by two-sided absorption identities without requiring commutativity. Green's equivalence D sets x D y when x ∧ y ∧ x = x and y ∧ x ∧ y = y; a single D-class is called rectangular.
 
@@ -1393,7 +1393,7 @@
 
 **Remember:** Defining w ≤\~ v inductively on lattice words decides equivalence and constructs free lattices by quotienting.
 
-*True by definition.* Rank \#11698. MSC 06B25 (Free lattices, projective lattices, word problems). arXiv math.RA, math.LO. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#10982. MSC 06B25 (Free lattices, projective lattices, word problems). arXiv math.RA, math.LO. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** On lattice words W(X) over generators X, define w ≤\~ v inductively by the four join/meet rules (e.g., w₁ ∨ w₂ ≤\~ v iff both wᵢ ≤\~ v; w₁ ∧ w₂ ≤\~ v iff some wᵢ ≤\~ v; and dually for v), with w \~ v when w ≤\~ v and v ≤\~ w.
 
@@ -1411,7 +1411,7 @@
 
 **Remember:** A left adjoint to ideal joins s: Idl(L) → L immediately exhibits every continuous lattice as an ideal retract.
 
-*True by definition.* Rank \#12857. MSC 06B35 (Continuous lattices and posets, applications), 06B23. arXiv math.RA, cs.LO. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#11866. MSC 06B35 (Continuous lattices and posets, applications), 06B23. arXiv math.RA, cs.LO. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** An ideal of a complete lattice is a nonempty directed lower set, and s sends each ideal to its join. The lattice is continuous if s has a left adjoint t, meaning t(a) ⊆ I exactly when a ≤ s(I).
 
@@ -1432,7 +1432,7 @@
 
 **Remember:** Finite atomistic upper-semimodular lattices match simple matroids bijectively, turning rank into chain length.
 
-*Makes the theorem clean to state or prove.* Rank \#1550. MSC 06C10 (Semimodular lattices, geometric lattices), 05B35, 51D25. arXiv math.CO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#4719. MSC 06C10 (Semimodular lattices, geometric lattices), 05B35, 51D25. arXiv math.CO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A geometric lattice is a finite upper-semimodular lattice that is atomistic, meaning every element is a join of atoms (elements covering 0).
 
@@ -1450,7 +1450,7 @@
 
 **Remember:** Requiring a = axa produces idempotent generators ax, making principal right ideals a complemented modular lattice.
 
-*Makes the theorem clean to state or prove.* Rank \#2442. MSC 06C20 (Complemented modular lattices, continuous geometries), 16E50, 51D30. arXiv math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#5482. MSC 06C20 (Complemented modular lattices, continuous geometries), 16E50, 51D30. arXiv math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A ring R is von Neumann regular if for every a ∈ R there exists x ∈ R satisfying a = axa.
 
@@ -1468,7 +1468,7 @@
 
 **Remember:** A maximal chain of modular elements stratifies a geometric lattice so its characteristic polynomial splits linearly.
 
-*Makes the theorem clean to state or prove.* Rank \#7106. MSC 06C10 (Semimodular lattices, geometric lattices), 05E45. arXiv math.CO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#11321. MSC 06C10 (Semimodular lattices, geometric lattices), 05E45. arXiv math.CO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A graded lattice is supersolvable if it possesses a maximal chain 0 = x<sub>0</sub> &lt; x<sub>1</sub> &lt; … &lt; x<sub>n</sub> = 1 of modular elements (an M-chain), modeled on the chief series of a supersolvable group.
 
@@ -1486,7 +1486,7 @@
 
 **Remember:** Complementing every lower interval \[0, b\] ties congruences to ideals, realizing every finite distributive Con L.
 
-*Makes the theorem clean to state or prove.* Rank \#7171. MSC 06C15 (Complemented lattices, orthocomplemented lattices and posets), 06B10. arXiv math.LO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#12134. MSC 06C15 (Complemented lattices, orthocomplemented lattices and posets), 06B10. arXiv math.LO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A lattice with least element 0 is sectionally complemented if for every pair a ≤ b there exists x with a ∨ x = b and a ∧ x = 0.
 
@@ -1504,7 +1504,7 @@
 
 **Remember:** Defining modular pairs by one half of the diamond isomorphism makes their symmetry equivalent to finite semimodularity.
 
-*Makes the theorem clean to state or prove.* Rank \#8873. MSC 06C05 (Modular lattices, Desarguesian lattices), 06C10. arXiv math.CO. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#11870. MSC 06C05 (Modular lattices, Desarguesian lattices), 06C10. arXiv math.CO. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A pair (a, b) in a lattice is a modular pair if (x ∨ a) ∧ b = x for every x with a ∧ b ≤ x ≤ b. A lattice is M-symmetric if whenever (a, b) is a modular pair, so is (b, a).
 
@@ -1522,7 +1522,7 @@
 
 **Remember:** Restricting modularity to a ≤ c ⇒ c = a ∨ (a⊥ ∧ c) captures orthogonal splits of closed Hilbert subspaces.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#8927. MSC 06C15 (Complemented lattices, orthocomplemented lattices and posets), 03G12, 51D25. arXiv math.LO, quant-ph. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11078. MSC 06C15 (Complemented lattices, orthocomplemented lattices and posets), 03G12, 51D25. arXiv math.LO, quant-ph. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An orthocomplemented lattice has an order-reversing map a ↦ a⊥ with a⊥⊥ = a that sends each element to a complement. It is orthomodular if a ≤ c implies c = a ∨ (a⊥ ∧ c), the modular law with b = a⊥. So the larger element splits into the smaller one and its orthogonal part.
 
@@ -1540,7 +1540,7 @@
 
 **Remember:** Modularity turns any diamond into double complements, so uniquely complemented modular lattices are Boolean.
 
-*True by definition.* Rank \#13004. MSC 06C05 (Modular lattices, Desarguesian lattices), 01A60. arXiv math.CO, math.HO. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#11204. MSC 06C05 (Modular lattices, Desarguesian lattices), 01A60. arXiv math.CO, math.HO. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A lattice is modular if (a ∨ z) ∧ b = a ∨ (z ∧ b) whenever a ≤ b. A complement of x is an element that meets x at the bottom element and joins x at the top element.
 
@@ -1558,7 +1558,7 @@
 
 **Remember:** Defining Heyting implication by x ∧ y ≤ z iff y ≤ x ⇒ z makes x ∧ − a left adjoint, forcing distributivity.
 
-*True by definition.* Rank \#611. MSC 06D20 (Heyting algebras (lattice-theoretic aspects)), 03G10. arXiv math.LO, math.RA. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#977. MSC 06D20 (Heyting algebras (lattice-theoretic aspects)), 03G10. arXiv math.LO, math.RA. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A Heyting algebra is a bounded lattice with an implication ⇒ such that x ∧ y ≤ z exactly when y ≤ x ⇒ z.
 
@@ -1574,7 +1574,7 @@
 
 **Remember:** Separating x ≰ y by clopen up-sets in a compact poset makes bounded distributive lattices dual to Priestley spaces.
 
-*Makes the theorem clean to state or prove.* Rank \#633. MSC 06D50 (Lattices and duality), 06D05, 06F30. arXiv math.CO, math.GN. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#3695. MSC 06D50 (Lattices and duality), 06D05, 06F30. arXiv math.CO, math.GN. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A Priestley space is a compact space with a partial order that satisfies a separation condition. Whenever x is not below y, some clopen up-set contains x but not y. A clopen up-set is both closed and open and contains everything above each of its members.
 
@@ -1592,7 +1592,7 @@
 
 **Remember:** Prime filters as lattice maps L → {0, 1} make a ↦ U(a) an isomorphism onto compact opens of a spectral space.
 
-*True by definition.* Rank \#1128. MSC 06D50 (Lattices and duality), 06D05, 54H10. arXiv math.GN, math.CT. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#5284. MSC 06D50 (Lattices and duality), 06D05, 54H10. arXiv math.GN, math.CT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Let L be a distributive lattice with least element 0 and greatest element 1. A prime filter of L is a subset F that contains 1 but not 0, contains every element above one of its members, contains a ∧ b when it contains a and b, and contains a or b when it contains a ∨ b. Equivalently, F is the set of elements that a lattice map L → {0, 1} sends to 1. The spectrum Spec(L) is the set of prime filters, with the sets U(a) = {F : a ∈ F} as a basis of open sets.
 
@@ -1610,7 +1610,7 @@
 
 **Remember:** Distributing finite meets over arbitrary joins makes joining {y : x ∧ y ≤ z} supply Heyting implication.
 
-*True by definition.* Rank \#2971. MSC 06D22 (Frames, locales), 18F70. arXiv math.GN, math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#3731. MSC 06D22 (Frames, locales), 18F70. arXiv math.GN, math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A frame is a complete lattice in which meeting with x distributes over every join. That is, x ∧ ⋁S = ⋁{x ∧ s : s ∈ S} for every x and every subset S.
 
@@ -1626,7 +1626,7 @@
 
 **Remember:** Distributivity splits elements below a join of ideals, making Idl(L) satisfy infinite meet-over-join distributivity.
 
-*Rules out counterexamples.* Rank \#3749. MSC 06D22 (Frames, locales), 06B10, 06D05. arXiv math.CT, math.GN. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Rules out counterexamples.* Rank \#8998. MSC 06D22 (Frames, locales), 06B10, 06D05. arXiv math.CT, math.GN. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A lattice is a partially ordered set with a least element ⊥, a greatest element ⊤, and, for any two elements, a join a ∨ b (least upper bound) and a meet a ∧ b (greatest lower bound). It is distributive if a ∧ (b ∨ c) = (a ∧ b) ∨ (a ∧ c) always holds. An ideal of a lattice L is a subset that contains ⊥, contains every element below one of its members, and contains a ∨ b whenever it contains a and b (Definition 4.6). The ideals, ordered by inclusion, form Idl(L).
 
@@ -1644,7 +1644,7 @@
 
 **Remember:** When compact elements close under finite meets and generate a frame, prime filters make the frame spatial.
 
-*Rules out counterexamples.* Rank \#3807. MSC 06D22 (Frames, locales), 18F70. arXiv math.CT, math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#8285. MSC 06D22 (Frames, locales), 18F70. arXiv math.CT, math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A frame is a lattice in which every family has a join and finite meets distribute over arbitrary joins: a ∧ ⋁bᵢ = ⋁(a ∧ bᵢ). An element c is compact if c ≤ ⋁bᵢ implies that c lies below the join of finitely many of the bᵢ. A frame is coherent if every element is a join of compact elements and the compact elements are closed under finite meets, including the empty meet ⊤ (Recollection 2.21). A point of a frame F is a map F → {0, 1} that keeps finite meets and all joins.
 
@@ -1663,7 +1663,7 @@
 
 **Remember:** Using completely prime filters as frame points makes every irreducible closed set the closure of one unique point.
 
-*True by definition.* Rank \#4544. MSC 06D22 (Frames, locales), 54D10. arXiv math.GN. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#4926. MSC 06D22 (Frames, locales), 54D10. arXiv math.GN. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The spectrum of a frame, a complete lattice whose finite meets distribute over arbitrary joins, has as points its completely prime filters. These are upper sets containing 1, closed under binary meets, that contain some term of each join they contain. The open sets are the sets Uₐ of points containing a, for each a.
 
@@ -1681,7 +1681,7 @@
 
 **Remember:** A unique penultimate element p yields a least filter {p, 1}, forcing subdirect irreducibility and blocking finite models.
 
-*Rules out counterexamples.* Rank \#6222. MSC 06D20 (Heyting algebras (lattice-theoretic aspects)), 03G25. arXiv math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#4999. MSC 06D20 (Heyting algebras (lattice-theoretic aspects)), 03G25. arXiv math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Heyting algebra H is topped (well-connected with a penultimate element) if H \\ {1} has a greatest element p. Any Heyting algebra can be made topped by adjoining a fresh top element strictly above all existing elements.
 
@@ -1699,7 +1699,7 @@
 
 **Remember:** A meet-preserving closure j on a frame turns its fixed points into a quotient frame, classifying sublocales.
 
-*True by definition.* Rank \#6289. MSC 06D22 (Frames, locales), 18F70. arXiv math.GN, math.CT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#7058. MSC 06D22 (Frames, locales), 18F70. arXiv math.GN, math.CT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A frame is a complete lattice whose finite meets distribute over arbitrary joins. A nucleus on a frame is a map j that preserves binary meets and satisfies a ≤ j(a) = j(j(a)).
 
@@ -1715,7 +1715,7 @@
 
 **Remember:** Ternary median axioms forget orientation; fixing any 0 and 1 with ⟨0, x, 1⟩ = x restores a distributive lattice.
 
-*Makes the theorem clean to state or prove.* Rank \#6346. MSC 06D75 (Other generalizations of distributive lattices), 06D05. arXiv math.CO. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#9820. MSC 06D75 (Other generalizations of distributive lattices), 06D05. arXiv math.CO. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A median algebra is a set with a ternary operation ⟨x, y, z⟩ obeying majority ⟨x, y, y⟩ = y, full symmetry in its arguments, and the associative-distributive law ⟨⟨x, w, y⟩, w, z⟩ = ⟨x, w, ⟨y, w, z⟩⟩.
 
@@ -1733,7 +1733,7 @@
 
 **Remember:** Imposing x\* ∨ x\*\* = 1 on a pseudocomplemented distributive lattice makes its Boolean skeleton closed under ∨.
 
-*True by definition.* Rank \#7232. MSC 06D15 (Pseudocomplemented lattices), 06D30. arXiv math.LO. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#11232. MSC 06D15 (Pseudocomplemented lattices), 06D30. arXiv math.LO. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A Stone algebra is a pseudocomplemented distributive lattice L satisfying the Stone identity x\* ∨ x\*\* = 1 (equivalently (x ∧ y)\* = x\* ∨ y\* or (x ∨ y)\*\* = x\*\* ∨ y\*\*). Its skeleton is S(L) = {x\* : x ∈ L}.
 
@@ -1751,7 +1751,7 @@
 
 **Remember:** Replacing choice functions by crosscuts meeting every set in S states complete distributivity without the Axiom of Choice.
 
-*Makes the theorem clean to state or prove.* Rank \#8137. MSC 06D10 (Complete distributivity), 03E25. arXiv math.LO. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#8839. MSC 06D10 (Complete distributivity), 03E25. arXiv math.LO. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** For a family S of subsets of a complete lattice L, its crosscut family S<sup>\#</sup> consists of all subsets X ⊆ L that intersect every member of S. Constructive complete distributivity demands ⋀<sub>A∈S</sub> ⋁A = ⋁<sub>X∈S<sup>\#</sup></sub> ⋀X.
 
@@ -1769,7 +1769,7 @@
 
 **Remember:** Truncating addition to \[0, u\] in a totally ordered abelian group realizes every MV-chain, powering Chang's completeness.
 
-*Makes the theorem clean to state or prove.* Rank \#8184. MSC 06D35 (MV-algebras), 06F20. arXiv math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#10868. MSC 06D35 (MV-algebras), 06F20. arXiv math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a totally ordered abelian group G with positive element u, the interval \[0, u\] = {x ∈ G : 0 ≤ x ≤ u} becomes an MV-algebra with truncated sum x ⊕ y = min(u, x + y) and negation ¬x = u − x.
 
@@ -1787,7 +1787,7 @@
 
 **Remember:** Defining a spectral space's Hochster dual via the opposite lattice Lᵒᵖ makes X<sup>∨∨</sup> = X and reverses specialization.
 
-*True by definition.* Rank \#8983. MSC 06D50 (Lattices and duality), 54H10, 18F70. arXiv math.GN, math.AC. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#10840. MSC 06D50 (Lattices and duality), 54H10, 18F70. arXiv math.GN, math.AC. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A spectral space is a quasi-compact space (every open cover has a finite subcover) that is sober (every nonempty closed set that is not the union of two smaller closed sets is the closure of exactly one point) and whose quasi-compact open sets form a basis closed under finite intersections. Let X be one, and let L be its lattice of quasi-compact open sets. The Hochster dual X<sup>∨</sup> has the same points as X, and the complements of the quasi-compact open sets of X form a basis of its open sets. In lattice terms, X<sup>∨</sup> is the space of the opposite lattice Lᵒᵖ, which has the same elements with the order reversed (Recollection 4.8).
 
@@ -1806,7 +1806,7 @@
 
 **Remember:** Defining ¬x by b ≤ ¬x iff b ∧ x = 0 makes negation self-adjoint, immediately giving ¬(x ∨ y) = ¬x ∧ ¬y.
 
-*True by definition.* Rank \#9944. MSC 06D20 (Heyting algebras (lattice-theoretic aspects)), 03G10. arXiv math.LO. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#6367. MSC 06D20 (Heyting algebras (lattice-theoretic aspects)), 03G10. arXiv math.LO. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** In a Heyting algebra, the negation ¬x is the largest element whose meet with x is 0, so b ≤ ¬x exactly when b ∧ x = 0. This rule is symmetric: b ≤ ¬x exactly when x ≤ ¬b.
 
@@ -1822,7 +1822,7 @@
 
 **Remember:** Equipping a De Morgan algebra with separating Boolean endomorphisms ∇<sub>1</sub> ≤ … ≤ ∇<sub>n−1</sub> embeds it into powers of the n-chain.
 
-*True by definition.* Rank \#9998. MSC 06D25 (Post algebras (lattice-theoretic aspects)), 06D30, 03G20. arXiv math.LO. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#8279. MSC 06D25 (Post algebras (lattice-theoretic aspects)), 06D30, 03G20. arXiv math.LO. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** An n-valued Łukasiewicz–Moisil algebra (LM<sub>n</sub>-algebra) is a De Morgan algebra with n − 1 lattice endomorphisms ∇<sub>1</sub> ≤ … ≤ ∇<sub>n−1</sub> landing in its Boolean elements (∇<sub>j</sub> x ∨ ¬∇<sub>j</sub> x = 1) and obeying the determination principle: if ∇<sub>j</sub> x = ∇<sub>j</sub> y for all j, then x = y. Adding a chain of constants 0 = e<sub>0</sub> &lt; … &lt; e<sub>n−1</sub> = 1 gives a Post algebra of order n (our own).
 
@@ -1841,7 +1841,7 @@
 
 **Remember:** Putting x ⊕ y = u ∧ (x+y) and ¬x = u − x on \[0, u\] in a unital abelian ℓ-group gives Mundici's MV-equivalence.
 
-*Makes the theorem clean to state or prove.* Rank \#10485. MSC 06D35 (MV-algebras), 06F20. arXiv math.RA, math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#11519. MSC 06D35 (MV-algebras), 06F20. arXiv math.RA, math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An MV-algebra models many-valued Łukasiewicz logic with truncated sum ⊕, negation ¬, and 0. Given an abelian lattice-ordered group G with strong order unit u, the interval \[0, u\] becomes an MV-algebra via x ⊕ y = u ∧ (x + y) and ¬x = u − x.
 
@@ -1860,7 +1860,7 @@
 
 **Remember:** Requiring every y ≥ f(x) to lift to z ≥ x makes up-set preimages preserve Heyting implication U → V.
 
-*True by definition. Confidence: medium.* Rank \#11029. MSC 06D20 (Heyting algebras (lattice-theoretic aspects)). arXiv math.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*True by definition. Confidence: medium.* Rank \#11780. MSC 06D20 (Heyting algebras (lattice-theoretic aspects)). arXiv math.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** For upward closed sets U and V of a poset, a point x lies in the implication U → V if every member of U above x lies in V. A monotone map f has the back condition if every point above f(x) is f(z) for some z ≥ x.
 
@@ -1878,7 +1878,7 @@
 
 **Remember:** Dropping ∼∼x = x leaves a dual endomorphism ∼ whose variety unifies De Morgan, Kleene, and Stone algebras.
 
-*Makes the theorem clean to state or prove.* Rank \#11073. MSC 06D30 (De Morgan algebras, ?ukasiewicz algebras (lattice-theoretic aspects)), 06D75. arXiv math.LO. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#11692. MSC 06D30 (De Morgan algebras, ?ukasiewicz algebras (lattice-theoretic aspects)), 06D75. arXiv math.LO. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An Ockham algebra is a bounded distributive lattice L equipped with a dual endomorphism ∼: L → L satisfying ∼(x ∧ y) = ∼x ∨ ∼y, ∼(x ∨ y) = ∼x ∧ ∼y, ∼0 = 1, and ∼1 = 0.
 
@@ -1896,7 +1896,7 @@
 
 **Remember:** Defining the MV-radical as the intersection of maximal ideals makes every map to a semisimple MV-algebra factor.
 
-*True by definition.* Rank \#11355. MSC 06D35 (MV-algebras). arXiv math.CT, math.RA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#11492. MSC 06D35 (MV-algebras). arXiv math.CT, math.RA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The radical of an MV-algebra is the intersection of all its maximal proper ideals. An MV-algebra is semisimple if its radical equals {0}.
 
@@ -1914,7 +1914,7 @@
 
 **Remember:** Defining x\* = max{y : x ∧ y = 0} turns the skeleton {x\*} into a Boolean algebra under meet and (x ∨ y)\*\*.
 
-*True by definition.* Rank \#11968. MSC 06D15 (Pseudocomplemented lattices). arXiv math.LO, math.RA. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#12018. MSC 06D15 (Pseudocomplemented lattices). arXiv math.LO, math.RA. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** In a lattice with bottom 0, the pseudocomplement x\* is the greatest element satisfying x ∧ x\* = 0. The skeleton S(L) = {x\* : x ∈ L} collects all pseudocomplements (equivalently, elements with x\*\* = x).
 
@@ -1933,7 +1933,7 @@
 
 **Remember:** Every dense nucleus j(0) = 0 obeys j(a) ≤ ¬¬a, making double negation the smallest dense sublocale.
 
-*True by definition.* Rank \#12583. MSC 06D22 (Frames, locales). arXiv math.CT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#6538. MSC 06D22 (Frames, locales). arXiv math.CT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A locale is a generalized space given only by its lattice of opens. A nucleus is an order-preserving map j on the opens with a ≤ j(a) = j(j(a)) that preserves binary meets. Its fixed opens form a sublocale, which is dense when j(0) = 0, and a larger j gives a smaller sublocale.
 
@@ -1949,7 +1949,7 @@
 
 **Remember:** All up-sets of prime filters under union and intersection give a complete, completely distributive extension.
 
-*True by definition.* Rank \#12874. MSC 06D10 (Complete distributivity), 06D50. arXiv math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#6800. MSC 06D10 (Complete distributivity), 06D50. arXiv math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A prime filter of a bounded distributive lattice is a proper filter that contains a or b whenever it contains a ∨ b. The canonical extension of the lattice is the lattice of all upward closed sets of prime filters, where prime filters are ordered by inclusion. Its joins and meets are plain unions and intersections.
 
@@ -1965,7 +1965,7 @@
 
 **Remember:** Requiring the closure of every open set to be open makes unions of clopens have clopen closures, dualizing completeness.
 
-*True by definition.* Rank \#3038. MSC 06E15 (Stone spaces (Boolean spaces) and related structures), 06E10, 54G05. arXiv math.GN. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#5838. MSC 06E15 (Stone spaces (Boolean spaces) and related structures), 06E10, 54G05. arXiv math.GN. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A topological space is extremally disconnected if the closure of every open set is open. A compact Hausdorff extremally disconnected space is called a Stonean space.
 
@@ -1983,7 +1983,7 @@
 
 **Remember:** Modding out the σ-ideal of meager sets in a Stone space turns every σ-complete Boolean algebra into a quotient σ-field.
 
-*Makes the theorem clean to state or prove.* Rank \#3875. MSC 06E10 (Chain conditions, complete algebras), 28A60. arXiv math.LO. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#5266. MSC 06E10 (Chain conditions, complete algebras), 28A60. arXiv math.LO. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A σ-complete (countably complete) Boolean algebra is one in which every countable subset has a supremum and infimum; a σ-field of sets is closed under complements and countable unions.
 
@@ -2002,7 +2002,7 @@
 
 **Remember:** Arbitrary joins let a complete Boolean algebra pick valid images one generator at a time, making it injective.
 
-*Makes the theorem clean to state or prove.* Rank \#4605. MSC 06E10 (Chain conditions, complete algebras). arXiv math.LO, math.RA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#2582. MSC 06E10 (Chain conditions, complete algebras). arXiv math.LO, math.RA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Boolean algebra C is complete if every subset has a supremum (hence infimum). It is injective if every homomorphism from a subalgebra A ⊆ B into C extends to a homomorphism B → C.
 
@@ -2020,7 +2020,7 @@
 
 **Remember:** Demanding full infinite distributivity on a complete Boolean algebra forces atomicity, characterizing power sets exactly.
 
-*True by definition.* Rank \#4673. MSC 06E10 (Chain conditions, complete algebras), 06D10. arXiv math.LO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#3450. MSC 06E10 (Chain conditions, complete algebras), 06D10. arXiv math.LO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A complete Boolean algebra satisfies the general infinite distributive laws if arbitrary meets distribute over arbitrary joins (and dually): ⋀<sub>i∈I</sub> ⋁<sub>j∈J<sub>i</sub></sub> a<sub>i,j</sub> = ⋁<sub>f</sub> ⋀<sub>i∈I</sub> a<sub>i,f(i)</sub>.
 
@@ -2038,7 +2038,7 @@
 
 **Remember:** Adding a Kuratowski interior operator I to a Boolean algebra makes its open elements an arbitrary Heyting algebra.
 
-*Makes the theorem clean to state or prove.* Rank \#4734. MSC 06E25 (Boolean algebras with additional operations (diagonalizable algebras, etc.)), 06D20, 03G15. arXiv math.LO. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#3718. MSC 06E25 (Boolean algebras with additional operations (diagonalizable algebras, etc.)), 06D20, 03G15. arXiv math.LO. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** An interior algebra is a Boolean algebra equipped with a unary interior operator I satisfying I(1) = 1, I(x) ≤ x, I(I(x)) = I(x), and I(x ∧ y) = I(x) ∧ I(y); elements with I(x) = x are called open.
 
@@ -2056,7 +2056,7 @@
 
 **Remember:** Implication x ⇒ z = ¬x ∨ z is right adjoint to meeting with x, forcing meets to distribute over arbitrary joins.
 
-*True by definition.* Rank \#6408. MSC 06E10 (Chain conditions, complete algebras), 06D22. arXiv math.LO, math.RA. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#8166. MSC 06E10 (Chain conditions, complete algebras), 06D22. arXiv math.LO, math.RA. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A Boolean algebra is a distributive lattice where each x has a complement ¬x. The Boolean implication is x ⇒ z = ¬x ∨ z.
 
@@ -2072,7 +2072,7 @@
 
 **Remember:** Making every pairwise-disjoint family countable forbids uncountable descending chains in complete Boolean algebras.
 
-*True by definition.* Rank \#6472. MSC 06E10 (Chain conditions, complete algebras), 03E40. arXiv math.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*True by definition.* Rank \#3960. MSC 06E10 (Chain conditions, complete algebras), 03E40. arXiv math.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A Boolean algebra satisfies the countable chain condition (ccc) if every antichain—every family of pairwise disjoint nonzero elements (a ∧ b = 0)—is at most countable.
 
@@ -2090,7 +2090,7 @@
 
 **Remember:** Forbidding atoms splits every nonzero element, so back-and-forth makes the countable atomless algebra unique.
 
-*Rules out counterexamples.* Rank \#7294. MSC 06E05 (Structure theory of Boolean algebras), 03C15. arXiv math.LO. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#10344. MSC 06E05 (Structure theory of Boolean algebras), 03C15. arXiv math.LO. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A Boolean algebra is atomless if no nonzero element is minimal above 0; equivalently, every nonzero element splits as the disjoint join of two smaller nonzero elements.
 
@@ -2108,7 +2108,7 @@
 
 **Remember:** Viewing a Stone space as an inverse limit of finite discrete stages forces continuous finite-valued maps to factor.
 
-*True by definition. Confidence: medium.* Rank \#7356. MSC 06E15 (Stone spaces (Boolean spaces) and related structures), 54B35. arXiv math.GN. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition. Confidence: medium.* Rank \#5972. MSC 06E15 (Stone spaces (Boolean spaces) and related structures), 54B35. arXiv math.GN. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A profinite space is the limit of an inverse system of finite discrete spaces, called its stages. A clopen set is a set that is both open and closed.
 
@@ -2124,7 +2124,7 @@
 
 **Remember:** Regular open sets (U = int(cl U)) of a Stone space form the Boolean completion of its clopen algebra.
 
-*True by definition.* Rank \#8241. MSC 06E10 (Chain conditions, complete algebras). arXiv math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#6226. MSC 06E10 (Chain conditions, complete algebras). arXiv math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An open set is regular if it equals the interior of its closure. A Stone space is a compact Hausdorff space with a basis of clopen sets. A Boolean completion of a Boolean algebra is a complete Boolean algebra containing it, in which every element is a least upper bound of original elements.
 
@@ -2140,7 +2140,7 @@
 
 **Remember:** Axiomatizing a closure operator ∃ with ∃(x ∧ ∃y) = ∃x ∧ ∃y turns monadic quantification into Boolean algebra equations.
 
-*True by definition.* Rank \#9050. MSC 06E25 (Boolean algebras with additional operations (diagonalizable algebras, etc.)), 03G15, 03G05. arXiv math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#10559. MSC 06E25 (Boolean algebras with additional operations (diagonalizable algebras, etc.)), 03G15, 03G05. arXiv math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A monadic Boolean algebra is a Boolean algebra equipped with a unary quantifier operator ∃ satisfying ∃0 = 0, x ≤ ∃x, ∃(x ∨ y) = ∃x ∨ ∃y, and ∃(x ∧ ∃y) = ∃x ∧ ∃y, with universal quantifier ∀x = ¬∃¬x.
 
@@ -2158,7 +2158,7 @@
 
 **Remember:** Replacing total joins by a partial orthogonal sum a ⊕ b unifies sharp quantum projections and unsharp fuzzy effects.
 
-*Makes the theorem clean to state or prove.* Rank \#10542. MSC 06E75 (Generalizations of Boolean algebras), 06C15, 81P10. arXiv math.LO, quant-ph. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#11963. MSC 06E75 (Generalizations of Boolean algebras), 06C15, 81P10. arXiv math.LO, quant-ph. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An effect algebra (E, ⊕, 0, 1) has a partial commutative associative addition ⊕ with zero 0 and unique orthosupplement a′ satisfying a ⊕ a′ = 1, where a ⊕ 1 defined implies a = 0 (our own).
 
@@ -2176,7 +2176,7 @@
 
 **Remember:** Projecting onto principal bands generated by (λe − f)<sup>+</sup> approximates every e-dominated element by simple step combinations.
 
-*Makes the theorem clean to state or prove.* Rank \#2488. MSC 06F20 (Ordered abelian groups, Riesz groups, ordered linear spaces), 46A40. arXiv math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#7399. MSC 06F20 (Ordered abelian groups, Riesz groups, ordered linear spaces), 46A40. arXiv math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A Riesz space E has the principal projection property if every band generated by a single element is a projection band. A component of a positive element e is the projection P<sub>B</sub>(e) of e onto a projection band B.
 
@@ -2194,7 +2194,7 @@
 
 **Remember:** Embedding an ℓ-group in order-preserving chain bijections turns lattice-group laws into pointwise max and min.
 
-*Makes the theorem clean to state or prove.* Rank \#3109. MSC 06F15 (Ordered groups), 20F60. arXiv math.GR. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#5425. MSC 06F15 (Ordered groups), 20F60. arXiv math.GR. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A lattice-ordered group (ℓ-group) is a group equipped with a translation-invariant partial order that is a lattice, so every pair of elements has a join and meet.
 
@@ -2212,7 +2212,7 @@
 
 **Remember:** Setting x⁺ = x ∨ 0 and x⁻ = (−x) ∨ 0 in a Riesz space splits x = x⁺ − x⁻ uniquely and forces distributivity.
 
-*True by definition.* Rank \#3167. MSC 06F20 (Ordered abelian groups, Riesz groups, ordered linear spaces), 46A40. arXiv math.FA, math.RA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#3121. MSC 06F20 (Ordered abelian groups, Riesz groups, ordered linear spaces), 46A40. arXiv math.FA, math.RA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A Riesz space (vector lattice) is a partially ordered real vector space that is also a lattice. For each x, its positive and negative parts are x⁺ = x ∨ 0 and x⁻ = (−x) ∨ 0, with absolute value \|x\| = x ∨ (−x) = x⁺ + x⁻.
 
@@ -2230,7 +2230,7 @@
 
 **Remember:** Pairing unperforation (k·g ≥ 0 ⇒ g ≥ 0) with Riesz decomposition pinpoints exactly the direct limits of ℤ<sup>k</sup> and AF K₀ groups.
 
-*Makes the theorem clean to state or prove.* Rank \#3953. MSC 06F20 (Ordered abelian groups, Riesz groups, ordered linear spaces), 46L05. arXiv math.OA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#7725. MSC 06F20 (Ordered abelian groups, Riesz groups, ordered linear spaces), 46L05. arXiv math.OA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An ordered abelian group (G, G<sup>+</sup>) is unperforated if k·g ∈ G<sup>+</sup> for a positive integer k implies g ∈ G<sup>+</sup>. A Riesz group is an unperforated ordered abelian group with the Riesz decomposition property: 0 ≤ x ≤ ∑y<sub>i</sub> implies x = ∑x<sub>i</sub> with 0 ≤ x<sub>i</sub> ≤ y<sub>i</sub>.
 
@@ -2248,7 +2248,7 @@
 
 **Remember:** Defining bands as order-closed solid ideals makes every band B in a Dedekind-complete Riesz space split E = B ⊕ B<sup>⊥</sup>.
 
-*Makes the theorem clean to state or prove.* Rank \#4792. MSC 06F20 (Ordered abelian groups, Riesz groups, ordered linear spaces), 46A40. arXiv math.FA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#6607. MSC 06F20 (Ordered abelian groups, Riesz groups, ordered linear spaces), 46A40. arXiv math.FA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** In a Riesz space E, elements x, y are disjoint (x ⊥ y) if \|x\| ∧ \|y\| = 0. A band B is a solid subspace closed under arbitrary suprema of its positive subsets, and B is a projection band if E = B ⊕ B<sup>⊥</sup>.
 
@@ -2266,7 +2266,7 @@
 
 **Remember:** Elementwise products on subsets distribute over arbitrary unions, making the powerset the free unital quantale.
 
-*True by definition. Confidence: medium.* Rank \#9113. MSC 06F07 (Quantales). arXiv math.RA. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition. Confidence: medium.* Rank \#13259. MSC 06F07 (Quantales). arXiv math.RA. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A unital quantale is a complete lattice with an associative product with unit that distributes over all joins in each variable. The subset quantale of a monoid consists of its subsets, with unions as joins. The product of two subsets collects all products of their members, and the unit is the singleton of the monoid unit.
 
@@ -2282,7 +2282,7 @@
 
 **Remember:** Requiring rising chains in a multiplicative ideal lattice to stabilize forces finite generation and Lasker–Noether.
 
-*Makes the theorem clean to state or prove.* Rank \#9174. MSC 06F10 (Noether lattices), 13E05. arXiv math.AC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#9429. MSC 06F10 (Noether lattices), 13E05. arXiv math.AC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A ring is Noetherian if its multiplicative lattice of ideals satisfies the ascending chain condition: every increasing chain I<sub>1</sub> ⊆ I<sub>2</sub> ⊆ … stabilizes. Abstracting this ideal lattice with principal elements defines Dilworth's Noether lattices (our own).
 
@@ -2300,7 +2300,7 @@
 
 **Remember:** Axiomatizing subtraction x ∗ y induces x ≤ y iff x ∗ y = 0, unifying abelian groups, set difference, and MV-algebras.
 
-*True by definition.* Rank \#9241. MSC 06F35 (BCK-algebras, BCI-algebras), 03G25. arXiv math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#9350. MSC 06F35 (BCK-algebras, BCI-algebras), 03G25. arXiv math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A BCI-algebra (X, ∗, 0) obeys ((x ∗ y) ∗ (x ∗ z)) ∗ (z ∗ y) = 0, (x ∗ (x ∗ y)) ∗ y = 0, x ∗ x = 0, x ∗ y = y ∗ x = 0 ⇒ x = y, and x ∗ 0 = 0 ⇒ x = 0. Adding 0 ∗ x = 0 defines a BCK-algebra.
 
@@ -2318,7 +2318,7 @@
 
 **Remember:** Adjoining t ≤ x → z iff x · t ≤ z reduces x → (y → z) = (x · y) → z to associativity and commutativity of ·.
 
-*True by definition.* Rank \#10046. MSC 06F05 (Ordered semigroups and monoids). arXiv math.LO. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#11814. MSC 06F05 (Ordered semigroups and monoids). arXiv math.LO. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A commutative residuated lattice is a lattice with an associative, commutative product with unit and an implication →. The implication satisfies t ≤ x → z exactly when x · t ≤ z, so x → z is the largest t with x · t ≤ z.
 
@@ -2336,7 +2336,7 @@
 
 **Remember:** Requiring multiplication to distribute over all joins turns unital quantales into monoids in Sup with automatic residuals.
 
-*True by definition.* Rank \#10110. MSC 06F07 (Quantales), 18D20. arXiv math.CT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#12662. MSC 06F07 (Quantales), 18D20. arXiv math.CT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A quantale is a complete lattice Q with an associative multiplication ∗ that distributes over arbitrary joins in both arguments: x ∗ (⋁y<sub>i</sub>) = ⋁(x ∗ y<sub>i</sub>) and (⋁y<sub>i</sub>) ∗ x = ⋁(y<sub>i</sub> ∗ x). It is unital if ∗ has an identity element e.
 
@@ -2354,7 +2354,7 @@
 
 **Remember:** Residuals x•y ≤ z iff y ≤ x∖z iff x ≤ z/y make multiplication adjoint on both sides, preserving all joins.
 
-*True by definition.* Rank \#10607. MSC 06F05 (Ordered semigroups and monoids), 06A15. arXiv math.RA. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#12946. MSC 06F05 (Ordered semigroups and monoids), 06A15. arXiv math.RA. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A residuated lattice is a lattice with an associative multiplication • with identity and two residuals, written x∖z and z/y. They satisfy x • y ≤ z exactly when y ≤ x∖z, and exactly when x ≤ z/y.
 
@@ -2372,7 +2372,7 @@
 
 **Remember:** Order-convex neighborhood bases U = (U + C) ∩ (U − C) make squeezing 0 ≤ x\_α ≤ y\_α → 0 force x\_α → 0.
 
-*Rules out counterexamples.* Rank \#10662. MSC 06F30 (Ordered topological structures), 46A40. arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#11411. MSC 06F30 (Ordered topological structures), 46A40. arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An ordered topological vector space is a TVS X with a closed positive cone C = {x : x ≥ 0}. The cone C is normal if the origin has a neighborhood base of C-saturated (order-convex) sets satisfying U = (U + C) ∩ (U − C).
 
@@ -2390,7 +2390,7 @@
 
 **Remember:** Adding a join-preserving anti-automorphism (xy)° = y°x° equips quantales to capture noncommutative C\*-algebra spectra.
 
-*Makes the theorem clean to state or prove.* Rank \#11408. MSC 06F07 (Quantales), 46L05. arXiv math.OA, math.CT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#13035. MSC 06F07 (Quantales), 46L05. arXiv math.OA, math.CT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An involutive quantale is a quantale Q equipped with a unary involution x ↦ x° satisfying (x°)° = x, (xy)° = y°x°, and (⋁x<sub>i</sub>)° = ⋁(x<sub>i</sub>)°.
 
@@ -2408,7 +2408,7 @@
 
 **Remember:** Interpolating z between pairs xᵢ ≤ yⱼ lets 0 ≤ x ≤ y + z split as x = u + v with 0 ≤ u ≤ y and 0 ≤ v ≤ z.
 
-*True by definition.* Rank \#12010. MSC 06F20 (Ordered abelian groups, Riesz groups, ordered linear spaces). arXiv math.GR. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#12890. MSC 06F20 (Ordered abelian groups, Riesz groups, ordered linear spaces). arXiv math.GR. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An ordered abelian group is an abelian group with a partial order that addition preserves. It has Riesz interpolation if xᵢ ≤ yⱼ for all i, j in {1, 2} gives some z with xᵢ ≤ z ≤ yⱼ for all i, j.
 
@@ -2424,7 +2424,7 @@
 
 **Remember:** Requiring x ∧ y = 0, z ≥ 0 ⇒ xz ∧ y = zx ∧ y = 0 makes an ℓ-ring a subdirect product of totally ordered rings.
 
-*Rules out counterexamples.* Rank \#12381. MSC 06F25 (Ordered rings, algebras, modules). arXiv math.RA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#13129. MSC 06F25 (Ordered rings, algebras, modules). arXiv math.RA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An f-ring (function ring) is a lattice-ordered ring in which x ∧ y = 0 and z ≥ 0 imply xz ∧ y = 0 and zx ∧ y = 0.
 
@@ -2442,7 +2442,7 @@
 
 **Remember:** In a quantale whose unit is top and whose product satisfies xx = x, the product equals meet—yielding a frame.
 
-*Rules out counterexamples.* Rank \#13177. MSC 06F07 (Quantales). arXiv math.RA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#13500. MSC 06F07 (Quantales). arXiv math.RA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An integral idempotent quantale is a complete lattice with an associative product that distributes over all joins in each variable. Its unit is the top element, and xx = x for every x.
 
@@ -2458,7 +2458,7 @@
 
 **Remember:** Replacing total ≤ with asymmetric, tight, cotransitive &lt; (x &lt; z ⇒ x &lt; y or y &lt; z) linearly orders ℝ constructively.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13332. MSC 06A05 (Total orders), 06A75, 03F60. arXiv math.LO, math.CA. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12604. MSC 06A05 (Total orders), 06A75, 03F60. arXiv math.LO, math.CA. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A pseudo-order is a relation &lt; that is asymmetric and tight, so x = y when neither x &lt; y nor y &lt; x. It is also cotransitive: x &lt; z gives x &lt; y or y &lt; z for every y.
 
@@ -2474,7 +2474,7 @@
 
 **Remember:** Scott's theorem equates continuous lattices with injective T₀ spaces, and injectivity passes directly to retracts.
 
-*True by definition.* Rank \#12707. MSC 06B35 (Continuous lattices and posets, applications), 54C55. arXiv math.GN, cs.LO. Level 4: research. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#6488. MSC 06B35 (Continuous lattices and posets, applications), 54C55. arXiv math.GN, cs.LO. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** A T₀ space is injective if every continuous map into it from a subspace of a T₀ space extends to the whole space. A continuous lattice is a complete lattice in which each element is the join of the elements way below it. We omit the definition of way below and of the Scott topology that the lattice carries.
 
@@ -2494,7 +2494,7 @@
 
 **Remember:** A symmetric overlap relation \# on a complete lattice models powersets constructively and Boolean ones classically.
 
-*Makes the theorem clean to state or prove.* Rank \#13422. MSC 06E75 (Generalizations of Boolean algebras), 03F65, 06B23. arXiv cs.LO, math.LO. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#12773. MSC 06E75 (Generalizations of Boolean algebras), 03F65, 06B23. arXiv cs.LO, math.LO. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** An overlap algebra is a complete lattice with a symmetric relation \#, read "overlaps", that obeys three laws. If x \# y then x \# (x ∧ y), and x \# ⋁S exactly when x \# s for some s in S. Also x ≤ y whenever every z overlapping x also overlaps y.
 

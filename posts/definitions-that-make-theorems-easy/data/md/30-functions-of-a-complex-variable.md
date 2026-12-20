@@ -2,7 +2,7 @@
 
 **Remember:** Defining eⁱˣ = cos x + i sin x reduces angle-addition and De Moivre identities to eⁱˣeⁱʸ = eⁱ⁽ˣ⁺ʸ⁾.
 
-*True by definition.* Rank \#90. MSC 30A99 (General properties of functions of one complex variable), 33B10, 01A50. arXiv math.CV, math.HO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8. MSC 30A99 (General properties of functions of one complex variable), 33B10, 01A50. arXiv math.CV, math.HO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For every real number x, the complex exponential on the imaginary axis is defined by Euler’s formula eⁱˣ = cos x + i sin x, extending to z = x + iy by eᶻ = eˣ(cos y + i sin y).
 
@@ -20,7 +20,7 @@
 
 **Remember:** Defining \|z\| = √(z z̄) with z̄ = x − iy turns \|zw\| = \|z\|\|w\| into a one-line conjugation identity.
 
-*True by definition.* Rank \#718. MSC 30A99 (General properties of functions of one complex variable). arXiv math.CV. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#315. MSC 30A99 (General properties of functions of one complex variable). arXiv math.CV. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The conjugate of z = x + iy is z̄ = x − iy. The modulus of z is \|z\| = √(z z̄), the nonnegative square root, which equals √(x² + y²).
 
@@ -36,7 +36,7 @@
 
 **Remember:** Cutting out (−∞, 0\] restricts arg z to (−π, π), turning multi-valued log z into a holomorphic inverse of exp z.
 
-*Rules out counterexamples.* Rank \#973. MSC 30A99 (General properties of functions of one complex variable), 30B40. arXiv math.CV. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#642. MSC 30A99 (General properties of functions of one complex variable), 30B40. arXiv math.CV. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The principal branch of the complex logarithm on ℂ \\ (−∞, 0\] is Log(z) = ln\|z\| + i Arg(z), where Arg(z) ∈ (−π, π) is the unique argument in that open interval.
 
@@ -54,7 +54,7 @@
 
 **Remember:** With R = 1/limsup \|aₙ\|<sup>(1/n)</sup>, differentiating ∑ aₙ(z−c)ⁿ multiplies by n<sup>(1/n)</sup> → 1, leaving R unchanged.
 
-*True by definition.* Rank \#6918. MSC 30B10 (Power series (including lacunary series) in one complex variable), 40A30. arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#5718. MSC 30B10 (Power series (including lacunary series) in one complex variable), 40A30. arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The radius of convergence of ∑ aₙ(z − c)ⁿ is 1/limsup \|aₙ\|<sup>(1/n)</sup>, with 1/0 = ∞ and 1/∞ = 0.
 
@@ -70,7 +70,7 @@
 
 **Remember:** A complex derivative is a real derivative L with L(ih) = iL(h), which reads off uₓ = vᵧ and uᵧ = −vₓ immediately.
 
-*True by definition. Confidence: medium.* Rank \#75. MSC 30A05 (Monogenic and polygenic functions of one complex variable), 26B05. arXiv math.CV. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition. Confidence: medium.* Rank \#185. MSC 30A05 (Monogenic and polygenic functions of one complex variable), 26B05. arXiv math.CV. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Identify ℂ with ℝ². Call f complex differentiable at z if it is real differentiable there and its derivative L, a real linear map, satisfies L(ih) = iL(h) for every h.
 
@@ -88,7 +88,7 @@
 
 **Remember:** Writing aₙ as the circle average of f(a+reⁱᶿ)e⁻ⁱⁿᶿ/rⁿ bounds \|aₙ\| ≤ M/rⁿ and proves Liouville at once.
 
-*True by definition.* Rank \#155. MSC 30A10 (Inequalities in the complex plane), 30E20, 30B10. arXiv math.CV. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#568. MSC 30A10 (Inequalities in the complex plane), 30E20, 30B10. arXiv math.CV. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Let f be holomorphic near the closed disk with center a and radius r &gt; 0. Define the nth Taylor coefficient of f at a as the average over θ of f(a + reⁱᶿ)exp(−inθ), divided by rⁿ (our own).
 
@@ -104,7 +104,7 @@
 
 **Remember:** Writing holomorphicity as ∂f/∂z̄ = ½(∂ₓ + i∂ᵧ)f = 0 factors Δ = 4 ∂²/∂z∂z̄, so Δf = 0 in one line.
 
-*True by definition.* Rank \#1092. MSC 30A05 (Monogenic and polygenic functions of one complex variable), 31A05. arXiv math.CV. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1574. MSC 30A05 (Monogenic and polygenic functions of one complex variable), 31A05. arXiv math.CV. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Wirtinger derivatives are ∂/∂z̄ = ½(∂/∂x + i∂/∂y) and ∂/∂z = ½(∂/∂x − i∂/∂y). Call a continuously differentiable f holomorphic if ∂f/∂z̄ = 0, which is the Cauchy–Riemann equations in one line.
 
@@ -124,7 +124,7 @@
 
 **Remember:** Defining v to satisfy u<sub>x</sub> = v<sub>y</sub> and u<sub>y</sub> = −v<sub>x</sub> packages any harmonic u on a simply connected domain as Re(u + iv).
 
-*Makes the theorem clean to state or prove.* Rank \#1615. MSC 30A05 (Monogenic and polygenic functions of one complex variable), 31A05. arXiv math.CV. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#3436. MSC 30A05 (Monogenic and polygenic functions of one complex variable), 31A05. arXiv math.CV. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A real-valued function v on an open set Ω ⊂ ℝ² is a harmonic conjugate of u if f = u + iv is holomorphic on Ω, equivalently v<sub>x</sub> = −u<sub>y</sub> and v<sub>y</sub> = u<sub>x</sub>.
 
@@ -142,7 +142,7 @@
 
 **Remember:** Requiring real differentiability (linear approximation up to o(\|h\|)) turns Cauchy–Riemann into a sufficient test.
 
-*Rules out counterexamples.* Rank \#2174. MSC 30A05 (Monogenic and polygenic functions of one complex variable). arXiv math.CV. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#2545. MSC 30A05 (Monogenic and polygenic functions of one complex variable). arXiv math.CV. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A function f is real differentiable at z if some real linear map L approximates the increment f(z + h) − f(z). The error must be small compared with \|h\| as h → 0.
 
@@ -158,7 +158,7 @@
 
 **Remember:** Plotting log M(r) against log r turns harmonicity of Re log(z<sup>a</sup> f(z)) into Hadamard’s three-circle convexity.
 
-*True by definition.* Rank \#3759. MSC 30A10 (Inequalities in the complex plane), 30C80, 31A05. arXiv math.CV. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4190. MSC 30A10 (Inequalities in the complex plane), 30C80, 31A05. arXiv math.CV. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For f holomorphic on an annulus r<sub>1</sub> ≤ \|z\| ≤ r<sub>3</sub>, its circle maximum modulus is M(r) = max<sub>\|z\|=r</sub> \|f(z)\|, viewed logarithmically as log M(r) against log r.
 
@@ -176,7 +176,7 @@
 
 **Remember:** Mapping Re f ≤ A into the unit disk via w ↦ w/(2A − w) lets Schwarz’s lemma bound \|f\| by sup Re f alone.
 
-*Makes the theorem clean to state or prove.* Rank \#8647. MSC 30A10 (Inequalities in the complex plane), 30C80. arXiv math.CV. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#7076. MSC 30A10 (Inequalities in the complex plane), 30C80. arXiv math.CV. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For f holomorphic on \|z\| ≤ R with Re f(z) ≤ A and f(0) = 0, the normalized Cayley-transformed map g(z) = f(z)/(2A − f(z)) maps the closed disk into the closed unit disk with g(0) = 0.
 
@@ -194,7 +194,7 @@
 
 **Remember:** Defining analyticity by local convergent power series makes derivatives of every order exist term by term.
 
-*True by definition.* Rank \#24. MSC 30B10 (Power series (including lacunary series) in one complex variable), 30E20. arXiv math.CV. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#89. MSC 30B10 (Power series (including lacunary series) in one complex variable), 30E20. arXiv math.CV. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A function on an open set is holomorphic if it has a complex derivative at every point. It is analytic if it equals a convergent power series near each point.
 
@@ -214,7 +214,7 @@
 
 **Remember:** Testing holomorphicity by zero integrals on solid triangles passes straight through uniform limits (Morera).
 
-*True by definition.* Rank \#432. MSC 30B60 (Completeness problems, closure of a system of functions of one complex variable), 30E20. arXiv math.CV. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#253. MSC 30B60 (Completeness problems, closure of a system of functions of one complex variable), 30E20. arXiv math.CV. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** Call a continuous function on an open set holomorphic if its integral around the boundary of every solid triangle in the set is zero. By Goursat’s and Morera’s theorems, this agrees with the usual definition by a complex derivative at each point.
 
@@ -234,7 +234,7 @@
 
 **Remember:** Demanding a connected open domain makes the coincidence set clopen, so any two analytic continuations agree.
 
-*Rules out counterexamples.* Rank \#1115. MSC 30B40 (Analytic continuation of functions of one complex variable), 30C15. arXiv math.CV. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#160. MSC 30B40 (Analytic continuation of functions of one complex variable), 30C15. arXiv math.CV. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Let f be holomorphic on a nonempty open subset U of a domain D, a connected open set. A direct continuation of f to D is a holomorphic function on D equal to f on U.
 
@@ -252,7 +252,7 @@
 
 **Remember:** Adding a series in z−a and one in 1/(z−a) intersects an inner disk with an outer complement into an annulus.
 
-*True by definition.* Rank \#2213. MSC 30B10 (Power series (including lacunary series) in one complex variable). arXiv math.CV. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#598. MSC 30B10 (Power series (including lacunary series) in one complex variable). arXiv math.CV. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Laurent series about a is a power series in z − a plus a power series in 1/(z − a) without constant term. It converges at z when both series converge there separately.
 
@@ -268,7 +268,7 @@
 
 **Remember:** Quotienting local holomorphic functions into germs makes multivalued functions single-valued on the germ space.
 
-*Makes the theorem clean to state or prove.* Rank \#3797. MSC 30B40 (Analytic continuation of functions of one complex variable), 30F99. arXiv math.CV. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#1263. MSC 30B40 (Analytic continuation of functions of one complex variable), 30F99. arXiv math.CV. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A germ at a point a is a holomorphic function near a, where two functions give the same germ if they agree near a. The germs of one function on a disk, taken at all points of the disk, form a basic open set. Each germ has one value, its value at its base point.
 
@@ -286,7 +286,7 @@
 
 **Remember:** Pulling back Cauchy’s coefficient integral along w = f(z) writes the inverse series of f directly as n-th derivatives.
 
-*True by definition.* Rank \#3837. MSC 30B10 (Power series (including lacunary series) in one complex variable), 30E20, 41A58. arXiv math.CV, math.CO. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#3697. MSC 30B10 (Power series (including lacunary series) in one complex variable), 30E20, 41A58. arXiv math.CV, math.CO. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For f holomorphic near a with f(a) = b and f′(a) ≠ 0, its local analytic inverse g satisfies f(g(w)) = w, with Taylor coefficients \[w<sup>n</sup>\]g given by Cauchy’s contour integral (1/(2πi)) ∮ g(w)/(w − b)<sup>n+1</sup> dw.
 
@@ -304,7 +304,7 @@
 
 **Remember:** Defining radius R by ∑\|a<sub>n</sub>\|r<sup>n</sup> &lt; ∞ lets Fubini reorder sums and re-expand around any interior point a.
 
-*Makes the theorem clean to state or prove.* Rank \#4675. MSC 30B10 (Power series (including lacunary series) in one complex variable). arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#180. MSC 30B10 (Power series (including lacunary series) in one complex variable). arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The radius of convergence R of ∑ aₙzⁿ is the supremum of the r ≥ 0 with ∑ \|aₙ\|rⁿ finite, or ∞ if there is no bound.
 
@@ -322,7 +322,7 @@
 
 **Remember:** Reflecting across ℝ by conj(f(z̄)) glues continuously, so Morera makes it holomorphic on the whole disk.
 
-*Rules out counterexamples.* Rank \#5356. MSC 30B40 (Analytic continuation of functions of one complex variable), 30C35, 32H12. arXiv math.CV. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Rules out counterexamples.* Rank \#9801. MSC 30B40 (Analytic continuation of functions of one complex variable), 30C35, 32H12. arXiv math.CV. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let f be holomorphic on the upper half of a disk centred on the real line. Its reflection is the function on the lower half that sends z to the conjugate of f(z̄).
 
@@ -338,7 +338,7 @@
 
 **Remember:** Writing each step s<sub>k</sub>(w) = a<sub>k</sub>/(b<sub>k</sub> + w) as a 2×2 matrix turns continued-fraction convergents into matrix products.
 
-*True by definition.* Rank \#7891. MSC 30B70 (Continued fractions; complex-analytic aspects), 40A15. arXiv math.CV, math.CA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1610. MSC 30B70 (Continued fractions; complex-analytic aspects), 40A15. arXiv math.CV, math.CA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A generalized continued fraction b<sub>0</sub> + a<sub>1</sub>/(b<sub>1</sub> + a<sub>2</sub>/(b<sub>2</sub> + ⋯)) is represented by composing Möbius maps s<sub>k</sub>(w) = a<sub>k</sub>/(b<sub>k</sub> + w), whose n-th convergent A<sub>n</sub>/B<sub>n</sub> is the image of 0 under S<sub>n</sub> = s<sub>0</sub> ∘ s<sub>1</sub> ∘ ⋯ ∘ s<sub>n</sub>.
 
@@ -356,7 +356,7 @@
 
 **Remember:** Restricting z to the wedge \|1−z\| ≤ M(1−\|z\|) avoids tangential blowup and preserves a power series’s boundary sum.
 
-*Rules out counterexamples.* Rank \#12091. MSC 30B30 (Boundary behavior of power series in one complex variable; over-convergence), 30B10. arXiv math.CV. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#7708. MSC 30B30 (Boundary behavior of power series in one complex variable; over-convergence), 30B10. arXiv math.CV. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** For M &gt; 1, the Stolz sector at 1 is the set of z in the open unit disk with \|1 − z\| ≤ M(1 − \|z\|). Near 1 it is shaped like a wedge, and its closure meets the unit circle only at 1.
 
@@ -372,7 +372,7 @@
 
 **Remember:** Any missed disk value lets a square-root trick boost \|f′(a)\|, so the derivative-maximizing injection is surjective.
 
-*Makes the theorem clean to state or prove.* Rank \#78. MSC 30C35 (General theory of conformal mappings), 30C70, 30D45. arXiv math.CV. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#725. MSC 30C35 (General theory of conformal mappings), 30C70, 30D45. arXiv math.CV. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Fix a point a in a simply connected plane domain other than the whole plane. Among injective holomorphic maps from the domain into the unit disk that send a to zero, an extremal map is one with the largest \|f′(a)\|.
 
@@ -388,7 +388,7 @@
 
 **Remember:** Averaging \|f\|² on a circle gives ∑\|cₙ\|²r²ⁿ, which exceeds \|c₀\|² unless f is constant (maximum modulus).
 
-*True by definition.* Rank \#225. MSC 30C80 (Maximum principle, Schwarz's lemma, Lindelöf principle, analogues and generalizations; subordination), 30B10. arXiv math.CV. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#869. MSC 30C80 (Maximum principle, Schwarz's lemma, Lindelöf principle, analogues and generalizations; subordination), 30B10. arXiv math.CV. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The mean square of a holomorphic function f on a circle of radius r about a point a is the average of \|f\|² over that circle. Near a, write f as its power series ∑ cₙ(z − a)ⁿ.
 
@@ -404,7 +404,7 @@
 
 **Remember:** Since power-series zeros are isolated, an interior limit point of f = g forces all Taylor terms to vanish.
 
-*Rules out counterexamples.* Rank \#309. MSC 30C15 (Zeros of polynomials, rational functions, and other analytic functions of one complex variable (e.g., zeros of functions with bounded Dirichlet integral)), 30B10, 26E05. arXiv math.CV, math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Rules out counterexamples.* Rank \#2062. MSC 30C15 (Zeros of polynomials, rational functions, and other analytic functions of one complex variable (e.g., zeros of functions with bounded Dirichlet integral)), 30B10, 26E05. arXiv math.CV, math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An accumulation point of a set S is a point a such that every disk about a contains a point of S other than a.
 
@@ -420,7 +420,7 @@
 
 **Remember:** Writing f(z) = (z−a)ⁿg(z) makes Res(f′/f, a) = n, so (1/2πi)∮ f′/f dz counts zeros minus poles exactly.
 
-*Makes the theorem clean to state or prove.* Rank \#322. MSC 30C15 (Zeros of polynomials, rational functions, and other analytic functions of one complex variable (e.g., zeros of functions with bounded Dirichlet integral)), 30E20. arXiv math.CV. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#187. MSC 30C15 (Zeros of polynomials, rational functions, and other analytic functions of one complex variable (e.g., zeros of functions with bounded Dirichlet integral)), 30E20. arXiv math.CV. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Near a, write f(z) = (z − a)ⁿg(z) with n an integer and g holomorphic near a with g(a) ≠ 0. Then a is a zero of multiplicity n if n &gt; 0 and a pole of order −n if n &lt; 0.
 
@@ -436,7 +436,7 @@
 
 **Remember:** Factoring f(z)−f(a) = (z−a)ᵐu(z) gives local coordinate wᵐ, so nonconstant maps send open sets to open sets.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#450. MSC 30C35 (General theory of conformal mappings), 30C15. arXiv math.CV. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#2099. MSC 30C35 (General theory of conformal mappings), 30C15. arXiv math.CV. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The order m of f at a is the exponent in f(z) − f(a) = (z − a)ᵐu(z), where u is holomorphic near a and u(a) ≠ 0.
 
@@ -452,7 +452,7 @@
 
 **Remember:** Acting by GL₂(ℂ) on lines \[X:Y\] makes Möbius maps sphere bijections whose fixed points are eigenvectors.
 
-*Makes the theorem clean to state or prove.* Rank \#464. MSC 30C10 (Polynomials and rational functions of one complex variable), 30F10. arXiv math.CV. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#75. MSC 30C10 (Polynomials and rational functions of one complex variable), 30F10. arXiv math.CV. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A point of the Riemann sphere is \[X:Y\], a nonzero complex pair up to common scaling, with ∞ = \[1:0\]. A Möbius transformation applies an invertible matrix with rows (a, b) and (c, d), sending \[X:Y\] to \[aX + bY : cX + dY\].
 
@@ -468,7 +468,7 @@
 
 **Remember:** Demanding \|g\| &lt; \|f\| on ∂K keeps f + t g nonzero on ∂K, so its continuous integer zero count cannot jump from t = 0 to 1.
 
-*True by definition.* Rank \#478. MSC 30C15 (Zeros of polynomials, rational functions, and other analytic functions of one complex variable (e.g., zeros of functions with bounded Dirichlet integral)), 30E20. arXiv math.CV. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1110. MSC 30C15 (Zeros of polynomials, rational functions, and other analytic functions of one complex variable (e.g., zeros of functions with bounded Dirichlet integral)), 30E20. arXiv math.CV. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For f, g holomorphic on a neighborhood of a closed region K bounded by a simple closed contour ∂K, g is strictly dominated by f on ∂K if \|g(z)\| &lt; \|f(z)\| for every z ∈ ∂K.
 
@@ -486,7 +486,7 @@
 
 **Remember:** Defining d(a,z) = 2 artanh\|(z−a)/(1−āz)\| lets disk automorphisms move any point to 0 and apply Schwarz’s lemma.
 
-*True by definition.* Rank \#614. MSC 30C20 (Conformal mappings of special domains), 30C80, 30F45. arXiv math.CV. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1996. MSC 30C20 (Conformal mappings of special domains), 30C80, 30F45. arXiv math.CV. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a in the unit disk, the disk automorphism φₐ(z) = (z − a)/(1 − āz) moves a to zero, where ā is the conjugate of a. The Poincaré distance from a to z is 2 artanh\|φₐ(z)\|, so it measures how far z is from zero once a is moved to zero.
 
@@ -502,7 +502,7 @@
 
 **Remember:** Normalizing f(a) = 0 and f′(a) &gt; 0 kills all disk automorphisms via Schwarz’s lemma, making Riemann maps unique.
 
-*Rules out counterexamples.* Rank \#1136. MSC 30C35 (General theory of conformal mappings), 30C20. arXiv math.CV. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#3673. MSC 30C35 (General theory of conformal mappings), 30C20. arXiv math.CV. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Fix a point a in a plane domain. A conformal bijection f from the domain to the unit disk is normalized if f(a) = 0 and f′(a) is a positive real number.
 
@@ -518,7 +518,7 @@
 
 **Remember:** Conformal means real derivative is a positive rotation-scaling, i.e., a nonzero complex derivative.
 
-*Rules out counterexamples.* Rank \#1638. MSC 30C35 (General theory of conformal mappings). arXiv math.CV. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Rules out counterexamples.* Rank \#486. MSC 30C35 (General theory of conformal mappings). arXiv math.CV. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A plane map is conformal at a point if its real derivative there is a positive multiple of a rotation (our own). Such a linear map is multiplication by a nonzero complex number. The map is conformal on an open set if this holds at every point.
 
@@ -534,7 +534,7 @@
 
 **Remember:** Defining the Riemann sphere as lines in ℂ² makes Möbius composition just 2×2 matrix multiplication.
 
-*True by definition.* Rank \#1665. MSC 30C20 (Conformal mappings of special domains), 51B10. arXiv math.CV. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#124. MSC 30C20 (Conformal mappings of special domains), 51B10. arXiv math.CV. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Define the Riemann sphere as the set of complex lines through zero in ℂ². An invertible complex 2×2 matrix sends each such line to another line, and this action is its Möbius map.
 
@@ -554,7 +554,7 @@
 
 **Remember:** Compact uniform limits lock circle winding counts, so limits of nonvanishing maps stay zero-free or collapse to 0.
 
-*True by definition.* Rank \#2249. MSC 30C15 (Zeros of polynomials, rational functions, and other analytic functions of one complex variable (e.g., zeros of functions with bounded Dirichlet integral)), 30B60. arXiv math.CV. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1454. MSC 30C15 (Zeros of polynomials, rational functions, and other analytic functions of one complex variable (e.g., zeros of functions with bounded Dirichlet integral)), 30B60. arXiv math.CV. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A sequence (f<sub>n</sub>) of holomorphic functions on a connected open domain G converges locally uniformly to f if sup<sub>K</sub> \|f<sub>n</sub> − f\| → 0 on every compact subset K ⊂ G.
 
@@ -572,7 +572,7 @@
 
 **Remember:** Viewing Möbius maps as PGL<sub>2</sub>(ℂ) acting on lines in ℂ² makes mapping any triple to (0, 1, ∞) unique at once.
 
-*True by definition.* Rank \#2904. MSC 30C20 (Conformal mappings of special domains), 30C10. arXiv math.CV. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#243. MSC 30C20 (Conformal mappings of special domains), 30C10. arXiv math.CV. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** View points of the Riemann sphere as lines through the origin in ℂ². A Möbius transformation is the action of an invertible 2×2 complex matrix on these lines. Matrices that differ by a nonzero scalar give the same action.
 
@@ -590,7 +590,7 @@
 
 **Remember:** Writing P′(z)/P(z) = ∑ 1/(z − r<sub>k</sub>) expresses any root of P′ as a positive-weight barycenter of the roots of P.
 
-*True by definition.* Rank \#2950. MSC 30C15 (Zeros of polynomials, rational functions, and other analytic functions of one complex variable (e.g., zeros of functions with bounded Dirichlet integral)), 30C10, 26C10. arXiv math.CV, math.CA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#3107. MSC 30C15 (Zeros of polynomials, rational functions, and other analytic functions of one complex variable (e.g., zeros of functions with bounded Dirichlet integral)), 30C10, 26C10. arXiv math.CV, math.CA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a complex polynomial P(z) = c ∏ (z − r<sub>k</sub>), its logarithmic derivative is P′(z)/P(z) = ∑ 1/(z − r<sub>k</sub>), and the convex hull of its roots is the smallest convex polygon containing all r<sub>k</sub>.
 
@@ -608,7 +608,7 @@
 
 **Remember:** Writing a rational map as \[P(X,Y):Q(X,Y)\] of degree d lets every value equation have exactly d roots on the sphere.
 
-*Makes the theorem clean to state or prove.* Rank \#9536. MSC 30C10 (Polynomials and rational functions of one complex variable), 30D30. arXiv math.CV. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#249. MSC 30C10 (Polynomials and rational functions of one complex variable), 30D30. arXiv math.CV. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A point of the Riemann sphere is \[X:Y\], a nonzero pair of complex numbers up to common scaling, with ∞ = \[1:0\]. A rational map of degree d sends \[X:Y\] to \[P(X,Y):Q(X,Y)\], where P and Q are homogeneous of degree d with no common zero other than (0,0).
 
@@ -626,7 +626,7 @@
 
 **Remember:** Choosing f′(z) = C ∏ (z−xₖ)<sup>(αₖ/π−1)</sup> gives piecewise-constant argument on ℝ, mapping ℍ onto a polygon.
 
-*Makes the theorem clean to state or prove.* Rank \#10158. MSC 30C30 (Schwarz-Christoffel-type mappings), 30C20, 65E10. arXiv math.CV, math.NA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#9165. MSC 30C30 (Schwarz-Christoffel-type mappings), 30C20, 65E10. arXiv math.CV, math.NA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A Schwarz–Christoffel mapping from the upper half-plane ℍ onto a simple polygon with interior angles α₁, …, αₙ is an integral f(z) = A + C ∫ ∏ (ζ − xₖ)<sup>(αₖ/π − 1)</sup> dζ for real prevertices x₁ &lt; ⋯ &lt; xₙ.
 
@@ -644,7 +644,7 @@
 
 **Remember:** Subtracting the finite negative-power Laurent principal parts leaves a bounded entire remainder, forcing rationality.
 
-*Makes the theorem clean to state or prove.* Rank \#1693. MSC 30D30 (Meromorphic functions of one complex variable (general theory)), 30F10, 30B10. arXiv math.CV. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#403. MSC 30D30 (Meromorphic functions of one complex variable (general theory)), 30F10, 30B10. arXiv math.CV. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The principal part of a meromorphic function at a pole is the finite sum of negative-power terms of its Laurent series. At infinity, use the coordinate w = 1/z, so the principal part there is a polynomial in z without constant term.
 
@@ -662,7 +662,7 @@
 
 **Remember:** Shrinking the circle in cₙ = (1/2πi)∮ f(z)(z−a)⁻ⁿ⁻¹ dz kills every negative Laurent term when f is bounded.
 
-*True by definition.* Rank \#2295. MSC 30D30 (Meromorphic functions of one complex variable (general theory)), 30E20. arXiv math.CV. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#2990. MSC 30D30 (Meromorphic functions of one complex variable (general theory)), 30E20. arXiv math.CV. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Let f be holomorphic on a punctured disk about a. Its Laurent coefficient of degree n is (1/(2πi)) ∮ f(z)(z − a)⁻ⁿ⁻¹ dz over a counterclockwise circle of radius r about a. Every small radius r gives the same value.
 
@@ -678,7 +678,7 @@
 
 **Remember:** Zero, finitely many, or infinitely many negative Laurent terms classify removable, pole, and essential singularities.
 
-*Makes the theorem clean to state or prove.* Rank \#3889. MSC 30D30 (Meromorphic functions of one complex variable (general theory)), 30B10. arXiv math.CV. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#333. MSC 30D30 (Meromorphic functions of one complex variable (general theory)), 30B10. arXiv math.CV. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Let f be holomorphic on a disk with its centre a removed. The principal part of f at a is the sum of the negative-power terms of its Laurent series about a.
 
@@ -696,7 +696,7 @@
 
 **Remember:** Calling a singularity essential when f has no finite or ∞ limit makes Casorati–Weierstrass a one-step inversion.
 
-*Rules out counterexamples.* Rank \#7940. MSC 30D30 (Meromorphic functions of one complex variable (general theory)). arXiv math.CV. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Rules out counterexamples.* Rank \#9132. MSC 30D30 (Meromorphic functions of one complex variable (general theory)). arXiv math.CV. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An isolated singularity is essential if the function neither extends holomorphically across it nor tends to infinity there.
 
@@ -712,7 +712,7 @@
 
 **Remember:** Defining Res(f,a) as (1/2πi)∮ f dz on a tiny circle turns Cauchy’s theorem on a punctured domain into a sum.
 
-*True by definition.* Rank \#46. MSC 30E20 (Integration, integrals of Cauchy type, integral representations of analytic functions in the complex plane), 30D30. arXiv math.CV. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#693. MSC 30E20 (Integration, integrals of Cauchy type, integral representations of analytic functions in the complex plane), 30D30. arXiv math.CV. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The residue of f at an isolated singularity a is 1/(2πi) times the integral of f around a small counterclockwise circle about a. Cauchy’s theorem makes the value independent of the radius.
 
@@ -728,7 +728,7 @@
 
 **Remember:** Defining winding number as (1/2πi)∮ dz/(z−a) handles arbitrary contour turns in one universal Cauchy formula.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#57. MSC 30E20 (Integration, integrals of Cauchy type, integral representations of analytic functions in the complex plane). arXiv math.CV. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#555. MSC 30E20 (Integration, integrals of Cauchy type, integral representations of analytic functions in the complex plane). arXiv math.CV. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The winding number of a closed piecewise smooth path γ about a point a off γ is the integral of 1/(z − a) along γ, divided by 2πi. It counts signed turns around a, so a contour that turns twice counts twice.
 
@@ -744,7 +744,7 @@
 
 **Remember:** Calling a loop null-homologous when its winding vanishes outside U yields Cauchy’s theorem on any domain.
 
-*Rules out counterexamples.* Rank \#60. MSC 30E20 (Integration, integrals of Cauchy type, integral representations of analytic functions in the complex plane). arXiv math.CV. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*Rules out counterexamples.* Rank \#261. MSC 30E20 (Integration, integrals of Cauchy type, integral representations of analytic functions in the complex plane). arXiv math.CV. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A closed contour in an open set U is null homologous in U when its winding number is zero around every point outside U. The winding number around a point counts the signed turns of the contour about that point.
 
@@ -764,7 +764,7 @@
 
 **Remember:** Assuming every holomorphic function has a primitive lets ∫ f′/f build a holomorphic logarithm of zero-free f.
 
-*True by definition.* Rank \#2993. MSC 30E20 (Integration, integrals of Cauchy type, integral representations of analytic functions in the complex plane), 30C35. arXiv math.CV. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#4943. MSC 30E20 (Integration, integrals of Cauchy type, integral representations of analytic functions in the complex plane), 30C35. arXiv math.CV. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Call a connected open set in the plane holomorphically simply connected if every holomorphic function on it has a holomorphic primitive. A primitive of f is a function whose derivative is f.
 
@@ -782,7 +782,7 @@
 
 **Remember:** Defining holomorphy by zero triangle integrals lets Fubini prove parameter integrals ∫ f(z, t) dt are holomorphic.
 
-*True by definition.* Rank \#3938. MSC 30E20 (Integration, integrals of Cauchy type, integral representations of analytic functions in the complex plane). arXiv math.CV. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#3403. MSC 30E20 (Integration, integrals of Cauchy type, integral representations of analytic functions in the complex plane). arXiv math.CV. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** Call a continuous function on an open set holomorphic when its integral around the boundary of every solid triangle in the set is zero. Morera’s and Cauchy’s theorems show that this agrees with complex differentiability.
 
@@ -798,7 +798,7 @@
 
 **Remember:** Defining Res(f, ∞) via the 1-form −f(1/w)dw/w² makes every contour bound both sides, summing sphere residues to 0.
 
-*Makes the theorem clean to state or prove.* Rank \#6329. MSC 30E20 (Integration, integrals of Cauchy type, integral representations of analytic functions in the complex plane), 30F30. arXiv math.CV. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#973. MSC 30E20 (Integration, integrals of Cauchy type, integral representations of analytic functions in the complex plane), 30F30. arXiv math.CV. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The residue at infinity of f, holomorphic outside some disk, is the residue of the form f(z) dz at the point ∞ of the sphere. In the coordinate w = 1/z this form is −f(1/w) dw/w², so the residue is the coefficient of w⁻¹ in −f(1/w)/w².
 
@@ -814,7 +814,7 @@
 
 **Remember:** Excising symmetric intervals (a − ε, a + ε) around simple real poles lets indented semicircles pick up half a residue.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#8697. MSC 30E20 (Integration, integrals of Cauchy type, integral representations of analytic functions in the complex plane). arXiv math.CV. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#4226. MSC 30E20 (Integration, integrals of Cauchy type, integral representations of analytic functions in the complex plane). arXiv math.CV. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The principal value of a real-line integral removes an interval (a − ε, a + ε) centred at each real pole a. It then lets ε shrink to zero and the outer endpoints tend to ±∞.
 
@@ -832,7 +832,7 @@
 
 **Remember:** Adding ∞ with chart 1/z turns poles into ordinary points and identifies rational maps with sphere endomorphisms.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#114. MSC 30F10 (Compact Riemann surfaces and uniformization), 30D30. arXiv math.CV. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#33. MSC 30F10 (Compact Riemann surfaces and uniformization), 30D30. arXiv math.CV. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The Riemann sphere is the plane with one point ∞ added, with coordinate 1/z near ∞. So a map is holomorphic at a point it sends to ∞ when 1/f is holomorphic there.
 
@@ -848,7 +848,7 @@
 
 **Remember:** Every holomorphic transition has Jacobian \|f′\|² &gt; 0, giving every Riemann surface a canonical orientation at once.
 
-*True by definition.* Rank \#10202. MSC 30F99 (Riemann surfaces). arXiv math.CV, math.GT. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#226. MSC 30F99 (Riemann surfaces). arXiv math.CV, math.GT. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A smooth surface is orientable when it has an atlas whose coordinate changes all have positive Jacobian determinant. A Riemann surface has an atlas whose coordinate changes are holomorphic bijections, so their real derivatives are multiplications by nonzero complex numbers.
 
@@ -864,7 +864,7 @@
 
 **Remember:** Multiplying f by exp(−ε z<sup>β</sup>) crushes sub-exponential growth at ∞ so the maximum principle survives as ε → 0.
 
-*Makes the theorem clean to state or prove.* Rank \#2484. MSC 30A10 (Inequalities in the complex plane), 30C80. arXiv math.CV. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#5891. MSC 30A10 (Inequalities in the complex plane), 30C80. arXiv math.CV. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** On an unbounded sector of opening π/α, a Phragmén–Lindelöf auxiliary factor is h\_ε(z) = exp(−ε z<sup>β</sup>) with β slightly smaller than α so Re(z<sup>β</sup>) ≥ c \|z\|<sup>β</sup> &gt; 0 throughout the sector.
 
@@ -882,7 +882,7 @@
 
 **Remember:** Measuring a degree-n polynomial on the unit circle lets its n-th power dominate at ∞, yielding ‖P′‖<sub>∞</sub> ≤ n‖P‖<sub>∞</sub>.
 
-*True by definition.* Rank \#6547. MSC 30A10 (Inequalities in the complex plane), 30C10. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#11764. MSC 30A10 (Inequalities in the complex plane), 30C10. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a complex polynomial P of degree n, its unit-disk maximum modulus is ‖P‖<sub>∞</sub> = max<sub>\|z\|=1</sub> \|P(z)\|, matching the maximum on \|z\| ≤ 1 by the maximum modulus principle.
 
@@ -900,7 +900,7 @@
 
 **Remember:** Asking only continuity and pointwise Cauchy–Riemann equations already suffices for holomorphy without C¹ derivatives.
 
-*Rules out counterexamples.* Rank \#8902. MSC 30A05 (Monogenic and polygenic functions of one complex variable). arXiv math.CV. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#10501. MSC 30A05 (Monogenic and polygenic functions of one complex variable). arXiv math.CV. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A continuous function f = u + iv on an open set Ω ⊂ ℂ satisfies the pointwise Cauchy–Riemann condition if the partial derivatives u<sub>x</sub>, u<sub>y</sub>, v<sub>x</sub>, v<sub>y</sub> exist everywhere in Ω and satisfy u<sub>x</sub> = v<sub>y</sub> and u<sub>y</sub> = −v<sub>x</sub>.
 
@@ -918,7 +918,7 @@
 
 **Remember:** Local analytic germs form a sheaf space where continuation lifts homotopic paths to identical endpoints.
 
-*True by definition. Confidence: medium.* Rank \#1288. MSC 30B40 (Analytic continuation of functions of one complex variable), 30F99. arXiv math.CV. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition. Confidence: medium.* Rank \#2188. MSC 30B40 (Analytic continuation of functions of one complex variable), 30F99. arXiv math.CV. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A germ at z is an analytic function near z, with two counted equal if they agree on some neighborhood of z. In the space of all germs, the germs of one analytic function on a disk form an open set that maps bijectively onto the disk. Continuing a germ along a path means lifting the path to this space (our own).
 
@@ -936,7 +936,7 @@
 
 **Remember:** Testing a power system {x<sup>λ<sub>n</sub></sup>} against measures turns denseness into Blaschke non-vanishing, i.e., ∑ 1/λ<sub>n</sub> = ∞.
 
-*True by definition.* Rank \#5569. MSC 30B60 (Completeness problems, closure of a system of functions of one complex variable), 41A30. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#7591. MSC 30B60 (Completeness problems, closure of a system of functions of one complex variable), 41A30. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A sequence of exponents 0 &lt; λ<sub>1</sub> &lt; λ<sub>2</sub> &lt; ⋯ is complete in C(\[a, b\]) (0 &lt; a &lt; b) if finite linear combinations of {x<sup>λ<sub>n</sub></sup>} are uniformly dense.
 
@@ -954,7 +954,7 @@
 
 **Remember:** The infimum σ<sub>c</sub> of Re(s) where ∑ aₙn⁻ˢ converges cuts ℂ into a right half-plane of holomorphicity.
 
-*Makes the theorem clean to state or prove.* Rank \#6592. MSC 30B50 (Dirichlet series, exponential series and other series in one complex variable), 11M41. arXiv math.CV, math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#721. MSC 30B50 (Dirichlet series, exponential series and other series in one complex variable), 11M41. arXiv math.CV, math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The abscissa of convergence σ<sub>c</sub> of a Dirichlet series ∑<sub>n=1</sub><sup>∞</sup> aₙn⁻ˢ is the infimum of real numbers σ such that the series converges for Re(s) &gt; σ, taking −∞ if it converges everywhere and +∞ if nowhere.
 
@@ -972,7 +972,7 @@
 
 **Remember:** Multiplying power-series terms by i.i.d. ±1 Rademacher signs makes continuability a tail event of probability 0.
 
-*True by definition.* Rank \#8936. MSC 30B20 (Random power series in one complex variable), 60G15. arXiv math.CV, math.PR. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*True by definition.* Rank \#8519. MSC 30B20 (Random power series in one complex variable), 60G15. arXiv math.CV, math.PR. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** Given a power series ∑ a<sub>n</sub> z<sup>n</sup> of radius 1, its Rademacher randomization is ∑ ε<sub>n</sub> a<sub>n</sub> z<sup>n</sup> where (ε<sub>n</sub>) are independent uniform ±1 Rademacher variables; analytic continuation past a boundary arc depends only on the tail of (ε<sub>n</sub>).
 
@@ -990,7 +990,7 @@
 
 **Remember:** Demanding \|b<sub>n</sub>\| ≥ \|a<sub>n</sub>\| + 1 forces every Möbius step into the unit disk and makes convergent increments summable.
 
-*Rules out counterexamples.* Rank \#10387. MSC 30B70 (Continued fractions; complex-analytic aspects), 40A15. arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#11145. MSC 30B70 (Continued fractions; complex-analytic aspects), 40A15. arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A continued fraction K(a<sub>n</sub>/b<sub>n</sub>) satisfies the Śleszyński–Pringsheim condition if \|b<sub>n</sub>\| ≥ \|a<sub>n</sub>\| + 1 for every n ≥ 1, with convergents A<sub>n</sub>/B<sub>n</sub>.
 
@@ -1008,7 +1008,7 @@
 
 **Remember:** Packaging coefficients as S(x) = ∑<sub>n≤x</sub> a(n) turns Dirichlet L² vertical-line means into Plancherel Mellin norms.
 
-*Makes the theorem clean to state or prove.* Rank \#10892. MSC 30B50 (Dirichlet series, exponential series and other series in one complex variable), 44A15. arXiv math.NT, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#10964. MSC 30B50 (Dirichlet series, exponential series and other series in one complex variable), 44A15. arXiv math.NT, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The summatory function of a finite Dirichlet polynomial A(s) = ∑ a(n) exp(−s log n) is S(x), the sum of a(n) over n ≤ x.
 
@@ -1028,7 +1028,7 @@
 
 **Remember:** Geometric gaps n<sub>k+1</sub>/nₖ ≥ λ &gt; 1 bar analytic continuation across any arc of the convergence circle.
 
-*Rules out counterexamples.* Rank \#12192. MSC 30B30 (Boundary behavior of power series in one complex variable; over-convergence), 30B10. arXiv math.CV. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#12165. MSC 30B30 (Boundary behavior of power series in one complex variable; over-convergence), 30B10. arXiv math.CV. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A power series ∑ aₖ z<sup>n<sub>k</sub></sup> with radius of convergence 1 has Hadamard gaps (is lacunary) if there is a constant λ &gt; 1 such that n<sub>k+1</sub>/nₖ ≥ λ for all k ≥ 1.
 
@@ -1046,7 +1046,7 @@
 
 **Remember:** Solving f<sub>z</sub>̄ = μf<sub>z</sub> in Sobolev space for measurable ‖μ‖∞ &lt; 1 produces quasiconformal uniformization for any μ.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#281. MSC 30C62 (Quasiconformal mappings in the complex plane). arXiv math.CV. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#3094. MSC 30C62 (Quasiconformal mappings in the complex plane). arXiv math.CV. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A quasiconformal map here is an orientation-preserving homeomorphism f with locally square-integrable weak first derivatives that solves the Beltrami equation f<sub>z</sub>̄ = μf<sub>z</sub> almost everywhere. Here f<sub>z</sub> = (∂f/∂x − i ∂f/∂y)/2 and f<sub>z</sub>̄ = (∂f/∂x + i ∂f/∂y)/2. Because the derivatives are weak, μ need only be measurable with \|μ\| ≤ k almost everywhere, for some k &lt; 1.
 
@@ -1065,7 +1065,7 @@
 
 **Remember:** Representing f(z) = ⟨f, K(·,z)⟩ turns L² holomorphic projection into a conformally covariant integral kernel.
 
-*True by definition.* Rank \#1322. MSC 30C40 (Kernel functions in one complex variable and applications), 30H20, 45H05. arXiv math.CV. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#1802. MSC 30C40 (Kernel functions in one complex variable and applications), 30H20, 45H05. arXiv math.CV. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** On a planar domain D, the Bergman space A²(D) consists of square-integrable holomorphic functions, and its Bergman kernel K(z, ζ) is the unique function holomorphic in z and antiholomorphic in ζ such that f(z) = ∫<sub>D</sub> f(ζ) K(z, ζ) dA(ζ) for all f ∈ A²(D).
 
@@ -1083,7 +1083,7 @@
 
 **Remember:** Normalizing univalent disk maps to f(0) = 0, f′(0) = 1 lets an omitted value w produce \|a<sub>2</sub> + 1/w\| ≤ 2, forcing \|w\| ≥ 1/4.
 
-*True by definition.* Rank \#1870. MSC 30C25 (Covering theorems in conformal mapping theory), 30C55. arXiv math.CV. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#4890. MSC 30C25 (Covering theorems in conformal mapping theory), 30C55. arXiv math.CV. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A normalized univalent (schlicht) map f: 𝔻 → ℂ satisfies f(0) = 0 and f′(0) = 1; omitting a value w ≠ 0 lets one form the shifted normalized univalent map g(z) = w f(z)/(w − f(z)).
 
@@ -1101,7 +1101,7 @@
 
 **Remember:** Requiring ∂Ω to be a simple closed Jordan curve rules out slits and combs, making the Riemann map a homeomorphism on 𝔻̄.
 
-*Rules out counterexamples.* Rank \#1902. MSC 30C35 (General theory of conformal mappings), 30D40. arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#4418. MSC 30C35 (General theory of conformal mappings), 30D40. arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Jordan domain in ℂ is the bounded interior component of a Jordan curve, i.e., a topological embedding of the circle S¹ into ℂ.
 
@@ -1119,7 +1119,7 @@
 
 **Remember:** Writing conformality in ℝⁿ as Df<sup>T</sup> Df = \|det Df\|<sup>2/n</sup> I overdetermines the system for n ≥ 3, leaving only Möbius maps.
 
-*True by definition.* Rank \#2513. MSC 30C65 (Quasiconformal mappings in ℝ<sup>n</sup>, other generalizations), 53C18. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#5895. MSC 30C65 (Quasiconformal mappings in ℝ<sup>n</sup>, other generalizations), 53C18. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A mapping f: Ω → ℝⁿ on a domain Ω ⊂ ℝⁿ (n ≥ 3) is conformal if it satisfies the nonlinear Cauchy–Riemann system Df<sup>T</sup> Df = \|det Df\|<sup>2/n</sup> I (in the smooth or weak Sobolev W<sup>1,n</sup><sub>loc</sub> sense).
 
@@ -1137,7 +1137,7 @@
 
 **Remember:** Defining ω(z, E, D) as the harmonic solution for boundary indicator 1<sub>E</sub> makes log\|f\| bounds follow from comparison.
 
-*Makes the theorem clean to state or prove.* Rank \#3205. MSC 30C85 (Capacity and harmonic measure in the complex plane), 31A15. arXiv math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#2917. MSC 30C85 (Capacity and harmonic measure in the complex plane), 31A15. arXiv math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a planar domain D and a boundary subset E ⊂ ∂D, the harmonic measure ω(z, E, D) is the value at z of the harmonic function on D with boundary values 1 on E and 0 on ∂D ∖ E (equivalently, the probability Brownian motion from z first hits ∂D inside E).
 
@@ -1155,7 +1155,7 @@
 
 **Remember:** Defining K-quasiconformal by stretching extremal length ≤ K makes Grötzsch’s rectangle bound immediate.
 
-*True by definition.* Rank \#3235. MSC 30C62 (Quasiconformal mappings in the complex plane), 30C75. arXiv math.CV. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#4288. MSC 30C62 (Quasiconformal mappings in the complex plane), 30C75. arXiv math.CV. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The extremal length of a family Γ of curves in a plane domain is the supremum of L(ρ)²/A(ρ) over weights ρ ≥ 0 of finite positive area, where L(ρ) is the least ρ-length of a curve of Γ and A(ρ) = ∫ρ² dA is the ρ-area. A homeomorphism f between plane domains is K-quasiconformal if the extremal length of every curve family Γ is at most K times the extremal length of its image family f(Γ). The analytic definition instead asks that the derivative of f send small circles to ellipses with axis ratio at most K.
 
@@ -1174,7 +1174,7 @@
 
 **Remember:** Evaluating Green’s area integral on g(z) = z + ∑ b<sub>n</sub> z<sup>−n</sup> on \|z\| &gt; 1 makes omitted area π(1 − ∑ n\|b<sub>n</sub>\|²) ≥ 0.
 
-*True by definition.* Rank \#3268. MSC 30C50 (Coefficient problems for univalent and multivalent functions of one complex variable), 30C55. arXiv math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8321. MSC 30C50 (Coefficient problems for univalent and multivalent functions of one complex variable), 30C55. arXiv math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The exterior univalent class Σ consists of injective holomorphic functions g(z) = z + b<sub>0</sub> + ∑<sub>n=1</sub><sup>∞</sup> b<sub>n</sub> z<sup>−n</sup> on {z ∈ ℂ : \|z\| &gt; 1}.
 
@@ -1192,7 +1192,7 @@
 
 **Remember:** Fixing f(0) = 0 and f′(0) = 1 puts injective disk maps in a compact class S where \|aₙ\| ≤ n holds (de Branges).
 
-*Makes the theorem clean to state or prove.* Rank \#4149. MSC 30C55 (General theory of univalent and multivalent functions of one complex variable), 30C50. arXiv math.CV. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#3831. MSC 30C55 (General theory of univalent and multivalent functions of one complex variable), 30C50. arXiv math.CV. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A schlicht function is a one-to-one holomorphic map of the unit disc with f(0) = 0 and f′(0) = 1. Its Taylor series is then z + a₂z² + a₃z³ + ⋯. Every one-to-one holomorphic g becomes schlicht as (g − g(0))/g′(0).
 
@@ -1210,7 +1210,7 @@
 
 **Remember:** Defining curvature K(ρ) = −(Δ log ρ)/ρ² ≤ −1 lets the maximum principle force every holomorphic disk map to contract ρ.
 
-*True by definition.* Rank \#4184. MSC 30C80 (Maximum principle, Schwarz's lemma, Lindelöf principle, analogues and generalizations; subordination), 30F45. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#8743. MSC 30C80 (Maximum principle, Schwarz's lemma, Lindelöf principle, analogues and generalizations; subordination), 30F45. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A conformal metric ds = ρ(w)\|dw\| on a Riemann surface has Gaussian curvature K = −(Δ log ρ)/ρ², where the Poincaré metric on 𝔻 has constant curvature −1.
 
@@ -1228,7 +1228,7 @@
 
 **Remember:** Defining Sf via infinitesimal cross-ratio distortion makes Möbius maps vanish and yields the cocycle chain rule.
 
-*True by definition. Confidence: medium.* Rank \#4900. MSC 30C45 (Special classes of univalent and multivalent functions of one complex variable (starlike, convex, bounded rotation, etc.)), 51B10, 37F34. arXiv math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition. Confidence: medium.* Rank \#4992. MSC 30C45 (Special classes of univalent and multivalent functions of one complex variable (starlike, convex, bounded rotation, etc.)), 51B10, 37F34. arXiv math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Schwarzian of a locally injective holomorphic f measures how f distorts the cross-ratio of four nearby points. Let R = (z₃−z₁)(z₄−z₂)/((z₃−z₂)(z₄−z₁)) for distinct points, and let Rf be the same ratio of their images. Then Sf(z) is six times the limit of (Rf/R − 1)/((z₁−z₂)(z₃−z₄)) as all four points tend to z.
 
@@ -1244,7 +1244,7 @@
 
 **Remember:** Bounding quadrilateral moduli by K forces ℝ-boundary maps to keep adjacent ratios bounded (Beurling–Ahlfors).
 
-*True by definition.* Rank \#5613. MSC 30C62 (Quasiconformal mappings in the complex plane), 30F60. arXiv math.CV. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#10425. MSC 30C62 (Quasiconformal mappings in the complex plane), 30F60. arXiv math.CV. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A homeomorphism of the upper half-plane is K-quasiconformal if it changes the modulus of every quadrilateral by a factor between 1/K and K. Here a quadrilateral is a Jordan domain with four marked boundary points, and its modulus is the side ratio of the rectangle onto which it maps conformally. An increasing homeomorphism h of the real line is quasisymmetric if there is M ≥ 1 with 1/M ≤ (h(x + t) − h(x))/(h(x) − h(x − t)) ≤ M for all x and all t &gt; 0.
 
@@ -1263,7 +1263,7 @@
 
 **Remember:** Requiring ∑(1 − \|z<sub>n</sub>\|) &lt; ∞ captures the exact zero sets of nonzero bounded holomorphic functions on the disk.
 
-*Rules out counterexamples.* Rank \#5657. MSC 30C15 (Zeros of polynomials, rational functions, and other analytic functions of one complex variable (e.g., zeros of functions with bounded Dirichlet integral)). arXiv math.CV. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#7906. MSC 30C15 (Zeros of polynomials, rational functions, and other analytic functions of one complex variable (e.g., zeros of functions with bounded Dirichlet integral)). arXiv math.CV. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A sequence (zₙ) in the unit disk satisfies the Blaschke condition when its points approach the circle fast (our own). Precisely, their total distance to it, ∑(1 − \|zₙ\|), is finite.
 
@@ -1279,7 +1279,7 @@
 
 **Remember:** Writing a surface metric as λ\|dz + μ dz̄\|² turns finding conformal coordinates into solving w<sub>z</sub>̄ = μ w<sub>z</sub>.
 
-*True by definition.* Rank \#5707. MSC 30C62 (Quasiconformal mappings in the complex plane), 53B20. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#7843. MSC 30C62 (Quasiconformal mappings in the complex plane), 53B20. arXiv math.CV, math.DG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Write a Riemannian metric on a plane domain as ds² = E dx² + 2F dx dy + G dy² = λ\|dz + μ dz̄\|² with λ &gt; 0. The complex function μ = (E − G + 2iF)/(E + G + 2√(EG − F²)) is the Beltrami coefficient of the metric, and \|μ\| &lt; 1. Isothermal coordinates are coordinates (u, v) in which the metric is a positive function times du² + dv².
 
@@ -1298,7 +1298,7 @@
 
 **Remember:** Maximizing (1 − \|z\|)\|f′(z)\| on 𝔻 isolates a near-linear subdisk, giving every \|f′(0)\| = 1 map a universal unramified disk.
 
-*Makes the theorem clean to state or prove.* Rank \#6630. MSC 30C25 (Covering theorems in conformal mapping theory), 30C55. arXiv math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#8668. MSC 30C25 (Covering theorems in conformal mapping theory), 30C55. arXiv math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For holomorphic f: 𝔻 → ℂ with \|f′(0)\| = 1, a schlicht disk of f is an open disk D ⊂ f(𝔻) on which some local inverse branch of f is defined; Bloch’s constant B is the infimum of maximal schlicht-disk radii over all such f.
 
@@ -1316,7 +1316,7 @@
 
 **Remember:** Using \|f′(0)\| of a Riemann map f: 𝔻 → D defines conformal radius, whose reciprocal at ∞ is logarithmic capacity.
 
-*True by definition.* Rank \#8148. MSC 30C85 (Capacity and harmonic measure in the complex plane), 30C35. arXiv math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7816. MSC 30C85 (Capacity and harmonic measure in the complex plane), 30C35. arXiv math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The conformal radius of a simply connected planar domain D ≠ ℂ viewed from z ∈ D is \|f′(0)\|, where f: 𝔻 → D is a conformal bijection with f(0) = z. For a compact connected set K, its logarithmic capacity (or transfinite diameter) is the inverse of the conformal radius of ℂ̂ ∖ K viewed from ∞.
 
@@ -1334,7 +1334,7 @@
 
 **Remember:** Indexing injective disk maps fₜ by expanding images defines transitions φₛ,ₜ = fₜ⁻¹∘fₛ that compose as a flow.
 
-*True by definition.* Rank \#8180. MSC 30C55 (General theory of univalent and multivalent functions of one complex variable). arXiv math.CV. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#12426. MSC 30C55 (General theory of univalent and multivalent functions of one complex variable). arXiv math.CV. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Loewner chain is a family of injective holomorphic maps fₜ from the disk whose images grow with t. The transition from time s to t is φₛ,ₜ = fₜ⁻¹ ∘ fₛ, defined because the image of fₛ lies inside that of fₜ.
 
@@ -1350,7 +1350,7 @@
 
 **Remember:** Defining mod Γ = inf ∫ρ² dA over ρ-length ≥ 1 densities makes subadditivity follow by summing ρ²<sub>k</sub>.
 
-*True by definition.* Rank \#8975. MSC 30C70 (Extremal problems for conformal and quasiconformal mappings, variational methods), 31A15. arXiv math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#9148. MSC 30C70 (Extremal problems for conformal and quasiconformal mappings, variational methods), 31A15. arXiv math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A Borel density ρ ≥ 0 is admissible for a curve family if every locally rectifiable curve in the family has ρ-length at least one. The modulus of the family is the infimum of ∫ρ² dA over its admissible densities.
 
@@ -1368,7 +1368,7 @@
 
 **Remember:** Solving h<sub>z</sub>̄ = μh<sub>z</sub> for the Beltrami coefficient μ = f<sub>z</sub>̄/f<sub>z</sub> of quasiregular f makes f∘h⁻¹ holomorphic.
 
-*True by definition. Confidence: medium.* Rank \#9717. MSC 30C62 (Quasiconformal mappings in the complex plane), 30C65. arXiv math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition. Confidence: medium.* Rank \#12781. MSC 30C62 (Quasiconformal mappings in the complex plane), 30C65. arXiv math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A quasiregular map on a plane domain is a non-constant continuous map f with locally square-integrable weak derivatives and \|f<sub>z</sub>̄\| ≤ k\|f<sub>z</sub>\| almost everywhere, for some k &lt; 1, where f<sub>z</sub> = (f<sub>x</sub> − i f<sub>y</sub>)/2 and f<sub>z</sub>̄ = (f<sub>x</sub> + i f<sub>y</sub>)/2; it need not be injective. Its Beltrami coefficient is μ = f<sub>z</sub>̄/f<sub>z</sub>, set to 0 where f<sub>z</sub> = 0. The injective quasiregular maps are the quasiconformal maps.
 
@@ -1387,7 +1387,7 @@
 
 **Remember:** Requiring Re(1 + z f″/f′) &gt; 0 forces image circle tangents to turn monotonically, characterizing convex conformal maps.
 
-*True by definition.* Rank \#9759. MSC 30C45 (Special classes of univalent and multivalent functions of one complex variable (starlike, convex, bounded rotation, etc.)), 30C55. arXiv math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#9190. MSC 30C45 (Special classes of univalent and multivalent functions of one complex variable (starlike, convex, bounded rotation, etc.)), 30C55. arXiv math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A univalent holomorphic map f on 𝔻 with f(0) = 0 and f′(0) = 1 is convex if its image f(𝔻) is a convex set; the turning rate of the tangent to f(r e<sup>iθ</sup>) is ∂/∂θ arg(i r e<sup>iθ</sup> f′(r e<sup>iθ</sup>)) = Re(1 + z f″(z)/f′(z)).
 
@@ -1405,7 +1405,7 @@
 
 **Remember:** A curve-fixing quasiconformal reflection R<sub>1</sub> extends any disk map f onto a quasidisc via R<sub>1</sub> ∘ f ∘ R<sub>0</sub>.
 
-*True by definition.* Rank \#10411. MSC 30C62 (Quasiconformal mappings in the complex plane), 30C35. arXiv math.CV. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#11863. MSC 30C62 (Quasiconformal mappings in the complex plane), 30C35. arXiv math.CV. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A quasicircle is the image of a circle under a quasiconformal homeomorphism of the Riemann sphere, that is, a homeomorphism that distorts small circles to ellipses of bounded axis ratio; a quasidisc is the inside of a quasicircle. A quasiconformal reflection in a Jordan curve is an orientation-reversing quasiconformal map of the sphere that is its own inverse, fixes each point of the curve and swaps the two sides.
 
@@ -1424,7 +1424,7 @@
 
 **Remember:** Writing f = g ∘ ω for disk self-map ω with ω(0)=0 makes Littlewood’s mean bounds follow from subharmonicity.
 
-*True by definition.* Rank \#11284. MSC 30C80 (Maximum principle, Schwarz's lemma, Lindelöf principle, analogues and generalizations; subordination), 30H10. arXiv math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#12779. MSC 30C80 (Maximum principle, Schwarz's lemma, Lindelöf principle, analogues and generalizations; subordination), 30H10. arXiv math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A holomorphic function f on the unit disk is subordinate to g (written f ≺ g) if f = g ∘ ω for some holomorphic self-map ω: 𝔻 → 𝔻 with ω(0) = 0.
 
@@ -1442,7 +1442,7 @@
 
 **Remember:** Testing starlikeness by Re(z f′(z)/f(z)) &gt; 0 turns a geometric ray condition into positive harmonic functions.
 
-*True by definition.* Rank \#12380. MSC 30C45 (Special classes of univalent and multivalent functions of one complex variable (starlike, convex, bounded rotation, etc.)), 30C50. arXiv math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#11732. MSC 30C45 (Special classes of univalent and multivalent functions of one complex variable (starlike, convex, bounded rotation, etc.)), 30C50. arXiv math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A univalent function f on the unit disk with f(0) = 0 and f′(0) = 1 is starlike if its image contains the segment from 0 to w whenever it contains w.
 
@@ -1460,7 +1460,7 @@
 
 **Remember:** Using spherical distance lets normal families converge to ∞, making any family omitting 3 values normal.
 
-*Rules out counterexamples.* Rank \#382. MSC 30D45 (Normal functions of one complex variable, normal families), 30D35, 37F44. arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#3191. MSC 30D45 (Normal functions of one complex variable, normal families), 30D35, 37F44. arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A family of meromorphic functions on a domain is normal if every sequence in it has a subsequence that converges uniformly on compact sets. Convergence is measured in the spherical distance, so a subsequence may converge to the constant ∞.
 
@@ -1478,7 +1478,7 @@
 
 **Remember:** Viewing meromorphic maps as holomorphic into the Riemann sphere treats poles as values, unifying Picard’s theorems.
 
-*Makes the theorem clean to state or prove.* Rank \#553. MSC 30D30 (Meromorphic functions of one complex variable (general theory)), 30D35. arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#1657. MSC 30D30 (Meromorphic functions of one complex variable (general theory)), 30D35. arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A meromorphic function is a holomorphic map into the Riemann sphere, with 1/f as the coordinate near a pole. So ∞ is a value like any other. An isolated singularity is essential if the map has no holomorphic extension there into the sphere.
 
@@ -1494,7 +1494,7 @@
 
 **Remember:** Multiplying 1−z by exp(z + ⋯ + zⁿ/n) cancels Taylor terms up to zⁿ, forcing infinite zero products to converge.
 
-*Makes the theorem clean to state or prove.* Rank \#911. MSC 30D20 (Entire functions of one complex variable (general theory)), 30C15. arXiv math.CV. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#3038. MSC 30D20 (Entire functions of one complex variable (general theory)), 30C15. arXiv math.CV. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Weierstrass’s elementary factors are E₀(z) = 1 − z and Eₙ(z) = (1 − z) exp(z + z²/2 + … + zⁿ/n) for n ≥ 1. Each vanishes only at z = 1.
 
@@ -1510,7 +1510,7 @@
 
 **Remember:** Pairing counting N(r,a) with proximity m(r,a) turns Jensen’s formula into T(r,f) = N(r,a)+m(r,a)+O(1) for every a.
 
-*Makes the theorem clean to state or prove.* Rank \#932. MSC 30D35 (Value distribution of meromorphic functions of one complex variable, Nevanlinna theory), 32H30. arXiv math.CV. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#3032. MSC 30D35 (Value distribution of meromorphic functions of one complex variable, Nevanlinna theory), 32H30. arXiv math.CV. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The counting function N(r, a) sums log(r/\|z\|) over the solutions z of f = a in 0 &lt; \|z\| &lt; r, with multiplicity. The proximity function m(r, a) is the mean over \|z\| = r of max(0, log(1/\|f − a\|)), or of max(0, log\|f\|) when a = ∞. Nevanlinna’s characteristic is T(r, f) = N(r, ∞) + m(r, ∞), and each solution at 0 adds log r to the counting function.
 
@@ -1528,7 +1528,7 @@
 
 **Remember:** Blaschke-stripping zeros makes log\|f\| harmonic, equating its circle mean to log\|f(0)\| + ∑ log(r/\|a<sub>k</sub>\|).
 
-*True by definition.* Rank \#955. MSC 30D20 (Entire functions of one complex variable (general theory)), 30D35, 32A22. arXiv math.CV. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#617. MSC 30D20 (Entire functions of one complex variable (general theory)), 30D35, 32A22. arXiv math.CV. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For f holomorphic on \|z\| ≤ r with f(0) ≠ 0 and zeros a<sub>1</sub>, …, a<sub>n</sub> inside \|z\| &lt; r, the Blaschke-stripped function g(z) = f(z) ∏ (r² − ā<sub>k</sub> z)/(r(z − a<sub>k</sub>)) has the same modulus on \|z\| = r and no zeros inside.
 
@@ -1546,7 +1546,7 @@
 
 **Remember:** Growth order ρ = inf{c : \|f(z)\| ≤ exp(\|z\|ᶜ)} bounds factor genus and exponential polynomial degree by ⌊ρ⌋.
 
-*Makes the theorem clean to state or prove.* Rank \#1355. MSC 30D15 (Special classes of entire functions of one complex variable and growth estimates), 30D20. arXiv math.CV. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#5736. MSC 30D15 (Special classes of entire functions of one complex variable and growth estimates), 30D20. arXiv math.CV. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The order of an entire function f is the infimum of the numbers c &gt; 0 with \|f(z)\| ≤ exp(\|z\|ᶜ) for all large \|z\|. The elementary factors are E₀(z) = 1 − z and Eₚ(z) = (1 − z) exp(z + z²/2 + … + zᵖ/p) for p ≥ 1.
 
@@ -1562,7 +1562,7 @@
 
 **Remember:** Defining the Fatou set by local normality of {fⁿ} makes total invariance and the chaos dichotomy immediate.
 
-*True by definition.* Rank \#1379. MSC 30D05 (Functional equations in the complex plane, iteration and composition of analytic functions of one complex variable), 37F10. arXiv math.DS, math.CV. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#1013. MSC 30D05 (Functional equations in the complex plane, iteration and composition of analytic functions of one complex variable), 37F10. arXiv math.DS, math.CV. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a rational map f on the Riemann sphere, the Fatou set F(f) is the largest open set on which the iterates {fⁿ} form a normal family in the spherical metric, and its closed complement J(f) is the Julia set.
 
@@ -1580,7 +1580,7 @@
 
 **Remember:** Subtracting a finite Taylor polynomial from each prescribed principal part forces ∑(P<sub>n</sub> − Q<sub>n</sub>) to converge globally.
 
-*Makes the theorem clean to state or prove.* Rank \#1404. MSC 30D10 (Representations of entire functions of one complex variable by series and integrals), 30D30. arXiv math.CV. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#4006. MSC 30D10 (Representations of entire functions of one complex variable by series and integrals), 30D30. arXiv math.CV. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Given a discrete sequence of poles (a<sub>n</sub>) → ∞ in ℂ and principal parts P<sub>n</sub>(z) = ∑<sub>k=1</sub><sup>m<sub>n</sub></sup> c<sub>n,k</sub>/(z − a<sub>n</sub>)<sup>k</sup>, a Mittag-Leffler series replaces each P<sub>n</sub> with P<sub>n</sub> − Q<sub>n</sub>, where Q<sub>n</sub> is a high-degree Taylor truncation of P<sub>n</sub> about 0.
 
@@ -1598,7 +1598,7 @@
 
 **Remember:** Measuring missing values by δ(a) = 1 − limsup N(r,a)/T(r) turns the Second Main Theorem into ∑ δ(a) ≤ 2.
 
-*Makes the theorem clean to state or prove.* Rank \#4223. MSC 30D35 (Value distribution of meromorphic functions of one complex variable, Nevanlinna theory). arXiv math.CV. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#9503. MSC 30D35 (Value distribution of meromorphic functions of one complex variable, Nevanlinna theory). arXiv math.CV. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The deficiency δ(a) = 1 − limsup N(r, a)/T(r), as r → ∞, measures how far f falls short of taking the value a as often as its growth allows. Here N(r, a) counts solutions of f = a in \|z\| &lt; r with multiplicity, weighting z ≠ 0 by log(r/\|z\|) and z = 0 by log r. The characteristic T(r) is N(r, ∞) plus the mean over \|z\| = r of max(0, log\|f\|).
 
@@ -1614,7 +1614,7 @@
 
 **Remember:** Approaching ζ in a wedge \|z−ζ\| ≤ M(1−\|z\|) guarantees almost-everywhere boundary limits for Hᵖ maps (Fatou).
 
-*Rules out counterexamples. Confidence: medium.* Rank \#4260. MSC 30D40 (Cluster sets, prime ends, boundary behavior), 30H10, 31A20. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples. Confidence: medium.* Rank \#9107. MSC 30D40 (Cluster sets, prime ends, boundary behavior), 30H10, 31A20. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A path z(t) in the unit disk approaches a circle point ζ non-tangentially if it tends to ζ inside a wedge at ζ. This means that the ratio \|z(t) − ζ\|/(1 − \|z(t)\|) stays bounded along the path.
 
@@ -1632,7 +1632,7 @@
 
 **Remember:** Solving F(h(z)) = F(z)<sup>n</sup> turns any order-n superattracting fixed point into z ↦ z<sup>n</sup> and defines external rays.
 
-*True by definition.* Rank \#4948. MSC 30D05 (Functional equations in the complex plane, iteration and composition of analytic functions of one complex variable), 37F10. arXiv math.CV, math.DS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#6624. MSC 30D05 (Functional equations in the complex plane, iteration and composition of analytic functions of one complex variable), 37F10. arXiv math.CV, math.DS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Near a superattracting fixed point a of order n ≥ 2 where h(z) = a + c(z − a)<sup>n</sup> + O((z − a)<sup>n+1</sup>), a Böttcher coordinate is a local biholomorphism F with F(a) = 0 satisfying F(h(z)) = (F(z))<sup>n</sup>.
 
@@ -1650,7 +1650,7 @@
 
 **Remember:** Lifting a map omitting {0, 1} through the elliptic modular cover yields an explicit bound on \|f(z)\| from \|z\| and \|f(0)\|.
 
-*Makes the theorem clean to state or prove.* Rank \#5752. MSC 30D45 (Normal functions of one complex variable, normal families), 30C80. arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#8962. MSC 30D45 (Normal functions of one complex variable, normal families), 30C80. arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A holomorphic function f: 𝔻 → ℂ \\ {0, 1} omits two values and therefore lifts to a holomorphic map into the hyperbolic universal cover ℍ of ℂ \\ {0, 1}.
 
@@ -1668,7 +1668,7 @@
 
 **Remember:** Rescaling near unbounded spherical derivatives extracts a nonconstant entire limit, proving Bloch’s principle.
 
-*Makes the theorem clean to state or prove.* Rank \#6666. MSC 30D45 (Normal functions of one complex variable, normal families), 30D35. arXiv math.CV. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#11687. MSC 30D45 (Normal functions of one complex variable, normal families), 30D35. arXiv math.CV. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a family ℱ of meromorphic functions on a domain D, a Zalcman rescaling sequence has the form g<sub>n</sub>(ζ) = f<sub>n</sub>(z<sub>n</sub> + ρ<sub>n</sub> ζ) with z<sub>n</sub> → z<sub>0</sub> ∈ D and ρ<sub>n</sub> → 0⁺ chosen to normalize the spherical derivative g<sub>n</sub><sup>\#</sup>(0) = 1.
 
@@ -1686,7 +1686,7 @@
 
 **Remember:** Grouping shrinking crosscut chains into prime ends restores a boundary bijection for every simply connected domain.
 
-*Makes the theorem clean to state or prove.* Rank \#7312. MSC 30D40 (Cluster sets, prime ends, boundary behavior), 30C35, 31A20. arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#8237. MSC 30D40 (Cluster sets, prime ends, boundary behavior), 30C35, 31A20. arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A crosscut of a domain is an open Jordan arc in it whose two distinct endpoints lie on the boundary. A chain is a sequence of crosscuts with disjoint closures, each separating its neighbours, whose spherical diameters tend to zero. A prime end is a class of chains, two chains being in one class when each eventually lies beyond every crosscut of the other.
 
@@ -1704,7 +1704,7 @@
 
 **Remember:** Integrating normalized spherical image area A(t)/t gives a Nevanlinna characteristic invariant under sphere rotations.
 
-*True by definition.* Rank \#7349. MSC 30D35 (Value distribution of meromorphic functions of one complex variable, Nevanlinna theory). arXiv math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#11475. MSC 30D35 (Value distribution of meromorphic functions of one complex variable, Nevanlinna theory). arXiv math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Ahlfors–Shimizu characteristic of a meromorphic function measures growth by spherical area. Let A(t) be the spherical area of the image of \|z\| ≤ t, counted with multiplicity and divided by the area of the sphere. The characteristic at r is the integral of A(t)/t from 0 to r.
 
@@ -1720,7 +1720,7 @@
 
 **Remember:** Bounding growth along the imaginary axis below e<sup>π\|y\|</sup> rules out sin(πz), forcing any f vanishing on ℕ to be 0.
 
-*Rules out counterexamples.* Rank \#8212. MSC 30D15 (Special classes of entire functions of one complex variable and growth estimates), 30D20. arXiv math.CV. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#7084. MSC 30D15 (Special classes of entire functions of one complex variable and growth estimates), 30D20. arXiv math.CV. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** An analytic function f on Re(z) ≥ 0 has exponential type τ overall and imaginary type c &lt; π if \|f(z)\| ≤ C e<sup>τ\|z\|</sup> on Re(z) ≥ 0 and \|f(iy)\| ≤ C e<sup>c\|y\|</sup> on the imaginary axis.
 
@@ -1738,7 +1738,7 @@
 
 **Remember:** Defining h<sub>f</sub>(θ) = lim sup r<sup>−ρ</sup> log\|f(r e<sup>iθ</sup>)\| turns directional growth of order-ρ entire maps into convex geometry.
 
-*Makes the theorem clean to state or prove.* Rank \#9020. MSC 30D15 (Special classes of entire functions of one complex variable and growth estimates). arXiv math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#4068. MSC 30D15 (Special classes of entire functions of one complex variable and growth estimates). arXiv math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For an entire function f of finite order ρ &gt; 0 and finite type, its Phragmén–Lindelöf indicator function is h<sub>f</sub>(θ) = lim sup<sub>r→∞</sub> r<sup>−ρ</sup> log\|f(r e<sup>iθ</sup>)\|.
 
@@ -1756,7 +1756,7 @@
 
 **Remember:** Using spherical derivative 2\|f′\|/(1+\|f\|²) turns Arzelà–Ascoli equicontinuity into a direct local bound (Marty).
 
-*Makes the theorem clean to state or prove.* Rank \#11308. MSC 30D45 (Normal functions of one complex variable, normal families). arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#10335. MSC 30D45 (Normal functions of one complex variable, normal families). arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The spherical derivative 2\|f′\|/(1 + \|f\|²) of a meromorphic f measures how fast f stretches lengths when values lie on the unit sphere, with ∞ as a point. At a pole use the same formula for 1/f.
 
@@ -1772,7 +1772,7 @@
 
 **Remember:** Excluding disk automorphisms conjugate to rotations forces all disk self-map iterates to one Denjoy–Wolff point.
 
-*Rules out counterexamples.* Rank \#11884. MSC 30D05 (Functional equations in the complex plane, iteration and composition of analytic functions of one complex variable). arXiv math.CV. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#12827. MSC 30D05 (Functional equations in the complex plane, iteration and composition of analytic functions of one complex variable). arXiv math.CV. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** An elliptic disk automorphism is a holomorphic bijection of the disk with an interior fixed point, the identity included. After a change of disk coordinates it is a rotation about zero.
 
@@ -1788,7 +1788,7 @@
 
 **Remember:** Placing one pole in each complementary component lets pole-pushing approximate any holomorphic map on K uniformly.
 
-*True by definition.* Rank \#1430. MSC 30E10 (Approximation in the complex plane), 30E20, 41A20. arXiv math.CV. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#3842. MSC 30E10 (Approximation in the complex plane), 30E20, 41A20. arXiv math.CV. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Given a compact set K ⊂ ℂ̂, a pole set A is admissible for K if A contains at least one point from every connected component of ℂ̂ \\ K.
 
@@ -1806,7 +1806,7 @@
 
 **Remember:** Continuity on K plus holomorphy on int(K) suffices for uniform polynomial approximation when ℂ \\ K is connected.
 
-*Rules out counterexamples.* Rank \#1934. MSC 30E10 (Approximation in the complex plane), 30H50. arXiv math.CV. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#5523. MSC 30E10 (Approximation in the complex plane), 30H50. arXiv math.CV. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** For a compact set K ⊂ ℂ, the uniform algebra A(K) consists of all continuous functions f: K → ℂ whose restriction to the interior int(K) is holomorphic.
 
@@ -1824,7 +1824,7 @@
 
 **Remember:** When ℂ ∖ K is connected, Runge can push every rational pole off to ∞, yielding uniform polynomial approximation.
 
-*Rules out counterexamples.* Rank \#3304. MSC 30E10 (Approximation in the complex plane). arXiv math.CV. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*Rules out counterexamples.* Rank \#9211. MSC 30E10 (Approximation in the complex plane). arXiv math.CV. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A compact plane set is full, or has no holes, if its complement is connected. Then every outside point can be joined to infinity without crossing the set.
 
@@ -1840,7 +1840,7 @@
 
 **Remember:** Deforming a contour onto Im g(z) = const through a saddle g′(z<sub>0</sub>) = 0 kills oscillations and isolates a Gaussian peak.
 
-*Makes the theorem clean to state or prove.* Rank \#3340. MSC 30E15 (Asymptotic representations in the complex plane), 41A60. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#4608. MSC 30E15 (Asymptotic representations in the complex plane), 41A60. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a complex integral ∫<sub>C</sub> f(z) e<sup>λ g(z)</sup> dz with large λ &gt; 0, a steepest-descent contour C′ passes through a saddle point g′(z<sub>0</sub>) = 0 along the path where Im g(z) is constant and Re g(z) drops as fast as possible.
 
@@ -1858,7 +1858,7 @@
 
 **Remember:** Excising symmetric ε-arcs around z ∈ C isolates the singular integral so inside/outside limits jump by ±½φ(z).
 
-*Makes the theorem clean to state or prove.* Rank \#5789. MSC 30E20 (Integration, integrals of Cauchy type, integral representations of analytic functions in the complex plane), 46F20, 26A42. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#9762. MSC 30E20 (Integration, integrals of Cauchy type, integral representations of analytic functions in the complex plane), 46F20, 26A42. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let z be a point of a smooth contour C. The Cauchy principal value of the integral of φ(ζ)/(ζ − z) over C deletes the arc where \|ζ − z\| &lt; ε, then lets ε decrease to zero.
 
@@ -1876,7 +1876,7 @@
 
 **Remember:** Tracking rays where Re(g<sub>1</sub> − g<sub>2</sub>) = 0 or Im(g<sub>1</sub> − g<sub>2</sub>) = 0 explains why one analytic function changes series.
 
-*Makes the theorem clean to state or prove.* Rank \#7396. MSC 30E15 (Asymptotic representations in the complex plane), 34M40. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#11525. MSC 30E15 (Asymptotic representations in the complex plane), 34M40. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For an analytic function approximated by combinations of exponentials e<sup>g<sub>j</sub>(z)</sup>, anti-Stokes curves are rays where Re(g<sub>1</sub> − g<sub>2</sub>) = 0 (equal magnitude) and Stokes curves are rays where Im(g<sub>1</sub> − g<sub>2</sub>) = 0 (maximal dominance gap).
 
@@ -1894,7 +1894,7 @@
 
 **Remember:** Packaging a positive measure μ as S(z) = ∫ dμ(t)/(t − z) turns moments m<sub>n</sub> into its asymptotic series at ∞.
 
-*Makes the theorem clean to state or prove.* Rank \#7448. MSC 30E05 (Moment problems and interpolation problems in the complex plane), 44A60. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#10947. MSC 30E05 (Moment problems and interpolation problems in the complex plane), 44A60. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Stieltjes transform of a positive measure μ on \[0, ∞) is the holomorphic function S\_μ(z) = ∫<sub>0</sub><sup>∞</sup> dμ(t)/(t − z) on ℂ \\ \[0, ∞), which maps the upper half-plane ℍ into ℍ.
 
@@ -1912,7 +1912,7 @@
 
 **Remember:** Taking log g turns a zero-winding multiplicative jump into an additive jump solved by the Cauchy transform.
 
-*True by definition. Confidence: medium.* Rank \#11617. MSC 30E25 (Boundary value problems in the complex plane), 45E05. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition. Confidence: medium.* Rank \#12393. MSC 30E25 (Boundary value problems in the complex plane), 45E05. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Cauchy transform of a smooth function ℓ on the counterclockwise unit circle is C(z) = (1/(2πi))∮ ℓ(ζ)/(ζ − z) dζ, for z off the circle. It is analytic inside and outside the circle.
 
@@ -1928,7 +1928,7 @@
 
 **Remember:** Encoding allowed poles as a sum D = ∑ nₚ·p turns meromorphic existence into ℓ(D) − ℓ(K − D) = deg(D) + 1 − g.
 
-*Makes the theorem clean to state or prove.* Rank \#93. MSC 30F10 (Compact Riemann surfaces and uniformization), 14H55. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#1723. MSC 30F10 (Compact Riemann surfaces and uniformization), 14H55. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A divisor on a compact Riemann surface X is a finite formal integer sum D = ∑ nₚ · p with degree deg(D) = ∑ nₚ. The space L(D) consists of meromorphic functions f on X whose divisor of zeros and poles satisfies (f) + D ≥ 0, with dimension ℓ(D).
 
@@ -1946,7 +1946,7 @@
 
 **Remember:** Lifting any Riemann surface to its simply connected universal cover identifies it as a quotient of ℂ̂, ℂ, or 𝔻.
 
-*Makes the theorem clean to state or prove.* Rank \#191. MSC 30F10 (Compact Riemann surfaces and uniformization), 30F45, 32Q30. arXiv math.CV, math.GT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#1267. MSC 30F10 (Compact Riemann surfaces and uniformization), 30F45, 32Q30. arXiv math.CV, math.GT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Riemann surface is elliptic, parabolic, or hyperbolic according as its simply connected universal covering surface is biholomorphic to the Riemann sphere ℂ̂, the complex plane ℂ, or the open unit disk 𝔻.
 
@@ -1964,7 +1964,7 @@
 
 **Remember:** Relaxing harmonicity to sub-mean-value lets the supremum of subharmonic minorants solve Dirichlet’s problem.
 
-*Makes the theorem clean to state or prove.* Rank \#702. MSC 30F15 (Harmonic functions on Riemann surfaces), 31A05, 31B20. arXiv math.CV, math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#4361. MSC 30F15 (Harmonic functions on Riemann surfaces), 31A05, 31B20. arXiv math.CV, math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A continuous (or upper semicontinuous) function v on a domain is subharmonic if on every closed disk in the domain it lies at or below the harmonic function sharing its boundary values. The Perron solution for boundary data φ is u(z) = sup v(z) over all subharmonic v with limsup v ≤ φ on the boundary.
 
@@ -1982,7 +1982,7 @@
 
 **Remember:** Recording local branching z ↦ zᵉ subtracts e−1 sheets at each branch point, giving χ(S′) = Nχ(S) − ∑(eₚ−1).
 
-*Makes the theorem clean to state or prove.* Rank \#728. MSC 30F10 (Compact Riemann surfaces and uniformization), 14H30. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#607. MSC 30F10 (Compact Riemann surfaces and uniformization), 14H30. arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Near each point P′, a nonconstant holomorphic map π between compact Riemann surfaces looks like z ↦ zᵉ in suitable local coordinates. The number e = eₚ is the ramification index, the number of sheets meeting at P′, and π is ramified at P′ when e &gt; 1.
 
@@ -2000,7 +2000,7 @@
 
 **Remember:** Tracking isotopy markings builds Teichmüller space so forgetting the marking divides by Mod(Σ) to moduli.
 
-*True by definition.* Rank \#984. MSC 30F60 (Teichmüller theory for Riemann surfaces). arXiv math.CV. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#1540. MSC 30F60 (Teichmüller theory for Riemann surfaces). arXiv math.CV. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A point of Teichmüller space is a Riemann surface with a marking, an orientation-preserving homeomorphism from a fixed closed oriented surface Σ. Two marked surfaces are the same point when a holomorphic isomorphism carries one marking to the other up to isotopy. The mapping class group, the orientation-preserving homeomorphisms of Σ up to isotopy, acts by changing the marking.
 
@@ -2016,7 +2016,7 @@
 
 **Remember:** Defining the Jacobian modulo closed-loop periods cancels any loop difference between integration paths.
 
-*True by definition.* Rank \#1964. MSC 30F30 (Differentials on Riemann surfaces). arXiv math.CV. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#1701. MSC 30F30 (Differentials on Riemann surfaces). arXiv math.CV. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A period of a compact Riemann surface is a functional on its holomorphic differentials given by integration over a closed path. The Jacobian is the dual space of the holomorphic differentials modulo the periods. The Abel–Jacobi map sends a point to the class of integration along any path from a fixed base point.
 
@@ -2032,7 +2032,7 @@
 
 **Remember:** Assigning length ℓᵢ &gt; 0 and twist τᵢ ∈ ℝ to 3g−3 pants curves identifies Teichmüller space with ℝ₊³ᵍ⁻³ × ℝ³ᵍ⁻³.
 
-*True by definition.* Rank \#2544. MSC 30F60 (Teichmüller theory for Riemann surfaces), 57K20, 32G15. arXiv math.GT, math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1169. MSC 30F60 (Teichmüller theory for Riemann surfaces), 57K20, 32G15. arXiv math.GT, math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Teichmüller space T(S) of a closed surface S of genus g ≥ 2 is the set of metrics of curvature −1 on S, where two metrics are the same point when a diffeomorphism that can be deformed to the identity carries one to the other. Fix 3g − 3 disjoint simple closed curves that cut S into pairs of pants, which are spheres with three holes. The Fenchel–Nielsen coordinates of a metric are, for each of these curves, the length of the closed geodesic in its homotopy class and a real number, the twist, that measures how far the two sides are rotated against each other along that geodesic.
 
@@ -2051,7 +2051,7 @@
 
 **Remember:** Defining hyperbolic distance by log cross-ratio with boundary endpoints makes PSL₂(ℝ) act by isometries.
 
-*True by definition. Confidence: medium.* Rank \#3385. MSC 30F45 (Conformal metrics (hyperbolic, Poincaré, distance functions)), 51M10. arXiv math.CV, math.MG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition. Confidence: medium.* Rank \#699. MSC 30F45 (Conformal metrics (hyperbolic, Poincaré, distance functions)), 51M10. arXiv math.CV, math.MG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The hyperbolic distance between two distinct points p, q of the upper half-plane is the logarithm of a cross-ratio. Take the semicircle or vertical line through p and q that meets the real axis at right angles, with endpoints ordered a, p, q, b. The distance is log\|(q−a)(p−b)/((p−a)(q−b))\|, taking a limit when an endpoint is ∞, and zero when p = q.
 
@@ -2067,7 +2067,7 @@
 
 **Remember:** Pulling μ back by Γ on ℍ and setting μ = 0 on ℍ⁻ conjugates Γ by one Beltrami solution into a quasi-Fuchsian group.
 
-*True by definition.* Rank \#3435. MSC 30F40 (Kleinian groups (aspects of compact Riemann surfaces and uniformization)), 30F60, 30C62. arXiv math.CV, math.GT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#5481. MSC 30F40 (Kleinian groups (aspects of compact Riemann surfaces and uniformization)), 30F60, 30C62. arXiv math.CV, math.GT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Let Γ be a Fuchsian group, a discrete group of Möbius maps of the upper half-plane ℍ, with ℍ/Γ a closed surface of genus g ≥ 2. A Beltrami coefficient for Γ is a measurable function μ on the Riemann sphere with sup \|μ\| &lt; 1 and μ(γ(z))·conj(γ′(z))/γ′(z) = μ(z) for every γ in Γ, where conj is complex conjugation. A quasi-Fuchsian group is a group w∘Γ∘w<sup>−1</sup>, where w is a homeomorphism of the sphere that solves the Beltrami equation w<sub>z</sub>̄ = μ w<sub>z</sub>.
 
@@ -2086,7 +2086,7 @@
 
 **Remember:** Recording the Schwarzian S(f) on ℍ⁻ of each Beltrami deformation embeds Teichmüller space openly in Q(X̄).
 
-*True by definition.* Rank \#3481. MSC 30F60 (Teichmüller theory for Riemann surfaces), 32G15, 37F34. arXiv math.CV, math.GT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#2180. MSC 30F60 (Teichmüller theory for Riemann surfaces), 32G15, 37F34. arXiv math.CV, math.GT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Bers embedding gives a coordinate to each point of the Teichmüller space of a closed surface of genus g ≥ 2, the space of complex structures on the surface up to diffeomorphisms isotopic to the identity. Write a base surface as ℍ/Γ for a group Γ of Möbius maps of the upper half-plane ℍ, and let f be the homeomorphism of the sphere that solves the Beltrami equation f<sub>z</sub>̄ = μ f<sub>z</sub>, where μ is a Γ-invariant function on ℍ that describes the new complex structure and μ = 0 on the lower half-plane. The coordinate is the Schwarzian derivative S(f) = (f″/f′)′ − ½(f″/f′)<sup>2</sup> of f on the lower half-plane, where f is holomorphic.
 
@@ -2106,7 +2106,7 @@
 
 **Remember:** Pairing q(z) dz² against Beltrami μ(z) dz̄/dz integrates intrinsically, making Q(X) the Teichmüller cotangent space.
 
-*Makes the theorem clean to state or prove.* Rank \#3529. MSC 30F30 (Differentials on Riemann surfaces), 30F60, 37F34. arXiv math.CV, math.GT. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#2220. MSC 30F30 (Differentials on Riemann surfaces), 30F60, 37F34. arXiv math.CV, math.GT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A holomorphic quadratic differential on a Riemann surface X is a holomorphic section q = q(z) dz² of the symmetric square of the holomorphic cotangent bundle, transforming by q(w)(dw/dz)² = q(z).
 
@@ -2124,7 +2124,7 @@
 
 **Remember:** When a Riemann surface has universal cover 𝔻, any entire map lifts to ℂ → 𝔻 and must be constant.
 
-*True by definition.* Rank \#4989. MSC 30F20 (Classification theory of Riemann surfaces). arXiv math.CV. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#5913. MSC 30F20 (Classification theory of Riemann surfaces). arXiv math.CV. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Riemann surface is hyperbolic when its universal cover, its simply connected covering surface, is the unit disk.
 
@@ -2140,7 +2140,7 @@
 
 **Remember:** Bounding positive harmonic ratios u(x) ≤ C u(y) on compacts makes monotone harmonic sequences converge or blow up.
 
-*True by definition.* Rank \#5030. MSC 30F15 (Harmonic functions on Riemann surfaces), 31A05. arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#3090. MSC 30F15 (Harmonic functions on Riemann surfaces), 31A05. arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** On a connected domain or Riemann surface X, Harnack’s constant C(K) for a compact subset K ⊂ X is the smallest C ≥ 1 such that u(x) ≤ C u(y) for all x, y ∈ K and every positive harmonic function u on X.
 
@@ -2158,7 +2158,7 @@
 
 **Remember:** Weighting a Fuchsian group average by γ′(z)<sup>k</sup> = (cz + d)<sup>−2k</sup> forces convergence and creates holomorphic k-differentials.
 
-*Makes the theorem clean to state or prove.* Rank \#5823. MSC 30F35 (Fuchsian groups and automorphic functions (aspects of compact Riemann surfaces and uniformization)), 11F11. arXiv math.CV, math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#9257. MSC 30F35 (Fuchsian groups and automorphic functions (aspects of compact Riemann surfaces and uniformization)), 11F11. arXiv math.CV, math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a Fuchsian group Γ acting on ℍ and integer k ≥ 2, the Poincaré series of a bounded holomorphic function H is θ<sub>k</sub>(z) = ∑<sub>γ∈Γ</sub> (cz + d)<sup>−2k</sup> H(γ(z)).
 
@@ -2176,7 +2176,7 @@
 
 **Remember:** Recording hyperbolic structures via ρ: π<sub>1</sub>(S) → PSL<sub>2</sub>(ℝ) turns geodesic length into 2 arccosh(\|tr ρ(α)\|/2).
 
-*True by definition.* Rank \#5859. MSC 30F60 (Teichmüller theory for Riemann surfaces), 30F35, 20H10. arXiv math.GT, math.CV. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2231. MSC 30F60 (Teichmüller theory for Riemann surfaces), 30F35, 20H10. arXiv math.GT, math.CV. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A marked hyperbolic metric on a closed surface S of genus g ≥ 2 has a holonomy representation ρ from the fundamental group π<sub>1</sub>(S) to PSL<sub>2</sub>(ℝ), the group of orientation-preserving isometries of the hyperbolic plane ℍ. This ρ is injective, its image is discrete, the surface is the quotient of ℍ by the image, and ρ is fixed up to conjugation. In this model, Teichmüller space is the set of these representations up to conjugation.
 
@@ -2195,7 +2195,7 @@
 
 **Remember:** Measuring transition differences by the Schwarzian S(w∘z⁻¹) dz² makes projective structures affine over Q(X).
 
-*True by definition.* Rank \#6707. MSC 30F30 (Differentials on Riemann surfaces), 57M50, 30F10. arXiv math.CV, math.GT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#6247. MSC 30F30 (Differentials on Riemann surfaces), 57M50, 30F10. arXiv math.CV, math.GT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A projective structure on a Riemann surface X is an atlas of holomorphic charts whose transition maps are Möbius maps. The Schwarzian derivative of a locally injective holomorphic function f is S(f) = (f″/f′)′ − (1/2)(f″/f′)<sup>2</sup>; it is zero exactly for Möbius maps and satisfies S(f∘g) = (S(f)∘g)·(g′)<sup>2</sup> + S(g). The difference of two projective structures is defined in each chart z of the first as S(w∘z<sup>−1</sup>) dz<sup>2</sup>, where w is a chart of the second.
 
@@ -2213,7 +2213,7 @@
 
 **Remember:** Cutting a hyperbolic pair of pants along three seams into two right-angled hexagons fixes it by three cuff lengths.
 
-*True by definition.* Rank \#6745. MSC 30F60 (Teichmüller theory for Riemann surfaces), 51M10, 57K20. arXiv math.GT, math.DG. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#3798. MSC 30F60 (Teichmüller theory for Riemann surfaces), 51M10, 57K20. arXiv math.GT, math.DG. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A hyperbolic pair of pants is a sphere with three holes that carries a metric of constant curvature −1 in which the three boundary circles, called cuffs, are closed geodesics, that is, closed curves that are locally shortest. Its seams are the three shortest arcs that join the cuffs in pairs; each seam meets its two cuffs at right angles. The seams cut the pants into two hyperbolic hexagons whose six angles are right angles.
 
@@ -2232,7 +2232,7 @@
 
 **Remember:** A zero of order k of ω = f(z)dz has cone angle 2π(k+1), so total excess angle equals 2π(2g−2) directly.
 
-*True by definition.* Rank \#7500. MSC 30F30 (Differentials on Riemann surfaces), 32G15. arXiv math.CV, math.GT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#7059. MSC 30F30 (Differentials on Riemann surfaces), 32G15. arXiv math.CV, math.GT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A translation surface can be defined as a compact Riemann surface X of genus g with a nonzero holomorphic 1-form ω, which in a local coordinate z is f(z) dz with f holomorphic. The other definition glues plane polygons along their sides by translations; its cone points, where corners meet with a total angle above 2π, are the zeros of ω.
 
@@ -2248,7 +2248,7 @@
 
 **Remember:** Isolating points of injectivity radius &lt; ε splits hyperbolic surfaces into disjoint collars and cusps.
 
-*True by definition.* Rank \#7549. MSC 30F45 (Conformal metrics (hyperbolic, Poincaré, distance functions)), 30F35, 53C22. arXiv math.DG, math.GT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#8845. MSC 30F45 (Conformal metrics (hyperbolic, Poincaré, distance functions)), 30F35, 53C22. arXiv math.DG, math.GT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** On a hyperbolic surface, the injectivity radius at a point is half the length of the shortest geodesic loop from the point back to itself that cannot be contracted. The ε-thin part of the surface is the set of points where the injectivity radius is less than ε, and the thick part is its complement.
 
@@ -2267,7 +2267,7 @@
 
 **Remember:** Defining non-gaps as pole orders of functions regular off p makes them add, while Riemann–Roch leaves g gaps.
 
-*Makes the theorem clean to state or prove.* Rank \#8256. MSC 30F10 (Compact Riemann surfaces and uniformization), 14H55. arXiv math.CV. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#10848. MSC 30F10 (Compact Riemann surfaces and uniformization), 14H55. arXiv math.CV. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Let p be a point of a compact Riemann surface. An integer n ≥ 1 is a non-gap at p if some meromorphic function has a pole of exact order n at p and no other poles. Zero also counts as a non-gap, because of the constants.
 
@@ -2283,7 +2283,7 @@
 
 **Remember:** Every automorphism is a hyperbolic isometry, so \|Aut(X)\| = Area(X)/Area(X/G) ≤ 4π(g−1)/(π/21) = 84(g−1).
 
-*True by definition.* Rank \#9063. MSC 30F10 (Compact Riemann surfaces and uniformization), 14H37. arXiv math.CV, math.GT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#9219. MSC 30F10 (Compact Riemann surfaces and uniformization), 14H37. arXiv math.CV, math.GT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A compact Riemann surface X of genus g ≥ 2 has exactly one metric of curvature −1 that fits its complex structure, the hyperbolic metric, and every holomorphic automorphism of X is an isometry of this metric. For a finite group G of automorphisms, the quotient X/G is a hyperbolic orbifold, a hyperbolic surface with finitely many cone points. Its area is the area of X divided by the order of G.
 
@@ -2301,7 +2301,7 @@
 
 **Remember:** Intersecting half-planes d(z,z₀) &lt; d(z,gz₀) builds a geodesically convex fundamental domain for any Fuchsian group.
 
-*True by definition.* Rank \#9800. MSC 30F35 (Fuchsian groups and automorphic functions (aspects of compact Riemann surfaces and uniformization)), 20H10, 51M10. arXiv math.GT, math.CV. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#9597. MSC 30F35 (Fuchsian groups and automorphic functions (aspects of compact Riemann surfaces and uniformization)), 20H10, 51M10. arXiv math.GT, math.CV. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Let Γ be a Fuchsian group, a discrete group of orientation-preserving isometries of the hyperbolic plane H, and let z<sub>0</sub> be a point that no element of Γ except the identity fixes. The Dirichlet polygon centred at z<sub>0</sub> is F = {z in H : d(z, z<sub>0</sub>) &lt; d(z, g z<sub>0</sub>) for every g ≠ 1 in Γ}, where d is the hyperbolic distance. It is the set of points that are strictly closer to z<sub>0</sub> than to any other point of the orbit of z<sub>0</sub>.
 
@@ -2320,7 +2320,7 @@
 
 **Remember:** Pairing 2g disjoint disks exterior-to-interior sets up ping-pong, giving freeness and the fundamental domain.
 
-*True by definition.* Rank \#10930. MSC 30F40 (Kleinian groups (aspects of compact Riemann surfaces and uniformization)), 20H10, 20E05. arXiv math.GT, math.CV. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#10772. MSC 30F40 (Kleinian groups (aspects of compact Riemann surfaces and uniformization)), 20H10, 20E05. arXiv math.GT, math.CV. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Schottky group of genus g is a group generated by Möbius maps T<sub>1</sub>, …, T<sub>g</sub> for which there are 2g disjoint Jordan curves A<sub>1</sub>, B<sub>1</sub>, …, A<sub>g</sub>, B<sub>g</sub> in the Riemann sphere, bounding 2g disjoint disks, such that T<sub>i</sub> maps the outside of A<sub>i</sub> onto the inside of B<sub>i</sub>. The inside of a curve is the disk that it bounds, and the outside is the other component of its complement. The domain of discontinuity of the group is the largest open subset of the sphere on which it acts properly discontinuously.
 
@@ -2339,7 +2339,7 @@
 
 **Remember:** Allowing both holomorphic and antiholomorphic transitions extends Riemann surfaces to bordered and unoriented ones.
 
-*True by definition.* Rank \#12715. MSC 30F50 (Klein surfaces), 14P25. arXiv math.CV. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#12479. MSC 30F50 (Klein surfaces), 14P25. arXiv math.CV. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A Klein surface is a surface (possibly non-orientable and possibly with boundary) equipped with a dianalytic atlas—charts into ℂ or the closed upper half-plane whose transition maps are holomorphic or antiholomorphic on each component.
 
@@ -2357,7 +2357,7 @@
 
 **Remember:** Requiring φ ∘ f to be scalar holomorphic for every φ ∈ X\* automatically yields norm-convergent power series in X.
 
-*True by definition.* Rank \#6786. MSC 30G30 (Other generalizations of analytic functions (including abstract-valued functions)), 46G20. arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#5789. MSC 30G30 (Other generalizations of analytic functions (including abstract-valued functions)), 46G20. arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A map f: Ω → X into a complex Banach space X is weakly holomorphic if φ ∘ f: Ω → ℂ is holomorphic for every bounded linear functional φ ∈ X\*, and strongly holomorphic if its norm difference quotient converges at each point.
 
@@ -2375,7 +2375,7 @@
 
 **Remember:** Dropping injectivity from W<sup>1,n</sup><sub>loc</sub> maps with \|Df\|<sup>n</sup> ≤ K J<sub>f</sub> preserves openness, discreteness, and Picard.
 
-*Makes the theorem clean to state or prove.* Rank \#9103. MSC 30G12 (Finely holomorphic functions and topological function theory), 30C65. arXiv math.CV, math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#12117. MSC 30G12 (Finely holomorphic functions and topological function theory), 30C65. arXiv math.CV, math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A continuous map f ∈ W<sup>1,n</sup><sub>loc</sub>(Ω, ℝⁿ) is K-quasiregular if \|Df(x)\|<sup>n</sup> ≤ K J<sub>f</sub>(x) almost everywhere for some constant K ≥ 1.
 
@@ -2393,7 +2393,7 @@
 
 **Remember:** Replacing quaternionic difference quotients (only linear maps!) with ∂<sub>0</sub> + i∂<sub>1</sub> + j∂<sub>2</sub> + k∂<sub>3</sub> = 0 restores Cauchy’s formula.
 
-*Rules out counterexamples.* Rank \#9143. MSC 30G35 (Functions of hypercomplex variables and generalized variables). arXiv math.CV. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#11798. MSC 30G35 (Functions of hypercomplex variables and generalized variables). arXiv math.CV. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A smooth quaternion-valued function f on an open set in ℍ ≅ ℝ⁴ is left Fueter-regular if it is annihilated by the Cauchy–Fueter operator ∂<sub>x0</sub> f + i ∂<sub>x1</sub> f + j ∂<sub>x2</sub> f + k ∂<sub>x3</sub> f = 0.
 
@@ -2411,7 +2411,7 @@
 
 **Remember:** Factoring Δ = −D² in a Clifford algebra defines monogenic functions Df = 0 that inherit Cauchy’s integral formula.
 
-*True by definition.* Rank \#10961. MSC 30G35 (Functions of hypercomplex variables and generalized variables), 15A66, 32A30. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#11190. MSC 30G35 (Functions of hypercomplex variables and generalized variables), 15A66, 32A30. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In the Clifford algebra over ℝⁿ with generators satisfying eᵢeⱼ + eⱼeᵢ = −2δᵢⱼ, the Euclidean Dirac operator is D = ∑ eᵢ ∂/∂xᵢ, and a Clifford-valued function f is left-monogenic when Df = 0.
 
@@ -2429,7 +2429,7 @@
 
 **Remember:** Replacing smooth conformality by tangent-circle combinatorics makes every planar graph conformally realizable.
 
-*Makes the theorem clean to state or prove.* Rank \#11336. MSC 30G25 (Discrete analytic functions), 52C26. arXiv math.CV, math.MG. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#11057. MSC 30G25 (Discrete analytic functions), 52C26. arXiv math.CV, math.MG. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A circle packing in the plane is a collection of circles with disjoint interiors whose tangency graph has one vertex per circle and one edge per tangent pair.
 
@@ -2447,7 +2447,7 @@
 
 **Remember:** Asking for a single finite derivative along a closed set A ⊂ ℂ extends Cauchy uniqueness beyond open domains.
 
-*Makes the theorem clean to state or prove.* Rank \#11651. MSC 30G30 (Other generalizations of analytic functions (including abstract-valued functions)), 30A05. arXiv math.CV. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#12995. MSC 30G30 (Other generalizations of analytic functions (including abstract-valued functions)), 30A05. arXiv math.CV. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A complex function f on a subset A ⊂ ℂ is monogenic at ζ ∈ A if the difference quotient (f(z) − f(ζ))/(z − ζ) tends to a single finite limit as z → ζ through A.
 
@@ -2465,7 +2465,7 @@
 
 **Remember:** Adjoining j² = +1 splits z = x + jy into null coordinates (x + y, x − y), turning wave equations into split holomorphy.
 
-*True by definition.* Rank \#11921. MSC 30G35 (Functions of hypercomplex variables and generalized variables). arXiv math.CV. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5012. MSC 30G35 (Functions of hypercomplex variables and generalized variables). arXiv math.CV. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Over the split-complex (motor) algebra D = {x + jy : j² = +1}, a function f = u + jv is split-holomorphic if it satisfies the hyperbolic Cauchy–Riemann equations u<sub>x</sub> = v<sub>y</sub> and u<sub>y</sub> = v<sub>x</sub>.
 
@@ -2483,7 +2483,7 @@
 
 **Remember:** Writing bicomplex numbers via idempotents e<sub>1</sub>, e<sub>2</sub> splits bicomplex holomorphy into two independent holomorphic maps on ℂ.
 
-*True by definition.* Rank \#12211. MSC 30G35 (Functions of hypercomplex variables and generalized variables), 32A30. arXiv math.CV. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8650. MSC 30G35 (Functions of hypercomplex variables and generalized variables), 32A30. arXiv math.CV. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The commutative algebra 𝔹ℂ of bicomplex numbers consists of pairs w + jz (w, z ∈ ℂ, j² = −1, ij = ji) with orthogonal idempotents e<sub>1</sub> = (1 + ij)/2 and e<sub>2</sub> = (1 − ij)/2 satisfying e<sub>1</sub> + e<sub>2</sub> = 1 and e<sub>1</sub> e<sub>2</sub> = 0.
 
@@ -2501,7 +2501,7 @@
 
 **Remember:** Projecting 1 onto a shift-invariant subspace M ⊂ H² isolates an inner generator θ with M = θ H² (Beurling’s theorem).
 
-*True by definition.* Rank \#1453. MSC 30H10 (Hardy spaces), 47A15, 47B37. arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#5462. MSC 30H10 (Hardy spaces), 47A15, 47B37. arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A closed subspace M ⊂ H²(𝔻) is shift-invariant if z M ⊂ M; a wandering vector θ ∈ M ⊖ zM is orthogonal to all its forward shifts z<sup>n</sup> θ (n ≥ 1).
 
@@ -2519,7 +2519,7 @@
 
 **Remember:** Norming ∑ aₙzⁿ by √(∑\|aₙ\|²) lets Cauchy–Schwarz evaluate the point-evaluation norm as 1/√(1−\|z\|²) immediately.
 
-*True by definition.* Rank \#1990. MSC 30H10 (Hardy spaces), 42A16. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#5941. MSC 30H10 (Hardy spaces), 42A16. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** H² consists of the analytic functions f(z) = ∑ₙ≥₀ aₙzⁿ on the unit disk with square-summable coefficients, normed by √(∑ₙ≥₀ \|aₙ\|²) (our own). Equivalently, it consists of the boundary functions in L² of normalized circle measure whose negative Fourier coefficients vanish.
 
@@ -2535,7 +2535,7 @@
 
 **Remember:** Requiring μ(𝔻 ∩ B<sub>r</sub>(p)) ≤ C r on boundary balls characterizes exact boundedness of the embedding H<sup>p</sup>(𝔻) → L<sup>p</sup>(𝔻, μ).
 
-*True by definition.* Rank \#2587. MSC 30H05 (Spaces of bounded analytic functions of one complex variable), 30H10. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#3813. MSC 30H05 (Spaces of bounded analytic functions of one complex variable), 30H10. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A positive Borel measure μ on the unit disk 𝔻 is a Carleson measure if there exists C &gt; 0 such that μ(𝔻 ∩ B<sub>r</sub>(p)) ≤ C r for every boundary point p ∈ ∂𝔻 and radius r &gt; 0.
 
@@ -2553,7 +2553,7 @@
 
 **Remember:** Area L<sup>p-integrability</sup> plus the mean-value property bounds sup<sub>K</sub> \|f\| ≤ C<sub>K</sub> ‖f‖<sub>L<sup>p</sup></sub>, making A<sup>p</sup>(D) closed in L<sup>p</sup>(D).
 
-*True by definition.* Rank \#2623. MSC 30H20 (Bergman spaces and Fock spaces), 30C40, 46E20. arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#2827. MSC 30H20 (Bergman spaces and Fock spaces), 30C40, 46E20. arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For 0 &lt; p &lt; ∞ and a planar domain D, the Bergman space A<sup>p</sup>(D) consists of all holomorphic functions f on D with finite area norm ‖f‖<sub>A<sup>p</sup></sub> = (∫<sub>D</sub> \|f(z)\|<sup>p</sup> dA(z))<sup>1/p</sup> &lt; ∞.
 
@@ -2571,7 +2571,7 @@
 
 **Remember:** Intersecting H<sup>∞</sup>(𝔻) with C(𝔻̄) gives the uniform algebra A(𝔻), whose spectrum is 𝔻̄ and Shilov boundary is S¹.
 
-*True by definition.* Rank \#2664. MSC 30H50 (Algebras of analytic functions of one complex variable), 46J15. arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#3443. MSC 30H50 (Algebras of analytic functions of one complex variable), 46J15. arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The disk algebra A(𝔻) = H<sup>∞</sup>(𝔻) ∩ C(𝔻̄) consists of all continuous functions on the closed unit disk that are holomorphic on 𝔻, equipped with the supremum norm ‖f‖<sub>∞</sub> = max<sub>𝔻̄</sub> \|f\|.
 
@@ -2589,7 +2589,7 @@
 
 **Remember:** Requiring μ̂(n) = 0 for all n &lt; 0 forces the Poisson integral of μ into H¹, ruling out any singular part of μ.
 
-*Rules out counterexamples.* Rank \#3572. MSC 30H10 (Hardy spaces), 42A50, 43A17. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Rules out counterexamples.* Rank \#6452. MSC 30H10 (Hardy spaces), 42A50, 43A17. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A complex Borel measure μ on the unit circle S¹ is an analytic measure if its negative Fourier–Stieltjes coefficients μ̂(n) = (1/(2π)) ∫<sub>0</sub><sup>2π</sup> e<sup>−inθ</sup> dμ(θ) vanish for all n &lt; 0.
 
@@ -2607,7 +2607,7 @@
 
 **Remember:** Weighting entire functions by π⁻¹ e<sup>−\|z\|²</sup> dA makes {z<sup>n</sup>/√n!} orthonormal and turns d/dz into the adjoint of z·.
 
-*True by definition.* Rank \#3608. MSC 30H20 (Bergman spaces and Fock spaces), 46E22, 32A37. arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7949. MSC 30H20 (Bergman spaces and Fock spaces), 46E22, 32A37. arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Segal–Bargmann (Fock) space ℱ²(ℂ) consists of all entire functions F with finite Gaussian-weighted norm ‖F‖² = (1/π) ∫\_ℂ \|F(z)\|² e<sup>−\|z\|²</sup> dA(z) &lt; ∞.
 
@@ -2625,7 +2625,7 @@
 
 **Remember:** Taking a.e. radial limits f\*(e<sup>iθ</sup>) embeds H<sup>∞</sup>(𝔻) isometrically onto boundary functions with zero negative Fourier modes.
 
-*Makes the theorem clean to state or prove.* Rank \#4298. MSC 30H05 (Spaces of bounded analytic functions of one complex variable), 30H10. arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#11132. MSC 30H05 (Spaces of bounded analytic functions of one complex variable), 30H10. arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For f ∈ H<sup>p</sup>(𝔻) (1 ≤ p ≤ ∞), its Fatou boundary function is the radial limit f\*(e<sup>iθ</sup>) = lim<sub>r→1⁻</sub> f(r e<sup>iθ</sup>), defined almost everywhere on S¹.
 
@@ -2643,7 +2643,7 @@
 
 **Remember:** Compressing multiplication M<sub>g</sub> onto H² gives T<sub>g</sub> = P M<sub>g</sub>\|<sub>H²</sub>, whose Fredholm index equals minus the winding number of g.
 
-*True by definition.* Rank \#4331. MSC 30H10 (Hardy spaces), 47B35, 45F15. arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2954. MSC 30H10 (Hardy spaces), 47B35, 45F15. arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For g ∈ L<sup>∞</sup>(S¹), the Toeplitz operator T<sub>g</sub> on H²(S¹) is the compression T<sub>g</sub> f = P(g f), where P: L²(S¹) → H²(S¹) is the orthogonal Szegő projection.
 
@@ -2661,7 +2661,7 @@
 
 **Remember:** Defining 𝒟(f) = (1/π) ∬ \|f′\|² dA measures image area with multiplicity, making 𝒟(f) invariant under all conformal maps.
 
-*True by definition.* Rank \#4374. MSC 30H20 (Bergman spaces and Fock spaces), 30C40. arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#10000. MSC 30H20 (Bergman spaces and Fock spaces), 30C40. arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Dirichlet space 𝒟(Ω) consists of holomorphic functions f on Ω ⊂ ℂ with finite Dirichlet integral 𝒟(f) = (1/π) ∬\_Ω \|f′(z)\|² dA(z) &lt; ∞, which on 𝔻 equals ∑<sub>n=1</sub><sup>∞</sup> n\|a<sub>n</sub>\|².
 
@@ -2679,7 +2679,7 @@
 
 **Remember:** Shifting Fourier modes by −i sgn(n) defines the conjugate operator H, making the Riesz projection ½(I + iH) bounded on L<sup>p</sup>.
 
-*Makes the theorem clean to state or prove.* Rank \#5071. MSC 30H10 (Hardy spaces), 42A50. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#2368. MSC 30H10 (Hardy spaces), 42A50. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Hilbert transform (harmonic conjugation operator) H sends a real boundary function u on ℝ or S¹ to the boundary value of its harmonic conjugate, acting on Fourier frequencies by multiplying by −i sgn(ξ).
 
@@ -2697,7 +2697,7 @@
 
 **Remember:** Intersecting all closed sets where every Gelfand transform attains its maximum uniquely isolates the Shilov boundary.
 
-*True by definition.* Rank \#5107. MSC 30H50 (Algebras of analytic functions of one complex variable), 46J10, 47L75. arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#4150. MSC 30H50 (Algebras of analytic functions of one complex variable), 46J10, 47L75. arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a commutative Banach algebra 𝒜 with maximal ideal space Δ(𝒜), a closed subset F ⊂ Δ(𝒜) is a boundary if max<sub>F</sub> \|x̂\| = max<sub>Δ(𝒜)</sub> \|x̂\| for every x ∈ 𝒜; the Shilov boundary is the intersection S of all closed boundaries.
 
@@ -2715,7 +2715,7 @@
 
 **Remember:** Outer factorization evaluates inf<sub>p∈zH²</sub> ∫\|1 − p\|² w dθ = exp(∫ log w dθ), governing Toeplitz determinants.
 
-*True by definition.* Rank \#5901. MSC 30H10 (Hardy spaces), 47B35. arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#8499. MSC 30H10 (Hardy spaces), 47B35. arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a nonnegative integrable weight w on S¹, its n×n Toeplitz matrix T<sub>n</sub>(w) has entries ŵ(j − k) (0 ≤ j, k &lt; n), and its geometric mean is G(w) = exp((1/(2π)) ∫<sub>0</sub><sup>2π</sup> log w(e<sup>iθ</sup>) dθ).
 
@@ -2733,7 +2733,7 @@
 
 **Remember:** Integrating ((1 − \|z\|²)\|f′\|)<sup>p</sup> against the Möbius-invariant measure (1 − \|z\|²)<sup>−2</sup> dA creates a Möbius-invariant scale.
 
-*True by definition.* Rank \#7588. MSC 30H25 (Besov spaces and Q<sub>p</sub>-spaces), 46E35. arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5603. MSC 30H25 (Besov spaces and Q<sub>p</sub>-spaces), 46E35. arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For 1 &lt; p &lt; ∞, the analytic Besov space B<sub>p</sub>(𝔻) consists of holomorphic functions f on 𝔻 with finite seminorm (∫\_𝔻 ((1 − \|z\|²)\|f′(z)\|)<sup>p</sup> (1 − \|z\|²)<sup>−2</sup> dA(z))<sup>1/p</sup> &lt; ∞, matching the boundary Besov regularity B<sup>1/p</sup><sub>p,p</sub>(S¹).
 
@@ -2751,7 +2751,7 @@
 
 **Remember:** Defining H<sup>p</sup> by harmonic majorants of \|f\|<sup>p</sup> makes Hardy membership immediately invariant under holomorphic covers.
 
-*True by definition. Confidence: medium.* Rank \#8303. MSC 30H10 (Hardy spaces). arXiv math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition. Confidence: medium.* Rank \#10393. MSC 30H10 (Hardy spaces). arXiv math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A holomorphic disk function f is in the Hardy space with exponent p &gt; 0 when \|f\|ᵖ has a harmonic majorant, a harmonic function above it. This is equivalent to the usual definition by bounded circular means of \|f\|ᵖ (our own).
 
@@ -2769,7 +2769,7 @@
 
 **Remember:** Replacing first differences by \|f(θ + h) − 2f(θ) + f(θ − h)\| ≤ C\|h\| gives a class preserved by harmonic conjugation.
 
-*Rules out counterexamples.* Rank \#8345. MSC 30H40 (Zygmund spaces), 42A50. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#10961. MSC 30H40 (Zygmund spaces), 42A50. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A continuous function f on S¹ belongs to the Zygmund class Λ\_\* if its symmetric second differences satisfy \|f(e<sup>i(θ+h)</sup>) − 2f(e<sup>iθ</sup>) + f(e<sup>i(θ−h)</sup>)\| ≤ C\|h\| uniformly; for analytic f on 𝔻, this is equivalent to sup\_𝔻 (1 − \|z\|²)\|f″(z)\| &lt; ∞.
 
@@ -2787,7 +2787,7 @@
 
 **Remember:** Defining outer functions as exp(H) with Re H = Poisson(log φ) fixes them uniquely from \|f\| on S¹ up to \|c\| = 1.
 
-*Rules out counterexamples.* Rank \#9188. MSC 30H10 (Hardy spaces). arXiv math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Rules out counterexamples.* Rank \#11935. MSC 30H10 (Hardy spaces). arXiv math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** An outer function is exp(H), where H is holomorphic on the disk and Re H is the Poisson integral of log φ. Here φ is positive almost everywhere on the unit circle, with log φ integrable.
 
@@ -2803,7 +2803,7 @@
 
 **Remember:** Requiring ∏<sub>m≠n</sub> \|(zₙ−zₘ)/(1−z̄ₘzₙ)\| ≥ δ &gt; 0 characterizes H∞ interpolating sequences on 𝔻 (Carleson).
 
-*Makes the theorem clean to state or prove.* Rank \#9234. MSC 30H05 (Spaces of bounded analytic functions of one complex variable). arXiv math.CV. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#12528. MSC 30H05 (Spaces of bounded analytic functions of one complex variable). arXiv math.CV. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A sequence (zₙ) in the unit disk is uniformly separated if some δ &gt; 0 satisfies ∏ₘ≠ₙ d(zₙ,zₘ) ≥ δ for every n. Here d(z,w) = \|(z−w)/(1−w̄z)\| is the pseudohyperbolic distance. So no point is crowded by the others, even when all their distances are multiplied together.
 
@@ -2821,7 +2821,7 @@
 
 **Remember:** Upgrading bounded log⁺ means to uniform integrability removes singular inner denominators and restores boundary L<sup>p</sup> control.
 
-*Rules out counterexamples.* Rank \#9842. MSC 30H15 (Nevanlinna spaces and Smirnov spaces), 30J15. arXiv math.CV. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#12951. MSC 30H15 (Nevanlinna spaces and Smirnov spaces), 30J15. arXiv math.CV. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A function f in the Nevanlinna class belongs to the Smirnov class N⁺(𝔻) if the family of functions {θ ↦ log⁺\|f(r e<sup>iθ</sup>)\| : 0 &lt; r &lt; 1} is uniformly integrable on S¹.
 
@@ -2839,7 +2839,7 @@
 
 **Remember:** Requiring (1 − \|z\|²)\|f′(z)\| → 0 as \|z\| → 1 defines ℬ<sub>0</sub>, the exact Bloch-norm closure of all polynomials.
 
-*True by definition.* Rank \#10444. MSC 30H30 (Bloch spaces). arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#11686. MSC 30H30 (Bloch spaces). arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The little Bloch space ℬ<sub>0</sub> consists of all holomorphic functions f on 𝔻 such that lim<sub>\|z\|→1⁻</sub> (1 − \|z\|²)\|f′(z)\| = 0, equipped with the Bloch norm \|f(0)\| + sup\_𝔻 (1 − \|z\|²)\|f′(z)\|.
 
@@ -2857,7 +2857,7 @@
 
 **Remember:** Measuring a disk map by sup (1−\|z\|²)\|f′(z)\| cancels disk-automorphism factors into a Möbius-invariant Banach space.
 
-*True by definition.* Rank \#12409. MSC 30H30 (Bloch spaces), 30C55. arXiv math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#13116. MSC 30H30 (Bloch spaces), 30C55. arXiv math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Bloch space ℬ consists of holomorphic functions f on the open unit disk with finite Bloch seminorm ‖f‖<sub>ℬ,0</sub> = sup<sub>\|z\|&lt;1</sub> (1 − \|z\|²)\|f′(z)\|, normed by \|f(0)\| + ‖f‖<sub>ℬ,0</sub>.
 
@@ -2875,7 +2875,7 @@
 
 **Remember:** Factoring f = θ · O into unimodular inner θ and zero-free outer O isolates boundary size in O and zeros/singularities in θ.
 
-*True by definition.* Rank \#2022. MSC 30J05 (Inner functions of one complex variable), 30H10. arXiv math.CV. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#7101. MSC 30J05 (Inner functions of one complex variable), 30H10. arXiv math.CV. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For a nonzero function f ∈ H<sup>p</sup>(𝔻), its outer factor is O<sub>f</sub>(z) = exp((1/(2π)) ∫<sub>0</sub><sup>2π</sup> ((e<sup>iθ</sup> + z)/(e<sup>iθ</sup> − z)) log\|f\*(e<sup>iθ</sup>)\| dθ) and its inner factor is the quotient θ = f/O<sub>f</sub>.
 
@@ -2893,7 +2893,7 @@
 
 **Remember:** Integrating the Herglotz kernel (e<sup>iθ</sup> + z)/(e<sup>iθ</sup> − z) against positive circle measures builds all maps with Re f &gt; 0.
 
-*True by definition.* Rank \#2690. MSC 30J05 (Inner functions of one complex variable), 31A05. arXiv math.CV. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#7859. MSC 30J05 (Inner functions of one complex variable), 31A05. arXiv math.CV. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Herglotz integral of a finite positive Borel measure μ on S¹ is f(z) = ∫<sub>S¹</sub> ((e<sup>iθ</sup> + z)/(e<sup>iθ</sup> − z)) dμ(θ) + i c (c ∈ ℝ), whose real part is the Poisson integral of μ.
 
@@ -2911,7 +2911,7 @@
 
 **Remember:** Iterating f<sub>n+1</sub>(z) = (1/z)(f<sub>n</sub>(z) − γ<sub>n</sub>)/(1 − γ̄<sub>n</sub> f<sub>n</sub>(z)) encodes every Schur function as a sequence of disk parameters.
 
-*True by definition.* Rank \#4414. MSC 30J05 (Inner functions of one complex variable), 30E05. arXiv math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#9339. MSC 30J05 (Inner functions of one complex variable), 30E05. arXiv math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Schur class 𝒮 consists of all holomorphic functions f: 𝔻 → 𝔻̄; given f<sub>0</sub> = f, the Schur algorithm records γ<sub>n</sub> = f<sub>n</sub>(0) ∈ 𝔻̄ and sets f<sub>n+1</sub>(z) = (1/z)(f<sub>n</sub>(z) − γ<sub>n</sub>)/(1 − γ̄<sub>n</sub> f<sub>n</sub>(z)) while \|γ<sub>n</sub>\| &lt; 1.
 
@@ -2929,7 +2929,7 @@
 
 **Remember:** An inner function is bounded holomorphic with \|I\| = 1 a.e. on S¹, so multiplying by I is an isometry on every Hᵖ.
 
-*True by definition.* Rank \#5147. MSC 30J05 (Inner functions of one complex variable), 30H10. arXiv math.CV. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#9880. MSC 30J05 (Inner functions of one complex variable), 30H10. arXiv math.CV. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An inner function is a bounded holomorphic disk function whose radial boundary values have modulus one almost everywhere. For 1 ≤ p &lt; ∞, the Hardy norm of f is the pth root of the supremum of its circular means of \|f\|ᵖ.
 
@@ -2945,7 +2945,7 @@
 
 **Remember:** Taking the infimum of Poincaré lengths over chains of holomorphic disks into X makes nondegeneracy imply Picard’s theorem.
 
-*True by definition.* Rank \#5191. MSC 30J05 (Inner functions of one complex variable), 32Q45. arXiv math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#9591. MSC 30J05 (Inner functions of one complex variable), 32Q45. arXiv math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Kobayashi pseudodistance k<sub>X</sub>(p, q) is the infimum of ∑ ρ(a<sub>i</sub>, b<sub>i</sub>) over all finite chains of holomorphic disks f<sub>i</sub>: 𝔻 → X linking p to q via f<sub>i</sub>(a<sub>i</sub>) and f<sub>i</sub>(b<sub>i</sub>); X is Kobayashi hyperbolic if k<sub>X</sub> is a true metric.
 
@@ -2963,7 +2963,7 @@
 
 **Remember:** Scaling each zero factor by \|a\|/a so bₐ(0) = \|a\| &gt; 0 forces ∏ bₐ to converge whenever ∑(1−\|a\|) &lt; ∞.
 
-*Rules out counterexamples.* Rank \#5936. MSC 30J10 (Blaschke products). arXiv math.CV. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#10115. MSC 30J10 (Blaschke products). arXiv math.CV. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a nonzero point a of the unit disk, the normalized Blaschke factor is bₐ(z) = (\|a\|/a)(a − z)/(1 − āz). It vanishes only at a, and its phase is fixed by bₐ(0) = \|a\| &gt; 0.
 
@@ -2979,7 +2979,7 @@
 
 **Remember:** Requiring \|f(z)\| → 1 as \|z\| → 1 forces finitely many zeros, so dividing by their Blaschke product leaves a unit constant.
 
-*True by definition.* Rank \#5984. MSC 30J10 (Blaschke products), 30C10. arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#8815. MSC 30J10 (Blaschke products), 30C10. arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A holomorphic self-map f: 𝔻 → 𝔻 is proper if preimages of compact subsets of 𝔻 are compact—equivalently, \|f(z)\| → 1 whenever \|z\| → 1.
 
@@ -2997,7 +2997,7 @@
 
 **Remember:** Taking c<sub>X</sub>(p, q) = sup<sub>f: X → 𝔻</sub> ρ(f(p), f(q)) makes every holomorphic map automatically contract the Carathéodory distance.
 
-*True by definition.* Rank \#6827. MSC 30J05 (Inner functions of one complex variable), 32F45. arXiv math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#10029. MSC 30J05 (Inner functions of one complex variable), 32F45. arXiv math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Carathéodory pseudodistance between points p, q of a complex domain X is c<sub>X</sub>(p, q) = sup{ρ(f(p), f(q)) : f: X → 𝔻 holomorphic}, where ρ is the Poincaré distance on 𝔻.
 
@@ -3015,7 +3015,7 @@
 
 **Remember:** Exponentiating −Herglotz(μ) for a singular positive circle measure μ classifies every zero-free inner function.
 
-*True by definition.* Rank \#7621. MSC 30J15 (Singular inner functions of one complex variable), 30J05. arXiv math.CV. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#11101. MSC 30J15 (Singular inner functions of one complex variable), 30J05. arXiv math.CV. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A singular inner function on the unit disk is S\_μ(z) = exp(−∫<sub>S¹</sub> ((eⁱᶿ + z)/(eⁱᶿ − z)) dμ(θ)), where μ is a finite positive Borel measure on S¹ singular with respect to Lebesgue measure.
 
@@ -3033,7 +3033,7 @@
 
 **Remember:** Dividing M(f(w), f(z)) by M(w, z) strips one factor from a degree-d Blaschke product, enabling degree induction.
 
-*True by definition.* Rank \#10478. MSC 30J10 (Blaschke products), 30C80. arXiv math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#11284. MSC 30J10 (Blaschke products), 30C80. arXiv math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The hyperbolic difference quotient of a holomorphic disk map f at w is M(f(w), f(z))/M(w, z), extended to z = w by its limit. Here M(a,z) = (z − a)/(1 − āz) is the disk automorphism sending a to zero. A finite Blaschke product of degree d is a constant of modulus one times d factors M(a,z).
 
@@ -3049,7 +3049,7 @@
 
 **Remember:** Defining a hypercyclic vector by dense orbit {T<sup>n</sup> f} unifies Birkhoff’s shift and MacLane’s derivative universal functions.
 
-*Makes the theorem clean to state or prove.* Rank \#8391. MSC 30K15 (Universal functions of one complex variable), 47A16. arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#10340. MSC 30K15 (Universal functions of one complex variable), 47A16. arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** On a Fréchet space such as ℋ(ℂ) of entire functions, a continuous linear operator T is hypercyclic if some vector f ∈ ℋ(ℂ) has an orbit {T<sup>n</sup> f : n ≥ 0} dense in ℋ(ℂ) (uniformly on compact sets).
 
@@ -3067,7 +3067,7 @@
 
 **Remember:** Shifting a disk far past itself lets Runge’s theorem prescribe f(z + a<sub>n</sub>) freely, building Birkhoff’s universal entire map.
 
-*True by definition.* Rank \#9274. MSC 30K15 (Universal functions of one complex variable), 30E10. arXiv math.CV. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#12492. MSC 30K15 (Universal functions of one complex variable), 30E10. arXiv math.CV. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a nonzero complex step a ≠ 0, the translation (shift) operator T<sub>a</sub> on ℋ(ℂ) sends an entire function f(z) to f(z + a).
 
@@ -3085,7 +3085,7 @@
 
 **Remember:** Defining C\_φ(f) = f ∘ φ makes Seidel–Walsh compositional universality exactly hypercyclicity of C\_φ on ℋ(𝔻).
 
-*Makes the theorem clean to state or prove.* Rank \#9322. MSC 30K20 (Compositional universality), 47B33. arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#4623. MSC 30K20 (Compositional universality), 47B33. arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Given a holomorphic self-map φ: Ω → Ω, the composition operator C\_φ: ℋ(Ω) → ℋ(Ω) acts by C\_φ(f) = f ∘ φ; compositional universality asks for f ∈ ℋ(Ω) whose orbit {f ∘ φ<sup>∘n</sup>} is dense in ℋ(Ω).
 
@@ -3103,7 +3103,7 @@
 
 **Remember:** Expressing universality as ⋂<sub>j,k</sub> ⋃<sub>n</sub> {‖T<sub>n</sub> f − p<sub>j</sub>‖ &lt; 1/k} proves existence and genericity at once via Baire category.
 
-*Makes the theorem clean to state or prove.* Rank \#9880. MSC 30K15 (Universal functions of one complex variable), 54E52. arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#6081. MSC 30K15 (Universal functions of one complex variable), 54E52. arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** In a separable Fréchet space ℋ(Ω) of holomorphic functions with countable dense targets (p<sub>j</sub>), the universal elements for a family (T<sub>n</sub>) form the G\_δ set ⋂<sub>j,k≥1</sub> ⋃<sub>n≥1</sub> {f : d(T<sub>n</sub> f, p<sub>j</sub>) &lt; 1/k}.
 
@@ -3121,7 +3121,7 @@
 
 **Remember:** An interior fixed point φ(a) = a makes δ<sub>a</sub> an eigenvector of C\_φ\*, locking f(φ<sup>∘n</sup>(a)) = f(a) and killing density.
 
-*Rules out counterexamples.* Rank \#10518. MSC 30K20 (Compositional universality), 30D05. arXiv math.CV, math.DS. Level 3: graduate. Mechanism: Test Against Probes.
+*Rules out counterexamples.* Rank \#8498. MSC 30K20 (Compositional universality), 30D05. arXiv math.CV, math.DS. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** For a holomorphic self-map φ with a fixed point a, Schröder’s equation Ψ ∘ φ = s Ψ identifies eigenvectors of the composition operator C\_φ, while point evaluation δ<sub>a</sub>(f) = f(a) satisfies C\_φ\* δ<sub>a</sub> = δ<sub>a</sub>.
 
@@ -3139,7 +3139,7 @@
 
 **Remember:** Requiring T<sup>n</sup>(U) ∩ V ≠ ∅ for all large n (not just one n) makes every subsequence {T<sup>n<sub>k</sub></sup>} stay universal.
 
-*True by definition.* Rank \#10988. MSC 30K15 (Universal functions of one complex variable), 47A16. arXiv math.CV, math.DS. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*True by definition.* Rank \#11408. MSC 30K15 (Universal functions of one complex variable), 47A16. arXiv math.CV, math.DS. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A continuous operator T on ℋ(Ω) is topologically mixing if for every pair of nonempty open sets U, V ⊂ ℋ(Ω), there exists N such that T<sup>n</sup>(U) ∩ V ≠ ∅ for all n ≥ N.
 
@@ -3157,7 +3157,7 @@
 
 **Remember:** Solving α(φ(z)) = α(z) + 1 conjugates any parabolic disk automorphism to z ↦ z + 1, turning C\_φ into Birkhoff’s shift.
 
-*True by definition.* Rank \#11013. MSC 30K20 (Compositional universality), 30D05. arXiv math.CV, math.DS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#10672. MSC 30K20 (Compositional universality), 30D05. arXiv math.CV, math.DS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a fixed-point-free parabolic automorphism φ of 𝔻, an Abel coordinate is a biholomorphism α from 𝔻 onto the right half-plane (or ℂ-strip) satisfying Abel’s equation α(φ(z)) = α(z) + 1.
 
@@ -3175,7 +3175,7 @@
 
 **Remember:** Proper closed invariant subspaces trap orbits, making hypercyclicity impossible in finite dimensions.
 
-*True by definition.* Rank \#11377. MSC 30K15 (Universal functions of one complex variable), 47A15. arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#3958. MSC 30K15 (Universal functions of one complex variable), 47A15. arXiv math.CV, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** For a bounded operator T on a Banach or Fréchet space X, a nonzero vector x is cyclic if span{T<sup>n</sup> x} is dense, and hypercyclic if the unspanned orbit {T<sup>n</sup> x} itself is dense; T has no nontrivial closed invariant subset iff every nonzero vector is hypercyclic.
 
@@ -3193,7 +3193,7 @@
 
 **Remember:** Asking partial sums of one power series to be dense in target maps lets Baire category build universal series.
 
-*Makes the theorem clean to state or prove.* Rank \#13064. MSC 30K05 (Universal Taylor series in one complex variable), 30B10. arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#13087. MSC 30K05 (Universal Taylor series in one complex variable), 30B10. arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A universal Taylor series is a power series ∑<sub>n=1</sub><sup>∞</sup> aₙzⁿ whose sequence of partial sums S<sub>N</sub>(z) = ∑<sub>n=1</sub><sup>N</sup> aₙzⁿ is uniformly dense in a target space of functions—classically all continuous functions on \[−1, 1\] vanishing at 0, or in the complex plane all holomorphic functions on every compact set K with connected complement outside the disk of convergence.
 
@@ -3211,7 +3211,7 @@
 
 **Remember:** Bounding ball oscillation ⨍<sub>B</sub> \|u − u<sub>B</sub>\| by r (⨍<sub>λB</sub> g<sup>p</sup>)<sup>1/p</sup> powers Sobolev and Rademacher calculus on metric spaces.
 
-*Makes the theorem clean to state or prove.* Rank \#2048. MSC 30L15 (Inequalities in metric spaces), 46E35. arXiv math.MG, math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#3306. MSC 30L15 (Inequalities in metric spaces), 46E35. arXiv math.MG, math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A doubling metric measure space (X, d, μ) supports a (1, p)-Poincaré inequality (is a PI space) if every measurable u and upper gradient g satisfy ⨍<sub>B</sub> \|u − u<sub>B</sub>\| dμ ≤ C r (⨍<sub>λB</sub> g<sup>p</sup> dμ)<sup>1/p</sup> on every ball B of radius r.
 
@@ -3229,7 +3229,7 @@
 
 **Remember:** Mapping x ↦ (y ↦ d(x, y) − d(x<sub>0</sub>, y)) embeds any metric space isometrically into the Banach space ℓ<sup>∞</sup>(X).
 
-*True by definition.* Rank \#2730. MSC 30L05 (Geometric embeddings of metric spaces), 54E35, 51K05. arXiv math.MG, math.FA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5288. MSC 30L05 (Geometric embeddings of metric spaces), 54E35, 51K05. arXiv math.MG, math.FA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Given a metric space (X, d) and basepoint x<sub>0</sub> ∈ X, the Kuratowski map Φ: X → C<sub>b</sub>(X) ⊂ ℓ<sup>∞</sup>(X) sends x to the bounded 1-Lipschitz function Φ(x)(y) = d(x, y) − d(x<sub>0</sub>, y).
 
@@ -3247,7 +3247,7 @@
 
 **Remember:** Intersecting target balls B(f(x<sub>i</sub>), L‖x − x<sub>i</sub>‖) extends any Hilbert-space L-Lipschitz map with the exact same constant L.
 
-*Makes the theorem clean to state or prove.* Rank \#2763. MSC 30L05 (Geometric embeddings of metric spaces), 46B20. arXiv math.MG, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#5367. MSC 30L05 (Geometric embeddings of metric spaces), 46B20. arXiv math.MG, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A map f: U → H<sub>2</sub> from a subset U of a Hilbert space H<sub>1</sub> to a Hilbert space H<sub>2</sub> is L-Lipschitz if ‖f(x) − f(y)‖ ≤ L ‖x − y‖ for all x, y ∈ U.
 
@@ -3265,7 +3265,7 @@
 
 **Remember:** Defining \|γ′\|(t) = lim<sub>s→t</sub> d(γ(s), γ(t))/\|s − t\| measures curve speed without vectors and recovers arc length as ∫ \|γ′\| dt.
 
-*True by definition.* Rank \#4462. MSC 30L15 (Inequalities in metric spaces), 28A75. arXiv math.MG, math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#6002. MSC 30L15 (Inequalities in metric spaces), 28A75. arXiv math.MG, math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a curve γ: \[a, b\] → (X, d) in an arbitrary metric space, its metric derivative at t is \|γ′\|(t) = lim<sub>s→t</sub> d(γ(s), γ(t))/\|s − t\| whenever this limit exists.
 
@@ -3283,7 +3283,7 @@
 
 **Remember:** Bounding r-covers of every R-ball by C(R/r)<sup>s</sup> simultaneously across all scales r &lt; R pinpoints bi-Lipschitz embeddability.
 
-*True by definition.* Rank \#7673. MSC 30L05 (Geometric embeddings of metric spaces), 28A80, 31E05. arXiv math.MG, math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#7940. MSC 30L05 (Geometric embeddings of metric spaces), 28A80, 31E05. arXiv math.MG, math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Assouad dimension dim<sub>A</sub>(X) of a metric space X is the infimum of exponents s ≥ 0 such that every ball of radius R can be covered by at most C (R/r)<sup>s</sup> balls of radius r for all 0 &lt; r &lt; R.
 
@@ -3301,7 +3301,7 @@
 
 **Remember:** Requiring every ball to be covered by ≤ M half-radius balls makes every snowflaked power d<sup>ε</sup> embed in ℝᵈ (Assouad).
 
-*Makes the theorem clean to state or prove.* Rank \#9916. MSC 30L05 (Geometric embeddings of metric spaces), 54E35. arXiv math.MG, math.CV. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#11774. MSC 30L05 (Geometric embeddings of metric spaces), 54E35. arXiv math.MG, math.CV. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A metric space (X, d) is doubling with constant M if every ball B(x, r) can be covered by at most M balls of radius r/2.
 
@@ -3319,7 +3319,7 @@
 
 **Remember:** Bounding d(f(x),f(y))/d(f(x),f(z)) ≤ η(d(x,y)/d(x,z)) makes inverses and compositions stay quasisymmetric directly.
 
-*True by definition.* Rank \#10557. MSC 30L10 (Quasiconformal mappings in metric spaces), 30C65. arXiv math.MG, math.CV. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*True by definition.* Rank \#12121. MSC 30L10 (Quasiconformal mappings in metric spaces), 30C65. arXiv math.MG, math.CV. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** Let η be an increasing homeomorphism of \[0, ∞) onto itself. A homeomorphism f between metric spaces is η-quasisymmetric if d(f(x), f(y))/d(f(x), f(z)) ≤ η(d(x, y)/d(x, z)) for all distinct points x, y, z. This condition on all triples replaces the metric definition of a quasiconformal map, which only bounds how far the images of very small spheres are from round.
 
@@ -3337,7 +3337,7 @@
 
 **Remember:** Driving Loewner’s differential equation by √κ B<sub>t</sub> turns conformal invariance plus Markov domain growth into one parameter κ.
 
-*Makes the theorem clean to state or prove.* Rank \#1702. MSC 30C55 (General theory of univalent and multivalent functions of one complex variable), 60J67. arXiv math.CV, math.PR. Level 4: research. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#3431. MSC 30C55 (General theory of univalent and multivalent functions of one complex variable), 60J67. arXiv math.CV, math.PR. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Chordal Schramm–Loewner evolution SLE\_κ solves ∂<sub>t</sub> g<sub>t</sub>(z) = 2/(g<sub>t</sub>(z) − √κ B<sub>t</sub>) on the upper half-plane, where B<sub>t</sub> is standard Brownian motion and g<sub>t</sub> maps the complement of the growing random hull onto ℍ.
 
@@ -3355,7 +3355,7 @@
 
 **Remember:** Extending a disk map’s Beltrami coefficient μ by 0 outside 𝔻 solves conformal welding in one Beltrami solve.
 
-*True by definition.* Rank \#7172. MSC 30C62 (Quasiconformal mappings in the complex plane), 30F60. arXiv math.CV. Level 4: research. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#10354. MSC 30C62 (Quasiconformal mappings in the complex plane), 30F60. arXiv math.CV. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A Beltrami coefficient is a measurable function μ on the plane with sup \|μ\| &lt; 1; it need not be continuous. A solution of the Beltrami equation f<sub>z</sub>̄ = μf<sub>z</sub>, where f<sub>z</sub> = (f<sub>x</sub> − i f<sub>y</sub>)/2 and f<sub>z</sub>̄ = (f<sub>x</sub> + i f<sub>y</sub>)/2, is a homeomorphism of the plane with locally square-integrable weak derivatives that satisfies the equation almost everywhere. A conformal welding of a circle homeomorphism φ is a pair of conformal maps, f<sub>1</sub> on \|z\| &lt; 1 and f<sub>2</sub> on \|z\| &gt; 1, onto the two sides of a Jordan curve, with φ = f<sub>1</sub>⁻¹ ∘ f<sub>2</sub> on the circle.
 
@@ -3374,7 +3374,7 @@
 
 **Remember:** Expanding f(z) = z + C(μ + μTμ + ⋯) via the Beurling L² isometry makes Beltrami solutions holomorphic in μ.
 
-*True by definition. Confidence: medium.* Rank \#8724. MSC 30C62 (Quasiconformal mappings in the complex plane), 30F60, 42B20. arXiv math.CV, math.AP. Level 4: research. Mechanism: Diagonalize via Transforms.
+*True by definition. Confidence: medium.* Rank \#9829. MSC 30C62 (Quasiconformal mappings in the complex plane), 30F60, 42B20. arXiv math.CV, math.AP. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Beurling transform T is the singular integral operator with T(f<sub>z</sub>̄) = f<sub>z</sub>, where f<sub>z</sub> = (f<sub>x</sub> − i f<sub>y</sub>)/2 and f<sub>z</sub>̄ = (f<sub>x</sub> + i f<sub>y</sub>)/2; on L² it multiplies the Fourier transform by ζ̄/ζ, so it preserves the L² norm. For a measurable μ with compact support and sup \|μ\| &lt; 1, the solution of the Beltrami equation f<sub>z</sub>̄ = μf<sub>z</sub> with f(z) − z → 0 at ∞ is defined by the Neumann series f<sub>z</sub>̄ = μ + μTμ + μTμTμ + ⋯. Then f(z) = z + C(f<sub>z</sub>̄)(z), where the Cauchy transform C is convolution with 1/(πz) and inverts ∂/∂z̄.
 
@@ -3393,7 +3393,7 @@
 
 **Remember:** Defining γ(K) = sup\|lim zf(z)\| over bounded holomorphic maps off K makes γ(K) = 0 equivalent to removability.
 
-*True by definition.* Rank \#10222. MSC 30C85 (Capacity and harmonic measure in the complex plane), 30H05. arXiv math.CV. Level 4: research. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#13120. MSC 30C85 (Capacity and harmonic measure in the complex plane), 30H05. arXiv math.CV. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a compact plane set K, call f admissible if it is holomorphic off K with \|f\| ≤ 1 and f(∞) = 0. The analytic capacity γ(K) is the supremum, over admissible f, of the absolute value of the limit of z f(z) as z → ∞. K is removable if, for every open Ω ⊃ K, each bounded holomorphic function on Ω ∖ K extends holomorphically to Ω.
 
@@ -3412,7 +3412,7 @@
 
 **Remember:** Relaxing constant K to measurable K(x) in \|Df\|² ≤ K(x) J<sub>f</sub> extends quasiconformal regularity to degenerate PDEs.
 
-*Makes the theorem clean to state or prove.* Rank \#10266. MSC 30C65 (Quasiconformal mappings in ℝ<sup>n</sup>, other generalizations), 30C62. arXiv math.CV, math.AP. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#13092. MSC 30C65 (Quasiconformal mappings in ℝ<sup>n</sup>, other generalizations), 30C62. arXiv math.CV, math.AP. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A mapping f ∈ W<sup>1,1</sup><sub>loc</sub>(Ω, ℝ²) has finite distortion if its Jacobian determinant J(x, f) is locally integrable, does not change sign, and satisfies \|Df(x)\|² ≤ K(x)\|J(x, f)\| almost everywhere for some measurable K(x) ≥ 1.
 
@@ -3430,7 +3430,7 @@
 
 **Remember:** Measuring an almost-covering surface by average sheet number S and boundary length L derives Picard from Euler’s formula.
 
-*Makes the theorem clean to state or prove.* Rank \#6320. MSC 30D35 (Value distribution of meromorphic functions of one complex variable, Nevanlinna theory), 30F10. arXiv math.CV. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#12915. MSC 30D35 (Value distribution of meromorphic functions of one complex variable, Nevanlinna theory), 30F10. arXiv math.CV. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** For a finite bordered covering surface F over the sphere S², Ahlfors defines its mean covering number S = Area(F)/Area(S²) and relative boundary length L, measuring how closely F approximates a true closed covering.
 
@@ -3448,7 +3448,7 @@
 
 **Remember:** Conjugating φ to translation h(φ(z)) = h(z) + 1 turns commuting disk maps into commuting translations.
 
-*Makes the theorem clean to state or prove.* Rank \#12102. MSC 30D05 (Functional equations in the complex plane, iteration and composition of analytic functions of one complex variable), 37F50. arXiv math.CV, math.DS. Level 4: research. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#12434. MSC 30D05 (Functional equations in the complex plane, iteration and composition of analytic functions of one complex variable), 37F50. arXiv math.CV, math.DS. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A Koenigs coordinate for φ is an injective holomorphic function h on the disk with h(φ(z)) = h(z) + 1, so φ becomes translation by one. Here φ is an injective holomorphic disk self-map with no interior fixed point. Its centralizer is the set of injective holomorphic disk self-maps that commute with φ.
 
@@ -3466,7 +3466,7 @@
 
 **Remember:** Bounding \|f⁽ᵏ⁾\| ≤ C<sup>k+1</sup> Mₖ defines classes where Taylor-series uniqueness holds iff ∑ Mₖ/M<sub>k+1</sub> diverges.
 
-*Makes the theorem clean to state or prove.* Rank \#12332. MSC 30D60 (Quasi-analytic and other classes of functions of one complex variable), 26E10. arXiv math.CV, math.CA. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#12267. MSC 30D60 (Quasi-analytic and other classes of functions of one complex variable), 26E10. arXiv math.CV, math.CA. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** For a log-convex positive sequence M = (Mₖ), the Denjoy–Carleman class C<sub>M</sub>(\[a, b\]) consists of smooth functions satisfying \|f⁽ᵏ⁾(x)\| ≤ C<sup>k+1</sup> Mₖ for some C and all k ≥ 0. The class is quasi-analytic if f⁽ᵏ⁾(x₀) = 0 for all k forces f ≡ 0.
 
@@ -3484,7 +3484,7 @@
 
 **Remember:** Compactifying T(S) by projective curve lengths extends the mapping class group action continuously to the boundary.
 
-*True by definition.* Rank \#6357. MSC 30F60 (Teichmüller theory for Riemann surfaces), 57K20. arXiv math.GT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6295. MSC 30F60 (Teichmüller theory for Riemann surfaces), 57K20. arXiv math.GT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let 𝒮 be the set of simple closed curves, up to isotopy (continuous deformation), on a closed surface S of genus at least two. The Thurston compactification of the Teichmüller space T(S), the space of metrics of constant curvature −1 on S up to isotopy, is the closure of the image of the map that sends a metric to the function that gives the length of the shortest curve in each class of 𝒮, viewed up to scale. It uses no base point, while the older Bers compactification starts from a chosen point of T(S).
 
@@ -3503,7 +3503,7 @@
 
 **Remember:** Sliding and regluing along weighted disjoint geodesics joins any two points of Teichmüller space uniquely.
 
-*Makes the theorem clean to state or prove.* Rank \#7211. MSC 30F60 (Teichmüller theory for Riemann surfaces), 57K20, 51M10. arXiv math.GT. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#6336. MSC 30F60 (Teichmüller theory for Riemann surfaces), 57K20, 51M10. arXiv math.GT. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** On a hyperbolic surface, one with a metric of constant curvature −1, a simple left earthquake cuts along finitely many disjoint simple closed geodesics and glues back after it slides each cut to the left by a chosen distance. A measured lamination is a closed set that is a union of disjoint simple geodesics, with a measure across them. A left earthquake along a measured lamination is a limit of simple left earthquakes, with the measure in place of the distances.
 
@@ -3521,7 +3521,7 @@
 
 **Remember:** Deforming a finitely generated Kleinian group by invariant Beltrami coefficients bounds Ω/Γ via finite dimensions.
 
-*True by definition. Confidence: medium.* Rank \#8773. MSC 30F40 (Kleinian groups (aspects of compact Riemann surfaces and uniformization)), 30F60, 30C62. arXiv math.CV, math.GT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition. Confidence: medium.* Rank \#13125. MSC 30F40 (Kleinian groups (aspects of compact Riemann surfaces and uniformization)), 30F60, 30C62. arXiv math.CV, math.GT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let Γ be a Kleinian group, a discrete group of Möbius maps of the Riemann sphere, and let Ω be its region of discontinuity, the open set on which Γ acts properly discontinuously. A quasiconformal deformation of Γ is a group φ∘Γ∘φ<sup>−1</sup>, where φ is a quasiconformal homeomorphism of the sphere whose Beltrami coefficient μ = (∂φ/∂z̄)/(∂φ/∂z) satisfies μ(g(z))·conj(g′(z))/g′(z) = μ(z) for all g in Γ. Such coefficients supported on Ω are the same as Beltrami coefficients on the Riemann surface Ω/Γ, that is, new complex structures on it.
 
@@ -3541,7 +3541,7 @@
 
 **Remember:** Adding bounded multiplicative seminorms on Tate algebras fills the gaps of ℂ<sub>p</sub>, turning disks into connected trees.
 
-*Makes the theorem clean to state or prove.* Rank \#4797. MSC 30G06 (Non-Archimedean function theory), 32P05, 14T25. arXiv math.CV, math.AG. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#6194. MSC 30G06 (Non-Archimedean function theory), 32P05, 14T25. arXiv math.CV, math.AG. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The Berkovich spectrum ℳ(A) of a non-Archimedean Banach algebra A (such as the Tate algebra K⟨z⟩) is the space of all bounded multiplicative seminorms on A, carrying the weakest topology making every evaluation \|f\| continuous.
 
@@ -3559,7 +3559,7 @@
 
 **Remember:** Relaxing ∂f/∂z̄ = 0 to af + bf̄ keeps isolated zeros and the argument principle via similarity f = eˢF.
 
-*True by definition.* Rank \#12810. MSC 30G20 (Generalizations of Bers and Vekua type (pseudoanalytic, p-analytic, etc.)), 35J46. arXiv math.CV, math.AP. Level 4: research. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#12651. MSC 30G20 (Generalizations of Bers and Vekua type (pseudoanalytic, p-analytic, etc.)), 35J46. arXiv math.CV, math.AP. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A Bers–Vekua pseudoanalytic (generalized analytic) function on a planar domain satisfies the perturbed Cauchy–Riemann equation ∂f/∂z̄ = a(z)f + b(z)f̄ with bounded (or Lᵖ, p &gt; 2) coefficients a and b.
 
@@ -3578,7 +3578,7 @@
 
 **Remember:** Pointwise separation \|f₁\| + ⋯ + \|fₙ\| ≥ δ on 𝔻 guarantees ∑ fⱼgⱼ = 1 in H∞ and makes 𝔻 dense in Spec(H∞).
 
-*Makes the theorem clean to state or prove.* Rank \#6392. MSC 30H80 (Corona theorems), 30H05. arXiv math.CV, math.FA. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#13166. MSC 30H80 (Corona theorems), 30H05. arXiv math.CV, math.FA. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** In the Banach algebra H∞ of bounded holomorphic functions on the unit disk, functions f₁, …, fₙ satisfy the corona condition if inf<sub>z ∈ 𝔻</sub> (\|f₁(z)\| + ⋯ + \|fₙ(z)\|) = δ &gt; 0. The corona of H∞ is the complement of the closure of 𝔻 inside the maximal ideal space of H∞.
 
@@ -3596,7 +3596,7 @@
 
 **Remember:** Weighting entire maps by \|E\|⁻¹ for \|E(z̄)\| &lt; \|E(z)\| on ℍ builds a reproducing space modeling symmetric operators.
 
-*Makes the theorem clean to state or prove.* Rank \#6433. MSC 30H45 (de Branges-Rovnyak spaces), 46E22, 46C07. arXiv math.CV, math.FA. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#11087. MSC 30H45 (de Branges-Rovnyak spaces), 46E22, 46C07. arXiv math.CV, math.FA. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Given an entire Hermite–Biehler function E satisfying \|E(z̄)\| &lt; \|E(z)\| for Im z &gt; 0, the de Branges space ℋ(E) consists of entire functions F such that F/E and F\#/E belong to H²(ℍ), normed by ∫\_ℝ \|F(t)/E(t)\|² dt.
 
@@ -3614,7 +3614,7 @@
 
 **Remember:** Post-composing an inner map u by (u − a)/(1 − āu) strips its singular factor off a capacity-zero set of a ∈ 𝔻 (Frostman).
 
-*Makes the theorem clean to state or prove.* Rank \#8009. MSC 30J15 (Singular inner functions of one complex variable), 30J10. arXiv math.CV. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#13297. MSC 30J15 (Singular inner functions of one complex variable), 30J10. arXiv math.CV. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For an inner function u on 𝔻 and a ∈ 𝔻, the Frostman shift of u is the inner function u<sub>a</sub>(z) = (u(z) − a)/(1 − ā u(z)).
 
@@ -3632,7 +3632,7 @@
 
 **Remember:** Independent prime phases p<sup>−it</sup> let vertical shifts of non-equivalent Dirichlet L-functions approximate tuples jointly.
 
-*Makes the theorem clean to state or prove.* Rank \#9620. MSC 30K10 (Universal Dirichlet series in one complex variable), 11M41. arXiv math.CV, math.NT. Level 4: research. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#7567. MSC 30K10 (Universal Dirichlet series in one complex variable), 11M41. arXiv math.CV, math.NT. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Dirichlet L-functions L(s, χ<sub>1</sub>), …, L(s, χ<sub>r</sub>) are jointly universal in ½ &lt; Re(s) &lt; 1 if for any tuple of zero-free functions (f<sub>1</sub>, …, f<sub>r</sub>) continuous on K and holomorphic on int(K) (ℂ \\ K connected), vertical shifts L(s + it, χ<sub>j</sub>) approximate all f<sub>j</sub> simultaneously with positive lower density.
 
@@ -3650,7 +3650,7 @@
 
 **Remember:** Requiring targets to be zero-free on compacts in ½ &lt; Re(s) &lt; 1 lets shifts ζ(s + iτ) approximate all of them.
 
-*Rules out counterexamples.* Rank \#11830. MSC 30K10 (Universal Dirichlet series in one complex variable), 11M06. arXiv math.NT, math.CV. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#12856. MSC 30K10 (Universal Dirichlet series in one complex variable), 11M06. arXiv math.NT, math.CV. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Dirichlet series L(s) is universal in a vertical strip if for every compact set K with connected complement in the strip, every continuous nonvanishing function f on K that is holomorphic in the interior, and every ε &gt; 0, the shifts τ with sup<sub>s ∈ K</sub> \|L(s + iτ) − f(s)\| &lt; ε have positive lower density.
 
@@ -3668,7 +3668,7 @@
 
 **Remember:** Requiring controlled inside/outside ball connectivity makes an Ahlfors 2-regular sphere quasisymmetric to S².
 
-*Makes the theorem clean to state or prove.* Rank \#12122. MSC 30L10 (Quasiconformal mappings in metric spaces), 54F65. arXiv math.CV, math.MG. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#12854. MSC 30L10 (Quasiconformal mappings in metric spaces), 54F65. arXiv math.CV, math.MG. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A metric space is linearly locally connected (LLC) if, for some λ ≥ 1 and every ball B(a,r), two tests hold. Any two points in B(a,r) lie in a connected subset of B(a,λr). Any two points outside B(a,r) lie in a connected subset outside B(a,r/λ).
 
@@ -3687,7 +3687,7 @@
 
 **Remember:** Bounding the product M₁M₂ of opposite quadrilateral moduli locally is exact for uniformizing metric surfaces.
 
-*Makes the theorem clean to state or prove.* Rank \#12549. MSC 30L10 (Quasiconformal mappings in metric spaces), 30F10. arXiv math.CV, math.MG. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#13254. MSC 30L10 (Quasiconformal mappings in metric spaces), 30F10. arXiv math.CV, math.MG. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A metric surface without boundary is locally reciprocal if, near each point, the two conformal moduli of every quadrilateral have bounded product. Precisely, each point has a neighborhood U and a finite κ with M₁M₂ ≤ κ for every topological quadrilateral in U. Here M₁ and M₂ are the moduli of the curve families joining the two pairs of opposite sides inside it (our own).
 

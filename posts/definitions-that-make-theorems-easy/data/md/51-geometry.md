@@ -2,7 +2,7 @@
 
 **Remember:** Requiring a unique parallel through each off-line point makes parallelism transitive and adds points at infinity.
 
-*True by definition.* Rank \#3926. MSC 51A15 (Linear incidence geometric structures with parallelism), 51A05. arXiv math.MG. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#2214. MSC 51A15 (Linear incidence geometric structures with parallelism), 51A05. arXiv math.MG. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An affine plane is a system of points and lines where every two distinct points lie on one line, four points have no three collinear, and Playfair's axiom holds: through any point off a line there is a unique disjoint line. Two lines are parallel if they are equal or disjoint.
 
@@ -21,7 +21,7 @@
 
 **Remember:** Inversion x ↦ x/‖x‖² has derivative equal to a scaled reflection, keeping every unsigned angle unchanged.
 
-*True by definition.* Rank \#7001. MSC 51B10 (Möbius geometries). arXiv math.MG. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1526. MSC 51B10 (Möbius geometries). arXiv math.MG. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Inversion in the unit circle sends each nonzero point x of the plane to x/‖x‖², the point on the same ray at the reciprocal distance.
 
@@ -37,7 +37,7 @@
 
 **Remember:** Seven nonzero vectors of 𝔽₂³ give PG(2, 2), the minimal projective plane realizing PSL(2, 7) and octonion products.
 
-*True by definition.* Rank \#3969. MSC 51E15 (Finite affine and projective planes (geometric aspects)), 51A05. arXiv math.CO, math.GR. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#1516. MSC 51E15 (Finite affine and projective planes (geometric aspects)), 51A05. arXiv math.CO, math.GR. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Fano plane PG(2, 2) is the projective plane over the two-element field 𝔽₂, consisting of 7 points and 7 lines with 3 points on every line and 3 lines through every point.
 
@@ -55,7 +55,7 @@
 
 **Remember:** Keeping only points P, blocks B, and flags I ⊆ P × B makes duality a transpose and proves incidence theorems once.
 
-*True by definition.* Rank \#8059. MSC 51E30 (Other finite incidence structures (geometric aspects)), 51A05, 05B30. arXiv math.CO, math.MG. Level 1: early undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#2471. MSC 51E30 (Other finite incidence structures (geometric aspects)), 51A05, 05B30. arXiv math.CO, math.MG. Level 1: early undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An incidence structure is a triple (P, B, I) of a point set P, a block set B, and an incidence relation I ⊆ P × B whose pairs are called flags.
 
@@ -73,7 +73,7 @@
 
 **Remember:** Recovering u·v = ½(\|u\|² + \|v\|² − \|u − v\|²) from lengths forces origin-fixing isometries to be orthogonal.
 
-*True by definition. Confidence: medium.* Rank \#4548. MSC 51F20 (Congruence and orthogonality in metric geometry), 20H15. arXiv math.GR, math.MG. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition. Confidence: medium.* Rank \#1104. MSC 51F20 (Congruence and orthogonality in metric geometry), 20H15. arXiv math.GR, math.MG. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The dot product of two vectors u and v is defined from lengths by u·v = ½(\|u\|² + \|v\|² − \|u − v\|²). Here \|u\| is the distance from the origin to u. Expanding \|u − v\|² shows that the formula agrees with the coordinate dot product (our own).
 
@@ -89,7 +89,7 @@
 
 **Remember:** Requiring a glide vector parallel to its mirror stops cancellation, so its square doubles the translation.
 
-*Rules out counterexamples.* Rank \#10246. MSC 51F15 (Reflection groups, reflection geometries). arXiv math.MG, math.GR. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#4109. MSC 51F15 (Reflection groups, reflection geometries). arXiv math.MG, math.GR. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A glide reflection reflects the plane across a line and then shifts it by a nonzero vector parallel to that line, the glide vector. The reflection leaves the glide vector unchanged.
 
@@ -105,7 +105,7 @@
 
 **Remember:** Defining a half-space by a linear inequality a·x &gt; b makes half-spaces and all their intersections convex.
 
-*True by definition.* Rank \#8096. MSC 51G05 (Ordered geometries (ordered incidence structures, etc.)), 52A20, 97H30. arXiv math.MG, math.OC. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#390. MSC 51G05 (Ordered geometries (ordered incidence structures, etc.)), 52A20, 97H30. arXiv math.MG, math.OC. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An open (or closed) half-space in an n-dimensional affine space is one of the two sides cut out by a hyperplane, specified in coordinates by a strict (or weak) linear inequality a·x &gt; b (or a·x ≥ b).
 
@@ -123,7 +123,7 @@
 
 **Remember:** Axiomatizing circular order by a ternary relation \[a, b, c\] makes deleting any element yield a strict total order.
 
-*Makes the theorem clean to state or prove.* Rank \#11446. MSC 51G05 (Ordered geometries (ordered incidence structures, etc.)), 06A06. arXiv math.MG, math.CO. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#1373. MSC 51G05 (Ordered geometries (ordered incidence structures, etc.)), 06A06. arXiv math.MG, math.CO. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A cyclic order on a set is a ternary relation \[a, b, c\] ('after a, one reaches b before c') that is cyclic, asymmetric, transitive, and connected on distinct triples.
 
@@ -141,7 +141,7 @@
 
 **Remember:** Requiring segments inside S from just one vantage point s₀ immediately gives a straight-line contraction.
 
-*True by definition.* Rank \#11788. MSC 51G05 (Ordered geometries (ordered incidence structures, etc.)), 52A05. arXiv math.MG. Level 1: early undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#3323. MSC 51G05 (Ordered geometries (ordered incidence structures, etc.)), 52A05. arXiv math.MG. Level 1: early undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A subset S of ℝⁿ (or an ordered affine space) is a star domain (star-shaped set) if there exists a vantage point s₀ ∈ S such that for every s ∈ S, the entire line segment from s₀ to s lies in S.
 
@@ -159,7 +159,7 @@
 
 **Remember:** Combining a line reflection with a parallel shift captures every fixed-point-free indirect isometry of ℝ².
 
-*Makes the theorem clean to state or prove.* Rank \#9634. MSC 51J05 (General theory of incidence groups), 51F15. arXiv math.MG. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#3010. MSC 51J05 (General theory of incidence groups), 51F15. arXiv math.MG. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A glide reflection in the Euclidean plane is the commuting composition of reflection across a straight line (the glide axis) and a translation parallel to that line.
 
@@ -177,7 +177,7 @@
 
 **Remember:** Defining cos θ = u·v/(\|u\|\|v\|) turns the law of cosines into expanding \|u − v\|² = \|u\|² + \|v\|² − 2u·v.
 
-*True by definition.* Rank \#357. MSC 51M04 (Elementary problems in Euclidean geometries), 15A63. arXiv math.MG, math.HO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2. MSC 51M04 (Elementary problems in Euclidean geometries), 15A63. arXiv math.MG, math.HO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The angle between nonzero vectors u and v is the number θ in \[0,π\] with cos θ = u·v/(\|u\|\|v\|). Here u·v is the sum of the products of matching coordinates, and \|u\| = √(u·u). The Cauchy–Schwarz inequality puts this quotient in \[−1,1\], so θ exists.
 
@@ -195,7 +195,7 @@
 
 **Remember:** Defining congruence via a distance-preserving map preserves sides, angles, medians, and areas at once.
 
-*True by definition.* Rank \#1566. MSC 51M05 (Euclidean geometries (general) and generalizations), 97G40. arXiv math.MG, math.HO. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#464. MSC 51M05 (Euclidean geometries (general) and generalizations), 97G40. arXiv math.MG, math.HO. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Two labelled triangles are congruent if an isometry, a map of the plane that preserves all distances, takes each vertex to its matching vertex.
 
@@ -211,7 +211,7 @@
 
 **Remember:** Equal regular faces and vertex counts force q(1 − 2/p) &lt; 2, leaving only five convex Platonic solids.
 
-*Rules out counterexamples.* Rank \#1602. MSC 51M20 (Polyhedra and polytopes; regular figures, division of spaces), 52B15. arXiv math.MG. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
+*Rules out counterexamples.* Rank \#480. MSC 51M20 (Polyhedra and polytopes; regular figures, division of spaces), 52B15. arXiv math.MG. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A regular polyhedron is a convex solid whose faces are congruent regular polygons, with the same number of faces meeting at every vertex.
 
@@ -227,7 +227,7 @@
 
 **Remember:** Defining a point's power as \|PO\|² − r² merges the chord, secant, and tangent theorems into one invariant.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10284. MSC 51M04 (Elementary problems in Euclidean geometries). arXiv math.MG. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#2757. MSC 51M04 (Elementary problems in Euclidean geometries). arXiv math.MG. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a circle with center O and radius r, the power of P is Π(P) = \|PO\|² − r². It is positive outside, zero on the circle and negative inside.
 
@@ -246,7 +246,7 @@
 
 **Remember:** Signed ratios distinguish internal from external division, making the Menelaus product −1 an exact test.
 
-*Makes the theorem clean to state or prove.* Rank \#11041. MSC 51M04 (Elementary problems in Euclidean geometries), 51A20. arXiv math.MG. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#2708. MSC 51M04 (Elementary problems in Euclidean geometries), 51A20. arXiv math.MG. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The signed length AB of a segment on a directed line is the coordinate of B minus the coordinate of A. So a ratio such as AF/FB is positive when F lies between A and B and negative when F lies outside.
 
@@ -264,7 +264,7 @@
 
 **Remember:** Writing an interior point as (aA + bB + cC)/(a + b + c) turns Ceva's product into (c/b)(a/c)(b/a) = 1.
 
-*True by definition.* Rank \#11063. MSC 51M04 (Elementary problems in Euclidean geometries), 51N10. arXiv math.MG. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5268. MSC 51M04 (Elementary problems in Euclidean geometries), 51N10. arXiv math.MG. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Give the vertices of a nondegenerate triangle ABC positive weights a, b, c. Their weighted average is the point P = (aA + bB + cC)/(a + b + c). Every interior point is such a weighted average, for weights unique up to scale.
 
@@ -280,7 +280,7 @@
 
 **Remember:** Placing the origin at the circumcenter makes H = a + b + c the orthocenter and G = H/3 immediate.
 
-*True by definition.* Rank \#11464. MSC 51M04 (Elementary problems in Euclidean geometries). arXiv math.MG. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5435. MSC 51M04 (Elementary problems in Euclidean geometries). arXiv math.MG. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The circumcenter of a triangle is the point equally far from its three vertices. With the origin there, the vertex vectors a, b, c have equal lengths.
 
@@ -296,7 +296,7 @@
 
 **Remember:** Defining a perpendicular bisector by PA = PB makes PA = PB = PC give the circumcenter in one line.
 
-*True by definition.* Rank \#12398. MSC 51M04 (Elementary problems in Euclidean geometries). arXiv math.MG, math.HO. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#5355. MSC 51M04 (Elementary problems in Euclidean geometries). arXiv math.MG, math.HO. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Define the perpendicular bisector of a segment AB as the set of points P with PA = PB. Subtracting the squared-distance equations in coordinates shows that this set is the line through the midpoint of AB at right angles to AB.
 
@@ -312,7 +312,7 @@
 
 **Remember:** Forbidding self-crossings makes a closed polygonal chain triangulate cleanly into n − 2 triangles.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#12712. MSC 51M20 (Polyhedra and polytopes; regular figures, division of spaces), 51M04. arXiv math.MG, cs.CG. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples. Confidence: medium.* Rank \#745. MSC 51M20 (Polyhedra and polytopes; regular figures, division of spaces), 51M04. arXiv math.MG, cs.CG. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A simple polygon is a closed chain of finitely many line segments that does not cross or touch itself. So it is a Jordan curve made of segments, and it has one inside.
 
@@ -330,7 +330,7 @@
 
 **Remember:** Projecting (x, y) from (0, 1) to t = x/(1 − y) uses only rational algebra, pairing circle points with ℚ.
 
-*True by definition.* Rank \#2531. MSC 51N20 (Euclidean analytic geometry). arXiv math.MG. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#268. MSC 51N20 (Euclidean analytic geometry). arXiv math.MG. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Stereographic projection sends each point of the unit circle other than (0, 1) to the horizontal axis, along the line through (0, 1). The point (x, y) goes to t = x/(1 − y), and t comes back to (2t/(1 + t²), (t² − 1)/(1 + t²)).
 
@@ -346,7 +346,7 @@
 
 **Remember:** Spheres tangent to both cone and cutting plane equate focal distances to cone rulings between tangent circles.
 
-*True by definition.* Rank \#3163. MSC 51N05 (Descriptive geometry), 51N20. arXiv math.MG. Level 1: early undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#2288. MSC 51N05 (Descriptive geometry), 51N20. arXiv math.MG. Level 1: early undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Dandelin spheres of a conic section are the one or two spheres inscribed inside a circular cone that are simultaneously tangent to the cone along a circle and tangent to the cutting plane at a point (a focus).
 
@@ -364,7 +364,7 @@
 
 **Remember:** Orienting triangle areas flips signs on reversed edges, so interior edges cancel in the shoelace sum.
 
-*True by definition.* Rank \#4581. MSC 51N20 (Euclidean analytic geometry), 51M04, 97G30. arXiv math.MG, math.HO. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#1508. MSC 51N20 (Euclidean analytic geometry), 51M04, 97G30. arXiv math.MG, math.HO. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The signed area of a triangle with ordered vertices is its area with a sign. The sign is positive when the vertices run counterclockwise and negative when they run clockwise, and the signed area of collinear points is zero.
 
@@ -380,7 +380,7 @@
 
 **Remember:** Defining affine maps by f(∑wᵢPᵢ) = ∑wᵢf(Pᵢ) for ∑wᵢ = 1 makes midpoint and centroid preservation automatic.
 
-*True by definition.* Rank \#4619. MSC 51N10 (Affine analytic geometry), 15A04. arXiv math.MG. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1282. MSC 51N10 (Affine analytic geometry), 15A04. arXiv math.MG. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An affine map of real affine spaces is a map f with f(∑wᵢPᵢ) = ∑wᵢf(Pᵢ) whenever the weights wᵢ sum to 1, negative weights allowed. In coordinates these are exactly the maps x ↦ Ax + b.
 
@@ -396,7 +396,7 @@
 
 **Remember:** Folding plan and elevation onto one sheet encodes every 3D point by aligned 2D pairs for planar constructions.
 
-*Makes the theorem clean to state or prove.* Rank \#10316. MSC 51N05 (Descriptive geometry). arXiv math.MG. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#5139. MSC 51N05 (Descriptive geometry). arXiv math.MG. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Multiview orthographic projection (Monge's method) represents every point (x, y, z) ∈ ℝ³ by its orthogonal projections onto perpendicular horizontal (plan) and vertical (elevation) planes, then unfolds those planes onto a single drawing sheet along their hinge line.
 
@@ -414,7 +414,7 @@
 
 **Remember:** Equidistance from focus F and directrix makes the bisector of FH tangent, reflecting axial rays to F.
 
-*Makes the theorem clean to state or prove.* Rank \#12043. MSC 51N20 (Euclidean analytic geometry). arXiv math.MG. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#7543. MSC 51N20 (Euclidean analytic geometry). arXiv math.MG. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A parabola is the set of points equally distant from a focus F and a line, the directrix, that does not pass through F.
 
@@ -430,7 +430,7 @@
 
 **Remember:** Requiring k ≠ 1 in PA = k·PB keeps quadratic terms nonzero, producing a circle instead of a bisector line.
 
-*Rules out counterexamples.* Rank \#13193. MSC 51N20 (Euclidean analytic geometry). arXiv math.MG. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#4610. MSC 51N20 (Euclidean analytic geometry). arXiv math.MG. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** An Apollonius circle is the set of points P with PA = k·PB, for two distinct fixed points A and B and a fixed positive ratio k ≠ 1. The ratio must differ from one, because equal distances give the perpendicular bisector, a line (our own).
 
@@ -446,7 +446,7 @@
 
 **Remember:** Two points fix a line and two lines fix a point: symmetric axioms dualize every projective proof for free.
 
-*True by definition.* Rank \#655. MSC 51A05 (General theory of linear incidence geometry and projective geometries), 51A10. arXiv math.MG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#22. MSC 51A05 (General theory of linear incidence geometry and projective geometries), 51A10. arXiv math.MG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A projective plane is a set of points and a set of lines with three axioms. Every two distinct points lie on exactly one line, and every two distinct lines meet in exactly one point. Also, some four points have no three on one line.
 
@@ -462,7 +462,7 @@
 
 **Remember:** With Veblen–Young axioms in dimension ≥ 3, lifting triangles out of the plane forces Desargues and a division ring.
 
-*True by definition.* Rank \#843. MSC 51A05 (General theory of linear incidence geometry and projective geometries), 51A30. arXiv math.MG. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#2298. MSC 51A05 (General theory of linear incidence geometry and projective geometries), 51A30. arXiv math.MG. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Veblen–Young projective space is a point-line system where two points lie on a unique line, every line has at least three points, and any line meeting two sides of a triangle meets the third.
 
@@ -481,7 +481,7 @@
 
 **Remember:** Allowing a field automorphism θ in T(λv) = θ(λ)T(v) captures every projective collineation in dim ≥ 2.
 
-*Makes the theorem clean to state or prove.* Rank \#1766. MSC 51A10 (Homomorphism, automorphism and dualities in linear incidence geometry), 51A05. arXiv math.MG, math.RA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#2191. MSC 51A10 (Homomorphism, automorphism and dualities in linear incidence geometry), 51A05. arXiv math.MG, math.RA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A semilinear map T : V → W over a field or division ring K is an additive map satisfying T(λv) = θ(λ)T(v) for a fixed automorphism θ of K. Invertible semilinear maps form the general semilinear group ΓL(V).
 
@@ -499,7 +499,7 @@
 
 **Remember:** Quotienting GL(V) by its scalar center Z(V) makes PGL(V) act faithfully on projective space P(V).
 
-*True by definition.* Rank \#2716. MSC 51A10 (Homomorphism, automorphism and dualities in linear incidence geometry), 51A05, 20H30. arXiv math.GR, math.MG. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#1233. MSC 51A10 (Homomorphism, automorphism and dualities in linear incidence geometry), 51A05, 20H30. arXiv math.GR, math.MG. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The projective linear group PGL(V) is the quotient GL(V) / Z(V), where Z(V) is the subgroup of nonzero scalar transformations of V. Analogously, PSL(V) = SL(V) / SZ(V) quotients out unit-determinant scalars.
 
@@ -517,7 +517,7 @@
 
 **Remember:** Completing the plane with one line at infinity ensures every pair of sides meets, unifying Desargues's cases.
 
-*Makes the theorem clean to state or prove.* Rank \#3333. MSC 51A05 (General theory of linear incidence geometry and projective geometries), 51A20, 51N15. arXiv math.MG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#536. MSC 51A05 (General theory of linear incidence geometry and projective geometries), 51A20, 51N15. arXiv math.MG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The real projective plane is the Euclidean plane with one extra point for each direction of parallel lines, where all lines of that direction meet. The extra points form one new line, the line at infinity, so any two distinct lines meet in exactly one point.
 
@@ -533,7 +533,7 @@
 
 **Remember:** Pappus's collinearity of opposite hexagon meets holds iff the coordinate division ring is a commutative field.
 
-*True by definition.* Rank \#3369. MSC 51A30 (Desarguesian and Pappian geometries), 51A20. arXiv math.MG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2449. MSC 51A30 (Desarguesian and Pappian geometries), 51A20. arXiv math.MG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A projective plane is Pappian if whenever A, B, C lie on one line and a, b, c on another, the three intersections Ab ∩ aB, Ac ∩ aC, and Bc ∩ bC are collinear.
 
@@ -552,7 +552,7 @@
 
 **Remember:** Adjoining the line at infinity makes every pair of opposite hexagon sides meet, unifying Pascal's theorem.
 
-*Makes the theorem clean to state or prove.* Rank \#4834. MSC 51A05 (General theory of linear incidence geometry and projective geometries), 51A20, 14H50. arXiv math.MG, math.AG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#2532. MSC 51A05 (General theory of linear incidence geometry and projective geometries), 51A20, 14H50. arXiv math.MG, math.AG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The real projective plane is the Euclidean plane with one extra point for each direction of parallel lines, where all lines of that direction meet. The extra points form one new line, the line at infinity, so any two distinct lines meet in exactly one point.
 
@@ -568,7 +568,7 @@
 
 **Remember:** Equipping points with a sharply transitive vector space of translations turns affine geometry into linear algebra.
 
-*True by definition.* Rank \#6264. MSC 51A15 (Linear incidence geometric structures with parallelism), 51A05. arXiv math.MG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#641. MSC 51A15 (Linear incidence geometric structures with parallelism), 51A05. arXiv math.MG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An affine space over a field K is a nonempty set of points A equipped with a free, transitive action of a K-vector space V of translations, so any two points p, q determine a unique displacement vector q − p ∈ V.
 
@@ -586,7 +586,7 @@
 
 **Remember:** Projective duality swaps points with lines and conic tangents with dual points, turning Pascal into Brianchon.
 
-*True by definition.* Rank \#6302. MSC 51A05 (General theory of linear incidence geometry and projective geometries), 51N15. arXiv math.MG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2501. MSC 51A05 (General theory of linear incidence geometry and projective geometries), 51N15. arXiv math.MG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Projective duality swaps points and lines: each line becomes a point, each point becomes a line, and lines through one point become points on one line. The tangent lines of a nondegenerate conic become the points of another conic, its dual.
 
@@ -604,7 +604,7 @@
 
 **Remember:** An order-two duality S ↦ S⊥ makes self-conjugate points P ∈ P⊥ define conics and polarities synthetically.
 
-*True by definition.* Rank \#7215. MSC 51A10 (Homomorphism, automorphism and dualities in linear incidence geometry), 51A50. arXiv math.MG. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#3743. MSC 51A10 (Homomorphism, automorphism and dualities in linear incidence geometry), 51A50. arXiv math.MG. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A polarity of a projective space is an order-two inclusion-reversing bijection S ↦ S⊥ satisfying S⊥⊥ = S on subspaces. A point P is absolute if it lies on its own polar hyperplane P⊥.
 
@@ -622,7 +622,7 @@
 
 **Remember:** Intersecting corresponding lines of two non-perspective projective pencils defines conics even in char 2.
 
-*True by definition.* Rank \#8278. MSC 51A20 (Configuration theorems in linear incidence geometry), 51A05. arXiv math.MG. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#6193. MSC 51A20 (Configuration theorems in linear incidence geometry), 51A05. arXiv math.MG. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A Steiner conic in a Pappian projective plane is the set of intersection points of corresponding lines under a projective, non-perspective bijection between the line pencils B(U) and B(V) at two distinct points U and V.
 
@@ -640,7 +640,7 @@
 
 **Remember:** Defining harmonic quadruples purely by joins and meets of a quadrangle makes every collineation preserve them.
 
-*True by definition.* Rank \#11918. MSC 51A20 (Configuration theorems in linear incidence geometry), 51A30, 51N15. arXiv math.MG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3981. MSC 51A20 (Configuration theorems in linear incidence geometry), 51A30, 51N15. arXiv math.MG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Four distinct collinear points A, B, C, D of a projective plane form a harmonic quadruple when some quadrangle draws them. A quadrangle is four points with no three collinear, and its six joining lines form three opposite pairs. It draws them when one pair meets at A, another pair meets at B, and the third pair meets line AB at C and D.
 
@@ -656,7 +656,7 @@
 
 **Remember:** Adding ∞ turns lines into circles through ∞, so inversions preserve generalized circles without exception.
 
-*Makes the theorem clean to state or prove.* Rank \#5589. MSC 51B10 (Möbius geometries), 30C20. arXiv math.MG, math.CV. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#4406. MSC 51B10 (Möbius geometries), 30C20. arXiv math.MG, math.CV. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Add one point at infinity to the plane and let every line pass through it. A generalised circle is a circle or a line in this extended plane, so a line counts as a circle through infinity.
 
@@ -672,7 +672,7 @@
 
 **Remember:** Sending three points to 0, 1, ∞ maps their circle to ℝ ∪ {∞}, so the fourth lies on it iff cross-ratio is real.
 
-*True by definition.* Rank \#6339. MSC 51B10 (Möbius geometries), 30C20. arXiv math.CV, math.MG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#275. MSC 51B10 (Möbius geometries), 30C20. arXiv math.CV, math.MG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A generalized circle on the Riemann sphere is a Möbius image of the extended real line ℝ ∪ {∞}; these are the circles and the lines with ∞ added. The cross-ratio of four distinct points is the image of the fourth under the Möbius map sending the first three to 0, 1 and ∞.
 
@@ -690,7 +690,7 @@
 
 **Remember:** Miquel's cyclic-quadrilateral incidence plays the role of Desargues, characterizing Möbius planes over fields.
 
-*Makes the theorem clean to state or prove.* Rank \#7255. MSC 51B10 (Möbius geometries), 51B05. arXiv math.MG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#4696. MSC 51B10 (Möbius geometries), 51B05. arXiv math.MG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Miquel's configuration asserts that whenever six circles meet in the incidence pattern of the faces and vertices of a cube—equivalently, three circles pass through each vertex of a triangle and points on its adjacent sides—the remaining four intersection points are concyclic.
 
@@ -708,7 +708,7 @@
 
 **Remember:** Defining signed bend k = ±1/r with lines at k = 0 makes Descartes's (∑ kᵢ)² = 2 ∑ kᵢ² hold across all tangencies.
 
-*Makes the theorem clean to state or prove.* Rank \#8924. MSC 51B10 (Möbius geometries), 51M04. arXiv math.MG. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#4683. MSC 51B10 (Möbius geometries), 51M04. arXiv math.MG. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The bend (signed curvature) of a circle of radius r is k = +1/r if it is externally tangent to the others, k = −1/r if it encloses them internally, and k = 0 if it degenerates to a straight line.
 
@@ -726,7 +726,7 @@
 
 **Remember:** Circle inversion sends any two disjoint circles to concentric rings, turning Steiner's porism into rotation.
 
-*Makes the theorem clean to state or prove.* Rank \#10460. MSC 51B10 (Möbius geometries), 51M04. arXiv math.MG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#3956. MSC 51B10 (Möbius geometries), 51M04. arXiv math.MG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A Steiner chain is a cyclic sequence of n circles, each tangent to its two neighbors and to two fixed non-intersecting circles α and β.
 
@@ -744,7 +744,7 @@
 
 **Remember:** Truncating at ε² = 0 builds the simplest Artinian local ring, encoding infinitesimal neighbors and oriented lines.
 
-*True by definition.* Rank \#7285. MSC 51C05 (Ring geometry (Hjelmslev, Barbilian, etc.)), 51B15. arXiv math.MG, math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2315. MSC 51C05 (Ring geometry (Hjelmslev, Barbilian, etc.)), 51B15. arXiv math.MG, math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The dual numbers are the 2-dimensional commutative ℝ-algebra ℝ\[ε\]/(ε²) of expressions a + bε with ε² = 0 and ε ≠ 0, forming an Artinian local ring with unique maximal ideal (ε).
 
@@ -762,7 +762,7 @@
 
 **Remember:** Adjoining j² = 1 gives a split norm x² − y² whose zero divisors become the two null rulings of Minkowski geometry.
 
-*True by definition.* Rank \#8951. MSC 51C05 (Ring geometry (Hjelmslev, Barbilian, etc.)), 51B20. arXiv math.MG, math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1567. MSC 51C05 (Ring geometry (Hjelmslev, Barbilian, etc.)), 51B20. arXiv math.MG, math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The split-complex (hyperbolic) numbers are the commutative ℝ-algebra D = ℝ\[j\]/(j² − 1) of elements z = x + yj with norm N(z) = zz\* = x² − y², isomorphic as a ring to ℝ × ℝ via x + yj ↦ (x − y, x + y).
 
@@ -780,7 +780,7 @@
 
 **Remember:** Factoring plane isometries into reflections puts all segment midpoints PP′ on one axis, without needing parallels.
 
-*Makes the theorem clean to state or prove.* Rank \#10491. MSC 51C05 (Ring geometry (Hjelmslev, Barbilian, etc.)), 51F05. arXiv math.MG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#7402. MSC 51C05 (Ring geometry (Hjelmslev, Barbilian, etc.)), 51F05. arXiv math.MG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Given an isometry mapping points P, Q, R, … of one line to points P′, Q′, R′, … of another, the Hjelmslev line is the locus of midpoints of the segments PP′, QQ′, RR′, ….
 
@@ -798,7 +798,7 @@
 
 **Remember:** Adding exchange to a closure operator forces all bases to share one size, unifying linear and affine dimension.
 
-*True by definition.* Rank \#410. MSC 51D10 (Abstract geometries with exchange axiom), 51D20, 05B35. arXiv math.CO, math.MG. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#65. MSC 51D10 (Abstract geometries with exchange axiom), 51D20, 05B35. arXiv math.CO, math.MG. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A finite matroid (combinatorial geometry) is defined by a closure operator cl on subsets of E satisfying extensivity, monotonicity, idempotence, and the Mac Lane–Steinitz exchange property: if y ∈ cl(X ∪ {x}) \\ cl(X), then x ∈ cl(X ∪ {y}).
 
@@ -817,7 +817,7 @@
 
 **Remember:** The self-dual modular law captures the subspace dimension formula and characterizes projective geometric lattices.
 
-*True by definition.* Rank \#1793. MSC 51D25 (Lattices of subspaces and geometric closure systems), 06C05. arXiv math.CO, math.RA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#985. MSC 51D25 (Lattices of subspaces and geometric closure systems), 06C05. arXiv math.CO, math.RA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A lattice is modular if whenever a ≤ b, every element x satisfies a ∨ (x ∧ b) = (a ∨ x) ∧ b—equivalently, it contains no pentagon sublattice N₅.
 
@@ -835,7 +835,7 @@
 
 **Remember:** Axiomatizing matroids by unit-step submodular rank r(A ∪ B) + r(A ∩ B) ≤ r(A) + r(B) unlocks polyhedral duality.
 
-*True by definition.* Rank \#2752. MSC 51D10 (Abstract geometries with exchange axiom), 05B35. arXiv math.CO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#1374. MSC 51D10 (Abstract geometries with exchange axiom), 05B35. arXiv math.CO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A matroid rank function r : P(E) → ℤ≥0 satisfies r(∅) = 0, unit growth r(A) ≤ r(A ∪ {x}) ≤ r(A) + 1, and submodularity r(A ∪ B) + r(A ∩ B) ≤ r(A) + r(B).
 
@@ -853,7 +853,7 @@
 
 **Remember:** Extensivity, monotonicity, and idempotence biject closure operators with intersection-closed lattices.
 
-*True by definition.* Rank \#3415. MSC 51D05 (Abstract (Maeda) geometries), 06A15. arXiv math.CO, math.LO. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#1034. MSC 51D05 (Abstract (Maeda) geometries), 06A15. arXiv math.CO, math.LO. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A closure operator on a set S is a map cl : P(S) → P(S) that is extensive (X ⊆ cl(X)), monotone (X ⊆ Y ⇒ cl(X) ⊆ cl(Y)), and idempotent (cl(cl(X)) = cl(X)). Its image is a closure system (Moore family).
 
@@ -871,7 +871,7 @@
 
 **Remember:** Keeping parallel directions while forgetting origin and metric defines affine flats and their closure.
 
-*True by definition.* Rank \#6377. MSC 51D15 (Abstract geometries with parallelism), 51A15. arXiv math.MG, math.CO. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#165. MSC 51D15 (Abstract geometries with parallelism), 51A15. arXiv math.MG, math.CO. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** An affine space is a geometric closure system of points and flats equipped with a parallelism relation on lines (coplanar disjoint lines share a direction) satisfying Playfair's unique parallel axiom.
 
@@ -889,7 +889,7 @@
 
 **Remember:** Taking all points of PG(r − 1, 2) as parity columns forces distance 3 and perfect 1-error correction.
 
-*True by definition.* Rank \#3458. MSC 51E22 (Linear codes and caps in Galois spaces), 94B05. arXiv math.CO, math.IT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#1257. MSC 51E22 (Linear codes and caps in Galois spaces), 94B05. arXiv math.CO, math.IT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The binary Hamming code of redundancy r ≥ 2 is the linear \[2<sup>r</sup> − 1, 2<sup>r</sup> − r − 1, 3\]<sub>2</sub> code whose r × (2<sup>r</sup> − 1) parity-check matrix H has all nonzero vectors of 𝔽₂<sup>r—the</sup> points of PG(r − 1, 2)—as its columns.
 
@@ -907,7 +907,7 @@
 
 **Remember:** Setting b = v makes the incidence matrix square and forces any two blocks to meet in exactly λ points.
 
-*True by definition.* Rank \#4167. MSC 51E05 (General block designs in finite geometry), 05B05. arXiv math.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1684. MSC 51E05 (General block designs in finite geometry), 05B05. arXiv math.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A symmetric 2-(v, k, λ) design (SBIBD) is a balanced incomplete block design attaining equality b = v in Fisher's inequality, so each point lies in k blocks and each block has k points.
 
@@ -925,7 +925,7 @@
 
 **Remember:** Superimposing n − 1 mutually orthogonal Latin squares supplies the parallel classes of an order-n projective plane.
 
-*Makes the theorem clean to state or prove.* Rank \#4877. MSC 51E14 (Finite partial geometries (general), nets, partial spreads), 51E15, 05B15. arXiv math.CO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#1923. MSC 51E14 (Finite partial geometries (general), nets, partial spreads), 51E15, 05B15. arXiv math.CO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Two n × n Latin squares are orthogonal if superimposing them produces all n² ordered symbol pairs once each; a set of n − 1 pairwise orthogonal Latin squares is a complete set of MOLS(n).
 
@@ -943,7 +943,7 @@
 
 **Remember:** Equality d = n − k + 1 in the Singleton bound makes generator columns an n-arc in PG(k − 1, q) (an MDS code).
 
-*True by definition.* Rank \#4920. MSC 51E22 (Linear codes and caps in Galois spaces), 94B05. arXiv math.CO, math.IT. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#2065. MSC 51E22 (Linear codes and caps in Galois spaces), 94B05. arXiv math.CO, math.IT. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A linear \[n, k, d\]<sub>q</sub> code is maximum distance separable (MDS) if it attains equality d = n − k + 1 in the Singleton bound d ≤ n − k + 1.
 
@@ -961,7 +961,7 @@
 
 **Remember:** Keeping unique two-point joins without constant line size still forces at least as many lines as points.
 
-*Makes the theorem clean to state or prove.* Rank \#4956. MSC 51E26 (Other finite linear geometries), 51A05. arXiv math.CO, math.MG. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#1131. MSC 51E26 (Other finite linear geometries), 51A05. arXiv math.CO, math.MG. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A linear space is an incidence structure of points and lines (each of size at least 2) in which every pair of distinct points lies on a unique line, without requiring all lines to have the same size.
 
@@ -979,7 +979,7 @@
 
 **Remember:** Requiring every non-identity element of G to occur λ times as d₁d₂⁻¹ makes the translates of D a symmetric design.
 
-*True by definition.* Rank \#6410. MSC 51E05 (General block designs in finite geometry), 05B10. arXiv math.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2977. MSC 51E05 (General block designs in finite geometry), 05B10. arXiv math.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A (v, k, λ) difference set in a group G of order v is a k-element subset D ⊆ G such that every non-identity element of G has exactly λ representations of the form d₁d₂⁻¹ with d₁, d₂ ∈ D.
 
@@ -997,7 +997,7 @@
 
 **Remember:** Constant block size k &lt; v and pair-count λ make MMᵀ = (r − λ)I + λJ invertible, forcing block count b ≥ v.
 
-*True by definition.* Rank \#8318. MSC 51E05 (General block designs in finite geometry), 05B05. arXiv math.CO, math.MG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5533. MSC 51E05 (General block designs in finite geometry), 05B05. arXiv math.CO, math.MG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A balanced incomplete block design (BIBD) on v points and b blocks gives each block k &lt; v points, each point r blocks, and every pair of distinct points exactly λ common blocks.
 
@@ -1016,7 +1016,7 @@
 
 **Remember:** Requiring four points with no three collinear lets projection biject any two lines, forcing s² + s + 1 points.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#8994. MSC 51E15 (Finite affine and projective planes (geometric aspects)), 51A05. arXiv math.MG, math.CO. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples. Confidence: medium.* Rank \#497. MSC 51E15 (Finite affine and projective planes (geometric aspects)), 51A05. arXiv math.MG, math.CO. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A projective plane is a system of points and lines with three properties. Every two distinct points lie on exactly one line, and every two distinct lines meet in exactly one point. Some four points have no three on one line.
 
@@ -1032,7 +1032,7 @@
 
 **Remember:** The q + 1 transversals to three skew lines in PG(3, q) form the opposite ruling of a unique hyperbolic quadric.
 
-*True by definition.* Rank \#9026. MSC 51E20 (Combinatorial structures in finite projective spaces), 51A05. arXiv math.CO, math.MG. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#8966. MSC 51E20 (Combinatorial structures in finite projective spaces), 51A05. arXiv math.CO, math.MG. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A regulus R in PG(3, K) is a set of pairwise skew lines such that every transversal meeting three lines of R meets every line of R, and every point on a line of R lies on a unique transversal; the transversals form the opposite regulus R<sup>opp</sup>.
 
@@ -1050,7 +1050,7 @@
 
 **Remember:** Requiring no three points collinear caps planar k-arcs at q + 1 (odd q) or q + 2 (even q, via the conic's nucleus).
 
-*Rules out counterexamples.* Rank \#9070. MSC 51E21 (Blocking sets, ovals, k-arcs), 51E20. arXiv math.CO. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#8113. MSC 51E21 (Blocking sets, ovals, k-arcs), 51E20. arXiv math.CO. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A k-arc in a projective plane of order q is a set of k points such that no three points are collinear; an arc of maximum size q + 1 is an oval, and a (q + 2)-arc (possible only when q is even) is a hyperoval.
 
@@ -1068,7 +1068,7 @@
 
 **Remember:** Requiring every t columns of a table to show each ordered t-tuple equally often unifies MOLS, designs, and codes.
 
-*True by definition.* Rank \#9829. MSC 51E05 (General block designs in finite geometry), 05B15. arXiv math.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1747. MSC 51E05 (General block designs in finite geometry), 05B15. arXiv math.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An orthogonal array OA(N, k, s, t) of strength t is an N × k array over an s-element alphabet in which every N × t subarray contains each of the s<sup>t</sup> ordered t-tuples equally often (λ = N / s<sup>t</sup> times).
 
@@ -1086,7 +1086,7 @@
 
 **Remember:** Relaxing joins to at-most-one line makes partial linear spaces unify hypergraphs, polar spaces, and nets.
 
-*True by definition.* Rank \#9863. MSC 51E26 (Other finite linear geometries), 51A45. arXiv math.CO, math.MG. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#9479. MSC 51E26 (Other finite linear geometries), 51A45. arXiv math.CO, math.MG. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A partial linear space (semilinear space) is an incidence structure of points and lines (each with at least 2 points) in which any two distinct points lie on at most one line—equivalently, a linear hypergraph.
 
@@ -1104,7 +1104,7 @@
 
 **Remember:** Requiring every t-subset to lie in a unique k-block forces exact binomial divisibility and unifies finite planes.
 
-*True by definition.* Rank \#10525. MSC 51E10 (Steiner systems in finite geometry), 05B05. arXiv math.CO, math.MG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#8346. MSC 51E10 (Steiner systems in finite geometry), 05B05. arXiv math.CO, math.MG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Steiner system S(t, k, n) is an n-element set together with a family of k-element subsets (blocks) such that every t-element subset lies in exactly one block.
 
@@ -1123,7 +1123,7 @@
 
 **Remember:** Splitting Steiner triples into disjoint parallel classes defines Kirkman systems with v ≡ 3 (mod 6).
 
-*Makes the theorem clean to state or prove.* Rank \#10562. MSC 51E10 (Steiner systems in finite geometry), 05B07. arXiv math.CO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#6212. MSC 51E10 (Steiner systems in finite geometry), 05B07. arXiv math.CO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Kirkman triple system KTS(v) is a Steiner triple system S(2, 3, v) whose blocks partition into parallel classes, each partitioning the v points into v/3 disjoint triples.
 
@@ -1141,7 +1141,7 @@
 
 **Remember:** Length preservation and det A = +1 force an eigenvalue 1 in ℝ³, proving Euler's rotation theorem immediately.
 
-*Rules out counterexamples.* Rank \#1399. MSC 51F25 (Orthogonal and unitary groups in metric geometry), 20H15. arXiv math.GR, math.MG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#855. MSC 51F25 (Orthogonal and unitary groups in metric geometry), 20H15. arXiv math.GR, math.MG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A proper orthogonal map is a linear map A that preserves dot products and has determinant +1, so it keeps lengths and handedness.
 
@@ -1159,7 +1159,7 @@
 
 **Remember:** Rotating v ↦ qvq⁻¹ cancels q's sign, making unit quaternions S³ an exact 2-to-1 homomorphism onto SO(3).
 
-*True by definition.* Rank \#1423. MSC 51F25 (Orthogonal and unitary groups in metric geometry), 20H15. arXiv math.GR, math.MG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#859. MSC 51F25 (Orthogonal and unitary groups in metric geometry), 20H15. arXiv math.GR, math.MG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Quaternion conjugation by a unit quaternion q sends a vector v of ℝ³, written as a quaternion with zero real part, to qvq⁻¹. Conjugation by q is a rotation of ℝ³ about the origin.
 
@@ -1175,7 +1175,7 @@
 
 **Remember:** Tracking dim(im(I − A)) gives both the lower bound and exact mirror count in Cartan–Dieudonné factorization.
 
-*Makes the theorem clean to state or prove.* Rank \#2100. MSC 51F15 (Reflection groups, reflection geometries). arXiv math.MG, math.GR. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#2273. MSC 51F15 (Reflection groups, reflection geometries). arXiv math.MG, math.GR. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The moved subspace of an orthogonal linear map A on finite-dimensional Euclidean space is the set of all displacements x − Ax.
 
@@ -1193,7 +1193,7 @@
 
 **Remember:** The Archimedean axiom without parallels caps triangle angle sums at 180°, so one 180° triangle gives Euclid.
 
-*Rules out counterexamples.* Rank \#6442. MSC 51F10 (Absolute spaces in metric geometry), 51F05. arXiv math.MG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#6788. MSC 51F10 (Absolute spaces in metric geometry), 51F05. arXiv math.MG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** In absolute geometry (Euclid's axioms minus the parallel postulate), the Archimedean axiom asserts that any positive segment or angle can be exceeded by finitely many copies of any smaller positive one.
 
@@ -1211,7 +1211,7 @@
 
 **Remember:** Writing mirror reflection via complex conjugation makes two reflections cancel to a rotation or shift.
 
-*True by definition.* Rank \#7326. MSC 51F15 (Reflection groups, reflection geometries). arXiv math.MG, math.GR. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2265. MSC 51F15 (Reflection groups, reflection geometries). arXiv math.MG, math.GR. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In complex coordinates, take the line through p at angle α to the real axis, and write w = z − p. The reflection in this line sends z to p + (cos 2α + i sin 2α)·w̄, where the bar is complex conjugation.
 
@@ -1227,7 +1227,7 @@
 
 **Remember:** Omitting the parallel axiom from Hilbert's system proves shared theorems for Euclidean and hyperbolic planes once.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11602. MSC 51F05 (Absolute planes in metric geometry), 51M05. arXiv math.MG. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#5780. MSC 51F05 (Absolute planes in metric geometry), 51M05. arXiv math.MG. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Absolute geometry is plane geometry from Hilbert’s incidence, order, congruence and continuity axioms, with no parallel axiom. Both the Euclidean and the hyperbolic plane satisfy all of these axioms.
 
@@ -1243,7 +1243,7 @@
 
 **Remember:** Separating convex sets by a·x &lt; c &lt; a·y lets the shortest connecting vector build a separating hyperplane.
 
-*Makes the theorem clean to state or prove.* Rank \#2125. MSC 51G05 (Ordered geometries (ordered incidence structures, etc.)), 52A20. arXiv math.MG. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#2129. MSC 51G05 (Ordered geometries (ordered incidence structures, etc.)), 52A20. arXiv math.MG. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A hyperplane {x : a·x = c} strictly separates two subsets A and B of ℝⁿ if a·x &lt; c &lt; a·y for all x ∈ A and y ∈ B, placing them in opposite open half-spaces.
 
@@ -1261,7 +1261,7 @@
 
 **Remember:** Ordering a field by a closed positive cone forces squares positive and rules out finite fields and ℂ.
 
-*True by definition.* Rank \#3500. MSC 51G05 (Ordered geometries (ordered incidence structures, etc.)), 12J15. arXiv math.MG, math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#221. MSC 51G05 (Ordered geometries (ordered incidence structures, etc.)), 12J15. arXiv math.MG, math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An ordered field is a field F equipped with a total order compatible with addition and multiplication—equivalently, a subset P of positive elements closed under addition and multiplication that partitions F \\ {0} into P and −P.
 
@@ -1279,7 +1279,7 @@
 
 **Remember:** Doubling negative slopes across the y-axis yields an ordered affine plane where Desargues's theorem fails.
 
-*Rules out counterexamples.* Rank \#6490. MSC 51G05 (Ordered geometries (ordered incidence structures, etc.)), 51A35. arXiv math.MG. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#5727. MSC 51G05 (Ordered geometries (ordered incidence structures, etc.)), 51A35. arXiv math.MG. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The Moulton plane has point set ℝ² and lines consisting of all vertical, horizontal, and positive-slope Euclidean lines together with bent lines whose negative slope doubles upon crossing the y-axis into the right half-plane.
 
@@ -1297,7 +1297,7 @@
 
 **Remember:** Requiring a line entering one side of a triangle to exit another proves plane separation into two half-planes.
 
-*Rules out counterexamples.* Rank \#7365. MSC 51G05 (Ordered geometries (ordered incidence structures, etc.)), 51M05. arXiv math.MG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#5009. MSC 51G05 (Ordered geometries (ordered incidence structures, etc.)), 51M05. arXiv math.MG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Pasch's axiom is the plane order axiom stating that if a line meets the interior of one side of a triangle and avoids all three vertices, then it must intersect one of the other two sides.
 
@@ -1316,7 +1316,7 @@
 
 **Remember:** Quaternary alternation (a, c \| b, d) orders projective lines without infinity and stays projectively invariant.
 
-*Makes the theorem clean to state or prove.* Rank \#9104. MSC 51G05 (Ordered geometries (ordered incidence structures, etc.)), 51A05. arXiv math.MG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#8527. MSC 51G05 (Ordered geometries (ordered incidence structures, etc.)), 51A05. arXiv math.MG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** On a cyclically ordered line such as the real projective line, two point pairs (a, c) and (b, d) separate each other if they alternate along the cycle. This quaternary separation relation requires no distinguished point at infinity or orientation.
 
@@ -1334,7 +1334,7 @@
 
 **Remember:** Defining x ≤ y by y − x ∈ C for a pointed convex cone C makes translations and positive scalings preserve order.
 
-*True by definition.* Rank \#9140. MSC 51G05 (Ordered geometries (ordered incidence structures, etc.)), 06F20. arXiv math.MG, math.FA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1203. MSC 51G05 (Ordered geometries (ordered incidence structures, etc.)), 06F20. arXiv math.MG, math.FA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An ordered vector space is a real vector space V with a partial order compatible with vector addition and nonnegative scalar multiplication—equivalently determined by its positive cone C = {v ∈ V : v ≥ 0}, which satisfies C + C ⊆ C, ℝ<sub>≥0</sub>C ⊆ C, and C ∩ (−C) = {0}.
 
@@ -1352,7 +1352,7 @@
 
 **Remember:** Axiomatizing geometry purely by ternary betweenness \[ABC\] proves Sylvester–Gallai without distance or parallels.
 
-*Makes the theorem clean to state or prove.* Rank \#9895. MSC 51G05 (Ordered geometries (ordered incidence structures, etc.)), 51A20. arXiv math.MG, math.CO. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#5041. MSC 51G05 (Ordered geometries (ordered incidence structures, etc.)), 51A20. arXiv math.MG, math.CO. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Ordered geometry takes points and a single ternary betweenness relation \[ABC\] ('B lies between A and C') satisfying Pasch's axiom and linear order axioms, omitting congruence, distance, and parallel axioms.
 
@@ -1371,7 +1371,7 @@
 
 **Remember:** Postulating ruler and protractor maps to ℝ packs betweenness, continuity, and congruence into four axioms.
 
-*Makes the theorem clean to state or prove.* Rank \#9928. MSC 51G05 (Ordered geometries (ordered incidence structures, etc.)), 51M05. arXiv math.MG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#6894. MSC 51G05 (Ordered geometries (ordered incidence structures, etc.)), 51M05. arXiv math.MG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Birkhoff's axioms characterize the Euclidean plane by four postulates: a line-measure (ruler) bijection from each line to ℝ, unique lines through two points, an angle-measure (protractor) map mod 2π, and SAS similarity.
 
@@ -1389,7 +1389,7 @@
 
 **Remember:** Defining an angle's interior as two overlapping half-planes makes interior rays cross the opposite side by Pasch.
 
-*True by definition.* Rank \#10604. MSC 51G05 (Ordered geometries (ordered incidence structures, etc.)), 51M05. arXiv math.MG. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#8597. MSC 51G05 (Ordered geometries (ordered incidence structures, etc.)), 51M05. arXiv math.MG. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Given a nondegenerate angle ∠BAC in an ordered plane, its interior is the intersection of the open half-plane of line AB containing C with the open half-plane of line AC containing B; a ray AD lies between rays AB and AC when D lies in this interior.
 
@@ -1407,7 +1407,7 @@
 
 **Remember:** Quotienting ℂ³ \\ {0} by ℂ\* splits ℂℙ² into ℂ² ∪ ℂℙ¹, yielding even cells and intersection ring ℤ\[h\]/(h³).
 
-*True by definition.* Rank \#2154. MSC 51H20 (Topological geometries on manifolds), 51H30. arXiv math.AG, math.GT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#603. MSC 51H20 (Topological geometries on manifolds), 51H30. arXiv math.AG, math.GT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The complex projective plane ℂℙ² is the compact complex 2-manifold of complex lines through the origin in ℂ³, given by nonzero triples \[Z₁ : Z₂ : Z₃\] modulo nonzero complex scaling.
 
@@ -1425,7 +1425,7 @@
 
 **Remember:** Quotienting S² by antipodes builds a compact 2-manifold ℝℙ² where every projective line is a one-sided Möbius core.
 
-*True by definition.* Rank \#2786. MSC 51H20 (Topological geometries on manifolds), 51H10. arXiv math.MG, math.GT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#521. MSC 51H20 (Topological geometries on manifolds), 51H10. arXiv math.MG, math.GT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The real projective plane ℝℙ² is the quotient of the 2-sphere S² identifying antipodal points x ∼ −x (equivalently the space of lines through the origin in ℝ³), with projective lines given by images of great circles.
 
@@ -1443,7 +1443,7 @@
 
 **Remember:** Writing a projective quadric as xᵀQx = 0 classifies all quadrics up to collineation by rank and signature.
 
-*True by definition.* Rank \#4997. MSC 51H30 (Geometries with algebraic manifold structure), 51N15. arXiv math.AG, math.MG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2721. MSC 51H30 (Geometries with algebraic manifold structure), 51N15. arXiv math.AG, math.MG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A projective quadric hypersurface in ℙⁿ is the zero locus of a nonzero homogeneous quadratic polynomial xᵀQx = 0 (with Q symmetric over a field of char ≠ 2), generalizing plane conics and 3D quadric surfaces.
 
@@ -1461,7 +1461,7 @@
 
 **Remember:** Defining ℝℙ¹ as lines through 0 in ℝ² compactifies ℝ into S¹ and makes every PGL(2, ℝ) map a homeomorphism.
 
-*Makes the theorem clean to state or prove.* Rank \#5627. MSC 51H10 (Topological linear incidence structures), 51H20. arXiv math.MG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#1895. MSC 51H10 (Topological linear incidence structures), 51H20. arXiv math.MG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The real projective line ℝℙ¹ is the space of one-dimensional linear subspaces of ℝ² with the quotient topology, equivalently ℝ ∪ {∞} obtained by one-point compactification.
 
@@ -1479,7 +1479,7 @@
 
 **Remember:** Defining the affine group as V ⋊ GL(V) makes translations a normal sharply transitive subgroup.
 
-*True by definition.* Rank \#5033. MSC 51J05 (General theory of incidence groups), 51N10. arXiv math.GR, math.MG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#810. MSC 51J05 (General theory of incidence groups), 51N10. arXiv math.GR, math.MG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The general affine group Aff(V) of an affine space over a vector space V is the group of all invertible maps x ↦ Ax + b with A ∈ GL(V) and b ∈ V, structured as the semidirect product V ⋊ GL(V).
 
@@ -1497,7 +1497,7 @@
 
 **Remember:** A sharply transitive group action identifies points with group elements so lines become subgroup cosets.
 
-*True by definition.* Rank \#6530. MSC 51J05 (General theory of incidence groups), 20B05. arXiv math.GR, math.MG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#339. MSC 51J05 (General theory of incidence groups), 20B05. arXiv math.GR, math.MG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A group action of G on a set S is a homomorphism G → Sym(S); the action is regular (sharply transitive) if for every pair of points x, y ∈ S there is a unique g ∈ G with g·x = y.
 
@@ -1515,7 +1515,7 @@
 
 **Remember:** Adjoining ε² = 0 turns angles and shifts into dual angles θ + εd, lifting spherical laws to 3D screws.
 
-*Makes the theorem clean to state or prove.* Rank \#7405. MSC 51J15 (Kinematic spaces), 51K10. arXiv math.MG, math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#3825. MSC 51J15 (Kinematic spaces), 51K10. arXiv math.MG, math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The dual numbers are the 2-dimensional commutative real algebra ℝ\[ε\]/(ε²) of elements a + bε with ε² = 0 and ε ≠ 0, satisfying (a + bε)(c + dε) = ac + (ad + bc)ε.
 
@@ -1533,7 +1533,7 @@
 
 **Remember:** Storing squared distances d<sub>ij</sub>² lets double-centering −½ JDJ recover the Gram matrix to test PSD.
 
-*True by definition.* Rank \#2187. MSC 51K05 (General theory of distance geometry), 15B48. arXiv math.MG, math.OC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1472. MSC 51K05 (General theory of distance geometry), 15B48. arXiv math.MG, math.OC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Euclidean distance matrix of points x₁, …, x<sub>n</sub> ∈ ℝ<sup>k</sup> is the symmetric n×n matrix D with entries D<sub>ij</sub> = ‖x<sub>i</sub> − x<sub>j</sub>‖², the squares of the pairwise Euclidean distances.
 
@@ -1551,7 +1551,7 @@
 
 **Remember:** Bordering the squared-distance matrix with 1s computes n-simplex volume and decides Euclidean embeddability.
 
-*True by definition.* Rank \#6576. MSC 51K05 (General theory of distance geometry), 51M25. arXiv math.MG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#3248. MSC 51K05 (General theory of distance geometry), 51M25. arXiv math.MG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For n + 1 points with pairwise distances dᵢⱼ, the Cayley–Menger matrix borders the (n + 1)×(n + 1) squared-distance matrix (dᵢⱼ²) by a top row and left column of 1s with 0 in the corner; its determinant is the Cayley–Menger determinant.
 
@@ -1570,7 +1570,7 @@
 
 **Remember:** Setting Gaussian curvature K = 0 forces a smooth surface to be locally flat and ruled by straight lines.
 
-*True by definition.* Rank \#5067. MSC 51L20 (Geometry of orders of surfaces), 53A05. arXiv math.DG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#3270. MSC 51L20 (Geometry of orders of surfaces), 53A05. arXiv math.DG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A developable surface in ℝ³ is a smooth surface whose Gaussian curvature vanishes identically (K ≡ 0)—equivalently the envelope of a one-parameter family of tangent planes.
 
@@ -1588,7 +1588,7 @@
 
 **Remember:** Defining umbilics by κ₁ = κ₂ makes all-umbilic surfaces spheres or planes and forces one whenever χ ≠ 0.
 
-*True by definition.* Rank \#5668. MSC 51L20 (Geometry of orders of surfaces), 53A05. arXiv math.DG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#4390. MSC 51L20 (Geometry of orders of surfaces), 53A05. arXiv math.DG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An umbilical point on a smooth surface in ℝ³ is a point where all normal curvatures are equal, so the two principal curvatures coincide (κ₁ = κ₂) and every tangent direction is principal.
 
@@ -1606,7 +1606,7 @@
 
 **Remember:** Requiring a supporting line at every point characterizes convex curves and gives finite length without C¹.
 
-*True by definition.* Rank \#7449. MSC 51L05 (Geometry of orders of nondifferentiable curves), 52A10. arXiv math.MG. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#1916. MSC 51L05 (Geometry of orders of nondifferentiable curves), 52A10. arXiv math.MG. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A convex curve is a plane curve that admits a supporting line through each of its points—a line meeting the curve at that point with the entire curve lying in one closed half-plane.
 
@@ -1624,7 +1624,7 @@
 
 **Remember:** Defining the osculating circle as the 3-point circumcircle limit gives direct curvature and 4-point vertices.
 
-*True by definition.* Rank \#7491. MSC 51L10 (Directly differentiable curves in geometric order structures), 53A04. arXiv math.MG, math.DG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#2398. MSC 51L10 (Directly differentiable curves in geometric order structures), 53A04. arXiv math.MG, math.DG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The osculating circle of a plane curve at a point p is the limit of the unique circle passing through p and two nearby curve points q, r as q, r → p (degenerate to the tangent line at an inflection point).
 
@@ -1642,7 +1642,7 @@
 
 **Remember:** Calling local curvature extrema vertices forces a simple closed curve to have at least two maxima and two minima.
 
-*Makes the theorem clean to state or prove.* Rank \#9177. MSC 51L15 (n-vertex theorems via direct methods), 53A04. arXiv math.DG, math.MG. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#6146. MSC 51L15 (n-vertex theorems via direct methods), 53A04. arXiv math.DG, math.MG. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A vertex of a smooth plane curve is a point where its signed curvature κ attains a local extremum (so κ′ = 0 with a sign change).
 
@@ -1661,7 +1661,7 @@
 
 **Remember:** Keeping parallel supporting lines at fixed width w makes normal chords doubly normal and fixes perimeter πw.
 
-*True by definition.* Rank \#9218. MSC 51L05 (Geometry of orders of nondifferentiable curves), 52A10. arXiv math.MG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3131. MSC 51L05 (Geometry of orders of nondifferentiable curves), 52A10. arXiv math.MG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A curve of constant width w is a simple closed plane curve for which the distance between every pair of parallel supporting lines equals the constant w in all directions.
 
@@ -1679,7 +1679,7 @@
 
 **Remember:** Taking the limit of 3-point planes captures second-order contact directly and detects torsion zeros.
 
-*True by definition.* Rank \#10637. MSC 51L10 (Directly differentiable curves in geometric order structures), 53A04. arXiv math.DG, math.MG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#1662. MSC 51L10 (Directly differentiable curves in geometric order structures), 53A04. arXiv math.DG, math.MG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The osculating plane of a space curve at a point p with nonzero curvature is the limiting plane through p and two converging curve points (equivalently spanned by the tangent and principal normal vectors), having second-order contact with the curve.
 
@@ -1697,7 +1697,7 @@
 
 **Remember:** Osculating-circle centers trace the evolute with arc length \|R₂ − R₁\|, exceeding center distance so circles nest.
 
-*True by definition.* Rank \#12486. MSC 51L05 (Geometry of orders of nondifferentiable curves), 53A04. arXiv math.DG, math.MG. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#8627. MSC 51L05 (Geometry of orders of nondifferentiable curves), 53A04. arXiv math.DG, math.MG. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The osculating circle of a smooth plane curve at p is the tangent circle matching its curvature κ(p), with radius R = 1/\|κ(p)\| and center on the inner normal; the locus of centers is the evolute.
 
@@ -1716,7 +1716,7 @@
 
 **Remember:** Characterizing constructible lengths by iterated square roots forces \[ℚ(α):ℚ\] = 2ʳ, ruling out degree-3 roots.
 
-*True by definition.* Rank \#1059. MSC 51M15 (Geometric constructions in real or complex geometry), 12F05. arXiv math.MG, math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#584. MSC 51M15 (Geometric constructions in real or complex geometry), 12F05. arXiv math.MG, math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A real number α is constructible with compass and straightedge from a unit segment if and only if it lies in a finite tower of quadratic field extensions ℚ = K₀ ⊂ K₁ ⊂ ⋯ ⊂ Kₙ with \[Kⱼ : Kⱼ₋₁\] = 2.
 
@@ -1735,7 +1735,7 @@
 
 **Remember:** Inversion about A rescales XY to XY/(AX·AY), turning the triangle inequality B′D′ ≤ B′C′ + C′D′ into Ptolemy.
 
-*True by definition.* Rank \#3540. MSC 51M04 (Elementary problems in Euclidean geometries), 51B10. arXiv math.MG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#2624. MSC 51M04 (Elementary problems in Euclidean geometries), 51B10. arXiv math.MG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Inversion in the unit circle about A sends each point X ≠ A to the point X′ on ray AX with AX·AX′ = 1.
 
@@ -1753,7 +1753,7 @@
 
 **Remember:** Centering perpendicular chords across a mirror keeps area fixed while shrinking perimeter unless circular.
 
-*True by definition.* Rank \#3578. MSC 51M16 (Inequalities and extremum problems in real or complex geometry), 52A40. arXiv math.MG. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#2022. MSC 51M16 (Inequalities and extremum problems in real or complex geometry), 52A40. arXiv math.MG. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Given a compact plane region K and a line ℓ, the Steiner symmetrization of K across ℓ replaces each nonempty intersection of K with a line perpendicular to ℓ by a centered closed segment of the same total length.
 
@@ -1772,7 +1772,7 @@
 
 **Remember:** Taking open disk chords as hyperbolic lines makes infinitely many disjoint parallels through a point visual.
 
-*True by definition.* Rank \#4201. MSC 51M09 (Elementary problems in hyperbolic and elliptic geometries), 51M10. arXiv math.MG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#2202. MSC 51M09 (Elementary problems in hyperbolic and elliptic geometries), 51M10. arXiv math.MG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In the Beltrami–Klein model, the points are the interior points of a Euclidean disk, and the lines are open chords, straight segments between two distinct boundary points. Two lines are parallel when their chords do not cross inside the disk.
 
@@ -1790,7 +1790,7 @@
 
 **Remember:** Möbius isometries turn any orthogonal semicircle into a vertical line, where ∫\|dz\|/y ≥ \|Δ ln y\| proves shortest.
 
-*Makes the theorem clean to state or prove.* Rank \#5100. MSC 51M09 (Elementary problems in hyperbolic and elliptic geometries), 51B10. arXiv math.MG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#2537. MSC 51M09 (Elementary problems in hyperbolic and elliptic geometries), 51B10. arXiv math.MG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Poincaré half-plane is the upper half-plane y &gt; 0, where the length of a path is ∫\|dz\|/y. An orthogonal arc is a semicircle centered on the boundary or a vertical line. These are the arcs of circles or lines that meet the boundary at right angles.
 
@@ -1806,7 +1806,7 @@
 
 **Remember:** Requiring least upper bounds on coordinate lines supplies √3 so Euclid's first-proposition circles intersect.
 
-*Rules out counterexamples.* Rank \#6611. MSC 51M05 (Euclidean geometries (general) and generalizations), 51F05. arXiv math.MG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#576. MSC 51M05 (Euclidean geometries (general) and generalizations), 51F05. arXiv math.MG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A line is Dedekind complete when every nonempty set of its coordinates that is bounded above has a least upper bound. Completeness fills gaps such as √3, where circles over the rational line could pass through each other without meeting (our own).
 
@@ -1824,7 +1824,7 @@
 
 **Remember:** Testing a:b = c:d by all integer comparisons ma ⋛ nb turns proportional areas into comparing stacked copies.
 
-*True by definition. Confidence: medium.* Rank \#7536. MSC 51M04 (Elementary problems in Euclidean geometries), 01A20. arXiv math.HO, math.MG. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition. Confidence: medium.* Rank \#764. MSC 51M04 (Elementary problems in Euclidean geometries), 01A20. arXiv math.HO, math.MG. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** Take positive magnitudes a, b of one kind and c, d of one kind. In Eudoxus’s definition, the ratios a:b and c:d are equal when a test holds for all positive integers m and n. The test is that ma is less than, equal to or greater than nb exactly as mc is to nd.
 
@@ -1842,7 +1842,7 @@
 
 **Remember:** Encoding regular 4-polytopes by {p, q, r} turns existence into dihedral sum r·θ &lt; 2π, leaving six solutions.
 
-*Makes the theorem clean to state or prove.* Rank \#7571. MSC 51M20 (Polyhedra and polytopes; regular figures, division of spaces), 52B15, 52B11. arXiv math.MG. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#2234. MSC 51M20 (Polyhedra and polytopes; regular figures, division of spaces), 52B15, 52B11. arXiv math.MG. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Schläfli symbol is defined one dimension at a time. {p} is the regular polygon with p sides. {p, q} is the regular polyhedron whose faces are {p}, with q of them at each vertex; the cube is {4, 3}. {p, q, r} is the regular polytope of dimension 4 whose 3-dimensional faces, called cells, are {p, q}, with r of them around each edge; the cube of dimension 4 is {4, 3, 3}.
 
@@ -1860,7 +1860,7 @@
 
 **Remember:** Scaling tangents at z by 2/(1 − \|z\|²) cancels in the cosine ratio, keeping hyperbolic and Euclidean angles equal.
 
-*True by definition.* Rank \#8359. MSC 51M09 (Elementary problems in hyperbolic and elliptic geometries). arXiv math.MG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4703. MSC 51M09 (Elementary problems in hyperbolic and elliptic geometries). arXiv math.MG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Poincaré disk measures a tangent vector at z by its Euclidean length times 2/(1 − \|z\|²). The factor is the same in every direction at z.
 
@@ -1876,7 +1876,7 @@
 
 **Remember:** Gluing opposite sphere points turns points into 1D lines through 0, so every two points span one great circle.
 
-*Makes the theorem clean to state or prove.* Rank \#9961. MSC 51M10 (Hyperbolic and elliptic geometries (general) and generalizations), 51M09. arXiv math.MG. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#1678. MSC 51M10 (Hyperbolic and elliptic geometries (general) and generalizations), 51M09. arXiv math.MG. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The elliptic plane is the sphere with each pair of antipodal (opposite) points glued into one point, and its lines are the great circles. Equivalently, its points are the lines through the sphere’s centre and its lines are the planes through the centre.
 
@@ -1892,7 +1892,7 @@
 
 **Remember:** Measuring line turns modulo 180° merges same-side and opposite-side inscribed angles into one circle test.
 
-*Makes the theorem clean to state or prove.* Rank \#11630. MSC 51M04 (Elementary problems in Euclidean geometries), 97G40. arXiv math.MG, math.HO. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#647. MSC 51M04 (Elementary problems in Euclidean geometries), 97G40. arXiv math.MG, math.HO. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The directed angle from line ℓ to line m is the counterclockwise turn that carries ℓ onto m, counted modulo 180°. Turns that differ by 180° count as equal, since a line has no preferred direction.
 
@@ -1910,7 +1910,7 @@
 
 **Remember:** Restricting sides and angles below π makes each polar triangle proper and swaps sides a with π − A cleanly.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#12135. MSC 51M09 (Elementary problems in hyperbolic and elliptic geometries), 51M10. arXiv math.MG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples. Confidence: medium.* Rank \#3229. MSC 51M09 (Elementary problems in hyperbolic and elliptic geometries), 51M10. arXiv math.MG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** On the unit sphere, a proper triangle has three vertices not on one great circle and sides that are the shorter great-circle arcs between them. Its interior angles are below π. Its polar triangle has as vertices the poles of the three side circles, each on the same side as the opposite vertex.
 
@@ -1928,7 +1928,7 @@
 
 **Remember:** Allowing boundary vertices with angle 0 lets the defect formula π − A − B − C reach its exact supremum π.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12506. MSC 51M09 (Elementary problems in hyperbolic and elliptic geometries), 51M25. arXiv math.MG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#2546. MSC 51M09 (Elementary problems in hyperbolic and elliptic geometries), 51M25. arXiv math.MG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An ideal vertex of a hyperbolic triangle is a point at infinity where two sides approach each other but never meet. The angle at an ideal vertex counts as zero.
 
@@ -1944,7 +1944,7 @@
 
 **Remember:** Shrinking the circumcircle by ½ toward orthocenter H lands directly on all nine special triangle points.
 
-*True by definition.* Rank \#12864. MSC 51M04 (Elementary problems in Euclidean geometries). arXiv math.MG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#6806. MSC 51M04 (Elementary problems in Euclidean geometries). arXiv math.MG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Let H be the orthocenter of a triangle, where its altitudes meet. The nine-point circle is the circumcircle shrunk by half toward H: the set of midpoints of HP for P on the circumcircle.
 
@@ -1960,7 +1960,7 @@
 
 **Remember:** Requiring global vertex-transitivity — not just matching local corners — excludes the 14th pseudo-solid.
 
-*Rules out counterexamples.* Rank \#12879. MSC 51M20 (Polyhedra and polytopes; regular figures, division of spaces), 52B15. arXiv math.MG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#5073. MSC 51M20 (Polyhedra and polytopes; regular figures, division of spaces), 52B15. arXiv math.MG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An Archimedean solid is a convex polyhedron with regular faces whose symmetries carry any vertex to any other vertex. The Platonic solids, the prisms and the antiprisms are left out. The same arrangement of faces at every vertex is not enough.
 
@@ -1978,7 +1978,7 @@
 
 **Remember:** Weighting vertices, faces, and sphere coverage by winding density turns V − E + F = 2 into Cayley's star formula.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13222. MSC 51M20 (Polyhedra and polytopes; regular figures, division of spaces), 55M25. arXiv math.MG. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#6667. MSC 51M20 (Polyhedra and polytopes; regular figures, division of spaces), 55M25. arXiv math.MG. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The density of a face or vertex figure of a regular polyhedron is how many times it winds around its center; a pentagram has density 2. The density of the polyhedron is how many times its faces, projected radially onto the circumscribed sphere, cover a generic point.
 
@@ -1996,7 +1996,7 @@
 
 **Remember:** Defining a geometry as invariants of a group G acting on X unifies Euclidean, affine, and projective hierarchies.
 
-*Makes the theorem clean to state or prove.* Rank \#40. MSC 51N25 (Analytic geometry with other transformation groups), 51F25. arXiv math.MG, math.GR. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#250. MSC 51N25 (Analytic geometry with other transformation groups), 51F25. arXiv math.MG, math.GR. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In Felix Klein's Erlangen program, a geometry is a space X equipped with a transformation group G; its geometric properties and theorems are precisely the invariants preserved by G.
 
@@ -2015,7 +2015,7 @@
 
 **Remember:** Defining ℙ²(k) points and lines as 1D and 2D subspaces of k³ makes 2 + 2 − 3 = 1 prove every pair meets once.
 
-*True by definition.* Rank \#315. MSC 51N15 (Projective analytic geometry), 51A05. arXiv math.MG, math.AG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#207. MSC 51N15 (Projective analytic geometry), 51A05. arXiv math.MG, math.AG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In the projective plane over a field k, points are the one-dimensional subspaces of k³ and lines are the two-dimensional subspaces, and a point lies on a line when it is contained in it.
 
@@ -2031,7 +2031,7 @@
 
 **Remember:** Sending three collinear points to ∞, 0, 1 leaves the fourth's image as the sole projective invariant.
 
-*True by definition.* Rank \#2224. MSC 51N15 (Projective analytic geometry). arXiv math.MG. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#2872. MSC 51N15 (Projective analytic geometry). arXiv math.MG. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** On a real projective line, send the first three of four distinct points to ∞, 0 and 1 by the unique projective map that does so. The cross-ratio is the point where the fourth lands.
 
@@ -2047,7 +2047,7 @@
 
 **Remember:** Nonempty xᵀQx = 0 has signature (2, 1), so all conics are projectively equivalent and differ only at infinity.
 
-*Makes the theorem clean to state or prove.* Rank \#2818. MSC 51N15 (Projective analytic geometry), 14H50. arXiv math.MG, math.AG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#382. MSC 51N15 (Projective analytic geometry), 14H50. arXiv math.MG, math.AG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A real nondegenerate conic is a nonempty set of projective points \[x\] with xᵀQx = 0, for an invertible symmetric real matrix Q.
 
@@ -2063,7 +2063,7 @@
 
 **Remember:** Adding the basis-sum point locks relative homogeneous scales, so four general points fix one projective map.
 
-*True by definition.* Rank \#7608. MSC 51N15 (Projective analytic geometry), 51A05. arXiv math.MG. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#4810. MSC 51N15 (Projective analytic geometry), 51A05. arXiv math.MG. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In the real projective plane, a point is a nonzero vector up to scaling, and an invertible linear map induces a projective map. An ordered projective frame is the points of three basis vectors followed by the point of their sum. The sum fixes the relative scales of the three basis vectors.
 
@@ -2079,7 +2079,7 @@
 
 **Remember:** Viewing kⁿ as the t = 1 slice of kⁿ⁺¹ extends every affine map uniquely to a matrix.
 
-*True by definition.* Rank \#7643. MSC 51N10 (Affine analytic geometry), 15A04. arXiv math.MG, math.CT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#343. MSC 51N10 (Affine analytic geometry), 15A04. arXiv math.MG, math.CT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An affine space is the level set where a linear map from a vector space onto its field k equals 1. An affine map is the restriction of a linear map that preserves the value in k. The affine space kⁿ is the slice t = 1 of kⁿ⁺¹, where t is the last coordinate.
 
@@ -2095,7 +2095,7 @@
 
 **Remember:** Six quadratic coefficients give five linear equations for five points, leaving a unique conic when no three align.
 
-*True by definition.* Rank \#8397. MSC 51N35 (Questions of classical algebraic geometry), 51N15, 14N05. arXiv math.MG, math.AG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#6184. MSC 51N35 (Questions of classical algebraic geometry), 51N15, 14N05. arXiv math.MG, math.AG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A projective conic is the zero set of a nonzero homogeneous quadratic ax² + by² + cz² + dxy + exz + fyz, so it has six coefficients up to scale. Degenerate conics, such as pairs of lines, are allowed.
 
@@ -2111,7 +2111,7 @@
 
 **Remember:** Representing lines ℓᵀx = 0 as dual points turns tangents of pᵀQp = 0 into the dual conic ℓᵀQ⁻¹ℓ = 0.
 
-*Makes the theorem clean to state or prove.* Rank \#8430. MSC 51N15 (Projective analytic geometry), 51N35. arXiv math.MG. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#1968. MSC 51N15 (Projective analytic geometry), 51N35. arXiv math.MG. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The dual projective plane has the lines of the projective plane as its points. The line ℓᵀx = 0 is the point represented by its coefficient vector ℓ, up to a nonzero scalar.
 
@@ -2127,7 +2127,7 @@
 
 **Remember:** Fixing z = 0 forces a 3×3 projective matrix's bottom row to (0, 0, c), isolating affine maps x ↦ Ax + b.
 
-*True by definition.* Rank \#9254. MSC 51N15 (Projective analytic geometry), 51N10. arXiv math.MG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1929. MSC 51N15 (Projective analytic geometry), 51N10. arXiv math.MG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Real projective points are nonzero triples up to scaling; the affine plane is the points \[x:y:1\] and the line at infinity is the points \[x:y:0\]. A projective transformation is given by an invertible 3 × 3 matrix.
 
@@ -2143,7 +2143,7 @@
 
 **Remember:** Defining P's polar by pᵀMx = 0 with symmetric M makes qᵀMp = pᵀMq prove La Hire's reciprocity in one step.
 
-*True by definition.* Rank \#9292. MSC 51N15 (Projective analytic geometry), 51A50. arXiv math.MG, math.AG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2580. MSC 51N15 (Projective analytic geometry), 51A50. arXiv math.MG, math.AG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Represent each real projective point by a nonzero vector up to scaling. For a conic xᵀMx = 0 with M symmetric and invertible, the polar of \[p\] is the line of points \[x\] with pᵀMx = 0.
 
@@ -2161,7 +2161,7 @@
 
 **Remember:** Allowing oblique parallel projection makes any three noncollinear planar rays the image of a scaled 3D triad.
 
-*Makes the theorem clean to state or prove.* Rank \#9332. MSC 51N05 (Descriptive geometry), 51N10. arXiv math.MG. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#6646. MSC 51N05 (Descriptive geometry), 51N10. arXiv math.MG. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** An axonometric projection is a parallel (orthographic or oblique) projection of a 3D Cartesian coordinate frame (O; e₁, e₂, e₃) onto an image plane.
 
@@ -2179,7 +2179,7 @@
 
 **Remember:** Noncollinear triples supply an origin plus a basis, making each affine frame fix a unique affine map.
 
-*Rules out counterexamples.* Rank \#11658. MSC 51N10 (Affine analytic geometry). arXiv math.MG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#3996. MSC 51N10 (Affine analytic geometry). arXiv math.MG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An affine transformation of the real plane is a map x ↦ Mx + b with M an invertible linear map. An affine frame is an ordered triple of noncollinear points, so the two differences from its first point form a basis.
 
@@ -2195,7 +2195,7 @@
 
 **Remember:** Moving a quadrangle to standard basis points makes its diagonal determinant −2, vanishing iff 1 + 1 = 0.
 
-*True by definition.* Rank \#12295. MSC 51N15 (Projective analytic geometry), 51A05. arXiv math.MG. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#1703. MSC 51N15 (Projective analytic geometry), 51A05. arXiv math.MG. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Take four points in a projective plane over a field, no three on a line, and split them into two pairs. The diagonal point of the split is where the line joining one pair meets the line joining the other. The three splits give three diagonal points.
 
@@ -2211,7 +2211,7 @@
 
 **Remember:** Viewing an ellipse as (x, y) ↦ (ax, by) on the unit circle scales tangent squares of area 4 straight to 4ab.
 
-*True by definition.* Rank \#12523. MSC 51N10 (Affine analytic geometry), 51M25. arXiv math.MG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#2402. MSC 51N10 (Affine analytic geometry), 51M25. arXiv math.MG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** An ellipse with semi-axes a and b is the image of the unit circle under the stretch (x,y) ↦ (ax,by), up to a rigid motion. Two diameters are conjugate when each bisects the chords parallel to the other.
 
@@ -2227,7 +2227,7 @@
 
 **Remember:** Unifying space and time by ds² = c²dt² − ‖dx‖² turns time dilation and length contraction into metric geometry.
 
-*Makes the theorem clean to state or prove.* Rank \#514. MSC 51P05 (Classical or axiomatic geometry and physics), 83A05. arXiv gr-qc, math-ph. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#10. MSC 51P05 (Classical or axiomatic geometry and physics), 83A05. arXiv gr-qc, math-ph. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Minkowski spacetime is the 4-dimensional real affine space ℝ<sup>1,3</sup> equipped with the nondegenerate indefinite quadratic form Δs² = c²Δt² − Δx² − Δy² − Δz² (the spacetime interval).
 
@@ -2245,7 +2245,7 @@
 
 **Remember:** Defining the light cone as the null locus c²t² = ‖x‖² splits spacetime into Lorentz-invariant causal regions.
 
-*True by definition.* Rank \#2260. MSC 51P05 (Classical or axiomatic geometry and physics), 83A05. arXiv gr-qc, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#258. MSC 51P05 (Classical or axiomatic geometry and physics), 83A05. arXiv gr-qc, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** At an event p in Minkowski spacetime, the light cone (null cone) is the quadric cone of all events reachable from or able to reach p at light speed, where the squared spacetime interval c²Δt² − ‖Δx‖² vanishes.
 
@@ -2263,7 +2263,7 @@
 
 **Remember:** Axiomatizing Newtonian spacetime by a clock 1-form dt and spatial fiber metrics yields the Galilean group.
 
-*True by definition.* Rank \#5711. MSC 51P05 (Classical or axiomatic geometry and physics), 70A05. arXiv math-ph, math.MG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1544. MSC 51P05 (Classical or axiomatic geometry and physics), 70A05. arXiv math-ph, math.MG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Galilean spacetime is a 4-dimensional affine space equipped with a nonzero clock functional dt (foliating spacetime into simultaneous 3D hyperplanes) and a Euclidean metric on each simultaneous fiber; its symmetries are the Galilean transformations.
 
@@ -2281,7 +2281,7 @@
 
 **Remember:** Weighting arc length by refractive index ∫ n ds turns light rays into geodesics of the conformal metric n²g.
 
-*True by definition.* Rank \#6645. MSC 51P05 (Classical or axiomatic geometry and physics), 78A05. arXiv physics.optics, math-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#1549. MSC 51P05 (Classical or axiomatic geometry and physics), 78A05. arXiv physics.optics, math-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The optical path length of a curve C in an optical medium with refractive index n(x) is the weighted integral Λ(C) = ∫<sub>C</sub> n(x) ds, equal to the arc length in the conformally rescaled optical metric g<sub>opt</sub> = n(x)² g<sub>Eucl</sub>.
 
@@ -2299,7 +2299,7 @@
 
 **Remember:** Advancing a wavefront as the envelope of secondary spherical wavelets makes ray optics a flow of contact elements.
 
-*Makes the theorem clean to state or prove.* Rank \#8477. MSC 51P05 (Classical or axiomatic geometry and physics), 78A05. arXiv math-ph, math.DG. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#4378. MSC 51P05 (Classical or axiomatic geometry and physics), 78A05. arXiv math-ph, math.DG. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Huygens–Fresnel construction treats every point of a wavefront as the center of an expanding secondary wavelet sphere, defining the subsequent wavefront as the common tangent envelope of all these spheres.
 
@@ -2317,7 +2317,7 @@
 
 **Remember:** Representing k-subspaces of V as points of Gr<sub>k</sub>(V) turns subspace incidence into projective algebraic geometry.
 
-*Makes the theorem clean to state or prove.* Rank \#2456. MSC 51A45 (Incidence structures embeddable into projective geometries), 14M15. arXiv math.AG, math.MG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#737. MSC 51A45 (Incidence structures embeddable into projective geometries), 14M15. arXiv math.AG, math.MG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Grassmannian Gr<sub>k</sub>(V) parameterizes all k-dimensional linear subspaces of an n-dimensional vector space V; via exterior products it embeds into ℙ(∧<sup>k</sup> V) as a nonsingular projective variety of dimension k(n − k).
 
@@ -2335,7 +2335,7 @@
 
 **Remember:** A projective plane comes from a vector space over a division ring iff it satisfies Desargues's configuration axiom.
 
-*Makes the theorem clean to state or prove.* Rank \#3018. MSC 51A25 (Algebraization in linear incidence geometry), 51A30. arXiv math.MG, math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#1045. MSC 51A25 (Algebraization in linear incidence geometry), 51A30. arXiv math.MG, math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A projective plane is Desarguesian if whenever two triangles are perspective from a point, the intersections of their corresponding sides are collinear.
 
@@ -2353,7 +2353,7 @@
 
 **Remember:** Every finite division ring is a commutative field, so finite Desarguesian planes automatically satisfy Pappus.
 
-*True by definition.* Rank \#5304. MSC 51A30 (Desarguesian and Pappian geometries), 16K40. arXiv math.RA, math.MG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1243. MSC 51A30 (Desarguesian and Pappian geometries), 16K40. arXiv math.RA, math.MG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A division ring (skew field) is a nontrivial associative ring in which every nonzero element has a multiplicative inverse, without requiring multiplication to commute.
 
@@ -2371,7 +2371,7 @@
 
 **Remember:** Requiring each off-line point to see one or all points on a line axiomatizes classical polar spaces.
 
-*True by definition.* Rank \#8680. MSC 51A50 (Polar geometry, symplectic spaces, orthogonal spaces), 51E24. arXiv math.MG, math.CO. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#8427. MSC 51A50 (Polar geometry, symplectic spaces, orthogonal spaces), 51E24. arXiv math.MG, math.CO. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A polar space (in the Buekenhout–Shult formulation) is a partial linear space (P, L) satisfying the one-or-all axiom: for every point p and line ℓ not containing p, p is collinear with either exactly one point or every point of ℓ.
 
@@ -2390,7 +2390,7 @@
 
 **Remember:** Pairing a point on C₁ with a tangent to C₂ turns Poncelet stepping into translation on an elliptic curve.
 
-*Makes the theorem clean to state or prove.* Rank \#9528. MSC 51A20 (Configuration theorems in linear incidence geometry), 14N05. arXiv math.AG, math.MG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#6183. MSC 51A20 (Configuration theorems in linear incidence geometry), 14N05. arXiv math.AG, math.MG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For two smooth plane conics C₁ and C₂ in general position, the incidence curve E consists of pairs (p, L) where p ∈ C₁ and L is a line through p tangent to C₂; two involutions swap the second point of L ∩ C₁ and the second tangent from p to C₂.
 
@@ -2408,7 +2408,7 @@
 
 **Remember:** Recording which point-line pairs (P, L) have transitive central collineations stratifies every projective plane.
 
-*Makes the theorem clean to state or prove.* Rank \#10815. MSC 51A35 (Non-Desarguesian affine and projective planes), 51A10. arXiv math.MG, math.CO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#9990. MSC 51A35 (Non-Desarguesian affine and projective planes), 51A10. arXiv math.MG, math.CO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Lenz–Barlotti figure of a projective plane is the set of all point-line pairs (P, L) for which the group of central collineations with center P and axis L acts transitively on the points of any other line through P (except P and its meet with L).
 
@@ -2426,7 +2426,7 @@
 
 **Remember:** Keeping addition and one distributive law in a quasifield coordinatizes precisely the translation planes.
 
-*True by definition.* Rank \#10854. MSC 51A40 (Translation planes and spreads in linear incidence geometry), 51A25. arXiv math.MG, math.CO. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#12332. MSC 51A40 (Translation planes and spreads in linear incidence geometry), 51A25. arXiv math.MG, math.CO. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A right quasifield is an algebraic structure (Q, +, ·) where (Q, +) is an abelian group, (Q \\ {0}, ·) is a loop, right distributivity (a + b)c = ac + bc holds, and ax = bx + c has a unique solution when a ≠ b.
 
@@ -2444,7 +2444,7 @@
 
 **Remember:** A translation plane's transitive elation group turns points into a vector space and lines into cosets of a spread.
 
-*True by definition.* Rank \#12378. MSC 51A40 (Translation planes and spreads in linear incidence geometry), 51E23. arXiv math.CO, math.MG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8875. MSC 51A40 (Translation planes and spreads in linear incidence geometry), 51E23. arXiv math.CO, math.MG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A translation plane is a projective plane with a line ℓ whose elations (collineations fixing ℓ pointwise and all lines through a center on ℓ) act transitively on points off ℓ; a spread of PG(2n + 1, K) partitions it into pairwise disjoint n-subspaces.
 
@@ -2463,7 +2463,7 @@
 
 **Remember:** Requiring a complex collineation to be holomorphic forces its coordinate field automorphism to be the identity.
 
-*Rules out counterexamples.* Rank \#13304. MSC 51A10 (Homomorphism, automorphism and dualities in linear incidence geometry). arXiv math.CV. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#8103. MSC 51A10 (Homomorphism, automorphism and dualities in linear incidence geometry). arXiv math.CV. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A holomorphic collineation of complex projective space is a bijection that sends lines to lines and is complex differentiable in local coordinates. A homography is a map induced by an invertible complex-linear map.
 
@@ -2479,7 +2479,7 @@
 
 **Remember:** Forbidding three collinear points and requiring tangent lines to fill a plane makes ovoid sections Möbius planes.
 
-*Rules out counterexamples.* Rank \#7865. MSC 51B10 (Möbius geometries), 51E25, 51H15. arXiv math.CO, math.MG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#8854. MSC 51B10 (Möbius geometries), 51E25, 51H15. arXiv math.CO, math.MG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An ovoid O in PG(d, K) (d ≥ 3) is a point set containing no lines such that every line meets O in at most two points and the tangent lines at each point P ∈ O cover a unique hyperplane.
 
@@ -2497,7 +2497,7 @@
 
 **Remember:** Requiring three points per cycle and a unique touching cycle makes every point-punctured Möbius plane affine.
 
-*True by definition.* Rank \#8721. MSC 51B05 (General theory of nonlinear incidence geometry), 51B10. arXiv math.MG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#9719. MSC 51B05 (General theory of nonlinear incidence geometry), 51B10. arXiv math.MG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An abstract Möbius (inversive) plane is a set of points and cycles such that every three distinct points lie on a unique cycle, and for any cycle z, point P ∈ z, and point Q ∉ z there is a unique cycle z′ through P and Q meeting z only at P.
 
@@ -2515,7 +2515,7 @@
 
 **Remember:** Unique 3-point circles, tangency, and affine derivations unify Möbius, Laguerre, and Minkowski planes.
 
-*Makes the theorem clean to state or prove.* Rank \#9565. MSC 51B05 (General theory of nonlinear incidence geometry), 51B10, 51B15. arXiv math.MG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#10543. MSC 51B05 (General theory of nonlinear incidence geometry), 51B10, 51B15. arXiv math.MG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Benz plane is an incidence structure of points and cycles (circles), together with zero, one, or two equivalence relations of parallel points, such that three pairwise non-parallel points determine a unique cycle and the derived structure at every point is an affine plane.
 
@@ -2533,7 +2533,7 @@
 
 **Remember:** Encoding generalized circles as w\*Hw = 0 with det H &lt; 0 turns Möbius invariance into G\*HG staying negative-det.
 
-*True by definition.* Rank \#10896. MSC 51B10 (Möbius geometries), 30C20. arXiv math.CV, math.MG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#9929. MSC 51B10 (Möbius geometries), 30C20. arXiv math.CV, math.MG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Write points of the Riemann sphere as nonzero vectors w in ℂ² up to scaling, on which Möbius maps act by invertible 2×2 matrices. A generalized circle is the set where w\*Hw = 0, for a Hermitian matrix H, one equal to its conjugate transpose H\*, with det H &lt; 0.
 
@@ -2549,7 +2549,7 @@
 
 **Remember:** Lifting surfaces to tangent contact elements keeps Lie sphere maps smooth even when points become spheres.
 
-*Makes the theorem clean to state or prove.* Rank \#10926. MSC 51B25 (Lie geometries in nonlinear incidence geometry), 51M30. arXiv math.DG, math.MG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#8648. MSC 51B25 (Lie geometries in nonlinear incidence geometry), 51M30. arXiv math.DG, math.MG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The contact lift of an oriented curve or surface maps each point to the pencil of oriented spheres tangent to it there—represented as a Legendrian line on the Lie quadric Q<sup>n+1,2</sup>.
 
@@ -2567,7 +2567,7 @@
 
 **Remember:** Identifying oriented plane lines with the dual-number projective line turns Laguerre geometry into PGL₂(ℝ\[ε\]).
 
-*True by definition.* Rank \#11340. MSC 51B15 (Laguerre geometries), 51C05. arXiv math.MG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#11367. MSC 51B15 (Laguerre geometries), 51C05. arXiv math.MG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Laguerre transformation (axial homography) is a linear-fractional map z ↦ (az + b)/(cz + d) on the projective line over the dual numbers ℝ\[ε\]/(ε²), whose cylinder of points represents the oriented lines of ℝ².
 
@@ -2585,7 +2585,7 @@
 
 **Remember:** Characterizing Dupin cyclides as two-way envelopes of spheres puts tori, cones, and cylinders in one Lie orbit.
 
-*True by definition.* Rank \#11777. MSC 51B25 (Lie geometries in nonlinear incidence geometry), 51M30. arXiv math.DG, math.MG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#11983. MSC 51B25 (Lie geometries in nonlinear incidence geometry), 51M30. arXiv math.DG, math.MG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Dupin cyclide is a surface in ℝ³ that is the envelope of a one-parameter family of spheres (a channel surface) in two distinct ways—equivalently, every line of curvature is a circle or straight line.
 
@@ -2603,7 +2603,7 @@
 
 **Remember:** Adjoining slope points (∞, a) to parabolas y = ax² + bx + c identifies them with cylinder plane sections.
 
-*Makes the theorem clean to state or prove.* Rank \#13037. MSC 51B15 (Laguerre geometries). arXiv math.MG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#11581. MSC 51B15 (Laguerre geometries). arXiv math.MG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The classical Laguerre plane completes the real affine plane by adjoining points (∞, a) to curves y = ax² + bx + c (parabolas and lines), equipping points with parallel classes of vertical generators.
 
@@ -2622,7 +2622,7 @@
 
 **Remember:** Completing ℝ² to (ℝ ∪ {∞})² with two parallelisms turns hyperbolas and lines into sections of a hyperboloid.
 
-*Makes the theorem clean to state or prove.* Rank \#13045. MSC 51B20 (Minkowski geometries in nonlinear incidence geometry). arXiv math.MG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#11178. MSC 51B20 (Minkowski geometries in nonlinear incidence geometry). arXiv math.MG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The classical real Minkowski plane has point set (ℝ ∪ {∞})² with two equivalence relations (+)-parallel and (−)-parallel (same first or second coordinate), and cycles given by graphs of fractional linear maps y = (ax + b)/(cx + d).
 
@@ -2641,7 +2641,7 @@
 
 **Remember:** Replacing vector spaces with direct summands of free modules defines projective points and lines over any ring.
 
-*True by definition.* Rank \#3767. MSC 51C05 (Ring geometry (Hjelmslev, Barbilian, etc.)), 13C10. arXiv math.AC, math.MG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#1944. MSC 51C05 (Ring geometry (Hjelmslev, Barbilian, etc.)), 13C10. arXiv math.AC, math.MG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A module P over a ring R is projective if it is a direct summand of a free R-module; a point of the projective space over a free module Rⁿ is a rank-1 free (or projective) direct summand.
 
@@ -2659,7 +2659,7 @@
 
 **Remember:** Expressing aba via inverses a − (a⁻¹ + (b⁻¹ − a)⁻¹)⁻¹ forces harmonic maps on P¹(D) to be ring (anti)homomorphisms.
 
-*Makes the theorem clean to state or prove.* Rank \#5905. MSC 51C05 (Ring geometry (Hjelmslev, Barbilian, etc.)), 51A10, 16K40. arXiv math.RA, math.MG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#5168. MSC 51C05 (Ring geometry (Hjelmslev, Barbilian, etc.)), 51A10, 16K40. arXiv math.RA, math.MG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Hua's identity states that for elements a, b in a division ring with ab ≠ 0, 1, one has a − (a⁻¹ + (b⁻¹ − a)⁻¹)⁻¹ = aba.
 
@@ -2677,7 +2677,7 @@
 
 **Remember:** A ring whose ideals form a single chain (like ℤ/pⁿℤ) stratifies neighbor degrees in Hjelmslev geometries.
 
-*True by definition.* Rank \#10956. MSC 51C05 (Ring geometry (Hjelmslev, Barbilian, etc.)), 16P20. arXiv math.RA, math.MG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#11239. MSC 51C05 (Ring geometry (Hjelmslev, Barbilian, etc.)), 16P20. arXiv math.RA, math.MG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A ring R is right (resp. left) uniserial—also called a chain ring—if its right (resp. left) ideals are totally ordered by inclusion, such as ℤ/pⁿℤ for a prime power pⁿ.
 
@@ -2695,7 +2695,7 @@
 
 **Remember:** Defining P¹(A) points as unit-scaled pairs U\[a, b\] with aA + bA = A lets GL₂(A) act globally across zero divisors.
 
-*Makes the theorem clean to state or prove.* Rank \#13128. MSC 51C05 (Ring geometry (Hjelmslev, Barbilian, etc.)). arXiv math.MG, math.RA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#11622. MSC 51C05 (Ring geometry (Hjelmslev, Barbilian, etc.)). arXiv math.MG, math.RA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Over a unital ring A with unit group A×, the projective line P¹(A) consists of equivalence classes U\[a, b\] of pairs generating the unit ideal aA + bA = A, modulo left multiplication by units u ∈ A×.
 
@@ -2714,7 +2714,7 @@
 
 **Remember:** The Tutte polynomial is universal for deletion-contraction, specializing to chromatic and Jones invariants.
 
-*True by definition.* Rank \#2482. MSC 51D20 (Combinatorial geometries and geometric closure systems), 05B35. arXiv math.CO. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#2222. MSC 51D20 (Combinatorial geometries and geometric closure systems), 05B35. arXiv math.CO. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The Tutte polynomial T<sub>M</sub>(x, y) of a matroid M on E is ∑<sub>A ⊆ E</sub> (x − 1)<sup>r(E) − r(A)</sup> (y − 1)<sup>\|A\| − r(A)</sup>, uniquely determined by the recursion T<sub>M</sub> = T<sub>M \\ e</sub> + T<sub>M / e</sub> on non-loop, non-coloop elements.
 
@@ -2732,7 +2732,7 @@
 
 **Remember:** Attaching ± signs to matroid circuits abstracts real vector orientation, proving Farkas's lemma combinatorially.
 
-*Makes the theorem clean to state or prove.* Rank \#4401. MSC 51D20 (Combinatorial geometries and geometric closure systems), 05B35, 52C35. arXiv math.CO, math.MG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#3283. MSC 51D20 (Combinatorial geometries and geometric closure systems), 05B35, 52C35. arXiv math.CO, math.MG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** An oriented matroid equips the circuits (minimal dependent sets) of a matroid with a partition into positive and negative parts satisfying symmetry and signed elimination, abstracting linear dependencies over ordered fields.
 
@@ -2750,7 +2750,7 @@
 
 **Remember:** Partitioning E into A and E \\ A gives Edmonds's min-max identity max \|I\| = min(r₁(A) + r₂(E \\ A)).
 
-*Makes the theorem clean to state or prove.* Rank \#5341. MSC 51D10 (Abstract geometries with exchange axiom), 05B35. arXiv math.CO. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#8663. MSC 51D10 (Abstract geometries with exchange axiom), 05B35. arXiv math.CO. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Given two matroids M₁ = (E, I₁) and M₂ = (E, I₂) on the same ground set with rank functions r₁, r₂, the matroid intersection problem seeks a largest set in I₁ ∩ I₂.
 
@@ -2768,7 +2768,7 @@
 
 **Remember:** Closing matroids under deletion and contraction lets forbidden-minor lists characterize representability.
 
-*Makes the theorem clean to state or prove.* Rank \#5938. MSC 51D20 (Combinatorial geometries and geometric closure systems), 05B35. arXiv math.CO. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#8007. MSC 51D20 (Combinatorial geometries and geometric closure systems), 05B35. arXiv math.CO. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A minor of a matroid M is any matroid obtained from M by a sequence of deletions (restrictions) and contractions; these operations commute and are dual under M\*.
 
@@ -2786,7 +2786,7 @@
 
 **Remember:** Ordering nonempty hyperplane intersections by reverse inclusion lets one Möbius function count regions.
 
-*Makes the theorem clean to state or prove.* Rank \#6849. MSC 51D15 (Abstract geometries with parallelism), 52C35. arXiv math.CO, math.AT. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#10265. MSC 51D15 (Abstract geometries with parallelism), 52C35. arXiv math.CO, math.AT. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** The intersection semilattice L(A) of a finite hyperplane arrangement A consists of all nonempty intersections of subsets of A, ordered by reverse inclusion (so the ambient space is the bottom element and parallel hyperplanes have no join).
 
@@ -2804,7 +2804,7 @@
 
 **Remember:** Representability over every field matches total unimodularity and binary-plus-ternary representability.
 
-*Makes the theorem clean to state or prove.* Rank \#6884. MSC 51D20 (Combinatorial geometries and geometric closure systems), 05B35. arXiv math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#8892. MSC 51D20 (Combinatorial geometries and geometric closure systems), 05B35. arXiv math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A matroid is regular if it can be represented by a matrix of vectors over every field.
 
@@ -2822,7 +2822,7 @@
 
 **Remember:** Replacing Steinitz exchange with anti-exchange gives every closed set a unique basis of extreme points.
 
-*True by definition.* Rank \#7894. MSC 51D05 (Abstract (Maeda) geometries), 52A01. arXiv math.CO, math.MG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#5204. MSC 51D05 (Abstract (Maeda) geometries), 52A01. arXiv math.CO, math.MG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A finite closure operator τ on U defines a convex geometry (complementary to an antimatroid) if it satisfies the anti-exchange axiom: for any closed set C and distinct x, y ∉ C, if x ∈ τ(C ∪ {y}) then y ∉ τ(C ∪ {x}).
 
@@ -2840,7 +2840,7 @@
 
 **Remember:** Encoding a group G into a rank-n geometric lattice builds universal matroids recovering G for n ≥ 3.
 
-*Makes the theorem clean to state or prove.* Rank \#11794. MSC 51D20 (Combinatorial geometries and geometric closure systems), 05B35. arXiv math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#12192. MSC 51D20 (Combinatorial geometries and geometric closure systems), 05B35. arXiv math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For any group G and integer n ≥ 1, the Dowling geometry Q<sub>n</sub>(G) is the rank-n simple matroid (equivalently geometric lattice) on coordinate axes and G-labeled pair-lines generalizing the partition lattice (G = 1).
 
@@ -2858,7 +2858,7 @@
 
 **Remember:** Covering a chamber complex by Coxeter apartments where any two chambers share one unifies Lie-type geometries.
 
-*Makes the theorem clean to state or prove.* Rank \#1185. MSC 51E24 (Buildings and the geometry of diagrams), 20E42. arXiv math.GR, math.MG. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#1346. MSC 51E24 (Buildings and the geometry of diagrams), 20E42. arXiv math.GR, math.MG. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A Tits building is a simplicial complex expressed as a union of subcomplexes called apartments (each isomorphic to a fixed Coxeter complex) such that any two simplices lie in a common apartment and any two apartments sharing two simplices admit a simplex-fixing isomorphism.
 
@@ -2876,7 +2876,7 @@
 
 **Remember:** Constant λ edge-neighbors and μ non-edge-neighbors force A² into span{I, A, J} with integer multiplicities.
 
-*True by definition.* Rank \#3058. MSC 51E30 (Other finite incidence structures (geometric aspects)), 05E30. arXiv math.CO. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#1414. MSC 51E30 (Other finite incidence structures (geometric aspects)), 05E30. arXiv math.CO. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A strongly regular graph srg(v, k, λ, μ) is a k-regular graph on v vertices in which every two adjacent vertices share λ common neighbors and every two non-adjacent vertices share μ common neighbors.
 
@@ -2894,7 +2894,7 @@
 
 **Remember:** Reading MMᵀ = (k − λ)I + λJ as a rational quadratic-form congruence rules out infinitely many finite planes.
 
-*Makes the theorem clean to state or prove.* Rank \#3803. MSC 51E05 (General block designs in finite geometry), 51E15, 05B05. arXiv math.CO, math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#5007. MSC 51E05 (General block designs in finite geometry), 51E15, 05B05. arXiv math.CO, math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a symmetric (v, k, λ)-design with incidence matrix M, the matrix identity MMᵀ = (k − λ)I + λJ makes the identity form congruent over ℚ to the quadratic form (k − λ)I + λJ.
 
@@ -2912,7 +2912,7 @@
 
 **Remember:** Symmetric relations with constant triangle counts form a commutative algebra powering Delsarte's LP bound.
 
-*Makes the theorem clean to state or prove.* Rank \#3840. MSC 51E30 (Other finite incidence structures (geometric aspects)), 05E30. arXiv math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#3923. MSC 51E30 (Other finite incidence structures (geometric aspects)), 05E30. arXiv math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A symmetric association scheme on a finite set X is a partition of X × X into symmetric relations R₀, R₁, …, R<sub>d</sub> (with R₀ the diagonal) whose 0-1 adjacency matrices A<sub>i</sub> satisfy A<sub>i</sub> A<sub>j</sub> = ∑k p{ij}<sup>k</sup> A<sub>k</sub> for intersection numbers p<sub>ij</sub><sup>k</sup>.
 
@@ -2930,7 +2930,7 @@
 
 **Remember:** Puncturing the self-dual \[24, 12, 8\]₂ Golay code yields perfect G₂₃, while its 759 octads form the Witt design W₂₄.
 
-*Makes the theorem clean to state or prove.* Rank \#4434. MSC 51E22 (Linear codes and caps in Galois spaces), 51E10, 20D08. arXiv math.CO, math.GR. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#2399. MSC 51E22 (Linear codes and caps in Galois spaces), 51E10, 20D08. arXiv math.CO, math.GR. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The extended binary Golay code G₂₄ is the unique doubly-even self-dual \[24, 12, 8\]₂ linear code over 𝔽₂; puncturing one coordinate yields the perfect \[23, 12, 7\]₂ binary Golay code G₂₃.
 
@@ -2948,7 +2948,7 @@
 
 **Remember:** Assigning chamber pairs a Coxeter element δ(A, B) makes shortest gallery length equal word length ℓ(δ(A, B)).
 
-*True by definition.* Rank \#5979. MSC 51E24 (Buildings and the geometry of diagrams). arXiv math.GR. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8821. MSC 51E24 (Buildings and the geometry of diagrams). arXiv math.GR. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Weyl distance gives each pair of chambers A, B an element δ(A,B) of a Coxeter group W, which is 1 exactly when A = B. For a generator s, an s-neighbor C of A has δ(A,C) = s, and then δ(C,B) is w or sw, where w = δ(A,B). Some s-neighbor always gives sw, and every s-neighbor gives sw when sw has greater word length than w.
 
@@ -2966,7 +2966,7 @@
 
 **Remember:** Forbidding three collinear points in 𝔽₃ⁿ or PG(n, q) defines caps bounding distance-4 linear codes.
 
-*Rules out counterexamples.* Rank \#6021. MSC 51E22 (Linear codes and caps in Galois spaces), 94B05. arXiv math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Rules out counterexamples.* Rank \#8284. MSC 51E22 (Linear codes and caps in Galois spaces), 94B05. arXiv math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A cap in a finite affine or projective space is a subset of points with no three collinear; in AG(n, 3) = 𝔽₃ⁿ (a cap set), three distinct points are collinear iff they sum to zero.
 
@@ -2984,7 +2984,7 @@
 
 **Remember:** Sphere-packing equality over 𝔽₃ gives perfect G₁₁, whose extended weight-6 supports form Witt's S(5, 6, 12).
 
-*Makes the theorem clean to state or prove.* Rank \#6065. MSC 51E22 (Linear codes and caps in Galois spaces), 51E10, 94B05. arXiv math.CO, math.GR. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#6083. MSC 51E22 (Linear codes and caps in Galois spaces), 51E10, 94B05. arXiv math.CO, math.GR. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The ternary Golay code G₁₁ is the unique \[11, 6, 5\]₃ linear code over 𝔽₃, and its zero-sum extension G₁₂ is the self-dual \[12, 6, 6\]₃ code.
 
@@ -3002,7 +3002,7 @@
 
 **Remember:** Requiring only that no three of q + 1 points in odd PG(2, q) are collinear already forces them onto a conic.
 
-*True by definition.* Rank \#6925. MSC 51E21 (Blocking sets, ovals, k-arcs), 51E15. arXiv math.CO, math.MG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#8383. MSC 51E21 (Blocking sets, ovals, k-arcs), 51E15. arXiv math.CO, math.MG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An oval in a finite projective plane of order q is a set of q + 1 points such that no three are collinear (equivalently, every line meets it in 0, 1, or 2 points, with one tangent at each point).
 
@@ -3021,7 +3021,7 @@
 
 **Remember:** Requiring one collinear point on each off-line rules out triangles and characterizes rank-2 polar spaces.
 
-*Rules out counterexamples.* Rank \#6961. MSC 51E12 (Generalized quadrangles and generalized polygons in finite geometry), 51A50. arXiv math.CO, math.MG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#7812. MSC 51E12 (Generalized quadrangles and generalized polygons in finite geometry), 51A50. arXiv math.CO, math.MG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A generalized quadrangle GQ(s, t) is a partial linear space with s + 1 points per line and t + 1 lines per point such that for every point p not on a line L, there is a unique point on L collinear with p.
 
@@ -3039,7 +3039,7 @@
 
 **Remember:** Requiring exactly α lines through any off-line point to meet a line forces the point graph to be strongly regular.
 
-*True by definition.* Rank \#7937. MSC 51E14 (Finite partial geometries (general), nets, partial spreads), 05E30. arXiv math.CO. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8887. MSC 51E14 (Finite partial geometries (general), nets, partial spreads), 05E30. arXiv math.CO. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A partial geometry pg(s, t, α) is a partial linear space with s + 1 points per line and t + 1 lines per point such that for any non-incident point p and line L, exactly α lines through p intersect L.
 
@@ -3057,7 +3057,7 @@
 
 **Remember:** Covering every point of PG(d, q) by a unique r-space needs (q<sup>r+1</sup> − 1) \| (q<sup>d+1</sup> − 1), i.e., (r + 1) \| (d + 1).
 
-*True by definition.* Rank \#7975. MSC 51E23 (Spreads and packing problems in finite geometry), 51A40. arXiv math.CO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#7781. MSC 51E23 (Spreads and packing problems in finite geometry), 51A40. arXiv math.CO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** An r-spread of a projective space PG(d, K) is a partition of its point set into pairwise disjoint r-dimensional subspaces.
 
@@ -3075,7 +3075,7 @@
 
 **Remember:** Forbidding a full line inside a line-hitting set rules out trivialities and forces Bruen's lower bound q + √q + 1.
 
-*Rules out counterexamples.* Rank \#8762. MSC 51E21 (Blocking sets, ovals, k-arcs), 51E15. arXiv math.CO. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#11714. MSC 51E21 (Blocking sets, ovals, k-arcs), 51E15. arXiv math.CO. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A nontrivial blocking set in a projective plane is a set of points that intersects every line in at least one point and contains no entire line.
 
@@ -3093,7 +3093,7 @@
 
 **Remember:** A non-quadric ovoid in PG(3, 2<sup>2n+1</sup>) builds a finite Möbius plane with Suzuki simple group symmetry.
 
-*Makes the theorem clean to state or prove.* Rank \#9593. MSC 51E25 (Other finite nonlinear geometries), 20D06. arXiv math.GR, math.CO. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#11011. MSC 51E25 (Other finite nonlinear geometries), 20D06. arXiv math.GR, math.CO. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For q = 2<sup>2n+1</sup> (n ≥ 1), the Suzuki group Sz(q) = ²B₂(q) is the doubly transitive automorphism group of the Suzuki–Tits ovoid—a non-quadric (q² + 1)-ovoid in PG(3, q) defining a non-Miquelian finite Möbius plane.
 
@@ -3111,7 +3111,7 @@
 
 **Remember:** Requiring ≥ 3 points per line and ≥ 3 lines per point excludes ordinary n-gons, leaving n ∈ {2, 3, 4, 6, 8}.
 
-*Rules out counterexamples.* Rank \#10149. MSC 51E12 (Generalized quadrangles and generalized polygons in finite geometry). arXiv math.CO. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#10822. MSC 51E12 (Generalized quadrangles and generalized polygons in finite geometry). arXiv math.CO. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A generalized n-gon is a geometry of points and lines whose incidence graph has diameter n and shortest cycle length 2n. The incidence graph joins each point to the lines through it. The geometry is thick if every point lies on at least three lines and every line has at least three points.
 
@@ -3129,7 +3129,7 @@
 
 **Remember:** Requiring lines to meet a (q³ + 1)-set in 1 or q + 1 points abstracts Hermitian curves to unitals.
 
-*True by definition.* Rank \#10188. MSC 51E20 (Combinatorial structures in finite projective spaces), 51E05. arXiv math.CO. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#8921. MSC 51E20 (Combinatorial structures in finite projective spaces), 51E05. arXiv math.CO. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A unital of order n is a 2-(n³ + 1, n + 1, 1) Steiner design; an embedded unital in a projective plane of order n² is a set of n³ + 1 points met by every line in either 1 (tangent) or n + 1 (secant) points.
 
@@ -3147,7 +3147,7 @@
 
 **Remember:** Demanding a unique nearest point on every line turns dual polar spaces and even polygons into near polygons.
 
-*Makes the theorem clean to state or prove.* Rank \#11375. MSC 51E12 (Generalized quadrangles and generalized polygons in finite geometry), 51E30. arXiv math.CO, math.GR. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#10253. MSC 51E12 (Generalized quadrangles and generalized polygons in finite geometry), 51E30. arXiv math.CO, math.GR. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A near polygon is a connected partial linear space in which for every point p and every line L, there is a unique point on L nearest to p in the collinearity graph.
 
@@ -3165,7 +3165,7 @@
 
 **Remember:** Acting with a regular nearfield Singer group on a Desarguesian Baer subplane constructs self-dual Hughes planes.
 
-*Makes the theorem clean to state or prove.* Rank \#12050. MSC 51E15 (Finite affine and projective planes (geometric aspects)), 51A35. arXiv math.CO, math.MG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#12870. MSC 51E15 (Finite affine and projective planes (geometric aspects)), 51A35. arXiv math.CO, math.MG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Hughes plane of order q² (q an odd prime power) is a non-Desarguesian projective plane built from a regular nearfield N of order q² whose kernel and center coincide with 𝔽<sub>q</sub>.
 
@@ -3183,7 +3183,7 @@
 
 **Remember:** Allowing bounded multiplicative and additive metric errors makes orbit maps prove the Švarc–Milnor lemma.
 
-*Makes the theorem clean to state or prove.* Rank \#605. MSC 51F30 (Lipschitz and coarse geometry of metric spaces), 20F65. arXiv math.MG, math.GR. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#460. MSC 51F30 (Lipschitz and coarse geometry of metric spaces), 20F65. arXiv math.MG, math.GR. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A quasi-isometry is a map f between metric spaces that keeps distances within a fixed factor A ≥ 1 and additive error B ≥ 0: d(x,y)/A − B ≤ d(f(x),f(y)) ≤ A·d(x,y) + B. Also every target point lies within B of the image.
 
@@ -3201,7 +3201,7 @@
 
 **Remember:** Requiring each triangle side to stay within δ of the other two makes hyperbolicity coarse and tree-like.
 
-*Makes the theorem clean to state or prove.* Rank \#615. MSC 51F30 (Lipschitz and coarse geometry of metric spaces), 20F67. arXiv math.MG, math.GR. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#1964. MSC 51F30 (Lipschitz and coarse geometry of metric spaces), 20F67. arXiv math.MG, math.GR. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A geodesic metric space is Gromov δ-hyperbolic (in Rips's formulation) if every geodesic triangle is δ-slim: each side lies within the δ-neighborhood of the union of the other two sides.
 
@@ -3220,7 +3220,7 @@
 
 **Remember:** Requiring triangles no fatter than Euclidean ones forces the parallelogram law on norms, giving an inner product.
 
-*Makes the theorem clean to state or prove.* Rank \#772. MSC 51F99 (Metric geometry). arXiv math.MG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#2665. MSC 51F99 (Metric geometry). arXiv math.MG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A geodesic metric space is CAT(0) if its triangles are no fatter than Euclidean ones. For any two points on the sides of a geodesic triangle, their distance is at most that between the matching points of a Euclidean triangle with the same side lengths.
 
@@ -3238,7 +3238,7 @@
 
 **Remember:** Presenting a group by involutions (sᵢsⱼ)<sup>mᵢⱼ</sup> = 1 classifies finite Euclidean reflection groups by one matrix.
 
-*True by definition.* Rank \#962. MSC 51F15 (Reflection groups, reflection geometries), 20F55. arXiv math.GR, math.MG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#122. MSC 51F15 (Reflection groups, reflection geometries), 20F55. arXiv math.GR, math.MG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Coxeter group is a group generated by a set S of involutions subject only to pairwise order relations (sᵢsⱼ)<sup>mᵢⱼ</sup> = 1, where mᵢᵢ = 1 and mᵢⱼ = mⱼᵢ ∈ {2, 3, …, ∞} for i ≠ j.
 
@@ -3257,7 +3257,7 @@
 
 **Remember:** Completeness plus constant curvature classifies all nD metric space forms as quotients of Sⁿ, ℝⁿ, or ℍⁿ.
 
-*Makes the theorem clean to state or prove.* Rank \#1953. MSC 51F10 (Absolute spaces in metric geometry), 51F05. arXiv math.DG, math.MG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#4615. MSC 51F10 (Absolute spaces in metric geometry), 51F05. arXiv math.DG, math.MG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A space form is a complete connected Riemannian manifold of constant sectional curvature K (positive, zero, or negative).
 
@@ -3275,7 +3275,7 @@
 
 **Remember:** Adding simple connectedness eliminates flat cylinders, making a complete locally CAT(0) space globally CAT(0).
 
-*Rules out counterexamples.* Rank \#4474. MSC 51F99 (Metric geometry). arXiv math.MG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#4575. MSC 51F99 (Metric geometry). arXiv math.MG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A CAT(0) space is a geodesic space whose triangles are no fatter than Euclidean triangles with the same side lengths. A space is locally CAT(0) if this comparison holds in a neighborhood of each point. It is simply connected if it is path connected and every loop contracts to a point.
 
@@ -3291,7 +3291,7 @@
 
 **Remember:** Uniformly bounded covers of R-ball multiplicity ≤ n + 1 define a coarse invariant proving Yu's Novikov theorem.
 
-*Makes the theorem clean to state or prove.* Rank \#5381. MSC 51F30 (Lipschitz and coarse geometry of metric spaces), 20F69, 53C23. arXiv math.MG, math.GR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#4507. MSC 51F30 (Lipschitz and coarse geometry of metric spaces), 20F69, 53C23. arXiv math.MG, math.GR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A metric space X has asymptotic dimension at most n if for every scale R &gt; 0 there exists a uniformly bounded cover U of X such that every ball of radius R meets at most n + 1 sets of U.
 
@@ -3309,7 +3309,7 @@
 
 **Remember:** Complete locally compact length spaces have compact closed balls, so Arzelà–Ascoli extracts a shortest geodesic.
 
-*Rules out counterexamples.* Rank \#6103. MSC 51F99 (Metric geometry). arXiv math.MG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#6302. MSC 51F99 (Metric geometry). arXiv math.MG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A length space is a metric space in which the distance between two points is the infimum of the lengths of paths joining them. It is locally compact if each point has a compact neighborhood.
 
@@ -3325,7 +3325,7 @@
 
 **Remember:** Defining Hilbert distance via log(M/m) for mw ≤ v ≤ Mw makes cone-preserving linear maps shrink distances.
 
-*True by definition.* Rank \#12234. MSC 51F30 (Lipschitz and coarse geometry of metric spaces). arXiv math.MG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#13039. MSC 51F30 (Lipschitz and coarse geometry of metric spaces). arXiv math.MG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Let K be a closed convex cone with nonempty interior in a finite-dimensional real space, with K and −K meeting only at zero. Write v ≤ w when w − v ∈ K. The Hilbert distance of interior vectors v, w is log(M/m), for the least M and greatest m with mw ≤ v ≤ Mw.
 
@@ -3341,7 +3341,7 @@
 
 **Remember:** Defining the tight span by minimal f(x) + f(y) ≥ d(x, y) stops any X-fixing short map from shrinking f.
 
-*True by definition. Confidence: medium.* Rank \#13141. MSC 51F30 (Lipschitz and coarse geometry of metric spaces), 54E35. arXiv math.MG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition. Confidence: medium.* Rank \#7757. MSC 51F30 (Lipschitz and coarse geometry of metric spaces), 54E35. arXiv math.MG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The tight span of a metric space (X,d) is the set of minimal functions f on X with f(x) + f(y) ≥ d(x,y) for all x, y. Minimal means that no value of f can be lowered without breaking an inequality. The tight span carries the supremum distance, and each x ∈ X embeds as the function d(x,·).
 
@@ -3357,7 +3357,7 @@
 
 **Remember:** Requiring pairwise-meeting balls to share a common point makes every Rips simplex an automatic Čech simplex.
 
-*Rules out counterexamples.* Rank \#13311. MSC 51F99 (Metric geometry). arXiv math.MG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#11535. MSC 51F99 (Metric geometry). arXiv math.MG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A metric space is hyperconvex if the closed balls B(xᵢ,rᵢ) of any family share a point whenever d(xᵢ,xⱼ) ≤ rᵢ + rⱼ for every pair. At scale r, sites span a Rips face if their pairwise distances are at most r. They span a Čech face if their closed balls of radius r/2 share a point.
 
@@ -3376,7 +3376,7 @@
 
 **Remember:** Requiring continuous division without zero divisors restricts real division algebras to dimensions 1, 2, 4, 8.
 
-*Rules out counterexamples.* Rank \#1206. MSC 51H10 (Topological linear incidence structures), 17A35. arXiv math.AT, math.RA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#192. MSC 51H10 (Topological linear incidence structures), 17A35. arXiv math.AT, math.RA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A real division algebra is a finite-dimensional real vector space with a bilinear multiplication (not assumed associative or commutative) in which left and right multiplication by any nonzero element are invertible.
 
@@ -3394,7 +3394,7 @@
 
 **Remember:** Parametrizing k-planes in Kⁿ by row-reduced charts makes subspace incidence a compact manifold of dim k(n−k).
 
-*Makes the theorem clean to state or prove.* Rank \#1224. MSC 51H30 (Geometries with algebraic manifold structure), 14M15. arXiv math.AG, math.DG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#167. MSC 51H30 (Geometries with algebraic manifold structure), 14M15. arXiv math.AG, math.DG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Grassmannian Gr<sub>k</sub>(V) is the parameter space of all k-dimensional linear subspaces of an n-dimensional vector space V, given affine charts by k×(n−k) matrices over each k-column pivot choice.
 
@@ -3412,7 +3412,7 @@
 
 **Remember:** Covering a chamber complex by Coxeter apartments puts any two chambers in one flat, unifying flag geometries.
 
-*Makes the theorem clean to state or prove.* Rank \#1976. MSC 51H05 (General theory of topological geometry), 51E24. arXiv math.GR, math.MG. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#2668. MSC 51H05 (General theory of topological geometry), 51E24. arXiv math.GR, math.MG. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A Tits building is a simplicial chamber complex covered by a family of isomorphic Coxeter complexes (apartments) such that any two chambers lie in a common apartment and any two apartments sharing chambers are isomorphic fixing their overlap.
 
@@ -3430,7 +3430,7 @@
 
 **Remember:** A 𝔤-valued Cartan form soldering a principal H-bundle to M makes local equivalence to G/H mean vanishing curvature.
 
-*Makes the theorem clean to state or prove.* Rank \#2509. MSC 51H25 (Geometries with differentiable structure), 53B15, 58H05. arXiv math.DG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#1017. MSC 51H25 (Geometries with differentiable structure), 53B15, 58H05. arXiv math.DG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Cartan connection of type (G, H) on a smooth manifold M is an H-equivariant 𝔤-valued 1-form ω on a principal H-bundle P → M that maps each tangent space T<sub>p</sub> P isomorphically onto the Lie algebra 𝔤 and reproduces fundamental vertical vectors.
 
@@ -3448,7 +3448,7 @@
 
 **Remember:** Identifying a transitive geometry X with cosets G/H gives points and flags a canonical quotient topology.
 
-*True by definition.* Rank \#3098. MSC 51H05 (General theory of topological geometry), 51H20. arXiv math.MG, math.DG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#452. MSC 51H05 (General theory of topological geometry), 51H20. arXiv math.MG, math.DG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A homogeneous space for a topological or Lie group G is a space X on which G acts transitively, so picking a basepoint x₀ identifies X with the coset space G/H where H is the stabilizer of x₀.
 
@@ -3466,7 +3466,7 @@
 
 **Remember:** Requiring incidence maps to look locally like B × F unlocks exact homotopy sequences constraining dimensions.
 
-*Makes the theorem clean to state or prove.* Rank \#3883. MSC 51H05 (General theory of topological geometry), 55R10. arXiv math.GT, math.MG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#349. MSC 51H05 (General theory of topological geometry), 55R10. arXiv math.GT, math.MG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A fiber bundle π: E → B with fiber F is a continuous surjection that is locally homeomorphic over open sets U ⊆ B to the product projection U × F → U.
 
@@ -3484,7 +3484,7 @@
 
 **Remember:** Building 𝕆ℙ² from rank-1 Hermitian octonion matrices yields a 16D Moufang plane that cannot embed in any 𝕆ℙ³.
 
-*Makes the theorem clean to state or prove.* Rank \#3931. MSC 51H20 (Topological geometries on manifolds), 51H10. arXiv math.DG, math.MG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#4995. MSC 51H20 (Topological geometries on manifolds), 51H10. arXiv math.DG, math.MG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Cayley plane 𝕆ℙ² is the 16-dimensional compact projective plane over the nonassociative octonions 𝕆, realized geometrically as the homogeneous symmetric space F₄ / Spin(9) (or rank-1 projections in the 3×3 Hermitian octonion Jordan algebra).
 
@@ -3502,7 +3502,7 @@
 
 **Remember:** Requiring transitive elations along every line makes Moufang planes correspond to alternative division rings.
 
-*True by definition.* Rank \#4509. MSC 51H10 (Topological linear incidence structures), 51A35, 17D05. arXiv math.MG, math.RA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2851. MSC 51H10 (Topological linear incidence structures), 51A35, 17D05. arXiv math.MG, math.RA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Moufang plane is a projective plane in which every line is a translation line, meaning that for every line ℓ the group of elations with axis ℓ acts transitively on points outside ℓ.
 
@@ -3520,7 +3520,7 @@
 
 **Remember:** Taking quaternionic lines in ℍⁿ⁺¹ produces closed 4n-manifolds ℍℙⁿ with ℍℙ¹ ≅ S⁴ and cohomology concentrated in 4k.
 
-*True by definition.* Rank \#6997. MSC 51H20 (Topological geometries on manifolds), 51H10. arXiv math.GT, math.MG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#8511. MSC 51H20 (Topological geometries on manifolds), 51H10. arXiv math.GT, math.MG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Quaternionic projective space ℍℙⁿ is the compact 4n-dimensional manifold of 1-dimensional right ℍ-subspaces of ℍⁿ⁺¹, realized as the quotient S<sup>4n+3</sup> / S³ under unit-quaternion scaling.
 
@@ -3538,7 +3538,7 @@
 
 **Remember:** Adjoining ∞ to ℝ² and merging lines with circles makes every three distinct points lie on a unique Möbius circle.
 
-*Makes the theorem clean to state or prove.* Rank \#8016. MSC 51H15 (Topological nonlinear incidence structures), 51B10. arXiv math.MG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#8438. MSC 51H15 (Topological nonlinear incidence structures), 51B10. arXiv math.MG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Möbius (inversive) plane is an incidence structure of points and circles in which every three distinct points lie on a unique circle, every tangent circle is unique at a point-circle pair, and the classical model is ℝ² ∪ {∞} ≅ S².
 
@@ -3556,7 +3556,7 @@
 
 **Remember:** Mapping \[s : t\] to degree-n monomials puts every n + 1 points of the rational normal curve in general position.
 
-*True by definition.* Rank \#8054. MSC 51H30 (Geometries with algebraic manifold structure), 51N35. arXiv math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#6072. MSC 51H30 (Geometries with algebraic manifold structure), 51N35. arXiv math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The rational normal curve of degree n in ℙⁿ is the image of ℙ¹ under the Veronese map \[s : t\] ↦ \[sⁿ : sⁿ⁻¹t : … : tⁿ\], whose affine trace is the moment curve t ↦ (t, t², …, tⁿ).
 
@@ -3574,7 +3574,7 @@
 
 **Remember:** Making join and meet continuous on a compact connected projective plane restricts dim P to 2, 4, 8, 16.
 
-*True by definition.* Rank \#12403. MSC 51H10 (Topological linear incidence structures), 51H20. arXiv math.GT, math.MG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#9141. MSC 51H10 (Topological linear incidence structures), 51H20. arXiv math.GT, math.MG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A topological projective plane is a projective plane whose point set P and line set L carry topologies such that joining distinct points and intersecting distinct lines are continuous maps.
 
@@ -3593,7 +3593,7 @@
 
 **Remember:** Left and right products in S³/{±1} ≅ ℝℙ³ generate equidistant Clifford parallels and a two-sided group.
 
-*True by definition.* Rank \#6138. MSC 51J10 (Projective incidence groups), 51M10. arXiv math.MG, math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5232. MSC 51J10 (Projective incidence groups), 51M10. arXiv math.MG, math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In 3-dimensional elliptic space ℝℙ³ ≅ S³ / {±1}, two skew projective lines are Clifford parallel (left or right paratactic) if the elliptic perpendicular distance between them is constant along their entire length.
 
@@ -3611,7 +3611,7 @@
 
 **Remember:** Complexifying quaternions into ℂ ⊗\_ℝ ℍ makes the unit quadric SL(2, ℂ), double-covering the Lorentz group.
 
-*True by definition.* Rank \#10981. MSC 51J10 (Projective incidence groups), 51J15. arXiv math.MG, math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5272. MSC 51J10 (Projective incidence groups), 51J15. arXiv math.MG, math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The biquaternions are the complexified quaternion algebra ℂ ⊗\_ℝ ℍ ≅ M₂(ℂ) of elements w + xi + yj + zk with complex coefficients, equipped with the complex quadratic norm N(q) = w² + x² + y² + z².
 
@@ -3629,7 +3629,7 @@
 
 **Remember:** Twisting multiplication on a quadratic extension of 𝔽<sub>q</sub> builds Hall quasifields and planes of order q².
 
-*True by definition.* Rank \#11003. MSC 51J20 (Representation by near-fields and near-algebras), 51A40. arXiv math.CO, math.MG. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#11965. MSC 51J20 (Representation by near-fields and near-algebras), 51A40. arXiv math.CO, math.MG. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A Hall plane of order q² (q &gt; 2 a prime power) is the finite translation plane coordinatized by a Hall quasifield—equivalently obtained from the Desarguesian plane PG(2, q²) by replacing one regulus of its spread by the opposite regulus (derivation).
 
@@ -3647,7 +3647,7 @@
 
 **Remember:** Homogeneous triples over a regular near-field build self-dual non-Desarguesian planes with no translation line.
 
-*True by definition.* Rank \#11025. MSC 51J20 (Representation by near-fields and near-algebras), 51A35. arXiv math.CO, math.MG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#12248. MSC 51J20 (Representation by near-fields and near-algebras), 51A35. arXiv math.CO, math.MG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Hughes plane of odd square order q² is a finite projective plane whose points are nonzero right-homogeneous triples over a regular Dickson near-field K of order q² (with center 𝔽<sub>q</sub>) and whose lines are images of x + ty + z = 0 under GL(3, 𝔽<sub>q</sub>).
 
@@ -3665,7 +3665,7 @@
 
 **Remember:** Setting i² = −1, j² = k² = +1 gives an indefinite norm whose unit group SL(2, ℝ) covers hyperbolic motions.
 
-*True by definition.* Rank \#11406. MSC 51J15 (Kinematic spaces), 51N30. arXiv math.MG, math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#9034. MSC 51J15 (Kinematic spaces), 51N30. arXiv math.MG, math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The split-quaternions are the 4-dimensional real associative algebra spanned by {1, i, j, k} with i² = −1, j² = k² = +1, and ijk = −1, equipped with the signature-(2, 2) quadratic norm w² + x² − y² − z².
 
@@ -3683,7 +3683,7 @@
 
 **Remember:** Norm-indexed Galois twists a ∘ b = a<sup>{q</sup><sup>λ(N(b))</sup>}·b turn 𝔽<sub>q<sup>d</sup></sub> into André quasifields and near-field planes.
 
-*True by definition.* Rank \#11428. MSC 51J20 (Representation by near-fields and near-algebras), 51A40. arXiv math.CO, math.MG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#11396. MSC 51J20 (Representation by near-fields and near-algebras), 51A40. arXiv math.CO, math.MG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An André quasifield is obtained from a finite field 𝔽<sub>q<sup>d</sup></sub> by keeping ordinary addition and redefining multiplication as a ∘ b = a<sup>{q</sup><sup>λ(N(b))</sup>} b, where λ chooses a Galois exponent depending on the norm N(b) ∈ 𝔽<sub>q</sub>\*; its translation plane is an André plane.
 
@@ -3701,7 +3701,7 @@
 
 **Remember:** Halving infimal correspondence distortion sup \|d(x, x′) − d(y, y′)\| bounds diameter differences by 2 d<sub>GH</sub>.
 
-*True by definition.* Rank \#1252. MSC 51K05 (General theory of distance geometry). arXiv math.MG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#1529. MSC 51K05 (General theory of distance geometry). arXiv math.MG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A correspondence between compact metric spaces X and Y pairs every point of each space with at least one point of the other. Its distortion is the supremum of \|d(x,x′) − d(y,y′)\| over paired couples (x,y) and (x′,y′). The Gromov–Hausdorff distance is half the infimum of distortions.
 
@@ -3717,7 +3717,7 @@
 
 **Remember:** Uniform diameter and ε-ball cover bounds approximate every space by finite nets, yielding Gromov compactness.
 
-*Rules out counterexamples.* Rank \#1575. MSC 51K05 (General theory of distance geometry). arXiv math.MG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#1953. MSC 51K05 (General theory of distance geometry). arXiv math.MG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A family of metric spaces is uniformly totally bounded if two bounds hold for all members at once. Every diameter is at most one number D. For each ε &gt; 0, at most N(ε) balls of radius ε cover each member, where N(ε) does not depend on the member.
 
@@ -3733,7 +3733,7 @@
 
 **Remember:** Requiring a unique embedded arc between every two points makes real trees exactly the 0-hyperbolic geodesic spaces.
 
-*True by definition.* Rank \#5413. MSC 51K05 (General theory of distance geometry), 51F99. arXiv math.MG, math.GR. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#4232. MSC 51K05 (General theory of distance geometry), 51F99. arXiv math.MG, math.GR. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A real tree (ℝ-tree) is a metric space in which every pair of points is joined by a unique topological arc, and that arc is an isometric copy of a real interval.
 
@@ -3751,7 +3751,7 @@
 
 **Remember:** Adding finite compactness and unique local geodesic extension to Menger convexity gives synthetic straight lines.
 
-*Makes the theorem clean to state or prove.* Rank \#10231. MSC 51K05 (General theory of distance geometry), 53C70. arXiv math.MG, math.DG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#9867. MSC 51K05 (General theory of distance geometry), 53C70. arXiv math.MG, math.DG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Busemann G-space is a finitely compact, Menger-convex metric space in which every short segment extends locally beyond its endpoints and geodesic extensions are unique.
 
@@ -3769,7 +3769,7 @@
 
 **Remember:** A flat metric on S² with cone angles &lt; 2π uniquely realizes as a convex polyhedron in ℝ³ up to isometry.
 
-*Makes the theorem clean to state or prove.* Rank \#2538. MSC 51L20 (Geometry of orders of surfaces), 52B10, 52A15. arXiv math.MG, math.DG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#2311. MSC 51L20 (Geometry of orders of surfaces), 52B10, 52A15. arXiv math.MG, math.DG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A convex polyhedral metric on the 2-sphere S² is a geodesic metric locally isometric to the Euclidean plane away from finitely many vertices, each having total cone angle strictly less than 2π.
 
@@ -3787,7 +3787,7 @@
 
 **Remember:** Measuring total curvature as spherical tangent-curve length proves ∫ κ ds ≥ 2π via hemisphere containment.
 
-*Makes the theorem clean to state or prove.* Rank \#3973. MSC 51L05 (Geometry of orders of nondifferentiable curves), 53A04. arXiv math.DG, math.MG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#3456. MSC 51L05 (Geometry of orders of nondifferentiable curves), 53A04. arXiv math.DG, math.MG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The total absolute curvature of a closed smooth space curve γ is ∫ κ(s) ds (extended to nondifferentiable curves as the supremum of turning-angle sums of inscribed polygons), equal to the length of its unit tangent indicatrix on S².
 
@@ -3805,7 +3805,7 @@
 
 **Remember:** Averaging local-maxima counts over all projection directions shows total curvature ≤ 4π forces a 1-bridge unknot.
 
-*Makes the theorem clean to state or prove.* Rank \#4554. MSC 51L05 (Geometry of orders of nondifferentiable curves), 57K10. arXiv math.GT, math.DG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#5704. MSC 51L05 (Geometry of orders of nondifferentiable curves), 57K10. arXiv math.GT, math.DG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a closed space curve γ, the Milnor total curvature is the supremum of exterior turning-angle sums over all inscribed polygons, which equals ∫ κ ds for smooth curves and equals π times the average number of local maxima of linear height functions.
 
@@ -3823,7 +3823,7 @@
 
 **Remember:** Bisecting S² area forces geodesic curvature ∫ κ<sub>g</sub> ds = 0 and rules out hemispheres, guaranteeing ≥ 4 inflections.
 
-*Makes the theorem clean to state or prove.* Rank \#7033. MSC 51L15 (n-vertex theorems via direct methods), 53A04. arXiv math.DG, math.SG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#7219. MSC 51L15 (n-vertex theorems via direct methods), 53A04. arXiv math.DG, math.SG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An inflection point of a smooth curve on the unit sphere S² is a point where its geodesic curvature changes sign—equivalently where the curve crosses its tangent great circle.
 
@@ -3841,7 +3841,7 @@
 
 **Remember:** Collecting all limit directions of secant rays from p defines the tangent cone even at corners and singular points.
 
-*Makes the theorem clean to state or prove.* Rank \#9624. MSC 51L10 (Directly differentiable curves in geometric order structures), 53A04. arXiv math.MG, math.DG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#2643. MSC 51L10 (Directly differentiable curves in geometric order structures), 53A04. arXiv math.MG, math.DG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The (Bouligand contingent) tangent cone to a set or curve S at a point p ∈ S is the closed cone of all limit vectors lim<sub>n→∞</sub> t<sub>n</sub>(x<sub>n</sub> − p) with x<sub>n</sub> ∈ S converging to p and t<sub>n</sub> &gt; 0.
 
@@ -3859,7 +3859,7 @@
 
 **Remember:** Double channel envelopes of spheres classify Dupin cyclides as Möbius inversions of tori, cones, and cylinders.
 
-*True by definition.* Rank \#10267. MSC 51L20 (Geometry of orders of surfaces), 53A05. arXiv math.DG, math.MG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9035. MSC 51L20 (Geometry of orders of surfaces), 53A05. arXiv math.DG, math.MG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Dupin cyclide is a surface in ℝ³ that is a channel surface (envelope of a one-parameter family of spheres) in two different ways—equivalently a surface all of whose lines of curvature are circles or straight lines.
 
@@ -3877,7 +3877,7 @@
 
 **Remember:** Normalizing a curve's 3rd-order ODE isolates the Laguerre–Forsyth invariant, vanishing at sextactic points.
 
-*Makes the theorem clean to state or prove.* Rank \#11051. MSC 51L15 (n-vertex theorems via direct methods), 53A20, 53C75. arXiv math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#12188. MSC 51L15 (n-vertex theorems via direct methods), 53A20, 53C75. arXiv math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a smooth plane projective curve p: ℙ¹ → ℙ², normalizing its associated linear third-order ODE to x‴ + Rx = 0 defines the Laguerre–Forsyth invariant P(dt)³, a projectively invariant cubic differential whose zeros are sextactic points (where the osculating conic has 6-point contact).
 
@@ -3895,7 +3895,7 @@
 
 **Remember:** Tensoring edge lengths with dihedral angles mod πℚ stays invariant under cutting, separating cube from tetrahedron.
 
-*Makes the theorem clean to state or prove.* Rank \#791. MSC 51M25 (Length, area and volume in real or complex geometry), 52B45. arXiv math.MG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#2456. MSC 51M25 (Length, area and volume in real or complex geometry), 52B45. arXiv math.MG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Dehn invariant of a Euclidean 3-polyhedron P is D(P) = ∑ ℓ(e) ⊗ (θ(e) mod πℚ) in the tensor product ℝ ⊗\_ℤ (ℝ/πℚ), summed over all edges e with length ℓ(e) and dihedral angle θ(e).
 
@@ -3914,7 +3914,7 @@
 
 **Remember:** Restricting continuity to first-order definable sets matches real closed fields and makes geometry decidable.
 
-*Makes the theorem clean to state or prove.* Rank \#1279. MSC 51M05 (Euclidean geometries (general) and generalizations), 03C10, 03B25. arXiv math.LO, math.MG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#2527. MSC 51M05 (Euclidean geometries (general) and generalizations), 03C10, 03B25. arXiv math.LO, math.MG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Tarski's elementary Euclidean geometry is the first-order theory of points with only two basic relations, betweenness and equal distance. Its continuity axiom is a schema that speaks only about first-order definable sets (our own).
 
@@ -3932,7 +3932,7 @@
 
 **Remember:** Defining hyperbolic distance on B(x, x) = −1 by arcosh(−B(u, v)) makes every Lorentz map an isometry instantly.
 
-*True by definition.* Rank \#1612. MSC 51M10 (Hyperbolic and elliptic geometries (general) and generalizations), 22E43. arXiv math.MG, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2115. MSC 51M10 (Hyperbolic and elliptic geometries (general) and generalizations), 22E43. arXiv math.MG, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Hyperbolic space is the sheet B(x,x) = −1 with x₀ &gt; 0, for the Minkowski form B(u,v) = −u₀v₀ + u₁v₁ + ⋯ + uₙvₙ on ℝⁿ⁺¹. Its distance is d(u,v) = arcosh(−B(u,v)), so it is computed from B alone.
 
@@ -3948,7 +3948,7 @@
 
 **Remember:** Encoding each line in ℙ³ by its 2×2 minors maps all lines onto a quadric in ℙ⁵ where meeting is bilinear.
 
-*True by definition.* Rank \#3136. MSC 51M30 (Line geometries and their generalizations), 14M15, 53A25. arXiv math.AG, math.MG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#757. MSC 51M30 (Line geometries and their generalizations), 14M15, 53A25. arXiv math.AG, math.MG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Plücker coordinates of the line in ℙ³ joining homogeneous points x and y are the six 2×2 minors pᵢⱼ = xᵢyⱼ − xⱼyᵢ (1 ≤ i &lt; j ≤ 4), viewed as a point in ℙ⁵.
 
@@ -3967,7 +3967,7 @@
 
 **Remember:** Generating an associative algebra by v² = Q(v) makes every reflection −rvr⁻¹ and builds Spin(n) in all dimensions.
 
-*True by definition.* Rank \#989. MSC 51N30 (Geometry of classical groups), 15A66. arXiv math.GR, math.MG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#47. MSC 51N30 (Geometry of classical groups), 15A66. arXiv math.GR, math.MG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Clifford algebra Cl(V, Q) of a quadratic space (V, Q) is the universal associative unital algebra containing V subject to the single relation v² = Q(v)·1 for all v ∈ V.
 
@@ -3986,7 +3986,7 @@
 
 **Remember:** Defining distance as c·log(cross-ratio on a fixed quadric) unifies hyperbolic, elliptic, and Euclidean metrics.
 
-*Makes the theorem clean to state or prove.* Rank \#2007. MSC 51N25 (Analytic geometry with other transformation groups), 51M10, 53A40. arXiv math.MG, math.DG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#2155. MSC 51N25 (Analytic geometry with other transformation groups), 51M10, 53A40. arXiv math.MG, math.DG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Given a fixed quadric Q (the absolute) in projective space, the Cayley–Klein distance between two points P, R is c·log(P, R; A, B), where A and B are where line PR meets Q.
 
@@ -4005,7 +4005,7 @@
 
 **Remember:** Defining spinors via Spin(p, q) turns 360° rotations into sign flips and factors null rays quadratically.
 
-*Makes the theorem clean to state or prove.* Rank \#1313. MSC 51P05 (Classical or axiomatic geometry and physics), 51N30. arXiv math-ph, math.DG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#1891. MSC 51P05 (Classical or axiomatic geometry and physics), 51N30. arXiv math-ph, math.DG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Spinors are vectors in the fundamental representation space of a Spin group (or Clifford algebra)—for 4D Minkowski space, two-component complex vectors transforming under SL(2, ℂ) ≅ Spin⁺(1, 3), negating under a 360° spatial rotation.
 
@@ -4023,7 +4023,7 @@
 
 **Remember:** Preserving only the light-cone causal order x ≺ y in dim ≥ 3 forces every bijection to be Lorentz up to scale.
 
-*True by definition.* Rank \#2576. MSC 51P05 (Classical or axiomatic geometry and physics), 83A05. arXiv math-ph, math.MG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3521. MSC 51P05 (Classical or axiomatic geometry and physics), 83A05. arXiv math-ph, math.MG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In Minkowski spacetime ℝ¹˒ⁿ (n ≥ 2), event x causally precedes y (x ≺ y) if y − x is future-directed timelike or null, i.e., (y₀ − x₀)² ≥ ‖y⃗ − x⃗‖² with y₀ &gt; x₀.
 
@@ -4042,7 +4042,7 @@
 
 **Remember:** Defining chronological and causal futures I±, J± classifies spacetimes and recovers topology if strongly causal.
 
-*Makes the theorem clean to state or prove.* Rank \#3168. MSC 51P05 (Classical or axiomatic geometry and physics), 83C75. arXiv gr-qc, math.DG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#2177. MSC 51P05 (Classical or axiomatic geometry and physics), 83C75. arXiv gr-qc, math.DG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The causal structure of a time-oriented Lorentzian manifold consists of its chronological relation p ≪ q (joined by a future-directed timelike curve) and causal relation p ≺ q (joined by a future-directed causal curve), generating open chronological diamonds I⁺(p) ∩ I⁻(q).
 
@@ -4060,7 +4060,7 @@
 
 **Remember:** Absorbing the gravitational field −∇φ into a curved Galilean connection turns Newtonian free fall into geodesics.
 
-*Makes the theorem clean to state or prove.* Rank \#8091. MSC 51P05 (Classical or axiomatic geometry and physics), 83D05, 70A05. arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#7327. MSC 51P05 (Classical or axiomatic geometry and physics), 83D05, 70A05. arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Newton–Cartan spacetime replaces flat Galilean spacetime with a smooth manifold carrying a closed clock 1-form τ, a degenerate spatial inverse metric h<sup>ab</sup> with h<sup>ab</sup>τ<sub>b</sub> = 0, and a torsion-free affine connection ∇ compatible with both (∇τ = 0, ∇h = 0).
 
@@ -4078,7 +4078,7 @@
 
 **Remember:** Modeling discrete spacetime as a locally finite poset captures conformal causal order while counts give volume.
 
-*Makes the theorem clean to state or prove.* Rank \#11454. MSC 51P05 (Classical or axiomatic geometry and physics), 06A06. arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#7646. MSC 51P05 (Classical or axiomatic geometry and physics), 06A06. arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A causal set is a locally finite partially ordered set (C, ≺)—meaning every order interval {z ∈ C : x ≺ z ≺ y} is finite—interpreted as discrete spacetime events ordered by causality.
 
@@ -4096,7 +4096,7 @@
 
 **Remember:** Equipping a line with point-pair permutation groups makes Desarguesian coordinatization pure transitivity.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12903. MSC 51A05 (General theory of linear incidence geometry and projective geometries), 51M35. arXiv math.MG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#5304. MSC 51A05 (General theory of linear incidence geometry and projective geometries), 51M35. arXiv math.MG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A projective line in Buekenhout's sense is a set ℓ with a given permutation group Λ(p,q) of ℓ for each pair of points p, q. It is Desarguesian if each Λ(p,q) is transitive on the points other than p and q.
 
@@ -4114,7 +4114,7 @@
 
 **Remember:** Using trace-1 idempotent 3 × 3 octonion Hermitian matrices builds 𝕆ℙ² cleanly despite octonion non-associativity.
 
-*Makes the theorem clean to state or prove.* Rank \#9060. MSC 51C05 (Ring geometry (Hjelmslev, Barbilian, etc.)), 17C40, 51A35. arXiv math.RA, math.MG. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#4766. MSC 51C05 (Ring geometry (Hjelmslev, Barbilian, etc.)), 17C40, 51A35. arXiv math.RA, math.MG. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Albert algebra is the 27-dimensional exceptional Jordan algebra H₃(𝕆) of 3 × 3 self-adjoint matrices over the octonions with the symmetric Jordan product x ∘ y = ½(xy + yx).
 
@@ -4132,7 +4132,7 @@
 
 **Remember:** Dropping atoms from complemented modular completeness lets dimension span the whole interval \[0, 1\].
 
-*Makes the theorem clean to state or prove.* Rank \#3471. MSC 51D30 (Continuous geometries, geometric closure systems and related topics), 06C20. arXiv math.OA, math.RA. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#4820. MSC 51D30 (Continuous geometries, geometric closure systems and related topics), 06C20. arXiv math.OA, math.RA. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A continuous geometry is a complete, complemented, modular lattice whose meet and join operations are order-continuous, without assuming the existence of minimal nonzero elements (atoms/points).
 
@@ -4150,7 +4150,7 @@
 
 **Remember:** Requiring smooth join and meet rules out Moulton planes and lowers non-classical symmetry bounds by at least 2.
 
-*Rules out counterexamples.* Rank \#13428. MSC 51H25 (Geometries with differentiable structure), 51H10. arXiv math.DG, math.MG. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#13471. MSC 51H25 (Geometries with differentiable structure), 51H10. arXiv math.DG, math.MG. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A smooth projective plane is a compact connected topological projective plane whose point and line spaces are smooth manifolds such that joining points and intersecting lines are smooth maps.
 
@@ -4169,7 +4169,7 @@
 
 **Remember:** Equating maps that agree to order k at p turns truncated Taylor series into coordinate-free jet bundles.
 
-*True by definition.* Rank \#5756. MSC 51K10 (Synthetic differential geometry), 58A20. arXiv math.DG, math.CT. Level 4: research. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#4724. MSC 51K10 (Synthetic differential geometry), 58A20. arXiv math.DG, math.CT. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The k-jet j<sub>p</sub><sup>k</sup> f of a smooth map f: M → N at a point p is its equivalence class under the relation of having the same partial derivatives up to order k at p in any (hence every) local coordinate chart.
 
@@ -4187,7 +4187,7 @@
 
 **Remember:** Defining tangent vectors as maps D → M turns TM into M<sup>D</sup> and vector fields into infinitesimal flows.
 
-*True by definition.* Rank \#9921. MSC 51K10 (Synthetic differential geometry), 18F15. arXiv math.CT, math.DG. Level 4: research. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#13174. MSC 51K10 (Synthetic differential geometry), 18F15. arXiv math.CT, math.DG. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** In synthetic differential geometry, a tangent vector to a space M is simply a map t: D → M from the nilsquare infinitesimal object D = {d ∈ R : d² = 0}, making the tangent bundle TM the function space M<sup>D</sup>.
 
@@ -4205,7 +4205,7 @@
 
 **Remember:** Admitting nilsquare infinitesimals d² = 0 via the Kock–Lawvere axiom makes every function linear on D and smooth.
 
-*Makes the theorem clean to state or prove.* Rank \#12795. MSC 51K10 (Synthetic differential geometry), 18F99. arXiv math.CT, math.DG. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#12497. MSC 51K10 (Synthetic differential geometry), 18F99. arXiv math.CT, math.DG. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In synthetic differential geometry (smooth infinitesimal analysis), the smooth line R contains nilsquare infinitesimals D = {d ∈ R : d² = 0} obeying the Kock–Lawvere microaffineness axiom: every map f: D → R has a unique b ∈ R with f(d) = f(0) + b·d for all d ∈ D.
 
@@ -4224,7 +4224,7 @@
 
 **Remember:** Halving correspondence distortion to an m-point simplex tests splitting X into m pieces of smaller diameter.
 
-*Makes the theorem clean to state or prove.* Rank \#13013. MSC 51K05 (General theory of distance geometry), 52A37. arXiv math.MG. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#12982. MSC 51K05 (General theory of distance geometry), 52A37. arXiv math.MG. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A correspondence pairs points of two metric spaces so that every point has a partner. Its distortion is the largest difference \|d(x,x′) − d(y,y′)\| over paired couples (x,y) and (x′,y′). Gromov–Hausdorff distance is half the least distortion.
 
@@ -4240,7 +4240,7 @@
 
 **Remember:** Incidence ω<sup>A</sup> = i x<sup>AA'</sup> π<sub>A'</sub> maps spacetime points to lines in ℂℙ³ and null pairs to intersecting lines.
 
-*Makes the theorem clean to state or prove.* Rank \#4889. MSC 51P05 (Classical or axiomatic geometry and physics), 83C60. arXiv math-ph, math.DG. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#7049. MSC 51P05 (Classical or axiomatic geometry and physics), 83C60. arXiv math-ph, math.DG. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** Projective twistor space ℙ𝕋 ≅ ℂℙ³ is linked to complexified compactified Minkowski space via the Klein correspondence: a twistor Z = (ω<sup>A</sup>, π<sub>A'</sub>) is incident with spacetime point x iff ω<sup>A</sup> = i x<sup>AA'</sup> π<sub>A'</sub>.
 

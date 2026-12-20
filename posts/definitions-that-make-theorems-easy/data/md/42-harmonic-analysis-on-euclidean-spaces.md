@@ -2,7 +2,7 @@
 
 **Remember:** Defining (f ∗ g)(x) = ∫f(y)g(x − y) dy splits exp(−2πixξ) into y and x − y factors, so (f ∗ g)̂ = f̂·ĝ.
 
-*True by definition.* Rank \#12. MSC 42A85 (Convolution, factorization for one variable harmonic analysis), 42A38. arXiv math.CA. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#1221. MSC 42A85 (Convolution, factorization for one variable harmonic analysis), 42A38. arXiv math.CA. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For integrable functions f and g on ℝ, their convolution is (f ∗ g)(x) = ∫f(y)g(x − y) dy. Shifting one factor by x while integrating over y matches the additive structure of translation.
 
@@ -21,7 +21,7 @@
 
 **Remember:** Integrating against exp(−inx) lets periodicity transfer d/dx onto the wave, multiplying the nth coefficient by in.
 
-*True by definition.* Rank \#58. MSC 42A16 (Fourier coefficients, Fourier series of functions with special properties, special Fourier series). arXiv math.CA. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#1465. MSC 42A16 (Fourier coefficients, Fourier series of functions with special properties, special Fourier series). arXiv math.CA. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For an integrable 2π-periodic function f, its Fourier coefficient at an integer n is the average of f(x)exp(−inx) over one period.
 
@@ -37,7 +37,7 @@
 
 **Remember:** Averaging f(x)exp(−inx) over one period kills every wave except n, isolating each Fourier coefficient.
 
-*True by definition.* Rank \#188. MSC 42A16 (Fourier coefficients, Fourier series of functions with special properties, special Fourier series). arXiv math.CA. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#1833. MSC 42A16 (Fourier coefficients, Fourier series of functions with special properties, special Fourier series). arXiv math.CA. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For an integrable 2π-periodic function f, its Fourier coefficient at an integer n is the average of f(x)exp(−inx) over one period.
 
@@ -53,7 +53,7 @@
 
 **Remember:** Using exp(−2πixξ) makes shifting x by a pull out the constant phase exp(−2πiaξ) from the Fourier integral.
 
-*True by definition.* Rank \#1508. MSC 42A38 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type). arXiv math.CA. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#2556. MSC 42A38 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type). arXiv math.CA. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For integrable f on ℝ and real ξ, f̂(ξ) is the integral of f(x)exp(−2πixξ) over ℝ. Because the exponential turns sums into products, the wave at x + a is the wave at x times the constant phase exp(−2πiaξ) (our own).
 
@@ -69,7 +69,7 @@
 
 **Remember:** Frequencies differing by multiples of N agree on 2πj/N, so picking 0 to N−1 makes DFT interpolation unique.
 
-*Rules out counterexamples.* Rank \#10128. MSC 42A15 (Trigonometric interpolation), 65T50. arXiv math.CA. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#2635. MSC 42A15 (Trigonometric interpolation), 65T50. arXiv math.CA. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** On the grid of N points 2πj/N, for j from 0 to N − 1, two integer frequencies are aliases if they differ by a multiple of N. Aliased waves exp(ikt) and exp(i(k + N)t) take the same values on the grid. The frequencies 0 through N − 1 give one representative of each class of aliases.
 
@@ -85,7 +85,7 @@
 
 **Remember:** Reflecting f on \[0, L\] evenly by f(−x) = f(x) makes every sine integrand odd, so all sine coefficients vanish.
 
-*True by definition.* Rank \#12940. MSC 42A16 (Fourier coefficients, Fourier series of functions with special properties, special Fourier series). arXiv math.CA. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8512. MSC 42A16 (Fourier coefficients, Fourier series of functions with special properties, special Fourier series). arXiv math.CA. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The even extension of an integrable f on \[0, L\] to \[−L, L\] sets f(−x) = f(x).
 
@@ -101,7 +101,7 @@
 
 **Remember:** Scaling ψ = 1\_\[0,1/2) − 1\_\[1/2,1) onto dyadic intervals makes disjoint supports and zero means give an L² basis.
 
-*True by definition.* Rank \#3925. MSC 42C10 (Fourier series in special orthogonal functions (Legendre polynomials, Walsh functions, etc.)), 42C40. arXiv math.CA. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#3936. MSC 42C10 (Fourier series in special orthogonal functions (Legendre polynomials, Walsh functions, etc.)), 42C40. arXiv math.CA. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Haar mother wavelet is ψ(t) = 1 on \[0, 1/2), −1 on \[1/2, 1), and 0 elsewhere. Its dyadic rescalings ψ<sub>j,k</sub>(t) = 2<sup>(j/2)</sup>ψ(2<sup>j</sup> t − k), together with 1\_\[0,1), form the Haar system on \[0, 1\].
 
@@ -120,7 +120,7 @@
 
 **Remember:** Using exp(−2πixξ) swaps d/dx with multiplication by 2πiξ and d/dξ with multiplication by −2πix.
 
-*True by definition.* Rank \#109. MSC 42A38 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type). arXiv math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#54. MSC 42A38 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type). arXiv math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For integrable f on ℝ and real ξ, f̂(ξ) is the integral of f(x)exp(−2πixξ) over ℝ. The wave exp(−2πixξ) has x-derivative −2πiξ times itself and ξ-derivative −2πix times itself.
 
@@ -136,7 +136,7 @@
 
 **Remember:** Nonnegative unit-mass kernels concentrating at 0 average nearby translates, recovering every Lᵖ function in norm.
 
-*Makes the theorem clean to state or prove.* Rank \#348. MSC 42A85 (Convolution, factorization for one variable harmonic analysis), 42A20. arXiv math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#936. MSC 42A85 (Convolution, factorization for one variable harmonic analysis), 42A20. arXiv math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A positive approximate identity on the circle is a family of nonnegative kernels with integral one whose mass outside each fixed neighborhood of zero tends to zero. So the averages of translates that they define put almost all weight on small shifts (our own).
 
@@ -152,7 +152,7 @@
 
 **Remember:** Periodizing ∑f(x + n) puts f̂(k) as its Fourier coefficients, so x = 0 yields ∑f(n) = ∑f̂(k).
 
-*True by definition.* Rank \#656. MSC 42A38 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type), 42A16, 43A25. arXiv math.CA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#1933. MSC 42A38 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type), 42A16, 43A25. arXiv math.CA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The periodization of a function f on ℝ is the sum of all its integer translates f(x + n), when this sum converges absolutely. It has period one.
 
@@ -170,7 +170,7 @@
 
 **Remember:** Defining F<sub>n</sub>(x) = \|∑<sub>k=0</sub><sup>n−1</sup> exp(ikx)\|²/n makes nonnegativity and unit period average immediate.
 
-*True by definition.* Rank \#2066. MSC 42A24 (Summability and absolute summability of Fourier and trigonometric series). arXiv math.CA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#2125. MSC 42A24 (Summability and absolute summability of Fourier and trigonometric series). arXiv math.CA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For each integer n ≥ 1, the nth Fejér kernel is Fₙ(x) = \|∑ₖ₌₀ⁿ⁻¹ exp(ikx)\|²/n for real x, the squared size of the sum of n consecutive waves, divided by n.
 
@@ -186,7 +186,7 @@
 
 **Remember:** Giving P<sub>r</sub> Fourier coefficients r<sup>\|k\|</sup> turns circle convolution into multiplying r<sup>\|k\|·s^\|k\|</sup> = (rs)<sup>\|k\|</sup>.
 
-*True by definition.* Rank \#2132. MSC 42A24 (Summability and absolute summability of Fourier and trigonometric series). arXiv math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#1661. MSC 42A24 (Summability and absolute summability of Fourier and trigonometric series). arXiv math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For 0 &lt; r &lt; 1, define the circle Poisson kernel Pᵣ by its Fourier coefficients: r to the power \|k\| at each frequency k.
 
@@ -202,7 +202,7 @@
 
 **Remember:** Requiring both f and f̂ in L¹(ℝ) makes ∫f̂(ξ)exp(2πixξ) dξ converge absolutely to the continuous version of f.
 
-*Rules out counterexamples.* Rank \#2217. MSC 42A38 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type). arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#4416. MSC 42A38 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type). arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A function on ℝ is integrable if the integral of its absolute value is finite. For integrable f, the Fourier transform is f̂(ξ) = ∫f(x)exp(−2πixξ) dx. If f̂ is also integrable, the inverse transform at x is ∫f̂(ξ)exp(2πixξ) dξ.
 
@@ -218,7 +218,7 @@
 
 **Remember:** Bandlimiting f̂ to \[−1/2, 1/2\] makes integer samples f(n) the Fourier coefficients of f̂, recovering f uniquely.
 
-*Rules out counterexamples.* Rank \#2305. MSC 42A38 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type), 94A20. arXiv math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Rules out counterexamples.* Rank \#3531. MSC 42A38 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type), 94A20. arXiv math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** An L² signal is bandlimited to \[−½, ½\] if its Fourier transform, with kernel exp(−2πitξ), vanishes almost everywhere outside that interval. The signal is then taken in its continuous version, the inverse transform integral over the interval.
 
@@ -236,7 +236,7 @@
 
 **Remember:** Measuring position and frequency spread by L² variances turns Heisenberg uncertainty into Cauchy–Schwarz.
 
-*Makes the theorem clean to state or prove.* Rank \#2391. MSC 42A38 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type). arXiv math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#3559. MSC 42A38 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type). arXiv math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Let w be a density on ℝ with integral one and mean μ = ∫xw(x) dx. Its spread is the square root of ∫(x − μ)²w(x) dx. The position spread of f uses w = \|f\|², and the frequency spread uses w = \|f̂\|², with Fourier kernel exp(−2πixξ).
 
@@ -252,7 +252,7 @@
 
 **Remember:** Approximating L¹ functions by step functions turns explicit 1/ξ interval integrals into f̂(ξ) → 0 immediately.
 
-*True by definition.* Rank \#3427. MSC 42A16 (Fourier coefficients, Fourier series of functions with special properties, special Fourier series), 42A38. arXiv math.CA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#5597. MSC 42A16 (Fourier coefficients, Fourier series of functions with special properties, special Fourier series), 42A38. arXiv math.CA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Lebesgue space L¹(ℝ) is the completion of finite linear combinations of interval indicator functions (step functions) under the integral norm ‖f‖₁ = ∫\|f(x)\| dx, and the Fourier transform maps f to f̂(ξ) = ∫f(x)e<sup>−iξx</sup> dx.
 
@@ -271,7 +271,7 @@
 
 **Remember:** Writing S<sub>n</sub> f as convolution with D<sub>n</sub>(t) = sin((n+1/2)t)/sin(t/2) makes distant values cancel by Riemann–Lebesgue.
 
-*True by definition.* Rank \#4183. MSC 42A63 (Uniqueness of trigonometric expansions, uniqueness of Fourier expansions, Riemann theory, localization), 43A50. arXiv math.CA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#5027. MSC 42A63 (Uniqueness of trigonometric expansions, uniqueness of Fourier expansions, Riemann theory, localization), 43A50. arXiv math.CA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Dirichlet kernel Dₙ(t) is the sum of exp(ikt) for integers k from −n to n, which equals sin((n + ½)t)/sin(t/2). The nth Fourier partial sum at x is the integral of f(x − t)Dₙ(t) in normalized circle measure, so only this oscillating kernel depends on n (our own).
 
@@ -287,7 +287,7 @@
 
 **Remember:** The L¹ norm of the Dirichlet kernel equals the C(𝕋) norm of S<sub>n</sub>, so its Ω(log n) blow-up forces divergence.
 
-*True by definition.* Rank \#4262. MSC 42A20 (Convergence and absolute convergence of Fourier and trigonometric series), 42A05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#5151. MSC 42A20 (Convergence and absolute convergence of Fourier and trigonometric series), 42A05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The nth Lebesgue constant L<sub>n</sub> = (1/(2π))∫<sub>−π</sub><sup>π</sup> \|D<sub>n</sub>(t)\| dt is the L¹ norm of the Dirichlet kernel D<sub>n</sub>(t) = sin((n + 1/2)t)/sin(t/2). By duality on C(𝕋), L<sub>n</sub> is the exact operator norm of the nth Fourier partial-sum functional f ↦ (S<sub>n</sub> f)(0).
 
@@ -306,7 +306,7 @@
 
 **Remember:** Lifting t(x) &gt; 0 to z<sup>N</sup> t(z) pairs off-circle roots into (r, 1/r̄), factoring t(x) = \|p(e<sup>ix</sup>)\|² immediately.
 
-*True by definition.* Rank \#4947. MSC 42A05 (Trigonometric polynomials, inequalities, extremal problems), 42A16. arXiv math.CA. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#2167. MSC 42A05 (Trigonometric polynomials, inequalities, extremal problems), 42A16. arXiv math.CA. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A real trigonometric polynomial t(x) = ∑<sub>n=−N</sub><sup>N</sup> c<sub>n</sub> e<sup>inx</sup> is strictly positive if t(x) &gt; 0 for all real x. Writing z = e<sup>ix</sup> lifts t to the Laurent polynomial w(z) = ∑ c<sub>n</sub> z<sup>n</sup>, so z<sup>N</sup> w(z) is an ordinary polynomial of degree 2N.
 
@@ -325,7 +325,7 @@
 
 **Remember:** Unit-mass Gaussian g(x) = exp(−πx²) obeys g′ = −2πxg, an ODE invariant under the Fourier transform.
 
-*True by definition.* Rank \#5039. MSC 42A38 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type). arXiv math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5771. MSC 42A38 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type). arXiv math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Gaussian of unit mass is g(x) = exp(−πx²), whose integral over ℝ is one. The Fourier transform used here is ĝ(ξ) = ∫g(x)exp(−2πixξ) dx.
 
@@ -341,7 +341,7 @@
 
 **Remember:** Independent ±1 signs r<sub>n</sub>(t) = sgn(sin(2<sup>n</sup> πt)) factor exponential moments, proving Khintchine's Lᵖ ≈ L² bound.
 
-*True by definition.* Rank \#5608. MSC 42A61 (Probabilistic methods for one variable harmonic analysis), 42C10, 40F05. arXiv math.CA, math.PR. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#7074. MSC 42A61 (Probabilistic methods for one variable harmonic analysis), 42C10, 40F05. arXiv math.CA, math.PR. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Rademacher functions on \[0, 1\] are r<sub>n</sub>(t) = sgn(sin(2<sup>n</sup> πt)) for n ≥ 1. Under Lebesgue measure they act as independent uniform ±1 random signs.
 
@@ -360,7 +360,7 @@
 
 **Remember:** Splitting frequencies into dyadic blocks lets α-Hölder energy beat 2<sup>j/2</sup> whenever α &gt; 1/2, forcing ∑\|f̂(n)\| &lt; ∞.
 
-*Rules out counterexamples.* Rank \#6763. MSC 42A20 (Convergence and absolute convergence of Fourier and trigonometric series), 42A16. arXiv math.CA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#8463. MSC 42A20 (Convergence and absolute convergence of Fourier and trigonometric series), 42A16. arXiv math.CA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A periodic function f belongs to the α-Hölder class Lip\_α (0 &lt; α ≤ 1) if \|f(x + h) − f(x)\| ≤ C\|h\|<sup>α</sup> for all x and h, and to the Wiener algebra A(𝕋) if its Fourier coefficients are absolutely summable: ∑<sub>n∈ℤ</sub> \|f̂(n)\| &lt; ∞.
 
@@ -379,7 +379,7 @@
 
 **Remember:** Monotonicity a<sub>n</sub> ↓ 0 makes differences a<sub>n</sub> − a<sub>n+1</sub> ≥ 0 telescope against bounded sums, forcing convergence.
 
-*Rules out counterexamples.* Rank \#9096. MSC 42A32 (Trigonometric series of special types (positive coefficients, monotonic coefficients, etc.)), 42A20, 40A05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Rules out counterexamples.* Rank \#7121. MSC 42A32 (Trigonometric series of special types (positive coefficients, monotonic coefficients, etc.)), 42A20, 40A05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A sequence of real coefficients (a<sub>n</sub>) is a monotone null sequence if a<sub>1</sub> ≥ a<sub>2</sub> ≥ ⋯ ≥ 0 and lim<sub>n→∞</sub> a<sub>n</sub> = 0. Summation by parts rewrites ∑<sub>k=1</sub><sup>n</sup> a<sub>k</sub> b<sub>k</sub> as a<sub>n</sub> B<sub>n</sub> + ∑<sub>k=1</sub><sup>n−1</sup> B<sub>k</sub> (a<sub>k</sub> − a<sub>k+1</sub>), where B<sub>k</sub> = ∑<sub>j=1</sub><sup>k</sup> b<sub>j</sub>.
 
@@ -398,7 +398,7 @@
 
 **Remember:** Capping frequencies at \|k\| ≤ n expresses P′ as a finite convolution against P, forcing ‖P′‖<sub>∞</sub> ≤ n‖P‖<sub>∞</sub>.
 
-*Rules out counterexamples.* Rank \#9187. MSC 42A05 (Trigonometric polynomials, inequalities, extremal problems), 41A17. arXiv math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Rules out counterexamples.* Rank \#9944. MSC 42A05 (Trigonometric polynomials, inequalities, extremal problems), 41A17. arXiv math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A trigonometric polynomial of degree at most n is a finite sum P(t) = ∑<sub>\|k\|≤n</sub> c<sub>k</sub> exp(ikt). Its Fourier spectrum is strictly confined to the integer band \[−n, n\].
 
@@ -417,7 +417,7 @@
 
 **Remember:** Requiring ∫\|f(x+t) − f(x)\|/\|t\| dt &lt; ∞ cancels 1/sin(t/2) in the Dirichlet kernel, giving pointwise convergence.
 
-*Rules out counterexamples.* Rank \#9658. MSC 42A20 (Convergence and absolute convergence of Fourier and trigonometric series), 26A15. arXiv math.CA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#7246. MSC 42A20 (Convergence and absolute convergence of Fourier and trigonometric series), 26A15. arXiv math.CA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A 2π-periodic integrable function f satisfies Dini's condition at x if (f(x + t) − f(x))/t is integrable on a neighborhood of t = 0. This is strictly stronger than continuity at x and holds for every Hölder-continuous function.
 
@@ -436,7 +436,7 @@
 
 **Remember:** Quantifying oscillation by ω(f, δ) = sup<sub>\|h\|≤δ</sub> ‖f(·+h) − f‖<sub>∞</sub> turns Jackson convolution into error ≤ C·ω(f, 1/n).
 
-*Makes the theorem clean to state or prove.* Rank \#9743. MSC 42A10 (Trigonometric approximation). arXiv math.CA, math.NA. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove.* Rank \#9050. MSC 42A10 (Trigonometric approximation). arXiv math.CA, math.NA. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** The modulus of continuity of a continuous 2π-periodic function f is ω(f, δ) = sup<sub>\|h\|≤δ</sub> ‖f(· + h) − f‖<sub>∞</sub> for δ &gt; 0. Subadditivity gives ω(f, λδ) ≤ (λ + 1)ω(f, δ) for all λ &gt; 0.
 
@@ -455,7 +455,7 @@
 
 **Remember:** Taking V<sub>n</sub> = 2F<sub>2n−1</sub> − F<sub>n−1</sub> fixes degree-n polynomials with L¹ norm ≤ 3, giving 4× near-best uniform error.
 
-*True by definition. Confidence: medium.* Rank \#11622. MSC 42A10 (Trigonometric approximation), 42A24. arXiv math.CA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition. Confidence: medium.* Rank \#8885. MSC 42A10 (Trigonometric approximation), 42A24. arXiv math.CA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The de la Vallée Poussin mean Vₙ averages the Fourier partial sums of orders n through 2n − 1. The Fejér mean Fₖ averages the partial sums of orders 0 through k, so Vₙ = 2F₂ₙ₋₁ − Fₙ₋₁.
 
@@ -471,7 +471,7 @@
 
 **Remember:** Zooming near a jump at t = 2Nx turns the Nth partial sum into a Riemann sum for the universal 9% overshoot.
 
-*Makes the theorem clean to state or prove.* Rank \#12392. MSC 42A20 (Convergence and absolute convergence of Fourier and trigonometric series). arXiv math.CA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#5995. MSC 42A20 (Convergence and absolute convergence of Fourier and trigonometric series). arXiv math.CA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Take the 2π-periodic square wave equal to 1 on (0, π) and −1 on (−π, 0), and the sum of its first N odd sine terms. The rescaled distance from the jump at 0 is t = 2Nx.
 
@@ -487,7 +487,7 @@
 
 **Remember:** Bounding x<sup>α</sup> ∂<sup>β</sup> f for all α, β is symmetric in x and ∂, making the Fourier transform a bijection on 𝒮(ℝⁿ).
 
-*Makes the theorem clean to state or prove.* Rank \#154. MSC 42B10 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type), 46F05, 43A15. arXiv math.CA, math.FA. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#448. MSC 42B10 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type), 46F05, 43A15. arXiv math.CA, math.FA. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** The Schwartz space 𝒮(ℝⁿ) consists of all smooth functions f on ℝⁿ such that x<sup>α</sup> ∂<sup>β</sup> f(x) is bounded for every pair of multi-indices α and β. These are the smooth functions decaying faster than any inverse polynomial along with all derivatives.
 
@@ -506,7 +506,7 @@
 
 **Remember:** Defining Mf(x) = sup avg<sub>B(x,r)</sub> \|f\| lets Vitali covering prove weak-(1,1) bounds and Lebesgue differentiation.
 
-*Makes the theorem clean to state or prove.* Rank \#252. MSC 42B25 (Maximal functions, Littlewood-Paley theory), 28A15, 47B92. arXiv math.CA, math.FA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#836. MSC 42B25 (Maximal functions, Littlewood-Paley theory), 28A15, 47B92. arXiv math.CA, math.FA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For locally integrable f on ℝᵈ, the Hardy–Littlewood maximal function is Mf(x) = sup<sub>r&gt;0</sub> (1/\|B(x, r)\|) ∫<sub>B(x,r)</sub> \|f(y)\| dy, the supremum of averages of \|f\| over all balls centered at x.
 
@@ -525,7 +525,7 @@
 
 **Remember:** Defining monic p<sub>n</sub> orthogonal to degree &lt; n lets self-adjoint x kill ⟨xp<sub>n</sub>, p<sub>k</sub>⟩ for k &lt; n − 1, leaving 3 terms.
 
-*True by definition. Confidence: medium.* Rank \#1225. MSC 42C05 (Orthogonal functions and polynomials, general theory of nontrigonometric harmonic analysis). arXiv math.CA. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition. Confidence: medium.* Rank \#1683. MSC 42C05 (Orthogonal functions and polynomials, general theory of nontrigonometric harmonic analysis). arXiv math.CA. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** Fix a positive measure μ on ℝ with infinite support and all moments finite, and put ⟨f,g⟩ = ∫fg dμ. The monic orthogonal polynomial pₙ has degree n, leading coefficient one, and zero inner product with every polynomial of lower degree.
 
@@ -541,7 +541,7 @@
 
 **Remember:** Requiring ∑\|⟨v, u<sub>j</sub>⟩\|² = ‖v‖² makes analysis isometric, so its adjoint reconstructs v = ∑⟨v, u<sub>j</sub>⟩u<sub>j</sub> directly.
 
-*True by definition.* Rank \#5710. MSC 42C15 (General harmonic expansions, frames). arXiv math.FA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6514. MSC 42C15 (General harmonic expansions, frames). arXiv math.FA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A countable family (uⱼ) in a Hilbert space is a Parseval frame if ∑ⱼ\|⟨v, uⱼ⟩\|² = ‖v‖² for every vector v, so the map from v to its coefficients ⟨v, uⱼ⟩ preserves lengths. The inner product is linear in its first argument.
 
@@ -557,7 +557,7 @@
 
 **Remember:** Testing p<sub>n</sub> against its sign-change linear factors forces n simple real roots inside the support of positive μ.
 
-*Rules out counterexamples.* Rank \#6860. MSC 42C05 (Orthogonal functions and polynomials, general theory of nontrigonometric harmonic analysis). arXiv math.CA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#4675. MSC 42C05 (Orthogonal functions and polynomials, general theory of nontrigonometric harmonic analysis). arXiv math.CA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Take a positive measure on ℝ with infinite support and all moments finite. A monic real polynomial P of degree n is orthogonal for this measure if ∫PQ = 0 for every polynomial Q of lower degree.
 
@@ -573,7 +573,7 @@
 
 **Remember:** Applying A = x − d/(2πdx) to exp(−πx²) multiplies by −i under the Fourier transform, giving eigenfunctions.
 
-*True by definition.* Rank \#9836. MSC 42C05 (Orthogonal functions and polynomials, general theory of nontrigonometric harmonic analysis), 42A38. arXiv math.CA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8630. MSC 42C05 (Orthogonal functions and polynomials, general theory of nontrigonometric harmonic analysis), 42A38. arXiv math.CA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The raising operator sends a function h to xh − h′/(2π). The Hermite function of degree n is the result of applying the raising operator n times to the Gaussian exp(−πx²), up to a constant factor.
 
@@ -589,7 +589,7 @@
 
 **Remember:** Requiring ∫x<sup>k</sup> ψ(x) dx = 0 for k &lt; M makes every shifted, dilated wavelet orthogonal to all degree &lt; M polynomials.
 
-*True by definition.* Rank \#10799. MSC 42C40 (Nontrigonometric harmonic analysis involving wavelets and other special systems). arXiv math.CA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#2146. MSC 42C40 (Nontrigonometric harmonic analysis involving wavelets and other special systems). arXiv math.CA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A compactly supported wavelet ψ has M vanishing moments if ∫xᵏψ(x) dx = 0 for k = 0, …, M − 1. So ψ has zero integral against every polynomial of degree below M.
 
@@ -605,7 +605,7 @@
 
 **Remember:** Writing P<sub>n</sub>(x) = (2<sup>n</sup> n!)⁻¹(d/dx)<sup>n</sup>\[(x²−1)<sup>n</sup>\] lets n integrations by parts kill every lower-degree polynomial.
 
-*True by definition.* Rank \#11279. MSC 42C05 (Orthogonal functions and polynomials, general theory of nontrigonometric harmonic analysis), 33C45. arXiv math.CA. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#6803. MSC 42C05 (Orthogonal functions and polynomials, general theory of nontrigonometric harmonic analysis), 33C45. arXiv math.CA. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Rodrigues' formula defines the nth Legendre polynomial on \[−1, 1\] by P<sub>n</sub>(x) = (1/(2<sup>n</sup> n!)) (d/dx)<sup>n</sup> \[(x² − 1)<sup>n</sup>\]. The factor (x² − 1)<sup>n</sup> and its first n − 1 derivatives all vanish at x = ±1.
 
@@ -624,7 +624,7 @@
 
 **Remember:** Extending the L²-isometric Fourier integral continuously from dense L¹ ∩ L² makes it unitary on all of L²(ℝ).
 
-*Makes the theorem clean to state or prove.* Rank \#85. MSC 42A38 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type), 46E30, 43A25. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#2251. MSC 42A38 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type), 46E30, 43A25. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** On the dense subspace L¹∩L² of L²(ℝ), the Fourier integral ∫f(x)exp(−2πixξ) dx converges and preserves the L² norm. The Fourier transform on L²(ℝ) is the unique continuous extension of this map to all of L²(ℝ).
 
@@ -642,7 +642,7 @@
 
 **Remember:** Multiplying f̂(ξ) by −i sgn(ξ) makes applying the Hilbert transform twice multiply by (±i)² = −1.
 
-*True by definition.* Rank \#550. MSC 42A50 (Conjugate functions, conjugate series, singular integrals), 42B10, 44A15. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#811. MSC 42A50 (Conjugate functions, conjugate series, singular integrals), 42B10, 44A15. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** On square-integrable functions on ℝ, the Hilbert transform H multiplies the Fourier transform by −i at positive frequencies and by i at negative frequencies.
 
@@ -660,7 +660,7 @@
 
 **Remember:** Bounding S\*f(x) = sup<sub>N</sub> \|S<sub>N</sub> f(x)\| on Lᵖ upgrades dense polynomial convergence to a.e. convergence on Lᵖ.
 
-*Makes the theorem clean to state or prove.* Rank \#942. MSC 42A20 (Convergence and absolute convergence of Fourier and trigonometric series), 42A50, 43A50. arXiv math.CA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#2739. MSC 42A20 (Convergence and absolute convergence of Fourier and trigonometric series), 42A50, 43A50. arXiv math.CA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Carleson maximal operator assigns to a periodic function f the pointwise supremum S\*f(x) = sup<sub>N ≥ 0</sub> \|S<sub>N</sub> f(x)\| of all partial sums of its Fourier series.
 
@@ -679,7 +679,7 @@
 
 **Remember:** Requiring \|F(z)\| ≤ Ce<sup>A\|z\|</sup> with F ∈ L²(ℝ) characterizes Fourier transforms of L² functions supported in \[−A, A\].
 
-*Makes the theorem clean to state or prove.* Rank \#2873. MSC 42A38 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type), 30D15, 32A15. arXiv math.CA, math.CV. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#6343. MSC 42A38 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type), 30D15, 32A15. arXiv math.CA, math.CV. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** An entire function F on ℂ has exponential type at most A if \|F(z)\| ≤ C exp(A\|z\|) for some constant C and all z ∈ ℂ. The Paley–Wiener space consists of such functions whose restriction to ℝ lies in L²(ℝ).
 
@@ -698,7 +698,7 @@
 
 **Remember:** Pairing f with its conjugate f̃ into a holomorphic disk function F makes ∫F<sup>2k</sup> = 0 prove ‖f̃‖<sub>2k</sub> ≤ C<sub>k</sub>‖f‖<sub>2k</sub>.
 
-*True by definition.* Rank \#2958. MSC 42A50 (Conjugate functions, conjugate series, singular integrals), 42A20. arXiv math.CA, math.CV. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#9686. MSC 42A50 (Conjugate functions, conjugate series, singular integrals), 42A20. arXiv math.CA, math.CV. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For a real trigonometric series f(θ) = a<sub>0</sub>/2 + ∑<sub>n=1</sub><sup>∞</sup> (a<sub>n</sub> cos nθ + b<sub>n</sub> sin nθ), its conjugate series f̃(θ) = ∑<sub>n=1</sub><sup>∞</sup> (a<sub>n</sub> sin nθ − b<sub>n</sub> cos nθ) is the imaginary part of the holomorphic power series F(z) = a<sub>0</sub>/2 + ∑<sub>n=1</sub><sup>∞</sup> (a<sub>n</sub> − ib<sub>n</sub>)z<sup>n</sup> on the unit disk.
 
@@ -717,7 +717,7 @@
 
 **Remember:** Positive-definite matrices \[f(x<sub>i</sub> − x<sub>j</sub>)\] plus continuity at 0 isolate Fourier transforms of positive measures.
 
-*Rules out counterexamples.* Rank \#3702. MSC 42A82 (Positive definite functions in one variable harmonic analysis), 43A35. arXiv math.FA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#6873. MSC 42A82 (Positive definite functions in one variable harmonic analysis), 43A35. arXiv math.FA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A function f from ℝ to ℂ is positive definite if the matrix \[f(xᵢ − xⱼ)\] is positive semidefinite for all real points x₁,…,xₙ. The class for this theorem also requires f to be continuous at 0.
 
@@ -735,7 +735,7 @@
 
 **Remember:** Bounding a multiplier's variation on each dyadic shell \[2<sup>j</sup>, 2<sup>j+1</sup>) guarantees Lᵖ boundedness (1 &lt; p &lt; ∞).
 
-*Rules out counterexamples.* Rank \#4529. MSC 42A45 (Multipliers in one variable harmonic analysis), 42A20. arXiv math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#12111. MSC 42A45 (Multipliers in one variable harmonic analysis), 42A20. arXiv math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A bounded symbol m on ℝ (or sequence on ℤ) satisfies the Marcinkiewicz condition if its total variation ∫<sub>2<sup>j</sup></sub><sup>{2</sup><sup>j+1</sup>} \|m′(ξ)\| dξ + ∫\_{−2<sup>j+1</sup>}<sup>−2<sup>j</sup></sup> \|m′(ξ)\| dξ (or discrete sum of \|m<sub>k+1</sub> − m<sub>k</sub>\|) is uniformly bounded across all dyadic intervals j ∈ ℤ.
 
@@ -754,7 +754,7 @@
 
 **Remember:** Integrating a trig series twice gives a continuous F whose zero Schwarz second derivative forces linearity.
 
-*Makes the theorem clean to state or prove.* Rank \#5964. MSC 42A63 (Uniqueness of trigonometric expansions, uniqueness of Fourier expansions, Riemann theory, localization), 42A20. arXiv math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#11761. MSC 42A63 (Uniqueness of trigonometric expansions, uniqueness of Fourier expansions, Riemann theory, localization), 42A20. arXiv math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A subset E ⊂ 𝕋 is a set of uniqueness (U-set) if every trigonometric series converging to 0 outside E has all coefficients zero. Riemann's auxiliary function F(x) = (a<sub>0</sub>/2)x² − ∑<sub>n≥1</sub> (a<sub>n</sub> cos nx + b<sub>n</sub> sin nx)/n² formally integrates the series twice.
 
@@ -773,7 +773,7 @@
 
 **Remember:** Keeping frequency shifts \|λ<sub>n</sub> − n\| ≤ L &lt; 1/4 bounds the perturbation norm below 1, preserving Riesz bases.
 
-*Rules out counterexamples.* Rank \#7133. MSC 42A65 (Completeness of sets of functions in one variable harmonic analysis), 42C15. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#12081. MSC 42A65 (Completeness of sets of functions in one variable harmonic analysis), 42C15. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A nonharmonic exponential system {e<sup>iλ<sub>n</sub> t</sup>}<sub>n∈ℤ</sub> on \[−π, π\] with real frequencies λ<sub>n</sub> satisfies Kadec's 1/4 condition if sup<sub>n∈ℤ</sub> \|λ<sub>n</sub> − n\| &lt; 1/4.
 
@@ -792,7 +792,7 @@
 
 **Remember:** Requiring Δ²a<sub>n</sub> ≥ 0 lets double summation by parts write ∑a<sub>n</sub> cos(nx) as a positive Fejér-kernel sum in L¹.
 
-*True by definition.* Rank \#7750. MSC 42A32 (Trigonometric series of special types (positive coefficients, monotonic coefficients, etc.)), 42A24. arXiv math.CA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#7476. MSC 42A32 (Trigonometric series of special types (positive coefficients, monotonic coefficients, etc.)), 42A24. arXiv math.CA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A null sequence (a<sub>n</sub>)<sub>n≥0</sub> with a<sub>n</sub> → 0 is convex if its second forward differences are nonnegative: Δ²a<sub>n</sub> = a<sub>n</sub> − 2a<sub>n+1</sub> + a<sub>n+2</sub> ≥ 0 for all n ≥ 0.
 
@@ -811,7 +811,7 @@
 
 **Remember:** Defining Bohr almost periodic functions as uniform limits of trig polynomials closes them under sums and products.
 
-*True by definition.* Rank \#7841. MSC 42A75 (Classical almost periodic functions, mean periodic functions), 43A60, 35B15. arXiv math.CA, math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#9317. MSC 42A75 (Classical almost periodic functions, mean periodic functions), 43A60, 35B15. arXiv math.CA, math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A complex function on ℝ is uniformly almost periodic if it is a uniform limit of trigonometric polynomials. A trigonometric polynomial is a finite sum of waves a·exp(iλx) with real λ.
 
@@ -829,7 +829,7 @@
 
 **Remember:** Splitting E\[Z\] at θE\[Z\] and applying Cauchy–Schwarz on the tail gives P(Z &gt; θE\[Z\]) ≥ (1−θ)²(E\[Z\])²/E\[Z²\].
 
-*True by definition.* Rank \#8507. MSC 42A61 (Probabilistic methods for one variable harmonic analysis), 42A55. arXiv math.CA, math.PR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#9818. MSC 42A61 (Probabilistic methods for one variable harmonic analysis), 42A55. arXiv math.CA, math.PR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a nonnegative random variable Z ≥ 0 with finite second moment and threshold 0 ≤ θ ≤ 1, decompose E\[Z\] = E\[Z · 1<sub>Z ≤ θE\[Z\]</sub>\] + E\[Z · 1<sub>Z &gt; θE\[Z\]</sub>\] into its below-threshold and upper-tail parts.
 
@@ -848,7 +848,7 @@
 
 **Remember:** Replacing f(x+a)−f(x) = 0 with f ∗ μ = 0 for a compactly supported μ lets exponential polynomials span f.
 
-*Makes the theorem clean to state or prove.* Rank \#10064. MSC 42A75 (Classical almost periodic functions, mean periodic functions), 42A85. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#12546. MSC 42A75 (Classical almost periodic functions, mean periodic functions), 42A85. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A continuous function f on ℝ is mean-periodic (Delsarte, 1935) if there exists a nonzero compactly supported signed Borel measure μ on ℝ such that the convolution f ∗ μ vanishes identically; ordinary a-periodicity is the case μ = δ<sub>a</sub> − δ<sub>0</sub>.
 
@@ -867,7 +867,7 @@
 
 **Remember:** Fourier series diagonalizes ℤ-convolution into multiplying by symbol m, fixing its L² operator norm at ‖m‖<sub>∞</sub>.
 
-*True by definition.* Rank \#10500. MSC 42A45 (Multipliers in one variable harmonic analysis), 42A16. arXiv math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#10784. MSC 42A45 (Multipliers in one variable harmonic analysis), 42A16. arXiv math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Laurent operator of a continuous function m on the circle acts on square-summable sequences indexed by ℤ by convolution with the Fourier coefficients of m. Under the Fourier series map it becomes multiplication by m.
 
@@ -885,7 +885,7 @@
 
 **Remember:** Tapering frequency cutoffs to (1 − (ξ/R)²)\_+<sup>δ</sup> adds \|x\|<sup>−1−δ</sup> kernel decay, keeping L¹ norms uniform.
 
-*Rules out counterexamples.* Rank \#10592. MSC 42A45 (Multipliers in one variable harmonic analysis), 42B08. arXiv math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#13188. MSC 42A45 (Multipliers in one variable harmonic analysis), 42B08. arXiv math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The Bochner–Riesz mean of order δ &gt; 0 at radius R multiplies the Fourier transform by the cutoff (1 − (ξ/R)²)₊ᵟ. This cutoff tapers to zero at \|ξ\| = R instead of jumping.
 
@@ -901,7 +901,7 @@
 
 **Remember:** Pairing f with shifted, modulated unit windows makes the STFT an isometry, so its adjoint V\* inverts it directly.
 
-*True by definition.* Rank \#11015. MSC 42A38 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type), 42C20. arXiv math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#10990. MSC 42A38 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type), 42C20. arXiv math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Fix a window g of norm one in L²(ℝ). The short-time Fourier transform Vf of a signal f is a function of time x and frequency ω. Its value is the inner product of f with g shifted by x and modulated by ω, and synthesis is the adjoint V\* of V.
 
@@ -919,7 +919,7 @@
 
 **Remember:** Geometric gaps n<sub>k+1</sub>/n<sub>k</sub> ≥ q &gt; 1 bound frequency collisions, making lacunary series obey Lᵖ ≈ L².
 
-*Rules out counterexamples.* Rank \#11458. MSC 42A55 (Lacunary series of trigonometric and other functions; Riesz products). arXiv math.CA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#11372. MSC 42A55 (Lacunary series of trigonometric and other functions; Riesz products). arXiv math.CA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An increasing sequence of positive integers (n<sub>k</sub>) has Hadamard gaps (is lacunary) if n<sub>k+1</sub>/n<sub>k</sub> ≥ q for a fixed constant q &gt; 1 and all k. A trigonometric series ∑(a<sub>k</sub> cos(n<sub>k</sub> x) + b<sub>k</sub> sin(n<sub>k</sub> x)) using only such frequencies is a lacunary Fourier series.
 
@@ -938,7 +938,7 @@
 
 **Remember:** Subtracting each high-average dyadic cube's mean yields zero-integral bad parts that center singular kernels.
 
-*True by definition.* Rank \#411. MSC 42B20 (Singular and oscillatory integrals (Calderón-Zygmund, etc.)), 42B25. arXiv math.CA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#3458. MSC 42B20 (Singular and oscillatory integrals (Calderón-Zygmund, etc.)), 42B25. arXiv math.CA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Calderón–Zygmund decomposition of an integrable f at height λ &gt; 0 takes the maximal dyadic cubes Q where the average of \|f\| exceeds λ. The bad part on Q equals f minus its average over Q on Q, and zero outside Q.
 
@@ -958,7 +958,7 @@
 
 **Remember:** Bounding sup<sub>Q</sub> avg<sub>Q</sub> \|f − avg<sub>Q</sub> f\| gives exponential tails and replaces L∞ as the dual of H¹.
 
-*Makes the theorem clean to state or prove.* Rank \#589. MSC 42B35 (Function spaces arising in harmonic analysis), 42B30, 30H35. arXiv math.CA, math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#1957. MSC 42B35 (Function spaces arising in harmonic analysis), 42B30, 30H35. arXiv math.CA, math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A locally integrable function f on ℝⁿ has bounded mean oscillation (f ∈ BMO) if ‖f‖<sub>BMO</sub> = sup<sub>Q</sub> (1/\|Q\|)∫<sub>Q</sub> \|f − avg<sub>Q</sub> f\| &lt; ∞ over all cubes Q, modulo additive constants.
 
@@ -977,7 +977,7 @@
 
 **Remember:** Relaxing Lᵖ bounds to tail bounds λᵖ\|{\|Tf\| &gt; λ}\| ≤ C‖f‖<sub>p</sub><sup>p</sup> catches endpoint operators for interpolation.
 
-*Makes the theorem clean to state or prove.* Rank \#1005. MSC 42B25 (Maximal functions, Littlewood-Paley theory), 46B70, 45P05. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#4500. MSC 42B25 (Maximal functions, Littlewood-Paley theory), 46B70, 45P05. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A sublinear operator T has weak type (p, p) if there is a constant C such that \|{\|Tf\| &gt; λ}\| ≤ (C‖f‖<sub>p</sub> / λ)<sup>p</sup> for every f ∈ Lᵖ and λ &gt; 0. This is strictly weaker than strong Lᵖ boundedness, since 1/x lies in weak L¹ on (0, 1) but not in L¹.
 
@@ -996,7 +996,7 @@
 
 **Remember:** Requiring ∫<sub>\|x\|&gt;2\|y\|</sub> \|K(x − y) − K(x)\| dx ≤ B pairs with zero-mean bad cubes to prove weak-(1,1) and Lᵖ bounds.
 
-*Makes the theorem clean to state or prove.* Rank \#1054. MSC 42B20 (Singular and oscillatory integrals (Calderón-Zygmund, etc.)). arXiv math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#7209. MSC 42B20 (Singular and oscillatory integrals (Calderón-Zygmund, etc.)). arXiv math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A convolution singular-integral kernel K on ℝⁿ satisfies Hörmander's condition if ∫<sub>\|x\|&gt;2\|y\|</sub> \|K(x − y) − K(x)\| dx ≤ B for one finite constant B and all y ≠ 0, replacing pointwise derivative estimates by an integrated difference bound.
 
@@ -1015,7 +1015,7 @@
 
 **Remember:** Defining ‖f‖<sub>H<sup>s</sup></sub> = ‖(1 + \|ξ\|²)<sup>s/2</sup>f̂‖<sub>2</sub> turns fractional derivatives and Sobolev embedding into Cauchy–Schwarz.
 
-*True by definition.* Rank \#1098. MSC 42B35 (Function spaces arising in harmonic analysis), 46E35, 42B37. arXiv math.CA, math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#4896. MSC 42B35 (Function spaces arising in harmonic analysis), 46E35, 42B37. arXiv math.CA, math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For any real s, the L² Bessel potential (Sobolev) space H<sup>s</sup>(ℝⁿ) consists of tempered distributions f whose norm ‖f‖<sub>H<sup>s</sup></sub> = ‖(1 + \|ξ\|²)<sup>s/2</sup>f̂(ξ)‖<sub>2</sub> is finite, matching the Fourier symbol of (I − Δ)<sup>s/2</sup>.
 
@@ -1034,7 +1034,7 @@
 
 **Remember:** Smooth dyadic bumps φ(2<sup>−j</sup>ξ) keep convolution kernels integrable, extending square-function bounds to all Lᵖ.
 
-*Rules out counterexamples.* Rank \#1419. MSC 42B25 (Maximal functions, Littlewood-Paley theory). arXiv math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#7487. MSC 42B25 (Maximal functions, Littlewood-Paley theory). arXiv math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A smooth Littlewood–Paley decomposition writes 1 = ∑<sub>j∈ℤ</sub> φ(2<sup>−j</sup>ξ) for ξ ≠ 0 using a smooth radial bump φ supported on 1/2 ≤ \|ξ\| ≤ 2, defining frequency blocks Δ<sub>j</sub> f by (Δ<sub>j</sub> f)̂ = φ(2<sup>−j</sup>ξ)f̂ and square function S(f) = (∑\|Δ<sub>j</sub> f\|²)<sup>1/2</sup>.
 
@@ -1053,7 +1053,7 @@
 
 **Remember:** Defining R<sub>j</sub> via Fourier multiplier −iξ<sub>j</sub>/\|ξ\| gives ∂<sub>i</sub>∂<sub>j</sub> u = −R<sub>i</sub> R<sub>j</sub> Δu, bounding every second derivative by Δu.
 
-*True by definition. Confidence: medium.* Rank \#1851. MSC 42B20 (Singular and oscillatory integrals (Calderón-Zygmund, etc.)), 35J05. arXiv math.CA, math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition. Confidence: medium.* Rank \#2853. MSC 42B20 (Singular and oscillatory integrals (Calderón-Zygmund, etc.)), 35J05. arXiv math.CA, math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The j-th Riesz transform Rⱼ on square-integrable functions on ℝⁿ multiplies the Fourier transform by −iξⱼ/\|ξ\| for ξ ≠ 0, a multiplier of size at most one.
 
@@ -1071,7 +1071,7 @@
 
 **Remember:** Requiring \|ξ\|<sup>\|α\|</sup>\|∂<sup>α</sup> m(ξ)\| ≤ C to order ⌊n/2⌋ + 1 gives Hörmander kernel decay and Lᵖ multiplier bounds.
 
-*Makes the theorem clean to state or prove.* Rank \#1918. MSC 42B15 (Multipliers for harmonic analysis in several variables). arXiv math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#9622. MSC 42B15 (Multipliers for harmonic analysis in several variables). arXiv math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A bounded function m on ℝⁿ \\ {0} satisfies the Mikhlin multiplier condition if \|ξ\|<sup>\|α\|</sup>\|∂<sup>α</sup> m(ξ)\| ≤ C for all multi-indices \|α\| ≤ ⌊n/2⌋ + 1. This scale-invariant bound controls derivatives relative to frequency radius \|ξ\|.
 
@@ -1090,7 +1090,7 @@
 
 **Remember:** Zero-mean interval atoms cancel the 1/x Hilbert tail to 1/x², making the Hilbert transform map H¹ into L¹.
 
-*Rules out counterexamples.* Rank \#3057. MSC 42B30 (H<sup>p-spaces</sup>), 42A50. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Rules out counterexamples.* Rank \#8985. MSC 42B30 (H<sup>p-spaces</sup>), 42A50. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** An atom on ℝ is a function supported in a bounded interval I, bounded by 1/\|I\|, and of integral zero. Atomic H¹ consists of the sums ∑cⱼaⱼ of atoms aⱼ with ∑\|cⱼ\| &lt; ∞. Its norm is the infimum of ∑\|cⱼ\| over all such ways to write the function.
 
@@ -1106,7 +1106,7 @@
 
 **Remember:** Nonzero det Hess φ(x<sub>0</sub>) lets Morse's lemma turn ∫a e<sup>iλφ</sup> into a Gaussian integral decaying as λ<sup>−n/2</sup>.
 
-*Rules out counterexamples.* Rank \#3152. MSC 42B20 (Singular and oscillatory integrals (Calderón-Zygmund, etc.)), 41A60. arXiv math.CA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#7754. MSC 42B20 (Singular and oscillatory integrals (Calderón-Zygmund, etc.)), 41A60. arXiv math.CA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A critical point x<sub>0</sub> of a smooth real phase φ on ℝⁿ (where ∇φ(x<sub>0</sub>) = 0) is nondegenerate if its Hessian determinant det Hess φ(x<sub>0</sub>) ≠ 0. Away from critical points, integration by parts gives rapid decay.
 
@@ -1125,7 +1125,7 @@
 
 **Remember:** Bounding ‖T<sub>j</sub>\* T<sub>k</sub>‖, ‖T<sub>j</sub> T<sub>k</sub>\*‖ ≤ A(j − k)² with ∑A &lt; ∞ bounds ‖∑T<sub>j</sub>‖ ≤ ∑A without strict orthogonality.
 
-*Makes the theorem clean to state or prove.* Rank \#3222. MSC 42B20 (Singular and oscillatory integrals (Calderón-Zygmund, etc.)), 47A30. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#7644. MSC 42B20 (Singular and oscillatory integrals (Calderón-Zygmund, etc.)), 47A30. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A family of bounded Hilbert-space operators (T<sub>j</sub>)<sub>j∈ℤ</sub> is almost orthogonal with summable envelope A if max(‖T<sub>j</sub>\* T<sub>k</sub>‖, ‖T<sub>j</sub> T<sub>k</sub>\*‖) ≤ A(j − k)² for all j, k and M = ∑<sub>m∈ℤ</sub> A(m) &lt; ∞.
 
@@ -1144,7 +1144,7 @@
 
 **Remember:** Splitting I\_α f = c\|x\|<sup>α−n</sup> ∗ f at radius R balances Mf and ‖f‖<sub>p</sub> to prove the sharp Lᵖ → L<sup>q</sup> Sobolev gain.
 
-*True by definition.* Rank \#3778. MSC 42B20 (Singular and oscillatory integrals (Calderón-Zygmund, etc.)), 46E35, 45P05. arXiv math.CA, math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#5042. MSC 42B20 (Singular and oscillatory integrals (Calderón-Zygmund, etc.)), 46E35, 45P05. arXiv math.CA, math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For 0 &lt; α &lt; n, the Riesz potential of order α on ℝⁿ is I\_α f(x) = c<sub>n,α</sub> ∫f(y)\|x − y\|<sup>α−n</sup> dy, corresponding on the Fourier side to the fractional inverse Laplacian (−Δ)<sup>−α/2</sup> with multiplier (2π\|ξ\|)<sup>−α</sup>.
 
@@ -1163,7 +1163,7 @@
 
 **Remember:** Bounding avg<sub>Q</sub>(w)·avg<sub>Q</sub>(w<sup>−1/(p−1)</sup>)<sup>p−1</sup> across all cubes Q is exact for weighted weak-(p,p) maximal bounds.
 
-*Makes the theorem clean to state or prove.* Rank \#6066. MSC 42B25 (Maximal functions, Littlewood-Paley theory). arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove.* Rank \#9342. MSC 42B25 (Maximal functions, Littlewood-Paley theory). arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** Let avg<sub>Q</sub>(g) be the average of g over a cube Q, and let w be a positive locally integrable weight on ℝⁿ. For 1 &lt; p &lt; ∞, w is in Aₚ if avg<sub>Q</sub>(w)·avg<sub>Q</sub>(w⁻¹ᐟ⁽ᵖ⁻¹⁾)ᵖ⁻¹ ≤ C for every cube Q, with one finite C. It is in A₁ if avg<sub>Q</sub>(w) ≤ C·w(x) for almost every x in every cube Q.
 
@@ -1182,7 +1182,7 @@
 
 **Remember:** Disjoint dyadic rings 2<sup>j</sup> ≤ \|ξ\| &lt; 2<sup>j+1</sup> make Plancherel equate ‖(∑\|f<sub>j</sub>\|²)<sup>1/2</sup>‖<sub>2</sub> = ‖f‖<sub>2</sub>.
 
-*True by definition.* Rank \#6158. MSC 42B25 (Maximal functions, Littlewood-Paley theory). arXiv math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#11454. MSC 42B25 (Maximal functions, Littlewood-Paley theory). arXiv math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For f ∈ L²(ℝᵈ) and each integer j, let fⱼ keep the frequencies of f in the ring 2ʲ ≤ \|ξ\| &lt; 2ʲ⁺¹. That is, the Fourier transform of fⱼ equals that of f on the ring and is zero elsewhere. The dyadic square function of f is (∑ⱼ\|fⱼ\|²)¹ᐟ².
 
@@ -1198,7 +1198,7 @@
 
 **Remember:** Overlapping dyadic cubes are nested, so maximal high-average cubes are disjoint and give weak-L¹ constant 1.
 
-*True by definition. Confidence: medium.* Rank \#7934. MSC 42B25 (Maximal functions, Littlewood-Paley theory). arXiv math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition. Confidence: medium.* Rank \#10631. MSC 42B25 (Maximal functions, Littlewood-Paley theory). arXiv math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A dyadic cube is a half-open cube with side 2ᵏ and corner in 2ᵏℤⁿ, for an integer k. The dyadic maximal function of f takes, at each point, the supremum of the averages of \|f\| over the dyadic cubes containing it.
 
@@ -1214,7 +1214,7 @@
 
 **Remember:** Localizing BMO via f<sup>\#</sup>(x) = sup<sub>Q∋x</sub> avg<sub>Q</sub> \|f − avg<sub>Q</sub> f\| bounds ‖f‖<sub>p</sub> and controls singular integrals pointwise.
 
-*Makes the theorem clean to state or prove.* Rank \#8031. MSC 42B25 (Maximal functions, Littlewood-Paley theory), 42B35. arXiv math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#3802. MSC 42B25 (Maximal functions, Littlewood-Paley theory), 42B35. arXiv math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For locally integrable f on ℝⁿ, the Fefferman–Stein sharp maximal function is f<sup>\#</sup>(x) = sup<sub>Q∋x</sub> (1/\|Q\|)∫<sub>Q</sub> \|f(y) − avg<sub>Q</sub> f\| dy, so f ∈ BMO precisely when f<sup>\#</sup> ∈ L∞.
 
@@ -1233,7 +1233,7 @@
 
 **Remember:** Bounding \|{sup\|T<sub>n</sub> f\| &gt; λ}\| ≤ C‖f‖<sub>1</sub>/λ controls all n at once, transferring a.e. convergence from dense sets to L¹.
 
-*Makes the theorem clean to state or prove.* Rank \#8593. MSC 42B25 (Maximal functions, Littlewood-Paley theory). arXiv math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#11092. MSC 42B25 (Maximal functions, Littlewood-Paley theory). arXiv math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The maximal operator of a sequence of linear operators Tₙ takes, at each point, the supremum of \|Tₙf\| over n. It has a weak L¹ bound if, for one constant C, the set where it exceeds λ has measure at most C‖f‖₁/λ. This must hold for every integrable f and every λ &gt; 0.
 
@@ -1251,7 +1251,7 @@
 
 **Remember:** Allowing L² tails ≤ ε outside T and ≤ δ outside Ω turns Cauchy–Schwarz on cutoffs into \|T\|\|Ω\| ≥ (1 − ε − δ)².
 
-*Makes the theorem clean to state or prove.* Rank \#12048. MSC 42B10 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type). arXiv math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#12353. MSC 42B10 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type). arXiv math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A square-integrable signal on ℝᵈ is ε-concentrated on a measurable set T if its L² norm outside T is at most ε times its total norm.
 
@@ -1269,7 +1269,7 @@
 
 **Remember:** Setting W<sub>j</sub> = V<sub>j+1</sub> ⊖ V<sub>j</sub> inside nested subspaces V<sub>j</sub> makes detail scales automatically orthogonal and complete.
 
-*True by definition.* Rank \#1481. MSC 42C40 (Nontrigonometric harmonic analysis involving wavelets and other special systems). arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#4067. MSC 42C40 (Nontrigonometric harmonic analysis involving wavelets and other special systems). arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Let (Vⱼ)ⱼ∈ℤ be increasing closed subspaces of a Hilbert space with dense union and intersection {0}. The detail space Wⱼ is the orthogonal complement of Vⱼ inside Vⱼ₊₁.
 
@@ -1287,7 +1287,7 @@
 
 **Remember:** Log-integrability ∫log w &gt; −∞ matches ∑\|α<sub>n</sub>\|² &lt; ∞, marking exactly when analytic polynomials fail to span L²(μ).
 
-*Rules out counterexamples.* Rank \#3873. MSC 42C30 (Completeness of sets of functions in nontrigonometric harmonic analysis), 42C05, 42A70. arXiv math.CA, math.SP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#9386. MSC 42C30 (Completeness of sets of functions in nontrigonometric harmonic analysis), 42C05, 42A70. arXiv math.CA, math.SP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a nontrivial probability measure dμ = w(θ)dθ/(2π) + dμ<sub>s</sub> on the unit circle, Szegő's condition requires that the absolutely continuous density satisfies ∫<sub>0</sub><sup>2π</sup> log w(θ) dθ &gt; −∞.
 
@@ -1306,7 +1306,7 @@
 
 **Remember:** Weighting ∑\|c<sub>n</sub>\|² by (log n)² controls binary-tree partial-sum splits via Cauchy–Schwarz, giving a.e. convergence.
 
-*Rules out counterexamples.* Rank \#5293. MSC 42C25 (Uniqueness and localization for orthogonal series), 42C15. arXiv math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#11964. MSC 42C25 (Uniqueness and localization for orthogonal series), 42C15. arXiv math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Rademacher–Menshov condition on an orthogonal series ∑ c<sub>n</sub> φ<sub>n</sub> in L² requires weighted square-summability ∑<sub>n=2</sub><sup>∞</sup> \|c<sub>n</sub>\|² (log n)² &lt; ∞.
 
@@ -1325,7 +1325,7 @@
 
 **Remember:** Reversing coefficients via Φ<sub>n</sub>\*(z) = z<sup>n</sup> Φ̄<sub>n</sub>(1/z̄) reduces circle orthogonality to Φ<sub>n+1</sub> = zΦ<sub>n</sub> − ᾱ<sub>n</sub> Φ<sub>n</sub>\*.
 
-*True by definition.* Rank \#5390. MSC 42C05 (Orthogonal functions and polynomials, general theory of nontrigonometric harmonic analysis), 42A70. arXiv math.CA, math.SP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#10471. MSC 42C05 (Orthogonal functions and polynomials, general theory of nontrigonometric harmonic analysis), 42A70. arXiv math.CA, math.SP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Given the monic orthogonal polynomial Φ<sub>n</sub>(z) of degree n for a nontrivial probability measure μ on the unit circle, its reversed polynomial is Φ<sub>n</sub>\*(z) = z<sup>n</sup> Φ̄<sub>n</sub>(1/z̄) (reversing and conjugating the coefficients), and α<sub>n</sub> = −Φ̄<sub>n+1</sub>(0) is the nth Verblunsky (reflection) coefficient.
 
@@ -1344,7 +1344,7 @@
 
 **Remember:** Splitting one filter into a dual pair ∑a<sub>n</sub> ã<sub>n+2m</sub> = 2δ<sub>m,0</sub> unlocks symmetric compactly supported wavelets.
 
-*True by definition.* Rank \#8125. MSC 42C40 (Nontrigonometric harmonic analysis involving wavelets and other special systems), 42C15. arXiv math.CA, math.NA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#10831. MSC 42C40 (Nontrigonometric harmonic analysis involving wavelets and other special systems), 42C15. arXiv math.CA, math.NA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A biorthogonal wavelet system pairs two distinct scaling functions φ, φ̃ (and wavelets ψ, ψ̃) generating dual multiresolution analyses whose finite filter masks (a<sub>n</sub>), (ã<sub>n</sub>) satisfy the cross-orthogonality condition ∑<sub>n∈ℤ</sub> a<sub>n</sub> ã<sub>n+2m</sub> = 2δ<sub>m,0</sub>.
 
@@ -1363,7 +1363,7 @@
 
 **Remember:** Requiring c∑\|a<sub>n</sub>\|² ≤ ‖∑a<sub>n</sub> x<sub>n</sub>‖² ≤ C∑\|a<sub>n</sub>\|² makes (x<sub>n</sub>) a bounded invertible image of an orthonormal basis.
 
-*Makes the theorem clean to state or prove.* Rank \#8691. MSC 42C15 (General harmonic expansions, frames), 42C30, 46C05. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#9629. MSC 42C15 (General harmonic expansions, frames), 42C30, 46C05. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A complete sequence (x<sub>n</sub>) in a Hilbert space H is a Riesz basis if there exist constants 0 &lt; c ≤ C &lt; ∞ such that c∑\|a<sub>n</sub>\|² ≤ ‖∑a<sub>n</sub> x<sub>n</sub>‖² ≤ C∑\|a<sub>n</sub>\|² for all finite scalar sequences (a<sub>n</sub>).
 
@@ -1382,7 +1382,7 @@
 
 **Remember:** Requiring ∫\|ψ̂(ω)\|²/\|ω\| dω &lt; ∞ weights all frequencies equally over scales, so the adjoint inverts the transform.
 
-*Rules out counterexamples.* Rank \#8797. MSC 42C40 (Nontrigonometric harmonic analysis involving wavelets and other special systems), 43A32, 44A05. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#6925. MSC 42C40 (Nontrigonometric harmonic analysis involving wavelets and other special systems), 43A32, 44A05. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A nonzero real ψ ∈ L²(ℝ) is admissible if ∫\|ψ̂(ω)\|²/\|ω\| dω is finite. The wavelet coefficient of a signal f at position b and scale a &gt; 0 is the inner product of f with a⁻¹ᐟ²ψ((t−b)/a).
 
@@ -1400,7 +1400,7 @@
 
 **Remember:** Requiring φ(x) = 2∑h<sub>k</sub> φ(2x − k) turns MRA orthogonality into the filter law \|m<sub>0</sub>(ξ)\|² + \|m<sub>0</sub>(ξ + 1/2)\|² = 1.
 
-*True by definition.* Rank \#8877. MSC 42C40 (Nontrigonometric harmonic analysis involving wavelets and other special systems). arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#11817. MSC 42C40 (Nontrigonometric harmonic analysis involving wavelets and other special systems). arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A scaling function φ ∈ L²(ℝ) is refinable with mask (h<sub>k</sub>) if it obeys the two-scale dilation equation φ(x) = 2∑h<sub>k</sub> φ(2x − k), or equivalently φ̂(2ξ) = m<sub>0</sub>(ξ)φ̂(ξ) where m<sub>0</sub>(ξ) = ∑h<sub>k</sub> exp(−2πikξ) is its frequency mask.
 
@@ -1419,7 +1419,7 @@
 
 **Remember:** The spectral measure ρ of tridiagonal J at e<sub>1</sub> sends p<sub>n</sub>(J)e<sub>1</sub> = e<sub>n+1</sub> to an orthonormal L²(ρ) basis.
 
-*True by definition.* Rank \#9452. MSC 42C05 (Orthogonal functions and polynomials, general theory of nontrigonometric harmonic analysis), 47B36. arXiv math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#10075. MSC 42C05 (Orthogonal functions and polynomials, general theory of nontrigonometric harmonic analysis), 47B36. arXiv math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Let J be a self-adjoint tridiagonal operator on ℓ² of the positive integers, with positive off-diagonal entries and every coordinate vector eₙ in its domain. Its spectral measure ρ at e₁ gives each Borel set B the mass ‖1<sub>B</sub>(J)e₁‖², so that ∫p·q̄ dρ = ⟨p(J)e₁, q(J)e₁⟩ for polynomials p and q.
 
@@ -1437,7 +1437,7 @@
 
 **Remember:** Transforming f(x + t/2)f̄(x − t/2) in t yields a phase-space density with \|f\|² and \|f̂\|² marginals and Moyal's law.
 
-*True by definition.* Rank \#11087. MSC 42C20 (Other transformations of harmonic type), 42A38, 44A30. arXiv math.CA, math-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#8304. MSC 42C20 (Other transformations of harmonic type), 42A38, 44A30. arXiv math.CA, math-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Wigner distribution of f ∈ L²(ℝ) is W<sub>f</sub>(x, ξ) = ∫f(x + t/2)f̄(x − t/2)exp(−2πitξ) dt. It is real-valued because reversing t conjugates the integrand.
 
@@ -1456,7 +1456,7 @@
 
 **Remember:** Because the Gabor frame operator S commutes with lattice shifts, S⁻¹g generates the canonical dual frame.
 
-*True by definition.* Rank \#11782. MSC 42C15 (General harmonic expansions, frames). arXiv math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#11662. MSC 42C15 (General harmonic expansions, frames). arXiv math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Gabor frame is a family of shifts gⱼ of one window g along a lattice of time–frequency shifts that satisfies the frame bounds. The frame bounds are A‖f‖² ≤ ∑ⱼ\|⟨f,gⱼ⟩\|² ≤ B‖f‖² for every f in L², with fixed 0 &lt; A ≤ B &lt; ∞. Its canonical dual is the family S⁻¹gⱼ, where Sf = ∑ⱼ⟨f,gⱼ⟩gⱼ is the frame operator.
 
@@ -1472,7 +1472,7 @@
 
 **Remember:** The unitary Zak transform diagonalizes integer Gabor shifts by Zg, so any continuous zero kills the frame.
 
-*Rules out counterexamples.* Rank \#12093. MSC 42C15 (General harmonic expansions, frames), 42C40. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Rules out counterexamples.* Rank \#11702. MSC 42C15 (General harmonic expansions, frames), 42C40. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Zak transform of g ∈ L²(ℝ) is Zg(x,ω) = ∑ₖ g(x−k)exp(2πikω), a square-integrable function on the unit square. The integer shifts g(t−m)exp(2πint) form a Gabor frame if the sum of \|⟨f, g(t−m)exp(2πint)⟩\|² lies between fixed positive multiples of ‖f‖² for every f.
 
@@ -1488,7 +1488,7 @@
 
 **Remember:** Reading Walsh functions as characters of binary sequences (ℤ/2)<sup>ℕ</sup> makes translation invariance force orthogonality.
 
-*True by definition. Confidence: medium.* Rank \#12514. MSC 42C10 (Fourier series in special orthogonal functions (Legendre polynomials, Walsh functions, etc.)), 43A40. arXiv math.CA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition. Confidence: medium.* Rank \#6271. MSC 42C10 (Fourier series in special orthogonal functions (Legendre polynomials, Walsh functions, etc.)), 43A40. arXiv math.CA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let 𝔻 be the group of infinite binary sequences under digitwise addition modulo two, with the product measure of fair digits. The Walsh functions are its characters, the continuous homomorphisms to the unit circle, read on \[0,1) through binary expansion.
 
@@ -1504,7 +1504,7 @@
 
 **Remember:** Requiring every two-part split of measurement vectors to contain a spanning half prevents ± ambiguity in \|⟨φ, x⟩\|.
 
-*Rules out counterexamples.* Rank \#12853. MSC 42C15 (General harmonic expansions, frames), 94A12. arXiv cs.LG, math.FA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#11426. MSC 42C15 (General harmonic expansions, frames), 94A12. arXiv cs.LG, math.FA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A family of measurement vectors in ℝⁿ has the complement property if, for every split of the family into two parts, at least one part spans ℝⁿ.
 
@@ -1523,7 +1523,7 @@
 
 **Remember:** Decay \|μ̂(ξ)\| ≤ C(1 + \|ξ\|)<sup>−s/2</sup> with s &gt; 1/2 puts μ̂² in L², giving E + E an L² density and positive length.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#12774. MSC 42A38 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type), 28A80. arXiv math.CA. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Rules out counterexamples. Confidence: medium.* Rank \#12864. MSC 42A38 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type), 28A80. arXiv math.CA. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Fourier dimension of a compact set E ⊂ ℝ is the supremum of the s ∈ \[0,1\] with the following property. Some probability measure μ on E has \|μ̂(ξ)\| ≤ C(1+\|ξ\|)⁻ˢᐟ² for all real ξ, with a finite C.
 
@@ -1539,7 +1539,7 @@
 
 **Remember:** Counting \|a + b − c − d\| ≤ 1/H matches a bandlimited Fejér majorant, bounding ∫\|∑e<sup>iav</sup>\|⁴ on length-H intervals.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12803. MSC 42A05 (Trigonometric polynomials, inequalities, extremal problems), 11B30. arXiv math.CA, math.NT. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12533. MSC 42A05 (Trigonometric polynomials, inequalities, extremal problems), 11B30. arXiv math.CA, math.NT. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Let W be a finite set of real numbers and η &gt; 0. The additive energy of W at scale η is the number of ordered quadruples (a,b,c,d) in W⁴ with \|a+b−c−d\| ≤ η.
 
@@ -1557,7 +1557,7 @@
 
 **Remember:** Testing a standard kernel operator only on 1 (T(1), T\*(1) ∈ BMO) plus weak boundedness proves L² boundedness.
 
-*Makes the theorem clean to state or prove.* Rank \#4927. MSC 42B20 (Singular and oscillatory integrals (Calderón-Zygmund, etc.)), 42B35. arXiv math.CA. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#12924. MSC 42B20 (Singular and oscillatory integrals (Calderón-Zygmund, etc.)), 42B35. arXiv math.CA. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** A continuous operator T from Schwartz functions to distributions with a Calderón–Zygmund standard kernel satisfies the T(1) hypotheses if T(1) ∈ BMO, T\*(1) ∈ BMO, and T satisfies the scale-invariant weak boundedness property on bump functions.
 
@@ -1576,7 +1576,7 @@
 
 **Remember:** Nonzero curvature makes surface transforms decay as \|x\|<sup>−(n−1)/2</sup>, allowing Lᵖ Fourier restriction to S<sup>n−1</sup>.
 
-*Rules out counterexamples.* Rank \#5019. MSC 42B10 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type), 42B20. arXiv math.CA. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#13057. MSC 42B10 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type), 42B20. arXiv math.CA. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A smooth hypersurface S ⊂ ℝⁿ has nonvanishing Gaussian curvature if its second fundamental form is invertible at every point, so its phase function has nondegenerate critical points in every normal direction.
 
@@ -1595,7 +1595,7 @@
 
 **Remember:** Requiring μ(T(B)) ≤ C\|B\| on tents over every boundary ball B is exact for the Poisson extension to map Lᵖ → Lᵖ(μ).
 
-*Makes the theorem clean to state or prove.* Rank \#6533. MSC 42B30 (H<sup>p-spaces</sup>), 42B25. arXiv math.CA, math.CV. Level 4: research. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove.* Rank \#12114. MSC 42B30 (H<sup>p-spaces</sup>), 42B25. arXiv math.CA, math.CV. Level 4: research. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A positive Borel measure μ on the upper half-space ℝ₊<sup>n+1</sup> is a Carleson measure if μ(T(B)) ≤ C\|B\| for one constant C and every boundary ball B ⊂ ℝⁿ, where T(B) = B × (0, radius(B)) is the tent box above B.
 
@@ -1614,7 +1614,7 @@
 
 **Remember:** Weighting dyadic blocks by 2<sup>js</sup>‖Δ<sub>j</sub> f‖<sub>p</sub> in ℓ<sup>q</sup> unifies Hölder, Zygmund, and Sobolev spaces under one scale.
 
-*Makes the theorem clean to state or prove.* Rank \#7538. MSC 42B35 (Function spaces arising in harmonic analysis), 60L40. arXiv math.CA, math.AP. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#8909. MSC 42B35 (Function spaces arising in harmonic analysis), 60L40. arXiv math.CA, math.AP. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Using a smooth Littlewood–Paley partition Δ<sub>j</sub> on dyadic frequencies 2<sup>j</sup> (and low-frequency block S<sub>0</sub>), the Besov space B<sup>s</sup><sub>p,q</sub>(ℝⁿ) consists of tempered distributions with finite norm ‖S<sub>0</sub> f‖<sub>p</sub> + (∑<sub>j≥0</sub> (2<sup>js</sup>‖Δ<sub>j</sub> f‖<sub>p</sub>)<sup>q</sup>)<sup>1/q</sup>.
 
@@ -1633,7 +1633,7 @@
 
 **Remember:** Splitting fg = T<sub>f</sub> g + T<sub>g</sub> f + R(f, g) into low×high and high×high dyadic bands linearizes nonlinear PDE products.
 
-*True by definition.* Rank \#7625. MSC 42B37 (Harmonic analysis and PDEs), 42B35. arXiv math.AP, math.CA. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#13459. MSC 42B37 (Harmonic analysis and PDEs), 42B35. arXiv math.AP, math.CA. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** With Littlewood–Paley blocks Δ<sub>j</sub> and low-frequency partial sums S<sub>j−2</sub> = ∑<sub>k≤j−2</sub> Δ<sub>k</sub>, Bony's paraproduct is T<sub>f</sub> g = ∑j (S{j−2}f)(Δ<sub>j</sub> g), splitting any product as fg = T<sub>f</sub> g + T<sub>g</sub> f + R(f, g) where R sums comparable frequencies.
 
@@ -1652,7 +1652,7 @@
 
 **Remember:** Inner products of L\*-waves on E are Fourier coefficients of the L-tiling count, equating tilings with spectra.
 
-*Makes the theorem clean to state or prove.* Rank \#12402. MSC 42B10 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type), 42B05. arXiv math.CA. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#13394. MSC 42B10 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type), 42B05. arXiv math.CA. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The dual lattice L\* of a full-rank lattice L ⊂ ℝᵈ consists of the ξ with ξ·v ∈ ℤ for all v ∈ L. L\* is a spectrum of a set E if the waves exp(2πiξ·x), ξ ∈ L\*, form an orthogonal basis of L²(E). E tiles by L if almost every point lies in exactly one translate E + v, v ∈ L.
 
@@ -1670,7 +1670,7 @@
 
 **Remember:** A self-dual Gaussian window exp(−π\|t\|²) makes the Fourier transform rotate (x, ξ), preserving joint Lᵖ norms.
 
-*True by definition.* Rank \#13122. MSC 42B35 (Function spaces arising in harmonic analysis), 42A38. arXiv math.CA. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#13443. MSC 42B35 (Function spaces arising in harmonic analysis), 42A38. arXiv math.CA. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** With waves exp(−2πix·ξ), take the Gaussian window g(x) = exp(−π\|x\|²), which the Fourier transform leaves unchanged. Multiply f by the window translated by x, and take the Fourier transform of the product at ξ. The modulation norm of f is the Lᵖ norm of these values over all positions x and frequencies ξ together.
 
@@ -1688,7 +1688,7 @@
 
 **Remember:** Unitaries intertwining time–frequency shifts by symplectic S carry Gabor frame bounds directly to S-sheared grids.
 
-*True by definition.* Rank \#12966. MSC 42C15 (General harmonic expansions, frames). arXiv math.CA. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#13296. MSC 42C15 (General harmonic expansions, frames). arXiv math.CA. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let π(z) be the time–frequency shift by z = (x, ξ), and let S be a symplectic linear map of ℝ²ᵈ. A metaplectic operator for S is a unitary U on L² with Uπ(z)U⁻¹ = c(z)π(Sz) for every z, where \|c(z)\| = 1. A family of vectors hⱼ has frame bounds A and B if A‖f‖² ≤ ∑ⱼ\|⟨f,hⱼ⟩\|² ≤ B‖f‖² for every f.
 

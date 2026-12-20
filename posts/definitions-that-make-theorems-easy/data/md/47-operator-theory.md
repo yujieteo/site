@@ -2,7 +2,7 @@
 
 **Remember:** Defining ‖T‖ = sup{‖Tx‖ : ‖x‖ ≤ 1} makes ‖ST‖ ≤ ‖S‖‖T‖ immediate and turns B(X) into a normed algebra.
 
-*True by definition.* Rank \#936. MSC 47A30 (Norms (inequalities, more than one norm, etc.) of linear operators), 46B28, 47L05. arXiv math.FA. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#67. MSC 47A30 (Norms (inequalities, more than one norm, etc.) of linear operators), 46B28, 47L05. arXiv math.FA. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The operator norm of a bounded linear operator T : X → Y between normed spaces is ‖T‖ = sup{‖Tx‖<sub>Y</sub> : ‖x‖<sub>X</sub> ≤ 1}, the smallest constant M ≥ 0 with ‖Tx‖<sub>Y</sub> ≤ M‖x‖<sub>X</sub> for all x.
 
@@ -20,7 +20,7 @@
 
 **Remember:** An orthogonal projection satisfies P² = P = P\*, making range and kernel perpendicular and Px the closest vector.
 
-*True by definition.* Rank \#1135. MSC 47A05 (General (adjoints, conjugates, products, inverses, domains, ranges, etc.)), 46C05, 15A63. arXiv math.FA, math.RA. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#440. MSC 47A05 (General (adjoints, conjugates, products, inverses, domains, ranges, etc.)), 46C05, 15A63. arXiv math.FA, math.RA. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A bounded linear operator P on a Hilbert space is an orthogonal projection if it is idempotent (P² = P) and self-adjoint (P\* = P).
 
@@ -38,7 +38,7 @@
 
 **Remember:** Defining T\* by ⟨Tx, y⟩ = ⟨x, T\*y⟩ makes ker T = (ran T\*)⊥ a one-line inner-product swap.
 
-*True by definition.* Rank \#1778. MSC 47A05 (General (adjoints, conjugates, products, inverses, domains, ranges, etc.)). arXiv math.FA. Level 1: early undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#900. MSC 47A05 (General (adjoints, conjugates, products, inverses, domains, ranges, etc.)). arXiv math.FA. Level 1: early undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The adjoint of a bounded linear map T between Hilbert spaces is the map T∗ with ⟨Tx,y⟩ = ⟨x,T∗y⟩ for all x and y.
 
@@ -54,7 +54,7 @@
 
 **Remember:** A unitary operator is a surjective linear isometry (‖Ux‖ = ‖x‖), forcing U\*U = I and therefore U\* = U⁻¹.
 
-*Rules out counterexamples.* Rank \#2704. MSC 47A05 (General (adjoints, conjugates, products, inverses, domains, ranges, etc.)). arXiv math.FA. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#1511. MSC 47A05 (General (adjoints, conjugates, products, inverses, domains, ranges, etc.)). arXiv math.FA. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A unitary map is a linear isometry between Hilbert spaces that is also onto. An isometry is a linear map U that preserves norms: ‖Ux‖ = ‖x‖ for every x.
 
@@ -70,7 +70,7 @@
 
 **Remember:** A normal operator satisfies T\*T = TT\*, forcing ‖Tx‖ = ‖T\*x‖ and making ker T equal ker T\*.
 
-*Rules out counterexamples.* Rank \#4459. MSC 47B15 (Hermitian and normal operators (spectral measures, functional calculus, etc.)), 47A05. arXiv math.FA. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#2980. MSC 47B15 (Hermitian and normal operators (spectral measures, functional calculus, etc.)), 47A05. arXiv math.FA. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A bounded operator T on a Hilbert space is normal if it commutes with its adjoint, T∗T = TT∗.
 
@@ -86,7 +86,7 @@
 
 **Remember:** Taking the determinant of solution jets gives W' = −p₁W, so ODE solutions are independent everywhere if independent once.
 
-*True by definition.* Rank \#7121. MSC 47E05 (General theory of ordinary differential operators), 34A30. arXiv math.CA. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#5267. MSC 47E05 (General theory of ordinary differential operators), 34A30. arXiv math.CA. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The Wronskian W(y₁, …, y<sub>n</sub>)(x) of n smooth functions is the determinant of the n × n matrix whose (k, j)-entry is the (k − 1)-st derivative y<sub>j</sub><sup>(k−1)</sup>(x).
 
@@ -104,7 +104,7 @@
 
 **Remember:** A contraction shrinks distances by a fixed q &lt; 1, forcing geometric step decay and a unique fixed point.
 
-*True by definition.* Rank \#44. MSC 47H10 (Fixed-point theorems), 54H25, 54E50. arXiv math.FA, math.GN. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#175. MSC 47H10 (Fixed-point theorems), 54H25, 54E50. arXiv math.FA, math.GN. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A map T on a metric space (X, d) is a contraction if there is a constant q &lt; 1 with d(Tx, Ty) ≤ q d(x, y) for all x, y in X.
 
@@ -122,7 +122,7 @@
 
 **Remember:** Iterating x<sub>n+1</sub> = T(x<sub>n</sub>) turns F(x) = 0 into a sequence whose continuity makes every limit an exact fixed point.
 
-*True by definition.* Rank \#9054. MSC 47J26 (Fixed-point iterations), 65H05. arXiv math.NA, math.FA. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#1337. MSC 47J26 (Fixed-point iterations), 65H05. arXiv math.NA, math.FA. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Given a self-map T on a metric or Banach space and an initial guess x₀, Picard fixed-point iteration generates the sequence x<sub>n+1</sub> = T(x<sub>n</sub>) for n = 0, 1, 2, … (with Krasnosel'skii–Mann averaging x<sub>n+1</sub> = (1 − α<sub>n</sub>)x<sub>n</sub> + α<sub>n</sub> Tx<sub>n</sub> when T is only nonexpansive).
 
@@ -140,7 +140,7 @@
 
 **Remember:** Defining σ(T) via noninvertibility of T − λI makes an empty spectrum contradict Liouville's theorem.
 
-*Rules out counterexamples.* Rank \#482. MSC 47A10 (Spectrum, resolvent), 47B01. arXiv math.SP, math.FA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Rules out counterexamples.* Rank \#626. MSC 47A10 (Spectrum, resolvent), 47B01. arXiv math.SP, math.FA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The spectrum of a bounded operator T on a complex Banach space is the set of λ ∈ ℂ for which T − λI has no bounded inverse.
 
@@ -156,7 +156,7 @@
 
 **Remember:** The spectral radius r(T) = lim ‖Tⁿ‖<sup>1/n</sup> bounds Neumann series and gives r(AB) ≤ r(A)r(B) for commuting maps.
 
-*Makes the theorem clean to state or prove.* Rank \#1276. MSC 47A10 (Spectrum, resolvent), 46H05. arXiv math.FA, math.SP. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#98. MSC 47A10 (Spectrum, resolvent), 46H05. arXiv math.FA, math.SP. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The spectral radius r(T) of a bounded linear operator T on a complex Banach space is the supremum of \|λ\| over its spectrum σ(T).
 
@@ -174,7 +174,7 @@
 
 **Remember:** Writing λₖ = inf<sub>dim V=k</sub> sup<sub>x∈V</sub> ⟨Ax, x⟩/‖x‖² makes eigenvalue monotonicity under A ≤ B a one-line comparison.
 
-*True by definition.* Rank \#1303. MSC 47A75 (Eigenvalue problems for linear operators), 47B25, 49R05. arXiv math.FA, math.SP. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#949. MSC 47A75 (Eigenvalue problems for linear operators), 47B25, 49R05. arXiv math.FA, math.SP. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a self-adjoint operator A bounded below, the Rayleigh quotient is R(A, x) = ⟨Ax, x⟩/‖x‖², and the k-th min-max value is μₖ(A) = inf<sub>dim V = k</sub> sup\_{x∈V\\{0}} R(A, x).
 
@@ -192,7 +192,7 @@
 
 **Remember:** When ‖T‖ &lt; 1, completeness makes ∑<sub>k=0</sub><sup>∞</sup> Tᵏ converge to (I − T)⁻¹, proving invertible operators form an open set.
 
-*True by definition.* Rank \#1567. MSC 47A50 (Equations and inequalities involving linear operators, with vector unknowns), 47A10, 40J05. arXiv math.FA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#374. MSC 47A50 (Equations and inequalities involving linear operators, with vector unknowns), 47A10, 40J05. arXiv math.FA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The Neumann series of a bounded linear operator T on a Banach space is the geometric operator series ∑<sub>k=0</sub><sup>∞</sup> Tᵏ, with T⁰ = I.
 
@@ -210,7 +210,7 @@
 
 **Remember:** Grouping generalized eigenspaces into λI + N blocks makes operator powers, exponentials, and spectral structure explicit.
 
-*Makes the theorem clean to state or prove.* Rank \#1595. MSC 47A65 (Structure theory of linear operators), 15A21. arXiv math.FA, math.RA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#139. MSC 47A65 (Structure theory of linear operators), 15A21. arXiv math.FA, math.RA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A Jordan block J<sub>k</sub>(λ) is a k×k upper triangular matrix with λ on the diagonal and 1 on the superdiagonal. A Jordan normal form is a block-diagonal direct sum of Jordan blocks.
 
@@ -228,7 +228,7 @@
 
 **Remember:** Defining M/D = A − BD⁻¹C factors a 2×2 block operator triangularly, reducing invertibility and positivity to M/D.
 
-*True by definition.* Rank \#2881. MSC 47A08 (Operator matrices), 15A09. arXiv math.FA, math.SP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#324. MSC 47A08 (Operator matrices), 15A09. arXiv math.FA, math.SP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a 2×2 block operator matrix M = \[\[A, B\], \[C, D\]\] with invertible lower-right block D, the Schur complement of D in M is M/D = A − BD⁻¹C.
 
@@ -246,7 +246,7 @@
 
 **Remember:** Splitting H into ker(I − U) and cl(ran(I − U)) makes Cesàro averages of any isometry telescope to projection.
 
-*Makes the theorem clean to state or prove.* Rank \#2906. MSC 47A35 (Ergodic theory of linear operators), 37A30. arXiv math.FA, math.DS. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#655. MSC 47A35 (Ergodic theory of linear operators), 37A30. arXiv math.FA, math.DS. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For an isometry U on a Hilbert space H, the Cesàro mean is A<sub>N</sub> = (1/N) ∑<sub>k=0</sub><sup>N-1</sup> U<sup>k</sup>, and the invariant subspace is ker(I − U).
 
@@ -264,7 +264,7 @@
 
 **Remember:** Symmetry ⟨Ax, y⟩ = ⟨x, Ay⟩ on all of H makes A closed, so the closed graph theorem forces A to be bounded.
 
-*Rules out counterexamples.* Rank \#4668. MSC 47A05 (General (adjoints, conjugates, products, inverses, domains, ranges, etc.)), 47B25. arXiv math.FA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#4589. MSC 47A05 (General (adjoints, conjugates, products, inverses, domains, ranges, etc.)), 47B25. arXiv math.FA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A linear operator A on a Hilbert space H is symmetric if ⟨Ax, y⟩ = ⟨x, Ay⟩ for all x and y in its domain. It is everywhere defined when its domain is the entire Hilbert space H.
 
@@ -282,7 +282,7 @@
 
 **Remember:** The wandering subspace L = H ⊖ VH has orthogonal iterates VⁿL, splitting any isometry into shift plus unitary.
 
-*Makes the theorem clean to state or prove.* Rank \#4701. MSC 47A45 (Canonical models for contractions and nonselfadjoint linear operators), 47B37. arXiv math.FA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#5234. MSC 47A45 (Canonical models for contractions and nonselfadjoint linear operators), 47B37. arXiv math.FA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For an isometry V on a Hilbert space H, the wandering subspace is L = H ⊖ VH = ker V\*, whose forward images VⁿL (n ≥ 0) are pairwise orthogonal.
 
@@ -300,7 +300,7 @@
 
 **Remember:** Demanding existence, uniqueness, and continuous data dependence turns well-posedness of Ax = y into bounded invertibility.
 
-*Rules out counterexamples.* Rank \#6468. MSC 47A52 (Linear operators and ill-posed problems, regularization), 47A50. arXiv math.FA, math.NA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#8101. MSC 47A52 (Linear operators and ill-posed problems, regularization), 47A50. arXiv math.FA, math.NA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A linear operator equation Ax = y between Banach spaces is well-posed in the sense of Hadamard if a solution x exists for every y, is unique, and depends continuously on y; otherwise it is ill-posed.
 
@@ -318,7 +318,7 @@
 
 **Remember:** Ordering self-adjoint operators by A ≤ B iff B − A ≥ 0 preserves congruence X\*AX ≤ X\*BX and grounds operator means.
 
-*True by definition.* Rank \#6504. MSC 47A64 (Operator means involving linear operators, shorted linear operators, etc.), 47A63. arXiv math.FA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8851. MSC 47A64 (Operator means involving linear operators, shorted linear operators, etc.), 47A63. arXiv math.FA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Loewner partial order on self-adjoint Hilbert-space operators sets A ≤ B whenever B − A is positive semidefinite, meaning ⟨Ax, x⟩ ≤ ⟨Bx, x⟩ for every vector x.
 
@@ -336,7 +336,7 @@
 
 **Remember:** A bounded sesquilinear form B(x, y) is linear in one slot and conjugate-linear in the other, giving B(x, y) = ⟨Tx, y⟩.
 
-*True by definition.* Rank \#7323. MSC 47A07 (Forms (bilinear, sesquilinear, multilinear)), 46C05. arXiv math.FA. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#2584. MSC 47A07 (Forms (bilinear, sesquilinear, multilinear)), 46C05. arXiv math.FA. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A sesquilinear form on a complex vector space V is a map B : V × V → ℂ that is linear in one argument and conjugate-linear in the other. On a Hilbert space it is bounded if \|B(x, y)\| ≤ M‖x‖‖y‖.
 
@@ -354,7 +354,7 @@
 
 **Remember:** Requiring M to be invariant under both T and T\* makes M⊥ invariant too, block-diagonalizing T as T\|<sub>M</sub> ⊕ T\|<sub>M⊥</sub>.
 
-*Rules out counterexamples.* Rank \#7347. MSC 47A15 (Invariant subspaces of linear operators), 47A65. arXiv math.FA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#6655. MSC 47A15 (Invariant subspaces of linear operators), 47A65. arXiv math.FA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A closed subspace M of a Hilbert space H is invariant for a bounded operator T if T(M) ⊆ M, and reducing if both M and its orthogonal complement M⊥ are invariant for T (equivalently, both T and T\* leave M invariant).
 
@@ -372,7 +372,7 @@
 
 **Remember:** Laplace or Z-transforms turn causal shift-invariant input-output operators into multiplication by a transfer function.
 
-*True by definition.* Rank \#7382. MSC 47A48 (Operator colligations (= nodes), vessels, linear systems, characteristic functions, realizations, etc.), 47B38, 93C05. arXiv math.FA, math.OC. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#965. MSC 47A48 (Operator colligations (= nodes), vessels, linear systems, characteristic functions, realizations, etc.), 47B38, 93C05. arXiv math.FA, math.OC. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The transfer function H(s) of a linear time-invariant input-output operator is the ratio (or operator symbol) mapping the transformed input U(s) to the transformed output Y(s) = H(s)U(s).
 
@@ -390,7 +390,7 @@
 
 **Remember:** Factoring p(T) − μI into commuting linear factors T − λᵢI makes σ(p(T)) = p(σ(T)) follow from invertibility.
 
-*Makes the theorem clean to state or prove.* Rank \#8491. MSC 47A10 (Spectrum, resolvent). arXiv math.FA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#6485. MSC 47A10 (Spectrum, resolvent). arXiv math.FA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The spectrum σ(T) of a bounded operator T is the set of scalars λ for which T − λI has no bounded inverse.
 
@@ -406,7 +406,7 @@
 
 **Remember:** If {p(A)f} is dense in H, a self-adjoint A becomes multiplication by x on L²(μ<sub>f</sub>) with a single scalar spectral measure.
 
-*True by definition.* Rank \#8521. MSC 47A16 (Cyclic vectors, hypercyclic and chaotic operators), 47A67. arXiv math.FA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#3279. MSC 47A16 (Cyclic vectors, hypercyclic and chaotic operators), 47A67. arXiv math.FA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A vector f in a Hilbert or Banach space H is cyclic for a bounded operator A if the linear span of the orbit {f, Af, A²f, …} is dense in H.
 
@@ -424,7 +424,7 @@
 
 **Remember:** Taking w(T) = sup{\|⟨Tx, x⟩\| : ‖x‖ = 1} traps the operator norm via w(T) ≤ ‖T‖ ≤ 2w(T) and equals ‖T‖ when normal.
 
-*True by definition.* Rank \#9259. MSC 47A12 (Numerical range, numerical radius), 47A30. arXiv math.FA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5127. MSC 47A12 (Numerical range, numerical radius), 47A30. arXiv math.FA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The numerical radius of a bounded Hilbert-space operator T is w(T) = sup{\|⟨Tx, x⟩\| : ‖x‖ = 1}, the largest modulus attained on its numerical range W(T).
 
@@ -442,7 +442,7 @@
 
 **Remember:** Continuous spectrum means T − λI is injective with dense proper range, catching non-eigenvalue singularities.
 
-*Makes the theorem clean to state or prove.* Rank \#9966. MSC 47A10 (Spectrum, resolvent). arXiv math.FA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#4746. MSC 47A10 (Spectrum, resolvent). arXiv math.FA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A scalar λ lies in the continuous spectrum of a bounded operator T when T − λI is one-to-one and its range is dense but not the whole space. So no nonzero vector goes to zero, yet some vector is missed.
 
@@ -458,7 +458,7 @@
 
 **Remember:** Writing x\*Ax as trace(AP) for rank-one P = xx\* turns numerical range convexity into projecting a 2-sphere.
 
-*True by definition.* Rank \#11563. MSC 47A12 (Numerical range, numerical radius). arXiv math.FA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#6981. MSC 47A12 (Numerical range, numerical radius). arXiv math.FA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The numerical range of a complex square matrix A is the set of values x\*Ax for unit vectors x. Equivalently, it is the set of trace(AP) over rank-one orthogonal projections P = xx\*, a linear function of P.
 
@@ -474,7 +474,7 @@
 
 **Remember:** Defining the ε-pseudospectrum by ‖(A − zI)⁻¹‖ ≥ 1/ε makes normal pseudospectra exact ε-neighborhoods of σ(A).
 
-*True by definition.* Rank \#12151. MSC 47A55 (Perturbation theory of linear operators). arXiv math.SP, math.FA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#9546. MSC 47A55 (Perturbation theory of linear operators). arXiv math.SP, math.FA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The ε-pseudospectrum of a complex square matrix A is the set of eigenvalues of all matrices A + E with ‖E‖ ≤ ε, in the Euclidean operator norm. Equivalently, it is the eigenvalues of A together with the z where ‖(A − zI)⁻¹‖ ≥ 1/ε.
 
@@ -492,7 +492,7 @@
 
 **Remember:** Compactness yields a norm-attaining eigenvector and self-adjointness preserves its complement for an eigenbasis.
 
-*Rules out counterexamples.* Rank \#700. MSC 47B07 (Linear operators defined by compactness properties). arXiv math.FA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#1316. MSC 47B07 (Linear operators defined by compactness properties). arXiv math.FA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A bounded operator T on a Hilbert space is compact if it takes bounded sequences to sequences with norm-convergent subsequences. It is self-adjoint if ⟨Tx,y⟩ = ⟨x,Ty⟩ for all x and y.
 
@@ -508,7 +508,7 @@
 
 **Remember:** Complex analytic interpolation of ‖T‖<sub>p→q</sub> proves log-convexity in (1/p, 1/q), deducing Lᵖ bounds from two easy endpoints.
 
-*Makes the theorem clean to state or prove.* Rank \#1331. MSC 47B38 (Linear operators on function spaces (general)), 46B70, 45P05. arXiv math.FA, math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#1528. MSC 47B38 (Linear operators on function spaces (general)), 46B70, 45P05. arXiv math.FA, math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a linear operator T bounded from L<sup>p₀</sup> to L<sup>q₀</sup> with norm M₀ and from L<sup>p₁</sup> to L<sup>q₁</sup> with norm M₁, the interpolated exponents satisfy 1/p\_θ = (1 − θ)/p₀ + θ/p₁ and 1/q\_θ = (1 − θ)/q₀ + θ/q₁ for θ ∈ \[0, 1\].
 
@@ -526,7 +526,7 @@
 
 **Remember:** Relative compactness of the image of the unit ball prevents infinite-dimensional eigenspaces or nonzero accumulation points.
 
-*Rules out counterexamples.* Rank \#1350. MSC 47B06 (Riesz operators; eigenvalue distributions; approximation numbers, s-numbers, Kolmogorov numbers, entropy numbers, etc. of operators), 47B07, 47A10. arXiv math.FA, math.SP. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#2530. MSC 47B06 (Riesz operators; eigenvalue distributions; approximation numbers, s-numbers, Kolmogorov numbers, entropy numbers, etc. of operators), 47B07, 47A10. arXiv math.FA, math.SP. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A bounded linear operator K on a Banach space X is compact if it sends every bounded set into a set with compact closure. Its Riesz–Schauder spectrum consists of all λ with K − λI not invertible.
 
@@ -544,7 +544,7 @@
 
 **Remember:** Factoring H = a\*a + 1/2 with \[a, a\*\] = I forces eigenvalues to climb in integer steps n + 1/2 without solving ODEs.
 
-*True by definition.* Rank \#1624. MSC 47B93 (Operators arising in mathematical physics), 81Q10, 47B25. arXiv math.SP, math-ph. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#404. MSC 47B93 (Operators arising in mathematical physics), 81Q10, 47B25. arXiv math.SP, math-ph. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For the harmonic oscillator Hamiltonian H = −(1/2)d²/dx² + (1/2)x² on L²(ℝ), the annihilation and creation operators are a = (x + d/dx)/√2 and a\* = (x − d/dx)/√2, satisfying \[a, a\*\] = I and H = a\*a + 1/2.
 
@@ -562,7 +562,7 @@
 
 **Remember:** Self-adjointness ⟨Tx, y⟩ = ⟨x, Ty⟩ keeps ⟨Tx, x⟩ real, bounding T − λI below by \|Im λ\| so σ(T) ⊆ ℝ.
 
-*Rules out counterexamples.* Rank \#1940. MSC 47B15 (Hermitian and normal operators (spectral measures, functional calculus, etc.)), 47A10. arXiv math.FA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#1253. MSC 47B15 (Hermitian and normal operators (spectral measures, functional calculus, etc.)), 47A10. arXiv math.FA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A bounded operator T on a complex Hilbert space is self-adjoint if ⟨Tx,y⟩ = ⟨x,Ty⟩ for all x and y. Its spectrum is the set of complex λ for which T − λI has no bounded inverse.
 
@@ -578,7 +578,7 @@
 
 **Remember:** Defining U by U\* = U⁻¹ gives ‖U‖ = ‖U⁻¹‖ = 1, trapping the entire spectrum on the unit circle \|λ\| = 1.
 
-*True by definition.* Rank \#1956. MSC 47B15 (Hermitian and normal operators (spectral measures, functional calculus, etc.)), 47A10. arXiv math.FA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#309. MSC 47B15 (Hermitian and normal operators (spectral measures, functional calculus, etc.)), 47A10. arXiv math.FA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A unitary operator U on a Hilbert space H is a surjective bounded linear map preserving the inner product, ⟨Ux, Uy⟩ = ⟨x, y⟩, equivalently U\*U = UU\* = I.
 
@@ -596,7 +596,7 @@
 
 **Remember:** Requiring ⟨Ax, x⟩ ≥ 0 on a complex Hilbert space forces A = A\* by polarization, avoiding real skew-symmetric counterexamples.
 
-*Rules out counterexamples.* Rank \#2375. MSC 47B02 (Operators on Hilbert spaces (general)), 47B15. arXiv math.FA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#1629. MSC 47B02 (Operators on Hilbert spaces (general)), 47B15. arXiv math.FA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A bounded linear operator A on a Hilbert space H is positive (positive semidefinite, A ≥ 0) if ⟨Ax, x⟩ is real and nonnegative for every x ∈ H.
 
@@ -614,7 +614,7 @@
 
 **Remember:** Shifting (x₀, x₁, …) ↦ (0, x₀, x₁, …) creates a pure isometry with S\*S = I, SS\* ≠ I, and Fredholm index −1.
 
-*True by definition.* Rank \#2403. MSC 47B02 (Operators on Hilbert spaces (general)), 47B37. arXiv math.FA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#720. MSC 47B02 (Operators on Hilbert spaces (general)), 47B37. arXiv math.FA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The unilateral shift operator S on ℓ²(ℕ) maps (x₀, x₁, x₂, …) to (0, x₀, x₁, …); its adjoint S\* is the backward shift (x₀, x₁, …) ↦ (x₁, x₂, …).
 
@@ -632,7 +632,7 @@
 
 **Remember:** Bounded point evaluation f ↦ f(x) gives f(x) = ⟨f, K<sub>x</sub>⟩ via Riesz, so norm limits converge pointwise.
 
-*True by definition.* Rank \#2430. MSC 47B32 (Linear operators in reproducing-kernel Hilbert spaces (including de Branges, de Branges-Rovnyak, and other structured spaces)), 46E22. arXiv math.FA. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#423. MSC 47B32 (Linear operators in reproducing-kernel Hilbert spaces (including de Branges, de Branges-Rovnyak, and other structured spaces)), 46E22. arXiv math.FA. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A reproducing kernel Hilbert space (RKHS) is a Hilbert space H of functions on a set X in which every point-evaluation functional L<sub>x</sub>(f) = f(x) is bounded.
 
@@ -650,7 +650,7 @@
 
 **Remember:** Defining (T′f)(x) = f(Tx) on dual spaces makes ‖T′‖ = ‖T‖ via Hahn–Banach and turns ran T⊥ into ker T′.
 
-*True by definition.* Rank \#2938. MSC 47B01 (Operators on Banach spaces), 46B10. arXiv math.FA. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#2818. MSC 47B01 (Operators on Banach spaces), 46B10. arXiv math.FA. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** For a bounded linear operator T : X → Y between Banach spaces, the Banach transpose (dual operator) T′ : Y\* → X\* is defined by (T′f)(x) = f(Tx) for all f ∈ Y\* and x ∈ X.
 
@@ -668,7 +668,7 @@
 
 **Remember:** Defining (Δf)(u) = ∑<sub>v\~u</sub>(f(u) − f(v)) makes ⟨Δf, f⟩ = ∑ \|f(u) − f(v)\|² ≥ 0, linking spectrum to graph connectivity.
 
-*True by definition.* Rank \#2969. MSC 47B39 (Linear difference operators), 05C50, 47B25. arXiv math.SP, math.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2596. MSC 47B39 (Linear difference operators), 05C50, 47B25. arXiv math.SP, math.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** On a graph or lattice G, the discrete Laplace operator acts on functions by (Δf)(u) = ∑<sub>v\~u</sub> (f(u) − f(v)), equal to D − A where D is the degree operator and A is the adjacency operator.
 
@@ -686,7 +686,7 @@
 
 **Remember:** Scaling to ‖T‖ ≤ 1 makes I − T\*T ≥ 0 so defect operators exist and every contraction dilates to a unitary.
 
-*True by definition.* Rank \#4727. MSC 47B02 (Operators on Hilbert spaces (general)), 47A20. arXiv math.FA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#4027. MSC 47B02 (Operators on Hilbert spaces (general)), 47A20. arXiv math.FA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A bounded linear operator T : X → Y between normed spaces is a contraction if its operator norm satisfies ‖T‖ ≤ 1, i.e., ‖Tx‖ ≤ ‖x‖ for all x.
 
@@ -704,7 +704,7 @@
 
 **Remember:** Weighted row/column bounds ∫\|K\|q ≤ αp and ∫\|K\|p ≤ βq immediately yield ‖T‖<sub>L²→L²</sub> ≤ √(αβ) by Cauchy–Schwarz.
 
-*True by definition.* Rank \#4757. MSC 47B34 (Kernel operators), 47A30, 40C05. arXiv math.FA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#5249. MSC 47B34 (Kernel operators), 47A30, 40C05. arXiv math.FA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Positive measurable functions p(x), q(y) are Schur test weights for an integral kernel K(x, y) if ∫ \|K(x, y)\|q(y) dy ≤ α p(x) and ∫ p(x)\|K(x, y)\| dx ≤ β q(y) almost everywhere.
 
@@ -722,7 +722,7 @@
 
 **Remember:** Sending bounded sets to relatively compact images survives bounded maps on either side, giving a two-sided ideal.
 
-*True by definition.* Rank \#6536. MSC 47B07 (Linear operators defined by compactness properties). arXiv math.FA. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#277. MSC 47B07 (Linear operators defined by compactness properties). arXiv math.FA. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A linear map between normed spaces is compact if it sends every bounded set to a set with compact closure.
 
@@ -738,7 +738,7 @@
 
 **Remember:** Summing ‖Keₙ‖² over an orthonormal basis equates an integral operator's Hilbert–Schmidt norm to its L² kernel norm.
 
-*True by definition.* Rank \#6573. MSC 47B34 (Kernel operators). arXiv math.FA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#5021. MSC 47B34 (Kernel operators). arXiv math.FA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** An operator K on L²\[0,1\] is Hilbert–Schmidt if ∑ ‖Ke‖² over an orthonormal basis is finite, and the square root of this sum is its Hilbert–Schmidt norm. The integral operator with kernel k is (Kf)(x) = ∫₀¹ k(x,y)f(y) dy.
 
@@ -754,7 +754,7 @@
 
 **Remember:** If \[A, B\] = I, induction gives \[Aⁿ, B\] = nA<sup>n-1</sup>, forcing n ≤ 2‖A‖‖B‖ so bounded pairs cannot exist.
 
-*Rules out counterexamples.* Rank \#6600. MSC 47B47 (Commutators, derivations, elementary operators, etc.), 81Q10. arXiv math.FA, math-ph. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Rules out counterexamples.* Rank \#3349. MSC 47B47 (Commutators, derivations, elementary operators, etc.), 81Q10. arXiv math.FA, math-ph. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The commutator of linear operators A and B is \[A, B\] = AB − BA; the canonical commutation relation demands \[A, B\] = cI with c ≠ 0.
 
@@ -772,7 +772,7 @@
 
 **Remember:** Imposing D(XY) = D(X)Y + XD(Y) makes commutators ad<sub>A</sub>(X) = AX − XA obey Leibniz powers and Kleinecke–Shirokov.
 
-*True by definition.* Rank \#6629. MSC 47B47 (Commutators, derivations, elementary operators, etc.), 46H05. arXiv math.FA, math.OA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#3502. MSC 47B47 (Commutators, derivations, elementary operators, etc.), 46H05. arXiv math.FA, math.OA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A linear operator D on an operator algebra A is a derivation if it obeys the Leibniz rule D(XY) = D(X)Y + XD(Y). Every A ∈ A defines an inner derivation ad<sub>A</sub>(X) = AX − XA.
 
@@ -790,7 +790,7 @@
 
 **Remember:** Replacing Tⁿ = 0 with lim ‖Tⁿ‖<sup>1/n</sup> = 0 (σ(T) = {0}) captures infinite-dimensional non-normal operators like Volterra.
 
-*True by definition.* Rank \#7419. MSC 47B28 (Nonselfadjoint operators), 47A10. arXiv math.FA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#7867. MSC 47B28 (Nonselfadjoint operators), 47A10. arXiv math.FA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A bounded operator T on a Banach space is quasinilpotent (topologically nilpotent) if its spectrum is σ(T) = {0}, equivalently its spectral radius satisfies lim<sub>n→∞</sub> ‖Tⁿ‖<sup>1/n</sup> = 0.
 
@@ -808,7 +808,7 @@
 
 **Remember:** Requiring T(K) ⊆ K makes x ≤ y imply Tx ≤ Ty, so \|Tx\| ≤ T\|x\| and positive operators attain norms on positive vectors.
 
-*True by definition.* Rank \#7456. MSC 47B65 (Positive linear operators and order-bounded operators), 47B60. arXiv math.FA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8681. MSC 47B65 (Positive linear operators and order-bounded operators), 47B60. arXiv math.FA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A linear operator T : X → Y between ordered vector spaces is positive if T maps the positive cone X₊ = {x : x ≥ 0} into Y₊.
 
@@ -826,7 +826,7 @@
 
 **Remember:** Defining compactness by finite r-ball covers of the unit-ball image makes norm limits compact via an r/2 trick.
 
-*True by definition.* Rank \#8549. MSC 47B07 (Linear operators defined by compactness properties). arXiv math.FA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#6548. MSC 47B07 (Linear operators defined by compactness properties). arXiv math.FA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An operator into a Banach space is compact when, for every r &gt; 0, finitely many balls of radius r cover the image of its unit ball. Because the target is complete, this is the same as the image having compact closure.
 
@@ -842,7 +842,7 @@
 
 **Remember:** The essential range keeps only values approached on positive-measure sets, matching the L² multiplication spectrum.
 
-*Rules out counterexamples.* Rank \#9291. MSC 47B38 (Linear operators on function spaces (general)), 47A10. arXiv math.SP. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#5559. MSC 47B38 (Linear operators on function spaces (general)), 47A10. arXiv math.SP. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The essential range of a measurable function f is the set of values λ that f comes close to on a set of positive measure. That is, every neighborhood of λ has an inverse image of positive measure, so values taken only on null sets do not count.
 
@@ -858,7 +858,7 @@
 
 **Remember:** Writing Δf(x) = f(x + 1) − f(x) = (S − I)f lets operator polynomial algebra solve linear recurrences and summation by parts.
 
-*True by definition.* Rank \#9327. MSC 47B39 (Linear difference operators), 39A70. arXiv math.FA, math.CA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#235. MSC 47B39 (Linear difference operators), 39A70. arXiv math.FA, math.CA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The forward difference operator Δ acts on sequences or functions by (Δf)(x) = f(x + 1) − f(x), equal to S − I where S is the unit shift operator.
 
@@ -876,7 +876,7 @@
 
 **Remember:** Imposing ‖xy‖ ≤ ‖x‖‖y‖ on a complete algebra makes multiplication continuous and embeds every element as a left operator.
 
-*True by definition.* Rank \#2455. MSC 47C05 (Linear operators in algebras), 46H05. arXiv math.FA, math.OA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#119. MSC 47C05 (Linear operators in algebras), 46H05. arXiv math.FA, math.OA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Banach algebra is an associative algebra A over ℂ (or ℝ) equipped with a complete norm satisfying the submultiplicative inequality ‖xy‖ ≤ ‖x‖‖y‖ for all x, y ∈ A.
 
@@ -894,7 +894,7 @@
 
 **Remember:** Defining normality by aa\* = a\*a makes C\*(1, a) commutative, unlocking continuous functional calculus abstractly.
 
-*True by definition.* Rank \#3725. MSC 47C10 (Linear operators in ^\*-algebras), 46L05. arXiv math.FA, math.OA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2475. MSC 47C10 (Linear operators in ^\*-algebras), 46L05. arXiv math.FA, math.OA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An element a of a \*-algebra is normal if it commutes with its adjoint: a\*a = aa\*.
 
@@ -912,7 +912,7 @@
 
 **Remember:** Imposing a = a\* splits every \*-algebra element as Re(a) + i Im(a) and forces real spectrum in any C\*-algebra.
 
-*True by definition.* Rank \#4785. MSC 47C10 (Linear operators in ^\*-algebras), 46K05. arXiv math.FA, math.OA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4178. MSC 47C10 (Linear operators in ^\*-algebras), 46K05. arXiv math.FA, math.OA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An element a of an involutive algebra (\*-algebra) is self-adjoint (Hermitian) if it equals its own adjoint, a = a\*.
 
@@ -930,7 +930,7 @@
 
 **Remember:** Closing continuous operators under composition turns analytic questions about T into the Banach algebra it generates.
 
-*Makes the theorem clean to state or prove.* Rank \#7490. MSC 47C05 (Linear operators in algebras), 47L10. arXiv math.FA, math.OA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#1426. MSC 47C05 (Linear operators in algebras), 47L10. arXiv math.FA, math.OA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An operator algebra is a subalgebra of continuous linear operators on a topological vector space (typically a norm-closed subalgebra of B(H)), with multiplication given by composition.
 
@@ -948,7 +948,7 @@
 
 **Remember:** Writing L y = −(py′)′ + qy in divergence form lets integration by parts cancel boundary terms, making L symmetric.
 
-*Makes the theorem clean to state or prove.* Rank \#3750. MSC 47E05 (General theory of ordinary differential operators), 34B24, 35C10. arXiv math.SP, math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#3018. MSC 47E05 (General theory of ordinary differential operators), 34B24, 35C10. arXiv math.SP, math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A regular Sturm–Liouville operator has the divergence form L y = (1/w)(−(p y′)′ + q y) on \[a, b\] with p, w &gt; 0 and separated real boundary conditions at a and b.
 
@@ -966,7 +966,7 @@
 
 **Remember:** Differentiating u/v · (p₁u'v − p₂uv') exposes a sum of squares, forcing zeros of a stronger potential to interlace.
 
-*True by definition.* Rank \#6659. MSC 47E05 (General theory of ordinary differential operators), 34C10, 35B05. arXiv math.CA, math.SP. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#4870. MSC 47E05 (General theory of ordinary differential operators), 34C10, 35B05. arXiv math.CA, math.SP. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For two Sturm–Liouville equations (p₁u')' + q₁u = 0 and (p₂v')' + q₂v = 0 with 0 &lt; p₂ ≤ p₁ and q₁ ≤ q₂, Picone's identity expresses (d/dx)\[(u/v)(p₁u'v − p₂uv')\] as (p₁ − p₂)(u')² + (q₂ − q₁)u² + p₂(u' − uv'/v)².
 
@@ -984,7 +984,7 @@
 
 **Remember:** Writing uLv − vL\*u as an exact derivative \[u, v\]' reduces checking symmetry of ODE operators to a boundary pairing.
 
-*True by definition.* Rank \#9355. MSC 47E05 (General theory of ordinary differential operators), 34B24. arXiv math.FA, math.SP. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#4640. MSC 47E05 (General theory of ordinary differential operators), 34B24. arXiv math.FA, math.SP. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** For a formal ordinary differential expression L and its formal adjoint L\*, Lagrange's identity writes u(x)(Lv)(x) − v(x)(L\*u)(x) = (d/dx)\[u, v\](x), where \[u, v\] is the bilinear boundary concomitant.
 
@@ -1002,7 +1002,7 @@
 
 **Remember:** Fixed limits with an L² kernel make K compact, so (I − λK)u = f obeys the exact finite-dimensional dichotomy.
 
-*True by definition.* Rank \#2477. MSC 47G10 (Integral operators), 45B05, 47A53. arXiv math.FA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#3944. MSC 47G10 (Integral operators), 45B05, 47A53. arXiv math.FA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Fredholm integral equation of the second kind has the form (I − λK)u = f, where (Ku)(x) = ∫<sub>a</sub><sup>b</sup> k(x, y)u(y) dy is an integral operator with fixed integration domain and compact (e.g., L² or continuous) kernel k.
 
@@ -1021,7 +1021,7 @@
 
 **Remember:** Cutting a symmetric hole \|t − s\| &gt; ε around the 1/(πt) pole cancels odd divergence, making H a unitary −i sgn(ξ) multiplier.
 
-*True by definition.* Rank \#3777. MSC 47G10 (Integral operators), 44A15, 42A50. arXiv math.CA, math.FA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#327. MSC 47G10 (Integral operators), 44A15, 42A50. arXiv math.CA, math.FA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The Hilbert transform of a function u on ℝ is the Cauchy principal value integral (Hu)(t) = (1/π) lim<sub>ε↓0</sub> ∫<sub>\|t−s\|&gt;ε</sub> u(s)/(t − s) ds.
 
@@ -1039,7 +1039,7 @@
 
 **Remember:** Triangular integration up to x makes iterated Volterra kernels decay like xⁿ/n!, forcing spectral radius 0.
 
-*True by definition.* Rank \#9383. MSC 47G10 (Integral operators), 45D05. arXiv math.FA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#7601. MSC 47G10 (Integral operators), 45D05. arXiv math.FA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A linear Volterra integral operator on C\[a, b\] or L²\[a, b\] integrates a bounded kernel K(t, s) only over the triangle s ≤ t: (Vf)(t) = ∫<sub>a</sub><sup>t</sup> K(t, s) f(s) ds.
 
@@ -1057,7 +1057,7 @@
 
 **Remember:** Requiring f(K) to sit in a compact subset of closed convex K fixes unit-ball failure and lifts Brouwer to Banach spaces.
 
-*Rules out counterexamples.* Rank \#1058. MSC 47H10 (Fixed-point theorems), 47H08, 35J62. arXiv math.FA, math.AP. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#1487. MSC 47H10 (Fixed-point theorems), 47H08, 35J62. arXiv math.FA, math.AP. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A continuous self-map f : K → K of a nonempty closed convex subset K of a Banach space is a Schauder map if f(K) is contained in a compact subset of K.
 
@@ -1075,7 +1075,7 @@
 
 **Remember:** Taking the supremum of all pre-fixed points {x : x ≤ f(x)} gives a fixed point immediately without continuity or metrics.
 
-*True by definition.* Rank \#1975. MSC 47H07 (Monotone and positive operators on ordered Banach spaces or other ordered topological vector spaces), 47H10, 06A06. arXiv math.FA, math.LO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#2044. MSC 47H07 (Monotone and positive operators on ordered Banach spaces or other ordered topological vector spaces), 47H10, 06A06. arXiv math.FA, math.LO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A map f : L → L on a complete lattice (L, ≤) is order-preserving (isotone) if x ≤ y implies f(x) ≤ f(y) for all x, y ∈ L.
 
@@ -1093,7 +1093,7 @@
 
 **Remember:** Requiring a boundary map to be odd f(−x) = −f(x) forces odd (nonzero) degree, giving instant nonlinear solvability.
 
-*True by definition.* Rank \#3804. MSC 47H11 (Degree theory for nonlinear operators), 55M25. arXiv math.AT, math.FA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1952. MSC 47H11 (Degree theory for nonlinear operators), 55M25. arXiv math.AT, math.FA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A map f on a symmetric bounded open neighborhood Ω of 0 in a Banach space is odd on ∂Ω if f(−x) = −f(x) for all x ∈ ∂Ω.
 
@@ -1111,7 +1111,7 @@
 
 **Remember:** Requiring linearity in each slot separately makes joint continuity equivalent to one bound ‖A(x₁,…,x<sub>k</sub>)‖ ≤ M ∏‖x<sub>j</sub>‖.
 
-*True by definition.* Rank \#7526. MSC 47H60 (Multilinear and polynomial operators), 46G25, 15A69. arXiv math.FA. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#2474. MSC 47H60 (Multilinear and polynomial operators), 46G25, 15A69. arXiv math.FA. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A k-linear operator A : X₁ × ⋯ × X<sub>k</sub> → Y between normed spaces is linear in each variable separately; it is bounded if ‖A‖ = sup<sub>‖x<sub>j</sub>‖≤1</sub> ‖A(x₁, …, x<sub>k</sub>)‖ &lt; ∞.
 
@@ -1129,7 +1129,7 @@
 
 **Remember:** Demanding D<sub>y</sub> F(x₀, y₀) be a Banach isomorphism turns F(x, y) = 0 locally into a unique smooth graph y = g(x).
 
-*True by definition.* Rank \#1999. MSC 47J07 (Abstract inverse mapping and implicit function theorems involving nonlinear operators), 46G05. arXiv math.FA, math.CA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#717. MSC 47J07 (Abstract inverse mapping and implicit function theorems involving nonlinear operators), 46G05. arXiv math.FA, math.CA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** For a C¹ map F : U × V → Z between Banach spaces with F(x₀, y₀) = 0, the implicit nondegeneracy condition requires the partial Fréchet derivative D<sub>y</sub> F(x₀, y₀) : Y → Z to be a bounded linear isomorphism.
 
@@ -1147,7 +1147,7 @@
 
 **Remember:** Ordering Hermitian operators by A ≤ B iff B − A ≥ 0 turns bounded increasing nets into strongly convergent limits.
 
-*Makes the theorem clean to state or prove.* Rank \#3830. MSC 47L07 (Convex sets and cones of operators), 47A63. arXiv math.FA, math.OA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#5290. MSC 47L07 (Convex sets and cones of operators), 47A63. arXiv math.FA, math.OA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Loewner order is the partial order on self-adjoint operators defined by A ≤ B whenever B − A lies in the convex cone of positive semidefinite operators (⟨(B − A)x, x⟩ ≥ 0 for all x).
 
@@ -1165,7 +1165,7 @@
 
 **Remember:** Holomorphic functions continuous on the closed disk form a maximal proper closed subalgebra inside C(𝕋).
 
-*True by definition.* Rank \#8576. MSC 47L75 (Other nonselfadjoint operator algebras), 46J15, 30H50. arXiv math.FA, math.CV. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#4979. MSC 47L75 (Other nonselfadjoint operator algebras), 46J15, 30H50. arXiv math.FA, math.CV. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The disk algebra A(𝔻) consists of all functions holomorphic on the open unit disk 𝔻 that extend continuously to the closed disk 𝔻̄, equipped with the supremum norm.
 
@@ -1183,7 +1183,7 @@
 
 **Remember:** Requiring finite-dimensional range writes any Hilbert operator as ∑<sub>i=1</sub><sup>n</sup> α<sub>i</sub> ⟨·, v<sub>i</sub>⟩ u<sub>i</sub>, lifting matrix algebra.
 
-*True by definition.* Rank \#10636. MSC 47L05 (Linear spaces of operators), 47B07. arXiv math.FA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#5049. MSC 47L05 (Linear spaces of operators), 47B07. arXiv math.FA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A bounded linear operator T: X → Y is a finite-rank operator if its range Im(T) is a finite-dimensional subspace of Y.
 
@@ -1201,7 +1201,7 @@
 
 **Remember:** Defining κ(A) = ‖A‖‖A⁻¹‖ bounds worst-case relative error ‖δx‖/‖x‖ ≤ κ(A)‖δb‖/‖b‖ for any invertible operator equation.
 
-*True by definition.* Rank \#2498. MSC 47N40 (Applications of operator theory in numerical analysis), 65F35, 47A50. arXiv math.NA, math.FA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#331. MSC 47N40 (Applications of operator theory in numerical analysis), 65F35, 47A50. arXiv math.NA, math.FA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The condition number of an invertible linear operator A is κ(A) = ‖A‖ ‖A⁻¹‖, measuring the asymptotic worst-case ratio of relative output perturbation to relative input perturbation in Ax = b.
 
@@ -1219,7 +1219,7 @@
 
 **Remember:** Factoring H = a†a + ½ with \[a, a†\] = 1 forces levels n + ½ and builds every eigenstate (a†)<sup>n\|0⟩</sup> algebraically.
 
-*Makes the theorem clean to state or prove.* Rank \#3006. MSC 47N50 (Applications of operator theory in the physical sciences), 81S05, 47B25. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#2053. MSC 47N50 (Applications of operator theory in the physical sciences), 81S05, 47B25. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Creation (a†) and annihilation (a) operators are mutually adjoint operators obeying \[a, a†\] = I (bosons) or {a, a†} = I (fermions), raising and lowering particle or excitation number by one.
 
@@ -1237,7 +1237,7 @@
 
 **Remember:** Searching span{b, Ab,…, A<sup>r−1</sup>b} makes Krylov iterates p(A)b, reducing CG and GMRES convergence to polynomials.
 
-*Makes the theorem clean to state or prove.* Rank \#3866. MSC 47N40 (Applications of operator theory in numerical analysis), 65F10, 47A50. arXiv math.NA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#798. MSC 47N40 (Applications of operator theory in numerical analysis), 65F10, 47A50. arXiv math.NA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The order-r Krylov subspace generated by a linear operator A and vector b is 𝒦<sub>r</sub>(A, b) = span{b, Ab, A²b, …, A<sup>r−1</sup>b}, consisting of all vectors of the form q(A)b with deg(q) &lt; r.
 
@@ -1255,7 +1255,7 @@
 
 **Remember:** An associative monotone product T on \[0, 1\] with identity 1 generalizes the triangle inequality in probabilistic spaces.
 
-*True by definition.* Rank \#9989. MSC 47S50 (Operator theory in probabilistic metric linear spaces), 47S40, 54E70. arXiv math.FA, math.LO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#6963. MSC 47S50 (Operator theory in probabilistic metric linear spaces), 47S40, 54E70. arXiv math.FA, math.LO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A triangular norm (t-norm) is a binary operation T: \[0, 1\]² → \[0, 1\] that is commutative, associative, monotone in each argument, and has 1 as neutral element (T(a, 1) = a).
 
@@ -1273,7 +1273,7 @@
 
 **Remember:** Closed range plus dim ker − dim coker gives a locally constant index, forcing index 0 on λI − K.
 
-*Makes the theorem clean to state or prove.* Rank \#954. MSC 47A53 ((Semi-) Fredholm operators; index theories), 47B07, 45B05. arXiv math.FA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#1948. MSC 47A53 ((Semi-) Fredholm operators; index theories), 47B07, 45B05. arXiv math.FA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A bounded operator between Banach spaces is Fredholm if its range is closed and its kernel and cokernel (the target modulo the range) are finite-dimensional. Its index is the kernel dimension minus the cokernel dimension.
 
@@ -1291,7 +1291,7 @@
 
 **Remember:** Defining f ↦ f(a) as the unique unital \*-homomorphism C(σ(a)) → A makes (g ∘ f)(a) = g(f(a)) automatic.
 
-*True by definition.* Rank \#1777. MSC 47A60 (Functional calculus for linear operators), 46L05. arXiv math.OA, math.FA. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#755. MSC 47A60 (Functional calculus for linear operators), 46L05. arXiv math.OA, math.FA. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** Let a be a normal element of a unital C\*-algebra A, with spectrum σ(a). The continuous functional calculus f ↦ f(a) is the only unital \*-homomorphism from C(σ(a)) to A that sends the coordinate function to a.
 
@@ -1307,7 +1307,7 @@
 
 **Remember:** Defining f(T) = (2πi)⁻¹ ∮ f(z)(zI − T)⁻¹ dz turns the first resolvent identity into an algebra homomorphism.
 
-*Makes the theorem clean to state or prove.* Rank \#2144. MSC 47A60 (Functional calculus for linear operators), 46H30, 44A40. arXiv math.FA, math.SP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#1764. MSC 47A60 (Functional calculus for linear operators), 46H30, 44A40. arXiv math.FA, math.SP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a bounded operator T on a complex Banach space and f holomorphic near σ(T), the holomorphic functional calculus sets f(T) = (2πi)⁻¹ ∮\_Γ f(z)(zI − T)⁻¹ dz along a contour Γ enclosing σ(T).
 
@@ -1325,7 +1325,7 @@
 
 **Remember:** Quotienting B(H) by compacts makes Fredholmness mere invertibility, so adding any compact operator changes nothing.
 
-*True by definition.* Rank \#2179. MSC 47A53 ((Semi-) Fredholm operators; index theories), 47L20, 45B05. arXiv math.FA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#1036. MSC 47A53 ((Semi-) Fredholm operators; index theories), 47L20, 45B05. arXiv math.FA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Calkin algebra is the algebra of bounded operators on a Hilbert space modulo the compact operators. A bounded operator is Fredholm if its image in the Calkin algebra is invertible. Its index is the dimension of its kernel minus the dimension of its cokernel.
 
@@ -1344,7 +1344,7 @@
 
 **Remember:** Controlling ‖Bx‖ ≤ a‖Ax‖ + b‖x‖ with a &lt; 1 makes B(A ± iμ)⁻¹ a contraction, keeping A + B self-adjoint (Kato–Rellich).
 
-*Rules out counterexamples. Confidence: medium.* Rank \#3202. MSC 47A55 (Perturbation theory of linear operators), 47B25, 81Q10. arXiv math.SP, math-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Rules out counterexamples. Confidence: medium.* Rank \#956. MSC 47A55 (Perturbation theory of linear operators), 47B25, 81Q10. arXiv math.SP, math-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** An operator B is A-bounded with relative bound a if dom A ⊆ dom B and ‖Bx‖ ≤ a‖Ax‖ + b‖x‖ for all x ∈ dom A and some b ≥ 0.
 
@@ -1362,7 +1362,7 @@
 
 **Remember:** Integrating −(2πi)⁻¹(A − zI)⁻¹ around an isolated spectral set yields an idempotent projecting onto its invariant subspace.
 
-*True by definition.* Rank \#4088. MSC 47A11 (Local spectral properties of linear operators), 47A10, 47A60. arXiv math.FA, math.SP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#7773. MSC 47A11 (Local spectral properties of linear operators), 47A10, 47A60. arXiv math.FA, math.SP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For an isolated compact subset σ₀ of the spectrum of a bounded operator A, the Riesz projector is the contour integral P = −(2πi)⁻¹ ∮\_Γ (A − zI)⁻¹ dz along a positively oriented loop separating σ₀ from the rest of σ(A).
 
@@ -1380,7 +1380,7 @@
 
 **Remember:** Completing H₁ ⊗ H₂ with ⟨x₁⊗y₁, x₂⊗y₂⟩ = ⟨x₁, x₂⟩⟨y₁, y₂⟩ gives ‖A ⊗ B‖ = ‖A‖‖B‖ and σ(A ⊗ B) = σ(A)σ(B).
 
-*True by definition.* Rank \#4112. MSC 47A80 (Tensor products of linear operators), 46C05, 81P40. arXiv math.FA, quant-ph. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#3632. MSC 47A80 (Tensor products of linear operators), 46C05, 81P40. arXiv math.FA, quant-ph. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The Hilbert-space tensor product H₁ ⊗ H₂ is the completion of the algebraic tensor product under the inner product ⟨x₁ ⊗ y₁, x₂ ⊗ y₂⟩ = ⟨x₁, x₂⟩⟨y₁, y₂⟩, with (A ⊗ B)(x ⊗ y) = Ax ⊗ By.
 
@@ -1398,7 +1398,7 @@
 
 **Remember:** Weakening unitarity to preserving norms off ker U gives every bounded operator a unique polar form A = U\|A\|.
 
-*Rules out counterexamples.* Rank \#4142. MSC 47A05 (General (adjoints, conjugates, products, inverses, domains, ranges, etc.)), 47A68. arXiv math.FA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#3928. MSC 47A05 (General (adjoints, conjugates, products, inverses, domains, ranges, etc.)), 47A68. arXiv math.FA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A partial isometry is a bounded operator that preserves lengths on the orthogonal complement of its kernel, called its initial space. The absolute value of a bounded operator A is the positive operator \|A\| = √(A∗A).
 
@@ -1414,7 +1414,7 @@
 
 **Remember:** Lifting a contraction T to a unitary U with Tⁿ = PUⁿ bounds ‖p(T)‖ ≤ ‖p(U)‖ = sup<sub>\|z\|=1</sub> \|p(z)\| at once.
 
-*True by definition.* Rank \#4169. MSC 47A20 (Dilations, extensions, compressions of linear operators). arXiv math.FA. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#3899. MSC 47A20 (Dilations, extensions, compressions of linear operators). arXiv math.FA. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A unitary power dilation of T is a unitary U on a larger Hilbert space with Tⁿ = PUⁿ on the original space for all n ≥ 0. Here P is the orthogonal projection back onto the original space.
 
@@ -1432,7 +1432,7 @@
 
 **Remember:** Compactness splits B(z) locally into small plus finite-rank, turning invertibility of I − B(z) into a scalar determinant.
 
-*Makes the theorem clean to state or prove.* Rank \#5008. MSC 47A56 (Functions whose values are linear operators (operator- and matrix-valued functions, etc., including analytic and meromorphic ones)), 47A53. arXiv math.FA, math.SP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#8665. MSC 47A56 (Functions whose values are linear operators (operator- and matrix-valued functions, etc., including analytic and meromorphic ones)), 47A53. arXiv math.FA, math.SP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An analytic compact-valued operator function is a holomorphic map B : G → K(H) from a connected open set G ⊆ ℂ into the compact operators on a Hilbert space H.
 
@@ -1450,7 +1450,7 @@
 
 **Remember:** Adding α‖x‖² to ‖Ax − y‖² replaces A\*A by the strictly positive A\*A + αI, guaranteeing a unique stable inverse.
 
-*Makes the theorem clean to state or prove.* Rank \#5729. MSC 47A52 (Linear operators and ill-posed problems, regularization), 65J20. arXiv math.FA, math.NA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#7948. MSC 47A52 (Linear operators and ill-posed problems, regularization), 65J20. arXiv math.FA, math.NA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a bounded operator A between Hilbert spaces and parameter α &gt; 0, Tikhonov regularization defines the regularized solution x\_α = argmin<sub>x</sub> (‖Ax − y‖² + α‖x‖²) = (A\*A + αI)⁻¹A\*y.
 
@@ -1468,7 +1468,7 @@
 
 **Remember:** Positivity of \[(1 − zᵢz̄ⱼ)/(1 − λᵢλ̄ⱼ)\] says the adjoint multiplier contracts on Hardy kernels, giving a Schur map.
 
-*True by definition.* Rank \#5759. MSC 47A57 (Linear operator methods in interpolation, moment and extension problems), 47B32, 30E05. arXiv math.FA, math.CV. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#7014. MSC 47A57 (Linear operator methods in interpolation, moment and extension problems), 47B32, 30E05. arXiv math.FA, math.CV. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Given points λ₁, …, λₙ and targets z₁, …, zₙ in the unit disk 𝔻, the Pick matrix is the n×n Hermitian matrix P<sub>ij</sub> = (1 − zᵢz̄ⱼ)/(1 − λᵢλ̄ⱼ).
 
@@ -1486,7 +1486,7 @@
 
 **Remember:** Graph(T\*) is the rotated orthogonal complement of graph(T), so taking it twice recovers T iff T is closed.
 
-*Makes the theorem clean to state or prove.* Rank \#5786. MSC 47A05 (General (adjoints, conjugates, products, inverses, domains, ranges, etc.)), 47B25. arXiv math.FA, math.SP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#5371. MSC 47A05 (General (adjoints, conjugates, products, inverses, domains, ranges, etc.)), 47B25. arXiv math.FA, math.SP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A linear operator T on a Hilbert space H is closed if its graph is closed in H × H, and densely defined if its domain is dense. When T is densely defined, the graph of T∗ is the orthogonal complement of the graph of T turned by (x,y) ↦ (−y,x) (our own).
 
@@ -1504,7 +1504,7 @@
 
 **Remember:** Defining σ<sub>ess</sub>(T) = ⋂<sub>B</sub> σ(T + B) over compact B makes Weyl's invariance under compact perturbations immediate.
 
-*True by definition.* Rank \#5812. MSC 47A10 (Spectrum, resolvent), 47A55, 81Q10. arXiv math.SP, math.FA. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*True by definition.* Rank \#3575. MSC 47A10 (Spectrum, resolvent), 47A55, 81Q10. arXiv math.SP, math.FA. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** The essential spectrum of an operator T is the intersection of the spectra of T + B over all compact operators B. It is the part of the spectrum that no compact perturbation removes.
 
@@ -1522,7 +1522,7 @@
 
 **Remember:** Pairwise commuting normal operators generate a commutative C\*-algebra, diagonalizing together as multiplications.
 
-*True by definition.* Rank \#7739. MSC 47A13 (Several-variable operator theory (spectral, Fredholm, etc.)), 47B15. arXiv math.FA, math.OA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#7593. MSC 47A13 (Several-variable operator theory (spectral, Fredholm, etc.)), 47B15. arXiv math.FA, math.OA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A commuting tuple (T₁, …, Tₙ) of bounded normal operators on a Hilbert space generates a commutative unital C\*-algebra whose character space supports their joint spectrum in ℂⁿ.
 
@@ -1540,7 +1540,7 @@
 
 **Remember:** POVMs relax sharp projections, and Naimark's theorem lifts every POVM to a projection-valued measure on a larger space.
 
-*Makes the theorem clean to state or prove.* Rank \#7770. MSC 47A20 (Dilations, extensions, compressions of linear operators), 47B15, 81P15. arXiv math.FA, quant-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#10639. MSC 47A20 (Dilations, extensions, compressions of linear operators), 47B15, 81P15. arXiv math.FA, quant-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A positive operator-valued measure (POVM) assigns a positive bounded operator F(E) on H to each measurable set E, countably additive with F(X) = I. A Naimark dilation embeds H into a larger Hilbert space K with a projection-valued measure P(E) satisfying F(E) = V\*P(E)V.
 
@@ -1558,7 +1558,7 @@
 
 **Remember:** Declaring X a spectral set when ‖r(T)‖ ≤ ‖r‖<sub>X</sub> makes rational functional calculus automatically contractive on R(X).
 
-*True by definition.* Rank \#7800. MSC 47A25 (Spectral sets of linear operators), 47A60. arXiv math.FA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8140. MSC 47A25 (Spectral sets of linear operators), 47A60. arXiv math.FA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A closed set X ⊆ ℂ containing the spectrum σ(T) is a spectral set for a linear operator T if ‖r(T)‖ ≤ sup<sub>z∈X</sub> \|r(z)\| for every rational function r with poles outside X.
 
@@ -1576,7 +1576,7 @@
 
 **Remember:** Writing X ↦ AX + XB via commuting left/right shifts puts its spectrum in σ(A) + σ(B), ensuring unique solvability.
 
-*True by definition.* Rank \#7829. MSC 47A62 (Equations involving linear operators, with operator unknowns), 47A10. arXiv math.FA, math.OC. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#8354. MSC 47A62 (Equations involving linear operators, with operator unknowns), 47A10. arXiv math.FA, math.OC. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Sylvester equation for bounded Banach-space operators A, B, C is AX + XB = C, where X is an unknown bounded operator. The Rosenblum operator is τ(X) = AX + XB.
 
@@ -1594,7 +1594,7 @@
 
 **Remember:** A dense domain makes z in ⟨Tx, y⟩ = ⟨x, z⟩ unique, so the unbounded adjoint T\* is well defined.
 
-*Makes the theorem clean to state or prove.* Rank \#7861. MSC 47A05 (General (adjoints, conjugates, products, inverses, domains, ranges, etc.)), 47B25. arXiv math.FA, math.SP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#9077. MSC 47A05 (General (adjoints, conjugates, products, inverses, domains, ranges, etc.)), 47B25. arXiv math.FA, math.SP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The adjoint T\* of an operator T sends y to a vector z with ⟨Tx,y⟩ = ⟨x,z⟩ for all x in the domain of T. It is defined at those y for which such a z exists. T is densely defined if its domain is dense.
 
@@ -1612,7 +1612,7 @@
 
 **Remember:** When (A − zI)⁻¹ is compact, λ ↦ 1/(λ − z) turns compact eigenvalues clustering at 0 into discrete eigenvalues of A.
 
-*Makes the theorem clean to state or prove.* Rank \#7882. MSC 47A10 (Spectrum, resolvent). arXiv math.SP, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#9602. MSC 47A10 (Spectrum, resolvent). arXiv math.SP, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A closed operator A has compact resolvent if, for some z, A − zI has a bounded inverse on the whole space that is compact. A compact inverse sends bounded sets to sets with compact closure.
 
@@ -1630,7 +1630,7 @@
 
 **Remember:** Seeking a subspace invariant under T's whole commutant lets Schauder's theorem crack every compact commutant.
 
-*Makes the theorem clean to state or prove.* Rank \#7912. MSC 47A15 (Invariant subspaces of linear operators), 47B07. arXiv math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#10081. MSC 47A15 (Invariant subspaces of linear operators), 47B07. arXiv math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A closed nontrivial subspace M of a Banach space X is hyperinvariant for T if AM ⊆ M for every bounded operator A that commutes with T.
 
@@ -1648,7 +1648,7 @@
 
 **Remember:** An operator is closable if its closed graph stays single-valued, which holds iff its adjoint is densely defined.
 
-*Rules out counterexamples.* Rank \#8792. MSC 47A05 (General (adjoints, conjugates, products, inverses, domains, ranges, etc.)), 46C05. arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#8510. MSC 47A05 (General (adjoints, conjugates, products, inverses, domains, ranges, etc.)), 46C05. arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A densely defined operator T is closable if the closure of its graph is still a graph, so it contains no vertical pair (0,y) with y ≠ 0. Its adjoint is defined at y when x ↦ ⟨Tx,y⟩ is bounded on the domain.
 
@@ -1664,7 +1664,7 @@
 
 **Remember:** Modeling f(A) as multiplication by f ∘ a makes spectral projections of f(A) pull back via 𝟙<sub>B</sub> ∘ f = 𝟙<sub>f⁻¹(B)</sub>.
 
-*True by definition.* Rank \#8820. MSC 47A60 (Functional calculus for linear operators). arXiv math.SP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#6958. MSC 47A60 (Functional calculus for linear operators). arXiv math.SP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** By the spectral theorem, a self-adjoint operator A acts as multiplication by a real function a on some L² space. For a real Borel function f, the operator f(A) is multiplication by f ∘ a. The spectral projection of A for a Borel set B is multiplication by 𝟙<sub>B</sub> ∘ a, where 𝟙<sub>B</sub> is the indicator of B.
 
@@ -1680,7 +1680,7 @@
 
 **Remember:** Placing T and defect operators D<sub>T</sub> = (I − T\*T)<sup>1/2</sup> into a 2×2 block matrix dilates any contraction to a unitary.
 
-*Makes the theorem clean to state or prove.* Rank \#9571. MSC 47A08 (Operator matrices), 47A20. arXiv math.FA. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#969. MSC 47A08 (Operator matrices), 47A20. arXiv math.FA. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A block operator matrix partitions an operator on a direct sum H₁ ⊕ H₂ into four operator entries \[\[A, B\], \[C, D\]\]. For a contraction T on H, its Halmos block matrix on H ⊕ H is U = \[\[T, D<sub>T\*</sub>\], \[D<sub>T</sub>, −T\*\]\] where D<sub>T</sub> = (I − T\*T)<sup>1/2</sup>.
 
@@ -1698,7 +1698,7 @@
 
 **Remember:** Uniform power bounds supₙ ‖Tⁿ‖ &lt; ∞ make Cesàro means kill (I − T)X and converge to a projection on reflexive spaces.
 
-*Rules out counterexamples.* Rank \#10171. MSC 47A35 (Ergodic theory of linear operators), 37A30. arXiv math.FA, math.DS. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#5804. MSC 47A35 (Ergodic theory of linear operators), 37A30. arXiv math.FA, math.DS. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A bounded operator T on a Banach space X is power-bounded if sup<sub>n≥0</sub> ‖Tⁿ‖ &lt; ∞. Its Cesàro averages are Aₙ = n⁻¹ ∑<sub>k=0</sub><sup>n−1</sup> Tᵏ.
 
@@ -1716,7 +1716,7 @@
 
 **Remember:** Encoding W(z) = D + C(zI − A)⁻¹B turns rational operator-function inversion and factorization into block state algebra.
 
-*Makes the theorem clean to state or prove.* Rank \#10807. MSC 47A48 (Operator colligations (= nodes), vessels, linear systems, characteristic functions, realizations, etc.), 93B15. arXiv math.FA, math.OC. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#11027. MSC 47A48 (Operator colligations (= nodes), vessels, linear systems, characteristic functions, realizations, etc.), 93B15. arXiv math.FA, math.OC. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An operator colligation (or linear system node) is a 2×2 block operator \[\[A, B\], \[C, D\]\] acting on state space ⊕ input space, with transfer function W(z) = D + C(zI − A)⁻¹B.
 
@@ -1734,7 +1734,7 @@
 
 **Remember:** Any bounded inverse (T − λI)⁻¹ has a closed graph, so flipping coordinates forces T to be closed whenever ρ(T) ≠ ∅.
 
-*Rules out counterexamples.* Rank \#10837. MSC 47A10 (Spectrum, resolvent), 47A05. arXiv math.SP, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#9736. MSC 47A10 (Spectrum, resolvent), 47A05. arXiv math.SP, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A linear operator T on a complex Banach space X is closed if its graph is closed in X × X. Its spectrum is the set of λ ∈ ℂ for which T − λI has no bounded inverse defined on all of X.
 
@@ -1750,7 +1750,7 @@
 
 **Remember:** Matrix monotonicity at all sizes triggers Löwner's upper half-plane test, instantly ordering t<sup>α</sup> (0 &lt; α ≤ 1).
 
-*True by definition.* Rank \#10869. MSC 47A63 (Linear operator inequalities). arXiv math.FA. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*True by definition.* Rank \#12419. MSC 47A63 (Linear operator inequalities). arXiv math.FA. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A function f on an interval is operator monotone if B − A positive semidefinite implies the same for f(B) − f(A). This must hold for Hermitian matrices of every size with eigenvalues in the interval.
 
@@ -1768,7 +1768,7 @@
 
 **Remember:** A Gel'fand triple Φ ⊂ H ⊂ Φ′ houses Dirac deltas and plane waves in Φ′ as generalized eigenvectors.
 
-*Makes the theorem clean to state or prove.* Rank \#10903. MSC 47A70 ((Generalized) eigenfunction expansions of linear operators; rigged Hilbert spaces), 46A11. arXiv math.FA, math-ph. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#9946. MSC 47A70 ((Generalized) eigenfunction expansions of linear operators; rigged Hilbert spaces), 46A11. arXiv math.FA, math-ph. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A rigged Hilbert space is a chain Φ ⊂ H ⊂ Φ′ of test vectors, ordinary vectors and generalized vectors. Φ is a locally convex space densely and continuously embedded in H, and Φ′ is its continuous antilinear dual. A generalized eigenvector of a symmetric operator A acting continuously on Φ is a nonzero F in Φ′ with F(Aφ) = λF(φ) for every φ in Φ.
 
@@ -1787,7 +1787,7 @@
 
 **Remember:** Operator-norm resolvent convergence keeps noninvertibility closed, blocking spurious spectral limits.
 
-*Rules out counterexamples.* Rank \#11345. MSC 47A55 (Perturbation theory of linear operators). arXiv math.SP, math.FA. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#10494. MSC 47A55 (Perturbation theory of linear operators). arXiv math.SP, math.FA. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** Self-adjoint operators Aₙ converge to A in norm resolvent sense when (Aₙ − iI)⁻¹ converges to (A − iI)⁻¹ in operator norm. Strong resolvent convergence asks only for convergence on each fixed vector.
 
@@ -1803,7 +1803,7 @@
 
 **Remember:** Defining ⟨(A : B)x, x⟩ = inf<sub>y+z=x</sub> (⟨Ay, y⟩ + ⟨Bz, z⟩) extends (A⁻¹ + B⁻¹)⁻¹ to singular positive operators monotonically.
 
-*True by definition.* Rank \#11700. MSC 47A64 (Operator means involving linear operators, shorted linear operators, etc.), 47A63. arXiv math.FA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#10786. MSC 47A64 (Operator means involving linear operators, shorted linear operators, etc.), 47A63. arXiv math.FA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The parallel sum A : B of two invertible positive operators is (A⁻¹ + B⁻¹)⁻¹, extended to all positive operators by the variational infimum ⟨(A : B)x, x⟩ = inf{⟨Ay, y⟩ + ⟨Bz, z⟩ : y + z = x}.
 
@@ -1821,7 +1821,7 @@
 
 **Remember:** Closable forms forbid xₙ → 0 with nonzero Cauchy energy, guaranteeing a closed energy-norm completion.
 
-*Rules out counterexamples.* Rank \#11980. MSC 47A07 (Forms (bilinear, sesquilinear, multilinear)). arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#11240. MSC 47A07 (Forms (bilinear, sesquilinear, multilinear)). arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A nonnegative quadratic form q on a subspace D of a Hilbert space is closed if D is complete in the norm √(‖x‖² + q(x)). It is closable if no energy sits at zero: whenever xₙ → 0 and q(xₙ − xₘ) → 0, also q(xₙ) → 0.
 
@@ -1837,7 +1837,7 @@
 
 **Remember:** For closed densely defined T, ⟨Tu, Tv⟩ is complete in graph norm, so form representation makes T\*T self-adjoint.
 
-*True by definition.* Rank \#12001. MSC 47A07 (Forms (bilinear, sesquilinear, multilinear)). arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#10913. MSC 47A07 (Forms (bilinear, sesquilinear, multilinear)). arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a closed, densely defined operator T between Hilbert spaces, the energy form is a(u,v) = ⟨Tu,Tv⟩ on the domain of T. A nonnegative form is closed if its domain is complete in the form norm √(‖u‖² + a(u,u)).
 
@@ -1853,7 +1853,7 @@
 
 **Remember:** Testing T via scalars ⟨Tx, y⟩ flips to ⟨T\*y, x⟩ by conjugation, making T ↦ T\* WOT-continuous where SOT fails.
 
-*True by definition.* Rank \#12021. MSC 47A05 (General (adjoints, conjugates, products, inverses, domains, ranges, etc.)). arXiv math.FA. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#10308. MSC 47A05 (General (adjoints, conjugates, products, inverses, domains, ranges, etc.)). arXiv math.FA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The weak operator topology is the weakest topology on bounded operators that makes each test T ↦ ⟨Tx,y⟩ continuous. The strong operator topology is the weakest one that makes each map T ↦ Tx continuous in norm.
 
@@ -1869,7 +1869,7 @@
 
 **Remember:** Approximate eigenvectors (T − λI)xₙ → 0 capture all of σ(T) for self-adjoint T, as lower bounds force inverses.
 
-*Rules out counterexamples.* Rank \#12040. MSC 47A10 (Spectrum, resolvent). arXiv math.SP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#11307. MSC 47A10 (Spectrum, resolvent). arXiv math.SP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A scalar λ is an approximate eigenvalue of T if some unit vectors x in the domain make (T − λI)x as small as we like. Otherwise T − λI is bounded below, which means ‖(T − λI)x‖ ≥ c‖x‖ for some c &gt; 0.
 
@@ -1885,7 +1885,7 @@
 
 **Remember:** Equipping dom T with ‖x‖ + ‖Tx‖ identifies it isometrically with the graph, so dom T is complete iff T is closed.
 
-*True by definition.* Rank \#12548. MSC 47A05 (General (adjoints, conjugates, products, inverses, domains, ranges, etc.)). arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#11098. MSC 47A05 (General (adjoints, conjugates, products, inverses, domains, ranges, etc.)). arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The graph norm of a linear operator T from X to Y is ‖x‖ + ‖Tx‖ on the domain of T. The graph of T is the set of pairs (x,Tx) in X × Y, which carries the sum norm.
 
@@ -1903,7 +1903,7 @@
 
 **Remember:** One dense orbit {Tⁿx} makes every iterate hypercyclic and yields a dense G\_δ of hypercyclic vectors.
 
-*True by definition.* Rank \#12933. MSC 47A16 (Cyclic vectors, hypercyclic and chaotic operators), 47B37. arXiv math.FA, math.DS. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#12455. MSC 47A16 (Cyclic vectors, hypercyclic and chaotic operators), 47B37. arXiv math.FA, math.DS. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A bounded linear operator T on a separable Banach space X is hypercyclic if some vector x in X has a dense orbit {Tⁿx : n ≥ 0}.
 
@@ -1921,7 +1921,7 @@
 
 **Remember:** Bounding ‖Tⁿ‖ uniformly for all n ∈ ℤ tames exp(t log T) on ℝ, forcing σ(T) = {λ} to collapse to T = λI.
 
-*Rules out counterexamples.* Rank \#13149. MSC 47A10 (Spectrum, resolvent). arXiv math.SP. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#11828. MSC 47A10 (Spectrum, resolvent). arXiv math.SP. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** An invertible bounded operator on a complex Banach space is doubly power bounded if one constant bounds ‖Tⁿ‖ for all integers n, positive and negative.
 
@@ -1937,7 +1937,7 @@
 
 **Remember:** Borel-set projections E(B) write any self-adjoint operator as A = ∫ λ dE(λ), needing no eigenvectors.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#27. MSC 47B25 (Linear symmetric and selfadjoint operators (unbounded)), 47A60, 28B05. arXiv math.FA, math.SP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#44. MSC 47B25 (Linear symmetric and selfadjoint operators (unbounded)), 47A60, 28B05. arXiv math.FA, math.SP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A spectral measure on ℝ assigns an orthogonal projection E(B) to each Borel set B, with E(ℝ) = I. It is countably additive on each vector: for disjoint Bₙ, ∑ E(Bₙ)x converges in norm to E(⋃ Bₙ)x. E(B) picks out the part of the space where the spectral value lies in B, so no eigenvectors are needed.
 
@@ -1955,7 +1955,7 @@
 
 **Remember:** Requiring dom A = dom A\* (not merely A ⊆ A\*) gives the exact domain condition needed for the spectral theorem.
 
-*Rules out counterexamples.* Rank \#805. MSC 47B25 (Linear symmetric and selfadjoint operators (unbounded)), 47A60. arXiv math.SP, math.FA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#929. MSC 47B25 (Linear symmetric and selfadjoint operators (unbounded)), 47A60. arXiv math.SP, math.FA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A densely defined operator A on a Hilbert space is symmetric if ⟨Ax, y⟩ = ⟨x, Ay⟩ on its domain, that is A ⊆ A\*. It is self-adjoint if A = A\*, so the adjoint has no larger domain.
 
@@ -1973,7 +1973,7 @@
 
 **Remember:** A symmetric operator is essentially self-adjoint if its closure is self-adjoint, yielding a unique unitary evolution.
 
-*True by definition.* Rank \#1802. MSC 47B25 (Linear symmetric and selfadjoint operators (unbounded)), 81Q10, 47D03. arXiv math.FA, math-ph. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#2076. MSC 47B25 (Linear symmetric and selfadjoint operators (unbounded)), 81Q10, 47D03. arXiv math.FA, math-ph. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A densely defined operator H on a complex Hilbert space is symmetric if ⟨Hx, y⟩ = ⟨x, Hy⟩ on its domain. A symmetric H is essentially self-adjoint if it has exactly one self-adjoint extension. Equivalently, its closure is self-adjoint.
 
@@ -1992,7 +1992,7 @@
 
 **Remember:** Counting n\_± = dim ker(A\* ∓ iI) reduces self-adjoint extension existence to matching partial-isometry defect dimensions.
 
-*True by definition.* Rank \#2205. MSC 47B25 (Linear symmetric and selfadjoint operators (unbounded)), 47A20. arXiv math.FA, math.SP. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4260. MSC 47B25 (Linear symmetric and selfadjoint operators (unbounded)), 47A20. arXiv math.FA, math.SP. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a closed densely defined symmetric operator A on H, its deficiency subspaces are N\_± = ker(A\* ∓ iI) and its deficiency indices are the cardinalities n\_± = dim N\_±.
 
@@ -2010,7 +2010,7 @@
 
 **Remember:** Evaluating Φ ⊗ id on maximally entangled matrix units gives the Choi matrix C\_Φ, positive iff Φ is completely positive.
 
-*True by definition.* Rank \#2676. MSC 47B49 (Transformers, preservers (linear operators on spaces of linear operators)), 46L07, 81P45. arXiv math.FA, quant-ph. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#4106. MSC 47B49 (Transformers, preservers (linear operators on spaces of linear operators)), 46L07, 81P45. arXiv math.FA, quant-ph. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For a linear map Φ : Mₙ(ℂ) → Mₘ(ℂ), its Choi matrix is the block matrix C\_Φ = ∑<sub>i,j=1</sub><sup>n</sup> E<sub>ij</sub> ⊗ Φ(E<sub>ij</sub>) ∈ Mₙ(Mₘ(ℂ)), where E<sub>ij</sub> are the standard matrix units.
 
@@ -2028,7 +2028,7 @@
 
 **Remember:** The Cayley isometry (S − iI)(S + iI)⁻¹ reduces self-adjoint extensions to matching deficiency indices.
 
-*Makes the theorem clean to state or prove.* Rank \#2700. MSC 47B25 (Linear symmetric and selfadjoint operators (unbounded)), 47A20, 34L05. arXiv math.SP, math.FA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#794. MSC 47B25 (Linear symmetric and selfadjoint operators (unbounded)), 47A20, 34L05. arXiv math.SP, math.FA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Let S be the closure of a densely defined symmetric operator on a complex Hilbert space. Its Cayley transform (S − iI)(S + iI)⁻¹ is an isometry from the range of S + iI onto the range of S − iI. The deficiency indices are the dimensions of the orthogonal complements of these two ranges.
 
@@ -2046,7 +2046,7 @@
 
 **Remember:** Defining ‖T‖<sub>p</sub> = (∑ s<sub>k</sub>(T)<sup>p</sup>)<sup>1/p</sup> builds noncommutative ℓᵖ Banach ideals obeying Hölder's inequality and S<sub>p</sub>\* = S<sub>q</sub>.
 
-*True by definition.* Rank \#3225. MSC 47B10 (Linear operators belonging to operator ideals (nuclear, p-summing, in the Schatten-von Neumann classes, etc.)), 47B06. arXiv math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#4670. MSC 47B10 (Linear operators belonging to operator ideals (nuclear, p-summing, in the Schatten-von Neumann classes, etc.)), 47B06. arXiv math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For 1 ≤ p &lt; ∞, the Schatten–von Neumann class S<sub>p</sub>(H) consists of compact operators T whose singular values s<sub>k</sub>(T) belong to ℓᵖ, equipped with the Schatten p-norm ‖T‖<sub>p</sub> = (Tr(\|T\|<sup>p</sup>))<sup>1/p</sup> = (∑ s<sub>k</sub>(T)<sup>p</sup>)<sup>1/p</sup>.
 
@@ -2064,7 +2064,7 @@
 
 **Remember:** Commuting with translations turns T into Fourier-side multiplication by a symbol m, with ‖T‖<sub>L²→L²</sub> = ‖m‖<sub>∞</sub> by Plancherel.
 
-*True by definition.* Rank \#3249. MSC 47B48 (Linear operators on Banach algebras), 42A45, 47B90. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#5079. MSC 47B48 (Linear operators on Banach algebras), 42A45, 47B90. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A Fourier multiplier operator T<sub>m</sub> on L²(G) multiplies the Fourier transform of f by a bounded measurable symbol m: (T<sub>m</sub> f)̂(ξ) = m(ξ)f̂(ξ). More generally, a Banach-algebra multiplier satisfies T(ab) = (Ta)b.
 
@@ -2082,7 +2082,7 @@
 
 **Remember:** Scaling an n×n i.i.d. Hermitian matrix by 1/√n makes its resolvent trace solve a quadratic yielding the semicircle law.
 
-*Makes the theorem clean to state or prove.* Rank \#3276. MSC 47B80 (Random linear operators), 60B20, 15B52. arXiv math.PR, math.SP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#3447. MSC 47B80 (Random linear operators), 60B20, 15B52. arXiv math.PR, math.SP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A Wigner random operator is an n×n Hermitian matrix Hₙ = n⁻¹/² Xₙ whose upper-triangular entries are independent centered random variables of common variance σ².
 
@@ -2100,7 +2100,7 @@
 
 **Remember:** Dissipativity ‖(λ − A)x‖ ≥ λ‖x‖ plus surjectivity at one λ₀ &gt; 0 gives all Hille–Yosida bounds via Lumer–Phillips.
 
-*Makes the theorem clean to state or prove.* Rank \#3296. MSC 47B44 (Linear accretive operators, dissipative operators, etc.), 47D06, 58D07. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#5842. MSC 47B44 (Linear accretive operators, dissipative operators, etc.), 47D06, 58D07. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An operator A on a Banach space is dissipative if ‖(λ − A)x‖ ≥ λ‖x‖ for all λ &gt; 0 and x in its domain. In a Hilbert space this means Re⟨Ax, x⟩ ≤ 0. A is maximally dissipative if, also, λ₀ − A is onto for some λ₀ &gt; 0.
 
@@ -2118,7 +2118,7 @@
 
 **Remember:** Orthogonal projections onto finite ε-nets approximate any compact Hilbert operator in norm, matching K(H) to cl(F(H)).
 
-*True by definition.* Rank \#4195. MSC 47B07 (Linear operators defined by compactness properties), 47A58. arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#4033. MSC 47B07 (Linear operators defined by compactness properties), 47A58. arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A finite-rank operator is a bounded linear operator with finite-dimensional range. On a Hilbert space H, the uniform closure of the finite-rank operators coincides with the ideal K(H) of compact operators.
 
@@ -2136,7 +2136,7 @@
 
 **Remember:** Continuity plus positivity of K(x, y) upgrades L² eigenfunction series to uniform convergence and Tr(T<sub>K</sub>) = ∫ K(x, x) dx.
 
-*True by definition.* Rank \#4219. MSC 47B34 (Kernel operators), 47B10, 47B32. arXiv math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#7385. MSC 47B34 (Kernel operators), 47B10, 47B32. arXiv math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A continuous symmetric kernel K(x, y) on a compact space X is positive-definite if ∑ cᵢc̄ⱼ K(xᵢ, xⱼ) ≥ 0 for all finite choices of points and scalars, equivalently its integral operator T<sub>K</sub> is positive on L²(X).
 
@@ -2154,7 +2154,7 @@
 
 **Remember:** Completing dom T in ⟨ξ, Tη⟩ + ⟨ξ, η⟩ builds the Friedrichs self-adjoint extension via Riesz representation.
 
-*Makes the theorem clean to state or prove.* Rank \#4246. MSC 47B25 (Linear symmetric and selfadjoint operators (unbounded)), 47A20, 47A07. arXiv math.SP, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#7060. MSC 47B25 (Linear symmetric and selfadjoint operators (unbounded)), 47A20, 47A07. arXiv math.SP, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let T be a densely defined symmetric operator on a Hilbert space H that is nonnegative, meaning ⟨ξ, Tξ⟩ ≥ 0. Its energy form is the inner product Q(ξ, η) = ⟨ξ, Tη⟩ + ⟨ξ, η⟩ on the domain of T. The energy space H₁ is the completion of the domain in this inner product.
 
@@ -2172,7 +2172,7 @@
 
 **Remember:** Completing finite-rank operators in trace norm extends cyclic tr(TB) = tr(BT) continuously from matrices.
 
-*True by definition. Confidence: medium.* Rank \#4273. MSC 47B10 (Linear operators belonging to operator ideals (nuclear, p-summing, in the Schatten-von Neumann classes, etc.)). arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition. Confidence: medium.* Rank \#966. MSC 47B10 (Linear operators belonging to operator ideals (nuclear, p-summing, in the Schatten-von Neumann classes, etc.)). arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The trace-class operators on a Hilbert space are the completion of the finite-rank operators in the trace norm, the sum of the singular values. The trace is the continuous extension of the finite-rank trace.
 
@@ -2188,7 +2188,7 @@
 
 **Remember:** Closed range makes T an open map onto ran T, equating ran T = (ker T′)⊥ with closedness of ran T′ (Banach).
 
-*Rules out counterexamples.* Rank \#5037. MSC 47B01 (Operators on Banach spaces), 47A05. arXiv math.FA. Level 3: graduate. Mechanism: Test Against Probes.
+*Rules out counterexamples.* Rank \#4928. MSC 47B01 (Operators on Banach spaces), 47A05. arXiv math.FA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A closed densely defined operator T : X → Y between Banach spaces has closed range if ran T is a closed subspace of Y, so T induces a bounded bijection X / ker T → ran T.
 
@@ -2206,7 +2206,7 @@
 
 **Remember:** Tridiagonal matrices with positive off-diagonals model x-multiplication on orthogonal polynomials, bijecting with measures.
 
-*True by definition.* Rank \#5068. MSC 47B36 (Jacobi (tridiagonal) operators (matrices) and generalizations), 42C05. arXiv math.FA, math.SP. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4842. MSC 47B36 (Jacobi (tridiagonal) operators (matrices) and generalizations), 42C05. arXiv math.FA, math.SP. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A Jacobi operator is a symmetric tridiagonal operator on ℓ²(ℕ) given by (Ju)ₙ = aₙu<sub>n+1</sub> + bₙuₙ + a<sub>n−1</sub>u<sub>n−1</sub> with real diagonal bₙ and positive off-diagonal entries aₙ &gt; 0.
 
@@ -2224,7 +2224,7 @@
 
 **Remember:** Symmetrizing plane waves e<sup>i(ξ·Q + x·P)</sup> maps real symbols to self-adjoint operators isometrically from L² to S₂.
 
-*True by definition.* Rank \#5093. MSC 47B90 (Operator theory and harmonic analysis), 47G30, 81S30. arXiv math.FA, math-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#5511. MSC 47B90 (Operator theory and harmonic analysis), 47G30, 81S30. arXiv math.FA, math-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Weyl quantization (Wigner–Weyl transform) sends a phase-space symbol a(x, ξ) on ℝ²ⁿ to the operator Op<sup>w</sup>(a) = (2π)⁻ⁿ ∬ â(η, y) e<sup>i(η·Q + y·P)</sup> dη dy acting on L²(ℝⁿ).
 
@@ -2242,7 +2242,7 @@
 
 **Remember:** Normality makes exp(zN\* − z̄N) unitary, so Liouville's theorem forces any B commuting with N to commute with N\*.
 
-*Makes the theorem clean to state or prove.* Rank \#5836. MSC 47B15 (Hermitian and normal operators (spectral measures, functional calculus, etc.)), 47A05, 47L30. arXiv math.FA, math.OA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#9495. MSC 47B15 (Hermitian and normal operators (spectral measures, functional calculus, etc.)), 47A05, 47L30. arXiv math.FA, math.OA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The commutant {N}′ of a bounded operator N on H consists of all bounded B with BN = NB. When N is normal (N\*N = NN\*), the exponential exp(zN\* − z̄N) is unitary for every z ∈ ℂ.
 
@@ -2260,7 +2260,7 @@
 
 **Remember:** A Hankel matrix has entries a<sub>i+j</sub>, making its operator norm equal dist(φ, H∞) by Nehari's theorem.
 
-*True by definition.* Rank \#5864. MSC 47B35 (Toeplitz operators, Hankel operators, Wiener-Hopf operators), 30H10, 30H45. arXiv math.FA, math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#2145. MSC 47B35 (Toeplitz operators, Hankel operators, Wiener-Hopf operators), 30H10, 30H45. arXiv math.FA, math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A Hankel operator H\_φ : H² → (H²)⊥ compresses multiplication by a symbol φ ∈ L∞(𝕋) to the orthogonal complement of Hardy space, represented in the Fourier basis by a Hankel matrix whose (i, j) entry depends only on i + j.
 
@@ -2278,7 +2278,7 @@
 
 **Remember:** Convolving with c<sub>n,α</sub>\|x\|<sup>α−n</sup> acts as (−Δ)<sup>−α/2</sup>, mapping Lᵖ boundedly into L<sup>q</sup> whenever 1/q = 1/p − α/n.
 
-*True by definition.* Rank \#5893. MSC 47B92 (Operators on real function spaces), 42B20, 47G10. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#9241. MSC 47B92 (Operators on real function spaces), 42B20, 47G10. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For 0 &lt; α &lt; n on ℝⁿ, the Riesz potential operator I\_α = (−Δ)<sup>−α/2</sup> acts by convolution with the homogeneous kernel c<sub>n,α</sub>\|x\|<sup>α−n</sup>, equivalently Fourier multiplication by \|ξ\|<sup>−α</sup>.
 
@@ -2296,7 +2296,7 @@
 
 **Remember:** Preserving a total convex cone forces a positive compact operator's spectral radius to be an eigenvalue.
 
-*Makes the theorem clean to state or prove.* Rank \#5920. MSC 47B65 (Positive linear operators and order-bounded operators), 47B07, 35J15. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#9247. MSC 47B65 (Positive linear operators and order-bounded operators), 47B07, 35J15. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A closed convex cone K in a Banach space X is total if K ∩ −K = {0} and K − K is dense in X. A linear operator T is positive if T(K) ⊆ K.
 
@@ -2314,7 +2314,7 @@
 
 **Remember:** Requiring P(A ∩ B) = P(A)P(B) turns simple-function products into operator products and makes integration a homomorphism.
 
-*True by definition.* Rank \#6854. MSC 47B15 (Hermitian and normal operators (spectral measures, functional calculus, etc.)), 28B05. arXiv math.FA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5693. MSC 47B15 (Hermitian and normal operators (spectral measures, functional calculus, etc.)), 28B05. arXiv math.FA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A projection-valued measure P assigns an orthogonal projection on a Hilbert space to each measurable set, with P of the whole space equal to I. It is countably additive on each vector and turns intersections into products: P(A ∩ B) = P(A)P(B). Its spectral integral replaces each indicator in a simple function by its projection, and extends to bounded measurable functions by uniform limits.
 
@@ -2330,7 +2330,7 @@
 
 **Remember:** Viewing the Hadamard product A ∘ B as a principal submatrix of A ⊗ B makes positivity preservation instant (Schur product).
 
-*True by definition.* Rank \#6887. MSC 47B49 (Transformers, preservers (linear operators on spaces of linear operators)), 15A45, 47A80. arXiv math.FA, math.RA. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#9518. MSC 47B49 (Transformers, preservers (linear operators on spaces of linear operators)), 15A45, 47A80. arXiv math.FA, math.RA. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Hadamard (or Schur) product of two n×n matrices A and B is the entrywise product (A ∘ B)<sub>ij</sub> = A<sub>ij</sub>B<sub>ij</sub>; the linear map B ↦ A ∘ B is a Schur multiplier.
 
@@ -2348,7 +2348,7 @@
 
 **Remember:** Mean-value bounds make point evaluation continuous on A²(D), closing it inside L²(D) with an explicit Bergman projection.
 
-*True by definition.* Rank \#6919. MSC 47B91 (Operators on complex function spaces), 47B32, 30H20. arXiv math.FA, math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#4843. MSC 47B91 (Operators on complex function spaces), 47B32, 30H20. arXiv math.FA, math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The Bergman space A²(D) is the subspace of holomorphic functions in L²(D) on a domain D ⊆ ℂⁿ. The Bergman projection is the orthogonal projection P : L²(D) → A²(D) given by integrating against the Bergman kernel K(z, w).
 
@@ -2366,7 +2366,7 @@
 
 **Remember:** Defining the Ruelle–Perron–Frobenius operator as dual to composition turns invariant measures into eigenvalue-1 eigenvectors.
 
-*True by definition.* Rank \#7950. MSC 47B33 (Linear composition operators), 37C30, 47B65. arXiv math.FA, math.DS. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#3717. MSC 47B33 (Linear composition operators), 37C30, 47B65. arXiv math.FA, math.DS. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** For a measurable map T with Jacobian weight g, the transfer (Ruelle–Perron–Frobenius) operator pushes densities forward by (L f)(x) = ∑<sub>T(y)=x</sub> g(y)f(y), dual to the composition operator f ↦ f ∘ T.
 
@@ -2384,7 +2384,7 @@
 
 **Remember:** Quotienting the Toeplitz algebra by K(H²) yields C(𝕋), making symbol multiplication exact modulo compacts.
 
-*Makes the theorem clean to state or prove.* Rank \#7980. MSC 47B35 (Toeplitz operators, Hankel operators, Wiener-Hopf operators), 47C15, 47A53. arXiv math.FA, math.OA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#9036. MSC 47B35 (Toeplitz operators, Hankel operators, Wiener-Hopf operators), 47C15, 47A53. arXiv math.FA, math.OA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Toeplitz algebra 𝒯 is the C\*-algebra generated by the unilateral shift S on H²(𝕋); every element of 𝒯 has the form T<sub>f</sub> + K with continuous symbol f ∈ C(𝕋) and compact K.
 
@@ -2402,7 +2402,7 @@
 
 **Remember:** Band projections in a Riesz space mimic spectral projections, yielding Radon–Nikodym and spectral approximation from order.
 
-*Makes the theorem clean to state or prove.* Rank \#8848. MSC 47B60 (Linear operators on ordered spaces), 46A40. arXiv math.FA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#11966. MSC 47B60 (Linear operators on ordered spaces), 46A40. arXiv math.FA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A Riesz space (vector lattice) is a partially ordered vector space in which every pair x, y has a supremum x ∨ y and infimum x ∧ y. It has the principal projection property if every principal band has a band projection.
 
@@ -2420,7 +2420,7 @@
 
 **Remember:** Defining sₙ(T) as the distance to rank &lt; n operators proves sₙ(ATB) ≤ ‖A‖ sₙ(T) ‖B‖ in one triangle-free line.
 
-*True by definition.* Rank \#8868. MSC 47B06 (Riesz operators; eigenvalue distributions; approximation numbers, s-numbers, Kolmogorov numbers, entropy numbers, etc. of operators), 47B10. arXiv math.FA, math.SP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#1156. MSC 47B06 (Riesz operators; eigenvalue distributions; approximation numbers, s-numbers, Kolmogorov numbers, entropy numbers, etc. of operators), 47B10. arXiv math.FA, math.SP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a compact operator T between Hilbert spaces, the nth singular value sₙ(T) is the operator-norm distance from T to the operators of rank less than n.
 
@@ -2436,7 +2436,7 @@
 
 **Remember:** Extending det(I + A) continuously from finite-rank maps in trace norm carries det((I+A)(I+B)) = det(I+A)det(I+B).
 
-*True by definition.* Rank \#10206. MSC 47B10 (Linear operators belonging to operator ideals (nuclear, p-summing, in the Schatten-von Neumann classes, etc.)), 45B05. arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#6522. MSC 47B10 (Linear operators belonging to operator ideals (nuclear, p-summing, in the Schatten-von Neumann classes, etc.)), 45B05. arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a finite-rank operator A on a Hilbert space, det(I + A) is the ordinary determinant on any finite-dimensional subspace containing the range of A. The trace norm of a compact operator is the sum of its singular values. For A of finite trace norm, the Fredholm determinant det(I + A) is the extension of this function that is continuous in trace norm.
 
@@ -2454,7 +2454,7 @@
 
 **Remember:** Commutativity via spectral projections makes exp(itA) and exp(isB) commute, avoiding Nelson's trap.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#10241. MSC 47B25 (Linear symmetric and selfadjoint operators (unbounded)), 47A60. arXiv math.SP, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Rules out counterexamples. Confidence: medium.* Rank \#2255. MSC 47B25 (Linear symmetric and selfadjoint operators (unbounded)), 47A60. arXiv math.SP, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Two self-adjoint operators A and B, possibly unbounded, commute if every spectral projection of A commutes with every spectral projection of B.
 
@@ -2472,7 +2472,7 @@
 
 **Remember:** Keeping σ(A) in a sector with ‖(z − A)⁻¹‖ ≤ C/\|z\| outside makes ∫ e<sup>-tz</sup>(z − A)⁻¹ dz an analytic semigroup.
 
-*Makes the theorem clean to state or prove.* Rank \#10275. MSC 47B12 (Sectorial operators), 47D06. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#11443. MSC 47B12 (Sectorial operators), 47D06. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A closed operator A is sectorial of angle ω &lt; π/2 if its spectrum lies in the sector \|arg z\| ≤ ω and ‖z(zI − A)⁻¹‖ is uniformly bounded outside every larger sector.
 
@@ -2490,7 +2490,7 @@
 
 **Remember:** Relaxing T\*T = TT\* to T\*T ≥ TT\* preserves ‖Tx‖ ≥ ‖T\*x‖, forcing ‖Tⁿ‖ = ‖T‖ⁿ and equating norm with spectral radius.
 
-*Rules out counterexamples.* Rank \#10929. MSC 47B20 (Subnormal operators, hyponormal operators, etc.), 47A10. arXiv math.FA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#11633. MSC 47B20 (Subnormal operators, hyponormal operators, etc.), 47A10. arXiv math.FA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A bounded Hilbert-space operator T is hyponormal if its self-commutator T\*T − TT\* is positive semidefinite, equivalently ‖T\*x‖ ≤ ‖Tx‖ for every vector x.
 
@@ -2508,7 +2508,7 @@
 
 **Remember:** A Hilbert-space operator is compact iff it turns weak convergence into norm convergence, exposing non-compact maps.
 
-*Rules out counterexamples.* Rank \#10952. MSC 47B07 (Linear operators defined by compactness properties). arXiv math.FA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#2341. MSC 47B07 (Linear operators defined by compactness properties). arXiv math.FA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A bounded operator on a Hilbert space is compact if the image of every bounded set has compact closure. It is completely continuous if it turns weakly convergent sequences into norm-convergent ones.
 
@@ -2524,7 +2524,7 @@
 
 **Remember:** Classifying compact maps by ℓ² vs ℓ¹ singular values turns AB ∈ S₁ for A, B ∈ S₂ into Cauchy–Schwarz.
 
-*Rules out counterexamples.* Rank \#10975. MSC 47B10 (Linear operators belonging to operator ideals (nuclear, p-summing, in the Schatten-von Neumann classes, etc.)). arXiv math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Rules out counterexamples.* Rank \#12322. MSC 47B10 (Linear operators belonging to operator ideals (nuclear, p-summing, in the Schatten-von Neumann classes, etc.)). arXiv math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A Hilbert–Schmidt operator is a compact operator on a Hilbert space whose singular values (the eigenvalues of √(A\*A)) have a finite sum of squares. Trace class asks for a finite sum, and compactness only for singular values tending to zero.
 
@@ -2540,7 +2540,7 @@
 
 **Remember:** Writing det(I + zK) = ∑ zⁿ tr(ΛⁿK) bounds terms by ‖K‖₁ⁿ/n!, proving entirety on ℂ by comparison with exp(\|z\|‖K‖₁).
 
-*True by definition.* Rank \#11371. MSC 47B10 (Linear operators belonging to operator ideals (nuclear, p-summing, in the Schatten-von Neumann classes, etc.)), 45B05. arXiv math.FA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#4845. MSC 47B10 (Linear operators belonging to operator ideals (nuclear, p-summing, in the Schatten-von Neumann classes, etc.)), 45B05. arXiv math.FA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Fredholm determinant of a trace-class operator K on a separable Hilbert space is the power series det(I + zK) = ∑ zⁿ tr(ΛⁿK). Here ΛⁿK is K acting on each factor of the nth exterior power, and the term for n = 0 is one.
 
@@ -2558,7 +2558,7 @@
 
 **Remember:** For normal A, the indicator χ(A) of a clopen spectral piece equals the Riesz contour projector, forcing self-adjointness.
 
-*True by definition.* Rank \#11715. MSC 47B15 (Hermitian and normal operators (spectral measures, functional calculus, etc.)), 47A60. arXiv math.SP, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#4392. MSC 47B15 (Hermitian and normal operators (spectral measures, functional calculus, etc.)), 47A60. arXiv math.SP, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Let A be a bounded normal operator on a Hilbert space, one that commutes with its adjoint. Let σ₀ be a part of its spectrum that is open and closed in the spectrum. The spectral projection χ(A) comes from the continuous functional calculus, where χ is 1 on σ₀ and 0 on the rest of the spectrum.
 
@@ -2574,7 +2574,7 @@
 
 **Remember:** A subnormal operator restricts a normal N to H; banning smaller reducing spaces makes N unique up to unitarity.
 
-*Rules out counterexamples.* Rank \#12702. MSC 47B20 (Subnormal operators, hyponormal operators, etc.), 47A20. arXiv math.FA. Level 3: graduate. Mechanism: Define by Universal Property.
+*Rules out counterexamples.* Rank \#12342. MSC 47B20 (Subnormal operators, hyponormal operators, etc.), 47A20. arXiv math.FA. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A bounded operator A on H is subnormal if it is the restriction of a normal operator N on a larger Hilbert space K ⊇ H. The extension N is minimal if K has no proper reducing subspace of N containing H.
 
@@ -2592,7 +2592,7 @@
 
 **Remember:** Summing GNS representations over all states embeds every abstract C\*-algebra isometrically inside B(H).
 
-*Makes the theorem clean to state or prove.* Rank \#648. MSC 47C15 (Linear operators in C<sup>\*-</sup> or von Neumann algebras), 46L05, 46K05. arXiv math.FA, math.OA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#1974. MSC 47C15 (Linear operators in C<sup>\*-</sup> or von Neumann algebras), 46L05, 46K05. arXiv math.FA, math.OA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An abstract C\*-algebra is a Banach \*-algebra satisfying ‖a\*a‖ = ‖a‖². A faithful \*-representation is an isometric \*-homomorphism π : A → B(H) into bounded Hilbert-space operators.
 
@@ -2610,7 +2610,7 @@
 
 **Remember:** The C\*-identity ‖T\*T‖ = ‖T‖² forces ‖T‖ = √r(T\*T), making every injective \*-homomorphism isometric.
 
-*True by definition.* Rank \#1484. MSC 47C15 (Linear operators in C<sup>\*-</sup> or von Neumann algebras), 46L05. arXiv math.OA, math.FA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#569. MSC 47C15 (Linear operators in C<sup>\*-</sup> or von Neumann algebras), 46L05. arXiv math.OA, math.FA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A C\*-algebra is a Banach \*-algebra of operators whose norm and involution satisfy the C\*-identity ‖T\*T‖ = ‖T‖² for every element T.
 
@@ -2628,7 +2628,7 @@
 
 **Remember:** Weak-operator closure puts every spectral projection and polar partial isometry of T ∈ M right back inside M.
 
-*True by definition.* Rank \#2231. MSC 47C15 (Linear operators in C<sup>\*-</sup> or von Neumann algebras), 46L10. arXiv math.OA, math.FA. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#298. MSC 47C15 (Linear operators in C<sup>\*-</sup> or von Neumann algebras), 46L10. arXiv math.OA, math.FA. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A von Neumann algebra M ⊆ B(H) is a unital \*-subalgebra closed in the weak (equivalently strong) operator topology, characterized algebraically by M = M″.
 
@@ -2646,7 +2646,7 @@
 
 **Remember:** Strong-operator approximation of T ∈ M from a dense \*-subalgebra A never needs norms above ‖T‖, keeping unit balls dense.
 
-*Rules out counterexamples.* Rank \#3325. MSC 47C15 (Linear operators in C<sup>\*-</sup> or von Neumann algebras), 46L10. arXiv math.OA, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#3790. MSC 47C15 (Linear operators in C<sup>\*-</sup> or von Neumann algebras), 46L10. arXiv math.OA, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Given a \*-subalgebra A of B(H) with strong-operator closure M, the Kaplansky density property states that the closed unit ball of A is strongly dense in the closed unit ball of M.
 
@@ -2664,7 +2664,7 @@
 
 **Remember:** Because AT = TA implies AT⁻¹ = T⁻¹A, the commutant S′ is automatically an inverse-closed algebra preserving operator spectra.
 
-*True by definition.* Rank \#5947. MSC 47C05 (Linear operators in algebras), 47C15, 46L10. arXiv math.FA, math.OA. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#3082. MSC 47C05 (Linear operators in algebras), 47C15, 46L10. arXiv math.FA, math.OA. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** The commutant (centralizer) S′ of a subset S of B(H) is the set of all bounded operators commuting with every element of S; the bicommutant is S″ = (S′)′.
 
@@ -2682,7 +2682,7 @@
 
 **Remember:** Every boundary point λ ∈ ∂σ(T) makes T − λI a topological zero divisor, yielding approximate eigenvectors and permanence.
 
-*True by definition.* Rank \#8014. MSC 47C05 (Linear operators in algebras), 47A10, 46H05. arXiv math.FA, math.OA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#9509. MSC 47C05 (Linear operators in algebras), 47A10, 46H05. arXiv math.FA, math.OA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An element z of a Banach algebra A is a left topological divisor of zero if there exists a sequence of unit elements xₙ ∈ A (‖xₙ‖ = 1) such that zxₙ → 0.
 
@@ -2700,7 +2700,7 @@
 
 **Remember:** Axiomatizing (ab)\* = b\*a\* and (a\*)\* = a lets positivity a\*a, symmetry, and \*-homomorphisms work purely algebraically.
 
-*True by definition.* Rank \#8044. MSC 47C10 (Linear operators in ^\*-algebras), 46K05. arXiv math.FA, math.OA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3460. MSC 47C10 (Linear operators in ^\*-algebras), 46K05. arXiv math.FA, math.OA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A \*-algebra (involutive algebra) over ℂ is an associative algebra equipped with a conjugate-linear involution a ↦ a\* satisfying (a\*)\* = a and (ab)\* = b\*a\*.
 
@@ -2718,7 +2718,7 @@
 
 **Remember:** Requiring only strong continuity on a unitary group U<sub>t</sub> forces a unique self-adjoint generator A with U<sub>t</sub> = exp(itA).
 
-*True by definition.* Rank \#976. MSC 47D03 (Groups and semigroups of linear operators), 47B25, 81Q10. arXiv math.FA, math-ph. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#2550. MSC 47D03 (Groups and semigroups of linear operators), 47B25, 81Q10. arXiv math.FA, math-ph. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A strongly continuous one-parameter unitary group on a Hilbert space H is a homomorphism t ↦ U<sub>t</sub> from ℝ into unitary operators on H such that t ↦ U<sub>t</sub> ψ is norm-continuous for every ψ ∈ H.
 
@@ -2737,7 +2737,7 @@
 
 **Remember:** Asking only orbit continuity t ↦ T(t)x allows unbounded generators, matching resolvent bounds to C₀-semigroups.
 
-*Makes the theorem clean to state or prove.* Rank \#1179. MSC 47D06 (One-parameter semigroups and linear evolution equations), 35K90, 45N05. arXiv math.FA, math.PR. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#2012. MSC 47D06 (One-parameter semigroups and linear evolution equations), 35K90, 45N05. arXiv math.FA, math.PR. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A one-parameter semigroup is a family of bounded operators T(t), t ≥ 0, with T(0) = I and T(s + t) = T(s)T(t). It is strongly continuous if t ↦ T(t)x is continuous for each vector x. This allows an unbounded generator A, the derivative of T(t)x at t = 0 where it exists (our own).
 
@@ -2755,7 +2755,7 @@
 
 **Remember:** Defining the product limit (e<sup>tA/n</sup> e<sup>tB/n</sup>)<sup>n</sup> recovers e<sup>t(A+B)</sup> even when unbounded generators A and B fail to commute.
 
-*Makes the theorem clean to state or prove.* Rank \#3351. MSC 47D03 (Groups and semigroups of linear operators), 47D06, 81Q10. arXiv math.FA, math-ph. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#4221. MSC 47D03 (Groups and semigroups of linear operators), 47D06, 81Q10. arXiv math.FA, math-ph. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Given two generators A and B of contraction semigroups, the Lie–Trotter product approximates the combined evolution at time t by iterating alternating small steps (e<sup>tA/n</sup> e<sup>tB/n</sup>)<sup>n</sup>.
 
@@ -2773,7 +2773,7 @@
 
 **Remember:** Encoding diffusion as a closed symmetric form contracting under unit truncation builds Markov semigroups even on fractals.
 
-*True by definition.* Rank \#5121. MSC 47D07 (Markov semigroups and applications to diffusion processes), 31C25, 60J45. arXiv math.FA, math.PR. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#4048. MSC 47D07 (Markov semigroups and applications to diffusion processes), 31C25, 60J45. arXiv math.FA, math.PR. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A Dirichlet form on L²(X, μ) is a densely defined, closed, nonnegative symmetric bilinear form E such that normal contractions (truncating u to (u ∨ 0) ∧ 1) do not increase E(u, u).
 
@@ -2791,7 +2791,7 @@
 
 **Remember:** Requiring A(∫₀ᵗ u(s) ds) = u(t) − x only on the integral extends solutions to every initial vector x via T(t)x.
 
-*Makes the theorem clean to state or prove.* Rank \#5983. MSC 47D06 (One-parameter semigroups and linear evolution equations). arXiv math.FA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#10724. MSC 47D06 (One-parameter semigroups and linear evolution equations). arXiv math.FA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** For a closed operator A on a Banach space X, a mild solution with initial vector x is a continuous map u: \[0, ∞) → X. Its integral v(t) = ∫₀ᵗ u(s) ds must lie in the domain of A and satisfy Av(t) = u(t) − x for all t ≥ 0. Only the integral, not u itself, must lie in the domain.
 
@@ -2809,7 +2809,7 @@
 
 **Remember:** Choosing C₀(X) makes positive contraction semigroups automatically yield right-continuous strong Markov processes.
 
-*True by definition.* Rank \#6015. MSC 47D07 (Markov semigroups and applications to diffusion processes), 60J35, 31D05. arXiv math.PR, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#5954. MSC 47D07 (Markov semigroups and applications to diffusion processes), 60J35, 31D05. arXiv math.PR, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** On a locally compact Hausdorff space X with countable base, a Feller semigroup is a strongly continuous contraction semigroup (T<sub>t</sub>)<sub>t≥0</sub> of positive linear operators on C₀(X) with the supremum norm.
 
@@ -2827,7 +2827,7 @@
 
 **Remember:** Putting (λI − A)⁻¹ in H<sup>∞</sup>(ℂ₊) fixes spectral-bound failure, giving an exact Hilbert-space test for exponential decay.
 
-*True by definition.* Rank \#6951. MSC 47D06 (One-parameter semigroups and linear evolution equations), 47A10, 93D20. arXiv math.FA, math.OC. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#10160. MSC 47D06 (One-parameter semigroups and linear evolution equations), 47A10, 93D20. arXiv math.FA, math.OC. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A C₀-semigroup T(t) on a Hilbert space H is uniformly exponentially stable if ‖T(t)‖ ≤ M e<sup>−ωt</sup> for some M ≥ 1 and ω &gt; 0; its generator's resolvent lies in H<sup>∞</sup>(ℂ₊; L(H)) if it is analytic and uniformly bounded on {Re λ &gt; 0}.
 
@@ -2846,7 +2846,7 @@
 
 **Remember:** Demanding operator-norm continuity ‖T(t) − I‖ → 0 forces T(t) = exp(tA) with bounded A, ruling out all PDE generators.
 
-*Rules out counterexamples.* Rank \#9595. MSC 47D03 (Groups and semigroups of linear operators), 47D06. arXiv math.FA. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#12676. MSC 47D03 (Groups and semigroups of linear operators), 47D06. arXiv math.FA. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A one-parameter semigroup T(t) on a Banach space X is uniformly continuous if lim<sub>t↓0</sub> ‖T(t) − I‖ = 0 in the operator norm.
 
@@ -2864,7 +2864,7 @@
 
 **Remember:** Expanding e<sup>t(A+B)</sup> as a time-ordered Dyson integral series makes bounded perturbation of any C₀-generator immediate.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9619. MSC 47D06 (One-parameter semigroups and linear evolution equations), 47A55. arXiv math.FA, math-ph. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#4990. MSC 47D06 (One-parameter semigroups and linear evolution equations), 47A55. arXiv math.FA, math-ph. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For a C₀-semigroup T(t) with generator A and a bounded operator B, the Dyson–Phillips series defines S(t) = ∑<sub>n=0</sub><sup>∞</sup> S<sub>n</sub>(t) recursively by S₀(t) = T(t) and S<sub>n+1</sub>(t)x = ∫₀<sup>t</sup> T(t − s) B S<sub>n</sub>(s)x ds.
 
@@ -2882,7 +2882,7 @@
 
 **Remember:** Requiring T(t₀) to be compact for one t₀ &gt; 0 makes T(t) eventually norm-continuous, locking growth to the generator spectrum.
 
-*Rules out counterexamples.* Rank \#10300. MSC 47D06 (One-parameter semigroups and linear evolution equations), 47B07. arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#12832. MSC 47D06 (One-parameter semigroups and linear evolution equations), 47B07. arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A strongly continuous semigroup T(t) is eventually compact if there exists t₀ &gt; 0 such that T(t₀) is a compact operator (hence T(t) is compact for all t ≥ t₀).
 
@@ -2900,7 +2900,7 @@
 
 **Remember:** Norm-continuous semigroups have Laplace-transform resolvents, so simplex folding turns (λI − A)⁻ⁿ into time moments.
 
-*True by definition.* Rank \#10994. MSC 47D03 (Groups and semigroups of linear operators), 44A10. arXiv math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#9960. MSC 47D03 (Groups and semigroups of linear operators), 44A10. arXiv math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A uniformly continuous semigroup on a complex Banach space is a family of bounded operators T(t), t ≥ 0, with T(0) = I and T(s + t) = T(s)T(t). It must satisfy T(t) → I in norm as t ↓ 0. Its generator A is the norm limit of (T(t) − I)/t as t ↓ 0.
 
@@ -2916,7 +2916,7 @@
 
 **Remember:** Averaging a C₀-semigroup over a convolution semigroup of measures turns measure convolution into semigroup composition.
 
-*True by definition.* Rank \#11397. MSC 47D06 (One-parameter semigroups and linear evolution equations). arXiv math.FA. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#10900. MSC 47D06 (One-parameter semigroups and linear evolution equations). arXiv math.FA. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A convolution semigroup is a family of subprobability measures μₜ, t ≥ 0, on \[0, ∞) whose convolutions satisfy μₛ ∗ μₜ = μₛ₊ₜ. Here μ₀ is the unit mass at zero, and μₜ tends to μ₀ against continuous compactly supported functions as t ↓ 0. The subordinate operators average a semigroup S over random times: Sμ(t)x = ∫ S(r)x dμₜ(r).
 
@@ -2932,7 +2932,7 @@
 
 **Remember:** Positivity, P<sub>t</sub> 1 = 1, and an invariant measure μ make every Markov operator P<sub>t</sub> an L²(μ) contraction.
 
-*True by definition.* Rank \#11733. MSC 47D07 (Markov semigroups and applications to diffusion processes), 60J35. arXiv math.PR, math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6910. MSC 47D07 (Markov semigroups and applications to diffusion processes), 60J35. arXiv math.PR, math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Markov semigroup {P<sub>t</sub>}<sub>t≥0</sub> consists of positivity-preserving linear operators with P<sub>t</sub> 1 = 1 and P<sub>s</sub> P<sub>t</sub> = P<sub>s+t</sub>, together with an invariant measure μ satisfying ∫ P<sub>t</sub> f dμ = ∫ f dμ.
 
@@ -2950,7 +2950,7 @@
 
 **Remember:** Replacing T(t+s) = T(t)T(s) by C(t+s) + C(t−s) = 2C(t)C(s) characterizes well-posed second-order equations u'' = Au.
 
-*True by definition. Confidence: medium.* Rank \#11754. MSC 47D09 (Operator sine and cosine functions and higher-order Cauchy problems), 34G10. arXiv math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition. Confidence: medium.* Rank \#1206. MSC 47D09 (Operator sine and cosine functions and higher-order Cauchy problems), 34G10. arXiv math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A strongly continuous cosine operator function on a Banach space X is a family (C(t))<sub>t∈ℝ</sub> of bounded operators with C(0) = I and d'Alembert's functional equation C(t + s) + C(t − s) = 2C(t)C(s); its generator is Au = C''(0)u.
 
@@ -2969,7 +2969,7 @@
 
 **Remember:** Operator-norm continuity past some t₀ restores spectral mapping, equating exponential decay rate to sup Re σ(A).
 
-*Rules out counterexamples.* Rank \#12058. MSC 47D06 (One-parameter semigroups and linear evolution equations), 35B35. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#12570. MSC 47D06 (One-parameter semigroups and linear evolution equations), 35B35. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A strongly continuous semigroup T(t) is eventually norm-continuous if t ↦ T(t) is continuous in operator norm for all t beyond some time. Analytic semigroups, such as those that uniformly elliptic operators generate, have this property. The growth bound of T(t) is the infimum of all ω with ‖T(t)‖ ≤ M exp(ωt) for some M.
 
@@ -2987,7 +2987,7 @@
 
 **Remember:** Diagonalizing the period-T monodromy matrix splits every periodic ODE into a periodic basis and a constant matrix.
 
-*True by definition.* Rank \#8076. MSC 47E05 (General theory of ordinary differential operators), 34C25, 34L05. arXiv math.SP, math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4335. MSC 47E05 (General theory of ordinary differential operators), 34C25, 34L05. arXiv math.SP, math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a T-periodic linear ODE system x' = A(t)x, the monodromy matrix is Φ(T) where Φ(t) is the fundamental matrix with Φ(0) = I; its eigenvalues are the Floquet multipliers.
 
@@ -3005,7 +3005,7 @@
 
 **Remember:** Factoring L − λ₀ = A\*A and swapping to AA\* preserves nonzero eigenvalues and intertwines eigenfunctions algebraically.
 
-*True by definition.* Rank \#9647. MSC 47E05 (General theory of ordinary differential operators), 34L40, 37K10. arXiv math.SP, nlin.SI. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8882. MSC 47E05 (General theory of ordinary differential operators), 34L40, 37K10. arXiv math.SP, nlin.SI. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Given a second-order Sturm–Liouville operator L = −d²/dx² + V(x) and a nodeless solution u₀ of Lu₀ = λ₀u₀, the Darboux transformation factors L − λ₀ = A\*A with A = d/dx − u₀'/u₀ and defines the partner L̃ = AA\* + λ₀.
 
@@ -3023,7 +3023,7 @@
 
 **Remember:** Lifting x(t) to its past window x<sub>t</sub>(θ) = x(t + θ) turns a delay equation into a C₀-semigroup on C(\[−τ, 0\]).
 
-*Makes the theorem clean to state or prove.* Rank \#10323. MSC 47E07 (Functional-differential and differential-difference operators), 34K06, 47D06. arXiv math.FA, math.DS. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#8440. MSC 47E07 (Functional-differential and differential-difference operators), 34K06, 47D06. arXiv math.FA, math.DS. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For a delay differential equation x'(t) = L(x<sub>t</sub>) depending on the history segment x<sub>t</sub>(θ) = x(t + θ) for θ ∈ \[−τ, 0\], the functional state space is C(\[−τ, 0\], ℝⁿ) with generator (Aφ)(θ) = φ'(θ) subject to φ'(0) = Lφ.
 
@@ -3041,7 +3041,7 @@
 
 **Remember:** Counting L² solutions of (L − i)u = 0 near a singular end separates limit-point (no BC) from limit-circle.
 
-*Makes the theorem clean to state or prove.* Rank \#12070. MSC 47E05 (General theory of ordinary differential operators), 34B20. arXiv math.SP, math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#9972. MSC 47E05 (General theory of ordinary differential operators), 34B20. arXiv math.SP, math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A singular Sturm–Liouville endpoint is limit-circle if all solutions of (L − λ)u = 0 are square-integrable near it for some nonreal λ, and limit-point if only a one-dimensional subspace is.
 
@@ -3059,7 +3059,7 @@
 
 **Remember:** Requiring the top-order symbol p<sub>m</sub>(x, ξ) ≠ 0 for ξ ≠ 0 lets one invert p<sub>m</sub> microlocally to build a parametrix.
 
-*Makes the theorem clean to state or prove.* Rank \#1827. MSC 47F10 (Elliptic operators and their generalizations), 35J30, 35G05. arXiv math.AP, math.SP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#99. MSC 47F10 (Elliptic operators and their generalizations), 35J30, 35G05. arXiv math.AP, math.SP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A linear partial differential operator P of order m is elliptic if its principal symbol p<sub>m</sub>(x, ξ) (its highest-order polynomial in ξ) is invertible for every nonzero cotangent vector ξ ≠ 0.
 
@@ -3077,7 +3077,7 @@
 
 **Remember:** Swapping C<sup>k</sup> for Hölder spaces C<sup>k,α</sup> makes elliptic bounds close under composition so continuity gives solutions.
 
-*Rules out counterexamples.* Rank \#4301. MSC 47F10 (Elliptic operators and their generalizations), 35B45, 35J25. arXiv math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#4583. MSC 47F10 (Elliptic operators and their generalizations), 35B45, 35J25. arXiv math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The Schauder estimates bound the C<sup>2,α</sup> Hölder norm of a solution u to a uniformly elliptic PDE Lu = f in terms of the C<sup>0,α</sup> Hölder norms of f, the coefficients of L, and boundary data (for 0 &lt; α &lt; 1).
 
@@ -3095,7 +3095,7 @@
 
 **Remember:** Defining hypoellipticity by Pu ∈ C<sup>∞</sup> ⇒ u ∈ C<sup>∞</sup> unifies elliptic and parabolic smoothing of fundamental solutions.
 
-*True by definition.* Rank \#5150. MSC 47F05 (General theory of partial differential operators), 35H10. arXiv math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#6874. MSC 47F05 (General theory of partial differential operators), 35H10. arXiv math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A partial differential operator P on an open set U ⊂ ℝⁿ is hypoelliptic if for every open V ⊂ U and every distribution u ∈ D'(V), smoothness of Pu on V implies smoothness of u on V.
 
@@ -3113,7 +3113,7 @@
 
 **Remember:** Adding a compact L² shift λ‖u‖₀² makes every strongly elliptic order-2m bilinear form coercive on H₀ᵐ(Ω).
 
-*Makes the theorem clean to state or prove.* Rank \#5177. MSC 47F10 (Elliptic operators and their generalizations), 35J40, 35J25. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#3876. MSC 47F10 (Elliptic operators and their generalizations), 35J40, 35J25. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A linear differential operator L of order 2m is strongly elliptic if the real part of its principal symbol satisfies Re a<sub>2m</sub>(x, ξ) ≥ c\|ξ\|<sup>2m</sup> uniformly; Gårding's inequality bounds Re B\[u, u\] ≥ c₁‖u‖<sub>Hᵐ</sub>² − c₂‖u‖<sub>L²</sub>².
 
@@ -3131,7 +3131,7 @@
 
 **Remember:** Mapping Dirichlet data to normal flux of the harmonic extension reduces interior PDEs to one boundary operator.
 
-*Makes the theorem clean to state or prove.* Rank \#8893. MSC 47F10 (Elliptic operators and their generalizations), 35J25, 47G30. arXiv math.AP, math.NA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#9811. MSC 47F10 (Elliptic operators and their generalizations), 35J25, 47G30. arXiv math.AP, math.NA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For an elliptic PDE Lu = 0 in a domain Ω, the Poincaré–Steklov (Dirichlet-to-Neumann) operator Λ maps boundary Dirichlet data g = u\|<sub>∂Ω</sub> to the boundary normal flux ∂\_ν u\|<sub>∂Ω</sub> of the unique interior solution.
 
@@ -3149,7 +3149,7 @@
 
 **Remember:** Shifting a uniformly elliptic form by G‖u‖₂² makes it H¹₀-coercive (Gårding), unlocking Lax–Milgram.
 
-*Makes the theorem clean to state or prove.* Rank \#10346. MSC 47F10 (Elliptic operators and their generalizations), 35J25. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#10736. MSC 47F10 (Elliptic operators and their generalizations), 35J25. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A second-order divergence form operator L is uniformly elliptic on Ω if its leading matrix satisfies ∑ aᵢⱼ(x)ξᵢξⱼ ≥ θ\|ξ\|² uniformly for some θ &gt; 0; its bilinear form B(u, v) = ⟨Lu, v⟩ is coercive if B(u, u) ≥ c‖u‖²<sub>H¹</sub>.
 
@@ -3167,7 +3167,7 @@
 
 **Remember:** Defining order ≤ k by vanishing of k + 1 commutators with smooth functions makes ord(PQ) ≤ k + l algebraic.
 
-*True by definition.* Rank \#12085. MSC 47F05 (General theory of partial differential operators), 13N10. arXiv math.AP, math.AC. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1748. MSC 47F05 (General theory of partial differential operators), 13N10. arXiv math.AP, math.AC. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The commutator \[P, f\] of a linear map P on smooth functions with multiplication by a smooth f acts on u as P(fu) − fP(u). P has order at most k if any k + 1 nested commutators of this kind give zero.
 
@@ -3183,7 +3183,7 @@
 
 **Remember:** Encoding P by its Fourier symbol a(x, ξ) ∈ Sᵐ turns composition and elliptic inversion into symbol algebra.
 
-*Makes the theorem clean to state or prove.* Rank \#3387. MSC 47G30 (Pseudodifferential operators), 35S05, 32W25. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#5444. MSC 47G30 (Pseudodifferential operators), 35S05, 32W25. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A pseudodifferential operator of order m acts by (Pu)(x) = (2π)<sup>-n</sup> ∫ e<sup>ix·ξ</sup> a(x, ξ) û(ξ) dξ, where the symbol a(x, ξ) satisfies \|∂\_ξ<sup>α</sup> ∂x<sup>β</sup> a(x, ξ)\| ≤ C{α,β}(1 + \|ξ\|)<sup>m − \|α\|</sup>.
 
@@ -3201,7 +3201,7 @@
 
 **Remember:** Defining (−Δ)<sup>s</sup> via Fourier multiplier \|ξ\|<sup>2s</sup> or singular jump integrals unifies nonlocal PDEs and stable Lévy generators.
 
-*True by definition.* Rank \#5209. MSC 47G20 (Integro-differential operators), 35R11, 60G52. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#3091. MSC 47G20 (Integro-differential operators), 35R11, 60G52. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For 0 &lt; s &lt; 1, the fractional Laplacian (−Δ)<sup>s</sup> on ℝⁿ is the nonlocal integro-differential operator with Fourier symbol \|ξ\|<sup>2s</sup>, equivalently given by the principal-value integral c<sub>n,s</sub> ∫ (u(x) − u(y))/\|x − y\|<sup>n+2s</sup> dy.
 
@@ -3219,7 +3219,7 @@
 
 **Remember:** Convolving f with the radial harmonic kernel Γ(x) gives an explicit integral operator inverting −Δ across ℝᵈ.
 
-*True by definition.* Rank \#6052. MSC 47G40 (Potential operators), 31B10, 35J05. arXiv math.AP, math.CA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#2436. MSC 47G40 (Potential operators), 31B10, 35J05. arXiv math.AP, math.CA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The Newtonian potential of a compactly supported integrable function f on ℝᵈ is the convolution (Nf)(x) = ∫ Γ(x − y)f(y) dy, where Γ(x) = (2π)⁻¹ log\|x\| for d = 2 and (d(2 − d)ω<sub>d</sub>)⁻¹ \|x\|<sup>2−d</sup> for d ≠ 2.
 
@@ -3237,7 +3237,7 @@
 
 **Remember:** Pairing Calderón–Zygmund kernel smoothness with L² boundedness upgrades T to boundedness on all Lᵖ (1 &lt; p &lt; ∞).
 
-*Makes the theorem clean to state or prove.* Rank \#6980. MSC 47G10 (Integral operators), 42B20, 45P05. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#2515. MSC 47G10 (Integral operators), 42B20, 45P05. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Calderón–Zygmund operator is an L²-bounded linear operator represented off the diagonal by a kernel K(x, y) obeying size \|K(x, y)\| ≤ C\|x − y\|<sup>-n</sup> and Hölder smoothness bounds.
 
@@ -3255,7 +3255,7 @@
 
 **Remember:** Replacing \|ξ\|<sup>−s</sup> by (1 + \|ξ\|²)<sup>−s/2</sup> eliminates decay blowup at ξ = 0 so J<sub>s</sub> maps Lᵖ isomorphically onto H<sup>s,p</sup>(ℝⁿ).
 
-*Rules out counterexamples.* Rank \#8918. MSC 47G40 (Potential operators), 46E35, 42B15. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Rules out counterexamples.* Rank \#9210. MSC 47G40 (Potential operators), 46E35, 42B15. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For Re s &gt; 0, the Bessel potential operator of order s on ℝⁿ is J<sub>s</sub> = (I − Δ)<sup>−s/2</sup>, defined via the Fourier multiplier (1 + \|ξ\|²)<sup>−s/2</sup> (whose convolution kernel decays exponentially at infinity).
 
@@ -3273,7 +3273,7 @@
 
 **Remember:** Convex nonempty values with a closed graph let simplicial approximations turn Brouwer into Kakutani's fixed point x ∈ F(x).
 
-*Makes the theorem clean to state or prove.* Rank \#2727. MSC 47H04 (Set-valued operators), 47H10, 91A10. arXiv math.FA, math.GT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#2885. MSC 47H04 (Set-valued operators), 47H10, 91A10. arXiv math.FA, math.GT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A fixed point of a set-valued correspondence F : K ⇉ K is a point x ∈ K satisfying x ∈ F(x).
 
@@ -3291,7 +3291,7 @@
 
 **Remember:** Monotonicity ⟨Tu − Tv, u − v⟩ ≥ 0 lets Minty's trick pass weak limits, making coercive maps surjective.
 
-*True by definition.* Rank \#2753. MSC 47H05 (Monotone operators and generalizations), 47J05, 35J87. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#4483. MSC 47H05 (Monotone operators and generalizations), 47J05, 35J87. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A nonlinear operator T : X → X\* is monotone if ⟨Tu − Tv, u − v⟩ ≥ 0 for all u, v ∈ X, and coercive if ⟨Tu, u⟩ / ‖u‖ → ∞ as ‖u‖ → ∞.
 
@@ -3310,7 +3310,7 @@
 
 **Remember:** Collecting supporting affine slopes makes 0 ∈ ∂f(x) exact for minimizers and yields a maximal monotone operator.
 
-*True by definition.* Rank \#3421. MSC 47H05 (Monotone operators and generalizations), 49J52, 46N10. arXiv math.OC, math.FA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5767. MSC 47H05 (Monotone operators and generalizations), 49J52, 46N10. arXiv math.OC, math.FA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The subdifferential ∂f(x) of a convex function f : X → (−∞, +∞\] is the set of all continuous linear functionals ξ ∈ X\* satisfying f(y) ≥ f(x) + ⟨ξ, y − x⟩ for every y ∈ X.
 
@@ -3328,7 +3328,7 @@
 
 **Remember:** Uniformly round unit balls give normal structure, forcing every nonexpansive self-map of a convex set to fix a point.
 
-*Rules out counterexamples.* Rank \#6087. MSC 47H09 (Contraction-type mappings, nonexpansive mappings, A-proper mappings, etc.), 47H10, 46B20. arXiv math.FA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#9064. MSC 47H09 (Contraction-type mappings, nonexpansive mappings, A-proper mappings, etc.), 47H10, 46B20. arXiv math.FA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A mapping T : K → K on a Banach space subset is nonexpansive if ‖Tx − Ty‖ ≤ ‖x − y‖ for all x, y ∈ K.
 
@@ -3347,7 +3347,7 @@
 
 **Remember:** Dropping the norm for a Hausdorff locally convex topology unlocks Schauder fixed points on weakly compact convex sets.
 
-*Makes the theorem clean to state or prove.* Rank \#6116. MSC 47H10 (Fixed-point theorems), 46A03. arXiv math.FA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#8104. MSC 47H10 (Fixed-point theorems), 46A03. arXiv math.FA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A locally convex topological vector space is a vector space whose topology is generated by a separating family of seminorms, so every neighborhood contains a convex open set.
 
@@ -3365,7 +3365,7 @@
 
 **Remember:** Inf-convolving f with ½λ⁻¹‖·‖² creates a C<sup>1,1</sup> convex envelope whose gradient is the Yosida approximation of ∂f.
 
-*Makes the theorem clean to state or prove.* Rank \#7010. MSC 47H05 (Monotone operators and generalizations), 49J52, 90C25. arXiv math.OC, math.FA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#8145. MSC 47H05 (Monotone operators and generalizations), 49J52, 90C25. arXiv math.OC, math.FA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Moreau envelope of a proper lower semicontinuous convex function f on a Hilbert space is M\_λ f(v) = inf<sub>x</sub> (f(x) + (2λ)⁻¹ ‖x − v‖²).
 
@@ -3383,7 +3383,7 @@
 
 **Remember:** Bounding {x : x = λf(x), 0 ≤ λ ≤ 1} turns PDE energy bounds into fixed points without building an invariant ball.
 
-*Makes the theorem clean to state or prove.* Rank \#7043. MSC 47H10 (Fixed-point theorems), 47H11, 35J60. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#9498. MSC 47H10 (Fixed-point theorems), 47H11, 35J60. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a continuous compact operator f : X → X on a Banach space, the Leray–Schauder solution ray set is S = {x ∈ X : x = λf(x) for some 0 ≤ λ ≤ 1}.
 
@@ -3401,7 +3401,7 @@
 
 **Remember:** Averaging iterates of commuting affine maps shrinks a compact convex set into nested images with nonempty intersection.
 
-*True by definition.* Rank \#8108. MSC 47H10 (Fixed-point theorems), 46A55, 43A07. arXiv math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7996. MSC 47H10 (Fixed-point theorems), 46A55, 43A07. arXiv math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A family F of continuous self-maps of a compact convex set K in a locally convex space is commuting and affine if T(λx + (1 − λ)y) = λTx + (1 − λ)Ty and ST = TS for all S, T ∈ F.
 
@@ -3420,7 +3420,7 @@
 
 **Remember:** Carathéodory regularity with growth \|f(x, u)\| ≤ a + b\|u\|<sup>p/q</sup> makes u ↦ f(·, u) automatically continuous Lᵖ → L<sup>q</sup>.
 
-*True by definition.* Rank \#8135. MSC 47H30 (Particular nonlinear operators (superposition, Hammerstein, Nemytski?, Uryson, etc.)), 46E30. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#10106. MSC 47H30 (Particular nonlinear operators (superposition, Hammerstein, Nemytski?, Uryson, etc.)), 46E30. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Given a Carathéodory function f(x, u) (measurable in x, continuous in u), the Nemytskii (superposition) operator maps a measurable function u to (N<sub>f</sub> u)(x) = f(x, u(x)).
 
@@ -3438,7 +3438,7 @@
 
 **Remember:** Demanding ‖(x − y) + λ(u − v)‖ ≥ ‖x − y‖ replaces inner products so resolvents (I + λA)⁻¹ stay contractions.
 
-*True by definition.* Rank \#8945. MSC 47H06 (Nonlinear accretive operators, dissipative operators, etc.), 47B44. arXiv math.FA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#11026. MSC 47H06 (Nonlinear accretive operators, dissipative operators, etc.), 47B44. arXiv math.FA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A (possibly nonlinear, set-valued) operator A on a Banach space X is accretive if ‖x − y‖ ≤ ‖(x − y) + λ(u − v)‖ for all λ &gt; 0 and all (x, u), (y, v) in the graph of A; it is m-accretive if Ran(I + λA) = X.
 
@@ -3456,7 +3456,7 @@
 
 **Remember:** Bounding step size d(x, Tx) ≤ φ(x) − φ(Tx) by a lower semicontinuous potential yields fixed points without continuity.
 
-*True by definition.* Rank \#8974. MSC 47H09 (Contraction-type mappings, nonexpansive mappings, A-proper mappings, etc.), 47H10, 54H25. arXiv math.FA, math.GN. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5415. MSC 47H09 (Contraction-type mappings, nonexpansive mappings, A-proper mappings, etc.), 47H10, 54H25. arXiv math.FA, math.GN. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A self-map T of a complete metric space (M, d) is a Caristi map if there exists a lower semicontinuous function φ : M → \[0, ∞) such that d(x, Tx) ≤ φ(x) − φ(Tx) for all x ∈ M.
 
@@ -3474,7 +3474,7 @@
 
 **Remember:** Averaging P(±x₁ ± ⋯ ± x<sub>k</sub>) over signs reconstructs a unique symmetric k-linear operator A with ‖A‖ ≤ (k<sup>k</sup> / k!) ‖P‖.
 
-*True by definition.* Rank \#9004. MSC 47H60 (Multilinear and polynomial operators), 46G25, 47L22. arXiv math.FA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#10207. MSC 47H60 (Multilinear and polynomial operators), 46G25, 47L22. arXiv math.FA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A continuous k-homogeneous polynomial P : X → Y on Banach spaces is the diagonal restriction P(x) = A(x, …, x) of a continuous symmetric k-linear operator A : X<sup>k</sup> → Y, recovered by the polarization formula.
 
@@ -3492,7 +3492,7 @@
 
 **Remember:** A maximal monotone graph contains every pair obeying ⟨x − y, u − v⟩ ≥ 0, locking weak-strong limits inside.
 
-*Rules out counterexamples.* Rank \#9674. MSC 47H05 (Monotone operators and generalizations). arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#9723. MSC 47H05 (Monotone operators and generalizations). arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A graph, a set of pairs in a real Hilbert space, is monotone if ⟨x − y, u − v⟩ ≥ 0 for any two pairs (x, u) and (y, v). It is maximal monotone if every pair that satisfies this inequality against all graph pairs already belongs to the graph.
 
@@ -3510,7 +3510,7 @@
 
 **Remember:** Requiring bounded sets to have relatively compact images lets Schauder projections approximate nonlinear maps.
 
-*Rules out counterexamples.* Rank \#9698. MSC 47H08 (Measures of noncompactness and condensing mappings, K-set contractions, etc.), 47H10. arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#12705. MSC 47H08 (Measures of noncompactness and condensing mappings, K-set contractions, etc.), 47H10. arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A continuous nonlinear operator T between Banach spaces is compact (completely continuous) if the image T(B) of every bounded subset B is relatively compact (its closure is compact).
 
@@ -3528,7 +3528,7 @@
 
 **Remember:** Forcing midpoints of separated unit vectors strictly inside the ball yields reflexivity and unique metric projections.
 
-*Rules out counterexamples.* Rank \#9728. MSC 47H09 (Contraction-type mappings, nonexpansive mappings, A-proper mappings, etc.), 46B20, 41A52. arXiv math.FA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#5660. MSC 47H09 (Contraction-type mappings, nonexpansive mappings, A-proper mappings, etc.), 46B20, 41A52. arXiv math.FA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Banach space X is uniformly convex if for every ε ∈ (0, 2\] there exists δ &gt; 0 such that ‖x‖, ‖y‖ ≤ 1 and ‖x − y‖ ≥ ε imply ‖(x + y)/2‖ ≤ 1 − δ.
 
@@ -3546,7 +3546,7 @@
 
 **Remember:** Requiring ‖Tx − Ty‖² ≤ Re⟨Tx − Ty, x − y⟩ makes 2T − I nonexpansive, so T = ½(I + N) by one square expansion.
 
-*True by definition.* Rank \#10366. MSC 47H09 (Contraction-type mappings, nonexpansive mappings, A-proper mappings, etc.), 47H10. arXiv math.OC, math.FA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#9383. MSC 47H09 (Contraction-type mappings, nonexpansive mappings, A-proper mappings, etc.), 47H10. arXiv math.OC, math.FA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A map T on a Hilbert space is firmly nonexpansive if ‖Tx − Ty‖² ≤ Re⟨Tx − Ty, x − y⟩ for all x and y.
 
@@ -3564,7 +3564,7 @@
 
 **Remember:** Factoring x = Ax + Bx as x = (I − A)⁻¹Bx turns a contraction plus a compact map into a single Schauder compact operator.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10390. MSC 47H14 (Perturbations of nonlinear operators), 47H10. arXiv math.FA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#7172. MSC 47H14 (Perturbations of nonlinear operators), 47H10. arXiv math.FA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** On a closed bounded convex set K in a Banach space, a Krasnosel'skii sum operator has the form T = A + B where A is a strict contraction, B is continuous with compact image, and Ax + By ∈ K for all x, y ∈ K.
 
@@ -3582,7 +3582,7 @@
 
 **Remember:** Writing Ku = L(Nu) factors a Hammerstein integral operator into a compact linear kernel L and a continuous Nemytskii map N.
 
-*Makes the theorem clean to state or prove.* Rank \#10408. MSC 47H30 (Particular nonlinear operators (superposition, Hammerstein, Nemytski?, Uryson, etc.)), 45G10. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#3428. MSC 47H30 (Particular nonlinear operators (superposition, Hammerstein, Nemytski?, Uryson, etc.)), 45G10. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A Hammerstein integral operator has the factored form (Hu)(x) = ∫\_Ω k(x, y) G(y, u(y)) dy = (K ∘ N<sub>G</sub>)(u), composing a linear integral operator K with a nonlinear Nemytskii operator N<sub>G</sub>.
 
@@ -3600,7 +3600,7 @@
 
 **Remember:** Ordering a Banach space by a closed convex cone turns sub- and supersolutions u₀ ≤ v₀ into an invariant interval.
 
-*Makes the theorem clean to state or prove.* Rank \#11009. MSC 47H07 (Monotone and positive operators on ordered Banach spaces or other ordered topological vector spaces), 47H10, 35J60. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#1121. MSC 47H07 (Monotone and positive operators on ordered Banach spaces or other ordered topological vector spaces), 47H10, 35J60. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A pointed closed convex cone P in a Banach space X defines a compatible partial order x ≤ y ⇔ y − x ∈ P; an order interval is \[u₀, v₀\] = {x ∈ X : u₀ ≤ x ≤ v₀}.
 
@@ -3618,7 +3618,7 @@
 
 **Remember:** Putting u(y) directly inside k(x, y, u(y)) generalizes Hammerstein maps while equicontinuous kernels preserve compactness.
 
-*Makes the theorem clean to state or prove.* Rank \#11772. MSC 47H30 (Particular nonlinear operators (superposition, Hammerstein, Nemytski?, Uryson, etc.)), 45G10. arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#7382. MSC 47H30 (Particular nonlinear operators (superposition, Hammerstein, Nemytski?, Uryson, etc.)), 45G10. arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Urysohn integral operator has the form (Uu)(x) = ∫\_Ω k(x, y, u(y)) dy, where the nonlinearity depends jointly on x, y, and u(y) rather than factoring as k(x, y)G(y, u(y)).
 
@@ -3636,7 +3636,7 @@
 
 **Remember:** Averaging T = (1 − λ)I + λN forces strict Fejér descent off Fix T, so compositions fix only common points.
 
-*True by definition.* Rank \#12563. MSC 47H09 (Contraction-type mappings, nonexpansive mappings, A-proper mappings, etc.), 47H10. arXiv math.OC, math.FA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#10640. MSC 47H09 (Contraction-type mappings, nonexpansive mappings, A-proper mappings, etc.), 47H10. arXiv math.OC, math.FA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A map N on a Hilbert space is nonexpansive if ‖Nx − Ny‖ ≤ ‖x − y‖ for all x and y. For 0 &lt; λ &lt; 1, a map T is λ-averaged if T = (1 − λ)I + λN for some nonexpansive N. A map is averaged if it is λ-averaged for some λ.
 
@@ -3654,7 +3654,7 @@
 
 **Remember:** Requiring bounded-energy sequences with J'(u<sub>n</sub>) → 0 to pre-converge rescues infinite-dimensional minimax theorems.
 
-*Rules out counterexamples.* Rank \#3457. MSC 47J30 (Variational methods involving nonlinear operators), 58E05, 49J27. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#4707. MSC 47J30 (Variational methods involving nonlinear operators), 58E05, 49J27. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A C¹ functional J : X → ℝ on a Banach space satisfies the Palais–Smale (PS) compactness condition if every sequence (u<sub>n</sub>) with J(u<sub>n</sub>) bounded and J'(u<sub>n</sub>) → 0 in X\* admits a norm-convergent subsequence.
 
@@ -3672,7 +3672,7 @@
 
 **Remember:** Minimizing ‖F(x) − y<sup>δ‖²</sup> + α‖x − x\*‖² restores coercivity and stability, converging to the true solution as α, δ²/α → 0.
 
-*Makes the theorem clean to state or prove.* Rank \#4326. MSC 47J06 (Nonlinear ill-posed problems), 65J22. arXiv math.NA, math.FA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#6429. MSC 47J06 (Nonlinear ill-posed problems), 65J22. arXiv math.NA, math.FA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Tikhonov regularization replaces an ill-posed operator equation F(x) = y<sup>δ</sup> by minimizing the penalized functional J\_α(x) = ‖F(x) − y<sup>δ‖²</sup> + α R(x) with regularization parameter α &gt; 0 and coercive penalty R.
 
@@ -3691,7 +3691,7 @@
 
 **Remember:** Checking one dimensionless initial bound h = βηL ≤ ½ guarantees both existence of a root and quadratic Newton convergence.
 
-*Makes the theorem clean to state or prove.* Rank \#4357. MSC 47J25 (Iterative procedures involving nonlinear operators), 65J15, 65H10. arXiv math.NA, math.FA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#3377. MSC 47J25 (Iterative procedures involving nonlinear operators), 65J15, 65H10. arXiv math.NA, math.FA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For a Fréchet-differentiable map F : X → Y between Banach spaces, Newton's iteration is x<sub>k+1</sub> = x<sub>k</sub> − F'(x<sub>k</sub>)⁻¹ F(x<sub>k</sub>), and the Kantorovich parameter is h = β η L combining ‖F'(x₀)⁻¹‖ ≤ β, ‖x₁ − x₀‖ ≤ η, and Lipschitz constant L of F'.
 
@@ -3709,7 +3709,7 @@
 
 **Remember:** Splitting along ker L and Ran L solves the infinite complement implicitly, leaving a finite bifurcation equation.
 
-*Makes the theorem clean to state or prove.* Rank \#5240. MSC 47J05 (Equations involving nonlinear operators (general)), 47J15, 58E07. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#5883. MSC 47J05 (Equations involving nonlinear operators (general)), 47J15, 58E07. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** When F(u, λ) = 0 has a Fredholm linearization L = D<sub>u</sub> F(0, 0) with nontrivial kernel, Lyapunov–Schmidt reduction splits X = ker(L) ⊕ X₂ and Y = Y₁ ⊕ Ran(L) and projects the equation onto both factors.
 
@@ -3727,7 +3727,7 @@
 
 **Remember:** Treating the nonlinearity f(u) as an inhomogeneity converts u' = Au + f(u) into u(t) = S(t)u₀ + ∫₀ᵗ S(t − s)f(u(s)) ds.
 
-*Makes the theorem clean to state or prove.* Rank \#5269. MSC 47J35 (Nonlinear evolution equations), 35K58, 47D06. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#9281. MSC 47J35 (Nonlinear evolution equations), 35K58, 47D06. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a semilinear evolution equation u'(t) = Au(t) + f(u(t)) where A generates a C₀-semigroup S(t), Duhamel's principle defines the mild-solution fixed-point operator (Φu)(t) = S(t)u₀ + ∫₀<sup>t</sup> S(t − s) f(u(s)) ds.
 
@@ -3745,7 +3745,7 @@
 
 **Remember:** Requiring DF(x) to be Fredholm extends Sard's theorem so regular values are dense and fibers are smooth manifolds.
 
-*Makes the theorem clean to state or prove.* Rank \#6147. MSC 47J05 (Equations involving nonlinear operators (general)), 58B15, 47A53. arXiv math.FA, math.DG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#1350. MSC 47J05 (Equations involving nonlinear operators (general)), 58B15, 47A53. arXiv math.FA, math.DG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A C<sup>k</sup> map F : X → Y between Banach spaces is a nonlinear Fredholm operator of index d if its Fréchet derivative DF(x) is a linear Fredholm operator of index d at every x ∈ X.
 
@@ -3763,7 +3763,7 @@
 
 **Remember:** Replacing a discontinuous vector field by its convex set-valued hull restores existence of continuous trajectories.
 
-*Makes the theorem clean to state or prove.* Rank \#6175. MSC 47J22 (Variational and other types of inclusions), 34A60, 47H04. arXiv math.OC, math.DS. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#3202. MSC 47J22 (Variational and other types of inclusions), 34A60, 47H04. arXiv math.OC, math.DS. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A differential inclusion has the form x'(t) ∈ F(t, x(t)) a.e., where F(t, x) is a set-valued map (typically upper hemicontinuous with nonempty compact convex values).
 
@@ -3781,7 +3781,7 @@
 
 **Remember:** Composing a forward gradient step with a backward prox step solves 0 ∈ ∇f + ∂g as one averaged nonexpansive fixed-point map.
 
-*Makes the theorem clean to state or prove.* Rank \#6194. MSC 47J25 (Iterative procedures involving nonlinear operators), 47J22, 90C25. arXiv math.OC. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#7361. MSC 47J25 (Iterative procedures involving nonlinear operators), 47J22, 90C25. arXiv math.OC. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For minimizing f(x) + g(x) where f has L-Lipschitz gradient and g is convex nonsmooth, proximal gradient (forward–backward) iteration updates x<sub>k+1</sub> = prox<sub>γg</sub>(x<sub>k</sub> − γ∇f(x<sub>k</sub>)) with 0 &lt; γ &lt; 2/L.
 
@@ -3799,7 +3799,7 @@
 
 **Remember:** Keeping (p − 1)-homogeneity in −div(\|∇u\|<sup>p−2</sup>∇u) makes the first Rayleigh minimizer simple, positive, and isolated.
 
-*True by definition.* Rank \#7074. MSC 47J10 (Nonlinear spectral theory, nonlinear eigenvalue problems), 35J92, 35P30. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#4897. MSC 47J10 (Nonlinear spectral theory, nonlinear eigenvalue problems), 35J92, 35P30. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For 1 &lt; p &lt; ∞, the p-Laplacian is the quasilinear divergence-form operator Δ<sub>p</sub> u = div(\|∇u\|<sup>p−2</sup> ∇u), acting weakly on W₀<sup>1,p</sup>(Ω) as the Fréchet derivative of p⁻¹ ∫ \|∇u\|<sup>p</sup> dx.
 
@@ -3817,7 +3817,7 @@
 
 **Remember:** A uniform a priori bound ‖x‖ ≤ C‖L<sub>t</sub> x‖ along L<sub>t</sub> = (1 − t)L₀ + tL₁ carries invertibility across \[0, 1\] in uniform steps.
 
-*True by definition.* Rank \#9757. MSC 47J05 (Equations involving nonlinear operators (general)), 47A05, 35J25. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#10352. MSC 47J05 (Equations involving nonlinear operators (general)), 47A05, 35J25. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Given bounded linear operators L₀, L₁ : X → Y between Banach spaces, the method of continuity interpolates L<sub>t</sub> = (1 − t)L₀ + tL₁ and demands a uniform a priori estimate ‖x‖<sub>X</sub> ≤ C‖L<sub>t</sub> x‖<sub>Y</sub> for all t ∈ \[0, 1\].
 
@@ -3835,7 +3835,7 @@
 
 **Remember:** Testing a variational inequality on a closed convex cone K collapses it to x ∈ K, F(x) ∈ K\*, and ⟨x, F(x)⟩ = 0.
 
-*True by definition.* Rank \#10424. MSC 47J20 (Variational and other types of inequalities involving nonlinear operators (general)), 90C33. arXiv math.OC. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#9810. MSC 47J20 (Variational and other types of inequalities involving nonlinear operators (general)), 90C33. arXiv math.OC. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Given a closed convex cone K and its dual cone K\*, the complementarity problem for an operator F asks for x ∈ K such that F(x) ∈ K\* and ⟨x, F(x)⟩ = 0.
 
@@ -3853,7 +3853,7 @@
 
 **Remember:** Integrating elementary two-threshold relays over a half-plane gives a Lipschitz, order-preserving hysteresis map.
 
-*True by definition.* Rank \#11030. MSC 47J40 (Equations with nonlinear hysteresis operators), 47H30, 34C55. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#9819. MSC 47J40 (Equations with nonlinear hysteresis operators), 47H30, 34C55. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Preisach hysteresis operator integrates elementary delayed relay switches R<sub>α,β</sub>\[u\](t) ∈ {−1, +1} (switching up at β and down at α &lt; β) against a Borel measure μ on the half-plane {α &lt; β}.
 
@@ -3872,7 +3872,7 @@
 
 **Remember:** Requiring causality and invariance under increasing time reparametrizations captures hysteresis loops in one operator class.
 
-*Makes the theorem clean to state or prove.* Rank \#12243. MSC 47J40 (Equations with nonlinear hysteresis operators), 47H30. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#6537. MSC 47J40 (Equations with nonlinear hysteresis operators), 47H30. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A hysteresis operator W on C(\[0, T\]) is a causal operator (W\[u\](t) depends only on u\|<sub>\[0, t\]</sub>) that is rate-independent: W\[u ∘ φ\] = W\[u\] ∘ φ for every increasing homeomorphism φ of \[0, T\].
 
@@ -3890,7 +3890,7 @@
 
 **Remember:** Restricting to a \*-algebra ensures (A)<sub>1</sub> is strongly dense in (A⁻)<sub>1</sub>, preventing norms from exploding during strong limits.
 
-*Makes the theorem clean to state or prove.* Rank \#2264. MSC 47L30 (Abstract operator algebras on Hilbert spaces), 46L10. arXiv math.OA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#2418. MSC 47L30 (Abstract operator algebras on Hilbert spaces), 46L10. arXiv math.OA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a self-adjoint operator algebra A ⊆ B(H), Kaplansky's density condition compares the strong-operator closure of the unit ball (A)<sub>1</sub> against the unit ball (A⁻)<sub>1</sub> of the strong-operator closure of A.
 
@@ -3908,7 +3908,7 @@
 
 **Remember:** Defining ‖T‖<sub>S<sub>p</sub></sub> = (∑ s<sub>n</sub>(T)<sup>p</sup>)<sup>1/p</sup> makes S<sub>p</sub> a Banach ideal with ‖ST‖<sub>S<sub>1</sub></sub> ≤ ‖S‖<sub>S<sub>p</sub></sub>‖T‖<sub>S<sub>q</sub></sub> and S<sub>p</sub>\* ≅ S<sub>q</sub>.
 
-*Makes the theorem clean to state or prove.* Rank \#3492. MSC 47L20 (Operator ideals), 47B10, 46L52. arXiv math.FA, math.OA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#5346. MSC 47L20 (Operator ideals), 47B10, 46L52. arXiv math.FA, math.OA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For 1 ≤ p &lt; ∞, the p-th Schatten class S<sub>p</sub>(H) consists of compact operators on a Hilbert space H whose singular values s<sub>n</sub>(T) belong to ℓ<sup>p</sup>, equipped with the Schatten norm ‖T‖<sub>S<sub>p</sub></sub> = (∑ s<sub>n</sub>(T)<sup>p</sup>)<sup>1/p</sup>.
 
@@ -3926,7 +3926,7 @@
 
 **Remember:** Quotienting the shift C\*-algebra 𝒯 by compacts gives 0 → 𝒦 → 𝒯 → C(𝕋) → 0, reading Fredholmness straight off the symbol.
 
-*Makes the theorem clean to state or prove.* Rank \#3526. MSC 47L80 (Algebras of specific types of operators (Toeplitz, integral, pseudodifferential, etc.)), 47B35, 47L15. arXiv math.OA, math.FA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#4061. MSC 47L80 (Algebras of specific types of operators (Toeplitz, integral, pseudodifferential, etc.)), 47B35, 47L15. arXiv math.OA, math.FA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Toeplitz algebra 𝒯 is the C\*-algebra generated by the unilateral shift on H²(𝕋); its elements have the unique decomposition T<sub>f</sub> + K with continuous symbol f ∈ C(𝕋) and compact operator K ∈ 𝒦(H²).
 
@@ -3944,7 +3944,7 @@
 
 **Remember:** Requiring complete positivity and trace preservation guarantees every channel arises from unitary environment coupling.
 
-*Rules out counterexamples.* Rank \#3556. MSC 47L90 (Applications of operator algebras to the sciences), 47L25, 81P45. arXiv quant-ph, math.OA. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#1872. MSC 47L90 (Applications of operator algebras to the sciences), 47L25, 81P45. arXiv quant-ph, math.OA. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A quantum channel is a linear map Φ between spaces of trace-class operators (density matrices) that is both completely positive (Φ ⊗ id<sub>n</sub> ≥ 0 for all n) and trace-preserving (Tr(Φ(ρ)) = Tr(ρ)).
 
@@ -3962,7 +3962,7 @@
 
 **Remember:** Assuming non-contextual countable additivity on orthogonal projections of H (dim ≥ 3) uniquely yields μ(P) = Tr(ρP).
 
-*True by definition.* Rank \#3587. MSC 47L90 (Applications of operator algebras to the sciences), 46L30, 81P10. arXiv math-ph, math.OA. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#2117. MSC 47L90 (Applications of operator algebras to the sciences), 46L30, 81P10. arXiv math-ph, math.OA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A frame function (quantum probability measure) on the projection lattice of a Hilbert space H assigns a number μ(P) ∈ \[0, 1\] to every orthogonal projection P such that μ(I) = 1 and μ(∑ P<sub>i</sub>) = ∑ μ(P<sub>i</sub>) for every orthogonal family {P<sub>i</sub>}.
 
@@ -3980,7 +3980,7 @@
 
 **Remember:** Keeping 1 and \*-closure inside a C\*-algebra endows a subspace with matrix cones so Arveson's extension theorem applies.
 
-*Makes the theorem clean to state or prove.* Rank \#4386. MSC 47L25 (Operator spaces (= matricially normed spaces)), 46L07. arXiv math.OA. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#7480. MSC 47L25 (Operator spaces (= matricially normed spaces)), 46L07. arXiv math.OA. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** An operator system is a \*-closed linear subspace S of a unital C\*-algebra containing the identity 1, inheriting positive cones on every matrix amplification M<sub>n</sub>(S) ⊆ M<sub>n</sub>(A).
 
@@ -3998,7 +3998,7 @@
 
 **Remember:** Tracking norms on all M<sub>n</sub>(V) with completely bounded maps characterizes subspaces of B(H) via Ruan's two axioms.
 
-*Makes the theorem clean to state or prove.* Rank \#4417. MSC 47L25 (Operator spaces (= matricially normed spaces)), 46L07, 46K50. arXiv math.OA, math.FA. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove.* Rank \#2863. MSC 47L25 (Operator spaces (= matricially normed spaces)), 46L07, 46K50. arXiv math.OA, math.FA. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** An operator space is a vector space V equipped with norms on every matrix space M<sub>n</sub>(V) arising from (or axiomatically matching via Ruan's L<sup>∞</sup>-direct-sum and bimodule axioms) an isometric embedding into B(H), with completely bounded maps (sup<sub>n</sub> ‖φ<sub>n</sub>‖ &lt; ∞) as morphisms.
 
@@ -4016,7 +4016,7 @@
 
 **Remember:** Finite-tuple transitivity of irreducible C\*-representations collapses closed invariant subspaces and algebraic submodules.
 
-*Makes the theorem clean to state or prove.* Rank \#4451. MSC 47L55 (Representations of (nonselfadjoint) operator algebras), 46L05. arXiv math.OA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#7316. MSC 47L55 (Representations of (nonselfadjoint) operator algebras), 46L05. arXiv math.OA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A \*-representation π: A → B(H) of a C\*-algebra is topologically irreducible if H has no nontrivial closed π(A)-invariant subspaces, and algebraically irreducible if it has no nontrivial linear invariant subspaces at all.
 
@@ -4034,7 +4034,7 @@
 
 **Remember:** Requiring Φ ⊗ idₙ to stay positive for all n lets Stinespring dilate Φ(a) = V\* π(a) V to a \*-representation.
 
-*Rules out counterexamples.* Rank \#5297. MSC 47L25 (Operator spaces (= matricially normed spaces)), 46L07. arXiv math.OA, math.FA. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Rules out counterexamples.* Rank \#9057. MSC 47L25 (Operator spaces (= matricially normed spaces)), 46L07. arXiv math.OA, math.FA. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A linear map Φ: A → B(H) on a C\*-algebra is completely positive if every matrix amplification Φ ⊗ idₙ: Mₙ(A) → Mₙ(B(H)) sends positive matrices to positive matrices.
 
@@ -4052,7 +4052,7 @@
 
 **Remember:** Quotienting the free algebra by \[p<sub>i</sub>, q<sub>j</sub>\] = δ<sub>ij</sub> makes unbounded differential operators a simple Noetherian algebra.
 
-*True by definition.* Rank \#5330. MSC 47L60 (Algebras of unbounded operators; partial algebras of operators), 16S32, 81S05. arXiv math.OA, math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1461. MSC 47L60 (Algebras of unbounded operators; partial algebras of operators), 16S32, 81S05. arXiv math.OA, math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The n-th Weyl algebra A<sub>n</sub> is the associative algebra of polynomial differential operators in n variables, equivalently the quotient of the free algebra on 2n generators p<sub>i</sub>, q<sub>j</sub> by the canonical relations \[p<sub>i</sub>, q<sub>j</sub>\] = δ<sub>ij</sub> and \[p<sub>i</sub>, p<sub>j</sub>\] = \[q<sub>i</sub>, q<sub>j</sub>\] = 0.
 
@@ -4070,7 +4070,7 @@
 
 **Remember:** Testing B(H) against trace-class operators induces the ultraweak weak-\* topology, making the unit ball compact.
 
-*Makes the theorem clean to state or prove.* Rank \#6224. MSC 47L05 (Linear spaces of operators), 47L50. arXiv math.OA, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#9121. MSC 47L05 (Linear spaces of operators), 47L50. arXiv math.OA, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The ultraweak (or σ-weak) topology on B(H) is the weak-\* topology induced by identifying B(H) as the Banach dual of the trace-class operators S<sub>1</sub>(H) via the pairing (T, A) ↦ Tr(TA).
 
@@ -4088,7 +4088,7 @@
 
 **Remember:** Compressing a spectral measure E on K ⊇ H recovers every POVM F(B) = P<sub>H</sub> E(B)\|<sub>H</sub>, making measurements projective.
 
-*Makes the theorem clean to state or prove.* Rank \#6249. MSC 47L55 (Representations of (nonselfadjoint) operator algebras), 47A20, 47L07. arXiv math.OA, quant-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#8358. MSC 47L55 (Representations of (nonselfadjoint) operator algebras), 47A20, 47L07. arXiv math.OA, quant-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A positive operator-valued measure (POVM) assigns positive bounded operators F(B) ≥ 0 on H weakly countably additively to Borel sets B with F(X) = I, relaxing the idempotence F(B)² = F(B) of a spectral projection measure.
 
@@ -4106,7 +4106,7 @@
 
 **Remember:** Generating a \*-algebra from a symplectic or inner-product space encodes CCR and CAR relations uniformly.
 
-*Makes the theorem clean to state or prove.* Rank \#6286. MSC 47L60 (Algebras of unbounded operators; partial algebras of operators), 81S05, 46L60. arXiv math.OA, math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#6810. MSC 47L60 (Algebras of unbounded operators; partial algebras of operators), 81S05, 46L60. arXiv math.OA, math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Given a real symplectic vector space (V, ω), the CCR algebra is the unital \*-algebra generated by V (or its bounded Weyl unitaries) obeying the canonical commutation relations, while a real inner product defines the CAR anticommutation algebra.
 
@@ -4124,7 +4124,7 @@
 
 **Remember:** Requiring ‖r(T)‖ ≤ sup<sub>X</sub> \|r\| for all rational functions poles off X makes R(X) → B(H) a contractive operator homomorphism.
 
-*True by definition.* Rank \#7104. MSC 47L30 (Abstract operator algebras on Hilbert spaces), 47A25. arXiv math.FA, math.OA. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#6678. MSC 47L30 (Abstract operator algebras on Hilbert spaces), 47A25. arXiv math.FA, math.OA. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A closed subset X ⊆ ℂ containing σ(T) is a spectral set for a linear operator T if von Neumann's inequality ‖r(T)‖ ≤ sup<sub>z ∈ X</sub> \|r(z)\| holds for every rational function r with poles outside X.
 
@@ -4142,7 +4142,7 @@
 
 **Remember:** Closing an increasing chain M<sub>n<sub>1</sub></sub> ⊂ M<sub>n<sub>2</sub></sub> ⊂ ⋯ in norm makes UHF algebras simple and classified by primes.
 
-*True by definition.* Rank \#7135. MSC 47L40 (Limit algebras, subalgebras of C<sup>\*-algebras</sup>), 46L05. arXiv math.OA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#9288. MSC 47L40 (Limit algebras, subalgebras of C<sup>\*-algebras</sup>), 46L05. arXiv math.OA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A uniformly hyperfinite (UHF) algebra is a C\*-algebra expressible as the norm closure of an increasing union of unital full matrix subalgebras M<sub>n<sub>k</sub></sub>(ℂ).
 
@@ -4160,7 +4160,7 @@
 
 **Remember:** Realizing A ≅ (A\_\*)<sup>\*</sup> equips dual operator algebras with compact unit balls and separately weak\*-continuous products.
 
-*Makes the theorem clean to state or prove.* Rank \#7165. MSC 47L45 (Dual algebras; weakly closed singly generated operator algebras), 47L50. arXiv math.OA, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#11074. MSC 47L45 (Dual algebras; weakly closed singly generated operator algebras), 47L50. arXiv math.OA, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A Banach space A\_\* is a predual of an operator algebra A if A is isometrically isomorphic to the dual (A\_\*)<sup>\*</sup>; ultraweakly closed subalgebras of B(H) (dual algebras) inherit the canonical predual S<sub>1</sub>(H) / A\_⊥.
 
@@ -4178,7 +4178,7 @@
 
 **Remember:** Recording matrix embeddings as a leveled bipartite graph makes AF-algebra ideals match hereditary subgraphs.
 
-*Makes the theorem clean to state or prove.* Rank \#8156. MSC 47L40 (Limit algebras, subalgebras of C<sup>\*-algebras</sup>), 46L05. arXiv math.OA, math.DS. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#6524. MSC 47L40 (Limit algebras, subalgebras of C<sup>\*-algebras</sup>), 46L05. arXiv math.OA, math.DS. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Bratteli diagram is an infinite leveled graph whose level-n vertices label the matrix summands of a finite-dimensional C\*-algebra A<sub>n</sub> and whose edges between levels n and n + 1 count the embedding multiplicities of A<sub>n</sub> ↪︎ A<sub>n+1</sub>.
 
@@ -4196,7 +4196,7 @@
 
 **Remember:** Modding irreducible \*-representations by unitary equivalence equips Â with the dual topology for Plancherel theory.
 
-*Makes the theorem clean to state or prove.* Rank \#8177. MSC 47L55 (Representations of (nonselfadjoint) operator algebras), 46L05. arXiv math.OA, math.RT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#9340. MSC 47L55 (Representations of (nonselfadjoint) operator algebras), 46L05. arXiv math.OA, math.RT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The spectrum (or dual) Â of a C\*-algebra A is the set of unitary equivalence classes of nonzero irreducible \*-representations of A, topologized by pulling back the hull-kernel (Jacobson) topology from primitive ideals.
 
@@ -4214,7 +4214,7 @@
 
 **Remember:** Assigning projections to vertices and partial isometries to edges reads simplicity and ideals straight off the graph.
 
-*True by definition.* Rank \#8197. MSC 47L65 (Crossed product algebras (analytic crossed products)), 46L05, 46L35. arXiv math.OA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#9459. MSC 47L65 (Crossed product algebras (analytic crossed products)), 46L05, 46L35. arXiv math.OA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The graph C\*-algebra C\*(E) of a directed graph E is the universal C\*-algebra generated by mutually orthogonal vertex projections and edge partial isometries obeying the Cuntz–Krieger source and range relations.
 
@@ -4232,7 +4232,7 @@
 
 **Remember:** Equipping a Banach space with the symmetric product a ∘ b = ½(ab + ba) captures observables without associativity.
 
-*Makes the theorem clean to state or prove.* Rank \#8228. MSC 47L70 (Nonassociative nonselfadjoint operator algebras), 17C65, 46L70. arXiv math.OA, math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#10427. MSC 47L70 (Nonassociative nonselfadjoint operator algebras), 17C65, 46L70. arXiv math.OA, math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A JB-algebra is a real Banach Jordan algebra obeying ‖a²‖ = ‖a‖² and ‖a²‖ ≤ ‖a² + b²‖ (with complex involutive analogues called JB\*-algebras), generalizing spaces of self-adjoint operators closed under a ∘ b = ½(ab + ba).
 
@@ -4250,7 +4250,7 @@
 
 **Remember:** Testing tensors against dual unit balls gives the smallest crossnorm, identifying X\* ⊗̂\_ε Y with approximable operators.
 
-*Makes the theorem clean to state or prove.* Rank \#9787. MSC 47L22 (Ideals of polynomials and of multilinear mappings in operator theory), 46M05. arXiv math.FA. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#7154. MSC 47L22 (Ideals of polynomials and of multilinear mappings in operator theory), 46M05. arXiv math.FA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The injective tensor product X ⊗\_ε Y norms a tensor u = ∑ x<sub>i</sub> ⊗ y<sub>i</sub> by sup{\|∑ φ(x<sub>i</sub>)ψ(y<sub>i</sub>)\| : ‖φ‖<sub>X\*</sub> ≤ 1, ‖ψ‖<sub>Y\*</sub> ≤ 1}, viewing it as a bilinear form on X\* × Y\*.
 
@@ -4268,7 +4268,7 @@
 
 **Remember:** Requiring A = Alg Lat(A) lets an operator algebra be tested purely by which closed subspaces its members leave invariant.
 
-*True by definition.* Rank \#9814. MSC 47L35 (Nest algebras, CSL algebras), 47A15. arXiv math.OA, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#11868. MSC 47L35 (Nest algebras, CSL algebras), 47A15. arXiv math.OA, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A unital subalgebra A ⊆ B(H) is a reflexive operator algebra if A = Alg Lat(A), meaning every bounded operator leaving invariant every A-invariant closed subspace already belongs to A.
 
@@ -4286,7 +4286,7 @@
 
 **Remember:** Requiring weakly compact maps out of X to be completely continuous makes squares of weakly compact operators compact.
 
-*True by definition.* Rank \#11049. MSC 47L10 (Algebras of operators on Banach spaces and other topological linear spaces), 46B20, 47B01. arXiv math.FA. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#11142. MSC 47L10 (Algebras of operators on Banach spaces and other topological linear spaces), 46B20, 47B01. arXiv math.FA. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A Banach space X has the Dunford–Pettis property if every continuous weakly compact operator T: X → Y into any Banach space Y is completely continuous (maps weakly convergent sequences to norm-convergent ones).
 
@@ -4304,7 +4304,7 @@
 
 **Remember:** Pushing densities forward linearly turns invariant measures into eigenvalue-1 vectors and mixing into spectral gaps.
 
-*Makes the theorem clean to state or prove.* Rank \#5359. MSC 47N30 (Applications of operator theory in probability theory and statistics), 37C30, 47B38. arXiv math.DS, math.PR. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#2482. MSC 47N30 (Applications of operator theory in probability theory and statistics), 37C30, 47B38. arXiv math.DS, math.PR. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The transfer (Ruelle–Perron–Frobenius) operator associated with a dynamical map T acts linearly on densities or observables by summing weighted pullbacks over preimages of T.
 
@@ -4322,7 +4322,7 @@
 
 **Remember:** Representing E\[⟨x, Z⟩⟨y, Z⟩\] as ⟨Cx, y⟩ gives a positive trace-class operator driving Karhunen–Loève expansions.
 
-*Makes the theorem clean to state or prove.* Rank \#6317. MSC 47N30 (Applications of operator theory in probability theory and statistics), 60B11, 47B10. arXiv math.PR, math.ST. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#3364. MSC 47N30 (Applications of operator theory in probability theory and statistics), 60B11, 47B10. arXiv math.PR, math.ST. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** For a square-integrable probability measure P on a Hilbert space H, the covariance operator C ∈ B(H) is defined by ⟨Cx, y⟩ = ∫<sub>H</sub> ⟨x, z⟩⟨y, z⟩ dP(z) for all x, y ∈ H.
 
@@ -4340,7 +4340,7 @@
 
 **Remember:** Commuting with an antiunitary operator T² = −I forces ⟨ψ, Tψ⟩ = 0, making every eigenspace even-dimensional and quaternionic.
 
-*True by definition.* Rank \#8262. MSC 47S05 (Quaternionic operator theory), 81Q10, 47B15. arXiv math-ph, quant-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7340. MSC 47S05 (Quaternionic operator theory), 81Q10, 47B15. arXiv math-ph, quant-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A time-reversal operator of half-integer spin is an antiunitary operator T on a complex Hilbert space satisfying T² = −I (so ⟨Tx, Ty⟩ = ⟨y, x⟩), which together with i generates a quaternionic structure.
 
@@ -4358,7 +4358,7 @@
 
 **Remember:** Expanding f(x) = ∑ (Δ<sup>n</sup> f)(0) C(x, n) turns the forward-difference operator Δ into an isometric isomorphism C(ℤ<sub>p</sub>) ≅ c<sub>0</sub>.
 
-*Makes the theorem clean to state or prove.* Rank \#8292. MSC 47S10 (Operator theory over fields other than ℝ, ℂ or the quaternions; non-Archimedean operator theory), 11S80, 46S10. arXiv math.NT, math.FA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#10658. MSC 47S10 (Operator theory over fields other than ℝ, ℂ or the quaternions; non-Archimedean operator theory), 11S80, 46S10. arXiv math.NT, math.FA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For a continuous p-adic function f: ℤ<sub>p</sub> → ℚ<sub>p</sub>, the n-th Mahler coefficient is a<sub>n</sub> = (Δ<sup>n</sup> f)(0) obtained by iterating the forward-difference operator (Δf)(x) = f(x + 1) − f(x), paired with the binomial polynomial C(x, n) = x(x − 1)⋯(x − n + 1)/n!.
 
@@ -4376,7 +4376,7 @@
 
 **Remember:** Quantifying only over internal sets transfers first-order identities cleanly between finite matrices and \*H.
 
-*Rules out counterexamples.* Rank \#9032. MSC 47S20 (Nonstandard operator theory), 03H05. arXiv math.LO, math.FA. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Rules out counterexamples.* Rank \#5548. MSC 47S20 (Nonstandard operator theory), 03H05. arXiv math.LO, math.FA. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** In nonstandard analysis, an internal set is a set belonging to the nonstandard superstructure \*V(X) (obtained via ultrapower or elementary embedding), as opposed to external sets such as the standard naturals ℕ inside \*ℕ.
 
@@ -4394,7 +4394,7 @@
 
 **Remember:** Requiring d(x, S) to exist constructively restores suprema and closed-subspace projections without excluded middle.
 
-*Rules out counterexamples.* Rank \#9071. MSC 47S30 (Constructive operator theory), 03F60, 46S30. arXiv math.LO, math.FA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#5826. MSC 47S30 (Constructive operator theory), 03F60, 46S30. arXiv math.LO, math.FA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** In Bishop's constructive analysis, a nonempty subset S of a metric or Hilbert space is located if the distance infimum d(x, S) = inf<sub>s ∈ S</sub> d(x, s) exists as a constructive real number for every point x.
 
@@ -4412,7 +4412,7 @@
 
 **Remember:** Integrating the upper-level capacity ∫<sub>0</sub><sup>∞</sup> ν({f ≥ t}) dt extends Lebesgue integration to subadditive capacities cleanly.
 
-*Makes the theorem clean to state or prove.* Rank \#9849. MSC 47S40 (Fuzzy operator theory), 28E10, 62B86. arXiv math.FA, math.PR. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#6757. MSC 47S40 (Fuzzy operator theory), 28E10, 62B86. arXiv math.FA, math.PR. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a nonnegative function f and a monotone non-additive capacity (fuzzy measure) ν, the Choquet integral is ∫ f dν = ∫<sub>0</sub><sup>∞</sup> ν({x : f(x) ≥ t}) dt.
 
@@ -4430,7 +4430,7 @@
 
 **Remember:** Giving an explicit modulus ω with \|f(x) − f(y)\| ≤ ω(\|x − y\|) turns continuity, integration, and bounds algorithmic.
 
-*True by definition.* Rank \#10450. MSC 47S30 (Constructive operator theory), 03F60. arXiv math.LO, math.FA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#4886. MSC 47S30 (Constructive operator theory), 03F60. arXiv math.LO, math.FA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A modulus of continuity for a map f between metric spaces is an explicit function ω: \[0, ∞) → \[0, ∞) vanishing at 0 such that d(f(x), f(y)) ≤ ω(d(x, y)) for all x, y.
 
@@ -4448,7 +4448,7 @@
 
 **Remember:** Replacing scalar distance by a CDF F<sub>p,q</sub>(x) lifts topology and Banach contraction fixed points to random metric spaces.
 
-*Makes the theorem clean to state or prove.* Rank \#11072. MSC 47S50 (Operator theory in probabilistic metric linear spaces), 54E70, 47H10. arXiv math.FA, math.PR. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#10744. MSC 47S50 (Operator theory in probabilistic metric linear spaces), 54E70, 47H10. arXiv math.FA, math.PR. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A probabilistic metric space (S, F) assigns to each pair (p, q) a distance distribution function F<sub>p,q</sub> ∈ D<sup>+</sup> (the probability that the distance between p and q is below x), obeying F<sub>p,q</sub> = F<sub>q,p</sub>, F<sub>p,p</sub>(x) = 1 for x &gt; 0, and a generalized triangle inequality.
 
@@ -4466,7 +4466,7 @@
 
 **Remember:** Putting scalars on the right (Av = vλ) makes eigenvalues similarity-invariant across conjugacy spheres q⁻¹λq.
 
-*Makes the theorem clean to state or prove.* Rank \#11419. MSC 47S05 (Quaternionic operator theory), 15B33. arXiv math.FA, math.SP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#10634. MSC 47S05 (Quaternionic operator theory), 15B33. arXiv math.FA, math.SP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a right-linear quaternionic operator or matrix A on a right ℍ-module, λ ∈ ℍ is a right eigenvalue if Av = vλ for a nonzero vector v (distinct from left eigenvalues Av = λv because ℍ is noncommutative).
 
@@ -4484,7 +4484,7 @@
 
 **Remember:** Lifting a contraction commuting with T to one commuting with its minimal isometric dilation unifies Pick and Nehari theorems.
 
-*Makes the theorem clean to state or prove.* Rank \#8608. MSC 47A57 (Linear operator methods in interpolation, moment and extension problems), 47A20. arXiv math.FA. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#9796. MSC 47A57 (Linear operator methods in interpolation, moment and extension problems), 47A20. arXiv math.FA. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** Let T be a contraction on H with minimal isometric dilation V on K ⊇ H. A commutant lift of A ∈ B(H) satisfying AT = TA is an operator B ∈ B(K) with BV = VB, P<sub>H</sub> B\|<sub>H</sub> = A, and ‖B‖ = ‖A‖.
 
@@ -4502,7 +4502,7 @@
 
 **Remember:** Allowing an arbitrarily small compact perturbation turns any normal operator on separable H into a diagonal operator.
 
-*Makes the theorem clean to state or prove.* Rank \#8636. MSC 47A66 (Quasitriangular and nonquasitriangular, quasidiagonal and nonquasidiagonal linear operators), 47A55, 47B15. arXiv math.FA, math.OA. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#13026. MSC 47A66 (Quasitriangular and nonquasitriangular, quasidiagonal and nonquasidiagonal linear operators), 47A55, 47B15. arXiv math.FA, math.OA. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An operator T on a separable Hilbert space is quasidiagonal if there is a sequence of finite-rank projections Pₙ ↑ I with ‖TPₙ − PₙT‖ → 0, equivalently T = D + K with D block-diagonal and K compact.
 
@@ -4520,7 +4520,7 @@
 
 **Remember:** Replacing direct sums with measurable fiber integrals ∫⊕ H(λ) dμ classifies normal operators by measure and multiplicity.
 
-*Makes the theorem clean to state or prove.* Rank \#10737. MSC 47A67 (Representation theory of linear operators), 46L10. arXiv math.FA, math.OA. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#8899. MSC 47A67 (Representation theory of linear operators), 46L10. arXiv math.FA, math.OA. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A direct integral ∫<sup>⊕</sup><sub>X</sub> H(x) dμ(x) is the Hilbert space of measurable sections s(x) ∈ H(x) with ∫ ‖s(x)‖² dμ(x) &lt; ∞. A decomposable operator acts fiberwise as (Ts)(x) = T(x)s(x).
 
@@ -4538,7 +4538,7 @@
 
 **Remember:** Compressions Aₙ = P<sub>H</sub> Uⁿ\|H exist iff every finite Toeplitz block matrix \[A{j−i}\] is positive semidefinite.
 
-*True by definition.* Rank \#11965. MSC 47A20 (Dilations, extensions, compressions of linear operators). arXiv math.FA. Level 4: research. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#12636. MSC 47A20 (Dilations, extensions, compressions of linear operators). arXiv math.FA. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** Take operators Aₙ on a Hilbert space H, with A₀ = I and A₋ₙ = Aₙ\*. They have a unitary moment dilation if some unitary U on a larger space compresses to them: Aₙ is Uⁿ followed by orthogonal projection onto H. Their Toeplitz block matrices have the entry Aⱼ₋ᵢ in row i and column j.
 
@@ -4556,7 +4556,7 @@
 
 **Remember:** Demanding U(t)H span the whole space makes any two minimal unitary dilations unitarily isomorphic.
 
-*Rules out counterexamples.* Rank \#12360. MSC 47A20 (Dilations, extensions, compressions of linear operators). arXiv math.FA. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#12937. MSC 47A20 (Dilations, extensions, compressions of linear operators). arXiv math.FA. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Let V(t), t ≥ 0, be isometries on a Hilbert space H with V(0) = I and V(s + t) = V(s)V(t). A unitary dilation is a unitary group U(t) on a larger Hilbert space that agrees with V(t) on H for t ≥ 0. It is minimal if the translates U(t)x, for real t and x in H, span a dense subspace.
 
@@ -4572,7 +4572,7 @@
 
 **Remember:** Allowing a constant K in ‖f(A)‖ ≤ K‖f‖<sub>X</sub> lets the numerical range W(A) control analytic functions of non-normal operators.
 
-*Makes the theorem clean to state or prove.* Rank \#12520. MSC 47A25 (Spectral sets of linear operators), 47A12. arXiv math.FA, math.SP. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#12857. MSC 47A25 (Spectral sets of linear operators), 47A12. arXiv math.FA, math.SP. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A compact set X containing σ(A) is a K-spectral set for A if ‖f(A)‖ ≤ K sup<sub>z∈X</sub> \|f(z)\| for all rational functions f without poles on X. Crouzeix's theorem and conjecture study K for the numerical range W(A).
 
@@ -4590,7 +4590,7 @@
 
 **Remember:** On real Hilbert space, T\* = −T pairs nonzero modes into even dimensions, making dim ker T mod 2 homotopy-invariant.
 
-*True by definition.* Rank \#12538. MSC 47A53 ((Semi-) Fredholm operators; index theories), 19K56, 58J20. arXiv math.FA, math.KT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#13139. MSC 47A53 ((Semi-) Fredholm operators; index theories), 19K56, 58J20. arXiv math.FA, math.KT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A real skew-adjoint Fredholm operator T on a real Hilbert space has T\* = −T, closed range and a finite-dimensional kernel. Its mod 2 index is dim ker T modulo 2.
 
@@ -4608,7 +4608,7 @@
 
 **Remember:** Defining K as inessential when I − SK is always Fredholm makes K + F Fredholm for every Fredholm F.
 
-*True by definition.* Rank \#12674. MSC 47A53 ((Semi-) Fredholm operators; index theories). arXiv math.FA. Level 4: research. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#13336. MSC 47A53 ((Semi-) Fredholm operators; index theories). arXiv math.FA. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** A bounded operator on a Banach space is Fredholm if its kernel has finite dimension and its range is closed with finite codimension. A bounded operator K is inessential if I − SK is Fredholm for every bounded operator S on that space.
 
@@ -4624,7 +4624,7 @@
 
 **Remember:** An outgoing subspace D₊ with U(t)D₊ ⊆ D₊, empty meet, and dense union models U(t) as translation on L²(ℝ, 𝓜).
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12683. MSC 47A40 (Scattering theory of linear operators), 35P25, 35L05. arXiv math.AP, math.FA. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12225. MSC 47A40 (Scattering theory of linear operators), 35P25, 35L05. arXiv math.AP, math.FA. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A closed subspace D₊ is outgoing for a unitary group U(t) when three things hold. U(t)D₊ ⊆ D₊ for t ≥ 0, the spaces U(t)D₊ meet only in 0, and their union is dense. For free waves in odd dimension, D₊ holds the data whose solutions vanish where \|x\| &lt; t, for t &gt; 0.
 
@@ -4640,7 +4640,7 @@
 
 **Remember:** Requiring (T − zI)f(z) = x to have unique analytic solutions gives every vector a well-defined local spectrum.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12893. MSC 47A11 (Local spectral properties of linear operators), 47B40. arXiv math.FA, math.SP. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#7190. MSC 47A11 (Local spectral properties of linear operators), 47B40. arXiv math.FA, math.SP. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A bounded operator T has the single-valued extension property (SVEP) if whenever (T − zI)f(z) = 0 for an analytic vector function f on an open set U, then f ≡ 0. The local resolvent set ρ<sub>T</sub>(x) is the maximal open set where (T − zI)f(z) = x admits an analytic solution.
 
@@ -4658,7 +4658,7 @@
 
 **Remember:** Factoring V as √V·√V turns (A − V)u = λu into K(λ)f = f for K(λ) = √V(A − λI)⁻¹√V with the same multiplicity.
 
-*True by definition. Confidence: medium.* Rank \#13011. MSC 47A75 (Eigenvalue problems for linear operators). arXiv math.SP. Level 4: research. Mechanism: Reparametrize to Linearize.
+*True by definition. Confidence: medium.* Rank \#12925. MSC 47A75 (Eigenvalue problems for linear operators). arXiv math.SP. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Let A be a self-adjoint operator on a Hilbert space, and let V be bounded and nonnegative, so ⟨Vu, u⟩ ≥ 0. For λ outside the spectrum of A, the Birman–Schwinger operator is K(λ) = √V (A − λI)⁻¹ √V. Here √V is the positive square root of V.
 
@@ -4674,7 +4674,7 @@
 
 **Remember:** Putting commuting operators in a Koszul complex makes exactness—or invertible BB\* + C\*C—test joint spectra.
 
-*Makes the theorem clean to state or prove.* Rank \#13025. MSC 47A13 (Several-variable operator theory (spectral, Fredholm, etc.)). arXiv math.SP. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#13009. MSC 47A13 (Several-variable operator theory (spectral, Fredholm, etc.)). arXiv math.SP. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let T₁, …, Tₙ be commuting bounded operators on a Hilbert space H, and let λ be in ℂⁿ. The Koszul complex has spaces H ⊗ Λᵏℂⁿ and differential ∑ⱼ (Tⱼ − λⱼI) ⊗ ιⱼ, where Λᵏ is the kth exterior power and ιⱼ is contraction by the jth coordinate vector. The point λ is outside the Taylor spectrum when this complex is exact, with zero maps at the ends.
 
@@ -4692,7 +4692,7 @@
 
 **Remember:** Viewing operators as subspaces of H × H lets nI converge in resolvent norm to the pure relation {0} × H.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13116. MSC 47A06 (Linear relations (multivalued linear operators)). arXiv math.SP, math.FA. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12843. MSC 47A06 (Linear relations (multivalued linear operators)). arXiv math.SP, math.FA. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A linear relation on a Hilbert space H is a linear subspace of H × H, a graph that may pair one input with several outputs. Relations L converge in norm resolvent when their shifted inverses (L − iI)⁻¹, with the two coordinates swapped, converge in operator norm.
 
@@ -4708,7 +4708,7 @@
 
 **Remember:** Allowing multivalued linear graphs L ⊆ X × X realizes every pseudo-resolvent R(λ) as (L − λI)⁻¹.
 
-*Makes the theorem clean to state or prove.* Rank \#13425. MSC 47A06 (Linear relations (multivalued linear operators)). arXiv math.FA. Level 4: research. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#13143. MSC 47A06 (Linear relations (multivalued linear operators)). arXiv math.FA. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** A linear relation on a Banach space X is a linear subspace of X × X, a multivalued operator given by its graph. A pseudo-resolvent on a set Ω of scalars is a family of bounded maps R(λ) on X satisfying the resolvent identity R(λ) − R(μ) = (λ − μ)R(λ)R(μ).
 
@@ -4726,7 +4726,7 @@
 
 **Remember:** Adding i.i.d. random potentials to the discrete Laplacian gives deterministic spectrum and exponentially localized states.
 
-*Makes the theorem clean to state or prove.* Rank \#5692. MSC 47B80 (Random linear operators), 82B44, 47B39. arXiv math.SP, math-ph. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#8452. MSC 47B80 (Random linear operators), 82B44, 47B39. arXiv math.SP, math-ph. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Anderson Hamiltonian on ℓ²(ℤᵈ) is the random Schrödinger operator H\_ω = −Δ + λV\_ω, where −Δ is the discrete Laplacian and V\_ω(n) are i.i.d. random site potentials.
 
@@ -4744,7 +4744,7 @@
 
 **Remember:** Finite negative dimension κ &lt; ∞ turns indefinite-metric operators into fixed points on a compact ball of contractions.
 
-*Rules out counterexamples.* Rank \#11301. MSC 47B50 (Linear operators on spaces with an indefinite metric), 46C20. arXiv math.FA. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#13462. MSC 47B50 (Linear operators on spaces with an indefinite metric), 46C20. arXiv math.FA. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Pontryagin space Π\_κ is a Krein space K = K₊ ⊕ K₋ with indefinite inner product whose negative definite subspace K₋ has finite dimension κ &lt; ∞.
 
@@ -4762,7 +4762,7 @@
 
 **Remember:** An open set of constant-rank spanning eigenspaces turns T into a Hermitian holomorphic bundle classified by curvature.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11620. MSC 47B13 (Cowen-Douglas operators), 47B32, 32L05. arXiv math.FA, math.CV. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13417. MSC 47B13 (Cowen-Douglas operators), 47B32, 32L05. arXiv math.FA, math.CV. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A bounded Hilbert-space operator T lies in the Cowen–Douglas class Bₙ(Ω) over a domain Ω ⊆ ℂ if every λ ∈ Ω is an eigenvalue of multiplicity n, ran(T − λI) = H, and the kernels ker(T − λI) span H.
 
@@ -4780,7 +4780,7 @@
 
 **Remember:** A bounded projection-valued resolution of the identity on a Banach space restores Dunford's canonical S + N splitting.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11644. MSC 47B40 (Spectral operators, decomposable operators, well-bounded operators, etc.), 47A60. arXiv math.FA, math.SP. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#4281. MSC 47B40 (Spectral operators, decomposable operators, well-bounded operators, etc.), 47A60. arXiv math.FA, math.SP. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A bounded operator T on a Banach space is spectral (in the sense of Dunford) if it admits a countably additive bounded projection-valued measure E on Borel subsets of ℂ commuting with T such that σ(T\|<sub>E(δ)X</sub>) ⊆ cl(δ). It is scalar-type if T = ∫ λ dE(λ).
 
@@ -4798,7 +4798,7 @@
 
 **Remember:** Abstracting Green's identity via traces (Γ₀, Γ₁) parametrizes self-adjoint extensions by boundary relations.
 
-*Makes the theorem clean to state or prove.* Rank \#12912. MSC 47B25 (Linear symmetric and selfadjoint operators (unbounded)), 81Q10. arXiv math-ph. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#12685. MSC 47B25 (Linear symmetric and selfadjoint operators (unbounded)), 81Q10. arXiv math-ph. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Let S be a closed, densely defined symmetric operator on a complex Hilbert space, with adjoint S\*. A boundary triple for S is a Hilbert space G with linear boundary maps Γ₀, Γ₁ from dom S\* to G, jointly onto G × G. They satisfy ⟨S\*f,g⟩ − ⟨f,S\*g⟩ = ⟨Γ₁f,Γ₀g⟩ − ⟨Γ₀f,Γ₁g⟩ for all f, g in dom S\*.
 
@@ -4816,7 +4816,7 @@
 
 **Remember:** Embedding the almost Mathieu operator in simple A\_θ makes every phase representation injective and isospectral.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12926. MSC 47B36 (Jacobi (tridiagonal) operators (matrices) and generalizations), 46L55, 81Q10. arXiv math.SP, math.OA. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11836. MSC 47B36 (Jacobi (tridiagonal) operators (matrices) and generalizations), 46L55, 81Q10. arXiv math.SP, math.OA. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A C\*-algebra is simple if its only closed two-sided ideals are 0 and the whole algebra. Then every nonzero \*-representation is injective, and an injective \*-homomorphism keeps the spectrum of each element. For irrational θ, the rotation algebra A<sub>θ</sub> is generated by unitaries U and V with VU = exp(2πiθ)UV, and it is simple.
 
@@ -4835,7 +4835,7 @@
 
 **Remember:** Canonical factorization G = V₋V₊ gives T(G) = T(V₋)T(V₊) with explicit Toeplitz inverse T(1/V₊)T(1/V₋).
 
-*Rules out counterexamples.* Rank \#13034. MSC 47B35 (Toeplitz operators, Hankel operators, Wiener-Hopf operators), 45E10. arXiv math.FA. Level 4: research. Mechanism: Build from Canonical Atoms.
+*Rules out counterexamples.* Rank \#12858. MSC 47B35 (Toeplitz operators, Hankel operators, Wiener-Hopf operators), 45E10. arXiv math.FA. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A canonical factorization writes a bounded function G on the unit circle as G = V₋V₊, with no power of z between the factors. V₊ and 1/V₊ extend boundedly and analytically inside the disk, so they keep functions with only nonnegative Fourier modes. V₋ and 1/V₋ extend boundedly and analytically outside, including at infinity, so they keep functions with only negative modes.
 
@@ -4853,7 +4853,7 @@
 
 **Remember:** Multiplying by exp(−λK) cancels the linear term so (I + λK)exp(−λK) − I is trace class, giving an entire det.
 
-*Rules out counterexamples.* Rank \#13136. MSC 47B10 (Linear operators belonging to operator ideals (nuclear, p-summing, in the Schatten-von Neumann classes, etc.)), 45P05. arXiv math.FA. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*Rules out counterexamples.* Rank \#13348. MSC 47B10 (Linear operators belonging to operator ideals (nuclear, p-summing, in the Schatten-von Neumann classes, etc.)), 45P05. arXiv math.FA. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For an integral operator K with square-integrable kernel, the regularized determinant D(λ) is the Fredholm determinant of (I + λK)exp(−λK). The Fredholm determinant of I + T is the product of 1 + μ over the eigenvalues μ of T. It is defined when the singular values of T are summable.
 
@@ -4871,7 +4871,7 @@
 
 **Remember:** Commuting with all unitaries in M′ affiliates an unbounded T to M, placing its spectral projections inside M.
 
-*Makes the theorem clean to state or prove.* Rank \#13042. MSC 47C15 (Linear operators in C<sup>\*-</sup> or von Neumann algebras), 46L10. arXiv math.OA, math.FA. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#13351. MSC 47C15 (Linear operators in C<sup>\*-</sup> or von Neumann algebras), 46L10. arXiv math.OA, math.FA. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A closed densely defined operator T on H is affiliated with a von Neumann algebra M ⊆ B(H) if UTU\* = T (domains included) for every unitary operator U in the commutant M′.
 
@@ -4889,7 +4889,7 @@
 
 **Remember:** Integrating T(t) once into S(t) lets Arendt's Laplace theorem generate evolutions even for non-densely defined operators.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12376. MSC 47D62 (Integrated semigroups), 44A10, 34G10. arXiv math.FA. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11214. MSC 47D62 (Integrated semigroups), 44A10, 34G10. arXiv math.FA. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A strongly continuous family (S(t))<sub>t≥0</sub> of bounded operators with S(0) = 0 is a (once-)integrated semigroup if S(t)S(s)x = ∫₀<sup>t</sup> (S(s + r) − S(r))x dr for all s, t ≥ 0.
 
@@ -4907,7 +4907,7 @@
 
 **Remember:** Relaxing T(0) = I to W(0) = C with W(t)W(s) = CW(t+s) recovers unique continuous solutions for all data in Ran(C).
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12798. MSC 47D60 (C-semigroups, regularized semigroups), 34G10. arXiv math.FA. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13430. MSC 47D60 (C-semigroups, regularized semigroups), 34G10. arXiv math.FA. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Given a bounded injective regularizer C on a Banach space X, a C-regularized semigroup is a strongly continuous family (W(t))<sub>t≥0</sub> satisfying W(0) = C and W(t)W(s) = C W(t + s) for all t, s ≥ 0.
 
@@ -4925,7 +4925,7 @@
 
 **Remember:** Lifting a flow V(t, s) to the shift semigroup (S(h)f)(t) = V(t, t−h)f(t−h) puts dichotomy on σ(G) ∩ iℝ = ∅.
 
-*Makes the theorem clean to state or prove.* Rank \#13196. MSC 47D06 (One-parameter semigroups and linear evolution equations). arXiv math.FA. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#13216. MSC 47D06 (One-parameter semigroups and linear evolution equations). arXiv math.FA. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** The evolution semigroup of a strongly continuous evolution family V(t,s) on X shifts whole trajectories: on C₀(ℝ,X) it acts by (S(h)f)(t) = V(t,t−h)f(t−h) for h ≥ 0. An exponential dichotomy splits X at each time by uniformly bounded projections P(t) with V(t,s)P(s) = P(t)V(t,s), where V(t,s) maps ker P(s) bijectively onto ker P(t). For some C, α &gt; 0 and all s ≤ t, both V(t,s) on ran P(s) and the inverse of V(t,s) on ker P(t) have norm at most C exp(−α(t−s)).
 
@@ -4941,7 +4941,7 @@
 
 **Remember:** Recording singular points x with bad frequency cones ξ makes WF(Pu) ⊂ WF(u) and governs distribution products.
 
-*Makes the theorem clean to state or prove.* Rank \#3898. MSC 47G30 (Pseudodifferential operators), 35A27, 35S05. arXiv math.AP, math.FA. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#3223. MSC 47G30 (Pseudodifferential operators), 35A27, 35S05. arXiv math.AP, math.FA. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The wave front set WF(u) of a distribution u is the closed conic subset of T\*ℝⁿ \\ 0 consisting of pairs (x, ξ) such that no smooth cutoff φ with φ(x) ≠ 0 gives rapid Fourier decay of (φu)^ in a conic neighborhood of ξ.
 
@@ -4959,7 +4959,7 @@
 
 **Remember:** Replacing linear Yosida exponentials with (I + (t/n)A)⁻ⁿ generates a nonlinear contraction semigroup for any m-accretive A.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9385. MSC 47H20 (Semigroups of nonlinear operators), 47H06, 47J35. arXiv math.FA, math.AP. Level 4: research. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13279. MSC 47H20 (Semigroups of nonlinear operators), 47H06, 47J35. arXiv math.FA, math.AP. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A nonlinear contraction semigroup on a closed subset C of a Banach space is a strongly continuous family S(t) : C → C satisfying S(0) = I, S(t + s) = S(t)S(s), and ‖S(t)x − S(t)y‖ ≤ ‖x − y‖.
 
@@ -4977,7 +4977,7 @@
 
 **Remember:** Replacing commutativity by isometric affine actions still forces a common fixed point on weakly compact convex sets.
 
-*Rules out counterexamples.* Rank \#10762. MSC 47H10 (Fixed-point theorems), 46B20, 43A07. arXiv math.FA. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#11389. MSC 47H10 (Fixed-point theorems), 46B20, 43A07. arXiv math.FA. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A semigroup S of continuous affine self-maps of a weakly compact convex subset K of a Banach space is noncontracting (distal) if inf<sub>T∈S</sub> ‖Tx − Ty‖ &gt; 0 whenever x ≠ y (in particular, when every T is an isometry).
 
@@ -4995,7 +4995,7 @@
 
 **Remember:** Switching to the invariant Carathéodory metric turns any strictly interior holomorphic self-map into a contraction.
 
-*Makes the theorem clean to state or prove.* Rank \#11324. MSC 47H10 (Fixed-point theorems), 47H60, 46G20. arXiv math.FA, math.CV. Level 4: research. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#13176. MSC 47H10 (Fixed-point theorems), 47H60, 46G20. arXiv math.FA, math.CV. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a bounded domain D in a complex Banach space, the Carathéodory pseudometric measures distances by pulling back the Poincaré metric on the unit disk via all holomorphic maps D → Δ.
 
@@ -5013,7 +5013,7 @@
 
 **Remember:** Time-averaging nonexpansive orbits n⁻¹∑ T<sup>k</sup> x damps oscillations, lifting mean ergodicity to nonlinear Hilbert maps.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11669. MSC 47H25 (Nonlinear ergodic theorems), 47H09. arXiv math.FA, math.DS. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11290. MSC 47H25 (Nonlinear ergodic theorems), 47H09. arXiv math.FA, math.DS. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a nonexpansive self-map T of a closed bounded convex subset C of a Hilbert space, the nonlinear Cesàro ergodic averages are S<sub>n</sub> x = n⁻¹ ∑<sub>k=0</sub><sup>n−1</sup> T<sup>k</sup> x.
 
@@ -5031,7 +5031,7 @@
 
 **Remember:** The EVI ½(d/dt)‖u − v‖² + E(u) ≤ E(v) integrates directly to E(u(t)) ≤ E(v) + ‖u(0) − v‖²/(2t).
 
-*True by definition.* Rank \#12806. MSC 47J35 (Nonlinear evolution equations), 35K55, 49J40. arXiv math.AP, math.FA. Level 4: research. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#12024. MSC 47J35 (Nonlinear evolution equations), 35K55, 49J40. arXiv math.AP, math.FA. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Let E be a convex, lower semicontinuous energy on a Hilbert space. A curve u(t) solves the evolution variational inequality if ½(d/dt)‖u(t)−v‖² + E(u(t)) ≤ E(v) for every v. With distance in place of norm, this also defines gradient flows in metric spaces.
 
@@ -5049,7 +5049,7 @@
 
 **Remember:** Writing PDHG and ADMM as P-metric proximal steps P(zᵢ₋₁ − zᵢ) ∈ F(zᵢ) telescopes both O(1/k) rates at once.
 
-*Makes the theorem clean to state or prove.* Rank \#13303. MSC 47J25 (Iterative procedures involving nonlinear operators), 90C33, 90C47. arXiv math.OC. Level 4: research. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#12922. MSC 47J25 (Iterative procedures involving nonlinear operators), 90C33, 90C47. arXiv math.OC. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A proximal point step in the metric of a positive semidefinite matrix P moves zᵢ₋₁ to a point zᵢ where P(zᵢ₋₁ − zᵢ) is a saddle subgradient. The saddle subgradient of a convex–concave L at z = (x,λ) is the set F(x,λ) = ∂ₓL(x,λ) × ∂λ(−L)(x,λ). The norm of P is given by ‖u‖²<sub>P</sub> = ⟨u,Pu⟩.
 
@@ -5067,7 +5067,7 @@
 
 **Remember:** Compressing zero-diagonal operators by finite partition projections makes Kadison–Singer uniqueness finite-dimensional.
 
-*Makes the theorem clean to state or prove.* Rank \#4773. MSC 47L30 (Abstract operator algebras on Hilbert spaces), 46L30, 47A12. arXiv math.OA, math.CO. Level 4: research. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#7956. MSC 47L30 (Abstract operator algebras on Hilbert spaces), 46L30, 47A12. arXiv math.OA, math.CO. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** An operator T ∈ B(ℓ²) with zero diagonal is ε-pavable if ℕ partitions into finitely many sets A<sub>1</sub>,…,A<sub>r</sub> whose coordinate projections satisfy ‖P<sub>A<sub>k</sub></sub> T P<sub>A<sub>k</sub></sub>‖ ≤ ε‖T‖ for every k.
 
@@ -5085,7 +5085,7 @@
 
 **Remember:** Assigning an operator algebra 𝒜(O) to each spacetime region O encodes Einstein locality cleanly as \[𝒜(O₁), 𝒜(O₂)\] = 0.
 
-*Makes the theorem clean to state or prove.* Rank \#4808. MSC 47L90 (Applications of operator algebras to the sciences), 81T05, 46L60. arXiv math-ph, math.OA. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#7810. MSC 47L90 (Applications of operator algebras to the sciences), 81T05, 46L60. arXiv math-ph, math.OA. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Haag–Kastler net assigns a C\*- or von Neumann algebra 𝒜(O) of local observables to each bounded open region O of Minkowski spacetime, obeying isotony, Poincaré covariance, spectrum positivity, and Einstein locality (\[𝒜(O₁), 𝒜(O₂)\] = 0 for spacelike separated regions).
 
@@ -5103,7 +5103,7 @@
 
 **Remember:** Requiring ∑\|f<sub>j</sub>(z)\| ≥ δ &gt; 0 on the disk guarantees g<sub>j</sub> ∈ H<sup>∞</sup> with ∑ f<sub>j</sub> g<sub>j</sub> = 1, proving the corona of H<sup>∞</sup> is empty.
 
-*Makes the theorem clean to state or prove.* Rank \#5727. MSC 47L45 (Dual algebras; weakly closed singly generated operator algebras), 46J15, 30H05. arXiv math.CV, math.FA. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#10044. MSC 47L45 (Dual algebras; weakly closed singly generated operator algebras), 46J15, 30H05. arXiv math.CV, math.FA. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The corona of the weak-\* closed analytic Toeplitz algebra H<sup>∞</sup>(𝔻) is the complement of the closure of point evaluations 𝔻 inside the maximal ideal space (Gelfand spectrum) of H<sup>∞</sup>.
 
@@ -5121,7 +5121,7 @@
 
 **Remember:** Weakly closing the universal representation turns the bidual A\*\* into a W\*-algebra classifying all representations.
 
-*True by definition.* Rank \#6643. MSC 47L50 (Dual spaces of operator algebras), 46L10. arXiv math.OA. Level 4: research. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#12128. MSC 47L50 (Dual spaces of operator algebras), 46L10. arXiv math.OA. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** The universal enveloping von Neumann algebra A″ of a C\*-algebra A is the weak-operator closure of the direct sum π<sub>U</sub> of all GNS representations of A.
 
@@ -5139,7 +5139,7 @@
 
 **Remember:** Infimizing ‖(S⁻¹X₁S,…,S⁻¹X<sub>dS</sub>)‖ over invertible S turns joint strict contraction similarity into ρ\_ℰ(X) &lt; 1.
 
-*True by definition. Confidence: medium.* Rank \#13048. MSC 47L25 (Operator spaces (= matricially normed spaces)), 47A13, 46L07. arXiv math.OA, math.FA. Level 4: research. Mechanism: Cast as Extremal Principle.
+*True by definition. Confidence: medium.* Rank \#13058. MSC 47L25 (Operator spaces (= matricially normed spaces)), 47A13, 46L07. arXiv math.OA, math.FA. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** An operator space norm ℰ gives a norm to d-tuples of matrices of each size, with compatibility conditions that we omit. The similarity infimum ρℰ(X) of a d-tuple X = (X₁,…,X<sub>d</sub>) of matrices is the infimum of ‖(S⁻¹X₁S,…,S⁻¹X<sub>dS</sub>)‖ℰ over invertible matrices S. It is the smallest ℰ-norm that one simultaneous similarity of X can approach.
 
@@ -5157,7 +5157,7 @@
 
 **Remember:** Preserving a complete subspace chain N makes the nest-algebra distance sup<sub>P∈N</sub> ‖(I − P)TP‖ exact.
 
-*Makes the theorem clean to state or prove.* Rank \#13244. MSC 47L35 (Nest algebras, CSL algebras), 47A46. arXiv math.OA, math.FA. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#13485. MSC 47L35 (Nest algebras, CSL algebras), 47A46. arXiv math.OA, math.FA. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A nest N is a totally ordered complete lattice of closed subspaces of a Hilbert space H; its nest algebra Alg N consists of all bounded operators T leaving every subspace in N invariant.
 
@@ -5175,7 +5175,7 @@
 
 **Remember:** Replacing non-right-linear T − qI with Q<sub>q</sub>(T) = T² − 2Re(q)T + \|q\|²I gives a right-linear quaternionic S-spectrum.
 
-*Makes the theorem clean to state or prove.* Rank \#13249. MSC 47S05 (Quaternionic operator theory), 47A10. arXiv math.FA, math.SP. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#13402. MSC 47S05 (Quaternionic operator theory), 47A10. arXiv math.FA, math.SP. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a bounded right-linear operator T on a quaternionic Banach space and q ∈ ℍ, the S-spectrum σ<sub>S</sub>(T) is the set of quaternions q where the right-linear quadratic operator Q<sub>q</sub>(T) = T² − 2Re(q)T + \|q\|²I fails to have a bounded inverse.
 
@@ -5193,7 +5193,7 @@
 
 **Remember:** Transferring Schur triangularization to a hyperfinite subspace H\_ω lets standard parts yield an invariant subspace.
 
-*Makes the theorem clean to state or prove.* Rank \#13351. MSC 47S20 (Nonstandard operator theory), 47A15. arXiv math.FA, math.LO. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#5999. MSC 47S20 (Nonstandard operator theory), 47A15. arXiv math.FA, math.LO. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** In nonstandard analysis, a hyperfinite truncation T\_ω = P\_ω T compresses an operator T on H to an internal subspace H\_ω of unlimited hyperfinite dimension ω.
 

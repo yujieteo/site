@@ -2,7 +2,7 @@
 
 **Remember:** Unique solvability of bx = a and yb = a defines division without associativity, limiting real dims to 1, 2, 4, 8.
 
-*True by definition.* Rank \#3376. MSC 17A35 (Nonassociative division algebras). arXiv math.RA. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#624. MSC 17A35 (Nonassociative division algebras). arXiv math.RA. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A nonzero (not necessarily associative or unital) algebra D over a field is a division algebra if for every a ∈ D and nonzero b ∈ D there exist unique x, y ∈ D solving bx = a and yb = a.
 
@@ -20,7 +20,7 @@
 
 **Remember:** Defining \[x,y,z\] = (xy)z − x(yz) yields the five-term Teichmüller identity, unifying nucleus and alternative laws.
 
-*True by definition.* Rank \#7234. MSC 17A01 (General theory of nonassociative rings and algebras). arXiv math.RA. Level 1: early undergraduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#5397. MSC 17A01 (General theory of nonassociative rings and algebras). arXiv math.RA. Level 1: early undergraduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For a nonassociative ring or algebra R, the associator is the trilinear map \[x, y, z\] = (xy)z − x(yz). It vanishes identically if and only if R is associative.
 
@@ -38,7 +38,7 @@
 
 **Remember:** Decomposing A = ⨁ A<sub>i</sub> with A<sub>i</sub> A<sub>j</sub> ⊆ A<sub>i+j</sub> needs no associativity, stratifying every algebra by degree.
 
-*True by definition.* Rank \#8242. MSC 17A60 (Structure theory for nonassociative algebras), 17B70. arXiv math.RA. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#8230. MSC 17A60 (Structure theory for nonassociative algebras), 17B70. arXiv math.RA. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A grading of a (possibly nonassociative) ring or algebra A by a monoid Γ is a direct-sum decomposition A = ⨁<sub>i ∈ Γ</sub> A<sub>i</sub> such that A<sub>i</sub> A<sub>j</sub> ⊆ A<sub>i+j</sub> for all i, j ∈ Γ.
 
@@ -56,7 +56,7 @@
 
 **Remember:** Modeling parenthesizations as full binary trees makes root-joining the free magma counted by Catalan numbers.
 
-*True by definition.* Rank \#9042. MSC 17A50 (Free nonassociative algebras), 05C05. arXiv math.RA, math.CO. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#2309. MSC 17A50 (Free nonassociative algebras), 05C05. arXiv math.RA, math.CO. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The free magma M<sub>X</sub> on a set X is the set of full binary trees whose leaves are labeled by elements of X, with binary product given by joining two trees at a new root.
 
@@ -74,7 +74,7 @@
 
 **Remember:** Defining the center as commutant intersected with nucleus forces it to be a commutative associative subalgebra.
 
-*True by definition.* Rank \#11529. MSC 17A01 (General theory of nonassociative rings and algebras). arXiv math.RA. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#8591. MSC 17A01 (General theory of nonassociative rings and algebras). arXiv math.RA. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The center Z(A) of a nonassociative algebra A is the set of elements that both commute and associate with every element of A, namely the intersection of the commutant C(A) = {n ∈ A : nr = rn} with the nucleus N(A).
 
@@ -92,7 +92,7 @@
 
 **Remember:** An algebra is power-associative when each single element generates an associative subalgebra, giving xᵐxⁿ = xᵐ⁺ⁿ.
 
-*Rules out counterexamples.* Rank \#11991. MSC 17A05 (Power-associative rings). arXiv math.RA. Level 1: early undergraduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#8287. MSC 17A05 (Power-associative rings). arXiv math.RA. Level 1: early undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An algebra, not assumed associative, is power-associative if each single element generates an associative subalgebra. So every way to bracket a product of n copies of x gives the same element, written xⁿ.
 
@@ -108,7 +108,7 @@
 
 **Remember:** Elements whose associators (n,x,y), (x,n,y), (x,y,n) vanish automatically form an associative subalgebra.
 
-*True by definition.* Rank \#12521. MSC 17A01 (General theory of nonassociative rings and algebras). arXiv math.RA. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#8203. MSC 17A01 (General theory of nonassociative rings and algebras). arXiv math.RA. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** In a nonassociative algebra A, the associator is (x, y, z) = (xy)z − x(yz). The nucleus N(A) consists of all elements n in A with (n, x, y) = (x, n, y) = (x, y, n) = 0 for all x, y in A.
 
@@ -126,7 +126,7 @@
 
 **Remember:** Writing Jacobi as \[x,\[a,b\]\] = \[\[x,a\],b\] + \[a,\[x,b\]\] makes ad<sub>x</sub> = \[x,−\] a derivation and a Lie map.
 
-*True by definition.* Rank \#98. MSC 17B01 (Identities, free Lie (super)algebras), 17B10. arXiv math.RA, math.RT. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#346. MSC 17B01 (Identities, free Lie (super)algebras), 17B10. arXiv math.RA, math.RT. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Lie bracket is bilinear and alternating and obeys the product rule \[x,\[a,b\]\] = \[\[x,a\],b\] + \[a,\[x,b\]\], so each adₓ = \[x,−\] is a derivation.
 
@@ -144,7 +144,7 @@
 
 **Remember:** Setting \[x, y\] = xy − yx turns any associative algebra into a Lie algebra A⁻ right-adjoint to universal enveloping U(𝔤).
 
-*True by definition.* Rank \#1674. MSC 17B60 (Lie (super)algebras associated with other structures (associative, Jordan, etc.)), 17B35. arXiv math.RA. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#80. MSC 17B60 (Lie (super)algebras associated with other structures (associative, Jordan, etc.)), 17B35. arXiv math.RA. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Given any associative algebra A over a field F, its associated commutator Lie algebra A⁻ has the same underlying vector space with bracket \[x, y\] = xy − yx.
 
@@ -162,7 +162,7 @@
 
 **Remember:** Requiring \[x,x\] = 0 instead of \[x,y\] = −\[y,x\] keeps Lie brackets alternating even in characteristic 2.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#13189. MSC 17B01 (Identities, free Lie (super)algebras), 17B50. arXiv math.RA. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples. Confidence: medium.* Rank \#6311. MSC 17B01 (Identities, free Lie (super)algebras), 17B50. arXiv math.RA. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A Lie bracket on a vector space is a bilinear operation \[x,y\] that is alternating and satisfies the Jacobi identity. Alternating means \[x,x\] = 0 for every x. The Jacobi identity is \[x,\[y,z\]\] + \[y,\[z,x\]\] + \[z,\[x,y\]\] = 0.
 
@@ -180,7 +180,7 @@
 
 **Remember:** A multiplicative positive-definite norm N(xy) = N(x)N(y) on a unital real algebra leaves only ℝ, ℂ, ℍ, and 𝕆.
 
-*Rules out counterexamples.* Rank \#540. MSC 17A75 (Composition algebras), 11E25. arXiv math.RA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#2106. MSC 17A75 (Composition algebras), 11E25. arXiv math.RA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A real Hurwitz (normed composition) algebra is a finite-dimensional unital nonassociative real algebra equipped with a positive-definite quadratic form N obeying N(xy) = N(x)N(y) for all x, y.
 
@@ -198,7 +198,7 @@
 
 **Remember:** Maps obeying D(xy) = D(x)y + xD(y) close under commutator without associativity, yielding Der(A).
 
-*True by definition.* Rank \#2286. MSC 17A36 (Automorphisms, derivations, other operators (nonassociative rings and algebras)), 17B40. arXiv math.RA. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#240. MSC 17A36 (Automorphisms, derivations, other operators (nonassociative rings and algebras)), 17B40. arXiv math.RA. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A K-derivation of a possibly nonassociative K-algebra A is a K-linear map D: A → A obeying the Leibniz rule D(xy) = D(x)y + xD(y) for all x, y ∈ A.
 
@@ -216,7 +216,7 @@
 
 **Remember:** Doubling via (a,b)(c,d) = (ac − d\*b, da + bc\*) builds ℝ, ℂ, ℍ, 𝕆, 𝕊 and tracks each lost identity.
 
-*Makes the theorem clean to state or prove.* Rank \#2886. MSC 17A75 (Composition algebras), 17A35. arXiv math.RA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#2121. MSC 17A75 (Composition algebras), 17A35. arXiv math.RA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Given a real algebra A with involution x ↦ x\*, the Cayley–Dickson double A ⊕ A has multiplication (a, b)(c, d) = (ac − d\*b, da + bc\*) and conjugation (a, b)\* = (a\*, −b).
 
@@ -235,7 +235,7 @@
 
 **Remember:** Grading A = A<sub>0</sub> ⊕ A<sub>1</sub> with yx = (−1)<sup>\|x\|\|y\|</sup>xy unites polynomial and exterior algebras in one supercommutative framework.
 
-*True by definition.* Rank \#4291. MSC 17A70 (Superalgebras). arXiv math.RA, math.QA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4753. MSC 17A70 (Superalgebras). arXiv math.RA, math.QA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A superalgebra over K is a ℤ<sub>2</sub>-graded algebra A = A<sub>0</sub> ⊕ A<sub>1</sub> with A<sub>i</sub> A<sub>j</sub> ⊆ A<sub>i+j mod 2</sub>. It is supercommutative if yx = (−1)<sup>\|x\|\|y\|</sup> xy for all homogeneous elements x, y.
 
@@ -253,7 +253,7 @@
 
 **Remember:** Taking all parenthesized words as a basis creates the free nonassociative algebra, whose subalgebras are all free (Kurosh).
 
-*True by definition.* Rank \#4964. MSC 17A50 (Free nonassociative algebras). arXiv math.RA. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#3022. MSC 17A50 (Free nonassociative algebras). arXiv math.RA. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** The free nonassociative algebra K{X} on a set X has as basis all nonassociative monomials—finite formal products of elements of X keeping full parenthesization—with product (u)(v).
 
@@ -271,7 +271,7 @@
 
 **Remember:** Generating M(A) ⊆ End<sub>K</sub>(A) by all L(a) and R(a) turns two-sided ideals of A into ordinary associative M(A)-submodules.
 
-*True by definition.* Rank \#5846. MSC 17A01 (General theory of nonassociative rings and algebras), 17A60. arXiv math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#4391. MSC 17A01 (General theory of nonassociative rings and algebras), 17A60. arXiv math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a nonassociative K-algebra A, let L(a)(x) = ax and R(a)(x) = xa in End<sub>K</sub>(A). The multiplication algebra (or associative enveloping algebra) M(A) is the associative subalgebra of End<sub>K</sub>(A) generated by all L(a) and R(a).
 
@@ -290,7 +290,7 @@
 
 **Remember:** Imposing ‖xy‖ ≤ ‖x‖‖y‖ makes resolvents analytic, forcing complex Banach division algebras to equal ℂ.
 
-*True by definition.* Rank \#5894. MSC 17A80 (Valued algebras), 46H70. arXiv math.RA, math.FA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#5053. MSC 17A80 (Valued algebras), 46H70. arXiv math.RA, math.FA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A normed algebra is a (possibly nonassociative) algebra A over ℝ or ℂ with a vector-space norm obeying ‖xy‖ ≤ ‖x‖‖y‖ (and typically ‖1‖ = 1); if complete, it is a Banach algebra (and if ‖xy‖ = ‖x‖‖y‖, an absolute-valued algebra).
 
@@ -308,7 +308,7 @@
 
 **Remember:** Defining the centroid Γ(A) as the centralizer of M(A) in End<sub>K</sub>(A) makes Γ(A) a field for every simple algebra.
 
-*True by definition.* Rank \#6741. MSC 17A01 (General theory of nonassociative rings and algebras), 17A60. arXiv math.RA. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#6935. MSC 17A01 (General theory of nonassociative rings and algebras), 17A60. arXiv math.RA. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The centroid Γ(A) of a nonassociative K-algebra A is the centralizer of its multiplication algebra M(A) inside End<sub>K</sub>(A), i.e., linear maps commuting with every L(a) and R(a). An algebra A is central if Γ(A) = K·id.
 
@@ -327,7 +327,7 @@
 
 **Remember:** A multiplicative norm N(xy) = N(x)N(y) vanishing only at 0 rules out zero divisors, forcing division.
 
-*Rules out counterexamples.* Rank \#7472. MSC 17A75 (Composition algebras). arXiv math.RA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#5524. MSC 17A75 (Composition algebras). arXiv math.RA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A unital composition algebra over a field has an identity and a nondegenerate quadratic norm N with N(xy) = N(x)N(y). The norm is anisotropic if only zero has norm zero.
 
@@ -343,7 +343,7 @@
 
 **Remember:** Having no nontrivial two-sided ideals forces the center of a simple algebra to be a field over which it is central simple.
 
-*True by definition.* Rank \#7527. MSC 17A60 (Structure theory for nonassociative algebras), 16K20. arXiv math.RA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#1171. MSC 17A60 (Structure theory for nonassociative algebras), 16K20. arXiv math.RA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A nonzero ring or algebra A (with A² ≠ 0) is simple if its only two-sided ideals are {0} and A.
 
@@ -361,7 +361,7 @@
 
 **Remember:** Allowing a null vector N(v) = 0 splits composition algebras into unique forms K⊕K, M<sub>2</sub>(K), and split octonions.
 
-*True by definition.* Rank \#7579. MSC 17A75 (Composition algebras). arXiv math.RA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#4095. MSC 17A75 (Composition algebras). arXiv math.RA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A composition algebra (A, N) over a field K is called split if its multiplicative quadratic norm N is isotropic (admits a nonzero null vector v with N(v) = 0); otherwise it is a composition division algebra.
 
@@ -379,7 +379,7 @@
 
 **Remember:** Demanding a(ba) = (ab)a makes outer associator swaps negate \[x,y,z\] and survives every Cayley–Dickson doubling.
 
-*True by definition.* Rank \#8474. MSC 17A20 (Flexible algebras), 17A75. arXiv math.RA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7428. MSC 17A20 (Flexible algebras), 17A75. arXiv math.RA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A nonassociative algebra is flexible if it obeys a(ba) = (ab)a for all a, b, equivalently \[a, b, a\] = 0 or L(a)R(a) = R(a)L(a).
 
@@ -397,7 +397,7 @@
 
 **Remember:** Checking just \[x,x,x\] = 0 and \[x²,x,x\] = 0 in characteristic zero guarantees every power xⁿ is parenthesization-free.
 
-*True by definition.* Rank \#8523. MSC 17A05 (Power-associative rings). arXiv math.RA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#4505. MSC 17A05 (Power-associative rings). arXiv math.RA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** An algebra is power-associative if every single element generates an associative subalgebra, so xᵐxⁿ = xᵐ⁺ⁿ for all positive integers m, n regardless of parenthesization.
 
@@ -415,7 +415,7 @@
 
 **Remember:** Requiring a × b to be orthogonal to a, b with area norm restricts binary cross products to ℝ³ and ℝ⁷ via ℍ and 𝕆.
 
-*Rules out counterexamples.* Rank \#9260. MSC 17A42 (Other n-ary compositions (n ≥ 3)), 17A75. arXiv math.RA, math.DG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#6858. MSC 17A42 (Other n-ary compositions (n ≥ 3)), 17A75. arXiv math.RA, math.DG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A binary vector cross product on ℝⁿ is an alternating bilinear map a × b that is orthogonal to both a and b and satisfies ‖a × b‖² = ‖a‖²‖b‖² − (a · b)²; k-fold cross products generalize this to k-ary alternating volume-preserving maps.
 
@@ -433,7 +433,7 @@
 
 **Remember:** Keeping \[\[a,b\],c\] = \[a,\[b,c\]\] + \[\[a,c\],b\] while dropping skew-symmetry preserves Engel's theorem and lifts Lie homology.
 
-*True by definition.* Rank \#10044. MSC 17A32 (Leibniz algebras). arXiv math.RA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#7199. MSC 17A32 (Leibniz algebras). arXiv math.RA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A (right) Leibniz (or Loday) algebra over a commutative ring R is an R-module L with a bilinear bracket satisfying \[\[a, b\], c\] = \[a, \[b, c\]\] + \[\[a, c\], b\], i.e., every right multiplication \[−, c\] is a derivation.
 
@@ -451,7 +451,7 @@
 
 **Remember:** A unital nonassociative division ring (semifield) has a loop of nonzero elements and coordinatizes non-Desarguesian planes.
 
-*True by definition.* Rank \#10093. MSC 17A35 (Nonassociative division algebras), 51A40. arXiv math.RA, math.CO. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#8332. MSC 17A35 (Nonassociative division algebras), 51A40. arXiv math.RA, math.CO. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** In nonassociative algebra and projective geometry, a semifield is a unital nonassociative ring with both distributive laws whose nonzero elements form a loop under multiplication; for finite rings, having no zero divisors suffices.
 
@@ -469,7 +469,7 @@
 
 **Remember:** Doubling the octonions gives the 16D sedenions, breaking alternativity and creating zero-divisor pairs forming G₂.
 
-*Rules out counterexamples.* Rank \#10642. MSC 17A35 (Nonassociative division algebras), 17A75. arXiv math.RA. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#5919. MSC 17A35 (Nonassociative division algebras), 17A75. arXiv math.RA. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The sedenions 𝕊 form the 16-dimensional real algebra obtained by applying the Cayley–Dickson construction to the octonions 𝕆. They remain flexible and power-associative but lose alternativity and the composition norm.
 
@@ -487,7 +487,7 @@
 
 **Remember:** Rewriting algebra axioms via L(a) and R(a) turns associativity, flexibility, and Jordan laws into operator commutations.
 
-*True by definition.* Rank \#11143. MSC 17A01 (General theory of nonassociative rings and algebras). arXiv math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#9927. MSC 17A01 (General theory of nonassociative rings and algebras). arXiv math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Assigning to each element a of an algebra A the linear operators L(a)x = ax and R(a)x = xa translates multiplication laws into equations in End<sub>K</sub>(A): associative means \[L(a), R(b)\] = 0, flexible means \[L(a), R(a)\] = 0, Jordan means \[L(a), R(a²)\] = 0, and alternative means L(a)² = L(a²) and R(a)² = R(a²).
 
@@ -505,7 +505,7 @@
 
 **Remember:** Quotienting R\[X\]/(X² − aX − b) gives an involution σ(z) = a − z, classifying 2D real algebras into three types.
 
-*True by definition.* Rank \#11194. MSC 17A45 (Quadratic algebras (but not quadratic Jordan algebras)). arXiv math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#7734. MSC 17A45 (Quadratic algebras (but not quadratic Jordan algebras)). arXiv math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A free quadratic algebra over a commutative ring R has the form S = R\[X\]/(X² − aX − b), equivalently S = R ⊕ Rz with z² = az + b, carrying the canonical involution σ(z) = a − z, trace tr(x) = x + σ(x), and norm N(x) = xσ(x).
 
@@ -523,7 +523,7 @@
 
 **Remember:** A Leibniz bracket obeys \[x,\[y,z\]\] = \[\[x,y\],z\] + \[y,\[x,z\]\]; modding out \[x,x\] gives its maximal Lie quotient.
 
-*True by definition.* Rank \#12608. MSC 17A32 (Leibniz algebras). arXiv math.RA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#9184. MSC 17A32 (Leibniz algebras). arXiv math.RA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A left Leibniz algebra has a bilinear bracket for which each \[x,−\] obeys the product rule \[x,\[y,z\]\] = \[\[x,y\],z\] + \[y,\[x,z\]\]. Its Lie quotient divides out the span of all squares \[x,x\], so the bracket becomes alternating.
 
@@ -541,7 +541,7 @@
 
 **Remember:** The trace pairing B(x,y) = tr(ad<sub>x</sub> ad<sub>y</sub>) is canonically invariant, detecting semisimplicity by nondegeneracy.
 
-*Makes the theorem clean to state or prove.* Rank \#121. MSC 17B05 (Structure theory for Lie algebras and superalgebras), 17B20. arXiv math.RT, math.RA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#372. MSC 17B05 (Structure theory for Lie algebras and superalgebras), 17B20. arXiv math.RT, math.RA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** On a finite-dimensional Lie algebra 𝔤, the Killing form is the symmetric bilinear form B(x, y) = tr(ad<sub>x</sub> ∘ ad<sub>y</sub>), where ad<sub>x</sub>(z) = \[x, z\].
 
@@ -560,7 +560,7 @@
 
 **Remember:** Requiring simple Lie algebras to be non-abelian makes semisimple mean both a direct sum of simples and rad(𝔤) = 0.
 
-*Rules out counterexamples.* Rank \#569. MSC 17B20 (Simple, semisimple, reductive (super)algebras), 17B05. arXiv math.RA, math.RT. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#210. MSC 17B20 (Simple, semisimple, reductive (super)algebras), 17B05. arXiv math.RA, math.RT. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A simple Lie algebra is a non-abelian Lie algebra whose only ideals are 0 and itself. A semisimple Lie algebra is a direct sum of simple ones, so no summand is the abelian line.
 
@@ -576,7 +576,7 @@
 
 **Remember:** A Lie algebra is nilpotent when its iterated brackets 𝔤ᵏ = \[𝔤, 𝔤ᵏ⁻¹\] hit 0, matching Engel's nilpotent ad<sub>x</sub> test.
 
-*Makes the theorem clean to state or prove.* Rank \#766. MSC 17B30 (Solvable, nilpotent (super)algebras). arXiv math.RA, math.RT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#2432. MSC 17B30 (Solvable, nilpotent (super)algebras). arXiv math.RA, math.RT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The lower central series of a Lie algebra 𝔤 is 𝔤⁰ = 𝔤 and 𝔤ⁿ = \[𝔤, 𝔤ⁿ⁻¹\]. A Lie algebra 𝔤 is nilpotent if 𝔤ⁿ = 0 for some n.
 
@@ -594,7 +594,7 @@
 
 **Remember:** Encoding \[x̂, p̂\] = iℏI as \[X, Y\] = Z rules out finite-dimensional irreps by trace and drives Stone–von Neumann.
 
-*Rules out counterexamples.* Rank \#786. MSC 17B81 (Applications of Lie (super)algebras to physics, etc.), 17B30, 81R05. arXiv math.RT, math-ph. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#1795. MSC 17B81 (Applications of Lie (super)algebras to physics, etc.), 17B30, 81R05. arXiv math.RT, math-ph. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The (3-dimensional) Heisenberg Lie algebra 𝔥<sub>3</sub> has basis X, Y, Z with \[X, Y\] = Z and \[X, Z\] = \[Y, Z\] = 0, realizing the canonical commutation relations \[x̂, p̂\] = iℏI of quantum mechanics.
 
@@ -612,7 +612,7 @@
 
 **Remember:** A Lie algebra is solvable when repeated derived ideals 𝔤⁽ᵏ⁾ = \[𝔤⁽ᵏ⁻¹⁾,𝔤⁽ᵏ⁻¹⁾\] hit 0, giving codimension-1 ideals.
 
-*Makes the theorem clean to state or prove.* Rank \#1050. MSC 17B30 (Solvable, nilpotent (super)algebras). arXiv math.RA, math.RT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#2385. MSC 17B30 (Solvable, nilpotent (super)algebras). arXiv math.RA, math.RT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The derived series of a Lie algebra 𝔤 is 𝔤⁽⁰⁾ = 𝔤 and 𝔤⁽ᵏ⁾ = \[𝔤⁽ᵏ⁻¹⁾, 𝔤⁽ᵏ⁻¹⁾\]. A Lie algebra is solvable if 𝔤⁽ᵏ⁾ = 0 for some k.
 
@@ -630,7 +630,7 @@
 
 **Remember:** Linking a commutative product and Lie bracket by {a,bc} = {a,b}c + b{a,c} makes each {a,−} a derivation.
 
-*True by definition.* Rank \#1374. MSC 17B63 (Poisson algebras). arXiv math.SG, math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1064. MSC 17B63 (Poisson algebras). arXiv math.SG, math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Poisson algebra is a commutative associative algebra A equipped with a Lie bracket {·, ·} obeying the Leibniz rule {a, bc} = {a, b}c + b{a, c} for all a, b, c in A.
 
@@ -648,7 +648,7 @@
 
 **Remember:** Summing all solvable ideals gives a unique largest radical rad(𝔤) whose quotient 𝔤/rad(𝔤) is semisimple.
 
-*True by definition.* Rank \#2931. MSC 17B05 (Structure theory for Lie algebras and superalgebras), 17B30. arXiv math.RA, math.RT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#2947. MSC 17B05 (Structure theory for Lie algebras and superalgebras), 17B30. arXiv math.RA, math.RT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The radical rad(𝔤) of a finite-dimensional Lie algebra 𝔤 is the unique largest solvable ideal of 𝔤, formed as the sum of all solvable ideals.
 
@@ -666,7 +666,7 @@
 
 **Remember:** Calling 𝔤 reductive when its adjoint action is completely reducible yields 𝔤 = Z(𝔤) ⊕ \[𝔤,𝔤\] with \[𝔤,𝔤\] semisimple.
 
-*True by definition.* Rank \#5013. MSC 17B20 (Simple, semisimple, reductive (super)algebras), 17B05. arXiv math.RT, math.RA. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#5778. MSC 17B20 (Simple, semisimple, reductive (super)algebras), 17B05. arXiv math.RT, math.RA. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A finite-dimensional Lie algebra 𝔤 over a characteristic-zero field is reductive if its adjoint representation is completely reducible—every ideal has a complementary ideal.
 
@@ -684,7 +684,7 @@
 
 **Remember:** Defining Inn(𝔤) = ad(𝔤) inside Der(𝔤) isolates outer derivations Out(𝔤) = Der(𝔤)/Inn(𝔤), which vanish when 𝔤 is semisimple.
 
-*True by definition.* Rank \#5059. MSC 17B40 (Automorphisms, derivations, other operators for Lie algebras and super algebras), 17B20. arXiv math.RA, math.RT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#831. MSC 17B40 (Automorphisms, derivations, other operators for Lie algebras and super algebras), 17B20. arXiv math.RA, math.RT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a Lie algebra 𝔤, the adjoint maps ad<sub>x</sub>(y) = \[x, y\] form the ideal Inn(𝔤) of inner derivations inside the derivation Lie algebra Der(𝔤), and the quotient Out(𝔤) = Der(𝔤)/Inn(𝔤) is the Lie algebra of outer derivations.
 
@@ -702,7 +702,7 @@
 
 **Remember:** Composing the left adjoints L (free Lie) and U (enveloping) immediately yields the free associative algebra T(X).
 
-*True by definition.* Rank \#12630. MSC 17B01 (Identities, free Lie (super)algebras), 17B35. arXiv math.RA. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#4887. MSC 17B01 (Identities, free Lie (super)algebras), 17B35. arXiv math.RA. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** The free Lie algebra L(X) is the Lie algebra on which each map from a set X to a Lie algebra extends uniquely to a Lie map. The enveloping algebra U(𝔤) is the associative algebra on which each Lie map from 𝔤 to an associative algebra extends uniquely to an algebra map. Here associative algebras are unital, and each is a Lie algebra with bracket ab − ba.
 
@@ -718,7 +718,7 @@
 
 **Remember:** Commutativity plus (x²y)x = x²(yx) captures symmetrized products ½(xy+yx) and forces power associativity.
 
-*True by definition.* Rank \#584. MSC 17C05 (Identities and free Jordan structures), 17C90, 16W10. arXiv math.RA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#425. MSC 17C05 (Identities and free Jordan structures), 17C90, 16W10. arXiv math.RA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A Jordan algebra over a field (of characteristic not 2) is a commutative algebra satisfying the Jordan identity (x²y)x = x²(yx) for all x, y.
 
@@ -736,7 +736,7 @@
 
 **Remember:** Self-adjoint L(a) on ℝ\[a\] splits each element as a = ∑ λ<sub>i</sub> e<sub>i</sub>, giving intrinsic eigenvalues and determinant.
 
-*True by definition.* Rank \#1854. MSC 17C55 (Finite-dimensional structures of Jordan algebras), 17C27. arXiv math.RA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#4607. MSC 17C55 (Finite-dimensional structures of Jordan algebras), 17C27. arXiv math.RA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** In a Euclidean Jordan algebra E, the spectral decomposition of an element a is its unique expression a = ∑ λ<sub>i</sub> e<sub>i</sub> with distinct real eigenvalues λ<sub>i</sub> and nonzero orthogonal idempotents e<sub>i</sub> summing to 1.
 
@@ -754,7 +754,7 @@
 
 **Remember:** Defining J special when J ↪︎ A⁺ lets Shirshov–Cohn prove every 2-generator Jordan algebra is special.
 
-*True by definition.* Rank \#2332. MSC 17C05 (Identities and free Jordan structures). arXiv math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1148. MSC 17C05 (Identities and free Jordan structures). arXiv math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Jordan algebra (char ≠ 2) is special if it embeds into A⁺ (an associative algebra under x ∘ y = ½(xy + yx)); otherwise it is exceptional.
 
@@ -773,7 +773,7 @@
 
 **Remember:** Requiring ⟨ab, c⟩ = ⟨b, ac⟩ makes L(a) self-adjoint, equating Euclidean and formally real Jordan algebras.
 
-*True by definition.* Rank \#2983. MSC 17C55 (Finite-dimensional structures of Jordan algebras). arXiv math.RA, math.FA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#6869. MSC 17C55 (Finite-dimensional structures of Jordan algebras). arXiv math.RA, math.FA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Euclidean Jordan algebra is a finite-dimensional real unital Jordan algebra E with an inner product ⟨⋅, ⋅⟩ such that every multiplication operator L(a)b = ab is self-adjoint, i.e., ⟨ab, c⟩ = ⟨b, ac⟩.
 
@@ -791,7 +791,7 @@
 
 **Remember:** Elements fixed by an anti-automorphism σ close under ½(xy + yx), supplying all classical simple matrix Jordan families.
 
-*True by definition.* Rank \#5103. MSC 17C20 (Simple, semisimple Jordan algebras), 17C05. arXiv math.RA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2670. MSC 17C20 (Simple, semisimple Jordan algebras), 17C05. arXiv math.RA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Given an associative algebra A with involution σ (a linear anti-automorphism of order 2), the Hermitian elements H(A, σ) = {x ∈ A : σ(x) = x} form a subalgebra of A⁺ under x ∘ y = ½(xy + yx).
 
@@ -809,7 +809,7 @@
 
 **Remember:** Self-adjoint L(a) makes each ideal's orthogonal complement an ideal, splitting Euclidean Jordan algebras.
 
-*True by definition.* Rank \#5148. MSC 17C20 (Simple, semisimple Jordan algebras), 17C55. arXiv math.RA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#9128. MSC 17C20 (Simple, semisimple Jordan algebras), 17C55. arXiv math.RA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** In a Euclidean Jordan algebra E, an ideal F is a subspace invariant under all self-adjoint multiplication operators L(a), and F<sup>⊥</sup> is its orthogonal complement under the associative inner product (or trace form τ(a, b) = Tr L(ab)).
 
@@ -827,7 +827,7 @@
 
 **Remember:** Setting (u⊕λ) ∘ (v⊕μ) = (μu + λv) ⊕ (⟨u,v⟩ + λμ) makes V ⊕ ℝ a rank-2 simple Jordan algebra embedded in Clifford(V).
 
-*True by definition.* Rank \#5935. MSC 17C05 (Identities and free Jordan structures), 17C20. arXiv math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8357. MSC 17C05 (Identities and free Jordan structures), 17C20. arXiv math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Given a real inner product space V (dim V ≥ 2), its spin factor is J = V ⊕ ℝ with identity 1 = 0 ⊕ 1 and Jordan product (u ⊕ λ) ∘ (v ⊕ μ) = (μu + λv) ⊕ (⟨u, v⟩ + λμ).
 
@@ -845,7 +845,7 @@
 
 **Remember:** Forbidding nonzero sums of squares ∑xᵢ² = 0 forces antisymmetry, making y − x = ∑zᵢ² a partial order.
 
-*True by definition. Confidence: medium.* Rank \#11230. MSC 17C55 (Finite-dimensional structures of Jordan algebras), 17C90, 13J25. arXiv math.RA, math.OA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition. Confidence: medium.* Rank \#8965. MSC 17C55 (Finite-dimensional structures of Jordan algebras), 17C90, 13J25. arXiv math.RA, math.OA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An algebra is formally real if, for every finite list x₁,…,xₙ, the equality ∑ᵢ xᵢ² = 0 implies xᵢ = 0 for every i.
 
@@ -863,7 +863,7 @@
 
 **Remember:** Alternative algebras obey the Moufang identities (zx)(yz) = z(xy)z, making their units a Moufang loop where (xy)⁻¹ = y⁻¹x⁻¹.
 
-*True by definition.* Rank \#5195. MSC 17D05 (Alternative rings), 20N05. arXiv math.RA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5160. MSC 17D05 (Alternative rings), 20N05. arXiv math.RA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Moufang loop is a loop satisfying the four equivalent Moufang identities, such as z(x(zy)) = ((zx)z)y and (zx)(yz) = z((xy)z). Every alternative algebra obeys all four Moufang identities.
 
@@ -881,7 +881,7 @@
 
 **Remember:** Requiring (x,y,z) to vanish whenever two inputs match immediately forces flexibility (xy)x = x(yx).
 
-*Rules out counterexamples.* Rank \#9315. MSC 17D05 (Alternative rings). arXiv math.RA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#6904. MSC 17D05 (Alternative rings). arXiv math.RA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An algebra is alternative if its associator (x,y,z) = (xy)z − x(yz) is alternating, meaning it vanishes whenever two of its three inputs are equal. The usual left and right laws, (x,x,y) = 0 and (y,x,x) = 0, already give this.
 
@@ -897,7 +897,7 @@
 
 **Remember:** Requiring only \[a, b\] = ab − ba to be a Lie bracket defines Lie-admissible algebras, uniting associative, pre-Lie, and Okubo.
 
-*True by definition.* Rank \#9362. MSC 17D25 (Lie-admissible algebras). arXiv math.RA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#10461. MSC 17D25 (Lie-admissible algebras). arXiv math.RA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A Lie-admissible algebra (Albert 1948) is a possibly nonassociative algebra A whose commutator bracket \[a, b\] = ab − ba satisfies the Jacobi identity, making A⁻ a Lie algebra.
 
@@ -916,7 +916,7 @@
 
 **Remember:** Requiring only (yx)x = y(xx) defines right-alternative algebras; adding flexibility (xy)x = x(yx) forces full alternativity.
 
-*True by definition.* Rank \#10682. MSC 17D15 (Right alternative rings), 17D05. arXiv math.RA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8171. MSC 17D15 (Right alternative rings), 17D05. arXiv math.RA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An algebra is right alternative if it satisfies (yx)x = y(xx), equivalently \[y, x, x\] = 0 for all x, y (and left alternative if \[x, x, y\] = 0).
 
@@ -935,7 +935,7 @@
 
 **Remember:** Requiring principal powers to obey a weight-only polynomial equation fixes allele convergence via train roots.
 
-*True by definition.* Rank \#11677. MSC 17D92 (Genetic algebras). arXiv math.RA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#9792. MSC 17D92 (Genetic algebras). arXiv math.RA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A baric algebra (B, w) is a train algebra of rank n if its principal powers (x<sup>k+1</sup> = x<sup>k</sup> x) satisfy a universal polynomial equation xⁿ + c<sub>1</sub> w(x) x<sup>n−1</sup> + ⋯ + c<sub>n</sub> w(x)ⁿ = 0 with constants c<sub>i</sub> ∈ K obeying 1 + c<sub>1</sub> + ⋯ + c<sub>n</sub> = 0.
 
@@ -953,7 +953,7 @@
 
 **Remember:** A weight homomorphism ω: A → k makes ker(ω) a codimension-1 ideal and keeps weight-1 populations closed.
 
-*True by definition.* Rank \#13382. MSC 17D92 (Genetic algebras). arXiv math.RA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#11162. MSC 17D92 (Genetic algebras). arXiv math.RA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A baric algebra over a field k is a (generally nonassociative) algebra A equipped with a nonzero algebra homomorphism ω: A → k, called the weight function.
 
@@ -972,7 +972,7 @@
 
 **Remember:** Encoding all n-ary operations and compositions as an operad turns any algebra variety into representations of one object.
 
-*Makes the theorem clean to state or prove.* Rank \#1530. MSC 17A30 (Nonassociative algebras satisfying other identities), 18M70. arXiv math.RA, math.QA. Level 3: graduate. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove.* Rank \#690. MSC 17A30 (Nonassociative algebras satisfying other identities), 18M70. arXiv math.RA, math.QA. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** An operad P consists of spaces P(n) of abstract n-ary operations with symmetric-group actions, an identity 1 ∈ P(1), and associative composition maps P(n) × P(k<sub>1</sub>) × ⋯ × P(k<sub>n</sub>) → P(k<sub>1</sub> + ⋯ + k<sub>n</sub>). A P-algebra is a space V with an operad morphism P → End<sub>V</sub>.
 
@@ -990,7 +990,7 @@
 
 **Remember:** Closing defining relations so all overlap and inclusion ambiguities reduce to zero makes irreducible monomials a basis.
 
-*True by definition.* Rank \#3203. MSC 17A61 (Gröbner-Shirshov bases in nonassociative algebras), 16S15. arXiv math.RA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#8003. MSC 17A61 (Gröbner-Shirshov bases in nonassociative algebras), 16S15. arXiv math.RA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Given an admissible monomial ordering on a free algebra and a set of defining relations g\_σ = w\_σ − f\_σ with leading monomials w\_σ, the set is a Gröbner–Shirshov basis if every overlap ambiguity (w\_σ = tv, w\_τ = vu) and inclusion ambiguity resolves to a common reduced form.
 
@@ -1009,7 +1009,7 @@
 
 **Remember:** Octonion multiplication realizes Spin(8) triality, permuting its 8D vector and two chiral spinor spaces.
 
-*Makes the theorem clean to state or prove.* Rank \#3782. MSC 17A75 (Composition algebras), 17B25. arXiv math.RA, math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#8046. MSC 17A75 (Composition algebras), 17B25. arXiv math.RA, math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Triality is the outer automorphism group S<sub>3</sub> of the Dynkin diagram D<sub>4</sub> and Spin(8), permuting three inequivalent 8-dimensional irreducible representations (vectors V and chiral spinors S\_+, S\_−) linked by a Spin(8)-invariant trilinear form V × S\_+ × S\_− → ℝ.
 
@@ -1027,7 +1027,7 @@
 
 **Remember:** A symmetric triple {u,v,w} whose operators L<sub>u,v</sub> close into a Lie algebra embeds V into a 3-graded Lie algebra.
 
-*True by definition.* Rank \#6173. MSC 17A40 (Ternary compositions), 17C50. arXiv math.RA, math.DG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#3792. MSC 17A40 (Ternary compositions), 17C50. arXiv math.RA, math.DG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Jordan triple system is a vector space V with a trilinear product {u, v, w} symmetric in (u, w) whose left multiplication operators L<sub>u,v</sub>(w) = {u, v, w} obey \[L<sub>u,v</sub>, L<sub>w,x</sub>\] = L\_{w,{u,v,x}} − L\_{{v,u,w},x}.
 
@@ -1046,7 +1046,7 @@
 
 **Remember:** Presenting A = T(V)/⟨S⟩ by degree-2 relations S ⊂ V⊗V yields a dual A<sup>!</sup> = T(V\*)/⟨S<sup>⊥⟩</sup> powering Koszul duality.
 
-*True by definition.* Rank \#6214. MSC 17A45 (Quadratic algebras (but not quadratic Jordan algebras)), 16S37. arXiv math.RA, math.QA. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#6369. MSC 17A45 (Quadratic algebras (but not quadratic Jordan algebras)), 16S37. arXiv math.RA, math.QA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A graded quadratic algebra is a quotient A = T(V)/⟨S⟩ of the tensor algebra on V = A<sub>1</sub> by an ideal generated by homogeneous degree-two relations S ⊂ V ⊗ V. Its quadratic dual is A<sup>!</sup> = T(V\*)/⟨S<sup>⊥⟩</sup> where S<sup>⊥</sup> annihilates S.
 
@@ -1064,7 +1064,7 @@
 
 **Remember:** Twisting (a<sub>1</sub>⊗b<sub>1</sub>)(a<sub>2</sub>⊗b<sub>2</sub>) by (−1)<sup>\|b<sub>1</sub>\|\|a<sub>2</sub>\|</sup> makes superalgebras monoidal and powers Grassmann envelopes.
 
-*True by definition.* Rank \#7808. MSC 17A70 (Superalgebras). arXiv math.RA, math.QA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9675. MSC 17A70 (Superalgebras). arXiv math.RA, math.QA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The super tensor product A ⊗ B of two superalgebras is their graded tensor product with multiplication (a<sub>1</sub> ⊗ b<sub>1</sub>)(a<sub>2</sub> ⊗ b<sub>2</sub>) = (−1)<sup>\|b<sub>1</sub>\|\|a<sub>2</sub>\|</sup> (a<sub>1</sub> a<sub>2</sub> ⊗ b<sub>1</sub> b<sub>2</sub>) on homogeneous elements.
 
@@ -1082,7 +1082,7 @@
 
 **Remember:** Realizing split octonions as 2×2 vector-matrices turns their norm into the multiplicative determinant ab − v·w.
 
-*True by definition.* Rank \#8747. MSC 17A75 (Composition algebras), 17D05. arXiv math.RA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#9724. MSC 17A75 (Composition algebras), 17D05. arXiv math.RA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Zorn's vector-matrix algebra consists of 2×2 matrices \[a, v; w, b\] with scalars a, b ∈ K and vectors v, w ∈ K³, multiplied using the 3-vector dot and cross products, and equipped with determinant det = ab − v · w.
 
@@ -1100,7 +1100,7 @@
 
 **Remember:** Replacing binary multiplication with a trilinear map (⋅,⋅,⋅): V³ → V models symmetric-space curvature directly.
 
-*Makes the theorem clean to state or prove.* Rank \#8799. MSC 17A40 (Ternary compositions), 53C35. arXiv math.RA, math.DG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#4826. MSC 17A40 (Ternary compositions), 53C35. arXiv math.RA, math.DG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A triple system (or ternar) over a field F is a vector space V equipped with an F-trilinear map (⋅, ⋅, ⋅): V × V × V → V. Its two primary classes are Lie triple systems and Jordan triple systems.
 
@@ -1118,7 +1118,7 @@
 
 **Remember:** Making an alternating n-ary bracket act as a derivation defines n-Lie algebras and volume-preserving flows.
 
-*True by definition.* Rank \#8846. MSC 17A42 (Other n-ary compositions (n ≥ 3)), 53D17. arXiv math.RA, math.SG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#8820. MSC 17A42 (Other n-ary compositions (n ≥ 3)), 53D17. arXiv math.RA, math.SG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** An n-Lie (Filippov) or Nambu–Poisson bracket is a completely antisymmetric n-linear map {⋅,…,⋅} satisfying the Filippov Fundamental Identity, stating that fixing the first n − 1 slots gives a derivation of the n-ary bracket (and of the commutative product in the Nambu–Poisson case).
 
@@ -1137,7 +1137,7 @@
 
 **Remember:** Inserting the sign (−1)<sup>\|a\|\|D\|</sup> into the graded Leibniz rule keeps derivations closed under the graded commutator.
 
-*True by definition.* Rank \#9567. MSC 17A36 (Automorphisms, derivations, other operators (nonassociative rings and algebras)), 17A70. arXiv math.RA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#11289. MSC 17A36 (Automorphisms, derivations, other operators (nonassociative rings and algebras)), 17A70. arXiv math.RA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** On a graded (possibly nonassociative) algebra A, a homogeneous linear map D of degree \|D\| is a graded derivation (with sign ε = −1) if D(ab) = D(a)b + (−1)<sup>\|a\|\|D\|</sup> a D(b) for homogeneous a and any b.
 
@@ -1155,7 +1155,7 @@
 
 **Remember:** Requiring L<sub>x</sub>, R<sub>x</sub>, L<sub>x²</sub>, R<sub>x²</sub> to commute makes an algebra flexible and Jordan-admissible, transferring Jordan theory.
 
-*True by definition.* Rank \#10315. MSC 17A15 (Noncommutative Jordan algebras), 17A20. arXiv math.RA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#12716. MSC 17A15 (Noncommutative Jordan algebras), 17A20. arXiv math.RA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A noncommutative Jordan algebra (in characteristic ≠ 2) is an algebra in which the four multiplication operators L<sub>x</sub>, R<sub>x</sub>, L<sub>x²</sub>, and R<sub>x²</sub> all commute with one another.
 
@@ -1173,7 +1173,7 @@
 
 **Remember:** Deforming traceless 3×3 matrices gives an 8D flexible non-unital composition division algebra outside Hurwitz's unital list.
 
-*Rules out counterexamples.* Rank \#10348. MSC 17A20 (Flexible algebras), 17A75. arXiv math.RA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#12032. MSC 17A20 (Flexible algebras), 17A75. arXiv math.RA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An Okubo (or pseudo-octonion) algebra is the 8-dimensional algebra of trace-zero 3×3 matrices with product X ∗ Y = aXY + bYX − (1/3)Tr(XY)I where a + b = 3ab = 1; its Hermitian subspace forms an 8-dimensional real algebra.
 
@@ -1191,7 +1191,7 @@
 
 **Remember:** Mutating multiplication via (xa)y − (yb)x yields noncommutative Jordan and Lie-admissible algebras.
 
-*True by definition.* Rank \#10883. MSC 17A15 (Noncommutative Jordan algebras), 17A01. arXiv math.RA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#12929. MSC 17A15 (Noncommutative Jordan algebras), 17A01. arXiv math.RA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Given an algebra A and elements a, b ∈ A, the left (a, b)-mutation A<sup>(a,b)</sup> has the same underlying vector space with product x ∗ y = (xa)y − (yb)x; when b = 0 it is the a-homotope, and for invertible a in unital A it is an isotope.
 
@@ -1209,7 +1209,7 @@
 
 **Remember:** Setting \[a<sub>1</sub> ⊗ ⋯ ⊗ a<sub>n</sub>, x\] = a<sub>1</sub> ⊗ ⋯ ⊗ a<sub>n</sub> ⊗ x makes the tensor module itself the free Leibniz algebra on V.
 
-*True by definition.* Rank \#11800. MSC 17A32 (Leibniz algebras), 17A50. arXiv math.RA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#12577. MSC 17A32 (Leibniz algebras), 17A50. arXiv math.RA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** On the reduced tensor module T⁺(V) = ⨁<sub>i≥1</sub> V<sup>⊗i</sup>, define a right Leibniz bracket recursively by \[a<sub>1</sub> ⊗ ⋯ ⊗ a<sub>n</sub>, x\] = a<sub>1</sub> ⊗ ⋯ ⊗ a<sub>n</sub> ⊗ x for x ∈ V and extending to right arguments via the Leibniz derivation rule.
 
@@ -1227,7 +1227,7 @@
 
 **Remember:** Isolating the associative right-distributive kernel K of a quasifield makes Q a vector space over a division ring.
 
-*True by definition.* Rank \#11824. MSC 17A35 (Nonassociative division algebras), 51A40. arXiv math.RA, math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#11442. MSC 17A35 (Nonassociative division algebras), 51A40. arXiv math.RA, math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A left quasifield is a structure (Q, +, ·) where (Q, +) is a group, (Q \\ {0}, ·) is a loop, left distributivity holds, and ax = bx + c has a unique solution for a ≠ b. Its kernel K consists of elements c obeying a(bc) = (ab)c and (a + b)c = ac + bc.
 
@@ -1245,7 +1245,7 @@
 
 **Remember:** An odd subspace with T(x,y,z) = \[\[x,y\],z\] rebuilds its ℤ₂-graded Lie algebra when odd brackets act faithfully.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#12939. MSC 17A40 (Ternary compositions). arXiv math.RA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples. Confidence: medium.* Rank \#9320. MSC 17A40 (Ternary compositions). arXiv math.RA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Take a Lie algebra split into even and odd parts, with brackets adding degrees modulo two. Its Lie triple system is the odd part with the triple product T(x,y,z) = \[\[x,y\],z\]. The standard embedding rebuilds a graded Lie algebra from it, with even part the span of the operators T(x,y,−).
 
@@ -1263,7 +1263,7 @@
 
 **Remember:** Encoding simple-root angles as 0, 1, 2, or 3 directed edges reduces Lie classification to graph geometry.
 
-*Makes the theorem clean to state or prove.* Rank \#266. MSC 17B22 (Root systems), 17B20. arXiv math.RT, math.RA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#332. MSC 17B22 (Root systems), 17B20. arXiv math.RT, math.RA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Dynkin diagram of a crystallographic root system has one vertex per simple root, with 4 cos²θ = 0, 1, 2, or 3 edges between vertices (an arrow pointing from longer to shorter root when unequal).
 
@@ -1281,7 +1281,7 @@
 
 **Remember:** Filtering U(𝔤) by generator degree makes gr U(𝔤) ≅ S(𝔤), giving ordered monomial bases and 𝔤 ↪︎ U(𝔤).
 
-*Makes the theorem clean to state or prove.* Rank \#282. MSC 17B35 (Universal enveloping (super)algebras). arXiv math.RA, math.RT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#3464. MSC 17B35 (Universal enveloping (super)algebras). arXiv math.RA, math.RT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Equip the universal enveloping algebra U(𝔤) with the filtration where U<sub>n</sub>(𝔤) is spanned by products of at most n elements of 𝔤; its associated graded algebra is gr U(𝔤) = ⨁ U<sub>n</sub>(𝔤)/U<sub>n−1</sub>(𝔤).
 
@@ -1299,7 +1299,7 @@
 
 **Remember:** Requiring 2(α,β)/(α,α) ∈ ℤ and only ±α parallel to α isolates the exact root systems of simple Lie algebras.
 
-*Rules out counterexamples.* Rank \#370. MSC 17B22 (Root systems), 17B20. arXiv math.RT, math.RA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#116. MSC 17B22 (Root systems), 17B20. arXiv math.RT, math.RA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A root system is a finite spanning set of nonzero Euclidean vectors, closed under the reflection perpendicular to each root. It is crystallographic if every 2(α,β)/(α,α) is an integer, and reduced if the only roots proportional to a root α are ±α.
 
@@ -1317,7 +1317,7 @@
 
 **Remember:** A Cartan weight-λ vector killed by 𝔫⁺ uniquely indexes each finite-dimensional irrep by dominant integral λ.
 
-*Makes the theorem clean to state or prove.* Rank \#381. MSC 17B10 (Representations of Lie algebras and Lie superalgebras, algebraic theory (weights)). arXiv math.RT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#3747. MSC 17B10 (Representations of Lie algebras and Lie superalgebras, algebraic theory (weights)). arXiv math.RT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In a representation V of a complex semisimple Lie algebra 𝔤 = 𝔫⁻ ⊕ 𝔥 ⊕ 𝔫⁺, a weight space V\_μ consists of simultaneous 𝔥-eigenvectors with eigenvalue μ ∈ 𝔥\*, and a highest-weight vector is a nonzero v ∈ V\_λ killed by 𝔫⁺.
 
@@ -1335,7 +1335,7 @@
 
 **Remember:** Indecomposable positive roots form a basis with all-nonnegative or all-nonpositive coordinates per chamber.
 
-*Makes the theorem clean to state or prove.* Rank \#890. MSC 17B22 (Root systems). arXiv math.RT, math.GR. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#284. MSC 17B22 (Root systems). arXiv math.RT, math.GR. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Given a hyperplane splitting a root system Φ into positive roots Φ⁺ and negative roots Φ⁻, a simple root is a positive root that cannot be written as a sum of two positive roots.
 
@@ -1353,7 +1353,7 @@
 
 **Remember:** Multiplying the invariant-form dual of id\_𝔤 in U(𝔤) produces a basis-free central element ∑xᵢxⁱ.
 
-*True by definition. Confidence: medium.* Rank \#913. MSC 17B35 (Universal enveloping (super)algebras), 17B10. arXiv math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition. Confidence: medium.* Rank \#4374. MSC 17B35 (Universal enveloping (super)algebras), 17B10. arXiv math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let B be an invariant nondegenerate symmetric bilinear form on a finite-dimensional complex Lie algebra 𝔤. Then B turns the identity map of 𝔤 into a tensor in 𝔤 ⊗ 𝔤, and the Casimir element is its image under multiplication in U(𝔤) (our own). In a basis xᵢ with B-dual basis xⁱ, it is ∑ xᵢxⁱ.
 
@@ -1371,7 +1371,7 @@
 
 **Remember:** Inducing M(λ) = U(𝔤) ⊗<sub>U(𝔟)</sub> ℂ\_λ gives a universal highest-weight module with a unique simple quotient L(λ).
 
-*Makes the theorem clean to state or prove.* Rank \#1178. MSC 17B10 (Representations of Lie algebras and Lie superalgebras, algebraic theory (weights)), 22E47, 81R10. arXiv math.RT. Level 3: graduate. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove.* Rank \#3851. MSC 17B10 (Representations of Lie algebras and Lie superalgebras, algebraic theory (weights)), 22E47, 81R10. arXiv math.RT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** Let 𝔤 be a complex semisimple Lie algebra with Cartan subalgebra 𝔥 and Borel subalgebra 𝔟, which is 𝔥 plus the positive root spaces. For a linear form λ on 𝔥, let 𝔟 act on a line ℂλ by λ on 𝔥 and by zero on its root spaces. The Verma module is M(λ) = U(𝔤) ⊗ ℂλ, with the tensor product over U(𝔟).
 
@@ -1390,7 +1390,7 @@
 
 **Remember:** Projecting Z(U(𝔤)) → U(𝔥) along 𝔫⁻U(𝔤) + U(𝔤)𝔫⁺ and shifting by ρ turns the center into S(𝔥)<sup>W</sup>.
 
-*Makes the theorem clean to state or prove.* Rank \#1207. MSC 17B35 (Universal enveloping (super)algebras), 17B10, 16S30. arXiv math.RT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#5026. MSC 17B35 (Universal enveloping (super)algebras), 17B10, 16S30. arXiv math.RT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** By PBW, U(𝔤) = U(𝔥) ⊕ (𝔫⁻U(𝔤) + U(𝔤)𝔫⁺). The Harish-Chandra homomorphism projects a central element z ∈ Z(U(𝔤)) onto U(𝔥) = S(𝔥\*) and shifts λ ↦ λ − ρ, where ρ is half the positive root sum.
 
@@ -1408,7 +1408,7 @@
 
 **Remember:** A Cartan subalgebra is nilpotent and self-normalizing; over ℂ all are conjugate, making rank well defined.
 
-*Rules out counterexamples.* Rank \#1560. MSC 17B05 (Structure theory for Lie algebras and superalgebras), 17B20. arXiv math.RA, math.RT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#1216. MSC 17B05 (Structure theory for Lie algebras and superalgebras), 17B20. arXiv math.RA, math.RT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Cartan subalgebra of a finite-dimensional Lie algebra is a nilpotent subalgebra C that equals its own normalizer, the set of x with \[x,C\] ⊆ C.
 
@@ -1424,7 +1424,7 @@
 
 **Remember:** Choosing root vectors with integer structure constants \[e\_α,e\_β\] = ±(p+1)e<sub>α+β</sub> reduces 𝔤 cleanly mod any prime.
 
-*Makes the theorem clean to state or prove.* Rank \#1600. MSC 17B20 (Simple, semisimple, reductive (super)algebras), 20G40. arXiv math.RT, math.GR. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#4233. MSC 17B20 (Simple, semisimple, reductive (super)algebras), 20G40. arXiv math.RT, math.GR. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A Chevalley basis of a complex simple Lie algebra consists of the simple coroots hᵢ and one root vector eα for each root α. It satisfies \[eα,e₋α\] = hα, and \[eα,eβ\] = ±(p+1)eα₊β when α+β is a root. Here p is the largest j ≥ 0 with β − jα a root, so all structure constants are integers.
 
@@ -1442,7 +1442,7 @@
 
 **Remember:** Viewing Hⁿ(𝔤,M) as Extⁿ<sub>U(𝔤)</sub>(k,M) lets the Casimir act as both 0 and an invertible scalar, forcing Hⁿ = 0.
 
-*True by definition.* Rank \#2016. MSC 17B56 (Cohomology of Lie (super)algebras), 17B10. arXiv math.RT, math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5328. MSC 17B56 (Cohomology of Lie (super)algebras), 17B10. arXiv math.RT, math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a Lie algebra 𝔤 over k and a module M, Hⁿ(𝔤,M) is Extⁿ over U(𝔤) from the trivial module k to M. So a central element of U(𝔤) acts on it through either argument, with the same result (our own).
 
@@ -1458,7 +1458,7 @@
 
 **Remember:** Clearing poles with (z−w)ᴺ\[Y(u,z),Y(v,w)\] = 0 plus translation covariance directly yields Y(u,z)v = e<sup>zT</sup>Y(v,−z)u.
 
-*True by definition.* Rank \#2046. MSC 17B69 (Vertex operators; vertex operator algebras and related structures), 81T40. arXiv math.QA, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3736. MSC 17B69 (Vertex operators; vertex operator algebras and related structures), 81T40. arXiv math.QA, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A vertex algebra is a space with a vacuum vector 1, an operator T, and for each state u a series Y(u,z) of operators, with three axioms. Locality: (z − w)ᴺ\[Y(u,z),Y(v,w)\] = 0 for some N ≥ 0. Translation and creation: \[T,Y(u,z)\] = ∂Y(u,z)/∂z, T1 = 0, and Y(u,z)1 has no negative powers and constant term u.
 
@@ -1476,7 +1476,7 @@
 
 **Remember:** Writing T = T<sub>s</sub> + T<sub>n</sub> as polynomials in T preserves derivations and lifts to abstract x = x<sub>s</sub> + x<sub>n</sub> in semisimple 𝔤.
 
-*True by definition.* Rank \#2086. MSC 17B40 (Automorphisms, derivations, other operators for Lie algebras and super algebras), 17B05. arXiv math.RA, math.RT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#2576. MSC 17B40 (Automorphisms, derivations, other operators for Lie algebras and super algebras), 17B05. arXiv math.RA, math.RT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Jordan–Chevalley decomposition writes any linear operator T on a finite-dimensional space (over a perfect field) uniquely as T = T<sub>s</sub> + T<sub>n</sub> with T<sub>s</sub> semisimple, T<sub>n</sub> nilpotent, \[T<sub>s</sub>, T<sub>n</sub>\] = 0, and both T<sub>s</sub>, T<sub>n</sub> polynomials in T without constant term.
 
@@ -1494,7 +1494,7 @@
 
 **Remember:** Putting a flow in Lax form dL/dt = \[P, L\] forces similarity evolution, making all eigenvalues and Tr(Lⁿ) conserved.
 
-*True by definition.* Rank \#2119. MSC 17B80 (Applications of Lie algebras and superalgebras to integrable systems), 37K10, 34L25. arXiv math.SG, nlin.SI. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1538. MSC 17B80 (Applications of Lie algebras and superalgebras to integrable systems), 37K10, 34L25. arXiv math.SG, nlin.SI. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A Lax pair for a dynamical system or PDE is a pair of time-dependent operators or Lie-algebra elements (L(t), P(t)) obeying the commutator equation dL/dt = \[P, L\] = PL − LP.
 
@@ -1512,7 +1512,7 @@
 
 **Remember:** A Borel subalgebra is a maximal solvable subalgebra; over ℂ all are conjugate and split 𝔤 = 𝔫⁻ ⊕ 𝔥 ⊕ 𝔫⁺.
 
-*Makes the theorem clean to state or prove.* Rank \#2517. MSC 17B05 (Structure theory for Lie algebras and superalgebras), 17B20. arXiv math.RT, math.RA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#4494. MSC 17B05 (Structure theory for Lie algebras and superalgebras), 17B20. arXiv math.RT, math.RA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A Borel subalgebra of a finite-dimensional complex Lie algebra 𝔤 is a maximal solvable subalgebra.
 
@@ -1530,7 +1530,7 @@
 
 **Remember:** An involution θ with −B(x,θy) &gt; 0 splits 𝔤 = 𝔨 ⊕ 𝔭 into compact subalgebra and symmetric complement.
 
-*Makes the theorem clean to state or prove.* Rank \#2566. MSC 17B20 (Simple, semisimple, reductive (super)algebras), 17B05. arXiv math.RT, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#3738. MSC 17B20 (Simple, semisimple, reductive (super)algebras), 17B05. arXiv math.RT, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Cartan involution on a real semisimple Lie algebra 𝔤 is an automorphism θ with θ² = id such that B\_θ(x, y) = −B(x, θy) is positive definite, where B is the Killing form. Its +1 and −1 eigenspaces give the Cartan decomposition 𝔤 = 𝔨 ⊕ 𝔭.
 
@@ -1548,7 +1548,7 @@
 
 **Remember:** H²(𝔰,M) classifies abelian extensions with 0 = split, turning Levi's theorem into Whitehead's H² = 0.
 
-*True by definition.* Rank \#2604. MSC 17B56 (Cohomology of Lie (super)algebras), 17B05. arXiv math.RT, math.RA. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#7489. MSC 17B56 (Cohomology of Lie (super)algebras), 17B05. arXiv math.RT, math.RA. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For a Lie algebra 𝔰 and module M, H²(𝔰,M) classifies, up to equivalence, extensions of 𝔰 by an abelian ideal M with the given action. The zero class is exactly the split extensions, those with a Lie algebra section of the quotient map (our own).
 
@@ -1564,7 +1564,7 @@
 
 **Remember:** Pairing any two composition algebras A, B builds a symmetric 4×4 table whose octonion row yields 𝔣<sub>4</sub>, 𝔢<sub>6</sub>, 𝔢<sub>7</sub>, and 𝔢<sub>8</sub>.
 
-*True by definition.* Rank \#2646. MSC 17B25 (Exceptional (super)algebras), 17C40. arXiv math.RA, math.RT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#6144. MSC 17B25 (Exceptional (super)algebras), 17C40. arXiv math.RA, math.RT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Freudenthal–Tits magic square associates a Lie algebra M(A, B) to every pair of composition algebras A, B ∈ {ℝ, ℂ, ℍ, 𝕆}, via Tits's formula Der(A) ⊕ Der(J<sub>3</sub>(B)) ⊕ (A<sub>0</sub> ⊗ J<sub>3</sub>(B)<sub>0</sub>) or Vinberg's manifestly symmetric triality formula.
 
@@ -1583,7 +1583,7 @@
 
 **Remember:** Packaging all n-ary brackets as a degree −1 coderivation D on S<sup>c</sup>(𝔤\[1\]) turns every higher Jacobi law into D² = 0.
 
-*Makes the theorem clean to state or prove.* Rank \#3238. MSC 17B55 (Homological methods in Lie (super)algebras), 18M70. arXiv math.QA, math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#3275. MSC 17B55 (Homological methods in Lie (super)algebras), 18M70. arXiv math.QA, math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An uncurved L∞ structure on a graded vector space 𝔤 in characteristic zero is one map D of degree −1 with D² = 0. The map D is a coderivation, the dual of a derivation, on the reduced symmetric coalgebra on the suspension of 𝔤, which is cofree. Its component with n inputs and one output is the n-ary bracket.
 
@@ -1602,7 +1602,7 @@
 
 **Remember:** Extending 𝔤 ⊗ K\[t, t⁻¹\] by a central charge k̂ and d = t d/dt builds every untwisted affine Lie algebra.
 
-*True by definition.* Rank \#3283. MSC 17B65 (Infinite-dimensional Lie (super)algebras), 17B67. arXiv math.RT, math.QA. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#3494. MSC 17B65 (Infinite-dimensional Lie (super)algebras), 17B67. arXiv math.RT, math.QA. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The loop algebra of a Lie algebra 𝔤 is the ℤ-graded infinite-dimensional Lie algebra L𝔤 = 𝔤 ⊗ K\[t, t⁻¹\] with bracket \[X ⊗ tᵐ, Y ⊗ tⁿ\] = \[X, Y\] ⊗ tᵐ⁺ⁿ and degree derivation d(X ⊗ tⁿ) = n X ⊗ tⁿ.
 
@@ -1620,7 +1620,7 @@
 
 **Remember:** Generating W by reflections permuting a finite spanning root set Φ embeds W into the finite group Sym(Φ).
 
-*True by definition.* Rank \#3824. MSC 17B22 (Root systems), 20F55. arXiv math.RT, math.GR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#634. MSC 17B22 (Root systems), 20F55. arXiv math.RT, math.GR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Weyl group of a root system Φ is the group generated by the reflections perpendicular to the roots. Each such reflection permutes the finite set Φ, which spans the space.
 
@@ -1636,7 +1636,7 @@
 
 **Remember:** Equipping Virasoro Verma modules with the canonical Shapovalov form isolates singular vectors at Kac weights h<sub>r,s</sub>(c).
 
-*True by definition.* Rank \#3881. MSC 17B68 (Virasoro and related algebras), 17B10. arXiv math.RT, math.QA. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#5880. MSC 17B68 (Virasoro and related algebras), 17B10. arXiv math.RT, math.QA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The Virasoro algebra is the unique nontrivial central extension of the Witt algebra by a central charge c, with involution L<sub>n</sub>\* = L<sub>−n</sub>. On a Verma module 𝒱<sub>c,h</sub> generated by a primary vector v (L<sub>0</sub> v = h v, L<sub>n&gt;0</sub> v = 0), the Shapovalov form pairs ⟨Lv, L'v⟩ by the scalar part of L\* L' v.
 
@@ -1654,7 +1654,7 @@
 
 **Remember:** Presenting 𝔤 by generators eᵢ,fᵢ,hᵢ and Cartan-matrix relations turns diagram symmetries into Lie automorphisms.
 
-*True by definition.* Rank \#4521. MSC 17B20 (Simple, semisimple, reductive (super)algebras). arXiv math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1178. MSC 17B20 (Simple, semisimple, reductive (super)algebras). arXiv math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Lie algebra of a finite-type Cartan matrix A has generators eᵢ, fᵢ, hᵢ and Chevalley–Serre relations that use the indices only through the entries Aᵢⱼ (our own). A diagram automorphism is a permutation π of the indices with A\_π(i)π(j) = Aᵢⱼ for every pair i,j.
 
@@ -1670,7 +1670,7 @@
 
 **Remember:** Resolving k by U(𝔤) ⊗ Λⁿ𝔤 stops at n = dim 𝔤, immediately killing Hⁿ(𝔤,M) for all n &gt; dim 𝔤.
 
-*True by definition.* Rank \#4567. MSC 17B56 (Cohomology of Lie (super)algebras), 17B35. arXiv math.RA, math.RT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#9691. MSC 17B56 (Cohomology of Lie (super)algebras), 17B35. arXiv math.RA, math.RT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The degree-n Chevalley–Eilenberg cochains of 𝔤 with values in M are the alternating n-linear maps from 𝔤 to M, that is, maps from Λⁿ𝔤. They come from a resolution of k by the modules U(𝔤) ⊗ Λⁿ𝔤, which stops at n = dim 𝔤.
 
@@ -1688,7 +1688,7 @@
 
 **Remember:** Enlarging 𝔥 to dim 2n − rank(C) keeps simple roots and coroots independent for singular Cartan matrices.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#4613. MSC 17B67 (Kac-Moody (super)algebras; extended affine Lie algebras; toroidal Lie algebras), 17B22. arXiv math.RA, math.RT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#5163. MSC 17B67 (Kac-Moody (super)algebras; extended affine Lie algebras; toroidal Lie algebras), 17B22. arXiv math.RA, math.RT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A realization of an n×n generalized Cartan matrix C of rank r is a complex space 𝔥 of dimension 2n − r with extra data. The data are independent vectors h₁,…,hₙ in 𝔥 and independent linear forms α₁,…,αₙ on 𝔥 with αⱼ(hᵢ) = cᵢⱼ. The extra n − r dimensions keep the simple roots αⱼ independent even when C is singular.
 
@@ -1707,7 +1707,7 @@
 
 **Remember:** Extending the diagonal Lie map x ↦ x⊗1 + 1⊗x via U(𝔤)'s universal property makes U(𝔤) a Hopf algebra.
 
-*True by definition.* Rank \#6258. MSC 17B35 (Universal enveloping (super)algebras), 16T05. arXiv math.RA, math.QA. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#5119. MSC 17B35 (Universal enveloping (super)algebras), 16T05. arXiv math.RA, math.QA. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The enveloping algebra U(𝔤) of a Lie algebra 𝔤 is the universal unital associative algebra with a Lie map from 𝔤. Every Lie map from 𝔤 to an associative algebra A, with bracket ab − ba, extends uniquely to a unital algebra map U(𝔤) → A. The map x ↦ x ⊗ 1 + 1 ⊗ x into U(𝔤) ⊗ U(𝔤) is such a Lie map (our own).
 
@@ -1725,7 +1725,7 @@
 
 **Remember:** A Lie algebra admits a universal central extension iff \[𝔤,𝔤\] = 𝔤, and its kernel is canonically H₂(𝔤).
 
-*Rules out counterexamples.* Rank \#6307. MSC 17B56 (Cohomology of Lie (super)algebras), 17B55. arXiv math.RA, math.RT. Level 3: graduate. Mechanism: Define by Universal Property.
+*Rules out counterexamples.* Rank \#1619. MSC 17B56 (Cohomology of Lie (super)algebras), 17B55. arXiv math.RA, math.RT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A central extension of 𝔤 is a surjection 𝔢 → 𝔤 whose kernel lies in the center of 𝔢. A universal central extension is one with a unique map to every other central extension of 𝔤, and 𝔤 is perfect when \[𝔤,𝔤\] = 𝔤.
 
@@ -1743,7 +1743,7 @@
 
 **Remember:** Setting q = 0 or m = 0 in Borcherds' three-index identity specializes directly to commutator and associativity.
 
-*True by definition.* Rank \#6356. MSC 17B69 (Vertex operators; vertex operator algebras and related structures). arXiv math.QA, math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8218. MSC 17B69 (Vertex operators; vertex operator algebras and related structures). arXiv math.QA, math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Write u(k) for the coefficient of z⁻ᵏ⁻¹ in the field Y(u,z) of a vertex algebra, and C(m,i) for binomial coefficients. Borcherds' identity says Σᵢ C(m,i) (u(q+i)v)(m+n−i)w = Σᵢ (−1)ⁱ C(q,i) \[u(m+q−i)v(n+i)w − (−1)<sup>q</sup> v(n+q−i)u(m+i)w\] for all integers m, n, q. This one identity can serve as the main axiom.
 
@@ -1762,7 +1762,7 @@
 
 **Remember:** Fundamental weights dual to simple coroots turn integral and dominant weights into ℤ and ℤ<sub>≥0</sub> lattices.
 
-*True by definition.* Rank \#6972. MSC 17B10 (Representations of Lie algebras and Lie superalgebras, algebraic theory (weights)), 17B22. arXiv math.RT. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#7048. MSC 17B10 (Representations of Lie algebras and Lie superalgebras, algebraic theory (weights)), 17B22. arXiv math.RT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A weight λ is algebraically integral if its pairing (λ,α∨) with every coroot α∨ = 2α/(α,α) is an integer. The fundamental weights are the basis dual to the simple coroots, so the i-th coefficient of λ is (λ,αᵢ∨).
 
@@ -1778,7 +1778,7 @@
 
 **Remember:** Identifying H¹(𝔰,M) with outer derivations turns Whitehead's H¹ = 0 into Malcev conjugacy of Levi factors.
 
-*True by definition.* Rank \#7023. MSC 17B56 (Cohomology of Lie (super)algebras), 17B05. arXiv math.RT, math.RA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#10351. MSC 17B56 (Cohomology of Lie (super)algebras), 17B05. arXiv math.RT, math.RA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a Lie algebra 𝔰 and an 𝔰-module M, a derivation into M is a linear map f: 𝔰 → M with f(\[x,y\]) = x·f(y) − y·f(x). The inner derivations are the maps x ↦ x·m for m in M. H¹(𝔰,M) is the space of derivations modulo the inner ones.
 
@@ -1794,7 +1794,7 @@
 
 **Remember:** Normal-ordered quadratic currents Lₙ = ∑:JᵃₘJᵃₙ₋ₘ:/2(k+h∨) act on lowest states by the Casimir eigenvalue.
 
-*True by definition.* Rank \#7066. MSC 17B67 (Kac-Moody (super)algebras; extended affine Lie algebras; toroidal Lie algebras), 17B68, 81R10. arXiv math.RT, math-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#6996. MSC 17B67 (Kac-Moody (super)algebras; extended affine Lie algebras; toroidal Lie algebras), 17B68, 81R10. arXiv math.RT, math-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Let 𝔤 be a simple Lie algebra with dual Coxeter number h∨ and an orthonormal basis Jᵃ for the normalized invariant form. At level k ≠ −h∨ the Sugawara operators are Lₙ = (1/(2(k+h∨))) Σₐ Σₘ :Jᵃₘ Jᵃₙ₋ₘ:, where Jᵃₘ = Jᵃ ⊗ tᵐ acts through the affine Lie algebra. Normal ordering :…: moves modes of positive index to the right.
 
@@ -1812,7 +1812,7 @@
 
 **Remember:** Defining 𝔤₂ = Der(𝕆) immediately builds the 14-dimensional exceptional Lie algebra and its 7-dim module.
 
-*Makes the theorem clean to state or prove.* Rank \#7851. MSC 17B25 (Exceptional (super)algebras), 17A75. arXiv math.RA, math.RT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#9634. MSC 17B25 (Exceptional (super)algebras), 17A75. arXiv math.RA, math.RT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The compact exceptional Lie algebra 𝔤₂ is the Lie algebra Der(𝕆) of derivations of the 8-dimensional octonion algebra 𝕆.
 
@@ -1830,7 +1830,7 @@
 
 **Remember:** Completing any nilpotent e to \[h,e\]=2e, \[h,f\]=−2f, \[e,f\]=h reduces nilpotent orbits to 𝔰𝔩₂ weights.
 
-*Makes the theorem clean to state or prove.* Rank \#7896. MSC 17B08 (Coadjoint orbits; nilpotent varieties), 17B20. arXiv math.RT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#8019. MSC 17B08 (Coadjoint orbits; nilpotent varieties), 17B20. arXiv math.RT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An 𝔰𝔩₂-triple in a Lie algebra 𝔤 is a triple (e, h, f) satisfying \[h, e\] = 2e, \[h, f\] = −2f, and \[e, f\] = h, spanning a subalgebra isomorphic to 𝔰𝔩₂.
 
@@ -1849,7 +1849,7 @@
 
 **Remember:** Defining Lie(G) as k\[t\]/(t²)-points reducing to 1 mod t makes Lie(ker f) = ker Lie(f) exact by definition.
 
-*True by definition.* Rank \#7952. MSC 17B45 (Lie algebras of linear algebraic groups), 14L15. arXiv math.AG. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#7575. MSC 17B45 (Lie algebras of linear algebraic groups), 14L15. arXiv math.AG. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The dual numbers over a field k are k\[t\]/(t²). For a group scheme G over k, Lie(G) is the set of dual-number points of G that reduce to the identity modulo t.
 
@@ -1867,7 +1867,7 @@
 
 **Remember:** Subtracting diagonal Sugawara operators L<sub>n</sub> = L<sub>n</sub><sup>(k)</sup> + L<sub>n</sub><sup>(1)</sup> − L<sub>n</sub><sup>(k+1)</sup> yields unitary discrete-series modules.
 
-*True by definition.* Rank \#8000. MSC 17B68 (Virasoro and related algebras), 81R10, 17B67. arXiv math-ph, math.RT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#10113. MSC 17B68 (Virasoro and related algebras), 81R10, 17B67. arXiv math-ph, math.RT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Take unitary highest-weight representations of affine sl₂ at levels k and 1. Their tensor product carries the diagonal action at level k + 1. The coset Virasoro operators are Lₙ = Lₙ⁽ᵏ⁾ + Lₙ⁽¹⁾ − Lₙ⁽ᵏ⁺¹⁾, differences of Sugawara operators.
 
@@ -1885,7 +1885,7 @@
 
 **Remember:** Setting \[x,y\] = xy − (−1)<sup>\|x\|\|y\|</sup>yx on a ℤ₂-graded associative algebra automatically yields a Lie superalgebra.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#8882. MSC 17B70 (Graded Lie (super)algebras), 17A70. arXiv math.RA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Rules out counterexamples. Confidence: medium.* Rank \#9764. MSC 17B70 (Graded Lie (super)algebras), 17A70. arXiv math.RA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** In an associative algebra graded modulo two, the supercommutator of homogeneous x and y of parities i and j is \[x,y\] = xy − (−1)ⁱʲyx, extended bilinearly. The sign makes the bracket of two odd elements the anticommutator xy + yx, which is symmetric, as a Lie superalgebra requires (our own).
 
@@ -1901,7 +1901,7 @@
 
 **Remember:** Factoring 𝔤-invariants as 𝔥-invariants followed by 𝔤/𝔥-invariants produces the Hochschild–Serre spectral sequence.
 
-*True by definition.* Rank \#9610. MSC 17B56 (Cohomology of Lie (super)algebras), 18G40. arXiv math.RA, math.RT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#3786. MSC 17B56 (Cohomology of Lie (super)algebras), 18G40. arXiv math.RA, math.RT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Hⁿ(𝔤,M) is the n-th right derived functor of taking 𝔤-invariants. For an ideal 𝔥 of 𝔤, taking 𝔤-invariants is the same as taking 𝔥-invariants and then 𝔤/𝔥-invariants.
 
@@ -1921,7 +1921,7 @@
 
 **Remember:** In characteristic p &gt; 0, Leibniz binomial expansion kills middle terms, making D ↦ Dᵖ a restricted p-power.
 
-*True by definition. Confidence: medium.* Rank \#10925. MSC 17B50 (Modular Lie (super)algebras), 14L15, 17B45. arXiv math.RA, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition. Confidence: medium.* Rank \#11678. MSC 17B50 (Modular Lie (super)algebras), 14L15, 17B45. arXiv math.RA, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let G be an affine group scheme over a field k with coordinate algebra A and coproduct Δ. Then Lie(G) is the space of left-invariant derivations of A. These are the k-linear maps D on A with D(fg) = D(f)g + fD(g) and ΔD = (id ⊗ D)Δ.
 
@@ -1937,7 +1937,7 @@
 
 **Remember:** Taking the residue bracket \[u,v\] = u(0)v modulo total derivatives TV turns every vertex algebra into a Lie algebra.
 
-*True by definition.* Rank \#10963. MSC 17B69 (Vertex operators; vertex operator algebras and related structures), 17B65. arXiv math.QA, math.RA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#12285. MSC 17B69 (Vertex operators; vertex operator algebras and related structures), 17B65. arXiv math.QA, math.RA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Let V be a vertex algebra with translation operator T, and write u(k) for the coefficient of z⁻ᵏ⁻¹ in Y(u,z). The zero mode of u is u(0), and the bracket is \[u,v\] = u(0)v, the residue of Y(u,z)v.
 
@@ -1955,7 +1955,7 @@
 
 **Remember:** Replacing (−1)<sup>\|x\|\|y\|</sup> by a bicharacter ε(a,b) unifies Lie, super, and color Lie algebras cleanly.
 
-*True by definition. Confidence: medium.* Rank \#11374. MSC 17B75 (Color Lie (super)algebras), 17B70. arXiv math.RA, math.QA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition. Confidence: medium.* Rank \#8577. MSC 17B75 (Color Lie (super)algebras), 17B70. arXiv math.RA, math.QA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A color Lie (or ε-Lie) algebra is a Lie algebra graded by an abelian group Γ equipped with a skew-symmetric bicharacter ε: Γ × Γ → K\* (ε(a,b)ε(b,a) = 1), satisfying \[x, y\] = −ε(\|x\|, \|y\|)\[y, x\] and the ε-twisted graded Jacobi identity.
 
@@ -1973,7 +1973,7 @@
 
 **Remember:** Quotienting U(𝔤) by xᵖ − P(x) in characteristic p makes u(𝔤)-modules coincide with restricted 𝔤-representations.
 
-*Rules out counterexamples.* Rank \#12182. MSC 17B50 (Modular Lie (super)algebras), 17B35. arXiv math.RA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#13213. MSC 17B50 (Modular Lie (super)algebras), 17B35. arXiv math.RA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A restricted Lie algebra in characteristic p &gt; 0 is a Lie algebra 𝔤 with a power map P, modeled on the pth power of matrices. Its restricted enveloping algebra is U(𝔤) modulo the relations xᵖ = P(x) for all x in 𝔤. A restricted representation is a representation ρ with ρ(P(x)) = ρ(x)ᵖ.
 
@@ -1989,7 +1989,7 @@
 
 **Remember:** Replacing d/dx by the Jackson q-derivative twists the product rule by f(qx), motivating α-twisted Hom-Lie brackets.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12205. MSC 17B61 (Hom-Lie and related algebras), 17B68. arXiv math.QA, math.RA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#6642. MSC 17B61 (Hom-Lie and related algebras), 17B68. arXiv math.QA, math.RA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Jackson q-derivative D<sub>q</sub> f(x) = (f(qx) − f(x))/(qx − x) obeys the σ-twisted Leibniz rule D<sub>q</sub>(fg) = g D<sub>q</sub>(f) + σ(f) D<sub>q</sub>(g) for the shift automorphism σ(f)(x) = f(qx). A Hom-Lie algebra abstracts the resulting commutator algebra as a skew-symmetric bracket with linear twist α obeying \[α(x), \[y, z\]\] + cyclic = 0.
 
@@ -2007,7 +2007,7 @@
 
 **Remember:** Defining the Witt algebra as Der(ℂ\[z,z⁻¹\]) gives its bracket \[Lₘ,Lₙ\] = (m−n)Lₘ₊ₙ and Jacobi automatically.
 
-*True by definition.* Rank \#12953. MSC 17B66 (Lie algebras of vector fields and related (super) algebras). arXiv math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#6290. MSC 17B66 (Lie algebras of vector fields and related (super) algebras). arXiv math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The complex Witt algebra is the space of complex-linear derivations of ℂ\[z,z⁻¹\], the linear maps D with D(fg) = D(f)g + fD(g). Its bracket is the commutator DE − ED of operators.
 
@@ -2023,7 +2023,7 @@
 
 **Remember:** Taking Aₙ (n≥1), Bₙ (n≥2), Cₙ (n≥3), Dₙ (n≥4) avoids low-rank overlaps and non-simple D₂.
 
-*Makes the theorem clean to state or prove.* Rank \#13056. MSC 17B20 (Simple, semisimple, reductive (super)algebras), 17B22. arXiv math.RT, math.RA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#10891. MSC 17B20 (Simple, semisimple, reductive (super)algebras), 17B22. arXiv math.RT, math.RA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The classical families of complex simple Lie algebras are Aₙ = slₙ₊₁, Bₙ = so₂ₙ₊₁, Cₙ = sp₂ₙ and Dₙ = so₂ₙ, indexed by the rank n. They start at ranks 1, 2, 3 and 4, because lower ranks repeat another entry or are not simple.
 
@@ -2039,7 +2039,7 @@
 
 **Remember:** Peirce decomposition over a Jordan frame reduces simple Euclidean Jordan algebras to Hurwitz algebras, leaving five families.
 
-*True by definition.* Rank \#661. MSC 17C10 (Structure theory for Jordan algebras), 17C55. arXiv math.RA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#5843. MSC 17C10 (Structure theory for Jordan algebras), 17C55. arXiv math.RA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A finite-dimensional real Jordan algebra is Euclidean (equivalently formally real) if it admits an inner product for which every multiplication operator L(a) is self-adjoint.
 
@@ -2057,7 +2057,7 @@
 
 **Remember:** Homogeneous self-dual convex cones correspond bijectively to cones of squares in Euclidean Jordan algebras.
 
-*True by definition.* Rank \#1235. MSC 17C36 (Associated manifolds of Jordan algebras), 17C55. arXiv math.DG, math.RA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#3318. MSC 17C36 (Associated manifolds of Jordan algebras), 17C55. arXiv math.DG, math.RA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A symmetric cone (domain of positivity) in a Euclidean space is an open convex cone C that is self-dual (C\* = C) and homogeneous (its linear automorphism group Aut(C) acts transitively on C).
 
@@ -2076,7 +2076,7 @@
 
 **Remember:** Defining F<sub>4</sub> as Aut(H<sub>3</sub>(𝕆)) constructs the 52D exceptional Lie group and its 26D traceless representation directly.
 
-*True by definition.* Rank \#2685. MSC 17C30 (Associated groups, automorphisms of Jordan algebras), 17C40, 17B25. arXiv math.RA, math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5447. MSC 17C30 (Associated groups, automorphisms of Jordan algebras), 17C40, 17B25. arXiv math.RA, math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The compact exceptional Lie group F<sub>4</sub> is the automorphism group Aut(H<sub>3</sub>(𝕆)) of the 27-dimensional Euclidean Albert algebra of 3×3 Hermitian octonion matrices, equivalently the linear group preserving the three polynomial invariants Tr(M), Tr(M²), and Tr(M³).
 
@@ -2094,7 +2094,7 @@
 
 **Remember:** Taking trace-one idempotents of H<sub>3</sub>(𝕆) as points and lines builds the unique 16D non-Desarguesian Cayley plane F<sub>4</sub>/Spin(9).
 
-*True by definition.* Rank \#2728. MSC 17C37 (Associated geometries of Jordan algebras), 17C40, 51A35. arXiv math.DG, math.RA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#3345. MSC 17C37 (Associated geometries of Jordan algebras), 17C40, 51A35. arXiv math.DG, math.RA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The Cayley plane 𝕆P² is the 16-dimensional projective plane whose points and lines are the minimal (rank-one, trace-one) idempotents of the 27-dimensional Albert algebra H<sub>3</sub>(𝕆), with incidence given by orthogonality p ∘ l = 0.
 
@@ -2112,7 +2112,7 @@
 
 **Remember:** Any 3-variable Jordan identity linear in one variable that holds in all special algebras holds in every Jordan algebra.
 
-*True by definition.* Rank \#3319. MSC 17C05 (Identities and free Jordan structures). arXiv math.RA. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#10133. MSC 17C05 (Identities and free Jordan structures). arXiv math.RA. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Jordan polynomial identity in three variables x, y, z is linear in z if every monomial has degree at most 1 in z; it is a special identity if it vanishes in every associative algebra A⁺.
 
@@ -2130,7 +2130,7 @@
 
 **Remember:** Linear transformations of H<sub>3</sub>(𝕆) preserving its cubic determinant form the 78D exceptional group E<sub>6</sub> acting on 27D.
 
-*True by definition.* Rank \#3364. MSC 17C40 (Exceptional Jordan structures), 17B25. arXiv math.RA, math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5359. MSC 17C40 (Exceptional Jordan structures), 17B25. arXiv math.RA, math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** On the 27-dimensional Albert algebra H<sub>3</sub>(𝕆), the cubic determinant form is det(M) = xyz − x‖X‖² − y‖Y‖² − z‖Z‖² + 2 Re(XYZ) for diagonal scalars x, y, z and off-diagonal octonions X, Y, Z.
 
@@ -2148,7 +2148,7 @@
 
 **Remember:** Splitting 1 = e<sub>1</sub> + ⋯ + e<sub>r</sub> into orthogonal primitive idempotents makes rank invariant and gives matrix-unit coordinates.
 
-*True by definition.* Rank \#3939. MSC 17C27 (Idempotents, Peirce decompositions), 17C55. arXiv math.RA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#10602. MSC 17C27 (Idempotents, Peirce decompositions), 17C55. arXiv math.RA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** In a Euclidean Jordan algebra E, an idempotent e (e² = e) is primitive (minimal) if it cannot be written as a sum of two nonzero orthogonal idempotents (ef = 0). A Jordan frame is a maximal set e<sub>1</sub>, …, e<sub>r</sub> of nonzero orthogonal primitive idempotents summing to 1.
 
@@ -2166,7 +2166,7 @@
 
 **Remember:** The Jordan identity makes \[L<sub>x</sub>, L<sub>y</sub>\] a derivation, closing L(J) ⊕ Der(J) into the structure Lie algebra str(J).
 
-*True by definition.* Rank \#4662. MSC 17C30 (Associated groups, automorphisms of Jordan algebras), 17B60. arXiv math.RA. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#4513. MSC 17C30 (Associated groups, automorphisms of Jordan algebras), 17B60. arXiv math.RA. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** In a Jordan algebra J, the operator D<sub>x,y</sub>(z) = \[L<sub>x</sub>, L<sub>y</sub>\](z) = x(yz) − y(xz) is an inner derivation, and the direct sum str(J) = L(J) ⊕ Der(J) inside End(J) is the structure Lie algebra of J.
 
@@ -2184,7 +2184,7 @@
 
 **Remember:** 3×3 Hermitian octonion matrices under ½(XY+YX) give the 27-dim Albert algebra, the lone exceptional Euclidean one.
 
-*Makes the theorem clean to state or prove.* Rank \#5415. MSC 17C40 (Exceptional Jordan structures), 17C20. arXiv math.RA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#4008. MSC 17C40 (Exceptional Jordan structures), 17C20. arXiv math.RA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The (compact) Albert algebra H₃(𝕆) is the 27-dimensional real space of 3×3 Hermitian matrices over the octonions 𝕆, with product X ∘ Y = ½(XY + YX).
 
@@ -2203,7 +2203,7 @@
 
 **Remember:** Writing aba = a − (a⁻¹ + (b⁻¹ − a)⁻¹)⁻¹ proves every additive map preserving inverses is a Jordan homomorphism.
 
-*True by definition.* Rank \#5462. MSC 17C60 (Division algebras and Jordan algebras), 16K20. arXiv math.RA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#6922. MSC 17C60 (Division algebras and Jordan algebras), 16K20. arXiv math.RA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Hua's identity in any division ring (and any Jordan division algebra via Q(a)b) states that a − (a⁻¹ + (b⁻¹ − a)⁻¹)⁻¹ = aba whenever ab ≠ 0, 1.
 
@@ -2221,7 +2221,7 @@
 
 **Remember:** Maps preserving Q(x) form Str(E), acting transitively on the positive cone with stabilizer Aut(E).
 
-*True by definition.* Rank \#5513. MSC 17C30 (Associated groups, automorphisms of Jordan algebras), 17C36. arXiv math.RA, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#11342. MSC 17C30 (Associated groups, automorphisms of Jordan algebras), 17C36. arXiv math.RA, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The structure group Str(E) of a Euclidean Jordan algebra E consists of invertible linear maps g ∈ GL(E) obeying Q(gx) = g Q(x) g\* for all x ∈ E; its identity component coincides with Aut⁰(C), the linear symmetry group of the open positive cone C.
 
@@ -2239,7 +2239,7 @@
 
 **Remember:** Viewing ℝ₊ⁿ, Lorentz, and PSD cones as Jordan square cones unifies LP, SOCP, and SDP under −log det(x).
 
-*Makes the theorem clean to state or prove.* Rank \#6399. MSC 17C90 (Applications of Jordan algebras to physics, etc.), 90C22. arXiv math.OC, math.RA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#4532. MSC 17C90 (Applications of Jordan algebras to physics, etc.), 90C22. arXiv math.OC, math.RA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Symmetric-cone programming optimizes a linear functional over the intersection of an affine subspace with the positive cone C = {x²} of a Euclidean Jordan algebra E, using the self-concordant barrier −log det(x) built from the Jordan determinant.
 
@@ -2257,7 +2257,7 @@
 
 **Remember:** Defining a ∘<sub>y</sub> b = {a, y, b} makes every homotope J<sup>(y)</sup> a Jordan algebra, with invertible y shifting the unit to y⁻¹.
 
-*True by definition.* Rank \#8055. MSC 17C10 (Structure theory for Jordan algebras), 17C05. arXiv math.RA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#11976. MSC 17C10 (Structure theory for Jordan algebras), 17C05. arXiv math.RA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** In a Jordan algebra J with triple product {a, b, c} = (ab)c + (cb)a − (ac)b, the homotope J<sup>(y)</sup> for any y ∈ J has product a ∘<sub>y</sub> b = {a, y, b}; when y is invertible, J<sup>(y)</sup> is called an isotope with unit y⁻¹.
 
@@ -2275,7 +2275,7 @@
 
 **Remember:** Defining a to be invertible when Q(a) is bijective with Q(a)b = a creates Jordan division algebras in every characteristic.
 
-*True by definition.* Rank \#8923. MSC 17C60 (Division algebras and Jordan algebras), 17C05. arXiv math.RA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#11024. MSC 17C60 (Division algebras and Jordan algebras), 17C05. arXiv math.RA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** In a quadratic Jordan algebra J, an element a is invertible with inverse b if Q(a) is bijective, Q(b) = Q(a)⁻¹, and Q(a)b = a. A Jordan division algebra is a nonzero Jordan algebra in which every nonzero element is invertible.
 
@@ -2293,7 +2293,7 @@
 
 **Remember:** Axiomatizing Q(Q(a)b) = Q(a)Q(b)Q(a) turns every principal image Q(a)J straight into an inner ideal.
 
-*True by definition.* Rank \#8962. MSC 17C10 (Structure theory for Jordan algebras). arXiv math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#11752. MSC 17C10 (Structure theory for Jordan algebras). arXiv math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A quadratic Jordan algebra J has an operator Q(a) for each element a, modeled on the sandwich c ↦ aca. Its axioms include the fundamental formula Q(Q(a)b) = Q(a)Q(b)Q(a). A subspace B is an inner ideal if Q(b)c lies in B for every b in B and c in J.
 
@@ -2309,7 +2309,7 @@
 
 **Remember:** An idempotent e² = e forces L(e) to satisfy 2L³ − 3L² + L = 0, splitting J into eigenspaces J₀ ⊕ J<sub>1/2</sub> ⊕ J₁.
 
-*Makes the theorem clean to state or prove.* Rank \#9650. MSC 17C27 (Idempotents, Peirce decompositions), 17C10. arXiv math.RA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#12818. MSC 17C27 (Idempotents, Peirce decompositions), 17C10. arXiv math.RA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For an idempotent e (e² = e) in a Jordan algebra J (characteristic not 2), the Peirce decomposition splits J = J₀ ⊕ J<sub>1/2</sub> ⊕ J₁ into the 0, ½, and 1 eigenspaces of multiplication by e.
 
@@ -2327,7 +2327,7 @@
 
 **Remember:** Defining quasi-regularity via invertibility of 1 − x (i.e. Q(1 − x)) builds the Jordan Jacobson radical without left ideals.
 
-*True by definition.* Rank \#9690. MSC 17C17 (Radicals in Jordan algebras). arXiv math.RA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#12912. MSC 17C17 (Radicals in Jordan algebras). arXiv math.RA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** An element x of a Jordan algebra is quasi-invertible if 1 − x is invertible in the unital hull (equivalently Q(1 − x) is invertible). The Jacobson radical Rad<sub>J</sub>(A) is the largest ideal consisting of quasi-invertible elements (generalizing the associative Jacobson radical).
 
@@ -2345,7 +2345,7 @@
 
 **Remember:** Setting (xy)z + (yz)x + (zx)y = 0 in a commutative algebra equates Jacobi–Jordan algebras with x³ = 0.
 
-*True by definition.* Rank \#13159. MSC 17C05 (Identities and free Jordan structures). arXiv math.RA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#12547. MSC 17C05 (Identities and free Jordan structures). arXiv math.RA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A commutative algebra, not assumed associative, is Jacobi–Jordan if (xy)z + (yz)x + (zx)y = 0 for all x,y,z. The left side is its Jacobi sum, and the cube of x is x³ = (xx)x.
 
@@ -2364,7 +2364,7 @@
 
 **Remember:** Finiteness collapses every alternative division ring to a finite field, forcing all finite Moufang planes to be Desarguesian.
 
-*Rules out counterexamples.* Rank \#3996. MSC 17D05 (Alternative rings), 51A35. arXiv math.RA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#7946. MSC 17D05 (Alternative rings), 51A35. arXiv math.RA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An alternative division ring is a nonzero alternative ring in which every nonzero element has a multiplicative inverse (equivalently left and right division is uniquely solvable).
 
@@ -2382,7 +2382,7 @@
 
 **Remember:** Defining τ<sub>1</sub> ↶ τ<sub>2</sub> as summing all graftings of τ<sub>2</sub> onto vertices of τ<sub>1</sub> makes rooted trees the free pre-Lie algebra.
 
-*True by definition.* Rank \#4045. MSC 17D25 (Lie-admissible algebras), 05C05, 60L70. arXiv math.RA, math.CO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#6653. MSC 17D25 (Lie-admissible algebras), 05C05, 60L70. arXiv math.RA, math.CO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** On the vector space 𝕋 spanned by rooted trees, the grafting product τ<sub>1</sub> ↶ τ<sub>2</sub> sums over all vertices s of τ<sub>1</sub> the tree obtained by attaching the root of τ<sub>2</sub> as a child of s.
 
@@ -2400,7 +2400,7 @@
 
 **Remember:** Differentiating a smooth Moufang loop yields a Malcev algebra that uniquely determines simply connected loops.
 
-*Makes the theorem clean to state or prove.* Rank \#6447. MSC 17D10 (Mal'tsev rings and algebras), 22A30. arXiv math.RA, math.DG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#8000. MSC 17D10 (Mal'tsev rings and algebras), 22A30. arXiv math.RA, math.DG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A Malcev (Moufang–Lie) algebra is an anticommutative algebra obeying the degree-4 Malcev identity (xy)(xz) = ((xy)z)x + ((yz)x)x + ((zx)x)y.
 
@@ -2418,7 +2418,7 @@
 
 **Remember:** Any two elements of an alternative algebra generate an associative subalgebra, so (uv)⁻¹ = v⁻¹u⁻¹.
 
-*True by definition.* Rank \#7119. MSC 17D05 (Alternative rings). arXiv math.RA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#10963. MSC 17D05 (Alternative rings). arXiv math.RA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A unital algebra is alternative if any two elements generate an associative subalgebra. By Artin’s theorem, this is equivalent to x(xy) = (xx)y and (yx)x = y(xx) for all x,y (our own). A unit is an element with a two-sided inverse.
 
@@ -2434,7 +2434,7 @@
 
 **Remember:** Commutators on 7D imaginary octonions tangent to S⁷ give the unique central simple non-Lie Malcev algebra.
 
-*True by definition.* Rank \#8103. MSC 17D10 (Mal'tsev rings and algebras), 17A75. arXiv math.RA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#10661. MSC 17D10 (Mal'tsev rings and algebras), 17A75. arXiv math.RA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The unit octonions S⁷ form a smooth nonassociative Moufang loop whose tangent space at 1 is the 7-dimensional space Im(𝕆) of imaginary octonions equipped with the commutator bracket \[x, y\] = xy − yx.
 
@@ -2453,7 +2453,7 @@
 
 **Remember:** Imposing (x²)² = w(x)² x² for one-step Hardy–Weinberg equilibrium yields idempotents e = a² and invariant Peirce type.
 
-*True by definition.* Rank \#9735. MSC 17D92 (Genetic algebras). arXiv math.RA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#12837. MSC 17D92 (Genetic algebras). arXiv math.RA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Bernstein algebra is a commutative baric algebra (B, w) over K (char ≠ 2) with weight homomorphism w: B → K satisfying the stationary identity (x²)² = w(x)² x².
 
@@ -2471,7 +2471,7 @@
 
 **Remember:** Deforming products to (xa)y − (yb)x makes associative rings Lie-admissible and alternative rings Malcev-admissible.
 
-*True by definition.* Rank \#11414. MSC 17D25 (Lie-admissible algebras), 17D10. arXiv math.RA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#13316. MSC 17D25 (Lie-admissible algebras), 17D10. arXiv math.RA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For elements a, b of an algebra A, the (a, b)-mutation A<sup>(a,b)</sup> carries the deformed product x ∗ y = (xa)y − (yb)x.
 
@@ -2489,7 +2489,7 @@
 
 **Remember:** Requiring every non-nilpotent x to yield a nonzero idempotent xy extends Artinian theory to alternative rings.
 
-*True by definition.* Rank \#11855. MSC 17D05 (Alternative rings), 16N40. arXiv math.RA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#11316. MSC 17D05 (Alternative rings), 16N40. arXiv math.RA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A Zorn ring is an alternative ring in which for every non-nilpotent element x there exists an element y such that xy is a nonzero idempotent.
 
@@ -2507,7 +2507,7 @@
 
 **Remember:** Linear associator symmetries define (γ, δ)-rings, with (−1, 1) uniting right alternativity and Lie-admissibility.
 
-*True by definition. Confidence: medium.* Rank \#11889. MSC 17D20 ((γ, δ)-rings, including (1,-1)-rings), 17D15. arXiv math.RA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition. Confidence: medium.* Rank \#12413. MSC 17D20 ((γ, δ)-rings, including (1,-1)-rings), 17D15. arXiv math.RA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A (γ, δ)-ring (Albert–Kokoris) obeys linear associator-permutation identities controlled by scalars γ, δ with γ² − δ² + δ = 1; in particular, a (−1, 1)-ring is a right-alternative ring (\[y, x, x\] = 0) obeying \[x, y, z\] + \[y, z, x\] + \[z, x, y\] = 0, while right-symmetric (pre-Lie) rings obey \[x, y, z\] = \[x, z, y\].
 
@@ -2526,7 +2526,7 @@
 
 **Remember:** Demanding N = ker w be nilpotent with all principal powers Nᵏ ideals guarantees a baric algebra is a genetic train algebra.
 
-*True by definition.* Rank \#12227. MSC 17D92 (Genetic algebras). arXiv math.RA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#13327. MSC 17D92 (Genetic algebras). arXiv math.RA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A special train algebra (Etherington 1939) is a baric algebra (B, w) whose weight kernel N = ker w is nilpotent and whose principal powers Nᵏ (defined by N¹ = N, N<sup>k+1</sup> = Nᵏ N) are all ideals of B.
 
@@ -2544,7 +2544,7 @@
 
 **Remember:** Anticommutativity plus J(x,y,xz) = J(x,y,z)x captures every alternative commutator and Moufang loop tangent.
 
-*Makes the theorem clean to state or prove.* Rank \#12411. MSC 17D10 (Mal'tsev rings and algebras), 17D05. arXiv math.RA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#13007. MSC 17D10 (Mal'tsev rings and algebras), 17D05. arXiv math.RA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A Malcev algebra over a field (characteristic not 2) is an anticommutative algebra satisfying the Malcev identity J(x, y, xz) = J(x, y, z)x, where J(x, y, z) = (xy)z + (yz)x + (zx)y.
 
@@ -2562,7 +2562,7 @@
 
 **Remember:** Requiring \[L(x),L(y)\] = L(xy−yx) makes left multiplication represent the commutator bracket as a Lie algebra.
 
-*True by definition.* Rank \#12429. MSC 17D25 (Lie-admissible algebras). arXiv math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#12554. MSC 17D25 (Lie-admissible algebras). arXiv math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a bilinear product on a vector space, let L(x) be left multiplication z ↦ xz. The product is left pre-Lie if \[L(x),L(y)\] = L(xy − yx) for all x,y, so left multiplication turns the commutator bracket into the operator commutator.
 
@@ -2580,7 +2580,7 @@
 
 **Remember:** Alternating associators plus commutativity force 3(x,y,z) = 0, so no 3-torsion implies associativity.
 
-*Rules out counterexamples.* Rank \#12450. MSC 17D05 (Alternative rings). arXiv math.RA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#12787. MSC 17D05 (Alternative rings). arXiv math.RA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An algebra is alternative if its associator (x,y,z) = (xy)z − x(yz) vanishes whenever two inputs agree, so it changes sign under any swap of two inputs. Its additive group has no three-torsion if 3a = 0 forces a = 0.
 
@@ -2598,7 +2598,7 @@
 
 **Remember:** Requiring (x ∗ y) ∗ x = ⟨x, x⟩ y defines symmetric composition algebras, classifying them into para-Hurwitz and Okubo.
 
-*True by definition.* Rank \#11629. MSC 17A20 (Flexible algebras), 17A75. arXiv math.RA. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#13418. MSC 17A20 (Flexible algebras), 17A75. arXiv math.RA. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A para-Hurwitz algebra replaces the product of a Hurwitz composition algebra by x ∗ y = x̄ȳ using its conjugation involution. More generally, a symmetric composition algebra has a nondegenerate symmetric bilinear form obeying (x ∗ y) ∗ x = x ∗ (y ∗ x) = ⟨x, x⟩ y.
 
@@ -2616,7 +2616,7 @@
 
 **Remember:** Splitting x ∗ y = x ≺ y + x ≻ y by three dendriform laws makes the sum associative immediately.
 
-*True by definition.* Rank \#12593. MSC 17A30 (Nonassociative algebras satisfying other identities). arXiv math.RA. Level 4: research. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#13033. MSC 17A30 (Nonassociative algebras satisfying other identities). arXiv math.RA. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A dendriform dialgebra is a vector space with two bilinear products ≺ and ≻, whose sum is written x ∗ y = x ≺ y + x ≻ y. They obey three laws: (x≺y)≺z = x≺(y∗z), (x≻y)≺z = x≻(y≺z) and (x∗y)≻z = x≻(y≻z).
 
@@ -2634,7 +2634,7 @@
 
 **Remember:** Requiring (xy)z = x(yz + zy) forces the symmetrized product xy + yx to be associative and commutative.
 
-*Rules out counterexamples.* Rank \#12790. MSC 17A30 (Nonassociative algebras satisfying other identities). arXiv math.RA. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#12753. MSC 17A30 (Nonassociative algebras satisfying other identities). arXiv math.RA. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Zinbiel algebra has a bilinear product with (xy)z = x(yz + zy), so a product grouped on the left becomes a sum over both orders on the right. Its symmetrized product is x∗y = xy + yx.
 
@@ -2652,7 +2652,7 @@
 
 **Remember:** Absorbing octonion sign defects into a ℤ₂³ 3-cocycle associator turns 𝕆 into a genuinely associative monoid object.
 
-*True by definition. Confidence: medium.* Rank \#13137. MSC 17A75 (Composition algebras), 18M05, 18A50. arXiv math.RA, math.QA. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*True by definition. Confidence: medium.* Rank \#12622. MSC 17A75 (Composition algebras), 18M05, 18A50. arXiv math.RA, math.QA. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The octonions have a basis e<sub>a</sub> indexed by a in ℤ₂³, with e<sub>a</sub> e<sub>b</sub> = ω(a,b) e\_(a+b) for signs ω (our own). Put φ(a,b,c) = ω(a,b)ω(a+b,c)/(ω(b,c)ω(a,b+c)), which measures their failure of associativity (our own). The twisted category is ℤ₂³-graded real vector spaces, where rebracketing pieces of degrees a,b,c multiplies by φ(a,b,c).
 
@@ -2670,7 +2670,7 @@
 
 **Remember:** Splitting associativity into two dendriform products ≺, ≻ makes planar binary trees the basis of the free algebra.
 
-*Makes the theorem clean to state or prove.* Rank \#13208. MSC 17A30 (Nonassociative algebras satisfying other identities), 18M70, 05C05. arXiv math.RA, math.QA. Level 4: research. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#12641. MSC 17A30 (Nonassociative algebras satisfying other identities), 18M70, 05C05. arXiv math.RA, math.QA. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A dendriform algebra is a vector space with two bilinear products ≺ and ≻ such that, with x ∗ y = x ≺ y + x ≻ y, (x ≺ y) ≺ z = x ≺ (y ∗ z), (x ≻ y) ≺ z = x ≻ (y ≺ z) and (x ∗ y) ≻ z = x ≻ (y ≻ z). The three relations add up to the associativity of ∗. Example: with I(f) the integral of f from 0 to x, put f ≺ g = f·I(g) and f ≻ g = I(f)·g on continuous functions. A planar binary tree is a rooted tree drawn in the plane in which each inner vertex has two branches above it.
 
@@ -2688,7 +2688,7 @@
 
 **Remember:** Replacing integers by q-numbers \[n\]<sub>q</sub> in Serre relations deforms U(𝔤) into a non-cocommutative Hopf algebra U<sub>q</sub>(𝔤).
 
-*Makes the theorem clean to state or prove.* Rank \#1865. MSC 17B37 (Quantum groups (quantized enveloping algebras) and related deformations), 16T20. arXiv math.QA, math.RT. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#1412. MSC 17B37 (Quantum groups (quantized enveloping algebras) and related deformations), 16T20. arXiv math.QA, math.RT. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** For a symmetrizable Cartan matrix and parameter q, the Drinfeld–Jimbo quantum group U<sub>q</sub>(𝔤) is generated by Eᵢ, Fᵢ, Kᵢ±¹ with q-deformed Chevalley–Serre relations and a twisted coproduct Δ(Eᵢ) = Eᵢ ⊗ 1 + Kᵢ ⊗ Eᵢ.
 
@@ -2707,7 +2707,7 @@
 
 **Remember:** Equipping a Hopf algebra with an R-matrix intertwining Δ and Δ<sup>op</sup> automatically solves Yang–Baxter and braids Rep(H).
 
-*True by definition.* Rank \#1901. MSC 17B37 (Quantum groups (quantized enveloping algebras) and related deformations), 16T05, 81R50. arXiv math.QA, math.RT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5167. MSC 17B37 (Quantum groups (quantized enveloping algebras) and related deformations), 16T05, 81R50. arXiv math.QA, math.RT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A quasitriangular Hopf algebra is a Hopf algebra H with an invertible universal R-matrix R ∈ H ⊗ H satisfying Δ<sup>op</sup>(h) = R Δ(h) R⁻¹ together with (Δ ⊗ id)(R) = R<sub>13</sub> R<sub>23</sub> and (id ⊗ Δ)(R) = R<sub>13</sub> R<sub>12</sub>.
 
@@ -2725,7 +2725,7 @@
 
 **Remember:** Finite generation, 𝔥-weight splitting, and locally finite 𝔫⁺-action form a Noetherian abelian Verma category.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#4347. MSC 17B10 (Representations of Lie algebras and Lie superalgebras, algebraic theory (weights)), 17B55. arXiv math.RT. Level 4: research. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#4285. MSC 17B10 (Representations of Lie algebras and Lie superalgebras, algebraic theory (weights)), 17B55. arXiv math.RT. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** Fix a finite-dimensional complex semisimple Lie algebra 𝔤 with Cartan subalgebra 𝔥 and positive nilpotent subalgebra 𝔫. Category O consists of the finitely generated 𝔤-modules that are sums of 𝔥-weight spaces and on which 𝔫 acts locally finitely. Locally finitely means that every vector lies in a finite-dimensional 𝔫-submodule.
 
@@ -2744,7 +2744,7 @@
 
 **Remember:** Extending 𝔤\[t,t⁻¹\] by c and d = t∂<sub>t</sub> gives affine sl₂ roots ±α+nδ, nδ, turning Weyl–Kac into the triple product.
 
-*Makes the theorem clean to state or prove.* Rank \#5017. MSC 17B67 (Kac-Moody (super)algebras; extended affine Lie algebras; toroidal Lie algebras), 11P84, 17B10. arXiv math.RT, math.QA. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#2541. MSC 17B67 (Kac-Moody (super)algebras; extended affine Lie algebras; toroidal Lie algebras), 11P84, 17B10. arXiv math.RT, math.QA. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** Let 𝔤 be a simple complex Lie algebra, such as sl₂, the 2 × 2 complex matrices of trace 0. Its loop algebra is the space of Laurent polynomials in t with coefficients in 𝔤. The affine Lie algebra adds a central element c and the derivation d = t·d/dt, with \[a tᵐ, b tⁿ\] = \[a, b\] tᵐ⁺ⁿ plus m⟨a, b⟩c when m + n = 0, where ⟨a, b⟩ is the invariant form of 𝔤. Its roots are the nonzero joint eigenvalues of d and of the diagonal matrices. For sl₂ with roots ±α they are ±α + nδ for all integers n and nδ for n ≠ 0, where δ records the power of t.
 
@@ -2763,7 +2763,7 @@
 
 **Remember:** Modding V by residues of (1+z)ʰY(a,z)b/z² yields an associative algebra A(V) whose modules match lowest VOA spaces.
 
-*Makes the theorem clean to state or prove.* Rank \#5852. MSC 17B69 (Vertex operators; vertex operator algebras and related structures), 81T40. arXiv math.QA, math.RA. Level 4: research. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#8160. MSC 17B69 (Vertex operators; vertex operator algebras and related structures), 81T40. arXiv math.QA, math.RA. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Zhu’s algebra of a vertex operator algebra V is V modulo the span of all residues of F(z)/z², with product the class of the residue of F(z)/z. Here F(z) = (1+z)ʰY(a,z)b for a state a of weight h and any state b. Zhu’s algebra acts on the degree-zero space of every graded module through the zero modes of the fields (our own).
 
@@ -2782,7 +2782,7 @@
 
 **Remember:** Central extensions of a perfect algebra are universal when H¹ = H² = 0, pinning down the Virasoro algebra.
 
-*True by definition.* Rank \#7466. MSC 17B56 (Cohomology of Lie (super)algebras), 17B68. arXiv math.RT, math.RA. Level 4: research. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#9490. MSC 17B56 (Cohomology of Lie (super)algebras), 17B68. arXiv math.RT, math.RA. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** A central extension of a Lie algebra 𝔤 is a surjection 𝔢 → 𝔤 of Lie algebras whose kernel lies in the centre of 𝔢. It is universal if it maps uniquely to every other central extension of 𝔤.
 
@@ -2802,7 +2802,7 @@
 
 **Remember:** Splitting a metric Lie algebra into two isotropic subalgebras (𝔤,𝔤\*) makes Lie bialgebra duality a trivial swap.
 
-*True by definition.* Rank \#8415. MSC 17B62 (Lie bialgebras; Lie coalgebras). arXiv math.RA. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#13267. MSC 17B62 (Lie bialgebras; Lie coalgebras). arXiv math.RA. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Manin triple is a Lie algebra with a nondegenerate symmetric bilinear form B that is invariant, B(\[x,y\],z) = B(x,\[y,z\]), and two Lie subalgebras. The two subalgebras are complementary as vector spaces, and B vanishes on each of them.
 
@@ -2818,7 +2818,7 @@
 
 **Remember:** First-order bracket deformations μ + tφ mod basis change are H²(𝔤,𝔤), so Whitehead's H² = 0 forces rigidity.
 
-*True by definition.* Rank \#10037. MSC 17B56 (Cohomology of Lie (super)algebras), 17B20. arXiv math.RA, math.RT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#11619. MSC 17B56 (Cohomology of Lie (super)algebras), 17B20. arXiv math.RA, math.RT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A first-order deformation of a Lie bracket μ on 𝔤 is a Lie bracket μ + tφ over k\[t\]/(t²). Jacobi for it says exactly that φ is a two-cocycle with adjoint coefficients. A basis change equal to the identity modulo t changes φ by a coboundary, so H²(𝔤,𝔤) classifies first-order deformations up to such changes (our own).
 
@@ -2836,7 +2836,7 @@
 
 **Remember:** Modding Hochschild chains by cyclic shifts matches trace symmetry, making HC<sub>n−1</sub>(A) primitive in H<sub>n</sub>(𝔤𝔩(A)).
 
-*Makes the theorem clean to state or prove.* Rank \#10082. MSC 17B56 (Cohomology of Lie (super)algebras), 19D55. arXiv math.KT, math.RA. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#10841. MSC 17B56 (Cohomology of Lie (super)algebras), 19D55. arXiv math.KT, math.RA. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Let A be a unital algebra over a field of characteristic zero. Its cyclic homology HC\*(A) is the homology of the Hochschild complex, with A⊗⁽ⁿ⁺¹⁾ in degree n, after identifying each tensor with its cyclic rotation times (−1)ⁿ (our own). Here 𝔤𝔩(A) is the union of the matrix Lie algebras 𝔤𝔩ₙ(A) under upper-left block inclusions (our own).
 
@@ -2854,7 +2854,7 @@
 
 **Remember:** Requiring tr(ad x) = 0 makes the top exterior power trivial, giving Lie cohomology Poincaré duality.
 
-*Rules out counterexamples.* Rank \#10124. MSC 17B56 (Cohomology of Lie (super)algebras), 17B30. arXiv math.RA, math.RT. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#12056. MSC 17B56 (Cohomology of Lie (super)algebras), 17B30. arXiv math.RA, math.RT. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A finite-dimensional Lie algebra 𝔤 of dimension d is unimodular if tr(ad x) = 0 for every x, where ad x is the map y ↦ \[x,y\]. Equivalently, 𝔤 acts trivially on the top exterior power Λᵈ𝔤 (our own).
 
@@ -2870,7 +2870,7 @@
 
 **Remember:** A rank-2 flat bundle with ∇: L ≃ (E/L)⊗K becomes ∂² − q and describes the critical-level center of affine sl₂.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10624. MSC 17B67 (Kac-Moody (super)algebras; extended affine Lie algebras; toroidal Lie algebras), 14D24, 34M03. arXiv math.QA, math.AG. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10935. MSC 17B67 (Kac-Moody (super)algebras; extended affine Lie algebras; toroidal Lie algebras), 14D24, 34M03. arXiv math.QA, math.AG. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An SL₂-oper on a complex curve has three parts: a vector bundle E of rank 2 with a fixed trivialisation of its determinant; a connection ∇ on E, a rule for differentiating sections, that respects the trivialisation; and a line subbundle L that ∇ moves as far as it can. This means that the map from L to (E/L) ⊗ K that sends s to ∇s modulo L is an isomorphism, where K is the bundle of 1-forms. On a disc with coordinate t, write ∂ = d/dt.
 
@@ -2889,7 +2889,7 @@
 
 **Remember:** Compatible 𝔤 and maximal compact K actions define (𝔤,K)-cohomology as Extⁿ(ℂ,V), enforcing Wigner's lemma.
 
-*True by definition.* Rank \#11212. MSC 17B15 (Representations of Lie algebras and Lie superalgebras, analytic theory), 17B56, 22E47. arXiv math.RT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#11943. MSC 17B15 (Representations of Lie algebras and Lie superalgebras, analytic theory), 17B56, 22E47. arXiv math.RT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Let G be a connected real reductive group with maximal compact subgroup K and complexified Lie algebra 𝔤. A (𝔤,K)-module is a vector space with compatible actions of 𝔤 and K. The (𝔤,K)-cohomology Hⁿ(𝔤,K;V) is Extⁿ from the trivial module to V in the category of (𝔤,K)-modules.
 
@@ -2907,7 +2907,7 @@
 
 **Remember:** Shifting Weyl action to w·λ = w(λ+ρ)−ρ writes every Levi weight in nilradical cohomology H<sup>q</sup>(𝔲,V(λ)) as w⁻¹·λ.
 
-*Makes the theorem clean to state or prove.* Rank \#11666. MSC 17B56 (Cohomology of Lie (super)algebras), 17B10. arXiv math.RT. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#12692. MSC 17B56 (Cohomology of Lie (super)algebras), 17B10. arXiv math.RT. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The dot action of the Weyl group W on weights is w·λ = w(λ+ρ) − ρ, where ρ is half the sum of the positive roots. Fix a parabolic subalgebra of a complex semisimple Lie algebra 𝔤 containing the positive root spaces, with Levi factor 𝔩 and nilradical 𝔲. Then Wᴾ is the set of minimal-length representatives of the cosets wWₗ, where Wₗ is the Weyl group of 𝔩.
 
@@ -2925,7 +2925,7 @@
 
 **Remember:** A degree −1 operator Δ of order ≤ 2 makes its derivation defect a Leibniz antibracket (and BV when Δ² = 0).
 
-*True by definition.* Rank \#11694. MSC 17B63 (Poisson algebras), 81T70. arXiv math.QA, math-ph. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#12813. MSC 17B63 (Poisson algebras), 81T70. arXiv math.QA, math-ph. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let A be a graded commutative algebra with an operator Δ of degree −1 and Δ(1) = 0, and write L<sub>a</sub> for multiplication by a. The antibracket (a,b) = (−1)<sup>\|a\|</sup>\[\[Δ,L<sub>a</sub>\],L<sub>b</sub>\](1), with graded commutators, measures how far Δ is from a derivation. Δ has order at most two when \[\[\[Δ,L<sub>a</sub>\],L<sub>b</sub>\],L<sub>c</sub>\] = 0 for all a, b, c.
 
@@ -2943,7 +2943,7 @@
 
 **Remember:** Allowing higher multilinear components Fₙ lets every L∞ quasi-isomorphism invert directly up to homotopy.
 
-*Makes the theorem clean to state or prove.* Rank \#12089. MSC 17B55 (Homological methods in Lie (super)algebras), 53D55. arXiv math.QA. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#11397. MSC 17B55 (Homological methods in Lie (super)algebras), 53D55. arXiv math.QA. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** An L∞ morphism in characteristic zero is a sequence of multilinear maps Fₙ with n inputs, n ≥ 1, compatible with all the brackets. Equivalently, it is one map of the symmetric coalgebras that commutes with the codifferentials. It is a quasi-isomorphism if its linear component F₁ induces an isomorphism on cohomology.
 
@@ -2963,7 +2963,7 @@
 
 **Remember:** Taking X<sub>V</sub> = Spec<sub>red</sub>(V/C₂(V)) makes finite-dimensionality of R<sub>V</sub> equivalent to X<sub>V</sub> being a single point.
 
-*True by definition.* Rank \#12111. MSC 17B69 (Vertex operators; vertex operator algebras and related structures), 81T40. arXiv math.QA, math.RT. Level 4: research. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#13291. MSC 17B69 (Vertex operators; vertex operator algebras and related structures), 81T40. arXiv math.QA, math.RT. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a vertex operator algebra V, C₂(V) is spanned by all products a(−2)b, and R<sub>V</sub> = V/C₂(V) is a commutative algebra under a·b = a(−1)b. The associated variety X<sub>V</sub> is the reduced spectrum of R<sub>V</sub>. V is C₂-cofinite when R<sub>V</sub> is finite-dimensional.
 
@@ -2981,7 +2981,7 @@
 
 **Remember:** Calling B: H → G Rota–Baxter when its graph is a subgroup of G ⋉ H differentiates straight to a Lie subalgebra.
 
-*True by definition.* Rank \#13213. MSC 17B38 (Yang-Baxter equations and Rota-Baxter operators). arXiv math.RA. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#13126. MSC 17B38 (Yang-Baxter equations and Rota-Baxter operators). arXiv math.RA. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let a Lie group G act smoothly by automorphisms on a Lie group H. A smooth map B: H → G is a relative Rota–Baxter operator if its graph {(B(h),h)} is a Lie subgroup of G ⋉ H. A linear map 𝔥 → 𝔤 of their Lie algebras is such an operator if its graph is a Lie subalgebra of 𝔤 ⋉ 𝔥 (our own).
 
@@ -2999,7 +2999,7 @@
 
 **Remember:** Prime nondegenerate Jordan algebras are Hermitian, Clifford, or 27D Albert—never infinite exceptional.
 
-*Rules out counterexamples.* Rank \#1109. MSC 17C10 (Structure theory for Jordan algebras), 17C20. arXiv math.RA. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#3197. MSC 17C10 (Structure theory for Jordan algebras), 17C20. arXiv math.RA. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Jordan algebra is prime if no two nonzero ideals have zero product (or quadratic product U<sub>I</sub>(K) = 0), and nondegenerate if it has no nonzero absolute zero divisors z with Q(z) = 0.
 
@@ -3018,7 +3018,7 @@
 
 **Remember:** Imposing ‖a²‖ = ‖a‖² ≤ ‖a² + b²‖ on a real Jordan Banach algebra yields a spectral theorem and Gelfand–Naimark splitting.
 
-*True by definition.* Rank \#4393. MSC 17C65 (Jordan structures on Banach spaces and algebras), 46H70. arXiv math.OA, math.FA. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#5033. MSC 17C65 (Jordan structures on Banach spaces and algebras), 46H70. arXiv math.OA, math.FA. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A JB-algebra (Alfsen–Shultz–Størmer 1978) is a real Jordan Banach algebra obeying ‖a ∘ b‖ ≤ ‖a‖‖b‖, ‖a²‖ = ‖a‖², and ‖a²‖ ≤ ‖a² + b²‖; a JC-algebra is a norm-closed Jordan algebra of self-adjoint Hilbert-space operators.
 
@@ -3036,7 +3036,7 @@
 
 **Remember:** The Jordan Cayley transform C(z) = i(1+z)(1−z)⁻¹ maps the spectral unit ball onto the tube domain E + iC.
 
-*True by definition.* Rank \#5066. MSC 17C36 (Associated manifolds of Jordan algebras), 32M15. arXiv math.CV, math.DG. Level 4: research. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#9875. MSC 17C36 (Associated manifolds of Jordan algebras), 32M15. arXiv math.CV, math.DG. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In the complexification E\_ℂ = E + iE of a Euclidean Jordan algebra E with symmetric cone C, the tube domain is T = E + iC and the bounded symmetric domain is the open unit ball D = {a ∈ E\_ℂ : ‖a‖ &lt; 1} for the spectral norm.
 
@@ -3054,7 +3054,7 @@
 
 **Remember:** Imposing ‖{a, a\*, a}‖ = ‖a‖³ defines JB\*-algebras and (via triples) classifies Banach bounded symmetric domains.
 
-*True by definition.* Rank \#5898. MSC 17C65 (Jordan structures on Banach spaces and algebras), 32M15, 46K70. arXiv math.OA, math.CV. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#12312. MSC 17C65 (Jordan structures on Banach spaces and algebras), 32M15, 46K70. arXiv math.OA, math.CV. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A JB\*-algebra (Jordan C\*-algebra, Kaplansky 1976) is a complex Jordan Banach algebra with involution a ↦ a\* obeying ‖a ∘ b‖ ≤ ‖a‖‖b‖, ‖a\*‖ = ‖a‖, and the triple C\*-identity ‖{a, a\*, a}‖ = ‖a‖³.
 
@@ -3073,7 +3073,7 @@
 
 **Remember:** Calling z an absolute zero divisor when Q(z) = 0 defines the McCrimmon radical, whose quotient is nondegenerate.
 
-*Rules out counterexamples.* Rank \#6788. MSC 17C17 (Radicals in Jordan algebras), 17C10. arXiv math.RA. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#13287. MSC 17C17 (Radicals in Jordan algebras), 17C10. arXiv math.RA. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In a quadratic Jordan algebra J, an element z is an absolute zero divisor if Q(z) = 0; J is nondegenerate if it has no nonzero absolute zero divisors. The McCrimmon radical Rad(J) is the smallest ideal with nondegenerate quotient.
 
@@ -3091,7 +3091,7 @@
 
 **Remember:** Uniqueness of the split Albert algebra over F̄ makes Galois descent classify all Albert algebras over F by H¹(F, F<sub>4</sub>).
 
-*Makes the theorem clean to state or prove.* Rank \#6837. MSC 17C40 (Exceptional Jordan structures), 20G10. arXiv math.RA, math.NT. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#7318. MSC 17C40 (Exceptional Jordan structures), 20G10. arXiv math.RA, math.NT. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** An Albert algebra over an arbitrary field F is a 27-dimensional exceptional central simple Jordan algebra whose scalar extension to an algebraic closure F̄ is isomorphic to the unique split Albert algebra H<sub>3</sub>(𝕆<sub>s</sub>).
 
@@ -3109,7 +3109,7 @@
 
 **Remember:** Supercommuting graded Jordan algebras feed into KKT to classify all finite-dimensional simple Jordan superalgebras (Kac).
 
-*True by definition.* Rank \#7523. MSC 17C70 (Super structures), 17B70. arXiv math.RA. Level 4: research. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#7564. MSC 17C70 (Super structures), 17B70. arXiv math.RA. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Jordan superalgebra is a ℤ<sub>2</sub>-graded supercommutative algebra J = J<sub>0</sub> ⊕ J<sub>1</sub> obeying the super-Jordan identity; any associative superalgebra yields a special Jordan superalgebra under {x, y} = xy + (−1)<sup>\|x\|\|y\|</sup> yx.
 
@@ -3127,7 +3127,7 @@
 
 **Remember:** Demanding a predual on a JB-algebra gives JBW-algebras, whose factors are all JW-factors except H<sub>3</sub>(𝕆) and spin factors.
 
-*True by definition.* Rank \#8468. MSC 17C65 (Jordan structures on Banach spaces and algebras), 46L10. arXiv math.OA. Level 4: research. Mechanism: Test Against Probes.
+*True by definition.* Rank \#13407. MSC 17C65 (Jordan structures on Banach spaces and algebras), 46L10. arXiv math.OA. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** A JBW-algebra is a JB-algebra that is the Banach-space dual of a predual space (equivalently, every norm-bounded increasing net has a least upper bound and normal positive functionals separate points).
 
@@ -3145,7 +3145,7 @@
 
 **Remember:** Involutive algebras obeying Allison's triple law generalize Jordan algebras to build 5-graded Lie algebras.
 
-*True by definition.* Rank \#8519. MSC 17C50 (Jordan structures associated with other structures), 17B25. arXiv math.RA. Level 4: research. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#12562. MSC 17C50 (Jordan structures associated with other structures), 17B25. arXiv math.RA. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A structurable algebra is a unital nonassociative algebra A with an involution x ↦ x̄ whose triple operators V<sub>x,y</sub>z = (xȳ)z + (zȳ)x − (zx̄)y satisfy \[V<sub>x,y</sub>, V<sub>z,w</sub>\] = V\_{V<sub>x,y</sub>z, w} − V\_{z, V<sub>y,x</sub>w}.
 
@@ -3163,7 +3163,7 @@
 
 **Remember:** Placing a Jordan algebra J into the 3-graded Lie algebra J ⊕ str(J) ⊕ J turns Jordan structure into Lie theory.
 
-*Makes the theorem clean to state or prove.* Rank \#9301. MSC 17C50 (Jordan structures associated with other structures), 17B60. arXiv math.RA, math.RT. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#12276. MSC 17C50 (Jordan structures associated with other structures), 17B60. arXiv math.RA, math.RT. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** Given a Jordan algebra J, the Kantor–Koecher–Tits (TKK) construction equips the 3-graded vector space 𝔎(J) = J₋₁ ⊕ str(J) ⊕ J₊₁ (two copies of J plus its structure Lie algebra of multiplications and inner derivations) with a Lie bracket.
 
@@ -3182,7 +3182,7 @@
 
 **Remember:** Generating inner automorphisms by symmetries Q(1 − 2p) makes any two projections in a JBW factor comparable.
 
-*True by definition.* Rank \#10668. MSC 17C27 (Idempotents, Peirce decompositions), 17C65. arXiv math.OA, math.RA. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#13520. MSC 17C27 (Idempotents, Peirce decompositions), 17C65. arXiv math.OA, math.RA. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a projection (idempotent) p in a Jordan operator algebra M, the reflection s = 1 − 2p satisfies s² = 1 and defines a period-2 automorphism Q(1 − 2p) of M. Inner automorphisms are generated by these symmetries.
 
@@ -3200,7 +3200,7 @@
 
 **Remember:** Doubling a Poisson algebra into even and odd copies using its product and bracket builds a Jordan superalgebra.
 
-*True by definition.* Rank \#10711. MSC 17C50 (Jordan structures associated with other structures), 17C70, 17B63. arXiv math.RA, math.QA. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#13204. MSC 17C50 (Jordan structures associated with other structures), 17C70, 17B63. arXiv math.RA, math.QA. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Given a Poisson algebra P with commutative product · and Poisson bracket {⋅, ⋅}, its Kantor double is the Jordan superalgebra J(P) = P ⊕ P̄ (even copy P, odd copy P̄) where even×even and even×odd use · while odd×odd uses {⋅, ⋅}.
 
@@ -3218,7 +3218,7 @@
 
 **Remember:** Axiomatizing U(U(x)y) = U(x)U(y)U(x) works in char 2 and makes U(x)y invertible whenever U(x) and U(y) are.
 
-*True by definition.* Rank \#12355. MSC 17C05 (Identities and free Jordan structures). arXiv math.RA. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#13530. MSC 17C05 (Identities and free Jordan structures). arXiv math.RA. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A unital quadratic Jordan algebra is a module with a linear operator U(x) for each element x, quadratic in x, with U(1) the identity. Its axioms include the fundamental identity U(U(x)y) = U(x)U(y)U(x). An element x is invertible when U(x) is an invertible linear map.
 
@@ -3236,7 +3236,7 @@
 
 **Remember:** Pairing opposite spaces via {abc} = abc + cba accommodates m×n and n×m matrices where binary squaring fails.
 
-*Makes the theorem clean to state or prove.* Rank \#12902. MSC 17C50 (Jordan structures associated with other structures). arXiv math.RA. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#13307. MSC 17C50 (Jordan structures associated with other structures). arXiv math.RA. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Jordan pair is two vector spaces, each with a trilinear product {abc}. In each product, a, c and the output lie in one space, and the middle input b lies in the other. Each product is symmetric in a and c, and the operators D(a,b)c = {abc} satisfy \[D(a,b),D(x,y)\] = D({abx},y) − D(x,{bay}).
 
@@ -3254,7 +3254,7 @@
 
 **Remember:** Affine vector fields u ◃ v = vʲ ∂<sub>j</sub> uⁱ ∂<sub>i</sub> form a pre-Lie algebra dual to the Connes–Kreimer Hopf algebra.
 
-*True by definition.* Rank \#5939. MSC 17D25 (Lie-admissible algebras), 16T05, 65L06. arXiv math.RA, math.NA. Level 4: research. Mechanism: Test Against Probes.
+*True by definition.* Rank \#11196. MSC 17D25 (Lie-admissible algebras), 16T05, 65L06. arXiv math.RA, math.NA. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** On an open subset of ℝⁿ (or a manifold with a flat torsion-free affine connection ∇), the product u ◃ v = ∇<sub>v</sub> u = vʲ (∂uⁱ/∂xʲ) ∂<sub>i</sub> defines a pre-Lie algebra on vector fields whose universal map from rooted trees evaluates Butcher's elementary differentials.
 
@@ -3272,7 +3272,7 @@
 
 **Remember:** Twisting associativity to α(x)(yz) = (xy)α(z) makes commutators Hom-Lie algebras, recovering classical ones as q → 1.
 
-*True by definition. Confidence: medium.* Rank \#12615. MSC 17D30 ((non-Lie) Hom algebras and topics), 17B61. arXiv math.RA, math.QA. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*True by definition. Confidence: medium.* Rank \#13266. MSC 17D30 ((non-Lie) Hom algebras and topics), 17B61. arXiv math.RA, math.QA. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A Hom-associative algebra (Makhlouf–Silvestrov) is a space A with bilinear product and linear twisting map α satisfying α(x)(yz) = (xy)α(z); Yau twisting constructs one from any associative algebra and endomorphism α by setting x ∗\_α y = α(xy). Analogous α-twists define Hom-alternative and Hom-Jordan algebras as q-analogs returning to classical algebras when α = id.
 

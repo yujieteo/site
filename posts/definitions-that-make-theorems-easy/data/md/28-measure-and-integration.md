@@ -2,7 +2,7 @@
 
 **Remember:** Covering a set by countable intervals of total length &lt; ε defines measure zero and pins down Riemann integrability.
 
-*Makes the theorem clean to state or prove.* Rank \#794. MSC 28A12 (Contents, measures, outer measures, capacities), 26A42. arXiv math.CA. Level 1: early undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#756. MSC 28A12 (Contents, measures, outer measures, capacities), 26A42. arXiv math.CA. Level 1: early undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A set of real numbers has measure zero if, for every ε &gt; 0, countably many intervals with total length less than ε cover it.
 
@@ -18,7 +18,7 @@
 
 **Remember:** Restricting length to a σ-algebra dodges Vitali sets so countable additivity and shift invariance coexist.
 
-*Rules out counterexamples.* Rank \#1119. MSC 28A12 (Contents, measures, outer measures, capacities), 28A05. arXiv math.CA. Level 1: early undergraduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#1794. MSC 28A12 (Contents, measures, outer measures, capacities), 28A05. arXiv math.CA. Level 1: early undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A measure assigns values in \[0, ∞\] only to the sets of a σ-algebra, a family closed under complements and countable unions. It adds the values of every countable disjoint family. Translation invariance means each translate of a measurable set is measurable with the same measure (our own).
 
@@ -36,7 +36,7 @@
 
 **Remember:** Giving every singleton mass 1 turns infinite sums into Lebesgue integrals, unifying series and integration.
 
-*Makes the theorem clean to state or prove.* Rank \#11311. MSC 28A25 (Integration with respect to measures and other set functions), 28A12. arXiv math.CA. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#7125. MSC 28A25 (Integration with respect to measures and other set functions), 28A12. arXiv math.CA. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Counting measure on ℕ gives a finite set its number of elements and an infinite set measure ∞. Each singleton thus has mass one.
 
@@ -52,7 +52,7 @@
 
 **Remember:** Defining ∫f as the supremum of simple-function integrals below f makes Monotone and Dominated Convergence direct.
 
-*Makes the theorem clean to state or prove.* Rank \#7. MSC 28A25 (Integration with respect to measures and other set functions), 28A20. arXiv math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#56. MSC 28A25 (Integration with respect to measures and other set functions), 28A20. arXiv math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A simple function takes finitely many values, and its integral is the sum of each value times the measure of its level set. The Lebesgue integral of a nonnegative measurable f is the supremum of the integrals of simple functions s with 0 ≤ s ≤ f. For an integrable real function, subtract the integral of its negative part from that of its positive part (our own).
 
@@ -71,7 +71,7 @@
 
 **Remember:** Summing over countable disjoint unions forces μ(⋃ Aₙ) = lim μ(Aₙ) for increasing sets via telescoping rings.
 
-*True by definition.* Rank \#30. MSC 28A12 (Contents, measures, outer measures, capacities), 60A05. arXiv math.CA, math.PR. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#435. MSC 28A12 (Contents, measures, outer measures, capacities), 60A05. arXiv math.CA, math.PR. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A measure gives measurable sets values in \[0, ∞\], gives ∅ zero, and is countably additive: the value of a countable disjoint union is the sum of the values of its pieces.
 
@@ -87,7 +87,7 @@
 
 **Remember:** Identifying functions equal almost everywhere turns (∫\|f\|ᵖ)<sup>(1/p)</sup> from a seminorm into a complete Banach norm.
 
-*Rules out counterexamples.* Rank \#45. MSC 28A25 (Integration with respect to measures and other set functions), 46E30. arXiv math.CA, math.FA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#255. MSC 28A25 (Integration with respect to measures and other set functions), 46E30. arXiv math.CA, math.FA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For 1 ≤ p &lt; ∞, the space Lᵖ(X, μ) consists of equivalence classes of measurable functions with ∫\|f\|ᵖ dμ &lt; ∞, identifying functions that agree almost everywhere, equipped with ‖f‖ₚ = (∫\|f\|ᵖ dμ)<sup>(1/p)</sup>. For p = ∞, ‖f‖∞ is the essential supremum.
 
@@ -106,7 +106,7 @@
 
 **Remember:** Calling E measurable when μ\*(A) = μ\*(A∩E) + μ\*(A∖E) for all A automatically yields a σ-algebra and a measure.
 
-*True by definition.* Rank \#160. MSC 28A12 (Contents, measures, outer measures, capacities), 28A05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#304. MSC 28A12 (Contents, measures, outer measures, capacities), 28A05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** Let μ\* be an outer measure on X, a monotone and countably subadditive size function on all subsets with μ\*(∅) = 0. A set E is Carathéodory measurable when μ\*(A) = μ\*(A ∩ E) + μ\*(A ∖ E) for every subset A of X.
 
@@ -124,7 +124,7 @@
 
 **Remember:** Covering a space by countably many finite-measure sets rules out pathological fibers so iterated integrals match.
 
-*Rules out counterexamples.* Rank \#306. MSC 28A35 (Measures and integrals in product spaces), 28A12. arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#766. MSC 28A35 (Measures and integrals in product spaces), 28A12. arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A measure space is σ-finite when it is a countable union of sets of finite measure.
 
@@ -140,7 +140,7 @@
 
 **Remember:** Defining σ(𝒢) as the intersection of all σ-algebras containing 𝒢 lets generators alone test measurability.
 
-*True by definition.* Rank \#436. MSC 28A05 (Classes of sets (Borel fields, σ-rings, etc.), measurable sets, Suslin sets, analytic sets), 28A20. arXiv math.CA, math.PR. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#875. MSC 28A05 (Classes of sets (Borel fields, σ-rings, etc.), measurable sets, Suslin sets, analytic sets), 28A20. arXiv math.CA, math.PR. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** The σ-algebra generated by a family 𝒢 is the smallest σ-algebra containing 𝒢, namely the intersection of all σ-algebras that contain it. So every σ-algebra that contains 𝒢 contains the σ-algebra it generates.
 
@@ -156,7 +156,7 @@
 
 **Remember:** Agreement sets form a Dynkin system, so matching on an intersection-closed π-system forces equality everywhere.
 
-*Makes the theorem clean to state or prove.* Rank \#468. MSC 28A05 (Classes of sets (Borel fields, σ-rings, etc.), measurable sets, Suslin sets, analytic sets), 28A12. arXiv math.CA, math.PR. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#1842. MSC 28A05 (Classes of sets (Borel fields, σ-rings, etc.), measurable sets, Suslin sets, analytic sets), 28A12. arXiv math.CA, math.PR. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A Dynkin system on Ω is a family of subsets containing Ω, closed under differences of nested members and under increasing countable unions. A π-system is a nonempty family of subsets closed under pairwise intersections.
 
@@ -174,7 +174,7 @@
 
 **Remember:** Requiring ∫\|f\| &lt; ∞ on a σ-finite product stops ∞ − ∞ cancellation so both iterated integrals exist and agree.
 
-*Rules out counterexamples.* Rank \#495. MSC 28A35 (Measures and integrals in product spaces), 28A25. arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#73. MSC 28A35 (Measures and integrals in product spaces), 28A25. arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A real measurable function is integrable when its absolute value has finite integral, so its positive and negative parts both have finite integrals. A measure space is σ-finite if countably many sets of finite measure cover it.
 
@@ -190,7 +190,7 @@
 
 **Remember:** Requiring mean deviation (1/\|B\|)∫<sub>B</sub> \|f(y)−f(x)\| dy → 0 instead of continuity holds a.e. for every L¹ function.
 
-*Makes the theorem clean to state or prove.* Rank \#654. MSC 28A15 (Abstract differentiation theory, differentiation of set functions), 28A25. arXiv math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#1402. MSC 28A15 (Abstract differentiation theory, differentiation of set functions), 28A25. arXiv math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** For a locally integrable function f on ℝᵈ, a point x is a Lebesgue point of f if lim<sub>r→0+</sub> (1/λ(B(x, r))) ∫<sub>B(x, r)</sub> \|f(y) − f(x)\| dy = 0.
 
@@ -209,7 +209,7 @@
 
 **Remember:** When finite ν vanishes on μ-null sets, continuity from above upgrades null-set control to uniform ε-δ control.
 
-*Rules out counterexamples.* Rank \#920. MSC 28A12 (Contents, measures, outer measures, capacities). arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#1606. MSC 28A12 (Contents, measures, outer measures, capacities). arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A finite measure ν is absolutely continuous with respect to μ if it vanishes on every measurable set of μ-mass zero.
 
@@ -225,7 +225,7 @@
 
 **Remember:** Requiring countable additivity on the starting algebra keeps the outer-cover infimum from shrinking a premeasure.
 
-*Rules out counterexamples.* Rank \#1297. MSC 28A12 (Contents, measures, outer measures, capacities). arXiv math.CA. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*Rules out counterexamples.* Rank \#2002. MSC 28A12 (Contents, measures, outer measures, capacities). arXiv math.CA. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A premeasure on an algebra of sets, a family closed under complements and finite unions, takes values in \[0, ∞\] and gives ∅ zero. It adds the values of countably many disjoint sets whenever their union lies in the algebra.
 
@@ -241,7 +241,7 @@
 
 **Remember:** Testing {f &gt; q} over rational q turns pointwise suprema and limits into countable operations in the σ-algebra.
 
-*True by definition.* Rank \#1621. MSC 28A20 (Measurable and nonmeasurable functions, sequences of measurable functions, modes of convergence). arXiv math.CA. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
+*True by definition.* Rank \#2092. MSC 28A20 (Measurable and nonmeasurable functions, sequences of measurable functions, modes of convergence). arXiv math.CA. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A real function on a measurable space is measurable if, for every rational q, the set where it exceeds q is measurable.
 
@@ -257,7 +257,7 @@
 
 **Remember:** Picking disjoint balls whose 5-fold dilates cover the union reduces overlapping-ball geometry to disjoint volumes.
 
-*Makes the theorem clean to state or prove.* Rank \#2019. MSC 28A15 (Abstract differentiation theory, differentiation of set functions), 28A12. arXiv math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#2126. MSC 28A15 (Abstract differentiation theory, differentiation of set functions), 28A12. arXiv math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A family of balls in ℝᵈ covers a set E in the sense of Vitali if every point of E lies in arbitrarily small balls from the family. The Vitali covering lemma extracts from any bounded-radius ball collection a pairwise disjoint subfamily whose concentric 5-fold dilates (3-fold in the finite case) cover the entire union.
 
@@ -276,7 +276,7 @@
 
 **Remember:** Putting μ⁺ and μ⁻ on disjoint measurable sets removes redundant positive mass, making μ = μ⁺ − μ⁻ unique.
 
-*Rules out counterexamples.* Rank \#2474. MSC 28A10 (Real- or complex-valued set functions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#3328. MSC 28A10 (Real- or complex-valued set functions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A Jordan decomposition writes a signed measure μ as μ⁺ − μ⁻, where μ⁺ and μ⁻ are positive measures that are mutually singular: they live on disjoint measurable sets, each zero outside its own set.
 
@@ -294,7 +294,7 @@
 
 **Remember:** Lifting contractions to F(A) = ⋃ fᵢ(A) on compact sets makes the unique fractal attractor a Banach fixed point.
 
-*True by definition.* Rank \#3126. MSC 28A80 (Fractals), 28A78, 31E05. arXiv math.DS, math.MG. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#1087. MSC 28A80 (Fractals), 28A78, 31E05. arXiv math.DS, math.MG. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** An iterated function system on a complete metric space X is a finite family of contractions f₁, …, fₘ : X → X. Its Hutchinson operator sends each nonempty compact set A ⊂ X to F(A) = ⋃ᵢ₌₁ᵐ fᵢ(A) in the space of nonempty compact subsets with the Hausdorff metric.
 
@@ -313,7 +313,7 @@
 
 **Remember:** Replacing finite covers by countable interval covers lets ε/2ⁿ covers shrink every countable set to measure 0.
 
-*True by definition.* Rank \#3885. MSC 28A12 (Contents, measures, outer measures, capacities). arXiv math.CA. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
+*True by definition.* Rank \#2473. MSC 28A12 (Contents, measures, outer measures, capacities). arXiv math.CA. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** Lebesgue outer measure on ℝ is the infimum of total lengths of countable interval covers, while Jordan outer content allows only finite covers. A bounded set is Jordan measurable when its outer content equals its inner content, the supremum of lengths of finite unions of intervals inside it (our own).
 
@@ -331,7 +331,7 @@
 
 **Remember:** Requiring additivity on positively separated sets makes every closed set—hence every Borel set—measurable.
 
-*Makes the theorem clean to state or prove.* Rank \#3992. MSC 28A12 (Contents, measures, outer measures, capacities), 28A78. arXiv math.CA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#2506. MSC 28A12 (Contents, measures, outer measures, capacities), 28A78. arXiv math.CA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An outer measure μ on a metric space is a metric outer measure when it adds exactly on sets at positive distance: μ(A ∪ B) = μ(A) + μ(B) whenever dist(A, B) &gt; 0.
 
@@ -349,7 +349,7 @@
 
 **Remember:** Giving (s, t\] mass g(t) − g(s) for right-continuous nondecreasing g avoids overlap and yields a unique measure.
 
-*Rules out counterexamples.* Rank \#4495. MSC 28A12 (Contents, measures, outer measures, capacities), 26A42. arXiv math.CA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#4345. MSC 28A12 (Contents, measures, outer measures, capacities), 26A42. arXiv math.CA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** For a nondecreasing function g on ℝ, give each bounded interval (s, t\] the mass g(t) − g(s). Require g to be right-continuous, so g(x) is the limit of g from the right, matching intervals that include their right endpoints.
 
@@ -365,7 +365,7 @@
 
 **Remember:** Requiring ∫<sub>E</sub> g dμ = ν(E) for every measurable E lets {g₁ &gt; g₂} test two densities and force g₁ = g₂ a.e.
 
-*Rules out counterexamples.* Rank \#5222. MSC 28A25 (Integration with respect to measures and other set functions), 28A12. arXiv math.CA. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*Rules out counterexamples.* Rank \#4908. MSC 28A25 (Integration with respect to measures and other set functions), 28A12. arXiv math.CA. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A density of a finite measure ν relative to μ is a nonnegative measurable function g with ∫<sub>E</sub> g dμ = ν(E) for every measurable set E.
 
@@ -381,7 +381,7 @@
 
 **Remember:** Taking lim log N(ε)/log(1/ε) for equal ε-boxes computes fractal scaling by grid counts without cover infima.
 
-*Makes the theorem clean to state or prove.* Rank \#5305. MSC 28A80 (Fractals), 28A78, 00A66. arXiv math.CA, math.MG. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#2570. MSC 28A80 (Fractals), 28A78, 00A66. arXiv math.CA, math.MG. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a bounded set S ⊂ ℝⁿ, let N(ε) be the minimum number of boxes of side length ε needed to cover S. The Minkowski–Bouligand (box-counting) dimension of S is dim<sub>box</sub>(S) = lim<sub>ε→0</sub> log N(ε) / log(1/ε) when this limit exists.
 
@@ -399,7 +399,7 @@
 
 **Remember:** Asking uniform convergence outside one set of measure &lt; ε makes a.e. convergence nearly uniform on finite spaces.
 
-*Makes the theorem clean to state or prove.* Rank \#6119. MSC 28A20 (Measurable and nonmeasurable functions, sequences of measurable functions, modes of convergence). arXiv math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#5376. MSC 28A20 (Measurable and nonmeasurable functions, sequences of measurable functions, modes of convergence). arXiv math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Convergence is almost uniform if, for every ε &gt; 0, convergence is uniform outside some measurable set of measure less than ε.
 
@@ -415,7 +415,7 @@
 
 **Remember:** Forbidding infinite values prevents ∞ − ∞ when adding signed measures, making them a total-variation Banach space.
 
-*Rules out counterexamples.* Rank \#6824. MSC 28A10 (Real- or complex-valued set functions), 46E27. arXiv math.CA, math.FA. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*Rules out counterexamples.* Rank \#1381. MSC 28A10 (Real- or complex-valued set functions), 46E27. arXiv math.CA, math.FA. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A finite signed measure is a countably additive set function on a σ-algebra with real values, possibly negative. An extended signed measure may also take +∞ or −∞ (not both), so the sum of two of them can meet ∞ − ∞.
 
@@ -431,7 +431,7 @@
 
 **Remember:** Making every subset of a null set measurable keeps any function measurable after null-set modifications.
 
-*Rules out counterexamples.* Rank \#8853. MSC 28A20 (Measurable and nonmeasurable functions, sequences of measurable functions, modes of convergence), 28A12. arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#2775. MSC 28A20 (Measurable and nonmeasurable functions, sequences of measurable functions, modes of convergence), 28A12. arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A measure is complete when every subset of a measurable set of measure zero is measurable.
 
@@ -449,7 +449,7 @@
 
 **Remember:** Uniqueness of shift-invariant Borel measure with unit-cube volume 1 forces rotations to preserve Lebesgue volume.
 
-*True by definition.* Rank \#9298. MSC 28A12 (Contents, measures, outer measures, capacities). arXiv math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6891. MSC 28A12 (Contents, measures, outer measures, capacities). arXiv math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Lebesgue measure on the Borel sets of ℝⁿ is the translation-invariant Borel measure that gives the unit cube volume one.
 
@@ -465,7 +465,7 @@
 
 **Remember:** Ignoring null sets defines ‖f‖∞ as the least a.e. bound, matching lim<sub>p→∞</sub> ‖f‖ₚ on every probability space.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#9892. MSC 28A25 (Integration with respect to measures and other set functions), 28A20. arXiv math.CA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples. Confidence: medium.* Rank \#2804. MSC 28A25 (Integration with respect to measures and other set functions), 28A20. arXiv math.CA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The essential supremum of \|f\| is the least M in \[0, ∞\] with \|f\| ≤ M almost everywhere, so it ignores sets of measure zero (our own). For finite p ≥ 1, the p-norm of f is (∫\|f\|ᵖ)<sup>(1/p)</sup>.
 
@@ -481,7 +481,7 @@
 
 **Remember:** Requiring preimages of Borel sets (not Lebesgue sets) lets continuous and Borel maps compose with measurable ones.
 
-*True by definition.* Rank \#12045. MSC 28A20 (Measurable and nonmeasurable functions, sequences of measurable functions, modes of convergence), 28A05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#436. MSC 28A20 (Measurable and nonmeasurable functions, sequences of measurable functions, modes of convergence), 28A05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A Lebesgue measurable function f : ℝ → ℂ pulls back each Borel set of ℂ to a Lebesgue measurable set. Only Borel sets are tested on the target, though the source allows all Lebesgue sets.
 
@@ -497,7 +497,7 @@
 
 **Remember:** A wandering set has pairwise disjoint iterates, so finite total measure rules them out and forces infinite return.
 
-*True by definition.* Rank \#2081. MSC 28D05 (Measure-preserving transformations), 37A05. arXiv math.DS. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#1636. MSC 28D05 (Measure-preserving transformations), 37A05. arXiv math.DS. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a measurable transformation T, a measurable set W is a wandering set if its preimages T⁻ⁿW (n ≥ 0) are pairwise disjoint. A system is conservative if every wandering set has measure zero.
 
@@ -516,7 +516,7 @@
 
 **Remember:** Summing diam(Uᵢ)ˢ over fine countable covers makes measure drop from ∞ to 0 at one unique critical exponent.
 
-*Makes the theorem clean to state or prove.* Rank \#379. MSC 28A78 (Hausdorff and packing measures), 28A80. arXiv math.CA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#1359. MSC 28A78 (Hausdorff and packing measures), 28A80. arXiv math.CA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** At exponent s ≥ 0, a countable cover by nonempty sets costs the sum of the s-th powers of their diameters, with 0⁰ = 1. The unnormalized Hausdorff measure at s is the limit, as δ → 0, of the infimum of costs over covers with diameters at most δ. The Hausdorff dimension is the infimum of the exponents s where this measure is zero.
 
@@ -532,7 +532,7 @@
 
 **Remember:** Putting mass ≥ 1 − ε on one compact set K for all measures prevents mass escape and forces weak limit points.
 
-*Makes the theorem clean to state or prove.* Rank \#793. MSC 28A33 (Spaces of measures, convergence of measures), 60B10, 46E27. arXiv math.PR, math.CA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#1068. MSC 28A33 (Spaces of measures, convergence of measures), 60B10, 46E27. arXiv math.PR, math.CA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A family Π of Borel probability measures on a metric space X is tight if for every ε &gt; 0 there exists a compact set K ⊂ X such that μ(X ∖ K) &lt; ε for every μ ∈ Π.
 
@@ -551,7 +551,7 @@
 
 **Remember:** Minimizing (∫ d(x, y)ᵖ dπ)<sup>(1/p)</sup> over couplings metrizes weak convergence together with p-th moments.
 
-*True by definition.* Rank \#1072. MSC 28A33 (Spaces of measures, convergence of measures), 49Q22, 60B10. arXiv math.PR, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#2906. MSC 28A33 (Spaces of measures, convergence of measures), 49Q22, 60B10. arXiv math.PR, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For Borel probabilities μ, ν with finite p-th moments (p ≥ 1) on a metric space (M, d), the p-Wasserstein distance is Wₚ(μ, ν) = inf (∫<sub>M×M</sub> d(x, y)ᵖ dπ(x, y))<sup>(1/p)</sup> over all couplings π with marginals μ and ν.
 
@@ -570,7 +570,7 @@
 
 **Remember:** Using a Polish Borel σ-algebra gives Borel isomorphism to ℝ, guaranteeing regular conditional probabilities.
 
-*Makes the theorem clean to state or prove.* Rank \#2315. MSC 28A05 (Classes of sets (Borel fields, σ-rings, etc.), measurable sets, Suslin sets, analytic sets), 60A10, 60B05. arXiv math.PR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#2660. MSC 28A05 (Classes of sets (Borel fields, σ-rings, etc.), measurable sets, Suslin sets, analytic sets), 60A10, 60B05. arXiv math.PR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A measurable space is standard Borel if its σ-algebra is the Borel σ-algebra of a Polish topology, one given by a complete separable metric. Given a sub-σ-algebra 𝒢, a regular conditional distribution chooses the conditional probabilities P(A \| 𝒢)(x) to be a probability measure in A for every x. A Markov kernel from X to Y is a measurable family of probabilities on Y, one for each point of X.
 
@@ -588,7 +588,7 @@
 
 **Remember:** Defining perimeter via the weak gradient of 1<sub>E</sub> ignores null holes and yields De Giorgi's rectifiable boundary.
 
-*Rules out counterexamples.* Rank \#2692. MSC 28A75 (Length, area, volume, other geometric measure theory). arXiv math.CA, math.MG. Level 3: graduate. Mechanism: Test Against Probes.
+*Rules out counterexamples.* Rank \#3952. MSC 28A75 (Length, area, volume, other geometric measure theory). arXiv math.CA, math.MG. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A set has finite perimeter if the distributional gradient of its indicator is a finite vector measure. The reduced boundary is where this gradient, divided by its total variation on shrinking centered balls, tends to a unit vector.
 
@@ -604,7 +604,7 @@
 
 **Remember:** Exhibiting a probability on E with μ(B(x, r)) ≤ Crˢ bounds every cover from below, giving ℋˢ(E) &gt; 0 at once.
 
-*True by definition.* Rank \#3341. MSC 28A78 (Hausdorff and packing measures). arXiv math.MG. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#4727. MSC 28A78 (Hausdorff and packing measures). arXiv math.MG. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** An s-Frostman probability on E is a Borel probability μ with μ(E) = 1 that puts little mass in small balls. Some finite C gives μ(B(x, r)) ≤ Crˢ for every center x and radius r &gt; 0 (our own).
 
@@ -620,7 +620,7 @@
 
 **Remember:** Defining \|μ\|(A) as sup ∑\|μ(Aᵢ)\| over finite partitions makes \|μ\| the smallest positive measure bounding \|μ(·)\|.
 
-*True by definition. Confidence: medium.* Rank \#4763. MSC 28A10 (Real- or complex-valued set functions), 28A25. arXiv math.CA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition. Confidence: medium.* Rank \#6058. MSC 28A10 (Real- or complex-valued set functions), 28A25. arXiv math.CA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The total variation \|μ\|(A) of a signed or complex measure μ is the supremum of ∑\|μ(Aᵢ)\| over finite measurable partitions A₁, …, Aₙ of A (our own).
 
@@ -636,7 +636,7 @@
 
 **Remember:** Setting (μ×ν)(E) = ∫ ν(Eₓ) dμ(x) makes Tonelli's iterated integral hold directly on indicators and simple maps.
 
-*True by definition.* Rank \#5565. MSC 28A35 (Measures and integrals in product spaces). arXiv math.CA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#6790. MSC 28A35 (Measures and integrals in product spaces). arXiv math.CA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For σ-finite measure spaces (X, μ) and (Y, ν), the product measure of a measurable set E ⊂ X × Y is ∫ ν(Eₓ) dμ(x). Here Eₓ = {y ∣ (x, y) ∈ E} is the section of E at x.
 
@@ -652,7 +652,7 @@
 
 **Remember:** Integrating tail measures ∫₀<sup>∞</sup> μ{f &gt; t} dt builds the integral from horizontal slices, giving layer-cake directly.
 
-*True by definition.* Rank \#7096. MSC 28A25 (Integration with respect to measures and other set functions), 26A42. arXiv math.CA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#1113. MSC 28A25 (Integration with respect to measures and other set functions), 26A42. arXiv math.CA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For a nonnegative measurable f, let F(t) = μ{x ∣ f(x) &gt; t}, the measure of the horizontal slice at height t. The Lebesgue integral ∫f dμ is defined as the improper Riemann integral of F over (0, ∞). To allow infinite values, take the supremum of ∫ₐᵇ min{F(t), M} dt over 0 &lt; a &lt; b &lt; ∞ and M &gt; 0 (our own).
 
@@ -668,7 +668,7 @@
 
 **Remember:** One nonempty open V with disjoint ψᵢ(V) ⊂ V controls overlaps so ∑ rᵢˢ = 1 gives exact Hausdorff dimension.
 
-*Rules out counterexamples.* Rank \#7185. MSC 28A80 (Fractals), 28A78. arXiv math.MG, math.CA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#11629. MSC 28A80 (Fractals), 28A78. arXiv math.MG, math.CA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An iterated function system of similitudes ψ₁, …, ψₘ on ℝⁿ with contraction ratios r₁, …, rₘ ∈ (0, 1) satisfies the open set condition if there exists a nonempty bounded open set V such that ψᵢ(V) ⊂ V for all i and the images ψ₁(V), …, ψₘ(V) are pairwise disjoint.
 
@@ -687,7 +687,7 @@
 
 **Remember:** Testing probabilities on bounded Lipschitz probes approximates closed indicators from above to bound lim sup μₙ(C).
 
-*True by definition.* Rank \#7847. MSC 28A33 (Spaces of measures, convergence of measures). arXiv math.PR, math.CA. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#6207. MSC 28A33 (Spaces of measures, convergence of measures). arXiv math.PR, math.CA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A bounded Lipschitz test is a bounded real function f on a metric space with \|f(x) − f(y)\| ≤ L·d(x, y) for some finite L.
 
@@ -703,7 +703,7 @@
 
 **Remember:** Splitting probability m into fiber laws mᵧ on φ⁻¹({y}) lets Jensen make fiber averaging an Lᵖ contraction.
 
-*True by definition.* Rank \#7939. MSC 28A50 (Integration and disintegration of measures). arXiv math.PR. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#8540. MSC 28A50 (Integration and disintegration of measures). arXiv math.PR. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A disintegration of a probability m along a Borel map φ, with image law ν, is a measurable family of fiber laws mᵧ. For ν-almost every y, mᵧ is a probability on φ⁻¹({y}), and ∫mᵧ(A) dν(y) = m(A) for every Borel A. The fiber average of f at y is the mean ∫f dmᵧ of f on that fiber (our own).
 
@@ -719,7 +719,7 @@
 
 **Remember:** Quotienting a σ-algebra by null sets strips point pathologies so Maharam splits every space into atoms and {0,1}<sup>κ</sup>.
 
-*Makes the theorem clean to state or prove.* Rank \#8030. MSC 28A60 (Measures on Boolean rings, measure algebras). arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#4778. MSC 28A60 (Measures on Boolean rings, measure algebras). arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The measure algebra of a measure space (X, Σ, μ) is the Boolean algebra Σ / 𝒩 of measurable sets modulo the ideal 𝒩 of μ-null sets, equipped with the induced countably additive strictly positive measure.
 
@@ -738,7 +738,7 @@
 
 **Remember:** Using a pointwise gauge δ(x) &gt; 0 instead of constant mesh lets Riemann sums integrate every derivative cleanly.
 
-*Makes the theorem clean to state or prove.* Rank \#8383. MSC 28A25 (Integration with respect to measures and other set functions), 26A39. arXiv math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#4787. MSC 28A25 (Integration with respect to measures and other set functions), 26A39. arXiv math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A positive function δ : \[a, b\] → (0, ∞) is a gauge, and a tagged partition with tags tᵢ ∈ \[xᵢ₋₁, xᵢ\] is δ-fine if xᵢ − xᵢ₋₁ &lt; δ(tᵢ) for all i. A function f has Henstock–Kurzweil integral I if every ε &gt; 0 admits a gauge δ such that all δ-fine Riemann sums lie within ε of I.
 
@@ -757,7 +757,7 @@
 
 **Remember:** Disintegrating two couplings over their shared middle marginal and multiplying fiber laws glues them into one law.
 
-*True by definition.* Rank \#8473. MSC 28A50 (Integration and disintegration of measures). arXiv math.PR. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#8819. MSC 28A50 (Integration and disintegration of measures). arXiv math.PR. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A coupling is a joint law of two coordinates with prescribed laws of each coordinate. Let π couple (x, x′) and π′ couple (x′, x″), with the same law μ′ of the middle coordinate x′. Their gluing is the joint law under which x′ has law μ′ and, given x′, x and x″ are independent with their conditional laws (our own).
 
@@ -773,7 +773,7 @@
 
 **Remember:** Defining flat(T) = inf(M(R) + M(S)) over T = R + ∂S forces ∂T = 0 + ∂R, so flat(∂T) ≤ flat(T) automatically.
 
-*True by definition.* Rank \#10120. MSC 28A75 (Length, area, volume, other geometric measure theory). arXiv math.MG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#11680. MSC 28A75 (Length, area, volume, other geometric measure theory). arXiv math.MG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A k-current T in ℝⁿ generalizes an oriented k-dimensional surface: it has a mass, which generalizes area, and a boundary ∂T with ∂∂T = 0. The flat norm of a k-current T is the infimum of mass(R) + mass(S) over all ways to write T = R + ∂S (our own). Here R is a k-current and S a (k+1)-current, both of finite mass, and the infimum is ∞ if no such pair exists.
 
@@ -791,7 +791,7 @@
 
 **Remember:** Capping errors at 1 in ∫ min(\|fₙ − f\|, 1) dμ turns convergence in measure into a single metric on finite spaces.
 
-*True by definition.* Rank \#10694. MSC 28A20 (Measurable and nonmeasurable functions, sequences of measurable functions, modes of convergence), 46E30. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#3385. MSC 28A20 (Measurable and nonmeasurable functions, sequences of measurable functions, modes of convergence), 46E30. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** For a measurable set E of finite measure, the capped distance between real measurable f and g is ρ<sub>E</sub>(f, g) = ∫<sub>E</sub> min{\|f − g\|, 1} dμ. Functions fₙ converge in measure to f, in the local sense, if ρ<sub>E</sub>(fₙ, f) → 0 for every such E (our own).
 
@@ -807,7 +807,7 @@
 
 **Remember:** Pairing vague limits on compactly supported tests with sup μₙ(ℝ) &lt; ∞ lets uniform density extend limits to C₀.
 
-*Rules out counterexamples.* Rank \#10767. MSC 28A33 (Spaces of measures, convergence of measures). arXiv math.CA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#10341. MSC 28A33 (Spaces of measures, convergence of measures). arXiv math.CA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Measures μₙ converge vaguely to μ if ∫f dμₙ → ∫f dμ for every continuous f that is zero outside a compact set. Their masses are uniformly bounded if some M has μₙ(ℝ) ≤ M for every n.
 
@@ -823,7 +823,7 @@
 
 **Remember:** Recording weak-\* limits of F(zⱼ) as fiber laws νₓ makes zⱼ → z in measure equivalent to νₓ = δ<sub>z(x)</sub> a.e.
 
-*Makes the theorem clean to state or prove.* Rank \#11228. MSC 28A33 (Spaces of measures, convergence of measures), 49J45. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#9180. MSC 28A33 (Spaces of measures, convergence of measures), 49J45. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Measurable maps zⱼ generate the Young measure ν if F(zⱼ) converges weakly-\* in L∞ to x ↦ ∫F dνₓ for every bounded continuous F. Weak-\* convergence in L∞ means that the integrals against each integrable function converge. Each νₓ is a probability measure on the space of values, the limiting distribution of the values of zⱼ near x.
 
@@ -841,7 +841,7 @@
 
 **Remember:** Taking infimal summed packing premeasure over countable covers builds in subadditivity and kills countable sets.
 
-*Rules out counterexamples.* Rank \#11831. MSC 28A78 (Hausdorff and packing measures). arXiv math.MG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#11470. MSC 28A78 (Hausdorff and packing measures). arXiv math.MG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For s &gt; 0, a δ-packing of E is a family of disjoint balls centered in E with diameters at most δ. The packing premeasure of E is the limit, as δ → 0, of the supremum of the sums of diameterˢ over δ-packings. The packing measure of E is the infimum, over countable covers of E, of the sum of the premeasures of the pieces.
 
@@ -859,7 +859,7 @@
 
 **Remember:** Asking W(x, y) to be measurable in x and continuous in y lets simple limits keep x ↦ W(x, u(x)) measurable.
 
-*Rules out counterexamples.* Rank \#12369. MSC 28A20 (Measurable and nonmeasurable functions, sequences of measurable functions, modes of convergence), 26B40. arXiv math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#8239. MSC 28A20 (Measurable and nonmeasurable functions, sequences of measurable functions, modes of convergence), 26B40. arXiv math.CA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Let Ω be an open set in Euclidean space. A Carathéodory function W(x, y), for x in Ω and y in ℝᵐ, is Lebesgue measurable in x for each fixed y. For almost every x, it is also continuous in y.
 
@@ -875,7 +875,7 @@
 
 **Remember:** Modelling a space as an interval plus countable atoms ensures every measure-algebra map comes from a point map.
 
-*Rules out counterexamples.* Rank \#12556. MSC 28A60 (Measures on Boolean rings, measure algebras), 60A10. arXiv math.PR, math.DS. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#4212. MSC 28A60 (Measures on Boolean rings, measure algebras), 60A10. arXiv math.PR, math.DS. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A probability space is standard if, up to null sets, it is isomorphic to an interval with Lebesgue measure, countably many atoms, or both together. Its measure algebra is the Boolean algebra of measurable sets, with sets that differ by a null set treated as equal.
 
@@ -893,7 +893,7 @@
 
 **Remember:** Assigning self-adjoint projections σ-additively to Borel sets turns Borel functional calculus into integration.
 
-*Makes the theorem clean to state or prove.* Rank \#1117. MSC 28B05 (Vector-valued set functions, measures and integrals), 47B15. arXiv math.FA, math.SP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#1196. MSC 28B05 (Vector-valued set functions, measures and integrals), 47B15. arXiv math.FA, math.SP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A projection-valued measure (spectral measure) assigns to each Borel set E an orthogonal projection P(E) on a Hilbert space H so that P(∅) = 0, P(X) = I, P(E ∩ F) = P(E)P(F), and E ↦ P(E)x is countably additive for every x ∈ H.
 
@@ -912,7 +912,7 @@
 
 **Remember:** Approximating Banach-valued f by simple maps with ∫‖sₙ − f‖ → 0 carries ‖∫f‖ ≤ ∫‖f‖ and DCT from scalar integrals.
 
-*True by definition.* Rank \#1477. MSC 28B05 (Vector-valued set functions, measures and integrals), 46G10, 45N05. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#4038. MSC 28B05 (Vector-valued set functions, measures and integrals), 46G10, 45N05. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A strongly measurable function f : X → B into a Banach space B is Bochner integrable if there exist simple functions sₙ with ∫<sub>X</sub> ‖sₙ − f‖ dμ → 0, and its Bochner integral is ∫<sub>X</sub> f dμ = lim ∫<sub>X</sub> sₙ dμ.
 
@@ -931,7 +931,7 @@
 
 **Remember:** Relaxing projections to positive operators captures general quantum measurements while dilating back to a PVM.
 
-*Makes the theorem clean to state or prove.* Rank \#4230. MSC 28B15 (Set functions, measures and integrals with values in ordered spaces), 47A20, 81P15. arXiv math.FA, quant-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#6215. MSC 28B15 (Set functions, measures and integrals with values in ordered spaces), 47A20, 81P15. arXiv math.FA, quant-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A positive operator-valued measure (POVM) assigns to each measurable set E a positive semidefinite operator F(E) ≥ 0 on a Hilbert space H so that F(∅) = 0, F(X) = I, and E ↦ ⟨F(E)x, x⟩ is countably additive for every x ∈ H.
 
@@ -950,7 +950,7 @@
 
 **Remember:** Forbidding atoms lets sets split finely, making every finite-dimensional vector measure's range compact and convex.
 
-*Rules out counterexamples.* Rank \#4853. MSC 28B05 (Vector-valued set functions, measures and integrals), 28A12. arXiv math.FA, math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#8258. MSC 28B05 (Vector-valued set functions, measures and integrals), 28A12. arXiv math.FA, math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A vector measure μ : Σ → ℝⁿ is countably additive on a σ-algebra Σ; it is non-atomic (atomless) if every measurable set E with μ(E) ≠ 0 has a measurable subset F ⊂ E with μ(F) ≠ 0 and μ(E ∖ F) ≠ 0.
 
@@ -969,7 +969,7 @@
 
 **Remember:** Asking separable range off a null set lets countable dual functionals detect norm measurability (Pettis's theorem).
 
-*Rules out counterexamples.* Rank \#5658. MSC 28B05 (Vector-valued set functions, measures and integrals). arXiv math.FA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#8273. MSC 28B05 (Vector-valued set functions, measures and integrals). arXiv math.FA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A Banach-valued function is strongly measurable if it is an almost everywhere limit, in norm, of simple functions. It is weakly measurable if every continuous linear functional turns it into a measurable scalar function. It is essentially separably valued if, outside a null set, its values lie in a separable subspace.
 
@@ -987,7 +987,7 @@
 
 **Remember:** Summing ‖μ(A<sub>i</sub>)‖ over partitions gives a scalar variation \|μ\| that is σ-additive iff bounded-variation μ is.
 
-*True by definition.* Rank \#5755. MSC 28B05 (Vector-valued set functions, measures and integrals), 46G10. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5448. MSC 28B05 (Vector-valued set functions, measures and integrals), 46G10. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a vector measure μ : ℱ → X into a Banach space, the variation \|μ\|(A) is the supremum of ∑ ‖μ(E<sub>i</sub>)‖ over all finite measurable partitions {E<sub>i</sub>} of A. The measure μ has bounded variation if \|μ\|(Ω) &lt; ∞.
 
@@ -1005,7 +1005,7 @@
 
 **Remember:** Splitting elements along disjoint components p ∧ (e − p) = 0 unifies Radon–Nikodym and spectral approximation.
 
-*True by definition.* Rank \#5828. MSC 28B15 (Set functions, measures and integrals with values in ordered spaces), 46A40. arXiv math.FA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#10149. MSC 28B15 (Set functions, measures and integrals with values in ordered spaces), 46A40. arXiv math.FA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** In a Riesz space (vector lattice) E, a positive element p is a component of e ≥ 0 if p ∧ (e − p) = 0, and an e-simple element is a finite linear combination of pairwise disjoint components of e. The space has the principal projection property if every principal band is a projection band.
 
@@ -1024,7 +1024,7 @@
 
 **Remember:** Closing an operator's graph {(x, Tx)} makes Bochner limits of simple pairs stay in the graph, so T(∫f) = ∫Tf.
 
-*True by definition.* Rank \#7274. MSC 28B05 (Vector-valued set functions, measures and integrals). arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#9208. MSC 28B05 (Vector-valued set functions, measures and integrals). arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let T be a linear operator from a subspace of a Banach space, its domain, to another Banach space. It is a closed operator if its graph {(x, Tx)} is closed in the product space. Equivalently, the domain is complete in the graph norm ‖x‖ + ‖Tx‖ (our own).
 
@@ -1040,7 +1040,7 @@
 
 **Remember:** Multiplying ordered infinitesimal steps extends integration to matrix groups and solves linear ODEs directly.
 
-*True by definition.* Rank \#8557. MSC 28B10 (Group- or semigroup-valued set functions, measures and integrals), 34A30. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#4082. MSC 28B10 (Group- or semigroup-valued set functions, measures and integrals), 34A30. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Volterra product integral ∏<sub>a</sub><sup>b</sup> (I + A(t) dt) of a matrix- or Banach-algebra-valued function A is the limit over fine partitions a = t₀ &lt; t₁ &lt; ⋯ &lt; t<sub>n</sub> = b of the time-ordered products (I + A(t<sub>n</sub>)Δt<sub>n</sub>)⋯(I + A(t₁)Δt₁).
 
@@ -1058,7 +1058,7 @@
 
 **Remember:** Defining ∫<sub>E</sub> f dμ by φ(∫<sub>E</sub> f) = ∫<sub>E</sub> (φ∘f) dμ for all φ ∈ X\* integrates weakly measurable maps without separability.
 
-*True by definition.* Rank \#9549. MSC 28B05 (Vector-valued set functions, measures and integrals), 46G10. arXiv math.FA. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#10551. MSC 28B05 (Vector-valued set functions, measures and integrals), 46G10. arXiv math.FA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A map f : X → B into a Banach space B is Pettis integrable if φ∘f ∈ L¹(μ) for every φ ∈ B\* and each measurable E admits a vector x<sub>E</sub> ∈ B with φ(x<sub>E</sub>) = ∫<sub>E</sub> (φ∘f) dμ for all φ ∈ B\*.
 
@@ -1077,7 +1077,7 @@
 
 **Remember:** Asking modularity ν(U ∪ V) + ν(U ∩ V) = ν(U) + ν(V) on opens builds semigroup measures on non-Hausdorff spaces.
 
-*Makes the theorem clean to state or prove.* Rank \#10218. MSC 28B10 (Group- or semigroup-valued set functions, measures and integrals), 28A12, 54H10. arXiv math.LO, math.GN. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#7034. MSC 28B10 (Group- or semigroup-valued set functions, measures and integrals), 28A12, 54H10. arXiv math.LO, math.GN. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A continuous valuation on a topological space X is a monotone map ν from the lattice of open sets to the additive semigroup \[0, ∞\] with ν(∅) = 0, modularity ν(U ∪ V) + ν(U ∩ V) = ν(U) + ν(V), and continuity along directed open unions.
 
@@ -1096,7 +1096,7 @@
 
 **Remember:** Defining ∫F dμ as {∫f dμ : f(x) ∈ F(x) measurable} forces convexity over atomless spaces even for non-convex F(x).
 
-*True by definition.* Rank \#11283. MSC 28B20 (Set-valued set functions and measures; integration of set-valued functions; measurable selections), 28B05. arXiv math.CA, math.OC. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#12372. MSC 28B20 (Set-valued set functions and measures; integration of set-valued functions; measurable selections), 28B05. arXiv math.CA, math.OC. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For a set-valued correspondence F : X → 𝒫(ℝⁿ) on a measure space (X, Σ, μ), the Aumann integral ∫<sub>X</sub> F dμ is the set of all vectors ∫<sub>X</sub> f dμ where f ∈ L¹(X, μ; ℝⁿ) is a measurable selection satisfying f(x) ∈ F(x) almost everywhere.
 
@@ -1114,7 +1114,7 @@
 
 **Remember:** Approximating Borel sets from outside by opens and inside by compacts uniquely pins down the Riesz measure.
 
-*Rules out counterexamples.* Rank \#270. MSC 28C15 (Set functions and measures on topological spaces (regularity of measures, etc.)), 28C05. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#2769. MSC 28C15 (Set functions and measures on topological spaces (regularity of measures, etc.)), 28C05. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A regular Borel measure is finite on compact sets and satisfies two conditions. The measure of each Borel set is the infimum of the measures of the open sets that contain it. The measure of each open set, and of each Borel set of finite measure, is the supremum of the measures of its compact subsets.
 
@@ -1132,7 +1132,7 @@
 
 **Remember:** Completing H in a measurable norm yields a Banach space where Gaussian cylinder measure becomes σ-additive.
 
-*Makes the theorem clean to state or prove.* Rank \#2772. MSC 28C20 (Set functions and measures and integrals in infinite-dimensional spaces (Wiener measure, Gaussian measure, etc.)), 60B11, 35R15. arXiv math.PR, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#4678. MSC 28C20 (Set functions and measures and integrals in infinite-dimensional spaces (Wiener measure, Gaussian measure, etc.)), 60B11, 35R15. arXiv math.PR, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An abstract Wiener space is a triple (H, B, i) where H is a separable Hilbert space continuously and densely embedded via i into a Banach space B whose norm is measurable (every ε &gt; 0 admits a finite-rank projection P₀ with small Gaussian cylinder mass outside the ε-ball orthogonal to P₀).
 
@@ -1151,7 +1151,7 @@
 
 **Remember:** Defining barycenters via affine tests lets Choquet's theorem represent every point by extreme-point measures.
 
-*Makes the theorem clean to state or prove.* Rank \#3438. MSC 28C05 (Integration theory via linear functionals (Radon measures, Daniell integrals, etc.), representing set functions and measures), 46A55. arXiv math.FA. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#6139. MSC 28C05 (Integration theory via linear functionals (Radon measures, Daniell integrals, etc.), representing set functions and measures), 46A55. arXiv math.FA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A probability measure μ on a compact convex subset C of a locally convex space has barycenter c ∈ C if f(c) = ∫<sub>C</sub> f dμ for every continuous affine functional f on C.
 
@@ -1169,7 +1169,7 @@
 
 **Remember:** Paths h(t) = ∫₀ᵗ h′(s) ds with ∫₀¹ h′² &lt; ∞ are exactly the shifts whose density preserves Brownian null sets.
 
-*Makes the theorem clean to state or prove.* Rank \#3536. MSC 28C20 (Set functions and measures and integrals in infinite-dimensional spaces (Wiener measure, Gaussian measure, etc.)). arXiv math.FA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#4853. MSC 28C20 (Set functions and measures and integrals in infinite-dimensional spaces (Wiener measure, Gaussian measure, etc.)). arXiv math.FA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The Cameron–Martin space of Brownian motion on \[0, 1\], started at zero, consists of the paths h(t) = ∫₀ᵗ h′(s) ds with square-integrable velocity h′. These are the paths of finite energy ∫₀¹ h′(s)² ds.
 
@@ -1187,7 +1187,7 @@
 
 **Remember:** Complete separability makes every finite Borel measure compact-inner-regular, so all Polish spaces are Radon.
 
-*Rules out counterexamples.* Rank \#4951. MSC 28C15 (Set functions and measures on topological spaces (regularity of measures, etc.)), 28A05, 54E50. arXiv math.PR, math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#2252. MSC 28C15 (Set functions and measures on topological spaces (regularity of measures, etc.)), 28A05, 54E50. arXiv math.PR, math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A topological space is a Radon space if every finite Borel measure on it is inner regular by compact sets. A Polish space is a separable, completely metrizable topological space.
 
@@ -1206,7 +1206,7 @@
 
 **Remember:** Compact inner approximation supplies the finite-intersection compactness extending marginals to infinite products.
 
-*Rules out counterexamples.* Rank \#6364. MSC 28C15 (Set functions and measures on topological spaces (regularity of measures, etc.)), 60G05, 28A35. arXiv math.PR, math.CA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#8649. MSC 28C15 (Set functions and measures on topological spaces (regularity of measures, etc.)), 60G05, 28A35. arXiv math.PR, math.CA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A measure is inner regular if the measure of each measurable set is the supremum of the measures of its compact subsets. A consistent family gives a probability on each finite product, and these agree under the projections between products.
 
@@ -1224,7 +1224,7 @@
 
 **Remember:** Translating a nonzero top form from the identity gives a smooth left-invariant density and explicit Haar measure.
 
-*True by definition.* Rank \#6453. MSC 28C10 (Set functions and measures on topological groups or semigroups, Haar measures, invariant measures), 22E15. arXiv math.DG, math.GR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1886. MSC 28C10 (Set functions and measures on topological groups or semigroups, Haar measures, invariant measures), 22E15. arXiv math.DG, math.GR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A left-invariant volume form ω on an n-dimensional Lie group is a nonzero alternating n-form at the identity, moved to every point by left translation. Its measure gives each Borel set the integral of \|ω\| over the set.
 
@@ -1242,7 +1242,7 @@
 
 **Remember:** Closing the test lattice under min(φ, 1) builds indicators so every Daniell integral comes from a measure.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9095. MSC 28C05 (Integration theory via linear functionals (Radon measures, Daniell integrals, etc.), representing set functions and measures), 28A12. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#8504. MSC 28C05 (Integration theory via linear functionals (Radon measures, Daniell integrals, etc.), representing set functions and measures), 28A12. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** Let T₀ be a vector lattice of real functions on X: a vector space closed under pointwise maximum and minimum. A Daniell integral on T₀ is a positive linear functional I with I(φₙ) → 0 whenever φₙ decreases pointwise to 0. Stone's condition says that min(φ, 1) is in T₀ whenever φ is.
 
@@ -1260,7 +1260,7 @@
 
 **Remember:** Pulling compact sets back to compact sets keeps pushforwards of Radon measures locally finite and inner regular.
 
-*Rules out counterexamples.* Rank \#9622. MSC 28C15 (Set functions and measures on topological spaces (regularity of measures, etc.)). arXiv math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#3326. MSC 28C15 (Set functions and measures on topological spaces (regularity of measures, etc.)). arXiv math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Radon measure is a locally finite Borel measure that approximates each Borel set from inside by compact sets. A continuous map is proper if inverse images of compact sets are compact. The pushforward of a measure under a map gives each Borel set the measure of its inverse image.
 
@@ -1276,7 +1276,7 @@
 
 **Remember:** Averaging over open finite quotients G/N yields a translation-invariant functional giving profinite Haar measure.
 
-*True by definition. Confidence: medium.* Rank \#10857. MSC 28C10 (Set functions and measures on topological groups or semigroups, Haar measures, invariant measures), 20E18. arXiv math.FA, math.GR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition. Confidence: medium.* Rank \#7834. MSC 28C10 (Set functions and measures on topological groups or semigroups, Haar measures, invariant measures), 20E18. arXiv math.FA, math.GR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A profinite group G is an inverse limit of finite groups, and its finite quotients are the groups G/N for open normal subgroups N (our own). The finite average of a function that factors through some G/N is the mean of its values over the points of G/N (our own).
 
@@ -1292,7 +1292,7 @@
 
 **Remember:** Asking μ(⋃ U\_α) = sup μ(U\_α) for directed open families keeps the union of all null opens null, leaving a support.
 
-*True by definition.* Rank \#11892. MSC 28C15 (Set functions and measures on topological spaces (regularity of measures, etc.)), 28A12. arXiv math.FA, math.GN. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*True by definition.* Rank \#9514. MSC 28C15 (Set functions and measures on topological spaces (regularity of measures, etc.)), 28A12. arXiv math.FA, math.GN. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A family of open sets is directed if any two members lie in a third member. A Borel measure is τ-additive if the union of every directed family of open sets has measure equal to the supremum of the members' measures.
 
@@ -1310,7 +1310,7 @@
 
 **Remember:** Working on compact-G\_δ Baire sets builds regularity in, giving Haar uniqueness without extra regularity axioms.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12162. MSC 28C10 (Set functions and measures on topological groups or semigroups, Haar measures, invariant measures), 43A05. arXiv math.FA, math.GR. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#2726. MSC 28C10 (Set functions and measures on topological groups or semigroups, Haar measures, invariant measures), 43A05. arXiv math.FA, math.GR. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** On a locally compact Hausdorff group, the Baire σ-algebra is generated by the compact sets that are countable intersections of open sets. A left Haar measure on it is a nonzero left-invariant Baire measure that is finite on compact Baire sets.
 
@@ -1328,7 +1328,7 @@
 
 **Remember:** A finite partition whose iterates separate a.e. point attains the full Kolmogorov–Sinai entropy supremum.
 
-*True by definition.* Rank \#594. MSC 28D20 (Entropy and other invariants), 37A35. arXiv math.DS, math.IT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#2327. MSC 28D20 (Entropy and other invariants), 37A35. arXiv math.DS, math.IT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Kolmogorov–Sinai entropy h\_μ(T) is the supremum over finite measurable partitions Q of the entropy rate h\_μ(T, Q) = lim (1/N) H(⋁<sub>n=0</sub><sup>N−1</sup> T⁻ⁿQ). A partition Q is a generator (generating partition) if its iterates generate the full σ-algebra modulo null sets, giving almost every point a unique symbolic itinerary.
 
@@ -1347,7 +1347,7 @@
 
 **Remember:** Pulling observables back via Uf = f∘T makes dynamics an L² isometry, reducing von Neumann's theorem to projection.
 
-*True by definition.* Rank \#1817. MSC 28D05 (Measure-preserving transformations), 47A35, 70G70. arXiv math.DS, math.FA. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#3300. MSC 28D05 (Measure-preserving transformations), 47A35, 70G70. arXiv math.DS, math.FA. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For a measure-preserving map T on (X, ℬ, μ), the Koopman (composition) operator U : L²(μ) → L²(μ) is the linear isometry defined by (Uf)(x) = f(T(x)).
 
@@ -1366,7 +1366,7 @@
 
 **Remember:** Defining I<sub>P</sub>(x) = −log μ(P(x)) makes −(1/n) log μ(P<sub>n</sub>(x)) converge a.e. to entropy h(T, P) for ergodic systems.
 
-*True by definition.* Rank \#1885. MSC 28D20 (Entropy and other invariants), 37A35, 94A17. arXiv math.DS, math.IT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#3997. MSC 28D20 (Entropy and other invariants), 37A35, 94A17. arXiv math.DS, math.IT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a finite measurable partition P, the pointwise information function is I<sub>P</sub>(x) = −log μ(P(x)), where P(x) is the cell containing x, and the n-step cylinder P<sub>n</sub>(x) tracks the itinerary of x through P over n steps.
 
@@ -1385,7 +1385,7 @@
 
 **Remember:** Finite sets Fₙ with \|gFₙ △ Fₙ\|/\|Fₙ\| → 0 yield invariant means, block Banach–Tarski, and give ergodic averages.
 
-*Makes the theorem clean to state or prove.* Rank \#2848. MSC 28D15 (General groups of measure-preserving transformations), 43A07, 37A15. arXiv math.DS, math.GR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#6677. MSC 28D15 (General groups of measure-preserving transformations), 43A07, 37A15. arXiv math.DS, math.GR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A locally compact group G is amenable if it admits a left-invariant finitely additive probability mean on L∞(G); for countable discrete G, this is equivalent to possessing a Følner sequence of finite subsets Fₙ with \|gFₙ △ Fₙ\| / \|Fₙ\| → 0 for every g ∈ G.
 
@@ -1404,7 +1404,7 @@
 
 **Remember:** Exponential growth of separated orbits defines topological entropy, equal to sup\_μ h\_μ(T) over invariant measures.
 
-*Makes the theorem clean to state or prove.* Rank \#2917. MSC 28D20 (Entropy and other invariants), 37B40, 37A35. arXiv math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#3166. MSC 28D20 (Entropy and other invariants), 37B40, 37A35. arXiv math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a continuous self-map T of a compact metric space (X, d), two points are (n, ε)-separated if max<sub>0≤k&lt;n</sub> d(Tᵏx, Tᵏy) &gt; ε. The topological entropy h<sub>top</sub>(T) is lim<sub>ε→0</sub> lim sup<sub>n→∞</sub> (1/n) log s(n, ε), where s(n, ε) is the maximum size of an (n, ε)-separated set.
 
@@ -1423,7 +1423,7 @@
 
 **Remember:** Taking f\*(x) = sup<sub>N</sub> (1/N)∑ f(Tᵏx) yields Hopf's inequality ∫<sub>f\*&gt;λ</sub> f dμ ≥ λ·μ{f\*&gt;λ} and Birkhoff's theorem.
 
-*Makes the theorem clean to state or prove.* Rank \#3622. MSC 28D05 (Measure-preserving transformations). arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#9242. MSC 28D05 (Measure-preserving transformations). arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a measure-preserving transformation T on a probability space (X, ℬ, μ) and f ∈ L¹(μ), the maximal ergodic function is f\*(x) = sup<sub>N ≥ 1</sub> (1/N) ∑<sub>i=0</sub><sup>N−1</sup> f(Tⁱx).
 
@@ -1442,7 +1442,7 @@
 
 **Remember:** Asking μ(A ∩ T⁻ⁿB) → μ(A)μ(B) forces μ(A) = μ(A)² on invariant sets and kills nonconstant Koopman eigenfunctions.
 
-*True by definition.* Rank \#4305. MSC 28D05 (Measure-preserving transformations). arXiv math.DS. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#4597. MSC 28D05 (Measure-preserving transformations). arXiv math.DS. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A measure-preserving map T on a probability space (X, ℬ, μ) is strongly mixing if μ(A ∩ T⁻ⁿB) → μ(A)μ(B) as n → ∞ for all A, B ∈ ℬ, and weakly mixing if (1/N) ∑<sub>n=0</sub><sup>N−1</sup> \|μ(A ∩ T⁻ⁿB) − μ(A)μ(B)\| → 0.
 
@@ -1461,7 +1461,7 @@
 
 **Remember:** Stratifying A by first-return time n<sub>A</sub>(x) tiles an ergodic probability space, giving mean return time 1/μ(A).
 
-*True by definition.* Rank \#5910. MSC 28D05 (Measure-preserving transformations), 37A05. arXiv math.DS, math.PR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#8749. MSC 28D05 (Measure-preserving transformations), 37A05. arXiv math.DS, math.PR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a measurable set A of positive measure under a measure-preserving map T, the first-return time is n<sub>A</sub>(x) = inf{k ≥ 1 : Tᵏx ∈ A} for x ∈ A, partitioning A into level sets A<sub>k</sub> = {x ∈ A : n<sub>A</sub>(x) = k}.
 
@@ -1480,7 +1480,7 @@
 
 **Remember:** Weak-\* limit points of time-averaged pushforward measures automatically stay invariant on any compact space.
 
-*Makes the theorem clean to state or prove.* Rank \#7360. MSC 28D10 (One-parameter continuous families of measure-preserving transformations), 28D05, 37A05. arXiv math.DS. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#5395. MSC 28D10 (One-parameter continuous families of measure-preserving transformations), 28D05, 37A05. arXiv math.DS. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Given a continuous flow {T<sub>t</sub>}<sub>t∈ℝ</sub> (or continuous map T) on a compact metric space X and a Borel probability ν, the Cesàro time average μ<sub>T</sub> = (1/T)∫₀<sup>T</sup> (T<sub>t</sub>)\_\*ν dt integrates f to the mean of f ∘ T<sub>t</sub> over \[0, T\].
 
@@ -1499,7 +1499,7 @@
 
 **Remember:** Avoiding every Turing-enumerable null cover defines individual random sequences with a single universal test.
 
-*Makes the theorem clean to state or prove.* Rank \#5036. MSC 28E15 (Other connections with logic and set theory), 68Q30, 03D32. arXiv math.LO, cs.IT. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove.* Rank \#6707. MSC 28E15 (Other connections with logic and set theory), 68Q30, 03D32. arXiv math.LO, cs.IT. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A Martin-Löf test (constructive null cover) is a uniformly computably enumerable sequence of open subsets U<sub>n</sub> of Cantor space {0, 1}<sup>ℕ</sup> with Lebesgue measure μ(U<sub>n</sub>) ≤ 2⁻ⁿ. An infinite sequence is Martin-Löf random if it avoids ⋂<sub>n</sub> U<sub>n</sub> for every Martin-Löf test.
 
@@ -1518,7 +1518,7 @@
 
 **Remember:** Splitting a set into two equidecomposable copies is the exact obstruction to a finitely additive invariant measure.
 
-*Rules out counterexamples.* Rank \#7460. MSC 28E15 (Other connections with logic and set theory), 28A12, 03E25. arXiv math.LO, math.GR. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#11339. MSC 28E15 (Other connections with logic and set theory), 28A12, 03E25. arXiv math.LO, math.GR. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A subset E of a G-space is G-paradoxical if it admits a paradoxical decomposition into disjoint subsets A₁, …, A<sub>m</sub>, B₁, …, B<sub>n</sub> and group elements g<sub>i</sub>, h<sub>j</sub> ∈ G such that both {g<sub>i</sub> A<sub>i</sub>} and {h<sub>j</sub> B<sub>j</sub>} partition E.
 
@@ -1537,7 +1537,7 @@
 
 **Remember:** Assigning mass m(B) to subsets and setting Bel(A) = ∑<sub>B⊆A</sub> m(B) generates all completely monotone fuzzy measures.
 
-*True by definition.* Rank \#9697. MSC 28E10 (Fuzzy measure theory), 60A86. arXiv math.PR, cs.AI. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#7414. MSC 28E10 (Fuzzy measure theory), 60A86. arXiv math.PR, cs.AI. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** On a finite frame X, a mass function m assigns nonnegative weights to subsets with m(∅) = 0 and ∑<sub>B⊆X</sub> m(B) = 1. Its belief function is Bel(A) = ∑<sub>B⊆A</sub> m(B), with dual plausibility Pl(A) = ∑<sub>B∩A≠∅</sub> m(B).
 
@@ -1556,7 +1556,7 @@
 
 **Remember:** Replacing additivity by Π(⋃ A<sub>i</sub>) = sup Π(A<sub>i</sub>) determines a possibility measure and its dual necessity pointwise.
 
-*True by definition.* Rank \#10939. MSC 28E10 (Fuzzy measure theory), 03E72, 62L86. arXiv math.PR, cs.AI. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#8378. MSC 28E10 (Fuzzy measure theory), 03E72, 62L86. arXiv math.PR, cs.AI. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A possibility measure Π on X is a map to \[0, 1\] with Π(∅) = 0, Π(X) = 1, and Π(⋃<sub>i</sub> A<sub>i</sub>) = sup<sub>i</sub> Π(A<sub>i</sub>) for arbitrary unions. Its dual necessity measure is N(A) = 1 − Π(Aᶜ).
 
@@ -1575,7 +1575,7 @@
 
 **Remember:** Asking measurability for every complete Borel probability keeps analytic sets measurable without a fixed measure.
 
-*Makes the theorem clean to state or prove.* Rank \#11607. MSC 28E15 (Other connections with logic and set theory), 28A05. arXiv math.LO, math.PR. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove.* Rank \#11818. MSC 28E15 (Other connections with logic and set theory), 28A05. arXiv math.LO, math.PR. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A subset A of a Polish space X is universally measurable if A belongs to the μ-completion of the Borel σ-algebra for every Borel probability measure μ on X.
 
@@ -1594,7 +1594,7 @@
 
 **Remember:** Encoding a k-surface as a Radon measure on the Grassmann bundle gives weak compactness without orientations.
 
-*Makes the theorem clean to state or prove.* Rank \#8921. MSC 28A75 (Length, area, volume, other geometric measure theory), 49Q20, 53C42. arXiv math.DG, math.CA. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#11181. MSC 28A75 (Length, area, volume, other geometric measure theory), 49Q20, 53C42. arXiv math.DG, math.CA. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A k-varifold on an open set U ⊂ ℝⁿ is a Radon measure on the Grassmann bundle U × G(n, k) of unoriented k-dimensional planes at points of U.
 
@@ -1613,7 +1613,7 @@
 
 **Remember:** A multiplicative linear selector T : L∞ → ℒ∞ picks one function per a.e. class to build pointwise disintegrations.
 
-*Makes the theorem clean to state or prove.* Rank \#12315. MSC 28A51 (Lifting theory), 28A50. arXiv math.FA, math.CA. Level 4: research. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#13484. MSC 28A51 (Lifting theory), 28A50. arXiv math.FA, math.CA. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A lifting on a complete measure space (X, Σ, μ) is a linear, multiplicative operator T : L∞(μ) → ℒ∞(μ) selecting a bounded measurable representative T(\[f\]) ∈ \[f\] for every equivalence class with T(\[1\]) = 1 and \[f\] ≥ 0 ⇒ T(\[f\]) ≥ 0 everywhere.
 
@@ -1632,7 +1632,7 @@
 
 **Remember:** Zooming in on (E, d/r, ℋⁿ/rⁿ) as r → 0 isolates Euclidean cones, testing rectifiability without ambient ℝᴺ.
 
-*Makes the theorem clean to state or prove.* Rank \#12922. MSC 28A75 (Length, area, volume, other geometric measure theory), 28A78, 53C23. arXiv math.MG. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#12339. MSC 28A75 (Length, area, volume, other geometric measure theory), 28A78, 53C23. arXiv math.MG. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A set E is countably n-rectifiable if countably many Lipschitz images of subsets of ℝⁿ cover ℋⁿ-almost all of E. Here ℋⁿ is n-dimensional Hausdorff measure, and positive lower n-density at x means ℋⁿ(E ∩ B(x,r)) ≥ crⁿ for some c &gt; 0 and all small r (our own). A tangent of E at x is a limit, in a sense that we omit, of the rescalings (E, d/r, ℋⁿ/rⁿ) as r → 0.
 
@@ -1650,7 +1650,7 @@
 
 **Remember:** Axiomatizing μ(A∪B) + μ(A∩B) = μ(A) + μ(B) on a lattice proves finite inclusion–exclusion without complements.
 
-*True by definition. Confidence: medium.* Rank \#13120. MSC 28A10 (Real- or complex-valued set functions), 03F60. arXiv math.CA, math.LO. Level 4: research. Mechanism: Bespoke (domain-specific).
+*True by definition. Confidence: medium.* Rank \#4961. MSC 28A10 (Real- or complex-valued set functions), 03F60. arXiv math.CA, math.LO. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A valuation on a lattice of sets is a nonnegative function μ on the lattice with μ(∅) = 0 that satisfies the two-set law. The two-set law is μ(A ∪ B) + μ(A ∩ B) = μ(A) + μ(B).
 
@@ -1669,7 +1669,7 @@
 
 **Remember:** Asking every μ-continuous bounded-variation measure into B to have a Bochner density singles out reflexive spaces.
 
-*Rules out counterexamples.* Rank \#4008. MSC 28B05 (Vector-valued set functions, measures and integrals), 46B22, 46G10. arXiv math.FA. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#11066. MSC 28B05 (Vector-valued set functions, measures and integrals), 46B22, 46G10. arXiv math.FA. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Banach space B has the Radon–Nikodym property if, for every finite measure space (X, Σ, μ) and every countably additive B-valued measure γ of bounded variation that is absolutely continuous with respect to μ, there exists a Bochner-integrable density g : X → B with γ(E) = ∫<sub>E</sub> g dμ.
 
@@ -1688,7 +1688,7 @@
 
 **Remember:** Calling a Borel set shy when all shifts have zero mass under one compact probe defines null sets in Banach spaces.
 
-*Makes the theorem clean to state or prove.* Rank \#12693. MSC 28C20 (Set functions and measures and integrals in infinite-dimensional spaces (Wiener measure, Gaussian measure, etc.)), 37C20. arXiv math.CA, math.DS. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#11243. MSC 28C20 (Set functions and measures and integrals in infinite-dimensional spaces (Wiener measure, Gaussian measure, etc.)), 37C20. arXiv math.CA, math.DS. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** A Borel set B in a complete metric vector space is shy if some compactly supported probability gives mass zero to every translate of B. A subset of a shy Borel set is also shy, and a set is prevalent if its complement is shy (our own). A periodic point of period p of a map f is hyperbolic if the derivative of fᵖ there has no eigenvalue of modulus one.
 
@@ -1706,7 +1706,7 @@
 
 **Remember:** Approximating orbits by finite Borel equivalence relations collapses all ergodic amenable actions into one class.
 
-*Makes the theorem clean to state or prove.* Rank \#6830. MSC 28D15 (General groups of measure-preserving transformations), 37A20, 03E15. arXiv math.DS, math.LO. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#11918. MSC 28D15 (General groups of measure-preserving transformations), 37A20, 03E15. arXiv math.DS, math.LO. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A countable Borel equivalence relation E on a standard probability space is hyperfinite if it is an increasing union of Borel equivalence relations with finite equivalence classes (up to a null set). Two measure-preserving group actions are orbit equivalent if a measure isomorphism maps orbits onto orbits.
 
@@ -1725,7 +1725,7 @@
 
 **Remember:** Letting every cardinal κ &lt; 𝔠 mimic ℵ₀ via c.c.c. forcing keeps any union of fewer than 𝔠 null sets measure zero.
 
-*Makes the theorem clean to state or prove.* Rank \#6928. MSC 28E15 (Other connections with logic and set theory), 03E50. arXiv math.LO. Level 4: research. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove.* Rank \#6437. MSC 28E15 (Other connections with logic and set theory), 03E50. arXiv math.LO. Level 4: research. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** Martin's axiom (MA) states that for every cardinal κ &lt; 𝔠 (the continuum) and every partial order satisfying the countable chain condition (c.c.c.), every family of κ dense subsets has a filter meeting them all.
 
@@ -1744,7 +1744,7 @@
 
 **Remember:** Applying first-order transfer only to internal sets lets hyperfinite measures obey finite laws without paradoxes.
 
-*Rules out counterexamples.* Rank \#10517. MSC 28E05 (Nonstandard measure theory), 03H05. arXiv math.LO. Level 4: research. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#10147. MSC 28E05 (Nonstandard measure theory), 03H05. arXiv math.LO. Level 4: research. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** In a nonstandard universe \*V, an internal set is an element of the image of standard sets under the elementary embedding \*, whereas external sets such as the set of infinitesimals are subsets of \*V not belonging to the nonstandard model.
 
@@ -1763,7 +1763,7 @@
 
 **Remember:** Asking a non-principal κ-additive {0,1}-measure on all of 𝒫(κ) isolates the large cardinal measuring every subset.
 
-*Makes the theorem clean to state or prove.* Rank \#10609. MSC 28E15 (Other connections with logic and set theory), 03E55. arXiv math.LO. Level 4: research. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove.* Rank \#4759. MSC 28E15 (Other connections with logic and set theory), 03E55. arXiv math.LO. Level 4: research. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** An uncountable cardinal κ is a measurable cardinal if there exists a κ-additive {0, 1}-valued measure on the entire power set 𝒫(κ) giving κ measure 1 and every singleton measure 0.
 

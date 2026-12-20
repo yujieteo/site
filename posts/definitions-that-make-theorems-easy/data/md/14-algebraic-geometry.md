@@ -2,7 +2,7 @@
 
 **Remember:** Multiplying edge-weight matrices over the min-plus semiring computes k-step shortest paths as powers A<sup>⊗k</sup>.
 
-*True by definition.* Rank \#6047. MSC 14T90 (Applications of tropical geometry), 05C38, 90C24. arXiv math.CO, cs.DS. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1924. MSC 14T90 (Applications of tropical geometry), 05C38, 90C24. arXiv math.CO, cs.DS. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Given a weighted directed graph with edge-weight matrix A (setting A<sub>ij</sub> = ∞ for absent edges and 0 on the diagonal), its tropical matrix product (A ⊗ B)<sub>ij</sub> = min<sub>k</sub> (A<sub>ik</sub> + B<sub>kj</sub>) multiplies matrices over the tropical semiring (ℝ ∪ {∞}, min, +).
 
@@ -20,7 +20,7 @@
 
 **Remember:** A radical ideal contains f whenever it contains fⁿ, giving a one-to-one Nullstellensatz with zero sets.
 
-*Rules out counterexamples.* Rank \#260. MSC 14A10 (Varieties and morphisms). arXiv math.AG. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#1009. MSC 14A10 (Varieties and morphisms). arXiv math.AG. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** An ideal I is radical if f lies in I whenever some power fⁿ lies in I. Such an ideal never separates f from fⁿ, which have the same zeros (our own).
 
@@ -36,7 +36,7 @@
 
 **Remember:** The coordinate ring k\[X\] holds polynomial functions on X, turning affine morphisms into reverse k-algebra maps.
 
-*Makes the theorem clean to state or prove.* Rank \#463. MSC 14A10 (Varieties and morphisms). arXiv math.AG. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#2230. MSC 14A10 (Varieties and morphisms). arXiv math.AG. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The coordinate ring k\[X\] consists of polynomial functions on the affine variety X over k. A map is polynomial if each output coordinate is a polynomial function.
 
@@ -52,7 +52,7 @@
 
 **Remember:** The Zariski topology takes polynomial zero sets as closed, making every polynomial map continuous at once.
 
-*True by definition.* Rank \#808. MSC 14A10 (Varieties and morphisms). arXiv math.AG. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#396. MSC 14A10 (Varieties and morphisms). arXiv math.AG. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** In the Zariski topology on an affine variety, the closed sets are the common zero sets of polynomial functions.
 
@@ -68,7 +68,7 @@
 
 **Remember:** Projective points are nonzero vectors up to scaling, so setting xᵢ = 1 covers projective space by affine charts.
 
-*True by definition.* Rank \#2032. MSC 14A10 (Varieties and morphisms). arXiv math.AG. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#2107. MSC 14A10 (Varieties and morphisms). arXiv math.AG. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A projective point is a nonzero coordinate vector up to a nonzero scalar. Its ith affine chart consists of the points with nonzero ith coordinate, which can then be scaled to 1.
 
@@ -84,7 +84,7 @@
 
 **Remember:** Intersecting an ideal I ⊂ k\[x, y\] with k\[y\] drops the x-variables and cuts out the closure of the y-projection.
 
-*Makes the theorem clean to state or prove.* Rank \#7151. MSC 14A10 (Varieties and morphisms), 13P10. arXiv math.AG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#8071. MSC 14A10 (Varieties and morphisms), 13P10. arXiv math.AG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let I be an ideal of polynomials in two groups of variables x and y over a field k. The elimination ideal I ∩ k\[y\] consists of the polynomials in I that involve only the variables y.
 
@@ -100,7 +100,7 @@
 
 **Remember:** Requiring irreducible spaces to be nonempty matches prime ideals bijectively with irreducible varieties.
 
-*Rules out counterexamples.* Rank \#9818. MSC 14A10 (Varieties and morphisms), 13A15. arXiv math.AG, math.AC. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#3550. MSC 14A10 (Varieties and morphisms), 13A15. arXiv math.AG, math.AC. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A space is irreducible if it is nonempty and cannot be expressed as a union of two proper closed subsets.
 
@@ -120,7 +120,7 @@
 
 **Remember:** Counting complex projective crossings by local ring length mod both equations makes Bézout's count equal mn.
 
-*Makes the theorem clean to state or prove.* Rank \#350. MSC 14C17 (Intersection theory, characteristic classes, intersection multiplicities in algebraic geometry), 14H50. arXiv math.AG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#947. MSC 14C17 (Intersection theory, characteristic classes, intersection multiplicities in algebraic geometry), 14H50. arXiv math.AG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let P be a common point of two complex projective plane curves with no common component. In an affine chart around P, the local ring at P consists of the polynomial fractions whose denominators are nonzero at P. The intersection multiplicity at P is the dimension over ℂ of this local ring modulo both curve equations.
 
@@ -138,7 +138,7 @@
 
 **Remember:** Projectivizing a subspace V ⊂ H⁰(X, 𝒪(D)) turns divisor families into rational maps X ⇢ ℙ(V\*) regular off the base locus.
 
-*True by definition.* Rank \#1486. MSC 14C20 (Divisors, linear systems, invertible sheaves), 14E25. arXiv math.AG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#4056. MSC 14C20 (Divisors, linear systems, invertible sheaves), 14E25. arXiv math.AG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A linear system of divisors on a variety X is a projective subspace \|V\| = ℙ(V) of the complete linear system \|D\| = ℙ(H⁰(X, 𝒪<sub>X</sub>(D))), parametrizing effective divisors linearly equivalent to D; its base locus is the common zero set of all sections in V.
 
@@ -156,7 +156,7 @@
 
 **Remember:** A one-parameter family λF + μG = 0 maps X ⇢ ℙ¹ and becomes a fibration over ℙ¹ once its base locus F = G = 0 is blown up.
 
-*Makes the theorem clean to state or prove.* Rank \#7173. MSC 14C21 (Pencils, nets, webs in algebraic geometry), 14D05. arXiv math.AG. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#5931. MSC 14C21 (Pencils, nets, webs in algebraic geometry), 14D05. arXiv math.AG. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A pencil in algebraic geometry is a one-dimensional linear system of divisors or hypersurfaces {λF + μG = 0 : \[λ:μ\] ∈ ℙ¹} spanned by two independent members; its base locus is the intersection {F = G = 0} common to all members of the pencil.
 
@@ -174,7 +174,7 @@
 
 **Remember:** Mapping (\[x<sub>i</sub>\], \[y<sub>j</sub>\]) to the rank-1 matrix \[x<sub>i</sub> y<sub>j</sub>\] embeds ℙᵐ × ℙⁿ as the vanishing of 2 × 2 minors in ℙ<sup>(m+1)(n+1)−1</sup>.
 
-*True by definition.* Rank \#2045. MSC 14E25 (Embeddings in algebraic geometry), 14A10, 14N05. arXiv math.AG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#3720. MSC 14E25 (Embeddings in algebraic geometry), 14A10, 14N05. arXiv math.AG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Segre embedding σ: ℙᵐ × ℙⁿ → ℙ<sup>(m+1)(n+1)−1</sup> sends (\[x<sub>0</sub>:…:x<sub>m</sub>\], \[y<sub>0</sub>:…:y<sub>n</sub>\]) to the projective class of all pairwise products \[x<sub>i</sub> y<sub>j</sub>\], equivalently the projectivized tensor map (\[u\], \[v\]) ↦ \[u ⊗ v\].
 
@@ -192,7 +192,7 @@
 
 **Remember:** Translating dominant maps ℙ¹ ⇢ C into intermediate fields K ⊂ L ⊂ K(t) makes Gauss's lemma force L = K(u) and C ≅ ℙ¹.
 
-*Makes the theorem clean to state or prove.* Rank \#2671. MSC 14E08 (Rationality questions in algebraic geometry), 12F20. arXiv math.AG, math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#2242. MSC 14E08 (Rationality questions in algebraic geometry), 12F20. arXiv math.AG, math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A variety X of dimension d over a field K is rational if its function field K(X) ≅ K(t<sub>1</sub>, …, t<sub>d</sub>), and unirational if K(X) embeds into some purely transcendental extension K(t<sub>1</sub>, …, t<sub>m</sub>) (equivalently, X is dominated by a rational map from projective space).
 
@@ -210,7 +210,7 @@
 
 **Remember:** Equating varieties with isomorphic dense open sets matches birational equivalence to function-field isomorphism.
 
-*True by definition. Confidence: medium.* Rank \#2686. MSC 14E05 (Rational and birational maps), 14A10. arXiv math.AG. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition. Confidence: medium.* Rank \#2861. MSC 14E05 (Rational and birational maps), 14A10. arXiv math.AG. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A rational function on an irreducible variety is a regular function on some nonempty open set. Two rational functions are equal if they agree on a smaller nonempty open set. Two irreducible varieties over k are birational if they have isomorphic nonempty open subsets.
 
@@ -226,7 +226,7 @@
 
 **Remember:** Adding the dual specialty term ℓ(K − D) upgrades Riemann's bound to the exact equation ℓ(D) − ℓ(K − D) = deg D + 1 − g.
 
-*Makes the theorem clean to state or prove.* Rank \#182. MSC 14H55 (Riemann surfaces; Weierstrass points; gap sequences), 14H05, 14C40. arXiv math.AG, math.CV. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#743. MSC 14H55 (Riemann surfaces; Weierstrass points; gap sequences), 14H05, 14C40. arXiv math.AG, math.CV. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** On a compact Riemann surface C of genus g, a divisor D is a finite formal integer sum of points, ℓ(D) = dim H⁰(C, 𝒪(D)) counts meromorphic functions with pole divisor ≤ D, and K is the divisor of a nonzero meromorphic 1-form.
 
@@ -244,7 +244,7 @@
 
 **Remember:** Placing an elliptic curve in ℙ² adds a flex at infinity that serves as zero for the chord-tangent group law.
 
-*Makes the theorem clean to state or prove.* Rank \#467. MSC 14H52 (Elliptic curves), 11G05. arXiv math.AG, math.NT. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#37. MSC 14H52 (Elliptic curves), 11G05. arXiv math.AG, math.NT. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Take the smooth cubic Y²Z = X³ + aXZ² + bZ³ over a field k of characteristic not 2 or 3. The chord-tangent rule draws the line through two points of the cubic, or the tangent line if the two points are equal. The sum of the two points is the third point where this line meets the cubic, reflected by Y ↦ −Y.
 
@@ -260,7 +260,7 @@
 
 **Remember:** Presenting a complex elliptic curve as ℂ/Λ turns n-torsion into (n⁻¹Λ)/Λ ≅ (ℤ/nℤ)², counting n² points at once.
 
-*True by definition.* Rank \#2057. MSC 14H52 (Elliptic curves), 33E05. arXiv math.AG, math.NT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#176. MSC 14H52 (Elliptic curves), 33E05. arXiv math.AG, math.NT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Over ℂ, an elliptic curve is ℂ/Λ, where Λ is the integer span of two ℝ-linearly independent complex numbers. A point z is killed by n exactly when nz lies in Λ.
 
@@ -276,7 +276,7 @@
 
 **Remember:** Defining a flex as multiplicity-3 tangent contact with flex origin O turns collinearity directly into P + P + P = O.
 
-*True by definition.* Rank \#10512. MSC 14H52 (Elliptic curves), 14H50. arXiv math.AG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#7223. MSC 14H52 (Elliptic curves), 14H50. arXiv math.AG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A flex of a smooth plane cubic is a point where the tangent line meets the cubic with multiplicity three at that point. With a flex O as the identity, any three points on one line sum to O, counted with multiplicity.
 
@@ -292,7 +292,7 @@
 
 **Remember:** Realizing a smooth cubic surface as Bl₆(ℙ²) immediately lists all 27 lines: 6 exceptionals, 15 joining lines, and 6 conics.
 
-*True by definition.* Rank \#2071. MSC 14J26 (Rational and ruled surfaces), 14J70. arXiv math.AG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1047. MSC 14J26 (Rational and ruled surfaces), 14J70. arXiv math.AG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A smooth cubic surface in ℙ³ is the zero locus of a nonsingular homogeneous cubic in four variables, realizable as the anticanonical embedding of the blow-up of ℙ² at 6 points with no 3 collinear and not all 6 on a conic.
 
@@ -310,7 +310,7 @@
 
 **Remember:** Defining GL<sub>n</sub>, SL<sub>n</sub>, SO<sub>n</sub>, Sp<sub>2n</sub> by polynomial form invariance builds type A–D algebraic groups over every field.
 
-*True by definition.* Rank \#3582. MSC 14L35 (Classical groups (algebro-geometric aspects)), 20G15. arXiv math.AG, math.RT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#767. MSC 14L35 (Classical groups (algebro-geometric aspects)), 20G15. arXiv math.AG, math.RT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The classical algebraic groups are the linear algebraic groups defined as stabilizers of nondegenerate bilinear, alternating, quadratic, or Hermitian forms on a finite-dimensional vector space, corresponding to Dynkin types A<sub>n</sub>, B<sub>n</sub>, C<sub>n</sub>, and D<sub>n</sub>.
 
@@ -328,7 +328,7 @@
 
 **Remember:** Mapping each k-plane to the wedge product of a basis embeds the Grassmannian into projective space.
 
-*Makes the theorem clean to state or prove.* Rank \#2088. MSC 14M15 (Grassmannians, Schubert varieties, flag manifolds), 15A75. arXiv math.AG, math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#1283. MSC 14M15 (Grassmannians, Schubert varieties, flag manifolds), 15A75. arXiv math.AG, math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Plücker map sends a k-dimensional subspace W of V to the line spanned by w₁ ∧ ⋯ ∧ wₖ, for any basis w₁, …, wₖ of W. A change of basis multiplies this wedge by a nonzero determinant, so the line depends only on W (our own).
 
@@ -344,7 +344,7 @@
 
 **Remember:** Cutting out codimension c with exactly c homogeneous equations makes degree and canonical bundle immediate.
 
-*True by definition.* Rank \#6230. MSC 14M10 (Complete intersections), 14N05. arXiv math.AG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#5099. MSC 14M10 (Complete intersections), 14N05. arXiv math.AG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A projective variety V ⊂ ℙⁿ of dimension m is a (global) complete intersection if its homogeneous ideal is generated by exactly codim V = n − m homogeneous polynomials F₁, …, F<sub>n−m</sub>, whose degrees form the multidegree (d₁, …, d<sub>n−m</sub>).
 
@@ -362,7 +362,7 @@
 
 **Remember:** Mapping ℙⁿ into ℙᴺ by all degree-d monomials turns every degree-d hypersurface into a hyperplane section.
 
-*Makes the theorem clean to state or prove.* Rank \#6245. MSC 14N05 (Projective techniques in algebraic geometry), 14A10, 51M35. arXiv math.AG. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#5454. MSC 14N05 (Projective techniques in algebraic geometry), 14A10, 51M35. arXiv math.AG. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For integers n, d ≥ 1, the d-uple Veronese embedding ν<sub>d</sub>: ℙⁿ → ℙᴺ (with N = C(n+d, d) − 1) sends \[x₀ : ⋯ : xₙ\] to the tuple of all monomials of degree d in x₀, …, xₙ.
 
@@ -380,7 +380,7 @@
 
 **Remember:** Mapping a plane curve C to its tangent lines in (ℙ²)<sup>∨</sup> makes (C<sup>∨</sup>)<sup>∨</sup> = C and links degree, class, and cusps.
 
-*True by definition.* Rank \#7189. MSC 14N05 (Projective techniques in algebraic geometry), 14H50. arXiv math.AG. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#4210. MSC 14N05 (Projective techniques in algebraic geometry), 14H50. arXiv math.AG. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The dual curve C<sup>∨</sup> ⊂ (ℙ²)<sup>∨</sup> of an irreducible plane algebraic curve C ⊂ ℙ² (not a line) is the closure of the set of tangent lines to smooth points of C; its degree is called the class of C.
 
@@ -398,7 +398,7 @@
 
 **Remember:** Bounding real plane curve components by g + 1 singles out maximal M-curves obeying Rokhlin–Gudkov congruences.
 
-*Makes the theorem clean to state or prove.* Rank \#4410. MSC 14P25 (Topology of real algebraic varieties), 14H50. arXiv math.AG. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#5884. MSC 14P25 (Topology of real algebraic varieties), 14H50. arXiv math.AG. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** An M-curve (maximal curve) is a smooth real projective algebraic curve of genus g whose real locus C(ℝ) attains the maximum possible number g + 1 of connected components (for a plane curve of degree m, (m−1)(m−2)/2 + 1).
 
@@ -416,7 +416,7 @@
 
 **Remember:** Bounded-denominator fractional powers algebraically close ℂ((x)) and expand every local plane-curve branch.
 
-*True by definition.* Rank \#3596. MSC 14Q05 (Computational aspects of algebraic curves), 14H20, 12J10. arXiv math.AG, cs.SC. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#1821. MSC 14Q05 (Computational aspects of algebraic curves), 14H20, 12J10. arXiv math.AG, cs.SC. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Puiseux series over a field K is a formal series ∑<sub>k ≥ k₀</sub> c<sub>k</sub> x<sup>k/n</sup> with rational exponents having a fixed common denominator n ≥ 1 (equivalently a Laurent series in x<sup>1/n</sup>).
 
@@ -434,7 +434,7 @@
 
 **Remember:** Intersecting I ∩ k\[x<sub>r+1</sub>,…,xₙ\] via a lex Gröbner basis gives the exact Zariski closure of any projection.
 
-*True by definition.* Rank \#4431. MSC 14Q15 (Computational aspects of higher-dimensional varieties), 13P10. arXiv math.AG, cs.SC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#2879. MSC 14Q15 (Computational aspects of higher-dimensional varieties), 13P10. arXiv math.AG, cs.SC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Given an ideal I ⊂ k\[x₁, …, xₙ\], its r-th elimination ideal is I<sub>r</sub> = I ∩ k\[x<sub>r+1</sub>, …, xₙ\], capturing all polynomial relations depending solely on the remaining variables.
 
@@ -452,7 +452,7 @@
 
 **Remember:** Every intermediate field K ⊂ L ⊂ K(t) is singly generated, letting any rational curve be properly parametrized.
 
-*Makes the theorem clean to state or prove.* Rank \#4452. MSC 14Q05 (Computational aspects of algebraic curves), 14E08, 12F20. arXiv math.AG, cs.SC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#3787. MSC 14Q05 (Computational aspects of algebraic curves), 14E08, 12F20. arXiv math.AG, cs.SC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A field extension K ⊂ L ⊂ K(t) is purely transcendental of transcendence degree 1 (a rational function field) if L = K(u) for a single rational function u ∈ K(t); geometrically this means a curve admits a birational (proper) parametrization by ℙ¹.
 
@@ -470,7 +470,7 @@
 
 **Remember:** The lower convex hull of monomial exponents reads off every leading Puiseux exponent and valuation from its slopes.
 
-*Makes the theorem clean to state or prove.* Rank \#5477. MSC 14Q05 (Computational aspects of algebraic curves), 14H20, 11S05. arXiv math.AG, math.NT. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#2295. MSC 14Q05 (Computational aspects of algebraic curves), 14H20, 11S05. arXiv math.AG, math.NT. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a bivariate polynomial P(x, y) = ∑ c<sub>ij</sub> x<sup>i</sup> y<sup>j</sup> (or polynomial over a valued field), its Newton polygon is the lower convex hull of the exponent points (i, j) with c<sub>ij</sub> ≠ 0 (or (j, v(a<sub>j</sub>)) over a valued field).
 
@@ -488,7 +488,7 @@
 
 **Remember:** Adjoining all codimension-c Jacobian minors cuts out the exact singular locus of any variety algebraically.
 
-*True by definition.* Rank \#6266. MSC 14Q10 (Computational aspects of algebraic surfaces), 14Q15, 14B05. arXiv math.AG, cs.SC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5983. MSC 14Q10 (Computational aspects of algebraic surfaces), 14Q15, 14B05. arXiv math.AG, cs.SC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For an equidimensional affine variety V = V(f₁, …, f<sub>m</sub>) ⊂ 𝔸ⁿ of codimension c over an algebraically closed field, a point p ∈ V is singular if the Jacobian matrix (∂fᵢ/∂xⱼ(p)) has rank strictly less than c, so the singular locus is defined by I(V) plus all c × c minors of the Jacobian.
 
@@ -506,7 +506,7 @@
 
 **Remember:** Bisecting intervals via Möbius maps until Descartes sign changes hit 0 or 1 isolates every real root exactly.
 
-*Makes the theorem clean to state or prove.* Rank \#9046. MSC 14Q30 (Computational real algebraic geometry), 68W30, 26C10. arXiv cs.SC, math.NA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#6407. MSC 14Q30 (Computational real algebraic geometry), 68W30, 26C10. arXiv cs.SC, math.NA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Real-root isolation of a square-free polynomial p ∈ ℝ\[x\] produces pairwise disjoint intervals each containing exactly one real root of p and together capturing all real roots. Descartes's rule of signs bounds positive real roots by the coefficient sign changes (matching parity).
 
@@ -524,7 +524,7 @@
 
 **Remember:** Pairing rational parametrizations with implicit equations gives fast surface sampling and exact incidence tests.
 
-*Makes the theorem clean to state or prove.* Rank \#11730. MSC 14Q10 (Computational aspects of algebraic surfaces), 14Q05, 68W30. arXiv math.AG, cs.SC. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#3213. MSC 14Q10 (Computational aspects of algebraic surfaces), 14Q05, 68W30. arXiv math.AG, cs.SC. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A rational parametric representation expresses coordinates of a curve or surface as rational functions of 1 or 2 parameters, whereas an implicit representation gives the vanishing locus of polynomial equations obtained by eliminating those parameters.
 
@@ -542,7 +542,7 @@
 
 **Remember:** Requiring an affine algebraic set to be irreducible makes its coordinate ring an integral domain.
 
-*True by definition.* Rank \#2701. MSC 14R05 (Classification of affine varieties), 14A10. arXiv math.AG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#4953. MSC 14R05 (Classification of affine varieties), 14A10. arXiv math.AG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An affine algebraic set is the common zero locus in kⁿ of a family of polynomials in k\[x₁, …, xₙ\]; it is an affine variety when it is irreducible (cannot be written as the union of two proper algebraic subsets), equivalently when its vanishing ideal is prime.
 
@@ -560,7 +560,7 @@
 
 **Remember:** Requiring det(∂F/∂x) to be a nonzero constant defines Keller maps—globally unramified maps of 𝔸ⁿ.
 
-*Makes the theorem clean to state or prove.* Rank \#12198. MSC 14R15 (Jacobian problem), 14B25. arXiv math.AG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#4466. MSC 14R15 (Jacobian problem), 14B25. arXiv math.AG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Keller map is a polynomial map F: 𝔸ⁿ → 𝔸ⁿ over a characteristic-0 field whose Jacobian determinant det(∂Fᵢ/∂xⱼ) is a nonzero constant.
 
@@ -578,7 +578,7 @@
 
 **Remember:** The convex hull of nonzero exponents satisfies Newt(fg) = Newt(f) + Newt(g), turning factors into Minkowski sums.
 
-*True by definition.* Rank \#3612. MSC 14T10 (Foundations of tropical geometry and relations with algebra), 14M25, 52B20. arXiv math.AG, math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1410. MSC 14T10 (Foundations of tropical geometry and relations with algebra), 14M25, 52B20. arXiv math.AG, math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Newton polytope Newt(f) ⊂ ℝⁿ of a multivariate Laurent polynomial f(x) = ∑ c<sub>a</sub> x<sup>a</sup> is the convex hull of all exponent vectors a ∈ ℤⁿ with nonzero coefficient c<sub>a</sub> ≠ 0.
 
@@ -596,7 +596,7 @@
 
 **Remember:** Replacing (+, ×) by (min, +) turns non-Archimedean valuations into homomorphisms and polynomials into PL graphs.
 
-*True by definition.* Rank \#4472. MSC 14T10 (Foundations of tropical geometry and relations with algebra), 16Y60, 12K10. arXiv math.AG, math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1869. MSC 14T10 (Foundations of tropical geometry and relations with algebra), 16Y60, 12K10. arXiv math.AG, math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The tropical (min-plus) semiring (ℝ ∪ {∞}, ⊕, ⊗) equips the extended reals with tropical addition x ⊕ y = min(x, y) and tropical multiplication x ⊗ y = x + y, with additive identity ∞ and multiplicative identity 0.
 
@@ -614,7 +614,7 @@
 
 **Remember:** Spec R takes all prime ideals of R so preimages stay prime, making Spec a contravariant functor.
 
-*Makes the theorem clean to state or prove.* Rank \#10. MSC 14A15 (Schemes and morphisms), 13A15, 13B10. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#1059. MSC 14A15 (Schemes and morphisms), 13A15, 13B10. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** The spectrum Spec R is the set of prime ideals of a commutative ring R, with closed sets V(I), the primes containing I. A ring map R → S sends each prime of S back to its inverse image, which is again prime.
 
@@ -630,7 +630,7 @@
 
 **Remember:** A scheme's functor of points R ↦ Hom(Spec R, X) determines X and its morphisms uniquely by Yoneda.
 
-*True by definition.* Rank \#396. MSC 14A15 (Schemes and morphisms), 18F20. arXiv math.AG, math.CT. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#3961. MSC 14A15 (Schemes and morphisms), 18F20. arXiv math.AG, math.CT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** For a scheme X and commutative ring R, an R-valued point of X is a morphism Spec R → X. Varying R gives the functor of points R ↦ X(R) from commutative rings to sets.
 
@@ -648,7 +648,7 @@
 
 **Remember:** Replacing moduli sets by groupoids keeps automorphisms intact so universal families exist without losing symmetry.
 
-*Makes the theorem clean to state or prove.* Rank \#401. MSC 14A20 (Generalizations (algebraic spaces, stacks)), 14D22. arXiv math.AG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#146. MSC 14A20 (Generalizations (algebraic spaces, stacks)), 14D22. arXiv math.AG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A moduli stack assigns to each test scheme S the groupoid of families over S, that is, the families together with their isomorphisms. Families pull back along maps of test schemes. Families and isomorphisms glue along covers, a property called descent.
 
@@ -666,7 +666,7 @@
 
 **Remember:** Requiring a closed diagonal replaces Hausdorffness, and universal closedness replaces compactness for schemes.
 
-*Makes the theorem clean to state or prove.* Rank \#691. MSC 14A15 (Schemes and morphisms). arXiv math.AG. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#4777. MSC 14A15 (Schemes and morphisms). arXiv math.AG. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A morphism X → Y is separated if its diagonal X → X ×ᵧ X is a closed immersion. It is proper if it is separated, of finite type, and closed after every base change.
 
@@ -684,7 +684,7 @@
 
 **Remember:** Taking homogeneous primes not containing S\_+ lets degree-zero localizations glue graded rings into projective schemes.
 
-*True by definition.* Rank \#701. MSC 14A15 (Schemes and morphisms), 13A02. arXiv math.AG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#3177. MSC 14A15 (Schemes and morphisms), 13A02. arXiv math.AG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For an ℕ-graded commutative ring S = ⊕<sub>i ≥ 0</sub> S<sub>i</sub>, its irrelevant ideal is S\_+ = ⊕<sub>i &gt; 0</sub> S<sub>i</sub>. The scheme Proj S consists of all homogeneous prime ideals 𝔭 ⊂ S not containing S\_+, covered by affine charts D\_+(f) ≅ Spec (S<sub>f</sub>)<sub>0</sub> for homogeneous f ∈ S\_+.
 
@@ -703,7 +703,7 @@
 
 **Remember:** Defining X ×<sub>S</sub> Y by pairs of T-points builds products globally by gluing tensor products of rings.
 
-*True by definition.* Rank \#906. MSC 14A15 (Schemes and morphisms), 18A30. arXiv math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#3085. MSC 14A15 (Schemes and morphisms), 18A30. arXiv math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The fiber product X ×<sub>S</sub> Y of schemes over S is the scheme whose T-valued points are pairs of T-points of X and Y with equal image in S. On affine pieces Spec A ×<sub>Spec R</sub> Spec B = Spec(A ⊗<sub>R</sub> B).
 
@@ -724,7 +724,7 @@
 
 **Remember:** Including a point whose closure is Z puts scheme points in bijection with irreducible closed subsets.
 
-*True by definition.* Rank \#1637. MSC 14A15 (Schemes and morphisms), 54D10. arXiv math.AG, math.GN. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#1752. MSC 14A15 (Schemes and morphisms), 54D10. arXiv math.AG, math.GN. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A generic point of a closed set Z is a point whose closure is all of Z.
 
@@ -740,7 +740,7 @@
 
 **Remember:** Requiring every local ring to be integrally closed ensures every finite birational map to X is an isomorphism.
 
-*Rules out counterexamples.* Rank \#1642. MSC 14A05 (Relevant commutative algebra), 13B22. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#4784. MSC 14A05 (Relevant commutative algebra), 13B22. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A scheme X is normal if every local ring 𝒪<sub>X,x</sub> is an integrally closed domain (a domain containing every root in its fraction field of a monic polynomial with coefficients in the ring). An irreducible affine variety is normal precisely when its coordinate ring is integrally closed.
 
@@ -758,7 +758,7 @@
 
 **Remember:** Taking relative Spec of f\_\*𝒪<sub>X</sub> factors any proper map into a map with connected fibers followed by a finite map.
 
-*Makes the theorem clean to state or prove.* Rank \#2254. MSC 14A15 (Schemes and morphisms), 14D06. arXiv math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove.* Rank \#8513. MSC 14A15 (Schemes and morphisms), 14D06. arXiv math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** Let f: X → S be a proper morphism of schemes: separated, of finite type, and closed after every base change. The pushforward f∗𝒪<sub>X</sub> is the sheaf of rings on S whose sections over an open set U are the functions on f⁻¹(U). Its relative spectrum S′ is the scheme over S that, over each affine open set Spec A of S, is Spec of the ring of functions on the preimage of Spec A in X. The Stein factorization of f is X → S′ → S. Write f′: X → S′ and π: S′ → S for its two morphisms.
 
@@ -777,7 +777,7 @@
 
 **Remember:** Requiring Spec A → Spec R to be a finitely generated R-module gives going-up, closed images, and finite fibers.
 
-*True by definition.* Rank \#2872. MSC 14A15 (Schemes and morphisms), 13B21. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#1806. MSC 14A15 (Schemes and morphisms), 13B21. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Spec R is the space of prime ideals of a ring R with its sheaf of rings, and an affine open set of a scheme is an open subscheme of this form. A morphism of schemes f : X → S is finite if, for every affine open set Spec R of S, the preimage is an affine open set Spec A and A is a finitely generated R-module. For example Spec k\[x\] → Spec k\[t\] with t ↦ x² is finite, because k\[x\] = k\[t\] ⊕ k\[t\]x.
 
@@ -798,7 +798,7 @@
 
 **Remember:** Replacing X/G by the stack of G-torsors with equivariant maps to X turns equivariant cohomology into H\*(\[X/G\]).
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#4669. MSC 14A20 (Generalizations (algebraic spaces, stacks)), 14L30, 14F43. arXiv math.AG, math.AT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#5976. MSC 14A20 (Generalizations (algebraic spaces, stacks)), 14L30, 14F43. arXiv math.AG, math.AT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For a Lie group G acting on X, the quotient stack \[X/G\] assigns to U principal G-bundles over U with equivariant maps to X. Its arrows are bundle isomorphisms over U commuting with those maps.
 
@@ -816,7 +816,7 @@
 
 **Remember:** Defining Res<sub>L/K</sub>(X)(R) = X(L ⊗<sub>K</sub> R) on test rings makes Weil restriction commute with base change by Yoneda.
 
-*True by definition. Confidence: medium.* Rank \#9237. MSC 14A15 (Schemes and morphisms). arXiv math.AG. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition. Confidence: medium.* Rank \#6245. MSC 14A15 (Schemes and morphisms). arXiv math.AG. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Let L/K be a finite field extension and X a quasi-projective L-variety. Its Weil restriction represents the functor sending each K-algebra R to X(L ⊗<sub>K</sub> R).
 
@@ -834,7 +834,7 @@
 
 **Remember:** Requiring K ⊗<sub>k</sub> S to have no nilpotents for every extension K/k makes reducedness survive all base changes.
 
-*True by definition.* Rank \#10691. MSC 14A05 (Relevant commutative algebra), 13B02. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#10364. MSC 14A05 (Relevant commutative algebra), 13B02. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A k-algebra S is geometrically reduced if K ⊗ₖ S has no nonzero nilpotent element for every field extension K of k.
 
@@ -850,7 +850,7 @@
 
 **Remember:** Gluing affine schemes along étale equivalence relations rather than Zariski opens makes free quotients exist.
 
-*Makes the theorem clean to state or prove.* Rank \#12436. MSC 14A20 (Generalizations (algebraic spaces, stacks)), 14L30. arXiv math.AG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#9052. MSC 14A20 (Generalizations (algebraic spaces, stacks)), 14L30. arXiv math.AG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An algebraic space is the quotient of a scheme U by an equivalence relation R ⇉ U whose two projections are étale, taken as a sheaf in the étale topology. An étale map is the algebraic analogue of a local homeomorphism.
 
@@ -868,7 +868,7 @@
 
 **Remember:** A regular sequence has each fᵢ a nonzerodivisor mod earlier ones, making the conormal sheaf ℐ/ℐ² locally free.
 
-*True by definition. Confidence: medium.* Rank \#12717. MSC 14A15 (Schemes and morphisms), 14M10, 13C15. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition. Confidence: medium.* Rank \#8951. MSC 14A15 (Schemes and morphisms), 14M10, 13C15. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A sequence f<sub>1</sub>, …, f<sub>r</sub> in a ring A is regular if each f<sub>i</sub> is a nonzerodivisor modulo (f<sub>1</sub>, …, f<sub>i−1</sub>) and A/(f<sub>1</sub>, …, f<sub>r</sub>) ≠ 0. A closed immersion Z → X is a regular immersion of codimension r if its ideal ℐ is locally generated by a regular sequence of length r.
 
@@ -888,7 +888,7 @@
 
 **Remember:** Flat, unramified morphisms with invertible Jacobian act as local analytic isomorphisms in algebraic geometry.
 
-*Makes the theorem clean to state or prove.* Rank \#217. MSC 14B25 (Local structure of morphisms in algebraic geometry: étale, flat, etc.), 14F20. arXiv math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#1780. MSC 14B25 (Local structure of morphisms in algebraic geometry: étale, flat, etc.), 14F20. arXiv math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A morphism is étale if it is flat, locally of finite presentation and unramified, which means that its relative differentials vanish. A family of étale maps covers its target in the étale topology if their images together contain every point.
 
@@ -906,7 +906,7 @@
 
 **Remember:** Requiring exact tensor products defines flat families whose fibers share the same Hilbert polynomial.
 
-*Makes the theorem clean to state or prove.* Rank \#530. MSC 14B25 (Local structure of morphisms in algebraic geometry: étale, flat, etc.), 14D05. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#3125. MSC 14B25 (Local structure of morphisms in algebraic geometry: étale, flat, etc.), 14D05. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A morphism f from X to S is flat if 𝒪<sub>X</sub>,x is flat over 𝒪<sub>S</sub>,f(x) for every x ∈ X. An A-module is flat if tensoring with it preserves every injection of A-modules.
 
@@ -924,7 +924,7 @@
 
 **Remember:** Allowing ε² = 0 turns tangent vectors to a scheme into morphisms from Spec k\[ε\]/(ε²).
 
-*True by definition.* Rank \#915. MSC 14B10 (Infinitesimal methods in algebraic geometry), 14A15. arXiv math.AG. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#2991. MSC 14B10 (Infinitesimal methods in algebraic geometry), 14A15. arXiv math.AG. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The tangent space at a K-rational point x is the dual of 𝔪/𝔪², where 𝔪 is the maximal ideal of the local ring at x. The dual numbers K\[ε\]/(ε²) have ε² = 0, so maps from them see 𝔪 only modulo 𝔪².
 
@@ -940,7 +940,7 @@
 
 **Remember:** Defining T<sub>x</sub> X = (𝔪/𝔪²)\* gives dim T<sub>x</sub> X ≥ dim 𝒪<sub>X,x</sub>, with equality characterizing regularity.
 
-*True by definition.* Rank \#1652. MSC 14B05 (Singularities in algebraic geometry), 13H05, 14A15. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#4704. MSC 14B05 (Singularities in algebraic geometry), 13H05, 14A15. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Let x be a point of a scheme X. The local ring 𝒪<sub>X,x</sub> has one maximal ideal 𝔪, the functions near x that vanish at x, and the residue field κ(x) = 𝒪<sub>X,x</sub>/𝔪. The quotient 𝔪/𝔪² is a vector space over κ(x) that keeps only the linear part of each such function. The Zariski tangent space at x is its dual, the space of κ(x)-linear maps 𝔪/𝔪² → κ(x). For the scheme f<sub>1</sub> = ⋯ = f<sub>r</sub> = 0 in affine n-space over a field k and a point with coordinates in k, it is the set of vectors in kⁿ that the gradient of every f<sub>i</sub> kills.
 
@@ -959,7 +959,7 @@
 
 **Remember:** Completing R<sup>p</sup> f\_\* ℱ along S<sub>0</sub> equals the limit of fiber cohomologies on thickenings, yielding Zariski's main theorem.
 
-*Makes the theorem clean to state or prove.* Rank \#2271. MSC 14B20 (Formal neighborhoods in algebraic geometry), 14F06. arXiv math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#8435. MSC 14B20 (Formal neighborhoods in algebraic geometry), 14F06. arXiv math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a proper morphism f: X → S of Noetherian schemes, a closed subscheme S<sub>0</sub> = V(ℐ) ⊂ S, and a coherent sheaf ℱ on X, the formal completion (R<sup>p</sup> f\_\* ℱ)∧ is compared via restriction to the inverse system of cohomologies R<sup>p</sup> f\_\*(ℱ ⊗ 𝒪<sub>S</sub>/ℐ<sup>k+1</sup>) on infinitesimal neighborhoods of the fiber X<sub>0</sub> = f<sup>−1</sup>(S<sub>0</sub>).
 
@@ -978,7 +978,7 @@
 
 **Remember:** Requiring maps from rings mod square-zero ideals to lift makes formal smoothness stable under base change.
 
-*True by definition.* Rank \#2885. MSC 14B25 (Local structure of morphisms in algebraic geometry: étale, flat, etc.), 14B10. arXiv math.AG. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#5147. MSC 14B25 (Local structure of morphisms in algebraic geometry: étale, flat, etc.), 14B10. arXiv math.AG. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** An S-scheme X is smooth if it is locally of finite presentation and lifts along nilpotent thickenings. That is, for every affine S-scheme T and closed subscheme T₀ cut out by a nilpotent ideal, every S-map T₀ → X extends to T.
 
@@ -996,7 +996,7 @@
 
 **Remember:** Combining surjectivity, flatness, and quasi-compactness ensures open sets descend and underpins fpqc descent.
 
-*Rules out counterexamples.* Rank \#2901. MSC 14B25 (Local structure of morphisms in algebraic geometry: étale, flat, etc.), 14A15, 13C11. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#5640. MSC 14B25 (Local structure of morphisms in algebraic geometry: étale, flat, etc.), 14A15, 13C11. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A morphism of schemes f: X → Y is faithfully flat if it is flat and onto. Flat means that each local ring 𝒪<sub>X,x</sub> is a flat module over 𝒪<sub>Y,f(x)</sub>: tensoring with it keeps injective maps injective. For Spec B → Spec A, where Spec A is the space of prime ideals of a ring A, this says that B is flat over A and M ⊗<sub>A</sub> B ≠ 0 for every nonzero A-module M. A morphism is quasi-compact if the preimage of every open set Spec A is a finite union of open sets of this form.
 
@@ -1016,7 +1016,7 @@
 
 **Remember:** In Henselian local rings, every formal solution of polynomial equations is approximated to any order by algebraic ones.
 
-*Makes the theorem clean to state or prove.* Rank \#2916. MSC 14B12 (Local deformation theory, Artin approximation, etc.), 13B40, 32K07. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#7735. MSC 14B12 (Local deformation theory, Artin approximation, etc.), 13B40, 32K07. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A local ring R is Henselian if Hensel's lemma holds for lifting simple roots from its residue field; the Henselization R<sup>h</sup> of a smooth local ring is the stalk of the étale topology, sitting between R and its formal completion R̂.
 
@@ -1034,7 +1034,7 @@
 
 **Remember:** Requiring 𝔪 to be generated by dim R elements makes regular local rings integral domains with no crossing branches.
 
-*Rules out counterexamples.* Rank \#3787. MSC 14B05 (Singularities in algebraic geometry), 13H05, 14A15. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#5743. MSC 14B05 (Singularities in algebraic geometry), 13H05, 14A15. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Noetherian local ring R with maximal ideal 𝔪 and residue field κ = R/𝔪 is regular if 𝔪 can be generated by dim R elements. Equivalently, the κ-vector space 𝔪/𝔪², the cotangent space, has dimension dim R. Here dim R is the Krull dimension, the greatest length of a chain of prime ideals. A scheme is regular if it is locally Noetherian (covered by affine open sets with Noetherian rings) and all its local rings are regular.
 
@@ -1053,7 +1053,7 @@
 
 **Remember:** Deriving the I-torsion functor Γ<sub>I</sub>(M) produces modules H<sup>i</sup><sub>I</sub>(M) whose first nonvanishing degree equals the I-depth of M.
 
-*True by definition.* Rank \#3811. MSC 14B15 (Local cohomology and algebraic geometry), 13D45. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#2814. MSC 14B15 (Local cohomology and algebraic geometry), 13D45. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For an ideal I in a commutative ring R and an R-module M, the I-torsion submodule is Γ<sub>I</sub>(M) = {m ∈ M : Iⁿ m = 0 for some n}. The local cohomology modules H<sup>i</sup><sub>I</sub>(M) are the right derived functors R<sup>i</sup> Γ<sub>I</sub>(M), equivalently sheaf cohomology with support in V(I).
 
@@ -1071,7 +1071,7 @@
 
 **Remember:** Requiring an invertible c × c Jacobian minor locally presents any smooth map of relative dimension n as étale over 𝔸ⁿ.
 
-*True by definition.* Rank \#4689. MSC 14B25 (Local structure of morphisms in algebraic geometry: étale, flat, etc.), 14A15. arXiv math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#7176. MSC 14B25 (Local structure of morphisms in algebraic geometry: étale, flat, etc.), 14A15. arXiv math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Write Spec A for the space of prime ideals of a ring A. A morphism of schemes f: X → S is smooth of relative dimension n if every point of X has an open neighbourhood Spec B that maps into an open set Spec R of S, with B isomorphic as an R-algebra to R\[x<sub>1</sub>, …, x<sub>m</sub>\]/(f<sub>1</sub>, …, f<sub>c</sub>), where m − c = n and the determinant of the c × c matrix of partial derivatives of f<sub>1</sub>, …, f<sub>c</sub> by x<sub>1</sub>, …, x<sub>c</sub> is invertible in B. This is the Jacobian criterion used as a definition. A morphism is étale if it is smooth of relative dimension 0.
 
@@ -1091,7 +1091,7 @@
 
 **Remember:** Completing the structure sheaf along an ideal I creates a topologically ringed space Spf Â unifying every thickening mod Iⁿ.
 
-*Makes the theorem clean to state or prove.* Rank \#4707. MSC 14B20 (Formal neighborhoods in algebraic geometry), 14A15, 32K07. arXiv math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#5329. MSC 14B20 (Formal neighborhoods in algebraic geometry), 14A15, 32K07. arXiv math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A formal affine scheme Spf A for an I-adically complete topological ring A is the space of open prime ideals endowed with the inverse-limit sheaf of topological rings lim← (A/Iⁿ)\~; a formal scheme is locally isomorphic to Spf A, notably the formal completion X̂<sub>Z</sub> of a scheme X along a closed subscheme Z.
 
@@ -1110,7 +1110,7 @@
 
 **Remember:** Replacing universal families by formally smooth hulls lets three gluing checks classify formal deformations.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#6457. MSC 14B12 (Local deformation theory, Artin approximation, etc.), 14D15. arXiv math.AG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#5711. MSC 14B12 (Local deformation theory, Artin approximation, etc.), 14D15. arXiv math.AG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A hull of a deformation functor F on local Artin k-algebras is a complete Noetherian local k-algebra R with a map Hom(R,−) → F. The map must be formally smooth, lifting along surjections, and bijective on the dual numbers k\[ε\]/(ε²).
 
@@ -1128,7 +1128,7 @@
 
 **Remember:** A versal family pulls back to every flat deformation of a singularity germ, with tangent space given by the Tjurina algebra.
 
-*Makes the theorem clean to state or prove.* Rank \#7381. MSC 14B07 (Deformations of singularities), 32S30. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove.* Rank \#7392. MSC 14B07 (Deformations of singularities), 32S30. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A deformation of a singularity germ X<sub>0</sub> is a flat morphism 𝔛 → B with special fiber X<sub>0</sub>; it is versal if every other deformation of X<sub>0</sub> is induced by pulling back along some morphism of base germs S → B (and miniversal if the induced map on tangent spaces is unique).
 
@@ -1146,7 +1146,7 @@
 
 **Remember:** Defining k-smoothness as regularity after all field extensions separates it from regularity only over imperfect fields.
 
-*Rules out counterexamples.* Rank \#8504. MSC 14B25 (Local structure of morphisms in algebraic geometry: étale, flat, etc.), 13H05, 14G17. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Rules out counterexamples.* Rank \#6231. MSC 14B25 (Local structure of morphisms in algebraic geometry: étale, flat, etc.), 13H05, 14G17. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A Noetherian local ring is regular if its maximal ideal can be generated by as many elements as its Krull dimension. A scheme is regular if it is locally Noetherian and all its local rings are regular. Let X be a scheme locally of finite type over a field k: locally X is Spec A, the space of prime ideals of a finitely generated k-algebra A. Then X is smooth over k when the base change X<sub>K</sub>, locally Spec(A ⊗<sub>k</sub> K), is regular for every field extension K of k.
 
@@ -1167,7 +1167,7 @@
 
 **Remember:** Setting RΓ<sub>Z</sub>(X, ℱ) = fib(RΓ(X, ℱ) → RΓ(U, ℱ)) produces the localization long exact sequence immediately.
 
-*True by definition. Confidence: medium.* Rank \#9256. MSC 14B15 (Local cohomology and algebraic geometry), 14F06. arXiv math.AG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition. Confidence: medium.* Rank \#10903. MSC 14B15 (Local cohomology and algebraic geometry), 14F06. arXiv math.AG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Let Z be closed in X with open complement U, and let ℱ be a sheaf of abelian groups on X. The supported cohomology complex is the mapping fiber of restriction RΓ(X,ℱ) → RΓ(U,ℱ\|U), that is, its cone shifted by −1.
 
@@ -1183,7 +1183,7 @@
 
 **Remember:** A local ring obeying Hensel's lemma lifts coprime factorizations and serves as a Nisnevich or étale stalk.
 
-*True by definition.* Rank \#11237. MSC 14B12 (Local deformation theory, Artin approximation, etc.), 13J15. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#11830. MSC 14B12 (Local deformation theory, Artin approximation, etc.), 13J15. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A local ring (R, 𝔪) is Henselian if every coprime monic factorization over R/𝔪 of a monic polynomial in R\[x\] lifts to R\[x\]; it is strictly Henselian if R/𝔪 is also separably closed.
 
@@ -1202,7 +1202,7 @@
 
 **Remember:** Asking Rⁱf\_\*𝒪<sub>Y</sub> = 0 on a resolution lets Leray equate Hⁱ(X, L) with Hⁱ(Y, f\*L) for every line bundle.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#12814. MSC 14B05 (Singularities in algebraic geometry), 14J17, 14E15. arXiv math.AG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples. Confidence: medium.* Rank \#13377. MSC 14B05 (Singularities in algebraic geometry), 14J17, 14E15. arXiv math.AG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A normal variety X over a characteristic-0 field has rational singularities if for a resolution f: Y → X the higher direct images Rⁱf\_\*𝒪<sub>Y</sub> vanish for all i &gt; 0.
 
@@ -1221,7 +1221,7 @@
 
 **Remember:** Multiplying ch(F) by the Todd class Td(T<sub>X</sub>) turns Riemann–Roch into functoriality of ch under proper pushforward.
 
-*Makes the theorem clean to state or prove.* Rank \#222. MSC 14C40 (Riemann-Roch theorems), 14C17, 19E20. arXiv math.AG, math.KT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#1928. MSC 14C40 (Riemann-Roch theorems), 14C17, 19E20. arXiv math.AG, math.KT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Chern character ch(E) = ∑ e<sup>xᵢ</sup> converts K₀(X) into a ring homomorphism to rational Chow groups, and the Todd class Td(T<sub>X</sub>) = ∏ xᵢ/(1 − e<sup>−xᵢ</sup>) measures the defect of pushforward.
 
@@ -1240,7 +1240,7 @@
 
 **Remember:** Pairing the additive Chern character ch(E) with the Todd class td(TX) turns χ(X, E) into a single topological integral.
 
-*Makes the theorem clean to state or prove.* Rank \#537. MSC 14C40 (Riemann-Roch theorems), 32L10. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#1756. MSC 14C40 (Riemann-Roch theorems), 32L10. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a holomorphic vector bundle E on a compact complex manifold X, the Chern character ch(E) = ∑ e<sup>α<sub>i</sub></sup> is additive in exact sequences and multiplicative in tensors, while the Todd class td(TX) = ∏ β<sub>j</sub>/(1 − e<sup>−β<sub>j</sub></sup>) is the unique multiplicative genus equal to 1 on projective spaces.
 
@@ -1258,7 +1258,7 @@
 
 **Remember:** Calling a line bundle ample when some positive power embeds X makes projectivity testable by curve intersections.
 
-*Makes the theorem clean to state or prove.* Rank \#923. MSC 14C20 (Divisors, linear systems, invertible sheaves), 14C17. arXiv math.AG. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#3543. MSC 14C20 (Divisors, linear systems, invertible sheaves), 14C17. arXiv math.AG. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The closed cone of curves of a projective scheme is the closure of the cone spanned by effective curves, in the real space of curve classes. Two curves give the same class when every line bundle has the same degree on them. A line bundle is ample if some positive tensor power of it embeds the scheme in projective space.
 
@@ -1276,7 +1276,7 @@
 
 **Remember:** Parametrizing flat closed subschemes with fixed Hilbert polynomial produces a projective moduli scheme.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#1163. MSC 14C05 (Parametrization (Chow and Hilbert schemes)), 14D20. arXiv math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#3620. MSC 14C05 (Parametrization (Chow and Hilbert schemes)), 14D20. arXiv math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** Fix projective space over a field and a polynomial P. The Hilbert functor assigns each base scheme T the flat, finitely presented closed subschemes of projective space over T with fibrewise Hilbert polynomial P.
 
@@ -1294,7 +1294,7 @@
 
 **Remember:** Remembering the theta divisor alongside the Jacobian torus makes the period map M<sub>g</sub> → A<sub>g</sub> injective (Torelli's theorem).
 
-*Makes the theorem clean to state or prove.* Rank \#1171. MSC 14C34 (Torelli problem), 14H40. arXiv math.AG. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#5193. MSC 14C34 (Torelli problem), 14H40. arXiv math.AG. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The Jacobian J(C) = H⁰(C, Ω¹)\*/H₁(C, ℤ) of a smooth projective curve C of genus g carries a canonical principal polarization given by the intersection pairing on H₁(C, ℤ), geometrically encoded by the theta divisor Θ ⊂ J(C) up to translation.
 
@@ -1312,7 +1312,7 @@
 
 **Remember:** Transition functions of a rank-1 bundle are 1-cocycles in 𝒪\*, identifying Pic(X) canonically with H¹(X, 𝒪\*).
 
-*True by definition. Confidence: medium.* Rank \#1672. MSC 14C22 (Picard groups), 14F06. arXiv math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition. Confidence: medium.* Rank \#3343. MSC 14C22 (Picard groups), 14F06. arXiv math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The frame sheaf of a line bundle sends each open set to the bases of the bundle there. It is an 𝒪\*-torsor: it has sections locally, and any two frames on the same open set differ by a unique unit.
 
@@ -1328,7 +1328,7 @@
 
 **Remember:** Modding algebraic cycles out by divisors of rational functions makes CH\*(X)\_ℚ isomorphic to K₀(X)\_ℚ.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#1683. MSC 14C15 ((Equivariant) Chow groups and rings; motives), 14C35, 14C40. arXiv math.AG, math.KT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#1265. MSC 14C15 ((Equivariant) Chow groups and rings; motives), 14C35, 14C40. arXiv math.AG, math.KT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Chow group is algebraic cycles, finite integer sums of subvarieties, modulo rational equivalence. A cycle is rationally equivalent to zero when it is a sum of divisors of rational functions on subvarieties one dimension higher.
 
@@ -1346,7 +1346,7 @@
 
 **Remember:** Encoding a Hodge decomposition as a real algebraic action of ℂ\* gives tensors, duals, and maps automatically.
 
-*True by definition.* Rank \#1699. MSC 14C30 (Transcendental methods, Hodge theory (algebro-geometric aspects)), 20G05, 18M25. arXiv math.AG, math.RT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2753. MSC 14C30 (Transcendental methods, Hodge theory (algebro-geometric aspects)), 20G05, 18M25. arXiv math.AG, math.RT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A real Hodge structure is a finite-dimensional real vector space V with a real algebraic homomorphism h: ℂ\* → GL(V), where V<sup>p,q</sup> is the eigenspace on which z acts by z<sup>−p</sup> z̄<sup>−q</sup>.
 
@@ -1365,7 +1365,7 @@
 
 **Remember:** Dividing Pic(X) by algebraic equivalence embeds NS(X) into H²(X, ℤ) of type (1, 1), bounding Picard rank by h<sup>1,1</sup>.
 
-*True by definition.* Rank \#2290. MSC 14C22 (Picard groups), 14C30, 14C20. arXiv math.AG. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#4726. MSC 14C22 (Picard groups), 14C30, 14C20. arXiv math.AG. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Let X be a smooth projective variety over ℂ. The Picard group Pic(X) is the group of line bundles up to isomorphism. Its subgroup Pic⁰(X) holds the classes that an algebraic family joins to the trivial bundle (algebraic equivalence). The Néron–Severi group is NS(X) = Pic(X)/Pic⁰(X), and its rank ρ(X) is the Picard number. Over ℂ, NS(X) is also the image of the first Chern class c₁ from Pic(X) to H²(X, ℤ).
 
@@ -1383,7 +1383,7 @@
 
 **Remember:** Taking determinants of the conormal exact sequence yields ω<sub>D</sub> ≅ (ω<sub>X</sub> ⊗ 𝒪(D))\|<sub>D</sub> immediately for smooth hypersurfaces.
 
-*True by definition.* Rank \#3828. MSC 14C20 (Divisors, linear systems, invertible sheaves), 32L05. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#4944. MSC 14C20 (Divisors, linear systems, invertible sheaves), 32L05. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The canonical bundle is the line bundle of top-degree holomorphic forms, the determinant of the cotangent bundle. For a smooth hypersurface D, the conormal bundle, functions vanishing on D modulo products of two such, is the line bundle 𝒪(−D) restricted to D.
 
@@ -1401,7 +1401,7 @@
 
 **Remember:** Defining D·C = χ(C, 𝒪(D)\|<sub>C</sub>) − χ(C, 𝒪<sub>C</sub>) works for self-intersections without moving and gives E² = −1 on blowups.
 
-*True by definition. Confidence: medium.* Rank \#3848. MSC 14C17 (Intersection theory, characteristic classes, intersection multiplicities in algebraic geometry), 14C20, 14J26. arXiv math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition. Confidence: medium.* Rank \#7775. MSC 14C17 (Intersection theory, characteristic classes, intersection multiplicities in algebraic geometry), 14C20, 14J26. arXiv math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let X be a smooth projective surface over an algebraically closed field. A curve C in X is a closed integral subscheme of dimension 1, and a divisor D is a finite integer sum of curves. The divisor D has a line bundle 𝒪(D), whose sections are the rational functions f with div(f) + D ≥ 0. The intersection number D·C is the degree of the restriction of 𝒪(D) to C. The degree of a line bundle ℒ on C is χ(C, ℒ) − χ(C, 𝒪<sub>C</sub>), a difference of Euler characteristics. If ℒ has a nonzero section, it is the number of zeros of the section, counted with multiplicity.
 
@@ -1422,7 +1422,7 @@
 
 **Remember:** Axiomatizing linearity, moving lemmas, and pushforward compatibility makes cycles modulo equivalence an intersection ring.
 
-*True by definition.* Rank \#4722. MSC 14C25 (Algebraic cycles), 14C15. arXiv math.AG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#10666. MSC 14C25 (Algebraic cycles), 14C15. arXiv math.AG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** An adequate equivalence relation (Samuel, 1958) on algebraic cycles of smooth projective varieties is an equivalence relation compatible with addition, pullbacks along flat/general maps via Chow's moving lemma, and proper pushforwards; examples include rational, algebraic, homological, and numerical equivalence.
 
@@ -1440,7 +1440,7 @@
 
 **Remember:** Imposing \[X\] = \[Z\] + \[X − Z\] and \[X × Y\] = \[X\]\[Y\] makes every additive multiplicative invariant a ring homomorphism.
 
-*True by definition.* Rank \#4742. MSC 14C15 ((Equivariant) Chow groups and rings; motives), 14G15. arXiv math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#9740. MSC 14C15 ((Equivariant) Chow groups and rings; motives), 14G15. arXiv math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** Fix a field k. A variety over k is a space glued from finitely many solution sets of polynomial equations with coefficients in k. The Grothendieck ring K₀(Var<sub>k</sub>) is the abelian group with one generator \[X\] for each variety X and two kinds of relations: \[X\] = \[Y\] when X and Y are isomorphic, and \[X\] = \[Z\] + \[X − Z\] when Z is a closed subvariety of X. The product is \[X\]·\[Y\] = \[X × Y\]. The class of a point is 1, and 𝕃 is the class of the affine line 𝔸¹.
 
@@ -1458,7 +1458,7 @@
 
 **Remember:** When every local ring is a UFD, codimension-1 cycles (Weil) match locally single-equation divisors (Cartier).
 
-*Makes the theorem clean to state or prove.* Rank \#6479. MSC 14C20 (Divisors, linear systems, invertible sheaves), 14M05, 14C22. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#5245. MSC 14C20 (Divisors, linear systems, invertible sheaves), 14M05, 14C22. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A Noetherian scheme is locally factorial if every local ring is a unique factorization domain. A Weil divisor is an integer sum of prime divisors, which are the integral closed subschemes of codimension one. A Cartier divisor is a divisor that locally has one equation.
 
@@ -1474,7 +1474,7 @@
 
 **Remember:** Weil divisors ignore codimension ≥ 2, so the canonical class of the smooth locus extends uniquely to any normal variety.
 
-*Makes the theorem clean to state or prove.* Rank \#6503. MSC 14C20 (Divisors, linear systems, invertible sheaves), 14M05. arXiv math.AG. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#7174. MSC 14C20 (Divisors, linear systems, invertible sheaves), 14M05. arXiv math.AG. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** On a normal variety X, the class group Cl(X) is the group of integer sums of prime divisors, the codimension-one subvarieties, modulo divisors of nonzero rational functions.
 
@@ -1492,7 +1492,7 @@
 
 **Remember:** Parametrizing length-n subschemes instead of unordered n-tuples resolves the symmetric product into a smooth 2n-fold.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#6520. MSC 14C05 (Parametrization (Chow and Hilbert schemes)), 14J10. arXiv math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9491. MSC 14C05 (Parametrization (Chow and Hilbert schemes)), 14J10. arXiv math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Let k be an algebraically closed field and R = k\[x, y\]. A point of the Hilbert scheme of n points of the plane is an ideal I of R such that R/I has dimension n over k. For n distinct points, I is the ideal of the polynomials that vanish at them. When points collide, the ideal keeps a direction: (x, y²) and (x², y) are different points for n = 2. For a scheme X, a map from a scheme T to the Hilbert scheme of n points of X is a closed subscheme of T × X whose functions are locally free of rank n over the functions on T.
 
@@ -1510,7 +1510,7 @@
 
 **Remember:** A bilinear form with ψ(x, h(i)y) positive definite splits every sub-Hodge structure, making polarized structures semisimple.
 
-*True by definition. Confidence: medium.* Rank \#6543. MSC 14C30 (Transcendental methods, Hodge theory (algebro-geometric aspects)), 14K02, 32G20. arXiv math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition. Confidence: medium.* Rank \#2774. MSC 14C30 (Transcendental methods, Hodge theory (algebro-geometric aspects)), 14K02, 32G20. arXiv math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A rational Hodge structure of weight n is a finite-dimensional vector space V over ℚ with a homomorphism h from ℂ<sup>×</sup> to GL(V ⊗ ℝ) such that the matrix entries of h(z) are polynomials in the real and imaginary parts of z and in 1/(z z̄), and h(r) = r<sup>−n</sup> for real r. A polarization of V is a bilinear form ψ on V with rational values such that ψ(h(z)x, h(z)y) = (z z̄)<sup>−n</sup> ψ(x, y), and such that the form ψ(x, h(i)y) on V ⊗ ℝ is symmetric and positive definite. Authors differ in the sign and in a power of 2πi. A sub-Hodge structure is a subspace W of V such that every h(z) maps W ⊗ ℝ to itself.
 
@@ -1528,7 +1528,7 @@
 
 **Remember:** Requiring deg(ℒ\|<sub>C</sub>) ≥ 0 on every curve is preserved by projection formula under arbitrary morphisms, unlike ampleness.
 
-*True by definition. Confidence: medium.* Rank \#7406. MSC 14C20 (Divisors, linear systems, invertible sheaves), 14C17. arXiv math.AG. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition. Confidence: medium.* Rank \#10653. MSC 14C20 (Divisors, linear systems, invertible sheaves), 14C17. arXiv math.AG. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Let X be a proper scheme over a field, for example a projective variety. A curve in X is a closed integral subscheme of dimension 1. A line bundle ℒ on X restricts to each curve C, and the restriction has an integer degree. On a smooth curve over an algebraically closed field this is the number of zeros minus the number of poles of a nonzero rational section. The line bundle ℒ is nef if its degree on every curve C in X is at least 0. A Cartier divisor D is nef if 𝒪(D) is nef, that is, if the intersection number D·C is at least 0 for every curve C. An ample line bundle has positive degree on every curve, so it is nef.
 
@@ -1549,7 +1549,7 @@
 
 **Remember:** Encoding a subvariety by the hypersurface of linear spaces meeting it embeds all effective cycles into projective space.
 
-*True by definition.* Rank \#7426. MSC 14C05 (Parametrization (Chow and Hilbert schemes)), 14C25. arXiv math.AG. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#10071. MSC 14C05 (Parametrization (Chow and Hilbert schemes)), 14C25. arXiv math.AG. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The Chow form of an irreducible projective subvariety Z ⊂ ℙ<sup>n−1</sup> of dimension k − 1 and degree d is the defining equation of the hypersurface in the Grassmannian of linear subspaces of codimension k that meet Z; Chow coordinates extend this multiplicatively to effective cycles, forming the Chow variety Gr(k, d, n).
 
@@ -1567,7 +1567,7 @@
 
 **Remember:** Blowing up Z × {0} in X × 𝔸¹ deforms X into the normal cone of Z, reducing intersection theory to vector bundles.
 
-*True by definition.* Rank \#9987. MSC 14C17 (Intersection theory, characteristic classes, intersection multiplicities in algebraic geometry), 14F42, 14A15. arXiv math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#3636. MSC 14C17 (Intersection theory, characteristic classes, intersection multiplicities in algebraic geometry), 14F42, 14A15. arXiv math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Let Z ⊂ X = Spec A be the closed subscheme cut out by an ideal I. The extended Rees algebra is the subring R = A\[t, I t⁻¹\] of A\[t, t⁻¹\]: the finite sums of terms a t<sup>−j</sup> with a in I<sup>j</sup> for j &gt; 0 and a in A for j ≤ 0. The deformation space is D = Spec R, a scheme over the affine line 𝔸¹ = Spec k\[t\]. For a general X the same construction glues over affine opens.
 
@@ -1586,7 +1586,7 @@
 
 **Remember:** Modding Pic(X ×<sub>S</sub> T) out by pullbacks from T makes line bundles on a family a representable scheme.
 
-*Rules out counterexamples.* Rank \#11251. MSC 14C22 (Picard groups), 14A15. arXiv math.AG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#11748. MSC 14C22 (Picard groups), 14A15. arXiv math.AG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The relative Picard functor of f: X → S sends an S-scheme T to the line bundles on X<sub>T</sub> = X ×<sub>S</sub> T modulo those pulled back from T, and then sheafifies in the fppf topology.
 
@@ -1604,7 +1604,7 @@
 
 **Remember:** Requiring every proper subbundle F ⊂ E to satisfy μ(F) &lt; μ(E) isolates simple bundles forming a separated moduli variety.
 
-*Rules out counterexamples.* Rank \#1187. MSC 14D20 (Algebraic moduli problems, moduli of vector bundles), 14H60. arXiv math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#5510. MSC 14D20 (Algebraic moduli problems, moduli of vector bundles), 14H60. arXiv math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The slope of a nonzero vector bundle (or torsion-free sheaf) E on a smooth projective curve is μ(E) = deg(E)/rk(E). E is slope-semistable (respectively slope-stable) if every nonzero proper subsheaf F ⊂ E satisfies μ(F) ≤ μ(E) (respectively μ(F) &lt; μ(E)).
 
@@ -1622,7 +1622,7 @@
 
 **Remember:** Differentiating chart gluings along a tangent vector gives a 1-cocycle in H¹(X, T<sub>X</sub>) classifying first-order deformations.
 
-*True by definition.* Rank \#1712. MSC 14D15 (Formal methods and deformations in algebraic geometry), 32G05, 14J10. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#3528. MSC 14D15 (Formal methods and deformations in algebraic geometry), 32G05, 14J10. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For a smooth deformation 𝔛 → B with central fiber X = 𝔛<sub>0</sub>, the Kodaira–Spencer map ρ: T<sub>0</sub> B → H¹(X, T<sub>X</sub>) is the connecting homomorphism of the short exact tangent sequence 0 → T<sub>X</sub> → T\_𝔛\|<sub>X</sub> → T<sub>0</sub> B ⊗ 𝒪<sub>X</sub> → 0.
 
@@ -1640,7 +1640,7 @@
 
 **Remember:** Dropping the universal family lets a coarse moduli space M classify isomorphism classes universally despite automorphisms.
 
-*Makes the theorem clean to state or prove.* Rank \#1730. MSC 14D22 (Fine and coarse moduli spaces), 14H10. arXiv math.AG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#491. MSC 14D22 (Fine and coarse moduli spaces), 14H10. arXiv math.AG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A scheme M is a coarse moduli space for a moduli functor F if there is a natural transformation τ: F → Hom(−, M) that is a bijection on geometric points and initial among all natural transformations from F to representable functors (unlike a fine moduli space, no universal family over M is demanded).
 
@@ -1658,7 +1658,7 @@
 
 **Remember:** Peeling off the unique maximal-slope subbundle iteratively filters every bundle into decreasing semistable slope pieces.
 
-*Makes the theorem clean to state or prove.* Rank \#3865. MSC 14D20 (Algebraic moduli problems, moduli of vector bundles), 14H60, 32L05. arXiv math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#9543. MSC 14D20 (Algebraic moduli problems, moduli of vector bundles), 14H60, 32L05. arXiv math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Harder–Narasimhan filtration of a vector bundle E on a smooth projective curve is a filtration 0 = E<sub>0</sub> ⊂ E<sub>1</sub> ⊂ ⋯ ⊂ E<sub>m</sub> = E whose successive quotients F<sub>i</sub> = E<sub>i</sub>/E<sub>i−1</sub> are semistable with strictly decreasing slopes μ(F<sub>1</sub>) &gt; μ(F<sub>2</sub>) &gt; ⋯ &gt; μ(F<sub>m</sub>).
 
@@ -1676,7 +1676,7 @@
 
 **Remember:** Sending each fiber X<sub>s</sub> to its Hodge filtration in a fixed cohomology space yields a holomorphic, horizontal period map.
 
-*True by definition.* Rank \#3895. MSC 14D07 (Variation of Hodge structures (algebro-geometric aspects)), 32G20. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#8481. MSC 14D07 (Variation of Hodge structures (algebro-geometric aspects)), 32G20. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Given a smooth projective family f: X → S of complex manifolds, parallel transport identifies each fiber's cohomology H<sup>k</sup>(X<sub>s</sub>, ℤ) with a fixed lattice H up to monodromy Γ; the period mapping Φ: S → Γ\\D sends s to the Hodge filtration F• H<sup>k</sup>(X<sub>s</sub>, ℂ) inside the classifying period domain D.
 
@@ -1694,7 +1694,7 @@
 
 **Remember:** Since flatness over a DVR means π-torsion-free, closing Z ⊂ ℙⁿ<sub>K</sub> in ℙⁿ<sub>R</sub> yields its unique flat projective model.
 
-*True by definition.* Rank \#7450. MSC 14D10 (Arithmetic ground fields (finite, local, global) and families or fibrations), 14B25, 13C11. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#3896. MSC 14D10 (Arithmetic ground fields (finite, local, global) and families or fibrations), 14B25, 13C11. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let R be a discrete valuation ring with uniformizer π (a generator of its maximal ideal), fraction field K and residue field k = R/πR. For a scheme X over R, the generic fibre X<sub>K</sub> is the fibre over the generic point of Spec R, and the special fibre X<sub>k</sub> is the fibre over the closed point. On an affine open set Spec A they are Spec A\[1/π\] and Spec A/πA.
 
@@ -1714,7 +1714,7 @@
 
 **Remember:** Asking for an unramified diagonal isolates algebraic stacks with finite discrete stabilizers and étale atlases.
 
-*Makes the theorem clean to state or prove.* Rank \#7473. MSC 14D23 (Stacks and moduli problems), 14B25. arXiv math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#10141. MSC 14D23 (Stacks and moduli problems), 14B25. arXiv math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An algebraic stack is Deligne–Mumford if some scheme maps onto it by an étale surjective map. The diagonal 𝒳 → 𝒳 × 𝒳 of a stack records the automorphism groups of its objects, which are called stabilizer groups.
 
@@ -1733,7 +1733,7 @@
 
 **Remember:** Counting stack points with weight 1/\|Aut\| repairs the j-line's naive Euler characteristic 1 to ζ(−1) = −1/12.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#7495. MSC 14D23 (Stacks and moduli problems), 14H52, 11F11. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11047. MSC 14D23 (Stacks and moduli problems), 14H52, 11F11. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** An elliptic curve over a base S is a smooth proper family of curves of genus 1 over S with a chosen section. The moduli stack M<sub>1,1</sub> assigns to each S the groupoid of elliptic curves over S and their isomorphisms. Over ℂ every elliptic curve is ℂ/(ℤ + ℤτ) for some τ in the upper half-plane ℍ, and two values of τ give isomorphic curves exactly when a matrix in SL₂(ℤ) carries one to the other. So M<sub>1,1</sub> is the quotient of ℍ by SL₂(ℤ) in which each point keeps its stabiliser, the automorphism group of the curve. Its orbifold Euler characteristic weights each piece by 1 over the order of this group.
 
@@ -1752,7 +1752,7 @@
 
 **Remember:** Slicing a projective variety by a generic pencil leaves only isolated quadratic nodes for monodromy induction.
 
-*Rules out counterexamples.* Rank \#10710. MSC 14D05 (Structure of families (Picard-Lefschetz, monodromy, etc.)), 14F20. arXiv math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#11518. MSC 14D05 (Structure of families (Picard-Lefschetz, monodromy, etc.)), 14F20. arXiv math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Lefschetz pencil on a smooth projective variety V ⊂ ℙⁿ is a 1-parameter family of hyperplane sections whose axis meets V transversely and whose singular fibers each have only a single ordinary double point.
 
@@ -1770,7 +1770,7 @@
 
 **Remember:** Requiring flat derivatives of Fᵖ to land in F<sup>p−1</sup> governs period maps and passes to tensor products by Leibniz.
 
-*True by definition. Confidence: medium.* Rank \#11537. MSC 14D07 (Variation of Hodge structures (algebro-geometric aspects)), 32G20. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition. Confidence: medium.* Rank \#6585. MSC 14D07 (Variation of Hodge structures (algebro-geometric aspects)), 32G20. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A variation of Hodge structure on a complex manifold B is a local system of lattices with a holomorphic Hodge filtration Fᵖ satisfying Griffiths transversality: ∇(Fᵖ) ⊂ F<sup>p−1</sup> ⊗ Ω¹<sub>B</sub>.
 
@@ -1788,7 +1788,7 @@
 
 **Remember:** A proper birational map from a smooth variety resolves singularities into smooth models with normal crossings.
 
-*Makes the theorem clean to state or prove.* Rank \#544. MSC 14E15 (Global theory and resolution of singularities (algebro-geometric aspects)), 14B05. arXiv math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#895. MSC 14E15 (Global theory and resolution of singularities (algebro-geometric aspects)), 14B05. arXiv math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A resolution of singularities of an algebraic variety V is a proper birational morphism f: W → V from a smooth variety W, often required to make the exceptional locus a simple normal-crossings divisor.
 
@@ -1807,7 +1807,7 @@
 
 **Remember:** The blowup is the terminal map turning a closed center into an effective Cartier divisor, needing no coordinates.
 
-*True by definition.* Rank \#714. MSC 14E05 (Rational and birational maps), 14A15. arXiv math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#4482. MSC 14E05 (Rational and birational maps), 14A15. arXiv math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The blowup of X along a closed subscheme with ideal sheaf I is the universal morphism π to X that makes I locally principal, generated by a non-zero-divisor. Every other morphism with this property factors through π in exactly one way.
 
@@ -1823,7 +1823,7 @@
 
 **Remember:** Collecting all pluricanonical sections into R(X, K<sub>X</sub>) = ⊕ H⁰(X, K<sub>X</sub><sup>⊗ n</sup>) makes its Proj the unique canonical model.
 
-*True by definition.* Rank \#1200. MSC 14E05 (Rational and birational maps), 14E30. arXiv math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#4819. MSC 14E05 (Rational and birational maps), 14E30. arXiv math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a smooth projective variety X with canonical bundle K<sub>X</sub>, the canonical (pluricanonical) ring is the graded ring R(X, K<sub>X</sub>) = ⊕<sub>n ≥ 0</sub> H⁰(X, K<sub>X</sub><sup>⊗ n</sup>). Its Proj, when finitely generated, is the canonical model of X, and its Krull dimension minus one is the Kodaira dimension.
 
@@ -1841,7 +1841,7 @@
 
 **Remember:** Requiring global sections of ℒ to separate points and tangent vectors equates very ampleness with closed immersions into ℙⁿ.
 
-*True by definition.* Rank \#1746. MSC 14E25 (Embeddings in algebraic geometry), 14C20. arXiv math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1676. MSC 14E25 (Embeddings in algebraic geometry), 14C20. arXiv math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An invertible sheaf ℒ on a proper k-scheme X is basepoint-free if its global sections generate every stalk, and very ample if its complete linear system defines a closed immersion i: X ↪︎ ℙⁿ<sub>k</sub> with ℒ ≅ i\*𝒪<sub>ℙⁿ</sub>(1); ℒ is ample if some positive power ℒ<sup>⊗ m</sup> is very ample.
 
@@ -1859,7 +1859,7 @@
 
 **Remember:** Normal local rings are unibranch, forcing every fiber of a proper birational map over a normal point to be connected.
 
-*True by definition.* Rank \#1763. MSC 14E05 (Rational and birational maps), 14A15, 14M05. arXiv math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#7329. MSC 14E05 (Rational and birational maps), 14A15, 14M05. arXiv math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A morphism f : X → Y of integral schemes is birational if it restricts to an isomorphism from a nonempty open subset of X onto a nonempty open subset of Y. Then X and Y have the same field of rational functions. The exceptional locus of f is the closed set of points of X that have no open neighbourhood which f maps isomorphically onto an open subset of Y. For the blow-up of a point in the plane, it is the exceptional line. A scheme Y is normal at a point y if the local ring 𝒪<sub>Y,y</sub> is a domain that is integrally closed in its fraction field.
 
@@ -1878,7 +1878,7 @@
 
 **Remember:** A smooth rational curve C ≅ ℙ¹ with C² = −1 is the exact criterion to contract C to a smooth point on a surface.
 
-*True by definition.* Rank \#1774. MSC 14E15 (Global theory and resolution of singularities (algebro-geometric aspects)), 14J26, 32S25. arXiv math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#6746. MSC 14E15 (Global theory and resolution of singularities (algebro-geometric aspects)), 14J26, 32S25. arXiv math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An exceptional curve of the first kind—or (−1)-curve—on a smooth projective surface X is a smooth irreducible curve C ≅ ℙ¹ with self-intersection number C · C = −1 (equivalently C · K<sub>X</sub> = −1 and C² &lt; 0 by adjunction).
 
@@ -1896,7 +1896,7 @@
 
 **Remember:** Blowing up until the boundary looks locally like z<sub>1</sub> ⋯ z<sub>k</sub> = 0 reduces singularities and discrepancies to combinatorics.
 
-*Makes the theorem clean to state or prove.* Rank \#2940. MSC 14E15 (Global theory and resolution of singularities (algebro-geometric aspects)), 14B05. arXiv math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#9091. MSC 14E15 (Global theory and resolution of singularities (algebro-geometric aspects)), 14B05. arXiv math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A divisor D on a smooth variety X has simple normal crossings (snc) if every irreducible component of D is smooth and near every point D is defined in local analytic or étale coordinates by a monomial equation z<sub>1</sub> z<sub>2</sub> ⋯ z<sub>k</sub> = 0.
 
@@ -1914,7 +1914,7 @@
 
 **Remember:** Over a regular scheme, finite covers cannot ramify only in codim ≥ 2, so étale covers extend across high-codim subsets.
 
-*Rules out counterexamples.* Rank \#2962. MSC 14E22 (Ramification problems in algebraic geometry), 14B25. arXiv math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#9604. MSC 14E22 (Ramification problems in algebraic geometry), 14B25. arXiv math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The branch locus of a finite morphism f: Y → X of normal integral schemes is the closed subset of X over which f fails to be étale; purity of the branch locus asserts that every irreducible component of the branch locus has pure codimension 1 whenever X is regular.
 
@@ -1932,7 +1932,7 @@
 
 **Remember:** Tensoring irreducible Γ-representations with ℂ² produces the exact affine ADE graph of the minimal resolution of ℂ²/Γ.
 
-*Makes the theorem clean to state or prove.* Rank \#4764. MSC 14E16 (McKay correspondence), 14B05. arXiv math.AG, math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#8930. MSC 14E16 (McKay correspondence), 14B05. arXiv math.AG, math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a finite subgroup Γ ⊂ SL₂(ℂ) with natural representation V = ℂ², the McKay graph has vertices the irreducible representations χ<sub>i</sub> of Γ and n<sub>ij</sub> edges from χ<sub>i</sub> to χ<sub>j</sub> where n<sub>ij</sub> is the multiplicity of χ<sub>j</sub> in V ⊗ χ<sub>i</sub>.
 
@@ -1950,7 +1950,7 @@
 
 **Remember:** Taking the integral closure of normal W in a finite extension L/K(W) yields the unique normal branched cover with field L.
 
-*True by definition.* Rank \#5677. MSC 14E20 (Coverings in algebraic geometry), 14H30. arXiv math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#6594. MSC 14E20 (Coverings in algebraic geometry), 14H30. arXiv math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An algebraic branched covering is a dominant finite morphism f: V → W of normal varieties of the same dimension whose generic fiber has finite degree d = \[K(V):K(W)\], ramifying over a proper closed branch locus where fibers have fewer than d distinct points.
 
@@ -1968,7 +1968,7 @@
 
 **Remember:** Defining the ramification divisor as the length of Ω<sub>X/Y</sub> turns Riemann–Hurwitz into comparing canonical degrees.
 
-*True by definition.* Rank \#6563. MSC 14E22 (Ramification problems in algebraic geometry), 14H30, 14H05. arXiv math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#9852. MSC 14E22 (Ramification problems in algebraic geometry), 14H30, 14H05. arXiv math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a separable finite morphism f: X → Y of smooth proper curves, the ramification divisor R is ∑ length(Ω<sub>X/Y, x</sub>) · \[x\], which equals (e<sub>x</sub> − 1)\[x\] at tamely ramified points.
 
@@ -1987,7 +1987,7 @@
 
 **Remember:** Killing E-torsion on X ×<sub>S</sub> S′ recovers the universal blow-up of X along X ∩ Z, separating branches cleanly.
 
-*True by definition.* Rank \#6589. MSC 14E05 (Rational and birational maps), 14A15. arXiv math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#9876. MSC 14E05 (Rational and birational maps), 14A15. arXiv math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** Let Z be a closed subscheme of a scheme S. The blow-up b : S′ → S along Z is the universal morphism under which the preimage E of Z, the exceptional divisor, becomes an effective Cartier divisor: cut out locally by one function that is not a zero divisor. Let f : X → S be a morphism, for example a closed subscheme. The fibre product X ×<sub>S</sub> S′, the preimage of X in S′, often has extra parts inside the preimage of E. The strict transform X′ is the closed subscheme of X ×<sub>S</sub> S′ cut out by the functions that a power of a local equation of E kills.
 
@@ -2006,7 +2006,7 @@
 
 **Remember:** For tame ramification index b coprime to char, adjoining a base root of index divisible by b makes the compositum unramified.
 
-*Makes the theorem clean to state or prove.* Rank \#7515. MSC 14E20 (Coverings in algebraic geometry), 14E22, 11S15. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#11468. MSC 14E20 (Coverings in algebraic geometry), 14E22, 11S15. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A finite extension of local fields or discrete valuation rings is tamely ramified if its residue field extension is separable and its ramification index e is not divisible by the residue characteristic p.
 
@@ -2024,7 +2024,7 @@
 
 **Remember:** Closed diagonals make maps agreeing on dense opens agree on their union, giving every rational map a largest domain.
 
-*Rules out counterexamples.* Rank \#8527. MSC 14E05 (Rational and birational maps), 14A15. arXiv math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#11524. MSC 14E05 (Rational and birational maps), 14A15. arXiv math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A rational map from a scheme X to a scheme Y is a class of pairs (U, f), where U is a dense open subset of X and f : U → Y is a morphism. Two pairs (U, f) and (V, g) are in the same class if f and g agree on a dense open subset of U ∩ V. The rational map is defined at a point x if x lies in U for some pair (U, f) in the class. The domain of definition is the set of these points.
 
@@ -2042,7 +2042,7 @@
 
 **Remember:** Finite-dimensional cohomology with cycle classes, Künneth, and Poincaré duality forces rationality of Z(X, t).
 
-*True by definition.* Rank \#50. MSC 14F20 (Étale and other Grothendieck topologies and (co)homologies), 14G10. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#2061. MSC 14F20 (Étale and other Grothendieck topologies and (co)homologies), 14G10. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The zeta function of a smooth projective variety X over 𝔽<sub>q</sub> is Z(X,t) = exp(∑ₙ≥₁ \#X(𝔽<sub>qⁿ</sub>)tⁿ/n). A Weil cohomology gives each such variety finite-dimensional graded vector spaces with cycle classes, a Künneth formula and Poincaré duality.
 
@@ -2060,7 +2060,7 @@
 
 **Remember:** Adding finite generation of every local relation kernel makes coherent sheaves closed under kernels and cokernels.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#298. MSC 14F06 (Sheaves in algebraic geometry), 18F20. arXiv math.AG. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Rules out counterexamples. Confidence: medium.* Rank \#1520. MSC 14F06 (Sheaves in algebraic geometry), 18F20. arXiv math.AG. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A sheaf of modules F on a ringed space is coherent if it is locally finitely generated and satisfies a kernel condition. The condition is that for every open U and every finite p, each map 𝒪<sub>U</sub>ᵖ → F\|<sub>U</sub> has a locally finitely generated kernel.
 
@@ -2078,7 +2078,7 @@
 
 **Remember:** Analytification ℱ ↦ ℱ<sup>an</sup> on a complex projective variety is an equivalence of coherent sheaves preserving cohomology.
 
-*Makes the theorem clean to state or prove.* Rank \#302. MSC 14F25 (Classical real and complex (co)homology in algebraic geometry), 32C35, 14F06. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#1631. MSC 14F25 (Classical real and complex (co)homology in algebraic geometry), 32C35, 14F06. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a scheme X of finite type over ℂ, its analytification X<sup>an</sup> is the complex analytic space on X(ℂ) with holomorphic structure sheaf 𝒪\_{X<sup>an</sup>}, and analytification sends an algebraic sheaf ℱ to ℱ<sup>an</sup> = λ<sup>−1</sup>ℱ ⊗\_{λ<sup>−1</sup>𝒪<sub>X</sub>} 𝒪\_{X<sup>an</sup>}.
 
@@ -2096,7 +2096,7 @@
 
 **Remember:** Twisting the canonical bundle K<sub>X</sub> by an ample line bundle L kills H<sup>q</sup>(X, K<sub>X</sub> ⊗ L) for all q &gt; 0 in characteristic zero.
 
-*Makes the theorem clean to state or prove.* Rank \#405. MSC 14F17 (Vanishing theorems in algebraic geometry), 14C20. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#2722. MSC 14F17 (Vanishing theorems in algebraic geometry), 14C20. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** On a smooth projective variety X of dimension d over a field of characteristic zero, an invertible sheaf L is ample if some positive power gives a projective embedding (over ℂ, equivalently admitting a Hermitian metric with strictly positive curvature form).
 
@@ -2114,7 +2114,7 @@
 
 **Remember:** Fixed points of Frobenius on X(𝔽̄<sub>q</sub>) equal the alternating sum of Frobenius traces on ℓ-adic cohomology.
 
-*Makes the theorem clean to state or prove.* Rank \#557. MSC 14F20 (Étale and other Grothendieck topologies and (co)homologies), 14G15, 11G25. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#3929. MSC 14F20 (Étale and other Grothendieck topologies and (co)homologies), 14G15, 11G25. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Let X be a separated scheme of finite type over 𝔽<sub>q</sub>, and X̄ the same equations over an algebraic closure. The Frobenius map F of X̄ raises each coordinate to the qth power, so the fixed points of Fⁿ are the points of X over 𝔽<sub>qⁿ</sub>. For a prime ℓ not dividing q, F acts on the ℓ-adic cohomology groups with compact supports Hⁱ<sub>c</sub>(X̄, ℚ<sub>ℓ</sub>), which are finite-dimensional and 0 unless 0 ≤ i ≤ 2 dim X. The trace formula says that \#X(𝔽<sub>qⁿ</sub>) = ∑ (−1)ⁱ tr(Fⁿ \| Hⁱ<sub>c</sub>(X̄, ℚ<sub>ℓ</sub>)).
 
@@ -2133,7 +2133,7 @@
 
 **Remember:** Because X − Y is affine (Stein) of dimension n, H<sup>k</sup>(X) → H<sup>k</sup>(Y) is an isomorphism for every k &lt; n − 1.
 
-*Makes the theorem clean to state or prove.* Rank \#725. MSC 14F25 (Classical real and complex (co)homology in algebraic geometry), 14C30. arXiv math.AG, math.AT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#1893. MSC 14F25 (Classical real and complex (co)homology in algebraic geometry), 14C30. arXiv math.AG, math.AT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a smooth complex projective variety X ⊂ ℙ<sup>N</sup> of complex dimension n, a hyperplane section Y = X ∩ H is the intersection of X with a hyperplane H (more generally, the zero locus of a section of an ample line bundle) such that X − Y is smooth and affine.
 
@@ -2152,7 +2152,7 @@
 
 **Remember:** Defining π₁(X) as automorphisms of the fiber functor on finite étale covers gives π₁(Spec k) = Gal(k<sup>sep</sup>/k).
 
-*True by definition.* Rank \#738. MSC 14F35 (Homotopy theory and fundamental groups in algebraic geometry), 11R32, 11S20. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#1275. MSC 14F35 (Homotopy theory and fundamental groups in algebraic geometry), 11R32, 11S20. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The étale fundamental group π₁<sup>ét</sup>(X, x̄) of a connected scheme X is the profinite automorphism group of the fiber functor sending each finite étale cover Y → X to its geometric fiber over x̄.
 
@@ -2170,7 +2170,7 @@
 
 **Remember:** Defining M\~ via localizations M<sub>f</sub> equates QCoh(Spec A) with Mod<sub>A</sub>, killing higher cohomology on every affine scheme.
 
-*True by definition.* Rank \#933. MSC 14F06 (Sheaves in algebraic geometry), 14A15. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2206. MSC 14F06 (Sheaves in algebraic geometry), 14A15. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let A be a ring. Spec A is the space of prime ideals of A, and D(f) is the open set of primes that do not contain f. For an A-module M, the sheaf M\~ on Spec A has sections M<sub>f</sub> over D(f), where M<sub>f</sub> is M with f inverted. Its stalk at a prime 𝔭 is the localization of M at 𝔭. A sheaf of modules on a scheme is quasi-coherent if open sets of the form Spec A cover the scheme and on each of them the sheaf is M\~ for some A-module M.
 
@@ -2189,7 +2189,7 @@
 
 **Remember:** Defining ω<sub>X</sub> as the representing object of Hⁿ(X, −)\* extends Serre duality beyond smooth varieties.
 
-*Makes the theorem clean to state or prove.* Rank \#943. MSC 14F10 (Differentials and other special sheaves; D-modules; Bernstein-Sato ideals and polynomials), 14M05. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#1519. MSC 14F10 (Differentials and other special sheaves; D-modules; Bernstein-Sato ideals and polynomials), 14M05. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** For a Cohen–Macaulay scheme X of pure dimension n over a field, the normalized dualizing complex has cohomology only in degree −n, and the dualizing sheaf ω is that one sheaf. On smooth X, ω is the sheaf of top differential forms.
 
@@ -2208,7 +2208,7 @@
 
 **Remember:** Pairing algebraic differential forms against topological cycles yields the comparison isomorphism whose entries are periods.
 
-*Makes the theorem clean to state or prove.* Rank \#1208. MSC 14F40 (de Rham cohomology and algebraic geometry), 11J81, 14C30. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#2370. MSC 14F40 (de Rham cohomology and algebraic geometry), 11J81, 14C30. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Let X be a smooth algebraic variety over ℚ. Its algebraic de Rham cohomology Hⁿ<sub>dR</sub>(X/ℚ) is the hypercohomology of the complex of sheaves of algebraic differential forms; it is a ℚ-vector space. Its Betti cohomology is the singular cohomology Hⁿ(X(ℂ), ℚ) of the space of complex points. The period isomorphism is the isomorphism from Hⁿ<sub>dR</sub>(X/ℚ) ⊗ ℂ to Hⁿ(X(ℂ), ℚ) ⊗ ℂ that sends the class of a closed form ω to the function on cycles γ ↦ ∫ ω over γ. In bases of the two ℚ-vector spaces its matrix is the period matrix, and its entries are periods of X.
 
@@ -2226,7 +2226,7 @@
 
 **Remember:** Pairing (f\*, f\_\*), (⊗, Hom), and (f\_!, f<sup>!</sup>) turns every left-adjoint rule into its right-adjoint dual by Yoneda.
 
-*True by definition.* Rank \#1217. MSC 14F08 (Derived categories of sheaves, dg categories, and related constructions in algebraic geometry), 55N30, 18A40. arXiv math.AG, math.AT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#4308. MSC 14F08 (Derived categories of sheaves, dg categories, and related constructions in algebraic geometry), 55N30, 18A40. arXiv math.AG, math.AT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The six functors act on categories D(X), such as the derived category of sheaves of abelian groups on a locally compact Hausdorff space X. They form three adjoint pairs. For a map f: X → Y, the pullback f<sup>\*</sup>: D(Y) → D(X) is left adjoint to the direct image f<sub>\*</sub>. The tensor product − ⊗ A is left adjoint to the internal Hom(A, −). The direct image with compact support f<sub>!</sub>: D(X) → D(Y) is left adjoint to f<sup>!</sup>. For p: ℝⁿ → pt, p<sup>\*</sup>ℤ is the constant sheaf, p<sub>\*</sub>p<sup>\*</sup>ℤ = ℤ, p<sub>!</sub>p<sup>\*</sup>ℤ = ℤ\[−n\] and p<sup>!</sup>ℤ = ℤ\[n\]. The left adjoints obey three rules. Pullback commutes with ⊗. Base change: g<sup>\*</sup>f<sub>!</sub> ≅ f′<sub>!</sub>g′<sup>\*</sup> for a pullback square. Projection formula: f<sub>!</sub>(A ⊗ f<sup>\*</sup>B) ≅ f<sub>!</sub>A ⊗ B.
 
@@ -2246,7 +2246,7 @@
 
 **Remember:** Asking étale covers to split at every point places Nisnevich sheaves between Zariski and étale with excision.
 
-*Makes the theorem clean to state or prove.* Rank \#1227. MSC 14F20 (Étale and other Grothendieck topologies and (co)homologies), 14F42. arXiv math.AG, math.KT. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove.* Rank \#1814. MSC 14F20 (Étale and other Grothendieck topologies and (co)homologies), 14F42. arXiv math.AG, math.KT. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A Nisnevich covering of U is a family of étale maps Vᵢ → U such that every point u of U has a point v above it in some Vᵢ with the same residue field, κ(u) ≅ κ(v).
 
@@ -2264,7 +2264,7 @@
 
 **Remember:** Defining Ω<sub>B/A</sub> by universal A-derivations makes the conormal exact sequence and Jacobian test automatic.
 
-*True by definition.* Rank \#2307. MSC 14F10 (Differentials and other special sheaves; D-modules; Bernstein-Sato ideals and polynomials), 13N05. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#3688. MSC 14F10 (Differentials and other special sheaves; D-modules; Bernstein-Sato ideals and polynomials), 13N05. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** For a ring map A → B, the Kähler differentials Ω<sub>B/A</sub> form the B-module generated by symbols db subject to additivity, the Leibniz rule d(bc) = b dc + c db, and da = 0 for a ∈ A.
 
@@ -2283,7 +2283,7 @@
 
 **Remember:** Closing open sets under finite Boolean combinations gives the exact class preserved by algebraic maps (Chevalley).
 
-*Makes the theorem clean to state or prove.* Rank \#2979. MSC 14F45 (Topological properties in algebraic geometry), 14A15. arXiv math.AG. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#5002. MSC 14F45 (Topological properties in algebraic geometry), 14A15. arXiv math.AG. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A constructible set is a finite union of differences U minus V of retrocompact open sets, those whose intersection with every quasi-compact open is quasi-compact. In a Noetherian space, these are the finite unions of locally closed sets.
 
@@ -2301,7 +2301,7 @@
 
 **Remember:** Computing sheaf cohomology by Čech cochains on an affine cover immediately forces H<sup>n</sup>(X, ℱ) = 0 for all n ≥ r.
 
-*True by definition.* Rank \#3918. MSC 14F06 (Sheaves in algebraic geometry), 14F17. arXiv math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#6546. MSC 14F06 (Sheaves in algebraic geometry), 14F17. arXiv math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Let open sets U<sub>1</sub>, …, U<sub>r</sub> cover a space X, and let ℱ be a sheaf of abelian groups on X. Their Čech complex has in degree p the product of the groups of sections of ℱ over the intersections of p + 1 of the sets, one factor for each choice of indices i<sub>0</sub> &lt; … &lt; i<sub>p</sub>. Its differential is the alternating sum of the restriction maps that leave out one index. Čech cohomology is the cohomology of this complex. A term of degree p needs p + 1 different indices, so the complex is zero in every degree p ≥ r.
 
@@ -2320,7 +2320,7 @@
 
 **Remember:** Axiomatizing Hom(K, L) ≅ Hom(L, SK)\* turns Serre duality into a categorical invariant S(K) = ω• ⊗ K.
 
-*Makes the theorem clean to state or prove.* Rank \#3936. MSC 14F08 (Derived categories of sheaves, dg categories, and related constructions in algebraic geometry), 18G80, 14F06. arXiv math.AG, math.CT. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#2781. MSC 14F08 (Derived categories of sheaves, dg categories, and related constructions in algebraic geometry), 18G80, 14F06. arXiv math.AG, math.CT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A Serre functor on a triangulated category over a field is an equivalence S with natural isomorphisms Hom(K, L) ≅ Hom(L, S K)\*. A scheme is Gorenstein if its local rings have finite injective dimension over themselves. Its dualizing complex ω• is then locally a shifted line bundle.
 
@@ -2340,7 +2340,7 @@
 
 **Remember:** Allowing flat finite-presentation covers lets x ↦ xⁿ surject onto 𝔾<sub>m</sub> even in characteristic p \| n, unlike étale covers.
 
-*True by definition.* Rank \#4777. MSC 14F20 (Étale and other Grothendieck topologies and (co)homologies), 14L15. arXiv math.AG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#2057. MSC 14F20 (Étale and other Grothendieck topologies and (co)homologies), 14L15. arXiv math.AG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An fppf covering of a scheme T is a family of flat morphisms Tᵢ → T, locally of finite presentation, whose images cover T. A sequence 0 → G′ → G → G″ → 0 of commutative group schemes over S is exact in the fppf topology if G′ is the kernel of G → G″ and each point of G″(T) lifts to G after pullback to the members of some fppf covering of T.
 
@@ -2361,7 +2361,7 @@
 
 **Remember:** In characteristic p, mapping dx to \[x<sup>p−1</sup>dx\] identifies Ω<sup>i</sup><sub>X′</sub> with ℋ<sup>i</sup>(F\_\*Ω•<sub>X</sub>), explaining de Rham degeneration.
 
-*True by definition.* Rank \#4799. MSC 14F40 (de Rham cohomology and algebraic geometry), 14G17, 14A20. arXiv math.AG. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#9731. MSC 14F40 (de Rham cohomology and algebraic geometry), 14G17, 14A20. arXiv math.AG. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Cartier isomorphism is an isomorphism of sheaves on the Frobenius twist of a smooth scheme in characteristic p. Let X be smooth over a ring k in which p = 0. The Frobenius twist X′ is the base change of X along the p-th power map of k, and F : X → X′ is the relative Frobenius. The differential of the de Rham complex Ω<sup>•</sup> kills p-th powers, so F<sub>\*</sub>Ω<sup>•</sup> is 𝒪-linear on X′. The Cartier isomorphism goes from the i-forms on X′ to the cohomology sheaf ℋⁱ(F<sub>\*</sub>Ω<sup>•</sup>). It sends dx to the class of x<sup>p−1</sup>dx. For X = 𝔸¹, the kernel of d on k\[x\] is k\[xᵖ\], and the cokernel is free over k\[xᵖ\] with basis x<sup>p−1</sup>dx.
 
@@ -2382,7 +2382,7 @@
 
 **Remember:** Contracting fibers by scalar multiplication makes 𝔸¹-invariant presheaves send every vector bundle E → X to an isomorphism.
 
-*True by definition.* Rank \#6604. MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14J60. arXiv math.AG, math.KT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#11357. MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14J60. arXiv math.AG, math.KT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A vector bundle of rank r on a scheme X is a map p: E → X with an open cover of X by sets U such that the part of E over U is isomorphic to U × 𝔸<sup>r</sup> over U, and on each overlap the change of trivialization is an invertible r × r matrix of functions. The changes are linear, so two structures are defined on all of E: the zero section s: X → E, and scalar multiplication 𝔸¹ × E → E.
 
@@ -2401,7 +2401,7 @@
 
 **Remember:** One-way generating objects with no higher Exts form a tilting sum T identifying Dᵇ(X) with Dᵇ(End(T)-mod).
 
-*Makes the theorem clean to state or prove.* Rank \#7539. MSC 14F08 (Derived categories of sheaves, dg categories, and related constructions in algebraic geometry), 18G80, 16E35. arXiv math.AG, math.RT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#9371. MSC 14F08 (Derived categories of sheaves, dg categories, and related constructions in algebraic geometry), 18G80, 16E35. arXiv math.AG, math.RT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A full strong exceptional collection is an ordered list of objects E₁,…,Eₘ that generates a k-linear triangulated category. It must have End(Eᵢ) = k and no maps from a later Eⱼ to an earlier Eᵢ. It must also have Hom(Eᵢ, Eⱼ\[t\]) = 0 for all i, j and all t ≠ 0, which is the meaning of strong.
 
@@ -2422,7 +2422,7 @@
 
 **Remember:** Encoding PDEs as modules over differential operators forces 𝒪<sub>X</sub>-coherent D-modules to be flat vector bundles.
 
-*Rules out counterexamples.* Rank \#7558. MSC 14F10 (Differentials and other special sheaves; D-modules; Bernstein-Sato ideals and polynomials), 16S32. arXiv math.AG, math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Rules out counterexamples.* Rank \#4522. MSC 14F10 (Differentials and other special sheaves; D-modules; Bernstein-Sato ideals and polynomials), 16S32. arXiv math.AG, math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A D-module on a smooth variety X is a module over the sheaf 𝒟<sub>X</sub> of algebraic differential operators, where derivations act by the Leibniz rule D(fm) = (Df)m + f(Dm).
 
@@ -2438,7 +2438,7 @@
 
 **Remember:** Decomposing Frobenius semilinear modules into pure slope-s/r blocks classifies p-divisible groups by one convex polygon.
 
-*True by definition. Confidence: medium.* Rank \#7575. MSC 14F30 (p-adic cohomology, crystalline cohomology), 14L05, 14K10. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition. Confidence: medium.* Rank \#11717. MSC 14F30 (p-adic cohomology, crystalline cohomology), 14L05, 14K10. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Let k be an algebraically closed field of characteristic p, let K be the fraction field of its ring of Witt vectors, and let σ be the Frobenius map of K. An isocrystal is a K-vector space N of finite dimension with a bijective additive map F such that F(av) = σ(a)F(v). For coprime integers s and r with r &gt; 0, the isocrystal of slope s/r has a basis v, Fv, …, F<sup>r−1</sup>v with Fʳv = pˢv. The Dieudonné–Manin classification says that every isocrystal is a direct sum of such isocrystals, and that the summands are unique. The Newton polygon of N is the list of its slopes, where each summand of slope s/r adds the slope s/r to the list r times. An abelian variety A of dimension g has an isocrystal of dimension 2g: the Dieudonné module of A, a lattice over the Witt vectors with a Frobenius-linear map, with p inverted.
 
@@ -2457,7 +2457,7 @@
 
 **Remember:** Taking the shifted cone of (2πi)<sup>pℤ</sup> → Ω•/F<sup>p</sup> fits intermediate Jacobians and Hodge (p, p)-classes into one exact sequence.
 
-*True by definition.* Rank \#8542. MSC 14F43 (Other algebro-geometric (co)homologies (e.g., intersection, equivariant, Lawson, Deligne (co)homologies)). arXiv math.AG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#13135. MSC 14F43 (Other algebro-geometric (co)homologies (e.g., intersection, equivariant, Lawson, Deligne (co)homologies)). arXiv math.AG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Let Z(p) = (2πi)ᵖℤ, and let Ω•/Fᵖ be the complex of holomorphic forms of degree below p. Weight p Deligne cohomology is the cohomology of the cone of Z(p) → Ω•/Fᵖ, shifted by −1.
 
@@ -2475,7 +2475,7 @@
 
 **Remember:** Adjoining formal xⁿ/n! to ideals lets polynomials integrate in characteristic p, enabling crystalline cohomology.
 
-*Rules out counterexamples.* Rank \#9275. MSC 14F30 (p-adic cohomology, crystalline cohomology), 13N05. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Rules out counterexamples.* Rank \#4160. MSC 14F30 (p-adic cohomology, crystalline cohomology), 13N05. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The divided power algebra k⟨x⟩ is free over k on symbols x⁽ⁿ⁾, standing for xⁿ/n!, with x⁽ⁿ⁾x⁽ᵐ⁾ = binom(n+m, n) x⁽ⁿ⁺ᵐ⁾. Its differential sends x⁽ⁿ⁾ to x⁽ⁿ⁻¹⁾dx for n ≥ 1 and kills x⁽⁰⁾ = 1, so every x⁽ⁿ⁾dx has the primitive x⁽ⁿ⁺¹⁾.
 
@@ -2493,7 +2493,7 @@
 
 **Remember:** Representing derived functors by objects on X × Y turns composition of functors into kernel convolution.
 
-*True by definition.* Rank \#9295. MSC 14F08 (Derived categories of sheaves, dg categories, and related constructions in algebraic geometry), 18G80. arXiv math.AG, math.CT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#6860. MSC 14F08 (Derived categories of sheaves, dg categories, and related constructions in algebraic geometry), 18G80. arXiv math.AG, math.CT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Fourier–Mukai transform with kernel K on X ×<sub>S</sub> Y pulls a complex back from X, tensors it with K, and pushes it forward to Y: M ↦ Rp₂\*(Lp₁\*M ⊗ᴸ K).
 
@@ -2514,7 +2514,7 @@
 
 **Remember:** Étale-locally matrix algebras modulo Morita equivalence define the Brauer group Br(X) inside H²\_ét(X, 𝔾ₘ).
 
-*True by definition.* Rank \#11548. MSC 14F22 (Brauer groups of schemes), 16H05. arXiv math.AG, math.RA. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#5879. MSC 14F22 (Brauer groups of schemes), 16H05. arXiv math.AG, math.RA. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** An Azumaya algebra on a scheme X is a locally free 𝒪<sub>X</sub>-algebra 𝒜 that becomes isomorphic to a matrix algebra M<sub>n</sub>(𝒪<sub>U</sub>) on an étale cover U → X. The Brauer group Br(X) is Azumaya algebras modulo Morita equivalence.
 
@@ -2532,7 +2532,7 @@
 
 **Remember:** Local L²-integrability defines multiplier ideals that compute via log resolutions and drive Nadel vanishing.
 
-*True by definition.* Rank \#12274. MSC 14F18 (Multiplier ideals). arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#8302. MSC 14F18 (Multiplier ideals). arXiv math.CV, math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The multiplier ideal of an ideal generated locally by g₁,…,gₘ at c &gt; 0 consists of the holomorphic f with \|f\|²/(∑ⱼ\|gⱼ\|²)ᶜ integrable near each point. A resolution of the ideal is a proper birational map π from a smooth variety. After π, the ideal and the Jacobian of π are locally generated by monomials in coordinates zⱼ.
 
@@ -2548,7 +2548,7 @@
 
 **Remember:** Genus g ≥ 2 cleanly separates curves with finitely many K-rational points (Faltings) from ℙ¹ and elliptic curves.
 
-*Makes the theorem clean to state or prove.* Rank \#163. MSC 14G05 (Rational points), 11G30. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#1150. MSC 14G05 (Rational points), 11G30. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The genus g = dim H⁰(C, Ω¹<sub>C</sub>) of a smooth projective geometrically connected curve C over a number field K is a single topological-algebraic integer; curves with g ≥ 2 have ample canonical bundle and negative Euler characteristic 2 − 2g &lt; 0.
 
@@ -2566,7 +2566,7 @@
 
 **Remember:** Exponentiating point counts into Z(X, T) turns point counting into rationality, duality, and \|α\| = q<sup>i/2</sup> purity.
 
-*Makes the theorem clean to state or prove.* Rank \#227. MSC 14G10 (Zeta functions and related questions in algebraic geometry (e.g., Birch-Swinnerton-Dyer conjecture)), 14F20, 11G25. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#288. MSC 14G10 (Zeta functions and related questions in algebraic geometry (e.g., Birch-Swinnerton-Dyer conjecture)), 14F20, 11G25. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a smooth projective variety X of dimension d over 𝔽<sub>q</sub> with N<sub>n</sub> = \#X(𝔽<sub>qⁿ</sub>), the local zeta function is Z(X, T) = exp(∑<sub>n ≥ 1</sub> N<sub>n</sub> Tⁿ/n), whose logarithmic derivative generates all extension point counts.
 
@@ -2584,7 +2584,7 @@
 
 **Remember:** Writing \#E(𝔽<sub>q</sub>) = deg(1 − φ<sub>q</sub>) makes positivity of degree on End(E) force \|\#E(𝔽<sub>q</sub>) − (q + 1)\| ≤ 2√q by discriminant.
 
-*Makes the theorem clean to state or prove.* Rank \#956. MSC 14G15 (Finite ground fields in algebraic geometry), 11G20, 14H52. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#2871. MSC 14G15 (Finite ground fields in algebraic geometry), 11G20, 14H52. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** For an elliptic curve E over 𝔽<sub>q</sub>, the q-power Frobenius endomorphism φ<sub>q</sub> ∈ End(E) has degree q and fixes exactly the rational points E(𝔽<sub>q</sub>) = ker(1 − φ<sub>q</sub>), making \#E(𝔽<sub>q</sub>) = deg(1 − φ<sub>q</sub>) because 1 − φ<sub>q</sub> is separable.
 
@@ -2602,7 +2602,7 @@
 
 **Remember:** Negative Euler characteristic 2 − 2g − r &lt; 0 of an affine curve forces finitely many 𝒪<sub>S</sub>-integral points over number fields.
 
-*Makes the theorem clean to state or prove.* Rank \#1239. MSC 14G25 (Global ground fields in algebraic geometry), 11D45, 11G30. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#4119. MSC 14G25 (Global ground fields in algebraic geometry), 11D45, 11G30. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** For an affine algebraic curve U = C − D (smooth projective curve C minus a nonempty set D of r points at infinity) defined over a number field K, an integral point is a point of U(K) whose affine coordinates lie in the ring of integers 𝒪<sub>K</sub> (or S-integers 𝒪<sub>S</sub>).
 
@@ -2620,7 +2620,7 @@
 
 **Remember:** Requiring local Brauer invariants to sum to zero cuts out a subset of adelic points containing all global rational points.
 
-*Makes the theorem clean to state or prove.* Rank \#1792. MSC 14G12 (Hasse principle, weak and strong approximation, Brauer-Manin obstruction), 14G05. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#3401. MSC 14G12 (Hasse principle, weak and strong approximation, Brauer-Manin obstruction), 14G05. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The Brauer–Manin set of a variety over a number field contains the families of local points, one in each completion and integral at almost all primes, that pass every Brauer test. A family passes the test of a Brauer class when the invariants in ℚ/ℤ of its local evaluations sum to zero.
 
@@ -2638,7 +2638,7 @@
 
 **Remember:** Defining Z(X, t) = exp(∑ N<sub>m</sub> tᵐ/m) packages point counts over 𝔽<sub>qᵐ</sub> into the Euler product ∏ (1 − t<sup>deg x</sup>)⁻¹.
 
-*True by definition.* Rank \#1807. MSC 14G10 (Zeta functions and related questions in algebraic geometry (e.g., Birch-Swinnerton-Dyer conjecture)), 11G25, 11M38. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#1841. MSC 14G10 (Zeta functions and related questions in algebraic geometry (e.g., Birch-Swinnerton-Dyer conjecture)), 11G25, 11M38. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a variety X over 𝔽<sub>q</sub> with N<sub>m</sub> = \#X(𝔽<sub>qᵐ</sub>), the local zeta function is Z(X, t) = exp(∑<sub>m≥1</sub> N<sub>m</sub> tᵐ / m).
 
@@ -2656,7 +2656,7 @@
 
 **Remember:** Measuring projective coordinates across all places defines a height with only finitely many points below any bound.
 
-*Makes the theorem clean to state or prove.* Rank \#1819. MSC 14G05 (Rational points), 11G50. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#7123. MSC 14G05 (Rational points), 11G50. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Weil height of a projective point P = \[x₀ : ⋯ : xₙ\] ∈ ℙⁿ(ℚ) with coprime integers xᵢ is H(P) = max<sub>i</sub> \|xᵢ\| (and over a number field, the product over all places v of max<sub>i</sub> \|xᵢ\|<sub>v</sub>, scaled logarithmically).
 
@@ -2674,7 +2674,7 @@
 
 **Remember:** Raising sections to the p-th power is a universal homeomorphism commuting with every characteristic-p morphism.
 
-*True by definition.* Rank \#2328. MSC 14G17 (Positive characteristic ground fields in algebraic geometry), 13A35, 14A15. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3631. MSC 14G17 (Positive characteristic ground fields in algebraic geometry), 13A35, 14A15. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let p be a prime number. A scheme X has characteristic p if p = 0 in its sheaf of functions 𝒪<sub>X</sub>. The absolute Frobenius F<sub>X</sub>: X → X is the identity on the underlying space and sends each function g to gᵖ. Now let X be a scheme over S, both of characteristic p. Let X<sup>(p)</sup> be the fibre product of X → S with F<sub>S</sub>: S → S. Over a field, X<sup>(p)</sup> is cut out by the equations of X with each coefficient raised to the power p. The relative Frobenius F<sub>X/S</sub>: X → X<sup>(p)</sup> is the one morphism over S whose composite with the projection X<sup>(p)</sup> → X is F<sub>X</sub>.
 
@@ -2690,7 +2690,7 @@
 
 **Remember:** Cocycle twists in H¹(Gal(L/K), Aut(X<sub>L</sub>)) classify K-varieties becoming X over L, turning conics into twists of ℙ¹.
 
-*True by definition. Confidence: medium.* Rank \#2345. MSC 14G05 (Rational points), 12G05, 11E72. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition. Confidence: medium.* Rank \#7295. MSC 14G05 (Rational points), 12G05, 11E72. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let X be a variety over a field K, and let L be a finite Galois extension of K with group G. An L/K-form (or twist) of X is a variety Y over K such that Y<sub>L</sub> and X<sub>L</sub> are isomorphic over L. The group G acts on the group Aut(X<sub>L</sub>) of automorphisms of X<sub>L</sub> over L, through its action on coefficients. A 1-cocycle is a map σ ↦ a<sub>σ</sub> from G to Aut(X<sub>L</sub>) with a<sub>στ</sub> = a<sub>σ</sub>·σ(a<sub>τ</sub>). Two cocycles a and b are equivalent if b<sub>σ</sub> = c⁻¹·a<sub>σ</sub>·σ(c) for one c in Aut(X<sub>L</sub>). The set of classes is H¹(G, Aut(X<sub>L</sub>)).
 
@@ -2708,7 +2708,7 @@
 
 **Remember:** A Riemann surface is defined over ℚ̄ iff it covers ℙ¹ ramified only at {0, 1, ∞}, giving faithful Galois actions on dessins.
 
-*Makes the theorem clean to state or prove.* Rank \#2357. MSC 14G32 (Universal profinite groups (relationship to moduli spaces, projective and moduli towers, Galois theory)), 14H30. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#3745. MSC 14G32 (Universal profinite groups (relationship to moduli spaces, projective and moduli towers, Galois theory)), 14H30. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Belyi function on a compact Riemann surface X is a nonconstant holomorphic map β: X → ℙ¹ whose critical values all lie in {0, 1, ∞}; the preimage β<sup>−1</sup>(\[0, 1\]) is a bipartite graph embedded in X called a dessin d'enfant.
 
@@ -2726,7 +2726,7 @@
 
 **Remember:** Defining ζ(X, s) = ∏<sub>x</sub> (1 − N(x)<sup>−s</sup>)<sup>−1</sup> over closed points makes ζ(X, s) = ζ(U, s)ζ(X − U, s) by definition.
 
-*True by definition.* Rank \#3000. MSC 14G10 (Zeta functions and related questions in algebraic geometry (e.g., Birch-Swinnerton-Dyer conjecture)), 11M41. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#4622. MSC 14G10 (Zeta functions and related questions in algebraic geometry (e.g., Birch-Swinnerton-Dyer conjecture)), 11M41. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The arithmetic zeta function of a nonempty scheme X of finite type over ℤ is the product, over its closed points x, of (1 − N(x)⁻ˢ)⁻¹. Here N(x) is the size of the finite residue field at x.
 
@@ -2742,7 +2742,7 @@
 
 **Remember:** Surjectivity of the Lang isogeny g ↦ g<sup>−1</sup>F(g) on connected groups forces H¹(𝔽<sub>q</sub>, G) = 1 and gives every G-torsor a point.
 
-*Rules out counterexamples.* Rank \#3020. MSC 14G15 (Finite ground fields in algebraic geometry), 14G05. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#4214. MSC 14G15 (Finite ground fields in algebraic geometry), 14G05. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A torsor under an algebraic group G over a finite field is a space with a G-action that becomes G acting on itself by translations over an algebraic closure. Here G must be smooth and stay connected over the algebraic closure.
 
@@ -2760,7 +2760,7 @@
 
 **Remember:** A K-form of ℙⁿ matches a central simple K-algebra, which splits as M<sub>n+1</sub>(K) precisely when the variety has a K-point.
 
-*True by definition.* Rank \#3039. MSC 14G27 (Other nonalgebraically closed ground fields in algebraic geometry), 14F22, 16K50. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4182. MSC 14G27 (Other nonalgebraically closed ground fields in algebraic geometry), 14F22, 16K50. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Severi–Brauer variety over a field K is a smooth projective K-variety V such that V ×<sub>K</sub> K̄ ≅ ℙⁿ<sub>K̄</sub>; equivalently, it is a twisted form of ℙⁿ classified by H¹(Gal(K<sup>s</sup>/K), PGL<sub>n+1</sub>), matching central simple K-algebras of degree n + 1 via Skolem–Noether.
 
@@ -2778,7 +2778,7 @@
 
 **Remember:** Since finite equations use finitely many denominators, every smooth proper K-variety extends smoothly over 𝒪<sub>K</sub>\[1/N\].
 
-*True by definition.* Rank \#3961. MSC 14G25 (Global ground fields in algebraic geometry), 14D10, 11G35. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#4258. MSC 14G25 (Global ground fields in algebraic geometry), 14D10, 11G35. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Let K be a number field with ring of integers 𝒪<sub>K</sub>. For a nonzero integer N, the ring 𝒪<sub>K</sub>\[1/N\] holds the elements of K whose denominators divide a power of N, and K is the union of these rings. To spread out a variety X over K is to choose N and a scheme 𝒳 of finite type over 𝒪<sub>K</sub>\[1/N\] whose generic fibre, the base change of 𝒳 to K, is X. The variety X has good reduction at a prime ideal 𝔭 if X is the generic fibre of a smooth proper scheme over the local ring of 𝒪<sub>K</sub> at 𝔭.
 
@@ -2799,7 +2799,7 @@
 
 **Remember:** Having a smooth proper model over a DVR forces smooth-and-proper base change, making inertia act trivially on H\*\_ét.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#3986. MSC 14G20 (Local ground fields in algebraic geometry), 11G25, 14F20. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#5350. MSC 14G20 (Local ground fields in algebraic geometry), 11G25, 14F20. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let R be a discrete valuation ring with fraction field K and residue field k of characteristic p ≥ 0. A smooth proper variety X over K has good reduction if there is a smooth proper scheme 𝒳 over R whose generic fibre, its base change to K, is isomorphic to X. Otherwise X has bad reduction. Good reduction is a property of X, not of a chosen equation: y² = x³ + p⁶ is singular modulo p, but it is isomorphic to y² = x³ + 1, which is smooth modulo p for p ≥ 5.
 
@@ -2819,7 +2819,7 @@
 
 **Remember:** Collecting A-torsors with points over every completion K<sub>v</sub> builds Ш(A/K), measuring obstructions to global points.
 
-*True by definition.* Rank \#5700. MSC 14G12 (Hasse principle, weak and strong approximation, Brauer-Manin obstruction), 11G10. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#4927. MSC 14G12 (Hasse principle, weak and strong approximation, Brauer-Manin obstruction), 11G10. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Let A be an abelian variety over a number field k. An A-torsor is a k-variety with an A-action that becomes A acting on itself by translations over an algebraic closure. The Tate–Shafarevich group consists of the isomorphism classes of A-torsors that have a point over every completion of k.
 
@@ -2837,7 +2837,7 @@
 
 **Remember:** Local points integral almost everywhere collapse to ∏<sub>v</sub> X(K<sub>v</sub>) for proper X, letting density test weak approximation.
 
-*True by definition. Confidence: medium.* Rank \#6623. MSC 14G12 (Hasse principle, weak and strong approximation, Brauer-Manin obstruction), 11R56, 14G05. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition. Confidence: medium.* Rank \#8407. MSC 14G12 (Hasse principle, weak and strong approximation, Brauer-Manin obstruction), 11R56, 14G05. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let K be a number field. For each place v let K<sub>v</sub> be the completion of K at v, and for a finite place let 𝒪<sub>v</sub> be the ring of integers of K<sub>v</sub>. Let X be a variety over K with a model: a separated scheme 𝒳 of finite type over the ring of integers of K with finitely many primes inverted, whose base change to K is X. An adelic point of X is a family (x<sub>v</sub>) with x<sub>v</sub> in X(K<sub>v</sub>) for each place v, such that x<sub>v</sub> lies in 𝒳(𝒪<sub>v</sub>) for all but finitely many v. The set of adelic points, X(𝔸<sub>K</sub>), does not depend on the model. The variety X satisfies weak approximation if X(K) is dense in the product of the spaces X(K<sub>v</sub>) over all places v.
 
@@ -2856,7 +2856,7 @@
 
 **Remember:** Taking E\[pⁿ\] as the scheme fiber over 0 keeps length p<sup>2n</sup> via nilpotents even on supersingular curves.
 
-*Makes the theorem clean to state or prove.* Rank \#7598. MSC 14G17 (Positive characteristic ground fields in algebraic geometry), 14H52. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#6704. MSC 14G17 (Positive characteristic ground fields in algebraic geometry), 14H52. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For an elliptic curve E in characteristic p, the kernel E\[pⁿ\] is the scheme-theoretic fibre of multiplication by pⁿ over the origin. Its length is the dimension of its coordinate algebra, so it counts points with multiplicity. E is supersingular when E\[p\] has only the origin as a geometric point.
 
@@ -2874,7 +2874,7 @@
 
 **Remember:** Pairing divisor D with a log\|f\|²-singular Green function equates Hermitian line bundles with arithmetic divisor classes.
 
-*True by definition.* Rank \#8559. MSC 14G40 (Arithmetic varieties and schemes; Arakelov theory; heights). arXiv math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#10357. MSC 14G40 (Arithmetic varieties and schemes; Arakelov theory; heights). arXiv math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An arithmetic divisor is a pair (D, g) of a divisor D and a real, conjugation-invariant function g defined off D. For every local equation f of D, the function g + log\|f\|² must be smooth. Arithmetic divisor classes divide out the pairs (div u, −log\|u\|²) for nonzero rational functions u.
 
@@ -2893,7 +2893,7 @@
 
 **Remember:** Defining S-integral points as 𝒪<sub>S</sub>-sections of a model makes valuative properness equate integral and rational points.
 
-*True by definition. Confidence: medium.* Rank \#9319. MSC 14G05 (Rational points), 11G35, 11D45. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition. Confidence: medium.* Rank \#11840. MSC 14G05 (Rational points), 11G35, 11D45. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let K be a number field and S a finite set of prime ideals of its ring of integers. The ring of S-integers 𝒪<sub>S</sub> holds the elements of K whose denominators involve only primes of S. Here a model over 𝒪<sub>S</sub> of a variety X over K is a separated scheme 𝒳 of finite type over 𝒪<sub>S</sub> whose generic fibre, the base change of 𝒳 to K, is X. An S-integral point of 𝒳 is a section of 𝒳 → Spec 𝒪<sub>S</sub>, that is, an element of 𝒳(𝒪<sub>S</sub>). For 𝒳 = Spec 𝒪<sub>S</sub>\[x₁, …, xₙ\]/(f₁, …, fₘ) these are the solutions with all coordinates in 𝒪<sub>S</sub>.
 
@@ -2911,7 +2911,7 @@
 
 **Remember:** Pairing function evaluations against differential residues makes the residue theorem force orthogonality of dual AG codes.
 
-*True by definition. Confidence: medium.* Rank \#10001. MSC 14G50 (Applications to coding theory and cryptography of arithmetic geometry), 11T71. arXiv math.AG. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition. Confidence: medium.* Rank \#10421. MSC 14G50 (Applications to coding theory and cryptography of arithmetic geometry), 11T71. arXiv math.AG. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Take a smooth projective geometrically connected curve over a finite field, a sum D of distinct rational points, and a divisor G avoiding them. The evaluation code is the vectors of values at D of f = 0 and of functions with div(f) ≥ −G. The residue code is the vectors of residues at D of ω = 0 and of differentials with div(ω) ≥ G − D.
 
@@ -2933,7 +2933,7 @@ $$”
 
 **Remember:** Pairing a divisor on an arithmetic curve with −log\|f\| at infinite places gives every principal divisor degree zero.
 
-*True by definition. Confidence: medium.* Rank \#10722. MSC 14G40 (Arithmetic varieties and schemes; Arakelov theory; heights), 11G50. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition. Confidence: medium.* Rank \#9980. MSC 14G40 (Arithmetic varieties and schemes; Arakelov theory; heights), 11G50. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An arithmetic divisor on a number field has an integer at each finite prime, almost all zero, and a conjugation-invariant real number at each complex embedding. Its degree sums the prime coefficients times log of the residue field size, plus the embedding coefficients. A nonzero a gives the principal divisor with coefficients ord\_𝔭(a) and −log\|σ(a)\|.
 
@@ -2951,7 +2951,7 @@ $$”
 
 **Remember:** Restricting p-adic analytic covers to admissible ones restores connectedness and Liouville's theorem over ℚ<sub>p</sub>.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#10740. MSC 14G22 (Rigid analytic geometry), 32P05, 30G06. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples. Confidence: medium.* Rank \#6125. MSC 14G22 (Rigid analytic geometry), 32P05, 30G06. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A rigid analytic space over a nonarchimedean field K is glued from affinoid spectra Sp(K⟨x₁, …, xₙ⟩/I) using Tate's Grothendieck topology of admissible open sets and admissible covers.
 
@@ -2970,7 +2970,7 @@ $$”
 
 **Remember:** Adding all bounded multiplicative seminorms fills ℚ<sub>p</sub>'s gaps to give Hausdorff, locally path-connected spaces.
 
-*Makes the theorem clean to state or prove.* Rank \#10753. MSC 14G22 (Rigid analytic geometry), 54D05. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#10288. MSC 14G22 (Rigid analytic geometry), 54D05. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The Berkovich spectrum of an affinoid algebra A over a nonarchimedean field is the set of bounded multiplicative seminorms on A. Each seminorm must extend the absolute value of the field. The topology is the weakest one that makes each map x ↦ \|a\|ₓ continuous, where \|a\|ₓ is the value of the seminorm x at a.
 
@@ -2988,7 +2988,7 @@ $$”
 
 **Remember:** On a proper model over a DVR, every K-point extends to a unique R-point reducing cleanly to the special fiber.
 
-*True by definition.* Rank \#11564. MSC 14G20 (Local ground fields in algebraic geometry), 11G25, 14A15. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#11984. MSC 14G20 (Local ground fields in algebraic geometry), 11G25, 14A15. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a discrete valuation ring R with fraction field K, an integral model of a K-variety X is a flat R-scheme 𝒳 with generic fiber X; a K-point reduces via its extension Spec R → 𝒳.
 
@@ -3006,7 +3006,7 @@ $$”
 
 **Remember:** A Huber ring has an open I-adic subring, letting adic spectra treat discrete, formal, and Banach rings uniformly.
 
-*True by definition.* Rank \#11827. MSC 14G22 (Rigid analytic geometry), 13J99. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#10808. MSC 14G22 (Rigid analytic geometry), 13J99. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Huber ring is a topological ring A containing an open subring A₀ whose subspace topology is I-adic for a finitely generated ideal I ⊂ A₀.
 
@@ -3025,7 +3025,7 @@ $$”
 
 **Remember:** Defining genus as p<sub>a</sub> = 1 − χ(𝒪<sub>C</sub>) keeps Riemann–Roch valid on nodal and singular Gorenstein curves.
 
-*Makes the theorem clean to state or prove.* Rank \#307. MSC 14H20 (Singularities of curves, local rings), 14C40, 13H10. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#278. MSC 14H20 (Singularities of curves, local rings), 14C40, 13H10. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The arithmetic genus of a projective curve C over a field is 1 − χ(C,𝒪<sub>C</sub>), computed from cohomology rather than from a smooth model. For a geometrically integral curve it equals dim H¹(C,𝒪<sub>C</sub>).
 
@@ -3043,7 +3043,7 @@ $$”
 
 **Remember:** Allowing nodal curves with finite automorphism group compactifies M<sub>g</sub> into a proper Deligne–Mumford stack.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#1254. MSC 14H10 (Families, moduli of curves (algebraic)), 14D23. arXiv math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples. Confidence: medium.* Rank \#5034. MSC 14H10 (Families, moduli of curves (algebraic)), 14D23. arXiv math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A stable n-pointed curve of genus g is a proper geometrically connected nodal curve of arithmetic genus g with n distinct smooth marked points. It must have only finitely many automorphisms that fix the marked points.
 
@@ -3062,7 +3062,7 @@ $$”
 
 **Remember:** Mapping a genus g ≥ 2 curve by \|K\| → ℙ<sup>g−1</sup> either double-covers ℙ¹ (hyperelliptic) or embeds it canonically.
 
-*Makes the theorem clean to state or prove.* Rank \#1265. MSC 14H45 (Special algebraic curves and curves of low genus), 14H05. arXiv math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#6494. MSC 14H45 (Special algebraic curves and curves of low genus), 14H05. arXiv math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For a smooth projective curve C of genus g ≥ 2, the canonical map is the morphism C → ℙ(H⁰(C, ω<sub>C</sub>)\*) ≅ ℙ<sup>g−1</sup> defined by the base-point-free canonical linear system \|K<sub>C</sub>\|.
 
@@ -3080,7 +3080,7 @@ $$”
 
 **Remember:** Sending x to \[x − P\] in Pic⁰(C) embeds any genus g ≥ 1 curve in its Jacobian and makes Symᵍ(C) → Jac(C) birational.
 
-*Makes the theorem clean to state or prove.* Rank \#1839. MSC 14H40 (Jacobians, Prym varieties), 14K30. arXiv math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#2759. MSC 14H40 (Jacobians, Prym varieties), 14K30. arXiv math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let C be a smooth, projective, geometrically connected curve of genus g over a field k, with a rational point P. The Jacobian J of C is the abelian variety over k (a proper, geometrically integral group scheme) that represents families of line bundles of degree 0 on C. A morphism T → J is a line bundle on C × T of degree 0 on each fibre C × t, up to line bundles pulled back from T. So J(k) = Pic⁰(C), the group of line bundles of degree 0 on C, and J has dimension g. The Abel–Jacobi map f : C → J sends x to the class of 𝒪((x) − (P)).
 
@@ -3101,7 +3101,7 @@ $$”
 
 **Remember:** A regular curve has discrete valuation local rings, so valuative properness extends every rational map uniquely.
 
-*True by definition.* Rank \#3063. MSC 14H05 (Algebraic functions and function fields in algebraic geometry), 14E05. arXiv math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#5536. MSC 14H05 (Algebraic functions and function fields in algebraic geometry), 14E05. arXiv math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A curve over a field k is here an integral separated scheme of finite type over k of dimension 1. It is regular at a closed point x if the maximal ideal of the local ring 𝒪<sub>X,x</sub> has one generator t. Then 𝒪<sub>X,x</sub> is a discrete valuation ring: every nonzero rational function is a unit times tⁿ for one integer n, its order at x. For a curve, regular is the same as normal. A rational map from X to a variety Y is a morphism from a nonempty open subset of X to Y, where two such maps are the same if they agree on a smaller nonempty open set.
 
@@ -3120,7 +3120,7 @@ $$”
 
 **Remember:** The Brill–Noether number ρ = g − (r + 1)(g − d + r) gives the expected and exact dimension of Wʳ<sub>d</sub>(C) on a general curve.
 
-*Makes the theorem clean to state or prove.* Rank \#3080. MSC 14H51 (Special divisors on curves (gonality, Brill-Noether theory)), 14H10. arXiv math.AG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#7324. MSC 14H51 (Special divisors on curves (gonality, Brill-Noether theory)), 14H10. arXiv math.AG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a smooth curve C of genus g, Wʳ<sub>d</sub>(C) ⊂ Picᵈ(C) is the locus of degree-d divisor classes with h⁰(D) ≥ r + 1, and its Brill–Noether number is ρ(g, r, d) = g − (r + 1)(g − d + r).
 
@@ -3138,7 +3138,7 @@ $$”
 
 **Remember:** Describing bundles on ℙ¹ by one overlap matrix g(z) reduces Birkhoff–Grothendieck splitting to Birkhoff factorization.
 
-*Makes the theorem clean to state or prove.* Rank \#3103. MSC 14H60 (Vector bundles on curves and their moduli), 32L05. arXiv math.AG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#6079. MSC 14H60 (Vector bundles on curves and their moduli), 32L05. arXiv math.AG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A vector bundle of rank n on a curve attaches an n-dimensional vector space to every point, in a way that varies smoothly with the point. On each small patch of the curve one can choose a basis, and on the overlap of two patches an invertible matrix of functions g<sub>ij</sub> changes one basis into the other. These matrices satisfy g<sub>ij</sub>g<sub>jk</sub> = g<sub>ik</sub>, and two sets of them give the same bundle when they differ by a change of basis on each patch.
 
@@ -3156,7 +3156,7 @@ $$”
 
 **Remember:** Requiring every proper subbundle to have strictly smaller degree/rank ratio isolates irreducible unitary bundles.
 
-*Makes the theorem clean to state or prove.* Rank \#4821. MSC 14H60 (Vector bundles on curves and their moduli), 32L05. arXiv math.AG, math.DG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#7958. MSC 14H60 (Vector bundles on curves and their moduli), 32L05. arXiv math.AG, math.DG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The slope of a vector bundle on a curve is its degree divided by its rank. A bundle is stable when every proper nonzero subbundle has strictly smaller slope.
 
@@ -3177,7 +3177,7 @@ $$”
 
 **Remember:** Weighting each point by its pole-gap surplus over 1,…,g forces total Weierstrass weight to equal g³ − g.
 
-*True by definition.* Rank \#4842. MSC 14H55 (Riemann surfaces; Weierstrass points; gap sequences), 30F10. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#8066. MSC 14H55 (Riemann surfaces; Weierstrass points; gap sequences), 30F10. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** At a point P on a smooth curve C of genus g, the Weierstrass gaps are the g positive integers k with h⁰(kP) = h⁰((k − 1)P); P is a Weierstrass point if its gaps differ from 1, 2, …, g, with weight ∑ (gap<sub>i</sub> − i).
 
@@ -3195,7 +3195,7 @@ $$”
 
 **Remember:** Encoding curves branched only over {0, 1, ∞} as bipartite ribbon graphs lets Gal(ℚ̄/ℚ) act faithfully on them.
 
-*Makes the theorem clean to state or prove.* Rank \#4861. MSC 14H57 (Dessins d'enfants theory), 14H30, 11G32. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#9759. MSC 14H57 (Dessins d'enfants theory), 14H30, 11G32. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A dessin d'enfant is a finite bipartite graph with black and white vertices embedded in a compact oriented surface so that all faces are topological disks, obtained as the preimage of \[0, 1\] under a Belyi map C → ℙ¹ ramified only over {0, 1, ∞}.
 
@@ -3213,7 +3213,7 @@ $$”
 
 **Remember:** For effective special divisors h⁰(K − D) &gt; 0, Clifford bounds dim\|D\| ≤ deg(D)/2, with equality for hyperelliptic curves.
 
-*Makes the theorem clean to state or prove.* Rank \#5725. MSC 14H51 (Special divisors on curves (gonality, Brill-Noether theory)), 14H45. arXiv math.AG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#8439. MSC 14H51 (Special divisors on curves (gonality, Brill-Noether theory)), 14H45. arXiv math.AG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A divisor D on a smooth projective curve C is special if h¹(C, 𝒪(D)) = h⁰(C, 𝒪(K − D)) &gt; 0; the Clifford index of C is the minimum of deg(D) − 2(h⁰(D) − 1) over nontrivial noncanonical special divisors.
 
@@ -3231,7 +3231,7 @@ $$”
 
 **Remember:** Using p<sub>a</sub> = 1 − χ(𝒪<sub>C</sub>) makes the genus-degree formula (d−1)(d−2)/2 hold for singular plane curves too.
 
-*Rules out counterexamples.* Rank \#6640. MSC 14H50 (Plane and space curves), 14H20. arXiv math.AG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Rules out counterexamples.* Rank \#10224. MSC 14H50 (Plane and space curves), 14H20. arXiv math.AG. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For an integral projective curve C over an algebraically closed field, the arithmetic genus is 1 − χ(C,𝒪<sub>C</sub>), so it depends only on the cohomology of the structure sheaf. The geometric genus is the genus of the normalization.
 
@@ -3247,7 +3247,7 @@ $$”
 
 **Remember:** Mapping affine points (x,y) to ideal classes (X − x, Y − y) inherits associativity straight from the ideal class group.
 
-*True by definition.* Rank \#6654. MSC 14H52 (Elliptic curves), 13C20. arXiv cs.LO, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8255. MSC 14H52 (Elliptic curves), 13C20. arXiv cs.LO, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The class map of a Weierstrass elliptic curve over a field F sends each affine F-point (x,y) to the class of the ideal (X−x, Y−y). This class lies in the class group of the affine coordinate ring, the group of invertible fractional ideals modulo principal ones. The map sends the origin at infinity to the identity class.
 
@@ -3265,7 +3265,7 @@ $$”
 
 **Remember:** Weighting divisor points by residue field degree \[κ(p):k\] forces every principal divisor to have total degree zero.
 
-*True by definition.* Rank \#7612. MSC 14H05 (Algebraic functions and function fields in algebraic geometry), 14C20. arXiv math.AG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#11020. MSC 14H05 (Algebraic functions and function fields in algebraic geometry), 14C20. arXiv math.AG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Let X be a regular projective curve over a field k: an integral scheme of dimension 1, projective over k, whose local rings at closed points are discrete valuation rings. A divisor on X is a finite integer sum D = ∑ n<sub>p</sub> p of closed points. The residue field κ(p) of a closed point is a finite extension of k, and the degree of the point p is \[κ(p) : k\]. The degree of D is deg D = ∑ n<sub>p</sub> · \[κ(p) : k\]. Over an algebraically closed field every closed point has degree 1, and deg D is the sum of the coefficients.
 
@@ -3283,7 +3283,7 @@ $$”
 
 **Remember:** Defining gonality as the minimal degree of a nonconstant map C → ℙ¹ gives a birational invariant bounded above by ⌊(g+3)/2⌋.
 
-*True by definition.* Rank \#7628. MSC 14H51 (Special divisors on curves (gonality, Brill-Noether theory)), 14H45. arXiv math.AG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#11404. MSC 14H51 (Special divisors on curves (gonality, Brill-Noether theory)), 14H45. arXiv math.AG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The gonality of an algebraic curve C over a field K is the minimum degree of a nonconstant rational map C → ℙ¹, equivalently the minimum degree \[K(C) : K(f)\] over nonconstant functions f ∈ K(C).
 
@@ -3301,7 +3301,7 @@ $$”
 
 **Remember:** Specifying a hyperelliptic curve by 2g + 2 branch points modulo PGL₂ immediately fixes its moduli dimension at 2g − 1.
 
-*True by definition.* Rank \#7650. MSC 14H45 (Special algebraic curves and curves of low genus), 14H10. arXiv math.AG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#6080. MSC 14H45 (Special algebraic curves and curves of low genus), 14H10. arXiv math.AG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A hyperelliptic curve of genus g ≥ 2 is a compact Riemann surface with a holomorphic map of degree two to the Riemann sphere. The other definition asks that the canonical map, which the holomorphic 1-forms define, is not an embedding.
 
@@ -3317,7 +3317,7 @@ $$”
 
 **Remember:** Testing slope stability only on φ-invariant subbundles lets unstable bundles solve Hitchin's equations.
 
-*Rules out counterexamples.* Rank \#7671. MSC 14H60 (Vector bundles on curves and their moduli), 53C07, 53D30. arXiv math.DG, math.AG. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#9289. MSC 14H60 (Vector bundles on curves and their moduli), 53C07, 53D30. arXiv math.DG, math.AG. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A Higgs bundle on a compact Riemann surface is a holomorphic bundle E with a holomorphic map φ: E → E ⊗ K, where K is the canonical bundle. It is stable when every nonzero proper subbundle F with φ(F) ⊂ F ⊗ K has smaller slope, degree over rank, than E. Polystable means a direct sum of stable Higgs bundles of equal slope.
 
@@ -3336,7 +3336,7 @@ $$”
 
 **Remember:** Taking the connected norm kernel of Jac(C₁) → Jac(C₂) gives the Prym variety, principally polarized for étale 2-covers.
 
-*True by definition.* Rank \#8579. MSC 14H40 (Jacobians, Prym varieties), 14K05. arXiv math.AG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#8915. MSC 14H40 (Jacobians, Prym varieties), 14K05. arXiv math.AG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a nonconstant morphism φ : C₁ → C₂ of smooth projective curves, the Prym variety of φ is the connected component of the identity in the kernel of the norm homomorphism Nm : Jac(C₁) → Jac(C₂).
 
@@ -3354,7 +3354,7 @@ $$”
 
 **Remember:** Non-degeneracy of a degree-d curve in ℙⁿ caps its genus at (n − 1)m(m − 1)/2 + mε, achieved on scrolls or Veronese.
 
-*Makes the theorem clean to state or prove.* Rank \#9337. MSC 14H50 (Plane and space curves), 14H45. arXiv math.AG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#13089. MSC 14H50 (Plane and space curves), 14H45. arXiv math.AG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A curve C ⊂ ℙⁿ is non-degenerate if it is not contained in any hyperplane; a Castelnuovo curve is an irreducible non-degenerate curve of degree d in ℙⁿ attaining the maximal possible arithmetic genus.
 
@@ -3372,7 +3372,7 @@ $$”
 
 **Remember:** Turning components into vertices and nodes into edges makes a nodal curve's genus equal Σ g<sub>i</sub> + b₁(Γ).
 
-*True by definition. Confidence: medium.* Rank \#9356. MSC 14H20 (Singularities of curves, local rings), 14H10, 11G20. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition. Confidence: medium.* Rank \#6489. MSC 14H20 (Singularities of curves, local rings), 14H10, 11G20. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Let k be an algebraically closed field. Let X be a connected semistable curve over k: a connected proper curve that is reduced and has only nodes, points where two smooth branches cross, as singular points. The dual graph Γ of X has one vertex for each irreducible component X<sub>i</sub> and one edge for each node. The edge joins the components that carry the two branches; it is a loop when both lie on one component. Label the vertex of X<sub>i</sub> by the genus g<sub>i</sub> of its normalization Y<sub>i</sub>, a smooth curve. If X has c components and d nodes, Γ has b = d − c + 1 independent cycles.
 
@@ -3390,7 +3390,7 @@ $$”
 
 **Remember:** Matching theta characteristics L² ≅ K with quadratic forms on H¹(C, ℤ/2) counts 2ᵍ⁻¹(2ᵍ + 1) even and 2ᵍ⁻¹(2ᵍ − 1) odd ones.
 
-*True by definition. Confidence: medium.* Rank \#9378. MSC 14H42 (Theta functions and curves; Schottky problem), 57R15. arXiv math.AG, math.GT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition. Confidence: medium.* Rank \#10869. MSC 14H42 (Theta functions and curves; Schottky problem), 57R15. arXiv math.AG, math.GT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A theta characteristic on a curve C of genus g is a line bundle L whose square is the canonical bundle. It is even or odd as dim H⁰(L) is even or odd. Each L gives a quadratic form q<sub>L</sub> on H¹(C, ℤ/2), and the Arf invariant of q<sub>L</sub> is the value q<sub>L</sub> takes on most vectors.
 
@@ -3408,7 +3408,7 @@ $$”
 
 **Remember:** Defining the Hasse invariant as Frobenius's scalar on H¹(E, 𝒪) reduces supersingularity to one polynomial vanishing.
 
-*True by definition.* Rank \#9396. MSC 14H52 (Elliptic curves), 11G20, 14G17. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#11484. MSC 14H52 (Elliptic curves), 11G20, 14G17. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Let E be an elliptic curve over a field k of characteristic p. The cohomology group H¹(E, O) of the sheaf O of functions on E is a line over k, a vector space of dimension 1. The pth power map on functions gives a map F\* of this line with F\*(av) = aᵖF\*(v). Choose a basis vector v. Then F\*(v) = Av for one number A, the Hasse invariant. The vector cv gives c<sup>p−1</sup>A in place of A, so only the statement A = 0 is independent of v. The curve E is supersingular, which means that it has no point of order p over the algebraic closure, exactly when A = 0.
 
@@ -3427,7 +3427,7 @@ $$”
 
 **Remember:** Forbidding contractible (−1)-curves in the special fiber yields a unique minimal regular proper model whenever g ≥ 1.
 
-*Makes the theorem clean to state or prove.* Rank \#10015. MSC 14H25 (Arithmetic ground fields for curves), 14E30, 11G20. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#10426. MSC 14H25 (Arithmetic ground fields for curves), 14E30, 11G20. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Let R be a discrete valuation ring with fraction field K and uniformizer π. Let C be a smooth projective curve over K with H⁰(C, 𝒪) = K. A regular proper model of C is a regular scheme, proper and flat over R, with generic fibre C. A morphism of models is a morphism over R that is the identity on C. An exceptional curve is a curve in the special fibre that a morphism of models contracts to a regular point. A regular proper model is relatively minimal if it has no exceptional curve, and minimal if every regular proper model maps to it. The Stacks Project calls the first a minimal model.
 
@@ -3446,7 +3446,7 @@ $$”
 
 **Remember:** Defining supersingular elliptic curves by trivial p-torsion makes \[p\] factor through F², pinning j(E) inside 𝔽<sub>p²</sub>.
 
-*True by definition.* Rank \#10034. MSC 14H52 (Elliptic curves), 11G20, 14K10. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9898. MSC 14H52 (Elliptic curves), 11G20, 14K10. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let A be an abelian variety of dimension g over an algebraically closed field of characteristic p. It is ordinary if it has pᵍ points of order dividing p, the largest possible number. An elliptic curve E is supersingular if it has no point of order p. This is the same as to say that multiplication by p on E is purely inseparable: it is one-to-one on points. An abelian variety is supersingular if it is isogenous to a product of supersingular elliptic curves, that is, joined to the product by a surjective homomorphism with finite kernel. An elliptic curve is ordinary or supersingular, but an abelian variety of dimension 2 or more can be neither.
 
@@ -3465,7 +3465,7 @@ $$”
 
 **Remember:** Allowing ordinary nodes in the special fiber lets every curve attain semistable reduction after base change.
 
-*Makes the theorem clean to state or prove.* Rank \#10773. MSC 14H25 (Arithmetic ground fields for curves), 11G20, 14D06. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#8404. MSC 14H25 (Arithmetic ground fields for curves), 11G20, 14D06. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A proper curve over a discrete valuation ring R has semistable reduction if its geometric special fiber is reduced with at worst ordinary double points (nodes).
 
@@ -3486,7 +3486,7 @@ $$”
 
 **Remember:** Forbidding ramification indices divisible by p restores Riemann–Hurwitz, proving 𝔸¹ has trivial tame fundamental group.
 
-*Rules out counterexamples.* Rank \#10788. MSC 14H30 (Coverings of curves, fundamental group), 14F35, 14G17. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#9345. MSC 14H30 (Coverings of curves, fundamental group), 14F35, 14G17. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Let k be an algebraically closed field of characteristic p &gt; 0, X a smooth projective curve over k, and U the complement of finitely many points. A connected finite étale cover V → U of degree n extends to a map Y → X of smooth projective curves. A point y of Y over a missing point has a ramification index e<sub>y</sub>, the order to which a local coordinate at the missing point vanishes at y. The cover is tame if no e<sub>y</sub> is divisible by p. The tame fundamental group of U is the quotient of π₁(U) that classifies the tame covers.
 
@@ -3504,7 +3504,7 @@ $$”
 
 **Remember:** Taking Pic⁰(C) of multidegree-0 line bundles on singular curves yields 𝔾ₘ for a nodal cubic and 𝔾ₐ for a cuspidal cubic.
 
-*True by definition.* Rank \#10805. MSC 14H40 (Jacobians, Prym varieties), 14K30, 14H20. arXiv math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#12580. MSC 14H40 (Jacobians, Prym varieties), 14K30, 14H20. arXiv math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let C be a reduced, connected, projective curve over an algebraically closed field k, possibly singular. Pic(C) is the group of line bundles on C up to isomorphism, and Pic⁰(C) is the subgroup of those of degree 0 on every irreducible component. The generalized Jacobian of C is Pic⁰(C) with its structure of a connected commutative algebraic group. For a smooth curve it is the Jacobian, an abelian variety (a proper connected group variety).
 
@@ -3525,7 +3525,7 @@ $$”
 
 **Remember:** Evaluating rational functions for n-torsion divisors gives a nondegenerate alternating pairing into μₙ.
 
-*True by definition.* Rank \#11257. MSC 14H52 (Elliptic curves), 14K05. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#11469. MSC 14H52 (Elliptic curves), 14K05. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Let n be invertible in the field, and let P and Q be geometric n-torsion points of an elliptic curve. Choose a function F with divisor \[n\]\*((P)−(O)), the pullback of (P)−(O) under multiplication by n. The Weil pairing of P and Q is the ratio F(X+Q)/F(X), which does not depend on the point X.
 
@@ -3543,7 +3543,7 @@ $$”
 
 **Remember:** Vanishing c₁(X) = 0 on a compact Kähler manifold guarantees a unique Ricci-flat Kähler metric per Kähler class.
 
-*Makes the theorem clean to state or prove.* Rank \#408. MSC 14J32 (Calabi-Yau manifolds (algebro-geometric aspects)), 32Q25, 53C25. arXiv math.AG, math.DG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#479. MSC 14J32 (Calabi-Yau manifolds (algebro-geometric aspects)), 32Q25, 53C25. arXiv math.AG, math.DG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A Calabi–Yau manifold is a compact Kähler manifold with vanishing real first Chern class c₁(X) = 0 (often also requiring trivial canonical bundle ω<sub>X</sub> ≅ 𝒪<sub>X</sub> and finite fundamental group).
 
@@ -3561,7 +3561,7 @@ $$”
 
 **Remember:** Twisting an ample bundle L by K<sub>X</sub> kills all Hⁱ(K<sub>X</sub> ⊗ L) for i &gt; 0 in char 0, reducing h⁰ directly to χ.
 
-*Makes the theorem clean to state or prove.* Rank \#415. MSC 14J40 (n-folds (n&gt;4)), 14F17, 32L20. arXiv math.AG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#2082. MSC 14J40 (n-folds (n&gt;4)), 14F17, 32L20. arXiv math.AG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** On a smooth projective variety X of dimension n over ℂ with canonical bundle K<sub>X</sub>, an ample line bundle L admits a smooth Hermitian metric of strictly positive curvature.
 
@@ -3579,7 +3579,7 @@ $$”
 
 **Remember:** Cutting an n-fold X by an ample hypersurface Y leaves an affine complement X \\ Y, forcing Hᵏ(X) ≅ Hᵏ(Y) for all k &lt; n − 1.
 
-*Makes the theorem clean to state or prove.* Rank \#566. MSC 14J70 (Hypersurfaces and algebraic geometry), 14F25, 32Q55. arXiv math.AG, math.AT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#1208. MSC 14J70 (Hypersurfaces and algebraic geometry), 14F25, 32Q55. arXiv math.AG, math.AT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An ample hypersurface section Y ⊂ X of a smooth n-dimensional projective variety X is the zero locus of a section of an ample line bundle, so its complement U = X \\ Y is an affine variety.
 
@@ -3597,7 +3597,7 @@ $$”
 
 **Remember:** Taking determinants of the conormal sequence yields K<sub>D</sub> = (K<sub>X</sub> + D)\|<sub>D</sub>, giving 2g − 2 = C·(C + K<sub>S</sub>) on surfaces.
 
-*Makes the theorem clean to state or prove.* Rank \#754. MSC 14J25 (Special surfaces), 14J70, 14C20. arXiv math.AG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#2806. MSC 14J25 (Special surfaces), 14J70, 14C20. arXiv math.AG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a smooth hypersurface D in a smooth variety X, the adjunction formula expresses the canonical bundle of D as ω<sub>D</sub> ≅ (ω<sub>X</sub> ⊗ 𝒪<sub>X</sub>(D))\|<sub>D</sub>, or K<sub>D</sub> = (K<sub>X</sub> + D)\|<sub>D</sub> in divisor classes.
 
@@ -3615,7 +3615,7 @@ $$”
 
 **Remember:** Requiring K<sub>X</sub> · C ≥ 0 for every curve C generalizes minimal surfaces to all dimensions, unique for κ ≥ 0 surfaces.
 
-*Makes the theorem clean to state or prove.* Rank \#1286. MSC 14J10 (Families, moduli, classification: algebraic theory), 14E30. arXiv math.AG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#2982. MSC 14J10 (Families, moduli, classification: algebraic theory), 14E30. arXiv math.AG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A projective variety X (with mild terminal singularities) is a minimal model if its canonical divisor K<sub>X</sub> is nef, meaning K<sub>X</sub> · C ≥ 0 for every irreducible curve C ⊂ X.
 
@@ -3633,7 +3633,7 @@ $$”
 
 **Remember:** Checking P₂ = 0 instead of just p<sub>g</sub> = 0 excludes Enriques surfaces, making q = P₂ = 0 an exact criterion for rationality.
 
-*Rules out counterexamples.* Rank \#1300. MSC 14J26 (Rational and ruled surfaces), 14E08. arXiv math.AG. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#3381. MSC 14J26 (Rational and ruled surfaces), 14E08. arXiv math.AG. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A smooth projective surface S is rational if it is birational to ℙ²; its irregularity is q = h¹(𝒪<sub>S</sub>) and its second plurigenus is P₂ = h⁰(S, 𝒪(2K<sub>S</sub>)).
 
@@ -3651,7 +3651,7 @@ $$”
 
 **Remember:** Bounding Chern numbers by c₁² ≤ 3c₂ on minimal general-type surfaces forces equality iff the surface is a ball quotient.
 
-*Makes the theorem clean to state or prove.* Rank \#1318. MSC 14J29 (Surfaces of general type), 32Q20, 32J15. arXiv math.AG, math.DG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#2558. MSC 14J29 (Surfaces of general type), 32Q20, 32J15. arXiv math.AG, math.DG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A minimal surface of general type is a smooth minimal projective surface with Kodaira dimension κ(S) = 2 (equivalently K<sub>S</sub> nef and K<sub>S</sub>² &gt; 0), with Chern numbers c₁² = K<sub>S</sub>² and c₂ = e(S).
 
@@ -3669,7 +3669,7 @@ $$”
 
 **Remember:** Evaluating Hirzebruch–Riemann–Roch at 𝒪<sub>S</sub> gives 12 χ(𝒪<sub>S</sub>) = K<sub>S</sub>² + c₂(S), forcing 12 \| (K<sub>S</sub>² + e(S)).
 
-*Makes the theorem clean to state or prove.* Rank \#1852. MSC 14J25 (Special surfaces), 14C40. arXiv math.AG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#3485. MSC 14J25 (Special surfaces), 14C40. arXiv math.AG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** On a smooth projective surface S, Noether's formula expresses the holomorphic Euler characteristic χ(𝒪<sub>S</sub>) = 1 − q + p<sub>g</sub> in terms of the canonical self-intersection K<sub>S</sub>² = c₁(S)² and topological Euler characteristic e(S) = c₂(S).
 
@@ -3687,7 +3687,7 @@ $$”
 
 **Remember:** Ample −K<sub>X</sub> bounds degree d = K² ∈ \[1, 9\], classifying smooth del Pezzo surfaces as ℙ¹×ℙ¹ or Bl<sub>r</sub>(ℙ²) for r ≤ 8.
 
-*True by definition.* Rank \#2377. MSC 14J26 (Rational and ruled surfaces), 14J45. arXiv math.AG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#6785. MSC 14J26 (Rational and ruled surfaces), 14J45. arXiv math.AG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A smooth del Pezzo surface is a smooth projective surface X with ample anticanonical divisor −K<sub>X</sub>, and its degree is the self-intersection number d = K<sub>X</sub>².
 
@@ -3705,7 +3705,7 @@ $$”
 
 **Remember:** Forbidding (−1)-curves in an elliptic fibration makes fiber matrices affine ADE Cartan matrices, giving Kodaira's list.
 
-*Rules out counterexamples.* Rank \#2394. MSC 14J27 (Elliptic surfaces, elliptic or Calabi-Yau fibrations), 14D06, 32J15. arXiv math.AG. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Rules out counterexamples.* Rank \#6021. MSC 14J27 (Elliptic surfaces, elliptic or Calabi-Yau fibrations), 14D06, 32J15. arXiv math.AG. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A relatively minimal elliptic surface is a smooth projective surface with a morphism to a curve whose general fiber is a smooth genus-1 curve and whose fibers contain no (−1)-curves.
 
@@ -3723,7 +3723,7 @@ $$”
 
 **Remember:** Tracking the moving Hodge flag inside a fixed cohomology lattice maps moduli holomorphically into a period domain.
 
-*Makes the theorem clean to state or prove.* Rank \#3124. MSC 14J15 (Moduli, classification: analytic theory; relations with modular forms), 14D07, 32G20. arXiv math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#7610. MSC 14J15 (Moduli, classification: analytic theory; relations with modular forms), 14D07, 32G20. arXiv math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The polarized period domain 𝒟 is the locally closed open subset of a flag manifold parametrizing Hodge filtrations on a fixed polarized lattice satisfying the Hodge–Riemann bilinear relations; the period map sends each fiber X<sub>b</sub> of a smooth projective family to its Hodge flag.
 
@@ -3741,7 +3741,7 @@ $$”
 
 **Remember:** Restricting to very general degree d ≥ 4 surfaces in ℙ³ (outside countably many loci) forces Pic(S) = ℤ·𝒪(1).
 
-*Rules out counterexamples.* Rank \#3143. MSC 14J70 (Hypersurfaces and algebraic geometry), 14C22. arXiv math.AG. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#10210. MSC 14J70 (Hypersurfaces and algebraic geometry), 14C22. arXiv math.AG. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A property holds for a very general point of a parameter space if it holds outside a countable union of proper closed subvarieties (the Noether–Lefschetz locus for surfaces in ℙ³).
 
@@ -3759,7 +3759,7 @@ $$”
 
 **Remember:** Restricting to the hyperplane orthogonal H<sup>⊥</sup> makes surface intersection negative definite, giving (D·H)² ≥ D²H².
 
-*Makes the theorem clean to state or prove.* Rank \#4005. MSC 14J25 (Special surfaces), 14C17. arXiv math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#9421. MSC 14J25 (Special surfaces), 14C17. arXiv math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** On a smooth projective surface V, the Néron–Severi space NS(V)\_ℝ carries the symmetric bilinear intersection pairing (C, D) ↦ C · D, with an ample hyperplane class H satisfying H² &gt; 0.
 
@@ -3777,7 +3777,7 @@ $$”
 
 **Remember:** Requiring divisor components to be smooth and meet transversely makes every singular locus locally look like x₁⋯x<sub>k</sub> = 0.
 
-*Rules out counterexamples.* Rank \#4021. MSC 14J17 (Singularities of surfaces or higher-dimensional varieties), 14E15, 32S45. arXiv math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#10272. MSC 14J17 (Singularities of surfaces or higher-dimensional varieties), 14E15, 32S45. arXiv math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A divisor D = ∑ D<sub>i</sub> on a smooth variety X has simple normal crossings (snc) if every irreducible component D<sub>i</sub> is smooth and at each point the components passing through it cut out coordinate hyperplanes x₁⋯x<sub>k</sub> = 0 in local analytic or étale coordinates.
 
@@ -3795,7 +3795,7 @@ $$”
 
 **Remember:** Projectivizing 𝒪 ⊕ 𝒪(−n) over ℙ¹ produces Σ<sub>n</sub> with a unique (−n)-section, listing every minimal rational surface besides ℙ².
 
-*True by definition.* Rank \#4041. MSC 14J26 (Rational and ruled surfaces). arXiv math.AG. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#6327. MSC 14J26 (Rational and ruled surfaces). arXiv math.AG. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For each integer n ≥ 0, the Hirzebruch surface Σ<sub>n</sub> is the ℙ¹-bundle ℙ(𝒪<sub>ℙ¹</sub> ⊕ 𝒪<sub>ℙ¹</sub>(−n)) over ℙ¹.
 
@@ -3813,7 +3813,7 @@ $$”
 
 **Remember:** Comparing reduced Hilbert polynomials P(F, m)/rk(F) instead of slopes makes sheaf moduli on surfaces projective.
 
-*Rules out counterexamples.* Rank \#4054. MSC 14J60 (Vector bundles on surfaces and higher-dimensional varieties, and their moduli), 14D20. arXiv math.AG. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#11108. MSC 14J60 (Vector bundles on surfaces and higher-dimensional varieties, and their moduli), 14D20. arXiv math.AG. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** On a polarized projective variety (X, H), a torsion-free coherent sheaf E is Gieseker (semi)stable if for every proper nonzero subsheaf F ⊂ E its reduced Hilbert polynomial satisfies p<sub>F</sub>(m) &lt; p<sub>E</sub>(m) (resp. ≤) for all large m.
 
@@ -3831,7 +3831,7 @@ $$”
 
 **Remember:** Requiring ω<sub>X</sub> ≅ 𝒪<sub>X</sub> and H¹(𝒪<sub>X</sub>) = 0 forces H²(X, ℤ) to be an even unimodular lattice of signature (3, 19).
 
-*True by definition.* Rank \#4887. MSC 14J28 (K3 surfaces and Enriques surfaces), 14C34. arXiv math.AG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3507. MSC 14J28 (K3 surfaces and Enriques surfaces), 14C34. arXiv math.AG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A K3 surface is a smooth proper geometrically connected algebraic surface X with trivial canonical bundle ω<sub>X</sub> ≅ 𝒪<sub>X</sub> and irregularity h¹(X, 𝒪<sub>X</sub>) = 0.
 
@@ -3849,7 +3849,7 @@ $$”
 
 **Remember:** Quotienting a K3 surface by a free involution gives q = p<sub>g</sub> = 0 yet 2K = 0, showing rationality needs P₂ = 0.
 
-*Rules out counterexamples.* Rank \#4905. MSC 14J28 (K3 surfaces and Enriques surfaces). arXiv math.AG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#9484. MSC 14J28 (K3 surfaces and Enriques surfaces). arXiv math.AG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** An Enriques surface is a smooth projective surface with irregularity q = h¹(𝒪<sub>S</sub>) = 0 whose canonical bundle K<sub>S</sub> is nontrivial yet satisfies 2K<sub>S</sub> ∼ 0.
 
@@ -3867,7 +3867,7 @@ $$”
 
 **Remember:** Restricting K to a canonical curve D ∈ \|K\| applies Clifford's theorem to prove K² ≥ 2p<sub>g</sub> − 4 on general-type surfaces.
 
-*Makes the theorem clean to state or prove.* Rank \#4925. MSC 14J29 (Surfaces of general type). arXiv math.AG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#9432. MSC 14J29 (Surfaces of general type). arXiv math.AG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a minimal projective surface X of general type, the canonical self-intersection K² and geometric genus p<sub>g</sub> = h⁰(X, K) are its two primary numerical invariants; surfaces on the boundary K² = 2p<sub>g</sub> − 4 are Horikawa surfaces.
 
@@ -3885,7 +3885,7 @@ $$”
 
 **Remember:** Collecting birational self-maps of ℙⁿ into the Cremona group Cr<sub>n</sub> lets PGL₃ and one quadratic involution generate Cr₂(ℂ).
 
-*Makes the theorem clean to state or prove.* Rank \#4945. MSC 14J50 (Automorphisms of surfaces and higher-dimensional varieties), 14E07, 14R10. arXiv math.AG. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#8431. MSC 14J50 (Automorphisms of surfaces and higher-dimensional varieties), 14E07, 14R10. arXiv math.AG. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Cremona group Cr<sub>n</sub>(k) = Bir(ℙⁿ<sub>k</sub>) is the group of birational automorphisms of n-dimensional projective space over k, equivalently the k-automorphism group of the rational function field k(x₁, …, x<sub>n</sub>).
 
@@ -3903,7 +3903,7 @@ $$”
 
 **Remember:** Contracting with a nowhere-vanishing top form Ω identifies tangent deformations H¹(T<sub>X</sub>) with H<sup>2,1</sup>(X).
 
-*True by definition.* Rank \#5738. MSC 14J32 (Calabi-Yau manifolds (algebro-geometric aspects)), 32G05, 14J33. arXiv math.AG, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9335. MSC 14J32 (Calabi-Yau manifolds (algebro-geometric aspects)), 32G05, 14J33. arXiv math.AG, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Calabi–Yau threefold X is a compact Kähler threefold with a nowhere-vanishing holomorphic 3-form Ω, so its canonical bundle is trivial. First-order deformations of its complex structure form H¹(X, T<sub>X</sub>).
 
@@ -3921,7 +3921,7 @@ $$”
 
 **Remember:** Wiring irreps of Γ ⊂ SL₂(ℂ) via tensoring with ℂ² reproduces the extended ADE diagram of the resolution of ℂ²/Γ.
 
-*True by definition.* Rank \#5758. MSC 14J17 (Singularities of surfaces or higher-dimensional varieties), 20C15. arXiv math.AG, math.RT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#7789. MSC 14J17 (Singularities of surfaces or higher-dimensional varieties), 20C15. arXiv math.AG, math.RT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The McKay graph of a finite subgroup Γ ⊂ SL₂(ℂ) has one vertex per irreducible representation χ<sub>i</sub> of Γ and n<sub>ij</sub> edges from χ<sub>i</sub> to χ<sub>j</sub> where ℂ² ⊗ χ<sub>i</sub> = ⊕ n<sub>ij</sub> χ<sub>j</sub>.
 
@@ -3939,7 +3939,7 @@ $$”
 
 **Remember:** Resolving the 16 fixed 2-torsion nodes of A/{±1} keeps ω trivial and kills q, building an explicit K3 surface.
 
-*True by definition.* Rank \#5774. MSC 14J28 (K3 surfaces and Enriques surfaces), 14K05. arXiv math.AG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#8896. MSC 14J28 (K3 surfaces and Enriques surfaces), 14K05. arXiv math.AG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Kummer surface Km(A) of a two-dimensional complex torus or abelian surface A is the minimal resolution of the quotient A/{±1}, obtained by blowing up the 16 ordinary double points at the 2-torsion points A\[2\].
 
@@ -3957,7 +3957,7 @@ $$”
 
 **Remember:** Taking Proj of the canonical ring contracts (−2)-curves to Du Val points, and \|5K\| embeds every general-type surface.
 
-*Makes the theorem clean to state or prove.* Rank \#5791. MSC 14J29 (Surfaces of general type), 14J10. arXiv math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#10434. MSC 14J29 (Surfaces of general type), 14J10. arXiv math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The canonical model of a minimal surface S of general type is X<sub>can</sub> = Proj ⊕<sub>n ≥ 0</sub> H⁰(S, nK<sub>S</sub>), obtained by contracting all (−2)-curves to Du Val singularities so K<sub>X<sub>can</sub></sub> becomes ample.
 
@@ -3975,7 +3975,7 @@ $$”
 
 **Remember:** Requiring −K<sub>X</sub> to be ample defines Fano varieties, forcing Hⁱ(X, 𝒪<sub>X</sub>) = 0 and rational connectedness.
 
-*True by definition.* Rank \#7691. MSC 14J45 (Fano varieties), 14M22, 32J17. arXiv math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#7079. MSC 14J45 (Fano varieties), 14M22, 32J17. arXiv math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Fano variety is a smooth (or mildly singular) projective variety X whose anticanonical line bundle ω<sub>X</sub>⁻¹ = 𝒪<sub>X</sub>(−K<sub>X</sub>) is ample.
 
@@ -3993,7 +3993,7 @@ $$”
 
 **Remember:** Defining irregularity q = h¹(𝒪<sub>S</sub>) = p<sub>g</sub> − p<sub>a</sub> captures dim Alb(S) and separates rational/K3 from ruled surfaces.
 
-*True by definition.* Rank \#7713. MSC 14J25 (Special surfaces), 14K30. arXiv math.AG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#11281. MSC 14J25 (Special surfaces), 14K30. arXiv math.AG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The irregularity of a smooth projective surface S is the Hodge number q(S) = dim H¹(S, 𝒪<sub>S</sub>), equaling the difference p<sub>g</sub> − p<sub>a</sub> between geometric and arithmetic genus.
 
@@ -4011,7 +4011,7 @@ $$”
 
 **Remember:** Viewing a ℙ¹-fibration over ℙ¹ as a conic over ℂ(t) uses Tsen's theorem to find a section, proving rationality.
 
-*Makes the theorem clean to state or prove.* Rank \#9412. MSC 14J26 (Rational and ruled surfaces). arXiv math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#12290. MSC 14J26 (Rational and ruled surfaces). arXiv math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A rational fibration (or ruled surface over ℙ¹) is a smooth projective surface S equipped with a morphism φ : S → ℙ¹ whose general fiber is isomorphic to ℙ¹.
 
@@ -4029,7 +4029,7 @@ $$”
 
 **Remember:** Rigidity on complete varieties forces conjugation to be constant, making every abelian variety commutative.
 
-*Rules out counterexamples.* Rank \#2409. MSC 14K05 (Algebraic theory of abelian varieties), 14L10. arXiv math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#1351. MSC 14K05 (Algebraic theory of abelian varieties), 14L10. arXiv math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An abelian variety over an algebraically closed field is a connected smooth algebraic group that is proper (complete) over the field.
 
@@ -4047,7 +4047,7 @@ $$”
 
 **Remember:** Inverting isogenies splits every abelian subvariety, making End⁰(A) of a simple abelian variety a division algebra.
 
-*True by definition.* Rank \#2427. MSC 14K05 (Algebraic theory of abelian varieties), 14K02, 16K20. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#740. MSC 14K05 (Algebraic theory of abelian varieties), 14K02, 16K20. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** An abelian variety over a field k is a proper, geometrically integral group scheme over k. An abelian subvariety of A is a closed subgroup scheme that is an abelian variety. A nonzero abelian variety A is simple if its only abelian subvarieties are 0 and A. An isogeny is a surjective homomorphism with finite kernel. Write End⁰(A) for the algebra End(A) ⊗ ℚ.
 
@@ -4065,7 +4065,7 @@ $$”
 
 **Remember:** Defining a Néron model by unique extension of smooth-scheme generic maps makes K-points become R-points by definition.
 
-*True by definition.* Rank \#2448. MSC 14K15 (Arithmetic ground fields for abelian varieties), 14G40, 14D10. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#2484. MSC 14K15 (Arithmetic ground fields for abelian varieties), 14G40, 14D10. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** Let R be a Dedekind domain with fraction field K, and A an abelian variety over K. A Néron model of A is a smooth separated R-scheme N of finite type with generic fibre A and the following property. For every smooth R-scheme X, each K-map from the generic fibre of X to A extends uniquely to an R-map X → N.
 
@@ -4083,7 +4083,7 @@ $$”
 
 **Remember:** Packing ℓ-power torsion into the Tate module T\_ℓA identifies End(A) ⊗ ℤ\_ℓ with Frobenius-commuting endomorphisms.
 
-*True by definition. Confidence: medium.* Rank \#3156. MSC 14K02 (Isogeny), 11G20, 11G10. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition. Confidence: medium.* Rank \#3725. MSC 14K02 (Isogeny), 11G20, 11G10. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let A be an abelian variety over the finite field 𝔽<sub>q</sub>, and let ℓ be a prime other than the characteristic. The Tate module T<sub>ℓ</sub>A is the inverse limit of the groups of points of order dividing ℓⁿ over the algebraic closure. It is a free module of rank 2·dim A over the ℓ-adic integers ℤ<sub>ℓ</sub>, and the qth power map, the Frobenius map, acts on it. Tate's isogeny theorem says that the natural map from Hom(A, B) ⊗ ℤ<sub>ℓ</sub> to the ℤ<sub>ℓ</sub>-linear maps from T<sub>ℓ</sub>A to T<sub>ℓ</sub>B that commute with the Frobenius map is an isomorphism. An isogeny is a surjective homomorphism with finite kernel, and two abelian varieties are isogenous if there is an isogeny from one to the other.
 
@@ -4101,7 +4101,7 @@ $$”
 
 **Remember:** Relaxing double periodicity to exponential quasi-periodicity evades Liouville and embeds ℂᵍ/Λ via theta sections.
 
-*True by definition.* Rank \#3172. MSC 14K25 (Theta functions and abelian varieties), 14K20. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#886. MSC 14K25 (Theta functions and abelian varieties), 14K20. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A Riemann theta function on ℂᵍ × ℍ<sub>g</sub> is the entire series θ(z, τ) = ∑<sub>n ∈ ℤᵍ</sub> exp(πi nᵀτn + 2πi nᵀz), periodic under ℤᵍ and quasi-periodic with an exponential factor under τℤᵍ.
 
@@ -4119,7 +4119,7 @@ $$”
 
 **Remember:** Properness and irreducibility of an abelian variety force every morphism sending 0 to 0 to be a homomorphism.
 
-*Rules out counterexamples.* Rank \#4071. MSC 14K05 (Algebraic theory of abelian varieties), 14L10. arXiv math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#5761. MSC 14K05 (Algebraic theory of abelian varieties), 14L10. arXiv math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let k be a field. An abelian variety over k is a group scheme A over k that is proper over k and geometrically integral: it stays reduced and irreducible over an algebraic closure of k. A group scheme is a scheme with morphisms for sum, inverse and zero that satisfy the group axioms. The condition 'smooth, proper and geometrically connected' gives the same objects. An elliptic curve is an abelian variety of dimension 1.
 
@@ -4139,7 +4139,7 @@ $$”
 
 **Remember:** Triviality on three slices of A³ forces t<sub>x+y</sub>\*L ⊗ L ≅ t<sub>x</sub>\*L ⊗ t<sub>y</sub>\*L, making x ↦ t<sub>x</sub>\*L ⊗ L⁻¹ a homomorphism.
 
-*Makes the theorem clean to state or prove.* Rank \#4087. MSC 14K05 (Algebraic theory of abelian varieties), 14C22. arXiv math.AG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#10557. MSC 14K05 (Algebraic theory of abelian varieties), 14C22. arXiv math.AG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let A be an abelian variety over a field k (a proper, geometrically integral group scheme over k; its group law is commutative). For a point x of A(k), the translation t<sub>x</sub> : A → A sends y to x + y. A line bundle L on A pulls back along t<sub>x</sub> to a line bundle t<sub>x</sub><sup>\*</sup>L. Pic(A) is the group of line bundles on A up to isomorphism, under the tensor product. Define φ<sub>L</sub> : A(k) → Pic(A) by φ<sub>L</sub>(x) = t<sub>x</sub><sup>\*</sup>L ⊗ L⁻¹.
 
@@ -4157,7 +4157,7 @@ $$”
 
 **Remember:** Taking the scheme-theoretic fiber of \[n\] over 0 gives a finite flat group scheme of rank n<sup>2g</sup>, étale iff char(k) ∤ n.
 
-*True by definition.* Rank \#4965. MSC 14K05 (Algebraic theory of abelian varieties), 14L15. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#6969. MSC 14K05 (Algebraic theory of abelian varieties), 14L15. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let A be an abelian variety of dimension g over a field k: a proper, geometrically integral group scheme over k, with a commutative group law. For an integer n ≥ 1, the morphism \[n\] : A → A sends x to x + … + x with n summands. The n-torsion subgroup A\[n\] is the kernel of \[n\], taken as a scheme: the fibre of \[n\] over 0. It is a group scheme over k, and not only the set of points x with nx = 0. The order of a finite group scheme over k is the dimension over k of its ring of functions.
 
@@ -4175,7 +4175,7 @@ $$”
 
 **Remember:** Conjugating dualization by a polarization λ gives a positive involution f† on End⁰(A), forcing Aut(A, λ) to be finite.
 
-*True by definition.* Rank \#5807. MSC 14K05 (Algebraic theory of abelian varieties), 16W10, 14K02. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#2724. MSC 14K05 (Algebraic theory of abelian varieties), 16W10, 14K02. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Let A be an abelian variety with a polarization λ. A polarization is a surjective map with finite kernel from A to its dual abelian variety A<sup>∨</sup> that comes from an ample line bundle. Let End⁰(A) = End(A) ⊗ ℚ. The Rosati involution sends f in End⁰(A) to f† = λ⁻¹ ∘ f<sup>∨</sup> ∘ λ, where f<sup>∨</sup> is the dual map of A<sup>∨</sup>. It satisfies (fh)† = h†f† and (f†)† = f. Over ℂ, with A = V/Λ and λ given by an alternating form ψ on Λ, the map f† is the adjoint of f: ψ(fx, y) = ψ(x, f†y). An involution b ↦ b\* of a finite-dimensional algebra over ℚ is positive if the trace of the map x ↦ b\*bx is positive for every nonzero b.
 
@@ -4193,7 +4193,7 @@ $$”
 
 **Remember:** Scaling a Riemann form E(iv, v) &gt; 0 passes across finite-index lattices, so isogeny preserves algebraicity.
 
-*True by definition.* Rank \#6673. MSC 14K20 (Analytic theory of abelian varieties; abelian integrals and differentials), 14K02. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#5737. MSC 14K20 (Analytic theory of abelian varieties; abelian integrals and differentials), 14K02. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Let V be a complex vector space and Λ a lattice in V, a discrete subgroup that spans V over ℝ. The quotient V/Λ is a complex torus. A Riemann form on Λ is an alternating bilinear form E from Λ × Λ to ℤ whose real bilinear extension to V satisfies E(iv, iw) = E(v, w) for all v and w, and E(iv, v) &gt; 0 for v ≠ 0. An abelian variety is a complex torus that is a closed complex submanifold of a projective space. The criterion of Riemann says that V/Λ is an abelian variety exactly when Λ has a Riemann form.
 
@@ -4211,7 +4211,7 @@ $$”
 
 **Remember:** Defining Alb(X) as the initial pointed morphism to an abelian variety makes Alb(A) = A immediate by universality.
 
-*True by definition.* Rank \#6689. MSC 14K30 (Picard schemes, higher Jacobians), 14K05. arXiv math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#8283. MSC 14K30 (Picard schemes, higher Jacobians), 14K05. arXiv math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The Albanese of a pointed variety X is an abelian variety with a pointed morphism a from X. Every pointed morphism from X to an abelian variety factors uniquely through a by a homomorphism.
 
@@ -4229,7 +4229,7 @@ $$”
 
 **Remember:** Extra endomorphisms force an elliptic curve's period τ into an imaginary quadratic field, building class fields.
 
-*True by definition.* Rank \#7734. MSC 14K22 (Complex multiplication and abelian varieties), 11G15, 11G05. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3288. MSC 14K22 (Complex multiplication and abelian varieties), 11G15, 11G05. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A complex abelian variety A of dimension g has complex multiplication if its endomorphism algebra End(A) ⊗ ℚ contains a commutative semisimple subalgebra of dimension 2g over ℚ. Commutative semisimple means a product of number fields; the main case is a CM field of degree 2g. For an elliptic curve, g = 1, and the condition says that End(A) is larger than ℤ.
 
@@ -4248,7 +4248,7 @@ $$”
 
 **Remember:** An effective divisor D on an abelian variety is ample iff K(𝒪(D)) is finite, proving every abelian variety is projective.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#7756. MSC 14K05 (Algebraic theory of abelian varieties), 14C20. arXiv math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11337. MSC 14K05 (Algebraic theory of abelian varieties), 14C20. arXiv math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Let A be an abelian variety over an algebraically closed field k (a proper integral group variety over k), and let L be a line bundle on A. For a point x, let t<sub>x</sub> be the translation y ↦ x + y. The group K(L) is the set of points x of A with t<sub>x</sub><sup>\*</sup>L ≅ L; it is a closed subgroup of A. A line bundle is ample if a positive power of it gives an embedding in a projective space. For an effective divisor D, let H be the group of points x with D + x = D, where D + x is the translate of D. Then H lies in K(𝒪(D)).
 
@@ -4266,7 +4266,7 @@ $$”
 
 **Remember:** Defining A<sup>∨</sup> as Pic⁰(A) with the universal Poincaré bundle makes double duality A ≅ (A<sup>∨</sup>)<sup>∨</sup> canonical.
 
-*Makes the theorem clean to state or prove.* Rank \#8595. MSC 14K05 (Algebraic theory of abelian varieties), 14K30, 14C22. arXiv math.AG. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#10790. MSC 14K05 (Algebraic theory of abelian varieties), 14K30, 14C22. arXiv math.AG. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The dual abelian variety A<sup>∨</sup> of A represents Pic⁰(A), the functor of translation-invariant line bundles on A, equipped with a universal Poincaré line bundle 𝒫 on A × A<sup>∨</sup>.
 
@@ -4284,7 +4284,7 @@ $$”
 
 **Remember:** Defining f<sup>∨</sup> : B<sup>∨</sup> → A<sup>∨</sup> by pulling back Pic⁰ bundles makes ker(f<sup>∨</sup>) the Cartier dual of ker(f), preserving degree.
 
-*True by definition.* Rank \#8614. MSC 14K02 (Isogeny), 14L15, 14K05. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#9072. MSC 14K02 (Isogeny), 14L15, 14K05. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Let f : A → B be an isogeny of abelian varieties over a field k: a surjective homomorphism whose kernel N is a finite group scheme. The dual abelian variety A<sup>∨</sup> parametrizes the group Pic⁰(A) of line bundles on A that translations do not change. The dual isogeny f<sup>∨</sup> : B<sup>∨</sup> → A<sup>∨</sup> pulls line bundles back along f. The Cartier dual N<sup>∨</sup> of a finite commutative group scheme N is the group scheme of homomorphisms from N to the multiplicative group 𝔾ₘ. The dual of ℤ/n is μₙ, the group scheme of n-th roots of 1.
 
@@ -4303,7 +4303,7 @@ $$”
 
 **Remember:** Translation symmetry spreads any indeterminacy, so rational maps from smooth varieties to abelian varieties extend.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#8628. MSC 14K05 (Algebraic theory of abelian varieties), 14E05. arXiv math.AG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples. Confidence: medium.* Rank \#11850. MSC 14K05 (Algebraic theory of abelian varieties), 14E05. arXiv math.AG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A rational map from a variety V to a variety W over a field k is a morphism U → W from a dense open subset U of V; two such maps are the same if they agree on a dense open subset. It is defined at a point x if some representative has x in U. An abelian variety over k is a group scheme over k that is proper and geometrically integral.
 
@@ -4321,7 +4321,7 @@ $$”
 
 **Remember:** A unimodular Riemann form turns any g-dimensional complex abelian variety into a symmetric matrix with Im(τ) &gt; 0.
 
-*True by definition.* Rank \#9427. MSC 14K10 (Algebraic moduli of abelian varieties, classification), 14K20, 32G20. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#11841. MSC 14K10 (Algebraic moduli of abelian varieties, classification), 14K20, 32G20. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A principal polarization on a complex torus V/Λ is a unimodular alternating form on Λ whose associated Hermitian form on V is positive definite.
 
@@ -4339,7 +4339,7 @@ $$”
 
 **Remember:** Identifying A-torsors with H¹(K, A) makes restriction-corestriction kill any torsor split over degree d.
 
-*True by definition.* Rank \#9449. MSC 14K15 (Arithmetic ground fields for abelian varieties), 12G05, 11G05. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#9746. MSC 14K15 (Arithmetic ground fields for abelian varieties), 12G05, 11G05. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let A be an abelian variety (a connected projective group variety) over a field K with separable closure K̄. A torsor under A, or principal homogeneous space, is a variety X over K with an action A × X → X that becomes, over K̄, the action of A on itself by translation. It is trivial, that is, isomorphic to A with this action, exactly when X has a K-point. The Weil–Châtelet group WC(A/K) is the set of isomorphism classes of torsors. Choose x in X(K̄), and for σ in Gal(K̄/K) let a(σ) be the point of A(K̄) with a(σ) + x = σ(x). This cocycle gives a bijection from WC(A/K) to the Galois cohomology group H¹(K, A), which defines the group law.
 
@@ -4358,7 +4358,7 @@ $$”
 
 **Remember:** Reading J² = −1 as a Hodge structure of type (−1,0),(0,−1) identifies complex tori with Hodge-equipped lattices.
 
-*True by definition. Confidence: medium.* Rank \#9464. MSC 14K20 (Analytic theory of abelian varieties; abelian integrals and differentials), 14C30, 15A04. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition. Confidence: medium.* Rank \#10635. MSC 14K20 (Analytic theory of abelian varieties; abelian integrals and differentials), 14C30, 15A04. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A complex structure on a real vector space V is a real linear map J from V to V with J² = −1. It makes V a complex vector space in which i acts as J. A real Hodge structure on V is a homomorphism h from ℂ<sup>×</sup> to GL(V) whose matrix entries are polynomials in a, b and 1/(a² + b²), where z = a + bi. It has type (−1,0), (0,−1) if every eigenvalue of h(z) on V ⊗ ℂ is z or z̄. The complex structure J gives the homomorphism h(a + bi) = a + bJ.
 
@@ -4377,7 +4377,7 @@ $$”
 
 **Remember:** Combining any polarization with a 4-squares identity on End(A × A<sup>∨</sup>) equips (A × A<sup>∨</sup>)⁴ with an isomorphism to its dual.
 
-*Makes the theorem clean to state or prove.* Rank \#10049. MSC 14K05 (Algebraic theory of abelian varieties), 14K10, 11G10. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#4515. MSC 14K05 (Algebraic theory of abelian varieties), 14K10, 11G10. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Let A be an abelian variety over a field k, and let A<sup>∨</sup> be its dual abelian variety, which parametrizes the line bundles on A that translations do not change. A line bundle L on A gives a homomorphism φ<sub>L</sub> : A → A<sup>∨</sup>, x ↦ t<sub>x</sub><sup>\*</sup>L ⊗ L⁻¹, where t<sub>x</sub> is translation by x. A polarization of A is an isogeny λ : A → A<sup>∨</sup> that becomes equal to φ<sub>L</sub> for some ample L after extension to an algebraic closure of k; L need not exist over k (Milne's convention). An isogeny is a surjective homomorphism with finite kernel. The polarization is principal if λ is an isomorphism.
 
@@ -4396,7 +4396,7 @@ $$”
 
 **Remember:** Sheafifying Pic in fppf gives 0 → Pic(C) → Pic<sub>C/K</sub>(K) → Br(K), showing K-points lift to line bundles.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#10069. MSC 14K30 (Picard schemes, higher Jacobians), 14C22, 14F22. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples. Confidence: medium.* Rank \#10811. MSC 14K30 (Picard schemes, higher Jacobians), 14C22, 14F22. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Let C be a smooth, projective, geometrically integral curve over a field K. Let K<sub>s</sub> be a separable closure of K and G its Galois group over K. Pic(C) is the group of line bundles on C. The Picard functor Pic<sub>C/K</sub> is the fppf sheafification of the rule that sends a K-scheme T to Pic(C × T), and a scheme represents it. Its group of K-points is the group of classes of line bundles on C over K<sub>s</sub> that G fixes; such a class need not come from a line bundle on C. Br(K) is the Brauer group, the classes of central simple algebras over K.
 
@@ -4415,7 +4415,7 @@ $$”
 
 **Remember:** A surjective map of abelian varieties with finite kernel of degree n has a dual map back multiplying by n.
 
-*True by definition.* Rank \#10826. MSC 14K02 (Isogeny), 14L15. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#11338. MSC 14K02 (Isogeny), 14L15. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An isogeny f: A → B of abelian varieties is a surjective homomorphism with finite kernel; its degree n is the order of ker(f).
 
@@ -4433,7 +4433,7 @@ $$”
 
 **Remember:** Defining deg(f) as the function-field extension degree \[K(A):f\*K(B)\] captures inseparable factors so degrees multiply.
 
-*True by definition. Confidence: medium.* Rank \#10850. MSC 14K02 (Isogeny), 14K05. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition. Confidence: medium.* Rank \#12010. MSC 14K02 (Isogeny), 14K05. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An isogeny is a surjective homomorphism of abelian varieties with finite kernel. Its degree is the degree of the function field extension it induces by pullback, which also counts inseparable parts such as Frobenius.
 
@@ -4451,7 +4451,7 @@ $$”
 
 **Remember:** A maximal connected solvable subgroup B makes G/B projective, all Borels conjugate, and G = ⨆ BwB by the Weyl group.
 
-*Makes the theorem clean to state or prove.* Rank \#971. MSC 14L17 (Affine algebraic groups, hyperalgebra constructions), 20G15, 14M17. arXiv math.AG, math.RT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#868. MSC 14L17 (Affine algebraic groups, hyperalgebra constructions), 20G15, 14M17. arXiv math.AG, math.RT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A Borel subgroup B of a linear algebraic group G is a maximal Zariski-closed connected solvable subgroup (such as upper-triangular matrices in GL<sub>n</sub>).
 
@@ -4469,7 +4469,7 @@ $$”
 
 **Remember:** Testing stability only against 1-parameter subgroups λ : 𝔾ₘ → G reduces GIT stability to a sign check on weights.
 
-*Makes the theorem clean to state or prove.* Rank \#1336. MSC 14L24 (Geometric invariant theory), 14D20. arXiv math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#5938. MSC 14L24 (Geometric invariant theory), 14D20. arXiv math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a reductive group G acting linearly on V, a 1-parameter subgroup is a homomorphism λ : 𝔾ₘ → G, decomposing V = ⊕ V<sub>i</sub> into weight spaces λ(t)·v = tⁱv; a point x is numerically semistable if every λ has a non-positive weight in x.
 
@@ -4487,7 +4487,7 @@ $$”
 
 **Remember:** Discarding the unstable nullcone where all invariant sections vanish yields a separated projective GIT quotient.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#1864. MSC 14L24 (Geometric invariant theory), 14L30. arXiv math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#2018. MSC 14L24 (Geometric invariant theory), 14L30. arXiv math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Let a reductive group act on a projective variety with a linearised ample line bundle L, a line bundle with a lift of the action. A point is semistable if some invariant section of a positive power of L is nonzero there. It is stable if, in addition, its orbit is closed among semistable points and its stabiliser is finite.
 
@@ -4505,7 +4505,7 @@ $$”
 
 **Remember:** Pairing characters, cocharacters, roots, and coroots classifies split reductive groups and swaps to the Langlands dual.
 
-*True by definition.* Rank \#1877. MSC 14L17 (Affine algebraic groups, hyperalgebra constructions), 20G15, 20G07. arXiv math.AG, math.RT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2170. MSC 14L17 (Affine algebraic groups, hyperalgebra constructions), 20G15, 20G07. arXiv math.AG, math.RT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A root datum is a quadruple (X\*, Φ, X\_\*, Φ<sup>∨</sup>) consisting of dual free ℤ-modules of characters and cocharacters of a split maximal torus T together with finite sets of roots Φ ⊂ X\* and coroots Φ<sup>∨</sup> ⊂ X\_\*.
 
@@ -4523,7 +4523,7 @@ $$”
 
 **Remember:** Completeness forces a minimal-dimension orbit of a connected solvable group to be a fixed point, yielding Lie–Kolchin.
 
-*Makes the theorem clean to state or prove.* Rank \#1891. MSC 14L30 (Group actions on varieties or schemes (quotients)), 14L17. arXiv math.AG, math.GR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#6252. MSC 14L30 (Group actions on varieties or schemes (quotients)), 14L17. arXiv math.AG, math.GR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A connected linear algebraic group G is solvable if its derived series terminates at 1; an action on a nonempty complete variety V over an algebraically closed field k is a regular morphism G × V → V.
 
@@ -4541,7 +4541,7 @@ $$”
 
 **Remember:** Choosing a Chevalley basis with integer brackets builds split simple and exceptional algebraic groups over every field.
 
-*True by definition.* Rank \#2462. MSC 14L40 (Other algebraic groups (geometric aspects)), 20G40, 17B20. arXiv math.AG, math.RT, math.GR. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#1846. MSC 14L40 (Other algebraic groups (geometric aspects)), 20G40, 17B20. arXiv math.AG, math.RT, math.GR. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A Chevalley basis of a complex simple Lie algebra 𝔤 is a basis of coroots H<sub>α<sub>i</sub></sub> and root vectors E\_α whose Lie brackets all have integer structure constants, allowing reduction modulo every prime p.
 
@@ -4559,7 +4559,7 @@ $$”
 
 **Remember:** Translation symmetry forces a char-0 group scheme to be reduced everywhere, whereas μ<sub>p</sub> shows nilpotents arise in char p.
 
-*True by definition.* Rank \#3187. MSC 14L15 (Group schemes), 14G17. arXiv math.AG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1274. MSC 14L15 (Group schemes), 14G17. arXiv math.AG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let S be a scheme. A group scheme over S is a scheme G over S with a group structure on each set G(T) of morphisms T → G over S, such that each morphism T′ → T over S gives a group homomorphism G(T) → G(T′). Examples: the additive group 𝔾ₐ, with 𝔾ₐ(T) the functions on T under addition; the multiplicative group 𝔾ₘ, with the invertible functions; and μₙ, with the functions f such that fⁿ = 1. Over a field K they are Spec K\[x\], Spec K\[x, 1/x\] and Spec K\[x\]/(xⁿ − 1).
 
@@ -4580,7 +4580,7 @@ $$”
 
 **Remember:** Allowing étale or fppf local trivializations makes G-torsors classify Galois extensions and H¹(X, G).
 
-*Makes the theorem clean to state or prove.* Rank \#3201. MSC 14L30 (Group actions on varieties or schemes (quotients)), 14F20, 14L15. arXiv math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#5111. MSC 14L30 (Group actions on varieties or schemes (quotients)), 14F20, 14L15. arXiv math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A G-torsor (principal G-bundle) over a scheme X for a Grothendieck topology 𝒯 (such as étale or fppf) is an X-scheme P with a right G-action that becomes G-equivariantly isomorphic to G ×<sub>X</sub> U<sub>i</sub> over some 𝒯-covering {U<sub>i</sub> → X}.
 
@@ -4598,7 +4598,7 @@ $$”
 
 **Remember:** Comultiplication, counit, and antipode on A turn Hom(A, R) into a group functorially for every ring R.
 
-*True by definition.* Rank \#4101. MSC 14L15 (Group schemes), 16T05. arXiv math.QA, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2287. MSC 14L15 (Group schemes), 16T05. arXiv math.QA, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A commutative Hopf k-algebra is a commutative k-algebra H whose spectrum Spec H is a group object, a scheme with multiplication, identity and inverse morphisms that obey the group axioms.
 
@@ -4614,7 +4614,7 @@ $$”
 
 **Remember:** Defining a k-torus by splitting to 𝔾ₘʳ over k̄ turns all k-tori contravariantly into finite-rank Galois ℤ-lattices.
 
-*True by definition.* Rank \#4116. MSC 14L40 (Other algebraic groups (geometric aspects)), 14L17, 20G15. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#1575. MSC 14L40 (Other algebraic groups (geometric aspects)), 14L17, 20G15. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** An algebraic torus T of rank r over a field k is a k-group scheme that becomes isomorphic to 𝔾ₘʳ over a separable closure kˢ (the minimal splitting field E/k trivializing T).
 
@@ -4632,7 +4632,7 @@ $$”
 
 **Remember:** Encoding p-divisible groups over perfect char-p fields as Witt modules with FV = p classifies height-1 groups.
 
-*True by definition. Confidence: medium.* Rank \#4982. MSC 14L05 (Formal groups, p-divisible groups), 14F30. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition. Confidence: medium.* Rank \#6375. MSC 14L05 (Formal groups, p-divisible groups), 14F30. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let k be a perfect field of characteristic p, let W be its ring of Witt vectors (the p-adic integers ℤₚ when k has p elements), and let σ be the map of W that lifts x ↦ xᵖ. A Dieudonné module is a free W-module M of finite rank with two additive maps F and V such that F(am) = σ(a)F(m), V(σ(a)m) = aV(m) and FV = VF = p. A p-divisible group of height h is a chain of finite commutative group schemes Gₙ of order p<sup>nh</sup>, where Gₙ is the kernel of multiplication by pⁿ on G<sub>n+1</sub>. The Dieudonné functor is an equivalence, which reverses arrows, from the p-divisible groups over k to the Dieudonné modules. It sends the height to the rank.
 
@@ -4651,7 +4651,7 @@ $$”
 
 **Remember:** Defining polystable points by closed affine lifts matches them exactly with orbits meeting μ⁻¹(0).
 
-*Rules out counterexamples.* Rank \#5002. MSC 14L24 (Geometric invariant theory), 53D20. arXiv math.DG, math.AG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#7139. MSC 14L24 (Geometric invariant theory), 53D20. arXiv math.DG, math.AG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a complex reductive group acting on projective space through a representation, a point is polystable if the orbit of a nonzero lift in the vector space is closed.
 
@@ -4670,7 +4670,7 @@ $$”
 
 **Remember:** Integrating 1/F₁(0, x) linearizes 1D formal groups over ℚ-algebras, while p-series height sorts char-p laws.
 
-*True by definition.* Rank \#5822. MSC 14L05 (Formal groups, p-divisible groups), 11S31. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#2208. MSC 14L05 (Formal groups, p-divisible groups), 11S31. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A commutative one-dimensional formal group law over a ring R is a power series F(x, y) over R with F(x, 0) = x, F(x, y) = F(y, x) and F(F(x, y), z) = F(x, F(y, z)). Written in a coordinate x at the identity, a function that generates the ideal of the identity section, the group law of a smooth commutative group scheme of relative dimension 1 over R is such a series. The additive group gives x + y, and the multiplicative group, with x = u − 1, gives x + y + xy. Let F₁ be the derivative of F in its first variable. Over a ℚ-algebra, the logarithm log<sub>F</sub> is the series with constant term 0 and derivative 1/F₁(0, x).
 
@@ -4689,7 +4689,7 @@ $$”
 
 **Remember:** Requiring a finite group scheme Spec A to be étale makes G ↦ G(Kˢ) an equivalence with finite continuous Gal(Kˢ/K)-groups.
 
-*True by definition.* Rank \#6710. MSC 14L15 (Group schemes), 12F10. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#3000. MSC 14L15 (Group schemes), 12F10. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let K be a field, Kˢ a separable closure and G<sub>K</sub> = Gal(Kˢ/K). For a finite group Γ, the constant group scheme Γ<sub>K</sub> is a disjoint union of copies of Spec K, one for each element of Γ. The product sends the copies for g and h to the copy for gh. A finite group scheme G = Spec A over K is étale if A is a finite product of finite separable field extensions of K.
 
@@ -4710,7 +4710,7 @@ $$”
 
 **Remember:** Modding coefficient polynomials by associativity and commutativity builds the universal ring of formal group laws.
 
-*True by definition.* Rank \#7773. MSC 14L05 (Formal groups, p-divisible groups), 55N22. arXiv math.AG, math.AT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#2800. MSC 14L05 (Formal groups, p-divisible groups), 55N22. arXiv math.AG, math.AT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The Lazard ring L is the polynomial ring on the coefficients aᵢⱼ of a general power series F(x,y) = x+y+∑ᵢ,ⱼ≥₁ aᵢⱼxⁱyʲ, divided by exactly the relations that make F commutative and associative.
 
@@ -4729,7 +4729,7 @@ $$”
 
 **Remember:** Pairing relative Frobenius F with its dual Verschiebung V satisfying V ∘ F = \[p\] cleanly separates ℤ/p, μ<sub>p</sub>, and α<sub>p</sub>.
 
-*True by definition. Confidence: medium.* Rank \#7794. MSC 14L15 (Group schemes), 14G17. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition. Confidence: medium.* Rank \#12048. MSC 14L15 (Group schemes), 14G17. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Let k be a field of characteristic p and G a commutative group scheme of finite type over k. The scheme G<sup>(p)</sup> is G with each coefficient of its equations raised to the p-th power. The relative Frobenius F : G → G<sup>(p)</sup> raises each coordinate to the p-th power. The Verschiebung V : G<sup>(p)</sup> → G is the natural morphism from G<sup>(p)</sup> to the p-th symmetric power of G, followed by the sum of the p factors. For finite G it is the Cartier dual of the Frobenius of the dual G<sup>D</sup>, the group scheme of homomorphisms from G to the multiplicative group.
 
@@ -4748,7 +4748,7 @@ $$”
 
 **Remember:** Over a henselian local ring, taking the identity component G⁰ gives 0 → G⁰ → G → G<sup>ét</sup> → 0, splitting over perfect fields.
 
-*True by definition. Confidence: medium.* Rank \#8652. MSC 14L15 (Group schemes), 14G17, 14H52. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition. Confidence: medium.* Rank \#4239. MSC 14L15 (Group schemes), 14G17, 14H52. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Let R be a henselian local ring with residue field k: every finite R-algebra is a product of local rings. Fields and complete discrete valuation rings are examples. Let G = Spec A be a commutative finite flat group scheme over R, so A is a product of local rings. The connected part G⁰ is the spectrum of the factor through which the identity section passes. The étale quotient G<sup>ét</sup> is the spectrum of the largest subalgebra of A that is finite étale over R.
 
@@ -4769,7 +4769,7 @@ $$”
 
 **Remember:** Taking G<sup>D</sup> = Hom(G, 𝔾ₘ) gives an exact involutive duality of finite flat commutative group schemes.
 
-*True by definition.* Rank \#9484. MSC 14L15 (Group schemes), 16T05. arXiv math.AG. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#12249. MSC 14L15 (Group schemes), 16T05. arXiv math.AG. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** For a finite locally free commutative group scheme G over S, its Cartier dual G<sup>D</sup> represents the functor T ↦ Hom<sub>T-gp</sub>(G<sub>T</sub>, 𝔾<sub>m,T</sub>) of characters into the multiplicative group.
 
@@ -4788,7 +4788,7 @@ $$”
 
 **Remember:** Forming the stabilizer G<sub>x</sub> as the fiber product of the orbit map with x automatically makes it closed when X is separated.
 
-*True by definition. Confidence: medium.* Rank \#10090. MSC 14L30 (Group actions on varieties or schemes (quotients)), 14L15. arXiv math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition. Confidence: medium.* Rank \#12059. MSC 14L30 (Group actions on varieties or schemes (quotients)), 14L15. arXiv math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** Let G be a group scheme over a scheme S: a scheme over S with a multiplication that makes each set G(T) of points with values in T a group. An action of G on a scheme X over S is a morphism σ: G ×<sub>S</sub> X → X over S such that G(T) acts on the set X(T) for every T over S. Let x: S → X be a section of X → S. The orbit map G → X sends g to g·x. The stabilizer G<sub>x</sub> is the fibre product of the orbit map with x: S → X, so G<sub>x</sub>(T) is the set of g in G(T) with g·x = x.
 
@@ -4808,7 +4808,7 @@ $$”
 
 **Remember:** Extending an a-dimensional abelian variety by a t-dimensional torus makes n-torsion rank n<sup>2a+t</sup> and Tate rank 2a + t.
 
-*True by definition.* Rank \#10866. MSC 14L10 (Group varieties), 14K15, 11G10. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#3609. MSC 14L10 (Group varieties), 14K15, 11G10. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Let K be a field with separable closure Kˢ. An abelian variety is a group scheme over K that is smooth, connected and proper. A torus is a group scheme over K that becomes a product of copies of the multiplicative group 𝔾ₘ over Kˢ. A semi-abelian variety is a connected smooth commutative group scheme G of finite type over K with a closed subgroup scheme T that is a torus, such that the quotient A = G/T is an abelian variety. Write t = dim T and a = dim A. For a prime ℓ, the Tate module T<sub>ℓ</sub>G is the inverse limit, along multiplication by ℓ, of the groups of points of order dividing ℓᵐ in G(Kˢ).
 
@@ -4829,7 +4829,7 @@ $$”
 
 **Remember:** Over a perfect field, any connected smooth algebraic group splits uniquely as an abelian variety by a linear one.
 
-*Makes the theorem clean to state or prove.* Rank \#11274. MSC 14L10 (Group varieties), 20G15, 14K05. arXiv math.AG, math.GR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#11595. MSC 14L10 (Group varieties), 20G15, 14K05. arXiv math.AG, math.GR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An algebraic group is linear if it is affine (embeds in GL<sub>n</sub>) and an abelian variety if it is proper and connected.
 
@@ -4848,7 +4848,7 @@ $$”
 
 **Remember:** Packaging all pⁿ-torsion schemes A\[pⁿ\] into one p-divisible group preserves height 2g even in characteristic p.
 
-*True by definition. Confidence: medium.* Rank \#11577. MSC 14L05 (Formal groups, p-divisible groups), 14K05, 14G17. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition. Confidence: medium.* Rank \#13025. MSC 14L05 (Formal groups, p-divisible groups), 14K05, 14G17. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A p-divisible (Barsotti–Tate) group of height h is an inductive system G<sub>1</sub> ⊂ G<sub>2</sub> ⊂ ⋯ of finite flat group schemes of order p<sup>nh</sup> with G<sub>n</sub> = ker(pⁿ : G<sub>n+m</sub> → G<sub>n+m</sub>).
 
@@ -4867,7 +4867,7 @@ $$”
 
 **Remember:** Integral closure of every local ring forbids gluing or pinching, making finite birational maps open immersions.
 
-*Rules out counterexamples.* Rank \#2472. MSC 14M05 (Varieties defined by ring conditions (factorial, Cohen-Macaulay, seminormal)), 14E05. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Rules out counterexamples.* Rank \#7398. MSC 14M05 (Varieties defined by ring conditions (factorial, Cohen-Macaulay, seminormal)), 14E05. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A variety is normal if each local ring is a domain that contains every fraction satisfying a monic polynomial over it.
 
@@ -4886,7 +4886,7 @@ $$”
 
 **Remember:** Requiring a length-d regular sequence at every d-dimensional point forces unmixed, equal-length prime chains.
 
-*Rules out counterexamples.* Rank \#3215. MSC 14M05 (Varieties defined by ring conditions (factorial, Cohen-Macaulay, seminormal)), 13H10, 13C15. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#5467. MSC 14M05 (Varieties defined by ring conditions (factorial, Cohen-Macaulay, seminormal)), 13H10, 13C15. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Noetherian local ring R of dimension d is Cohen–Macaulay if its maximal ideal contains elements x<sub>1</sub>, …, x<sub>d</sub> such that each x<sub>i</sub> is a nonzerodivisor on R/(x<sub>1</sub>, …, x<sub>i−1</sub>). Such a list is a regular sequence, and the condition says that the depth of R equals its dimension. A scheme is Cohen–Macaulay if it is locally Noetherian (covered by affine open sets with Noetherian rings) and all its local rings are Cohen–Macaulay.
 
@@ -4905,7 +4905,7 @@ $$”
 
 **Remember:** Quotienting a reductive group G by a parabolic subgroup P builds every flag variety as a projective space.
 
-*True by definition.* Rank \#3227. MSC 14M15 (Grassmannians, Schubert varieties, flag manifolds), 14M17, 14L35. arXiv math.AG, math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5391. MSC 14M15 (Grassmannians, Schubert varieties, flag manifolds), 14M17, 14L35. arXiv math.AG, math.RT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A generalized flag variety is a smooth projective variety X over a field F with a transitive action of a reductive algebraic group G and smooth stabilizer subgroup P, equivalently the homogeneous quotient G/P for a parabolic subgroup P ⊂ G.
 
@@ -4923,7 +4923,7 @@ $$”
 
 **Remember:** Connecting any two points by a rational curve gives a deformation-invariant class containing all Fano varieties.
 
-*Makes the theorem clean to state or prove.* Rank \#3241. MSC 14M22 (Rationally connected varieties), 14J45, 14J40. arXiv math.AG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#4355. MSC 14M22 (Rationally connected varieties), 14J45, 14J40. arXiv math.AG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A projective algebraic variety V over an algebraically closed field is rationally connected if through every two general (or arbitrary) points of V there passes the image of a morphism ℙ¹ → V.
 
@@ -4941,7 +4941,7 @@ $$”
 
 **Remember:** Normal varieties containing a dense acting torus correspond bijectively to rational polyhedral fans in ℝⁿ.
 
-*Rules out counterexamples.* Rank \#4136. MSC 14M25 (Toric varieties, Newton polyhedra, Okounkov bodies), 32M12. arXiv math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Rules out counterexamples.* Rank \#3703. MSC 14M25 (Toric varieties, Newton polyhedra, Okounkov bodies), 32M12. arXiv math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A normal toric variety is a normal separated variety that contains a split torus as a dense open subset, such that the torus action on itself extends to the variety. A fan is a finite set of strongly convex rational cones in the cocharacter space of the torus. It is closed under taking faces, and any two of its cones meet in a common face.
 
@@ -4960,7 +4960,7 @@ $$”
 
 **Remember:** A Noetherian scheme is normal iff it is regular in codimension 1 (R₁) and has depth ≥ 2 elsewhere (S₂).
 
-*Makes the theorem clean to state or prove.* Rank \#5020. MSC 14M05 (Varieties defined by ring conditions (factorial, Cohen-Macaulay, seminormal)), 13C15, 13B22. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#7309. MSC 14M05 (Varieties defined by ring conditions (factorial, Cohen-Macaulay, seminormal)), 13C15, 13B22. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Noetherian ring A satisfies R<sub>k</sub> if A\_𝔭 is regular for all primes 𝔭 of height ≤ k, and S<sub>k</sub> if depth A\_𝔭 ≥ min(k, height 𝔭) for every prime 𝔭.
 
@@ -4979,7 +4979,7 @@ $$”
 
 **Remember:** Allowing a dominant map ℙⁿ ⇢ V matches rationality in dim ≤ 2 but separates from it in dim ≥ 3.
 
-*Makes the theorem clean to state or prove.* Rank \#5839. MSC 14M20 (Rational and unirational varieties), 14E08. arXiv math.AG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#7264. MSC 14M20 (Rational and unirational varieties), 14E08. arXiv math.AG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An algebraic variety V over a field K is unirational if there exists a dominant rational map ℙⁿ ⇢ V, equivalently if its function field K(V) embeds in a purely transcendental extension K(t₁, …, tₙ).
 
@@ -4997,7 +4997,7 @@ $$”
 
 **Remember:** The rank-≤r degeneracy locus of a bundle map E → F has universal Schur-determinant class in c(F − E).
 
-*Makes the theorem clean to state or prove.* Rank \#5857. MSC 14M12 (Determinantal varieties), 14C17. arXiv math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#10782. MSC 14M12 (Determinantal varieties), 14C17. arXiv math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Given a morphism φ : E → F of vector bundles of ranks e and f on a variety X, the r-th degeneracy locus D<sub>r</sub>(φ) is the determinantal subscheme where rank(φ) ≤ r, expected to have codimension (e − r)(f − r).
 
@@ -5015,7 +5015,7 @@ $$”
 
 **Remember:** Finite self-injective dimension turns a finite k-algebra into a self-dual Frobenius algebra with perfect pairing.
 
-*True by definition.* Rank \#7812. MSC 14M05 (Varieties defined by ring conditions (factorial, Cohen-Macaulay, seminormal)), 13H10. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#11228. MSC 14M05 (Varieties defined by ring conditions (factorial, Cohen-Macaulay, seminormal)), 13H10. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A Noetherian local ring is Gorenstein if it has finite injective dimension as a module over itself: it has a finite resolution by injective modules. A scheme is Gorenstein if it is locally Noetherian and all its local rings are Gorenstein. Let A be a ring of finite dimension as a vector space over a field k. Its scheme Spec A is a finite set of points. For such A the condition says that A is an injective A-module, because finite injective dimension equals the depth (Bass), and the depth is 0 here.
 
@@ -5034,7 +5034,7 @@ $$”
 
 **Remember:** Vanishing (r+1)-minors cut out rank-≤r matrices as reduced Cohen–Macaulay varieties of codimension (m−r)(n−r).
 
-*True by definition.* Rank \#7831. MSC 14M12 (Determinantal varieties), 13C40. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#7285. MSC 14M12 (Determinantal varieties), 13C40. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A determinantal variety is the locus of m × n matrices of rank at most r, defined algebraically by the ideal generated by all (r + 1) × (r + 1) minors of a generic (or parametrized) matrix of linear forms.
 
@@ -5052,7 +5052,7 @@ $$”
 
 **Remember:** Lifting intersections V ∩ W to the diagonal Δ ⊂ ℙⁿ × ℙⁿ turns dim V + dim W &gt; n into Fulton–Hansen connectedness.
 
-*Makes the theorem clean to state or prove.* Rank \#7846. MSC 14M07 (Low codimension problems in algebraic geometry), 14C17. arXiv math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#12489. MSC 14M07 (Low codimension problems in algebraic geometry), 14C17. arXiv math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For irreducible projective subvarieties V, W ⊂ ℙⁿ, rewriting their intersection as the preimage of the diagonal Δ ⊂ ℙⁿ × ℙⁿ under the product inclusion f : V × W → ℙⁿ × ℙⁿ frames intersection connectedness as a property of arbitrary morphisms f : Z → ℙⁿ × ℙⁿ with dim f(Z) &gt; n.
 
@@ -5070,7 +5070,7 @@ $$”
 
 **Remember:** Covering X by a dominant map Y × ℙ¹ ⇢ X kills all plurigenera and characterizes non-pseudoeffective K<sub>X</sub>.
 
-*True by definition.* Rank \#7869. MSC 14M22 (Rationally connected varieties), 14E30. arXiv math.AG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#10788. MSC 14M22 (Rationally connected varieties), 14E30. arXiv math.AG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An algebraic variety X over a field k is uniruled if there exist a variety Y and a dominant rational map Y × ℙ¹ ⇢ X that does not factor through the projection to Y—meaning a rational curve passes through every general point of X.
 
@@ -5088,7 +5088,7 @@ $$”
 
 **Remember:** Bounding Laurent-series lattices between t<sup>N</sup> and t<sup>−N</sup> filters the affine Grassmannian into projective varieties.
 
-*True by definition.* Rank \#9502. MSC 14M15 (Grassmannians, Schubert varieties, flag manifolds), 22E67. arXiv math.AG, math.RT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#6402. MSC 14M15 (Grassmannians, Schubert varieties, flag manifolds), 22E67. arXiv math.AG, math.RT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A lattice is a free ℂ\[\[t\]\]-submodule Λ of rank n in ℂ((t))ⁿ. The affine Grassmannian of GLₙ is the space of all lattices, made precise as a functor that sends a ring R to the R-families of lattices. A lattice Λ is bounded by N when tᴺℂ\[\[t\]\]ⁿ ⊂ Λ ⊂ t⁻ᴺℂ\[\[t\]\]ⁿ.
 
@@ -5106,7 +5106,7 @@ $$”
 
 **Remember:** Cutting out a subscheme by codimension-many equations forces every local ring to be Cohen–Macaulay and Gorenstein.
 
-*True by definition.* Rank \#10107. MSC 14M10 (Complete intersections), 13H10. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#10382. MSC 14M10 (Complete intersections), 13H10. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A scheme of finite type over a field is a local complete intersection if each local ring is a regular local ring modulo a regular sequence (as many equations as its codimension).
 
@@ -5126,7 +5126,7 @@ $$”
 
 **Remember:** Square-root Pfaffians pf(A)² = det(A) give reduced skew-rank equations and classify codim-3 Gorenstein ideals.
 
-*True by definition.* Rank \#10123. MSC 14M12 (Determinantal varieties), 13H10. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2005. MSC 14M12 (Determinantal varieties), 13H10. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a 2m × 2m skew-symmetric matrix A, the Pfaffian pf(A) is the unique degree-m polynomial in the entries of A (normalized on skew-tridiagonal matrices) satisfying pf(A)² = det(A). The Pfaffian variety of skew-symmetric matrices of rank ≤ 2r is cut out by the principal (2r + 2)-Pfaffians.
 
@@ -5144,7 +5144,7 @@ $$”
 
 **Remember:** Linking residuals inside a complete intersection preserves Cohen–Macaulayness and forces Cayley–Bacharach.
 
-*Makes the theorem clean to state or prove.* Rank \#10890. MSC 14M06 (Linkage), 14M10. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#5441. MSC 14M06 (Linkage), 14M10. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Two equidimensional projective subschemes X, Y ⊂ ℙⁿ of the same codimension are directly linked (in liaison) if their union is a complete intersection Z, algebraically encoded by ideal quotients I<sub>Y</sub> = (I<sub>Z</sub> : I<sub>X</sub>) and I<sub>X</sub> = (I<sub>Z</sub> : I<sub>Y</sub>).
 
@@ -5162,7 +5162,7 @@ $$”
 
 **Remember:** Requiring Hⁱ(ℙⁿ, F(r − i)) = 0 for i &gt; 0 propagates to all higher twists and forces F(r) globally generated.
 
-*True by definition.* Rank \#3258. MSC 14N05 (Projective techniques in algebraic geometry), 14F06, 13D02. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#6615. MSC 14N05 (Projective techniques in algebraic geometry), 14F06, 13D02. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A coherent sheaf F on ℙⁿ is r-regular (in the sense of Castelnuovo–Mumford) if Hⁱ(ℙⁿ, F(r − i)) = 0 for every i &gt; 0; its regularity is the smallest such integer r.
 
@@ -5180,7 +5180,7 @@ $$”
 
 **Remember:** Stratifying the Grassmannian by flag incidences builds affine cells whose closures form a cohomology basis.
 
-*True by definition.* Rank \#4154. MSC 14N15 (Classical problems, Schubert calculus), 14M15. arXiv math.AG, math.CO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#7626. MSC 14N15 (Classical problems, Schubert calculus), 14M15. arXiv math.AG, math.CO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Fix a complete flag V₁ ⊂ ⋯ ⊂ Vₙ in a vector space V. A Schubert cell in Gr(k, V) consists of k-planes having prescribed intersection dimensions with each Vᵢ, and its closure is a Schubert variety.
 
@@ -5198,7 +5198,7 @@ $$”
 
 **Remember:** Compactifying maps from nodal marked curves turns rational curve counts on ℙ² into WDVV boundary recursions.
 
-*Makes the theorem clean to state or prove.* Rank \#4174. MSC 14N35 (Gromov-Witten invariants, quantum cohomology, Gopakumar-Vafa invariants, Donaldson-Thomas invariants (algebro-geometric aspects)), 14N10, 53D45. arXiv math.AG, math.SG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#6460. MSC 14N35 (Gromov-Witten invariants, quantum cohomology, Gopakumar-Vafa invariants, Donaldson-Thomas invariants (algebro-geometric aspects)), 14N10, 53D45. arXiv math.AG, math.SG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** N(d) is the number of rational plane curves of degree d through 3d − 1 general points, defined as a genus-zero Gromov–Witten invariant. This invariant is an intersection number on the compact space of stable maps. A stable map is a map from a nodal curve that has finitely many automorphisms.
 
@@ -5217,7 +5217,7 @@ $$”
 
 **Remember:** Blowing up double lines in the ℙ⁵ of plane conics removes excess tangencies to count Steiner's 3264 conics.
 
-*Rules out counterexamples.* Rank \#5040. MSC 14N10 (Enumerative problems (combinatorial problems) in algebraic geometry), 14N15. arXiv math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#11299. MSC 14N10 (Enumerative problems (combinatorial problems) in algebraic geometry), 14N15. arXiv math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The space of complete conics is the blowup of the ℙ⁵ of plane conics along the Veronese surface of double lines, equivalently the closure of the graph mapping a smooth conic to its pair (C, C<sup>∨</sup>) of point conic and dual envelope conic in ℙ⁵ × (ℙ⁵)<sup>∨</sup>.
 
@@ -5235,7 +5235,7 @@ $$”
 
 **Remember:** Expanding Schubert classes as determinants of single-row special cycles turns intersection into Young-box addition.
 
-*True by definition.* Rank \#5057. MSC 14N15 (Classical problems, Schubert calculus), 14M15, 05E05. arXiv math.AG, math.CO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#8545. MSC 14N15 (Classical problems, Schubert calculus), 14M15, 05E05. arXiv math.AG, math.CO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** In the cohomology ring H\*(Gr(k, n), ℤ), a special Schubert class σ<sub>r</sub> represents k-planes meeting a single linear subspace of codimension k + r − 1, corresponding to a single-row partition (r).
 
@@ -5253,7 +5253,7 @@ $$”
 
 **Remember:** Twisting ample L by canonical K<sub>X</sub> unlocks Kodaira vanishing, inductive adjunction, and Fujita freeness bounds.
 
-*Makes the theorem clean to state or prove.* Rank \#5075. MSC 14N30 (Adjunction problems), 14C20. arXiv math.AG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#9917. MSC 14N30 (Adjunction problems), 14C20. arXiv math.AG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a smooth projective n-fold X with ample line bundle L, an adjoint bundle is a twist K<sub>X</sub> + mL pairing the canonical bundle with a positive multiple of L; by the adjunction formula, restricting K<sub>X</sub> + D to a smooth hypersurface D recovers K<sub>D</sub>.
 
@@ -5271,7 +5271,7 @@ $$”
 
 **Remember:** Closing the union of k-secant planes turns additive rank bounds into projective varieties with Terracini tangents.
 
-*True by definition.* Rank \#7880. MSC 14N07 (Secant varieties, tensor rank, varieties of sums of powers), 14N05. arXiv math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#12375. MSC 14N07 (Secant varieties, tensor rank, varieties of sums of powers), 14N05. arXiv math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The k-th secant variety Σ<sub>k</sub>(V) of a projective variety V ⊂ ℙʳ is the Zariski closure of the union of all linear spaces spanned by k + 1 points of V (with k = 1 giving the variety of secant lines and tangent lines).
 
@@ -5289,7 +5289,7 @@ $$”
 
 **Remember:** Summing minimal rank-1 Segre atoms—and closing to border rank—links tensor complexity to secant equations.
 
-*Makes the theorem clean to state or prove.* Rank \#8676. MSC 14N07 (Secant varieties, tensor rank, varieties of sums of powers), 15A69. arXiv math.AG, math.NA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#10284. MSC 14N07 (Secant varieties, tensor rank, varieties of sums of powers), 15A69. arXiv math.AG, math.NA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The tensor rank of a multilinear tensor T ∈ V₁ ⊗ ⋯ ⊗ V<sub>d</sub> is the smallest R such that T is a sum of R rank-1 (decomposable) tensors; its border rank is the smallest k such that \[T\] lies in the k-th secant variety of the Segre variety.
 
@@ -5307,7 +5307,7 @@ $$”
 
 **Remember:** Bounding hyperplane-section Hilbert functions yields Castelnuovo's genus bound, attained on scrolls or Veronese.
 
-*Makes the theorem clean to state or prove.* Rank \#8695. MSC 14N25 (Varieties of low degree), 14H50. arXiv math.AG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#12782. MSC 14N25 (Varieties of low degree), 14H50. arXiv math.AG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A Castelnuovo curve in ℙⁿ is a nondegenerate irreducible curve of degree d attaining Castelnuovo's maximum possible arithmetic genus g ≤ (n − 1)m(m − 1)/2 + mε, where d − 1 = m(n − 1) + ε with 0 ≤ ε &lt; n − 1.
 
@@ -5325,7 +5325,7 @@ $$”
 
 **Remember:** Using 3-point Gromov–Witten counts as structure constants builds an associative quantum ring with unit \[X\].
 
-*True by definition.* Rank \#9520. MSC 14N35 (Gromov-Witten invariants, quantum cohomology, Gopakumar-Vafa invariants, Donaldson-Thomas invariants (algebro-geometric aspects)), 53D45. arXiv math.AG, math.SG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#5987. MSC 14N35 (Gromov-Witten invariants, quantum cohomology, Gopakumar-Vafa invariants, Donaldson-Thomas invariants (algebro-geometric aspects)), 53D45. arXiv math.AG, math.SG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Gromov–Witten invariants are integrals over moduli spaces of stable maps, and these spaces carry forgetful maps that drop a marked point and stabilize the domain. Inserting the unit class 1 at a marked point means integrating a class pulled back along this map.
 
@@ -5345,7 +5345,7 @@ $$”
 
 **Remember:** Hitting the lower bound deg X = codim X + 1 classifies all nondegenerate surfaces into scrolls and Veronese.
 
-*Rules out counterexamples.* Rank \#9540. MSC 14N25 (Varieties of low degree), 14M07. arXiv math.AG. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#12987. MSC 14N25 (Varieties of low degree), 14M07. arXiv math.AG. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A nondegenerate irreducible projective variety X ⊂ ℙᵐ satisfies the universal lower bound deg(X) ≥ codim(X) + 1; it is a variety of minimal degree when equality deg(X) = codim(X) + 1 holds. A rational normal scroll is a smooth ruled surface of minimal degree m − 1 in ℙᵐ.
 
@@ -5363,7 +5363,7 @@ $$”
 
 **Remember:** Requiring H¹(ℙ¹, f\*TX) = 0 on every rational curve makes genus-0 stable map moduli smooth of expected dimension.
 
-*Rules out counterexamples.* Rank \#10144. MSC 14N35 (Gromov-Witten invariants, quantum cohomology, Gopakumar-Vafa invariants, Donaldson-Thomas invariants (algebro-geometric aspects)), 14D23. arXiv math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#10936. MSC 14N35 (Gromov-Witten invariants, quantum cohomology, Gopakumar-Vafa invariants, Donaldson-Thomas invariants (algebro-geometric aspects)), 14D23. arXiv math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A smooth projective variety X is convex when H¹(P¹, f\*TX) = 0 for every map f from the projective line to X. Homogeneous spaces such as projective spaces, Grassmannians and flag varieties are convex.
 
@@ -5381,7 +5381,7 @@ $$”
 
 **Remember:** Relaxing polynomial sums of squares to rational squares solves Hilbert's 17th problem for all nonnegative forms.
 
-*Makes the theorem clean to state or prove.* Rank \#2486. MSC 14P05 (Real algebraic sets), 11E25. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#5620. MSC 14P05 (Real algebraic sets), 11E25. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A multivariate polynomial f ∈ ℝ\[x₁, …, xₙ\] is nonnegative (positive semidefinite) if f(x) ≥ 0 for all x ∈ ℝⁿ; Hilbert's 17th problem asks whether every such f is a sum of squares of rational functions ∑ (pᵢ/qᵢ)².
 
@@ -5399,7 +5399,7 @@ $$”
 
 **Remember:** Requiring every definable 1D set to be finitely many points and intervals enforces tame topology in all dimensions.
 
-*True by definition.* Rank \#2499. MSC 14P10 (Semialgebraic sets and related spaces), 03C64, 32B20. arXiv math.LO, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#6743. MSC 14P10 (Semialgebraic sets and related spaces), 03C64, 32B20. arXiv math.LO, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An expansion (M, &lt;, …) of a dense linear order is an o-minimal structure if every definable subset of M (with parameters) is a finite union of points and open intervals.
 
@@ -5417,7 +5417,7 @@ $$”
 
 **Remember:** Closing an ideal so ∑ fⱼ² ∈ I forces each fⱼ ∈ I makes real radical ideals match real zero sets bijectively.
 
-*Rules out counterexamples.* Rank \#5091. MSC 14P05 (Real algebraic sets), 13A15. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Rules out counterexamples.* Rank \#10564. MSC 14P05 (Real algebraic sets), 13A15. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** An ideal I in ℝ\[x₁,…,xₙ\] is real radical if, for every finite list of polynomials, ∑ⱼ fⱼ² ∈ I implies every fⱼ ∈ I.
 
@@ -5433,7 +5433,7 @@ $$”
 
 **Remember:** Closing semi-analytic sets under proper real-analytic projections fixes projection failure while staying tame.
 
-*True by definition.* Rank \#5871. MSC 14P15 (Real-analytic and semi-analytic sets), 32B20. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#8028. MSC 14P15 (Real-analytic and semi-analytic sets), 32B20. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A subset X of a real-analytic manifold M is subanalytic if locally every point has a neighborhood U in which X ∩ U is a finite union of sets of the form f(A) \\ g(B), where f, g are proper real-analytic maps and A, B are relatively compact semi-analytic sets.
 
@@ -5451,7 +5451,7 @@ $$”
 
 **Remember:** Compactness of W lets Schmüdgen certify every strictly positive polynomial in the preordering without denominators.
 
-*Rules out counterexamples.* Rank \#7900. MSC 14P05 (Real algebraic sets), 14P10, 13J30. arXiv math.AG, math.OC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#6839. MSC 14P05 (Real algebraic sets), 14P10, 13J30. arXiv math.AG, math.OC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a finite family F ⊂ ℝ\[x₁,…,xₙ\] cutting out a basic closed semialgebraic set W = {x ∈ ℝⁿ : f(x) ≥ 0 for all f ∈ F}, a polynomial p is strictly positive on W if p(x) &gt; 0 for every x ∈ W.
 
@@ -5469,7 +5469,7 @@ $$”
 
 **Remember:** Semialgebraic analytic submanifolds let Nash–Tognoli realize every compact smooth manifold algebraically.
 
-*True by definition.* Rank \#7922. MSC 14P20 (Nash functions and manifolds), 14P25, 57R12. arXiv math.AG, math.GT. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#11090. MSC 14P20 (Nash functions and manifolds), 14P25, 57R12. arXiv math.AG, math.GT. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A Nash manifold is a semialgebraic real-analytic submanifold of ℝⁿ, with Nash mappings defined as real-analytic maps having semialgebraic graphs; its local ring of germs is the Henselization of rational functions.
 
@@ -5487,7 +5487,7 @@ $$”
 
 **Remember:** Recording nested ovals of real plane curves as real schemes frames Hilbert's 16th problem and topological bounds.
 
-*Makes the theorem clean to state or prove.* Rank \#9554. MSC 14P25 (Topology of real algebraic varieties), 14H50. arXiv math.AG, math.GT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#8021. MSC 14P25 (Topology of real algebraic varieties), 14H50. arXiv math.AG, math.GT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The real scheme (isotopy type) of a smooth degree-m real plane curve C ⊂ ℝℙ² records the nesting tree of its ovals (two-sided components) in ℝℙ², distinguishing positive and negative ovals by nesting parity (as in Ragsdale's 1906 conjecture).
 
@@ -5505,7 +5505,7 @@ $$”
 
 **Remember:** Generating a preordering by inequalities and squares turns semialgebraic emptiness into a certificate for −1.
 
-*True by definition.* Rank \#11842. MSC 14P10 (Semialgebraic sets and related spaces), 13J30. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#12071. MSC 14P10 (Semialgebraic sets and related spaces), 13J30. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For finite polynomial sets F, G in ℝ\[x₁, …, xₙ\], the preordering P(F) is the subsemiring generated by F and all squares of polynomials, and I(G) is the ideal generated by G.
 
@@ -5524,7 +5524,7 @@ $$”
 
 **Remember:** Bounding deg(gᵢfᵢ) ≤ max(3, d)ⁿ in 1 = ∑ gᵢfᵢ turns Hilbert's Weak Nullstellensatz into finite linear algebra.
 
-*Makes the theorem clean to state or prove.* Rank \#3274. MSC 14Q20 (Effectivity, complexity and computational aspects of algebraic geometry), 14A10, 13P15. arXiv math.AG, cs.CC. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#2491. MSC 14Q20 (Effectivity, complexity and computational aspects of algebraic geometry), 14A10, 13P15. arXiv math.AG, cs.CC. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A Nullstellensatz certificate for an inconsistent system f₁ = ⋯ = f<sub>m</sub> = 0 in K\[x₁, …, xₙ\] over an algebraically closed field is a Bézout identity 1 = ∑ gᵢfᵢ; an effective Nullstellensatz gives an explicit a priori upper bound on deg(gᵢfᵢ) in terms of n and d = max deg(fᵢ).
 
@@ -5542,7 +5542,7 @@ $$”
 
 **Remember:** Taking Macaulay's critical-degree determinant ratio eliminates all n variables of n homogeneous equations at once.
 
-*True by definition.* Rank \#5109. MSC 14Q20 (Effectivity, complexity and computational aspects of algebraic geometry), 13P15. arXiv math.AG, cs.SC. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#7556. MSC 14Q20 (Effectivity, complexity and computational aspects of algebraic geometry), 13P15. arXiv math.AG, cs.SC. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The multivariate (Macaulay) resultant Res(F₁, …, Fₙ) of n homogeneous polynomials in n variables of degrees d₁, …, dₙ is the unique irreducible integer polynomial in their coefficients (normalized on x₁<sup>d₁</sup>, …, xₙ<sup>dₙ</sup>) that vanishes if and only if F₁ = ⋯ = Fₙ = 0 has a nontrivial projective solution.
 
@@ -5560,7 +5560,7 @@ $$”
 
 **Remember:** Recording which codimension-(d+1) planes meet X encodes any d-dimensional variety as a single polynomial.
 
-*True by definition.* Rank \#7946. MSC 14Q15 (Computational aspects of higher-dimensional varieties), 14C05. arXiv math.AG, cs.SC. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#8825. MSC 14Q15 (Computational aspects of higher-dimensional varieties), 14C05. arXiv math.AG, cs.SC. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The Chow form of an irreducible d-dimensional projective variety X ⊂ ℙⁿ of degree δ is the unique (up to scale) defining polynomial of the hypersurface in the Grassmannian Gr(n − d, n + 1) parametrizing linear subspaces of codimension d + 1 that intersect X; its coefficients give the Chow embedding into projective space.
 
@@ -5578,7 +5578,7 @@ $$”
 
 **Remember:** Grouping weight vectors with identical initial ideals partitions ℝⁿ into a finite fan governing all Gröbner bases.
 
-*Makes the theorem clean to state or prove.* Rank \#7962. MSC 14Q20 (Effectivity, complexity and computational aspects of algebraic geometry), 13P10, 14T15. arXiv math.AG, math.CO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#10682. MSC 14Q20 (Effectivity, complexity and computational aspects of algebraic geometry), 13P10, 14T15. arXiv math.AG, math.CO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Gröbner fan of a homogeneous polynomial ideal I ⊂ k\[x₁, …, xₙ\] is the polyhedral fan in ℝⁿ whose cones are equivalence classes of weight vectors w inducing the same initial ideal in<sub>w</sub>(I).
 
@@ -5596,7 +5596,7 @@ $$”
 
 **Remember:** Inserting a random complex γ into γt g(x) + (1−t) f(x) avoids real singularities so paths track all isolated roots.
 
-*Makes the theorem clean to state or prove.* Rank \#7984. MSC 14Q65 (Geometric aspects of numerical algebraic geometry), 65H10, 14N10. arXiv math.AG, math.NA. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#8351. MSC 14Q65 (Geometric aspects of numerical algebraic geometry), 65H10, 14N10. arXiv math.AG, math.NA. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** In numerical algebraic geometry, homotopy continuation solves a target polynomial system f(x) = 0 by choosing a start system g(x) = 0 with known roots and tracking the solution paths of H(x, t) = γ t g(x) + (1 − t) f(x) = 0 from t = 1 to t = 0 for a generic complex constant γ ∈ ℂ\*.
 
@@ -5614,7 +5614,7 @@ $$”
 
 **Remember:** Writing a curve as y² + h(x)y = f(x) lets Cantor's algorithm add Jacobian classes via pairs of small polynomials.
 
-*True by definition.* Rank \#10165. MSC 14Q05 (Computational aspects of algebraic curves), 14H40, 11G30. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4978. MSC 14Q05 (Computational aspects of algebraic curves), 14H40, 11G30. arXiv math.AG, math.NT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A hyperelliptic curve of genus g ≥ 2 is a smooth curve admitting a degree-2 cover of ℙ¹, given in affine normal form by y² + h(x)y = f(x) with deg f = 2g + 1 or 2g + 2, deg h ≤ g + 1, and no singular points.
 
@@ -5632,7 +5632,7 @@ $$”
 
 **Remember:** A ℙ¹-fibration over ℙ¹ certifies surface rationality and reduces parametrization to solving one conic over k(t).
 
-*Makes the theorem clean to state or prove.* Rank \#10186. MSC 14Q10 (Computational aspects of algebraic surfaces), 14J26, 14E08. arXiv math.AG, cs.SC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#10443. MSC 14Q10 (Computational aspects of algebraic surfaces), 14J26, 14E08. arXiv math.AG, cs.SC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A rational surface is a surface birational to ℙ²; a pencil of rational curves on a smooth projective surface S defines a morphism φ : S → ℙ¹ whose generic fiber is a smooth conic (isomorphic to ℙ¹ over an algebraic closure).
 
@@ -5650,7 +5650,7 @@ $$”
 
 **Remember:** Pseudo-dividing hypotheses into an ascending Ritt–Wu chain proves generic geometry theorems by zero remainders.
 
-*True by definition.* Rank \#10204. MSC 14Q15 (Computational aspects of higher-dimensional varieties), 68W30. arXiv cs.SC, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#10942. MSC 14Q15 (Computational aspects of higher-dimensional varieties), 68W30. arXiv cs.SC, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A characteristic set (Ritt–Wu) of a polynomial ideal is a minimal ascending chain of polynomials ordered by main variable and degree such that every polynomial in the ideal has pseudo-remainder zero upon iterated pseudo-division by the chain.
 
@@ -5668,7 +5668,7 @@ $$”
 
 **Remember:** Triangularizing polynomial systems into regular chains with invertible initials splits equidimensional components.
 
-*True by definition.* Rank \#10907. MSC 14Q15 (Computational aspects of higher-dimensional varieties), 13P15, 68W30. arXiv cs.SC, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#8823. MSC 14Q15 (Computational aspects of higher-dimensional varieties), 13P15, 68W30. arXiv cs.SC, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A triangular decomposition expresses the solution set of a polynomial system S as a finite union of quasi-components defined by regular chains—triangular sequences of polynomials in strictly increasing main variables whose leading coefficients (initials) are nonzerodivisors modulo the earlier equations.
 
@@ -5686,7 +5686,7 @@ $$”
 
 **Remember:** Slicing a d-dimensional variety by a generic codimension-d plane represents it by finitely many witness points.
 
-*Makes the theorem clean to state or prove.* Rank \#13053. MSC 14Q65 (Geometric aspects of numerical algebraic geometry), 65H10. arXiv math.AG, math.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#10814. MSC 14Q65 (Geometric aspects of numerical algebraic geometry), 65H10. arXiv math.AG, math.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A witness set for an equidimensional affine variety V(F) ⊂ ℂⁿ of dimension d is the triple (F, L, W), where L is a generic linear space of codimension d and W = V(F) ∩ L is the finite set of deg(V) intersection points.
 
@@ -5704,7 +5704,7 @@ $$”
 
 **Remember:** Viewing vector bundles on 𝔸ⁿ as projective k\[x₁,…,xₙ\]-modules lets Quillen–Suslin prove every one is trivial.
 
-*Makes the theorem clean to state or prove.* Rank \#1347. MSC 14R25 (Affine fibrations), 13C10, 14F06. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#4213. MSC 14R25 (Affine fibrations), 13C10, 14F06. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** By Serre's equivalence, algebraic vector bundles on affine n-space 𝔸ⁿ<sub>k</sub> correspond bijectively to finitely generated projective modules over the polynomial ring k\[x₁, …, xₙ\], with trivial bundles corresponding to free modules.
 
@@ -5722,7 +5722,7 @@ $$”
 
 **Remember:** Relaxing orbit spaces to universal invariant quotients makes Spec(A<sup>G</sup>) exist for every reductive affine action.
 
-*True by definition.* Rank \#3289. MSC 14R20 (Group actions on affine varieties), 14L24. arXiv math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#7029. MSC 14R20 (Group actions on affine varieties), 14L24. arXiv math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A categorical quotient π : X → Y for a G-action is a G-invariant morphism through which every G-invariant morphism factors uniquely; it is a geometric quotient if in addition π is surjective with fibers equal to single G-orbits and 𝒪<sub>Y</sub> ≅ (π\_\*𝒪<sub>X</sub>)<sup>G</sup>.
 
@@ -5740,7 +5740,7 @@ $$”
 
 **Remember:** Testing finite generation of K ∩ k\[x₁,…,xₙ\] separates dim ≤ 2 (Zariski) from unipotent counterexamples in dim ≥ 3.
 
-*Rules out counterexamples.* Rank \#5125. MSC 14R20 (Group actions on affine varieties), 13A50. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#4782. MSC 14R20 (Group actions on affine varieties), 13A50. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Hilbert's 14th problem asks whether, for any subfield K of the rational function field k(x₁, …, xₙ), the intersection subalgebra R = K ∩ k\[x₁, …, xₙ\] (which includes invariant rings k\[x₁, …, xₙ\]<sup>G</sup> of algebraic group actions) is finitely generated over k.
 
@@ -5758,7 +5758,7 @@ $$”
 
 **Remember:** Allowing at most simple poles along a normal-crossings boundary D defines logarithmic Kodaira dimension of U.
 
-*Makes the theorem clean to state or prove.* Rank \#5892. MSC 14R05 (Classification of affine varieties), 14F10, 14E05. arXiv math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#11843. MSC 14R05 (Classification of affine varieties), 14F10, 14E05. arXiv math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Given a smooth projective compactification X of an open (e.g. affine) variety U = X \\ D with simple normal-crossings boundary divisor D, a logarithmic p-form in Ωᵖ<sub>X</sub>(log D) is a meromorphic p-form ω holomorphic on U such that both ω and dω have poles of order at most 1 along D.
 
@@ -5776,7 +5776,7 @@ $$”
 
 **Remember:** Intersecting all locally nilpotent derivation kernels gives ML(A), trivial on 𝔸ⁿ yet nontrivial on exotic spaces.
 
-*True by definition.* Rank \#8003. MSC 14R10 (Affine spaces (automorphisms, embeddings, exotic structures, cancellation problem)), 14R20, 13N15. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#11588. MSC 14R10 (Affine spaces (automorphisms, embeddings, exotic structures, cancellation problem)), 14R20, 13N15. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Makar-Limanov invariant ML(X) of an affine variety X = Spec(A) in characteristic zero is the intersection ⋂<sub>∂ ∈ LND(A)</sub> ker(∂) of the kernels of all locally nilpotent derivations of A, equivalently the subring of regular functions invariant under all algebraic 𝔾<sub>a</sub>-actions.
 
@@ -5794,7 +5794,7 @@ $$”
 
 **Remember:** Slack variables reduce the Jacobian problem to cubic maps x + H(x) with nilpotent JH (disproved for n ≥ 3, 2026).
 
-*Makes the theorem clean to state or prove.* Rank \#8023. MSC 14R15 (Jacobian problem), 13F20. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#6049. MSC 14R15 (Jacobian problem), 13F20. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A polynomial map F : ℂⁿ → ℂⁿ is of cubic-homogeneous type if F(x) = x + H(x) where every component Hᵢ is homogeneous of degree 3 (or zero) and the Jacobian matrix JH is nilpotent (forcing det JF = 1).
 
@@ -5812,7 +5812,7 @@ $$”
 
 **Remember:** A slice s with ∂s = 1 forces A = (ker ∂)\[s\], splitting any 𝔾<sub>a</sub>-action with a slice into a trivial 𝔸¹-bundle.
 
-*True by definition.* Rank \#8042. MSC 14R25 (Affine fibrations), 14R20, 13N15. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#12292. MSC 14R25 (Affine fibrations), 14R20, 13N15. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A slice of a locally nilpotent derivation ∂ on a k-algebra A (char k = 0) is an element s ∈ A satisfying ∂(s) = 1; a local slice is r ∈ ker(∂²) \\ ker(∂), which becomes a slice after localizing at f = ∂(r) ∈ ker(∂).
 
@@ -5830,7 +5830,7 @@ $$”
 
 **Remember:** Relaxing constant Jacobian to merely det(JF) &gt; 0 on ℝ² fails global injectivity, as Pinchuk's plane map shows.
 
-*Rules out counterexamples.* Rank \#10230. MSC 14R15 (Jacobian problem), 14P05. arXiv math.AG. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#10894. MSC 14R15 (Jacobian problem), 14P05. arXiv math.AG. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The strong real Jacobian conjecture asked whether every polynomial map F : ℝⁿ → ℝⁿ whose Jacobian determinant never vanishes on ℝⁿ (so F is a local diffeomorphism everywhere) must be globally injective (a global diffeomorphism).
 
@@ -5848,7 +5848,7 @@ $$”
 
 **Remember:** Derivations killing every element in finite steps correspond to 𝔾ₐ-actions, whose common kernel detects exotic 𝔸³s.
 
-*True by definition.* Rank \#12094. MSC 14R20 (Group actions on affine varieties), 14R10. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#13346. MSC 14R20 (Group actions on affine varieties), 14R10. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A derivation ∂ on a commutative algebra A over a characteristic-0 field is locally nilpotent if for every a ∈ A there exists n ≥ 1 with ∂ⁿ(a) = 0. The Makar-Limanov invariant ML(A) is the intersection of ker(∂) over all locally nilpotent derivations.
 
@@ -5866,7 +5866,7 @@ $$”
 
 **Remember:** Any algebraic embedding 𝔸¹ ↪︎ 𝔸² in characteristic 0 maps to a coordinate axis by an automorphism of 𝔸².
 
-*Makes the theorem clean to state or prove.* Rank \#12581. MSC 14R10 (Affine spaces (automorphisms, embeddings, exotic structures, cancellation problem)), 14H50. arXiv math.AG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#12403. MSC 14R10 (Affine spaces (automorphisms, embeddings, exotic structures, cancellation problem)), 14H50. arXiv math.AG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** An algebraic embedding of the affine line into 𝔸² is an isomorphism of 𝔸¹ onto a closed curve C = {f(x, y) = 0} ⊂ 𝔸²; it is rectifiable if some automorphism of 𝔸² sends C to a line.
 
@@ -5884,7 +5884,7 @@ $$”
 
 **Remember:** Defining Trop(X) by weights with monomial-free initial ideal equates it with the closure of val(X).
 
-*True by definition.* Rank \#3306. MSC 14T10 (Foundations of tropical geometry and relations with algebra), 13P10. arXiv math.AG, math.CO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#5696. MSC 14T10 (Foundations of tropical geometry and relations with algebra), 13P10. arXiv math.AG, math.CO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For an ideal I ⊂ K\[x₁<sup>±1</sup>, …, xₙ<sup>±1</sup>\] over a valued field K and weight vector w ∈ ℝⁿ, the initial ideal in<sub>w</sub>(I) is generated by the initial forms of elements of I attaining minimal weighted valuation; the tropical variety Trop(X) is the set of w for which in<sub>w</sub>(I) contains no monomial (equivalently in<sub>w</sub>(I) ≠ (1)).
 
@@ -5902,7 +5902,7 @@ $$”
 
 **Remember:** Defining graph divisor equivalence by chip-firing yields Baker–Norine's exact Riemann–Roch formula.
 
-*True by definition.* Rank \#3320. MSC 14T20 (Geometric aspects of tropical varieties), 05C50, 14H51. arXiv math.CO, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#6310. MSC 14T20 (Geometric aspects of tropical varieties), 05C50, 14H51. arXiv math.CO, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** On a connected finite graph G (or metric tropical curve) of first Betti number g = \|E\| − \|V\| + 1, a divisor is an integer vertex weighting, two divisors are linearly equivalent if connected by chip-firing moves (adding the graph Laplacian of a function), and the rank r(D) is the largest k such that D − E stays winnable (effective) for every degree-k effective divisor E.
 
@@ -5920,7 +5920,7 @@ $$”
 
 **Remember:** Weighted primitive edge vectors summing to zero around ridges make tropical intersections translation-invariant.
 
-*True by definition.* Rank \#5146. MSC 14T15 (Combinatorial aspects of tropical varieties), 14T20. arXiv math.AG, math.CO. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8442. MSC 14T15 (Combinatorial aspects of tropical varieties), 14T20. arXiv math.AG, math.CO. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A pure d-dimensional weighted rational polyhedral complex in ℝⁿ satisfies the zero-tension (balancing) condition if around every (d−1)-dimensional cell τ, the weighted sum ∑ m\_σ v<sub>σ/τ</sub> of primitive normal lattice directions of incident d-cells σ vanishes modulo the affine span of τ.
 
@@ -5938,7 +5938,7 @@ $$”
 
 **Remember:** Polarizing Vol(λ₁P₁ + ⋯ + λₙPₙ) extracts mixed volumes counting tropical and BKK torus intersections exactly.
 
-*Makes the theorem clean to state or prove.* Rank \#5908. MSC 14T15 (Combinatorial aspects of tropical varieties), 52A39, 14M25. arXiv math.CO, math.AG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#6070. MSC 14T15 (Combinatorial aspects of tropical varieties), 52A39, 14M25. arXiv math.CO, math.AG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The mixed volume MV(P₁, …, Pₙ) of n convex bodies in ℝⁿ is the coefficient of λ₁⋯λₙ in the homogeneous polynomial Vol(λ₁P₁ + ⋯ + λₙPₙ) (scaled by 1/n! in some conventions), computable as the sum of volumes of mixed cells in a fine mixed subdivision.
 
@@ -5956,7 +5956,7 @@ $$”
 
 **Remember:** Lifting Newton-polytope vertices by coefficient valuations projects a regular subdivision dual to Trop(V(f)).
 
-*True by definition.* Rank \#6725. MSC 14T15 (Combinatorial aspects of tropical varieties), 52B11. arXiv math.CO, math.AG. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#1739. MSC 14T15 (Combinatorial aspects of tropical varieties), 52B11. arXiv math.CO, math.AG. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Given a polynomial f = ∑ c<sub>u</sub> x<sup>u</sup> over a valued field, lifting each exponent u ∈ Newt(f) to height val(c<sub>u</sub>) in ℝ<sup>n+1</sup> and projecting the lower faces of the convex hull back to Newt(f) produces a regular (coherent) polyhedral subdivision—generalizing Delaunay triangulations (which use parabolic heights ‖u‖²).
 
@@ -5974,7 +5974,7 @@ $$”
 
 **Remember:** Componentwise log\|·\| maps V(f) to an amoeba whose complement components are convex and inject into Newt(f) ∩ ℤⁿ.
 
-*Makes the theorem clean to state or prove.* Rank \#8063. MSC 14T20 (Geometric aspects of tropical varieties), 14M25, 32A60. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#8645. MSC 14T20 (Geometric aspects of tropical varieties), 14M25, 32A60. arXiv math.AG, math.CV. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The amoeba 𝒜<sub>f</sub> ⊂ ℝⁿ of a Laurent polynomial f ∈ ℂ\[z₁<sup>±1</sup>, …, zₙ<sup>±1</sup>\] is the image of its zero locus V(f) ⊂ (ℂ\*)ⁿ under the logarithmic map Log(z₁, …, zₙ) = (log\|z₁\|, …, log\|zₙ\|).
 
@@ -5992,7 +5992,7 @@ $$”
 
 **Remember:** Degree-0 graph divisors modulo chip-firing form the finite Jacobian group whose order counts spanning trees.
 
-*True by definition.* Rank \#8086. MSC 14T20 (Geometric aspects of tropical varieties), 05C50, 14H40. arXiv math.CO, math.AG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#5832. MSC 14T20 (Geometric aspects of tropical varieties), 05C50, 14H40. arXiv math.CO, math.AG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Jacobian group (sandpile group or critical group) Jac(G) of a connected finite graph G is the finite abelian group Div⁰(G) / Prin(G) of degree-0 divisors modulo chip-firing moves, canonically represented by stable recurrent configurations of the abelian sandpile model with a sink vertex q.
 
@@ -6010,7 +6010,7 @@ $$”
 
 **Remember:** Tropicalizing Gr(2, n) Plücker relations yields the exact four-point condition characterizing metric trees.
 
-*Makes the theorem clean to state or prove.* Rank \#8101. MSC 14T90 (Applications of tropical geometry), 92B10, 14T15. arXiv math.CO, q-bio.PE. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#3643. MSC 14T90 (Applications of tropical geometry), 92B10, 14T15. arXiv math.CO, q-bio.PE. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A pairwise distance matrix (d<sub>ij</sub>) on n taxa is realized by an unrooted metric phylogenetic tree if and only if it satisfies the four-point condition: among d<sub>ij</sub> + d<sub>kl</sub>, d<sub>ik</sub> + d<sub>jl</sub>, and d<sub>il</sub> + d<sub>jk</sub>, the maximum (or minimum for −d) is attained at least twice—precisely the tropical Plücker relations of Gr(2, n).
 
@@ -6028,7 +6028,7 @@ $$”
 
 **Remember:** Replacing sum by min turns polynomials into piecewise-linear functions bending along a polyhedral hypersurface.
 
-*Makes the theorem clean to state or prove.* Rank \#11592. MSC 14T10 (Foundations of tropical geometry and relations with algebra), 14T20. arXiv math.AG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#11464. MSC 14T10 (Foundations of tropical geometry and relations with algebra), 14T20. arXiv math.AG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Let f = ∑ᵤ aᵤxᵘ be a Laurent polynomial over a valued field. Its tropical hypersurface is the set of weight vectors w where the minimum of val(aᵤ) + u·w over the terms of f is attained at least twice. The tropical variety of a torus subvariety with ideal I is the intersection of the tropical hypersurfaces of all nonzero f in I.
 
@@ -6046,7 +6046,7 @@ $$”
 
 **Remember:** Weighting tropical crossings by \|det(v, w)\| · m · m′ makes degree-d and degree-e tropical curves meet de times.
 
-*True by definition. Confidence: medium.* Rank \#13063. MSC 14T15 (Combinatorial aspects of tropical varieties), 14T10, 14N10. arXiv math.AG, math.CO. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition. Confidence: medium.* Rank \#11169. MSC 14T15 (Combinatorial aspects of tropical varieties), 14T10, 14N10. arXiv math.AG, math.CO. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A degree-d tropical plane curve is the bend locus of min(c<sub>i,j</sub> + ix + jy) over i + j ≤ d. At a transverse crossing of edges with weights m, m′ and primitive directions v, w, the multiplicity is m·m′·\|det(v, w)\|.
 
@@ -6064,7 +6064,7 @@ $$”
 
 **Remember:** Keeping all Tor<sub>i</sub><sup>B</sup>(A, B′) in Spec(A ⊗<sup>L</sup><sub>B</sub> B′) makes quasi-coherent base change hold without any flatness hypothesis.
 
-*True by definition.* Rank \#4469. MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 14F08. arXiv math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#9130. MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 14F08. arXiv math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The derived fibre product of affine schemes Spec A and Spec B′ over Spec B is the spectrum of the derived tensor product A ⊗<sup>L</sup><sub>B</sub> B′, a ring up to homotopy whose homotopy groups are the groups Tor<sub>i</sub><sup>B</sup>(A, B′). Derived schemes are glued from such spectra. The ordinary fibre product keeps only Tor₀.
 
@@ -6082,7 +6082,7 @@ $$”
 
 **Remember:** Taking the derived fiber product keeps higher Tor groups as homotopy, building Serre's intersection count in.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#8979. MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 14C17. arXiv math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12637. MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 14C17. arXiv math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** In derived geometry, two subschemes intersect in their derived fibre product, whose functions are the derived tensor product of their structure sheaves. Its homotopy groups are the Tor groups, so the higher Tor terms that correct the naive count are built in.
 
@@ -6100,7 +6100,7 @@ $$”
 
 **Remember:** Defining qgr A as graded A-modules modulo bounded-degree torsion makes tail truncations isomorphic automatically.
 
-*True by definition.* Rank \#11120. MSC 14A22 (Noncommutative algebraic geometry), 16W50, 14A15. arXiv math.AG, math.RA. Level 4: research. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#11218. MSC 14A22 (Noncommutative algebraic geometry), 16W50, 14A15. arXiv math.AG, math.RA. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Let A be a noetherian connected graded algebra over a field k, not necessarily commutative. The category qgr A is the category of finitely generated graded A-modules modulo torsion modules. A module is torsion when each element is killed by the part of A in degrees at least n, for some n.
 
@@ -6120,7 +6120,7 @@ $$”
 
 **Remember:** Requiring maps A → E/N to lift across nilpotent ideals gives formal smoothness for every matrix scheme Rep<sub>n</sub>(A).
 
-*True by definition.* Rank \#11780. MSC 14A22 (Noncommutative algebraic geometry), 16E40. arXiv math.RA, math.AG. Level 4: research. Mechanism: Test Against Probes.
+*True by definition.* Rank \#12369. MSC 14A22 (Noncommutative algebraic geometry), 16E40. arXiv math.RA, math.AG. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** An associative algebra A over a field k is quasi-free if every k-algebra map A → E/N lifts to E, for every associative k-algebra E and every nilpotent two-sided ideal N.
 
@@ -6141,7 +6141,7 @@ $$”
 
 **Remember:** Taking finite pointed sets with wedge sums as 𝔽₁-vector spaces makes K(𝔽₁) the sphere spectrum by Barratt–Priddy.
 
-*True by definition. Confidence: medium.* Rank \#12044. MSC 14A23 (Geometry over the field with one element), 19D23, 55P42. arXiv math.AG, math.KT. Level 4: research. Mechanism: Relax Rigid Exactness.
+*True by definition. Confidence: medium.* Rank \#12043. MSC 14A23 (Geometry over the field with one element), 19D23, 55P42. arXiv math.AG, math.KT. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** In this model a finite-dimensional 𝔽₁-vector space is a finite pointed set. Its isomorphisms are pointed bijections, and its direct sum joins the two sets at their basepoints.
 
@@ -6161,7 +6161,7 @@ $$”
 
 **Remember:** Adding a monoid sheaf M → 𝒪<sub>X</sub> recording boundary divisors makes normal-crossings degenerations log smooth.
 
-*Makes the theorem clean to state or prove.* Rank \#13008. MSC 14A21 (Logarithmic algebraic geometry, log schemes), 14D06. arXiv math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#13518. MSC 14A21 (Logarithmic algebraic geometry, log schemes), 14D06. arXiv math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A logarithmic structure on a scheme X is a sheaf of commutative monoids M with a homomorphism α: M → (𝒪<sub>X</sub>, ·) that induces an isomorphism α⁻¹(𝒪<sub>X</sub>\*) → 𝒪<sub>X</sub>\*, generalizing the monoid of functions invertible away from a boundary divisor.
 
@@ -6180,7 +6180,7 @@ $$”
 
 **Remember:** Left-deriving Kähler differentials via polynomial resolutions governs all square-zero thickenings and obstructions.
 
-*True by definition.* Rank \#1553. MSC 14B10 (Infinitesimal methods in algebraic geometry), 13D03, 14D15. arXiv math.AG, math.AC. Level 4: research. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#3434. MSC 14B10 (Infinitesimal methods in algebraic geometry), 13D03, 14D15. arXiv math.AG, math.AC. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For a ring map A → B, the André–Quillen cotangent complex 𝐋<sub>B/A</sub> is Ω¹<sub>P<sub>•</sub>/A</sub> ⊗<sub>P<sub>•</sub></sub> B for a simplicial polynomial resolution P<sub>•</sub> → B over A; Illusie globalizes it to a complex of sheaves 𝐋<sub>X/Y</sub> in the derived category of any morphism of ringed topoi.
 
@@ -6198,7 +6198,7 @@ $$”
 
 **Remember:** Testing deformation functors on Artin dg-algebras matches every formal moduli problem to a dg Lie algebra.
 
-*Makes the theorem clean to state or prove.* Rank \#10464. MSC 14B12 (Local deformation theory, Artin approximation, etc.), 14A30, 17B70. arXiv math.AG, math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#12019. MSC 14B12 (Local deformation theory, Artin approximation, etc.), 14A30, 17B70. arXiv math.AG, math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Over a field k, a formal moduli problem is a functor F from augmented connective derived Artinian k-algebras with residue field k to spaces. It takes k to a contractible space and preserves pullbacks A ×<sub>B</sub> C whenever π₀(A) → π₀(B) is surjective.
 
@@ -6216,7 +6216,7 @@ $$”
 
 **Remember:** Differentiating d² = W·1 turns partial derivatives ∂<sub>i</sub> W into null-homotopies on hypersurface matrix factorizations.
 
-*True by definition.* Rank \#11140. MSC 14B05 (Singularities in algebraic geometry), 13D02. arXiv math.AG, math.AC. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5281. MSC 14B05 (Singularities in algebraic geometry), 13D02. arXiv math.AG, math.AC. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let W be a polynomial over a field k of characteristic not 2. A matrix factorization (E, d) of W is a ℤ/2-graded free module E with a map d that swaps the two parts and has d² = W·1. A morphism in the homotopy category is a grading-preserving map f with d′f = fd, modulo maps Dh = d′h + hd, where h swaps the parts.
 
@@ -6236,7 +6236,7 @@ $$”
 
 **Remember:** Requiring Hodge filtrations on Wₙ/Wₙ₋₁ to be pure forces every morphism to be strict, making the category abelian.
 
-*Rules out counterexamples.* Rank \#5449. MSC 14C30 (Transcendental methods, Hodge theory (algebro-geometric aspects)), 32S35, 18E10. arXiv math.AG. Level 4: research. Mechanism: Close Under Key Operations.
+*Rules out counterexamples.* Rank \#4453. MSC 14C30 (Transcendental methods, Hodge theory (algebro-geometric aspects)), 32S35, 18E10. arXiv math.AG. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** A mixed Hodge structure on a finite-dimensional ℚ-vector space H consists of an increasing weight filtration Wₙ on H and a decreasing Hodge filtration Fᵖ on H ⊗ ℂ inducing a pure weight-n Hodge structure on each Wₙ/Wₙ₋₁.
 
@@ -6254,7 +6254,7 @@ $$”
 
 **Remember:** Intersecting the intrinsic normal cone with the zero section in an obstruction bundle gives a cycle of expected dimension.
 
-*Makes the theorem clean to state or prove.* Rank \#5464. MSC 14C17 (Intersection theory, characteristic classes, intersection multiplicities in algebraic geometry), 14N35, 14A30. arXiv math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#9265. MSC 14C17 (Intersection theory, characteristic classes, intersection multiplicities in algebraic geometry), 14N35, 14A30. arXiv math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The virtual fundamental class of a space with a perfect obstruction theory of amplitude \[−1,0\] is defined in two steps. Place the intrinsic normal cone of the space inside the vector bundle stack that the obstruction theory gives. Then intersect the cone with the zero section.
 
@@ -6273,7 +6273,7 @@ $$”
 
 **Remember:** Replacing morphisms by algebraic correspondences and splitting projectors builds the universal cohomology category.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#6221. MSC 14C15 ((Equivariant) Chow groups and rings; motives). arXiv math.AG. Level 4: research. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10045. MSC 14C15 ((Equivariant) Chow groups and rings; motives). arXiv math.AG. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** A rational Chow motive (X,p) is a smooth projective variety X of pure dimension d with a projector p. Here p is a correspondence, that is, a rational Chow class of codimension d on X × X, with p ∘ p = p under composition. Finite direct sums and integer Tate twists of such pairs are also motives, and maps between motives are correspondences.
 
@@ -6292,7 +6292,7 @@ $$”
 
 **Remember:** Quotienting cycles by zero intersection with all complementary cycles makes pure motives semisimple (Jannsen).
 
-*Makes the theorem clean to state or prove.* Rank \#7039. MSC 14C15 ((Equivariant) Chow groups and rings; motives), 14C25. arXiv math.AG. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#10765. MSC 14C15 ((Equivariant) Chow groups and rings; motives), 14C25. arXiv math.AG. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** Cycles of the same dimension on a smooth projective variety are numerically equivalent if their intersection degrees agree against every complementary-dimensional cycle.
 
@@ -6310,7 +6310,7 @@ $$”
 
 **Remember:** Taking CH<sup>d</sup>(X × Y) as morphisms lets idempotent cycles split varieties into direct-sum Chow motives.
 
-*True by definition. Confidence: medium.* Rank \#9002. MSC 14C15 ((Equivariant) Chow groups and rings; motives), 14F42. arXiv math.AG. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition. Confidence: medium.* Rank \#5169. MSC 14C15 ((Equivariant) Chow groups and rings; motives), 14F42. arXiv math.AG. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let k be a perfect field of characteristic zero. A Chow correspondence from a smooth projective variety X to a smooth projective Y of dimension d is an element of CH<sup>d</sup>(X × Y). These compose by the usual intersection formula. An effective Chow motive is a smooth projective X together with an idempotent correspondence from X to itself. Voevodsky's functor sends X to its motive M(X) in the category DM<sup>eff</sup>(k) of effective motives.
 
@@ -6329,7 +6329,7 @@ $$”
 
 **Remember:** Taking the ℚ-Zariski closure of h(ℂ\*) inside GL(V) turns sub-Hodge structures and Hodge tensors into group invariants.
 
-*True by definition. Confidence: medium.* Rank \#9022. MSC 14C30 (Transcendental methods, Hodge theory (algebro-geometric aspects)), 20G30, 14K22. arXiv math.AG, math.NT. Level 4: research. Mechanism: Define by Universal Property.
+*True by definition. Confidence: medium.* Rank \#13018. MSC 14C30 (Transcendental methods, Hodge theory (algebro-geometric aspects)), 20G30, 14K22. arXiv math.AG, math.NT. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** A rational Hodge structure is a finite-dimensional vector space V over ℚ with a homomorphism h from ℂ<sup>×</sup> to GL(V ⊗ ℝ) whose matrix entries are polynomials in the real and imaginary parts of z and in 1/(z z̄). An algebraic subgroup of GL(V) over ℚ is a subgroup that polynomial equations with rational coefficients in the matrix entries define. The Mumford–Tate group MT(V) is the smallest algebraic subgroup of GL(V) over ℚ whose real points contain h(z) for every z. Some authors use only the z with \|z\| = 1 and call the result the Hodge group.
 
@@ -6348,7 +6348,7 @@ $$”
 
 **Remember:** Using cycles on X × Δⁿ meeting faces properly builds a chain complex whose homology gives exact localization sequences.
 
-*Makes the theorem clean to state or prove.* Rank \#9825. MSC 14C25 (Algebraic cycles), 14F42. arXiv math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#13491. MSC 14C25 (Algebraic cycles), 14F42. arXiv math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For a quasi-projective variety X over a field, the higher Chow groups are the homology of Bloch’s chain complex. In degree n, its elements are cycles of dimension r + n on X × Δⁿ, where Δⁿ is the algebraic simplex. Each cycle must meet X × F in dimension at most r + dim F for every face F, and the boundary is the alternating sum of face restrictions.
 
@@ -6367,7 +6367,7 @@ $$”
 
 **Remember:** Mapping each Higgs pair (E, Φ) to the characteristic polynomial of Φ fibers the moduli space by Jacobians of spectral curves.
 
-*True by definition.* Rank \#2117. MSC 14D06 (Fibrations, degenerations in algebraic geometry), 14H70, 14D20. arXiv math.AG, math.DG. Level 4: research. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#7288. MSC 14D06 (Fibrations, degenerations in algebraic geometry), 14H70, 14D20. arXiv math.AG, math.DG. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A Higgs bundle on a smooth projective curve C is a vector bundle E with a twisted endomorphism Φ: E → E ⊗ K<sub>C</sub>; the Hitchin fibration sends (E, Φ) to the characteristic coefficients of Φ in the affine Hitchin base ⊕<sub>i=1</sub><sup>n</sup> H⁰(C, K<sub>C</sub><sup>⊗ i</sup>).
 
@@ -6385,7 +6385,7 @@ $$”
 
 **Remember:** Restricting ind-coherent sheaves on LocSys<sub>ᴸG</sub> to the global nilpotent cone corrects the spectral side for D(Bun<sub>G</sub>).
 
-*Makes the theorem clean to state or prove.* Rank \#5490. MSC 14D24 (Geometric Langlands program (algebro-geometric aspects)), 14F10, 14D23. arXiv math.AG, math.RT. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#4428. MSC 14D24 (Geometric Langlands program (algebro-geometric aspects)), 14F10, 14D23. arXiv math.AG, math.RT. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The nilpotent spectral category consists of ind-coherent sheaves on the derived stack of Langlands-dual de Rham local systems whose singular support lies in the global nilpotent cone. Singular support measures how far a sheaf is from quasi-coherent, so this adds to quasi-coherent sheaves only the nilpotent directions.
 
@@ -6404,7 +6404,7 @@ $$”
 
 **Remember:** Subtracting dim Aut(P) from deformation dimension makes Bun<sub>G</sub> smooth of constant dimension (g − 1) dim G even for g = 0.
 
-*Makes the theorem clean to state or prove.* Rank \#6234. MSC 14D23 (Stacks and moduli problems), 14H60, 14D20. arXiv math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#13040. MSC 14D23 (Stacks and moduli problems), 14H60, 14D20. arXiv math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Fix a smooth connected projective curve X over an algebraically closed field. The moduli stack Bun<sub>n</sub> sends each test space S to the rank n vector bundles on X × S together with their isomorphisms. So a point of Bun<sub>n</sub> is a bundle with its group of automorphisms, as a vector space comes with its invertible self-maps, and Bun<sub>G</sub> does the same for principal G-bundles, with Bun<sub>n</sub> the case G = GLₙ.
 
@@ -6420,7 +6420,7 @@ $$”
 
 **Remember:** Declaring semistable bundles equivalent when their Jordan–Hölder graded sums match produces a separated moduli space.
 
-*Makes the theorem clean to state or prove.* Rank \#7058. MSC 14D23 (Stacks and moduli problems), 14H60. arXiv math.AG. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#11766. MSC 14D23 (Stacks and moduli problems), 14H60. arXiv math.AG. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A semistable bundle has a Jordan–Hölder filtration, whose successive quotients are stable bundles of the same slope. Two semistable bundles are S-equivalent if the direct sums of these stable quotients are isomorphic. Two points of a stack are quasi-S-equivalent if filtrations, which are maps from \[𝔸¹/𝔾ₘ\], degenerate them to isomorphic associated graded points.
 
@@ -6439,7 +6439,7 @@ $$”
 
 **Remember:** Parametrizing G-bundles trivialized away from {x<sub>1</sub>, …, x<sub>n</sub>} splits into products off diagonals and merges on diagonals.
 
-*True by definition.* Rank \#7078. MSC 14D24 (Geometric Langlands program (algebro-geometric aspects)), 14M15, 22E67. arXiv math.AG, math.RT. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#9334. MSC 14D24 (Geometric Langlands program (algebro-geometric aspects)), 14M15, 22E67. arXiv math.AG, math.RT. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Fix a smooth curve X and a group G. Over points x₁, …, xₙ of X, the Beilinson–Drinfeld Grassmannian classifies G-bundles on X with a trivialization off {x₁, …, xₙ}. For n = 1 this is the affine Grassmannian at x₁.
 
@@ -6457,7 +6457,7 @@ $$”
 
 **Remember:** Nonabelian Hodge theory equates semisimple π₁-representations with polystable Higgs bundles via harmonic metrics.
 
-*True by definition. Confidence: medium.* Rank \#9038. MSC 14D20 (Algebraic moduli problems, moduli of vector bundles), 53C07, 58E20. arXiv math.AG, math.DG. Level 4: research. Mechanism: Diagonalize via Transforms.
+*True by definition. Confidence: medium.* Rank \#11790. MSC 14D20 (Algebraic moduli problems, moduli of vector bundles), 53C07, 58E20. arXiv math.AG, math.DG. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A Higgs bundle on a smooth projective complex variety X is a holomorphic vector bundle E with an 𝒪<sub>X</sub>-linear Higgs field θ: E → E ⊗ Ω¹<sub>X</sub> satisfying θ ∧ θ = 0.
 
@@ -6476,7 +6476,7 @@ $$”
 
 **Remember:** Lifting an ordinary elliptic curve over char p depends only on its p-divisible group, giving canonical coordinate q.
 
-*True by definition. Confidence: medium.* Rank \#9056. MSC 14D15 (Formal methods and deformations in algebraic geometry), 14L05, 14K10. arXiv math.AG, math.NT. Level 4: research. Mechanism: Reparametrize to Linearize.
+*True by definition. Confidence: medium.* Rank \#13036. MSC 14D15 (Formal methods and deformations in algebraic geometry), 14L05, 14K10. arXiv math.AG, math.NT. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Let k be an algebraically closed field of characteristic p. Let R be a local ring with residue field k whose maximal ideal m is nilpotent. A deformation of an abelian variety A₀ over k to R is an abelian scheme A over R, a family of abelian varieties over R, with an isomorphism from its reduction modulo m to A₀. The p-divisible group of A₀ is the system of the kernels A₀\[pⁿ\] of multiplication by pⁿ, taken as group schemes; a deformation of it is defined in the same way. The Serre–Tate theorem says that the rule that sends A to its p-divisible group is an equivalence between the deformations of A₀ to R and the deformations of the p-divisible group of A₀ to R.
 
@@ -6495,7 +6495,7 @@ $$”
 
 **Remember:** Replacing ∇(fv) = df·v + f∇v with λ·df·v + f∇v degenerates flat bundles (λ = 1) continuously to Higgs bundles (λ = 0).
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9079. MSC 14D20 (Algebraic moduli problems, moduli of vector bundles), 53C07. arXiv math.AG, math.DG. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12001. MSC 14D20 (Algebraic moduli problems, moduli of vector bundles), 53C07. arXiv math.AG, math.DG. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** Let ℏ be a number. An ℏ-connection on a vector bundle, also called a λ-connection, is a rule ∇ on sections with the scaled product rule ∇(fv) = ℏf′v + f∇v, and on a coordinate patch with a basis it is ℏD + A(x), where D is differentiation and A(x) is a matrix of functions. At ℏ = 1 it is a connection. At ℏ = 0 the rule becomes ∇(fv) = f∇v, so ∇ is multiplication by the matrix A(x) in that coordinate, and such a ∇ is called a Higgs field.
 
@@ -6513,7 +6513,7 @@ $$”
 
 **Remember:** Setting the real ADHM moment map to ζ·1 ≠ 0 resolves singular instantons and yields Hilb<sup>k</sup>(ℂ²) at rank one.
 
-*True by definition. Confidence: medium.* Rank \#9847. MSC 14D21 (Applications of vector bundles and moduli spaces in mathematical physics (twistor theory, instantons, quantum field theory)), 53C26, 14C05. arXiv math.AG, hep-th. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*True by definition. Confidence: medium.* Rank \#9362. MSC 14D21 (Applications of vector bundles and moduli spaces in mathematical physics (twistor theory, instantons, quantum field theory)), 53C26, 14C05. arXiv math.AG, hep-th. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** ADHM data of rank r and charge k are k × k matrices B₁, B₂ and maps I: ℂʳ → ℂᵏ and J: ℂᵏ → ℂʳ. The moment maps are μ\_ℂ = \[B₁,B₂\] + IJ and μ\_ℝ = \[B₁,B₁†\] + \[B₂,B₂†\] + II† − J†J. The deformed moduli space takes μ\_ℂ = 0 and μ\_ℝ = ζ·1 with ζ ≠ 0, modulo U(k), instead of ζ = 0.
 
@@ -6532,7 +6532,7 @@ $$”
 
 **Remember:** Integrating 1 over framed sheaf moduli M(r, n) by torus localization reduces instanton counting to Young diagrams.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10480. MSC 14D21 (Applications of vector bundles and moduli spaces in mathematical physics (twistor theory, instantons, quantum field theory)), 81T13, 05E10. arXiv math.AG, hep-th. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12147. MSC 14D21 (Applications of vector bundles and moduli spaces in mathematical physics (twistor theory, instantons, quantum field theory)), 81T13, 05E10. arXiv math.AG, hep-th. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let M(r,n) be the moduli space of framed torsion-free sheaves of rank r and second Chern class n on the projective plane. A torus T of dimension r + 2 acts on it, with Lie algebra coordinates ε₁, ε₂ and a = (a₁, …, a<sub>r</sub>). The Nekrasov partition function is Z = Σ<sub>n</sub> qⁿ ∫<sub>M(r,n)</sub> 1, where the localization formula over the T-fixed points defines each integral.
 
@@ -6552,7 +6552,7 @@ $$”
 
 **Remember:** Building the Hitchin base from invariant polynomial degrees on 𝔤 makes G and ᴸG share one base for SYZ mirror duality.
 
-*True by definition.* Rank \#10498. MSC 14D24 (Geometric Langlands program (algebro-geometric aspects)), 14H60, 14H70. arXiv math.AG, hep-th. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#12538. MSC 14D24 (Geometric Langlands program (algebro-geometric aspects)), 14H60, 14H70. arXiv math.AG, hep-th. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let d₁, …, d<sub>r</sub> be the degrees of the basic invariant polynomials on the Lie algebra 𝔤 of a reductive group G. The Hitchin base of G on a curve X is ⊕ᵢ H⁰(X, K<sup>dᵢ</sup>), where K is the canonical bundle.
 
@@ -6571,7 +6571,7 @@ $$”
 
 **Remember:** Descending vector bundles along X × 𝔸¹/𝔾<sub>m</sub> → X<sup>dR,+</sup> packages flat connections with Griffiths-transverse filtrations.
 
-*True by definition.* Rank \#11156. MSC 14D07 (Variation of Hodge structures (algebro-geometric aspects)), 14F40, 14C30. arXiv math.AG. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#13197. MSC 14D07 (Variation of Hodge structures (algebro-geometric aspects)), 14F40, 14C30. arXiv math.AG. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let X be a smooth variety over a field k of characteristic 0. A variation of Hodge structure on X has a de Rham part: a triple (E, ∇, F). Here E is a vector bundle and ∇ : E → Ω¹ ⊗ E is a flat connection. F is a finite filtration of E by subbundles … ⊃ Fⁱ ⊃ Fⁱ⁺¹ ⊃ … with Griffiths transversality: ∇(Fⁱ) ⊂ Ω¹ ⊗ Fⁱ⁻¹. The filtered de Rham stack X<sup>dR,+</sup> is a stack (a functor from rings to groupoids) over 𝔸¹/𝔾ₘ, the line with coordinate t modulo scaling. Where t ≠ 0, its points in a ring R are X(R<sub>red</sub>), the points of X in R modulo nilpotent elements.
 
@@ -6590,7 +6590,7 @@ $$”
 
 **Remember:** Requiring Hecke modifications to tensor a sheaf by a local system E states the geometric Langlands correspondence.
 
-*Makes the theorem clean to state or prove.* Rank \#12232. MSC 14D24 (Geometric Langlands program (algebro-geometric aspects)), 11R39. arXiv math.AG, math.RT. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#6918. MSC 14D24 (Geometric Langlands program (algebro-geometric aspects)), 11R39. arXiv math.AG, math.RT. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Let E be a local system of rank n on a curve X. A Hecke eigensheaf with eigenvalue E is a nonzero sheaf F on Bun<sub>n</sub> with an isomorphism H(F) ≅ E ⊠ F, where H is the standard Hecke functor taken at all points of X at once. At one point x it reads H<sub>x</sub>(F) ≅ E<sub>x</sub> ⊗ F, which is Tv = λv with the fibre E<sub>x</sub> in the place of the number λ.
 
@@ -6612,7 +6612,7 @@ $$”
 
 **Remember:** Asking π\_\* on quasi-coherent sheaves to be exact with π\_\*𝒪\_𝒳 = 𝒪<sub>X</sub> generalizes GIT quotients to Artin stacks.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12908. MSC 14D23 (Stacks and moduli problems), 14D22, 14L24. arXiv math.AG. Level 4: research. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13378. MSC 14D23 (Stacks and moduli problems), 14D22, 14L24. arXiv math.AG. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** A good moduli space is a map π : 𝒳 → X from an algebraic stack to an algebraic space that behaves like taking invariants. Precisely, π is quasi-compact, π∗ is exact on quasi-coherent sheaves, and 𝒪<sub>X</sub> → π∗𝒪\_𝒳 is an isomorphism.
 
@@ -6631,7 +6631,7 @@ $$”
 
 **Remember:** Cutting NĒ(X) along K<sub>X</sub> &lt; 0 isolates discrete extremal rays spanned by rational curves that contract projectively.
 
-*Makes the theorem clean to state or prove.* Rank \#1143. MSC 14E30 (Minimal model program (Mori theory, extremal rays)), 14C20. arXiv math.AG. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#8196. MSC 14E30 (Minimal model program (Mori theory, extremal rays)), 14C20. arXiv math.AG. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a projective variety X, the Kleiman–Mori cone of curves NĒ(X) is the closure of the convex cone spanned by classes of effective 1-cycles in N<sub>1</sub>(X)\_ℝ; a K<sub>X</sub>-negative extremal ray is a half-line R ⊂ NĒ(X) with K<sub>X</sub> · R &lt; 0 that cannot be split into two distinct classes in NĒ(X).
 
@@ -6649,7 +6649,7 @@ $$”
 
 **Remember:** The closed Kleiman–Mori cone of curves turns ampleness and K<sub>X</sub>-negative contractions into convex geometry.
 
-*Makes the theorem clean to state or prove.* Rank \#3654. MSC 14E30 (Minimal model program (Mori theory, extremal rays)), 14C20. arXiv math.AG. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#12316. MSC 14E30 (Minimal model program (Mori theory, extremal rays)), 14C20. arXiv math.AG. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The cone of curves NE(X) is the convex cone in N₁(X)\_ℝ generated by numerical classes of effective 1-cycles on a projective variety X, and NE(X)̄ is its closure in the real topology.
 
@@ -6667,7 +6667,7 @@ $$”
 
 **Remember:** Taking Proj<sub>Z</sub> of the relative canonical ring replaces a small K<sub>X</sub>-negative locus by a K<sub>X⁺</sub>-ample locus, driving MMP.
 
-*True by definition.* Rank \#3667. MSC 14E30 (Minimal model program (Mori theory, extremal rays)), 14E05. arXiv math.AG. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#12173. MSC 14E30 (Minimal model program (Mori theory, extremal rays)), 14E05. arXiv math.AG. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Given a small extremal contraction f: X → Z (exceptional locus of codimension ≥ 2) with −K<sub>X</sub> f-ample, its flip is the small birational morphism f⁺: X⁺ → Z with K<sub>X⁺</sub> f⁺-ample, constructed canonically as X⁺ = Proj<sub>Z</sub> ⊕<sub>m ≥ 0</sub> f\_\* 𝒪<sub>X</sub>(mK<sub>X</sub>); a flop is the analogous surgery when K<sub>X</sub> ≡<sub>Z</sub> 0.
 
@@ -6685,7 +6685,7 @@ $$”
 
 **Remember:** Measuring arc cylinders by \[π<sub>n</sub>(A)\] 𝕃<sup>−nd</sup> in completed K₀(Var) proves birational Calabi–Yau varieties share Hodge numbers.
 
-*True by definition.* Rank \#5502. MSC 14E18 (Arcs and motivic integration), 14C15. arXiv math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#12954. MSC 14E18 (Arcs and motivic integration), 14C15. arXiv math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** Motivic integration assigns to cylinder subsets A of the arc space ℒ(X) of a smooth d-dimensional variety X a measure μ(A) = lim<sub>n→∞</sub> \[π<sub>n</sub>(A)\] 𝕃<sup>−nd</sup> in the completion of K₀(Var<sub>k</sub>)\[𝕃<sup>−1</sup>\], where 𝕃 = \[𝔸¹\] and π<sub>n</sub> truncates arcs to n-jets.
 
@@ -6703,7 +6703,7 @@ $$”
 
 **Remember:** Requiring K<sub>Y</sub> = f\*K<sub>X</sub> (zero discrepancy) preserves Calabi–Yau structure and gives birational models equal Hodge numbers.
 
-*True by definition.* Rank \#6252. MSC 14E16 (McKay correspondence), 14E15, 14J32. arXiv math.AG. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#10945. MSC 14E16 (McKay correspondence), 14E15, 14J32. arXiv math.AG. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A birational resolution f: Y → X of a normal Gorenstein (or ℚ-Gorenstein) variety X is crepant if the discrepancy divisor K<sub>Y</sub> − f\*K<sub>X</sub> is zero, i.e., f\*K<sub>X</sub> = K<sub>Y</sub>.
 
@@ -6721,7 +6721,7 @@ $$”
 
 **Remember:** Defining arcs as formal power-series solutions k\[\[t\]\] → X makes Kolchin's theorem yield irreducible arc spaces in char 0.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10514. MSC 14E18 (Arcs and motivic integration), 14B05, 12H05. arXiv math.AG. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13052. MSC 14E18 (Arcs and motivic integration), 14B05, 12H05. arXiv math.AG. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let X be a variety in affine n-space over a field k, cut out by f₁ = … = fᵣ = 0. An m-jet of X is an n-tuple of polynomials in t of degree at most m that satisfies every equation modulo tᵐ⁺¹. The coefficients of the m-jets form the mth jet scheme Xₘ, so X₀ = X and X₁ is the union of the tangent spaces of X. An arc of X is an n-tuple of power series in t that satisfies every equation. The arc space is the inverse limit of the jet schemes under the maps that forget the top coefficient, and its points are the arcs.
 
@@ -6739,7 +6739,7 @@ $$”
 
 **Remember:** Adding a b-nef moduli divisor M to K<sub>X</sub> + B closes log pairs under canonical bundle formulas and arbitrary-codim adjunction.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11473. MSC 14E30 (Minimal model program (Mori theory, extremal rays)), 14B05. arXiv math.AG. Level 4: research. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13401. MSC 14E30 (Minimal model program (Mori theory, extremal rays)), 14B05. arXiv math.AG. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** A generalized pair on a normal variety Z is a boundary divisor B plus a nef part M, with K<sub>Z</sub>+B+M ℝ-Cartier. Here M is the pushforward of a nef ℝ-Cartier divisor on a higher birational model. The pair is generalized log canonical if, after pullback with the nef data to every higher model, all boundary coefficients are at most one.
 
@@ -6757,7 +6757,7 @@ $$”
 
 **Remember:** Symmetric support and cosupport bounds in D<sup>b</sup><sub>c</sub>(X) carve out a Verdier-self-dual abelian heart containing IC<sub>X</sub>.
 
-*True by definition.* Rank \#676. MSC 14F43 (Other algebro-geometric (co)homologies (e.g., intersection, equivariant, Lawson, Deligne (co)homologies)), 32S60, 14F08. arXiv math.AG, math.AT. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#2589. MSC 14F43 (Other algebro-geometric (co)homologies (e.g., intersection, equivariant, Lawson, Deligne (co)homologies)), 32S60, 14F08. arXiv math.AG, math.AT. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A perverse sheaf on a stratified complex algebraic variety X is a bounded constructible complex K ∈ D<sup>b</sup><sub>c</sub>(X) satisfying the middle-perversity support condition dim supp ℋ<sup>i</sup>(K) ≤ −i and its Verdier dual condition dim supp ℋ<sup>i</sup>(𝔻K) ≤ −i.
 
@@ -6775,7 +6775,7 @@ $$”
 
 **Remember:** Relaxing ampleness to big-and-nef ℚ-divisors keeps H<sup>i</sup>(X, K<sub>X</sub> ⊗ L) = 0 and survives blow-ups to power the MMP.
 
-*Makes the theorem clean to state or prove.* Rank \#1568. MSC 14F17 (Vanishing theorems in algebraic geometry), 14E30, 32F32. arXiv math.AG. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#7709. MSC 14F17 (Vanishing theorems in algebraic geometry), 14E30, 32F32. arXiv math.AG. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A divisor (or line bundle) L on a smooth projective variety X of dimension d is nef if L · C ≥ 0 for every curve C, and big if h⁰(X, L<sup>⊗ m</sup>) grows like c m<sup>d</sup> (equivalently, for nef L, the top self-intersection L<sup>d</sup> &gt; 0).
 
@@ -6793,7 +6793,7 @@ $$”
 
 **Remember:** Tensoring Hⁿ\_ét(X, ℚ<sub>p</sub>) with ℂ<sub>p</sub> splits it into ⊕ H<sup>n−i</sup>(Ω<sup>i</sup>) ⊗ ℂ<sub>p</sub>(−i), so Galois action determines Hodge numbers.
 
-*Makes the theorem clean to state or prove.* Rank \#4487. MSC 14F30 (p-adic cohomology, crystalline cohomology), 11F80, 14G20. arXiv math.NT, math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#10754. MSC 14F30 (p-adic cohomology, crystalline cohomology), 11F80, 14G20. arXiv math.NT, math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** Let K be a finite extension of ℚₚ, G its absolute Galois group, and ℂₚ the completion of an algebraic closure of K, on which G acts. The cyclotomic character χ sends g in G to the p-adic unit χ(g) such that g raises every root of unity of p-power order to the power χ(g). The Tate twist ℂₚ(i) is ℂₚ with the action g·z = χ(g)ⁱg(z). A finite-dimensional ℂₚ-vector space with a semilinear action of G is Hodge–Tate if it is a direct sum of twists ℂₚ(i). A representation V of G over ℚₚ is Hodge–Tate if V ⊗ ℂₚ is.
 
@@ -6811,7 +6811,7 @@ $$”
 
 **Remember:** Using weakly étale profinite covers gives constant ℤ\_ℓ-sheaves whose cohomology equals continuous ℓ-adic cohomology.
 
-*Makes the theorem clean to state or prove.* Rank \#6270. MSC 14F20 (Étale and other Grothendieck topologies and (co)homologies), 14B25. arXiv math.AG. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#5520. MSC 14F20 (Étale and other Grothendieck topologies and (co)homologies), 14B25. arXiv math.AG. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The pro-étale site of X has weakly étale X-schemes, those flat with flat diagonal, and fpqc covering families. On it, ℤℓ = lim ℤ/ℓⁿ is a genuine sheaf, and ℚℓ = ℤℓ\[1/ℓ\].
 
@@ -6829,7 +6829,7 @@ $$”
 
 **Remember:** Defining ℤ(q) from finite correspondences into 𝔾<sub>m</sub><sup>∧q</sup> identifies H<sup>n,n</sup>(Spec F) directly with K<sub>n</sub><sup>M</sup>(F).
 
-*True by definition.* Rank \#6296. MSC 14F42 (Motivic cohomology; motivic homotopy theory), 19D45. arXiv math.KT, math.AG. Level 4: research. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#4546. MSC 14F42 (Motivic cohomology; motivic homotopy theory), 19D45. arXiv math.KT, math.AG. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Over a field k, let ℤ<sub>tr</sub>(𝔾<sub>m</sub><sup>∧q</sup>) be the quotient of the sheaf of finite correspondences into (𝔾<sub>m</sub>)<sup>q</sup> by the images of the q inclusions that put 1 in one coordinate. The motivic complex is ℤ(q) = C(ℤ<sub>tr</sub>(𝔾<sub>m</sub><sup>∧q</sup>))\[−q\], where C is the Suslin complex; it lives in cohomological degrees at most q. Motivic cohomology is H<sup>p,q</sup>(X) = H<sup>p</sup>(X, ℤ(q)), the Zariski (or Nisnevich) hypercohomology of a smooth X. In this entry p is the cohomological degree and q is the weight.
 
@@ -6849,7 +6849,7 @@ $$”
 
 **Remember:** Minimal b<sub>f</sub>(s) solving P(s)f<sup>s+1</sup> = b<sub>f</sub>(s)f<sup>s</sup> continues f<sup>s</sup> meromorphically and encodes Milnor monodromy eigenvalues.
 
-*True by definition.* Rank \#7100. MSC 14F10 (Differentials and other special sheaves; D-modules; Bernstein-Sato ideals and polynomials), 32S40. arXiv math.AG, math.CV. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#9564. MSC 14F10 (Differentials and other special sheaves; D-modules; Bernstein-Sato ideals and polynomials), 32S40. arXiv math.AG, math.CV. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a nonzero polynomial or holomorphic germ f, its Bernstein–Sato polynomial (b-function) b<sub>f</sub>(s) is the monic polynomial of least degree for which there exists a differential operator P(s) ∈ D\[s\] satisfying the functional equation P(s) f<sup>s+1</sup> = b<sub>f</sub>(s) f<sup>s</sup>.
 
@@ -6867,7 +6867,7 @@ $$”
 
 **Remember:** Imposing the exact axioms of an oriented cohomology theory on projective cycles makes Ω\*(X) map uniquely to every theory.
 
-*True by definition.* Rank \#7118. MSC 14F43 (Other algebro-geometric (co)homologies (e.g., intersection, equivariant, Lawson, Deligne (co)homologies)), 14C15, 55N22. arXiv math.AG. Level 4: research. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#9589. MSC 14F43 (Other algebro-geometric (co)homologies (e.g., intersection, equivariant, Lawson, Deligne (co)homologies)), 14C15, 55N22. arXiv math.AG. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** Let k be a field of characteristic zero and X a smooth quasi-projective k-scheme. Levine and Morel generate Ω\*(X) by cobordism cycles (f: Y → X; L₁, …, L<sub>r</sub>), with Y smooth, f projective and L<sub>i</sub> line bundles on Y. They impose three relations: a dimension relation, which kills cycles whose line bundles come from a variety of too small dimension; a section relation, which says that c₁ of a line bundle with a transverse section is the class of its zero locus; and a formal group law relation, which makes c₁ of a tensor product follow the universal law over the Lazard ring L.
 
@@ -6885,7 +6885,7 @@ $$”
 
 **Remember:** Over a δ-ring prism (A, I), one complex carries a Frobenius becoming an isomorphism once I is inverted.
 
-*Makes the theorem clean to state or prove.* Rank \#9099. MSC 14F30 (p-adic cohomology, crystalline cohomology), 14G45. arXiv math.AG, math.NT. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#12376. MSC 14F30 (p-adic cohomology, crystalline cohomology), 14G45. arXiv math.AG, math.NT. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A prism (A, I) is a δ-ring (a ring with a Frobenius lift φ) and an invertible ideal I such that A is (p, I)-complete and p ∈ I + φ(I)A. Prismatic cohomology RΓ\_Δ(X/A) is cohomology on the prismatic site.
 
@@ -6903,7 +6903,7 @@ $$”
 
 **Remember:** Generating operators only by functions and vector fields keeps D-modules equivalent to flat connections in every char.
 
-*True by definition.* Rank \#10534. MSC 14F10 (Differentials and other special sheaves; D-modules; Bernstein-Sato ideals and polynomials), 13N10, 14F30. arXiv math.AG. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#7861. MSC 14F10 (Differentials and other special sheaves; D-modules; Bernstein-Sato ideals and polynomials), 13N10, 14F30. arXiv math.AG. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** On a smooth k-scheme, crystalline differential operators form the enveloping algebra of the tangent Lie algebroid. It is generated by functions and vector fields, respecting their module structure, with commutators \[v,f\]=v(f) and \[v,w\] equal to the Lie bracket.
 
@@ -6921,7 +6921,7 @@ $$”
 
 **Remember:** Surjective Frobenius mod p tilts mixed-characteristic spaces into characteristic p with the same étale site.
 
-*Makes the theorem clean to state or prove.* Rank \#689. MSC 14G45 (Perfectoid spaces and mixed characteristic), 14G22. arXiv math.AG, math.NT. Level 4: research. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#3988. MSC 14G45 (Perfectoid spaces and mixed characteristic), 14G22. arXiv math.AG, math.NT. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A perfectoid ring is a complete Tate ring A whose power-bounded elements A° form a bounded set. It has a pseudo-uniformizer ϖ with ϖᵖ dividing p in A°, such that Frobenius from A°/ϖ to A°/ϖᵖ is an isomorphism. Its tilt A♭ is the limit of A under x ↦ xᵖ, made into a ring of characteristic p.
 
@@ -6939,7 +6939,7 @@ $$”
 
 **Remember:** Dividing {p, \[ϖ\] ≠ 0} ⊂ Spa W(𝒪<sub>C</sub>) by Witt Frobenius turns characteristic-0 untilts of C into closed points of a curve.
 
-*Makes the theorem clean to state or prove.* Rank \#3685. MSC 14G45 (Perfectoid spaces and mixed characteristic), 14G22, 11S20. arXiv math.NT, math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#5915. MSC 14G45 (Perfectoid spaces and mixed characteristic), 14G22, 11S20. arXiv math.NT, math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** Let C be an algebraically closed perfectoid field of characteristic p, and choose ϖ with 0 &lt; \|ϖ\| &lt; 1. Let Y be the part of Spa W(𝒪<sub>C</sub>), the adic spectrum of the Witt vectors, where neither p nor \[ϖ\] vanishes. The analytic Fargues–Fontaine curve is Y modulo the powers of Witt Frobenius.
 
@@ -6957,7 +6957,7 @@ $$”
 
 **Remember:** Requiring the Frobenius lift φ on a prism (A, I) to be bijective makes A/I match integral perfectoid rings via Witt vectors.
 
-*Makes the theorem clean to state or prove.* Rank \#5525. MSC 14G45 (Perfectoid spaces and mixed characteristic), 14F30, 13F35. arXiv math.AG, math.NT. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#7203. MSC 14G45 (Perfectoid spaces and mixed characteristic), 14F30, 13F35. arXiv math.AG, math.NT. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A prism (A, I) is a δ-ring A, roughly a ring with a lift φ of Frobenius, with an invertible ideal I. It must satisfy p ∈ I + φ(I)A, and A must be derived (p,I)-complete. A prism is perfect if φ is bijective.
 
@@ -6977,7 +6977,7 @@ $$”
 
 **Remember:** A reductive group G with a conjugacy class of maps 𝕊 → G\_ℝ packages Hermitian symmetric domains and Shimura models.
 
-*True by definition. Confidence: medium.* Rank \#7137. MSC 14G35 (Modular and Shimura varieties), 11G18, 32M15. arXiv math.AG, math.NT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition. Confidence: medium.* Rank \#11721. MSC 14G35 (Modular and Shimura varieties), 11G18, 32M15. arXiv math.AG, math.NT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Shimura datum (G, X) is a reductive ℚ-group G with a G(ℝ)-conjugacy class X of homomorphisms h: 𝕊 → G\_ℝ whose adjoint weights lie in {(−1,1), (0,0), (1,−1)} with Cartan involution inn(h(i)).
 
@@ -6996,7 +6996,7 @@ $$”
 
 **Remember:** Localizing admissible formal R-schemes at admissible blow-ups turns rigid analytic geometry into formal scheme theory.
 
-*Makes the theorem clean to state or prove.* Rank \#7155. MSC 14G22 (Rigid analytic geometry), 14D15. arXiv math.AG, math.NT. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#12739. MSC 14G22 (Rigid analytic geometry), 14D15. arXiv math.AG, math.NT. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Let R be a complete valuation ring of rank 1 with fraction field K, and π a nonzero element with \|π\| &lt; 1. An admissible formal R-scheme is glued from formal spectra Spf A, with A a quotient of R⟨x₁, …, xₙ⟩ (power series whose coefficients tend to 0) by a finitely generated ideal and π not a zero divisor in A. Its generic fibre is the rigid space glued from the affinoid spaces of the algebras A\[1/π\]. A formal model of a rigid space X is such a scheme with generic fibre X. An admissible blow-up is the blow-up of a finitely generated ideal that locally contains a power of π.
 
@@ -7015,7 +7015,7 @@ $$”
 
 **Remember:** Requiring h(ℂ\*) to lie in a ℚ-torus T ⊂ G picks out exactly CM abelian varieties and imaginary quadratic modular points.
 
-*True by definition. Confidence: medium.* Rank \#8389. MSC 14G35 (Modular and Shimura varieties), 11G15, 14D07. arXiv math.AG, math.NT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition. Confidence: medium.* Rank \#9212. MSC 14G35 (Modular and Shimura varieties), 11G15, 14D07. arXiv math.AG, math.NT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Shimura datum (G, X) is a reductive group G over ℚ and a G(ℝ)-conjugacy class X of homomorphisms h from ℂ<sup>×</sup>, viewed as a real algebraic group, to G(ℝ), with Deligne's axioms. A torus is an algebraic group that becomes a product of copies of the multiplicative group over ℂ. A point h of X is special if there is a torus T ⊂ G defined over ℚ such that h takes values in T(ℝ). Equivalently, the Mumford–Tate group of h is a torus; this is the smallest algebraic subgroup of G defined over ℚ whose real points contain the image of h.
 
@@ -7033,7 +7033,7 @@ $$”
 
 **Remember:** Framing associators as operad isomorphisms from braids to chord diagrams makes any two differ by one GT symmetry.
 
-*True by definition.* Rank \#11174. MSC 14G32 (Universal profinite groups (relationship to moduli spaces, projective and moduli towers, Galois theory)). arXiv math.AG, math.NT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#12630. MSC 14G32 (Universal profinite groups (relationship to moduli spaces, projective and moduli towers, Galois theory)). arXiv math.AG, math.NT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In the operad description, a normalized associator is an object-fixing isomorphism from completed parenthesized braids to completed parenthesized chord diagrams preserving the prescribed normalized crossing. It must respect all operad compositions and the symmetric group actions.
 
@@ -7051,7 +7051,7 @@ $$”
 
 **Remember:** Packing all ψ-class intersection numbers on M̄<sub>g,n</sub> into one formal power series makes its exponential a KdV τ-function.
 
-*Makes the theorem clean to state or prove.* Rank \#3705. MSC 14H81 (Relationships between algebraic curves and physics), 14H10, 37K10. arXiv math.AG, math-ph. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#10627. MSC 14H81 (Relationships between algebraic curves and physics), 14H10, 37K10. arXiv math.AG, math-ph. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Witten's free energy F(t₀, t₁, …) is the generating series whose coefficients are the top intersection numbers ⟨τ<sub>d₁</sub> ⋯ τ<sub>dₙ</sub>⟩<sub>g</sub> = ∫\_{M̄<sub>g,n</sub>} ψ₁<sup>d₁</sup> ⋯ ψₙ<sup>dₙ</sup> of cotangent-line Chern classes on stable-curve moduli.
 
@@ -7069,7 +7069,7 @@ $$”
 
 **Remember:** Embedding M<sub>g</sub> into A<sub>g</sub> via Torelli defines the Schottky locus of dimension 3g − 3, first codimension 1 at g = 4.
 
-*Makes the theorem clean to state or prove.* Rank \#7178. MSC 14H42 (Theta functions and curves; Schottky problem), 14K10. arXiv math.AG. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#11365. MSC 14H42 (Theta functions and curves; Schottky problem), 14K10. arXiv math.AG. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Schottky locus is the closure in the moduli space A<sub>g</sub> of principally polarized g-dimensional abelian varieties of the image of the Torelli map Jac : M<sub>g</sub> → A<sub>g</sub>; the Schottky problem asks to characterize it via theta constants or geometric conditions.
 
@@ -7087,7 +7087,7 @@ $$”
 
 **Remember:** Encoding component genera, nodes, and markings in a dual graph factors M̄<sub>g,n</sub> strata into smaller moduli.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9118. MSC 14H10 (Families, moduli of curves (algebraic)), 14D23. arXiv math.AG. Level 4: research. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11210. MSC 14H10 (Families, moduli of curves (algebraic)), 14D23. arXiv math.AG. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A stable curve is a compact connected complex curve whose only singular points are nodes, where two branches cross, and which, with its distinct smooth marked points, has only finitely many automorphisms. Its dual graph has one vertex for each irreducible component, labelled by the genus g<sub>v</sub> of that component after its nodes are separated, one edge for each node and one numbered loose half-edge for each marked point.
 
@@ -7106,7 +7106,7 @@ $$”
 
 **Remember:** Defining tautological rings as the smallest pushforward-closed subrings captures ψ, κ, and boundary classes.
 
-*True by definition.* Rank \#10550. MSC 14H10 (Families, moduli of curves (algebraic)), 14C15, 14C17. arXiv math.AG. Level 4: research. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#13460. MSC 14H10 (Families, moduli of curves (algebraic)), 14C15, 14C17. arXiv math.AG. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** The Chow ring of a space is the ring of its algebraic cycles up to rational equivalence, with intersection as the product. The tautological rings are the smallest family of subrings of the Chow rings of the moduli spaces of stable curves, for all genera and all numbers of marked points at once, that is closed under pushforward, which sends a cycle to its image, along the maps that forget a marked point and the maps that glue two marked points together.
 
@@ -7126,7 +7126,7 @@ $$”
 
 **Remember:** Reading L² ≅ K as a spin structure makes h⁰(L) mod 2 the mod-2 index of a skew-adjoint Dirac operator, hence invariant.
 
-*True by definition. Confidence: medium.* Rank \#11198. MSC 14H42 (Theta functions and curves; Schottky problem), 58J20, 53C27. arXiv math.AG, math.DG. Level 4: research. Mechanism: Lift to Enriched Space.
+*True by definition. Confidence: medium.* Rank \#13005. MSC 14H42 (Theta functions and curves; Schottky problem), 58J20, 53C27. arXiv math.AG, math.DG. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A theta characteristic on a compact Riemann surface is a holomorphic line bundle L with L ⊗ L ≅ K, the canonical bundle. Atiyah read L as a spin structure, so H⁰(L) is the kernel of the chiral Dirac operator. In dimension two this operator, combined with a conjugate-linear structure from L² ≅ K, becomes a real skew-adjoint elliptic operator.
 
@@ -7145,7 +7145,7 @@ $$”
 
 **Remember:** Encoding special-fiber intersections of a regular curve model in a matrix computes its Jacobian Néron component group.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11483. MSC 14H40 (Jacobians, Prym varieties), 14K30, 11G20. arXiv math.AG, math.NT. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12735. MSC 14H40 (Jacobians, Prym varieties), 14K30, 11G20. arXiv math.AG, math.NT. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let R be a complete discrete valuation ring with fraction field K and algebraically closed residue field k. Let C be a smooth projective geometrically connected curve over K with Jacobian J, the abelian variety of line bundles of degree 0 on C. Let X be a regular model of C: a regular scheme, proper and flat over R, with generic fibre C. Its special fibre is d₁C₁ + … + dₙCₙ, with components Cᵢ of multiplicity dᵢ; assume that the dᵢ have greatest common divisor 1. M is the matrix of intersection numbers Cᵢ·Cⱼ. Let Φ be the group of components of the special fibre of the Néron model 𝒩 of J.
 
@@ -7164,7 +7164,7 @@ $$”
 
 **Remember:** Placing the spectral curve Σ inside T\*C, whose canonical bundle is trivial, gives g(Σ) = n²(g − 1) + 1 by adjunction.
 
-*True by definition.* Rank \#11497. MSC 14H70 (Relationships between algebraic curves and integrable systems), 14D20. arXiv math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#13528. MSC 14H70 (Relationships between algebraic curves and integrable systems), 14D20. arXiv math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** Let X be a curve of genus g with canonical bundle K. The spectral curve Σ of a rank-n Higgs bundle lies in the surface T\*X, the total space of K. It is the zero set of a section of π\*Kⁿ, where π: T\*X → X is the projection, and T\*X has trivial canonical bundle.
 
@@ -7182,7 +7182,7 @@ $$”
 
 **Remember:** Putting characteristic coefficients a<sub>k</sub> ∈ H⁰(Kᵏ) into a companion matrix on ⊕ K⁻ⁱ builds a section of the Hitchin map.
 
-*True by definition.* Rank \#11789. MSC 14H60 (Vector bundles on curves and their moduli), 14D20, 14H70. arXiv math.AG, math.DG. Level 4: research. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#13490. MSC 14H60 (Vector bundles on curves and their moduli), 14D20, 14H70. arXiv math.AG, math.DG. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A Higgs bundle on a curve X with canonical bundle K is a vector bundle E with a map φ: E → E ⊗ K. Given sections aₖ ∈ H⁰(Kᵏ) for k = 1, …, n, take E = 𝒪 ⊕ K⁻¹ ⊕ … ⊕ K⁻⁽ⁿ⁻¹⁾. The companion Higgs field φ has identity maps just below the diagonal and the sections aₖ in its last column.
 
@@ -7200,7 +7200,7 @@ $$”
 
 **Remember:** Reading the Higgs field as action of cotangent coordinates lifts Higgs bundles to line bundles on spectral curves.
 
-*True by definition.* Rank \#12056. MSC 14H70 (Relationships between algebraic curves and integrable systems), 14H60, 14H40. arXiv math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#7621. MSC 14H70 (Relationships between algebraic curves and integrable systems), 14H60, 14H40. arXiv math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Higgs bundle on a curve X is a vector bundle E with a map φ: E → E ⊗ K, where K is the canonical bundle. Equivalently, it is a coherent sheaf F on the total space of K, finite over X, with pushforward E: the fibre coordinate acts on F as φ. The spectral curve Σ is the zero set of the characteristic polynomial of φ in the total space of K.
 
@@ -7218,7 +7218,7 @@ $$”
 
 **Remember:** Requiring ∇ mod L : L → (E/L) ⊗ K to be an isomorphism on a determinant-trivial rank-2 bundle forces L² ≅ K.
 
-*True by definition.* Rank \#12061. MSC 14H60 (Vector bundles on curves and their moduli), 34M45, 17B80. arXiv math.AG, math-ph. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#13236. MSC 14H60 (Vector bundles on curves and their moduli), 34M45, 17B80. arXiv math.AG, math-ph. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An SL₂-oper on a curve X is a rank-two bundle E with trivial determinant, a holomorphic connection ∇, and a line subbundle L. The oper condition says that the second fundamental form L → (E/L) ⊗ K, sending s to ∇s modulo L, is an isomorphism.
 
@@ -7236,7 +7236,7 @@ $$”
 
 **Remember:** Shifting y by h to make every pole order of f prime to p in yᵖ − y = f(x) computes the cover's genus directly.
 
-*Rules out counterexamples.* Rank \#12240. MSC 14H30 (Coverings of curves, fundamental group), 11G20. arXiv math.AG, math.NT. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#12960. MSC 14H30 (Coverings of curves, fundamental group), 11G20. arXiv math.AG, math.NT. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** An Artin–Schreier cover of the line in characteristic p has equation yᵖ − y = f(x), with f a rational function. Replacing y by y + h changes f by hᵖ − h and gives the same cover. The equation is reduced if, over the algebraic closure, every pole of f has order prime to p (our own).
 
@@ -7252,7 +7252,7 @@ $$”
 
 **Remember:** Using a nonzero tangent vector to pick Puiseux sheets gives a canonical Galois-equivariant surjection π₁(C − x) → π₁(C).
 
-*Makes the theorem clean to state or prove.* Rank \#12406. MSC 14H30 (Coverings of curves, fundamental group), 14F35. arXiv math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#13334. MSC 14H30 (Coverings of curves, fundamental group), 14F35. arXiv math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** Let x be a rational point on a smooth geometrically connected curve C over a characteristic-zero field k. Let v be a nonzero rational tangent at x, and t a local parameter at x with dt(v) = 1. The tangential fiber of a cover of C minus x is its fiber over the point given by the union of the fields k̄((t¹⁄ⁿ)).
 
@@ -7270,7 +7270,7 @@ $$”
 
 **Remember:** Charge-1 SU(2) ASD instanton moduli form a 5D cobordism forcing any definite smooth 4-manifold form to be diagonal.
 
-*Makes the theorem clean to state or prove.* Rank \#896. MSC 14J80 (Topology of surfaces (Donaldson polynomials, Seiberg-Witten invariants)), 57K41. arXiv math.DG, math.GT. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#4159. MSC 14J80 (Topology of surfaces (Donaldson polynomials, Seiberg-Witten invariants)), 57K41. arXiv math.DG, math.GT. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** For an oriented Riemannian 4-manifold M, an anti-self-dual (ASD) Yang–Mills connection solves \*F<sub>A</sub> = −F<sub>A</sub>; its gauge moduli space provides cobordisms and polynomial invariants of smooth 4-manifolds and algebraic surfaces.
 
@@ -7288,7 +7288,7 @@ $$”
 
 **Remember:** Swapping h<sup>p,q</sup>(X) = h<sup>3−p,q</sup>(X<sup>∨</sup>) for mirror Calabi–Yau 3-folds turns Gromov–Witten counts into period integrals.
 
-*Makes the theorem clean to state or prove.* Rank \#1157. MSC 14J33 (Mirror symmetry (algebro-geometric aspects)), 14N35, 32G81. arXiv math.AG, hep-th. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#1019. MSC 14J33 (Mirror symmetry (algebro-geometric aspects)), 14N35, 32G81. arXiv math.AG, hep-th. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** A mirror pair (X, X<sup>∨</sup>) of Calabi–Yau threefolds swaps Kähler (symplectic) moduli of X with complex-structure moduli of X<sup>∨</sup>, exchanging Hodge numbers h<sup>1,1</sup>(X) = h<sup>2,1</sup>(X<sup>∨</sup>) and h<sup>2,1</sup>(X) = h<sup>1,1</sup>(X<sup>∨</sup>).
 
@@ -7306,7 +7306,7 @@ $$”
 
 **Remember:** Testing positivity of Donaldson–Futaki invariants on 𝔾ₘ-degenerations characterizes Kähler–Einstein Fano manifolds.
 
-*Makes the theorem clean to state or prove.* Rank \#1586. MSC 14J45 (Fano varieties), 32Q20, 14L24. arXiv math.AG, math.DG. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#8382. MSC 14J45 (Fano varieties), 32Q20, 14L24. arXiv math.AG, math.DG. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A Fano variety X is K-polystable if the Donaldson–Futaki invariant is non-negative for every special 𝔾ₘ-equivariant test configuration degenerating X, vanishing only for product configurations.
 
@@ -7324,7 +7324,7 @@ $$”
 
 **Remember:** Slope stability on a compact Kähler manifold is equivalent to admitting a Hermitian–Einstein metric ΛF = c·Id.
 
-*Makes the theorem clean to state or prove.* Rank \#1606. MSC 14J60 (Vector bundles on surfaces and higher-dimensional varieties, and their moduli), 53C07, 32L05. arXiv math.AG, math.DG. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#4660. MSC 14J60 (Vector bundles on surfaces and higher-dimensional varieties, and their moduli), 53C07, 32L05. arXiv math.AG, math.DG. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A Hermitian–Einstein metric on a holomorphic vector bundle E over a compact Kähler manifold (X, ω) is a Hermitian metric whose Chern connection curvature satisfies iΛ\_ω F = c · Id<sub>E</sub> for a topological constant c.
 
@@ -7342,7 +7342,7 @@ $$”
 
 **Remember:** Trading SU(2) instantons for abelian U(1) monopoles gives compact moduli that recover K<sub>S</sub> as a smooth invariant.
 
-*Makes the theorem clean to state or prove.* Rank \#1620. MSC 14J80 (Topology of surfaces (Donaldson polynomials, Seiberg-Witten invariants)), 57K41. arXiv math.DG, math.GT. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#6266. MSC 14J80 (Topology of surfaces (Donaldson polynomials, Seiberg-Witten invariants)), 57K41. arXiv math.DG, math.GT. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The Seiberg–Witten invariants of a closed oriented smooth 4-manifold M count gauge classes of solutions (A, ψ) to the coupled abelian Dirac and self-dual curvature equations on a Spinᶜ structure.
 
@@ -7360,7 +7360,7 @@ $$”
 
 **Remember:** Codimension-2 surgery along a relative canonical ring replaces small K-negative curves so 3-fold minimal models exist.
 
-*Makes the theorem clean to state or prove.* Rank \#2128. MSC 14J30 (3-folds), 14E30. arXiv math.AG. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#10194. MSC 14J30 (3-folds), 14E30. arXiv math.AG. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A flip (resp. flop) of a small birational contraction f : X → Y (contracting no divisors) with −K<sub>X</sub> f-ample (resp. K<sub>X</sub> f-trivial) is a small birational modification f⁺ : X⁺ → Y over Y with K<sub>X⁺</sub> f⁺-ample (resp. D-ample for a flipped divisor).
 
@@ -7378,7 +7378,7 @@ $$”
 
 **Remember:** Upgrading mirror symmetry to an equivalence Dᵇ(Coh(X)) ≃ Dπ Fuk(Y) explains numerical mirror predictions categorically.
 
-*Makes the theorem clean to state or prove.* Rank \#2139. MSC 14J33 (Mirror symmetry (algebro-geometric aspects)), 14F08, 53D37. arXiv math.AG, math.SG. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#6202. MSC 14J33 (Mirror symmetry (algebro-geometric aspects)), 14F08, 53D37. arXiv math.AG, math.SG. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** Homological mirror symmetry (Kontsevich) formulates mirror duality for a pair (X, Y) of Calabi–Yau manifolds as an equivalence of triangulated A<sub>∞</sub>-categories between the derived category of coherent sheaves Dᵇ(Coh(X)) and the derived Fukaya category of Lagrangian submanifolds Dπ Fuk(Y).
 
@@ -7396,7 +7396,7 @@ $$”
 
 **Remember:** Sending a marked K3 surface to the line H<sup>2,0</sup>(X) in Λ makes every K3 surface determined by its Hodge structure.
 
-*Makes the theorem clean to state or prove.* Rank \#2768. MSC 14J15 (Moduli, classification: analytic theory; relations with modular forms), 14J28, 14C34. arXiv math.AG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#5400. MSC 14J15 (Moduli, classification: analytic theory; relations with modular forms), 14J28, 14C34. arXiv math.AG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A marking of a K3 surface X is an isometry H²(X, ℤ) ≅ Λ with the K3 lattice; the period map sends (X, φ) to the complex line φ(H⁰(X, Ω²<sub>X</sub>)) inside the 20-dimensional period domain 𝒟 = {\[ω\] ∈ ℙ(Λ ⊗ ℂ) : ω·ω = 0, ω·ω̄ &gt; 0}.
 
@@ -7414,7 +7414,7 @@ $$”
 
 **Remember:** Attaching the intermediate Jacobian J³(X) = H<sup>2,1</sup>\*/H₃ obstructs rationality whenever J³(X) is not a curve Jacobian.
 
-*Makes the theorem clean to state or prove.* Rank \#2790. MSC 14J30 (3-folds), 14E08, 14K30. arXiv math.AG. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#11621. MSC 14J30 (3-folds), 14E08, 14K30. arXiv math.AG. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Griffiths intermediate Jacobian of a smooth projective threefold X with h<sup>3,0</sup>(X) = 0 is the principally polarized abelian variety J³(X) = H<sup>2,1</sup>(X)\*/H₃(X, ℤ).
 
@@ -7432,7 +7432,7 @@ $$”
 
 **Remember:** A closed nondegenerate holomorphic 2-form on a compact Kähler manifold guarantees a unique Sp(n) hyperkähler metric.
 
-*True by definition.* Rank \#2807. MSC 14J42 (Holomorphic symplectic varieties, hyper-Kähler varieties), 53C26. arXiv math.AG, math.DG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6050. MSC 14J42 (Holomorphic symplectic varieties, hyper-Kähler varieties), 53C26. arXiv math.AG, math.DG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A compact hyperkähler (irreducible holomorphic symplectic) manifold is a simply connected compact Kähler manifold M of dimension 2n carrying a unique (up to scaling) nondegenerate holomorphic 2-form Ω, equivalently a Riemannian metric with holonomy Sp(n).
 
@@ -7450,7 +7450,7 @@ $$”
 
 **Remember:** Ending κ = −∞ MMP at an extremal Fano contraction sorts uniruled 3-folds into Fanos, del Pezzo fibrations, and conic bundles.
 
-*Makes the theorem clean to state or prove.* Rank \#4503. MSC 14J30 (3-folds), 14E30. arXiv math.AG. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#12763. MSC 14J30 (3-folds), 14E30. arXiv math.AG. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Mori fiber space is an extremal contraction f : X → Y with dim Y &lt; dim X, relative Picard number ρ(X/Y) = 1, and −K<sub>X</sub> relatively ample, so its general fiber is a Fano variety.
 
@@ -7468,7 +7468,7 @@ $$”
 
 **Remember:** Resolving Symⁿ(S) of a K3 surface via Hilbⁿ(S) builds a smooth 2n-dimensional compact hyperkähler manifold.
 
-*True by definition.* Rank \#4526. MSC 14J42 (Holomorphic symplectic varieties, hyper-Kähler varieties), 14C05, 14J28. arXiv math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#8289. MSC 14J42 (Holomorphic symplectic varieties, hyper-Kähler varieties), 14C05, 14J28. arXiv math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Hilbert scheme of n points Hilbⁿ(S) on a smooth projective surface S parametrizes 0-dimensional closed subschemes of length n on S, giving a crepant resolution of the symmetric product Symⁿ(S).
 
@@ -7486,7 +7486,7 @@ $$”
 
 **Remember:** Ample −K<sub>X</sub> caps minimal rational curves at −K·C ≤ n + 1, bounding smooth Fano n-folds into finitely many families.
 
-*Makes the theorem clean to state or prove.* Rank \#4542. MSC 14J45 (Fano varieties), 14J40. arXiv math.AG. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#9745. MSC 14J45 (Fano varieties), 14J40. arXiv math.AG. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A smooth Fano variety of dimension n is a smooth projective n-fold X whose anticanonical bundle −K<sub>X</sub> is ample; its boundedness means all such varieties over ℂ arise as fibers of finitely many algebraic families.
 
@@ -7504,7 +7504,7 @@ $$”
 
 **Remember:** Requiring a lattice polytope's polar dual P\* to be a lattice polytope makes dual toric hypersurfaces mirror pairs.
 
-*True by definition.* Rank \#5540. MSC 14J33 (Mirror symmetry (algebro-geometric aspects)), 14M25, 52B20. arXiv math.AG, math.CO. Level 4: research. Mechanism: Test Against Probes.
+*True by definition.* Rank \#11166. MSC 14J33 (Mirror symmetry (algebro-geometric aspects)), 14M25, 52B20. arXiv math.AG, math.CO. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** A d-dimensional convex lattice polytope P containing 0 in its interior is reflexive if its polar dual P\* = {u : ⟨u, v⟩ ≥ −1 for all v ∈ P} is also a lattice polytope.
 
@@ -7522,7 +7522,7 @@ $$”
 
 **Remember:** Peeling ⟨𝒪, 𝒪(1), 𝒪(2)⟩ off Dᵇ(X) extracts the Kuznetsov component, a 2-CY category governing cubic fourfolds.
 
-*True by definition.* Rank \#5559. MSC 14J35 (4-folds), 14F08, 18G80. arXiv math.AG. Level 4: research. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#12253. MSC 14J35 (4-folds), 14F08, 18G80. arXiv math.AG. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A semiorthogonal decomposition Dᵇ(X) = ⟨𝒜₁, …, 𝒜<sub>m</sub>⟩ divides a triangulated category into admissible subcategories with Hom(𝒜<sub>j</sub>, 𝒜<sub>i</sub>) = 0 for j &gt; i; an exceptional collection E₁, …, E<sub>k</sub> with Hom(E<sub>i</sub>, E<sub>i</sub>\[t\]) = k·δ<sub>t,0</sub> generates the simplest pieces.
 
@@ -7540,7 +7540,7 @@ $$”
 
 **Remember:** Fibering a Calabi–Yau by special Lagrangian tori builds its mirror geometrically by fiberwise dualizing each torus.
 
-*Makes the theorem clean to state or prove.* Rank \#6315. MSC 14J81 (Relationships between surfaces, higher-dimensional varieties, and physics), 14J33, 53C38. arXiv math.AG, math.SG. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#9956. MSC 14J81 (Relationships between surfaces, higher-dimensional varieties, and physics), 14J33, 53C38. arXiv math.AG, math.SG. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** A special Lagrangian torus fibration on a Calabi–Yau n-fold X is a map X → B whose smooth fibers are compact n-tori calibrated by Re(Ω); the Strominger–Yau–Zaslow (SYZ) conjecture proposes that mirror manifolds carry dual such fibrations over the same base.
 
@@ -7558,7 +7558,7 @@ $$”
 
 **Remember:** A cubic fourfold's middle Hodge numbers (0,1,21,1,0) mirror a K3 surface, tying its moduli and rationality to K3s.
 
-*Makes the theorem clean to state or prove.* Rank \#8404. MSC 14J35 (4-folds), 14J70, 14E08. arXiv math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#13429. MSC 14J35 (4-folds), 14J70, 14E08. arXiv math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A cubic fourfold is a smooth degree-3 hypersurface X ⊂ ℙ⁵, whose primitive middle cohomology H⁴<sub>prim</sub>(X, ℤ) carries a Hodge structure of K3 type with h<sup>3,1</sup> = 1 and h<sup>2,2</sup><sub>prim</sub> = 20.
 
@@ -7576,7 +7576,7 @@ $$”
 
 **Remember:** Fibering a variety by plane conics X² + aXY + bY² = P(T) encodes rationality in a Brauer symbol and discriminant Prym.
 
-*Makes the theorem clean to state or prove.* Rank \#9862. MSC 14J30 (3-folds), 14E08, 14M20. arXiv math.AG. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#13053. MSC 14J30 (3-folds), 14E08, 14M20. arXiv math.AG. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A conic bundle is a flat morphism X → S whose general fiber is a smooth plane conic (a genus-0 curve), locally modeled by a ternary quadratic form over the base function field.
 
@@ -7594,7 +7594,7 @@ $$”
 
 **Remember:** Encoding the IIB coupling τ in an elliptic fiber turns 7-brane gauge groups into Kodaira fibers on a CY 4-fold.
 
-*Makes the theorem clean to state or prove.* Rank \#9878. MSC 14J81 (Relationships between surfaces, higher-dimensional varieties, and physics), 14J27, 81T30. arXiv hep-th, math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#11616. MSC 14J81 (Relationships between surfaces, higher-dimensional varieties, and physics), 14J27, 81T30. arXiv hep-th, math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** An F-theory compactification is a non-perturbative Type IIB string vacuum defined by an elliptically fibered Calabi–Yau manifold (especially a Calabi–Yau fourfold) whose elliptic fiber modulus τ encodes the varying complexified string coupling.
 
@@ -7612,7 +7612,7 @@ $$”
 
 **Remember:** Left multiplication by e₁e₂ for a positive 2-plane defines J² = −1 on the Clifford algebra, producing Kuga–Satake tori.
 
-*True by definition. Confidence: medium.* Rank \#11210. MSC 14J28 (K3 surfaces and Enriques surfaces), 11G18, 15A66. arXiv math.AG, math.NT. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition. Confidence: medium.* Rank \#12416. MSC 14J28 (K3 surfaces and Enriques surfaces), 11G18, 15A66. arXiv math.AG, math.NT. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let V be a rational vector space with a quadratic form q of signature (2, n): over ℝ it has 2 plus signs and n minus signs. Let X be the set of oriented planes P in V ⊗ ℝ on which q is positive definite. It is a complex manifold of dimension n. The orthogonal Shimura variety belongs to X and to the group GSpin(V), an extension of the special orthogonal group of q by the scalars. A point P of X is the same as a Hodge structure of weight 2 on V in which the part of type (2, 0) is the line spanned by e₁ + ie₂, for an oriented orthonormal basis e₁, e₂ of P. The second cohomology of a K3 surface, cut down by a polarization, gives such a structure with n = 19. The Clifford algebra C(V) is the algebra generated by V with the relations v·v = q(v). It has dimension 2<sup>n+2</sup>. For a point P, put J = e₁e₂ in C(V ⊗ ℝ). For a lattice L in V, the Kuga–Satake variety of P is the quotient of C(V ⊗ ℝ) by the ring generated by L, with the complex structure of left multiplication by J. Kuga and Satake used the even part C⁺(V), spanned by products of an even number of vectors; it gives a variety of half the dimension, and the full algebra gives a variety isogenous to the square of it.
 
@@ -7631,7 +7631,7 @@ $$”
 
 **Remember:** Taking all Néron–Severi classes with a positive multiple in the trivial lattice T isolates torsion sections as T<sup>sat</sup>/T.
 
-*True by definition.* Rank \#12413. MSC 14J27 (Elliptic surfaces, elliptic or Calabi-Yau fibrations), 14J28. arXiv math.AG, math.NT. Level 4: research. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#13239. MSC 14J27 (Elliptic surfaces, elliptic or Calabi-Yau fibrations), 14J28. arXiv math.AG, math.NT. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** On a projective complex elliptic K3 surface, the Néron–Severi group is the group of divisor classes modulo algebraic equivalence. Let T be its subgroup generated by the zero section and every fiber component. The saturation of T consists of all classes D such that mD belongs to T for some positive integer m.
 
@@ -7647,7 +7647,7 @@ $$”
 
 **Remember:** Turning generic-fiber points into surface sections embeds Mordell–Weil in NS(S)/T, proving finite generation.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12689. MSC 14J27 (Elliptic surfaces, elliptic or Calabi-Yau fibrations), 11G05, 14C22. arXiv math.AG, math.NT. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13119. MSC 14J27 (Elliptic surfaces, elliptic or Calabi-Yau fibrations), 11G05, 14C22. arXiv math.AG, math.NT. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** An elliptic surface π: S → C is a smooth projective surface whose generic fiber is an elliptic curve E over k(C) with a chosen zero section.
 
@@ -7667,7 +7667,7 @@ $$”
 
 **Remember:** Testing V against a finite-rank subgroup Γ ⊂ A unifies Faltings and Manin–Mumford into a finite union of cosets.
 
-*Makes the theorem clean to state or prove.* Rank \#2821. MSC 14K12 (Subvarieties of abelian varieties), 11G30, 14G05. arXiv math.AG, math.NT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#8983. MSC 14K12 (Subvarieties of abelian varieties), 11G30, 14G05. arXiv math.AG, math.NT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A subgroup Γ of a complex abelian (or semi-abelian) variety A has finite rank if Γ ⊗\_ℤ ℚ is a finite-dimensional ℚ-vector space (containing both finitely generated subgroups and the full torsion subgroup).
 
@@ -7685,7 +7685,7 @@ $$”
 
 **Remember:** Torsion cosets x + B are the exact irreducible subvarieties of an abelian variety with Zariski-dense torsion points.
 
-*Makes the theorem clean to state or prove.* Rank \#3718. MSC 14K12 (Subvarieties of abelian varieties), 11G10. arXiv math.AG, math.NT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#9645. MSC 14K12 (Subvarieties of abelian varieties), 11G10. arXiv math.AG, math.NT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A torsion coset in an abelian variety A is a translate x + B of an abelian subvariety B ⊂ A by a torsion point x ∈ A<sub>tors</sub>.
 
@@ -7703,7 +7703,7 @@ $$”
 
 **Remember:** Having a 2g-dimensional commutative algebra in End⁰(A) makes torsion values generate abelian extensions of CM-fields.
 
-*Makes the theorem clean to state or prove.* Rank \#4564. MSC 14K22 (Complex multiplication and abelian varieties), 11G15. arXiv math.NT, math.AG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#5215. MSC 14K22 (Complex multiplication and abelian varieties), 11G15. arXiv math.NT, math.AG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An abelian variety A of dimension g has complex multiplication (CM) if End⁰(A) contains a commutative semisimple ℚ-algebra of degree 2g (so its action on Lie(A) splits into 1-dimensional eigenspaces, defining a CM-type).
 
@@ -7721,7 +7721,7 @@ $$”
 
 **Remember:** Using the Poincaré bundle on A × A<sup>∨</sup> as kernel turns Pontryagin convolution on Dᵇ(A) into tensor product.
 
-*True by definition.* Rank \#5579. MSC 14K05 (Algebraic theory of abelian varieties), 14F08. arXiv math.AG. Level 4: research. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#12617. MSC 14K05 (Algebraic theory of abelian varieties), 14F08. arXiv math.AG. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The dual abelian variety Â parametrizes the line bundles L on A with m\*L ≅ p\*L ⊗ q\*L, for the group law m and the projections p, q. The Poincaré bundle P on A × Â is the universal family. The Pontryagin product of F and G is the convolution F ∗ G = Rm\_\*(F ⊠ G).
 
@@ -7739,7 +7739,7 @@ $$”
 
 **Remember:** Lifting K(L) translations to bundle automorphisms builds a Heisenberg group whose unique weight-1 irrep is H⁰(A, L).
 
-*True by definition.* Rank \#7193. MSC 14K25 (Theta functions and abelian varieties), 14K05. arXiv math.AG, math.RT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5207. MSC 14K25 (Theta functions and abelian varieties), 14K05. arXiv math.AG, math.RT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For an ample line bundle L on an abelian variety A, Mumford's theta group 𝒢(L) is the central extension 1 → 𝔾ₘ → 𝒢(L) → K(L) → 0 of pairs (x, φ) lifting translation t<sub>x</sub> to an isomorphism L → t<sub>x</sub>\*L, whose commutator is a nondegenerate Weil pairing making it a finite Heisenberg group.
 
@@ -7757,7 +7757,7 @@ $$”
 
 **Remember:** Testing whether inertia acts unipotently on ℓ-adic Tate modules detects semi-abelian reduction purely from Galois action.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#8423. MSC 14K15 (Arithmetic ground fields for abelian varieties), 11G10, 11F80. arXiv math.AG, math.NT. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11086. MSC 14K15 (Arithmetic ground fields for abelian varieties), 11G10, 11F80. arXiv math.AG, math.NT. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let R be a henselian discrete valuation ring with fraction field K and residue field k of characteristic p ≥ 0, and let A be an abelian variety over K. A has semi-abelian reduction if the identity component of the special fibre of its Néron model, the smooth group scheme of finite type over R with generic fibre A to which morphisms from smooth R-schemes extend, is an extension of an abelian variety by a torus. For a prime ℓ ≠ p, the inertia group I (the part of the Galois group of K that fixes the maximal unramified extension) acts on the Tate module T<sub>ℓ</sub>A, the inverse limit of the groups of points of order dividing ℓⁿ. σ acts unipotently if a power of σ − 1 is zero.
 
@@ -7776,7 +7776,7 @@ $$”
 
 **Remember:** Adding symplectic level N ≥ 3 kills automorphisms, turning principally polarized moduli A<sub>g,N</sub> into a ℚ-variety.
 
-*True by definition.* Rank \#9135. MSC 14K10 (Algebraic moduli of abelian varieties, classification), 11G18, 14G35. arXiv math.AG, math.NT. Level 4: research. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#7667. MSC 14K10 (Algebraic moduli of abelian varieties, classification), 11G18, 14G35. arXiv math.AG, math.NT. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Fix integers g ≥ 1 and N ≥ 3. The Siegel modular variety A<sub>g,N</sub> is the moduli space of triples (A, λ, α). Here A is an abelian variety of dimension g. The principal polarization λ is an isomorphism from A to its dual abelian variety that comes from an ample line bundle. The level N structure α is an isomorphism from (ℤ/N)<sup>2g</sup> to the group A\[N\] of points that N kills, and it must take the standard alternating form to the Weil pairing for some choice of a primitive Nth root of unity. The other definition is analytic: the quotient Γ(N)\\ℍ<sub>g</sub>. Here the Siegel upper half-space ℍ<sub>g</sub> is the set of symmetric g × g complex matrices with positive definite imaginary part, and Γ(N) is the group of matrices in Sp<sub>2g</sub>(ℤ) that are congruent to the identity modulo N.
 
@@ -7795,7 +7795,7 @@ $$”
 
 **Remember:** An étale G<sub>x</sub>-slice W at a closed orbit models X locally as G ×<sup>G<sub>x</sub></sup> W and X//G locally as W//G<sub>x</sub>.
 
-*Makes the theorem clean to state or prove.* Rank \#4579. MSC 14L30 (Group actions on varieties or schemes (quotients)), 14L24, 14R20. arXiv math.AG. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#12795. MSC 14L30 (Group actions on varieties or schemes (quotients)), 14L24, 14R20. arXiv math.AG. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a reductive group G acting on an affine variety X in characteristic 0 and a point x with closed orbit, an étale slice is a locally closed G<sub>x</sub>-invariant affine subvariety W ∋ x such that the induced map G ×<sup>G<sub>x</sub></sup> W → X is étale with affine saturated image.
 
@@ -7813,7 +7813,7 @@ $$”
 
 **Remember:** Packaging A\[pⁿ\] into a p-divisible group over a mixed-char complete DVR makes Hom(G, H) equal Galois maps on Tate modules.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#8439. MSC 14L05 (Formal groups, p-divisible groups), 14L15, 11G10. arXiv math.AG, math.NT. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12471. MSC 14L05 (Formal groups, p-divisible groups), 14L15, 11G10. arXiv math.AG, math.NT. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A p-divisible group (Barsotti–Tate group) of height h over a scheme S is a chain G₁ ⊂ G₂ ⊂ ⋯ of commutative finite locally free group schemes over S, where the functions on Gₙ have rank p<sup>nh</sup> and Gₙ is the kernel of multiplication by pⁿ on Gₙ₊₁. Examples: the constant groups ℤ/pⁿ and the groups of pⁿ-th roots of unity, of height 1, and the pⁿ-torsion of an abelian scheme of relative dimension g, of height 2g. Over a field K of characteristic 0, the Tate module T(G), the inverse limit of the groups Gₙ(K̄), is a free ℤₚ-module of rank h, on which Gal(K̄/K) acts.
 
@@ -7834,7 +7834,7 @@ $$”
 
 **Remember:** Reading a simplicial polytope's h-vector as toric Betti numbers makes unimodality immediate from hard Lefschetz.
 
-*True by definition.* Rank \#5600. MSC 14M25 (Toric varieties, Newton polyhedra, Okounkov bodies), 52B05, 52B20. arXiv math.AG, math.CO. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8709. MSC 14M25 (Toric varieties, Newton polyhedra, Okounkov bodies), 52B05, 52B20. arXiv math.AG, math.CO. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a rational simplicial polytope with projective toric variety X, the h-vector entry hₖ is the dimension of the degree-2k rational cohomology of X. The usual definition computes hₖ from the face numbers, which gives no reason for inequalities.
 
@@ -7852,7 +7852,7 @@ $$”
 
 **Remember:** Identifying conjugation orbits whose closures intersect builds the affine GIT moduli of semisimple representations.
 
-*True by definition.* Rank \#5619. MSC 14M35 (Character varieties), 14L24, 57M05. arXiv math.AG, math.GT. Level 4: research. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#8310. MSC 14M35 (Character varieties), 14L24, 57M05. arXiv math.AG, math.GT. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a finitely generated group π and a reductive algebraic group G acting on Hom(π, G) by conjugation, the G-character variety is the GIT quotient ℜ(π, G) = Hom(π, G)//G, whose points are equivalence classes of homomorphisms identifying two representations whenever their conjugation orbit closures intersect.
 
@@ -7870,7 +7870,7 @@ $$”
 
 **Remember:** Gathering all line-bundle sections into a finitely generated Cox ring turns Mori chambers into torus GIT quotients.
 
-*True by definition.* Rank \#6335. MSC 14M25 (Toric varieties, Newton polyhedra, Okounkov bodies), 14E30, 14L24. arXiv math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#12279. MSC 14M25 (Toric varieties, Newton polyhedra, Okounkov bodies), 14E30, 14L24. arXiv math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Cox ring (total coordinate ring) of a projective variety X with finitely generated free class group is the direct sum Cox(X) = ⨁<sub>L ∈ Pic(X)</sub> H⁰(X, L). A Mori dream space is a projective variety whose Cox ring is finitely generated (equivalently, whose effective cone decomposes into finitely many Mori chambers).
 
@@ -7888,7 +7888,7 @@ $$”
 
 **Remember:** Valuation vectors of a linear series build a convex Okounkov body whose volume equals the divisor's volume.
 
-*Makes the theorem clean to state or prove.* Rank \#7212. MSC 14M25 (Toric varieties, Newton polyhedra, Okounkov bodies), 14C20. arXiv math.AG. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#13314. MSC 14M25 (Toric varieties, Newton polyhedra, Okounkov bodies), 14C20. arXiv math.AG. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Given a big divisor (or graded linear series) on an n-dimensional variety and a full-rank valuation (e.g., from a flag of subvarieties), its Newton–Okounkov body Δ(D) ⊂ ℝⁿ is the closed convex hull of the rescaled value semigroup of sections of mD as m → ∞.
 
@@ -7906,7 +7906,7 @@ $$”
 
 **Remember:** One dense Borel orbit forces finitely many B-orbits and makes projective spherical varieties Mori dream spaces.
 
-*True by definition.* Rank \#7230. MSC 14M27 (Compactifications; symmetric and spherical varieties), 20G15, 32M12. arXiv math.AG, math.RT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#11641. MSC 14M27 (Compactifications; symmetric and spherical varieties), 20G15, 32M12. arXiv math.AG, math.RT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Given a reductive algebraic group G and a Borel subgroup B ⊂ G, a spherical variety is a normal G-variety admitting a dense open B-orbit—simultaneously generalizing toric varieties (G = B = T), flag varieties (G/P), and symmetric spaces.
 
@@ -7924,7 +7924,7 @@ $$”
 
 **Remember:** Modeling U ↪︎ X étale-locally on torus-in-toric embeddings reduces semistable reduction to fan subdivisions.
 
-*True by definition.* Rank \#7248. MSC 14M27 (Compactifications; symmetric and spherical varieties), 14M25, 14E15. arXiv math.AG. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#13408. MSC 14M27 (Compactifications; symmetric and spherical varieties), 14M25, 14E15. arXiv math.AG. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A toroidal embedding U ↪︎ X is an open immersion of algebraic varieties that is étale-locally (or formally) isomorphic at every point to the inclusion of the dense torus T into an affine toric variety X\_σ.
 
@@ -7942,7 +7942,7 @@ $$”
 
 **Remember:** Requiring all Plücker minors to share a sign cuts Gr<sub>≥0</sub>(k, n) into open-ball positroid cells forming a ball.
 
-*Makes the theorem clean to state or prove.* Rank \#9152. MSC 14M15 (Grassmannians, Schubert varieties, flag manifolds), 15B48, 05E14. arXiv math.CO, math.AG. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#11758. MSC 14M15 (Grassmannians, Schubert varieties, flag manifolds), 15B48, 05E14. arXiv math.CO, math.AG. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A k-dimensional subspace of ℝⁿ is the row space of a k × n matrix of rank k. Its Plücker coordinates are the k × k minors of the matrix; another matrix for the same subspace multiplies them all by one nonzero number. The totally nonnegative Grassmannian Gr<sub>≥0</sub>(k, n), or positive Grassmannian, is the set of subspaces whose Plücker coordinates can all be made ≥ 0 at once. A positroid cell is the set of its points whose positive coordinates are a given set. For k = 1 the space is a simplex, and the cells are its open faces.
 
@@ -7961,7 +7961,7 @@ $$”
 
 **Remember:** Compactifying G/G<sup>σ</sup> so every orbit closure is smooth with normal crossings classifies symmetric degenerations.
 
-*True by definition.* Rank \#9897. MSC 14M27 (Compactifications; symmetric and spherical varieties), 14M17. arXiv math.AG, math.RT. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#13409. MSC 14M27 (Compactifications; symmetric and spherical varieties), 14M17. arXiv math.AG, math.RT. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A wonderful compactification of a G-variety is a smooth projective G-equivariant compactification whose boundary is a strict normal-crossings divisor such that the G-orbit closures are precisely the intersections of boundary components (hence every orbit closure is smooth).
 
@@ -7979,7 +7979,7 @@ $$”
 
 **Remember:** Shifting Weyl reflections by ρ locates the single nonzero cohomology group of any line bundle on G/B.
 
-*Makes the theorem clean to state or prove.* Rank \#10573. MSC 14M15 (Grassmannians, Schubert varieties, flag manifolds), 22E46, 17B56. arXiv math.RT, math.AG. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#8208. MSC 14M15 (Grassmannians, Schubert varieties, flag manifolds), 22E46, 17B56. arXiv math.RT, math.AG. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Let G be a complex semisimple group with Borel subgroup B and Weyl group W. The dot action of W on weights is w·λ = w(λ+ρ) − ρ, where ρ is half the sum of the positive roots. It is the usual reflection action moved so that its center is −ρ.
 
@@ -7997,7 +7997,7 @@ $$”
 
 **Remember:** Iterating minimal parabolic ℙ¹-bundles along a reduced Weyl word resolves every singular Schubert variety smoothly.
 
-*True by definition.* Rank \#10593. MSC 14M15 (Grassmannians, Schubert varieties, flag manifolds), 14E15. arXiv math.AG, math.RT. Level 4: research. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#13178. MSC 14M15 (Grassmannians, Schubert varieties, flag manifolds), 14E15. arXiv math.AG, math.RT. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For a reduced expression w = s<sub>i<sub>1</sub></sub> ⋯ s<sub>i\_ℓ</sub> in the Weyl group, the Bott–Samelson variety is the iterated quotient P<sub>i<sub>1</sub></sub> ×<sup>B</sup> P<sub>i<sub>2</sub></sub> ×<sup>B</sup> ⋯ ×<sup>B</sup> P<sub>i\_ℓ</sub>/B, a smooth tower of ℙ¹-bundles mapping birationally onto the Schubert variety X<sub>w</sub> ⊂ G/B.
 
@@ -8015,7 +8015,7 @@ $$”
 
 **Remember:** Defining Ber = det(A − BD⁻¹C)/det(D) restores multiplicativity and defines canonical sheaves for superintegration.
 
-*True by definition.* Rank \#11508. MSC 14M30 (Supervarieties), 15A75. arXiv math.AG, math-ph. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#12765. MSC 14M30 (Supervarieties), 15A75. arXiv math.AG, math-ph. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Berezinian (or superdeterminant) of an invertible even block supermatrix \[\[A, B\], \[C, D\]\] is Ber = det(A − BD⁻¹C) · det(D)⁻¹. The Berezinian sheaf Ber(X) of a supervariety transforms by the Berezinian of coordinate-change super-Jacobians.
 
@@ -8033,7 +8033,7 @@ $$”
 
 **Remember:** One Heisenberg-invariant rank-2 bundle on ℙ⁴ cuts out smooth degree-10 abelian surfaces as section zero loci.
 
-*Makes the theorem clean to state or prove.* Rank \#11797. MSC 14M07 (Low codimension problems in algebraic geometry), 14F06. arXiv math.AG. Level 4: research. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#13517. MSC 14M07 (Low codimension problems in algebraic geometry), 14F06. arXiv math.AG. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The Horrocks–Mumford bundle is an indecomposable rank-2 algebraic vector bundle F on ℙ⁴ with c₁(F) = 5 and c₂(F) = 10, built via a monad invariant under the Heisenberg group of level 5. The zero locus of a general global section of F is a smooth codimension-2 subvariety of ℙ⁴.
 
@@ -8051,7 +8051,7 @@ $$”
 
 **Remember:** Defining k-Scorza varieties by maximal dimension with defective (k−1)-secant variety classifies all Zak exceptions.
 
-*Rules out counterexamples.* Rank \#12071. MSC 14M07 (Low codimension problems in algebraic geometry), 14N07. arXiv math.AG. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#13524. MSC 14M07 (Low codimension problems in algebraic geometry), 14N07. arXiv math.AG. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A k-Scorza variety is a smooth nondegenerate projective variety X ⊂ ℙᴺ of maximal possible dimension among those whose (k−1)-th secant variety fails to fill ℙᴺ. For k = 2 these are the Severi varieties of dimension n in ℙ<sup>3n/2+2</sup> admitting an isomorphic projection to a hyperplane.
 
@@ -8069,7 +8069,7 @@ $$”
 
 **Remember:** Packaging all-genus ψ-class integrals into one free energy F makes exp(F) a tau function of the KdV hierarchy.
 
-*Makes the theorem clean to state or prove.* Rank \#2156. MSC 14N35 (Gromov-Witten invariants, quantum cohomology, Gopakumar-Vafa invariants, Donaldson-Thomas invariants (algebro-geometric aspects)), 14H10, 37K10. arXiv math.AG. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#8590. MSC 14N35 (Gromov-Witten invariants, quantum cohomology, Gopakumar-Vafa invariants, Donaldson-Thomas invariants (algebro-geometric aspects)), 14H10, 37K10. arXiv math.AG. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Witten's free energy F is the generating function of all intersection numbers of ψ-classes on the moduli spaces of stable curves, in all genera. The ψ-class at a marked point is the first Chern class of the line of cotangent vectors there.
 
@@ -8087,7 +8087,7 @@ $$”
 
 **Remember:** Weighting branched sphere covers by 1/\|Aut\| equates combinatorial Hurwitz numbers with Hodge integrals (ELSV).
 
-*Makes the theorem clean to state or prove.* Rank \#6349. MSC 14N10 (Enumerative problems (combinatorial problems) in algebraic geometry), 14H10, 14N35. arXiv math.AG, math.CO. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#9192. MSC 14N10 (Enumerative problems (combinatorial problems) in algebraic geometry), 14H10, 14N35. arXiv math.AG, math.CO. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A simple Hurwitz number h<sub>g; μ</sub> counts branched coverings of ℙ¹ by connected genus-g curves with one specified ramification profile μ = (μ₁, …, μₙ) over ∞ and simple ramifications elsewhere, each cover weighted by 1/\|Aut\|.
 
@@ -8105,7 +8105,7 @@ $$”
 
 **Remember:** Axiomatizing gluing-compatible classes across all M̄<sub>g,n</sub> lets Givental–Teleman reconstruct semisimple theories.
 
-*Makes the theorem clean to state or prove.* Rank \#6366. MSC 14N35 (Gromov-Witten invariants, quantum cohomology, Gopakumar-Vafa invariants, Donaldson-Thomas invariants (algebro-geometric aspects)), 53D45, 14H10. arXiv math.AG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#11340. MSC 14N35 (Gromov-Witten invariants, quantum cohomology, Gopakumar-Vafa invariants, Donaldson-Thomas invariants (algebro-geometric aspects)), 53D45, 14H10. arXiv math.AG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A cohomological field theory on a vector space V with a pairing assigns classes to the moduli spaces of stable curves of every genus. The classes must be symmetric and compatible with the maps that glue curves at nodes. It is semisimple when its genus-zero product is semisimple.
 
@@ -8124,7 +8124,7 @@ $$”
 
 **Remember:** Intersecting the normal cone with a perfect obstruction theory puts curve counts in the expected dimension.
 
-*Makes the theorem clean to state or prove.* Rank \#7271. MSC 14N35 (Gromov-Witten invariants, quantum cohomology, Gopakumar-Vafa invariants, Donaldson-Thomas invariants (algebro-geometric aspects)), 14D23. arXiv math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#12222. MSC 14N35 (Gromov-Witten invariants, quantum cohomology, Gopakumar-Vafa invariants, Donaldson-Thomas invariants (algebro-geometric aspects)), 14D23. arXiv math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Algebraic Gromov–Witten invariants are integrals against the virtual fundamental class of the moduli space of stable maps. This class lives in the expected dimension and is built from a perfect obstruction theory that varies well in families.
 
@@ -8142,7 +8142,7 @@ $$”
 
 **Remember:** Terracini duality turns symmetric Waring rank into double-point interpolation, solved by Alexander–Hirschowitz.
 
-*Makes the theorem clean to state or prove.* Rank \#7283. MSC 14N07 (Secant varieties, tensor rank, varieties of sums of powers), 14C20. arXiv math.AG. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#12994. MSC 14N07 (Secant varieties, tensor rank, varieties of sums of powers), 14C20. arXiv math.AG. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** A homogeneous polynomial of degree d vanishes to order at least 2 at a collection X of k double points in ℙⁿ if both the polynomial and all its first partial derivatives vanish at each point of X, dual via Terracini's lemma to hyperplanes containing tangent spaces of the Veronese variety.
 
@@ -8160,7 +8160,7 @@ $$”
 
 **Remember:** Subtracting universal 1/k³ multiple-cover terms from rational Gromov–Witten invariants yields integer curve counts.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#8464. MSC 14N35 (Gromov-Witten invariants, quantum cohomology, Gopakumar-Vafa invariants, Donaldson-Thomas invariants (algebro-geometric aspects)), 53D45, 14J32. arXiv math.AG, math.SG. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12201. MSC 14N35 (Gromov-Witten invariants, quantum cohomology, Gopakumar-Vafa invariants, Donaldson-Thomas invariants (algebro-geometric aspects)), 53D45, 14J32. arXiv math.AG, math.SG. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Gopakumar–Vafa invariants are defined from Gromov–Witten invariants by removing the known contributions of multiple covers and of ghost handles through one fixed universal formula. In genus zero this is the multiple-cover formula, which gives a degree-k cover of a rigid curve the weight 1/k³.
 
@@ -8178,7 +8178,7 @@ $$”
 
 **Remember:** Blowing up irreducible arrangement flats replaces the braid complement with the smooth moduli space M̄<sub>0,n</sub>.
 
-*True by definition. Confidence: medium.* Rank \#9172. MSC 14N20 (Configurations and arrangements of linear subspaces), 52C35, 14H10. arXiv math.AG, math.CO. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*True by definition. Confidence: medium.* Rank \#12384. MSC 14N20 (Configurations and arrangements of linear subspaces), 52C35, 14H10. arXiv math.AG, math.CO. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Take finitely many hyperplanes through 0 in a complex vector space V, meeting only in 0, and let M be the set of points of the projective space ℙ(V) on none of them. A flat is an intersection of some of the hyperplanes. It is irreducible if the linear forms of the hyperplanes through it cannot be split into two nonempty groups whose spans meet only in 0. The wonderful model of De Concini and Procesi is the closure of the image of M in ℙ(V) times the spaces ℙ(V/G), over the irreducible flats G ≠ 0. Equivalently, blow up ℙ(V) along the irreducible flats in order of dimension, points first.
 
@@ -8196,7 +8196,7 @@ $$”
 
 **Remember:** Summing local 𝔸¹-degrees in GW(k) gives a quadratic Euler count refining 27 complex lines into 15⟨1⟩ + 12⟨−1⟩.
 
-*Makes the theorem clean to state or prove.* Rank \#10614. MSC 14N15 (Classical problems, Schubert calculus), 14F42, 14J26. arXiv math.AG, math.KT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#13219. MSC 14N15 (Classical problems, Schubert calculus), 14F42, 14J26. arXiv math.AG, math.KT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Let k be a field of characteristic not 2, and let ⟨a⟩ be the rank one form axy. Let E be a vector bundle of rank r on a smooth proper variety X of dimension r over k. E is relatively oriented if det E ⊗ ω<sub>X</sub> is the square of a line bundle, where ω<sub>X</sub> is the canonical bundle. Then each isolated zero of a section σ has a local index in the Grothendieck–Witt ring GW(k): the local 𝔸¹-degree of σ in local coordinates, traced down to k when the zero is not a rational point. The Euler number of E is the sum of the local indices. Under a mild condition on sections, which Kass and Wickelgren verify for cubic surfaces, it does not depend on σ. It is the degree of the Euler class of E in the Chow–Witt group of X.
 
@@ -8215,7 +8215,7 @@ $$”
 
 **Remember:** Measuring blowup nefness ε(L; x) = inf (L·C)/mult<sub>x</sub>(C) quantifies local positivity and states Nagata's conjecture.
 
-*Makes the theorem clean to state or prove.* Rank \#10630. MSC 14N30 (Adjunction problems), 14C20. arXiv math.AG. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#12984. MSC 14N30 (Adjunction problems), 14C20. arXiv math.AG. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Seshadri constant ε(L; x) of an ample line bundle L at a smooth point x ∈ X is the supremum of real t ≥ 0 such that π\*L − tE is nef on the blowup π : Bl<sub>x</sub> X → X, equivalently inf<sub>C ∋ x</sub> (L · C) / mult<sub>x</sub>(C) over all curves through x.
 
@@ -8233,7 +8233,7 @@ $$”
 
 **Remember:** Weighting χ(M) by the intrinsic constructible Behrend function shows DT counts depend only on M as a scheme.
 
-*True by definition.* Rank \#12248. MSC 14N35 (Gromov-Witten invariants, quantum cohomology, Gopakumar-Vafa invariants, Donaldson-Thomas invariants (algebro-geometric aspects)), 14B05, 32S55. arXiv math.AG. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#12398. MSC 14N35 (Gromov-Witten invariants, quantum cohomology, Gopakumar-Vafa invariants, Donaldson-Thomas invariants (algebro-geometric aspects)), 14B05, 32S55. arXiv math.AG. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Behrend function ν<sub>M</sub> of a scheme M is an integer-valued constructible function built from M alone. It is the local Euler obstruction of a cycle made from the intrinsic normal cone of M. If M is locally the critical locus of f on a smooth n-dimensional space, then ν<sub>M</sub>(p) = (−1)ⁿ(1 − χ(F<sub>p</sub>)), with F<sub>p</sub> the Milnor fibre of f at p.
 
@@ -8251,7 +8251,7 @@ $$”
 
 **Remember:** Assigning vertex signs to a regular Newton triangulation glues piecewise-linear curves isotopic to real curves.
 
-*True by definition.* Rank \#5646. MSC 14P25 (Topology of real algebraic varieties), 14T90, 14M25. arXiv math.AG, math.CO. Level 4: research. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#10725. MSC 14P25 (Topology of real algebraic varieties), 14T90, 14M25. arXiv math.AG, math.CO. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Combinatorial (Viro) patchworking takes a regular convex triangulation of a Newton polygon Δ together with a sign ± at every lattice vertex, reflects Δ across coordinate axes by parity, and joins edges separating opposite signs into a piecewise-linear curve.
 
@@ -8269,7 +8269,7 @@ $$”
 
 **Remember:** Adding a ball witness R − ‖x‖² removes exponential cross-products in Putinar's Positivstellensatz.
 
-*Rules out counterexamples.* Rank \#8486. MSC 14P10 (Semialgebraic sets and related spaces), 13J30, 90C22. arXiv math.AG, math.OC. Level 4: research. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#13215. MSC 14P10 (Semialgebraic sets and related spaces), 13J30, 90C22. arXiv math.AG, math.OC. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The quadratic module M(g₁, …, g<sub>m</sub>) generated by polynomials gᵢ ∈ ℝ\[x₁,…,xₙ\] consists of sums σ₀ + ∑ σᵢgᵢ with each σᵢ a sum of squares; it is Archimedean if it contains N − ∑ xⱼ² for some constant N &gt; 0.
 
@@ -8287,7 +8287,7 @@ $$”
 
 **Remember:** Weakly completing char-0 lifts of smooth affine 𝔽<sub>q</sub>-varieties yields finite p-adic cohomology for zeta functions.
 
-*Makes the theorem clean to state or prove.* Rank \#7305. MSC 14Q25 (Computational algebraic geometry over arithmetic ground fields), 14F30, 11G25. arXiv math.AG, math.NT. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#11858. MSC 14Q25 (Computational algebraic geometry over arithmetic ground fields), 14F30, 11G25. arXiv math.AG, math.NT. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** Monsky–Washnitzer cohomology lifts a smooth affine variety Spec(A₀) over 𝔽<sub>q</sub> to a smooth ℤ<sub>q</sub>-algebra A, passes to its weak (overconvergent) completion A<sup>†</sup> of power series with linear growth in p-adic valuation, and takes algebraic de Rham cohomology H\*<sub>MW</sub>(A₀) = H\*(Ω\*<sub>A<sup>†</sup></sub> ⊗ ℚ<sub>q</sub>).
 
@@ -8305,7 +8305,7 @@ $$”
 
 **Remember:** Tracking leading module signatures lets F5 discard trivial Koszul syzygies before ever reducing them to zero.
 
-*Rules out counterexamples.* Rank \#9912. MSC 14Q20 (Effectivity, complexity and computational aspects of algebraic geometry), 13P10, 68W30. arXiv cs.SC, math.AC. Level 4: research. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#13165. MSC 14Q20 (Effectivity, complexity and computational aspects of algebraic geometry), 13P10, 68W30. arXiv cs.SC, math.AC. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** In Faugère's F4 and F5 algorithms, F4 reduces batches of S-polynomials simultaneously by sparse Gaussian elimination on Macaulay matrices, while F5 attaches to each derived polynomial a signature recording the leading module term of its representation in the input generators.
 
@@ -8323,7 +8323,7 @@ $$”
 
 **Remember:** One contractible cubic threefold with nontrivial Makar-Limanov invariant exhibits an exotic affine 3-space.
 
-*Rules out counterexamples.* Rank \#9193. MSC 14R05 (Classification of affine varieties), 14R10. arXiv math.AG. Level 4: research. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#13482. MSC 14R05 (Classification of affine varieties), 14R10. arXiv math.AG. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The Koras–Russell cubic threefold is the smooth complex affine hypersurface {x + x²y + z² + t³ = 0} ⊂ ℂ⁴, carrying a hyperbolic ℂ\*-action with a unique fixed point whose quotient matches the tangent-space quotient.
 
@@ -8341,7 +8341,7 @@ $$”
 
 **Remember:** Quantizing polynomials to Weyl algebras Aₙ makes endomorphism surjectivity stably equivalent to Jacobian maps.
 
-*Makes the theorem clean to state or prove.* Rank \#9930. MSC 14R15 (Jacobian problem), 16S32. arXiv math.RA, math.AG. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#7701. MSC 14R15 (Jacobian problem), 16S32. arXiv math.RA, math.AG. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The n-th Weyl algebra Aₙ over a field of characteristic zero is the ring of polynomial differential operators generated by x₁, …, xₙ, ∂₁, …, ∂ₙ with \[∂ᵢ, xⱼ\] = δᵢⱼ. The Dixmier conjecture asks whether every algebra endomorphism of Aₙ is an automorphism.
 
@@ -8359,7 +8359,7 @@ $$”
 
 **Remember:** Twisting (x, y, z) by Δ = xz + y² gives an invertible 𝔸³ map that cannot factor into affine and triangular maps.
 
-*Rules out counterexamples.* Rank \#10647. MSC 14R10 (Affine spaces (automorphisms, embeddings, exotic structures, cancellation problem)), 13F20. arXiv math.AG, math.AC. Level 4: research. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#12545. MSC 14R10 (Affine spaces (automorphisms, embeddings, exotic structures, cancellation problem)), 13F20. arXiv math.AG, math.AC. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Nagata's automorphism of k\[x, y, z\] is φ(x, y, z) = (x − 2Δy − Δ²z, y + Δz, z) where Δ = xz + y²; it is invertible (since Δ is φ-invariant) and becomes tame after adjoining a fourth variable, yet is conjecturally—and provably—wild in three variables.
 
@@ -8377,7 +8377,7 @@ $$”
 
 **Remember:** Affine and triangular maps generate all of Aut(𝔸²) as tame automorphisms but miss Nagata's wild map on 𝔸³.
 
-*Rules out counterexamples.* Rank \#13021. MSC 14R10 (Affine spaces (automorphisms, embeddings, exotic structures, cancellation problem)), 13F20. arXiv math.AG, math.AC. Level 4: research. Mechanism: Build from Canonical Atoms.
+*Rules out counterexamples.* Rank \#13230. MSC 14R10 (Affine spaces (automorphisms, embeddings, exotic structures, cancellation problem)), 13F20. arXiv math.AG, math.AC. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** An automorphism of k\[x₁, …, xₙ\] is elementary if it fixes all variables except one, shifting xᵢ ↦ axᵢ + f(x<sub>j</sub> (j ≠ i)); it is tame if it is a composition of affine and elementary automorphisms, and wild otherwise.
 
@@ -8395,7 +8395,7 @@ $$”
 
 **Remember:** Linear-dependence flats define a matroid whose Bergman fan is the tropical linear space, unlocking Hodge theory.
 
-*True by definition.* Rank \#3731. MSC 14T15 (Combinatorial aspects of tropical varieties), 05B35, 14N20. arXiv math.CO, math.AG. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#540. MSC 14T15 (Combinatorial aspects of tropical varieties), 05B35, 14N20. arXiv math.CO, math.AG. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A matroid abstracts linear independence via its lattice of flats (or circuits); the Bergman fan of a matroid M is the balanced polyhedral fan supported on indicator vectors of chains of flats of M (with weight 1 on every maximal cone).
 
@@ -8413,7 +8413,7 @@ $$”
 
 **Remember:** Non-decreasing demand when other prices rise makes indifference loci unimodular tropical matroid hypersurfaces.
 
-*True by definition.* Rank \#9947. MSC 14T90 (Applications of tropical geometry), 91B26, 52B40. arXiv econ.TH, math.CO. Level 4: research. Mechanism: Test Against Probes.
+*True by definition.* Rank \#11366. MSC 14T90 (Applications of tropical geometry), 91B26, 52B40. arXiv econ.TH, math.CO. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** A valuation function u on bundles of indivisible goods satisfies the gross substitutes (GS) property if raising the prices of some items while holding others fixed never decreases an agent's demand for the unraised items; its indirect utility function u\*(p) = max<sub>S</sub> (u(S) − p·S) is a tropical polynomial.
 
@@ -8431,7 +8431,7 @@ $$”
 
 **Remember:** Taking closures of coordinate valuations gives finite polyhedral shadows whose inverse limit rebuilds X<sup>an</sup>.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12919. MSC 14T20 (Geometric aspects of tropical varieties), 14G22. arXiv math.AG. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12466. MSC 14T20 (Geometric aspects of tropical varieties), 14G22. arXiv math.AG. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** For a subvariety X ⊂ (K\*)ⁿ over a valued field (K, v), its tropicalization Trop(X) is the closure in ℝⁿ of the coordinatewise valuation image (v(x₁), …, v(xₙ)).
 

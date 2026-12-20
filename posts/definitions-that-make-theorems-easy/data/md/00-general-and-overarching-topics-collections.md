@@ -2,7 +2,7 @@
 
 **Remember:** Writing f = O(g) when \|f(x)\| ≤ M g(x) for large x discards constants and tails so growth bounds compose cleanly.
 
-*Makes the theorem clean to state or prove.* Rank \#2250. MSC 00A05 (Mathematics in general), 26A12, 97P20. arXiv math.GM, cs.DS. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#496. MSC 00A05 (Mathematics in general), 26A12, 97P20. arXiv math.GM, cs.DS. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A function f(x) is O(g(x)) as x → ∞ if there exist constants M &gt; 0 and x<sub>0</sub> such that \|f(x)\| ≤ M g(x) for all x ≥ x<sub>0</sub>.
 
@@ -21,7 +21,7 @@
 
 **Remember:** Sorting n items into m &lt; n boxes forces a shared box, turning nonconstructive existence proofs into counting.
 
-*True by definition.* Rank \#2674. MSC 00A07 (Problem books), 05A05. arXiv math.GM, math.CO. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#297. MSC 00A07 (Problem books), 05A05. arXiv math.GM, math.CO. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A pigeonhole partition maps a finite set of n objects into m &lt; n disjoint boxes (equivalently, observes that no injection exists from an n-element set into an m-element set when n &gt; m).
 
@@ -40,7 +40,7 @@
 
 **Remember:** Defining a sum over zero terms as the additive identity 0 makes index splitting and induction base cases uniform.
 
-*Makes the theorem clean to state or prove.* Rank \#4251. MSC 00A05 (Mathematics in general). arXiv math.GM. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#1135. MSC 00A05 (Mathematics in general). arXiv math.GM. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** An empty sum is a summation with zero terms, defined to equal the additive identity 0 (of numbers, vectors, matrices, or polynomials).
 
@@ -58,7 +58,7 @@
 
 **Remember:** Mapping any statement P to \[P\] ∈ {0, 1} moves summation side-conditions into the summand for effortless reindexing.
 
-*Makes the theorem clean to state or prove.* Rank \#5514. MSC 00A05 (Mathematics in general), 05A19. arXiv math.GM, math.CO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#2337. MSC 00A05 (Mathematics in general), 05A19. arXiv math.GM, math.CO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a logical statement P, the Iverson bracket \[P\] equals 1 if P is true and 0 if P is false, with the convention that f(k)\[false\] = 0 even where f(k) is undefined.
 
@@ -77,7 +77,7 @@
 
 **Remember:** Relaxing a straight needle to any curve lets linearity and one circle prove 2ℓ/(πD) with zero calculus.
 
-*Makes the theorem clean to state or prove.* Rank \#6973. MSC 00A09 (Popularization of mathematics), 60D05, 53C65. arXiv math.HO, math.PR. Level 1: early undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#4134. MSC 00A09 (Popularization of mathematics), 60D05, 53C65. arXiv math.HO, math.PR. Level 1: early undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Buffon's noodle replaces the rigid straight needle in Buffon's crossing problem with an arbitrary plane curve of length ℓ tossed randomly onto parallel lines spaced distance D apart.
 
@@ -96,7 +96,7 @@
 
 **Remember:** Assuming a smallest positive integer solution makes any smaller constructed solution an immediate contradiction.
 
-*True by definition.* Rank \#8085. MSC 00A35 (Methodology of mathematics), 11D41. arXiv math.GM, math.NT. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#2488. MSC 00A35 (Methodology of mathematics), 11D41. arXiv math.GM, math.NT. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A proof by infinite descent assigns each hypothetical solution a positive integer size and shows that any solution produces another solution of strictly smaller positive integer size.
 
@@ -115,7 +115,7 @@
 
 **Remember:** Adding heap sizes by carryless binary XOR makes a normal-play Nim position losing if and only if the nim-sum is 0.
 
-*True by definition.* Rank \#8248. MSC 00A08 (Recreational mathematics), 91A46, 97D80. arXiv math.CO, math.HO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1586. MSC 00A08 (Recreational mathematics), 91A46, 97D80. arXiv math.CO, math.HO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The nim-sum x ⊕ y of nonnegative integers is their bitwise exclusive-OR (binary addition without carries, i.e. vector addition over F<sub>2</sub>).
 
@@ -133,7 +133,7 @@
 
 **Remember:** Defining elasticity as d(ln y)/d(ln x) cancels units and turns power laws and revenue optima into constants.
 
-*Makes the theorem clean to state or prove.* Rank \#8450. MSC 00A06 (Mathematics for nonmathematicians (engineering, social sciences, etc.)), 91B02. arXiv econ.GN, math.GM. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#2746. MSC 00A06 (Mathematics for nonmathematicians (engineering, social sciences, etc.)), 91B02. arXiv econ.GN, math.GM. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The elasticity of y with respect to x is the dimensionless logarithmic derivative E<sub>y,x</sub> = (d ln y)/(d ln x) = (x/y)(dy/dx), measuring the percentage change in y per one-percent change in x.
 
@@ -152,7 +152,7 @@
 
 **Remember:** In symmetric games where extra moves never hurt, letting Player 1 steal Player 2's strategy rules out a P2 win.
 
-*True by definition.* Rank \#9116. MSC 00A07 (Problem books), 00A08, 91A46. arXiv math.CO, math.GM. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5212. MSC 00A07 (Problem books), 00A08, 91A46. arXiv math.CO, math.GM. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A strategy-stealing argument applies to a finite, symmetric, two-player perfect-information game in which holding an extra move is never a disadvantage, allowing the first player to play an arbitrary opening move and then follow any hypothetical second-player winning strategy.
 
@@ -171,7 +171,7 @@
 
 **Remember:** Adjoining a vanishing point for each 3D direction makes all parallel lines converge cleanly on the picture plane.
 
-*True by definition.* Rank \#11951. MSC 00A66 (Mathematics and visual arts), 51N15. arXiv math.HO, math.MG. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#3298. MSC 00A66 (Mathematics and visual arts), 51N15. arXiv math.HO, math.MG. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The vanishing point of a 3D direction is the intersection with the image plane of the ray from the observer's eye parallel to that direction.
 
@@ -190,7 +190,7 @@
 
 **Remember:** Identifying octaves mod 12 makes fifths (+7) hit all twelve pitch classes because gcd(7, 12) = 1.
 
-*True by definition.* Rank \#12318. MSC 00A65 (Mathematics and music), 11A07. arXiv math.GM, math.HO. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#3576. MSC 00A65 (Mathematics and music), 11A07. arXiv math.GM, math.HO. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A pitch class is an equivalence class of all musical pitches separated by integer numbers of octaves, represented in 12-tone equal temperament as an element of ℤ/12ℤ.
 
@@ -209,7 +209,7 @@
 
 **Remember:** Coloring a grid alternately black and white forces every domino to cover one of each, blocking imbalanced boards.
 
-*True by definition.* Rank \#12725. MSC 00A08 (Recreational mathematics), 05B45. arXiv math.HO, math.CO. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5066. MSC 00A08 (Recreational mathematics), 05B45. arXiv math.HO, math.CO. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A checkerboard coloring assigns alternating black and white colors to adjacent squares of a rectangular grid so that every 2 × 1 domino covers one black and one white square.
 
@@ -228,7 +228,7 @@
 
 **Remember:** Ordering n-bit strings so consecutive words flip one bit reads off the optimal 2<sup>n</sup> − 1 Tower of Hanoi moves.
 
-*True by definition.* Rank \#12785. MSC 00A08 (Recreational mathematics), 05A05. arXiv math.HO, cs.DM. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#3707. MSC 00A08 (Recreational mathematics), 05A05. arXiv math.HO, cs.DM. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The binary reflected Gray code orders all 2<sup>n</sup> binary strings of length n so that consecutive strings differ in exactly one bit position.
 
@@ -247,7 +247,7 @@
 
 **Remember:** Multiplying tile permutation sign by the blank's checkerboard sign creates an invariant every slide preserves.
 
-*True by definition.* Rank \#13169. MSC 00A08 (Recreational mathematics), 05A05. arXiv math.HO. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2433. MSC 00A08 (Recreational mathematics), 05A05. arXiv math.HO. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The parity invariant of a 15 puzzle board is the product of two signs. The first is the sign of the permutation of the fifteen tiles and the blank. The second is +1 if the blank's square is white on a checkerboard colouring, and −1 if it is black.
 
@@ -268,7 +268,7 @@
 
 **Remember:** Measuring intervals as 1200 log<sub>2</sub>(f<sub>2</sub>/f<sub>1</sub>) cents turns tuning ratios into sums and exposes the Pythagorean comma.
 
-*Makes the theorem clean to state or prove.* Rank \#13279. MSC 00A65 (Mathematics and music). arXiv math.GM, math.HO. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#2312. MSC 00A65 (Mathematics and music). arXiv math.GM, math.HO. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The cent measures the musical interval between frequencies f<sub>1</sub> and f<sub>2</sub> logarithmically as 1200 log<sub>2</sub>(f<sub>2</sub>/f<sub>1</sub>), dividing each octave (ratio 2:1) into 1200 equal additive units.
 
@@ -287,7 +287,7 @@
 
 **Remember:** Counting January and February as months 13 and 14 of the prior year puts leap day last, fixing all month offsets.
 
-*Makes the theorem clean to state or prove.* Rank \#13516. MSC 00A08 (Recreational mathematics), 01A55, 11A07. arXiv math.HO. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#5967. MSC 00A08 (Recreational mathematics), 01A55, 11A07. arXiv math.HO. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The March-based numbering counts March to December as months 3 to 12 of their own year. It counts January and February as months 13 and 14 of the previous year. The adjusted year of a date is the year that this numbering gives it.
 
@@ -305,7 +305,7 @@
 
 **Remember:** A basis of the dimension-exponent nullspace reduces any n-variable law in k base units to n − k Π-groups.
 
-*True by definition.* Rank \#3281. MSC 00A69 (General applied mathematics), 00A79, 97M10. arXiv physics.class-ph, math-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#2087. MSC 00A69 (General applied mathematics), 00A79, 97M10. arXiv physics.class-ph, math-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Given physical variables q<sub>1</sub>, ..., q<sub>n</sub> whose dimensions form an m × n exponent matrix D of rank k, the dimensionless Π-groups are products q<sub>1</sub><sup>a<sub>1</sub></sup> ··· q<sub>n</sub><sup>a<sub>n</sub></sup> corresponding to a basis of the nullspace of D.
 
@@ -324,7 +324,7 @@
 
 **Remember:** Packing time and space into Minkowski four-vectors turns relativistic scattering into invariant dot products.
 
-*Makes the theorem clean to state or prove.* Rank \#3477. MSC 00A79 (Physics), 83A05. arXiv physics.class-ph, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#523. MSC 00A79 (Physics), 83A05. arXiv physics.class-ph, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A four-vector packs a temporal scalar and spatial 3-vector (such as (ct, x) or four-momentum (E/c, p)) into a 4-tuple equipped with the indefinite Minkowski inner product u · v = u<sub>0</sub> v<sub>0</sub> − u<sub>1</sub> v<sub>1</sub> − u<sub>2</sub> v<sub>2</sub> − u<sub>3</sub> v<sub>3</sub>.
 
@@ -343,7 +343,7 @@
 
 **Remember:** Writing vectors as \|ψ⟩ and duals as ⟨φ\| makes inner products, projectors \|ψ⟩⟨φ\|, and basis changes associative.
 
-*Makes the theorem clean to state or prove.* Rank \#3968. MSC 00A79 (Physics), 81Q05, 46C05. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#941. MSC 00A79 (Physics), 81Q05, 46C05. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** Dirac's bra–ket notation denotes Hilbert-space vectors by kets \|ψ⟩, their Riesz-dual linear functionals by bras ⟨φ\|, inner products by brackets ⟨φ\|ψ⟩, and rank-one operators by outer products \|ψ⟩⟨φ\|.
 
@@ -362,7 +362,7 @@
 
 **Remember:** Defining a proof as a syntactically checkable symbol sequence turns theoremhood into a mathematical object.
 
-*True by definition.* Rank \#5204. MSC 00A30 (Philosophy of mathematics), 03F03. arXiv math.LO, math.HO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#750. MSC 00A30 (Philosophy of mathematics), 03F03. arXiv math.LO, math.HO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A formal system specifies a finite alphabet, syntactic formation rules for formulas, a decidable set of axioms, and finite syntactic inference rules; a formal proof is a finite sequence of formulas where each step is an axiom or follows by an inference rule.
 
@@ -381,7 +381,7 @@
 
 **Remember:** Picking one unique canonical representative per equivalence class turns equivalence checking into direct equality.
 
-*True by definition.* Rank \#5878. MSC 00A05 (Mathematics in general), 68W30, 97D20. arXiv math.GM, cs.SC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#283. MSC 00A05 (Mathematics in general), 68W30, 97D20. arXiv math.GM, cs.SC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Given a class of objects with an equivalence relation, a canonical form is a rule selecting one unique representative expression from each equivalence class.
 
@@ -399,7 +399,7 @@
 
 **Remember:** Defining ε<sub>ijk</sub> as permutation sign turns determinants, cross products, and curl formularies into one ε–δ rule.
 
-*Makes the theorem clean to state or prove.* Rank \#6088. MSC 00A22 (Formularies), 15A69, 53A45. arXiv math.GM, math-ph. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#1455. MSC 00A22 (Formularies), 15A69, 53A45. arXiv math.GM, math-ph. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Levi-Civita symbol ε<sub>i<sub>1</sub>…i<sub>n</sub></sub> equals +1 for even permutations of (1, …, n), −1 for odd permutations, and 0 whenever any two indices repeat.
 
@@ -418,7 +418,7 @@
 
 **Remember:** Defining potentials by equilibrium state alone makes their differentials exact and all cyclic integrals zero.
 
-*True by definition.* Rank \#9480. MSC 00A79 (Physics), 80A10. arXiv physics.class-ph, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1761. MSC 00A79 (Physics), 80A10. arXiv physics.class-ph, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A state function is a thermodynamic quantity depending solely on the current equilibrium state of a system (expressed by an exact differential dΦ), rather than on the process path taken to reach it.
 
@@ -437,7 +437,7 @@
 
 **Remember:** Summing implicitly over paired upper and lower indices makes basis-invariant tensor contractions read off directly.
 
-*Makes the theorem clean to state or prove.* Rank \#10359. MSC 00A05 (Mathematics in general), 15A72. arXiv math.GM, math-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#3982. MSC 00A05 (Mathematics in general), 15A72. arXiv math.GM, math-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Einstein summation convention stipulates that an index variable appearing once as a superscript (contravariant) and once as a subscript (covariant) in a single term is implicitly summed over its range.
 
@@ -455,7 +455,7 @@
 
 **Remember:** Attaching a state function that strictly drops in a well-founded order at each iteration proves a loop must halt.
 
-*True by definition.* Rank \#10506. MSC 00A35 (Methodology of mathematics), 68Q60. arXiv math.GM, cs.LO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#7237. MSC 00A35 (Methodology of mathematics), 68Q60. arXiv math.GM, cs.LO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A loop variant (or monovariant) is a function mapping program states into a well-founded ordered set—such as the nonnegative integers—whose value strictly decreases on every iteration of a loop.
 
@@ -474,7 +474,7 @@
 
 **Remember:** Drawing linear equations as weighted digraphs lets Mason's loop formula read off transfer gains directly.
 
-*Makes the theorem clean to state or prove.* Rank \#10686. MSC 00A06 (Mathematics for nonmathematicians (engineering, social sciences, etc.)), 93B10, 05C50. arXiv eess.SY, math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#2959. MSC 00A06 (Mathematics for nonmathematicians (engineering, social sciences, etc.)), 93B10, 05C50. arXiv eess.SY, math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A signal-flow graph represents a linear system x<sub>j</sub> = ∑ a<sub>ij</sub> x<sub>i</sub> as a weighted directed graph whose nodes are system variables, whose edges carry branch gains a<sub>ij</sub>, and whose directed cycles encode feedback loops.
 
@@ -493,7 +493,7 @@
 
 **Remember:** Pairing each uniform draw U with 1 − U stays unbiased while forcing negative covariance on monotone integrands.
 
-*True by definition.* Rank \#10864. MSC 00A72 (General theory of simulation), 65C05. arXiv math.NA, stat.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7753. MSC 00A72 (General theory of simulation), 65C05. arXiv math.NA, stat.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The antithetic variates estimator pairs each uniform draw U \~ Uniform(0, 1) (or symmetric path ε) with its mirror draw 1 − U (or −ε) and averages ½(f(U) + f(1 − U)) across pairs.
 
@@ -512,7 +512,7 @@
 
 **Remember:** Setting universal constants c = ħ = G = 1 removes conversion clutter while dimensions uniquely restore them.
 
-*Makes the theorem clean to state or prove.* Rank \#11755. MSC 00A79 (Physics). arXiv physics.class-ph, hep-th. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#4237. MSC 00A79 (Physics). arXiv physics.class-ph, hep-th. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A system of natural units (such as Planck units) defines base physical units from universal constants—setting c = ħ = G = k<sub>B</sub> = 1—so those constants vanish numerically from physical laws.
 
@@ -530,7 +530,7 @@
 
 **Remember:** Placing one sample per axis-aligned quantile slice guarantees exact 1D stratification in every coordinate at once.
 
-*True by definition.* Rank \#12604. MSC 00A72 (General theory of simulation), 65C05. arXiv stat.CO, math.NA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#6710. MSC 00A72 (General theory of simulation), 65C05. arXiv stat.CO, math.NA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Latin hypercube sample of size M in N dimensions partitions each variable's range into M equiprobable strata and places M points so that each axis-aligned hyperplane stratum contains exactly one point.
 
@@ -548,7 +548,7 @@
 
 **Remember:** Tracking corner twist mod 3, edge flip mod 2, and cubie parity isolates the exact 1/12th solvable cube states.
 
-*True by definition.* Rank \#12969. MSC 00A08 (Recreational mathematics), 20B35. arXiv math.HO, math.GR. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6246. MSC 00A08 (Recreational mathematics), 20B35. arXiv math.HO, math.GR. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Represent each Rubik's Cube assembly by its corner and edge permutations together with corner twist coordinates in ℤ/3ℤ and edge flip coordinates in ℤ/2ℤ relative to solved reference faces.
 
@@ -567,7 +567,7 @@
 
 **Remember:** Inverting a hanging chain reverses pure tension into pure axial compression along the arch with zero bending.
 
-*True by definition.* Rank \#13101. MSC 00A67 (Mathematics and architecture), 74K10. arXiv math.HO, physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4019. MSC 00A67 (Mathematics and architecture), 74K10. arXiv math.HO, physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A catenary arch is an arch whose centerline is the vertical reflection of a catenary y = a cosh(x/a), the equilibrium shape of a uniform flexible chain hanging under gravity.
 
@@ -586,7 +586,7 @@
 
 **Remember:** Weighting each square by σ<sup>d</sup> where σ² + σ = 1 makes every jump non-increasing and caps total weight below row 5.
 
-*True by definition.* Rank \#13369. MSC 00A08 (Recreational mathematics), 05A05. arXiv math.HO, math.CO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#7339. MSC 00A08 (Recreational mathematics), 05A05. arXiv math.HO, math.CO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Assign a target square weight 1 and every other square at Manhattan distance d weight σ<sup>d</sup>, where σ = (√5 − 1)/2 satisfies σ² + σ = 1; a board's score is the sum of weights of its occupied squares.
 
@@ -604,7 +604,7 @@
 
 **Remember:** Defining harmonic bricks (each side divides the next) lets cyclic colorings force box sides to be brick multiples.
 
-*True by definition.* Rank \#13416. MSC 00A08 (Recreational mathematics), 05B45. arXiv math.CO, math.HO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8413. MSC 00A08 (Recreational mathematics), 05B45. arXiv math.CO, math.HO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A d-dimensional rectangular brick with integer sides a<sub>1</sub> ≤ a<sub>2</sub> ≤ ... ≤ a<sub>d</sub> is harmonic if each side length divides the next (a<sub>1</sub> \| a<sub>2</sub> \| ... \| a<sub>d</sub>).
 
@@ -622,7 +622,7 @@
 
 **Remember:** Placing major and minor triads as triangles on the Tonnetz turns single-note chord shifts into edge reflections.
 
-*True by definition.* Rank \#13450. MSC 00A65 (Mathematics and music), 20B35. arXiv math.GM, math.HO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7453. MSC 00A65 (Mathematics and music), 20B35. arXiv math.GM, math.HO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Tonnetz is a triangular lattice whose vertices are pitch classes arranged along perfect fifths and major/minor thirds, so major and minor triads appear as dual upright and inverted triangles.
 
@@ -641,7 +641,7 @@
 
 **Remember:** Sweeping z = xy by two families of straight lines lets doubly curved saddle roofs be framed from straight beams.
 
-*True by definition.* Rank \#13461. MSC 00A67 (Mathematics and architecture), 51N20. arXiv math.MG, math.HO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#3080. MSC 00A67 (Mathematics and architecture), 51N20. arXiv math.MG, math.HO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A surface in ℝ<sup>3</sup> is doubly ruled if through every point of the surface there pass two distinct straight lines lying entirely within the surface.
 
@@ -660,7 +660,7 @@
 
 **Remember:** Distributing k beats across n pulses by Euclid's remainder step builds maximally even rhythms and scales uniquely.
 
-*True by definition.* Rank \#13504. MSC 00A65 (Mathematics and music), 11A05. arXiv math.HO, cs.DM. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#7966. MSC 00A65 (Mathematics and music), 11A05. arXiv math.HO, cs.DM. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A Euclidean rhythm E(k, n) distributes k onsets across n equal time steps by iteratively appending shorter remainder blocks to longer blocks in exact parallel with Euclid's greatest-common-divisor algorithm.
 
@@ -679,7 +679,7 @@
 
 **Remember:** Encoding sestina end-words by the spiral shuffle (6, 1, 5, 2, 4, 3) makes its 6-stanza return a 6-cycle check.
 
-*True by definition.* Rank \#13535. MSC 00A64 (Mathematics and literature), 05A05. arXiv math.HO, math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5678. MSC 00A64 (Mathematics and literature), 05A05. arXiv math.HO, math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The sestina stanza rule (retrogradatio cruciata) permutes n end-words from stanza to stanza by pairing outside-in from the bottom: (1, 2, ..., n) ↦ (n, 1, n − 1, 2, ...); for n = 6, this sends 123456 to 615243.
 
@@ -698,7 +698,7 @@
 
 **Remember:** Defining proofs of P → Q as functions from P-proofs to Q-proofs makes modus ponens trivial and blocks P ∨ ¬P.
 
-*True by definition.* Rank \#7542. MSC 00A30 (Philosophy of mathematics), 03F55. arXiv math.LO, math.HO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#8057. MSC 00A30 (Philosophy of mathematics), 03F55. arXiv math.LO, math.HO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The Brouwer–Heyting–Kolmogorov (BHK) interpretation defines a proof of P ∧ Q as a pair of proofs, of P ∨ Q as a tagged proof of P or Q, of P → Q as a construction converting any proof of P into a proof of Q, and of ¬P as a proof of P → ⊥ (with no proof of ⊥).
 
@@ -717,7 +717,7 @@
 
 **Remember:** Requiring each ANOVA subset term to have zero marginal mean makes output variance split additively across inputs.
 
-*True by definition.* Rank \#7743. MSC 00A71 (General theory of mathematical modeling), 62J10, 65C05. arXiv stat.ME, math.ST. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#6468. MSC 00A71 (General theory of mathematical modeling), 62J10, 65C05. arXiv stat.ME, math.ST. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Hoeffding–Sobol functional ANOVA decomposition writes a square-integrable model Y = f(X<sub>1</sub>, …, X<sub>d</sub>) of independent inputs as f<sub>0</sub> + ∑<sub>i</sub> f<sub>i</sub>(X<sub>i</sub>) + ∑<sub>i&lt;j</sub> f<sub>ij</sub>(X<sub>i</sub>, X<sub>j</sub>) + ⋯, where every term f<sub>S</sub> has zero conditional expectation whenever integrated over any single variable in S.
 
@@ -736,7 +736,7 @@
 
 **Remember:** Drawing tensors as nodes and contractions as wires erases dummy indices and turns trace laws into topology.
 
-*Makes the theorem clean to state or prove.* Rank \#8968. MSC 00A05 (Mathematics in general), 15A69, 18M10. arXiv math.CT, math-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#6441. MSC 00A05 (Mathematics in general), 15A69, 18M10. arXiv math.CT, math-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Penrose graphical notation represents each multilinear tensor as a node with one open wire per covariant or contravariant index, and represents every index contraction by joining two wires together.
 
@@ -755,7 +755,7 @@
 
 **Remember:** Requiring an extended theory to prove no new base-language sentences guarantees ideal objects preserve consistency.
 
-*True by definition.* Rank \#10061. MSC 00A30 (Philosophy of mathematics), 03F03. arXiv math.LO, math.HO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*True by definition.* Rank \#3749. MSC 00A30 (Philosophy of mathematics), 03F03. arXiv math.LO, math.HO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A theory T<sub>2</sub> extending T<sub>1</sub> is a conservative extension of T<sub>1</sub> if every sentence in the language of T<sub>1</sub> that is provable in T<sub>2</sub> is already provable in T<sub>1</sub>.
 
@@ -773,7 +773,7 @@
 
 **Remember:** Matching rules forcing unique inflation into larger copies make any translational period shrink forever.
 
-*True by definition.* Rank \#11349. MSC 00A66 (Mathematics and visual arts), 52C23. arXiv math.MG, math.CO. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5275. MSC 00A66 (Mathematics and visual arts), 52C23. arXiv math.MG, math.CO. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Penrose tiling is a plane tiling by two tile shapes (such as kites and darts or fat and thin rhombi) subject to local matching rules that force every valid tiling to compose uniquely into a larger rescaled Penrose tiling (inflation).
 
@@ -792,7 +792,7 @@
 
 **Remember:** Quotienting chord tuples T<sup>n</sup> by permutations S<sub>n</sub> turns efficient voice leading into orbifold shortest paths.
 
-*Makes the theorem clean to state or prove.* Rank \#13248. MSC 00A65 (Mathematics and music), 57R18. arXiv math.GT, math.HO. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#11847. MSC 00A65 (Mathematics and music), 57R18. arXiv math.GT, math.HO. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The chord space for n-note chords is the orbifold T<sup>n</sup> / S<sub>n</sub> obtained by quotienting the n-torus of ordered pitch classes by the symmetric group S<sub>n</sub> that forgets which voice plays which note.
 
@@ -811,7 +811,7 @@
 
 **Remember:** Treating base dimensions as 1D real vector spaces makes unit changes automatic isomorphisms of quantity arithmetic.
 
-*True by definition.* Rank \#13493. MSC 00A79 (Physics). arXiv math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#11487. MSC 00A79 (Physics). arXiv math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Each base dimension, such as length or time, is a one-dimensional real vector space, and a unit is a basis vector of it. A derived dimension is a list of integer powers of the base dimensions. A quantity of a derived dimension is a number times the product of the base units raised to those powers.
 
@@ -829,7 +829,7 @@
 
 **Remember:** Fixing the computable base system RCA<sub>0</sub> calibrates the exact set-existence axioms equivalent to ordinary theorems.
 
-*Makes the theorem clean to state or prove.* Rank \#8198. MSC 00A30 (Philosophy of mathematics), 03B30. arXiv math.LO, math.HO. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#6572. MSC 00A30 (Philosophy of mathematics), 03B30. arXiv math.LO, math.HO. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** RCA<sub>0</sub> (Recursive Comprehension Axiom) is the fragment of second-order arithmetic combining Robinson arithmetic, Σ<sup>0</sup><sub>1</sub> induction, and Δ<sup>0</sup><sub>1</sub> comprehension, capturing computable sets and functions.
 

@@ -2,7 +2,7 @@
 
 **Remember:** Fourier-transforming difference kernels turns u − k ∗ u = f into pointwise division û = f̂/(1 − k̂).
 
-*True by definition.* Rank \#2079. MSC 45A05 (Linear integral equations), 42A85, 45E10. arXiv math.CA, math.FA. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#200. MSC 45A05 (Linear integral equations), 42A85, 45E10. arXiv math.CA, math.FA. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A translation-invariant linear integral equation on ℝ<sup>n</sup> has kernel K(x,y) = k(x − y), so its integral term is the convolution (k ∗ u)(x) = ∫ k(x − y)u(y) dy.
 
@@ -21,7 +21,7 @@
 
 **Remember:** Keeping u outside the integral as u − λKu = f makes I − λK invertible for small λ, avoiding first-kind blowup.
 
-*Rules out counterexamples.* Rank \#2782. MSC 45A05 (Linear integral equations). arXiv math.CA, math.FA. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Rules out counterexamples.* Rank \#76. MSC 45A05 (Linear integral equations). arXiv math.CA, math.FA. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A linear integral equation of the second kind has the form u(x) − λ∫ K(x,y)u(y) dy = f(x), where the unknown u appears both outside and inside the integral. By contrast, a first-kind equation ∫ K(x,y)u(y) dy = f(x) keeps u solely under the integral sign.
 
@@ -40,7 +40,7 @@
 
 **Remember:** Compressing n nested integrals into ∫ ((x − t)<sup>n−1</sup>/(n−1)!) f dt turns an n-th order ODE into one equation.
 
-*True by definition.* Rank \#4882. MSC 45A05 (Linear integral equations), 45D05, 26A33. arXiv math.CA. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#3073. MSC 45A05 (Linear integral equations), 45D05, 26A33. arXiv math.CA. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Cauchy's repeated-integration kernel is C<sub>n</sub>(x,t) = (x − t)<sup>n−1</sup>/(n − 1)! for t ≤ x, so the n-fold antiderivative (J<sup>n</sup> f)(x) equals the single Volterra integral ∫<sub>a</sub><sup>x</sup> C<sub>n</sub>(x,t)f(t) dt.
 
@@ -59,7 +59,7 @@
 
 **Remember:** Bounding u(t) ≤ α(t) + ∫<sub>a</sub><sup>t</sup> β(s)u(s) ds with β ≥ 0 yields exponential bounds and uniqueness in two lines.
 
-*Makes the theorem clean to state or prove.* Rank \#1194. MSC 45D05 (Volterra integral equations), 34A40, 65L70. arXiv math.CA, math.NA. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#443. MSC 45D05 (Volterra integral equations), 34A40, 65L70. arXiv math.CA, math.NA. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The integral form of Grönwall's inequality considers nonnegative continuous functions u, β and nondecreasing α on \[a,b\] satisfying u(t) ≤ α(t) + ∫<sub>a</sub><sup>t</sup> β(s)u(s) ds.
 
@@ -78,7 +78,7 @@
 
 **Remember:** Rewriting y' = f(t,y) as y(t) = y<sub>0</sub> + ∫<sub>0</sub><sup>t</sup> f(s,y(s)) ds drops derivatives so Picard iteration contracts.
 
-*True by definition.* Rank \#1220. MSC 45D05 (Volterra integral equations), 34A12. arXiv math.CA. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#593. MSC 45D05 (Volterra integral equations), 34A12. arXiv math.CA. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Picard integral operator attached to the initial-value problem y' = f(t,y), y(t<sub>0</sub>) = y<sub>0</sub> is the nonlinear Volterra operator (Ty)(t) = y<sub>0</sub> + ∫<sub>t<sub>0</sub></sub><sup>t</sup> f(s,y(s)) ds acting on continuous functions.
 
@@ -97,7 +97,7 @@
 
 **Remember:** Laplace-transforming causal convolution ∫<sub>0</sub><sup>t</sup> k(t − s)u(s) ds into k̂(s)û(s) solves Volterra algebraically.
 
-*True by definition.* Rank \#1551. MSC 45D05 (Volterra integral equations), 44A10. arXiv math.CA. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#62. MSC 45D05 (Volterra integral equations), 44A10. arXiv math.CA. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The unilateral Laplace transform (ℒu)(s) = ∫<sub>0</sub><sup>∞</sup> e<sup>−st</sup> u(t) dt maps functions of exponential order on \[0,∞) to holomorphic functions on a right half-plane Re(s) &gt; σ<sub>0</sub>.
 
@@ -116,7 +116,7 @@
 
 **Remember:** Integrating u' = f + ∫<sub>0</sub><sup>t</sup> K u ds once and swapping integrals yields a pure second-kind Volterra equation.
 
-*True by definition.* Rank \#12426. MSC 45J05 (Integro-ordinary differential equations), 45D05. arXiv math.CA. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4276. MSC 45J05 (Integro-ordinary differential equations), 45D05. arXiv math.CA. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A linear first-order Volterra integro-differential equation is u'(t) = a(t)u(t) + g(t) + ∫<sub>0</sub><sup>t</sup> K(t,s)u(s) ds with initial value u(0) = u<sub>0</sub>.
 
@@ -134,7 +134,7 @@
 
 **Remember:** Demanding existence, uniqueness, and stability exposes why compact first-kind equations Ku = f are ill-posed.
 
-*True by definition.* Rank \#1603. MSC 45Q05 (Inverse problems for integral equations), 45A05, 65J20. arXiv math.NA, math.FA. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#1691. MSC 45Q05 (Inverse problems for integral equations), 45A05, 65J20. arXiv math.NA, math.FA. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A problem Ku = f between normed spaces is Hadamard well-posed if for every f a solution exists, is unique, and depends continuously on f; failure of any one condition defines an ill-posed problem.
 
@@ -153,7 +153,7 @@
 
 **Remember:** Solving L<sub>x</sub> G(x,s) = δ(x − s) with homogeneous boundary data turns Lu = f directly into u = ∫ G f.
 
-*True by definition.* Rank \#1028. MSC 45A05 (Linear integral equations), 34B27, 47N20. arXiv math.CA, math.AP. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#66. MSC 45A05 (Linear integral equations), 34B27, 47N20. arXiv math.CA, math.AP. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A Green's function G(x,s) for a linear differential operator L with homogeneous boundary conditions on a domain Ω is the impulse response solving L<sub>x</sub> G(x,s) = δ(x − s) and satisfying the boundary conditions in x.
 
@@ -172,7 +172,7 @@
 
 **Remember:** Summing iterated operators ∑ (λK)<sup>n</sup> mirrors the geometric series, inverting I − λK whenever ‖λK‖ &lt; 1.
 
-*True by definition.* Rank \#1393. MSC 45A05 (Linear integral equations), 45B05, 65R20. arXiv math.FA, math.CA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#307. MSC 45A05 (Linear integral equations), 45B05, 65R20. arXiv math.FA, math.CA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Neumann series of a bounded linear operator T on a Banach space is the operator series ∑<sub>n=0</sub><sup>∞</sup> T<sup>n</sup>, where T<sup>0</sup> = I and T<sup>n</sup> acts via the n-fold iterated kernel K<sub>n</sub>(x,y) = ∫ K(x,z)K<sub>n−1</sub>(z,y) dz.
 
@@ -191,7 +191,7 @@
 
 **Remember:** Solving LE = δ on ℝ<sup>n</sup> without boundary conditions turns Lu = f directly into the convolution integral u = E ∗ f.
 
-*True by definition.* Rank \#1782. MSC 45A05 (Linear integral equations), 35E05, 46F10. arXiv math.AP, math.FA. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#317. MSC 45A05 (Linear integral equations), 35E05, 46F10. arXiv math.AP, math.FA. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A fundamental solution of a linear constant-coefficient differential operator L on ℝ<sup>n</sup> is a distribution E satisfying LE = δ<sub>0</sub> in the sense of distributions, with no boundary constraints imposed.
 
@@ -210,7 +210,7 @@
 
 **Remember:** Defining the resolvent R by R − K = λKR solves (I − λK)u = f for every f at once as u = f + λRf.
 
-*True by definition.* Rank \#4237. MSC 45A05 (Linear integral equations), 45B05. arXiv math.CA, math.FA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#3753. MSC 45A05 (Linear integral equations), 45B05. arXiv math.CA, math.FA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a bounded integral operator K and scalar λ, the resolvent kernel R(x,y;λ) is the kernel of the operator R(λ) satisfying R − K = λKR = λRK, equivalently I + λR = (I − λK)<sup>−1</sup>.
 
@@ -229,7 +229,7 @@
 
 **Remember:** The adjoint kernel K\*(x,y) = conj(K(y,x)) makes (I − λK)u = f solvable iff f ⊥ ker(I − conj(λ)K\*).
 
-*True by definition.* Rank \#6957. MSC 45A05 (Linear integral equations), 45B05, 47A05. arXiv math.FA, math.CA. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#2381. MSC 45A05 (Linear integral equations), 45B05, 47A05. arXiv math.FA, math.CA. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The adjoint (Hermitian transpose) of an integral operator (Ku)(x) = ∫ K(x,y)u(y) dy on L<sup>2</sup> is the integral operator (K\*v)(x) = ∫ conj(K(y,x))v(y) dy defined by ⟨Ku, v⟩ = ⟨u, K\*v⟩.
 
@@ -248,7 +248,7 @@
 
 **Remember:** Iterating ψ = ψ<sub>0</sub> + G<sub>0</sub> Vψ in powers of G<sub>0</sub> V solves weak-potential scattering order by order as ∑ (G<sub>0</sub> V)<sup>n</sup> ψ<sub>0</sub>.
 
-*True by definition.* Rank \#8989. MSC 45A05 (Linear integral equations), 81U05. arXiv math-ph, math.AP. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#4370. MSC 45A05 (Linear integral equations), 81U05. arXiv math-ph, math.AP. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Given the free Green's integral operator G<sub>0</sub> and interaction potential V, the Born series is the Neumann expansion ψ = ∑<sub>n=0</sub><sup>∞</sup> (G<sub>0</sub> V)<sup>n</sup> ψ<sub>0</sub> of the scattering integral equation ψ = ψ<sub>0</sub> + G<sub>0</sub> Vψ.
 
@@ -267,7 +267,7 @@
 
 **Remember:** Splitting K = F + S into finite-rank F and small remainder ‖λS‖ &lt; 1 reduces (I − λK)u = f to an r × r matrix.
 
-*True by definition.* Rank \#11307. MSC 45A05 (Linear integral equations), 45B05. arXiv math.CA, math.FA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#6419. MSC 45A05 (Linear integral equations), 45B05. arXiv math.CA, math.FA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A degenerate (separable) kernel has finite rank K(x,y) = ∑<sub>j=1</sub><sup>r</sup> a<sub>j</sub>(x)b<sub>j</sub>(y). In Erhard Schmidt's splitting, a compact kernel is decomposed as K = F + S with F degenerate and ‖λS‖ &lt; 1.
 
@@ -286,7 +286,7 @@
 
 **Remember:** For compact K, I − λK behaves like a square matrix: uniqueness of u − λKu = 0 forces existence for every f.
 
-*Rules out counterexamples.* Rank \#779. MSC 45B05 (Fredholm integral equations), 47B07. arXiv math.FA, math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#661. MSC 45B05 (Fredholm integral equations), 47B07. arXiv math.FA, math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A linear integral operator K on a Banach space is compact if it sends every bounded set into a precompact set (every bounded sequence has a convergent image subsequence).
 
@@ -305,7 +305,7 @@
 
 **Remember:** Inverting Sturm–Liouville by its symmetric Green's kernel turns the ODE eigenproblem into a compact one.
 
-*True by definition.* Rank \#2280. MSC 45C05 (Eigenvalue problems for integral equations), 34B24, 45A05. arXiv math.CA, math.SP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1595. MSC 45C05 (Eigenvalue problems for integral equations), 34B24, 45A05. arXiv math.CA, math.SP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A regular Sturm–Liouville problem −(p(x)u')' + q(x)u = λw(x)u with separated self-adjoint boundary conditions on \[a,b\] is inverted by a real symmetric continuous Green's function G(x,y) into u(x) = λ ∫<sub>a</sub><sup>b</sup> G(x,y)w(y)u(y) dy.
 
@@ -324,7 +324,7 @@
 
 **Remember:** Compactness forces every nonzero spectral point of K to be an isolated finite-multiplicity eigenvalue.
 
-*True by definition.* Rank \#2335. MSC 45C05 (Eigenvalue problems for integral equations), 47A10, 47B07. arXiv math.FA, math.SP. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#3601. MSC 45C05 (Eigenvalue problems for integral equations), 47A10, 47B07. arXiv math.FA, math.SP. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A linear operator K on a Banach space is compact if it sends the unit ball into a relatively compact set; the Riesz–Schauder spectrum classifies every λ ≠ 0 in σ(K) via the Fredholm properties of K − λI.
 
@@ -343,7 +343,7 @@
 
 **Remember:** Hermitian symmetry K(x,y) = conj(K(y,x)) makes eigenvalues real and expands every Tu in orthonormal eigenfunctions.
 
-*True by definition.* Rank \#3509. MSC 45C05 (Eigenvalue problems for integral equations), 45P05. arXiv math.FA, math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4072. MSC 45C05 (Eigenvalue problems for integral equations), 45P05. arXiv math.FA, math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A square-integrable kernel K is Hermitian (symmetric when real) if K(x,y) = conj(K(y,x)) almost everywhere, making its compact integral operator T self-adjoint: ⟨Tu, v⟩ = ⟨u, Tv⟩.
 
@@ -362,7 +362,7 @@
 
 **Remember:** Using ker(K − λI)<sup>m</sup> stabilizes at finite Riesz ascent, isolating Jordan blocks of non-symmetric kernels.
 
-*True by definition.* Rank \#9047. MSC 45C05 (Eigenvalue problems for integral equations), 45B05, 47A10. arXiv math.FA, math.SP. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#3216. MSC 45C05 (Eigenvalue problems for integral equations), 45B05, 47A10. arXiv math.FA, math.SP. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A generalized eigenfunction (root vector) of an integral operator K for eigenvalue λ ≠ 0 is a nonzero vector u satisfying (K − λI)<sup>m</sup> u = 0 for some integer m ≥ 1; the smallest m where ker(K − λI)<sup>m</sup> stops growing is the Riesz ascent.
 
@@ -381,7 +381,7 @@
 
 **Remember:** Integrating only over past times s ≤ t bounds V<sup>n</sup> by (MT)<sup>n</sup>/n!, making u = f + λVu unique for every λ.
 
-*Rules out counterexamples.* Rank \#1824. MSC 45D05 (Volterra integral equations). arXiv math.CA, math.AP. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#1071. MSC 45D05 (Volterra integral equations). arXiv math.CA, math.AP. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A linear Volterra equation of the second kind on \[0,T\] is u(t) = f(t) + λ∫₀ᵗ K(t,s)u(s) ds. The integral at time t uses only past times s ≤ t.
 
@@ -399,7 +399,7 @@
 
 **Remember:** Replacing ds by dα(s) of bounded variation unifies Volterra equations, discrete recursions, and jumps.
 
-*True by definition.* Rank \#7919. MSC 45D05 (Volterra integral equations), 26A42, 39A10. arXiv math.CA. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#3489. MSC 45D05 (Volterra integral equations), 26A42, 39A10. arXiv math.CA. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A linear Volterra–Stieltjes integral equation takes the form u(t) = f(t) + ∫<sub>0</sub><sup>t</sup> K(t,s) u(s) dα(s), where the integrator α has bounded variation and the integral is taken in the Riemann–Stieltjes or Lebesgue–Stieltjes sense.
 
@@ -418,7 +418,7 @@
 
 **Remember:** Transforming u ≤ c + ∫ f w(u) via G(x) = ∫ dx/w(x) separates variables to give u ≤ G<sup>−1</sup>(G(c) + ∫ f).
 
-*Makes the theorem clean to state or prove.* Rank \#9102. MSC 45D05 (Volterra integral equations), 45G10, 34A40. arXiv math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#7844. MSC 45D05 (Volterra integral equations), 45G10, 34A40. arXiv math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For nonnegative continuous u, f and nondecreasing w &gt; 0 on (0,∞) satisfying u(t) ≤ c + ∫<sub>0</sub><sup>t</sup> f(s)w(u(s)) ds, the Bihari–LaSalle transformation introduces the antiderivative G(x) = ∫<sub>x<sub>0</sub></sub><sup>x</sup> dy/w(y).
 
@@ -437,7 +437,7 @@
 
 **Remember:** When K(t,t) ≠ 0 and f(a) = 0, differentiating ∫<sub>a</sub><sup>t</sup> K(t,s)u(s) ds = f(t) yields a unique second-kind equation.
 
-*Rules out counterexamples.* Rank \#12128. MSC 45D05 (Volterra integral equations). arXiv math.CA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#10122. MSC 45D05 (Volterra integral equations). arXiv math.CA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A linear Volterra equation of the first kind ∫<sub>a</sub><sup>t</sup> K(t,s)u(s) ds = f(t) has a nonvanishing diagonal if K(t,t) ≠ 0 for all t ∈ \[a,b\], with compatible initial data f(a) = 0.
 
@@ -455,7 +455,7 @@
 
 **Remember:** Lifting φ to Cauchy integral Φ(z) gives φ = Φ\_+ − Φ\_− and Sφ = Φ\_+ + Φ\_−, algebraicizing singular equations.
 
-*True by definition.* Rank \#2384. MSC 45E05 (Integral equations with kernels of Cauchy type), 30E25. arXiv math.CV, math.CA. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#2859. MSC 45E05 (Integral equations with kernels of Cauchy type), 30E25. arXiv math.CV, math.CA. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For a Hölder density φ on an oriented smooth contour Γ, the sectionally holomorphic Cauchy-type integral is Φ(z) = (1/(2πi))∫\_Γ φ(t)/(t − z) dt for z ∉ Γ, with interior and exterior boundary limits Φ\_+(x) and Φ\_−(x).
 
@@ -474,7 +474,7 @@
 
 **Remember:** Defining I<sup>α</sup> f(x) = (1/Γ(α))∫<sub>a</sub><sup>x</sup> (x−t)<sup>α−1</sup>f(t) dt gives I<sup>α</sup> I<sup>β</sup> = I<sup>α+β</sup>, inverting Abel's equation directly.
 
-*True by definition.* Rank \#5112. MSC 45E10 (Integral equations of the convolution type (Abel, Picard, Toeplitz and Wiener-Hopf type)), 26A33. arXiv math.CA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2567. MSC 45E10 (Integral equations of the convolution type (Abel, Picard, Toeplitz and Wiener-Hopf type)), 26A33. arXiv math.CA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For α &gt; 0 and locally integrable f on \[a,b\], the Riemann–Liouville fractional integral is (I<sup>α</sup> f)(x) = (1/Γ(α))∫<sub>a</sub><sup>x</sup> (x − t)<sup>α−1</sup>f(t) dt, extending Cauchy's n-fold repeated integration formula to real α &gt; 0.
 
@@ -493,7 +493,7 @@
 
 **Remember:** Requiring \|φ(t) − φ(x)\| ≤ C\|t − x\|<sup>α</sup> weakens 1/(t − x) to an integrable singularity, making Cauchy p.v. exist.
 
-*Rules out counterexamples.* Rank \#7978. MSC 45E05 (Integral equations with kernels of Cauchy type), 30E20. arXiv math.CA, math.CV. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#7465. MSC 45E05 (Integral equations with kernels of Cauchy type), 30E20. arXiv math.CA, math.CV. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A density φ on a smooth contour Γ satisfies an α-Hölder condition (0 &lt; α ≤ 1) if \|φ(t) − φ(x)\| ≤ C\|t − x\|<sup>α</sup> for all t, x ∈ Γ.
 
@@ -511,7 +511,7 @@
 
 **Remember:** Expanding axisymmetric mixed data in Bessel kernels J\_ν(kr) reduces disk and crack dual equations to Abel.
 
-*True by definition.* Rank \#9771. MSC 45F10 (Dual, triple, etc., integral and series equations), 44A15, 45E10. arXiv math.CA, math-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#8012. MSC 45F10 (Dual, triple, etc., integral and series equations), 44A15, 45E10. arXiv math.CA, math-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The order-ν Hankel transform (ℋ\_ν f)(k) = ∫<sub>0</sub><sup>∞</sup> f(r) J\_ν(kr) r dr pairs radial functions on (0,∞) with Bessel kernels; a dual integral equation prescribes ∫<sub>0</sub><sup>∞</sup> k<sup>α</sup> A(k) J\_ν(kr) dk on 0 &lt; r &lt; 1 and ∫<sub>0</sub><sup>∞</sup> A(k) J\_ν(kr) dk = 0 on r &gt; 1.
 
@@ -530,7 +530,7 @@
 
 **Remember:** Packing n coupled integral equations into one matrix-kernel operator on L²(\[a,b\], ℂ<sup>n</sup>) lifts Fredholm theory.
 
-*True by definition.* Rank \#13340. MSC 45F05 (Systems of nonsingular linear integral equations), 45B05. arXiv math.FA, math.CA. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#2043. MSC 45F05 (Systems of nonsingular linear integral equations), 45B05. arXiv math.FA, math.CA. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A system of n linear integral equations u<sub>i</sub>(x) − λ∑<sub>j</sub> ∫a<sup>b</sup> K{ij}(x,y)u<sub>j</sub>(y) dy = f<sub>i</sub>(x) is written as u − λKu = f with matrix kernel K(x,y) ∈ ℂ<sup>n×n</sup> on L²(\[a,b\], ℂ<sup>n</sup>), or equivalently as one scalar equation on n disjoint copies of \[a,b\].
 
@@ -548,7 +548,7 @@
 
 **Remember:** A map with d(Tu,Tv) ≤ q d(u,v) (q &lt; 1) on a complete space makes Picard iteration converge geometrically to a root.
 
-*True by definition.* Rank \#3566. MSC 45G10 (Other nonlinear integral equations), 47H10. arXiv math.FA, math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#2931. MSC 45G10 (Other nonlinear integral equations), 47H10. arXiv math.FA, math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A self-map T on a complete metric space (X, d) is a contraction if there exists 0 ≤ q &lt; 1 with d(Tu, Tv) ≤ q d(u, v) for all u, v ∈ X; for a nonlinear integral operator Tu(x) = f(x) + λ∫ K(x,y,u(y)) dy, Lipschitz growth in u gives q = \|λ\|L\|Ω\|.
 
@@ -566,7 +566,7 @@
 
 **Remember:** Invertibility of Fréchet derivative I − D<sub>u</sub> K(u<sub>0</sub>, λ<sub>0</sub>) guarantees a unique smooth solution branch u(λ).
 
-*True by definition.* Rank \#4286. MSC 45G15 (Systems of nonlinear integral equations), 45G10, 47J07. arXiv math.FA, math.CA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#127. MSC 45G15 (Systems of nonlinear integral equations), 45G10, 47J07. arXiv math.FA, math.CA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** For a C<sup>1</sup> parameter-dependent system of nonlinear integral equations F(u, λ) = u − K(u, λ) = 0 on a Banach space, a solution (u<sub>0</sub>, λ<sub>0</sub>) is regular if the Fréchet derivative D<sub>u</sub> F(u<sub>0</sub>, λ<sub>0</sub>) = I − D<sub>u</sub> K(u<sub>0</sub>, λ<sub>0</sub>) is boundedly invertible.
 
@@ -585,7 +585,7 @@
 
 **Remember:** Sub- and supersolutions α ≤ Tα, Tβ ≤ β for monotone integral systems trap minimal and maximal solutions.
 
-*True by definition.* Rank \#8038. MSC 45G15 (Systems of nonlinear integral equations), 45G10, 45M20. arXiv math.FA, math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#8638. MSC 45G15 (Systems of nonlinear integral equations), 45G10, 45M20. arXiv math.FA, math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For an isotone (order-preserving) nonlinear integral system T on a function lattice, a subsolution α satisfies α ≤ Tα and a supersolution β satisfies Tβ ≤ β with α ≤ β.
 
@@ -604,7 +604,7 @@
 
 **Remember:** Gaussian heat kernels satisfy p<sub>t+s</sub> = p<sub>t</sub> ∗ p<sub>s</sub>, smoothing rough data to C<sup>∞</sup> immediately for t &gt; 0.
 
-*True by definition.* Rank \#1428. MSC 45H05 (Integral equations with miscellaneous special kernels), 35K08, 45P05. arXiv math.AP, math.DG. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#376. MSC 45H05 (Integral equations with miscellaneous special kernels), 35K08, 45P05. arXiv math.AP, math.DG. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The heat kernel p<sub>t</sub>(x,y) is the fundamental solution of ∂<sub>t</sub> u − Δu = 0 on a domain or manifold (on ℝ<sup>n</sup>, the Gaussian (4πt)<sup>−n/2</sup> exp(−\|x − y\|<sup>2</sup>/(4t))), generating the solution operator (e<sup>tΔ</sup>u<sub>0</sub>)(x) = ∫ p<sub>t</sub>(x,y)u<sub>0</sub>(y) dy.
 
@@ -623,7 +623,7 @@
 
 **Remember:** Hyperplane integrals Rf(θ,s) match 1D Fourier transforms to 2D slices f̂(ωθ), giving filtered backprojection.
 
-*True by definition.* Rank \#2439. MSC 45H05 (Integral equations with miscellaneous special kernels), 44A12, 45Q05. arXiv math.FA, math.AP. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#620. MSC 45H05 (Integral equations with miscellaneous special kernels), 44A12, 45Q05. arXiv math.FA, math.AP. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Radon transform Rf(θ, s) = ∫<sub>x·θ=s</sub> f(x) dm(x) assigns to each unit direction θ ∈ S<sup>n−1</sup> and offset s ∈ ℝ the integral of f over the hyperplane perpendicular to θ at signed distance s.
 
@@ -642,7 +642,7 @@
 
 **Remember:** Averaging Dirichlet kernels into nonnegative Fejér kernel F<sub>N</sub> ≥ 0 forces uniform Cesàro convergence.
 
-*Rules out counterexamples.* Rank \#5973. MSC 45H05 (Integral equations with miscellaneous special kernels), 42A24, 45P05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#2469. MSC 45H05 (Integral equations with miscellaneous special kernels), 42A24, 45P05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Fejér kernel F<sub>N</sub>(x) = (1/N) ∑<sub>k=0</sub><sup>N−1</sup> D<sub>k</sub>(x) = (1/N)(sin(Nx/2)/sin(x/2))<sup>2</sup> is the Cesàro average of the Dirichlet kernels, giving a nonnegative approximate identity on the circle.
 
@@ -661,7 +661,7 @@
 
 **Remember:** Gaussian convolution W = e<sup>D²</sup> pairs smoothing with formal inverse e<sup>−D²</sup>, exposing backward-heat blowup.
 
-*True by definition.* Rank \#10763. MSC 45H05 (Integral equations with miscellaneous special kernels), 44A15, 45Q05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#7643. MSC 45H05 (Integral equations with miscellaneous special kernels), 44A15, 45Q05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Weierstrass transform of f : ℝ → ℝ is the Gaussian convolution (Wf)(x) = (4π)<sup>−1/2</sup> ∫<sub>−∞</sub><sup>∞</sup> f(y) exp(−(x − y)<sup>2</sup>/4) dy, equivalently the time-1 heat-flow image of f.
 
@@ -680,7 +680,7 @@
 
 **Remember:** When K(λx,λy) = λ<sup>−1</sup>K(x,y), the Mellin transform ∫<sub>0</sub><sup>∞</sup> x<sup>s−1</sup>f(x) dx turns integration into multiplication.
 
-*True by definition.* Rank \#11850. MSC 45H05 (Integral equations with miscellaneous special kernels), 44A15. arXiv math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#2267. MSC 45H05 (Integral equations with miscellaneous special kernels), 44A15. arXiv math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A kernel K on (0,∞)² is homogeneous of degree −1 if K(λx, λy) = λ<sup>−1</sup>K(x,y), so (Ku)(x) = ∫<sub>0</sub><sup>∞</sup> k(x/y) u(y) dy/y is multiplicative convolution with respect to Haar measure dy/y on (0,∞). Its Mellin transform is ℳf(s) = ∫<sub>0</sub><sup>∞</sup> x<sup>s−1</sup>f(x) dx.
 
@@ -698,7 +698,7 @@
 
 **Remember:** Augmenting V(x) with a weighted history integral proves global integro-ODE stability without finding roots.
 
-*True by definition.* Rank \#4339. MSC 45J05 (Integro-ordinary differential equations), 45M10, 34D20. arXiv math.DS, math.OC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5308. MSC 45J05 (Integro-ordinary differential equations), 45M10, 34D20. arXiv math.DS, math.OC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A Lyapunov–Krasovskii functional for a Volterra integro-ODE augments an instantaneous energy V<sub>0</sub>(x(t)) with a nonnegative memory integral, such as V(t) = \|x(t)\| + ∫<sub>0</sub><sup>t</sup> (∫<sub>t</sub><sup>∞</sup> \|K(u,s)\| du)\|x(s)\| ds.
 
@@ -717,7 +717,7 @@
 
 **Remember:** Solving R' = AR + B ∗ R with R(0) = I gives variation of constants x = R x<sub>0</sub> + R ∗ f for every forcing f.
 
-*True by definition.* Rank \#8097. MSC 45J05 (Integro-ordinary differential equations), 45D05, 34A30. arXiv math.CA. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#3979. MSC 45J05 (Integro-ordinary differential equations), 45D05, 34A30. arXiv math.CA. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The differential resolvent R(t) of the linear Volterra integro-ODE x'(t) = Ax(t) + ∫<sub>0</sub><sup>t</sup> B(t − s)x(s) ds + f(t) is the unique matrix solution of R'(t) = AR(t) + ∫<sub>0</sub><sup>t</sup> B(t − s)R(s) ds with R(0) = I.
 
@@ -736,7 +736,7 @@
 
 **Remember:** Dividing S' = −S ∫ A(τ)(−S'(t − τ)) dτ by S integrates directly to threshold R<sub>0</sub> and exact final size.
 
-*True by definition.* Rank \#8144. MSC 45J05 (Integro-ordinary differential equations), 92D30, 45D05. arXiv q-bio.PE, math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#7216. MSC 45J05 (Integro-ordinary differential equations), 92D30, 45D05. arXiv q-bio.PE, math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Kermack–McKendrick age-of-infection model prescribes an infectivity kernel A(τ) ≥ 0 as a function of time τ since infection, yielding the nonlinear integro-ODE S'(t) = −S(t) ∫<sub>0</sub><sup>∞</sup> A(τ) (−S'(t − τ)) dτ for susceptible fraction S(t).
 
@@ -755,7 +755,7 @@
 
 **Remember:** Stress relaxation σ = ∫ G(t − s)ε'(s) ds casts linear viscoelastic memory as a causal Volterra integro-ODE.
 
-*True by definition.* Rank \#9823. MSC 45J05 (Integro-ordinary differential equations), 74D05, 45D05. arXiv math.AP, cond-mat.soft. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#5421. MSC 45J05 (Integro-ordinary differential equations), 74D05, 45D05. arXiv math.AP, cond-mat.soft. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Boltzmann's superposition principle defines stress in a linear viscoelastic material via the hereditary relaxation integral σ(t) = ∫<sub>−∞</sub><sup>t</sup> G(t − s) ε'(s) ds, where the decaying relaxation modulus G encodes fading memory.
 
@@ -774,7 +774,7 @@
 
 **Remember:** Auxiliary stages z<sub>k</sub> = ∫ (t − s)<sup>k</sup> e<sup>−α(t−s)</sup> u ds close Erlang-kernel integro-ODEs as finite ODEs.
 
-*True by definition.* Rank \#10396. MSC 45J05 (Integro-ordinary differential equations), 34A30. arXiv math.CA, math.DS. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#1591. MSC 45J05 (Integro-ordinary differential equations), 34A30. arXiv math.CA, math.DS. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** In the linear chain trick, a Volterra integro-ODE whose memory kernel is a linear combination of Erlang functions K<sub>k</sub>(τ) = (α<sup>k+1</sup>/k!) τ<sup>k</sup> e<sup>−ατ</sup> introduces auxiliary variables z<sub>j</sub>(t) = (K<sub>j</sub> ∗ u)(t) for j = 0, …, k.
 
@@ -793,7 +793,7 @@
 
 **Remember:** Trying e<sup>rt</sup> in a renewal equation yields ∫<sub>0</sub><sup>∞</sup> e<sup>−ra</sup> m(a) da = 1, giving one dominant real growth root r\*.
 
-*True by definition.* Rank \#13162. MSC 45J05 (Integro-ordinary differential equations), 45M05. arXiv math.CA, math.DS. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#11255. MSC 45J05 (Integro-ordinary differential equations), 45M05. arXiv math.CA, math.DS. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a linear age-structured or distributed-delay renewal equation B(t) = ∫<sub>0</sub><sup>∞</sup> B(t − a)ℓ(a)b(a) da with nonnegative net maternity kernel m(a) = ℓ(a)b(a), the Euler–Lotka characteristic equation is ∫<sub>0</sub><sup>∞</sup> e<sup>−ra</sup> m(a) da = 1.
 
@@ -812,7 +812,7 @@
 
 **Remember:** Antisymmetric gain-loss flux ∫ (w(x\|y)p(y) − w(y\|x)p(x)) dy forces d/dt ∫ p = 0 and preserves positivity.
 
-*True by definition.* Rank \#5168. MSC 45K05 (Integro-partial differential equations), 60J27, 82C31. arXiv math.PR, cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#691. MSC 45K05 (Integro-partial differential equations), 60J27, 82C31. arXiv math.PR, cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The continuous-state master (Kolmogorov forward) equation governs probability density p(t,x) via the gain-loss integral ∂<sub>t</sub> p(t,x) = ∫ (w(x\|y)p(t,y) − w(y\|x)p(t,x)) dy with nonnegative transition rate kernel w(x\|y) ≥ 0.
 
@@ -831,7 +831,7 @@
 
 **Remember:** Integrating ∂<sub>t</sub> n + ∂<sub>a</sub> n = −μn along characteristics reduces the birth integral to Lotka's renewal equation.
 
-*True by definition.* Rank \#8189. MSC 45K05 (Integro-partial differential equations), 92D25, 45D05. arXiv q-bio.PE, math.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#8264. MSC 45K05 (Integro-partial differential equations), 92D25, 45D05. arXiv q-bio.PE, math.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The McKendrick–von Foerster model couples the linear age-transport PDE ∂<sub>t</sub> n(a,t) + ∂<sub>a</sub> n(a,t) = −μ(a)n(a,t) to the nonlocal boundary birth integral B(t) = n(0,t) = ∫<sub>0</sub><sup>∞</sup> β(a)n(a,t) da.
 
@@ -850,7 +850,7 @@
 
 **Remember:** Meshing only ∂Ω for boundary integral equations cuts PDE dimension by one and handles exterior domains.
 
-*True by definition.* Rank \#4402. MSC 45L05 (Theoretical approximation of solutions to integral equations), 65N38, 45B05. arXiv math.NA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#4228. MSC 45L05 (Theoretical approximation of solutions to integral equations), 65N38, 45B05. arXiv math.NA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The boundary element method (BEM) applies Galerkin or collocation finite-element bases on a mesh of the boundary ∂Ω to the boundary integral equation representing a linear constant-coefficient PDE on Ω.
 
@@ -869,7 +869,7 @@
 
 **Remember:** Periodicity kills every Euler–Maclaurin endpoint term, giving uniform trapezoidal rules spectral accuracy.
 
-*Makes the theorem clean to state or prove.* Rank \#8239. MSC 45L05 (Theoretical approximation of solutions to integral equations), 65D32, 65R20. arXiv math.NA, math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#3663. MSC 45L05 (Theoretical approximation of solutions to integral equations), 65D32, 65R20. arXiv math.NA, math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Euler–Maclaurin formula expands the error between the uniform N-point trapezoidal sum and the integral ∫<sub>a</sub><sup>b</sup> g(t) dt as a series in h<sup>2k</sup>(g<sup>(2k−1)</sup>(b) − g<sup>(2k−1)</sup>(a)) plus a high-order remainder.
 
@@ -888,7 +888,7 @@
 
 **Remember:** Forcing residual (I − K)u<sub>n</sub> − f orthogonal to V<sub>n</sub> makes ‖u − u<sub>n</sub>‖ ≤ C‖u − P<sub>n</sub> u‖ match best approximation.
 
-*True by definition.* Rank \#9158. MSC 45L05 (Theoretical approximation of solutions to integral equations), 65R20. arXiv math.NA, math.FA. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#7769. MSC 45L05 (Theoretical approximation of solutions to integral equations), 65R20. arXiv math.NA, math.FA. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** Given finite-dimensional subspaces V<sub>n</sub> with orthogonal projections P<sub>n</sub> → I in a Hilbert space, the Galerkin approximation u<sub>n</sub> ∈ V<sub>n</sub> to (I − K)u = f requires ⟨(I − K)u<sub>n</sub> − f, v⟩ = 0 for all v ∈ V<sub>n</sub>, equivalently (I − P<sub>n</sub> K)u<sub>n</sub> = P<sub>n</sub> f.
 
@@ -906,7 +906,7 @@
 
 **Remember:** Strict positivity K(x,y) &gt; 0 forces spectral radius r(K) &gt; 0 to be a simple dominant positive eigenvalue.
 
-*Rules out counterexamples.* Rank \#1868. MSC 45M20 (Positive solutions of integral equations), 45C05, 47B65. arXiv math.FA, math.SP. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#1066. MSC 45M20 (Positive solutions of integral equations), 45C05, 47B65. arXiv math.FA, math.SP. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A continuous kernel K(x,y) on a compact domain is strictly positive if K(x,y) &gt; 0 everywhere (extending the Perron–Frobenius condition for positive matrices to Jentzsch's integral-operator setting).
 
@@ -925,7 +925,7 @@
 
 **Remember:** Chapman–Kolmogorov p<sub>s+t</sub> = ∫ p<sub>s</sub> p<sub>t</sub> makes Markov kernels a semigroup converging exponentially to π.
 
-*True by definition.* Rank \#3616. MSC 45M05 (Asymptotics of solutions to integral equations), 60J05, 45P05. arXiv math.PR, math.DS. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2661. MSC 45M05 (Asymptotics of solutions to integral equations), 60J05, 45P05. arXiv math.PR, math.DS. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Markov transition kernel family p<sub>t</sub>(x, dy) satisfies the Chapman–Kolmogorov integral equation p<sub>s+t</sub>(x, A) = ∫ p<sub>s</sub>(x, dz) p<sub>t</sub>(z, A) with p<sub>t</sub>(x, X) = 1, defining a positive Markov integral semigroup on measures and bounded functions.
 
@@ -944,7 +944,7 @@
 
 **Remember:** Writing arrivals as m(t) = F(t) + ∫<sub>0</sub><sup>t</sup> m(t − s) dF(s) lets Laplace behavior near s = 0 give m(t)/t → 1/μ.
 
-*True by definition.* Rank \#11558. MSC 45M05 (Asymptotics of solutions to integral equations), 60K05. arXiv math.PR, math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#7619. MSC 45M05 (Asymptotics of solutions to integral equations), 60K05. arXiv math.PR, math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The renewal equation for a nonnegative holding-time distribution F with finite mean μ &gt; 0 is the Volterra convolution equation m(t) = F(t) + ∫<sub>0</sub><sup>t</sup> m(t − s) dF(s), where m(t) is the expected count of renewals by time t.
 
@@ -962,7 +962,7 @@
 
 **Remember:** Restricting u − k ∗ u = f to T-periodic functions diagonalizes it into scalar Fourier modes (1 − k̂<sub>n</sub>)u<sub>n</sub> = f<sub>n</sub>.
 
-*True by definition.* Rank \#13291. MSC 45M15 (Periodic solutions of integral equations), 45E10. arXiv math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#388. MSC 45M15 (Periodic solutions of integral equations), 45E10. arXiv math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A T-periodic convolution integral equation u(x) − (1/T)∫<sub>0</sub><sup>T</sup> k(x − y)u(y) dy = f(x) acts on L²(ℝ/Tℤ), where every periodic function expands in the orthogonal Fourier basis e<sup>2πinx/T</sup>.
 
@@ -980,7 +980,7 @@
 
 **Remember:** Requiring ∬ \|K(x,y)\|² dx dy &lt; ∞ makes T a norm limit of finite-rank kernels, proving compactness in two lines.
 
-*True by definition.* Rank \#1909. MSC 45P05 (Integral operators), 45B05. arXiv math.FA, math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#3096. MSC 45P05 (Integral operators), 45B05. arXiv math.FA, math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A measurable kernel K on Ω × Ω is Hilbert–Schmidt if ‖K‖<sub>L²</sub>² = ∬ \|K(x,y)\|² dx dy &lt; ∞, defining the Hilbert–Schmidt integral operator (Tf)(x) = ∫\_Ω K(x,y)f(y) dy on L²(Ω).
 
@@ -998,7 +998,7 @@
 
 **Remember:** Scaling Cesàro integral (1/x)∫<sub>0</sub><sup>x</sup> f dt to ∫<sub>0</sub><sup>1</sup> f(ux) du yields sharp L<sup>p</sup> norm p/(p − 1) by Minkowski.
 
-*True by definition.* Rank \#3676. MSC 45P05 (Integral operators), 26D15, 47G10. arXiv math.CA, math.FA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#2595. MSC 45P05 (Integral operators), 26D15, 47G10. arXiv math.CA, math.FA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Hardy's integral operator on (0,∞) is the homogeneous averaging kernel (Hf)(x) = (1/x) ∫<sub>0</sub><sup>x</sup> f(t) dt, equivalently the multiplicative convolution ∫<sub>0</sub><sup>1</sup> f(ux) du.
 
@@ -1017,7 +1017,7 @@
 
 **Remember:** Shift invariance turns k ∈ L<sup>q</sup> into a bounded convolution operator obeying Young's bound ‖k ∗ u‖<sub>r</sub> ≤ ‖k‖<sub>q</sub> ‖u‖<sub>p</sub>.
 
-*True by definition.* Rank \#8301. MSC 45P05 (Integral operators), 45E10. arXiv math.CA, math.FA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6889. MSC 45P05 (Integral operators), 45E10. arXiv math.CA, math.FA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A convolution integral operator sends u to (k ∗ u)(x) = ∫<sub>ℝ<sup>d</sup></sub> k(x − y)u(y) dy with kernel k ∈ L<sup>q</sup>(ℝ<sup>d</sup>), commuting with all translations of ℝ<sup>d</sup>.
 
@@ -1035,7 +1035,7 @@
 
 **Remember:** Singular-value expansion makes f ∈ ran(K) iff ∑ \|⟨f, v<sub>n</sub>⟩\|²/σ<sub>n</sub>² &lt; ∞, motivating truncated-SVD cutoff.
 
-*True by definition.* Rank \#2994. MSC 45Q05 (Inverse problems for integral equations), 45B05, 65J20. arXiv math.FA, math.NA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#507. MSC 45Q05 (Inverse problems for integral equations), 45B05, 65J20. arXiv math.FA, math.NA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a compact integral operator K with singular system (σ<sub>n</sub>, u<sub>n</sub>, v<sub>n</sub>), Picard's criterion characterizes exact solvability of the first-kind inverse problem Ku = f by the convergence condition ∑<sub>n=1</sub><sup>∞</sup> \|⟨f, v<sub>n</sub>⟩\|<sup>2</sup> / σ<sub>n</sub><sup>2</sup> &lt; ∞ (plus f ⊥ ker K\*).
 
@@ -1054,7 +1054,7 @@
 
 **Remember:** Damping inverse filter 1/k̂ to conj(k̂)/(\|k̂\|² + S<sub>n</sub>/S<sub>u</sub>) minimizes MSE while suppressing high-frequency noise.
 
-*True by definition.* Rank \#7020. MSC 45Q05 (Inverse problems for integral equations), 45E10, 94A12. arXiv math.NA, eess.SP. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#5403. MSC 45Q05 (Inverse problems for integral equations), 45E10, 94A12. arXiv math.NA, eess.SP. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a noisy convolution integral equation y = k ∗ u + n with signal and noise power spectra S<sub>u</sub>(ω) and S<sub>n</sub>(ω), the Wiener deconvolution filter multiplies ŷ(ω) by G(ω) = conj(k̂(ω)) / (\|k̂(ω)\|<sup>2</sup> + S<sub>n</sub>(ω)/S<sub>u</sub>(ω)).
 
@@ -1073,7 +1073,7 @@
 
 **Remember:** Maximizing posterior p(u\|f) ∝ exp(−‖Ku − f‖²/2σ² − Φ(u)) equates Bayesian MAP to variational regularization.
 
-*True by definition.* Rank \#8360. MSC 45Q05 (Inverse problems for integral equations), 62F15, 65J20. arXiv math.ST, math.NA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#2807. MSC 45Q05 (Inverse problems for integral equations), 62F15, 65J20. arXiv math.ST, math.NA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In the Bayesian formulation of Ku + ε = f, placing a prior measure μ<sub>0</sub>(du) ∝ exp(−Φ(u)) on the unknown function u produces a posterior probability measure μ<sup>f</sup> whose maximum a posteriori (MAP) estimator minimizes (1/2σ<sup>2</sup>)‖Ku − f‖<sup>2</sup> + Φ(u).
 
@@ -1092,7 +1092,7 @@
 
 **Remember:** An approximate inverse P with LP = I + R and compact remainder R reduces Lu = f to a Fredholm equation.
 
-*Makes the theorem clean to state or prove.* Rank \#6204. MSC 45A05 (Linear integral equations), 45B05, 35S05. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#8245. MSC 45A05 (Linear integral equations), 45B05, 35S05. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A right parametrix for a linear differential or pseudodifferential operator L is an integral operator P such that LP = I + R, where the remainder R is a compact (or infinitely smoothing) integral operator.
 
@@ -1111,7 +1111,7 @@
 
 **Remember:** Extending det(I + λK) = ∑ λ<sup>n</sup> Tr(Λ<sup>n</sup> K) to trace-class kernels turns eigenvalues into zeros of an entire function.
 
-*True by definition.* Rank \#4638. MSC 45B05 (Fredholm integral equations), 47B10. arXiv math.FA, math.SP. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2276. MSC 45B05 (Fredholm integral equations), 47B10. arXiv math.FA, math.SP. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a trace-class integral operator K on a Hilbert space, the Fredholm determinant is the entire function det(I + λK) = ∑<sub>n=0</sub><sup>∞</sup> λ<sup>n</sup> Tr(Λ<sup>n</sup> K), generalizing the matrix characteristic polynomial to infinite dimensions.
 
@@ -1130,7 +1130,7 @@
 
 **Remember:** Defining σ<sub>ess</sub>(T) where T − λI is not Fredholm makes σ<sub>ess</sub>(T + K) = σ<sub>ess</sub>(T) for every compact K.
 
-*True by definition.* Rank \#5397. MSC 45B05 (Fredholm integral equations), 47A10, 47A53. arXiv math.FA, math.SP. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#2608. MSC 45B05 (Fredholm integral equations), 47A10, 47A53. arXiv math.FA, math.SP. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Fredholm essential spectrum σ<sub>ess</sub>(T) of a bounded operator T is the set of complex numbers λ for which T − λI fails to be a Fredholm operator—equivalently, the spectrum of its coset in the Calkin algebra.
 
@@ -1149,7 +1149,7 @@
 
 **Remember:** Shifting the free resolvent to G<sub>0</sub> = (E − H<sub>0</sub> + i0)<sup>−1</sup> builds outgoing radiation directly into ψ = φ + G<sub>0</sub> V ψ.
 
-*True by definition.* Rank \#12382. MSC 45B05 (Fredholm integral equations), 81U05. arXiv math-ph, math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#9533. MSC 45B05 (Fredholm integral equations), 81U05. arXiv math-ph, math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Lippmann–Schwinger equation for quantum or acoustic scattering by a localized potential V at energy E &gt; 0 is ψ = φ + G<sub>0</sub>(E + i0)Vψ, where φ solves the free equation H<sub>0</sub> φ = Eφ and G<sub>0</sub>(E + i0) has outgoing spherical-wave kernel e<sup>ik\|x−y\|</sup>/(4π\|x − y\|).
 
@@ -1168,7 +1168,7 @@
 
 **Remember:** A rank-r kernel K = ∑ a<sub>j</sub>(x)b<sub>j</sub>(y) kills n &gt; r minors, so Fredholm's determinant is a degree-r polynomial.
 
-*True by definition.* Rank \#12742. MSC 45B05 (Fredholm integral equations). arXiv math.CA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8005. MSC 45B05 (Fredholm integral equations). arXiv math.CA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A kernel K on J×J is separable of rank at most r if K(x,y) = ∑ⱼ₌₁ʳ aⱼ(x)bⱼ(y) for functions aⱼ and bⱼ on J. The Fredholm determinant of I − λK is the power series in λ whose λⁿ coefficient is (−1)ⁿ/n! times the integral of det\[K(xᵢ,xⱼ)\] over Jⁿ.
 
@@ -1186,7 +1186,7 @@
 
 **Remember:** Positive semidefinite sample matrices \[K(x<sub>i</sub>,x<sub>j</sub>)\] force λ<sub>n</sub> ≥ 0, making ∑ λ<sub>n</sub> φ<sub>n</sub>(x)φ<sub>n</sub>(y) converge uniformly.
 
-*Rules out counterexamples.* Rank \#3217. MSC 45C05 (Eigenvalue problems for integral equations), 45P05. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#3337. MSC 45C05 (Eigenvalue problems for integral equations), 45P05. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A continuous symmetric kernel K is positive definite if every matrix \[K(xᵢ,xⱼ)\] at finitely many points is positive semidefinite.
 
@@ -1204,7 +1204,7 @@
 
 **Remember:** Integrating (1/2πi) ∮\_Γ (zI − K)<sup>−1</sup> dz around isolated eigenvalues builds projections for non-normal K.
 
-*True by definition.* Rank \#3902. MSC 45C05 (Eigenvalue problems for integral equations), 47A60, 45B05. arXiv math.FA, math.SP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#5538. MSC 45C05 (Eigenvalue problems for integral equations), 47A60, 45B05. arXiv math.FA, math.SP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a closed contour Γ in the resolvent set enclosing an isolated spectral component σ<sub>0</sub> of a bounded integral operator K, the Riesz spectral projection is P\_Γ = (1/2πi) ∮\_Γ (zI − K)<sup>−1</sup> dz.
 
@@ -1223,7 +1223,7 @@
 
 **Remember:** Defining ‖K‖<sub>S<sub>p</sub></sub> = (∑ s<sub>n</sub><sup>p</sup>)<sup>1/p</sup> unifies trace-class and Hilbert–Schmidt ideals to measure decay.
 
-*True by definition.* Rank \#6255. MSC 45C05 (Eigenvalue problems for integral equations), 47B10, 45P05. arXiv math.FA, math.SP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#7669. MSC 45C05 (Eigenvalue problems for integral equations), 47B10, 45P05. arXiv math.FA, math.SP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For 1 ≤ p &lt; ∞, the Schatten–von Neumann class S<sub>p</sub> consists of compact operators K on a Hilbert space whose singular values s<sub>n</sub>(K) lie in ℓ<sup>p</sup>, equipped with the ideal norm ‖K‖<sub>S<sub>p</sub></sub> = (∑<sub>n</sub> s<sub>n</sub>(K)<sup>p</sup>)<sup>1/p</sup>.
 
@@ -1242,7 +1242,7 @@
 
 **Remember:** Requiring all minors det K(x<sub>i</sub>, y<sub>j</sub>) &gt; 0 makes eigenvalues simple and positive with k − 1 nodal zeros.
 
-*Rules out counterexamples.* Rank \#10019. MSC 45C05 (Eigenvalue problems for integral equations), 45M20, 15B48. arXiv math.FA, math.SP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#9891. MSC 45C05 (Eigenvalue problems for integral equations), 45M20, 15B48. arXiv math.FA, math.SP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A continuous kernel K(x,y) on \[a,b\]<sup>2</sup> is totally positive (an oscillation kernel) if every n × n determinant det\[K(x<sub>i</sub>, y<sub>j</sub>)\]<sub>i,j=1</sub><sup>n</sup> is nonnegative for all ordered tuples x<sub>1</sub> &lt; … &lt; x<sub>n</sub> and y<sub>1</sub> &lt; … &lt; y<sub>n</sub>, and strictly positive on the diagonal.
 
@@ -1261,7 +1261,7 @@
 
 **Remember:** Eigenfunctions of K\*K and KK\* expand any compact kernel as ∑ σ<sub>n</sub> u<sub>n</sub> ⊗ v<sub>n</sub>, even when K has no eigenvalues.
 
-*True by definition.* Rank \#10598. MSC 45C05 (Eigenvalue problems for integral equations), 45P05. arXiv math.FA, math.NA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#8652. MSC 45C05 (Eigenvalue problems for integral equations), 45P05. arXiv math.FA, math.NA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a compact integral operator K between Hilbert spaces, the singular values σ<sub>n</sub> &gt; 0 are the square roots of the nonzero eigenvalues of K\*K, paired with orthonormal Schmidt vectors satisfying Kv<sub>n</sub> = σ<sub>n</sub> u<sub>n</sub> and K\*u<sub>n</sub> = σ<sub>n</sub> v<sub>n</sub>.
 
@@ -1280,7 +1280,7 @@
 
 **Remember:** Requiring (−1)<sup>n</sup> k<sup>(n)</sup> ≥ 0 writes k = ∫ e<sup>−ts</sup> dμ(s) (μ ≥ 0), forcing a nonnegative Volterra resolvent.
 
-*Rules out counterexamples.* Rank \#5451. MSC 45D05 (Volterra integral equations), 44A10, 45M20. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Rules out counterexamples.* Rank \#8147. MSC 45D05 (Volterra integral equations), 44A10, 45M20. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A smooth function k on (0,∞) is completely monotone if (−1)<sup>n</sup> k<sup>(n)</sup>(t) ≥ 0 for all n ≥ 0 and t &gt; 0; by Bernstein's theorem, this holds iff k(t) = ∫<sub>0</sub><sup>∞</sup> e<sup>−st</sup> dμ(s) for a positive Borel measure μ.
 
@@ -1299,7 +1299,7 @@
 
 **Remember:** Summing n-fold causal integrals ∫…∫ h<sub>n</sub> ∏ u(τ<sub>i</sub>) generalizes Taylor series to nonlinear memory systems.
 
-*True by definition.* Rank \#8584. MSC 45D05 (Volterra integral equations), 45G10, 93C10. arXiv math.CA, math.OC. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#8807. MSC 45D05 (Volterra integral equations), 45G10, 93C10. arXiv math.CA, math.OC. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A Volterra series represents a causal nonlinear input-output map y(t) as a functional power series y(t) = h<sub>0</sub> + ∑<sub>n=1</sub><sup>∞</sup> ∫<sub>0</sub><sup>t</sup> ⋯ ∫<sub>0</sub><sup>t</sup> h<sub>n</sub>(t, τ<sub>1</sub>,…,τ<sub>n</sub>) u(τ<sub>1</sub>)⋯u(τ<sub>n</sub>) dτ<sub>1</sub>⋯dτ<sub>n</sub> with symmetric Volterra kernels h<sub>n</sub>.
 
@@ -1318,7 +1318,7 @@
 
 **Remember:** A resolvent r solving r + j ∗ r = j independently of g solves u + j ∗ u = g directly by u = g − r ∗ g.
 
-*True by definition.* Rank \#10969. MSC 45D05 (Volterra integral equations). arXiv math.CA, math.AP. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#9216. MSC 45D05 (Volterra integral equations). arXiv math.CA, math.AP. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Write (j ∗ u)(t) = ∫₀ᵗ j(t − s)u(s) ds. A resolvent kernel for the equation u + j ∗ u = g is a function r with r + j ∗ r = j. It depends on j alone and not on g.
 
@@ -1334,7 +1334,7 @@
 
 **Remember:** Volterra's operator Vf(x) = ∫<sub>0</sub><sup>x</sup> f(y) dy has spectral radius 0 despite V<sup>n</sup> ≠ 0, so σ(V) = {0} with no eigenvalues.
 
-*True by definition.* Rank \#11708. MSC 45D05 (Volterra integral equations), 47G10. arXiv math.FA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#5220. MSC 45D05 (Volterra integral equations), 47G10. arXiv math.FA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Volterra operator on L²(\[0,1\]) is (Vf)(x) = ∫<sub>0</sub><sup>x</sup> f(y) dy, with Hilbert–Schmidt kernel 1<sub>y ≤ x</sub>. A bounded operator is quasinilpotent if its spectral radius ρ(V) = lim ‖V<sup>n‖</sup><sup>1/n</sup> equals 0 while V<sup>n</sup> ≠ 0 for all n.
 
@@ -1352,7 +1352,7 @@
 
 **Remember:** Factoring 1 − k̂(ζ) = K\_+(ζ)K\_−(ζ) into analytic half-planes solves half-line convolutions via Liouville's theorem.
 
-*True by definition.* Rank \#2631. MSC 45E10 (Integral equations of the convolution type (Abel, Picard, Toeplitz and Wiener-Hopf type)), 30E25, 65R20. arXiv math.CA, math.CV. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#3392. MSC 45E10 (Integral equations of the convolution type (Abel, Picard, Toeplitz and Wiener-Hopf type)), 30E25, 65R20. arXiv math.CA, math.CV. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A Wiener–Hopf factorization splits a transformed convolution symbol K(ζ) analytic and nonzero in a strip into K(ζ) = K\_+(ζ)K\_−(ζ), where K\_+ and K\_− are analytic and nonzero in overlapping upper and lower half-planes.
 
@@ -1371,7 +1371,7 @@
 
 **Remember:** For aI + bS on a closed curve, the winding number of (a − b)/(a + b) equals Fredholm index dim ker − dim coker.
 
-*True by definition.* Rank \#6319. MSC 45E05 (Integral equations with kernels of Cauchy type), 47G10. arXiv math.FA, math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8954. MSC 45E05 (Integral equations with kernels of Cauchy type), 47G10. arXiv math.FA, math.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For continuous coefficients a, b on a smooth closed Jordan curve Γ with a ± b nonvanishing, the Noether–Muskhelishvili index of the Cauchy singular integral operator T = aI + bS is the winding number κ = (1/(2π)) Δ\_Γ arg((a − b)/(a + b)).
 
@@ -1390,7 +1390,7 @@
 
 **Remember:** The Hilbert transform multiplies Fourier halves by ±i, so aI + bH is invertible on L²(ℝ) iff a ± ib ≠ 0.
 
-*True by definition.* Rank \#7249. MSC 45E05 (Integral equations with kernels of Cauchy type), 44A15. arXiv math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#3390. MSC 45E05 (Integral equations with kernels of Cauchy type), 44A15. arXiv math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Hilbert transform H on L²(ℝ) multiplies the Fourier transform by −i on positive frequencies and by i on negative frequencies.
 
@@ -1406,7 +1406,7 @@
 
 **Remember:** Subtracting 2f(x)/ε from excised ∫ f(t)/(t − x)² dt gives the exact derivative of the Cauchy principal value.
 
-*True by definition.* Rank \#12595. MSC 45E05 (Integral equations with kernels of Cauchy type), 46F10. arXiv math.CA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#10385. MSC 45E05 (Integral equations with kernels of Cauchy type), 46F10. arXiv math.CA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a smooth density f on \[a,b\] and an interior point x, the Cauchy principal value of ∫ f(t)/(t − x) dt is a limit. It integrates outside (x − ε, x + ε) and lets ε decrease to zero. The Hadamard finite part of ∫ f(t)/(t − x)² dt is the x-derivative of that principal value.
 
@@ -1422,7 +1422,7 @@
 
 **Remember:** In u = r², Ah(v) = ∫<sub>v</sub><sup>∞</sup> h(u)/√(u − v) du satisfies A²h(v) = π∫<sub>v</sub><sup>∞</sup> h, so one differentiation recovers h.
 
-*True by definition.* Rank \#12863. MSC 45E10 (Integral equations of the convolution type (Abel, Picard, Toeplitz and Wiener-Hopf type)), 44A15. arXiv math.CA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#12110. MSC 45E10 (Integral equations of the convolution type (Abel, Picard, Toeplitz and Wiener-Hopf type)), 44A15. arXiv math.CA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Write a radial profile h as a function of the squared radius u = r². Its Abel transform is Ah(v) = ∫ᵥ<sup>∞</sup> h(u)/√(u − v) du, a kernel that depends only on the difference u − v.
 
@@ -1438,7 +1438,7 @@
 
 **Remember:** Kernels k, h on (0,∞) with k ∗ h = 1 give h ∗ (k ∗ f) = 1 ∗ f by associativity, so differentiating recovers f.
 
-*True by definition.* Rank \#13197. MSC 45E10 (Integral equations of the convolution type (Abel, Picard, Toeplitz and Wiener-Hopf type)). arXiv math.CA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#11944. MSC 45E10 (Integral equations of the convolution type (Abel, Picard, Toeplitz and Wiener-Hopf type)). arXiv math.CA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Kernels k and h on (0,∞) form a Sonine pair if k ∗ h = 1 almost everywhere, where (k ∗ h)(t) = ∫₀ᵗ k(t − s)h(s) ds.
 
@@ -1454,7 +1454,7 @@
 
 **Remember:** On (−1,1), finite Hilbert kills 1/√(1 − t²), so fixing total mass ∫ w(t) dt pins down a unique density.
 
-*Rules out counterexamples.* Rank \#13459. MSC 45E05 (Integral equations with kernels of Cauchy type), 42A50. arXiv math.CA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#11898. MSC 45E05 (Integral equations with kernels of Cauchy type), 42A50. arXiv math.CA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The finite Hilbert transform of a density w on (−1,1) is the principal value of ∫ w(t)/(x − t) dt, for x in (−1,1). The mass of w is ∫ w(t) dt over (−1,1).
 
@@ -1470,7 +1470,7 @@
 
 **Remember:** Casting a singular integral system as matrix jump Y\_+ = Y\_- V turns solvability into analytic factorization.
 
-*True by definition.* Rank \#2677. MSC 45F15 (Systems of singular linear integral equations), 30E25, 45E05. arXiv math.CV, math.AP, nlin.SI. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#1954. MSC 45F15 (Systems of singular linear integral equations), 30E25, 45E05. arXiv math.CV, math.AP, nlin.SI. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A matrix Riemann–Hilbert problem on an oriented contour Σ seeks a matrix function Y(z), holomorphic on ℂ \\ Σ with prescribed behavior at infinity, whose boundary limits satisfy the multiplicative jump Y\_+(t) = Y\_-(t)V(t) on Σ.
 
@@ -1489,7 +1489,7 @@
 
 **Remember:** Nonvanishing matrix Fourier symbol det M(ξ) ≠ 0 on S<sup>n−1</sup> makes singular convolution systems invertible.
 
-*True by definition.* Rank \#7306. MSC 45F15 (Systems of singular linear integral equations), 42B20, 45E05. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#10036. MSC 45F15 (Systems of singular linear integral equations), 42B20, 45E05. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A system of singular integral equations of convolution type on ℝ<sup>n</sup> has the form A u + K ∗ u = f where K is a matrix of Calderón–Zygmund principal-value kernels; its symbol is the homogeneous degree-0 matrix multiplier M(ξ) = A + K̂(ξ).
 
@@ -1508,7 +1508,7 @@
 
 **Remember:** Time-ordering T turns iterated Volterra integrals for U = I − i∫ HU into T exp(−i∫ H) with cocycle law.
 
-*True by definition.* Rank \#7364. MSC 45F05 (Systems of nonsingular linear integral equations), 81Q15, 45D05. arXiv math-ph, quant-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3195. MSC 45F05 (Systems of nonsingular linear integral equations), 81Q15, 45D05. arXiv math-ph, quant-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a time-dependent operator or matrix family H(t), the time-ordered product T\[H(t<sub>1</sub>)⋯H(t<sub>n</sub>)\] reorders factors by decreasing time argument, writing the Dyson series for U(t,t<sub>0</sub>) = I − i ∫<sub>t<sub>0</sub></sub><sup>t</sup> H(s)U(s,t<sub>0</sub>) ds as ∑<sub>n=0</sub><sup>∞</sup> ((−i)<sup>n</sup>/n!) ∫⋯∫ T\[H(t<sub>1</sub>)⋯H(t<sub>n</sub>)\] dt<sub>1</sub>⋯dt<sub>n</sub>.
 
@@ -1527,7 +1527,7 @@
 
 **Remember:** Weighted Erdélyi–Kober fractional integrals match mismatched weights to merge dual equations into one.
 
-*True by definition.* Rank \#11002. MSC 45F10 (Dual, triple, etc., integral and series equations), 26A33, 45E10. arXiv math.CA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4735. MSC 45F10 (Dual, triple, etc., integral and series equations), 26A33, 45E10. arXiv math.CA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Erdélyi–Kober fractional integrals generalize Riemann–Liouville operators with power weights, shifting the order ν and radial power α of Hankel and Mellin kernels while preserving support on (0,1) or (1,∞).
 
@@ -1546,7 +1546,7 @@
 
 **Remember:** An Abel ansatz on (0,a) satisfies the exterior dual Hankel condition identically and leaves one Fredholm equation.
 
-*Makes the theorem clean to state or prove.* Rank \#13434. MSC 45F10 (Dual, triple, etc., integral and series equations), 45H05. arXiv math.CA, math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#11207. MSC 45F10 (Dual, triple, etc., integral and series equations), 45H05. arXiv math.CA, math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Dual integral equations pair two distinct integral relations for one transform unknown A(ξ) on complementary intervals, such as ∫<sub>0</sub><sup>∞</sup> w(ξ)A(ξ)J\_ν(rξ) dξ = f(r) for 0 &lt; r &lt; a and ∫<sub>0</sub><sup>∞</sup> A(ξ)J\_ν(rξ) dξ = 0 for r &gt; a, arising from mixed Dirichlet–Neumann boundary conditions.
 
@@ -1564,7 +1564,7 @@
 
 **Remember:** Homotopy-invariant Leray–Schauder degree turns a uniform a priori bound on u = tK(u) into existence.
 
-*True by definition.* Rank \#2724. MSC 45G10 (Other nonlinear integral equations), 47H11, 35A16. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5103. MSC 45G10 (Other nonlinear integral equations), 47H11, 35A16. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Leray–Schauder degree deg(I − K, Ω, 0) is an integer invariant defined for compact nonlinear perturbations of the identity on a bounded open set Ω ⊂ X with no zeros on ∂Ω, constructed by finite-dimensional Brouwer degree approximation.
 
@@ -1583,7 +1583,7 @@
 
 **Remember:** A compact nonlinear integral map with an a priori bound on u = tT(u) has a fixed point with no Lipschitz bound.
 
-*Rules out counterexamples.* Rank \#4695. MSC 45G10 (Other nonlinear integral equations), 47H10. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#6477. MSC 45G10 (Other nonlinear integral equations), 47H10. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A nonlinear integral operator T on a Banach space X is completely continuous (compact) if it is continuous and maps every bounded set into a precompact set (typically verified by Arzelà–Ascoli equicontinuity).
 
@@ -1602,7 +1602,7 @@
 
 **Remember:** Writing u + K f(u) = 0 as Euler–Lagrange of ½‖v‖² + ∫ F(K<sup>1/2</sup>v) proves existence from coercivity.
 
-*True by definition.* Rank \#5504. MSC 45G10 (Other nonlinear integral equations), 49J27, 47J30. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#8879. MSC 45G10 (Other nonlinear integral equations), 49J27, 47J30. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a symmetric positive compact kernel K = A<sup>2</sup> and potential F(x,u) = ∫<sub>0</sub><sup>u</sup> f(x,s) ds, the Hammerstein–Golomb variational functional is E(v) = (1/2)‖v‖<sup>2</sup> + ∫ F(x, (Av)(x)) dx on L<sup>2</sup>.
 
@@ -1621,7 +1621,7 @@
 
 **Remember:** Splitting T = A + B into contraction A and compact B gives fixed points via compact map (I − A)<sup>−1</sup>B.
 
-*Makes the theorem clean to state or prove.* Rank \#7427. MSC 45G05 (Singular nonlinear integral equations), 45G10, 47H10. arXiv math.FA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#11135. MSC 45G05 (Singular nonlinear integral equations), 45G10, 47H10. arXiv math.FA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Krasnosel'skii's sum structure considers an operator T = A + B on a nonempty closed bounded convex subset C of a Banach space where A is a contraction, B is continuous with compact image, and Ax + By ∈ C for all x, y ∈ C.
 
@@ -1640,7 +1640,7 @@
 
 **Remember:** Measurable in (x,y) and continuous in u guarantees nonlinear superposition preserves L<sup>p</sup> continuity.
 
-*Rules out counterexamples.* Rank \#10073. MSC 45G05 (Singular nonlinear integral equations), 45G10, 47H30. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#10286. MSC 45G05 (Singular nonlinear integral equations), 45G10, 47H30. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A nonlinear kernel K(x,y,u) (or integrand f(x,u)) satisfies the Carathéodory condition if it is measurable in the spatial variables for each u and continuous in u for almost every spatial point.
 
@@ -1659,7 +1659,7 @@
 
 **Remember:** Weighting by sup exp(−at)\|u(t)\| with a &gt; L shrinks Volterra's Lipschitz factor to L/a &lt; 1 on any \[0,T\].
 
-*True by definition.* Rank \#11040. MSC 45G10 (Other nonlinear integral equations), 45D05, 47H09. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#9000. MSC 45G10 (Other nonlinear integral equations), 45D05, 47H09. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The exponentially weighted norm of a continuous function u on \[0,T\] is sup exp(−at)\|u(t)\|, with a &gt; 0, which discounts later times. We use it for the map Φ(u)(t) = f(t) + ∫₀ᵗ G(t,s,u(s)) ds.
 
@@ -1677,7 +1677,7 @@
 
 **Remember:** Splitting h = c + ρ(c ∗ h) and coupling closure c = Φ(h) closes fluid correlations as a solvable system.
 
-*True by definition.* Rank \#11080. MSC 45G15 (Systems of nonlinear integral equations), 82B21. arXiv cond-mat.stat-mech, math-ph. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#8496. MSC 45G15 (Systems of nonlinear integral equations), 82B21. arXiv cond-mat.stat-mech, math-ph. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** The Ornstein–Zernike equation defines the direct correlation function c(r) implicitly from the total pair correlation h(r) via h = c + ρ(c ∗ h), which becomes a closed system of nonlinear integral equations when paired with a closure such as Percus–Yevick or hypernetted-chain.
 
@@ -1696,7 +1696,7 @@
 
 **Remember:** Factoring u = K(F(u)) into linear K and pointwise Nemytskii F pairs L<sup>p</sup> growth bounds with K's compactness.
 
-*True by definition.* Rank \#12003. MSC 45G10 (Other nonlinear integral equations), 47H30. arXiv math.FA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#8219. MSC 45G10 (Other nonlinear integral equations), 47H30. arXiv math.FA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Hammerstein integral equation u(x) = ∫\_Ω K(x,y)f(y,u(y)) dy factors as u = K(F(u)), where K is a linear integral operator and (Fu)(y) = f(y,u(y)) is the Nemytskii superposition operator generated by a Carathéodory function f.
 
@@ -1715,7 +1715,7 @@
 
 **Remember:** Rewriting H(μ) = 1 + μH∫ Ψ(t)H(t)/(μ + t) dt in 1/H form yields a monotone contraction on positive functions.
 
-*True by definition.* Rank \#13410. MSC 45G05 (Singular nonlinear integral equations), 45G10. arXiv math.CA, math.NA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#11548. MSC 45G05 (Singular nonlinear integral equations), 45G10. arXiv math.CA, math.NA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Chandrasekhar's H-equation for radiative scattering on \[0,1\] is H(μ) = 1 + μH(μ)∫<sub>0</sub><sup>1</sup> (Ψ(t)/(μ + t))H(t) dt with characteristic function Ψ ≥ 0 satisfying ∫<sub>0</sub><sup>1</sup> Ψ(t) dt ≤ 1/2, rewritten via its reciprocal identity 1/H(μ) = √(1 − 2∫Ψ) + ∫<sub>0</sub><sup>1</sup> (tΨ(t)/(μ + t))H(t) dt.
 
@@ -1734,7 +1734,7 @@
 
 **Remember:** Lifting u + K(F(u)) = 0 to A(u,v) = (F(u) − v, K(v) + u) cancels cross-terms, preserving monotonicity.
 
-*True by definition.* Rank \#13437. MSC 45G10 (Other nonlinear integral equations), 45G15, 47H05. arXiv math.FA. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#11076. MSC 45G10 (Other nonlinear integral equations), 45G15, 47H05. arXiv math.FA. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A map F on a real Hilbert space is monotone if ⟨F(u) − F(w), u − w⟩ ≥ 0 for all u and w. It is strongly monotone with constant η &gt; 0 if the same pairing is at least η‖u − w‖². For maps F and K, let A(u,v) = (F(u) − v, K(v) + u), whose zeros solve u + K(F(u)) = 0.
 
@@ -1752,7 +1752,7 @@
 
 **Remember:** Admissibility ∫ \|ψ̂(ω)\|²/\|ω\| dω &lt; ∞ makes continuous wavelet integrals invertible by their own adjoint.
 
-*Rules out counterexamples.* Rank \#6370. MSC 45H05 (Integral equations with miscellaneous special kernels), 42C40, 45P05. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#4113. MSC 45H05 (Integral equations with miscellaneous special kernels), 42C40, 45P05. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The continuous wavelet transform of f ∈ L<sup>2</sup>(ℝ) with mother wavelet ψ is W\_ψ f(a,b) = \|a\|<sup>−1/2</sup> ∫ f(t) conj(ψ((t − b)/a)) dt; ψ is admissible if C\_ψ = ∫<sub>−∞</sub><sup>∞</sup> \|ψ̂(ω)\|<sup>2</sup> \|ω\|<sup>−1</sup> dω &lt; ∞ (in particular ∫ ψ = 0).
 
@@ -1771,7 +1771,7 @@
 
 **Remember:** Extending ∫ dμ(t)/(t − z) to ℂ \\ ℝ recovers μ directly from imaginary boundary jumps across the cut.
 
-*True by definition.* Rank \#9392. MSC 45H05 (Integral equations with miscellaneous special kernels), 44A15, 30E20. arXiv math.CA, math.CV. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#9154. MSC 45H05 (Integral equations with miscellaneous special kernels), 44A15, 30E20. arXiv math.CA, math.CV. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Stieltjes transform of a measure μ on \[0,∞) is S\_μ(z) = ∫<sub>0</sub><sup>∞</sup> (t − z)<sup>−1</sup> dμ(t) for z ∈ ℂ \\ \[0,∞), which on the negative real axis equals the iterated Laplace transform ℒ(ℒμ).
 
@@ -1790,7 +1790,7 @@
 
 **Remember:** The finite sinc kernel commutes with a Sturm–Liouville ODE, sharing simple prolate spheroidal eigenfunctions.
 
-*True by definition.* Rank \#12038. MSC 45H05 (Integral equations with miscellaneous special kernels), 45C05. arXiv math.CA, math.SP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#12793. MSC 45H05 (Integral equations with miscellaneous special kernels), 45C05. arXiv math.CA, math.SP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The time- and band-limiting integral operator on \[−1,1\] has kernel sin(c(x − y))/(π(x − y)), and commutes with the second-order prolate spheroidal differential operator L<sub>c</sub> u = −((1 − x²)u')' + c²x² u.
 
@@ -1808,7 +1808,7 @@
 
 **Remember:** Integrating against Bessel K<sub>iτ</sub>(kr) turns radial Helmholtz wedge equations into algebraic division in τ.
 
-*True by definition.* Rank \#12414. MSC 45H05 (Integral equations with miscellaneous special kernels), 44A15, 33C10. arXiv math.CA, math-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#10813. MSC 45H05 (Integral equations with miscellaneous special kernels), 44A15, 33C10. arXiv math.CA, math-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Kontorovich–Lebedev transform maps f on (0,∞) to g(τ) = ∫<sub>0</sub><sup>∞</sup> K<sub>iτ</sub>(x) f(x) x<sup>−1</sup> dx using the modified Bessel function of the second kind with purely imaginary index iτ.
 
@@ -1827,7 +1827,7 @@
 
 **Remember:** Interval capacity (b − a)/4 = 1 is the lone critical length where ∫<sub>a</sub><sup>b</sup> ln\|x − t\|y(t) dt = f(x) loses uniqueness.
 
-*Rules out counterexamples.* Rank \#12758. MSC 45H05 (Integral equations with miscellaneous special kernels), 45E05. arXiv math.CA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#12588. MSC 45H05 (Integral equations with miscellaneous special kernels), 45E05. arXiv math.CA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Carleman's integral equation is the first-kind logarithmic equation ∫<sub>a</sub><sup>b</sup> ln\|x − t\| y(t) dt = f(x) on a finite interval \[a,b\], whose logarithmic capacity is (b − a)/4.
 
@@ -1845,7 +1845,7 @@
 
 **Remember:** Putting u' inside Abel integral ^C D<sup>α</sup> u = I<sup>1−α</sup>u' keeps classical u(0) = u<sub>0</sub> and Volterra equivalence.
 
-*True by definition.* Rank \#6421. MSC 45J05 (Integro-ordinary differential equations), 26A33, 34A08. arXiv math.CA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#5305. MSC 45J05 (Integro-ordinary differential equations), 26A33, 34A08. arXiv math.CA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** For 0 &lt; α &lt; 1, the Caputo fractional derivative of u is the singular integro-differential operator (^C D<sup>α</sup> u)(t) = (1/Γ(1 − α)) ∫<sub>0</sub><sup>t</sup> (t − s)<sup>−α</sup> u'(s) ds, differentiating first and integrating fractionally second.
 
@@ -1864,7 +1864,7 @@
 
 **Remember:** Projecting dynamics by P + Q = I eliminates bath variables into an exact Volterra memory integro-ODE.
 
-*True by definition.* Rank \#7496. MSC 45J05 (Integro-ordinary differential equations), 82C05, 45D05. arXiv math-ph, cond-mat.stat-mech. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#9234. MSC 45J05 (Integro-ordinary differential equations), 82C05, 45D05. arXiv math-ph, cond-mat.stat-mech. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Given a linear Liouville evolution ∂<sub>t</sub> u = Lu and an orthogonal projection P onto resolved observables (with Q = I − P), the Mori–Zwanzig identity expands e<sup>tL</sup> via the orthogonal propagator e<sup>tQL</sup> into a closed integro-ODE with memory kernel K(t) = P L e<sup>tQL</sup> Q L P.
 
@@ -1883,7 +1883,7 @@
 
 **Remember:** Matching friction memory γ(t − s) to noise covariance k<sub>B</sub> T γ(\|t − s\|) preserves Gibbs equilibrium.
 
-*True by definition.* Rank \#10127. MSC 45J05 (Integro-ordinary differential equations), 45R05, 82C31. arXiv cond-mat.stat-mech, math.PR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7038. MSC 45J05 (Integro-ordinary differential equations), 45R05, 82C31. arXiv cond-mat.stat-mech, math.PR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The generalized Langevin equation is the stochastic integro-ODE m v'(t) = −∫<sub>0</sub><sup>t</sup> γ(t − s)v(s) ds + F(t) + η(t), where γ is a causal memory friction kernel and η is a stationary Gaussian noise with covariance E\[η(t)η(s)\] = k<sub>B</sub> T γ(\|t − s\|).
 
@@ -1902,7 +1902,7 @@
 
 **Remember:** Elastic collision symmetry in Q(f,f) conserves mass, momentum, energy and forces d/dt ∫ f log f ≤ 0.
 
-*True by definition.* Rank \#1151. MSC 45K05 (Integro-partial differential equations), 35Q20, 82C40. arXiv math.AP, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#368. MSC 45K05 (Integro-partial differential equations), 35Q20, 82C40. arXiv math.AP, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Boltzmann equation ∂<sub>t</sub> f + v·∇x f = Q(f, f) governs phase-space density f(t,x,v) via the bilinear collision integral Q(f,f)(v) = ∫∫ B(v − v\*, σ)(f(v')f(v\_\*') − f(v)f(v\_\*)) dσ dv\_\* over post-collisional velocities conserving momentum and kinetic energy.
 
@@ -1921,7 +1921,7 @@
 
 **Remember:** Coupling transport to Coulomb integral E = −∇(Γ ∗ ρ<sub>f</sub>) preserves all L<sup>p</sup> Casimirs along characteristics.
 
-*True by definition.* Rank \#3966. MSC 45K05 (Integro-partial differential equations), 35Q83, 82D10. arXiv math.AP, physics.plasm-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6353. MSC 45K05 (Integro-partial differential equations), 35Q83, 82D10. arXiv math.AP, physics.plasm-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Vlasov–Poisson integro-PDE evolves phase-space density f(t,x,v) by collisionless transport ∂<sub>t</sub> f + v·∇<sub>x</sub> f + E(t,x)·∇<sub>v</sub> f = 0, where the self-consistent field E(t,x) = c ∫ ((x − y)/\|x − y\|<sup>3</sup>) ρ(t,y) dy is the Newtonian integral of spatial density ρ = ∫ f dv.
 
@@ -1940,7 +1940,7 @@
 
 **Remember:** Adding compensated jump integral ∫ (u(x + y) − u(x) − y u<sub>x</sub>) ν(dy) characterizes Lévy expectations via PIDEs.
 
-*True by definition.* Rank \#7560. MSC 45K05 (Integro-partial differential equations), 60J76, 35R09. arXiv math.PR, q-fin.MF, math.AP. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#5617. MSC 45K05 (Integro-partial differential equations), 60J76, 35R09. arXiv math.PR, q-fin.MF, math.AP. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The infinitesimal generator of a Lévy jump-diffusion adds the nonlocal integral operator ∫\_{ℝ \\ {0}} (u(x + y) − u(x) − 1<sub>\|y\|&lt;1</sub> y·∇u(x)) ν(dy) to a second-order elliptic drift-diffusion operator, producing a partial integro-differential equation (PIDE).
 
@@ -1959,7 +1959,7 @@
 
 **Remember:** Symmetric coagulation kernel K(x,y) = K(y,x) cancels gain and loss to conserve total cluster mass ∫ x c dx.
 
-*True by definition.* Rank \#8643. MSC 45K05 (Integro-partial differential equations), 82C22, 45G10. arXiv math.AP, cond-mat.stat-mech. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8566. MSC 45K05 (Integro-partial differential equations), 82C22, 45G10. arXiv math.AP, cond-mat.stat-mech. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Smoluchowski's coagulation equation ∂<sub>t</sub> c(x,t) = (1/2) ∫<sub>0</sub><sup>x</sup> K(x − y, y)c(x − y,t)c(y,t) dy − c(x,t) ∫<sub>0</sub><sup>∞</sup> K(x,y)c(y,t) dy models cluster-size density c(x,t) merging with symmetric rate kernel K(x,y) = K(y,x) ≥ 0.
 
@@ -1978,7 +1978,7 @@
 
 **Remember:** Defining (−Δ)<sup>s</sup> u = c p.v. ∫ (u(x)−u(y))/\|x−y\|<sup>n+2s</sup> dy yields a coercive nonlocal energy and maximum principle.
 
-*True by definition.* Rank \#10189. MSC 45K05 (Integro-partial differential equations), 35R11, 31C45. arXiv math.AP, math.CA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#5645. MSC 45K05 (Integro-partial differential equations), 35R11, 31C45. arXiv math.AP, math.CA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For 0 &lt; s &lt; 1, the fractional Laplacian on ℝ<sup>n</sup> is the singular integral operator (−Δ)<sup>s</sup> u(x) = c<sub>n,s</sub> p.v. ∫<sub>ℝ<sup>n</sup></sub> (u(x) − u(y))/\|x − y\|<sup>n+2s</sup> dy (equivalently Fourier multiplier \|ξ\|<sup>2s</sup>), generalizing Lévy jump generators.
 
@@ -1996,7 +1996,7 @@
 
 **Remember:** Inverting ray streaming Ω·∇ + σ turns linear neutron transport into a positive integral eigenproblem.
 
-*True by definition.* Rank \#11125. MSC 45K05 (Integro-partial differential equations), 82D75, 45C05. arXiv math.AP, nucl-th. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4965. MSC 45K05 (Integro-partial differential equations), 82D75, 45C05. arXiv math.AP, nucl-th. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The stationary linear neutron transport equation Ω·∇ψ(x,Ω) + σ<sub>t</sub>(x)ψ(x,Ω) = ∫<sub>S<sup>2</sup></sub> σ<sub>s</sub>(x, Ω·Ω')ψ(x,Ω') dΩ' + (1/k) ∫<sub>S<sup>2</sup></sub> νσ<sub>f</sub>(x)ψ(x,Ω') dΩ' balances directional streaming against angular scattering and fission integrals.
 
@@ -2015,7 +2015,7 @@
 
 **Remember:** Replacing ∇·σ by an antisymmetric bond integral over B\_δ(x) keeps continuum mechanics valid across cracks.
 
-*True by definition.* Rank \#11743. MSC 45K05 (Integro-partial differential equations), 74R10, 45P05. arXiv math.AP, math.NA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#10334. MSC 45K05 (Integro-partial differential equations), 74R10, 45P05. arXiv math.AP, math.NA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Peridynamics replaces the spatial stress divergence in elastodynamics with the nonlocal integro-PDE ρ ∂<sub>t</sub><sup>2</sup> u(x,t) = ∫<sub>B\_δ(x)</sub> f(u(x',t) − u(x,t), x' − x) dx' + b(x,t), integrating pairwise bond forces f over a horizon ball of radius δ.
 
@@ -2034,7 +2034,7 @@
 
 **Remember:** Optical depth τ = ∫ α ds integrates ray streaming Ω·∇I + αI, reducing radiative transport to a Fredholm equation.
 
-*True by definition.* Rank \#13105. MSC 45K05 (Integro-partial differential equations), 45B05. arXiv math.AP, math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#3768. MSC 45K05 (Integro-partial differential equations), 45B05. arXiv math.AP, math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In the steady radiative or neutron transport integro-PDE Ω·∇I + αI = S + (σ/4π)∫<sub>S²</sub> I dΩ', the optical depth between points s<sub>1</sub> and s<sub>2</sub> along a ray is τ(s<sub>1</sub>, s<sub>2</sub>) = ∫<sub>s<sub>1</sub></sub><sup>s<sub>2</sub></sup> α(s) ds.
 
@@ -2053,7 +2053,7 @@
 
 **Remember:** Uniform inf-sup stability β &gt; 0 gives quasi-optimal Petrov–Galerkin error for indefinite integral operators.
 
-*Rules out counterexamples.* Rank \#5560. MSC 45L05 (Theoretical approximation of solutions to integral equations), 65R20, 47A05. arXiv math.NA, math.FA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#7878. MSC 45L05 (Theoretical approximation of solutions to integral equations), 65R20, 47A05. arXiv math.NA, math.FA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The Babuška–Nečas (discrete inf-sup) condition for a bilinear form a : U × V → ℂ on distinct trial and test spaces U<sub>h</sub>, V<sub>h</sub> requires inf<sub>0≠u∈U<sub>h</sub></sub> sup<sub>0≠v∈V<sub>h</sub></sub> \|a(u,v)\| / (‖u‖ ‖v‖) ≥ β &gt; 0 uniformly in h.
 
@@ -2072,7 +2072,7 @@
 
 **Remember:** Separating G(x,y) ≈ ∑ c<sub>m</sub>(x)d<sub>m</sub>(y) on well-separated tree clusters cuts dense integral matvecs from O(N²) to O(N).
 
-*True by definition.* Rank \#6485. MSC 45L05 (Theoretical approximation of solutions to integral equations), 65R20, 78M16. arXiv math.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#10268. MSC 45L05 (Theoretical approximation of solutions to integral equations), 65R20, 78M16. arXiv math.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A hierarchical multipole expansion approximates a smooth far-field kernel G(x,y) between well-separated clusters of sources and targets by a p-term degenerate expansion ∑<sub>\|m\|≤p</sub> c<sub>m</sub>(x)d<sub>m</sub>(y) whose error decays exponentially in p.
 
@@ -2090,7 +2090,7 @@
 
 **Remember:** Eigenvalue clustering of I − K at 1 gives GMRES superlinear convergence independent of mesh size N.
 
-*Makes the theorem clean to state or prove.* Rank \#7611. MSC 45L05 (Theoretical approximation of solutions to integral equations), 65F10, 65R20. arXiv math.NA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#6784. MSC 45L05 (Theoretical approximation of solutions to integral equations), 65F10, 65R20. arXiv math.NA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Applied to a discretized second-kind Fredholm equation (I − K<sub>n</sub>)u<sub>n</sub> = f<sub>n</sub>, GMRES finds the unique iterate in the k-th Krylov subspace minimizing the residual ‖(I − K<sub>n</sub>)u<sup>(k)</sup> − f<sub>n</sub>‖<sub>2</sub> = min<sub>p(0)=1</sub> ‖p(I − K<sub>n</sub>)f<sub>n</sub>‖<sub>2</sub>.
 
@@ -2109,7 +2109,7 @@
 
 **Remember:** Quadrature operators K<sub>n</sub> u = ∑ w<sub>j</sub> K(x,t<sub>j</sub>)u(t<sub>j</sub>) are collectively compact, giving stability even as ‖K<sub>n</sub> − K‖ ↛ 0.
 
-*True by definition.* Rank \#9447. MSC 45L05 (Theoretical approximation of solutions to integral equations), 65R20. arXiv math.NA, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#10282. MSC 45L05 (Theoretical approximation of solutions to integral equations), 65R20. arXiv math.NA, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The Nyström method approximates (Ku)(x) = ∫ K(x,y)u(y) dy by a convergent quadrature sum (K<sub>n</sub> u)(x) = ∑j w{nj} K(x, t<sub>nj</sub>) u(t<sub>nj</sub>) and extends the nodal solution continuously via u<sub>n</sub>(x) = f(x) + (K<sub>n</sub> u<sub>n</sub>)(x).
 
@@ -2128,7 +2128,7 @@
 
 **Remember:** Expanding K((1 − z)/h) in z yields discrete weights whose Cauchy product matches the product transform.
 
-*True by definition.* Rank \#12883. MSC 45L05 (Theoretical approximation of solutions to integral equations), 45E10, 65R20. arXiv math.NA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#9059. MSC 45L05 (Theoretical approximation of solutions to integral equations), 45E10, 65R20. arXiv math.NA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Fix a time step h &gt; 0 and a kernel whose Laplace transform K is analytic near 1/h. The convolution quadrature weights of K are the coefficients of the expansion of K((1 − z)/h) in powers of z. The discrete convolution with weights wⱼ sends inputs (gₙ) to the sums ∑ⱼ wⱼgₙ₋ⱼ over 0 ≤ j ≤ n.
 
@@ -2146,7 +2146,7 @@
 
 **Remember:** Nonnegativity dU ≥ 0 turns small-s Laplace behavior Û(s) \~ C s<sup>−ρ</sup> directly into U(t) \~ C t<sup>ρ</sup> / Γ(ρ + 1).
 
-*Rules out counterexamples.* Rank \#4749. MSC 45M05 (Asymptotics of solutions to integral equations), 40E05, 44A10. arXiv math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Rules out counterexamples.* Rank \#6982. MSC 45M05 (Asymptotics of solutions to integral equations), 40E05, 44A10. arXiv math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Hardy–Littlewood–Karamata Tauberian condition imposes a one-sided positivity (or Tauberian) constraint dU(t) ≥ 0 on a cumulative Volterra or renewal solution U(t) whose Laplace–Stieltjes transform behaves asymptotically as s ↓ 0.
 
@@ -2165,7 +2165,7 @@
 
 **Remember:** Bounding induced L<sup>p</sup> gains of causal Volterra blocks proves closed-loop stability whenever γ(H<sub>1</sub>)γ(H<sub>2</sub>) &lt; 1.
 
-*Makes the theorem clean to state or prove.* Rank \#5621. MSC 45M10 (Stability theory for integral equations), 93D25, 45G10. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#8031. MSC 45M10 (Stability theory for integral equations), 93D25, 45G10. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a causal integral operator H on the extended space L<sup>p</sup><sub>e</sub>(0,∞), its L<sup>p-gain</sup> is the smallest constant γ(H) such that ‖(Hu)<sub>T</sub>‖<sub>p</sub> ≤ γ(H)‖u<sub>T</sub>‖<sub>p</sub> + β for every truncation horizon T &gt; 0.
 
@@ -2184,7 +2184,7 @@
 
 **Remember:** Projective metric d<sub>H</sub>(u,v) = log(sup(u/v) sup(v/u)) makes positive kernels contract rays by tanh(Δ/4).
 
-*True by definition.* Rank \#5685. MSC 45M20 (Positive solutions of integral equations), 47H07, 45G10. arXiv math.FA, math.DS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#7839. MSC 45M20 (Positive solutions of integral equations), 47H07, 45G10. arXiv math.FA, math.DS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** On the interior of the positive function cone C\_+, Hilbert's projective metric is d<sub>H</sub>(u, v) = log(M(u/v) M(v/u)), where M(u/v) = sup<sub>x</sub> (u(x)/v(x)), which vanishes iff u is a positive scalar multiple of v.
 
@@ -2203,7 +2203,7 @@
 
 **Remember:** Exponentially decaying stable/unstable projections build an L<sup>1</sup> Green's kernel for unique bounded solutions.
 
-*True by definition.* Rank \#6551. MSC 45M10 (Stability theory for integral equations), 34D09, 45J05. arXiv math.DS, math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5354. MSC 45M10 (Stability theory for integral equations), 34D09, 45J05. arXiv math.DS, math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A linear non-autonomous evolution family Φ(t,s) has an exponential dichotomy on ℝ if there exist projections P(t) with Φ(t,s)P(s) = P(t)Φ(t,s) such that ‖Φ(t,s)P(s)‖ ≤ K e<sup>−α(t−s)</sup> for t ≥ s and ‖Φ(t,s)(I − P(s))‖ ≤ K e<sup>−α(s−t)</sup> for t ≤ s.
 
@@ -2222,7 +2222,7 @@
 
 **Remember:** Slow variation L(cx)/L(x) → 1 pulls L(x) outside integrals so heavy-tailed kernels scale like pure powers.
 
-*True by definition.* Rank \#8706. MSC 45M05 (Asymptotics of solutions to integral equations), 26A12, 45D05. arXiv math.CA, math.PR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9435. MSC 45M05 (Asymptotics of solutions to integral equations), 26A12, 45D05. arXiv math.CA, math.PR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A positive measurable function L on (0,∞) is slowly varying at infinity if L(cx)/L(x) → 1 as x → ∞ for every c &gt; 0; a regularly varying function of index ρ has the form x<sup>ρ</sup> L(x).
 
@@ -2241,7 +2241,7 @@
 
 **Remember:** Relatively dense ε-almost periods make AP(ℝ) closed under L<sup>1</sup> convolution, solving quasi-periodic equations.
 
-*True by definition.* Rank \#8771. MSC 45M15 (Periodic solutions of integral equations), 42A75, 39A24. arXiv math.CA, math.DS. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#8063. MSC 45M15 (Periodic solutions of integral equations), 42A75, 39A24. arXiv math.CA, math.DS. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A continuous function f : ℝ → ℂ is Bohr almost periodic (f ∈ AP(ℝ)) if for every ε &gt; 0 there exists L &gt; 0 such that every interval of length L contains an ε-almost period τ with sup<sub>t</sub> \|f(t + τ) − f(t)\| &lt; ε.
 
@@ -2260,7 +2260,7 @@
 
 **Remember:** A nonnegative compact kernel preserves cone P = {u ≥ 0}, forcing r(T) &gt; 0 to have a positive eigenfunction.
 
-*True by definition.* Rank \#9500. MSC 45M20 (Positive solutions of integral equations), 45C05. arXiv math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#12632. MSC 45M20 (Positive solutions of integral equations), 45C05. arXiv math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** On a Banach space of functions with total convex cone P = {u ≥ 0}, an integral operator T with kernel K(x,y) ≥ 0 is positive because T(P) ⊂ P.
 
@@ -2279,7 +2279,7 @@
 
 **Remember:** For k ∈ L¹(0,∞), Volterra resolvent r lies in L¹(0,∞) iff 1 + k̂(s) ≠ 0 on Re(s) ≥ 0, giving global L<sup>p</sup> decay.
 
-*Rules out counterexamples.* Rank \#11177. MSC 45M05 (Asymptotics of solutions to integral equations), 45D05. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Rules out counterexamples.* Rank \#11559. MSC 45M05 (Asymptotics of solutions to integral equations), 45D05. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a causal convolution kernel k ∈ L¹(0,∞) in u + k ∗ u = f, the Paley–Wiener condition requires its Laplace transform to satisfy 1 + k̂(s) ≠ 0 for every complex s with Re(s) ≥ 0.
 
@@ -2298,7 +2298,7 @@
 
 **Remember:** A positive-type kernel (Re k̂(iω) ≥ 0) makes ∫ g(u)(k∗g(u)) dt ≥ 0, turning potential energy into a Lyapunov bound.
 
-*True by definition.* Rank \#12907. MSC 45M10 (Stability theory for integral equations), 45J05. arXiv math.CA, math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#10809. MSC 45M10 (Stability theory for integral equations), 45J05. arXiv math.CA, math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** An even continuous kernel k on ℝ is positive-definite (of positive type on \[0,∞)) if ∫<sub>0</sub><sup>T</sup> v(t)(k ∗ v)(t) dt ≥ 0 for all continuous v and T &gt; 0, equivalent by Bochner's theorem to having a nonnegative Fourier transform.
 
@@ -2317,7 +2317,7 @@
 
 **Remember:** Defining mild solutions via u(t) = T(t)u<sub>0</sub> + ∫<sub>0</sub><sup>t</sup> T(t−s)f(s,u) ds replaces unbounded A with bounded semigroups.
 
-*Makes the theorem clean to state or prove.* Rank \#5747. MSC 45N05 (Abstract integral equations, integral equations in abstract spaces), 47D06. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#9666. MSC 45N05 (Abstract integral equations, integral equations in abstract spaces), 47D06. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** When A generates a strongly continuous semigroup (C<sub>0</sub>-semigroup) T(t) on a Banach space X, a mild solution of u' = Au + f(t,u), u(0) = u<sub>0</sub> is a continuous function solving the abstract Volterra equation u(t) = T(t)u<sub>0</sub> + ∫<sub>0</sub><sup>t</sup> T(t − s)f(s,u(s)) ds.
 
@@ -2335,7 +2335,7 @@
 
 **Remember:** Uniform integrability rules out mass spikes, giving Dunford–Pettis weak L<sup>1</sup> compactness for integral equations.
 
-*Rules out counterexamples.* Rank \#5798. MSC 45N05 (Abstract integral equations, integral equations in abstract spaces), 46E30, 45G10. arXiv math.FA, math.PR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#2294. MSC 45N05 (Abstract integral equations, integral equations in abstract spaces), 46E30, 45G10. arXiv math.FA, math.PR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A bounded family ℱ ⊂ L<sup>1</sup>(Ω) is uniformly integrable (equi-integrable) if sup<sub>f∈ℱ</sub> ∫<sub>\|f\|&gt;M</sub> \|f\| dμ → 0 as M → ∞ (equivalently, uniformly small integrals over small-measure sets plus tightness).
 
@@ -2354,7 +2354,7 @@
 
 **Remember:** Requiring ‖(I − λA)x − (I − λA)y‖ ≥ ‖x − y‖ makes nonlinear resolvents contractions generating Volterra flows.
 
-*True by definition.* Rank \#6612. MSC 45N05 (Abstract integral equations, integral equations in abstract spaces), 47H06, 47H20. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#7909. MSC 45N05 (Abstract integral equations, integral equations in abstract spaces), 47H06, 47H20. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** An operator A (possibly nonlinear or multivalued) on a Banach space X is dissipative (equivalently −A is accretive) if ‖(x − y) − λ(Ax − Ay)‖ ≥ ‖x − y‖ for all λ &gt; 0, and m-dissipative if ran(I − λA) = X.
 
@@ -2373,7 +2373,7 @@
 
 **Remember:** Interpolated spaces X\_α between X and D(A) give ‖T(t)‖<sub>X→X\_α</sub> ≤ C t<sup>−α</sup>, making singular Duhamel converge.
 
-*True by definition.* Rank \#6662. MSC 45N05 (Abstract integral equations, integral equations in abstract spaces), 46B70, 47D06. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#6787. MSC 45N05 (Abstract integral equations, integral equations in abstract spaces), 46B70, 47D06. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Given a Banach space X and the domain D(A) of a sectorial generator A, real or complex interpolation spaces X\_α = (X, D(A))<sub>α,p</sub> (0 &lt; α &lt; 1) sit strictly between D(A) and X with norm interpolation ‖u‖<sub>X\_α</sub> ≤ C ‖u‖<sub>X</sub><sup>1−α</sup> ‖u‖<sub>D(A)</sub><sup>α</sup>.
 
@@ -2392,7 +2392,7 @@
 
 **Remember:** Infimal cover diameter α(B) makes α(TB) ≤ k α(B) (k &lt; 1) shrink iterates to a compact core with a fixed point.
 
-*True by definition.* Rank \#7670. MSC 45N05 (Abstract integral equations, integral equations in abstract spaces), 47H08, 47H10. arXiv math.FA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#9808. MSC 45N05 (Abstract integral equations, integral equations in abstract spaces), 47H08, 47H10. arXiv math.FA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The Kuratowski measure of noncompactness α(B) of a bounded set B in a Banach space is the infimum of d &gt; 0 such that B can be covered by finitely many sets of diameter ≤ d; T is k-set-contractive (condensing) if α(T(B)) ≤ k α(B) with k &lt; 1.
 
@@ -2411,7 +2411,7 @@
 
 **Remember:** Defining ∫ f by ⟨x\*, ∫ f⟩ = ∫ ⟨x\*, f⟩ solves abstract integral equations in weakly compact Banach spaces.
 
-*True by definition.* Rank \#8829. MSC 45N05 (Abstract integral equations, integral equations in abstract spaces), 46G10, 28B05. arXiv math.FA. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#8628. MSC 45N05 (Abstract integral equations, integral equations in abstract spaces), 46G10, 28B05. arXiv math.FA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A weakly measurable function f : Ω → X into a Banach space X is Pettis integrable if for every measurable E ⊂ Ω there exists an element x<sub>E</sub> ∈ X satisfying ⟨x\*, x<sub>E</sub>⟩ = ∫<sub>E</sub> ⟨x\*, f(t)⟩ dμ(t) for every dual functional x\* ∈ X\*.
 
@@ -2430,7 +2430,7 @@
 
 **Remember:** Two-parameter cocycles U(t, r)U(r, s) = U(t, s) generalize Duhamel integrals to time-varying generators.
 
-*True by definition.* Rank \#9552. MSC 45N05 (Abstract integral equations, integral equations in abstract spaces), 47D06, 34G10. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#6210. MSC 45N05 (Abstract integral equations, integral equations in abstract spaces), 47D06, 34G10. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An evolution family (propagator) on a Banach space X is a strongly continuous two-parameter family of bounded operators U(t, s) (t ≥ s) satisfying U(s, s) = I and the cocycle identity U(t, r)U(r, s) = U(t, s).
 
@@ -2449,7 +2449,7 @@
 
 **Remember:** Distributional kernels K ∈ 𝒟'(X × Y) represent every continuous linear map 𝒟(Y) → 𝒟'(X) as an integral.
 
-*True by definition.* Rank \#885. MSC 45P05 (Integral operators), 46F10, 47G10. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#2410. MSC 45P05 (Integral operators), 46F10, 47G10. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The Schwartz kernel of a continuous linear operator T : C<sub>c</sub><sup>∞</sup>(Y) → 𝒟'(X) is the unique distribution K ∈ 𝒟'(X × Y) satisfying ⟨Tu, v⟩ = ⟨K, v ⊗ u⟩ for all test functions u ∈ C<sub>c</sub><sup>∞</sup>(Y) and v ∈ C<sub>c</sub><sup>∞</sup>(X).
 
@@ -2468,7 +2468,7 @@
 
 **Remember:** Splitting f = g + ∑ b<sub>j</sub> into bounded g and zero-mean cubes turns L<sup>2</sup> singular integral bounds into all L<sup>p</sup>.
 
-*True by definition.* Rank \#1190. MSC 45P05 (Integral operators), 42B20, 32A55. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#1716. MSC 45P05 (Integral operators), 42B20, 32A55. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** At height λ &gt; 0, the Calderón–Zygmund decomposition splits f ∈ L<sup>1</sup>(ℝ<sup>n</sup>) into a good part g with \|g\| ≤ 2<sup>n</sup> λ and bad parts b<sub>j</sub> supported on disjoint dyadic cubes Q<sub>j</sub> with ∫<sub>Q<sub>j</sub></sub> b<sub>j</sub> = 0 and ∑ \|Q<sub>j</sub>\| ≤ ‖f‖<sub>1</sub>/λ.
 
@@ -2487,7 +2487,7 @@
 
 **Remember:** Phase-space symbols a(x,ξ) with \|∂\_ξ<sup>α</sup> ∂<sub>x</sub><sup>β</sup> a\| ≲ ⟨ξ⟩<sup>m−\|α\|</sup> make composition and parametrices algebraic.
 
-*True by definition.* Rank \#2074. MSC 45P05 (Integral operators), 35S05, 47G30. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#3365. MSC 45P05 (Integral operators), 35S05, 47G30. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A pseudodifferential operator of order m is the oscillatory integral operator (Op(a)u)(x) = (2π)<sup>−n</sup> ∫ e<sup>ix·ξ</sup> a(x,ξ) û(ξ) dξ whose symbol a(x,ξ) obeys the Kohn–Nirenberg bounds \|∂\_ξ<sup>α</sup> ∂x<sup>β</sup> a(x,ξ)\| ≤ C{α,β}(1 + \|ξ\|)<sup>m−\|α\|</sup>.
 
@@ -2506,7 +2506,7 @@
 
 **Remember:** Convolving with \|x\|<sup>α−n</sup> maps L<sup>p</sup> boundedly to L<sup>q</sup> (1/q = 1/p − α/n), quantifying weakly singular smoothing.
 
-*True by definition.* Rank \#2778. MSC 45P05 (Integral operators), 42B20, 26A33. arXiv math.CA, math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#2495. MSC 45P05 (Integral operators), 42B20, 26A33. arXiv math.CA, math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For 0 &lt; α &lt; n, the Riesz potential I\_α is the weakly singular convolution operator (I\_α f)(x) = c<sub>n,α</sub> ∫<sub>ℝ<sup>n</sup></sub> \|x − y\|<sup>α−n</sup> f(y) dy, realizing the fractional inverse power (−Δ)<sup>−α/2</sup>.
 
@@ -2525,7 +2525,7 @@
 
 **Remember:** Weights p, q &gt; 0 with ∫ K q ≤ Ap and ∫ K p ≤ Bq give L² norm ≤ √(AB) even when raw row integrals diverge.
 
-*Makes the theorem clean to state or prove.* Rank \#10255. MSC 45P05 (Integral operators). arXiv math.FA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#12291. MSC 45P05 (Integral operators). arXiv math.FA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For a nonnegative measurable kernel K, Schur weights are strictly positive finite measurable functions p and q that K maps below multiples of each other. That is, ∫ K(x,y)q(y) dy ≤ Ap(x) for almost every x and ∫ K(x,y)p(x) dx ≤ Bq(y) for almost every y, with finite A, B ≥ 0.
 
@@ -2543,7 +2543,7 @@
 
 **Remember:** Continuity pins K(x,y) on the null-set diagonal x = y, making Tr(T) = ∫ K(x,x) dx exact for trace-class T.
 
-*Rules out counterexamples.* Rank \#13113. MSC 45P05 (Integral operators), 47B10. arXiv math.FA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#11885. MSC 45P05 (Integral operators), 47B10. arXiv math.FA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A continuous kernel for an operator T on L²(\[a,b\]) is a continuous function K on \[a,b\]² with (Tf)(x) = ∫ₐᵇ K(x,y)f(y) dy almost everywhere, for every f. Continuity fixes K on the diagonal x = y, a set of measure zero that a merely measurable kernel could change freely.
 
@@ -2559,7 +2559,7 @@
 
 **Remember:** Minimizing ‖Ku − f‖² + λ‖u‖² shifts K\*K to K\*K + λI ≥ λI, giving unique inversion with stability 1/(2√λ).
 
-*Rules out counterexamples.* Rank \#3260. MSC 45Q05 (Inverse problems for integral equations), 47A52. arXiv math.FA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#3439. MSC 45Q05 (Inverse problems for integral equations), 47A52. arXiv math.FA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a bounded operator K between Hilbert spaces, data f and λ &gt; 0, a Tikhonov regularized solution is a vector u that minimizes ‖Ku − f‖² + λ‖u‖².
 
@@ -2575,7 +2575,7 @@
 
 **Remember:** Relaxing ℓ<sup>0</sup> sparsity to convex ℓ<sup>1</sup> minimization recovers s-sparse integral unknowns from O(s log N) data.
 
-*True by definition.* Rank \#4030. MSC 45Q05 (Inverse problems for integral equations), 94A20, 65J22. arXiv math.NA, cs.IT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#2468. MSC 45Q05 (Inverse problems for integral equations), 94A20, 65J22. arXiv math.NA, cs.IT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** In compressed sensing for underdetermined integral measurements Ku = f<sup>δ</sup>, sparse regularization minimizes the convex ℓ<sup>1</sup> norm ‖u‖<sub>1</sub> subject to ‖Ku − f<sup>δ‖</sup><sub>2</sub> ≤ δ (or the Lagrangian ‖Ku − f<sup>δ‖</sup><sub>2</sub><sup>2</sup> + α‖u‖<sub>1</sub>), relaxing the NP-hard ℓ<sup>0</sup> count.
 
@@ -2594,7 +2594,7 @@
 
 **Remember:** Source condition u<sup>†</sup> = (K\*K)<sup>ν</sup> w lets spectral filters g\_α(K\*K)K\* f<sup>δ</sup> converge at optimal rate O(δ<sup>2ν/(2ν+1)</sup>).
 
-*True by definition.* Rank \#6711. MSC 45Q05 (Inverse problems for integral equations), 65J20, 47A52. arXiv math.NA, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#8744. MSC 45Q05 (Inverse problems for integral equations), 65J20, 47A52. arXiv math.NA, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A spectral regularization family replaces K<sup>−1</sup> by bounded operators R\_α = g\_α(K\*K)K\* where g\_α(λ) → 1/λ as α → 0; an abstract Hölder source condition specifies u<sup>†</sup> ∈ ran((K\*K)<sup>ν</sup>) for some smoothness exponent ν &gt; 0.
 
@@ -2613,7 +2613,7 @@
 
 **Remember:** Early-stopped conjugate gradient on K\*Ku = K\*f<sup>δ</sup> regularizes first-kind equations in O(√(1/α)) steps.
 
-*True by definition.* Rank \#9598. MSC 45Q05 (Inverse problems for integral equations), 65F10, 65J20. arXiv math.NA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#8518. MSC 45Q05 (Inverse problems for integral equations), 65F10, 65J20. arXiv math.NA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Conjugate gradient on the normal equations (CGNE/CGLS) builds iterates u<sub>k</sub> in the Krylov subspace span{K\*f<sup>δ</sup>, (K\*K)K\*f<sup>δ</sup>, …} minimizing the exact error ‖u<sub>k</sub> − u<sup>†‖</sup><sub>2</sub> among all Krylov approximations, stopped at the first k with ‖Ku<sub>k</sub> − f<sup>δ‖</sup> ≤ τδ.
 
@@ -2632,7 +2632,7 @@
 
 **Remember:** Iterating u<sub>k+1</sub> = u<sub>k</sub> + τK\*(f − Ku<sub>k</sub>) filters modes by 1 − (1 − τσ<sub>n</sub>²)<sup>k</sup>, making 1/k a regularization parameter.
 
-*True by definition.* Rank \#13002. MSC 45Q05 (Inverse problems for integral equations), 45L05. arXiv math.NA, math.FA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#12388. MSC 45Q05 (Inverse problems for integral equations), 45L05. arXiv math.NA, math.FA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a first-kind integral equation Ku = f with noisy data f<sup>δ</sup> and step size 0 &lt; τ &lt; 2/‖K‖², Landweber iteration is u<sub>k+1</sub> = u<sub>k</sub> + τK\*(f<sup>δ</sup> − Ku<sub>k</sub>), starting from u<sub>0</sub> = 0, with reciprocal iteration count 1/k acting as a regularization parameter.
 
@@ -2651,7 +2651,7 @@
 
 **Remember:** A least-squares minimizer of ‖Ku − f‖ exists iff f ∈ R(K) + R(K)⊥, making its closure projection an output.
 
-*Rules out counterexamples.* Rank \#13254. MSC 45Q05 (Inverse problems for integral equations), 45B05. arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#11938. MSC 45Q05 (Inverse problems for integral equations), 45B05. arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a bounded operator K between Hilbert spaces, the range R is the set of outputs Ku, and it need not be closed. Let R⊥ be the set of vectors perpendicular to every output. The least-squares domain of K is R + R⊥.
 
@@ -2667,7 +2667,7 @@
 
 **Remember:** Including ½∫ f''(X<sub>s</sub>) d⟨X⟩<sub>s</sub> makes f(X<sub>t</sub>) an exact Itô integral and solves linear SDEs in closed form.
 
-*True by definition.* Rank \#917. MSC 45R05 (Random integral equations), 60H05, 60H10. arXiv math.PR. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#1095. MSC 45R05 (Random integral equations), 60H05, 60H10. arXiv math.PR. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a C<sup>2</sup> function f and an Itô process X<sub>t</sub> = X<sub>0</sub> + ∫<sub>0</sub><sup>t</sup> b<sub>s</sub> ds + ∫<sub>0</sub><sup>t</sup> σ<sub>s</sub> dW<sub>s</sub>, Itô's lemma writes f(X<sub>t</sub>) = f(X<sub>0</sub>) + ∫<sub>0</sub><sup>t</sup> f'(X<sub>s</sub>) dX<sub>s</sub> + (1/2) ∫<sub>0</sub><sup>t</sup> f''(X<sub>s</sub>) σ<sub>s</sub><sup>2</sup> ds.
 
@@ -2686,7 +2686,7 @@
 
 **Remember:** Evaluating adapted integrands at left endpoints cancels increment cross-terms, giving E\[(∫ X dW)²\] = E\[∫ X² dt\].
 
-*True by definition.* Rank \#3309. MSC 45R05 (Random integral equations), 60H05. arXiv math.PR. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#5218. MSC 45R05 (Random integral equations), 60H05. arXiv math.PR. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The Itô integral ∫<sub>0</sub><sup>T</sup> X<sub>t</sub> dW<sub>t</sub> of a square-integrable adapted (non-anticipating) process X against Brownian motion W is the L² limit of left-endpoint Riemann sums ∑ X<sub>t<sub>i</sub></sub>(W\_{t<sub>i+1</sub>} − W<sub>t<sub>i</sub></sub>).
 
@@ -2705,7 +2705,7 @@
 
 **Remember:** Integrating white noise against Volterra kernel K<sub>H</sub> \~ (t − s)<sup>H−1/2</sup> builds H-self-similar memory processes.
 
-*True by definition.* Rank \#6766. MSC 45R05 (Random integral equations), 60G22, 45D05. arXiv math.PR. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#5000. MSC 45R05 (Random integral equations), 60G22, 45D05. arXiv math.PR. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Fractional Brownian motion B<sup>H</sup>(t) with Hurst index H ∈ (0, 1) is a centered Gaussian process with covariance (1/2)(t<sup>2H</sup> + s<sup>2H</sup> − \|t − s\|<sup>2H</sup>), represented as a stochastic Volterra integral B<sup>H</sup>(t) = ∫<sub>0</sub><sup>t</sup> K<sub>H</sub>(t, s) dW<sub>s</sub> with singular power kernel K<sub>H</sub>.
 
@@ -2724,7 +2724,7 @@
 
 **Remember:** Writing an SDE as X<sub>t</sub> = X<sub>0</sub> + ∫ b ds + ∫ σ dW<sub>s</sub> avoids differentiating Brownian paths and gives Picard uniqueness.
 
-*Makes the theorem clean to state or prove.* Rank \#7732. MSC 45R05 (Random integral equations), 60H10. arXiv math.PR. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#894. MSC 45R05 (Random integral equations), 60H10. arXiv math.PR. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An Itô stochastic differential equation dX<sub>t</sub> = b(t,X<sub>t</sub>) dt + σ(t,X<sub>t</sub>) dW<sub>t</sub> is defined rigorously as the stochastic Volterra integral equation X<sub>t</sub> = X<sub>0</sub> + ∫<sub>0</sub><sup>t</sup> b(s,X<sub>s</sub>) ds + ∫<sub>0</sub><sup>t</sup> σ(s,X<sub>s</sub>) dW<sub>s</sub> for a continuous adapted process X<sub>t</sub>.
 
@@ -2743,7 +2743,7 @@
 
 **Remember:** Minimizing MSE over causal filters h(s) (s ≥ 0) yields the Wiener–Hopf equation ∫<sub>0</sub><sup>∞</sup> R<sub>xx</sub>(t−τ)h(τ) dτ = R<sub>sx</sub>.
 
-*True by definition.* Rank \#12620. MSC 45R05 (Random integral equations), 45E10. arXiv math.PR, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#9341. MSC 45R05 (Random integral equations), 45E10. arXiv math.PR, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For jointly stationary random processes s(t) (signal) and x(t) (noisy observation) with auto- and cross-covariances R<sub>xx</sub>, R<sub>sx</sub>, the causal Wiener filter chooses h supported on \[0,∞) to minimize E\[(s(t) − ∫<sub>0</sub><sup>∞</sup> h(τ)x(t − τ) dτ)²\].
 
@@ -2761,7 +2761,7 @@
 
 **Remember:** When K(p,p) ≠ 0, a second Abel integral turns ∫<sub>a</sub><sup>p</sup> K(p,t)f(t)/(p−t)<sup>β</sup> dt into a unique Volterra equation.
 
-*Rules out counterexamples.* Rank \#13522. MSC 45E10 (Integral equations of the convolution type (Abel, Picard, Toeplitz and Wiener-Hopf type)), 45D05. arXiv math.FA. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#13399. MSC 45E10 (Integral equations of the convolution type (Abel, Picard, Toeplitz and Wiener-Hopf type)), 45D05. arXiv math.FA. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Fix finite a &lt; b and 0 &lt; β &lt; 1. The generalized Abel operator with kernel K sends f to the function p ↦ ∫ₐᵖ K(p,t)f(t)/(p − t)ᵝ dt. Its diagonal is nonzero if K(p,p) ≠ 0 for every p in \[a,b\].
 
@@ -2779,7 +2779,7 @@
 
 **Remember:** Factoring matrix symbol G = G\_+ diag(z<sup>k<sub>j</sub></sup>) G\_− decouples a singular system into n scalar index-k<sub>j</sub> problems.
 
-*True by definition.* Rank \#12341. MSC 45F15 (Systems of singular linear integral equations), 45E05. arXiv math.FA, math.CV. Level 4: research. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#13374. MSC 45F15 (Systems of singular linear integral equations), 45E05. arXiv math.FA, math.CV. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A Birkhoff (Wiener–Hopf) factorization of an invertible matrix symbol G on the unit circle splits G(z) = G\_+(z) diag(z<sup>k<sub>1</sub></sup>,…,z<sup>k<sub>n</sub></sup>) G\_−(z), where G\_+, G\_− extend analytically and invertibly inside and outside the circle and k<sub>1</sub> ≥ ⋯ ≥ k<sub>n</sub> are integer partial indices.
 
@@ -2798,7 +2798,7 @@
 
 **Remember:** Given collocation v = P(f + Kv), setting w = f + Kv yields (I − KP)(u − w) = K(u − Pu), boosting accuracy.
 
-*True by definition.* Rank \#13492. MSC 45L05 (Theoretical approximation of solutions to integral equations), 65R20. arXiv math.NA. Level 4: research. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#12842. MSC 45L05 (Theoretical approximation of solutions to integral equations), 65R20. arXiv math.NA. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For the integral equation u = f + Ku on a bounded interval, let P interpolate at nodes with spacing h. The collocation solution v solves v = P(f + Kv). The iterated collocation approximation is w = f + Kv, which applies the integral operator K once more.
 
@@ -2816,7 +2816,7 @@
 
 **Remember:** Curved homogeneous phases Φ(x, y, ξ) turn hyperbolic propagators into canonical wave-front transformations.
 
-*True by definition.* Rank \#5106. MSC 45P05 (Integral operators), 35S30, 58J40. arXiv math.AP, math.SG. Level 4: research. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4691. MSC 45P05 (Integral operators), 35S30, 58J40. arXiv math.AP, math.SG. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A Fourier integral operator (FIO) has the oscillatory integral form (Tu)(x) = ∫∫ e<sup>iΦ(x,y,ξ)</sup> a(x,y,ξ) u(y) dy dξ, where the real phase Φ is homogeneous of degree 1 in ξ and satisfies nondegeneracy conditions defining a canonical relation.
 
@@ -2835,7 +2835,7 @@
 
 **Remember:** Mild stochastic convolution ∫<sub>0</sub><sup>t</sup> S(t − s)σ(u) dW<sub>s</sub> lets the smoothing semigroup tame space-time white noise.
 
-*True by definition.* Rank \#4334. MSC 45R05 (Random integral equations), 60H15, 45N05. arXiv math.PR, math.AP. Level 4: research. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#7344. MSC 45R05 (Random integral equations), 60H15, 45N05. arXiv math.PR, math.AP. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A mild solution of a stochastic PDE du = (Au + f(u)) dt + σ(u) dW<sub>t</sub> is an adapted process solving the abstract stochastic Volterra integral equation u(t) = S(t)u<sub>0</sub> + ∫<sub>0</sub><sup>t</sup> S(t − s)f(u(s)) ds + ∫<sub>0</sub><sup>t</sup> S(t − s)σ(u(s)) dW<sub>s</sub>, where S(t) = e<sup>tA</sup>.
 
@@ -2854,7 +2854,7 @@
 
 **Remember:** Augmenting rough driver X with its iterated area integral 𝕏 makes the solution map (X, 𝕏) ↦ Y continuous.
 
-*True by definition.* Rank \#5159. MSC 45R05 (Random integral equations), 60L20, 60H10. arXiv math.PR. Level 4: research. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#5908. MSC 45R05 (Random integral equations), 60L20, 60H10. arXiv math.PR. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A rough path of regularity α ∈ (1/3, 1/2\] is a pair 𝐗 = (X, 𝕏) consisting of an α-Hölder path X and a 2α-Hölder second-order iterated-integral tensor 𝕏<sub>s,t</sub> obeying Chen's algebraic relation 𝕏<sub>s,t</sub> − 𝕏<sub>s,u</sub> − 𝕏<sub>u,t</sub> = X<sub>s,u</sub> ⊗ X<sub>u,t</sub>.
 

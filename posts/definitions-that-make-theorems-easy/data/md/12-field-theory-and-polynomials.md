@@ -2,7 +2,7 @@
 
 **Remember:** Counting a root a by the largest k with (x − a)<sup>k</sup> dividing p makes every degree-n complex polynomial have n roots.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#1435. MSC 12D10 (Polynomials in real and complex fields: location of zeros (algebraic theorems)), 30C15. arXiv math.AC, math.CV. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#1444. MSC 12D10 (Polynomials in real and complex fields: location of zeros (algebraic theorems)), 30C15. arXiv math.AC, math.CV. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The multiplicity of a root a of a nonzero polynomial p is the number of times the factor x − a appears in p. It is the largest k ≥ 1 such that (x − a)ᵏ divides p.
 
@@ -18,7 +18,7 @@
 
 **Remember:** Count sign changes after deleting zero coefficients; multiplying by x − a adds one, bounding positive roots.
 
-*Rules out counterexamples.* Rank \#4214. MSC 12D10 (Polynomials in real and complex fields: location of zeros (algebraic theorems)), 01A45. arXiv math.HO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#1396. MSC 12D10 (Polynomials in real and complex fields: location of zeros (algebraic theorems)), 01A45. arXiv math.HO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The sign count of a real polynomial is the number of sign changes in its list of coefficients in descending degree, after all zero coefficients are deleted.
 
@@ -38,7 +38,7 @@
 
 **Remember:** Shifting x by the mean of a polynomial's roots makes the new roots sum to zero and kills the degree-(n−1) term.
 
-*True by definition.* Rank \#13036. MSC 12D05 (Polynomials in real and complex fields: factorization). arXiv math.AC. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#7730. MSC 12D05 (Polynomials in real and complex fields: factorization). arXiv math.AC. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** To center a polynomial f, shift its variable by the mean m of its roots, counted with repetition. The centered polynomial f(y+m) has roots equal to the old roots minus m, so they add to zero.
 
@@ -54,7 +54,7 @@
 
 **Remember:** A field is algebraically closed when every nonconstant polynomial has a root, giving every matrix an eigenvalue.
 
-*True by definition.* Rank \#221. MSC 12E05 (Polynomials in general fields (irreducibility, etc.)), 15A18. arXiv math.AC. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#18. MSC 12E05 (Polynomials in general fields (irreducibility, etc.)), 15A18. arXiv math.AC. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A field F is algebraically closed when every non-constant polynomial with coefficients in F has a root in F.
 
@@ -70,7 +70,7 @@
 
 **Remember:** Summing all d-fold products of distinct variables builds e<sub>1</sub>, …, e<sub>n</sub> that generate every symmetric polynomial.
 
-*True by definition.* Rank \#651. MSC 12E05 (Polynomials in general fields (irreducibility, etc.)), 12E10. arXiv math.AC. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#354. MSC 12E05 (Polynomials in general fields (irreducibility, etc.)), 12E10. arXiv math.AC. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For variables x<sub>1</sub>, …, x<sub>n</sub> and 1 ≤ d ≤ n, the dth elementary symmetric polynomial e<sub>d</sub> is the sum of all products of d distinct variables. A polynomial is symmetric if permuting the variables leaves it unchanged.
 
@@ -89,7 +89,7 @@
 
 **Remember:** Defining (∑ a<sub>k</sub> x<sup>k</sup>)′ = ∑ k a<sub>k</sub> x<sup>k−1</sup> algebraically lets f(a) = f′(a) = 0 detect repeated roots over any field.
 
-*True by definition.* Rank \#1483. MSC 12E05 (Polynomials in general fields (irreducibility, etc.)). arXiv math.AC. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#565. MSC 12E05 (Polynomials in general fields (irreducibility, etc.)). arXiv math.AC. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The formal derivative of ∑ aₖxᵏ is ∑ k·aₖxᵏ⁻¹, defined by this rule with no limits. A root a is repeated when (x − a)² divides the polynomial.
 
@@ -107,7 +107,7 @@
 
 **Remember:** A unital field homomorphism preserves sums, products, and 1, forcing its kernel to be zero and the map injective.
 
-*Rules out counterexamples.* Rank \#6495. MSC 12E99 (General field theory), 13B10, 13A35. arXiv math.RA, math.AC. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#3420. MSC 12E99 (General field theory), 13B10, 13A35. arXiv math.RA, math.AC. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A unital field homomorphism f from K to L is a map that respects sums and products and sends 1 to 1.
 
@@ -127,7 +127,7 @@
 
 **Remember:** Intersecting all subfields gives the prime subfield, always isomorphic to ℚ or 𝔽<sub>p</sub> depending on characteristic.
 
-*True by definition.* Rank \#9360. MSC 12E99 (General field theory). arXiv math.AC. Level 1: early undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#5381. MSC 12E99 (General field theory). arXiv math.AC. Level 1: early undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** The prime subfield of a field is the intersection of all its subfields, that is, the set of elements that every subfield contains.
 
@@ -143,7 +143,7 @@
 
 **Remember:** Working modulo x − a sets x equal to a, so dividing f(x) by x − a leaves the constant remainder f(a).
 
-*True by definition.* Rank \#9426. MSC 12E05 (Polynomials in general fields (irreducibility, etc.)). arXiv math.AC. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#5445. MSC 12E05 (Polynomials in general fields (irreducibility, etc.)). arXiv math.AC. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Two polynomials over a field F are congruent modulo x − a when x − a divides their difference. The remainder of f modulo x − a is the constant that is congruent to f.
 
@@ -159,7 +159,7 @@
 
 **Remember:** Defining extension degree \[E : F\] as the F-vector-space dimension makes tower degrees multiply via product bases.
 
-*True by definition.* Rank \#389. MSC 12F05 (Algebraic field extensions). arXiv math.AC. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#503. MSC 12F05 (Algebraic field extensions). arXiv math.AC. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The degree \[E : F\] of a field extension is the dimension of E as a vector space over F, the size of a basis.
 
@@ -175,7 +175,7 @@
 
 **Remember:** An ordered field is Archimedean if ℕ is unbounded, and ℝ receives a unique order-preserving field map from each.
 
-*True by definition. Confidence: medium.* Rank \#1112. MSC 12J15 (Ordered fields), 26A03. arXiv math.CA. Level 1: early undergraduate. Mechanism: Define by Universal Property.
+*True by definition. Confidence: medium.* Rank \#12. MSC 12J15 (Ordered fields), 26A03. arXiv math.CA. Level 1: early undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** An ordered field is Archimedean if no element is above all natural numbers. The real numbers are the terminal Archimedean ordered field: every Archimedean ordered field has exactly one order-preserving field homomorphism into them.
 
@@ -193,7 +193,7 @@
 
 **Remember:** A field is formally real iff −1 is no sum of squares, which Artin–Schreier proves equivalent to admit an ordering.
 
-*Makes the theorem clean to state or prove.* Rank \#1978. MSC 12D15 (Fields related with sums of squares (formally real fields, Pythagorean fields, etc.)), 12J15, 06F25. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#2583. MSC 12D15 (Fields related with sums of squares (formally real fields, Pythagorean fields, etc.)), 12J15, 06F25. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A field is formally real if no finite sum of squares of its elements equals −1.
 
@@ -211,7 +211,7 @@
 
 **Remember:** Summing g(r)² over all complex roots r of f turns conjugate pairs into cancelable squares, leaving real-root count.
 
-*True by definition.* Rank \#10761. MSC 12D10 (Polynomials in real and complex fields: location of zeros (algebraic theorems)). arXiv math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#7371. MSC 12D10 (Polynomials in real and complex fields: location of zeros (algebraic theorems)). arXiv math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let f be a real polynomial of degree n ≥ 1. Its Hermite form sends each real polynomial g of degree below n to the sum of g(r)² over the complex roots r of f. Roots are counted with multiplicity.
 
@@ -227,7 +227,7 @@
 
 **Remember:** A Pythagorean field makes every sum of two squares a square, collapsing every sum of squares to one square.
 
-*True by definition.* Rank \#10825. MSC 12D15 (Fields related with sums of squares (formally real fields, Pythagorean fields, etc.)), 11E81. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#6228. MSC 12D15 (Fields related with sums of squares (formally real fields, Pythagorean fields, etc.)), 11E81. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A field F is Pythagorean if every sum of two squares a<sup>2</sup> + b<sup>2</sup> in F is itself a square in F, equivalently if F is closed under adjoining √(1 + λ<sup>2</sup>) for λ ∈ F.
 
@@ -245,7 +245,7 @@
 
 **Remember:** A palindromic polynomial satisfies P(x) = x<sup>2m</sup>P(1/x), so P(x)/x<sup>m</sup> drops to degree m in y = x + 1/x.
 
-*Makes the theorem clean to state or prove.* Rank \#12351. MSC 12D05 (Polynomials in real and complex fields: factorization). arXiv math.AC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#7597. MSC 12D05 (Polynomials in real and complex fields: factorization). arXiv math.AC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A polynomial P of degree 2m is palindromic when its coefficient list reads the same in either order, that is, P(x) = x²ᵐP(1/x).
 
@@ -261,7 +261,7 @@
 
 **Remember:** Setting x = 2r cos θ turns the depressed cubic into cos 3θ = c via T<sub>3</sub>(z) = 4z³ − 3z, solving casus irreducibilis.
 
-*True by definition.* Rank \#13269. MSC 12D05 (Polynomials in real and complex fields: factorization). arXiv math.AC. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#8786. MSC 12D05 (Polynomials in real and complex fields: factorization). arXiv math.AC. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The third Chebyshev polynomial T₃(z) = 4z³ − 3z is the cubic that triples an angle inside a cosine: T₃(cos θ) = cos 3θ for every real θ.
 
@@ -277,7 +277,7 @@
 
 **Remember:** Realizing 𝔽<sub>p<sup>n</sup></sub> as the fixed field of σ<sup>n</sup> for Frobenius σ(x) = x<sup>p</sup> makes 𝔽<sub>p<sup>m</sup></sub> ∩ 𝔽<sub>p<sup>n</sup></sub> = 𝔽\_{p<sup>gcd(m,n)</sup>}.
 
-*True by definition.* Rank \#1268. MSC 12E20 (Finite fields (field-theoretic aspects)), 12F10. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#93. MSC 12E20 (Finite fields (field-theoretic aspects)), 12F10. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Fix an algebraic closure K of 𝔽ₚ with Frobenius map σ(x) = xᵖ. The subfield of K of size pⁿ is the set of elements that σⁿ fixes.
 
@@ -293,7 +293,7 @@
 
 **Remember:** Define 𝔽<sub>q</sub> as the roots of x<sup>q</sup> − x in an algebraic closure of 𝔽<sub>p</sub>; fixed points of x ↦ x<sup>q</sup> make 𝔽<sub>q</sub> unique.
 
-*True by definition.* Rank \#2029. MSC 12E20 (Finite fields (field-theoretic aspects)). arXiv math.AC. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1518. MSC 12E20 (Finite fields (field-theoretic aspects)). arXiv math.AC. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Fix a prime p and put q = pⁿ. Define 𝔽q as the set of roots of xᑫ − x in an algebraic closure of 𝔽ₚ, the elements that the map x ↦ xᑫ fixes.
 
@@ -309,7 +309,7 @@
 
 **Remember:** Squaring the product of all root differences makes a symmetric coefficient formula that vanishes iff roots repeat.
 
-*True by definition.* Rank \#2546. MSC 12E05 (Polynomials in general fields (irreducibility, etc.)), 97H30. arXiv math.AC, math.NT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#506. MSC 12E05 (Polynomials in general fields (irreducibility, etc.)), 97H30. arXiv math.AC, math.NT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For f of degree n ≥ 2 with leading coefficient a over a field, the discriminant is a²ⁿ⁻² times the product of (rᵢ − rⱼ)² over all i &lt; j. Here r₁, …, rₙ are the roots of f in a splitting field, listed with multiplicity.
 
@@ -325,7 +325,7 @@
 
 **Remember:** The Sylvester determinant of two polynomials' shifted coefficients vanishes iff they share a root in an extension.
 
-*Makes the theorem clean to state or prove.* Rank \#3128. MSC 12E05 (Polynomials in general fields (irreducibility, etc.)), 13P15, 14A25. arXiv math.AC, math.AG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#653. MSC 12E05 (Polynomials in general fields (irreducibility, etc.)), 13P15, 14A25. arXiv math.AC, math.AG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For polynomials f of degree m and g of degree n over a field, the resultant Res(f, g) is the determinant of the (m + n) × (m + n) Sylvester matrix whose rows are the shifted coefficient vectors of f and g.
 
@@ -343,7 +343,7 @@
 
 **Remember:** Dropping multiplicative commutativity defines division rings, yet Wedderburn proved every finite one is a field.
 
-*Makes the theorem clean to state or prove.* Rank \#3186. MSC 12E15 (Skew fields, division rings). arXiv math.RA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#444. MSC 12E15 (Skew fields, division rings). arXiv math.RA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A division ring (or skew field) is a ring with 1 ≠ 0 in which every nonzero element has a two-sided multiplicative inverse, without assuming multiplication is commutative.
 
@@ -361,7 +361,7 @@
 
 **Remember:** When p divides all lower coefficients of f ∈ ℤ\[x\] but p² misses the constant term, f cannot split modulo p.
 
-*Rules out counterexamples.* Rank \#7296. MSC 12E05 (Polynomials in general fields (irreducibility, etc.)), 13B25. arXiv math.AC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#4963. MSC 12E05 (Polynomials in general fields (irreducibility, etc.)), 13B25. arXiv math.AC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Let f = aₙxⁿ + … + a₀ be an integer polynomial of positive degree, and p a prime. Then f is Eisenstein at p when p does not divide aₙ, p divides every other coefficient, and p² does not divide a₀.
 
@@ -381,7 +381,7 @@
 
 **Remember:** Every element of a subgroup of exponent e solves x<sup>e</sup> − 1 = 0, forcing \|G\| ≤ e and a generator of order e.
 
-*True by definition.* Rank \#8157. MSC 12E99 (General field theory), 12E05. arXiv math.AC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#8037. MSC 12E99 (General field theory), 12E05. arXiv math.AC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The exponent e of a finite group is the least positive integer such that the eth power of every element is 1. It is the least common multiple of the element orders.
 
@@ -397,7 +397,7 @@
 
 **Remember:** Reducing an integer polynomial mod p keeps its degree when p ∤ leading coefficient, lifting irreducibility to ℚ.
 
-*Rules out counterexamples.* Rank \#8849. MSC 12E05 (Polynomials in general fields (irreducibility, etc.)), 13B25. arXiv math.AC. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#3985. MSC 12E05 (Polynomials in general fields (irreducibility, etc.)), 13B25. arXiv math.AC. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Reducing an integer polynomial modulo a prime p preserves degree when p does not divide its leading coefficient.
 
@@ -413,7 +413,7 @@
 
 **Remember:** Normal sends every embedding of E into E and separable supplies \[E : F\] of them, giving \|Gal(E/F)\| = \[E : F\].
 
-*True by definition.* Rank \#39. MSC 12F10 (Separable extensions, Galois theory). arXiv math.AC. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#513. MSC 12F10 (Separable extensions, Galois theory). arXiv math.AC. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A finite extension E/F is Galois when it is normal and separable. Normal means that each embedding of E into an algebraic closure that fixes F has image E. Separable means that there are \[E : F\] such embeddings.
 
@@ -429,7 +429,7 @@
 
 **Remember:** Requiring an algebraically closed extension to be algebraic over F makes every embedding an isomorphism.
 
-*Rules out counterexamples.* Rank \#573. MSC 12F05 (Algebraic field extensions). arXiv math.AC. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#746. MSC 12F05 (Algebraic field extensions). arXiv math.AC. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An algebraic closure of a field F is an extension of F that is algebraic over F and algebraically closed. Algebraic means every element is a root of a nonzero polynomial over F, and algebraically closed means every nonconstant polynomial has a root.
 
@@ -445,7 +445,7 @@
 
 **Remember:** Packing root formulas into towers F<sub>0</sub> ⊂ ⋯ ⊂ F<sub>k</sub> of nth-root steps matches radical solvability to solvable groups.
 
-*Makes the theorem clean to state or prove.* Rank \#599. MSC 12F10 (Separable extensions, Galois theory). arXiv math.AC, math.NT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#1750. MSC 12F10 (Separable extensions, Galois theory). arXiv math.AC, math.NT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A radical extension of a field K is a finite tower K = F<sub>0</sub> ⊂ F<sub>1</sub> ⊂ ⋯ ⊂ F<sub>k</sub> where each step adjoins an nth root of an element from the previous field. A polynomial over K is solvable by radicals if its splitting field lies inside some radical extension of K.
 
@@ -463,7 +463,7 @@
 
 **Remember:** Starting from a finite automorphism group G and its fixed field E<sup>G</sup> gives \[E : E<sup>G</sup>\] = \|G\| by linear algebra alone.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#776. MSC 12F10 (Separable extensions, Galois theory). arXiv math.NT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#466. MSC 12F10 (Separable extensions, Galois theory). arXiv math.NT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let G be a finite group of automorphisms of a field E. The fixed field of G is the set F of elements of E that every element of G fixes. Artin starts Galois theory from such a pair, not from a polynomial or a primitive element.
 
@@ -479,7 +479,7 @@
 
 **Remember:** A splitting field factors f into linear factors and is generated by its roots, fixing it uniquely.
 
-*Makes the theorem clean to state or prove.* Rank \#991. MSC 12F05 (Algebraic field extensions). arXiv math.AC. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove.* Rank \#1000. MSC 12F05 (Algebraic field extensions). arXiv math.AC. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** A splitting field of a nonconstant polynomial is an extension where the polynomial factors into linear factors and its roots generate the field.
 
@@ -495,7 +495,7 @@
 
 **Remember:** As the unique monic generator of the vanishing ideal of α over F, the minimal polynomial divides every relation.
 
-*True by definition.* Rank \#1663. MSC 12F05 (Algebraic field extensions). arXiv math.AC. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#1449. MSC 12F05 (Algebraic field extensions). arXiv math.AC. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** The minimal polynomial of an algebraic element a is the monic generator of the ideal of polynomials over the base field that vanish at a.
 
@@ -511,7 +511,7 @@
 
 **Remember:** Modeling F(α) as the quotient F\[x\]/(m) bijects F-embeddings F(α) → L with the roots of m in L.
 
-*True by definition.* Rank \#2076. MSC 12F05 (Algebraic field extensions). arXiv math.AC. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#1734. MSC 12F05 (Algebraic field extensions). arXiv math.AC. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** Let a be algebraic over F with minimal polynomial m. The quotient ring F\[x\]/(m) consists of the polynomials over F, two being equal when m divides their difference. It is a model of F(a), with x standing for a.
 
@@ -527,7 +527,7 @@
 
 **Remember:** Maximal algebraically independent sets obey Steinitz exchange, giving every extension a transcendence degree.
 
-*True by definition.* Rank \#2612. MSC 12F20 (Transcendental field extensions). arXiv math.AC. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#3162. MSC 12F20 (Transcendental field extensions). arXiv math.AC. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A transcendence basis of a field extension L/K is a maximal subset S of L that is algebraically independent over K, meaning no nonzero polynomial over K vanishes on distinct elements of S. Its cardinality is the transcendence degree of L/K.
 
@@ -546,7 +546,7 @@
 
 **Remember:** Requiring minimal polynomials to have distinct roots yields finitely many subfields and a primitive element.
 
-*Rules out counterexamples.* Rank \#4448. MSC 12F10 (Separable extensions, Galois theory). arXiv math.NT. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#2513. MSC 12F10 (Separable extensions, Galois theory). arXiv math.NT. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A finite extension E of F is separable if the minimal polynomial over F of each element of E has distinct roots.
 
@@ -564,7 +564,7 @@
 
 **Remember:** Compass-and-straightedge lengths sit atop degree-2 field towers over ℚ, so their degree must be a power of 2.
 
-*Makes the theorem clean to state or prove.* Rank \#5284. MSC 12F05 (Algebraic field extensions), 51M04. arXiv math.AC, math.MG. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#2718. MSC 12F05 (Algebraic field extensions), 51M04. arXiv math.AC, math.MG. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A quadratic tower is a finite chain of real fields that starts at ℚ, each field of degree two over the one before. A real number is constructible from a unit segment when it lies in the top field of a quadratic tower.
 
@@ -582,7 +582,7 @@
 
 **Remember:** An algebraic extension M/K is normal iff every K-embedding into K̄ maps M onto M, so automorphisms restrict.
 
-*Rules out counterexamples.* Rank \#5355. MSC 12F10 (Separable extensions, Galois theory). arXiv math.AC. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#4304. MSC 12F10 (Separable extensions, Galois theory). arXiv math.AC. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An algebraic extension M/K is normal if every embedding of M into an algebraic closure of K that fixes K has image exactly M.
 
@@ -598,7 +598,7 @@
 
 **Remember:** Sending a primitive nth root ζ to ζ<sup>k</sup> identifies Gal(ℚ(ζ)/ℚ) with the abelian unit group (ℤ/nℤ)<sup>×</sup>.
 
-*Makes the theorem clean to state or prove.* Rank \#5425. MSC 12F10 (Separable extensions, Galois theory), 11R18. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#1161. MSC 12F10 (Separable extensions, Galois theory), 11R18. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The nth cyclotomic field is ℚ(ζ), where ζ is a complex root of unity of exact order n.
 
@@ -614,7 +614,7 @@
 
 **Remember:** An element is algebraic over F iff it generates a finite extension, making algebraic towers algebraic.
 
-*True by definition.* Rank \#6048. MSC 12F05 (Algebraic field extensions). arXiv math.AC. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#4634. MSC 12F05 (Algebraic field extensions). arXiv math.AC. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** An element is algebraic over a field when it is a root of a nonzero polynomial over that field. Equivalently, adjoining it gives an extension of finite degree.
 
@@ -630,7 +630,7 @@
 
 **Remember:** Defining N<sub>L/K</sub>(a) as the determinant of multiplication by a makes field norm multiplicative in one line.
 
-*True by definition.* Rank \#6736. MSC 12F05 (Algebraic field extensions), 11R04. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1250. MSC 12F05 (Algebraic field extensions), 11R04. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a finite extension L/K, the norm of an element a of L is the determinant of the K-linear map on L that multiplies by a.
 
@@ -646,7 +646,7 @@
 
 **Remember:** Defining Tr<sub>L/K</sub>(a) as the matrix trace of multiplication by a makes field trace immediately K-linear.
 
-*True by definition.* Rank \#7368. MSC 12F05 (Algebraic field extensions), 11R04. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#4629. MSC 12F05 (Algebraic field extensions), 11R04. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a finite extension L/K, the trace of an element a of L is the matrix trace of the K-linear map on L that multiplies by a.
 
@@ -662,7 +662,7 @@
 
 **Remember:** A field is perfect when irreducible polynomials have distinct roots, making every algebraic extension separable.
 
-*True by definition.* Rank \#7446. MSC 12F10 (Separable extensions, Galois theory), 12F15. arXiv math.NT. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#747. MSC 12F10 (Separable extensions, Galois theory), 12F15. arXiv math.NT. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A field K is perfect if every irreducible polynomial over K has distinct roots in a splitting field.
 
@@ -680,7 +680,7 @@
 
 **Remember:** Defining separable degree \[K : F\]<sub>s</sub> as the count of F-embeddings into F̄ makes it multiply cleanly in towers.
 
-*True by definition.* Rank \#7530. MSC 12F10 (Separable extensions, Galois theory), 12F15. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5253. MSC 12F10 (Separable extensions, Galois theory), 12F15. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a finite extension K/F, fix an algebraic closure Ω of F. The separable degree of K/F counts the embeddings K → Ω that fix every element of F.
 
@@ -696,7 +696,7 @@
 
 **Remember:** In characteristic p, roots of x<sup>p</sup> − x − a shift by 𝔽<sub>p</sub> and classify every cyclic degree-p extension.
 
-*Makes the theorem clean to state or prove.* Rank \#7601. MSC 12F10 (Separable extensions, Galois theory), 12E10. arXiv math.NT. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#4022. MSC 12F10 (Separable extensions, Galois theory), 12E10. arXiv math.NT. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Over a field K of prime characteristic p, an Artin–Schreier polynomial is xᵖ − x − a with a ∈ K.
 
@@ -715,7 +715,7 @@
 
 **Remember:** Defining pure inseparability by α<sup>p<sup>n</sup></sup> ∈ F lets towers compose exponents and stay purely inseparable.
 
-*True by definition.* Rank \#10901. MSC 12F15 (Inseparable field extensions), 12F05. arXiv math.AC, math.NT. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#8111. MSC 12F15 (Inseparable field extensions), 12F05. arXiv math.AC, math.NT. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** Let F be a field of prime characteristic p. An algebraic extension E of F is purely inseparable if every element α of E has α<sup>(pⁿ)</sup> in F for some n ≥ 0.
 
@@ -731,7 +731,7 @@
 
 **Remember:** Packing derivatives y<sub>j</sub><sup>(i)</sup> into the Wronskian determinant turns linear dependence over constants into W = 0.
 
-*True by definition.* Rank \#10083. MSC 12H05 (Differential algebra). arXiv math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#682. MSC 12H05 (Differential algebra). arXiv math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In a differential field (K, ′), the Wronskian of elements y<sub>1</sub>, …, y<sub>n</sub> ∈ K is the determinant of the n × n matrix whose (i, j)-entry is the (i − 1)st derivative y<sub>j</sub><sup>(i−1)</sup>.
 
@@ -749,7 +749,7 @@
 
 **Remember:** Equip a field with a shift endomorphism σ; recurrence relations become algebraic equations in a difference field.
 
-*Makes the theorem clean to state or prove.* Rank \#10151. MSC 12H10 (Difference algebra), 39A06. arXiv math.AC, math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#8970. MSC 12H10 (Difference algebra), 39A06. arXiv math.AC, math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A difference ring (or difference field) is a pair (R, σ) consisting of a commutative ring (or field) R equipped with an injective ring endomorphism σ: R → R, abstracting the shift operator f(x) ↦ f(x + 1).
 
@@ -768,7 +768,7 @@
 
 **Remember:** Quotienting absolute values by positive powers reduces all nontrivial absolute values on ℚ to \|·\|<sub>∞</sub> and \|·\|<sub>p</sub>.
 
-*Makes the theorem clean to state or prove.* Rank \#5493. MSC 12J10 (Valued fields), 11S85. arXiv math.NT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#4069. MSC 12J10 (Valued fields), 11S85. arXiv math.NT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Two absolute values are equivalent if they give the same topology. Equivalently, one is a positive power of the other.
 
@@ -786,7 +786,7 @@
 
 **Remember:** Choosing \|p<sup>k</sup> a/b\|<sub>p</sub> = p<sup>−k</sup> balances every prime factor so ∏<sub>v</sub> \|r\|<sub>v</sub> = 1 for every nonzero rational r.
 
-*True by definition.* Rank \#8209. MSC 12J25 (Non-Archimedean valued fields), 13A18. arXiv math.NT. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#4465. MSC 12J25 (Non-Archimedean valued fields), 13A18. arXiv math.NT. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a nonzero rational r, the p-adic absolute value is \|r\|ₚ = p<sup>(−vₚ(r))</sup>, where vₚ(r) is the exponent of the prime p in r. The base p is chosen so that \|p\|ₚ = 1/p exactly cancels the ordinary size \|p\| = p.
 
@@ -802,7 +802,7 @@
 
 **Remember:** Power-bounded elements K° depend only on topology yet equal {\|a\| ≤ 1}, fixing the norm up to a positive power.
 
-*True by definition.* Rank \#10226. MSC 12J25 (Non-Archimedean valued fields), 12J10, 46S10. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#6124. MSC 12J25 (Non-Archimedean valued fields), 12J10, 46S10. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A nonarchimedean field is a topological field K that is complete and not discrete, and whose topology comes from some nonarchimedean norm \|·\| from K to ℝ<sub>≥0</sub>. Such a norm satisfies \|ab\| = \|a\|\|b\| and \|a + b\| ≤ max(\|a\|, \|b\|), and \|a\| = 0 only for a = 0. The norm is not part of the data. Only the topology is.
 
@@ -820,7 +820,7 @@
 
 **Remember:** Drop left distributivity from a division ring to define a near-field; the remaining axioms still force abelian +.
 
-*True by definition.* Rank \#9641. MSC 12K05 (Near-fields), 16Y30. arXiv math.RA, math.GR. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#3524. MSC 12K05 (Near-fields), 16Y30. arXiv math.RA, math.GR. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A (right) near-field is a set Q with addition and multiplication such that (Q, +) is a group, (Q \\ {0}, ·) is a group, 0 · a = 0, and only right distributivity (a + b)·c = a·c + b·c is required.
 
@@ -839,7 +839,7 @@
 
 **Remember:** Keep multiplicative inverses but drop subtraction; semifields make subtraction-free maps preserve positivity.
 
-*True by definition.* Rank \#10292. MSC 12K10 (Semifields), 16Y60. arXiv math.RA, math.CO. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#6206. MSC 12K10 (Semifields), 16Y60. arXiv math.RA, math.CO. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A semiring drops additive inverses from a ring; a semifield (in the semiring sense) is a commutative semiring in which every nonzero element has a multiplicative inverse, such as ℝ<sub>&gt;0</sub> or the universal semifield of subtraction-free rational functions.
 
@@ -858,7 +858,7 @@
 
 **Remember:** Calling an element totally positive if ≥ 0 in every ordering makes Artin's theorem solve Hilbert's 17th problem.
 
-*Makes the theorem clean to state or prove.* Rank \#2826. MSC 12D15 (Fields related with sums of squares (formally real fields, Pythagorean fields, etc.)), 14P10. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#3817. MSC 12D15 (Fields related with sums of squares (formally real fields, Pythagorean fields, etc.)), 14P10. arXiv math.AG, math.AC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** An element f of a formally real field K is totally positive if f ≥ 0 in every total ordering of K compatible with the field operations. On K = ℝ(x<sub>1</sub>, …, x<sub>n</sub>), a polynomial f ∈ ℝ\[x<sub>1</sub>, …, x<sub>n</sub>\] is positive semidefinite if f(a) ≥ 0 for all a ∈ ℝ<sup>n</sup>.
 
@@ -877,7 +877,7 @@
 
 **Remember:** Defining the Stufe s(F) as the fewest squares summing to −1 makes Pfister's multiplicative forms force s(F) = 2<sup>k</sup>.
 
-*Makes the theorem clean to state or prove.* Rank \#11325. MSC 12D15 (Fields related with sums of squares (formally real fields, Pythagorean fields, etc.)), 11E81. arXiv math.NT, math.AC. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#9696. MSC 12D15 (Fields related with sums of squares (formally real fields, Pythagorean fields, etc.)), 11E81. arXiv math.NT, math.AC. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Stufe (level) s(F) of a field F is the smallest positive integer s such that −1 is a sum of s squares in F, or ∞ if F is formally real.
 
@@ -896,7 +896,7 @@
 
 **Remember:** A quaternion algebra is a 4D central simple F-algebra; splitting to M<sub>2</sub>(K) lets its reduced norm test division.
 
-*True by definition.* Rank \#4700. MSC 12E15 (Skew fields, division rings), 11R52. arXiv math.NT, math.RA. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#2707. MSC 12E15 (Skew fields, division rings), 11R52. arXiv math.NT, math.RA. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A quaternion algebra over a field F is a 4-dimensional central simple algebra A over F; equivalently, over some field extension K/F, A ⊗<sub>F</sub> K is isomorphic to the matrix algebra M<sub>2</sub>(K).
 
@@ -915,7 +915,7 @@
 
 **Remember:** A field K is Hilbertian when irreducible polynomials over K(t) stay irreducible at infinitely many t = a in K.
 
-*Makes the theorem clean to state or prove.* Rank \#9074. MSC 12E25 (Hilbertian fields; Hilbert's irreducibility theorem), 12F12. arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#7359. MSC 12E25 (Hilbertian fields; Hilbert's irreducibility theorem), 12F12. arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A field K is Hilbertian if every finite family of irreducible polynomials in K(t<sub>1</sub>, …, t<sub>r</sub>)\[y\] admits infinitely many specializations (t<sub>1</sub>, …, t<sub>r</sub>) ↦ (a<sub>1</sub>, …, a<sub>r</sub>) ∈ K<sup>r</sup> at which every polynomial remains irreducible over K.
 
@@ -934,7 +934,7 @@
 
 **Remember:** A C<sub>1</sub> field solves every degree-d form in &gt; d variables, and composing with norm forms preserves C<sub>1</sub> up extensions.
 
-*True by definition.* Rank \#11385. MSC 12E30 (Field arithmetic). arXiv math.NT, math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#11853. MSC 12E30 (Field arithmetic). arXiv math.NT, math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A field K is C₁ if every homogeneous polynomial over K whose number of variables exceeds its positive degree has a nonzero zero in K.
 
@@ -952,7 +952,7 @@
 
 **Remember:** Every geometrically integral variety over a PAC field has a K-point, splitting every Severi–Brauer variety.
 
-*Makes the theorem clean to state or prove.* Rank \#12016. MSC 12E30 (Field arithmetic). arXiv math.NT, math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#11716. MSC 12E30 (Field arithmetic). arXiv math.NT, math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A variety over a field K is geometrically integral if it stays irreducible and reduced over an algebraic closure of K. The field K is pseudo-algebraically closed if every geometrically integral variety over K has a point with coordinates in K.
 
@@ -968,7 +968,7 @@
 
 **Remember:** An infinite field obeying all first-order laws of finite fields inherits surjective norm maps automatically.
 
-*True by definition. Confidence: medium.* Rank \#13020. MSC 12E30 (Field arithmetic). arXiv math.LO, math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition. Confidence: medium.* Rank \#13046. MSC 12E30 (Field arithmetic). arXiv math.LO, math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A first-order sentence about fields is a statement that quantifies only over field elements. A pseudo-finite field is an infinite field that satisfies every first-order sentence that holds in all finite fields.
 
@@ -986,7 +986,7 @@
 
 **Remember:** Topologizing Gal(L/K) by finite-layer stabilizers Gal(L/E) restores the Galois bijection for infinite extensions.
 
-*Rules out counterexamples.* Rank \#1442. MSC 12F10 (Separable extensions, Galois theory), 20E18. arXiv math.AC, math.GR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#787. MSC 12F10 (Separable extensions, Galois theory), 20E18. arXiv math.AC, math.GR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a Galois extension L/K, possibly infinite, the Krull topology on Gal(L/K) has basic open subgroups Gal(L/E), for each finite subextension E. A subgroup H is closed when it contains every automorphism that agrees on each finite subextension with some member of H.
 
@@ -1005,7 +1005,7 @@
 
 **Remember:** Defining K/k separable when K ⊗<sub>k</sub> k′ has no nilpotents for every k′/k makes separability base-change invariant.
 
-*True by definition.* Rank \#9137. MSC 12F10 (Separable extensions, Galois theory), 13B40. arXiv math.NT, math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#7681. MSC 12F10 (Separable extensions, Galois theory), 13B40. arXiv math.NT, math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** Call a finite extension K of k separable when the ring K ⊗ₖ k′ is reduced for every field extension k′ of k. Reduced means that the ring has no nonzero nilpotent elements.
 
@@ -1021,7 +1021,7 @@
 
 **Remember:** The trace pairing (x, y) ↦ Tr<sub>L/K</sub>(xy) is nondegenerate on a finite extension L/K exactly when L/K is separable.
 
-*Rules out counterexamples.* Rank \#9867. MSC 12F10 (Separable extensions, Galois theory). arXiv math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#9584. MSC 12F10 (Separable extensions, Galois theory). arXiv math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** For a finite field extension L/K, the trace of an element z of L is the trace of the K-linear map multiply-by-z on L. The trace pairing sends x and y to the trace of xy.
 
@@ -1037,7 +1037,7 @@
 
 **Remember:** Collecting all α in k̄ with α<sup>p<sup>n</sup></sup> ∈ k builds the smallest perfect field over k, extending maps uniquely.
 
-*True by definition.* Rank \#11709. MSC 12F15 (Inseparable field extensions). arXiv math.NT, math.AC. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#9831. MSC 12F15 (Inseparable field extensions). arXiv math.NT, math.AC. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** Let k be a field of characteristic p &gt; 0, with a fixed algebraic closure. The perfect closure of k is the set of elements x of the algebraic closure with x<sup>(pⁿ)</sup> in k for some n ≥ 0.
 
@@ -1053,7 +1053,7 @@
 
 **Remember:** An extension L/k is regular when L ⊗<sub>k</sub> k̄ is a domain, preserving irreducibility after arbitrary base change.
 
-*True by definition.* Rank \#12464. MSC 12F20 (Transcendental field extensions). arXiv math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#12172. MSC 12F20 (Transcendental field extensions). arXiv math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A field extension L/k is regular if L ⊗ₖ k̄ is an integral domain, where k̄ is an algebraic closure of k.
 
@@ -1071,7 +1071,7 @@
 
 **Remember:** A G-generic polynomial over F(t<sub>1</sub>, …, t<sub>n</sub>) has group G and specializes to every G-extension over F.
 
-*True by definition.* Rank \#12498. MSC 12F12 (Inverse Galois theory). arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#12564. MSC 12F12 (Inverse Galois theory). arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A generic polynomial for a finite group G over a field F is a monic polynomial P ∈ F(t<sub>1</sub>, …, t<sub>n</sub>)\[x\] with Galois group G over F(t<sub>1</sub>, …, t<sub>n</sub>) such that every Galois extension L/K (for K ⊃ F) with group G is the splitting field of some specialization of P in K.
 
@@ -1089,7 +1089,7 @@
 
 **Remember:** A separating transcendence basis S makes K/k(S) separable algebraic, splitting finitely generated fields cleanly.
 
-*Rules out counterexamples.* Rank \#12670. MSC 12F20 (Transcendental field extensions). arXiv math.AC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#11272. MSC 12F20 (Transcendental field extensions). arXiv math.AC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Let K/k be a finitely generated field extension. A separating transcendence basis is an algebraically independent subset S of K such that K is separable and algebraic over the rational function field k(S).
 
@@ -1105,7 +1105,7 @@
 
 **Remember:** A p-basis of K/k has monomials of degree &lt; p spanning K over k(K<sup>p</sup>), giving a free basis for Kähler differentials.
 
-*Rules out counterexamples.* Rank \#12890. MSC 12F15 (Inseparable field extensions). arXiv math.AC. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Rules out counterexamples.* Rank \#11363. MSC 12F15 (Inseparable field extensions). arXiv math.AC. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For a field extension K/k of characteristic p &gt; 0, let E be the field generated by k and the pth powers of K. A subset B of K is a p-basis when every element of K is uniquely an E-combination of monomials in B with exponents below p.
 
@@ -1123,7 +1123,7 @@
 
 **Remember:** Quotienting crossed homomorphisms G → L<sup>×</sup> by coboundaries turns Hilbert 90 into H¹(G, L<sup>×</sup>) = 1 for all Galois G.
 
-*Makes the theorem clean to state or prove.* Rank \#894. MSC 12G05 (Galois cohomology), 20J06. arXiv math.NT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#657. MSC 12G05 (Galois cohomology), 20J06. arXiv math.NT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Let a group G act on a field L by automorphisms. A cocycle is a map f: G → L× with f(στ) = f(σ)·σ(f(τ)) for all σ and τ in G. The first cohomology group H¹(G, L×) is the group of cocycles modulo those of the form σ ↦ σ(b)/b with b in L×.
 
@@ -1142,7 +1142,7 @@
 
 **Remember:** Viewing Br(K) as continuous H²(G<sub>K</sub>, K<sub>s</sub><sup>×</sup>) pulls each class from a finite quotient, making every class torsion.
 
-*True by definition.* Rank \#2291. MSC 12G05 (Galois cohomology), 16K50, 20J06. arXiv math.NT, math.RA. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#560. MSC 12G05 (Galois cohomology), 16K50, 20J06. arXiv math.NT, math.RA. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Let G be the absolute Galois group of a field K, the Galois group of a separable closure Kₛ over K. The cohomological Brauer group of K is the continuous cohomology group H²(G, Kₛ×).
 
@@ -1163,7 +1163,7 @@
 
 **Remember:** Quotient continuous 1-cocycles G<sub>K</sub> → Aut(X) by coboundaries; H¹(K, Aut(X)) bijects all K-forms of X.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#3398. MSC 12G05 (Galois cohomology), 14L15. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#7506. MSC 12G05 (Galois cohomology), 14L15. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a nonabelian group A acted on continuously by a Galois group G = Gal(K<sup>sep</sup>/K), the pointed set H<sup>1</sup>(G, A) consists of continuous 1-cocycles σ ↦ a\_σ obeying a<sub>στ</sub> = a\_σ · σ(a\_τ), modulo equivalence a'\_σ = b⁻¹ a\_σ σ(b).
 
@@ -1181,7 +1181,7 @@
 
 **Remember:** Pull back cocycles along G → G/N and restrict to N; inflation and restriction fit into one exact sequence.
 
-*True by definition.* Rank \#3967. MSC 12G05 (Galois cohomology), 20J06. arXiv math.NT, math.GR. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#6569. MSC 12G05 (Galois cohomology), 20J06. arXiv math.NT, math.GR. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For a normal closed subgroup N of a Galois group G acting on a discrete G-module A, inflation pulls cocycles on G/N with values in A<sup>N</sup> back to G, while restriction restricts cocycles from G to N.
 
@@ -1200,7 +1200,7 @@
 
 **Remember:** Taking Galois cohomology of 1 → μ<sub>m</sub> → K<sub>s</sub><sup>×</sup> → K<sub>s</sub><sup>×</sup> → 1 yields K<sup>×</sup>/(K<sup>×</sup>)<sup>m</sup> ≅ H¹(K, μ<sub>m</sub>) via Hilbert 90.
 
-*Makes the theorem clean to state or prove.* Rank \#4765. MSC 12G05 (Galois cohomology), 11R34, 20J06. arXiv math.NT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#2805. MSC 12G05 (Galois cohomology), 11R34, 20J06. arXiv math.NT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Let K be a field with separable closure Kₛ, and let m ≥ 1 be nonzero in K. Let μₘ be the group of mth roots of unity in Kₛ. The Kummer sequence is the exact sequence 1 → μₘ → Kₛ× → Kₛ× → 1, where the second map raises to the mth power.
 
@@ -1219,7 +1219,7 @@
 
 **Remember:** Define Coind<sub>H</sub><sup>G</sup>(M) as H-equivariant maps G → M; Shapiro's lemma equates its G-cohomology with H<sup>n</sup>(H, M).
 
-*True by definition.* Rank \#4840. MSC 12G05 (Galois cohomology), 20J06. arXiv math.NT, math.KT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#5155. MSC 12G05 (Galois cohomology), 20J06. arXiv math.NT, math.KT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For a closed subgroup H of a profinite Galois group G and a discrete H-module M, the coinduced module Coind<sub>H</sub><sup>G</sup>(M) consists of continuous H-equivariant maps f: G → M, with G acting by right translation.
 
@@ -1237,7 +1237,7 @@
 
 **Remember:** Define cd<sub>p</sub>(G<sub>K</sub>) by vanishing of p-primary torsion cohomology; Sylow pro-p subgroups control global field cd.
 
-*True by definition. Confidence: medium.* Rank \#5751. MSC 12G10 (Cohomological dimension of fields), 20J06. arXiv math.NT, math.GR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition. Confidence: medium.* Rank \#2237. MSC 12G10 (Cohomological dimension of fields), 20J06. arXiv math.NT, math.GR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a prime p and profinite Galois group G = G<sub>K</sub>, the p-cohomological dimension cd<sub>p</sub>(G) is the smallest integer n (or ∞) such that H<sup>i</sup>(G, A)(p) = 0 for all i &gt; n and all discrete torsion G-modules A; the cohomological dimension is cd(G) = sup<sub>p</sub> cd<sub>p</sub>(G).
 
@@ -1255,7 +1255,7 @@
 
 **Remember:** Bounding cd(G<sub>K</sub>) ≤ 1 kills H²(G<sub>K</sub>, K<sub>s</sub><sup>×</sup>) = Br(K), forcing finite division rings to be commutative.
 
-*True by definition.* Rank \#6287. MSC 12G10 (Cohomological dimension of fields), 16K20, 12G05. arXiv math.NT, math.RA. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#2207. MSC 12G10 (Cohomological dimension of fields), 16K20, 12G05. arXiv math.NT, math.RA. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A profinite group G has cohomological dimension at most n if Hᵏ(G, M) = 0 for every k &gt; n and every discrete torsion G-module M. A field has the cohomological dimension of its absolute Galois group.
 
@@ -1274,7 +1274,7 @@
 
 **Remember:** Replace H<sup>0</sup>(G, M) by M<sup>G</sup> / N<sub>G</sub>(M) to splice homology and cohomology into one doubly infinite exact sequence.
 
-*True by definition.* Rank \#6981. MSC 12G05 (Galois cohomology), 11S25. arXiv math.NT, math.KT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#7097. MSC 12G05 (Galois cohomology), 11S25. arXiv math.NT, math.KT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a finite Galois group G acting on a G-module M, the norm map N<sub>G</sub>(m) = ∑<sub>g ∈ G</sub> gm maps coinvariants M<sub>G</sub> into invariants M<sup>G</sup>. Tate cohomology sets Ĥ<sup>0</sup>(G, M) = M<sup>G</sup> / N<sub>G</sub>(M) and Ĥ<sup>−1</sup>(G, M) = ker(N<sub>G</sub>)/I<sub>G</sub> M, matching H<sup>n</sup> for n ≥ 1 and H<sub>−n−1</sub> for n ≤ −2.
 
@@ -1292,7 +1292,7 @@
 
 **Remember:** Twisting ℤ\_ℓ by the nth power of the cyclotomic character multiplies Frobenius eigenvalues by q<sup>n</sup> on ℤ\_ℓ(n).
 
-*True by definition. Confidence: medium.* Rank \#12191. MSC 12G05 (Galois cohomology), 11F80, 14F20. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition. Confidence: medium.* Rank \#4317. MSC 12G05 (Galois cohomology), 11F80, 14F20. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let K be a field with separable closure K<sup>sep</sup> and Galois group G<sub>K</sub>, and let ℓ be a prime different from the characteristic of K. The module ℤ<sub>ℓ</sub>(1) is the group of sequences (ζ₁, ζ₂, …) of roots of unity in K<sup>sep</sup> in which ζ₁ has order dividing ℓ and the ℓ-th power of ζₙ₊₁ is ζₙ. It is the Tate module of the multiplicative group. G<sub>K</sub> acts on it through the ℓ-adic cyclotomic character χ: σ(ζ) = ζ<sup>χ(σ)</sup>. For an integer n, ℤ<sub>ℓ</sub>(n) is ℤ<sub>ℓ</sub> with σ acting as multiplication by χ(σ)ⁿ.
 
@@ -1310,7 +1310,7 @@
 
 **Remember:** Modeling elementary functions by finite towers of algebraic, log, and exp steps makes Liouville's criterion exact.
 
-*Makes the theorem clean to state or prove.* Rank \#2352. MSC 12H05 (Differential algebra), 26A36. arXiv math.AC, math.CA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#4673. MSC 12H05 (Differential algebra), 26A36. arXiv math.AC, math.CA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A differential field is a field F with an additive map f ↦ f′ such that (fg)′ = f′g + fg′. Its constants are the elements with f′ = 0. An elementary extension of F is reached from F in finitely many steps. Each step adjoins one element t that is algebraic over the field so far, or a logarithm (t′ = u′/u) or an exponential (t′ = u′t) of an element u of the field so far. An elementary function is an element of an elementary extension of the field ℂ(x) of rational functions with the usual derivative.
 
@@ -1329,7 +1329,7 @@
 
 **Remember:** Adjoining a fundamental matrix of y′ = Ay without new constants keeps the solution space n-dimensional over C.
 
-*Rules out counterexamples.* Rank \#4916. MSC 12H05 (Differential algebra). arXiv math.AC. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#6926. MSC 12H05 (Differential algebra). arXiv math.AC. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let A be an n × n matrix over a differential field K, a field with a derivation. A Picard–Vessiot field for y′ = Ay is generated over K by the entries of an invertible matrix F with F′ = AF. It must add no new constants: its elements of derivative zero are exactly those of K.
 
@@ -1345,7 +1345,7 @@
 
 **Remember:** Bound the pole order of the (n − k)-th derivative coefficient by k to guarantee Frobenius series solutions.
 
-*True by definition.* Rank \#5811. MSC 12H20 (Abstract differential equations), 34M35. arXiv math.CA, math.AG. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#3527. MSC 12H20 (Abstract differential equations), 34M35. arXiv math.CA, math.AG. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A singular point z<sub>0</sub> = 0 of a linear ODE u<sup>(n)</sup> + a<sub>1</sub>(z)u<sup>(n−1)</sup> + ⋯ + a<sub>n</sub>(z)u = 0 is a regular singular point if each coefficient a<sub>k</sub>(z) has a pole of order at most k at z = 0, equivalently if the equation is written in the logarithmic operator z·d/dz with analytic coefficients.
 
@@ -1364,7 +1364,7 @@
 
 **Remember:** Adjoin integrals, exponentials, and roots in a tower; Liouvillian solvability matches a solvable Galois component.
 
-*Makes the theorem clean to state or prove.* Rank \#6353. MSC 12H05 (Differential algebra), 12H20. arXiv math.CA, math.AC. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#8361. MSC 12H05 (Differential algebra), 12H20. arXiv math.CA, math.AC. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A differential field extension E/F (with the same constants) is Liouvillian if it is built by a finite tower where each step adjoins an algebraic element, an integral (u' ∈ F<sub>i</sub>), or an exponential of an integral (u'/u ∈ F<sub>i</sub>).
 
@@ -1383,7 +1383,7 @@
 
 **Remember:** Close differential ideals under roots; radical differential ideals obey ACC though K{y} is not Noetherian.
 
-*Rules out counterexamples.* Rank \#7053. MSC 12H05 (Differential algebra), 13N99. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Rules out counterexamples.* Rank \#10315. MSC 12H05 (Differential algebra), 13N99. arXiv math.AC, math.AG. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** In a differential ring R, a differential ideal is an ideal I closed under every derivation (a ∈ I ⇒ Da ∈ I). A radical differential ideal is a differential ideal equal to its own radical (a<sup>n</sup> ∈ I ⇒ a ∈ I).
 
@@ -1402,7 +1402,7 @@
 
 **Remember:** Add x<sup>p<sup>k</sup></sup>/p<sup>k</sup> inside exp to form E<sub>p</sub>(x); Dwork's lemma puts all coefficients in ℤ<sub>p</sub>, expanding the disk.
 
-*True by definition.* Rank \#9925. MSC 12H25 (p-adic differential equations), 11S80. arXiv math.NT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#9830. MSC 12H25 (p-adic differential equations), 11S80. arXiv math.NT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a prime p, the Artin–Hasse exponential is the formal power series E<sub>p</sub>(x) = exp(x + x<sup>p</sup>/p + x<sup>p<sup>2</sup></sup>/p<sup>2</sup> + ⋯), modifying the ordinary exponential by adding Frobenius-power terms.
 
@@ -1421,7 +1421,7 @@
 
 **Remember:** Closing difference ideals under x·σ(x) ∈ I ⇒ x ∈ I yields the Ritt–Raudenbush ascending chain condition.
 
-*True by definition.* Rank \#12788. MSC 12H10 (Difference algebra). arXiv math.AC, math.LO. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#13220. MSC 12H10 (Difference algebra). arXiv math.AC, math.LO. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A difference field is a field K equipped with an injective endomorphism σ : K → K. An ideal I of the difference polynomial ring K{y<sub>1</sub>, …, y<sub>n</sub>} is a perfect difference ideal if whenever a product of σ-transforms of a polynomial lies in I, the polynomial itself lies in I.
 
@@ -1440,7 +1440,7 @@
 
 **Remember:** Completing ℚ for the p-adic metric packs all mod-p<sup>k</sup> congruences into one field ℚ<sub>p</sub> for the local-global principle.
 
-*Makes the theorem clean to state or prove.* Rank \#395. MSC 12J25 (Non-Archimedean valued fields), 11E12, 11E08. arXiv math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#704. MSC 12J25 (Non-Archimedean valued fields), 11E12, 11E08. arXiv math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The field ℚₚ of p-adic numbers is the completion of ℚ for the p-adic distance. Two rationals are close in this distance when their difference is divisible by a high power of p. Precisely, \|pᵏa/b\|ₚ = p⁻ᵏ for integers a and b prime to p, and \|0\|ₚ = 0.
 
@@ -1458,7 +1458,7 @@
 
 **Remember:** Nondiscrete locally compact Hausdorff fields leave only ℝ, ℂ, finite extensions of ℚ<sub>p</sub>, and 𝔽<sub>q</sub>((t)).
 
-*Rules out counterexamples.* Rank \#1859. MSC 12J10 (Valued fields), 11S85, 54H13. arXiv math.NT. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#348. MSC 12J10 (Valued fields), 11S85, 54H13. arXiv math.NT. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A local field is a field with a locally compact Hausdorff topology that is not discrete. The field operations, including inversion on nonzero elements, must be continuous for this topology.
 
@@ -1476,7 +1476,7 @@
 
 **Remember:** A subring holding x or x⁻¹ for every nonzero x encodes a valuation up to equivalence and restricts by intersection.
 
-*True by definition.* Rank \#3480. MSC 12J20 (General valuation theory for fields). arXiv math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#917. MSC 12J20 (General valuation theory for fields). arXiv math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A valuation ring of a field is a subring that contains x or x⁻¹ for each nonzero x in the field. The valuation ring of a valuation is the set of elements of size at most one. Equivalence classes of valuations correspond to valuation rings in this way.
 
@@ -1492,7 +1492,7 @@
 
 **Remember:** When K's valuation extends uniquely to K̄, Galois automorphisms preserve it and conjugates share one value.
 
-*True by definition.* Rank \#4043. MSC 12J10 (Valued fields), 13J15. arXiv math.NT, math.AC. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#4164. MSC 12J10 (Valued fields), 13J15. arXiv math.NT, math.AC. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A valued field K is henselian if its valuation extends uniquely, up to equivalence, to an algebraic closure.
 
@@ -1508,7 +1508,7 @@
 
 **Remember:** In a real closed field the positives are the nonzero squares, so every field embedding preserves the order.
 
-*True by definition.* Rank \#4095. MSC 12J15 (Ordered fields). arXiv math.AC. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1843. MSC 12J15 (Ordered fields). arXiv math.AC. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A real closed field is an ordered field in which every positive element has a square root and every odd-degree polynomial has a root.
 
@@ -1524,7 +1524,7 @@
 
 **Remember:** Requiring x ∈ D or x⁻¹ ∈ D for every nonzero x ∈ F totally orders all ideals of D and makes it local and maximal.
 
-*True by definition.* Rank \#4988. MSC 12J20 (General valuation theory for fields), 13A18, 51C05. arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#629. MSC 12J20 (General valuation theory for fields), 13A18, 51C05. arXiv math.AC, math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A subring D of a field F is a valuation ring of F if for every nonzero x ∈ F, at least one of x or x⁻¹ belongs to D.
 
@@ -1543,7 +1543,7 @@
 
 **Remember:** A real closure extends K's order to an algebraic real closed field; fixing K's order forces uniqueness.
 
-*Rules out counterexamples.* Rank \#5870. MSC 12J15 (Ordered fields). arXiv math.AC. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#6724. MSC 12J15 (Ordered fields). arXiv math.AC. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A real closure of an ordered field K is a real closed algebraic extension of K whose order extends the order of K. Real closed means every positive element is a square and every odd-degree polynomial has a root.
 
@@ -1559,7 +1559,7 @@
 
 **Remember:** If β is closer to separable α than α is to any conjugate, ultrametric rigidity forces α ∈ K(β) in complete K.
 
-*Makes the theorem clean to state or prove.* Rank \#7123. MSC 12J25 (Non-Archimedean valued fields), 11S15. arXiv math.NT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#4519. MSC 12J25 (Non-Archimedean valued fields), 11S15. arXiv math.NT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Over a complete non-Archimedean valued field K with separable closure K<sub>s</sub>, an element β ∈ K<sub>s</sub> is Krasner-close to α ∈ K<sub>s</sub> if \|β − α\| &lt; \|σ(α) − α\| for every K-conjugate σ(α) ≠ α.
 
@@ -1578,7 +1578,7 @@
 
 **Remember:** Fix residue field 𝔽<sub>p</sub> and minimal positive value v(p); maximal algebraic extensions are p-adically closed.
 
-*True by definition.* Rank \#7845. MSC 12J12 (Formally p-adic fields), 12L12. arXiv math.NT, math.LO. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#9846. MSC 12J12 (Formally p-adic fields), 12L12. arXiv math.NT, math.LO. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A valued extension (F, w) of (ℚ, v<sub>p</sub>) is formally p-adic if w extends v<sub>p</sub>, has residue field 𝔽<sub>p</sub>, and keeps w(p) as its smallest positive value. It is p-adically closed if it has no proper formally p-adic algebraic extension.
 
@@ -1596,7 +1596,7 @@
 
 **Remember:** Separably algebraic elements in K's completion build its henselization with unchanged values and residues.
 
-*True by definition.* Rank \#8459. MSC 12J20 (General valuation theory for fields). arXiv math.AC. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#10685. MSC 12J20 (General valuation theory for fields). arXiv math.AC. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The henselization of a discretely valued field K can be taken as the set of elements of its completion that are separably algebraic over K.
 
@@ -1612,7 +1612,7 @@
 
 **Remember:** Defining ℤ<sub>p</sub> as compatible residue sequences modulo p<sup>n</sup> makes x invertible iff its first residue mod p is nonzero.
 
-*True by definition. Confidence: medium.* Rank \#9211. MSC 12J25 (Non-Archimedean valued fields), 11S99. arXiv math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition. Confidence: medium.* Rank \#8132. MSC 12J25 (Non-Archimedean valued fields), 11S99. arXiv math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A p-adic integer is a sequence of residues xₙ modulo pⁿ, for n ≥ 1, in which each xₙ₊₁ reduces to xₙ. Sequences multiply coordinate by coordinate.
 
@@ -1628,7 +1628,7 @@
 
 **Remember:** Henselian root lifting equates finite unramified extensions with separable extensions of the residue field.
 
-*Rules out counterexamples.* Rank \#9284. MSC 12J10 (Valued fields). arXiv math.AC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#9218. MSC 12J10 (Valued fields). arXiv math.AC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A discrete valuation ring is henselian when every factorization of a monic polynomial into coprime monic factors modulo the maximal ideal lifts to the ring. A finite extension of its fraction field is unramified when its degree equals its residue degree and its residue extension is separable.
 
@@ -1644,7 +1644,7 @@
 
 **Remember:** Defining \|a\| by μ(aS) = \|a\|μ(S) via Haar measure makes the local module automatically multiplicative and canonical.
 
-*True by definition.* Rank \#10470. MSC 12J25 (Non-Archimedean valued fields), 28C10. arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2516. MSC 12J25 (Non-Archimedean valued fields), 28C10. arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let F be a nondiscrete locally compact Hausdorff field with a Haar measure μ, a measure invariant under translation. The module \|a\| of a nonzero a is the factor by which multiplying by a scales measure: μ(aS) = \|a\|μ(S) for Borel sets S. Set \|0\| = 0.
 
@@ -1662,7 +1662,7 @@
 
 **Remember:** Testing \|2\| in a complete multiplicatively normed field sorts Banach fields into ℝ, ℂ, discrete, or ultrametric.
 
-*Makes the theorem clean to state or prove.* Rank \#11433. MSC 12J05 (Normed fields), 12J10, 12J25. arXiv math.NT, math.FA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#9646. MSC 12J05 (Normed fields), 12J10, 12J25. arXiv math.NT, math.FA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Banach field is a Banach ring K (a ring with a norm \|·\|<sub>K</sub> for which every Cauchy sequence has a limit) such that K is a field and the norm is multiplicative: \|xy\|<sub>K</sub> = \|x\|<sub>K</sub> \|y\|<sub>K</sub> for all x and y. It is discrete if the norm takes only the values 0 and 1. It is nondiscrete if some element π has 0 &lt; \|π\|<sub>K</sub> &lt; 1.
 
@@ -1682,7 +1682,7 @@
 
 **Remember:** Replace subtraction with idempotent a ⊕ a = a in a topological semifield; Bellman optimization turns linear.
 
-*Makes the theorem clean to state or prove.* Rank \#11476. MSC 12J17 (Topological semifields), 12K10. arXiv math.FA, math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#11971. MSC 12J17 (Topological semifields), 12K10. arXiv math.FA, math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An idempotent topological semifield (such as ℝ ∪ {−∞} with a ⊕ b = max(a, b) and a ⊙ b = a + b under the order topology) is a topological semiring with multiplicative inverses on nonzero elements whose addition satisfies a ⊕ a = a.
 
@@ -1700,7 +1700,7 @@
 
 **Remember:** Requiring nested chains of closed balls to intersect excludes proper extensions with unchanged values and residues.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12221. MSC 12J25 (Non-Archimedean valued fields). arXiv math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12682. MSC 12J25 (Non-Archimedean valued fields). arXiv math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A valued field is spherically complete if every chain of closed balls, nested by inclusion, has a common point. An extension is immediate if it adds no new values and no new residues, so the value groups and residue fields stay the same.
 
@@ -1718,7 +1718,7 @@
 
 **Remember:** Well-ordered exponents in Hahn series let ∑ t<sup>−1/p<sup>k</sup></sup> solve x<sup>p</sup> − x = t⁻¹ despite unbounded denominators.
 
-*Makes the theorem clean to state or prove.* Rank \#12534. MSC 12J25 (Non-Archimedean valued fields). arXiv math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#12594. MSC 12J25 (Non-Archimedean valued fields). arXiv math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Hahn series is a formal sum of terms c·t<sup>q</sup>, with c nonzero and q in an ordered group, whose exponents form a well-ordered set. Well-ordered means that every nonempty subset has a least element. A Puiseux series is a Laurent series in t<sup>(1/n)</sup> for one n, so its exponents have bounded denominators.
 
@@ -1734,7 +1734,7 @@
 
 **Remember:** Form affine maps x ↦ xa + b over a near-field; Zassenhaus classifies every finite sharply 2-transitive group.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9354. MSC 12K05 (Near-fields), 20B22. arXiv math.GR, math.RA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#5552. MSC 12K05 (Near-fields), 20B22. arXiv math.GR, math.RA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Given a near-field Q, its affine group AGL<sub>1</sub>(Q) consists of all bijections x ↦ x·a + b with a ∈ Q<sup>×</sup> and b ∈ Q; it is a Frobenius group whose point stabilizer Q<sup>×</sup> acts regularly on Q \\ {0}.
 
@@ -1753,7 +1753,7 @@
 
 **Remember:** Impose x(xy) = x<sup>2y</sup> and (yx)x = yx<sup>2</sup> in a semifield; every alternative division ring is associative or octonion.
 
-*True by definition.* Rank \#10533. MSC 12K10 (Semifields), 17D05. arXiv math.RA, math.MG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#11331. MSC 12K10 (Semifields), 17D05. arXiv math.RA, math.MG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An alternative division ring is a nonassociative semifield obeying the left and right alternative laws x(xy) = (xx)y and (yx)x = y(xx) for all x, y.
 
@@ -1772,7 +1772,7 @@
 
 **Remember:** Allow three bijections f(x) ⋆ g(y) = h(xy) instead of one; isotopy classifies finite semifield planes exactly.
 
-*True by definition. Confidence: medium.* Rank \#11064. MSC 12K10 (Semifields), 51E15. arXiv math.CO, math.RA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition. Confidence: medium.* Rank \#10601. MSC 12K10 (Semifields), 51E15. arXiv math.CO, math.RA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Two nonassociative semifields (S, +, ·) and (S', +, ⋆) are isotopic if there exist three additive isomorphisms f, g, h: S → S' satisfying f(x) ⋆ g(y) = h(x · y) for all x, y ∈ S.
 
@@ -1791,7 +1791,7 @@
 
 **Remember:** Require ax = bx + c (a ≠ b) to have a unique solution; quasifields coordinatize every affine translation plane.
 
-*True by definition. Confidence: medium.* Rank \#11753. MSC 12K05 (Near-fields), 51A40. arXiv math.CO, math.RA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition. Confidence: medium.* Rank \#10157. MSC 12K05 (Near-fields), 51A40. arXiv math.CO, math.RA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A (right) quasifield is a structure (Q, +, ·) where (Q, +) is an abelian group, (Q \\ {0}, ·) is a loop with identity 1, right distributivity holds, and for every a ≠ b and c in Q the equation x·a = x·b + c has a unique solution x.
 
@@ -1809,7 +1809,7 @@
 
 **Remember:** Let a + b return a nonempty subset instead of one element; hyperfields turn signs and valuations into morphisms.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11792. MSC 12K99 (Generalizations of fields), 12J20. arXiv math.AG, math.CO. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12610. MSC 12K99 (Generalizations of fields), 12J20. arXiv math.AG, math.CO. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A hyperstructure replaces a binary operation by a multivalued hyperoperation ⋆: H × H → P\*(H); in Krasner's hyperfield, multiplication is an abelian group on H \\ {0} while addition is a commutative hyperoperation.
 
@@ -1828,7 +1828,7 @@
 
 **Remember:** Forbid three fixed points in a 2-transitive group; Zassenhaus groups extend near-fields to PGL<sub>2</sub> and Suzuki.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12253. MSC 12K05 (Near-fields), 20B20. arXiv math.GR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11646. MSC 12K05 (Near-fields), 20B20. arXiv math.GR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Zassenhaus group is a faithful doubly transitive permutation group on a finite set in which no non-identity element fixes three points and no regular normal subgroup exists; its one-point stabilizer is a Frobenius group.
 
@@ -1846,7 +1846,7 @@
 
 **Remember:** Dropping associativity from division rings yields semifields that coordinatize self-dual translation planes.
 
-*Makes the theorem clean to state or prove.* Rank \#13131. MSC 12K10 (Semifields), 51A40. arXiv math.CO, math.RA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#6987. MSC 12K10 (Semifields), 51A40. arXiv math.CO, math.RA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** In projective and finite geometry, a semifield is a nonassociative division ring with multiplicative identity: both distributive laws hold and left and right division by nonzero elements are uniquely solvable.
 
@@ -1864,7 +1864,7 @@
 
 **Remember:** Adjoining polynomial inequalities p &gt; 0 closes sets under projection, making real closed fields decidable.
 
-*Makes the theorem clean to state or prove.* Rank \#1123. MSC 12L05 (Decidability and field theory), 14P10, 13L05. arXiv math.LO, math.AG. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#651. MSC 12L05 (Decidability and field theory), 14P10, 13L05. arXiv math.LO, math.AG. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A semialgebraic subset of R<sup>n</sup> over a real closed field R is a finite Boolean combination of sets defined by polynomial equations p(x) = 0 and strict inequalities q(x) &gt; 0.
 
@@ -1883,7 +1883,7 @@
 
 **Remember:** Expressing polynomial injectivity in first-order ACF lets the trivial finite-set pigeonhole proof transfer to ℂ<sup>n</sup>.
 
-*Makes the theorem clean to state or prove.* Rank \#2415. MSC 12L12 (Model theory of fields), 14A10, 03C60. arXiv math.LO, math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#592. MSC 12L12 (Model theory of fields), 14A10, 03C60. arXiv math.LO, math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The first-order theory ACF<sub>p</sub> of algebraically closed fields of characteristic p is complete and admits quantifier elimination; consequently, a first-order field sentence holds in ℂ iff it holds in 𝔽̄<sub>p</sub> for infinitely many primes p.
 
@@ -1902,7 +1902,7 @@
 
 **Remember:** A nonprincipal ultraproduct over primes lifts ℚ<sub>p</sub> and 𝔽<sub>p</sub>((t)) to residue char 0, making them equivalent.
 
-*Makes the theorem clean to state or prove.* Rank \#2880. MSC 12L10 (Ultraproducts and field theory), 11S05. arXiv math.LO, math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#4612. MSC 12L10 (Ultraproducts and field theory), 11S05. arXiv math.LO, math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Given a nonprincipal ultrafilter U on the primes, the ultraproduct ∏<sub>p</sub> K<sub>p</sub> / U quotients the product of fields K<sub>p</sub> by agreement on sets in U; by Łoś's theorem it satisfies precisely the first-order sentences true on a set of primes in U.
 
@@ -1920,7 +1920,7 @@
 
 **Remember:** In a model-complete theory every embedding is elementary, pulling polynomial solutions back from extensions.
 
-*True by definition.* Rank \#2946. MSC 12L12 (Model theory of fields), 03C35, 13L05. arXiv math.LO, math.AC. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*True by definition.* Rank \#3112. MSC 12L12 (Model theory of fields), 03C35, 13L05. arXiv math.LO, math.AC. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A first-order theory T is model-complete (Abraham Robinson) if every embedding M ↪︎ N between models of T is an elementary embedding, equivalently if every formula is equivalent modulo T to an existential formula.
 
@@ -1939,7 +1939,7 @@
 
 **Remember:** Define ℤ in ℚ by a first-order quadratic-form formula; Gödel's undecidability of ℤ transfers straight to Th(ℚ).
 
-*True by definition. Confidence: medium.* Rank \#3557. MSC 12L05 (Decidability and field theory), 03B25. arXiv math.LO, math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition. Confidence: medium.* Rank \#3237. MSC 12L05 (Decidability and field theory), 03B25. arXiv math.LO, math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A subset S of a field K is first-order definable in K if there is a first-order formula φ(x) in the ring language (+, ·, 0, 1) satisfied by precisely the elements of S. Julia Robinson constructed a first-order formula defining ℤ inside ℚ using ternary quadratic forms.
 
@@ -1957,7 +1957,7 @@
 
 **Remember:** Uncountable categoricity makes ACF<sub>0</sub> complete, transferring first-order truth from ℂ to all ACF<sub>0</sub> and large 𝔽̄<sub>p</sub>.
 
-*True by definition.* Rank \#4160. MSC 12L10 (Ultraproducts and field theory), 12L12. arXiv math.LO, math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#2089. MSC 12L10 (Ultraproducts and field theory), 12L12. arXiv math.LO, math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Lefschetz transfer principle states that a first-order sentence in the language of rings holds in ℂ if and only if it holds in every algebraically closed field of characteristic 0, and if and only if it holds in algebraically closed fields of characteristic p for all sufficiently large primes p.
 
@@ -1975,7 +1975,7 @@
 
 **Remember:** Adjoin unary n-th power predicates P<sub>n</sub>(x) to the ring language; ℚ<sub>p</sub> gains quantifier elimination and decidability.
 
-*True by definition.* Rank \#4221. MSC 12L05 (Decidability and field theory), 12L12. arXiv math.LO, math.NT. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*True by definition.* Rank \#1779. MSC 12L05 (Decidability and field theory), 12L12. arXiv math.LO, math.NT. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** Macintyre's language for p-adic fields expands the ring language (+, −, ·, 0, 1) by unary predicates P<sub>n</sub>(x) for all n ≥ 2, interpreted as ∃y (y<sup>n</sup> = x), analogous to adding x &gt; 0 for ℝ.
 
@@ -1993,7 +1993,7 @@
 
 **Remember:** Define surreal numbers recursively as cuts {L \| R} with L &lt; R; they form a real-closed field holding all others.
 
-*True by definition.* Rank \#5056. MSC 12L15 (Nonstandard arithmetic and field theory), 12J15. arXiv math.LO, math.RA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#5686. MSC 12L15 (Nonstandard arithmetic and field theory), 12J15. arXiv math.LO, math.RA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Conway's surreal numbers No are defined by transfinite recursion as pairs {L \| R} of sets of previously born surreal numbers satisfying every element of L is strictly less than every element of R, with genetic addition and multiplication.
 
@@ -2012,7 +2012,7 @@
 
 **Remember:** Take a nonprincipal ultraproduct of all prime fields 𝔽<sub>p</sub>; one char-0 field captures every almost-all-p sentence.
 
-*True by definition.* Rank \#7911. MSC 12L10 (Ultraproducts and field theory), 12E30. arXiv math.LO, math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#10918. MSC 12L10 (Ultraproducts and field theory), 12E30. arXiv math.LO, math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Given a nonprincipal ultrafilter 𝒰 on the set of primes, the ultraproduct F = ∏<sub>p</sub> 𝔽<sub>p</sub> / 𝒰 quotients the direct product by agreeing on a 𝒰-large set of primes, yielding a field of characteristic 0.
 
@@ -2030,7 +2030,7 @@
 
 **Remember:** Keep rational-power series ∑ a<sub>q</sub> ε<sup>q</sup> with left-finite support; the Levi-Civita field is real-closed and complete.
 
-*True by definition.* Rank \#10606. MSC 12L15 (Nonstandard arithmetic and field theory), 12J15. arXiv math.CA, math.RA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#9118. MSC 12L15 (Nonstandard arithmetic and field theory), 12J15. arXiv math.CA, math.RA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The Levi-Civita field ℛ consists of formal series ∑<sub>q ∈ ℚ</sub> a<sub>q</sub> ε<sup>q</sup> with real coefficients whose support is left-finite (only finitely many nonzero terms below any rational bound r), ordered lexicographically with ε positive infinitesimal.
 
@@ -2048,7 +2048,7 @@
 
 **Remember:** Completing unordered complex n-tuples under matching distance lets roots converge as a multiset without choice.
 
-*Makes the theorem clean to state or prove.* Rank \#13423. MSC 12D10 (Polynomials in real and complex fields: location of zeros (algebraic theorems)), 03F60. arXiv math.AC, math.LO. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#3555. MSC 12D10 (Polynomials in real and complex fields: location of zeros (algebraic theorems)), 03F60. arXiv math.AC, math.LO. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A root multiset in Richman's sense is a point of the completion of the space of unordered n-tuples of complex numbers. The distance between two unordered tuples is the smallest, over all ways to match their entries, of the largest distance between matched entries.
 
@@ -2066,7 +2066,7 @@
 
 **Remember:** Measuring the minimum variable count per algebraic tower step encodes Bring's quintic reduction as RD(5) = 1.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13341. MSC 12E12 (Equations in general fields), 12F10, 14E05. arXiv math.AG, math.NT. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11799. MSC 12E12 (Equations in general fields), 12F10, 14E05. arXiv math.AG, math.NT. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Work over ℂ. The resolvent degree of a finite extension L/K of finitely generated fields is the smallest d with a tower K = K₀ ⊂ K₁ ⊂ … ⊂ Kᵣ such that L embeds in Kᵣ over K and each step adjoins a root of a polynomial whose coefficients lie in a subfield of transcendence degree at most d. RD(n) is the resolvent degree of the extension of ℂ(a₁, …, aₙ) by a root of xⁿ + a₁xⁿ⁻¹ + … + aₙ. So it is the smallest d such that a root is a composite of algebraic functions of at most d variables.
 
@@ -2085,7 +2085,7 @@
 
 **Remember:** Restricted Lie subalgebras of K-derivations closed under \[·,·\] and D<sup>p</sup> match exponent-1 inseparable subfields.
 
-*Makes the theorem clean to state or prove.* Rank \#12400. MSC 12F15 (Inseparable field extensions), 12H05. arXiv math.NT, math.RA. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#13201. MSC 12F15 (Inseparable field extensions), 12H05. arXiv math.NT, math.RA. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let L/K have characteristic p and exponent 1, meaning xᵖ ∈ K for every x in L. A K-derivation is a K-linear map D: L → L with D(xy) = xD(y) + yD(x), so it vanishes on K. A restricted Lie subalgebra is a K-subspace of K-derivations that is closed under commutators and pth powers Dᵖ.
 
@@ -2103,7 +2103,7 @@
 
 **Remember:** Minimizing the dimension of a faithful G-variety hit rationally by a representation lower-bounds parameters for G.
 
-*True by definition. Confidence: medium.* Rank \#12991. MSC 12F10 (Separable extensions, Galois theory), 14L30, 20B30. arXiv math.AG, math.GR. Level 4: research. Mechanism: Cast as Extremal Principle.
+*True by definition. Confidence: medium.* Rank \#13097. MSC 12F10 (Separable extensions, Galois theory), 14L30, 20B30. arXiv math.AG, math.GR. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Fix a field k of characteristic 0, a finite group G and a faithful linear representation V of G. A compression of V is a rational map that commutes with G from V onto a dense subset of a variety Y on which G acts faithfully. The essential dimension ed(G) is the smallest dimension of such a Y, and it does not depend on V. For the symmetric group Sₙ, ed(Sₙ) is the fewest parameters to which a substitution y = c₀ + c₁x + … + cₙ₋₁xⁿ⁻¹, with each cᵢ rational in the coefficients, reduces the general polynomial of degree n. For example, z = (p/q)y turns y³ + py + q into z³ + mz + m with m = p³/q², so ed(S₃) = 1.
 
@@ -2121,7 +2121,7 @@
 
 **Remember:** Define the Cartier dual M' = Hom(M, G<sub>m</sub>); cup product into Br(K) ≅ ℚ/ℤ makes local Galois cohomology self-dual.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#6712. MSC 12G05 (Galois cohomology), 11S25. arXiv math.NT. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11872. MSC 12G05 (Galois cohomology), 11S25. arXiv math.NT. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** For a finite discrete G<sub>K</sub>-module M of order prime to char(K) over a non-Archimedean local field K, its Cartier dual is the G<sub>K</sub>-module M' = Hom(M, (K<sup>sep</sup>)<sup>×</sup>) with the conjugate Galois action.
 
@@ -2140,7 +2140,7 @@
 
 **Remember:** Equip differential modules with an exact fiber functor ω to Vect<sub>C</sub>; Aut<sup>⊗</sup>(ω) recovers the Galois group.
 
-*True by definition.* Rank \#5410. MSC 12H20 (Abstract differential equations), 18M25. arXiv math.AG, math.CT. Level 4: research. Mechanism: Test Against Probes.
+*True by definition.* Rank \#9249. MSC 12H20 (Abstract differential equations), 18M25. arXiv math.AG, math.CT. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** A neutral Tannakian category over a field C is a rigid abelian tensor category with End(1) = C equipped with an exact, faithful C-linear tensor functor ω (a fiber functor) to finite-dimensional C-vector spaces.
 
@@ -2158,7 +2158,7 @@
 
 **Remember:** Define p-curvature ψ<sub>p</sub> = (∇\_∂)<sup>p</sup> − ∇<sub>∂<sup>p</sup></sub>; it is O-linear mod p and vanishes iff a full flat basis exists.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#8249. MSC 12H25 (p-adic differential equations), 14F10. arXiv math.NT, math.AG. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11628. MSC 12H25 (p-adic differential equations), 14F10. arXiv math.NT, math.AG. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a differential module (M, ∇) reduced modulo a prime p, its p-curvature for a derivation ∂ is the operator ψ<sub>p</sub>(∂) = (∇\_∂)<sup>p</sup> − ∇<sub>∂<sup>p</sup></sub>, measuring the failure of ∇ to preserve p-th powers of derivations.
 
@@ -2177,7 +2177,7 @@
 
 **Remember:** Keep only overconvergent p-adic series converging past radius 1; de Rham cohomology becomes finite-dimensional.
 
-*Rules out counterexamples.* Rank \#8826. MSC 12H25 (p-adic differential equations), 14F30. arXiv math.NT, math.AG. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#12307. MSC 12H25 (p-adic differential equations), 14F30. arXiv math.NT, math.AG. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Given a smooth lift A of a characteristic-p affine algebra to characteristic zero, its weak completion (dagger algebra) A<sup>†</sup> keeps only those p-adic power series whose coefficients decay fast enough to converge on a strictly larger radius r &gt; 1.
 
@@ -2196,7 +2196,7 @@
 
 **Remember:** Include all bounded multiplicative seminorms on a Tate algebra; Berkovich spectra heal p-adic disconnectedness.
 
-*Rules out counterexamples.* Rank \#6778. MSC 12J27 (Krasner-Tate algebras), 14G22. arXiv math.AG, math.NT. Level 4: research. Mechanism: Lift to Enriched Space.
+*Rules out counterexamples.* Rank \#12772. MSC 12J27 (Krasner-Tate algebras), 14G22. arXiv math.AG, math.NT. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Berkovich spectrum M(A) of a K-affinoid (or Banach) algebra A over a non-Archimedean field K is the space of all bounded multiplicative seminorms \|·\|: A → ℝ<sub>≥0</sub> extending the norm on K, with the topology of pointwise convergence.
 
@@ -2214,7 +2214,7 @@
 
 **Remember:** Rank definable sets by ordinal branching; finite Morley rank equals Zariski dimension and forces fields to be ACF.
 
-*Makes the theorem clean to state or prove.* Rank \#3914. MSC 12L12 (Model theory of fields), 03C45. arXiv math.LO, math.AG. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#5593. MSC 12L12 (Model theory of fields), 03C45. arXiv math.LO, math.AG. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Morley rank is the ordinal-valued dimension on definable sets defined inductively by RM(X) ≥ α + 1 whenever X contains infinitely many pairwise disjoint definable subsets of Morley rank at least α.
 
@@ -2233,7 +2233,7 @@
 
 **Remember:** Replace linear order by the ultrametric ternary relation C(x; y, z); 1D sets in ACVF are finite ball combinations.
 
-*True by definition.* Rank \#8880. MSC 12L12 (Model theory of fields), 12J25. arXiv math.LO, math.AG. Level 4: research. Mechanism: Tune the Quantifier Scope.
+*True by definition.* Rank \#13002. MSC 12L12 (Model theory of fields), 12J25. arXiv math.LO, math.AG. Level 4: research. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** In a valued field, the ultrametric C-relation C(x; y, z) holds when v(y − z) &gt; v(x − y), encoding the branching tree of balls. A theory is C-minimal if every definable subset of every model is a finite Boolean combination of C-defined open and closed balls.
 
@@ -2251,7 +2251,7 @@
 
 **Remember:** Close formal series under exp, log, and derivative; transseries 𝕋<sup>LE</sup> yield a model-complete asymptotic field.
 
-*True by definition.* Rank \#8940. MSC 12L15 (Nonstandard arithmetic and field theory), 12H05, 12L12. arXiv math.LO, math.CA. Level 4: research. Mechanism: Close Under Key Operations.
+*True by definition.* Rank \#12016. MSC 12L15 (Nonstandard arithmetic and field theory), 12H05, 12L12. arXiv math.LO, math.CA. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** The field 𝕋<sup>LE</sup> of logarithmic-exponential transseries is a non-Archimedean ordered differential field extending formal Laurent series by iterated formal exponentials and logarithms with well-ordered supports.
 

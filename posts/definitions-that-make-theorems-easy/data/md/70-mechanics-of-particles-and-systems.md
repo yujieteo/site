@@ -2,7 +2,7 @@
 
 **Remember:** Defining work as ∫ F · dr turns F = m dv/dt directly into the work–energy identity W = Δ(½mv²).
 
-*True by definition.* Rank \#2010. MSC 70A05 (Axiomatics, foundations). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#987. MSC 70A05 (Axiomatics, foundations). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The mechanical work done by a force F acting on a particle along a path is the line integral W = ∫ F · dr of the force dotted with infinitesimal displacement.
 
@@ -20,7 +20,7 @@
 
 **Remember:** Defining torque as τ = r × F matches d(r × p)/dt because v × p vanishes, giving τ = dL/dt directly.
 
-*True by definition.* Rank \#4549. MSC 70A05 (Axiomatics, foundations), 70E15. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1942. MSC 70A05 (Axiomatics, foundations), 70E15. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The torque (or moment of force) of a force F applied at position r relative to a fixed origin is the cross product τ = r × F.
 
@@ -38,7 +38,7 @@
 
 **Remember:** Requiring F(r) = f(\|r\|) r̂ kills torque so L stays fixed and guarantees a radial potential V(\|r\|).
 
-*Rules out counterexamples.* Rank \#6269. MSC 70A05 (Axiomatics, foundations), 70F05. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#1730. MSC 70A05 (Axiomatics, foundations), 70F05. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A central force always points along the line joining a particle to a fixed center, F(r) = F(r) r̂; it is spherically symmetric when its signed magnitude depends only on the radial distance \|r\|.
 
@@ -56,7 +56,7 @@
 
 **Remember:** Boosts x′ = x − vt with t′ = t leave acceleration invariant, so Newton's laws match in all inertial frames.
 
-*True by definition.* Rank \#7147. MSC 70A05 (Axiomatics, foundations). arXiv physics.class-ph, math-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2219. MSC 70A05 (Axiomatics, foundations). arXiv physics.class-ph, math-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Galilean transformation shifts coordinates to a frame moving at constant velocity v by x′ = x − vt while keeping time t′ = t unchanged. Galilean invariance requires the laws of motion to keep the exact same form under every such boost.
 
@@ -75,7 +75,7 @@
 
 **Remember:** Defining an isolated system by zero external interactions makes paired internal forces cancel, fixing total p.
 
-*True by definition.* Rank \#7858. MSC 70A05 (Axiomatics, foundations), 70F10. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#1786. MSC 70A05 (Axiomatics, foundations), 70F10. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** An isolated mechanical system is a collection of particles subject to no external forces or torques, interacting solely through pairwise internal forces obeying Newton's third law.
 
@@ -93,7 +93,7 @@
 
 **Remember:** Moving frame-acceleration terms onto the force side lets F = ma work unchanged inside rotating frames.
 
-*True by definition.* Rank \#9713. MSC 70A05 (Axiomatics, foundations), 70B10. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#3846. MSC 70A05 (Axiomatics, foundations), 70B10. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A fictitious (or inertial) force is an apparent force −m a<sub>frame</sub> (including centrifugal, Coriolis, and Euler terms) added to real interaction forces when writing equations of motion in a non-inertial reference frame.
 
@@ -111,7 +111,7 @@
 
 **Remember:** Defining impulse J = ∫ F dt makes momentum change Δp = J depend only on the integral, not the force profile.
 
-*True by definition.* Rank \#13093. MSC 70A05 (Axiomatics, foundations), 70F35. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#4649. MSC 70A05 (Axiomatics, foundations), 70F35. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The impulse J of a force F(t) acting over a time interval \[t₁, t₂\] is its time integral J = ∫ F(t) dt.
 
@@ -129,7 +129,7 @@
 
 **Remember:** Define an inertial frame by three non-coplanar free straight paths; every other free path tests Newton's law.
 
-*True by definition. Confidence: medium.* Rank \#13466. MSC 70A05 (Axiomatics, foundations), 01A55. arXiv physics.class-ph, physics.hist-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition. Confidence: medium.* Rank \#3878. MSC 70A05 (Axiomatics, foundations), 01A55. arXiv physics.class-ph, physics.hist-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In Lange’s sense, a frame is inertial if three free particles, thrown from one point in three non-coplanar directions, all move in straight lines.
 
@@ -145,7 +145,7 @@
 
 **Remember:** Mapping the skew matrix ṘRᵀ to one vector ω reduces every rigid-body point velocity to v<sub>0</sub> + ω × r.
 
-*True by definition.* Rank \#2638. MSC 70B10 (Kinematics of a rigid body). arXiv physics.class-ph, math-ph. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#181. MSC 70B10 (Kinematics of a rigid body). arXiv physics.class-ph, math-ph. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a rigid body with rotation matrix R(t) ∈ SO(3), the angular velocity vector ω ∈ ℝ³ is the unique vector corresponding to the skew-symmetric matrix Ω = ṘRᵀ via Ω v = ω × v for all v ∈ ℝ³.
 
@@ -163,7 +163,7 @@
 
 **Remember:** Differentiating the rotating unit basis (e<sub>r</sub>, e\_θ) puts transverse acceleration into (1/r)d(r²θ̇)/dt directly.
 
-*Makes the theorem clean to state or prove.* Rank \#9748. MSC 70B05 (Kinematics of a particle). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#763. MSC 70B05 (Kinematics of a particle). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In plane polar coordinates (r, θ), the local orthonormal moving basis consists of the outward radial unit vector e<sub>r</sub> = (cos θ, sin θ) and the transverse unit vector e\_θ = (−sin θ, cos θ), satisfying ė<sub>r</sub> = θ̇ e\_θ and ė\_θ = −θ̇ e<sub>r</sub>.
 
@@ -181,7 +181,7 @@
 
 **Remember:** Using the moving tangent–normal basis T, N splits acceleration into tangential v̇ and centripetal v²κ.
 
-*Makes the theorem clean to state or prove.* Rank \#11787. MSC 70B05 (Kinematics of a particle). arXiv physics.class-ph, math.DG. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#3266. MSC 70B05 (Kinematics of a particle). arXiv physics.class-ph, math.DG. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Along a smooth path of nonzero speed v, the unit tangent T points along velocity and the principal normal N is the unit direction of dT/ds, where s is arc length and κ = \|dT/ds\| is curvature.
 
@@ -200,7 +200,7 @@
 
 **Remember:** Testing equilibrium along constraint-compatible virtual shifts kills workless reactions, leaving δW<sub>applied</sub> = 0.
 
-*True by definition.* Rank \#1323. MSC 70C20 (Statics), 70H30, 49S05. arXiv physics.class-ph, math-ph. Level 1: early undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#381. MSC 70C20 (Statics), 70H30, 49S05. arXiv physics.class-ph, math-ph. Level 1: early undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A virtual displacement δr is an infinitesimal change of configuration at frozen time compatible with all constraints. The virtual work δW is the dot product of forces with δr.
 
@@ -219,7 +219,7 @@
 
 **Remember:** When ∑F = 0, shifting the moment point by a adds −a × ∑F = 0, so choosing a pivot kills unknown reactions.
 
-*True by definition.* Rank \#3169. MSC 70C20 (Statics). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#1753. MSC 70C20 (Statics). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A rigid body is in static equilibrium when its velocity is zero and both the net force ∑ F<sub>i</sub> = 0 and the net torque ∑ r<sub>i</sub> × F<sub>i</sub> = 0 about some origin vanish.
 
@@ -237,7 +237,7 @@
 
 **Remember:** Equal opposite forces F and −F yield zero net force and moment (r<sub>1</sub> − r<sub>2</sub>) × F, which is free of origin choice.
 
-*True by definition.* Rank \#8713. MSC 70C20 (Statics). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#3950. MSC 70C20 (Statics). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A force couple consists of two parallel forces F and −F of equal magnitude and opposite direction acting along distinct lines of action separated by a displacement vector d = r<sub>1</sub> − r<sub>2</sub>.
 
@@ -255,7 +255,7 @@
 
 **Remember:** Weighting position by load intensity locates the centroid where one point force reproduces both total load and moment.
 
-*True by definition.* Rank \#10513. MSC 70C20 (Statics). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#1571. MSC 70C20 (Statics). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The centroid of a geometric region or uniform body is the mean position x̄ = (∫ x dV)/V of all its points, coinciding with the center of gravity in a uniform gravitational field.
 
@@ -273,7 +273,7 @@
 
 **Remember:** Isolating a subsystem and replacing each cut by explicit reaction forces turns internal tensions into solvable loads.
 
-*Makes the theorem clean to state or prove.* Rank \#11337. MSC 70C20 (Statics). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#5531. MSC 70C20 (Statics). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A free-body diagram isolates a chosen body or cut subsection of a structure and replaces every contact, support, and severed internal member by explicit external force and moment vectors.
 
@@ -291,7 +291,7 @@
 
 **Remember:** Setting tan φ = μ<sub>s</sub> turns Coulomb's inequality \|F<sub>t</sub>\| ≤ μ<sub>s</sub> N into a geometric cone bounding stable slopes.
 
-*True by definition.* Rank \#12531. MSC 70C20 (Statics), 70F40. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#5324. MSC 70C20 (Statics), 70F40. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The angle of repose (or friction angle) φ = arctan μ<sub>s</sub> is the steepest inclination angle relative to the horizontal at which a block or granular slope stays at rest under static friction coefficient μ<sub>s</sub> without sliding.
 
@@ -309,7 +309,7 @@
 
 **Remember:** Requiring zero velocity at the contact point locks v<sub>cm</sub> = ω × r and makes static friction do zero instantaneous work.
 
-*True by definition.* Rank \#5379. MSC 70E18 (Motion of a rigid body in contact with a solid surface). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#3214. MSC 70E18 (Motion of a rigid body in contact with a solid surface). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Pure rolling (rolling without slipping) is motion of a rigid body on a stationary surface such that the material point of the body instantaneously touching the surface has zero velocity: v<sub>C</sub> = v<sub>cm</sub> + ω × r<sub>C</sub> = 0.
 
@@ -327,7 +327,7 @@
 
 **Remember:** Defining k = √(I/m) summarizes any mass shape in one length, giving compound pendulum length l<sub>eff</sub> = d + k²/d.
 
-*True by definition.* Rank \#12101. MSC 70E15 (Free motion of a rigid body). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#5621. MSC 70E15 (Free motion of a rigid body). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The radius of gyration k of a rigid body of mass m and moment of inertia I about an axis is the radial distance k = √(I/m) at which concentrating the entire mass produces the same moment of inertia.
 
@@ -345,7 +345,7 @@
 
 **Remember:** Weighting positions by mass defines the center of mass so paired internal forces cancel, leaving Ma = F<sub>ext</sub>.
 
-*True by definition.* Rank \#1352. MSC 70F10 (n-body problems). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#77. MSC 70F10 (n-body problems). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The center of mass is the average of the particle positions, each weighted by its mass.
 
@@ -361,7 +361,7 @@
 
 **Remember:** Defining L = r × p makes central torque vanish and areal speed equal \|L\|/(2m), giving equal areas in equal times.
 
-*True by definition. Confidence: medium.* Rank \#3882. MSC 70F15 (Celestial mechanics), 70F05. arXiv physics.class-ph, math-ph. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition. Confidence: medium.* Rank \#395. MSC 70F15 (Celestial mechanics), 70F05. arXiv physics.class-ph, math-ph. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The angular momentum of a particle of fixed mass m about a center is L = r × p. Here r is its position from the center and p is its mass times its velocity.
 
@@ -379,7 +379,7 @@
 
 **Remember:** Balancing an arc dθ of rope sets dT = μ T dθ, canceling drum radius R to yield T<sub>load</sub> = T<sub>hold</sub> e<sup>μφ</sup>.
 
-*True by definition.* Rank \#11372. MSC 70F40 (Problems involving a system of particles with friction), 70C20. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#8055. MSC 70F40 (Problems involving a system of particles with friction), 70C20. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a flexible rope wrapped through total angle φ around a cylindrical bollard with friction coefficient μ, incipient slip occurs when local normal force dN = T dθ balances tangential friction dT = μ dN on every infinitesimal arc dθ.
 
@@ -397,7 +397,7 @@
 
 **Remember:** Defining a conservative force by path-independent work makes work from a base point a potential Φ with F = −∇Φ.
 
-*True by definition.* Rank \#1375. MSC 70H33 (Symmetries and conservation laws, reverse symmetries, invariant manifolds and their bifurcations, reduction for problems in Hamiltonian and Lagrangian mechanics), 70G45. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#683. MSC 70H33 (Symmetries and conservation laws, reverse symmetries, invariant manifolds and their bifurcations, reduction for problems in Hamiltonian and Lagrangian mechanics), 70G45. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** A force field is conservative if the work it does on a particle moving between two points does not depend on the path.
 
@@ -413,7 +413,7 @@
 
 **Remember:** Defining Q as stored energy over energy lost per radian fixes both resonant peak gain Q and fractional bandwidth 1/Q.
 
-*True by definition.* Rank \#7889. MSC 70J30 (Free motions in linear vibration theory), 70J35. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#3829. MSC 70J30 (Free motions in linear vibration theory), 70J35. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The quality factor Q of a lightly damped harmonic resonator is the dimensionless ratio of energy stored in the oscillator to energy dissipated per radian of oscillation, equaling Q = 1/(2ζ) for damping ratio ζ.
 
@@ -431,7 +431,7 @@
 
 **Remember:** Rescaling drag by critical damping defines ζ = c/(2√(km)), so free oscillations occur if and only if ζ &lt; 1.
 
-*Makes the theorem clean to state or prove.* Rank \#10547. MSC 70J30 (Free motions in linear vibration theory). arXiv math-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#4521. MSC 70J30 (Free motions in linear vibration theory). arXiv math-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A mass–spring system has mass m &gt; 0, stiffness k &gt; 0 and displacement q from equilibrium. Drag exerts the force −cq̇ with c ≥ 0. The damping ratio is ζ = c/(2√(km)), the drag coefficient c as a fraction of the critical value 2√(km).
 
@@ -447,7 +447,7 @@
 
 **Remember:** A transfer ellipse tangent to both circular orbits aligns impulses with velocity, minimizing two-burn transfer Δv.
 
-*Makes the theorem clean to state or prove.* Rank \#7927. MSC 70M20 (Orbital mechanics), 49N90, 49N25. arXiv physics.space-ph, astro-ph.EP. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#3097. MSC 70M20 (Orbital mechanics), 49N90, 49N25. arXiv physics.space-ph, astro-ph.EP. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A Hohmann transfer orbit is a half-elliptic trajectory whose periapsis and apoapsis are tangent to two coaxial coplanar circular orbits of radii r₁ and r₂.
 
@@ -465,7 +465,7 @@
 
 **Remember:** Specific orbital energy ε = v²/2 − μ/r = −μ/(2a) gives vis-viva speed v² = μ(2/r − 1/a) at every radius.
 
-*Makes the theorem clean to state or prove.* Rank \#11806. MSC 70M20 (Orbital mechanics), 70F05. arXiv astro-ph.EP, physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#5933. MSC 70M20 (Orbital mechanics), 70F05. arXiv astro-ph.EP, physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In a gravitational two-body orbit with parameter μ = G(m₁ + m₂), the specific orbital energy ε = v²/2 − μ/r is total mechanical energy divided by reduced mass.
 
@@ -483,7 +483,7 @@
 
 **Remember:** Cumulative impulse per unit mass Δv = ∫\|T/m\| dt makes multi-burn mission requirements strictly additive.
 
-*Makes the theorem clean to state or prove.* Rank \#9784. MSC 70P05 (Variable mass, rockets), 70M20. arXiv physics.space-ph, physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#4447. MSC 70P05 (Variable mass, rockets), 70M20. arXiv physics.space-ph, physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The delta-v of a propulsive maneuver is the scalar time integral ∫ \|T(t)\|/m(t) dt of thrust acceleration, measuring total impulse per unit instantaneous spacecraft mass.
 
@@ -501,7 +501,7 @@
 
 **Remember:** Dividing thrust by propellant weight flow gives I<sub>sp</sub> = v<sub>e</sub>/g₀ in seconds, ranking engines independent of scale.
 
-*True by definition.* Rank \#10586. MSC 70P05 (Variable mass, rockets). arXiv physics.space-ph, physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#4120. MSC 70P05 (Variable mass, rockets). arXiv physics.space-ph, physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Specific impulse I<sub>sp</sub> = F/(ṁ g₀) = v<sub>e</sub>/g₀ is the impulse delivered per unit sea-level weight of expended propellant, measured universally in seconds.
 
@@ -519,7 +519,7 @@
 
 **Remember:** Separating structural ratio ε from payload fraction λ proves shedding empty stages beats the single-stage Δv cap.
 
-*Makes the theorem clean to state or prove.* Rank \#11403. MSC 70P05 (Variable mass, rockets). arXiv physics.space-ph, physics.class-ph. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#4545. MSC 70P05 (Variable mass, rockets). arXiv physics.space-ph, physics.class-ph. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For each rocket stage, the payload fraction λ is payload mass over total initial mass, while the structural ratio ε is dry stage mass over dry plus propellant mass.
 
@@ -537,7 +537,7 @@
 
 **Remember:** Dimensionless T/W &gt; 1 sets the liftoff threshold and quantifies ascent gravity loss ∫ g sin γ dt.
 
-*Makes the theorem clean to state or prove.* Rank \#12316. MSC 70P05 (Variable mass, rockets). arXiv physics.space-ph, physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#5241. MSC 70P05 (Variable mass, rockets). arXiv physics.space-ph, physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The thrust-to-weight ratio T/(mg) compares engine thrust to local vehicle weight, while gravity loss Δv<sub>grav</sub> = ∫ g sin γ dt measures the velocity increment spent merely fighting gravity along flight-path angle γ.
 
@@ -555,7 +555,7 @@
 
 **Remember:** Using mass ratio m₀/m<sub>f</sub> and exhaust speed v<sub>e</sub> gives Δv = v<sub>e</sub> ln(m₀/m<sub>f</sub>), independent of thrust timing.
 
-*Makes the theorem clean to state or prove.* Rank \#12855. MSC 70P05 (Variable mass, rockets). arXiv physics.class-ph, physics.space-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#5023. MSC 70P05 (Variable mass, rockets). arXiv physics.class-ph, physics.space-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a rocket expelling propellant at constant relative exhaust speed v<sub>e</sub>, the mass ratio is m₀/m<sub>f</sub>, initial wet mass divided by final dry mass.
 
@@ -573,7 +573,7 @@
 
 **Remember:** Treating −m<sub>i</sub> a<sub>i</sub> as an inertial force puts ∑(F<sub>i</sub> − m<sub>i</sub> a<sub>i</sub>)·δr<sub>i</sub> = 0 in static form, erasing ideal reactions.
 
-*Makes the theorem clean to state or prove.* Rank \#1521. MSC 70A05 (Axiomatics, foundations), 70H30, 49S05. arXiv physics.class-ph, math-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#1289. MSC 70A05 (Axiomatics, foundations), 70H30, 49S05. arXiv physics.class-ph, math-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** D'Alembert's principle introduces the reversed effective (inertial) force −m<sub>i</sub> a<sub>i</sub> on each particle and states that the total virtual work of applied plus inertial forces vanishes for every reversible virtual displacement compatible with the constraints: ∑ (F<sub>i</sub> − m<sub>i</sub> a<sub>i</sub>) · δr<sub>i</sub> = 0.
 
@@ -592,7 +592,7 @@
 
 **Remember:** Collecting boosts, rotations, and spacetime translations into one 10D Lie group unifies all ten classical invariants.
 
-*Makes the theorem clean to state or prove.* Rank \#10768. MSC 70A05 (Axiomatics, foundations), 70G65. arXiv math-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#6075. MSC 70A05 (Axiomatics, foundations), 70G65. arXiv math-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The inhomogeneous Galilean group is the 10-dimensional Lie group generated by time translations, spatial translations, spatial rotations, and constant-velocity Galilean boosts acting on Newtonian spacetime ℝ × ℝ³.
 
@@ -610,7 +610,7 @@
 
 **Remember:** Lifting SO(3) to unit quaternions q = cos(θ/2) + u sin(θ/2) removes gimbal lock and composes rotations by product.
 
-*Makes the theorem clean to state or prove.* Rank \#4760. MSC 70B10 (Kinematics of a rigid body), 70B15. arXiv physics.class-ph, cs.RO. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#2974. MSC 70B10 (Kinematics of a rigid body), 70B15. arXiv physics.class-ph, cs.RO. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A unit quaternion (versor) q = cos(θ/2) + u sin(θ/2) encodes rotation by angle θ about unit axis u, acting on a vector v by conjugation qvq⁻¹.
 
@@ -629,7 +629,7 @@
 
 **Remember:** Since a unit axis matrix K satisfies K³ = −K, the infinite series exp(θK) collapses to I + sin θ K + (1 − cos θ)K².
 
-*True by definition.* Rank \#5586. MSC 70B10 (Kinematics of a rigid body), 22E70, 51J15. arXiv physics.class-ph, math.DG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#3453. MSC 70B10 (Kinematics of a rigid body), 22E70, 51J15. arXiv physics.class-ph, math.DG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Given a unit rotation axis k ∈ ℝ³ and angle θ, let K be the skew-symmetric cross-product matrix Kv = k × v; the finite rotation matrix is defined as the matrix exponential R = exp(θK).
 
@@ -647,7 +647,7 @@
 
 **Remember:** Differentiating forward kinematics gives twist V = J(q)q̇, and virtual work duality yields joint torque τ = Jᵀ F.
 
-*Makes the theorem clean to state or prove.* Rank \#6484. MSC 70B15 (Kinematics of mechanisms and robots), 70E60. arXiv cs.RO. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#6192. MSC 70B15 (Kinematics of mechanisms and robots), 70E60. arXiv cs.RO. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The manipulator Jacobian J(q) is the linear map sending joint velocity vectors q̇ to the end-effector's spatial linear and angular velocity twist V = J(q)q̇.
 
@@ -665,7 +665,7 @@
 
 **Remember:** Factoring SO(3) into three axis rotations (φ, θ, ψ) makes spin and precession cyclic angles for symmetric tops.
 
-*Makes the theorem clean to state or prove.* Rank \#8139. MSC 70B10 (Kinematics of a rigid body), 70E17. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#2691. MSC 70B10 (Kinematics of a rigid body), 70E17. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Euler angles (φ, θ, ψ) parameterize every 3D rotation matrix R ∈ SO(3) as a product R<sub>z</sub>(φ) R<sub>x</sub>(θ) R<sub>z</sub>(ψ) of three successive rotations about the vertical axis, the line of nodes, and the body symmetry axis.
 
@@ -683,7 +683,7 @@
 
 **Remember:** Splitting a rigid motion into rotation about a screw axis plus parallel shift proves Chasles's theorem.
 
-*Makes the theorem clean to state or prove.* Rank \#8906. MSC 70B10 (Kinematics of a rigid body), 53Z30, 20H15. arXiv physics.class-ph, math.DG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#1905. MSC 70B10 (Kinematics of a rigid body), 53Z30, 20H15. arXiv physics.class-ph, math.DG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A screw displacement rotates space by an angle θ about a line called the screw axis and translates parallel to that same line.
 
@@ -702,7 +702,7 @@
 
 **Remember:** Subtracting joint constraint counts from rigid-link freedoms gives mechanism mobility without solving loop equations.
 
-*True by definition.* Rank \#8941. MSC 70B15 (Kinematics of mechanisms and robots). arXiv cs.RO, physics.class-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#6393. MSC 70B15 (Kinematics of mechanisms and robots). arXiv cs.RO, physics.class-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a linkage of N rigid bodies (one fixed ground) joined by j joints with individual freedoms f<sub>i</sub> in ambient rigid dimension d (3 planar, 6 spatial), the Grübler–Kutzbach mobility is M = d(N − 1 − j) + ∑ f<sub>i</sub>.
 
@@ -720,7 +720,7 @@
 
 **Remember:** Aligning link axes along joints and common normals cuts every 6-DOF transform to four DH parameters.
 
-*Makes the theorem clean to state or prove.* Rank \#9978. MSC 70B15 (Kinematics of mechanisms and robots). arXiv cs.RO. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#6605. MSC 70B15 (Kinematics of mechanisms and robots). arXiv cs.RO. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Denavit–Hartenberg (DH) convention attaches each link's z-axis along its joint axis and its x-axis along the common normal to the previous joint axis, reducing the rigid transform between adjacent links to four parameters (a, α, d, θ).
 
@@ -738,7 +738,7 @@
 
 **Remember:** Locating the unique point of zero velocity turns any planar rigid velocity field into pure rotation around it.
 
-*True by definition.* Rank \#10800. MSC 70B10 (Kinematics of a rigid body). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#6447. MSC 70B10 (Kinematics of a rigid body). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a rigid body moving in a plane with nonzero angular velocity ω, the instantaneous center of rotation (IC) is the unique point in the plane whose instantaneous velocity is zero.
 
@@ -756,7 +756,7 @@
 
 **Remember:** Adjoining ε with ε² = 0 to quaternions lets one unit dual quaternion compose both 3D rotation and translation.
 
-*Makes the theorem clean to state or prove.* Rank \#11533. MSC 70B10 (Kinematics of a rigid body), 70B15, 51J15. arXiv cs.RO, math.DG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#4529. MSC 70B10 (Kinematics of a rigid body), 70B15, 51J15. arXiv cs.RO, math.DG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A dual quaternion has the form q = q<sub>r</sub> + ε q<sub>d</sub> where q<sub>r</sub>, q<sub>d</sub> are quaternions and the dual unit satisfies ε² = 0; it is a unit dual quaternion when \|q<sub>r</sub>\| = 1 and q<sub>r</sub> · q<sub>d</sub> = 0.
 
@@ -774,7 +774,7 @@
 
 **Remember:** Packaging strain and load work into total potential Π makes equilibria critical points and stability minima.
 
-*True by definition.* Rank \#4102. MSC 70C20 (Statics), 70H30. arXiv physics.class-ph, math-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#4652. MSC 70C20 (Statics), 70H30. arXiv physics.class-ph, math-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The total potential energy Π(q) of a conservative static system is the sum of its internal potential energy and the potential of applied external loads; the minimum total potential energy principle characterizes stable equilibria as local minima of Π.
 
@@ -792,7 +792,7 @@
 
 **Remember:** Defining static determinacy by an invertible equilibrium matrix guarantees bar forces depend only on loads, not elasticity.
 
-*Rules out counterexamples.* Rank \#8171. MSC 70C20 (Statics). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#2405. MSC 70C20 (Statics). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A pin-jointed framework or structure is statically determinate when its linear force-and-moment equilibrium equations form a square, nonsingular system for all internal member forces and support reactions; otherwise it is statically indeterminate (or a mechanism).
 
@@ -810,7 +810,7 @@
 
 **Remember:** Requiring an inextensible chain to carry purely tangential tension fixes T<sub>x</sub> constant and forces y(x) = a cosh(x/a).
 
-*True by definition.* Rank \#10003. MSC 70C20 (Statics), 49S05. arXiv physics.class-ph, math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#2492. MSC 70C20 (Statics), 49S05. arXiv physics.class-ph, math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** An idealized flexible, inextensible uniform chain carries zero bending moment, so its internal tension vector T is everywhere tangent to the curve y(x); its equilibrium shape under uniform gravity is the catenary.
 
@@ -828,7 +828,7 @@
 
 **Remember:** Drawing the dual force graph whose edges match bar directions makes every joint's ∑F = 0 a closed polygon.
 
-*Makes the theorem clean to state or prove.* Rank \#12203. MSC 70C20 (Statics), 52C25. arXiv physics.class-ph, math.CO. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#6617. MSC 70C20 (Statics), 52C25. arXiv physics.class-ph, math.CO. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A Cremona (Maxwell–Cremona) diagram for a planar truss is a reciprocal geometric figure in which each truss bar corresponds to a parallel (or perpendicular) edge whose length equals that bar's axial force, and each truss joint corresponds to a closed polygon.
 
@@ -846,7 +846,7 @@
 
 **Remember:** Pairing force and torque into wrench W = (F, τ) adds loads linearly and reduces them to Poinsot's central axis.
 
-*Makes the theorem clean to state or prove.* Rank \#12783. MSC 70C20 (Statics), 70B10. arXiv physics.class-ph, cs.RO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#8444. MSC 70C20 (Statics), 70B10. arXiv physics.class-ph, cs.RO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A wrench on a rigid body is the six-vector W = (F, τ) pairing net force F with net torque τ about a reference origin; a single force at point P gives W = (F, P × F).
 
@@ -865,7 +865,7 @@
 
 **Remember:** Defining inertia as the symmetric map I(ω) = L lets the spectral theorem produce orthogonal principal axes.
 
-*True by definition.* Rank \#2164. MSC 70E15 (Free motion of a rigid body), 70B10. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#967. MSC 70E15 (Free motion of a rigid body), 70B10. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For rotation about a fixed point, the inertia operator I is the symmetric linear map that sends angular velocity to angular momentum about that point. A principal axis is a line through the point along an eigenvector of I.
 
@@ -881,7 +881,7 @@
 
 **Remember:** Writing dL/dt = τ in the body's principal frame freezes I into three constants, yielding Euler's equations.
 
-*Makes the theorem clean to state or prove.* Rank \#4795. MSC 70E15 (Free motion of a rigid body), 70E17. arXiv physics.class-ph, math-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#2142. MSC 70E15 (Free motion of a rigid body), 70E17. arXiv physics.class-ph, math-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In the body-fixed frame aligned with a rigid body's principal axes, the inertia tensor is a constant diagonal matrix I = diag(I₁, I₂, I₃) and the lab time derivative of a vector v is v̇ + ω × v.
 
@@ -900,7 +900,7 @@
 
 **Remember:** Setting I<sub>1</sub> = I<sub>2</sub> with center of mass on the symmetry axis yields two cyclic Euler angles, reducing the heavy top to 1D.
 
-*True by definition.* Rank \#4837. MSC 70E17 (Motion of a rigid body with a fixed point), 70E40. arXiv math-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6145. MSC 70E17 (Motion of a rigid body with a fixed point), 70E40. arXiv math-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Lagrange top is a heavy rigid body with a fixed point whose principal moments satisfy I<sub>1</sub> = I<sub>2</sub> and whose center of mass lies on the third principal axis.
 
@@ -918,7 +918,7 @@
 
 **Remember:** Referencing angular momentum to the center of mass splits rigid dynamics cleanly into F = ma<sub>cm</sub> and τ<sub>cm</sub> = dL<sub>cm</sub>/dt.
 
-*Makes the theorem clean to state or prove.* Rank \#5626. MSC 70E15 (Free motion of a rigid body). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#4427. MSC 70E15 (Free motion of a rigid body). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Euler's laws of motion govern a rigid body by two independent vector equations: net external force equals rate of change of linear momentum (F = dp/dt), and net external torque about the center of mass equals rate of change of centroidal angular momentum (τ<sub>cm</sub> = dL<sub>cm</sub>/dt).
 
@@ -936,7 +936,7 @@
 
 **Remember:** When rotor spin dominates angular momentum L ≈ I<sub>s</sub> ω<sub>s</sub> e<sub>3</sub>, τ = dL/dt = Ω × L gives precession rate Ω = Mgr/(I<sub>s</sub> ω<sub>s</sub>).
 
-*Makes the theorem clean to state or prove.* Rank \#6528. MSC 70E05 (Motion of the gyroscope). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#3002. MSC 70E05 (Motion of the gyroscope). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A fast gyroscope is an axially symmetric spinning rotor whose spin angular momentum I<sub>s</sub> ω<sub>s</sub> along its symmetry axis greatly exceeds any transverse angular momentum, so L ≈ I<sub>s</sub> ω<sub>s</sub> e<sub>3</sub>.
 
@@ -954,7 +954,7 @@
 
 **Remember:** Stacking force and torque into one 6D spatial wrench turns coupled rigid-body dynamics into one 6×6 matrix equation.
 
-*Makes the theorem clean to state or prove.* Rank \#6571. MSC 70E55 (Dynamics of multibody systems), 70E15. arXiv cs.RO, physics.class-ph. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#3664. MSC 70E55 (Dynamics of multibody systems), 70E15. arXiv cs.RO, physics.class-ph. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Newton–Euler equations combine Euler's translational and rotational laws for a rigid body into a single 6-component spatial matrix equation relating the spatial wrench (F, τ) to the 6×6 spatial inertia matrix and spatial acceleration (a, α).
 
@@ -972,7 +972,7 @@
 
 **Remember:** Freezing all pairwise distances collapses infinitely many material points onto the 6D Lie group SE(3).
 
-*True by definition.* Rank \#8973. MSC 70E15 (Free motion of a rigid body), 70B10. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#5366. MSC 70E15 (Free motion of a rigid body), 70B10. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A rigid body is a continuum whose material points maintain constant pairwise Euclidean distances at all times, so every configuration is specified by a translation x ∈ ℝ³ and rotation R ∈ SO(3) of a body-fixed frame.
 
@@ -990,7 +990,7 @@
 
 **Remember:** Giving a projectile or satellite high axial spin L<sub>3</sub> makes small transverse impulses tilt the axis only by ΔL/L<sub>3</sub>.
 
-*Makes the theorem clean to state or prove.* Rank \#9012. MSC 70E50 (Stability problems in rigid body dynamics), 70E05. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#7578. MSC 70E50 (Stability problems in rigid body dynamics), 70E05. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Spin stabilization maintains the attitude of an axially symmetric rigid body by imparting a high spin angular momentum L<sub>3</sub> = I<sub>3</sub> ω<sub>3</sub> along its longitudinal axis so that external disturbing impulses produce only small conical nutation.
 
@@ -1008,7 +1008,7 @@
 
 **Remember:** Treating trajectory (q, q̇, q̈) as known turns nonlinear robot ODEs into direct algebraic evaluation of joint torques τ.
 
-*True by definition.* Rank \#9051. MSC 70E60 (Robot dynamics and control of rigid bodies), 70E55. arXiv cs.RO. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#9388. MSC 70E60 (Robot dynamics and control of rigid bodies), 70E55. arXiv cs.RO. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Inverse rigid-body dynamics evaluates the required joint forces and torques τ = M(q)q̈ + C(q, q̇)q̇ + g(q) directly from a prescribed motion trajectory (q(t), q̇(t), q̈(t)) and known link inertial parameters.
 
@@ -1026,7 +1026,7 @@
 
 **Remember:** Expanding 1/r² gravity across a finite body adds a tidal potential ∝ n̂·I n̂, minimized when minimum inertia points radially.
 
-*Makes the theorem clean to state or prove.* Rank \#10038. MSC 70E20 (Perturbation methods for rigid body dynamics), 70E50. arXiv physics.class-ph, astro-ph.EP. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#7598. MSC 70E20 (Perturbation methods for rigid body dynamics), 70E50. arXiv physics.class-ph, astro-ph.EP. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The gravity-gradient torque on a finite rigid satellite at orbital distance r with radial unit vector n̂ is the first-order tidal moment τ<sub>gg</sub> = (3μ/r³) n̂ × (I n̂) arising from the inverse-square variation of gravity across the body.
 
@@ -1044,7 +1044,7 @@
 
 **Remember:** Tracking the second Euler angle θ separates nodding nutation into a 1D effective potential between two turning circles.
 
-*Makes the theorem clean to state or prove.* Rank \#10840. MSC 70E05 (Motion of the gyroscope), 70E17. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#7257. MSC 70E05 (Motion of the gyroscope), 70E17. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Nutation of an axially symmetric spinning body is the periodic oscillation of its polar tilt angle θ (the second Euler angle) between two extreme inclinations while its axis precesses.
 
@@ -1062,7 +1062,7 @@
 
 **Remember:** Fixing space angular momentum L forces an axially symmetric free rotor's symmetry axis to sweep a cone around L.
 
-*Makes the theorem clean to state or prove.* Rank \#10881. MSC 70E05 (Motion of the gyroscope), 70E15. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#4674. MSC 70E05 (Motion of the gyroscope), 70E15. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Torque-free precession is the steady conical rotation of a freely spinning rigid body's symmetry axis around its constant spatial angular momentum vector L in the absence of external torques.
 
@@ -1080,7 +1080,7 @@
 
 **Remember:** The inertia ellipsoid u·Iu = 2T has normal Iω = L, so constant energy and L force it to roll on a fixed plane.
 
-*Makes the theorem clean to state or prove.* Rank \#11559. MSC 70E15 (Free motion of a rigid body), 70G45. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#7496. MSC 70E15 (Free motion of a rigid body), 70G45. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The inertia ellipsoid of a rigid body is the set of vectors u with u·Iu = 2T, attached to the body at its center of mass. Here I is the inertia operator, which sends angular velocity to angular momentum, and T is the rotational kinetic energy.
 
@@ -1096,7 +1096,7 @@
 
 **Remember:** Striking at distance l = I<sub>O</sub>/(md) from a pivot makes translational and rotational recoil cancel, leaving zero pivot shock.
 
-*True by definition.* Rank \#11582. MSC 70E17 (Motion of a rigid body with a fixed point), 70F35. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#7269. MSC 70E17 (Motion of a rigid body with a fixed point), 70F35. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a planar rigid body of mass m pivoted at O with center of mass at distance d and pivot inertia I<sub>O</sub>, the center of percussion is the point along the pivot–CM line at distance l = I<sub>O</sub> / (md) from O.
 
@@ -1114,7 +1114,7 @@
 
 **Remember:** Shifting an inertia axis from the center of mass kills the linear cross term, leaving I = I<sub>cm</sub> + Md².
 
-*True by definition.* Rank \#12613. MSC 70E99 (Dynamics of a rigid body and of multibody systems). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#5914. MSC 70E99 (Dynamics of a rigid body and of multibody systems). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The center of mass is the point from which the mass-weighted displacements sum to zero. The moment of inertia about an axis is the sum of mass times squared distance from the axis.
 
@@ -1130,7 +1130,7 @@
 
 **Remember:** Linearizing Euler's equations for a nearly spherical oblate rotator gives free polar wobble rate ((I<sub>3</sub> − I<sub>1</sub>)/I<sub>1</sub>)Ω.
 
-*Makes the theorem clean to state or prove.* Rank \#12627. MSC 70E20 (Perturbation methods for rigid body dynamics), 70E15. arXiv physics.geo-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#7135. MSC 70E20 (Perturbation methods for rigid body dynamics), 70E15. arXiv physics.geo-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Free Eulerian nutation (realized on Earth as the Chandler wobble) is the small-amplitude precession of the rotation axis relative to the body's symmetry axis when the two are slightly misaligned.
 
@@ -1148,7 +1148,7 @@
 
 **Remember:** Solving position constraints f(r, t) = 0 by generalized coordinates eliminates all ideal reaction forces.
 
-*True by definition.* Rank \#1840. MSC 70F20 (Holonomic systems related to the dynamics of a system of particles), 70G10. arXiv physics.class-ph, math-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#1731. MSC 70F20 (Holonomic systems related to the dynamics of a system of particles), 70G10. arXiv physics.class-ph, math-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A constraint is holonomic when it restricts only positions and time through equations f<sub>j</sub>(r₁, …, r<sub>N</sub>, t) = 0, cutting out a lower-dimensional configuration surface parameterized by independent generalized coordinates q₁, …, q<sub>n</sub>.
 
@@ -1167,7 +1167,7 @@
 
 **Remember:** Differentiating the virial G = ∑ r·p gives 2T − nV for degree-n potentials, so bounded G forces 2⟨T⟩ = n⟨V⟩.
 
-*Makes the theorem clean to state or prove.* Rank \#2201. MSC 70F10 (n-body problems), 70H33, 82B40. arXiv physics.class-ph, math-ph. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#1468. MSC 70F10 (n-body problems), 70H33, 82B40. arXiv physics.class-ph, math-ph. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The virial G is the sum over particles of position dotted with momentum.
 
@@ -1185,7 +1185,7 @@
 
 **Remember:** Demanding a constant rational apsidal frequency ratio β for all circular radii forces V(r) to be −k/r or ½kr².
 
-*Rules out counterexamples.* Rank \#2233. MSC 70F17 (Inverse problems for systems of particles), 70F05. arXiv physics.class-ph, math-ph. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#1982. MSC 70F17 (Inverse problems for systems of particles), 70F05. arXiv physics.class-ph, math-ph. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A central-force potential V(r) has the Bertrand property if every bounded orbit near circular equilibria is closed, meaning the ratio β(r<sub>0</sub>) of radial oscillation frequency to orbital frequency is a rational constant independent of radius r<sub>0</sub>.
 
@@ -1203,7 +1203,7 @@
 
 **Remember:** Subtracting the mass-weighted mean velocity V cancels cross terms, splitting kinetic energy cleanly.
 
-*True by definition.* Rank \#4137. MSC 70F10 (n-body problems). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#3536. MSC 70F10 (n-body problems). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For particles of constant positive mass, the center of mass moves at the mass-weighted mean velocity V. Each particle’s relative velocity is its velocity minus V.
 
@@ -1219,7 +1219,7 @@
 
 **Remember:** Adding centrifugal energy into U(r) = V(r) + ℓ²/(2mr²) makes radial motion 1D, with circular orbits at U′ = 0.
 
-*Makes the theorem clean to state or prove.* Rank \#5667. MSC 70F05 (Two-body problems), 70H03. arXiv math-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#1668. MSC 70F05 (Two-body problems), 70H03. arXiv math-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a particle of mass m in a central potential V(r), fix the magnitude ℓ of its angular momentum. The effective potential U(r)=V(r)+ℓ²/(2mr²) includes the kinetic energy due to turning about the center.
 
@@ -1235,7 +1235,7 @@
 
 **Remember:** Linking each body to the center of mass of previous bodies removes translation while keeping kinetic energy purely diagonal.
 
-*Makes the theorem clean to state or prove.* Rank \#5712. MSC 70F10 (n-body problems), 70F15. arXiv math-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#3030. MSC 70F10 (n-body problems), 70F15. arXiv math-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Jacobi coordinates for N particles define N − 1 relative vectors r<sub>j</sub> from the center of mass of particles 1, …, j to particle j + 1, together with the total center of mass R<sub>N</sub>.
 
@@ -1253,7 +1253,7 @@
 
 **Remember:** Projecting an orbit onto its auxiliary circle turns swept focus area into Kepler's equation E − e sin E = M.
 
-*True by definition.* Rank \#6606. MSC 70F15 (Celestial mechanics). arXiv astro-ph.EP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#2575. MSC 70F15 (Celestial mechanics). arXiv astro-ph.EP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The auxiliary circle of a noncircular Kepler ellipse has the major axis as diameter, and squeezing it toward that axis gives the ellipse. Let Q be the circle point that squeezes onto the body. The eccentric anomaly E is the angle at the circle’s center from the closest-approach point to Q, in the direction of motion.
 
@@ -1269,7 +1269,7 @@
 
 **Remember:** Using separation r = r₁ − r₂ and reduced mass 1/μ = 1/m₁ + 1/m₂ collapses two coupled bodies to μr̈ = F(r).
 
-*True by definition.* Rank \#7358. MSC 70F05 (Two-body problems). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#2140. MSC 70F05 (Two-body problems). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For two particles of constant positive masses m₁ and m₂, the separation r is the first position minus the second. Their reduced mass μ is defined by 1/μ = 1/m₁ + 1/m₂.
 
@@ -1285,7 +1285,7 @@
 
 **Remember:** Writing descent time T(y<sub>0</sub>) as an Abel integral of ds/√(y<sub>0</sub> − y) lets Abel inversion recover the cycloid uniquely.
 
-*True by definition.* Rank \#8196. MSC 70F17 (Inverse problems for systems of particles), 45E10. arXiv physics.class-ph, math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#4021. MSC 70F17 (Inverse problems for systems of particles), 45E10. arXiv physics.class-ph, math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A tautochrone (or isochrone) curve is a planar wire along which a frictionless bead released from rest in uniform gravity reaches the bottom in a constant time T independent of its initial release height y<sub>0</sub>.
 
@@ -1303,7 +1303,7 @@
 
 **Remember:** Writing Jacobi's constant in Kepler elements gives T<sub>p</sub> = a<sub>p</sub>/a + 2√((a/a<sub>p</sub>)(1−e²)) cos i, conserved across flybys.
 
-*True by definition.* Rank \#9091. MSC 70F15 (Celestial mechanics), 70F07. arXiv astro-ph.EP, physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5025. MSC 70F15 (Celestial mechanics), 70F07. arXiv astro-ph.EP, physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Tisserand's parameter of a small body with orbital elements (a, e, i) relative to a circularly orbiting perturbing planet of semi-major axis a<sub>p</sub> is T<sub>p</sub> = a<sub>p</sub>/a + 2√((a/a<sub>p</sub>)(1 − e²)) cos i.
 
@@ -1321,7 +1321,7 @@
 
 **Remember:** Modeling dry friction as F<sub>t</sub> ∈ −μ N sgn(v) unifies static sticking and kinetic sliding into one maximal dissipation law.
 
-*True by definition.* Rank \#9124. MSC 70F40 (Problems involving a system of particles with friction). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#3570. MSC 70F40 (Problems involving a system of particles with friction). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Coulomb's law of dry friction states that tangential contact resistance satisfies \|F<sub>t</sub>\| ≤ μ<sub>s</sub> N at zero relative velocity and opposes slip with magnitude F<sub>t</sub> = −μ<sub>k</sub> N v/\|v\| during sliding, independent of apparent contact area.
 
@@ -1339,7 +1339,7 @@
 
 **Remember:** Corotating with circling primaries removes time from H, yielding a conserved Jacobi constant that bounds motion.
 
-*True by definition.* Rank \#10071. MSC 70F07 (Three-body problems), 70H33. arXiv physics.class-ph, math.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#9227. MSC 70F07 (Three-body problems), 70H33. arXiv physics.class-ph, math.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In the circular restricted three-body problem, two bodies circle their common center and a third body of negligible mass moves in their gravity. In coordinates rotating with the pair, the two bodies stand still (our own), and Jacobi’s constant is minus twice the Hamiltonian per unit test mass.
 
@@ -1355,7 +1355,7 @@
 
 **Remember:** Adding a C/r³ central force only shifts the centrifugal term L²/(mr³), multiplying angular speed by k at identical r(t).
 
-*True by definition.* Rank \#10106. MSC 70F05 (Two-body problems), 70F15. arXiv physics.class-ph, astro-ph.EP. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#5769. MSC 70F05 (Two-body problems), 70F15. arXiv physics.class-ph, astro-ph.EP. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** In Newton's theorem of revolving orbits, modifying a central force F(r) by adding an inverse-cube central force (L²/(mr³))(1 − k²) rescales the centrifugal barrier without altering radial dynamics.
 
@@ -1373,7 +1373,7 @@
 
 **Remember:** Setting u(θ) = 1/r with dθ/dt = hu² turns inverse-square gravity into linear u″ + u = k/h², giving conics.
 
-*Makes the theorem clean to state or prove.* Rank \#11943. MSC 70F05 (Two-body problems), 70F15. arXiv physics.class-ph, math-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#6809. MSC 70F05 (Two-body problems), 70F15. arXiv physics.class-ph, math-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Describe a central-force orbit by the reciprocal radius u = 1/r as a function of the polar angle θ. The conserved angular momentum h per unit mass lets θ replace time, since dθ/dt = hu² (our own).
 
@@ -1389,7 +1389,7 @@
 
 **Remember:** Defining e = (v × (r × v))/μ − r/\|r\| gives a conserved periapsis vector that vanishes smoothly on circular orbits.
 
-*Makes the theorem clean to state or prove.* Rank \#12415. MSC 70F15 (Celestial mechanics). arXiv astro-ph.EP. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#6396. MSC 70F15 (Celestial mechanics). arXiv astro-ph.EP. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The eccentricity vector is built from the relative position r ≠ 0 and velocity v alone: e = (v × (r × v))/μ − r/\|r\|. Here μ is the gravitational constant times the combined mass in the Newtonian two-body problem.
 
@@ -1405,7 +1405,7 @@
 
 **Remember:** Making every gravity vector equal −λ times center-of-mass position reduces N-body collapse to scalar s̈ = −λ/s².
 
-*Makes the theorem clean to state or prove.* Rank \#12791. MSC 70F10 (n-body problems). arXiv physics.class-ph, math.DS. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#9625. MSC 70F10 (n-body problems). arXiv physics.class-ph, math.DS. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In a central configuration, each body’s gravitational acceleration is one common negative multiple of its displacement from the center of mass.
 
@@ -1421,7 +1421,7 @@
 
 **Remember:** Plotting velocity v(θ) from the origin gives constant \|dv/dθ\| under inverse-square gravity, tracing a circle.
 
-*Makes the theorem clean to state or prove.* Rank \#13026. MSC 70F05 (Two-body problems), 70F15. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#8114. MSC 70F05 (Two-body problems), 70F15. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The hodograph is the path traced by the tip of the velocity vector, drawn with its tail fixed at the origin.
 
@@ -1439,7 +1439,7 @@
 
 **Remember:** Linear velocity constraints keep actual velocity inside the workless subspace, so ideal reactions conserve energy.
 
-*Rules out counterexamples.* Rank \#13362. MSC 70F25 (Nonholonomic systems related to the dynamics of a system of particles), 70H33. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#7938. MSC 70F25 (Nonholonomic systems related to the dynamics of a system of particles), 70H33. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A homogeneous linear velocity constraint restricts velocities to a vector subspace at each position, so the actual velocity always lies in it (our own). An ideal reaction force does no work on any vector in that subspace.
 
@@ -1455,7 +1455,7 @@
 
 **Remember:** Doubling configuration space Q to pairs (q, p) ∈ T\*Q makes autonomous orbits unique non-intersecting flowlines.
 
-*Makes the theorem clean to state or prove.* Rank \#1541. MSC 70G10 (Generalized coordinates; event, impulse-energy, configuration, state, or phase space for problems in mechanics), 70H05, 51P05. arXiv physics.class-ph, math-ph. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#42. MSC 70G10 (Generalized coordinates; event, impulse-energy, configuration, state, or phase space for problems in mechanics), 70H05, 51P05. arXiv physics.class-ph, math-ph. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The phase space of a mechanical system with configuration manifold Q is its cotangent bundle T\*Q of generalized positions and conjugate momenta (q, p), in which each point uniquely specifies an instantaneous dynamical state.
 
@@ -1473,7 +1473,7 @@
 
 **Remember:** Packaging all constrained particle coordinates into one manifold Q turns N-body motion into a single curve q(t) ∈ Q.
 
-*Makes the theorem clean to state or prove.* Rank \#2273. MSC 70G10 (Generalized coordinates; event, impulse-energy, configuration, state, or phase space for problems in mechanics), 70F20. arXiv math-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#545. MSC 70G10 (Generalized coordinates; event, impulse-energy, configuration, state, or phase space for problems in mechanics), 70F20. arXiv math-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The configuration space (or configuration manifold) Q of a holonomic mechanical system is the smooth manifold whose points uniquely represent all geometrically admissible positions of all its constituent bodies.
 
@@ -1491,7 +1491,7 @@
 
 **Remember:** Defining H = p·v − L with p = ∂L/∂v cancels dv terms, turning Lagrange's ODEs into q̇ = ∂H/∂p and ṗ = −∂H/∂q.
 
-*True by definition.* Rank \#784. MSC 70H05 (Hamilton's equations), 70H03. arXiv math-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#817. MSC 70H05 (Hamilton's equations), 70H03. arXiv math-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The momentum p is the velocity derivative ∂L/∂v of the Lagrangian L(t,q,v). Suppose the map from v to p has a smooth inverse. The Legendre transform of L is the Hamiltonian H(t,q,p) = p·v − L(t,q,v), with v given by that inverse.
 
@@ -1507,7 +1507,7 @@
 
 **Remember:** Defining {F, H} = ∑(∂F/∂qᵢ ∂H/∂pᵢ − ∂F/∂pᵢ ∂H/∂qᵢ) makes dF/dt = ∂F/∂t + {F, H}, testing conservation by algebra.
 
-*Makes the theorem clean to state or prove.* Rank \#799. MSC 70H05 (Hamilton's equations), 70H33. arXiv math-ph. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#879. MSC 70H05 (Hamilton's equations), 70H33. arXiv math-ph. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Poisson bracket {F,H} of two functions of positions qᵢ, momenta pᵢ and possibly time is the sum over i of ∂F/∂qᵢ·∂H/∂pᵢ − ∂F/∂pᵢ·∂H/∂qᵢ.
 
@@ -1523,7 +1523,7 @@
 
 **Remember:** Requiring (q, p) → (Q, P) to preserve symplectic form ∑ dp<sub>i</sub> ∧ dq<sub>i</sub> keeps Hamilton's equations intact in every new chart.
 
-*True by definition.* Rank \#3338. MSC 70H15 (Canonical and symplectic transformations for problems in Hamiltonian and Lagrangian mechanics), 70H05. arXiv physics.class-ph, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1217. MSC 70H15 (Canonical and symplectic transformations for problems in Hamiltonian and Lagrangian mechanics), 70H05. arXiv physics.class-ph, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A canonical transformation is a smooth change of phase-space coordinates (q, p) ↦ (Q, P) whose Jacobian matrix M satisfies Mᵀ J M = J, preserving the canonical 2-form and Poisson brackets.
 
@@ -1541,7 +1541,7 @@
 
 **Remember:** Defining p = ∂L/∂q̇ turns Lagrange's equation into ṗ = ∂L/∂q, so any coordinate absent from L conserves p.
 
-*True by definition.* Rank \#4177. MSC 70H03 (Lagrange's equations), 70H33. arXiv math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3009. MSC 70H03 (Lagrange's equations), 70H33. arXiv math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A coordinate q is cyclic if the Lagrangian L does not depend on q, though it may depend on the rate q̇. Its generalized momentum is ∂L/∂q̇.
 
@@ -1557,7 +1557,7 @@
 
 **Remember:** Adding df/dt to L shifts action only at fixed endpoints, leaving the Euler–Lagrange equations identical.
 
-*True by definition.* Rank \#4883. MSC 70H03 (Lagrange's equations), 70H25. arXiv physics.class-ph, math-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#2510. MSC 70H03 (Lagrange's equations), 70H25. arXiv physics.class-ph, math-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The action is the time integral of the Lagrangian, a function of position, velocity, and time. A motion is a path whose action has zero first variation when both endpoint times and positions are fixed.
 
@@ -1573,7 +1573,7 @@
 
 **Remember:** Defining free relativistic action as −mc² ∫ dτ makes equations Lorentz-covariant and inertial worldlines extremal.
 
-*True by definition.* Rank \#5753. MSC 70H40 (Relativistic dynamics for problems in Hamiltonian and Lagrangian mechanics), 70H25. arXiv physics.class-ph, gr-qc. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1014. MSC 70H40 (Relativistic dynamics for problems in Hamiltonian and Lagrangian mechanics), 70H25. arXiv physics.class-ph, gr-qc. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The proper time τ along a timelike worldline is the Lorentz-invariant elapsed clock time dτ = √(dt² − \|dx\|²/c²), and the free relativistic action is S = −mc² ∫ dτ.
 
@@ -1591,7 +1591,7 @@
 
 **Remember:** Minimizing Z = ½∑ m<sub>i</sub> \|a<sub>i</sub> − F<sub>i</sub>/m<sub>i</sub>\|² over admissible accelerations selects true constrained motion as a true minimum.
 
-*True by definition.* Rank \#5785. MSC 70H30 (Other variational principles in mechanics), 70F25, 49S05. arXiv physics.class-ph, math-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#4254. MSC 70H30 (Other variational principles in mechanics), 70F25, 49S05. arXiv physics.class-ph, math-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Gauss's constraint function at any instant with fixed positions and velocities is the mass-weighted squared deviation Z(a) = ½ ∑ m<sub>i</sub> \|a<sub>i</sub> − F<sub>i</sub>/m<sub>i</sub>\|² between candidate constrained accelerations a<sub>i</sub> and unconstrained accelerations F<sub>i</sub>/m<sub>i</sub>.
 
@@ -1609,7 +1609,7 @@
 
 **Remember:** Varying q and p independently in ∫(p·q̇ − H) dt makes stationarity yield both Hamilton equations at once.
 
-*True by definition.* Rank \#7395. MSC 70H05 (Hamilton's equations). arXiv math-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5707. MSC 70H05 (Hamilton's equations). arXiv math-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The phase space action ∫(p·q̇ − H(t,q,p)) dt, for a smooth Hamiltonian H, is a function of two independent paths, the position q and the momentum p.
 
@@ -1625,7 +1625,7 @@
 
 **Remember:** Setting p = ∂F/∂q, P = −∂F/∂Q, K = H + ∂F/∂t shifts phase action by dF/dt alone, preserving Hamilton's equations.
 
-*True by definition.* Rank \#7437. MSC 70H15 (Canonical and symplectic transformations for problems in Hamiltonian and Lagrangian mechanics), 70H05. arXiv math-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#7653. MSC 70H15 (Canonical and symplectic transformations for problems in Hamiltonian and Lagrangian mechanics), 70H05. arXiv math-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A generating function F(t,q,Q) defines a change of variables from positions q and momenta p to new ones Q and P. The rules are p = ∂F/∂q and P = −∂F/∂Q, assumed to give a smooth invertible change. The new Hamiltonian is K = H + ∂F/∂t.
 
@@ -1641,7 +1641,7 @@
 
 **Remember:** Asking for zero first variation—not a minimum—of ∫ L dt captures real saddle paths beyond conjugate points.
 
-*Makes the theorem clean to state or prove.* Rank \#10142. MSC 70H25 (Hamilton's principle), 70H03. arXiv math-ph. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#3083. MSC 70H25 (Hamilton's principle), 70H03. arXiv math-ph. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The action of a particle of mass m&gt;0 in a smooth potential V is the time integral of m\|q̇\|²/2−V(q). A path has stationary action if every smooth fixed-end perturbation gives zero first derivative of the action.
 
@@ -1657,7 +1657,7 @@
 
 **Remember:** Defining ⟨u, v⟩<sub>M</sub> = uᵀMv makes M⁻¹K symmetric, so the spectral theorem decouples Mq̈ + Kq = 0 into normal modes.
 
-*True by definition.* Rank \#2827. MSC 70J10 (Modal analysis in linear vibration theory). arXiv physics.class-ph, math.DS. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#407. MSC 70J10 (Modal analysis in linear vibration theory). arXiv physics.class-ph, math.DS. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The mass inner product of displacements u and v is uᵀMv, for the symmetric positive definite mass matrix M.
 
@@ -1673,7 +1673,7 @@
 
 **Remember:** Expanding motion in eigenvectors of K v = ω² M v diagonalizes both M and K, splitting an n-DOF vibrator into n oscillators.
 
-*Makes the theorem clean to state or prove.* Rank \#2861. MSC 70J10 (Modal analysis in linear vibration theory), 70J30, 74H45. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#678. MSC 70J10 (Modal analysis in linear vibration theory), 70J30, 74H45. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A normal mode of a linear conservative vibrating system M q̈ + K q = 0 is a synchronous sinusoidal solution q(t) = v cos(ωt + φ) where v solves the generalized eigenvalue problem K v = ω² M v.
 
@@ -1691,7 +1691,7 @@
 
 **Remember:** Defining R(u) = (u·Ku)/(u·Mu) writes frequency squared as a mode-weighted average whose minimum is ω₁².
 
-*Makes the theorem clean to state or prove.* Rank \#3380. MSC 70J10 (Modal analysis in linear vibration theory), 74H45. arXiv math-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#679. MSC 70J10 (Modal analysis in linear vibration theory), 74H45. arXiv math-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The vibration Rayleigh quotient of a nonzero displacement u is (u·Ku)/(u·Mu), restoring energy over inertia, for symmetric positive definite stiffness K and mass M.
 
@@ -1707,7 +1707,7 @@
 
 **Remember:** Projecting energies onto n trial shapes gives an n×n eigenproblem whose frequencies upper-bound the exact spectrum.
 
-*Makes the theorem clean to state or prove.* Rank \#3425. MSC 70J50 (Systems arising from the discretization of structural vibration problems), 65N30. arXiv math.NA, physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#4387. MSC 70J50 (Systems arising from the discretization of structural vibration problems), 65N30. arXiv math.NA, physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Rayleigh–Ritz method approximates the vibration modes of a continuous elastic structure by restricting displacements to an n-dimensional linear span of admissible trial functions and imposing stationarity of the Rayleigh quotient.
 
@@ -1726,7 +1726,7 @@
 
 **Remember:** Decomposing any load f(t) into unit impulses turns forced linear vibration into one convolution x(t) = ∫ h(t − τ) f(τ) dτ.
 
-*Makes the theorem clean to state or prove.* Rank \#5815. MSC 70J35 (Forced motions in linear vibration theory), 74H05. arXiv physics.class-ph, math.CA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#2741. MSC 70J35 (Forced motions in linear vibration theory), 74H05. arXiv physics.class-ph, math.CA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Duhamel's integral expresses the zero-initial-state response of a linear time-invariant oscillator to an arbitrary force f(t) as the convolution x(t) = ∫<sub>0</sub><sup>t</sup> h(t − τ) f(τ) dτ with its unit-impulse response h(t).
 
@@ -1744,7 +1744,7 @@
 
 **Remember:** Modulating stiffness at 2ω<sub>0</sub> injects energy proportional to amplitude squared, driving exponential parametric growth.
 
-*True by definition.* Rank \#6644. MSC 70J40 (Parametric resonances in linear vibration theory). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4808. MSC 70J40 (Parametric resonances in linear vibration theory). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A parametric oscillator is a linear oscillator whose restoring parameter (such as stiffness or pendulum length) varies periodically in time rather than being pushed by an additive external force.
 
@@ -1762,7 +1762,7 @@
 
 **Remember:** Frequency response H(ω) = (−ω²M + iωC + K)⁻¹ replaces forced vibration ODEs with algebraic matrix inversion.
 
-*Makes the theorem clean to state or prove.* Rank \#9163. MSC 70J35 (Forced motions in linear vibration theory). arXiv physics.class-ph, math-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#2095. MSC 70J35 (Forced motions in linear vibration theory). arXiv physics.class-ph, math-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a linear damped mechanical system driven at frequency ω by F₀ e<sup>(iωt)</sup>, the frequency response H(ω) = (−ω²M + iωC + K)⁻¹ gives the complex steady-state amplitude and phase.
 
@@ -1780,7 +1780,7 @@
 
 **Remember:** Tuning a secondary mass-spring to √(k<sub>2</sub>/m<sub>2</sub>) = ω puts a zero in the primary transfer function, halting main-mass motion.
 
-*True by definition.* Rank \#9201. MSC 70J35 (Forced motions in linear vibration theory), 74H45. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#4672. MSC 70J35 (Forced motions in linear vibration theory), 74H45. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A dynamic vibration absorber (tuned mass damper) attaches an auxiliary mass m<sub>2</sub> and spring k<sub>2</sub> tuned so its standalone natural frequency ω<sub>2</sub> = √(k<sub>2</sub>/m<sub>2</sub>) matches the disturbing harmonic frequency ω acting on a primary structure.
 
@@ -1798,7 +1798,7 @@
 
 **Remember:** Encoding viscous drag as ℛ = ½ q̇ᵀCq̇ adds −∂ℛ/∂q̇ to Lagrange's equations and sets energy loss to dE/dt = −2ℛ.
 
-*Makes the theorem clean to state or prove.* Rank \#11612. MSC 70J30 (Free motions in linear vibration theory), 70H03. arXiv physics.class-ph, math-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#7673. MSC 70J30 (Free motions in linear vibration theory), 70H03. arXiv physics.class-ph, math-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For linear velocity-proportional damping forces F<sub>d</sub> = −Cq̇ with symmetric matrix C, the Rayleigh dissipation function is the quadratic form ℛ(q̇) = ½ q̇ᵀCq̇.
 
@@ -1816,7 +1816,7 @@
 
 **Remember:** Symmetry of the dynamic stiffness matrix (K − ω²M + iωC)ᵀ makes transfer functions symmetric: H<sub>ij</sub>(ω) = H<sub>ji</sub>(ω).
 
-*True by definition.* Rank \#11967. MSC 70J10 (Modal analysis in linear vibration theory), 70J35. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8546. MSC 70J10 (Modal analysis in linear vibration theory), 70J35. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In linear modal analysis of a reciprocal structure with symmetric mass, damping, and stiffness matrices, the frequency-response matrix H(ω) = (K − ω²M + iωC)⁻¹ is symmetric: H<sub>ij</sub>(ω) = H<sub>ji</sub>(ω).
 
@@ -1834,7 +1834,7 @@
 
 **Remember:** Requiring u·Ku &gt; 0 for every nonzero displacement forces all normal frequencies positive, forbidding free drift.
 
-*Rules out counterexamples.* Rank \#13038. MSC 70J25 (Stability for problems in linear vibration theory), 70J10. arXiv math-ph. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#10264. MSC 70J25 (Stability for problems in linear vibration theory), 70J10. arXiv math-ph. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A symmetric stiffness matrix K is positive definite if every nonzero displacement u has u·Ku &gt; 0, so every nonzero displacement costs energy. The mass matrix M is also symmetric positive definite.
 
@@ -1850,7 +1850,7 @@
 
 **Remember:** Banning eigenvalues with zero real part conjugates a nonlinear flow locally to its linearization (Hartman–Grobman).
 
-*Rules out counterexamples.* Rank \#2308. MSC 70K42 (Equilibria and periodic trajectories for nonlinear problems in mechanics), 37D10. arXiv math.DS, physics.class-ph. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#2547. MSC 70K42 (Equilibria and periodic trajectories for nonlinear problems in mechanics), 37D10. arXiv math.DS, physics.class-ph. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An equilibrium point of a smooth vector field is hyperbolic if every eigenvalue of its Jacobian linearization has nonzero real part (equivalently, no center manifold is present).
 
@@ -1868,7 +1868,7 @@
 
 **Remember:** Nonzero quadratic curvature and parameter drift lock generic equilibrium collisions to ẋ = μ + x².
 
-*Rules out counterexamples.* Rank \#5849. MSC 70K50 (Bifurcations and instability for nonlinear problems in mechanics), 37G10. arXiv math.DS, physics.class-ph. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#2097. MSC 70K50 (Bifurcations and instability for nonlinear problems in mechanics), 37G10. arXiv math.DS, physics.class-ph. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A saddle-node (fold) bifurcation occurs in a one-parameter family ẋ = f(x, μ) where a zero eigenvalue satisfies nondegeneracy f<sub>xx</sub> ≠ 0 and transversality f\_μ ≠ 0.
 
@@ -1886,7 +1886,7 @@
 
 **Remember:** A zero-volume attracting fractal set lets dissipative flows stretch trajectories chaotically while bounded.
 
-*Makes the theorem clean to state or prove.* Rank \#6677. MSC 70K55 (Transition to stochasticity (chaotic behavior) for nonlinear problems in mechanics), 37D45. arXiv nlin.CD, math.DS. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#5565. MSC 70K55 (Transition to stochasticity (chaotic behavior) for nonlinear problems in mechanics), 37D45. arXiv nlin.CD, math.DS. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An attractor is a compact invariant set attracting an open basin of nearby initial conditions; it is a strange attractor when it exhibits fractal geometry and sensitive dependence on initial conditions.
 
@@ -1904,7 +1904,7 @@
 
 **Remember:** Homotopy invariance of planar winding index forces equilibria of total index +1 inside every cycle.
 
-*Makes the theorem clean to state or prove.* Rank \#7487. MSC 70K05 (Phase plane analysis, limit cycles for nonlinear problems in mechanics), 37C25. arXiv math.DS, physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#3833. MSC 70K05 (Phase plane analysis, limit cycles for nonlinear problems in mechanics), 37C25. arXiv math.DS, physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Poincaré index of a closed curve not passing through equilibria is the net number of counterclockwise rotations made by the planar vector field as the curve is traversed once.
 
@@ -1922,7 +1922,7 @@
 
 **Remember:** Averaging fast pivot vibration adds a ponderomotive well that turns the inverted upright angle into a minimum.
 
-*Makes the theorem clean to state or prove.* Rank \#7532. MSC 70K28 (Parametric resonances for nonlinear problems in mechanics), 70K65. arXiv physics.class-ph, math.DS. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#6019. MSC 70K28 (Parametric resonances for nonlinear problems in mechanics), 70K65. arXiv physics.class-ph, math.DS. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a pendulum with a rapidly vibrating vertical pivot, splitting angle θ into slow drift plus fast oscillation defines a static Kapitza effective potential V<sub>eff</sub>(θ) combining gravity with average fast kinetic energy.
 
@@ -1940,7 +1940,7 @@
 
 **Remember:** The saddle energy level curve defines the separatrix, cleanly splitting bounded libration from unbounded rotation.
 
-*Makes the theorem clean to state or prove.* Rank \#9242. MSC 70K25 (Free motions for nonlinear problems in mechanics), 70K05. arXiv physics.class-ph, math.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#6868. MSC 70K25 (Free motions for nonlinear problems in mechanics), 70K05. arXiv physics.class-ph, math.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A separatrix is a special phase-space trajectory (typically a saddle's homoclinic or heteroclinic energy contour) forming the boundary between topologically distinct regimes of motion.
 
@@ -1958,7 +1958,7 @@
 
 **Remember:** Splitting position into guiding center plus gyroradius averages out Larmor loops and reveals mirror trapping.
 
-*Makes the theorem clean to state or prove.* Rank \#9280. MSC 70K65 (Averaging of perturbations for nonlinear problems in mechanics), 70H11. arXiv physics.plasm-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#5362. MSC 70K65 (Averaging of perturbations for nonlinear problems in mechanics), 70H11. arXiv physics.plasm-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a charged particle in a slowly varying magnetic field, guiding-center coordinates decompose position into the instantaneous center of fast circular cyclotron gyration plus the rotating gyroradius vector.
 
@@ -1976,7 +1976,7 @@
 
 **Remember:** Splitting stiff damping (μ ≫ 1) at fold knees of its S-nullcline yields the exact relaxation-cycle period.
 
-*Makes the theorem clean to state or prove.* Rank \#9320. MSC 70K70 (Systems with slow and fast motions for nonlinear problems in mechanics), 70K05. arXiv math.DS, physics.class-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#4498. MSC 70K70 (Systems with slow and fast motions for nonlinear problems in mechanics), 70K05. arXiv math.DS, physics.class-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A relaxation oscillation (as in the strongly nonlinear van der Pol oscillator ẍ − μ(1 − x²)ẋ + x = 0 with μ ≫ 1) is a slow-fast limit cycle alternating slow drift along attracting branches of a folded critical manifold with rapid jumps at fold points.
 
@@ -1994,7 +1994,7 @@
 
 **Remember:** Tracking the amplitude-dependent frequency ω(A) explains bent resonance peaks, jump bistability, and phase capture.
 
-*Makes the theorem clean to state or prove.* Rank \#10917. MSC 70K30 (Nonlinear resonances for nonlinear problems in mechanics), 70K40. arXiv physics.class-ph, nlin.CD. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#9399. MSC 70K30 (Nonlinear resonances for nonlinear problems in mechanics), 70K40. arXiv physics.class-ph, nlin.CD. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In a nonlinear oscillator, nonlinear resonance occurs when the natural oscillation frequency ω(A) varies with amplitude A, bending the resonance curve and enabling resonant energy transfer across modes.
 
@@ -2012,7 +2012,7 @@
 
 **Remember:** Fourier-transforming autocorrelation defines PSD S<sub>xx</sub>(ω), giving linear response S<sub>yy</sub>(ω) = \|H(ω)\|² S<sub>xx</sub>(ω).
 
-*Makes the theorem clean to state or prove.* Rank \#2884. MSC 70L05 (Random vibrations in mechanics of particles and systems), 60G10. arXiv physics.class-ph, math.PR. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#271. MSC 70L05 (Random vibrations in mechanics of particles and systems), 60G10. arXiv physics.class-ph, math.PR. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a wide-sense stationary random forcing x(t), the power spectral density S<sub>xx</sub>(ω) is the Fourier transform of its autocorrelation function R<sub>xx</sub>(τ) = E\[x(t)x(t + τ)\].
 
@@ -2030,7 +2030,7 @@
 
 **Remember:** Idealizing fast random kicks to flat spectrum S₀ (delta-correlated) makes forced oscillators Markovian.
 
-*Makes the theorem clean to state or prove.* Rank \#5881. MSC 70L05 (Random vibrations in mechanics of particles and systems), 60H10. arXiv physics.class-ph, math.PR. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#589. MSC 70L05 (Random vibrations in mechanics of particles and systems), 60H10. arXiv physics.class-ph, math.PR. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Continuous-time white noise is an idealized zero-mean random forcing with flat power spectral density S₀ across all frequencies and Dirac-delta autocorrelation E\[ξ(t)ξ(t′)\] = 2πS₀ δ(t − t′).
 
@@ -2048,7 +2048,7 @@
 
 **Remember:** Setting speed v = 0 in the Jacobi integral defines Hill's boundary, proving escape barriers without solving orbits.
 
-*True by definition.* Rank \#8232. MSC 70M20 (Orbital mechanics), 70F07. arXiv astro-ph.EP, math.DS. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#7095. MSC 70M20 (Orbital mechanics), 70F07. arXiv astro-ph.EP, math.DS. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** In the circular restricted three-body problem, a zero-velocity surface (Hill's boundary) is the level set 2U<sub>eff</sub>(x, y, z) = C where the squared corotating speed v² = 2U<sub>eff</sub> − C vanishes.
 
@@ -2066,7 +2066,7 @@
 
 **Remember:** Expanding oblate gravity in spherical harmonics isolates J₂, giving nodal precession as a cos i formula.
 
-*Makes the theorem clean to state or prove.* Rank \#9357. MSC 70M20 (Orbital mechanics), 86A30. arXiv physics.space-ph, astro-ph.EP. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#4112. MSC 70M20 (Orbital mechanics), 86A30. arXiv physics.space-ph, astro-ph.EP. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A geopotential spherical harmonic model expands a planet's nonspherical gravitational potential in Legendre modes, where the dominant zonal coefficient J₂ measures equatorial oblateness.
 
@@ -2084,7 +2084,7 @@
 
 **Remember:** Conic flight time depends only on r₁ + r₂, chord c, and semi-major axis a, reducing targeting to 1D.
 
-*Makes the theorem clean to state or prove.* Rank \#9394. MSC 70M20 (Orbital mechanics), 70F05. arXiv astro-ph.EP, physics.space-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#6879. MSC 70M20 (Orbital mechanics), 70F05. arXiv astro-ph.EP, physics.space-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Lambert's problem seeks the Keplerian conic connecting two given position vectors r₁ and r₂ in a specified time of flight Δt, parametrized by the radius sum r₁ + r₂ and straight-line chord c = \|r₂ − r₁\|.
 
@@ -2102,7 +2102,7 @@
 
 **Remember:** Excess speed v<sub>∞</sub> = √(v² − v<sub>esc</sub>²) stays invariant in a planet's frame, making flybys pure vector rotations.
 
-*Makes the theorem clean to state or prove.* Rank \#10181. MSC 70M20 (Orbital mechanics), 70F05. arXiv physics.space-ph, astro-ph.EP. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#4277. MSC 70M20 (Orbital mechanics), 70F05. arXiv physics.space-ph, astro-ph.EP. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The hyperbolic excess velocity v<sub>∞</sub> of an unbound trajectory is the asymptotic velocity remaining at infinite distance from a planet, obeying v<sub>∞</sub>² = 2ε = v² − 2μ/r.
 
@@ -2120,7 +2120,7 @@
 
 **Remember:** Sundman time dχ = √μ dt/r with Stumpff functions removes the e = 1 parabolic singularity from Kepler's equation.
 
-*Makes the theorem clean to state or prove.* Rank \#10223. MSC 70M20 (Orbital mechanics), 70F05. arXiv astro-ph.EP, math.NA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#8720. MSC 70M20 (Orbital mechanics), 70F05. arXiv astro-ph.EP, math.NA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The universal variable formulation replaces eccentric and hyperbolic anomalies by a single Sundman-rescaled anomaly χ satisfying dχ = √μ dt/r, expressed via analytic Stumpff functions C(z) and S(z) with z = χ²/a.
 
@@ -2138,7 +2138,7 @@
 
 **Remember:** Linearizing gravity in a circular orbit's rotating LVLH frame gives closed-form linear ODEs for rendezvous.
 
-*Makes the theorem clean to state or prove.* Rank \#10263. MSC 70M20 (Orbital mechanics), 70Q05. arXiv physics.space-ph, math.OC. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#7745. MSC 70M20 (Orbital mechanics), 70Q05. arXiv physics.space-ph, math.OC. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Clohessy–Wiltshire (Hill) equations express a chaser spacecraft's small relative displacement (x, y, z) in the rotating local-vertical local-horizontal frame centered on a circular target orbit of mean motion n.
 
@@ -2156,7 +2156,7 @@
 
 **Remember:** Switching central bodies where planetary gravity dominates lets patched conics glue exact two-body legs.
 
-*Makes the theorem clean to state or prove.* Rank \#10944. MSC 70M20 (Orbital mechanics), 70F07. arXiv physics.space-ph, astro-ph.EP. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#6673. MSC 70M20 (Orbital mechanics), 70F07. arXiv physics.space-ph, astro-ph.EP. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Laplace's sphere of influence (radius r<sub>SOI</sub> ≈ a(m/M)<sup>2/5</sup>) is the boundary around a planet where the ratio of solar tidal perturbation to planetary gravity equals the reverse ratio outside.
 
@@ -2174,7 +2174,7 @@
 
 **Remember:** Five geometric constants plus one anomaly angle turn weak orbital perturbations into slow drift of those constants.
 
-*Makes the theorem clean to state or prove.* Rank \#12428. MSC 70M20 (Orbital mechanics), 70F15. arXiv astro-ph.EP, math.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#5055. MSC 70M20 (Orbital mechanics), 70F15. arXiv astro-ph.EP, math.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The six classical Keplerian orbital elements specify an orbit's size (a), shape (e), plane orientation (i, Ω), periapsis angle (ω), and orbital phase (mean anomaly M).
 
@@ -2192,7 +2192,7 @@
 
 **Remember:** Balancing secondary gravity against primary tides gives Hill radius r<sub>H</sub> = r(m/(3M))<sup>(1/3)</sup>, bounding bound moons.
 
-*Makes the theorem clean to state or prove.* Rank \#13255. MSC 70M20 (Orbital mechanics), 70F07. arXiv astro-ph.EP. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#5986. MSC 70M20 (Orbital mechanics), 70F07. arXiv astro-ph.EP. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a small mass m orbiting a much larger primary M at distance r, the Hill sphere has radius r<sub>H</sub> = r (m/(3M))<sup>(1/3)</sup>, the approximate distance to the inner Lagrange points L₁ and L₂.
 
@@ -2210,7 +2210,7 @@
 
 **Remember:** Replacing speed v by rapidity η = artanh(v/c) restores additive velocity boosts and gives Δη = (v<sub>e</sub>/c) ln(m₀/m<sub>f</sub>).
 
-*Makes the theorem clean to state or prove.* Rank \#10297. MSC 70P05 (Variable mass, rockets), 83A05. arXiv physics.class-ph, physics.space-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#6699. MSC 70P05 (Variable mass, rockets), 83A05. arXiv physics.class-ph, physics.space-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a relativistic rocket accelerating in one dimension, the hyperbolic rapidity η = artanh(v/c) parametrizes Lorentz boosts additively along the worldline.
 
@@ -2228,7 +2228,7 @@
 
 **Remember:** Energy gain Δε = v Δv + ½(Δv)² scales with speed v, so burning at fast periapsis multiplies orbital energy.
 
-*True by definition.* Rank \#10974. MSC 70P05 (Variable mass, rockets), 70M20. arXiv physics.space-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#5457. MSC 70P05 (Variable mass, rockets), 70M20. arXiv physics.space-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Oberth effect is the speed-dependent amplification of specific orbital energy gain Δε = ½(v + Δv)² − ½v² = v Δv + ½(Δv)² when a rocket applies impulse Δv while moving at high speed v.
 
@@ -2246,7 +2246,7 @@
 
 **Remember:** Sonic Mach 1 at a de Laval throat blocks back-pressure, fixing mass flow and accelerating supersonic exhaust.
 
-*Makes the theorem clean to state or prove.* Rank \#10999. MSC 70P05 (Variable mass, rockets), 76N15. arXiv physics.flu-dyn, physics.space-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#6147. MSC 70P05 (Variable mass, rockets), 76N15. arXiv physics.flu-dyn, physics.space-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In a converging-diverging de Laval rocket nozzle, choked flow occurs when gas reaches sonic speed (Mach number M = 1) at the minimum-area throat, capping mass flow rate regardless of downstream pressure.
 
@@ -2264,7 +2264,7 @@
 
 **Remember:** Aligning thrust strictly along velocity lets gravity pitch a rocket to orbit with zero lateral bending stress.
 
-*Makes the theorem clean to state or prove.* Rank \#12638. MSC 70P05 (Variable mass, rockets), 70Q05. arXiv physics.space-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#7840. MSC 70P05 (Variable mass, rockets), 70Q05. arXiv physics.space-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A gravity turn (zero-lift turn) is an ascent or descent trajectory in which the rocket's thrust vector stays aligned with its velocity vector (zero angle of attack) after a small initial pitch kick.
 
@@ -2282,7 +2282,7 @@
 
 **Remember:** Factoring v<sub>e</sub> = c\* C<sub>F</sub> decouples chamber combustion (c\* = p<sub>c</sub> A<sub>t</sub> / ṁ) from diverging nozzle geometry (C<sub>F</sub>).
 
-*Makes the theorem clean to state or prove.* Rank \#12649. MSC 70P05 (Variable mass, rockets). arXiv physics.space-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#6756. MSC 70P05 (Variable mass, rockets). arXiv physics.space-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The characteristic velocity c\* = p<sub>c</sub> A<sub>t</sub> / ṁ is chamber pressure times throat area divided by mass flow rate, factoring effective exhaust velocity as v<sub>e</sub> = c\* C<sub>F</sub> with dimensionless thrust coefficient C<sub>F</sub>.
 
@@ -2300,7 +2300,7 @@
 
 **Remember:** Adding exhaust flux v<sub>rel</sub>(dm/dt) to F<sub>ext</sub> restores Galilean invariance where naive F = d(mv)/dt fails.
 
-*Rules out counterexamples.* Rank \#13145. MSC 70P05 (Variable mass, rockets). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Rules out counterexamples.* Rank \#8426. MSC 70P05 (Variable mass, rockets). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For an open body of mass m(t) exchanging mass at relative velocity v<sub>rel</sub>, the variable-mass equation balances m dv/dt = F<sub>ext</sub> + v<sub>rel</sub> (dm/dt), including the momentum flux carried across the boundary.
 
@@ -2319,7 +2319,7 @@
 
 **Remember:** Feedforward τ = M(q)v + C(q, q̇)q̇ + g(q) cancels robot dynamics, decoupling joints into linear PD loops.
 
-*Makes the theorem clean to state or prove.* Rank \#11017. MSC 70Q05 (Control of mechanical systems), 70B15. arXiv cs.RO, math.OC. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#10217. MSC 70Q05 (Control of mechanical systems), 70B15. arXiv cs.RO, math.OC. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Computed torque control for a Lagrangian robot M(q)q̈ + C(q, q̇)q̇ + g(q) = τ sets joint torque τ = M(q)(q̈<sub>d</sub> + K<sub>d</sub> ė + K<sub>p</sub> e) + C(q, q̇)q̇ + g(q).
 
@@ -2337,7 +2337,7 @@
 
 **Remember:** The Jacobian ellipsoid with measure √det(JJᵀ) flattens precisely at kinematic robot singularities.
 
-*Rules out counterexamples.* Rank \#12217. MSC 70Q05 (Control of mechanical systems), 70B15. arXiv cs.RO, math.OC. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#9863. MSC 70Q05 (Control of mechanical systems), 70B15. arXiv cs.RO, math.OC. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** For a manipulator with forward-kinematics Jacobian J(q), the manipulability ellipsoid is the image of unit-norm joint velocities {J q̇ : ‖q̇‖ ≤ 1}, with scalar Yoshikawa manipulability measure w(q) = √det(J(q)J(q)ᵀ).
 
@@ -2355,7 +2355,7 @@
 
 **Remember:** Writing field action as S = ∫ ℒ(φ, ∂\_μφ) d⁴x yields local covariant Euler–Lagrange PDEs from one scalar density.
 
-*True by definition.* Rank \#4207. MSC 70S05 (Lagrangian formalism and Hamiltonian formalism in mechanics of particles and systems). arXiv math-ph, hep-th. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#2792. MSC 70S05 (Lagrangian formalism and Hamiltonian formalism in mechanics of particles and systems). arXiv math-ph, hep-th. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A Lagrangian density ℒ(φ, ∂\_μφ) is a scalar function of fields and their first spacetime derivatives whose spacetime integral S = ∫ ℒ d⁴x defines the field action.
 
@@ -2374,7 +2374,7 @@
 
 **Remember:** Specifying each joint by one zero-pose screw twist ξ<sub>i</sub> ∈ se(3) gives kinematics g(θ) = ∏ exp(ξ<sub>i</sub> θ<sub>i</sub>) g(0).
 
-*Makes the theorem clean to state or prove.* Rank \#7751. MSC 70B15 (Kinematics of mechanisms and robots), 70B10, 53Z30. arXiv cs.RO, math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#10098. MSC 70B15 (Kinematics of mechanisms and robots), 70B10, 53Z30. arXiv cs.RO, math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In the product of exponentials (POE) formulation, each revolute or prismatic joint is specified by its constant spatial twist ξ<sub>i</sub> ∈ se(3) at a reference pose g(0) ∈ SE(3), and forward kinematics is g(θ) = exp(ξ<sub>1</sub> θ<sub>1</sub>) ⋯ exp(ξ<sub>n</sub> θ<sub>n</sub>) g(0).
 
@@ -2393,7 +2393,7 @@
 
 **Remember:** Linearizing bar lengths gives the rigidity matrix R whose kernel is flexes and whose transpose cokernel is self-stresses.
 
-*Makes the theorem clean to state or prove.* Rank \#6885. MSC 70C20 (Statics), 52C25. arXiv math.MG, math.CO. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#9237. MSC 70C20 (Statics), 52C25. arXiv math.MG, math.CO. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A bar-and-joint framework (G, p) in ℝ<sup>d</sup> is infinitesimally rigid if every velocity assignment v satisfying (p<sub>i</sub> − p<sub>j</sub>)·(v<sub>i</sub> − v<sub>j</sub>) = 0 for all edges ij is an infinitesimal rigid motion; the linear map R(p) encoding these equations is the rigidity matrix.
 
@@ -2411,7 +2411,7 @@
 
 **Remember:** Defining a one-sided invariant kinetic metric on any Lie group G turns both nD rigid bodies and Euler fluids into geodesics.
 
-*Makes the theorem clean to state or prove.* Rank \#1992. MSC 70E45 (Higher-dimensional generalizations in rigid body dynamics), 70G65. arXiv math.DG, math-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#4818. MSC 70E45 (Higher-dimensional generalizations in rigid body dynamics), 70G65. arXiv math.DG, math-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Euler–Arnold equation describes geodesic flow on a finite- or infinite-dimensional Lie group G equipped with a one-sided invariant Riemannian metric determined by an inertia operator A: g → g\*, taking the Lie-algebra form d(Aω)/dt = ± ad\*\_ω (Aω).
 
@@ -2430,7 +2430,7 @@
 
 **Remember:** Demanding meromorphic complex-time solutions selects I<sub>1</sub> = I<sub>2</sub> = 2I<sub>3</sub> and reveals Kovalevskaya's quartic integral.
 
-*True by definition.* Rank \#3649. MSC 70E40 (Integrable cases of motion in rigid body dynamics), 70H06, 37J35. arXiv nlin.SI, math-ph. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#6855. MSC 70E40 (Integrable cases of motion in rigid body dynamics), 70H06, 37J35. arXiv nlin.SI, math-ph. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The Kovalevskaya top is a heavy rigid body with a fixed point satisfying I<sub>1</sub> = I<sub>2</sub> = 2I<sub>3</sub> whose center of mass lies in the equatorial plane perpendicular to the symmetry axis.
 
@@ -2448,7 +2448,7 @@
 
 **Remember:** Choosing torque τ = M(q)v + C(q, q̇)q̇ + g(q) cancels nonlinear dynamics identically, leaving q̈ = v linear.
 
-*True by definition.* Rank \#6109. MSC 70E60 (Robot dynamics and control of rigid bodies), 93B18. arXiv cs.RO, math.OC. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#5171. MSC 70E60 (Robot dynamics and control of rigid bodies), 93B18. arXiv cs.RO, math.OC. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Feedback linearization (computed-torque control for manipulators) chooses a state-dependent control input u = α(x) + β(x)v and coordinate map z = Φ(x) so that the closed-loop nonlinear dynamics becomes an exact linear controllable system.
 
@@ -2466,7 +2466,7 @@
 
 **Remember:** The left-invariant metric ω·Iω on SO(3) makes free rotational energy half squared speed, so spins are geodesics.
 
-*Makes the theorem clean to state or prove.* Rank \#6926. MSC 70E15 (Free motion of a rigid body), 70G45. arXiv physics.class-ph, math-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#6234. MSC 70E15 (Free motion of a rigid body), 70G45. arXiv physics.class-ph, math-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The inertia metric of a rigid body is a metric on its orientation space SO(3), for positive definite inertia I about the center of mass. It gives squared length ω·Iω to each velocity of the orientation, where ω is the angular velocity in body coordinates.
 
@@ -2484,7 +2484,7 @@
 
 **Remember:** Folding irrotational fluid kinetic energy into a 6×6 added-mass tensor puts body-in-fluid motion onto Lie–Poisson e(3)\*.
 
-*Makes the theorem clean to state or prove.* Rank \#7787. MSC 70E40 (Integrable cases of motion in rigid body dynamics), 70E15, 76B99. arXiv math-ph, physics.flu-dyn. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#7944. MSC 70E40 (Integrable cases of motion in rigid body dynamics), 70E15, 76B99. arXiv math-ph, physics.flu-dyn. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Kirchhoff equations govern a rigid body moving in an unbounded incompressible irrotational inviscid fluid by combining body and fluid kinetic energy into a single quadratic form T(ω, v) on se(3), whose dual momenta obey d(∂T/∂ω)/dt = ∂T/∂ω × ω + ∂T/∂v × v and d(∂T/∂v)/dt = ∂T/∂v × ω.
 
@@ -2503,7 +2503,7 @@
 
 **Remember:** The Casimir \|L\|² traps body spin on spheres meeting the energy ellipsoid, proving integrability and axis stability.
 
-*Makes the theorem clean to state or prove.* Rank \#8449. MSC 70E40 (Integrable cases of motion in rigid body dynamics), 70E50. arXiv math-ph, math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#9855. MSC 70E40 (Integrable cases of motion in rigid body dynamics), 70E50. arXiv math-ph, math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** On the dual Lie algebra so(3)\* of body angular momenta L, the squared norm C(L) = \|L\|² is a Casimir invariant: it Poisson-commutes with every smooth function of L.
 
@@ -2522,7 +2522,7 @@
 
 **Remember:** Keeping redundant body coordinates plus g(q) = 0 and multiplier forces Gᵀλ avoids hunting for global minimal coordinates.
 
-*Makes the theorem clean to state or prove.* Rank \#8490. MSC 70E55 (Dynamics of multibody systems), 65L80. arXiv math.NA, cs.RO. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#10156. MSC 70E55 (Dynamics of multibody systems), 65L80. arXiv math.NA, cs.RO. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The differential-algebraic equation (DAE) formulation of a multibody system keeps redundant coordinates q for all bodies and adjoins algebraic joint constraints g(q) = 0 together with constraint forces G(q)ᵀ λ to M(q)q̈ = Q(q, q̇) − G(q)ᵀ λ.
 
@@ -2540,7 +2540,7 @@
 
 **Remember:** Requiring energy rate dH/dt ≤ uᵀ y lets dissipative feedback u = −K y stabilize nonlinear robots without exact models.
 
-*True by definition.* Rank \#9584. MSC 70E60 (Robot dynamics and control of rigid bodies), 93D20. arXiv cs.RO, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#9773. MSC 70E60 (Robot dynamics and control of rigid bodies), 93D20. arXiv cs.RO, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A mechanical control system with input torque u and output velocity y is passive if there exists a nonnegative storage function H (such as total mechanical energy) satisfying dH/dt ≤ uᵀ y along all trajectories.
 
@@ -2558,7 +2558,7 @@
 
 **Remember:** A planar skate forbidding lateral slip conserves kinetic energy yet attracts orbits to straight motion, breaking Liouville.
 
-*Rules out counterexamples.* Rank \#10446. MSC 70E18 (Motion of a rigid body in contact with a solid surface), 70F25. arXiv math.DS, math-ph. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#12718. MSC 70E18 (Motion of a rigid body in contact with a solid surface), 70F25. arXiv math.DS, math-ph. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The Chaplygin sleigh is a rigid body sliding frictionlessly on a horizontal plane on a knife-edge blade that imposes the nonholonomic velocity constraint of zero lateral velocity at the contact point.
 
@@ -2577,7 +2577,7 @@
 
 **Remember:** Projecting unconstrained acceleration onto A q̈ = b via Moore–Penrose pseudoinverse gives constrained q̈ without multipliers.
 
-*True by definition.* Rank \#10474. MSC 70E55 (Dynamics of multibody systems), 70H30. arXiv physics.class-ph, math-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#10195. MSC 70E55 (Dynamics of multibody systems), 70H30. arXiv physics.class-ph, math-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a mechanical system with mass matrix M and unconstrained acceleration a = M⁻¹Q subject to linear-in-acceleration constraints A(q, q̇, t) q̈ = b(q, q̇, t), the Udwadia–Kalaba equation defines the constraint force explicitly as Q<sub>c</sub> = M<sup>1/2</sup>(A M<sup>−1/2</sup>)⁺ (b − A a).
 
@@ -2595,7 +2595,7 @@
 
 **Remember:** Skewing principal inertia axes relative to hull curvature couples spin to pitching and rolling, destabilizing one spin sign.
 
-*Makes the theorem clean to state or prove.* Rank \#12726. MSC 70E18 (Motion of a rigid body in contact with a solid surface). arXiv physics.class-ph, math.DS. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#9256. MSC 70E18 (Motion of a rigid body in contact with a solid surface). arXiv physics.class-ph, math.DS. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A rattleback (celt) is a smooth rigid semi-ellipsoid rolling on a horizontal plane whose horizontal principal axes of inertia are skewed at a nonzero angle relative to the principal axes of curvature at the contact point.
 
@@ -2614,7 +2614,7 @@
 
 **Remember:** Replacing N particles by a phase-space density f(x, v, t) turns long-range N-body transport into one self-consistent PDE.
 
-*Makes the theorem clean to state or prove.* Rank \#3683. MSC 70F45 (The dynamics of infinite particle systems), 35Q83, 82C21. arXiv math-ph, math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#1937. MSC 70F45 (The dynamics of infinite particle systems), 35Q83, 82C21. arXiv math-ph, math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The Vlasov equation governs the single-particle phase-space distribution f(x, v, t) of a collisionless infinite-particle system by Liouville transport ∂<sub>t</sub> f + v · ∇<sub>x</sub> f + F\[f\] · ∇<sub>v</sub> f = 0, where F\[f\] is the self-consistent mean force field generated by f.
 
@@ -2632,7 +2632,7 @@
 
 **Remember:** Requiring angular momentum L ≠ 0 forbids triple collisions, letting Sundman expand three-body orbits in convergent series.
 
-*Rules out counterexamples.* Rank \#6963. MSC 70F07 (Three-body problems), 70F16. arXiv math.DS, math-ph. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#3060. MSC 70F07 (Three-body problems), 70F16. arXiv math.DS, math-ph. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Sundman's regularity condition restricts three-body initial data to nonzero total angular momentum L ≠ 0 and introduces a regularized time variable s with dt = r<sub>1</sub> r<sub>2</sub> r<sub>3</sub> ds that smooths binary collisions.
 
@@ -2650,7 +2650,7 @@
 
 **Remember:** Lifting 3D position to ℝ⁴ via the quadratic Hopf map with ds = dt/r turns 3D Kepler collisions into a linear 4D oscillator.
 
-*Makes the theorem clean to state or prove.* Rank \#6999. MSC 70F16 (Collisions in celestial mechanics, regularization), 70F05. arXiv math.DS, astro-ph.EP. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#9613. MSC 70F16 (Collisions in celestial mechanics, regularization), 70F05. arXiv math.DS, astro-ph.EP. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Kustaanheimo–Stiefel (KS) transformation lifts 3D position x ∈ ℝ³ to spinor coordinates u ∈ ℝ⁴ via a quadratic bilinear map (the Hopf fibration) with r = \|u\|², combined with the Sundman time rescaling dt = r ds.
 
@@ -2668,7 +2668,7 @@
 
 **Remember:** Differentiating Gibbs–Appell energy S = ½∑ m<sub>i</sub> a<sub>i</sub>² with respect to quasi-accelerations gives ∂S/∂u̇<sub>r</sub> = Q<sub>r</sub> directly.
 
-*True by definition.* Rank \#8529. MSC 70F25 (Nonholonomic systems related to the dynamics of a system of particles), 70H30. arXiv physics.class-ph, math-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#8634. MSC 70F25 (Nonholonomic systems related to the dynamics of a system of particles), 70H30. arXiv physics.class-ph, math-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Gibbs–Appell function (energy of acceleration) of a particle system is S = ½ ∑ m<sub>i</sub> \|a<sub>i</sub>\|², expressed in terms of independent generalized accelerations or nonholonomic quasi-accelerations u̇<sub>r</sub>.
 
@@ -2686,7 +2686,7 @@
 
 **Remember:** Reading momentum p stereographically on Sⁿ maps negative-energy Kepler orbits to great circles through collision.
 
-*Makes the theorem clean to state or prove.* Rank \#11184. MSC 70F16 (Collisions in celestial mechanics, regularization). arXiv physics.class-ph. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#12065. MSC 70F16 (Collisions in celestial mechanics, regularization). arXiv physics.class-ph. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Moser coordinates for the Kepler Hamiltonian H = \|p\|²/2 − 1/\|q\| swap the roles of position and momentum. They read x = p as stereographic coordinates on the unit sphere and y = −q as a covector there. The new Hamiltonian K = \|y\|(1 + \|x\|²)/2 is the spherical length of that covector.
 
@@ -2704,7 +2704,7 @@
 
 **Remember:** Setting q = u² with clock dt = \|u\|² dτ cancels the 1/\|q\| singularity, turning planar Kepler paths into oscillators.
 
-*Makes the theorem clean to state or prove.* Rank \#12083. MSC 70F16 (Collisions in celestial mechanics, regularization), 70F05. arXiv math.DS, physics.class-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#11945. MSC 70F16 (Collisions in celestial mechanics, regularization), 70F05. arXiv math.DS, physics.class-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Levi-Civita transformation writes the complex position q of planar Kepler motion as a square, q = u², with new momentum v = 2·conj(u)p. It also slows the clock near collision by dt/dτ = \|u\|². At fixed energy E, the new Hamiltonian is K = \|u\|²(H − E), with H = \|p\|²/2 − k/\|q\| and k &gt; 0.
 
@@ -2722,7 +2722,7 @@
 
 **Remember:** Requiring a symmetry direction to lie in the allowed velocity subspace kills reaction work and conserves momentum.
 
-*Rules out counterexamples.* Rank \#13386. MSC 70F25 (Nonholonomic systems related to the dynamics of a system of particles), 70H33. arXiv physics.class-ph, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#11703. MSC 70F25 (Nonholonomic systems related to the dynamics of a system of particles), 70H33. arXiv physics.class-ph, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A symmetry is a smooth one-parameter group acting on configuration space that preserves the Lagrangian. Its direction at a position is the velocity of the group orbit there at parameter zero. The symmetry is horizontal if its direction at each position is an allowed velocity.
 
@@ -2740,7 +2740,7 @@
 
 **Remember:** Requiring ω to be closed (dω = 0) and nondegenerate guarantees unique Hamiltonian flows and local Darboux coordinates.
 
-*True by definition.* Rank \#1068. MSC 70G45 (Differential geometric methods (tensors, connections, symplectic, Poisson, contact, Riemannian, nonholonomic, etc.) for problems in mechanics), 53D05. arXiv math.SG, math-ph. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#179. MSC 70G45 (Differential geometric methods (tensors, connections, symplectic, Poisson, contact, Riemannian, nonholonomic, etc.) for problems in mechanics), 53D05. arXiv math.SG, math-ph. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A symplectic manifold (M, ω) is a smooth even-dimensional manifold equipped with a differential 2-form ω that is closed (dω = 0) and nondegenerate at every point.
 
@@ -2758,7 +2758,7 @@
 
 **Remember:** Packaging every symmetry generator's charge into μ: M → g\* makes Noether conservation read μ(Φ<sub>t</sub>) = const.
 
-*True by definition.* Rank \#1273. MSC 70G65 (Symmetries, Lie group and Lie algebra methods for problems in mechanics), 70H33. arXiv math.SG, math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#849. MSC 70G65 (Symmetries, Lie group and Lie algebra methods for problems in mechanics), 70H33. arXiv math.SG, math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a Hamiltonian Lie group action of G on a symplectic manifold (M, ω), a momentum map μ: M → g\* assigns each Lie algebra generator ξ the Hamiltonian ⟨μ, ξ⟩ of its infinitesimal action.
 
@@ -2777,7 +2777,7 @@
 
 **Remember:** Quotienting regular level μ⁻¹(0) by a free proper G-action mods out the kernel of ω, giving a symplectic quotient.
 
-*True by definition.* Rank \#2493. MSC 70G65 (Symmetries, Lie group and Lie algebra methods for problems in mechanics), 70H33. arXiv math.SG, math-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#2407. MSC 70G65 (Symmetries, Lie group and Lie algebra methods for problems in mechanics), 70H33. arXiv math.SG, math-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Given an equivariant momentum map μ: M → g\* with G acting freely and properly on μ⁻¹(0), the Marsden–Weinstein symplectic quotient is the orbit space M // G = μ⁻¹(0)/G.
 
@@ -2795,7 +2795,7 @@
 
 **Remember:** Dropping nondegeneracy while keeping a Lie–Leibniz bracket {f, g} slices any reduced phase space into symplectic leaves.
 
-*Makes the theorem clean to state or prove.* Rank \#2518. MSC 70G45 (Differential geometric methods (tensors, connections, symplectic, Poisson, contact, Riemannian, nonholonomic, etc.) for problems in mechanics), 53D17, 37J37. arXiv math.SG, math-ph. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#1052. MSC 70G45 (Differential geometric methods (tensors, connections, symplectic, Poisson, contact, Riemannian, nonholonomic, etc.) for problems in mechanics), 53D17, 37J37. arXiv math.SG, math-ph. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A Poisson manifold is a smooth manifold M equipped with a skew-symmetric bilinear bracket {·, ·} on C<sup>∞</sup>(M) satisfying the Jacobi identity and the Leibniz derivation rule in each argument.
 
@@ -2813,7 +2813,7 @@
 
 **Remember:** Counting negative eigenvalues of a nondegenerate potential's Hessian bounds equilibrium counts by the Betti numbers of Q.
 
-*Makes the theorem clean to state or prove.* Rank \#3112. MSC 70G40 (Topological and differential topological methods for problems in mechanics), 58E05. arXiv math.GT, math-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#4955. MSC 70G40 (Topological and differential topological methods for problems in mechanics), 58E05. arXiv math.GT, math-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A smooth potential energy V on a compact configuration manifold Q is a Morse function if every critical point has a nondegenerate Hessian; its Morse index is the number of negative eigenvalues (unstable directions) of that Hessian.
 
@@ -2831,7 +2831,7 @@
 
 **Remember:** Lifting a Lie algebra bracket via {f, g}(μ) = ⟨μ, \[df, dg\]⟩ turns body-frame Euler equations into pure Poisson flows.
 
-*True by definition.* Rank \#3147. MSC 70G65 (Symmetries, Lie group and Lie algebra methods for problems in mechanics), 70G45. arXiv math.SG, math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#4749. MSC 70G65 (Symmetries, Lie group and Lie algebra methods for problems in mechanics), 70G45. arXiv math.SG, math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** On the dual g\* of any Lie algebra (g, \[·, ·\]), the Lie–Poisson bracket of smooth functions f, g is {f, g}(μ) = ±⟨μ, \[d\_μ f, d\_μ g\]⟩, where differentials d\_μ f are identified with elements of g.
 
@@ -2849,7 +2849,7 @@
 
 **Remember:** Defining θ<sub>p</sub>(v) = p(dπ(v)) intrinsically on T\*Q gives the canonical symplectic form ω = −dθ without coordinates.
 
-*True by definition.* Rank \#3715. MSC 70G10 (Generalized coordinates; event, impulse-energy, configuration, state, or phase space for problems in mechanics), 70G45. arXiv math.SG, math-ph. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#3029. MSC 70G10 (Generalized coordinates; event, impulse-energy, configuration, state, or phase space for problems in mechanics), 70G45. arXiv math.SG, math-ph. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** On the cotangent bundle π: T\*Q → Q of a configuration manifold Q, the tautological (Liouville) one-form θ evaluates a tangent vector v at covector p by θ<sub>p</sub>(v) = p(dπ(v)), reading ∑ p<sub>i</sub> dq<sub>i</sub> in coordinates.
 
@@ -2868,7 +2868,7 @@
 
 **Remember:** Taking lim (1/t) ln(\|δz(t)\|/\|δz(0)\|) gives coordinate-invariant growth rates that pair as ±λ in Hamiltonian flows.
 
-*True by definition.* Rank \#3747. MSC 70G60 (Dynamical systems methods for problems in mechanics), 37D25. arXiv math.DS, nlin.CD. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#1980. MSC 70G60 (Dynamical systems methods for problems in mechanics), 37D25. arXiv math.DS, nlin.CD. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A Lyapunov characteristic exponent along a trajectory is the asymptotic exponential rate λ = lim<sub>t→∞</sub> (1/t) ln(\|δz(t)\|/\|δz(0)\|) at which an infinitesimal perturbation δz(t) grows or shrinks under the linearized flow.
 
@@ -2886,7 +2886,7 @@
 
 **Remember:** Defining maximal half-dimensional submanifolds where ω vanishes turns symplectomorphisms and HJ solutions into one object.
 
-*True by definition.* Rank \#5094. MSC 70G45 (Differential geometric methods (tensors, connections, symplectic, Poisson, contact, Riemannian, nonholonomic, etc.) for problems in mechanics), 53D12. arXiv math.SG, math-ph. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#1559. MSC 70G45 (Differential geometric methods (tensors, connections, symplectic, Poisson, contact, Riemannian, nonholonomic, etc.) for problems in mechanics), 53D12. arXiv math.SG, math-ph. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A submanifold L of a 2n-dimensional symplectic manifold (M, ω) is a Lagrangian submanifold if ω restricts to zero on L and dim L = n (the maximal possible isotropic dimension).
 
@@ -2904,7 +2904,7 @@
 
 **Remember:** Taking inf over paths linking two wells of max action captures a non-minimizing saddle orbit at the lowest pass.
 
-*Makes the theorem clean to state or prove.* Rank \#5127. MSC 70G75 (Variational methods for problems in mechanics), 58E05. arXiv math.AP, math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#8373. MSC 70G75 (Variational methods for problems in mechanics), 58E05. arXiv math.AP, math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a C¹ functional S separated between two low points u<sub>0</sub>, u<sub>1</sub> by a higher barrier, the mountain pass level is the minimax value c = inf<sub>γ</sub> max<sub>t ∈ \[0,1\]</sub> S(γ(t)) over all continuous paths γ joining u<sub>0</sub> to u<sub>1</sub>.
 
@@ -2922,7 +2922,7 @@
 
 **Remember:** Counting signed crossings of moving Lagrangian planes with the vertical fiber fixes caustic phase shifts and orbit indices.
 
-*True by definition.* Rank \#6144. MSC 70G40 (Topological and differential topological methods for problems in mechanics), 53D12. arXiv math.SG, math-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#3867. MSC 70G40 (Topological and differential topological methods for problems in mechanics), 53D12. arXiv math.SG, math-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Maslov index assigns a homotopy-invariant integer to any path or loop of Lagrangian subspaces in a symplectic vector space by counting signed intersections with the singular Maslov cycle of subspaces non-transverse to a reference Lagrangian.
 
@@ -2940,7 +2940,7 @@
 
 **Remember:** Defining horizontal vectors orthogonal to symmetry orbits splits motion into shape change plus holonomy rotation.
 
-*Makes the theorem clean to state or prove.* Rank \#7820. MSC 70G45 (Differential geometric methods (tensors, connections, symplectic, Poisson, contact, Riemannian, nonholonomic, etc.) for problems in mechanics), 70G65. arXiv math.DG, math-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#6895. MSC 70G45 (Differential geometric methods (tensors, connections, symplectic, Poisson, contact, Riemannian, nonholonomic, etc.) for problems in mechanics), 70G65. arXiv math.DG, math-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** An Ehresmann (principal) connection on a symmetric configuration bundle Q → Q/G splits every tangent space TQ into vertical symmetry directions and a G-equivariant horizontal complement (in mechanics, the zero-angular-momentum locked-inertia subspace).
 
@@ -2959,7 +2959,7 @@
 
 **Remember:** Defining 1-jets as tangent equivalence classes of paths makes time-dependent Lagrangians coordinate-free geometric forms.
 
-*Makes the theorem clean to state or prove.* Rank \#8560. MSC 70G10 (Generalized coordinates; event, impulse-energy, configuration, state, or phase space for problems in mechanics), 58A20. arXiv math.DG, math-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#5251. MSC 70G10 (Generalized coordinates; event, impulse-energy, configuration, state, or phase space for problems in mechanics), 58A20. arXiv math.DG, math-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For a configuration bundle π: E → ℝ over time, the first jet bundle J¹E is the smooth manifold of equivalence classes of local sections sharing the same position and velocity at a given instant.
 
@@ -2977,7 +2977,7 @@
 
 **Remember:** Contact flow η(X) = −h, dη(X, ·) = dh − R(h)η yields X(h) = −R(h)h, keeping h = 0 and sign(h) invariant.
 
-*True by definition.* Rank \#13336. MSC 70G45 (Differential geometric methods (tensors, connections, symplectic, Poisson, contact, Riemannian, nonholonomic, etc.) for problems in mechanics). arXiv math-ph, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#11025. MSC 70G45 (Differential geometric methods (tensors, connections, symplectic, Poisson, contact, Riemannian, nonholonomic, etc.) for problems in mechanics). arXiv math-ph, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A contact form η on a manifold of dimension 2n + 1 is a one-form with η ∧ (dη)ⁿ nowhere zero. Its Reeb field R is the vector field with η(R) = 1 and dη(R, ·) = 0. The contact Hamiltonian field X of a smooth function h is the field with η(X) = −h and dη(X, ·) = dh − R(h)η.
 
@@ -2993,7 +2993,7 @@
 
 **Remember:** Loop actions I<sub>k</sub> = (2π)⁻¹ ∮ p·dq make H = H(I), linearizing integrable motion into constant rates θ̇ = ∂H/∂I.
 
-*Makes the theorem clean to state or prove.* Rank \#1306. MSC 70H06 (Completely integrable systems and methods of integration for problems in Hamiltonian and Lagrangian mechanics). arXiv math.SG, math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#3052. MSC 70H06 (Completely integrable systems and methods of integration for problems in Hamiltonian and Lagrangian mechanics). arXiv math.SG, math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Near a compact connected regular torus of n commuting integrals, action variables I<sub>k</sub> = (2π)⁻¹ ∮<sub>γ<sub>k</sub></sub> p·dq integrate over a homology basis of cycles, paired with canonically conjugate torus angles θ<sub>k</sub>.
 
@@ -3011,7 +3011,7 @@
 
 **Remember:** Defining Liouville volume as the n-fold wedge Ωⁿ makes symplectic flows preserve phase-space volume automatically.
 
-*True by definition.* Rank \#2555. MSC 70H05 (Hamilton's equations), 37J06. arXiv math-ph, physics.class-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2143. MSC 70H05 (Hamilton's equations), 37J06. arXiv math-ph, physics.class-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** On a symplectic manifold of dimension 2n with symplectic form Ω, the Liouville volume form is Ωⁿ, the exterior product of n copies of Ω.
 
@@ -3027,7 +3027,7 @@
 
 **Remember:** Defining X<sub>f</sub> by ι<sub>X<sub>f</sub></sub> ω = df makes the map f ↦ X<sub>f</sub> a Lie-algebra homomorphism sending {f, g} to −\[X<sub>f</sub>, X<sub>g</sub>\].
 
-*True by definition.* Rank \#3783. MSC 70H05 (Hamilton's equations), 53D05. arXiv math.SG, math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1706. MSC 70H05 (Hamilton's equations), 53D05. arXiv math.SG, math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** On a symplectic manifold (M, ω), the Hamiltonian vector field X<sub>H</sub> of a smooth function H is the unique vector field satisfying ω(X<sub>H</sub>, Y) = dH(Y) for all vector fields Y.
 
@@ -3045,7 +3045,7 @@
 
 **Remember:** Subtracting {f, φᵢ}(C⁻¹)ᵢⱼ{φⱼ, g} from {f, g} makes every second-class constraint commute with all observables.
 
-*True by definition.* Rank \#4404. MSC 70H45 (Constrained dynamics, Dirac's theory of constraints), 53D17, 81S08. arXiv physics.class-ph, math.SG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#2945. MSC 70H45 (Constrained dynamics, Dirac's theory of constraints), 53D17, 81S08. arXiv physics.class-ph, math.SG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** On a Poisson manifold, smooth constraints φ₁,…,φₖ are second class where their bracket matrix Cᵢⱼ = {φᵢ,φⱼ} is invertible. There the Dirac bracket subtracts from {f,g} the part that passes through the constraints: {f,g}ᴰ = {f,g} − ∑ᵢⱼ {f,φᵢ}(C⁻¹)ᵢⱼ{φⱼ,g}.
 
@@ -3063,7 +3063,7 @@
 
 **Remember:** Having n independent functions in involution {F<sub>i</sub>, F<sub>j</sub>} = 0 restricts 2nD dynamics to compact n-dimensional Liouville tori.
 
-*True by definition.* Rank \#4442. MSC 70H06 (Completely integrable systems and methods of integration for problems in Hamiltonian and Lagrangian mechanics), 37J35. arXiv math.DS, nlin.SI. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1450. MSC 70H06 (Completely integrable systems and methods of integration for problems in Hamiltonian and Lagrangian mechanics), 37J35. arXiv math.DS, nlin.SI. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A 2n-dimensional Hamiltonian system is Liouville completely integrable if it admits n functionally independent smooth first integrals F<sub>1</sub>, …, F<sub>n</sub> in mutual involution: {F<sub>i</sub>, F<sub>j</sub>} = 0 for all i, j.
 
@@ -3081,7 +3081,7 @@
 
 **Remember:** Replacing ε f(x, t) by its period average ε f̄(x) cancels oscillatory zero-mean terms via one O(ε) shift over time O(1/ε).
 
-*True by definition.* Rank \#5166. MSC 70H09 (Perturbation theories for problems in Hamiltonian and Lagrangian mechanics), 34C29, 93C73. arXiv math.DS, physics.class-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#7876. MSC 70H09 (Perturbation theories for problems in Hamiltonian and Lagrangian mechanics), 34C29, 93C73. arXiv math.DS, physics.class-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a slowly perturbed T-periodic system ẋ = ε f(x, t), the averaged vector field is the autonomous mean f̄(x) = (1/T) ∫<sub>0</sub><sup>T</sup> f(x, s) ds over one fast period.
 
@@ -3099,7 +3099,7 @@
 
 **Remember:** Since A = JS satisfies J⁻¹ Aᵀ J = −A, eigenvalues pair into ±λ, ±λ̄ quartets, forbidding asymptotic stability.
 
-*True by definition.* Rank \#5199. MSC 70H14 (Stability problems for problems in Hamiltonian and Lagrangian mechanics), 70H05, 15B30. arXiv math.DS, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3092. MSC 70H14 (Stability problems for problems in Hamiltonian and Lagrangian mechanics), 70H05, 15B30. arXiv math.DS, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A 2n × 2n real matrix A is a Hamiltonian matrix (the linearization of a Hamiltonian flow at an equilibrium) if JA is symmetric, equivalently A = JS with S = Sᵀ and J the standard skew symplectic matrix.
 
@@ -3117,7 +3117,7 @@
 
 **Remember:** Setting Q<sub>1</sub> = q, Q<sub>2</sub> = q̇ with momenta P<sub>1</sub>, P<sub>2</sub> leaves H linear in P<sub>1</sub>, making higher-derivative energy unbounded.
 
-*True by definition.* Rank \#5237. MSC 70H50 (Higher-order theories for problems in Hamiltonian and Lagrangian mechanics), 70H05. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#7238. MSC 70H50 (Higher-order theories for problems in Hamiltonian and Lagrangian mechanics), 70H05. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a nondegenerate higher-derivative Lagrangian L(q, q̇, q̈) with ∂²L/∂q̈² ≠ 0, Ostrogradsky's canonical coordinates are Q<sub>1</sub> = q, Q<sub>2</sub> = q̇ with conjugate momenta P<sub>1</sub> = ∂L/∂q̇ − d/dt(∂L/∂q̈) and P<sub>2</sub> = ∂L/∂q̈.
 
@@ -3135,7 +3135,7 @@
 
 **Remember:** For n ≥ 3 freedoms, n-dimensional KAM tori cannot wall off (2n−1)-D energy shells, allowing O(1) action drift along webs.
 
-*Rules out counterexamples.* Rank \#6178. MSC 70H07 (Nonintegrable systems for problems in Hamiltonian and Lagrangian mechanics), 37J40. arXiv math.DS, nlin.CD. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#5882. MSC 70H07 (Nonintegrable systems for problems in Hamiltonian and Lagrangian mechanics), 37J40. arXiv math.DS, nlin.CD. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Arnold diffusion is the global topological instability in nearly integrable Hamiltonian systems with n ≥ 3 degrees of freedom whereby arbitrarily small perturbations ε cause action variables I(t) to drift by an O(1) amount independent of ε.
 
@@ -3153,7 +3153,7 @@
 
 **Remember:** Requiring n commuting integrals to have independent differentials makes any compact connected level an n-torus.
 
-*Rules out counterexamples.* Rank \#7037. MSC 70H06 (Completely integrable systems and methods of integration for problems in Hamiltonian and Lagrangian mechanics), 37J35. arXiv math.DS, math-ph. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#6778. MSC 70H06 (Completely integrable systems and methods of integration for problems in Hamiltonian and Lagrangian mechanics), 37J35. arXiv math.DS, math-ph. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Commuting integrals are smooth functions, constant along the motion, each constant under the Hamiltonian flows of the others. A common level of n such integrals is regular if their differentials are linearly independent at every point of it.
 
@@ -3169,7 +3169,7 @@
 
 **Remember:** Constraints weakly commuting with all constraints generate flows tangent to the surface—the gauge symmetries.
 
-*True by definition.* Rank \#7075. MSC 70H45 (Constrained dynamics, Dirac's theory of constraints), 70S15. arXiv math-ph, hep-th. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#5658. MSC 70H45 (Constrained dynamics, Dirac's theory of constraints), 70S15. arXiv math-ph, hep-th. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In a constrained Hamiltonian system, a constraint φ is first class if its Poisson bracket with every constraint vanishes on the constraint surface.
 
@@ -3188,7 +3188,7 @@
 
 **Remember:** Integrating the parameter-space connection 1-form around an adiabatic loop yields an extra angle shift independent of speed.
 
-*True by definition.* Rank \#7863. MSC 70H11 (Adiabatic invariants for problems in Hamiltonian and Lagrangian mechanics), 70G45. arXiv math-ph, physics.class-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8314. MSC 70H11 (Adiabatic invariants for problems in Hamiltonian and Lagrangian mechanics), 70G45. arXiv math-ph, physics.class-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For an integrable Hamiltonian H(I, θ; R) whose external parameters R(t) trace a slow closed loop C, the Hannay angle Δθ<sub>H</sub> is the extra shift in angle variable θ beyond the dynamic integral ∫ ω(I, R(t)) dt, equal to the surface integral of the Hannay curvature 2-form enclosed by C.
 
@@ -3206,7 +3206,7 @@
 
 **Remember:** Crossing a regular energy surface transversally kills the flow kernel, making the return map symplectic.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#10508. MSC 70H12 (Periodic and almost periodic solutions for problems in Hamiltonian and Lagrangian mechanics), 37J11. arXiv math.DS, math-ph. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples. Confidence: medium.* Rank \#11148. MSC 70H12 (Periodic and almost periodic solutions for problems in Hamiltonian and Lagrangian mechanics), 37J11. arXiv math.DS, math-ph. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Poincaré section is a hypersurface inside a regular energy surface, one where the energy derivative never vanishes, that crosses the flow transversally. The return map sends each point to its next crossing wherever the return time is smooth.
 
@@ -3222,7 +3222,7 @@
 
 **Remember:** Viewing dS as a Lagrangian graph where H is constant forces the Hamiltonian vector field to lie tangent to it.
 
-*True by definition.* Rank \#11216. MSC 70H20 (Hamilton-Jacobi equations in mechanics), 37J35. arXiv math.DS, math.SG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#9593. MSC 70H20 (Hamilton-Jacobi equations in mechanics), 37J35. arXiv math.DS, math.SG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A smooth function S on positions defines the graph of its differential, the points (q, dS(q)) of phase space. S solves the stationary Hamilton–Jacobi equation when the Hamiltonian H is locally constant on this graph.
 
@@ -3238,7 +3238,7 @@
 
 **Remember:** Invariance of each discrete step Lagrangian makes adjacent boundary variations cancel, conserving momentum.
 
-*True by definition.* Rank \#11244. MSC 70H33 (Symmetries and conservation laws, reverse symmetries, invariant manifolds and their bifurcations, reduction for problems in Hamiltonian and Lagrangian mechanics), 65P10. arXiv math-ph, physics.class-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#9628. MSC 70H33 (Symmetries and conservation laws, reverse symmetries, invariant manifolds and their bifurcations, reduction for problems in Hamiltonian and Lagrangian mechanics), 65P10. arXiv math-ph, physics.class-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A discrete Lagrangian gives each step between two positions an action. A motion is a sequence of positions whose total action is unchanged to first order when any one interior position moves. A step’s symmetry momentum is the derivative of its action as its final position moves along the symmetry.
 
@@ -3256,7 +3256,7 @@
 
 **Remember:** Defining a step by p = −∂L<sub>d</sub>/∂q and P = ∂L<sub>d</sub>/∂Q gives P·dQ − p·dq = dL<sub>d</sub>, whose exterior derivative preserves ω.
 
-*True by definition.* Rank \#11742. MSC 70H15 (Canonical and symplectic transformations for problems in Hamiltonian and Lagrangian mechanics). arXiv physics.class-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#12991. MSC 70H15 (Canonical and symplectic transformations for problems in Hamiltonian and Lagrangian mechanics). arXiv physics.class-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A discrete Lagrangian is a smooth function L(q,Q) of two successive positions with invertible mixed derivative matrix. It defines a local time step (q,p) ↦ (Q,P) by p = −∂L/∂q and P = ∂L/∂Q.
 
@@ -3274,7 +3274,7 @@
 
 **Remember:** The Routhian R = L − pv eliminates cyclic velocities while keeping Lagrange's equations for all other variables.
 
-*True by definition.* Rank \#12302. MSC 70H33 (Symmetries and conservation laws, reverse symmetries, invariant manifolds and their bifurcations, reduction for problems in Hamiltonian and Lagrangian mechanics). arXiv physics.class-ph, math.SG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#10043. MSC 70H33 (Symmetries and conservation laws, reverse symmetries, invariant manifolds and their bifurcations, reduction for problems in Hamiltonian and Lagrangian mechanics). arXiv physics.class-ph, math.SG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A cyclic coordinate is absent from the Lagrangian L, though its velocity v appears. Its momentum is p = ∂L/∂v. The reduced Lagrangian is L − pv, with v replaced by its solution in terms of p and the other variables.
 
@@ -3290,7 +3290,7 @@
 
 **Remember:** Parametrizing a canonical graph by old and new positions (q, Q) forbids Q = q, forcing mixed generators.
 
-*Rules out counterexamples.* Rank \#12846. MSC 70H15 (Canonical and symplectic transformations for problems in Hamiltonian and Lagrangian mechanics), 37J11. arXiv math-ph, physics.class-ph. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#10684. MSC 70H15 (Canonical and symplectic transformations for problems in Hamiltonian and Lagrangian mechanics), 37J11. arXiv math-ph, physics.class-ph. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A canonical transformation preserves the canonical symplectic form. Suppose old positions q and new positions Q give coordinates on its graph. A type-one generating function S(q,Q) satisfies p = ∂S/∂q and P = −∂S/∂Q there.
 
@@ -3306,7 +3306,7 @@
 
 **Remember:** Subtracting the symmetry momentum J from H makes relative equilibria exactly the critical points of H − J.
 
-*True by definition.* Rank \#12964. MSC 70H33 (Symmetries and conservation laws, reverse symmetries, invariant manifolds and their bifurcations, reduction for problems in Hamiltonian and Lagrangian mechanics), 70E17. arXiv math.DS, math-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#11407. MSC 70H33 (Symmetries and conservation laws, reverse symmetries, invariant manifolds and their bifurcations, reduction for problems in Hamiltonian and Lagrangian mechanics), 70E17. arXiv math.DS, math-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A relative equilibrium is a trajectory that follows a one-parameter symmetry motion. Let J be a momentum function, one whose Hamiltonian field is the symmetry’s velocity field. The augmented energy is H − J, where H is the Hamiltonian.
 
@@ -3322,7 +3322,7 @@
 
 **Remember:** Defining {f, g} ∘ π = {f ∘ π, g ∘ π} makes quotient projection intertwine symmetric Hamiltonian flows.
 
-*True by definition.* Rank \#12970. MSC 70H33 (Symmetries and conservation laws, reverse symmetries, invariant manifolds and their bifurcations, reduction for problems in Hamiltonian and Lagrangian mechanics). arXiv math-ph, math.DG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#11430. MSC 70H33 (Symmetries and conservation laws, reverse symmetries, invariant manifolds and their bifurcations, reduction for problems in Hamiltonian and Lagrangian mechanics). arXiv math-ph, math.DG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A Jacobi bracket is a Lie bracket on smooth functions that is a differential operator of order at most one in each argument. Let a Lie group preserve it, with orbit projection π a submersion onto a smooth quotient. The reduced bracket of smooth quotient functions f and g satisfies {f,g} ∘ π = {f ∘ π, g ∘ π}.
 
@@ -3340,7 +3340,7 @@
 
 **Remember:** The symplectic orthogonal to a hypersurface is 1D, so any two Hamiltonians sharing it trace the same orbits.
 
-*True by definition.* Rank \#13088. MSC 70H05 (Hamilton's equations). arXiv math.DS, math.DG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#11489. MSC 70H05 (Hamilton's equations). arXiv math.DS, math.DG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Take a hypersurface in a symplectic manifold, a manifold with a closed nondegenerate two-form ω. Its characteristic line at a point is the set of vectors v with ω(v, w) = 0 for every w tangent to the hypersurface there.
 
@@ -3358,7 +3358,7 @@
 
 **Remember:** Requiring v ↦ ∂L/∂v to have a global smooth inverse makes H = p·v − L single-valued on all of T\*Q.
 
-*Rules out counterexamples.* Rank \#13220. MSC 70H05 (Hamilton's equations), 70H03. arXiv physics.class-ph, math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#11854. MSC 70H05 (Hamilton's equations), 70H03. arXiv physics.class-ph, math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The Legendre map of a smooth Lagrangian L sends position and velocity v to position and momentum ∂L/∂v. L is hyperregular when this map has a smooth inverse on the whole cotangent bundle, the space of all positions and momenta. Regularity asks only that the map’s derivative be invertible.
 
@@ -3374,7 +3374,7 @@
 
 **Remember:** When a symmetry preserves the primitive Θ of Ω = dΘ, Cartan's formula makes J = −Θ(Y) an explicit momentum.
 
-*True by definition.* Rank \#13288. MSC 70H33 (Symmetries and conservation laws, reverse symmetries, invariant manifolds and their bifurcations, reduction for problems in Hamiltonian and Lagrangian mechanics), 53D20. arXiv math-ph. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#11374. MSC 70H33 (Symmetries and conservation laws, reverse symmetries, invariant manifolds and their bifurcations, reduction for problems in Hamiltonian and Lagrangian mechanics), 53D20. arXiv math-ph. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** An exact symplectic form Ω = dΘ comes with a primitive one-form Θ, and an exact symmetry action preserves Θ. For a one-parameter symmetry with velocity field Y, the candidate momentum is J = −Θ(Y), the one-form evaluated on Y with a minus sign (our own).
 
@@ -3390,7 +3390,7 @@
 
 **Remember:** Since Hill's Wronskian fixes det Φ(π) = 1, the single trace bound \|tr Φ(π)\| &lt; 2 guarantees bounded parametric motion.
 
-*True by definition.* Rank \#5276. MSC 70J40 (Parametric resonances in linear vibration theory), 34B30. arXiv math.CA, math.DS. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#5001. MSC 70J40 (Parametric resonances in linear vibration theory), 34B30. arXiv math.CA, math.DS. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Hill's differential equation is the general second-order linear periodic oscillator y'' + f(t) y = 0 with periodic coefficient f(t + π) = f(t); its Hill discriminant is Δ = tr Φ(π), the trace of its one-period monodromy matrix.
 
@@ -3408,7 +3408,7 @@
 
 **Remember:** Normalizing harmonic stiffness modulation to y'' + (a − 2q cos 2t)y = 0 fixes instability tongues emerging from a = n².
 
-*Makes the theorem clean to state or prove.* Rank \#6210. MSC 70J40 (Parametric resonances in linear vibration theory), 33E10. arXiv math.CA, physics.class-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#5537. MSC 70J40 (Parametric resonances in linear vibration theory), 33E10. arXiv math.CA, physics.class-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Mathieu's differential equation is the canonical sinusoidally modulated linear oscillator y'' + (a − 2q cos 2t) y = 0 with natural-frequency parameter a and modulation depth q.
 
@@ -3426,7 +3426,7 @@
 
 **Remember:** Dropping slave inertia sets q<sub>s</sub> = −K<sub>ss</sub>⁻¹ K<sub>sm</sub> q<sub>m</sub>, shrinking structural models while keeping static stiffness exact.
 
-*True by definition.* Rank \#8592. MSC 70J50 (Systems arising from the discretization of structural vibration problems), 65F50. arXiv math.NA, cs.CE. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#8922. MSC 70J50 (Systems arising from the discretization of structural vibration problems), 65F50. arXiv math.NA, cs.CE. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Guyan (static) condensation partitions a discretized structure's degrees of freedom into retained master DOFs q<sub>m</sub> and eliminated slave DOFs q<sub>s</sub>, neglecting slave inertia to express q<sub>s</sub> = −K<sub>ss</sub>⁻¹ K<sub>sm</sub> q<sub>m</sub> and projecting M and K onto q<sub>m</sub>.
 
@@ -3444,7 +3444,7 @@
 
 **Remember:** Requiring unit-modulus eigenvalues of the period map to be semisimple rules out Jordan growth in linear vibrations.
 
-*Rules out counterexamples.* Rank \#12310. MSC 70J25 (Stability for problems in linear vibration theory), 34D20. arXiv physics.class-ph, math.DS. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Rules out counterexamples.* Rank \#12520. MSC 70J25 (Stability for problems in linear vibration theory), 34D20. arXiv physics.class-ph, math.DS. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Take a homogeneous linear vibration equation with continuous periodic coefficients. Its multipliers are the eigenvalues of the matrix sending each state to the state one period later. A multiplier is semisimple when its eigenspace dimension equals its algebraic multiplicity, so all its Jordan blocks have size one (our own).
 
@@ -3460,7 +3460,7 @@
 
 **Remember:** Orbits converging to a saddle as t → ±∞ build invariant manifolds whose intersections govern transport.
 
-*Makes the theorem clean to state or prove.* Rank \#2588. MSC 70K44 (Homoclinic and heteroclinic trajectories for nonlinear problems in mechanics), 37D10, 70G60. arXiv math.DS, physics.class-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#1230. MSC 70K44 (Homoclinic and heteroclinic trajectories for nonlinear problems in mechanics), 37D10, 70G60. arXiv math.DS, physics.class-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The stable (unstable) manifold W<sup>s</sup>(p) (W<sup>u</sup>(p)) of a hyperbolic equilibrium or periodic orbit p is the set of all phase-space points converging to p as t → +∞ (t → −∞).
 
@@ -3478,7 +3478,7 @@
 
 **Remember:** Coding strip visits as bi-infinite binary strings conjugates horseshoe folding to the Bernoulli shift.
 
-*Makes the theorem clean to state or prove.* Rank \#2621. MSC 70K55 (Transition to stochasticity (chaotic behavior) for nonlinear problems in mechanics), 37D20. arXiv math.DS, nlin.CD. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#3924. MSC 70K55 (Transition to stochasticity (chaotic behavior) for nonlinear problems in mechanics), 37D20. arXiv math.DS, nlin.CD. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Smale horseshoe map stretches a square uniformly in one direction, contracts it in the other, and folds it back over itself so its invariant Cantor set is indexed by bi-infinite binary itineraries.
 
@@ -3496,7 +3496,7 @@
 
 **Remember:** Near-identity polynomial changes kill all non-resonant monomials, leaving one minimal normal form.
 
-*Makes the theorem clean to state or prove.* Rank \#3177. MSC 70K45 (Normal forms for nonlinear problems in mechanics), 34C20. arXiv math.DS, physics.class-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#1494. MSC 70K45 (Normal forms for nonlinear problems in mechanics), 34C20. arXiv math.DS, physics.class-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The normal form of a nonlinear vector field near an equilibrium is the simplest polynomial representation obtained by near-identity coordinate transformations that eliminate all non-resonant higher-order terms.
 
@@ -3514,7 +3514,7 @@
 
 **Remember:** Demanding topological equivalence under C¹ perturbations partitions parameter space into stable cells and walls.
 
-*Makes the theorem clean to state or prove.* Rank \#3815. MSC 70K50 (Bifurcations and instability for nonlinear problems in mechanics), 37C20. arXiv math.DS, physics.class-ph. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#2026. MSC 70K50 (Bifurcations and instability for nonlinear problems in mechanics), 37C20. arXiv math.DS, physics.class-ph. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A dynamical system is structurally stable if every sufficiently C¹-close perturbation produces a topologically equivalent phase portrait (preserving qualitative orbit structure up to homeomorphism).
 
@@ -3532,7 +3532,7 @@
 
 **Remember:** Asymptotic winding rate ρ = lim (Fⁿ(x) − x)/n separates rational phase-locking from quasi-periodic drift.
 
-*True by definition.* Rank \#4481. MSC 70K30 (Nonlinear resonances for nonlinear problems in mechanics), 37E10. arXiv math.DS, physics.class-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#2764. MSC 70K30 (Nonlinear resonances for nonlinear problems in mechanics), 37E10. arXiv math.DS, physics.class-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For an orientation-preserving circle homeomorphism with lift F: ℝ → ℝ, the rotation number is ρ(F) = lim<sub>n→∞</sub> (Fⁿ(x) − x)/n mod 1, which is independent of x.
 
@@ -3550,7 +3550,7 @@
 
 **Remember:** Averaging εf(x, t) over one fast period yields an autonomous slow ODE staying O(ε)-close over O(1/ε) time scales.
 
-*Makes the theorem clean to state or prove.* Rank \#5311. MSC 70K65 (Averaging of perturbations for nonlinear problems in mechanics), 34C29, 74H10. arXiv math.DS, physics.class-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#6490. MSC 70K65 (Averaging of perturbations for nonlinear problems in mechanics), 34C29, 74H10. arXiv math.DS, physics.class-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a rapidly oscillating perturbation ẋ = εf(x, t) with T-periodic f, the Krylov–Bogoliubov averaged vector field is f̄(x) = (1/T)∫₀ᵀ f(x, t) dt.
 
@@ -3568,7 +3568,7 @@
 
 **Remember:** When adjacent resonance half-widths exceed their spacing, KAM tori break and global chaos begins.
 
-*Makes the theorem clean to state or prove.* Rank \#9618. MSC 70K55 (Transition to stochasticity (chaotic behavior) for nonlinear problems in mechanics), 70K30. arXiv nlin.CD, physics.class-ph. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#11015. MSC 70K55 (Transition to stochasticity (chaotic behavior) for nonlinear problems in mechanics), 70K30. arXiv nlin.CD, physics.class-ph. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The Chirikov resonance-overlap parameter K<sub>ov</sub> = (ΔI₁ + ΔI₂)/δI compares the sum of the half-widths of two neighboring unperturbed nonlinear resonances to their action-space separation.
 
@@ -3586,7 +3586,7 @@
 
 **Remember:** A reversing involution R(q, p) = (q, −p) closes any orbit hitting Fix(R) twice into a symmetric periodic cycle.
 
-*Makes the theorem clean to state or prove.* Rank \#11266. MSC 70K25 (Free motions for nonlinear problems in mechanics), 70G65. arXiv math.DS, physics.class-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#7467. MSC 70K25 (Free motions for nonlinear problems in mechanics), 70G65. arXiv math.DS, physics.class-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A mechanical flow is time-reversible if there is an involution R on phase space (typically flipping momenta, R(q, p) = (q, −p)) that maps every forward trajectory to a backward trajectory.
 
@@ -3604,7 +3604,7 @@
 
 **Remember:** Foliating a limit cycle's basin by identical-phase isochrons reduces weak forcing to a 1D phase equation.
 
-*Makes the theorem clean to state or prove.* Rank \#11286. MSC 70K42 (Equilibria and periodic trajectories for nonlinear problems in mechanics), 37C27. arXiv math.DS, physics.class-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#11897. MSC 70K42 (Equilibria and periodic trajectories for nonlinear problems in mechanics), 37C27. arXiv math.DS, physics.class-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For an attracting periodic orbit (which is orbitally stable up to phase shifts), an isochron is the set of initial states in its basin that converge asymptotically to the same phase point on the cycle.
 
@@ -3622,7 +3622,7 @@
 
 **Remember:** Continuing one uncoupled oscillator from the anti-continuous limit proves localized nonlinear lattice modes exist.
 
-*Makes the theorem clean to state or prove.* Rank \#11305. MSC 70K75 (Nonlinear modes), 37K60. arXiv nlin.PS, cond-mat.other. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#8379. MSC 70K75 (Nonlinear modes), 37K60. arXiv nlin.PS, cond-mat.other. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A discrete breather (intrinsic localized mode) is a time-periodic, spatially exponentially localized oscillation on a translation-invariant lattice of coupled nonlinear oscillators.
 
@@ -3640,7 +3640,7 @@
 
 **Remember:** One sector G bordering equilibrium with V &gt; 0 and V̇ &gt; 0 forces nearby orbits out, proving instability.
 
-*True by definition.* Rank \#11766. MSC 70K20 (Stability for nonlinear problems in mechanics), 34D20. arXiv math.DS, physics.class-ph. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#12465. MSC 70K20 (Stability for nonlinear problems in mechanics), 34D20. arXiv math.DS, physics.class-ph. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A Chetaev function at an equilibrium x\* is a smooth function V for which x\* lies on the boundary of G = {x : V(x) &gt; 0} and V̇(x) &gt; 0 throughout G near x\*.
 
@@ -3658,7 +3658,7 @@
 
 **Remember:** Expanding Hill's periodic-stiffness ODE in Fourier modes gives an infinite determinant fixing Floquet exponents.
 
-*Makes the theorem clean to state or prove.* Rank \#11783. MSC 70K28 (Parametric resonances for nonlinear problems in mechanics), 34C25. arXiv math.CA, physics.class-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#11457. MSC 70K28 (Parametric resonances for nonlinear problems in mechanics), 34C25. arXiv math.CA, physics.class-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Expanding the π-periodic stiffness f(t) = θ₀ + 2∑ θ<sub>n</sub> cos(2nt) of Hill's equation y″ + f(t)y = 0 in a Floquet–Fourier series produces an infinite normalized determinant Δ(iμ).
 
@@ -3676,7 +3676,7 @@
 
 **Remember:** Evolving phase-space density p(q, v, t) by a linear drift-diffusion PDE solves stationary laws explicitly.
 
-*Makes the theorem clean to state or prove.* Rank \#1703. MSC 70L05 (Random vibrations in mechanics of particles and systems), 60J60. arXiv cond-mat.stat-mech, math.PR. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#3705. MSC 70L05 (Random vibrations in mechanics of particles and systems), 60J60. arXiv cond-mat.stat-mech, math.PR. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Fokker–Planck (Kolmogorov forward) equation is the linear second-order PDE ∂p/∂t = −∇·(Jp) governing the time evolution of the probability density p(x, t) of a particle driven by deterministic drift and diffusive noise.
 
@@ -3694,7 +3694,7 @@
 
 **Remember:** Splitting bath forces into drag −γv plus noise η(t) locks friction to thermal variance by detailed balance.
 
-*Makes the theorem clean to state or prove.* Rank \#7113. MSC 70L05 (Random vibrations in mechanics of particles and systems). arXiv cond-mat.stat-mech, math-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#4284. MSC 70L05 (Random vibrations in mechanics of particles and systems). arXiv cond-mat.stat-mech, math-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A Langevin equation adds a deterministic linear drag −γv and a zero-mean fast random force η(t) to Newton's equation for a slow macroscopic degree of freedom.
 
@@ -3713,7 +3713,7 @@
 
 **Remember:** Expanding the master equation in jump moments proves valid truncations stop at order 2 or need ∞ terms.
 
-*Rules out counterexamples.* Rank \#11331. MSC 70L05 (Random vibrations in mechanics of particles and systems), 60J74. arXiv cond-mat.stat-mech, math.PR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#10399. MSC 70L05 (Random vibrations in mechanics of particles and systems), 60J74. arXiv cond-mat.stat-mech, math.PR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Kramers–Moyal expansion expresses a Markov master equation as an infinite differential series ∑ (−∂/∂x)ⁿ \[D⁽ⁿ⁾(x)p\] weighted by the n-th infinitesimal jump-moment coefficients D⁽ⁿ⁾.
 
@@ -3731,7 +3731,7 @@
 
 **Remember:** Conserving L<sub>z</sub> = √(1 − e²) cos i forces inclined orbits to trade inclination for high eccentricity.
 
-*Makes the theorem clean to state or prove.* Rank \#9646. MSC 70M20 (Orbital mechanics), 70F15, 85A05. arXiv astro-ph.EP, math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#6438. MSC 70M20 (Orbital mechanics), 70F15, 85A05. arXiv astro-ph.EP, math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In a hierarchical three-body system doubly averaged over both orbits, axial symmetry of the quadrupole potential conserves the Kozai–Lidov integral L<sub>z</sub> = √(1 − e²) cos i alongside the secular Hamiltonian.
 
@@ -3749,7 +3749,7 @@
 
 **Remember:** Pontryagin's switching function splits Goddard's drag-gravity ascent into max thrust, singular arc, and coast.
 
-*Makes the theorem clean to state or prove.* Rank \#12098. MSC 70P05 (Variable mass, rockets), 49K15. arXiv math.OC, physics.space-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#11615. MSC 70P05 (Variable mass, rockets), 49K15. arXiv math.OC, physics.space-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Goddard problem seeks the bounded thrust profile T(t) ∈ \[0, T<sub>max</sub>\] maximizing the peak vertical altitude of a variable-mass rocket climbing through gravity and velocity-dependent atmospheric drag.
 
@@ -3767,7 +3767,7 @@
 
 **Remember:** Lifting control to cotangent Hamiltonian H(x, p, u) makes optimal controls maximize H along Hamiltonian flow.
 
-*Makes the theorem clean to state or prove.* Rank \#1340. MSC 70Q05 (Control of mechanical systems), 49K15, 37N35. arXiv math.OC, physics.class-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#178. MSC 70Q05 (Control of mechanical systems), 49K15, 37N35. arXiv math.OC, physics.class-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For a controlled system ẋ = f(x, u) minimizing ∫ L(x, u) dt over bounded controls u ∈ U, the Pontryagin Hamiltonian is H(x, p, u) = p · f(x, u) − p₀ L(x, u) on the cotangent bundle of states and costates.
 
@@ -3785,7 +3785,7 @@
 
 **Remember:** A nonnegative storage function H with Ḣ ≤ uᵀy makes negative-feedback interconnections automatically stable.
 
-*True by definition.* Rank \#5347. MSC 70Q05 (Control of mechanical systems), 93D20. arXiv math.OC, cs.RO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#5363. MSC 70Q05 (Control of mechanical systems), 93D20. arXiv math.OC, cs.RO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A controlled mechanical system with input force u and collocated velocity output y is passive if there exists a nonnegative storage function H(x) satisfying the dissipation inequality Ḣ ≤ uᵀy.
 
@@ -3803,7 +3803,7 @@
 
 **Remember:** Zero angular momentum defines a shape-space connection whose loop holonomy rotates a falling cat or satellite.
 
-*Makes the theorem clean to state or prove.* Rank \#6241. MSC 70Q05 (Control of mechanical systems), 70G45. arXiv math.DG, physics.class-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#970. MSC 70Q05 (Control of mechanical systems), 70G45. arXiv math.DG, physics.class-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a deformable body or multi-link spacecraft at zero angular momentum, the locked-inertia splitting defines a principal connection on configuration space over internal shape space, whose loop holonomy is a classical geometric phase.
 
@@ -3821,7 +3821,7 @@
 
 **Remember:** Restricting to the output-zeroing manifold y ≡ 0 tests whether hidden internal mechanical modes stay stable.
 
-*Rules out counterexamples.* Rank \#9675. MSC 70Q05 (Control of mechanical systems), 93C10. arXiv math.OC, cs.SY. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#7885. MSC 70Q05 (Control of mechanical systems), 93C10. arXiv math.OC, cs.SY. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The zero dynamics of a nonlinear input-output system are the autonomous internal dynamics obtained by constraining the output identically to zero, y(t) ≡ 0, using the unique matching control input.
 
@@ -3839,7 +3839,7 @@
 
 **Remember:** Using each state as a virtual control extends a Lyapunov function one integrator at a time to torque.
 
-*Makes the theorem clean to state or prove.* Rank \#9711. MSC 70Q05 (Control of mechanical systems), 93D15. arXiv math.OC, cs.SY. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#10582. MSC 70Q05 (Control of mechanical systems), 93D15. arXiv math.OC, cs.SY. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Backstepping is a recursive design method for cascaded strict-feedback systems that stabilizes an inner subsystem using a virtual control and iteratively backs out a Lyapunov function and feedback law across each added integrator.
 
@@ -3857,7 +3857,7 @@
 
 **Remember:** Flat outputs express all states and inputs by derivatives alone, turning nonlinear path planning into algebra.
 
-*Makes the theorem clean to state or prove.* Rank \#12522. MSC 70Q05 (Control of mechanical systems), 70B15. arXiv math.OC, cs.RO. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#11730. MSC 70Q05 (Control of mechanical systems), 70B15. arXiv math.OC, cs.RO. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A nonlinear control system is differentially flat if there exists a flat output y such that every state and control input is an explicit algebraic function of y and finitely many of its time derivatives.
 
@@ -3875,7 +3875,7 @@
 
 **Remember:** Replacing ∂\_μ by D\_μ = ∂\_μ + A\_μ cancels local gauge derivatives so field Lagrangians stay gauge-invariant.
 
-*True by definition.* Rank \#2020. MSC 70S15 (Yang-Mills and other gauge theories in mechanics of particles and systems). arXiv math-ph, hep-th. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1644. MSC 70S15 (Yang-Mills and other gauge theories in mechanics of particles and systems). arXiv math-ph, hep-th. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A gauge covariant derivative D\_μ = ∂\_μ + A\_μ adds a connection field A\_μ whose gauge transformation cancels the derivative of the local gauge parameter, ensuring D\_μ φ transforms just like φ.
 
@@ -3893,7 +3893,7 @@
 
 **Remember:** Splitting ∫\|F\|² into ½∫\|F ∓ \*F\|² ± 8π²\|k\| proves first-order self-dual instantons minimize action globally.
 
-*Makes the theorem clean to state or prove.* Rank \#2651. MSC 70S15 (Yang-Mills and other gauge theories in mechanics of particles and systems), 53C07, 81T13. arXiv math-ph, hep-th. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#841. MSC 70S15 (Yang-Mills and other gauge theories in mechanics of particles and systems), 53C07, 81T13. arXiv math-ph, hep-th. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A Yang–Mills instanton is a finite-action classical solution of the four-dimensional Euclidean Yang–Mills equations whose curvature satisfies the first-order self-duality (or anti-self-duality) equation F = ±\*F.
 
@@ -3911,7 +3911,7 @@
 
 **Remember:** Discrete homotopy degree Q ∈ ℤ of finite-energy fields stays conserved without any continuous symmetry.
 
-*True by definition.* Rank \#3855. MSC 70S10 (Symmetries and conservation laws in mechanics of particles and systems), 70S20. arXiv math-ph, hep-th. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4920. MSC 70S10 (Symmetries and conservation laws in mechanics of particles and systems), 70S20. arXiv math-ph, hep-th. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A topological charge (topological quantum number) is a discrete integer invariant—typically a winding number, degree, or Chern class—determined by the homotopy class of a finite-energy field's boundary values.
 
@@ -3929,7 +3929,7 @@
 
 **Remember:** Completing static energy into a square plus topological charge Q cuts soliton PDEs from second to first order.
 
-*Makes the theorem clean to state or prove.* Rank \#3905. MSC 70S20 (More general nonquantum field theories in mechanics of particles and systems), 70S15, 35Q56. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#3309. MSC 70S20 (More general nonquantum field theories in mechanics of particles and systems), 70S15, 35Q56. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Bogomol'nyi–Prasad–Sommerfield (BPS) bound rewrites a static classical field energy functional as E = ∫ \|DΦ\|² + c\|Q\|, bounding energy from below by the topological charge Q.
 
@@ -3947,7 +3947,7 @@
 
 **Remember:** Lifting fields to jet coordinates splits d = d<sub>H</sub> + d<sub>V</sub>, turning Euler–Lagrange and Noether into cohomology.
 
-*Makes the theorem clean to state or prove.* Rank \#4522. MSC 70S05 (Lagrangian formalism and Hamiltonian formalism in mechanics of particles and systems), 58A20. arXiv math-ph, math.DG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#1579. MSC 70S05 (Lagrangian formalism and Hamiltonian formalism in mechanics of particles and systems), 58A20. arXiv math-ph, math.DG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The k-th jet bundle JᵏE promotes field values and partial derivatives up to order k to independent fiber coordinates, on which exterior forms split into horizontal spacetime and vertical field differentials (the variational bicomplex).
 
@@ -3965,7 +3965,7 @@
 
 **Remember:** Fields taking values in a curved target manifold encode nonlinear constraints and symmetries as harmonic maps.
 
-*Makes the theorem clean to state or prove.* Rank \#5389. MSC 70S20 (More general nonquantum field theories in mechanics of particles and systems), 58E20. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#3480. MSC 70S20 (More general nonquantum field theories in mechanics of particles and systems), 58E20. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A classical sigma model defines a field as a map φ: M → (N, h) from spacetime into a fixed Riemannian target manifold N (such as a sphere or Lie group) with Dirichlet action ½ ∫ h<sub>ab</sub>(φ) ∂\_μφᵃ ∂<sup>μφᵇ</sup> dⁿx.
 
@@ -3983,7 +3983,7 @@
 
 **Remember:** Dilation x → λx forbids 3D scalar solitons by Derrick's theorem unless a quartic Skyrme term balances scaling.
 
-*Rules out counterexamples.* Rank \#7153. MSC 70S20 (More general nonquantum field theories in mechanics of particles and systems), 35Q51. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#6004. MSC 70S20 (More general nonquantum field theories in mechanics of particles and systems), 35Q51. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Derrick's scaling test evaluates static energy E(λ) = E₂(λ) + E₀(λ) under spatial dilation φ\_λ(x) = φ(λx), while the Skyrme model adds a four-derivative stabilizer E₄ scaling as λ<sup>4−d</sup>.
 
@@ -4001,7 +4001,7 @@
 
 **Remember:** Defining T<sub>ab</sub> by varying matter action in symmetric g<sup>ab</sup> makes T automatically symmetric and gauge-invariant.
 
-*True by definition. Confidence: medium.* Rank \#8627. MSC 70S05 (Lagrangian formalism and Hamiltonian formalism in mechanics of particles and systems), 83C40, 81T13. arXiv gr-qc, hep-th. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition. Confidence: medium.* Rank \#5071. MSC 70S05 (Lagrangian formalism and Hamiltonian formalism in mechanics of particles and systems), 83C40, 81T13. arXiv gr-qc, hep-th. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Hilbert stress tensor T is the derivative of the matter action S with respect to the metric, with matter fields fixed. It is the symmetric tensor with δS = −½∫Tₐᵦ δgᵃᵇ dvol<sub>g</sub> for every compactly supported symmetric variation δgᵃᵇ of the inverse metric.
 
@@ -4017,7 +4017,7 @@
 
 **Remember:** Adding a superpotential divergence ∂\_λ B<sup>λμν</sup> symmetrizes Noether's stress tensor while keeping all charges.
 
-*Makes the theorem clean to state or prove.* Rank \#8672. MSC 70S10 (Symmetries and conservation laws in mechanics of particles and systems), 70S05. arXiv math-ph, hep-th. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#11250. MSC 70S10 (Symmetries and conservation laws in mechanics of particles and systems), 70S05. arXiv math-ph, hep-th. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Belinfante–Rosenfeld tensor modifies the canonical Noether stress–energy tensor T<sup>μν</sup> by adding ½ ∂\_λ(S<sup>μνλ</sup> + S<sup>νμλ</sup> − S<sup>λνμ</sup>), where S<sup>μνλ</sup> is the intrinsic spin current.
 
@@ -4035,7 +4035,7 @@
 
 **Remember:** If exp(φ)Ω is closed on a 2m-D Chaplygin space, rescaling time makes it Hamiltonian and preserves exp((m−1)φ)Ωᵐ.
 
-*Makes the theorem clean to state or prove.* Rank \#13527. MSC 70F25 (Nonholonomic systems related to the dynamics of a system of particles), 37J60. arXiv math-ph, math.DS. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#12683. MSC 70F25 (Nonholonomic systems related to the dynamics of a system of particles), 37J60. arXiv math-ph, math.DS. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The reduced phase space of a Chaplygin system, a nonholonomic system with symmetry, carries a nondegenerate two-form Ω. The dynamics X satisfies Ω(X, ·) = dH for the energy H. A function φ of position makes Ω conformally symplectic if exp(φ)Ω is closed.
 
@@ -4053,7 +4053,7 @@
 
 **Remember:** Encoding a Lax matrix's eigenvalues in an algebraic spectral curve linearizes integrable flows on its Jacobian.
 
-*Makes the theorem clean to state or prove.* Rank \#6582. MSC 70G55 (Algebraic geometry methods for problems in mechanics), 14H70. arXiv math.AG, nlin.SI. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#11544. MSC 70G55 (Algebraic geometry methods for problems in mechanics), 14H70. arXiv math.AG, nlin.SI. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** In a Hitchin integrable system on the cotangent bundle of the moduli space of principal bundles over a Riemann surface, the spectral curve is the algebraic characteristic curve det(Φ − λ I) = 0 of the Higgs field Φ.
 
@@ -4071,7 +4071,7 @@
 
 **Remember:** Demanding that all movable complex-time singularities are poles excludes branch-point chaos and singles out integrable tops.
 
-*Rules out counterexamples.* Rank \#8977. MSC 70G55 (Algebraic geometry methods for problems in mechanics), 34M55. arXiv nlin.SI, math.CA. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#10768. MSC 70G55 (Algebraic geometry methods for problems in mechanics), 34M55. arXiv nlin.SI, math.CA. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An analytic differential equation has the Painlevé property if every movable singularity (whose location depends on initial conditions) of its complex-time solutions is an isolated pole, with no movable branch points or essential singularities.
 
@@ -4089,7 +4089,7 @@
 
 **Remember:** Requiring H<sub>0</sub>(I) to be convex or steep blocks fast drift along resonances, confining all orbits for time exp(c ε<sup>−a</sup>).
 
-*Rules out counterexamples.* Rank \#4855. MSC 70H08 (Nearly integrable Hamiltonian systems, KAM theory), 37J40, 70K65. arXiv math.DS, math-ph. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#10520. MSC 70H08 (Nearly integrable Hamiltonian systems, KAM theory), 37J40, 70K65. arXiv math.DS, math-ph. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An unperturbed integrable Hamiltonian H<sub>0</sub>(I) is steep (a quantitative generalization of strict convexity) if its gradient cannot vanish too rapidly along any affine subspace of action space.
 
@@ -4107,7 +4107,7 @@
 
 **Remember:** Pairing points on the same characteristic leaf of a coisotropic surface yields a Lagrangian canonical relation.
 
-*Makes the theorem clean to state or prove.* Rank \#13494. MSC 70H45 (Constrained dynamics, Dirac's theory of constraints), 53D12. arXiv math-ph. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#13050. MSC 70H45 (Constrained dynamics, Dirac's theory of constraints), 53D12. arXiv math-ph. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A coisotropic surface in phase space contains every direction symplectically perpendicular to its tangent space, and these directions sweep out leaves. The relation pairs two points exactly when they lie on one leaf, which means they have the same image in the space of leaves (our own).
 
@@ -4125,7 +4125,7 @@
 
 **Remember:** Recording gauge isomorphisms in a stack of G-connections lets local Yang–Mills fields glue across bundles.
 
-*True by definition. Confidence: medium.* Rank \#13475. MSC 70S15 (Yang-Mills and other gauge theories in mechanics of particles and systems), 81T13, 18F20. arXiv math-ph, math.DG. Level 4: research. Mechanism: Keep Derived Higher Data.
+*True by definition. Confidence: medium.* Rank \#12113. MSC 70S15 (Yang-Mills and other gauge theories in mechanics of particles and systems), 81T13, 18F20. arXiv math-ph, math.DG. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The stack of G-connections assigns to each open set U a groupoid, a category whose maps are all invertible. Its objects are the principal G-bundles with connection on U, and its maps are the connection-preserving isomorphisms. Unlike a sheaf of sets, it keeps these gauge isomorphisms, so local fields glue along overlap isomorphisms satisfying the cocycle identity on triple overlaps.
 

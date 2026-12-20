@@ -2,7 +2,7 @@
 
 **Remember:** Sending ∂<sub>j</sub> to multiplication by iξ<sub>j</sub> converts constant-coefficient PDEs and convolutions into pointwise algebra.
 
-*Makes the theorem clean to state or prove.* Rank \#87. MSC 35A22 (Transform methods (e.g., integral transforms) applied to PDEs), 42B10. arXiv math.AP, math.CA. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#3. MSC 35A22 (Transform methods (e.g., integral transforms) applied to PDEs), 42B10. arXiv math.AP, math.CA. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Fourier transform û(ξ) = ∫<sub>ℝⁿ</sub> u(x) e<sup>−ix·ξ</sup> dx decomposes a function or tempered distribution into plane-wave frequency components, mapping ∂<sub>j</sub> u to iξ<sub>j</sub> û(ξ).
 
@@ -20,7 +20,7 @@
 
 **Remember:** A 2nd-order PDE is elliptic, parabolic, or hyperbolic as aξ² + bξη + cη² vanishes on 0, 1, or 2 lines.
 
-*Makes the theorem clean to state or prove.* Rank \#169. MSC 35A30 (Geometric theory, characteristics, transformations in context of PDEs). arXiv math.AP. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#292. MSC 35A30 (Geometric theory, characteristics, transformations in context of PDEs). arXiv math.AP. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The type of a real linear second-order equation at a point counts the lines through the origin on which its nonzero principal form aξ² + bξη + cη² vanishes. Here a, b, c are the coefficients of uₓₓ, uₓᵧ, uᵧᵧ, and zero, one and two lines mean elliptic, parabolic and hyperbolic.
 
@@ -36,7 +36,7 @@
 
 **Remember:** Setting d/dε I(u + εφ) = 0 and integrating by parts turns stationary action into the Euler–Lagrange PDE.
 
-*True by definition.* Rank \#172. MSC 35A15 (Variational methods applied to PDEs), 49K20. arXiv math.AP, math.OC. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#546. MSC 35A15 (Variational methods applied to PDEs), 49K20. arXiv math.AP, math.OC. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Given an energy functional I(u) = ∫\_Ω L(x, u, ∇u) dx, its first variation along a compactly supported test function φ is δI(u)\[φ\] = d/dε\|<sub>ε=0</sub> I(u + εφ). Stationary points satisfy δI(u)\[φ\] = 0 for all φ.
 
@@ -54,7 +54,7 @@
 
 **Remember:** Transforming t ≥ 0 into complex s maps ∂<sub>t</sub> u to sU − u(0), baking initial data directly into an algebraic PDE.
 
-*Makes the theorem clean to state or prove.* Rank \#881. MSC 35A22 (Transform methods (e.g., integral transforms) applied to PDEs), 44A10. arXiv math.AP, math.CA. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#248. MSC 35A22 (Transform methods (e.g., integral transforms) applied to PDEs), 44A10. arXiv math.AP, math.CA. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The one-sided Laplace transform U(x, s) = ∫₀<sup>∞</sup> e<sup>−st</sup> u(x, t) dt converts functions of time t ≥ 0 of exponential growth into holomorphic functions in a right half-plane Re(s) &gt; σ.
 
@@ -72,7 +72,7 @@
 
 **Remember:** Placing signed mirror singularities outside Ω cancels boundary values identically, giving exact Green's functions.
 
-*True by definition.* Rank \#2373. MSC 35A25 (Other special methods applied to PDEs), 35A08, 65N80. arXiv math.AP, math-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4764. MSC 35A25 (Other special methods applied to PDEs), 35A08, 65N80. arXiv math.AP, math-ph. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** On a domain with reflection or spherical-inversion symmetry, the method of images superposes the free-space fundamental solution at x ∈ Ω with weighted copies placed at reflected image points outside Ω.
 
@@ -90,7 +90,7 @@
 
 **Remember:** Comparing mean values on two giant overlapping balls proves every bounded or positive harmonic function on ℝⁿ is constant.
 
-*True by definition.* Rank \#331. MSC 35B53 (Liouville theorems and Phragmén-Lindelöf theorems in context of PDEs), 35B08, 31B05. arXiv math.AP, math.CV. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#28. MSC 35B53 (Liouville theorems and Phragmén-Lindelöf theorems in context of PDEs), 35B08, 31B05. arXiv math.AP, math.CV. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An entire harmonic function solves Δu = 0 on all of ℝⁿ and therefore equals its average over every Euclidean ball B<sub>R</sub>(x) of arbitrary radius R &gt; 0.
 
@@ -108,7 +108,7 @@
 
 **Remember:** Identifying opposite box faces eliminates boundary terms and turns constant-coefficient PDEs into diagonal Fourier modes.
 
-*True by definition.* Rank \#5137. MSC 35B10 (Periodic solutions to PDEs), 35C09. arXiv math.AP. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#2301. MSC 35B10 (Periodic solutions to PDEs), 35C09. arXiv math.AP. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Periodic boundary conditions on a box \[0, L\]ⁿ identify opposite faces so u and its derivatives match across x<sub>j</sub> = 0 and x<sub>j</sub> = L, equivalently posing the PDE on the compact boundaryless flat torus (ℝ/Lℤ)ⁿ.
 
@@ -126,7 +126,7 @@
 
 **Remember:** Setting u(x, t) = X(x)T(t) forces both sides of a linear PDE to equal one eigenvalue constant.
 
-*True by definition.* Rank \#126. MSC 35C05 (Solutions to PDEs in closed form), 35P10. arXiv math.AP. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#713. MSC 35C05 (Solutions to PDEs in closed form), 35P10. arXiv math.AP. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A separated solution of a linear PDE has the product form u(x, t) = X(x)T(t), allowing the variables to be placed on opposite sides of the equation so each side must equal a single separation constant λ.
 
@@ -144,7 +144,7 @@
 
 **Remember:** Expanding u in orthogonal sines and cosines turns ∂<sub>x</sub>² into −n², solving box heat and wave PDEs mode by mode.
 
-*Makes the theorem clean to state or prove.* Rank \#127. MSC 35C09 (Trigonometric solutions to PDEs), 35C10, 42A16. arXiv math.AP, math.CA. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#5. MSC 35C09 (Trigonometric solutions to PDEs), 35C10, 42A16. arXiv math.AP, math.CA. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A Fourier series represents a periodic or boundary-constrained function on \[0, L\] as an orthogonal sum ∑ (a<sub>n</sub> cos(nπx/L) + b<sub>n</sub> sin(nπx/L)) whose coefficients are inner products against the trigonometric basis.
 
@@ -162,7 +162,7 @@
 
 **Remember:** Substituting u(x, t) = U(x − ct) collapses a PDE into an ODE whose heteroclinic orbits are exact traveling fronts.
 
-*True by definition.* Rank \#623. MSC 35C07 (Traveling wave solutions), 35K57. arXiv math.AP, math.DS. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#1838. MSC 35C07 (Traveling wave solutions), 35K57. arXiv math.AP, math.DS. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A traveling-wave ansatz seeks solutions of the form u(x, t) = U(ξ) with moving-frame coordinate ξ = x − ct and constant wave speed c, converting ∂<sub>t</sub> to −c d/dξ and ∂<sub>x</sub> to d/dξ.
 
@@ -180,7 +180,7 @@
 
 **Remember:** Plugging e<sup>i(k·x − ωt)</sup> into a linear PDE gives ω(k), reading off phase speed ω/\|k\| and packet energy speed ∇ω.
 
-*True by definition.* Rank \#1260. MSC 35C07 (Traveling wave solutions), 35C09, 74Q10. arXiv math.AP, math-ph. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#353. MSC 35C07 (Traveling wave solutions), 35C09, 74Q10. arXiv math.AP, math-ph. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a linear constant-coefficient wave PDE, the dispersion relation ω = ω(k) is the algebraic equation satisfied by plane-wave modes exp(i(k·x − ωt)), distinguishing dispersive media (∇²ω ≠ 0) from nondispersive ones.
 
@@ -198,7 +198,7 @@
 
 **Remember:** Constant-phase plane waves e<sup>i(k·x − ωt)</sup> are simultaneous eigenfunctions of every constant-coefficient derivative.
 
-*True by definition.* Rank \#1721. MSC 35C09 (Trigonometric solutions to PDEs), 35C05. arXiv math.AP, math-ph. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#447. MSC 35C09 (Trigonometric solutions to PDEs), 35C05. arXiv math.AP, math-ph. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A plane wave is a solution constant along hyperplanes perpendicular to a direction k, specifically the harmonic mode u(x, t) = A exp(i(k · x − ωt)) or general profile G(x · n − ct).
 
@@ -216,7 +216,7 @@
 
 **Remember:** Substituting ∑ a\_α x<sup>α</sup> turns analytic PDEs into recursive coefficient formulas solved term by term from Cauchy data.
 
-*True by definition.* Rank \#4150. MSC 35C10 (Series solutions to PDEs), 35A10. arXiv math.AP, math.CA. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#4587. MSC 35C10 (Series solutions to PDEs), 35A10. arXiv math.AP, math.CA. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The power-series method posits a formal Taylor expansion u(x) = ∑\_α a\_α x<sup>α</sup> around a noncharacteristic point and equates like monomial powers after substituting into the differential equation.
 
@@ -234,7 +234,7 @@
 
 **Remember:** Superposing identical opposite traveling waves produces fixed nodal lines that satisfy zero boundary conditions directly.
 
-*True by definition.* Rank \#7086. MSC 35C09 (Trigonometric solutions to PDEs), 35L05. arXiv math.AP, math-ph. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#1338. MSC 35C09 (Trigonometric solutions to PDEs), 35L05. arXiv math.AP, math-ph. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A standing wave is a time-harmonic separable trigonometric solution u(x, t) = cos(ωt − φ) v(x) formed by superposing equal-amplitude waves moving in opposite directions, leaving fixed spatial nodes where v(x) = 0.
 
@@ -252,7 +252,7 @@
 
 **Remember:** Equaling its average on every centered sphere makes a continuous harmonic function smooth and peak-free inside.
 
-*True by definition.* Rank \#89. MSC 35J05 (Laplace operator, Helmholtz equation (reduced wave equation), Poisson equation). arXiv math.AP. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#74. MSC 35J05 (Laplace operator, Helmholtz equation (reduced wave equation), Poisson equation). arXiv math.AP. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A continuous function on a domain has the mean value property if its value at each point equals its average over each small sphere centered there. Here small means that the closed ball inside the sphere lies in the domain.
 
@@ -270,7 +270,7 @@
 
 **Remember:** Minimizing Dirichlet energy ½∫\|∇u\|² with fixed boundary values makes Δu = 0 its Euler–Lagrange equation.
 
-*True by definition.* Rank \#92. MSC 35J05 (Laplace operator, Helmholtz equation (reduced wave equation), Poisson equation), 35J25, 49J10. arXiv math.AP. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#760. MSC 35J05 (Laplace operator, Helmholtz equation (reduced wave equation), Poisson equation), 35J25, 49J10. arXiv math.AP. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Dirichlet energy of a function u on a domain is half the integral of \|∇u\|².
 
@@ -286,7 +286,7 @@
 
 **Remember:** Setting ξ = x + ct and η = x − ct turns uₜₜ − c²uₓₓ = 0 into u\_ξη = 0, giving d'Alembert's formula.
 
-*True by definition.* Rank \#337. MSC 35L05 (Wave equation). arXiv math.AP. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#2217. MSC 35L05 (Wave equation). arXiv math.AP. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For wave speed c &gt; 0, the wave coordinates, also called characteristic coordinates, are ξ = x + ct and η = x − ct. Each is constant along one family of wave lines.
 
@@ -302,7 +302,7 @@
 
 **Remember:** Writing transport in divergence form ∂<sub>t</sub> ρ + div(ρv) = 0 lets Gauss's theorem turn volume changes into boundary flux.
 
-*True by definition.* Rank \#1271. MSC 35Q49 (Transport equations), 35F05. arXiv math.AP, physics.class-ph. Level 1: early undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#499. MSC 35Q49 (Transport equations), 35F05. arXiv math.AP, physics.class-ph. Level 1: early undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The continuity equation for a scalar density ρ transported by a velocity field v is ∂<sub>t</sub> ρ + div(ρv) = 0 (with flux j = ρv), expressing that local density change balances net inward flux.
 
@@ -320,7 +320,7 @@
 
 **Remember:** A PDE is well-posed if a solution exists, is unique, and varies continuously with the data.
 
-*Rules out counterexamples.* Rank \#69. MSC 35R25 (Ill-posed problems for PDEs), 35A01, 35A02. arXiv math.AP, math.NA. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#1268. MSC 35R25 (Ill-posed problems for PDEs), 35A01, 35A02. arXiv math.AP, math.NA. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A PDE problem is well-posed in Hadamard's sense when a solution exists for admissible data, is unique, and depends continuously on the initial or boundary data.
 
@@ -339,7 +339,7 @@
 
 **Remember:** Bounding ‖u‖<sub>L<sup>p</sup></sub> ≤ C‖∇u‖<sub>L<sup>p</sup></sub> for zero-boundary or zero-mean functions makes ∫\|∇u\|² a full coercive norm.
 
-*Makes the theorem clean to state or prove.* Rank \#280. MSC 35A23 (Inequalities applied to PDEs involving derivatives, differential and integral operators, or integrals), 46E35, 65N12. arXiv math.AP, math.FA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#829. MSC 35A23 (Inequalities applied to PDEs involving derivatives, differential and integral operators, or integrals), 46E35, 65N12. arXiv math.AP, math.FA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** On a bounded domain Ω, the Poincaré inequality bounds ‖u − u\_Ω‖<sub>L<sup>p</sup>(Ω)</sub> ≤ C‖∇u‖<sub>L<sup>p</sup>(Ω)</sub>, and for u ∈ W₀<sup>1,p</sup>(Ω) bounds ‖u‖<sub>L<sup>p</sup>(Ω)</sub> ≤ C‖∇u‖<sub>L<sup>p</sup>(Ω)</sub> with a constant depending only on Ω and p.
 
@@ -357,7 +357,7 @@
 
 **Remember:** Making the Duhamel map a strict contraction on a short time interval \[0, T\] yields unique local PDE solutions.
 
-*True by definition.* Rank \#996. MSC 35A16 (Topological and monotonicity methods applied to PDEs), 35A01. arXiv math.AP, math.FA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#2088. MSC 35A16 (Topological and monotonicity methods applied to PDEs), 35A01. arXiv math.AP, math.FA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A self-map Φ on a complete metric space (X, d) is a contraction when d(Φ(u), Φ(v)) ≤ q d(u, v) for some constant q &lt; 1. For u<sub>t</sub> = Lu + N(u), Φ(u)(t) = e<sup>tL</sup>u₀ + ∫₀ᵗ e<sup>(t−s)L</sup>N(u(s)) ds.
 
@@ -375,7 +375,7 @@
 
 **Remember:** Bounding E′(t) ≤ a(t)E(t) integrates via Grönwall's lemma to E(t) ≤ E(0)exp(∫a), forcing PDE uniqueness.
 
-*True by definition.* Rank \#1411. MSC 35A02 (Uniqueness problems for PDEs: global uniqueness, local uniqueness, non-uniqueness), 35A23, 35B45. arXiv math.AP, math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5090. MSC 35A02 (Uniqueness problems for PDEs: global uniqueness, local uniqueness, non-uniqueness), 35A23, 35B45. arXiv math.AP, math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** An evolution PDE satisfies a differential energy inequality when a nonnegative energy functional E(t) of the difference of two solutions obeys E′(t) ≤ a(t)E(t) for an integrable function a(t).
 
@@ -393,7 +393,7 @@
 
 **Remember:** Trading position x for slope p = ∇u via u\*(p) = sup(x·p − u(x)) turns convex nonlinear PDEs into dual linear ones.
 
-*Makes the theorem clean to state or prove.* Rank \#1874. MSC 35A30 (Geometric theory, characteristics, transformations in context of PDEs), 35F21. arXiv math.AP, math.OC. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#4264. MSC 35A30 (Geometric theory, characteristics, transformations in context of PDEs), 35F21. arXiv math.AP, math.OC. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Legendre–Fenchel transform of a convex function u on ℝⁿ is u\*(p) = sup<sub>x</sub> (x · p − u(x)), which is involutive on closed convex functions and swaps the gradient maps ∇u and ∇u\*.
 
@@ -411,7 +411,7 @@
 
 **Remember:** Requiring a vector field's jet prolongation to stay tangent to a PDE locus computes all symmetry reductions linearly.
 
-*Makes the theorem clean to state or prove.* Rank \#2526. MSC 35A30 (Geometric theory, characteristics, transformations in context of PDEs), 35B06. arXiv math.AP, math.DG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#6066. MSC 35A30 (Geometric theory, characteristics, transformations in context of PDEs), 35B06. arXiv math.AP, math.DG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Lie point symmetry of a PDE is a one-parameter group of coordinate transformations of (x, u) preserving the solution set, characterized infinitesimally by a vector field whose jet prolongation annihilates the PDE on its locus.
 
@@ -429,7 +429,7 @@
 
 **Remember:** Matching an elliptic PDE with Lopatinskii–Shapiro boundary conditions makes classical solutions uniquely regular.
 
-*Makes the theorem clean to state or prove.* Rank \#6246. MSC 35A09 (Classical solutions to PDEs), 35J25. arXiv math.AP. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#6631. MSC 35A09 (Classical solutions to PDEs), 35J25. arXiv math.AP. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A classical elliptic boundary value problem couples a uniformly elliptic PDE Lu = f in a smooth domain Ω with boundary differential operators B<sub>j</sub> u = g<sub>j</sub> on ∂Ω satisfying the complementing (Lopatinskii–Shapiro) nondegeneracy condition.
 
@@ -447,7 +447,7 @@
 
 **Remember:** Viewing a 2D PDE as a 3D equation constant in x₃ integrates the 3D fundamental solution into Poisson's 2D formula.
 
-*Makes the theorem clean to state or prove.* Rank \#7276. MSC 35A08 (Fundamental solutions to PDEs), 35L05. arXiv math.AP. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#10258. MSC 35A08 (Fundamental solutions to PDEs), 35L05. arXiv math.AP. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Hadamard's method of descent regards a PDE in n variables as a special case of an (n + 1)-variable PDE whose data are independent of the extra coordinate x<sub>n+1</sub>.
 
@@ -465,7 +465,7 @@
 
 **Remember:** Integrating against r<sup>s−1</sup> turns the Euler scaling operator r∂<sub>r</sub> into multiplication by −s on wedges and cones.
 
-*Makes the theorem clean to state or prove.* Rank \#9936. MSC 35A22 (Transform methods (e.g., integral transforms) applied to PDEs), 44A15. arXiv math.AP, math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#3848. MSC 35A22 (Transform methods (e.g., integral transforms) applied to PDEs), 44A15. arXiv math.AP, math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Mellin transform Mf(s) = ∫₀<sup>∞</sup> r<sup>s−1</sup> f(r) dr is the Fourier transform on the multiplicative group (0, ∞), turning dilations into phase shifts and r∂<sub>r</sub> into −s.
 
@@ -483,7 +483,7 @@
 
 **Remember:** Positivity forces sup<sub>K</sub> u ≤ C inf<sub>K</sub> u on compact K, turning one-sided bounds into Liouville and compactness theorems.
 
-*Makes the theorem clean to state or prove.* Rank \#504. MSC 35B09 (Positive solutions to PDEs), 35B45, 35J15. arXiv math.AP. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#588. MSC 35B09 (Positive solutions to PDEs), 35B45, 35J15. arXiv math.AP. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Harnack's inequality states that for every connected compact subset K ⊂ Ω there is a constant C(K, Ω, L) such that sup<sub>K</sub> u ≤ C inf<sub>K</sub> u for every nonnegative solution u of an elliptic PDE Lu = 0 on Ω.
 
@@ -501,7 +501,7 @@
 
 **Remember:** For compact perturbations I − K, resonant Lu = f is solvable if and only if f is orthogonal to every adjoint null mode.
 
-*True by definition.* Rank \#698. MSC 35B34 (Resonance in context of PDEs), 35A01, 47A53. arXiv math.AP, math.FA. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#1452. MSC 35B34 (Resonance in context of PDEs), 35A01, 47A53. arXiv math.AP, math.FA. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A linear operator of the form I − K with K compact satisfies the Fredholm alternative: either (I − K)u = f has a unique solution for every f, or ker(I − K) is finite-dimensional and solvability requires f ⊥ ker(I − K\*).
 
@@ -519,7 +519,7 @@
 
 **Remember:** An interior tangent ball hosts an explicit exponential barrier that proves ∂u/∂ν &gt; 0 at any strict boundary maximum.
 
-*True by definition.* Rank \#705. MSC 35B50 (Maximum principles in context of PDEs), 35J15, 31B35. arXiv math.AP. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#3126. MSC 35B50 (Maximum principles in context of PDEs), 35J15, 31B35. arXiv math.AP. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A boundary point x₀ ∈ ∂Ω satisfies the interior sphere condition if there is an open ball B ⊂ Ω whose boundary touches ∂Ω at x₀. Hopf's barrier is v(x) = e<sup>−α\|x − x<sub>c</sub>\|²</sup> − e<sup>−αR²</sup> on an annulus inside B.
 
@@ -537,7 +537,7 @@
 
 **Remember:** Requiring u to stay below every harmonic function matching it on ball boundaries builds comparison into the definition.
 
-*True by definition.* Rank \#1417. MSC 35B51 (Comparison principles in context of PDEs), 31B05. arXiv math.AP, math.CV. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#3129. MSC 35B51 (Comparison principles in context of PDEs), 31B05. arXiv math.AP, math.CV. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** An upper semicontinuous function u on Ω is subharmonic if on every closed ball B̄ ⊂ Ω, whenever a harmonic function h satisfies u ≤ h on ∂B, one has u ≤ h throughout B.
 
@@ -555,7 +555,7 @@
 
 **Remember:** Odd reflection across a zero-Dirichlet plane preserves the mean-value property, extending harmonic solutions smoothly.
 
-*True by definition.* Rank \#2536. MSC 35B60 (Continuation and prolongation of solutions to PDEs), 31B05. arXiv math.AP, math.CV. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3898. MSC 35B60 (Continuation and prolongation of solutions to PDEs), 31B05. arXiv math.AP, math.CV. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a harmonic function u on the upper half-ball B<sub>R</sub>⁺ vanishing continuously on the flat boundary {x<sub>n</sub> = 0}, its odd Schwarz reflection sets u(x′, −x<sub>n</sub>) = −u(x′, x<sub>n</sub>) (or even reflection for zero Neumann data).
 
@@ -573,7 +573,7 @@
 
 **Remember:** Weighting spherical inversion u(x/\|x\|²) by \|x\|<sup>2−n</sup> keeps Δu\* = 0, turning exterior problems into bounded ones.
 
-*True by definition.* Rank \#3373. MSC 35B07 (Axially symmetric solutions to PDEs), 31B05, 35J05. arXiv math.AP, math.CV. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#5185. MSC 35B07 (Axially symmetric solutions to PDEs), 31B05, 35J05. arXiv math.AP, math.CV. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a function u on Ω ⊂ ℝⁿ \\ {0}, its Kelvin transform across the unit sphere is K\[u\](x) = \|x\|<sup>2−n</sup> u(x/\|x\|²). It is an involution preserving axial symmetry and mapping infinity to the origin.
 
@@ -591,7 +591,7 @@
 
 **Remember:** Rescaling normal distance as Y = y/ε<sup>α</sup> brings viscosity back to leading order so the no-slip boundary condition fits.
 
-*Makes the theorem clean to state or prove.* Rank \#3391. MSC 35B25 (Singular perturbations in context of PDEs), 76D10. arXiv math.AP, math-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#579. MSC 35B25 (Singular perturbations in context of PDEs), 76D10. arXiv math.AP, math-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A boundary layer is a thin region of thickness O(ε<sup>α</sup>) adjacent to ∂Ω where rapid normal variation makes the stretched coordinate Y = dist(x, ∂Ω)/ε<sup>α</sup> balance the highest-order diffusive term against lower-order transport.
 
@@ -609,7 +609,7 @@
 
 **Remember:** Unequal activator–inhibitor diffusivities make a stable reaction matrix lose stability at a nonzero wavenumber k &gt; 0.
 
-*Makes the theorem clean to state or prove.* Rank \#4318. MSC 35B36 (Pattern formations in context of PDEs), 35K57. arXiv math.AP, math.DS. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#8109. MSC 35B36 (Pattern formations in context of PDEs), 35K57. arXiv math.AP, math.DS. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A reaction–diffusion system u<sub>t</sub> = DΔu + f(u) exhibits a Turing instability when a spatially uniform steady state is linearly stable to homogeneous perturbations (k = 0) yet the Fourier symbol J − k²D has a positive eigenvalue for a band of nonzero wavenumbers k &gt; 0.
 
@@ -627,7 +627,7 @@
 
 **Remember:** In Δu + qu ≥ 0, requiring q ≤ 0 makes qu ≤ 0 at positive peaks, keeping interior values below the boundary.
 
-*Rules out counterexamples.* Rank \#5324. MSC 35B50 (Maximum principles in context of PDEs), 35J15. arXiv math.AP. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#2015. MSC 35B50 (Maximum principles in context of PDEs), 35J15. arXiv math.AP. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** In Δu + qu, the potential q is the coefficient of u itself; here q is bounded and nonpositive everywhere. Where u is positive, the term qu is then nonpositive, so it cannot help Δu + qu stay nonnegative at a peak.
 
@@ -643,7 +643,7 @@
 
 **Remember:** Expanding u = u₀ + εu₁ + ε²u₂ + … splits a weakly nonlinear PDE into a triangular chain of forced linear PDEs.
 
-*Makes the theorem clean to state or prove.* Rank \#7289. MSC 35B20 (Perturbations in context of PDEs), 35C20. arXiv math.AP. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#8655. MSC 35B20 (Perturbations in context of PDEs), 35C20. arXiv math.AP. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A perturbation problem F(u, ε) = 0 is regular if its solution admits a uniformly valid power-series expansion u(x, ε) = u₀(x) + ε u₁(x) + ε² u₂(x) + … around the solvable ε = 0 base problem.
 
@@ -661,7 +661,7 @@
 
 **Remember:** Integrating free solutions launched at each time s with velocity f(s) solves any forced linear wave equation.
 
-*True by definition.* Rank \#384. MSC 35C15 (Integral representations of solutions to PDEs), 35L05. arXiv math.AP. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#2909. MSC 35C15 (Integral representations of solutions to PDEs), 35L05. arXiv math.AP. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Duhamel’s principle builds the response to a time-dependent force from free waves. For each earlier time s, start a free wave at time s with zero displacement and velocity equal to the force at time s. The Duhamel integral is the integral of these waves over s from zero to t.
 
@@ -677,7 +677,7 @@
 
 **Remember:** Convolving boundary data g with the normal derivative P(x, y) = −∂G/∂ν solves Laplace's Dirichlet problem explicitly.
 
-*True by definition.* Rank \#386. MSC 35C15 (Integral representations of solutions to PDEs), 35J05, 31B10. arXiv math.AP, math.CV. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#217. MSC 35C15 (Integral representations of solutions to PDEs), 35J05, 31B10. arXiv math.AP, math.CV. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The Poisson kernel of a ball B<sub>R</sub> or half-space ℝ₊ⁿ is the inward normal derivative of its Dirichlet Green's function—explicitly P(x, y) = (R² − \|x\|²)/(R ω<sub>n</sub> \|x − y\|ⁿ) on the ball—which is positive, harmonic in x, and integrates to 1 over ∂B<sub>R</sub>.
 
@@ -695,7 +695,7 @@
 
 **Remember:** Applying Green's second identity to u and the fundamental solution Φ writes u(x) via volume and boundary integrals.
 
-*True by definition.* Rank \#508. MSC 35C15 (Integral representations of solutions to PDEs), 35J05. arXiv math.AP. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#3228. MSC 35C15 (Integral representations of solutions to PDEs), 35J05. arXiv math.AP. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** Green's second identity ∫\_Ω (uΔv − vΔu) = ∫<sub>∂Ω</sub> (u ∂v/∂ν − v ∂u/∂ν) dS, applied with v(y) = Φ(y − x) on Ω \\ B\_ε(x) as ε → 0, expresses u(x) as a sum of Newtonian, single-layer, and double-layer potentials.
 
@@ -713,7 +713,7 @@
 
 **Remember:** Integrating a weak conservation law across a moving jump pins shock speed algebraically to s = \[f(u)\] / \[u\].
 
-*True by definition.* Rank \#512. MSC 35C07 (Traveling wave solutions), 35L67, 35D30. arXiv math.AP, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#2258. MSC 35C07 (Traveling wave solutions), 35L67, 35D30. arXiv math.AP, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** For a piecewise smooth solution of a conservation law ∂<sub>t</sub> u + ∂<sub>x</sub> f(u) = 0 jumping from u<sub>L</sub> to u<sub>R</sub> along a curve x = γ(t) of speed s = γ′(t), the Rankine–Hugoniot condition is s(u<sub>R</sub> − u<sub>L</sub>) = f(u<sub>R</sub>) − f(u<sub>L</sub>).
 
@@ -731,7 +731,7 @@
 
 **Remember:** Exact cancellation between nonlinear steepening and dispersive spreading yields localized waves surviving collisions.
 
-*True by definition.* Rank \#518. MSC 35C08 (Soliton solutions), 35Q51, 37K40. arXiv math.AP, math-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#1320. MSC 35C08 (Soliton solutions), 35Q51, 37K40. arXiv math.AP, math-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A soliton is a localized, finite-energy traveling-wave solution of a nonlinear dispersive PDE (such as KdV's sech² profile) that maintains its shape at constant speed and emerges from interactions with other solitons unchanged except for a phase shift.
 
@@ -749,7 +749,7 @@
 
 **Remember:** Restrictions of homogeneous harmonic polynomials to S² diagonalize the spherical Laplacian into SO(3) eigenspaces.
 
-*Makes the theorem clean to state or prove.* Rank \#716. MSC 35C10 (Series solutions to PDEs), 35C11, 33C55. arXiv math.AP, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#132. MSC 35C10 (Series solutions to PDEs), 35C11, 33C55. arXiv math.AP, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Spherical harmonics Y<sub>l</sub><sup>m</sup>(θ, φ) are the eigenfunctions of the Laplace–Beltrami operator Δ<sub>S²</sub> on the unit sphere with eigenvalues −l(l + 1), forming a complete orthonormal basis of L²(S²).
 
@@ -767,7 +767,7 @@
 
 **Remember:** Factoring out a fast phase e<sup>iS(x)/ε</sup> splits a high-frequency wave PDE into a ray eikonal PDE and amplitude transport.
 
-*Makes the theorem clean to state or prove.* Rank \#723. MSC 35C20 (Asymptotic expansions of solutions to PDEs), 35F21, 81Q20. arXiv math.AP, math-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#1639. MSC 35C20 (Asymptotic expansions of solutions to PDEs), 35F21, 81Q20. arXiv math.AP, math-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The WKB (geometrical optics) ansatz seeks high-frequency solutions of the form u(x, ε) = e<sup>iS(x)/ε</sup>(a₀(x) + εa₁(x) + …), separating the rapidly oscillating phase S(x)/ε from slowly varying amplitudes a<sub>k</sub>(x).
 
@@ -785,7 +785,7 @@
 
 **Remember:** A scale-invariant ansatz u(x, t) = t<sup>(−α)</sup> f(x/t<sup>β</sup>) collapses diffusion and nonlinear PDEs to one ODE in f.
 
-*True by definition.* Rank \#3404. MSC 35C06 (Self-similar solutions to PDEs), 35K05, 35B06. arXiv math.AP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3207. MSC 35C06 (Self-similar solutions to PDEs), 35K05, 35B06. arXiv math.AP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A self-similar solution is invariant under a continuous rescaling of space, time, and amplitude, taking the form u(x, t) = t<sup>(−α)</sup> f(x / t<sup>β</sup>) for a profile function f of the similarity variable y = x / t<sup>β</sup>.
 
@@ -804,7 +804,7 @@
 
 **Remember:** The graded space H<sub>m</sub> of degree-m harmonic polynomials splits P<sub>m</sub> = H<sub>m</sub> ⊕ \|x\|² P<sub>m−2</sub>, spanning all L²(S<sup>n−1</sup>).
 
-*Makes the theorem clean to state or prove.* Rank \#3422. MSC 35C11 (Polynomial solutions to PDEs), 31B05. arXiv math.AP, math.CA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#5258. MSC 35C11 (Polynomial solutions to PDEs), 31B05. arXiv math.AP, math.CA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A harmonic polynomial on ℝⁿ is a polynomial p(x) satisfying Δp = 0. Because Δ maps homogeneous degree-m polynomials P<sub>m</sub> into P<sub>m−2</sub>, harmonic polynomials form a graded subspace H = ⨁ H<sub>m</sub>.
 
@@ -822,7 +822,7 @@
 
 **Remember:** Gaussian-weighted Hermite polynomials diagonalize rescaled heat flow and expand heat asymptotics in powers of t<sup>−1/2</sup>.
 
-*Makes the theorem clean to state or prove.* Rank \#5336. MSC 35C11 (Polynomial solutions to PDEs), 35K05, 33C45. arXiv math.AP, math.PR. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#561. MSC 35C11 (Polynomial solutions to PDEs), 35K05, 33C45. arXiv math.AP, math.PR. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Hermite polynomials H<sub>n</sub>(x) = (−1)<sup>n</sup> e<sup>x²</sup> (d/dx)<sup>n</sup> e<sup>−x²</sup> are orthogonal with respect to the Gaussian weight e<sup>−x²</sup> and satisfy the eigen-equation H<sub>n</sub>″ − 2x H<sub>n</sub>′ = −2n H<sub>n</sub> (equivalently generating heat polynomials v<sub>n</sub>(x, t) = t<sup>n/2</sup> H<sub>n</sub>(x/(2√t))).
 
@@ -840,7 +840,7 @@
 
 **Remember:** Expanding radial profiles in Bessel functions J<sub>m</sub>(α<sub>mk</sub>r) with weight r diagonalizes cylindrical PDEs orthogonally.
 
-*Makes the theorem clean to state or prove.* Rank \#6261. MSC 35C09 (Trigonometric solutions to PDEs), 35C10, 33C10. arXiv math.AP, math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#7418. MSC 35C09 (Trigonometric solutions to PDEs), 35C10, 33C10. arXiv math.AP, math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A Fourier–Bessel series expands a function on the disk \[0, R\] in the r-weighted orthogonal basis J<sub>m</sub>(α<sub>mk</sub> r/R) indexed by positive zeros α<sub>mk</sub> of the Bessel function J<sub>m</sub>.
 
@@ -858,7 +858,7 @@
 
 **Remember:** Factoring out z<sup>r</sup> shifts a regular singular axis so the indicial roots fix exact power-law PDE asymptotics.
 
-*Makes the theorem clean to state or prove.* Rank \#7301. MSC 35C10 (Series solutions to PDEs), 34M35. arXiv math.AP, math.CA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#6201. MSC 35C10 (Series solutions to PDEs), 34M35. arXiv math.AP, math.CA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Near a regular singular point r = 0 (such as the polar axis of separated radial PDEs), a Frobenius series takes the form r<sup>s</sup> ∑<sub>k=0</sub><sup>∞</sup> a<sub>k</sub> r<sup>k</sup>, where the exponent s solves the algebraic indicial equation.
 
@@ -876,7 +876,7 @@
 
 **Remember:** Expanding 1/\|x − y\| in powers of r/R generates orthogonal Legendre polynomials P<sub>l</sub>(cos θ) solving axisymmetric Laplace PDEs.
 
-*Makes the theorem clean to state or prove.* Rank \#7318. MSC 35C11 (Polynomial solutions to PDEs), 35B07, 33C45. arXiv math.AP, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#1357. MSC 35C11 (Polynomial solutions to PDEs), 35B07, 33C45. arXiv math.AP, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Legendre polynomials P<sub>l</sub>(z) are the unique degree-l polynomials orthogonal on \[−1, 1\] with P<sub>l</sub>(1) = 1, solving the singular Sturm–Liouville equation ((1 − z²)P<sub>l</sub>′)′ + l(l + 1)P<sub>l</sub> = 0 and generated by (1 − 2rz + r²)<sup>−1/2</sup> = ∑ r<sup>l</sup> P<sub>l</sub>(z).
 
@@ -894,7 +894,7 @@
 
 **Remember:** Integrating the KdV profile ODE yields Jacobi cn² waves that deform continuously from cosines (m → 0) to solitons (m → 1).
 
-*Makes the theorem clean to state or prove.* Rank \#9946. MSC 35C08 (Soliton solutions), 35C07, 35Q53. arXiv math.AP, math-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#7717. MSC 35C08 (Soliton solutions), 35C07, 35Q53. arXiv math.AP, math-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A cnoidal wave is a periodic traveling-wave solution of the Korteweg–de Vries equation expressed in terms of the squared Jacobi elliptic function cn²(k(x − ct); m) with elliptic modulus m ∈ (0, 1).
 
@@ -912,7 +912,7 @@
 
 **Remember:** Defining ∂<sup>α</sup> u via ∫u ∂<sup>α</sup> φ = (−1)<sup>\|α\|</sup>∫v φ lets kinks like \|x\| have L<sup>p</sup> derivatives and solve PDEs strongly.
 
-*True by definition.* Rank \#285. MSC 35D35 (Strong solutions to PDEs), 35D30, 46E35. arXiv math.AP, math.FA. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#625. MSC 35D35 (Strong solutions to PDEs), 35D30, 46E35. arXiv math.AP, math.FA. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A locally integrable function v is the α-th weak derivative of u on Ω if ∫\_Ω u ∂<sup>α</sup> φ dx = (−1)<sup>\|α\|</sup> ∫\_Ω v φ dx for every smooth compactly supported test function φ ∈ C<sub>c</sub><sup>∞</sup>(Ω).
 
@@ -930,7 +930,7 @@
 
 **Remember:** Requiring the top-order polynomial P<sub>m</sub>(ξ) ≠ 0 for all real ξ ≠ 0 makes 1/P(ξ) decay like \|ξ\|<sup>−m</sup>, giving full Sobolev gain.
 
-*True by definition.* Rank \#1007. MSC 35E20 (General theory of PDEs and systems of PDEs with constant coefficients), 35J30. arXiv math.AP. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#1335. MSC 35E20 (General theory of PDEs and systems of PDEs with constant coefficients), 35J30. arXiv math.AP. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A constant-coefficient operator P(D) of order m is elliptic when its homogeneous principal polynomial P<sub>m</sub>(ξ) never vanishes for any nonzero real covector ξ ∈ ℝⁿ \\ {0}.
 
@@ -948,7 +948,7 @@
 
 **Remember:** Multiplying û₀(ξ) by exp(t P(iξ)) solves constant-coefficient evolutions and reads L² stability off Re P(iξ) ≤ C.
 
-*True by definition.* Rank \#1425. MSC 35E15 (Initial value problems for PDEs and systems of PDEs with constant coefficients), 35A22, 42B15. arXiv math.AP, math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#3368. MSC 35E15 (Initial value problems for PDEs and systems of PDEs with constant coefficients), 35A22, 42B15. arXiv math.AP, math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A Fourier multiplier T<sub>m</sub> is defined by (T<sub>m</sub> u)<sup>(ξ)</sup> = m(ξ) û(ξ). For a constant-coefficient evolution PDE ∂<sub>t</sub> u = P(D)u, the solution propagator at time t is the Fourier multiplier with symbol m<sub>t</sub>(ξ) = exp(t P(iξ)).
 
@@ -966,7 +966,7 @@
 
 **Remember:** Confining a hyperbolic fundamental solution to the dual light cone guarantees finite speed and local Cauchy uniqueness.
 
-*True by definition.* Rank \#2548. MSC 35E15 (Initial value problems for PDEs and systems of PDEs with constant coefficients), 35L05. arXiv math.AP, math-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#808. MSC 35E15 (Initial value problems for PDEs and systems of PDEs with constant coefficients), 35L05. arXiv math.AP, math-ph. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a constant-coefficient hyperbolic operator P(D), the propagation cone Γ\* is the closed convex dual of Gårding's hyperbolicity cone Γ—for the wave operator ∂<sub>t</sub>² − c²Δ, the forward light cone {(t, x) : ct ≥ \|x\|}.
 
@@ -984,7 +984,7 @@
 
 **Remember:** Along characteristic curves x′(s) = a(x, u), a first-order PDE collapses to a single ODE for u(x(s)).
 
-*True by definition.* Rank \#392. MSC 35F20 (Nonlinear first-order PDEs), 35F05, 35A30. arXiv math.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1945. MSC 35F20 (Nonlinear first-order PDEs), 35F05, 35A30. arXiv math.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a first-order quasilinear PDE a(x, u)·∇u = c(x, u), characteristic curves are integral curves of dx/ds = a(x, u) along which the solution evolves by the ODE du/ds = c(x, u).
 
@@ -1003,7 +1003,7 @@
 
 **Remember:** Setting L(v) = sup<sub>p</sub> (p·v − H(p)) turns convex first-order PDEs ∂ₜu + H(Du) = 0 into least-action variational problems.
 
-*True by definition.* Rank \#1884. MSC 35F20 (Nonlinear first-order PDEs), 35F21, 49N15. arXiv math.AP, math.OC. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1796. MSC 35F20 (Nonlinear first-order PDEs), 35F21, 49N15. arXiv math.AP, math.OC. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The convex conjugate (Legendre–Fenchel transform) of a function H : ℝⁿ → ℝ is H\*(v) = sup<sub>p ∈ ℝⁿ</sub> (p·v − H(p)). When H is convex and superlinear, H\*\* = H by the Fenchel–Moreau theorem.
 
@@ -1021,7 +1021,7 @@
 
 **Remember:** Splitting u = ∇φ + ∇×A + h orthogonally separates div u = f and curl u = g into decoupled scalar and vector Poisson PDEs.
 
-*True by definition.* Rank \#2567. MSC 35F35 (Systems of linear first-order PDEs), 58A14, 35Q35. arXiv math.AP, math.DG. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#3752. MSC 35F35 (Systems of linear first-order PDEs), 58A14, 35Q35. arXiv math.AP, math.DG. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Helmholtz–Hodge decomposition splits an L² vector field u on a smooth domain or compact manifold orthogonally into a gradient ∇φ, a divergence-free curl ∇×A, and a harmonic field h with div h = 0 and curl h = 0.
 
@@ -1039,7 +1039,7 @@
 
 **Remember:** The distance d(x, ∂Ω) is 1-Lipschitz with \|∇d\| = 1 off the medial axis, giving the unique viscosity solution of \|∇u\| = 1.
 
-*True by definition.* Rank \#3437. MSC 35F20 (Nonlinear first-order PDEs), 35D40, 35F30. arXiv math.AP. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#3235. MSC 35F20 (Nonlinear first-order PDEs), 35D40, 35F30. arXiv math.AP. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For an open domain Ω ⊂ ℝⁿ, the signed distance function assigns to x the Euclidean distance to ∂Ω with positive sign inside Ω and negative sign outside. It is 1-Lipschitz everywhere and smooth away from the cut locus.
 
@@ -1057,7 +1057,7 @@
 
 **Remember:** Taking n − 1 independent invariants Iₖ constant along b writes every solution of b·∇u = 0 as F(I₁, …, Iₙ₋₁).
 
-*True by definition.* Rank \#5350. MSC 35F05 (Linear first-order PDEs), 34A34. arXiv math.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#6109. MSC 35F05 (Linear first-order PDEs), 34A34. arXiv math.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A first integral (constant of motion) of a smooth nonvanishing vector field b on ℝⁿ is a smooth function I satisfying b·∇I = 0. Locally, n − 1 functionally independent first integrals I₁, …, Iₙ₋₁ flatten the flow into coordinate lines.
 
@@ -1075,7 +1075,7 @@
 
 **Remember:** Requiring the numerical cone Δx/Δt ≥ \|b\| to enclose the physical characteristic speed is necessary for IBVP convergence.
 
-*Rules out counterexamples.* Rank \#5367. MSC 35F16 (Initial-boundary value problems for linear first-order PDEs), 65M12. arXiv math.AP, math.NA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#8509. MSC 35F16 (Initial-boundary value problems for linear first-order PDEs), 65M12. arXiv math.AP, math.NA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** For an explicit scheme solving ∂ₜu + b ∂ₓu = 0 with mesh spacing Δx and time step Δt, the Courant–Friedrichs–Lewy (CFL) condition requires the numerical domain of dependence to contain the true characteristic point x − bt, i.e. \|b\| Δt/Δx ≤ 1.
 
@@ -1093,7 +1093,7 @@
 
 **Remember:** Swapping (x, t) and (u, v) turns any homogeneous 2×2 quasilinear system into a linear PDE in the velocity (hodograph) plane.
 
-*True by definition.* Rank \#5377. MSC 35F50 (Systems of nonlinear first-order PDEs), 35L65, 76N15. arXiv math.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4364. MSC 35F50 (Systems of nonlinear first-order PDEs), 35L65, 76N15. arXiv math.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a homogeneous 2×2 quasilinear system Uₜ + A(U) Uₓ = 0 with U = (u, v), the hodograph transformation exchanges dependent and independent variables, viewing x(u, v) and t(u, v) as functions on the velocity plane whenever the Jacobian ∂(u, v)/∂(x, t) is nonzero.
 
@@ -1111,7 +1111,7 @@
 
 **Remember:** A Hamiltonian vector field is divergence-free by mixed partials, so Liouville's IVP ∂ₜρ + {ρ, H} = 0 preserves every Lᵖ norm.
 
-*True by definition.* Rank \#6275. MSC 35F10 (Initial value problems for linear first-order PDEs), 37J06, 70H05. arXiv math.AP, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4974. MSC 35F10 (Initial value problems for linear first-order PDEs), 37J06, 70H05. arXiv math.AP, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a smooth Hamiltonian H(q, p), the Hamiltonian vector field X<sub>H</sub> = (∂<sub>p</sub> H, −∂<sub>q</sub> H) governs the Liouville equation ∂ₜρ + X<sub>H</sub>·∇ρ = 0 on phase space. Its divergence ∂<sub>q</sub>(∂<sub>p</sub> H) − ∂<sub>p</sub>(∂<sub>q</sub> H) vanishes identically.
 
@@ -1129,7 +1129,7 @@
 
 **Remember:** Taking envelopes of an n-parameter family u = Φ(x, a) solving F(x, u, Du) = 0 constructs arbitrary new solutions.
 
-*True by definition.* Rank \#6293. MSC 35F20 (Nonlinear first-order PDEs), 35A30, 35C05. arXiv math.AP. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#7253. MSC 35F20 (Nonlinear first-order PDEs), 35A30, 35C05. arXiv math.AP. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A complete integral of a nonlinear first-order PDE F(x, u, Du) = 0 on ℝⁿ is an n-parameter family of solutions u = Φ(x, a₁, …, aₙ) satisfying a nondegeneracy rank condition on DₓDₐΦ. Its envelope along a submanifold a = a(b) solves D<sub>b</sub> Φ = 0.
 
@@ -1147,7 +1147,7 @@
 
 **Remember:** Setting u = −2ν log v turns nonlinear uₜ + ½(uₓ)² = νuₓₓ directly into the linear heat equation vₜ = νvₓₓ.
 
-*True by definition.* Rank \#7331. MSC 35F21 (Hamilton-Jacobi equations). arXiv math.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4419. MSC 35F21 (Hamilton-Jacobi equations). arXiv math.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Cole–Hopf transformation turns an initial potential f into a function u, for diffusivity ν &gt; 0. First evolve exp(−f/(2ν)) by the Gaussian heat flow with diffusivity ν, which solves ∂v/∂t = ν ∂²v/∂x², to get v. Then set u = −2ν log v.
 
@@ -1165,7 +1165,7 @@
 
 **Remember:** Tracing characteristics backward from (x, t) shows which boundary points feed data into ∂ₜu + b·∇u = 0 on Ω × (0, T).
 
-*True by definition.* Rank \#7342. MSC 35F16 (Initial-boundary value problems for linear first-order PDEs), 65M08. arXiv math.AP, math.NA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#8106. MSC 35F16 (Initial-boundary value problems for linear first-order PDEs), 65M08. arXiv math.AP, math.NA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In an advection initial-boundary value problem ∂ₜu + b·∇u = 0 on Ω × (0, T), the upwind direction at a boundary point is the side from which characteristics enter Ω (where b·ν &lt; 0). Upwind schemes bias spatial differences in that same incoming direction.
 
@@ -1183,7 +1183,7 @@
 
 **Remember:** Self-similar U(x/t) smoothly fills diverging characteristic gaps without creating unphysical expansion shocks.
 
-*True by definition.* Rank \#7355. MSC 35F55 (Initial value problems for systems of nonlinear first-order PDEs), 35L65. arXiv math.AP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8167. MSC 35F55 (Initial value problems for systems of nonlinear first-order PDEs), 35L65. arXiv math.AP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A centered k-rarefaction wave for Uₜ + F(U)ₓ = 0 is a continuous self-similar solution U(x/t) connecting U<sub>L</sub> to U<sub>R</sub> across the fan λ<sub>k</sub>(U<sub>L</sub>) ≤ x/t ≤ λ<sub>k</sub>(U<sub>R</sub>) whenever characteristic speed increases from left to right.
 
@@ -1201,7 +1201,7 @@
 
 **Remember:** For ∂ₜu + u∂ₓu = 0, nondecreasing initial data f give a ↦ a + tf(a) slope ≥ 1, so smooth solutions exist globally.
 
-*Rules out counterexamples.* Rank \#9150. MSC 35F25 (Initial value problems for nonlinear first-order PDEs). arXiv math.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Rules out counterexamples.* Rank \#4318. MSC 35F25 (Initial value problems for nonlinear first-order PDEs). arXiv math.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For the inviscid Burgers equation ∂ₜu + u∂ₓu = 0 with initial data f, the characteristic from a is the line x = a + tf(a). Along it u keeps its initial value f(a).
 
@@ -1217,7 +1217,7 @@
 
 **Remember:** An initial curve is noncharacteristic when the velocity field b is nowhere tangent, so data propagate uniquely.
 
-*Rules out counterexamples.* Rank \#9957. MSC 35F05 (Linear first-order PDEs). arXiv math.AP. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#11071. MSC 35F05 (Linear first-order PDEs). arXiv math.AP. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An initial curve is noncharacteristic for the velocity b if b is nowhere tangent to it.
 
@@ -1233,7 +1233,7 @@
 
 **Remember:** Multiplying ∂ₜu + b·∇u + au = f by exp(∫a) along characteristics keeps the factor positive and preserves u ≥ 0.
 
-*True by definition.* Rank \#11364. MSC 35F10 (Initial value problems for linear first-order PDEs). arXiv math.AP. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#975. MSC 35F10 (Initial value problems for linear first-order PDEs). arXiv math.AP. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A characteristic of ∂ₜu + b·∇u + au = f is a path that follows the velocity b. The integrating factor along a characteristic is the exponential of the integral of the coefficient a along it from time zero. This factor is positive.
 
@@ -1249,7 +1249,7 @@
 
 **Remember:** Writing u = ∇φ + ∇×ψ splits linear elastodynamics into two scalar wave IVPs at distinct longitudinal and shear speeds.
 
-*True by definition.* Rank \#3454. MSC 35G40 (Initial value problems for systems of linear higher-order PDEs), 74J05, 35L51. arXiv math.AP. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#3483. MSC 35G40 (Initial value problems for systems of linear higher-order PDEs), 74J05, 35L51. arXiv math.AP. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In homogeneous isotropic linear elastodynamics, displacement solves the second-order system ρ uₜₜ = (λ + 2μ)∇(∇·u) − μ ∇×(∇×u). Applying the Helmholtz decomposition writes u = ∇φ + ∇×ψ with ∇·ψ = 0.
 
@@ -1267,7 +1267,7 @@
 
 **Remember:** Setting σ₁₁ = φ<sub>yy</sub>, σ₂₂ = φ<sub>xx</sub>, σ₁₂ = −φ<sub>xy</sub> satisfies equilibrium identically and collapses 2D elasticity to Δ²φ = 0.
 
-*True by definition.* Rank \#4329. MSC 35G05 (Linear higher-order PDEs), 74B05, 35J30. arXiv math.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4122. MSC 35G05 (Linear higher-order PDEs), 74B05, 35J30. arXiv math.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In two-dimensional linear elasticity without body forces, an Airy stress function φ generates the symmetric Cauchy stress tensor by σ₁₁ = ∂²φ/∂y², σ₂₂ = ∂²φ/∂x², and σ₁₂ = −∂²φ/∂x∂y.
 
@@ -1285,7 +1285,7 @@
 
 **Remember:** Fourier-inverting ∂ₜu + ∂ₓ³u = 0 yields the oscillatory Airy kernel (3t)⁻¹/³ Ai(x/(3t)¹/³) with explicit t⁻¹/³ decay.
 
-*True by definition.* Rank \#5394. MSC 35G10 (Initial value problems for linear higher-order PDEs), 35Q53, 33C10. arXiv math.AP. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#5295. MSC 35G10 (Initial value problems for linear higher-order PDEs), 35Q53, 33C10. arXiv math.AP. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The fundamental solution of the linear third-order Airy PDE ∂ₜu + ∂ₓ³u = 0 is K<sub>t</sub>(x) = (3t)⁻¹/³ Ai(x / (3t)¹/³), where Ai is the Airy function solving y″ − xy = 0.
 
@@ -1303,7 +1303,7 @@
 
 **Remember:** Keeping mid-surface normals straight and orthogonal collapses 3D plate bending to the fourth-order equation DΔ²w = q.
 
-*True by definition.* Rank \#6303. MSC 35G05 (Linear higher-order PDEs), 74K20, 35G15. arXiv math.AP, physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#6088. MSC 35G05 (Linear higher-order PDEs), 74K20, 35G15. arXiv math.AP, physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Kirchhoff–Love plate theory constrains 3D displacements so lines initially normal to the plate mid-surface stay straight, inextensible, and normal after bending, expressing all strains solely in terms of the Hessian D²w of the scalar deflection w.
 
@@ -1321,7 +1321,7 @@
 
 **Remember:** Factoring ∂ₜ² + ∂ₓ⁴ = (∂ₜ − i∂ₓ²)(∂ₜ + i∂ₓ²) transfers Schrödinger energy and Strichartz estimates directly to beam IVPs.
 
-*True by definition.* Rank \#6324. MSC 35G10 (Initial value problems for linear higher-order PDEs), 74K10, 35Q41. arXiv math.AP. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5675. MSC 35G10 (Initial value problems for linear higher-order PDEs), 74K10, 35Q41. arXiv math.AP. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The dynamic Euler–Bernoulli beam equation ∂ₜ²u + ∂ₓ⁴u = 0 models lateral vibrations of an elastic beam. Its fourth-order operator factors algebraically as (∂ₜ − i∂ₓ²)(∂ₜ + i∂ₓ²) u = 0.
 
@@ -1339,7 +1339,7 @@
 
 **Remember:** Prescribing u = Δu = 0 on ∂Ω factors Δ²u = f into −Δv = f and −Δu = v, restoring the maximum principle on every domain.
 
-*True by definition.* Rank \#6334. MSC 35G15 (Boundary value problems for linear higher-order PDEs), 35J40, 35B50. arXiv math.AP. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#3163. MSC 35G15 (Boundary value problems for linear higher-order PDEs), 35J40, 35B50. arXiv math.AP. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Navier (hinged-plate) boundary conditions for the biharmonic equation Δ²u = f on Ω prescribe u = 0 and Δu = 0 on ∂Ω, in contrast to clamped Dirichlet conditions u = ∂\_ν u = 0.
 
@@ -1357,7 +1357,7 @@
 
 **Remember:** Writing Δᵐu = 0 on a star-shaped domain as Σ \|x\|²ᵏ hₖ(x) with harmonic hₖ reduces polyharmonic theory to Δh = 0.
 
-*True by definition.* Rank \#7371. MSC 35G05 (Linear higher-order PDEs), 31B30. arXiv math.AP. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#9390. MSC 35G05 (Linear higher-order PDEs), 31B30. arXiv math.AP. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A smooth function u is m-polyharmonic when Δᵐu = 0 (biharmonic when m = 2). The Almansi representation writes u(x) = h₀(x) + \|x\|² h₁(x) + … + \|x\|<sup>2m−2</sup> h<sub>m−1</sub>(x) with each h<sub>k</sub> harmonic.
 
@@ -1375,7 +1375,7 @@
 
 **Remember:** Symmetry σ = σᵀ encodes angular momentum balance so virtual work pairs stress only with symmetric strain ε(v).
 
-*True by definition.* Rank \#7386. MSC 35G45 (Boundary value problems for systems of linear higher-order PDEs), 74A10. arXiv math.AP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3708. MSC 35G45 (Boundary value problems for systems of linear higher-order PDEs), 74A10. arXiv math.AP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Cauchy stress tensor σ maps a surface normal ν to the traction vector t = σν. Balance of angular momentum in classical continuum mechanics is equivalent to symmetry σ = σᵀ.
 
@@ -1393,7 +1393,7 @@
 
 **Remember:** Subtracting a harmonic boundary corrector from the point-source potential leaves one boundary integral for u.
 
-*True by definition.* Rank \#149. MSC 35J08 (Green's functions for elliptic equations), 35J05. arXiv math.AP. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#1569. MSC 35J08 (Green's functions for elliptic equations), 35J05. arXiv math.AP. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For an interior point x, the Dirichlet Green function G is the point-source solution at x minus a harmonic correction. The correction has the same boundary values as the point-source solution, so G is zero on the boundary.
 
@@ -1409,7 +1409,7 @@
 
 **Remember:** Requiring u ≥ 0 makes ball-average overlaps bound sup<sub>K</sub> u ≤ C inf<sub>K</sub> u uniformly, giving compactness and Liouville's theorem.
 
-*Rules out counterexamples.* Rank \#524. MSC 35J05 (Laplace operator, Helmholtz equation (reduced wave equation), Poisson equation), 35J15, 35B09. arXiv math.AP. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#897. MSC 35J05 (Laplace operator, Helmholtz equation (reduced wave equation), Poisson equation), 35J15, 35B09. arXiv math.AP. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A positive harmonic function on a connected domain Ω satisfies u ≥ 0 and Δu = 0; Harnack's inequality bounds sup<sub>K</sub> u ≤ C(K, Ω) inf<sub>K</sub> u for every compact subset K ⊂ Ω with C independent of u.
 
@@ -1428,7 +1428,7 @@
 
 **Remember:** Pinning principal symbol aᵢⱼ(x)ξᵢξⱼ between λ\|ξ\|² and Λ\|ξ\|² removes real characteristics and makes energy coercive.
 
-*Rules out counterexamples.* Rank \#1013. MSC 35J15 (Second-order elliptic equations), 35J25. arXiv math.AP. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#2627. MSC 35J15 (Second-order elliptic equations), 35J25. arXiv math.AP. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A second-order operator Lu = −∑ aᵢⱼ(x)∂ᵢ∂ⱼu + ∑ bᵢ(x)∂ᵢu + c(x)u is uniformly elliptic when its symmetric coefficient matrix satisfies λ\|ξ\|² ≤ ∑ aᵢⱼ(x)ξᵢξⱼ ≤ Λ\|ξ\|² everywhere for constants 0 &lt; λ ≤ Λ.
 
@@ -1447,7 +1447,7 @@
 
 **Remember:** The ball Poisson kernel P(x,ζ) = (1−\|x\|²)/\|x−ζ\|ⁿ is real analytic in x, so harmonic functions equal local power series.
 
-*True by definition.* Rank \#2578. MSC 35J05 (Laplace operator, Helmholtz equation (reduced wave equation), Poisson equation). arXiv math.AP. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#1912. MSC 35J05 (Laplace operator, Helmholtz equation (reduced wave equation), Poisson equation). arXiv math.AP. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** In the unit ball of ℝⁿ, the Poisson kernel is P(x,ζ) = (1 − \|x\|²)/\|x − ζ\|ⁿ, for x inside and ζ on the boundary sphere. The Poisson integral of a boundary function is its integral against P(x,ζ) over the sphere, with surface area normalized to one.
 
@@ -1465,7 +1465,7 @@
 
 **Remember:** Pairing a source at y with a −1/\|y\| image at y/\|y\|² cancels on the unit sphere, yielding the ball Green function.
 
-*True by definition.* Rank \#7398. MSC 35J08 (Green's functions for elliptic equations), 35J05. arXiv math.AP. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#10539. MSC 35J08 (Green's functions for elliptic equations), 35J05. arXiv math.AP. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The method of images for the unit ball of ℝ³ pairs a unit source at a nonzero point y with an image source. The image has weight −1/\|y\| and sits at the inverted point y\* = y/\|y\|², outside the ball. The combined potential for −Δ is 1/(4π\|x − y\|) − 1/(4π\|y\|\|x − y\*\|).
 
@@ -1483,7 +1483,7 @@
 
 **Remember:** Squaring the Laplacian Δ²u = 0 keeps rotational invariance and splits Navier problems into two coupled Poisson equations.
 
-*True by definition.* Rank \#7414. MSC 35J30 (Higher-order elliptic equations), 74K20. arXiv math.AP. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#9766. MSC 35J30 (Higher-order elliptic equations), 74K20. arXiv math.AP. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The biharmonic operator is the fourth-order elliptic operator Δ² = Δ(Δ), and a function u satisfying Δ²u = 0 is called biharmonic.
 
@@ -1501,7 +1501,7 @@
 
 **Remember:** Imposing ∫\_Ω u = 0 mods out constant shifts of harmonic functions, making compatible Neumann solutions unique.
 
-*Rules out counterexamples.* Rank \#8466. MSC 35J25 (Boundary value problems for second-order elliptic equations). arXiv math.AP. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#1144. MSC 35J25 (Boundary value problems for second-order elliptic equations). arXiv math.AP. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A mean-zero Neumann solution on a smooth bounded domain Ω is harmonic, has outward normal derivative g on the boundary, and has ∫Ω u = 0. The mean condition removes the additive constant that the normal derivative cannot see (our own).
 
@@ -1517,7 +1517,7 @@
 
 **Remember:** Pairing a source above a hyperplane with an opposite mirror charge cancels on the plane to give the Green function.
 
-*True by definition.* Rank \#9165. MSC 35J08 (Green's functions for elliptic equations), 35J05. arXiv math.AP. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#11726. MSC 35J08 (Green's functions for elliptic equations), 35J05. arXiv math.AP. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The method of images for a half-space pairs a unit point source above the boundary plane with an opposite unit source at its mirror point below. The combined potential is the sum of the two free-space potentials.
 
@@ -1535,7 +1535,7 @@
 
 **Remember:** Requiring exterior harmonic functions to vanish at ∞ adds a boundary at ∞, so the maximum principle gives uniqueness.
 
-*Rules out counterexamples.* Rank \#10453. MSC 35J05 (Laplace operator, Helmholtz equation (reduced wave equation), Poisson equation), 35J25. arXiv math.AP. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#2334. MSC 35J05 (Laplace operator, Helmholtz equation (reduced wave equation), Poisson equation), 35J25. arXiv math.AP. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An exterior Dirichlet solution is harmonic outside a bounded obstacle, takes the prescribed boundary values continuously, and tends to zero at infinity. The decay acts as a zero boundary value on a sphere at infinity.
 
@@ -1551,7 +1551,7 @@
 
 **Remember:** Setting constant boundary flux 1/A balances a unit source by divergence, giving a Neumann Green function up to a mean.
 
-*True by definition.* Rank \#11378. MSC 35J08 (Green's functions for elliptic equations), 35J05. arXiv math.AP. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#10906. MSC 35J08 (Green's functions for elliptic equations), 35J05. arXiv math.AP. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** On a smooth bounded connected domain, a Neumann Green function G has ΔG equal to a unit point source and constant outward derivative 1/A on the boundary. Here A is the boundary area. The constant cannot be zero, because the divergence theorem forces total flux one.
 
@@ -1567,7 +1567,7 @@
 
 **Remember:** Convolving initial data with the variance-2t Gaussian solves uₜ = Δu and makes solutions smooth for all t &gt; 0.
 
-*True by definition.* Rank \#151. MSC 35K05 (Heat equation). arXiv math.AP. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#1688. MSC 35K05 (Heat equation). arXiv math.AP. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For t &gt; 0, heat evolution averages the initial temperature against a Gaussian density with covariance 2tI centered at the observation point. The observation point and time enter only through this smooth weight, never through the data.
 
@@ -1585,7 +1585,7 @@
 
 **Remember:** Taking the L² adjoint of a diffusion generator gives divergence-form Fokker–Planck, conserving probability mass.
 
-*True by definition.* Rank \#733. MSC 35K10 (Second-order parabolic equations), 60J60, 35Q84. arXiv math.AP, math.PR. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#2306. MSC 35K10 (Second-order parabolic equations), 60J60, 35Q84. arXiv math.AP, math.PR. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The Fokker–Planck (Kolmogorov forward) equation ∂<sub>t</sub> p = −div(b p) + ∑ ∂ᵢ∂ⱼ(aᵢⱼ p) is the formal L² adjoint of the backward diffusion generator L = b·∇ + ∑ aᵢⱼ ∂ᵢ∂ⱼ.
 
@@ -1604,7 +1604,7 @@
 
 **Remember:** Treating forcing f(s) as an impulse evolved by S(t−s) solves ∂<sub>t</sub> u = Lu + f as u(t) = S(t)u₀ + ∫₀ᵗ S(t−s)f(s) ds.
 
-*True by definition.* Rank \#742. MSC 35K15 (Initial value problems for second-order parabolic equations), 35C15, 35K05. arXiv math.AP. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#4255. MSC 35K15 (Initial value problems for second-order parabolic equations), 35C15, 35K05. arXiv math.AP. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For a linear parabolic semigroup S(t) = e<sup>tL</sup>, Duhamel's principle defines the mild solution of the inhomogeneous Cauchy problem ∂<sub>t</sub> u − Lu = f, u(0) = u₀ by u(t) = S(t)u₀ + ∫₀ᵗ S(t − s)f(s) ds.
 
@@ -1623,7 +1623,7 @@
 
 **Remember:** In moving frame ξ = x − ct, nonnegativity near U = 0 forces real roots and selects minimal wave speed c ≥ 2√(Dr).
 
-*Makes the theorem clean to state or prove.* Rank \#1021. MSC 35K57 (Reaction-diffusion equations), 35C07, 92D25. arXiv math.AP, q-bio.PE. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#1497. MSC 35K57 (Reaction-diffusion equations), 35C07, 92D25. arXiv math.AP, q-bio.PE. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Fisher–KPP equation ∂<sub>t</sub> u = D ∂<sub>x</sub>² u + r u(1 − u) models logistic population spread; a traveling wave u(x, t) = U(x − ct) connects the stable state U(−∞) = 1 to the unstable state U(+∞) = 0.
 
@@ -1642,7 +1642,7 @@
 
 **Remember:** Setting x = log(S/K) and τ = T − t removes the S² degeneracy and converts Black–Scholes directly into the 1D heat equation.
 
-*Makes the theorem clean to state or prove.* Rank \#1030. MSC 35K65 (Degenerate parabolic equations), 91G20, 35K05. arXiv math.AP, q-fin.PR. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#2538. MSC 35K65 (Degenerate parabolic equations), 91G20, 35K05. arXiv math.AP, q-fin.PR. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Black–Scholes PDE ∂<sub>t</sub> V + ½σ² S² ∂<sub>S</sub>² V + rS ∂<sub>S</sub> V − rV = 0 is a backward parabolic equation whose diffusivity ½σ² S² degenerates at S = 0.
 
@@ -1661,7 +1661,7 @@
 
 **Remember:** Multiplying E′ ≤ aE + b by the integrating factor exp(−∫a) turns differential energy inequalities into explicit uniqueness.
 
-*True by definition.* Rank \#1434. MSC 35K20 (Initial-boundary value problems for second-order parabolic equations), 35B35, 34A40. arXiv math.AP. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#2505. MSC 35K20 (Initial-boundary value problems for second-order parabolic equations), 35B35, 34A40. arXiv math.AP. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Grönwall's differential inequality states that an absolutely continuous function η(t) ≥ 0 satisfying η′(t) ≤ φ(t)η(t) + ψ(t) obeys η(t) ≤ exp(∫₀ᵗ φ) (η(0) + ∫₀ᵗ ψ(s) ds).
 
@@ -1680,7 +1680,7 @@
 
 **Remember:** Requiring aᵢⱼ(x,t)ξᵢξⱼ ≥ λ\|ξ\|² in ∂<sub>t</sub> u − aᵢⱼ∂ᵢ∂ⱼu = f keeps diffusion strictly forward-smoothing under x \~ t<sup>1/2</sup> scaling.
 
-*Rules out counterexamples.* Rank \#1894. MSC 35K10 (Second-order parabolic equations), 35K20. arXiv math.AP. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#2067. MSC 35K10 (Second-order parabolic equations), 35K20. arXiv math.AP. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A second-order equation ∂<sub>t</sub> u − ∑ aᵢⱼ(x,t)∂ᵢ∂ⱼu + ∑ bᵢ(x,t)∂ᵢu + c(x,t)u = f is uniformly parabolic when the symmetric matrix (aᵢⱼ) satisfies λ\|ξ\|² ≤ ∑ aᵢⱼ(x,t)ξᵢξⱼ ≤ Λ\|ξ\|² everywhere for constants 0 &lt; λ ≤ Λ.
 
@@ -1699,7 +1699,7 @@
 
 **Remember:** Mode-by-mode Neumann diagonalization shows fast inhibitor diffusion flips det(J − μD) &lt; 0 and destabilizes uniform states.
 
-*Rules out counterexamples.* Rank \#1905. MSC 35K51 (Initial-boundary value problems for second-order parabolic systems), 35K57, 92C15. arXiv math.AP, nlin.PS. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Rules out counterexamples.* Rank \#3329. MSC 35K51 (Initial-boundary value problems for second-order parabolic systems), 35K57, 92C15. arXiv math.AP, nlin.PS. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A Turing instability occurs in a two-component Neumann reaction–diffusion system ∂<sub>t</sub> u = DΔu + f(u) when a spatially uniform equilibrium u\* is stable for the ODE (tr J &lt; 0, det J &gt; 0) yet det(J − μ<sub>k</sub> D) &lt; 0 for some positive Neumann eigenvalue μ<sub>k</sub> &gt; 0.
 
@@ -1718,7 +1718,7 @@
 
 **Remember:** Excluding the top slice of a space-time cylinder lets heat peaks stay on the initial and lateral boundary.
 
-*Makes the theorem clean to state or prove.* Rank \#7431. MSC 35K05 (Heat equation). arXiv math.AP. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#9768. MSC 35K05 (Heat equation). arXiv math.AP. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The parabolic boundary of a closed space-time cylinder is its initial slice plus its side, the spatial boundary at every time up to the final time. It leaves out the inside of the final slice.
 
@@ -1736,7 +1736,7 @@
 
 **Remember:** Setting ∂u/∂n = 0 keeps total heat ∫ u constant while Poincaré's inequality drives solutions exponentially to their mean.
 
-*True by definition.* Rank \#7447. MSC 35K20 (Initial-boundary value problems for second-order parabolic equations), 35K05, 35B40. arXiv math.AP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3978. MSC 35K20 (Initial-boundary value problems for second-order parabolic equations), 35K05, 35B40. arXiv math.AP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A homogeneous Neumann parabolic problem solves ∂<sub>t</sub> u = Δu on Ω × (0, ∞) with zero outward normal derivative ∂u/∂n = 0 on ∂Ω × (0, ∞), modeling a perfectly insulated boundary.
 
@@ -1755,7 +1755,7 @@
 
 **Remember:** Because the heat kernel is a unit-mass approximate identity shrinking to 0, convolution recovers initial data as t → 0.
 
-*True by definition.* Rank \#9180. MSC 35K05 (Heat equation). arXiv math.AP. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#3545. MSC 35K05 (Heat equation). arXiv math.AP. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The full-space heat kernel is an approximate identity, a family of nonnegative weights with total integral one. As time tends to zero, its mass outside each fixed neighborhood of the origin tends to zero.
 
@@ -1773,7 +1773,7 @@
 
 **Remember:** Extending half-line data oddly or evenly cancels value or slope at x = 0 under full-line heat flow automatically.
 
-*True by definition.* Rank \#9196. MSC 35K05 (Heat equation). arXiv math.AP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#10298. MSC 35K05 (Heat equation). arXiv math.AP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For bounded continuous f on the closed half-line, the even reflection is f(\|x\|) on the line. The odd reflection is f(x) for x &gt; 0, −f(−x) for x &lt; 0 and zero at the origin.
 
@@ -1789,7 +1789,7 @@
 
 **Remember:** Imposing ∂u/∂n + αu = 0 with α ≥ 0 signs the boundary flux −αu² ≤ 0, so L² heat energy can never grow.
 
-*Rules out counterexamples.* Rank \#10469. MSC 35K05 (Heat equation), 35K20. arXiv math.AP. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#8997. MSC 35K05 (Heat equation), 35K20. arXiv math.AP. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A dissipative Robin condition sets the outward normal derivative plus αu to zero on the boundary, with α ≥ 0. Then the boundary flux term u ∂u/∂n equals −αu², which is never positive (our own).
 
@@ -1805,7 +1805,7 @@
 
 **Remember:** Matching initial and boundary values at space-time corners removes jump discontinuities so the heat solution is continuous.
 
-*Rules out counterexamples.* Rank \#11689. MSC 35K05 (Heat equation), 35K20. arXiv math.AP. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#11743. MSC 35K05 (Heat equation), 35K20. arXiv math.AP. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Initial values f and boundary values are compatible at a corner of the space-time domain when they agree there. For zero endpoint temperature on the half-line, this means f(0) = 0.
 
@@ -1821,7 +1821,7 @@
 
 **Remember:** Integrating ½(uₜ² + c²\|∇u\|²) over balls of radius c(T − t) gives nonincreasing energy, forcing finite wave speed.
 
-*Makes the theorem clean to state or prove.* Rank \#205. MSC 35L05 (Wave equation). arXiv math.AP. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#3164. MSC 35L05 (Wave equation). arXiv math.AP. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a wave of speed c, local energy at time t is the integral of (uₜ² + c²\|∇u\|²)/2 over the ball of radius c(T − t) around the observation point. This ball shrinks at wave speed.
 
@@ -1839,7 +1839,7 @@
 
 **Remember:** In u<sub>t</sub> + u u<sub>x</sub> = 0, u stays constant on x = x<sub>0</sub> + u<sub>0</sub>(x<sub>0</sub>)t, fixing exact shock blowup at T<sup>\*</sup> = −1 / inf u<sub>0</sub>'.
 
-*True by definition.* Rank \#1036. MSC 35L60 (First-order nonlinear hyperbolic equations), 35L67. arXiv math.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#478. MSC 35L60 (First-order nonlinear hyperbolic equations), 35L67. arXiv math.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The inviscid Burgers equation ∂<sub>t</sub> u + u ∂<sub>x</sub> u = 0 is the prototype first-order quasilinear hyperbolic equation. Along its characteristic lines x(t) = x<sub>0</sub> + t u<sub>0</sub>(x<sub>0</sub>), the solution value u remains constant and equal to u<sub>0</sub>(x<sub>0</sub>).
 
@@ -1857,7 +1857,7 @@
 
 **Remember:** Packing ∂<sub>t</sub> E − c curl B = 0 and ∂<sub>t</sub> B + c curl E = 0 into one symmetric system gives instant energy conservation.
 
-*True by definition.* Rank \#1441. MSC 35L40 (First-order hyperbolic systems), 35Q61. arXiv math.AP, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#196. MSC 35L40 (First-order hyperbolic systems), 35Q61. arXiv math.AP, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Writing the six-component electromagnetic field U = (E, B) puts the vacuum Maxwell evolution equations into first-order form ∂<sub>t</sub> U + ∑<sub>j</sub> A<sup>j</sup> ∂<sub>j</sub> U = 0, where each 6×6 matrix A<sup>j</sup> is real symmetric and built from the skew-symmetric cross-product blocks.
 
@@ -1875,7 +1875,7 @@
 
 **Remember:** Averaging u over spheres of radius r turns the 3D wave equation into 1D, proving sharp waves leave no tail.
 
-*Makes the theorem clean to state or prove.* Rank \#3466. MSC 35L05 (Wave equation). arXiv math.AP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#169. MSC 35L05 (Wave equation). arXiv math.AP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The spherical mean of a function at x and radius r is its average over the sphere of radius r centered at x. It uses only the values on that sphere, not those inside it.
 
@@ -1893,7 +1893,7 @@
 
 **Remember:** Testing ∫u(φₜₜ − c²φₓₓ) = 0 against smooth compact φ lets kinked or jumped profiles solve the wave equation.
 
-*Makes the theorem clean to state or prove.* Rank \#3483. MSC 35L05 (Wave equation). arXiv math.AP. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#4242. MSC 35L05 (Wave equation). arXiv math.AP. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A weak wave solution of speed c &gt; 0 is a locally integrable u on ℝ × (0,∞) with ∫u(φₜₜ − c²φₓₓ) = 0 for each smooth φ of compact support there. All derivatives fall on φ, so u may jump.
 
@@ -1909,7 +1909,7 @@
 
 **Remember:** Adding m<sup>2</sup> u (m &gt; 0) to □u = 0 keeps Lorentz symmetry while making energy control both ‖u‖<sub>L<sup>2</sup></sub> and ‖∇u‖<sub>L<sup>2</sup></sub>.
 
-*True by definition.* Rank \#4343. MSC 35L10 (Second-order hyperbolic equations), 35Q40. arXiv math.AP, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1443. MSC 35L10 (Second-order hyperbolic equations), 35Q40. arXiv math.AP, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The linear Klein–Gordon equation (∂<sub>t</sub><sup>2</sup> − Δ + m<sup>2</sup>)u = 0 with mass m &gt; 0 adds a positive zeroth-order restoring term to the d'Alembertian. Its conserved Hamiltonian energy is (1/2) ∫ (\|∂<sub>t</sub> u\|<sup>2</sup> + \|∇u\|<sup>2</sup> + m<sup>2</sup> \|u\|<sup>2</sup>) dx.
 
@@ -1927,7 +1927,7 @@
 
 **Remember:** Viewing a 2D wave as a 3D wave independent of x<sub>3</sub> projects Kirchhoff's sphere to a disk, explaining 2D wakes.
 
-*True by definition. Confidence: medium.* Rank \#5405. MSC 35L15 (Initial value problems for second-order hyperbolic equations), 35L05. arXiv math.AP. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition. Confidence: medium.* Rank \#7211. MSC 35L15 (Initial value problems for second-order hyperbolic equations), 35L05. arXiv math.AP. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Hadamard's method of descent solves the 2D wave initial value problem by lifting data (g(x<sub>1</sub>, x<sub>2</sub>), h(x<sub>1</sub>, x<sub>2</sub>)) trivially to ℝ<sup>3</sup> independent of x<sub>3</sub> and applying Kirchhoff's 3D spherical-mean formula. Projecting the sphere of radius ct onto the (x<sub>1</sub>, x<sub>2</sub>)-plane yields Poisson's disk integral.
 
@@ -1945,7 +1945,7 @@
 
 **Remember:** Inserting the scale-invariant fan u(x, t) = (f')<sup>−1</sup>(x/t) smoothly bridges diverging waves in Riemann problems.
 
-*True by definition.* Rank \#6343. MSC 35L60 (First-order nonlinear hyperbolic equations), 35L65. arXiv math.AP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6681. MSC 35L60 (First-order nonlinear hyperbolic equations), 35L65. arXiv math.AP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A centered rarefaction wave for a conservation law ∂<sub>t</sub> u + ∂<sub>x</sub> f(u) = 0 with convex flux f is a continuous self-similar solution u(x, t) = v(x/t) satisfying f'(v(ξ)) = ξ inside the fan f'(u<sub>L</sub>) &lt; x/t &lt; f'(u<sub>R</sub>).
 
@@ -1963,7 +1963,7 @@
 
 **Remember:** Defining advected solutions via u(t, x) = u<sub>0</sub>(Φ<sub>−t</sub>(x)) along a divergence-free flow conserves every L<sup>p</sup> norm.
 
-*True by definition.* Rank \#7462. MSC 35L02 (First-order hyperbolic equations), 35F05. arXiv math.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4970. MSC 35L02 (First-order hyperbolic equations), 35F05. arXiv math.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a divergence-free velocity field b, the linear advection equation ∂<sub>t</sub> u + b · ∇u = 0 defines transport by bulk motion. Its flow-map solution pulls back initial data along the backward flow Φ<sub>−t</sub> solving dx/dt = b(t, x).
 
@@ -1981,7 +1981,7 @@
 
 **Remember:** Prescribing data only on inflow {b · ν &lt; 0} keeps characteristics from clashing with redundant boundary values.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#8484. MSC 35L04 (Initial-boundary value problems for first-order hyperbolic equations), 35F15. arXiv math.AP. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples. Confidence: medium.* Rank \#9979. MSC 35L04 (Initial-boundary value problems for first-order hyperbolic equations), 35F15. arXiv math.AP. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For the first-order hyperbolic equation ∂<sub>t</sub> u + b · ∇u = f on a bounded domain Ω with outward unit normal ν, the inflow boundary is Γ\_− = {x ∈ ∂Ω : b(x) · ν(x) &lt; 0}. Boundary values are prescribed exclusively on Γ\_−, leaving the outflow boundary Γ\_+ = {b · ν &gt; 0} free.
 
@@ -1999,7 +1999,7 @@
 
 **Remember:** Imposing ∂\_ν u + α ∂<sub>t</sub> u = 0 (α &gt; 0) turns boundary flux ∫ ∂<sub>t</sub> u ∂\_ν u into −α ∫ (∂<sub>t</sub> u)<sup>2</sup> ≤ 0, draining energy.
 
-*True by definition. Confidence: medium.* Rank \#9206. MSC 35L20 (Initial-boundary value problems for second-order hyperbolic equations), 35B40. arXiv math.AP, math.NA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition. Confidence: medium.* Rank \#10142. MSC 35L20 (Initial-boundary value problems for second-order hyperbolic equations), 35B40. arXiv math.AP, math.NA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The first-order absorbing or impedance boundary condition for the wave equation ∂<sub>t</sub><sup>2</sup> u − c<sup>2</sup> Δu = 0 on Ω is ∂\_ν u + α ∂<sub>t</sub> u = 0 on ∂Ω with α &gt; 0. In one space dimension with α = 1/c, it annihilates outgoing waves completely.
 
@@ -2017,7 +2017,7 @@
 
 **Remember:** Adding a∂<sub>t</sub> u (a &gt; 0) to □u = 0 keeps finite speed c while turning u<sub>t</sub><sup>2</sup> into monotone energy dissipation.
 
-*True by definition. Confidence: medium.* Rank \#9972. MSC 35L10 (Second-order hyperbolic equations), 35B40. arXiv math.AP, math-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition. Confidence: medium.* Rank \#7077. MSC 35L10 (Second-order hyperbolic equations), 35B40. arXiv math.AP, math-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The damped wave or telegraph equation is ∂<sub>t</sub><sup>2</sup> u + a ∂<sub>t</sub> u − c<sup>2</sup> Δu = 0 with damping constant a &gt; 0 and wave speed c &gt; 0. Substituting u = e<sup>−at/2</sup> v shifts away the first-order damping term into a shifted wave equation.
 
@@ -2035,7 +2035,7 @@
 
 **Remember:** Extending data on \[0, L\] oddly and 2L-periodically turns a fixed-end string into a 2L/c-periodic free wave.
 
-*True by definition.* Rank \#10481. MSC 35L05 (Wave equation), 35L20. arXiv math.AP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8678. MSC 35L05 (Wave equation), 35L20. arXiv math.AP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The odd periodic extension of a function on \[0, L\] is its extension to the whole line by odd reflection about both ends. It is odd, 2L-periodic, and has zero average over each period.
 
@@ -2053,7 +2053,7 @@
 
 **Remember:** Requiring div b ∈ L<sup>∞</sup> makes integrating u(∂<sub>t</sub> u + b·∇u) = 0 give an immediate Grönwall L<sup>2</sup> energy bound.
 
-*True by definition.* Rank \#10492. MSC 35L03 (Initial value problems for first-order hyperbolic equations), 35B45. arXiv math.AP. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#7205. MSC 35L03 (Initial value problems for first-order hyperbolic equations), 35B45. arXiv math.AP. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** In the initial value problem ∂<sub>t</sub> u + b(t, x) · ∇u = 0 with u(0, ·) = u<sub>0</sub>, requiring div b ∈ L<sup>∞</sup> bounds the rate of volume distortion along characteristics. Grönwall's inequality bounds any function satisfying a differential inequality y'(t) ≤ α(t)y(t) by an exponential.
 
@@ -2071,7 +2071,7 @@
 
 **Remember:** Ratio M = u/c switches steady potential flow (1 − M<sup>2</sup>)φ<sub>ss</sub> + φ<sub>nn</sub> = 0 from elliptic to hyperbolic.
 
-*Makes the theorem clean to state or prove.* Rank \#3498. MSC 35M10 (PDEs of mixed type), 76H05, 76N10. arXiv math.AP. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#1048. MSC 35M10 (PDEs of mixed type), 76H05, 76N10. arXiv math.AP. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** For steady irrotational compressible potential flow div(ρ(\|∇φ\|) ∇φ) = 0, the local Mach number is M = \|∇φ\|/c, where c is the local speed of sound. Writing the equation in streamline coordinates gives (1 − M<sup>2</sup>) φ<sub>ss</sub> + φ<sub>nn</sub> = 0.
 
@@ -2089,7 +2089,7 @@
 
 **Remember:** Because d<sup>2</sup> = 0 makes df = 0 necessary for du = f, radial homotopy solves du = f on every star-shaped domain.
 
-*True by definition.* Rank \#531. MSC 35N05 (Overdetermined systems of PDEs with constant coefficients), 58A10. arXiv math.AP, math.DG. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#1914. MSC 35N05 (Overdetermined systems of PDEs with constant coefficients), 58A10. arXiv math.AP, math.DG. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The exterior derivative system du = f for a (p − 1)-form u on ℝ<sup>n</sup> is the prototype constant-coefficient overdetermined PDE system (generalizing grad u = f and curl u = f). Because d<sup>2</sup> = 0, closedness df = 0 is an automatic compatibility condition.
 
@@ -2107,7 +2107,7 @@
 
 **Remember:** A symmetric strain ε equals (∇u + ∇u<sup>T</sup>)/2 locally iff its curl–curl incompatibility tensor inc(ε) vanishes.
 
-*True by definition.* Rank \#7479. MSC 35N05 (Overdetermined systems of PDEs with constant coefficients), 74B05. arXiv math.AP. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#7108. MSC 35N05 (Overdetermined systems of PDEs with constant coefficients), 74B05. arXiv math.AP. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** In 3D linear elasticity, recovering a 3-component displacement field u from a 6-component symmetric strain tensor ε via (1/2)(∇u + ∇u<sup>T</sup>) = ε is a constant-coefficient overdetermined system. Its compatibility operator is the Saint-Venant tensor inc(ε) = curl(curl ε)<sup>T</sup>.
 
@@ -2125,7 +2125,7 @@
 
 **Remember:** Solving ∂<sub>t</sub> S + H(q, ∇<sub>q</sub> S, t) = 0 builds a canonical transform whose transformed Hamiltonian vanishes identically.
 
-*Makes the theorem clean to state or prove.* Rank \#753. MSC 35Q70 (PDEs in connection with mechanics of particles and systems of particles), 35F21, 70H20. arXiv math-ph, math.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#184. MSC 35Q70 (PDEs in connection with mechanics of particles and systems of particles), 35F21, 70H20. arXiv math-ph, math.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Hamilton–Jacobi equation is the first-order nonlinear PDE ∂<sub>t</sub> S + H(q, ∂<sub>q</sub> S, t) = 0 for Hamilton's principal function S(q, α, t), generating a canonical transformation from (q, p) to new coordinates (β, α) via p = ∂<sub>q</sub> S and β = ∂\_α S.
 
@@ -2143,7 +2143,7 @@
 
 **Remember:** Defining H(f) = ∫ f log f dx dv turns micro-reversible collisions into −¼∫(f′f′∗−ff∗)log(f′f′∗/ff∗) ≤ 0.
 
-*True by definition.* Rank \#1043. MSC 35Q20 (Boltzmann equations), 82C40. arXiv math.AP, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2074. MSC 35Q20 (Boltzmann equations), 82C40. arXiv math.AP, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Boltzmann's H-functional of a nonnegative phase-space gas density f(t, x, v) is H(f) = ∬ f log f dx dv. Under the Boltzmann collision operator Q(f, f), pre- and post-collisional velocities (v, v∗) ↔︎ (v′, v′∗) are involutive symmetries preserving mass, momentum, and kinetic energy.
 
@@ -2162,7 +2162,7 @@
 
 **Remember:** Writing F = dA solves two Maxwell PDEs automatically, and ∂\_μ A<sup>μ</sup> = 0 turns the rest into waves □A<sup>μ</sup> = J<sup>μ</sup>.
 
-*True by definition.* Rank \#2586. MSC 35Q61 (Maxwell equations), 78A25. arXiv math-ph, math.AP. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#3185. MSC 35Q61 (Maxwell equations), 78A25. arXiv math-ph, math.AP. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Writing the electromagnetic field via a four-potential A<sup>μ</sup> = (φ, A) automatically satisfies div B = 0 and Faraday's law; the Lorenz gauge condition imposes the Lorentz-invariant constraint ∂\_μ A<sup>μ</sup> = 0 (c⁻²∂<sub>t</sub> φ + div A = 0).
 
@@ -2180,7 +2180,7 @@
 
 **Remember:** Setting u = (∂<sub>y</sub> ψ, −∂<sub>x</sub> ψ) enforces div u = 0 identically and turns 2D Euler/Navier–Stokes into scalar vorticity −Δψ = ω.
 
-*True by definition.* Rank \#4353. MSC 35Q30 (Navier-Stokes equations), 35Q31, 76D05. arXiv math.AP, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#3046. MSC 35Q30 (Navier-Stokes equations), 35Q31, 76D05. arXiv math.AP, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a planar incompressible velocity field u = (u₁, u₂) on a simply connected domain, the stream function is the scalar potential ψ satisfying u₁ = ∂<sub>y</sub> ψ and u₂ = −∂<sub>x</sub> ψ. Its negative Laplacian −Δψ equals the scalar vorticity ω = ∂<sub>x</sub> u₂ − ∂<sub>y</sub> u₁.
 
@@ -2198,7 +2198,7 @@
 
 **Remember:** Quantizing E² = p²c² + m²c⁴ gives (□ + m²)φ = 0, a Lorentz-invariant wave PDE with finite speed and conserved energy.
 
-*True by definition.* Rank \#4371. MSC 35Q40 (PDEs in connection with quantum mechanics), 35L05. arXiv math-ph, math.AP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2101. MSC 35Q40 (PDEs in connection with quantum mechanics), 35L05. arXiv math-ph, math.AP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Klein–Gordon equation is the linear second-order hyperbolic PDE (∂<sub>t</sub>² − c²Δ + (mc²/ℏ)²)φ = 0 obtained by replacing energy and momentum in the relativistic relation E² = p²c² + m²c⁴ by iℏ∂<sub>t</sub> and −iℏ∇.
 
@@ -2216,7 +2216,7 @@
 
 **Remember:** Matching the k² phase term of Helmholtz waves yields \|∇S\| = n(x), whose characteristics are Fermat's light rays.
 
-*Makes the theorem clean to state or prove.* Rank \#4378. MSC 35Q60 (PDEs in connection with optics and electromagnetic theory), 35F21, 78A05. arXiv math.AP, physics.optics. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#1566. MSC 35Q60 (PDEs in connection with optics and electromagnetic theory), 35F21, 78A05. arXiv math.AP, physics.optics. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The classical eikonal equation is the nonlinear first-order PDE \|∇S(x)\| = n(x) for the optical phase S in a medium of refractive index n(x) &gt; 0, arising at leading order O(k²) when inserting u = a e<sup>ikS</sup> into the Helmholtz or Maxwell equations.
 
@@ -2234,7 +2234,7 @@
 
 **Remember:** Defining energy ½(\|E\|²+\|B\|²) and Poynting flux E×B turns curl identities into an exact conservation law proving uniqueness.
 
-*True by definition.* Rank \#4398. MSC 35Q61 (Maxwell equations), 78A25. arXiv math-ph, math.AP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3719. MSC 35Q61 (Maxwell equations), 78A25. arXiv math-ph, math.AP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For electromagnetic fields (E, B), the energy density is u = ½(ε₀\|E\|² + μ₀⁻¹\|B\|²) and the Poynting vector is S = μ₀⁻¹ E × B.
 
@@ -2252,7 +2252,7 @@
 
 **Remember:** Diagonalizing J − k²D across Laplacian modes shows a stable ODE equilibrium turns unstable at finite k when D₂ ≫ D₁.
 
-*Makes the theorem clean to state or prove.* Rank \#4407. MSC 35Q92 (PDEs in connection with biology, chemistry and other natural sciences), 35K57, 92C15. arXiv q-bio.TO, math.AP. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#7126. MSC 35Q92 (PDEs in connection with biology, chemistry and other natural sciences), 35K57, 92C15. arXiv q-bio.TO, math.AP. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A Turing instability occurs in a two-component reaction–diffusion system ∂<sub>t</sub> u = DΔu + R(u) when a spatially uniform equilibrium is linearly stable to homogeneous perturbations (k = 0) yet unstable to spatial Fourier modes of nonzero wavenumber k &gt; 0.
 
@@ -2271,7 +2271,7 @@
 
 **Remember:** Writing u = ∇φ makes curl u = 0 automatic and turns incompressible Euler into Laplace's PDE Δφ = 0 plus Bernoulli's law.
 
-*True by definition.* Rank \#6358. MSC 35Q31 (Euler equations), 76B03. arXiv math.AP, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4584. MSC 35Q31 (Euler equations), 76B03. arXiv math.AP, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A potential (irrotational) flow is a velocity field written as the gradient u = ∇φ of a scalar velocity potential φ.
 
@@ -2289,7 +2289,7 @@
 
 **Remember:** At Re ≪ 1 dropping (u·∇)u reduces Navier–Stokes to linear −μΔu + ∇p = f, div u = 0 with unique energy minimizers.
 
-*Makes the theorem clean to state or prove.* Rank \#6368. MSC 35Q35 (PDEs in connection with fluid mechanics), 76D07. arXiv math.AP, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#8725. MSC 35Q35 (PDEs in connection with fluid mechanics), 76D07. arXiv math.AP, physics.flu-dyn. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Stokes equations for creeping flow are −μΔu + ∇p = f with div u = 0, obtained from the Navier–Stokes equations by dropping the quadratic advective term (u·∇)u when the Reynolds number Re ≪ 1.
 
@@ -2307,7 +2307,7 @@
 
 **Remember:** Assuming polytropic pressure P = Kρ<sup>1+1/n</sup> and scaling radius turns spherical Euler–Poisson equilibrium into one radial ODE.
 
-*Makes the theorem clean to state or prove.* Rank \#9221. MSC 35Q85 (PDEs in connection with astronomy and astrophysics), 85A15, 35J61. arXiv astro-ph.SR, math.AP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#6792. MSC 35Q85 (PDEs in connection with astronomy and astrophysics), 85A15, 35J61. arXiv astro-ph.SR, math.AP. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Lane–Emden equation (1/ξ²) d/dξ (ξ² dθ/dξ) + θⁿ = 0 (θ(0) = 1, θ′(0) = 0) is the dimensionless spherical reduction of the hydrostatic Euler–Poisson PDE system for a self-gravitating fluid with polytropic equation of state P = Kρ<sup>1+1/n</sup>.
 
@@ -2325,7 +2325,7 @@
 
 **Remember:** Balancing line inductance and leakage via RC = GL cancels dispersion in telegrapher's PDE, sending damped undistorted pulses.
 
-*True by definition.* Rank \#9236. MSC 35Q94 (PDEs in connection with information and communication), 35L10, 78A55. arXiv math.AP, eess.SP. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#5061. MSC 35Q94 (PDEs in connection with information and communication), 35L10, 78A55. arXiv math.AP, eess.SP. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Heaviside's telegrapher's equations are the coupled linear PDEs ∂<sub>x</sub> V = −L∂<sub>t</sub> I − RI and ∂<sub>x</sub> I = −C∂<sub>t</sub> V − GV for voltage V and current I along a transmission line, combining into the damped wave equation LC∂<sub>t</sub>² V + (RC + GL)∂<sub>t</sub> V + RGV = ∂<sub>x</sub>² V.
 
@@ -2343,7 +2343,7 @@
 
 **Remember:** Defining L = D − A makes fᵀLf = ∑<sub>u∼v</sub>(f<sub>u</sub> − f<sub>v</sub>)² ≥ 0, linking zero multiplicity to components and λ₂ to Cheeger cuts.
 
-*True by definition.* Rank \#2597. MSC 35R02 (PDEs on graphs and networks (ramified or polygonal spaces)), 05C50, 35P15. arXiv math.CO, math.SP. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#4837. MSC 35R02 (PDEs on graphs and networks (ramified or polygonal spaces)), 05C50, 35P15. arXiv math.CO, math.SP. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The graph Laplacian of an undirected graph with degree matrix D and adjacency matrix A is L = D − A = B Bᵀ (where B is the oriented incidence matrix), acting by (Lf)<sub>u</sub> = ∑<sub>v∼u</sub> (f<sub>u</sub> − f<sub>v</sub>).
 
@@ -2361,7 +2361,7 @@
 
 **Remember:** Minimizing ‖Au − f‖² + α‖Lu‖² lifts spectrum by α &gt; 0, turning unstable ill-posed inversions into unique minima.
 
-*Rules out counterexamples.* Rank \#2608. MSC 35R25 (Ill-posed problems for PDEs), 47A52, 65J20. arXiv math.NA, math.AP. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#3526. MSC 35R25 (Ill-posed problems for PDEs), 47A52, 65J20. arXiv math.NA, math.AP. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For an ill-posed linear PDE inverse problem Au = f where A⁻¹ is unbounded, Tikhonov regularization replaces direct inversion by minimizing the strictly convex functional J\_α(u) = ‖Au − f‖² + α‖Lu‖² with regularization parameter α &gt; 0.
 
@@ -2379,7 +2379,7 @@
 
 **Remember:** Defining subharmonicity by staying below harmonic competitors on balls makes maximum principles instant.
 
-*True by definition.* Rank \#3514. MSC 35R45 (Partial differential inequalities and systems of partial differential inequalities), 31B05, 35B50. arXiv math.AP, math.CV. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#1837. MSC 35R45 (Partial differential inequalities and systems of partial differential inequalities), 31B05, 35B50. arXiv math.AP, math.CV. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** An upper semicontinuous function u on Ω is subharmonic (generalizing Δu ≥ 0) if on every closed ball B ⊂ Ω, u ≤ h on B whenever h is harmonic on B with u ≤ h on ∂B (equivalently u(x) stays below its spherical averages).
 
@@ -2397,7 +2397,7 @@
 
 **Remember:** Controlling ‖u‖\_{L<sup>p\*</sup>} by ‖∇u‖<sub>L<sup>p</sup></sub> embeds W<sup>1,p</sup> into higher Lebesgue spaces so nonlinear PDE terms stay finite.
 
-*Makes the theorem clean to state or prove.* Rank \#251. MSC 35A23 (Inequalities applied to PDEs involving derivatives, differential and integral operators, or integrals), 46E35. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#714. MSC 35A23 (Inequalities applied to PDEs involving derivatives, differential and integral operators, or integrals), 46E35. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For 1 ≤ p &lt; n and Sobolev conjugate p\* = np/(n − p), the Gagliardo–Nirenberg–Sobolev inequality bounds ‖u‖\_{L<sup>p\*</sup>(ℝⁿ)} ≤ C‖∇u‖<sub>L<sup>p</sup>(ℝⁿ)</sub>; for p &gt; n, Morrey's inequality embeds W<sup>1,p</sup> into Hölder space C<sup>0,1−n/p</sup>.
 
@@ -2415,7 +2415,7 @@
 
 **Remember:** Replacing top-order derivatives ∂ⱼ by ξⱼ gives a homogeneous polynomial whose product tracks operator composition.
 
-*True by definition. Confidence: medium.* Rank \#324. MSC 35A30 (Geometric theory, characteristics, transformations in context of PDEs). arXiv math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition. Confidence: medium.* Rank \#968. MSC 35A30 (Geometric theory, characteristics, transformations in context of PDEs). arXiv math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The symbol of a linear differential operator with smooth coefficients is a polynomial in variables ξⱼ. To get it, write the coefficients on the left and replace each derivative ∂ⱼ by ξⱼ. The principal symbol of an operator of order m is the part of the symbol of degree m.
 
@@ -2431,7 +2431,7 @@
 
 **Remember:** Tracking both singular point x and non-decaying frequency cone ξ lets u·v exist whenever WF(u) + WF(v) avoids 0.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#459. MSC 35A27 (Microlocal methods and methods of sheaf theory and homological algebra applied to PDEs), 46F10. arXiv math.AP. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#1037. MSC 35A27 (Microlocal methods and methods of sheaf theory and homological algebra applied to PDEs), 46F10. arXiv math.AP. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The wave front set of a distribution lists the pairs (x,k), a point and a nonzero covector, where the distribution fails to be smooth near x in direction k. To test a pair, multiply the distribution by a smooth compactly supported cutoff equal to one near x. The pair is left out when, for some cutoff, the Fourier transform of the product decays faster than every power in an open cone around k.
 
@@ -2449,7 +2449,7 @@
 
 **Remember:** Isolating ∂ₜᵏu in terms of lower time derivatives determines every Taylor coefficient recursively from Cauchy data.
 
-*Rules out counterexamples.* Rank \#608. MSC 35A10 (Cauchy-Kovalevskaya theorems). arXiv math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#2190. MSC 35A10 (Cauchy-Kovalevskaya theorems). arXiv math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An analytic equation of order k is in normal form when it solves for the pure k-th time derivative. The right side may use derivatives of total order at most k but time order below k. So each time coefficient of a power series solution is fixed by earlier ones.
 
@@ -2465,7 +2465,7 @@
 
 **Remember:** Densely defined operators with ‖(λ − A)⁻¹‖ ≤ 1/λ generate C₀-semigroups, solving u′ = Au like e<sup>tA</sup>u₀.
 
-*Makes the theorem clean to state or prove.* Rank \#613. MSC 35A24 (Methods of ordinary differential equations applied to PDEs), 47D06. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#3422. MSC 35A24 (Methods of ordinary differential equations applied to PDEs), 47D06. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A C₀-semigroup is a strongly continuous family of bounded operators T(t) (t ≥ 0) with T(0) = I and T(t + s) = T(t)T(s), generated by Au = lim<sub>t→0⁺</sub>(T(t)u − u)/t. The Hille–Yosida condition requires ‖(λI − A)⁻¹‖ ≤ 1/λ for all λ &gt; 0.
 
@@ -2483,7 +2483,7 @@
 
 **Remember:** Solving QP = I + R with R smoothing is far easier than inverting P, yet still forces u smooth whenever Pu is.
 
-*True by definition.* Rank \#827. MSC 35A17 (Parametrices in context of PDEs). arXiv math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#2339. MSC 35A17 (Parametrices in context of PDEs). arXiv math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Let P be a linear differential operator with smooth coefficients. A local left parametrix for P is an operator Q that keeps smooth functions smooth and inverts P up to a smoothing error. That is, QP = I + R, where R turns every distribution (generalized function) into a smooth function.
 
@@ -2501,7 +2501,7 @@
 
 **Remember:** Restricting a weak PDE to nested finite subspaces gives ODEs whose uniform energy bounds pass to weak limits.
 
-*Makes the theorem clean to state or prove.* Rank \#832. MSC 35A35 (Theoretical approximation in context of PDEs), 35A01, 35D30. arXiv math.AP, math.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#4191. MSC 35A35 (Theoretical approximation in context of PDEs), 35A01, 35D30. arXiv math.AP, math.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Given an orthogonal basis {w<sub>k</sub>} of a separable Hilbert space V, the m-th Galerkin approximation u<sub>m</sub>(t) = ∑<sub>k=1</sub><sup>m</sup> c<sub>k</sub>(t) w<sub>k</sub> satisfies the weak PDE tested only against w<sub>1</sub>, …, w<sub>m</sub>.
 
@@ -2519,7 +2519,7 @@
 
 **Remember:** Bounding intermediate derivatives as geometric means ‖D<sup>m</sup> u‖<sup>θ</sup> ‖u‖<sup>1−θ</sup> absorbs nonlinearities into dissipation.
 
-*Makes the theorem clean to state or prove.* Rank \#2773. MSC 35A23 (Inequalities applied to PDEs involving derivatives, differential and integral operators, or integrals), 46E35. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#7678. MSC 35A23 (Inequalities applied to PDEs involving derivatives, differential and integral operators, or integrals), 46E35. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Gagliardo–Nirenberg interpolation inequality bounds ‖D<sup>j</sup> u‖<sub>L<sup>p</sup></sub> ≤ C ‖D<sup>m</sup> u‖<sub>L<sup>r</sup></sub><sup>a</sup> ‖u‖<sub>L<sup>q</sup></sub><sup>1−a</sup> whenever scaling exponents match and j/m ≤ a ≤ 1.
 
@@ -2537,7 +2537,7 @@
 
 **Remember:** Requiring sup \|B(u,v)\| ≥ c‖u‖ and separating tests makes nonsymmetric bilinear forms uniquely solvable.
 
-*Rules out counterexamples.* Rank \#3700. MSC 35A15 (Variational methods applied to PDEs). arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#10919. MSC 35A15 (Variational methods applied to PDEs). arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A continuous bilinear form B on real Hilbert spaces of trial vectors u and test vectors v is weakly coercive when it meets two conditions. First, some c &gt; 0 gives sup{ \|B(u,v)\| : ‖v‖ = 1 } ≥ c‖u‖ for every trial vector u. Second, every nonzero test vector v has B(u,v) ≠ 0 for some trial vector u.
 
@@ -2555,7 +2555,7 @@
 
 **Remember:** Excising the largest smooth open set defines sing supp(u), letting pseudolocality read sing supp(Pu) ⊂ sing supp(u).
 
-*True by definition.* Rank \#4600. MSC 35A21 (Singularity in context of PDEs), 46F10. arXiv math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#4864. MSC 35A21 (Singularity in context of PDEs), 46F10. arXiv math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The singular support sing supp(u) of a distribution u on Ω is the complement of the largest open subset of Ω on which u coincides with a C<sup>∞</sup> smooth function.
 
@@ -2573,7 +2573,7 @@
 
 **Remember:** Bounding ‖φ‖ ≤ C‖P\*φ‖ for the formal adjoint P\* turns Hahn–Banach into weak solvability of Pu = f.
 
-*True by definition. Confidence: medium.* Rank \#4614. MSC 35A01 (Existence problems for PDEs: global existence, local existence, non-existence), 46A22. arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition. Confidence: medium.* Rank \#10596. MSC 35A01 (Existence problems for PDEs: global existence, local existence, non-existence), 46A22. arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Let P be a linear differential operator with smooth coefficients on an open set Ω. Its formal adjoint P\* satisfies ⟨Pψ, φ⟩ = ⟨ψ, P\*φ⟩ for all smooth ψ and φ with compact support in Ω. A function u ∈ L²(Ω) is a weak solution of Pu = f when ⟨u, P\*φ⟩ = ⟨f, φ⟩ for every such φ.
 
@@ -2591,7 +2591,7 @@
 
 **Remember:** Integrating u over hyperplanes ω·x = s turns the n-dimensional wave equation into decoupled 1D wave PDEs.
 
-*Makes the theorem clean to state or prove.* Rank \#5588. MSC 35A22 (Transform methods (e.g., integral transforms) applied to PDEs), 44A12. arXiv math.AP, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#4800. MSC 35A22 (Transform methods (e.g., integral transforms) applied to PDEs), 44A12. arXiv math.AP, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Radon transform Rf(ω, s) integrates a function f on ℝⁿ over every hyperplane {x · ω = s} parametrized by unit normal ω ∈ S<sup>n−1</sup> and signed offset s ∈ ℝ.
 
@@ -2609,7 +2609,7 @@
 
 **Remember:** At critical p = n where L<sup>∞</sup> fails, bounding ∫exp(α\|u\|<sup>n/(n−1)</sup>) controls exponential PDEs like Liouville's.
 
-*Rules out counterexamples.* Rank \#5602. MSC 35A23 (Inequalities applied to PDEs involving derivatives, differential and integral operators, or integrals), 35B33. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#10678. MSC 35A23 (Inequalities applied to PDEs involving derivatives, differential and integral operators, or integrals), 35B33. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** At the borderline exponent p = n, W₀<sup>1,n</sup>(Ω) fails to embed into L<sup>∞</sup>(Ω) (containing log log(1/\|x\|)). The Moser–Trudinger inequality bounds ∫\_Ω exp(α \|u\|<sup>n/(n−1)</sup>) dx ≤ C\|Ω\| whenever ‖∇u‖<sub>L<sup>n</sup></sub> ≤ 1 and α ≤ α<sub>n</sub>.
 
@@ -2627,7 +2627,7 @@
 
 **Remember:** The Nehari set {u ≠ 0 : J′(u)\[u\] = 0} makes every local constrained minimizer a full critical point of J.
 
-*True by definition.* Rank \#7676. MSC 35A15 (Variational methods applied to PDEs), 35B38. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#12477. MSC 35A15 (Variational methods applied to PDEs), 35B38. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a twice continuously differentiable energy J on a real Banach space, the Nehari set holds the nonzero u with J′(u)\[u\] = 0. These are the points where J is stationary along their own ray t ↦ tu at t = 1.
 
@@ -2645,7 +2645,7 @@
 
 **Remember:** Lifting a first-order PDE to Legendrian submanifolds in {F = 0} makes characteristic flows stay tangent.
 
-*True by definition.* Rank \#8658. MSC 35A30 (Geometric theory, characteristics, transformations in context of PDEs), 53D10, 35F20. arXiv math.AP, math.SG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#10486. MSC 35A30 (Geometric theory, characteristics, transformations in context of PDEs), 53D10, 35F20. arXiv math.AP, math.SG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A generalized solution of a first-order equation F(x, ∂z/∂x, z) = 0 is a Legendrian submanifold of the 1-jet space lying in {F = 0}. J¹ℝⁿ has coordinates (x, p, z) and contact form α = dz − Σ pᵢ dxᵢ, and Legendrian means n-dimensional with α vanishing on it. A classical solution u gives the Legendrian 1-jet graph {(x, du(x), u(x))}.
 
@@ -2663,7 +2663,7 @@
 
 **Remember:** Calling P analytically hypoelliptic when Pu ∈ C<sup>ω</sup> forces u ∈ C<sup>ω</sup> frames Petrovsky's analytic elliptic theorem cleanly.
 
-*True by definition.* Rank \#8674. MSC 35A20 (Analyticity in context of PDEs), 35H10. arXiv math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#12742. MSC 35A20 (Analyticity in context of PDEs), 35H10. arXiv math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A partial differential operator P on U ⊂ ℝⁿ is analytically hypoelliptic if for every distribution u on any open V ⊂ U, real-analyticity of Pu implies u is real-analytic on V.
 
@@ -2681,7 +2681,7 @@
 
 **Remember:** When the principal symbol never vanishes on the conormal to Σ, analytic-coefficient solutions vanish across Σ.
 
-*Rules out counterexamples.* Rank \#10136. MSC 35A02 (Uniqueness problems for PDEs: global uniqueness, local uniqueness, non-uniqueness), 35A10. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#12445. MSC 35A02 (Uniqueness problems for PDEs: global uniqueness, local uniqueness, non-uniqueness), 35A10. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Let P be a linear differential operator with real analytic coefficients on an open set Ω ⊆ ℝⁿ. Its principal symbol is its top-order part, with each derivative ∂ⱼ replaced by a variable ξⱼ. A C¹ hypersurface Σ is noncharacteristic when the principal symbol is nonzero at every nonzero covector ξ that vanishes on the tangent space of Σ.
 
@@ -2697,7 +2697,7 @@
 
 **Remember:** The causal propagator G⁺ − G⁻ subtracts future and past wave inverses so every source yields a free wave.
 
-*True by definition.* Rank \#10146. MSC 35A08 (Fundamental solutions to PDEs), 53C50. arXiv math-ph, gr-qc. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#7088. MSC 35A08 (Fundamental solutions to PDEs), 53C50. arXiv math-ph, gr-qc. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a linear wave operator P, a Green operator G satisfies PGf = f and GPf = f for smooth compactly supported f. The retarded one puts Gf in the causal future of the source, and the advanced one in its past. The causal propagator is the retarded Green operator minus the advanced one.
 
@@ -2713,7 +2713,7 @@
 
 **Remember:** Requiring energy decay for every truncation (u − k)₊ strips away the PDE and forces Hölder continuity directly.
 
-*Makes the theorem clean to state or prove.* Rank \#330. MSC 35B65 (Smoothness and regularity of solutions to PDEs), 35J15. arXiv math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#1984. MSC 35B65 (Smoothness and regularity of solutions to PDEs), 35J15. arXiv math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A function u in H¹ lies in a De Giorgi class with constant γ when each truncation (u − k)₊ = max(u − k, 0) obeys a Caccioppoli inequality. On concentric balls of radii ρ &lt; R, this bounds ∫\|∇(u − k)₊\|² on the small ball by γ(R − ρ)⁻² ∫(u − k)₊² on the large one. No equation appears in the definition.
 
@@ -2731,7 +2731,7 @@
 
 **Remember:** Weighting k-th derivatives by boundary distance dₓᵏ makes Schauder C²˒ᵅ bounds invariant under ball rescaling.
 
-*Makes the theorem clean to state or prove.* Rank \#838. MSC 35B65 (Smoothness and regularity of solutions to PDEs), 35B45, 35J15. arXiv math.AP. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#5977. MSC 35B65 (Smoothness and regularity of solutions to PDEs), 35B45, 35J15. arXiv math.AP. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The weighted interior norm multiplies each k-th derivative of u at x by dₓᵏ, where dₓ is the distance from x to the boundary. The Hölder quotient of the second derivatives gets the smaller distance to the power 2 + α. So every term keeps its size when the domain is dilated.
 
@@ -2749,7 +2749,7 @@
 
 **Remember:** Sliding a reflecting hyperplane and comparing u with its reflection via Hopf's lemma proves radial symmetry.
 
-*Makes the theorem clean to state or prove.* Rank \#849. MSC 35B06 (Symmetries, invariants, etc. in context of PDEs), 35B07, 35B50. arXiv math.AP, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#4910. MSC 35B06 (Symmetries, invariants, etc. in context of PDEs), 35B07, 35B50. arXiv math.AP, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The method of moving planes slides a hyperplane T\_λ = {x₁ = λ} into a symmetric domain Ω and compares u(x) with its reflection u\_λ(x) across T\_λ on the cap Σ\_λ.
 
@@ -2767,7 +2767,7 @@
 
 **Remember:** Dilation invariance u\_λ(x) = u(λx) fixes p\* = np/(n − p), the exact exponent where compact embedding breaks into bubbles.
 
-*True by definition.* Rank \#1581. MSC 35B33 (Critical exponents in context of PDEs), 46E35. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5916. MSC 35B33 (Critical exponents in context of PDEs), 46E35. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For 1 ≤ p &lt; n, the Sobolev conjugate exponent is p\* = np/(n − p), the unique exponent for which the ratio ‖u‖<sub>L<sup>q</sup>(ℝⁿ)</sub> / ‖∇u‖<sub>L<sup>p</sup>(ℝⁿ)</sub> is invariant under spatial dilations u(x) ↦ u(λx).
 
@@ -2785,7 +2785,7 @@
 
 **Remember:** Replacing each superlevel set {u &gt; t} by an equal-volume ball preserves ∫u<sup>p</sup> while lowering ∫\|∇u\|<sup>p</sup> (Pólya–Szegő).
 
-*Makes the theorem clean to state or prove.* Rank \#2042. MSC 35B06 (Symmetries, invariants, etc. in context of PDEs), 35B07, 46E35. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#2638. MSC 35B06 (Symmetries, invariants, etc. in context of PDEs), 35B07, 46E35. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The symmetric decreasing rearrangement u\* of a nonnegative measurable function u on ℝⁿ is the radial decreasing function whose superlevel sets {u\* &gt; t} are centered balls of the exact same Lebesgue measure as {u &gt; t}.
 
@@ -2803,7 +2803,7 @@
 
 **Remember:** Symmetrizing the first eigenfunction lowers its Rayleigh quotient on the equal-volume ball, proving λ₁(Ω) ≥ λ₁(B).
 
-*Makes the theorem clean to state or prove.* Rank \#2047. MSC 35B07 (Axially symmetric solutions to PDEs), 35P15. arXiv math.AP, math.SP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#7869. MSC 35B07 (Axially symmetric solutions to PDEs), 35P15. arXiv math.AP, math.SP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The principal Dirichlet eigenvalue λ₁(Ω) = inf{∫\_Ω \|∇u\|² / ∫\_Ω u² : u ∈ H₀¹(Ω) \\ {0}} is compared against λ₁(Ω\*), where Ω\* is the Euclidean ball of the same volume \|Ω\*\| = \|Ω\|.
 
@@ -2821,7 +2821,7 @@
 
 **Remember:** Factoring out e<sup>ik·x</sup> turns a periodic PDE on ℝⁿ into a compact family of cell-periodic eigenvalue problems.
 
-*Makes the theorem clean to state or prove.* Rank \#2056. MSC 35B10 (Periodic solutions to PDEs), 35P05. arXiv math.AP, math-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#5345. MSC 35B10 (Periodic solutions to PDEs), 35P05. arXiv math.AP, math-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A Bloch wave for a lattice-periodic differential operator L is a solution of the form ψ<sub>k</sub>(x) = e<sup>ik·x</sup> u<sub>k</sub>(x), where the quasimomentum k lies in the Brillouin torus and u<sub>k</sub>(x) is strictly periodic on the unit cell.
 
@@ -2839,7 +2839,7 @@
 
 **Remember:** Bounding average oscillation over cubes defines BMO, the sharp space holding D²u for bounded forcing Δu = f.
 
-*Makes the theorem clean to state or prove.* Rank \#2064. MSC 35B65 (Smoothness and regularity of solutions to PDEs), 42B20, 35J05. arXiv math.AP, math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#6166. MSC 35B65 (Smoothness and regularity of solutions to PDEs), 42B20, 35J05. arXiv math.AP, math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A locally integrable function lies in BMO (bounded mean oscillation) if its average distance from its mean is bounded over all cubes. BMO contains every bounded function and also log\|x\|.
 
@@ -2858,7 +2858,7 @@
 
 **Remember:** Putting log u in BMO via John–Nirenberg bridges Moser's positive and negative exponent bounds for Harnack.
 
-*Makes the theorem clean to state or prove.* Rank \#2787. MSC 35B65 (Smoothness and regularity of solutions to PDEs), 35J15, 42B35. arXiv math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#2300. MSC 35B65 (Smoothness and regularity of solutions to PDEs), 35J15, 42B35. arXiv math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A function has bounded mean oscillation (BMO) when its average distance from its own mean, over every ball, is bounded by one constant.
 
@@ -2879,7 +2879,7 @@
 
 **Remember:** Demanding \|f(x) − f(y)\| ≤ C\|x − y\|<sup>α</sup> makes the singular kernel integral for D²w converge classically.
 
-*Rules out counterexamples.* Rank \#3710. MSC 35B65 (Smoothness and regularity of solutions to PDEs), 35J05, 31B10. arXiv math.AP. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#4635. MSC 35B65 (Smoothness and regularity of solutions to PDEs), 35J05, 31B10. arXiv math.AP. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A function f is Hölder continuous with exponent α when one constant C gives \|f(x) − f(y)\| ≤ C\|x − y\|ᵅ for all x and y. Here 0 &lt; α ≤ 1. The Newtonian potential of f is the convolution of f with the fundamental solution of the Laplacian.
 
@@ -2897,7 +2897,7 @@
 
 **Remember:** Points where u touches an upper supporting plane map via ∇u onto a whole slope ball, bounding max u by ‖f‖<sub>L</sub>ⁿ.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#4626. MSC 35B50 (Maximum principles in context of PDEs), 35J15, 35D40. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#7976. MSC 35B50 (Maximum principles in context of PDEs), 35J15, 35D40. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The upper contact set Γ⁺ of u on a bounded domain Ω is the set of points where u touches an affine function that lies above u on all of Ω. There the Hessian of a C² function u is negative semidefinite. Its gradients fill every slope smaller than M/diam(Ω), where M = sup u − sup of u⁺ on the boundary.
 
@@ -2916,7 +2916,7 @@
 
 **Remember:** Campanato decay ∫\|u − m\|² ≤ Cr<sup>λ</sup> detects Hölder continuity by ball comparison, proving Schauder estimates.
 
-*Makes the theorem clean to state or prove.* Rank \#4643. MSC 35B65 (Smoothness and regularity of solutions to PDEs), 35J15, 46E35. arXiv math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#9434. MSC 35B65 (Smoothness and regularity of solutions to PDEs), 35J15, 46E35. arXiv math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A function u lies in the Campanato space with exponent λ if ∫\|u − m\|² ≤ C r<sup>λ</sup> on each ball of radius r. Here m is the mean of u on the ball, and the constant C is the same for all balls.
 
@@ -2937,7 +2937,7 @@
 
 **Remember:** Counting negative eigenvalues of the second variation D²J(u) links PDE solution multiplicity to level-set topology.
 
-*Makes the theorem clean to state or prove.* Rank \#4652. MSC 35B38 (Critical points of functionals in context of PDEs (e.g., energy functionals)), 58E05. arXiv math.AP, math.DG. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#9016. MSC 35B38 (Critical points of functionals in context of PDEs (e.g., energy functionals)), 58E05. arXiv math.AP, math.DG. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Morse index of a critical point u of a variational PDE energy J is the maximal dimension of a subspace on which the second variation quadratic form D²J(u)\[v, v\] is strictly negative definite.
 
@@ -2955,7 +2955,7 @@
 
 **Remember:** When div uₙ and curl vₙ stay compact in W⁻¹˒ˢ, orthogonal oscillations cancel and uₙ·vₙ converges weakly to u·v.
 
-*Rules out counterexamples.* Rank \#5616. MSC 35B27 (Homogenization in context of PDEs; PDEs in media with periodic structure), 46E35. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#8479. MSC 35B27 (Homogenization in context of PDEs; PDEs in media with periodic structure), 46E35. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Compensated compactness replaces strong convergence of one factor by compactness of a first-order combination of its derivatives. Weakly converging vector fields uₙ and vₙ qualify when div uₙ and curl vₙ lie in a compact subset of W⁻¹,ˢ, the space of first derivatives of Lˢ functions.
 
@@ -2973,7 +2973,7 @@
 
 **Remember:** Tracking weak limits of both uₙ and flux Aₙ∇uₙ defines H-convergence and yields the harmonic average.
 
-*Makes the theorem clean to state or prove.* Rank \#6568. MSC 35B27 (Homogenization in context of PDEs; PDEs in media with periodic structure), 74Q05. arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#9024. MSC 35B27 (Homogenization in context of PDEs; PDEs in media with periodic structure), 74Q05. arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Coefficients Aₙ H-converge to A when the solutions uₙ of −div(Aₙ∇uₙ) = f, with zero boundary values, behave as follows for every right side f. They converge weakly to the solution u of −div(A∇u) = f, and the fluxes Aₙ∇uₙ converge weakly to A∇u. So the limit A is defined by the fluxes, not by any limit of the entries of Aₙ.
 
@@ -2991,7 +2991,7 @@
 
 **Remember:** Defining λ₁ as the lowest Rayleigh quotient makes −Δ + V positivity-preserving whenever λ₁ &gt; 0.
 
-*Rules out counterexamples.* Rank \#7686. MSC 35B50 (Maximum principles in context of PDEs), 35J10. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#10726. MSC 35B50 (Maximum principles in context of PDEs), 35J10. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** On a bounded domain Ω with real bounded V, the energy of a function v in H¹₀(Ω) is ∫Ω (\|∇v\|² + Vv²). Here H¹₀(Ω) holds the functions with square-integrable gradient and zero boundary values. The lowest Dirichlet eigenvalue of −Δ + V is the infimum of the energy over all v in H¹₀(Ω) with ∫Ω v² = 1.
 
@@ -3007,7 +3007,7 @@
 
 **Remember:** Rescaling u\_λ(x) = u(λx) turns static energy into λ<sup>2−n</sup>T + λ<sup>−n</sup>V, showing no stationary minimum exists for n ≥ 3.
 
-*True by definition.* Rank \#7701. MSC 35B44 (Blow-up in context of PDEs), 35B35, 35L70. arXiv math.AP, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#12491. MSC 35B44 (Blow-up in context of PDEs), 35B35, 35L70. arXiv math.AP, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Given a static finite-energy solution u of −Δu + V′(u) = 0 on ℝⁿ with gradient energy T = ½∫\|∇u\|² ≥ 0 and potential energy V = ∫V(u) ≥ 0, Derrick's rescaled family is u\_λ(x) = u(λx) with energy E(λ) = λ<sup>2−n</sup>T + λ<sup>−n</sup>V.
 
@@ -3025,7 +3025,7 @@
 
 **Remember:** Passing to weighted L² spaces lets (−Δ − (λ ± i0))⁻¹ exist along continuous spectrum, picking outgoing radiation.
 
-*Makes the theorem clean to state or prove.* Rank \#7719. MSC 35B34 (Resonance in context of PDEs), 35P25, 47A40. arXiv math.AP, math.SP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#11156. MSC 35B34 (Resonance in context of PDEs), 35P25, 47A40. arXiv math.AP, math.SP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The limiting absorption principle asserts that for a self-adjoint operator H with continuous spectrum on (0, ∞), the boundary limits R(λ ± i0) = lim<sub>ε→0⁺</sub> (H − λ ∓ iε)⁻¹ exist as bounded operators from weighted space L²<sub>s</sub> to L²<sub>−s</sub> (s &gt; ½).
 
@@ -3043,7 +3043,7 @@
 
 **Remember:** Asking S(tₖ)xₖ to have convergent subsequences builds global attractors even for damped wave semigroups.
 
-*Makes the theorem clean to state or prove.* Rank \#7731. MSC 35B41 (Attractors), 37L30, 35L05. arXiv math.AP, math.DS. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#9415. MSC 35B41 (Attractors), 37L30, 35L05. arXiv math.AP, math.DS. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A semigroup S(t) is asymptotically compact if, for every bounded sequence xₖ and times tₖ → ∞, the points S(tₖ)xₖ have a convergent subsequence. The ω-limit set of a set B holds all limits of S(tₖ)xₖ with xₖ in B and tₖ → ∞. A global attractor is a compact set A with S(t)A = A for all t ≥ 0 that attracts every bounded set.
 
@@ -3062,7 +3062,7 @@
 
 **Remember:** Requiring precompact orbits in Banach space forces Lyapunov-decreasing PDE paths to invariant limit sets.
 
-*Rules out counterexamples.* Rank \#8687. MSC 35B40 (Asymptotic behavior of solutions to PDEs), 37L15, 37L05. arXiv math.AP, math.DS. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#10222. MSC 35B40 (Asymptotic behavior of solutions to PDEs), 37L15, 37L05. arXiv math.AP, math.DS. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An orbit u(t), t ≥ 0, of a semigroup on a Banach space is precompact if its closure is compact, not merely bounded. Its ω-limit set is the set of limits of u(tₙ) along times tₙ → ∞.
 
@@ -3080,7 +3080,7 @@
 
 **Remember:** Restricting −Δu = u<sup>p</sup> to radial entire profiles turns critical exponent classification into the Lane–Emden ODE.
 
-*Makes the theorem clean to state or prove.* Rank \#9421. MSC 35B08 (Entire solutions to PDEs), 35B33, 35J61. arXiv math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#12567. MSC 35B08 (Entire solutions to PDEs), 35B33, 35J61. arXiv math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Lane–Emden equation −Δu = u<sup>p</sup> on ℝⁿ (reduced radially to u″ + ((n−1)/r)u′ + u<sup>p</sup> = 0) models positive entire solutions of scale-invariant power-law elliptic PDEs.
 
@@ -3098,7 +3098,7 @@
 
 **Remember:** Bounding ‖u‖<sub>L<sup>∞</sup></sub> ≤ C‖u‖<sub>H¹</sub><sup>1/2</sup>‖u‖<sub>H²</sub><sup>1/2</sup> in 3D controls sup-norms of PDE solutions without full H² weight.
 
-*Makes the theorem clean to state or prove.* Rank \#9430. MSC 35B45 (A priori estimates in context of PDEs), 35A23, 35Q30. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#10795. MSC 35B45 (A priori estimates in context of PDEs), 35A23, 35Q30. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In three dimensions, Agmon's inequality bounds the supremum norm by a geometric mean of Sobolev norms: ‖u‖<sub>L<sup>∞</sup>(Ω)</sub> ≤ C ‖u‖<sub>H¹(Ω)</sub><sup>1/2</sup> ‖u‖<sub>H²(Ω)</sub><sup>1/2</sup> (and in 2D with ‖u‖<sub>L²</sub><sup>1/2</sup>‖u‖<sub>H²</sub><sup>1/2</sup>).
 
@@ -3116,7 +3116,7 @@
 
 **Remember:** Minimizing cell energy ∫A(y)(ξ + ∇φ)·(ξ + ∇φ) immediately gives Wiener bounds ⟨A⁻¹⟩⁻¹ ≤ A\* ≤ ⟨A⟩.
 
-*True by definition. Confidence: medium.* Rank \#9446. MSC 35B27 (Homogenization in context of PDEs; PDEs in media with periodic structure), 74Q20. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition. Confidence: medium.* Rank \#12701. MSC 35B27 (Homogenization in context of PDEs; PDEs in media with periodic structure), 74Q20. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Let A(y) be a symmetric, periodic and uniformly positive definite matrix, on a cell of volume one. Its effective matrix A\* is given by A\*ξ·ξ = min over periodic φ of ∫A(y)(ξ + ∇φ)·(ξ + ∇φ) dy. The minimizing φ solves the cell problem.
 
@@ -3134,7 +3134,7 @@
 
 **Remember:** A Lyapunov functional constant only on equilibria splits a gradient PDE attractor into unstable manifolds.
 
-*Makes the theorem clean to state or prove.* Rank \#9458. MSC 35B41 (Attractors), 37L30. arXiv math.AP, math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#10409. MSC 35B41 (Attractors), 37L30. arXiv math.AP, math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A semigroup is gradient if it has a continuous Lyapunov function V that never increases along orbits. V must also be constant on a complete orbit only when that orbit is an equilibrium.
 
@@ -3153,7 +3153,7 @@
 
 **Remember:** Peaking the linear symbol r − (1 − \|k\|²)² on the circle \|k\| = 1 creates a gradient PDE for roll and hexagon patterns.
 
-*Makes the theorem clean to state or prove.* Rank \#10666. MSC 35B36 (Pattern formations in context of PDEs), 35B32. arXiv math.AP, math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#13015. MSC 35B36 (Pattern formations in context of PDEs), 35B32. arXiv math.AP, math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Swift–Hohenberg equation ∂<sub>t</sub> u = r u − (1 + Δ)² u + N(u) is a fourth-order gradient flow whose linear dispersion symbol r − (1 − \|k\|²)² achieves its maximum r on the critical wavenumber sphere \|k\| = 1.
 
@@ -3171,7 +3171,7 @@
 
 **Remember:** A compact invariant set attracting every bounded set uniformly is automatically unique, maximal, and connected.
 
-*Rules out counterexamples.* Rank \#11152. MSC 35B41 (Attractors), 37L30. arXiv math.AP, math.DS. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#11341. MSC 35B41 (Attractors), 37L30. arXiv math.AP, math.DS. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A global attractor of a semigroup S(t) is a compact set A with S(t)A = A for all t ≥ 0. It attracts every bounded set B: the largest distance from S(t)B to A tends to zero.
 
@@ -3190,7 +3190,7 @@
 
 **Remember:** Testing ∫u\_ε(x)φ(x, x/ε) dx against y-periodic φ captures microstructure and yields homogenized PDEs in one limit.
 
-*Makes the theorem clean to state or prove.* Rank \#11494. MSC 35B27 (Homogenization in context of PDEs; PDEs in media with periodic structure). arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#12204. MSC 35B27 (Homogenization in context of PDEs; PDEs in media with periodic structure). arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A sequence uε two-scale converges to u₀(x, y) when ∫uε(x)φ(x, x/ε) dx → ∫∫u₀(x, y)φ(x, y) dy dx for every smooth φ that is periodic in the fast variable y. The test functions oscillate at the same scale ε as the medium, so the limit keeps the oscillation profile in y.
 
@@ -3209,7 +3209,7 @@
 
 **Remember:** Deforming complex Fourier contours through saddle points along Im(φ) = const turns oscillation into exponential decay.
 
-*Makes the theorem clean to state or prove.* Rank \#4671. MSC 35C20 (Asymptotic expansions of solutions to PDEs), 35C15, 30E15. arXiv math.AP, math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#8895. MSC 35C20 (Asymptotic expansions of solutions to PDEs), 35C15, 30E15. arXiv math.AP, math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The method of steepest descent deforms a complex integral ∫<sub>C</sub> e<sup>t φ(z)</sup> g(z) dz by Cauchy's theorem onto paths of constant phase Im(φ(z)) = const passing through saddle points where φ′(z₀) = 0.
 
@@ -3227,7 +3227,7 @@
 
 **Remember:** Convolving with c<sub>n,α</sub>\|x\|<sup>α−n</sup> realizes (−Δ)<sup>−α/2</sup> explicitly, proving Sobolev embeddings via Hardy–Littlewood–Sobolev.
 
-*True by definition.* Rank \#5632. MSC 35C15 (Integral representations of solutions to PDEs), 35R11, 42B20. arXiv math.AP, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#7739. MSC 35C15 (Integral representations of solutions to PDEs), 35R11, 42B20. arXiv math.AP, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For 0 &lt; α &lt; n, the Riesz potential I\_α f(x) = c<sub>n,α</sub> ∫<sub>ℝⁿ</sub> f(y) \|x − y\|<sup>α−n</sup> dy has Fourier multiplier \|ξ\|<sup>−α</sup>, representing the fractional inverse Laplacian (−Δ)<sup>−α/2</sup> f explicitly.
 
@@ -3245,7 +3245,7 @@
 
 **Remember:** Moving derivatives onto smooth test functions via ∫u·L\*φ = 0 lets functional analysis prove existence first.
 
-*Makes the theorem clean to state or prove.* Rank \#15. MSC 35D30 (Weak solutions to PDEs), 35J05, 31B05. arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#254. MSC 35D30 (Weak solutions to PDEs), 35J05, 31B05. arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A weak solution of Lu = 0 is a locally integrable u with ∫u·L\*φ = 0 for every smooth compactly supported φ, where L\* is the formal adjoint obtained by integrating by parts. All derivatives sit on φ, so u needs none.
 
@@ -3263,7 +3263,7 @@
 
 **Remember:** Testing ∫∇u·∇v = ∫fv over H¹₀(Ω) makes −Δu = f an inner-product identity solved directly by Riesz–Lax–Milgram.
 
-*Makes the theorem clean to state or prove.* Rank \#73. MSC 35D30 (Weak solutions to PDEs), 35J25, 46E35. arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#3232. MSC 35D30 (Weak solutions to PDEs), 35J25, 46E35. arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A weak Dirichlet solution of −Δu = f on a bounded domain Ω is a u in H¹₀(Ω), the H¹ closure of smooth compactly supported functions, with ∫Ω ∇u·∇v = ∫Ω fv for every v in H¹₀(Ω). The unknown and the tests lie in one Hilbert space, where the left side is a bounded bilinear form.
 
@@ -3281,7 +3281,7 @@
 
 **Remember:** Testing F ≤ 0 on smooth φ touching u from above and F ≥ 0 from below passes derivatives off nonsmooth u.
 
-*Rules out counterexamples.* Rank \#97. MSC 35D40 (Viscosity solutions to PDEs), 35F21, 35J60. arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
+*Rules out counterexamples.* Rank \#708. MSC 35D40 (Viscosity solutions to PDEs), 35F21, 35J60. arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A continuous u is a viscosity solution of F(x,u,Du,D²u) = 0 when smooth functions touching it stand in for its derivatives. Each C² function φ touching u from above at x must give F(x,u(x),Dφ(x),D²φ(x)) ≤ 0, and each one touching from below must give the reverse inequality.
 
@@ -3301,7 +3301,7 @@
 
 **Remember:** Requiring weak derivatives up to the PDE's order in W<sup>k,p</sup> lets Lu = f hold almost everywhere for any L<sup>p</sup> forcing.
 
-*Makes the theorem clean to state or prove.* Rank \#1139. MSC 35D35 (Strong solutions to PDEs), 46E35, 35J25. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#517. MSC 35D35 (Strong solutions to PDEs), 46E35, 35J25. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A strong solution of an m-th order PDE Lu = f on Ω is a function in the Sobolev space W<sup>m,p</sup>(Ω) whose weak derivatives up to order m exist in L<sup>p</sup> and satisfy Lu(x) = f(x) pointwise almost everywhere.
 
@@ -3319,7 +3319,7 @@
 
 **Remember:** Leaving boundary values free in ∫(∇u·∇v + uv) = ∫fv for all v ∈ H¹(Ω) enforces ∂ₙu = 0 as a natural condition.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#5647. MSC 35D30 (Weak solutions to PDEs), 35J25. arXiv math.AP. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#6434. MSC 35D30 (Weak solutions to PDEs), 35J25. arXiv math.AP. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A weak Neumann solution of −Δu + u = f is a u in H¹(Ω) that satisfies ∫∇u·∇v + ∫uv = ∫fv. This identity must hold for all v in H¹(Ω). The tests need not vanish on the boundary, so the identity also sees boundary terms.
 
@@ -3335,7 +3335,7 @@
 
 **Remember:** Monotonicity F(X) ≥ F(Y) for Y ≥ X aligns smooth Hessian bounds so every C² solution is a viscosity solution.
 
-*Rules out counterexamples.* Rank \#5660. MSC 35D40 (Viscosity solutions to PDEs), 35J70. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#2942. MSC 35D40 (Viscosity solutions to PDEs), 35J70. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An equation F(x, u, Du, D²u) = 0 is degenerate elliptic when F(x, r, p, X) ≥ F(x, r, p, Y) whenever Y − X is positive semidefinite. So −Δu = 0 qualifies, but Δu = 0 written as F = tr X does not. A viscosity subsolution u gives F ≤ 0 at the derivatives of every C² function φ touching it from above; a supersolution uses φ below and ≥ 0.
 
@@ -3353,7 +3353,7 @@
 
 **Remember:** When ⟨Tu − Tv, u − v⟩ ≥ 0 on a reflexive Banach space, Minty–Browder solves nonlinear −div(\|∇u\|ᵖ⁻²∇u) = f.
 
-*Makes the theorem clean to state or prove.* Rank \#6585. MSC 35D30 (Weak solutions to PDEs), 35J92, 47H05. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#10483. MSC 35D30 (Weak solutions to PDEs), 35J92, 47H05. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A map T from a reflexive Banach space X to its dual is monotone if ⟨T(u) − T(v), u − v⟩ ≥ 0 always. Minty's trick uses this to identify the weak limit of T(uₖ) when uₖ converges only weakly.
 
@@ -3372,7 +3372,7 @@
 
 **Remember:** Coercivity a(u,u) ≥ c‖u‖² ignores skew-symmetric drift, letting Lax–Milgram solve −Δu + b·∇u = f.
 
-*Makes the theorem clean to state or prove.* Rank \#8705. MSC 35D30 (Weak solutions to PDEs), 35J25. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#13073. MSC 35D30 (Weak solutions to PDEs), 35J25. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A bilinear form a on a Hilbert space V is coercive if a(u, u) ≥ c‖u‖² for a fixed c &gt; 0 and all u. The quantity a(u, u) sees only the symmetric part of a, so a skew-symmetric part does not affect coercivity.
 
@@ -3388,7 +3388,7 @@
 
 **Remember:** Taking joint limsup and liminf of u\_ε(y) as (ε, y) → (0, x) passes monotone numerical schemes to viscosity limits.
 
-*True by definition.* Rank \#11168. MSC 35D40 (Viscosity solutions to PDEs), 35B30. arXiv math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#11179. MSC 35D40 (Viscosity solutions to PDEs), 35B30. arXiv math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** For functions uε on Ω, the upper half-relaxed limit at x is limsup uε(y) as ε → 0 and y → x together, and the lower one uses liminf. A viscosity subsolution of an equation F = 0 satisfies F ≤ 0 at each smooth test function that touches it from above. A viscosity supersolution satisfies F ≥ 0 at each smooth test function that touches it from below.
 
@@ -3406,7 +3406,7 @@
 
 **Remember:** A distribution solving P(∂)E = δ exists for every nonzero P(∂), turning Pu = f into the convolution u = E \* f.
 
-*Makes the theorem clean to state or prove.* Rank \#102. MSC 35E05 (Fundamental solutions to PDEs and systems of PDEs with constant coefficients), 46F10, 47F05. arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#2958. MSC 35E05 (Fundamental solutions to PDEs and systems of PDEs with constant coefficients), 46F10, 47F05. arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A fundamental solution of a constant-coefficient differential operator P(∂) on ℝⁿ is a distribution E with P(∂)E = δ₀. Here δ₀ is the point source, the distribution that sends each smooth compactly supported test function φ to φ(0).
 
@@ -3426,7 +3426,7 @@
 
 **Remember:** A distribution lies in convex K iff its Fourier–Laplace transform is entire of exponential type H<sub>K</sub>(Im ζ).
 
-*True by definition.* Rank \#856. MSC 35E10 (Convexity properties of solutions to PDEs with constant coefficients), 35E20, 46F10. arXiv math.AP, math.CV. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#3317. MSC 35E10 (Convexity properties of solutions to PDEs with constant coefficients), 35E20, 46F10. arXiv math.AP, math.CV. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a compact convex set K ⊂ ℝⁿ with support function H<sub>K</sub>(η) = sup<sub>x ∈ K</sub> x · η, an entire function F(ζ) on ℂⁿ has exponential type H<sub>K</sub> (tempered on ℝⁿ) when \|F(ζ)\| ≤ C(1 + \|ζ\|)<sup>N</sup> exp(H<sub>K</sub>(Im ζ)).
 
@@ -3444,7 +3444,7 @@
 
 **Remember:** Deforming the Fourier integral of 1/P(ξ) onto complex circles avoiding P = 0 builds a fundamental solution for every P(D).
 
-*Makes the theorem clean to state or prove.* Rank \#1150. MSC 35E05 (Fundamental solutions to PDEs and systems of PDEs with constant coefficients), 46F10. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#5331. MSC 35E05 (Fundamental solutions to PDEs and systems of PDEs with constant coefficients), 46F10. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For any nonzero polynomial P(ξ) of degree m, Hörmander's staircase shifts the Fourier inversion integral of 1/P(ξ) locally into ℂⁿ onto bounded complex contours where \|P(ξ + ζ)\| is bounded below uniformly.
 
@@ -3462,7 +3462,7 @@
 
 **Remember:** Smooth Cauchy well-posedness on x·N = 0 characterizes hyperbolicity algebraically via bounded roots of P(ξ + τN).
 
-*True by definition.* Rank \#2075. MSC 35E15 (Initial value problems for PDEs and systems of PDEs with constant coefficients), 35L25. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#6815. MSC 35E15 (Initial value problems for PDEs and systems of PDEs with constant coefficients), 35L25. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A constant-coefficient operator P(D) of order m is hyperbolic with respect to a noncharacteristic direction N if its Cauchy problem on {x · N = 0} is well-posed for arbitrary C<sup>∞</sup> initial data, equivalently if all roots τ of P(ξ + τN) = 0 have bounded imaginary part for real ξ.
 
@@ -3480,7 +3480,7 @@
 
 **Remember:** Passing to exponential-type Fourier transforms proves ch supp(u ∗ v) = ch supp(u) + ch supp(v), blocking hidden cancellation.
 
-*Rules out counterexamples.* Rank \#4684. MSC 35E10 (Convexity properties of solutions to PDEs with constant coefficients), 35E05, 46F10. arXiv math.AP, math.CV. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Rules out counterexamples.* Rank \#10688. MSC 35E10 (Convexity properties of solutions to PDEs with constant coefficients), 35E05, 46F10. arXiv math.AP, math.CV. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For compactly supported distributions u, v ∈ E′(ℝⁿ), ch supp(u) denotes the closed convex hull of the support of u, whose support function is the exponential indicator of û(ζ).
 
@@ -3498,7 +3498,7 @@
 
 **Remember:** Finite sums of q(x)e<sup>ζ·x</sup> solving P(D)u = 0 are dense in all smooth solutions on every convex set (Malgrange's theorem).
 
-*Makes the theorem clean to state or prove.* Rank \#6595. MSC 35E20 (General theory of PDEs and systems of PDEs with constant coefficients), 35E10. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#4517. MSC 35E20 (General theory of PDEs and systems of PDEs with constant coefficients), 35E10. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** An exponential-polynomial solution of a constant-coefficient PDE P(D)u = 0 is a function of the form q(x) exp(ζ · x) where q is a polynomial and ζ ∈ ℂⁿ lies on the characteristic zero variety {P(ζ) = 0} (with multiplicity matching deg q).
 
@@ -3516,7 +3516,7 @@
 
 **Remember:** Inf-convolution inf<sub>y</sub> {g(y) + t L((x − y)/t)} gives the unique global viscosity solution of uₜ + H(∇u) = 0.
 
-*True by definition.* Rank \#1161. MSC 35F21 (Hamilton-Jacobi equations), 35D40, 49L25. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#4449. MSC 35F21 (Hamilton-Jacobi equations), 35D40, 49L25. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a convex coercive Hamiltonian H with Legendre transform L and initial data g, the Hopf–Lax formula defines u(x, t) = inf<sub>y</sub> {g(y) + t L((x − y)/t)}; for H(p) = ½\|p\|², this is the Moreau envelope of g.
 
@@ -3535,7 +3535,7 @@
 
 **Remember:** A complete solution S(q, P, t) of ∂ₜS + H(q, ∂<sub>q</sub> S) = 0 generates a canonical transform whose new Hamiltonian is zero.
 
-*True by definition.* Rank \#1593. MSC 35F21 (Hamilton-Jacobi equations), 70H20, 37J35. arXiv math.AP, math.SG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1922. MSC 35F21 (Hamilton-Jacobi equations), 70H20, 37J35. arXiv math.AP, math.SG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A type-2 generating function S(q, P, t) defines a canonical transformation (q, p) ↔︎ (Q, P) via p = ∂S/∂q and Q = ∂S/∂P, shifting the Hamiltonian to K = H + ∂S/∂t. Hamilton's principal function S solves ∂ₜS + H(q, ∂<sub>q</sub> S, t) = 0.
 
@@ -3553,7 +3553,7 @@
 
 **Remember:** Two-state jump data U<sub>L</sub>, U<sub>R</sub> yield self-similar shock and rarefaction fans that assemble general nonlinear IVPs.
 
-*True by definition.* Rank \#1609. MSC 35F55 (Initial value problems for systems of nonlinear first-order PDEs), 35L65, 35L67. arXiv math.AP. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#3034. MSC 35F55 (Initial value problems for systems of nonlinear first-order PDEs), 35L65, 35L67. arXiv math.AP. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Riemann problem for a 1D hyperbolic system Uₜ + F(U)ₓ = 0 is the initial value problem with piecewise-constant data U(x, 0) = U<sub>L</sub> for x &lt; 0 and U<sub>R</sub> for x &gt; 0. Because the data and PDE are invariant under (x, t) ↦ (λx, λt), one seeks self-similar solutions U(x/t).
 
@@ -3571,7 +3571,7 @@
 
 **Remember:** Adding εΔu smooths nonlinear first-order shocks, and letting ε → 0 automatically satisfies viscosity and entropy selection.
 
-*True by definition.* Rank \#2087. MSC 35F25 (Initial value problems for nonlinear first-order PDEs), 35F21, 35D40. arXiv math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#7396. MSC 35F25 (Initial value problems for nonlinear first-order PDEs), 35F21, 35D40. arXiv math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The vanishing viscosity method regularizes a nonlinear first-order initial value problem ∂ₜu + H(Du) = 0 (or ∂ₜu + f(u)ₓ = 0) by adding diffusion εΔu with ε &gt; 0 and passing to the limit u = lim<sub>ε→0</sub> u<sup>ε</sup>.
 
@@ -3589,7 +3589,7 @@
 
 **Remember:** Requiring ‖μ‖∞ &lt; 1 in ∂̄w = μ∂w keeps μS a contraction on Lᵖ, solving the Beltrami system globally by Neumann series.
 
-*Rules out counterexamples.* Rank \#2096. MSC 35F35 (Systems of linear first-order PDEs), 30C62, 35J46. arXiv math.AP, math.CV. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#2108. MSC 35F35 (Systems of linear first-order PDEs), 30C62, 35J46. arXiv math.AP, math.CV. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The Beltrami equation ∂̄w = μ ∂w is a linear first-order planar elliptic system determined by a measurable coefficient μ ∈ L∞(ℂ) satisfying uniform ellipticity ‖μ‖∞ ≤ k &lt; 1.
 
@@ -3607,7 +3607,7 @@
 
 **Remember:** Factoring a jump multiplier G = G₊ z<sup>κ</sup> G₋ turns holomorphic boundary jump systems into an explicit Fredholm index κ.
 
-*True by definition.* Rank \#2797. MSC 35F45 (Boundary value problems for systems of linear first-order PDEs), 30E25, 45E05. arXiv math.AP, math.CV. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#7726. MSC 35F45 (Boundary value problems for systems of linear first-order PDEs), 30E25, 45E05. arXiv math.AP, math.CV. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A Riemann–Hilbert boundary value problem asks for a holomorphic function M on ℂ \\ Σ with prescribed jump M₊ = G M₋ across an oriented contour Σ. In the scalar case, the winding number κ = (1/2π) Δ\_Σ arg G defines its Birkhoff–Wiener–Hopf factorization index.
 
@@ -3625,7 +3625,7 @@
 
 **Remember:** Changing variables to v = Dη(U) for a strictly convex entropy η symmetrizes ∂ₜU + ∇·F(U) = 0, giving local smooth existence.
 
-*True by definition.* Rank \#2812. MSC 35F50 (Systems of nonlinear first-order PDEs), 35L65, 35L45. arXiv math.AP. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#899. MSC 35F50 (Systems of nonlinear first-order PDEs), 35L65, 35L45. arXiv math.AP. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A strictly convex function η(U) with flux q(U) is an entropy–entropy flux pair for ∂ₜU + ∑ ∂ⱼ Fⱼ(U) = 0 when Dqⱼ = Dη · DFⱼ. The gradient v = Dη(U) defines the Godunov entropy variables.
 
@@ -3643,7 +3643,7 @@
 
 **Remember:** Defining upper and lower values over nonanticipating strategies makes Isaacs's minimax PDE characterize zero-sum games.
 
-*True by definition.* Rank \#4697. MSC 35F21 (Hamilton-Jacobi equations), 49N70, 91A23. arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#2371. MSC 35F21 (Hamilton-Jacobi equations), 49N70, 91A23. arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In a two-player zero-sum differential game, the lower value V⁻ takes the infimum over Player 1's nonanticipating strategies of the supremum over Player 2's controls, and the upper value V⁺ reverses the order. Isaacs's condition asks that min<sub>a</sub> max<sub>b</sub> and max<sub>b</sub> min<sub>a</sub> of the Hamiltonian agree.
 
@@ -3661,7 +3661,7 @@
 
 **Remember:** Bounding ‖(sI − P(iξ))⁻¹‖ ≤ C/Re s uniformly constructs a symmetrizer and characterizes L² well-posed first-order IVPs.
 
-*Makes the theorem clean to state or prove.* Rank \#4711. MSC 35F40 (Initial value problems for systems of linear first-order PDEs), 35L45, 15A60. arXiv math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#10931. MSC 35F40 (Initial value problems for systems of linear first-order PDEs), 35L45, 15A60. arXiv math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a constant-coefficient linear first-order system ∂ₜu = ∑ Aⱼ ∂ⱼu with symbol P(iξ) = i ∑ ξⱼ Aⱼ, the Kreiss resolvent condition requires ‖(sI − P(iξ))⁻¹‖ ≤ C / Re s for all Re s &gt; 0 and ξ ∈ ℝⁿ.
 
@@ -3679,7 +3679,7 @@
 
 **Remember:** Treating p = du as an independent cotangent variable turns fully nonlinear F(u, q, du) = 0 into closed ODEs for (q, u, p).
 
-*Makes the theorem clean to state or prove.* Rank \#5673. MSC 35F20 (Nonlinear first-order PDEs), 53D10, 35A30. arXiv math.AP, math.SG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#10296. MSC 35F20 (Nonlinear first-order PDEs), 53D10, 35A30. arXiv math.AP, math.SG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A fully nonlinear first-order PDE F(u, q, du) = 0 is a Monge equation defined by a smooth hypersurface {F = 0} inside the 1-jet space ℝ × T\*M. A characteristic strip is a curve (q(s), u(s), p(s)) solving Charpit's ODEs q′ = F<sub>p</sub>, p′ = −F<sub>q</sub> − p F<sub>u</sub>, u′ = p·F<sub>p</sub>.
 
@@ -3697,7 +3697,7 @@
 
 **Remember:** The eikonal Dirichlet BVP \|∇u\| = n(x), u\|∂Ω = g has a viscosity solution iff g(x) − g(y) ≤ dₙ(x, y) for all boundary x, y.
 
-*Rules out counterexamples.* Rank \#5694. MSC 35F30 (Boundary value problems for nonlinear first-order PDEs), 35D40, 53C60. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#10987. MSC 35F30 (Boundary value problems for nonlinear first-order PDEs), 35D40, 53C60. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a positive refractive index n(x) on Ω, the optical length of a curve γ is ∫ n(γ(s)) \|γ′(s)\| ds, and its infimum over curves in Ω defines the optical distance dₙ(x, y). Boundary data g are compatible when g(x) − g(y) ≤ dₙ(x, y) on ∂Ω.
 
@@ -3715,7 +3715,7 @@
 
 **Remember:** Defining μₜ = (Φₜ)\#μ₀ via the flow map Φₜ automatically yields a weak measure solution of ∂ₜμ + ∇·(vμ) = 0.
 
-*True by definition.* Rank \#6609. MSC 35F05 (Linear first-order PDEs), 28A33, 35D30. arXiv math.AP. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#5763. MSC 35F05 (Linear first-order PDEs), 28A33, 35D30. arXiv math.AP. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Given a flow map Φₜ generated by a velocity field v and an initial Radon measure μ₀, the pushforward measure μₜ = (Φₜ)\#μ₀ is defined by ∫ φ dμₜ = ∫ φ(Φₜ(x)) dμ₀(x) for every continuous test function φ.
 
@@ -3733,7 +3733,7 @@
 
 **Remember:** Prescribing u only on the inflow part Γ₋ = {b·ν &lt; 0} of ∂Ω makes steady transport b·∇u + cu = f coercive in L².
 
-*Rules out counterexamples.* Rank \#6622. MSC 35F15 (Boundary value problems for linear first-order PDEs), 35D30. arXiv math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#8394. MSC 35F15 (Boundary value problems for linear first-order PDEs), 35D30. arXiv math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For steady linear advection-reaction b·∇u + cu = f on a bounded domain Ω with outward normal ν, the inflow boundary is Γ₋ = {x ∈ ∂Ω : b(x)·ν(x) &lt; 0} and the outflow boundary is Γ₊ = {x ∈ ∂Ω : b(x)·ν(x) &gt; 0}. Data are prescribed solely on Γ₋.
 
@@ -3751,7 +3751,7 @@
 
 **Remember:** Taking u = sup{v : subsolution ≤ g} produces the unique viscosity solution of H(x, u, Du) = 0 whenever comparison holds.
 
-*True by definition.* Rank \#6633. MSC 35F30 (Boundary value problems for nonlinear first-order PDEs), 35D40. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#12812. MSC 35F30 (Boundary value problems for nonlinear first-order PDEs), 35D40. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Given a subsolution u₋ and supersolution u₊ of a first-order BVP H(x, u, Du) = 0 in Ω, Ishii's Perron method defines u(x) = sup {v(x) : v is a viscosity subsolution with u₋ ≤ v ≤ u₊}.
 
@@ -3769,7 +3769,7 @@
 
 **Remember:** Splitting transformed symbols into upper- and lower-half-plane analytic factors isolates incoming waves in half-space IBVPs.
 
-*True by definition.* Rank \#6648. MSC 35F46 (Initial-boundary value problems for systems of linear first-order PDEs), 45E10, 35C15. arXiv math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#9314. MSC 35F46 (Initial-boundary value problems for systems of linear first-order PDEs), 45E10, 35C15. arXiv math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Wiener–Hopf method applies Fourier–Laplace transforms to a linear half-space PDE and decomposes the algebraic relation in a complex strip into functions Ξ₊ and Ψ₋ analytic in overlapping upper and lower half-planes.
 
@@ -3787,7 +3787,7 @@
 
 **Remember:** Allowing boundary traces reachable from datum U<sub>b</sub> by nonnegative-speed waves yields well-posed nonlinear hyperbolic IBVPs.
 
-*Rules out counterexamples.* Rank \#6658. MSC 35F61 (Initial-boundary value problems for systems of nonlinear first-order PDEs), 35L65, 35L67. arXiv math.AP. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Rules out counterexamples.* Rank \#7915. MSC 35F61 (Initial-boundary value problems for systems of nonlinear first-order PDEs), 35L65, 35L67. arXiv math.AP. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For a 1D nonlinear conservation law system Uₜ + F(U)ₓ = 0 on x &gt; 0 with boundary datum U<sub>b</sub>, the Dubois–LeFloch admissible boundary set consists of all states U₊ that arise at x = 0⁺ from solving a Riemann problem with left state U<sub>b</sub> and some right state.
 
@@ -3805,7 +3805,7 @@
 
 **Remember:** For convex initial data g and any continuous H, taking the double Legendre dual (g\* + tH)\* solves ∂ₜu + H(Du) = 0.
 
-*True by definition.* Rank \#7748. MSC 35F25 (Initial value problems for nonlinear first-order PDEs), 35F21, 49L25. arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#10069. MSC 35F25 (Initial value problems for nonlinear first-order PDEs), 35F21, 49L25. arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Hopf's formula defines u(x, t) = sup<sub>p</sub> (p·x − g\*(p) − t H(p)) = (g\* + t H)\*(x), where g\* is the Legendre–Fenchel transform of the convex initial datum g. Unlike Hopf–Lax, it needs no convexity of H.
 
@@ -3823,7 +3823,7 @@
 
 **Remember:** Stopping optimal control paths at the first exit time τ from Ω yields the viscosity solution of the Dirichlet HJ IBVP.
 
-*True by definition.* Rank \#7761. MSC 35F31 (Initial-boundary value problems for nonlinear first-order PDEs), 49L25, 35F21. arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#1552. MSC 35F31 (Initial-boundary value problems for nonlinear first-order PDEs), 49L25, 35F21. arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a bounded domain Ω, the exit-time value function minimizes running cost up to min(t, τ) plus boundary cost g on ∂Ω if the trajectory exits at τ ≤ t, or initial cost u₀ if it stays inside Ω up to time t.
 
@@ -3841,7 +3841,7 @@
 
 **Remember:** Choosing a maximal boundary subspace M where ⟨A\_ν u, u⟩ ≥ 0 turns symmetric first-order IBVPs into L² contraction semigroups.
 
-*True by definition.* Rank \#7775. MSC 35F46 (Initial-boundary value problems for systems of linear first-order PDEs), 35L50, 47D06. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#11056. MSC 35F46 (Initial-boundary value problems for systems of linear first-order PDEs), 35L50, 47D06. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** For a symmetric first-order system ∂ₜu + ∑ Aⱼ ∂ⱼu = 0 on Ω with boundary matrix A\_ν = ∑ νⱼ Aⱼ, a boundary subspace M(x) ⊂ ℝᵐ is maximally dissipative (nonnegative) if ⟨A\_ν u, u⟩ ≥ 0 on M and M is maximal with this property.
 
@@ -3859,7 +3859,7 @@
 
 **Remember:** Holding all but one Riemann invariant constant makes characteristics straight and reduces a system to one ODE.
 
-*True by definition.* Rank \#7788. MSC 35F50 (Systems of nonlinear first-order PDEs), 35L65, 76N30. arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#5900. MSC 35F50 (Systems of nonlinear first-order PDEs), 35L65, 76N30. arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A simple wave for a nonlinear first-order hyperbolic system Uₜ + A(U) Uₓ = 0 is a solution whose values trace a single integral curve of an eigenvector field r<sub>k</sub>(U) in state space, so all other Riemann invariants stay constant.
 
@@ -3877,7 +3877,7 @@
 
 **Remember:** Relaxing u = g on ∂Ω to min(H, u − g) ≤ 0 ≤ max(H, u − g) resolves outgoing characteristics in nonlinear first-order IBVPs.
 
-*Rules out counterexamples.* Rank \#8718. MSC 35F31 (Initial-boundary value problems for nonlinear first-order PDEs), 35D40, 35F30. arXiv math.AP. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#12600. MSC 35F31 (Initial-boundary value problems for nonlinear first-order PDEs), 35D40, 35F30. arXiv math.AP. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A function u satisfies the Dirichlet condition u = g on ∂Ω in the viscosity sense for ∂ₜu + H(x, Du) = 0 when either the boundary equality holds or the PDE inequality holds on ∂Ω: min(∂ₜu + H, u − g) ≤ 0 and max(∂ₜu + H, u − g) ≥ 0.
 
@@ -3895,7 +3895,7 @@
 
 **Remember:** Incoming eigenvalues of the normal flux Jacobian fix the exact number of boundary data for steady Euler BVPs.
 
-*Rules out counterexamples.* Rank \#8735. MSC 35F60 (Boundary value problems for systems of nonlinear first-order PDEs), 76N10, 35Q31. arXiv math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#8715. MSC 35F60 (Boundary value problems for systems of nonlinear first-order PDEs), 76N10, 35Q31. arXiv math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a steady nonlinear first-order system ∑ ∂ⱼ Fⱼ(U) = 0 such as compressible Euler flow, linearizing around a boundary state yields the normal flux Jacobian A\_ν(U) = ∑ νⱼ DFⱼ(U). Its eigenvalue signs separate subsonic (mixed signs) from supersonic (all one sign) boundary regimes.
 
@@ -3913,7 +3913,7 @@
 
 **Remember:** Integrating vLu − uL\*v swaps inflow and outflow boundaries, defining weak transport BVPs by duality.
 
-*True by definition.* Rank \#9471. MSC 35F15 (Boundary value problems for linear first-order PDEs), 35A01. arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#8657. MSC 35F15 (Boundary value problems for linear first-order PDEs), 35A01. arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** For a linear first-order operator Lu = b·∇u + cu, its formal adjoint is L\*v = −∇·(bv) + cv, linked by Lagrange's identity vLu − uL\*v = ∇·(buv). Homogeneous adjoint data are placed on the outflow boundary Γ₊.
 
@@ -3931,7 +3931,7 @@
 
 **Remember:** Volume-preserving flow Φₜ pulls back u₀ along paths via uₜ(Φₜ(x)) = u₀(x), so every integral ∫G(uₜ) stays invariant.
 
-*True by definition.* Rank \#10678. MSC 35F05 (Linear first-order PDEs). arXiv math.AP. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#11725. MSC 35F05 (Linear first-order PDEs). arXiv math.AP. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Transport by an invertible volume-preserving flow Φₜ carries each value of the initial scalar u₀ along its path: uₜ(Φₜ(x)) = u₀(x) for almost every starting point x.
 
@@ -3949,7 +3949,7 @@
 
 **Remember:** Bounding inf<sub>q</sub> sup<sub>v</sub> (q, div v)/(‖q‖ ‖v‖) ≥ β &gt; 0 recovers pressure uniquely and stabilizes Stokes saddle-point BVPs.
 
-*Makes the theorem clean to state or prove.* Rank \#863. MSC 35G45 (Boundary value problems for systems of linear higher-order PDEs), 35Q35, 65N30. arXiv math.AP, math.NA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#4294. MSC 35G45 (Boundary value problems for systems of linear higher-order PDEs), 35Q35, 65N30. arXiv math.AP, math.NA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** For the mixed weak formulation of the Stokes BVP (−Δu + ∇p = f, div u = 0), the Ladyzhenskaya–Babuška–Brezzi (LBB) inf–sup condition states that inf<sub>q ∈ L²₀</sub> sup<sub>v ∈ H¹₀</sub> (∫ q div v) / (‖q‖<sub>L²</sub> ‖v‖<sub>H¹</sub>) ≥ β &gt; 0.
 
@@ -3967,7 +3967,7 @@
 
 **Remember:** Boundary symbols independent modulo the stable factor M⁺(ξ′, τ) characterize coercive order-2m elliptic BVPs.
 
-*Makes the theorem clean to state or prove.* Rank \#1169. MSC 35G15 (Boundary value problems for linear higher-order PDEs), 35J40, 35B45. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#5214. MSC 35G15 (Boundary value problems for linear higher-order PDEs), 35J40, 35B45. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** For an order-2m properly elliptic operator L and m boundary operators B₁, …, B<sub>m</sub> on ∂Ω, the Lopatinskii–Shapiro (complementing) condition requires the frozen boundary symbols b<sub>j</sub>(ξ′, τ) to be linearly independent modulo the polynomial M⁺(ξ′, τ) formed by the m roots of p<sub>2m</sub>(ξ′, τ) = 0 in the upper half-plane.
 
@@ -3985,7 +3985,7 @@
 
 **Remember:** Bounding ‖∇u‖<sub>L²</sub> ≤ C(‖sym(∇u)‖<sub>L²</sub> + ‖u‖<sub>L²</sub>) makes Lamé's linear elasticity BVP coercive on H¹ for Lax–Milgram.
 
-*Makes the theorem clean to state or prove.* Rank \#1177. MSC 35G45 (Boundary value problems for systems of linear higher-order PDEs), 74B05, 35J57. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#1868. MSC 35G45 (Boundary value problems for systems of linear higher-order PDEs), 74B05, 35J57. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The linearized strain tensor is the symmetric gradient ε(u) = ½(∇u + (∇u)ᵀ). Korn's inequality bounds the full gradient norm ‖∇u‖<sub>L²(Ω)</sub> by C(‖ε(u)‖<sub>L²(Ω)</sub> + ‖u‖<sub>L²(Ω)</sub>) on any Lipschitz domain Ω, and by C‖ε(u)‖<sub>L²(Ω)</sub> when u vanishes on a boundary piece of positive measure.
 
@@ -4003,7 +4003,7 @@
 
 **Remember:** Putting boundary data into D(A) and bounding ‖(λ − A)⁻¹‖ ≤ 1/λ turns higher-order linear IBVPs into semigroups.
 
-*Makes the theorem clean to state or prove.* Rank \#2107. MSC 35G16 (Initial-boundary value problems for linear higher-order PDEs), 47D06, 35K35. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#6165. MSC 35G16 (Initial-boundary value problems for linear higher-order PDEs), 47D06, 35K35. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a linear higher-order evolution IBVP ∂ₜu = Au on Ω, the operator domain D(A) incorporates both Sobolev regularity and homogeneous boundary conditions. The Hille–Yosida condition requires A to be closed, densely defined, and satisfy ‖(λI − A)⁻¹‖ ≤ 1/λ for all λ &gt; 0.
 
@@ -4021,7 +4021,7 @@
 
 **Remember:** Assigning equation weights sᵢ and unknown weights tⱼ with ord Lᵢⱼ ≤ sᵢ + tⱼ makes mixed-order systems like Stokes elliptic.
 
-*Makes the theorem clean to state or prove.* Rank \#2115. MSC 35G35 (Systems of linear higher-order PDEs), 35J48, 35Q35. arXiv math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#8602. MSC 35G35 (Systems of linear higher-order PDEs), 35J48, 35Q35. arXiv math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A linear PDE system ∑ L<sub>ij</sub>(x, ∂) u<sub>j</sub> = f<sub>i</sub> is Douglis–Nirenberg elliptic if integer weights s<sub>i</sub>, t<sub>j</sub> satisfy ord L<sub>ij</sub> ≤ s<sub>i</sub> + t<sub>j</sub> and the determinant of the weighted principal matrix (L'<sub>ij</sub>(x, ξ)) is nonzero for all ξ ≠ 0.
 
@@ -4039,7 +4039,7 @@
 
 **Remember:** Confining σ(A) to a sector with ‖(λ − A)⁻¹‖ ≤ M/\|λ\| makes e<sup>tA</sup> analytic and instantly smooths initial data.
 
-*Makes the theorem clean to state or prove.* Rank \#2820. MSC 35G10 (Initial value problems for linear higher-order PDEs), 47D06, 35K30. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#6934. MSC 35G10 (Initial value problems for linear higher-order PDEs), 47D06, 35K30. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A closed densely defined operator A on a Banach space is sectorial if its spectrum lies in a closed sector \|arg(−λ)\| ≤ ω &lt; π/2 and its resolvent satisfies ‖(λI − A)⁻¹‖ ≤ M/\|λ\| outside every slightly larger sector.
 
@@ -4057,7 +4057,7 @@
 
 **Remember:** Positivity A<sub>ij</sub><sup>αβ</sup> ξᵢξⱼ η\_αη\_β ≥ c\|ξ\|²\|η\|² on rank-one matrices still yields Gårding's inequality.
 
-*Rules out counterexamples.* Rank \#2834. MSC 35G35 (Systems of linear higher-order PDEs), 35J47, 74B05. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#7239. MSC 35G35 (Systems of linear higher-order PDEs), 35J47, 74B05. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A second-order linear system −∂i(A{ij}<sup>αβ</sup>(x) ∂<sub>j</sub> u\_β) = f\_α satisfies the Legendre–Hadamard (strong ellipticity) condition if ∑ A<sub>ij</sub><sup>αβ</sup> ξ<sub>i</sub> ξ<sub>j</sub> η\_α η\_β ≥ c \|ξ\|² \|η\|² for all vectors ξ ∈ ℝⁿ and η ∈ ℝᵐ.
 
@@ -4075,7 +4075,7 @@
 
 **Remember:** Pairing deflection w with Airy stress Φ makes the Monge–Ampère bracket \[w, Φ\] weakly continuous in H²₀.
 
-*True by definition.* Rank \#2844. MSC 35G60 (Boundary value problems for systems of nonlinear higher-order PDEs), 74K20, 35J60. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#7365. MSC 35G60 (Boundary value problems for systems of nonlinear higher-order PDEs), 74K20, 35J60. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Föppl–von Kármán system couples two fourth-order PDEs on a planar plate Ω: Δ²w = \[w, Φ\] + f and Δ²Φ = −½\[w, w\], where \[u, v\] = u<sub>xx</sub>v<sub>yy</sub> + u<sub>yy</sub>v<sub>xx</sub> − 2u<sub>xy</sub>v<sub>xy</sub> is the symmetric Monge–Ampère bracket.
 
@@ -4093,7 +4093,7 @@
 
 **Remember:** Bounding \|D<sup>α</sup> u\| ≤ C<sup>\|α\|+1</sup>(α!)<sup>σ</sup> tames multiple roots, restoring well-posedness for weakly hyperbolic IVPs.
 
-*Rules out counterexamples.* Rank \#3720. MSC 35G10 (Initial value problems for linear higher-order PDEs), 35L25, 46E10. arXiv math.AP. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#10467. MSC 35G10 (Initial value problems for linear higher-order PDEs), 35L25, 46E10. arXiv math.AP. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** For index σ ≥ 1, the Gevrey class G<sup>σ</sup>(Ω) consists of smooth functions satisfying \|D<sup>α</sup> u(x)\| ≤ C<sup>\|α\|+1</sup> (α!)<sup>σ</sup> locally, interpolating between real-analytic functions (σ = 1) and C∞ while still containing compactly supported bumps for σ &gt; 1.
 
@@ -4111,7 +4111,7 @@
 
 **Remember:** Varying energy under dilations u\_λ(x) = u(λx) exposes the critical Sobolev exponent ruling out BVP solutions.
 
-*True by definition.* Rank \#3727. MSC 35G30 (Boundary value problems for nonlinear higher-order PDEs), 35J35, 35B33. arXiv math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9095. MSC 35G30 (Boundary value problems for nonlinear higher-order PDEs), 35J35, 35B33. arXiv math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Pohozaev–Derrick virial identity tests a nonlinear elliptic or polyharmonic equation (−Δ)<sup>m</sup> u = f(u) against the radial dilation generator x·∇u, comparing how the kinetic integral ∫ \|∇<sup>m</sup> u\|² and potential integral ∫ F(u) scale under x ↦ λx.
 
@@ -4129,7 +4129,7 @@
 
 **Remember:** When inhibitor diffusion D₂ ≫ D₁, a stable homogeneous equilibrium loses stability at finite mode λₖ into patterns.
 
-*Rules out counterexamples.* Rank \#3739. MSC 35G61 (Initial-boundary value problems for systems of nonlinear higher-order PDEs), 35K57, 35B36. arXiv math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Rules out counterexamples.* Rank \#11088. MSC 35G61 (Initial-boundary value problems for systems of nonlinear higher-order PDEs), 35K57, 35B36. arXiv math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** In a two-species reaction–diffusion Neumann IBVP ∂ₜu = DΔu + R(u), Turing (diffusion-driven) instability occurs when the uniform state u\* is stable to homogeneous perturbations (trace J &lt; 0, det J &gt; 0) yet J − λ<sub>k</sub> D acquires a positive eigenvalue for some nonzero Neumann mode λ<sub>k</sub> &gt; 0.
 
@@ -4147,7 +4147,7 @@
 
 **Remember:** Evaluating the spectral global relation at roots of ω(k) = ω(ν) eliminates unknown boundary traces and fixes data counts.
 
-*True by definition.* Rank \#4720. MSC 35G16 (Initial-boundary value problems for linear higher-order PDEs), 35C15, 35G10. arXiv math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#10567. MSC 35G16 (Initial-boundary value problems for linear higher-order PDEs), 35C15, 35G10. arXiv math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a linear constant-coefficient evolution PDE ∂ₜu + ω(−i∂ₓ)u = 0 on the half-line x &gt; 0, Fokas's unified transform derives a global relation coupling the spatial Fourier transform û(k, t) with time-transformed boundary traces at x = 0.
 
@@ -4165,7 +4165,7 @@
 
 **Remember:** In ∂ₜu + u∂ₓu + ∂ₓ²u + ∂ₓ⁴u = 0, fourth-order damping \|k\|⁴ overwhelms unstable \|k\|² modes, giving global bounded solutions.
 
-*True by definition.* Rank \#4737. MSC 35G25 (Initial value problems for nonlinear higher-order PDEs), 35B41, 35Q53. arXiv math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#9139. MSC 35G25 (Initial value problems for nonlinear higher-order PDEs), 35B41, 35Q53. arXiv math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Kuramoto–Sivashinsky equation ∂ₜu + u∂ₓu + ∂ₓ²u + ∂ₓ⁴u = 0 combines Burgers advection with backward-heat instability (+∂ₓ²) and fourth-order hyperviscous damping (+∂ₓ⁴).
 
@@ -4183,7 +4183,7 @@
 
 **Remember:** Rewriting Camassa–Holm in momentum m = (1 − ∂ₓ²)u yields transport mₜ + umₓ + 2uₓm = 0, revealing peakons and wave breaking.
 
-*True by definition.* Rank \#4747. MSC 35G25 (Initial value problems for nonlinear higher-order PDEs), 35Q53, 37K10. arXiv math.AP. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#8199. MSC 35G25 (Initial value problems for nonlinear higher-order PDEs), 35Q53, 37K10. arXiv math.AP. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Applying the Helmholtz operator (1 − ∂ₓ²) to the solution u of the Camassa–Holm equation uₜ − uₓₓₜ + 3uuₓ = 2uₓuₓₓ + uuₓₓₓ defines the momentum density m = u − uₓₓ, which satisfies mₜ + umₓ + 2uₓm = 0.
 
@@ -4201,7 +4201,7 @@
 
 **Remember:** Coupling a smooth order parameter φ to temperature replaces free-boundary tracking with a globally solvable parabolic IBVP.
 
-*True by definition.* Rank \#4762. MSC 35G61 (Initial-boundary value problems for systems of nonlinear higher-order PDEs), 35K55, 80A22. arXiv math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#7305. MSC 35G61 (Initial-boundary value problems for systems of nonlinear higher-order PDEs), 35K55, 80A22. arXiv math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A phase-field system (such as Caginalp's model) replaces a sharp moving phase boundary by a smooth order parameter φ ∈ \[−1, 1\] coupled to temperature θ through a double-well Helmholtz free energy with interfacial width ε &gt; 0.
 
@@ -4219,7 +4219,7 @@
 
 **Remember:** Writing ∂ₜu = −δE/δu for E = ∫ ½\|(1 + Δ)u\|² − ½ru² + ¼u⁴ makes fourth-order pattern dynamics strictly energy-decreasing.
 
-*True by definition.* Rank \#5702. MSC 35G20 (Nonlinear higher-order PDEs), 35B36, 35K58. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#10166. MSC 35G20 (Nonlinear higher-order PDEs), 35B36, 35K58. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Swift–Hohenberg equation ∂ₜu = ru − (1 + Δ)²u − u³ is the L² gradient flow of the fourth-order Lyapunov functional E(u) = ∫ (½((1 + Δ)u)² − ½ru² + ¼u⁴) dx.
 
@@ -4237,7 +4237,7 @@
 
 **Remember:** Choosing G″(h) = h⁻ⁿ makes ∫G(h) nonincreasing for ∂ₜh + (hⁿhₓₓₓ)ₓ = 0, replacing the missing fourth-order maximum principle.
 
-*Makes the theorem clean to state or prove.* Rank \#5723. MSC 35G25 (Initial value problems for nonlinear higher-order PDEs), 35K65, 76A20. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#7492. MSC 35G25 (Initial value problems for nonlinear higher-order PDEs), 35K65, 76A20. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For the degenerate fourth-order thin-film equation ∂ₜh + ∂ₓ(hⁿ ∂ₓ³h) = 0 (n &gt; 0), the Bernis–Friedman entropy is ∫ G(h) dx where G″(h) = h⁻ⁿ blows up as h → 0⁺.
 
@@ -4255,7 +4255,7 @@
 
 **Remember:** Deriving Piola–Kirchhoff stress as P(F) = ∂W/∂F turns nonlinear elastic equilibrium into energy minimization.
 
-*True by definition.* Rank \#5734. MSC 35G50 (Systems of nonlinear higher-order PDEs), 74B20, 49S05. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#7998. MSC 35G50 (Systems of nonlinear higher-order PDEs), 74B20, 49S05. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A hyperelastic (Green elastic) material derives its first Piola–Kirchhoff stress tensor as the gradient P(F) = ∂W(F)/∂F of a frame-indifferent stored strain-energy density W(F).
 
@@ -4273,7 +4273,7 @@
 
 **Remember:** In 2D chemotaxis, logarithmic HLS makes free energy coercive iff mass M &lt; 8π, separating global flow from blow-up.
 
-*Rules out counterexamples.* Rank \#5749. MSC 35G61 (Initial-boundary value problems for systems of nonlinear higher-order PDEs), 35K57, 92C17. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#11593. MSC 35G61 (Initial-boundary value problems for systems of nonlinear higher-order PDEs), 35K57, 92C17. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The parabolic–elliptic Keller–Segel system couples cell-density drift-diffusion ∂ₜρ = Δρ − ∇·(ρ∇c) with chemoattractant production −Δc = ρ, conserving total mass M = ∫ ρ dx and dissipating the free energy F(ρ) = ∫ ρ log ρ − ½ ∫ ρ c.
 
@@ -4291,7 +4291,7 @@
 
 **Remember:** Vanishing of the traction Lopatinskii determinant at real speed c<sub>R</sub> &lt; c<sub>S</sub> produces surface-localized Rayleigh elastic waves.
 
-*True by definition.* Rank \#6667. MSC 35G46 (Initial-boundary value problems for systems of linear higher-order PDEs), 74J15, 35L53. arXiv math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#8155. MSC 35G46 (Initial-boundary value problems for systems of linear higher-order PDEs), 74J15, 35L53. arXiv math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** In a half-space elastic solid with zero boundary traction σν = 0, searching for exponentially decaying P- and S-wave combinations of phase speed c gives the Rayleigh secular equation (2 − c²/c<sub>S</sub>²)² − 4√(1 − c²/c<sub>P</sub>²)√(1 − c²/c<sub>S</sub>²) = 0.
 
@@ -4309,7 +4309,7 @@
 
 **Remember:** Keeping order-ε third-order dispersion in shallow-water systems regularizes shocks into stable solitary waves.
 
-*True by definition.* Rank \#6680. MSC 35G55 (Initial value problems for systems of nonlinear higher-order PDEs), 76B15, 35Q35. arXiv math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#8469. MSC 35G55 (Initial value problems for systems of nonlinear higher-order PDEs), 76B15, 35Q35. arXiv math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Boussinesq water-wave systems couple surface elevation η and horizontal velocity u by adding third-order dispersive terms (such as b u<sub>xxt</sub> or c η<sub>xxx</sub>) to the quasilinear shallow-water equations.
 
@@ -4327,7 +4327,7 @@
 
 **Remember:** Replacing coercivity by inf<sub>u</sub> sup<sub>v</sub> \|B(u, v)\|/(‖u‖‖v‖) ≥ β &gt; 0 gives unique weak solutions in paired spaces.
 
-*Makes the theorem clean to state or prove.* Rank \#7801. MSC 35G15 (Boundary value problems for linear higher-order PDEs), 47A07, 35D30. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#12224. MSC 35G15 (Boundary value problems for linear higher-order PDEs), 47A07, 35D30. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** For a bounded bilinear form B : U × V → ℝ on Hilbert spaces, the Babuška–Lax–Milgram (Nečas) condition requires inf<sub>u≠0</sub> sup<sub>v≠0</sub> \|B(u, v)\|/(‖u‖‖v‖) ≥ β &gt; 0 together with nondegeneracy in V (every nonzero v pairs nontrivially with some u).
 
@@ -4345,7 +4345,7 @@
 
 **Remember:** Replacing uₓₓₓ by −uₓₓₜ makes (1 − ∂ₓ²)⁻¹∂ₓ bounded on H¹, giving immediate global well-posedness via H¹ conservation.
 
-*True by definition.* Rank \#7813. MSC 35G25 (Initial value problems for nonlinear higher-order PDEs), 35Q53. arXiv math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#11343. MSC 35G25 (Initial value problems for nonlinear higher-order PDEs), 35Q53. arXiv math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Benjamin–Bona–Mahony (BBM) equation uₜ + uₓ + uuₓ − uₓₓₜ = 0 replaces the third spatial derivative of KdV with a mixed space-time dispersive term −uₓₓₜ. Inverting 1 − ∂ₓ² turns it into uₜ = −(1 − ∂ₓ²)⁻¹ ∂ₓ(u + ½u²).
 
@@ -4363,7 +4363,7 @@
 
 **Remember:** Compactness of Hᵐ₀(Ω) ↪︎ Lᵖ(Ω) for p &lt; 2n/(n − 2m) lets direct minimization solve nonlinear order-2m Dirichlet BVPs.
 
-*True by definition.* Rank \#7825. MSC 35G30 (Boundary value problems for nonlinear higher-order PDEs), 46E35, 35J35. arXiv math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#11574. MSC 35G30 (Boundary value problems for nonlinear higher-order PDEs), 46E35, 35J35. arXiv math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For integer order m ≥ 1 and bounded Ω ⊂ ℝⁿ, the Rellich–Kondrachov Sobolev embedding Hᵐ₀(Ω) ↪︎ Lᵖ(Ω) is compact whenever 1 ≤ p &lt; 2n/(n − 2m) (or all p &lt; ∞ when 2m ≥ n).
 
@@ -4381,7 +4381,7 @@
 
 **Remember:** Freeing rotation θ from ∇w replaces a fourth-order plate PDE by a coupled H¹ system recovering Kirchhoff as t → 0.
 
-*True by definition.* Rank \#8752. MSC 35G35 (Systems of linear higher-order PDEs), 74K20, 35G45. arXiv math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#10826. MSC 35G35 (Systems of linear higher-order PDEs), 74K20, 35G45. arXiv math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Reissner–Mindlin plate theory relaxes the Kirchhoff normality constraint by introducing an independent rotation vector θ, coupling bending energy in ∇θ with shear penalty t⁻² ∫ \|∇w − θ\|² where t is plate thickness.
 
@@ -4399,7 +4399,7 @@
 
 **Remember:** Prescribing u = ∂\_ν u = 0 on ∂Ω puts Δ²u = f in H²₀(Ω), where minimizing ½∫\|Δu\|² − ∫fu gives a unique solution.
 
-*True by definition.* Rank \#11176. MSC 35G15 (Boundary value problems for linear higher-order PDEs), 35J30, 35J40. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#8493. MSC 35G15 (Boundary value problems for linear higher-order PDEs), 35J30, 35J40. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The biharmonic equation Δ²u = f is a fourth-order elliptic PDE whose clamped boundary condition fixes both u and its normal derivative ∂\_ν u on ∂Ω, placing weak solutions in the Sobolev space H²₀(Ω).
 
@@ -4418,7 +4418,7 @@
 
 **Remember:** When vector fields Xⱼ and their iterated Lie brackets span every tangent space, Σ Xⱼ² + X₀ is hypoelliptic.
 
-*Rules out counterexamples.* Rank \#617. MSC 35H10 (Hypoelliptic equations), 35S05, 60H50. arXiv math.AP, math.PR. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#1568. MSC 35H10 (Hypoelliptic equations), 35S05, 60H50. arXiv math.AP, math.PR. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Smooth vector fields X₁, …, Xₘ₊₁ satisfy Hörmander's condition when they and their repeated Lie brackets span the tangent space at every point. The brackets are \[Xᵢ, Xⱼ\], \[Xᵢ, \[Xⱼ, Xₖ\]\] and so on. An operator D is hypoelliptic when every distribution (generalized function) u with smooth Du is itself smooth.
 
@@ -4439,7 +4439,7 @@
 
 **Remember:** Requiring \|Im ζ\| → ∞ along complex zeros of a(ζ) turns constant-coefficient hypoellipticity into a polynomial test.
 
-*Makes the theorem clean to state or prove.* Rank \#1617. MSC 35H10 (Hypoelliptic equations), 35E20. arXiv math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#4535. MSC 35H10 (Hypoelliptic equations), 35E20. arXiv math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Let a(D) be a constant-coefficient differential operator of order m with polynomial symbol a(ξ). Hörmander's condition says that \|Im ζ\| → ∞ whenever ζ → ∞ within the complex zero set of a. The operator a(D) is hypoelliptic if, on every open set, each distribution u with smooth a(D)u is smooth.
 
@@ -4460,7 +4460,7 @@
 
 **Remember:** With Heisenberg norm ‖(x,y,t)‖ = ((x²+y²)² + t²)¹/⁴, Folland's kernel c‖g‖²⁻ᵟ solves Δ<sub>H</sub> u = δ in homogeneous dimension Q.
 
-*True by definition.* Rank \#1625. MSC 35H20 (Subelliptic equations), 35H10, 22E25. arXiv math.AP, math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#311. MSC 35H20 (Subelliptic equations), 35H10, 22E25. arXiv math.AP, math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** On the Heisenberg group ℍⁿ with horizontal vector fields X<sub>j</sub>, Y<sub>j</sub> spanning \[X<sub>j</sub>, Y<sub>j</sub>\] = T, the sub-Laplacian Δ<sub>H</sub> = ∑ (X<sub>j</sub>² + Y<sub>j</sub>²) is homogeneous of degree 2 under the anisotropic dilations δ<sub>r</sub>(x, y, t) = (rx, ry, r²t), whose Jacobian is r<sup>Q</sup> with homogeneous dimension Q = 2n + 2.
 
@@ -4478,7 +4478,7 @@
 
 **Remember:** Horizontal-path distance d<sub>CC</sub> makes subelliptic balls doubling and Poincaré-valid, unlocking Harnack and Hölder regularity.
 
-*Makes the theorem clean to state or prove.* Rank \#2123. MSC 35H20 (Subelliptic equations), 53C17, 35B65. arXiv math.AP, math.DG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#7364. MSC 35H20 (Subelliptic equations), 53C17, 35B65. arXiv math.AP, math.DG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Given bracket-generating vector fields X₁, …, X<sub>m</sub> on a manifold, the Carnot–Carathéodory distance d<sub>CC</sub>(x, y) is the infimum length of horizontal curves tangent to span{X₁, …, X<sub>m</sub>} joining x to y.
 
@@ -4496,7 +4496,7 @@
 
 **Remember:** In Kolmogorov's ∂ₜ + v·∇ₓ − Δᵥ, the bracket \[v·∇ₓ, ∂ᵥ\] = −∂ₓ transfers velocity diffusion to space, giving a smooth kernel.
 
-*True by definition.* Rank \#3753. MSC 35H10 (Hypoelliptic equations), 35Q84, 35K70. arXiv math.AP. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4593. MSC 35H10 (Hypoelliptic equations), 35Q84, 35K70. arXiv math.AP. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Kolmogorov's kinetic Fokker–Planck (Klein–Kramers) operator K = ∂ₜ + v·∇ₓ − Δᵥ diffuses only in velocity v while transporting position x at speed v. It is degenerate parabolic rather than elliptic, yet its Lie bracket \[v·∇ₓ, ∂ᵥ\] = −∂ₓ spans spatial derivatives.
 
@@ -4514,7 +4514,7 @@
 
 **Remember:** P(D) forces u smooth wherever P(D)u is smooth iff one fundamental solution E is smooth away from the origin.
 
-*Makes the theorem clean to state or prove.* Rank \#6691. MSC 35H10 (Hypoelliptic equations), 35A08. arXiv math.AP. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#11913. MSC 35H10 (Hypoelliptic equations), 35A08. arXiv math.AP. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A linear differential operator P is hypoelliptic when, on every open set, u is smooth wherever Pu is smooth. The singular support of a distribution is the complement of the largest open set on which it is smooth.
 
@@ -4532,7 +4532,7 @@
 
 **Remember:** Assigning coordinate weights qⱼ = 1/mⱼ so ∑<sub>⟨α,q⟩=1</sub> a\_α ξ<sup>α</sup> ≠ 0 makes parabolic and mixed-order operators quasielliptic.
 
-*Makes the theorem clean to state or prove.* Rank \#6704. MSC 35H30 (Quasielliptic equations), 35H10, 35K25. arXiv math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#6956. MSC 35H30 (Quasielliptic equations), 35H10, 35K25. arXiv math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Given positive integer directional orders m₁, …, m<sub>n</sub> and weights q<sub>j</sub> = 1/m<sub>j</sub>, an operator P(D) = ∑<sub>⟨α, q⟩ ≤ 1</sub> a\_α D<sup>α</sup> is quasielliptic if its weighted principal symbol P<sub>0</sub>(ξ) = ∑<sub>⟨α, q⟩ = 1</sub> a\_α ξ<sup>α</sup> vanishes only at ξ = 0.
 
@@ -4550,7 +4550,7 @@
 
 **Remember:** Matching directional orders mⱼ in W<sup>m₁,…,mₙ, p</sup> to a quasielliptic symbol restores full coercive Lᵖ estimates.
 
-*Makes the theorem clean to state or prove.* Rank \#8765. MSC 35H30 (Quasielliptic equations), 46E35, 35B45. arXiv math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#3476. MSC 35H30 (Quasielliptic equations), 46E35, 35B45. arXiv math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a vector of positive directional orders m = (m₁, …, m<sub>n</sub>), the anisotropic Sobolev space W<sup>m, p</sup>(ℝⁿ) consists of Lᵖ functions whose pure derivatives ∂<sub>x<sub>j</sub></sub><sup>m<sub>j</sub></sup> u lie in Lᵖ for each j = 1, …, n (e.g. W<sup>2, 1; p</sup> for parabolic PDEs).
 
@@ -4568,7 +4568,7 @@
 
 **Remember:** Requiring \|α − p/q\| &gt; C/qᵏ bounds Fourier multipliers i(m + αn) below, making ∂ₓ + α∂ᵧ globally hypoelliptic on 𝕋².
 
-*Rules out counterexamples.* Rank \#9483. MSC 35H10 (Hypoelliptic equations), 11J82. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#10613. MSC 35H10 (Hypoelliptic equations), 11J82. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A real number α is Diophantine when there are C &gt; 0 and k with \|α − p/q\| &gt; C/qᵏ for all rationals p/q. Liouville numbers are the irrationals that fail this. An operator on a compact manifold is globally hypoelliptic when every distribution u with smooth Lu is smooth.
 
@@ -4587,7 +4587,7 @@
 
 **Remember:** Dropping coefficient continuity lets De Giorgi prove C<sup>α</sup> for div(A∇u)=0, instantly making variational minimizers smooth.
 
-*Makes the theorem clean to state or prove.* Rank \#254. MSC 35J60 (Nonlinear elliptic equations), 49N60, 35B65. arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#1347. MSC 35J60 (Nonlinear elliptic equations), 49N60, 35B65. arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The equation div(A∇u) = 0 has bounded measurable coefficients when A(x) is only measurable and λ\|ξ\|² ≤ A(x)ξ·ξ ≤ Λ\|ξ\|² for all ξ, with constants 0 &lt; λ ≤ Λ. No continuity of A is assumed.
 
@@ -4607,7 +4607,7 @@
 
 **Remember:** Combining dω = 0 and d\*ω = 0 yields an elliptic system whose unique harmonic forms canonically represent cohomology.
 
-*Makes the theorem clean to state or prove.* Rank \#462. MSC 35J46 (First-order elliptic systems), 58A14, 35J47. arXiv math.DG, math.AP. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#2964. MSC 35J46 (First-order elliptic systems), 58A14, 35J47. arXiv math.DG, math.AP. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** On an oriented Riemannian manifold M, the Hodge–de Rham first-order system pairs exterior derivative d and codifferential d\* into D = d + d\*, whose solutions of dω = d\*ω = 0 are harmonic forms.
 
@@ -4626,7 +4626,7 @@
 
 **Remember:** Clifford matrices build a first-order elliptic square root D with D² = Δ + curvature, unifying spin geometry and index.
 
-*Makes the theorem clean to state or prove.* Rank \#1636. MSC 35J46 (First-order elliptic systems), 58J05, 58J20. arXiv math.DG, math.AP. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#779. MSC 35J46 (First-order elliptic systems), 58J05, 58J20. arXiv math.DG, math.AP. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Dirac operator is a first-order elliptic system D = ∑ eᵢ ∇ᵢ acting on spinor or Clifford-bundle sections whose square D² equals the connection Laplacian plus a zeroth-order curvature term.
 
@@ -4645,7 +4645,7 @@
 
 **Remember:** Requiring inf<sub>q</sub> sup<sub>v</sub> ∫ q div v / (‖q‖‖v‖) ≥ β &gt; 0 prevents spurious pressures and solves the Stokes saddle-point system.
 
-*Rules out counterexamples.* Rank \#1639. MSC 35J48 (Higher-order elliptic systems), 35Q35, 35J57. arXiv math.AP, math.NA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#8039. MSC 35J48 (Higher-order elliptic systems), 35Q35, 35J57. arXiv math.AP, math.NA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The Ladyzhenskaya–Babuška–Brezzi (inf-sup) condition for the Stokes system −Δu + ∇p = f, div u = 0 requires sup<sub>v∈H¹₀</sub> (∫ q div v) / ‖∇v‖<sub>L²</sub> ≥ β‖q‖<sub>L²</sub> for all mean-zero pressures q.
 
@@ -4664,7 +4664,7 @@
 
 **Remember:** A convex function whose gradient pushes density f onto g weakly solves det D²u = f/g(∇u) for arbitrary densities.
 
-*Makes the theorem clean to state or prove.* Rank \#2131. MSC 35J96 (Monge-Ampère equations), 49Q22. arXiv math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#7523. MSC 35J96 (Monge-Ampère equations), 49Q22. arXiv math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Let f and g be probability densities on X and Y. A Brenier solution of det D²u = f/g(∇u), with ∇u sending X to Y, is a convex function u whose gradient pushes f to g. The definition asks only for this mass balance, not for second derivatives or a boundary condition.
 
@@ -4683,7 +4683,7 @@
 
 **Remember:** Requiring ‖Vψ‖ ≤ a‖−Δψ‖ + b‖ψ‖ with a &lt; 1 lets a Neumann series invert −Δ + V ± iλ, preserving self-adjointness.
 
-*Rules out counterexamples.* Rank \#2138. MSC 35J10 (Schrödinger operator, Schrödinger equation), 47B25, 81Q10. arXiv math-ph, math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#4679. MSC 35J10 (Schrödinger operator, Schrödinger equation), 47B25, 81Q10. arXiv math-ph, math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A symmetric potential V is Kato-small (relatively bounded with bound a &lt; 1) with respect to −Δ if D(−Δ) ⊂ D(V) and ‖Vψ‖ ≤ a‖−Δψ‖ + b‖ψ‖ for all ψ in D(−Δ) with a &lt; 1.
 
@@ -4702,7 +4702,7 @@
 
 **Remember:** Requiring ‖μ‖<sub>∞</sub> &lt; 1 in ∂<sub>z</sub>̄ w = μ ∂<sub>z</sub> w keeps the system uniformly elliptic, yielding a global quasiconformal homeomorphism.
 
-*Rules out counterexamples.* Rank \#2153. MSC 35J46 (First-order elliptic systems), 30C62. arXiv math.AP, math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Rules out counterexamples.* Rank \#2625. MSC 35J46 (First-order elliptic systems), 30C62. arXiv math.AP, math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Beltrami equation is the first-order complex PDE ∂w/∂z̄ = μ ∂w/∂z on an open set U ⊂ ℂ, where the measurable Beltrami coefficient μ satisfies ‖μ‖<sub>∞</sub> ≤ k &lt; 1.
 
@@ -4721,7 +4721,7 @@
 
 **Remember:** Representing g ↦ u<sub>g</sub>(x) by a boundary probability measure ω<sup>x</sup> turns Dirichlet values into Brownian exit expectations.
 
-*True by definition.* Rank \#2165. MSC 35J67 (Boundary values of solutions to elliptic equations and elliptic systems), 31B15, 60J65. arXiv math.AP, math.PR. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#1784. MSC 35J67 (Boundary values of solutions to elliptic equations and elliptic systems), 31B15, 60J65. arXiv math.AP, math.PR. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** For each interior point x of a bounded domain Ω, harmonic measure ω<sup>x</sup> is the unique Borel probability measure on ∂Ω representing the Perron Dirichlet map g ↦ u<sub>g</sub>(x) = ∫<sub>∂Ω</sub> g dω<sup>x</sup>; probabilistically it is the exit distribution of Brownian motion started at x.
 
@@ -4740,7 +4740,7 @@
 
 **Remember:** When minimal energy obeys I(m) &lt; I(a) + I(m − a), minimizing sequences cannot split and stay tight modulo shifts.
 
-*Makes the theorem clean to state or prove.* Rank \#2855. MSC 35J20 (Variational methods for second-order elliptic equations), 35A15, 35Q55. arXiv math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#2431. MSC 35J20 (Variational methods for second-order elliptic equations), 35A15, 35Q55. arXiv math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let I(m) be the infimum of an energy E over u ∈ H¹(ℝᴺ) with ∫u² = m. The function I is strictly subadditive if I(m) &lt; I(a) + I(m − a) whenever 0 &lt; a &lt; m.
 
@@ -4760,7 +4760,7 @@
 
 **Remember:** Bounding ∫ u²/\|x\|² by (2/(n−2))² ∫ \|∇u\|² matches scale invariance and keeps −Δ − μ/\|x\|² bounded below up to μ = (n−2)²/4.
 
-*Rules out counterexamples.* Rank \#2865. MSC 35J10 (Schrödinger operator, Schrödinger equation), 35J75, 26D10. arXiv math.AP, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#3992. MSC 35J10 (Schrödinger operator, Schrödinger equation), 35J75, 26D10. arXiv math.AP, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In dimension n ≥ 3, Hardy's inequality states that ∫ \|∇u\|² dx ≥ ((n − 2)/2)² ∫ \|u(x)\|²/\|x\|² dx for every u in H¹(ℝⁿ), matching the scaling homogeneity of both terms.
 
@@ -4779,7 +4779,7 @@
 
 **Remember:** On a star-shaped domain x·ν ≥ 0 signs the Pohozaev boundary integral, ruling out positive critical-exponent solutions.
 
-*Rules out counterexamples.* Rank \#2874. MSC 35J20 (Variational methods for second-order elliptic equations), 35B33, 35J61. arXiv math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#6798. MSC 35J20 (Variational methods for second-order elliptic equations), 35B33, 35J61. arXiv math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A bounded smooth domain Ω is star-shaped about the origin if each segment from the origin to a point of Ω stays in Ω.
 
@@ -4800,7 +4800,7 @@
 
 **Remember:** Setting the intrinsic tension field τ(u) = 0 turns Dirichlet energy stationarity into a geometric elliptic system for maps.
 
-*True by definition.* Rank \#2883. MSC 35J47 (Second-order elliptic systems), 58E20, 35J50. arXiv math.DG, math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#1729. MSC 35J47 (Second-order elliptic systems), 58E20, 35J50. arXiv math.DG, math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A smooth map u: (M, g) → (N, h) between Riemannian manifolds is harmonic when its tension field τ(u) = tr<sub>g</sub> ∇du vanishes, giving Δ<sub>M</sub> u<sup>α</sup> + Γ<sup>α</sup><sub>βγ</sub>(u) ⟨∇u<sup>β</sup>, ∇u<sup>γ⟩</sup> = 0 in local coordinates.
 
@@ -4819,7 +4819,7 @@
 
 **Remember:** Requiring D²u ≥ 0 makes det D²u = f &gt; 0 elliptic, restoring the comparison principle and uniqueness of solutions.
 
-*Rules out counterexamples.* Rank \#2894. MSC 35J96 (Monge-Ampère equations). arXiv math.AP. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#3261. MSC 35J96 (Monge-Ampère equations). arXiv math.AP. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A convex solution of the Monge–Ampère equation det D²u = f is a solution whose matrix of second derivatives D²u is positive semidefinite at every point. When f &gt; 0 this matrix is positive definite, so the equation is elliptic at convex solutions.
 
@@ -4835,7 +4835,7 @@
 
 **Remember:** Defining H¹/²(∂Ω) as traces of H¹(Ω) lifts boundary data inside, making weak Dirichlet solvability exact.
 
-*True by definition.* Rank \#3761. MSC 35J25 (Boundary value problems for second-order elliptic equations), 46E35, 35D30. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#4189. MSC 35J25 (Boundary value problems for second-order elliptic equations), 46E35, 35D30. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** On a bounded Lipschitz domain Ω, define H½(∂Ω) as the set of traces (boundary values) of functions in H¹(Ω). Its norm is the smallest H¹ norm of a function with that trace. So each g in it is the trace of some Eg in H¹(Ω).
 
@@ -4851,7 +4851,7 @@
 
 **Remember:** Kato's distributional bound Δ\|u\| ≥ Re(sgn(ū)Δu) turns (−Δ + V)u = −u into Δ\|u\| ≥ \|u\|, ruling out deficiency states.
 
-*Makes the theorem clean to state or prove.* Rank \#3776. MSC 35J10 (Schrödinger operator, Schrödinger equation), 47B25, 47D08. arXiv math.AP, math-ph. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#7353. MSC 35J10 (Schrödinger operator, Schrödinger equation), 47B25, 47D08. arXiv math.AP, math-ph. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** For locally integrable f with locally integrable distributional Laplacian Δf, Kato's inequality states that Δ\|f\| ≥ Re((sgn f̄) Δf) in the sense of distributions.
 
@@ -4870,7 +4870,7 @@
 
 **Remember:** Replacing L<sup>∞</sup> with bounded mean oscillation on balls makes singular elliptic integrals bounded at the p = ∞ endpoint.
 
-*Makes the theorem clean to state or prove.* Rank \#3785. MSC 35J15 (Second-order elliptic equations), 35B65, 42B35. arXiv math.AP, math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#9102. MSC 35J15 (Second-order elliptic equations), 35B65, 42B35. arXiv math.AP, math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A locally integrable function belongs to BMO (bounded mean oscillation) when the supremum over all balls B of the average \|f − f<sub>B</sub>\| is finite.
 
@@ -4889,7 +4889,7 @@
 
 **Remember:** Superquadratic growth θF ≤ sf keeps Palais–Smale sequences (J bounded, J′ → 0) bounded and precompact.
 
-*Makes the theorem clean to state or prove.* Rank \#4770. MSC 35J20 (Variational methods for second-order elliptic equations), 58E05, 35J61. arXiv math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#10028. MSC 35J20 (Variational methods for second-order elliptic equations), 58E05, 35J61. arXiv math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let F(x,s) be the integral of f(x,t) over t from 0 to s. The nonlinearity f satisfies the Ambrosetti–Rabinowitz condition if 0 &lt; θF(x,s) ≤ s·f(x,s) for some θ &gt; 2 and all large \|s\|. A Palais–Smale sequence of a functional J is a sequence uₙ with J(uₙ) bounded and J′(uₙ) → 0.
 
@@ -4909,7 +4909,7 @@
 
 **Remember:** Lower semicontinuity plus recovery sequences sends minimizers of diffuse energies straight to minimal perimeter.
 
-*Makes the theorem clean to state or prove.* Rank \#4783. MSC 35J20 (Variational methods for second-order elliptic equations), 49J45, 49Q20. arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#6755. MSC 35J20 (Variational methods for second-order elliptic equations), 49J45, 49Q20. arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Energies Fε Γ-converge to F if F(u) ≤ liminf Fε(uε) whenever uε → u, and every u is the limit of some uε with Fε(uε) → F(u). Together these two inequalities make cluster points of minimizers of Fε minimize F.
 
@@ -4927,7 +4927,7 @@
 
 **Remember:** Assigning Borel E the volume \|∂u(E)\| of supporting slopes defines weak det D²u for any convex function u.
 
-*True by definition.* Rank \#4802. MSC 35J96 (Monge-Ampère equations), 35B51. arXiv math.AP. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#7705. MSC 35J96 (Monge-Ampère equations), 35B51. arXiv math.AP. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Aleksandrov Monge–Ampère measure of a convex function u gives a Borel set E the volume of ∂u(E). Here ∂u(E) is the set of slopes of the planes that touch the graph of u from below at points of E.
 
@@ -4945,7 +4945,7 @@
 
 **Remember:** A local superharmonic barrier vanishing only at x₀ traps Perron solutions from above and below, proving continuity at x₀.
 
-*Makes the theorem clean to state or prove.* Rank \#4817. MSC 35J25 (Boundary value problems for second-order elliptic equations), 35J67, 31B25. arXiv math.AP. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#2435. MSC 35J25 (Boundary value problems for second-order elliptic equations), 35J67, 31B25. arXiv math.AP. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A barrier at a boundary point x₀ of a bounded domain Ω is a continuous superharmonic function w on Ω̄ ∩ B<sub>r</sub>(x₀) that is strictly positive everywhere except w(x₀) = 0.
 
@@ -4964,7 +4964,7 @@
 
 **Remember:** Requiring A<sup>αβ</sup><sub>ij</sub> ξ<sub>i</sub> ξ<sub>j</sub> η<sup>α</sup> η<sup>β</sup> ≥ λ\|ξ\|²\|η\|² on rank-one matrices suffices for Gårding's inequality in elliptic systems.
 
-*Rules out counterexamples.* Rank \#4828. MSC 35J47 (Second-order elliptic systems), 35J50, 49N60. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#4223. MSC 35J47 (Second-order elliptic systems), 35J50, 49N60. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A second-order system −∂<sub>i</sub>(A<sup>αβ</sup><sub>ij</sub>(x) ∂<sub>j</sub> u<sup>β</sup>) = f<sup>α</sup> satisfies the Legendre–Hadamard condition if ∑ A<sup>αβ</sup><sub>ij</sub>(x) ξ<sub>i</sub> ξ<sub>j</sub> η<sup>α</sup> η<sup>β</sup> ≥ λ\|ξ\|²\|η\|² for all vectors ξ ∈ ℝⁿ and η ∈ ℝᵐ.
 
@@ -4983,7 +4983,7 @@
 
 **Remember:** Minimizing ∫(½\|∇u\|² + (1/4ε²)(1−\|u\|²)²) over ℂ-valued u trades singular phase jumps for quantized vortices of degree ±1.
 
-*Makes the theorem clean to state or prove.* Rank \#4844. MSC 35J50 (Variational methods for elliptic systems), 35Q56, 35J61. arXiv math.AP, math-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#9676. MSC 35J50 (Variational methods for elliptic systems), 35Q56, 35J61. arXiv math.AP, math-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Ginzburg–Landau energy of a complex-valued map u: Ω → ℂ is E\_ε(u) = ½∫\_Ω \|∇u\|² + (1/4ε²) ∫\_Ω (1 − \|u\|²)² dx, whose Euler–Lagrange system is −Δu = (1/ε²) u(1 − \|u\|²).
 
@@ -5001,7 +5001,7 @@
 
 **Remember:** Balancing net force and torque on ∂Ω and quotienting rigid motions makes traction elasticity BVPs uniquely solvable.
 
-*Rules out counterexamples.* Rank \#4857. MSC 35J57 (Boundary value problems for second-order elliptic systems), 74B05, 35J47. arXiv math.AP. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#10561. MSC 35J57 (Boundary value problems for second-order elliptic systems), 74B05, 35J47. arXiv math.AP. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The traction boundary value problem for linear Navier–Cauchy elasticity solves −div(C e(u)) = f in Ω with prescribed surface traction (C e(u))ν = t on ∂Ω, where rigid motions form the six-dimensional kernel of strain e(u).
 
@@ -5020,7 +5020,7 @@
 
 **Remember:** Representing a harmonic function by a boundary dipole density turns the Dirichlet problem into (½I + K)ρ = g with compact K.
 
-*Makes the theorem clean to state or prove.* Rank \#5760. MSC 35J25 (Boundary value problems for second-order elliptic equations), 35J08, 31B10. arXiv math.AP, math.NA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#8034. MSC 35J25 (Boundary value problems for second-order elliptic equations), 35J08, 31B10. arXiv math.AP, math.NA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The double-layer potential of a density ρ on a smooth boundary surface S is u(x) = −(1/4π) ∫<sub>S</sub> ρ(y) (∂/∂ν<sub>y</sub>)(1/\|x − y\|) dσ(y), representing a sheet of normal dipoles.
 
@@ -5039,7 +5039,7 @@
 
 **Remember:** Restricting H¹(ℝᴺ) to radial functions kills translations and yields decay, restoring compact Lᵖ embeddings.
 
-*Rules out counterexamples.* Rank \#5771. MSC 35J20 (Variational methods for second-order elliptic equations), 46E35. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#7838. MSC 35J20 (Variational methods for second-order elliptic equations), 46E35. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A function in H¹(ℝᴺ), N ≥ 2, is radial if it depends only on \|x\|. Here H¹(ℝᴺ) holds the square-integrable functions with square-integrable gradient.
 
@@ -5057,7 +5057,7 @@
 
 **Remember:** Restricting J(u) to the natural constraint ⟨J′(u), u⟩ = 0 bounds an indefinite semilinear energy below to find minimizers.
 
-*Makes the theorem clean to state or prove.* Rank \#5782. MSC 35J61 (Semilinear elliptic equations), 35J20, 58E05. arXiv math.AP, math.CA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#11312. MSC 35J61 (Semilinear elliptic equations), 35J20, 58E05. arXiv math.AP, math.CA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a superlinear elliptic functional J(u) = ½∫\|∇u\|² − (1/p)∫\|u\|ᵖ on H¹₀(Ω), the Nehari manifold is N = {u ≠ 0 : ⟨J′(u), u⟩ = 0}, containing every nontrivial critical point of J.
 
@@ -5076,7 +5076,7 @@
 
 **Remember:** Positivity rules out dipole and higher multipole singularities, forcing u = cΓ + h near an isolated puncture.
 
-*Rules out counterexamples.* Rank \#5795. MSC 35J75 (Singular elliptic equations), 35J05, 31B05. arXiv math.AP. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Rules out counterexamples.* Rank \#11500. MSC 35J75 (Singular elliptic equations), 35J05, 31B05. arXiv math.AP. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A positive harmonic function on a punctured ball B<sub>r</sub>(0) \\ {0} satisfies u ≥ 0 and Δu = 0 off the origin with no a priori growth bound at 0.
 
@@ -5094,7 +5094,7 @@
 
 **Remember:** Nonnegative boundary curvature makes the integration-by-parts boundary term favorable, giving global H² estimates.
 
-*Rules out counterexamples.* Rank \#6717. MSC 35J25 (Boundary value problems for second-order elliptic equations), 35B65, 35J05. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#12553. MSC 35J25 (Boundary value problems for second-order elliptic equations), 35B65, 35J05. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A domain is convex if it contains the segment between any two of its points. At each smooth boundary point of a convex domain, every principal curvature of the boundary is nonnegative.
 
@@ -5112,7 +5112,7 @@
 
 **Remember:** If maximal unit-ball L² mass tends to 0, Lions's lemma forces bounded H¹(ℝᴺ) sequences to vanish in subcritical Lᵖ.
 
-*Makes the theorem clean to state or prove.* Rank \#6732. MSC 35J20 (Variational methods for second-order elliptic equations), 46E35, 35A15. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#8377. MSC 35J20 (Variational methods for second-order elliptic equations), 46E35, 35A15. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A sequence uₙ in H¹(ℝᴺ) vanishes if the largest L² mass that it puts in any unit ball tends to zero. The largest mass is the supremum, over all centres y, of the integral of \|uₙ\|² over the unit ball about y. This notion measures loss of compactness when all translations are allowed.
 
@@ -5130,7 +5130,7 @@
 
 **Remember:** Requiring nonnegative directional energy derivative on non-penetrating displacements makes Signorini contact unique.
 
-*Makes the theorem clean to state or prove.* Rank \#6742. MSC 35J86 (Unilateral problems for linear elliptic equations and variational inequalities with linear elliptic operators), 74M15. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#11737. MSC 35J86 (Unilateral problems for linear elliptic equations and variational inequalities with linear elliptic operators), 74M15. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In the Signorini problem an elastic body rests on a rigid frictionless surface, and a displacement is admissible if it does not enter the surface. At each boundary point the body presses on the surface or lifts off with no normal stress, and nobody knows in advance which. Fichera's variational inequality defines a weak solution as an admissible displacement at which the energy has a nonnegative derivative toward every admissible displacement.
 
@@ -5146,7 +5146,7 @@
 
 **Remember:** Dilation invariance of −Δu = uᵖ fixes the critical exponent (n+2)/(n−2) separating nonexistence from entire states.
 
-*Makes the theorem clean to state or prove.* Rank \#6755. MSC 35J91 (Semilinear elliptic equations with Laplacian, bi-Laplacian or poly-Laplacian), 35J61, 35B33. arXiv math.AP, astro-ph.SR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#10867. MSC 35J91 (Semilinear elliptic equations with Laplacian, bi-Laplacian or poly-Laplacian), 35J61, 35B33. arXiv math.AP, astro-ph.SR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Lane–Emden equation −Δu = uᵖ (u &gt; 0) on ℝⁿ (or radially as θ″ + (2/ξ)θ′ + θⁿ = 0 in astrophysics) is the model power-law semilinear Poisson equation invariant under u\_λ(x) = λ<sup>2/(p−1)</sup> u(λx).
 
@@ -5165,7 +5165,7 @@
 
 **Remember:** Taking Δ<sub>∞</sub> u = ⟨Du, D²u Du⟩ = 0 as the p → ∞ limit of p-Laplacian characterizes unique viscosity Lipschitz extensions.
 
-*True by definition.* Rank \#6768. MSC 35J94 (Elliptic equations with infinity-Laplacian), 35D40, 35J60. arXiv math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#12002. MSC 35J94 (Elliptic equations with infinity-Laplacian), 35D40, 35J60. arXiv math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The infinity Laplacian is the degenerate elliptic operator Δ<sub>∞</sub> u = ⟨Du, D²u Du⟩ = ∑ ∂ᵢ∂ⱼu ∂ᵢu ∂ⱼu, obtained formally as the p → ∞ limit of the p-Laplacian.
 
@@ -5184,7 +5184,7 @@
 
 **Remember:** Balancing surface area against boundary wetting energy makes the capillary PDE div(Tu) = κu obey the angle law ν·Tu = cos γ.
 
-*Makes the theorem clean to state or prove.* Rank \#7840. MSC 35J66 (Nonlinear boundary value problems for nonlinear elliptic equations), 35J93, 49Q10. arXiv math.AP, math.DG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#9352. MSC 35J66 (Nonlinear boundary value problems for nonlinear elliptic equations), 35J93, 49Q10. arXiv math.AP, math.DG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A capillary graph u over Ω minimizes surface area plus gravitational and wetting energies ∫\_Ω (√(1 + \|∇u\|²) + ½κu²) dx − ∫<sub>∂Ω</sub> (cos γ) u dS, yielding div(∇u/√(1+\|∇u\|²)) = κu with nonlinear contact-angle boundary condition ν·∇u/√(1+\|∇u\|²) = cos γ.
 
@@ -5202,7 +5202,7 @@
 
 **Remember:** Strictly above the obstacle, two-sided bumps stay admissible in Dirichlet energy, so the minimizer is harmonic there.
 
-*True by definition.* Rank \#7849. MSC 35J86 (Unilateral problems for linear elliptic equations and variational inequalities with linear elliptic operators). arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#7786. MSC 35J86 (Unilateral problems for linear elliptic equations and variational inequalities with linear elliptic operators). arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A solution of the obstacle problem minimizes ∫Ω \|∇v\|² over all v with the given boundary values (v ∈ g + H¹₀(Ω)) that stay above the obstacle ψ almost everywhere. Where the solution lies strictly above ψ, small pushes both up and down keep it admissible.
 
@@ -5218,7 +5218,7 @@
 
 **Remember:** Asking a(u, v − u) ≥ ⟨f, v − u⟩ on closed convex K rewrites obstacle problems as contraction projections.
 
-*True by definition.* Rank \#8777. MSC 35J86 (Unilateral problems for linear elliptic equations and variational inequalities with linear elliptic operators), 49J40. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#9501. MSC 35J86 (Unilateral problems for linear elliptic equations and variational inequalities with linear elliptic operators), 49J40. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Let K be a nonempty closed convex set in a real Hilbert space, and let a be a bounded bilinear form with operator A. A point u of K solves the variational inequality when a(u, v − u) ≥ ⟨f, v − u⟩ for every v in K. It is equivalent that u = P(u − ρ(Au − f)) for any ρ &gt; 0, with P the nearest-point projection onto K.
 
@@ -5236,7 +5236,7 @@
 
 **Remember:** Minimizing the quadratic curvature energy ∫((Δu)² − 2(1−ν)det D²u) over H² yields unique fourth-order plate deflections.
 
-*Makes the theorem clean to state or prove.* Rank \#8794. MSC 35J35 (Variational methods for higher-order elliptic equations), 35J30, 74K20. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#10928. MSC 35J35 (Variational methods for higher-order elliptic equations), 35J30, 74K20. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Kirchhoff–Love plate energy is the quadratic functional E(u) = ½∫\_Ω ((Δu)² + 2(1 − ν)(u<sub>xy</sub>² − u<sub>xx</sub> u<sub>yy</sub>)) dx − ∫\_Ω fu dx on H²(Ω) with Poisson ratio ν ∈ (−1, 1).
 
@@ -5255,7 +5255,7 @@
 
 **Remember:** Viewing the obstacle solution as the least superharmonic majorant makes constant shifts give 1-Lipschitz stability.
 
-*True by definition.* Rank \#8805. MSC 35J86 (Unilateral problems for linear elliptic equations and variational inequalities with linear elliptic operators), 35B51. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5387. MSC 35J86 (Unilateral problems for linear elliptic equations and variational inequalities with linear elliptic operators), 35B51. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The obstacle problem solution is the smallest superharmonic function that lies above the obstacle ψ and is at least g on the boundary. Superharmonic means −Δv ≥ 0 in the weak sense. Adding a constant keeps a function superharmonic.
 
@@ -5275,7 +5275,7 @@
 
 **Remember:** Below p = 2 + 4/N, Gagliardo–Nirenberg scaling keeps energy coercive on the mass sphere ∫u² = m, yielding minimizers.
 
-*Makes the theorem clean to state or prove.* Rank \#9496. MSC 35J20 (Variational methods for second-order elliptic equations), 35Q55. arXiv math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#12669. MSC 35J20 (Variational methods for second-order elliptic equations), 35Q55. arXiv math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The mass sphere is the set of u in H¹(ℝᴺ) with ∫u² = m, for a fixed mass m &gt; 0. The mass-critical exponent is p = 2 + 4/N.
 
@@ -5293,7 +5293,7 @@
 
 **Remember:** Restricting vector displacements to a coupled convex non-penetration cone makes contact-and-friction systems unique.
 
-*Makes the theorem clean to state or prove.* Rank \#9509. MSC 35J88 (Unilateral problems for elliptic systems and systems of variational inequalities with elliptic operators), 74M15, 49J40. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#11720. MSC 35J88 (Unilateral problems for elliptic systems and systems of variational inequalities with elliptic operators), 74M15, 49J40. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A system of elliptic variational inequalities seeks a vector field u in a closed convex subset K of a product Sobolev space such that a(u, v − u) + j(v) − j(u) ≥ ⟨f, v − u⟩ for all v ∈ K, where j is a convex nondifferentiable friction functional.
 
@@ -5312,7 +5312,7 @@
 
 **Remember:** No flat boundary segments means every boundary point has a strict supporting plane barrier, solving Dirichlet Monge–Ampère.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#9522. MSC 35J96 (Monge-Ampère equations), 35J25. arXiv math.AP. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples. Confidence: medium.* Rank \#11330. MSC 35J96 (Monge-Ampère equations), 35J25. arXiv math.AP. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A bounded convex domain is strictly convex if its boundary contains no line segment. Then each boundary point has a supporting plane that meets the closed domain only at that point. The Aleksandrov Monge–Ampère measure of a convex u gives a set E the volume of the slopes of planes touching u from below on E.
 
@@ -5330,7 +5330,7 @@
 
 **Remember:** Keeping boundary vector β strictly outward (β·ν &gt; 0) lets Hopf's lemma rule out maxima and prove oblique uniqueness.
 
-*Makes the theorem clean to state or prove.* Rank \#10161. MSC 35J25 (Boundary value problems for second-order elliptic equations), 35B50. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#13223. MSC 35J25 (Boundary value problems for second-order elliptic equations), 35B50. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A boundary vector field β is oblique if β · ν &gt; 0 everywhere, where ν is the outward unit normal.
 
@@ -5348,7 +5348,7 @@
 
 **Remember:** Integrating \|∇u\|ᵖ⁻²∇u·∇φ = fφ weakly avoids undefined second derivatives at ∇u = 0, giving the exact radial solution.
 
-*Makes the theorem clean to state or prove.* Rank \#10173. MSC 35J92 (Quasilinear elliptic equations with p-Laplacian), 35D30, 35J70. arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#13382. MSC 35J92 (Quasilinear elliptic equations with p-Laplacian), 35D30, 35J70. arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A weak solution of −div(\|∇u\|ᵖ⁻²∇u) = f with zero boundary values has p-integrable gradient and zero boundary values in the Sobolev sense. It must satisfy ∫\|∇u\|ᵖ⁻²∇u·∇φ = ∫fφ for all test functions φ. Only the flux \|∇u\|ᵖ⁻²∇u enters, so u needs no second derivatives.
 
@@ -5364,7 +5364,7 @@
 
 **Remember:** Prescribing ∂u/∂n + σ\|u\|³u = g adds a strictly convex boundary integral (σ/5)∫<sub>∂Ω</sub>\|u\|⁵, giving unique radiative equilibria.
 
-*Makes the theorem clean to state or prove.* Rank \#10688. MSC 35J65 (Nonlinear boundary value problems for linear elliptic equations), 35J25, 80A19. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#6634. MSC 35J65 (Nonlinear boundary value problems for linear elliptic equations), 35J25, 80A19. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Stefan–Boltzmann nonlinear boundary value problem for steady heat conduction solves −Δu = f in Ω with radiative boundary flux ∂u/∂n + σ\|u\|³u = g on ∂Ω for σ &gt; 0.
 
@@ -5383,7 +5383,7 @@
 
 **Remember:** Defining boundary flux via ∫(F·∇v + v div F) for any H¹ extension v makes normal traces continuous on H¹/²(∂Ω).
 
-*True by definition. Confidence: medium.* Rank \#11502. MSC 35J67 (Boundary values of solutions to elliptic equations and elliptic systems), 46E35. arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition. Confidence: medium.* Rank \#12647. MSC 35J67 (Boundary values of solutions to elliptic equations and elliptic systems), 46E35. arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Let F be a square-integrable vector field with square-integrable weak divergence. Its outward flux against a boundary trace g is ∫(F·∇v + v div F), where v is any extension of g. An extension of g is a function with trace g whose value and weak first derivatives are square-integrable.
 
@@ -5399,7 +5399,7 @@
 
 **Remember:** Requiring minimal Lipschitz constant on every compact subdomain removes nonunique hidden slopes of ∞-Laplace.
 
-*Rules out counterexamples.* Rank \#12640. MSC 35J94 (Elliptic equations with infinity-Laplacian), 35D40. arXiv math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#12221. MSC 35J94 (Elliptic equations with infinity-Laplacian), 35D40. arXiv math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Lipschitz extension u is absolutely minimizing when it has the least Lipschitz constant on every piece, not only overall. That is, on every relatively compact open V inside the domain, no Lipschitz v equal to u on ∂V has a smaller Lipschitz constant on V.
 
@@ -5417,7 +5417,7 @@
 
 **Remember:** Moving plane curves inward at speed κ turns the enclosed-area rate into −2π and shrinks any embedded loop to a round point.
 
-*Makes the theorem clean to state or prove.* Rank \#869. MSC 35K93 (Quasilinear parabolic equations with mean curvature operator), 53E10, 35K59. arXiv math.DG, math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#3709. MSC 35K93 (Quasilinear parabolic equations with mean curvature operator), 53E10, 35K59. arXiv math.DG, math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Curve-shortening flow evolves a smooth closed plane curve γ(·, t) normal to itself at speed equal to its curvature κ, ∂<sub>t</sub> γ = κ N, the 1D L² gradient flow of arc length.
 
@@ -5436,7 +5436,7 @@
 
 **Remember:** Causality of diffusion means an interior peak at (x₀, t₀) forces u to be constant everywhere in the cylinder at times t ≤ t₀.
 
-*Rules out counterexamples.* Rank \#1188. MSC 35K10 (Second-order parabolic equations), 35B50, 35K05. arXiv math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#777. MSC 35K10 (Second-order parabolic equations), 35B50, 35K05. arXiv math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A subsolution of a uniformly parabolic operator satisfies ∂<sub>t</sub> u − Lu ≤ 0 on a connected space-time cylinder Ω × (0, T\]; the strong parabolic maximum principle tracks propagation strictly backward in time.
 
@@ -5455,7 +5455,7 @@
 
 **Remember:** Replacing ∇φ by the convex subdifferential ∂φ solves nonlinear parabolic variational inequalities as unique L² contractions.
 
-*Makes the theorem clean to state or prove.* Rank \#1197. MSC 35K86 (Unilateral problems for nonlinear parabolic equations and variational inequalities with nonlinear parabolic operators), 47H05, 35R70. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#5577. MSC 35K86 (Unilateral problems for nonlinear parabolic equations and variational inequalities with nonlinear parabolic operators), 47H05, 35R70. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a proper, convex, lower semicontinuous functional φ: H → (−∞, +∞\] on a Hilbert space H, the evolution inclusion −u′(t) ∈ ∂φ(u(t)) generalizes nonlinear parabolic variational inequalities via the subdifferential ∂φ(u) = {ξ : φ(v) − φ(u) ≥ ⟨ξ, v − u⟩}.
 
@@ -5473,7 +5473,7 @@
 
 **Remember:** Defining u(t,x) = E<sub>x</sub>\[g(X<sub>t</sub>)\] turns a diffusion's infinitesimal generator into the unique bounded solution of ∂<sub>t</sub> u = Lu.
 
-*True by definition.* Rank \#2181. MSC 35K15 (Initial value problems for second-order parabolic equations), 60J60, 35K10. arXiv math.PR, math.AP. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#5942. MSC 35K15 (Initial value problems for second-order parabolic equations), 60J60, 35K10. arXiv math.PR, math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** For a diffusion process X<sub>t</sub> with generator L = b(x)·∇ + ½ tr(σ(x)σ(x)ᵀ D²), Kolmogorov's backward equation ∂<sub>t</sub> u = Lu with u(0, x) = g(x) governs the expected terminal payoff u(t, x) = E<sub>x</sub>\[g(X<sub>t</sub>)\].
 
@@ -5492,7 +5492,7 @@
 
 **Remember:** Bounding ‖(λ−A)⁻¹‖ ≤ C/\|λ−ω\| on a wide sector defines exp(tA) by contour integral, making it smooth for every t &gt; 0.
 
-*True by definition.* Rank \#2189. MSC 35K10 (Second-order parabolic equations), 47D06, 35R20. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#4220. MSC 35K10 (Second-order parabolic equations), 47D06, 35R20. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** An operator A is sectorial if the resolvent (λ − A)⁻¹ exists for all λ in a sector with vertex ω that is wider than a half-plane. There it must satisfy ‖(λ−A)⁻¹‖ ≤ C/\|λ−ω\|. Its semigroup is defined by the contour integral exp(tA) = (1/2πi)∫exp(λt)(λ−A)⁻¹dλ along a curve in that sector.
 
@@ -5510,7 +5510,7 @@
 
 **Remember:** Interpolating ‖u‖<sub>q</sub> ≤ C‖∇u‖<sub>2</sub><sup>θ</sup> ‖u‖<sub>r</sub><sup>1−θ</sup> lets parabolic diffusion absorb subcritical nonlinearities in energy bounds.
 
-*Makes the theorem clean to state or prove.* Rank \#2203. MSC 35K55 (Nonlinear parabolic equations), 46E35, 35B45. arXiv math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#6736. MSC 35K55 (Nonlinear parabolic equations), 46E35, 35B45. arXiv math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Gagliardo–Nirenberg inequality bounds ‖D<sup>j</sup> u‖<sub>L<sup>p</sup></sub> ≤ C ‖D<sup>m</sup> u‖<sub>L<sup>r</sup></sub><sup>a</sup> ‖u‖<sub>L<sup>q</sup></sub><sup>1−a</sup> whenever the scaling exponents match 1/p = j/n + a(1/r − m/n) + (1 − a)/q with j/m ≤ a ≤ 1.
 
@@ -5529,7 +5529,7 @@
 
 **Remember:** Bounding a nonnegative heat solution's past supremum by its future infimum after lag τ accounts for diffusion.
 
-*Rules out counterexamples.* Rank \#2903. MSC 35K10 (Second-order parabolic equations), 35B09. arXiv math.AP. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#8881. MSC 35K10 (Second-order parabolic equations), 35B09. arXiv math.AP. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The parabolic Harnack inequality compares a nonnegative solution at two different times. It bounds the supremum over a compact set K at time t − τ by C times the infimum over K at time t. The waiting time τ &gt; 0 is fixed in advance.
 
@@ -5547,7 +5547,7 @@
 
 **Remember:** Stepping ρ to minimize E(σ) + W₂(ρ, σ)²/(2τ) constructs Fokker–Planck and porous-medium flows variationally.
 
-*True by definition.* Rank \#2914. MSC 35K55 (Nonlinear parabolic equations). arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5836. MSC 35K55 (Nonlinear parabolic equations). arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A minimizing-movement step for an energy E, with time step τ, goes from a density ρ to a density σ that minimizes E(σ) + W₂(ρ,σ)²/(2τ). Here σ ranges over the densities with the same mass as ρ and finite second moment. W₂(ρ,σ)² is the least ∫\|x − y\|² dπ over transport plans π from ρ to σ.
 
@@ -5565,7 +5565,7 @@
 
 **Remember:** Identifying the pivot Hilbert space H with H\* embeds V ↪︎ H ↪︎ V\*, letting parabolic energy identities pair u′ ∈ V\* with u ∈ V.
 
-*Makes the theorem clean to state or prove.* Rank \#2930. MSC 35K90 (Abstract parabolic equations), 35K10, 46A70. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#3794. MSC 35K90 (Abstract parabolic equations), 35K10, 46A70. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A Gelfand triple (rigged Hilbert space) V ↪︎ H ↪︎ V\* consists of a Hilbert space V densely and continuously embedded in a pivot Hilbert space H, with H identified with its dual H\* so H embeds densely into V\*.
 
@@ -5584,7 +5584,7 @@
 
 **Remember:** If the reaction points inward on a box Π \[aᵢ, bᵢ\], diagonal diffusion traps coupled system solutions inside forever.
 
-*Makes the theorem clean to state or prove.* Rank \#2945. MSC 35K40 (Second-order parabolic systems), 35K57, 35B50. arXiv math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#3887. MSC 35K40 (Second-order parabolic systems), 35K57, 35B50. arXiv math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A closed convex box Σ = Π \[aᵢ, bᵢ\] ⊂ ℝᵐ is a positively invariant region for the reaction–diffusion system ∂<sub>t</sub> u = D Δu + f(u) (with diagonal D &gt; 0) when f(u)·ν(u) ≤ 0 for every outward normal ν on ∂Σ.
 
@@ -5603,7 +5603,7 @@
 
 **Remember:** Balancing heat-flux jump \[k ∂<sub>n</sub> u\] = −L V<sub>n</sub> fixes melting-front speed V<sub>n</sub> as a nonlinear moving-boundary condition.
 
-*Makes the theorem clean to state or prove.* Rank \#2961. MSC 35K61 (Nonlinear initial, boundary and initial-boundary value problems for nonlinear parabolic equations), 35R35, 80A22. arXiv math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#4271. MSC 35K61 (Nonlinear initial, boundary and initial-boundary value problems for nonlinear parabolic equations), 35R35, 80A22. arXiv math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** In the classical Stefan problem, heat diffusion ∂<sub>t</sub> u = div(k(u)∇u) holds in liquid and solid phases separated by a moving interface Γ(t) where u = 0 and the Stefan condition \[k ∂<sub>n</sub> u\] = −L V<sub>n</sub> links flux jump to normal velocity V<sub>n</sub>.
 
@@ -5622,7 +5622,7 @@
 
 **Remember:** Imposing V ≥ Φ and (∂<sub>t</sub> V + LV)(V − Φ) = 0 turns optimal early stopping into a linear parabolic obstacle problem.
 
-*Makes the theorem clean to state or prove.* Rank \#2975. MSC 35K85 (Unilateral problems for linear parabolic equations and variational inequalities with linear parabolic operators), 91G20, 49J40. arXiv math.AP, q-fin.PR. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#4534. MSC 35K85 (Unilateral problems for linear parabolic equations and variational inequalities with linear parabolic operators), 91G20, 49J40. arXiv math.AP, q-fin.PR. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The value V(t, S) of an American option with payoff Φ(S) satisfies the linear parabolic variational inequality max(∂t V + L{BS} V, Φ − V) = 0, keeping V ≥ Φ while solving Black–Scholes on the continuation region {V &gt; Φ}.
 
@@ -5641,7 +5641,7 @@
 
 **Remember:** Averaging u<sub>t</sub> = Δu + uᵖ against a backward Gaussian turns the PDE into w′ ≥ wᵖ, forcing blow-up for p &lt; 1 + 2/n.
 
-*Makes the theorem clean to state or prove.* Rank \#3801. MSC 35K55 (Nonlinear parabolic equations), 35B44, 35B33. arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#9449. MSC 35K55 (Nonlinear parabolic equations), 35B44, 35B33. arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Let u solve ∂u/∂t = Δu + uᵖ on ℝⁿ, and fix a time τ &gt; 0. The backward heat kernel weight is G(x, τ − t), where G(x, s) is the Gaussian heat kernel at time s, of total mass one. The weighted average of u is w(t) = ∫u(x,t)G(x,τ−t)dx.
 
@@ -5659,7 +5659,7 @@
 
 **Remember:** Testing the bistable front ODE against U′ signs the unique wave speed c directly by the well difference W(−1) − W(1).
 
-*Makes the theorem clean to state or prove.* Rank \#3813. MSC 35K57 (Reaction-diffusion equations), 35C07, 35K58. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#6574. MSC 35K57 (Reaction-diffusion equations), 35C07, 35K58. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Allen–Cahn equation ∂<sub>t</sub> u = ε² Δu − W′(u) is the L² gradient flow of the double-well energy ∫(½ε²\|∇u\|² + W(u)) with two local minima of W at u = ±1.
 
@@ -5678,7 +5678,7 @@
 
 **Remember:** Pairing u ∈ L²(0, T; H¹₀) with u′ ∈ L²(0, T; H⁻¹) gives a continuous L² trace and an exact energy identity.
 
-*Makes the theorem clean to state or prove.* Rank \#4873. MSC 35K10 (Second-order parabolic equations), 35D30. arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#11636. MSC 35K10 (Second-order parabolic equations), 35D30. arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A weak solution of a parabolic problem on Ω is sought in L²(0,T;H¹₀(Ω)), with time derivative u′ in L²(0,T;H⁻¹(Ω)). Here L²(0,T;X) holds the maps from (0,T) to X whose norm is square-integrable in time, and H⁻¹ is the dual space of H¹₀. So u′(t) pairs with u(t), and ⟨u′,u⟩ is integrable in time.
 
@@ -5696,7 +5696,7 @@
 
 **Remember:** Requiring u ≥ 0 blocks Tychonoff's counterexamples, making nonnegative heat solutions unique with no growth bound.
 
-*Rules out counterexamples.* Rank \#4891. MSC 35K05 (Heat equation), 35A02, 35K10. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#2742. MSC 35K05 (Heat equation), 35A02, 35K10. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Call a solution of ∂u/∂t = Δu on ℝⁿ × (0,T) nonnegative if u ≥ 0 everywhere. No bound on its growth as \|x\| → ∞ is assumed.
 
@@ -5714,7 +5714,7 @@
 
 **Remember:** An interior space-time tangent ball supports an exponential barrier forcing ∂u/∂ν &gt; 0 at any lateral boundary peak.
 
-*Rules out counterexamples.* Rank \#4902. MSC 35K20 (Initial-boundary value problems for second-order parabolic equations), 35B50, 35K10. arXiv math.AP. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#9169. MSC 35K20 (Initial-boundary value problems for second-order parabolic equations), 35B50, 35K10. arXiv math.AP. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A lateral boundary point (x₀, t₀) satisfies the interior parabolic sphere condition if a space-time ball inside the domain touches ∂Ω × (0, T\] at (x₀, t₀) without its center sharing the same spatial point x₀.
 
@@ -5733,7 +5733,7 @@
 
 **Remember:** Integrating w(x,t) = ∫₀ᵗ u(x,s) ds removes the moving boundary speed and casts Stefan as a fixed-domain obstacle PDE.
 
-*Makes the theorem clean to state or prove.* Rank \#4917. MSC 35K85 (Unilateral problems for linear parabolic equations and variational inequalities with linear parabolic operators), 35R35, 49J40. arXiv math.AP. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#10266. MSC 35K85 (Unilateral problems for linear parabolic equations and variational inequalities with linear parabolic operators), 35R35, 49J40. arXiv math.AP. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Given the temperature u ≥ 0 of a one-phase melting Stefan problem, the Duvaut (Baiocchi) transform defines the freezing index w(x, t) = ∫₀ᵗ u(x, s) ds.
 
@@ -5752,7 +5752,7 @@
 
 **Remember:** Defining heat flow by multiplying Fourier modes by exp(−t\|ξ\|²) turns semigroup composition into adding exponents.
 
-*True by definition. Confidence: medium.* Rank \#5806. MSC 35K05 (Heat equation), 35K08, 47D06. arXiv math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition. Confidence: medium.* Rank \#3698. MSC 35K05 (Heat equation), 35K08, 47D06. arXiv math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Heat flow for time t ≥ 0 on square-integrable functions on ℝⁿ multiplies the Fourier transform by exp(−t\|ξ\|²), with the Fourier kernel exp(−ix·ξ). For t &gt; 0 this equals convolution with the Gaussian heat kernel.
 
@@ -5768,7 +5768,7 @@
 
 **Remember:** Requiring Re λ(ξ) ≤ −δ\|ξ\|<sup>2b</sup> gives smoothing higher-order heat kernels even though positivity fails for b ≥ 2.
 
-*Makes the theorem clean to state or prove.* Rank \#5819. MSC 35K25 (Higher-order parabolic equations), 35K30. arXiv math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#12136. MSC 35K25 (Higher-order parabolic equations), 35K30. arXiv math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** An order-2b evolution equation ∂<sub>t</sub> u = (−1)<sup>b−1</sup> ∑<sub>\|α\|=2b</sub> a\_α ∂<sup>α</sup> u + lower terms is Petrovskii 2b-parabolic if the real part of its principal spatial symbol stays at most −δ\|ξ\|<sup>2b</sup> for some δ &gt; 0.
 
@@ -5787,7 +5787,7 @@
 
 **Remember:** When (I + hA)⁻¹ is everywhere defined and nonexpansive, Crandall–Liggett implicit steps yield unique contraction flows.
 
-*True by definition.* Rank \#5827. MSC 35K90 (Abstract parabolic equations), 35B30. arXiv math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#9054. MSC 35K90 (Abstract parabolic equations), 35B30. arXiv math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An operator A on a Banach space is accretive when each implicit step is nonexpansive: ‖u−v‖ ≤ ‖u−v+h(Au−Av)‖ for every h &gt; 0 and all domain points u, v. Maximal accretivity also requires u + hAu to reach every value for each h. A mild solution at time t is the limit of n implicit steps of length t/n.
 
@@ -5805,7 +5805,7 @@
 
 **Remember:** Viscosity solutions of uₜ = \|∇u\| div(∇u/\|∇u\|) evolve all level sets by curvature invariant under relabeling.
 
-*True by definition.* Rank \#6782. MSC 35K93 (Quasilinear parabolic equations with mean curvature operator). arXiv math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#12144. MSC 35K93 (Quasilinear parabolic equations with mean curvature operator). arXiv math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Level-set mean curvature flow evolves a smooth u(x,t) by ∂u/∂t = \|∇u\| div n, where n = ∇u/\|∇u\| is the unit normal and ∇u ≠ 0. Divided by \|∇u\|, it says that each level set moves with normal speed equal to its mean curvature, which only the level sets determine.
 
@@ -5823,7 +5823,7 @@
 
 **Remember:** Rescaling space by e<sup>−t</sup> and variance by 1−e<sup>−2t</sup> gives the closed-form Mehler kernel for Ornstein–Uhlenbeck heat flow.
 
-*True by definition.* Rank \#6795. MSC 35K08 (Heat kernel), 35K15, 60J60. arXiv math.AP, math.PR. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#10773. MSC 35K08 (Heat kernel), 35K15, 60J60. arXiv math.AP, math.PR. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Mehler kernel is the explicit Gaussian fundamental solution of the Ornstein–Uhlenbeck parabolic equation ∂<sub>t</sub> u = Δu − x·∇u (and quantum harmonic oscillator semigroup), evolving initial data by integrating against the Gaussian of mean e<sup>−t</sup>x and variance (1 − e<sup>−2t</sup>)I.
 
@@ -5842,7 +5842,7 @@
 
 **Remember:** Pairing a Hilbert trial space with a stronger-norm coercive test space solves weak parabolic PDEs beyond Lax–Milgram.
 
-*Makes the theorem clean to state or prove.* Rank \#6807. MSC 35K10 (Second-order parabolic equations), 35D30. arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#8941. MSC 35K10 (Second-order parabolic equations), 35D30. arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Let H be a Hilbert space and V ⊂ H a normed space with a stronger norm. A bilinear form B on H × V is coercive on V if B(v,v) ≥ α‖v‖²ᵥ for some α &gt; 0 and all v in V. For each fixed v, B(·,v) need only be continuous on H.
 
@@ -5860,7 +5860,7 @@
 
 **Remember:** Adding −∂<sub>x</sub>⁴ u overwhelms backward-heat instability −∂<sub>x</sub>² u at high modes, keeping Kuramoto–Sivashinsky globally smooth.
 
-*Rules out counterexamples.* Rank \#6816. MSC 35K25 (Higher-order parabolic equations), 35K55, 35B41. arXiv math.AP, nlin.CD. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#11153. MSC 35K25 (Higher-order parabolic equations), 35K55, 35B41. arXiv math.AP, nlin.CD. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The Kuramoto–Sivashinsky equation u<sub>t</sub> + u<sub>xxxx</sub> + u<sub>xx</sub> + u u<sub>x</sub> = 0 is a fourth-order nonlinear parabolic PDE combining long-wave anti-diffusion u<sub>xx</sub> with stabilizing short-wave hyperdiffusion u<sub>xxxx</sub>.
 
@@ -5879,7 +5879,7 @@
 
 **Remember:** For 0 &lt; m &lt; 1, diffusivity m u<sup>m−1</sup> blows up at u = 0, giving fast diffusion infinite speed and finite-time extinction.
 
-*Makes the theorem clean to state or prove.* Rank \#6834. MSC 35K67 (Singular parabolic equations), 35K65, 35K55. arXiv math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#11462. MSC 35K67 (Singular parabolic equations), 35K65, 35K55. arXiv math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The fast diffusion equation ∂<sub>t</sub> u = Δ(u<sup>m</sup>) = div(m u<sup>m−1</sup> ∇u) with 0 &lt; m &lt; 1 is a singular parabolic PDE whose diffusion coefficient m u<sup>m−1</sup> diverges wherever u vanishes.
 
@@ -5897,7 +5897,7 @@
 
 **Remember:** Weighting L²(ℝⁿ) by the Gaussian measure γ makes Ornstein–Uhlenbeck symmetric with discrete Hermite spectrum.
 
-*Makes the theorem clean to state or prove.* Rank \#7866. MSC 35K15 (Initial value problems for second-order parabolic equations), 47D07, 60G15. arXiv math.AP, math.PR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#8688. MSC 35K15 (Initial value problems for second-order parabolic equations), 47D07, 60G15. arXiv math.AP, math.PR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The Ornstein–Uhlenbeck operator Lu = Δu − x·∇u on ℝⁿ is symmetric and negative semidefinite in the Gaussian-weighted Hilbert space L²(ℝⁿ, dγ) where dγ = (2π)<sup>−n/2</sup> e<sup>−\|x\|²/2</sup> dx.
 
@@ -5916,7 +5916,7 @@
 
 **Remember:** Separating fast voltage v from slow recovery w (ε ≪ 1) builds solitary nerve pulses by singular perturbation.
 
-*Makes the theorem clean to state or prove.* Rank \#7876. MSC 35K57 (Reaction-diffusion equations), 35C07, 92C20. arXiv math.AP, q-bio.NC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#9173. MSC 35K57 (Reaction-diffusion equations), 35C07, 92C20. arXiv math.AP, q-bio.NC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The FitzHugh–Nagumo reaction–diffusion system ∂<sub>t</sub> v = ∂<sub>x</sub>² v + f(v) − w, ∂<sub>t</sub> w = ε(v − γw) pairs a cubic bistable activator v with a slow linear recovery variable w (0 &lt; ε ≪ 1).
 
@@ -5935,7 +5935,7 @@
 
 **Remember:** Requiring u f(u) ≤ C − c\|u\|ᵖ turns L² energy into E′ + λE ≤ K, ruling out blow-up and giving a uniform absorbing ball.
 
-*Rules out counterexamples.* Rank \#7888. MSC 35K58 (Semilinear parabolic equations), 35B40, 35K55. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#7532. MSC 35K58 (Semilinear parabolic equations), 35B40, 35K55. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A semilinear reaction term f(u) in ∂t u − Δu = f(u) is dissipative if u f(u) ≤ C − c\|u\|ᵖ (or limsup{\|u\|→∞} f(u)/u &lt; λ₁) so large amplitudes are pulled back toward zero.
 
@@ -5954,7 +5954,7 @@
 
 **Remember:** Applying (I − ∂<sub>x</sub>²)⁻¹ to u<sub>t</sub> − u<sub>xxt</sub> = −(u + ½u²)<sub>x</sub> turns the pseudoparabolic PDE into a locally Lipschitz ODE on H¹(ℝ).
 
-*Makes the theorem clean to state or prove.* Rank \#7902. MSC 35K70 (Ultraparabolic equations, pseudoparabolic equations, etc.), 35Q53, 76B15. arXiv math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#9910. MSC 35K70 (Ultraparabolic equations, pseudoparabolic equations, etc.), 35Q53, 76B15. arXiv math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Benjamin–Bona–Mahony (regularized long-wave) equation u<sub>t</sub> + u<sub>x</sub> + u u<sub>x</sub> − u<sub>xxt</sub> = 0 is a Sobolev/pseudoparabolic equation containing the mixed third derivative −u<sub>xxt</sub>.
 
@@ -5972,7 +5972,7 @@
 
 **Remember:** Choosing g(\|∇u\|) = (1 + \|∇u\|²/K²)⁻¹ diffuses flat noise normally while freezing or sharpening edges where \|∇u\| &gt; K.
 
-*Makes the theorem clean to state or prove.* Rank \#8814. MSC 35K59 (Quasilinear parabolic equations), 35K55, 68U10. arXiv math.AP, cs.CV. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#9125. MSC 35K59 (Quasilinear parabolic equations), 35K55, 68U10. arXiv math.AP, cs.CV. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Anisotropic Perona–Malik diffusion evolves an image u by the quasilinear PDE ∂<sub>t</sub> u = div(g(\|∇u\|) ∇u), where the diffusivity g(s) decreases toward zero as the gradient magnitude s = \|∇u\| grows.
 
@@ -5991,7 +5991,7 @@
 
 **Remember:** Factoring the linear part as −(1+Δ)² peaks growth at \|k\| = 1 while keeping Swift–Hohenberg a Lyapunov gradient flow.
 
-*Makes the theorem clean to state or prove.* Rank \#8831. MSC 35K91 (Semilinear parabolic equations with Laplacian, bi-Laplacian or poly-Laplacian), 35K25, 35B36. arXiv math.AP, nlin.PS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#11967. MSC 35K91 (Semilinear parabolic equations with Laplacian, bi-Laplacian or poly-Laplacian), 35K25, 35B36. arXiv math.AP, nlin.PS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Swift–Hohenberg equation ∂<sub>t</sub> u = r u − (1 + Δ)² u − u³ is a fourth-order semilinear parabolic PDE whose linear symbol r − (1 − \|k\|²)² attains its maximum r on the unit wavenumber ring \|k\| = 1.
 
@@ -6010,7 +6010,7 @@
 
 **Remember:** Keeping density shifts only in buoyancy gθe<sub>n</sub> reduces convection to an incompressible parabolic velocity–heat system.
 
-*Makes the theorem clean to state or prove.* Rank \#9534. MSC 35K40 (Second-order parabolic systems), 76D05, 35Q35. arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#9780. MSC 35K40 (Second-order parabolic systems), 76D05, 35Q35. arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The Boussinesq convection system couples incompressible viscous momentum ∂<sub>t</sub> u + (u·∇)u − νΔu + ∇p = gθ e<sub>n</sub>, div u = 0 with heat advection-diffusion ∂<sub>t</sub> θ + u·∇θ − κΔθ = 0.
 
@@ -6029,7 +6029,7 @@
 
 **Remember:** Bounding \|u(x, t)\| ≤ A exp(B\|x\|²) rules out Tychonoff's nonzero solutions from zero data and restores uniqueness.
 
-*Rules out counterexamples.* Rank \#10191. MSC 35K05 (Heat equation). arXiv math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#4311. MSC 35K05 (Heat equation). arXiv math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A heat solution has Gaussian-bounded growth if for each finite time T some constants A, B &gt; 0 give \|u(x,t)\| ≤ A exp(B\|x\|²) for all x and 0 ≤ t ≤ T. Here u is continuous through time zero, with continuous first time and second space derivatives at positive times.
 
@@ -6045,7 +6045,7 @@
 
 **Remember:** A rigidly rotating frame φ = θ − ωt turns 2D excitable chemical spirals into stationary elliptic core-defect solutions.
 
-*Makes the theorem clean to state or prove.* Rank \#10703. MSC 35K57 (Reaction-diffusion equations), 35B32, 92E20. arXiv math.AP, nlin.PS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#7512. MSC 35K57 (Reaction-diffusion equations), 35B32, 92E20. arXiv math.AP, nlin.PS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An excitable or oscillatory reaction–diffusion system (such as the Oregonator model of Belousov–Zhabotinsky kinetics) supports rigidly rotating spiral waves of the form u(r, θ, t) = U(r, θ − ωt) in ℝ².
 
@@ -6064,7 +6064,7 @@
 
 **Remember:** Setting ∂<sub>n</sub> u + σ(u⁴ − u₀⁴) = 0 turns radiative heat flow into a convex subdifferential evolution with unique solutions.
 
-*Makes the theorem clean to state or prove.* Rank \#10715. MSC 35K60 (Nonlinear initial, boundary and initial-boundary value problems for linear parabolic equations), 35K20, 80A19. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#8347. MSC 35K60 (Nonlinear initial, boundary and initial-boundary value problems for linear parabolic equations), 35K20, 80A19. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The radiative heat IBVP solves the linear heat equation ∂<sub>t</sub> u − Δu = 0 in Ω × (0, T) subject to the nonlinear Stefan–Boltzmann boundary law ∂<sub>n</sub> u + σ(\|u\|³u − u₀⁴) = 0 on ∂Ω.
 
@@ -6083,7 +6083,7 @@
 
 **Remember:** Because exp(−tP) inherits self-adjointness from P, its integral kernel satisfies K(t,x,y) = K(t,y,x) automatically.
 
-*True by definition. Confidence: medium.* Rank \#11196. MSC 35K08 (Heat kernel), 35P05. arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition. Confidence: medium.* Rank \#5509. MSC 35K08 (Heat kernel), 35P05. arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The heat kernel of an operator P in L²(M,μ) is the function K(t,x,y) that represents the heat operator: (exp(−tP)f)(x) = ∫ K(t,x,y)f(y) dμ(y) for t &gt; 0.
 
@@ -6099,7 +6099,7 @@
 
 **Remember:** Testing ∫∫(uφₜ + uᵐΔφ) = 0 lets compactly supported Barenblatt mounds solve uₜ = Δ(uᵐ) at finite speed.
 
-*Makes the theorem clean to state or prove.* Rank \#11510. MSC 35K65 (Degenerate parabolic equations), 35K55, 35D30. arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#13240. MSC 35K65 (Degenerate parabolic equations), 35K55, 35D30. arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A weak solution of ∂u/∂t = Δ(uᵐ), m &gt; 1, is a nonnegative u with ∫∫(u∂φ/∂t + uᵐΔφ)dxdt = 0 for every test function φ. The test functions are smooth with compact support in ℝⁿ × (0,∞). The solution u itself need not be differentiable.
 
@@ -6117,7 +6117,7 @@
 
 **Remember:** Demanding ∂ₜ\|u − k\| + div(sgn(u − k)(f(u) − f(k))) ≤ 0 for all k ∈ ℝ yields L¹ contraction and uniqueness.
 
-*Rules out counterexamples.* Rank \#335. MSC 35L67 (Shocks and singularities for hyperbolic equations), 35L65, 35D30. arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
+*Rules out counterexamples.* Rank \#4496. MSC 35L67 (Shocks and singularities for hyperbolic equations), 35L65, 35D30. arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A Kružkov entropy solution of a scalar conservation law with flux f is a bounded weak solution whose distance \|u − k\| to every constant state k can only be dissipated. That is, it attains its initial data locally in L¹, and ∂ₜ\|u−k\| + div(sgn(u−k)(f(u)−f(k))) ≤ 0 in distributions for every real k.
 
@@ -6136,7 +6136,7 @@
 
 **Remember:** Symmetric matrices Aʲ with A⁰ ≥ cI let integration by parts remove derivatives and give Grönwall L² bounds.
 
-*True by definition. Confidence: medium.* Rank \#1204. MSC 35L45 (Initial value problems for first-order hyperbolic systems), 35L15, 35B45. arXiv math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition. Confidence: medium.* Rank \#3192. MSC 35L45 (Initial value problems for first-order hyperbolic systems), 35L15, 35B45. arXiv math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Consider a first-order system A⁰∂ₜU + Σ Aʲ∂ⱼU + BU = F for a vector function U. It is symmetric hyperbolic when every Aʲ is symmetric and A⁰ ≥ cI for some c &gt; 0. The wave equation ∂ₜ²u = Σ ∂ᵢ(aⁱʲ∂ⱼu), with (aⁱʲ) symmetric and (aⁱʲ) ≥ cI, becomes such a system for U = (u, ∂ₜu, ∇u).
 
@@ -6154,7 +6154,7 @@
 
 **Remember:** Integrating uₜ + f(u)ₓ = 0 against smooth tests forces any jump discontinuity to move at speed \[f(u)\]/\[u\].
 
-*True by definition.* Rank \#1209. MSC 35L67 (Shocks and singularities for hyperbolic equations), 76L05. arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#2445. MSC 35L67 (Shocks and singularities for hyperbolic equations), 76L05. arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A locally bounded u solves uₜ + f(u)ₓ = 0 weakly if ∫∫(uφₜ + f(u)φₓ) dx dt = 0 for every smooth compactly supported test φ. Smooth pieces satisfy the equation classically, so any mismatch can only sit on a jump.
 
@@ -6172,7 +6172,7 @@
 
 **Remember:** A strictly convex entropy η gives positive-definite Hessian D<sup>2η</sup> that symmetrizes Df<sup>j</sup> for local H<sup>s</sup> existence.
 
-*True by definition.* Rank \#1648. MSC 35L65 (Hyperbolic conservation laws), 35L45. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#3499. MSC 35L65 (Hyperbolic conservation laws), 35L45. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A strictly convex entropy for uₜ + Σ ∂ⱼfʲ(u) = 0 is a function η with positive definite Hessian D²η and fluxes qʲ with ∇qʲ = ∇η Dfʲ.
 
@@ -6191,7 +6191,7 @@
 
 **Remember:** The gap η(u\|v) = η(u) − η(v) − ∇η(v)(u−v) acts like \|u−v\|<sup>2</sup> and dies via Grönwall against smooth v.
 
-*Makes the theorem clean to state or prove.* Rank \#1655. MSC 35L65 (Hyperbolic conservation laws), 35B35. arXiv math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#3591. MSC 35L65 (Hyperbolic conservation laws), 35B35. arXiv math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a strictly convex entropy η, the relative entropy is η(u\|v) = η(u) − η(v) − ∇η(v)(u − v), the gap between η and its tangent plane at v. It is comparable to \|u − v\|² on bounded sets, so it works as a squared distance.
 
@@ -6210,7 +6210,7 @@
 
 **Remember:** A metric of signature (−,+,…,+) fixes light cones everywhere, making the covariant d'Alembertian □<sub>g</sub> hyperbolic.
 
-*Makes the theorem clean to state or prove.* Rank \#2215. MSC 35L10 (Second-order hyperbolic equations), 58J45. arXiv math.AP, gr-qc. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#3484. MSC 35L10 (Second-order hyperbolic equations), 58J45. arXiv math.AP, gr-qc. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A second-order linear PDE g<sup>μν</sup>(x) ∂\_μ ∂\_ν u + lower terms = 0 is normally hyperbolic when its principal symbol comes from a Lorentzian metric g of signature (−, +, …, +). The null vectors g(v, v) = 0 form a double light cone at every spacetime point.
 
@@ -6228,7 +6228,7 @@
 
 **Remember:** Testing against convex η(u) turns viscous dissipation −ε η''(u) u<sub>x</sub><sup>2</sup> ≤ 0 into every distributional entropy bound.
 
-*True by definition.* Rank \#2226. MSC 35L65 (Hyperbolic conservation laws), 35D30. arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#7583. MSC 35L65 (Hyperbolic conservation laws), 35D30. arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A bounded function u is an entropy solution of uₜ + f(u)ₓ = 0 if η(u)ₜ + q(u)ₓ ≤ 0 in the sense of distributions for every entropy pair. An entropy pair is a convex η with flux q′ = η′f′, and convexity means η″ ≥ 0.
 
@@ -6246,7 +6246,7 @@
 
 **Remember:** Concatenating n smooth k-wave curves along an eigenbasis solves nearby Riemann problems by local invertibility.
 
-*Makes the theorem clean to state or prove.* Rank \#2238. MSC 35L65 (Hyperbolic conservation laws), 35L67. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#4468. MSC 35L65 (Hyperbolic conservation laws), 35L67. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A system uₜ + f(u)ₓ = 0 is strictly hyperbolic if Df has n distinct real eigenvalues λₖ, with eigenvectors rₖ. The k-th field is genuinely nonlinear if ∇λₖ · rₖ ≠ 0 everywhere, and linearly degenerate if ∇λₖ · rₖ = 0 everywhere. The k-wave curve through a state uₗ is the set of states joined to uₗ by one admissible k-wave: a shock, a rarefaction or a contact discontinuity.
 
@@ -6264,7 +6264,7 @@
 
 **Remember:** Minimizing U<sub>0</sub>(y) + t f<sup>\*</sup>((x−y)/t) yields explicit entropy solutions whose monotone minimizer gives Oleinik.
 
-*Makes the theorem clean to state or prove.* Rank \#2252. MSC 35L65 (Hyperbolic conservation laws), 35F21. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#4486. MSC 35L65 (Hyperbolic conservation laws), 35F21. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a uniformly convex flux f with Legendre transform f\*, let y(x, t) minimise U₀(y) + t f\*((x − y)/t), where U₀ is a primitive of the initial data. The Lax–Oleinik solution is u(x, t) = (f\*)′((x − y(x, t))/t).
 
@@ -6283,7 +6283,7 @@
 
 **Remember:** Requiring a real eigenbasis for A in ∂<sub>t</sub> u + A∂<sub>x</sub> u = 0 splits the system into scalar waves with bounded L<sup>2</sup> norm.
 
-*Rules out counterexamples.* Rank \#2986. MSC 35L40 (First-order hyperbolic systems). arXiv math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Rules out counterexamples.* Rank \#8884. MSC 35L40 (First-order hyperbolic systems). arXiv math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The system ∂ₜu + A∂ₓu = 0, with a constant real matrix A, is strongly hyperbolic when A has a real eigenbasis, not just real eigenvalues. In that basis the system splits into scalar equations, each translating its data at a real speed.
 
@@ -6299,7 +6299,7 @@
 
 **Remember:** Requiring every causal curve to hit Σ once splits spacetime into ℝ × Σ for global curved-wave existence.
 
-*Rules out counterexamples.* Rank \#3004. MSC 35L15 (Initial value problems for second-order hyperbolic equations), 58J45, 83C05. arXiv math.AP, gr-qc. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#6341. MSC 35L15 (Initial value problems for second-order hyperbolic equations), 58J45, 83C05. arXiv math.AP, gr-qc. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Cauchy hypersurface Σ in a Lorentzian manifold M is an achronal hypersurface intersected exactly once by every inextendible causal curve. A spacetime admitting a Cauchy hypersurface is called globally hyperbolic.
 
@@ -6318,7 +6318,7 @@
 
 **Remember:** Hermitian Clifford matrices α<sup>j</sup> with (α<sup>j</sup>)<sup>2</sup> = I make the Dirac PDE symmetric hyperbolic with causal speed c.
 
-*True by definition.* Rank \#3016. MSC 35L40 (First-order hyperbolic systems), 35Q40. arXiv math.AP, math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2786. MSC 35L40 (First-order hyperbolic systems), 35Q40. arXiv math.AP, math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The free Dirac equation i ∂<sub>t</sub> ψ = −i c ∑<sub>j</sub> α<sup>j</sup> ∂<sub>j</sub> ψ + m c<sup>2</sup> β ψ uses 4×4 Hermitian matrices α<sup>j</sup>, β obeying the Clifford anticommutation relations {α<sup>j</sup>, α<sup>k}</sup> = 2 δ<sup>jk</sup> I and {α<sup>j</sup>, β} = 0. Squaring the operator recovers the Klein–Gordon operator on every component.
 
@@ -6336,7 +6336,7 @@
 
 **Remember:** A maximal boundary subspace M with ⟨u, A\_ν u⟩ ≥ 0 matches incoming waves for L<sup>2</sup> well-posed hyperbolic IBVPs.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#3032. MSC 35L50 (Initial-boundary value problems for first-order hyperbolic systems), 35F45. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples. Confidence: medium.* Rank \#5539. MSC 35L50 (Initial-boundary value problems for first-order hyperbolic systems), 35F45. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** For a symmetric hyperbolic system ∂<sub>t</sub> u + ∑<sub>j</sub> A<sup>j</sup> ∂<sub>j</sub> u + Bu = f on Ω with boundary matrix A\_ν = ∑<sub>j</sub> ν<sub>j</sub> A<sup>j</sup>, a boundary subspace M(x) is maximal nonnegative (dissipative) if ⟨v, A\_ν v⟩ ≥ 0 for all v ∈ M(x) and M(x) cannot be strictly enlarged with this property.
 
@@ -6355,7 +6355,7 @@
 
 **Remember:** Telescoping flux updates U<sub>j</sub><sup>n+1</sup> = U<sub>j</sub><sup>n</sup> − (Δt/Δx)(F<sub>j+1/2</sub> − F<sub>j−1/2</sub>) force limits to obey Rankine–Hugoniot.
 
-*Rules out counterexamples.* Rank \#3042. MSC 35L65 (Hyperbolic conservation laws), 65M08. arXiv math.AP, math.NA. Level 3: graduate. Mechanism: Test Against Probes.
+*Rules out counterexamples.* Rank \#7748. MSC 35L65 (Hyperbolic conservation laws), 65M08. arXiv math.AP, math.NA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A numerical scheme for ∂<sub>t</sub> u + ∂<sub>x</sub> f(u) = 0 is in conservation form if cell updates take the telescoping flux difference U<sub>j</sub><sup>n+1</sup> = U<sub>j</sub><sup>n</sup> − (Δt/Δx)(F<sub>j+1/2</sub> − F<sub>j−1/2</sub>) with a consistent Lipschitz numerical flux F(u, …, u) = f(u).
 
@@ -6373,7 +6373,7 @@
 
 **Remember:** Uniform resolvent bounds (Kreiss constant) yield a positive Hermitian symmetrizer H(ξ) for L<sup>2</sup> energy stability.
 
-*True by definition.* Rank \#3826. MSC 35L45 (Initial value problems for first-order hyperbolic systems), 15A16. arXiv math.AP, math.NA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#6440. MSC 35L45 (Initial value problems for first-order hyperbolic systems), 15A16. arXiv math.AP, math.NA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For a family of matrices M(ξ), the Kreiss resolvent condition bounds ‖(zI − M(ξ))<sup>−1</sup>‖ ≤ K / (\|z\| − 1) outside the unit disk (or in a half-plane for generators). The Kreiss matrix theorem equates uniform power-boundedness to the existence of uniformly equivalent Hermitian symmetrizers H(ξ) with H(ξ) M(ξ) + M(ξ)<sup>\*</sup> H(ξ) ≤ 0.
 
@@ -6392,7 +6392,7 @@
 
 **Remember:** Rescaling u\_λ = λ<sup>2/(p−1)</sup> u(λt, λx) fixes critical Sobolev regularity s<sub>c</sub> = n/2 − 2/(p−1) for nonlinear waves.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#3838. MSC 35L70 (Second-order nonlinear hyperbolic equations), 35B33. arXiv math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9263. MSC 35L70 (Second-order nonlinear hyperbolic equations), 35B33. arXiv math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For the power-type nonlinear wave equation □u = ±\|u\|<sup>p−1</sup> u on ℝ<sup>1+n</sup>, the scaling map u\_λ(t, x) = λ<sup>2/(p−1)</sup> u(λt, λx) preserves the set of solutions. The critical Sobolev exponent s<sub>c</sub> = n/2 − 2/(p−1) is the unique regularity index whose homogeneous Ḣ<sup>s</sup> norm is scale-invariant.
 
@@ -6410,7 +6410,7 @@
 
 **Remember:** A defocusing sign +\|u\|<sup>p−1</sup>u adds positive ∫\|u\|<sup>p+1</sup>/(p+1) to energy, keeping H<sup>1</sup> norms bounded for all time.
 
-*True by definition. Confidence: medium.* Rank \#3854. MSC 35L71 (Second-order semilinear hyperbolic equations), 35B44. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition. Confidence: medium.* Rank \#558. MSC 35L71 (Second-order semilinear hyperbolic equations), 35B44. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A semilinear wave equation □u + \|u\|<sup>p−1</sup> u = 0 is called defocusing because its conserved energy E(u) = ∫ ((1/2)\|∂<sub>t</sub> u\|<sup>2</sup> + (1/2)\|∇u\|<sup>2</sup> + (1/(p+1))\|u\|<sup>p+1</sup>) dx is a sum of strictly nonnegative terms.
 
@@ -6428,7 +6428,7 @@
 
 **Remember:** Requiring λ<sub>k</sub>(u<sub>R</sub>) &lt; s &lt; λ<sub>k</sub>(u<sub>L</sub>) feeds n + 1 incoming waves into n jump equations, making shocks locally stable.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#3868. MSC 35L67 (Shocks and singularities for hyperbolic equations), 35L65. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples. Confidence: medium.* Rank \#10749. MSC 35L67 (Shocks and singularities for hyperbolic equations), 35L65. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A k-shock of speed s from uₗ to uᵣ is a Lax shock if λₖ(uᵣ) &lt; s &lt; λₖ(uₗ) and λₖ₋₁(uₗ) &lt; s &lt; λₖ₊₁(uᵣ). So k-characteristics enter the shock from both sides, and all other families cross it.
 
@@ -6446,7 +6446,7 @@
 
 **Remember:** Defining −Δ via the closed form ∫\|∇u\|<sup>2</sup> on H<sup>1</sup><sub>0</sub>(Ω) gives unitary wave evolution without smooth boundaries.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#4934. MSC 35L05 (Wave equation), 35L20, 47D09. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9275. MSC 35L05 (Wave equation), 35L20, 47D09. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** On an open set Ω ⊆ ℝⁿ, the Dirichlet Laplacian A is the self-adjoint operator given by the quadratic form ∫\|∇u\|² on H¹₀(Ω). Here H¹₀(Ω) is the closure of the smooth compactly supported functions in the Sobolev norm. The definition needs no smooth boundary, and A ≥ 0.
 
@@ -6462,7 +6462,7 @@
 
 **Remember:** Spherical averages M<sub>r</sub>(x, t) satisfy ∂<sub>t</sub><sup>2</sup> M + ((n−1)/t)∂<sub>t</sub> M = Δ<sub>x</sub> M, collapsing nD waves into a 1D singular PDE.
 
-*True by definition.* Rank \#4946. MSC 35L81 (Singular hyperbolic equations), 35L05, 35Q05. arXiv math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9164. MSC 35L81 (Singular hyperbolic equations), 35L05, 35Q05. arXiv math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Euler–Poisson–Darboux equation is ∂<sub>t</sub><sup>2</sup> u + (k/t) ∂t u = Δu (or in characteristic variables u{xy} + (N/(x+y))(u<sub>x</sub> + u<sub>y</sub>) = 0), featuring a regular singular damping coefficient at t = 0. For k = n − 1, it is satisfied identically by the spherical mean of any solution of the n-dimensional wave equation.
 
@@ -6480,7 +6480,7 @@
 
 **Remember:** Requiring ∇λ<sub>k</sub> · r<sub>k</sub> ≠ 0 makes wave speed vary with amplitude, forcing Riccati gradient blowup in finite time.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#4958. MSC 35L67 (Shocks and singularities for hyperbolic equations), 35B44, 35L65. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples. Confidence: medium.* Rank \#10555. MSC 35L67 (Shocks and singularities for hyperbolic equations), 35B44, 35L65. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A characteristic field is genuinely nonlinear if ∇λₖ · rₖ ≠ 0 everywhere, so the characteristic speed λₖ changes strictly along the eigenvector rₖ. Then the speed of a wave depends on its size, so one part of a wave can catch up with another.
 
@@ -6499,7 +6499,7 @@
 
 **Remember:** Requiring C<sub>ijkl</sub> a<sub>i</sub> ξ<sub>j</sub> a<sub>k</sub> ξ<sub>l</sub> ≥ c \|a\|<sup>2</sup> \|ξ\|<sup>2</sup> keeps elastic speeds real for Gårding L<sup>2</sup> well-posedness.
 
-*Rules out counterexamples.* Rank \#5838. MSC 35L52 (Initial value problems for second-order hyperbolic systems), 74H20, 49J45. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#10419. MSC 35L52 (Initial value problems for second-order hyperbolic systems), 74H20, 49J45. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** For a second-order hyperbolic system ρ ∂<sub>t</sub><sup>2</sup> u<sub>i</sub> = ∂j (C{ijkl} ∂<sub>l</sub> u<sub>k</sub>), the Legendre–Hadamard (rank-one convexity) condition requires the acoustic tensor A<sub>ik</sub>(ξ) = C<sub>ijkl</sub> ξ<sub>j</sub> ξ<sub>l</sub> to be uniformly positive definite for all unit ξ. It is strictly weaker than pointwise positivity on all matrices yet exact for plane waves.
 
@@ -6517,7 +6517,7 @@
 
 **Remember:** Bounding upward slopes u(x+z,t) − u(x,t) ≤ Cz/t immediately gives locally finite variation from L<sup>∞</sup> data alone.
 
-*Rules out counterexamples.* Rank \#5853. MSC 35L65 (Hyperbolic conservation laws), 35L67. arXiv math.AP. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#8694. MSC 35L65 (Hyperbolic conservation laws), 35L67. arXiv math.AP. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A solution of uₜ + f(u)ₓ = 0 satisfies Oleinik's condition if u(x+z, t) − u(x, t) ≤ Cz/t for all z &gt; 0 and t &gt; 0. So x ↦ u(x, t) − Cx/t is nonincreasing, and the solution can jump only downward.
 
@@ -6535,7 +6535,7 @@
 
 **Remember:** Requiring C(t+s) + C(t−s) = 2C(t)C(s) with C(0) = I characterizes Banach operators A with well-posed u'' = Au.
 
-*True by definition. Confidence: medium.* Rank \#6853. MSC 35L90 (Abstract hyperbolic equations), 47D09. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition. Confidence: medium.* Rank \#11521. MSC 35L90 (Abstract hyperbolic equations), 47D09. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A strongly continuous cosine operator family on a Banach space X is a family C(t) of bounded operators satisfying d'Alembert's functional equation C(t + s) + C(t − s) = 2 C(t) C(s) with C(0) = I. Its generator is A x = C''(0) x on the domain where t ↦ C(t) x is twice differentiable.
 
@@ -6553,7 +6553,7 @@
 
 **Remember:** Entire wave multipliers cos(t\|ξ\|), sin(t\|ξ\|)/\|ξ\| of exponential type \|t\| force kernel support inside B<sub>\|t\|</sub>.
 
-*True by definition.* Rank \#7915. MSC 35L05 (Wave equation), 42B10, 46F12. arXiv math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#11063. MSC 35L05 (Wave equation), 42B10, 46F12. arXiv math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** An entire function F on ℂⁿ has exponential type R when \|F(ζ)\| ≤ C(1 + \|ζ\|)ᴺ exp(R\|Im ζ\|) for some C and N. The wave multipliers cos(t\|ξ\|) and sin(t\|ξ\|)/\|ξ\| give the Fourier transform of a wave at time t from that of its data.
 
@@ -6569,7 +6569,7 @@
 
 **Remember:** Zero traction gives a secular Lopatinskii equation with one real root c<sub>R</sub> &lt; c<sub>S</sub> for localized surface waves.
 
-*Makes the theorem clean to state or prove.* Rank \#7930. MSC 35L53 (Initial-boundary value problems for second-order hyperbolic systems), 74J15. arXiv math.AP, math-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#10541. MSC 35L53 (Initial-boundary value problems for second-order hyperbolic systems), 74J15. arXiv math.AP, math-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** In a half-space elastic solid with traction-free boundary σ(u) · ν = 0, a Rayleigh wave is a coupled P–S mode decaying exponentially with depth while traveling along the surface at speed c<sub>R</sub>. Its speed satisfies Rayleigh's cubic secular equation, the zero locus of the Lopatinskii determinant on the imaginary axis.
 
@@ -6587,7 +6587,7 @@
 
 **Remember:** Distinct real eigenvalues of A ensure L² well-posedness for ∂ₜu + A∂ₓu + Bu = 0 regardless of the lower-order B.
 
-*Rules out counterexamples.* Rank \#8844. MSC 35L45 (Initial value problems for first-order hyperbolic systems), 35R25. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#12209. MSC 35L45 (Initial value problems for first-order hyperbolic systems), 35R25. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A first-order system ∂ₜu + A∂ₓu + Bu = 0 with constant s × s matrices A and B is strictly hyperbolic when A has s distinct real eigenvalues. It is weakly hyperbolic when the eigenvalues of A are real but may repeat.
 
@@ -6603,7 +6603,7 @@
 
 **Remember:** Defining TV(v) = sup<sub>h≠0</sub> ‖v(·+h) − v‖<sub>L<sup>1</sup></sub>/\|h\| makes L<sup>1</sup> contraction immediately force TV(u(t)) ≤ TV(u<sub>0</sub>).
 
-*True by definition.* Rank \#8852. MSC 35L65 (Hyperbolic conservation laws), 26A45. arXiv math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9667. MSC 35L65 (Hyperbolic conservation laws), 26A45. arXiv math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The total variation of a locally integrable function v on the line equals the supremum over h ≠ 0 of ‖v(· + h) − v‖ in L¹ divided by \|h\|. This translation form agrees with the usual supremum over partitions.
 
@@ -6621,7 +6621,7 @@
 
 **Remember:** Defining a mild solution by the group integral U(t) = S(t)U<sub>0</sub> + ∫<sub>0</sub><sup>t</sup> S(t−s)F(s) ds yields unique weak waves.
 
-*True by definition. Confidence: medium.* Rank \#9546. MSC 35L05 (Wave equation), 47D06, 35D30. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition. Confidence: medium.* Rank \#12578. MSC 35L05 (Wave equation), 47D06, 35D30. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Write the forced wave equation as U′ = 𝒜U + F, where U = (u, ∂ₜu) lies in the energy space. The operator 𝒜 generates a strongly continuous group S(t): bounded operators with S(t + s) = S(t)S(s) and S(t)x continuous in t. A mild solution is a function given by Duhamel's formula U(t) = S(t)U₀ + ∫₀ᵗ S(t − s)F(s) ds.
 
@@ -6639,7 +6639,7 @@
 
 **Remember:** Requiring det P<sub>m</sub>(τ, ξ) to have distinct real τ-roots defines higher-order strictly hyperbolic systems cleanly.
 
-*True by definition. Confidence: medium.* Rank \#9558. MSC 35L55 (Higher-order hyperbolic systems), 35L25. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition. Confidence: medium.* Rank \#12112. MSC 35L55 (Higher-order hyperbolic systems), 35L25. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A higher-order system P(t, x, ∂<sub>t</sub>, ∂<sub>x</sub>) u = f is strictly hyperbolic in the sense of Petrowsky (or Leray–Volevich for mixed orders) when the determinant of its principal symbol matrix det P<sub>m</sub>(t, x, τ, ξ) has only real, distinct roots τ for every nonzero spatial covector ξ.
 
@@ -6657,7 +6657,7 @@
 
 **Remember:** Where ∇λ<sub>k</sub> · r<sub>k</sub> = 0, integral curves match Hugoniot loci so jumps travel at λ<sub>k</sub> with zero entropy dissipation.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9570. MSC 35L65 (Hyperbolic conservation laws), 35L67. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12711. MSC 35L65 (Hyperbolic conservation laws), 35L67. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The k-th field of a hyperbolic system is linearly degenerate if ∇λₖ · rₖ = 0 everywhere, so the eigenvalue λₖ is constant along each curve tangent to the eigenvector rₖ. Linear systems are the extreme case in which every field is linearly degenerate.
 
@@ -6675,7 +6675,7 @@
 
 **Remember:** Requiring M(‖∇u‖<sup>2</sup>) ≥ m<sub>0</sub> &gt; 0 in u<sub>tt</sub> − M(‖∇u‖<sup>2</sup>)Δu = 0 keeps wave speed positive for Sobolev and analytic flow.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#9579. MSC 35L77 (Higher-order quasilinear hyperbolic equations), 35L72. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples. Confidence: medium.* Rank \#8740. MSC 35L77 (Higher-order quasilinear hyperbolic equations), 35L72. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The quasilinear Kirchhoff equation u<sub>tt</sub> − M(∫ \|∇u\|<sup>2</sup> dx) Δu = 0 (and its higher-order beam analogue with (−Δ)<sup>m</sup>) is called nondegenerate when the stiffness function satisfies M(s) ≥ m<sub>0</sub> &gt; 0 for all s ≥ 0.
 
@@ -6694,7 +6694,7 @@
 
 **Remember:** Adding −ν Δu<sub>t</sub> (ν &gt; 0) to □u = 0 bends eigenvalues into a left sector, turning waves into an analytic semigroup.
 
-*True by definition. Confidence: medium.* Rank \#10201. MSC 35L82 (Pseudohyperbolic equations), 35B65, 74D05. arXiv math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition. Confidence: medium.* Rank \#11265. MSC 35L82 (Pseudohyperbolic equations), 35B65, 74D05. arXiv math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The strongly damped (pseudohyperbolic) Kelvin–Voigt wave equation u<sub>tt</sub> − c<sup>2</sup> Δu − ν Δu<sub>t</sub> = 0 with ν &gt; 0 models viscoelastic stress combining elastic Hooke's law with viscous strain-rate resistance.
 
@@ -6712,7 +6712,7 @@
 
 **Remember:** Flipping the fourth-order sign to u<sub>tt</sub> − u<sub>xx</sub> + u<sub>xxxx</sub> = (u<sup>2</sup>)<sub>xx</sub> keeps linear frequencies real and stable.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#10725. MSC 35L75 (Higher-order nonlinear hyperbolic equations), 35Q53. arXiv math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Rules out counterexamples. Confidence: medium.* Rank \#12949. MSC 35L75 (Higher-order nonlinear hyperbolic equations), 35Q53. arXiv math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The 'good' Boussinesq equation u<sub>tt</sub> − u<sub>xx</sub> + u<sub>xxxx</sub> − (u<sup>2</sup>)<sub>xx</sub> = 0 modifies Boussinesq's original shallow-water model by taking a positive sign in front of u<sub>xxxx</sub>. Its linearized dispersion relation ω<sup>2</sup> = ξ<sup>2</sup> + ξ<sup>4</sup> stays strictly positive for all real wave numbers ξ.
 
@@ -6730,7 +6730,7 @@
 
 **Remember:** Coordinates wₖ whose gradients are left eigenvectors of A(u) turn uₜ + A(u)uₓ = 0 into scalar waves along λₖ.
 
-*Makes the theorem clean to state or prove.* Rank \#11205. MSC 35L65 (Hyperbolic conservation laws), 35L40, 74J30. arXiv math.AP. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#11390. MSC 35L65 (Hyperbolic conservation laws), 35L40, 74J30. arXiv math.AP. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A k-Riemann invariant of uₜ + A(u)uₓ = 0 is a function wₖ whose gradient is a left eigenvector of A for the eigenvalue λₖ.
 
@@ -6748,7 +6748,7 @@
 
 **Remember:** Keeping shear and rotary inertia turns Euler–Bernoulli beams into a coupled finite-speed hyperbolic IBVP.
 
-*Rules out counterexamples.* Rank \#11213. MSC 35L57 (Initial-boundary value problems for higher-order hyperbolic systems), 74K10. arXiv math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Rules out counterexamples.* Rank \#10665. MSC 35L57 (Initial-boundary value problems for higher-order hyperbolic systems), 74K10. arXiv math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Timoshenko–Ehrenfest beam system couples transverse deflection w and cross-section rotation φ via ρA ∂<sub>t</sub><sup>2</sup> w = κGA ∂<sub>x</sub>(∂<sub>x</sub> w − φ) and ρI ∂<sub>t</sub><sup>2</sup> φ = EI ∂<sub>x</sub><sup>2</sup> φ + κGA(∂<sub>x</sub> w − φ). Eliminating φ yields a fourth-order hyperbolic PDE with two finite wave speeds.
 
@@ -6766,7 +6766,7 @@
 
 **Remember:** Pairing u<sub>tt</sub> + Δ<sup>2</sup> u with stretching ‖∇u‖<sup>2</sup> Δu adds (1/4)‖∇u‖<sup>4</sup> to energy, giving global smooth beam solutions.
 
-*True by definition. Confidence: medium.* Rank \#11226. MSC 35L76 (Higher-order semilinear hyperbolic equations), 74K20. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition. Confidence: medium.* Rank \#12216. MSC 35L76 (Higher-order semilinear hyperbolic equations), 74K20. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Woinowsky-Krieger / Berger extensible beam and plate equation u<sub>tt</sub> + Δ<sup>2</sup> u − (a + b ‖∇u‖<sub>L<sup>2</sup></sub><sup>2</sup>) Δu = 0 with b &gt; 0 models large transverse vibrations where mid-plane stretching increases tension. Its conserved energy E = (1/2)‖u<sub>t</sub>‖<sup>2</sup> + (1/2)‖Δu‖<sup>2</sup> + (a/2)‖∇u‖<sup>2</sup> + (b/4)‖∇u‖<sup>4</sup> is coercive in H<sup>2</sup> × L<sup>2</sup>.
 
@@ -6784,7 +6784,7 @@
 
 **Remember:** Requiring symmetric A<sup>k</sup> and positive B + B<sup>\*</sup> − ∑ ∂<sub>k</sub> A<sup>k</sup> ≥ cI yields one L<sup>2</sup> energy bound independent of PDE type.
 
-*True by definition. Confidence: medium.* Rank \#622. MSC 35M30 (Mixed-type systems of PDEs), 35F45. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition. Confidence: medium.* Rank \#2104. MSC 35M30 (Mixed-type systems of PDEs), 35F45. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A first-order system L u = ∑<sub>k</sub> A<sup>k</sup> ∂<sub>k</sub> u + B u = f is symmetric positive in the sense of Friedrichs if every matrix A<sup>k</sup> is real symmetric and the zeroth-order combination K = B + B<sup>\*</sup> − ∑<sub>k</sub> ∂<sub>k</sub> A<sup>k</sup> is uniformly positive definite (K ≥ c I &gt; 0) throughout Ω.
 
@@ -6802,7 +6802,7 @@
 
 **Remember:** Reducing linear type-change PDEs to u<sub>xx</sub> + x u<sub>yy</sub> = 0 fixes exact semicubical characteristics at x = 0.
 
-*True by definition.* Rank \#1215. MSC 35M10 (PDEs of mixed type), 76H05. arXiv math.AP. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#3953. MSC 35M10 (PDEs of mixed type), 76H05. arXiv math.AP. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Euler–Tricomi equation u<sub>xx</sub> + x u<sub>yy</sub> = 0 is the canonical second-order linear PDE of mixed type: elliptic for x &gt; 0, parabolic on the sonic line x = 0, and hyperbolic for x &lt; 0 with cusped semicubical characteristics y ± (2/3)(−x)<sup>3/2</sup> = C.
 
@@ -6820,7 +6820,7 @@
 
 **Remember:** Swapping (x, y) for velocity (v, θ) turns nonlinear 2D transonic gas flow into linear mixed-type Chaplygin PDE.
 
-*True by definition.* Rank \#1668. MSC 35M10 (PDEs of mixed type), 76H05. arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4077. MSC 35M10 (PDEs of mixed type), 76H05. arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The hodograph transformation interchanges independent spatial coordinates (x, y) with the velocity magnitude and angle (v, θ) for steady 2D irrotational compressible flow. In these variables the velocity potential Φ(v, θ) solves Chaplygin's linear mixed-type PDE ∂\_θ<sup>2</sup> Φ + (v<sup>2</sup>/(1 − v<sup>2</sup>/c<sup>2</sup>)) ∂<sub>v</sub><sup>2</sup> Φ + v ∂<sub>v</sub> Φ = 0.
 
@@ -6838,7 +6838,7 @@
 
 **Remember:** Leaving one hyperbolic characteristic arc free turns an overdetermined Dirichlet problem into Tricomi's unique BVP.
 
-*Rules out counterexamples.* Rank \#1676. MSC 35M12 (Boundary value problems for PDEs of mixed type), 76H05. arXiv math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#5625. MSC 35M12 (Boundary value problems for PDEs of mixed type), 76H05. arXiv math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** On a Tricomi domain bounded by a smooth elliptic arc σ in {x &gt; 0} and two intersecting characteristic arcs AC and BC in {x &lt; 0}, the Tricomi boundary value problem prescribes u on σ ∪ AC while leaving the second characteristic arc BC completely free.
 
@@ -6856,7 +6856,7 @@
 
 **Remember:** Minimizing elastic energy on the cone {u·ν ≤ 0} solves Signorini's ambiguous-boundary problem automatically.
 
-*Makes the theorem clean to state or prove.* Rank \#3887. MSC 35M85 (Unilateral problems for linear PDEs of mixed type and variational inequalities with partial differential operators of mixed type), 49J40, 74M15. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#8296. MSC 35M85 (Unilateral problems for linear PDEs of mixed type and variational inequalities with partial differential operators of mixed type), 49J40, 74M15. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In the Signorini unilateral problem (and its mixed-type / degenerate extensions), the boundary partition between contact and separation is unknown in advance; Fichera defined the admissible cone K = {v ∈ H<sup>1</sup> : v · ν ≤ 0 on Γ<sub>C</sub>} and cast equilibrium as a single variational inequality over K.
 
@@ -6874,7 +6874,7 @@
 
 **Remember:** Coupling transport v·∇<sub>x</sub> with velocity diffusion Δ<sub>v</sub> gives a smooth fundamental solution despite missing Δ<sub>x</sub>.
 
-*True by definition. Confidence: medium.* Rank \#4977. MSC 35M11 (Initial value problems for PDEs of mixed type), 35H10, 35K65. arXiv math.AP, math.PR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition. Confidence: medium.* Rank \#9893. MSC 35M11 (Initial value problems for PDEs of mixed type), 35H10, 35K65. arXiv math.AP, math.PR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The kinetic Fokker–Planck or Kolmogorov ultraparabolic equation ∂<sub>t</sub> f + v · ∇<sub>x</sub> f = Δ<sub>v</sub> f is of mixed hyperbolic–parabolic type: purely hyperbolic (transport) in position x and parabolic (diffusive) only in velocity v.
 
@@ -6893,7 +6893,7 @@
 
 **Remember:** Advecting entropy S and Bernoulli head B along streamlines separates hyperbolic vorticity from mixed acoustics.
 
-*True by definition.* Rank \#4986. MSC 35M30 (Mixed-type systems of PDEs), 35Q31, 76H05. arXiv math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5411. MSC 35M30 (Mixed-type systems of PDEs), 35Q31, 76H05. arXiv math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In steady compressible Euler flow, the Bernoulli quantity B = (1/2)\|v\|<sup>2</sup> + h(ρ, S) and specific entropy S stay constant along every streamline (v · ∇B = 0, v · ∇S = 0), while the remaining acoustic subsystem switches from elliptic (M &lt; 1) to hyperbolic (M &gt; 1).
 
@@ -6911,7 +6911,7 @@
 
 **Remember:** Requiring a(u, v − u) ≥ ⟨f, v − u⟩ on closed convex K gives unique solutions for coercive mixed linear PDEs.
 
-*True by definition.* Rank \#6866. MSC 35M85 (Unilateral problems for linear PDEs of mixed type and variational inequalities with partial differential operators of mixed type), 49J40. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#3905. MSC 35M85 (Unilateral problems for linear PDEs of mixed type and variational inequalities with partial differential operators of mixed type), 49J40. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a coercive (not necessarily symmetric) bilinear form a(u, v) arising from a linear Friedrichs or Fichera degenerate elliptic–parabolic operator and a closed convex set K, the Stampacchia–Lions variational inequality seeks u ∈ K with a(u, v − u) ≥ ⟨f, v − u⟩ for all v ∈ K.
 
@@ -6929,7 +6929,7 @@
 
 **Remember:** Prescribing data on one characteristic and the sonic line turns Tricomi's hyperbolic half into a Darboux integral.
 
-*True by definition.* Rank \#7948. MSC 35M11 (Initial value problems for PDEs of mixed type), 35L15. arXiv math.AP. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#12399. MSC 35M11 (Initial value problems for PDEs of mixed type), 35L15. arXiv math.AP. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In the hyperbolic half-plane of a mixed-type equation like Tricomi or Lavrent'ev–Bitsadze, the Cauchy–Goursat (Darboux) problem prescribes u along the sonic line (or its normal derivative) together with u along one issuing characteristic curve.
 
@@ -6947,7 +6947,7 @@
 
 **Remember:** Where van der Waals pressure has p'(v) &gt; 0, speeds ±√(−p'(v)) turn imaginary, making the p-system mixed type.
 
-*Makes the theorem clean to state or prove.* Rank \#7958. MSC 35M30 (Mixed-type systems of PDEs), 35L65, 76T10. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#7684. MSC 35M30 (Mixed-type systems of PDEs), 35L65, 76T10. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** In the 1D isothermal p-system v<sub>t</sub> − u<sub>x</sub> = 0, u<sub>t</sub> + p(v)<sub>x</sub> = 0 with a van der Waals equation of state below the critical temperature, the derivative p'(v) is negative in the liquid and vapor phases (hyperbolic, real speeds ±√(−p'(v))) and positive in the spinodal interval (elliptic, imaginary speeds).
 
@@ -6965,7 +6965,7 @@
 
 **Remember:** Lorentz force (curl B)×B cancels induction curl(u×B) in total energy, closing the resistive MHD IBVP energy law.
 
-*True by definition. Confidence: medium.* Rank \#7974. MSC 35M33 (Initial-boundary value problems for mixed-type systems of PDEs), 76W05. arXiv math.AP, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition. Confidence: medium.* Rank \#5606. MSC 35M33 (Initial-boundary value problems for mixed-type systems of PDEs), 76W05. arXiv math.AP, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Resistive magnetohydrodynamics (MHD) couples inviscid hyperbolic Euler fluid equations (velocity u, density ρ) with the parabolic magnetic induction equation B<sub>t</sub> − η ΔB = curl(u × B) and div B = 0, subject to slip and perfectly conducting boundary conditions u · ν = 0, B · ν = 0, (curl B) × ν = 0.
 
@@ -6983,7 +6983,7 @@
 
 **Remember:** Anisotropic Mach-1 scaling reduces full Euler flow to the quasilinear mixed-type PDE φ<sub>x</sub> φ<sub>xx</sub> − φ<sub>yy</sub> = 0.
 
-*True by definition. Confidence: medium.* Rank \#8859. MSC 35M10 (PDEs of mixed type), 76H05. arXiv math.AP. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition. Confidence: medium.* Rank \#7716. MSC 35M10 (PDEs of mixed type), 76H05. arXiv math.AP. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Near uniform sonic flow (M<sub>∞</sub> ≈ 1) past a thin airfoil of thickness δ ≪ 1, rescaling the transverse coordinate by δ<sup>1/3</sup> and perturbation potential by δ<sup>2/3</sup> yields the Kármán–Guderley (transonic small-disturbance) equation (K − (γ + 1) φ<sub>x</sub>) φ<sub>xx</sub> + φ<sub>yy</sub> = 0.
 
@@ -7001,7 +7001,7 @@
 
 **Remember:** Canceling γ∇θ·u<sub>t</sub> against γθ div u<sub>t</sub> gives one monotone energy functional for coupled thermoelasticity.
 
-*True by definition. Confidence: medium.* Rank \#8874. MSC 35M31 (Initial value problems for mixed-type systems of PDEs), 74F05. arXiv math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition. Confidence: medium.* Rank \#10236. MSC 35M31 (Initial value problems for mixed-type systems of PDEs), 74F05. arXiv math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Linear thermoelasticity couples hyperbolic elastic displacement u<sub>tt</sub> − μΔu − (λ + μ)∇ div u + γ∇θ = 0 with parabolic heat conduction θ<sub>t</sub> − κΔθ + γ div u<sub>t</sub> = 0, where γ is the thermal stress coupling constant.
 
@@ -7019,7 +7019,7 @@
 
 **Remember:** Equalizing areas across the spinodal loop selects the unique zero-dissipation stationary phase jump.
 
-*Rules out counterexamples.* Rank \#9590. MSC 35M31 (Initial value problems for mixed-type systems of PDEs), 35L67, 80A22. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#12530. MSC 35M31 (Initial value problems for mixed-type systems of PDEs), 35L67, 80A22. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a mixed elliptic–hyperbolic p-system with van der Waals pressure p(v), the Maxwell construction replaces the non-monotone loop by the horizontal chord p = p<sub>M</sub> balancing ∫<sub>v<sub>L</sub></sub><sup>v<sub>V</sub></sup> (p(v) − p<sub>M</sub>) dv = 0, equalizing the Gibbs free energy of liquid v<sub>L</sub> and vapor v<sub>V</sub>.
 
@@ -7037,7 +7037,7 @@
 
 **Remember:** Pairing elastic u<sub>tt</sub> − div σ(u) + α∇p = 0 with pore diffusion c<sub>0</sub> p<sub>t</sub> + α div u<sub>t</sub> − κΔp = 0 cancels cross energy.
 
-*True by definition.* Rank \#10219. MSC 35M33 (Initial-boundary value problems for mixed-type systems of PDEs), 74F10. arXiv math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#10480. MSC 35M33 (Initial-boundary value problems for mixed-type systems of PDEs), 74F10. arXiv math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Biot's dynamic poroelasticity system couples a hyperbolic elastic wave equation for solid skeleton displacement u with a parabolic Darcy diffusion equation for fluid pore pressure p through symmetric Biot–Willis coupling ±α(∇p, div u<sub>t</sub>).
 
@@ -7055,7 +7055,7 @@
 
 **Remember:** Matching trace u<sub>1</sub> = u<sub>2</sub> and flux ∂\_ν u<sub>1</sub> = ∂\_ν u<sub>2</sub> couples wave and heat domains into one contraction semigroup.
 
-*True by definition. Confidence: medium.* Rank \#10736. MSC 35M13 (Initial-boundary value problems for PDEs of mixed type), 35L20, 35K20. arXiv math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition. Confidence: medium.* Rank \#3424. MSC 35M13 (Initial-boundary value problems for PDEs of mixed type), 35L20, 35K20. arXiv math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** In a mixed hyperbolic–parabolic transmission IBVP, a domain Ω splits into a hyperbolic region Ω<sub>1</sub> (solving u<sub>tt</sub> − Δu = 0) and a parabolic region Ω<sub>2</sub> (solving u<sub>t</sub> − Δu = 0) meeting at an interface Γ with continuity of velocity/temperature and normal flux across Γ.
 
@@ -7073,7 +7073,7 @@
 
 **Remember:** Imposing u = 0 and ∂\_ν u = c on ∂Ω for Δu = −1 lets moving planes reflect Ω into itself, forcing a ball.
 
-*True by definition.* Rank \#1222. MSC 35N25 (Overdetermined boundary value problems for PDEs and systems of PDEs), 35J05, 35B06. arXiv math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6523. MSC 35N25 (Overdetermined boundary value problems for PDEs and systems of PDEs), 35J05, 35B06. arXiv math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Serrin's overdetermined boundary value problem seeks a bounded smooth domain Ω ⊂ ℝ<sup>n</sup> and a solution u of Δu = −1 in Ω satisfying both the Dirichlet condition u = 0 and the constant Neumann condition ∂\_ν u = c on ∂Ω. The method of moving planes sweeps parallel hyperplanes across Ω and compares u with its reflection.
 
@@ -7091,7 +7091,7 @@
 
 **Remember:** Packing ∂<sub>z̄<sub>j</sub></sub> u = f<sub>j</sub> into ∂̄u = f with ∂̄<sup>2</sup> = 0 solves it on every polydisc whenever ∂̄f = 0.
 
-*True by definition.* Rank \#1684. MSC 35N05 (Overdetermined systems of PDEs with constant coefficients), 32W05. arXiv math.AP, math.CV. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#3571. MSC 35N05 (Overdetermined systems of PDEs with constant coefficients), 32W05. arXiv math.AP, math.CV. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** In ℂ<sup>n</sup> (n ≥ 2), the inhomogeneous Cauchy–Riemann system ∂<sub>z̄<sub>j</sub></sub> u = f<sub>j</sub> (j = 1, …, n) is an overdetermined constant-coefficient PDE written compactly as ∂̄u = f on (0, 1)-forms, with compatibility condition ∂̄f = 0 (meaning ∂<sub>z̄<sub>k</sub></sub> f<sub>j</sub> = ∂<sub>z̄<sub>j</sub></sub> f<sub>k</sub>).
 
@@ -7109,7 +7109,7 @@
 
 **Remember:** Requiring Ω = dω + ω∧ω = 0 cancels mixed partials of du = ωu, making matrix parallel transport locally integrable.
 
-*True by definition.* Rank \#2268. MSC 35N10 (Overdetermined systems of PDEs with variable coefficients), 53C05. arXiv math.AP, math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#4912. MSC 35N10 (Overdetermined systems of PDEs with variable coefficients), 53C05. arXiv math.AP, math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a matrix-valued 1-form ω = ∑<sub>j</sub> A<sub>j</sub>(x) dx<sup>j</sup>, the overdetermined linear first-order system ∂<sub>j</sub> u = A<sub>j</sub>(x) u (j = 1, …, n) has curvature 2-form Ω = dω + ω ∧ ω, whose components are ∂<sub>i</sub> A<sub>j</sub> − ∂<sub>j</sub> A<sub>i</sub> + \[A<sub>i</sub>, A<sub>j</sub>\]. A connection with Ω = 0 is called flat.
 
@@ -7127,7 +7127,7 @@
 
 **Remember:** An overdetermined system Xᵢu = 0 has maximal local solutions iff every Lie bracket \[Xᵢ, Xⱼ\] lies in their span.
 
-*Rules out counterexamples.* Rank \#3061. MSC 35N10 (Overdetermined systems of PDEs with variable coefficients), 58A30. arXiv math.AP, math.DG. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Rules out counterexamples.* Rank \#5349. MSC 35N10 (Overdetermined systems of PDEs with variable coefficients), 58A30. arXiv math.AP, math.DG. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A family of smooth linearly independent vector fields X₁, …, Xᵣ defining an overdetermined homogeneous first-order PDE system Xᵢu = 0 is involutive if every Lie bracket \[Xᵢ, Xⱼ\] is a smooth linear combination of X₁, …, Xᵣ.
 
@@ -7146,7 +7146,7 @@
 
 **Remember:** Defining λₖ as the min over k-spaces of max ∫\|∇u\|²/∫u² bounds the k-th eigenfunction to at most k nodal domains.
 
-*True by definition.* Rank \#342. MSC 35P05 (General topics in linear spectral theory for PDEs), 35P15, 35B05. arXiv math.AP, math.SP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#1778. MSC 35P05 (General topics in linear spectral theory for PDEs), 35P15, 35B05. arXiv math.AP, math.SP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The k-th Dirichlet eigenvalue λₖ is defined as a min–max value, not by listing the spectrum of the operator. It is the least L for which some k-dimensional space of finite-energy functions with zero boundary values has all Rayleigh quotients ∫\|∇u\|²/∫u² at most L. A nodal domain of an eigenfunction is a connected component of the set where it is not zero.
 
@@ -7162,7 +7162,7 @@
 
 **Remember:** Compact embedding H<sup>1</sup><sub>0</sub>(Ω) ↪︎ L<sup>2</sup>(Ω) makes (−Δ)<sup>−1</sup> compact self-adjoint, giving an orthonormal L<sup>2</sup> eigenbasis.
 
-*True by definition.* Rank \#466. MSC 35P10 (Completeness of eigenfunctions and eigenfunction expansions in context of PDEs), 35P05, 46E35. arXiv math.AP, math.SP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#3160. MSC 35P10 (Completeness of eigenfunctions and eigenfunction expansions in context of PDEs), 35P05, 46E35. arXiv math.AP, math.SP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A bounded-below self-adjoint elliptic operator L has compact resolvent when (L + M)<sup>−1</sup> : L<sup>2</sup>(Ω) → L<sup>2</sup>(Ω) is a compact operator. On a bounded domain Ω, this follows directly from the Rellich–Kondrachov compact embedding H<sup>1</sup><sub>0</sub>(Ω) ↪︎ L<sup>2</sup>(Ω).
 
@@ -7180,7 +7180,7 @@
 
 **Remember:** Rearranging level sets into balls keeps ‖u‖<sub>L<sup>2</sup></sub> fixed while shrinking ∫\|∇u\|<sup>2</sup>, so balls uniquely minimize λ<sub>1</sub>(Ω).
 
-*True by definition.* Rank \#627. MSC 35P15 (Estimates of eigenvalues in context of PDEs), 49Q10. arXiv math.AP, math.SP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4389. MSC 35P15 (Estimates of eigenvalues in context of PDEs), 49Q10. arXiv math.AP, math.SP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Schwarz symmetric decreasing rearrangement u<sup>\*</sup> of a nonnegative function u on Ω is the radially symmetric decreasing function on the equimeasurable ball Ω<sup>\*</sup> whose superlevel sets {u<sup>\*</sup> &gt; t} have the exact same volume as {u &gt; t}.
 
@@ -7198,7 +7198,7 @@
 
 **Remember:** Comparing H¹₀ and H¹ Rayleigh counts on cube tilings traps N(λ) between explicit cube spectra, proving Weyl's law.
 
-*True by definition.* Rank \#876. MSC 35P20 (Asymptotic distributions of eigenvalues in context of PDEs), 35P15, 49R05. arXiv math.SP, math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#4848. MSC 35P20 (Asymptotic distributions of eigenvalues in context of PDEs), 35P15, 49R05. arXiv math.SP, math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The counting function N(λ) of a test space is the largest dimension of a subspace on which the Rayleigh quotient ∫\|∇u\|²/∫u² stays below λ. The Dirichlet count of an open set uses the test space H¹₀, and the Neumann count uses H¹. By the min–max theorem, each count is the number of eigenvalues below λ.
 
@@ -7216,7 +7216,7 @@
 
 **Remember:** Expanding Tr(e<sup>tΔ</sup>) = ∑ e<sup>−tλ<sub>k</sub></sup> ∼ (4πt)<sup>−n/2</sup>(\|Ω\| − (√(πt)/2)\|∂Ω\| + …) reads geometry directly off eigenvalues.
 
-*True by definition.* Rank \#880. MSC 35P20 (Asymptotic distributions of eigenvalues in context of PDEs), 58J35, 58J50. arXiv math.AP, math.SP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#1303. MSC 35P20 (Asymptotic distributions of eigenvalues in context of PDEs), 58J35, 58J50. arXiv math.AP, math.SP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The heat trace Z(t) = Tr(e<sup>tΔ</sup>) = ∑<sub>k=1</sub><sup>∞</sup> e<sup>−tλ<sub>k</sub></sup> = ∫\_Ω K(t, x, x) dx encodes the entire Dirichlet Laplacian spectrum as the Laplace transform of the eigenvalue counting measure, via the diagonal of the heat kernel K(t, x, y).
 
@@ -7234,7 +7234,7 @@
 
 **Remember:** Requiring r<sup>(n−1)/2</sup>(∂<sub>r</sub> u − iku) → 0 rules out incoming waves from infinity, making Helmholtz scattering unique.
 
-*Rules out counterexamples.* Rank \#1232. MSC 35P25 (Scattering theory for PDEs), 35J05, 76Q05. arXiv math.AP, math.SP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#3120. MSC 35P25 (Scattering theory for PDEs), 35J05, 76Q05. arXiv math.AP, math.SP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For the exterior Helmholtz equation (Δ + k<sup>2</sup>) u = −f (k &gt; 0) outside a bounded obstacle in ℝ<sup>n</sup>, the Sommerfeld radiation condition demands lim<sub>r→∞</sub> r<sup>(n−1)/2</sup> (∂<sub>r</sub> u − i k u) = 0 uniformly in direction, selecting purely outgoing waves.
 
@@ -7252,7 +7252,7 @@
 
 **Remember:** λ ∈ σ<sub>ess</sub>(H) iff a unit Weyl sequence u<sub>n</sub> ⇀ 0 obeys (H − λ)u<sub>n</sub> → 0, yielding compact-perturbation stability.
 
-*True by definition.* Rank \#1694. MSC 35P05 (General topics in linear spectral theory for PDEs), 47A10, 81Q10. arXiv math.AP, math.SP. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#1834. MSC 35P05 (General topics in linear spectral theory for PDEs), 47A10, 81Q10. arXiv math.AP, math.SP. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For a self-adjoint PDE operator H, a real number λ belongs to the essential spectrum σ<sub>ess</sub>(H) if and only if there exists a Weyl sequence: unit vectors u<sub>n</sub> ∈ D(H) converging weakly to 0 such that ‖(H − λ)u<sub>n</sub>‖ → 0.
 
@@ -7270,7 +7270,7 @@
 
 **Remember:** Defining λ<sub>1</sub> = 1/r((L+M)<sup>−1</sup>) − M via a positive resolvent gives a simple real eigenvalue and positive mode.
 
-*Makes the theorem clean to state or prove.* Rank \#3073. MSC 35P05 (General topics in linear spectral theory for PDEs), 35P15, 47B65. arXiv math.AP, math.SP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#7755. MSC 35P05 (General topics in linear spectral theory for PDEs), 35P15, 47B65. arXiv math.AP, math.SP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The principal eigenvalue of a non-symmetric elliptic operator L with Dirichlet conditions is defined as λ₁ = 1/r(T) − M. Here T = (L + M)⁻¹, r(T) is the spectral radius of T, and M is a large constant. This definition needs no symmetry, which the min–max definition does.
 
@@ -7286,7 +7286,7 @@
 
 **Remember:** Projecting off ker(L − λ<sub>0</sub>) solves the invertible complement, reducing bifurcation to one scalar equation.
 
-*True by definition.* Rank \#3083. MSC 35P30 (Nonlinear eigenvalue problems and nonlinear spectral theory for PDEs), 35B32, 47J15. arXiv math.AP. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#3457. MSC 35P30 (Nonlinear eigenvalue problems and nonlinear spectral theory for PDEs), 35B32, 47J15. arXiv math.AP. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Near a simple eigenvalue λ<sub>0</sub> of the linearized PDE operator L with 1-dimensional kernel spanned by φ<sub>0</sub>, Lyapunov–Schmidt reduction projects F(λ, u) = 0 onto the invertible complement of ker(L − λ<sub>0</sub>), solving for the complement component w(λ, s) by the implicit function theorem and leaving a single bifurcation equation g(λ, s) = 0.
 
@@ -7305,7 +7305,7 @@
 
 **Remember:** The nonnegative identity \|∇u\|<sup>p</sup> − ∇(u<sup>p</sup>/v<sup>p−1</sup>)·\|∇v\|<sup>p−2</sup>∇v ≥ 0 forces positive p-Laplacian modes to match λ<sub>1</sub>.
 
-*True by definition.* Rank \#3908. MSC 35P30 (Nonlinear eigenvalue problems and nonlinear spectral theory for PDEs), 35J92. arXiv math.AP. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#8794. MSC 35P30 (Nonlinear eigenvalue problems and nonlinear spectral theory for PDEs), 35J92. arXiv math.AP. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For differentiable u ≥ 0 and v &gt; 0 with 1 &lt; p &lt; ∞, the nonlinear Picone identity defines R(u, v) = \|∇u\|<sup>p</sup> − \|∇v\|<sup>p−2</sup> ∇v · ∇(u<sup>p</sup> / v<sup>p−1</sup>) ≥ 0, with equality everywhere if and only if u is a constant multiple of v.
 
@@ -7324,7 +7324,7 @@
 
 **Remember:** Extending H<sup>1</sup><sub>0</sub>(Ω) by zero into a ball gives Rellich compactness and discrete Dirichlet spectrum on any open Ω.
 
-*Rules out counterexamples.* Rank \#3920. MSC 35P05 (General topics in linear spectral theory for PDEs), 35P15, 46E35. arXiv math.SP, math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#8996. MSC 35P05 (General topics in linear spectral theory for PDEs), 35P15, 46E35. arXiv math.SP, math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The Dirichlet Laplacian on an open set Ω uses the energy ∫\|∇u\|² on H¹₀(Ω), the closure of smooth compactly supported functions. Every function in H¹₀(Ω) extends by zero to a finite-energy function on a large ball.
 
@@ -7344,7 +7344,7 @@
 
 **Remember:** Applying Faber–Krahn on each nodal domain D<sub>j</sub> with λ<sub>1</sub>(D<sub>j</sub>) = λ<sub>k</sub> bounds nodal counts below (4/j<sup>2</sup>)k.
 
-*True by definition.* Rank \#5863. MSC 35P20 (Asymptotic distributions of eigenvalues in context of PDEs), 35P15, 35B05. arXiv math.AP, math.SP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#9156. MSC 35P20 (Asymptotic distributions of eigenvalues in context of PDEs), 35P15, 35B05. arXiv math.AP, math.SP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A nodal domain of an eigenfunction is a connected component of the open set where the eigenfunction is not zero. For any open set D, λ₁(D) is the least Rayleigh quotient ∫\|∇u\|²/∫u² over nonzero u in H¹₀(D). Here H¹₀(D) holds the finite-energy functions with zero boundary values, and D needs no smooth boundary.
 
@@ -7362,7 +7362,7 @@
 
 **Remember:** Defining N(Ω, λ) as max H<sup>1</sup><sub>0</sub> subspace dimension below λ lets tile packing bound eigenvalues by Weyl's cube.
 
-*True by definition. Confidence: medium.* Rank \#6879. MSC 35P15 (Estimates of eigenvalues in context of PDEs), 35P20. arXiv math.SP, math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition. Confidence: medium.* Rank \#9964. MSC 35P15 (Estimates of eigenvalues in context of PDEs), 35P20. arXiv math.SP, math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The counting function N(Ω, λ) is the largest dimension of a subspace of H¹₀(Ω) on which the Rayleigh quotient ∫\|∇u\|²/∫u² stays below λ. Here Ω is an open set, and H¹₀(Ω) holds the finite-energy functions with zero boundary values. By the min–max theorem, N(Ω, λ) is the number of Dirichlet eigenvalues of Ω below λ.
 
@@ -7380,7 +7380,7 @@
 
 **Remember:** Adding β∫<sub>∂Ω</sub> u<sup>2</sup> to the Rayleigh numerator makes λ<sub>1</sub>(β) increase cleanly in β and converge to Dirichlet λ<sub>1</sub>.
 
-*True by definition.* Rank \#10236. MSC 35P15 (Estimates of eigenvalues in context of PDEs), 35J25. arXiv math.AP, math.SP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#11754. MSC 35P15 (Estimates of eigenvalues in context of PDEs), 35J25. arXiv math.AP, math.SP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Robin boundary condition with parameter β &gt; 0 is ∂ₙu + βu = 0, where ∂ₙu is the outward normal derivative. The Robin quotient of a nonzero u in H¹(Ω) is (∫\|∇u\|² + β∫u² over ∂Ω)/∫u². The first Robin eigenvalue λ₁(β) of a bounded smooth domain Ω is the least value of this quotient.
 
@@ -7396,7 +7396,7 @@
 
 **Remember:** Weak divergence-free velocities obeying the energy dissipation inequality exist globally for any L² initial flow.
 
-*Makes the theorem clean to state or prove.* Rank \#345. MSC 35Q30 (Navier-Stokes equations), 35D30, 35A01. arXiv math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#846. MSC 35Q30 (Navier-Stokes equations), 35D30, 35A01. arXiv math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A Leray solution of the unforced Navier–Stokes equations on ℝ³ with viscosity ν is a divergence-free field u that solves them against smooth divergence-free test fields. Its energy ‖u(t)‖₂² stays bounded, ∇u is square-integrable in space and time, and u attains its initial velocity strongly in L². It obeys the energy inequality ‖u(t)‖₂² + 2ν∫ₛᵗ‖∇u(τ)‖₂²dτ ≤ ‖u(s)‖₂² for s = 0, for almost every s &gt; 0, and for every t ≥ s (our own).
 
@@ -7414,7 +7414,7 @@
 
 **Remember:** Mapping u(x, t) to its Lax spectral scattering data makes time evolution linear, then Gel'fand–Levitan recovers u.
 
-*Makes the theorem clean to state or prove.* Rank \#891. MSC 35Q51 (Soliton equations), 35Q53, 37K15. arXiv nlin.SI, math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#2264. MSC 35Q51 (Soliton equations), 35Q53, 37K15. arXiv nlin.SI, math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The inverse scattering transform (nonlinear Fourier transform) maps an initial profile u(x, 0) of an integrable PDE to the scattering data (reflection coefficient, bound-state eigenvalues, and norming constants) of an associated linear spectral problem, evolves that data linearly in time, and reconstructs u(x, t) via a linear integral equation.
 
@@ -7432,7 +7432,7 @@
 
 **Remember:** Writing KdV as dL/dt = \[B, L\] with L = −∂ₓ² + u keeps L's spectrum constant, yielding infinitely many invariants.
 
-*True by definition.* Rank \#1238. MSC 35Q53 (KdV equations (Korteweg-de Vries equations)), 37K10. arXiv math.AP, nlin.SI. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5254. MSC 35Q53 (KdV equations (Korteweg-de Vries equations)), 37K10. arXiv math.AP, nlin.SI. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Lax pair for an evolution equation is a pair of operators L and B, built from the solution u. The equation must be equivalent to the Lax equation dL/dt = \[B, L\], where \[B, L\] = BL − LB. For the Korteweg–de Vries equation (KdV), L = −∂ₓ² + u is the Schrödinger operator with potential u, and B is a third-order skew-adjoint operator.
 
@@ -7450,7 +7450,7 @@
 
 **Remember:** Pairs (q, r) with 2/q + d/r = d/2 (except (2, ∞, 2)) match scaling to bound L<sup>q</sup><sub>t</sub> L<sup>r</sup><sub>x</sub> norms by L² data.
 
-*Makes the theorem clean to state or prove.* Rank \#1251. MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35Q41, 42B37. arXiv math.AP, math.CA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#5680. MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35Q41, 42B37. arXiv math.AP, math.CA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Take exponents q and r with 2 ≤ q, r ≤ ∞. The pair (q, r) is Schrödinger-admissible in dimension d when 2/q + d/r = d/2 and (q, r, d) ≠ (2, ∞, 2). The mixed norm for (q, r) of a function u(t, x) is the L<sup>q</sup> norm in time of its Lʳ norm in space.
 
@@ -7469,7 +7469,7 @@
 
 **Remember:** Replacing transport maps T by joint probability couplings γ(x, y) turns Monge's nonconvex problem into a linear program.
 
-*Makes the theorem clean to state or prove.* Rank \#1706. MSC 35Q90 (PDEs in connection with mathematical programming), 49Q22, 90C05. arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#4520. MSC 35Q90 (PDEs in connection with mathematical programming), 49Q22, 90C05. arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The Monge–Kantorovich optimal transport problem minimizes the linear functional ∬ c(x, y) dγ(x, y) over all joint probability measures γ whose marginals equal μ and ν, relaxing Monge's requirement that mass move by a deterministic map T\#μ = ν.
 
@@ -7487,7 +7487,7 @@
 
 **Remember:** The scale-invariant exponent σ = d/2 − 2/(p − 1) balances linear dispersion and nonlinearity for global scattering.
 
-*Makes the theorem clean to state or prove.* Rank \#2278. MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35B33, 35A01. arXiv math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#4757. MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35B33, 35A01. arXiv math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The critical regularity of the equation i∂ₜu + Δu = ±\|u\|ᵖ⁻¹u in dimension d is σ = d/2 − 2/(p − 1). It is the one Sobolev exponent whose homogeneous norm is unchanged by the scaling that maps solutions to solutions. That scaling multiplies u by λ to the power 2/(p − 1) and replaces (t, x) by (λ²t, λx).
 
@@ -7505,7 +7505,7 @@
 
 **Remember:** The positive radial ground state Q of ΔQ − Q + Q<sup>1+4/d</sup> = 0 gives the exact L² mass separating global flow and blow-up.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#3932. MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35B44, 35A23. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#6909. MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35B44, 35A23. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The ground state Q of the mass-critical Schrödinger equation is the positive radial solution in H¹(ℝᵈ) of ΔQ − Q + Q¹⁺⁴ᐟᵈ = 0. Its mass is its L² norm ‖Q‖₂.
 
@@ -7523,7 +7523,7 @@
 
 **Remember:** Replacing ∇ψ by D<sub>A</sub> ψ = (∇ − iA)ψ makes the Ginzburg–Landau energy locally U(1)-invariant and quantizes vortex flux.
 
-*True by definition.* Rank \#3952. MSC 35Q56 (Ginzburg-Landau equations), 35J50, 82D55. arXiv math.AP, cond-mat.supr-con. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6277. MSC 35Q56 (Ginzburg-Landau equations), 35J50, 82D55. arXiv math.AP, cond-mat.supr-con. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Ginzburg–Landau free energy of a complex superconducting order parameter ψ and magnetic vector potential A is E(ψ, A) = ½∫(\|(∇ − iA)ψ\|² + \|curl A − h\|² + (κ²/2)(1 − \|ψ\|²)²) dx, invariant under local gauge transformations (ψ, A) ↦ (e<sup>iχ</sup>ψ, A + ∇χ).
 
@@ -7542,7 +7542,7 @@
 
 **Remember:** Penalizing the L¹ gradient total variation ∫\|∇u\| instead of ∫\|∇u\|² admits jump discontinuities so edges stay sharp.
 
-*Makes the theorem clean to state or prove.* Rank \#4999. MSC 35Q68 (PDEs in connection with computer science), 49Q20, 68U10. arXiv math.AP, cs.CV. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#7654. MSC 35Q68 (PDEs in connection with computer science), 49Q20, 68U10. arXiv math.AP, cs.CV. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The Rudin–Osher–Fatemi (ROF) total variation denoising model minimizes E(u) = TV(u) + (λ/2)‖u − f‖₂² over functions u of bounded variation (BV), where TV(u) = ∫\|Du\| is the total variation measure of the distributional gradient.
 
@@ -7560,7 +7560,7 @@
 
 **Remember:** First-order differential Bäcklund links with a spectral parameter turn zero solutions into N-solitons via permutability.
 
-*Makes the theorem clean to state or prove.* Rank \#5875. MSC 35Q51 (Soliton equations), 35A30, 37K35. arXiv nlin.SI, math.AP. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#5600. MSC 35Q51 (Soliton equations), 35A30, 37K35. arXiv nlin.SI, math.AP. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A Bäcklund transformation is a coupled first-order PDE system relating two functions u and v (usually with a spectral parameter λ) whose compatibility condition forces u and v separately to solve second- or higher-order nonlinear PDEs; when both solve the same PDE, it is an auto-Bäcklund transformation.
 
@@ -7578,7 +7578,7 @@
 
 **Remember:** Testing momentum only against divergence-free fields hides pressure so de Rham recovers it uniquely up to time.
 
-*True by definition.* Rank \#6893. MSC 35Q30 (Navier-Stokes equations), 35D30, 76D05. arXiv math.AP. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*True by definition.* Rank \#8838. MSC 35Q30 (Navier-Stokes equations), 35D30, 76D05. arXiv math.AP. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A weak solution of incompressible Navier–Stokes or Euler flow need only satisfy the momentum equation after integration against smooth, compactly supported, divergence-free test fields. Every gradient integrates to zero against such fields, so the pressure is absent from the definition.
 
@@ -7594,7 +7594,7 @@
 
 **Remember:** At small Rossby number, geostrophic balance collapses 3D stratified flow to advecting scalar potential vorticity.
 
-*Makes the theorem clean to state or prove.* Rank \#6904. MSC 35Q86 (PDEs in connection with geophysics), 76U05, 86A10. arXiv physics.ao-ph, math.AP. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#5551. MSC 35Q86 (PDEs in connection with geophysics), 76U05, 86A10. arXiv physics.ao-ph, math.AP. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In quasi-geostrophic geophysical fluid dynamics, potential vorticity q = Δ<sub>h</sub> ψ + ∂<sub>z</sub>((f₀²/N²)∂<sub>z</sub> ψ) + βy is the single scalar quantity combining relative vorticity, planetary rotation, and vertical stratification from a streamfunction ψ.
 
@@ -7612,7 +7612,7 @@
 
 **Remember:** Discrete vacua φ ∈ 2πℤ give sine-Gordon waves a conserved integer winding charge, preventing kinks from dispersing.
 
-*True by definition.* Rank \#7991. MSC 35Q51 (Soliton equations), 35L71. arXiv nlin.SI, math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9681. MSC 35Q51 (Soliton equations), 35L71. arXiv nlin.SI, math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The sine-Gordon equation is the relativistic nonlinear wave PDE φ<sub>tt</sub> − φ<sub>xx</sub> + sin φ = 0, whose finite-energy solutions approach integer multiples of 2π at x → ±∞ and carry the topological charge Q = (φ(+∞) − φ(−∞))/(2π) ∈ ℤ.
 
@@ -7630,7 +7630,7 @@
 
 **Remember:** Checking the single derivative dQ/dω &lt; 0 of solitary-wave charge rules out unstable eigenvalues and yields stability.
 
-*Makes the theorem clean to state or prove.* Rank \#8001. MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35B35, 35C08. arXiv math.AP, math-ph. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#11349. MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35B35, 35C08. arXiv math.AP, math-ph. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Take a family of solitary waves exp(−iωt)φ(ω) of the equation i∂ₜu = −∂ₓ²u + g(\|u\|²)u. Its charge Q(ω) = ½∫\|φ(ω)\|² is one real function of the frequency ω. The Vakhitov–Kolokolov condition is dQ/dω &lt; 0.
 
@@ -7649,7 +7649,7 @@
 
 **Remember:** Keeping vorticity curl u in L∞ makes 2D velocity log-Lipschitz, yielding Yudovich's unique global weak flow.
 
-*Makes the theorem clean to state or prove.* Rank \#8883. MSC 35Q31 (Euler equations), 76B03, 35A02. arXiv math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#10171. MSC 35Q31 (Euler equations), 76B03, 35A02. arXiv math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Yudovich solution of two-dimensional Euler flow is a weak solution whose vorticity, the curl of the velocity, stays bounded.
 
@@ -7667,7 +7667,7 @@
 
 **Remember:** Applying J(t) = x + 2it∇ commutes with free Schrödinger flow and yields explicit t⁻² decay at mass-critical power.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9600. MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35B40, 35B06. arXiv math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11223. MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35B40, 35B06. arXiv math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Galilean operator at time t is J(t) = x + 2it∇. It sends a function u on ℝᵈ to the vector field xu + 2it∇u.
 
@@ -7685,7 +7685,7 @@
 
 **Remember:** Integrating N-particle Liouville over N − s variables yields a chain whose mean-field closure gives Vlasov.
 
-*Makes the theorem clean to state or prove.* Rank \#9615. MSC 35Q70 (PDEs in connection with mechanics of particles and systems of particles), 82C05, 35Q83. arXiv math-ph, math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#9803. MSC 35Q70 (PDEs in connection with mechanics of particles and systems of particles), 82C05, 35Q83. arXiv math-ph, math.AP. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The BBGKY hierarchy is the coupled system of PDEs for the s-particle marginal probability densities f<sub>N</sub><sup>(s)</sup> (1 ≤ s ≤ N) obtained by integrating the symmetric N-particle Liouville equation over the remaining N − s particle variables.
 
@@ -7703,7 +7703,7 @@
 
 **Remember:** Writing Maxwell as dF = 0, d(⋆F) = 0 uses only ⋆ on middle 2-forms, which is unchanged by rescaling the 4D metric.
 
-*True by definition. Confidence: medium.* Rank \#10748. MSC 35Q61 (Maxwell equations), 58A10, 78A25. arXiv math-ph, math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition. Confidence: medium.* Rank \#12196. MSC 35Q61 (Maxwell equations), 58A10, 78A25. arXiv math-ph, math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let g be the metric of an oriented four-dimensional spacetime. The Hodge star of g sends each 2-form β to the 2-form ⋆β with α∧⋆β = ⟨α,β⟩ vol for every 2-form α. Here ⟨α,β⟩ is the inner product of 2-forms and vol is the volume form, both taken from g.
 
@@ -7719,7 +7719,7 @@
 
 **Remember:** Writing carrier currents via exponential Slotboom variables turns Poisson–drift–diffusion into self-adjoint elliptic PDEs.
 
-*Makes the theorem clean to state or prove.* Rank \#10758. MSC 35Q81 (PDEs in connection with semiconductor devices), 35K57, 78A35. arXiv math.AP, physics.app-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#5517. MSC 35Q81 (PDEs in connection with semiconductor devices), 35K57, 78A35. arXiv math.AP, physics.app-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The semiconductor drift–diffusion (van Roosbroeck) system couples convection–diffusion equations ∂<sub>t</sub> n = div(D<sub>n</sub> ∇n − μ<sub>n</sub> n∇V) − R for electrons and holes to Poisson's equation −εΔV = q(p − n + C); introducing Slotboom variables u = n e<sup>−V/V<sub>T</sub></sup> writes the flux purely as D<sub>n</sub> e<sup>V/V<sub>T</sub></sup> ∇u.
 
@@ -7737,7 +7737,7 @@
 
 **Remember:** Adding a relaxation term τ∂<sub>t</sub> q + q = −k∇T replaces the parabolic heat PDE by a hyperbolic telegraph PDE with finite speed.
 
-*Rules out counterexamples.* Rank \#11235. MSC 35Q79 (PDEs in connection with classical thermodynamics and heat transfer), 35L10, 80A19. arXiv math-ph, math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Rules out counterexamples.* Rank \#11906. MSC 35Q79 (PDEs in connection with classical thermodynamics and heat transfer), 35L10, 80A19. arXiv math-ph, math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Cattaneo–Vernotte law modifies Fourier's heat conduction law by adding a positive thermal relaxation time τ &gt; 0: τ∂<sub>t</sub> q + q = −k∇T, coupled to energy balance c∂<sub>t</sub> T + div q = 0.
 
@@ -7755,7 +7755,7 @@
 
 **Remember:** Weighting normal derivatives as (t∂ₜ)ᵏ keeps singularities regular so Baouendi–Goulaouic power series converge.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#11523. MSC 35Q07 (Fuchsian PDEs), 35A10. arXiv math.AP. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples. Confidence: medium.* Rank \#13020. MSC 35Q07 (Fuchsian PDEs), 35A10. arXiv math.AP. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A linear PDE is Fuchsian of weight k along the characteristic hypersurface t = 0 if its principal time derivatives appear in the regular-singular combination t<sup>j</sup> ∂<sub>t</sub><sup>j</sup> (generalizing Frobenius's regular singular operator z²u″ + p(z)zu′ + q(z)u = 0) with analytic coefficients and spatial derivatives accompanied by at least one factor of t.
 
@@ -7773,7 +7773,7 @@
 
 **Remember:** Testing ρ against ∂ₜφ + b·∇φ with divergence-free b makes ∫ρ dx constant by choosing φ(x, t) = χ(t).
 
-*True by definition.* Rank \#11532. MSC 35Q49 (Transport equations), 35D30. arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#11777. MSC 35Q49 (Transport equations), 35D30. arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Let b be a velocity field and ρ₀ an initial density on the torus. A bounded density ρ is a weak solution of the transport equation when ∫₀ᵀ∫ρ(∂ₜφ + b·∇φ) dx dt + ∫ρ₀φ(·,0) dx = 0 for every test function φ. A test function is smooth, periodic in space, and zero for times near T.
 
@@ -7791,7 +7791,7 @@
 
 **Remember:** Measuring distance to the symmetry orbit of a standing wave avoids secular drift and lets ground states be stable.
 
-*Rules out counterexamples.* Rank \#12197. MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35B35, 35C08. arXiv math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#13352. MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35B35, 35C08. arXiv math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A standing wave exp(−iωt)φ is orbitally stable when every solution starting near φ stays near the orbit of φ for all time. The orbit is the set of copies of φ under the symmetries, such as phase rotations and translations.
 
@@ -7810,7 +7810,7 @@
 
 **Remember:** Defining Δ<sub>g</sub> u = div<sub>g</sub>(grad<sub>g</sub> u) makes the Laplacian coordinate-invariant and formally self-adjoint on L²(M, dV<sub>g</sub>).
 
-*True by definition.* Rank \#1259. MSC 35R01 (PDEs on manifolds), 58J05, 35P05. arXiv math.DG, math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#597. MSC 35R01 (PDEs on manifolds), 58J05, 35P05. arXiv math.DG, math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** On a Riemannian manifold (M, g), the Laplace–Beltrami operator acts on smooth functions by Δ<sub>g</sub> u = div<sub>g</sub>(∇<sub>g</sub> u) = \|g\|<sup>-1/2</sup> ∂<sub>i</sub>(\|g\|<sup>1/2</sup> g<sup>ij</sup> ∂<sub>j</sub> u).
 
@@ -7828,7 +7828,7 @@
 
 **Remember:** Commuting covariant derivatives writes ½Δ\|∇u\|² = \|∇²u\|² + ⟨∇u, ∇Δu⟩ + Ric(∇u, ∇u), turning Ric ≥ 0 into gradient bounds.
 
-*True by definition.* Rank \#1718. MSC 35R01 (PDEs on manifolds), 53C21, 35B53. arXiv math.DG, math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#3076. MSC 35R01 (PDEs on manifolds), 53C21, 35B53. arXiv math.DG, math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Bochner's identity on a Riemannian manifold (M, g) expresses the Laplacian of the squared gradient of any smooth function u as ½Δ\|∇u\|² = \|∇²u\|² + ⟨∇u, ∇Δu⟩ + Ric(∇u, ∇u).
 
@@ -7846,7 +7846,7 @@
 
 **Remember:** Testing −div(A∇u) = 0 with powers u<sup>β</sup> iterates Sobolev gains to L±∞, proving Harnack for rough L∞ coefficients.
 
-*Makes the theorem clean to state or prove.* Rank \#1728. MSC 35R05 (PDEs with low regular coefficients and/or low regular data), 35B65, 35J15. arXiv math.AP. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#6753. MSC 35R05 (PDEs with low regular coefficients and/or low regular data), 35B65, 35J15. arXiv math.AP. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For uniformly elliptic divergence-form PDEs −div(A(x)∇u) = 0 with merely bounded measurable coefficients λI ≤ A(x) ≤ ΛI, Moser iteration tests the weak equation against cutoff powers η²u<sup>β</sup> to link L<sup>p<sub>k</sub></sup> norms across a geometric sequence p<sub>k</sub> = 2(n/(n−2))<sup>k</sup>.
 
@@ -7864,7 +7864,7 @@
 
 **Remember:** Moving a hypersurface at normal speed H decreases area fastest and shrinks convex surfaces to round points.
 
-*True by definition.* Rank \#1740. MSC 35R37 (Moving boundary problems for PDEs), 53E10, 35K93. arXiv math.DG, math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#2383. MSC 35R37 (Moving boundary problems for PDEs), 53E10, 35K93. arXiv math.DG, math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A smooth family of hypersurfaces M<sub>t</sub> evolves by mean curvature flow if every point moves in the normal direction with velocity equal to its mean curvature vector ∂<sub>t</sub> x = H ν = Δ<sub>M<sub>t</sub></sub> x.
 
@@ -7882,7 +7882,7 @@
 
 **Remember:** Minimizing ∫\|∇U\|² y¹⁻²ˢ on ℝⁿ × (0, ∞) recovers (−Δ)ˢu as the local boundary flux −c lim y¹⁻²ˢ ∂<sub>y</sub> U.
 
-*True by definition.* Rank \#3964. MSC 35R11 (Fractional partial differential equations), 31C45. arXiv math.AP. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#6804. MSC 35R11 (Fractional partial differential equations), 31C45. arXiv math.AP. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Let 0 &lt; s &lt; 1, and let y be the height in the upper half-space ℝⁿ × (0, ∞). The Caffarelli–Silvestre extension U of a function f on ℝⁿ minimizes the weighted energy ∫\|∇U\|² y¹⁻²ˢ among functions with boundary value f. The fractional Laplacian of f is a positive constant times the limit of −y¹⁻²ˢ ∂U/∂y as y → 0.
 
@@ -7900,7 +7900,7 @@
 
 **Remember:** Distributional Δ\|u\| ≥ Re(sign(ū)Δu) reduces magnetic and complex Schrödinger operators to scalar positivity.
 
-*Makes the theorem clean to state or prove.* Rank \#3984. MSC 35R45 (Partial differential inequalities and systems of partial differential inequalities), 35J10, 47F05. arXiv math.AP, math-ph. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#8434. MSC 35R45 (Partial differential inequalities and systems of partial differential inequalities), 35J10, 47F05. arXiv math.AP, math-ph. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Kato's inequality states that for any locally integrable function u with Δu ∈ L¹<sub>loc</sub>(Ω), the modulus \|u\| satisfies the distributional partial differential inequality Δ\|u\| ≥ Re((sign ū) Δu), and similarly Δ\|u\| ≥ Re((sign ū)(∇ − iA)²u) with a magnetic potential A.
 
@@ -7918,7 +7918,7 @@
 
 **Remember:** Averaging Gaussian semigroups exp(rΔ) against an s-stable subordinator builds exp(−t(−Δ)ˢ) with positive kernel.
 
-*True by definition. Confidence: medium.* Rank \#5012. MSC 35R11 (Fractional partial differential equations), 60G52, 47D06. arXiv math.AP, math.PR. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition. Confidence: medium.* Rank \#9659. MSC 35R11 (Fractional partial differential equations), 60G52, 47D06. arXiv math.AP, math.PR. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Bochner subordination writes the fractional heat semigroup exp(−t(−Δ)ˢ), 0 &lt; s &lt; 1, as an average of Gaussian heat semigroups exp(rΔ) over r ≥ 0. The weight is a probability distribution in r, the law at time t of an s-stable subordinator, which is an increasing random clock.
 
@@ -7936,7 +7936,7 @@
 
 **Remember:** Choosing ζ ∈ ℂⁿ with ζ·ζ = 0 makes exp(x·ζ) harmonic so products span Fourier modes and detect conductivity perturbations.
 
-*True by definition. Confidence: medium.* Rank \#5023. MSC 35R30 (Inverse problems for PDEs), 35J25. arXiv math.AP. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition. Confidence: medium.* Rank \#7345. MSC 35R30 (Inverse problems for PDEs), 35J25. arXiv math.AP. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A complex null frequency is a vector ζ in ℂⁿ with ζ·ζ = 0. For such ζ the complex exponential exp(x·ζ) is harmonic, because its Laplacian is (ζ·ζ)exp(x·ζ).
 
@@ -7954,7 +7954,7 @@
 
 **Remember:** Requiring ∫ min(1, \|h\|²)ν(h) dh &lt; ∞ is necessary and sufficient for every smooth compact test function to have finite energy.
 
-*Makes the theorem clean to state or prove.* Rank \#5887. MSC 35R09 (Integro-partial differential equations), 47G20, 60G51. arXiv math.AP, math.PR. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#3415. MSC 35R09 (Integro-partial differential equations), 47G20, 60G51. arXiv math.AP, math.PR. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A Lévy kernel is a function ν ≥ 0 on ℝᵈ∖{0} with ∫ min(1, \|h\|²)ν(h) dh &lt; ∞. So ν may be singular at 0 as long as \|h\|²ν(h) is integrable there, and it must be integrable away from 0.
 
@@ -7974,7 +7974,7 @@
 
 **Remember:** Expanding Z(t) = ∑ exp(−tλ<sub>k</sub>) as t → 0⁺ reads off area, perimeter, and Euler characteristic directly from the spectrum.
 
-*Makes the theorem clean to state or prove.* Rank \#5902. MSC 35R30 (Inverse problems for PDEs), 35P20, 58J53. arXiv math.SP, math.DG. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#5067. MSC 35R30 (Inverse problems for PDEs), 35P20, 58J53. arXiv math.SP, math.DG. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The heat trace of a bounded planar domain Ω with Dirichlet Laplacian eigenvalues {λ<sub>k</sub>} is Z(t) = ∑<sub>k</sub> exp(−tλ<sub>k</sub>) = ∫\_Ω K(t, x, x) dx, where K is the Dirichlet heat kernel.
 
@@ -7992,7 +7992,7 @@
 
 **Remember:** Requiring u ≥ 0 on all of ℝⁿ∖Ω blocks negative jumps from outside, making (−Δ)ˢu ≥ 0 force interior positivity.
 
-*Rules out counterexamples.* Rank \#8018. MSC 35R11 (Fractional partial differential equations), 35B50. arXiv math.AP. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#11094. MSC 35R11 (Fractional partial differential equations), 35B50. arXiv math.AP. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** For 0 &lt; s &lt; 1, the fractional Laplacian (−Δ)ˢu(x) integrates (u(x) − u(y))\|x − y\|⁻ⁿ⁻²ˢ over \|x − y\| &gt; ε, lets ε → 0 and multiplies by a positive constant. So it depends on u at every point of ℝⁿ. A supersolution in Ω must therefore be nonnegative on all of ℝⁿ∖Ω, not only on the boundary ∂Ω.
 
@@ -8010,7 +8010,7 @@
 
 **Remember:** Multiplying the Fourier transform by \|ξ\|²ˢ defines (−Δ)ˢ cleanly and makes (−Δ)ˢ(−Δ)ᵗ = (−Δ)ˢ⁺ᵗ immediate.
 
-*True by definition. Confidence: medium.* Rank \#8894. MSC 35R11 (Fractional partial differential equations), 26A33. arXiv math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition. Confidence: medium.* Rank \#9583. MSC 35R11 (Fractional partial differential equations), 26A33. arXiv math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For s &gt; 0, the fractional Laplacian of order s multiplies the Fourier transform by \|ξ\|²ˢ. Its domain is the set of square-integrable f for which \|ξ\|²ˢ times the Fourier transform of f is also square-integrable.
 
@@ -8028,7 +8028,7 @@
 
 **Remember:** Equating ⟨Λ\_γ f, f⟩ with min ∫γ\|∇u\|² makes the boundary voltage-to-current map monotone in conductivity γ.
 
-*True by definition.* Rank \#8904. MSC 35R30 (Inverse problems for PDEs), 31B20. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#11896. MSC 35R30 (Inverse problems for PDEs), 31B20. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a boundary voltage with a finite-energy extension, the boundary quadratic form is the least energy ∫γ\|∇u\|² over all such extensions u, where γ is the conductivity. It equals the usual pairing of the voltage with the outward current, conductivity times the outward normal derivative.
 
@@ -8046,7 +8046,7 @@
 
 **Remember:** Symbolically writing \|ξ\| = ∑ (−iξⱼ/\|ξ\|)(iξⱼ) factors (−Δ)<sup>1/2</sup> = ∑ Rⱼ∂ⱼ directly in Fourier variables.
 
-*True by definition.* Rank \#9623. MSC 35R11 (Fractional partial differential equations), 42B20. arXiv math.AP, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#12815. MSC 35R11 (Fractional partial differential equations), 42B20. arXiv math.AP, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A Fourier multiplier is an operator that multiplies the Fourier transform of f, taken with kernel exp(−ix·ξ), by a fixed function of ξ. The half Laplacian is the Fourier multiplier \|ξ\|. The Riesz transform Rⱼ is the Fourier multiplier −iξⱼ/\|ξ\|, defined for ξ ≠ 0.
 
@@ -8064,7 +8064,7 @@
 
 **Remember:** Pairing y and −y turns ∫(u(x)−u(x+y))k(y) into ½∫(2u(x)−u(x+y)−u(x−y))k(y), removing principal-value cancellations.
 
-*Makes the theorem clean to state or prove.* Rank \#10254. MSC 35R09 (Integro-partial differential equations), 47G20. arXiv math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#11315. MSC 35R09 (Integro-partial differential equations), 47G20. arXiv math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let k(y) = k(−y) ≥ 0 be the kernel of an integro-differential operator. The operator acts by the principal value ∫(u(x) − u(x + y))k(y) dy, the limit of integrals over \|y\| &gt; ε. By symmetry this equals ½∫(2u(x) − u(x + y) − u(x − y))k(y) dy, an integral of second differences.
 
@@ -8082,7 +8082,7 @@
 
 **Remember:** Averaging y′(τ) with positive kernel (t−τ)⁻ᵅ forces the Caputo derivative ≤ 0 at any minimum, giving maximum principles.
 
-*True by definition.* Rank \#10260. MSC 35R11 (Fractional partial differential equations), 26A33, 35B50. arXiv math.AP. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#11185. MSC 35R11 (Fractional partial differential equations), 26A33, 35B50. arXiv math.AP. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The Caputo derivative of order α in (0, 1) of a function y on \[0, T\] is (1/Γ(1 − α)) ∫₀ᵗ (t − τ)⁻ᵅ y′(τ) dτ. It is a weighted average of the past rates of change of y.
 
@@ -8100,7 +8100,7 @@
 
 **Remember:** Solving ∂ₜe = Δθ distributionally with jumping enthalpy e(θ) tracks melting fronts without parametrizing surfaces.
 
-*Makes the theorem clean to state or prove.* Rank \#11541. MSC 35R35 (Free boundary problems for PDEs), 80A22, 35D30. arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#8727. MSC 35R35 (Free boundary problems for PDEs), 80A22, 35D30. arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A weak solution of the two-phase Stefan problem is a temperature θ and an enthalpy e with ∂e/∂t = Δθ as distributions. Here e = θ in the solid and e = θ + L in the liquid, with L the latent heat; 0 ≤ e ≤ L where θ = 0. The equation is in divergence form, so the free boundary does not appear in it.
 
@@ -8116,7 +8116,7 @@
 
 **Remember:** Defining f<sup>Δ</sup>(t) via forward jump σ(t) unifies derivatives on ℝ and forward differences on ℤ in one calculus.
 
-*True by definition.* Rank \#11793. MSC 35R07 (PDEs on time scales), 34N05, 39A12. arXiv math.CA, math.AP. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#12561. MSC 35R07 (PDEs on time scales), 34N05, 39A12. arXiv math.CA, math.AP. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** On any closed nonempty subset 𝕋 ⊂ ℝ (a time scale) with forward jump σ(t) = inf{s ∈ 𝕋 : s &gt; t}, the Hilger delta derivative f<sup>Δ</sup>(t) is the usual derivative at right-dense points and the difference quotient (f(σ(t)) − f(t))/(σ(t) − t) at right-scattered points.
 
@@ -8134,7 +8134,7 @@
 
 **Remember:** Alternating PDE flow on (t<sub>k</sub>, t<sub>k+1</sub>) with jump maps I<sub>k</sub> extends mild Duhamel semigroups to impulsive systems.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11798. MSC 35R12 (Impulsive partial differential equations), 34A37, 93C30. arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10898. MSC 35R12 (Impulsive partial differential equations), 34A37, 93C30. arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An impulsive (hybrid) evolution PDE alternates continuous semigroup flow u′ = Au + f(u) on intervals between impulse instants t<sub>k</sub> with instantaneous discrete jump conditions Δu(t<sub>k</sub>) = u(t<sub>k</sub>⁺) − u(t<sub>k</sub>⁻) = I<sub>k</sub>(u(t<sub>k</sub>⁻)) in the space of piecewise-continuous functions PC(\[0, T\]; X).
 
@@ -8152,7 +8152,7 @@
 
 **Remember:** Slicing fuzzy values at membership levels α ∈ \[0, 1\] replaces a fuzzy PDE by nested endpoint PDEs for \[u\_−<sup>α</sup>, u\_+<sup>α</sup>\].
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12496. MSC 35R13 (Fuzzy partial differential equations), 34A07, 34K36. arXiv math.AP, math.GM. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12612. MSC 35R13 (Fuzzy partial differential equations), 34A07, 34K36. arXiv math.AP, math.GM. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A fuzzy-valued field u(x, t) is represented via its α-level cuts \[u(x, t)\]<sup>α</sup> = \[u\_−<sup>α</sup>(x, t), u\_+<sup>α</sup>(x, t)\] (compact convex intervals for α ∈ \[0, 1\]), turning a fuzzy PDE into a family of coupled interval differential inclusions parameterized by α.
 
@@ -8170,7 +8170,7 @@
 
 **Remember:** Requiring \|∂ₓᵝ∂ξᵅ a\| ≤ C(1 + \|ξ\|)ᵐ⁻\|ᵅ\| ensures Op(a) never creates new singularities outside supp u.
 
-*Rules out counterexamples.* Rank \#472. MSC 35S05 (Pseudodifferential operators as generalizations of partial differential operators), 35A21. arXiv math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Rules out counterexamples.* Rank \#2831. MSC 35S05 (Pseudodifferential operators as generalizations of partial differential operators), 35A21. arXiv math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A symbol of order m is a smooth a(x, ξ) with \|∂ₓᵝ ∂ξᵅ a\| ≤ C(1 + \|ξ\|)ᵐ⁻\|ᵅ\|. So each derivative in ξ lowers the order by one.
 
@@ -8191,7 +8191,7 @@
 
 **Remember:** Controlling all x and ξ derivatives of a ∈ S⁰₀,₀ (not just \|a\|) yields L² operator bounds via Cotlar–Stein orthogonality.
 
-*Rules out counterexamples.* Rank \#2293. MSC 35S05 (Pseudodifferential operators as generalizations of partial differential operators), 47G30. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#4911. MSC 35S05 (Pseudodifferential operators as generalizations of partial differential operators), 47G30. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The symbol class S⁰₀,₀ consists of smooth functions a(x, ξ) whose derivatives of every order in x and ξ are bounded. The operator of a is Tₐu(x) = (2π)⁻ⁿ ∫ exp(ix·ξ) a(x, ξ) û(ξ) dξ, where û is the Fourier transform of u.
 
@@ -8209,7 +8209,7 @@
 
 **Remember:** Defining Hˢ via ⟨D⟩ˢu ∈ L² turns order-m mapping bounds into L² boundedness of the order-0 operator ⟨D⟩ˢT⟨D⟩⁻ˢ⁻ᵐ.
 
-*True by definition.* Rank \#3102. MSC 35S05 (Pseudodifferential operators as generalizations of partial differential operators), 46E35. arXiv math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#6120. MSC 35S05 (Pseudodifferential operators as generalizations of partial differential operators), 46E35. arXiv math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Sobolev space Hˢ(ℝⁿ) is the set of u with ⟨D⟩ˢu in L². Here ⟨D⟩ˢ multiplies the Fourier transform by (1 + \|ξ\|²) to the power s/2. So ⟨D⟩ˢ is a pseudodifferential operator of order s and an isometry from Hˢ onto L².
 
@@ -8228,7 +8228,7 @@
 
 **Remember:** Averaging rank-one Gaussian wave-packet projections is manifestly nonnegative for a ≥ 0 and agrees with Weyl up to O(1).
 
-*True by definition. Confidence: medium.* Rank \#3997. MSC 35S05 (Pseudodifferential operators as generalizations of partial differential operators), 47G30. arXiv math.AP. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition. Confidence: medium.* Rank \#7222. MSC 35S05 (Pseudodifferential operators as generalizations of partial differential operators), 47G30. arXiv math.AP. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A positive quantization, such as the anti-Wick quantization, averages rank-one projections onto wave packets with weight a(x, ξ). The packets are Gaussians whose width is adapted to the frequency \|ξ\| (our own). Such an average is a nonnegative operator whenever a ≥ 0, by construction.
 
@@ -8247,7 +8247,7 @@
 
 **Remember:** Requiring boundary symbols to annihilate no decaying half-line mode reduces elliptic BVPs to invertible boundary ΨDOs.
 
-*Rules out counterexamples.* Rank \#4011. MSC 35S15 (Boundary value problems for PDEs with pseudodifferential operators), 35J40, 58J32. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#10244. MSC 35S15 (Boundary value problems for PDEs with pseudodifferential operators), 35J40, 58J32. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A boundary operator B satisfies the Shapiro–Lopatinskii (covering) condition for an elliptic operator P on a smooth domain if, after freezing coefficients at any boundary point and tangential frequency ξ′ ≠ 0, the boundary symbol b<sub>0</sub>(x′, ξ′, D<sub>n</sub>) is injective on bounded exponentially decaying solutions of p<sub>0</sub>(x′, ξ′, D<sub>n</sub>)v = 0 on (0, ∞).
 
@@ -8265,7 +8265,7 @@
 
 **Remember:** Extending f(x) to f̃(z) with ∂̄f̃ = O(\|Im z\|ᴺ) writes f(P) as a resolvent integral that stays pseudodifferential.
 
-*True by definition.* Rank \#5912. MSC 35S05 (Pseudodifferential operators as generalizations of partial differential operators), 47A60, 81Q20. arXiv math.AP, math.SP. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#8265. MSC 35S05 (Pseudodifferential operators as generalizations of partial differential operators), 47A60, 81Q20. arXiv math.AP, math.SP. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** An almost analytic extension of f ∈ C₀∞(ℝ) is a compactly supported smooth function f̃ on ℂ with f̃ = f on ℝ. Its derivative ∂̄f̃ = ½(∂f̃/∂x + i ∂f̃/∂y), with z = x + iy, is O(\|Im z\|ᴺ) for every N.
 
@@ -8283,7 +8283,7 @@
 
 **Remember:** Evaluating a((x + y)/2, ξ) at the symmetric midpoint gives Opʷ(a)\* = Opʷ(ā), so real symbols are self-adjoint.
 
-*True by definition.* Rank \#6920. MSC 35S05 (Pseudodifferential operators as generalizations of partial differential operators). arXiv math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#10621. MSC 35S05 (Pseudodifferential operators as generalizations of partial differential operators). arXiv math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Weyl quantization turns a scalar symbol a(x,ξ) on ℝⁿ into the operator with kernel K(x,y) = (2π)⁻ⁿ∫ exp(i(x−y)·ξ)a((x+y)/2,ξ) dξ, read as an oscillatory integral. It evaluates the symbol at the midpoint (x+y)/2, which is symmetric in x and y.
 
@@ -8299,7 +8299,7 @@
 
 **Remember:** Evaluating symbols at midpoints kills cubic commutator remainders for quadratic q, making exp(iτH₀)Opʷ(a)exp(−iτH₀) exact.
 
-*True by definition.* Rank \#6932. MSC 35S05 (Pseudodifferential operators as generalizations of partial differential operators), 81Q20, 81S10. arXiv math.AP, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9502. MSC 35S05 (Pseudodifferential operators as generalizations of partial differential operators), 81Q20, 81S10. arXiv math.AP, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Weyl quantization Opʷ(a) evaluates the symbol a at the midpoint (x + y)/2 of the kernel's two variables. In its calculus, the commutator of two Weyl operators is the Poisson bracket term plus terms with at least three derivatives on each symbol.
 
@@ -8317,7 +8317,7 @@
 
 **Remember:** A real order-1 principal symbol makes P − P\* order 0 and bounded, closing Sobolev energy estimates for (Dₜ + P)u = f.
 
-*Rules out counterexamples.* Rank \#6947. MSC 35S10 (Initial value problems for PDEs with pseudodifferential operators), 35S05. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#10998. MSC 35S10 (Initial value problems for PDEs with pseudodifferential operators), 35S05. arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A pseudodifferential operator P of order 1 has real principal symbol when its symbol is real up to a symbol of order 0. Then P − P\*, where P\* is the adjoint, has order 0 and is bounded on every Sobolev space.
 
@@ -8335,7 +8335,7 @@
 
 **Remember:** Mapping boundary data to layer-potential traces creates an idempotent projector whose square yields Calderón identities.
 
-*True by definition.* Rank \#6958. MSC 35S15 (Boundary value problems for PDEs with pseudodifferential operators). arXiv math.AP. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#12293. MSC 35S15 (Boundary value problems for PDEs with pseudodifferential operators). arXiv math.AP. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For the Laplacian on a smooth bounded domain, the interior Calderón operator acts on pairs (g, h) of functions on the boundary. It builds the harmonic field Sh − Dg from the single-layer potential S and the double-layer potential D. It returns the boundary value and the outward normal derivative of this field, both taken from inside.
 
@@ -8351,7 +8351,7 @@
 
 **Remember:** Asking a − Σ<sub>j&lt;N</sub> aⱼ ∈ S<sup>m<sub>N</sub></sup> for every N builds parametrices without needing the symbol series to converge.
 
-*Makes the theorem clean to state or prove.* Rank \#9635. MSC 35S05 (Pseudodifferential operators as generalizations of partial differential operators). arXiv math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#12158. MSC 35S05 (Pseudodifferential operators as generalizations of partial differential operators). arXiv math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A standard symbol of order m satisfies \|∂ₓᵅ∂ξᵝa\| ≤ C(1+\|ξ\|)ᵐ⁻ˡ with l = \|β\|, on each compact position set, with C depending on α, β and the set. Given symbols aⱼ of orders mⱼ decreasing to −∞, a is an asymptotic sum if, for every N, a minus the sum of the terms with j &lt; N has order m<sub>N</sub>. Only each finite truncation must be accurate, and the series need not converge.
 
@@ -8369,7 +8369,7 @@
 
 **Remember:** When a real phase Φ has invertible mixed Hessian ∂²Φ/∂x∂ξ, the resulting Fourier integral operator is L²-bounded.
 
-*Rules out counterexamples.* Rank \#11805. MSC 35S30 (Fourier integral operators applied to PDEs). arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#10336. MSC 35S30 (Fourier integral operators applied to PDEs). arXiv math.AP. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Fourier integral operator acts by Tu(x) = ∫ exp(iΦ(x,ξ)) a(x,ξ) û(ξ) dξ, so the phase Φ says how input frequencies oscillate at each output position. The phase Φ is real, smooth for ξ ≠ 0 and homogeneous of degree one in ξ. The graph condition requires the matrix of mixed derivatives ∂²Φ/∂x∂ξ to be invertible, so no frequency direction is lost.
 
@@ -8387,7 +8387,7 @@
 
 **Remember:** Localizing in both space x and frequency cone ξ tracks PDE singularities along cotangent rays.
 
-*Makes the theorem clean to state or prove.* Rank \#4277. MSC 35A18 (Wave front sets in context of PDEs), 35A27. arXiv math.AP. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#8508. MSC 35A18 (Wave front sets in context of PDEs), 35A27. arXiv math.AP. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** Microlocal analysis studies a distribution u on the cotangent bundle T\*X by testing localized Fourier transforms of χu in conic frequency neighborhoods around each nonzero covector ξ.
 
@@ -8405,7 +8405,7 @@
 
 **Remember:** Solving P(ξ)Ê(ξ) = 1 in S′(ℝⁿ) via Hörmander–Łojasiewicz division yields tempered fundamental solutions.
 
-*Makes the theorem clean to state or prove.* Rank \#6218. MSC 35A08 (Fundamental solutions to PDEs), 35E05, 46F10. arXiv math.AP. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#4218. MSC 35A08 (Fundamental solutions to PDEs), 35E05, 46F10. arXiv math.AP. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A fundamental solution of a constant-coefficient operator P(D) on ℝⁿ is a distribution E with P(D)E = δ. When E is tempered, the Fourier transform turns this equation into P(ξ)Ê(ξ) = 1.
 
@@ -8423,7 +8423,7 @@
 
 **Remember:** Exponential FBI-transform decay defines WF<sub>A</sub>(f), turning analytic elliptic regularity into WF<sub>A</sub>(u) = WF<sub>A</sub>(Pu).
 
-*True by definition.* Rank \#9199. MSC 35A18 (Wave front sets in context of PDEs), 35A20, 35S05. arXiv math.AP. Level 4: research. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#13158. MSC 35A18 (Wave front sets in context of PDEs), 35A20, 35S05. arXiv math.AP. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A covector (y, ξ) lies outside the analytic wave front set WFᴬ(f) when the FBI transform of f decays like exp(−ε\|ξ\|) near (y, ξ). The FBI transform is a Fourier transform with a Gaussian window. WFᴬ(f) is empty over an open set exactly when f is real analytic there.
 
@@ -8443,7 +8443,7 @@
 
 **Remember:** A hypersurface avoiding a D-module's characteristic variety restricts holomorphic solutions isomorphically.
 
-*Makes the theorem clean to state or prove.* Rank \#9910. MSC 35A10 (Cauchy-Kovalevskaya theorems), 32C38, 35A27. arXiv math.AP. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#12441. MSC 35A10 (Cauchy-Kovalevskaya theorems), 32C38, 35A27. arXiv math.AP. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A coherent D-module M on a complex manifold X encodes a system of linear differential equations. Its characteristic variety is the common zero set, in the cotangent bundle, of the principal symbols of its equations. A submanifold Y is noncharacteristic for M when this variety meets the conormal bundle of Y only in the zero section.
 
@@ -8459,7 +8459,7 @@
 
 **Remember:** Bounding \|∂<sup>α</sup> u\| ≤ C<sup>\|α\|+1</sup>(α!)<sup>σ</sup> defines Gevrey class G<sup>σ</sup>, capturing regularity between C<sup>ω</sup> and C<sup>∞</sup>.
 
-*Makes the theorem clean to state or prove.* Rank \#11006. MSC 35A20 (Analyticity in context of PDEs), 35B65. arXiv math.AP. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#13538. MSC 35A20 (Analyticity in context of PDEs), 35B65. arXiv math.AP. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** For σ ≥ 1, a smooth function g on Ω lies in the Gevrey class G<sup>σ</sup>(Ω) if on every compact K ⊂ Ω there are constants C, A with sup<sub>K</sub> \|∂<sup>α</sup> g\| ≤ C A<sup>\|α\|</sup> (α!)<sup>σ</sup> for all multi-indices α.
 
@@ -8477,7 +8477,7 @@
 
 **Remember:** When WFˢ(u) avoids a submanifold's conormal bundle, pulling back u to the submanifold is well defined.
 
-*Rules out counterexamples.* Rank \#11014. MSC 35A27 (Microlocal methods and methods of sheaf theory and homological algebra applied to PDEs). arXiv math.AP. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#13103. MSC 35A27 (Microlocal methods and methods of sheaf theory and homological algebra applied to PDEs). arXiv math.AP. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A covector (x,ξ) lies outside the order-s wave front set WFˢ(u) when u has Sobolev regularity of order s at x in direction ξ. Precisely, for some smooth compactly supported χ equal to one near x, the Fourier transform of χu is square-integrable with weight (1+\|η\|²)ˢ on an open cone around ξ. Conormal covectors of a submanifold, those that vanish on its tangent spaces, point in the frequency directions that restriction sums over (our own).
 
@@ -8495,7 +8495,7 @@
 
 **Remember:** Pairing retarded and advanced causal Green operators for P and P\* forces both inverses to be unique.
 
-*True by definition.* Rank \#11731. MSC 35A08 (Fundamental solutions to PDEs). arXiv math.AP. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#12974. MSC 35A08 (Fundamental solutions to PDEs). arXiv math.AP. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A retarded Green operator G for P inverts P on smooth compactly supported test sections, PGf = GPf = f, and puts Gf in the causal future of the support of f. An advanced one uses the causal past. P is Green hyperbolic when P and its formal adjoint both have advanced and retarded Green operators.
 
@@ -8513,7 +8513,7 @@
 
 **Remember:** Finding a zero of principal symbol p with {Re p, Im p} ≠ 0 immediately proves Pu = f is locally unsolvable.
 
-*Makes the theorem clean to state or prove.* Rank \#11997. MSC 35A01 (Existence problems for PDEs: global existence, local existence, non-existence). arXiv math.AP. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#13529. MSC 35A01 (Existence problems for PDEs: global existence, local existence, non-existence). arXiv math.AP. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A linear differential operator P is locally solvable at x₀ when Pu = f has a distribution solution near x₀ for every smooth f. Hörmander's bracket condition holds at a covector over x₀ where the principal symbol p vanishes and the Poisson bracket {Re p, Im p} is not zero.
 
@@ -8531,7 +8531,7 @@
 
 **Remember:** Bounding relative entropy ∫f log f dμ by (1/2ρ)∫\|∇f\|²/f dμ turns Fisher dissipation into Grönwall decay exp(−2ρt).
 
-*True by definition.* Rank \#4292. MSC 35B40 (Asymptotic behavior of solutions to PDEs), 35Q84, 39B62. arXiv math.AP, math.PR. Level 4: research. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#12519. MSC 35B40 (Asymptotic behavior of solutions to PDEs), 35Q84, 39B62. arXiv math.AP, math.PR. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A probability measure μ = exp(−V)dx satisfies a log-Sobolev inequality with constant ρ &gt; 0 if a bound holds for every positive f with ∫ f dμ = 1. The relative entropy ∫ f log f dμ is at most 1/(2ρ) times the Fisher information ∫ \|∇f\|²/f dμ.
 
@@ -8549,7 +8549,7 @@
 
 **Remember:** Being an entire graph over ℝ<sup>n−1</sup> rules out singular minimal cones for n ≤ 8, forcing minimal solutions to be affine.
 
-*Rules out counterexamples.* Rank \#4307. MSC 35B08 (Entire solutions to PDEs), 53A10, 35J93. arXiv math.AP, math.DG. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#10267. MSC 35B08 (Entire solutions to PDEs), 53A10, 35J93. arXiv math.AP, math.DG. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An entire minimal graph is a smooth global solution u : ℝ<sup>n−1</sup> → ℝ of the minimal surface PDE div(∇u / √(1 + \|∇u\|²)) = 0 defined on all of Euclidean space with no boundary.
 
@@ -8567,7 +8567,7 @@
 
 **Remember:** Local well-posedness in H<sup>s</sup> lets a smooth PDE solution prolong past T whenever one scale-critical integral stays finite.
 
-*Makes the theorem clean to state or prove.* Rank \#4316. MSC 35B60 (Continuation and prolongation of solutions to PDEs), 35B44, 35Q30. arXiv math.AP. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#4852. MSC 35B60 (Continuation and prolongation of solutions to PDEs), 35B44, 35Q30. arXiv math.AP. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A continuation (blow-up) criterion for an evolution PDE identifies a single critical norm (such as ∫₀ᵀ ‖ω(t)‖<sub>L<sup>∞</sup></sub> dt for 3D Euler or ∫₀ᵀ ‖u(t)‖<sub>L<sup>p</sup></sub><sup>q</sup> dt with 2/q + 3/p = 1 for Navier–Stokes) whose finiteness controls all higher Sobolev norms.
 
@@ -8585,7 +8585,7 @@
 
 **Remember:** Ordering a single scalar unknown lets truncations (u − k)₊ stay in H¹, enabling De Giorgi regularity.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#7265. MSC 35B65 (Smoothness and regularity of solutions to PDEs), 35J47. arXiv math.AP. Level 4: research. Mechanism: Close Under Key Operations.
+*Rules out counterexamples. Confidence: medium.* Rank \#12542. MSC 35B65 (Smoothness and regularity of solutions to PDEs), 35J47. arXiv math.AP. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** A scalar equation has one real-valued unknown u. Real numbers are ordered, so each truncation (u − k)₊ = max(u − k, 0) is defined and lies in H¹ with u. These truncations serve as test functions in the equation.
 
@@ -8601,7 +8601,7 @@
 
 **Remember:** Monotone entire solutions of −Δu = u − u³ have flat level sets in low dimensions, mirroring Bernstein's theorem.
 
-*Makes the theorem clean to state or prove.* Rank \#7277. MSC 35B08 (Entire solutions to PDEs), 35B36, 35J61. arXiv math.AP, math.DG. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#12003. MSC 35B08 (Entire solutions to PDEs), 35B36, 35J61. arXiv math.AP, math.DG. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The elliptic Allen–Cahn equation −Δu = u(1 − u²) on ℝⁿ is the Euler–Lagrange PDE of the double-well phase-transition energy ∫(½\|∇u\|² + ¼(1 − u²)²), with 1D profile tanh(x/√2).
 
@@ -8619,7 +8619,7 @@
 
 **Remember:** An exponentially attracting invariant Lipschitz graph over low modes reduces PDE attractors to finite ODEs.
 
-*True by definition.* Rank \#8293. MSC 35B42 (Inertial manifolds), 37L25, 35B41. arXiv math.AP, math.DS. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#11091. MSC 35B42 (Inertial manifolds), 37L25, 35B41. arXiv math.AP, math.DS. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Take an equation u′ + Au + f(u) = 0, where A is positive and self-adjoint with compact inverse. An inertial manifold is the graph of a Lipschitz map from the span of the first m eigenvectors of A to the other modes. The graph is invariant and attracts every bounded set exponentially fast.
 
@@ -8637,7 +8637,7 @@
 
 **Remember:** Adding a cross term ⟨∇ᵥh, ∇ₓh⟩ to H¹ unlocks spatial dissipation and exponential decay to equilibrium.
 
-*Makes the theorem clean to state or prove.* Rank \#8309. MSC 35B40 (Asymptotic behavior of solutions to PDEs), 35Q84. arXiv math.AP. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#12575. MSC 35B40 (Asymptotic behavior of solutions to PDEs), 35Q84. arXiv math.AP. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The twisted H¹ norm of h(x, v) has square ‖h‖² + a‖∇ᵥh‖² + 2b⟨∇ᵥh, ∇ₓh⟩ + c‖∇ₓh‖². Here a, b, c are positive with b² &lt; ac, and the norms and inner product are those of L² weighted by the equilibrium. The mixed term couples velocity and position derivatives.
 
@@ -8656,7 +8656,7 @@
 
 **Remember:** Translation-invariant ergodic media force every random sample to share the same deterministic effective PDE.
 
-*Rules out counterexamples.* Rank \#9212. MSC 35B27 (Homogenization in context of PDEs; PDEs in media with periodic structure), 35R60. arXiv math.AP, math.PR. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#12792. MSC 35B27 (Homogenization in context of PDEs; PDEs in media with periodic structure), 35R60. arXiv math.AP, math.PR. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A random medium A(x, ω) is stationary when its statistics do not change under translation. It is ergodic when every event that is unchanged by all translations has probability 0 or 1, so every translation-invariant function of the medium is almost surely constant.
 
@@ -8674,7 +8674,7 @@
 
 **Remember:** Weak convergence of elliptic solutions matches variational Γ-convergence of their quadratic energies.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9225. MSC 35B27 (Homogenization in context of PDEs; PDEs in media with periodic structure), 49J45. arXiv math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12510. MSC 35B27 (Homogenization in context of PDEs; PDEs in media with periodic structure), 49J45. arXiv math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Symmetric uniformly elliptic matrices Aₖ G-converge to A when, for every f, the solutions of −div(Aₖ∇uₖ) = f in H¹₀ converge weakly to the solution for A. These solutions are the minimizers of ½∫Aₖ∇u·∇u − ⟨f, u⟩, so G-convergence speaks only about minimizers. Functionals Fₖ Γ-converge to F when every sequence uₖ → u has lim inf Fₖ(uₖ) ≥ F(u), and some sequence uₖ → u has Fₖ(uₖ) → F(u).
 
@@ -8693,7 +8693,7 @@
 
 **Remember:** Defining H̄(P) = inf\_φ max<sub>x</sub> H(x, P + ∇φ) immediately traps H̄ between min H and max H and keeps it convex.
 
-*True by definition.* Rank \#9922. MSC 35B27 (Homogenization in context of PDEs; PDEs in media with periodic structure), 35F21. arXiv math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#12961. MSC 35B27 (Homogenization in context of PDEs; PDEs in media with periodic structure), 35F21. arXiv math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A Hamiltonian H(x, p) is a function of position x and momentum p; here it is periodic in x, convex in p and coercive. Its effective Hamiltonian is H̄(P) = inf over smooth periodic φ of maxₓ H(x, P + ∇φ(x)). It is the lowest level to which a periodic correction φ can push the Hamiltonian at slope P.
 
@@ -8711,7 +8711,7 @@
 
 **Remember:** Allowing ∫\|∇u\|² ≤ Q∫\|∇(u + φ)\|² puts every Q-minimum in a De Giorgi class, giving Hölder continuity.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10487. MSC 35B65 (Smoothness and regularity of solutions to PDEs), 49N60, 35J20. arXiv math.AP, math.OC. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12607. MSC 35B65 (Smoothness and regularity of solutions to PDEs), 49N60, 35J20. arXiv math.AP, math.OC. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A function u in H¹ is a Q-minimum of the Dirichlet integral, for some Q ≥ 1, when ∫\|∇u\|² ≤ Q∫\|∇(u + φ)\|² for each test function φ. Both integrals run over the support of φ, so no local change lowers the energy by more than the factor Q. A Q-minimum need not solve any equation.
 
@@ -8730,7 +8730,7 @@
 
 **Remember:** Counting sign changes z(w) gives a discrete Lyapunov invariant forcing bounded 1D parabolic paths to converge.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10501. MSC 35B40 (Asymptotic behavior of solutions to PDEs), 35K58. arXiv math.AP, math.DS. Level 4: research. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13464. MSC 35B40 (Asymptotic behavior of solutions to PDEs), 35K58. arXiv math.AP, math.DS. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The zero number z(w) of a continuous function w on an interval is the number of its sign changes. A multiple zero of w is a point where w and its derivative wₓ both vanish.
 
@@ -8748,7 +8748,7 @@
 
 **Remember:** Mapping u(x) to Tεu(x,y) = u(ε⌊x/ε⌋ + εy) converts two-scale limits into plain weak L²(Ω × Y) limits.
 
-*True by definition.* Rank \#11023. MSC 35B27 (Homogenization in context of PDEs; PDEs in media with periodic structure). arXiv math.AP. Level 4: research. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#13189. MSC 35B27 (Homogenization in context of PDEs; PDEs in media with periodic structure). arXiv math.AP. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** The periodic unfolding operator sends a function u on Ω to Tε u(x, y) = u(ε\[x/ε\] + εy) on Ω × Y. Here Y is the unit cell, ε\[x/ε\] is the corner of the cell of size ε containing x, and y is the position inside it. A sequence uε two-scale converges to u₀(x, y) when ∫uε(x)φ(x, x/ε) dx → ∫∫u₀(x, y)φ(x, y) dy dx for every smooth φ periodic in y.
 
@@ -8766,7 +8766,7 @@
 
 **Remember:** An exponentially attracting finite-dimensional compact set contains the global attractor and bounds its dimension.
 
-*True by definition.* Rank \#11032. MSC 35B41 (Attractors), 37L30, 37L25. arXiv math.DS, math.AP. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#12646. MSC 35B41 (Attractors), 37L30, 37L25. arXiv math.DS, math.AP. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An exponential attractor of a semigroup S(t) is a compact set M with S(t)M ⊂ M and finite fractal dimension. It attracts bounded sets exponentially fast: the distance from S(t)B to M is at most C(B)exp(−ct). Unlike the global attractor, it need not satisfy S(t)M = M.
 
@@ -8785,7 +8785,7 @@
 
 **Remember:** Choosing div u₀ = O(ε) and constant pressure removes acoustic oscillations so compressible flow converges.
 
-*Rules out counterexamples.* Rank \#11434. MSC 35B25 (Singular perturbations in context of PDEs), 35Q31, 76N10. arXiv math.AP. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#13132. MSC 35B25 (Singular perturbations in context of PDEs), 35Q31, 76N10. arXiv math.AP. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The Mach number ε is the ratio of a typical flow speed to the speed of sound. Initial data for the compressible Euler equations are well prepared when the initial velocity is divergence-free and the initial pressure constant, up to errors small in ε. Equivalently, the time derivative of the solution at t = 0 stays bounded as ε → 0.
 
@@ -8803,7 +8803,7 @@
 
 **Remember:** Weighting perturbations by exp(cz/2) shifts the unstable essential spectrum left so fast fronts stabilize.
 
-*Makes the theorem clean to state or prove.* Rank \#11745. MSC 35B35 (Stability in context of PDEs), 35C07, 35K57. arXiv math.AP. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#13329. MSC 35B35 (Stability in context of PDEs), 35C07, 35K57. arXiv math.AP. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The exponentially weighted norm of a perturbation v of a front is the L² norm of exp(cz/2)v, in the moving coordinate z = x − ct. This norm admits only perturbations that decay faster than exp(−cz/2) ahead of the front, where the unstable state 0 lies.
 
@@ -8821,7 +8821,7 @@
 
 **Remember:** Letting noise start at −t defines pullback attraction, giving random PDE flows a unique compact attractor.
 
-*Makes the theorem clean to state or prove.* Rank \#12006. MSC 35B41 (Attractors), 37L55. arXiv math.DS, math.PR. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#13519. MSC 35B41 (Attractors), 37L55. arXiv math.DS, math.PR. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A pullback attractor of a random dynamical system φ, driven by a noise shift θ, is a random compact set A(ω) with φ(t, ω)A(ω) = A(θₜω). It attracts each bounded set B in the pullback sense: the distance from φ(t, θ₋ₜω)B to A(ω) tends to zero. So one starts at time −t and looks at the fixed time 0.
 
@@ -8839,7 +8839,7 @@
 
 **Remember:** Bounding \|E(u) − E(u\*)\|<sup>(1−θ)</sup> ≤ C‖E′(u)‖ gives finite orbit length, forcing convergence to a single equilibrium.
 
-*Rules out counterexamples.* Rank \#12311. MSC 35B40 (Asymptotic behavior of solutions to PDEs), 35B38, 35K58. arXiv math.AP, math.DS. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#13304. MSC 35B40 (Asymptotic behavior of solutions to PDEs), 35B38, 35K58. arXiv math.AP, math.DS. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** An energy E satisfies the Łojasiewicz–Simon inequality near a critical point u\* if there are constants θ in (0, 1/2\] and C with one bound. For all u near u\*, \|E(u) − E(u\*)\| to the power 1 − θ is at most C‖E′(u)‖. Simon proved it for analytic energies on suitable function spaces.
 
@@ -8858,7 +8858,7 @@
 
 **Remember:** The Wronskian determinant E(λ) of decaying ODE bases at ±∞ is analytic and vanishes precisely at wave eigenvalues.
 
-*True by definition. Confidence: medium.* Rank \#12936. MSC 35B35 (Stability in context of PDEs), 35C07. arXiv math.AP, math.DS. Level 4: research. Mechanism: Diagonalize via Transforms.
+*True by definition. Confidence: medium.* Rank \#13205. MSC 35B35 (Stability in context of PDEs), 35C07. arXiv math.AP, math.DS. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Write the eigenvalue problem of a travelling wave's linearization as a first-order system Y′ = A(z, λ)Y. The Evans function E(λ) is a determinant at z = 0: of a basis of solutions decaying at −∞ together with a basis decaying at +∞. These bases are chosen analytically in λ outside the essential spectrum.
 
@@ -8876,7 +8876,7 @@
 
 **Remember:** Integrating by parts against a nonstationary phase φ(x, θ) makes divergent Fourier wave integrals rigorous distributions.
 
-*Makes the theorem clean to state or prove.* Rank \#5319. MSC 35C15 (Integral representations of solutions to PDEs), 35S30, 42B20. arXiv math.AP. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#6154. MSC 35C15 (Integral representations of solutions to PDEs), 35S30, 42B20. arXiv math.AP. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** An oscillatory integral I(u) = ∫ e<sup>iφ(x, θ)</sup> a(x, θ) dθ defines a distribution by repeatedly integrating by parts with the operator L = (−i\|∇\_θ φ\|⁻²)∇\_θ φ · ∇\_θ whenever the phase φ is nondegenerate and a is a symbol.
 
@@ -8894,7 +8894,7 @@
 
 **Remember:** Defining solutions by C² touching tests preserves PDEs under uniform limits, yielding Barles–Souganidis.
 
-*Makes the theorem clean to state or prove.* Rank \#4328. MSC 35D40 (Viscosity solutions to PDEs), 65N12. arXiv math.AP, math.NA. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#2257. MSC 35D40 (Viscosity solutions to PDEs), 65N12. arXiv math.AP, math.NA. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** A continuous u is a viscosity solution if every C² test function φ touching u from above at x gives F(x,u(x),Dφ(x),D²φ(x)) ≤ 0, and every one touching from below gives ≥ 0. Subsolutions and supersolutions use one test each and need only semicontinuity. Derivatives fall on φ and not on u, so the tests pass to one-sided limits of approximations (our own).
 
@@ -8912,7 +8912,7 @@
 
 **Remember:** Replacing a rapidly oscillating sequence u<sub>k</sub>(x) by probability laws ν<sub>x</sub> lets weak limits pass through nonlinear f(u<sub>k</sub>).
 
-*Makes the theorem clean to state or prove.* Rank \#5334. MSC 35D30 (Weak solutions to PDEs), 35L65, 49J45. arXiv math.AP. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#11158. MSC 35D30 (Weak solutions to PDEs), 35L65, 49J45. arXiv math.AP. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** Given a bounded sequence u<sub>k</sub> : Ω → ℝᵐ, its Young measure is a measurable family of probability measures {ν<sub>x</sub>}<sub>x ∈ Ω</sub> such that f(u<sub>k</sub>) converges weakly to x ↦ ∫ f(λ) dν<sub>x</sub>(λ) for every continuous nonlinearity f.
 
@@ -8930,7 +8930,7 @@
 
 **Remember:** Taking upper and lower semicontinuous envelopes lets the supremum of subsolutions yield a viscosity solution.
 
-*Makes the theorem clean to state or prove.* Rank \#9933. MSC 35D40 (Viscosity solutions to PDEs), 35A01. arXiv math.AP. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#6964. MSC 35D40 (Viscosity solutions to PDEs), 35A01. arXiv math.AP. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Viscosity subsolutions need only be upper semicontinuous, and supersolutions only lower semicontinuous. For a locally bounded W, the subsolution test is applied to its upper envelope U, the smallest upper semicontinuous function above W. The supersolution test is applied to its lower envelope L, the largest lower semicontinuous function below W.
 
@@ -8949,7 +8949,7 @@
 
 **Remember:** Closing the set of touching gradients and Hessians (p, X) lets limits of maxima produce coupled Hessian bounds.
 
-*Makes the theorem clean to state or prove.* Rank \#12462. MSC 35D40 (Viscosity solutions to PDEs), 35B51. arXiv math.AP. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#13492. MSC 35D40 (Viscosity solutions to PDEs), 35B51. arXiv math.AP. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The closed superjet of u at x is a set of pairs (p, X). Each pair is a limit of gradients and Hessians of smooth functions touching u from above at points xₖ → x with u(xₖ) → u(x). For continuous F, an upper semicontinuous u is a viscosity subsolution exactly when F(x, u(x), p, X) ≤ 0 for every pair in its closed superjet.
 
@@ -8967,7 +8967,7 @@
 
 **Remember:** P(D) is hypoelliptic iff the complex zero set {P(ζ) = 0} pulls infinitely far from ℝⁿ as \|ζ\| → ∞ (equivalently P<sup>(α)</sup>/P → 0).
 
-*Makes the theorem clean to state or prove.* Rank \#6229. MSC 35E20 (General theory of PDEs and systems of PDEs with constant coefficients), 35H10. arXiv math.AP. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#13337. MSC 35E20 (General theory of PDEs and systems of PDEs with constant coefficients), 35H10. arXiv math.AP. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A constant-coefficient polynomial P(ξ) satisfies Hörmander's algebraic hypoellipticity criterion if \|P<sup>(α)</sup>(ξ)\| / \|P(ξ)\| → 0 as \|ξ\| → ∞ in ℝⁿ for every nonzero multi-index α ≠ 0 (equivalently \|Im ζ\| → ∞ on {P(ζ) = 0} as \|ζ\| → ∞).
 
@@ -8985,7 +8985,7 @@
 
 **Remember:** Viewing P(D)u = f as a ℂ\[ξ\]-module turns exact PDE compatibility conditions into a finite Hilbert syzygy chain.
 
-*Makes the theorem clean to state or prove.* Rank \#7290. MSC 35E20 (General theory of PDEs and systems of PDEs with constant coefficients), 35N05, 13D02. arXiv math.AP, math.AC. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#12030. MSC 35E20 (General theory of PDEs and systems of PDEs with constant coefficients), 35N05, 13D02. arXiv math.AP, math.AC. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** To an r × s matrix P(D) of constant-coefficient differential operators one associates the finitely presented module M = ℂ\[ξ\]ˢ / P(ξ)ᵀ ℂ\[ξ\]ʳ over the polynomial ring ℂ\[ξ₁, …, ξ<sub>n</sub>\], whose first syzygy matrix Q(ξ) generates all algebraic relations Q(ξ)P(ξ) = 0.
 
@@ -9003,7 +9003,7 @@
 
 **Remember:** A region inside the forward propagation cone where E ≡ 0 is a lacuna, detected by homology of the characteristic variety.
 
-*Makes the theorem clean to state or prove.* Rank \#8320. MSC 35E05 (Fundamental solutions to PDEs and systems of PDEs with constant coefficients), 35E15, 35L25. arXiv math.AP, math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#12697. MSC 35E05 (Fundamental solutions to PDEs and systems of PDEs with constant coefficients), 35E15, 35L25. arXiv math.AP, math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For a homogeneous constant-coefficient hyperbolic operator P(D) with forward fundamental solution E, a connected component of the complement of the wave front surface inside the propagation cone on which E vanishes identically is called a Petrovsky lacuna.
 
@@ -9021,7 +9021,7 @@
 
 **Remember:** Requiring Pₘ(N) ≠ 0 and P(ξ + iτN) ≠ 0 for τ &lt; −τ₀ makes Paley–Wiener yield a forward fundamental solution.
 
-*True by definition. Confidence: medium.* Rank \#12469. MSC 35E15 (Initial value problems for PDEs and systems of PDEs with constant coefficients), 35A08, 35L25. arXiv math.AP. Level 4: research. Mechanism: Diagonalize via Transforms.
+*True by definition. Confidence: medium.* Rank \#13416. MSC 35E15 (Initial value problems for PDEs and systems of PDEs with constant coefficients), 35A08, 35L25. arXiv math.AP. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A constant-coefficient operator P(D) on ℝⁿ is hyperbolic in the direction N when two things hold. Its principal part Pₘ does not vanish at N. Also, for some τ₀, P(ξ + iτN) ≠ 0 for all real ξ and all real τ &lt; −τ₀.
 
@@ -9039,7 +9039,7 @@
 
 **Remember:** Integrating exp(ix·ζ) over the complex characteristic variety {Pⱼ(ζ) = 0} generates all solutions on convex sets.
 
-*Makes the theorem clean to state or prove.* Rank \#12617. MSC 35E20 (General theory of PDEs and systems of PDEs with constant coefficients), 35A01. arXiv math.AP. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#13513. MSC 35E20 (General theory of PDEs and systems of PDEs with constant coefficients), 35A01. arXiv math.AP. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The characteristic variety of a system P₁(D), …, Pₖ(D) of constant-coefficient operators is the set of ζ ∈ ℂⁿ where every Pⱼ(ζ) vanishes. Each point ζ of it gives an exponential solution exp(i x·ζ), and points of higher multiplicity also give polynomial multiples of it.
 
@@ -9057,7 +9057,7 @@
 
 **Remember:** Controlling supp φ whenever supp P̌(D)φ stays in compact K characterizes surjectivity and solution density on X.
 
-*Makes the theorem clean to state or prove.* Rank \#13123. MSC 35E10 (Convexity properties of solutions to PDEs with constant coefficients), 35A35. arXiv math.AP. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#13380. MSC 35E10 (Convexity properties of solutions to PDEs with constant coefficients), 35A35. arXiv math.AP. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let P(D) be a nonzero constant-coefficient operator and let P̌(ξ) = P(−ξ). An open set X ⊆ ℝᵈ is P-convex for supports when supports cannot escape to the edge of X under P̌(D). That is, for each compact K ⊆ X some compact K′ ⊆ X contains the support of every test function φ with supp P̌(D)φ ⊆ K.
 
@@ -9075,7 +9075,7 @@
 
 **Remember:** Killing positive boundary Dirac modes makes first-order Dirac BVPs Fredholm with an eta-invariant index.
 
-*Makes the theorem clean to state or prove.* Rank \#2559. MSC 35F45 (Boundary value problems for systems of linear first-order PDEs), 58J20, 58J32. arXiv math.AP, math.DG. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#5984. MSC 35F45 (Boundary value problems for systems of linear first-order PDEs), 58J20, 58J32. arXiv math.AP, math.DG. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** On a compact manifold with boundary, the Atiyah–Patodi–Singer (APS) spectral boundary condition for a first-order Dirac operator D requires the boundary restriction of u to lie in the negative eigenspace of the self-adjoint boundary operator B. The eta invariant η(B) regularizes the spectral asymmetry of B.
 
@@ -9093,7 +9093,7 @@
 
 **Remember:** Sending ∂D into a totally real submanifold L gives the nonlinear ∂̄<sub>J</sub> u = 0 system an elliptic Fredholm boundary condition.
 
-*Makes the theorem clean to state or prove.* Rank \#3361. MSC 35F60 (Boundary value problems for systems of nonlinear first-order PDEs), 32Q65, 53D40. arXiv math.AP, math.SG. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#8716. MSC 35F60 (Boundary value problems for systems of nonlinear first-order PDEs), 32Q65, 53D40. arXiv math.AP, math.SG. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A pseudoholomorphic disk is a solution u : D → (M, J) of the nonlinear first-order Cauchy–Riemann system du + J(u) ∘ du ∘ i = 0. A half-dimensional submanifold L ⊂ M is totally real when TL ∩ J(TL) = {0} (for example, any Lagrangian submanifold).
 
@@ -9111,7 +9111,7 @@
 
 **Remember:** Requiring β(u) to also solve ∂ₜu + b·∇u = 0 weakly gives uniqueness for rough Sobolev velocities b ∈ W¹˒¹.
 
-*True by definition. Confidence: medium.* Rank \#10510. MSC 35F10 (Initial value problems for linear first-order PDEs), 35D30. arXiv math.AP. Level 4: research. Mechanism: Close Under Key Operations.
+*True by definition. Confidence: medium.* Rank \#13194. MSC 35F10 (Initial value problems for linear first-order PDEs), 35D30. arXiv math.AP. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** A weak solution u of ∂ₜu + b·∇u = 0 is renormalized if β(u) is also a weak solution for every smooth β with bounded derivative. So the chain rule, which smooth solutions obey, becomes part of the notion of solution.
 
@@ -9129,7 +9129,7 @@
 
 **Remember:** Defining a network Hamilton–Jacobi solution as the infimum of starting value plus path cost makes it an L∞ contraction.
 
-*True by definition.* Rank \#12014. MSC 35F21 (Hamilton-Jacobi equations). arXiv math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#13281. MSC 35F21 (Hamilton-Jacobi equations). arXiv math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** On a network of joined edges, the least-action formula gives the solution at each point and time as a minimum over all paths arriving there. Each path contributes the starting value at its origin plus its cost, which includes time spent at junctions.
 
@@ -9147,7 +9147,7 @@
 
 **Remember:** Writing W(F) = g(F, cof F, det F) with convex g preserves weak lower semicontinuity while allowing nonconvex det F &gt; 0.
 
-*Makes the theorem clean to state or prove.* Rank \#770. MSC 35G50 (Systems of nonlinear higher-order PDEs), 49J45, 35Q74. arXiv math.AP, math.OC. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#5248. MSC 35G50 (Systems of nonlinear higher-order PDEs), 49J45, 35Q74. arXiv math.AP, math.OC. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A stored-energy density W : ℝ<sup>3×3</sup> → ℝ ∪ {+∞} is polyconvex (Ball) if W(F) = g(F, cof F, det F) for a convex function g of the deformation gradient F, its cofactor matrix cof F, and its determinant det F.
 
@@ -9165,7 +9165,7 @@
 
 **Remember:** Conformal covariance P<sub>g̃</sub> = e⁻⁴ᵘ P<sub>g</sub> turns 4D Q-curvature prescription into a variational fourth-order PDE.
 
-*Makes the theorem clean to state or prove.* Rank \#3378. MSC 35G20 (Nonlinear higher-order PDEs), 53C18, 58J60. arXiv math.AP, math.DG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#10180. MSC 35G20 (Nonlinear higher-order PDEs), 53C18, 58J60. arXiv math.AP, math.DG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** On a 4-manifold (M, g), the Paneitz operator P<sub>g</sub> = Δ² + δ(⅔ R g − 2 Ric)d is a fourth-order self-adjoint elliptic operator satisfying the conformal transformation law P\_{e<sup>2u</sup> g} = e⁻⁴ᵘ P<sub>g</sub>, paired with Branson's Q-curvature.
 
@@ -9183,7 +9183,7 @@
 
 **Remember:** Prescribing degree-d S¹ boundary data forces \|d\| quantized vortices in −Δu = u(1 − \|u\|²)/ε² pinned by renormalized energy.
 
-*Makes the theorem clean to state or prove.* Rank \#4340. MSC 35G60 (Boundary value problems for systems of nonlinear higher-order PDEs), 35Q56, 35J60. arXiv math.AP. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#12557. MSC 35G60 (Boundary value problems for systems of nonlinear higher-order PDEs), 35Q56, 35J60. arXiv math.AP. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The complex Ginzburg–Landau BVP minimizes E\_ε(u) = ½ ∫Ω (\|∇u\|² + (1 − \|u\|²)²/(2ε²)) dx among maps u : Ω ⊂ ℝ² → ℂ with \|g\| = 1 and nonzero topological winding degree d on ∂Ω.
 
@@ -9201,7 +9201,7 @@
 
 **Remember:** When λ<sub>N+1</sub> − λ<sub>N</sub> &gt; C Lip(F), high modes slave to low modes on a smooth finite-dimensional inertial manifold.
 
-*Rules out counterexamples.* Rank \#8336. MSC 35G31 (Initial-boundary value problems for nonlinear higher-order PDEs), 35B42, 37L25. arXiv math.AP, math.DS. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#11911. MSC 35G31 (Initial-boundary value problems for nonlinear higher-order PDEs), 35B42, 37L25. arXiv math.AP, math.DS. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An inertial manifold ℳ for a dissipative PDE IBVP ∂ₜu + Au = F(u) is a finite-dimensional smooth invariant Lipschitz manifold containing the global attractor that attracts every trajectory at an exponential rate.
 
@@ -9219,7 +9219,7 @@
 
 **Remember:** Minimizing the bienergy E₂(u) = ½∫\|τ(u)\|² defines fourth-order biharmonic maps generalizing harmonic maps to higher order.
 
-*True by definition.* Rank \#9945. MSC 35G20 (Nonlinear higher-order PDEs), 58E20, 35J35. arXiv math.AP, math.DG. Level 4: research. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#12642. MSC 35G20 (Nonlinear higher-order PDEs), 58E20, 35J35. arXiv math.AP, math.DG. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The bienergy of a smooth map u : (M, g) → (N, h) between Riemannian manifolds is E₂(u) = ½ ∫<sub>M</sub> \|τ(u)\|² dV<sub>g</sub>, where τ(u) = trace ∇du is its tension field. Critical points of E₂ are biharmonic maps.
 
@@ -9237,7 +9237,7 @@
 
 **Remember:** Invertible Malliavin covariance yields path-space integration by parts and smooth heat densities under brackets.
 
-*Makes the theorem clean to state or prove.* Rank \#2569. MSC 35H10 (Hypoelliptic equations), 60H07, 60H30. arXiv math.AP, math.PR. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#7917. MSC 35H10 (Hypoelliptic equations), 60H07, 60H30. arXiv math.AP, math.PR. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** For a stochastic differential equation driven by vector fields V₁, …, V<sub>m</sub> with drift V₀, the Malliavin covariance matrix Γ<sub>t</sub> = ⟨D X<sub>t</sub>, D X<sub>t</sub>⟩ measures sensitivity of the endpoint X<sub>t</sub> to Wiener-path perturbations.
 
@@ -9255,7 +9255,7 @@
 
 **Remember:** Grading a step-r Carnot Lie algebra makes horizontal Laplacians degree-2 homogeneous with sharp 2/r Sobolev gain.
 
-*True by definition.* Rank \#5343. MSC 35H20 (Subelliptic equations), 22E25, 35B45. arXiv math.AP, math.DG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#10152. MSC 35H20 (Subelliptic equations), 22E25, 35B45. arXiv math.AP, math.DG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Carnot group is a simply connected nilpotent Lie group whose Lie algebra stratifies as 𝔤 = V₁ ⊕ … ⊕ V<sub>r</sub> with \[V₁, V<sub>j</sub>\] = V<sub>j+1</sub>, carrying dilations δ\_λ that scale V<sub>j</sub> by λ<sup>j</sup>. Every bracket-generating operator lifts locally to a Carnot group model.
 
@@ -9273,7 +9273,7 @@
 
 **Remember:** Injective π(ℛ) on every nontrivial representation makes a homogeneous nilpotent operator hypoelliptic with Schwartz kernels.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#8349. MSC 35H10 (Hypoelliptic equations), 43A80, 22E25. arXiv math.AP, math.FA. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10914. MSC 35H10 (Hypoelliptic equations), 43A80, 22E25. arXiv math.AP, math.FA. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Rockland operator ℛ is a left-invariant differential operator on a graded nilpotent Lie group that is homogeneous under the dilations of the group. It must also satisfy the Rockland condition: π(ℛ) is injective on smooth vectors for every nontrivial irreducible unitary representation π.
 
@@ -9292,7 +9292,7 @@
 
 **Remember:** Dominating \|P(ξ)\| from below by the vertices of its complete Newton polytope guarantees hypoellipticity beyond fixed weights.
 
-*Makes the theorem clean to state or prove.* Rank \#8362. MSC 35H30 (Quasielliptic equations), 35H10, 52B20. arXiv math.AP. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#7310. MSC 35H30 (Quasielliptic equations), 35H10, 52B20. arXiv math.AP. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Newton polytope N(P) of a differential polynomial P(ξ) = ∑ a\_α ξ<sup>α</sup> is the convex hull of {0} ∪ {α : a\_α ≠ 0}. P is multi-quasielliptic (Gindikin–Volevich) if N(P) is complete (all outer face normals have strictly positive entries) and \|P(ξ)\| ≥ c ∑<sub>α ∈ Vert(N(P))</sub> \|ξ<sup>α\|</sup> for large \|ξ\|.
 
@@ -9310,7 +9310,7 @@
 
 **Remember:** Parametrizing Kähler metrics by a single potential φ turns prescribed Ricci curvature into a complex Monge–Ampère PDE.
 
-*Makes the theorem clean to state or prove.* Rank \#426. MSC 35J96 (Monge-Ampère equations), 32W20, 53C25. arXiv math.DG, math.AP. Level 4: research. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#2768. MSC 35J96 (Monge-Ampère equations), 32W20, 53C25. arXiv math.DG, math.AP. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** On a compact Kähler manifold (M, ω), shifting the metric within its cohomology class to ω\_φ = ω + i∂∂̄φ reduces prescribing the volume form (and hence Ricci curvature) to the complex Monge–Ampère equation (ω + i∂∂̄φ)ⁿ = e<sup>F</sup> ωⁿ.
 
@@ -9328,7 +9328,7 @@
 
 **Remember:** Setting g̃ = u<sup>4/(n−2)</sup>g turns constant scalar curvature into a conformally invariant critical-exponent Yamabe PDE.
 
-*Makes the theorem clean to state or prove.* Rank \#775. MSC 35J61 (Semilinear elliptic equations), 53C21, 35J20. arXiv math.DG, math.AP. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#4373. MSC 35J61 (Semilinear elliptic equations), 53C21, 35J20. arXiv math.DG, math.AP. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** On a closed Riemannian n-manifold (M, g) with n ≥ 3, writing a conformal metric as g̃ = u<sup>4/(n−2)</sup> g turns constant scalar curvature into the Yamabe equation −(4(n−1)/(n−2))Δ<sub>g</sub> u + R<sub>g</sub> u = λ u<sup>(n+2)/(n−2)</sup>.
 
@@ -9347,7 +9347,7 @@
 
 **Remember:** Viewing minimal graphs as area-minimizing boundaries reduces Bernstein's theorem to ruling out singular minimal cones.
 
-*Makes the theorem clean to state or prove.* Rank \#1066. MSC 35J93 (Quasilinear elliptic equations with mean curvature operator), 53A10, 49Q05. arXiv math.DG, math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#5044. MSC 35J93 (Quasilinear elliptic equations with mean curvature operator), 53A10, 49Q05. arXiv math.DG, math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A graph z = u(x) over ℝ<sup>n−1</sup> is a minimal hypersurface in ℝⁿ when u solves the quasilinear mean-curvature equation div(∇u / √(1 + \|∇u\|²)) = 0, the Euler–Lagrange equation of surface area.
 
@@ -9366,7 +9366,7 @@
 
 **Remember:** Tracking weak limits of \|∇uₙ\|² and \|uₙ\|²\* splits lost compactness into at most countably many Sobolev-weighted atoms.
 
-*Makes the theorem clean to state or prove.* Rank \#3393. MSC 35J20 (Variational methods for second-order elliptic equations), 35B33, 46E35. arXiv math.AP, math.FA. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#4991. MSC 35J20 (Variational methods for second-order elliptic equations), 35B33, 46E35. arXiv math.AP, math.FA. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let uₙ converge weakly to u in H₀¹(Ω), and let p = 2N/(N − 2). Let \|∇uₙ\|² and \|uₙ\|ᵖ converge weakly as measures to μ and ν. The defect measures μ − \|∇u\|² and ν − \|u\|ᵖ record exactly where compactness fails.
 
@@ -9384,7 +9384,7 @@
 
 **Remember:** Sublevel sections {u &lt; ℓ + h} replace Euclidean balls so affine invariance gives volume ≈ h<sup>n/2</sup> and Caffarelli regularity.
 
-*Makes the theorem clean to state or prove.* Rank \#3410. MSC 35J96 (Monge-Ampère equations). arXiv math.AP. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#7980. MSC 35J96 (Monge-Ampère equations). arXiv math.AP. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let p be the slope of a plane that touches the graph of a convex function u from below at x. The section at x with height h is the set of y with u(y) &lt; u(x) + p·(y − x) + h. Sections replace balls because the equation is affine invariant: for affine T with linear part A, det D²(u∘T) = (det A)² · (det D²u)∘T.
 
@@ -9402,7 +9402,7 @@
 
 **Remember:** Extracting rescaled entire solutions −Δv = \|v\|<sup>2\*−2</sup>v decomposes critical Palais–Smale sequences into solution plus bubbles.
 
-*Makes the theorem clean to state or prove.* Rank \#4351. MSC 35J20 (Variational methods for second-order elliptic equations), 35B33, 58E05. arXiv math.AP. Level 4: research. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#8578. MSC 35J20 (Variational methods for second-order elliptic equations), 35B33, 58E05. arXiv math.AP. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A bubble is a nonzero finite-energy solution v of −Δv = \|v\|ᵖ⁻²v on ℝᴺ, where N ≥ 3 and p = 2N/(N − 2). A rescaled bubble is μ to the power (N − 2)/2 times v(μ(x − z)), for a scale μ &gt; 0 and a centre z. A Palais–Smale sequence for a functional E is a sequence uₙ with E(uₙ) bounded and E′(uₙ) → 0.
 
@@ -9420,7 +9420,7 @@
 
 **Remember:** Requiring supporting planes to touch at single points blocks line singularities, yielding interior C<sup>2,α</sup> regularity.
 
-*Rules out counterexamples.* Rank \#4367. MSC 35J96 (Monge-Ampère equations), 35B65. arXiv math.AP. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#9505. MSC 35J96 (Monge-Ampère equations), 35B65. arXiv math.AP. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A convex solution of det D²u = f is strictly convex if no plane below its graph touches the graph at more than one point. Caffarelli showed that for 0 &lt; λ ≤ f ≤ Λ, a touching set with two or more points has no extreme points inside the domain. So such a set must run across the whole domain, from boundary to boundary.
 
@@ -9439,7 +9439,7 @@
 
 **Remember:** Summing squares of bracket-generating horizontal fields builds a degenerate sub-Laplacian whose Carnot balls restore Harnack.
 
-*Makes the theorem clean to state or prove.* Rank \#6242. MSC 35J70 (Degenerate elliptic equations), 35H10, 53C17. arXiv math.AP, math.DG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#11444. MSC 35J70 (Degenerate elliptic equations), 35H10, 53C17. arXiv math.AP, math.DG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** On a sub-Riemannian manifold with bracket-generating horizontal distribution spanned by vector fields X₁, …, X<sub>k</sub>, the sub-Laplacian is the degenerate elliptic operator Δ<sub>H</sub> = ∑ X<sub>j</sub>².
 
@@ -9458,7 +9458,7 @@
 
 **Remember:** When degenerate ellipticity weight w satisfies (avg w)(avg 1/w) ≤ C, weighted Sobolev–Poincaré yields C<sup>α</sup> and Harnack.
 
-*Makes the theorem clean to state or prove.* Rank \#6251. MSC 35J70 (Degenerate elliptic equations), 35B65, 42B37. arXiv math.AP, math.CA. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#9943. MSC 35J70 (Degenerate elliptic equations), 35B65, 42B37. arXiv math.AP, math.CA. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A positive weight w is in the Muckenhoupt class A₂ if, on every ball, (average of w)·(average of 1/w) ≤ C for one constant C. The equation div(A∇u) = 0 is degenerate elliptic with weight w if λw\|ξ\|² ≤ A(x)ξ·ξ and \|A(x)ξ\| ≤ Λw\|ξ\| for all ξ. Here 0 &lt; λ ≤ Λ.
 
@@ -9476,7 +9476,7 @@
 
 **Remember:** Assigning row weights sᵢ and column weights tⱼ keeps mixed-order principal symbols square-invertible for boundary regularity.
 
-*Makes the theorem clean to state or prove.* Rank \#7302. MSC 35J58 (Boundary value problems for higher-order elliptic systems), 35J48. arXiv math.AP. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#13465. MSC 35J58 (Boundary value problems for higher-order elliptic systems), 35J48. arXiv math.AP. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A linear PDE system L<sub>ij</sub> u<sub>j</sub> = f<sub>i</sub> is Douglis–Nirenberg elliptic with integer weights (sᵢ, tⱼ) if deg L<sub>ij</sub> ≤ sᵢ + tⱼ and the weighted principal symbol determinant det(L⁰<sub>ij</sub>(x, ξ)) never vanishes for ξ ≠ 0.
 
@@ -9495,7 +9495,7 @@
 
 **Remember:** Requiring Re(symbol) ≥ c\|ξ\|² instead of mere nonvanishing restores Gårding's inequality and Fredholm solvability.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#8378. MSC 35J25 (Boundary value problems for second-order elliptic equations), 35J57. arXiv math.AP. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples. Confidence: medium.* Rank \#13486. MSC 35J25 (Boundary value problems for second-order elliptic equations), 35J57. arXiv math.AP. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Take a second-order operator with complex coefficients. It is strongly elliptic if the real part of its principal symbol is at least c\|ξ\|², for a fixed c &gt; 0. Plain ellipticity asks only that the symbol is nonzero for ξ ≠ 0.
 
@@ -9513,7 +9513,7 @@
 
 **Remember:** Minimizing ∫\|∇w\|² at ∫G(w) = 1 yields −Δw = θg(w), and rescaling x ↦ x/√θ absorbs θ to solve −Δu = g(u) on ℝᴺ.
 
-*Makes the theorem clean to state or prove.* Rank \#8392. MSC 35J20 (Variational methods for second-order elliptic equations), 35J61. arXiv math.AP. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#13107. MSC 35J20 (Variational methods for second-order elliptic equations), 35J61. arXiv math.AP. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Berestycki–Lions constrained problem minimizes the kinetic energy T(w) = ∫\|∇w\|² over all w in H¹(ℝᴺ) with ∫G(w) = 1. Here N ≥ 3 and G is the antiderivative of the nonlinearity g with G(0) = 0. The dilation of w by σ &gt; 0 is the function w(x/σ).
 
@@ -9531,7 +9531,7 @@
 
 **Remember:** Bracketing F between M⁻(N) and M⁺(N) (extremizing tr(AN) over λI ≤ A ≤ ΛI) unifies nondivergence Hölder theory.
 
-*Makes the theorem clean to state or prove.* Rank \#8403. MSC 35J60 (Nonlinear elliptic equations), 35B65, 35D40. arXiv math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#12346. MSC 35J60 (Nonlinear elliptic equations), 35B65, 35D40. arXiv math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For 0 &lt; λ ≤ Λ, the Pucci operator M⁺(M) is the largest value of tr(AM) over symmetric A with eigenvalues in \[λ, Λ\], and M⁻(M) is the smallest. An operator F(M, x) is uniformly elliptic when M⁻(N) ≤ F(M + N, x) − F(M, x) ≤ M⁺(N) for all symmetric M and N.
 
@@ -9550,7 +9550,7 @@
 
 **Remember:** At characteristic points (aⁱʲνᵢνⱼ = 0), the sign of Fichera's drift separates boundary arcs needing data from free ones.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9239. MSC 35J70 (Degenerate elliptic equations), 35J25. arXiv math.AP. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12169. MSC 35J70 (Degenerate elliptic equations), 35J25. arXiv math.AP. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Let Lu = Σ aⁱʲ∂ᵢ∂ⱼu + Σ bⁱ∂ᵢu + cu with (aⁱʲ) positive semidefinite, and let ν be the inner unit normal. A boundary point is characteristic if Σ aⁱʲνᵢνⱼ = 0 there; at such points Fichera’s function is Σ (bⁱ − Σⱼ ∂ⱼaⁱʲ)νᵢ. Its sign tells whether the remaining drift at the boundary points into the domain or out of it.
 
@@ -9568,7 +9568,7 @@
 
 **Remember:** Balancing ball averages and max/min in ratio (p−2)/(n+2) in the viscosity sense characterizes p-harmonic functions.
 
-*Makes the theorem clean to state or prove.* Rank \#9955. MSC 35J92 (Quasilinear elliptic equations with p-Laplacian), 35D40, 35J70. arXiv math.AP. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#12851. MSC 35J92 (Quasilinear elliptic equations with p-Laplacian), 35D40, 35J70. arXiv math.AP. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Fix α + β = 1 with α/β = (p − 2)/(n + 2), and let Bε be the ball of radius ε about x. The expansion says u(x) = (α/2)(max of u on Bε + min of u on Bε) + β(mean of u on Bε) + o(ε²). It holds in the viscosity sense if it holds for every smooth function that touches u from above or below at x.
 
@@ -9586,7 +9586,7 @@
 
 **Remember:** When F is concave in the Hessian matrix, every ∂ₑₑu is a linear subsolution, unlocking C²˒ᵅ regularity.
 
-*Rules out counterexamples.* Rank \#9968. MSC 35J60 (Nonlinear elliptic equations), 35B65, 35D40. arXiv math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#12333. MSC 35J60 (Nonlinear elliptic equations), 35B65, 35D40. arXiv math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A fully nonlinear operator F(D²u) is concave when F is a concave function of the Hessian matrix. Differentiating F(D²u) = 0 twice in a direction e then gives aⁱʲ∂ᵢⱼ(∂ₑₑu) ≥ 0, with aⁱʲ = ∂F/∂Xᵢⱼ(D²u). So each pure second derivative ∂ₑₑu is a subsolution of a uniformly elliptic linear equation with measurable coefficients.
 
@@ -9606,7 +9606,7 @@
 
 **Remember:** Scaling measurable A(x) within Frobenius distance k &lt; 1 of I turns nondivergence elliptic PDEs into contractions in H².
 
-*Rules out counterexamples.* Rank \#11447. MSC 35J15 (Second-order elliptic equations), 35D35. arXiv math.AP. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#13237. MSC 35J15 (Second-order elliptic equations), 35D35. arXiv math.AP. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Let A be a measurable symmetric matrix field with eigenvalues between fixed positive bounds. It satisfies the Cordès condition if a positive multiplier γ(x) brings it uniformly near the identity: ‖γ(x)A(x) − I‖ ≤ k &lt; 1 almost everywhere, in the Frobenius norm. After this rescaling the operator is the Laplacian plus an error of relative size at most k (our own).
 
@@ -9624,7 +9624,7 @@
 
 **Remember:** Integrating the backward heat kernel over a mean-curvature-flowing surface drops monotonically and isolates self-shrinkers.
 
-*Makes the theorem clean to state or prove.* Rank \#785. MSC 35K93 (Quasilinear parabolic equations with mean curvature operator), 53E10, 35B44. arXiv math.DG, math.AP. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#3975. MSC 35K93 (Quasilinear parabolic equations with mean curvature operator), 53E10, 35B44. arXiv math.DG, math.AP. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For an n-dimensional hypersurface M<sub>t</sub> ⊂ ℝ<sup>n+1</sup> evolving by mean curvature flow ∂<sub>t</sub> x = H ν, Huisken's functional integrates the n-dimensional backward heat kernel ρ<sub>x₀,t₀</sub>(x, t) = (4π(t₀ − t))<sup>−n/2</sup> exp(−\|x − x₀\|² / (4(t₀ − t))) over M<sub>t</sub>.
 
@@ -9642,7 +9642,7 @@
 
 **Remember:** Expanding the heat trace Tr(e<sup>tΔ</sup>) in powers of t as t → 0⁺ encodes volume, scalar curvature, and Weyl's eigenvalue law.
 
-*Makes the theorem clean to state or prove.* Rank \#1971. MSC 35K08 (Heat kernel), 58J35, 35P20. arXiv math.DG, math.AP. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#7685. MSC 35K08 (Heat kernel), 58J35, 35P20. arXiv math.DG, math.AP. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** On a compact Riemannian n-manifold M, the heat kernel diagonal admits the Minakshisundaram–Pleijel short-time asymptotic expansion K(t, x, x) \~ (4πt)<sup>−n/2</sup> ∑<sub>k≥0</sub> a<sub>k</sub>(x) t<sup>k</sup>, whose Mellin transform defines the spectral zeta function Z(s) = ∑ λ<sub>j</sub><sup>−s</sup>.
 
@@ -9661,7 +9661,7 @@
 
 **Remember:** Taking −4t log K(t,x,y) as t → 0⁺ isolates the least-action Brownian path and recovers exact geodesic distance d(x,y)².
 
-*Makes the theorem clean to state or prove.* Rank \#2581. MSC 35K08 (Heat kernel), 58J35, 60F10. arXiv math.AP, math.PR. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#8802. MSC 35K08 (Heat kernel), 58J35, 60F10. arXiv math.AP, math.PR. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Varadhan's heat-kernel formula expresses the Riemannian distance d(x, y) on a complete manifold directly from the heat kernel K(t, x, y) as lim<sub>t→0⁺</sub> (−4t log K(t, x, y)) = d(x, y)².
 
@@ -9679,7 +9679,7 @@
 
 **Remember:** Requiring u′ and Au to match f in Lʳ(0,T;X) prevents derivative loss, turning quasilinear flows into contraction maps.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#2590. MSC 35K55 (Nonlinear parabolic equations), 35K59, 35K90. arXiv math.AP. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#7149. MSC 35K55 (Nonlinear parabolic equations), 35K59, 35K90. arXiv math.AP. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let A be an operator on a Banach space X with domain X₁. A has maximal Lʳ regularity if, for each f in Lʳ(0,T;X), the solution of u′ + Au = f with u(0) = 0 has u′ and Au in Lʳ(0,T;X), so no derivatives are lost. The trace space holds the values u(0) of functions u with u′ and Au in Lʳ(0,T;X).
 
@@ -9698,7 +9698,7 @@
 
 **Remember:** Balancing entropy ∫ ρ log ρ against Newtonian attraction gives 2D Keller–Segel a sharp 8π blow-up mass threshold.
 
-*Makes the theorem clean to state or prove.* Rank \#2601. MSC 35K51 (Initial-boundary value problems for second-order parabolic systems), 92C17, 35B44. arXiv math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#10444. MSC 35K51 (Initial-boundary value problems for second-order parabolic systems), 92C17, 35B44. arXiv math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Keller–Segel chemotaxis system couples cell diffusion with chemoattractant aggregation: ∂<sub>t</sub> ρ = Δρ − div(ρ∇c), τ ∂<sub>t</sub> c = Δc − αc + ρ, with zero-flux Neumann boundary conditions and total mass M = ∫ ρ.
 
@@ -9717,7 +9717,7 @@
 
 **Remember:** Characterizing parabolic Harnack by volume doubling plus Poincaré makes it manifestly stable under bi-Lipschitz changes.
 
-*True by definition.* Rank \#3428. MSC 35K10 (Second-order parabolic equations), 58J35. arXiv math.AP, math.DG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7256. MSC 35K10 (Second-order parabolic equations), 58J35. arXiv math.AP, math.DG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Volume doubling on a complete Riemannian manifold means that each ball has at most a fixed multiple of the volume of its half-radius ball. The Poincaré inequality bounds the mean of \|f−f̄\|² on a ball of radius r by Cr² times the mean of \|∇f\|² on the doubled ball. Neither condition mentions solutions of any equation.
 
@@ -9736,7 +9736,7 @@
 
 **Remember:** Evolving g(t) = u<sup>4/(n−2)</sup>g₀ by ∂<sub>t</sub> g = −(R − r)g gives a scalar fast-diffusion flow to constant scalar curvature.
 
-*Makes the theorem clean to state or prove.* Rank \#3441. MSC 35K59 (Quasilinear parabolic equations), 53E99, 35K55. arXiv math.DG, math.AP. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#11244. MSC 35K59 (Quasilinear parabolic equations), 53E99, 35K55. arXiv math.DG, math.AP. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The normalized Yamabe flow deforms a conformal metric g(t) = u(t)<sup>4/(n−2)</sup> g₀ on a closed Riemannian n-manifold by ∂<sub>t</sub> g = −(R<sub>g</sub> − r<sub>g</sub>)g, reducing to a single scalar quasilinear parabolic equation for u.
 
@@ -9755,7 +9755,7 @@
 
 **Remember:** The commutator \[∂<sub>t</sub> + v·∇<sub>x</sub>, ∇<sub>v</sub>\] = −∇<sub>x</sub> spreads velocity diffusion Δ<sub>v</sub> into position x, giving a smooth kinetic kernel.
 
-*Makes the theorem clean to state or prove.* Rank \#3456. MSC 35K70 (Ultraparabolic equations, pseudoparabolic equations, etc.), 35H10, 60J60. arXiv math.AP, math.PR. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#9931. MSC 35K70 (Ultraparabolic equations, pseudoparabolic equations, etc.), 35H10, 60J60. arXiv math.AP, math.PR. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Kolmogorov's ultraparabolic (kinetic Fokker–Planck) equation ∂<sub>t</sub> u + v·∇<sub>x</sub> u = Δ<sub>v</sub> u diffuses only in velocity v while transporting position x, lacking second derivatives in x.
 
@@ -9774,7 +9774,7 @@
 
 **Remember:** Stretching cylinders to height ω<sup>2−p</sup> rᵖ absorbs \|∇u\|<sup>p−2</sup> and restores De Giorgi Hölder continuity for p-Laplace flow.
 
-*Makes the theorem clean to state or prove.* Rank \#3467. MSC 35K92 (Quasilinear parabolic equations with p-Laplacian), 35K65, 35B65. arXiv math.AP. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#10930. MSC 35K92 (Quasilinear parabolic equations with p-Laplacian), 35K65, 35B65. arXiv math.AP. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For the evolutionary p-Laplace equation ∂<sub>t</sub> u = div(\|∇u\|<sup>p−2</sup> ∇u) (p ≠ 2), DiBenedetto's intrinsic cylinder Q<sub>r</sub>(ω) = B<sub>r</sub> × (−ω<sup>2−p</sup> rᵖ, 0) rescales time by the local oscillation ω of u.
 
@@ -9793,7 +9793,7 @@
 
 **Remember:** Support-function coordinates turn Gauss curvature flow into a parabolic Monge–Ampère PDE shrinking convex bodies to spheres.
 
-*Makes the theorem clean to state or prove.* Rank \#4377. MSC 35K96 (Parabolic Monge-Ampère equations), 53E99, 35K55. arXiv math.DG, math.AP. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#11700. MSC 35K96 (Parabolic Monge-Ampère equations), 53E99, 35K55. arXiv math.DG, math.AP. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Gauss curvature flow deforms a closed strictly convex hypersurface M<sub>t</sub> ⊂ ℝ<sup>n+1</sup> inward at normal speed equal to its Gauss curvature K, ∂<sub>t</sub> x = −K ν, which is a parabolic Monge–Ampère equation in graph or support-function coordinates.
 
@@ -9812,7 +9812,7 @@
 
 **Remember:** Rescaling y = (x−a)/√(T−t), s = −log(T−t) equips semilinear heat blow-up with a weighted monotone Lyapunov energy.
 
-*Makes the theorem clean to state or prove.* Rank \#5361. MSC 35K55 (Nonlinear parabolic equations), 35B44, 35K58. arXiv math.AP. Level 4: research. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#10775. MSC 35K55 (Nonlinear parabolic equations), 35B44, 35K58. arXiv math.AP. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Take the semilinear heat equation ∂u/∂t = Δu + \|u\|ᵖ⁻¹u with blow-up time T. The similarity variables at a point a are y = (x − a)/√(T − t) and s = −log(T − t). The rescaled solution w = (T − t) to the power 1/(p − 1) times u then solves ∂w/∂s = Δw − ½y·∇w − w/(p − 1) + \|w\|ᵖ⁻¹w.
 
@@ -9830,7 +9830,7 @@
 
 **Remember:** Casting ∂<sub>t</sub> u = div(∇u/\|∇u\|) as the L² subdifferential of BV total variation preserves edges and moves flat facets intact.
 
-*Makes the theorem clean to state or prove.* Rank \#5374. MSC 35K67 (Singular parabolic equations), 35K92, 49Q20. arXiv math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#11625. MSC 35K67 (Singular parabolic equations), 35K92, 49Q20. arXiv math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Total variation flow is the singular 1-Laplace parabolic equation ∂<sub>t</sub> u ∈ div(∇u/\|∇u\|), defined rigorously as the L² gradient flow −∂<sub>t</sub> u ∈ ∂TV(u) of the total variation functional TV(u) = ∫ \|Du\| on BV.
 
@@ -9848,7 +9848,7 @@
 
 **Remember:** Evolving immersions along the L² gradient of Willmore energy gives a fourth-order geometric flow below 8π without bubbling.
 
-*Makes the theorem clean to state or prove.* Rank \#6267. MSC 35K46 (Initial value problems for higher-order parabolic systems), 53E40, 35K41. arXiv math.DG, math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#11001. MSC 35K46 (Initial value problems for higher-order parabolic systems), 53E40, 35K41. arXiv math.DG, math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A higher-order geometric gradient flow evolves an immersed submanifold f(·, t) along the negative L² gradient of a curvature energy—such as Willmore flow ∂<sub>t</sub> f = −(Δ\_Σ H + 2H(H² − K))ν—forming a fourth-order quasilinear parabolic system modulo reparametrizations.
 
@@ -9866,7 +9866,7 @@
 
 **Remember:** Taking the (n+1)-st root makes −u<sub>t</sub> det(D²u) = f concave in (u<sub>t</sub>, D²u), unlocking parabolic Evans–Krylov C<sup>2,α</sup> estimates.
 
-*Makes the theorem clean to state or prove.* Rank \#6285. MSC 35K96 (Parabolic Monge-Ampère equations), 35B65, 35K55. arXiv math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#8256. MSC 35K96 (Parabolic Monge-Ampère equations), 35B65, 35K55. arXiv math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The parabolic Monge–Ampère equation −u<sub>t</sub> det(D²u) = f(x, t) for functions u that are decreasing in t and convex in x is written in concave form (−u<sub>t</sub> det(D²u))<sup>1/(n+1)</sup> = f<sup>1/(n+1)</sup>.
 
@@ -9885,7 +9885,7 @@
 
 **Remember:** Mobility hⁿ in h<sub>t</sub> = −div(hⁿ∇Δh) yields singular entropy bounds that preserve h ≥ 0 without a maximum principle.
 
-*Makes the theorem clean to state or prove.* Rank \#8416. MSC 35K30 (Initial value problems for higher-order parabolic equations), 35K65, 76A20. arXiv math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#12309. MSC 35K30 (Initial value problems for higher-order parabolic equations), 35K65, 76A20. arXiv math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The thin-film equation ∂<sub>t</sub> h = −div(hⁿ ∇Δh) models surface-tension-driven spreading of a viscous liquid film of height h ≥ 0 with degenerate mobility hⁿ (n &gt; 0).
 
@@ -9904,7 +9904,7 @@
 
 **Remember:** Assigning Douglis–Nirenberg weights (sᵢ, tⱼ) puts mixed-order higher-order parabolic systems on one invertible scale.
 
-*Makes the theorem clean to state or prove.* Rank \#8428. MSC 35K41 (Higher-order parabolic systems), 35K52. arXiv math.AP. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#12300. MSC 35K41 (Higher-order parabolic systems), 35K52. arXiv math.AP. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A coupled system ∑ L<sub>ij</sub>(x, t, ∂<sub>x</sub>, ∂<sub>t</sub>) u<sub>j</sub> = f<sub>i</sub> is Solonnikov (2b-parabolic) with weights (sᵢ, tⱼ) when weighted principal symbol roots in the Laplace variable p satisfy Re p ≤ −δ\|ξ\|<sup>2b</sup> uniformly for ξ ≠ 0.
 
@@ -9923,7 +9923,7 @@
 
 **Remember:** Constraining stress σ(t) to a convex yield set K makes Prandtl–Reuss plasticity a rate-independent variational inequality.
 
-*Makes the theorem clean to state or prove.* Rank \#8441. MSC 35K87 (Unilateral problems for parabolic systems and systems of variational inequalities with parabolic operators), 74C05, 49J40. arXiv math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#9346. MSC 35K87 (Unilateral problems for parabolic systems and systems of variational inequalities with parabolic operators), 74C05, 49J40. arXiv math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In Prandtl–Reuss elastoplasticity, the Cauchy stress tensor σ(t) must stay inside a closed convex elastic yield domain K, while plastic strain rate lies in the normal cone N<sub>K</sub>(σ), giving a parabolic variational inequality system ⟨A σ′(t) − e(v(t)), τ − σ(t)⟩ ≥ 0 for all τ ∈ K.
 
@@ -9942,7 +9942,7 @@
 
 **Remember:** Bounding ‖f‖₂<sup>(2+4/n)</sup> ≤ c ℰ(f) ‖f‖₁<sup>(4/n)</sup> turns energy comparison into the decay p(t, x, y) ≤ C t<sup>(−n/2)</sup>.
 
-*True by definition.* Rank \#9985. MSC 35K08 (Heat kernel), 35K10, 31C25. arXiv math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#12655. MSC 35K08 (Heat kernel), 35K10, 31C25. arXiv math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** An energy form ℰ, a nonnegative quadratic form on L²(ℝⁿ), satisfies the Nash inequality if ‖f‖₂ to the power 2+4/n is at most cℰ(f)‖f‖₁ to the power 4/n.
 
@@ -9961,7 +9961,7 @@
 
 **Remember:** A symmetric positive-semidefinite Onsager mobility M with M1 = 0 preserves phase fractions and monotone free-energy decay.
 
-*Makes the theorem clean to state or prove.* Rank \#10524. MSC 35K52 (Initial-boundary value problems for higher-order parabolic systems), 35K41, 80A22. arXiv math.AP. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#13463. MSC 35K52 (Initial-boundary value problems for higher-order parabolic systems), 35K41, 80A22. arXiv math.AP. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The multi-component Cahn–Hilliard IBVP evolves N phase concentrations c = (c₁, …, c<sub>N</sub>) by ∂<sub>t</sub> c = div(M(c) ∇(D<sub>c</sub> F(c) − Γ Δc)) with zero-flux boundary conditions and symmetric positive-semidefinite mobility M satisfying M(1, …, 1)ᵀ = 0.
 
@@ -9979,7 +9979,7 @@
 
 **Remember:** Fixing gauge via □g x<sup>α</sup> = 0 turns the degenerate Ricci tensor into a quasilinear wave system for g{μν}.
 
-*True by definition.* Rank \#434. MSC 35L72 (Second-order quasilinear hyperbolic equations), 83C05, 35Q75. arXiv math.AP, gr-qc. Level 4: research. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#5965. MSC 35L72 (Second-order quasilinear hyperbolic equations), 83C05, 35Q75. arXiv math.AP, gr-qc. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Harmonic (or wave) coordinates on a Lorentzian manifold satisfy □<sub>g</sub> x<sup>α</sup> = 0, equivalently g<sup>μν</sup> Γ<sup>α</sup><sub>μν</sub> = 0. In this gauge, the diffeomorphism-degenerate principal part of the Ricci tensor collapses cleanly to −(1/2) g<sup>αβ</sup> ∂\_α ∂\_β g<sub>μν</sub>.
 
@@ -9997,7 +9997,7 @@
 
 **Remember:** Pairs satisfying 1/q + (n−1)/(2r) ≤ (n−1)/4 match stationary-phase dispersion to bound ‖u‖<sub>L<sup>q</sup><sub>t</sub> L<sup>r</sup><sub>x</sub></sub> by data.
 
-*Makes the theorem clean to state or prove.* Rank \#1073. MSC 35L05 (Wave equation), 35B45, 42B37. arXiv math.AP. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#3376. MSC 35L05 (Wave equation), 35B45, 42B37. arXiv math.AP. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** In n ≥ 2 space dimensions, take exponents q ≥ 2 and 2 ≤ r &lt; ∞. The pair (q, r) is wave-admissible when 1/q + (n−1)/(2r) ≤ (n−1)/4. Its Sobolev exponent is s = n/2 − 1/q − n/r, and Ḣˢ is the homogeneous Sobolev space with norm ‖\|ξ\|ˢ f̂‖ in L².
 
@@ -10015,7 +10015,7 @@
 
 **Remember:** Commuting □ with Lorentz boosts, rotations, and scaling turns Sobolev embedding into sharp pointwise wave decay.
 
-*True by definition.* Rank \#1475. MSC 35L05 (Wave equation), 35B40. arXiv math.AP. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4429. MSC 35L05 (Wave equation), 35B40. arXiv math.AP. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Klainerman vector fields Γ are ∂ₜ, ∂ᵢ, the rotations xᵢ∂ⱼ − xⱼ∂ᵢ and the Lorentz boosts t∂ᵢ + xᵢ∂ₜ. They also include the scaling field S = t∂ₜ + x·∇. Each commutes with □ = ∂ₜ² − Δ, except that \[□, S\] = 2□.
 
@@ -10033,7 +10033,7 @@
 
 **Remember:** Using an optical function g<sup>μν</sup> ∂\_μ u ∂\_ν u = 0 isolates quasilinear shock pinch-off as foliation density μ → 0.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#3488. MSC 35L72 (Second-order quasilinear hyperbolic equations), 35L67, 76N10. arXiv math.AP. Level 4: research. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#4599. MSC 35L72 (Second-order quasilinear hyperbolic equations), 35L67, 76N10. arXiv math.AP. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a quasilinear wave equation g<sup>μν</sup>(∂φ) ∂\_μ ∂\_ν φ = 0, an optical function u solves the eikonal equation g<sup>μν</sup>(∂φ) ∂\_μ u ∂\_ν u = 0 so its level sets are true curved null hypersurfaces. The inverse foliation density μ = −1 / (g<sup>μν</sup> ∂\_μ t ∂\_ν u) measures the spacing between outgoing light cones.
 
@@ -10051,7 +10051,7 @@
 
 **Remember:** Relaxing limits to Young probability measures ν<sub>x,t</sub> lets DiPerna's entropy test collapse ν<sub>x,t</sub> to a Dirac.
 
-*Makes the theorem clean to state or prove.* Rank \#3503. MSC 35L65 (Hyperbolic conservation laws), 28A33, 35R06. arXiv math.AP. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#7443. MSC 35L65 (Hyperbolic conservation laws), 28A33, 35R06. arXiv math.AP. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Take a scalar conservation law ∂ₜu + div f(u) = 0 with entropies η. A measure-valued solution assigns to each point (x, t) a probability measure νₓ,ₜ on the states, called a Young measure. The conservation law and the entropy inequalities must hold for the averages ⟨ν, f⟩ and ⟨ν, η⟩ in place of f(u) and η(u).
 
@@ -10069,7 +10069,7 @@
 
 **Remember:** Dualizing the control map turns steering any state to zero into bounding adjoint initial energy by its trace on ω.
 
-*Makes the theorem clean to state or prove.* Rank \#4395. MSC 35L05 (Wave equation), 93B05, 93B07. arXiv math.AP, math.OC. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#7989. MSC 35L05 (Wave equation), 93B05, 93B07. arXiv math.AP, math.OC. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** A free adjoint wave φ is a solution of the adjoint wave equation without force, with initial data (φ₀, φ₁). Free adjoint waves are observable from ω in time T when ‖(φ₀, φ₁)‖, in the dual of the state space, is at most C‖φ‖ in L²(ω × (0, T)). Exact controllability means that L² forces supported in ω steer every state to every other state in time T.
 
@@ -10087,7 +10087,7 @@
 
 **Remember:** Ruling out decaying modes in ker B up to Re s = 0 gives strong L<sup>2</sup> trace and interior bounds for hyperbolic IBVPs.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#4406. MSC 35L50 (Initial-boundary value problems for first-order hyperbolic systems), 35B35. arXiv math.AP. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples. Confidence: medium.* Rank \#7624. MSC 35L50 (Initial-boundary value problems for first-order hyperbolic systems), 35B35. arXiv math.AP. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** In a first-order hyperbolic system on a half-space x<sub>1</sub> &gt; 0 with boundary condition B u = g, let E<sup>s</sup>(s, η) be the subspace of modes decaying as x<sub>1</sub> → ∞ for Re s &gt; 0 and tangential frequency η. The uniform Kreiss–Lopatinskii condition requires B : E<sup>s</sup>(s, η) → ℂ<sup>p</sup> to be invertible with a uniform inverse bound up to the imaginary axis Re s = 0.
 
@@ -10106,7 +10106,7 @@
 
 **Remember:** An L<sup>1-Lipschitz</sup> semigroup S<sub>t</sub> turns local time-step defects into global error bounds, giving Bressan uniqueness.
 
-*True by definition.* Rank \#6297. MSC 35L65 (Hyperbolic conservation laws), 47H20. arXiv math.AP. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#9998. MSC 35L65 (Hyperbolic conservation laws), 47H20. arXiv math.AP. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Lipschitz semigroup is a family of maps Sₜ on a domain of initial data, with S₀ the identity and Sₜ∘Sₛ = Sₜ₊ₛ. It also satisfies ‖Sₜu − Sₛv‖ ≤ L‖u − v‖ + L′\|t − s\| in L¹. For conservation laws, the domain holds data of small total variation.
 
@@ -10124,7 +10124,7 @@
 
 **Remember:** Testing □u = 0 with a boundary-normal field h · ∇u bounds ‖∂\_ν u‖<sub>L<sup>2</sup>(∂Ω×(0,T))</sub> by H<sup>1</sup> × L<sup>2</sup> energy directly.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#7319. MSC 35L20 (Initial-boundary value problems for second-order hyperbolic equations), 35B45. arXiv math.AP. Level 4: research. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12539. MSC 35L20 (Initial-boundary value problems for second-order hyperbolic equations), 35B45. arXiv math.AP. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For a finite-energy Dirichlet wave u ∈ C(\[0, T\]; H<sup>1</sup><sub>0</sub>(Ω)) ∩ C<sup>1</sup>(\[0, T\]; L<sup>2</sup>(Ω)), the standard Sobolev trace theorem does not define ∂\_ν u in L<sup>2</sup>(∂Ω). The hidden regularity estimate bounds ∫<sub>0</sub><sup>T</sup> ∫<sub>∂Ω</sub> \|∂\_ν u\|<sup>2</sup> dS dt directly by the initial energy.
 
@@ -10142,7 +10142,7 @@
 
 **Remember:** On a star-shaped obstacle x · ν ≤ 0 makes the Morawetz multiplier boundary term signed, forcing exponential decay.
 
-*Rules out counterexamples.* Rank \#7333. MSC 35L05 (Wave equation), 35B40, 35P25. arXiv math.AP. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#11849. MSC 35L05 (Wave equation), 35B40, 35P25. arXiv math.AP. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An obstacle is star-shaped with respect to the origin when it contains the segment from the origin to each of its points.
 
@@ -10162,7 +10162,7 @@
 
 **Remember:** Testing □u with the conformal Killing field (t<sup>2+r^2</sup>)∂<sub>t</sub> + 2tr∂<sub>r</sub> yields a conserved weighted energy for decay.
 
-*True by definition. Confidence: medium.* Rank \#8457. MSC 35L05 (Wave equation), 35B45. arXiv math.AP. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition. Confidence: medium.* Rank \#12033. MSC 35L05 (Wave equation), 35B45. arXiv math.AP. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Morawetz vector field is K = (t² + r²)∂ₜ + 2tr∂ᵣ, with r = \|x\|. It is a conformal Killing field of Minkowski space, which means that its flow only rescales the metric. The conformal energy of a wave is its energy flux for K, with a small correction term that involves u itself.
 
@@ -10180,7 +10180,7 @@
 
 **Remember:** Defining u by pairing against smooth backward adjoint waves gives unique L<sup>2</sup> waves for L<sup>2</sup> boundary data.
 
-*True by definition. Confidence: medium.* Rank \#8475. MSC 35L05 (Wave equation), 35L20, 35D30. arXiv math.AP, math.OC. Level 4: research. Mechanism: Test Against Probes.
+*True by definition. Confidence: medium.* Rank \#11688. MSC 35L05 (Wave equation), 35L20, 35D30. arXiv math.AP, math.OC. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** Let φ solve the backward wave equation with source f, zero data at time T and zero boundary values. A solution by transposition with initial data (u₀, u₁) and Dirichlet data g is a function u that satisfies one identity for every f. The identity is ∫∫ uf = ⟨u₁, φ(0)⟩ − ⟨u₀, ∂ₜφ(0)⟩ − ∫∫ g ∂φ/∂ν, with ∂φ/∂ν the normal derivative on the boundary.
 
@@ -10198,7 +10198,7 @@
 
 **Remember:** Stacking U<sub>j</sub> = ⟨D<sub>x</sub>⟩<sup>m−1−j</sup> ∂<sub>t</sub><sup>j</sup> u turns an m-th order strictly hyperbolic system into a symmetrizable one.
 
-*True by definition. Confidence: medium.* Rank \#8489. MSC 35L56 (Initial value problems for higher-order hyperbolic systems), 35S05. arXiv math.AP. Level 4: research. Mechanism: Lift to Enriched Space.
+*True by definition. Confidence: medium.* Rank \#13406. MSC 35L56 (Initial value problems for higher-order hyperbolic systems), 35S05. arXiv math.AP. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** Given an m-th order system ∂<sub>t</sub><sup>m</sup> u + ∑<sub>j&lt;m</sub> P<sub>m−j</sub>(t, x, D<sub>x</sub>) ∂<sub>t</sub><sup>j</sup> u = f, the Calderon–Mizohata reduction introduces the vector U = (⟨D<sub>x</sub>⟩<sup>m−1</sup> u, ⟨D<sub>x</sub>⟩<sup>m−2</sup> ∂<sub>t</sub> u, …, ∂<sub>t</sub><sup>m−1</sup> u) using the order-1 elliptic pseudodifferential multiplier ⟨D<sub>x</sub>⟩ = (1 − Δ)<sup>1/2</sup>.
 
@@ -10216,7 +10216,7 @@
 
 **Remember:** Requiring τ + ξ·f'(v) = 0 to be null lets div–curl compactness force strong L<sup>1</sup> convergence of approximations.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#8498. MSC 35L65 (Hyperbolic conservation laws), 35B35. arXiv math.AP. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples. Confidence: medium.* Rank \#12337. MSC 35L65 (Hyperbolic conservation laws), 35B35. arXiv math.AP. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A flux f is nondegenerate if, for every space-time direction (τ, ξ) ≠ 0, the states v with τ + ξ · f′(v) = 0 form a null set. So no open interval of states moves at a single common speed in any direction.
 
@@ -10234,7 +10234,7 @@
 
 **Remember:** Uniform stability of products (λ − A(t<sub>j</sub>))<sup>−1</sup> plus an intertwining isomorphism S solves time-varying u' = A(t)u.
 
-*True by definition. Confidence: medium.* Rank \#8516. MSC 35L90 (Abstract hyperbolic equations), 47D06, 35L45. arXiv math.AP, math.FA. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*True by definition. Confidence: medium.* Rank \#10059. MSC 35L90 (Abstract hyperbolic equations), 47D06, 35L45. arXiv math.AP, math.FA. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A time-dependent family of semigroup generators {A(t)} on a Banach space X is stable in Kato's sense if ordered products ∏ (λ − A(t<sub>j</sub>))<sup>−1</sup> satisfy uniform Hille–Yosida bounds, and there is a Banach space Y ↪︎ X with an isomorphism S : Y → X such that S A(t) S<sup>−1</sup> = A(t) + B(t) with B(t) bounded.
 
@@ -10253,7 +10253,7 @@
 
 **Remember:** A forward-cone zone is a Petrovsky lacuna when its homology cycle vanishes in the complex characteristic surface.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9252. MSC 35L25 (Higher-order hyperbolic equations), 35A08. arXiv math.AP, math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#7471. MSC 35L25 (Higher-order hyperbolic equations), 35A08. arXiv math.AP, math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For a homogeneous higher-order strictly hyperbolic operator P(∂<sub>t</sub>, ∂<sub>x</sub>) of degree m, a lacuna is a connected component of the complement of the wave front inside the forward propagation cone on which the fundamental solution vanishes identically. Petrovsky's condition expresses this as the vanishing of a topological homology cycle in the complex projective hypersurface {P(ξ) = 0}.
 
@@ -10271,7 +10271,7 @@
 
 **Remember:** Extracting the asymptotic profile r<sup>(d−1)/2</sup> ∂t u(rθ,t) → G+(r−t,θ) conjugates free waves to L<sup>2</sup> shift.
 
-*Makes the theorem clean to state or prove.* Rank \#9262. MSC 35L05 (Wave equation), 35P25. arXiv math.AP. Level 4: research. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#12493. MSC 35L05 (Wave equation), 35P25. arXiv math.AP. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The radiation field of a free wave u in ℝᵈ is the profile G₊(s, θ) that ∂ₜu follows far out in direction θ. Precisely, r⁽ᵈ⁻¹⁾ᐟ² ∂ₜu(rθ, t) is close in L² to G₊(r − t, θ) as t → ∞.
 
@@ -10289,7 +10289,7 @@
 
 **Remember:** Bounding k-th derivatives by C A<sup>k</sup> (k!)<sup>s</sup> with 1 &lt; s &lt; r/(r−1) absorbs arbitrary lower-order terms at r-fold roots.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9282. MSC 35L30 (Initial value problems for higher-order hyperbolic equations), 35A01. arXiv math.AP. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12500. MSC 35L30 (Initial value problems for higher-order hyperbolic equations), 35A01. arXiv math.AP. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** For s &gt; 1, the Gevrey class γ⁽ˢ⁾ holds the smooth functions whose derivatives of order k are at most C·Aᵏ·(k!)ˢ on each compact set. It lies between the real analytic functions and the smooth functions, and it contains functions with compact support.
 
@@ -10305,7 +10305,7 @@
 
 **Remember:** Requiring lower-order symbols to vanish on multiple roots keeps weakly hyperbolic IVPs C<sup>∞</sup> well-posed.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#9991. MSC 35L30 (Initial value problems for higher-order hyperbolic equations), 35A01. arXiv math.AP. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples. Confidence: medium.* Rank \#13384. MSC 35L30 (Initial value problems for higher-order hyperbolic equations), 35A01. arXiv math.AP. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A higher-order operator with real characteristic roots of constant multiplicity r ≥ 2 is weakly hyperbolic. The Levi condition requires every subprincipal and lower-order term of order m − j to vanish to order at least r − j along each r-fold characteristic sheet.
 
@@ -10323,7 +10323,7 @@
 
 **Remember:** Analytically continuing c\_α(t<sup>2</sup> − \|x\|<sup>2</sup>)<sup>(α−d)/2</sup> with □R(α+2) = R(α) and R(0) = δ yields □R(2) = δ instantly.
 
-*True by definition.* Rank \#10000. MSC 35L05 (Wave equation), 35A08. arXiv math.AP, math.DG. Level 4: research. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#12537. MSC 35L05 (Wave equation), 35A08. arXiv math.AP, math.DG. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** On Minkowski spacetime of dimension d, the Riesz distribution R(α) is cα(t² − \|x\|²)⁽ᵅ⁻ᵈ⁾ᐟ² inside the forward light cone and zero outside. For Re α &gt; d this is a function, and cα contains the factor 1/(Γ(α/2)Γ((α − d + 2)/2)). This choice makes R(α) holomorphic in α, with □R(α + 2) = R(α) and R(0) = δ, the Dirac delta.
 
@@ -10343,7 +10343,7 @@
 
 **Remember:** Keeping the boundary Lopatinskii determinant nonzero for Re s ≥ 0 gives strong L<sup>2</sup> stability of higher-order IBVPs.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#10538. MSC 35L35 (Initial-boundary value problems for higher-order hyperbolic equations), 35B30. arXiv math.AP. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples. Confidence: medium.* Rank \#11260. MSC 35L35 (Initial-boundary value problems for higher-order hyperbolic equations), 35B30. arXiv math.AP. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** After Laplace transforming in time (variable s) and Fourier transforming tangentially, a higher-order strictly hyperbolic IBVP on a half-space reduces to an ODE in the normal variable whose decaying modes span a fixed subspace. The uniform Lopatinskii–Sakamoto condition demands that the boundary operators form an invertible matrix on that decaying subspace uniformly up to Re s = 0.
 
@@ -10361,7 +10361,7 @@
 
 **Remember:** Requiring div F to be a Radon measure restores Gauss–Green normal traces on Lipschitz surfaces for L<sup>∞</sup> shock flows.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10549. MSC 35L65 (Hyperbolic conservation laws), 26B20. arXiv math.AP. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12428. MSC 35L65 (Hyperbolic conservation laws), 26B20. arXiv math.AP. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** A bounded vector field F is a divergence-measure field if its distributional divergence is a Radon measure, finite on bounded sets.
 
@@ -10379,7 +10379,7 @@
 
 **Remember:** Requiring quadratic derivative forms Q(ξ, ξ) to vanish on the light cone cancels resonant blow-up in 3D waves.
 
-*Rules out counterexamples.* Rank \#11044. MSC 35L71 (Second-order semilinear hyperbolic equations), 35L05, 35B44. arXiv math.AP. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#13011. MSC 35L71 (Second-order semilinear hyperbolic equations), 35L05, 35B44. arXiv math.AP. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A quadratic form Q in the derivatives ∂u satisfies the null condition when Q(ξ, ξ) = 0 for every light-cone vector ξ. The model case is Q₀ = (∂ₜu)² − \|∇u\|², which vanishes on plane waves that move at light speed.
 
@@ -10398,7 +10398,7 @@
 
 **Remember:** For u<sub>tt</sub> − t<sup>2k</sup> u<sub>xx</sub> + b t<sup>k−1</sup> u<sub>x</sub> = 0, coefficient b fixes an exact finite Sobolev derivative loss.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11050. MSC 35L80 (Degenerate hyperbolic equations), 35M11. arXiv math.AP. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13523. MSC 35L80 (Degenerate hyperbolic equations), 35M11. arXiv math.AP. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A Tricomi-type degenerate hyperbolic equation u<sub>tt</sub> − t<sup>2k</sup> Δu + lower terms = 0 (k &gt; 0) is strictly hyperbolic for t &gt; 0 but has double characteristic roots collapsing at t = 0. Its principal balance on t<sup>k−1</sup> ∂<sub>x</sub> governs well-posedness.
 
@@ -10416,7 +10416,7 @@
 
 **Remember:** Imposing u ≥ ψ, positive contact measure □u ≥ 0, and elastic energy conservation makes obstacle waves unique.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#11060. MSC 35L85 (Unilateral problems for linear hyperbolic equations and variational inequalities with linear hyperbolic operators), 49J40. arXiv math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples. Confidence: medium.* Rank \#11451. MSC 35L85 (Unilateral problems for linear hyperbolic equations and variational inequalities with linear hyperbolic operators), 49J40. arXiv math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In the unilateral vibrating-string obstacle problem, u satisfies u ≥ ψ, the distributional wave operator μ = u<sub>tt</sub> − u<sub>xx</sub> is a nonnegative Radon measure supported on the contact set {u = ψ}, and energy is conserved at impacts.
 
@@ -10434,7 +10434,7 @@
 
 **Remember:** Integrating a 1D weak solution to a Hamilton–Jacobi potential makes one convex entropy imply all Kružkov bounds.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11068. MSC 35L65 (Hyperbolic conservation laws), 35D40. arXiv math.AP. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12920. MSC 35L65 (Hyperbolic conservation laws), 35D40. arXiv math.AP. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** Let u be a weak solution of uₜ + f(u)ₓ = 0 in one space dimension. Its potential w is the Lipschitz function with wₓ = u and wₜ = −f(u). The potential solves wₜ + f(wₓ) = 0 almost everywhere, and being a viscosity solution of this equation encodes the admissibility of jumps.
 
@@ -10452,7 +10452,7 @@
 
 **Remember:** Weighting left and right relative entropies across a moving shift h(t) gives L<sup>2</sup> shock stability up to shift.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#11083. MSC 35L67 (Shocks and singularities for hyperbolic equations), 35L65, 35B35. arXiv math.AP. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*Rules out counterexamples. Confidence: medium.* Rank \#13042. MSC 35L67 (Shocks and singularities for hyperbolic equations), 35L65, 35B35. arXiv math.AP. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Fix a shock from uₗ to uᵣ, a weight a &gt; 0, and the relative entropy η(u\|v), which behaves like \|u − v\|². Take a times the integral of η(u\|uₗ) left of a moving point h(t), plus the integral of η(u\|uᵣ) right of it. The shock is a-contractive if, for every entropy weak solution u, some Lipschitz path h makes this sum nonincreasing in time.
 
@@ -10470,7 +10470,7 @@
 
 **Remember:** Adding penalty (1/ε)β(u<sub>t</sub>) turns a unilateral nonlinear wave inequality into a smooth PDE passing cleanly to ε → 0.
 
-*True by definition. Confidence: medium.* Rank \#11453. MSC 35L86 (Unilateral problems for nonlinear hyperbolic equations and variational inequalities with nonlinear hyperbolic operators), 49J40. arXiv math.AP. Level 4: research. Mechanism: Relax Rigid Exactness.
+*True by definition. Confidence: medium.* Rank \#12684. MSC 35L86 (Unilateral problems for nonlinear hyperbolic equations and variational inequalities with nonlinear hyperbolic operators), 49J40. arXiv math.AP. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** In the penalization method for a nonlinear hyperbolic variational inequality (such as constraining u<sub>t</sub> ∈ K for a closed convex set K), one solves the unconstrained penalized PDE u<sub>tt</sub><sup>ε</sup> − Δu<sup>ε</sup> + f(u<sup>ε</sup>) + (1/ε) β(u<sub>t</sub><sup>ε</sup>) = g, where β vanishes on K and is monotone outside K.
 
@@ -10488,7 +10488,7 @@
 
 **Remember:** When shock and rarefaction curves coincide, waves shift one Riemann invariant at a time, giving large-TV stability.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#11752. MSC 35L65 (Hyperbolic conservation laws). arXiv math.AP. Level 4: research. Mechanism: Reparametrize to Linearize.
+*Rules out counterexamples. Confidence: medium.* Rank \#13153. MSC 35L65 (Hyperbolic conservation laws). arXiv math.AP. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A system is of Temple class if, for each family, the shock curves coincide with the rarefaction curves. In Riemann invariant coordinates these curves are coordinate lines, so every elementary wave changes only one Riemann invariant.
 
@@ -10506,7 +10506,7 @@
 
 **Remember:** Adding Q = Σ \|σ\|\|σ′\| over approaching wave pairs creates a monotone functional keeping system TV uniformly small.
 
-*Makes the theorem clean to state or prove.* Rank \#12024. MSC 35L65 (Hyperbolic conservation laws), 35L67. arXiv math.AP. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#13095. MSC 35L65 (Hyperbolic conservation laws), 35L67. arXiv math.AP. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The interaction potential Q of an approximate solution made of small waves is the sum of \|σ\|\|σ′\| over all pairs of approaching waves with strengths σ and σ′. Two waves approach if the left one belongs to a faster family, or if both belong to the same family and one is a shock.
 
@@ -10524,7 +10524,7 @@
 
 **Remember:** When every length-T geodesic hits ω, high-frequency wave energy cannot hide and waves become exactly controllable.
 
-*Makes the theorem clean to state or prove.* Rank \#12317. MSC 35L05 (Wave equation), 93B05, 93B07. arXiv math.AP, math.OC. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#12508. MSC 35L05 (Wave equation), 93B05, 93B07. arXiv math.AP, math.OC. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An open set ω satisfies the geometric control condition in time T when every unit-speed geodesic of length T meets ω. Geodesics are the paths of high-frequency waves, so this is a condition on rays only.
 
@@ -10542,7 +10542,7 @@
 
 **Remember:** Integrating (au + bu<sub>x</sub> + cu<sub>y</sub>)(K(y)u<sub>xx</sub> + u<sub>yy</sub>) produces a positive quadratic form proving uniqueness.
 
-*True by definition. Confidence: medium.* Rank \#2613. MSC 35M12 (Boundary value problems for PDEs of mixed type), 35B45. arXiv math.AP. Level 4: research. Mechanism: Certify by Explicit Witness.
+*True by definition. Confidence: medium.* Rank \#4070. MSC 35M12 (Boundary value problems for PDEs of mixed type), 35B45. arXiv math.AP. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Friedrichs's and Morawetz's abc multiplier method multiplies a mixed-type PDE K(y) u<sub>xx</sub> + u<sub>yy</sub> = f by a first-order differential multiplier M u = a u + b u<sub>x</sub> + c u<sub>y</sub> and integrates by parts over a Tricomi or Frankl domain to produce a nonnegative bulk and boundary quadratic form.
 
@@ -10561,7 +10561,7 @@
 
 **Remember:** Linearizing transonic airfoil flow gives a mixed-type BVP whose adjoint uniqueness blocks smooth shock-free bumps.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#3518. MSC 35M12 (Boundary value problems for PDEs of mixed type), 76H05. arXiv math.AP. Level 4: research. Mechanism: Test Against Probes.
+*Rules out counterexamples. Confidence: medium.* Rank \#6094. MSC 35M12 (Boundary value problems for PDEs of mixed type), 76H05. arXiv math.AP. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** Given a smooth shock-free transonic flow past a symmetric airfoil, Morawetz's perturbation problem asks for a smooth solution to the linearized hodograph mixed-type PDE matching a small localized bump in the airfoil profile inside the supersonic pocket.
 
@@ -10579,7 +10579,7 @@
 
 **Remember:** Partitioning characteristic boundaries by Fichera drift b = (b<sub>i</sub> − ∂j a{ij})ν<sub>i</sub> fixes well-posed Dirichlet sets.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#3532. MSC 35M12 (Boundary value problems for PDEs of mixed type), 35J70, 35K65. arXiv math.AP. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples. Confidence: medium.* Rank \#8191. MSC 35M12 (Boundary value problems for PDEs of mixed type), 35J70, 35K65. arXiv math.AP. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a second-order PDE with nonnegative principal matrix a<sub>ij</sub>(x) ∂<sub>i</sub> ∂<sub>j</sub> u + b<sub>i</sub>(x) ∂<sub>i</sub> u + c u = f (covering elliptic, parabolic, and mixed elliptic–parabolic equations), partition ∂Ω into the noncharacteristic part Σ<sub>3</sub> (a<sub>ij</sub> ν<sub>i</sub> ν<sub>j</sub> &gt; 0) and the characteristic parts Σ<sub>2</sub> (b &lt; 0), Σ<sub>1</sub> (b &gt; 0), Σ<sub>0</sub> (b = 0) using the Fichera function b = (b<sub>i</sub> − ∂j a{ij}) ν<sub>i</sub>.
 
@@ -10598,7 +10598,7 @@
 
 **Remember:** Forbidding any hyperbolic eigenvector in the parabolic kernel gives global decay for compressible viscous flow.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#4421. MSC 35M30 (Mixed-type systems of PDEs), 35B40, 76N10. arXiv math.AP. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples. Confidence: medium.* Rank \#9541. MSC 35M30 (Mixed-type systems of PDEs), 35B40, 76N10. arXiv math.AP. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A symmetric hyperbolic–parabolic composite system A<sup>0</sup> U<sub>t</sub> + ∑ A<sup>j</sup> U<sub>x<sub>j</sub></sub> = ∑ B<sup>jk</sup> U<sub>x<sub>j</sub> x<sub>k</sub></sub> (such as compressible Navier–Stokes or thermoelasticity) satisfies the Shizuta–Kawashima condition if no eigenvector of ∑ ξ<sub>j</sub> A<sup>j</sup> (for ξ ≠ 0) lies in the kernel of the dissipation matrix ∑ ξ<sub>j</sub> ξ<sub>k</sub> B<sup>jk</sup>.
 
@@ -10616,7 +10616,7 @@
 
 **Remember:** Splitting A\_ν = M + N with N + N<sup>\*</sup> ≥ 0 and dual kernels yields matching primal and adjoint Friedrichs bounds.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#5386. MSC 35M30 (Mixed-type systems of PDEs), 35M32. arXiv math.AP. Level 4: research. Mechanism: Test Against Probes.
+*Rules out counterexamples. Confidence: medium.* Rank \#5433. MSC 35M30 (Mixed-type systems of PDEs), 35M32. arXiv math.AP. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** For a Friedrichs symmetric positive system with boundary matrix A\_ν = ∑<sub>k</sub> ν<sub>k</sub> A<sup>k</sup>, a boundary condition (A\_ν − M) u = 0 is admissible when M + M<sup>\*</sup> ≥ 0 and the range of A\_ν − M meets the range of A\_ν + M<sup>\*</sup> cleanly so the formal adjoint boundary condition has the exact same nonnegative structure.
 
@@ -10635,7 +10635,7 @@
 
 **Remember:** Packing a 2×2 system into ∂<sub>z̄</sub>w = μ∂<sub>z</sub> w + ν∂<sub>z</sub> w̄ brings quasiconformal distortion bounds to near-sonic BVPs.
 
-*True by definition.* Rank \#5400. MSC 35M32 (Boundary value problems for mixed-type systems of PDEs), 30C62, 35J46. arXiv math.AP, math.CV. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#7606. MSC 35M32 (Boundary value problems for mixed-type systems of PDEs), 30C62, 35J46. arXiv math.AP, math.CV. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A 2×2 first-order system in the plane—such as the subsonic Chaplygin–Tricomi or steady potential-streamfunction system—rewrites via w = u + iv as the Beltrami equation ∂<sub>z̄</sub> w = μ ∂<sub>z</sub> w + ν ∂<sub>z</sub> w̄, which is uniformly elliptic when \|μ\| + \|ν\| ≤ k &lt; 1 and degenerates toward mixed type as \|μ\| + \|ν\| → 1.
 
@@ -10653,7 +10653,7 @@
 
 **Remember:** Integrating pressure vertically (Baiocchi) or using water content θ(h) turns mixed-type seepage into an inequality.
 
-*True by definition. Confidence: medium.* Rank \#6309. MSC 35M86 (Unilateral problems for nonlinear PDEs of mixed type and variational inequalities with nonlinear partial differential operators of mixed type), 35R35, 49J40. arXiv math.AP. Level 4: research. Mechanism: Lift to Enriched Space.
+*True by definition. Confidence: medium.* Rank \#11302. MSC 35M86 (Unilateral problems for nonlinear PDEs of mixed type and variational inequalities with nonlinear partial differential operators of mixed type), 35R35, 49J40. arXiv math.AP. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** Unsaturated–saturated groundwater flow (Richards's equation ∂<sub>t</sub> θ(h) − div(K(θ)(∇h + e<sub>z</sub>)) = 0) is parabolic in the unsaturated zone (θ'(h) &gt; 0) and elliptic in the saturated zone (θ constant); Baiocchi's vertical integral w(x, z) = ∫<sub>z</sub><sup>H</sup> p(x, s) ds converts the steady dam free boundary into a nonlinear obstacle inequality on a fixed domain.
 
@@ -10672,7 +10672,7 @@
 
 **Remember:** Prescribing supersonic inflow and subsonic exit pressure fixes a unique transonic shock inside a de Laval nozzle.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#7343. MSC 35M32 (Boundary value problems for mixed-type systems of PDEs), 76H05, 35L67. arXiv math.AP. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples. Confidence: medium.* Rank \#12526. MSC 35M32 (Boundary value problems for mixed-type systems of PDEs), 76H05, 35L67. arXiv math.AP. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In a converging–diverging (de Laval) nozzle, steady compressible Euler flow enters supersonically (hyperbolic) in the diverging section, jumps across an unknown transonic shock front Σ, and exits subsonically (elliptic) at prescribed outlet pressure p<sub>exit</sub>.
 
@@ -10690,7 +10690,7 @@
 
 **Remember:** In Keldysh's x u<sub>xx</sub> + u<sub>yy</sub> = 0, tangent characteristics decide whether Dirichlet data on x = 0 must be dropped.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#8530. MSC 35M10 (PDEs of mixed type), 35L80. arXiv math.AP. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples. Confidence: medium.* Rank \#13466. MSC 35M10 (PDEs of mixed type), 35L80. arXiv math.AP. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Unlike the Tricomi equation u<sub>xx</sub> + x u<sub>yy</sub> = 0 whose characteristics meet x = 0 orthogonally as cusps, the Keldysh equation x u<sub>xx</sub> + u<sub>yy</sub> + a u<sub>x</sub> = 0 has characteristics tangent to the sonic line x = 0.
 
@@ -10708,7 +10708,7 @@
 
 **Remember:** Giving t = 0 data on {x &gt; 0} and t = T data on {x &lt; 0} for x u<sub>t</sub> = u<sub>xx</sub> splits positive and negative modes.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#8536. MSC 35M13 (Initial-boundary value problems for PDEs of mixed type), 35K20. arXiv math.AP. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Rules out counterexamples. Confidence: medium.* Rank \#13195. MSC 35M13 (Initial-boundary value problems for PDEs of mixed type), 35K20. arXiv math.AP. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The forward–backward parabolic equation x u<sub>t</sub> = u<sub>xx</sub> on (−1, 1) × (0, T) evolves forward in time where x &gt; 0 and backward in time where x &lt; 0. Its well-posed Beals–Pagani boundary problem prescribes u(x, 0) for x &gt; 0, u(x, T) for x &lt; 0, and lateral boundary values at x = ±1.
 
@@ -10726,7 +10726,7 @@
 
 **Remember:** Letting convex cone K(u) depend on temperature or friction casts mixed-type contact as inequality fixed points.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11095. MSC 35M87 (Unilateral problems for mixed-type systems of PDEs and systems of variational inequalities with partial differential operators of mixed type), 49J40, 74M15. arXiv math.AP. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12816. MSC 35M87 (Unilateral problems for mixed-type systems of PDEs and systems of variational inequalities with partial differential operators of mixed type), 49J40, 74M15. arXiv math.AP. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** In a coupled mixed-type contact system—such as thermoelastic or frictional Signorini contact combining hyperbolic/elliptic elasticity with parabolic heat exchange—the unilateral constraint or friction threshold depends on the solution itself, defining a quasi-variational inequality u ∈ K(u), a(u, v − u) ≥ ⟨f, v − u⟩ for all v ∈ K(u).
 
@@ -10745,7 +10745,7 @@
 
 **Remember:** Weighting L<sup>2</sup> by e<sup>−φ</sup> with strictly plurisubharmonic φ adds positive Hessian curvature to solve ∂̄u = f globally.
 
-*True by definition.* Rank \#789. MSC 35N15 (∂̄-Neumann problems and formal complexes in context of PDEs), 32W05, 32U05. arXiv math.AP, math.CV. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#3149. MSC 35N15 (∂̄-Neumann problems and formal complexes in context of PDEs), 32W05, 32U05. arXiv math.AP, math.CV. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A smooth function φ on Ω ⊂ ℂ<sup>n</sup> is strictly plurisubharmonic when its complex Hessian matrix (∂<sup>2</sup> φ / ∂z<sub>j</sub> ∂z̄<sub>k</sub>) is positive definite everywhere. Hörmander's weighted Hilbert space L<sup>2</sup>(Ω, e<sup>−φ</sup>) twists the formal adjoint ∂̄<sup>\*\_φ</sup> by the gradient of φ.
 
@@ -10763,7 +10763,7 @@
 
 **Remember:** Exact principal symbols 0 → σ(D<sub>0</sub>) → σ(D<sub>1</sub>) → … make every Laplacian Δ<sub>k</sub> = D<sub>k</sub><sup>\*</sup> D<sub>k</sub> + D<sub>k−1</sub> D<sub>k−1</sub><sup>\*</sup> elliptic.
 
-*True by definition.* Rank \#1079. MSC 35N15 (∂̄-Neumann problems and formal complexes in context of PDEs), 58J10. arXiv math.AP, math.DG. Level 4: research. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#3151. MSC 35N15 (∂̄-Neumann problems and formal complexes in context of PDEs), 58J10. arXiv math.AP, math.DG. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A differential complex 0 → Γ(E<sub>0</sub>) →<sup>D<sub>0</sub></sup> Γ(E<sub>1</sub>) →<sup>D<sub>1</sub></sup> … → Γ(E<sub>m</sub>) → 0 with D<sub>k+1</sub> D<sub>k</sub> = 0 is an elliptic complex if its principal symbol sequence is exact at every nonzero cotangent vector ξ ≠ 0. Both the de Rham and Dolbeault complexes are prototypes.
 
@@ -10781,7 +10781,7 @@
 
 **Remember:** Lewy's operator L = ∂<sub>x</sub> + i∂<sub>y</sub> − 2i(x+iy)∂<sub>t</sub> has \[L, L̄\] ≠ 0 and admits no local solutions for generic smooth f.
 
-*Rules out counterexamples.* Rank \#1487. MSC 35N10 (Overdetermined systems of PDEs with variable coefficients), 35A01, 32V05. arXiv math.AP, math.CV. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#7241. MSC 35N10 (Overdetermined systems of PDEs with variable coefficients), 35A01, 32V05. arXiv math.AP, math.CV. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Lewy's operator on ℝ<sup>3</sup> is L = ∂<sub>x</sub> + i ∂<sub>y</sub> − 2i(x + iy) ∂<sub>t</sub>, the tangential Cauchy–Riemann operator ∂̄<sub>b</sub> on the strictly pseudoconvex boundary S<sup>3</sup> ⊂ ℂ<sup>2</sup>. Its non-vanishing Levi commutator \[L, L̄\] = −4i ∂<sub>t</sub> detects the strict pseudoconvexity of the ambient CR hypersurface.
 
@@ -10799,7 +10799,7 @@
 
 **Remember:** Gauss–Codazzi constraints on Σ stay zero because ∇<sup>μ</sup> G<sub>μν</sub> = 0 makes them solve a homogeneous wave PDE.
 
-*True by definition.* Rank \#1497. MSC 35N20 (Overdetermined initial value problems for PDEs and systems of PDEs), 83C05, 35L72. arXiv math.AP, gr-qc. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7447. MSC 35N20 (Overdetermined initial value problems for PDEs and systems of PDEs), 83C05, 35L72. arXiv math.AP, gr-qc. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In the initial value formulation of Einstein's field equations, the ten equations G<sub>μν</sub> = 0 split on a spacelike slice Σ into six hyperbolic evolution equations plus four overdetermined elliptic constraint equations (Hamiltonian and momentum constraints) on the induced metric and second fundamental form (g, k).
 
@@ -10817,7 +10817,7 @@
 
 **Remember:** Resolving a polynomial matrix P(D) by its syzygies Q(D) turns solvability of P(D)u = f into Q(D)f = 0.
 
-*True by definition.* Rank \#2626. MSC 35N05 (Overdetermined systems of PDEs with constant coefficients), 35E20, 13D02. arXiv math.AP, math.AC. Level 4: research. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#9430. MSC 35N05 (Overdetermined systems of PDEs with constant coefficients), 35E20, 13D02. arXiv math.AP, math.AC. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For an overdetermined constant-coefficient system P(D) u = f, view P<sup>t</sup>(ξ) as a matrix over the polynomial ring ℂ\[ξ<sub>1</sub>, …, ξ<sub>n</sub>\]. By Hilbert's syzygy theorem, the kernel of P<sup>t</sup>(ξ) is finitely generated by a compatibility matrix Q(ξ) with Q(D) P(D) = 0.
 
@@ -10836,7 +10836,7 @@
 
 **Remember:** Weighting a PDE by e<sup>τφ</sup> with pseudoconvex φ crushes interior errors as τ → ∞, giving lateral Cauchy uniqueness.
 
-*True by definition. Confidence: medium.* Rank \#2635. MSC 35N30 (Overdetermined initial-boundary value problems for PDEs and systems of PDEs), 35B60, 35R30. arXiv math.AP. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*True by definition. Confidence: medium.* Rank \#9086. MSC 35N30 (Overdetermined initial-boundary value problems for PDEs and systems of PDEs), 35B60, 35R30. arXiv math.AP. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** An overdetermined initial-boundary value problem prescribes both Dirichlet u and Neumann ∂\_ν u data on a portion Γ × (0, T) of the lateral boundary of an evolution PDE (heat, wave, or Schrödinger). A Carleman estimate bounds ‖e<sup>τφ</sup> u‖ uniformly in large parameter τ &gt; 0 by ‖e<sup>τφ</sup> P u‖ plus boundary terms on Γ.
 
@@ -10855,7 +10855,7 @@
 
 **Remember:** Lifting a PDE to jet bundles J<sup>k</sup> E turns formal integrability into surjective maps and zero Spencer cohomology.
 
-*True by definition.* Rank \#4436. MSC 35N10 (Overdetermined systems of PDEs with variable coefficients), 58H10. arXiv math.AP, math.DG. Level 4: research. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#6850. MSC 35N10 (Overdetermined systems of PDEs with variable coefficients), 58H10. arXiv math.AP, math.DG. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A k-th order overdetermined PDE is realized geometrically as a submanifold R<sub>k</sub> ⊂ J<sup>k</sup> E of the k-jet bundle, with prolongations R<sub>k+r</sub> ⊂ J<sup>k+r</sup> E obtained by differentiating r times. The system is formally integrable if every projection R<sub>k+r+1</sub> → R<sub>k+r</sub> is surjective, unobstructed by the algebraic Spencer δ-cohomology of its symbol.
 
@@ -10874,7 +10874,7 @@
 
 **Remember:** Bounding ‖u‖<sub>H<sup>ε</sup></sub> ≤ C(‖∂̄u‖ + ‖∂̄<sup>\*u‖</sup> + ‖u‖) on finite-type boundaries gives smooth ∂̄-Neumann hypoellipticity.
 
-*True by definition. Confidence: medium.* Rank \#5411. MSC 35N15 (∂̄-Neumann problems and formal complexes in context of PDEs), 35H10, 32W05. arXiv math.AP, math.CV. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition. Confidence: medium.* Rank \#9447. MSC 35N15 (∂̄-Neumann problems and formal complexes in context of PDEs), 35H10, 32W05. arXiv math.AP, math.CV. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A subelliptic estimate of order ε &gt; 0 for the ∂̄-Neumann problem requires ‖u‖<sub>H<sup>ε</sup></sub> ≤ C(‖∂̄u‖<sub>L<sup>2</sup></sub> + ‖∂̄<sup>\*u‖</sup><sub>L<sup>2</sup></sub> + ‖u‖<sub>L<sup>2</sup></sub>) for all forms u in the ∂̄-Neumann domain. On strictly pseudoconvex domains it holds with optimal gain ε = 1/2, and on weakly pseudoconvex domains it holds iff the boundary has finite D'Angelo type.
 
@@ -10893,7 +10893,7 @@
 
 **Remember:** Restricting ∂̄ to an involutive bundle L̄ on a hypersurface gives ∂̄<sub>b</sub> f = 0, the law of holomorphic traces.
 
-*True by definition.* Rank \#6330. MSC 35N15 (∂̄-Neumann problems and formal complexes in context of PDEs), 32V05, 32V10. arXiv math.AP, math.CV. Level 4: research. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#12457. MSC 35N15 (∂̄-Neumann problems and formal complexes in context of PDEs), 32V05, 32V10. arXiv math.AP, math.CV. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** On a CR manifold M equipped with an involutive complex subbundle L ⊂ ℂTM satisfying L ∩ L̄ = {0}, the tangential Cauchy–Riemann operator is ∂̄<sub>b</sub> f = df\|<sub>L̄</sub>, extending to the Kohn–Rossi boundary complex ∂̄<sub>b</sub> : Ω<sup>p,q</sup><sub>b</sub> → Ω<sup>p,q+1</sup><sub>b</sub> with ∂̄<sub>b</sub><sup>2</sup> = 0.
 
@@ -10911,7 +10911,7 @@
 
 **Remember:** Alternating differentiation and adjoining integrability constraints terminates finitely at an involutive IVP.
 
-*True by definition. Confidence: medium.* Rank \#7357. MSC 35N20 (Overdetermined initial value problems for PDEs and systems of PDEs), 58A15. arXiv math.AP, math.DG. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*True by definition. Confidence: medium.* Rank \#10777. MSC 35N20 (Overdetermined initial value problems for PDEs and systems of PDEs), 58A15. arXiv math.AP, math.DG. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Given a general overdetermined analytic PDE system, Cartan–Kuranishi prolongation repeatedly differentiates all equations (prolonging to higher jets) and projects out hidden lower-order integrability conditions until either a contradiction appears or the system becomes involutive with fixed Cartan characters s<sub>1</sub>, …, s<sub>n</sub>.
 
@@ -10930,7 +10930,7 @@
 
 **Remember:** Nonnegative Levi form on complex boundary tangents gives Kohn's L² estimate and solves ∂̄u = f globally.
 
-*Rules out counterexamples.* Rank \#11759. MSC 35N15 (∂̄-Neumann problems and formal complexes in context of PDEs), 32W05, 32T15. arXiv math.AP, math.CV. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#13387. MSC 35N15 (∂̄-Neumann problems and formal complexes in context of PDEs), 32W05, 32T15. arXiv math.AP, math.CV. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A C² domain G = {ρ &lt; 0} in ℂⁿ is Levi pseudoconvex if the Levi form Σ (∂²ρ/∂z<sub>i</sub> ∂z̄<sub>j</sub>) w<sub>i</sub> w̄<sub>j</sub> is nonnegative on the complex tangent space Σ (∂ρ/∂z<sub>j</sub>) w<sub>j</sub> = 0 at every boundary point.
 
@@ -10949,7 +10949,7 @@
 
 **Remember:** Involutivity of a closed differential ideal builds integral manifolds step by step via Cauchy–Kovalevskaya.
 
-*Makes the theorem clean to state or prove.* Rank \#12622. MSC 35N10 (Overdetermined systems of PDEs with variable coefficients), 58A15. arXiv math.AP, math.DG. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#13233. MSC 35N10 (Overdetermined systems of PDEs with variable coefficients), 58A15. arXiv math.AP, math.DG. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An exterior differential system is a differentially closed ideal I of differential forms (dI ⊂ I); it is involutive at a regular integral flag when Cartan's character inequalities saturate, guaranteeing no hidden compatibility obstructions.
 
@@ -10968,7 +10968,7 @@
 
 **Remember:** Bounding ∑ \|λ<sub>j</sub>\|<sup>γ</sup> ≤ L<sub>γ,d</sub> ∫ V\_−<sup>γ+d/2</sup> turns fermionic kinetic energy into a single semiclassical integral.
 
-*True by definition.* Rank \#1507. MSC 35P15 (Estimates of eigenvalues in context of PDEs), 81Q10, 35J10. arXiv math.AP, math.SP. Level 4: research. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#6462. MSC 35P15 (Estimates of eigenvalues in context of PDEs), 81Q10, 35J10. arXiv math.AP, math.SP. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a Schrödinger operator −Δ + V on ℝ<sup>d</sup> with negative eigenvalues λ<sub>j</sub> &lt; 0 and negative part V\_− = max(−V, 0), the Lieb–Thirring moment sum ∑<sub>j</sub> \|λ<sub>j</sub>\|<sup>γ</sup> compares the quantum bound-state sum directly to the semiclassical phase-space integral ∫<sub>ℝ<sup>d</sup></sub> V\_−(x)<sup>γ + d/2</sup> dx.
 
@@ -10986,7 +10986,7 @@
 
 **Remember:** Defining Ω\_± = s-lim e<sup>itH</sup>e<sup>−itH<sub>0</sub></sup> makes S = Ω\_+<sup>\*</sup> Ω\_− unitary and conjugates H to H<sub>0</sub> on scattering states.
 
-*True by definition.* Rank \#1983. MSC 35P25 (Scattering theory for PDEs), 47A40, 81U05. arXiv math.AP, math.SP. Level 4: research. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1155. MSC 35P25 (Scattering theory for PDEs), 47A40, 81U05. arXiv math.AP, math.SP. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a free Hamiltonian H<sub>0</sub> = −Δ and short-range perturbation H = −Δ + V, the Møller wave operators Ω\_± = s-lim<sub>t→±∞</sub> e<sup>itH</sup> e<sup>−itH<sub>0</sub></sup> map incoming and outgoing free states to interacting states, and the scattering operator is S = Ω\_+<sup>\*</sup> Ω\_−.
 
@@ -11004,7 +11004,7 @@
 
 **Remember:** Weakening L<sup>2</sup> to weighted spaces L<sup>2</sup><sub>s</sub> → L<sup>2</sup><sub>−s</sub> makes (H − λ ∓ iε)<sup>−1</sup> converge as ε ↓ 0, ruling out σ<sub>sc</sub>.
 
-*True by definition.* Rank \#2648. MSC 35P25 (Scattering theory for PDEs), 47A40, 35J10. arXiv math.AP, math.SP. Level 4: research. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#9012. MSC 35P25 (Scattering theory for PDEs), 47A40, 35J10. arXiv math.AP, math.SP. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The limiting absorption principle states that although the resolvent R(λ ± iε) = (H − λ ∓ iε)<sup>−1</sup> blows up in L<sup>2</sup> → L<sup>2</sup> as ε ↓ 0 for λ in the essential spectrum, it converges in operator norm between weighted spaces L<sup>2</sup><sub>s</sub>(ℝ<sup>n</sup>) → L<sup>2</sup><sub>−s</sub>(ℝ<sup>n</sup>) for any s &gt; 1/2.
 
@@ -11022,7 +11022,7 @@
 
 **Remember:** Nesting Φ ⊂ L<sup>2</sup> ⊂ Φ' houses non-L<sup>2</sup> continuum modes e<sup>iξ·x</sup> in Φ' for the Gelfand–Maurin eigenfunction expansion.
 
-*Makes the theorem clean to state or prove.* Rank \#5423. MSC 35P10 (Completeness of eigenfunctions and eigenfunction expansions in context of PDEs), 47A70. arXiv math.AP, math.SP. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#11571. MSC 35P10 (Completeness of eigenfunctions and eigenfunction expansions in context of PDEs), 47A70. arXiv math.AP, math.SP. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A rigged Hilbert space (Gelfand triple) Φ ⊂ H ⊂ Φ' embeds a dense nuclear space Φ (such as Schwartz space 𝒮(ℝ<sup>n</sup>) or weighted L<sup>2</sup><sub>s</sub>) continuously into H = L<sup>2</sup>, with dual Φ' containing tempered distributions. A generalized eigenfunction is a functional ψ\_λ ∈ Φ' solving ⟨Hφ, ψ\_λ⟩ = λ⟨φ, ψ\_λ⟩.
 
@@ -11040,7 +11040,7 @@
 
 **Remember:** Using ℤ/2-index of Rayleigh sublevel sets defines nonlinear p-Laplacian eigenvalues λ<sub>k</sub> with a Weyl law.
 
-*Makes the theorem clean to state or prove.* Rank \#8551. MSC 35P20 (Asymptotic distributions of eigenvalues in context of PDEs), 35P30, 58J50. arXiv math.SP, math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#12310. MSC 35P20 (Asymptotic distributions of eigenvalues in context of PDEs), 35P30, 58J50. arXiv math.SP, math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The ℤ/2 index is a whole number that measures the topological size of a set that is symmetric under u ↦ −u. For example, the unit sphere of ℝᵏ has index k (our own). The k-th variational eigenvalue λₖ of the p-Laplacian is the least L such that the set of nonzero u with ∫\|∇u\|ᵖ ≤ L∫\|u\|ᵖ has index at least k.
 
@@ -11056,7 +11056,7 @@
 
 **Remember:** Solving (−(1/2)Δ + V)u = 1 with V ≥ 0 yields \|φ(x)\| ≤ λ‖φ‖<sub>∞</sub> u(x), pinpointing localization valleys directly.
 
-*Makes the theorem clean to state or prove.* Rank \#9294. MSC 35P15 (Estimates of eigenvalues in context of PDEs), 35J10. arXiv math.AP, math.SP. Level 4: research. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#12958. MSC 35P15 (Estimates of eigenvalues in context of PDEs), 35J10. arXiv math.AP, math.SP. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Let H = −½Δ + V with V ≥ 0 on a bounded domain. Its landscape function u solves Hu = 1 with zero boundary values. Equivalently u(x) = ∫G(x, y)dy, where G ≥ 0 is the Green function, the kernel of the inverse of H.
 
@@ -11074,7 +11074,7 @@
 
 **Remember:** Measuring perimeter as TV(1<sub>E</sub>) in BV gives compactness so every bounded open set attains a Cheeger minimizer.
 
-*Rules out counterexamples.* Rank \#10010. MSC 35P15 (Estimates of eigenvalues in context of PDEs), 49Q20, 49Q10. arXiv math.AP, math.SP. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#12894. MSC 35P15 (Estimates of eigenvalues in context of PDEs), 49Q20, 49Q10. arXiv math.AP, math.SP. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The Cheeger constant h(Ω) is the infimum of P(E)/\|E\| over sets E ⊂ Ω of finite perimeter and positive volume. The perimeter P(E) is the total variation of the indicator function of E, measured in all of ℝⁿ. A Cheeger set is a set E that attains the infimum.
 
@@ -11090,7 +11090,7 @@
 
 **Remember:** Minimizing W₂(ρ, ρₖ)²/(2h) + F(ρ) each step converges to Fokker–Planck, turning entropy decay into steepest descent.
 
-*Makes the theorem clean to state or prove.* Rank \#581. MSC 35Q84 (Fokker-Planck equations), 49Q22. arXiv math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#6259. MSC 35Q84 (Fokker-Planck equations), 49Q22. arXiv math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Wasserstein distance W₂ between two probability densities is the least root-mean-square distance by which mass must move to turn one into the other. The JKO scheme with time step h picks ρₖ₊₁ to minimise W₂(ρ, ρₖ)²/(2h) + F(ρ). Here F(ρ) = ∫Ψρ + ∫ρ log ρ is the free energy.
 
@@ -11108,7 +11108,7 @@
 
 **Remember:** Finite Lˢ<sub>t</sub> Lʳ<sub>x</sub> norm with 2/s + 3/r = 1 (r &gt; 3) matches Navier–Stokes scaling and bootstraps weak flows to C∞.
 
-*Makes the theorem clean to state or prove.* Rank \#2663. MSC 35Q30 (Navier-Stokes equations), 35B65, 76D05. arXiv math.AP. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#6378. MSC 35Q30 (Navier-Stokes equations), 35B65, 76D05. arXiv math.AP. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A velocity is in a Serrin class if its Lʳ norm in space has finite Lˢ norm in time, with 2/s + 3/r = 1 and r &gt; 3. The Navier–Stokes equations keep their form when u(x,t) is replaced by λu(λx, λ²t). These mixed norms are exactly the ones that this scaling leaves unchanged.
 
@@ -11126,7 +11126,7 @@
 
 **Remember:** Quotienting by scaling and translation makes a minimal blow-up NLS orbit precompact, exposing it to rigidity proofs.
 
-*Makes the theorem clean to state or prove.* Rank \#3546. MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35P25, 35B40. arXiv math.AP. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#8429. MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35P25, 35B40. arXiv math.AP. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A solution of a nonlinear Schrödinger equation is almost periodic modulo symmetries when its orbit stays in one compact set of the critical space after suitable time-dependent symmetries. The critical space is the Sobolev space whose norm the scaling of the equation leaves unchanged. The symmetries are rescalings and translations, and also Galilean boosts in the mass-critical case.
 
@@ -11144,7 +11144,7 @@
 
 **Remember:** Free-streaming shear f(x − vt, v) pushes spatial modes into high v-frequencies, damping E(t) without collisions.
 
-*Makes the theorem clean to state or prove.* Rank \#4449. MSC 35Q83 (Vlasov equations), 35B40, 82D10. arXiv math.AP, physics.plasm-ph. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#6840. MSC 35Q83 (Vlasov equations), 35B40, 82D10. arXiv math.AP, physics.plasm-ph. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Vlasov–Poisson system ∂<sub>t</sub> f + v·∇<sub>x</sub> f + E·∇<sub>v</sub> f = 0, E = −∇Φ, −ΔΦ = ∫ f dv − 1 models a collisionless plasma; Landau damping is the decay of the macroscopic electric field E(t) → 0 as t → ∞ while the phase-space density f converges only weakly.
 
@@ -11162,7 +11162,7 @@
 
 **Remember:** Rewriting Navier–Stokes via its heat-semigroup Duhamel integral makes L³ local existence a Banach contraction.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#5436. MSC 35Q30 (Navier-Stokes equations), 76D03, 35A01. arXiv math.AP. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9823. MSC 35Q30 (Navier-Stokes equations), 76D03, 35A01. arXiv math.AP. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A mild solution of Navier–Stokes flow on ℝ³ is a velocity u that equals its own Duhamel formula. That formula subtracts from the heat flow of the initial data a time integral of heat flow applied to the Leray projection of div(u⊗u). The Leray projection keeps the divergence-free part of a field, so the pressure never appears.
 
@@ -11181,7 +11181,7 @@
 
 **Remember:** Weighting Gaussian free fields by exp(−¼∫\|u\|⁴) builds an invariant measure replacing energy conservation below H¹.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#5448. MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35R60, 37K06. arXiv math.AP, math.PR. Level 4: research. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11133. MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35R60, 37K06. arXiv math.AP, math.PR. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The Gibbs measure of the defocusing cubic Schrödinger equation on the circle is a Gaussian random field weighted by exp(−¼∫\|u\|⁴). It is formally exp(−H(u)) du, with H the Hamiltonian, and it lives on functions rougher than H¹ᐟ².
 
@@ -11199,7 +11199,7 @@
 
 **Remember:** Because ∇<sup>μ</sup> G<sub>μν</sub> ≡ 0 identically, solving the evolution equations propagates initial Einstein constraints automatically.
 
-*True by definition.* Rank \#5459. MSC 35Q76 (Einstein equations), 83C05. arXiv gr-qc, math.AP. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#12000. MSC 35Q76 (Einstein equations), 83C05. arXiv gr-qc, math.AP. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In the initial value formulation of general relativity, Cauchy data (Σ, γ, K) must satisfy the Hamiltonian and momentum constraint equations G<sub>0μ</sub> = 8πT<sub>0μ</sub> on the initial slice Σ before evolving under the spatial Einstein equations.
 
@@ -11217,7 +11217,7 @@
 
 **Remember:** Continuity in L² matches 2D Navier–Stokes scaling, making every finite-energy weak solution unique and global.
 
-*Rules out counterexamples.* Rank \#6336. MSC 35Q30 (Navier-Stokes equations), 35A02, 76D03. arXiv math.AP. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#11577. MSC 35Q30 (Navier-Stokes equations), 35A02, 76D03. arXiv math.AP. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A weak solution of two-dimensional Navier–Stokes flow is in the class C(L²) when its velocity is continuous in time with values in L². In two dimensions the scaling u(x,t) ↦ λu(λx, λ²t) leaves the L² norm unchanged, so this energy class is critical.
 
@@ -11237,7 +11237,7 @@
 
 **Remember:** Averaging radial momentum over all centers y weighted by \|u(y)\|² removes translation drift to prove L⁴ scattering.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#6347. MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35B45, 35P25. arXiv math.AP. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11285. MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35B45, 35P25. arXiv math.AP. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Morawetz action centred at y is the integral over x of Im(ū∇u)(x) · (x − y)/\|x − y\|, the momentum pointing away from y. The interaction Morawetz action averages it over all centres y, with weight \|u(t, y)\|². Because of this averaging, the action does not change when the solution is translated.
 
@@ -11255,7 +11255,7 @@
 
 **Remember:** Lifting measure-valued Fokker–Planck solutions to path-space martingale laws makes PDE and SDE uniqueness equivalent.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#6360. MSC 35Q84 (Fokker-Planck equations), 60H10, 60J60. arXiv math.PR, math.AP. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10953. MSC 35Q84 (Fokker-Planck equations), 60H10, 60J60. arXiv math.PR, math.AP. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Let L = b·∇ + ½a:∇². A solution of its martingale problem is a law on paths under which φ(Xₜ) − ∫₀ᵗ Lφ(Xₛ) ds is a martingale for each test function φ. By Itô's formula, its time marginals solve the Fokker–Planck equation ∂ₜμ = L\*μ weakly.
 
@@ -11273,7 +11273,7 @@
 
 **Remember:** Replacing vertical Navier–Stokes momentum by ∂<sub>z</sub> p = −gρ turns vertical velocity diagnostic and yields global 3D regularity.
 
-*Makes the theorem clean to state or prove.* Rank \#7375. MSC 35Q86 (PDEs in connection with geophysics), 35Q30, 76D03. arXiv math.AP, physics.ao-ph. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#6882. MSC 35Q86 (PDEs in connection with geophysics), 35Q30, 76D03. arXiv math.AP, physics.ao-ph. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The primitive equations of ocean and atmospheric dynamics replace the vertical momentum equation of 3D Navier–Stokes by the hydrostatic balance ∂<sub>z</sub> p = −gρ, recovering vertical velocity w directly from horizontal divergence via w(z) = −∫₀ᶻ div<sub>h</sub> v dz′.
 
@@ -11291,7 +11291,7 @@
 
 **Remember:** Weighting spacetime Fourier modes by ⟨ξ⟩ˢ⟨τ + \|ξ\|²⟩ᵇ tracks distance from the dispersion curve for contraction.
 
-*True by definition. Confidence: medium.* Rank \#8562. MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 42B37, 35A01. arXiv math.AP. Level 4: research. Mechanism: Diagonalize via Transforms.
+*True by definition. Confidence: medium.* Rank \#11816. MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 42B37, 35A01. arXiv math.AP. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Bourgain space X(s, b) contains the functions whose space-time Fourier transform, times ⟨ξ⟩ˢ⟨τ + \|ξ\|²⟩ᵇ, is square integrable, with ⟨a⟩ = √(1 + a²). The second weight measures the distance from the paraboloid τ = −\|ξ\|², which carries the space-time Fourier transform of every free Schrödinger wave. The same definition works on the circle, where ξ runs over the integers.
 
@@ -11309,7 +11309,7 @@
 
 **Remember:** Adding a localized energy inequality for all cutoffs φ ≥ 0 enables Caffarelli–Kohn–Nirenberg partial regularity.
 
-*Makes the theorem clean to state or prove.* Rank \#10022. MSC 35Q30 (Navier-Stokes equations), 35B65, 76D05. arXiv math.AP. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#12504. MSC 35Q30 (Navier-Stokes equations), 35B65, 76D05. arXiv math.AP. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A suitable weak solution of Navier–Stokes flow is a finite-energy weak solution, with its pressure, that obeys the local energy inequality. This inequality bounds the energy and dissipation inside any nonnegative smooth cutoff by flux terms. The flux terms use the velocity, the pressure and derivatives of the cutoff.
 
@@ -11327,7 +11327,7 @@
 
 **Remember:** Bounding L² distance to every smooth test flow forces dissipative Euler solutions to match any strong solution.
 
-*True by definition. Confidence: medium.* Rank \#10035. MSC 35Q31 (Euler equations), 35D30, 35A02. arXiv math.AP. Level 4: research. Mechanism: Test Against Probes.
+*True by definition. Confidence: medium.* Rank \#12834. MSC 35Q31 (Euler equations), 35D30, 35A02. arXiv math.AP. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** A dissipative solution of Euler flow is a divergence-free velocity u, weakly continuous in L², tested against every smooth divergence-free field w. For each w, the squared L² distance from u(t) to w(t) is at most its initial value times a growth factor set by ∇w. The bound adds an error term that vanishes when w solves Euler.
 
@@ -11346,7 +11346,7 @@
 
 **Remember:** Transporting phase density along a regular Lagrangian flow of (v, E) constructs global plasma solutions from L¹ data.
 
-*Makes the theorem clean to state or prove.* Rank \#10043. MSC 35Q83 (Vlasov equations), 35F25, 35D30. arXiv math.AP. Level 4: research. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#12903. MSC 35Q83 (Vlasov equations), 35F25, 35D30. arXiv math.AP. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A Lagrangian solution of the Vlasov–Poisson system is a phase-space density f that is carried by the flow of the vector field (v, E). Here E is the electric field that f itself creates, and the flow is a regular Lagrangian flow, defined for almost every starting point. So f(t) is the initial density composed with the inverse flow.
 
@@ -11364,7 +11364,7 @@
 
 **Remember:** Formulating collisions via finite-entropy dissipation √(ff∗)P(∇log f − ∇∗log f∗) yields global Coulomb Landau flows.
 
-*Makes the theorem clean to state or prove.* Rank \#10058. MSC 35Q84 (Fokker-Planck equations), 35Q20, 82C40. arXiv math.AP. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#12522. MSC 35Q84 (Fokker-Planck equations), 35Q20, 82C40. arXiv math.AP. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An H-solution of the spatially homogeneous Landau equation is a nonnegative f with finite mass, energy and entropy that satisfies a special weak form. There the collision term uses √(f f∗) times a projection of ∇log f − ∇∗log f∗, where ∗ marks the colliding partner's velocity. The entropy dissipation bound puts this quantity in L², so the weak form makes sense whenever the entropy is finite.
 
@@ -11382,7 +11382,7 @@
 
 **Remember:** Without azimuthal swirl, relative vorticity ω/r is purely transported, preventing vortex stretching blow-up.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10564. MSC 35Q31 (Euler equations), 76B03, 35B06. arXiv math.AP. Level 4: research. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12652. MSC 35Q31 (Euler equations), 76B03, 35B06. arXiv math.AP. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** An axisymmetric flow without swirl has no velocity component around its symmetry axis, so its vorticity points around the axis with a scalar size ω. The relative vorticity is ω/r, with r the distance to the axis.
 
@@ -11400,7 +11400,7 @@
 
 **Remember:** Multiplying u by exp(−i∫ˣ\|u\|²) absorbs the worst derivative nonlinearity, making derivative NLS locally well-posed.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10578. MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35A01. arXiv math.AP. Level 4: research. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13004. MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35A01. arXiv math.AP. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The gauge transformation multiplies u by the solution-dependent phase exp(−i times the integral up to x of \|u\|²), with a mean correction on the circle. It is a homeomorphism of Hˢ. It turns i∂ₜu + ∂ₓ²u = i∂ₓ(\|u\|²u) into an equation whose cubic term differentiates only the conjugate of the unknown.
 
@@ -11418,7 +11418,7 @@
 
 **Remember:** When L³ increments satisfy ‖u(· + y) − u‖₃ ≤ C\|y\|ᵅ with α &gt; 1/3, commutator flux vanishes and energy is conserved.
 
-*Makes the theorem clean to state or prove.* Rank \#11103. MSC 35Q31 (Euler equations), 76F02, 35D30. arXiv math.AP. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#12243. MSC 35Q31 (Euler equations), 76F02, 35D30. arXiv math.AP. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A velocity has Besov regularity α in L³ when ‖u(· + y) − u‖ in L³ is at most C\|y\|ᵅ for every shift y. A weak solution of Euler flow satisfies the equations only after integration against smooth test fields.
 
@@ -11438,7 +11438,7 @@
 
 **Remember:** Replacing f by log(1 + f) puts Q(f, f)/(1 + f) in L¹, yielding DiPerna–Lions global Boltzmann solutions.
 
-*Makes the theorem clean to state or prove.* Rank \#11768. MSC 35Q20 (Boltzmann equations), 82C40, 35D30. arXiv math.AP. Level 4: research. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#13055. MSC 35Q20 (Boltzmann equations), 82C40, 35D30. arXiv math.AP. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Take the Boltzmann equation ∂ₜf + v·∇ₓf = Q(f,f). A renormalized solution is a nonnegative f such that log(1 + f) weakly solves it with right side Q(f,f)/(1 + f). Dividing by 1 + f makes the collision term locally integrable under the physical bounds on mass, energy and entropy alone.
 
@@ -11456,7 +11456,7 @@
 
 **Remember:** Expanding rough SPDE solutions in noise-indexed abstract Taylor jets turns ill-defined products into local fixed-point maps.
 
-*Makes the theorem clean to state or prove.* Rank \#1520. MSC 35R60 (PDEs with randomness, stochastic partial differential equations), 60L30, 60H15. arXiv math.PR, math.AP. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#4851. MSC 35R60 (PDEs with randomness, stochastic partial differential equations), 60L30, 60H15. arXiv math.PR, math.AP. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A regularity structure (A, T, G) (Hairer, 2014) replaces ordinary Taylor polynomials with an abstract graded vector space T spanned by formal noise-and-kernel symbols, equipped with a structure group G of re-centering maps and a concrete stochastic model realizing symbols as distributions.
 
@@ -11474,7 +11474,7 @@
 
 **Remember:** Rescaling u(x₀+rx)/r² yields either half-space ½((x·e)⁺)² (analytic front) or quadratic ½x·Ax (stratified singular set).
 
-*Makes the theorem clean to state or prove.* Rank \#3558. MSC 35R35 (Free boundary problems for PDEs), 35J86, 35B44. arXiv math.AP. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#8935. MSC 35R35 (Free boundary problems for PDEs), 35J86, 35B44. arXiv math.AP. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A blow-up at a free boundary point x₀ is a limit of the rescalings u(x₀ + rx)/r² as r → 0. The point is regular when a blow-up is a half-space solution ½((x·e)⁺)² for a unit vector e. It is singular when a blow-up is a polynomial ½x·Ax, with A symmetric, nonnegative and of trace 1.
 
@@ -11493,7 +11493,7 @@
 
 **Remember:** Recording local oscillation statistics as probability measures ν<sub>x</sub> turns every weak limit of f(u<sub>k</sub>) into ∫ f(λ) dν<sub>x</sub>(λ).
 
-*Makes the theorem clean to state or prove.* Rank \#4467. MSC 35R06 (PDEs with measure), 28A33, 35L65. arXiv math.AP. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#10294. MSC 35R06 (PDEs with measure), 28A33, 35L65. arXiv math.AP. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Young measure associated with a bounded sequence u<sub>k</sub>: Ω → ℝᵐ is a weakly measurable family of probability measures {ν<sub>x</sub>}<sub>x∈Ω</sub> representing the limiting local distribution of values of u<sub>k</sub> near each point x.
 
@@ -11511,7 +11511,7 @@
 
 **Remember:** Monotonicity of r⁻⁴∫\|∇u\|²\|x\|²⁻ⁿ · ∫\|∇v\|²\|x\|²⁻ⁿ bounds the product of opposing slopes, making two-phase solutions Lipschitz.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#4477. MSC 35R35 (Free boundary problems for PDEs), 35B65. arXiv math.AP. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10072. MSC 35R35 (Free boundary problems for PDEs), 35B65. arXiv math.AP. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Take nonnegative continuous subharmonic functions u and v with disjoint positivity sets and u(0) = v(0) = 0. Their Alt–Caffarelli–Friedman functional J(r) is r⁻⁴ times the product of the integrals over B(r) of \|∇u\|²/\|x\|ⁿ⁻² and \|∇v\|²/\|x\|ⁿ⁻².
 
@@ -11529,7 +11529,7 @@
 
 **Remember:** Expanding the Dirichlet-to-Neumann map as an order-1 pseudodifferential symbol reads off γ and all normal jets on ∂Ω.
 
-*Makes the theorem clean to state or prove.* Rank \#6375. MSC 35R30 (Inverse problems for PDEs), 35S05. arXiv math.AP. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#11770. MSC 35R30 (Inverse problems for PDEs), 35S05. arXiv math.AP. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A pseudodifferential operator acts through a symbol, a function of position and frequency with an expansion in decreasing powers of the frequency. The Dirichlet-to-Neumann map of div(γ∇u) = 0 sends the boundary value of u to the boundary current γ∂u/∂ν. It is such an operator of order 1 on the boundary.
 
@@ -11548,7 +11548,7 @@
 
 **Remember:** Subtracting the boundary integral 2r⁻ⁿ⁻³∫<sub>∂B(r)</sub>u² makes Weiss's energy monotone, forcing blow-ups to be homogeneous.
 
-*True by definition. Confidence: medium.* Rank \#6385. MSC 35R35 (Free boundary problems for PDEs), 35B44. arXiv math.AP. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*True by definition. Confidence: medium.* Rank \#11661. MSC 35R35 (Free boundary problems for PDEs), 35B44. arXiv math.AP. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Let u solve the normalized obstacle problem Δu = χ{u &gt; 0}, u ≥ 0, with 0 a free boundary point. A blow-up is a limit of the rescalings u(rx)/r² along radii r → 0. Weiss's energy W(r) is r⁻ⁿ⁻² ∫ over B(r) of (\|∇u\|² + 2u), minus 2r⁻ⁿ⁻³ ∫ over ∂B(r) of u².
 
@@ -11566,7 +11566,7 @@
 
 **Remember:** Integrating temperature u(x,t) = ∫₀ᵗ θ(x,τ) dτ replaces moving jump conditions with a parabolic obstacle problem.
 
-*Makes the theorem clean to state or prove.* Rank \#6394. MSC 35R35 (Free boundary problems for PDEs), 80A22, 35K85. arXiv math.AP. Level 4: research. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#11191. MSC 35R35 (Free boundary problems for PDEs), 80A22, 35K85. arXiv math.AP. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In the one-phase Stefan problem with latent heat 1, Duvaut's transform of the temperature θ ≥ 0 is u(x, t) = ∫ from 0 to t of θ(x, τ) dτ. A blow-up of u at a free boundary point (x₀, t₀) is a limit of u(x₀ + rx, t₀ + r²t)/r² as r → 0. The point is regular if a blow-up is ½((x·e)⁺)² for a unit vector e, and singular if a blow-up is a quadratic polynomial.
 
@@ -11585,7 +11585,7 @@
 
 **Remember:** Projecting products onto orthogonal Hermite chaos cancels divergent variances, making :uⁿ: well-defined for 2D Φ⁴ SPDEs.
 
-*Rules out counterexamples.* Rank \#6412. MSC 35R60 (PDEs with randomness, stochastic partial differential equations), 60H15, 81T08. arXiv math.PR, math-ph. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*Rules out counterexamples.* Rank \#12829. MSC 35R60 (PDEs with randomness, stochastic partial differential equations), 60H15, 81T08. arXiv math.PR, math-ph. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Wick power :Xⁿ: of a centered Gaussian random variable X of variance σ² is σⁿ H<sub>n</sub>(X/σ), where H<sub>n</sub> is the n-th Hermite polynomial—subtracting all lower-order self-contractions so :Xⁿ: lies purely in the n-th Wiener chaos with mean zero.
 
@@ -11603,7 +11603,7 @@
 
 **Remember:** Scaling fractional Dirichlet solutions by boundary distance d(x)⁻ˢ turns Cˢ boundary corners into smooth Hölder quotients.
 
-*Makes the theorem clean to state or prove.* Rank \#7387. MSC 35R11 (Fractional partial differential equations), 35B65. arXiv math.AP. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#12351. MSC 35R11 (Fractional partial differential equations), 35B65. arXiv math.AP. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For 0 &lt; s &lt; 1, the fractional Laplacian (−Δ)ˢ multiplies the Fourier transform by \|ξ\|²ˢ. Let u solve (−Δ)ˢu = g in Ω with u = 0 outside Ω. The boundary quotient is u/dˢ, where d(x) is the distance from x to the complement of Ω.
 
@@ -11621,7 +11621,7 @@
 
 **Remember:** Density of exterior-driven (−Δ)ˢ + q solutions in L²(Ω) turns Alessandrini's identity into instant potential uniqueness.
 
-*True by definition.* Rank \#7400. MSC 35R30 (Inverse problems for PDEs), 35R11, 35A02. arXiv math.AP. Level 4: research. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#13203. MSC 35R30 (Inverse problems for PDEs), 35R11, 35A02. arXiv math.AP. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let 0 &lt; s &lt; 1, and let W be an open set outside Ω. A bounded potential q has the Runge property from W when solutions of ((−Δ)ˢ + q)u = 0 in Ω with exterior values in W are dense in L²(Ω). Local equations such as (−Δ + q)u = 0 never have it, because their solutions form a closed proper subspace of L²(Ω) (our own).
 
@@ -11639,7 +11639,7 @@
 
 **Remember:** Stratified Lie dilations δ\_λ scale volume by λ<sup>Q</sup>, replacing n by Q in subelliptic Sobolev inequalities.
 
-*True by definition.* Rank \#8575. MSC 35R03 (PDEs on Heisenberg groups, Lie groups, Carnot groups, etc.), 35H20, 53C17. arXiv math.AP, math.DG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#12022. MSC 35R03 (PDEs on Heisenberg groups, Lie groups, Carnot groups, etc.), 35H20, 53C17. arXiv math.AP, math.DG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Carnot group is a simply connected nilpotent Lie group whose Lie algebra splits into strata g = V₁ ⊕ ⋯ ⊕ V<sub>s</sub> with V<sub>k+1</sub> = \[V₁, V<sub>k</sub>\], equipping the group with automorphic dilations δ\_λ scaling V<sub>k</sub> by λ<sup>k</sup> and Haar volume by λ<sup>Q</sup> where Q = ∑ k dim V<sub>k</sub>.
 
@@ -11657,7 +11657,7 @@
 
 **Remember:** Measuring sphere L² distance from u(rx)/r² to any trace-1 quadratic p is monotone in r, ruling out rotating blow-up limits.
 
-*True by definition.* Rank \#8586. MSC 35R35 (Free boundary problems for PDEs), 35B44. arXiv math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#12717. MSC 35R35 (Free boundary problems for PDEs), 35B44. arXiv math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Let 0 be a singular free boundary point of the obstacle problem, where the rescalings u(rx)/r² have a polynomial limit along some radii r → 0. Let p be any polynomial ½x·Ax with A symmetric, nonnegative and of trace 1. Monneau's quantity M(r) is r⁻ⁿ⁻³ ∫ over ∂B(r) of (u − p)², the squared distance on the unit sphere between u(rx)/r² and p.
 
@@ -11675,7 +11675,7 @@
 
 **Remember:** Adding R²ˢ∫<sub>\|y−x₀\|&gt;R</sub>\|u₋(y)\|\|y−x₀\|⁻ⁿ⁻²ˢ dy compensates negative exterior values so nonlocal Harnack still holds.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9306. MSC 35R09 (Integro-partial differential equations), 35B45, 35R11. arXiv math.AP. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12979. MSC 35R09 (Integro-partial differential equations), 35B45, 35R11. arXiv math.AP. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Let 0 &lt; s &lt; 1. The nonlocal tail Tail(v; x₀, R) is R²ˢ times the integral of \|v(y)\|\|y − x₀\|⁻ⁿ⁻²ˢ outside the ball B(x₀, R). It is a weighted average of v outside the ball, with the decay of the kernel of the fractional Laplacian.
 
@@ -11693,7 +11693,7 @@
 
 **Remember:** The monotone ratio r∫<sub>B(r)</sub> \|∇u\|² / ∫<sub>∂B(r)</sub> u² pins down homogeneity and regularity of thin-obstacle blow-ups.
 
-*Makes the theorem clean to state or prove.* Rank \#10594. MSC 35R35 (Free boundary problems for PDEs), 35J86. arXiv math.AP. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#13242. MSC 35R35 (Free boundary problems for PDEs), 35J86. arXiv math.AP. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The thin obstacle problem minimizes ∫\|∇u\|² with the constraint u ≥ 0 only on the hyperplane xₙ = 0; take u even in xₙ. Its free boundary is the edge, inside the hyperplane, of the contact set where u = 0. At a free boundary point 0, Almgren's frequency N(r) is r ∫ over B(r) of \|∇u\|², divided by ∫ over ∂B(r) of u².
 
@@ -11711,7 +11711,7 @@
 
 **Remember:** Integrating exterior interactions 𝒩u(y) = ∫\_Ω(u(y)−u(x))ν(x−y)dx over ℝᵈ∖Ω restores integration by parts for nonlocal PDEs.
 
-*True by definition.* Rank \#11114. MSC 35R11 (Fractional partial differential equations), 35R09. arXiv math.AP. Level 4: research. Mechanism: Test Against Probes.
+*True by definition.* Rank \#13255. MSC 35R11 (Fractional partial differential equations), 35R09. arXiv math.AP. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** Let Lu(x) = ∫(u(x) − u(y))ν(x − y) dy with a symmetric kernel ν. The nonlocal Neumann operator at a point y outside Ω is 𝒩u(y) = ∫ over Ω of (u(y) − u(x))ν(x − y) dx. It collects the interactions of y with Ω, in place of a normal derivative on ∂Ω.
 
@@ -11729,7 +11729,7 @@
 
 **Remember:** Identifying magnetic potentials A and A + ∇φ (φ = 0 on ∂Ω) removes gauge obstructions so boundary data determines A.
 
-*Rules out counterexamples.* Rank \#11124. MSC 35R30 (Inverse problems for PDEs), 35J10. arXiv math.AP. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#13353. MSC 35R30 (Inverse problems for PDEs), 35J10. arXiv math.AP. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The magnetic Schrödinger operator is (D + A)² + q, with D = −i∇, a magnetic potential A and an electric potential q. A gauge transformation replaces A by A + ∇φ, for a real function φ that vanishes on the boundary. Two potentials linked in this way are gauge equivalent.
 
@@ -11747,7 +11747,7 @@
 
 **Remember:** Solutions exp(x·ζ)(1 + R) with complex null ζ·ζ = 0 recover the Fourier transform of q from boundary data.
 
-*Makes the theorem clean to state or prove.* Rank \#11459. MSC 35R30 (Inverse problems for PDEs), 35J10. arXiv math.AP. Level 4: research. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#13333. MSC 35R30 (Inverse problems for PDEs), 35J10. arXiv math.AP. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A complex geometrical optics solution of (−Δ + q)u = 0 has the form u = exp(x·ζ)(1 + R). Here ζ in ℂⁿ has ζ·ζ = 0, and the remainder R has size at most C/\|ζ\|. The substitution v = √γ u turns div(γ∇u) = 0 into such an equation with q = Δ√γ/√γ.
 
@@ -11765,7 +11765,7 @@
 
 **Remember:** Minimizing ∫(\|∇u\|² + Q χ<sub>u&gt;0</sub>) forces \|∇u\|² = Q along the smooth free boundary ∂{u &gt; 0} as its first variation.
 
-*True by definition.* Rank \#12175. MSC 35R35 (Free boundary problems for PDEs), 49Q10. arXiv math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#13101. MSC 35R35 (Free boundary problems for PDEs), 49Q10. arXiv math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Alt–Caffarelli energy of a nonnegative function u is J(u) = ∫(\|∇u\|² + Q χ{u &gt; 0}). It is the Dirichlet energy plus Q times the volume where u &gt; 0. The free boundary of u is the boundary of the set where u &gt; 0.
 
@@ -11783,7 +11783,7 @@
 
 **Remember:** Refining singular support to phase space (x, ξ) forces WF(u) of real-principal PDEs along Hamiltonian rays.
 
-*Makes the theorem clean to state or prove.* Rank \#1086. MSC 35S10 (Initial value problems for PDEs with pseudodifferential operators), 35A27, 58J47. arXiv math.AP. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#3917. MSC 35S10 (Initial value problems for PDEs with pseudodifferential operators), 35A27, 58J47. arXiv math.AP. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Microlocal analysis localizes a distribution u simultaneously near position x and nonzero covector direction ξ ∈ T\*<sub>x</sub> M∖{0} via its wave front set WF(u), paired with pseudodifferential cutoffs A(x, D) supported near (x, ξ).
 
@@ -11801,7 +11801,7 @@
 
 **Remember:** Encoding linear PDEs as D-modules whose symbol locus is Lagrangian makes solution complexes perverse constructible sheaves.
 
-*Makes the theorem clean to state or prove.* Rank \#1993. MSC 35S35 (Topological aspects for pseudodifferential operators in context of PDEs: intersection cohomology, stratified sets, etc.), 32C38, 14F10. arXiv math.AG, math.AP. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#2363. MSC 35S35 (Topological aspects for pseudodifferential operators in context of PDEs: intersection cohomology, stratified sets, etc.), 32C38, 14F10. arXiv math.AG, math.AP. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A D-module is a coherent module over the sheaf D<sub>X</sub> of linear differential operators on a complex manifold X; its characteristic variety Ch(M) ⊂ T\*X is cut out by the principal symbols of operators annihilating M, and M is holonomic when dim Ch(M) = dim X (the minimal Bernstein–Sato dimension, making Ch(M) Lagrangian).
 
@@ -11819,7 +11819,7 @@
 
 **Remember:** Requiring det(∂²Φ/∂x∂ξ) ≠ 0 makes stationary phase nondegenerate, giving L² bounds for wave propagators.
 
-*Rules out counterexamples.* Rank \#2668. MSC 35S30 (Fourier integral operators applied to PDEs), 58J40, 35L05. arXiv math.AP. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#6152. MSC 35S30 (Fourier integral operators applied to PDEs), 58J40, 35L05. arXiv math.AP. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Fourier integral operator (FIO) takes the oscillatory form (Tf)(x) = ∫ exp(2πi Φ(x, ξ)) a(x, ξ) f̂(ξ) dξ with symbol a of order m and real phase Φ(x, ξ) homogeneous of degree 1 in ξ satisfying the nondegeneracy condition det(∂²Φ/(∂x<sub>i</sub> ∂ξ<sub>j</sub>)) ≠ 0.
 
@@ -11837,7 +11837,7 @@
 
 **Remember:** Positivity of {Re p\_φ, Im p\_φ} for conjugated p\_φ turns commutator bounds straight into weighted L² Carleman estimates.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#3571. MSC 35S05 (Pseudodifferential operators as generalizations of partial differential operators), 35B60, 81Q20. arXiv math.AP. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#8857. MSC 35S05 (Pseudodifferential operators as generalizations of partial differential operators), 35B60, 81Q20. arXiv math.AP. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Let P be a differential operator, φ a weight function and h = 1/τ. The conjugated operator is Pφ = exp(φ/h) h²P exp(−φ/h), with semiclassical symbol pφ. The bracket condition asks that the Poisson bracket {Re pφ, Im pφ} is at least Cm², where m ≥ 1 is the order function, a weight that bounds pφ.
 
@@ -11855,7 +11855,7 @@
 
 **Remember:** Conjugating ΨDOs by exp(it√−Δ) via Egorov transfers ergodic geodesic mixing to high-energy eigenfunctions.
 
-*Makes the theorem clean to state or prove.* Rank \#5473. MSC 35S10 (Initial value problems for PDEs with pseudodifferential operators), 58J51, 81Q50. arXiv math.AP, math-ph. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#7403. MSC 35S10 (Initial value problems for PDEs with pseudodifferential operators), 58J51, 81Q50. arXiv math.AP, math-ph. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** On a compact Riemannian manifold M, the half-wave propagator U(t) = exp(it√−Δ<sub>g</sub>) quantizes the unit-speed geodesic flow Φ<sub>t</sub> on the cosphere bundle S\*M, and quantum ergodicity studies the weak limits of ⟨Op(a)φ<sub>j</sub>, φ<sub>j</sub>⟩ as eigenvalues λ<sub>j</sub> → ∞.
 
@@ -11873,7 +11873,7 @@
 
 **Remember:** Ruling out boundary symbol eigenvalues for Re s ≥ 0 lets Kreiss ΨDO symmetrizers prove strong IBVP stability.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#7416. MSC 35S16 (Initial-boundary value problems for PDEs with pseudodifferential operators), 35L50, 65M12. arXiv math.AP, math.NA. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples. Confidence: medium.* Rank \#13427. MSC 35S16 (Initial-boundary value problems for PDEs with pseudodifferential operators), 35L50, 65M12. arXiv math.AP, math.NA. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** For a hyperbolic initial-boundary value problem (or its discrete scheme), the Uniform Kreiss–Lopatinskii condition requires the Laplace–Fourier boundary symbol to remain uniformly invertible across the entire closed half-plane Re s ≥ 0 (mirroring the Kreiss matrix resolvent bound ‖(zI − A)⁻¹‖ ≤ C/(\|z\| − 1)).
 
@@ -11891,7 +11891,7 @@
 
 **Remember:** Cutting off x-frequencies below a fraction of \|ξ\| lets rough Cʳ symbols compose like ΨDOs up to an r-order smoother error.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#7433. MSC 35S50 (Paradifferential operators as generalizations of partial differential operators in context of PDEs), 35S05. arXiv math.AP. Level 4: research. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12767. MSC 35S50 (Paradifferential operators as generalizations of partial differential operators in context of PDEs), 35S05. arXiv math.AP. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** A paradifferential operator Tₐ has a symbol a(x, ξ) that is only Cʳ in x, with x-frequencies cut off below a fraction of \|ξ\|. When a depends only on x, Tₐ is Bony's paraproduct.
 
@@ -11910,7 +11910,7 @@
 
 **Remember:** Multiplying u's 2ᵏ-frequency shell only by a's frequencies below 2ᵏ⁻³ keeps Tₐ bounded on every Hˢ for a ∈ L∞.
 
-*Rules out counterexamples.* Rank \#8599. MSC 35S50 (Paradifferential operators as generalizations of partial differential operators in context of PDEs), 46E35, 35S05. arXiv math.AP, math.CA. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#13085. MSC 35S50 (Paradifferential operators as generalizations of partial differential operators in context of PDEs), 46E35, 35S05. arXiv math.AP, math.CA. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Bony's paraproduct is Tₐu = ∑ₖ Sₖ₋₃a · Δₖu. Here Δₖu is the piece of u with frequencies near 2ᵏ, and Sₖ₋₃a is the part of a with frequencies below 2ᵏ⁻³.
 
@@ -11931,7 +11931,7 @@
 
 **Remember:** Matching symbol parity across ±ν at the boundary ensures truncated pseudodifferential operators map smooth data to smooth.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#8612. MSC 35S15 (Boundary value problems for PDEs with pseudodifferential operators), 58J32, 35S05. arXiv math.AP. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples. Confidence: medium.* Rank \#12840. MSC 35S15 (Boundary value problems for PDEs with pseudodifferential operators), 58J32, 35S05. arXiv math.AP. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A classical symbol of integer order m, with homogeneous terms aₘ₋ⱼ, has the transmission property when aₘ₋ⱼ(x, −ν) = (−1)ᵐ⁻ʲ aₘ₋ⱼ(x, ν) at the boundary. Here ν is the conormal direction, and each ξ-derivative of order k obeys the rule with sign (−1)ᵐ⁻ʲ⁻ᵏ. Differential operators always satisfy it, since their terms are homogeneous polynomials.
 

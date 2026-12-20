@@ -2,7 +2,7 @@
 
 **Remember:** Determinant is the unique alternating multilinear column form normalized at I, forcing det(AB) = det(A)det(B).
 
-*True by definition.* Rank \#6. MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 97H60. arXiv math.RA, math.HO. Level 1: early undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#1. MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 97H60. arXiv math.RA, math.HO. Level 1: early undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** Over a commutative ring, the determinant of n × n matrices is the unique function with three properties. It is linear in each column, zero when two columns are equal, and one on the identity matrix.
 
@@ -20,7 +20,7 @@
 
 **Remember:** Defining BA as the matrix of g ∘ f inherits associativity (AB)C = A(BC) straight from function composition.
 
-*True by definition.* Rank \#146. MSC 15A30 (Algebraic systems of matrices), 15A04. arXiv math.RA. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#144. MSC 15A30 (Algebraic systems of matrices), 15A04. arXiv math.RA. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The matrix product is defined to represent composition of linear maps. If A is the matrix of a map f and B the matrix of g, then BA is the matrix of g after f. The row-by-column formula follows from this.
 
@@ -38,7 +38,7 @@
 
 **Remember:** Writing A = SDS⁻¹ cancels inner inverses on multiplication, reducing Aⁿ to SDⁿS⁻¹ instantly.
 
-*True by definition.* Rank \#218. MSC 15A18 (Eigenvalues, singular values, and eigenvectors). arXiv math.RA. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#335. MSC 15A18 (Eigenvalues, singular values, and eigenvectors). arXiv math.RA. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A square matrix A is diagonalizable if A = SDS⁻¹ for an invertible matrix S and a diagonal matrix D. In the basis of eigenvectors given by the columns of S, A only scales each coordinate.
 
@@ -54,7 +54,7 @@
 
 **Remember:** A basis is an independent spanning set, so pruning redundancies from any finite span always leaves one.
 
-*True by definition.* Rank \#320. MSC 15A03 (Vector spaces, linear dependence, rank, lineability). arXiv math.RA. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#394. MSC 15A03 (Vector spaces, linear dependence, rank, lineability). arXiv math.RA. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A set of vectors is independent if no vector in it is a linear combination of the others. A basis is an independent set that spans the space.
 
@@ -72,7 +72,7 @@
 
 **Remember:** The adjugate uses signed minors without division, so M·adj(M) = det(M)I applies to tI − A for Cayley–Hamilton.
 
-*True by definition.* Rank \#453. MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 15A24. arXiv math.RA. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#218. MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 15A24. arXiv math.RA. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** For an n × n matrix M over a commutative ring, with n ≥ 1, the adjugate adj(M) is the matrix of signed minors. Its (i, j) entry is (−1)ⁱ⁺ʲ times the determinant of M with row j and column i deleted. So its entries are polynomials in the entries of M, with no division.
 
@@ -90,7 +90,7 @@
 
 **Remember:** Pairwise perpendicular unit basis vectors satisfy ⟨eᵢ, eⱼ⟩ = δᵢⱼ, turning ⟨∑xᵢeᵢ, ∑yⱼeⱼ⟩ into ∑xᵢyᵢ.
 
-*Rules out counterexamples.* Rank \#480. MSC 15A63 (Quadratic and bilinear forms, inner products). arXiv math.FA. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*Rules out counterexamples.* Rank \#61. MSC 15A63 (Quadratic and bilinear forms, inner products). arXiv math.FA. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** An orthonormal basis is a basis of unit vectors that are pairwise perpendicular, so ⟨eᵢ,eⱼ⟩ is 1 when i = j and 0 otherwise.
 
@@ -108,7 +108,7 @@
 
 **Remember:** An ordered n-basis maps V bijectively to Fⁿ by coordinates, so equal dimensions force isomorphism.
 
-*True by definition.* Rank \#639. MSC 15A03 (Vector spaces, linear dependence, rank, lineability). arXiv math.RA. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#599. MSC 15A03 (Vector spaces, linear dependence, rank, lineability). arXiv math.RA. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The coordinate map of an ordered basis sends each vector to its list of coefficients in that basis. The list lies in Fⁿ, where F is the field of scalars and n is the number of basis vectors.
 
@@ -126,7 +126,7 @@
 
 **Remember:** Requiring eigenvectors to be nonzero makes T(v) = λv equivalent to singular λI − T, hence det(λI − A) = 0.
 
-*Rules out counterexamples.* Rank \#836. MSC 15A18 (Eigenvalues, singular values, and eigenvectors). arXiv math.RA, math.SP. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#230. MSC 15A18 (Eigenvalues, singular values, and eigenvectors). arXiv math.RA, math.SP. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** An eigenvector of a linear map T is a nonzero vector v with T(v) = λv for some scalar λ, which is then an eigenvalue. So λ is an eigenvalue exactly when T − λI sends some nonzero vector to zero.
 
@@ -142,7 +142,7 @@
 
 **Remember:** Requiring ⟨x, x⟩ &gt; 0 for nonzero x guarantees √⟨x, x⟩ vanishes only at 0 and turns it into a norm.
 
-*Rules out counterexamples.* Rank \#878. MSC 15A63 (Quadratic and bilinear forms, inner products). arXiv math.RA. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#590. MSC 15A63 (Quadratic and bilinear forms, inner products). arXiv math.RA. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A real inner product is a pairing that is symmetric, linear in each input, and strictly positive: ⟨x,x⟩ &gt; 0 for every nonzero x.
 
@@ -160,7 +160,7 @@
 
 **Remember:** Defining positive definite by xᵀMx &gt; 0 for x ≠ 0 makes sums xᵀ(M + N)x &gt; 0 immediate without eigenvalues.
 
-*True by definition.* Rank \#1124. MSC 15A63 (Quadratic and bilinear forms, inner products), 15A18. arXiv math.RA. Level 1: early undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#991. MSC 15A63 (Quadratic and bilinear forms, inner products), 15A18. arXiv math.RA. Level 1: early undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A real symmetric matrix M is positive definite when its quadratic form xᵀMx is positive at every nonzero vector x.
 
@@ -176,7 +176,7 @@
 
 **Remember:** A projection satisfies P² = P, splitting every vector uniquely as Pv + (v − Pv) in im(P) ⊕ ker(P).
 
-*True by definition.* Rank \#2789. MSC 15A04 (Linear transformations, semilinear transformations). arXiv math.RA. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#142. MSC 15A04 (Linear transformations, semilinear transformations). arXiv math.RA. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A projection is a linear map P from a vector space to itself with P² = P, so applying it twice is the same as applying it once.
 
@@ -194,7 +194,7 @@
 
 **Remember:** Defining exp(tA) as the unique solution to Y′ = AY, Y(0) = I makes x(t) = exp(tA)v solve x′ = Ax at once.
 
-*True by definition.* Rank \#2854. MSC 15A16 (Matrix exponential and similar functions of matrices). arXiv math.CA. Level 1: early undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#1473. MSC 15A16 (Matrix exponential and similar functions of matrices). arXiv math.CA. Level 1: early undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** For a real square matrix A, exp(tA) is the unique matrix function Y(t) with Y′ = AY and Y(0) = I. It agrees with the series I + tA + t²A²/2 + ….
 
@@ -212,7 +212,7 @@
 
 **Remember:** Defining ‖A‖ = max<sub>‖x‖=1</sub> ‖Ax‖ gives ‖ABx‖ ≤ ‖A‖‖Bx‖ ≤ ‖A‖‖B‖‖x‖, proving ‖AB‖ ≤ ‖A‖‖B‖ at once.
 
-*True by definition.* Rank \#2912. MSC 15A60 (Norms of matrices, numerical range, applications of functional analysis to matrix theory). arXiv math.FA. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#1702. MSC 15A60 (Norms of matrices, numerical range, applications of functional analysis to matrix theory). arXiv math.FA. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The operator norm ‖A‖ of a matrix is its greatest stretch, the largest length of Ax over unit vectors x. So ‖Ay‖ ≤ ‖A‖‖y‖ for every vector y.
 
@@ -228,7 +228,7 @@
 
 **Remember:** Rank is the dimension of a matrix's output image, so composing maps can never increase rank.
 
-*True by definition.* Rank \#3579. MSC 15A03 (Vector spaces, linear dependence, rank, lineability). arXiv math.RA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
+*True by definition.* Rank \#1592. MSC 15A03 (Vector spaces, linear dependence, rank, lineability). arXiv math.RA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The rank of a matrix is the dimension of its image, the space of all its outputs.
 
@@ -244,7 +244,7 @@
 
 **Remember:** Trace sums diagonal entries, so tr(AB) = ∑ aᵢⱼbⱼᵢ = tr(BA) holds even for rectangular factors.
 
-*True by definition.* Rank \#4229. MSC 15A15 (Determinants, permanents, traces, other special matrix functions). arXiv math.RA. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2357. MSC 15A15 (Determinants, permanents, traces, other special matrix functions). arXiv math.RA. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The trace of a square matrix is the sum of its diagonal entries.
 
@@ -260,7 +260,7 @@
 
 **Remember:** The scale-invariant Rayleigh quotient x\*Mx/x\*x attains λ<sub>min</sub> and λ<sub>max</sub> on the unit sphere at eigenvectors.
 
-*True by definition.* Rank \#4295. MSC 15A18 (Eigenvalues, singular values, and eigenvectors), 15A42. arXiv math.RA, math.SP. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#906. MSC 15A18 (Eigenvalues, singular values, and eigenvectors), 15A42. arXiv math.RA, math.SP. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a complex Hermitian (or real symmetric) matrix M and nonzero vector x, the Rayleigh quotient is R(M, x) = (x\*Mx)/(x\*x), invariant under nonzero scaling of x.
 
@@ -279,7 +279,7 @@
 
 **Remember:** Reduced row echelon form pins leading 1s alone in their columns, fixing one unique form per row space.
 
-*Rules out counterexamples.* Rank \#5737. MSC 15A21 (Canonical forms, reductions, classification), 15A06. arXiv math.RA. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#1314. MSC 15A21 (Canonical forms, reductions, classification), 15A06. arXiv math.RA. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A matrix is in reduced row echelon form if it meets three conditions. Its zero rows are at the bottom, and the first nonzero entry of each other row is a 1, called a leading 1. Each leading 1 lies to the right of the leading 1 in the row above, and is the only nonzero entry in its column.
 
@@ -295,7 +295,7 @@
 
 **Remember:** Defining Aᵀ by (Ax)·y = x·(Aᵀy) moves A and B across in turn, making (AB)ᵀ = BᵀAᵀ a one-liner.
 
-*True by definition.* Rank \#5809. MSC 15A24 (Matrix equations and identities), 15A63. arXiv math.RA. Level 1: early undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#2323. MSC 15A24 (Matrix equations and identities), 15A63. arXiv math.RA. Level 1: early undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The transpose Aᵀ is the matrix that moves A across a dot product: (Ax) · y = x · (Aᵀy) for all compatible vectors x and y.
 
@@ -313,7 +313,7 @@
 
 **Remember:** Discs centered at aᵢᵢ with off-diagonal row-sum radius Rᵢ trap every eigenvalue and certify diagonal dominance.
 
-*True by definition.* Rank \#5874. MSC 15A18 (Eigenvalues, singular values, and eigenvectors), 15A42, 93D09. arXiv math.RA, math.NA. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#2922. MSC 15A18 (Eigenvalues, singular values, and eigenvectors), 15A42, 93D09. arXiv math.RA, math.NA. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For a complex n × n matrix A, the ith Gershgorin disc D(aᵢᵢ, Rᵢ) is the closed complex disc centered at aᵢᵢ with radius Rᵢ = ∑<sub>j≠i</sub> \|aᵢⱼ\|, the sum of off-diagonal moduli in row i.
 
@@ -332,7 +332,7 @@
 
 **Remember:** Requiring R's diagonal to be positive in A = QR fixes the sign of every orthonormal column uniquely.
 
-*Rules out counterexamples.* Rank \#5945. MSC 15A23 (Factorization of matrices). arXiv math.NA. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#1646. MSC 15A23 (Factorization of matrices). arXiv math.NA. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A reduced QR factorization writes A = QR, where Q has perpendicular unit columns and R is square with zeros below its diagonal. For a real A with independent columns, require R to have positive diagonal entries.
 
@@ -350,7 +350,7 @@
 
 **Remember:** The span of S is the intersection of all subspaces containing S, making it the smallest one instantly.
 
-*True by definition.* Rank \#7321. MSC 15A03 (Vector spaces, linear dependence, rank, lineability). arXiv math.RA. Level 1: early undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#3892. MSC 15A03 (Vector spaces, linear dependence, rank, lineability). arXiv math.RA. Level 1: early undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** The span of S is the intersection of all subspaces that contain S.
 
@@ -368,7 +368,7 @@
 
 **Remember:** Factoring A = LU into lower and upper triangular matrices turns Ax = b into two trivial back-substitutions.
 
-*True by definition.* Rank \#7394. MSC 15A23 (Factorization of matrices), 15A06. arXiv math.NA, math.RA. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#1887. MSC 15A23 (Factorization of matrices), 15A06. arXiv math.NA, math.RA. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** An LU decomposition writes a square matrix A as L·U, where L is lower triangular and U is upper triangular (with a row permutation matrix P when pivoting is needed, PA = LU).
 
@@ -387,7 +387,7 @@
 
 **Remember:** Similar matrices B = S⁻¹AS represent one operator in two bases, so S maps each eigenspace bijectively.
 
-*True by definition.* Rank \#9592. MSC 15A18 (Eigenvalues, singular values, and eigenvectors). arXiv math.RA. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#498. MSC 15A18 (Eigenvalues, singular values, and eigenvectors). arXiv math.RA. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Two matrices are similar if they are the matrices of one linear map in two bases. Algebraically, B = S⁻¹AS for an invertible matrix S.
 
@@ -403,7 +403,7 @@
 
 **Remember:** Defining (u × v) · w = det(u, v, w) makes orthogonal maps act on cross products by (Qu) × (Qv) = det(Q) Q(u × v).
 
-*True by definition.* Rank \#9659. MSC 15A72 (Vector and tensor algebra, theory of invariants), 15A15. arXiv math.RA. Level 1: early undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#259. MSC 15A72 (Vector and tensor algebra, theory of invariants), 15A15. arXiv math.RA. Level 1: early undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** In oriented Euclidean three-space, the cross product u × v is the vector whose dot product with each w is the signed volume det(u,v,w). The determinant is taken in a positively oriented orthonormal basis.
 
@@ -421,7 +421,7 @@
 
 **Remember:** Writing ‖A‖<sub>F</sub>² = tr(AᵀA) makes orthogonal invariance ‖QA‖<sub>F</sub>² = tr(AᵀQᵀQA) = tr(AᵀA) immediate.
 
-*True by definition.* Rank \#10235. MSC 15A60 (Norms of matrices, numerical range, applications of functional analysis to matrix theory). arXiv math.RA. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5401. MSC 15A60 (Norms of matrices, numerical range, applications of functional analysis to matrix theory). arXiv math.RA. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The squared Frobenius norm of a real matrix A is tr(AᵀA), the sum of the diagonal entries of AᵀA. It equals the sum of the squares of all entries of A.
 
@@ -437,7 +437,7 @@
 
 **Remember:** A subspace sum is direct if 0 splits only as 0 + ⋯ + 0, giving every vector unique summand components.
 
-*Rules out counterexamples.* Rank \#11133. MSC 15A03 (Vector spaces, linear dependence, rank, lineability). arXiv math.RA. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#5677. MSC 15A03 (Vector spaces, linear dependence, rank, lineability). arXiv math.RA. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A decomposition of a vector in a sum of finitely many subspaces writes it as a sum of one vector from each subspace. The sum is direct if the only decomposition of zero uses the zero vector from every subspace.
 
@@ -455,7 +455,7 @@
 
 **Remember:** An affine subspace is a translate p + U of a linear subspace, matching every consistent system's solutions.
 
-*Makes the theorem clean to state or prove.* Rank \#12343. MSC 15A06 (Linear equations (linear algebraic aspects)). arXiv math.RA. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#4935. MSC 15A06 (Linear equations (linear algebraic aspects)). arXiv math.RA. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** An affine subspace is a translate p + U of a linear subspace U, the set of all p + u with u in U. Unlike U, it need not contain the origin.
 
@@ -471,7 +471,7 @@
 
 **Remember:** Determinantal rank is the largest nonzero minor's size, unchanged by transposing every submatrix.
 
-*True by definition.* Rank \#12603. MSC 15A03 (Vector spaces, linear dependence, rank, lineability). arXiv math.RA. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3141. MSC 15A03 (Vector spaces, linear dependence, rank, lineability). arXiv math.RA. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The determinantal rank of a matrix over a field is the largest size of a square submatrix with nonzero determinant, or zero if there is none.
 
@@ -491,7 +491,7 @@
 
 **Remember:** Embedding a + ib as the real matrix \[\[a, −b\], \[b, a\]\] turns \|zw\|² = \|z\|²\|w\|² into det(AB) = det(A)det(B).
 
-*True by definition.* Rank \#12945. MSC 15A30 (Algebraic systems of matrices), 15A15. arXiv math.RA, math.CV. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#68. MSC 15A30 (Algebraic systems of matrices), 15A15. arXiv math.RA, math.CV. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The matrix of a complex number a + ib is the real matrix with rows (a, −b) and (b, a). Define \|a + ib\| as the square root of the determinant of this matrix, which is a² + b² (our own).
 
@@ -507,7 +507,7 @@
 
 **Remember:** Moving self-adjoint A across the dot product gives λ(x·y) = μ(x·y), forcing x·y = 0 whenever λ ≠ μ.
 
-*True by definition.* Rank \#153. MSC 15B57 (Hermitian, skew-Hermitian, and related matrices), 15A18. arXiv math.RA. Level 1: early undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#345. MSC 15B57 (Hermitian, skew-Hermitian, and related matrices), 15A18. arXiv math.RA. Level 1: early undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A real square matrix A is self-adjoint if it moves across the dot product: (Ax) · y = x · (Ay) for all vectors x and y.
 
@@ -523,7 +523,7 @@
 
 **Remember:** A complex matrix satisfies A\*A = AA\* precisely when it is unitarily diagonalizable by the spectral theorem.
 
-*Makes the theorem clean to state or prove.* Rank \#237. MSC 15B57 (Hermitian, skew-Hermitian, and related matrices), 15A20. arXiv math.RA. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#484. MSC 15B57 (Hermitian, skew-Hermitian, and related matrices), 15A20. arXiv math.RA. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A complex square matrix A is normal when it commutes with its conjugate transpose: A\*A = AA\*.
 
@@ -539,7 +539,7 @@
 
 **Remember:** An orthogonal matrix preserves Euclidean distances, so products and inverses immediately stay orthogonal.
 
-*True by definition.* Rank \#4365. MSC 15B10 (Orthogonal matrices). arXiv math.RA. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2353. MSC 15B10 (Orthogonal matrices). arXiv math.RA. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An orthogonal matrix is a real square matrix whose linear map preserves all distances.
 
@@ -557,7 +557,7 @@
 
 **Remember:** A nonnegative matrix with row sums 1 satisfies P·1 = 1 and ‖P‖<sub>∞</sub> = 1, pinning its spectral radius at 1.
 
-*True by definition.* Rank \#4444. MSC 15B51 (Stochastic matrices), 15A18. arXiv math.PR, math.RA. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#728. MSC 15B51 (Stochastic matrices), 15A18. arXiv math.PR, math.RA. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A right stochastic matrix is a square nonnegative real matrix P whose every row sums to 1, equivalently P ≥ 0 and P·1 = 1 where 1 is the all-ones column vector.
 
@@ -576,7 +576,7 @@
 
 **Remember:** Viewing invertible matrices over 𝔽<sub>q</sub> as ordered bases counts \|GL<sub>n</sub>(𝔽<sub>q</sub>)\| = ∏<sub>k=0</sub><sup>n−1</sup>(qⁿ − qᵏ) column by column.
 
-*True by definition.* Rank \#4525. MSC 15B33 (Matrices over special rings (quaternions, finite fields, etc.)), 15A03, 20G40. arXiv math.RA, math.CO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#287. MSC 15B33 (Matrices over special rings (quaternions, finite fields, etc.)), 15A03, 20G40. arXiv math.RA, math.CO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The general linear group GL<sub>n</sub>(𝔽<sub>q</sub>) over the finite field 𝔽<sub>q</sub> is the group of invertible n × n matrices over 𝔽<sub>q</sub> — equivalently, ordered n-tuples of linearly independent column vectors (ordered bases) in 𝔽<sub>q</sub>ⁿ.
 
@@ -595,7 +595,7 @@
 
 **Remember:** Imposing Aᵀ = −A gives det A = (−1)ⁿ det A, forcing odd-order skew-symmetric matrices to be singular in one line.
 
-*True by definition.* Rank \#6475. MSC 15B57 (Hermitian, skew-Hermitian, and related matrices), 15A15. arXiv math.RA. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#585. MSC 15B57 (Hermitian, skew-Hermitian, and related matrices), 15A15. arXiv math.RA. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A square matrix A over a field of characteristic ≠ 2 is skew-symmetric (antisymmetric) if its transpose equals its negative: Aᵀ = −A.
 
@@ -614,7 +614,7 @@
 
 **Remember:** V ⊗ W factors every bilinear map on V × W through a unique linear map, making uniqueness and symmetries instant.
 
-*True by definition.* Rank \#20. MSC 15A69 (Multilinear algebra, tensor calculus). arXiv math.RA. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#11. MSC 15A69 (Multilinear algebra, tensor calculus). arXiv math.RA. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** A tensor product of V and W is a space T with a bilinear map b: V × W → T that is universal. Universal means that every bilinear map f out of V × W equals g ∘ b for exactly one linear map g.
 
@@ -630,7 +630,7 @@
 
 **Remember:** Writing A = UDV\* with U, V unitary and D ≥ 0 diagonal exposes rank, norms, and adjoint symmetry at once.
 
-*True by definition.* Rank \#91. MSC 15A18 (Eigenvalues, singular values, and eigenvectors). arXiv math.RA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#134. MSC 15A18 (Eigenvalues, singular values, and eigenvectors). arXiv math.RA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A singular value decomposition of a matrix A is A = UDV\*, with U and V unitary and D rectangular diagonal with nonnegative entries. The singular values of A are the diagonal entries of D. Here \* is the conjugate transpose, also called the adjoint.
 
@@ -648,7 +648,7 @@
 
 **Remember:** Letting x act as T turns V into an F\[x\]-module, so the PID structure theorem yields companion blocks at once.
 
-*True by definition.* Rank \#391. MSC 15A21 (Canonical forms, reductions, classification). arXiv math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1383. MSC 15A21 (Canonical forms, reductions, classification). arXiv math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Make the space an F\[x\]-module by letting x act as the operator T. For a monic polynomial f of degree d, multiplication by x is a linear map on F\[x\]/(f). The companion matrix of f is the matrix of this map in the basis 1, x, …, xᵈ⁻¹.
 
@@ -664,7 +664,7 @@
 
 **Remember:** Defining det(A) as the scalar action of ∧ⁿA on the top exterior line makes det(AB) and block triangles instant.
 
-*True by definition.* Rank \#572. MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 15A75. arXiv math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#405. MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 15A75. arXiv math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The top exterior power of an n-dimensional space V is the line spanned by the wedge of any basis. The determinant of a linear map on V is the scalar by which the map multiplies this line.
 
@@ -680,7 +680,7 @@
 
 **Remember:** Eliminating block A gives Schur complement M/A = D − CA⁻¹B, making det(M) = det(A)det(M/A) immediate.
 
-*True by definition.* Rank \#762. MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 15A23, 45F05. arXiv math.RA, math.NA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#104. MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 15A23, 45F05. arXiv math.RA, math.NA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a block matrix M = \[\[A, B\], \[C, D\]\] with invertible square block A, the Schur complement of A in M is M/A = D − CA⁻¹B, the lower-right block left after block Gaussian elimination.
 
@@ -699,7 +699,7 @@
 
 **Remember:** Quotient Q: V → V/M kills M universally, so any linear map T killing M factors uniquely as L ∘ Q.
 
-*True by definition.* Rank \#1546. MSC 15A04 (Linear transformations, semilinear transformations). arXiv math.RA. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#1122. MSC 15A04 (Linear transformations, semilinear transformations). arXiv math.RA. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** A quotient of V by a subspace M is a linear map Q from V with Q(M) = 0 that has the quotient property. The quotient property says that each linear T from V with T(M) = 0 equals L ∘ Q for exactly one linear L.
 
@@ -717,7 +717,7 @@
 
 **Remember:** Defining m<sub>T</sub> as the monic generator of {p ∈ F\[x\] : p(T) = 0} makes p(T) = 0 imply m<sub>T</sub> \| p automatically.
 
-*True by definition.* Rank \#1611. MSC 15A21 (Canonical forms, reductions, classification), 15A18. arXiv math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#168. MSC 15A21 (Canonical forms, reductions, classification), 15A18. arXiv math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a linear map T on a finite-dimensional space over a field, the polynomials p with p(T) = 0 form an ideal. The minimal polynomial is its monic generator, so this ideal is exactly the set of its multiples.
 
@@ -733,7 +733,7 @@
 
 **Remember:** Unimodular row and column moves reduce any PID matrix to diag(d₁ \| d₂ \| …), classifying modules cleanly.
 
-*True by definition.* Rank \#1656. MSC 15A21 (Canonical forms, reductions, classification), 20K25. arXiv math.GR. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1103. MSC 15A21 (Canonical forms, reductions, classification), 20K25. arXiv math.GR. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Present an abelian group by finitely many generators and integer relations among them. Its relation matrix has one row for each relation, listing the coefficients of the generators. A matrix is in Smith normal form if it is diagonal with entries d₁, d₂, … ≥ 0, each dividing the next.
 
@@ -751,7 +751,7 @@
 
 **Remember:** Upper triangularity means preserving every initial span, which Gram–Schmidt preserves to make the basis unitary.
 
-*True by definition.* Rank \#1714. MSC 15A23 (Factorization of matrices). arXiv math.RA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#2196. MSC 15A23 (Factorization of matrices). arXiv math.RA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A matrix is upper triangular in a basis exactly when it maps the span of the first k basis vectors into itself, for every k.
 
@@ -769,7 +769,7 @@
 
 **Remember:** Defining inertia indices as max dimensions of definite subspaces makes diagonal sign counts basis-free.
 
-*True by definition.* Rank \#1779. MSC 15A63 (Quadratic and bilinear forms, inner products). arXiv math.RA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#866. MSC 15A63 (Quadratic and bilinear forms, inner products). arXiv math.RA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The positive index of a real quadratic form q is the largest dimension of a subspace on which q is positive definite. The negative index of q is the positive index of −q. These indices use no basis.
 
@@ -785,7 +785,7 @@
 
 **Remember:** Factoring A = UP (unitary U, PSD stretch P = (A\*A)¹/²) generalizes z = re<sup>iθ</sup> and retracts GLₙ(ℂ) to U(n).
 
-*True by definition.* Rank \#1842. MSC 15A23 (Factorization of matrices), 15B10, 74A05. arXiv math.RA, physics.class-ph. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#163. MSC 15A23 (Factorization of matrices), 15B10, 74A05. arXiv math.RA, physics.class-ph. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A polar decomposition of a square complex (or real) matrix A is a factorization A = UP, where U is unitary (orthogonal) and P is positive semidefinite Hermitian (symmetric), uniquely forced to be P = (A\*A)¹/².
 
@@ -804,7 +804,7 @@
 
 **Remember:** Sending v to (φ ↦ φ(v)) embeds V into V\*\* without a basis, automatically commuting with every linear map.
 
-*True by definition.* Rank \#2159. MSC 15A03 (Vector spaces, linear dependence, rank, lineability), 15A04. arXiv math.RA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1165. MSC 15A03 (Vector spaces, linear dependence, rank, lineability), 15A04. arXiv math.RA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The evaluation map of a vector space V sends v to the functional φ ↦ φ(v) on the dual space V\*, using no basis. The transpose f\* of a linear map f sends a functional ψ to ψ ∘ f, and the double transpose is (f\*)\*.
 
@@ -820,7 +820,7 @@
 
 **Remember:** A Jordan chain steps down via A − λI to 0, so dim ker(A − λI)ᵏ directly counts blocks of every size.
 
-*True by definition.* Rank \#2229. MSC 15A21 (Canonical forms, reductions, classification), 15A18. arXiv math.RA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#2325. MSC 15A21 (Canonical forms, reductions, classification), 15A18. arXiv math.RA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A Jordan chain of length ℓ for an eigenvalue λ of A is a list of ℓ nonzero vectors. The matrix A − λI sends each vector of the list to the one before it, and sends the first vector to zero. In a Jordan basis each chain spans one block.
 
@@ -836,7 +836,7 @@
 
 **Remember:** Defining σₖ(A) as operator distance to rank &lt; k turns \|σₖ(A) − σₖ(B)\| ≤ ‖A − B‖ into triangle inequality.
 
-*True by definition.* Rank \#2554. MSC 15A18 (Eigenvalues, singular values, and eigenvectors), 15A42, 15A60. arXiv math.NA, math.FA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#1601. MSC 15A18 (Eigenvalues, singular values, and eigenvectors), 15A42, 15A60. arXiv math.NA, math.FA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Define the kth singular value σₖ(A) as the operator-norm distance from A to the set of matrices of rank less than k. The operator norm is the largest factor by which a matrix stretches a unit vector.
 
@@ -854,7 +854,7 @@
 
 **Remember:** Identifying End(V) with V ⊗ V\* defines trace by contraction w ⊗ λ ↦ λ(w), making basis invariance immediate.
 
-*True by definition.* Rank \#3175. MSC 15A69 (Multilinear algebra, tensor calculus). arXiv math.RA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1364. MSC 15A69 (Multilinear algebra, tensor calculus). arXiv math.RA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** On a finite-dimensional space V, identify w ⊗ λ in V ⊗ V∗ with the linear map v ↦ λ(v)w. The contraction trace is the linear map that sends each w ⊗ λ to λ(w). So it is defined before any basis is chosen (our own).
 
@@ -872,7 +872,7 @@
 
 **Remember:** Projecting b onto A's range then taking the preimage orthogonal to ker A makes A⁺b the shortest least-squares fit.
 
-*True by definition.* Rank \#3232. MSC 15A10 (Applications of generalized inverses), 15A09. arXiv math.NA, math.RA. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#3682. MSC 15A10 (Applications of generalized inverses), 15A09. arXiv math.NA, math.RA. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The pseudoinverse A⁺ of a real or complex matrix A acts on a vector b in two steps. First it projects b orthogonally onto the range of A. Then it takes the unique preimage of that projection that is perpendicular to the kernel of A.
 
@@ -890,7 +890,7 @@
 
 **Remember:** Defining A ⊗ B as the matrix of v ⊗ w ↦ Av ⊗ Bw makes (A ⊗ B)(C ⊗ D) = AC ⊗ BD just composition.
 
-*True by definition.* Rank \#3809. MSC 15A69 (Multilinear algebra, tensor calculus). arXiv math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1605. MSC 15A69 (Multilinear algebra, tensor calculus). arXiv math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Kronecker product A ⊗ B is the matrix, in the tensor product bases, of the map sending v ⊗ w to Av ⊗ Bw. So each factor acts on its own slot. The usual array replaces each entry of A by that entry times B.
 
@@ -906,7 +906,7 @@
 
 **Remember:** Quotienting T(V) by all v ⊗ v (not skew-symmetry) builds alternating exterior powers over every field.
 
-*Rules out counterexamples.* Rank \#3894. MSC 15A75 (Exterior algebra, Grassmann algebras), 15A03. arXiv math.RA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#120. MSC 15A75 (Exterior algebra, Grassmann algebras), 15A03. arXiv math.RA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The exterior algebra of V is its tensor algebra modulo the ideal generated by v ⊗ v for every v in V. So every vector squares to zero, which in characteristic 2 is stronger than asking that wedges anticommute. The k-th exterior power of V is the part of degree k.
 
@@ -922,7 +922,7 @@
 
 **Remember:** Defining ρ(A) = lim ‖Aᵏ‖¹/ᵏ makes ρ(AB) ≤ ρ(A)ρ(B) immediate when AB = BA because (AB)ᵏ = AᵏBᵏ.
 
-*True by definition.* Rank \#5226. MSC 15A18 (Eigenvalues, singular values, and eigenvectors), 15A42. arXiv math.RA, math.NA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#3043. MSC 15A18 (Eigenvalues, singular values, and eigenvectors), 15A42. arXiv math.RA, math.NA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The spectral radius of a square complex matrix A is the growth rate of its powers, ρ(A) = limₖ→∞ ‖Aᵏ‖¹/ᵏ in any induced matrix norm.
 
@@ -938,7 +938,7 @@
 
 **Remember:** Compressing symmetric A to subspace W restricts Courant–Fischer to subspaces inside W, interlacing eigenvalues.
 
-*True by definition.* Rank \#5303. MSC 15A42 (Inequalities involving eigenvalues and eigenvectors), 15A18. arXiv math.RA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#6797. MSC 15A42 (Inequalities involving eigenvalues and eigenvectors), 15A18. arXiv math.RA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The compression of a real symmetric matrix A to a subspace W sends x in W to the orthogonal projection of Ax onto W. It is the symmetric operator on W with the same quadratic form xᵀAx as A (our own).
 
@@ -956,7 +956,7 @@
 
 **Remember:** Ordering Hermitian matrices by A ≼ B iff B − A ≥ 0 makes congruence preserve order and inversion reverse it.
 
-*True by definition.* Rank \#5380. MSC 15A45 (Miscellaneous inequalities involving matrices), 15B48. arXiv math.RA, math.FA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#4202. MSC 15A45 (Miscellaneous inequalities involving matrices), 15B48. arXiv math.RA, math.FA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For Hermitian matrices A and B of the same size, the Loewner partial order writes A ≼ B (or B ≽ A) when B − A is positive semidefinite.
 
@@ -975,7 +975,7 @@
 
 **Remember:** Partial-sum dominance x ≺ y holds iff x = Dy for doubly stochastic D, tying Hermitian diagonals to eigenvalues.
 
-*True by definition.* Rank \#5453. MSC 15A42 (Inequalities involving eigenvalues and eigenvectors), 15A45. arXiv math.RA, math.CO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#5077. MSC 15A42 (Inequalities involving eigenvalues and eigenvectors), 15A45. arXiv math.RA, math.CO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For real vectors x, y ∈ ℝⁿ sorted decreasingly as x↓, y↓, we say y majorizes x (written x ≺ y) when ∑<sub>i=1</sub><sup>k</sup> xᵢ↓ ≤ ∑<sub>i=1</sub><sup>k</sup> yᵢ↓ for all k &lt; n and ∑<sub>i=1</sub><sup>n</sup> xᵢ = ∑<sub>i=1</sub><sup>n</sup> yᵢ.
 
@@ -994,7 +994,7 @@
 
 **Remember:** The rth compound matrix represents ∧ʳA in wedge bases, turning Cauchy–Binet into ∧ʳ(AB) = (∧ʳA)(∧ʳB).
 
-*True by definition.* Rank \#5527. MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 15A75. arXiv math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5368. MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 15A75. arXiv math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The map ∧ʳA applies A to each factor of a wedge of r vectors. The rth compound matrix of A is the matrix of ∧ʳA in the bases of wedges of basis vectors with increasing indices. Its entries are the r × r minors of A.
 
@@ -1012,7 +1012,7 @@
 
 **Remember:** Defining dual map T\*(f) = f ∘ T makes f ∈ ker(T\*) identical to f vanishing on im(T), the annihilator.
 
-*True by definition.* Rank \#6726. MSC 15A04 (Linear transformations, semilinear transformations). arXiv math.RA. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#4128. MSC 15A04 (Linear transformations, semilinear transformations). arXiv math.RA. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The dual map of T sends a functional f on the target, a linear map to the scalars, to the composite f ∘ T.
 
@@ -1030,7 +1030,7 @@
 
 **Remember:** Defining tr(X) as the derivative of det(I + tX) at t = 0 makes d/dt det(A(t)) = det(A)tr(A⁻¹A′) direct.
 
-*True by definition.* Rank \#6802. MSC 15A15 (Determinants, permanents, traces, other special matrix functions). arXiv math.RA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#5188. MSC 15A15 (Determinants, permanents, traces, other special matrix functions). arXiv math.RA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Define the trace of a square matrix X as the derivative of det(I + tX) at t = 0. This is the first-order change of the determinant at the identity.
 
@@ -1046,7 +1046,7 @@
 
 **Remember:** Symmetric algebra S(V) is the universal free commutative algebra on V, matching polynomials in any basis.
 
-*True by definition.* Rank \#7669. MSC 15A78 (Other algebras built from modules). arXiv math.RA. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#926. MSC 15A78 (Other algebras built from modules). arXiv math.RA. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** The symmetric algebra of V is the free commutative unital algebra on V. This means every linear map from V to a commutative unital algebra extends uniquely to a unital algebra map. The k-th symmetric power of V is its part of total degree k.
 
@@ -1066,7 +1066,7 @@
 
 **Remember:** Placing −c<sub>i</sub> in the last column with a 1-subdiagonal builds a matrix with characteristic and minimal polynomial p.
 
-*True by definition.* Rank \#7754. MSC 15A29 (Inverse problems in linear algebra), 15A18. arXiv math.RA. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#1332. MSC 15A29 (Inverse problems in linear algebra), 15A18. arXiv math.RA. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For a monic polynomial p(x) = xⁿ + c<sub>n−1</sub>x<sup>n−1</sup> + ⋯ + c<sub>0</sub> over any field F, the Frobenius companion matrix C(p) puts 1s on the subdiagonal, −c<sub>0</sub>, …, −c<sub>n−1</sub> down the last column, and 0s elsewhere. Equivalently, it is the matrix of multiplication by x on the quotient space F\[x\]/(p(x)) in the power basis 1, x, …, x<sup>n−1</sup>.
 
@@ -1085,7 +1085,7 @@
 
 **Remember:** Vandermonde's determinant vanishes whenever xᵢ = xⱼ, forcing divisibility by ∏<sub>i&lt;j</sub>(xⱼ − xᵢ) on the nose.
 
-*True by definition.* Rank \#8261. MSC 15A15 (Determinants, permanents, traces, other special matrix functions). arXiv math.RA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1909. MSC 15A15 (Determinants, permanents, traces, other special matrix functions). arXiv math.RA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Vandermonde determinant of x₁, …, xₙ is the determinant of the n × n matrix whose ith row is 1, xᵢ, xᵢ², …, xᵢⁿ⁻¹.
 
@@ -1101,7 +1101,7 @@
 
 **Remember:** Chinese remainder polynomials eᵢ(A) give commuting idempotents summing to I that project onto each primary block.
 
-*True by definition.* Rank \#8340. MSC 15A20 (Diagonalization, Jordan forms), 15A18. arXiv math.RA, math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#4731. MSC 15A20 (Diagonalization, Jordan forms), 15A18. arXiv math.RA, math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Factor the minimal polynomial of A into coprime powers (t − λᵢ)<sup>mᵢ</sup> with distinct λᵢ. The Chinese remainder theorem gives a polynomial eᵢ that is 1 modulo the ith power and 0 modulo every other power. The ith projector is Pᵢ = eᵢ(A).
 
@@ -1117,7 +1117,7 @@
 
 **Remember:** Operator X ↦ AX + XB has eigenvalues λᵢ(A) + μⱼ(B), so AX + XB = C solves uniquely iff A and −B share none.
 
-*True by definition.* Rank \#8419. MSC 15A24 (Matrix equations and identities), 15A69. arXiv math.RA, math.OC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5120. MSC 15A24 (Matrix equations and identities), 15A69. arXiv math.RA, math.OC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Sylvester equation for complex square matrices A (n × n) and B (m × m) is AX + XB = C, viewed as the linear Sylvester operator S(X) = AX + XB on n × m matrices (equivalently (I ⊗ A + Bᵀ ⊗ I)vec(X) = vec(C)).
 
@@ -1136,7 +1136,7 @@
 
 **Remember:** The field of values W(A) = {x\*Ax : ‖x‖ = 1} traps all eigenvalues and is always convex by Toeplitz–Hausdorff.
 
-*True by definition.* Rank \#8500. MSC 15A60 (Norms of matrices, numerical range, applications of functional analysis to matrix theory), 15A18. arXiv math.FA, math.RA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#2999. MSC 15A60 (Norms of matrices, numerical range, applications of functional analysis to matrix theory), 15A18. arXiv math.FA, math.RA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The numerical range (or field of values) of a complex n × n matrix A is the set W(A) = {x\*Ax : x ∈ ℂⁿ, ‖x‖ = 1} of all unit-vector Rayleigh quotients.
 
@@ -1155,7 +1155,7 @@
 
 **Remember:** Viewing \|det A\| as the product of column heights onto prior complements bounds each height by ‖aⱼ‖.
 
-*True by definition.* Rank \#8572. MSC 15A45 (Miscellaneous inequalities involving matrices), 26D15. arXiv math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#4721. MSC 15A45 (Miscellaneous inequalities involving matrices), 26D15. arXiv math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The absolute determinant of a real square matrix is the volume of the slanted box (parallelepiped) spanned by its columns. This volume is the product of heights: the first column's length, then each column's distance from the span of the earlier columns.
 
@@ -1171,7 +1171,7 @@
 
 **Remember:** Hodge star sends each orthonormal k-wedge to its oriented complement, fixing ⋆⋆ = (−1)<sup>k(n−k)</sup> immediately.
 
-*True by definition.* Rank \#9093. MSC 15A75 (Exterior algebra, Grassmann algebras). arXiv math.RA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4872. MSC 15A75 (Exterior algebra, Grassmann algebras). arXiv math.RA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Fix a positive orthonormal basis of an oriented Euclidean space of dimension n. The Hodge star is the linear map that sends a wedge of k basis vectors to the wedge of the others, up to sign. The sign is chosen so that the wedge followed by its image is the unit volume element.
 
@@ -1189,7 +1189,7 @@
 
 **Remember:** With κ(A) = ‖A‖‖A⁻¹‖ in an induced norm, submultiplicativity yields κ(AB) ≤ κ(A)κ(B) in one line.
 
-*True by definition.* Rank \#9889. MSC 15A12 (Conditioning of matrices), 65F35. arXiv math.NA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#1470. MSC 15A12 (Conditioning of matrices), 65F35. arXiv math.NA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For an invertible matrix A and an induced matrix norm, which is submultiplicative, the condition number is κ(A) = ‖A‖ ‖A⁻¹‖.
 
@@ -1205,7 +1205,7 @@
 
 **Remember:** Factoring symmetric A = LDLᵀ equates D's pivots to ratios of leading principal minors for Sylvester's test.
 
-*Rules out counterexamples.* Rank \#9958. MSC 15A23 (Factorization of matrices). arXiv math.RA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#3977. MSC 15A23 (Factorization of matrices). arXiv math.RA. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An LDLᵀ factorization of a real symmetric matrix A is A = LDLᵀ, with D diagonal and L lower triangular with ones on its diagonal. The pivots of A are the diagonal entries of D.
 
@@ -1223,7 +1223,7 @@
 
 **Remember:** A nondegenerate form makes v ↦ b(v, ·) an isomorphism V ≅ V\*, fixing dim(W⊥) = dim V − dim W.
 
-*Rules out counterexamples.* Rank \#11312. MSC 15A63 (Quadratic and bilinear forms, inner products). arXiv math.RA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#2393. MSC 15A63 (Quadratic and bilinear forms, inner products). arXiv math.RA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A symmetric bilinear form b on V is nondegenerate if only the zero vector pairs to zero with every vector. For a subspace W, the orthogonal complement W⊥ is the set of v with b(v,w) = 0 for every w in W.
 
@@ -1239,7 +1239,7 @@
 
 **Remember:** Replacing (+, ×) with (min, +) turns k-th matrix powers of edge costs into cheapest k-step graph walks.
 
-*True by definition.* Rank \#11373. MSC 15A80 (Max-plus and related algebras), 05C38. arXiv math.CO, cs.DS. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#7130. MSC 15A80 (Max-plus and related algebras), 05C38. arXiv math.CO, cs.DS. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In the min-plus semiring, sum means minimum and product means ordinary addition, with ∞ as zero. The cost matrix of a finite directed graph has (i, j) entry the cheapest edge cost from i to j, or ∞ without an edge.
 
@@ -1255,7 +1255,7 @@
 
 **Remember:** Requiring b(x, x) = 0 (not just skew-symmetry) splits off rank-2 hyperbolic planes over every field.
 
-*Rules out counterexamples.* Rank \#12256. MSC 15A63 (Quadratic and bilinear forms, inner products). arXiv math.RA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#2815. MSC 15A63 (Quadratic and bilinear forms, inner products). arXiv math.RA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A bilinear form b is alternating if b(x,x) = 0 for every x, so every vector pairs to zero with itself. This is stronger than skew symmetry, b(x,y) = −b(y,x), when 2 = 0 in the field.
 
@@ -1271,7 +1271,7 @@
 
 **Remember:** Rank as fewest rank-1 terms xᵢyᵢᵀ multiplies termwise on entrywise products, giving rank(A ∘ B) ≤ rank(A)rank(B).
 
-*True by definition.* Rank \#12697. MSC 15A03 (Vector spaces, linear dependence, rank, lineability), 15A69. arXiv math.RA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#7291. MSC 15A03 (Vector spaces, linear dependence, rank, lineability), 15A69. arXiv math.RA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Define the rank of a matrix as the least number of rank-one matrices, each a column times a row, that sum to it.
 
@@ -1287,7 +1287,7 @@
 
 **Remember:** Every commutator \[A, B\] = AB − BA has trace 0, whereas tr(I) = n ≠ 0 in characteristic 0.
 
-*True by definition.* Rank \#12727. MSC 15A27 (Commutativity of matrices), 16S32. arXiv math.RA, math-ph. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8161. MSC 15A27 (Commutativity of matrices), 16S32. arXiv math.RA, math-ph. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The commutator of two operators A and B is \[A, B\] = AB − BA, the difference between applying them in the two orders. On polynomials, let X be multiplication by x and D differentiation; then D(Xf) − X(Df) = f, so DX − XD = I. In the polynomial model of Fock space, X is the creation operator, which raises the degree, and D is the annihilation operator, which lowers it.
 
@@ -1303,7 +1303,7 @@
 
 **Remember:** Writing PSD matrices as Gram matrices ⟨vᵢ, vⱼ⟩ makes their entrywise product the Gram matrix of vᵢ ⊗ wᵢ.
 
-*True by definition.* Rank \#1293. MSC 15B48 (Positive matrices and their generalizations; cones of matrices), 15A63. arXiv math.RA, math.FA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#344. MSC 15B48 (Positive matrices and their generalizations; cones of matrices), 15A63. arXiv math.RA, math.FA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Call a matrix positive semidefinite when it is a Gram matrix, with entries ⟨vᵢ, vⱼ⟩ for some vectors v₁, …, vₙ in an inner product space. This agrees with the usual definition, a Hermitian matrix with nonnegative quadratic form.
 
@@ -1321,7 +1321,7 @@
 
 **Remember:** Strong connectivity of positive entries Aᵢⱼ &gt; 0 guarantees a simple Perron eigenvalue with positive eigenvector.
 
-*Rules out counterexamples.* Rank \#1895. MSC 15B48 (Positive matrices and their generalizations; cones of matrices), 15A18, 93C28. arXiv math.SP, math.RA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#1680. MSC 15B48 (Positive matrices and their generalizations; cones of matrices), 15A18, 93C28. arXiv math.SP, math.RA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** For a nonnegative square matrix A, draw an edge i → j whenever Aᵢⱼ &gt; 0. A is irreducible if this graph is strongly connected, so every vertex reaches every other by a directed path.
 
@@ -1339,7 +1339,7 @@
 
 **Remember:** Every circulant matrix is a polynomial in the cyclic shift P, so the Fourier matrix diagonalizes them all at once.
 
-*True by definition.* Rank \#3292. MSC 15B05 (Toeplitz, Cauchy, and related matrices), 15A18, 11C20. arXiv math.RA, math.NA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#1124. MSC 15B05 (Toeplitz, Cauchy, and related matrices), 15A18, 11C20. arXiv math.RA, math.NA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** An n × n circulant matrix C has each row obtained by cyclically shifting the previous row one step, equivalently C = ∑<sub>k=0</sub><sup>n-1</sup> cₖPᵏ for the cyclic permutation matrix P.
 
@@ -1357,7 +1357,7 @@
 
 **Remember:** Defining sl<sub>n</sub> by tr(X) = 0 makes it closed under \[X, Y\] and forces det(exp(tX)) = exp(t tr X) = 1 into SL<sub>n</sub>.
 
-*True by definition.* Rank \#3358. MSC 15B30 (Matrix Lie algebras), 15A15. arXiv math.RA, math.RT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2617. MSC 15B30 (Matrix Lie algebras), 15A15. arXiv math.RA, math.RT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The special linear Lie algebra sl<sub>n</sub>(F) consists of all n × n matrices X over F with tr(X) = 0, equipped with the commutator bracket \[X, Y\] = XY − YX.
 
@@ -1376,7 +1376,7 @@
 
 **Remember:** Requiring det M = ±1 makes the integer adjugate formula yield an integer inverse, characterizing GL<sub>n</sub>(ℤ).
 
-*True by definition.* Rank \#3985. MSC 15B36 (Matrices of integers), 15A09, 11C20. arXiv math.RA, math.NT. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#3492. MSC 15B36 (Matrices of integers), 15A09, 11C20. arXiv math.RA, math.NT. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A square integer matrix M in M<sub>n</sub>(ℤ) is unimodular if det(M) = +1 or −1.
 
@@ -1395,7 +1395,7 @@
 
 **Remember:** Writing T<sub>n</sub>(f) as compressed multiplication by f(e<sup>iθ</sup>) traps all its eigenvalues in \[ess inf f, ess sup f\].
 
-*True by definition.* Rank \#4772. MSC 15B05 (Toeplitz, Cauchy, and related matrices), 15A18. arXiv math.FA, math.RA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#1202. MSC 15B05 (Toeplitz, Cauchy, and related matrices), 15A18. arXiv math.FA, math.RA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Given a real bounded integrable symbol f on the unit circle with Fourier coefficients c<sub>k</sub>, the n × n Hermitian Toeplitz matrix T<sub>n</sub>(f) has constant diagonals (T<sub>n</sub>(f))<sub>j,k</sub> = c<sub>j−k</sub>. Equivalently, it is the compression of multiplication by f(e<sup>iθ</sup>) to degree-(n − 1) trigonometric polynomials.
 
@@ -1414,7 +1414,7 @@
 
 **Remember:** Splitting out the transient block Q lets N = (I − Q)⁻¹ = ∑Qᵏ directly record expected visits and absorption times.
 
-*True by definition.* Rank \#6201. MSC 15B51 (Stochastic matrices), 15A09, 60J10. arXiv math.PR, math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2185. MSC 15B51 (Stochastic matrices), 15A09, 60J10. arXiv math.PR, math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Ordering transient states before absorbing states puts an absorbing Markov chain's transition matrix in block form P = \[\[Q, R\], \[0, I\]\], where Q is the transient-to-transient substochastic block. Its fundamental matrix is N = (I − Q)⁻¹.
 
@@ -1433,7 +1433,7 @@
 
 **Remember:** Rank-1 reflector H = I − 2vv\* is unitary and involutory by inspection, zeroing whole columns for QR.
 
-*True by definition.* Rank \#6881. MSC 15B10 (Orthogonal matrices), 15A23. arXiv math.NA, math.RA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#3872. MSC 15B10 (Orthogonal matrices), 15A23. arXiv math.NA, math.RA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For a unit vector v ∈ ℂⁿ (or ℝⁿ), the Householder reflection across v⊥ is H = I − 2vv\*, which negates v and fixes every vector orthogonal to v.
 
@@ -1452,7 +1452,7 @@
 
 **Remember:** Having some strictly positive power Aᵐ &gt; 0 rules out competing boundary eigenvalues so Aᵏ/rᵏ converges.
 
-*Rules out counterexamples.* Rank \#6960. MSC 15B48 (Positive matrices and their generalizations; cones of matrices), 15A18. arXiv math.SP, math.RA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#6606. MSC 15B48 (Positive matrices and their generalizations; cones of matrices), 15A18. arXiv math.SP, math.RA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A nonnegative square matrix A is primitive if some power Aᵐ with m ≥ 1 has every entry strictly positive.
 
@@ -1470,7 +1470,7 @@
 
 **Remember:** A symplectic matrix preserves ω and hence its top wedge power ωⁿ, forcing det(M) = 1 automatically.
 
-*True by definition.* Rank \#7038. MSC 15B99 (Special matrices), 53D05, 15A15. arXiv math.SG, math.RA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#873. MSC 15B99 (Special matrices), 53D05, 15A15. arXiv math.SG, math.RA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let ω be a nondegenerate alternating form on a real or complex space of dimension 2n. Nondegenerate means each nonzero v has some w with ω(v, w) ≠ 0. A matrix M is symplectic if ω(Mv, Mw) = ω(v, w) for all v, w.
 
@@ -1488,7 +1488,7 @@
 
 **Remember:** Normalizing row 1 to +1 makes three orthogonal ±1 rows split columns into four equal quarters, forcing 4 \| n.
 
-*True by definition.* Rank \#7830. MSC 15B34 (Boolean and Hadamard matrices), 15A69. arXiv math.CO, math.RA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2578. MSC 15B34 (Boolean and Hadamard matrices), 15A69. arXiv math.CO, math.RA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Hadamard matrix of order n is an n × n matrix with entries in {+1, −1} whose rows are mutually orthogonal (HHᵀ = nI). Negating columns puts it in normalized form with all +1s in row 1 without changing orthogonality.
 
@@ -1507,7 +1507,7 @@
 
 **Remember:** Requiring both A ≥ 0 and A⁻¹ ≥ 0 forbids two nonzeros in any row or column, forcing a positive permutation pattern.
 
-*True by definition.* Rank \#8648. MSC 15B35 (Sign pattern matrices), 15B48. arXiv math.RA, math.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5924. MSC 15B35 (Sign pattern matrices), 15B48. arXiv math.RA, math.CO. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A generalized permutation matrix (monomial matrix) is a square matrix with the same zero–nonzero pattern as a permutation matrix: exactly one nonzero entry in every row and every column.
 
@@ -1526,7 +1526,7 @@
 
 **Remember:** Checking only the n² contiguous minors touching row 1 or col 1 certifies positivity of all C(2n, n) − 1 minors.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9167. MSC 15B48 (Positive matrices and their generalizations; cones of matrices), 15A15. arXiv math.RA, math.CO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#5299. MSC 15B48 (Positive matrices and their generalizations; cones of matrices), 15A15. arXiv math.RA, math.CO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A minor of a matrix is the determinant of the square submatrix on k chosen rows and k chosen columns. A real n × n matrix is totally positive if every minor is positive. The matrix with rows (1, 1) and (1, 2) is totally positive: its five minors are 1, 1, 1, 2 and 1. A minor is initial if its rows are consecutive, its columns are consecutive, and it uses the first row or the first column. Each position is the lower right corner of exactly one initial minor, so there are n² initial minors.
 
@@ -1547,7 +1547,7 @@
 
 **Remember:** A skew-Hermitian matrix A\* = −A becomes Hermitian as iA, forcing imaginary eigenvalues and unitary exp(A).
 
-*True by definition.* Rank \#10023. MSC 15B57 (Hermitian, skew-Hermitian, and related matrices), 15B10. arXiv math.RA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#3592. MSC 15B57 (Hermitian, skew-Hermitian, and related matrices), 15B10. arXiv math.RA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A complex square matrix A is skew-Hermitian (or anti-Hermitian) if its conjugate transpose equals its negative: A\* = −A.
 
@@ -1565,7 +1565,7 @@
 
 **Remember:** Mapping skew-symmetric A to Q = (I − A)(I + A)⁻¹ gives a rational bijection onto rotations without eigenvalue −1.
 
-*True by definition.* Rank \#11430. MSC 15B10 (Orthogonal matrices), 15B57, 51J15. arXiv math.RA, math.MG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1770. MSC 15B10 (Orthogonal matrices), 15B57, 51J15. arXiv math.RA, math.MG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a real skew-symmetric matrix A (Aᵀ = −A), the Cayley transform is Q = (I − A)(I + A)⁻¹ (well-defined since A has purely imaginary eigenvalues, so I + A is invertible).
 
@@ -1584,7 +1584,7 @@
 
 **Remember:** Commuting with the reversal matrix J splits centrosymmetric eigenproblems into two half-size parity blocks.
 
-*True by definition.* Rank \#11734. MSC 15B05 (Toeplitz, Cauchy, and related matrices), 15A18. arXiv math.RA, math.NA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6016. MSC 15B05 (Toeplitz, Cauchy, and related matrices), 15A18. arXiv math.RA, math.NA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let J be the n × n exchange matrix with 1s along the antidiagonal (reversing vector entries). An n × n matrix A is centrosymmetric if it commutes with J: AJ = JA.
 
@@ -1603,7 +1603,7 @@
 
 **Remember:** Entries aᵢⱼ = 1/(xᵢ − yⱼ) give det(A) by poles and zeros, proving every square submatrix is invertible.
 
-*True by definition.* Rank \#12458. MSC 15B05 (Toeplitz, Cauchy, and related matrices), 15A15. arXiv math.RA. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#6620. MSC 15B05 (Toeplitz, Cauchy, and related matrices), 15A15. arXiv math.RA. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For distinct scalars x₁, …, xₘ and distinct scalars y₁, …, yₙ in a field with xᵢ ≠ yⱼ, the Cauchy matrix has entries aᵢⱼ = 1/(xᵢ − yⱼ).
 
@@ -1621,7 +1621,7 @@
 
 **Remember:** Composing \[0, 1\] matrices via (max, min) makes reflexive powers stabilize by step n − 1 to transitive closure.
 
-*True by definition.* Rank \#12500. MSC 15B15 (Fuzzy matrices), 15A80. arXiv math.RA, math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#9701. MSC 15B15 (Fuzzy matrices), 15A80. arXiv math.RA, math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A fuzzy matrix A has entries in \[0, 1\] representing a fuzzy relation, multiplied under the distributive max–min semiring: (A ⊙ B)<sub>ij</sub> = max<sub>k</sub> min(A<sub>ik</sub>, B<sub>kj</sub>). It is reflexive if A<sub>ii</sub> = 1 for all i.
 
@@ -1640,7 +1640,7 @@
 
 **Remember:** Replacing (+, ×) with (OR, AND) makes matrix multiplication of adjacency matrices compute relation composition.
 
-*True by definition.* Rank \#12850. MSC 15B34 (Boolean and Hadamard matrices), 16Y60. arXiv math.RA, math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8281. MSC 15B34 (Boolean and Hadamard matrices), 16Y60. arXiv math.RA, math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Record a relation R between finite sets by its matrix of truth values, with 1 where i R j. Compute in the Boolean semiring, where sum is OR and product is AND, so 1 + 1 = 1.
 
@@ -1656,7 +1656,7 @@
 
 **Remember:** Generating Cl(V, Q) universally with v² = Q(v)1 extends v ↦ −v to an involution splitting even and odd parts.
 
-*True by definition.* Rank \#2775. MSC 15A66 (Clifford algebras, spinors), 16S10. arXiv math.RA. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#827. MSC 15A66 (Clifford algebras, spinors), 16S10. arXiv math.RA. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The Clifford algebra of a quadratic form Q on V is the unital algebra generated by V with v² = Q(v)1. It is universal for this rule, so every linear map f into a unital algebra with f(v)² = Q(v)1 extends uniquely to a unital algebra map.
 
@@ -1672,7 +1672,7 @@
 
 **Remember:** Summing singular values ‖A‖\_\* = ∑ σᵢ(A) gives the convex envelope of rank on the spectral unit ball.
 
-*True by definition.* Rank \#4212. MSC 15A60 (Norms of matrices, numerical range, applications of functional analysis to matrix theory), 15A83. arXiv math.OC, math.NA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#4011. MSC 15A60 (Norms of matrices, numerical range, applications of functional analysis to matrix theory), 15A83. arXiv math.OC, math.NA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The nuclear norm (or trace norm) of a matrix A is the sum of its singular values, ‖A‖\_\* = ∑ᵢ σᵢ(A) = tr((A\*A)¹/²), the Schatten 1-norm.
 
@@ -1691,7 +1691,7 @@
 
 **Remember:** Viewing a product-preserving linear map φ on M<sub>n</sub>(k) as a twisted module action on k<sup>n</sup> forces φ(X) = SXS⁻¹.
 
-*Makes the theorem clean to state or prove.* Rank \#5043. MSC 15A86 (Linear preserver problems), 15A04. arXiv math.RA. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#9124. MSC 15A86 (Linear preserver problems), 15A04. arXiv math.RA. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For a linear preserver φ: M<sub>n</sub>(k) → M<sub>n</sub>(k) that is a k-algebra automorphism (preserving matrix multiplication and identity), the twisted module V\_φ is the vector space kⁿ with M<sub>n</sub>(k) acting via X · v = φ(X)v.
 
@@ -1710,7 +1710,7 @@
 
 **Remember:** Packing E and B into one Clifford bivector F collapses all four Maxwell equations into the single law ∇F = J.
 
-*Makes the theorem clean to state or prove.* Rank \#7288. MSC 15A67 (Applications of Clifford algebras to physics, etc.), 15A66. arXiv math-ph, math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#6976. MSC 15A67 (Applications of Clifford algebras to physics, etc.), 15A66. arXiv math-ph, math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Spacetime algebra is the real Clifford algebra Cl<sub>1,3</sub>(ℝ) generated by orthogonal spacetime basis vectors γ<sub>0</sub>, γ<sub>1</sub>, γ<sub>2</sub>, γ<sub>3</sub> with γ<sub>0</sub>² = 1 and γ<sub>k</sub>² = −1, pseudoscalar I = γ<sub>0</sub>γ<sub>1</sub>γ<sub>2</sub>γ<sub>3</sub>, and vector derivative ∇ = γ<sup>μ∂\_μ</sup>. In it, the electric and magnetic fields combine into a single bivector F = E + IcB, and charge–current density is a single vector J.
 
@@ -1729,7 +1729,7 @@
 
 **Remember:** Splitting x = s + n with sn = ns, n nilpotent, and s diagonalizable over an extension works on any perfect field.
 
-*Makes the theorem clean to state or prove.* Rank \#9419. MSC 15A20 (Diagonalization, Jordan forms). arXiv math.RA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#7284. MSC 15A20 (Diagonalization, Jordan forms). arXiv math.RA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A linear map is potentially diagonalizable if it is diagonalizable after some field extension. A Jordan–Chevalley decomposition of x is x = s + n, where s and n commute, n is nilpotent and s is potentially diagonalizable. A polynomial is separable if it has no repeated root in any field extension.
 
@@ -1745,7 +1745,7 @@
 
 **Remember:** Reading pf(A) off the top wedge power ωⁿ/n! makes congruence scale ωⁿ by det(B), giving pf(BABᵀ) = det(B)pf(A).
 
-*True by definition.* Rank \#9490. MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 15A75. arXiv math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2444. MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 15A75. arXiv math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a skew-symmetric 2n × 2n matrix A over a field of characteristic zero, form the bivector ω = ∑ᵢ&lt;ⱼ aᵢⱼ eᵢ ∧ eⱼ. The Pfaffian pf(A) is the coefficient of e₁ ∧ ⋯ ∧ e₂ₙ in ωⁿ/n!, where ωⁿ is the wedge of n copies of ω.
 
@@ -1761,7 +1761,7 @@
 
 **Remember:** Taking limits of rank ≤ r tensors defines border rank, closing the set so nearest approximations always exist.
 
-*Rules out counterexamples.* Rank \#10577. MSC 15A69 (Multilinear algebra, tensor calculus), 15A60. arXiv math.NA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#11856. MSC 15A69 (Multilinear algebra, tensor calculus), 15A60. arXiv math.NA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The rank of a tensor in a finite-dimensional real tensor product is the fewest products of vectors that sum to it. Its border rank is the least r such that it is a limit of tensors of rank at most r.
 
@@ -1779,7 +1779,7 @@
 
 **Remember:** Requiring det A(x) to be a nonzero constant makes Cramer's adjugate give a polynomial inverse without poles.
 
-*True by definition.* Rank \#10654. MSC 15A54 (Matrices over function rings in one or more variables), 15A21. arXiv math.RA, math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#11257. MSC 15A54 (Matrices over function rings in one or more variables), 15A21. arXiv math.RA, math.AC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A square polynomial matrix A(x) over a field F is unimodular if its determinant det A(x) is a nonzero constant in F× rather than a nonconstant polynomial.
 
@@ -1798,7 +1798,7 @@
 
 **Remember:** Defining PSD Schur complement S by x\*Sx = min<sub>y</sub> q(x, y) makes S concave as an infimum of linear forms.
 
-*True by definition.* Rank \#10982. MSC 15A39 (Linear inequalities of matrices), 15A45. arXiv math.FA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#8579. MSC 15A39 (Linear inequalities of matrices), 15A45. arXiv math.FA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a positive semidefinite Hermitian matrix M in two fixed blocks, write q(x,y) for its quadratic form. Its Schur complement onto the first block is the Hermitian matrix S satisfying x∗Sx = minᵧ q(x,y) for every x.
 
@@ -1816,7 +1816,7 @@
 
 **Remember:** Mapping GL(n, K) into abelianized K\*/\[K\*, K\*\] lets a row-invariant determinant and SL(n, ℍ) exist.
 
-*Makes the theorem clean to state or prove.* Rank \#11034. MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 19B99. arXiv math.RA, math.KT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#9763. MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 19B99. arXiv math.RA, math.KT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a division ring K, the Dieudonné determinant is a homomorphism from GL(n, K) to K\*/\[K\*, K\*\], the multiplicative group made commutative. Adding a left multiple of one row to another keeps its value, and left-scaling a row by a multiplies it by the class of a.
 
@@ -1834,7 +1834,7 @@
 
 **Remember:** Inverting A on stable im(Aᵏ) and zeroing ker(Aᵏ) makes the Drazin inverse commute with any matrix commuting with A.
 
-*True by definition.* Rank \#11587. MSC 15A09 (Theory of matrix inversion and generalized inverses), 15A27. arXiv math.RA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#11496. MSC 15A09 (Theory of matrix inversion and generalized inverses), 15A27. arXiv math.RA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Take k so large that the image and kernel of Aᵏ stop changing, so the space splits as that image plus that kernel. The Drazin inverse D inverts A on the image of Aᵏ and is zero on the kernel of Aᵏ.
 
@@ -1850,7 +1850,7 @@
 
 **Remember:** A pencil A − λB with det(A − λB) ≢ 0 has finitely many generalized eigenvalues (including ∞) without inverting B.
 
-*Makes the theorem clean to state or prove.* Rank \#11870. MSC 15A22 (Matrix pencils), 15A18. arXiv math.RA, math.NA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#7155. MSC 15A22 (Matrix pencils), 15A18. arXiv math.RA, math.NA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A linear matrix pencil is a family P(λ) = A − λB of equal-size square matrices; it is regular if det(A − λB) is not the zero polynomial, and its generalized eigenvalues are roots of det(A − λB) = 0 (plus ∞ when B is singular).
 
@@ -1869,7 +1869,7 @@
 
 **Remember:** Averaging tensor products over all permutations turns the inner product of symmetrized tensors into perm(⟨uᵢ, wⱼ⟩).
 
-*True by definition.* Rank \#13062. MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 15A69. arXiv math.RA, math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#9522. MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 15A69. arXiv math.RA, math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The symmetrized tensor of m vectors is the sum of their tensor products in all m! orders, divided by √(m!). The permanent is the determinant without signs, the sum over permutations σ of ∏ᵢ aᵢσ(i).
 
@@ -1887,7 +1887,7 @@
 
 **Remember:** Defining Lie(G) = {X : exp(tX) ∈ G for all t} turns group equations into linear ones at t = 0.
 
-*True by definition.* Rank \#1118. MSC 15B30 (Matrix Lie algebras), 15A16. arXiv math.RT, math.RA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#2680. MSC 15B30 (Matrix Lie algebras), 15A16. arXiv math.RT, math.RA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a closed subgroup G ⊂ GL(n, ℂ), its matrix Lie algebra is Lie(G) = {X ∈ Mₙ(ℂ) : exp(tX) ∈ G for all t ∈ ℝ}, equipped with the commutator bracket \[X, Y\] = XY − YX.
 
@@ -1906,7 +1906,7 @@
 
 **Remember:** Density proportional to exp(−a tr(M²)) is basis-invariant, forcing Haar eigenvectors independent of eigenvalues.
 
-*True by definition.* Rank \#6444. MSC 15B52 (Random matrices (algebraic aspects)), 15A18. arXiv math.PR, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#10116. MSC 15B52 (Random matrices (algebraic aspects)), 15A18. arXiv math.PR, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Gaussian orthogonal (GOE) and unitary (GUE) ensembles define probability densities proportional to exp(−a tr(M²)) on real symmetric or complex Hermitian n × n matrices M (equivalently independent Gaussian entries up to symmetry).
 
@@ -1925,7 +1925,7 @@
 
 **Remember:** Stacking Φ(E<sub>ij</sub>) into the PSD Choi matrix makes its rank equal the fewest Kraus terms X ↦ VXV\* summing to Φ.
 
-*True by definition.* Rank \#8088. MSC 15B48 (Positive matrices and their generalizations; cones of matrices), 15A03. arXiv math.OA, quant-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#10495. MSC 15B48 (Positive matrices and their generalizations; cones of matrices), 15A03. arXiv math.OA, quant-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Choi matrix of a linear map Φ between complex matrix algebras is the block matrix whose (i, j) block is Φ(Eᵢⱼ). Here Eᵢⱼ is the matrix with a single 1 in position (i, j). A Kraus term is a map X ↦ VXV∗ for a fixed matrix V.
 
@@ -1943,7 +1943,7 @@
 
 **Remember:** Sampling U(n) by Haar measure puts eigenvalues on the circle with Vandermonde-squared phase repulsion.
 
-*True by definition.* Rank \#8892. MSC 15B52 (Random matrices (algebraic aspects)), 15B10. arXiv math.PR, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#10144. MSC 15B52 (Random matrices (algebraic aspects)), 15B10. arXiv math.PR, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Dyson's Circular Unitary Ensemble CUE(n) is the unitary group U(n) equipped with its unique normalized left- and right-invariant Haar probability measure (with COE(n) and CSE(n) induced on symmetric and self-dual unitary matrices).
 
@@ -1962,7 +1962,7 @@
 
 **Remember:** Replacing each quaternion by a 2 × 2 complex block gives quaternionic matrices a multiplicative determinant.
 
-*Makes the theorem clean to state or prove.* Rank \#9564. MSC 15B33 (Matrices over special rings (quaternions, finite fields, etc.)), 15A15, 47S05. arXiv math.RA, math.FA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#9123. MSC 15B33 (Matrices over special rings (quaternions, finite fields, etc.)), 15A15, 47S05. arXiv math.RA, math.FA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Writing an n × n quaternionic matrix Q = A + Bj with complex blocks A and B, its complex adjoint representation is the 2n × 2n complex matrix Ψ(Q) = \[\[A, B\], \[−B̄, Ā\]\]. The Study determinant of Q is det<sub>S</sub>(Q) = det(Ψ(Q)).
 
@@ -1981,7 +1981,7 @@
 
 **Remember:** All minors positive makes every exterior power ∧ᵏA strictly positive, so Perron–Frobenius separates every λₖ.
 
-*True by definition.* Rank \#11094. MSC 15B48 (Positive matrices and their generalizations; cones of matrices), 15A18. arXiv math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#12485. MSC 15B48 (Positive matrices and their generalizations; cones of matrices), 15A18. arXiv math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A real n × n matrix is totally positive when every minor is strictly positive. Equivalently, every exterior power of it has strictly positive entries in the increasing wedge basis, so Perron–Frobenius applies to each one.
 
@@ -1997,7 +1997,7 @@
 
 **Remember:** Writing an M-matrix as sI − B with B ≥ 0 and s &gt; ρ(B) makes its inverse a convergent nonnegative series.
 
-*Rules out counterexamples.* Rank \#11933. MSC 15B48 (Positive matrices and their generalizations; cones of matrices), 15A09. arXiv math.RA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#4950. MSC 15B48 (Positive matrices and their generalizations; cones of matrices), 15A09. arXiv math.RA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A nonsingular M-matrix is a matrix sI − B with B entrywise nonnegative and s larger than the spectral radius of B. The spectral radius is the largest modulus of an eigenvalue.
 
@@ -2015,7 +2015,7 @@
 
 **Remember:** Recursive Schur complements \|A\|ᵢⱼ = aᵢⱼ − rB⁻¹c invert noncommutative matrices directly via (A⁻¹)ᵢⱼ = \|A\|ⱼᵢ⁻¹.
 
-*True by definition.* Rank \#12269. MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 15B33, 15A09. arXiv math.RA. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#11392. MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 15B33, 15A09. arXiv math.RA. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Let A be a square matrix over a unital ring. Delete row i and column j to get B, and let r and c be the rest of row i and column j. When B is invertible, the quasideterminant is \|A\|ᵢⱼ = aᵢⱼ − rB⁻¹c, the Schur complement of B.
 

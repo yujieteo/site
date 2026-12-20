@@ -2,7 +2,7 @@
 
 **Remember:** Encoding −k as 2<sup>n</sup> − k gives one unique zero and lets one unsigned adder compute signed sums identically.
 
-*True by definition.* Rank \#1010. MSC 68M07 (Mathematical problems of computer architecture). arXiv cs.AR. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#1930. MSC 68M07 (Mathematical problems of computer architecture). arXiv cs.AR. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In n-bit two's complement, nonnegative integers 0 to 2<sup>n−1</sup> − 1 use their ordinary binary encoding, while a negative integer −k is encoded as the bit pattern of 2<sup>n</sup> − k (equivalently, bitwise complement plus one). Every bit string thus represents a unique residue modulo 2<sup>n</sup>.
 
@@ -20,7 +20,7 @@
 
 **Remember:** Restricting control flow to sequence, selection, and iteration keeps full computability without arbitrary gotos.
 
-*True by definition.* Rank \#2661. MSC 68N01 (General topics in the theory of software), 68N15. arXiv cs.PL, cs.SE. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#3440. MSC 68N01 (General topics in the theory of software), 68N15. arXiv cs.PL, cs.SE. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A structured control-flow program is built inductively from elementary statements using only three single-entry, single-exit combinators: sequence, conditional selection (if–then–else), and iteration (while loop).
 
@@ -38,7 +38,7 @@
 
 **Remember:** Modeling any comparison sort as a binary tree with ≥ n! leaves forces height ≥ ⌈log₂(n!)⌉ = Ω(n log n).
 
-*Makes the theorem clean to state or prove.* Rank \#548. MSC 68P10 (Searching and sorting), 68Q17. arXiv cs.DS. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#2229. MSC 68P10 (Searching and sorting), 68Q17. arXiv cs.DS. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A comparison sort accesses input elements solely through pairwise order comparisons a ≤ b, so its execution on n distinct keys corresponds to a binary decision tree whose leaves output the sorted permutations.
 
@@ -56,7 +56,7 @@
 
 **Remember:** Equal black-heights with no adjacent red nodes keep longest paths within 2× shortest, capping height at O(log n).
 
-*Rules out counterexamples.* Rank \#1522. MSC 68P05 (Data structures). arXiv cs.DS. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#2379. MSC 68P05 (Data structures). arXiv cs.DS. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A red–black tree colors every node of a binary search tree red or black so that no red node has a red child and every root-to-leaf path contains the same number bh of black nodes.
 
@@ -74,7 +74,7 @@
 
 **Remember:** Forbidding any codeword from starting another places codewords at tree leaves, yielding Kraft's inequality.
 
-*Rules out counterexamples.* Rank \#2028. MSC 68P30 (Coding and information theory (compaction, compression, models of communication, encoding schemes, etc.) (aspects in computer science)), 94A29. arXiv cs.IT, cs.DS. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#1311. MSC 68P30 (Coding and information theory (compaction, compression, models of communication, encoding schemes, etc.) (aspects in computer science)), 94A29. arXiv cs.IT, cs.DS. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A prefix code over a D-letter alphabet is a set of codewords in which no codeword is a prefix of any other codeword. Equivalently, codewords sit strictly at the leaves of a D-ary rooted tree.
 
@@ -93,7 +93,7 @@
 
 **Remember:** Transposing document-to-word tables into term posting lists turns corpus search into merging only matching lists.
 
-*True by definition.* Rank \#3664. MSC 68P20 (Information storage and retrieval of data). arXiv cs.IR, cs.DB. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#3894. MSC 68P20 (Information storage and retrieval of data). arXiv cs.IR, cs.DB. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** An inverted index reverses the forward document-to-terms relation by mapping each distinct term in a vocabulary to a sorted posting list of the documents (and optionally positions) containing that term.
 
@@ -111,7 +111,7 @@
 
 **Remember:** Hanging the smaller tree under the larger doubles subtree size at every step, capping depth at log₂ n.
 
-*Rules out counterexamples.* Rank \#8120. MSC 68P05 (Data structures). arXiv cs.DS. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*Rules out counterexamples.* Rank \#5307. MSC 68P05 (Data structures). arXiv cs.DS. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Union by size stores each set as a rooted tree. It unites two sets by hanging the root of the smaller tree below the root of the larger tree. On a tie, either root may go below the other.
 
@@ -127,7 +127,7 @@
 
 **Remember:** Encoding Turing machines as input strings lets one universal machine simulate all others and diagonalize halting.
 
-*Makes the theorem clean to state or prove.* Rank \#54. MSC 68Q04 (Classical models of computation (Turing machines, etc.)), 03D10. arXiv cs.LO, cs.CC. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#194. MSC 68Q04 (Classical models of computation (Turing machines, etc.)), 03D10. arXiv cs.LO, cs.CC. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A universal Turing machine takes a string encoding ⟨M⟩ of any Turing machine M together with an input w, and simulates M running on w step by step. Programs and data therefore live in the same alphabet of finite strings.
 
@@ -146,7 +146,7 @@
 
 **Remember:** Giving every state one outgoing transition per letter lets flipping accepting states complement the language.
 
-*True by definition.* Rank \#8142. MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1817. MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A complete deterministic finite automaton has exactly one next state for each state and letter. So each word has exactly one run from the start state. The automaton accepts the word when that run ends in an accepting state.
 
@@ -164,7 +164,7 @@
 
 **Remember:** Contracting each maximal mutually reachable component into one vertex turns any digraph into a DAG.
 
-*True by definition.* Rank \#387. MSC 68R10 (Graph theory (including graph drawing) in computer science), 05C20. arXiv cs.DM, cs.DS. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#1532. MSC 68R10 (Graph theory (including graph drawing) in computer science), 05C20. arXiv cs.DM, cs.DS. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A strongly connected component of a directed graph is a maximal set of vertices with paths both ways between any two. The condensation merges each strongly connected component into one vertex. It keeps an edge from one component to a different one when some original edge goes that way.
 
@@ -180,7 +180,7 @@
 
 **Remember:** Forbidding negative edge lengths guarantees the smallest unfinished tentative distance can never decrease.
 
-*Rules out counterexamples.* Rank \#1025. MSC 68R10 (Graph theory (including graph drawing) in computer science), 05C85. arXiv cs.DS. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#534. MSC 68R10 (Graph theory (including graph drawing) in computer science), 05C85. arXiv cs.DS. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Edge lengths in a finite directed graph are nonnegative if every length is zero or more. Dijkstra’s algorithm keeps a tentative distance for each vertex, the length of the shortest path from the source found so far. It repeatedly finishes the unfinished vertex with the smallest tentative distance.
 
@@ -198,7 +198,7 @@
 
 **Remember:** Appending a projective coordinate turns translations, rotations, and perspective projections into matrix products.
 
-*True by definition.* Rank \#398. MSC 68U05 (Computer graphics; computational geometry (digital and algorithmic aspects)), 51N15, 97G80. arXiv cs.GR, cs.CG. Level 1: early undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#151. MSC 68U05 (Computer graphics; computational geometry (digital and algorithmic aspects)), 51N15, 97G80. arXiv cs.GR, cs.CG. Level 1: early undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Homogeneous coordinates represent a point (x<sub>1</sub>, …, x<sub>d</sub>) in ℝ<sup>d</sup> by any nonzero scalar multiple of (x<sub>1</sub>, …, x<sub>d</sub>, 1) in ℝ<sup>(d+1)</sup>, identifying points at infinity with last coordinate zero.
 
@@ -216,7 +216,7 @@
 
 **Remember:** Modeling rounding as fl(x∘y) = (x∘y)(1+δ) with \|δ\| ≤ u turns bit-level floats into clean backward error bounds.
 
-*Makes the theorem clean to state or prove.* Rank \#1539. MSC 68U01 (General topics in computing methodologies), 65G50. arXiv cs.NA, math.NA. Level 1: early undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#2585. MSC 68U01 (General topics in computing methodologies), 65G50. arXiv cs.NA, math.NA. Level 1: early undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Unit roundoff u (formal machine epsilon) is the tight upper bound on relative rounding error for a floating-point system: absent overflow or underflow, every basic operation satisfies fl(x ∘ y) = (x ∘ y)(1 + δ) with \|δ\| ≤ u.
 
@@ -234,7 +234,7 @@
 
 **Remember:** Counting minimum single-character edits defines a true string metric computed in O(mn) time by prefix DP.
 
-*True by definition.* Rank \#2682. MSC 68U15 (Computing methodologies for text processing; mathematical typography), 68W32, 97C50. arXiv cs.DS, cs.CL. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#2446. MSC 68U15 (Computing methodologies for text processing; mathematical typography), 68W32, 97C50. arXiv cs.DS, cs.CL. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Levenshtein distance between two strings is the minimum number of single-character insertions, deletions, or substitutions needed to transform one string into the other.
 
@@ -252,7 +252,7 @@
 
 **Remember:** Storing origin-to-(x,y) prefix sums lets inclusion–exclusion compute any rectangular region sum in four lookups.
 
-*True by definition.* Rank \#6211. MSC 68U10 (Computing methodologies for image processing), 68U05. arXiv cs.CV, cs.GR. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#5351. MSC 68U10 (Computing methodologies for image processing), 68U05. arXiv cs.CV, cs.GR. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A summed-area table (integral image) I(x,y) stores the sum of all pixel intensities in the axis-aligned rectangle from the origin (0,0) to (x,y).
 
@@ -270,7 +270,7 @@
 
 **Remember:** Embedding documents as L²-normalized term vectors makes length-invariant text retrieval a simple dot product.
 
-*Makes the theorem clean to state or prove.* Rank \#7164. MSC 68U35 (Computing methodologies for information systems (hypertext navigation, interfaces, decision support, etc.)), 68T50. arXiv cs.IR, cs.CL. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#4972. MSC 68U35 (Computing methodologies for information systems (hypertext navigation, interfaces, decision support, etc.)), 68T50. arXiv cs.IR, cs.CL. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The vector space model represents each document and query as a sparse vector in ℝ<sup>V</sup> indexed by vocabulary terms (typically weighted by TF–IDF), scoring relevance by cosine similarity ⟨d, q⟩ / (‖d‖‖q‖).
 
@@ -288,7 +288,7 @@
 
 **Remember:** Dropping constant factors and small terms via f = O(g) makes complexity bounds machine-independent.
 
-*True by definition.* Rank \#77. MSC 68W40 (Analysis of algorithms), 68Q25. arXiv cs.DS, cs.CC. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#972. MSC 68W40 (Analysis of algorithms), 68Q25. arXiv cs.DS, cs.CC. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A nonnegative function f(n) is O(g(n)) if there exist constants c &gt; 0 and n<sub>0</sub> such that f(n) ≤ c·g(n) for all n ≥ n<sub>0</sub>. This quotients out constant speedups and small-input overhead, keeping only the asymptotic growth rate.
 
@@ -307,7 +307,7 @@
 
 **Remember:** Structuring states so optimal answers contain optimal subproblems turns exponential search into polynomial DP.
 
-*True by definition.* Rank \#568. MSC 68W01 (General topics in the theory of algorithms), 90C39. arXiv cs.DS. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#910. MSC 68W01 (General topics in the theory of algorithms), 90C39. arXiv cs.DS. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** An optimization problem has optimal substructure when an optimal solution to any instance can be constructed directly from optimal solutions to strictly smaller subproblems.
 
@@ -325,7 +325,7 @@
 
 **Remember:** A predicate preserved by every iteration reduces loop correctness to base case, step, and exit condition.
 
-*True by definition.* Rank \#746. MSC 68W01 (General topics in the theory of algorithms), 68Q60, 97P50. arXiv cs.DS, cs.LO. Level 1: early undergraduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#1943. MSC 68W01 (General topics in the theory of algorithms), 68Q60, 97P50. arXiv cs.DS, cs.LO. Level 1: early undergraduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A loop invariant is a logical predicate over program state that holds immediately before loop entry and is preserved by every execution of the loop body.
 
@@ -343,7 +343,7 @@
 
 **Remember:** Comparing combine cost f(n) with leaf count n^(log<sub>b</sub> a) reveals immediately which recursion level dominates T(n).
 
-*True by definition.* Rank \#1044. MSC 68W40 (Analysis of algorithms), 68W01, 39A60. arXiv cs.DS. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#793. MSC 68W40 (Analysis of algorithms), 68W01, 39A60. arXiv cs.DS. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a divide-and-conquer recurrence T(n) = a T(n/b) + f(n) with a ≥ 1, b &gt; 1, the critical exponent c<sub>crit</sub> = log<sub>b</sub> a measures the polynomial growth rate of the number of recursion-tree leaves.
 
@@ -361,7 +361,7 @@
 
 **Remember:** Requiring one global interleaving respecting each processor's program order simplifies shared-memory correctness.
 
-*Makes the theorem clean to state or prove.* Rank \#2867. MSC 68M07 (Mathematical problems of computer architecture), 68M14. arXiv cs.DC, cs.AR. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#5508. MSC 68M07 (Mathematical problems of computer architecture), 68M14. arXiv cs.DC, cs.AR. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A multiprocessor execution is sequentially consistent if its outcome equals that of some single global total order of all memory operations in which each processor's operations appear in its own program order.
 
@@ -379,7 +379,7 @@
 
 **Remember:** Hashing keys and m servers onto one ring ensures adding or removing a server only moves its n/m arc keys.
 
-*True by definition.* Rank \#2890. MSC 68M11 (Internet topics), 68P05. arXiv cs.DC, cs.DS. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4180. MSC 68M11 (Internet topics), 68P05. arXiv cs.DC, cs.DS. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Consistent hashing maps both data keys and storage servers onto the same circular hash space, assigning each key to the first server encountered clockwise from its hash value.
 
@@ -397,7 +397,7 @@
 
 **Remember:** Encoding bits as carry-generate and carry-propagate pairs turns addition into an associative O(log n) prefix scan.
 
-*True by definition.* Rank \#4755. MSC 68M07 (Mathematical problems of computer architecture), 68Q06. arXiv cs.AR, cs.CC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5978. MSC 68M07 (Mathematical problems of computer architecture), 68Q06. arXiv cs.AR, cs.CC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A carry-lookahead adder assigns each bit position i a generate bit g<sub>i</sub> = a<sub>i</sub> ∧ b<sub>i</sub> (always creates a carry) and a propagate bit p<sub>i</sub> = a<sub>i</sub> ⊕ b<sub>i</sub> (passes an incoming carry through). Block carry behavior combines adjacent pairs via (G, P) = (g<sub>2</sub> ∨ (p<sub>2</sub> ∧ g<sub>1</sub>), p<sub>2</sub> ∧ p<sub>1</sub>).
 
@@ -415,7 +415,7 @@
 
 **Remember:** Flushing markers along FIFO links splits pre- and post-snapshot messages so recorded states form a consistent cut.
 
-*True by definition.* Rank \#4787. MSC 68M14 (Distributed systems), 68W15. arXiv cs.DC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#6684. MSC 68M14 (Distributed systems), 68W15. arXiv cs.DC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In the Chandy–Lamport snapshot protocol over FIFO channels, a process records its local state upon seeing the first marker, sends markers on all outgoing links, and logs incoming messages on each other link until a marker arrives there.
 
@@ -433,7 +433,7 @@
 
 **Remember:** Growing rates linearly and shrinking them by a common factor drives competing flows strictly to equal shares.
 
-*True by definition.* Rank \#5644. MSC 68M12 (Network protocols), 68M20. arXiv cs.NI. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7120. MSC 68M12 (Network protocols), 68M20. arXiv cs.NI. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An additive-increase/multiplicative-decrease (AIMD) control law updates each flow's rate x<sub>i</sub> by x<sub>i</sub> ← x<sub>i</sub> + α when the link is underutilized and x<sub>i</sub> ← β x<sub>i</sub> (with 0 &lt; β &lt; 1) whenever congestion is signaled.
 
@@ -451,7 +451,7 @@
 
 **Remember:** Enforcing no-read-up and no-write-down over security labels makes confidentiality hold inductively on all runs.
 
-*True by definition.* Rank \#6411. MSC 68M25 (Computer security). arXiv cs.CR. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#5950. MSC 68M25 (Computer security). arXiv cs.CR. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Bell–LaPadula state-machine model assigns every subject a clearance and every object a security classification from a lattice, enforcing the simple security property (no read up) and the \*-property (no write down).
 
@@ -469,7 +469,7 @@
 
 **Remember:** Taking the minimum edge capacity across equal vertex halves immediately bounds worst-case all-to-all throughput.
 
-*Makes the theorem clean to state or prove.* Rank \#7370. MSC 68M10 (Network design and communication in computer systems), 68R10. arXiv cs.NI, cs.DC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#8405. MSC 68M10 (Network design and communication in computer systems), 68R10. arXiv cs.NI, cs.DC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The bisection bandwidth BB(G) of a network graph G = (V, E, w) is the minimum total capacity of edges crossing between a subset S ⊂ V of size \|V\|/2 and its complement V \\ S. A topology has full bisection bandwidth when BB(G) ≥ \|V\|/2.
 
@@ -487,7 +487,7 @@
 
 **Remember:** Setting static priorities inversely to period is optimal and meets all deadlines up to utilization n(2<sup>1/n</sup> − 1).
 
-*True by definition.* Rank \#7408. MSC 68M20 (Performance evaluation, queueing, and scheduling in the context of computer systems), 68W40. arXiv cs.OS, cs.PF. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#6039. MSC 68M20 (Performance evaluation, queueing, and scheduling in the context of computer systems), 68W40. arXiv cs.OS, cs.PF. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Rate-monotonic scheduling assigns every periodic real-time task a fixed preemptive priority strictly decreasing with its period T<sub>i</sub>: shorter-period tasks always preempt longer-period ones.
 
@@ -505,7 +505,7 @@
 
 **Remember:** Coupling hub and authority sums via h = Aa and a = Aᵀh turns link ranking into principal eigenvectors of AᵀA.
 
-*True by definition.* Rank \#9774. MSC 68M11 (Internet topics), 68P20. arXiv cs.IR, cs.SI. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#6621. MSC 68M11 (Internet topics), 68P20. arXiv cs.IR, cs.SI. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** In Kleinberg's HITS model, each web page carries an authority score proportional to the sum of hub scores of pages linking to it (a = A<sup>T</sup> h) and a hub score proportional to the sum of authority scores of pages it links to (h = A a), where A is the link adjacency matrix.
 
@@ -523,7 +523,7 @@
 
 **Remember:** Aligning transmissions to discrete slots halves the collision window and doubles peak throughput to 1/e.
 
-*Rules out counterexamples.* Rank \#10333. MSC 68M12 (Network protocols), 68M18. arXiv cs.NI. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#6679. MSC 68M12 (Network protocols), 68M18. arXiv cs.NI. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In Pure ALOHA, stations transmit fixed-length packets at arbitrary times so any overlap within a two-packet window destroys both frames. Slotted ALOHA restricts transmissions to begin only at synchronized slot boundaries of length one packet.
 
@@ -541,7 +541,7 @@
 
 **Remember:** Connecting nodes within unit Euclidean distance caps every neighborhood's independent set at five by packing.
 
-*True by definition.* Rank \#10356. MSC 68M18 (Wireless sensor networks as related to computer science), 05C62. arXiv cs.CG, cs.NI. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#4861. MSC 68M18 (Wireless sensor networks as related to computer science), 05C62. arXiv cs.CG, cs.NI. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A unit disk graph is the intersection graph of equal-radius disks in the Euclidean plane: vertices represent points in ℝ<sup>2</sup>, with an edge between two vertices whenever their Euclidean distance is at most a fixed unit threshold.
 
@@ -559,7 +559,7 @@
 
 **Remember:** Making read and write vote thresholds sum above total weight guarantees every read sees the latest write.
 
-*Rules out counterexamples.* Rank \#10814. MSC 68M14 (Distributed systems), 68M12. arXiv cs.DC. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#9292. MSC 68M14 (Distributed systems), 68M12. arXiv cs.DC. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Each replica of a data item has a fixed positive vote weight. A read quorum or a write quorum is a group of replicas whose total weight reaches the threshold of that operation. The read threshold plus the write threshold must exceed the total weight of all replicas.
 
@@ -577,7 +577,7 @@
 
 **Remember:** Keeping edge pq iff its diametral disk is empty builds a connected planar subgraph locally from 1-hop neighbors.
 
-*True by definition.* Rank \#10851. MSC 68M18 (Wireless sensor networks as related to computer science), 68U05. arXiv cs.NI, cs.CG. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#5385. MSC 68M18 (Wireless sensor networks as related to computer science), 68U05. arXiv cs.NI, cs.CG. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Gabriel graph of a planar point set S connects two points p, q ∈ S precisely when the closed disk with diameter pq contains no other point of S. Within a unit disk graph, each node can test this condition using only its one-hop neighbors' coordinates.
 
@@ -595,7 +595,7 @@
 
 **Remember:** Always running the ready job with nearest deadline makes total utilization ≤ 1 both necessary and sufficient.
 
-*Makes the theorem clean to state or prove.* Rank \#11268. MSC 68M20 (Performance evaluation, queueing, and scheduling in the context of computer systems), 90B35. arXiv cs.OS, cs.DS. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#6420. MSC 68M20 (Performance evaluation, queueing, and scheduling in the context of computer systems), 90B35. arXiv cs.OS, cs.DS. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Earliest deadline first (EDF) is a dynamic preemptive uniprocessor policy that at every moment executes whichever released job has the soonest absolute deadline.
 
@@ -613,7 +613,7 @@
 
 **Remember:** Assigning every variable version once (with φ-nodes at joins) makes each use point to a unique definition.
 
-*True by definition.* Rank \#2184. MSC 68N20 (Theory of compilers and interpreters), 68N15. arXiv cs.PL. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#4071. MSC 68N20 (Theory of compilers and interpreters), 68N15. arXiv cs.PL. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A program is in static single-assignment (SSA) form if every variable is assigned syntactically once, with φ-functions at control-flow merge points selecting among incoming versions.
 
@@ -631,7 +631,7 @@
 
 **Remember:** Defining S ≤ T so every provable property of T holds for S lets client proofs survive subclass substitution.
 
-*True by definition.* Rank \#2915. MSC 68N19 (Other programming paradigms (object-oriented, sequential, concurrent, automatic, etc.)), 68N30. arXiv cs.PL, cs.SE. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3799. MSC 68N19 (Other programming paradigms (object-oriented, sequential, concurrent, automatic, etc.)), 68N30. arXiv cs.PL, cs.SE. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Liskov substitution principle defines strong behavioral subtyping: S is a subtype of T only if every property φ(x) provable about objects x of type T also holds for every object y of type S.
 
@@ -649,7 +649,7 @@
 
 **Remember:** Requiring k lookahead tokens to uniquely determine each rightmost handle guarantees linear-time parsing.
 
-*Rules out counterexamples.* Rank \#2955. MSC 68N20 (Theory of compilers and interpreters), 68Q45. arXiv cs.PL, cs.FL. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#4086. MSC 68N20 (Theory of compilers and interpreters), 68Q45. arXiv cs.PL, cs.FL. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A context-free grammar is LR(k) if a deterministic bottom-up parser reading left to right can uniquely decide every shift or reduce action of a rightmost derivation in reverse using only its stack contents and at most k lookahead input tokens.
 
@@ -667,7 +667,7 @@
 
 **Remember:** Reversing subtyping on function inputs and preserving it on outputs keeps higher-order substitution type-safe.
 
-*Rules out counterexamples.* Rank \#3857. MSC 68N15 (Theory of programming languages). arXiv cs.PL. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#5064. MSC 68N15 (Theory of programming languages). arXiv cs.PL. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Type variance specifies how a type constructor propagates subtyping: A → B is contravariant in its input type A (if A' ≤ A then (A → B) ≤ (A' → B)) and covariant in its output type B (if B ≤ B' then (A → B) ≤ (A → B')). Mutable containers are invariant.
 
@@ -685,7 +685,7 @@
 
 **Remember:** Casting compiler analyses as monotone maps on a finite-height lattice guarantees worklist iteration terminates.
 
-*True by definition.* Rank \#3904. MSC 68N20 (Theory of compilers and interpreters), 06A12. arXiv cs.PL. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#4738. MSC 68N20 (Theory of compilers and interpreters), 06A12. arXiv cs.PL. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A monotone data-flow framework assigns each node of a control-flow graph a monotone transfer function over a finite-height join-semilattice of abstract facts, combining values along incoming edges with the lattice join.
 
@@ -703,7 +703,7 @@
 
 **Remember:** Confining mutable state inside private actors that interact solely by messages rules out lock-based data races.
 
-*Rules out counterexamples.* Rank \#5674. MSC 68N19 (Other programming paradigms (object-oriented, sequential, concurrent, automatic, etc.)), 68Q85. arXiv cs.PL, cs.DC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#5703. MSC 68N19 (Other programming paradigms (object-oriented, sequential, concurrent, automatic, etc.)), 68Q85. arXiv cs.PL, cs.DC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In the actor model of concurrency, each actor encapsulates private local state and processes incoming messages one at a time, reacting only by updating its own state, creating new actors, or sending asynchronous messages to other actors.
 
@@ -721,7 +721,7 @@
 
 **Remember:** Resolving one selected goal literal against definite program clauses stays complete for Horn logic.
 
-*Rules out counterexamples.* Rank \#6438. MSC 68N17 (Logic programming), 68V15. arXiv cs.LO, cs.PL. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#7425. MSC 68N17 (Logic programming), 68V15. arXiv cs.LO, cs.PL. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** SLD resolution (Selective Linear Definite clause resolution) restricts general resolution to Horn programs by maintaining a single goal clause and always resolving one chosen literal in that goal with the head of a program clause.
 
@@ -739,7 +739,7 @@
 
 **Remember:** Granting a resource request only when some completion order lets all processes finish prevents OS deadlocks.
 
-*Rules out counterexamples.* Rank \#6477. MSC 68N25 (Theory of operating systems). arXiv cs.OS. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#5893. MSC 68N25 (Theory of operating systems). arXiv cs.OS. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Given each process's declared maximum claim and current allocation, a system state is safe if there exists a sequence of all processes such that each process's remaining need can be met by currently free resources plus those released by earlier processes in the sequence.
 
@@ -757,7 +757,7 @@
 
 **Remember:** Keeping k-frame cache pages always inside (k + 1)-frame pages guarantees more memory never increases page faults.
 
-*Rules out counterexamples.* Rank \#7443. MSC 68N25 (Theory of operating systems), 68M20. arXiv cs.OS, cs.PF. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#7017. MSC 68N25 (Theory of operating systems), 68M20. arXiv cs.OS, cs.PF. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A page replacement policy is a stack algorithm (satisfies the inclusion property) if, at every step of any reference string, the set of pages held in a memory of k frames is always a subset of the pages held in k + 1 frames. LRU and optimal replacement are stack algorithms, whereas FIFO is not.
 
@@ -775,7 +775,7 @@
 
 **Remember:** Defining M = E − N + 2P on a control-flow graph gives its cycle-space rank and exact basis-path test count.
 
-*True by definition.* Rank \#9805. MSC 68N30 (Mathematical aspects of software engineering (specification, verification, metrics, requirements, etc.)), 68R10. arXiv cs.SE. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#6533. MSC 68N30 (Mathematical aspects of software engineering (specification, verification, metrics, requirements, etc.)), 68R10. arXiv cs.SE. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** McCabe's cyclomatic complexity of a program's control-flow graph with N nodes, E directed edges, and P connected components is M = E − N + 2P, equal to the first Betti number after adding a return edge from exit to entry.
 
@@ -793,7 +793,7 @@
 
 **Remember:** Keeping all leaves at one depth with Θ(B) keys per node cuts tree height to O(log<sub>B</sub> n), minimizing disk I/Os.
 
-*True by definition.* Rank \#2219. MSC 68P05 (Data structures), 68P15. arXiv cs.DS, cs.DB. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#2868. MSC 68P05 (Data structures), 68P15. arXiv cs.DS, cs.DB. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A B-tree of minimum degree t ≥ 2 is a balanced multiway search tree in which every leaf lies at the same depth and every non-root node holds between t − 1 and 2t − 1 sorted keys (and up to 2t children), matching one disk block.
 
@@ -811,7 +811,7 @@
 
 **Remember:** Hashing child labels up a binary tree lets one root digest commit to n blocks with O(log n) inclusion proofs.
 
-*True by definition.* Rank \#2247. MSC 68P25 (Data encryption (aspects in computer science)), 68P05. arXiv cs.CR, cs.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#3137. MSC 68P25 (Data encryption (aspects in computer science)), 68P05. arXiv cs.CR, cs.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Merkle tree is a tree whose leaves hold cryptographic hashes of data blocks and whose internal nodes hold the hash of the concatenation of their children's labels; the root hash acts as a succinct commitment to the entire dataset.
 
@@ -829,7 +829,7 @@
 
 **Remember:** Setting k hash bits in an m-bit array guarantees zero false negatives with false-positive rate (1 − e<sup>−kn/m</sup>)<sup>k</sup>.
 
-*True by definition.* Rank \#2988. MSC 68P05 (Data structures), 68P20. arXiv cs.DS. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#3811. MSC 68P05 (Data structures), 68P20. arXiv cs.DS. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A Bloom filter stores a set S of n keys in an m-bit array initially all zero by setting k independent hash positions h<sub>1</sub>(x), …, h<sub>k</sub>(x) to 1 for each x ∈ S; membership queries test whether all k positions of y are 1.
 
@@ -847,7 +847,7 @@
 
 **Remember:** Mapping a message of probability p to a width-p subinterval in \[0, 1) encodes it within 2 bits of entropy.
 
-*True by definition.* Rank \#5714. MSC 68P30 (Coding and information theory (compaction, compression, models of communication, encoding schemes, etc.) (aspects in computer science)), 94A29. arXiv cs.IT, cs.DS. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#4650. MSC 68P30 (Coding and information theory (compaction, compression, models of communication, encoding schemes, etc.) (aspects in computer science)), 94A29. arXiv cs.IT, cs.DS. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Arithmetic coding encodes an entire symbol sequence by starting with \[0, 1) and subdividing the current interval proportionally to each next symbol's probability, outputting a binary fraction inside the final subinterval.
 
@@ -865,7 +865,7 @@
 
 **Remember:** Freezing a query's variables as distinct constants turns testing Q ⊆ P on all databases into running P once.
 
-*True by definition.* Rank \#7484. MSC 68P15 (Database theory). arXiv cs.DB. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#8537. MSC 68P15 (Database theory). arXiv cs.DB. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** A Boolean conjunctive query Q asks whether some values of its variables make all its listed facts true in a database. The canonical database of Q stores the facts of Q, with each distinct variable replaced by its own fresh value.
 
@@ -883,7 +883,7 @@
 
 **Remember:** Marking each node's largest child heavy forces light edges to halve subtrees, capping jumps at log₂ n.
 
-*True by definition.* Rank \#8980. MSC 68P05 (Data structures). arXiv cs.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#10700. MSC 68P05 (Data structures). arXiv cs.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In a rooted tree, each non-leaf node marks one child edge as heavy: the edge to a child with the largest subtree. All its other child edges are light.
 
@@ -901,7 +901,7 @@
 
 **Remember:** Fixing one ciphertext per message lets any public-key holder re-encrypt both challenges and guess exactly.
 
-*True by definition.* Rank \#9016. MSC 68P25 (Data encryption (aspects in computer science)), 94A60. arXiv cs.CR. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#10061. MSC 68P25 (Data encryption (aspects in computer science)), 94A60. arXiv cs.CR. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Deterministic public-key encryption gives each public key and message one fixed ciphertext, which anyone with the public key can recompute. In the chosen-message test, an observer chooses two equal-length messages and sees the encryption of one of them. Chosen-message secrecy requires that no efficient observer guesses which one with probability more than negligibly above one half.
 
@@ -919,7 +919,7 @@
 
 **Remember:** Letting X-matching rows swap Z values holds iff projecting onto XY and XZ rejoins losslessly.
 
-*Rules out counterexamples.* Rank \#9838. MSC 68P15 (Database theory). arXiv cs.DB. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#8133. MSC 68P15 (Database theory). arXiv cs.DB. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Split the columns of a table into groups X, Y and Z, and treat its rows as a set. The multivalued dependency X ↠ Y holds if, whenever (x,y,z) and (x,y′,z′) are rows, so is (x,y,z′). So rows that agree on X can swap their Z values.
 
@@ -937,7 +937,7 @@
 
 **Remember:** Arranging tables so each attribute forms a connected subtree makes local semijoin passes solve the full join.
 
-*Rules out counterexamples.* Rank \#11285. MSC 68P15 (Database theory). arXiv cs.DB. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#11576. MSC 68P15 (Database theory). arXiv cs.DB. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A join tree places one table at each vertex so that, for every column, the tables containing it form a connected subtree. Two rows match across an edge when they agree on every shared column.
 
@@ -955,7 +955,7 @@
 
 **Remember:** Heap-ordering an array into an in-order binary tree turns every range minimum into a lowest common ancestor.
 
-*True by definition.* Rank \#12449. MSC 68P05 (Data structures). arXiv cs.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#7841. MSC 68P05 (Data structures). arXiv cs.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Cartesian tree of an array of distinct entries is a binary tree with one node for each entry. Its in-order traversal gives the array, and each parent is smaller than its children.
 
@@ -973,7 +973,7 @@
 
 **Remember:** Keeping nodes immutable and cloning only the root-to-edit path preserves every old version in O(depth) space.
 
-*True by definition.* Rank \#12465. MSC 68P05 (Data structures). arXiv cs.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#7422. MSC 68P05 (Data structures). arXiv cs.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Path copying keeps one root per version and never changes a node. An update copies only the nodes on the path from the root to the changed node. The copies point at the old branches off the path, which the versions share.
 
@@ -991,7 +991,7 @@
 
 **Remember:** Because min/max comparators commute with monotone maps, sorting all 0–1 bitstrings certifies sorting all inputs.
 
-*Rules out counterexamples.* Rank \#12481. MSC 68P10 (Searching and sorting), 68W10. arXiv cs.DS. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*Rules out counterexamples.* Rank \#8300. MSC 68P10 (Searching and sorting), 68W10. arXiv cs.DS. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A comparator network is a fixed sequence of comparators on a set of wires. Each comparator sends the smaller of two wires’ values to one wire and the larger to the other.
 
@@ -1009,7 +1009,7 @@
 
 **Remember:** Requiring every NP problem to poly-time reduce to C collapses P = NP to deciding C alone.
 
-*True by definition.* Rank \#33. MSC 68Q17 (Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)), 68Q15. arXiv cs.CC. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#459. MSC 68Q17 (Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)), 68Q15. arXiv cs.CC. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** A problem C is NP-complete if it is in NP and every problem in NP reduces to it. A reduction is a polynomial-time map that sends each instance of the problem to an instance of C with the same answer.
 
@@ -1027,7 +1027,7 @@
 
 **Remember:** Defining NP by poly-time verifiers checking poly-size witnesses makes union, concatenation, and star immediate.
 
-*True by definition.* Rank \#88. MSC 68Q15 (Complexity classes (hierarchies, relations among complexity classes, etc.)). arXiv cs.CC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#510. MSC 68Q15 (Complexity classes (hierarchies, relations among complexity classes, etc.)). arXiv cs.CC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A language is in NP if membership has short certificates that a polynomial-time verifier can check. For some polynomial p, a word w lies in the language exactly when the verifier accepts w with a certificate of length at most p(\|w\|).
 
@@ -1043,7 +1043,7 @@
 
 **Remember:** Grouping strings with identical accepting suffixes makes regularity equal finite index and yields minimal DFAs.
 
-*True by definition.* Rank \#162. MSC 68Q45 (Formal languages and automata), 68Q70, 20M35. arXiv cs.FL. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#1053. MSC 68Q45 (Formal languages and automata), 68Q70, 20M35. arXiv cs.FL. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** Two strings x and y are Nerode equivalent for a language L when no ending tells them apart. That is, for every string z, xz is in L exactly when yz is in L.
 
@@ -1061,7 +1061,7 @@
 
 **Remember:** Tracking the set of all currently reachable NFA states makes every transition deterministic.
 
-*True by definition.* Rank \#1155. MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#3175. MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The subset machine of a nondeterministic finite automaton has as states the sets of original states. From a set, each letter leads to the union of the destinations of all its members. It starts at the set of initial states and accepts a set that contains an accepting state.
 
@@ -1077,7 +1077,7 @@
 
 **Remember:** Restricting rules to A → BC or A → a makes derivation trees binary, forcing repeats above length 2<sup>(m−1)</sup>.
 
-*True by definition. Confidence: medium.* Rank \#1695. MSC 68Q42 (Grammars and rewriting systems), 68Q45, 91F20. arXiv cs.FL. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition. Confidence: medium.* Rank \#1725. MSC 68Q42 (Grammars and rewriting systems), 68Q45, 91F20. arXiv cs.FL. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A grammar is in Chomsky normal form if each rule replaces a placeholder by two placeholders or by one letter. One exception is allowed: the start placeholder may produce the empty word if it occurs on no right-hand side.
 
@@ -1095,7 +1095,7 @@
 
 **Remember:** Bounding uniform circuit depth by O((log n)<sup>c</sup>) and size by poly(n) captures polylog-time parallel algorithms.
 
-*Makes the theorem clean to state or prove.* Rank \#5746. MSC 68Q06 (Networks and circuits as models of computation; circuit complexity), 68Q10. arXiv cs.CC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#5852. MSC 68Q06 (Networks and circuits as models of computation; circuit complexity), 68Q10. arXiv cs.CC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A language belongs to NC if it is decided by a log-space uniform family of fan-in-2 Boolean circuits of polynomial size n<sup>O</sup>(1) and polylogarithmic depth O((log n)<sup>c</sup>).
 
@@ -1114,7 +1114,7 @@
 
 **Remember:** Restricting each key to two hash slots with eviction chains gives worst-case O(1) lookups in at most two probes.
 
-*True by definition.* Rank \#7520. MSC 68Q87 (Probability in computer science (algorithm analysis, random structures, phase transitions, etc.)), 68P05. arXiv cs.DS. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#6647. MSC 68Q87 (Probability in computer science (algorithm analysis, random structures, phase transitions, etc.)), 68P05. arXiv cs.DS. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Cuckoo hashing maintains two hash functions h<sub>1</sub>, h<sub>2</sub> and stores every inserted key x at either position h<sub>1</sub>(x) or h<sub>2</sub>(x); inserting a new key places it in one slot and recursively evicts any displaced occupant to its alternative slot.
 
@@ -1132,7 +1132,7 @@
 
 **Remember:** Excluding the read-only input tape from the space count lets O(log n) work space address pointers into the input.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9049. MSC 68Q15 (Complexity classes (hierarchies, relations among complexity classes, etc.)), 68Q04. arXiv cs.CC. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#4457. MSC 68Q15 (Complexity classes (hierarchies, relations among complexity classes, etc.)), 68Q04. arXiv cs.CC. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A language is in the class L if a deterministic Turing machine decides it using O(log(n+2)) work-tape cells on inputs of length n. The machine reads the input from a separate read-only tape, and the cells of that tape are not counted.
 
@@ -1148,7 +1148,7 @@
 
 **Remember:** Pairing a PDA's finite control with a DFA's state runs both at once on one stack, preserving context-freeness.
 
-*True by definition.* Rank \#10884. MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#4360. MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A nondeterministic pushdown automaton has finitely many control states and one stack. A move reads one letter or none, and depends on the state and the top stack symbol. The automaton accepts a word when some run reads the whole word and ends in an accepting state.
 
@@ -1164,7 +1164,7 @@
 
 **Remember:** Compressing unary chains in the trie of all suffixes cuts size to O(n) while deciding substrings in O(m) time.
 
-*True by definition.* Rank \#3025. MSC 68R15 (Combinatorics on words), 68P05, 68W32. arXiv cs.DS. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#4083. MSC 68R15 (Combinatorics on words), 68P05, 68W32. arXiv cs.DS. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A suffix tree of a length-n text S (terminated by a unique end sentinel) is the compressed radix trie containing all n nonempty suffixes of S, where unary chains are collapsed into single edges labeled by index intervals.
 
@@ -1183,7 +1183,7 @@
 
 **Remember:** Limiting each clause to at most one positive literal lets unit propagation decide Horn-SAT in linear time.
 
-*Rules out counterexamples.* Rank \#3937. MSC 68R07 (Computational aspects of satisfiability), 68Q15. arXiv cs.LO, cs.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#5970. MSC 68R07 (Computational aspects of satisfiability), 68Q15. arXiv cs.LO, cs.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A propositional Horn clause is a disjunction of literals containing at most one positive literal (the head) and any number of negated literals (the body), equivalent to an implication (p<sub>1</sub> ∧ ⋯ ∧ p<sub>k</sub>) → q.
 
@@ -1201,7 +1201,7 @@
 
 **Remember:** Forbidding rotation of colored-edge square tiles lets rows encode Turing runs, making plane tiling undecidable.
 
-*Makes the theorem clean to state or prove.* Rank \#5776. MSC 68R05 (Combinatorics in computer science), 68Q04, 03D80. arXiv cs.LO, math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#5265. MSC 68R05 (Combinatorics in computer science), 68Q04, 03D80. arXiv cs.LO, math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Wang tileset is a finite collection of unit squares with colored edges that may be translated without rotation or reflection so that adjacent edges share the same color.
 
@@ -1219,7 +1219,7 @@
 
 **Remember:** Writing each clause (a ∨ b) as edges ¬a → b and ¬b → a makes 2-SAT satisfiable iff no x shares an SCC with ¬x.
 
-*True by definition.* Rank \#7561. MSC 68R07 (Computational aspects of satisfiability), 68R10. arXiv cs.DS, cs.LO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#6663. MSC 68R07 (Computational aspects of satisfiability), 68R10. arXiv cs.DS, cs.LO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The implication graph of a 2-CNF formula has one vertex for each literal x and ¬x, and two directed edges ¬a → b and ¬b → a for every clause (a ∨ b).
 
@@ -1237,7 +1237,7 @@
 
 **Remember:** A word of length ≥ p + q − gcd(p, q) with periods p and q also has period gcd(p, q), powering string matching.
 
-*True by definition.* Rank \#9084. MSC 68R15 (Combinatorics on words), 68W32. arXiv cs.DM, cs.FL. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#10218. MSC 68R15 (Combinatorics on words), 68W32. arXiv cs.DM, cs.FL. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A positive integer p is a period of a word w = w<sub>1</sub> ⋯ w<sub>n</sub> if w<sub>i</sub> = w<sub>i+p</sub> for all 1 ≤ i ≤ n − p.
 
@@ -1255,7 +1255,7 @@
 
 **Remember:** Defining bits as floor differences ⌊(n+1)θ+x⌋ − ⌊nθ+x⌋ makes equal-length block sums differ by at most 1.
 
-*True by definition. Confidence: medium.* Rank \#12645. MSC 68R15 (Combinatorics on words), 37B10. arXiv math.CO, math.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition. Confidence: medium.* Rank \#6666. MSC 68R15 (Combinatorics on words), 37B10. arXiv math.CO, math.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A Sturmian word is the binary sequence with nth letter ⌊(n+1)θ+x⌋ − ⌊nθ+x⌋, or the same with ceilings. Here θ is irrational in (0, 1) and x is real.
 
@@ -1273,7 +1273,7 @@
 
 **Remember:** Transitions depending only on current state and action yield memoryless optimal policies via Bellman recursion.
 
-*True by definition.* Rank \#336. MSC 68T05 (Learning and adaptive systems in artificial intelligence), 90C40. arXiv cs.AI, cs.LG. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#773. MSC 68T05 (Learning and adaptive systems in artificial intelligence), 90C40. arXiv cs.AI, cs.LG. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Markov decision process (MDP) specifies states, actions, transition probabilities P(s′ \| s, a), and rewards R(s, a) depending solely on the current state and action, never earlier history.
 
@@ -1292,7 +1292,7 @@
 
 **Remember:** Indexing values by (s,a) pulls max inside the expectation, turning Bellman optimality into model-free updates.
 
-*Makes the theorem clean to state or prove.* Rank \#1176. MSC 68T05 (Learning and adaptive systems in artificial intelligence), 90C40, 93E35. arXiv cs.LG, cs.AI. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#2232. MSC 68T05 (Learning and adaptive systems in artificial intelligence), 90C40, 93E35. arXiv cs.LG, cs.AI. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In a Markov decision process, the action-value function Q\*(s,a) is the maximum expected discounted return starting from state s, taking action a first, and acting optimally thereafter. Q-learning updates Q(s,a) toward r + γ max<sub>a'</sub> Q(s',a') using sampled transitions.
 
@@ -1310,7 +1310,7 @@
 
 **Remember:** Making each emission depend only on the current hidden state factors path sums into O(TK²) recurrences.
 
-*True by definition.* Rank \#1722. MSC 68T10 (Pattern recognition, speech recognition), 60J10, 60J20. arXiv cs.LG, cs.CL. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#1562. MSC 68T10 (Pattern recognition, speech recognition), 60J10, 60J20. arXiv cs.LG, cs.CL. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A hidden Markov model pairs an unobserved K-state Markov chain X<sub>1</sub>,…,X<sub>T</sub> with observations Y<sub>1</sub>,…,Y<sub>T</sub> such that each Y<sub>t</sub> is conditionally independent of all past states and observations given X<sub>t</sub>.
 
@@ -1328,7 +1328,7 @@
 
 **Remember:** Reweighting errors exponentially lets any edge-γ weak learner drive training loss down as exp(−2γ²T).
 
-*True by definition.* Rank \#1752. MSC 68T05 (Learning and adaptive systems in artificial intelligence), 68Q32. arXiv cs.LG. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#3588. MSC 68T05 (Learning and adaptive systems in artificial intelligence), 68Q32. arXiv cs.LG. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A weak learner has edge γ &gt; 0 if, for every distribution over training examples, it outputs a hypothesis with weighted error at most 1/2 − γ. AdaBoost multiplies each example's weight by exp(−α<sub>t</sub> y<sub>i</sub> h<sub>t</sub>(x<sub>i</sub>)) at round t and outputs the sign of ∑ α<sub>t</sub> h<sub>t</sub>(x).
 
@@ -1346,7 +1346,7 @@
 
 **Remember:** Mapping every robot pose to a point in C-space turns rigid-body collision avoidance into free-space pathfinding.
 
-*Makes the theorem clean to state or prove.* Rank \#2281. MSC 68T40 (Artificial intelligence for robotics), 68U05. arXiv cs.RO, cs.CG. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#1225. MSC 68T40 (Artificial intelligence for robotics), 68U05. arXiv cs.RO, cs.CG. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A robot's configuration space (C-space) parameterizes every valid pose (position and joint angles) by generalized coordinates as a single point, while C-obstacles are the subset of configurations where the robot intersects any workspace obstacle.
 
@@ -1364,7 +1364,7 @@
 
 **Remember:** Writing layers as x + f(x) adds an identity term to every Jacobian, keeping gradients alive at any depth.
 
-*Makes the theorem clean to state or prove.* Rank \#3976. MSC 68T07 (Artificial neural networks and deep learning). arXiv cs.LG, cs.CV. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#4804. MSC 68T07 (Artificial neural networks and deep learning). arXiv cs.LG, cs.CV. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A residual connection parameterizes a neural network layer as x<sub>ℓ+1</sub> = x\_ℓ + f\_ℓ(x\_ℓ), so the layer learns a residual perturbation f\_ℓ relative to the identity map rather than an unreferenced transformation.
 
@@ -1382,7 +1382,7 @@
 
 **Remember:** Tracking Max's floor α and Min's ceiling β cuts off branches once α ≥ β without altering the minimax move.
 
-*True by definition.* Rank \#4823. MSC 68T20 (Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)), 91A46. arXiv cs.AI. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#4487. MSC 68T20 (Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)), 91A46. arXiv cs.AI. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In a two-player zero-sum game tree, α is the highest score Max is already guaranteed along the path to the root, and β is the lowest score Min is already guaranteed. Alpha–beta pruning halts exploration of a node whenever α ≥ β.
 
@@ -1400,7 +1400,7 @@
 
 **Remember:** Maximizing close-point collisions and amplifying with AND/OR turns near-neighbor search sublinear.
 
-*True by definition.* Rank \#4859. MSC 68T09 (Computational aspects of data analysis and big data), 68P05. arXiv cs.DS, cs.IR. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#5657. MSC 68T09 (Computational aspects of data analysis and big data), 68P05. arXiv cs.DS, cs.IR. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A hash family H is (r<sub>1</sub>, r<sub>2</sub>, p<sub>1</sub>, p<sub>2</sub>)-locality-sensitive if pairs within distance r<sub>1</sub> collide with probability at least p<sub>1</sub> while pairs farther than r<sub>2</sub> collide with probability at most p<sub>2</sub> &lt; p<sub>1</sub>.
 
@@ -1418,7 +1418,7 @@
 
 **Remember:** Blocking chains/forks via observed nodes and colliders via unobserved descendants characterizes DAG independence.
 
-*True by definition.* Rank \#5805. MSC 68T37 (Reasoning under uncertainty in the context of artificial intelligence), 62H22. arXiv cs.AI, stat.ML. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#6978. MSC 68T37 (Reasoning under uncertainty in the context of artificial intelligence), 62H22. arXiv cs.AI, stat.ML. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** In a directed acyclic graph, a trail between u and v is d-separated by a set Z if it contains a non-collider node in Z, or a collider (→ m ←) such that neither m nor any descendant of m lies in Z; u and v are d-separated by Z if every trail between them is blocked.
 
@@ -1437,7 +1437,7 @@
 
 **Remember:** Defining knowledge as truth across indistinguishable worlds turns epistemology into S5 modal axioms.
 
-*Makes the theorem clean to state or prove.* Rank \#5830. MSC 68T27 (Logic in artificial intelligence), 03B45. arXiv cs.AI, cs.LO. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#4850. MSC 68T27 (Logic in artificial intelligence), 03B45. arXiv cs.AI, cs.LO. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** In Kripke semantics for epistemic modal logic, each agent i has an indistinguishability relation ∼<sub>i</sub> on possible worlds, and K<sub>i</sub> φ holds at world w iff φ holds at every world w' with w ∼<sub>i</sub> w'.
 
@@ -1455,7 +1455,7 @@
 
 **Remember:** Averaging uniformly over all problems makes every non-repeating learner achieve identical off-sample score.
 
-*True by definition.* Rank \#6517. MSC 68T01 (General topics in artificial intelligence), 68T05. arXiv cs.AI, cs.LG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6600. MSC 68T01 (General topics in artificial intelligence), 68T05. arXiv cs.AI, cs.LG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The uniform prior over all objective functions on a finite domain assigns equal weight to every mapping from inputs to outputs. An optimization or learning algorithm's averaged performance is its expected score over this uniform ensemble.
 
@@ -1473,7 +1473,7 @@
 
 **Remember:** Binary Chomsky normal form lets bottom-up span tables decide and score context-free parses in O(n³\|G\|) time.
 
-*True by definition.* Rank \#6552. MSC 68T50 (Natural language processing), 68Q45. arXiv cs.CL, cs.FL. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#5255. MSC 68T50 (Natural language processing), 68Q45. arXiv cs.CL, cs.FL. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The CYK parser operates on a context-free grammar in Chomsky normal form (every rule is binary A → BC or terminal A → a), storing for each substring w\[i..j\] the set of nonterminals deriving it.
 
@@ -1491,7 +1491,7 @@
 
 **Remember:** Guarding quantifiers with binary roles avoids FOL undecidability and gives finite-model tableau solvers.
 
-*Rules out counterexamples.* Rank \#6591. MSC 68T30 (Knowledge representation), 03B70. arXiv cs.AI, cs.LO. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#5190. MSC 68T30 (Knowledge representation), 03B70. arXiv cs.AI, cs.LO. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** Description logics form a decidable fragment of first-order logic built from unary concepts, binary roles, Boolean connectives, and role-guarded quantification (∃R.C, ∀R.C) without arbitrary multi-variable binding.
 
@@ -1509,7 +1509,7 @@
 
 **Remember:** Modeling string maps as two-tape finite automata lets product construction compose NLP stages into one machine.
 
-*Makes the theorem clean to state or prove.* Rank \#7591. MSC 68T50 (Natural language processing), 68Q45. arXiv cs.CL, cs.FL. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#6136. MSC 68T50 (Natural language processing), 68Q45. arXiv cs.CL, cs.FL. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A finite-state transducer (FST) is a finite automaton whose transitions carry both an input symbol and an output symbol, defining a rational relation between input and output string sets (optionally weighted over a semiring).
 
@@ -1527,7 +1527,7 @@
 
 **Remember:** Banning function symbols keeps the Herbrand base finite so bottom-up rule firing hits the least model in PTIME.
 
-*Rules out counterexamples.* Rank \#7617. MSC 68T35 (Theory of languages and software systems (knowledge-based systems, expert systems, etc.) for artificial intelligence), 68P15. arXiv cs.DB, cs.LO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#6137. MSC 68T35 (Theory of languages and software systems (knowledge-based systems, expert systems, etc.) for artificial intelligence), 68P15. arXiv cs.DB, cs.LO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Datalog restricts logic programs to finite sets of safe Horn clauses with no function symbols, evaluated bottom-up from extensional database facts by iterating the immediate-consequence operator.
 
@@ -1545,7 +1545,7 @@
 
 **Remember:** Requiring h(u) ≤ c(u,v) + h(v) acts as a nonnegative edge potential, so A\* settles every expanded state optimally.
 
-*Rules out counterexamples.* Rank \#9115. MSC 68T20 (Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)), 90C35. arXiv cs.AI, cs.DS. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Rules out counterexamples.* Rank \#9030. MSC 68T20 (Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)), 90C35. arXiv cs.AI, cs.DS. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A heuristic h estimates the remaining cost from each vertex to the goal. It is consistent when h(goal) = 0 and h(u) ≤ c(u,v) + h(v) for every edge u→v of cost c(u,v). A\* always expands a vertex that minimizes its known path cost plus h.
 
@@ -1563,7 +1563,7 @@
 
 **Remember:** Pinning endpoints and stepping monotonically on the grid aligns variable-speed sequences in O(nm) time.
 
-*True by definition.* Rank \#9145. MSC 68T10 (Pattern recognition, speech recognition), 68W05. arXiv cs.SD, cs.DS. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#6348. MSC 68T10 (Pattern recognition, speech recognition), 68W05. arXiv cs.SD, cs.DS. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A warping path between sequences of lengths n and m is a sequence of index pairs starting at (1,1), ending at (n,m), and advancing monotonically by (1,0), (0,1), or (1,1). Dynamic time warping (DTW) minimizes the sum of pairwise local costs along such a path.
 
@@ -1581,7 +1581,7 @@
 
 **Remember:** Deleting unsupported domain values enforces arc consistency safely and makes tree CSPs backtrack-free.
 
-*Makes the theorem clean to state or prove.* Rank \#9182. MSC 68T20 (Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)), 68T30. arXiv cs.AI. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#6254. MSC 68T20 (Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)), 68T30. arXiv cs.AI. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A constraint satisfaction problem is arc-consistent (a form of local consistency) when every value in each variable's domain has at least one compatible supporting value in every neighboring constraint. Constraint propagation iteratively deletes unsupported values.
 
@@ -1599,7 +1599,7 @@
 
 **Remember:** Marrying co-parents and dropping arrows makes each node's Markov blanket its ordinary undirected neighborhood.
 
-*True by definition.* Rank \#9215. MSC 68T37 (Reasoning under uncertainty in the context of artificial intelligence). arXiv cs.AI. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#9150. MSC 68T37 (Reasoning under uncertainty in the context of artificial intelligence). arXiv cs.AI. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** In a Bayesian network, the graphical Markov blanket of a vertex is its parents, its children and its children’s other parents. The moral graph joins each pair of parents of a common child and then forgets all edge directions.
 
@@ -1617,7 +1617,7 @@
 
 **Remember:** Requiring a model to be the least closure of its negation-stripped reduct rejects self-supporting cycles.
 
-*Rules out counterexamples.* Rank \#12077. MSC 68T27 (Logic in artificial intelligence), 68T30. arXiv cs.AI. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*Rules out counterexamples.* Rank \#9098. MSC 68T27 (Logic in artificial intelligence), 68T30. arXiv cs.AI. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** Take a finite logic program without variables, with one atom in each rule head, and a guessed set I of true atoms. The reduct deletes every rule that has a negated premise “not a” with a in I, and erases the remaining negated premises. I is a stable model when it equals the least set of atoms closed under the rules of the reduct.
 
@@ -1633,7 +1633,7 @@
 
 **Remember:** Mixing web links with (1−d) random teleportation makes the Markov matrix positive with one unique ranking vector.
 
-*Rules out counterexamples.* Rank \#1201. MSC 68U35 (Computing methodologies for information systems (hypertext navigation, interfaces, decision support, etc.)), 60J10, 60J20. arXiv cs.IR, cs.SI. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#2024. MSC 68U35 (Computing methodologies for information systems (hypertext navigation, interfaces, decision support, etc.)), 60J10, 60J20. arXiv cs.IR, cs.SI. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** PageRank models web surfing as a Markov chain that follows a uniform outgoing link with damping probability d ∈ (0,1) and teleports uniformly to any page with probability 1 − d (and always teleports from dangling pages).
 
@@ -1651,7 +1651,7 @@
 
 **Remember:** Lifting SO(3) to unit quaternions S³ eliminates gimbal lock and turns constant-speed rotation into a great circle.
 
-*Rules out counterexamples.* Rank \#2314. MSC 68U01 (General topics in computing methodologies), 68U05. arXiv cs.GR, cs.RO. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*Rules out counterexamples.* Rank \#5221. MSC 68U01 (General topics in computing methodologies), 68U05. arXiv cs.GR, cs.RO. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A rotation by angle θ about unit axis u = (X, Y, Z) is represented by the unit quaternion q = (cos(θ/2), u sin(θ/2)) ∈ S³, acting on 3D vectors v via conjugation q v q⁻¹.
 
@@ -1669,7 +1669,7 @@
 
 **Remember:** Expressing outgoing light as emission plus a BRDF hemisphere integral unifies rendering into path tracing.
 
-*Makes the theorem clean to state or prove.* Rank \#2342. MSC 68U05 (Computer graphics; computational geometry (digital and algorithmic aspects)), 65C05. arXiv cs.GR. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#4036. MSC 68U05 (Computer graphics; computational geometry (digital and algorithmic aspects)), 65C05. arXiv cs.GR. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Kajiya's rendering equation states that outgoing spectral radiance L<sub>o</sub>(x, ω<sub>o</sub>) at surface point x equals emitted radiance L<sub>e</sub> plus the hemisphere integral of incoming radiance weighted by the bidirectional reflectance distribution function (BRDF) and cosine foreshortening.
 
@@ -1687,7 +1687,7 @@
 
 **Remember:** Nonnegative Bernstein weights summing to 1 trap every Bézier curve inside its control polygon's convex hull.
 
-*True by definition.* Rank \#3059. MSC 68U07 (Computer science aspects of computer-aided design), 68U05, 97U70. arXiv cs.GR, cs.CG. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#1737. MSC 68U07 (Computer science aspects of computer-aided design), 68U05, 97U70. arXiv cs.GR, cs.CG. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A degree-n Bézier curve with control points P<sub>0</sub>,…,P<sub>n</sub> is B(t) = ∑ C(n,k) (1−t)<sup>(n−k)</sup> t<sup>k</sup> P<sub>k</sub> for t ∈ \[0,1\], where the Bernstein basis polynomials are nonnegative on \[0,1\] and sum identically to 1.
 
@@ -1705,7 +1705,7 @@
 
 **Remember:** Representing shapes by signed boundary distance turns CSG union, intersection, and offset into min, max, and shifts.
 
-*True by definition.* Rank \#5860. MSC 68U07 (Computer science aspects of computer-aided design), 68U05. arXiv cs.GR, cs.CG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#6527. MSC 68U07 (Computer science aspects of computer-aided design), 68U05. arXiv cs.GR, cs.CG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The signed distance function (SDF) of a set Ω gives each point x its Euclidean distance to ∂Ω, signed according to whether x lies inside or outside Ω, so the boundary is the zero level set and \|∇d\| = 1 almost everywhere.
 
@@ -1723,7 +1723,7 @@
 
 **Remember:** Lifting weighted B-splines to homogeneous coordinates lets one CAD curve model exact conics and freeform shapes.
 
-*Makes the theorem clean to state or prove.* Rank \#6620. MSC 68U07 (Computer science aspects of computer-aided design), 68U05. arXiv cs.GR, cs.NA. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#5136. MSC 68U07 (Computer science aspects of computer-aided design), 68U05. arXiv cs.GR, cs.NA. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A non-uniform rational B-spline (NURBS) assigns each control point P<sub>i</sub> a positive weight w<sub>i</sub>, evaluates an ordinary B-spline on homogeneous points (w<sub>i</sub> P<sub>i</sub>, w<sub>i</sub>) in one higher dimension, and projects back by dividing by ∑ w<sub>i</sub> N<sub>i</sub>(t).
 
@@ -1741,7 +1741,7 @@
 
 **Remember:** Defining power as \|x − c\|² − w cancels \|x\|² between centers, making every power cell a linear halfspace cut.
 
-*True by definition.* Rank \#7654. MSC 68U05 (Computer graphics; computational geometry (digital and algorithmic aspects)). arXiv cs.CG. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#8290. MSC 68U05 (Computer graphics; computational geometry (digital and algorithmic aspects)). arXiv cs.CG. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Give each of finitely many centers c in Euclidean space a real weight w. The power of a center at a point x is \|x − c\|² − w, which equals x·x − 2c·x + c·c − w. The power cell of a center is the set of points where its power is the smallest, ties included.
 
@@ -1759,7 +1759,7 @@
 
 **Remember:** Blending adjacent knot spans recursively gives B-splines compact support so control-point edits stay local.
 
-*True by definition.* Rank \#8337. MSC 68U07 (Computer science aspects of computer-aided design), 68U05. arXiv cs.GR. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#5566. MSC 68U07 (Computer science aspects of computer-aided design), 68U05. arXiv cs.GR. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For nondecreasing knots tᵢ, the degree-zero B-spline Nᵢ,₀ is 1 on \[tᵢ,tᵢ₊₁) and 0 elsewhere. Each degree-p function blends two neighbors: Nᵢ,ₚ(x) = (x−tᵢ)Nᵢ,ₚ₋₁(x)/(tᵢ₊ₚ−tᵢ) + (tᵢ₊ₚ₊₁−x)Nᵢ₊₁,ₚ₋₁(x)/(tᵢ₊ₚ₊₁−tᵢ₊₁), with zero-denominator terms read as zero. The spline curve ∑ᵢ Nᵢ,ₚ(x)Pᵢ uses the control point Pᵢ only through Nᵢ,ₚ.
 
@@ -1778,7 +1778,7 @@
 
 **Remember:** Pairing 4-connected foreground with 8-connected background stops diagonal leaks and restores Jordan separation.
 
-*Rules out counterexamples.* Rank \#8368. MSC 68U03 (Computational aspects of digital topology), 68U10, 54H30. arXiv cs.CV, cs.CG. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#7752. MSC 68U03 (Computational aspects of digital topology), 68U10, 54H30. arXiv cs.CV, cs.CG. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** In 2D digital topology on ℤ², 4-adjacency links orthogonal grid neighbors while 8-adjacency also links diagonal neighbors. A dual adjacency pair uses one connectivity (4 or 8) for foreground pixels and the opposite connectivity for background pixels.
 
@@ -1796,7 +1796,7 @@
 
 **Remember:** Recursively splitting space by hyperplanes lets an in-order walk draw polygons back-to-front from any viewpoint.
 
-*True by definition.* Rank \#8402. MSC 68U05 (Computer graphics; computational geometry (digital and algorithmic aspects)), 68P05. arXiv cs.GR, cs.CG. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#5840. MSC 68U05 (Computer graphics; computational geometry (digital and algorithmic aspects)), 68P05. arXiv cs.GR, cs.CG. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A binary space partitioning (BSP) tree recursively splits Euclidean space into two convex halfspaces along chosen hyperplanes, storing scene polygons on splitting planes and recursing on each side.
 
@@ -1814,7 +1814,7 @@
 
 **Remember:** Scoring each candidate line by additive raggedness reduces globally optimal paragraph wrapping to shortest paths.
 
-*Makes the theorem clean to state or prove.* Rank \#9248. MSC 68U15 (Computing methodologies for text processing; mathematical typography), 68W05. arXiv cs.DS, cs.CL. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#7067. MSC 68U15 (Computing methodologies for text processing; mathematical typography), 68W05. arXiv cs.DS, cs.CL. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** In optimal word wrapping (Knuth–Plass typography), a paragraph is modeled as a sequence of word tokens with feasible line breaks between positions i and j assigned an additive badness cost depending only on the stretch or slack of line (i, j\].
 
@@ -1832,7 +1832,7 @@
 
 **Remember:** Joining points whose diametral disk is empty guarantees every Euclidean minimum spanning tree edge lies inside.
 
-*Rules out counterexamples.* Rank \#9285. MSC 68U05 (Computer graphics; computational geometry (digital and algorithmic aspects)). arXiv cs.CG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#7175. MSC 68U05 (Computer graphics; computational geometry (digital and algorithmic aspects)). arXiv cs.CG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The Gabriel graph of a finite planar point set joins p and q exactly when the closed disk with diameter pq contains no third point.
 
@@ -1850,7 +1850,7 @@
 
 **Remember:** Sorting points by counterclockwise turn sign from a hull corner yields a clean total order without angles.
 
-*Rules out counterexamples.* Rank \#9871. MSC 68U05 (Computer graphics; computational geometry (digital and algorithmic aspects)), 52C35. arXiv cs.CG. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#8570. MSC 68U05 (Computer graphics; computational geometry (digital and algorithmic aspects)), 52C35. arXiv cs.CG. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For labelled planar points with no three on a line, the order type records whether each ordered triple turns clockwise or counterclockwise. A hull vertex is a corner of the convex hull, the smallest convex set containing the points.
 
@@ -1868,7 +1868,7 @@
 
 **Remember:** Collecting all pairwise vectors a − b reduces two-shape distance and collision testing to checking the origin.
 
-*True by definition.* Rank \#12095. MSC 68U05 (Computer graphics; computational geometry (digital and algorithmic aspects)), 52B55. arXiv cs.CG, cs.GR. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#9420. MSC 68U05 (Computer graphics; computational geometry (digital and algorithmic aspects)), 52B55. arXiv cs.CG, cs.GR. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The difference set of two shapes A and B is the set of all vectors a − b with a in A and b in B. The length of each such vector is the distance between one point of A and one point of B.
 
@@ -1886,7 +1886,7 @@
 
 **Remember:** Splitting each edge into opposite face-oriented twins with next pointers traverses faces and vertex rings in O(1).
 
-*True by definition. Confidence: medium.* Rank \#12104. MSC 68U05 (Computer graphics; computational geometry (digital and algorithmic aspects)), 68P05. arXiv cs.GR, cs.CG. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition. Confidence: medium.* Rank \#8606. MSC 68U05 (Computer graphics; computational geometry (digital and algorithmic aspects)), 68P05. arXiv cs.GR, cs.CG. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Take a consistently oriented polygon mesh where every edge borders two faces and every vertex has a single ring of faces around it. A half-edge structure splits each edge into two opposite half edges, one for each face. Each half edge stores its twin, the reverse half edge, and its next, the following half edge around its face.
 
@@ -1902,7 +1902,7 @@
 
 **Remember:** Defining a normal by nᵀv = 0 forces transformed normals to follow (A⁻¹)ᵀ, keeping orthogonality under shear.
 
-*True by definition.* Rank \#12121. MSC 68U05 (Computer graphics; computational geometry (digital and algorithmic aspects)). arXiv cs.GR. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3769. MSC 68U05 (Computer graphics; computational geometry (digital and algorithmic aspects)). arXiv cs.GR. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A normal covector to a plane is a nonzero linear functional that is zero on every tangent vector of the plane. Its coefficient column n gives the plane equation nᵀv = 0. An invertible linear map A transports the plane, and the new equation must hold at Av exactly when the old one holds at v.
 
@@ -1918,7 +1918,7 @@
 
 **Remember:** Defining erosion as translations keeping probe B inside A turns successive erosions into one erosion by B + C.
 
-*True by definition.* Rank \#12655. MSC 68U10 (Computing methodologies for image processing). arXiv cs.CV. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8117. MSC 68U10 (Computing methodologies for image processing). arXiv cs.CV. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Eroding a shape A by a probe B keeps the positions x where the whole translated probe x + B fits inside A.
 
@@ -1934,7 +1934,7 @@
 
 **Remember:** Canceling complementary literals from two clauses gives a single rule that derives the empty clause iff unsat.
 
-*Makes the theorem clean to state or prove.* Rank \#232. MSC 68V15 (Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)), 03B35, 03F20. arXiv cs.LO, math.LO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#1654. MSC 68V15 (Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)), 03B35, 03F20. arXiv cs.LO, math.LO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Given two clauses (C ∨ p) and (D ∨ ¬p) containing complementary literals, the resolution rule infers their resolvent (C ∨ D). A clause set is refuted when repeated resolution derives the empty clause.
 
@@ -1952,7 +1952,7 @@
 
 **Remember:** Computing on closed intervals \[a,b\] with outward rounding guarantees every exact real result stays inside the box.
 
-*Makes the theorem clean to state or prove.* Rank \#1775. MSC 68V05 (Computer assisted proofs of proofs-by-exhaustion type), 65G30, 97N20. arXiv cs.MS, math.NA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#543. MSC 68V05 (Computer assisted proofs of proofs-by-exhaustion type), 65G30, 97N20. arXiv cs.MS, math.NA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Interval arithmetic computes on closed real intervals \[a, b\] by defining each operation \[a,b\] ∘ \[c,d\] to enclose {x ∘ y : x ∈ \[a,b\], y ∈ \[c,d\]}, rounding lower endpoints down and upper endpoints up in finite precision.
 
@@ -1970,7 +1970,7 @@
 
 **Remember:** Defining an MGU as a unifier through which all others factor lets provers instantiate terms only as needed.
 
-*True by definition.* Rank \#2367. MSC 68V15 (Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)), 68N17. arXiv cs.LO, cs.PL. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#2079. MSC 68V15 (Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)), 68N17. arXiv cs.LO, cs.PL. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** A substitution σ unifies two first-order terms s and t if sσ = tσ. It is a most general unifier (MGU) if every unifier θ of s and t factors as θ = τ ∘ σ for some substitution τ.
 
@@ -1989,7 +1989,7 @@
 
 **Remember:** Making \`thm\` an abstract type built only by primitive kernel rules guarantees soundness for any tactic.
 
-*Rules out counterexamples.* Rank \#3095. MSC 68V15 (Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)), 68V20. arXiv cs.LO, cs.PL. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#5223. MSC 68V15 (Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)), 68V20. arXiv cs.LO, cs.PL. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The LCF (Logic for Computable Functions) architecture encapsulates proven theorems in an abstract data type whose only constructors are the primitive axioms and inference rules of a small trusted logical kernel.
 
@@ -2007,7 +2007,7 @@
 
 **Remember:** Assigning a fresh variable to every gate turns any Boolean circuit into an equisatisfiable linear-size 3-CNF.
 
-*Makes the theorem clean to state or prove.* Rank \#7687. MSC 68V15 (Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)), 68R07. arXiv cs.LO, cs.CC. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#7362. MSC 68V15 (Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)), 68R07. arXiv cs.LO, cs.CC. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Tseitin transformation introduces one fresh Boolean variable per gate of a logic circuit, adds constant-size clauses asserting that each variable equals its gate's output, and asserts the top output variable is true.
 
@@ -2025,7 +2025,7 @@
 
 **Remember:** Storing machine-checked definitions in one unified dependency library lets new proofs reuse prior results directly.
 
-*Makes the theorem clean to state or prove.* Rank \#9318. MSC 68V35 (Digital mathematics libraries and repositories), 68V20. arXiv cs.LO, cs.DL. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#7342. MSC 68V35 (Digital mathematics libraries and repositories), 68V20. arXiv cs.LO, cs.DL. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A centralized formalized mathematics library (pioneered by the Mizar Mathematical Library) stores definitions, axioms, and mechanically verified theorems in one shared formal language and coherent acyclic import graph.
 
@@ -2043,7 +2043,7 @@
 
 **Remember:** Pairing visual layout trees with semantic operator trees makes web math both renderable and machine-evaluable.
 
-*Makes the theorem clean to state or prove.* Rank \#10375. MSC 68V25 (Presentation and content markup for mathematics), 68V30. arXiv cs.MS, cs.DL. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#5753. MSC 68V25 (Presentation and content markup for mathematics), 68V30. arXiv cs.MS, cs.DL. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** MathML defines two coordinated XML markup vocabularies for mathematical expressions: Presentation MathML encodes 2D visual layout boxes, while Content MathML encodes explicit semantic operator–argument trees.
 
@@ -2061,7 +2061,7 @@
 
 **Remember:** Binding each symbol to a named Content Dictionary lets different algebra systems exchange formulas unambiguously.
 
-*Makes the theorem clean to state or prove.* Rank \#10916. MSC 68V25 (Presentation and content markup for mathematics), 68V30. arXiv cs.MS, cs.SC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#8419. MSC 68V25 (Presentation and content markup for mathematics), 68V30. arXiv cs.MS, cs.SC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** OpenMath represents mathematical objects as structured trees whose atomic symbols reference named definitions inside extensible Content Dictionaries, specifying both informal and formal mathematical properties.
 
@@ -2079,7 +2079,7 @@
 
 **Remember:** Lifting markup from formulas to statements and theory graphs makes whole math repositories machine-interoperable.
 
-*Makes the theorem clean to state or prove.* Rank \#10940. MSC 68V35 (Digital mathematics libraries and repositories), 68V30. arXiv cs.DL, cs.MS. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#10108. MSC 68V35 (Digital mathematics libraries and repositories), 68V30. arXiv cs.DL, cs.MS. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** OMDoc (Open Mathematical Documents) is a three-layer semantic markup format that extends formula-level OpenMath/MathML to statement-level objects (definitions, theorems, proofs) and theory-level import graphs.
 
@@ -2097,7 +2097,7 @@
 
 **Remember:** Pairing roots of unity ω with −ω splits even and odd terms into two half-size DFTs, cutting cost to O(n log n).
 
-*True by definition.* Rank \#241. MSC 68W30 (Symbolic computation and algebraic computation), 65T50. arXiv cs.DS, cs.SC. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#140. MSC 68W30 (Symbolic computation and algebraic computation), 65T50. arXiv cs.DS, cs.SC. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The discrete Fourier transform evaluates a degree-(n−1) polynomial at the n complex (or finite-field) roots of unity ω<sup>k</sup>, turning convolution into pointwise multiplication. The fast Fourier transform (FFT) factors this evaluation recursively using ω<sup>(k + n/2)</sup> = −ω<sup>k</sup>.
 
@@ -2115,7 +2115,7 @@
 
 **Remember:** Defining amortized cost as actual cost plus potential change makes intermediate potentials cancel across runs.
 
-*True by definition.* Rank \#349. MSC 68W40 (Analysis of algorithms). arXiv cs.DS. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#1375. MSC 68W40 (Analysis of algorithms). arXiv cs.DS. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A potential assigns a number to each state of a data structure. The amortized cost of an operation is its actual cost plus the change in potential that it causes.
 
@@ -2131,7 +2131,7 @@
 
 **Remember:** Encoding slack forward and flow backward makes a flow maximum iff no s–t path remains in the residual graph.
 
-*True by definition.* Rank \#641. MSC 68W05 (Nonnumerical algorithms). arXiv cs.DS. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#2981. MSC 68W05 (Nonnumerical algorithms). arXiv cs.DS. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A feasible flow f in a finite network obeys 0 ≤ f ≤ c on each edge, where c is the capacity. It also conserves flow at every vertex other than the source and the sink. Its residual graph has a forward edge of capacity c−f where f &lt; c, and a backward edge of capacity f where f &gt; 0.
 
@@ -2149,7 +2149,7 @@
 
 **Remember:** Replacing x<sub>i</sub> ∈ {0,1} by 0 ≤ x<sub>i</sub> ≤ 1 yields a polynomial-time LP optimum bounding the unknown integer optimum.
 
-*Makes the theorem clean to state or prove.* Rank \#1214. MSC 68W25 (Approximation algorithms), 90C10. arXiv cs.DS, math.OC. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#3850. MSC 68W25 (Approximation algorithms), 90C10. arXiv cs.DS, math.OC. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The linear programming relaxation of a 0–1 integer program replaces discrete constraints x<sub>i</sub> ∈ {0, 1} with continuous linear inequalities 0 ≤ x<sub>i</sub> ≤ 1, enlarging the feasible region to a convex polytope.
 
@@ -2167,7 +2167,7 @@
 
 **Remember:** A nonzero degree-d polynomial vanishes on at most d/\|S\| of any grid S<sup>n</sup>, reducing identity testing to random probes.
 
-*Makes the theorem clean to state or prove.* Rank \#1234. MSC 68W30 (Symbolic computation and algebraic computation), 68W20. arXiv cs.DS, cs.SC. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#4044. MSC 68W30 (Symbolic computation and algebraic computation), 68W20. arXiv cs.DS, cs.SC. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** For a nonzero total-degree-d polynomial P(x<sub>1</sub>,…,x<sub>n</sub>) over a field (or integral domain) and any finite subset S, the Schwartz–Zippel root bound measures the fraction of grid points in S<sup>n</sup> where P vanishes.
 
@@ -2185,7 +2185,7 @@
 
 **Remember:** Randomizing h so distinct keys collide with probability ≤ 1/m bounds lookup time without input assumptions.
 
-*True by definition.* Rank \#1803. MSC 68W20 (Randomized algorithms). arXiv cs.DS. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2571. MSC 68W20 (Randomized algorithms). arXiv cs.DS. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A universal family is a set of functions from keys to m bins. A function chosen uniformly at random from it puts any two fixed distinct keys in the same bin with probability at most 1/m.
 
@@ -2203,7 +2203,7 @@
 
 **Remember:** Advancing clocks past received stamps plus tie-breaking by node ID turns causal order into a total order.
 
-*True by definition.* Rank \#2399. MSC 68W15 (Distributed algorithms), 68M14. arXiv cs.DC. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#4563. MSC 68W15 (Distributed algorithms), 68M14. arXiv cs.DC. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** One event happens before another if a chain of local steps and message deliveries leads from the first to the second. Lamport timestamps are numbers that increase strictly along each process. A receipt gets a number larger than both the previous timestamp of its process and the timestamp of the message.
 
@@ -2221,7 +2221,7 @@
 
 **Remember:** Sorting all suffix start positions puts all matches of any pattern into one contiguous binary-searchable range.
 
-*True by definition.* Rank \#3129. MSC 68W32 (Algorithms on strings), 68R15. arXiv cs.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4479. MSC 68W32 (Algorithms on strings), 68R15. arXiv cs.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A suffix array lists the starting positions of a string’s suffixes in dictionary order of the suffixes.
 
@@ -2239,7 +2239,7 @@
 
 **Remember:** Representing each set by its first item in a random order makes two sketches match with probability \|A∩B\|/\|A∪B\|.
 
-*True by definition.* Rank \#4013. MSC 68W20 (Randomized algorithms), 68W25. arXiv cs.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#5925. MSC 68W20 (Randomized algorithms), 68W25. arXiv cs.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Pick one uniformly random order of a finite universe and represent each nonempty set by its first element in that order. The Jaccard similarity of two sets is the size of their intersection divided by the size of their union.
 
@@ -2257,7 +2257,7 @@
 
 **Remember:** Weakening full to pairwise independence keeps variance additivity intact while shrinking sample spaces to poly(n).
 
-*Makes the theorem clean to state or prove.* Rank \#4898. MSC 68W20 (Randomized algorithms), 60C05. arXiv cs.DS, cs.CC. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#4690. MSC 68W20 (Randomized algorithms), 60C05. arXiv cs.DS, cs.CC. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A family of random variables X<sub>1</sub>,…,X<sub>n</sub> is pairwise independent if every pair (X<sub>i</sub>, X<sub>j</sub>) with i ≠ j has a product joint distribution, without requiring higher-order tuples to be independent.
 
@@ -2275,7 +2275,7 @@
 
 **Remember:** Contracting a random edge avoids a min-cut with probability ≥ 1 − 2/r, telescoping to ≥ 2/(n(n−1)) survival.
 
-*True by definition.* Rank \#4935. MSC 68W20 (Randomized algorithms), 05C85. arXiv cs.DS, math.CO. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#5173. MSC 68W20 (Randomized algorithms), 05C85. arXiv cs.DS, math.CO. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Edge contraction merges the endpoints of a chosen edge into one supernode while keeping parallel edges and deleting self-loops. Karger's algorithm repeats uniformly random edge contraction until two supernodes remain, outputting the cut between them.
 
@@ -2293,7 +2293,7 @@
 
 **Remember:** Hashing non-negative updates into d tables and returning their minimum never undercounts and bounds noise by ε‖a‖<sub>1</sub>.
 
-*True by definition.* Rank \#4967. MSC 68W27 (Online algorithms; streaming algorithms), 68W20. arXiv cs.DS. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#8141. MSC 68W27 (Online algorithms; streaming algorithms), 68W20. arXiv cs.DS. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A count–min sketch maintains d × w counters indexed by d pairwise-independent hash functions; each increment adds to one cell per row, and a point query returns the minimum of the d cells for that key.
 
@@ -2311,7 +2311,7 @@
 
 **Remember:** Splitting a parallel DAG into total work W and critical-path depth D bounds p-processor time by W/p + D.
 
-*Makes the theorem clean to state or prove.* Rank \#5891. MSC 68W10 (Parallel algorithms in computer science), 68W40. arXiv cs.DC, cs.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#8360. MSC 68W10 (Parallel algorithms in computer science), 68W40. arXiv cs.DC, cs.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a parallel computation modeled as a DAG of unit operations, its work T<sub>1</sub> is the total number of operations and its span (or depth) T<sub>∞</sub> is the length of the longest directed dependency chain.
 
@@ -2330,7 +2330,7 @@
 
 **Remember:** Comparing online cost to an omniscient offline optimum on every request sequence yields distribution-free bounds.
 
-*Makes the theorem clean to state or prove.* Rank \#5923. MSC 68W27 (Online algorithms; streaming algorithms), 68W40. arXiv cs.DS. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#7911. MSC 68W27 (Online algorithms; streaming algorithms), 68W40. arXiv cs.DS. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** An online algorithm serving requests one by one without seeing the future is c-competitive if, on every request sequence σ, its cost is at most c · OPT(σ) + b for a constant b, where OPT(σ) is the optimal offline cost.
 
@@ -2349,7 +2349,7 @@
 
 **Remember:** Keeping the first k items and swapping item i in with probability k/i preserves exact k/n uniformity by induction.
 
-*True by definition.* Rank \#5954. MSC 68W27 (Online algorithms; streaming algorithms), 68W20. arXiv cs.DS. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#6225. MSC 68W27 (Online algorithms; streaming algorithms), 68W20. arXiv cs.DS. Level 2: later undergraduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Reservoir sampling stores the first k stream elements in a buffer and, for each subsequent element i &gt; k, includes it with probability k/i by overwriting a uniformly random slot in the buffer.
 
@@ -2367,7 +2367,7 @@
 
 **Remember:** Counting causal predecessors per process makes componentwise vector comparison match happened-before iff.
 
-*True by definition.* Rank \#7727. MSC 68W15 (Distributed algorithms). arXiv cs.DC. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#7260. MSC 68W15 (Distributed algorithms). arXiv cs.DC. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The causal history of an event is the event and everything that causally precedes it. Causal precedence is the transitive closure of local event order and the links from each send to its receipt. The vector clock of an event records, for each process, how many events of that process lie in its causal history.
 
@@ -2385,7 +2385,7 @@
 
 **Remember:** Replacing every pointer p(v) with p(p(v)) in parallel doubles jump reach each step, ranking an n-list in O(log n).
 
-*True by definition.* Rank \#7762. MSC 68W10 (Parallel algorithms in computer science), 68P05. arXiv cs.DC, cs.DS. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9914. MSC 68W10 (Parallel algorithms in computer science), 68P05. arXiv cs.DC, cs.DS. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Pointer jumping (path doubling) operates on a forest of parent pointers by simultaneously updating every node's pointer p(v) ← p(p(v)) and accumulating associative edge weights along the merged jump.
 
@@ -2403,7 +2403,7 @@
 
 **Remember:** Defining bisection width as the minimum equal-halves cut immediately yields the VLSI chip bound A T² = Ω(I²).
 
-*True by definition.* Rank \#7797. MSC 68W35 (Hardware implementations of nonnumerical algorithms (VLSI algorithms, etc.)), 68M10. arXiv cs.AR, cs.DC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#9255. MSC 68W35 (Hardware implementations of nonnumerical algorithms (VLSI algorithms, etc.)), 68M10. arXiv cs.AR, cs.DC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The bisection bandwidth (or bisection width) of a hardware network or VLSI layout graph is the minimum total link capacity crossing any partition of its nodes into two equal halves.
 
@@ -2421,7 +2421,7 @@
 
 **Remember:** Recording longest common prefixes of neighboring sorted suffixes turns any pair's shared prefix into a range min.
 
-*True by definition.* Rank \#7823. MSC 68W32 (Algorithms on strings), 68R15. arXiv cs.DS. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#7589. MSC 68W32 (Algorithms on strings), 68R15. arXiv cs.DS. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Sort all suffixes of a string in dictionary order. The longest-common-prefix array records, for each adjacent pair in this order, the length of their longest common prefix.
 
@@ -2439,7 +2439,7 @@
 
 **Remember:** Wildcard templates H with order o(H) and span δ(H) bound how short, above-average building blocks survive crossover.
 
-*Makes the theorem clean to state or prove.* Rank \#8433. MSC 68W50 (Evolutionary algorithms, genetic algorithms (computational aspects)), 68T20. arXiv cs.NE. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#7993. MSC 68W50 (Evolutionary algorithms, genetic algorithms (computational aspects)), 68T20. arXiv cs.NE. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A schema H is a template over {0, 1, \*} specifying fixed bits at certain positions; its order o(H) is its number of fixed bits and its defining length δ(H) is the distance between its first and last fixed positions.
 
@@ -2457,7 +2457,7 @@
 
 **Remember:** Linking each trie node to its longest proper suffix in the trie finds all dictionary matches without backtracking.
 
-*True by definition.* Rank \#9899. MSC 68W32 (Algorithms on strings), 68R15. arXiv cs.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#7086. MSC 68W32 (Algorithms on strings), 68R15. arXiv cs.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Build the tree of all prefixes of the dictionary’s nonempty words, with the empty prefix at the root and the nodes for whole words marked. Each nonroot node has a suffix link to the node of its longest proper suffix that is in the tree.
 
@@ -2475,7 +2475,7 @@
 
 **Remember:** Appending a unique end marker preserves equal-letter order between first and last columns, making BWT invertible.
 
-*Rules out counterexamples.* Rank \#9927. MSC 68W32 (Algorithms on strings), 68R15. arXiv cs.DS. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#6950. MSC 68W32 (Algorithms on strings), 68R15. arXiv cs.DS. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The Burrows–Wheeler transform appends a marker that occurs nowhere else, sorts all cyclic rotations of the marked string, and keeps the last column. The unique marker singles out the rotation that is the original string.
 
@@ -2491,7 +2491,7 @@
 
 **Remember:** Modeling allowed cuckoo buckets as a bipartite graph makes key placement exist iff Hall's condition holds.
 
-*Makes the theorem clean to state or prove.* Rank \#10401. MSC 68W05 (Nonnumerical algorithms), 05C85. arXiv cs.DS. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#8936. MSC 68W05 (Nonnumerical algorithms), 05C85. arXiv cs.DS. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In cuckoo hashing, consider the bipartite graph that joins each key to every slot where it may be stored. A location that holds several keys counts as several slots, and each overflow slot, if overflow storage is allowed, is joined to every key. A placement is a matching in this graph that gives every key its own slot.
 
@@ -2509,7 +2509,7 @@
 
 **Remember:** Requiring edge costs to obey d(u,w) ≤ d(u,v) + d(v,w) lets bypassing repeated MST tour nodes never add cost.
 
-*Rules out counterexamples.* Rank \#10968. MSC 68W25 (Approximation algorithms). arXiv cs.DS. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#8813. MSC 68W25 (Approximation algorithms). arXiv cs.DS. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** In the metric traveling salesman problem, every pair of vertices is joined by an edge whose cost is their distance in a finite metric space. So, by the triangle inequality, going straight from u to w never costs more than going through v.
 
@@ -2527,7 +2527,7 @@
 
 **Remember:** Letting faulty nodes send conflicting messages proves unauthenticated consensus requires n ≥ 3f + 1 nodes.
 
-*Rules out counterexamples.* Rank \#926. MSC 68M15 (Reliability, testing and fault tolerance of networks and computer systems), 68M14. arXiv cs.DC, cs.CR. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#3586. MSC 68M15 (Reliability, testing and fault tolerance of networks and computer systems), 68M14. arXiv cs.DC, cs.CR. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A Byzantine fault models a faulty process that may deviate arbitrarily from its protocol, including crashing, colluding, or sending contradictory messages to different honest observers.
 
@@ -2545,7 +2545,7 @@
 
 **Remember:** Defining consistency as linearizability and availability as total response rules out surviving partitions.
 
-*Makes the theorem clean to state or prove.* Rank \#2572. MSC 68M14 (Distributed systems), 68P15. arXiv cs.DC, cs.DB. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove.* Rank \#5047. MSC 68M14 (Distributed systems), 68P15. arXiv cs.DC, cs.DB. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** Consistency means that completed register operations fit one order that respects real time, and each read returns the latest earlier write, or the initial value. Availability means that every request at a working node gets an answer. Partition tolerance means that both must hold even when all messages between two groups of nodes are lost.
 
@@ -2563,7 +2563,7 @@
 
 **Remember:** Requiring serial orders to respect real-time finish-before-start lets linearizability compose per object.
 
-*Makes the theorem clean to state or prove.* Rank \#3293. MSC 68M14 (Distributed systems), 68W15. arXiv cs.DC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#7173. MSC 68M14 (Distributed systems), 68W15. arXiv cs.DC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A history of completed operations is linearizable when they fit in one serial order that gives each object its specified results and respects real time. Respecting real time means that an operation that finishes before another starts comes first.
 
@@ -2581,7 +2581,7 @@
 
 **Remember:** Specifying crash oracles by completeness and accuracy pinpoints ◊S as the weakest detector solving consensus.
 
-*Makes the theorem clean to state or prove.* Rank \#3323. MSC 68M14 (Distributed systems), 68W15. arXiv cs.DC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#10398. MSC 68M14 (Distributed systems), 68W15. arXiv cs.DC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An unreliable failure detector is a distributed oracle providing each process with a list of processes suspected to have crashed, specified abstractly by completeness (crashed nodes are eventually suspected) and accuracy (some correct node is eventually never suspected).
 
@@ -2599,7 +2599,7 @@
 
 **Remember:** Omitting cache parameters (M, B) from recursive algorithms makes optimal I/O bounds hold at every cache level.
 
-*Makes the theorem clean to state or prove.* Rank \#4196. MSC 68M01 (General theory of computer systems), 68P05. arXiv cs.DS, cs.AR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#8809. MSC 68M01 (General theory of computer systems), 68P05. arXiv cs.DS, cs.AR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A cache-oblivious algorithm operates in the ideal-cache model without knowing the cache capacity M or cache-line size B. Its memory transfers are analyzed against an optimal replacement policy for arbitrary unknown parameters (M, B).
 
@@ -2617,7 +2617,7 @@
 
 **Remember:** Guaranteeing every thread (wait-free) or some thread (lock-free) finishes in finite steps eliminates deadlocks.
 
-*Rules out counterexamples.* Rank \#4226. MSC 68M14 (Distributed systems), 68Q85. arXiv cs.DC. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#7793. MSC 68M14 (Distributed systems), 68Q85. arXiv cs.DC. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A concurrent algorithm is non-blocking if halting or delaying any thread cannot prevent other threads from making progress. It is lock-free when some active operation always finishes in finitely many steps, and wait-free when every active thread finishes its own operation in a bounded number of steps.
 
@@ -2635,7 +2635,7 @@
 
 **Remember:** Idealizing crypto as a black-box term algebra under an active network attacker makes protocol checking decidable.
 
-*Makes the theorem clean to state or prove.* Rank \#5165. MSC 68M25 (Computer security), 68P25. arXiv cs.CR, cs.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#9790. MSC 68M25 (Computer security), 68P25. arXiv cs.CR, cs.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Dolev–Yao adversary model treats messages as abstract symbolic terms built from keys, nonces, and black-box encryption constructors; the attacker controls the entire network (intercepting, replaying, and forging terms) but can decrypt only with the matching key.
 
@@ -2653,7 +2653,7 @@
 
 **Remember:** Requiring finite convergence from any initial state guarantees automatic recovery from all transient faults.
 
-*True by definition.* Rank \#6172. MSC 68M15 (Reliability, testing and fault tolerance of networks and computer systems), 68M14. arXiv cs.DC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#10290. MSC 68M15 (Reliability, testing and fault tolerance of networks and computer systems), 68M14. arXiv cs.DC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A distributed system is self-stabilizing with respect to a set of legitimate states if, starting from any arbitrary global state, every execution reaches a legitimate state in finitely many steps (convergence) and remains legitimate thereafter (closure).
 
@@ -2671,7 +2671,7 @@
 
 **Remember:** Choosing lattice shortcuts with probability ∝ d(u, v)<sup>−r</sup> gives O(log² n) local greedy routing iff r = d.
 
-*Makes the theorem clean to state or prove.* Rank \#6810. MSC 68M11 (Internet topics), 68R10. arXiv cs.SI, cs.DS. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#11054. MSC 68M11 (Internet topics), 68R10. arXiv cs.SI, cs.DS. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** In Kleinberg's small-world grid model on a d-dimensional lattice, each node connects to its local grid neighbors plus random long-range contacts chosen with probability proportional to lattice distance d(u, v)<sup>−r</sup>. Decentralized greedy routing forwards each message to the neighbor closest to the target using only local coordinates.
 
@@ -2689,7 +2689,7 @@
 
 **Remember:** Bounding traffic and servers by min-plus curves collapses multi-hop delay and backlog into one convolution.
 
-*True by definition.* Rank \#6852. MSC 68M20 (Performance evaluation, queueing, and scheduling in the context of computer systems), 68M12. arXiv cs.NI, cs.PF. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#10569. MSC 68M20 (Performance evaluation, queueing, and scheduling in the context of computer systems), 68M12. arXiv cs.NI, cs.PF. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In deterministic network calculus, a cumulative traffic flow R(t) has arrival curve α if R(t) − R(s) ≤ α(t − s) for all s ≤ t, and a network element offers service curve β if its output satisfies R\*(t) ≥ inf<sub>0 ≤ s ≤ t</sub> (R(s) + β(t − s)), written R\* ≥ R ⊗ β in min-plus convolution.
 
@@ -2707,7 +2707,7 @@
 
 **Remember:** Requiring low outputs to be invariant under all high inputs makes secrecy checkable via step-by-step unwinding.
 
-*True by definition.* Rank \#10575. MSC 68M25 (Computer security), 68Q60. arXiv cs.CR, cs.LO. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#12725. MSC 68M25 (Computer security), 68Q60. arXiv cs.CR, cs.LO. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Partition inputs and outputs into low (public) and high (secret) levels. A system satisfies noninterference if every sequence of low inputs produces the exact same low outputs regardless of what high inputs occur.
 
@@ -2726,7 +2726,7 @@
 
 **Remember:** Making replica merge a commutative, associative, idempotent least upper bound guarantees CRDT convergence.
 
-*True by definition.* Rank \#10608. MSC 68M14 (Distributed systems). arXiv cs.DC. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#9915. MSC 68M14 (Distributed systems). arXiv cs.DC. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Replica states form a partial order with a least initial state, in which any two states have a least upper bound, called their join. Each local update moves a state upward, and merging two states takes their join.
 
@@ -2744,7 +2744,7 @@
 
 **Remember:** Splitting 'well-typed programs never get stuck' into progress and preservation yields pure structural induction.
 
-*Makes the theorem clean to state or prove.* Rank \#399. MSC 68N15 (Theory of programming languages), 03B38, 97P40. arXiv cs.PL, cs.LO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#2561. MSC 68N15 (Theory of programming languages), 03B38, 97P40. arXiv cs.PL, cs.LO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Progress means that every closed, well-typed program is a value or can take a step. Preservation means that every step from a well-typed program yields a program of the same type.
 
@@ -2762,7 +2762,7 @@
 
 **Remember:** Packaging effects as a type constructor with return, bind, and three monad laws preserves equational reasoning.
 
-*True by definition.* Rank \#1392. MSC 68N18 (Functional programming and lambda calculus), 18C15. arXiv cs.PL, math.CT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#3379. MSC 68N18 (Functional programming and lambda calculus), 18C15. arXiv cs.PL, math.CT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A monad in functional programming is a type constructor M with operations return : A → M(A) and bind : M(A) × (A → M(B)) → M(B) satisfying left unit, right unit, and associativity laws.
 
@@ -2780,7 +2780,7 @@
 
 **Remember:** Generalizing type variables only at let-bindings keeps principal types computable by first-order unification.
 
-*Rules out counterexamples.* Rank \#3354. MSC 68N15 (Theory of programming languages), 03B38. arXiv cs.PL, cs.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#6422. MSC 68N15 (Theory of programming languages), 03B38. arXiv cs.PL, cs.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** The Hindley–Milner type system makes a name polymorphic, that is, usable at several types, only when a let binds it. The let generalizes the inferred type over the type variables that are not free in the environment. Each use replaces those variables with monotypes, which are types without quantifiers, and a lambda parameter keeps one monotype throughout its scope.
 
@@ -2799,7 +2799,7 @@
 
 **Remember:** Polymorphic functions preserving arbitrary relations between type arguments obey free laws from types alone.
 
-*True by definition.* Rank \#3388. MSC 68N18 (Functional programming and lambda calculus), 68Q55. arXiv cs.PL, cs.LO. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9074. MSC 68N18 (Functional programming and lambda calculus), 68Q55. arXiv cs.PL, cs.LO. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A polymorphic function is relationally parametric if, for every relation R between instantiating types A and B, instantiating the function at A and B maps R-related inputs to R-related outputs.
 
@@ -2818,7 +2818,7 @@
 
 **Remember:** Dropping contraction and weakening lets types enforce unique ownership and forbid use-after-free statically.
 
-*Rules out counterexamples.* Rank \#4255. MSC 68N19 (Other programming paradigms (object-oriented, sequential, concurrent, automatic, etc.)), 68N15. arXiv cs.PL, cs.LO. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#9798. MSC 68N19 (Other programming paradigms (object-oriented, sequential, concurrent, automatic, etc.)), 68N15. arXiv cs.PL, cs.LO. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A substructural type system restricts one or more structural typing rules—such as contraction (duplicating a variable) or weakening (discarding a variable)—so linear values must be used exactly once and affine values at most once.
 
@@ -2836,7 +2836,7 @@
 
 **Remember:** Restricting let-polymorphism to syntactic values stops mutable references from breaking type safety.
 
-*Rules out counterexamples.* Rank \#6882. MSC 68N15 (Theory of programming languages), 03B38. arXiv cs.PL, cs.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#11643. MSC 68N15 (Theory of programming languages), 03B38. arXiv cs.PL, cs.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** The ML value restriction gives a let-bound name a polymorphic type, one usable at several types, only when the bound expression is a syntactic value. A syntactic value is a variable, a constant, a function, or an immutable constructor applied to values. Allocating a reference cell is an application, so it is not a syntactic value.
 
@@ -2854,7 +2854,7 @@
 
 **Remember:** Defining B to refine A iff B satisfies every Hoare triple of A makes stepwise program derivation transitive.
 
-*True by definition.* Rank \#6916. MSC 68N30 (Mathematical aspects of software engineering (specification, verification, metrics, requirements, etc.)), 68Q60. arXiv cs.SE, cs.LO. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#12154. MSC 68N30 (Mathematical aspects of software engineering (specification, verification, metrics, requirements, etc.)), 68Q60. arXiv cs.SE, cs.LO. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** In the refinement calculus, both abstract specifications and executable programs live in one wide-spectrum language; program B refines A (A ⊑ B) if every Hoare triple {P} A {Q} satisfied by A is also satisfied by B (equivalently, wp(A, Q) ⇒ wp(B, Q) for all postconditions Q).
 
@@ -2872,7 +2872,7 @@
 
 **Remember:** Indexing syntax by context and type turns type preservation into an invariant checked by construction.
 
-*True by definition.* Rank \#8633. MSC 68N15 (Theory of programming languages), 03B38. arXiv cs.PL, cs.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#9654. MSC 68N15 (Theory of programming languages), 03B38. arXiv cs.PL, cs.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Intrinsically typed terms come in families Term(Γ,A), one for each context Γ and type A, built only by the typed term constructors. A reduction step is a relation inside one family Term(Γ,A), so each rule must produce a step between two terms of that family.
 
@@ -2890,7 +2890,7 @@
 
 **Remember:** Tagging the finitely many lambdas in a program turns every higher-order call into a first-order apply dispatch.
 
-*True by definition.* Rank \#8673. MSC 68N20 (Theory of compilers and interpreters), 68N18. arXiv cs.PL. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#11948. MSC 68N20 (Theory of compilers and interpreters), 68N18. arXiv cs.PL. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Defunctionalization replaces every function abstraction in a whole program with a data constructor tagged by a unique identifier storing its free variables, and replaces every function application with a call to a single first-order apply dispatcher.
 
@@ -2908,7 +2908,7 @@
 
 **Remember:** Passing an explicit continuation for the rest of the program makes evaluation order explicit and invariant.
 
-*True by definition.* Rank \#10105. MSC 68N18 (Functional programming and lambda calculus), 68Q55. arXiv cs.PL, cs.LO. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#8664. MSC 68N18 (Functional programming and lambda calculus), 68Q55. arXiv cs.PL, cs.LO. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A term is in restricted continuation-passing form when every application has a variable or a lambda abstraction as its argument, never a compound expression. Each function passes its result to a continuation instead of returning it.
 
@@ -2928,7 +2928,7 @@
 
 **Remember:** Defining applicative functors by a unit and product pairing makes their composites applicative directly.
 
-*True by definition.* Rank \#10139. MSC 68N18 (Functional programming and lambda calculus), 18M05. arXiv cs.PL, math.CT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#10504. MSC 68N18 (Functional programming and lambda calculus), 18M05. arXiv cs.PL, math.CT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An applicative functor F on sets is a functor from sets to sets with a unit element in F(1) and a natural pairing F(A) × F(B) → F(A × B). The pairing obeys left unit, right unit and associativity laws, up to the canonical product identifications.
 
@@ -2946,7 +2946,7 @@
 
 **Remember:** Intersecting all Herbrand models yields one canonical model whose ground facts equal all logical consequences.
 
-*True by definition.* Rank \#10639. MSC 68N17 (Logic programming), 03B70, 03C05. arXiv cs.LO, math.LO. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#9827. MSC 68N17 (Logic programming), 03B70, 03C05. arXiv cs.LO, math.LO. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A definite Horn clause says that a conjunction of atoms implies one atom. Over a signature with a constant and no built-in equality, a Herbrand model has the ground (variable-free) terms as elements, with functions forming terms. The least Herbrand model of a set of definite Horn clauses is the set of ground atoms true in every Herbrand model of the clauses.
 
@@ -2964,7 +2964,7 @@
 
 **Remember:** Matching the verifier's transcript with a witness-free simulator formalizes zero leakage and proves composition.
 
-*Makes the theorem clean to state or prove.* Rank \#520. MSC 68P25 (Data encryption (aspects in computer science)), 68Q10. arXiv cs.CR, cs.CC. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#2676. MSC 68P25 (Data encryption (aspects in computer science)), 68Q10. arXiv cs.CR, cs.CC. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** An interactive proof (P, V) is zero-knowledge if, for every efficient verifier V̂, there is an efficient simulator S given only the statement x (and no witness) whose output distribution is indistinguishable from V̂'s view when interacting with P.
 
@@ -2983,7 +2983,7 @@
 
 **Remember:** Bounding Pr\[M(D)∈S\] ≤ exp(ε)Pr\[M(D′)∈S\] makes independent releases add ε and post-processing preserve ε.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#536. MSC 68P27 (Privacy of data). arXiv cs.CR, stat.ME. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#4074. MSC 68P27 (Privacy of data). arXiv cs.CR, stat.ME. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A randomized mechanism M is ε-differentially private if one person’s record changes the chance of any output event by at most a factor exp(ε). Precisely, Pr\[M(D) ∈ S\] ≤ exp(ε) Pr\[M(D′) ∈ S\] for every measurable event S and all databases D, D′ that differ in one person’s record.
 
@@ -3001,7 +3001,7 @@
 
 **Remember:** Hashing close points to collide with probability p₁ &gt; p₂ solves approximate nearest neighbor in O(n<sup>ρ</sup>) time.
 
-*True by definition.* Rank \#3430. MSC 68P20 (Information storage and retrieval of data), 68P10. arXiv cs.DS, cs.IR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7870. MSC 68P20 (Information storage and retrieval of data), 68P10. arXiv cs.DS, cs.IR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A hash family is (r, c r, p<sub>1</sub>, p<sub>2</sub>)-locality-sensitive if any two points within distance r collide with probability at least p<sub>1</sub>, while points farther than c r collide with probability at most p<sub>2</sub> &lt; p<sub>1</sub>.
 
@@ -3019,7 +3019,7 @@
 
 **Remember:** Making CPU work free and charging only memory reads isolates information bottlenecks for unconditional bounds.
 
-*Makes the theorem clean to state or prove.* Rank \#4279. MSC 68P01 (General topics in the theory of data), 68Q17. arXiv cs.DS, cs.CC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#10732. MSC 68P01 (General topics in the theory of data), 68Q17. arXiv cs.DS, cs.CC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** In Yao's cell-probe model, a data structure is stored in memory words of w bits; an algorithm answering queries or performing updates pays unit cost per memory cell read or written while all internal computation is completely free.
 
@@ -3037,7 +3037,7 @@
 
 **Remember:** Measuring space against the optimum Z = ⌈log₂ \|C\|⌉ defines Z + o(Z) structures answering queries in place.
 
-*Makes the theorem clean to state or prove.* Rank \#6195. MSC 68P01 (General topics in the theory of data), 68P05. arXiv cs.DS. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#8978. MSC 68P01 (General topics in the theory of data), 68P05. arXiv cs.DS. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** For a combinatorial family of size \|C\| whose information-theoretic minimum encoding uses Z = ⌈log₂ \|C\|⌉ bits, a data structure is succinct if it uses Z + o(Z) bits while still supporting direct query operations without decompressing.
 
@@ -3055,7 +3055,7 @@
 
 **Remember:** Copying every second key backward with bridge pointers turns k binary searches into one search plus k hops.
 
-*True by definition.* Rank \#8710. MSC 68P10 (Searching and sorting). arXiv cs.DS. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#10712. MSC 68P10 (Searching and sorting). arXiv cs.DS. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Fractional cascading augments each sorted list, from the last list backward, with every second entry of the next augmented list. Each entry links to the first value at least as large as its own, both in its original list and in the next augmented list. A link points to an end position if no such value exists.
 
@@ -3073,7 +3073,7 @@
 
 **Remember:** Combining IND-CPA secrecy with unforgeable ciphertexts turns decryption oracles useless, giving IND-CCA security.
 
-*Rules out counterexamples.* Rank \#10669. MSC 68P25 (Data encryption (aspects in computer science)), 94A60. arXiv cs.CR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#9020. MSC 68P25 (Data encryption (aspects in computer science)), 94A60. arXiv cs.CR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A cipher has ciphertext integrity if an efficient attacker who may request encryptions can produce a new valid ciphertext only with negligible probability. Valid means that decryption accepts it, and new means that encryption never returned that exact ciphertext. Negligible means below every inverse polynomial in the security parameter, for large parameters.
 
@@ -3091,7 +3091,7 @@
 
 **Remember:** Checking NP proofs with O(1) random queries makes NP = PCP\[O(log n), O(1)\] yield MAX-3SAT inapproximability.
 
-*Makes the theorem clean to state or prove.* Rank \#198. MSC 68Q10 (Modes of computation (nondeterministic, parallel, interactive, probabilistic, etc.)), 68Q17. arXiv cs.CC. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#2147. MSC 68Q10 (Modes of computation (nondeterministic, parallel, interactive, probabilistic, etc.)), 68Q17. arXiv cs.CC. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A language lies in PCP\[r(n), q(n)\] if a polynomial-time verifier using O(r(n)) random bits and querying O(q(n)) bits of a proof accepts every yes-instance for some proof with probability 1 and rejects every no-instance with probability ≥ 1/2.
 
@@ -3110,7 +3110,7 @@
 
 **Remember:** Bounding the largest shattered sample size characterizes uniform convergence and distribution-free learnability.
 
-*Makes the theorem clean to state or prove.* Rank \#203. MSC 68Q32 (Computational learning theory), 68T05. arXiv cs.LG, cs.CC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#2858. MSC 68Q32 (Computational learning theory), 68T05. arXiv cs.LG, cs.CC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A concept class is PAC learnable if one learner reaches error at most ε, except with probability δ, for every distribution and target. The learner must use a number of independent labeled examples that is polynomial in 1/ε and 1/δ. The VC dimension is the supremum of the sizes of the finite sets that the class shatters, that is, labels in every possible way.
 
@@ -3128,7 +3128,7 @@
 
 **Remember:** Trading random challenges between a poly verifier and unbounded prover boosts NP all the way to IP = PSPACE.
 
-*Makes the theorem clean to state or prove.* Rank \#291. MSC 68Q10 (Modes of computation (nondeterministic, parallel, interactive, probabilistic, etc.)), 68Q15. arXiv cs.CC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#2073. MSC 68Q10 (Modes of computation (nondeterministic, parallel, interactive, probabilistic, etc.)), 68Q15. arXiv cs.CC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An interactive proof system (IP) lets a randomized polynomial-time verifier exchange polynomially many messages with an unbounded prover, accepting true inputs with probability ≥ 2/3 and false inputs with probability ≤ 1/3.
 
@@ -3147,7 +3147,7 @@
 
 **Remember:** Defining C(x) via a universal interpreter changes shortest description lengths by at most an additive constant.
 
-*Makes the theorem clean to state or prove.* Rank \#295. MSC 68Q30 (Algorithmic information theory (Kolmogorov complexity, etc.)). arXiv cs.IT, cs.CC. Level 3: graduate. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove.* Rank \#1514. MSC 68Q30 (Algorithmic information theory (Kolmogorov complexity, etc.)). arXiv cs.IT, cs.CC. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The complexity Cₗ(x) of a string x on a description machine L is the least length of an input on which L outputs x. It is infinite if no such input exists. A universal interpreter U accepts each machine’s fixed self-delimiting code followed by its input and simulates that machine.
 
@@ -3165,7 +3165,7 @@
 
 **Remember:** Every k-bit protocol transcript defines a monochromatic rectangle M × N, bounding bits below by log₂(rank).
 
-*True by definition.* Rank \#944. MSC 68Q11 (Communication complexity, information complexity), 68Q17. arXiv cs.CC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#2693. MSC 68Q11 (Communication complexity, information complexity), 68Q17. arXiv cs.CC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A subset R ⊆ X × Y is a combinatorial rectangle if R = M × N for subsets M ⊆ X and N ⊆ Y; it is f-monochromatic if f is constant on R.
 
@@ -3184,7 +3184,7 @@
 
 **Remember:** Taking the worst input's expected time under small random noise averages away brittle worst-case spikes.
 
-*Makes the theorem clean to state or prove.* Rank \#966. MSC 68Q25 (Analysis of algorithms and problem complexity), 90C60, 90C05. arXiv cs.CC, math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#3407. MSC 68Q25 (Analysis of algorithms and problem complexity), 90C60, 90C05. arXiv cs.CC, math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The smoothed complexity of an algorithm is its worst expected running time over slightly perturbed inputs. For each normalized input of a given size, add random noise from a fixed distribution and average the running time over the noise. Then take the worst input.
 
@@ -3202,7 +3202,7 @@
 
 **Remember:** Defining bisimilarity as the union of all bisimulations proves behavioral equality via one witness relation.
 
-*True by definition.* Rank \#990. MSC 68Q85 (Models and methods for concurrent and distributed computing (process algebras, bisimulation, transition nets, etc.)), 03B45. arXiv cs.LO. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#4170. MSC 68Q85 (Models and methods for concurrent and distributed computing (process algebras, bisimulation, transition nets, etc.)), 03B45. arXiv cs.LO. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A relation R on labelled states is a bisimulation if states p and q related by R always match each other’s steps. That is, each step of p or q has a same-label step of the other, and R relates p’s target to q’s target. Two states are bisimilar if some bisimulation relates them.
 
@@ -3220,7 +3220,7 @@
 
 **Remember:** Viewing randomized algorithms as mixtures of deterministic ones equates randomized and average lower bounds.
 
-*True by definition.* Rank \#1011. MSC 68Q11 (Communication complexity, information complexity), 68Q17, 68W20. arXiv cs.CC, cs.DS. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#4824. MSC 68Q11 (Communication complexity, information complexity), 68Q17, 68W20. arXiv cs.CC, cs.DS. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** For a finite problem, a randomized algorithm is modeled as a probability distribution over deterministic algorithms, and its worst-case expected cost is compared with the optimal average cost of a deterministic algorithm over a hard input distribution.
 
@@ -3238,7 +3238,7 @@
 
 **Remember:** Splitting heaps into disjoint parts via P ∗ R guarantees commands touching P leave any disjoint invariant R intact.
 
-*Makes the theorem clean to state or prove.* Rank \#1410. MSC 68Q60 (Specification and verification (program logics, model checking, etc.)), 03B47. arXiv cs.LO, cs.PL. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#4916. MSC 68Q60 (Specification and verification (program logics, model checking, etc.)), 03B47. arXiv cs.LO, cs.PL. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A heap satisfies the separating conjunction P ∗ R if it splits into two disjoint heaps, one satisfying P and the other satisfying R. A valid partial-correctness triple {P} C {Q} requires safe execution from every P-state and a Q-state after every terminating execution.
 
@@ -3256,7 +3256,7 @@
 
 **Remember:** Capping two-sided error at 1/3 lets majority voting over poly runs shrink error exponentially inside BPP.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#1958. MSC 68Q15 (Complexity classes (hierarchies, relations among complexity classes, etc.)), 68Q10. arXiv cs.CC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#3271. MSC 68Q15 (Complexity classes (hierarchies, relations among complexity classes, etc.)), 68Q10. arXiv cs.CC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** BPP is the class of decision problems that a polynomial-time machine flipping fair coins solves with error probability at most 1/3 on every input. So on every input the correct answer has a fixed advantage over a fair guess.
 
@@ -3274,7 +3274,7 @@
 
 **Remember:** Defining \#P as the count of accepting NP computation paths turns counting perfect matchings into a complete pillar.
 
-*Makes the theorem clean to state or prove.* Rank \#1980. MSC 68Q15 (Complexity classes (hierarchies, relations among complexity classes, etc.)), 68Q17. arXiv cs.CC. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#5646. MSC 68Q15 (Complexity classes (hierarchies, relations among complexity classes, etc.)), 68Q17. arXiv cs.CC. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The function class \#P consists of all functions f(x) that equal the number of accepting computation paths of a polynomial-time nondeterministic Turing machine on input x.
 
@@ -3293,7 +3293,7 @@
 
 **Remember:** Separating f(k)·n<sup>O(1)</sup> runtimes from n<sup>f(k)</sup> splits tractable k-vertex cover from W-hard k-dominating set.
 
-*Makes the theorem clean to state or prove.* Rank \#2004. MSC 68Q27 (Parameterized complexity, tractability and kernelization), 68Q15. arXiv cs.CC, cs.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#3542. MSC 68Q27 (Parameterized complexity, tractability and kernelization), 68Q15. arXiv cs.CC, cs.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A parameterized problem with instance size n and parameter k is fixed-parameter tractable (FPT) if it is solvable in time f(k)·n<sup>c</sup> for some computable function f and constant c independent of k, as opposed to slicewise polynomial time n<sup>f(k)</sup> (XP).
 
@@ -3311,7 +3311,7 @@
 
 **Remember:** Defining BQP via uniform poly-size quantum circuits with ≤ 1/3 error makes BQP amplify, compose, and lie in PSPACE.
 
-*Makes the theorem clean to state or prove.* Rank \#2598. MSC 68Q12 (Quantum algorithms and complexity in the theory of computing), 81P68. arXiv quant-ph, cs.CC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#3238. MSC 68Q12 (Quantum algorithms and complexity in the theory of computing), 81P68. arXiv quant-ph, cs.CC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A language lies in BQP if a polynomial-time uniform family of polynomial-size quantum circuits accepts every yes-instance with probability ≥ 2/3 and rejects every no-instance with probability ≥ 2/3.
 
@@ -3330,7 +3330,7 @@
 
 **Remember:** Composing two subspace reflections rotates amplitude by 2 arcsin(√p), boosting p-success routines in O(1/√p) calls.
 
-*True by definition.* Rank \#2630. MSC 68Q12 (Quantum algorithms and complexity in the theory of computing), 81P68. arXiv quant-ph, cs.CC. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4430. MSC 68Q12 (Quantum algorithms and complexity in the theory of computing), 81P68. arXiv quant-ph, cs.CC. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Given a quantum algorithm A preparing a state with good-subspace success probability p = sin² θ, amplitude amplification repeatedly applies the unitary operator Q = −A S<sub>0</sub> A<sup>−1</sup> S\_χ, reflecting across the good subspace and the initial state.
 
@@ -3348,7 +3348,7 @@
 
 **Remember:** Requiring only halting agreement and decidable cost bounds makes Speedup and Gap theorems hold for all models.
 
-*Makes the theorem clean to state or prove.* Rank \#3464. MSC 68Q01 (General topics in the theory of computing), 68Q15, 03D15. arXiv cs.CC, cs.LO. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#4538. MSC 68Q01 (General topics in the theory of computing), 68Q15, 03D15. arXiv cs.CC, cs.LO. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A Blum complexity measure assigns each Turing-machine index i a partial cost function Φ<sub>i</sub> satisfying two axioms: Φ<sub>i</sub>(x) halts if and only if program i halts on x, and the predicate Φ<sub>i</sub>(x) ≤ k is decidable for all i, x, k.
 
@@ -3366,7 +3366,7 @@
 
 **Remember:** Staying NP-hard with polynomially bounded numbers makes any FPTAS solve exact optima in polynomial time.
 
-*Makes the theorem clean to state or prove.* Rank \#3505. MSC 68Q17 (Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)), 68W25. arXiv cs.CC, cs.DS. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#5132. MSC 68Q17 (Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)), 68W25. arXiv cs.CC, cs.DS. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A numerical optimization problem is strongly NP-hard if it stays NP-hard when every input number is at most a fixed polynomial in the input length.
 
@@ -3384,7 +3384,7 @@
 
 **Remember:** Computing f(n) in O(f(n)) steps lets a diagonalizing simulator clock itself and strictly separate time classes.
 
-*Rules out counterexamples.* Rank \#4311. MSC 68Q15 (Complexity classes (hierarchies, relations among complexity classes, etc.)), 68Q04, 03D15. arXiv cs.CC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#8474. MSC 68Q15 (Complexity classes (hierarchies, relations among complexity classes, etc.)), 68Q04, 03D15. arXiv cs.CC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A function f is time-constructible if a machine can compute it within the time it names. Precisely, some deterministic Turing machine computes f(n) in binary from n in unary in O(f(n)) steps.
 
@@ -3403,7 +3403,7 @@
 
 **Remember:** Viewing PH levels as alternating existential/universal states lets depth-first tree evaluation decide PH in PSPACE.
 
-*True by definition.* Rank \#4341. MSC 68Q15 (Complexity classes (hierarchies, relations among complexity classes, etc.)), 68Q10. arXiv cs.CC. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#4602. MSC 68Q15 (Complexity classes (hierarchies, relations among complexity classes, etc.)), 68Q10. arXiv cs.CC. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** An alternating machine has existential states, which accept if some successor accepts, and universal states, which accept if every successor accepts. Level k of the polynomial hierarchy contains the problems such machines decide in polynomial time with at most k − 1 switches per path. Here k ≥ 1, a switch is a change between existential and universal states, and the first state type picks the Σ or Π class.
 
@@ -3421,7 +3421,7 @@
 
 **Remember:** A decidable parameterized problem is FPT iff poly-time preprocessing shrinks every instance to size g(k).
 
-*Makes the theorem clean to state or prove.* Rank \#4373. MSC 68Q27 (Parameterized complexity, tractability and kernelization), 68W05. arXiv cs.DS, cs.CC. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#8620. MSC 68Q27 (Parameterized complexity, tractability and kernelization), 68W05. arXiv cs.DS, cs.CC. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A parameterized problem with parameter k is fixed-parameter tractable (FPT) if it is solvable in f(k)·n<sup>O</sup>(1) time. A kernelization is a polynomial-time algorithm reducing any instance (x, k) to an equivalent instance (x′, k′) of size at most g(k).
 
@@ -3440,7 +3440,7 @@
 
 **Remember:** Quantifying over vertex and edge sets compiles into finite tree automata on a tree decomposition (Courcelle).
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#4405. MSC 68Q19 (Descriptive complexity and finite models), 05C83. arXiv cs.DS, cs.LO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#6931. MSC 68Q19 (Descriptive complexity and finite models), 05C83. arXiv cs.DS, cs.LO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An MSO₂ graph sentence is a first-order sentence that may also quantify over sets of vertices and sets of edges. It uses incidence, equality and set membership. A property is MSO₂-definable if one such sentence holds exactly on the graphs with that property.
 
@@ -3459,7 +3459,7 @@
 
 **Remember:** Bounding circuit depth to O(1) with alternating gates lets random restrictions collapse circuits, excluding parity.
 
-*Rules out counterexamples.* Rank \#4441. MSC 68Q06 (Networks and circuits as models of computation; circuit complexity), 68Q17. arXiv cs.CC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#5659. MSC 68Q06 (Networks and circuits as models of computation; circuit complexity), 68Q17. arXiv cs.CC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The circuit class AC⁰ consists of polynomial-size families of Boolean circuits of constant depth O(1) built from alternating layers of unbounded-fanin AND and OR gates, with negations pushed to the input literals.
 
@@ -3477,7 +3477,7 @@
 
 **Remember:** Defining Σ<sub>k</sub> and Π<sub>k</sub> by k alternating bounded quantifier blocks collapses the hierarchy once Σ<sub>k</sub> = Π<sub>k</sub>.
 
-*True by definition.* Rank \#4475. MSC 68Q15 (Complexity classes (hierarchies, relations among complexity classes, etc.)). arXiv cs.CC. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*True by definition.* Rank \#6163. MSC 68Q15 (Complexity classes (hierarchies, relations among complexity classes, etc.)). arXiv cs.CC. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A language lies in Σₖ if membership has a polynomial-time predicate preceded by k alternating blocks of quantifiers over polynomially bounded strings, starting existentially. For Πₖ the first block is universal.
 
@@ -3493,7 +3493,7 @@
 
 **Remember:** Defining an algebraic data type as an initial F-algebra gives unique structural folds and induction straight away.
 
-*True by definition.* Rank \#4506. MSC 68Q65 (Abstract data types; algebraic specification), 18C20, 08A70. arXiv cs.PL, cs.LO. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#8074. MSC 68Q65 (Abstract data types; algebraic specification), 18C20, 08A70. arXiv cs.PL, cs.LO. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** For an endofunctor F encoding a data type's constructors, an F-algebra is a carrier X with a map F(X) → X; an initial F-algebra is an initial object in this category, possessing a unique F-algebra homomorphism to every other F-algebra.
 
@@ -3511,7 +3511,7 @@
 
 **Remember:** Requiring diverging rewrite paths to reconverge makes any two convertible normal forms syntactically equal.
 
-*True by definition.* Rank \#5194. MSC 68Q42 (Grammars and rewriting systems), 03B40. arXiv cs.LO. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7930. MSC 68Q42 (Grammars and rewriting systems), 03B40. arXiv cs.LO. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Two terms are convertible if a finite chain of forward or backward rewrite steps connects them. The Church–Rosser property requires every convertible pair to reach a common term by zero or more forward steps. A normal form admits no forward step.
 
@@ -3529,7 +3529,7 @@
 
 **Remember:** A regular language is star-free iff its minimal automaton's transition monoid satisfies x<sup>n</sup> = x<sup>(n+1)</sup>.
 
-*True by definition. Confidence: medium.* Rank \#5228. MSC 68Q70 (Algebraic theory of languages and automata), 20M35. arXiv cs.FL. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition. Confidence: medium.* Rank \#6200. MSC 68Q70 (Algebraic theory of languages and automata), 20M35. arXiv cs.FL. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A finite monoid is aperiodic if powers settle without cycling: some n gives xⁿ = xⁿ⁺¹ for every element x. The syntactic monoid of a regular language is the finite monoid of state maps that words induce on its minimal deterministic automaton.
 
@@ -3547,7 +3547,7 @@
 
 **Remember:** Defining wlp(S, R) as the largest set safe for R builds the exact loop invariants needed for completeness.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#5259. MSC 68Q60 (Specification and verification (program logics, model checking, etc.)), 03B70. arXiv cs.LO, cs.PL. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#7424. MSC 68Q60 (Specification and verification (program logics, model checking, etc.)), 03B70. arXiv cs.LO, cs.PL. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A partial-correctness Hoare triple {P} S {R} says that from a state satisfying P, if S stops, it stops in a state satisfying R. The weakest liberal precondition of S and R holds exactly in the states from which S runs forever or stops in a state satisfying R.
 
@@ -3565,7 +3565,7 @@
 
 **Remember:** Defining safety as closed and liveness as dense factors every trace property into safety ∩ liveness.
 
-*Makes the theorem clean to state or prove.* Rank \#5288. MSC 68Q60 (Specification and verification (program logics, model checking, etc.)), 68Q85. arXiv cs.LO, cs.DC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#11275. MSC 68Q60 (Specification and verification (program logics, model checking, etc.)), 68Q85. arXiv cs.LO, cs.DC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A property is a set of infinite executions, that is, sequences of program states. It is a safety property if every execution that violates it has a finite prefix that no continuation can repair. It is a liveness property if every finite prefix can be extended to an execution that has the property.
 
@@ -3583,7 +3583,7 @@
 
 **Remember:** Defining ∇ to upper-bound iterates and stabilize every ascending chain guarantees termination on infinite lattices.
 
-*True by definition.* Rank \#5325. MSC 68Q60 (Specification and verification (program logics, model checking, etc.)), 06B35. arXiv cs.PL, cs.LO. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#7056. MSC 68Q60 (Specification and verification (program logics, model checking, etc.)), 06B35. arXiv cs.PL, cs.LO. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** On a complete lattice with bottom ⊥, a widening ∇ jumps upward fast enough to stop: x ∇ y lies above both x and y. For every increasing sequence yₙ, the sequence x₀ = ⊥, xₙ₊₁ = xₙ ∇ yₙ must eventually be constant.
 
@@ -3601,7 +3601,7 @@
 
 **Remember:** Accepting runs by the exact set of infinitely visited states lets deterministic automata capture ω-regularity.
 
-*Makes the theorem clean to state or prove.* Rank \#5357. MSC 68Q45 (Formal languages and automata), 68Q70. arXiv cs.FL, cs.LO. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#6483. MSC 68Q45 (Formal languages and automata), 68Q70. arXiv cs.FL, cs.LO. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Muller automaton accepts a run exactly when the set of states visited infinitely often is one of a given family of state sets. A Büchi automaton asks only that this set meet a given set of accepting states.
 
@@ -3619,7 +3619,7 @@
 
 **Remember:** Interpreting function types as exponentials makes applying a curried abstraction match substitution directly.
 
-*True by definition.* Rank \#5391. MSC 68Q55 (Semantics in the theory of computing), 18C50. arXiv cs.LO, cs.PL. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#6167. MSC 68Q55 (Semantics in the theory of computing), 18C50. arXiv cs.LO, cs.PL. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** An exponential Yˣ is an object of maps from X to Y with an evaluation map ev: Yˣ × X → Y. Each f: Z × X → Y equals ev ∘ (g × idₓ) for exactly one g: Z → Yˣ. This g is the curried form of f, and lambda abstraction denotes it.
 
@@ -3635,7 +3635,7 @@
 
 **Remember:** Requiring only k-tuple hash independence matches k-th moment bounds of full randomness using O(k log n) bits.
 
-*True by definition.* Rank \#5420. MSC 68Q87 (Probability in computer science (algorithm analysis, random structures, phase transitions, etc.)), 68W20. arXiv cs.DS, cs.CC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#11171. MSC 68Q87 (Probability in computer science (algorithm analysis, random structures, phase transitions, etc.)), 68W20. arXiv cs.DS, cs.CC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A family of hash functions is k-independent (k-wise independent) if choosing a random function from the family makes the hash values of any k distinct keys mutually independent and uniform.
 
@@ -3653,7 +3653,7 @@
 
 **Remember:** Giving registers exact reals and unit rational steps defines P\_ℝ and NP\_ℝ with quartic root-finding NP\_ℝ-complete.
 
-*Makes the theorem clean to state or prove.* Rank \#5452. MSC 68Q09 (Other nonclassical models of computation), 68Q15. arXiv cs.CC, math.LO. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#9586. MSC 68Q09 (Other nonclassical models of computation), 68Q15. arXiv cs.CC, math.LO. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Blum–Shub–Smale (BSS) machine is a register machine over ℝ whose registers store arbitrary real numbers and whose elementary instructions evaluate rational functions and branch on sign tests x ≥ 0 in unit time.
 
@@ -3671,7 +3671,7 @@
 
 **Remember:** Equating terms that yield equal outcomes in every closing program context makes substitutivity hold by definition.
 
-*True by definition.* Rank \#6950. MSC 68Q55 (Semantics in the theory of computing), 68N15. arXiv cs.PL, cs.LO. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#11141. MSC 68Q55 (Semantics in the theory of computing), 68N15. arXiv cs.PL, cs.LO. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A context is a program with one hole. Two terms of the same type are contextually equivalent if every well-typed context that closes both at an observable type gives identical observations for both.
 
@@ -3687,7 +3687,7 @@
 
 **Remember:** Stepping a regular expression by suffix derivatives yields finitely many states recognizing its exact language.
 
-*True by definition.* Rank \#6982. MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#11241. MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The derivative of a language L by a word u is the set of suffixes v that complete u to a word uv of L. The derivative automaton starts at L and moves from each language to its derivative by the next letter. Its states are the reachable languages, and it accepts exactly at states containing the empty word.
 
@@ -3705,7 +3705,7 @@
 
 **Remember:** Splitting symbols into calls, returns, and internals synchronizes stacks so products preserve intersection.
 
-*Rules out counterexamples.* Rank \#8746. MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Rules out counterexamples.* Rank \#11116. MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A visibly pushdown alphabet splits letters into calls, returns and internal letters. A visibly pushdown automaton pushes one symbol on every call and pops one on every return, unless the stack is empty. It leaves the stack unchanged on every internal letter, so the input alone decides each stack move.
 
@@ -3723,7 +3723,7 @@
 
 **Remember:** Restricting reductions to O(log n) space (closed under composition) prevents reductions from solving P themselves.
 
-*Rules out counterexamples.* Rank \#9512. MSC 68Q17 (Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)), 68Q15. arXiv cs.CC. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#6528. MSC 68Q17 (Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)), 68Q15. arXiv cs.CC. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A log-space reduction from a problem A to a problem B is a function f computable in logarithmic space. It satisfies x ∈ A exactly when f(x) ∈ B. A problem B in P is P-complete under log-space reductions if every problem in P has a log-space reduction to B.
 
@@ -3741,7 +3741,7 @@
 
 **Remember:** Prefix-free programs concatenate without delimiters, making Kolmogorov complexity subadditive: K(x,y) ≤ K(x)+K(y)+O(1).
 
-*Rules out counterexamples.* Rank \#9544. MSC 68Q30 (Algorithmic information theory (Kolmogorov complexity, etc.)). arXiv cs.IT, cs.CC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#7928. MSC 68Q30 (Algorithmic information theory (Kolmogorov complexity, etc.)). arXiv cs.IT, cs.CC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A program set is prefix-free if no program is a proper prefix of another, so each program marks its own end. The prefix-free complexity K(x) is the length of a shortest program for x on a fixed optimal prefix-free machine. Optimal means that the machine simulates every prefix-free machine with constant overhead in program length.
 
@@ -3759,7 +3759,7 @@
 
 **Remember:** Anonymous finite-state agents meeting at random reduce state to count vectors, computing exactly semilinear sets.
 
-*Makes the theorem clean to state or prove.* Rank \#9572. MSC 68Q09 (Other nonclassical models of computation), 68M14. arXiv cs.DC, cs.FL. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#12627. MSC 68Q09 (Other nonclassical models of computation), 68M14. arXiv cs.DC, cs.FL. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A population protocol consists of anonymous finite-state mobile agents that interact in randomly chosen pairs, updating their two states via a fixed transition table until every agent's output stabilizes to the same answer.
 
@@ -3777,7 +3777,7 @@
 
 **Remember:** Accepting when the least recurring priority is even complements a deterministic ω-automaton by adding 1.
 
-*True by definition. Confidence: medium.* Rank \#11104. MSC 68Q45 (Formal languages and automata). arXiv cs.FL, cs.LO. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition. Confidence: medium.* Rank \#7194. MSC 68Q45 (Formal languages and automata). arXiv cs.FL, cs.LO. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A deterministic parity automaton with complete transitions has exactly one run on each infinite word. Each state has a number, its priority, and the run accepts when the smallest priority seen infinitely often is even.
 
@@ -3793,7 +3793,7 @@
 
 **Remember:** Restricting states to finitely many successors per label lets modal logic separate non-bisimilar states.
 
-*Rules out counterexamples.* Rank \#11134. MSC 68Q85 (Models and methods for concurrent and distributed computing (process algebras, bisimulation, transition nets, etc.)), 03B45. arXiv cs.LO, math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#10970. MSC 68Q85 (Models and methods for concurrent and distributed computing (process algebras, bisimulation, transition nets, etc.)), 03B45. arXiv cs.LO, math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A labelled transition system is finitely branching if each state has only finitely many successors for each label. A bisimulation relates states that can match each other’s labelled steps and stay related.
 
@@ -3812,7 +3812,7 @@
 
 **Remember:** Compartmentalizing multiset rewriting rules inside nested cell membranes yields a parallel Turing-universal model.
 
-*Makes the theorem clean to state or prove.* Rank \#11432. MSC 68Q07 (Biologically inspired models of computation (DNA computing, membrane computing, etc.)), 68Q42. arXiv cs.ET, cs.FL. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#8154. MSC 68Q07 (Biologically inspired models of computation (DNA computing, membrane computing, etc.)), 68Q42. arXiv cs.ET, cs.FL. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A P system (membrane computing model) consists of a hierarchical tree of nested membranes, each containing a multiset of symbol objects and local rewriting or transport rules applied in maximal parallel steps.
 
@@ -3830,7 +3830,7 @@
 
 **Remember:** Defining full abstraction by matching observational equivalence pinpoints parallel-or as the missing PCF primitive.
 
-*Rules out counterexamples.* Rank \#11662. MSC 68Q55 (Semantics in the theory of computing), 06B35, 68N18. arXiv cs.PL, cs.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#8337. MSC 68Q55 (Semantics in the theory of computing), 06B35, 68N18. arXiv cs.PL, cs.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A model is fully abstract if two terms of the same type have equal meanings exactly when all closing observation contexts give identical observable results. Parallel or returns true if either Boolean argument is true, false if both are false, and otherwise diverges.
 
@@ -3849,7 +3849,7 @@
 
 **Remember:** Conditioning a poly quantum circuit on a nonzero-probability outcome makes PostBQP equal the counting class PP.
 
-*True by definition.* Rank \#11902. MSC 68Q12 (Quantum algorithms and complexity in the theory of computing), 68Q15. arXiv cs.CC, quant-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#11412. MSC 68Q12 (Quantum algorithms and complexity in the theory of computing), 68Q15. arXiv cs.CC, quant-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** PostBQP is bounded-error quantum polynomial time with the power to condition on an event. A language is in PostBQP if a uniform polynomial-time quantum algorithm names an event that has positive probability on every input. Conditional on that event, the algorithm must answer correctly with probability at least 2/3.
 
@@ -3868,7 +3868,7 @@
 
 **Remember:** Requiring E\[T<sup>ε</sup> / n\] ≤ O(1) instead of E\[T\] ≤ poly(n) keeps average-case P closed under squaring and composition.
 
-*Rules out counterexamples.* Rank \#11927. MSC 68Q25 (Analysis of algorithms and problem complexity), 68Q15. arXiv cs.CC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#10981. MSC 68Q25 (Analysis of algorithms and problem complexity), 68Q15. arXiv cs.CC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An algorithm runs in average polynomial time, in Levin’s sense, if long running times are polynomially rare. Let T be the running time on a uniformly random binary input of length n. The definition requires constants C, c, ε &gt; 0 with Pr\[T &gt; t\] ≤ Cnᶜ/t<sup>ε</sup> for every n, t ≥ 1.
 
@@ -3886,7 +3886,7 @@
 
 **Remember:** Arranging word weights in a prefix-by-suffix Hankel matrix makes its rank equal the minimal state count.
 
-*Makes the theorem clean to state or prove.* Rank \#11954. MSC 68Q70 (Algebraic theory of languages and automata), 68Q45. arXiv cs.FL. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#11927. MSC 68Q70 (Algebraic theory of languages and automata), 68Q45. arXiv cs.FL. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A weighted automaton gives a word a real score by multiplying one matrix per letter between a start row and an end column. The Hankel matrix of a score function has one row per prefix and one column per suffix. Its entry is the score of the prefix followed by the suffix, so each row records a prefix’s future scores.
 
@@ -3902,7 +3902,7 @@
 
 **Remember:** Testing injectivity only on finite-support differences characterizes global surjectivity (Garden of Eden theorem).
 
-*Rules out counterexamples.* Rank \#11976. MSC 68Q80 (Cellular automata (computational aspects)). arXiv nlin.CG. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#12120. MSC 68Q80 (Cellular automata (computational aspects)). arXiv nlin.CG. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A cellular automaton updates every cell by one rule on a fixed finite neighborhood. It is pre-injective if two different inputs that differ at only finitely many cells always have different outputs.
 
@@ -3920,7 +3920,7 @@
 
 **Remember:** Covering every edge in a bag with connected vertex subtrees lets tree DP solve hard graph problems in bounded width.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#747. MSC 68R10 (Graph theory (including graph drawing) in computer science), 05C85. arXiv cs.DS, cs.DM. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#2674. MSC 68R10 (Graph theory (including graph drawing) in computer science), 05C85. arXiv cs.DS, cs.DM. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A tree decomposition of a finite graph assigns a set of vertices, called a bag, to each node of a finite tree. Each edge of the graph must lie inside some bag. The bags that contain any one vertex must form a nonempty connected subtree.
 
@@ -3938,7 +3938,7 @@
 
 **Remember:** Guaranteeing a balanced O(√n) vertex cut in every planar graph builds hierarchies for 2<sup>O(√n)</sup> algorithms.
 
-*Makes the theorem clean to state or prove.* Rank \#2027. MSC 68R10 (Graph theory (including graph drawing) in computer science), 05C10. arXiv cs.DS, cs.DM. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#3258. MSC 68R10 (Graph theory (including graph drawing) in computer science), 05C10. arXiv cs.DS, cs.DM. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A balanced separator of an n-vertex graph G is a vertex subset S whose removal partitions V \\ S into disjoint sets A and B with no edges between them and \|A\|, \|B\| ≤ 2n/3.
 
@@ -3956,7 +3956,7 @@
 
 **Remember:** Shrinking marginal gains f(S ∪ {x}) − f(S) as S grows prove greedy k-set selection hits (1 − 1/e) of optimal.
 
-*True by definition.* Rank \#2656. MSC 68R01 (General topics of discrete mathematics in relation to computer science), 68W25. arXiv cs.DS, math.CO. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#8026. MSC 68R01 (General topics of discrete mathematics in relation to computer science), 68W25. arXiv cs.DS, math.CO. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A set function f : 2<sup>V</sup> → ℝ is submodular if adding an element x to a larger set T yields no more marginal gain than adding x to a subset S ⊆ T: f(T ∪ {x}) − f(T) ≤ f(S ∪ {x}) − f(S).
 
@@ -3974,7 +3974,7 @@
 
 **Remember:** Classifying Boolean constraint sets by six polymorphisms splits every CSP cleanly into P or NP-complete.
 
-*Makes the theorem clean to state or prove.* Rank \#3537. MSC 68R07 (Computational aspects of satisfiability), 68Q17. arXiv cs.CC, cs.LO. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#9133. MSC 68R07 (Computational aspects of satisfiability), 68Q17. arXiv cs.CC, cs.LO. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** For a finite set S of Boolean relations, CSP(S) asks whether variables can be assigned bits satisfying a conjunction of constraints from S. Six tractable classes arise when every relation in S is closed under a constant (0 or 1), min (Horn), max (dual-Horn), majority (2-SAT), or ternary XOR (affine).
 
@@ -3992,7 +3992,7 @@
 
 **Remember:** Allowing shortest paths up to factor t stretch lets an O(n)-edge sparse graph replace the quadratic metric.
 
-*True by definition.* Rank \#8033. MSC 68R12 (Metric embeddings as related to computational problems and algorithms), 68U05. arXiv cs.CG, cs.DS. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#10323. MSC 68R12 (Metric embeddings as related to computational problems and algorithms), 68U05. arXiv cs.CG, cs.DS. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A geometric t-spanner on a point set P in ℝ<sup>d</sup> is a weighted graph on P such that for every pair p, q ∈ P, the shortest-path length in the graph is at most t times the Euclidean distance ‖p − q‖.
 
@@ -4010,7 +4010,7 @@
 
 **Remember:** Realizing a graph's incidence poset by three linear orders characterizes planarity and gives (n−2)² grid drawings.
 
-*True by definition.* Rank \#8785. MSC 68R10 (Graph theory (including graph drawing) in computer science), 05C10. arXiv cs.CG, math.CO. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#9687. MSC 68R10 (Graph theory (including graph drawing) in computer science), 05C10. arXiv cs.CG, math.CO. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The incidence poset P(G) of a graph G = (V, E) orders v &lt; e whenever vertex v is an endpoint of edge e. Its order dimension is the minimum number of linear orders whose intersection equals P(G).
 
@@ -4028,7 +4028,7 @@
 
 **Remember:** Covering every ball by at most 2<sup>d</sup> half-radius balls generalizes Euclidean packing to speed nearest-neighbor search.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12573. MSC 68R12 (Metric embeddings as related to computational problems and algorithms), 68U05. arXiv cs.DS, cs.CG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12123. MSC 68R12 (Metric embeddings as related to computational problems and algorithms), 68U05. arXiv cs.DS, cs.CG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A metric space has doubling dimension at most d if every ball is covered by at most 2ᵈ balls of half its radius. The doubling dimension is the least such d.
 
@@ -4046,7 +4046,7 @@
 
 **Remember:** Defining k(x,y) via positive-semidefinite Gram matrices yields implicit Hilbert inner products without features.
 
-*True by definition.* Rank \#552. MSC 68T05 (Learning and adaptive systems in artificial intelligence), 46E22. arXiv cs.LG, stat.ML. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1643. MSC 68T05 (Learning and adaptive systems in artificial intelligence), 46E22. arXiv cs.LG, stat.ML. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A real kernel on X is a symmetric function k whose matrix on every finite list of points is positive semidefinite. A feature map for k is a map Φ from X into an inner product space with ⟨Φ(x), Φ(y)⟩ = k(x,y) for all x, y.
 
@@ -4062,7 +4062,7 @@
 
 **Remember:** Scaling expert weights by (1 − ηℓ<sub>i</sub>) sandwiches total weight to prove O(√(T log N)) adversarial regret.
 
-*Makes the theorem clean to state or prove.* Rank \#1029. MSC 68T05 (Learning and adaptive systems in artificial intelligence), 68W27. arXiv cs.LG, cs.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#5287. MSC 68T05 (Learning and adaptive systems in artificial intelligence), 68W27. arXiv cs.LG, cs.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In prediction from expert advice, the multiplicative weights algorithm starts with equal weights w<sub>i</sub> = 1 on N experts, plays proportional to weights, and updates w<sub>i</sub> ← w<sub>i</sub> (1 − η ℓ<sub>t,i</sub>) after observing bounded adversarial losses ℓ<sub>t,i</sub> ∈ \[0,1\]. Regret is cumulative loss minus the best single expert's loss in hindsight.
 
@@ -4080,7 +4080,7 @@
 
 **Remember:** Measuring how well a function class fits random ±1 signs bounds the expected generalization gap by 2 R<sub>n</sub>(F).
 
-*Makes the theorem clean to state or prove.* Rank \#1431. MSC 68T05 (Learning and adaptive systems in artificial intelligence), 68Q32. arXiv cs.LG, stat.ML. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#5194. MSC 68T05 (Learning and adaptive systems in artificial intelligence), 68Q32. arXiv cs.LG, stat.ML. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The Rademacher complexity R<sub>n</sub>(F) of a real-valued function class F on n samples is the expected supremum over f ∈ F of the empirical average (1/n) ∑ σ<sub>i</sub> f(X<sub>i</sub>), where σ<sub>i</sub> are independent uniform ±1 Rademacher signs.
 
@@ -4098,7 +4098,7 @@
 
 **Remember:** Defining do(X=x) by deleting X's incoming DAG edges turns causal identification into graphical backdoor rules.
 
-*Makes the theorem clean to state or prove.* Rank \#1448. MSC 68T37 (Reasoning under uncertainty in the context of artificial intelligence), 62D20. arXiv cs.AI, stat.ME. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#4747. MSC 68T37 (Reasoning under uncertainty in the context of artificial intelligence), 62D20. arXiv cs.AI, stat.ME. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A structural causal model encodes causal mechanisms as deterministic equations over a directed acyclic graph plus exogenous noise. An intervention do(X = x) modifies the model by replacing X's equation with a constant, deleting all edges entering X.
 
@@ -4116,7 +4116,7 @@
 
 **Remember:** Requiring a non-polynomial activation rules out degree collapse and makes one hidden layer dense in C(K).
 
-*Rules out counterexamples.* Rank \#2680. MSC 68T07 (Artificial neural networks and deep learning), 41A30, 62M45. arXiv cs.LG, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
+*Rules out counterexamples.* Rank \#4967. MSC 68T07 (Artificial neural networks and deep learning), 41A30, 62M45. arXiv cs.LG, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A single-hidden-layer feedforward network computes finite linear combinations ∑ c<sub>i</sub> σ(w<sub>i</sub> · x + b<sub>i</sub>) for an activation function σ : ℝ → ℝ. Non-polynomiality excludes activations that coincide almost everywhere with a polynomial.
 
@@ -4134,7 +4134,7 @@
 
 **Remember:** Scaling wide layers by 1/√width freezes Θ = J J<sup>T</sup>, turning gradient descent into exact kernel regression.
 
-*Makes the theorem clean to state or prove.* Rank \#3570. MSC 68T07 (Artificial neural networks and deep learning), 68T05, 62M45. arXiv cs.LG, stat.ML. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#7003. MSC 68T07 (Artificial neural networks and deep learning), 68T05, 62M45. arXiv cs.LG, stat.ML. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The neural tangent kernel (NTK) of a parameterized network f(x; θ) is the positive-semidefinite kernel Θ(x, x') = ⟨∇\_θ f(x; θ), ∇\_θ f(x'; θ)⟩. Under NTK initialization scaling by 1/√width, parameter perturbations shrink while function outputs change by O(1).
 
@@ -4152,7 +4152,7 @@
 
 **Remember:** Weighting each program by 2<sup>(−length)</sup> gives a universal prior whose Bayes predictor tracks any computable law.
 
-*Makes the theorem clean to state or prove.* Rank \#4540. MSC 68T01 (General topics in artificial intelligence), 68Q30. arXiv cs.AI, cs.IT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#8491. MSC 68T01 (General topics in artificial intelligence), 68Q30. arXiv cs.AI, cs.IT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Solomonoff's universal prior assigns every computable data-generating hypothesis a strictly positive probability weighted by 2<sup>(−ℓ)</sup>, where ℓ is its prefix-free program length on a fixed universal machine. Posterior predictions follow Bayes' rule on observed prefixes.
 
@@ -4170,7 +4170,7 @@
 
 **Remember:** Relaxing independent mixed strategies to one joint signal distribution makes obedience constraints purely linear.
 
-*Makes the theorem clean to state or prove.* Rank \#4569. MSC 68T42 (Agent technology and artificial intelligence), 91A10. arXiv cs.GT, cs.MA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#5505. MSC 68T42 (Agent technology and artificial intelligence), 91A10. arXiv cs.GT, cs.MA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A correlated equilibrium of a finite game is a joint probability distribution p over action profiles such that, given a privately recommended action a<sub>i</sub> drawn from p, no player i can strictly increase expected payoff by deviating to another action.
 
@@ -4188,7 +4188,7 @@
 
 **Remember:** Adding Φ(s') − Φ(s) with Φ = 0 at terminals telescopes along trajectories and preserves every optimal policy.
 
-*Rules out counterexamples.* Rank \#6225. MSC 68T05 (Learning and adaptive systems in artificial intelligence), 90C40. arXiv cs.LG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Rules out counterexamples.* Rank \#9537. MSC 68T05 (Learning and adaptive systems in artificial intelligence), 90C40. arXiv cs.LG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Potential-based reward shaping gives each state a real number, its potential, which is zero at every terminal state. It adds to each reward the potential of the next state minus the potential of the current state.
 
@@ -4206,7 +4206,7 @@
 
 **Remember:** Summarizing each subtree's factor product along edges turns exponential marginalization into two linear passes.
 
-*True by definition.* Rank \#7017. MSC 68T37 (Reasoning under uncertainty in the context of artificial intelligence). arXiv cs.AI. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#7433. MSC 68T37 (Reasoning under uncertainty in the context of artificial intelligence). arXiv cs.AI. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In a factor tree, a bipartite tree joining each variable to the factors that use it, the normalized product of factors is the joint law. The message across an edge sums the factor product on one side over that side’s variables, with the boundary variable fixed.
 
@@ -4222,7 +4222,7 @@
 
 **Remember:** Preserving every query's cost within (1±ε) on a weighted subset reduces big-data optimization to a tiny proxy.
 
-*Makes the theorem clean to state or prove.* Rank \#7050. MSC 68T09 (Computational aspects of data analysis and big data), 68W25. arXiv cs.CG, cs.DS. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#12093. MSC 68T09 (Computational aspects of data analysis and big data), 68W25. arXiv cs.CG, cs.DS. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A strong ε-coreset for a dataset P and cost function f(P, q) is a small weighted subset S such that for every candidate query q, the weighted cost f(S, q) lies within (1 ± ε) of f(P, q).
 
@@ -4240,7 +4240,7 @@
 
 **Remember:** Linearity, shift-invariance, semigroup scaling, and no new extrema uniquely single out the Gaussian kernel.
 
-*Rules out counterexamples.* Rank \#7082. MSC 68T45 (Machine vision and scene understanding), 68U10, 35Q68. arXiv cs.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#9061. MSC 68T45 (Machine vision and scene understanding), 68U10, 35Q68. arXiv cs.CV. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A linear scale-space representation embeds an image f(x) into a one-parameter family L(x; t) smoothed at scale t ≥ 0 obeying linearity, shift invariance, semigroup composition, and non-creation of new local extrema as t increases.
 
@@ -4258,7 +4258,7 @@
 
 **Remember:** Inserting blanks and merging repeats lets dynamic programming sum all CTC alignments in O(TU) time.
 
-*Makes the theorem clean to state or prove.* Rank \#8068. MSC 68T07 (Artificial neural networks and deep learning), 68T50. arXiv cs.LG. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#11007. MSC 68T07 (Artificial neural networks and deep learning), 68T50. arXiv cs.LG. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** In connectionist temporal classification, an alignment gives one label or blank to each time step. Merging repeated labels and then deleting blanks turns an alignment into its target. The probability of a target is the sum, over its alignments, of the products of the step probabilities.
 
@@ -4276,7 +4276,7 @@
 
 **Remember:** Adding a third 'undefined' truth value gives every logic program with negation a unique polynomial-time model.
 
-*Makes the theorem clean to state or prove.* Rank \#8812. MSC 68T35 (Theory of languages and software systems (knowledge-based systems, expert systems, etc.) for artificial intelligence), 68T27. arXiv cs.LO, cs.AI. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#12552. MSC 68T35 (Theory of languages and software systems (knowledge-based systems, expert systems, etc.) for artificial intelligence), 68T27. arXiv cs.LO, cs.AI. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The well-founded semantics assigns each ground atom of a logic program with negation one of three truth values—true, false, or undefined—computed as the least fixed point of the monotone double-reduct operator (alternating under- and over-approximations).
 
@@ -4294,7 +4294,7 @@
 
 **Remember:** Minimizing an abnormality predicate's extension turns 'normal unless forced' into minimal-model logic.
 
-*Makes the theorem clean to state or prove.* Rank \#9597. MSC 68T27 (Logic in artificial intelligence), 03B60. arXiv cs.AI, cs.LO. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#10535. MSC 68T27 (Logic in artificial intelligence), 03B60. arXiv cs.AI, cs.LO. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Circumscription augments a first-order theory T with a second-order minimization axiom restricting models to those whose extension of designated abnormality predicates is inclusion-minimal among models of T.
 
@@ -4312,7 +4312,7 @@
 
 **Remember:** An edge X → Y whose parents satisfy pa(Y) = pa(X) ∪ {X} can be reversed without changing allowed joint laws.
 
-*True by definition.* Rank \#10169. MSC 68T37 (Reasoning under uncertainty in the context of artificial intelligence). arXiv cs.AI. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#11810. MSC 68T37 (Reasoning under uncertainty in the context of artificial intelligence). arXiv cs.AI. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Bayesian network on a directed acyclic graph allows any joint law that is a product of conditional laws of each vertex given its parents. An edge X → Y is covered if the parents of Y are exactly X together with the parents of X.
 
@@ -4330,7 +4330,7 @@
 
 **Remember:** Shattered binary decision trees of depth d give an adversary strategy forcing d mistakes in online learning.
 
-*True by definition.* Rank \#11681. MSC 68T05 (Learning and adaptive systems in artificial intelligence), 68Q32. arXiv cs.LG. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#12184. MSC 68T05 (Learning and adaptive systems in artificial intelligence), 68Q32. arXiv cs.LG. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A Littlestone tree for a class of functions is an infinite full binary tree whose nodes carry inputs. The two outgoing edges at each node carry distinct labels. Along every finite path from the root, some function in the class gives each node’s input the label of the edge taken.
 
@@ -4346,7 +4346,7 @@
 
 **Remember:** Bounding loss sensitivity to swapping one training point by ε caps expected train–test generalization error by ε.
 
-*True by definition.* Rank \#11702. MSC 68T05 (Learning and adaptive systems in artificial intelligence), 68Q32. arXiv cs.LG, stat.ML. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#11848. MSC 68T05 (Learning and adaptive systems in artificial intelligence), 68Q32. arXiv cs.LG, stat.ML. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A learning algorithm has uniform stability ε if replacing any one training example changes its expected loss on any fixed example by at most ε. The expectation is over the algorithm’s own randomness.
 
@@ -4364,7 +4364,7 @@
 
 **Remember:** Lifting points x to (x, ‖x‖²) turns empty-circle Delaunay cells into lower convex-hull faces one dimension up.
 
-*True by definition. Confidence: medium.* Rank \#1470. MSC 68U05 (Computer graphics; computational geometry (digital and algorithmic aspects)), 52B55. arXiv cs.CG, math.MG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition. Confidence: medium.* Rank \#5581. MSC 68U05 (Computer graphics; computational geometry (digital and algorithmic aspects)), 52B55. arXiv cs.CG, math.MG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The lift of a planar point x is the point (x, ‖x‖²) on a paraboloid. The Delaunay subdivision of a finite point set is the projection to the plane of the lower faces of the convex hull of the lifts.
 
@@ -4380,7 +4380,7 @@
 
 **Remember:** Building voxel grids from axis-aligned cubes yields exact boundary homology ∂² = 0 without triangulation choices.
 
-*Makes the theorem clean to state or prove.* Rank \#8102. MSC 68U03 (Computational aspects of digital topology), 55N31. arXiv cs.CG, math.AT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#11028. MSC 68U03 (Computational aspects of digital topology), 55N31. arXiv cs.CG, math.AT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A cubical complex is a collection of elementary vertices, edges, squares, cubes, and higher-dimensional unit grid cells closed under taking faces, equipped with an alternating signed boundary map ∂ satisfying ∂² = 0.
 
@@ -4398,7 +4398,7 @@
 
 **Remember:** Capping how many ball interiors cover any point yields O(n<sup>(1−1/d)</sup>) balanced vertex separators in ℝ<sup>d</sup>.
 
-*Rules out counterexamples.* Rank \#9625. MSC 68U05 (Computer graphics; computational geometry (digital and algorithmic aspects)), 05C40. arXiv cs.CG, cs.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#10418. MSC 68U05 (Computer graphics; computational geometry (digital and algorithmic aspects)), 05C40. arXiv cs.CG, cs.DS. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a finite family of closed Euclidean balls of positive radius, the ply is the largest number of interiors containing one point. The intersection graph joins two balls when they meet.
 
@@ -4416,7 +4416,7 @@
 
 **Remember:** Identifying propositions with types and proofs with λ-terms reduces formal proof verification to type checking.
 
-*True by definition.* Rank \#79. MSC 68V20 (Formalization of mathematics in connection with theorem provers), 68N18, 03B38. arXiv cs.LO, cs.PL. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#844. MSC 68V20 (Formalization of mathematics in connection with theorem provers), 68N18, 03B38. arXiv cs.LO, cs.PL. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Under the Curry–Howard correspondence, logical formulas correspond to types, natural deduction proofs correspond to typed λ-terms, and proof normalization corresponds to β-reduction.
 
@@ -4435,7 +4435,7 @@
 
 **Remember:** Letting types depend on values encodes ∀ as Π-functions and ∃ as Σ-pairs inside one dependent type checker.
 
-*Makes the theorem clean to state or prove.* Rank \#570. MSC 68V20 (Formalization of mathematics in connection with theorem provers), 03B38. arXiv cs.LO, math.LO. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#2094. MSC 68V20 (Formalization of mathematics in connection with theorem provers), 03B38. arXiv cs.LO, math.LO. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A dependent type is a type family B(x) indexed by values x : A. Dependent function types Π(x:A).B(x) return a value in B(x) for each x : A, and dependent pair types Σ(x:A).B(x) pair a witness x : A with a proof in B(x).
 
@@ -4453,7 +4453,7 @@
 
 **Remember:** Instantiating variables over ground Herbrand terms turns first-order unsatisfiability into finite propositional SAT.
 
-*Makes the theorem clean to state or prove.* Rank \#763. MSC 68V15 (Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)), 03B35. arXiv cs.LO, math.LO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#2633. MSC 68V15 (Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)), 03B35. arXiv cs.LO, math.LO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Herbrand universe of a Skolemized first-order formula is the set of all ground terms built from its constants and function symbols. Ground instances are obtained by substituting Herbrand-universe terms for universal variables.
 
@@ -4471,7 +4471,7 @@
 
 **Remember:** Emitting explicit proof terms in a minimal language lets tiny independent checkers verify giant formalizations.
 
-*Rules out counterexamples.* Rank \#2049. MSC 68V20 (Formalization of mathematics in connection with theorem provers), 03B38. arXiv cs.LO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#8084. MSC 68V20 (Formalization of mathematics in connection with theorem provers), 03B38. arXiv cs.LO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The de Bruijn criterion requires a proof assistant to output complete formal proof objects in a small, well-specified core language that can be checked independently by a compact, human-auditable verifier program.
 
@@ -4489,7 +4489,7 @@
 
 **Remember:** Resolving the implication graph at a conflict learns an entailed clause that backjumps safely without losing models.
 
-*True by definition.* Rank \#3601. MSC 68V15 (Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)), 68R07. arXiv cs.LO, cs.AI. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#8006. MSC 68V15 (Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)), 68R07. arXiv cs.LO, cs.AI. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** In conflict-driven clause learning (CDCL), a SAT solver tracks unit-propagated implications in a directed graph; upon hitting a falsified clause, it resolves backwards to extract a learned conflict clause entailed by the input formula and backjumps to the clause's asserting level.
 
@@ -4507,7 +4507,7 @@
 
 **Remember:** Abstracting theory atoms as Booleans lets CDCL drive theory solvers and combine disjoint theories via equalities.
 
-*Makes the theorem clean to state or prove.* Rank \#3634. MSC 68V15 (Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)), 03B35. arXiv cs.LO, cs.PL. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#6101. MSC 68V15 (Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)), 03B35. arXiv cs.LO, cs.PL. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Satisfiability modulo theories (SMT) decides satisfiability of formulas combining Boolean connectives with atomic predicates interpreted in background first-order theories (such as linear arithmetic, arrays, or uninterpreted functions).
 
@@ -4525,7 +4525,7 @@
 
 **Remember:** Orienting equations by a well-founded order and joining critical pairs yields a canonical normal-form decider.
 
-*Makes the theorem clean to state or prove.* Rank \#4604. MSC 68V15 (Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)), 68Q42. arXiv cs.LO, cs.SC. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#9835. MSC 68V15 (Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)), 68Q42. arXiv cs.LO, cs.SC. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** Knuth–Bendix completion orients algebraic equations into terminating rewrite rules using a reduction ordering and iteratively computes overlapping critical pairs, adding their distinct normal forms as new oriented rules until every critical pair joins.
 
@@ -4543,7 +4543,7 @@
 
 **Remember:** Conservatively redistributing Euler charge leaves some element positive, forcing a machine-checkable subgraph.
 
-*Makes the theorem clean to state or prove.* Rank \#5485. MSC 68V05 (Computer assisted proofs of proofs-by-exhaustion type), 05C15. arXiv math.CO, cs.DM. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#9851. MSC 68V05 (Computer assisted proofs of proofs-by-exhaustion type), 05C15. arXiv math.CO, cs.DM. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** In the discharging method, each vertex and face of a planar graph receives an initial charge whose total is strictly positive by Euler's formula, followed by local redistribution rules that conserve total charge.
 
@@ -4561,7 +4561,7 @@
 
 **Remember:** Declaring a logic's rules as a dependent-type signature lets one meta-checker verify proofs across many logics.
 
-*Makes the theorem clean to state or prove.* Rank \#7115. MSC 68V30 (Mathematical knowledge management), 03B70. arXiv cs.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#10369. MSC 68V30 (Mathematical knowledge management), 03B70. arXiv cs.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A logical framework (such as Edinburgh LF or Isabelle/Pure) embeds an object logic as a signature of constants and inference-rule types inside a higher-order dependent type theory, representing derivations as well-typed meta-terms.
 
@@ -4579,7 +4579,7 @@
 
 **Remember:** Axiomatizing satisfaction invariance along signature morphisms lets theorems and specs transfer across logics.
 
-*Makes the theorem clean to state or prove.* Rank \#8131. MSC 68V30 (Mathematical knowledge management), 18C10. arXiv cs.LO, math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove.* Rank \#10908. MSC 68V30 (Mathematical knowledge management), 18C10. arXiv cs.LO, math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** An institution consists of a category of signatures, functors mapping signatures to sentences and models, and a satisfaction relation satisfying the satisfaction condition: M' ⊨ σ(φ) iff M'\|\_σ ⊨ φ for every signature morphism σ.
 
@@ -4597,7 +4597,7 @@
 
 **Remember:** With n ≥ 3f+1 nodes, any two (n−f) quorums share ≥ f+1 nodes, guaranteeing an honest witness against equivocation.
 
-*Rules out counterexamples.* Rank \#1496. MSC 68W15 (Distributed algorithms), 68M14. arXiv cs.DC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#5749. MSC 68W15 (Distributed algorithms), 68M14. arXiv cs.DC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Byzantine fault allows a faulty process to behave arbitrarily, including sending conflicting messages to different peers. Byzantine fault-tolerant consensus requires honest replicas to agree despite up to f Byzantine processes.
 
@@ -4615,7 +4615,7 @@
 
 **Remember:** Setting X<sub>i</sub> = 1 with probability x<sub>i</sub>\* matches expected LP cost automatically and lets Chernoff bound constraints.
 
-*Makes the theorem clean to state or prove.* Rank \#3661. MSC 68W25 (Approximation algorithms), 68W20. arXiv cs.DS. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#9542. MSC 68W25 (Approximation algorithms), 68W20. arXiv cs.DS. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Randomized rounding solves a relaxed linear program to obtain fractional values x<sub>i</sub>\* ∈ \[0,1\] and independently sets each integer variable X<sub>i</sub> = 1 with probability x<sub>i</sub>\* (or a scaled function of x<sub>i</sub>\*).
 
@@ -4633,7 +4633,7 @@
 
 **Remember:** Worst-case expected time under tiny Gaussian noise σ explains fast practical algorithms despite brittle worst cases.
 
-*Makes the theorem clean to state or prove.* Rank \#3691. MSC 68W40 (Analysis of algorithms), 68W20. arXiv cs.DS, cs.CC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#7696. MSC 68W40 (Analysis of algorithms), 68W20. arXiv cs.DS, cs.CC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The smoothed complexity of an algorithm at noise scale σ is the maximum, over all adversarial inputs x, of its expected running time on a randomly perturbed input x + g where g is Gaussian noise of standard deviation σ.
 
@@ -4651,7 +4651,7 @@
 
 **Remember:** Numbered proposals and intersecting majorities force higher ballots to inherit any previously chosen value.
 
-*Rules out counterexamples.* Rank \#7148. MSC 68W15 (Distributed algorithms), 68M14. arXiv cs.DC. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#9006. MSC 68W15 (Distributed algorithms), 68M14. arXiv cs.DC. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A Paxos ballot is a numbered proposal for a single value. A value is chosen when a majority of acceptors accepts the same ballot, not when its votes add up to a majority across ballots.
 
@@ -4669,7 +4669,7 @@
 
 **Remember:** Relaxing guaranteed halting to probability-1 termination lets randomized protocols solve asynchronous consensus.
 
-*Makes the theorem clean to state or prove.* Rank \#7184. MSC 68W15 (Distributed algorithms), 68W20, 68M14. arXiv cs.DC, cs.DS. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#7760. MSC 68W15 (Distributed algorithms), 68W20, 68M14. arXiv cs.DC, cs.DS. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** In asynchronous consensus with crashes, randomized termination keeps agreement on a proposed input absolute but asks only that each correct process decides with probability one. This must hold under every admissible scheduler, which keeps stepping correct processes and delivering their messages but cannot see future coin flips.
 
@@ -4688,7 +4688,7 @@
 
 **Remember:** Encoding object binders as host-language functions delegates α-renaming and substitution to the metalanguage.
 
-*True by definition.* Rank \#12917. MSC 68N18 (Functional programming and lambda calculus), 03B40. arXiv cs.LO, cs.PL. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#13403. MSC 68N18 (Functional programming and lambda calculus), 03B40. arXiv cs.LO, cs.PL. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Higher-order abstract syntax represents each binder of an object language, such as λx, by a function of the host language. The body of λx. M becomes a host function of x.
 
@@ -4706,7 +4706,7 @@
 
 **Remember:** Bounding order-α Rényi divergence lets likelihood moments multiply cleanly so adaptive privacy losses simply add.
 
-*Makes the theorem clean to state or prove.* Rank \#12470. MSC 68P27 (Privacy of data), 94A17. arXiv cs.CR, cs.LG. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#13001. MSC 68P27 (Privacy of data), 94A17. arXiv cs.CR, cs.LG. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For α &gt; 1, the Rényi divergence of laws P and Q is Dα(P,Q) = log E<sub>Q</sub>\[(dP/dQ)ᵅ\]/(α − 1). It is infinite unless P is absolutely continuous with respect to Q. A mechanism is (α, ε)-Rényi differentially private, or (α, ε)-RDP, if Dα(P,Q) ≤ ε for every ordered pair of output laws from neighboring databases.
 
@@ -4725,7 +4725,7 @@
 
 **Remember:** Defining a lower-bound property as large and constructive turns it into a distinguisher breaking pseudorandomness.
 
-*Makes the theorem clean to state or prove.* Rank \#1743. MSC 68Q06 (Networks and circuits as models of computation; circuit complexity), 68Q17. arXiv cs.CC, cs.CR. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#5670. MSC 68Q06 (Networks and circuits as models of computation; circuit complexity), 68Q17. arXiv cs.CC, cs.CR. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** A combinatorial property of Boolean truth tables is natural against a circuit class C if it holds for no function in C (usefulness), holds for at least a non-negligible fraction of all truth tables (largeness), and can be decided in time polynomial in truth-table size (constructivity).
 
@@ -4743,7 +4743,7 @@
 
 **Remember:** Axiomatizing logics via signatures, sentences, models, and satisfaction makes specification structuring logic-free.
 
-*Makes the theorem clean to state or prove.* Rank \#9109. MSC 68Q65 (Abstract data types; algebraic specification), 03C95. arXiv cs.LO, cs.SE. Level 4: research. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove.* Rank \#13124. MSC 68Q65 (Abstract data types; algebraic specification), 03C95. arXiv cs.LO, cs.SE. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** Goguen and Burstall's institution abstracts a logical system as a category of signatures, a sentence functor, a contravariant model functor, and a satisfaction relation obeying the satisfaction condition: truth is invariant under signature change.
 
@@ -4761,7 +4761,7 @@
 
 **Remember:** Calibrating across a function class lets one forecast post-process optimally for every convex loss at once.
 
-*Makes the theorem clean to state or prove.* Rank \#12487. MSC 68Q32 (Computational learning theory), 62C05. arXiv cs.LG. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#12956. MSC 68Q32 (Computational learning theory), 62C05. arXiv cs.LG. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** A forecast p of a binary outcome is an ε-omnipredictor for rules C and losses ℒ if it serves every loss in ℒ after postprocessing. That is, each loss ℓ in ℒ has a postprocessing function kℓ of the forecast. The expected loss of kℓ(p(X)) must be at most ε above the infimum expected loss over C.
 
@@ -4779,7 +4779,7 @@
 
 **Remember:** Shifting step-indexed types by one tick via ▷A makes contractive recursion yield unique fixed points safely.
 
-*Rules out counterexamples.* Rank \#12929. MSC 68Q55 (Semantics in the theory of computing), 03B38, 03D65. arXiv cs.LO, math.LO. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#12876. MSC 68Q55 (Semantics in the theory of computing), 03B38, 03D65. arXiv cs.LO, math.LO. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In the topos-of-trees model, a type A is a sequence of sets A(0), A(1), … with restriction maps from each stage to the one before. The delayed type ▷A is A shifted up one stage, with a singleton at stage zero. The map next: A → ▷A restricts each stage to the previous one.
 
@@ -4797,7 +4797,7 @@
 
 **Remember:** Modeling FIFO stream networks as continuous maps makes their least fixed point invariant across all fair schedules.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13126. MSC 68Q85 (Models and methods for concurrent and distributed computing (process algebras, bisimulation, transition nets, etc.)), 68Q55. arXiv cs.DC, cs.LO. Level 4: research. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#12971. MSC 68Q85 (Models and methods for concurrent and distributed computing (process algebras, bisimulation, transition nets, etc.)), 68Q55. arXiv cs.DC, cs.LO. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** A Kahn network connects deterministic processes by unbounded first-in-first-out channels, each with one writer and one reader. Reads block until data arrive and a process cannot test for an empty channel, so it is a monotone function on streams ordered by extension. The network denotes the least solution of its channel equations.
 
@@ -4813,7 +4813,7 @@
 
 **Remember:** Treating types as spaces and identities as paths makes univalence transport all properties across equivalences.
 
-*Makes the theorem clean to state or prove.* Rank \#1771. MSC 68V20 (Formalization of mathematics in connection with theorem provers), 03B38. arXiv math.LO, math.AT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#1398. MSC 68V20 (Formalization of mathematics in connection with theorem provers), 03B38. arXiv math.LO, math.AT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Homotopy type theory interprets Martin-Löf's identity type a =<sub>A</sub> b as the space of paths from a to b in a topological space A, extended by Voevodsky's univalence axiom identifying type equivalence (A ≃ B) with type identity (A = B).
 

@@ -2,7 +2,7 @@
 
 **Remember:** Call p prime if every finite product equaling p, including the empty product 1, contains p; then 1 is excluded.
 
-*Rules out counterexamples.* Rank \#1. MSC 11A41 (Primes), 11A05. arXiv math.NT. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#82. MSC 11A41 (Primes), 11A05. arXiv math.NT. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A positive integer p is prime if every way of writing p as a finite product of positive integers has a factor equal to p. The empty product counts and equals 1, so 1 is not prime.
 
@@ -20,7 +20,7 @@
 
 **Remember:** Score a mod odd prime p as +1 on squares, −1 on nonsquares, and 0 on multiples; reciprocity becomes one product.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#310. MSC 11A15 (Power residues, reciprocity). arXiv math.NT. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#581. MSC 11A15 (Power residues, reciprocity). arXiv math.NT. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let p be an odd prime. The Legendre symbol (a/p) is 1 if a is a nonzero square modulo p. It is −1 if a is not a square modulo p, and 0 if p divides a.
 
@@ -38,7 +38,7 @@
 
 **Remember:** Call a and b coprime when ax + by = 1 for integers x, y; then multiplying by c immediately cancels a coprime factor.
 
-*True by definition.* Rank \#543. MSC 11A05 (Multiplicative structure; Euclidean algorithm; greatest common divisors). arXiv math.NT. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#612. MSC 11A05 (Multiplicative structure; Euclidean algorithm; greatest common divisors). arXiv math.NT. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Call integers a and b coprime when some integers x and y satisfy ax + by = 1, instead of asking that their greatest common divisor be 1.
 
@@ -54,7 +54,7 @@
 
 **Remember:** Demand f(1) = 1 and f(mn) = f(m)f(n) for coprime m, n; excluding the zero map makes Dirichlet convolution a group.
 
-*Rules out counterexamples.* Rank \#960. MSC 11A25 (Arithmetic functions; related numbers; inversion formulas). arXiv math.NT. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#522. MSC 11A25 (Arithmetic functions; related numbers; inversion formulas). arXiv math.NT. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A complex-valued function f on the positive integers is multiplicative if f(1) = 1 and f(mn) = f(m)f(n) for coprime m and n.
 
@@ -72,7 +72,7 @@
 
 **Remember:** Viewing d(n) as lattice pairs ab = n cuts the total divisor count through N into two symmetric sums up to ⌊√N⌋.
 
-*True by definition.* Rank \#11215. MSC 11A25 (Arithmetic functions; related numbers; inversion formulas). arXiv math.NT. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#9199. MSC 11A25 (Arithmetic functions; related numbers; inversion formulas). arXiv math.NT. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The divisor count of n is the number of ordered pairs of positive integers (a,b) with ab = n. The total divisor count through N adds the divisor counts of 1, …, N. So it counts the pairs with ab ≤ N, the lattice points under a hyperbola.
 
@@ -88,7 +88,7 @@
 
 **Remember:** Banning a trailing 1 in \[a₀; a₁, …, a<sub>n</sub>\] removes \[…, a<sub>n</sub>\] = \[…, a<sub>n</sub>−1, 1\] so every rational has one expansion.
 
-*Rules out counterexamples.* Rank \#11227. MSC 11A55 (Continued fractions). arXiv math.NT. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#566. MSC 11A55 (Continued fractions). arXiv math.NT. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A simple continued fraction \[a₀; a₁, …, aₙ\] is a₀ + 1/(a₁ + 1/(… + 1/aₙ)). Here a₀ is an integer and the other terms are positive integers. The canonical form also requires aₙ &gt; 1 when n ≥ 1.
 
@@ -104,7 +104,7 @@
 
 **Remember:** Define gcd(a, b) as the nonnegative common divisor divisible by all others; then gcd(0, 0) = 0 and lattice laws hold.
 
-*Makes the theorem clean to state or prove.* Rank \#11575. MSC 11A05 (Multiplicative structure; Euclidean algorithm; greatest common divisors), 06B23. arXiv math.NT, math.CO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#2059. MSC 11A05 (Multiplicative structure; Euclidean algorithm; greatest common divisors), 06B23. arXiv math.NT, math.CO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** For integers a and b, their gcd is the nonnegative common divisor that every common divisor divides, so it is greatest in the divisibility order. Every integer divides 0, so this gives gcd(0,0) = 0.
 
@@ -120,7 +120,7 @@
 
 **Remember:** Stripping 2s and 5s from a denominator leaves m where the period of a/q equals the least k with 10<sup>k</sup> ≡ 1 (mod m).
 
-*Makes the theorem clean to state or prove.* Rank \#11859. MSC 11A63 (Radix representation; digital problems). arXiv math.NT. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#1746. MSC 11A63 (Radix representation; digital problems). arXiv math.NT. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The multiplicative order of 10 modulo m, for m coprime to 10, is the least k ≥ 1 with 10ᵏ ≡ 1 modulo m. The period of a decimal is the length of its shortest repeating block.
 
@@ -136,7 +136,7 @@
 
 **Remember:** Writing m = ∑ d<sub>k</sub> k! with 0 ≤ d<sub>k</sub> ≤ k matches each integer 0 ≤ m &lt; n! directly to the Lehmer code of a permutation.
 
-*True by definition.* Rank \#12283. MSC 11A67 (Other number representations), 05A05. arXiv math.NT, math.CO. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#5722. MSC 11A67 (Other number representations), 05A05. arXiv math.NT, math.CO. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The factorial number system (factoradic) represents each nonnegative integer as ∑<sub>k≥0</sub> d<sub>k</sub> k! with integer digits 0 ≤ d<sub>k</sub> ≤ k.
 
@@ -154,7 +154,7 @@
 
 **Remember:** Forbidding eventually all-9 tails removes the 0.999… = 1 ambiguity so every nonnegative real has one decimal.
 
-*Rules out counterexamples.* Rank \#12432. MSC 11A63 (Radix representation; digital problems). arXiv math.NT. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#5940. MSC 11A63 (Radix representation; digital problems). arXiv math.NT. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A canonical decimal for x ≥ 0 is its integer part, written without leading zeros, followed by digits from 0 to 9. The place-value series of the digits must sum to the fractional part, and the digits must not eventually all equal 9.
 
@@ -170,7 +170,7 @@
 
 **Remember:** Summing how many powers p<sup>i</sup> divide each integer up to n directly yields v<sub>p</sub>(n!) = ∑<sub>i≥1</sub> ⌊n/p<sup>i⌋</sup>.
 
-*True by definition.* Rank \#8434. MSC 11B65 (Binomial coefficients; factorials; q-identities), 11A51. arXiv math.NT. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#3333. MSC 11B65 (Binomial coefficients; factorials; q-identities), 11A51. arXiv math.NT. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For a prime p, take the exponent of p in a positive integer a to be the number of powers p, p², p³, … that divide a. So a multiple of pⁱ is counted once at each level up to i.
 
@@ -186,7 +186,7 @@
 
 **Remember:** Taking d(A) = lim \|A ∩ \[1, n\]\|/n resolves equal-cardinality paradoxes so squarefree integers have exact density 6/π².
 
-*Makes the theorem clean to state or prove.* Rank \#10651. MSC 11B05 (Density, gaps, topology). arXiv math.NT. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#7114. MSC 11B05 (Density, gaps, topology). arXiv math.NT. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The natural (or asymptotic) density of a subset A ⊆ ℕ is d(A) = lim<sub>n→∞</sub> \|A ∩ {1, …, n}\|/n when the limit exists, with upper and lower densities given by limsup and liminf.
 
@@ -204,7 +204,7 @@
 
 **Remember:** Read F<sub>n</sub> from the power Q<sup>n</sup> of \[\[1, 1\], \[1, 0\]\]; taking det(Q<sup>n</sup>) = (−1)<sup>n</sup> proves F<sub>n+1</sub>F<sub>n−1</sub> − F<sub>n</sub>² = (−1)<sup>n</sup>.
 
-*True by definition.* Rank \#12734. MSC 11B39 (Fibonacci and Lucas numbers and polynomials and generalizations), 15A15. arXiv math.NT, math.CO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#948. MSC 11B39 (Fibonacci and Lucas numbers and polynomials and generalizations), 15A15. arXiv math.NT, math.CO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let Q be the 2 × 2 matrix with rows (1, 1) and (1, 0). Define the Fibonacci number Fₙ, for n ≥ 0, as the lower-left entry of Qⁿ.
 
@@ -222,7 +222,7 @@
 
 **Remember:** Sum distinct nonadjacent Fibonacci terms F<sub>n</sub> (F<sub>1</sub> = 1, F<sub>2</sub> = 2); banning neighbors kills the only overlap F<sub>k</sub> + F<sub>k+1</sub>.
 
-*Rules out counterexamples.* Rank \#12972. MSC 11B39 (Fibonacci and Lucas numbers and polynomials and generalizations), 11A67. arXiv math.NT, math.CO. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#7478. MSC 11B39 (Fibonacci and Lucas numbers and polynomials and generalizations), 11A67. arXiv math.NT, math.CO. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Take the shifted Fibonacci numbers F₁ = 1, F₂ = 2 and Fₙ₊₁ = Fₙ + Fₙ₋₁. A Zeckendorf decomposition of a positive integer N writes N as a sum of distinct terms Fₙ, no two of them neighbours in the sequence.
 
@@ -242,7 +242,7 @@
 
 **Remember:** Minimizing a positive integer measure turns any construction of a smaller solution into an immediate contradiction.
 
-*True by definition.* Rank \#1858. MSC 11D25 (Cubic and quartic Diophantine equations), 11D41. arXiv math.NT. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#1262. MSC 11D25 (Cubic and quartic Diophantine equations), 11D41. arXiv math.NT. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Fermat's method of infinite descent proves a Diophantine equation has no positive integer solution by showing every solution yields another solution with a strictly smaller positive integer measure.
 
@@ -260,7 +260,7 @@
 
 **Remember:** Subtracting the largest unit fraction 1/⌈b/a⌉ shrinks the numerator, proving every positive rational is Egyptian.
 
-*True by definition.* Rank \#11863. MSC 11D68 (Rational numbers as sums of fractions), 97A30, 01A16. arXiv math.NT, math.HO. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#1650. MSC 11D68 (Rational numbers as sums of fractions), 97A30, 01A16. arXiv math.NT, math.HO. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** An Egyptian fraction is a finite sum of distinct unit fractions 1/n₁ + ⋯ + 1/n<sub>k</sub> with positive integers n₁ &lt; ⋯ &lt; n<sub>k</sub>.
 
@@ -278,7 +278,7 @@
 
 **Remember:** Requiring gcd(a, b, c) = 1 in a² + b² = c² removes scaling and pairs each triple uniquely with m &gt; n &gt; 0.
 
-*Rules out counterexamples.* Rank \#12439. MSC 11D09 (Quadratic and bilinear Diophantine equations). arXiv math.NT. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#1775. MSC 11D09 (Quadratic and bilinear Diophantine equations). arXiv math.NT. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A Pythagorean triple is three positive integers a, b, c with a² + b² = c². It is primitive when a, b and c have no common divisor larger than 1.
 
@@ -294,7 +294,7 @@
 
 **Remember:** Counting positive, negative, and zero diagonal signs (p, q, r) classifies every real quadratic form up to basis change.
 
-*True by definition.* Rank \#737. MSC 11E10 (Forms over real fields), 15A63. arXiv math.NT, math.RA. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#1495. MSC 11E10 (Forms over real fields), 15A63. arXiv math.NT, math.RA. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The inertia (p, q, r) of a real symmetric matrix S (or its quadratic form x<sup>T</sup> S x) is the triple of counts of positive, negative, and zero eigenvalues, with signature p − q.
 
@@ -312,7 +312,7 @@
 
 **Remember:** Writing a² + b² as the complex norm \|a + bi\|² turns the Brahmagupta–Fibonacci identity into multiplicativity of norms.
 
-*True by definition.* Rank \#6415. MSC 11E25 (Sums of squares and representations by other particular quadratic forms). arXiv math.NT. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#3692. MSC 11E25 (Sums of squares and representations by other particular quadratic forms). arXiv math.NT. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The norm of a complex number z is N(z) = z z̄, so N(a + bi) = a² + b².
 
@@ -330,7 +330,7 @@
 
 **Remember:** Split \[0, 1) into ⌊N⌋ + 1 bins for {kα}; two multiples share a bin, giving \|qα − p\| &lt; 1/N.
 
-*True by definition.* Rank \#970. MSC 11J04 (Homogeneous approximation to one number). arXiv math.NT. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#1771. MSC 11J04 (Homogeneous approximation to one number). arXiv math.NT. Level 1: early undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a real number α and threshold N ≥ 1, partition the unit interval \[0, 1) into ⌊N⌋ + 1 equal subintervals of length 1/(⌊N⌋ + 1) and record the ⌊N⌋ + 2 fractional parts {kα} for 0 ≤ k ≤ ⌊N⌋ + 1.
 
@@ -348,7 +348,7 @@
 
 **Remember:** Repeatedly invert remainders into unit-numerator quotients; mirroring Euclid makes termination equivalent to ℚ.
 
-*True by definition.* Rank \#3346. MSC 11J70 (Continued fractions and generalizations), 11A55. arXiv math.NT. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#532. MSC 11J70 (Continued fractions and generalizations), 11A55. arXiv math.NT. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A simple continued fraction writes a real number x as a<sub>0</sub> + 1/(a<sub>1</sub> + 1/(a<sub>2</sub> + ⋯)) with a<sub>0</sub> ∈ ℤ and positive integer partial quotients a<sub>k</sub> ≥ 1, produced by repeatedly taking integer parts and inverting nonzero remainders.
 
@@ -366,7 +366,7 @@
 
 **Remember:** Define algebraic numbers as roots of integer polynomials; countably many polynomials leave uncountably many transcendentals.
 
-*True by definition.* Rank \#4366. MSC 11J81 (Transcendence (general theory)). arXiv math.NT. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#806. MSC 11J81 (Transcendence (general theory)). arXiv math.NT. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A complex number is algebraic if it is a root of a nonzero polynomial with integer coefficients, and transcendental otherwise. Ordering integer polynomials by degree plus coefficient sum enumerates all algebraic numbers.
 
@@ -384,7 +384,7 @@
 
 **Remember:** Write e = ∑ 1/n!; multiplying by q! splits q!e into an integer plus a tail strictly between 0 and 1.
 
-*True by definition.* Rank \#12134. MSC 11J72 (Irrationality; linear independence over a field), 26A09. arXiv math.CA. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#5738. MSC 11J72 (Irrationality; linear independence over a field), 26A09. arXiv math.CA. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Define e as the sum of the series ∑ₙ≥₀ 1/n!.
 
@@ -400,7 +400,7 @@
 
 **Remember:** Drawing a partition as dot rows makes diagonal reflection prove largest-part/part-count duality with zero algebra.
 
-*True by definition.* Rank \#6426. MSC 11P81 (Elementary theory of partitions), 05A17, 97U60. arXiv math.NT, math.CO. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1946. MSC 11P81 (Elementary theory of partitions), 05A17, 97U60. arXiv math.NT, math.CO. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Ferrers (or Young) diagram of a partition λ₁ ≥ λ₂ ≥ … ≥ λ<sub>k</sub> of n draws k left-justified rows of λ<sub>i</sub> dots; reflecting across the main diagonal produces the conjugate partition λ′.
 
@@ -418,7 +418,7 @@
 
 **Remember:** Cross out multiples of each unmarked prime p starting at p²; Mertens's ∑ 1/p \~ log log N gives O(N log log N) time.
 
-*True by definition.* Rank \#2551. MSC 11Y70 (Values of arithmetic functions; tables), 11A41, 11Y16. arXiv math.NT, cs.DS. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#1007. MSC 11Y70 (Values of arithmetic functions; tables), 11A41, 11Y16. arXiv math.NT, cs.DS. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The sieve of Eratosthenes maintains a table of integers 2..N and, for each remaining unmarked prime p ≤ √N, steps through and marks its multiples p², p² + p, p² + 2p, … ≤ N as composite.
 
@@ -437,7 +437,7 @@
 
 **Remember:** Define φ(n) as the order of the unit group (ℤ/nℤ)×; Lagrange's theorem immediately gives a<sup>φ(n)</sup> ≡ 1 mod n.
 
-*True by definition.* Rank \#277. MSC 11A07 (Congruences; primitive roots; residue systems). arXiv math.NT, math.GR. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#621. MSC 11A07 (Congruences; primitive roots; residue systems). arXiv math.NT, math.GR. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For n ≥ 2, define φ(n) as the size of the group of units modulo n, the residues that have multiplicative inverses.
 
@@ -453,7 +453,7 @@
 
 **Remember:** For coprime m, n, split each residue mod mn into (mod m, mod n) coordinates so polynomial roots factor independently.
 
-*True by definition.* Rank \#620. MSC 11A07 (Congruences; primitive roots; residue systems). arXiv math.NT. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#639. MSC 11A07 (Congruences; primitive roots; residue systems). arXiv math.NT. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For coprime moduli m and n, the Chinese remainder coordinates of a class modulo mn are its classes modulo m and modulo n. Sums and products are computed in each coordinate separately.
 
@@ -469,7 +469,7 @@
 
 **Remember:** When f(ab) = f(a)f(b) for coprime a, b, unique factorization collapses ∑ f(n) into ∏<sub>p</sub> ∑<sub>k≥0</sub> f(p<sup>k</sup>).
 
-*Makes the theorem clean to state or prove.* Rank \#1495. MSC 11A25 (Arithmetic functions; related numbers; inversion formulas), 11M41. arXiv math.NT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#241. MSC 11A25 (Arithmetic functions; related numbers; inversion formulas), 11M41. arXiv math.NT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A complex function f on positive integers is multiplicative if f(1) = 1 and f(ab) = f(a)f(b) for coprime a and b. Its local factor at a prime p is ∑ₖ≥₀ f(pᵏ), and multiplying local factors picks one prime power from each.
 
@@ -487,7 +487,7 @@
 
 **Remember:** Extending the Legendre symbol to 2 and −1 makes n ↦ (D/n) list every primitive real Dirichlet character.
 
-*Makes the theorem clean to state or prove.* Rank \#4562. MSC 11A15 (Power residues, reciprocity), 11R11, 11M06. arXiv math.NT. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#2884. MSC 11A15 (Power residues, reciprocity), 11R11, 11M06. arXiv math.NT. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** For integers D and n ≠ 0, the Kronecker symbol (D/n) is a product with one factor for each prime factor of \|n\|, counted with multiplicity. An odd prime p gives the Legendre symbol (D/p), and each 2 gives 0 for even D, +1 for D ≡ ±1 modulo 8 and −1 otherwise. A negative n gives a further −1 when D is also negative, and (D/0) is 1 if \|D\| = 1 and 0 otherwise (our own details).
 
@@ -506,7 +506,7 @@
 
 **Remember:** Define μ(n) as the sum of primitive nth roots of unity; summing over d \| n collects all nth roots and vanishes.
 
-*True by definition.* Rank \#7517. MSC 11A25 (Arithmetic functions; related numbers; inversion formulas), 11R18. arXiv math.NT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1618. MSC 11A25 (Arithmetic functions; related numbers; inversion formulas), 11R18. arXiv math.NT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Define μ(n) as the sum of the primitive nth roots of unity, the complex numbers for which n is the least positive power giving 1.
 
@@ -522,7 +522,7 @@
 
 **Remember:** Defining λ(n) as the exponent of (ℤ/nℤ)<sup>×</sup> yields the sharp universal congruence a<sup>λ(n)</sup> ≡ 1 (mod n).
 
-*True by definition.* Rank \#7534. MSC 11A25 (Arithmetic functions; related numbers; inversion formulas), 11A07. arXiv math.NT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5342. MSC 11A25 (Arithmetic functions; related numbers; inversion formulas), 11A07. arXiv math.NT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For n ≥ 2, λ(n) is the exponent of the group of units modulo n, the least positive power that sends every invertible residue to 1.
 
@@ -540,7 +540,7 @@
 
 **Remember:** Restricting to integers whose prime factors are all ≤ B lets exponent vectors mod 2 combine into a congruence of squares.
 
-*Makes the theorem clean to state or prove.* Rank \#7550. MSC 11A51 (Factorization; primality), 11Y05. arXiv math.NT, cs.CR. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#3363. MSC 11A51 (Factorization; primality), 11Y05. arXiv math.NT, cs.CR. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a bound B &gt; 0, an integer is B-smooth (or B-friable) if every prime dividing it is at most B. Each B-smooth number maps to its vector of prime exponents over the factor base of primes ≤ B.
 
@@ -558,7 +558,7 @@
 
 **Remember:** Requiring ζ &gt; 1 and −1 &lt; ζ′ &lt; 0 singles out exactly the quadratic irrationals whose continued fraction repeats from term 0.
 
-*Makes the theorem clean to state or prove.* Rank \#7562. MSC 11A55 (Continued fractions), 11R11, 11Y65. arXiv math.NT. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#6867. MSC 11A55 (Continued fractions), 11R11, 11Y65. arXiv math.NT. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A quadratic surd ζ = (P + √D)/Q has integers P, Q and D, with D &gt; 0 not a square and Q dividing P² − D. It is reduced when ζ &gt; 1 and its conjugate η = (P − √D)/Q lies between −1 and 0.
 
@@ -576,7 +576,7 @@
 
 **Remember:** Writing nonzero residues mod p as powers g<sup>k</sup> of a primitive root converts x<sup>m</sup> ≡ a (mod p) into a linear congruence.
 
-*True by definition.* Rank \#8616. MSC 11A07 (Congruences; primitive roots; residue systems). arXiv math.NT. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#3265. MSC 11A07 (Congruences; primitive roots; residue systems). arXiv math.NT. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Choose a primitive root g modulo a prime p, a class whose powers give every nonzero class. The discrete logarithm of a nonzero class is its exponent on g, taken modulo p − 1, so it turns a kth power into multiplication by k.
 
@@ -594,7 +594,7 @@
 
 **Remember:** Multiply Legendre symbols (a/p) across odd n's prime factors; reciprocity still holds, so flipping needs no factoring.
 
-*Makes the theorem clean to state or prove.* Rank \#9403. MSC 11A15 (Power residues, reciprocity). arXiv math.NT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#3482. MSC 11A15 (Power residues, reciprocity). arXiv math.NT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For an integer a and an odd positive integer n, the Jacobi symbol (a/n) is the product of the Legendre symbols (a/p) over the prime factors p of n, counting repetitions. So the bottom number may be composite, and (a/1) = 1.
 
@@ -612,7 +612,7 @@
 
 **Remember:** Defining v<sub>p</sub>(0) = ∞ lets the p-adic valuation obey v<sub>p</sub>(ab) = v<sub>p</sub>(a) + v<sub>p</sub>(b) even when a factor is zero.
 
-*Makes the theorem clean to state or prove.* Rank \#11699. MSC 11A05 (Multiplicative structure; Euclidean algorithm; greatest common divisors). arXiv math.NT. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#2745. MSC 11A05 (Multiplicative structure; Euclidean algorithm; greatest common divisors). arXiv math.NT. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** For a prime p, the p-adic valuation of an integer n is the largest e with pᵉ dividing n. Every power of p divides 0, so the valuation of 0 is ∞.
 
@@ -630,7 +630,7 @@
 
 **Remember:** Calling p Wieferich when p² \| 2<sup>p−1</sup> − 1 captures the exact congruence forced by any Case I counterexample to FLT.
 
-*Makes the theorem clean to state or prove.* Rank \#11704. MSC 11A41 (Primes), 11D41, 11A07. arXiv math.NT. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#8547. MSC 11A41 (Primes), 11D41, 11A07. arXiv math.NT. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For an odd prime p, Fermat's little theorem says that p divides 2<sup>p−1</sup> − 1. A Wieferich prime is a prime p such that p² divides 2<sup>p−1</sup> − 1. The only known Wieferich primes are 1093 and 3511. For example, 1093² = 1194649 divides 2<sup>1092</sup> − 1.
 
@@ -648,7 +648,7 @@
 
 **Remember:** Multiply digit matrices \[\[a<sub>i</sub>, 1\], \[1, 0\]\] of det −1 to form convergents h<sub>n</sub>/k<sub>n</sub>; det = (−1)<sup>n</sup> proves coprimality.
 
-*True by definition.* Rank \#11995. MSC 11A55 (Continued fractions). arXiv math.NT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#3079. MSC 11A55 (Continued fractions). arXiv math.NT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a continued fraction with integer a₀ and positive integer later digits aᵢ, let Mᵢ be the matrix with rows (aᵢ, 1) and (1, 0), which has determinant −1. Define hₙ and kₙ by the rows (hₙ, hₙ₋₁) and (kₙ, kₙ₋₁) of M₀⋯Mₙ, so hₙ/kₙ is the nth convergent.
 
@@ -664,7 +664,7 @@
 
 **Remember:** Using digits {−1, 0, 1} in base 2 with no two adjacent nonzeros gives every integer a unique minimum-Hamming-weight form.
 
-*Rules out counterexamples.* Rank \#12651. MSC 11A63 (Radix representation; digital problems), 11A67. arXiv math.NT, cs.DM. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#9136. MSC 11A63 (Radix representation; digital problems), 11A67. arXiv math.NT, cs.DM. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The non-adjacent form (NAF) of an integer is a base-2 representation with signed digits in {−1, 0, 1} such that no two consecutive digits are nonzero.
 
@@ -682,7 +682,7 @@
 
 **Remember:** Define B<sub>n</sub> by t/(e<sup>t</sup> − 1) = ∑ B<sub>n</sub> t<sup>n</sup>/n!; evenness of t/(e<sup>t</sup> − 1) + t/2 kills odd B<sub>n</sub> and matches cotangent to ζ(2k).
 
-*True by definition.* Rank \#2713. MSC 11B68 (Bernoulli and Euler numbers and polynomials), 11M06. arXiv math.NT, math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#692. MSC 11B68 (Bernoulli and Euler numbers and polynomials), 11M06. arXiv math.NT, math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Bernoulli numbers Bₙ are defined by the power series t/(eᵗ − 1) = ∑ Bₙtⁿ/n!, summed over n ≥ 0. So B₀ = 1, B₁ = −1/2, B₂ = 1/6, B₄ = −1/30 and B₆ = 1/42. Another definition is B₀ = 1 with the recursion that the sum of C(n+1, k)·B<sub>k</sub> over 0 ≤ k ≤ n is 0 for each n ≥ 1, where C(n+1, k) is a binomial coefficient. A third definition takes them from the formulas for the sums 1ᵐ + 2ᵐ + ⋯ + nᵐ.
 
@@ -698,7 +698,7 @@
 
 **Remember:** Defining s<sub>n</sub> = c₁s<sub>n−1</sub> + ⋯ + c<sub>d</sub> s<sub>n−d</sub> makes (1 − ∑ c<sub>i</sub> x<sup>i</sup>) ∑ s<sub>n</sub> x<sup>n</sup> a polynomial, giving exact closed forms.
 
-*True by definition.* Rank \#5545. MSC 11B37 (Recurrences), 05A15. arXiv math.NT, math.CO. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#2971. MSC 11B37 (Recurrences), 05A15. arXiv math.NT, math.CO. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A sequence (s<sub>n</sub>)<sub>n≥0</sub> is constant-recursive (or C-finite) if it obeys a fixed linear relation s<sub>n</sub> = c₁s<sub>n−1</sub> + ⋯ + c<sub>d</sub> s<sub>n−d</sub> for all n ≥ d with constant coefficients c<sub>i</sub>.
 
@@ -716,7 +716,7 @@
 
 **Remember:** Defining W(r, k) as the least N forcing a monochromatic k-AP in any r-coloring enables double induction on (r, k).
 
-*Makes the theorem clean to state or prove.* Rank \#6627. MSC 11B25 (Arithmetic progressions), 05D10. arXiv math.CO, math.NT. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove.* Rank \#3105. MSC 11B25 (Arithmetic progressions), 05D10. arXiv math.CO, math.NT. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** For positive integers r and k, the Van der Waerden number W(r, k) is the smallest integer N such that every r-coloring of {1, …, N} contains a monochromatic k-term arithmetic progression.
 
@@ -734,7 +734,7 @@
 
 **Remember:** Ordering reduced fractions in \[0, 1\] with denominator ≤ n makes neighbors satisfy bc − ad = 1 and split by mediants.
 
-*Makes the theorem clean to state or prove.* Rank \#6639. MSC 11B57 (Farey sequences; the sequences 1<sup>k</sup>, 2<sup>k</sup>, …), 11J70, 11J04. arXiv math.NT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#5016. MSC 11B57 (Farey sequences; the sequences 1<sup>k</sup>, 2<sup>k</sup>, …), 11J70, 11J04. arXiv math.NT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Farey sequence F<sub>n</sub> of order n is the increasing list of all completely reduced fractions a/b in \[0, 1\] with denominator 1 ≤ b ≤ n.
 
@@ -752,7 +752,7 @@
 
 **Remember:** Defining \[n choose k\]<sub>q</sub> as k-subspaces of 𝔽<sub>q</sub><sup>n</sup> proves polynomiality, positivity, and q-Pascal by subspace counting.
 
-*True by definition.* Rank \#6650. MSC 11B65 (Binomial coefficients; factorials; q-identities), 05A30. arXiv math.CO, math.NT. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#5828. MSC 11B65 (Binomial coefficients; factorials; q-identities), 05A30. arXiv math.CO, math.NT. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Gaussian binomial coefficient \[n choose k\]<sub>q</sub> = ∏<sub>i=0</sub><sup>k−1</sup> (q<sup>n−i</sup> − 1)/(q<sup>k−i</sup> − 1) is the q-analog of C(n, k) that counts k-dimensional subspaces of 𝔽<sub>q</sub><sup>n</sup> when q is a prime power.
 
@@ -770,7 +770,7 @@
 
 **Remember:** Defining B<sub>n</sub>(x) via t e<sup>xt</sup>/(e<sup>t</sup> − 1) makes B<sub>n</sub>(x+1) − B<sub>n</sub>(x) = n x<sup>n−1</sup> instant, telescoping ∑ k<sup>p</sup>.
 
-*True by definition.* Rank \#7570. MSC 11B68 (Bernoulli and Euler numbers and polynomials). arXiv math.NT, math.CO. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#6102. MSC 11B68 (Bernoulli and Euler numbers and polynomials). arXiv math.NT, math.CO. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Define the Bernoulli polynomial Bₙ(x) as n! times the coefficient of tⁿ in t exp(xt)/(exp(t) − 1).
 
@@ -786,7 +786,7 @@
 
 **Remember:** Fixing exact subsequence length n makes 2n − 1 the sharp Erdős–Ginzburg–Ziv threshold, multiplying over prime factors of n.
 
-*Makes the theorem clean to state or prove.* Rank \#7584. MSC 11B75 (Other combinatorial number theory), 11B50. arXiv math.NT, math.CO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#6754. MSC 11B75 (Other combinatorial number theory), 11B50. arXiv math.NT, math.CO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The zero-sum constant s(G) for a finite abelian group G of exponent n is the least k such that every sequence of k elements in G contains an n-term subsequence summing to 0.
 
@@ -804,7 +804,7 @@
 
 **Remember:** Requiring all sums a<sub>i</sub> + a<sub>j</sub> (i ≤ j) to be distinct packs C(\|A\|+1, 2) sums into \[2, 2N\], capping \|A\| ≤ √N + O(N<sup>1/4</sup>).
 
-*True by definition.* Rank \#8624. MSC 11B34 (Representation functions), 11B75. arXiv math.NT, math.CO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#6561. MSC 11B34 (Representation functions), 11B75. arXiv math.NT, math.CO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A Sidon sequence (or B₂ set) is a set A of natural numbers in which all pairwise sums a<sub>i</sub> + a<sub>j</sub> with i ≤ j are distinct.
 
@@ -822,7 +822,7 @@
 
 **Remember:** Defining Stirling numbers as basis-change coefficients between x<sup>n</sup> and falling factorials makes their matrices inverses.
 
-*True by definition.* Rank \#8642. MSC 11B73 (Bell and Stirling numbers), 05A10. arXiv math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#6947. MSC 11B73 (Bell and Stirling numbers), 05A10. arXiv math.CO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The signed first-kind Stirling numbers express each falling factorial x(x − 1)⋯(x − n + 1), with the empty product 1 for n = 0, in powers of x. The second-kind numbers express each power xⁿ in falling factorials, so the two tables convert between the same two bases in opposite directions.
 
@@ -838,7 +838,7 @@
 
 **Remember:** Ignoring finitely many missed integers turns additive bases into asymptotic bases, matching Vinogradov's theorem.
 
-*Makes the theorem clean to state or prove.* Rank \#9413. MSC 11B13 (Additive bases, including sumsets), 11P05. arXiv math.NT. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#9500. MSC 11B13 (Additive bases, including sumsets), 11P05. arXiv math.NT. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A set S ⊆ ℕ is an additive basis of order k if every natural number is a sum of at most k elements of S; it is an asymptotic additive basis of order k if all sufficiently large natural numbers are.
 
@@ -856,7 +856,7 @@
 
 **Remember:** Defining Salem–Spencer sets as subsets avoiding x + z = 2y frames Roth's theorem as proving their maximal size is o(N).
 
-*Makes the theorem clean to state or prove.* Rank \#9425. MSC 11B25 (Arithmetic progressions), 11B30. arXiv math.NT, math.CO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#9755. MSC 11B25 (Arithmetic progressions), 11B30. arXiv math.NT, math.CO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Salem–Spencer set (or 3-AP-free set) is a set of integers containing no three distinct elements in arithmetic progression, i.e., no solution to x + z = 2y with x ≠ z.
 
@@ -874,7 +874,7 @@
 
 **Remember:** Pairing U<sub>n</sub> = (α<sup>n</sup> − β<sup>n</sup>)/(α − β) with V<sub>n</sub> = α<sup>n</sup> + β<sup>n</sup> turns divisibility and doubling laws into symmetric root algebra.
 
-*Makes the theorem clean to state or prove.* Rank \#9436. MSC 11B39 (Fibonacci and Lucas numbers and polynomials and generalizations), 11A51. arXiv math.NT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#4065. MSC 11B39 (Fibonacci and Lucas numbers and polynomials and generalizations), 11A51. arXiv math.NT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For integers P, Q, the Lucas sequences U<sub>n</sub>(P, Q) and V<sub>n</sub>(P, Q) obey x<sub>n</sub> = P x<sub>n−1</sub> − Q x<sub>n−2</sub> with U₀ = 0, U₁ = 1 and V₀ = 2, V₁ = P, matching (α<sup>n</sup> − β<sup>n</sup>)/(α − β) and α<sup>n</sup> + β<sup>n</sup> for roots α, β of t² − Pt + Q.
 
@@ -892,7 +892,7 @@
 
 **Remember:** Inserting mediants (a + c)/(b + d) between unimodular neighbors builds a binary tree hitting every positive rational once.
 
-*True by definition.* Rank \#10197. MSC 11B57 (Farey sequences; the sequences 1<sup>k</sup>, 2<sup>k</sup>, …), 11A55. arXiv math.NT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#6697. MSC 11B57 (Farey sequences; the sequences 1<sup>k</sup>, 2<sup>k</sup>, …), 11A55. arXiv math.NT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Stern–Brocot tree starts from formal sentinels 0/1 and 1/0 and recursively inserts the mediant (a + c)/(b + d) between each adjacent pair a/b and c/d.
 
@@ -910,7 +910,7 @@
 
 **Remember:** Generating Bernoulli numbers by t/(1 − e<sup>−t</sup>) sets B₁ = +1/2 so Faulhaber's sum and B<sub>n</sub> = −nζ(1 − n) hold uniformly.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10804. MSC 11B68 (Bernoulli and Euler numbers and polynomials), 11B57. arXiv math.NT. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#3023. MSC 11B68 (Bernoulli and Euler numbers and polynomials), 11B57. arXiv math.NT. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** For n ≥ 0, define Bₙ as n! times the coefficient of tⁿ in t/(1 − exp(−t)), which gives B₁ = +1/2 (our own formulation). This series is t/(exp(t) − 1) + t, so it differs from the other convention only at B₁.
 
@@ -928,7 +928,7 @@
 
 **Remember:** Defining S(n, k) as onto maps from n to k labels divided by k! turns inclusion-exclusion into the explicit formula.
 
-*Makes the theorem clean to state or prove.* Rank \#10818. MSC 11B73 (Bell and Stirling numbers), 05A10, 05A18. arXiv math.CO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#6418. MSC 11B73 (Bell and Stirling numbers), 05A10, 05A18. arXiv math.CO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Define S(n,k) as the number of onto functions from n inputs to k labeled targets, functions that use every target, divided by k! for the labelings.
 
@@ -946,7 +946,7 @@
 
 **Remember:** Requiring (A + A) ∩ A = ∅ lets pulling back (1/3, 2/3) under a random dilation extract a &gt; \|S\|/3 sum-free subset.
 
-*True by definition.* Rank \#10831. MSC 11B75 (Other combinatorial number theory), 11B13. arXiv math.CO, math.NT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7853. MSC 11B75 (Other combinatorial number theory), 11B13. arXiv math.CO, math.NT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A subset A of an abelian group G is sum-free if (A + A) ∩ A = ∅, meaning no three elements a, b, c ∈ A satisfy a + b = c.
 
@@ -964,7 +964,7 @@
 
 **Remember:** Requiring α &gt; 1 to be irrational prevents integer hits so ⌊nα⌋ and ⌊nβ⌋ with 1/α + 1/β = 1 partition ℤ<sub>&gt;0</sub> exactly.
 
-*Rules out counterexamples.* Rank \#10844. MSC 11B83 (Special sequences and polynomials), 11B57. arXiv math.NT. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*Rules out counterexamples.* Rank \#8562. MSC 11B83 (Special sequences and polynomials), 11B57. arXiv math.NT. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** For an irrational real number α &gt; 1, the Beatty sequence B\_α is the sequence of integers ⌊nα⌋ for n = 1, 2, 3, ….
 
@@ -982,7 +982,7 @@
 
 **Remember:** Defining Thue–Morse as the fixed point of 0 ↦ 01, 1 ↦ 10 makes overlap-freeness fall out by induction.
 
-*True by definition.* Rank \#10858. MSC 11B85 (Automata sequences), 68R15. arXiv math.CO, math.NT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5513. MSC 11B85 (Automata sequences), 68R15. arXiv math.CO, math.NT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Thue–Morse sequence t₀t₁t₂⋯ on {0, 1} starts with 0 and repeatedly appends the bitwise complement of the current prefix, equivalently t<sub>n</sub> is the parity of 1-bits in the binary expansion of n.
 
@@ -1000,7 +1000,7 @@
 
 **Remember:** Tracking consecutive Fibonacci pairs in (ℤ/mℤ)² under an invertible matrix forces a purely periodic Pisano cycle.
 
-*True by definition.* Rank \#11333. MSC 11B50 (Sequences (mod m)), 11B39. arXiv math.NT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#7395. MSC 11B50 (Sequences (mod m)), 11B39. arXiv math.NT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a positive integer m, the Pisano period π(m) is the shortest positive period of the Fibonacci sequence reduced modulo m.
 
@@ -1018,7 +1018,7 @@
 
 **Remember:** Encoding set partitions in exp(e<sup>x</sup> − 1) expands the outer exponential straight into Dobiński's formula B<sub>n</sub> = e<sup>−1</sup> ∑ k<sup>n</sup>/k!.
 
-*True by definition.* Rank \#11348. MSC 11B73 (Bell and Stirling numbers), 05A18. arXiv math.CO, math.NT. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#5434. MSC 11B73 (Bell and Stirling numbers), 05A18. arXiv math.CO, math.NT. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The n-th Bell number B<sub>n</sub> counts all partitions of an n-element set into nonempty subsets, with exponential generating function ∑<sub>n≥0</sub> B<sub>n</sub> x<sup>n</sup>/n! = exp(e<sup>x</sup> − 1).
 
@@ -1036,7 +1036,7 @@
 
 **Remember:** Covering ℤ by finitely many residue classes a<sub>i</sub> (mod n<sub>i</sub>) lets one modular witness prove infinitely many k·2<sup>n</sup> + 1 composite.
 
-*Makes the theorem clean to state or prove.* Rank \#11711. MSC 11B25 (Arithmetic progressions), 11A07. arXiv math.NT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#8735. MSC 11B25 (Arithmetic progressions), 11A07. arXiv math.NT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A covering system is a finite collection of congruence classes {a₁ (mod n₁), …, a<sub>k</sub> (mod n<sub>k</sub>)} whose union is all of ℤ.
 
@@ -1054,7 +1054,7 @@
 
 **Remember:** Define σ(A) = inf<sub>n≥1</sub> \|A ∩ {1,…,n}\|/n; sensitivity to small integers makes σ(A) &gt; 0 imply finite sumset basis.
 
-*Makes the theorem clean to state or prove.* Rank \#12000. MSC 11B05 (Density, gaps, topology), 11B13. arXiv math.NT. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#4733. MSC 11B05 (Density, gaps, topology), 11B13. arXiv math.NT. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a set A of positive integers, let A(n) count elements of A at most n. Its Schnirelmann density is σ(A) = inf<sub>n≥1</sub> A(n)/n, taking the worst fraction across all initial intervals.
 
@@ -1073,7 +1073,7 @@
 
 **Remember:** Read C(m, n) as the X<sup>n</sup> coefficient of (1 + X)<sup>m</sup>; Frobenius (1 + X)<sup>p</sup> ≡ 1 + X<sup>p</sup> mod p factors it by base-p digits.
 
-*True by definition.* Rank \#12656. MSC 11B65 (Binomial coefficients; factorials; q-identities), 11A07. arXiv math.NT, math.CO. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#6966. MSC 11B65 (Binomial coefficients; factorials; q-identities), 11A07. arXiv math.NT, math.CO. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Define C(m, n) as the coefficient of Xⁿ in (1 + X)ᵐ, for nonnegative integers m and n.
 
@@ -1089,7 +1089,7 @@
 
 **Remember:** Unimodular row and column moves reduce any integer matrix to diagonal d<sub>1</sub> \| d<sub>2</sub> \| … \| d<sub>r</sub>, decoupling systems and quotients.
 
-*Makes the theorem clean to state or prove.* Rank \#1075. MSC 11C20 (Matrices, determinants in number theory), 15B36. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#820. MSC 11C20 (Matrices, determinants in number theory), 15B36. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Smith normal form of an integer matrix A is a diagonal matrix D = UAV obtained via unimodular (determinant ±1) integer matrices U and V, whose nonzero diagonal entries satisfy d<sub>1</sub> \| d<sub>2</sub> \| … \| d<sub>r</sub>.
 
@@ -1108,7 +1108,7 @@
 
 **Remember:** Define content as the gcd of coefficients and primitive as content 1; Gauss's lemma matches ℤ\[x\] and ℚ\[x\] irreducibility.
 
-*True by definition.* Rank \#1506. MSC 11C08 (Polynomials in number theory), 13F15. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#2391. MSC 11C08 (Polynomials in number theory), 13F15. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The content of a nonzero polynomial in ℤ\[x\] is the greatest common divisor of its coefficients, and its primitive part is the quotient by its content. A polynomial is primitive when its content equals 1.
 
@@ -1127,7 +1127,7 @@
 
 **Remember:** Requiring p \| a<sub>i</sub> (i &lt; n), p ∤ a<sub>n</sub>, and p² ∤ a₀ collapses f mod p to a<sub>n</sub> x<sup>n</sup>, forcing irreducibility in one line.
 
-*True by definition.* Rank \#1995. MSC 11C08 (Polynomials in number theory), 12E05. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#1219. MSC 11C08 (Polynomials in number theory), 12E05. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An integer polynomial f(x) = a<sub>n</sub> x<sup>n</sup> + ⋯ + a₀ is Eisenstein at a prime p if p divides a₀, …, a<sub>n−1</sub>, p does not divide a<sub>n</sub>, and p² does not divide a₀.
 
@@ -1145,7 +1145,7 @@
 
 **Remember:** Putting coefficients of monic p(x) in a shift matrix makes det(xI − C(p)) = p(x), turning roots into eigenvalues.
 
-*True by definition.* Rank \#8655. MSC 11C20 (Matrices, determinants in number theory), 11C08. arXiv math.NT, math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2069. MSC 11C20 (Matrices, determinants in number theory), 11C08. arXiv math.NT, math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Frobenius companion matrix C(p) of a monic polynomial p(x) = x<sup>n</sup> + c<sub>n−1</sub>x<sup>n−1</sup> + ⋯ + c₀ shifts basis vectors e<sub>i</sub> ↦ e<sub>i+1</sub> for i &lt; n and sends e<sub>n</sub> ↦ −c₀e₁ − ⋯ − c<sub>n−1</sub>e<sub>n</sub>.
 
@@ -1163,7 +1163,7 @@
 
 **Remember:** Take rad(f) as the product of distinct irreducible factors of f; deg a, b, c &lt; deg rad(abc) kills a<sup>n</sup> + b<sup>n</sup> = c<sup>n</sup>.
 
-*Makes the theorem clean to state or prove.* Rank \#9450. MSC 11C08 (Polynomials in number theory), 11D41, 12E05. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#7300. MSC 11C08 (Polynomials in number theory), 11D41, 12E05. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The radical rad(f) of a nonzero polynomial f over a field is the product of the different monic irreducible factors of f. Over ℂ its degree is the number of different roots; the radical of t³(t − 1)² is t(t − 1). In characteristic 0, rad(f) is f/gcd(f, f′) up to a constant, because a root of multiplicity m of f has multiplicity m − 1 in the derivative f′.
 
@@ -1182,7 +1182,7 @@
 
 **Remember:** Summing ∏ (1 − f<sub>i</sub><sup>q−1</sup>) over 𝔽<sub>q</sub><sup>n</sup> vanishes mod p when ∑ deg(f<sub>i</sub>) &lt; n, forcing the zero count to be a multiple of p.
 
-*True by definition.* Rank \#2726. MSC 11D79 (Congruences in many variables), 11T06, 13M10. arXiv math.NT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#4042. MSC 11D79 (Congruences in many variables), 11T06, 13M10. arXiv math.NT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Over a finite field 𝔽<sub>q</sub> of characteristic p, a polynomial system f₁, …, f<sub>r</sub> ∈ 𝔽<sub>q</sub>\[x₁, …, x<sub>n</sub>\] satisfies the Chevalley–Warning degree condition if ∑<sub>i=1</sub><sup>r</sup> deg(f<sub>i</sub>) &lt; n.
 
@@ -1200,7 +1200,7 @@
 
 **Remember:** Squares mod 8 block 4<sup>a</sup>(8b + 7), and Legendre proved every other nonnegative integer is a sum of three squares.
 
-*Rules out counterexamples.* Rank \#3563. MSC 11D85 (Representation problems), 11E25. arXiv math.NT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#4054. MSC 11D85 (Representation problems), 11E25. arXiv math.NT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A nonnegative integer avoids the 2-adic three-square obstruction if it is not of the form 4<sup>a</sup>(8b + 7) for nonnegative integers a, b.
 
@@ -1218,7 +1218,7 @@
 
 **Remember:** Measuring \|α − p/q\| &lt; q<sup>−μ</sup> caps μ ≤ 2 for algebraic irrationals (Roth), making better-approximable numbers transcendental.
 
-*Makes the theorem clean to state or prove.* Rank \#6661. MSC 11D75 (Diophantine inequalities), 11J68. arXiv math.NT. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#860. MSC 11D75 (Diophantine inequalities), 11J68. arXiv math.NT. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** In Diophantine approximation, the irrationality exponent μ(α) of a real number α is the supremum of real μ such that \|α − p/q\| &lt; q<sup>−μ</sup> has infinitely many rational solutions p/q.
 
@@ -1236,7 +1236,7 @@
 
 **Remember:** View x² − ny² = 1 as norm 1 in ℤ\[√n\]; multiplicativity of the norm turns Pell solutions into a group.
 
-*True by definition.* Rank \#7595. MSC 11D09 (Quadratic and bilinear Diophantine equations), 11R27. arXiv math.NT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#4023. MSC 11D09 (Quadratic and bilinear Diophantine equations), 11R27. arXiv math.NT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a positive nonsquare integer n, the norm of x + y√n in ℤ\[√n\] is (x + y√n)(x − y√n) = x² − ny². A Pell solution (x, y) is such a number x + y√n of norm 1.
 
@@ -1252,7 +1252,7 @@
 
 **Remember:** Requiring n &gt; 0 to be nonsquare prevents x² − ny² from factoring over ℤ, guaranteeing a minimal fundamental generator.
 
-*Rules out counterexamples.* Rank \#7605. MSC 11D09 (Quadratic and bilinear Diophantine equations), 11A55. arXiv math.NT. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#1907. MSC 11D09 (Quadratic and bilinear Diophantine equations), 11A55. arXiv math.NT. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Pell's equation is x² − ny² = 1, with n a given positive integer that is not a perfect square. Its fundamental solution is the solution in positive integers with the smallest x.
 
@@ -1270,7 +1270,7 @@
 
 **Remember:** Requiring gcd(a₁, …, a<sub>k</sub>) = 1 guarantees a largest unrepresentable Frobenius number, equal to ab − a − b for two coins.
 
-*Rules out counterexamples.* Rank \#8669. MSC 11D07 (The Frobenius problem). arXiv math.NT, math.CO. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#4152. MSC 11D07 (The Frobenius problem). arXiv math.NT, math.CO. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** For setwise coprime positive integers a₁, …, a<sub>k</sub>, the Frobenius number g(a₁, …, a<sub>k</sub>) is the largest integer that cannot be written as ∑ x<sub>i</sub> a<sub>i</sub> with nonnegative integers x<sub>i</sub>.
 
@@ -1288,7 +1288,7 @@
 
 **Remember:** Defining n-gonal numbers by P(n, k) = ((n − 2)k² − (n − 4)k)/2 makes every positive integer a sum of at most n of them.
 
-*Makes the theorem clean to state or prove.* Rank \#8684. MSC 11D85 (Representation problems), 11P05. arXiv math.NT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#3853. MSC 11D85 (Representation problems), 11P05. arXiv math.NT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For an integer n ≥ 3, the k-th n-gonal number is P(n, k) = k((n − 2)k − (n − 4))/2 for k ≥ 0 (generalizing triangular numbers for n = 3 and squares for n = 4).
 
@@ -1306,7 +1306,7 @@
 
 **Remember:** Viewing nonnegative combinations as a cofinite submonoid of ℕ puts gaps and Frobenius number into clean duality.
 
-*Makes the theorem clean to state or prove.* Rank \#10215. MSC 11D07 (The Frobenius problem), 20M14. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#9120. MSC 11D07 (The Frobenius problem), 20M14. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A numerical semigroup is an additive submonoid S ⊆ ℕ containing 0 whose complement ℕ \\ S (its set of gaps) is finite; its genus is \|ℕ \\ S\| and its Frobenius number is F(S) = max(ℕ \\ S).
 
@@ -1324,7 +1324,7 @@
 
 **Remember:** Fixing all variables but one in a quadratic Diophantine equation lets Vieta's formulas flip to a smaller integer root.
 
-*Makes the theorem clean to state or prove.* Rank \#10232. MSC 11D09 (Quadratic and bilinear Diophantine equations). arXiv math.NT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#4868. MSC 11D09 (Quadratic and bilinear Diophantine equations). arXiv math.NT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Vieta jumping fixes a minimal solution (x, y) of a quadratic Diophantine equation, treats it as a quadratic polynomial in x alone, and replaces x by the second root x′ determined by Vieta's sum and product formulas.
 
@@ -1342,7 +1342,7 @@
 
 **Remember:** When q = 2p + 1 is prime, nonzero p-th powers mod q are just ±1, blocking x<sup>p</sup> + y<sup>p</sup> = z<sup>p</sup> unless p divides xyz.
 
-*Makes the theorem clean to state or prove.* Rank \#10239. MSC 11D41 (Higher degree equations; Fermat's equation), 11A41. arXiv math.NT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#10462. MSC 11D41 (Higher degree equations; Fermat's equation), 11A41. arXiv math.NT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A prime number p is a Sophie Germain prime if q = 2p + 1 is also prime (and q is called a safe prime).
 
@@ -1360,7 +1360,7 @@
 
 **Remember:** Taking (r, s) with ar + bs = d and (b/d, −a/d) as a ℤ²-basis reads off every integer solution as (c/d)u + tv.
 
-*True by definition.* Rank \#10867. MSC 11D04 (Linear Diophantine equations), 11A05. arXiv math.NT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#8691. MSC 11D04 (Linear Diophantine equations), 11A05. arXiv math.NT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Let a and b be integers, not both zero, with greatest common divisor d. Bézout’s identity gives integers r and s with ar + bs = d. Use u = (r, s) and v = (b/d, −a/d) as an integer basis of ℤ².
 
@@ -1376,7 +1376,7 @@
 
 **Remember:** The Vieta flip (x, y, z) ↦ (x, y, 3xy − z) on x² + y² + z² = 3xyz descends every positive solution to (1, 1, 1).
 
-*True by definition.* Rank \#10885. MSC 11D09 (Quadratic and bilinear Diophantine equations), 11J06. arXiv math.NT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6654. MSC 11D09 (Quadratic and bilinear Diophantine equations), 11J06. arXiv math.NT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Markov triple is a positive integer solution (x, y, z) to x² + y² + z² = 3xyz, and a Markov number is any integer occurring in a Markov triple.
 
@@ -1394,7 +1394,7 @@
 
 **Remember:** Passing to the UFD ℤ\[(1 + √−7)/2\] splits 2 = ωω̄ so x² + 7 = 2<sup>n</sup> becomes ω<sup>m</sup> − ω̄<sup>m</sup> = ±√−7 with exactly five solutions.
 
-*True by definition.* Rank \#10899. MSC 11D61 (Exponential Diophantine equations), 11R11. arXiv math.NT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#7150. MSC 11D61 (Exponential Diophantine equations), 11R11. arXiv math.NT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Ramanujan–Nagell equation is the exponential Diophantine equation x² + 7 = 2<sup>n</sup> in nonnegative integers x and n.
 
@@ -1412,7 +1412,7 @@
 
 **Remember:** Scaling solutions of 4/p = 1/x + 1/y + 1/z by 1/m reduces Erdős–Straus to prime denominators and congruence classes.
 
-*True by definition.* Rank \#12348. MSC 11D68 (Rational numbers as sums of fractions). arXiv math.NT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#6553. MSC 11D68 (Rational numbers as sums of fractions). arXiv math.NT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Erdős–Straus equation for an integer n ≥ 2 seeks positive integers x, y, z such that 4/n = 1/x + 1/y + 1/z.
 
@@ -1430,7 +1430,7 @@
 
 **Remember:** Nondegeneracy lets every subspace isometry extend to the whole space, forcing orthogonal summands to cancel.
 
-*Rules out counterexamples.* Rank \#1081. MSC 11E04 (Quadratic forms over general fields), 11E81, 51N30. arXiv math.NT, math.RA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#2709. MSC 11E04 (Quadratic forms over general fields), 11E81, 51N30. arXiv math.NT, math.RA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A quadratic space (V, q) over a field k (char k ≠ 2) is nonsingular (nondegenerate) if its associated symmetric bilinear form B(u, v) = (q(u + v) − q(u) − q(v))/2 has trivial radical V<sup>⊥</sup> = 0.
 
@@ -1448,7 +1448,7 @@
 
 **Remember:** Completing ℚ under \|s\|<sub>p</sub> = p<sup>−v<sub>p</sub>(s)</sup> builds ℚ<sub>p</sub>, where ℚ<sub>p</sub><sup>×</sup>/(ℚ<sub>p</sub><sup>×</sup>)² is finite so local quadratic forms classify cleanly.
 
-*Makes the theorem clean to state or prove.* Rank \#1516. MSC 11E95 (p-adic theory), 11D88. arXiv math.NT. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#684. MSC 11E95 (p-adic theory), 11D88. arXiv math.NT. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a prime p, a p-adic number is a formal series ∑<sub>i=k</sub><sup>∞</sup> a<sub>i</sub> p<sup>i</sup> (0 ≤ a<sub>i</sub> &lt; p) converging under the ultrametric absolute value \|s\|<sub>p</sub> = p<sup>−k</sup>, forming the completion ℚ<sub>p</sub> of ℚ (with ring of integers ℤ<sub>p</sub> for k ≥ 0).
 
@@ -1466,7 +1466,7 @@
 
 **Remember:** Requiring ω(v, v) = 0 plus nondegeneracy splits every symplectic space into hyperbolic pairs even in char 2.
 
-*Rules out counterexamples.* Rank \#2736. MSC 11E39 (Bilinear and Hermitian forms), 15A63, 51A50. arXiv math.NT, math.SG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#386. MSC 11E39 (Bilinear and Hermitian forms), 15A63, 51A50. arXiv math.NT, math.SG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A symplectic vector space (V, ω) is a vector space equipped with a bilinear form that is alternating (ω(v, v) = 0 for all v) and nondegenerate.
 
@@ -1484,7 +1484,7 @@
 
 **Remember:** Anisotropic hyperplane reflections generate every orthogonal map of an n-dimensional space in at most n steps.
 
-*True by definition.* Rank \#2748. MSC 11E57 (Classical groups), 15A63. arXiv math.NT, math.GR. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#3726. MSC 11E57 (Classical groups), 15A63. arXiv math.NT, math.GR. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For an anisotropic vector u in a nonsingular quadratic space (V, Q), the reflection τ<sub>u</sub>(x) = x − (2B(x, u)/Q(u)) u fixes u<sup>⊥</sup> and negates u; the orthogonal group O(V, Q) consists of all linear automorphisms preserving Q.
 
@@ -1502,7 +1502,7 @@
 
 **Remember:** Making one slot conjugate-linear keeps h(v, v) real on ℂ<sup>n</sup>, restoring positivity and orthogonal diagonalization.
 
-*True by definition.* Rank \#3573. MSC 11E39 (Bilinear and Hermitian forms), 15A63. arXiv math.NT, math.RA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#666. MSC 11E39 (Bilinear and Hermitian forms), 15A63. arXiv math.NT, math.RA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A sesquilinear form on a vector space V over a field with involution σ (such as complex conjugation) is linear in one variable and σ-semilinear in the other; it is Hermitian if h(v, u) = σ(h(u, v)).
 
@@ -1520,7 +1520,7 @@
 
 **Remember:** Clearing square and common factors in ax² + by² + cz² = 0 reduces solvability to sign changes and three residue tests.
 
-*Rules out counterexamples.* Rank \#4568. MSC 11E20 (General ternary and quaternary quadratic forms; forms of more than two variables), 11D09. arXiv math.NT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#5661. MSC 11E20 (General ternary and quaternary quadratic forms; forms of more than two variables), 11D09. arXiv math.NT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Legendre's ternary equation is ax² + by² + cz² = 0 normalized so a, b, c are nonzero, squarefree, pairwise coprime integers.
 
@@ -1538,7 +1538,7 @@
 
 **Remember:** Take quaternion norm N(α) = αᾱ = a² + b² + c² + d²; N(αβ) = N(α)N(β) reduces Lagrange's four-square theorem to primes.
 
-*True by definition.* Rank \#5558. MSC 11E25 (Sums of squares and representations by other particular quadratic forms), 11R52. arXiv math.NT, math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#4353. MSC 11E25 (Sums of squares and representations by other particular quadratic forms), 11R52. arXiv math.NT, math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A quaternion is α = a + bi + cj + dk with real coefficients. Its conjugate is ᾱ = a − bi − cj − dk. Its norm is N(α) = αᾱ = a² + b² + c² + d².
 
@@ -1554,7 +1554,7 @@
 
 **Remember:** Decomposing nondegenerate symmetric forms into 1D atoms ⟨a⟩ reduces isometry to square scaling and ⟨a, b⟩ ≅ ⟨a+b, ab(a+b)⟩.
 
-*True by definition.* Rank \#6672. MSC 11E04 (Quadratic forms over general fields), 15A63. arXiv math.NT, math.RA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#675. MSC 11E04 (Quadratic forms over general fields), 15A63. arXiv math.NT, math.RA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A symmetric bilinear form on a finite-dimensional vector space V over a field k is a map B: V × V → k that is linear in each entry and has B(u,v) = B(v,u). It is nondegenerate if only the zero vector pairs to zero with every vector. For a nonzero a in k, the rank one form ⟨a⟩ is the form B(x,y) = axy on k. The form ⟨a₁,…,aₙ⟩ is the orthogonal sum ⟨a₁⟩ ⊥ ⋯ ⊥ ⟨aₙ⟩, the form whose matrix in some basis is diagonal with entries a₁, …, aₙ. Two forms are isometric (≅) if a linear isomorphism carries one to the other.
 
@@ -1573,7 +1573,7 @@
 
 **Remember:** Packaging inner products G<sub>ij</sub> = ⟨v<sub>i</sub>, v<sub>j</sub>⟩ makes det(G) equal squared volume and vanish iff vectors are dependent.
 
-*True by definition.* Rank \#6683. MSC 11E39 (Bilinear and Hermitian forms), 11H06. arXiv math.NT, math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1715. MSC 11E39 (Bilinear and Hermitian forms), 11H06. arXiv math.NT, math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Gram matrix of vectors v₁, …, v<sub>n</sub> in an inner-product or bilinear space is the n × n matrix G with entries G<sub>ij</sub> = ⟨v<sub>i</sub>, v<sub>j</sub>⟩, and its determinant is the Gram determinant.
 
@@ -1591,7 +1591,7 @@
 
 **Remember:** Letting r₂(n) count all ordered pairs with a² + b² = n matches Gaussian ideals to yield r₂(n) = 4(d₁ − d₃).
 
-*True by definition.* Rank \#8700. MSC 11E25 (Sums of squares and representations by other particular quadratic forms), 11A25, 11D09. arXiv math.NT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#7640. MSC 11E25 (Sums of squares and representations by other particular quadratic forms), 11A25, 11D09. arXiv math.NT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Gaussian integer is a + bi with integers a and b, and its norm is a² + b². The number r₂(n) counts the Gaussian integers of norm n. Each one is an ordered integer pair (a, b) with a² + b² = n, signs and zeros included.
 
@@ -1607,7 +1607,7 @@
 
 **Remember:** Count all ordered signed 4-tuples in r<sub>4</sub>(n) = \[q<sup>n</sup>\]θ(q)<sup>4</sup>; keeping symmetries yields 8 times the non-4-multiple divisor sum.
 
-*Makes the theorem clean to state or prove.* Rank \#9459. MSC 11E25 (Sums of squares and representations by other particular quadratic forms), 11F27. arXiv math.NT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#5024. MSC 11E25 (Sums of squares and representations by other particular quadratic forms), 11F27. arXiv math.NT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The number r₄(n) counts ordered integer 4-tuples with x₁² + x₂² + x₃² + x₄² = n, so order and signs both count and r₄(1) = 8. It is the coefficient of qⁿ in θ(q)⁴, where θ(q) sums q<sup>(m²)</sup> over all integers m.
 
@@ -1625,7 +1625,7 @@
 
 **Remember:** Symmetry and convexity put ½K − ½K inside K, so Blichfeldt overlap forces a nonzero lattice point when vol(K) &gt; 2ⁿd(Λ).
 
-*True by definition.* Rank \#201. MSC 11H06 (Lattices and convex bodies (number-theoretic aspects)), 52C07. arXiv math.NT, math.MG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#706. MSC 11H06 (Lattices and convex bodies (number-theoretic aspects)), 52C07. arXiv math.NT, math.MG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A subset K of ℝⁿ is a centrally symmetric convex body if it is convex, bounded with nonempty interior, and satisfies −x ∈ K whenever x ∈ K.
 
@@ -1643,7 +1643,7 @@
 
 **Remember:** Defining Λ\* = {y : ⟨x, y⟩ ∈ ℤ ∀x ∈ Λ} gives det(Λ\*) = det(Λ)⁻¹ and turns lattice sums into dual Fourier sums.
 
-*True by definition.* Rank \#625. MSC 11H06 (Lattices and convex bodies (number-theoretic aspects)), 11H60. arXiv math.NT. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#1004. MSC 11H06 (Lattices and convex bodies (number-theoretic aspects)), 11H60. arXiv math.NT. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** For a full-rank lattice Λ ⊂ ℝⁿ, its dual (polar) lattice is Λ\* = {y ∈ ℝⁿ : ⟨x, y⟩ ∈ ℤ for all x ∈ Λ}. If B is a basis matrix for Λ, then (B<sup>T</sup>)⁻¹ is a basis matrix for Λ\*.
 
@@ -1661,7 +1661,7 @@
 
 **Remember:** Requiring \|b\| ≤ a ≤ c on ax² + bxy + cy² forces a ≤ √(\|D\|/3), giving a unique reduced form per class and finite class number.
 
-*True by definition.* Rank \#1087. MSC 11H55 (Quadratic forms (reduction theory, extreme forms, etc.)), 11E16. arXiv math.NT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#1280. MSC 11H55 (Quadratic forms (reduction theory, extreme forms, etc.)), 11E16. arXiv math.NT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A positive-definite integral binary quadratic form ax² + bxy + cy² of discriminant D = b² − 4ac &lt; 0 is Lagrange–Gauss reduced if −a &lt; b ≤ a ≤ c, with b ≥ 0 whenever a = c.
 
@@ -1679,7 +1679,7 @@
 
 **Remember:** Pigeonholing box images gives a nonzero integer solution of M &lt; N linear equations bounded by (NB)<sup>M/(N−M)</sup>.
 
-*Makes the theorem clean to state or prove.* Rank \#1527. MSC 11H50 (Minima of forms), 11J68. arXiv math.NT. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#3036. MSC 11H50 (Minima of forms), 11J68. arXiv math.NT. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For an M × N integer matrix A with M &lt; N and entry bound ‖A‖<sub>∞</sub> ≤ B, Siegel's lemma seeks a nonzero integer solution x ∈ ℤ<sup>N</sup> to Ax = 0 minimizing the height max \|x<sub>i</sub>\|.
 
@@ -1697,7 +1697,7 @@
 
 **Remember:** Bounds \|L<sub>i</sub>(x)\| ≤ c<sub>i</sub> carve a symmetric parallelepiped of volume 2ⁿ∏c<sub>i</sub>/\|det A\|, giving solutions when ∏c<sub>i</sub> ≥ \|det A\|.
 
-*True by definition.* Rank \#2005. MSC 11H46 (Products of linear forms), 11H06, 11J13. arXiv math.NT. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1442. MSC 11H46 (Products of linear forms), 11H06, 11J13. arXiv math.NT. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Given n real linear forms L<sub>i</sub>(x) = ∑j a{ij} x<sub>j</sub> of nonzero determinant det A and positive bounds c₁, …, c<sub>n</sub>, the region {x ∈ ℝⁿ : \|L<sub>i</sub>(x)\| ≤ c<sub>i</sub>} is a centrally symmetric convex parallelepiped of volume 2ⁿ (∏ c<sub>i</sub>) / \|det A\|.
 
@@ -1715,7 +1715,7 @@
 
 **Remember:** Counting shortest nonzero vectors gives the kissing number of a lattice packing—240 for E₈ and 196,560 for the Leech lattice.
 
-*True by definition.* Rank \#3586. MSC 11H31 (Lattice packing and covering (number-theoretic aspects)), 52C17. arXiv math.NT, math.MG. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#3122. MSC 11H31 (Lattice packing and covering (number-theoretic aspects)), 52C17. arXiv math.NT, math.MG. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The kissing number of a sphere packing is the maximum number of non-overlapping unit spheres that can touch a single central sphere; for a lattice packing, it equals the number of minimal-length nonzero lattice vectors.
 
@@ -1733,7 +1733,7 @@
 
 **Remember:** An additive subgroup of ℝⁿ that is uniformly discrete and relatively dense is automatically a full-rank basis lattice ℤ<sup>n</sup>.
 
-*True by definition.* Rank \#5572. MSC 11H06 (Lattices and convex bodies (number-theoretic aspects)), 52C07. arXiv math.NT, math.MG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#1252. MSC 11H06 (Lattices and convex bodies (number-theoretic aspects)), 52C07. arXiv math.NT, math.MG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A full-rank lattice Λ in ℝⁿ is an additive subgroup that is both uniformly discrete (nonzero minimum separation between distinct points) and relatively dense (every point of ℝⁿ lies within a bounded distance of Λ)—equivalently, a Delone subgroup.
 
@@ -1751,7 +1751,7 @@
 
 **Remember:** Half the minimum vector length is the packing radius r; the farthest point from Λ gives the covering radius R (deep holes).
 
-*True by definition.* Rank \#5582. MSC 11H31 (Lattice packing and covering (number-theoretic aspects)), 52C17. arXiv math.NT, math.MG. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#3251. MSC 11H31 (Lattice packing and covering (number-theoretic aspects)), 52C17. arXiv math.NT, math.MG. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a lattice Λ ⊂ ℝⁿ, its packing radius r is half the length of a shortest nonzero vector (largest disjoint ball radius), and its covering radius R is sup<sub>x∈ℝⁿ</sub> dist(x, Λ) (smallest radius whose balls cover ℝⁿ; points attaining R are deep holes).
 
@@ -1769,7 +1769,7 @@
 
 **Remember:** Tile ℝ<sup>n</sup> by translates of the half-open fundamental cell \[0, 1)<sup>n</sup>; volume &gt; covolume forces two points to collide.
 
-*True by definition.* Rank \#12008. MSC 11H16 (Nonconvex bodies). arXiv math.NT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#7278. MSC 11H16 (Nonconvex bodies). arXiv math.NT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A full lattice is the set of integer combinations of a basis of Euclidean space. Its half-open cell is the set of combinations of that basis with coefficients in \[0, 1). The lattice translates of the cell tile space, so each point has exactly one translate inside the cell.
 
@@ -1787,7 +1787,7 @@
 
 **Remember:** Symmetrize an algebraic relation among e<sup>α<sub>i</sub></sup> over conjugates; rational coefficients yield a tiny nonzero integer.
 
-*Makes the theorem clean to state or prove.* Rank \#1094. MSC 11J81 (Transcendence (general theory)), 11J85. arXiv math.NT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#1101. MSC 11J81 (Transcendence (general theory)), 11J85. arXiv math.NT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Given algebraic numbers α<sub>1</sub>, …, α<sub>n</sub> that are linearly independent over ℚ, form the Galois-invariant product over all conjugate tuples to turn any algebraic relation among e<sup>α<sub>1</sub></sup>, …, e<sup>α<sub>n</sub></sup> into a linear relation over ℤ among exponentials of algebraic numbers.
 
@@ -1805,7 +1805,7 @@
 
 **Remember:** Require convex symmetric K ⊂ ℝⁿ with vol(K) &gt; 2ⁿd(L); halving K overlaps mod L to yield a nonzero lattice vector.
 
-*Makes the theorem clean to state or prove.* Rank \#2758. MSC 11J13 (Simultaneous homogeneous approximation, linear forms), 11H06. arXiv math.NT. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#4341. MSC 11J13 (Simultaneous homogeneous approximation, linear forms), 11H06. arXiv math.NT. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A lattice L in ℝⁿ has covolume d(L) equal to the absolute determinant of any basis. A subset K ⊂ ℝⁿ is centrally symmetric if x ∈ K implies −x ∈ K, and convex if it contains every segment joining two of its points.
 
@@ -1823,7 +1823,7 @@
 
 **Remember:** Set \|s\|<sub>p</sub> = p<sup>−k</sup> from the lowest nonzero p-adic digit; the ultrametric law \|x+y\|<sub>p</sub> ≤ max(\|x\|<sub>p</sub>, \|y\|<sub>p</sub>) nests balls.
 
-*True by definition.* Rank \#3594. MSC 11J61 (Approximation in non-Archimedean valuations), 11E95. arXiv math.NT. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#1675. MSC 11J61 (Approximation in non-Archimedean valuations), 11E95. arXiv math.NT. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a prime p, a p-adic number is a formal series s = ∑<sub>i=k</sub><sup>∞</sup> a<sub>i</sub> p<sup>i</sup> with k ∈ ℤ and digits 0 ≤ a<sub>i</sub> &lt; p, endowed with the p-adic absolute value \|s\|<sub>p</sub> = p<sup>−k</sup> when a<sub>k</sub> ≠ 0 (and \|0\|<sub>p</sub> = 0).
 
@@ -1841,7 +1841,7 @@
 
 **Remember:** Irreducible degree-d integer P(p/q) ≠ 0 obeys \|P(p/q)\| ≥ 1/q<sup>d</sup>; mean value forces \|α − p/q\| ≥ c/q<sup>d</sup>.
 
-*Rules out counterexamples.* Rank \#4583. MSC 11J68 (Approximation to algebraic numbers), 11J04. arXiv math.NT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#2218. MSC 11J68 (Approximation to algebraic numbers), 11J04. arXiv math.NT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** An algebraic number α of degree d ≥ 2 is a root of an irreducible integer polynomial P(x) of degree d. Because P is irreducible of degree ≥ 2, no rational p/q is a root of P, so q<sup>d</sup> P(p/q) is a nonzero integer.
 
@@ -1859,7 +1859,7 @@
 
 **Remember:** Call x Liouville when 0 &lt; \|x − p/q\| &lt; q<sup>−n</sup> has solutions for every n; beating Liouville's bound proves transcendence.
 
-*Makes the theorem clean to state or prove.* Rank \#5597. MSC 11J81 (Transcendence (general theory)), 11J04, 01A55. arXiv math.NT, math.HO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#2342. MSC 11J81 (Transcendence (general theory)), 11J04, 01A55. arXiv math.NT, math.HO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A real number x is a Liouville number if for every positive integer n there exist integers p and q &gt; 1 such that 0 &lt; \|x − p/q\| &lt; 1/q<sup>n</sup>.
 
@@ -1878,7 +1878,7 @@
 
 **Remember:** Test the sharp constant A in \|ξ − m/n\| &lt; 1/(An²); one of every three convergents beats 1/(√5 n²).
 
-*Makes the theorem clean to state or prove.* Rank \#5609. MSC 11J04 (Homogeneous approximation to one number), 11J70. arXiv math.NT. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#5589. MSC 11J04 (Homogeneous approximation to one number), 11J70. arXiv math.NT. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For an irrational number ξ, a Hurwitz approximation is a reduced fraction m/n satisfying \|ξ − m/n\| &lt; 1/(√5 n²), where √5 is the optimal constant attained asymptotically by the golden ratio (1 + √5)/2.
 
@@ -1896,7 +1896,7 @@
 
 **Remember:** Define periods as rational-function integrals over ℚ-polynomial regions; finite data makes them countable.
 
-*True by definition.* Rank \#5622. MSC 11J81 (Transcendence (general theory)), 14F40. arXiv math.NT, math.AG. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#4386. MSC 11J81 (Transcendence (general theory)), 14F40. arXiv math.NT, math.AG. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A period is a complex number whose real part and imaginary part are integrals of the following kind. The integrand is a rational function with rational coefficients. The region is a part of ℝⁿ given by polynomial inequalities with rational coefficients. The integral converges absolutely. Two small examples are log 2, the integral of dx/x over 1 ≤ x ≤ 2, and π, the integral of dx dy over the disc x² + y² ≤ 1.
 
@@ -1914,7 +1914,7 @@
 
 **Remember:** Forbid nonzero integer relations ∑ k<sub>i</sub> α<sub>i</sub> ∈ ℤ; with no resonance trapping the orbit, nα − β hits every target.
 
-*Rules out counterexamples.* Rank \#5638. MSC 11J20 (Inhomogeneous linear forms), 11J71. arXiv math.NT. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#6386. MSC 11J20 (Inhomogeneous linear forms), 11J71. arXiv math.NT. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Real numbers 1, α<sub>1</sub>, …, α<sub>d</sub> are linearly independent over ℚ when no nontrivial integer relation k<sub>0</sub> + k<sub>1</sub> α<sub>1</sub> + ⋯ + k<sub>d</sub> α<sub>d</sub> = 0 holds. An inhomogeneous Diophantine approximation asks for integers q, p<sub>i</sub> with \|qα<sub>i</sub> − p<sub>i</sub> − β<sub>i</sub>\| &lt; ε simultaneously.
 
@@ -1932,7 +1932,7 @@
 
 **Remember:** Assume π = a/b and integrate xⁿ(a−bx)ⁿ sin x / n!; integer derivatives at 0, π trap a nonzero integer in (0, 1).
 
-*True by definition.* Rank \#6692. MSC 11J72 (Irrationality; linear independence over a field). arXiv math.NT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#3102. MSC 11J72 (Irrationality; linear independence over a field). arXiv math.NT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Assuming π = a/b for positive integers a, b, define the polynomial f<sub>n</sub>(x) = xⁿ(a − bx)ⁿ/n!, which is symmetric under x ↦ π − x and satisfies f<sub>n</sub><sup>(k)</sup>(0), f<sub>n</sub><sup>(k)</sup>(π) ∈ ℤ for every derivative order k ≥ 0.
 
@@ -1950,7 +1950,7 @@
 
 **Remember:** Call S ⊂ L algebraically independent over K if no nonzero K-polynomial kills S; maximal sets share one size.
 
-*True by definition.* Rank \#6705. MSC 11J85 (Algebraic independence; Gel'fond's method), 12F20. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#2801. MSC 11J85 (Algebraic independence; Gel'fond's method), 12F20. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A subset S of a field extension L/K is algebraically independent over K if no nonzero polynomial with coefficients in K vanishes when evaluated on distinct elements of S. A maximal such set is a transcendence basis.
 
@@ -1968,7 +1968,7 @@
 
 **Remember:** Test nα mod 1 on characters e(knα); irrational α makes e(kα) ≠ 1 so the geometric sum averages to zero.
 
-*True by definition.* Rank \#7614. MSC 11J71 (Distribution modulo one), 11K06. arXiv math.NT, math.DS. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6431. MSC 11J71 (Distribution modulo one), 11K06. arXiv math.NT, math.DS. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For an irrational number α, the irrational rotation sends x ↦ x + α mod 1 on the circle ℝ/ℤ, equipped with normalized Lebesgue arc-length measure.
 
@@ -1986,7 +1986,7 @@
 
 **Remember:** Set μ(x) = inf{λ : \|x − p/q\| &lt; q<sup>−λ</sup> holds finitely often}; μ separates ℚ (1), algebraic (2), and Liouville (∞).
 
-*Makes the theorem clean to state or prove.* Rank \#7627. MSC 11J82 (Measures of irrationality and of transcendence), 11J04. arXiv math.NT. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#6390. MSC 11J82 (Measures of irrationality and of transcendence), 11J04. arXiv math.NT. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The irrationality measure (or irrationality exponent) μ(x) of a real number x is the infimum of all λ &gt; 0 such that 0 &lt; \|x − p/q\| &lt; q<sup>−λ</sup> has only finitely many rational solutions p/q.
 
@@ -2004,7 +2004,7 @@
 
 **Remember:** Place n multiples kθ mod 1 on a circle; each new point splits a largest gap, leaving at most three lengths.
 
-*Makes the theorem clean to state or prove.* Rank \#10257. MSC 11J71 (Distribution modulo one), 11J70. arXiv math.NT, math.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#7661. MSC 11J71 (Distribution modulo one), 11J70. arXiv math.NT, math.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For an angle θ and integer n ≥ 1, the circle-rotation partition places the n points {kθ} (1 ≤ k ≤ n) on ℝ/ℤ and records the lengths of the n complementary arcs between adjacent points.
 
@@ -2022,7 +2022,7 @@
 
 **Remember:** Define quadratic irrationals as roots (a + b√c)/d of integer quadratics; finite reduced forms force periodic CFs.
 
-*True by definition.* Rank \#10909. MSC 11J17 (Approximation by numbers from a fixed field), 11J70. arXiv math.NT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#7180. MSC 11J17 (Approximation by numbers from a fixed field), 11J70. arXiv math.NT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A quadratic irrational number is an irrational root of an irreducible quadratic equation with integer coefficients, equivalently (a + b√c)/d with integers a, b, c, d, nonzero b and d, and squarefree c ≠ 1.
 
@@ -2040,7 +2040,7 @@
 
 **Remember:** Set B\_α = {⌊nα⌋} for irrational α &gt; 1; counting terms ≤ N shows B\_α and B\_β partition ℕ when 1/α + 1/β = 1.
 
-*True by definition.* Rank \#11716. MSC 11J54 (Small fractional parts of polynomials and generalizations), 11B83. arXiv math.NT, math.CO. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#6856. MSC 11J54 (Small fractional parts of polynomials and generalizations), 11B83. arXiv math.NT, math.CO. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** For an irrational number α &gt; 1, the homogeneous Beatty sequence is B\_α = (⌊nα⌋)<sub>n≥1</sub>, obtained by rounding down each positive integer multiple of α. Two irrationals α, β &gt; 1 are complementary when 1/α + 1/β = 1.
 
@@ -2058,7 +2058,7 @@
 
 **Remember:** Measure approximation by linear scaled error \|bx − a\| instead of \|x − a/b\|; integer combinations stay controlled.
 
-*True by definition.* Rank \#12665. MSC 11J70 (Continued fractions and generalizations), 11A55. arXiv math.NT. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#9296. MSC 11J70 (Continued fractions and generalizations), 11A55. arXiv math.NT. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For an irrational x, the scaled error of an integer pair (a, b) is \|bx − a\|, the error of a/b multiplied by b. Inside the absolute value, bx − a is linear in (a, b), so signed errors add under integer combinations.
 
@@ -2074,7 +2074,7 @@
 
 **Remember:** Require \|f(n) − g(n)\| &lt; ε g(n) on density-1 integers rather than all n; ignoring outliers gives ω(n) \~ log log n.
 
-*Makes the theorem clean to state or prove.* Rank \#4595. MSC 11K65 (Arithmetic functions in probabilistic number theory), 11N37. arXiv math.NT, math.PR. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#2992. MSC 11K65 (Arithmetic functions in probabilistic number theory), 11N37. arXiv math.NT, math.PR. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An arithmetic function f(n) has normal order g(n) if for every ε &gt; 0 the set of integers n ≤ x with \|f(n) − g(n)\| &gt; ε g(n) has asymptotic density zero. Here ω(n) counts distinct prime divisors of n.
 
@@ -2092,7 +2092,7 @@
 
 **Remember:** Test equidistribution mod 1 against all continuous 1-periodic functions; trigonometric density gives Weyl's criterion.
 
-*Makes the theorem clean to state or prove.* Rank \#5650. MSC 11K06 (General theory of distribution modulo 1), 42A10. arXiv math.CA. Level 2: later undergraduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#5201. MSC 11K06 (General theory of distribution modulo 1), 42A10. arXiv math.CA. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A real sequence is equidistributed modulo one if its averages match integrals for every continuous 1-periodic function f. That is, the average of f over the first N terms tends to the integral of f over \[0, 1\] as N grows.
 
@@ -2110,7 +2110,7 @@
 
 **Remember:** Take D<sub>N</sub> = sup<sub>B</sub> \|\#{x<sub>i</sub> ∈ B}/N − vol(B)\| over boxes; finite-N discrepancy directly controls quadrature error.
 
-*Makes the theorem clean to state or prove.* Rank \#5662. MSC 11K38 (Irregularities of distribution, discrepancy). arXiv math.NT, math.NA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#5598. MSC 11K38 (Irregularities of distribution, discrepancy). arXiv math.NT, math.NA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The discrepancy D<sub>N</sub> of a point set x<sub>1</sub>, …, x<sub>N</sub> in \[0, 1)<sup>d</sup> is the supremum over axis-aligned boxes B ⊂ \[0, 1)<sup>d</sup> of \|N<sup>−1</sup> \#{i ≤ N : x<sub>i</sub> ∈ B} − vol(B)\| (and star discrepancy D\*<sub>N</sub> restricts to anchored boxes \[0, t)).
 
@@ -2128,7 +2128,7 @@
 
 **Remember:** Test equidistribution of differences x<sub>n+h</sub> − x<sub>n</sub> for all h ≥ 1; van der Corput's step lowers degree by 1.
 
-*Makes the theorem clean to state or prove.* Rank \#5676. MSC 11K06 (General theory of distribution modulo 1), 11J71. arXiv math.NT. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#4805. MSC 11K06 (General theory of distribution modulo 1), 11J71. arXiv math.NT. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Given a real sequence (x<sub>n</sub>), its h-step difference sequence is (x<sub>n+h</sub> − x<sub>n</sub>)<sub>n≥1</sub> for each positive integer h. Van der Corput's difference theorem reduces equidistribution of (x<sub>n</sub>) mod 1 to equidistribution of all difference sequences.
 
@@ -2146,7 +2146,7 @@
 
 **Remember:** Sum primitive roots c<sub>q</sub>(n) = ∑<sub>(a,q)=1</sub> e(an/q); Galois symmetry keeps c<sub>q</sub>(n) ∈ ℤ and orthogonality expands f.
 
-*True by definition.* Rank \#5696. MSC 11K70 (Harmonic analysis and almost periodicity in probabilistic number theory), 11L03. arXiv math.NT. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#4846. MSC 11K70 (Harmonic analysis and almost periodicity in probabilistic number theory), 11L03. arXiv math.NT. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For positive integers q and n, Ramanujan's sum is c<sub>q</sub>(n) = ∑<sub>1≤a≤q, gcd(a,q)=1</sub> exp(2πian/q), summing the n-th powers of all primitive q-th roots of unity.
 
@@ -2164,7 +2164,7 @@
 
 **Remember:** Sample ∫<sub>\[0,1\]<sup>s</sup></sub> f at a low-discrepancy net instead of IID points; Koksma–Hlawka cuts error from N<sup>−1/2</sup> to \~1/N.
 
-*Makes the theorem clean to state or prove.* Rank \#5703. MSC 11K45 (Pseudo-random numbers; Monte Carlo methods), 65C05. arXiv math.NT, math.NA. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#5442. MSC 11K45 (Pseudo-random numbers; Monte Carlo methods), 65C05. arXiv math.NT, math.NA. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The quasi-Monte Carlo method approximates ∫<sub>\[0,1\]<sup>s</sup></sub> f(u) du by N<sup>−1</sup> ∑<sub>i=1</sub><sup>N</sup> f(x<sub>i</sub>) using deterministic low-discrepancy point sets (such as Halton, Sobol, or lattice rules) rather than pseudorandom samples.
 
@@ -2182,7 +2182,7 @@
 
 **Remember:** Reflect base-b digits of n across the radix point into g<sub>b</sub>(n); aligned b-adic blocks achieve O(log N / N) error.
 
-*True by definition.* Rank \#6716. MSC 11K31 (Special sequences), 11K38, 65C10. arXiv math.NT, math.NA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#5568. MSC 11K31 (Special sequences), 11K38, 65C10. arXiv math.NT, math.NA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For an integer base b ≥ 2, write n = ∑<sub>k=0</sub><sup>L−1</sup> d<sub>k</sub>(n) b<sup>k</sup> in base b. The radical-inverse (van der Corput) sequence sets g<sub>b</sub>(n) = ∑<sub>k=0</sub><sup>L−1</sup> d<sub>k</sub>(n) b<sup>−k−1</sup> ∈ \[0, 1).
 
@@ -2200,7 +2200,7 @@
 
 **Remember:** Read leading digit d from {log<sub>b</sub> x<sub>n</sub>} ∈ \[log<sub>b</sub> d, log<sub>b</sub>(d+1)); uniform log-mantissas give P(d) = log<sub>b</sub>(1 + 1/d).
 
-*True by definition.* Rank \#8712. MSC 11K36 (Well-distributed sequences and other variations), 11K06, 97F90. arXiv math.NT, math.PR. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#4066. MSC 11K36 (Well-distributed sequences and other variations), 11K06, 97F90. arXiv math.NT, math.PR. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A positive sequence (x<sub>n</sub>) obeys Benford's law in base b ≥ 2 if its leading significand digit equals d ∈ {1, …, b − 1} with asymptotic frequency log<sub>b</sub>(1 + 1/d), equivalently if (log<sub>b</sub> x<sub>n</sub>) is uniformly distributed modulo 1.
 
@@ -2218,7 +2218,7 @@
 
 **Remember:** Combine van der Corput sequences in coprime bases p<sub>1</sub>,…,p<sub>d</sub>; CRT balances every box for O((log N)<sup>d</sup>/N) discrepancy.
 
-*True by definition.* Rank \#8727. MSC 11K31 (Special sequences), 11K38. arXiv math.NT, math.NA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#8642. MSC 11K31 (Special sequences), 11K38. arXiv math.NT, math.NA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Given pairwise coprime integers b<sub>1</sub>, …, b<sub>d</sub> (typically the first d primes), the d-dimensional Halton sequence assigns to index n the point (g<sub>b<sub>1</sub></sub>(n), …, g<sub>b<sub>d</sub></sub>(n)) ∈ \[0, 1)<sup>d</sup> using the radical-inverse map in each coordinate.
 
@@ -2236,7 +2236,7 @@
 
 **Remember:** Concatenate all positive integers into 0.1234567891011…; counting digit blocks by length proves base-10 normality.
 
-*True by definition.* Rank \#9475. MSC 11K16 (Normal numbers, radix expansions, Pisot numbers, Salem numbers, good lattice points, etc.). arXiv math.NT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#6047. MSC 11K16 (Normal numbers, radix expansions, Pisot numbers, Salem numbers, good lattice points, etc.). arXiv math.NT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The Champernowne constant C<sub>10</sub> = 0.12345678910111213… is defined by concatenating the base-10 representations of all positive integers in order, and analogously C<sub>b</sub> in any integer base b ≥ 2.
 
@@ -2254,7 +2254,7 @@
 
 **Remember:** Write x = 1/a<sub>1</sub> + 1/(a<sub>1a</sub><sub>2</sub>) + ⋯ with nondecreasing a<sub>k</sub>; finiteness characterizes ℚ and a.e. a<sub>k</sub><sup>1/k</sup> → e.
 
-*True by definition.* Rank \#12015. MSC 11K55 (Metric theory of other algorithms and expansions; measure and Hausdorff dimension), 11A67. arXiv math.NT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#7348. MSC 11K55 (Metric theory of other algorithms and expansions; measure and Hausdorff dimension), 11A67. arXiv math.NT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Engel expansion of a positive real number x is the unique nondecreasing sequence of positive integers (a<sub>1</sub>, a<sub>2</sub>, …) produced greedily so that x = 1/a<sub>1</sub> + 1/(a<sub>1</sub> a<sub>2</sub>) + 1/(a<sub>1</sub> a<sub>2</sub> a<sub>3</sub>) + ⋯.
 
@@ -2272,7 +2272,7 @@
 
 **Remember:** Extend characters of (ℤ/mℤ)<sup>×</sup> by 0 off units; averaging χ̄(a)χ(n) over χ mod m isolates n ≡ a mod m cleanly.
 
-*True by definition.* Rank \#2769. MSC 11L40 (Estimates on character sums), 11A07. arXiv math.NT. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#1548. MSC 11L40 (Estimates on character sums), 11A07. arXiv math.NT. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A Dirichlet character χ modulo m is an arithmetic function χ : ℤ → ℂ that is completely multiplicative, periodic with period m, and vanishes precisely when gcd(a, m) &gt; 1.
 
@@ -2290,7 +2290,7 @@
 
 **Remember:** Require χ mod N to come from no proper divisor; then Gauss sum G(χ) = ∑ χ(a)e<sup>2πia/N</sup> never collapses, giving \|G(χ)\| = √N.
 
-*Rules out counterexamples.* Rank \#5721. MSC 11L05 (Gauss and Kloosterman sums; generalizations), 11M06. arXiv math.NT. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#3110. MSC 11L05 (Gauss and Kloosterman sums; generalizations), 11M06. arXiv math.NT. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Dirichlet character χ modulo N is primitive if it comes from no smaller modulus. That is, for each proper divisor d of N, some two units congruent modulo d have different χ-values. Its Gauss sum is G(χ) = ∑ χ(a)exp(2πia/N) over residues a modulo N.
 
@@ -2309,7 +2309,7 @@
 
 **Remember:** Write e(x) = exp(2πix) so ∫<sub>0</sub><sup>1</sup> e(nα) dα = 1<sub>n=0</sub>; additive counts become exact exponential integrals.
 
-*True by definition.* Rank \#5730. MSC 11L03 (Trigonometric and exponential sums (general theory)). arXiv math.NT. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#2064. MSC 11L03 (Trigonometric and exponential sums (general theory)). arXiv math.NT. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Using the additive character e(x) = exp(2πix), an exponential sum takes the form ∑<sub>n∈I</sub> e(f(n)) over a finite set of integers, encoding additive relations via the orthogonality ∫<sub>0</sub><sup>1</sup> e(kα) dα = 1<sub>k=0</sub> and q<sup>−1</sup> ∑<sub>a mod q</sub> e(ak/q) = 1<sub>q\|k</sub>.
 
@@ -2327,7 +2327,7 @@
 
 **Remember:** Sum D<sub>n</sub>(x) = ∑<sub>−n</sub><sup>n</sup> e<sup>ikx</sup> = sin((n+½)x)/sin(x/2); linear phases cancel immediately to min(N, 1/(2‖θ‖)).
 
-*True by definition.* Rank \#7641. MSC 11L03 (Trigonometric and exponential sums (general theory)), 42A16. arXiv math.NT, math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#3176. MSC 11L03 (Trigonometric and exponential sums (general theory)), 42A16. arXiv math.NT, math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Dirichlet kernel D<sub>n</sub>(x) = ∑<sub>k=−n</sub><sup>n</sup> e<sup>ikx</sup> = sin((n + ½)x)/sin(x/2) is the closed-form evaluation of the symmetric linear exponential sum over −n ≤ k ≤ n.
 
@@ -2345,7 +2345,7 @@
 
 **Remember:** Write the quadratic Gauss sum as G = ∑ χ(a)ζ<sup>a</sup>; conjugation shifts by χ(−1), forcing G² = χ(−1)p.
 
-*True by definition.* Rank \#7655. MSC 11L05 (Gauss and Kloosterman sums; generalizations), 11A15. arXiv math.NT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#6347. MSC 11L05 (Gauss and Kloosterman sums; generalizations), 11A15. arXiv math.NT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For an odd prime p, the Legendre symbol χ is 0 at zero, 1 on nonzero squares modulo p, and −1 elsewhere. The quadratic Gauss sum G is ∑ χ(a)ζᵃ over residues a modulo p, where ζ = exp(2πi/p).
 
@@ -2361,7 +2361,7 @@
 
 **Remember:** If all primes ≤ y are quadratic residues, y-smooth numbers force χ = +1; sum cancellation yields a nonresidue ≤ y.
 
-*Makes the theorem clean to state or prove.* Rank \#8742. MSC 11L40 (Estimates on character sums), 11A15. arXiv math.NT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#1867. MSC 11L40 (Estimates on character sums), 11A15. arXiv math.NT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** An integer a coprime to an odd prime p is a quadratic residue if x² ≡ a mod p has a solution (Legendre symbol χ(a) = +1) and a quadratic nonresidue otherwise (χ(a) = −1). Let n<sub>p</sub> be the least positive quadratic nonresidue modulo p.
 
@@ -2379,7 +2379,7 @@
 
 **Remember:** Factor ζ(s) = ∑ n<sup>−s</sup> = ∏<sub>p</sub> (1 − p<sup>−s</sup>)<sup>−1</sup> for Re s &gt; 1; a convergent product of nonzero factors cannot vanish.
 
-*True by definition. Confidence: medium.* Rank \#47. MSC 11M06 (ζ (s) and L(s, χ)). arXiv math.NT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition. Confidence: medium.* Rank \#467. MSC 11M06 (ζ (s) and L(s, χ)). arXiv math.NT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For Re s &gt; 1, the Euler product writes ζ(s), the sum of n⁻ˢ over n ≥ 1, as the product over primes p of 1/(1 − p⁻ˢ).
 
@@ -2395,7 +2395,7 @@
 
 **Remember:** Define (f ∗ g)(n) = ∑<sub>d\|n</sub> f(d)g(n/d) to match multiplying Dirichlet series; divisor series become ζ(s)ζ(s−k).
 
-*True by definition. Confidence: medium.* Rank \#3605. MSC 11M41 (Other Dirichlet series and zeta functions), 11A25, 40B05. arXiv math.NT. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition. Confidence: medium.* Rank \#2111. MSC 11M41 (Other Dirichlet series and zeta functions), 11A25, 40B05. arXiv math.NT. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Dirichlet convolution f ∗ g is the coefficient sequence of the product of the Dirichlet series ∑ f(n)n⁻ˢ and ∑ g(n)n⁻ˢ. Since m⁻ˢk⁻ˢ = (mk)⁻ˢ, its coefficient at n sums f(d)g(n/d) over the positive divisors d of n.
 
@@ -2411,7 +2411,7 @@
 
 **Remember:** Define η(s) = ∑ (−1)<sup>n−1</sup>n<sup>−s</sup> = (1 − 2<sup>1−s</sup>)ζ(s); alternating signs converge on Re s &gt; 0 and cancel s = 1.
 
-*True by definition.* Rank \#3614. MSC 11M06 (ζ (s) and L(s, χ)). arXiv math.NT. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#3350. MSC 11M06 (ζ (s) and L(s, χ)). arXiv math.NT. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Dirichlet eta (alternating zeta) function is η(s) = ∑<sub>n=1</sub><sup>∞</sup> (−1)<sup>n−1</sup> n<sup>−s</sup>, which converges for all complex s with Re s &gt; 0 and satisfies η(s) = (1 − 2<sup>1−s</sup>)ζ(s) for Re s &gt; 1.
 
@@ -2429,7 +2429,7 @@
 
 **Remember:** Weighting primes by 1/p lets Legendre's factorial formula give ∑<sub>p≤x</sub> 1/p = log log x + M without prime-number asymptotics.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#3632. MSC 11N05 (Distribution of primes). arXiv math.NT. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#3891. MSC 11N05 (Distribution of primes). arXiv math.NT. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Mertens' prime sums and product replace the raw prime count π(x) by the weighted sums ∑<sub>p≤x</sub> (log p)/p and ∑<sub>p≤x</sub> 1/p, together with the reciprocal Euler product ∏<sub>p≤x</sub> (1 − 1/p).
 
@@ -2447,7 +2447,7 @@
 
 **Remember:** Decomposing Dirichlet convolution pairs xy ≤ n into x ≤ a, y ≤ n/a minus their overlap halves divisor sum error to O(√n).
 
-*Makes the theorem clean to state or prove.* Rank \#3641. MSC 11N37 (Asymptotic results on arithmetic functions). arXiv math.NT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#5715. MSC 11N37 (Asymptotic results on arithmetic functions). arXiv math.NT. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Given a Dirichlet convolution f = g \* h, Dirichlet's hyperbola method partitions the lattice points {(x, y) : xy ≤ n} into {x ≤ a, y ≤ n/x} and {y ≤ n/a, x ≤ n/y} minus the box {x ≤ a, y ≤ n/a}, typically with a = √n.
 
@@ -2465,7 +2465,7 @@
 
 **Remember:** Writing the square-free indicator as μ²(n) = ∑<sub>d²\|n</sub> μ(d) turns the square-free count directly into x/ζ(2) + O(√x).
 
-*True by definition.* Rank \#8755. MSC 11N25 (Distribution of integers with specified multiplicative constraints). arXiv math.NT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#5178. MSC 11N25 (Distribution of integers with specified multiplicative constraints). arXiv math.NT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A positive integer is square-free if no prime square p² divides it; its indicator function is μ²(n), which by Möbius inversion on square divisors equals ∑<sub>d²\|n</sub> μ(d).
 
@@ -2483,7 +2483,7 @@
 
 **Remember:** Stratifying integers by exact prime-factor count Ω(n) = k gives Landau's asymptotic and relaxes primes for sieves.
 
-*Makes the theorem clean to state or prove.* Rank \#10268. MSC 11N25 (Distribution of integers with specified multiplicative constraints), 11N36. arXiv math.NT. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#6463. MSC 11N25 (Distribution of integers with specified multiplicative constraints), 11N36. arXiv math.NT. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A positive integer n is k-almost prime if Ω(n) = k, where Ω(n) counts the total number of prime factors of n with multiplicity; 1-almost primes are primes and 2-almost primes are semiprimes.
 
@@ -2501,7 +2501,7 @@
 
 **Remember:** Requiring positive leading term, irreducibility, and gcd<sub>n</sub> f(n) = 1 removes every local barrier to polynomial primes.
 
-*Rules out counterexamples.* Rank \#10280. MSC 11N32 (Primes represented by polynomials; other multiplicative structures of polynomial values). arXiv math.NT. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#7093. MSC 11N32 (Primes represented by polynomials; other multiplicative structures of polynomial values). arXiv math.NT. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An integer polynomial f ∈ ℤ\[x\] satisfies the Bunyakovsky conditions if its leading coefficient is positive, it is irreducible over ℚ, and the values f(1), f(2), f(3), … share no common prime divisor.
 
@@ -2519,7 +2519,7 @@
 
 **Remember:** Reading Φ(n) = ∑<sub>k≤n</sub> φ(k) as ordered coprime pairs 1 ≤ p ≤ q ≤ n turns Möbius inversion directly into 3n²/π² + O(n log n).
 
-*True by definition.* Rank \#10918. MSC 11N37 (Asymptotic results on arithmetic functions). arXiv math.NT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#9945. MSC 11N37 (Asymptotic results on arithmetic functions). arXiv math.NT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The totient summatory function Φ(n) = ∑<sub>k=1</sub><sup>n</sup> φ(k) counts ordered pairs of coprime integers (p, q) with 1 ≤ p ≤ q ≤ n, equivalently the number of Farey fractions of order n.
 
@@ -2537,7 +2537,7 @@
 
 **Remember:** Requiring d(N) &gt; d(n) for all n &lt; N forces prime exponents to decrease monotonically, pinning down the maximal order of d(n).
 
-*Makes the theorem clean to state or prove.* Rank \#10931. MSC 11N56 (Rate of growth of arithmetic functions), 01A60. arXiv math.NT, math.HO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#3253. MSC 11N56 (Rate of growth of arithmetic functions), 01A60. arXiv math.NT, math.HO. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A positive integer N is highly composite if it has strictly more divisors than every smaller positive integer: d(N) &gt; d(n) for all 1 ≤ n &lt; N.
 
@@ -2555,7 +2555,7 @@
 
 **Remember:** Requiring f(ab) = f(a) + f(b) for all pairs lets Erdős prove every monotone additive function is a multiple of log n.
 
-*Rules out counterexamples.* Rank \#11358. MSC 11N64 (Other results on the distribution of values or the characterization of arithmetic functions). arXiv math.NT. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#2093. MSC 11N64 (Other results on the distribution of values or the characterization of arithmetic functions). arXiv math.NT. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An arithmetic function f is additive if f(ab) = f(a) + f(b) for coprime a, b, and completely additive if f(ab) = f(a) + f(b) holds for all positive integers a, b without coprimality.
 
@@ -2573,7 +2573,7 @@
 
 **Remember:** Factoring every powerful integer uniquely as a²b³ with b square-free turns its count up to x directly into (ζ(3/2)/ζ(3))√x.
 
-*True by definition.* Rank \#11725. MSC 11N25 (Distribution of integers with specified multiplicative constraints). arXiv math.NT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#6507. MSC 11N25 (Distribution of integers with specified multiplicative constraints). arXiv math.NT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A positive integer m is powerful (or squarefull) if p² \| m whenever a prime p divides m; equivalently, every powerful number writes uniquely as m = a²b³ with a ≥ 1 and b ≥ 1 square-free.
 
@@ -2591,7 +2591,7 @@
 
 **Remember:** Normalizing sumset growth by K = \|A + A\|/\|A\| gives a scale-invariant parameter making Freiman's theorem statable.
 
-*Makes the theorem clean to state or prove.* Rank \#4607. MSC 11P70 (Inverse problems of additive number theory, including sumsets), 11B30. arXiv math.NT, math.CO. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#6063. MSC 11P70 (Inverse problems of additive number theory, including sumsets), 11B30. arXiv math.NT, math.CO. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a finite nonempty subset A of an abelian group, its doubling constant is K = \|A + A\|/\|A\|, where A + A = {a + b : a, b ∈ A} is the sumset.
 
@@ -2609,7 +2609,7 @@
 
 **Remember:** Indexing k(3k−1)/2 over k ∈ ℤ pins down the sole surviving diagrams of Franklin's involution on ∏(1 − x<sup>n</sup>).
 
-*True by definition.* Rank \#4620. MSC 11P81 (Elementary theory of partitions), 11P84. arXiv math.NT, math.CO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#5166. MSC 11P81 (Elementary theory of partitions), 11P84. arXiv math.NT, math.CO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The generalized pentagonal numbers are g<sub>k</sub> = k(3k − 1)/2 for k = 0, ±1, ±2, …, matching the sizes of minimal staircases that fail to pair up under Franklin's corner-moving involution on distinct-part Ferrers diagrams.
 
@@ -2627,7 +2627,7 @@
 
 **Remember:** Centering a unit square at each lattice point inside x² + y² ≤ r² immediately gives N(r) = πr² + O(r).
 
-*Makes the theorem clean to state or prove.* Rank \#6729. MSC 11P21 (Lattice points in specified regions). arXiv math.NT. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#3497. MSC 11P21 (Lattice points in specified regions). arXiv math.NT. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Gauss circle count N(r) = \#{(m, n) ∈ ℤ² : m² + n² ≤ r²} is decomposed as N(r) = πr² + E(r), where each lattice point is paired with a centered unit square whose union approximates the disk of radius r.
 
@@ -2645,7 +2645,7 @@
 
 **Remember:** Defining v(P) = i + b/2 − 1 makes area additive on glued polygons and ½ on elementary triangles, proving Pick.
 
-*True by definition.* Rank \#7667. MSC 11P21 (Lattice points in specified regions), 52C05. arXiv math.NT, math.CO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#5246. MSC 11P21 (Lattice points in specified regions), 52C05. arXiv math.NT, math.CO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For a simple lattice polygon P with i interior integer points and b boundary integer points, Pick's functional assigns the quantity i + b/2 − 1, weighting boundary vertices by ½.
 
@@ -2663,7 +2663,7 @@
 
 **Remember:** Writing n-gonal numbers as k + ½(n−2)k(k−1) reduces Cauchy's polygonal theorem to sums of four squares.
 
-*Makes the theorem clean to state or prove.* Rank \#8768. MSC 11P05 (Waring's problem and variants), 11E25. arXiv math.NT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#5270. MSC 11P05 (Waring's problem and variants), 11E25. arXiv math.NT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The k-th n-gonal number is P<sub>n</sub>(k) = ((n − 2)k² − (n − 4)k)/2 for integers n ≥ 3 and k ≥ 0, unifying triangular numbers (n = 3), squares (n = 4), and pentagonal numbers (n = 5).
 
@@ -2681,7 +2681,7 @@
 
 **Remember:** Largest part minus part count defines Dyson's rank, splitting p(5n+4) and p(7n+5) into equal congruence classes.
 
-*Makes the theorem clean to state or prove.* Rank \#8780. MSC 11P83 (Partitions; congruences and congruential restrictions). arXiv math.NT, math.CO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#8707. MSC 11P83 (Partitions; congruences and congruential restrictions). arXiv math.NT, math.CO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Dyson's rank of a nonempty integer partition is its largest part minus its number of parts, yielding an integer invariant directly readable from the Ferrers diagram.
 
@@ -2699,7 +2699,7 @@
 
 **Remember:** Forbidding multiples of d matches capping multiplicities below d by telescoping (1 − q<sup>dk</sup>)/(1 − q<sup>k</sup>) or base-d merging.
 
-*True by definition.* Rank \#9485. MSC 11P84 (Partition identities; identities of Rogers-Ramanujan type), 11P81. arXiv math.NT, math.CO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#8517. MSC 11P84 (Partition identities; identities of Rogers-Ramanujan type), 11P81. arXiv math.NT, math.CO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A partition is d-regular if no part is divisible by d, and d-bounded if every part appears strictly fewer than d times; the case d = 2 is Euler's odd versus distinct partitions.
 
@@ -2717,7 +2717,7 @@
 
 **Remember:** Cutting a Ferrers diagram at its largest inscribed s × s square splits partitions into s² plus two bounded pieces.
 
-*True by definition.* Rank \#10937. MSC 11P81 (Elementary theory of partitions), 11P84. arXiv math.NT, math.CO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#10600. MSC 11P81 (Elementary theory of partitions), 11P84. arXiv math.NT, math.CO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Durfee square of a partition is the largest s × s square fitting inside its Ferrers diagram, meaning s is maximal such that at least s parts have size ≥ s.
 
@@ -2735,7 +2735,7 @@
 
 **Remember:** Count multisets summing to n with p(0) = 1 and p(&lt;0) = 0; Euler's product and pentagonal recurrence need no edge cases.
 
-*Makes the theorem clean to state or prove.* Rank \#12026. MSC 11P81 (Elementary theory of partitions), 05A17. arXiv math.NT, math.CO. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#7957. MSC 11P81 (Elementary theory of partitions), 05A17. arXiv math.NT, math.CO. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** For any integer n, p(n) counts finite multisets of positive integers with sum n. The empty multiset gives p(0) = 1, and no multiset has negative sum.
 
@@ -2751,7 +2751,7 @@
 
 **Remember:** Define Φ<sub>n</sub>(x) = ∏ (x − ζ) over primitive nth roots ζ; grouping roots by exact order factors x<sup>n</sup> − 1 = ∏<sub>d\|n</sub> Φ<sub>d</sub>.
 
-*True by definition.* Rank \#5740. MSC 11R18 (Cyclotomic extensions), 11C08, 12E05. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#1384. MSC 11R18 (Cyclotomic extensions), 11C08, 12E05. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A primitive nth root of unity is a complex number ζ for which n is the least positive power with ζⁿ = 1. The nth cyclotomic polynomial Φₙ is the product of x − ζ over the primitive nth roots of unity ζ.
 
@@ -2767,7 +2767,7 @@
 
 **Remember:** Adjoining (1+√d)/2 when d ≡ 1 mod 4 completes ℤ\[√d\] to O<sub>K</sub> and makes its discriminant D match the quadratic Kronecker symbol.
 
-*True by definition.* Rank \#5757. MSC 11R11 (Quadratic extensions), 11R04. arXiv math.NT. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#1279. MSC 11R11 (Quadratic extensions), 11R04. arXiv math.NT. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Every quadratic field is K = ℚ(√d) for a unique square-free integer d ≠ 0, 1; its ring of integers is ℤ\[(1+√d)/2\] when d ≡ 1 mod 4 (discriminant d) and ℤ\[√d\] otherwise (discriminant 4d).
 
@@ -2785,7 +2785,7 @@
 
 **Remember:** Modding out torsion makes rank-1 unit groups cyclic, so one minimal fundamental unit &gt; 1 generates every unit.
 
-*Makes the theorem clean to state or prove.* Rank \#7682. MSC 11R11 (Quadratic extensions), 11R27. arXiv math.NT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#9858. MSC 11R11 (Quadratic extensions), 11R27. arXiv math.NT. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In a number field whose unit group has Dirichlet rank 1 (real quadratic, complex cubic, or totally imaginary quartic), a fundamental unit is a generator ε of O<sub>K</sub><sup>×</sup> modulo roots of unity, uniquely chosen with ε &gt; 1 when K ⊂ ℝ.
 
@@ -2803,7 +2803,7 @@
 
 **Remember:** Forming the cubic with roots r₁r₂ + r₃r₄ collapses S₄ onto S₃, reducing quartic Galois groups to cubic factoring.
 
-*Makes the theorem clean to state or prove.* Rank \#9495. MSC 11R16 (Cubic and quartic extensions), 12F10. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#7539. MSC 11R16 (Cubic and quartic extensions), 12F10. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a monic quartic polynomial with roots r₁, r₂, r₃, r₄, the Lagrange resolvent cubic is the degree-3 polynomial whose roots are r₁r₂ + r₃r₄, r₁r₃ + r₂r₄, and r₁r₄ + r₂r₃, with coefficients polynomial in those of the quartic.
 
@@ -2821,7 +2821,7 @@
 
 **Remember:** Define a p-adic integer as a compatible chain (a<sub>n</sub> mod p<sup>n</sup>); coherent Hensel lifts automatically define a ℤ<sub>p</sub> root.
 
-*True by definition.* Rank \#148. MSC 11S05 (Polynomials), 12J25. arXiv math.NT. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#126. MSC 11S05 (Polynomials), 12J25. arXiv math.NT. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Fix a prime p. A p-adic integer is a compatible sequence of residues aₙ modulo pⁿ, meaning aₙ₊₁ ≡ aₙ modulo pⁿ, added and multiplied one coordinate at a time.
 
@@ -2837,7 +2837,7 @@
 
 **Remember:** Take the lower convex hull of (i, v(a<sub>i</sub>)) for f = ∑ a<sub>i</sub> x<sup>i</sup>; segment slopes are −v(root) and split f over complete K.
 
-*Makes the theorem clean to state or prove.* Rank \#2014. MSC 11S05 (Polynomials), 12J25, 32P05. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#824. MSC 11S05 (Polynomials), 12J25, 32P05. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a polynomial f(x) = a<sub>n</sub> x<sup>n</sup> + … + a<sub>0</sub> over a field K with non-Archimedean valuation v (a<sub>0</sub> a<sub>n</sub> ≠ 0), its Newton polygon is the lower boundary of the convex hull of the points (i, v(a<sub>i</sub>)) for a<sub>i</sub> ≠ 0.
 
@@ -2856,7 +2856,7 @@
 
 **Remember:** Build 𝔽<sub>p<sup>n</sup></sub> as the roots of x<sup>p<sup>n</sup></sup> − x in 𝔽̄<sub>p</sub>; Frobenius makes it the unique finite field of size p<sup>n</sup>.
 
-*True by definition.* Rank \#489. MSC 11T30 (Structure theory for finite fields and commutative rings (number-theoretic aspects)), 12E20. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#24. MSC 11T30 (Structure theory for finite fields and commutative rings (number-theoretic aspects)), 12E20. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** For a prime p and integer n ≥ 1, define 𝔽<sub>p<sup>n</sup></sub> as the set of roots of x<sup>p<sup>n</sup></sup> − x inside an algebraic closure 𝔽̄<sub>p</sub> of 𝔽<sub>p</sub>, equivalently the splitting field of x<sup>p<sup>n</sup></sup> − x over 𝔽<sub>p</sub>.
 
@@ -2875,7 +2875,7 @@
 
 **Remember:** Count common zeros mod p by ∑ ∏ (1 − f<sub>j</sub>(x)<sup>q−1</sup>); when ∑ deg f<sub>j</sub> &lt; n, every monomial sums to 0 over 𝔽<sub>q</sub><sup>n</sup>.
 
-*True by definition.* Rank \#2023. MSC 11T06 (Polynomials over finite fields), 11D79. arXiv math.NT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#3255. MSC 11T06 (Polynomials over finite fields), 11D79. arXiv math.NT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For polynomials f<sub>1</sub>, …, f<sub>r</sub> ∈ 𝔽<sub>q</sub>\[x<sub>1</sub>, …, x<sub>n</sub>\] over a finite field of characteristic p, their zero-set indicator is P(x) = ∏<sub>j=1</sub><sup>r</sup> (1 − f<sub>j</sub>(x)<sup>q−1</sup>), which equals 1 on common zeros and 0 elsewhere in 𝔽<sub>q</sub><sup>n</sup>.
 
@@ -2894,7 +2894,7 @@
 
 **Remember:** A generator α of 𝔽<sub>q</sub>× writes every nonzero element as α<sup>i</sup>; root bounds on x<sup>d</sup> − 1 prove 𝔽<sub>q</sub>× is always cyclic.
 
-*True by definition.* Rank \#3658. MSC 11T30 (Structure theory for finite fields and commutative rings (number-theoretic aspects)), 11A07. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#1787. MSC 11T30 (Structure theory for finite fields and commutative rings (number-theoretic aspects)), 11A07. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A primitive element of a finite field 𝔽<sub>q</sub> is a generator α of its multiplicative group 𝔽<sub>q</sub>×, equivalently a primitive (q − 1)-th root of unity in 𝔽<sub>q</sub> so that 𝔽<sub>q</sub>× = {1, α, α², …, α<sup>q−2</sup>}.
 
@@ -2913,7 +2913,7 @@
 
 **Remember:** Factor x<sup>q<sup>n</sup></sup> − x into all monic irreducibles of degree d \| n; Möbius inversion gives I<sub>q</sub>(n) = (1/n) ∑ μ(n/d) q<sup>d</sup> &gt; 0.
 
-*True by definition.* Rank \#4633. MSC 11T55 (Arithmetic theory of polynomial rings over finite fields), 11T06. arXiv math.NT, math.CO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#5905. MSC 11T55 (Arithmetic theory of polynomial rings over finite fields), 11T06. arXiv math.NT, math.CO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Moreau's necklace polynomial M<sub>n</sub>(q) = (1/n) ∑<sub>d\|n</sub> μ(n/d) q<sup>d</sup> counts aperiodic length-n necklaces in q colors and coincides with I<sub>q</sub>(n), the number of monic irreducible polynomials of degree n in 𝔽<sub>q</sub>\[x\].
 
@@ -2932,7 +2932,7 @@
 
 **Remember:** Sum primitive n-th roots of unity over a subgroup coset of (ℤ/nℤ)×; each Gaussian period generates its fixed subfield.
 
-*True by definition.* Rank \#7693. MSC 11T22 (Cyclotomy), 11R18. arXiv math.NT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4775. MSC 11T22 (Cyclotomy), 11R18. arXiv math.NT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a subgroup H ≤ (ℤ/nℤ)× and primitive n-th root of unity ζ<sub>n</sub> = e<sup>2πi/n</sup>, a Gaussian period is the coset sum η<sub>C</sub> = ∑<sub>a∈C</sub> ζ<sub>n</sub><sup>a</sup> over a coset C of H, equivalently the field trace Tr<sub>ℚ(ζ<sub>n</sub>)/L</sub>(ζ<sub>n</sub><sup>j</sup>) to the fixed subfield L of H.
 
@@ -2951,7 +2951,7 @@
 
 **Remember:** Pick a basis {α, α<sup>q</sup>, …, α<sup>{q</sup><sup>n−1</sup>}} forming one Frobenius orbit; every finite extension has one, making q-powering a shift.
 
-*Makes the theorem clean to state or prove.* Rank \#7710. MSC 11T30 (Structure theory for finite fields and commutative rings (number-theoretic aspects)), 12F10. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#4198. MSC 11T30 (Structure theory for finite fields and commutative rings (number-theoretic aspects)), 12F10. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A normal basis of a finite field extension 𝔽<sub>q<sup>n</sup></sub>/𝔽<sub>q</sub> is an 𝔽<sub>q</sub>-vector-space basis of the form {α, α<sup>q</sup>, α<sup>q<sup>2</sup></sup>, …, α<sup>{q</sup><sup>n−1</sup>}}, forming a single orbit under the Galois group generated by Frobenius.
 
@@ -2970,7 +2970,7 @@
 
 **Remember:** Keep only q-power exponents L(x) = ∑ a<sub>i</sub> x<sup>q<sup>i</sup></sup>; Frobenius additivity makes L 𝔽<sub>q</sub>-linear and its roots a vector subspace.
 
-*True by definition.* Rank \#8795. MSC 11T06 (Polynomials over finite fields), 11T30, 13M10. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#9026. MSC 11T06 (Polynomials over finite fields), 11T30, 13M10. arXiv math.NT, math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A linearized polynomial (or q-polynomial) over an extension 𝔽<sub>q<sup>m</sup></sub> of 𝔽<sub>q</sub> is a polynomial of the form L(x) = ∑<sub>i=0</sub><sup>n</sup> a<sub>i</sub> x<sup>q<sup>i</sup></sup>, whose nonzero exponents are all powers of q.
 
@@ -2989,7 +2989,7 @@
 
 **Remember:** Take the minimal polynomial of a generator of 𝔽<sub>q<sup>m</sup></sub>×; its shift register cycles through all q<sup>m</sup> − 1 nonzero states.
 
-*True by definition.* Rank \#10288. MSC 11T06 (Polynomials over finite fields), 11T71, 37P25. arXiv math.NT, cs.IT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#3615. MSC 11T06 (Polynomials over finite fields), 11T71, 37P25. arXiv math.NT, cs.IT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A monic degree-m polynomial F(x) ∈ 𝔽<sub>q</sub>\[x\] is primitive if it is the minimal polynomial of a generator α of the cyclic multiplicative group 𝔽<sub>q<sup>m</sup></sub>×, so {1, α, …, α<sup>q<sup>m−2</sup></sup>} exhausts all nonzero elements of 𝔽<sub>q<sup>m</sup></sub>.
 
@@ -3008,7 +3008,7 @@
 
 **Remember:** Join x, y ∈ 𝔽<sub>q</sub> (q ≡ 1 mod 4) when x − y is a nonzero square; Gauss sums give eigenvalues (−1 ± √q)/2 and quasirandomness.
 
-*True by definition.* Rank \#10947. MSC 11T24 (Other character sums and Gauss sums), 05C50. arXiv math.NT, math.CO. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#6424. MSC 11T24 (Other character sums and Gauss sums), 05C50. arXiv math.NT, math.CO. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a prime power q ≡ 1 (mod 4), the Paley graph P(q) has vertex set 𝔽<sub>q</sub> with an undirected edge between distinct x and y whenever x − y is a nonzero square (quadratic residue) in 𝔽<sub>q</sub>.
 
@@ -3027,7 +3027,7 @@
 
 **Remember:** A polynomial f permutes 𝔽<sub>q</sub> iff f has one root and f(x)<sup>t</sup> mod (x<sup>q</sup> − x) has degree &lt; q − 1 for all 1 ≤ t ≤ q − 2.
 
-*Makes the theorem clean to state or prove.* Rank \#11370. MSC 11T06 (Polynomials over finite fields), 37P25. arXiv math.NT, math.CO. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#6267. MSC 11T06 (Polynomials over finite fields), 37P25. arXiv math.NT, math.CO. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A polynomial f ∈ 𝔽<sub>q</sub>\[x\] is a permutation polynomial of 𝔽<sub>q</sub> if the evaluation map a ↦ f(a) is a bijection from 𝔽<sub>q</sub> to itself.
 
@@ -3046,7 +3046,7 @@
 
 **Remember:** Define Tr(α) = ∑<sub>i=0</sub><sup>n−1</sup> α<sup>q<sup>i</sup></sup> on 𝔽<sub>q<sup>n</sup></sub>/𝔽<sub>q</sub>; Frobenius invariance maps it onto 𝔽<sub>q</sub> and spans additive characters.
 
-*True by definition.* Rank \#12033. MSC 11T30 (Structure theory for finite fields and commutative rings (number-theoretic aspects)), 11T23. arXiv math.NT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5388. MSC 11T30 (Structure theory for finite fields and commutative rings (number-theoretic aspects)), 11T23. arXiv math.NT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a finite-field extension 𝔽<sub>q<sup>n</sup></sub>/𝔽<sub>q</sub>, the field trace of α ∈ 𝔽<sub>q<sup>n</sup></sub> is the sum of its Galois conjugates Tr(α) = α + α<sup>q</sup> + … + α<sup>{q</sup><sup>n−1</sup>}.
 
@@ -3064,7 +3064,7 @@
 
 **Remember:** Define β(c, d, i) = c mod (1 + (i + 1)d); Chinese remaindering packs any tuple into (c, d), making recursion definable.
 
-*Makes the theorem clean to state or prove.* Rank \#630. MSC 11U05 (Decidability (number-theoretic aspects)), 03F40, 11A07. arXiv math.LO, math.NT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#2016. MSC 11U05 (Decidability (number-theoretic aspects)), 03F40, 11A07. arXiv math.LO, math.NT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Gödel's β-function is β(c, d, i) = rem(c, 1 + (i + 1)d), the remainder of c upon Euclidean division by 1 + (i + 1)d, which is definable using only addition, multiplication, and quantifiers.
 
@@ -3083,7 +3083,7 @@
 
 **Remember:** Write every exponent recursively in base b, then swap b → ω; bumping b + 1 and subtracting 1 strictly drops ordinals to 0.
 
-*Makes the theorem clean to state or prove.* Rank \#3662. MSC 11U10 (Nonstandard arithmetic (number-theoretic aspects)), 03F30, 11A63. arXiv math.LO, math.NT. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#3211. MSC 11U10 (Nonstandard arithmetic (number-theoretic aspects)), 03F30, 11A63. arXiv math.LO, math.NT. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The hereditary base-b representation of a positive integer writes it in base b and recursively rewrites every exponent in base b; the Goodstein sequence starts at m in base 2 and repeatedly bumps base b to b + 1, then subtracts 1.
 
@@ -3102,7 +3102,7 @@
 
 **Remember:** Drop + from (ℕ<sub>&gt;0</sub>, ×); unique factorization turns multiplication into Presburger addition on prime exponents, decidably.
 
-*Rules out counterexamples.* Rank \#9507. MSC 11U05 (Decidability (number-theoretic aspects)), 03B25. arXiv math.LO, math.NT. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Rules out counterexamples.* Rank \#8422. MSC 11U05 (Decidability (number-theoretic aspects)), 03B25. arXiv math.LO, math.NT. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Skolem arithmetic is the first-order theory of the positive integers equipped solely with multiplication and equality, Th(ℕ<sub>&gt;0</sub>, ×, =), omitting addition entirely.
 
@@ -3121,7 +3121,7 @@
 
 **Remember:** Iterate a<sub>n+1</sub> = (a<sub>n</sub> + b<sub>n</sub>)/2 and b<sub>n+1</sub> = √(a<sub>n</sub> b<sub>n</sub>); Landen invariance links M(1, 1/√2) to π with quadratic convergence.
 
-*Makes the theorem clean to state or prove.* Rank \#2785. MSC 11Y60 (Evaluation of number-theoretic constants), 33E05. arXiv math.NT, math.NA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#685. MSC 11Y60 (Evaluation of number-theoretic constants), 33E05. arXiv math.NT, math.NA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For positive reals a<sub>0</sub> ≥ b<sub>0</sub> &gt; 0, the arithmetic–geometric mean M(a<sub>0</sub>, b<sub>0</sub>) is the common limit of the coupled iteration a<sub>n+1</sub> = (a<sub>n</sub> + b<sub>n</sub>)/2 and b<sub>n+1</sub> = √(a<sub>n</sub> b<sub>n</sub>).
 
@@ -3140,7 +3140,7 @@
 
 **Remember:** Reduce an integer matrix by unimodular steps to upper triangular with 0 ≤ h<sub>ij</sub> &lt; h<sub>ii</sub>; every lattice has a unique HNF.
 
-*True by definition.* Rank \#3677. MSC 11Y40 (Algebraic number theory computations), 11Y16, 15B36. arXiv math.NT, cs.SC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#3957. MSC 11Y40 (Algebraic number theory computations), 11Y16, 15B36. arXiv math.NT, cs.SC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** An integer matrix H is in (row) Hermite normal form if it is upper triangular, each leading nonzero entry (pivot) is positive, and every entry above a pivot is reduced modulo that pivot into \[0, h<sub>ii</sub>).
 
@@ -3159,7 +3159,7 @@
 
 **Remember:** Invert ∑ p(n)x<sup>n</sup> = ∏(1 − x<sup>k</sup>)⁻¹ via Euler's sparse pentagonal series; p(n) needs only O(√n) prior terms per step.
 
-*Makes the theorem clean to state or prove.* Rank \#4646. MSC 11Y55 (Calculation of integer sequences), 11P81. arXiv math.NT, math.CO. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#6898. MSC 11Y55 (Calculation of integer sequences), 11P81. arXiv math.NT, math.CO. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The generalized pentagonal numbers are g<sub>k</sub> = k(3k − 1)/2 for k = ±1, ±2, … (1, 2, 5, 7, 12, 15, …), appearing as the exact nonzero exponents in Euler's identity ∏<sub>m≥1</sub> (1 − x<sup>m</sup>) = ∑<sub>k=−∞</sub><sup>∞</sup> (−1)<sup>k</sup> x<sup>k(3k−1)/2</sup>.
 
@@ -3178,7 +3178,7 @@
 
 **Remember:** Write π = ∑ 16<sup>−k</sup>(4/(8k+1) − 2/(8k+4) − 1/(8k+5) − 1/(8k+6)); mod-powering extracts hex digit n in O(log n) space.
 
-*Makes the theorem clean to state or prove.* Rank \#4654. MSC 11Y60 (Evaluation of number-theoretic constants), 11A63. arXiv math.NT, math.NA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#2568. MSC 11Y60 (Evaluation of number-theoretic constants), 11A63. arXiv math.NT, math.NA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A BBP-type formula expresses a constant α in base b as α = ∑<sub>k=0</sub><sup>∞</sup> b<sup>−k</sup> P(k)/Q(k) with integer polynomials P, Q; for π, Bailey–Borwein–Plouffe gives π = ∑<sub>k=0</sub><sup>∞</sup> 16<sup>−k</sup> (4/(8k+1) − 2/(8k+4) − 1/(8k+5) − 1/(8k+6)).
 
@@ -3196,7 +3196,7 @@
 
 **Remember:** Write discrete log x = im + j with m = ⌈√N⌉; matching baby steps α<sup>j</sup> against giant steps β(α<sup>−m</sup>)<sup>i</sup> finds x in O(√N) steps.
 
-*True by definition.* Rank \#5763. MSC 11Y16 (Number-theoretic algorithms; complexity), 11T71. arXiv math.NT, cs.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#3375. MSC 11Y16 (Number-theoretic algorithms; complexity), 11T71. arXiv math.NT, cs.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In a cyclic group G = ⟨α⟩ of order N, Shanks's baby-step giant-step algorithm sets m = ⌈√N⌉, rewrites the target exponent as x = im + j (0 ≤ i, j &lt; m), tabulates the baby steps α<sup>j</sup>, and searches giant steps β (α<sup>−m</sup>)<sup>i</sup> for a match.
 
@@ -3215,7 +3215,7 @@
 
 **Remember:** Define φ(x, a) as integers ≤ x with no prime factor ≤ p<sub>a</sub>; splitting at a = π(x<sup>1/3</sup>) computes π(x) in O(x<sup>2/3</sup>) time.
 
-*Makes the theorem clean to state or prove.* Rank \#5777. MSC 11Y70 (Values of arithmetic functions; tables), 11N05. arXiv math.NT, cs.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#8430. MSC 11Y70 (Values of arithmetic functions; tables), 11N05. arXiv math.NT, cs.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For x ≥ 1 and a ≥ 0, the partial sieve function φ(x, a) = \|{n ≤ x : p \| n ⇒ p &gt; p<sub>a</sub>}\| counts integers up to x coprime to the first a primes, satisfying the recurrence φ(x, a) = φ(x, a − 1) − φ(x/p<sub>a</sub>, a − 1).
 
@@ -3234,7 +3234,7 @@
 
 **Remember:** Iterate x<sub>k+1</sub> = x<sub>k</sub>² + c mod n and take gcd(x<sub>2k</sub> − x<sub>k</sub>, n); a birthday collision mod p reveals p in O(√p) steps.
 
-*Makes the theorem clean to state or prove.* Rank \#6740. MSC 11Y05 (Factorization), 11Y16. arXiv math.NT, cs.DS. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#6199. MSC 11Y05 (Factorization), 11Y16. arXiv math.NT, cs.DS. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Pollard's rho walk iterates a simple polynomial x<sub>k+1</sub> = x<sub>k</sub>² + c (mod n) while advancing a tortoise x<sub>k</sub> and hare x<sub>2k</sub> and testing gcd(\|x<sub>2k</sub> − x<sub>k</sub>\|, n) for nontrivial divisors.
 
@@ -3253,7 +3253,7 @@
 
 **Remember:** Iterate s<sub>0</sub> = 4, s<sub>k+1</sub> = s<sub>k</sub>² − 2 mod M<sub>p</sub>; tracking (2 + √3)<sup>2<sup>k</sup></sup> makes M<sub>p</sub> = 2<sup>p</sup> − 1 prime iff s<sub>p−2</sub> ≡ 0.
 
-*True by definition.* Rank \#6752. MSC 11Y11 (Primality), 11A51. arXiv math.NT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5180. MSC 11Y11 (Primality), 11A51. arXiv math.NT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For an odd prime p and Mersenne number M<sub>p</sub> = 2<sup>p</sup> − 1, the Lucas–Lehmer sequence is defined by s<sub>0</sub> = 4 and s<sub>k+1</sub> = s<sub>k</sub>² − 2 (mod M<sub>p</sub>).
 
@@ -3272,7 +3272,7 @@
 
 **Remember:** Witness prime p by a primitive root mod p and recursive certificates for factors of p − 1; size is O(log² p), so PRIMES ∈ NP.
 
-*True by definition.* Rank \#7723. MSC 11Y11 (Primality), 11Y16, 68Q15. arXiv math.NT, cs.CC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#6059. MSC 11Y11 (Primality), 11Y16, 68Q15. arXiv math.NT, cs.CC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A Pratt primality certificate for p &gt; 2 consists of a witness g ∈ (ℤ/pℤ)×, the prime factorization p − 1 = ∏ q<sub>i</sub><sup>e<sub>i</sub></sup>, checks that g<sup>p−1</sup> ≡ 1 and g<sup>(p−1)/q<sub>i</sub></sup> ≢ 1 (mod p), and recursive Pratt certificates for each prime factor q<sub>i</sub>.
 
@@ -3291,7 +3291,7 @@
 
 **Remember:** Stack k consecutive terms into v<sub>n</sub> so v<sub>n+1</sub> = M v<sub>n</sub>; binary exponentiation of M computes a<sub>n</sub> (like F<sub>n</sub>) in O(k³ log n).
 
-*True by definition.* Rank \#7735. MSC 11Y55 (Calculation of integer sequences), 11B37. arXiv math.NT, cs.DS. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#9142. MSC 11Y55 (Calculation of integer sequences), 11B37. arXiv math.NT, cs.DS. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a degree-k homogeneous linear recurrence a<sub>n+k</sub> = c<sub>1</sub> a<sub>n+k−1</sub> + … + c<sub>k</sub> a<sub>n</sub>, its state vector v<sub>n</sub> = (a<sub>n</sub>, …, a<sub>n+k−1</sub>)<sup>T</sup> evolves by v<sub>n+1</sub> = M v<sub>n</sub> via the k × k companion matrix M.
 
@@ -3310,7 +3310,7 @@
 
 **Remember:** Write odd n − 1 = 2<sup>s</sup> d and check if a<sup>d</sup> ≡ 1 or a<sup>2<sup>r</sup> d</sup> ≡ −1 mod n; no composite fools more than 1/4 of bases.
 
-*Rules out counterexamples.* Rank \#9519. MSC 11Y11 (Primality), 11A51. arXiv math.NT, cs.CC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*Rules out counterexamples.* Rank \#6897. MSC 11Y11 (Primality), 11A51. arXiv math.NT, cs.CC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For odd composite n = 2<sup>s</sup> d + 1 with d odd, n is a strong pseudoprime to base a if a<sup>d</sup> ≡ 1 (mod n) or a<sup>2<sup>r</sup> d</sup> ≡ −1 (mod n) for some 0 ≤ r &lt; s.
 
@@ -3329,7 +3329,7 @@
 
 **Remember:** Expand √(kn) as a continued fraction; convergents obey \|p<sub>i</sub>² − kn q<sub>i</sub>²\| &lt; 2√(kn), feeding small smooth squares to CFRAC.
 
-*Makes the theorem clean to state or prove.* Rank \#9529. MSC 11Y65 (Continued fraction calculations (number-theoretic aspects)), 11Y05. arXiv math.NT. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#8124. MSC 11Y65 (Continued fraction calculations (number-theoretic aspects)), 11Y05. arXiv math.NT. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The continued fraction factorization method (CFRAC) computes the convergents p<sub>i</sub>/q<sub>i</sub> of √(kn) and collects B-smooth values of Q<sub>i</sub> = (−1)<sup>i</sup> (p<sub>i</sub>² − kn q<sub>i</sub>²), which automatically satisfy p<sub>i</sub>² ≡ (−1)<sup>i</sup> Q<sub>i</sub> (mod n).
 
@@ -3348,7 +3348,7 @@
 
 **Remember:** Write p − 1 = 2<sup>S</sup> Q with Q odd; Tonelli–Shanks cancels the 2-power defect of n<sup>(Q+1)/2</sup> bit by bit using a nonresidue.
 
-*Makes the theorem clean to state or prove.* Rank \#10302. MSC 11Y16 (Number-theoretic algorithms; complexity), 11A15. arXiv math.NT, cs.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#8075. MSC 11Y16 (Number-theoretic algorithms; complexity), 11A15. arXiv math.NT, cs.DS. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Writing an odd prime p as p − 1 = 2<sup>S</sup> Q with Q odd, the Tonelli–Shanks algorithm starts from R = n<sup>(Q+1)/2</sup> and t = n<sup>Q</sup> (a 2<sup>S−1</sup>-th root of unity) and iteratively multiplies t by squares of a fixed quadratic nonresidue z<sup>Q</sup> to reduce its 2-power order to 1.
 
@@ -3367,7 +3367,7 @@
 
 **Remember:** Hide secret s as f(0) of a random degree-(t − 1) polynomial over 𝔽<sub>p</sub>; any t shares interpolate s, while t − 1 leak zero bits.
 
-*True by definition.* Rank \#6762. MSC 11Z05 (Miscellaneous applications of number theory), 11T71, 94A60. arXiv math.NT, cs.CR. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5910. MSC 11Z05 (Miscellaneous applications of number theory), 11T71, 94A60. arXiv math.NT, cs.CR. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Shamir's (t, n)-threshold secret sharing chooses a prime p &gt; n, picks uniformly random coefficients a<sub>1</sub>, …, a<sub>t−1</sub> ∈ 𝔽<sub>p</sub> to form f(x) = s + a<sub>1</sub> x + … + a<sub>t−1</sub> x<sup>t−1</sup>, and distributes shares (i, f(i)) for 1 ≤ i ≤ n (our own).
 
@@ -3386,7 +3386,7 @@
 
 **Remember:** Publish n = pq and e while keeping p, q secret to solve ed ≡ 1 mod φ(n); Euler's theorem inverts m ↦ m<sup>e</sup> mod n only with d.
 
-*True by definition.* Rank \#9543. MSC 11Z05 (Miscellaneous applications of number theory), 11T71. arXiv cs.CR, math.NT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#5590. MSC 11Z05 (Miscellaneous applications of number theory), 11T71. arXiv cs.CR, math.NT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** An RSA key pair publishes a semiprime modulus n = pq and exponent e coprime to φ(n) = (p − 1)(q − 1), while keeping p, q and the modular inverse d ≡ e<sup>−1</sup> (mod φ(n)) secret.
 
@@ -3404,7 +3404,7 @@
 
 **Remember:** Set acoustic well depths proportional to n² mod p; constant-modulus Gauss sums make scattered sound flat across angles.
 
-*Makes the theorem clean to state or prove.* Rank \#11381. MSC 11Z05 (Miscellaneous applications of number theory), 11L05, 11A15. arXiv math.NT, physics.class-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#8598. MSC 11Z05 (Miscellaneous applications of number theory), 11L05, 11A15. arXiv math.NT, physics.class-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A Schroeder quadratic-residue diffuser (QRD) of prime period p is a periodic reflection grating whose n-th well depth is proportional to s<sub>n</sub> = n² mod p, imparting phase shifts exp(2πi n²/p) to reflected sound waves (our own).
 
@@ -3423,7 +3423,7 @@
 
 **Remember:** Set Λ(p<sup>k</sup>) = log p and ψ(x) = ∑<sub>n≤x</sub> Λ(n); its Dirichlet series is −ζ′/ζ, tying primes directly to zeta zeros.
 
-*Makes the theorem clean to state or prove.* Rank \#413. MSC 11A25 (Arithmetic functions; related numbers; inversion formulas), 11N05, 11M06. arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#2055. MSC 11A25 (Arithmetic functions; related numbers; inversion formulas), 11N05, 11M06. arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The von Mangoldt function Λ(n) is log p when n = pᵏ for a prime p and some k ≥ 1, and 0 otherwise. The Chebyshev function ψ(x) is the sum of Λ(n) over n ≤ x.
 
@@ -3442,7 +3442,7 @@
 
 **Remember:** Summing exp(2πian/q) over coprime residues a mod q gives integer-valued orthogonal harmonics expanding arithmetic functions.
 
-*Makes the theorem clean to state or prove.* Rank \#5942. MSC 11A25 (Arithmetic functions; related numbers; inversion formulas), 11L03. arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#8343. MSC 11A25 (Arithmetic functions; related numbers; inversion formulas), 11L03. arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For positive integers q and n, Ramanujan's sum c<sub>q</sub>(n) is the sum of exp(2πian/q) over all integers 1 ≤ a ≤ q with gcd(a, q) = 1. Equivalently, c<sub>q</sub>(n) = ∑<sub>d \| gcd(q, n)</sub> d μ(q/d), so it is always an integer.
 
@@ -3460,7 +3460,7 @@
 
 **Remember:** Normalizing Eisenstein integers to ≡ ±2 (mod 3) picks one associate so cubic symbols satisfy (α/β)₃ = (β/α)₃.
 
-*Makes the theorem clean to state or prove.* Rank \#6954. MSC 11A15 (Power residues, reciprocity), 11R18. arXiv math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#8596. MSC 11A15 (Power residues, reciprocity), 11R18. arXiv math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** An Eisenstein integer is a + bω with integers a, b and a primitive cube root of unity ω. It is primary when it is coprime to 3 and congruent to 2 or −2 modulo 3. The cubic residue symbol (α/β)₃ is a cube root of unity, defined by a formula that we omit, which is 1 when α is a cube modulo β (our own).
 
@@ -3479,7 +3479,7 @@
 
 **Remember:** Normalizing odd Gaussian primes to ≡ 1 mod (1 + i)³ eliminates unit ambiguity so quartic reciprocity becomes symmetric.
 
-*Makes the theorem clean to state or prove.* Rank \#6969. MSC 11A15 (Power residues, reciprocity), 11R18. arXiv math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#9837. MSC 11A15 (Power residues, reciprocity), 11R18. arXiv math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A Gaussian integer is odd when 1 + i does not divide it. An odd one is primary when it is congruent to 1 modulo (1 + i)³. For an odd Gaussian prime π of norm P not dividing α, the quartic residue symbol \[α/π\] is the power of i congruent to α<sup>((P−1)/4)</sup> modulo π (our own).
 
@@ -3498,7 +3498,7 @@
 
 **Remember:** Average f over 2<sup>d-vertex</sup> cubes with conjugate parity to form ‖f‖<sub>U<sup>d</sup></sub>; Cauchy–Schwarz gives a true norm controlling k-APs.
 
-*Makes the theorem clean to state or prove.* Rank \#2158. MSC 11B30 (Arithmetic combinatorics; higher degree uniformity). arXiv math.NT, math.CO. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#3132. MSC 11B30 (Arithmetic combinatorics; higher degree uniformity). arXiv math.NT, math.CO. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** For a complex function f on a finite abelian group, pick a point x and d steps, all independent and uniform. The cube product multiplies f over the 2ᵈ vertices x plus a subset sum of the steps, conjugating for odd-sized subsets. The Gowers Uᵈ norm of f is the 2ᵈ-th root of the average of the cube product.
 
@@ -3516,7 +3516,7 @@
 
 **Remember:** Allowing multi-dimensional boxes {a + ∑ x<sub>i</sub> d<sub>i</sub>} gives the exact ambient template capturing every small-doubling subset of ℤ.
 
-*Makes the theorem clean to state or prove.* Rank \#2170. MSC 11B13 (Additive bases, including sumsets), 11B30. arXiv math.NT, math.CO. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#4875. MSC 11B13 (Additive bases, including sumsets), 11B30. arXiv math.NT, math.CO. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A generalized arithmetic progression (GAP) of rank d is a set {a + x₁d₁ + ⋯ + x<sub>d</sub> d<sub>d</sub> : 0 ≤ x<sub>i</sub> &lt; L<sub>i</sub>}, a projection of a d-dimensional integer lattice box.
 
@@ -3535,7 +3535,7 @@
 
 **Remember:** Minimizing \|X + B\|/\|X\| over nonempty X ⊆ A forces iterated sumsets to grow at most geometrically: \|X + jB\| ≤ K<sup>j\|X\|</sup>.
 
-*True by definition.* Rank \#4850. MSC 11B13 (Additive bases, including sumsets), 11P70. arXiv math.NT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#8494. MSC 11B13 (Additive bases, including sumsets), 11P70. arXiv math.NT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Let A and B be finite nonempty sets in an abelian group, and write X + B for the set of sums x + b. The growth ratio of a nonempty X ⊆ A is \|X + B\|/\|X\|. Choose X with the least growth ratio, and call this ratio K.
 
@@ -3551,7 +3551,7 @@
 
 **Remember:** Defining d(A, B) = log(\|A − B\|/√(\|A\|\|B\|)) gives \|A − C\|\|B\| ≤ \|A − B\|\|B − C\|, turning sumsets into a metric.
 
-*Makes the theorem clean to state or prove.* Rank \#5962. MSC 11B13 (Additive bases, including sumsets), 11B30. arXiv math.NT, math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#10929. MSC 11B13 (Additive bases, including sumsets), 11B30. arXiv math.NT, math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For finite nonempty subsets A, B of an abelian group, the Ruzsa distance is d(A, B) = log(\|A − B\|/√(\|A\|\|B\|)), measuring how closely A and B align up to translation.
 
@@ -3569,7 +3569,7 @@
 
 **Remember:** Reading base-k digits with a finite automaton matches finite k-kernels and algebraic power series over 𝔽<sub>p</sub>\[\[x\]\].
 
-*Makes the theorem clean to state or prove.* Rank \#5974. MSC 11B85 (Automata sequences), 68Q45. arXiv math.NT, cs.FL. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#8247. MSC 11B85 (Automata sequences), 68Q45. arXiv math.NT, cs.FL. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A sequence (a(n))<sub>n≥0</sub> is k-automatic if a(n) is the output of a finite automaton with output fed the base-k representation of n.
 
@@ -3587,7 +3587,7 @@
 
 **Remember:** Requiring Bohr-set size to vary smoothly under small radius perturbations keeps shifted distributions close in L¹.
 
-*True by definition.* Rank \#7918. MSC 11B30 (Arithmetic combinatorics; higher degree uniformity). arXiv math.NT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#9465. MSC 11B30 (Arithmetic combinatorics; higher degree uniformity). arXiv math.NT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** In a finite abelian group, fix d ≥ 1 characters. The Bohr set B of rank d and radius r is the set of elements that all d characters send within distance r of 1. B is regular if changing r by a factor 1 + t, with \|t\| ≤ 1/(100d), changes \|B\| by at most 100d\|t\|\|B\|.
 
@@ -3603,7 +3603,7 @@
 
 **Remember:** Defining D(G) as the least length forcing a zero-sum subsequence gives the max prime-ideal count in an irreducible.
 
-*Makes the theorem clean to state or prove.* Rank \#8948. MSC 11B75 (Other combinatorial number theory), 11R29, 20D60. arXiv math.NT, math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#11551. MSC 11B75 (Other combinatorial number theory), 11R29, 20D60. arXiv math.NT, math.CO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a finite abelian group G, the Davenport constant D(G) is the smallest integer N such that every sequence of N elements of G has a nonempty subsequence summing to 0.
 
@@ -3621,7 +3621,7 @@
 
 **Remember:** Requiring bounded gaps between elements defines syndetic sets, which hit every thick set and capture uniform recurrence.
 
-*Makes the theorem clean to state or prove.* Rank \#10425. MSC 11B05 (Density, gaps, topology), 37B20. arXiv math.NT, math.DS. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#11925. MSC 11B05 (Density, gaps, topology), 37B20. arXiv math.NT, math.DS. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A subset S ⊆ ℕ is syndetic if the gaps between consecutive elements of S are bounded, equivalently finitely many translates S − t cover ℕ.
 
@@ -3639,7 +3639,7 @@
 
 **Remember:** Encoding r<sub>A</sub>(n) in (∑ z<sup>a</sup>)² lets Parseval show ∑<sub>k≤n</sub> r<sub>A</sub>(k) cannot stay within o(n<sup>1/4</sup>) of linear growth.
 
-*Makes the theorem clean to state or prove.* Rank \#10434. MSC 11B34 (Representation functions), 11B13. arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#11059. MSC 11B34 (Representation functions), 11B13. arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a sequence A of nonnegative integers, the representation function r<sub>A</sub>(n) counts ordered pairs (a, b) ∈ A² with a + b = n, whose generating function is f(z)² where f(z) = ∑<sub>a∈A</sub> z<sup>a</sup>.
 
@@ -3657,7 +3657,7 @@
 
 **Remember:** Let K = {g : A + B + g = A + B} be the sumset stabilizer; quotienting by K yields Kneser's \|A+B\| ≥ \|A+K\| + \|B+K\| − \|K\|.
 
-*Makes the theorem clean to state or prove.* Rank \#11495. MSC 11B13 (Additive bases, including sumsets), 11P70. arXiv math.CO, math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#13200. MSC 11B13 (Additive bases, including sumsets), 11P70. arXiv math.CO, math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For finite nonempty sets A and B in an abelian group, the sumset A + B is the set of all sums a + b. The stabilizer K of the sumset is the subgroup of all g with (A + B) + g = A + B.
 
@@ -3677,7 +3677,7 @@
 
 **Remember:** Treating Somos seeds as cluster-algebra variables forces rational divisions into Laurent polynomials, hence integers.
 
-*Makes the theorem clean to state or prove.* Rank \#11821. MSC 11B37 (Recurrences), 13F60. arXiv math.CO, math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#11347. MSC 11B37 (Recurrences), 13F60. arXiv math.CO, math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Somos-k sequence starts with k ones and iterates a<sub>n</sub> a<sub>n−k</sub> = ∑<sub>j=1</sub><sup>⌊k/2⌋</sup> a<sub>n−j</sub> a<sub>n−k+j</sub> for n ≥ k; in cluster algebras, a recurrence has the Laurent phenomenon if every term is a Laurent polynomial in the initial variables.
 
@@ -3695,7 +3695,7 @@
 
 **Remember:** Setting A<sub>ij</sub> = 1 iff i \| j or j = 1 encodes Möbius inversion so det(A<sub>n</sub>) equals the Mertens sum M(n).
 
-*True by definition.* Rank \#12116. MSC 11C20 (Matrices, determinants in number theory), 11A25. arXiv math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#10579. MSC 11C20 (Matrices, determinants in number theory), 11A25. arXiv math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The n × n Redheffer matrix A<sub>n</sub> has (i, j) entry 1 if i divides j or j = 1, and 0 otherwise.
 
@@ -3713,7 +3713,7 @@
 
 **Remember:** Measuring coprime projective coordinates by max\|x<sub>i</sub>\| makes every bounded-height ball finite (Northcott finiteness).
 
-*Makes the theorem clean to state or prove.* Rank \#910. MSC 11D45 (Counting solutions of Diophantine equations), 11G50. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#1416. MSC 11D45 (Counting solutions of Diophantine equations), 11G50. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The naive height of a projective rational point P = \[x₀ : ⋯ : x<sub>n</sub>\] ∈ ℙ<sup>n</sup>(ℚ) in coprime integer coordinates is H(P) = max<sub>i</sub> \|x<sub>i</sub>\|, with logarithmic height h(P) = log H(P).
 
@@ -3731,7 +3731,7 @@
 
 **Remember:** Taking logs converts multiplicative proximity α₁<sup>b₁</sup>⋯α<sub>n</sub><sup>b<sub>n</sub></sup> ≈ 1 into Λ = ∑ b<sub>i</sub> log α<sub>i</sub>, bounded explicitly by Baker.
 
-*Makes the theorem clean to state or prove.* Rank \#1210. MSC 11D61 (Exponential Diophantine equations), 11J86. arXiv math.NT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#3496. MSC 11D61 (Exponential Diophantine equations), 11J86. arXiv math.NT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A linear form in logarithms is a linear combination Λ = b₁ log α₁ + ⋯ + b<sub>n</sub> log α<sub>n</sub> with algebraic α<sub>i</sub> ≠ 0 and integers (or algebraic numbers) b<sub>i</sub>.
 
@@ -3749,7 +3749,7 @@
 
 **Remember:** Integrating an exponential sum over \[0, 1\] isolates solutions, splitting into rational major arcs and error minor arcs.
 
-*Makes the theorem clean to state or prove.* Rank \#1216. MSC 11D72 (Diophantine equations in many variables), 11D45, 11P55. arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#2010. MSC 11D72 (Diophantine equations in many variables), 11D45, 11P55. arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Hardy–Littlewood circle method writes the solution count of F(x) = 0 as ∫₀¹ S(α) dα for an exponential sum S(α) = ∑ e(αF(x)), then partitions \[0, 1\] into major arcs near low-denominator rationals a/q and complementary minor arcs.
 
@@ -3767,7 +3767,7 @@
 
 **Remember:** Completing ℚ at ℝ and every prime p turns rational solvability into local tests plus a crisp measure of global failure.
 
-*Makes the theorem clean to state or prove.* Rank \#1221. MSC 11D88 (p-adic and power series fields), 11E12. arXiv math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#722. MSC 11D88 (p-adic and power series fields), 11E12. arXiv math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A family of Diophantine equations over ℚ satisfies the Hasse (local–global) principle if an equation in the family has a nontrivial rational solution whenever it has a nontrivial solution in ℝ and in ℚ<sub>p</sub> for every prime p.
 
@@ -3785,7 +3785,7 @@
 
 **Remember:** Bounding c against rad(abc)<sup>1+ε</sup> for coprime a + b = c turns additive-multiplicative rigidity into asymptotic FLT.
 
-*Makes the theorem clean to state or prove.* Rank \#2183. MSC 11D41 (Higher degree equations; Fermat's equation), 11D75. arXiv math.NT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#1857. MSC 11D41 (Higher degree equations; Fermat's equation), 11D75. arXiv math.NT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The radical rad(n) of a positive integer n is the product of its distinct prime factors. The abc conjecture asserts that for every ε &gt; 0 there is K\_ε &gt; 0 such that every coprime triple a + b = c of positive integers satisfies c &lt; K\_ε rad(abc)<sup>1+ε</sup>.
 
@@ -3803,7 +3803,7 @@
 
 **Remember:** Separating universal g(k) from asymptotic G(k) isolates small greedy bottlenecks from circle-method Waring thresholds.
 
-*Makes the theorem clean to state or prove.* Rank \#2194. MSC 11D85 (Representation problems), 11D72, 11P05. arXiv math.NT. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove.* Rank \#2130. MSC 11D85 (Representation problems), 11D72, 11P05. arXiv math.NT. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** For each integer k ≥ 2, Waring's number g(k) is the smallest s such that every nonnegative integer is a sum of at most s k-th powers, while G(k) is the smallest s working for all sufficiently large integers.
 
@@ -3821,7 +3821,7 @@
 
 **Remember:** Factoring x<sup>p</sup> − 1 = y<sup>q</sup> in ℚ(ζ<sub>p</sub>) links consecutive perfect powers to Stickelberger's ideal and isolates 3² − 2³ = 1.
 
-*Makes the theorem clean to state or prove.* Rank \#4863. MSC 11D61 (Exponential Diophantine equations), 11R18. arXiv math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#3553. MSC 11D61 (Exponential Diophantine equations), 11R18. arXiv math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A perfect power is an integer m<sup>k</sup> with integers m ≥ 1 and k ≥ 2; Catalan's equation asks for consecutive perfect powers x<sup>a</sup> − y<sup>b</sup> = 1 with a, b ≥ 2.
 
@@ -3839,7 +3839,7 @@
 
 **Remember:** Calling a field C₁ when every degree-d form in N &gt; d variables has a nontrivial zero forces its Brauer group to vanish.
 
-*Makes the theorem clean to state or prove.* Rank \#4876. MSC 11D79 (Congruences in many variables), 11D88, 12E30. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove.* Rank \#8278. MSC 11D79 (Congruences in many variables), 11D88, 12E30. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A field F is quasi-algebraically closed (or C₁) if every nonconstant homogeneous polynomial over F of degree d in N &gt; d variables has a nontrivial zero in F<sup>N</sup>.
 
@@ -3857,7 +3857,7 @@
 
 **Remember:** Inverting a finite prime set S turns Thue–Mahler equations F(x, y) = c ∏ p<sub>i</sub><sup>z<sub>i</sub></sup> into finite S-unit equations.
 
-*Makes the theorem clean to state or prove.* Rank \#5989. MSC 11D59 (Thue-Mahler equations), 11D61, 11R27. arXiv math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#11362. MSC 11D59 (Thue-Mahler equations), 11D61, 11R27. arXiv math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a number field K and a finite set S of places containing all archimedean places, an S-unit is an element u ∈ K<sup>×</sup> that is a unit at every prime outside S, forming the finitely generated group O<sub>K, S</sub><sup>×</sup>.
 
@@ -3875,7 +3875,7 @@
 
 **Remember:** Mapping area-n rational right triangles via x = (c/2)² matches congruent numbers to positive-rank points on y² = x³ − n²x.
 
-*Makes the theorem clean to state or prove.* Rank \#6979. MSC 11D25 (Cubic and quartic Diophantine equations), 11G05. arXiv math.NT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#7572. MSC 11D25 (Cubic and quartic Diophantine equations), 11G05. arXiv math.NT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A positive integer n is a congruent number if it is the area of a right triangle with three rational side lengths a, b, c (so a² + b² = c² and ab/2 = n).
 
@@ -3893,7 +3893,7 @@
 
 **Remember:** Solve u + v = 1 in S-units (divisors supported in finite S); finiteness yields Siegel's theorem on thrice-punctured ℙ¹.
 
-*Makes the theorem clean to state or prove.* Rank \#7933. MSC 11D61 (Exponential Diophantine equations), 14G05, 11R27. arXiv math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#12036. MSC 11D61 (Exponential Diophantine equations), 14G05, 11R27. arXiv math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Let K be a number field and S a finite set of prime ideals of its ring of integers. The ring of S-integers 𝒪<sub>S</sub> holds the elements of K whose denominators involve only primes of S. An S-unit is an invertible element of 𝒪<sub>S</sub>: a nonzero x whose principal ideal is a product of powers of primes of S. The S-unit equation is u + v = 1, to be solved with u and v both S-units. For K = ℚ and S = {2} the S-units are the numbers ±2ⁿ, and the solutions (u, v) are (2, −1), (−1, 2) and (1/2, 1/2).
 
@@ -3911,7 +3911,7 @@
 
 **Remember:** Casting y² − x³ = n as a smooth genus-1 elliptic curve puts square-cube differences under Siegel finiteness and Baker bounds.
 
-*Makes the theorem clean to state or prove.* Rank \#7947. MSC 11D25 (Cubic and quartic Diophantine equations), 11G05. arXiv math.NT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#9918. MSC 11D25 (Cubic and quartic Diophantine equations), 11G05. arXiv math.NT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For a fixed nonzero integer n, the Mordell curve E<sub>n</sub> is the elliptic curve y² = x³ + n.
 
@@ -3929,7 +3929,7 @@
 
 **Remember:** Taking N<sub>L/ℚ</sub>(∑ x<sub>i</sub> e<sub>i</sub>) = c turns unit multiplication in O<sub>L</sub><sup>×</sup> into infinite families generalizing Pell's equation.
 
-*True by definition.* Rank \#7957. MSC 11D57 (Multiplicative and norm form equations), 11R27. arXiv math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#6306. MSC 11D57 (Multiplicative and norm form equations), 11R27. arXiv math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Given a degree-n number field L/ℚ and ℚ-linearly independent elements e₁, …, e<sub>m</sub> ∈ L, the associated norm form is the homogeneous degree-n polynomial N<sub>L/ℚ</sub>(x₁e₁ + ⋯ + x<sub>m</sub> e<sub>m</sub>).
 
@@ -3947,7 +3947,7 @@
 
 **Remember:** Requiring 1/m + 1/n + 1/k &lt; 1 excludes spherical and Pythagorean triples, isolating finitely many power-sum solutions.
 
-*Rules out counterexamples.* Rank \#8956. MSC 11D41 (Higher degree equations; Fermat's equation), 11D61. arXiv math.NT. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#8633. MSC 11D41 (Higher degree equations; Fermat's equation), 11D61. arXiv math.NT. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** For positive integers m, n, k, the generalized Fermat equation is a<sup>m</sup> + b<sup>n</sup> = c<sup>k</sup> in coprime positive integers a, b, c; the exponent triple is hyperbolic when 1/m + 1/n + 1/k &lt; 1.
 
@@ -3965,7 +3965,7 @@
 
 **Remember:** Irreducible lattice vectors in a pointed rational cone form a finite basis generating all nonnegative integer solutions.
 
-*Makes the theorem clean to state or prove.* Rank \#9695. MSC 11D04 (Linear Diophantine equations), 52B20. arXiv math.NT, math.CO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#10993. MSC 11D04 (Linear Diophantine equations), 52B20. arXiv math.NT, math.CO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Hilbert basis of a rational convex polyhedral cone C ⊂ ℝ<sup>d</sup> is the minimal set of nonzero integer vectors in C ∩ ℤ<sup>d</sup> such that every integer vector in C is a nonnegative integer linear combination of them.
 
@@ -3983,7 +3983,7 @@
 
 **Remember:** Require f(x, y) = r to be homogeneous, ℚ-irreducible, degree ≥ 3; excluding quadratic Pell forms forces finitely many roots.
 
-*Rules out counterexamples.* Rank \#11826. MSC 11D57 (Multiplicative and norm form equations). arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#13112. MSC 11D57 (Multiplicative and norm form equations). arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Thue equation is f(x, y) = r, with r a nonzero rational number. Here f is a homogeneous polynomial in x and y over ℚ that is irreducible over ℚ and has degree at least three.
 
@@ -4002,7 +4002,7 @@
 
 **Remember:** Equivalence over ℝ, ℂ, and every ℚ<sub>p</sub> is necessary and sufficient for global equivalence of forms over a number field.
 
-*Makes the theorem clean to state or prove.* Rank \#419. MSC 11E12 (Quadratic forms over global rings and fields), 11E08. arXiv math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#1417. MSC 11E12 (Quadratic forms over global rings and fields), 11E08. arXiv math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Two quadratic forms over a global field K are locally equivalent everywhere if they become isometric over every completion K<sub>v</sub> (archimedean and non-archimedean).
 
@@ -4021,7 +4021,7 @@
 
 **Remember:** Vanishing H¹(Gal(L/K), L<sup>×</sup>) turns norm-1 elements into b/σ(b) and lets Kummer sequences classify cyclic extensions.
 
-*True by definition.* Rank \#916. MSC 11E72 (Galois cohomology of linear algebraic groups), 12G05. arXiv math.NT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#1210. MSC 11E72 (Galois cohomology of linear algebraic groups), 12G05. arXiv math.NT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For a Galois extension L/K with group G = Gal(L/K), the first Galois cohomology set H¹(G, L<sup>×</sup>) is the quotient of 1-cocycles (crossed homomorphisms G → L<sup>×</sup>) by 1-coboundaries σ ↦ b/σ(b).
 
@@ -4039,7 +4039,7 @@
 
 **Remember:** Set (a, b)<sub>v</sub> = +1 if ax² + by² = z² has a nonzero ℚ<sub>v</sub>-point else −1; ∏<sub>v</sub> (a, b)<sub>v</sub> = 1 unifies all reciprocity laws.
 
-*Makes the theorem clean to state or prove.* Rank \#1229. MSC 11E08 (Quadratic forms over local rings and fields), 11S31, 11A15. arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#1031. MSC 11E08 (Quadratic forms over local rings and fields), 11S31, 11A15. arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A place v of ℚ is a prime p or the real place ∞, and its completion ℚᵥ is ℚₚ or ℝ. For nonzero rationals a and b, the Hilbert symbol (a, b)ᵥ is 1 if the conic ax² + by² = z² has a nonzero point over ℚᵥ. Otherwise it is −1.
 
@@ -4057,7 +4057,7 @@
 
 **Remember:** Enforcing v² = Q(v) in Cl(V, Q) makes orthogonal vectors anticommute and encodes the Hasse–Witt invariant.
 
-*True by definition.* Rank \#1237. MSC 11E88 (Quadratic spaces; Clifford algebras), 15A66. arXiv math.NT, math.RA. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#475. MSC 11E88 (Quadratic spaces; Clifford algebras), 15A66. arXiv math.NT, math.RA. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The Clifford algebra Cl(V, Q) of a quadratic space (V, Q) over K is the quotient of the tensor algebra T(V) by the two-sided ideal generated by v ⊗ v − Q(v)·1 for all v ∈ V.
 
@@ -4075,7 +4075,7 @@
 
 **Remember:** Quotient nondegenerate forms by hyperbolic planes H = 2xy under ⊥ and ⊗; then −⟨a⟩ = ⟨−a⟩ and W(k) classifies anisotropy.
 
-*True by definition.* Rank \#2206. MSC 11E81 (Algebraic theory of quadratic forms; Witt groups and rings), 19G12. arXiv math.NT, math.KT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#6242. MSC 11E81 (Algebraic theory of quadratic forms; Witt groups and rings), 19G12. arXiv math.NT, math.KT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Let k be a field of characteristic not 2, and let H be the hyperbolic plane, the form 2xy. The Witt ring W(k) consists of nondegenerate symmetric bilinear forms, where two forms are equal if they become isometric after adding copies of H. Addition is orthogonal sum ⊥ and multiplication is tensor product. Since ⟨a⟩ ⊥ ⟨−a⟩ ≅ H, where ⟨a⟩ is the rank one form axy, the class of ⟨−a⟩ is −⟨a⟩.
 
@@ -4094,7 +4094,7 @@
 
 **Remember:** Choosing a maximal Borel subgroup B decomposes G = ⨆<sub>w∈W</sub> BwB into disjoint cells indexed by the finite Weyl group W.
 
-*Makes the theorem clean to state or prove.* Rank \#2218. MSC 11E57 (Classical groups), 20G15. arXiv math.GR, math.RT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#5257. MSC 11E57 (Classical groups), 20G15. arXiv math.GR, math.RT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In a reductive algebraic group G with Borel subgroup B and Weyl group W = N<sub>G</sub>(T)/T, the Bruhat decomposition partitions G into disjoint double cosets BwB indexed by w ∈ W.
 
@@ -4112,7 +4112,7 @@
 
 **Remember:** Determinants of three opposite-face pairs of a 2×2×2 integer cube yield three binary forms summing to zero in Cl(D).
 
-*Makes the theorem clean to state or prove.* Rank \#2949. MSC 11E76 (Forms of degree higher than two), 11E16. arXiv math.NT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#8458. MSC 11E76 (Forms of degree higher than two), 11E16. arXiv math.NT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Bhargava cube is a 2 × 2 × 2 array of eight integers; slicing it along its three coordinate directions yields three pairs of 2 × 2 matrices (M<sub>i</sub>, N<sub>i</sub>) and three binary quadratic forms Q<sub>i</sub>(x, y) = −det(M<sub>i</sub> x − N<sub>i</sub> y).
 
@@ -4130,7 +4130,7 @@
 
 **Remember:** Expanding p-adic integers in Teichmüller lifts builds W(𝔽<sub>q</sub>), canonically lifting perfect char-p rings to char 0.
 
-*True by definition.* Rank \#2963. MSC 11E95 (p-adic theory), 11S99, 13F35. arXiv math.NT, math.AC. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#3796. MSC 11E95 (p-adic theory), 11S99, 13F35. arXiv math.NT, math.AC. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The ring of p-typical Witt vectors W(R) of a commutative ring R puts universal polynomial addition and multiplication laws on infinite sequences (a₀, a₁, …) ∈ R<sup>ℕ</sup> via ghost coordinates w<sub>n</sub> = ∑<sub>i=0</sub><sup>n</sup> p<sup>i</sup> a<sub>i</sub><sup>{p</sup><sup>n−i</sup>}.
 
@@ -4148,7 +4148,7 @@
 
 **Remember:** Restrict integer variable changes to det +1 (preserving orientation); Gauss composition turns primitive classes into a group.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#3847. MSC 11E16 (General binary quadratic forms), 11R29. arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples. Confidence: medium.* Rank \#5117. MSC 11E16 (General binary quadratic forms), 11R29. arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Two binary quadratic forms are properly equivalent if an integer change of variables with determinant 1, one that keeps orientation, turns one into the other. Lagrange's looser equivalence also allows determinant −1, which merges each class with its inverse (our own).
 
@@ -4164,7 +4164,7 @@
 
 **Remember:** Since every 5-variable p-adic form is isotropic, real indefiniteness alone forces a rational zero by Hasse–Minkowski.
 
-*Rules out counterexamples.* Rank \#3858. MSC 11E20 (General ternary and quaternary quadratic forms; forms of more than two variables), 11E12. arXiv math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#8958. MSC 11E20 (General ternary and quaternary quadratic forms; forms of more than two variables), 11E12. arXiv math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A rational quadratic form Q(x₁, …, x<sub>n</sub>) is indefinite if it takes both positive and negative values on ℝ<sup>n</sup> (equivalently is isotropic over ℝ).
 
@@ -4182,7 +4182,7 @@
 
 **Remember:** Summing q<sup>Q(v)</sup> over v ∈ ℤ<sup>n</sup> turns representation counts r<sub>Q</sub>(m) into Fourier coefficients transforming by Poisson summation.
 
-*Makes the theorem clean to state or prove.* Rank \#3877. MSC 11E45 (Analytic theory (Epstein zeta functions; relations with automorphic forms and functions)), 11F27. arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#7078. MSC 11E45 (Analytic theory (Epstein zeta functions; relations with automorphic forms and functions)), 11F27. arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The theta series of a positive-definite quadratic form Q on a lattice Λ is θ\_Λ(τ) = ∑<sub>v∈Λ</sub> exp(πiτ Q(v)) = ∑<sub>m≥0</sub> r<sub>Q</sub>(m) q<sup>m</sup> for Im(τ) &gt; 0.
 
@@ -4200,7 +4200,7 @@
 
 **Remember:** Encoding rank-3 ring multiplication as (a, b, c, d) bijects GL₂(ℤ)-orbits of binary cubics with cubic rings.
 
-*Makes the theorem clean to state or prove.* Rank \#3892. MSC 11E76 (Forms of degree higher than two), 11R16. arXiv math.NT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#3819. MSC 11E76 (Forms of degree higher than two), 11R16. arXiv math.NT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** An integral binary cubic form is a homogeneous polynomial F(x, y) = ax³ + bx²y + cxy² + dy³ with integer coefficients, acted on by GL₂(ℤ) via twisted linear substitution.
 
@@ -4218,7 +4218,7 @@
 
 **Remember:** Lifting local rotations to Spin defines spinor genera matching proper classes for indefinite rank ≥ 3 lattices.
 
-*Makes the theorem clean to state or prove.* Rank \#4894. MSC 11E12 (Quadratic forms over global rings and fields), 11E41. arXiv math.NT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#7733. MSC 11E12 (Quadratic forms over global rings and fields), 11E41. arXiv math.NT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** In a nonsingular rational quadratic space, a rotation is a form-preserving linear map of determinant one. The spin group is the double cover of the rotation group. Two integral lattices share a proper spinor genus if a rational rotation, then local rotations that lift to the spin group, match their p-adic completions at every prime p.
 
@@ -4234,7 +4234,7 @@
 
 **Remember:** Tensoring binary norm forms ⟨1, −a<sub>i</sub>⟩ builds multiplicative Pfister forms that become totally hyperbolic if they hit zero.
 
-*Rules out counterexamples.* Rank \#4906. MSC 11E81 (Algebraic theory of quadratic forms; Witt groups and rings). arXiv math.NT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Rules out counterexamples.* Rank \#10414. MSC 11E81 (Algebraic theory of quadratic forms; Witt groups and rings). arXiv math.NT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Over a field of characteristic not two, a Pfister form is a tensor product of binary forms x² − ay² with each a nonzero.
 
@@ -4250,7 +4250,7 @@
 
 **Remember:** Mapping ⟨Pu⟩ ↦ ⟨ū⟩ at each irreducible P gives Milnor's split exact sequence showing unramified W(k(t)) classes lie in W(k).
 
-*True by definition.* Rank \#4918. MSC 11E81 (Algebraic theory of quadratic forms; Witt groups and rings), 19G12, 14F42. arXiv math.NT, math.KT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#9448. MSC 11E81 (Algebraic theory of quadratic forms; Witt groups and rings), 19G12, 14F42. arXiv math.NT, math.KT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Let k be a field of characteristic not 2, let W denote the Witt ring of nondegenerate forms modulo hyperbolic planes, and let ⟨a⟩ be the rank one form axy. Let P be a monic irreducible polynomial in k\[t\]. Every nonzero element of k(t) is a square times u or times Pu, where u is a unit at P, meaning that P divides neither its numerator nor its denominator. The second residue ∂<sub>P</sub>: W(k(t)) → W(k\[t\]/P) sends ⟨u⟩ to 0 and ⟨Pu⟩ to ⟨ū⟩, where ū is the value of u in the field k\[t\]/P. A class is unramified at P if its residue at P is 0.
 
@@ -4269,7 +4269,7 @@
 
 **Remember:** Formally inverting orthogonal sum turns nondegenerate forms into GW(k), where rank and determinant classify finite fields.
 
-*True by definition.* Rank \#6004. MSC 11E81 (Algebraic theory of quadratic forms; Witt groups and rings), 19G12, 11E04. arXiv math.NT, math.KT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#10793. MSC 11E81 (Algebraic theory of quadratic forms; Witt groups and rings), 19G12, 11E04. arXiv math.NT, math.KT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** Isometry classes of nondegenerate symmetric bilinear forms over a field k add by orthogonal sum ⊥ and multiply by tensor product ⊗. The Grothendieck–Witt ring GW(k) is the group completion of this: its elements are formal differences \[q\] − \[q′\], and \[q\] − \[q′\] = \[r\] − \[r′\] when q ⊥ r′ ⊥ s ≅ r ⊥ q′ ⊥ s for some form s. So any invariant that turns ⊥ into addition, such as the rank, extends to a homomorphism on GW(k). We write ⟨a⟩ for the rank one form axy.
 
@@ -4287,7 +4287,7 @@
 
 **Remember:** Taking n-fold Pfister forms ⟨⟨a₁, …, a<sub>n</sub>⟩⟩ generates the n-th power I<sup>n</sup> of the even-rank ideal, reading off I<sup>n</sup>(ℝ) = 2<sup>n</sup> ℤ.
 
-*True by definition.* Rank \#6012. MSC 11E81 (Algebraic theory of quadratic forms; Witt groups and rings), 11E04. arXiv math.NT, math.RA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#11455. MSC 11E81 (Algebraic theory of quadratic forms; Witt groups and rings), 11E04. arXiv math.NT, math.RA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Let k be a field of characteristic not 2, and let W(k) be its Witt ring: nondegenerate forms, with two forms equal if they become isometric after adding hyperbolic planes. The fundamental ideal I is the set of classes of even rank. For nonzero a₁, …, aₙ, the n-fold Pfister form ⟨⟨a₁,…,aₙ⟩⟩ is the tensor product ⟨1,−a₁⟩ ⊗ ⋯ ⊗ ⟨1,−aₙ⟩, of rank 2ⁿ. Each factor lies in I, so the product lies in Iⁿ, the nth power of I.
 
@@ -4306,7 +4306,7 @@
 
 **Remember:** Equating binary forms equivalent over ℝ and every ℤ<sub>p</sub> defines genera, which match cosets of squares in the class group.
 
-*Makes the theorem clean to state or prove.* Rank \#6995. MSC 11E16 (General binary quadratic forms), 11E41. arXiv math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#11704. MSC 11E16 (General binary quadratic forms), 11E41. arXiv math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a negative fundamental discriminant D, the class group is the group of proper classes of primitive positive definite integral binary quadratic forms of discriminant D, under Gauss composition. Two classes share a genus when their forms are properly equivalent over ℝ and over every ring ℤₚ of p-adic integers.
 
@@ -4322,7 +4322,7 @@
 
 **Remember:** Pairing a nonzero null vector u with v where B(u, v) ≠ 0 splits off an orthogonal xy-plane from any nondegenerate form.
 
-*Rules out counterexamples.* Rank \#7971. MSC 11E81 (Algebraic theory of quadratic forms; Witt groups and rings). arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#9734. MSC 11E81 (Algebraic theory of quadratic forms; Witt groups and rings). arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Let Q be a quadratic form on a finite-dimensional vector space over a field of characteristic not two. Q is nondegenerate if every nonzero vector u has a partner v with Q(u+v) − Q(u) − Q(v) ≠ 0. An isotropic vector is a nonzero vector on which Q vanishes.
 
@@ -4338,7 +4338,7 @@
 
 **Remember:** Defining u(F) as the maximal anisotropic dimension gives u(ℂ) = 1, u(𝔽<sub>q</sub>) = 2, and u(ℚ<sub>p</sub>) = 4 in one threshold.
 
-*Makes the theorem clean to state or prove.* Rank \#7987. MSC 11E04 (Quadratic forms over general fields), 11E81. arXiv math.NT, math.RA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#3398. MSC 11E04 (Quadratic forms over general fields), 11E81. arXiv math.NT, math.RA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The u-invariant u(F) of a field F is the largest dimension of an anisotropic quadratic form over F (or ∞ if arbitrarily large anisotropic forms exist, as over formally real fields).
 
@@ -4356,7 +4356,7 @@
 
 **Remember:** Allowing odd b in ax² + bxy + cy² gives discriminant b² − 4ac matching fundamental discriminants of quadratic fields.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#7997. MSC 11E16 (General binary quadratic forms), 11R29. arXiv math.NT. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#7119. MSC 11E16 (General binary quadratic forms), 11R29. arXiv math.NT. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Eisenstein’s convention allows every integer form ax² + bxy + cy², odd b included, with discriminant b² − 4ac, while Gauss required an even middle coefficient. A fundamental discriminant is a square-free D ≡ 1 mod 4, or 4m with m square-free and ≡ 2 or 3 mod 4.
 
@@ -4375,7 +4375,7 @@
 
 **Remember:** Multiply Hilbert symbols ∏<sub>i&lt;j</sub> (a<sub>i</sub>, a<sub>j</sub>) of ∑ a<sub>i</sub> x<sub>i</sub>²; rank, det, and Hasse invariant classify over ℚ<sub>p</sub>.
 
-*Rules out counterexamples.* Rank \#8969. MSC 11E08 (Quadratic forms over local rings and fields), 11E95. arXiv math.NT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Rules out counterexamples.* Rank \#10448. MSC 11E08 (Quadratic forms over local rings and fields), 11E95. arXiv math.NT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Over ℚₚ, the Hilbert symbol (a, b) is 1 if z² = ax² + by² has a nonzero solution, and −1 otherwise. Write a nonsingular quadratic form diagonally as a₁x₁² + … + aₙxₙ². Its Hasse invariant is the product of (aᵢ, aⱼ) over all i &lt; j.
 
@@ -4391,7 +4391,7 @@
 
 **Remember:** Defining p(K) as the least integer such that every sum of squares is a sum of p(K) squares quantifies Hilbert's 17th problem.
 
-*Makes the theorem clean to state or prove.* Rank \#10449. MSC 11E10 (Forms over real fields), 11E25. arXiv math.NT, math.RA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#7030. MSC 11E10 (Forms over real fields), 11E25. arXiv math.NT, math.RA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Pythagoras number p(K) of a field K is the smallest positive integer p (or ∞) such that every finite sum of squares in K can be expressed as a sum of at most p squares.
 
@@ -4409,7 +4409,7 @@
 
 **Remember:** Require weight-k modular forms to stay bounded at every cusp; compactness on X(Γ) forces dim M<sub>k</sub>(Γ) &lt; ∞.
 
-*Rules out counterexamples.* Rank \#132. MSC 11F11 (Holomorphic modular forms of integral weight). arXiv math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#539. MSC 11F11 (Holomorphic modular forms of integral weight). arXiv math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let G be a subgroup of finite index in SL₂(ℤ) and k an integer. A weight k modular form for G is a holomorphic function f on the upper half-plane with f(γz) = (cz+d)ᵏf(z) for every γ in G with bottom row (c,d). It must also be bounded at every cusp: (cz+d)⁻ᵏf(γz) stays bounded as Im z → ∞ for every γ in SL₂(ℤ) with bottom row (c,d).
 
@@ -4428,7 +4428,7 @@
 
 **Remember:** Define (T(n)F)(Λ) = ∑ F(Λ′) over index-n sublattices Λ′ ⊂ Λ; homogeneity survives automatically and T<sub>m</sub>, T<sub>n</sub> commute.
 
-*True by definition.* Rank \#311. MSC 11F25 (Hecke-Petersson operators, differential operators (one variable)), 05C50. arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1491. MSC 11F25 (Hecke-Petersson operators, differential operators (one variable)), 05C50. arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A lattice is the set of integer combinations of two complex numbers that are independent over the real numbers. For a function F on lattices, the Hecke operator T(n) gives the function whose value at Λ is the sum of F(Λ′) over the sublattices Λ′ of index n in Λ. For a prime p this is an adjacency operator: join each lattice to its p + 1 sublattices of index p, and replace each value by the sum of the values at these neighbours. A weight k modular form is f(τ) = F(ℤ + ℤτ) with F(αΛ) = α<sup>−k</sup>F(Λ), and the classical operator is T<sub>n</sub> = n<sup>k−1</sup>T(n). The graph of lattices is infinite, so a finite adjacency matrix is only a model.
 
@@ -4447,7 +4447,7 @@
 
 **Remember:** Compute tr R(f) on L²(Γ\\G) both by conjugacy orbits and by irreducibles; equating them gives the trace formula.
 
-*True by definition.* Rank \#316. MSC 11F72 (Spectral theory; trace formulas (e.g., that of Selberg)), 20C15, 22E55. arXiv math.RT, math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1651. MSC 11F72 (Spectral theory; trace formulas (e.g., that of Selberg)), 20C15, 22E55. arXiv math.RT, math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The trace of a square matrix is the sum of its diagonal entries, and it equals the sum of the eigenvalues. A trace formula applies this to one operator. Let Γ be a subgroup of a finite group G, and let f be a function on G. The operator R(f) acts on the functions on the cosets Γg by (R(f)φ)(x) = Σ f(y)φ(xy), summed over y in G. The geometric side is the diagonal sum of its matrix. The spectral side is its trace on the irreducible representations of G inside this space of functions.
 
@@ -4463,7 +4463,7 @@
 
 **Remember:** Map bi-GL₂(ℤ<sub>p</sub>)-invariant convolution functions on GL₂(ℚ<sub>p</sub>) onto symmetric Laurent polynomials in α, β.
 
-*True by definition.* Rank \#922. MSC 11F70 (Representation-theoretic methods; automorphic representations over local and global fields), 22E50, 11F25. arXiv math.NT, math.RT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#1810. MSC 11F70 (Representation-theoretic methods; automorphic representations over local and global fields), 22E50, 11F25. arXiv math.NT, math.RT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Let G = GL₂(ℚₚ) and K = GL₂(ℤₚ). The spherical Hecke algebra consists of the compactly supported functions on G that are invariant under K on both sides, with convolution as product. The Satake isomorphism is an isomorphism of algebras from it onto the Laurent polynomials in α and β that do not change when α and β are swapped. In the unitary scaling, the function that is 1 on K diag(p,1) K and 0 elsewhere goes to √p(α + β), and the one for the coset of the scalar matrix p goes to αβ. For a form of weight k this pair is the classical pair divided by p<sup>(k−1)/2</sup> (our own).
 
@@ -4482,7 +4482,7 @@
 
 **Remember:** Map S<sub>k</sub>(Γ) ⊕ S̄<sub>k</sub>(Γ) to H¹<sub>par</sub>(Γ, V) via periods; its ℤ-lattice makes Hecke eigenvalues algebraic integers.
 
-*True by definition. Confidence: medium.* Rank \#1244. MSC 11F75 (Cohomology of arithmetic groups), 11F11, 11F25. arXiv math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition. Confidence: medium.* Rank \#5092. MSC 11F75 (Cohomology of arithmetic groups), 11F11, 11F25. arXiv math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let Γ be a subgroup of finite index in SL₂(ℤ), let k ≥ 2, and let V be the space of homogeneous polynomials of degree k − 2 in two variables X and Y, on which Γ acts by linear substitution. For a cusp form f of weight k, the map that sends γ to the integral of f(z)(zX + Y)<sup>k−2</sup>dz from a base point z₀ to γz₀ is a 1-cocycle of Γ with values in V. Its class lies in the parabolic cohomology H¹<sub>par</sub>(Γ, V), the classes that vanish on the stabilizer of each cusp. The Eichler–Shimura isomorphism says that these classes and their complex conjugates fill this group exactly once: S<sub>k</sub>(Γ) ⊕ (the complex conjugate of S<sub>k</sub>(Γ)) ≅ H¹<sub>par</sub>(Γ, V), compatibly with the Hecke operators.
 
@@ -4501,7 +4501,7 @@
 
 **Remember:** Integrating f(iy)yˢ dy/y turns f(−1/τ) = τᵏf(τ) directly into Λ(s) = iᵏΛ(k − s).
 
-*True by definition.* Rank \#1255. MSC 11F66 (Langlands L-functions; one variable Dirichlet series and functional equations). arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#170. MSC 11F66 (Langlands L-functions; one variable Dirichlet series and functional equations). arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Let f be a holomorphic cusp form of weight k for SL₂(ℤ), so f has modular symmetry and vanishes at infinity. Its Fourier coefficients a(n) define L(s) = ∑ a(n)/nˢ. Define Λ(s) by integrating f(iy)yˢ dy/y over y &gt; 0.
 
@@ -4519,7 +4519,7 @@
 
 **Remember:** Multiplying (1 − N(p)<sup>−s−n</sup>) over prime closed geodesics puts Laplacian eigenvalues λ = s(1−s) at its zeros.
 
-*True by definition.* Rank \#1262. MSC 11F72 (Spectral theory; trace formulas (e.g., that of Selberg)), 11M36, 37C35. arXiv math.NT, math.SP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#2976. MSC 11F72 (Spectral theory; trace formulas (e.g., that of Selberg)), 11M36, 37C35. arXiv math.NT, math.SP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a finite-area hyperbolic surface Γ∖ℍ, the Selberg zeta function is the Euler product Z\_Γ(s) = ∏<sub>p</sub> ∏<sub>n=0</sub><sup>∞</sup> (1 − N(p)<sup>−s−n</sup>) over primitive closed geodesics p of norm N(p) = exp(length(p)).
 
@@ -4537,7 +4537,7 @@
 
 **Remember:** Requiring constant term a₀ = 0 at every cusp makes Petersson integrals finite and Hecke self-adjoint.
 
-*Makes the theorem clean to state or prove.* Rank \#1658. MSC 11F11 (Holomorphic modular forms of integral weight), 11F25. arXiv math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#2844. MSC 11F11 (Holomorphic modular forms of integral weight), 11F25. arXiv math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A cusp form of weight k for the modular group is a modular form whose Fourier expansion ∑aₙqⁿ, with q = exp(2πiz), has a₀ = 0. So it vanishes at the cusp and decays like exp(−2π Im z) there.
 
@@ -4556,7 +4556,7 @@
 
 **Remember:** Writing weight-2 forms as sections of ω⊗² identifies cusp forms directly with 1-forms on X(Γ).
 
-*True by definition.* Rank \#1670. MSC 11F23 (Relations with algebraic geometry and topology), 11F11. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#5635. MSC 11F23 (Relations with algebraic geometry and topology), 11F11. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Fix full level N ≥ 3 over ℂ, and let ω be the Hodge line bundle on the compact modular curve. The fiber of ω at an elliptic curve is its line of invariant differentials. A weight two form is a section of ω⊗², and a cusp form is one that vanishes at every cusp, the points added to compactify the curve.
 
@@ -4572,7 +4572,7 @@
 
 **Remember:** Writing local Hecke eigenvalues via Satake parameters turns Ramanujan's bound into \|α<sub>p</sub>\| = 1.
 
-*Makes the theorem clean to state or prove.* Rank \#1677. MSC 11F70 (Representation-theoretic methods; automorphic representations over local and global fields), 11F30, 22E50. arXiv math.NT, math.RT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#1080. MSC 11F70 (Representation-theoretic methods; automorphic representations over local and global fields), 11F30, 22E50. arXiv math.NT, math.RT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Let K = GLₙ(ℤₚ). An irreducible representation of GLₙ(ℚₚ) is unramified if it has a nonzero K-fixed vector. Its Satake parameter is an invertible diagonal matrix diag(α₁, …, αₙ), up to reordering. The elementary symmetric functions of the αᵢ, times fixed powers of p, are the scalars by which the basic Hecke operators at p act on the K-fixed vectors. For a Hecke eigenform of weight k and character ε, at a prime p outside the level, the classical scaling takes the pair with α + β = a(p) and αβ = ε(p)pᵏ⁻¹ (our own).
 
@@ -4592,7 +4592,7 @@
 
 **Remember:** For ℓ ≠ p, Frobenius conjugation forces nilpotent monodromy N so open inertia acts unipotently.
 
-*Rules out counterexamples.* Rank \#1685. MSC 11F80 (Galois representations), 11S15, 11S20. arXiv math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#2607. MSC 11F80 (Galois representations), 11S15, 11S20. arXiv math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Let K be a field complete for a discrete valuation, with perfect residue field k of characteristic p, and let ℓ ≠ p be a prime. The inertia group I is the subgroup of G<sub>K</sub> = Gal(K̄/K) that acts trivially on the residue field of K̄. Its largest pro-ℓ quotient is isomorphic to ℤ<sub>ℓ</sub>; call the quotient map t : I → ℤ<sub>ℓ</sub>. A continuous representation ρ of G<sub>K</sub> on a finite-dimensional ℚ<sub>ℓ</sub>-vector space V has a monodromy operator if there is a nilpotent linear map N of V with ρ(g) = exp(t(g)N) for all g in an open subgroup of I. The pair of N and ρ with this factor removed is the Weil–Deligne representation of ρ.
 
@@ -4611,7 +4611,7 @@
 
 **Remember:** Defining modular forms as weight-k homogeneous lattice functions makes Eisenstein modularity instant.
 
-*True by definition.* Rank \#2227. MSC 11F11 (Holomorphic modular forms of integral weight). arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1480. MSC 11F11 (Holomorphic modular forms of integral weight). arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A lattice is the set of integer combinations of two real-linearly independent complex numbers. In the lattice definition, a weight k modular form is a function F on lattices with F(αΛ) = α⁻ᵏF(Λ) for every nonzero complex α. Also f(τ) = F(ℤ + ℤτ) must be holomorphic for Im τ &gt; 0 and bounded as Im τ → ∞.
 
@@ -4627,7 +4627,7 @@
 
 **Remember:** Fixing a(1) = 1 on a Hecke eigenform makes every Fourier coefficient a(n) equal its T<sub>n</sub> eigenvalue.
 
-*True by definition.* Rank \#2236. MSC 11F25 (Hecke-Petersson operators, differential operators (one variable)), 11F30. arXiv math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#4131. MSC 11F25 (Hecke-Petersson operators, differential operators (one variable)), 11F30. arXiv math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Let f be a cusp form of weight k for SL₂(ℤ) with Fourier coefficients a(n). It is a normalized Hecke eigenform if it is an eigenvector of every Hecke operator Tₘ and a(1) = 1.
 
@@ -4647,7 +4647,7 @@
 
 **Remember:** Convolving compactly supported bi-K-invariant functions turns K∖G/K double cosets into an associative Hecke algebra.
 
-*True by definition.* Rank \#2248. MSC 11F60 (Hecke-Petersson operators, differential operators (several variables)), 22E50. arXiv math.NT, math.RT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#6479. MSC 11F60 (Hecke-Petersson operators, differential operators (several variables)), 22E50. arXiv math.NT, math.RT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a locally compact unimodular group G and compact open subgroup K, the Hecke algebra H(G//K) is the space C<sub>c</sub><sup>∞</sup>(K∖G/K) of compactly supported bi-K-invariant functions under convolution (spanned by double-coset indicators).
 
@@ -4665,7 +4665,7 @@
 
 **Remember:** Defining Γ(N) as ker(SL₂(ℤ) → SL₂(ℤ/N)) turns its index directly into \|SL₂(ℤ/N)\|.
 
-*True by definition.* Rank \#2973. MSC 11F06 (Structure of modular groups and generalizations; arithmetic groups), 20H05, 20G30. arXiv math.NT, math.GR. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#2929. MSC 11F06 (Structure of modular groups and generalizations; arithmetic groups), 20H05, 20G30. arXiv math.NT, math.GR. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A subgroup Γ of SL₂(ℚ) is arithmetic if Γ ∩ SL₂(ℤ) has finite index in both Γ and SL₂(ℤ). The principal congruence subgroup Γ(N) is the kernel of reduction modulo N, the map SL₂(ℤ) → SL₂(ℤ/N). A congruence subgroup is a subgroup of SL₂(ℤ) that contains some Γ(N). An example is Γ₀(N), the matrices whose lower left entry is divisible by N. In adelic terms, let Ẑ be the product of the rings ℤₚ of p-adic integers over all primes p. Then the congruence subgroups are the groups SL₂(ℚ) ∩ K for the open subgroups K of SL₂(Ẑ). The same definitions work for the symplectic groups Sp<sub>2g</sub> and for other groups.
 
@@ -4683,7 +4683,7 @@
 
 **Remember:** Requiring ∫₀¹ f(x+iy) dx = 0 strips out Eisenstein spectrum so the Laplacian has discrete cuspidal spectrum.
 
-*Rules out counterexamples.* Rank \#2985. MSC 11F72 (Spectral theory; trace formulas (e.g., that of Selberg)), 58J50. arXiv math.SP, math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#4781. MSC 11F72 (Spectral theory; trace formulas (e.g., that of Selberg)), 58J50. arXiv math.SP, math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The modular surface is the upper half-plane modulo SL₂(ℤ). A square-integrable function f on it is cuspidal when ∫₀¹ f(x+iy) dx = 0 for almost every y &gt; 0. So its average over each horizontal circle is zero, and these circles shrink into the cusp, the thin end of the surface.
 
@@ -4701,7 +4701,7 @@
 
 **Remember:** Krull compactness of Gal(K̄/K) guarantees an invariant ℤ\_ℓ-lattice so every ρ(g) has integral traces.
 
-*Rules out counterexamples.* Rank \#2999. MSC 11F80 (Galois representations), 11R32. arXiv math.NT, math.RT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#6464. MSC 11F80 (Galois representations), 11R32. arXiv math.NT, math.RT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let G be the Galois group of a Galois extension of fields, for example G<sub>K</sub> = Gal(K̄/K). With the Krull topology, in which the subgroups that fix a finite extension are the open neighbourhoods of the identity, G is compact. An ℓ-adic representation of G is a continuous homomorphism ρ : G → GL(V), where V is a vector space of finite dimension n over the field ℚ<sub>ℓ</sub> of ℓ-adic numbers. Some authors also allow a finite extension of ℚ<sub>ℓ</sub>. A lattice in V is the ℤ<sub>ℓ</sub>-module spanned by a basis of V.
 
@@ -4719,7 +4719,7 @@
 
 **Remember:** Replacing ρ by its semisimplification lets Frobenius traces at unramified primes pin it down uniquely.
 
-*Rules out counterexamples.* Rank \#3013. MSC 11F80 (Galois representations), 11F11. arXiv math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#8060. MSC 11F80 (Galois representations), 11F11. arXiv math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The semisimplification of a finite-dimensional representation V is the direct sum of the successive quotients of a maximal chain of invariant subspaces of V. These quotients are irreducible, and up to isomorphism and order they do not depend on the chain.
 
@@ -4739,7 +4739,7 @@
 
 **Remember:** Define j(Λ) = 1728 g<sub>2</sub>³/(g<sub>2</sub>³ − 27 g<sub>3</sub>²) on lattices Λ; changing basis by SL₂(ℤ) keeps Λ unchanged, so j(γτ) = j(τ).
 
-*True by definition.* Rank \#3911. MSC 11F03 (Modular and automorphic functions), 14H52. arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8623. MSC 11F03 (Modular and automorphic functions), 14H52. arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Define j on lattices, the integer spans of two real-linearly independent complex numbers, by j = 1728g₂³/(g₂³ − 27g₃²). Here g₂ = 60∑λ⁻⁴ and g₃ = 140∑λ⁻⁶ over the nonzero lattice points λ. So j depends only on the set of lattice points and does not change when the lattice is scaled.
 
@@ -4755,7 +4755,7 @@
 
 **Remember:** Take the Petersson orthogonal complement of forms lifted from proper divisors of N; full Hecke operators diagonalize it.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#3922. MSC 11F11 (Holomorphic modular forms of integral weight), 11F25. arXiv math.NT. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples. Confidence: medium.* Rank \#8894. MSC 11F11 (Holomorphic modular forms of integral weight), 11F25. arXiv math.NT. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** Fix a weight k and a level N, with trivial character. The old subspace is spanned by the cusp forms g(dz), where g has level M properly dividing N and d divides N/M. The new subspace is its orthogonal complement among cusp forms of level N, for the Petersson inner product.
 
@@ -4773,7 +4773,7 @@
 
 **Remember:** Define L(s, f × g) = ∏<sub>p</sub> det(I − p<sup>−s</sup> A<sub>p</sub> ⊗ B<sub>p</sub>)<sup>−1</sup>; tensor eigenvalues turn ∑ a(n)b(n)n<sup>−s</sup> into an Euler product.
 
-*True by definition. Confidence: medium.* Rank \#3933. MSC 11F66 (Langlands L-functions; one variable Dirichlet series and functional equations), 11F30, 11F11. arXiv math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition. Confidence: medium.* Rank \#8462. MSC 11F66 (Langlands L-functions; one variable Dirichlet series and functional equations), 11F30, 11F11. arXiv math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let f and g be normalized Hecke eigenforms of weight k for SL₂(ℤ), with coefficients a(n) and b(n) and local matrices Aₚ = diag(α, β) and Bₚ = diag(γ, δ). Their Rankin–Selberg L-function is the product over the primes of 1/det(I − p⁻ˢ Aₚ ⊗ Bₚ). The 4 × 4 matrix Aₚ ⊗ Bₚ has the eigenvalues αγ, αδ, βγ, βδ.
 
@@ -4792,7 +4792,7 @@
 
 **Remember:** Reading the sign ε in Λ(s) = εΛ(1 − s) fixes whether the central vanishing order is even or odd.
 
-*True by definition.* Rank \#3950. MSC 11F66 (Langlands L-functions; one variable Dirichlet series and functional equations). arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#1058. MSC 11F66 (Langlands L-functions; one variable Dirichlet series and functional equations). arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For an automorphic L-function, completion multiplies the series by the exponential and gamma factors in its functional equation. In the self-dual case, the same completed function Λ occurs on both sides. Its root number is the sign ε in Λ(s) = εΛ(1−s).
 
@@ -4808,7 +4808,7 @@
 
 **Remember:** Defining modular symbols by cusp pairs {α, β} lets continued fractions span all of H₁ via cosets.
 
-*True by definition. Confidence: medium.* Rank \#3962. MSC 11F67 (Special values of automorphic L-series, periods of automorphic forms, cohomology, modular symbols), 11F75, 11A55. arXiv math.NT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition. Confidence: medium.* Rank \#8817. MSC 11F67 (Special values of automorphic L-series, periods of automorphic forms, cohomology, modular symbols), 11F75, 11A55. arXiv math.NT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A cusp is a rational number or ∞. Let Γ be a subgroup of finite index in SL₂(ℤ); the matrix with rows (a, b), (c, d) sends z to (az + b)/(cz + d). The modular symbols of weight 2 for Γ form the abelian group generated by symbols {α, β}, one for each pair of cusps, with the relations {α, β} + {β, γ} = {α, γ} and {gα, gβ} = {α, β} for g in Γ. For g in SL₂(ℤ), the Manin symbol of g is {g(0), g(∞)}. It depends only on the coset Γg.
 
@@ -4826,7 +4826,7 @@
 
 **Remember:** Restricting to congruence subgroups gives every positive Laplacian eigenvalue the uniform bound λ₁ ≥ 3/16.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#3978. MSC 11F72 (Spectral theory; trace formulas (e.g., that of Selberg)), 58J50. arXiv math.NT, math.SP. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#7221. MSC 11F72 (Spectral theory; trace formulas (e.g., that of Selberg)), 58J50. arXiv math.NT, math.SP. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** Call a subgroup of SL(2,ℤ) a congruence subgroup if it contains every matrix congruent to the identity modulo some positive integer. Each such subgroup acts on the upper half-plane by fractional linear transformations.
 
@@ -4844,7 +4844,7 @@
 
 **Remember:** Packaging one ρ\_ℓ per prime into a strictly compatible system makes Frobenius polynomials rational and ℓ-free.
 
-*Makes the theorem clean to state or prove.* Rank \#3993. MSC 11F80 (Galois representations), 11G10, 14K15. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#6040. MSC 11F80 (Galois representations), 11G10, 14K15. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Let K be a number field and G<sub>K</sub> = Gal(K̄/K). For each prime ℓ let ρ<sub>ℓ</sub> be a continuous representation of G<sub>K</sub> on a vector space of fixed dimension n over ℚ<sub>ℓ</sub>. Following Serre, the family (ρ<sub>ℓ</sub>) is strictly compatible if there is a finite set S of finite places of K with two properties. First, ρ<sub>ℓ</sub> is unramified at every place v outside S that does not divide ℓ: the inertia group at v acts trivially. Second, at such v the characteristic polynomial of an arithmetic Frobenius element (it acts as x ↦ x<sup>q</sup> on the residue field) has rational coefficients and does not depend on ℓ.
 
@@ -4863,7 +4863,7 @@
 
 **Remember:** Defining Φ<sub>n</sub>(X, Y) = 0 as the minimal relation of j(nτ) and j(τ) gives an integral curve parametrizing n-isogenies.
 
-*True by definition.* Rank \#4932. MSC 11F03 (Modular and automorphic functions), 11G05. arXiv math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#5495. MSC 11F03 (Modular and automorphic functions), 11G05. arXiv math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The n-th classical modular polynomial Φ<sub>n</sub>(X, Y) is the minimal polynomial of j(nτ) over ℂ(j(τ)), where j is the modular j-invariant. Its zero locus Φ<sub>n</sub>(x, y) = 0 is the plane model of the classical modular curve X₀(n).
 
@@ -4881,7 +4881,7 @@
 
 **Remember:** Defining cusps as Γ-orbits on ℙ¹(ℚ) makes SL₂(ℤ) have one cusp and Γ₀(p) have two.
 
-*True by definition.* Rank \#4943. MSC 11F06 (Structure of modular groups and generalizations; arithmetic groups), 14G35, 14M25. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#476. MSC 11F06 (Structure of modular groups and generalizations; arithmetic groups), 14G35, 14M25. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let Γ be a subgroup of finite index in SL₂(ℤ). It acts on the upper half-plane ℍ and on the rational projective line P¹(ℚ) = ℚ ∪ {∞} by τ ↦ (aτ + b)/(cτ + d). The cusps of Γ are the orbits of Γ on P¹(ℚ). The other way to define them is as the punctures of the Riemann surface Γ\\ℍ. The stabilizer of ∞ in Γ contains τ ↦ τ + w for a least w ≥ 1, the width of the cusp, and q = e<sup>2πiτ/w</sup> turns a neighbourhood {Im τ &gt; c} modulo this map into a punctured disc. The toroidal compactification fills the puncture by putting the torus ℂ<sup>×</sup> inside ℂ, the simplest toric variety. In higher dimension it fills a product of copies of ℂ<sup>×</sup> by a toric variety, chosen by a decomposition of a cone into smaller cones.
 
@@ -4900,7 +4900,7 @@
 
 **Remember:** Counting zeros by weight forces a weight-k SL₂(ℤ) form with a<sub>n</sub> = 0 for n ≤ k/12 to vanish.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#4954. MSC 11F30 (Fourier coefficients of automorphic forms), 11F11, 11F33. arXiv math.NT. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#3503. MSC 11F30 (Fourier coefficients of automorphic forms), 11F11, 11F33. arXiv math.NT. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A modular form f for SL<sub>2</sub>(ℤ) satisfies f(z + 1) = f(z), so it has an expansion f = a<sub>0</sub> + a<sub>1</sub> q + a<sub>2</sub> q<sup>2</sup> + ⋯ with q = exp(2πiz). The number a<sub>n</sub> is the nth Fourier coefficient of f. It is the coordinate of f along q<sup>n</sup>, so the coordinate of q<sup>3</sup> is a<sub>3</sub>. The constant term a<sub>0</sub> is zero exactly for cusp forms. For a normalized Hecke eigenform, a<sub>3</sub> is also the T<sub>3</sub> eigenvalue.
 
@@ -4919,7 +4919,7 @@
 
 **Remember:** The Hasse invariant (Frobenius on H¹(E, 𝒪)) has q-expansion 1 mod p, shifting modular weights by p − 1.
 
-*True by definition.* Rank \#4971. MSC 11F33 (Congruences for modular and p-adic modular forms), 11G20. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8994. MSC 11F33 (Congruences for modular and p-adic modular forms), 11G20. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For an elliptic curve E over a field of characteristic p, the Hasse invariant A(E, ω) is the scalar by which absolute Frobenius acts on H¹(E, 𝒪<sub>E</sub>) (the 1×1 Hasse–Witt matrix). As a Katz modular form modulo p, it has weight p − 1 and q-expansion 1.
 
@@ -4937,7 +4937,7 @@
 
 **Remember:** Requiring GL₂⁺(𝒪<sub>F</sub>) modularity on ℍ<sup>m</sup> across all real embeddings of F forces automatic holomorphy at cusps for m ≥ 2.
 
-*Makes the theorem clean to state or prove.* Rank \#4980. MSC 11F41 (Automorphic forms on GL(2); Hilbert and Hilbert-Siegel modular groups and their modular and automorphic forms; Hilbert modular surfaces). arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#8730. MSC 11F41 (Automorphic forms on GL(2); Hilbert and Hilbert-Siegel modular groups and their modular and automorphic forms; Hilbert modular surfaces). arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a totally real number field F of degree m with real embeddings σ₁, …, σ<sub>m</sub>, a Hilbert modular form of weight (k₁, …, k<sub>m</sub>) is a holomorphic function on ℍ<sup>m</sup> transforming by ∏(c<sub>i</sub> z<sub>i</sub> + d<sub>i</sub>)<sup>k<sub>i</sub></sup> under GL₂⁺(𝒪<sub>F</sub>) embedded via (σ₁, …, σ<sub>m</sub>).
 
@@ -4955,7 +4955,7 @@
 
 **Remember:** A Hauptmodul is a modular function generating the field of a genus-zero quotient, making all others rational in it.
 
-*True by definition.* Rank \#6030. MSC 11F03 (Modular and automorphic functions), 11F22. arXiv math.NT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#8783. MSC 11F03 (Modular and automorphic functions), 11F22. arXiv math.NT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** For a discrete subgroup Γ of SL₂(ℝ) whose compactified quotient Γ∖ℍ\* has genus zero, a Hauptmodul is a modular function that generates the field of meromorphic functions on Γ∖ℍ\* (equivalently, gives an isomorphism Γ∖ℍ\* → ℙ¹(ℂ)), usually normalized as q⁻¹ + O(q) at infinity.
 
@@ -4973,7 +4973,7 @@
 
 **Remember:** Summing sawtooth products ((r/k))((hr/k)) isolates the phase of η((aτ+b)/(cτ+d)) and obeys Dedekind reciprocity.
 
-*True by definition.* Rank \#6043. MSC 11F20 (Dedekind eta function, Dedekind sums), 11L03. arXiv math.NT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#8520. MSC 11F20 (Dedekind eta function, Dedekind sums), 11L03. arXiv math.NT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For coprime integers h and k &gt; 0, the Dedekind sum is s(h, k) = ∑<sub>r=1</sub><sup>k−1</sup> ((r/k))((hr/k)), where ((x)) = x − ⌊x⌋ − ½ for non-integer x and 0 for integer x.
 
@@ -4991,7 +4991,7 @@
 
 **Remember:** Embedding a totally real field F via all n real places makes SL₂(𝒪<sub>F</sub>) act properly on ℍ<sup>n</sup>.
 
-*True by definition. Confidence: medium.* Rank \#6056. MSC 11F41 (Automorphic forms on GL(2); Hilbert and Hilbert-Siegel modular groups and their modular and automorphic forms; Hilbert modular surfaces), 14G35, 22E40. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition. Confidence: medium.* Rank \#7888. MSC 11F41 (Automorphic forms on GL(2); Hilbert and Hilbert-Siegel modular groups and their modular and automorphic forms; Hilbert modular surfaces), 14G35, 22E40. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Let F be a totally real number field of degree n. This means that F has n embeddings σ₁, …, σ<sub>n</sub> into ℂ and that all of them have real image. Let O<sub>F</sub> be its ring of integers. The restriction of scalars G = Res<sub>F/ℚ</sub>GL₂ is the algebraic group over ℚ with G(R) = GL₂(F ⊗ R) for every ℚ-algebra R. So G(ℚ) is GL₂(F), and G(ℝ) is a product of n copies of GL₂(ℝ), one for each embedding, because F ⊗ ℝ is ℝ<sup>n</sup>. The group SL₂(O<sub>F</sub>) acts on the product ℍ<sup>n</sup> of n upper half-planes: a matrix acts on coordinate number k after σ<sub>k</sub> is applied to its entries. The Hilbert modular variety is the quotient SL₂(O<sub>F</sub>)\\ℍ<sup>n</sup>. Up to a finite covering, it is a component of a Shimura variety of G.
 
@@ -5009,7 +5009,7 @@
 
 **Remember:** Sending the last diagonal entry of Z to i∞ maps degree-g Siegel forms to degree-(g−1) forms, with kernel the cusp forms.
 
-*True by definition.* Rank \#6075. MSC 11F46 (Siegel modular groups; Siegel and Hilbert-Siegel modular and automorphic forms). arXiv math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#10693. MSC 11F46 (Siegel modular groups; Siegel and Hilbert-Siegel modular and automorphic forms). arXiv math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a degree-g Siegel modular form F(Z) on the Siegel upper half-space ℍ<sub>g</sub>, the Siegel operator Φ sends F to the degree-(g − 1) form (ΦF)(Z′) = lim<sub>t→∞</sub> F(diag(Z′, it)). A Siegel modular form is a cusp form if ΦF = 0 (at all cusps).
 
@@ -5027,7 +5027,7 @@
 
 **Remember:** Requiring j(gh, x) = j(g, hx)j(h, x) makes automorphic forms match sections of a quotient line bundle.
 
-*True by definition.* Rank \#7002. MSC 11F12 (Automorphic forms, one variable), 11F11. arXiv math.NT, math.CV. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#10256. MSC 11F12 (Automorphic forms, one variable), 11F11. arXiv math.NT, math.CV. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For a group G acting on a complex manifold X, a factor of automorphy is a nonvanishing holomorphic function j<sub>g</sub>(x) satisfying the 1-cocycle law j<sub>gh</sub>(x) = j<sub>g</sub>(hx)j<sub>h</sub>(x). An automorphic form for j satisfies f(gx) = j<sub>g</sub>(x)f(x) for all g ∈ G.
 
@@ -5045,7 +5045,7 @@
 
 **Remember:** Averaging e(nτ) over SL₂(ℤ) cosets makes ⟨f, P<sub>n</sub>⟩ extract the n-th Fourier coefficient of f.
 
-*True by definition. Confidence: medium.* Rank \#7019. MSC 11F30 (Fourier coefficients of automorphic forms), 11F11. arXiv math.NT. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition. Confidence: medium.* Rank \#12360. MSC 11F30 (Fourier coefficients of automorphic forms), 11F11. arXiv math.NT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** For even k &gt; 2 and integer n ≥ 1, the nth Poincaré series sums the weight k transforms of exp(2πinτ). Take one transform per left coset of the stabilizer of infinity in SL₂(ℤ). The Petersson integral pairs forms f and g by integrating f ḡ yᵏ dx dy/y² over a fundamental domain, without dividing by its area.
 
@@ -5061,7 +5061,7 @@
 
 **Remember:** Pairing γ ∈ SL₂(ℝ) with a square root of cτ+d turns half-integral weight transforms into a group action.
 
-*True by definition. Confidence: medium.* Rank \#7030. MSC 11F37 (Forms of half-integer weight; nonholomorphic modular forms), 11F27. arXiv math.NT, math.RT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition. Confidence: medium.* Rank \#10293. MSC 11F37 (Forms of half-integer weight; nonholomorphic modular forms), 11F27. arXiv math.NT, math.RT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The metaplectic cover consists of pairs (γ,φ) with γ ∈ SL₂(ℝ) and φ holomorphic on the upper half-plane. For bottom row (c,d) of γ, require φ(τ)² = cτ+d everywhere. The product with (δ,ψ) is (γδ, τ ↦ φ(δτ)ψ(τ)).
 
@@ -5077,7 +5077,7 @@
 
 **Remember:** Defining ⟨d⟩ via Γ₀(N)/Γ₁(N) ≅ (ℤ/N)× splits M<sub>k</sub>(Γ₁(N)) cleanly into nebentypus eigenspaces.
 
-*True by definition. Confidence: medium.* Rank \#8008. MSC 11F11 (Holomorphic modular forms of integral weight), 11F25, 20C15. arXiv math.NT, math.RT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition. Confidence: medium.* Rank \#9786. MSC 11F11 (Holomorphic modular forms of integral weight), 11F25, 20C15. arXiv math.NT, math.RT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Let Γ<sub>0</sub>(N) be the matrices in SL<sub>2</sub>(ℤ) with rows (a,b), (c,δ) and c divisible by N, and Γ<sub>1</sub>(N) those that also have a and δ congruent to 1 modulo N. For a unit d modulo N, choose such a matrix γ in Γ<sub>0</sub>(N) with δ congruent to d. The diamond operator ⟨d⟩ sends a weight k form f for Γ<sub>1</sub>(N) to (cz+δ)<sup>−k</sup>f(γz). It is a symmetry of the space of forms for Γ<sub>1</sub>(N). A form has character χ if ⟨d⟩ acts on it by the scalar χ(d) for every d.
 
@@ -5095,7 +5095,7 @@
 
 **Remember:** Adding k/(2iy) to ∂/∂z cancels modular anomalies, raising weight by 2 while keeping almost holomorphicity.
 
-*True by definition.* Rank \#8022. MSC 11F60 (Hecke-Petersson operators, differential operators (several variables)), 11F25, 11F37. arXiv math.NT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#12167. MSC 11F60 (Hecke-Petersson operators, differential operators (several variables)), 11F25, 11F37. arXiv math.NT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** On smooth functions of weight k on ℍ, the Maass–Shimura raising operator is δ<sub>k</sub> f(z) = (1/(2πi))(∂/∂z + k/(2iy)) f(z), where y = Im(z). Its several-variable analogues act covariantly on Hilbert and Siegel modular forms.
 
@@ -5113,7 +5113,7 @@
 
 **Remember:** Allowing polynomial (cτ+d)⁻¹ error terms closes modular forms cleanly under d/dτ.
 
-*Makes the theorem clean to state or prove.* Rank \#9707. MSC 11F25 (Hecke-Petersson operators, differential operators (one variable)), 11F37. arXiv math.NT. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#10999. MSC 11F25 (Hecke-Petersson operators, differential operators (one variable)), 11F37. arXiv math.NT. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A weight k quasimodular form for SL₂(ℤ) is a holomorphic function f that transforms like a modular form up to a polynomial correction. Precisely, there is a polynomial Pτ(X) with constant term f(τ) and coefficients holomorphic on the upper half-plane and at infinity. For every γ in SL₂(ℤ) with bottom row (c,d), (cτ+d)⁻ᵏf(γτ) = Pτ(c/(cτ+d)) (our own).
 
@@ -5133,7 +5133,7 @@
 
 **Remember:** Alternating binomial sums of derivatives cancel (cτ+d)⁻¹ anomalies so \[f, g\]<sub>n</sub> is modular of weight k + l + 2n.
 
-*True by definition.* Rank \#9723. MSC 11F25 (Hecke-Petersson operators, differential operators (one variable)), 11F11. arXiv math.NT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#11344. MSC 11F25 (Hecke-Petersson operators, differential operators (one variable)), 11F11. arXiv math.NT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For modular forms f of weight k and g of weight l and integer n ≥ 0, the n-th Rankin–Cohen bracket \[f, g\]<sub>n</sub> is the bilinear combination ∑<sub>r+s=n</sub> (−1)<sup>r</sup> C(k+n−1, s) C(l+n−1, r) f<sup>(r)</sup> g<sup>(s)</sup>.
 
@@ -5151,7 +5151,7 @@
 
 **Remember:** Sending an N-isogeny φ on Y₀(N) to its dual φ̂ makes the Fricke correspondence W<sub>N</sub> an involution.
 
-*True by definition.* Rank \#9729. MSC 11F32 (Modular correspondences, etc.), 14G35. arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#8689. MSC 11F32 (Modular correspondences, etc.), 14G35. arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Over ℂ, a point of Y₀(N) represents an elliptic curve and a quotient map φ with cyclic kernel of order N. Its dual is the reverse map whose composite with φ multiplies points by N. Define the Fricke map by sending φ to its dual.
 
@@ -5171,7 +5171,7 @@
 
 **Remember:** Set Z(C, t) = exp(∑ N<sub>m</sub> t<sup>m</sup>/m); rationality with 2g inverse roots of size √q immediately gives the Hasse–Weil bound.
 
-*Makes the theorem clean to state or prove.* Rank \#176. MSC 11G20 (Curves over finite and local fields), 14G15, 14G10. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#1389. MSC 11G20 (Curves over finite and local fields), 14G15, 14G10. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Let C be a smooth projective curve over the finite field 𝔽<sub>q</sub> that stays irreducible over an algebraic closure. Let g be its genus, the dimension of the space of regular differential forms on C. Let Nₘ be the number of points of C with coordinates in the field with qᵐ elements. The zeta function of C is the power series Z(C, t) = exp(∑ Nₘtᵐ/m), summed over m ≥ 1.
 
@@ -5189,7 +5189,7 @@
 
 **Remember:** Pair a quadratic height with finite E(K)/2E(K); halving descends points into a finite ball, giving finite rank.
 
-*True by definition. Confidence: medium.* Rank \#242. MSC 11G05 (Elliptic curves over global fields), 14G05, 11G50. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition. Confidence: medium.* Rank \#744. MSC 11G05 (Elliptic curves over global fields), 14G05, 11G50. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let E be an elliptic curve over a number field K, for example y² = x³ + ax + b with a and b in K and 4a³ + 27b² ≠ 0. Its Mordell–Weil group E(K) is the set of points with coordinates in K and the point at infinity, with the group law in which three points on a line add to zero. By the Mordell–Weil theorem E(K) ≅ ℤ<sup>r</sup> ⊕ T with T finite, and r is the rank. Over ℚ, y² = x³ − x has four points and rank 0, and y² = x³ − 2 has an infinite cyclic group, generated by (3, 5), and rank 1.
 
@@ -5207,7 +5207,7 @@
 
 **Remember:** Count regular 1-forms for genus g: g = 0 is ℙ¹ or empty, g = 1 is Mordell–Weil, g ≥ 2 is finite (Faltings).
 
-*Makes the theorem clean to state or prove.* Rank \#321. MSC 11G30 (Curves of arbitrary genus or genus ≠ 1 over global fields), 14G05, 14H25. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove.* Rank \#2042. MSC 11G30 (Curves of arbitrary genus or genus ≠ 1 over global fields), 14G05, 14H25. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Here a curve over a field K is a smooth projective scheme of dimension 1 over K that is geometrically integral: it stays irreducible and without nilpotent functions over an algebraic closure of K. The genus g of a curve C is the dimension of the K-vector space of regular differential forms on C. The genus does not change when K is extended. When K lies in ℂ, it is the number of handles of the compact surface C(ℂ). A smooth plane curve of degree d has genus (d − 1)(d − 2)/2.
 
@@ -5225,7 +5225,7 @@
 
 **Remember:** Defining Z(X, t) = exp(∑ \#X(𝔽<sub>qⁿ</sub>) tⁿ/n) turns point counts into a rational function of Frobenius eigenvalues.
 
-*True by definition.* Rank \#325. MSC 11G25 (Varieties over finite and local fields), 14G10, 14F20. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#942. MSC 11G25 (Varieties over finite and local fields), 14G10, 14F20. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a smooth projective variety X of dimension d over 𝔽<sub>q</sub>, its local zeta function is Z(X, t) = exp(∑<sub>n≥1</sub> \#X(𝔽<sub>qⁿ</sub>) tⁿ/n).
 
@@ -5243,7 +5243,7 @@
 
 **Remember:** Take T\_ℓ A = lim A\[ℓ<sup>n</sup>\] (rank 2 dim A over ℤ\_ℓ); Hom(A, B) embeds into Galois maps, bounding its rank.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#424. MSC 11G10 (Abelian varieties of dimension &gt; 1), 14K05, 14K15. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#1256. MSC 11G10 (Abelian varieties of dimension &gt; 1), 14K05, 14K15. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let A be an abelian variety of dimension g over a field k (a proper, geometrically integral group scheme over k), and let ℓ be a prime different from the characteristic p of k. Let A\[ℓⁿ\] be the group of points of A, over a separable closure of k, that ℓⁿ kills. The Tate module T<sub>ℓ</sub>A is the inverse limit of the groups A\[ℓⁿ\] under multiplication by ℓ. It is a free ℤ<sub>ℓ</sub>-module of rank 2g, and the Galois group of k acts on it. A homomorphism f : A → B gives a ℤ<sub>ℓ</sub>-linear map T<sub>ℓ</sub>f from T<sub>ℓ</sub>A to T<sub>ℓ</sub>B.
 
@@ -5261,7 +5261,7 @@
 
 **Remember:** Defining analytic rank as ord<sub>s=1</sub> L(E, s) predicts Mordell–Weil rank directly from mod-p point counts.
 
-*Makes the theorem clean to state or prove.* Rank \#427. MSC 11G40 (L-functions of varieties over global fields; Birch-Swinnerton-Dyer conjecture), 11G05. arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#654. MSC 11G40 (L-functions of varieties over global fields; Birch-Swinnerton-Dyer conjecture), 11G05. arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For an elliptic curve E over ℚ (or a number field K) whose Hasse–Weil L-function L(E, s) continues analytically to s = 1, the analytic rank of E is the order of vanishing ord<sub>s=1</sub> L(E, s).
 
@@ -5279,7 +5279,7 @@
 
 **Remember:** Defining newforms orthogonal to oldforms makes every elliptic curve over ℚ match a weight-2 newform of level N.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#547. MSC 11G05 (Elliptic curves over global fields), 11F11. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#638. MSC 11G05 (Elliptic curves over global fields), 11F11. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A normalized newform of level N is a cusp form for Γ₀(N) that is an eigenform of all Hecke operators, with first coefficient one. It must not come from a lower level: it is Petersson orthogonal to all forms lifted from proper divisors of N (our own).
 
@@ -5298,7 +5298,7 @@
 
 **Remember:** Defining T<sub>p</sub> as a correspondence of p-isogenies makes T<sub>p</sub> ≡ Frob + Frob<sup>t</sup> mod p on X₀(N) clean to state.
 
-*Makes the theorem clean to state or prove.* Rank \#929. MSC 11G18 (Arithmetic aspects of modular and Shimura varieties), 11F25, 14D24. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#3614. MSC 11G18 (Arithmetic aspects of modular and Shimura varieties), 11F25, 14D24. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A correspondence between two spaces is a third space with a map to each, like the list of edges of a graph with a start and an end on each edge. The Hecke correspondence at a point x is the space of pairs E′ ⊂ E of bundles that differ by an allowed modification at x, with its maps to E and to E′. On the modular curve X<sub>0</sub>(N), the Hecke correspondence T<sub>p</sub> is the same idea for lattices in the plane: its points are pairs of elliptic curves joined by a map of degree p that respects the level structure.
 
@@ -5316,7 +5316,7 @@
 
 **Remember:** Defining H(α) via Mahler measure bounds coefficients so only finitely many α have bounded degree and height.
 
-*True by definition.* Rank \#934. MSC 11G50 (Heights), 11R06, 11R04. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#3551. MSC 11G50 (Heights), 11R06, 11R04. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The height of a rational number a/b in lowest terms is H(a/b) = max(\|a\|, \|b\|). For an algebraic number α, write its minimal polynomial with coprime integer coefficients as c(x − α₁)⋯(x − α<sub>d</sub>). The height of α is H(α) = (\|c\|·∏max(1, \|αᵢ\|))<sup>1/d</sup>. For a/b the polynomial is bx − a, and the two definitions agree. The height of a point of projective space with coprime integer coordinates is the largest absolute value of a coordinate. A set of algebraic numbers has the Northcott property when, for every B, it has only finitely many elements of height at most B.
 
@@ -5334,7 +5334,7 @@
 
 **Remember:** Define ĥ(P) = lim h(2<sup>n</sup> P)/4<sup>n</sup> on an elliptic curve; averaging kills bounded error so ĥ(2P) = 4ĥ(P) and ĥ = 0 iff torsion.
 
-*True by definition.* Rank \#1272. MSC 11G50 (Heights), 11G05, 11J95. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#3773. MSC 11G50 (Heights), 11G05, 11J95. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** On an elliptic curve over a number field, let h(P) be the logarithmic height of the x-coordinate of P, with h(O) = 0. The canonical height is ĥ(P) = lim h(2ⁿP)/4ⁿ.
 
@@ -5353,7 +5353,7 @@
 
 **Remember:** Requiring unit discriminant outside a finite set S yields Shafarevich's finiteness of elliptic curves.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#1285. MSC 11G05 (Elliptic curves over global fields), 14H52, 11G10. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#3532. MSC 11G05 (Elliptic curves over global fields), 14H52, 11G10. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Let K be a number field and S a finite set of places of K that contains the archimedean places. An elliptic curve E over K has good reduction at a finite place v if E has a Weierstrass equation y² + a₁xy + a₃y = x³ + a₂x² + a₄x + a₆ with coefficients in the valuation ring of v and with discriminant Δ a unit there. The curve E has good reduction outside S if it has good reduction at every place not in S. Every elliptic curve over K has good reduction outside some finite S, because one equation has only finitely many places in its denominators and in Δ.
 
@@ -5372,7 +5372,7 @@
 
 **Remember:** Testing whether inertia acts trivially on T\_ℓ(E) (ℓ ≠ p) characterizes good reduction purely via Galois.
 
-*True by definition.* Rank \#1294. MSC 11G07 (Elliptic curves over local fields), 11F80, 14K15. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#3389. MSC 11G07 (Elliptic curves over local fields), 11F80, 14K15. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Let R be a complete discrete valuation ring with fraction field K and perfect residue field of characteristic p, and let K̄ be a separable closure of K. The inertia group I is the subgroup of the Galois group of K̄ over K that acts trivially on the residue field of K̄. Let E be an elliptic curve over K and ℓ ≠ p a prime. The Tate module T<sub>ℓ</sub>(E) is the inverse limit of the groups of points of order dividing ℓⁿ, a free ℤ<sub>ℓ</sub>-module of rank 2 with a Galois action. E has good reduction if it has a Weierstrass equation over R with unit discriminant. It has potential good reduction if it has good reduction over the valuation ring of some finite extension of K.
 
@@ -5391,7 +5391,7 @@
 
 **Remember:** Requiring \|σ(π)\| = √q for every complex embedding lets Weil q-numbers index 𝔽<sub>q</sub>-isogeny classes (Honda–Tate).
 
-*True by definition. Confidence: medium.* Rank \#1305. MSC 11G25 (Varieties over finite and local fields), 14K02, 11G20. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition. Confidence: medium.* Rank \#4417. MSC 11G25 (Varieties over finite and local fields), 14K02, 11G20. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Let q be a power of a prime p. A Weil q-number is an algebraic integer π such that every embedding of the field ℚ(π) into the complex numbers sends π to a number of absolute value √q. Two Weil q-numbers are conjugate if they have the same minimal polynomial over ℚ. An abelian variety is simple if it contains no smaller abelian variety other than a point. An isogeny is a surjective homomorphism with finite kernel. The map that raises coordinates to the qth power is an endomorphism π<sub>A</sub> of an abelian variety A over 𝔽<sub>q</sub>, and for a simple A it is a Weil q-number. The Honda–Tate theorem says that the rule that sends A to π<sub>A</sub> is a bijection from the simple abelian varieties over 𝔽<sub>q</sub> up to isogeny to the Weil q-numbers up to conjugacy.
 
@@ -5411,7 +5411,7 @@
 
 **Remember:** Sending P ↦ \[P − P₀\] embeds a curve C into its abelian group J(C), translating curve points into group arithmetic.
 
-*True by definition.* Rank \#1697. MSC 11G30 (Curves of arbitrary genus or genus ≠ 1 over global fields), 14H40. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#1038. MSC 11G30 (Curves of arbitrary genus or genus ≠ 1 over global fields), 14H40. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Given a smooth projective curve C of genus g ≥ 1 with a rational base point P₀, the Abel–Jacobi map sends P ∈ C to the degree-zero divisor class \[P − P₀\] in the Jacobian variety J(C) = Pic⁰(C).
 
@@ -5429,7 +5429,7 @@
 
 **Remember:** Requiring E and E/C to share the same CM order O forces a Heegner point to live over the ring class field.
 
-*True by definition.* Rank \#2265. MSC 11G05 (Elliptic curves over global fields), 11G15, 14G35. arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#4712. MSC 11G05 (Elliptic curves over global fields), 11G15, 14G35. arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let N ≥ 1. Away from the cusps, the points of the modular curve X₀(N) are pairs (E, C) up to isomorphism, where E is an elliptic curve and C is a cyclic subgroup of E of order N. In Birch's definition, (E, C) is a Heegner point if E and the quotient curve E/C both have complex multiplication by the same order O of an imaginary quadratic field K, that is, both have endomorphism ring O. Equivalently, (E, C) is isomorphic to (ℂ/𝔞, 𝔫⁻¹𝔞/𝔞), where 𝔞 and 𝔫 are proper O-ideals (ideals whose ring of multipliers is exactly O), 𝔞 fractional and 𝔫 with O/𝔫 cyclic of order N.
 
@@ -5448,7 +5448,7 @@
 
 **Remember:** A cover X → ℙ¹ ramified only at {0, 1, ∞} exists iff X is defined over ℚ̄, encoding Gal(ℚ̄/ℚ) via dessins.
 
-*Makes the theorem clean to state or prove.* Rank \#2276. MSC 11G32 (Arithmetic aspects of dessins d'enfants, Bely? theory), 14H57. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#5316. MSC 11G32 (Arithmetic aspects of dessins d'enfants, Bely? theory), 14H57. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A Belyĭ function on a smooth projective complex curve X is a nonconstant holomorphic map f : X → ℙ¹(ℂ) whose critical values all lie in {0, 1, ∞}.
 
@@ -5466,7 +5466,7 @@
 
 **Remember:** Measuring height via basepoint-free sections of a line bundle makes h<sub>f\*L</sub> = h<sub>L</sub> ∘ f up to O(1).
 
-*True by definition. Confidence: medium.* Rank \#2287. MSC 11G50 (Heights), 14G40. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Close Under Key Operations.
+*True by definition. Confidence: medium.* Rank \#6623. MSC 11G50 (Heights), 14G40. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** Let L be a line bundle on a projective variety over a number field, with sections s₀, …, sₙ that have no common zero. The Weil height of L at a point P is the projective height of the point (s₀(P) : … : sₙ(P)). It is defined up to a bounded function, and for a difference of two very ample bundles it is the difference of heights (our own).
 
@@ -5484,7 +5484,7 @@
 
 **Remember:** Requiring irreducibility over 𝔽̄<sub>q</sub> excludes empty factorings so \#X(𝔽<sub>q</sub>) ≈ q<sup>d</sup> by Lang–Weil.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#3027. MSC 11G25 (Varieties over finite and local fields), 14G15, 14G05. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Rules out counterexamples. Confidence: medium.* Rank \#4116. MSC 11G25 (Varieties over finite and local fields), 14G15, 14G05. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** Let 𝔽<sub>q</sub> be a finite field with q elements. Let X be a variety over 𝔽<sub>q</sub>, here a closed subscheme of the projective space ℙⁿ over 𝔽<sub>q</sub>. It is geometrically irreducible if it stays irreducible over an algebraic closure of 𝔽<sub>q</sub>. Its dimension d and its degree D are measured over the algebraic closure: D is the number of points in which a general linear subspace of codimension d meets X. The set X(𝔽<sub>q</sub>) holds the points of X with coordinates in 𝔽<sub>q</sub>.
 
@@ -5503,7 +5503,7 @@
 
 **Remember:** Defining local L-factors via Frobenius on (T\_ℓA)ᴵ lets the Weil bound give Euler-product convergence for Re(s) &gt; 3/2.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#3036. MSC 11G40 (L-functions of varieties over global fields; Birch-Swinnerton-Dyer conjecture), 11G10, 14G10. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#3654. MSC 11G40 (L-functions of varieties over global fields; Birch-Swinnerton-Dyer conjecture), 11G10, 14G10. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Let A be an abelian variety (a connected projective group variety) of dimension g over a number field K, v a finite place with residue field of q elements, and ℓ a prime that v does not divide. Let T<sub>ℓ</sub>A be the Tate module, the inverse limit of the groups of points over K̄ killed by ℓⁿ, and H = Hom(T<sub>ℓ</sub>A, ℚ<sub>ℓ</sub>) its dual. Let H(v) be the part of H fixed by an inertia group at v. Let F be a geometric Frobenius: the inverse of an element of the decomposition group that acts on the residue field as x ↦ x<sup>q</sup>. The local factor is L<sub>v</sub>(A, s) = 1/det(1 − q<sup>−s</sup>F) on H(v). The L-function L(A, s) is the product of the local factors.
 
@@ -5522,7 +5522,7 @@
 
 **Remember:** Keep classes in H¹(K, E\[n\]) trivial in H¹(K<sub>v</sub>, E) at every place v; finiteness bounds rank via Sel<sub>n</sub> → Ш\[n\].
 
-*True by definition. Confidence: medium.* Rank \#4007. MSC 11G05 (Elliptic curves over global fields), 11R34. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition. Confidence: medium.* Rank \#7159. MSC 11G05 (Elliptic curves over global fields), 11R34. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For an elliptic curve E over a number field K, let E\[n\] be its points killed by n and H¹ Galois cohomology. The n-Selmer group of E is the set of classes in H¹(K, E\[n\]) that become zero in H¹(Kᵥ, E) at every place v (our own). So it keeps the classes whose torsors have a point over every completion Kᵥ (our own).
 
@@ -5540,7 +5540,7 @@
 
 **Remember:** Summing 1/\|Aut(E)\| over supersingular elliptic curves over 𝔽̄<sub>p</sub> yields the exact Eichler–Deuring mass (p−1)/24.
 
-*True by definition.* Rank \#4017. MSC 11G20 (Curves over finite and local fields), 14H52, 11R52. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#7581. MSC 11G20 (Curves over finite and local fields), 14H52, 11R52. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The mass of a finite set of objects is the sum of 1/\|Aut(x)\| over its isomorphism classes, where Aut(x) is the group of automorphisms of x. An object with many symmetries counts for less. For an elliptic curve the automorphisms are the isomorphisms from the curve to itself that fix the origin. Every curve has at least the two automorphisms P ↦ P and P ↦ −P. The j-invariant is the number that classifies elliptic curves up to isomorphism over the algebraic closure. For p ≥ 5 only the curves with j = 0 and j = 1728 have more automorphisms, 6 and 4. In characteristic 3 the curve with j = 0 has 12, and in characteristic 2 it has 24. An elliptic curve in characteristic p is supersingular if it has no point of order p. The Eichler–Deuring mass is the mass of the supersingular elliptic curves over the algebraic closure of 𝔽ₚ.
 
@@ -5559,7 +5559,7 @@
 
 **Remember:** Match imaginary quadratic ideal classes 𝔞 to curves ℂ/𝔞 with End = O<sub>K</sub>; finite count makes j(𝔞) algebraic and generates H<sub>K</sub>.
 
-*True by definition.* Rank \#4994. MSC 11G15 (Complex multiplication and moduli of abelian varieties), 11R37, 11R29. arXiv math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#4272. MSC 11G15 (Complex multiplication and moduli of abelian varieties), 11R37, 11R29. arXiv math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let K be an imaginary quadratic field with ring of integers O<sub>K</sub> and class number h. Each nonzero fractional ideal 𝔞 of O<sub>K</sub> is a lattice in ℂ, and ℂ/𝔞 is an elliptic curve whose endomorphism ring is O<sub>K</sub>. Every elliptic curve with endomorphism ring O<sub>K</sub> arises this way, and two ideals give isomorphic curves exactly when they lie in the same ideal class. So there are exactly h such curves up to isomorphism, and their j-invariants j(𝔞) are h different complex numbers.
 
@@ -5577,7 +5577,7 @@
 
 **Remember:** Naming the minimal regular special fibre by Kodaira symbols lets v(Δ) and v(j) classify reduction for p ≥ 5.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#5005. MSC 11G07 (Elliptic curves over local fields), 14J27, 14D06. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#8209. MSC 11G07 (Elliptic curves over local fields), 14J27, 14D06. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Let R be a complete discrete valuation ring with fraction field K, valuation v and perfect residue field k of characteristic p. Let E be an elliptic curve over K. Its minimal regular model 𝒞 is a proper flat scheme over R with generic fibre E. It is regular (every local ring is a regular local ring), and no component of its special fibre can be contracted to a regular point. The Kodaira symbol of E names the special fibre of 𝒞 over the algebraic closure of k. I₀ is a smooth curve of genus 1. I₁ is a cubic with a node, and Iₙ for n ≥ 2 is a cycle of n projective lines. II is a cubic with a cusp, III is two projective lines tangent at one point, and IV is three projective lines through one point. I₀\*, Iₙ\*, IV\*, III\* and II\* are trees of projective lines, some with multiplicity above 1.
 
@@ -5596,7 +5596,7 @@
 
 **Remember:** Picking one embedding per conjugate pair turns any ideal 𝔞 of a CM field into a complex torus ℂ<sup>g</sup>/Φ(𝔞).
 
-*True by definition.* Rank \#5016. MSC 11G15 (Complex multiplication and moduli of abelian varieties), 14K22. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#7896. MSC 11G15 (Complex multiplication and moduli of abelian varieties), 14K22. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let K be a CM field of degree 2g, that is, a totally imaginary quadratic extension of a totally real field. The 2g embeddings of K into ℂ come in g pairs {φ, φ̄}, where φ̄ is φ followed by complex conjugation. A CM type of K is a set Φ of g embeddings that contains exactly one embedding from each pair. An imaginary quadratic field has two CM types: the inclusion into ℂ, and its complex conjugate.
 
@@ -5615,7 +5615,7 @@
 
 **Remember:** Having no nilpotents in a quaternion division algebra eliminates cusps, making O¹∖ℍ a compact Shimura curve.
 
-*Rules out counterexamples.* Rank \#5028. MSC 11G18 (Arithmetic aspects of modular and Shimura varieties), 11R52, 11F06. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#9655. MSC 11G18 (Arithmetic aspects of modular and Shimura varieties), 11R52, 11F06. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A quaternion algebra B over ℚ is an algebra with basis 1, i, j, ij and rules i² = a, j² = b, ij = −ji, for nonzero rational numbers a and b. Suppose that B ⊗ ℝ is isomorphic to the algebra M₂(ℝ) of real 2 × 2 matrices. Let O be a maximal order of B: a subring that is a lattice of rank 4 and is contained in no larger such subring. Let O¹ be the group of elements of O that have determinant 1 as real matrices. It is a discrete subgroup of SL₂(ℝ), and the Shimura curve of B is the quotient O¹\\ℍ of the upper half-plane. For B = M₂(ℚ) and O = M₂(ℤ) it is the modular curve SL₂(ℤ)\\ℍ. In general B may be a quaternion algebra over a totally real number field that becomes M₂(ℝ) at exactly one real embedding of the field and the Hamilton quaternions at the other real embeddings.
 
@@ -5633,7 +5633,7 @@
 
 **Remember:** Checking integrality of j(E) = c₄³/Δ decides whether E acquires good reduction after a finite extension.
 
-*Makes the theorem clean to state or prove.* Rank \#6086. MSC 11G07 (Elliptic curves over local fields), 14H52. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#8636. MSC 11G07 (Elliptic curves over local fields), 14H52. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Let R be a complete discrete valuation ring with fraction field K and perfect residue field. An elliptic curve E over K has good reduction if it has a Weierstrass equation with coefficients in R whose discriminant Δ is a unit of R. E has potential good reduction if it has good reduction over the valuation ring R′ of some finite extension K′ of K. The j-invariant of E is j = c₄³/Δ, where c₄ is a fixed polynomial in the coefficients. It is the same for every Weierstrass equation of E.
 
@@ -5652,7 +5652,7 @@
 
 **Remember:** Encoding a 0,1,∞-ramified cover as a bipartite graph makes its branch partitions survive Gal(ℚ̄/ℚ).
 
-*True by definition. Confidence: medium.* Rank \#8034. MSC 11G32 (Arithmetic aspects of dessins d'enfants, Bely? theory), 14H57. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition. Confidence: medium.* Rank \#5937. MSC 11G32 (Arithmetic aspects of dessins d'enfants, Bely? theory), 14H57. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A dessin is a cover of the sphere branched only over 0, 1 and ∞, drawn as a bipartite graph on a surface. Its branch data consists of three lists: the local degrees of the cover at the points over 0, over 1 and over ∞.
 
@@ -5668,7 +5668,7 @@
 
 **Remember:** Requiring X(K) to be dense in ∏<sub>v∈S</sub> X(K<sub>v</sub>) for every finite place set S generalizes Chinese remainder to varieties.
 
-*Makes the theorem clean to state or prove.* Rank \#8051. MSC 11G35 (Varieties over global fields), 14G05, 20G30. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#8835. MSC 11G35 (Varieties over global fields), 14G05, 20G30. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A variety (or algebraic group) X over a global field K satisfies weak approximation if the diagonal embedding of X(K) is dense in the finite product ∏<sub>v∈S</sub> X(K<sub>v</sub>) for every finite set S of places of K.
 
@@ -5686,7 +5686,7 @@
 
 **Remember:** Uniformize multiplicative-reduction E<sub>q</sub>(K̄) ≅ K̄×/q<sup>ℤ</sup>; n-torsion comes from roots of 1 and q, forcing unipotent inertia.
 
-*True by definition.* Rank \#10454. MSC 11G07 (Elliptic curves over local fields), 14G22, 11F80. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#8220. MSC 11G07 (Elliptic curves over local fields), 14G22, 11F80. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Let K be a finite extension of ℚₚ with absolute value \| \| and algebraic closure K̄. Let q in K satisfy 0 &lt; \|q\| &lt; 1. The Tate curve E<sub>q</sub> is the elliptic curve y² + xy = x³ + a₄x + a₆, where a₄ = −5q − 45q² − … and a₆ = −q − 23q² − … are fixed power series in q with integer coefficients. Its j-invariant is 1/q + 744 + …, so \|j\| &gt; 1. Tate's theorem gives a surjective group homomorphism K̄<sup>×</sup> → E<sub>q</sub>(K̄) with kernel q<sup>ℤ</sup>, the powers of q. This map commutes with the Galois group of K̄ over K.
 
@@ -5704,7 +5704,7 @@
 
 **Remember:** Uniformize a Drinfeld 𝔽<sub>q</sub>\[T\]-module via an additive exponential with lattice Λ; a-torsion is simply a<sup>−1</sup>Λ/Λ ≅ (A/a)<sup>r</sup>.
 
-*True by definition.* Rank \#11504. MSC 11G09 (Drinfel'd modules; higher-dimensional motives, etc.). arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#11269. MSC 11G09 (Drinfel'd modules; higher-dimensional motives, etc.). arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Let φ be a Drinfeld module for A = 𝔽q\[T\] over ℂ∞, the completed algebraic closure of 𝔽q((1/T)), with φₐ the action of a. Its exponential is a surjective additive power series e on ℂ∞ with e(az) = φₐ(e(z)) for all a in A. The kernel Λ of e is the period lattice.
 
@@ -5720,7 +5720,7 @@
 
 **Remember:** Forbidding vectors of squared norm 2 uniquely singles out the Leech lattice Λ₂₄, achieving optimal 24D packing and kissing.
 
-*Rules out counterexamples.* Rank \#708. MSC 11H31 (Lattice packing and covering (number-theoretic aspects)), 11H06, 11F27. arXiv math.NT, math.MG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#615. MSC 11H31 (Lattice packing and covering (number-theoretic aspects)), 11H06, 11F27. arXiv math.NT, math.MG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The Leech lattice Λ₂₄ is the unique positive-definite even unimodular lattice in ℝ²⁴ that contains no vectors of squared norm 2 (so its shortest nonzero vectors have squared norm 4).
 
@@ -5738,7 +5738,7 @@
 
 **Remember:** Taking all integer or half-integer vectors in ℝ⁸ with even coordinate sum builds E₈, the unique optimal 8D sphere packing.
 
-*True by definition.* Rank \#720. MSC 11H31 (Lattice packing and covering (number-theoretic aspects)), 11H06. arXiv math.NT, math.MG. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#3005. MSC 11H31 (Lattice packing and covering (number-theoretic aspects)), 11H06. arXiv math.NT, math.MG. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The E₈ lattice consists of all vectors in ℝ⁸ whose coordinates are either all integers or all half-integers and sum to an even integer; equivalently, it is the unique positive-definite even unimodular lattice of rank 8.
 
@@ -5756,7 +5756,7 @@
 
 **Remember:** Multiplying primal λ₁(L) by dual λ<sub>n</sub>(L\*) obeys 1 ≤ λ₁(L)λ<sub>n</sub>(L\*) ≤ n, certifying no short vectors via a short dual basis.
 
-*Makes the theorem clean to state or prove.* Rank \#2299. MSC 11H60 (Mean value and transfer theorems), 11H06. arXiv math.NT, cs.CC. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#8457. MSC 11H60 (Mean value and transfer theorems), 11H06. arXiv math.NT, cs.CC. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** For a rank-n lattice L ⊂ ℝⁿ with dual L\*, the transference product pairs the first successive minimum λ₁(L) (shortest nonzero vector length) with the n-th successive minimum λ<sub>n</sub>(L\*) (shortest full-rank basis radius of L\*).
 
@@ -5774,7 +5774,7 @@
 
 **Remember:** Lifting a binary code C to {x ∈ ℤⁿ : x mod 2 ∈ C}/√2 turns doubly-even self-dual codes into even unimodular lattices.
 
-*True by definition.* Rank \#2310. MSC 11H71 (Relations with coding theory), 94B05, 11H31. arXiv math.NT, math.IT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#880. MSC 11H71 (Relations with coding theory), 94B05, 11H31. arXiv math.NT, math.IT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Given a binary linear code C ⊆ 𝔽₂ⁿ, Construction A defines the lattice Λ(C) = {x ∈ ℤⁿ : x mod 2 ∈ C} / √2 (with Construction B refining coordinates mod 4, as in building the Leech lattice from the extended binary Golay code G₂₄).
 
@@ -5792,7 +5792,7 @@
 
 **Remember:** Normalizing lattices to covolume 1 lets Mahler compactness guarantee a lattice achieving Hermite's maximum γ<sub>n</sub>.
 
-*Makes the theorem clean to state or prove.* Rank \#3053. MSC 11H55 (Quadratic forms (reduction theory, extreme forms, etc.)), 11H31. arXiv math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#7927. MSC 11H55 (Quadratic forms (reduction theory, extreme forms, etc.)), 11H31. arXiv math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Hermite invariant of a lattice in ℝⁿ is the squared length of its shortest nonzero vector, after scaling the lattice to covolume one. The covolume is the volume of a fundamental cell. Fixing the covolume stops scaling alone from making the shortest length large.
 
@@ -5810,7 +5810,7 @@
 
 **Remember:** Taking Euclidean isometries of Λ₂₄ gives the finite group Co₀, whose quotient by ±1 is the sporadic simple group Co₁.
 
-*True by definition.* Rank \#3068. MSC 11H56 (Automorphism groups of lattices), 20D08. arXiv math.NT, math.GR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#2946. MSC 11H56 (Automorphism groups of lattices), 20D08. arXiv math.NT, math.GR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The automorphism group Aut(Λ) = O(n) ∩ GL(Λ) of a positive-definite lattice Λ consists of all orthogonal transformations preserving Λ. For the Leech lattice Λ₂₄, Co₀ = Aut(Λ₂₄) and Co₁ = Co₀ / {±1}.
 
@@ -5828,7 +5828,7 @@
 
 **Remember:** Restricting the Siegel transform to primitive vectors divides its average over SL<sub>n</sub>(ℝ)/SL<sub>n</sub>(ℤ) by ζ(n).
 
-*Makes the theorem clean to state or prove.* Rank \#4031. MSC 11H60 (Mean value and transfer theorems). arXiv math.NT. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove.* Rank \#6055. MSC 11H60 (Mean value and transfer theorems). arXiv math.NT. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A nonzero lattice vector is primitive if it is not k times a lattice vector for any integer k ≥ 2. Let f be a bounded, compactly supported measurable function on ℝⁿ. Its primitive Siegel transform sends a lattice to the sum of f over the primitive vectors of the lattice.
 
@@ -5846,7 +5846,7 @@
 
 **Remember:** Plugging Jacobi theta functions into a code's weight enumerator W<sub>C</sub>(x, y) turns MacWilliams duality into theta modularity.
 
-*True by definition.* Rank \#4042. MSC 11H71 (Relations with coding theory), 94B05, 11F27. arXiv math.NT, math.IT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#8364. MSC 11H71 (Relations with coding theory), 94B05, 11F27. arXiv math.NT, math.IT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The weight enumerator of a binary linear code C ⊆ 𝔽₂ⁿ is the bivariate polynomial W<sub>C</sub>(x, y) = ∑<sub>w=0</sub><sup>n</sup> A<sub>w</sub> x<sup>n−w</sup> y<sup>w</sup>, where A<sub>w</sub> counts codewords of Hamming weight w.
 
@@ -5864,7 +5864,7 @@
 
 **Remember:** Reciprocal infima of \|ax²+bxy+cy²\| at discriminant 1 form the Markov spectrum, discrete below 3 via Markov triples.
 
-*True by definition.* Rank \#5041. MSC 11H46 (Products of linear forms), 11J06. arXiv math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#8482. MSC 11H46 (Products of linear forms), 11J06. arXiv math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For an indefinite real binary quadratic form f(x, y) = ax² + bxy + cy² normalized to discriminant b² − 4ac = 1, its Markov value is M(f) = (inf\_{(x,y)∈ℤ²∖{0}} \|f(x, y)\|)⁻¹; the set of all such values is the Markov spectrum.
 
@@ -5882,7 +5882,7 @@
 
 **Remember:** Equipping L\*/L with ⟨x,x⟩/2 mod ℤ puts even overlattices of L in bijection with its isotropic subgroups.
 
-*Makes the theorem clean to state or prove.* Rank \#6097. MSC 11H06 (Lattices and convex bodies (number-theoretic aspects)), 11E81. arXiv math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#8399. MSC 11H06 (Lattices and convex bodies (number-theoretic aspects)), 11E81. arXiv math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Let L be an even lattice: ⟨x,x⟩ is an even integer for every x in L, and the determinant is nonzero. Its dual L\* consists of the rational vectors pairing integrally with L, and the discriminant form sends x + L to ⟨x,x⟩/2 modulo ℤ. A subgroup of L\*/L is isotropic if the discriminant form vanishes on it.
 
@@ -5900,7 +5900,7 @@
 
 **Remember:** Defining orthogonality defect δ(B) = (∏ ‖b<sub>i</sub>‖)/d(Λ) ≥ 1 turns basis reduction into bounding δ(B) by dimension alone.
 
-*True by definition.* Rank \#6110. MSC 11H55 (Quadratic forms (reduction theory, extreme forms, etc.)), 11Y16. arXiv math.NT, cs.CC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#9952. MSC 11H55 (Quadratic forms (reduction theory, extreme forms, etc.)), 11Y16. arXiv math.NT, cs.CC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a basis B = (b₁, …, b<sub>n</sub>) of a lattice Λ ⊂ ℝⁿ with covolume d(Λ) = √det(B<sup>T</sup> B), its orthogonality defect is δ(B) = (∏<sub>i=1</sub><sup>n</sup> ‖b<sub>i</sub>‖) / d(Λ), which satisfies δ(B) ≥ 1 with equality iff the basis is orthogonal.
 
@@ -5918,7 +5918,7 @@
 
 **Remember:** Relaxing convexity to ray-closedness (tS ⊆ S for 0 ≤ t ≤ 1) keeps scaling homogeneity for nonconvex Diophantine regions.
 
-*Makes the theorem clean to state or prove.* Rank \#9744. MSC 11H16 (Nonconvex bodies), 11H46. arXiv math.NT, math.MG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#7157. MSC 11H16 (Nonconvex bodies), 11H46. arXiv math.NT, math.MG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A star domain (star body) around the origin in ℝⁿ is a set S such that tx ∈ S whenever x ∈ S and 0 ≤ t ≤ 1 (typically symmetric, −S = S, and defined by a homogeneous distance function F(tx) = \|t\|F(x)).
 
@@ -5936,7 +5936,7 @@
 
 **Remember:** Require Gram det 1 and even norms x·x ∈ 2ℤ; theta series θ(z) becomes modular for SL₂(ℤ), forcing 8 \| n.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#10468. MSC 11H06 (Lattices and convex bodies (number-theoretic aspects)), 11E12. arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Rules out counterexamples. Confidence: medium.* Rank \#4985. MSC 11H06 (Lattices and convex bodies (number-theoretic aspects)), 11E12. arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A lattice in ℝⁿ is unimodular when its Gram matrix, the matrix of dot products of a basis, has integer entries and determinant one. It is even when x·x is an even integer for every lattice vector x. Its theta series is θ(z) = ∑ exp(πiz x·x), summed over the lattice vectors x, for z in the upper half-plane.
 
@@ -5955,7 +5955,7 @@
 
 **Remember:** Weight vanishing of P(x<sub>1</sub>,…,x<sub>m</sub>) at (α,…,α) by degrees d<sub>i</sub>; Roth's index lemma caps algebraic exponents at 2.
 
-*Makes the theorem clean to state or prove.* Rank \#724. MSC 11J68 (Approximation to algebraic numbers). arXiv math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#2843. MSC 11J68 (Approximation to algebraic numbers). arXiv math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The weighted index of a multivariable integer polynomial P(x<sub>1</sub>, …, x<sub>m</sub>) at a point (α, …, α) with respect to degree bounds (d<sub>1</sub>, …, d<sub>m</sub>) is the minimum weighted order ∑ i<sub>k</sub>/d<sub>k</sub> of a nonvanishing partial derivative at (α, …, α).
 
@@ -5973,7 +5973,7 @@
 
 **Remember:** Bound \|β<sub>0</sub> + ∑ β<sub>i</sub> log α<sub>i</sub>\| &gt; H<sup>−C</sup> explicitly in height H; effective Thue and class-number-1 bounds follow.
 
-*Makes the theorem clean to state or prove.* Rank \#1317. MSC 11J86 (Linear forms in logarithms; Baker's method), 11D59. arXiv math.NT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#4463. MSC 11J86 (Linear forms in logarithms; Baker's method), 11D59. arXiv math.NT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Given nonzero algebraic numbers α<sub>1</sub>, …, α<sub>n</sub> and algebraic coefficients β<sub>0</sub>, β<sub>1</sub>, …, β<sub>n</sub> of height at most H, a linear form in logarithms is Λ = β<sub>0</sub> + β<sub>1</sub> log α<sub>1</sub> + ⋯ + β<sub>n</sub> log α<sub>n</sub>, tested for effective lower bounds when Λ ≠ 0.
 
@@ -5991,7 +5991,7 @@
 
 **Remember:** Map box \[0, X\]<sup>N</sup> into fewer bins for M &lt; N linear equations; pigeonhole yields a small nonzero integer kernel.
 
-*Makes the theorem clean to state or prove.* Rank \#1705. MSC 11J68 (Approximation to algebraic numbers), 11J81. arXiv math.NT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#5430. MSC 11J68 (Approximation to algebraic numbers), 11J81. arXiv math.NT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Given M homogeneous linear equations in N &gt; M integer variables with coefficients bounded by B, Siegel's lemma applies the pigeonhole principle to integer points in a box \[0, X\]<sup>N</sup> to force two vectors to share the same image.
 
@@ -6009,7 +6009,7 @@
 
 **Remember:** Assume a<sup>b</sup> algebraic and build F(z) = ∑ c<sub>jk</sub> a<sup>(j+kb)z</sup> vanishing on a grid; Schwarz's lemma forces norm &lt; 1.
 
-*Makes the theorem clean to state or prove.* Rank \#1716. MSC 11J81 (Transcendence (general theory)). arXiv math.NT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#2198. MSC 11J81 (Transcendence (general theory)). arXiv math.NT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For algebraic numbers a ∉ {0, 1} and irrational algebraic b, assume c = a<sup>b</sup> is algebraic and use Siegel's lemma to construct a nonzero exponential polynomial F(z) = ∑ c<sub>jk</sub> a<sup>jz</sup> c<sup>kz</sup> vanishing with high multiplicity at integer grid points.
 
@@ -6027,7 +6027,7 @@
 
 **Remember:** Scale linear forms by local max-norms M<sub>v</sub> with H = ∏ M<sub>v</sub>; sub-H<sup>−d−ε</sup> points lie in finitely many hyperplanes.
 
-*Makes the theorem clean to state or prove.* Rank \#1727. MSC 11J87 (Schmidt Subspace Theorem and applications). arXiv math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#2799. MSC 11J87 (Schmidt Subspace Theorem and applications). arXiv math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Let a nonzero vector x represent a point of projective space over a number field K. Its local size at a place v is Mᵥ = maxᵢ \|xᵢ\|ᵥ, with absolute values normalized so that the product formula holds. Its height is H(x) = ∏ᵥ Mᵥ, and the local ratio of a linear form L at v is \|L(x)\|ᵥ/Mᵥ.
 
@@ -6043,7 +6043,7 @@
 
 **Remember:** Strip prime exponents into rad(abc) = ∏<sub>p\|abc</sub> p; bounding c ≪ rad(abc)<sup>1+ε</sup> mirrors Nevanlinna truncation.
 
-*Makes the theorem clean to state or prove.* Rank \#1734. MSC 11J97 (Number-theoretic analogues of methods in Nevanlinna theory (work of Vojta et al.)), 11D75. arXiv math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#1001. MSC 11J97 (Number-theoretic analogues of methods in Nevanlinna theory (work of Vojta et al.)), 11D75. arXiv math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For coprime positive integers a, b, c satisfying a + b = c, the radical rad(abc) is the product of all distinct prime factors dividing abc, discarding prime-power multiplicities just like Nevanlinna's truncated counting function.
 
@@ -6061,7 +6061,7 @@
 
 **Remember:** An Apéry recurrence keeps an integer solution while dividing by n³; pairing a rational one forces ζ(3) irrational.
 
-*True by definition. Confidence: medium.* Rank \#3078. MSC 11J72 (Irrationality; linear independence over a field), 11B37, 11M06. arXiv math.NT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition. Confidence: medium.* Rank \#3809. MSC 11J72 (Irrationality; linear independence over a field), 11B37, 11M06. arXiv math.NT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A recurrence of Apéry type is a linear recurrence with polynomial coefficients that has a solution in integers, although each step divides by a polynomial in n. Apéry's recurrence is n³u<sub>n</sub> = (34n³ − 51n² + 27n − 5)u<sub>n−1</sub> − (n − 1)³u<sub>n−2</sub>. The solution with u₀ = 1, u₁ = 5 is the sequence of Apéry numbers a<sub>n</sub>, the sum over k from 0 to n of C(n,k)²C(n+k,k)², where C(n,k) is the binomial coefficient. It starts 1, 5, 73, 1445. The solution with u₀ = 0, u₁ = 6 is a sequence b<sub>n</sub> of rational numbers that starts 0, 6, 351/4.
 
@@ -6079,7 +6079,7 @@
 
 **Remember:** Require ℚ-independent z<sub>i</sub> to give tr.deg\_ℚ(z<sub>i</sub>, e<sup>z<sub>i</sub></sup>) ≥ n; Lindemann, Baker, and e, π independence follow.
 
-*Makes the theorem clean to state or prove.* Rank \#3092. MSC 11J81 (Transcendence (general theory)), 11J85. arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#3426. MSC 11J81 (Transcendence (general theory)), 11J85. arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Given complex numbers z<sub>1</sub>, …, z<sub>n</sub> that are linearly independent over ℚ, consider the field extension ℚ(z<sub>1</sub>, …, z<sub>n</sub>, e<sup>z<sub>1</sub></sup>, …, e<sup>z<sub>n</sub></sup>) and its transcendence degree over ℚ.
 
@@ -6097,7 +6097,7 @@
 
 **Remember:** Set M(p) = \|a\| ∏ max(1, \|α<sub>i</sub>\|); multiplicativity and Jensen's integral exp(∫ log\|p(e<sup>2πiθ</sup>)\|) power height bounds.
 
-*True by definition.* Rank \#4050. MSC 11J82 (Measures of irrationality and of transcendence), 11R06, 11C08. arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#6331. MSC 11J82 (Measures of irrationality and of transcendence), 11R06, 11C08. arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a polynomial p(z) = a ∏<sub>i=1</sub><sup>n</sup> (z − α<sub>i</sub>) over ℂ, its Mahler measure is M(p) = \|a\| ∏<sub>i=1</sub><sup>n</sup> max(1, \|α<sub>i</sub>\|). For an algebraic number α, M(α) is the Mahler measure of its primitive minimal polynomial over ℤ.
 
@@ -6115,7 +6115,7 @@
 
 **Remember:** Factor f(x, y) = a ∏ (x − α<sub>i</sub> y) = r of degree d ≥ 3; large solutions force x/y within O(y<sup>−d</sup>) of a root α<sub>i</sub>.
 
-*Makes the theorem clean to state or prove.* Rank \#4061. MSC 11J68 (Approximation to algebraic numbers), 11D59. arXiv math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#7477. MSC 11J68 (Approximation to algebraic numbers), 11D59. arXiv math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Thue equation is a Diophantine equation f(x, y) = r where f ∈ ℚ\[x, y\] is an irreducible homogeneous polynomial of degree d ≥ 3 and r ∈ ℚ is nonzero.
 
@@ -6133,7 +6133,7 @@
 
 **Remember:** Take finite-order meromorphic f<sub>j</sub> with f<sub>j</sub>′ ∈ K\[f<sub>1</sub>,…,f<sub>N</sub>\]; derivatives stay in K, capping simultaneous K-points.
 
-*Makes the theorem clean to state or prove.* Rank \#4069. MSC 11J89 (Transcendence theory of elliptic and abelian functions), 11J81. arXiv math.NT. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#8798. MSC 11J89 (Transcendence theory of elliptic and abelian functions), 11J81. arXiv math.NT. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** Fix a number field K and meromorphic functions f<sub>1</sub>, …, f<sub>N</sub> on ℂ, at least two algebraically independent of finite orders ρ<sub>1</sub>, ρ<sub>2</sub>, such that the ring K\[f<sub>1</sub>, …, f<sub>N</sub>\] is closed under differentiation: f<sub>j</sub>′ ∈ K\[f<sub>1</sub>, …, f<sub>N</sub>\] for all j.
 
@@ -6151,7 +6151,7 @@
 
 **Remember:** Pair two ℚ-independent y<sub>j</sub> with three ℚ-independent x<sub>i</sub>; at least one of the six e<sup>x<sub>i</sub> y<sub>j</sub></sup> is transcendental.
 
-*Makes the theorem clean to state or prove.* Rank \#5050. MSC 11J85 (Algebraic independence; Gel'fond's method), 11J81. arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#9441. MSC 11J85 (Algebraic independence; Gel'fond's method), 11J81. arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Given complex numbers x<sub>1</sub>, x<sub>2</sub>, x<sub>3</sub> linearly independent over ℚ and y<sub>1</sub>, y<sub>2</sub> linearly independent over ℚ, form the six exponentials e<sup>x<sub>i</sub> y<sub>j</sub></sup> (1 ≤ i ≤ 3, 1 ≤ j ≤ 2) and the 2×3 matrix of exponents (x<sub>i</sub> y<sub>j</sub>).
 
@@ -6169,7 +6169,7 @@
 
 **Remember:** Take ODE series ∑ c<sub>n</sub> zⁿ/n! with slowly growing algebraic denominators; Siegel–Shidlovskii lifts functional independence.
 
-*Makes the theorem clean to state or prove.* Rank \#5064. MSC 11J91 (Transcendence theory of other special functions), 11J85. arXiv math.NT. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#10776. MSC 11J91 (Transcendence theory of other special functions), 11J85. arXiv math.NT. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** An E-function is an entire power series f(z) = ∑ c<sub>n</sub> zⁿ/n! with coefficients c<sub>n</sub> in a number field K whose conjugates and common denominators grow like O(n<sup>εn</sup>), solving a linear differential equation with polynomial coefficients.
 
@@ -6187,7 +6187,7 @@
 
 **Remember:** Call an S-unit sum nondegenerate if no proper subsum vanishes; excluding trivial cycles leaves finitely many.
 
-*Rules out counterexamples.* Rank \#6121. MSC 11J87 (Schmidt Subspace Theorem and applications), 11D61. arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#8333. MSC 11J87 (Schmidt Subspace Theorem and applications), 11D61. arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An S-unit is a nonzero element of a number field whose principal ideal has prime factors only in a fixed finite set S. A solution of a linear equation in S-units is nondegenerate if no nonempty group of terms on the left sums to zero.
 
@@ -6205,7 +6205,7 @@
 
 **Remember:** Require ∏ α<sub>i</sub><sup>k<sub>i</sub></sup> = 1 only when all k<sub>i</sub> = 0; independent logs avoid trivial relations so Baker bounds linear forms in logs.
 
-*Rules out counterexamples.* Rank \#7042. MSC 11J86 (Linear forms in logarithms; Baker's method), 11J81. arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#11604. MSC 11J86 (Linear forms in logarithms; Baker's method), 11J81. arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Positive real numbers α₁, …, αₙ are multiplicatively independent if a product of integer powers of them equals one only when all exponents are zero. Equivalently, their real logarithms are linearly independent over ℚ. A power of a positive base α with exponent β means exp(β log α) with the real logarithm.
 
@@ -6223,7 +6223,7 @@
 
 **Remember:** Define H by k·x ∈ ℤ for every integer relation k·α ∈ ℤ; Weyl characters force nα to equidistribute on H.
 
-*Makes the theorem clean to state or prove.* Rank \#8062. MSC 11J71 (Distribution modulo one). arXiv math.NT, math.DS. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#9248. MSC 11J71 (Distribution modulo one). arXiv math.NT, math.DS. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** An integer relation of a point α of the torus ℝᵈ/ℤᵈ is an integer vector k with k·α ∈ ℤ. Let H be the closed subgroup of points x with k·x ∈ ℤ for every integer relation k of α.
 
@@ -6243,7 +6243,7 @@
 
 **Remember:** Take positive integer triples solving x² + y² + z² = 3xyz; Vieta jumping generates every spectrum point &lt; 3.
 
-*True by definition.* Rank \#8073. MSC 11J06 (Markov and Lagrange spectra and generalizations), 11D25. arXiv math.NT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#9280. MSC 11J06 (Markov and Lagrange spectra and generalizations), 11D25. arXiv math.NT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A Markov triple is a triple of positive integers (x, y, z) solving the Markov Diophantine equation x² + y² + z² = 3xyz, and each coordinate is a Markov number. Fixing two entries gives a quadratic whose other root generates a neighboring triple.
 
@@ -6261,7 +6261,7 @@
 
 **Remember:** Set W(a) to reals within q<sup>−2a</sup> of infinitely many reduced p/q; shrinking balls give Hausdorff dimension 1/a.
 
-*Makes the theorem clean to state or prove.* Rank \#8984. MSC 11J83 (Metric theory). arXiv math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#10189. MSC 11J83 (Metric theory). arXiv math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a &gt; 1, the well-approximable set W(a) is the set of real x within q⁻²ᵃ of p/q for infinitely many reduced fractions p/q. It is built from the intervals of radius q⁻² around each p/q, from Dirichlet’s theorem, with each radius raised to the power a (our own).
 
@@ -6277,7 +6277,7 @@
 
 **Remember:** Set L(ξ) = 1 / lim inf n\|nξ − m\|; GL<sub>2</sub>(ℤ)-invariance lets continued-fraction tails chart the Lagrange spectrum.
 
-*Makes the theorem clean to state or prove.* Rank \#9754. MSC 11J06 (Markov and Lagrange spectra and generalizations). arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#11787. MSC 11J06 (Markov and Lagrange spectra and generalizations). arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For an irrational ξ, let c(ξ) = lim inf<sub>n→∞</sub> n\|nξ − m\| minimized over integers m, and set L(ξ) = 1/c(ξ). The Lagrange spectrum is the set of finite values L(ξ) over all irrational ξ, contained inside the Markov spectrum of indefinite binary quadratic forms.
 
@@ -6295,7 +6295,7 @@
 
 **Remember:** Match a power series to order m + n via rational P<sub>m</sub>/Q<sub>n</sub>; tiny remainders yield explicit Hermite transcendence.
 
-*Makes the theorem clean to state or prove.* Rank \#9770. MSC 11J70 (Continued fractions and generalizations), 11J81. arXiv math.NT, math.CA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#11509. MSC 11J70 (Continued fractions and generalizations), 11J81. arXiv math.NT, math.CA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The \[m/n\] Padé approximant to a formal power series f(z) is a rational function P(z)/Q(z) with deg P ≤ m, deg Q ≤ n, and Q(0) = 1 whose Taylor expansion agrees with f(z) through degree m + n.
 
@@ -6313,7 +6313,7 @@
 
 **Remember:** Replace max(‖nα‖, ‖nβ‖) by n‖nα‖‖nβ‖; diagonal SL<sub>3</sub>(ℝ) invariance brings measure rigidity to Littlewood's conjecture.
 
-*Makes the theorem clean to state or prove.* Rank \#9777. MSC 11J13 (Simultaneous homogeneous approximation, linear forms), 37A44. arXiv math.NT, math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#5846. MSC 11J13 (Simultaneous homogeneous approximation, linear forms), 37A44. arXiv math.NT, math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Writing ‖x‖ = min<sub>m∈ℤ</sub> \|x − m\| for the distance to the nearest integer, the multiplicative simultaneous approximation quantity for a real pair (α, β) is inf<sub>n≥1</sub> n ‖nα‖ ‖nβ‖, which stays invariant under coordinate rescalings of determinant 1.
 
@@ -6331,7 +6331,7 @@
 
 **Remember:** Embed a number field's integer ring O<sub>K</sub> in ℝⁿ via all embeddings; Minkowski covolume yields K-approximation.
 
-*Makes the theorem clean to state or prove.* Rank \#10475. MSC 11J17 (Approximation by numbers from a fixed field), 11H06. arXiv math.NT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#3949. MSC 11J17 (Approximation by numbers from a fixed field), 11H06. arXiv math.NT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** In the geometry of numbers, a ring of algebraic integers O<sub>K</sub> of degree n over ℚ is embedded into ℝⁿ via its real and complex embeddings as a discrete full-rank lattice whose covolume is proportional to √\|disc(K)\|.
 
@@ -6349,7 +6349,7 @@
 
 **Remember:** Call ℋ ⊂ ℕ a Heilbronn set if inf<sub>h∈ℋ</sub> ‖hθ‖ = 0 for all θ; universal testing separates {n²} from {10ⁿ}.
 
-*Makes the theorem clean to state or prove.* Rank \#11513. MSC 11J54 (Small fractional parts of polynomials and generalizations). arXiv math.NT. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove.* Rank \#13010. MSC 11J54 (Small fractional parts of polynomials and generalizations). arXiv math.NT. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** Write ‖α‖ for the distance from α to the nearest integer. An infinite set ℋ of positive integers is a Heilbronn set if for every real number θ and every ε &gt; 0 there exists h ∈ ℋ satisfying ‖hθ‖ &lt; ε.
 
@@ -6367,7 +6367,7 @@
 
 **Remember:** Send CF quotients \[0; a<sub>1</sub>, a<sub>2</sub>, …\] to alternating binary run lengths; periodic CFs become periodic binaries (ℚ).
 
-*True by definition.* Rank \#11524. MSC 11J70 (Continued fractions and generalizations), 26A30. arXiv math.NT, math.DS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#8702. MSC 11J70 (Continued fractions and generalizations), 26A30. arXiv math.NT, math.DS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Minkowski's question-mark function ?(x) on \[0, 1\] maps x = \[0; a<sub>1</sub>, a<sub>2</sub>, …\] to the binary expansion whose alternating runs of 0s and 1s have lengths a<sub>1</sub>, a<sub>2</sub>, …, recursively sending each Farey mediant to the midpoint of its image.
 
@@ -6385,7 +6385,7 @@
 
 **Remember:** Model ω(n) = ∑<sub>p\|n</sub> 1 as nearly independent Bernoulli(1/p) bits; centering by log log n yields a Gaussian law.
 
-*Makes the theorem clean to state or prove.* Rank \#1326. MSC 11K65 (Arithmetic functions in probabilistic number theory), 60F05. arXiv math.NT, math.PR. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#2928. MSC 11K65 (Arithmetic functions in probabilistic number theory), 60F05. arXiv math.NT, math.PR. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Write ω(n) = ∑<sub>p</sub> 1<sub>p\|n</sub> as a sum of divisibility indicators of mean 1/p and variance (1/p)(1 − 1/p), and standardize it to (ω(n) − log log n)/√(log log n) on integers 1 ≤ n ≤ N.
 
@@ -6403,7 +6403,7 @@
 
 **Remember:** Bound ∑<sub>n≤x</sub> \|f(n) − A(x)\|² ≤ C x B(x)² via prime-power sums; Chebyshev gives Hardy–Ramanujan in two lines.
 
-*Makes the theorem clean to state or prove.* Rank \#4078. MSC 11K65 (Arithmetic functions in probabilistic number theory). arXiv math.NT, math.PR. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#8575. MSC 11K65 (Arithmetic functions in probabilistic number theory). arXiv math.NT, math.PR. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For an additive arithmetic function f (satisfying f(mn) = f(m) + f(n) for coprime m, n), define the prime-power mean A(x) = ∑<sub>p<sup>k≤x</sup></sub> f(p<sup>k</sup>)/p<sup>k</sup> and variance B(x)² = ∑<sub>p<sup>k≤x</sup></sub> \|f(p<sup>k</sup>)\|²/p<sup>k</sup>.
 
@@ -6421,7 +6421,7 @@
 
 **Remember:** Fix translation-invariant probability measure on compact group G; Peter–Weyl yields Weyl's criterion on G.
 
-*Makes the theorem clean to state or prove.* Rank \#4091. MSC 11K41 (Continuous, p-adic and abstract analogues), 28C10. arXiv math.NT, math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#1344. MSC 11K41 (Continuous, p-adic and abstract analogues), 28C10. arXiv math.NT, math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** On a compact topological group G (such as the p-adic integers ℤ<sub>p</sub> or the circle ℝ/ℤ), normalized Haar measure μ is the unique regular Borel probability measure invariant under group translation.
 
@@ -6439,7 +6439,7 @@
 
 **Remember:** Require real algebraic integer α &gt; 1 with all conjugates in \|z\| &lt; 1; Tr(αⁿ) ∈ ℤ forces ‖αⁿ‖ → 0 exponentially.
 
-*True by definition.* Rank \#5077. MSC 11K16 (Normal numbers, radix expansions, Pisot numbers, Salem numbers, good lattice points, etc.), 11R06. arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#6674. MSC 11K16 (Normal numbers, radix expansions, Pisot numbers, Salem numbers, good lattice points, etc.), 11R06. arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Pisot–Vijayaraghavan (PV) number is a real algebraic integer α &gt; 1 all of whose other Galois conjugates α<sub>2</sub>, …, α<sub>d</sub> satisfy \|α<sub>j</sub>\| &lt; 1.
 
@@ -6457,7 +6457,7 @@
 
 **Remember:** Test convergence of ∑<sub>\|f\|&gt;1</sub> 1/p, ∑<sub>\|f\|≤1</sub> f(p)/p, and ∑<sub>\|f\|≤1</sub> f(p)²/p; three series characterize additive laws.
 
-*Makes the theorem clean to state or prove.* Rank \#5085. MSC 11K65 (Arithmetic functions in probabilistic number theory). arXiv math.NT, math.PR. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#10589. MSC 11K65 (Arithmetic functions in probabilistic number theory). arXiv math.NT, math.PR. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a real additive arithmetic function f, form the three prime series ∑<sub>\|f(p)\|&gt;1</sub> 1/p, ∑<sub>\|f(p)\|≤1</sub> f(p)/p, and ∑<sub>\|f(p)\|≤1</sub> f(p)²/p, mirroring Kolmogorov's three-series test for independent random variables.
 
@@ -6475,7 +6475,7 @@
 
 **Remember:** Integrate the invariant Gauss measure over \[1/(k+1), 1/k\]; digit k occurs with probability −log<sub>2</sub>(1 − 1/(k+1)²).
 
-*True by definition.* Rank \#7056. MSC 11K50 (Metric theory of continued fractions), 37A44. arXiv math.NT, math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5107. MSC 11K50 (Metric theory of continued fractions), 37A44. arXiv math.NT, math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Gauss–Kuzmin distribution is the discrete probability law on positive integers k ≥ 1 with mass p(k) = −log<sub>2</sub>(1 − 1/(k + 1)²) = log<sub>2</sub>(1 + 1/(k(k + 2))), equal to the Gauss measure of the cylinder {x ∈ (0, 1) : ⌊1/x⌋ = k}.
 
@@ -6493,7 +6493,7 @@
 
 **Remember:** Treat n‖nα‖‖nβ‖ &lt; ψ(n) as a limsup of shrinking toral balls; quasi-independence proves Gallagher's metric theorem.
 
-*Makes the theorem clean to state or prove.* Rank \#8089. MSC 11K60 (Diophantine approximation in probabilistic number theory), 11J83. arXiv math.NT, math.PR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#7473. MSC 11K60 (Diophantine approximation in probabilistic number theory), 11J83. arXiv math.NT, math.PR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In probabilistic Diophantine approximation, one studies the Lebesgue measure of limsup sets of reals (or tuples) hit infinitely often by shrinking rational target balls around p/q, such as {(α, β) : n ‖nα‖ ‖nβ‖ &lt; ψ(n) i.o.}.
 
@@ -6511,7 +6511,7 @@
 
 **Remember:** Measure worst imbalance over geometric boxes; orthogonal Haar test functions force (log N)<sup>(d−1)/2</sup> error.
 
-*Makes the theorem clean to state or prove.* Rank \#8098. MSC 11K38 (Irregularities of distribution, discrepancy), 05D10. arXiv math.NT, math.CO. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#10958. MSC 11K38 (Irregularities of distribution, discrepancy), 05D10. arXiv math.NT, math.CO. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a geometric range space (such as axis-aligned rectangles or disks), the continuous discrepancy measures the worst deviation between empirical and Lebesgue measure of N points, while two-color discrepancy minimizes the worst ±1 color imbalance over every range.
 
@@ -6529,7 +6529,7 @@
 
 **Remember:** Apply ergodicity of T(x) = {1/x} under dx/((1+x)log 2); a.e. real obeys (log q<sub>n</sub>)/n → π²/(12 log 2) (Lévy).
 
-*True by definition.* Rank \#8112. MSC 11K50 (Metric theory of continued fractions). arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7969. MSC 11K50 (Metric theory of continued fractions). arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Gauss map T sends an irrational x in (0,1) to the fractional part of 1/x. It preserves the Gauss measure, the probability measure with density 1/((1+x) log 2).
 
@@ -6547,7 +6547,7 @@
 
 **Remember:** Close periodic functions under Besicovitch L<sup>q</sup> mean limits; almost-periodic arithmetic functions inherit Fourier series.
 
-*Makes the theorem clean to state or prove.* Rank \#8121. MSC 11K70 (Harmonic analysis and almost periodicity in probabilistic number theory), 42A75. arXiv math.NT, math.CA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#10508. MSC 11K70 (Harmonic analysis and almost periodicity in probabilistic number theory), 42A75. arXiv math.NT, math.CA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A function on ℝ (or an arithmetic function on ℕ) is Bohr/Besicovitch almost periodic if it can be approximated arbitrarily closely—uniformly or in L<sup>q</sup> mean value—by finite linear combinations of periodic functions (trigonometric polynomials).
 
@@ -6565,7 +6565,7 @@
 
 **Remember:** Measure the max gap 1/ν<sub>t</sub> between planes holding LCG t-tuples; shortest dual-lattice vectors expose bad multipliers.
 
-*Makes the theorem clean to state or prove.* Rank \#8999. MSC 11K45 (Pseudo-random numbers; Monte Carlo methods), 11H06. arXiv math.NT, math.NA. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#10131. MSC 11K45 (Pseudo-random numbers; Monte Carlo methods), 11H06. arXiv math.NT, math.NA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** For a linear congruential generator X<sub>n+1</sub> = (aX<sub>n</sub> + c) mod m, the t-dimensional spectral test computes 1/ν<sub>t</sub>, the maximum distance between adjacent parallel hyperplanes covering all consecutive t-tuples (u<sub>n+1</sub>, …, u<sub>n+t</sub>) in \[0, 1)<sup>t</sup>.
 
@@ -6583,7 +6583,7 @@
 
 **Remember:** Build base-2 nets from primitive 𝔽<sub>2</sub>-polynomials so every 2<sup>t−m</sup> dyadic box holds 2<sup>t</sup> points for O((log N)<sup>s</sup>/N).
 
-*True by definition.* Rank \#9008. MSC 11K38 (Irregularities of distribution, discrepancy), 11K45. arXiv math.NT, math.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#10387. MSC 11K38 (Irregularities of distribution, discrepancy), 11K45. arXiv math.NT, math.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Sobol sequence is a base-2 (t, s)-sequence in \[0, 1)<sup>s</sup> generated from primitive polynomials over 𝔽<sub>2</sub> and direction numbers so that each block of 2<sup>m</sup> points puts exactly 2<sup>t</sup> points in every elementary dyadic box of volume 2<sup>t−m</sup>.
 
@@ -6601,7 +6601,7 @@
 
 **Remember:** Relax PV conjugates to \|α<sub>j</sub>\| ≤ 1 with one on \|z\| = 1; reciprocal polynomials keep powers dense yet clustered.
 
-*True by definition.* Rank \#9792. MSC 11K16 (Normal numbers, radix expansions, Pisot numbers, Salem numbers, good lattice points, etc.), 11R06. arXiv math.NT. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#10245. MSC 11K16 (Normal numbers, radix expansions, Pisot numbers, Salem numbers, good lattice points, etc.), 11R06. arXiv math.NT. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A Salem number is a real algebraic integer α &gt; 1 whose other Galois conjugates all satisfy \|α<sub>j</sub>\| ≤ 1, with at least one conjugate lying on the unit circle \|z\| = 1 (which forces α<sup>−1</sup> to be a conjugate and all others to lie on \|z\| = 1).
 
@@ -6619,7 +6619,7 @@
 
 **Remember:** Match decimal cylinder 10<sup>−n</sup> to CF cylinder q<sub>m</sub><sup>−2</sup>; dividing entropies gives m/n → 6 log 2 log 10 / π² a.e.
 
-*Makes the theorem clean to state or prove.* Rank \#9802. MSC 11K50 (Metric theory of continued fractions), 37A35. arXiv math.NT, math.DS. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#9235. MSC 11K50 (Metric theory of continued fractions), 37A35. arXiv math.NT, math.DS. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For x ∈ (0, 1), let m(n, x) be the number of continued-fraction partial quotients determined by the first n decimal digits of x, comparing the cylinder refinement rates of base-10 and continued-fraction partitions.
 
@@ -6637,7 +6637,7 @@
 
 **Remember:** Form the restricted product 𝔸<sub>K</sub> of all completions; compact self-dual 𝔸<sub>K</sub>/K unifies real and p-adic equidistribution.
 
-*Makes the theorem clean to state or prove.* Rank \#9812. MSC 11K41 (Continuous, p-adic and abstract analogues), 11R56. arXiv math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#11561. MSC 11K41 (Continuous, p-adic and abstract analogues), 11R56. arXiv math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The adele ring 𝔸<sub>K</sub> of a global field K is the restricted product of all completions K<sub>v</sub> with respect to the non-Archimedean valuation rings O<sub>v</sub>, making 𝔸<sub>K</sub> locally compact and self-dual with K embedded diagonally as a discrete cocompact lattice.
 
@@ -6655,7 +6655,7 @@
 
 **Remember:** Require every consecutive k-tuple of fractional parts to equidistribute in \[0,1)<sup>k</sup>; a.e. α<sup>n</sup> passes all tests.
 
-*Makes the theorem clean to state or prove.* Rank \#10489. MSC 11K36 (Well-distributed sequences and other variations), 11K06. arXiv math.NT. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove.* Rank \#11325. MSC 11K36 (Well-distributed sequences and other variations), 11K06. arXiv math.NT. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A real sequence is completely uniformly distributed modulo 1 if it passes the block test at every length k ≥ 1. The block test at length k asks that the k-tuples of consecutive fractional parts fill each box with frequency equal to its volume. Ordinary uniform distribution is the block test at length 1.
 
@@ -6671,7 +6671,7 @@
 
 **Remember:** Iterate T\_β(x) = {βx} for real β &gt; 1; Rényi–Parry invariant density extends metric digit laws to non-integer bases.
 
-*Makes the theorem clean to state or prove.* Rank \#10504. MSC 11K55 (Metric theory of other algorithms and expansions; measure and Hausdorff dimension), 37A44. arXiv math.NT, math.DS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#9862. MSC 11K55 (Metric theory of other algorithms and expansions; measure and Hausdorff dimension), 37A44. arXiv math.NT, math.DS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a real base β &gt; 1, the greedy β-expansion of x ∈ \[0, 1) generates integer digits 0 ≤ d<sub>k</sub> &lt; β via d<sub>k</sub> = ⌊β T\_β<sup>k−1</sup>(x)⌋ using the β-transformation T\_β(x) = βx − ⌊βx⌋.
 
@@ -6689,7 +6689,7 @@
 
 **Remember:** Expand N greedily in continued-fraction denominators q<sub>k</sub>; bounded partial quotients yield O(log N / N) discrepancy.
 
-*Makes the theorem clean to state or prove.* Rank \#11065. MSC 11K38 (Irregularities of distribution, discrepancy). arXiv math.NT, math.DS. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#11157. MSC 11K38 (Irregularities of distribution, discrepancy). arXiv math.NT, math.DS. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Ostrowski expansion of a positive integer N writes N as a sum of the continued fraction denominators qₖ of the irrational α, chosen greedily. It uses qₖ at most aₖ₊₁ times, where aₖ₊₁ is the next continued fraction entry.
 
@@ -6705,7 +6705,7 @@
 
 **Remember:** Use a primitive 𝔽<sub>2</sub>-recurrence of period 2<sup>19937</sup>−1 with tempering; binary matrix rank proves 623D equidistribution.
 
-*True by definition.* Rank \#11531. MSC 11K45 (Pseudo-random numbers; Monte Carlo methods), 11T06. arXiv math.NT, cs.DS. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8589. MSC 11K45 (Pseudo-random numbers; Monte Carlo methods), 11T06. arXiv math.NT, cs.DS. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Mersenne Twister is a twisted generalized feedback shift register over 𝔽<sub>2</sub> whose characteristic polynomial is primitive of Mersenne-prime degree p (such as 19937), paired with an invertible 𝔽<sub>2</sub>-linear tempering transform.
 
@@ -6723,7 +6723,7 @@
 
 **Remember:** Cast base-b normality as equidistribution of x ↦ bx mod 1; Birkhoff's ergodic theorem makes almost every real normal.
 
-*True by definition.* Rank \#11836. MSC 11K16 (Normal numbers, radix expansions, Pisot numbers, Salem numbers, good lattice points, etc.), 37A44. arXiv math.NT, math.DS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#2303. MSC 11K16 (Normal numbers, radix expansions, Pisot numbers, Salem numbers, good lattice points, etc.), 37A44. arXiv math.NT, math.DS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A real x is normal in base b ≥ 2 if every block of k digits occurs with frequency b⁻ᵏ. Equivalently, the orbit of x under multiplication by b modulo 1 visits each interval of \[0, 1) with frequency equal to its length.
 
@@ -6741,7 +6741,7 @@
 
 **Remember:** Define T(x) = {1/x} on (0, 1) with invariant Gauss measure; shifting digits makes Khinchin's constant an ergodic average.
 
-*True by definition.* Rank \#11848. MSC 11K50 (Metric theory of continued fractions), 37A44. arXiv math.NT, math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3700. MSC 11K50 (Metric theory of continued fractions), 37A44. arXiv math.NT, math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Gauss map T sends an irrational x in (0,1) to the fractional part of 1/x. It shifts the continued fraction digits: the nth digit aₙ of x is the first digit a₁ of Tⁿ⁻¹x, the integer part of 1/Tⁿ⁻¹x.
 
@@ -6759,7 +6759,7 @@
 
 **Remember:** Sandwich arc indicator 1<sub>I</sub> between degree-M trigonometric polynomials P\_− ≤ 1<sub>I</sub> ≤ P\_+; integrating yields Erdős–Turán.
 
-*Makes the theorem clean to state or prove.* Rank \#12825. MSC 11K38 (Irregularities of distribution, discrepancy). arXiv math.NT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#12615. MSC 11K38 (Irregularities of distribution, discrepancy). arXiv math.NT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Let I be an arc of the circle ℝ/ℤ, with indicator 1<sub>I</sub>, and let M ≥ 1 be an integer. Selberg’s polynomials are trigonometric polynomials P₋ and P₊ of degree at most M with P₋ ≤ 1<sub>I</sub> ≤ P₊ at every point. Their constant terms are \|I\| ± 1/(M+1), and each coefficient at a frequency k ≠ 0 has size at most C/\|k\|, with C absolute (our own).
 
@@ -6777,7 +6777,7 @@
 
 **Remember:** Factor −ζ′/ζ with truncated μ<sub>≤U</sub>, Λ<sub>≤V</sub>; Λ(n) splits into Type I linear and Type II bilinear prime sums.
 
-*Makes the theorem clean to state or prove.* Rank \#2323. MSC 11L20 (Sums over primes), 11N05. arXiv math.NT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#6198. MSC 11L20 (Sums over primes), 11N05. arXiv math.NT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For cutoff parameters U, V ≥ 1, Vaughan's identity rewrites the von Mangoldt function Λ(n) as a linear combination of four Dirichlet convolutions involving truncated Möbius and von Mangoldt sums up to U and V.
 
@@ -6795,7 +6795,7 @@
 
 **Remember:** Shift S\_χ(N, H) by ab and apply Hölder; Weil's complete-sum bound cancels interval sums down to H &gt; q<sup>1/4+ε</sup>.
 
-*Makes the theorem clean to state or prove.* Rank \#2333. MSC 11L26 (Sums over arbitrary intervals), 11L40. arXiv math.NT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#6995. MSC 11L26 (Sums over arbitrary intervals), 11L40. arXiv math.NT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For a nonprincipal Dirichlet character χ modulo a cube-free integer q, consider the short-interval character sum S\_χ(N, H) = ∑<sub>N &lt; n ≤ N + H</sub> χ(n), averaged over multiplicative shifts n + ab.
 
@@ -6813,7 +6813,7 @@
 
 **Remember:** Alternate Weyl differencing (A) and Poisson stationary phase (B); iterating moves tightens smooth exponential sums.
 
-*Makes the theorem clean to state or prove.* Rank \#3106. MSC 11L07 (Estimates on exponential sums). arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#7908. MSC 11L07 (Estimates on exponential sums). arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a smooth phase f on \[a, b\], van der Corput's A-process applies Cauchy–Schwarz and shifts to replace f(n) by f(n + h) − f(n), while the B-process applies Poisson summation and stationary phase to dualize ∑ e(f(n)) into a shorter dual sum.
 
@@ -6831,7 +6831,7 @@
 
 **Remember:** Integrate S(α)³ e(−Nα) for S = ∑<sub>p≤N</sub> log p e(pα); minor-arc cancellation proves Vinogradov's three-primes theorem.
 
-*Makes the theorem clean to state or prove.* Rank \#3119. MSC 11L20 (Sums over primes), 11P32. arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#5262. MSC 11L20 (Sums over primes), 11P32. arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Let S(α) = ∑<sub>p≤N</sub> (log p) e(pα) be the exponential sum over primes up to N. The weighted count of representations N = p<sub>1</sub> + p<sub>2</sub> + p<sub>3</sub> equals ∫<sub>0</sub><sup>1</sup> S(α)³ e(−Nα) dα.
 
@@ -6849,7 +6849,7 @@
 
 **Remember:** Define J(χ, ψ) = ∑ χ(a)ψ(1−a) over 𝔽<sub>p</sub>; convolution gives J = g(χ)g(ψ)/g(χψ) of size √p for diagonal curves.
 
-*True by definition.* Rank \#4099. MSC 11L05 (Gauss and Kloosterman sums; generalizations), 11G20. arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#4829. MSC 11L05 (Gauss and Kloosterman sums; generalizations), 11G20. arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For multiplicative characters χ, ψ modulo a prime p, the Jacobi sum is J(χ, ψ) = ∑<sub>a mod p</sub> χ(a)ψ(1 − a), the finite-field analogue of the Euler Beta integral B(s, t) = ∫<sub>0</sub><sup>1</sup> x<sup>s−1</sup>(1 − x)<sup>t−1</sup> dx.
 
@@ -6867,7 +6867,7 @@
 
 **Remember:** Induct on Weyl differencing depth ν for f(α) = ∑<sub>x≤N</sub> e(P(x)α); each step saves N, giving ∫ \|f\|<sup>2<sup>ν</sup></sup> ≪ N<sup>2<sup>ν−ν+ε</sup></sup>.
 
-*Makes the theorem clean to state or prove.* Rank \#4109. MSC 11L15 (Weyl sums), 11P05. arXiv math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#8308. MSC 11L15 (Weyl sums), 11P05. arXiv math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For an integer-valued polynomial P of degree k ≥ 1 and Weyl sum f(α) = ∑<sub>x=1</sub><sup>N</sup> e(P(x)α), consider the mean-value moments ∫<sub>0</sub><sup>1</sup> \|f(α)\|<sup>2<sup>ν</sup></sup> dα for 1 ≤ ν ≤ k.
 
@@ -6885,7 +6885,7 @@
 
 **Remember:** Require α<sub>r</sub> ∈ ℝ/ℤ to stay δ-separated; duality bounds ∑ \|∑ a<sub>n</sub> e(nα<sub>r</sub>)\|² ≤ (N − 1 + δ<sup>−1</sup>) ∑ \|a<sub>n</sub>\|².
 
-*Makes the theorem clean to state or prove.* Rank \#4119. MSC 11L07 (Estimates on exponential sums), 11N35. arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#8803. MSC 11L07 (Estimates on exponential sums), 11N35. arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A finite set of frequencies α<sub>1</sub>, …, α<sub>R</sub> ∈ ℝ/ℤ is δ-well-spaced if ‖α<sub>r</sub> − α<sub>s</sub>‖ ≥ δ for all r ≠ s. The large sieve tests trigonometric polynomials S(α) = ∑<sub>n=M+1</sub><sup>M+N</sup> a<sub>n</sub> e(nα) on such separated points.
 
@@ -6903,7 +6903,7 @@
 
 **Remember:** Expand primitive χ(n) via its Gauss sum into additive waves; Dirichlet kernels give Pólya–Vinogradov O(√N log N).
 
-*Makes the theorem clean to state or prove.* Rank \#5096. MSC 11L26 (Sums over arbitrary intervals), 11L40. arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#6730. MSC 11L26 (Sums over arbitrary intervals), 11L40. arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A character sum over an arbitrary interval is S\_χ(M, H) = ∑<sub>M &lt; n ≤ M + H</sub> χ(n) for a nonprincipal Dirichlet character χ modulo N. Using the Gauss sum as a finite Mellin–Fourier transform converts χ(n) into additive exponentials.
 
@@ -6921,7 +6921,7 @@
 
 **Remember:** Lift χ, ψ to 𝔽<sub>q<sup>r</sup></sub> via norm and trace; −g(χ<sub>r</sub>) = (−g(χ))ʳ computes exact zeta functions of Fermat hypersurfaces.
 
-*Makes the theorem clean to state or prove.* Rank \#6133. MSC 11L05 (Gauss and Kloosterman sums; generalizations), 11T24. arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#9387. MSC 11L05 (Gauss and Kloosterman sums; generalizations), 11T24. arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Given a nontrivial multiplicative character χ and additive character ψ of 𝔽<sub>q</sub>, lift them to 𝔽<sub>q<sup>r</sup></sub> via the field norm χ<sub>r</sub> = χ ∘ N and trace ψ<sub>r</sub> = ψ ∘ Tr, and form the lifted Gauss sum g(χ<sub>r</sub>, ψ<sub>r</sub>).
 
@@ -6939,7 +6939,7 @@
 
 **Remember:** Require gcd(a, b, q) = 1 in K(a, b; q) = ∑ e<sup>{2πi</sup>(ax+bx<sup>−1</sup>)/q}; avoiding degenerate collapse gives \|K\| ≤ τ(q)√q.
 
-*Rules out counterexamples.* Rank \#7064. MSC 11L05 (Gauss and Kloosterman sums; generalizations). arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#9178. MSC 11L05 (Gauss and Kloosterman sums; generalizations). arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The Kloosterman sum K(a,b;q), for q ≥ 2, sums exp(2πi(ax+bx⁻¹)/q) over invertible residues x modulo q, with x⁻¹ the inverse modulo q. The pair (a,b) is jointly primitive when gcd(a,b,q) = 1, so no common factor lets the phases repeat with a smaller period (our own).
 
@@ -6957,7 +6957,7 @@
 
 **Remember:** Integrate \|∑<sub>n≤N</sub> e(α<sub>1</sub> n + … + α<sub>k</sub> n<sup>k</sup>)\|<sup>2s</sup> over \[0, 1\]<sup>k</sup>; orthogonality counts equal-power pairs for Waring and zeta.
 
-*True by definition.* Rank \#7079. MSC 11L07 (Estimates on exponential sums). arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#8900. MSC 11L07 (Estimates on exponential sums). arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For positive integers k, N and s, let F(α) = ∑ₙ₌₁ᴺ exp(2πi(α₁n + α₂n² + ⋯ + αₖnᵏ)) for α in \[0,1\]ᵏ. Vinogradov’s mean value is the integral of \|F(α)\|²ˢ over this cube.
 
@@ -6975,7 +6975,7 @@
 
 **Remember:** Expand an interval indicator in mod-p additive characters; incomplete Kloosterman sums inherit √p log p.
 
-*Makes the theorem clean to state or prove.* Rank \#8134. MSC 11L05 (Gauss and Kloosterman sums; generalizations). arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#12055. MSC 11L05 (Gauss and Kloosterman sums; generalizations). arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Completion writes the indicator of an interval of at most p integers as a Fourier sum over all residues modulo a prime p. A complete Kloosterman sum is the sum of exp(2πi(ax + bx⁻¹)/p) over all units x modulo p, with x⁻¹ the inverse modulo p.
 
@@ -6993,7 +6993,7 @@
 
 **Remember:** Encode smooth exponential sum bounds as pairs (k, l) with 0 ≤ k ≤ ½ ≤ l ≤ 1; Hölder makes the set convex.
 
-*Makes the theorem clean to state or prove.* Rank \#9024. MSC 11L07 (Estimates on exponential sums). arXiv math.NT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#12324. MSC 11L07 (Estimates on exponential sums). arXiv math.NT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** An exponent pair is a pair (k,l) with 0 ≤ k ≤ ½ ≤ l ≤ 1 that gives a bound for exponential sums. For each s &gt; 0, the bound is C(T/Nˢ)ᵏNˡ for sums of exp(2πif(n)) over subintervals of \[N,2N\], when f′ is close to g(x) = T/xˢ. Close means each derivative of f′ − g of order below R is at most δ times that of g, with conditions that we omit (our own).
 
@@ -7009,7 +7009,7 @@
 
 **Remember:** Require f′ monotone and ≥ λ from ℤ; partial summation collapses ∑ e(f(n)) to O(1/λ) with no echo.
 
-*Rules out counterexamples.* Rank \#11077. MSC 11L07 (Estimates on exponential sums). arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#11596. MSC 11L07 (Estimates on exponential sums). arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The Kusmin–Landau condition on a continuously differentiable function f on a bounded interval I has two parts. The derivative f′ is monotone on I, and f′ stays at least λ &gt; 0 away from every integer.
 
@@ -7027,7 +7027,7 @@
 
 **Remember:** Define φ<sub>n</sub>(a) = ∑ (x/p)((xⁿ + a)/p) over 𝔽<sub>p</sub>; multiplicative character expansion evaluates φ<sub>n</sub> via Jacobi sums.
 
-*True by definition.* Rank \#11540. MSC 11L10 (Jacobsthal and Brewer sums; other complete character sums). arXiv math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#11671. MSC 11L10 (Jacobsthal and Brewer sums; other complete character sums). arXiv math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For an odd prime p, positive integer n, and a ∈ 𝔽<sub>p</sub>, the Jacobsthal sum is φ<sub>n</sub>(a) = ∑<sub>x mod p</sub> (x/p)((xⁿ + a)/p), summing products of Legendre symbols along the hyperelliptic curve y² = x(xⁿ + a).
 
@@ -7045,7 +7045,7 @@
 
 **Remember:** Define D<sub>n</sub>(u + α/u, α) = uⁿ + (α/u)ⁿ over 𝔽<sub>q</sub>; Chebyshev conjugation collapses Brewer sums to Jacobi sums.
 
-*True by definition.* Rank \#12120. MSC 11L10 (Jacobsthal and Brewer sums; other complete character sums), 11T06. arXiv math.NT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#12159. MSC 11L10 (Jacobsthal and Brewer sums; other complete character sums), 11T06. arXiv math.NT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Dickson polynomial D<sub>n</sub>(x, α) is defined by the functional identity D<sub>n</sub>(u + α/u, α) = uⁿ + (α/u)ⁿ. The Brewer sum Λ<sub>n</sub>(α) sums the Legendre symbol (D<sub>n</sub>(x, α)/p) over all x ∈ 𝔽<sub>p</sub>.
 
@@ -7063,7 +7063,7 @@
 
 **Remember:** Set ξ(s) = ½s(s − 1)π<sup>−s/2</sup>Γ(s/2)ζ(s) to cancel poles and trivial zeros; reflection becomes ξ(s) = ξ(1 − s).
 
-*Makes the theorem clean to state or prove.* Rank \#178. MSC 11M06 (ζ (s) and L(s, χ)), 11M26. arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#2271. MSC 11M06 (ζ (s) and L(s, χ)), 11M26. arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Riemann xi function is ξ(s) = ½s(s−1)π<sup>(−s/2)</sup>Γ(s/2)ζ(s), with limits taken at removable singularities. Its factors are chosen to cancel the pole and the trivial zeros of ζ and to make the functional equation symmetric.
 
@@ -7081,7 +7081,7 @@
 
 **Remember:** Require conductor d = q so L(s, χ) lacks extraneous Euler factors; completion Λ(s, χ) is entire with Λ(s, χ) = WΛ(1−s, χ̄).
 
-*Rules out counterexamples.* Rank \#433. MSC 11M06 (ζ (s) and L(s, χ)), 11L05. arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#695. MSC 11M06 (ζ (s) and L(s, χ)), 11L05. arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Dirichlet character χ modulo q has conductor d, the least divisor of q such that χ on units comes from a character modulo d. It is primitive if d = q. Its L-function is L(s,χ) = ∑ χ(n)n⁻ˢ for Re s &gt; 1.
 
@@ -7100,7 +7100,7 @@
 
 **Remember:** Set Z(V, t) = exp(∑ N<sub>k</sub> t<sup>k</sup>/k) from N<sub>k</sub> = \#V(𝔽<sub>q<sup>k</sup></sub>); log-derivative turns Frobenius traces into rational factors.
 
-*True by definition.* Rank \#1338. MSC 11M38 (Zeta and L-functions in characteristic p), 14G10. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#3599. MSC 11M38 (Zeta and L-functions in characteristic p), 14G10. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a smooth projective variety V over 𝔽<sub>q</sub> with N<sub>k</sub> = \#V(𝔽<sub>q<sup>k</sup></sub>) points over 𝔽<sub>q<sup>k</sup></sub>, the local (Hasse–Weil) zeta function is Z(V, t) = exp(∑<sub>k=1</sub><sup>∞</sup> N<sub>k</sub> t<sup>k</sup> / k), so t d/dt log Z(V, t) = ∑ N<sub>k</sub> t<sup>k</sup>.
 
@@ -7118,7 +7118,7 @@
 
 **Remember:** Pick P(u) = ∑ a<sub>j</sub> cos(ju) ≥ 0 with a<sub>1</sub> &gt; a<sub>0</sub> &gt; 0; pairing −ζ′/ζ at shifts j·t forces Re ρ ≤ 1 − c/log\|t\|.
 
-*Makes the theorem clean to state or prove.* Rank \#2346. MSC 11M26 (Nonreal zeros of ζ (s) and L(s, χ); Riemann and other hypotheses). arXiv math.NT. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#3564. MSC 11M26 (Nonreal zeros of ζ (s) and L(s, χ); Riemann and other hypotheses). arXiv math.NT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A nonnegative cosine polynomial is P(u) = ∑ⱼ₌₀ᵐ aⱼcos(ju) with P(u) ≥ 0 for all real u. We use those with all aⱼ ≥ 0 and a₁ &gt; a₀ &gt; 0. An example is (1 + cos u)² = 3/2 + 2cos u + ½cos 2u.
 
@@ -7134,7 +7134,7 @@
 
 **Remember:** Compute res<sub>s=1</sub> ζ<sub>K</sub>(s) by counting ideals in lattice cones; matching ζ<sub>K</sub> = ζ L(χ<sub>D</sub>) puts h<sub>K</sub> into L(1, χ<sub>D</sub>) &gt; 0.
 
-*Makes the theorem clean to state or prove.* Rank \#2351. MSC 11M20 (Real zeros of L(s, χ); results on L(1, χ)), 11R29. arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#4073. MSC 11M20 (Real zeros of L(s, χ); results on L(1, χ)), 11R29. arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a number field K of discriminant D<sub>K</sub>, class number h<sub>K</sub>, regulator R<sub>K</sub>, and w<sub>K</sub> roots of unity, the Dedekind zeta function ζ<sub>K</sub>(s) = ∑ N(I)<sup>−s</sup> sums over nonzero integral ideals and has a simple pole at s = 1.
 
@@ -7152,7 +7152,7 @@
 
 **Remember:** Rescale zeta zero heights γ by (log T)/(2π) to unit gap; pair correlation matches GUE's 1 − (sin(πu)/(πu))² law.
 
-*Makes the theorem clean to state or prove.* Rank \#2364. MSC 11M50 (Relations with random matrices), 11M26. arXiv math.NT, math.MP. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#4925. MSC 11M50 (Relations with random matrices), 11M26. arXiv math.NT, math.MP. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Write nontrivial zeros of ζ(s) as ½ + iγ<sub>n</sub> (under RH) and rescale height differences (γ − γ′)(log T)/(2π) to unit mean spacing so local correlations can be compared across heights T → ∞.
 
@@ -7170,7 +7170,7 @@
 
 **Remember:** Deform the Mellin integral onto a Hankel loop avoiding 0; ζ(s) continues to ℂ with only a simple pole at 1.
 
-*True by definition. Confidence: medium.* Rank \#3130. MSC 11M06 (ζ (s) and L(s, χ)), 30B40. arXiv math.NT, math.CV. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition. Confidence: medium.* Rank \#3474. MSC 11M06 (ζ (s) and L(s, χ)), 30B40. arXiv math.NT, math.CV. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For nonintegral s, Riemann’s expression is iΓ(1−s)/(2π) times the integral of (−x)<sup>(s−1)</sup>/(exp x − 1) along a Hankel contour, with the principal branch of log(−x). The contour comes from +∞ above the positive axis, circles zero counterclockwise within \|x\| &lt; 2π, and returns to +∞ below the axis.
 
@@ -7186,7 +7186,7 @@
 
 **Remember:** Require a(n) ≥ 0 so partial sums never decrease; a simple pole c/(s−1) on Re s = 1 forces ∑<sub>n≤x</sub> a(n) \~ cx.
 
-*Rules out counterexamples.* Rank \#3145. MSC 11M45 (Tauberian theorems). arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#7846. MSC 11M45 (Tauberian theorems). arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Dirichlet series F(s) = ∑ a(n)n⁻ˢ has nonnegative coefficients if a(n) ≥ 0 for every n. Then its partial sums ∑ a(n) over n ≤ x never decrease.
 
@@ -7204,7 +7204,7 @@
 
 **Remember:** Form F(s) = ζ(s)L(s, χ) = ∑ (∑<sub>d\|n</sub> χ(d))n<sup>−s</sup> ≥ 0; Landau's theorem forbids L(1, χ) from canceling ζ's pole.
 
-*True by definition. Confidence: medium.* Rank \#4130. MSC 11M20 (Real zeros of L(s, χ); results on L(1, χ)). arXiv math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition. Confidence: medium.* Rank \#1674. MSC 11M20 (Real zeros of L(s, χ); results on L(1, χ)). arXiv math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a real nonprincipal Dirichlet character χ, the product series is F(s) = ζ(s)L(s,χ). For Re s &gt; 1 it is the Dirichlet series ∑ a(n)n⁻ˢ with coefficients a(n) = ∑<sub>d\|n</sub> χ(d) (our own).
 
@@ -7222,7 +7222,7 @@
 
 **Remember:** Require a<sub>n</sub> ≥ 0 with ∑ a<sub>n</sub> e<sup>−ny</sup> \~ 1/y; Karamata polynomial approximation forces ∑<sub>k≤n</sub> a<sub>k</sub> \~ n.
 
-*Rules out counterexamples.* Rank \#4147. MSC 11M45 (Tauberian theorems), 40E05. arXiv math.NT, math.CA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#9055. MSC 11M45 (Tauberian theorems), 40E05. arXiv math.NT, math.CA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Given a sequence (a<sub>n</sub>) with Abel/Laplace transform f(y) = ∑<sub>n=0</sub><sup>∞</sup> a<sub>n</sub> e<sup>−ny</sup> for y &gt; 0, the Tauberian nonnegativity condition requires a<sub>n</sub> ≥ 0 for all n, ruling out sign oscillations that could mask partial-sum growth.
 
@@ -7240,7 +7240,7 @@
 
 **Remember:** Multiply 1 − exp(−(s+k)ℓ) over primitive geodesics and k ≥ 0; Z′/Z telescopes into the trace formula's sum.
 
-*True by definition.* Rank \#4156. MSC 11M36 (Selberg zeta functions and regularized determinants; applications to spectral theory, Dirichlet series, Eisenstein series, etc. (explicit formulas)), 11F72. arXiv math.SP, math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#7270. MSC 11M36 (Selberg zeta functions and regularized determinants; applications to spectral theory, Dirichlet series, Eisenstein series, etc. (explicit formulas)), 11F72. arXiv math.SP, math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** On a closed oriented surface of curvature −1, a primitive closed geodesic is one that does not trace a shorter closed geodesic several times. For Re s &gt; 1, the Selberg zeta function Z(s) is a product over the primitive oriented geodesics and over the integers k ≥ 0. The factor for a geodesic of length ℓ and an integer k is 1−exp(−(s+k)ℓ).
 
@@ -7258,7 +7258,7 @@
 
 **Remember:** Integrate (2πi)<sup>−1</sup> ∫ F(s) x<sup>s</sup> / s ds on Re s = c &gt; σ; the step kernel picks n ≤ x so shifting contours gives sums.
 
-*Makes the theorem clean to state or prove.* Rank \#5108. MSC 11M41 (Other Dirichlet series and zeta functions), 11N05, 30B50. arXiv math.NT, math.CV. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#7407. MSC 11M41 (Other Dirichlet series and zeta functions), 11N05, 30B50. arXiv math.NT, math.CV. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a Dirichlet series F(s) = ∑ a<sub>n</sub> n<sup>−s</sup> converging absolutely for Re s &gt; σ, Perron's formula expresses the partial sum ∑′<sub>n≤x</sub> a<sub>n</sub> (halving the last term when x ∈ ℤ) as the Cauchy principal value (2πi)<sup>−1</sup> ∫<sub>c−i∞</sub><sup>c+i∞</sup> F(s) x<sup>s</sup> s<sup>−1</sup> ds for c &gt; max(0, σ).
 
@@ -7276,7 +7276,7 @@
 
 **Remember:** Sample U(N)-invariant Hermitian matrices (Dyson β = 2); Vandermonde repulsion predicts zeta spacing and moments.
 
-*Makes the theorem clean to state or prove.* Rank \#5120. MSC 11M50 (Relations with random matrices), 60B20. arXiv math.NT, math.PR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#9187. MSC 11M50 (Relations with random matrices), 60B20. arXiv math.NT, math.PR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Gaussian Unitary Ensemble (GUE, Dyson index β = 2) is the U(N)-invariant Gaussian probability distribution on N×N complex Hermitian matrices, whose joint eigenvalue density carries the squared Vandermonde repulsion factor ∏<sub>i&lt;j</sub> \|λ<sub>i</sub> − λ<sub>j</sub>\|².
 
@@ -7294,7 +7294,7 @@
 
 **Remember:** Define the regularized product of positive a<sub>n</sub> as exp(−ζ<sub>A</sub>′(0)); analytic continuation yields ∏ n = √(2π).
 
-*True by definition.* Rank \#5129. MSC 11M36 (Selberg zeta functions and regularized determinants; applications to spectral theory, Dirichlet series, Eisenstein series, etc. (explicit formulas)), 58J52, 11M06. arXiv math.NT, math.SP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#3838. MSC 11M36 (Selberg zeta functions and regularized determinants; applications to spectral theory, Dirichlet series, Eisenstein series, etc. (explicit formulas)), 58J52, 11M06. arXiv math.NT, math.SP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let a₁, a₂, … be positive numbers, and put ζ<sub>A</sub>(s) = ∑ aₙ⁻ˢ. Suppose that the sum converges when the real part of s is large, and that the function continues analytically to a neighbourhood of s = 0. The zeta-regularised product of the aₙ is exp(−ζ<sub>A</sub>′(0)). For a finite list this is the usual product, because the derivative of a⁻ˢ at s = 0 is −log a. The zeta-regularised determinant of an operator, such as a Laplacian, is the zeta-regularised product of its eigenvalues (Ray and Singer).
 
@@ -7312,7 +7312,7 @@
 
 **Remember:** Define ζ(s, a) = ∑ (n + a)<sup>−s</sup> with residue 1 at s = 1; summing χ(a)ζ(s, a/q) cancels poles for nonprincipal χ.
 
-*True by definition.* Rank \#6143. MSC 11M35 (Hurwitz and Lerch zeta functions). arXiv math.NT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#4295. MSC 11M35 (Hurwitz and Lerch zeta functions). arXiv math.NT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Hurwitz zeta function ζ(s,a), for a &gt; 0, is the sum of (n+a)⁻ˢ over integers n ≥ 0, for Re s &gt; 1. It continues to the whole plane with one simple pole, at s = 1, of residue 1.
 
@@ -7328,7 +7328,7 @@
 
 **Remember:** Track S(T) = arg ζ(½ + iT)/π continuously from s = 2; the argument principle gives N(T) = 1 + θ(T)/π + S(T).
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#6155. MSC 11M26 (Nonreal zeros of ζ (s) and L(s, χ); Riemann and other hypotheses). arXiv math.NT, math.CV. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#7675. MSC 11M26 (Nonreal zeros of ζ (s) and L(s, χ); Riemann and other hypotheses). arXiv math.NT, math.CV. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Let T &gt; 0 avoid the heights of nontrivial zeta zeros. The function S(T) is the argument of ζ(½+iT) divided by π. The argument starts at zero at ζ(2) and is followed continuously along the segments from 2 to 2+iT to ½+iT (our own).
 
@@ -7344,7 +7344,7 @@
 
 **Remember:** Form F = ζ L(χ<sub>1</sub>)L(χ<sub>2</sub>)L(χ<sub>1</sub>χ<sub>2</sub>) with −F′/F ≥ 0; one pole at 1 allows at most one near-1 real zero.
 
-*Makes the theorem clean to state or prove.* Rank \#6163. MSC 11M20 (Real zeros of L(s, χ); results on L(1, χ)), 11R11. arXiv math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#8062. MSC 11M20 (Real zeros of L(s, χ); results on L(1, χ)), 11R11. arXiv math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For distinct primitive quadratic characters χ₁ and χ₂, the product function is F(s) = ζ(s)L(s,χ₁)L(s,χ₂)L(s,χ₁χ₂), where χ₁χ₂(n) = χ₁(n)χ₂(n). The Dirichlet series of −F′/F has the nonnegative coefficients Λ(n)(1+χ₁(n))(1+χ₂(n)) (our own).
 
@@ -7360,7 +7360,7 @@
 
 **Remember:** Weight χ(n)exp(−πn²t/q) by n<sup>a</sup> where χ(−1) = (−1)<sup>a</sup>; matching parity stops odd sums from vanishing in Mellin.
 
-*True by definition.* Rank \#7088. MSC 11M06 (ζ (s) and L(s, χ)). arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#7987. MSC 11M06 (ζ (s) and L(s, χ)). arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The parity of a nontrivial primitive character χ modulo q is the a in {0,1} with χ(−1) = (−1)ᵃ. Its theta series is Θ(t) = ∑ nᵃχ(n)exp(−πn²t/q), summed over the nonzero integers n, for t &gt; 0. The factor nᵃ makes the terms at n and −n equal instead of cancelling (our own).
 
@@ -7376,7 +7376,7 @@
 
 **Remember:** Rotate ζ(½ + it) by θ(t) and truncate both dual sums at ⌊√(t/2π)⌋; stationary phase gives O(t<sup>−1/4</sup>) error.
 
-*Makes the theorem clean to state or prove.* Rank \#8140. MSC 11M06 (ζ (s) and L(s, χ)). arXiv math.NT, math.CV. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#6178. MSC 11M06 (ζ (s) and L(s, χ)). arXiv math.NT, math.CV. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Riemann–Siegel theta function is θ(t) = Im log Γ(¼ + it/2) − (t/2)log π, with the continuous logarithm real at zero. The balanced cutoff at height t &gt; 0 is m = ⌊√(t/(2π))⌋, the common length of the two Dirichlet sums that approximate ζ(½ + it).
 
@@ -7394,7 +7394,7 @@
 
 **Remember:** Multiply nested sums by interleaving indices and adding ties; the stuffle law closes MZVs into a ℚ-algebra.
 
-*True by definition.* Rank \#8152. MSC 11M32 (Multiple Dirichlet series and zeta functions and multizeta values), 16T30. arXiv math.NT, math.QA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8329. MSC 11M32 (Multiple Dirichlet series and zeta functions and multizeta values), 16T30. arXiv math.NT, math.QA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For positive integers k₁,…,kᵣ with k₁ ≥ 2, the multiple zeta value ζ(k₁,…,kᵣ) sums ∏ nᵢ<sup>(−kᵢ)</sup> over integers n₁ &gt; ⋯ &gt; nᵣ ≥ 1. The stuffle of two index lists lists every way to merge their summation variables into one decreasing order. It sums all order-preserving interleavings, where one entry from each list may share a place and then the entries add, counting each interleaving separately.
 
@@ -7413,7 +7413,7 @@
 
 **Remember:** Factor ζ<sub>K</sub>(s)/ζ(s) = L(s, χ<sub>D</sub>); since ζ &lt; 0 on (0, 1), ζ<sub>K</sub> and L(s, χ<sub>D</sub>) share identical real zeros.
 
-*True by definition.* Rank \#9030. MSC 11M20 (Real zeros of L(s, χ); results on L(1, χ)), 11R11. arXiv math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#9331. MSC 11M20 (Real zeros of L(s, χ); results on L(1, χ)), 11R11. arXiv math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Let K be a quadratic field of discriminant D, with Dedekind zeta function ζᴷ and primitive quadratic character χᴰ. The zeta quotient of K is ζᴷ(s)/ζ(s), and it equals L(s,χᴰ).
 
@@ -7429,7 +7429,7 @@
 
 **Remember:** Sum y<sup>s</sup>/\|cz + d\|<sup>2s</sup> over coprime (c, d); SL<sub>2</sub>(ℤ)-invariance continues binary Epstein zeta and Kronecker limits.
 
-*True by definition.* Rank \#9048. MSC 11M41 (Other Dirichlet series and zeta functions), 11F30. arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#10571. MSC 11M41 (Other Dirichlet series and zeta functions), 11F30. arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For z = x + iy in the upper half-plane and Re s &gt; 1, the real analytic Eisenstein series is E(z, s) = ½ ∑<sub>gcd(c,d)=1</sub> y<sup>s</sup> / \|cz + d\|<sup>2s</sup>, an SL<sub>2</sub>(ℤ)-invariant eigenfunction of the hyperbolic Laplacian Δ = −y²(∂<sub>x</sub>² + ∂<sub>y</sub>²) with eigenvalue s(1 − s).
 
@@ -7447,7 +7447,7 @@
 
 **Remember:** Twist Hurwitz zeta by zⁿ into Φ(z, s, α) = ∑ zⁿ(n+α)<sup>−s</sup>; z ≠ 1 kills the s = 1 pole in one Mellin integral.
 
-*Makes the theorem clean to state or prove.* Rank \#9830. MSC 11M35 (Hurwitz and Lerch zeta functions). arXiv math.NT, math.CA. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#8938. MSC 11M35 (Hurwitz and Lerch zeta functions). arXiv math.NT, math.CA. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Lerch transcendent is Φ(z, s, α) = ∑<sub>n=0</sub><sup>∞</sup> zⁿ (n + α)<sup>−s</sup> (for α &gt; 0 and \|z\| &lt; 1, or \|z\| = 1 and Re s &gt; 1), specializing to the Hurwitz zeta function at z = 1 and the polylogarithm Li<sub>s</sub>(z)/z at α = 1.
 
@@ -7465,7 +7465,7 @@
 
 **Remember:** Require F(s) = exp(∑ b(p<sup>r</sup>)p<sup>−rs</sup>) with \|b(p<sup>r</sup>)\| ≤ C p<sup>rθ</sup> (θ &lt; ½); exponentiation prevents Re s &gt; 1 zeros.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#10511. MSC 11M41 (Other Dirichlet series and zeta functions). arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples. Confidence: medium.* Rank \#10310. MSC 11M41 (Other Dirichlet series and zeta functions). arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The Selberg Euler product axiom says that a Dirichlet series F is an exponential, F(s) = exp(∑ₙ b(n)n⁻ˢ) for Re s &gt; 1. Here b(n) is zero unless n is a prime power. Some constants C &gt; 0 and θ &lt; ½ must satisfy \|b(pʳ)\| ≤ Cp<sup>(rθ)</sup> for every prime p and integer r ≥ 1.
 
@@ -7481,7 +7481,7 @@
 
 **Remember:** Write ζ(s<sub>1</sub>, …, s<sub>r</sub>) as an ordered integral of dt/t and dt/(1 − t); partitioning simplex products yields the shuffle algebra.
 
-*True by definition.* Rank \#12831. MSC 11M32 (Multiple Dirichlet series and zeta functions and multizeta values). arXiv math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#8454. MSC 11M32 (Multiple Dirichlet series and zeta functions and multizeta values). arXiv math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The word integral of a string of zeros and ones is an iterated integral over 1 &gt; t₁ &gt; ⋯ &gt; tₖ &gt; 0. Letter zero gives dt/t and letter one gives dt/(1−t), and a multiple zeta value encodes each index s as s−1 zeros then a one. The shuffle of two words is the sum of all interleavings that keep the order of each word, counted separately.
 
@@ -7501,7 +7501,7 @@
 
 **Remember:** Define Π<sub>0</sub>(x) by adding 1/(2n) when x = p<sup>n</sup>; averaging left and right limits makes Perron's integral exact at jumps.
 
-*Rules out counterexamples.* Rank \#732. MSC 11N05 (Distribution of primes), 11M26. arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#1305. MSC 11N05 (Distribution of primes), 11M26. arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Riemann's prime-power count Π₀(x), for x &gt; 1, adds 1/n for each prime power pⁿ &lt; x and adds 1/(2n) when pⁿ = x. So at each jump it takes the average of its left and right limits.
 
@@ -7520,7 +7520,7 @@
 
 **Remember:** Bound the sifted indicator by (∑<sub>d\|n</sub> λ<sub>d</sub>)² with λ<sub>1</sub> = 1; positivity turns sieving into quadratic minimization.
 
-*True by definition.* Rank \#1750. MSC 11N35 (Sieves). arXiv math.NT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#4642. MSC 11N35 (Sieves). arXiv math.NT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Choose finitely many primes, and call an integer sifted if none of them divides it. Give each divisor d of their product a real number λ(d), with λ(1) = 1. Selberg's sieve assigns to each integer n the square of the sum of λ(d) over these d that divide n (our own).
 
@@ -7536,7 +7536,7 @@
 
 **Remember:** Taking worst-case errors over t ≤ x and coprime a lets Bombieri–Vinogradov match GRH on average up to moduli √x/(log x)<sup>B</sup>.
 
-*True by definition.* Rank \#1758. MSC 11N13 (Primes in congruence classes). arXiv math.NT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#4289. MSC 11N13 (Primes in congruence classes). arXiv math.NT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For gcd(a,q) = 1, the error E(t;q,a) is ∑ log p over prime powers pᵏ ≤ t with pᵏ ≡ a mod q, minus t/φ(q). Here φ(q) counts the classes coprime to q. The maximal error D(x;q) is the largest \|E(t;q,a)\| over all such a and all endpoints 0 ≤ t ≤ x.
 
@@ -7554,7 +7554,7 @@
 
 **Remember:** Integrating local prime density 1/log t gives Li(x), capturing all powers of 1/log x so RH cuts error to O(√x log x).
 
-*Makes the theorem clean to state or prove.* Rank \#2376. MSC 11N05 (Distribution of primes), 11M26. arXiv math.NT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#3115. MSC 11N05 (Distribution of primes), 11M26. arXiv math.NT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The logarithmic integral Li(x) = ∫₂ˣ dt/log t adds up the prime density 1/log t at each point up to x. The simpler main term x/log x uses the density at the right endpoint for the whole range.
 
@@ -7572,7 +7572,7 @@
 
 **Remember:** Normalizing strongly additive f by mean ∑ f(p)/p and diverging variance ∑ f(p)²/p yields the Erdős–Kac Gaussian.
 
-*Rules out counterexamples.* Rank \#2388. MSC 11N60 (Distribution functions associated with additive and positive multiplicative functions). arXiv math.NT, math.PR. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#5436. MSC 11N60 (Distribution functions associated with additive and positive multiplicative functions). arXiv math.NT, math.PR. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A real function f is strongly additive if f(n) is the sum of f(p) over the distinct primes p dividing n. Its variance up to x is B(x)² = ∑ f(p)²/p over primes p ≤ x.
 
@@ -7588,7 +7588,7 @@
 
 **Remember:** Dualizing the exponential-sum matrix preserves operator norm, converting arithmetic sieve bounds into δ-spaced circle norms.
 
-*True by definition.* Rank \#3149. MSC 11N35 (Sieves). arXiv math.NT. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#6775. MSC 11N35 (Sieves). arXiv math.NT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The operator norm of a matrix is the largest ratio of output length to input length, over nonzero inputs. The adjoint of a matrix is its conjugate transpose, and it has the same operator norm.
 
@@ -7604,7 +7604,7 @@
 
 **Remember:** Subtracting half the count of three-prime products p₁p₂p₃ lets an upper-bound sieve certify p + P₂ representations of even N.
 
-*Makes the theorem clean to state or prove.* Rank \#3161. MSC 11N36 (Applications of sieve methods), 11P32. arXiv math.NT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#3245. MSC 11N36 (Applications of sieve methods), 11P32. arXiv math.NT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Chen's weighted sieve counts primes p &lt; N for which N − p has no prime factor below N<sup>1/10</sup>, minus half the weighted count of N − p = p₁p₂p₃ with controlled factor sizes, isolating primes and semiprimes (P₂).
 
@@ -7622,7 +7622,7 @@
 
 **Remember:** Bounding the least prime by p(a,d) &lt; c d<sup>L</sup> focuses the explicit formula on zero-free, zero-density, and repulsion.
 
-*Makes the theorem clean to state or prove.* Rank \#5143. MSC 11N13 (Primes in congruence classes). arXiv math.NT. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove.* Rank \#7066. MSC 11N13 (Primes in congruence classes). arXiv math.NT. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** For coprime integers 1 ≤ a &lt; d, let p(a, d) be the smallest prime in the progression a + nd. Linnik's constant is the infimum of exponents L such that p(a, d) ≪ d<sup>L</sup> uniformly over all coprime pairs (a, d).
 
@@ -7640,7 +7640,7 @@
 
 **Remember:** Even/odd prime-factor parity weights (1 ± λ(n))/2 match all divisor sums yet miss primes, proving parity limits.
 
-*Makes the theorem clean to state or prove.* Rank \#5153. MSC 11N35 (Sieves). arXiv math.NT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#9619. MSC 11N35 (Sieves). arXiv math.NT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The Liouville sign is λ(n) = (−1)<sup>Ω</sup>(n), where Ω(n) counts the prime factors of n with multiplicity. On the integers 1 ≤ n ≤ x, the even weight is (1+λ(n))/2 and the odd weight is (1−λ(n))/2. For each weight, r(d) is its total on the multiples of d, minus x/(2d).
 
@@ -7658,7 +7658,7 @@
 
 **Remember:** Weighting prime powers p<sup>k</sup> ≡ a mod q by log p makes ψ(x;q,a) linear in characters, yielding uniform bounds for q ≤ (log x)<sup>A</sup>.
 
-*Makes the theorem clean to state or prove.* Rank \#6177. MSC 11N13 (Primes in congruence classes). arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#8766. MSC 11N13 (Primes in congruence classes). arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The weighted prime count ψ(x;q,a) is the sum of the von Mangoldt weight Λ(n) over n ≤ x with n ≡ a mod q. Here Λ(n) = log p when n is a power of a prime p, and Λ(n) = 0 otherwise. Write φ(q) for the number of classes modulo q that are coprime to q.
 
@@ -7674,7 +7674,7 @@
 
 **Remember:** Defining ρ(u) = 1 on \[0,1\] with uρ′(u) = −ρ(u−1) encodes recursive largest-prime stripping and yields Ψ(x, x<sup>1/u</sup>) \~ xρ(u).
 
-*True by definition.* Rank \#6185. MSC 11N25 (Distribution of integers with specified multiplicative constraints). arXiv math.NT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*True by definition.* Rank \#8848. MSC 11N25 (Distribution of integers with specified multiplicative constraints). arXiv math.NT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The Dickman function ρ is the continuous function that equals 1 on \[0,1\] and satisfies the delay equation uρ′(u) = −ρ(u−1) for u &gt; 1.
 
@@ -7690,7 +7690,7 @@
 
 **Remember:** Summing \|f(p<sup>k</sup>)\|²/p<sup>k</sup> over prime powers p<sup>k</sup> ≤ x gives a universal L² concentration bound for all additive f.
 
-*Rules out counterexamples.* Rank \#6193. MSC 11N60 (Distribution functions associated with additive and positive multiplicative functions). arXiv math.NT, math.PR. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#11080. MSC 11N60 (Distribution functions associated with additive and positive multiplicative functions). arXiv math.NT, math.PR. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A function f on the positive integers is additive if f(ab) = f(a)+f(b) for coprime a and b. Its variance up to x is B(x)² = ∑ \|f(q)\|²/q over all prime powers q = pᵏ ≤ x, not only primes. Its centre is A(x) = ∑ f(q)(1−1/p)/q over the same prime powers.
 
@@ -7706,7 +7706,7 @@
 
 **Remember:** Controlling the ratio u = log D / log z between level and sifting limit makes combinatorial sieves asymptotic.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#7105. MSC 11N35 (Sieves). arXiv math.NT. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9870. MSC 11N35 (Sieves). arXiv math.NT. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** In a sieve problem with sifting limit z and level of distribution D, the fundamental lemma introduces the sifting parameter u = (log D)/(log z) and assumes average congruence density κ across primes up to z.
 
@@ -7724,7 +7724,7 @@
 
 **Remember:** Measure prime set A by lim<sub>s→1+</sub> (∑<sub>p∈A</sub> p<sup>−s</sup>)/(∑<sub>p</sub> p<sup>−s</sup>); log L(s, χ) orthogonality yields 1/φ(q) immediately.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#8161. MSC 11N13 (Primes in congruence classes), 11R45. arXiv math.NT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10518. MSC 11N13 (Primes in congruence classes), 11R45. arXiv math.NT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The Dirichlet density of a set A of primes is the limit of (∑<sub>p∈A</sub> p⁻ˢ)/(∑<sub>p</sub> p⁻ˢ) as s decreases to 1, if the limit exists. It is the share of the divergent sum ∑ p⁻ˢ that comes from A.
 
@@ -7742,7 +7742,7 @@
 
 **Remember:** Truncating Möbius sums at even or odd prime-factor depths bounds sifted sets cleanly, proving Brun's twin-prime bound.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#8170. MSC 11N35 (Sieves), 11N36. arXiv math.NT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9558. MSC 11N35 (Sieves), 11N36. arXiv math.NT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Brun's pure sieve replaces the exact sifting indicator ∑<sub>d\|n, d\|P(z)</sub> μ(d) by upper and lower truncations restricted to divisors with at most 2r or 2r − 1 prime factors, trading exactness for far fewer remainder terms.
 
@@ -7760,7 +7760,7 @@
 
 **Remember:** Excluding squares and −1 isolates integers generating (ℤ/pℤ)<sup>×</sup> for a positive Artin-constant density under GRH.
 
-*Rules out counterexamples.* Rank \#9057. MSC 11N69 (Distribution of integers in special residue classes), 11A07. arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#6115. MSC 11N69 (Distribution of integers in special residue classes), 11A07. arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An integer a is a primitive root modulo a prime p if a generates the cyclic multiplicative group (ℤ/pℤ)<sup>×</sup>; Artin's hypothesis excludes a = −1 and perfect squares, which can never generate (ℤ/pℤ)<sup>×</sup> for large p.
 
@@ -7778,7 +7778,7 @@
 
 **Remember:** Normalizing complex power sums ∑ b<sub>n</sub> z<sub>n</sub><sup>ν</sup> by max \|z<sub>n</sub>\| yields universal lower bounds over N consecutive powers.
 
-*Makes the theorem clean to state or prove.* Rank \#9841. MSC 11N30 (Turán theory). arXiv math.NT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#12801. MSC 11N30 (Turán theory). arXiv math.NT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Turán's power-sum method studies generalized power sums s\_ν = ∑<sub>n=1</sub><sup>N</sup> b<sub>n</sub> z<sub>n</sub><sup>ν</sup> over a short window m + 1 ≤ ν ≤ m + N of integer exponents, normalized by either min \|z<sub>n</sub>\| (first main theorem) or max \|z<sub>n</sub>\| (second main theorem).
 
@@ -7796,7 +7796,7 @@
 
 **Remember:** Setting ω(u) = 1/u on \[1,2\] and (uω)′ = ω(u−1) tracks least-prime removal, giving x<sup>1/u</sup>-rough asymptotics.
 
-*Makes the theorem clean to state or prove.* Rank \#9853. MSC 11N36 (Applications of sieve methods). arXiv math.NT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#11119. MSC 11N36 (Applications of sieve methods). arXiv math.NT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A positive integer is y-rough if it has no prime factor below y. Buchstab's function ω(u) equals 1/u for 1 ≤ u ≤ 2. For u &gt; 2 it is the continuous solution of the delay equation (uω(u))′ = ω(u−1).
 
@@ -7816,7 +7816,7 @@
 
 **Remember:** Truncate μ at V and Λ at U; algebraic convolution expands Λ into Type I divisor sums and Type II bilinear sums.
 
-*True by definition.* Rank \#10523. MSC 11N05 (Distribution of primes). arXiv math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#12152. MSC 11N05 (Distribution of primes). arXiv math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a cutoff V ≥ 1, the short part μₛ of the Möbius function μ equals μ(n) for n ≤ V and zero for n &gt; V. The long part is μℓ = μ − μₛ. The von Mangoldt function Λ splits in the same way at a cutoff U ≥ 1 into Λₛ and Λℓ.
 
@@ -7832,7 +7832,7 @@
 
 **Remember:** Grouping sifted integers by least prime p gives S(A, y) = S(A, z) − ∑<sub>z≤p&lt;y</sub> S(A<sub>p</sub>, p), letting sieves iterate.
 
-*Rules out counterexamples.* Rank \#10536. MSC 11N36 (Applications of sieve methods). arXiv math.NT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Rules out counterexamples.* Rank \#11320. MSC 11N36 (Applications of sieve methods). arXiv math.NT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For a finite set A of positive integers, the sifting function S(A,z) counts the members of A with no prime factor below z. For a prime p, the set Aₚ consists of the quotients n/p for the n in A that p divides.
 
@@ -7851,7 +7851,7 @@
 
 **Remember:** Counting index-n subgroups a<sub>n</sub>(G) turns nilpotent group enumeration into an Euler product of p-adic subgroup zeta functions.
 
-*Makes the theorem clean to state or prove.* Rank \#10546. MSC 11N45 (Asymptotic results on counting functions for algebraic and topological structures), 20E07. arXiv math.NT, math.GR. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#12020. MSC 11N45 (Asymptotic results on counting functions for algebraic and topological structures), 20E07. arXiv math.NT, math.GR. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a finitely generated group G, the subgroup growth function a<sub>n</sub>(G) counts subgroups H ≤ G of index n, and its subgroup zeta function is the Dirichlet series ζ<sub>G</sub>(s) = ∑<sub>n≥1</sub> a<sub>n</sub>(G) n<sup>−s</sup>.
 
@@ -7869,7 +7869,7 @@
 
 **Remember:** Maximizing σ(n)/n<sup>1+ε</sup> decouples prime exponents independently and isolates extremal tests for Robin's RH criterion.
 
-*Makes the theorem clean to state or prove.* Rank \#10558. MSC 11N56 (Rate of growth of arithmetic functions), 11M26. arXiv math.NT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#9562. MSC 11N56 (Rate of growth of arithmetic functions), 11M26. arXiv math.NT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A positive integer n is colossally abundant if there exists ε &gt; 0 such that σ(n)/n<sup>1+ε</sup> ≥ σ(k)/k<sup>1+ε</sup> for every integer k ≥ 1, where σ(k) is the sum of divisors of k.
 
@@ -7887,7 +7887,7 @@
 
 **Remember:** Model additive f(N) by independent X<sub>p</sub> = f(p<sup>V</sup>) with P(V = k) = (1 − 1/p)p<sup>−k</sup>; Kolmogorov's three-series criterion applies.
 
-*Makes the theorem clean to state or prove.* Rank \#11088. MSC 11N60 (Distribution functions associated with additive and positive multiplicative functions). arXiv math.NT, math.PR. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#13047. MSC 11N60 (Distribution functions associated with additive and positive multiplicative functions). arXiv math.NT, math.PR. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Let f be real and additive, so f(ab) = f(a)+f(b) for coprime a and b. Model f(N) by a sum of independent terms Xₚ = f(p<sup>V</sup>), one for each prime p (our own). Here V = k with probability (1−1/p)/pᵏ, the chance that pᵏ exactly divides a random integer (our own).
 
@@ -7903,7 +7903,7 @@
 
 **Remember:** Averaging π(x;4,3) &gt; π(x;4,1) with logarithmic measure dt/t stabilizes oscillations into a definite probability.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11097. MSC 11N13 (Primes in congruence classes). arXiv math.NT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10730. MSC 11N13 (Primes in congruence classes). arXiv math.NT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The logarithmic density of a set E ⊂ \[2, ∞) averages its indicator against the scale-invariant measure dt/t: lim<sub>X→∞</sub> (1/log X) ∫<sub>2</sub><sup>X</sup> 1<sub>E</sub>(t) dt/t. Applied to the race π(x;4,3) &gt; π(x;4,1), it quantifies Chebyshev's bias.
 
@@ -7921,7 +7921,7 @@
 
 **Remember:** Weighting pairs agreeing mod q = p<sup>k</sup> by log p lets Cauchy–Schwarz beat Selberg when few classes are hit.
 
-*Makes the theorem clean to state or prove.* Rank \#11109. MSC 11N35 (Sieves). arXiv math.NT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#12407. MSC 11N35 (Sieves). arXiv math.NT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Let A be a subset of {1,…,N} and Q a finite set of prime powers. A collision modulo q is an ordered pair of distinct members of A that agree modulo q. It has weight Λ(q) = log p, where q is a power of the prime p.
 
@@ -7939,7 +7939,7 @@
 
 **Remember:** Measure f's distance to n<sup>it</sup> by ∑<sub>p≤x</sub> (1 − Re(f(p)p<sup>−it</sup>))/p; its minimum over \|t\| ≤ T bounds \|∑ f(n)\|/x via Halász.
 
-*Makes the theorem clean to state or prove.* Rank \#12731. MSC 11N37 (Asymptotic results on arithmetic functions). arXiv math.NT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#12327. MSC 11N37 (Asymptotic results on arithmetic functions). arXiv math.NT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For multiplicative f with \|f(n)\| ≤ 1, its distance from the power nⁱᵗ is the sum of (1−Re(f(p)exp(−it log p)))/p over primes p ≤ x. Let M be the smallest such distance over \|t\| ≤ T, the distance to the nearest power.
 
@@ -7958,7 +7958,7 @@
 
 **Remember:** Combining three q-products into ∑ x<sup>n²</sup>y<sup>2n</sup> specializes directly to pentagonal numbers, thetas, and Rogers–Ramanujan.
 
-*Makes the theorem clean to state or prove.* Rank \#2398. MSC 11P84 (Partition identities; identities of Rogers-Ramanujan type), 11F27, 33D15. arXiv math.NT, math.CO. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#1638. MSC 11P84 (Partition identities; identities of Rogers-Ramanujan type), 11F27, 33D15. arXiv math.NT, math.CO. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Jacobi triple product attaches to \|x\| &lt; 1 and y ≠ 0 the three-factor infinite product ∏<sub>m≥1</sub> (1 − x<sup>2m</sup>)(1 + x<sup>2m−1</sup>y²)(1 + x<sup>2m−1</sup>y<sup>−2</sup>), balancing positive and negative y-powers.
 
@@ -7976,7 +7976,7 @@
 
 **Remember:** Encoding p(n) as ∑ p(n)q<sup>n</sup> = ∏(1 − q<sup>k</sup>)<sup>-1</sup> turns partition counting into complex contour analysis on \|q\| &lt; 1.
 
-*Makes the theorem clean to state or prove.* Rank \#3171. MSC 11P82 (Analytic theory of partitions). arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#5745. MSC 11P82 (Analytic theory of partitions). arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The partition generating function encodes p(n) as the power series ∑<sub>n≥0</sub> p(n)q<sup>n</sup> = ∏<sub>k≥1</sub> (1 − q<sup>k</sup>)<sup>−1</sup> for \|q\| &lt; 1, expanding each geometric factor (1 − q<sup>k</sup>)<sup>−1</sup> as multiplicities of part k.
 
@@ -7994,7 +7994,7 @@
 
 **Remember:** Requiring adjacent parts to differ by at least 2 matches partitions into parts ≡ ±1 mod 5 via the q-series ∑ q<sup>n²</sup>/(q;q)<sub>n</sub>.
 
-*Makes the theorem clean to state or prove.* Rank \#3180. MSC 11P84 (Partition identities; identities of Rogers-Ramanujan type). arXiv math.NT, math.CO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#3770. MSC 11P84 (Partition identities; identities of Rogers-Ramanujan type). arXiv math.NT, math.CO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A Rogers–Ramanujan gap-2 partition is a partition whose parts satisfy λ<sub>i</sub> − λ<sub>i+1</sub> ≥ 2 (and λ<sub>k</sub> ≥ 2 for the second identity); its generating function is ∑<sub>n≥0</sub> q<sup>n²</sup>/(q;q)<sub>n</sub> (or q<sup>n²+n</sup> for the second).
 
@@ -8012,7 +8012,7 @@
 
 **Remember:** Separate α near low-denominator rationals a/q from minor arcs; Diophantine cancellation makes minor-arc integrals negligible.
 
-*Makes the theorem clean to state or prove.* Rank \#4165. MSC 11P32 (Goldbach-type theorems; other additive questions involving primes), 11P55, 11L07. arXiv math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#6405. MSC 11P32 (Goldbach-type theorems; other additive questions involving primes), 11P55, 11L07. arXiv math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For large N and B &gt; 0, put L = (log N)ᴮ. The minor arcs are the α modulo one that lie farther than 2L/(qN) from every reduced fraction a/q with 1 ≤ q ≤ L (our own). Let S(α) = ∑ Λ(n)exp(2πiαn) over n ≤ N, with Λ the von Mangoldt function.
 
@@ -8032,7 +8032,7 @@
 
 **Remember:** Tracking L<sub>P</sub>(t) = \|tP ∩ ℤ<sup>d\|</sup> over integer dilations yields a degree-d polynomial with interior reciprocity at −t.
 
-*Makes the theorem clean to state or prove.* Rank \#4180. MSC 11P21 (Lattice points in specified regions), 52B20, 13F70. arXiv math.NT, math.CO. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#5605. MSC 11P21 (Lattice points in specified regions), 52B20, 13F70. arXiv math.NT, math.CO. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For a d-dimensional integral polytope P ⊂ ℝ<sup>d</sup>, the Ehrhart counting function is L<sub>P</sub>(t) = \|tP ∩ ℤ<sup>d\|</sup> for positive integers t, encoded via the cone over P × {1} in ℝ<sup>d+1</sup>.
 
@@ -8050,7 +8050,7 @@
 
 **Remember:** Weighting prime triples a+b+c = N by Λ(a)Λ(b)Λ(c) smooths prime-power noise so the circle method yields ½G(N)N² directly.
 
-*Makes the theorem clean to state or prove.* Rank \#6206. MSC 11P32 (Goldbach-type theorems; other additive questions involving primes), 11P55. arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#10740. MSC 11P32 (Goldbach-type theorems; other additive questions involving primes), 11P55. arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The von Mangoldt weight Λ(m) is log p when m is a power of a prime p, and zero otherwise. Let r(N) be the sum of Λ(a)Λ(b)Λ(c) over the ordered triples of positive integers with a+b+c = N.
 
@@ -8068,7 +8068,7 @@
 
 **Remember:** Multi-step boxes {a + ∑ n<sub>i</sub> q<sub>i</sub> : 0 ≤ n<sub>i</sub> &lt; L<sub>i</sub>} form the exact class modeling every small-doubling set in ℤ.
 
-*Makes the theorem clean to state or prove.* Rank \#6217. MSC 11P70 (Inverse problems of additive number theory, including sumsets), 11B25. arXiv math.NT, math.CO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove.* Rank \#8262. MSC 11P70 (Inverse problems of additive number theory, including sumsets), 11B25. arXiv math.NT, math.CO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A generalized arithmetic progression (GAP) of dimension d in an abelian group is a set {a + n₁q₁ + … + n<sub>d</sub> q<sub>d</sub> : 0 ≤ n<sub>i</sub> &lt; L<sub>i</sub>}, generalizing 1D arithmetic progressions to d-dimensional boxes.
 
@@ -8086,7 +8086,7 @@
 
 **Remember:** Defining d(A, B) = log(\|A−B\|/√(\|A\|\|B\|)) turns multiplicative difference-set bounds into an additive triangle inequality.
 
-*Makes the theorem clean to state or prove.* Rank \#6228. MSC 11P70 (Inverse problems of additive number theory, including sumsets). arXiv math.NT, math.CO. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#11598. MSC 11P70 (Inverse problems of additive number theory, including sumsets). arXiv math.NT, math.CO. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For finite nonempty subsets A, B of an abelian group, the Ruzsa distance is d(A, B) = log(\|A − B\|/√(\|A\|\|B\|)), a symmetric nonnegative measure of how well A and B align additively.
 
@@ -8104,7 +8104,7 @@
 
 **Remember:** Integrating \|∑ e(P(x)α)\|<sup>2<sup>ν</sup></sup> pairs Weyl differencing with divisor bounds inductively to tame minor arcs.
 
-*Makes the theorem clean to state or prove.* Rank \#7117. MSC 11P55 (Applications of the Hardy-Littlewood method), 11L15. arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#11160. MSC 11P55 (Applications of the Hardy-Littlewood method), 11L15. arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a degree-k integer polynomial P and Weyl sum f(α) = ∑<sub>x=1</sub><sup>N</sup> e(P(x)α), Hua's moment integral is ∫<sub>0</sub><sup>1</sup> \|f(α)\|<sup>2<sup>ν</sup></sup> dα for 1 ≤ ν ≤ k, measuring mean-value cancellation over the circle.
 
@@ -8122,7 +8122,7 @@
 
 **Remember:** Minimizing \|X + B\|/\|X\| over nonempty X ⊂ A passes inductively from \|A + B\| ≤ K\|A\| to \|kB − ℓB\| ≤ K<sup>k+ℓ</sup>\|A\|.
 
-*Makes the theorem clean to state or prove.* Rank \#7127. MSC 11P70 (Inverse problems of additive number theory, including sumsets). arXiv math.NT, math.CO. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#10584. MSC 11P70 (Inverse problems of additive number theory, including sumsets). arXiv math.NT, math.CO. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For finite sets A, B in an abelian group, Petridis's magnification ratio minimizes \|X + B\|/\|X\| over all nonempty subsets X ⊂ A, isolating the tightest additive expansion bottleneck inside A.
 
@@ -8140,7 +8140,7 @@
 
 **Remember:** Requiring a bijection to preserve 8-fold sum equalities embeds integer sumsets in ℤ/qℤ with no wrap collisions.
 
-*Rules out counterexamples.* Rank \#8176. MSC 11P70 (Inverse problems of additive number theory, including sumsets), 11B30. arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#12348. MSC 11P70 (Inverse problems of additive number theory, including sumsets), 11B30. arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Freiman isomorphism of order 8 is a bijection between subsets of abelian groups that preserves equality of sums of eight elements. That is, two sums of eight elements, repeats allowed, are equal exactly when the sums of their images are equal. The set 8A−8A consists of the differences of two such sums from A.
 
@@ -8156,7 +8156,7 @@
 
 **Remember:** Shift ∏ (1 − q<sup>n</sup>) by q<sup>1/24</sup> to form η(τ) = q<sup>1/24</sup>/P(q); modular inversion gives partition asymptotics.
 
-*True by definition.* Rank \#9077. MSC 11P82 (Analytic theory of partitions). arXiv math.NT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#3011. MSC 11P82 (Analytic theory of partitions). arXiv math.NT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Let P(q) = ∑ p(n)qⁿ be the partition generating function, with q = exp(2πiτ) and τ in the upper half-plane. The Dedekind eta function is the shifted reciprocal η(τ) = q<sup>(1/24)</sup>/P(q).
 
@@ -8176,7 +8176,7 @@
 
 **Remember:** Writing 1<sub>n=0</sub> via smooth divisor differences expands δ(n) in Ramanujan sums, replacing sharp Farey arcs.
 
-*True by definition.* Rank \#9088. MSC 11P55 (Applications of the Hardy-Littlewood method), 11D45. arXiv math.NT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*True by definition.* Rank \#10384. MSC 11P55 (Applications of the Hardy-Littlewood method), 11D45. arXiv math.NT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Fix Q &gt; 2 and a smooth function ω supported on \[½,1\] and positive inside, and set C = Q/∑ⱼ≥₁ ω(j/Q). The weight is h(x,y) = ∑ⱼ≥₁ \[ω(xj)−ω(\|y\|/(xj))\]/(xj) (our own). The Ramanujan sum c(q,n) is the sum of exp(2πian/q) over units a modulo q.
 
@@ -8194,7 +8194,7 @@
 
 **Remember:** Multiplying normalized mod-p counts of triples summing to N gives G(N), vanishing on even N and positive on odd N.
 
-*Makes the theorem clean to state or prove.* Rank \#9864. MSC 11P32 (Goldbach-type theorems; other additive questions involving primes), 11P55. arXiv math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#12585. MSC 11P32 (Goldbach-type theorems; other additive questions involving primes), 11P55. arXiv math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a prime p, the local factor σ(p,N) is p/(p−1)³ times the number of triples of nonzero residues modulo p with sum N. The singular series G(N) is the product of σ(p,N) over all primes p.
 
@@ -8212,7 +8212,7 @@
 
 **Remember:** Convolving power density t<sup>1/k−1</sup>/k with itself s times gives Waring's factor Γ(1+1/k)<sup>s</sup> N<sup>s/k−1</sup>/Γ(s/k).
 
-*Makes the theorem clean to state or prove.* Rank \#9876. MSC 11P55 (Applications of the Hardy-Littlewood method), 11P05. arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#7027. MSC 11P55 (Applications of the Hardy-Littlewood method), 11P05. arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The power density is f(t) = t<sup>(1/k−1)</sup>/k for t &gt; 0 and f(t) = 0 for t ≤ 0. It is the density of the kth powers xᵏ of the positive reals x (our own). For integers k, s ≥ 2, the real factor at N is the s-fold convolution of f with itself, evaluated at N.
 
@@ -8232,7 +8232,7 @@
 
 **Remember:** Define G(k) as the kth powers needed for all large integers; dropping small bottlenecks shrinks 2<sup>k</sup> down to O(k log k).
 
-*Rules out counterexamples.* Rank \#11118. MSC 11P05 (Waring's problem and variants). arXiv math.NT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Rules out counterexamples.* Rank \#7417. MSC 11P05 (Waring's problem and variants). arXiv math.NT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** In Waring's problem, g(k) is the least s such that every positive integer is a sum of at most s positive kth powers. The number G(k) is the least s that works for every sufficiently large integer.
 
@@ -8250,7 +8250,7 @@
 
 **Remember:** Restricting Waring powers to primes fixes residues mod p<sup>γ</sup> when (p−1) \| k, defining the true local modulus K(k).
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11131. MSC 11P05 (Waring's problem and variants), 11P32. arXiv math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9476. MSC 11P05 (Waring's problem and variants), 11P32. arXiv math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Waring–Goldbach problem asks for the least s such that every sufficiently large integer in the admissible congruence classes modulo K(k) = ∏<sub>(p−1)\|k</sub> p<sup>γ(p,k)</sup> is a sum of s k-th powers of primes.
 
@@ -8268,7 +8268,7 @@
 
 **Remember:** Cutting the circle at Farey mediants pairs each denominator with its inverse mod p, exposing Kloosterman sums.
 
-*Makes the theorem clean to state or prove.* Rank \#11141. MSC 11P55 (Applications of the Hardy-Littlewood method), 11L05. arXiv math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#13044. MSC 11P55 (Applications of the Hardy-Littlewood method), 11L05. arXiv math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Farey fractions of order Q are the reduced fractions in \[0,1\] with denominator at most Q, in increasing order. The Farey arc of a/p runs to the right as far as the mediant (a+b)/(p+r), where b/r is the next Farey fraction (our own).
 
@@ -8287,7 +8287,7 @@
 
 **Remember:** Define crank as max part (no 1s) or parts exceeding 1-count minus 1-count; it splits p(5n+4), p(7n+5), p(11n+6) evenly.
 
-*Makes the theorem clean to state or prove.* Rank \#12836. MSC 11P83 (Partitions; congruences and congruential restrictions), 05A17. arXiv math.NT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#12633. MSC 11P83 (Partitions; congruences and congruential restrictions), 05A17. arXiv math.NT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For a nonempty partition without ones, its crank is its largest part. For a partition containing ones, its crank is the number of parts larger than the number of ones, minus the number of ones.
 
@@ -8305,7 +8305,7 @@
 
 **Remember:** Call α an algebraic integer when it solves a monic polynomial in ℤ\[x\]; sums and products stay integral.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#104. MSC 11R04 (Algebraic numbers; rings of algebraic integers), 13F05. arXiv math.NT, math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Rules out counterexamples. Confidence: medium.* Rank \#273. MSC 11R04 (Algebraic numbers; rings of algebraic integers), 13F05. arXiv math.NT, math.AC. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** An algebraic integer is a complex number that is a root of a monic integer polynomial, one with leading coefficient 1. The ring of integers of a number field is the set of algebraic integers in the field.
 
@@ -8321,7 +8321,7 @@
 
 **Remember:** Quotient ideles by diagonal K×; Artin reciprocity matches its quotient by the connected part with Gal(K<sup>ab</sup>/K).
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#133. MSC 11R56 (Adèle rings and groups), 11R37. arXiv math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#665. MSC 11R56 (Adèle rings and groups), 11R37. arXiv math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** An idele of a global field K has a nonzero entry in each completion of K, and a unit entry at almost every finite place. The idele class group of K is the quotient of the group of ideles by the diagonal subgroup K×.
 
@@ -8340,7 +8340,7 @@
 
 **Remember:** Every ideal class hits norm ≤ (n!/n<sup>n</sup>)(4/π)<sup>r<sub>2</sub></sup>√\|d\|; finite small primes generate the entire class group.
 
-*True by definition.* Rank \#246. MSC 11R29 (Class numbers, class groups, discriminants), 11H06. arXiv math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#2212. MSC 11R29 (Class numbers, class groups, discriminants), 11H06. arXiv math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let K be a number field of degree n with discriminant d and with r₂ pairs of complex embeddings. Its Minkowski bound is the number M<sub>K</sub> = (n!/nⁿ)(4/π)<sup>r₂</sup>√\|d\|. The ideal class group of K is the group of nonzero fractional ideals of its ring of integers modulo the principal ideals. Its order is the class number, which is 1 exactly when the ring has unique factorization. For an imaginary quadratic field of discriminant d the bound is (2/π)√\|d\|.
 
@@ -8358,7 +8358,7 @@
 
 **Remember:** Make products of K<sub>v</sub> (v ∈ S) and compact O<sub>v</sub> (v ∉ S) open; Tychonoff makes 𝔸<sub>K</sub> locally compact with K discrete.
 
-*True by definition.* Rank \#332. MSC 11R56 (Adèle rings and groups). arXiv math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#754. MSC 11R56 (Adèle rings and groups). arXiv math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let S be a finite set of places of a global field K that contains the archimedean places. Let Uₛ be the product of the completions Kᵥ for v in S and of the local integer rings Oᵥ for v outside S (our own). The restricted product topology on the adeles, which are the union of the sets Uₛ, gives each Uₛ its product topology and makes it open.
 
@@ -8374,7 +8374,7 @@
 
 **Remember:** Take the conjugacy class of automorphisms inducing x ↦ x<sup>p</sup> mod P above p; Chebotarev gives density \|C\|/\|G\| without picking P.
 
-*Makes the theorem clean to state or prove.* Rank \#439. MSC 11R32 (Galois theory), 11R45. arXiv math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#1727. MSC 11R32 (Galois theory), 11R45. arXiv math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Fix an unramified rational prime p in a finite Galois extension L/ℚ and a prime P above p. Its Frobenius is the unique automorphism preserving P that induces x ↦ xᵖ on the residue field (our own). The Frobenius class of p is its conjugacy class.
 
@@ -8392,7 +8392,7 @@
 
 **Remember:** Integrate Schwartz–Bruhat φ(x)χ(x)\|x\|<sup>s</sup> over the ideles; adelic Poisson summation yields continuation and s ↔︎ 1 − s.
 
-*Makes the theorem clean to state or prove.* Rank \#558. MSC 11R42 (Zeta functions and L-functions of number fields), 11R56. arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#2293. MSC 11R42 (Zeta functions and L-functions of number fields), 11R56. arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Tate’s zeta integral takes a Schwartz–Bruhat function φ, a rapidly decaying test function on the adeles of a number field. It also takes a unitary idele class character χ, a continuous homomorphism from the ideles modulo the field to the unit circle. The integral is ∫ φ(x)χ(x)\|x\|ˢ d×x over the ideles, for Re s &gt; 1, with \|x\| the idele norm (our own).
 
@@ -8408,7 +8408,7 @@
 
 **Remember:** Counting ideals of norm ≤ x in Minkowski's logarithmic lattice makes Res<sub>s=1</sub> ζ<sub>K</sub>(s) equal 2<sup>r₁</sup>(2π)<sup>r₂</sup> h R / (w √\|D\|).
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#741. MSC 11R47 (Other analytic theory), 11R42, 11R29. arXiv math.NT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#1864. MSC 11R47 (Other analytic theory), 11R42, 11R29. arXiv math.NT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The analytic class number formula relates the simple pole residue of the Dedekind zeta function ζ<sub>K</sub>(s) at s = 1 to five global invariants of K: class number h, regulator R, roots of unity w, signature (r₁, r₂), and discriminant D.
 
@@ -8426,7 +8426,7 @@
 
 **Remember:** Norm-one idele classes form a compact group, encoding finite Cl(K) and Dirichlet's unit theorem in one fact.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#752. MSC 11R56 (Adèle rings and groups), 11R29, 11R27. arXiv math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#3569. MSC 11R56 (Adèle rings and groups), 11R29, 11R27. arXiv math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An idele of a number field K has a nonzero entry in each completion and a unit entry at almost every finite place. Its norm is the product of the normalized local absolute values of its entries (our own). The norm-one idele class group is the ideles of norm one modulo the diagonal copy of K× (our own).
 
@@ -8444,7 +8444,7 @@
 
 **Remember:** Group complex embeddings into conjugate pairs; the product formula cuts one dimension, leaving unit rank r<sub>1</sub> + r<sub>2</sub> − 1.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#941. MSC 11R27 (Units and factorization). arXiv math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#1782. MSC 11R27 (Units and factorization). arXiv math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** An infinite place of a number field is either a real embedding or a pair of complex conjugate nonreal embeddings into ℂ. Each infinite place gives one absolute value on the field (our own). There are r₁ real places and r₂ complex places.
 
@@ -8460,7 +8460,7 @@
 
 **Remember:** Define ζ<sub>K</sub>(s) = ∑ N(a)<sup>−s</sup> over nonzero ideals a; unique prime-ideal factorization gives ∏<sub>P</sub> (1 − N(P)<sup>−s</sup>)<sup>−1</sup>.
 
-*True by definition. Confidence: medium.* Rank \#946. MSC 11R42 (Zeta functions and L-functions of number fields). arXiv math.NT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition. Confidence: medium.* Rank \#1811. MSC 11R42 (Zeta functions and L-functions of number fields). arXiv math.NT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Dedekind zeta function of a number field is the sum of N(a)⁻ˢ over the nonzero ideals a of its ring of integers, for Re s &gt; 1. Here N(a) is the size of the quotient ring by a.
 
@@ -8476,7 +8476,7 @@
 
 **Remember:** Take the largest abelian extension unramified at all finite and real places; its Galois group is exactly the class group.
 
-*Rules out counterexamples.* Rank \#957. MSC 11R37 (Class field theory), 11R29. arXiv math.NT. Level 3: graduate. Mechanism: Define by Universal Property.
+*Rules out counterexamples.* Rank \#1299. MSC 11R37 (Class field theory), 11R29. arXiv math.NT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The Hilbert class field of a number field K is its largest abelian extension that is unramified at every place. Unramified at a real place means that the real embedding stays real in the larger field.
 
@@ -8494,7 +8494,7 @@
 
 **Remember:** Defining the ray class field of m∞ by splitting of primes ≡ 1 mod m matches ℚ(ζ<sub>m</sub>), proving Kronecker–Weber.
 
-*True by definition.* Rank \#1346. MSC 11R37 (Class field theory), 11R18, 11R20. arXiv math.NT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#5263. MSC 11R37 (Class field theory), 11R18, 11R20. arXiv math.NT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A modulus 𝔪 of a number field K is an ideal of its ring of integers with a set of real embeddings; for ℚ the moduli are m and m∞. A prime ideal is in the trivial ray class of 𝔪 when it is a principal ideal (a) with a ≡ 1 modulo the ideal and a positive in the listed embeddings. The ray class field of 𝔪 is the finite abelian extension L of K (Galois, with commutative Galois group) in which a prime ideal not dividing 𝔪 splits completely, into \[L:K\] different prime ideals, exactly when it is in the trivial ray class. The conductor of an abelian extension is the smallest modulus whose ray class field contains it.
 
@@ -8512,7 +8512,7 @@
 
 **Remember:** Inverting the trace dual of O<sub>L</sub> defines the different 𝔇<sub>L/K</sub>, whose prime divisors are precisely the primes that ramify.
 
-*Makes the theorem clean to state or prove.* Rank \#1768. MSC 11R29 (Class numbers, class groups, discriminants), 11R32. arXiv math.NT. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#5110. MSC 11R29 (Class numbers, class groups, discriminants), 11R32. arXiv math.NT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Let O be the integers of a number field L. Its inverse different consists of x ∈ L with Trₗ/ℚ(xy) ∈ ℤ for every y ∈ O. The different is the inverse of this fractional ideal (our own).
 
@@ -8530,7 +8530,7 @@
 
 **Remember:** Defining D<sub>P</sub> as the stabilizer of P in Gal(L/K) makes the count of primes above p equal \|G\|/\|D<sub>P</sub>\| by orbits.
 
-*True by definition.* Rank \#1776. MSC 11R32 (Galois theory). arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#3064. MSC 11R32 (Galois theory). arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let L/K be a Galois extension of number fields with group G. The decomposition group of a prime P of L is its stabilizer, the set of elements of G that send P to itself.
 
@@ -8548,7 +8548,7 @@
 
 **Remember:** Testing central simple algebras over every completion K<sub>v</sub> decides global splitting and embeds Br(K) into ⊕ Br(K<sub>v</sub>).
 
-*Makes the theorem clean to state or prove.* Rank \#1790. MSC 11R52 (Quaternion and other division algebras: arithmetic, zeta functions), 11R54, 16K50. arXiv math.NT, math.RA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#4234. MSC 11R52 (Quaternion and other division algebras: arithmetic, zeta functions), 11R54, 16K50. arXiv math.NT, math.RA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A central simple algebra A over a global field K splits at a place v if A ⊗<sub>K</sub> K<sub>v</sub> ≅ M<sub>n</sub>(K<sub>v</sub>); its class in the Brauer group Br(K) carries a local invariant inv<sub>v</sub>(A) ∈ ℚ/ℤ at every place v.
 
@@ -8566,7 +8566,7 @@
 
 **Remember:** Using det(I − N(p)<sup>-s</sup>ρ(Frob<sub>p</sub>))<sup>-1</sup> turns block-diagonal direct sums ρ₁ ⊕ ρ₂ into exact products L(s, ρ₁)L(s, ρ₂).
 
-*True by definition.* Rank \#2407. MSC 11R42 (Zeta functions and L-functions of number fields), 11M41. arXiv math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#2848. MSC 11R42 (Zeta functions and L-functions of number fields), 11M41. arXiv math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An Euler product writes a global function as a product over the primes p of local factors, valid where the product converges. In the Langlands setting the factor at an unramified prime is 1/det(I − p⁻ˢAₚ) for a matrix Aₚ attached to p. The Artin L-function of a complex representation ρ of the Galois group of a finite Galois extension of number fields is such a product. Its matrix at a prime is ρ of a Frobenius element, restricted to the vectors fixed by inertia, and p⁻ˢ is replaced by the inverse sth power of the norm of the prime.
 
@@ -8584,7 +8584,7 @@
 
 **Remember:** Summing q<sup>−s deg D</sup> over effective curve divisors turns Riemann–Roch directly into rationality and s ↔︎ 1−s symmetry.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#2421. MSC 11R59 (Zeta functions and L-functions of function fields), 11R58. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#4960. MSC 11R59 (Zeta functions and L-functions of function fields), 11R58. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Dedekind zeta function of a global function field K/𝔽<sub>q</sub> of genus g is ζ<sub>K</sub>(s) = ∑<sub>D≥0</sub> q<sup>−s deg D</sup> = ∏<sub>v</sub> (1 − q<sup>−s deg v</sup>)<sup>−1</sup>, summed over effective divisors D (matching the local zeta function of the curve).
 
@@ -8602,7 +8602,7 @@
 
 **Remember:** Requiring p ∤ \[O<sub>K</sub> : ℤ\[α\]\] makes O<sub>K</sub>/pO<sub>K</sub> ≅ 𝔽<sub>p</sub>\[x\]/(f̄), so prime ideals above p match irreducible factors of f mod p.
 
-*Rules out counterexamples.* Rank \#3190. MSC 11R09 (Polynomials (irreducibility, etc.)), 11R04. arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#9330. MSC 11R09 (Polynomials (irreducibility, etc.)), 11R04. arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** For a number field K = ℚ(α) with α ∈ O<sub>K</sub> having minimal polynomial f ∈ ℤ\[x\], the conductor index is \[O<sub>K</sub> : ℤ\[α\]\]; primes p not dividing this index are regular for the monogenic order ℤ\[α\].
 
@@ -8620,7 +8620,7 @@
 
 **Remember:** Assigning each character its minimal modulus f\_χ factors \|D<sub>K</sub>\| of any abelian field into its character conductors.
 
-*Makes the theorem clean to state or prove.* Rank \#3200. MSC 11R29 (Class numbers, class groups, discriminants), 11R18, 11R42. arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#8079. MSC 11R29 (Class numbers, class groups, discriminants), 11R18, 11R42. arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A Dirichlet character modulo m is a homomorphism χ from (ℤ/mℤ)<sup>×</sup> to the nonzero complex numbers. Its conductor f<sub>χ</sub> is the smallest divisor f of m such that χ(a) depends only on a modulo f. For example, the character modulo 8 that sends 1 and 5 to 1 and sends 3 and 7 to −1 has conductor 4. An abelian number field K (Galois over ℚ, with commutative Galois group) lies in a cyclotomic field ℚ(ζₘ), whose Galois group is (ℤ/mℤ)<sup>×</sup>. The characters of K are the \[K:ℚ\] Dirichlet characters modulo m that are trivial on the subgroup that fixes K.
 
@@ -8639,7 +8639,7 @@
 
 **Remember:** Collecting extensions unramified outside S forms G<sub>K,S</sub>, with finitely many index-n subgroups by Hermite–Minkowski.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#3210. MSC 11R32 (Galois theory), 14F35, 11R29. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#6323. MSC 11R32 (Galois theory), 14F35, 11R29. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let K be a number field and S a finite set of places of K that contains all infinite places. A finite extension L of K is unramified at a prime 𝔭 of K if 𝔭 factors in the ring of integers of L into different primes, each to the power 1. The field K<sub>S</sub> is the union, in an algebraic closure, of all finite extensions of K that are unramified at every prime outside S. Its Galois group over K is G<sub>K,S</sub>. Let 𝒪<sub>K,S</sub> be the ring of S-integers: the elements of K that are integral at every prime outside S.
 
@@ -8660,7 +8660,7 @@
 
 **Remember:** Defining places as equivalence classes of absolute values makes L ⊗<sub>K</sub> K<sub>v</sub> ≅ ∏<sub>w\|v</sub> L<sub>w</sub> turn global degree into ∑ e<sub>w</sub> f<sub>w</sub>.
 
-*True by definition.* Rank \#4186. MSC 11R04 (Algebraic numbers; rings of algebraic integers), 12J10, 11S15. arXiv math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#7482. MSC 11R04 (Algebraic numbers; rings of algebraic integers), 12J10, 11S15. arXiv math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An absolute value on a field K is a multiplicative map x ↦ \|x\| to the real numbers ≥ 0 that is 0 only at 0 and satisfies \|x + y\| ≤ \|x\| + \|y\|. A place v of a global field K is a class of nontrivial absolute values that give the same topology. The completion K<sub>v</sub> is the field of limits of Cauchy sequences of K for v. It is a local field: ℝ, ℂ, a finite extension of the p-adic numbers ℚₚ, or a field of Laurent series over a finite field.
 
@@ -8678,7 +8678,7 @@
 
 **Remember:** Extending stabilizer D<sub>w</sub> by continuity identifies D<sub>w</sub> with Gal(L<sub>w</sub>/K<sub>v</sub>), placing local Galois groups inside global.
 
-*True by definition. Confidence: medium.* Rank \#4199. MSC 11R32 (Galois theory), 11S20, 11S15. arXiv math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition. Confidence: medium.* Rank \#6243. MSC 11R32 (Galois theory), 11S20, 11S15. arXiv math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let L be a finite Galois extension with group G of a global field K (a number field, or the function field of a curve over a finite field). A place is a class of equivalent absolute values. Let v be a place of K and w a place of L above v, with completions K<sub>v</sub> and L<sub>w</sub>. The group G permutes the places above v. The decomposition group D<sub>w</sub> is the stabilizer of w in G. For a finite place it is the set of σ that map the prime ideal of w to itself.
 
@@ -8697,7 +8697,7 @@
 
 **Remember:** Acting on roots of f turns irreducible factor degrees mod p into the exact cycle lengths of Frobenius Frob<sub>p</sub>.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#4210. MSC 11R32 (Galois theory), 11R09. arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#5854. MSC 11R32 (Galois theory), 11R09. arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let p be a prime that does not ramify in a finite Galois extension L/ℚ with group G. The Frobenius elements at the primes of L above p are conjugate to each other, and together they form one conjugacy class of G, the Frobenius class of p. A representation ρ sends this class to matrices Aₚ and PAₚP⁻¹, which describe one linear map in two bases.
 
@@ -8713,7 +8713,7 @@
 
 **Remember:** Multiplying ζ<sub>F</sub>(s) by \|D\|<sup>s/2</sup> and one Γ-factor per infinite place turns s ↔︎ 1−s into an exact symmetry Λ(s) = Λ(1−s).
 
-*Makes the theorem clean to state or prove.* Rank \#4218. MSC 11R42 (Zeta functions and L-functions of number fields). arXiv math.NT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#5032. MSC 11R42 (Zeta functions and L-functions of number fields). arXiv math.NT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The completed Dedekind zeta function Λ(s) of a number field F with discriminant D is \|D\|ˢᐟ²ζꜰ(s) times one gamma factor per infinite place (our own). The gamma factor is π⁻ˢᐟ²Γ(s/2) for each real embedding and (2π)⁻ˢΓ(s) for each pair of complex embeddings (our own).
 
@@ -8729,7 +8729,7 @@
 
 **Remember:** Pairing class number with regulator as log(hR)/log √\|D\| absorbs unit fluctuations so Galois towers tend to 1.
 
-*Makes the theorem clean to state or prove.* Rank \#4233. MSC 11R47 (Other analytic theory), 11R29. arXiv math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#8706. MSC 11R47 (Other analytic theory), 11R29. arXiv math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a sequence of number fields K<sub>i</sub> with class numbers h<sub>i</sub>, regulators R<sub>i</sub>, and discriminants D<sub>i</sub>, the Brauer–Siegel ratio is log(h<sub>i</sub> R<sub>i</sub>) / log √\|D<sub>i</sub>\|, measured under the condition \[K<sub>i</sub> : ℚ\]/log\|D<sub>i</sub>\| → 0.
 
@@ -8747,7 +8747,7 @@
 
 **Remember:** Modding out finite kernel and cokernel over ℤ<sub>p</sub>\[\[T\]\] yields a unique elementary-divisor decomposition.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#4240. MSC 11R23 (Iwasawa theory), 13J05. arXiv math.NT, math.AC. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#8926. MSC 11R23 (Iwasawa theory), 13J05. arXiv math.NT, math.AC. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A quasi-isomorphism of modules over the Iwasawa algebra Λ = ℤₚ\[\[T\]\] is a homomorphism with finite kernel and finite cokernel, so it ignores finite modules.
 
@@ -8765,7 +8765,7 @@
 
 **Remember:** Embedding ideles via x ↦ (x, x<sup>-1</sup>) in 𝔸 × 𝔸 refines their topology so inversion becomes continuous.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#4253. MSC 11R56 (Adèle rings and groups). arXiv math.NT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Rules out counterexamples. Confidence: medium.* Rank \#5502. MSC 11R56 (Adèle rings and groups). arXiv math.NT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The idele topology on the ideles, the units of the adele ring 𝔸, is the topology they get as pairs (x, x⁻¹) inside 𝔸 × 𝔸. Equivalently, it is the restricted-product topology with respect to the local unit groups 𝒪ᵥ×.
 
@@ -8784,7 +8784,7 @@
 
 **Remember:** Assuming μ<sub>n</sub> ⊂ K turns abelian extensions of exponent dividing n into duals of subgroups of K<sup>×</sup>/(K<sup>×</sup>)<sup>n</sup> via n-th roots.
 
-*Makes the theorem clean to state or prove.* Rank \#5167. MSC 11R20 (Other abelian and metabelian extensions), 12F10. arXiv math.NT. Level 3: graduate. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#4474. MSC 11R20 (Other abelian and metabelian extensions), 12F10. arXiv math.NT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A Kummer extension of exponent n of a field K containing a primitive n-th root of unity (char K ∤ n) is an abelian extension obtained by adjoining n-th roots of elements of a subgroup B ⊂ K<sup>×</sup>/(K<sup>×</sup>)<sup>n</sup>.
 
@@ -8802,7 +8802,7 @@
 
 **Remember:** Taking tuples in ∏′ H¹(k<sub>v</sub>, M) unramified almost everywhere assembles local Tate pairings into Poitou–Tate duality.
 
-*Makes the theorem clean to state or prove.* Rank \#5176. MSC 11R34 (Galois cohomology), 11S25. arXiv math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#9757. MSC 11R34 (Galois cohomology), 11S25. arXiv math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a finite Galois module M over a number field k, a class in the local group H¹(kᵥ,M) is unramified if it is trivial on inertia. The restricted product of the groups H¹(kᵥ,M) holds the families of local classes that are unramified at all but finitely many places (our own). The twisted dual of M is M′ = Hom(M, μ), with μ the roots of unity.
 
@@ -8820,7 +8820,7 @@
 
 **Remember:** Using ℤ-linear virtual characters lets Brauer induction write every Artin L-function as a ratio of Hecke L-functions.
 
-*Makes the theorem clean to state or prove.* Rank \#5192. MSC 11R42 (Zeta functions and L-functions of number fields). arXiv math.NT. Level 3: graduate. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#5102. MSC 11R42 (Zeta functions and L-functions of number fields). arXiv math.NT. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A virtual character of the group G of a finite Galois extension is an integer combination of characters of finite-dimensional complex representations. Its Artin L-function is the matching product of Artin L-functions, with negative exponents for negative coefficients (our own).
 
@@ -8838,7 +8838,7 @@
 
 **Remember:** Matching places of 𝔽<sub>q</sub>(C) to closed points of smooth projective C turns the global product formula into deg(div f) = 0.
 
-*True by definition.* Rank \#5198. MSC 11R58 (Arithmetic theory of algebraic function fields), 14H05, 14G15. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#201. MSC 11R58 (Arithmetic theory of algebraic function fields), 14H05, 14G15. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A global field is a number field, that is, a finite extension of ℚ, or a global function field: a finite extension of the field 𝔽<sub>q</sub>(t) of rational functions over a finite field. A global function field K is the function field of a smooth projective curve C over a finite field. A place of K is a class of nontrivial absolute values on K; two absolute values are in one class if they give the same topology.
 
@@ -8857,7 +8857,7 @@
 
 **Remember:** Defining N(α) as the determinant of multiplication by α on K makes N(α) ∈ ℤ immediate from the characteristic polynomial.
 
-*True by definition.* Rank \#6238. MSC 11R04 (Algebraic numbers; rings of algebraic integers). arXiv math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#3645. MSC 11R04 (Algebraic numbers; rings of algebraic integers). arXiv math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a number field K and α ∈ K, the field norm N(α) is the determinant of multiplication by α on the ℚ-vector space K.
 
@@ -8875,7 +8875,7 @@
 
 **Remember:** Requiring h(ℚ(√−d)) = 1 isolates imaginary quadratic UFDs to nine Heegner numbers via integral j-invariants.
 
-*Makes the theorem clean to state or prove.* Rank \#6248. MSC 11R11 (Quadratic extensions), 11R29. arXiv math.NT. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#7195. MSC 11R11 (Quadratic extensions), 11R29. arXiv math.NT. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A Heegner number is a square-free positive integer d such that the imaginary quadratic field ℚ(√−d) has ideal class number h = 1, equivalently its ring of integers is a unique factorization domain.
 
@@ -8893,7 +8893,7 @@
 
 **Remember:** Defining Frob<sub>p</sub> by σ(x) ≡ x<sup>p</sup> mod P identifies it with ζ ↦ ζ<sup>p</sup> in (ℤ/nℤ)<sup>×</sup>, giving cyclotomic prime splitting.
 
-*Makes the theorem clean to state or prove.* Rank \#6262. MSC 11R18 (Cyclotomic extensions), 11R32. arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#9881. MSC 11R18 (Cyclotomic extensions), 11R32. arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let L/ℚ be a finite Galois extension and let P be a prime of L above a rational prime p that does not ramify. The Frobenius element at P is the unique σ in Gal(L/ℚ) with σ(x) ≡ xᵖ modulo P for every algebraic integer x of L. So it acts on the residue field by x ↦ xᵖ, and a representation ρ turns it into a matrix Aₚ = ρ(σ).
 
@@ -8909,7 +8909,7 @@
 
 **Remember:** Splitting Cl(ℚ(ζ<sub>p</sub>))\[p\] by Teichmüller powers ω<sup>i</sup> matches nontrivial ω<sup>1−k</sup>-pieces to p dividing B<sub>k</sub>.
 
-*Makes the theorem clean to state or prove.* Rank \#6272. MSC 11R18 (Cyclotomic extensions), 11R29. arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#8905. MSC 11R18 (Cyclotomic extensions), 11R29. arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For an odd prime p, the Teichmüller character ω : Gal(ℚ(ζ<sub>p</sub>)/ℚ) → ℤ<sub>p</sub><sup>×</sup> decomposes the p-part of the ideal class group A = Cl(ℚ(ζ<sub>p</sub>))\[p\] into eigenspaces A(ω<sup>i</sup>) on which σ acts as ω(σ)<sup>i</sup>.
 
@@ -8927,7 +8927,7 @@
 
 **Remember:** Quotienting ideals by totally positive principal ideals aligns classes with positive-norm quadratic form values.
 
-*Makes the theorem clean to state or prove.* Rank \#6290. MSC 11R29 (Class numbers, class groups, discriminants), 11R11, 11E16. arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#5859. MSC 11R29 (Class numbers, class groups, discriminants), 11R11, 11E16. arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A totally positive element of a number field is one that is positive under every real embedding. The narrow class group is the group of fractional ideals modulo the principal ideals that have a totally positive generator. For K = ℚ(√d) with discriminant D, let q(x,y) be the norm of xω₁ + yω₂, where ω₁, ω₂ is an integral basis.
 
@@ -8945,7 +8945,7 @@
 
 **Remember:** Including a subset of real embeddings in a modulus 𝔪 lets positivity conditions separate ℚ(√d) from ℚ(√−d) by conductor.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#6301. MSC 11R37 (Class field theory), 11R20. arXiv math.NT. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9849. MSC 11R37 (Class field theory), 11R20. arXiv math.NT. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A modulus assigns a nonnegative exponent to each finite prime, zero almost everywhere, and selects a set of real places. At a selected real place, two nonzero elements are congruent only if their ratio is positive there (our own). The ray class field of a modulus is the abelian extension that class field theory attaches to these congruence conditions (our own).
 
@@ -8961,7 +8961,7 @@
 
 **Remember:** Taking \|Ĥ⁰(G,A)\|/\|Ĥ¹(G,A)\| for cyclic G makes it multiplicative on exact sequences, giving the norm-index bound.
 
-*Makes the theorem clean to state or prove.* Rank \#6316. MSC 11R37 (Class field theory), 20J06, 12G05. arXiv math.NT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#6180. MSC 11R37 (Class field theory), 20J06, 12G05. arXiv math.NT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Let a finite cyclic group G with generator σ act on a module A, and let N be the sum of the elements of G. The Tate groups are Ĥ⁰(G,A), the fixed elements modulo NA, and Ĥ¹(G,A), the kernel of N modulo (σ−1)A (our own). When both are finite, the Herbrand quotient is h(A) = \|Ĥ⁰(G,A)\|/\|Ĥ¹(G,A)\| (our own).
 
@@ -8979,7 +8979,7 @@
 
 **Remember:** Requiring Gal(L/K) to be cyclic kills the cohomological obstruction, making every local norm a global norm.
 
-*Rules out counterexamples.* Rank \#6331. MSC 11R37 (Class field theory). arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#9217. MSC 11R37 (Class field theory). arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A finite Galois extension L/K is cyclic if some σ ∈ Gal(L/K) generates Gal(L/K). The norm of x ∈ L× is the product of τ(x) over all τ ∈ Gal(L/K) (our own).
 
@@ -8997,7 +8997,7 @@
 
 **Remember:** Restricting ρ(Frob<sub>p</sub>) to inertia-fixed vectors V<sup>I<sub>p</sub></sup> kills lift ambiguity so Artin local factors stay canonical.
 
-*Rules out counterexamples.* Rank \#6338. MSC 11R42 (Zeta functions and L-functions of number fields), 11F80. arXiv math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#9468. MSC 11R42 (Zeta functions and L-functions of number fields), 11F80. arXiv math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Let ρ be a representation, with finite image, of the Galois group of a number field on a space V. The local Artin factor at a prime p is 1/det(1 − N(p)⁻ˢρ(F)), with the determinant taken on the vectors fixed by the inertia group I (our own). Here F is any lift of the Frobenius x ↦ x<sup>N(p)</sup>, and two lifts differ by an element of I (our own).
 
@@ -9015,7 +9015,7 @@
 
 **Remember:** Defining a global maximal order via maximal local lattices at every prime reduces arithmetic to valuation rings.
 
-*Makes the theorem clean to state or prove.* Rank \#6348. MSC 11R54 (Other algebras and orders, and their zeta and L-functions), 16H10. arXiv math.NT, math.RA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#10407. MSC 11R54 (Other algebras and orders, and their zeta and L-functions), 16H10. arXiv math.NT, math.RA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An order in a finite-dimensional separable algebra A over a global field K is a full O<sub>K</sub>-lattice that is a subring containing 1; it is maximal if it is not properly contained in any larger order.
 
@@ -9033,7 +9033,7 @@
 
 **Remember:** Send generator γ ∈ ℤ<sub>p</sub> to 1 + T to identify Λ ≅ ℤ<sub>p</sub>\[\[T\]\]; Weierstrass preparation forces finite zeros.
 
-*True by definition. Confidence: medium.* Rank \#7142. MSC 11R23 (Iwasawa theory), 13F25, 13J05. arXiv math.NT, math.AC. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition. Confidence: medium.* Rank \#10823. MSC 11R23 (Iwasawa theory), 13F25, 13J05. arXiv math.NT, math.AC. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Let Γ be a group isomorphic to the additive group ℤₚ of p-adic integers, and let γ generate a dense subgroup of Γ. The Iwasawa algebra Λ of Γ is the inverse limit of the group rings ℤₚ\[Γ/Γₙ\], where Γₙ is the subgroup of index pⁿ. Sending γ to 1 + T identifies Λ with ℤₚ\[\[T\]\], the ring of formal power series in T with coefficients in ℤₚ. A distinguished polynomial is a polynomial in T with leading coefficient 1 and all other coefficients divisible by p.
 
@@ -9052,7 +9052,7 @@
 
 **Remember:** Eight integers on a cube's corners encode Gauss composition as linear algebra and parametrize cubic and quartic rings.
 
-*Makes the theorem clean to state or prove.* Rank \#7154. MSC 11R16 (Cubic and quartic extensions), 11E16. arXiv math.NT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#12227. MSC 11R16 (Cubic and quartic extensions), 11E16. arXiv math.NT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Bhargava cube is an element of ℤ² ⊗ ℤ² ⊗ ℤ², viewed as eight integers at a cube's vertices; slicing along its three coordinate directions produces three pairs of 2×2 matrices and three associated binary quadratic forms of the same discriminant.
 
@@ -9070,7 +9070,7 @@
 
 **Remember:** Artin reciprocity turns ideal extension into group transfer G<sup>ab</sup> → H<sup>ab</sup>, whose vanishing proves capitulation.
 
-*Makes the theorem clean to state or prove.* Rank \#7167. MSC 11R37 (Class field theory), 20J06, 11R29. arXiv math.NT, math.GR. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#3723. MSC 11R37 (Class field theory), 20J06, 11R29. arXiv math.NT, math.GR. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The transfer from a group G to a subgroup H of finite index is a homomorphism from G/\[G,G\] to H/\[H,H\]. Choose representatives T of the cosets tH, and write gt = t′hₜ with t′ ∈ T and hₜ ∈ H (our own). The transfer sends the class of g to the class of the product of the hₜ over all t in T (our own).
 
@@ -9089,7 +9089,7 @@
 
 **Remember:** The set of completely split primes determines a Galois number field uniquely up to finitely many exceptions.
 
-*Rules out counterexamples.* Rank \#7181. MSC 11R44 (Distribution of prime ideals). arXiv math.NT. Level 3: graduate. Mechanism: Test Against Probes.
+*Rules out counterexamples.* Rank \#10309. MSC 11R44 (Distribution of prime ideals). arXiv math.NT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A prime splits completely in a finite Galois extension M of K when it has \[M:K\] distinct prime factors in M. Equivalently, it is unramified and its Frobenius in Gal(M/K) is trivial.
 
@@ -9107,7 +9107,7 @@
 
 **Remember:** Requiring all embeddings of F to land in ℝ removes complex-place zeros so ζ<sub>F</sub>(1−2k) is nonzero and rational.
 
-*Rules out counterexamples.* Rank \#7190. MSC 11R80 (Totally real fields), 11R42. arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#6739. MSC 11R80 (Totally real fields), 11R42. arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A number field F is totally real if every field embedding σ : F → ℂ has image contained in ℝ, so its signature is (n, 0) with r₂ = 0 complex places.
 
@@ -9125,7 +9125,7 @@
 
 **Remember:** Requiring all Galois conjugates of α &gt; 1 to satisfy \|α<sub>j</sub>\| &lt; 1 makes Tr(α<sup>n</sup>) ∈ ℤ force ‖α<sup>n‖</sup> to decay exponentially.
 
-*True by definition.* Rank \#8187. MSC 11R06 (PV-numbers and generalizations; other special algebraic numbers; Mahler measure), 11J71. arXiv math.NT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#9617. MSC 11R06 (PV-numbers and generalizations; other special algebraic numbers; Mahler measure), 11J71. arXiv math.NT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A Pisot–Vijayaraghavan (PV) number is a real algebraic integer α &gt; 1 whose other Galois conjugates all have complex absolute value strictly less than 1.
 
@@ -9143,7 +9143,7 @@
 
 **Remember:** Forming ratios (1−ζ<sup>a</sup>)/(1−ζ) produces explicit units via geometric sums whose index inside real cyclotomic units equals h⁺.
 
-*True by definition.* Rank \#8193. MSC 11R27 (Units and factorization), 11R18, 11R29. arXiv math.NT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#11413. MSC 11R27 (Units and factorization), 11R18, 11R29. arXiv math.NT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Let p be an odd prime and ζ a primitive pth root of unity. The units of the ring ℤ\[ζ\] are its elements whose inverse also lies in ℤ\[ζ\]. The cyclotomic units of ℚ(ζ) are the units that are products of powers of −ζ and of the numbers 1 − ζ<sup>a</sup> with 0 &lt; a &lt; p. They form the group generated by −ζ and the quotients (1 − ζ<sup>a</sup>)/(1 − ζ) with 1 &lt; a &lt; p. For p = 5 and ζ = e<sup>2πi/5</sup>, the cyclotomic unit 1 + ζ = (1 − ζ²)/(1 − ζ) equals −ζ³ times the golden ratio (1 + √5)/2.
 
@@ -9161,7 +9161,7 @@
 
 **Remember:** Requiring O<sub>K</sub> to be generated by one Galois orbit {σ(α)} makes tame ramification exact for abelian K/ℚ.
 
-*Makes the theorem clean to state or prove.* Rank \#8203. MSC 11R33 (Integral representations related to algebraic numbers; Galois module structure of rings of integers), 11R18. arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#11473. MSC 11R33 (Integral representations related to algebraic numbers; Galois module structure of rings of integers), 11R18. arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A finite Galois extension K/ℚ has a normal integral basis if its ring of integers O<sub>K</sub> is a free rank-1 module over the integral group ring ℤ\[Gal(K/ℚ)\], generated by the Galois conjugates of a single integer α.
 
@@ -9179,7 +9179,7 @@
 
 **Remember:** Ordering primes by norm N(𝔭) = p<sup>f</sup> relegates degree ≥ 2 primes to O(√x), leaving degree-one primes \~ x/log x.
 
-*Rules out counterexamples.* Rank \#8217. MSC 11R44 (Distribution of prime ideals). arXiv math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#8721. MSC 11R44 (Distribution of prime ideals). arXiv math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The norm of a nonzero prime ideal 𝔭 above a rational prime p is the size of its residue field, which is pᶠ. The exponent f is the degree of 𝔭 (our own).
 
@@ -9197,7 +9197,7 @@
 
 **Remember:** Taking profinite limits of Frobenius classes makes Frobenius elements dense in infinite S-unramified Galois groups.
 
-*Makes the theorem clean to state or prove.* Rank \#8229. MSC 11R45 (Density theorems), 11R32, 11F80. arXiv math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#11380. MSC 11R45 (Density theorems), 11R32, 11F80. arXiv math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let K be a number field and S a finite set of primes of K. Let L be a Galois extension of K, finite or infinite, with group G, that is unramified outside S: for a prime v outside S and a prime w of L above v, only the identity of G fixes w and acts trivially on the residue field of w. Let q be the size of the residue field of v. The Frobenius element Frob<sub>w</sub> is the one element of G that fixes w and acts on the residue field of w by x ↦ x<sup>q</sup>. The Frobenius class Frob<sub>v</sub> is the conjugacy class of Frob<sub>w</sub>, which does not depend on w.
 
@@ -9216,7 +9216,7 @@
 
 **Remember:** Requiring p-adic test functions to be locally constant of compact support turns local Fourier transforms into finite sums.
 
-*True by definition.* Rank \#8240. MSC 11R56 (Adèle rings and groups), 43A25, 11S40. arXiv math.NT, math.CA. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition.* Rank \#11064. MSC 11R56 (Adèle rings and groups), 43A25, 11S40. arXiv math.NT, math.CA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A Schwartz–Bruhat function on the p-adic numbers ℚₚ is a complex function that is locally constant and vanishes outside a compact set. It is a finite linear combination of indicator functions of balls a + pⁿℤₚ. On ℝ it is a Schwartz function: a smooth function that decays, with all its derivatives, faster than every power of 1/\|x\|. On the adeles of ℚ it is a finite sum of products of such local functions, with the indicator function of ℤₚ for all but finitely many p.
 
@@ -9234,7 +9234,7 @@
 
 **Remember:** Call odd prime p regular when p ∤ h(ℚ(ζ<sub>p</sub>)); then pth-power ideals are principal, making Kummer's descent finish FLT.
 
-*Makes the theorem clean to state or prove.* Rank \#9100. MSC 11R18 (Cyclotomic extensions), 11R29, 11D41. arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#8143. MSC 11R18 (Cyclotomic extensions), 11R29, 11D41. arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An odd prime p is regular if p does not divide the class number of ℚ(ζₚ), where ζₚ is a primitive pth root of unity. The class number is the size of the ideal class group, the group of fractional ideals of ℤ\[ζₚ\] modulo principal ideals (our own).
 
@@ -9252,7 +9252,7 @@
 
 **Remember:** Allowing denominators supported on a finite prime set S quotients Cl(K) by \[S\], making O<sub>K,S</sub> a PID once S generates Cl(K).
 
-*True by definition. Confidence: medium.* Rank \#9111. MSC 11R04 (Algebraic numbers; rings of algebraic integers), 11R29, 13F10. arXiv math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition. Confidence: medium.* Rank \#9841. MSC 11R04 (Algebraic numbers; rings of algebraic integers), 11R29, 13F10. arXiv math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Let K be a number field with ring of integers 𝒪<sub>K</sub>, and let S be a finite set of nonzero prime ideals of 𝒪<sub>K</sub>. The ring of S-integers 𝒪<sub>K,S</sub> is the set of x in K with v(x) ≥ 0 for the valuation v of every prime 𝔭 outside S. Here v(x) is the exponent of 𝔭 in the factorization of the ideal generated by x. For K = ℚ and S the primes 2 and 3, it is the ring ℤ\[1/6\]. Many authors also put the infinite places of K in S; this does not change the ring.
 
@@ -9270,7 +9270,7 @@
 
 **Remember:** Requiring zero valuation only outside a finite prime set S appends \|S\| log-coordinates, giving S-unit rank r₁ + r₂ + \|S\| − 1.
 
-*True by definition.* Rank \#9121. MSC 11R27 (Units and factorization). arXiv math.NT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#13141. MSC 11R27 (Units and factorization). arXiv math.NT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Fix a finite set S of nonzero prime ideals of the ring of integers of a number field K. An S-unit is an element x ∈ K× whose principal ideal has exponent zero at every prime outside S.
 
@@ -9286,7 +9286,7 @@
 
 **Remember:** The maximal unramified extension of K abelian over ℚ constructs explicit quadratic composita giving Cl(K)'s 2-rank.
 
-*True by definition.* Rank \#9133. MSC 11R20 (Other abelian and metabelian extensions), 11R29. arXiv math.NT. Level 3: graduate. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#12593. MSC 11R20 (Other abelian and metabelian extensions), 11R29. arXiv math.NT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The genus field Γ(K) of a number field K is the maximal extension of K obtained by composing K with an abelian extension of ℚ that is unramified at all finite primes of K.
 
@@ -9304,7 +9304,7 @@
 
 **Remember:** Requiring residue characteristic ∤ e makes the Eisenstein derivative invertible, fixing different exponent e − 1.
 
-*Rules out counterexamples.* Rank \#9144. MSC 11R29 (Class numbers, class groups, discriminants). arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#11769. MSC 11R29 (Class numbers, class groups, discriminants). arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** In an extension of number fields, the ramification index e of a prime is its exponent in the factorization of the prime below. The prime is tamely ramified if e is not divisible by the characteristic of its residue field. The different is the inverse of the fractional ideal of all x with Tr(xy) integral for every integer y of the larger field (our own).
 
@@ -9320,7 +9320,7 @@
 
 **Remember:** Intersecting two maximal quaternion orders builds Eichler orders of level N whose units generalize Γ₀(N).
 
-*Makes the theorem clean to state or prove.* Rank \#9156. MSC 11R52 (Quaternion and other division algebras: arithmetic, zeta functions), 11F06, 16H10. arXiv math.NT, math.RA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#11058. MSC 11R52 (Quaternion and other division algebras: arithmetic, zeta functions), 11F06, 16H10. arXiv math.NT, math.RA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An Eichler order in a quaternion algebra B over a number field is the intersection of two maximal orders; locally at every unramified prime it is conjugate to upper-triangular-mod-p<sup>e</sup> matrices.
 
@@ -9338,7 +9338,7 @@
 
 **Remember:** Restricting to invertible fractional ideals (IJ = R) restores a group structure Pic(R) for non-maximal orders.
 
-*Rules out counterexamples.* Rank \#9169. MSC 11R65 (Class groups and Picard groups of orders). arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#5626. MSC 11R65 (Class groups and Picard groups of orders). arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An order R in a number field K is a subring of finite index in the ring of integers. A fractional ideal I, a nonzero finitely generated R-submodule of K, is invertible if IJ = R for some fractional ideal J. The Picard group of R is the invertible fractional ideals modulo the nonzero principal ones.
 
@@ -9354,7 +9354,7 @@
 
 **Remember:** A totally imaginary quadratic extension of totally real F pairs all embeddings, forcing identical unit ranks.
 
-*True by definition.* Rank \#9886. MSC 11R21 (Other number fields), 11R27. arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#5586. MSC 11R21 (Other number fields), 11R27. arXiv math.NT. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A number field K is a CM field if it is a quadratic extension of a totally real field F and K itself is totally imaginary. Totally real means that every embedding of F into ℂ has image in ℝ. Totally imaginary means that no embedding of K has image in ℝ. Examples are the imaginary quadratic fields, with F = ℚ, and the cyclotomic fields ℚ(ζₙ) for n ≥ 3, with F = ℚ(ζₙ + ζₙ⁻¹).
 
@@ -9372,7 +9372,7 @@
 
 **Remember:** Normalizing to \|D<sub>K</sub>\|<sup>1/\[K:ℚ\]</sup> makes root discriminants invariant in unramified towers, bounding class towers.
 
-*True by definition.* Rank \#9896. MSC 11R29 (Class numbers, class groups, discriminants). arXiv math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#9507. MSC 11R29 (Class numbers, class groups, discriminants). arXiv math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The discriminant of a number field of degree n is the determinant of the trace matrix of an integral basis. The root discriminant is the nth root of the absolute value of the discriminant.
 
@@ -9388,7 +9388,7 @@
 
 **Remember:** Matching Pic(O) of a non-maximal order O = ℤ + fO<sub>K</sub> to an abelian extension L via CFT classifies primes x² + ny².
 
-*Makes the theorem clean to state or prove.* Rank \#9908. MSC 11R65 (Class groups and Picard groups of orders), 11R37. arXiv math.NT. Level 3: graduate. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove.* Rank \#12809. MSC 11R65 (Class groups and Picard groups of orders), 11R37. arXiv math.NT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** For an order O of conductor f in an imaginary quadratic field K, the ring class field L<sub>O</sub> is the abelian extension of K whose Galois group over K is canonically isomorphic via Artin reciprocity to the ideal class group Pic(O).
 
@@ -9406,7 +9406,7 @@
 
 **Remember:** Tensoring K<sub>n</sub>(O<sub>K</sub>) with ℚ kills finite-field torsion, making K<sub>n</sub>(O<sub>K,S</sub>) ⊗ ℚ independent of S for n ≥ 2.
 
-*Rules out counterexamples.* Rank \#9917. MSC 11R70 (K-theory of global fields), 19D50. arXiv math.KT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#10654. MSC 11R70 (K-theory of global fields), 19D50. arXiv math.KT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The rational K-group of a ring R in degree n is Kₙ(R) ⊗ ℚ, where Kₙ(R) is Quillen’s algebraic K-group. Tensoring with ℚ sends every element of finite order to zero (our own).
 
@@ -9425,7 +9425,7 @@
 
 **Remember:** Isolating the 2-power cyclotomic special case restores the local-global principle for n-th powers everywhere else.
 
-*Rules out counterexamples.* Rank \#10576. MSC 11R37 (Class field theory). arXiv math.NT. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#11713. MSC 11R37 (Class field theory). arXiv math.NT. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A field is s-special, for s ≥ 2, if it contains ηₛ = 2cos(2π/2ˢ) but none of i, ηₛ₊₁ and iηₛ₊₁. Let K be a number field, n a positive integer and S a finite set of primes of K. The special case occurs when K is s-special, 2ˢ⁺¹ divides n, and S contains every 2-adic prime p with Kₚ s-special.
 
@@ -9444,7 +9444,7 @@
 
 **Remember:** Recording O<sub>L</sub>'s single non-free ideal summand in Cl(K) makes O<sub>L</sub> free over O<sub>K</sub> iff its Steinitz class is trivial.
 
-*True by definition.* Rank \#11150. MSC 11R29 (Class numbers, class groups, discriminants). arXiv math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#7713. MSC 11R29 (Class numbers, class groups, discriminants). arXiv math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Let B and A be the rings of integers of a number field and of a subfield. As an A-module, B is isomorphic to a direct sum of copies of A and one nonzero ideal I of A. The Steinitz class of B is the class of I in the ideal class group of A, the group of ideals modulo principal ideals.
 
@@ -9460,7 +9460,7 @@
 
 **Remember:** Define ring laws on sequences (a₀, a₁, …) so ghost maps w<sub>n</sub> = ∑ p<sup>i</sup> a<sub>i</sub><sup>{p</sup><sup>n−i</sup>} are homomorphisms; W(k) lifts k uniquely.
 
-*Makes the theorem clean to state or prove.* Rank \#965. MSC 11S85 (Other nonanalytic theory), 13F35. arXiv math.NT, math.AC. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#1714. MSC 11S85 (Other nonanalytic theory), 13F35. arXiv math.NT, math.AC. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The ring of p-typical Witt vectors W(R) of a commutative ring R consists of sequences (a<sub>0</sub>, a<sub>1</sub>, …) ∈ R<sup>ℕ</sup> whose addition and multiplication are given by universal integer polynomials forcing the ghost components w<sub>n</sub>(a) = ∑<sub>i=0</sub><sup>n</sup> p<sup>i</sup> a<sub>i</sub><sup>{p</sup><sup>n−i</sup>} to be ring homomorphisms.
 
@@ -9479,7 +9479,7 @@
 
 **Remember:** Pair A with its twisted dual A′ = Hom(A, μ); cup product gives a perfect duality H<sup>i</sup>(K, A) × H<sup>2−i</sup>(K, A′) → ℚ/ℤ.
 
-*Rules out counterexamples.* Rank \#1796. MSC 11S25 (Galois cohomology), 11S31. arXiv math.NT. Level 3: graduate. Mechanism: Test Against Probes.
+*Rules out counterexamples.* Rank \#4018. MSC 11S25 (Galois cohomology), 11S31. arXiv math.NT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The twisted dual of a finite Galois module A over a p-adic field K is A′ = Hom(A, μ), with μ the roots of unity in K̄ (our own). Galois acts on A′ by (σf)(a) = σ(f(σ⁻¹a)) (our own).
 
@@ -9497,7 +9497,7 @@
 
 **Remember:** Filter G by valuation shift v<sub>L</sub>(σx − x) ≥ i + 1; quotients are cyclic or elementary abelian, proving G is solvable.
 
-*True by definition.* Rank \#2433. MSC 11S15 (Ramification and extension theory), 11S20. arXiv math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#4313. MSC 11S15 (Ramification and extension theory), 11S20. arXiv math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Let K be complete for a discrete valuation, with residue field k of characteristic p &gt; 0. Let L be a finite Galois extension of K with group G, whose residue field l is separable over k. Let R<sub>L</sub> be the ring of integers of L, with valuation v<sub>L</sub>, which is 1 on a uniformizer. For an integer i ≥ −1, the i-th ramification group Gᵢ is the set of σ in G with v<sub>L</sub>(σ(x) − x) ≥ i + 1 for all x in R<sub>L</sub>. So G₋₁ = G, and G₀ is the inertia group: the elements that act trivially on l.
 
@@ -9515,7 +9515,7 @@
 
 **Remember:** Require H ≤ K× to contain 1 + 𝔪<sup>n</sup> (openness); open finite-index subgroups match finite abelian extensions via norms.
 
-*Rules out counterexamples.* Rank \#2445. MSC 11S31 (Class field theory; p-adic formal groups). arXiv math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#3954. MSC 11S31 (Class field theory; p-adic formal groups). arXiv math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let K be a non-Archimedean local field with maximal ideal 𝔪. A subgroup H of K× is open exactly when it contains 1 + 𝔪ⁿ, the units congruent to 1 modulo 𝔪ⁿ, for some n ≥ 1 (our own).
 
@@ -9531,7 +9531,7 @@
 
 **Remember:** Call p-adic V de Rham when V ⊗ B<sub>dR</sub> has a B<sub>dR</sub>-basis of Galois-fixed vectors; tensoring bases preserves de Rham.
 
-*True by definition.* Rank \#3218. MSC 11S20 (Galois theory), 14F30. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#6260. MSC 11S20 (Galois theory), 14F30. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Let V be a continuous representation of the absolute Galois group of a finite extension K of ℚₚ on a finite-dimensional ℚₚ-vector space. Let B be Fontaine’s de Rham period field, a field with a Galois action whose fixed field is K. The representation V is de Rham if V ⊗ B has a basis over B of Galois-fixed vectors.
 
@@ -9547,7 +9547,7 @@
 
 **Remember:** Keep π a uniformizer with separable residue extension; each degree has a unique Frobenius-cyclic unramified extension.
 
-*True by definition.* Rank \#3226. MSC 11S15 (Ramification and extension theory), 11S20, 12J25. arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition.* Rank \#7338. MSC 11S15 (Ramification and extension theory), 11S20, 12J25. arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Let K be complete for a discrete valuation, with ring of integers R, uniformizer π and residue field k. A finite extension L of K is again complete for a discrete valuation. Its ramification index e is the valuation of π in L, where a uniformizer of L has valuation 1. Its residue degree f is the degree of its residue field over k, and \[L : K\] = e·f. The extension is unramified if e = 1 and the residue field of L is separable over k.
 
@@ -9567,7 +9567,7 @@
 
 **Remember:** Restrict Gal(K̄/K) to integer Frobenius powers with open profinite inertia; reciprocity becomes K× ≅ W<sub>K</sub><sup>ab</sup>.
 
-*Makes the theorem clean to state or prove.* Rank \#3234. MSC 11S37 (Langlands-Weil conjectures, nonabelian class field theory), 11S31. arXiv math.NT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#2682. MSC 11S37 (Langlands-Weil conjectures, nonabelian class field theory), 11S31. arXiv math.NT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** For a non-Archimedean local field K, the Weil group consists of the absolute Galois automorphisms that act on the algebraic closure of the residue field as integer powers of Frobenius. Inertia keeps its profinite topology and is an open subgroup (our own).
 
@@ -9585,7 +9585,7 @@
 
 **Remember:** Replace points of ℂ<sub>p</sub> by bounded multiplicative seminorms ℳ(A); Berkovich spaces become compact and path-connected.
 
-*Makes the theorem clean to state or prove.* Rank \#3246. MSC 11S82 (Non-Archimedean dynamical systems), 14G22, 37P50. arXiv math.NT, math.DS. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#3196. MSC 11S82 (Non-Archimedean dynamical systems), 14G22, 37P50. arXiv math.NT, math.DS. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a Banach ring A over a complete non-Archimedean field, its Berkovich spectrum ℳ(A) is the set of all bounded multiplicative seminorms \|·\|: A → ℝ<sub>≥0</sub>, endowed with the weakest topology making \|·\| ↦ \|f\| continuous for each f ∈ A.
 
@@ -9604,7 +9604,7 @@
 
 **Remember:** Take inertia I as the kernel of D acting on the residue field; D/I ≅ Gal(l/k) falls out cyclic, generated by Frobenius.
 
-*True by definition.* Rank \#4261. MSC 11S15 (Ramification and extension theory), 11R32. arXiv math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#8516. MSC 11S15 (Ramification and extension theory), 11R32. arXiv math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Let L/K be a finite Galois extension of number fields and let P be a prime of L. The decomposition group D is the set of symmetries that send P to itself, and each of them acts on the residue field, the integers of L modulo P. The inertia group I is the set of elements of D that act trivially on the residue field, so σ(x) ≡ x modulo P for every integer x of L. Under a representation ρ, the matrices of inertia elements can still differ from the identity.
 
@@ -9620,7 +9620,7 @@
 
 **Remember:** Form χ(G<sub>K</sub>, M) = \#H⁰·\#H²/\#H¹; Tate's formula evaluates it to (\#R/mR)⁻¹ = \|m\|<sub>K</sub>, computing \#H¹ from H⁰ and dual H⁰.
 
-*Makes the theorem clean to state or prove.* Rank \#5215. MSC 11S25 (Galois cohomology), 12G05. arXiv math.NT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#7273. MSC 11S25 (Galois cohomology), 12G05. arXiv math.NT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a finite G<sub>K</sub>-module M of order m over a non-Archimedean local field K (with char(K) ∤ m), its Galois Euler characteristic is χ(G<sub>K</sub>, M) = (\#H⁰(K, M) · \#H²(K, M)) / \#H¹(K, M), truncating at degree 2 because cd(G<sub>K</sub>) = 2.
 
@@ -9639,7 +9639,7 @@
 
 **Remember:** Identify Br(K) with ℚ/ℤ via local Hasse invariants; cyclic splitting forces every local division algebra's period = index.
 
-*Makes the theorem clean to state or prove.* Rank \#5224. MSC 11S45 (Algebras and orders, and their zeta functions), 11S25. arXiv math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#5069. MSC 11S45 (Algebras and orders, and their zeta functions), 11S25. arXiv math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Brauer group Br(K) of a field K consists of the classes of central simple algebras over K, and each class contains one division algebra. For a non-Archimedean local field K, the local invariant is the canonical isomorphism Br(K) → ℚ/ℤ (our own). The period of an algebra is the order of its class, and its index is the square root of the dimension of its division algebra (our own).
 
@@ -9657,7 +9657,7 @@
 
 **Remember:** Lift each residue a ∈ 𝔽<sub>p</sub>× to the unique root ω(a) of x<sup>p−1</sup> = 1 in ℤ<sub>p</sub>; units split cleanly as μ<sub>p−1</sub> × (1 + pℤ<sub>p</sub>).
 
-*True by definition.* Rank \#5236. MSC 11S85 (Other nonanalytic theory), 11R23, 11A07. arXiv math.NT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#10938. MSC 11S85 (Other nonanalytic theory), 11R23, 11A07. arXiv math.NT. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Let p be an odd prime and let ℤₚ be the ring of p-adic integers. For a p-adic unit a, the Teichmüller representative ω(a) is the only solution of x<sup>p−1</sup> = 1 in ℤₚ with x ≡ a modulo p. It depends only on a modulo p. The map ω, read as a map from (ℤ/pℤ)<sup>×</sup> to the p-adic units, is the Teichmüller character. For p = 5, ω(2) is the square root of −1 in ℤ₅ that is congruent to 2 modulo 5, and ω(2) ≡ 57 modulo 125.
 
@@ -9675,7 +9675,7 @@
 
 **Remember:** If β lies strictly closer to separable α than every Galois conjugate of α, then K(α) ⊆ K(β), making local roots rigid.
 
-*Rules out counterexamples.* Rank \#6361. MSC 11S05 (Polynomials), 11S15, 12J25. arXiv math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#10365. MSC 11S05 (Polynomials), 11S15, 12J25. arXiv math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** In a complete non-Archimedean valued field K with separable closure K<sup>s</sup>, an element β ∈ K<sup>s</sup> lies in the Krasner disk of α ∈ K<sup>s</sup> when \|β − α\| &lt; \|σ(α) − α\| for every K-embedding σ ≠ id moving α.
 
@@ -9694,7 +9694,7 @@
 
 **Remember:** Reindex G<sub>s</sub> via Herbrand's φ(s) = ∫₀ˢ \|G<sub>x</sub>\|/\|G₀\| dx; every upper ramification jump of an abelian extension is an integer.
 
-*Makes the theorem clean to state or prove.* Rank \#6373. MSC 11S15 (Ramification and extension theory), 11S31. arXiv math.NT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#8683. MSC 11S15 (Ramification and extension theory), 11S31. arXiv math.NT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Let G be the Galois group of a finite extension of local fields. The lower ramification group Gₛ is the automorphisms that move every integer of the extension by valuation at least s + 1. Upper numbering renames Gₛ as the upper group at φ(s), where φ(s) = ∫₀ˢ \|Gₓ\|/\|G₀\| dx is Herbrand’s function (our own).
 
@@ -9712,7 +9712,7 @@
 
 **Remember:** Use a 1D formal O-module with \[π\](X) ≡ X<sup>q</sup> mod π; adjoining π<sup>n-torsion</sup> gives totally ramified fields with group (O/π<sup>n</sup>)×.
 
-*Makes the theorem clean to state or prove.* Rank \#7200. MSC 11S31 (Class field theory; p-adic formal groups), 11S15. arXiv math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#11852. MSC 11S31 (Class field theory; p-adic formal groups), 11S15. arXiv math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let O be a complete discrete valuation ring with uniformizer π and finite residue field of size q. A Lubin–Tate formal O-module for π is a one-dimensional commutative formal group with an action of O, where π acts by a series πX + ⋯ that reduces to Xᑫ modulo π (our own).
 
@@ -9730,7 +9730,7 @@
 
 **Remember:** Interpolate −(1 − ψ(p)p<sup>n−1</sup>)B<sub>n,ψ</sub>/n continuously on ℤ<sub>p</sub>; continuity immediately forces Bernoulli congruences mod p.
 
-*True by definition. Confidence: medium.* Rank \#7214. MSC 11S40 (Zeta functions and L-functions), 11R23, 11B68. arXiv math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition. Confidence: medium.* Rank \#6423. MSC 11S40 (Zeta functions and L-functions), 11R23, 11B68. arXiv math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let p ≥ 5 be a prime. The Teichmüller character ω sends an integer a prime to p to the (p−1)th root of unity ω(a) in the p-adic integers ℤₚ with ω(a) ≡ a modulo p. A Dirichlet character ψ has generalized Bernoulli numbers B<sub>n,ψ</sub>, with L(1 − n, ψ) = −B<sub>n,ψ</sub>/n. For trivial ψ and n ≥ 2 they are the Bernoulli numbers Bₙ. For a nontrivial power ψ of ω, B<sub>1,ψ</sub> is 1/p times the sum of ψ(a)·a over 0 &lt; a &lt; p. Let i be even with 0 &lt; i &lt; p − 1. The Kubota–Leopoldt p-adic L-function Lₚ(s, ωⁱ) is the continuous function on ℤₚ with Lₚ(1 − n, ωⁱ) = −(1 − ψ(p)pⁿ⁻¹)B<sub>n,ψ</sub>/n for every integer n ≥ 1, where ψ = ω<sup>i−n</sup>, and ψ(p) is 1 for trivial ψ and 0 otherwise.
 
@@ -9749,7 +9749,7 @@
 
 **Remember:** Integrate \|f(x)\|<sub>p</sub><sup>s</sup> dx over ℤ<sub>p</sub><sup>n</sup>; Igusa's local zeta function is rational in p<sup>−s</sup>, proving Borevich–Shafarevich.
 
-*Makes the theorem clean to state or prove.* Rank \#7226. MSC 11S40 (Zeta functions and L-functions), 11S80, 14G10. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#8673. MSC 11S40 (Zeta functions and L-functions), 11S80, 14G10. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a non-constant polynomial f ∈ R\[x<sub>1</sub>, …, x<sub>n</sub>\] over the valuation ring R of a p-adic field K (residue size q), the Igusa local zeta function is Z<sub>f</sub>(s) = ∫<sub>R<sup>n</sup></sub> \|f(x)\|<sup>s</sup> dx for Re(s) &gt; 0, with normalized Haar measure dx.
 
@@ -9768,7 +9768,7 @@
 
 **Remember:** Expand continuous f: ℤ<sub>p</sub> → ℚ<sub>p</sub> in binomials binom(x, n); coefficients are simply nth forward differences Δ<sup>n</sup> f(0) → 0.
 
-*True by definition.* Rank \#7239. MSC 11S80 (Other analytic theory (analogues of beta and gamma functions, p-adic integration, etc.)). arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#8316. MSC 11S80 (Other analytic theory (analogues of beta and gamma functions, p-adic integration, etc.)). arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The forward difference of a function f on ℤₚ is Δf(x) = f(x + 1) − f(x). The Mahler expansion of a continuous f: ℤₚ → ℚₚ is its uniformly convergent expansion ∑ aₙ binom(x, n), which exists by Mahler’s theorem.
 
@@ -9786,7 +9786,7 @@
 
 **Remember:** Define wild inertia P as the kernel of the tame character on π<sup>1/n</sup>; P is Sylow pro-p and I/P ≅ ∏<sub>ℓ≠p</sub> ℤ\_ℓ(1).
 
-*True by definition.* Rank \#8254. MSC 11S15 (Ramification and extension theory), 11S20. arXiv math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#10366. MSC 11S15 (Ramification and extension theory), 11S20. arXiv math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Let R be a henselian discrete valuation ring with uniformizer π, fraction field K and residue field k of characteristic p &gt; 0. Let G<sub>K</sub> be the Galois group of a separable closure K<sup>sep</sup> over K. The inertia group I is the subgroup of G<sub>K</sub> that acts trivially on the residue field of K<sup>sep</sup>. For n prime to p, an element σ of I multiplies an n-th root of π by an n-th root of unity. Its reduction tₙ(σ) is an n-th root of unity in a separable closure k<sup>sep</sup> of k. Together the tₙ form the tame character t. The wild inertia group P is the kernel of t, and the tame inertia group is I/P.
 
@@ -9804,7 +9804,7 @@
 
 **Remember:** A local Galois ring O<sub>L</sub> has a G-orbit basis over O<sub>K</sub> (free rank-1 O<sub>K</sub>\[G\]-module) iff L/K is tamely ramified (Noether).
 
-*Rules out counterexamples.* Rank \#8264. MSC 11S23 (Integral representations), 11S15, 11R33. arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#11440. MSC 11S23 (Integral representations), 11S15, 11R33. arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** For a finite Galois extension L/K of local fields with group G and integer rings O<sub>L</sub> and O<sub>K</sub>, a normal integral basis is an element α ∈ O<sub>L</sub> whose Galois conjugates {σ(α) : σ ∈ G} form a free O<sub>K</sub>-basis of O<sub>L</sub>, making O<sub>L</sub> ≅ O<sub>K</sub>\[G\] as an O<sub>K</sub>\[G\]-module.
 
@@ -9823,7 +9823,7 @@
 
 **Remember:** Drop p-multiples from (n − 1)! via Γ<sub>p</sub>(n) = (−1)<sup>n</sup> ∏<sub>j&lt;n, p∤j</sub> j; Γ<sub>p</sub> extends continuously to ℤ<sub>p</sub>× and gives Gross–Koblitz.
 
-*Rules out counterexamples.* Rank \#8281. MSC 11S80 (Other analytic theory (analogues of beta and gamma functions, p-adic integration, etc.)), 11L05. arXiv math.NT. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples.* Rank \#11572. MSC 11S80 (Other analytic theory (analogues of beta and gamma functions, p-adic integration, etc.)), 11L05. arXiv math.NT. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** For a prime p and positive integer n, Morita's p-adic gamma function is defined by Γ<sub>p</sub>(n) = (−1)<sup>n</sup> ∏<sub>0 &lt; j &lt; n, p ∤ j</sub> j, extended uniquely by continuity from ℕ to a unit-valued function Γ<sub>p</sub>: ℤ<sub>p</sub> → ℤ<sub>p</sub>×.
 
@@ -9842,7 +9842,7 @@
 
 **Remember:** Monic x<sup>n</sup> + … + a<sub>n</sub> with π \| a<sub>i</sub> and π² ∤ a<sub>n</sub> has root Π generating a totally ramified extension with ring of integers R\[Π\].
 
-*True by definition.* Rank \#9186. MSC 11S15 (Ramification and extension theory), 11S05, 12J25. arXiv math.NT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*True by definition.* Rank \#12402. MSC 11S15 (Ramification and extension theory), 11S05, 12J25. arXiv math.NT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Let K be complete for a discrete valuation v, with ring of integers R, residue field k and uniformizer π, so v(π) = 1. A finite extension L of K of degree n has one valuation that extends v, and its ramification index e is the index of the value group of K in that of L. The extension is totally ramified if e = n; equivalently, the residue field of L is still k. A polynomial xⁿ + a₁xⁿ⁻¹ + … + aₙ over R is an Eisenstein polynomial if π divides every aᵢ and π² does not divide aₙ.
 
@@ -9860,7 +9860,7 @@
 
 **Remember:** Pick the class in H²(G, E×) of Brauer invariant 1/\[E:K\]; cup product builds reciprocity and makes norms commute.
 
-*True by definition. Confidence: medium.* Rank \#9197. MSC 11S31 (Class field theory; p-adic formal groups), 11S25. arXiv math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*True by definition. Confidence: medium.* Rank \#9717. MSC 11S31 (Class field theory; p-adic formal groups), 11S25. arXiv math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a finite Galois extension E/K of local fields with group G, the fundamental class is the class in H²(G,E×) with Brauer invariant 1/\[E:K\]. Cup product with it defines inverse reciprocity from Gᵃᵇ to K×/N(E×) (our own).
 
@@ -9879,7 +9879,7 @@
 
 **Remember:** Define O<sub>D</sub> = {x ∈ D : v(Nrd(x)) ≥ 0} in a local division algebra; completeness makes O<sub>D</sub> the unique maximal order.
 
-*True by definition.* Rank \#9929. MSC 11S45 (Algebras and orders, and their zeta functions), 16H10. arXiv math.NT, math.RA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#12317. MSC 11S45 (Algebras and orders, and their zeta functions), 16H10. arXiv math.NT, math.RA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** In a finite-dimensional division algebra D over a non-Archimedean local field K with valuation v, an order is a finitely generated O<sub>K</sub>-subring spanning D, and the maximal order is O<sub>D</sub> = {x ∈ D : v(Nrd<sub>D/K</sub>(x)) ≥ 0}.
 
@@ -9898,7 +9898,7 @@
 
 **Remember:** Reindex lower ramification G<sub>u</sub> by t = ∫<sub>0</sub><sup>u</sup> \|G<sub>x</sub>\|/\|G<sub>0</sub>\| dx; then G<sup>t</sup> maps onto (G/H)<sup>t</sup> for every normal subgroup H.
 
-*True by definition.* Rank \#10584. MSC 11S15 (Ramification and extension theory), 11S20. arXiv math.NT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*True by definition.* Rank \#12097. MSC 11S15 (Ramification and extension theory), 11S20. arXiv math.NT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Let G be the Galois group of a finite extension of local fields. The lower ramification group Gᵤ is the automorphisms that move every integer of the extension by valuation at least u + 1. Upper numbering renames Gᵤ as Gᵗ with t = φ(u), where φ(u) = ∫₀ᵘ \|Gₓ\|/\|G₀\| dx is Herbrand’s function (our own).
 
@@ -9916,7 +9916,7 @@
 
 **Remember:** Define conductor exponent as the least n with 1 + 𝔪<sup>n</sup> ⊆ N(L×); n = 0 is unramified, n = 1 tame, and n ≥ 2 wild.
 
-*Makes the theorem clean to state or prove.* Rank \#10603. MSC 11S31 (Class field theory; p-adic formal groups), 11S15. arXiv math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#12277. MSC 11S31 (Class field theory; p-adic formal groups), 11S15. arXiv math.NT. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a finite abelian extension of non-Archimedean local fields, the conductor exponent is the least n such that every unit at level n is a norm. Level zero is all units, and level n ≥ 1 is the units congruent to 1 modulo the nth power of the maximal ideal.
 
@@ -9934,7 +9934,7 @@
 
 **Remember:** Define ∫<sub>ℤ<sub>p</sub></sub> f(x) dx = lim p<sup>−n</sup> ∑<sub>j=0</sub><sup>p<sup>n−1</sup></sup> f(j); dropping translation invariance yields ∫ x<sup>k</sup> dx = B<sub>k</sub>.
 
-*Makes the theorem clean to state or prove.* Rank \#10615. MSC 11S80 (Other analytic theory (analogues of beta and gamma functions, p-adic integration, etc.)), 11B68, 47S10. arXiv math.NT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#10406. MSC 11S80 (Other analytic theory (analogues of beta and gamma functions, p-adic integration, etc.)), 11B68, 47S10. arXiv math.NT. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** For a strictly differentiable function f: ℤ<sub>p</sub> → ℂ<sub>p</sub>, its Volkenborn integral is ∫<sub>ℤ<sub>p</sub></sub> f(x) dx = lim<sub>n→∞</sub> p<sup>−n</sup> ∑<sub>j=0</sub><sup>p<sup>n−1</sup></sup> f(j), taking the p-adic limit of uniform Riemann averages over 0 ≤ j &lt; p<sup>n</sup>.
 
@@ -9953,7 +9953,7 @@
 
 **Remember:** Set the inverse different to {x : Tr(xy) ∈ O<sub>K</sub> ∀y ∈ O<sub>L</sub>}; transitivity of trace makes differents multiply in towers.
 
-*True by definition. Confidence: medium.* Rank \#11163. MSC 11S15 (Ramification and extension theory). arXiv math.NT. Level 3: graduate. Mechanism: Test Against Probes.
+*True by definition. Confidence: medium.* Rank \#12913. MSC 11S15 (Ramification and extension theory). arXiv math.NT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The inverse different of a finite separable extension of local fields is the set of x such that the trace of xy is integral for every integer y of the extension. The different is its inverse fractional ideal.
 
@@ -9971,7 +9971,7 @@
 
 **Remember:** Sum \|G<sub>i</sub>\|/\|G₀\|·codim(V<sup>G<sub>i</sub></sup>) starting at i = 1; omitting inertia G₀ makes the Swan conductor invariant under tame twists.
 
-*True by definition. Confidence: medium.* Rank \#11173. MSC 11S15 (Ramification and extension theory), 11S25. arXiv math.NT. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*True by definition. Confidence: medium.* Rank \#12135. MSC 11S15 (Ramification and extension theory), 11S25. arXiv math.NT. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A finite local Galois group has ramification groups G₀ ⊇ G₁ ⊇ ⋯, where G₀ is the inertia group. The Swan conductor of a complex representation V is the sum over i ≥ 1 of \|Gᵢ\|/\|G₀\| times the codimension of the vectors fixed by Gᵢ (our own). A tame character is a one-dimensional character that is trivial on G₁ (our own).
 
@@ -9989,7 +9989,7 @@
 
 **Remember:** Require residue char p ∤ e (tame ramification); then Dedekind's different ideal has exact valuation e − 1.
 
-*Rules out counterexamples.* Rank \#11547. MSC 11S15 (Ramification and extension theory). arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#13302. MSC 11S15 (Ramification and extension theory). arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A finite Galois extension of non-Archimedean local fields with ramification index e is tame when the residue characteristic does not divide e.
 
@@ -10007,7 +10007,7 @@
 
 **Remember:** Define H¹<sub>ur</sub>(K, M) as residue cohomology H¹(k, M<sup>I</sup>); cyclic Frobenius generation evaluates it straight to M<sup>I</sup>/(F − 1)M<sup>I</sup>.
 
-*True by definition.* Rank \#11854. MSC 11S25 (Galois cohomology), 11F80. arXiv math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#12210. MSC 11S25 (Galois cohomology), 11F80. arXiv math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Let M be a finite abelian group with a continuous action of the absolute Galois group of a local field with finite residue field. Let A be the elements of M fixed by inertia, on which the Galois group of the residue field acts. A first cohomology class of M is unramified if it comes from a class of that group with values in A.
 
@@ -10023,7 +10023,7 @@
 
 **Remember:** Call a class in H¹(K, M) unramified if it vanishes on inertia; for p ∤ n, unramified Kummer classes are exactly units.
 
-*True by definition. Confidence: medium.* Rank \#12126. MSC 11S25 (Galois cohomology), 11S15, 12G05. arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*True by definition. Confidence: medium.* Rank \#12255. MSC 11S25 (Galois cohomology), 11S15, 12G05. arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Let K be a field complete for a discrete valuation v, with valuation ring R, uniformizer π and perfect residue field of characteristic p. Let G<sub>K</sub> = Gal(K̄/K) for a separable closure K̄. The inertia group I is the subgroup that acts trivially on the residue field of K̄; its fixed field K<sup>ur</sup> is the maximal unramified extension of K. Let M be a finite G<sub>K</sub>-module. A class in the Galois cohomology group H¹(K, M) is unramified if its restriction to H¹(I, M) is 0.
 
@@ -10042,7 +10042,7 @@
 
 **Remember:** Let T act on 𝔽<sub>q</sub>(T)̄ by the twisted polynomial C<sub>T</sub>(X) = TX + X<sup>q</sup>; its torsion points generate abelian extensions of 𝔽<sub>q</sub>(T).
 
-*Makes the theorem clean to state or prove.* Rank \#1806. MSC 11T55 (Arithmetic theory of polynomial rings over finite fields), 11G09, 11R58. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#3310. MSC 11T55 (Arithmetic theory of polynomial rings over finite fields), 11G09, 11R58. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Drinfeld module over a global function field ring A (such as A = 𝔽<sub>q</sub>\[T\]) is a nontrivial ring homomorphism φ: A → L{τ} into twisted additive polynomials in the Frobenius τ(X) = X<sup>q</sup>; the rank-1 Carlitz module is defined by C<sub>T</sub>(X) = T X + X<sup>q</sup>.
 
@@ -10061,7 +10061,7 @@
 
 **Remember:** Evaluate L(G) at n rational points of a genus-g curve over 𝔽<sub>q</sub>; Riemann–Roch gives k + d ≥ n + 1 − g, beating GV for q ≥ 49.
 
-*Makes the theorem clean to state or prove.* Rank \#2453. MSC 11T71 (Algebraic coding theory; cryptography (number-theoretic aspects)), 11G20, 14G50. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#4893. MSC 11T71 (Algebraic coding theory; cryptography (number-theoretic aspects)), 11G20, 14G50. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For a smooth projective curve X of genus g over 𝔽<sub>q</sub>, distinct rational points P<sub>1</sub>, …, P<sub>n</sub> ∈ X(𝔽<sub>q</sub>), and a divisor G disjoint from {P<sub>i</sub>}, the algebraic geometry (Goppa) code is C(D, G) = {(f(P<sub>1</sub>), …, f(P<sub>n</sub>)) : f ∈ L(G)} ⊆ 𝔽<sub>q</sub><sup>n</sup>.
 
@@ -10080,7 +10080,7 @@
 
 **Remember:** Form θ = (1/m) ∑ a σ<sub>a</sub>⁻¹ in ℚ\[Gal(ℚ(ζ<sub>m</sub>)/ℚ)\]; Gauss sum ideal factorizations make θ ℤ\[G\] ∩ ℤ\[G\] kill the class group.
 
-*Makes the theorem clean to state or prove.* Rank \#3254. MSC 11T24 (Other character sums and Gauss sums), 11R18, 11R29. arXiv math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#7082. MSC 11T24 (Other character sums and Gauss sums), 11R18, 11R29. arXiv math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For the m-th cyclotomic field K<sub>m</sub> = ℚ(ζ<sub>m</sub>) with Galois group G<sub>m</sub> ≅ (ℤ/mℤ)× (σ<sub>a</sub>(ζ<sub>m</sub>) = ζ<sub>m</sub><sup>a</sup>), the Stickelberger element is θ(K<sub>m</sub>) = (1/m) ∑<sub>1≤a&lt;m, (a,m)=1</sub> a σ<sub>a</sub>⁻¹ ∈ ℚ\[G<sub>m</sub>\], and the Stickelberger ideal is I(K<sub>m</sub>) = θ(K<sub>m</sub>) ℤ\[G<sub>m</sub>\] ∩ ℤ\[G<sub>m</sub>\].
 
@@ -10099,7 +10099,7 @@
 
 **Remember:** Require the top degree-d form of f over 𝔽<sub>q</sub> (p ∤ d) to define a smooth hypersurface; then \|∑ ψ(f)\| ≤ (d − 1)<sup>m</sup> q<sup>m/2</sup>.
 
-*Rules out counterexamples.* Rank \#4271. MSC 11T23 (Exponential sums), 14F20. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#7268. MSC 11T23 (Exponential sums), 14F20. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Let f be a polynomial of degree d ≥ 2 in m ≥ 2 variables over 𝔽𝓆, with the characteristic not dividing d. It is smooth at infinity if its degree-d part defines a smooth hypersurface in projective space. That is, the degree-d part and its first partial derivatives have no common nonzero zero over the algebraic closure.
 
@@ -10118,7 +10118,7 @@
 
 **Remember:** Define J(χ, ψ) = ∑<sub>a+b=1</sub> χ(a)ψ(b) on 𝔽<sub>q</sub>; factoring as g(χ)g(ψ)/g(χψ) proves \|J\| = √q and counts Fermat curve points.
 
-*Makes the theorem clean to state or prove.* Rank \#5252. MSC 11T22 (Cyclotomy), 11T24, 11G20. arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#6332. MSC 11T22 (Cyclotomy), 11T24, 11G20. arXiv math.NT. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For multiplicative characters χ, ψ of a finite field 𝔽<sub>q</sub> (extended by 0 at 0), the Jacobi sum is their additive convolution J(χ, ψ) = ∑<sub>a∈𝔽<sub>q</sub></sub> χ(a) ψ(1 − a).
 
@@ -10137,7 +10137,7 @@
 
 **Remember:** Mod out polynomials over 𝔽<sub>q</sub> by g<sup>p</sup> − g so no degree is divisible by p; the true degree d yields \|∑ ψ(f)\| ≤ (d − 1)√q.
 
-*Rules out counterexamples.* Rank \#8294. MSC 11T23 (Exponential sums), 14F20. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples.* Rank \#8859. MSC 11T23 (Exponential sums), 14F20. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A phase is a polynomial over a finite field k of characteristic p. Two phases are equivalent if they differ by gᵖ − g for a polynomial g. A phase is reduced if no term of positive degree has exponent divisible by p.
 
@@ -10155,7 +10155,7 @@
 
 **Remember:** Forbid f ∈ 𝔽<sub>q</sub>(x) from being a d-th power over 𝔽̄<sub>q</sub>; then order-d character sums obey \|∑ χ(f(x))\| ≤ (s − 2)√q.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#9210. MSC 11T24 (Other character sums and Gauss sums), 11T23, 14F20. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
+*Rules out counterexamples. Confidence: medium.* Rank \#9471. MSC 11T24 (Other character sums and Gauss sums), 11T23, 14F20. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Let k be a finite field and d &gt; 1. A nonzero f ∈ k(x) is a geometric dth power if f = gᵈ for a rational function g over the algebraic closure. This holds exactly when d divides the order of every zero and pole of f.
 
@@ -10173,7 +10173,7 @@
 
 **Remember:** Define d(z, w) = N(z − w)/(Im z · Im w) on H<sub>q</sub> = {x + y√δ}; GL₂(𝔽<sub>q</sub>)-invariance makes constant-distance graphs Ramanujan.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11191. MSC 11T60 (Finite upper half-planes), 11T23, 05C50. arXiv math.NT, math.CO. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10173. MSC 11T60 (Finite upper half-planes), 11T23, 05C50. arXiv math.NT, math.CO. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For an odd prime power q and nonsquare δ ∈ 𝔽<sub>q</sub>×, the finite upper half-plane is H<sub>q</sub> = {x + y√δ : x ∈ 𝔽<sub>q</sub>, y ∈ 𝔽<sub>q</sub>×} with point-pair invariant d(z, w) = ((x − u)² − δ(y − v)²) / (yv), invariant under fractional linear transformations in GL₂(𝔽<sub>q</sub>) (our own).
 
@@ -10192,7 +10192,7 @@
 
 **Remember:** Encode ψ: 𝔽<sub>p</sub> → ℂ× via functions on y<sup>p</sup> − y = x transforming by ψ; Frobenius trace at x equals ψ(Tr(x)).
 
-*True by definition. Confidence: medium.* Rank \#11556. MSC 11T23 (Exponential sums), 14F20. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*True by definition. Confidence: medium.* Rank \#10530. MSC 11T23 (Exponential sums), 14F20. arXiv math.NT, math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Fix a nontrivial additive character ψ: 𝔽ₚ → ℂ× and x in a finite extension k of 𝔽ₚ. Let Y be the set of solutions y of yᵖ − y = x in an algebraic closure of k. The stalk at x of the Artin–Schreier sheaf of ψ is the space of complex functions h on Y with h(y + a) = ψ(a)h(y) for a ∈ 𝔽ₚ (our own).
 
@@ -10208,7 +10208,7 @@
 
 **Remember:** Quotient (ℤ/p<sup>kℤ</sup>)\[x\] by a monic basic irreducible of degree r; GR(p<sup>k</sup>, r) is unique up to isomorphism and lifts 𝔽<sub>p<sup>r</sup></sub>.
 
-*Makes the theorem clean to state or prove.* Rank \#11567. MSC 11T30 (Structure theory for finite fields and commutative rings (number-theoretic aspects)), 13M05, 11T71. arXiv math.NT, math.AC. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#9440. MSC 11T30 (Structure theory for finite fields and commutative rings (number-theoretic aspects)), 13M05, 11T71. arXiv math.NT, math.AC. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Galois ring GR(p<sup>k</sup>, r) is the quotient (ℤ/p<sup>kℤ</sup>)\[x\]/(f(x)), where f is a monic polynomial of degree r whose reduction modulo p is irreducible over 𝔽<sub>p</sub>.
 
@@ -10227,7 +10227,7 @@
 
 **Remember:** Put a minus sign in −∑ χ(x)ψ(x) over 𝔽<sub>q</sub>×; norm-trace lifting to 𝔽<sub>q<sup>n</sup></sub> raises the sum to the nth power.
 
-*Makes the theorem clean to state or prove.* Rank \#12841. MSC 11T24 (Other character sums and Gauss sums). arXiv math.NT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#12427. MSC 11T24 (Other character sums and Gauss sums). arXiv math.NT. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a multiplicative character χ and a nontrivial additive character ψ of a finite field, the signed Gauss sum is −∑ χ(x)ψ(x) over nonzero x. Over an extension field, the lifted characters are χ of the norm and ψ of the trace.
 
@@ -10243,7 +10243,7 @@
 
 **Remember:** Define S as {a : ∃x ∈ ℕ<sup>k</sup>, p(a, x) = 0}; existential witnesses match computably enumerable sets, proving undecidability.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#563. MSC 11U05 (Decidability (number-theoretic aspects)), 03D25. arXiv math.NT, math.LO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#1232. MSC 11U05 (Decidability (number-theoretic aspects)), 03D25. arXiv math.NT, math.LO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A set S of tuples of natural numbers is Diophantine if there is an integer polynomial p(a, x) such that a is in S exactly when p(a, x) = 0 has a solution x in natural numbers.
 
@@ -10261,7 +10261,7 @@
 
 **Remember:** Require definable sets in ℝ to be finite unions of points and intervals; Pila–Wilkie bounds transcendental rational points.
 
-*Rules out counterexamples.* Rank \#974. MSC 11U09 (Model theory (number-theoretic aspects)), 11G18, 03C64. arXiv math.LO, math.NT. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
+*Rules out counterexamples.* Rank \#4062. MSC 11U09 (Model theory (number-theoretic aspects)), 11G18, 03C64. arXiv math.LO, math.NT. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A totally ordered structure (M, &lt;, …) expanding (ℝ, &lt;, +, ×) is o-minimal if every definable subset of M (with parameters) is a finite union of open intervals and isolated points.
 
@@ -10280,7 +10280,7 @@
 
 **Remember:** Axiomatize ultraproducts of 𝔽<sub>q</sub> as perfect, quasi-finite, and PAC; Ax proved the theory of finite fields decidable.
 
-*Makes the theorem clean to state or prove.* Rank \#1813. MSC 11U07 (Ultraproducts (number-theoretic aspects)), 11U09, 11T30. arXiv math.LO, math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#6921. MSC 11U07 (Ultraproducts (number-theoretic aspects)), 11U09, 11T30. arXiv math.LO, math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A pseudofinite field is an infinite model of the first-order theory of all finite fields; equivalently (Ax), a perfect field with a unique extension of each degree (quasi-finite) in which every absolutely irreducible variety has a rational point (PAC).
 
@@ -10299,7 +10299,7 @@
 
 **Remember:** Add power predicates P<sub>n</sub>(x) ⇔ ∃y (y<sup>n</sup> = x) to ℚ<sub>p</sub>; Macintyre's theorem gives quantifier elimination and decidability.
 
-*Makes the theorem clean to state or prove.* Rank \#2465. MSC 11U09 (Model theory (number-theoretic aspects)), 11S80, 03C10. arXiv math.LO, math.NT. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#4756. MSC 11U09 (Model theory (number-theoretic aspects)), 11S80, 03C10. arXiv math.LO, math.NT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Macintyre's language for p-adic fields expands the language of rings (0, 1, +, −, ×) by unary predicates P<sub>n</sub>(x) for each integer n ≥ 2, interpreted in ℚ<sub>p</sub> as 'x is an n-th power' (our own).
 
@@ -10318,7 +10318,7 @@
 
 **Remember:** Define ℤ inside ℚ by universal-existential solubility of ternary quadratic forms; Hasse–Minkowski reduces Th(ℤ) to Th(ℚ).
 
-*Makes the theorem clean to state or prove.* Rank \#3262. MSC 11U05 (Decidability (number-theoretic aspects)), 11E12, 03D35. arXiv math.LO, math.NT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#1042. MSC 11U05 (Decidability (number-theoretic aspects)), 11E12, 03D35. arXiv math.LO, math.NT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Julia Robinson's integer predicate φ(x) in (ℚ, +, ×) expresses that x ∈ ℤ by quantifying over parameters a, b and asking when ternary quadratic forms like a u² + b v² + 1 = x² have rational solutions (our own).
 
@@ -10337,7 +10337,7 @@
 
 **Remember:** Take an ultraproduct of 𝔽̄<sub>p</sub> across primes; it models ACF<sub>0</sub> ≅ ℂ, lifting finite-field pigeonhole to injective maps ℂ<sup>n</sup> → ℂ<sup>n</sup>.
 
-*Makes the theorem clean to state or prove.* Rank \#4280. MSC 11U07 (Ultraproducts (number-theoretic aspects)), 11U09, 14R15. arXiv math.LO, math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#5451. MSC 11U07 (Ultraproducts (number-theoretic aspects)), 11U09, 14R15. arXiv math.LO, math.AG. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A nonprincipal ultraproduct ∏<sub>p</sub> 𝔽̄<sub>p</sub> / 𝒰 of algebraic closures of finite fields is an algebraically closed field of characteristic 0, satisfying the same first-order ring sentences as ℂ by completeness of ACF<sub>0</sub> (our own).
 
@@ -10356,7 +10356,7 @@
 
 **Remember:** Code S<sub>x</sub> = {i : p<sub>i</sub> \| x} by a nonstandard integer x; overspill codes a non-computable set, refuting recursive PA models.
 
-*Makes the theorem clean to state or prove.* Rank \#5262. MSC 11U10 (Nonstandard arithmetic (number-theoretic aspects)), 03H15, 03D45. arXiv math.LO, math.NT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#8964. MSC 11U10 (Nonstandard arithmetic (number-theoretic aspects)), 03H15, 03D45. arXiv math.LO, math.NT. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For an element x of a nonstandard model M of Peano arithmetic, its coded set is S<sub>x</sub> = {i ∈ ℕ : M ⊨ p<sub>i</sub> \| x} (where p<sub>i</sub> is the i-th prime), and the standard system SSy(M) is the family {S<sub>x</sub> : x ∈ M} of all subsets of ℕ coded this way.
 
@@ -10375,7 +10375,7 @@
 
 **Remember:** Since ℕ is not internal in \*ℕ (else induction fails), any internal property of all standard n holds for an infinite H.
 
-*True by definition.* Rank \#8308. MSC 11U10 (Nonstandard arithmetic (number-theoretic aspects)), 03H15, 03H05. arXiv math.LO, math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#11812. MSC 11U10 (Nonstandard arithmetic (number-theoretic aspects)), 03H15, 03H05. arXiv math.LO, math.NT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** In a nonstandard model \*ℕ of Peano arithmetic, the overspill (overflow) principle states that if a first-order definable (internal) subset A ⊆ \*ℕ contains every standard natural number n ∈ ℕ, then A contains an infinite nonstandard element H ∈ \*ℕ ∖ ℕ.
 
@@ -10394,7 +10394,7 @@
 
 **Remember:** Add V<sub>k</sub>(x) (largest power of k dividing x) to (ℕ, +); definable sets match base-k finite automata, keeping truth decidable.
 
-*Makes the theorem clean to state or prove.* Rank \#10625. MSC 11U05 (Decidability (number-theoretic aspects)), 03B25, 11B85. arXiv math.LO, math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#11329. MSC 11U05 (Decidability (number-theoretic aspects)), 03B25, 11B85. arXiv math.LO, math.NT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Base-k Büchi arithmetic is the first-order theory Th(ℕ, +, V<sub>k</sub>), extending Presburger arithmetic with the function V<sub>k</sub>(x) returning the largest power of k ≥ 2 dividing x (with V<sub>k</sub>(0) = 0).
 
@@ -10413,7 +10413,7 @@
 
 **Remember:** Pick f(m) ≡ 0 mod n so ℤ\[α\] → ℤ/nℤ maps algebraic squares to rational squares; smaller norms shrink factoring to L<sub>n</sub>\[1/3\].
 
-*Makes the theorem clean to state or prove.* Rank \#1353. MSC 11Y05 (Factorization), 11R04. arXiv math.NT, cs.CR. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#2949. MSC 11Y05 (Factorization), 11R04. arXiv math.NT, cs.CR. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The general number field sieve chooses an irreducible degree-d polynomial f ∈ ℤ\[x\] and integer m with f(m) ≡ 0 (mod n), inducing a ring homomorphism φ: ℤ\[α\] → ℤ/nℤ (α ↦ m), and sieves pairs (a, b) where both a + bm and N(a + bα) are B-smooth.
 
@@ -10432,7 +10432,7 @@
 
 **Remember:** Replace fixed (ℤ/pℤ)× by random curves E(ℤ/nℤ); varying \#E(𝔽<sub>p</sub>) across the Hasse interval hits a smooth order in L<sub>p</sub>\[1/2\].
 
-*Rules out counterexamples.* Rank \#1826. MSC 11Y05 (Factorization), 11G20. arXiv math.NT, cs.CR. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Rules out counterexamples.* Rank \#4029. MSC 11Y05 (Factorization), 11G20. arXiv math.NT, cs.CR. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Lenstra's elliptic-curve factorization method (ECM) samples random elliptic curves E: y² = x³ + ax + b and points P over ℤ/nℤ, attempting to compute M · P for a B-smooth multiple M until a chord-slope inversion fails modulo n.
 
@@ -10451,7 +10451,7 @@
 
 **Remember:** Work mod 2<sup>m</sup> + 1 where 2 is an exact 2m-th root of unity; bit-shift FFT multiplies n-bit integers in O(n log n log log n).
 
-*Makes the theorem clean to state or prove.* Rank \#1837. MSC 11Y16 (Number-theoretic algorithms; complexity), 11A07, 68W30. arXiv math.NT, cs.DS. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#3263. MSC 11Y16 (Number-theoretic algorithms; complexity), 11A07, 68W30. arXiv math.NT, cs.DS. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Schönhage–Strassen algorithm encodes n-bit integers as polynomials and multiplies them by negacyclic convolution in the Fermat ring ℤ/(2<sup>m</sup> + 1)ℤ, where 2 itself is a primitive 2m-th root of unity.
 
@@ -10470,7 +10470,7 @@
 
 **Remember:** Solve φ² − tφ + q = 0 on ℓ-torsion via division polynomials for small primes ℓ; CRT recovers \|t\| ≤ 2√q in poly(log q) time.
 
-*Makes the theorem clean to state or prove.* Rank \#1844. MSC 11Y16 (Number-theoretic algorithms; complexity), 11G20, 14Q25. arXiv math.NT, cs.CC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#2593. MSC 11Y16 (Number-theoretic algorithms; complexity), 11G20, 14Q25. arXiv math.NT, cs.CC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For an elliptic curve E/𝔽<sub>q</sub> with Frobenius trace t = q + 1 − \#E(𝔽<sub>q</sub>), Schoof's algorithm determines t mod ℓ for each small prime ℓ by testing the characteristic equation φ²(P) + qP = t\_ℓ φ(P) inside the coordinate ring of the ℓ-torsion division polynomial ψ\_ℓ(x).
 
@@ -10489,7 +10489,7 @@
 
 **Remember:** Apply LLL to shifted polynomials x<sup>i</sup> f(x)<sup>j</sup> N<sup>m−j</sup>; a short vector vanishes over ℤ at every small root of f mod N.
 
-*Makes the theorem clean to state or prove.* Rank \#3279. MSC 11Y50 (Computer solution of Diophantine equations), 11Y16, 11T71. arXiv math.NT, cs.CR. Level 3: graduate. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#7200. MSC 11Y50 (Computer solution of Diophantine equations), 11Y16, 11T71. arXiv math.NT, cs.CR. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Given a monic degree-d polynomial f(x) ∈ ℤ\[x\] and modulus N, Coppersmith's method builds a lattice spanned by the coefficient vectors of x<sup>i</sup> f(x)<sup>j</sup> N<sup>m−j</sup> (evaluated at xX for a root bound X) and applies LLL reduction.
 
@@ -10508,7 +10508,7 @@
 
 **Remember:** Test (X + a)<sup>n</sup> ≡ X<sup>n</sup> + a (mod X<sup>r</sup> − 1, n) for polylog r, a; quotienting by X<sup>r</sup> − 1 puts primality in P.
 
-*Makes the theorem clean to state or prove.* Rank \#4296. MSC 11Y11 (Primality), 11T06. arXiv math.NT, cs.CC. Level 3: graduate. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#3384. MSC 11Y11 (Primality), 11T06. arXiv math.NT, cs.CC. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For integers n ≥ 2 and r ≥ 2, the AKS cyclotomic congruence tests whether (X + a)<sup>n</sup> ≡ X<sup>n</sup> + a in the quotient ring (ℤ/nℤ)\[X\]/(X<sup>r</sup> − 1) for a small range of integers a.
 
@@ -10526,7 +10526,7 @@
 
 **Remember:** Rotate ζ(½ + it) by e<sup>iθ(t)</sup> from the functional equation; Z(t) is real, so sign changes certify critical-line zeros.
 
-*Makes the theorem clean to state or prove.* Rank \#4308. MSC 11Y35 (Analytic computations), 11M06, 11M26. arXiv math.NT, math.NA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#6884. MSC 11Y35 (Analytic computations), 11M06, 11M26. arXiv math.NT, math.NA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Riemann–Siegel (or Hardy) Z-function is Z(t) = e<sup>iθ(t)</sup> ζ(1/2 + it), where θ(t) = Im log Γ(1/4 + it/2) − (t/2) log π is the phase angle of the Riemann functional equation.
 
@@ -10545,7 +10545,7 @@
 
 **Remember:** Exhibit E(ℤ/nℤ) of order kq with q &gt; (n<sup>1/4</sup> + 1)² and order-q point P; Hasse's bound forces every factor p \| n &gt; √n.
 
-*Makes the theorem clean to state or prove.* Rank \#5275. MSC 11Y11 (Primality), 11G20. arXiv math.NT, cs.CR. Level 3: graduate. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#5085. MSC 11Y11 (Primality), 11G20. arXiv math.NT, cs.CR. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A Goldwasser–Kilian / Atkin–Morain elliptic curve primality certificate for n exhibits an elliptic curve E over ℤ/nℤ, an integer m = kq with q &gt; (n<sup>1/4</sup> + 1)², a point P ∈ E(ℤ/nℤ) with mP = O and (m/q)P ≠ O, and a recursive certificate for q.
 
@@ -10564,7 +10564,7 @@
 
 **Remember:** Collect B-smooth residues g<sup>k</sup> ≡ ∏ p<sub>i</sub><sup>e<sub>i</sub></sup> mod p; linear algebra on log<sub>g</sub> p<sub>i</sub> breaks discrete log in subexponential time.
 
-*Makes the theorem clean to state or prove.* Rank \#5282. MSC 11Y16 (Number-theoretic algorithms; complexity), 11T71. arXiv math.NT, cs.CR. Level 3: graduate. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#7977. MSC 11Y16 (Number-theoretic algorithms; complexity), 11T71. arXiv math.NT, cs.CR. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The index calculus algorithm fixes a factor base ℬ of all primes ≤ B, collects random exponents k whose residue g<sup>k</sup> mod p factors completely over ℬ as ∏ p<sub>i</sub><sup>e<sub>i</sub></sup>, and solves the resulting linear relations k ≡ ∑ e<sub>i</sub> log<sub>g</sub>(p<sub>i</sub>) (mod p − 1).
 
@@ -10583,7 +10583,7 @@
 
 **Remember:** Factor f(x, y) = r over ℚ(α); Baker's linear-form bound caps log \|x, y\| explicitly, and LLL reduction finishes all solutions.
 
-*Makes the theorem clean to state or prove.* Rank \#7253. MSC 11Y50 (Computer solution of Diophantine equations), 11D59, 11J86. arXiv math.NT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#10637. MSC 11Y50 (Computer solution of Diophantine equations), 11D59, 11J86. arXiv math.NT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A Thue equation is a Diophantine equation f(x, y) = r in integers x, y, where f ∈ ℤ\[x, y\] is an irreducible binary homogeneous polynomial of degree d ≥ 3 and r ≠ 0.
 
@@ -10602,7 +10602,7 @@
 
 **Remember:** Split rational series ∑<sub>a≤k&lt;b</sub> p<sub>k</sub>/q<sub>k</sub> recursively at midpoint m; balanced FFT products evaluate π to n digits in Õ(n).
 
-*Makes the theorem clean to state or prove.* Rank \#7264. MSC 11Y60 (Evaluation of number-theoretic constants), 11Y16. arXiv math.NT, math.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#10109. MSC 11Y60 (Evaluation of number-theoretic constants), 11Y16. arXiv math.NT, math.NA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Binary splitting evaluates a rational sum S(a, b) = ∑<sub>k=a</sub><sup>b−1</sup> p<sub>k</sub>/q<sub>k</sub> as one exact fraction P(a, b)/Q(a, b) by recursively combining halves at m = ⌊(a + b)/2⌋ via P(a, b) = P(a, m) Q(m, b) + P(m, b) and Q(a, b) = Q(a, m) Q(m, b).
 
@@ -10621,7 +10621,7 @@
 
 **Remember:** Expand n<sup>−it</sup> in rational poles and apply FFT across O(T<sup>1/2</sup>) heights; amortized cost per ζ(½ + it) value drops to T<sup>ε</sup>.
 
-*Makes the theorem clean to state or prove.* Rank \#8319. MSC 11Y35 (Analytic computations), 11M26. arXiv math.NT, math.NA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#9623. MSC 11Y35 (Analytic computations), 11M26. arXiv math.NT, math.NA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Odlyzko–Schönhage algorithm evaluates a finite Dirichlet polynomial ∑<sub>n≤N</sub> a<sub>n</sub> n<sup>−it</sup> simultaneously at M = O(N) equally spaced heights t<sub>k</sub> = T + kδ by Taylor-expanding frequencies onto a uniform grid and applying a fast Fourier transform.
 
@@ -10639,7 +10639,7 @@
 
 **Remember:** Place reduced principal ideals of ℚ(√D) on ℝ/Rℤ by log-distance d; giant steps find regulator R in O(D<sup>1/4+ε</sup>).
 
-*Makes the theorem clean to state or prove.* Rank \#8332. MSC 11Y40 (Algebraic number theory computations), 11R27, 11R29. arXiv math.NT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#12197. MSC 11Y40 (Algebraic number theory computations), 11R27, 11R29. arXiv math.NT. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A one-dimensional infrastructure (X, d) consists of a finite set X (the reduced principal ideals of a real quadratic field of discriminant D) with an injective distance map d: X → ℝ/Rℤ into a circle of circumference equal to the regulator R.
 
@@ -10658,7 +10658,7 @@
 
 **Remember:** Map factoring N to the period r of x ↦ a<sup>x</sup> mod N; QFT finds r in poly(log N) gates, and gcd(a<sup>r/2</sup> ± 1, N) splits N.
 
-*Makes the theorem clean to state or prove.* Rank \#756. MSC 11Z05 (Miscellaneous applications of number theory), 11Y05, 81P68. arXiv math.NT, quant-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#1062. MSC 11Z05 (Miscellaneous applications of number theory), 11Y05, 81P68. arXiv math.NT, quant-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Shor's reduction replaces factoring an odd composite N with finding the multiplicative order r (period) of the periodic modular-exponentiation function f(x) = a<sup>x</sup> mod N for a random base a coprime to N.
 
@@ -10677,7 +10677,7 @@
 
 **Remember:** Call d-regular G Ramanujan when nontrivial eigenvalues obey \|λ\| ≤ 2√(d − 1); matching Alon–Boppana gives optimal expanders.
 
-*Makes the theorem clean to state or prove.* Rank \#4315. MSC 11Z05 (Miscellaneous applications of number theory), 11F25, 20P05. arXiv math.NT, math.CO. Level 3: graduate. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#5928. MSC 11Z05 (Miscellaneous applications of number theory), 11F25, 20P05. arXiv math.NT, math.CO. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A connected d-regular graph G with adjacency eigenvalues d = λ<sub>1</sub> &gt; λ<sub>2</sub> ≥ … ≥ λ<sub>n</sub> is a Ramanujan graph when every nontrivial eigenvalue satisfies \|λ<sub>i</sub>\| ≤ 2√(d − 1) (with \|λ<sub>i</sub>\| &lt; d in the bipartite version).
 
@@ -10696,7 +10696,7 @@
 
 **Remember:** Measuring \|A ∩ \[1, N\]\|/π(N) instead of dividing by N lets the Green–Tao transference principle find k-APs in primes.
 
-*Makes the theorem clean to state or prove.* Rank \#2063. MSC 11B30 (Arithmetic combinatorics; higher degree uniformity). arXiv math.NT. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#3067. MSC 11B30 (Arithmetic combinatorics; higher degree uniformity). arXiv math.NT. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The upper relative density of a set A of primes is the limit superior, as N → ∞, of \|A ∩ \[1,N\]\|/π(N), where π(N) counts the primes at most N.
 
@@ -10714,7 +10714,7 @@
 
 **Remember:** Counting quadruples a + b = c + d in A⁴ relaxes small doubling so high energy still extracts a small-difference core.
 
-*Makes the theorem clean to state or prove.* Rank \#4623. MSC 11B30 (Arithmetic combinatorics; higher degree uniformity). arXiv math.NT, math.CO. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#8257. MSC 11B30 (Arithmetic combinatorics; higher degree uniformity). arXiv math.NT, math.CO. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The additive energy E(A) of a finite subset A of an abelian group is the number of quadruples (a, b, c, d) in A⁴ with a + b = c + d. Equivalently, it is the sum over s of the square of the number of ways to write s = a + b.
 
@@ -10732,7 +10732,7 @@
 
 **Remember:** Maximizing density over all sliding length-n windows makes density shift-invariant, so finite shifts fill near 1.
 
-*Rules out counterexamples.* Rank \#9504. MSC 11B05 (Density, gaps, topology), 37A44. arXiv math.DS, math.NT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Rules out counterexamples.* Rank \#11783. MSC 11B05 (Density, gaps, topology), 37A44. arXiv math.DS, math.NT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The upper Banach density of E ⊆ ℕ is the limit superior, as n → ∞, of the largest value of \|E ∩ I\|/n over windows I of n consecutive positive integers.
 
@@ -10750,7 +10750,7 @@
 
 **Remember:** Requiring a root mod every integer q removes congruence barriers so every positive-density set hits h(n) as a difference.
 
-*Rules out counterexamples.* Rank \#10199. MSC 11B05 (Density, gaps, topology), 11B30. arXiv math.NT. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#12803. MSC 11B05 (Density, gaps, topology), 11B30. arXiv math.NT. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An integer polynomial h is intersective if it has a root modulo every positive integer q, so some value h(n) is a multiple of q.
 
@@ -10768,7 +10768,7 @@
 
 **Remember:** Attaching y² = x(x − a<sup>p</sup>)(x + b<sup>p</sup>) to a<sup>p</sup> + b<sup>p</sup> = c<sup>p</sup> gives a p-th power discriminant, forcing a nonexistent level-2 form.
 
-*Makes the theorem clean to state or prove.* Rank \#1141. MSC 11D41 (Higher degree equations; Fermat's equation), 11G05, 11F80. arXiv math.NT. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#6121. MSC 11D41 (Higher degree equations; Fermat's equation), 11G05, 11F80. arXiv math.NT. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Frey (or Frey–Hellegouarch) curve attached to a coprime triple α + β = γ is the elliptic curve y² = x(x − α)(x + β), whose discriminant is 16(αβγ)².
 
@@ -10786,7 +10786,7 @@
 
 **Remember:** Bounding a product of independent linear forms below ‖x‖<sup>−ε</sup> traps all integer solutions in finitely many proper subspaces.
 
-*Makes the theorem clean to state or prove.* Rank \#1556. MSC 11D57 (Multiplicative and norm form equations), 11J87. arXiv math.NT. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#3557. MSC 11D57 (Multiplicative and norm form equations), 11J87. arXiv math.NT. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Given n linearly independent linear forms L₁, …, L<sub>n</sub> with algebraic coefficients and ε &gt; 0, the subspace inequality asks for integer vectors x ∈ ℤ<sup>n</sup> with ∏<sub>i=1</sub><sup>n</sup> \|L<sub>i</sub>(x)\| &lt; ‖x‖<sup>−ε</sup>.
 
@@ -10804,7 +10804,7 @@
 
 **Remember:** Ultraproducts match ℚ<sub>p</sub> to 𝔽<sub>p</sub>((t)), transferring Lang's C₂ theorem to all sufficiently large primes p.
 
-*Rules out counterexamples.* Rank \#2711. MSC 11D88 (p-adic and power series fields), 03C60. arXiv math.NT, math.LO. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples.* Rank \#8270. MSC 11D88 (p-adic and power series fields), 03C60. arXiv math.NT, math.LO. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A field F is C₂ if every homogeneous polynomial of degree d in more than d² variables has a nontrivial zero; Artin conjectured every ℚ<sub>p</sub> is C₂, which fails at small primes (Terjanian) but holds asymptotically.
 
@@ -10822,7 +10822,7 @@
 
 **Remember:** Odd degree removes real positivity barriers, so sufficiently many variables force a nontrivial rational zero by Birch.
 
-*Makes the theorem clean to state or prove.* Rank \#5584. MSC 11D72 (Diophantine equations in many variables), 11E76. arXiv math.NT. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#10956. MSC 11D72 (Diophantine equations in many variables), 11E76. arXiv math.NT. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A system of odd-degree homogeneous polynomials F₁, …, F<sub>r</sub> ∈ ℚ\[x₁, …, x<sub>n</sub>\] has a nontrivial rational zero if there is a nonzero vector x ∈ ℚ<sup>n</sup> with F<sub>i</sub>(x) = 0 for all i.
 
@@ -10840,7 +10840,7 @@
 
 **Remember:** Excising accumulating loci under anticanonical height lets Manin's conjecture predict c B (log B)<sup>ρ−1</sup> on Fano varieties.
 
-*Makes the theorem clean to state or prove.* Rank \#6678. MSC 11D45 (Counting solutions of Diophantine equations), 14G05. arXiv math.NT, math.AG. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#11247. MSC 11D45 (Counting solutions of Diophantine equations), 14G05. arXiv math.NT, math.AG. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a smooth Fano variety X over a number field and an anticanonical height H, Manin's counting function N(U, B) counts rational points of height ≤ B outside a thin/closed accumulating subset.
 
@@ -10858,7 +10858,7 @@
 
 **Remember:** Sending n-fold Pfister forms to cup products in H<sup>n</sup>(F, ℤ/2) gives the exact isomorphism I<sup>n</sup>/I<sup>n+1</sup> ≅ H<sup>n</sup>(F, ℤ/2).
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#897. MSC 11E81 (Algebraic theory of quadratic forms; Witt groups and rings), 19D45, 12G05. arXiv math.KT, math.NT. Level 4: research. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#3913. MSC 11E81 (Algebraic theory of quadratic forms; Witt groups and rings), 19D45, 12G05. arXiv math.KT, math.NT. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Let F be a field of characteristic not 2, W(F) its Witt ring of nondegenerate forms modulo hyperbolic planes, and I the ideal of even-rank classes. The n-fold Pfister forms ⟨⟨a₁,…,aₙ⟩⟩ = ⟨1,−a₁⟩ ⊗ ⋯ ⊗ ⟨1,−aₙ⟩ generate Iⁿ as a group, so a homomorphism out of Iⁿ/Iⁿ⁺¹ is fixed by its values on them. In Galois cohomology Hⁿ(F, ℤ/2) of the absolute Galois group, each a in F<sup>×</sup> gives a class (a) in degree 1, the character that records how Galois moves √a, and these multiply by cup product.
 
@@ -10878,7 +10878,7 @@
 
 **Remember:** Averaging genus theta series by 1/\|Aut(L)\| cancels cusp forms, equating the average directly to an Eisenstein series.
 
-*Makes the theorem clean to state or prove.* Rank \#1565. MSC 11E45 (Analytic theory (Epstein zeta functions; relations with automorphic forms and functions)), 11F27. arXiv math.NT. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#7071. MSC 11E45 (Analytic theory (Epstein zeta functions; relations with automorphic forms and functions)), 11F27. arXiv math.NT. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a genus of positive-definite integral quadratic lattices L, the genus theta series averages θ<sub>L</sub>(τ) weighted by 1/\|Aut(L)\| divided by the total mass ∑ 1/\|Aut(L)\|.
 
@@ -10896,7 +10896,7 @@
 
 **Remember:** Simple connectedness plus noncompact G(ℝ) makes G(ℚ) dense in G(𝔸<sub>f</sub>), explaining why Spin has class number 1.
 
-*Rules out counterexamples.* Rank \#4641. MSC 11E12 (Quadratic forms over global rings and fields), 11E57, 20G30. arXiv math.NT, math.GR. Level 4: research. Mechanism: Lift to Enriched Space.
+*Rules out counterexamples.* Rank \#11273. MSC 11E12 (Quadratic forms over global rings and fields), 11E57, 20G30. arXiv math.NT, math.GR. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A linear algebraic group G over a global field k satisfies strong approximation relative to a place set S if G(k) is dense in the S-adele group G(𝔸<sup>S</sup>).
 
@@ -10914,7 +10914,7 @@
 
 **Remember:** Replacing vector bundles by unimodular ±1-quadratic forms upgrades W(R) to 4-periodic L-groups for surgery.
 
-*Makes the theorem clean to state or prove.* Rank \#5598. MSC 11E70 (K-theory of quadratic and Hermitian forms), 19G38. arXiv math.KT, math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#4698. MSC 11E70 (K-theory of quadratic and Hermitian forms), 19G38. arXiv math.KT, math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Algebraic L-theory (or Hermitian K-theory) associates to any ring with involution R a 4-periodic sequence of groups L<sub>n</sub>(R) built from unimodular ε-quadratic forms (even n) and formations (odd n) modulo metabolic/hyperbolic ones.
 
@@ -10932,7 +10932,7 @@
 
 **Remember:** Requiring an integer Gram matrix (even cross-terms) cuts universal positive form checks down to 1 through 15.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#7589. MSC 11E25 (Sums of squares and representations by other particular quadratic forms), 11E12. arXiv math.NT. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11332. MSC 11E25 (Sums of squares and representations by other particular quadratic forms), 11E12. arXiv math.NT. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** An integral quadratic form has integer matrix if, in integral coordinates, its symmetric coefficient matrix has integer entries. Equivalently, every mixed term has even coefficient.
 
@@ -10950,7 +10950,7 @@
 
 **Remember:** Summing 2/\|Stab\| over all discriminant −N classes (with H(0) = −1/12) makes ∑ H(N)q<sup>N</sup> a weight-3/2 mock modular form.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#8623. MSC 11E41 (Class numbers of quadratic and Hermitian forms), 11F37. arXiv math.NT. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13454. MSC 11E41 (Class numbers of quadratic and Hermitian forms), 11F37. arXiv math.NT. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For N &gt; 0, the Hurwitz class number H(N) is a weighted count of the SL₂(ℤ)-classes of positive definite integral binary quadratic forms of discriminant −N, imprimitive ones included. Each class has weight 2 divided by the order of its stabilizer. Also H(0) = −1/12.
 
@@ -10966,7 +10966,7 @@
 
 **Remember:** Sum 1/\|Aut(Λ)\| over isometric classes in a genus; inverse symmetry weights turn class counts into local products.
 
-*Makes the theorem clean to state or prove.* Rank \#11756. MSC 11E41 (Class numbers of quadratic and Hermitian forms), 11E08. arXiv math.NT. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#11410. MSC 11E41 (Class numbers of quadratic and Hermitian forms), 11E08. arXiv math.NT. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Two positive definite integral quadratic forms are in the same genus when they are equivalent over the p-adic integers for every prime p (our own). The mass of a genus is the sum of 1/\|Aut(Λ)\| over its classes Λ, where Aut(Λ) is the finite symmetry group of the lattice.
 
@@ -10986,7 +10986,7 @@
 
 **Remember:** Take continuous lifts of ρ̄ to k\[ε\]/(ε²) modulo 1 + εM conjugation; first-order deformations become H¹(G, ad ρ̄).
 
-*True by definition.* Rank \#1153. MSC 11F80 (Galois representations), 14D15. arXiv math.NT. Level 4: research. Mechanism: Quotient Out Redundancy.
+*True by definition.* Rank \#1797. MSC 11F80 (Galois representations), 14D15. arXiv math.NT. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Let ρ̄ be a continuous representation of a profinite group G over a finite field k. A first-order deformation of ρ̄ is a continuous lift of ρ̄ to k\[ε\]/(ε²), taken up to conjugation by matrices that reduce to the identity.
 
@@ -11004,7 +11004,7 @@
 
 **Remember:** Call p-adic V crystalline when dim (B<sub>crys</sub> ⊗ V)<sup>G</sup> = dim V; Colmez–Fontaine identifies them with weakly admissible φ-modules.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#1577. MSC 11F80 (Galois representations), 14F30, 11S20. arXiv math.NT, math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#3517. MSC 11F80 (Galois representations), 14F30, 11S20. arXiv math.NT, math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** Let K be a finite extension of ℚₚ, K₀ its largest subfield unramified over ℚₚ, and G the absolute Galois group of K. Fontaine's ring B<sub>crys</sub> has an action of G, a Frobenius map φ, and a filtration after extending scalars to K. A continuous representation V of G on a finite-dimensional ℚₚ-vector space is crystalline if D(V), the part of B<sub>crys</sub> ⊗ V fixed by G, has dimension dim V over K₀. Then D(V) is a filtered φ-module: a K₀-vector space with a bijection φ, semilinear for the Frobenius of K₀, and a finite decreasing filtration Filⁱ of K ⊗ D(V).
 
@@ -11025,7 +11025,7 @@
 
 **Remember:** Matching Satake parameters by r(A<sub>p</sub>) states Langlands functoriality, transferring GL₂ to GL₃.
 
-*Makes the theorem clean to state or prove.* Rank \#1588. MSC 11F70 (Representation-theoretic methods; automorphic representations over local and global fields), 11F66, 22E55. arXiv math.NT, math.RT. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#1313. MSC 11F70 (Representation-theoretic methods; automorphic representations over local and global fields), 11F66, 22E55. arXiv math.NT, math.RT. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** Take a homomorphism r between the complex dual groups of two reductive groups, for example the symmetric square from GL₂(ℂ) to GL₃(ℂ). A functorial transfer of an automorphic representation π along r is an automorphic representation of the second group whose Satake matrix is r(Aₚ) at almost every prime p, where Aₚ is the Satake matrix of π. Langlands functoriality is the conjecture that a transfer exists for every such r. It is open in general.
 
@@ -11043,7 +11043,7 @@
 
 **Remember:** Requiring functional equations for L(s, f ⊗ χ) across Dirichlet twists forces ∑ a<sub>n</sub> qⁿ to be a Γ₀(N) modular form.
 
-*Makes the theorem clean to state or prove.* Rank \#2072. MSC 11F66 (Langlands L-functions; one variable Dirichlet series and functional equations), 11F70. arXiv math.NT. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#5198. MSC 11F66 (Langlands L-functions; one variable Dirichlet series and functional equations), 11F70. arXiv math.NT. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** A converse theorem characterizes automorphic forms purely by analytic properties (meromorphic continuation, boundedness in vertical strips, and functional equations) of their associated Dirichlet series and twists by characters or lower-rank automorphic forms.
 
@@ -11061,7 +11061,7 @@
 
 **Remember:** Indexing vertices by ℤ<sub>p</sub>-lattice classes turns PGL₂(ℚ<sub>p</sub>) into automorphisms of a (p+1)-regular Bruhat–Tits tree.
 
-*True by definition.* Rank \#2084. MSC 11F85 (p-adic theory, local fields), 20E42, 22E50. arXiv math.NT, math.GR. Level 4: research. Mechanism: Lift to Enriched Space.
+*True by definition.* Rank \#5974. MSC 11F85 (p-adic theory, local fields), 20E42, 22E50. arXiv math.NT, math.GR. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Bruhat–Tits building of a reductive group G over a p-adic field F is a contractible simplicial complex (for PGL₂(ℚ<sub>p</sub>), the (p + 1)-regular tree of homothety classes of ℤ<sub>p</sub>-lattices in ℚ<sub>p</sub>²) on which G(F) acts by simplicial automorphisms.
 
@@ -11079,7 +11079,7 @@
 
 **Remember:** Replacing graded dimensions by traces Tr(g \| V<sub>n</sub>) turns every element g of the Monster into a genus-zero Hauptmodul.
 
-*Makes the theorem clean to state or prove.* Rank \#2725. MSC 11F22 (Relationship to Lie algebras and finite simple groups), 20D08. arXiv math.NT, math.QA. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#3386. MSC 11F22 (Relationship to Lie algebras and finite simple groups), 20D08. arXiv math.NT, math.QA. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Given the graded Moonshine module V<sup>♮</sup> = ⊕ V<sub>n</sub> acted on by the Monster group M, the McKay–Thompson series of g ∈ M is the graded trace T<sub>g</sub>(τ) = ∑<sub>n≥−1</sub> Tr(g \| V<sub>n</sub>) qⁿ, generalizing J(τ) = T<sub>1</sub>(τ).
 
@@ -11097,7 +11097,7 @@
 
 **Remember:** Defining a modular form as a homogeneous rule on pairs (E, ω) over any ring R brings modular forms into characteristic p.
 
-*Makes the theorem clean to state or prove.* Rank \#2735. MSC 11F23 (Relations with algebraic geometry and topology), 11F33, 14G35. arXiv math.NT, math.AG. Level 4: research. Mechanism: Define by Universal Property.
+*Makes the theorem clean to state or prove.* Rank \#9221. MSC 11F23 (Relations with algebraic geometry and topology), 11F33, 14G35. arXiv math.NT, math.AG. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** A Katz modular form of weight k over a base ring R₀ is a rule assigning to every elliptic curve E with nowhere-vanishing differential ω over an R₀-algebra R an element f(E, ω) ∈ R, compatible with base change, homogeneous of degree −k in ω, and holomorphic at the Tate curve.
 
@@ -11115,7 +11115,7 @@
 
 **Remember:** Defining L(s, π) from local Satake matrices yields entire continuation for all cuspidal GL<sub>n</sub> (n ≥ 2).
 
-*Makes the theorem clean to state or prove.* Rank \#2746. MSC 11F66 (Langlands L-functions; one variable Dirichlet series and functional equations), 11F70, 22E55. arXiv math.NT, math.RT. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#5616. MSC 11F66 (Langlands L-functions; one variable Dirichlet series and functional equations), 11F70, 22E55. arXiv math.NT, math.RT. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A cuspidal automorphic representation π of GLₙ over ℚ has a Satake matrix Aₚ in GLₙ(ℂ) at each prime p where it is unramified, which is all but finitely many primes. Its standard L-function is the product over the primes of 1/det(I − p⁻ˢAₚ), with suitable factors at the other primes. Each eigenvalue α of Aₚ contributes a factor 1/(1 − αp⁻ˢ). Standard means that the matrices are used in the standard representation, as they are.
 
@@ -11133,7 +11133,7 @@
 
 **Remember:** Factoring adelic representations as ⊗′π<sub>v</sub> makes almost all local components determine cuspidal GL<sub>n</sub> π.
 
-*Makes the theorem clean to state or prove.* Rank \#2757. MSC 11F70 (Representation-theoretic methods; automorphic representations over local and global fields), 22E55, 22E50. arXiv math.NT, math.RT. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#9283. MSC 11F70 (Representation-theoretic methods; automorphic representations over local and global fields), 22E55, 22E50. arXiv math.NT, math.RT. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The adelic group G(𝔸) is built from the local groups G(F<sub>v</sub>), one for each place v of the number field F: the finite primes and the real or complex places. By Flath's theorem, an irreducible admissible representation π of G(𝔸) is a restricted tensor product of irreducible representations π<sub>v</sub> of the groups G(F<sub>v</sub>), each determined by π up to isomorphism. The representation π<sub>v</sub> is the local component of π at v. For all but finitely many v, π<sub>v</sub> has a vector fixed by the standard maximal compact subgroup, and the restricted tensor product uses these vectors.
 
@@ -11152,7 +11152,7 @@
 
 **Remember:** Realizing π in functions transforming by a nondegenerate unipotent character ψ gives unique local Whittaker models on GL<sub>n</sub>.
 
-*True by definition.* Rank \#2767. MSC 11F70 (Representation-theoretic methods; automorphic representations over local and global fields), 22E50. arXiv math.NT, math.RT. Level 4: research. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#9215. MSC 11F70 (Representation-theoretic methods; automorphic representations over local and global fields), 22E50. arXiv math.NT, math.RT. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A Whittaker model of an irreducible representation π of a quasi-split reductive group G is an embedding of π into functions W on G satisfying W(ng) = ψ(n)W(g) for a nondegenerate character ψ of the maximal unipotent subgroup N; representations admitting one are called generic.
 
@@ -11170,7 +11170,7 @@
 
 **Remember:** Passing to infinite p-power level makes Hodge-type Shimura varieties perfectoid, unlocking torsion Galois representations.
 
-*Makes the theorem clean to state or prove.* Rank \#2784. MSC 11F77 (Automorphic forms and their relations with perfectoid spaces), 14G45, 11G18. arXiv math.NT, math.AG. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#2531. MSC 11F77 (Automorphic forms and their relations with perfectoid spaces), 14G45, 11G18. arXiv math.NT, math.AG. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The infinite-level Shimura variety Sh<sub>K<sup>p</sup></sub> = lim<sub>K<sub>p</sub></sub> Sh<sub>K<sup>p</sup> K<sub>p</sub></sub> over ℂ<sub>p</sub> is a perfectoid space equipped with a GL<sub>n</sub>(ℚ<sub>p</sub>)-equivariant Hodge–Tate period morphism π<sub>HT</sub> to a flag variety, whose fibres encode the prime-to-p Hecke action.
 
@@ -11188,7 +11188,7 @@
 
 **Remember:** Requiring complex conjugation to have determinant −1 isolates the mod-p representations that are modular.
 
-*True by definition.* Rank \#2794. MSC 11F80 (Galois representations), 11F11. arXiv math.NT. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
+*True by definition.* Rank \#5233. MSC 11F80 (Galois representations), 11F11. arXiv math.NT. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The determinant of Frobenius is the product of the eigenvalues of Aₚ, so det(Aₚ) = αβ in dimension two. Since det is multiplicative, g ↦ det ρ(g) is a one-dimensional representation. For the ℓ-adic representation ρ of a normalized Hecke eigenform of weight k, level N and character χ, det(Aₚ) = χ(p)p<sup>k−1</sup> for the arithmetic Frobenius at each prime p not dividing Nℓ.
 
@@ -11207,7 +11207,7 @@
 
 **Remember:** Pairing mutual centralizers (G, G′) inside Sp(W) restricts the Weil representation into a bijection of irreducibles.
 
-*Makes the theorem clean to state or prove.* Rank \#3592. MSC 11F27 (Theta series; Weil representation; theta correspondences), 22E50. arXiv math.NT, math.RT. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#7140. MSC 11F27 (Theta series; Weil representation; theta correspondences), 22E50. arXiv math.NT, math.RT. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** A reductive dual pair is a pair of subgroups (G, G′) of a symplectic group Sp(W) that are mutual centralizers and act reductively on W, such as (O(V), Sp(2n)). Restricting the Weil representation to G × G′ defines the theta correspondence between representations of G and G′.
 
@@ -11225,7 +11225,7 @@
 
 **Remember:** Using T(p²) Hecke eigenvalues of a weight-(k+½) cusp form builds a weight-2k modular form via the Shimura lift.
 
-*Makes the theorem clean to state or prove.* Rank \#3603. MSC 11F37 (Forms of half-integer weight; nonholomorphic modular forms), 11F25. arXiv math.NT. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#10032. MSC 11F37 (Forms of half-integer weight; nonholomorphic modular forms), 11F25. arXiv math.NT. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a cusp form f of half-integral weight k + ½, the Hecke operators T(p²) (since T(p) vanishes) act on its Fourier coefficients, and the Shimura lift maps an eigenform f with T(p²)-eigenvalues ω<sub>p</sub> to a weight-2k modular form whose T(p)-eigenvalues equal ω<sub>p</sub>.
 
@@ -11243,7 +11243,7 @@
 
 **Remember:** Computing inner products of non-holomorphic Poincaré series two ways equates Kloosterman sums with Maass spectral sums.
 
-*Makes the theorem clean to state or prove.* Rank \#3610. MSC 11F72 (Spectral theory; trace formulas (e.g., that of Selberg)), 11L05, 11F30. arXiv math.NT. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#11597. MSC 11F72 (Spectral theory; trace formulas (e.g., that of Selberg)), 11L05, 11F30. arXiv math.NT. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** The Kuznetsov trace formula is a relative trace identity equating a test-function weighted sum of Kloosterman sums ∑ c⁻¹ K(m, n; c) g(4π√(mn)/c) to a spectral sum of Fourier coefficients over Maass cusp forms, holomorphic forms, and Eisenstein series.
 
@@ -11261,7 +11261,7 @@
 
 **Remember:** Adjoining rational parabolic faces turns Γ∖X into a compact manifold with corners of the same homotopy type, giving type F<sub>∞</sub>.
 
-*True by definition.* Rank \#3628. MSC 11F75 (Cohomology of arithmetic groups), 20J05, 22E40. arXiv math.NT, math.GR. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#9663. MSC 11F75 (Cohomology of arithmetic groups), 20J05, 22E40. arXiv math.NT, math.GR. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For an arithmetic subgroup Γ of a reductive ℚ-group G acting on its symmetric space X, the Borel–Serre compactification attaches a boundary corner e(P) for every rational parabolic subgroup P so that Γ acts properly and cocompactly on the resulting manifold with corners X̄.
 
@@ -11279,7 +11279,7 @@
 
 **Remember:** Taking unipotent coinvariants V/V(N) gives the Jacquet module; representations killed by all proper N are supercuspidal.
 
-*True by definition.* Rank \#3638. MSC 11F85 (p-adic theory, local fields), 22E50, 11F70. arXiv math.NT, math.RT. Level 4: research. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#9364. MSC 11F85 (p-adic theory, local fields), 22E50, 11F70. arXiv math.NT, math.RT. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For a smooth representation (π, V) of a p-adic reductive group G and the unipotent radical N of a proper parabolic subgroup P = MN, the Jacquet module is the coinvariant space V<sub>N</sub> = V / ⟨π(n)v − v⟩. An irreducible π is supercuspidal if V<sub>N</sub> = 0 for every proper parabolic P.
 
@@ -11297,7 +11297,7 @@
 
 **Remember:** Defining p-adic modular forms as p-adic uniform limits of classical q-expansions makes weights vary in ℤ<sub>p</sub> × ℤ/(p−1).
 
-*True by definition.* Rank \#4649. MSC 11F33 (Congruences for modular and p-adic modular forms), 11F85. arXiv math.NT. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*True by definition.* Rank \#12579. MSC 11F33 (Congruences for modular and p-adic modular forms), 11F85. arXiv math.NT. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Serre p-adic modular form is a formal power series f = ∑ a<sub>n</sub> qⁿ ∈ ℚ<sub>p</sub>\[\[q\]\] that is the uniform p-adic limit (in the sup norm on coefficients) of the q-expansions of a sequence of classical modular forms of varying weights.
 
@@ -11315,7 +11315,7 @@
 
 **Remember:** Pairing a cusp form against cusp paths {0, ∞} expresses all critical L(j, f, χ) as algebraic multiples of two periods Ω<sub>f</sub><sup>±</sup>.
 
-*Makes the theorem clean to state or prove.* Rank \#4658. MSC 11F67 (Special values of automorphic L-series, periods of automorphic forms, cohomology, modular symbols), 11F75. arXiv math.NT. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#12162. MSC 11F67 (Special values of automorphic L-series, periods of automorphic forms, cohomology, modular symbols), 11F75. arXiv math.NT. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a weight-k cusp form f, the period integrals ∫<sub>0</sub><sup>i∞</sup> f(τ)τ<sup>j−1</sup> dτ (1 ≤ j ≤ k − 1) pair f with modular symbols in parabolic Eichler cohomology, whose Hecke eigenspace splits under complex conjugation into two 1-dimensional lines spanned by real/imaginary periods Ω<sub>f</sub><sup>+</sup>, Ω<sub>f</sub><sup>−</sup>.
 
@@ -11333,7 +11333,7 @@
 
 **Remember:** Allowing nonpositive-norm simple roots lets Borcherds algebras encode modular infinite products as denominator identities.
 
-*Makes the theorem clean to state or prove.* Rank \#6690. MSC 11F22 (Relationship to Lie algebras and finite simple groups), 17B67. arXiv math.NT, math.RT. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#7985. MSC 11F22 (Relationship to Lie algebras and finite simple groups), 17B67. arXiv math.NT, math.RT. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A generalized Kac–Moody (Borcherds) algebra is a Lie algebra defined by a symmetric Cartan matrix whose diagonal entries may be nonpositive, allowing imaginary simple roots alongside the usual real simple roots.
 
@@ -11351,7 +11351,7 @@
 
 **Remember:** Adding an SL₂(ℂ) factor to Langlands parameters indexes the full discrete spectrum of GL<sub>n</sub>.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#6699. MSC 11F70 (Representation-theoretic methods; automorphic representations over local and global fields), 22E55, 11F72. arXiv math.NT, math.RT. Level 4: research. Mechanism: Build from Canonical Atoms.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10302. MSC 11F70 (Representation-theoretic methods; automorphic representations over local and global fields), 22E55, 11F72. arXiv math.NT, math.RT. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Over a local field, an Arthur parameter is a Langlands parameter with an additional SL₂(ℂ): a homomorphism from the domain of the Langlands parameters times SL₂(ℂ) into the L-group, with bounded image on the Weil group. Over a number field the needed domain is not known, so for GLₙ a global Arthur parameter is written as a formal sum of pairs (μ, d), with μ a cuspidal automorphic representation of GL<sub>m</sub>, standing for μ ⊗ Sym<sup>d−1</sup>. As a representation of SL₂(ℂ), the space splits into irreducible blocks, and SL₂(ℂ) has exactly one irreducible block of each dimension d, the symmetric power Sym<sup>d−1</sup> of ℂ². The pair (μ, d) has dimension m·d.
 
@@ -11369,7 +11369,7 @@
 
 **Remember:** Removing ℙ¹(F<sub>∞</sub>) from ℙ¹(ℂ<sub>∞</sub>) creates the rigid-analytic Drinfeld half-plane carrying function-field modular forms.
 
-*Makes the theorem clean to state or prove.* Rank \#7602. MSC 11F52 (Modular forms associated to Drinfel'd modules), 11G09. arXiv math.NT, math.AG. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#13212. MSC 11F52 (Modular forms associated to Drinfel'd modules), 11G09. arXiv math.NT, math.AG. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a global function field F with completion F<sub>∞</sub> at a place ∞ and completed algebraic closure ℂ<sub>∞</sub>, the Drinfeld upper half-plane is the rigid-analytic space Ω = ℙ¹(ℂ<sub>∞</sub>) ∖ ℙ¹(F<sub>∞</sub>). A Drinfeld modular form of weight k is a rigid-analytic function on Ω transforming by (cz + d)ᵏ under GL₂(A).
 
@@ -11387,7 +11387,7 @@
 
 **Remember:** Restricting de Rham forms to square-integrable ω and dω recovers Baily–Borel intersection cohomology.
 
-*Makes the theorem clean to state or prove.* Rank \#7609. MSC 11F75 (Cohomology of arithmetic groups), 55N33, 14G35. arXiv math.AG, math.NT. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#11623. MSC 11F75 (Cohomology of arithmetic groups), 55N33, 14G35. arXiv math.AG, math.NT. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let M be a Riemannian manifold, possibly not compact. Its L² cohomology is computed like de Rham cohomology, but only with the differential forms ω such that ω and dω are square-integrable. For M = Γ\\X, the quotient of a Hermitian symmetric domain X by an arithmetic group Γ, one uses the invariant metric of X. The Baily–Borel compactification M\* is a projective variety made by adding boundary pieces of lower dimension; for a modular curve it adds the finitely many cusps. Intersection cohomology is a cohomology for singular varieties that keeps Poincaré duality; on a smooth compact variety it is ordinary cohomology.
 
@@ -11406,7 +11406,7 @@
 
 **Remember:** Taking lim U<sub>p</sub><sup>n!</sup> builds an idempotent projector isolating the unit-eigenvalue ordinary subspace.
 
-*True by definition.* Rank \#8640. MSC 11F33 (Congruences for modular and p-adic modular forms), 11F85. arXiv math.NT. Level 4: research. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#12366. MSC 11F33 (Congruences for modular and p-adic modular forms), 11F85. arXiv math.NT. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Let U be a Hecke operator on a finite free module over the p-adic integers. Its ordinary part is the largest direct summand on which U is invertible, with a complement on which the powers of U tend to zero. The ordinary projector is the limit of U to the power n! as n grows.
 
@@ -11424,7 +11424,7 @@
 
 **Remember:** Requiring Δ<sub>k</sub> f = 0 forces the shadow ξ<sub>k</sub>(f) to be holomorphic, pairing mock forms with cusp forms.
 
-*True by definition.* Rank \#8654. MSC 11F37 (Forms of half-integer weight; nonholomorphic modular forms), 11F12. arXiv math.NT. Level 4: research. Mechanism: Relax Rigid Exactness.
+*True by definition.* Rank \#13312. MSC 11F37 (Forms of half-integer weight; nonholomorphic modular forms), 11F12. arXiv math.NT. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Let k be an even integer and τ = x + iy in the upper half-plane. A weakly holomorphic modular form of weight k for SL₂(ℤ) is a holomorphic f with f((aτ + b)/(cτ + d)) = (cτ + d)ᵏ f(τ) whose expansion in q = e<sup>2πiτ</sup> has only finitely many negative powers of q, such as j = 1/q + 744 + ⋯. A harmonic weak Maass form of weight k is a smooth f with the same rule, with f = O(e<sup>Cy</sup>) as y → ∞ for some C, and with Δₖ f = 0. Here Δₖ = −y²(∂²/∂x² + ∂²/∂y²) + iky(∂/∂x + i∂/∂y).
 
@@ -11442,7 +11442,7 @@
 
 **Remember:** Chaining Shimura, Kohnen plus-space, and Jacobi lifts sends weight-(2k−2) cusp forms to degree-2 Siegel forms.
 
-*Makes the theorem clean to state or prove.* Rank \#8668. MSC 11F46 (Siegel modular groups; Siegel and Hilbert-Siegel modular and automorphic forms), 11F50, 11F37. arXiv math.NT. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#10904. MSC 11F46 (Siegel modular groups; Siegel and Hilbert-Siegel modular and automorphic forms), 11F50, 11F37. arXiv math.NT. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Saito–Kurokawa lift σ<sub>k</sub> maps a level-1 elliptic cusp form f of weight 2k − 2 to a level-1 degree-2 Siegel modular form of weight k by composing the inverse Shimura lift to the Kohnen plus-space, the Eichler–Zagier map to index-1 Jacobi forms, and Maass's lifting to Sp₄(ℤ).
 
@@ -11460,7 +11460,7 @@
 
 **Remember:** Stacking coset theta series over L′/L turns level-N modularity into one SL₂(ℤ) Weil representation.
 
-*True by definition. Confidence: medium.* Rank \#9514. MSC 11F27 (Theta series; Weil representation; theta correspondences), 11F11, 11E45. arXiv math.NT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition. Confidence: medium.* Rank \#12747. MSC 11F27 (Theta series; Weil representation; theta correspondences), 11F11, 11E45. arXiv math.NT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let L be a positive definite lattice of even rank n with every ⟨v, v⟩ even, L′ its dual (the vectors with integer product with all of L) and D = L′/L, with Q(γ) = ⟨γ, γ⟩/2 modulo 1. The Weil representation ρ of SL₂(ℤ) acts on the space with basis vectors e(γ), γ in D. The matrix T of z ↦ z + 1 multiplies e(γ) by e<sup>2πiQ(γ)</sup>, and the matrix S of z ↦ −1/z sends e(γ) to i<sup>−n/2</sup>\|D\|<sup>−1/2</sup> times the sum of e<sup>−2πi⟨γ,δ⟩</sup> e(δ) over δ. A vector-valued modular form of weight k for ρ is a holomorphic map F to this space, bounded as Im τ → ∞, with F(gτ) = (cτ + d)ᵏ ρ(g)F(τ) for g in SL₂(ℤ) with bottom row (c, d).
 
@@ -11479,7 +11479,7 @@
 
 **Remember:** Require p-adic modular forms to converge slightly into supersingular discs; U<sub>p</sub> becomes compact on them.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#10217. MSC 11F33 (Congruences for modular and p-adic modular forms), 11F85. arXiv math.NT. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Rules out counterexamples. Confidence: medium.* Rank \#13385. MSC 11F33 (Congruences for modular and p-adic modular forms), 11F85. arXiv math.NT. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Fix a prime p ≥ 5. The ordinary locus of the p-adic modular curve of level 1 is the set of elliptic curves whose reduction modulo p is not supersingular; it is the curve minus finitely many open discs. A p-adic modular form of weight k is a p-adic analytic section of the bundle of weight k forms over this locus. It is overconvergent if it extends to a region \|E<sub>p−1</sub>\| ≥ p<sup>−r</sup> for some r &gt; 0, where the Eisenstein series E<sub>p−1</sub> has absolute value 1 exactly on the ordinary locus. The operator Uₚ sends ∑ aₙ qⁿ to ∑ a<sub>pn</sub> qⁿ.
 
@@ -11498,7 +11498,7 @@
 
 **Remember:** Decomposing totally positive elements into simplicial cones expresses Dedekind zeta values as multivariable Shintani series.
 
-*True by definition.* Rank \#10233. MSC 11F68 (Dirichlet series in several complex variables associated to automorphic forms; Weyl group multiple Dirichlet series), 11R42. arXiv math.NT. Level 4: research. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#12573. MSC 11F68 (Dirichlet series in several complex variables associated to automorphic forms; Weyl group multiple Dirichlet series), 11R42. arXiv math.NT. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A Shintani zeta function is a Dirichlet series of the form ∑<sub>n₁,…,n<sub>r</sub> ≥ 0</sub> ∏<sub>j=1</sub><sup>m</sup> L<sub>j</sub>(n₁, …, n<sub>r</sub>)<sup>−s<sub>j</sub></sup> built from positive linear forms L<sub>j</sub> on a simplicial lattice cone.
 
@@ -11516,7 +11516,7 @@
 
 **Remember:** Using symmetric g×g matrix variables lets degree-4 Siegel theta series separate E₈⊕E₈ from D₁₆⁺.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10894. MSC 11F46 (Siegel modular groups; Siegel and Hilbert-Siegel modular and automorphic forms), 11F27, 11H06. arXiv math.NT. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11150. MSC 11F46 (Siegel modular groups; Siegel and Hilbert-Siegel modular and automorphic forms), 11F27, 11H06. arXiv math.NT. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Siegel upper half-space of degree g is the set of symmetric complex g × g matrices Z with positive definite imaginary part. A Siegel modular form of degree g and weight k is a holomorphic F on it with F((AZ + B)(CZ + D)⁻¹) = det(CZ + D)ᵏ F(Z) for every integer symplectic matrix with g × g blocks A, B, C, D. For g = 1 it must also be bounded as Im Z grows; for g ≥ 2 this is automatic (Koecher). The theta series of degree g of an even unimodular lattice L in ℝⁿ (L equals its dual and every ⟨v, v⟩ is even) is the sum of e<sup>πi tr(GZ)</sup> over the g-tuples of vectors of L, with G their matrix of inner products. It has weight n/2.
 
@@ -11535,7 +11535,7 @@
 
 **Remember:** Requiring shortest vectors to span ℝⁿ carves out an SL<sub>n</sub>(ℤ)-retract with compact quotient.
 
-*True by definition. Confidence: medium.* Rank \#10905. MSC 11F75 (Cohomology of arithmetic groups), 11H55, 20J06. arXiv math.NT, math.GT. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*True by definition. Confidence: medium.* Rank \#12657. MSC 11F75 (Cohomology of arithmetic groups), 11H55, 20J06. arXiv math.NT, math.GT. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A lattice in ℝⁿ is the set of integer combinations of a basis. Its minimal vectors are its shortest nonzero vectors, and it is well-rounded if they span ℝⁿ: the square lattice is, a long thin rectangular one is not. Let X be the space of lattices of covolume 1 with an oriented basis, up to rotation. SLₙ(ℤ) acts on X by change of basis, and for n = 2, X is the upper half-plane. The well-rounded retract W is the set of well-rounded lattices in X.
 
@@ -11556,7 +11556,7 @@
 
 **Remember:** Forbidding nontrivial roots of unity among eigenvalue products keeps arithmetic quotients smooth.
 
-*True by definition. Confidence: medium.* Rank \#11396. MSC 11F06 (Structure of modular groups and generalizations; arithmetic groups), 20G30, 22E40. arXiv math.GR, math.NT. Level 4: research. Mechanism: Close Under Key Operations.
+*True by definition. Confidence: medium.* Rank \#13313. MSC 11F06 (Structure of modular groups and generalizations; arithmetic groups), 20G30, 22E40. arXiv math.GR, math.NT. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** An element γ of GL<sub>n</sub>(ℚ) is neat if the subgroup of ℂ<sup>×</sup> that its eigenvalues generate contains no root of unity other than 1. Let G be an algebraic group over ℚ. A subgroup Γ of G(ℚ) is neat if every element of Γ is neat in some faithful representation of G; the choice of representation does not matter. For N ≥ 3 the group Γ(N) of matrices in SL₂(ℤ) or in the symplectic group Sp<sub>2g</sub>(ℤ) that are congruent to the identity modulo N is neat. A neat group is torsion-free, which means that no element other than 1 has finite order. A group can be torsion-free and not neat.
 
@@ -11574,7 +11574,7 @@
 
 **Remember:** Equating Hom(A, B) ⊗ ℤ\_ℓ with Galois maps T\_ℓA → T\_ℓB makes equal local L-factors force an isogeny.
 
-*Makes the theorem clean to state or prove.* Rank \#670. MSC 11G10 (Abelian varieties of dimension &gt; 1), 14K02, 11F80. arXiv math.NT, math.AG. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#1369. MSC 11G10 (Abelian varieties of dimension &gt; 1), 14K02, 11F80. arXiv math.NT, math.AG. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let A and B be abelian varieties (connected projective group varieties) over a field K, and ℓ a prime different from the characteristic of K. The Tate module T<sub>ℓ</sub>A is the inverse limit of the groups A\[ℓⁿ\] of points over K̄ killed by ℓⁿ. It is a free ℤ<sub>ℓ</sub>-module of rank 2·dim A, with an action of G<sub>K</sub> = Gal(K̄/K). A homomorphism A → B induces a map T<sub>ℓ</sub>A → T<sub>ℓ</sub>B that commutes with G<sub>K</sub>. This gives a map from Hom(A, B) ⊗ ℤ<sub>ℓ</sub> to the group Hom<sub>G</sub>(T<sub>ℓ</sub>A, T<sub>ℓ</sub>B) of such maps.
 
@@ -11593,7 +11593,7 @@
 
 **Remember:** Forbidding unipotent factors in the Néron special fibre makes every abelian variety semistable after a finite base change.
 
-*Rules out counterexamples.* Rank \#2090. MSC 11G10 (Abelian varieties of dimension &gt; 1), 14K15, 14D06. arXiv math.NT, math.AG. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Rules out counterexamples.* Rank \#4942. MSC 11G10 (Abelian varieties of dimension &gt; 1), 14K15, 14D06. arXiv math.NT, math.AG. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An abelian variety A over a discretely valued field K has semistable reduction if the identity component of the special fibre of its Néron model is a semi-abelian variety—an extension of an abelian variety by an algebraic torus, with no unipotent radical.
 
@@ -11611,7 +11611,7 @@
 
 **Remember:** Pairing adelic points against Br(X) via local invariants carves out X(𝔸<sub>K</sub>)<sup>Br</sup> ⊇ X(K), explaining Hasse failures.
 
-*True by definition.* Rank \#2099. MSC 11G35 (Varieties over global fields), 14G05, 14J20. arXiv math.NT, math.AG. Level 4: research. Mechanism: Test Against Probes.
+*True by definition.* Rank \#7464. MSC 11G35 (Varieties over global fields), 14G05, 14J20. arXiv math.NT, math.AG. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** For a proper variety X over a number field K, the Brauer–Manin set X(𝔸<sub>K</sub>)<sup>Br</sup> consists of all adelic points (P<sub>v</sub>) ∈ X(𝔸<sub>K</sub>) such that ∑<sub>v</sub> inv<sub>v</sub>(A(P<sub>v</sub>)) = 0 in ℚ/ℤ for every class A in the Brauer group Br(X).
 
@@ -11629,7 +11629,7 @@
 
 **Remember:** Averaging Arakelov degree of the Néron top form makes Faltings height invariant under base change once semistable.
 
-*True by definition. Confidence: medium.* Rank \#2109. MSC 11G50 (Heights), 14G40, 14K15. arXiv math.NT, math.AG. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*True by definition. Confidence: medium.* Rank \#8700. MSC 11G50 (Heights), 14G40, 14K15. arXiv math.NT, math.AG. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Let F be a number field with ring of integers 𝒪, and let A be an abelian variety of dimension g over F with Néron model 𝒩 over 𝒪, the smooth group scheme with generic fibre A to which morphisms from smooth 𝒪-schemes extend. Let ω be the 𝒪-module of invariant differential forms of degree g on 𝒩, projective of rank 1. For α in ω and an embedding σ of F into ℂ, put ‖α‖² = 2<sup>−g</sup>·\|∫ α ∧ ᾱ\| over the complex torus that σ makes from A. The Faltings height is h(A) = (log \#(ω/𝒪α) − Σ log ‖α‖)/\[F : ℚ\], summed over all σ, for any α ≠ 0. Other authors change the constant 2<sup>−g</sup>, which shifts h.
 
@@ -11648,7 +11648,7 @@
 
 **Remember:** A rank-n shtuka equips a vector bundle with a Frobenius-twisted modification, supplying moduli spaces for GL<sub>n</sub> Langlands.
 
-*Makes the theorem clean to state or prove.* Rank \#2803. MSC 11G09 (Drinfel'd modules; higher-dimensional motives, etc.), 11R39, 14D24. arXiv math.NT, math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#5837. MSC 11G09 (Drinfel'd modules; higher-dimensional motives, etc.), 11R39, 14D24. arXiv math.NT, math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A shtuka (F-sheaf) of rank n on a curve C over 𝔽<sub>q</sub> is a rank-n vector bundle ℰ together with an isomorphism between its Frobenius pullback τ\*ℰ and a modification of ℰ away from two points (the zero and pole).
 
@@ -11666,7 +11666,7 @@
 
 **Remember:** Multiplying a CM lattice by finite ideles describes how every Gal(ℂ/E) automorphism acts on torsion.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#3652. MSC 11G15 (Complex multiplication and moduli of abelian varieties), 14K22, 11R37. arXiv math.NT, math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#2151. MSC 11G15 (Complex multiplication and moduli of abelian varieties), 14K22, 11R37. arXiv math.NT, math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** Let K be a number field and 𝔞 a lattice in K, for example a fractional ideal. A finite idele s of K is a family of invertible elements s<sub>p</sub> of K ⊗ ℚₚ, one for each prime number p, that are units of the integers for almost all p. The lattice s𝔞 is the unique lattice in K whose closure in K ⊗ ℚₚ is s<sub>p</sub> times the closure of 𝔞, for every p. Multiplication by s is the isomorphism from K/𝔞 to K/s𝔞 that multiplies the p-primary part by s<sub>p</sub>. If s comes from an element c of K<sup>×</sup>, these are the usual c𝔞 and multiplication by c.
 
@@ -11687,7 +11687,7 @@
 
 **Remember:** Defining special subvarieties from Shimura subdata lets André–Oort say special points close to special loci.
 
-*Makes the theorem clean to state or prove.* Rank \#3660. MSC 11G18 (Arithmetic aspects of modular and Shimura varieties), 14G35, 03C64. arXiv math.NT, math.AG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#6500. MSC 11G18 (Arithmetic aspects of modular and Shimura varieties), 14G35, 03C64. arXiv math.NT, math.AG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let Sh<sub>K</sub>(G, X) be a Shimura variety. A Shimura subdatum is a reductive ℚ-subgroup H of G with an H(ℝ)-orbit X<sub>H</sub> in X such that (H, X<sub>H</sub>) is again a Shimura datum. A special subvariety is an irreducible component of the image of the Shimura variety of (H, X<sub>H</sub>) under the map \[x, a\] ↦ \[x, ag\] for some g in G(𝔸<sub>f</sub>). The special subvarieties of dimension 0 are the special points. In ℂ² = Y(1) × Y(1), the pairs of j-invariants, the special curves are the modular curves Φ<sub>N</sub>(x, y) = 0 of pairs of curves related by a cyclic isogeny of degree N, and the lines x = j₀ and y = j₀ with j₀ the j-invariant of a curve with complex multiplication.
 
@@ -11711,7 +11711,7 @@
 
 **Remember:** When rank J(ℚ) &lt; g, the p-adic closure of J(ℚ) has lower dimension than J(ℚ<sub>p</sub>), giving a differential killing C(ℚ).
 
-*Rules out counterexamples.* Rank \#3673. MSC 11G30 (Curves of arbitrary genus or genus ≠ 1 over global fields), 14G05. arXiv math.NT, math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
+*Rules out counterexamples.* Rank \#9638. MSC 11G30 (Curves of arbitrary genus or genus ≠ 1 over global fields), 14G05. arXiv math.NT, math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** For a smooth projective curve C of genus g ≥ 2 over ℚ with Jacobian J, Chabauty's condition is rank J(ℚ) &lt; g. The Chabauty–Coleman method intersects C(ℚ<sub>p</sub>) inside J(ℚ<sub>p</sub>) with the p-adic Lie closure of J(ℚ).
 
@@ -11729,7 +11729,7 @@
 
 **Remember:** Packaging Polarization, Endomorphisms, and Level structure constructs a Shimura variety over its reflex field.
 
-*True by definition. Confidence: medium.* Rank \#4676. MSC 11G18 (Arithmetic aspects of modular and Shimura varieties), 14G35, 14K10. arXiv math.NT, math.AG. Level 4: research. Mechanism: Define by Universal Property.
+*True by definition. Confidence: medium.* Rank \#6150. MSC 11G18 (Arithmetic aspects of modular and Shimura varieties), 14G35, 14K10. arXiv math.NT, math.AG. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** The data are a finite-dimensional semisimple algebra B over ℚ (a product of matrix algebras over division algebras) with a positive involution b ↦ b\*: an order-reversing map of order 2 such that the trace of x ↦ b\*bx is positive for each nonzero b. There is also a B-module V of finite dimension with a nondegenerate alternating form ψ such that ψ(bx, y) = ψ(x, b\*y), and a complex structure J on V ⊗ ℝ that commutes with B and has ψ(Jx, Jy) = ψ(x, y) and ψ(Jx, x) &gt; 0 for nonzero x. Let G be the group of B-linear maps of V that preserve ψ up to a rational scalar, and let X be the set of conjugates of J by G(ℝ). The Shimura variety of G and X is of PEL type. The letters stand for the moduli problem: abelian varieties A up to isogeny with a Polarization, an action of B by Endomorphisms, and a Level structure. The level structure is an orbit, under a compact open subgroup K of G(A<sub>f</sub>), of B-linear isomorphisms from V ⊗ A<sub>f</sub> to the rational adelic Tate module of A (the limit of the groups A\[n\] of points that n kills, tensored with ℚ) that keep the forms up to a scalar. One condition is added: each b in B must act on the tangent space of A with the same characteristic polynomial as on V⁺, the subspace of V ⊗ ℂ where J is i. With B = ℚ this is the Siegel modular variety. With B a totally real field F and V = F², it is a Hilbert modular variety, for the group of matrices in GL₂(F) with determinant in ℚ<sup>×</sup>.
 
@@ -11748,7 +11748,7 @@
 
 **Remember:** Requiring b(x, x) = 0 on a nondegenerate pairing forces any finite Tate–Shafarevich group to have square order.
 
-*Rules out counterexamples.* Rank \#5611. MSC 11G05 (Elliptic curves over global fields), 11G40. arXiv math.NT. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#11262. MSC 11G05 (Elliptic curves over global fields), 11G40. arXiv math.NT. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A ℚ/ℤ-valued bilinear pairing b on an abelian group A is alternating if every element pairs to zero with itself, b(x,x) = 0.
 
@@ -11767,7 +11767,7 @@
 
 **Remember:** Modding divisors by functions ≡ 1 along modulus m makes J<sub>m</sub> the universal group classifying abelian covers ramified at m.
 
-*True by definition.* Rank \#5625. MSC 11G45 (Geometric class field theory), 14H40. arXiv math.NT, math.AG. Level 4: research. Mechanism: Define by Universal Property.
+*True by definition.* Rank \#11910. MSC 11G45 (Geometric class field theory), 14H40. arXiv math.NT, math.AG. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** For a smooth projective curve C and an effective divisor (modulus) m supported on S, the Rosenlicht generalized Jacobian J<sub>m</sub> is the universal commutative algebraic group receiving a rational map C ∖ S → J<sub>m</sub> that kills divisors of rational functions g ≡ 1 mod m.
 
@@ -11785,7 +11785,7 @@
 
 **Remember:** Evaluating modular units at CM points gives explicit global units whose index measures imaginary quadratic class numbers.
 
-*Makes the theorem clean to state or prove.* Rank \#6713. MSC 11G16 (Elliptic and modular units), 11G15, 11R27. arXiv math.NT. Level 4: research. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#12643. MSC 11G16 (Elliptic and modular units), 11G15, 11R27. arXiv math.NT. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Elliptic units are global units in abelian extensions (ray class fields) of an imaginary quadratic field K constructed as singular values of modular units (such as ratios of Dedekind eta or Klein forms) at CM points.
 
@@ -11803,7 +11803,7 @@
 
 **Remember:** Requiring ∑ a<sub>i</sub> x<sub>i</sub> ∧ (1 − x<sub>i</sub>) = 0 modulo five-term relations makes the Bloch group equal indecomposable K₃(F)⊗ℚ.
 
-*Rules out counterexamples.* Rank \#7618. MSC 11G55 (Polylogarithms and relations with K-theory). arXiv math.NT, math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Rules out counterexamples.* Rank \#13396. MSC 11G55 (Polylogarithms and relations with K-theory). arXiv math.NT, math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The rational Bloch group of an infinite field F consists of rational sums ∑aᵢ\[xᵢ\] with xᵢ ≠ 0, 1, taken modulo the five-term dilogarithm relation. A sum belongs to it when its boundary ∑aᵢ xᵢ ∧ (1 − xᵢ) in the rational exterior square of F× is zero.
 
@@ -11821,7 +11821,7 @@
 
 **Remember:** Confining zeros and poles strictly to cusps makes modular units a finite-rank group feeding Kato's Euler system.
 
-*True by definition.* Rank \#8683. MSC 11G16 (Elliptic and modular units), 11F03, 11G18. arXiv math.NT. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*True by definition.* Rank \#13122. MSC 11G16 (Elliptic and modular units), 11F03, 11G18. arXiv math.NT. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A modular unit of level N is a meromorphic modular function on the modular curve X(N) whose zeros and poles are supported exclusively at the cusps (so it is an invertible regular function on the open modular curve Y(N)).
 
@@ -11839,7 +11839,7 @@
 
 **Remember:** Taking the kernel of B₃(F) → B₂(F)⊗F× isolates the exact trilogarithm combinations giving ζ<sub>F</sub>(3).
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#8699. MSC 11G55 (Polylogarithms and relations with K-theory), 19F27, 11R42. arXiv math.NT, math.KT. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13152. MSC 11G55 (Polylogarithms and relations with K-theory), 19F27, 11R42. arXiv math.NT, math.KT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Let F be a field, and tensor all groups with ℚ. The group B₂(F) has one generator {x}₂ for each x in F other than 0 and 1, and the five-term relations of the dilogarithm. Goncharov's polylogarithmic complex of weight 3 is B₃(F) → B₂(F) ⊗ F<sup>×</sup> → Λ³F<sup>×</sup> with maps {x}₃ ↦ {x}₂ ⊗ x and {x}₂ ⊗ y ↦ (1 − x) ∧ x ∧ y. Here B₃(F) has generators {x}₃ and relations from functional equations of the trilogarithm. The kernel of the first map is the higher Bloch group of weight 3. Zagier's single-valued trilogarithm is ℒ₃(z) = Re(Li₃(z) − log\|z\| Li₂(z) + ⅓ log²\|z\| Li₁(z)), where Li<sub>n</sub>(z) = ∑ zᵏ/kⁿ.
 
@@ -11857,7 +11857,7 @@
 
 **Remember:** Modding zero-cycles by curve functions ≡ 1 along D makes CH₀(X\|D) classify ramified abelian covers.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#9525. MSC 11G45 (Geometric class field theory), 19F05, 14C25. arXiv math.AG, math.NT. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11348. MSC 11G45 (Geometric class field theory), 19F05, 14C25. arXiv math.AG, math.NT. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Let X be a proper variety and D an effective Cartier divisor on X. The Chow group of zero-cycles with modulus, CH₀(X\|D), is the free abelian group on closed points outside D, modulo certain divisors of functions. These functions live on normalizations of integral curves that meet X∖D, and are congruent to 1 along the pullback of D, with its multiplicities.
 
@@ -11875,7 +11875,7 @@
 
 **Remember:** Viewing rank-1 Drinfeld modules via their period lattices makes Cl(A) classify them like CM elliptic curves.
 
-*True by definition.* Rank \#10245. MSC 11G09 (Drinfel'd modules; higher-dimensional motives, etc.), 11R58. arXiv math.NT, math.AG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#12458. MSC 11G09 (Drinfel'd modules; higher-dimensional motives, etc.), 11R58. arXiv math.NT, math.AG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let A be the ring of functions on a smooth projective curve over a finite field that are regular away from a fixed point ∞. The period lattice of a Drinfeld A-module is the kernel of its exponential map, a discrete A-submodule of the completed algebraic closure at ∞.
 
@@ -11891,7 +11891,7 @@
 
 **Remember:** Studying x₁ⁿ + ⋯ + x<sub>n</sub>ⁿ = −nλ x₁⋯x<sub>n</sub> connects p-adic Frobenius unit roots directly to Calabi–Yau mirror periods.
 
-*Makes the theorem clean to state or prove.* Rank \#10258. MSC 11G42 (Arithmetic mirror symmetry), 11G25, 14J33. arXiv math.NT, math.AG. Level 4: research. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#13311. MSC 11G42 (Arithmetic mirror symmetry), 11G25, 14J33. arXiv math.NT, math.AG. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The Dwork family is the one-parameter family of projective Calabi–Yau hypersurfaces x₁ⁿ + x₂ⁿ + ⋯ + x<sub>n</sub>ⁿ = −nλ x₁x₂⋯x<sub>n</sub> in ℙ<sup>n−1</sup>, parametrized by λ.
 
@@ -11909,7 +11909,7 @@
 
 **Remember:** Measuring 2g − dim(T\_ℓA ⊗ ℚ\_ℓ)<sup>I</sup> splits the tame conductor directly into toric plus twice unipotent rank.
 
-*True by definition. Confidence: medium.* Rank \#10915. MSC 11G10 (Abelian varieties of dimension &gt; 1), 14K15, 11S15. arXiv math.NT, math.AG. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*True by definition. Confidence: medium.* Rank \#13294. MSC 11G10 (Abelian varieties of dimension &gt; 1), 14K15, 11S15. arXiv math.NT, math.AG. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Let K be a complete discretely valued field with perfect residue field k of characteristic p, and let A be an abelian variety of dimension g over K. For a prime ℓ ≠ p, let V be the Tate module T<sub>ℓ</sub>A tensored with ℚ<sub>ℓ</sub>, a vector space of dimension 2g on which the Galois group of K acts. Let I be the inertia group and V<sup>I</sup> the subspace that I fixes. The conductor exponent of A is f = ε + δ. The tame part is ε = 2g − dim V<sup>I</sup>. The wild part δ is the Swan conductor of the points of order ℓ: an integer ≥ 0 that measures how the wild inertia group, the largest pro-p subgroup of I, acts on them.
 
@@ -11928,7 +11928,7 @@
 
 **Remember:** Forbidding Q to be a rational multiple forces Q(ℤⁿ∖{0}) to be dense in ℝ for every indefinite form in n ≥ 3 variables.
 
-*Rules out counterexamples.* Rank \#1599. MSC 11H50 (Minima of forms), 11E12, 11J25. arXiv math.NT, math.DS. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#6694. MSC 11H50 (Minima of forms), 11E12, 11J25. arXiv math.NT, math.DS. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A real nondegenerate indefinite quadratic form Q on ℝⁿ is irrational if it is not a real scalar multiple of any quadratic form with rational coefficients.
 
@@ -11946,7 +11946,7 @@
 
 **Remember:** Find radial f with f(0) = f̂(0) &gt; 0, f ≤ 0 for ‖x‖ ≥ r, and f̂ ≥ 0; Poisson summation immediately caps packing density.
 
-*Makes the theorem clean to state or prove.* Rank \#5641. MSC 11H31 (Lattice packing and covering (number-theoretic aspects)), 11H60. arXiv math.NT. Level 4: research. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#9997. MSC 11H31 (Lattice packing and covering (number-theoretic aspects)), 11H60. arXiv math.NT. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** An admissible function for radius r is a real radial Schwartz function f on ℝⁿ with three properties. It satisfies f(x) ≤ 0 for ‖x‖ ≥ r, and f(0) = f̂(0) &gt; 0. Its Fourier transform f̂(ξ) = ∫ f(x) exp(−2πix·ξ) dx is ≥ 0 everywhere.
 
@@ -11962,7 +11962,7 @@
 
 **Remember:** Requiring minimal vectors v to span Sym<sub>n</sub> via vvᵀ (perfect) and Q⁻¹ positively (eutactic) characterizes extreme forms.
 
-*Makes the theorem clean to state or prove.* Rank \#5651. MSC 11H55 (Quadratic forms (reduction theory, extreme forms, etc.)), 11H31. arXiv math.NT. Level 4: research. Mechanism: Certify by Explicit Witness.
+*Makes the theorem clean to state or prove.* Rank \#10024. MSC 11H55 (Quadratic forms (reduction theory, extreme forms, etc.)), 11H31. arXiv math.NT. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Take the minimal vectors of a positive definite form Q, the nonzero integer vectors v with the smallest value vᵀQv. Q is perfect if the matrices vvᵀ span all symmetric matrices, so these lengths pin down Q (our own). Q is eutactic if Q⁻¹ = ∑ λᵥvvᵀ with every λᵥ &gt; 0.
 
@@ -11978,7 +11978,7 @@
 
 **Remember:** Extracting the norm-2 root sublattice splits every 24D even unimodular lattice into a root system plus a finite glue code.
 
-*True by definition.* Rank \#6724. MSC 11H56 (Automorphism groups of lattices), 11H06, 11H71. arXiv math.NT, math.GR. Level 4: research. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#12724. MSC 11H56 (Automorphism groups of lattices), 11H06, 11H71. arXiv math.NT, math.GR. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The root sublattice R of an even lattice Λ is the sublattice generated by its vectors of squared norm 2 (roots); the finite quotient Λ/R inside R\*/R is its glue code, and the reflections in roots generate the Weyl subgroup of Aut(Λ).
 
@@ -11996,7 +11996,7 @@
 
 **Remember:** Sending (α, β) to diag(a, b, 1/(ab))Λ turns Littlewood's liminf q‖qα‖‖qβ‖ = 0 into unbounded lattice orbits.
 
-*Makes the theorem clean to state or prove.* Rank \#8711. MSC 11H46 (Products of linear forms), 11J13. arXiv math.NT. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#12513. MSC 11H46 (Products of linear forms), 11J13. arXiv math.NT. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** For real α and β, let Λ be the lattice of all (qα − p, qβ − r, q) with p, r, q ∈ ℤ. Its forward orbit is the set of lattices diag(a, b, 1/(ab))Λ for a, b ≥ 1.
 
@@ -12014,7 +12014,7 @@
 
 **Remember:** Embed a genus g ≥ 2 curve in its Jacobian abelian variety; height repulsion and Faltings prove rational points finite.
 
-*Makes the theorem clean to state or prove.* Rank \#1165. MSC 11J95 (Results involving abelian varieties), 11G30. arXiv math.NT, math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#5810. MSC 11J95 (Results involving abelian varieties), 11G30. arXiv math.NT, math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A smooth projective curve C over a number field K has geometric genus g = dim H⁰(C, Ω¹<sub>C</sub>) and embeds into its g-dimensional Jacobian abelian variety J(C) via the Abel–Jacobi map.
 
@@ -12032,7 +12032,7 @@
 
 **Remember:** Split divisor height h<sub>D</sub> = m<sub>S</sub> + N<sub>S</sub> into proximity and counting; Nevanlinna's Second Main Theorem unifies Roth and abc.
 
-*Makes the theorem clean to state or prove.* Rank \#1614. MSC 11J97 (Number-theoretic analogues of methods in Nevanlinna theory (work of Vojta et al.)), 11G50. arXiv math.NT, math.AG. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#6140. MSC 11J97 (Number-theoretic analogues of methods in Nevanlinna theory (work of Vojta et al.)), 11G50. arXiv math.NT, math.AG. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a normal-crossings divisor D on a smooth projective variety X over a number field K and a finite set of places S, decompose the Weil height h<sub>D</sub>(P) = m<sub>S</sub>(D, P) + N<sub>S</sub>(D, P) into a proximity function at S and a counting function outside S.
 
@@ -12050,7 +12050,7 @@
 
 **Remember:** Close Eisenstein series P, Q, R under q d/dq via Ramanujan ODEs; zero bounds prove π, e<sup>π</sup>, Γ(1/4) independent.
 
-*Makes the theorem clean to state or prove.* Rank \#2815. MSC 11J85 (Algebraic independence; Gel'fond's method), 11F11. arXiv math.NT. Level 4: research. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#7500. MSC 11J85 (Algebraic independence; Gel'fond's method), 11F11. arXiv math.NT. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** The normalized Eisenstein series P(q), Q(q), R(q) of weights 2, 4, 6 form a differential ring closed under θ = q d/dq via Ramanujan's identities θP = (P² − Q)/12, θQ = (PQ − R)/3, and θR = (PR − Q²)/2.
 
@@ -12068,7 +12068,7 @@
 
 **Remember:** For a ℚ̄-defined Lie subgroup A of commutative algebraic G, any nonzero algebraic point in A forces an algebraic subgroup.
 
-*Makes the theorem clean to state or prove.* Rank \#2825. MSC 11J89 (Transcendence theory of elliptic and abelian functions), 11J86. arXiv math.NT, math.AG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#6307. MSC 11J89 (Transcendence theory of elliptic and abelian functions), 11J86. arXiv math.NT, math.AG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let G be a commutative algebraic group defined over ℚ̄ and let A ⊂ G(ℂ) be an analytic subgroup whose Lie algebra Lie(A) ⊂ Lie(G) is defined over ℚ̄.
 
@@ -12086,7 +12086,7 @@
 
 **Remember:** Act by a function-field ring A via Frobenius polynomials τ<sup>k</sup>; Drinfeld modules host Yu's char-p transcendence.
 
-*Makes the theorem clean to state or prove.* Rank \#4690. MSC 11J93 (Transcendence theory of Drinfel'd and t-modules), 11G09. arXiv math.NT, math.AG. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#9530. MSC 11J93 (Transcendence theory of Drinfel'd and t-modules), 11G09. arXiv math.NT, math.AG. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Drinfeld module of rank r over a field L of characteristic p is a ring homomorphism φ from a function-field ring A (such as 𝔽<sub>q</sub>\[T\]) into the ring of additive polynomials L{τ} (where τ(x) = x<sup>q</sup>) whose image is not contained in constants.
 
@@ -12104,7 +12104,7 @@
 
 **Remember:** Define e<sub>C</sub>(z) = ∑ z<sup>q<sup>k</sup></sup>/D<sub>k</sub> in char p; q-linearity creates a rank-1 𝔽<sub>q</sub>\[T\] period lattice generated by Carlitz π̃.
 
-*True by definition.* Rank \#7634. MSC 11J93 (Transcendence theory of Drinfel'd and t-modules), 11G09. arXiv math.NT. Level 4: research. Mechanism: Encode in Richer Algebra.
+*True by definition.* Rank \#12811. MSC 11J93 (Transcendence theory of Drinfel'd and t-modules), 11G09. arXiv math.NT. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Over the completion ℂ<sub>∞</sub> of 𝔽<sub>q</sub>((1/T)), the Carlitz exponential is the additive entire function e<sub>C</sub>(z) = ∑<sub>k≥0</sub> z<sup>q<sup>k</sup></sup>/D<sub>k</sub>, where D<sub>k</sub> is the product of all monic polynomials of degree k in 𝔽<sub>q</sub>\[T\].
 
@@ -12122,7 +12122,7 @@
 
 **Remember:** Replace 1/n! by geometric height growth Cⁿ in ODE series; Padé forms yield irrationality measures at small algebraic α.
 
-*Makes the theorem clean to state or prove.* Rank \#8726. MSC 11J91 (Transcendence theory of other special functions), 11J82. arXiv math.NT. Level 4: research. Mechanism: Close Under Key Operations.
+*Makes the theorem clean to state or prove.* Rank \#13150. MSC 11J91 (Transcendence theory of other special functions), 11J82. arXiv math.NT. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** A Siegel G-function is a power series ∑ c<sub>n</sub> zⁿ with coefficients in a number field K whose conjugates and common denominators grow at most geometrically (≤ Cⁿ), satisfying a linear differential equation with polynomial coefficients.
 
@@ -12140,7 +12140,7 @@
 
 **Remember:** Let the period torsor track de Rham–Betti tensor maps; its motivic Galois dimension bounds period transcendence.
 
-*True by definition.* Rank \#10270. MSC 11J81 (Transcendence (general theory)), 14C15, 14F40. arXiv math.NT, math.AG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*True by definition.* Rank \#11677. MSC 11J81 (Transcendence (general theory)), 14C15, 14F40. arXiv math.NT, math.AG. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The period torsor of a Nori motive over ℚ is the space of all comparison isomorphisms between its de Rham and Betti cohomology. A comparison must respect every map and tensor operation in the category that the motive generates. After extending scalars, the motivic Galois group, the tensor symmetry group of Betti cohomology, acts on the torsor freely and transitively.
 
@@ -12158,7 +12158,7 @@
 
 **Remember:** Lift x ∈ ℝ² to a diagonal unimodular lattice flow; x is Dirichlet-improvable iff its orbit avoids the critical locus.
 
-*Makes the theorem clean to state or prove.* Rank \#11765. MSC 11J13 (Simultaneous homogeneous approximation, linear forms), 11H06. arXiv math.NT. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#13041. MSC 11J13 (Simultaneous homogeneous approximation, linear forms), 11H06. arXiv math.NT. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** Fix a plane norm ν and a point x in ℝ², and put η(u,t) = max(ν(u), \|t\|) on ℝ³. The moving lattice at time s ≥ 0 is the set of all (exp(s)(p − qx), exp(−2s)q) with p ∈ ℤ² and q ∈ ℤ. The critical locus is the set of unit-covolume lattices whose shortest nonzero η-length is as large as possible.
 
@@ -12174,7 +12174,7 @@
 
 **Remember:** Require gcd(p, q) = 1 in \|α − p/q\| &lt; f(q)/q; avoiding duplicates makes ∑ φ(q)f(q)/q exact (Duffin–Schaeffer).
 
-*Makes the theorem clean to state or prove.* Rank \#12261. MSC 11J83 (Metric theory), 11J04. arXiv math.NT. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#12536. MSC 11J83 (Metric theory), 11J04. arXiv math.NT. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Fix a positive function f on the positive integers. A reduced approximation to α is p/q with q &gt; 0, gcd(p,q) = 1 and \|α − p/q\| &lt; f(q)/q. Each unit interval holds φ(q) such fractions p/q, with φ Euler’s totient, which gives the test series ∑ φ(q)f(q)/q.
 
@@ -12196,7 +12196,7 @@
 
 **Remember:** Measure variation by the least total mass ν representing f via \[0,t); max integration error equals D\*<sub>N</sub>.
 
-*True by definition.* Rank \#5664. MSC 11K38 (Irregularities of distribution, discrepancy). arXiv math.NT. Level 4: research. Mechanism: Cast as Extremal Principle.
+*True by definition.* Rank \#12830. MSC 11K38 (Irregularities of distribution, discrepancy). arXiv math.NT. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The variation of a function f on \[0,1)ᵈ is the least total mass of a finite signed measure ν on (0,1\]ᵈ that represents f. Here ν represents f if f(x) = c + ∫ 1\[x ∈ \[0,t)\] dν(t) for a constant c. So f is a constant plus a signed mixture of anchored boxes \[0,t), the points below t in every coordinate.
 
@@ -12214,7 +12214,7 @@
 
 **Remember:** Append j/N as coordinate d+1 to lift a sequence into \[0,1)<sup>d+1</sup>; static Roth bounds force (log N)<sup>d/2</sup> error.
 
-*Makes the theorem clean to state or prove.* Rank \#10282. MSC 11K38 (Irregularities of distribution, discrepancy). arXiv math.NT. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#12808. MSC 11K38 (Irregularities of distribution, discrepancy). arXiv math.NT. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** The lift of N points of \[0,1)ᵈ to \[0,1)ᵈ⁺¹ attaches j/N as a new coordinate to the jth point, counting from zero. The extreme L² discrepancy of a point set integrates, over all boxes \[a,b) with a ≤ b, the squared difference between actual and expected count. It is the square root of this integral.
 
@@ -12232,7 +12232,7 @@
 
 **Remember:** Define the dual net by ∑ C<sub>j</sub><sup>T</sup> k<sub>j</sub> = 0 mod 2; Walsh quadrature error reduces to summing only dual masks.
 
-*True by definition.* Rank \#11404. MSC 11K38 (Irregularities of distribution, discrepancy). arXiv math.NT. Level 4: research. Mechanism: Diagonalize via Transforms.
+*True by definition.* Rank \#13019. MSC 11K38 (Irregularities of distribution, discrepancy). arXiv math.NT. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A binary digital net sends every u ∈ {0,1}ᵐ to the point whose coordinate j has binary digits Cⱼu modulo two, followed by zeros. On the net, the Walsh function of a mask k reads (−1) raised to w·u, with w = ∑ⱼ Cⱼᵀkⱼ modulo two over the digit positions present. The dual net is the set of masks with w = 0.
 
@@ -12250,7 +12250,7 @@
 
 **Remember:** Count distinct circle pairs within s/N as \~2sN at zero shift; fine-scale pair statistics force equidistribution.
 
-*Makes the theorem clean to state or prove.* Rank \#12051. MSC 11K06 (General theory of distribution modulo 1), 11K38. arXiv math.NT. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#13206. MSC 11K06 (General theory of distribution modulo 1), 11K38. arXiv math.NT. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Count ordered pairs of distinct indices i, j ≤ N with xᵢ − xⱼ within circular distance s/N of a shift γ. A circle sequence has Poissonian pair correlation at γ if this count divided by N tends to 2s for every s &gt; 0.
 
@@ -12268,7 +12268,7 @@
 
 **Remember:** Realize rank-r Kloosterman sums as pure weight-(r−1) sheaf traces; Deligne's purity gives \|K<sub>r</sub>\| ≤ r q<sup>(r−1)/2</sup>.
 
-*Makes the theorem clean to state or prove.* Rank \#5679. MSC 11L05 (Gauss and Kloosterman sums; generalizations), 11T23, 14F20. arXiv math.NT, math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove.* Rank \#10321. MSC 11L05 (Gauss and Kloosterman sums; generalizations), 11T23, 14F20. arXiv math.NT, math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Let ψ be a nontrivial additive character of a finite field 𝔽𝓆. The rank-r Kloosterman sum at a ∈ 𝔽𝓆ˣ is the sum of ψ(x₁ + ⋯ + xᵣ) over tuples in (𝔽𝓆ˣ)ʳ with product a. A sheaf is pure of weight w when every Frobenius eigenvalue has modulus q raised to w/2.
 
@@ -12286,7 +12286,7 @@
 
 **Remember:** Divide p-divisible degrees by p mod p; a reduced degree d ≥ 1 rules out x<sup>p</sup> − x and gives \|(d−1)√p\|.
 
-*Rules out counterexamples. Confidence: medium.* Rank \#7647. MSC 11L07 (Estimates on exponential sums). arXiv math.NT. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Rules out counterexamples. Confidence: medium.* Rank \#3157. MSC 11L07 (Estimates on exponential sums). arXiv math.NT. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The reduced phase of a polynomial phase over 𝔽ₚ replaces each positive degree divisible by p with that degree divided by p. It repeats this until no positive degree is divisible by p, and then combines equal powers.
 
@@ -12304,7 +12304,7 @@
 
 **Remember:** Write K(a) = −2√p cos θ(a) and test with Chebyshev U<sub>m</sub>(cos θ); symmetric-power purity bounds sums by O(√p).
 
-*Makes the theorem clean to state or prove.* Rank \#10290. MSC 11L05 (Gauss and Kloosterman sums; generalizations), 11T23, 14F20. arXiv math.NT, math.AG. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#12506. MSC 11L05 (Gauss and Kloosterman sums; generalizations), 11T23, 14F20. arXiv math.NT, math.AG. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For an odd prime p, a nontrivial additive character ψ and a ∈ 𝔽ₚˣ, the Kloosterman sum is K(a) = ∑ₓ ψ(x + a/x). Its Kloosterman angle θ(a) ∈ \[0, π\] is defined by K(a) = −2√p cos θ(a). The Chebyshev polynomial Uₘ is defined by Uₘ(cos θ) = sin((m + 1)θ)/sin θ.
 
@@ -12323,7 +12323,7 @@
 
 **Remember:** Lift MZVs to motivic periods with mixed-Tate coaction Δ; coaction induction proves {2, 3}-words span all MZVs.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#2840. MSC 11M32 (Multiple Dirichlet series and zeta functions and multizeta values), 14F42, 16T05. arXiv math.NT, math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#4568. MSC 11M32 (Multiple Dirichlet series and zeta functions and multizeta values), 14F42, 16T05. arXiv math.NT, math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The multiple zeta value ζ(n₁, …, n<sub>r</sub>), with n₁ ≥ 2, is the sum, over integers k₁ &gt; … &gt; k<sub>r</sub> ≥ 1, of 1 divided by the product of the powers kᵢ<sup>nᵢ</sup>, and its weight is n₁ + … + n<sub>r</sub>. It is an iterated integral of dt/t and dt/(1 − t) from 0 to 1. The motivic value ζ<sup>m</sup>(n₁, …, n<sub>r</sub>) is this integral kept as a motivic period, on which the symmetry group of mixed Tate motives over ℤ acts. These span a ℚ-algebra H graded by weight, and the period map from H to ℝ sends each ζ<sup>m</sup> to ζ. The action is a coaction Δ from H to A ⊗ H, where A is H modulo ζ<sup>m</sup>(2), with an explicit formula (Goncharov, Brown).
 
@@ -12341,7 +12341,7 @@
 
 **Remember:** Seek a self-adjoint operator H with spectrum {γ : ζ(½ + iγ) = 0}; self-adjointness makes eigenvalues real, giving RH.
 
-*Makes the theorem clean to state or prove.* Rank \#3684. MSC 11M55 (Relations with noncommutative geometry), 11M26. arXiv math.NT, math.SP. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#5014. MSC 11M55 (Relations with noncommutative geometry), 11M26. arXiv math.NT, math.SP. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Hilbert–Pólya spectral program seeks a self-adjoint operator H on a Hilbert space (such as Connes's noncommutative adele-class space 𝔸\_ℚ/ℚ<sup>×</sup>) whose eigenvalues γ correspond to nontrivial zeros ½ + iγ of ζ(s).
 
@@ -12359,7 +12359,7 @@
 
 **Remember:** Build a Hecke C\*-system with Hamiltonian log n; its partition function is ζ(β) and Gal(ℚ<sup>ab</sup>/ℚ) acts on KMS states.
 
-*Makes the theorem clean to state or prove.* Rank \#4702. MSC 11M55 (Relations with noncommutative geometry), 46L55. arXiv math.NT, math.OA. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#11658. MSC 11M55 (Relations with noncommutative geometry), 46L55. arXiv math.NT, math.OA. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Bost–Connes system is a C\*-dynamical system (A, σ<sub>t</sub>) built from the Hecke algebra of 1-dimensional ℚ-lattices up to scaling, with time evolution σ<sub>t</sub> generated by a Hamiltonian whose eigenvalues are log n (n ≥ 1).
 
@@ -12377,7 +12377,7 @@
 
 **Remember:** Put z = 1 − 1/s in ξ(s) to send Re s = ½ to \|z\| = 1; RH holds iff the log-derivative expands on \|z\| &lt; 1.
 
-*Makes the theorem clean to state or prove.* Rank \#8741. MSC 11M26 (Nonreal zeros of ζ (s) and L(s, χ); Riemann and other hypotheses). arXiv math.NT. Level 4: research. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#12671. MSC 11M26 (Nonreal zeros of ζ (s) and L(s, χ); Riemann and other hypotheses). arXiv math.NT. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Li's variable z = 1 − 1/s sends the critical line Re s = ½ to the unit circle, and the half-plane Re s &gt; ½ into the open unit disk (our own). Set φ(z) = ξ(1/(1−z)), where ξ is the entire completed zeta function whose zeros are the nontrivial zeta zeros, and expand φ′/φ in a Taylor series at zero.
 
@@ -12393,7 +12393,7 @@
 
 **Remember:** Sum k-th powers of monic degree-d polynomials over 𝔽<sub>q</sub>; finite-field cancellation kills all d &gt; k/(q−1).
 
-*True by definition. Confidence: medium.* Rank \#10303. MSC 11M38 (Zeta and L-functions in characteristic p). arXiv math.NT. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
+*True by definition. Confidence: medium.* Rank \#13356. MSC 11M38 (Zeta and L-functions in characteristic p). arXiv math.NT. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** For polynomials over the field with q elements, the Goss zeta value at −k is a sum over degrees d. Its degree-d term sums the kth powers of all monic polynomials of degree d, which runs independently over d free coefficients in the field.
 
@@ -12411,7 +12411,7 @@
 
 **Remember:** Define degree as twice the sum of Γ-slopes in the Selberg class; degree &lt; 2 leaves only 1, ζ(s), and shifted L(s, χ).
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#11413. MSC 11M41 (Other Dirichlet series and zeta functions), 11M06. arXiv math.NT. Level 4: research. Mechanism: Bespoke (domain-specific).
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13469. MSC 11M41 (Other Dirichlet series and zeta functions), 11M06. arXiv math.NT. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The Selberg class consists of Dirichlet series with an Euler product and a functional equation of the same type as that of ζ(s). The degree of F in the Selberg class is twice the sum of the slopes ωᵢ in the gamma factors Γ(ωᵢs + μᵢ) of its functional equation.
 
@@ -12429,7 +12429,7 @@
 
 **Remember:** Pairing smoothed Kloosterman sums with Maass-form coefficients yields cancellation far beyond Weil's bound.
 
-*Makes the theorem clean to state or prove.* Rank \#3695. MSC 11N75 (Applications of automorphic functions and forms to multiplicative problems), 11F72. arXiv math.NT. Level 4: research. Mechanism: Diagonalize via Transforms.
+*Makes the theorem clean to state or prove.* Rank \#12187. MSC 11N75 (Applications of automorphic functions and forms to multiplicative problems), 11F72. arXiv math.NT. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a smooth test function g, the Kuznetsov trace formula equates a weighted sum ∑<sub>c≡0 mod N</sub> c<sup>−1</sup> K(m, n; c) g(4π√(mn)/c) of Kloosterman sums to a spectral expansion over holomorphic modular forms, Maass cusp forms, and Eisenstein series.
 
@@ -12447,7 +12447,7 @@
 
 **Remember:** Restricting to n ↦ Wn + b for W = ∏<sub>p≤w</sub> p and rescaling by φ(W)/W strips local prime bias so primes look pseudorandom.
 
-*Makes the theorem clean to state or prove.* Rank \#4715. MSC 11N13 (Primes in congruence classes). arXiv math.NT. Level 4: research. Mechanism: Compensate with Signs or Baselines.
+*Makes the theorem clean to state or prove.* Rank \#6762. MSC 11N13 (Primes in congruence classes). arXiv math.NT. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The W-tricked prime weight F(n) = φ(W)Λ(Wn+b)/W looks at primes in one class b modulo W and is rescaled to have mean one. Here W is the product of primes at most √(log log N), and 1 ≤ b ≤ W is coprime to W. Λ(m) = log p when m is a positive power of a prime p, and 0 otherwise.
 
@@ -12465,7 +12465,7 @@
 
 **Remember:** Call distinct shifts h<sub>1</sub>, …, h<sub>k</sub> admissible when they miss a residue class mod every p; Maynard–Tao puts m primes in each.
 
-*Makes the theorem clean to state or prove.* Rank \#5697. MSC 11N05 (Distribution of primes), 11N36. arXiv math.NT. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Makes the theorem clean to state or prove.* Rank \#10485. MSC 11N05 (Distribution of primes), 11N36. arXiv math.NT. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A k-tuple of distinct integers h₁,…,hₖ is admissible if, for every prime p, some residue class modulo p contains none of them.
 
@@ -12485,7 +12485,7 @@
 
 **Remember:** Defining level ϑ by small summed progression errors up to x<sup>b</sup> turns Bombieri–Vinogradov into sieve inputs.
 
-*Makes the theorem clean to state or prove.* Rank \#5706. MSC 11N13 (Primes in congruence classes), 11N36, 11N05. arXiv math.NT. Level 4: research. Mechanism: Relax Rigid Exactness.
+*Makes the theorem clean to state or prove.* Rank \#11300. MSC 11N13 (Primes in congruence classes), 11N36, 11N05. arXiv math.NT. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Primes have level of distribution ϑ when their errors in progressions are small on average over all moduli up to almost x<sup>ϑ</sup>: ∑<sub>q≤xᵇ</sub> E(x;q) = O(x/(log x)ᴬ) for every A &gt; 0 and b &lt; ϑ. Here E(x;q) is the largest \|θ(t;q,a)−t/φ(q)\| over invertible a and 2 ≤ t ≤ x, where θ(t;q,a) sums log p over primes p ≤ t in the class a.
 
@@ -12503,7 +12503,7 @@
 
 **Remember:** Squaring Möbius sums over divisors d ≤ R of ∏(n+h<sub>i</sub>) with an extra log power boosts prime-tuple averages &gt; 1.
 
-*Makes the theorem clean to state or prove.* Rank \#5724. MSC 11N36 (Applications of sieve methods). arXiv math.NT. Level 4: research. Mechanism: Cast as Extremal Principle.
+*Makes the theorem clean to state or prove.* Rank \#11573. MSC 11N36 (Applications of sieve methods). arXiv math.NT. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The GPY weight is w(n) = (∑ μ(d)(log(R/d))<sup>(k+ℓ)</sup>/(k+ℓ)!)², summed over divisors d ≤ R of ∏(n+hᵢ), for k distinct shifts hᵢ, 0 ≤ ℓ ≤ k and R &gt; 1. The extra power ℓ lets the weight favour n for which ∏(n+hᵢ) has at most k+ℓ prime factors (our own).
 
@@ -12521,7 +12521,7 @@
 
 **Remember:** Viewing a² + b⁴ as Gaussian norms a + ib² supplies bilinear cancellation that breaks the parity barrier for thin sets.
 
-*Makes the theorem clean to state or prove.* Rank \#6739. MSC 11N32 (Primes represented by polynomials; other multiplicative structures of polynomial values), 11N36. arXiv math.NT. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#10370. MSC 11N32 (Primes represented by polynomials; other multiplicative structures of polynomial values), 11N36. arXiv math.NT. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Friedlander–Iwaniec sequence counts representations of n = a² + b⁴, which are norms of Gaussian integers a + ib² with square imaginary part; its count up to X is only O(X<sup>3/4</sup>).
 
@@ -12539,7 +12539,7 @@
 
 **Remember:** Truncating 1/ζ(s) at Y = X<sup>1/K</sup> expands −ζ′/ζ into K-fold sums, splitting prime sums into flexible multilinear pieces.
 
-*True by definition.* Rank \#8754. MSC 11N05 (Distribution of primes). arXiv math.NT. Level 4: research. Mechanism: Build from Canonical Atoms.
+*True by definition.* Rank \#13432. MSC 11N05 (Distribution of primes). arXiv math.NT. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For fixed X ≥ 2 and an integer K ≥ 1, put Y = exp((log X)/K). The truncated inverse of ζ is M(s) = ∑ μ(m)m⁻ˢ over m ≤ Y, where μ is the Möbius function.
 
@@ -12557,7 +12557,7 @@
 
 **Remember:** Treating Beurling primes as distinct labels keeps unique formal factorization, preserving Möbius inversion and ζ<sup>-1</sup>.
 
-*True by definition. Confidence: medium.* Rank \#11422. MSC 11N80 (Generalized primes and integers). arXiv math.NT. Level 4: research. Mechanism: Lift to Enriched Space.
+*True by definition. Confidence: medium.* Rank \#13003. MSC 11N80 (Generalized primes and integers). arXiv math.NT. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Beurling generalized prime is a label with a real size greater than 1, and the sizes tend to infinity. Beurling generalized integers are the formal products of these labels, counted separately even when their sizes agree, and the empty product has size 1. The Möbius weight of a product is (−1)ᵏ if it uses k distinct labels once each, and 0 if a label repeats.
 
@@ -12575,7 +12575,7 @@
 
 **Remember:** Counting sign flips only across consecutive nonzero terms ignores zero gaps and characterizes frequent sign changes.
 
-*Makes the theorem clean to state or prove.* Rank \#12685. MSC 11N64 (Other results on the distribution of values or the characterization of arithmetic functions). arXiv math.NT. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
+*Makes the theorem clean to state or prove.* Rank \#11995. MSC 11N64 (Other results on the distribution of values or the characterization of arithmetic functions). arXiv math.NT. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Count sign changes of a real sequence after deleting its zeros: a sign change is a pair of consecutive remaining terms with opposite signs.
 
@@ -12593,7 +12593,7 @@
 
 **Remember:** Matching n-dimensional Galois reps to cuspidal automorphic reps of GL<sub>n</sub>(𝔸<sub>K</sub>) states nonabelian reciprocity.
 
-*Makes the theorem clean to state or prove.* Rank \#1622. MSC 11R39 (Langlands-Weil conjectures, nonabelian class field theory), 11F70. arXiv math.NT, math.RT. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove.* Rank \#2335. MSC 11R39 (Langlands-Weil conjectures, nonabelian class field theory), 11F70. arXiv math.NT, math.RT. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** The global Langlands correspondence predicts a bijection matching irreducible n-dimensional Galois (or motivic) representations of a global field K with cuspidal automorphic representations of GL<sub>n</sub>(𝔸<sub>K</sub>) whose local Satake parameters equal Frobenius eigenvalues at almost all primes.
 
@@ -12611,7 +12611,7 @@
 
 **Remember:** Evaluating cyclotomic polynomials at Laurent monomials classifies every integer polynomial of zero Mahler measure.
 
-*Makes the theorem clean to state or prove.* Rank \#7660. MSC 11R06 (PV-numbers and generalizations; other special algebraic numbers; Mahler measure). arXiv math.NT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#11946. MSC 11R06 (PV-numbers and generalizations; other special algebraic numbers; Mahler measure). arXiv math.NT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An extended cyclotomic factor is a cyclotomic polynomial Φₙ evaluated at a nonconstant Laurent monomial with coefficient one. Here Φₙ is the monic polynomial whose roots are the roots of unity of exact order n. The logarithmic Mahler measure of a Laurent polynomial F is the average of log\|F\| over the torus where all variables have absolute value one.
 
@@ -12629,7 +12629,7 @@
 
 **Remember:** Using Tate cohomology at real places inside the mapping cone gives Spec O<sub>K</sub> a clean 3-manifold Poincaré duality.
 
-*Rules out counterexamples.* Rank \#7675. MSC 11R34 (Galois cohomology), 14F20. arXiv math.NT, math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
+*Rules out counterexamples.* Rank \#11370. MSC 11R34 (Galois cohomology), 14F20. arXiv math.NT, math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Let U be a nonempty open subset of the spectrum of the integers of a number field K. Its modified compactly supported cohomology is that of the mapping cone, shifted by −1, of restriction from étale cochains on U to local cochains. The local cochains run over all places outside U, and at the infinite places they are complete Tate cochains.
 
@@ -12650,7 +12650,7 @@
 
 **Remember:** Replacing real logs by p-adic logarithms builds the p-adic regulator R<sub>p</sub>, testing unit independence in ℤ<sub>p</sub>-towers.
 
-*Makes the theorem clean to state or prove.* Rank \#9539. MSC 11R80 (Totally real fields), 11R23. arXiv math.NT. Level 4: research. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#12887. MSC 11R80 (Totally real fields), 11R23. arXiv math.NT. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The p-adic regulator R<sub>p</sub>(K) of a totally real number field K is the determinant of p-adic logarithms log<sub>p</sub>(σ<sub>i</sub>(ε<sub>j</sub>)) of a fundamental system of units, mirroring Dirichlet's archimedean regulator in ℂ<sub>p</sub>.
 
@@ -12668,7 +12668,7 @@
 
 **Remember:** Defining a<sup>s</sup> on Goss's space S<sub>∞</sub> = ℂ<sub>∞</sub><sup>×</sup> × ℤ<sub>p</sub> lets ∑ a<sup>−s</sup> converge in characteristic p and encode Carlitz values.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#10314. MSC 11R60 (Cyclotomic function fields (class groups, Bernoulli objects, etc.)), 11M38. arXiv math.NT. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#13505. MSC 11R60 (Cyclotomic function fields (class groups, Bernoulli objects, etc.)), 11M38. arXiv math.NT. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** The Goss zeta function of A = 𝔽<sub>q</sub>\[T\] evaluates ∑<sub>a monic</sub> a<sup>−s</sup> in the completed characteristic-p field ℂ<sub>∞</sub> by defining a<sup>s</sup> on the topological group S<sub>∞</sub> = ℂ<sub>∞</sub><sup>×</sup> × ℤ<sub>p</sub> using the degree and 1-unit part of each monic polynomial a.
 
@@ -12686,7 +12686,7 @@
 
 **Remember:** Require rank-1 nondiscrete completeness and surjective Frobenius on K°/p; tilting gives Gal(K) ≅ Gal(K<sup>♭</sup>) in char p.
 
-*Makes the theorem clean to state or prove.* Rank \#538. MSC 11S20 (Galois theory), 14G22. arXiv math.NT, math.AG. Level 4: research. Mechanism: Reparametrize to Linearize.
+*Makes the theorem clean to state or prove.* Rank \#5352. MSC 11S20 (Galois theory), 14G22. arXiv math.NT, math.AG. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A perfectoid field is a complete non-Archimedean field K with nondiscrete rank-1 valuation such that \|p\| &lt; 1 and the Frobenius map x ↦ x<sup>p</sup> is surjective on K°/p, where K° is the subring of power-bounded elements. Its tilt K<sup>♭</sup> = lim<sub>x↦x<sup>p</sup></sub> K is a characteristic-p perfectoid field.
 
@@ -12705,7 +12705,7 @@
 
 **Remember:** Form ᴸG = Ĝ ⋊ Gal(F̄/F) from complex dual Ĝ via root data; L-parameters W<sub>F</sub> → ᴸG classify G(F) representations.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#675. MSC 11S37 (Langlands-Weil conjectures, nonabelian class field theory), 22E50, 11R39. arXiv math.NT, math.RT. Level 4: research. Mechanism: Test Against Probes.
+*Makes the theorem clean to state or prove. Confidence: medium.* Rank \#3895. MSC 11S37 (Langlands-Weil conjectures, nonabelian class field theory), 22E50, 11R39. arXiv math.NT, math.RT. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** Let G be a connected reductive group over a field F, with complex dual group Ĝ. The Galois group of F acts on the root datum of G, and so it acts on Ĝ by automorphisms that fix a chosen torus and a chosen set of simple roots. The L-group ᴸG is the semidirect product of Ĝ with the Galois group: the pairs (g, σ) with product (g, σ)(h, τ) = (g·σ(h), στ). For a split group the action is trivial. For the torus of elements of norm 1 in a quadratic extension E of F, the dual group is ℂ<sup>×</sup>, the invertible 1 by 1 matrices, and the nontrivial element of Gal(E/F) acts by z ↦ z⁻¹.
 
@@ -12724,7 +12724,7 @@
 
 **Remember:** Pair a W<sub>F</sub>-representation with nilpotent N obeying wNw⁻¹ = ‖w‖N; parameters biject with irreducible smooth reps of GL<sub>n</sub>(F).
 
-*Makes the theorem clean to state or prove.* Rank \#900. MSC 11S37 (Langlands-Weil conjectures, nonabelian class field theory), 22E50, 11F80. arXiv math.NT, math.RT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#4531. MSC 11S37 (Langlands-Weil conjectures, nonabelian class field theory), 22E50, 11F80. arXiv math.NT, math.RT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let F be a p-adic field with Weil group W<sub>F</sub>, a variant of its Galois group. A local Langlands parameter for GLₙ is an n-dimensional complex representation of W<sub>F</sub> together with a nilpotent matrix N such that wNw⁻¹ = ‖w‖N, taken up to change of basis, where the elements that lift Frobenius act by diagonalizable matrices. For a general group, a parameter is a homomorphism into the L-group, up to conjugation by the dual group. In the unramified case N = 0 and the inertia subgroup acts trivially, so the parameter is one diagonalizable Frobenius matrix up to conjugation, that is, a list of n nonzero eigenvalues without order.
 
@@ -12743,7 +12743,7 @@
 
 **Remember:** Quotient the tensor algebra of F× by Steinberg relations {a, 1 − a} = 0; K<sub>n</sub><sup>M</sup>(F)/m matches H<sup>n</sup>(F, μ<sub>m</sub><sup>⊗n</sup>).
 
-*Makes the theorem clean to state or prove.* Rank \#1628. MSC 11S70 (K-theory of local fields), 19D45, 11S31. arXiv math.NT, math.KT. Level 4: research. Mechanism: Encode in Richer Algebra.
+*Makes the theorem clean to state or prove.* Rank \#2396. MSC 11S70 (K-theory of local fields), 19D45, 11S31. arXiv math.NT, math.KT. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a field F, Milnor K-theory K\_\*<sup>M</sup>(F) is the graded ring T\_ℤ(F×) / ⟨a ⊗ (1 − a) : a ∈ F ∖ {0, 1}⟩, generated in degree 1 by symbols {a} (a ∈ F×) subject to the Steinberg relation {a, 1 − a} = 0.
 
@@ -12762,7 +12762,7 @@
 
 **Remember:** Set D<sub>B</sub>(V) = (B ⊗ V)<sup>G</sup> for a period ring B; B-linear independence gives dim<sub>F</sub> D<sub>B</sub>(V) ≤ dim V, classifying p-adic reps.
 
-*Makes the theorem clean to state or prove.* Rank \#2846. MSC 11S20 (Galois theory), 14F30, 11F80. arXiv math.NT. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#9971. MSC 11S20 (Galois theory), 14F30, 11F80. arXiv math.NT. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** Let a group G act linearly on a finite-dimensional vector space V over a field E, and by ring automorphisms on a commutative E-algebra B with fixed ring F. Fontaine's D<sub>B</sub>(V) is the F-module of the elements of B ⊗ V fixed by G. V is B-admissible if the natural map α from B ⊗ D<sub>B</sub>(V), a tensor product over F, to B ⊗ V is an isomorphism. In p-adic Hodge theory, E = ℚₚ, G is the Galois group of an algebraic closure of a finite extension K of ℚₚ, and B is a period ring: ℂₚ, B<sub>HT</sub> or B<sub>crys</sub>.
 
@@ -12781,7 +12781,7 @@
 
 **Remember:** Pair a smooth Weil rep r with nilpotent N obeying r(w)Nr(w)<sup>−1</sup> = ‖w‖N; monodromy drops the ℓ-adic topology.
 
-*Makes the theorem clean to state or prove.* Rank \#6747. MSC 11S37 (Langlands-Weil conjectures, nonabelian class field theory), 11F80, 22E50. arXiv math.NT, math.RT. Level 4: research. Mechanism: Quotient Out Redundancy.
+*Makes the theorem clean to state or prove.* Rank \#11977. MSC 11S37 (Langlands-Weil conjectures, nonabelian class field theory), 11F80, 22E50. arXiv math.NT, math.RT. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Let K be a p-adic field whose residue field has q elements. Its Weil group W is the set of Galois elements that act on the residue field of the algebraic closure by an integer power of the arithmetic Frobenius x ↦ x<sup>q</sup>, and ‖w‖ = qⁿ when w acts as x ↦ x<sup>qⁿ</sup>. A Weil–Deligne representation is a pair (r, N) on one finite-dimensional space: r is a representation of W that is trivial on an open subgroup of inertia, and N is a nilpotent map with r(w)Nr(w)⁻¹ = ‖w‖N. An example is r(w) = diag(‖w‖, 1), with N sending e₂ to e₁ and e₁ to zero.
 
@@ -12799,7 +12799,7 @@
 
 **Remember:** Give a reductive group G a Zariski-open dense orbit on V; its relative invariant builds Sato–Shintani zeta functions.
 
-*Makes the theorem clean to state or prove.* Rank \#10320. MSC 11S90 (Prehomogeneous vector spaces), 11M41. arXiv math.NT, math.RT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
+*Makes the theorem clean to state or prove.* Rank \#11536. MSC 11S90 (Prehomogeneous vector spaces), 11M41. arXiv math.NT, math.RT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A prehomogeneous vector space is a pair (G, V) of an algebraic group G acting rationally on a finite-dimensional vector space V such that G has a Zariski-open dense orbit in V.
 
@@ -12818,7 +12818,7 @@
 
 **Remember:** Define a middle-extension sheaf's conductor as rank + ∑(1 + Swan); complete trace-function sums obey an explicit c²√q bound.
 
-*Makes the theorem clean to state or prove.* Rank \#10331. MSC 11T23 (Exponential sums), 14F20. arXiv math.NT, math.AG. Level 4: research. Mechanism: Localize or Stratify in Stages.
+*Makes the theorem clean to state or prove.* Rank \#13151. MSC 11T23 (Exponential sums), 14F20. arXiv math.NT, math.AG. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Let F be a middle-extension ℓ-adic sheaf on the affine line over 𝔽q: its stalk at each singular point is the local inertia invariants. The conductor c of F is its generic rank plus the sum of 1 + Swan over its singular points on the projective line. Here Swan measures wild ramification at the point, and ℓ is a prime not dividing q.
 
@@ -12837,7 +12837,7 @@
 
 **Remember:** Require face partials x<sub>i</sub> ∂h/∂x<sub>i</sub> of Laurent f to have no torus zeros; then \|∑ ψ(f(x))\| ≤ m! Vol(Δ) q<sup>m/2</sup>.
 
-*Rules out counterexamples.* Rank \#10923. MSC 11T23 (Exponential sums), 14F20. arXiv math.NT, math.AG. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
+*Rules out counterexamples.* Rank \#12774. MSC 11T23 (Exponential sums), 14F20. arXiv math.NT, math.AG. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** For a Laurent polynomial f in m variables, the Newton polytope Δ is the convex hull of zero and the exponent vectors of f. For a face of Δ missing zero, let h be the sum of the terms of f on that face. Then f is nondegenerate if, for every such face, the xᵢ∂h/∂xᵢ have no common zero with all coordinates nonzero in the algebraic closure.
 
@@ -12855,7 +12855,7 @@
 
 **Remember:** Require every consistent system of algebraic ODEs to have a solution; DCF₀ eliminates quantifiers and proves Mordell–Lang.
 
-*Makes the theorem clean to state or prove.* Rank \#2856. MSC 11U09 (Model theory (number-theoretic aspects)), 11G30, 03C60. arXiv math.LO, math.NT. Level 4: research. Mechanism: Complete, Close, or Compactify.
+*Makes the theorem clean to state or prove.* Rank \#9456. MSC 11U09 (Model theory (number-theoretic aspects)), 11G30, 03C60. arXiv math.LO, math.NT. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A differential field (K, +, ×, ∂) of characteristic 0 is differentially closed (a model of DCF₀) if every finite system of algebraic differential equations with a solution in some differential extension already has a solution in K.
 
@@ -12874,7 +12874,7 @@
 
 **Remember:** Value arc-space integrals in K₀(Var)\[𝕃⁻¹\]; one motivic identity specializes to p-adic integrals for all large primes p.
 
-*Makes the theorem clean to state or prove.* Rank \#3708. MSC 11U09 (Model theory (number-theoretic aspects)), 11S80, 14E18. arXiv math.AG, math.LO. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#8801. MSC 11U09 (Model theory (number-theoretic aspects)), 11S80, 14E18. arXiv math.AG, math.LO. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** Motivic integration assigns to measurable subsets of the arc space of an algebraic variety a geometric volume valued in a completion of the localized Grothendieck ring of varieties K₀(Var)\[𝕃⁻¹\], where 𝕃 = \[𝔸¹\].
 
@@ -12893,7 +12893,7 @@
 
 **Remember:** Take ultraproducts of ℚ<sub>p</sub> and 𝔽<sub>p</sub>((t)); both are Henselian with char-0 residue field, forcing Ax–Kochen transfer.
 
-*Makes the theorem clean to state or prove.* Rank \#8767. MSC 11U09 (Model theory (number-theoretic aspects)), 11U07. arXiv math.LO, math.NT. Level 4: research. Mechanism: Lift to Enriched Space.
+*Makes the theorem clean to state or prove.* Rank \#13445. MSC 11U09 (Model theory (number-theoretic aspects)), 11U07. arXiv math.LO, math.NT. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A valued field is Henselian when Hensel's lemma holds in its valuation ring; an ultraproduct ∏ ℚ<sub>p</sub> / 𝒰 combines all p-adic fields modulo a nonprincipal ultrafilter 𝒰 on the primes.
 
