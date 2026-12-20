@@ -14,6 +14,18 @@
       devShells = forAll (system:
         let
           pkgs = nixpkgs.legacyPackages.${system};
+          bunAssets = {
+            aarch64-darwin = { name = "darwin-aarch64"; hash = "sha256-wkDX8My5DCY6hJ/NsJt+5iYw2SE0jtaq/ahrnVd7xRA="; };
+            x86_64-linux = { name = "linux-x64"; hash = "sha256-v4zL+ysLgBWeD5ptFcVTF63YB3U028YTCj7bUvzLOVw="; };
+          };
+          bunVersion = "1.4.4";
+          bun = pkgs.bun.overrideAttrs {
+            version = bunVersion;
+            src = pkgs.fetchurl {
+              url = "https://github.com/oven-sh/bun/releases/download/bun-v${bunVersion}/bun-${bunAssets.${system}.name}.zip";
+              inherit (bunAssets.${system}) hash;
+            };
+          };
           python = pkgs.python3.withPackages (ps: [
             ps.numpy
             ps.openpyxl
@@ -31,6 +43,8 @@
               ruff
               shellcheck
               libxml2
+              sqlite
+              gawk
               validator-nu
             ];
             CHECK_PYTHON = "${python}/bin/python3";
