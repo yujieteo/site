@@ -2,7 +2,6 @@ import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "nod
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { checkBets } from "../../src/bets.ts";
-import * as life from "../../src/kit/life.ts";
 import { loadNotes } from "../../src/notes.ts";
 
 export interface Case {
@@ -53,11 +52,8 @@ export function build(c: Case): void {
     files.set(c.part, [...(files.get(c.part) ?? []), c.line]);
     for (const [part, lines] of files) writeFileSync(join(dir, `${part}.tsv`), `${lines.join("\n")}\n`);
     const all = loadNotes(dir, join(root, "out"));
-    life.useLifeNotes({ checks: all.checks ?? [], products: all.products ?? [], advice: all.advice ?? [] });
     checkBets(all.forecasts ?? []);
-    life.productRows();
   } finally {
-    life.useLifeNotes({ checks: [], products: [], advice: [] });
     rmSync(root, { recursive: true, force: true });
   }
 }

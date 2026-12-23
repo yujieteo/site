@@ -1,22 +1,12 @@
-import { foodFigure } from "./kit/food.ts";
-import { lifeFigure, lifeText } from "./kit/life.ts";
-import { backedText } from "./kit/food-backed.ts";
-import { figureWidth } from "./kit/scale.ts";
 import { escapeHtml } from "./kit/html.ts";
 
-export const FIGURE_KINDS: readonly string[] = ["food", "life", "definitions", "sgfood", "bureaucracy"];
+export const FIGURE_KINDS: readonly string[] = ["definitions", "sgfood", "bureaucracy"];
 
-const LIFE_NOSCRIPT = `<noscript><p>Interactive controls need JavaScript. Backing data tables: <a href="/api/prices.txt">prices</a>, <a href="/api/products.txt">products</a>, <a href="/api/checks.txt">product checks</a>, <a href="/api/advice.txt">advice</a>, <a href="/api/calls.txt">CPI calls</a>, <a href="/api/deals.txt">deals</a> (<a href="/api/datapackage.json">Frictionless schema</a>).</p></noscript>`;
-const FOOD_NOSCRIPT = `<noscript><p>Interactive sorting and filtering need JavaScript. Backing data tables: <a href="/api/tampines-food/places.txt">Tampines food places (TSV, 139 menu-verified places)</a>, <a href="/api/tampines-food/dishes.txt">dish prices (TSV)</a>, and <a href="/api/datapackage.json">table schemas</a>.</p></noscript>`;
-
-export function figureHtml(kind: string, id: string, alt: string, caption: string, wide: boolean, view: string): string {
+export function figureHtml(kind: string, id: string, alt: string, caption: string, _wide: boolean, view: string): string {
   if (kind === "definitions") return definitionsFigure(id, alt, caption);
   if (kind === "sgfood") return sgfoodFigure(id, alt, caption, view);
   if (kind === "bureaucracy") return bureaucracyFigure(id, alt, caption);
-  const drawn = kind === "life" ? lifeFigure(id) : foodFigure(view, id, figureWidth(wide));
-  const body = drawn.split('aria-label="ALT"').join(`aria-label="${escapeHtml(alt)}"`);
-  const fallback = kind === "life" ? LIFE_NOSCRIPT : view === "backed" || view === "find" ? FOOD_NOSCRIPT : "";
-  return `<figure id="${id}" data-kind="${kind}"${view === "" ? "" : ` data-view="${view}"`}${wide ? " data-wide" : ""}><div class="frame">${body}${fallback}</div><figcaption>${caption}</figcaption></figure>`;
+  throw new Error(`unknown figure kind "${kind}"`);
 }
 
 // The list of a post's entries. Its script draws the list from the post's data/ folder, which the build copies next
@@ -43,7 +33,6 @@ function bureaucracyFigure(id: string, alt: string, caption: string): string {
 }
 
 // The data of a figure as Markdown lines, for the text version. Most figures have none.
-export function figureText(kind: string, view = ""): string[] {
-  if (kind === "food" && view === "backed") return backedText();
-  return kind === "life" ? lifeText() : [];
+export function figureText(_kind: string, _view = ""): string[] {
+  return [];
 }

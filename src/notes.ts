@@ -1,7 +1,4 @@
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
-import { lifeIds, slug } from "./kit/life.ts";
-import { LAST_MONTH, PRICES } from "./kit/price-data.ts";
-import { goodDeal } from "./kit/price-chart.ts";
 
 // The notes API. An agent reads a list, then adds lines to notes/PART.tsv in
 // this repository. Git is the only way to write. The build checks every line,
@@ -11,7 +8,6 @@ export const SITE = "https://teoyujie.org";
 export const REPO = "https://github.com/yujieteo/site";
 const POINTS_LIMIT = 60;
 const TEXT_LIMIT = 2000;
-const DEAL_DAYS = 30;
 
 export interface Note {
   id: string;
@@ -112,138 +108,9 @@ export const PARTS: readonly Part[] = [
     },
     result: "/forecasters.html, within an hour of a deploy",
   },
-  {
-    name: "prices",
-    does: "Records a shelf price seen in a Singapore shop, to show which goods are a good deal now.",
-    read: "/api/prices.txt",
-    id: /^[a-z0-9-]{1,80}$/,
-    idHelp: "the id in the first column of the list. An item can have many lines, one for each shop.",
-    one: "url",
-    points: "Breaks ties only. Use 0.",
-    text: "The product and pack seen, and any condition such as a member price or an end date.",
-    fields: {
-      price: { need: true, test: /^\d{1,5}(\.\d\d?)?$/, help: "the price in S$ for the unit in the item name. Convert a different pack size to that unit." },
-      shop: { need: true, test: SAFE_SHORT, help: "the shop name" },
-      url: { need: true, test: URL, help: "an https link to the product page" },
-      date: { need: true, test: DATE, date: "past", help: "the day you saw the price, as YYYY-MM-DD" },
-      until: { need: false, test: DATE, date: "any", help: "the last day of the offer, as YYYY-MM-DD" },
-    },
-    result: `/deals/, on deploy. A line leaves the page after its until date, or ${DEAL_DAYS} days after its date.`,
-  },
-  {
-    name: "products",
-    does: "Adds a product and its price to an item of the Singapore prices post, or refreshes one that is there.",
-    read: "/api/products.txt",
-    id: /^[a-z0-9-]{1,80}$/,
-    idHelp: "the item id in the first column of the list. An item can have many lines, one for each product.",
-    one: "url",
-    usesPoints: false,
-    points: "Not used. Use 0.",
-    text: "The product name as the shop gives it. To refresh a product, use a URL that identifies one row for the item. The product keeps its name in the list. If several rows for the item share the URL, update the specific listing in the base data.",
-    fields: {
-      price: { need: true, test: /^\d{1,6}(\.\d\d?)?$/, help: "the price of one pack as a plain number in S$, such as 6.62, with no S$ sign. Do not use a multi-buy price." },
-      pack: { need: true, test: SAFE_SHORT, help: "what the price covers, such as 150 g, 1 L or 12 months" },
-      per: { need: false, test: /^\d{1,6}(\.\d{1,4})?$/, help: "the unit price as a plain number in S$, such as 4.41, for the unit in the unit column of the list. Computed automatically from price and pack when weight/volume matches; give it for other units." },
-      shop: { need: true, test: SAFE_SHORT, help: "the shop name" },
-      url: { need: true, test: URL, help: "an https link to the product page you opened" },
-      date: { need: true, test: DATE, date: "past", help: "the day you saw the price, as YYYY-MM-DD" },
-      until: { need: false, test: DATE, date: "any", help: "the last day of the offer, as YYYY-MM-DD. Leave it out if the page gives no date." },
-    },
-    result: "the shop prices at /essays/singapore-value-buys/, on deploy",
-  },
-  {
-    name: "checks",
-    does: "Records what a product page says about the quality check of its item, for the Singapore prices post.",
-    read: "/api/checks.txt",
-    id: /^[a-z0-9-]{1,80}$/,
-    idHelp: "the product id in the first column of the list",
-    one: "id",
-    usesPoints: false,
-    points: "Not used. Use 0.",
-    text: "The fact as the page states it, in a few words, such as \"1,450 ppm fluoride\". Read it on a page you opened. A search result does not count. Leave a product out if no page shows the whole fact, or if the list already has an answer for it in the now column and yours is the same.",
-    fields: {
-      verdict: { need: true, test: /^(pass|fail|recorded)$/, help: "pass or fail, by the check in the list. Use recorded where the answer column says recorded." },
-      url: { need: true, test: URL, help: "an https link to the page where you read the fact" },
-      date: { need: true, test: DATE, date: "past", help: "the day you read the page, as YYYY-MM-DD" },
-    },
-    result: "the dots and the pick of the item at /essays/singapore-value-buys/, on deploy",
-  },
-  {
-    name: "advice",
-    does: "Adds one piece of advice to a spending group of the Singapore prices post.",
-    read: "/api/advice.txt",
-    id: /^[a-z-]{1,40}$/,
-    idHelp: "the id of the spending group in the first column of the list. A group can have many lines.",
-    one: "text",
-    points: "Higher points come first among the notes of one lever. The advice of the post itself stays first.",
-    text: "The thing to do, as one short instruction, such as \"Tap in before 7:45am on weekdays\".",
-    fields: {
-      lever: { need: true, test: /^(check|pick|when|much)$/, help: "check for a quality check, pick for the lowest price that passes, when for timing, or much for the amount to buy" },
-      why: { need: true, test: SAFE_TEXT, help: "the reason in one or two sentences, with the figure. State facts from the source only." },
-      url: { need: true, test: URL, help: "an https link to the source of the reason" },
-      worth: { need: false, test: SAFE_SHORT, help: "the figure in a few words, such as \"up to S$0.50 a trip\"" },
-    },
-    result: "the group at /essays/singapore-value-buys/, on deploy",
-  },
-  {
-    name: "calls",
-    does: "Records a dated call on a Singapore price, made before its outcome is known, so it can be scored later.",
-    read: "/api/calls.txt",
-    id: /^[a-z0-9-]{1,80}$/,
-    idHelp: "a new id, the good and the month, such as eggs-2027-09. Never change or remove a call once it is merged: add an outcome instead.",
-    one: "id",
-    usesPoints: false,
-    points: "Not used. Use 0.",
-    text: "The call in one plain sentence, with the range and the level it starts from.",
-    fields: {
-      series: { need: true, test: /^\d+(\.\d+){0,4}$/, help: "the SingStat CPI series number of table M213751, such as 1.01.4.4 for eggs" },
-      month: { need: true, test: /^\d{4}-\d\d$/, date: "any", help: "the month the call is about, as YYYY-MM" },
-      low: { need: true, test: /^\d{1,4}(\.\d{1,2})?$/, help: "the bottom of the 80% range, as an index value" },
-      mid: { need: true, test: /^\d{1,4}(\.\d{1,2})?$/, help: "the model point forecast, as an index value" },
-      high: { need: true, test: /^\d{1,4}(\.\d{1,2})?$/, help: "the top of the 80% range, as an index value" },
-      made: { need: true, test: DATE, date: "past", help: "the day the call was made, as YYYY-MM-DD. It must be before the month of the call." },
-      model: { need: true, test: /^[a-z0-9-]{1,30}$/, help: "the forecast that made it, such as baseline, world-a or tariff, as named in scripts/prices/passthrough.py" },
-    },
-    result: "/calls/, on deploy",
-  },
-  {
-    name: "outcomes",
-    does: "Records what SingStat published for the month of a call, so the call can be scored.",
-    read: "/api/calls.txt",
-    id: /^[a-z0-9-]{1,80}$/,
-    idHelp: "the id of a call in notes/calls.tsv",
-    one: "id",
-    usesPoints: false,
-    points: "Not used. Use 0.",
-    text: "Where the value was read, such as \"SingStat M213751, 1.01.4.4, 2026 Dec\".",
-    fields: {
-      actual: { need: true, test: /^\d{1,4}(\.\d{1,3})?$/, help: "the published index value for the month of the call" },
-      url: { need: true, test: URL, help: "an https link to the table" },
-      date: { need: true, test: DATE, date: "past", help: "the day the value was read, as YYYY-MM-DD" },
-    },
-    result: "the score at /calls/, on deploy. scripts/prices/resolve.ts writes these lines.",
-  },
 ];
 
-export interface PriceRow {
-  id: string;
-  name: string;
-  average: number;
-  deal: number | null; // null where the item has no good-deal price, such as fuel
-}
-
-export function priceRows(): PriceRow[] {
-  const rows: PriceRow[] = [];
-  for (const item of PRICES) {
-    const last = item.cents[item.cents.length - 1];
-    if (item.unit !== "S$" || last === undefined || item.start + item.cents.length - 1 !== LAST_MONTH) continue;
-    const deal = goodDeal(item);
-    rows.push({ id: slug(item.name), name: item.name, average: last / 100, deal: deal === null ? null : deal / 100 });
-  }
-  return rows;
-}
-
-// The day in Singapore, where the shops are. A note written there in the morning has a date that is still
+// The day in Singapore. A note written there in the morning has a date that is still
 // tomorrow in UTC.
 export function today(): string {
   return new Date(Date.now() + 8 * 3600000).toISOString().slice(0, 10);
@@ -266,16 +133,13 @@ function before(a: string, b: string): boolean {
   return a.slice(0, size) < b.slice(0, size);
 }
 
-type Known = ReadonlySet<string> | ReadonlyMap<string, unknown>;
-
-function parseLine(part: Part, line: string, where: string, known: Known | undefined): Note | null {
+function parseLine(part: Part, line: string, where: string): Note {
   const cells = line.split("\t");
   const id = (cells[0] ?? "").trim();
   const points = (cells[1] ?? "").trim();
   const text = (cells[2] ?? "").trim();
   if (cells.length < 3) throw new Error(`${where}: a note needs an id, points and text, split by tabs`);
   if (!part.id.test(id)) throw new Error(`${where}: "${id}" is not a valid id`);
-  if (known && !known.has(id)) throw new Error(`${where}: no item has the id "${id}"`);
   if (!/^[+-]?\d{1,2}$/.test(points) || Math.abs(Number(points)) > POINTS_LIMIT) throw new Error(`${where}: points must be a whole number from -${POINTS_LIMIT} to ${POINTS_LIMIT}`);
   const limit = part.limit ?? TEXT_LIMIT;
   if (text === "" || text.length > limit) throw new Error(`${where}: the text must have 1 to ${limit} characters`);
@@ -292,7 +156,7 @@ function parseLine(part: Part, line: string, where: string, known: Known | undef
     if (field.test === STAMP && (!real(value.slice(0, 10)) || !Number.isFinite(Date.parse(value)) || value.slice(11, 13) >= "24")) throw new Error(`${where}: ${key} is not a real timestamp`);
     if (field.date && !real(value)) throw new Error(`${where}: ${key} ${value} is not a real date`);
     if (field.date === "past" && before(tomorrow(), value)) throw new Error(`${where}: ${key} ${value} is after today`);
-    if ((key === "price" || key === "per" || key === "actual") && Number(value) <= 0) throw new Error(`${where}: ${key} must be more than 0`);
+    if (key === "price" && Number(value) <= 0) throw new Error(`${where}: ${key} must be more than 0`);
     fields[key] = value;
   }
   for (const [key, field] of Object.entries(part.fields)) {
@@ -302,33 +166,8 @@ function parseLine(part: Part, line: string, where: string, known: Known | undef
     if (!fields.source && fields.market) fields.source = fields.market;
     if (("p" in fields) === ("side" in fields)) throw new Error(`${where}: give exactly one of p and side`);
   }
-  if (fields.date && fields.until && before(fields.until, fields.date)) throw new Error(`${where}: until ${fields.until} is before date ${fields.date}`);
   if (fields.made && fields.due && before(fields.due, fields.made)) throw new Error(`${where}: due ${fields.due} is before made ${fields.made}`);
-  // What the post says about the id: how the item of a check is answered, or the advice a group has.
-  const has = known instanceof Map ? known.get(id) : undefined;
-  if (part.name === "checks" && (has === "record") !== (fields.verdict === "recorded")) throw new Error(`${where}: the verdict must be ${has === "record" ? "recorded" : "pass or fail"}, as the answer column of the list says`);
-  if (part.name === "advice" && has instanceof Set && has.has(text.toLowerCase())) return null;
-  if (part.name === "calls") {
-    const [low, mid, high] = [Number(fields.low), Number(fields.mid), Number(fields.high)];
-    if (!(low <= mid && mid <= high)) throw new Error(`${where}: low, mid and high must be in order`);
-    if (!before(fields.made ?? "", fields.month ?? "")) throw new Error(`${where}: the call was made on ${fields.made}, not before its month ${fields.month}`);
-  }
-  if (part.name === "outcomes" && known instanceof Map) {
-    const call = known.get(id) as Note | undefined;
-    if (call && before(fields.date ?? "", call.fields.month ?? "")) throw new Error(`${where}: the outcome was read on ${fields.date}, before the month ${call.fields.month} of the call`);
-  }
   return { id, points: part.usesPoints === false ? 0 : Number(points), text, fields };
-}
-
-// The ids that a part accepts, for the parts whose list comes from this repository. A check may name a
-// product that a products note added, so the products part loads first.
-function knownIds(name: string, all: Record<string, Note[]>): Known | undefined {
-  if (name === "prices") return new Set(priceRows().map((row) => row.id));
-  if (name === "products") return lifeIds([]).products;
-  if (name === "checks") return lifeIds(all.products ?? []).checks;
-  if (name === "advice") return lifeIds([]).advice;
-  if (name === "outcomes") return new Map((all.calls ?? []).map((call) => [call.id, call]));
-  return undefined;
 }
 
 export function loadNotes(dir: string, out: string): Record<string, Note[]> {
@@ -340,7 +179,6 @@ export function loadNotes(dir: string, out: string): Record<string, Note[]> {
   for (const part of PARTS) {
     const path = `${dir}/${part.name}.tsv`;
     const raw = existsSync(path) ? readFileSync(path, "utf8") : "";
-    const known = knownIds(part.name, all);
     const notes: Note[] = [];
     const seen = new Set<string>();
     const lines = raw.replaceAll("\r\n", "\n").split("\n");
@@ -348,8 +186,7 @@ export function loadNotes(dir: string, out: string): Record<string, Note[]> {
       const line = lines[at] ?? "";
       if (line.trim() === "" || line.startsWith("#")) continue;
       const where = `notes/${part.name}.tsv line ${at + 1}`;
-      const note = parseLine(part, line, where, known);
-      if (note === null) continue;
+      const note = parseLine(part, line, where);
       const key = part.one === "id" ? note.id : `${note.id} with the ${part.one} "${part.one === "url" ? (note.fields.url ?? "") : note.text.toLowerCase()}"`;
       if (seen.has(key)) throw new Error(`${where}: the id ${key} appears twice`);
       seen.add(key);
@@ -402,61 +239,4 @@ export function notesGuide(): string {
     lines.push(`- Shows at: ${part.result}`, "");
   }
   return lines.join("\n");
-}
-
-
-export interface Deal {
-  note: Note;
-  row: PriceRow;
-  price: number;
-  below: number;
-  good: boolean;
-}
-
-export function deals(notes: Note[], today: string): Deal[] {
-  const rows = new Map(priceRows().map((row) => [row.id, row]));
-  const oldest = new Date(Date.parse(today) - DEAL_DAYS * 86400000).toISOString().slice(0, 10);
-  const found: Deal[] = [];
-  for (const note of notes) {
-    const row = rows.get(note.id);
-    if (!row || (note.fields.date ?? "") < oldest || (note.fields.until ?? today) < today) continue;
-    const price = Number(note.fields.price);
-    found.push({ note, row, price, below: Math.round((1 - price / row.average) * 100), good: row.deal !== null && price <= row.deal });
-  }
-  return found.sort((a, b) => b.below - a.below || b.note.points - a.note.points);
-}
-
-export interface Scored {
-  call: Note;
-  outcome?: Note;
-  inside?: boolean;
-}
-
-export function scoreCalls(calls: Note[], outcomes: Note[]): { rows: Scored[]; resolved: number; inside: number; miss: number; pinball: number } {
-  const byId = new Map(outcomes.map((o) => [o.id, o]));
-  const rows: Scored[] = [];
-  let inside = 0;
-  let miss = 0;
-  let pinball = 0;
-  for (const call of calls) {
-    const outcome = byId.get(call.id);
-    if (!outcome) {
-      rows.push({ call });
-      continue;
-    }
-    const actual = Number(outcome.fields.actual);
-    const [low, mid, high] = [Number(call.fields.low), Number(call.fields.mid), Number(call.fields.high)];
-    const hit = low <= actual && actual <= high;
-    const m = (100 * Math.abs(mid - actual)) / actual;
-    // Apply pinball levels to the lower bound, model point and upper bound, then divide by the outcome.
-    // These are loss parameters, not a claim that all three inputs are fitted quantiles.
-    const loss = (q: number, x: number) => (actual >= x ? q * (actual - x) : (1 - q) * (x - actual));
-    pinball += (100 * (loss(0.1, low) + loss(0.5, mid) + loss(0.9, high))) / 3 / actual;
-    if (hit) inside++;
-    miss += m;
-    rows.push({ call, outcome, inside: hit });
-  }
-  const resolved = rows.filter((r) => r.outcome).length;
-  rows.sort((a, b) => (a.call.fields.month ?? "").localeCompare(b.call.fields.month ?? "") || a.call.id.localeCompare(b.call.id));
-  return { rows, resolved, inside, miss: resolved ? miss / resolved : NaN, pinball: resolved ? pinball / resolved : NaN };
 }

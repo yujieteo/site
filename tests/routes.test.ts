@@ -67,18 +67,10 @@ function collectRoutes(out: string): RouteBaseline {
     "/api/manifest.json",
     "/api/notes.txt",
     "/atom.xml",
-    "/calls/",
-    "/deals/",
-    "/hanabi/",
     "/llms.txt",
     "/minute-cryptic/",
-    "/ordinary-life-lab/",
     "/robots.txt",
-    "/singapore-city-agent/",
-    "/singapore-errands/",
     "/sitemap.xml",
-    "/speed-read/",
-    "/tampines-errands/",
     "/wordle-solver/",
   ].filter((route) => existsSync(routeToFile(out, route))).sort();
 

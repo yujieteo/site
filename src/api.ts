@@ -53,10 +53,7 @@ function sections(lines: string[]): Section[] {
 }
 
 // The day the post's text or the data its figures draw on last changed. Code changes do not count.
-const FIGURE_DATA: Record<string, readonly string[]> = {
-  life: ["src/kit/life-data.ts", "src/kit/price-data.ts", "notes/products.tsv", "notes/checks.tsv", "notes/advice.tsv"],
-  food: ["src/kit/food-data.ts", "src/kit/food-model.ts"],
-};
+const FIGURE_DATA: Record<string, readonly string[]> = {};
 function postAsOf(post: Post, postsDir: string): string {
   const days = [lastChanged(`${postsDir}/${post.slug}`)];
   for (const kind of figureKinds(post.source)) days.push(...(FIGURE_DATA[kind] ?? []).map(lastChanged));
@@ -93,8 +90,6 @@ function size(n: number): string {
 
 // Which tables belong to which post, for its index and page discovery links.
 export const POST_TABLES: Record<string, readonly string[]> = {
-  "singapore-value-buys": ["prices", "products", "checks", "advice", "calls", "deals"],
-  "tampines-food": ["tampines-places", "tampines-dishes"],
   "singapore-food": ["singapore-food-places"],
   "hn-forecasters": ["bets"],
   "lw-forecasters": ["bets"],
@@ -144,7 +139,7 @@ function llmsText(apis: PostApi[], all: Table[], files: Map<string, string>): st
   const lines = [
     "# teoyujie.org",
     "",
-    "> Posts and data by Yu Jie Teo: Singapore prices, food and policy, a mathematics reading list, a coaching toolkit and a forecaster ranking. Every address below is public text over HTTPS GET, with no key and no login.",
+    "> Posts and data by Yu Jie Teo: Singapore food and policy, a mathematics reading list, a coaching toolkit and a forecaster ranking. Every address below is public text over HTTPS GET, with no key and no login.",
     "",
     "How to use this site:",
     "",
@@ -172,11 +167,8 @@ function llmsText(apis: PostApi[], all: Table[], files: Map<string, string>): st
   lines.push(`- [Singapore food directory](${SITE}/essays/singapore-food/data/ranked.json): full 11,760-place directory (3,817 ranked in ranked.json and ratings.json + 8,299 unranked in rest.json + price-examples.json); /api/singapore-food/places.txt holds the 3,817 ranked places from the fit.`);
   lines.push(`- [Definitions index](${SITE}/essays/definitions-that-make-theorems-easy/data/entries.json): structured index of all 13,539 orthogonal entries across 63 MSC2020 subjects (533 substantive three-character sub-subjects and 4,956 five-character subtopics), with debiased global leverage rank and order-to-learn indices (each subject also has a Markdown file under /essays/definitions-that-make-theorems-easy/data/md/, and the top-down mastery dataset of 20 mastery sub-subjects, 27 anchor definitions, and all 533 apex/incompressibility scores lives at ${SITE}/essays/definitions-that-make-theorems-easy/data/msc3.json).`);
   lines.push(`- [Yes Minister bureaucracy dataset](${SITE}/essays/yes-minister-bureaucracy/data/index.json): structured dataset of 7 bureaucratic mechanisms, 12 diagnostic symptoms, 4 provenance tiers, and all 38 episodes with outcomes and graded real-world incidents.`);
-  lines.push(`- [Singapore errands index](${SITE}/singapore-errands/data/index.json): service shops across 40 towns in Singapore (one JSON per town under /singapore-errands/data/). Not duplicated as a TSV table.`);
   lines.push(`- [Wordle solver manifest](${SITE}/wordle-solver/data/manifest.json): 115 verified decision trees (29 proven-exact minisum including 11 exhaustively proven all-14,855-starter global optima, 3 guaranteed max-6 Normal trees & proven >=7 Hard bound + all-14,855-scanned TROMP/THUMB/TRUMP/TARES trees on all 14,855 words, 10 audited Bellman P(<=4), plus minimax and stochastic-luck trees) across 4 dictionaries (3,209 / 2,983 / 2,315 / 14,855 words; NYT snapshot 2026-06-03, trees updated 2026-12-15).`);
-  lines.push(`- [Ordinary Life Lab manifest](${SITE}/ordinary-life-lab/data/manifest.json): 3 primary-source Scenario Packs (sg-kreta-ayer-1901, nyc-orchard-1900, soho-broad-st-1854) plus open JSON Schema (/ordinary-life-lab/data/scenario-pack.schema.json) for the 5-primitive epistemic workbench.`);
   lines.push(`- [One-minute Guardian cryptic manifest](${SITE}/minute-cryptic/data/manifest.json): 10,000 single-word Guardian & Everyman clues (/minute-cryptic/data/clues.json.gz, 4,231 mechanically proven parses) across 18 syllabus nodes and 37 setters, scheduled by a Math Academy Way FIRe/HSRS engine.`);
-  lines.push(`- Tampines food parity note: /api/tampines-food/places.txt holds the 139 menu-verified places; the interactive search figure on /essays/tampines-food/ also includes 195 OpenStreetMap-only places without menus.`);
   lines.push("", "## Write", "", `- [How to write notes](${SITE}/api/notes.txt): writing needs git access. An agent adds lines to notes/PART.tsv in ${REPO} and opens a pull request; the owner merges and deploys. There is no write endpoint. Read this first.`);
   lines.push("", "## Optional", "", `- [Posts Atom feed](${SITE}/atom.xml): RFC 4287 Atom 1.0 feed of teoyujie.org's own posts (distinct from the reading feed at ${SITE}/feed.xml).`, `- [Sitemap](${SITE}/sitemap.xml): Sitemaps 0.9 XML index of all canonical HTML pages.`, `- [Table schemas](${SITE}/api/datapackage.json): Frictionless Table Schema for every table above.`, `- [Page for people](${SITE}/api/): this API explained.`);
   return `${lines.join("\n")}\n`;

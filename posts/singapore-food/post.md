@@ -7,7 +7,7 @@ summary: 4,367 branches have a price you can filter on. Open the branch to see t
 ---
 Two restaurants can both have 4.8 stars. One may have a few dozen reviews and the other thousands. Even a well-established average tells you little about where a restaurant stands if most places serving the same cuisine also score highly.
 
-This directory compares each branch with others serving similar food, then shows how much the answer depends on the places missing from the review data. It began with the method I used for [two breakfasts in Tampines](/essays/tampines-food/). I extended it to Singapore using 8,025 articles from eight food sites. The figures below use the directory audit of 30 November 2026.
+This directory compares each branch with others serving similar food, then shows how much the answer depends on the places missing from the review data. It began with the method I used for two breakfasts in Tampines. I extended it to Singapore using 8,025 articles from eight food sites. The figures below use the directory audit of 30 November 2026.
 
 ## Find a place
 

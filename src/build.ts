@@ -1,15 +1,14 @@
 import { relative, resolve, sep } from "node:path";
 import { cpSync, existsSync, mkdirSync, renameSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from "node:fs";
 import { gzipSync } from "node:zlib";
-import { apiPage, callsPage, dealsPage, errorPage, homePage, minuteCrypticPage, notFoundPage, ordinaryLifeLabPage, paperPage, postPage, readerPage, sectionPage, sgCityAgentPage, wordlePage } from "./pages.ts";
-import { SITE, deals, loadNotes, notesGuide, today, type Note } from "./notes.ts";
+import { apiPage, errorPage, homePage, minuteCrypticPage, notFoundPage, paperPage, postPage, sectionPage, wordlePage } from "./pages.ts";
+import { SITE, loadNotes, notesGuide, type Note } from "./notes.ts";
 import { POST_TABLES, postApi, sitemapXml, writeApi, writeManifest } from "./api.ts";
 import { headCommit } from "./blame.ts";
 import { checkBets, scoreBets } from "./bets.ts";
 import { tables, type Table } from "./tables.ts";
 import { figureKinds, figures, footnoteHtml, footnotes, headings, linkPapers, loadPapers, parsePost, textVersion, type Paper, type Post } from "./post.ts";
 import { FIGURE_KINDS } from "./figures.ts";
-import { useLifeNotes } from "./kit/life.ts";
 
 function loadPosts(dir: string, drafts: boolean): Post[] {
   const posts: Post[] = [];
@@ -35,20 +34,10 @@ async function buildAssets(out: string): Promise<void> {
   // The comments hold the sources of the rules. They stay in static/ for people who edit the CSS; readers do not download them.
   const css = readFileSync("static/kowalski.css", "utf8") + readFileSync("static/style.css", "utf8");
   writeFileSync(`${out}/style.css`, css.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\n\s*\n/g, "\n"));
-  const entrypoints = ["src/kit/entry/kit.ts", "src/kit/entry/reader.ts", "src/kit/entry/wordle.ts", "src/kit/entry/sgcity.ts", "src/kit/entry/ordinarylife.ts", "src/kit/entry/cryptic.ts"];
+  const entrypoints = ["src/kit/entry/kit.ts", "src/kit/entry/wordle.ts", "src/kit/entry/cryptic.ts"];
   for (const kind of FIGURE_KINDS) entrypoints.push(`src/kit/entry/${kind}.ts`);
   const built = await Bun.build({ entrypoints, outdir: `${out}/kit`, root: "src/kit/entry", minify: true, splitting: true, target: "browser" });
   if (!built.success) throw new Error("the kit did not build");
-  // Self-contained same-origin Web Worker (classic + iOS Safari compatible under strict CSP default-src 'self')
-  const builtWorker = await Bun.build({
-    entrypoints: ["src/kit/entry/sgcity-worker.ts"],
-    outdir: `${out}/kit`,
-    root: "src/kit/entry",
-    minify: true,
-    splitting: false,
-    target: "browser",
-  });
-  if (!builtWorker.success) throw new Error("the sgcity worker did not build");
 }
 
 async function main(): Promise<void> {
@@ -95,38 +84,22 @@ async function main(): Promise<void> {
 
 async function renderSite(out: string, postsDir: string, posts: Post[]): Promise<void> {
   await buildAssets(out);
-  // The notes come first: the Singapore prices post draws its product checks, products and advice from them.
   const notes = loadNotes("notes", out);
-  useLifeNotes({ checks: notes.checks ?? [], products: notes.products ?? [], advice: notes.advice ?? [] });
   const all = writeNotes(out, notes);
   const builtDay = headCommit().at.slice(0, 10);
   writeFileSync(`${out}/index.html`, homePage(posts));
   mkdirSync(`${out}/errdocs`, { recursive: true });
   writeFileSync(`${out}/errdocs/404.html`, notFoundPage());
   writeFileSync(`${out}/errdocs/err.html`, errorPage());
-  mkdirSync(`${out}/speed-read`, { recursive: true });
-  writeFileSync(`${out}/speed-read/index.html`, readerPage());
   mkdirSync(`${out}/wordle-solver`, { recursive: true });
   writeFileSync(`${out}/wordle-solver/index.html`, wordlePage());
-  mkdirSync(`${out}/singapore-city-agent`, { recursive: true });
-  writeFileSync(`${out}/singapore-city-agent/index.html`, sgCityAgentPage());
-  mkdirSync(`${out}/ordinary-life-lab`, { recursive: true });
-  writeFileSync(`${out}/ordinary-life-lab/index.html`, ordinaryLifeLabPage());
   mkdirSync(`${out}/minute-cryptic`, { recursive: true });
   writeFileSync(`${out}/minute-cryptic/index.html`, minuteCrypticPage());
   const sitemapEntries: { path: string; lastmod: string }[] = [
     { path: "/", lastmod: builtDay },
     { path: "/api/", lastmod: builtDay },
-    { path: "/calls/", lastmod: builtDay },
-    { path: "/deals/", lastmod: builtDay },
-    { path: "/speed-read/", lastmod: builtDay },
     { path: "/wordle-solver/", lastmod: builtDay },
-    { path: "/singapore-city-agent/", lastmod: builtDay },
-    { path: "/ordinary-life-lab/", lastmod: builtDay },
     { path: "/minute-cryptic/", lastmod: builtDay },
-    { path: "/hanabi/", lastmod: builtDay },
-    { path: "/singapore-errands/", lastmod: builtDay },
-    { path: "/tampines-errands/", lastmod: builtDay },
   ];
   const apis = posts.map((post) => {
     const papers = loadPapers(`${postsDir}/${post.slug}/papers`, post);
@@ -181,16 +154,11 @@ function writeGzipStatic(dir: string): void {
 
 // The pages and tables drawn from the notes. The tables go to writeApi with the rest of the API.
 function writeNotes(out: string, notes: Record<string, Note[]>): ReturnType<typeof tables> {
-  const seen = deals(notes.prices ?? [], today());
   mkdirSync(`${out}/api`, { recursive: true });
   writeFileSync(`${out}/api/notes.txt`, notesGuide());
-  mkdirSync(`${out}/deals`, { recursive: true });
-  writeFileSync(`${out}/deals/index.html`, dealsPage(seen));
-  mkdirSync(`${out}/calls`, { recursive: true });
-  writeFileSync(`${out}/calls/index.html`, callsPage(notes.calls ?? [], notes.outcomes ?? []));
   // The bets live at /forecasters.html (built by the server from api/bets.txt); /forecasts/ 301-redirects there in httpd.conf.
   checkBets(notes.forecasts ?? []);
-  return tables({ calls: notes.calls ?? [], outcomes: notes.outcomes ?? [], seen, bets: scoreBets(notes.forecasts ?? []) });
+  return tables({ bets: scoreBets(notes.forecasts ?? []) });
 }
 
 function writePost(out: string, post: Post, postsDir: string, tablesOf: readonly Table[]): string[] {

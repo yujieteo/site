@@ -2,7 +2,6 @@ import { expect, test } from "bun:test";
 import { mkdtempSync, readFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { gunzipSync } from "node:zlib";
 
 const ROOT = join(import.meta.dir, "..");
 
@@ -107,10 +106,7 @@ test("homepage cards, interactive tool leads, spelling, and manifest counts upho
 
     // 2. Interactive tool pages: plain-English lead above the first <h2>, consistent UK/SG spelling.
     const toolPages = [
-      "speed-read/index.html",
       "wordle-solver/index.html",
-      "singapore-city-agent/index.html",
-      "ordinary-life-lab/index.html",
       "minute-cryptic/index.html",
     ];
     for (const rel of toolPages) {
@@ -146,34 +142,8 @@ test("homepage cards, interactive tool leads, spelling, and manifest counts upho
 
     // 3. Manifest-to-page numeric parity (prevents stale counts across homepage, tool pages, and /api/).
     const apiHtml = readFileSync(join(out, "api/index.html"), "utf8");
-    const sgCityHtml = readFileSync(join(out, "singapore-city-agent/index.html"), "utf8");
     const wordleHtml = readFileSync(join(out, "wordle-solver/index.html"), "utf8");
     const crypticHtml = readFileSync(join(out, "minute-cryptic/index.html"), "utf8");
-
-    const sgOverview = JSON.parse(
-      gunzipSync(readFileSync(join(ROOT, "static/public/singapore-city-agent/data/island/overview.json.gz"))).toString("utf8"),
-    ) as { counts: { buildings: number; labelled_buildings: number; tiles: number; street_objects: number; trees_3d: number } };
-    const sgManifest = JSON.parse(
-      readFileSync(join(ROOT, "static/public/singapore-city-agent/data/manifest.json"), "utf8"),
-    ) as { summary_metrics: { buildings_count: number } };
-
-    for (const [label, html] of [
-      ["index.html", indexHtml],
-      ["singapore-city-agent/index.html", sgCityHtml],
-      ["api/index.html", apiHtml],
-    ] as const) {
-      if (!html.includes(fmt(sgOverview.counts.buildings))) {
-        problems.push(`${label}: missing current Singapore building count ${fmt(sgOverview.counts.buildings)}`);
-      }
-      if (!html.includes(String(sgManifest.summary_metrics.buildings_count))) {
-        problems.push(`${label}: missing detailed landmark count ${sgManifest.summary_metrics.buildings_count}`);
-      }
-    }
-    for (const n of [sgOverview.counts.labelled_buildings, sgOverview.counts.tiles, sgOverview.counts.street_objects, sgOverview.counts.trees_3d]) {
-      if (!sgCityHtml.includes(fmt(n))) {
-        problems.push(`singapore-city-agent/index.html: missing manifest count ${fmt(n)}`);
-      }
-    }
 
     const wordleManifest = JSON.parse(
       readFileSync(join(ROOT, "static/public/wordle-solver/data/manifest.json"), "utf8"),

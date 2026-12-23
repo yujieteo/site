@@ -1,6 +1,6 @@
 import { POST_DATA_LINKS, SITE, type PostApi } from "./api.ts";
 import { FEEDS, type Table } from "./tables.ts";
-import { PARTS, scoreCalls, type Deal, type Note } from "./notes.ts";
+import { PARTS } from "./notes.ts";
 import { readingMinutes, type Heading, type Paper, type Post } from "./post.ts";
 import { escapeHtml } from "./kit/html.ts";
 
@@ -107,12 +107,7 @@ interface Entry {
 
 const PAGES: readonly Entry[] = [
   { href: "/minute-cryptic/", title: "One-minute Guardian cryptic", date: "2026-12-16", summary: "Practise 10,000 single-word Guardian and Everyman cryptic clues, one minute at a time. Clues are ordered into 18 skills from beginner to compound." },
-  { href: "/ordinary-life-lab/", title: "Ordinary Life Lab", date: "2026-12-15", summary: "Investigate everyday life in 1901 Singapore, 1900 New York, and 1854 London from raw archival records. Check unclear scans, test timelines, and simulate what changes." },
-  { href: "/singapore-city-agent/", title: "Building Singapore with Agents", date: "2026-12-15", summary: "Explore an interactive 3D map of 134,489 buildings across Singapore, plus 16 detailed landmarks with moving parts built by AI agents." },
   { href: "/wordle-solver/", title: "Wordle solver", date: "2026-12-16", summary: "Find the best next Wordle guess on the 2026 New York Times word lists. Covers normal mode, hard mode, and adversarial Wordle." },
-  { href: "/speed-read/", title: "arXiv speed reader", date: "2026-11-29", summary: "Read an arXiv paper one word at a time, at a speed you set. It stops at each displayed equation and waits for you." },
-  { href: "/singapore-errands/", title: "Singapore errands", date: "2026-11-29", summary: "Service shops in every town in Singapore, ranked, with phone numbers, a map and what to check before you go." },
-  { href: "/tampines-errands/", title: "Tampines errands", date: "2026-11-09", summary: "Service shops in Tampines, with phone numbers, a map and the prices I could find." },
 ];
 
 function item(entry: Entry): string {
@@ -196,44 +191,6 @@ export function paperPage(post: Post, paper: Paper, bodyHtml: string): string {
   const article = `<article><h1>${escapeHtml(paper.title)}</h1>${meta}${slogan}${bodyHtml}${note}</article>`;
   const head = `<link rel="up" href="${back}">\n`;
   return shell(paper.title, paper.slogan, HEADER, `<main class="wrap page">${article}</main>`, [], head, `${back}${paper.slug}/`);
-}
-
-// The speed reader. Its script, kit/reader.js, draws the form and the reader into #reader. The words under it say what
-// the pace rests on, with the studies, and what one word at a time costs.
-export function readerPage(): string {
-  const study = (label: string, doi: string) => `<a href="https://doi.org/${doi}" rel="noopener noreferrer">${label} ↗</a>`;
-  const article = `<article><h1>arXiv speed reader</h1>
-<p class="meta muted">One word at a time, with stops for the mathematics</p>
-<p>Paste an arXiv paper link or ID below. It shows the paper one word at a time in one spot on the screen, so your eyes stay still. An inline formula appears all at once; at a full-line equation, the reader pauses and waits for you.</p>
-<div id="reader"><noscript><p>The reader needs JavaScript.</p></noscript></div>
-<h2 id="keys">Keys</h2>
-<table><thead><tr><th>Key</th><th>What it does</th></tr></thead><tbody>
-<tr><td>Space, or a tap on the reader</td><td>Start, stop, or go on from an equation</td></tr>
-<tr><td>←</td><td>Back to the start of the sentence, then to the sentence before</td></tr>
-<tr><td>→</td><td>On to the next sentence</td></tr>
-<tr><td>↑ and ↓</td><td>25 words a minute faster or slower</td></tr>
-</tbody></table>
-<p>When paused, the full paragraph appears below the reader. Click any word to resume from there.</p>
-<h2 id="pace">How it sets the pace</h2>
-<p>Reading one word at a time is fast because your eyes do not move. But a normal page gives you two things it takes away: a look ahead at the next word, and a look back. Readers who could not look back understood less (${study("Schotter, Tran and Rayner 2014", "10.1177/0956797614531148")}). Readers of a novel in a one-word app, at an ordinary speed, remembered fewer facts and had more tired eyes than readers of the page (${study("Benedetto and others 2015", "10.1016/j.chb.2014.12.043")}). A review of the field found no method that makes reading much faster at the same understanding (${study("Rayner and others 2016", "10.1177/1529100615623267")}). So no setting here gives you both at once. The reader does these things to lose as little as it can:</p>
-<ul>
-<li><strong>It lets you look back.</strong> ← plays the sentence again. Resuming after a pause restarts at the beginning of the sentence. When paused, the full paragraph appears on screen.</li>
-<li><strong>Each word stays on screen as long as it needs.</strong> A long word gets more time than a short one, and the most common words get the least. A comma, the end of a sentence and the end of a paragraph each add a pause. Readers of one-word text preferred it with such pauses (${study("Castelhano and Muter 2001", "10.1080/01449290110069400")}). The speed you set is the true speed of the prose, with every pause counted.</li>
-<li><strong>Small words of logic get more time, not less.</strong> At speed, short words are the ones a reader misses. In mathematics, a missed “not”, “only” or “every” turns a claim into another claim.</li>
-<li><strong>The eye rests left of the middle of each word.</strong> The orange letter stays in one place. A word is recognised fastest from a point a little left of its middle (${study("Brysbaert and Nazir 2005", "10.1111/j.1467-9817.2005.00266.x")}).</li>
-<li><strong>Mathematics is not read in a line.</strong> Mathematicians who read a proof move back and forth between its lines and the words around them (${study("Inglis and Alcock 2012", "10.5951/jresematheduc.43.4.0358")}). So an inline formula appears as one unit, with extra time for each symbol, and a displayed equation stops the clock until you go on. A theorem or a definition runs a quarter slower than the text around it.</li>
-<li><strong>It asks you to recall.</strong> At the end of each section the reader stops and asks for the main point in your own words. Recalling a text keeps it in memory longer than reading it again (${study("Roediger and Karpicke 2006", "10.1111/j.1467-9280.2006.01693.x")}). Students who explained each step of a proof to themselves understood it better (${study("Hodds, Alcock and Inglis 2014", "10.5951/jresematheduc.45.1.0062")}).</li>
-</ul>
-<p>The studies support the pauses, the look back, the eye resting point and the recall prompts. The exact timing weights are my own estimates: how much longer a long word stays, or how much time a symbol gets. Nobody has tested them on mathematics.</p>
-<p>To find your speed, start at 300 words a minute. Go up while you can still state the point of each section at its end. If you replay sentences often, go down.</p>
-<h2 id="limits">What it leaves out</h2>
-<ul>
-<li>arXiv builds an HTML version for most papers submitted as LaTeX/TeX source, but not all. A paper with none cannot be read here.</li>
-<li>Figures, tables and diagrams are not drawn. The reader names each one, reads its caption and links to its place in the paper.</li>
-<li>Footnotes and the reference list are left out.</li>
-<li>The paper loads directly from arxiv.org in your browser. This site does not see which paper you read. Your speed and your place in each paper stay in your browser.</li>
-</ul></article>`;
-  return shell("arXiv speed reader", "Read an arXiv paper one word at a time, at a speed you set, with stops at the displayed equations.", HEADER, `<main class="wrap page">${article}</main>`, ["kit/reader.js"], "", "/speed-read/");
 }
 
 // Remake of Jonathan Olson's Wordle solver on the 2026 NYT dictionary (3,209 expanded answers, 2,983 core answers,
@@ -355,63 +312,6 @@ export function wordlePage(): string {
   return shell("Wordle solver", "Optimal average and adversarial Wordle decision trees on the 2026 NYT word lists (3,209 expanded answers and all 14,855 valid words), in normal and hard mode.", HEADER, `<main class="wrap page">${article}</main>`, ["kit/wordle.js"], "", "/wordle-solver/");
 }
 
-// Interactive 3D web viewer for "Building Singapore with Agents" — implementation of
-// Li et al. (arXiv:2612.07444, kyleleey.github.io/city_agent_web) for Singapore using
-// Google Gemini 4 / 3.5 models and a zero-dependency WebGL2 2-draw-call URDF viewer.
-export function sgCityAgentPage(): string {
-  const article = `<article><h1>Building Singapore with Agents</h1>
-<p class="meta muted">15 Dec 2026 · Interactive 3D map and AI-built landmarks of Singapore · <a href="https://github.com/yujieteo/singapore-city-agent" rel="noopener noreferrer">Source on GitHub ↗</a> · <a href="https://arxiv.org/abs/2612.07444" rel="noopener noreferrer">Reference paper (arXiv:2612.07444) ↗</a> · <a href="https://kyleleey.github.io/city_agent_web/" rel="noopener noreferrer">Original NYC project page ↗</a></p>
-<p>Search any building, HDB block, or MRT station on an interactive 3D map of Singapore. Below the map, inspect 16 detailed local landmarks with doors, shutters, and lifts you can open and move.</p>
-<p>This project adapts <em>Building New York City with Agents</em> to Singapore using Google Gemini 4 and 3.5 models. Across 240 tiles, the map draws <strong>134,489</strong> OpenStreetMap buildings (<strong>101,916</strong> labelled) and <strong>60,464</strong> street objects. It also adds <strong>2,961</strong> parks and reserves, <strong>424</strong> reservoirs and waterways, and <strong>101,494</strong> 3D tropical trees including the 18 Supertrees.</p>
-<div id="sg-city-agent"><noscript><p>The interactive 3D WebGL2 viewer needs JavaScript. The compiled manifest, 3D building bundles, and skill metadata are served directly at <a href="/singapore-city-agent/data/manifest.json"><code>/singapore-city-agent/data/manifest.json</code></a> and in <a href="https://github.com/yujieteo/singapore-city-agent" rel="noopener noreferrer"><code>yujieteo/singapore-city-agent</code> ↗</a>.</p></noscript></div>
-<h2 id="google-models">Google Gemini model stack &amp; architecture</h2>
-<p>The build pipeline replaces the paper’s mixed models with current Google Gemini models via the <code>google-genai</code> Interactions API (<code>client.interactions.create</code>). It supports both the live API loop and a headless CLI workflow:</p>
-<table><thead><tr><th>Stage / role</th><th>Google model</th><th>Thinking level</th><th>Purpose</th></tr></thead><tbody>
-<tr><td>Strong builder &amp; coder</td><td><code>gemini-4-carbon</code> / <code>gemini-4-neon</code></td><td><code>high</code> / <code>xhigh</code></td><td>Writes detailed building code and fixes geometry defects</td></tr>
-<tr><td>Visual critic &amp; vision-model ranker</td><td><code>gemini-4-neon</code></td><td><code>high</code></td><td>Spots local geometry defects against references and ranks realism and detail</td></tr>
-<tr><td>Base &amp; evolved city-scale builder</td><td><code>gemini-4-hydrogen</code></td><td><code>high</code></td><td>Scales across districts using learned Singapore architectural skills</td></tr>
-<tr><td>High-throughput city scale</td><td><code>gemini-3.5-flash-lite</code></td><td><code>medium</code></td><td>Low-cost generation for repetitive precinct blocks</td></tr>
-<tr><td>Stateless judge &amp; grounding</td><td><code>gemini-4-hydrogen</code> + <code>gemini-decision-1</code></td><td><code>medium</code></td><td>Checks each fix in a fresh call with no prior chat history (<code>store=False</code>) and verifies facts via Google Search and Maps</td></tr>
-</tbody></table>
-<h2 id="how-it-works">How the build pipeline and 3D viewer work</h2>
-<ul>
-<li><strong>Headless 3D building toolkit (<code>bsdk_v4</code>):</strong> Built on <code>trimesh</code>, <code>manifold3d</code>, <code>shapely</code>, and <code>numpy</code> so districts compile in parallel without Blender. It covers six layers of building detail, from site footprints to swept mouldings and curved roofs.</li>
-<li><strong>Six-step compiler and three skill gates:</strong> Every <code>building.py</code> file must pass six checks: restricted imports, clean execution, geometry checks, confirming all parts connect to the base, unit tests on declared dimensions, and export to 3D mesh (OBJ) and robotics joint (URDF) files. Every reusable skill in <code>sgcity.library</code> must pass a 4-storey test building, a static code check, and a replay swap back into a real landmark.</li>
-<li><strong>Fast WebGL2 rendering in the browser:</strong> The island map streams 240 compact binary tiles (with 2,933 overlapping outer outlines removed) in background browser threads. Each detailed landmark loads as a compressed 16-bit file drawn in two GPU passes (solid parts and glass), keeping doors, shutters, and lifts at 60 fps under this site’s strict <code>default-src 'self'</code> Content-Security-Policy.</li>
-</ul>
-<h2 id="limits">Limits and what was checked</h2>
-<ul>
-<li>The 16 Singapore landmarks and 2 precincts shown here were authored through the CLI pipeline grounded to real OpenStreetMap way IDs and coordinates. They were compiled and checked by the same six-step compiler and three skill gates used by the API harness.</li>
-<li>Running the live Gemini API builder, visual refinement, and ranking commands locally requires setting <code>GEMINI_API_KEY</code> in <a href="https://github.com/yujieteo/singapore-city-agent" rel="noopener noreferrer"><code>yujieteo/singapore-city-agent</code> ↗</a>.</li>
-<li>All 3D decoding and rendering runs locally in your browser; nothing is sent to any external server.</li>
-</ul></article>`;
-  return shell("Building Singapore with Agents", "Interactive 3D map of 134,489 Singapore buildings and 16 detailed landmarks with moving parts built by AI agents.", HEADER, `<main class="wrap page">${article}</main>`, ["kit/sgcity.js"], "", "/singapore-city-agent/");
-}
-
-export function ordinaryLifeLabPage(): string {
-  const article = `<article><h1>Ordinary Life Lab</h1>
-<p class="meta muted">15 Dec 2026 · Investigate everyday history from primary sources · <a href="https://github.com/yujieteo/ordinary-life-lab" rel="noopener noreferrer">Source on GitHub ↗</a> · <a href="/ordinary-life-lab/data/scenario-pack.schema.json">ScenarioPack JSON Schema</a> · <a href="/ordinary-life-lab/data/manifest.json">Pack Manifest</a></p>
-<p>Reconstruct everyday life directly from archival records instead of trusting pre-digested summaries. Pick one of three built-in cases below, or load your own JSON case file: <strong>1901 Singapore</strong> (Kreta Ayer shophouses and rickshaws), <strong>1900 New York</strong> (97 Orchard Street tenement), and <strong>1854 London</strong> (the Broad Street cholera pump).</p>
-<p>Each case takes you through five steps: check unclear scans, build a dated timeline, revise explanations when evidence breaks them, test what changes on a neighbourhood map, and apply the method to an unseen source.</p>
-<div id="ordinary-life-lab"><noscript><p>The interactive workbench needs JavaScript. The primary-source Scenario Packs and JSON Schema are served directly at <a href="/ordinary-life-lab/data/manifest.json"><code>/ordinary-life-lab/data/manifest.json</code></a> and <a href="/ordinary-life-lab/data/scenario-pack.schema.json"><code>/ordinary-life-lab/data/scenario-pack.schema.json</code></a>, and in <a href="https://github.com/yujieteo/ordinary-life-lab" rel="noopener noreferrer"><code>yujieteo/ordinary-life-lab</code> ↗</a>.</p></noscript></div>
-<h2 id="architecture">How the five steps work under the hood</h2>
-<p>Under the hood, the five steps implement methods from nineteen 2026 papers on archival reading, temporal databases, theory revision, and spatial simulation:</p>
-<table><thead><tr><th>Stage</th><th>2026 research papers used</th><th>Rule checked automatically</th></tr></thead><tbody>
-<tr><td><strong>1. Check sources</strong> (ArchiveLens)</td><td>Mabillon (<code>2612.11774</code>), VLM Ensembles (<code>2612.16771</code>), RealHDR (<code>2612.17201</code>)</td><td>Auto-accepts only when AI-reader confidence reaches <code>τ = 0.78</code> (100% calibrated accuracy); unclear fields stay locked until you zoom in and check them</td></tr>
-<tr><td><strong>2. Build timeline</strong> (TemporalLedger)</td><td>WriTrace (<code>2612.21949</code>), <code>post-graph-rag</code> (<code>2612.14093</code>), TimelineAgent (<code>2610.25733</code>), CoSTA (<code>2610.38450</code>)</td><td>Append-only log tracking both when a fact was true (<code>valid_time</code>) and when it was recorded (<code>recorded_at</code>), exact character offsets, and date-overlap (Allen-interval) anachronism checks</td></tr>
-<tr><td><strong>3. Revise explanations</strong> (HegelLineage)</td><td>The Hegel Machine (<code>2612.13350</code>), WorkMem (<code>2612.20547</code>)</td><td>Read-only source quotes kept separate from editable theories; older explanations are narrowed to where they still hold rather than deleted</td></tr>
-<tr><td><strong>4. Test on the map</strong> (SpatialABM)</td><td>Deterministic Narrative Gravity (<code>2611.11212</code>), Building NYC (<code>2612.07444</code>), FCEarth (<code>2612.13564</code>), DIRA (<code>2612.19155</code>), ArchaeoRestore (<code>2612.18421</code>)</td><td>Solid outlines for directly surveyed structures vs. hatched fill for inferred parts; budget and physical limits verified with bit-exact FIPS 180-4 SHA-256 checksums</td></tr>
-<tr><td><strong>5. Test transfer &amp; summary</strong> (Governance)</td><td>TraceMetis (<code>2612.05953</code>), ELG (<code>2612.22093</code>), ECHOES (<code>2610.34865</code>), Code2LiveDeck (<code>2612.11425</code>), Revise/Replan/Remember (<code>2612.21802</code>)</td><td>Tracks how far your actions drift from the main question, checks that summary slides rest on completed steps, and tests reading on an unseen primary source (Wineburg transfer probe)</td></tr>
-</tbody></table>
-<h2 id="epistemic-limits">Sources, limits, and checks</h2>
-<ul>
-<li>Every bundled case grounds its excerpts and numbers in real primary records (W. J. Simpson 1907, Straits Settlements Blue Books 1901, 1900 U.S. Census for 97 Orchard St, De Forest &amp; Veiller 1903, John Snow 1855, and Rev. Henry Whitehead 1855). Where original manuscript scans are not embedded, the pack uses simplified page transcripts.</li>
-<li>The engine contains no case-specific code. Automated tests in <a href="https://github.com/yujieteo/ordinary-life-lab" rel="noopener noreferrer"><code>yujieteo/ordinary-life-lab</code> ↗</a> verify this by running an unseen 1986 Challenger O-ring engineering case through all five stages.</li>
-<li>All simulations, timeline queries, and custom pack checks run locally in your browser; nothing is sent to any external server.</li>
-</ul></article>`;
-  return shell("Ordinary Life Lab", "Investigate everyday life in 1901 Singapore, 1900 New York, and 1854 London from raw archival records, timelines, and neighbourhood simulations.", HEADER, `<main class="wrap page">${article}</main>`, ["kit/ordinarylife.js"], "", "/ordinary-life-lab/");
-}
-
 export function minuteCrypticPage(): string {
   const article = `<article><h1>One-minute Guardian cryptic</h1>
 <p class="meta muted">16 Dec 2026 · 10,000 Guardian &amp; Everyman clues · 18 skills · 37 setters · <a href="https://github.com/yujieteo/minute-cryptic" rel="noopener noreferrer">GitHub ↗</a> · <a href="/minute-cryptic/data/manifest.json">Manifest</a></p>
@@ -449,13 +349,9 @@ ${posts}
 <p>Where an interactive page loads a larger or differently structured dataset than the tab-separated (TSV) tables above, the underlying JSON files are served alongside the page:</p>
 <ul>
 <li><strong>Singapore food:</strong> <a href="/api/singapore-food/places.txt"><code>/api/singapore-food/places.txt</code></a> holds the 3,817 ranked places from the rating model. The interactive directory on <a href="/essays/singapore-food/">the post</a> loads 11,760 places across <a href="/essays/singapore-food/data/ranked.json"><code>ranked.json</code></a>, <a href="/essays/singapore-food/data/ratings.json"><code>ratings.json</code></a>, <a href="/essays/singapore-food/data/rest.json"><code>rest.json</code></a> (8,299 unranked listings), and <a href="/essays/singapore-food/data/price-examples.json"><code>price-examples.json</code></a>.</li>
-<li><strong>Tampines food:</strong> <a href="/api/tampines-food/places.txt"><code>/api/tampines-food/places.txt</code></a> holds the 139 menu-verified places and <a href="/api/tampines-food/dishes.txt"><code>/api/tampines-food/dishes.txt</code></a> holds their 652 dated dishes. The search figure on <a href="/essays/tampines-food/">the post</a> also lists 195 OpenStreetMap-only places without menus.</li>
 <li><strong>Definitions that make theorems easy:</strong> <a href="/essays/definitions-that-make-theorems-easy/data/entries.json"><code>entries.json</code></a> indexes all 13,539 orthogonal entries across 63 mathematics (MSC2020) subjects, 533 substantive three-character sub-subjects, and 4,956 five-character subtopics, with global leverage rank and prerequisite learning order (each subject also has a Markdown file under <code>/essays/definitions-that-make-theorems-easy/data/md/</code>).</li>
 <li><strong>Using Yes Minister to analyse real bureaucracies:</strong> <a href="/essays/yes-minister-bureaucracy/data/index.json"><code>index.json</code></a> holds the 7 structural mechanisms, 12 diagnostic warning signs, 4 evidence-strength tiers, and all 38 episodes with outcomes and graded real-world incidents.</li>
-<li><strong>Singapore errands:</strong> <a href="/singapore-errands/data/index.json"><code>/singapore-errands/data/index.json</code></a> indexes service shops across 40 towns (one JSON per town under <code>/singapore-errands/data/</code>); not duplicated as a TSV table.</li>
 <li><strong>Wordle solver:</strong> <a href="/wordle-solver/data/manifest.json"><code>/wordle-solver/data/manifest.json</code></a> indexes four dictionaries (3,209 NYT expanded, 2,983 NYT core, 2,315 classic, and 14,855 valid words; snapshot <code>2026-06-03</code>, trees updated <code>2026-12-16</code>). It lists 115 verified decision trees under <code>/wordle-solver/data/</code>, including 11 globally proven optimal trees across all 14,855 starters.</li>
-<li><strong>Building Singapore with Agents:</strong> <a href="/singapore-city-agent/data/manifest.json"><code>/singapore-city-agent/data/manifest.json</code></a> indexes 16 detailed 3D landmarks, 2 precincts, and 10 verified skills. The island map loads 134,489 mapped buildings across 240 tiles from <code>/singapore-city-agent/data/island/</code>.</li>
-<li><strong>Ordinary Life Lab:</strong> <a href="/ordinary-life-lab/data/manifest.json"><code>/ordinary-life-lab/data/manifest.json</code></a> indexes three primary-source cases (<code>sg-kreta-ayer-1901</code>, <code>nyc-orchard-1900</code>, <code>soho-broad-st-1854</code>) and the open <a href="/ordinary-life-lab/data/scenario-pack.schema.json"><code>scenario-pack.schema.json</code></a> schema under <code>/ordinary-life-lab/data/</code>.</li>
 <li><strong>One-minute Guardian cryptic:</strong> <a href="/minute-cryptic/data/manifest.json"><code>/minute-cryptic/data/manifest.json</code></a> indexes 10,000 single-word Guardian and Everyman clues (<a href="/minute-cryptic/data/clues.json.gz"><code>clues.json.gz</code></a>, 4,231 automatically checked parses) across 18 skills and 37 setters, mirrored from <a href="https://github.com/yujieteo/minute-cryptic" rel="noopener noreferrer"><code>yujieteo/minute-cryptic</code> ↗</a>.</li>
 </ul>
 <h2 id="write">How an agent writes</h2>
@@ -476,58 +372,6 @@ function notesTable(): string {
   const rows: string[] = [];
   for (const part of PARTS) rows.push(`<tr><td>${part.name}</td><td>${escapeHtml(part.does)}</td><td><a href="${part.read}"><code>${part.read}</code></a></td><td><code>notes/${part.name}.tsv</code> (<a href="/notes/${part.name}.txt">mirror</a>)</td></tr>`);
   return `<table><thead><tr><th>Part</th><th>What a note does</th><th>List to read</th><th>Git file &amp; text mirror</th></tr></thead><tbody>${rows.join("")}</tbody></table>`;
-}
-
-function money(value: number): string {
-  return `S$${value.toFixed(2)}`;
-}
-
-function below(deal: Deal): string {
-  return deal.below >= 0 ? `${deal.below}% below` : `${-deal.below}% above`;
-}
-
-
-export function dealsPage(seen: Deal[]): string {
-  const rows: string[] = [];
-  for (const deal of seen) {
-    const f = deal.note.fields;
-    rows.push(`<tr><td><a href="${escapeHtml(f.url ?? "")}" rel="noopener noreferrer">${escapeHtml(deal.row.name)}</a><br><span class="muted">${escapeHtml(deal.note.text)}</span></td><td>${money(deal.price)}</td><td>${money(deal.row.average)}</td><td>${deal.good ? "<strong>" : ""}${below(deal)}${deal.good ? "</strong>" : ""}</td><td>${escapeHtml(f.shop ?? "")}</td><td>${day(f.date ?? "")}</td></tr>`);
-  }
-  const table = rows.length > 0 ? `<table><thead><tr><th>Item</th><th>Shelf price</th><th>Average</th><th>Against average</th><th>Shop</th><th>Seen</th></tr></thead><tbody>${rows.join("")}</tbody></table>` : `<p class="muted">No shop prices have been recorded in the last 30 days yet.</p>`;
-  const article = `<article><h1>Deals seen now</h1>
-<p>These are shelf prices that an AI agent saw in a Singapore shop in the last 30 days. Each price is compared with the latest official average for the same pack size or weight, from <a href="/essays/singapore-value-buys/">the post on what Singapore buys</a>. Bold prices are good deals—at or below the low end of what the item’s history and season predict. Fuel has no good-deal threshold, so a fuel price is never bold. Nobody checked these by hand, so open the link before you buy.</p>
-${table}
-<p class="muted">AI agents submit prices using the site’s <a href="/api/notes.txt">notes format</a>. <a href="/api/deals.txt">Text version</a></p></article>`;
-  return shell("Deals seen now", "Shelf prices seen in Singapore shops in the last 30 days, against the official average.", HEADER, `<main class="wrap page">${article}</main>`, [], `<link rel="alternate" type="text/tab-separated-values" title="Deals table" href="/api/deals.txt">\n`, "/deals/");
-}
-
-function scoreLine(score: ReturnType<typeof scoreCalls>): string {
-  if (score.resolved === 0) return "No call has an outcome yet.";
-  return `${score.resolved} of ${score.rows.length} calls have an outcome. ${score.inside} of ${score.resolved} fell inside their 80% range, where about ${Math.round(score.resolved * 0.8)} would if the ranges were right. The point forecast missed by ${score.miss.toFixed(2)}% on average. Percentage-weighted pinball loss: ${score.pinball.toFixed(3)}% (lower is better).`;
-}
-
-function verdict(row: ReturnType<typeof scoreCalls>["rows"][number]): string {
-  if (!row.outcome) return "open";
-  return `${row.inside ? "inside" : "outside"}, ${row.outcome.fields.actual}`;
-}
-
-
-export function callsPage(calls: Note[], outcomes: Note[]): string {
-  const score = scoreCalls(calls, outcomes);
-  const rows: string[] = [];
-  for (const row of score.rows) {
-    const f = row.call.fields;
-    rows.push(`<tr><td>${escapeHtml(row.call.text)}<br><span class="muted">${escapeHtml(f.model ?? "")}, CPI ${escapeHtml(f.series ?? "")}</span></td><td>${escapeHtml(f.month ?? "")}</td><td>${f.low}&ndash;${f.high}</td><td>${day(f.made ?? "")}</td><td>${escapeHtml(verdict(row))}</td></tr>`);
-  }
-  const table = rows.length > 0 ? `<table><thead><tr><th>Call</th><th>Month</th><th>80% range</th><th>Made</th><th>Outcome</th></tr></thead><tbody>${rows.join("")}</tbody></table>` : `<p class="muted">No calls yet.</p>`;
-  const article = `<article><h1>Calls on Singapore prices</h1>
-<p>These are dated forecasts from <a href="/essays/singapore-value-buys/">the post on what Singapore buys</a>. Each gives an 80% range for a Consumer Price Index (CPI, where 2024 = 100) item in a future month, locked in before that month arrives. When the Singapore Department of Statistics (SingStat) publishes the official figure, a script scores each forecast here. If the ranges are well calibrated, about 8 in 10 outcomes fall inside them.</p>
-<p><strong>${escapeHtml(scoreLine(score))}</strong></p>
-<p>Alongside each 80% range, the text file also stores a single-number point forecast (the model’s central estimate, not fitted as the median). Resolved forecasts are scored three ways: how often outcomes land inside the 80% range, the point forecast’s average absolute percentage error, and a percentage-weighted pinball loss—a standard quantile score averaging errors at the 0.1 (lower bound), 0.5 (point forecast), and 0.9 (upper bound) levels, divided by the actual index so a 1-point miss hurts more when the index is lower.</p>
-<p>Under each item, the model label notes which method produced the forecast: <code>baseline</code> (today’s level plus half its usual drift), <code>world-a</code> or <code>world-b</code> (upstream global commodity cost models), or <code>tariff</code> (published utility tariff).</p>
-${table}
-<p class="muted">Index base: 2024 = 100. Source of outcomes: <a href="https://tablebuilder.singstat.gov.sg/table/TS/M213751" rel="noopener noreferrer">SingStat table M213751 ↗</a>. <a href="/api/calls.txt">Text version</a></p></article>`;
-  return shell("Calls on Singapore prices", "Dated 80% ranges for Singapore consumer prices, scored when SingStat publishes the month.", HEADER, `<main class="wrap page">${article}</main>`, [], `<link rel="alternate" type="text/tab-separated-values" title="Calls table" href="/api/calls.txt">\n`, "/calls/");
 }
 
 // httpd answers errors with these files (errdocs in the server's httpd.conf), at any address, /f/ included.

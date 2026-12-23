@@ -14,12 +14,8 @@ interface RouteCheck {
 
 const ROUTES: readonly RouteCheck[] = [
   { path: "/", selector: "main#main ol.featured li", minTextOrChildren: true },
-  { path: "/speed-read/", selector: "#reader form, #reader input, #reader button", minTextOrChildren: true },
   { path: "/wordle-solver/", selector: "#wordle-solver button, #wordle-solver input", minTextOrChildren: true },
-  { path: "/singapore-city-agent/", selector: "#sg-city-agent canvas, #sg-city-agent button", minTextOrChildren: true },
-  { path: "/ordinary-life-lab/", selector: "#ordinary-life-lab button, #ordinary-life-lab select", minTextOrChildren: true },
   { path: "/minute-cryptic/", selector: "#minute-cryptic button, #minute-cryptic input", minTextOrChildren: true },
-  { path: "/hanabi/", selector: "body", minTextOrChildren: true },
   { path: "/essays/singapore-food/", selector: 'figure[data-kind="sgfood"] select, figure[data-kind="sgfood"] input', minTextOrChildren: true },
 ];
 

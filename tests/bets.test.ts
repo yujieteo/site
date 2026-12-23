@@ -93,7 +93,7 @@ test("forecasts.tsv archive requirement agrees between loadNotes, checkBets and 
     const loaded = loadNotes(notesDir, outDir);
     const forecasts = loaded.forecasts ?? [];
     checkBets(forecasts);
-    const betsTable = tables({ calls: [], outcomes: [], seen: [], bets: scoreBets(forecasts) }).find((t) => t.name === "bets");
+    const betsTable = tables({ bets: scoreBets(forecasts) }).find((t) => t.name === "bets");
     expect(betsTable).toBeDefined();
     expect(tableTsv(betsTable!)).toContain("https://web.archive.org/web/20250101000000/https://example.com/1");
   } finally {
