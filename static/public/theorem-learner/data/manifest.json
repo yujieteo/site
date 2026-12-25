@@ -6,21 +6,21 @@
   "evidenceCutoff": "2026-10-04",
   "meta": {
     "path": "/theorem-learner/data/meta.json",
-    "bytes": 22668,
-    "sha256": "24604a9a796e3710a80d6a5a567ad89d2c0e05212dcfb17a4ae1b32569038c8d"
+    "bytes": 22667,
+    "sha256": "c48c6d538145c9be6e805f87190827dfef33950458b22b1b8e8fef5801f667e2"
   },
   "packs": {
     "core": {
       "path": "/theorem-learner/data/core.json.gz",
-      "bytes": 5964986,
-      "sha256": "450cb2b64735639f12a4eec6c5b39a94b9311d6953b29470ad004b4871cf86a5"
+      "bytes": 5964383,
+      "sha256": "882ed5f44fb67893fcb3a5300488618bc113ecf465ebe0d499a7e187cd68a77e"
     }
   },
   "counts": {
     "theorems": 2056,
     "theoremsWithProofs": 2055,
     "proofs": 2203,
-    "steps": 10727,
+    "steps": 10719,
     "concepts": 11949
   }
 }
