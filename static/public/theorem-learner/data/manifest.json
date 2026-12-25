@@ -12,8 +12,8 @@
   "packs": {
     "core": {
       "path": "/theorem-learner/data/core.json.gz",
-      "bytes": 5963441,
-      "sha256": "0bceb0bf802af50fd8fd249f0344b810807854a370a9637af2b8783bfe1b5cbc"
+      "bytes": 5964986,
+      "sha256": "450cb2b64735639f12a4eec6c5b39a94b9311d6953b29470ad004b4871cf86a5"
     }
   },
   "counts": {
