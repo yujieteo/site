@@ -108,6 +108,8 @@ test("homepage cards, interactive tool leads, spelling, and manifest counts upho
     const toolPages = [
       "wordle-solver/index.html",
       "minute-cryptic/index.html",
+      "theorem-explorer/index.html",
+      "theorem-learner/index.html",
     ];
     for (const rel of toolPages) {
       const html = readFileSync(join(out, rel), "utf8");
@@ -182,4 +184,4 @@ test("homepage cards, interactive tool leads, spelling, and manifest counts upho
   } finally {
     rmSync(out, { recursive: true, force: true });
   }
-}, 30_000);
+}, 60_000);

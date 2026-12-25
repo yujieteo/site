@@ -1,0 +1,26 @@
+{
+  "app": "theorem-learner",
+  "schema": "te-learning/1",
+  "snapshot": "tl-2026-10-4302fd26",
+  "generatedAt": "2026-10-04",
+  "evidenceCutoff": "2026-10-04",
+  "meta": {
+    "path": "/theorem-learner/data/meta.json",
+    "bytes": 22668,
+    "sha256": "24604a9a796e3710a80d6a5a567ad89d2c0e05212dcfb17a4ae1b32569038c8d"
+  },
+  "packs": {
+    "core": {
+      "path": "/theorem-learner/data/core.json.gz",
+      "bytes": 5960274,
+      "sha256": "71d3b72eb03ba00b99a09d1b9534b9b21ebbfb29c1110c65e75074bd45eab148"
+    }
+  },
+  "counts": {
+    "theorems": 2056,
+    "theoremsWithProofs": 2055,
+    "proofs": 2203,
+    "steps": 10727,
+    "concepts": 11949
+  }
+}

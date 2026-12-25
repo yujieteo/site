@@ -1,0 +1,39 @@
+{
+  "app": "theorem-explorer",
+  "schema": "te-schema/1",
+  "snapshot": "te-2026-10-f6c5a5f9",
+  "generatedAt": "2026-10-04",
+  "evidenceCutoff": "2026-10-04",
+  "meta": {
+    "path": "/theorem-explorer/data/meta.json",
+    "bytes": 36919,
+    "sha256": "a4df678ed4f722aafef43801ecd57a549272e3c8c1c3880623d80e9b2b2c785d"
+  },
+  "packs": {
+    "core": {
+      "path": "/theorem-explorer/data/core.json.gz",
+      "bytes": 330787,
+      "sha256": "e47d8ac68c4bc9a804bdcdacd7917eaa3c4d862195f9ccdc0d521b4513e4c8e2"
+    },
+    "detail": {
+      "path": "/theorem-explorer/data/detail.json.gz",
+      "bytes": 1741154,
+      "sha256": "98498e726dba70f9111fe30bbd6f9113332aea726235e34d935fc82e091e0a08"
+    },
+    "concepts": {
+      "path": "/theorem-explorer/data/concepts.json.gz",
+      "bytes": 1634518,
+      "sha256": "425a7e36ef476404984e7768a8882baafffd388f6ab55bfa401f9e47fbce7b1c"
+    },
+    "popularity": {
+      "path": "/theorem-explorer/data/popularity.json.gz",
+      "bytes": 2216016,
+      "sha256": "58d855fdc66a609bbe91cfc1c7333d842947d50d8d87a56fd95632f690585793"
+    }
+  },
+  "counts": {
+    "records": 3103,
+    "scored": 2740,
+    "concepts": 11913
+  }
+}

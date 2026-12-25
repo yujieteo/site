@@ -71,6 +71,8 @@ function collectRoutes(out: string): RouteBaseline {
     "/minute-cryptic/",
     "/robots.txt",
     "/sitemap.xml",
+    "/theorem-explorer/",
+    "/theorem-learner/",
     "/wordle-solver/",
   ].filter((route) => existsSync(routeToFile(out, route))).sort();
 

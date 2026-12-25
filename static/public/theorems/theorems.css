@@ -1,0 +1,605 @@
+/* Shared styles for Theorem Explorer and Theorem Learner on teoyujie.org.
+   Loaded after /style.css (which includes kowalski.css). Light only, Kowalski interaction rules. */
+
+:root {
+  --accent: var(--blue);
+  --faint: var(--underline-hover);
+  --surface: var(--hover);
+  --border: var(--line);
+  --control: var(--underline-hover);
+  --grid: var(--line);
+  --axis: var(--underline-hover);
+  --focus: var(--accent);
+  --c1: #0d74ce;
+  --c2: #cc4e00;
+  --c3: #953ea3;
+  --c4: #2a7e3b;
+  --hl: #ce2c31;
+  --ok: #2a7e3b;
+  --warn: #ab6400;
+  --bad: #ce2c31;
+  --thm-shadow: color-mix(in srgb, var(--ink) 16%, transparent);
+  --math: "Cambria Math", "STIX Two Math", "Latin Modern Math", Cambria, "Times New Roman", serif;
+  --text-xs: 0.75rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.5rem;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --frame: #fff;
+  --frame-line: inset 0 0 0 1px rgba(0, 0, 0, 0.08);
+  --caption: var(--muted);
+  --z-content: 0;
+  --z-raised: 1;
+  --z-float: 2;
+  --z-sheet: 3;
+  --z-dialog: 4;
+  --shadow-float: 0 4px 18px var(--thm-shadow);
+  --shadow-sheet: 0 8px 28px var(--thm-shadow);
+  --glass: color-mix(in srgb, var(--bg) 86%, transparent);
+}
+
+html:has(.theorem-app) { scroll-padding-bottom: calc(6.5rem + env(safe-area-inset-bottom)); }
+body:has(.theorem-app) footer.wrap { padding-bottom: calc(6.5rem + env(safe-area-inset-bottom)); }
+
+.theorem-app .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.theorem-app .eyebrow { display: flex; flex-wrap: wrap; gap: var(--space-1) 0.9rem; margin: 0 0 var(--space-2); color: var(--muted); font-size: var(--small); font-weight: 500; }
+.theorem-app .scroll-box svg, .theorem-app .tree-scroll svg { margin-inline: 0; max-width: none; }
+.theorem-app h2 { position: relative; margin: 36px 0 16px; font-weight: 550; }
+.theorem-app h3 { margin: 28px 0 12px; font-weight: 550; }
+.theorem-app h4 { margin: var(--space-3) 0 var(--space-1); font-weight: 500; }
+.theorem-app .anchor { position: absolute; right: 100%; padding-right: 0.4em; color: var(--muted); text-decoration: none; opacity: 0; }
+@media (hover: hover) and (pointer: fine) { .theorem-app h2:hover .anchor { opacity: 1; } }
+@media (max-width: 40rem) { .theorem-app .anchor { display: none; } }
+
+.theorem-app p { margin: 0 0 16px; text-wrap: pretty; }
+.theorem-app .note { margin: var(--space-1) 0 var(--space-2); color: var(--muted); font-size: var(--small); text-align: left; }
+.theorem-app .label { color: var(--muted); font-size: var(--small); font-weight: 500; }
+.theorem-app .num, .theorem-app output, .theorem-app input[type="number"] { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.theorem-app table { margin: 0; font-variant-numeric: tabular-nums; }
+.theorem-app table.virtual-table { display: table; }
+
+.theorem-app .card {
+  min-width: 0;
+  margin: 24px 0;
+  padding: 16px;
+  border-radius: 12px;
+  background: var(--frame);
+  box-shadow: var(--frame-line);
+}
+.theorem-app .card .card { margin: 16px 0; }
+.theorem-app .card > :first-child { margin-top: 0; }
+.theorem-app .card > :last-child, .theorem-app .card > details:last-child > :last-child { margin-bottom: 0; }
+@media (max-width: 640px) {
+  .theorem-app .card:not(.card .card) {
+    margin-left: calc(-1 * var(--gutter));
+    margin-right: calc(-1 * var(--gutter));
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    border-radius: 0;
+    box-shadow: none;
+  }
+}
+
+.theorem-app figure { margin: 24px 0; }
+.theorem-app figure.inset { margin: 0 0 var(--space-4); }
+.theorem-app figure > .card { margin: 0; }
+.theorem-app .card + figcaption { margin: 12px 0 0; color: var(--caption); font-size: 12px; text-align: center; }
+.theorem-app pre { overflow: auto; margin: 0 0 20px; padding: 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg); font: 12px/1.6 var(--mono); }
+.theorem-app :not(pre) > code { padding: 1px 4px; border: 1px solid var(--line); border-radius: 6px; background: var(--chip); font: 0.8125em var(--mono); }
+.theorem-app blockquote { margin: 0 0 16px; padding: 4px 0 4px 14px; border-left: 2px solid var(--line); font-size: inherit; font-weight: 400; line-height: var(--leading-prose); }
+.theorem-app .inset { padding: var(--space-3); border-radius: var(--radius); background: var(--surface); }
+.theorem-app .callout { padding: 12px 16px; border-radius: 12px; background: var(--chip); }
+
+.theorem-app button, .theorem-app input, .theorem-app select, .theorem-app textarea { font: inherit; color: inherit; letter-spacing: inherit; }
+.theorem-app .button { display: inline-flex; align-items: center; justify-content: center; gap: 0.35rem; }
+.theorem-app label.button { -webkit-user-select: none; user-select: none; touch-action: manipulation; }
+.theorem-app input:not([type="range"]):not([type="checkbox"]):not([type="radio"]),
+.theorem-app select,
+.theorem-app textarea {
+  min-height: 2.25rem;
+  max-width: 100%;
+  padding: 0.35rem 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg);
+}
+.theorem-app input:disabled, .theorem-app select:disabled { background: var(--surface); color: var(--muted); }
+.theorem-app input[type="range"], .theorem-app input[type="checkbox"], .theorem-app input[type="radio"] { accent-color: var(--ink); }
+.theorem-app .seg { display: inline-flex; gap: var(--space-1); }
+@media (pointer: coarse) { .theorem-app input, .theorem-app select, .theorem-app textarea { font-size: 16px; } }
+@media (hover: hover) and (pointer: fine) {
+  .theorem-app input:not([type="range"]):not([type="checkbox"]):not([type="radio"]):hover,
+  .theorem-app select:hover { border-color: var(--control); }
+}
+
+.theorem-app svg [role="button"] { transform-box: fill-box; transform-origin: center; }
+.theorem-app button.link::after, .theorem-app button.cw::after { content: none; }
+.theorem-app button.link, .theorem-app button.cw { -webkit-user-select: text; user-select: text; }
+.theorem-app button.link { text-decoration: underline 0.08em var(--underline); text-underline-position: from-font; }
+.theorem-app button.link:active { transform: none; }
+@media (hover: hover) and (pointer: fine) { .theorem-app button.link:hover { text-decoration-color: var(--underline-hover); } }
+@media (pointer: coarse), (max-width: 40rem) {
+  .theorem-app .button, .theorem-app select,
+  .theorem-app input:not([type="range"]):not([type="checkbox"]):not([type="radio"]) { min-height: var(--tap); }
+  .theorem-app input[type="range"] { height: var(--tap); }
+  .theorem-app summary { display: flex; align-items: center; min-height: var(--tap); }
+  .theorem-app input[type="checkbox"], .theorem-app input[type="radio"] { width: 1.5rem; height: 1.5rem; }
+  .theorem-app button.chip, .theorem-app button.chip-btn, .theorem-app button.sort { min-height: var(--tap); min-width: var(--tap); }
+}
+
+.theorem-app .chart { display: block; width: 100%; height: auto; overflow: visible; }
+.theorem-app .chart text { fill: var(--muted); font: 0.75rem var(--sans); }
+.theorem-app .chart .tick text { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.theorem-app .chart .axis-title { font-weight: 500; }
+.theorem-app .chart .direct-label { fill: var(--ink); }
+.theorem-app .chart .grid line { stroke: var(--grid); stroke-width: 1; }
+.theorem-app .chart .axis line, .theorem-app .chart .axis path, .theorem-app .chart .zero { stroke: var(--axis); stroke-width: 1; fill: none; }
+.theorem-app .chart .ref { stroke: var(--muted); stroke-width: 1; stroke-dasharray: 4 3; fill: none; }
+.theorem-app .chart .series { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.theorem-app .chart .context { stroke: var(--faint); fill: var(--faint); }
+.theorem-app .chart .hl { stroke: var(--hl); fill: var(--hl); }
+
+/* Floating view switcher */
+.theorem-app nav.tabs {
+  position: fixed;
+  z-index: var(--z-float);
+  left: 50%;
+  bottom: max(var(--space-3), env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  display: flex;
+  flex-wrap: nowrap;
+  gap: var(--space-1);
+  width: max-content;
+  max-width: calc(100% - 2 * var(--space-3) - env(safe-area-inset-left) - env(safe-area-inset-right));
+  margin: 0;
+  padding: var(--space-1);
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  border: 1px solid var(--border);
+  border-radius: calc(var(--radius) + var(--space-1));
+  background: var(--glass);
+  -webkit-backdrop-filter: blur(14px) saturate(1.2);
+  backdrop-filter: blur(14px) saturate(1.2);
+  box-shadow: var(--shadow-float);
+}
+.theorem-app nav.tabs::-webkit-scrollbar { display: none; }
+.theorem-app nav.tabs .button { flex: none; min-height: var(--tap); }
+
+.theorem-app .undo {
+  position: fixed;
+  z-index: var(--z-float);
+  left: 50%;
+  bottom: calc(max(var(--space-3), env(safe-area-inset-bottom)) + var(--tap) + var(--space-6));
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  width: max-content;
+  max-width: calc(100% - 2 * var(--space-3));
+  padding: var(--space-2) var(--space-2) var(--space-2) var(--space-4);
+  border: 1px solid var(--gray4);
+  border-radius: 8px;
+  background: var(--frame);
+  color: var(--ink);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-size: 13px;
+}
+.theorem-app .undo[hidden] { display: none; }
+.theorem-app .undo .button { min-height: var(--tap); }
+
+.theorem-app details.tools { margin-top: 48px; }
+.theorem-app details.tools > summary { cursor: pointer; color: var(--muted); font-size: var(--small); min-height: var(--tap); display: flex; align-items: center; }
+.theorem-app .toolbar { display: flex; flex-wrap: wrap; gap: var(--space-2); margin: var(--space-2) 0 0; }
+.theorem-app label.button:focus-within { outline: 2px solid var(--focus); outline-offset: 3px; }
+.theorem-app .notice:empty, .theorem-app .export-status:empty { display: none; }
+.theorem-app .notice { margin: 0 0 var(--space-4); }
+.theorem-app .lab > * { min-width: 0; }
+.theorem-app .field { display: grid; gap: var(--space-1); margin: 0 0 var(--space-4); }
+.theorem-app .field input[type="range"] { width: 100%; }
+.theorem-app .readout { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: var(--space-1) var(--space-3); margin: 0; }
+.theorem-app .readout dt { color: var(--muted); font-size: var(--small); }
+.theorem-app .readout dd { margin: 0; font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.theorem-app .formula { overflow-x: auto; font-family: var(--math); }
+.theorem-app .thm-math-display { display: block; overflow-x: auto; margin: 0.75rem 0; }
+
+.theorem-app .palette {
+  width: min(100% - 2rem, 32rem);
+  padding: var(--space-4);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--frame);
+  color: var(--ink);
+  box-shadow: var(--shadow-sheet);
+}
+.theorem-app .palette::backdrop { background: rgb(0 0 0 / 0.3); }
+.theorem-app .palette input { width: 100%; }
+.theorem-app .palette ul { margin: var(--space-3) 0 0; padding: 0; list-style: none; }
+.theorem-app .palette li .button { width: 100%; justify-content: flex-start; }
+
+.theorem-app details.intro { margin: 0 0 var(--space-3); }
+.theorem-app details.intro > summary { display: flex; align-items: center; min-height: var(--tap); color: var(--muted); font-size: var(--small); cursor: pointer; }
+.theorem-app details.intro .lede { margin-top: var(--space-2); }
+.theorem-app .examples { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: thin; padding-bottom: var(--space-1); }
+.theorem-app .examples > * { flex: none; }
+
+@media print { :root .no-print, .theorem-app nav.tabs, .theorem-app .undo { display: none; } }
+
+/*
+Temml.woff2 is a clone of KaTeX_Script-Regular, except that the code points
+have been changed from ASCII to Unicode Mathematical Alphanumeric Symbols Script capitals,
+Unicode range 1D49C to 1D4B5.
+*/
+
+@font-face {
+  font-family: 'Temml';
+  src: url('Temml.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+}
+
+math {
+  font-family: "Cambria Math", 'STIXTwoMath-Regular', 'NotoSansMath-Regular', math;
+  font-style: normal;
+  font-weight: normal;
+  line-height: normal;
+  font-size-adjust: none;
+  text-indent: 0;
+  text-transform: none;
+  letter-spacing: normal;
+  word-wrap: normal;
+  direction: ltr;
+  /* Prevent Firefox from omitting the dot on i or j. */
+  font-feature-settings: "dtls" off;
+}
+
+math * {
+  border-color: currentColor;
+}
+
+/* display: block is necessary in Firefox and Safari.
+ * Not in Chromium, which recognizes display: "block math" written inline. */
+ math.tml-display {
+  display: block;
+  width: 100%;
+}
+
+*.mathcal {
+  /* NotoSans */
+  font-feature-settings: 'ss01';
+}
+
+math .mathscr {
+  font-family: "Temml";
+}
+
+mo.tml-prime {
+  font-family: Temml;
+}
+
+/* Cramped superscripts in WebKit */
+mfrac > :nth-child(2),
+msqrt,
+mover > :first-child {
+  math-shift: compact
+}
+
+.menclose {
+  display: inline-block;
+  position: relative;
+  padding: 0.5ex 0ex;
+}
+.tml-cancelto {
+  display: inline-block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 0.5ex 0ex;
+  background-color: currentColor;
+  /* Use the SVG as an alpha mask (painted by background-color) */
+  -webkit-mask-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg'><defs><marker id='a' markerHeight='5' markerUnits='strokeWidth' markerWidth='7' orient='auto' refX='7' refY='2.5'><path fill='black' d='m0 0 7 2.5L0 5z'/></marker></defs><line x2='100%25' y1='100%25' stroke='black' stroke-width='.06em' marker-end='url(%23a)' vector-effect='non-scaling-stroke'/></svg>");
+          mask-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg'><defs><marker id='a' markerHeight='5' markerUnits='strokeWidth' markerWidth='7' orient='auto' refX='7' refY='2.5'><path fill='black' d='m0 0 7 2.5L0 5z'/></marker></defs><line x2='100%25' y1='100%25' stroke='black' stroke-width='.06em' marker-end='url(%23a)' vector-effect='non-scaling-stroke'/></svg>");
+  -webkit-mask-repeat: no-repeat;
+          mask-repeat: no-repeat;
+  -webkit-mask-size: 100% 100%;
+          mask-size: 100% 100%;
+  -webkit-mask-position: 0 0;
+          mask-position: 0 0;
+}
+
+@supports (-moz-appearance: none) {
+  /* \vec w/o italic correction for Firefox */
+  .tml-vec {
+    transform: scale(0.75)
+  }
+  /* Fix \cancelto in Firefox */
+  .ff-narrow {
+    width: 0em;
+  }
+  .ff-nudge-left {
+    margin-left: -0.2em;
+  }
+  /* Squash hidden mrows in \bordermatrix. Messes with centering, but necessary to squash. */
+  .ff-squash mtd {
+    display: block;
+    height: 0;
+  }
+}
+
+@supports (not (-moz-appearance: none)) {
+  /* Chromium and WebKit */
+  /* prime vertical alignment */
+  mo.tml-prime {
+    font-family: Temml;
+  }
+  /* Italic correction on superscripts */
+  .tml-sml-pad {
+    padding-left: 0.05em;
+  }
+  .tml-med-pad {
+    padding-left: 0.10em;
+  }
+  .tml-lrg-pad {
+    padding-left: 0.15em;
+  }
+}
+
+@supports (-webkit-backdrop-filter: blur(1px)) {
+  /* WebKit vertical & italic correction on accents */
+  .wbk-acc {
+    /* lower by x-height distance */
+    transform: translate(0em, 0.431em);
+  }
+  .wbk-sml {
+    transform: translate(0.07em, 0);
+  }
+  .wbk-sml-acc {
+    transform: translate(0.07em, 0.431em);
+  }
+  .wbk-sml-vec {
+    transform: scale(0.75) translate(0.07em, 0);
+  }
+  .wbk-med {
+    transform: translate(0.14em, 0);
+  }
+  .wbk-med-acc {
+    transform: translate(0.14em, 0.431em);
+  }
+  .wbk-med-vec {
+    transform: scale(0.75) translate(0.14em, 0);
+  }
+  .wbk-lrg {
+    transform: translate(0.21em, 0);
+  }
+  .wbk-lrg-acc {
+    transform: translate(0.21em, 0.431em);
+  }
+  .wbk-lrg-vec {
+    transform: scale(0.75) translate(0.21em, 0);
+  }
+}
+
+/* \cancel & \phase use background images. Get them to print. */
+menclose {
+  -webkit-print-color-adjust: exact;  /* Chrome & Edge */
+          print-color-adjust: exact;
+}
+
+/* Array cell justification in Firefox & WebKit */
+.tml-right {
+  text-align: right;
+}
+.tml-left {
+  text-align: left;
+}
+
+/* For CD labels that grow to the left in Firefox and WebKit */
+.tml-shift-left { margin-left:-200% }
+
+/* Styles for Chromium only */
+@supports (not (-webkit-backdrop-filter: blur(1px))) and (not (-moz-appearance: none)) {
+  /* Italic correction on accents */
+  .chr-sml {
+    transform: translate(0.07em, 0)
+  }
+  .chr-sml-vec {
+    transform: scale(0.75) translate(0.07em, 0)
+  }
+  .chr-med {
+    transform: translate(0.14em, 0)
+  }
+  .chr-med-vec {
+    transform: scale(0.75) translate(0.14em, 0)
+  }
+  .chr-lrg {
+    transform: translate(0.21em, 0)
+  }
+  .chr-lrg-vec {
+    transform: scale(0.75) translate(0.21em, 0)
+  }
+
+  /* For CD labels that grow to the left */
+  .tml-shift-left { margin-left:-100% }
+
+  /* MathML Core & Chromium do not support the MathML 3.0 element <menclose> attributes. */
+  /* So use styles. */
+  menclose {
+    position: relative;
+    padding: 0.5ex 0ex;
+  }
+  
+    .tml-overline {
+    padding: 0.1em 0 0 0;
+    border-top: 0.065em solid;
+  }
+
+  .tml-underline {
+    padding: 0 0 0.1em 0;
+    border-bottom: 0.065em solid;
+  }
+
+  .tml-cancel {
+    display: inline-block;
+    position: absolute;
+    left: 0.5px;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    background-color: currentColor;
+  }
+  .upstrike {
+    clip-path: polygon(0.05em 100%, 0em calc(100% - 0.05em), calc(100% - 0.05em) 0em, 100% 0.05em);
+  }
+  .downstrike {
+    clip-path: polygon(0em 0.05em, 0.05em 0em, 100% calc(100% - 0.05em), calc(100% - 0.05em) 100%);
+  }
+  .sout {
+    clip-path: polygon(0em calc(55% + 0.0333em), 0em calc(55% - 0.0333em), 100% calc(55% - 0.0333em), 100% calc(55% + 0.0333em));
+  }
+  .tml-xcancel {
+    clip-path: polygon(0.05em 0em, 0em 0.05em, calc(50% - 0.05em) 50%, 0em calc(100% - 0.05em), 0.05em 100%, 50% calc(50% + 0.05em), calc(100% - 0.05em) 100%, 100% calc(100% - 0.05em), calc(50% + 0.05em) 50%, 100% 0.05em, calc(100% - 0.05em) 0%, 50% calc(50% - 0.05em));
+  }
+
+  .longdiv-top {
+    border-top: 0.067em solid;
+    padding: 0.1em 0.2em 0.2em 0.433em;
+  }
+  .longdiv-arc {
+    position: absolute;
+    top: 0;
+    bottom: 0.1em;
+    left: -0.4em;
+    width: 0.7em;
+    border: 0.067em solid;
+    transform: translateY(-0.067em);
+    border-radius: 70%;
+    clip-path: inset(0 0 0 0.4em);
+    box-sizing: border-box;}
+    .menclose {display: inline-block;
+    text-align: left;
+    position: relative;
+  }
+  
+  .phasor-bottom {
+    border-bottom: 0.067em solid;
+    padding: 0.2em 0.2em 0.1em 0.6em;
+  }
+  .phasor-angle {
+    display: inline-block;
+    position: absolute;
+    left: 0.5px;
+    bottom: -0.04em;
+    height: 100%;
+    aspect-ratio: 0.5;
+    background-color: currentColor;
+    clip-path: polygon(0.05em 100%, 0em calc(100% - 0.05em), calc(100% - 0.05em) 0em, 100% 0.05em);
+  }
+
+  .tml-fbox {
+    padding: 3pt;
+    border: 1px solid;
+  }
+
+  .circle-pad {
+    padding: 0.267em;
+  }
+  .textcircle {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    border: 0.067em solid;
+    border-radius: 50%;
+   }
+
+   .actuarial {
+    padding: 0.03889em 0.03889em 0 0.03889em;
+    border-width: 0.08em 0.08em 0em 0em;
+    border-style: solid;
+    margin-right: 0.03889em;
+   }
+
+   /* Stretch \widetilde */
+  .tml-tilde-2 {
+    transform: scale(2.0, 1.1)
+  }
+  .tml-tilde-3 {
+    transform: scale(3.0, 1.1)
+  }
+  .tml-tilde-4 {
+    transform: scale(4.0, 1.1)
+  }
+  /* Stretch \widehat */
+  .tml-hat-1 {
+    transform: scale(1.9, 1.0)
+  }
+  .tml-hat-2 {
+    transform: scale(3.9, 1.0)
+  }
+  .tml-hat-3 {
+    transform: scale(5.8, 1.0)
+  }
+  .tml-hat-4 {
+    transform: scale(7.8, 1.0)
+  }
+  
+  /* set array cell justification */
+  .tml-right {
+    text-align: -webkit-right;
+  }
+  .tml-left {
+    text-align: -webkit-left;
+  }
+}
+
+.special-fraction {
+  font-family: 'STIX TWO', 'Times New Roman', Times, Tinos, serif;
+}
+
+/* flex-wrap for line-breaking in Chromium */
+math {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+}
+math > mrow {
+  padding: 0.5ex 0ex;
+}
+
+/* Default mtd top padding is 0.5ex per MathML-Core and user-agent CSS */
+/* We adjust for jot and small */
+mtable.tml-jot > mtr > mtd {
+  padding-top: 0.7ex;
+  padding-bottom: 0.7ex;
+}
+mtable.tml-small mtd {
+  padding-top: 0.35ex;
+  padding-bottom: 0.35ex;
+}
+
+/* Firefox */
+@-moz-document url-prefix() {
+  /* Avoid flex-wrap */
+  math { display: inline; }
+  math > mrow { padding: 0 }
+  /* Adjust Firefox spacing between array rows */
+  mtd, mtable.tml-small mtd { padding-top: 0; padding-bottom: 0; }
+  mtable.tml-jot > mtr > mtd { padding-top: 0.2ex; padding-bottom: 0.2ex; }
+}
+
+/* AMS environment auto-numbering via CSS counter. */
+.tml-eqn::before {
+  counter-increment: tmlEqnNo;
+  content: "(" counter(tmlEqnNo) ")";
+}
+
+body {
+  counter-reset: tmlEqnNo;
+}

@@ -1,7 +1,7 @@
 import { relative, resolve, sep } from "node:path";
 import { cpSync, existsSync, mkdirSync, renameSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from "node:fs";
 import { gzipSync } from "node:zlib";
-import { apiPage, errorPage, homePage, minuteCrypticPage, notFoundPage, paperPage, postPage, sectionPage, wordlePage } from "./pages.ts";
+import { apiPage, errorPage, homePage, minuteCrypticPage, notFoundPage, paperPage, postPage, sectionPage, theoremExplorerPage, theoremLearnerPage, wordlePage } from "./pages.ts";
 import { SITE, loadNotes, notesGuide, type Note } from "./notes.ts";
 import { POST_TABLES, postApi, sitemapXml, writeApi, writeManifest } from "./api.ts";
 import { headCommit } from "./blame.ts";
@@ -34,7 +34,7 @@ async function buildAssets(out: string): Promise<void> {
   // The comments hold the sources of the rules. They stay in static/ for people who edit the CSS; readers do not download them.
   const css = readFileSync("static/kowalski.css", "utf8") + readFileSync("static/style.css", "utf8");
   writeFileSync(`${out}/style.css`, css.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\n\s*\n/g, "\n"));
-  const entrypoints = ["src/kit/entry/kit.ts", "src/kit/entry/wordle.ts", "src/kit/entry/cryptic.ts"];
+  const entrypoints = ["src/kit/entry/kit.ts", "src/kit/entry/wordle.ts", "src/kit/entry/cryptic.ts", "src/kit/entry/theorem-explorer.ts", "src/kit/entry/theorem-learner.ts"];
   for (const kind of FIGURE_KINDS) entrypoints.push(`src/kit/entry/${kind}.ts`);
   const built = await Bun.build({ entrypoints, outdir: `${out}/kit`, root: "src/kit/entry", minify: true, splitting: true, target: "browser" });
   if (!built.success) throw new Error("the kit did not build");
@@ -95,11 +95,17 @@ async function renderSite(out: string, postsDir: string, posts: Post[]): Promise
   writeFileSync(`${out}/wordle-solver/index.html`, wordlePage());
   mkdirSync(`${out}/minute-cryptic`, { recursive: true });
   writeFileSync(`${out}/minute-cryptic/index.html`, minuteCrypticPage());
+  mkdirSync(`${out}/theorem-explorer`, { recursive: true });
+  writeFileSync(`${out}/theorem-explorer/index.html`, theoremExplorerPage());
+  mkdirSync(`${out}/theorem-learner`, { recursive: true });
+  writeFileSync(`${out}/theorem-learner/index.html`, theoremLearnerPage());
   const sitemapEntries: { path: string; lastmod: string }[] = [
     { path: "/", lastmod: builtDay },
     { path: "/api/", lastmod: builtDay },
     { path: "/wordle-solver/", lastmod: builtDay },
     { path: "/minute-cryptic/", lastmod: builtDay },
+    { path: "/theorem-explorer/", lastmod: builtDay },
+    { path: "/theorem-learner/", lastmod: builtDay },
   ];
   const apis = posts.map((post) => {
     const papers = loadPapers(`${postsDir}/${post.slug}/papers`, post);
