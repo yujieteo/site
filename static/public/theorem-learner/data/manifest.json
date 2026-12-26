@@ -7,20 +7,20 @@
   "meta": {
     "path": "/theorem-learner/data/meta.json",
     "bytes": 22667,
-    "sha256": "c48c6d538145c9be6e805f87190827dfef33950458b22b1b8e8fef5801f667e2"
+    "sha256": "8724101e971db118645312772689afefdb50d589abe0466de5ac2d2828985297"
   },
   "packs": {
     "core": {
       "path": "/theorem-learner/data/core.json.gz",
-      "bytes": 6293375,
-      "sha256": "e5df08732aa0ecb0765c162147c0bb706356392dbf7d978010bce546d22f1d08"
+      "bytes": 6468865,
+      "sha256": "e6cce2d6cc4774974a3c7b39b6215b2d910255a79614f707e02ecc625254e608"
     }
   },
   "counts": {
     "theorems": 2056,
     "theoremsWithProofs": 2055,
-    "proofs": 2203,
-    "steps": 10719,
+    "proofs": 2689,
+    "steps": 11679,
     "concepts": 11949
   }
 }
