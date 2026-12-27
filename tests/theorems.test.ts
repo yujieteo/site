@@ -48,17 +48,22 @@ test("theorem-explorer manifest, packs, model index, and default derive succeed"
   expect(derived.counts.records).toBe(manifest.counts.records);
   expect(derived.learn.recs.length).toBeGreaterThan(0);
 
-  // Two-Axis Research Atlas invariants: 16 ladders, 6 empirical roles, Research ROI, twins, TS telemetry, zero "no hidden".
+  // Research Atlas invariants: 9 areas, 21 subfields, 6 empirical roles, Research ROI, twins, lineage, TS telemetry, zero "no hidden".
   const atlasRows = ix.rows.filter((r) => r.rk != null);
   expect(atlasRows.length).toBe(2139);
-  const ladders = new Set(atlasRows.map((r) => r.ladder_v2));
+  const areas = new Set(atlasRows.map((r) => r.area ?? r.ladder_v2));
+  const subfields = new Set(atlasRows.map((r) => r.subfield));
   const roles = new Set(atlasRows.map((r) => r.role_v2));
-  expect(ladders.size).toBe(16);
-  for (const lad of ExplorerModel.ATLAS_LADDERS) expect(ladders.has(lad)).toBe(true);
+  expect(areas.size).toBe(9);
+  expect(subfields.size).toBe(21);
+  for (const area of ExplorerModel.ATLAS_LADDERS) expect(areas.has(area)).toBe(true);
+  for (const sf of ExplorerModel.ATLAS_SUBFIELDS) expect(subfields.has(sf)).toBe(true);
   for (const role of ExplorerModel.ATLAS_ROLES) expect(roles.has(role)).toBe(true);
-  expect(atlasRows.every((r) => typeof r.roi_score === "number" && typeof r.info_gain === "string" && r.info_gain.length > 0)).toBe(true);
+  expect(atlasRows.every((r) => typeof r.roi_score === "number" && typeof r.info_gain === "string" && r.info_gain.length > 0 && typeof r.subfield === "string" && r.subfield.length > 0)).toBe(true);
   for (const r of atlasRows) {
-    for (const cid of r.twin_cids ?? []) expect(ix.byId.has(cid), `unresolved twin ${cid}`).toBe(true);
+    for (const cid of [...(r.twin_cids ?? []), ...(r.dag_up ?? []), ...(r.dag_down ?? []), ...(r.dag_drives ?? [])]) {
+      expect(ix.byId.has(cid), `unresolved lineage cid ${cid}`).toBe(true);
+    }
   }
   const base = VisualKit.defaults(ExplorerModel.FIELDS);
   const lodestars = ExplorerModel.derive({ ...base, view: "catalog", role: "lodestar", sort: "atlas_rank", dir: "asc" }, dataset);
@@ -67,8 +72,11 @@ test("theorem-explorer manifest, packs, model index, and default derive succeed"
   expect(lodestars.selected.atlas?.infoGain?.length).toBeGreaterThan(10);
   const paired = ExplorerModel.derive({ ...base, view: "catalog", twin: "paired" }, dataset);
   expect(paired.order.length).toBeGreaterThan(400);
-  const pde = ExplorerModel.derive({ ...base, view: "catalog", ladder: "PDE, Sobolev & Regularity" }, dataset);
-  expect(pde.order.length).toBeGreaterThan(50);
+  const pde = ExplorerModel.derive({ ...base, view: "catalog", ladder: "Analysis & PDE", subfield: "PDE, Sobolev & Regularity" }, dataset);
+  expect(pde.order.length).toBeGreaterThan(30);
+  const spectral = ix.rows.find((r) => r.n.toLowerCase() === "spectral theorem");
+  expect(spectral?.area).toBe("Functional Analysis, Spectral Theory & Optimization");
+  expect(spectral?.subfield).toBe("Banach/Hilbert Spaces, Spectral Theory & Operator Algebras");
 
   // Hygiene: zero "no hidden" across explorer core & detail packs.
   for (const rel of ["static/public/theorem-explorer/data/core.json.gz", "static/public/theorem-explorer/data/detail.json.gz"]) {

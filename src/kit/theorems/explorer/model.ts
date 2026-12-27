@@ -58,23 +58,58 @@ const ATLAS_ROLE_NAMES: Record<string, string> = {
   archive: "Corollary / Archive",
 };
 const ATLAS_LADDERS = [
-  "PDE, Sobolev & Regularity",
-  "Harmonic Analysis, Singular Integrals & Transforms",
-  "Optimization, Control & Convexity",
-  "Concentration, Statistical Learning & High-Dim Probability",
-  "Stochastic Calculus, Martingales & Random Matrices",
-  "Measure, Integration & Ergodic Dynamics",
-  "Generating, Special Functions & Asymptotics",
-  "Compactness, Functional Analysis & Operator Algebras",
-  "Trace, Spectral & Mathematical Physics",
-  "Boundary, Residue & Index Theory",
-  "Riemannian, Metric & Symplectic Geometry",
-  "Topology, Fibrations & Spectral Sequences",
-  "Algebraic Geometry, Sheaves & Birational MMP",
-  "Number Theory, Automorphic Forms & Arithmetic Geometry",
-  "Algebra, Groups & Representation Theory",
-  "Combinatorics, Logic & Category Theory",
+  "Analysis & PDE",
+  "Functional Analysis, Spectral Theory & Optimization",
+  "Probability, Statistics & Dynamics",
+  "Geometry & Topology",
+  "Algebra & Representation Theory",
+  "Algebraic Geometry",
+  "Number Theory",
+  "Combinatorics & Information",
+  "Logic & Category Theory",
 ] as const;
+const ATLAS_SUBFIELDS_BY_AREA: Record<string, readonly string[]> = {
+  "Analysis & PDE": [
+    "PDE, Sobolev & Regularity",
+    "Harmonic & Fourier Analysis",
+    "Measure, Complex Analysis & Special Functions",
+  ],
+  "Functional Analysis, Spectral Theory & Optimization": [
+    "Banach/Hilbert Spaces, Spectral Theory & Operator Algebras",
+    "Convex Optimization, Control & Duality",
+  ],
+  "Probability, Statistics & Dynamics": [
+    "Concentration, Empirical Processes & Statistical Learning",
+    "Stochastic Calculus, Martingales & Random Matrices",
+    "Ergodic Theory & Dynamical Systems",
+  ],
+  "Geometry & Topology": [
+    "Index Theory & Global Analysis",
+    "Riemannian, Metric & Symplectic Geometry",
+    "Algebraic & Geometric Topology",
+  ],
+  "Algebra & Representation Theory": [
+    "Groups, Rings, Homological & Commutative Algebra",
+    "Lie Theory & Representation Theory",
+  ],
+  "Algebraic Geometry": [
+    "Schemes, Sheaves & Cohomology",
+    "Hodge Theory, Birational Geometry & Moduli",
+  ],
+  "Number Theory": [
+    "Analytic & Automorphic Number Theory",
+    "Algebraic Number Theory & Arithmetic Geometry",
+  ],
+  "Combinatorics & Information": [
+    "Additive, Extremal & Probabilistic Combinatorics",
+    "Graphs, Information & Complexity",
+  ],
+  "Logic & Category Theory": [
+    "Category Theory & Homotopical Algebra",
+    "Model Theory, Set Theory & Computability",
+  ],
+};
+const ATLAS_SUBFIELDS = Object.values(ATLAS_SUBFIELDS_BY_AREA).flat();
 const ATLAS_PART_NAMES: Record<number, string> = {
   1: "Part I: Apex Research Spine",
   2: "Part II: Core Working Engines & Twin Pairs",
@@ -84,8 +119,8 @@ const ATLAS_PART_NAMES: Record<number, string> = {
   6: "Part VI: Classical Corollaries & Archive",
 };
 const SORTS = ["leverage", "atlas_rank", "ts_papers", "score", "learn", "lo", "hi", "name", ...COMPONENTS, "level", "statement", "proof", "dependents", "uses", "year"];
-const COLUMNS = ["atlas_rank", "type", "role", "ladder", "leverage", "twin", "ts_papers", "score", "interval", ...COMPONENTS, "conf", "formal", "level", "effort", "statement", "proof", "dependents", "uses", "year", "fields"];
-const DEFAULT_COLUMNS = "atlas_rank,role,ladder,leverage,twin,ts_papers,score,eff,res,pra,rea,conf,formal,level";
+const COLUMNS = ["atlas_rank", "type", "role", "ladder", "subfield", "leverage", "twin", "ts_papers", "score", "interval", ...COMPONENTS, "conf", "formal", "level", "effort", "statement", "proof", "dependents", "uses", "year", "fields"];
+const DEFAULT_COLUMNS = "atlas_rank,role,ladder,subfield,leverage,twin,ts_papers,score,eff,res,pra,rea,conf,formal,level";
 const NO_YEAR = 2100;
 
 const CONCEPT_COMPONENTS = ["uni", "res", "pra", "rea", "lpb", "exa", "cmp"];
@@ -163,7 +198,8 @@ function resultFields() {
     dir: en("dir", "Sort direction", ["desc", "asc"], "desc"),
     rtype: en("rtype", "Result type", ["results", "all", ...RESULT_TYPES, "non-results", "unscored"], "results"),
     role: en("role", "Atlas role", ["any", ...ATLAS_ROLES], "any"),
-    ladder: str("Atlas ladder"),
+    ladder: str("Area"),
+    subfield: str("Subfield"),
     twin: en("twin", "Qual/Quant twin", ["any", "paired", "qualitative", "quantitative"], "any"),
     grp: str("arXiv group"),
     arch: str("arXiv archive"),
@@ -242,7 +278,7 @@ type AppState = StateOf<typeof FIELDS>;
 
 function buildExamples(): Example[] {
   return [
-    { id: "atlas-lodestars", label: "Atlas Lodestars across 16 Ladders", state: { view: "catalog", role: "lodestar", sort: "atlas_rank", dir: "asc" } },
+    { id: "atlas-lodestars", label: "Atlas Lodestars across 9 Areas", state: { view: "catalog", role: "lodestar", sort: "atlas_rank", dir: "asc" } },
     { id: "calibration", label: "Calibration cases, Researcher weights", state: { view: "catalog", preset: "researcher", rtype: "all", pins: "nm:union-bound,nm:pigeonhole-principle,wd:Q4975963,wd:Q755991", sel: "wd:Q4975963" } },
     { id: "tail-bounds", label: "Tail bounds for 100 coin flips", state: { view: "compare", cmp: "tail-binomial" } },
     { id: "local-lemma", label: "Union bound against the local lemma", state: { view: "compare", cmp: "existence-ksat", preset: "practitioner" } },
@@ -373,7 +409,7 @@ function buildIndex(data: Dataset) {
   const scores2 = rows.map((r) => (r.s2 ? parseScores(r.s2) : null));
   const isResult = rows.map((r) => !r.t.startsWith("not-a-result"));
   const text = rows.map((r) => [r.q, r.id.toLowerCase(), (r.decl ?? "").toLowerCase(), r.t,
-    (r.ladder_v2 ?? r.lad ?? "").toLowerCase(), (r.rl ?? r.role_v2 ?? "").toLowerCase(),
+    (r.area ?? r.ladder_v2 ?? r.lad ?? "").toLowerCase(), (r.subfield ?? "").toLowerCase(), (r.rl ?? r.role_v2 ?? "").toLowerCase(),
     (r.info_gain ?? "").toLowerCase(), (r.homonym_note ?? "").toLowerCase(),
     ...[...r.cat, ...r.acat].map((k) => `${tax.categories[k]![0]} ${tax.categories[k]![1]}`.toLowerCase())].join(" "));
 
@@ -547,7 +583,7 @@ function activeFilters(state: AppState) {
   assert(typeof state === "object" && state !== null, "the state is an object");
 
   const out: { key: keyof typeof FIELDS, label: string, value: string }[] = [];
-  for (const key of ["q", "rtype", "role", "ladder", "twin", "grp", "arch", "cat", "acat", "level", "formal", "source", "ev", "cons", "min_hyp", "min_pro", "min_app", "y0", "y1", "incase", "known"] as const) {
+  for (const key of ["q", "rtype", "role", "ladder", "subfield", "twin", "grp", "arch", "cat", "acat", "level", "formal", "source", "ev", "cons", "min_hyp", "min_pro", "min_app", "y0", "y1", "incase", "known"] as const) {
     const f = FIELDS[key];
     const v = (state as Record<string, unknown>)[key];
     if (v !== f.default) out.push({ key, label: f.label, value: String(v) });
@@ -571,7 +607,8 @@ function passes(state: AppState, ix: Index, i: number, ctx: Ctx) {
   if (RESULT_TYPES.includes(t) && r.t !== t) return false;
   if (t === "unscored" && ctx.agg[i]!.v !== null) return false;
   if (state.role !== "any" && r.role_v2 !== state.role) return false;
-  if (state.ladder && (r.ladder_v2 ?? r.lad ?? "") !== state.ladder) return false;
+  if (state.ladder && (r.area ?? r.ladder_v2 ?? r.lad ?? "") !== state.ladder) return false;
+  if (state.subfield && (r.subfield ?? "") !== state.subfield) return false;
   if (state.twin === "paired" && !(r.twin_cids && r.twin_cids.length > 0)) return false;
   if ((state.twin === "qualitative" || state.twin === "quantitative") && r.twin_kind !== state.twin) return false;
   if (ctx.grp >= 0 && !r.cat.some((c) => ix.catGrp[c] === ctx.grp)) return false;
@@ -2008,7 +2045,8 @@ function selectedOf(state: AppState, data: Dataset, ix: Index, agg: Agg[], learn
       partName: r.atlas_part != null ? (ATLAS_PART_NAMES[r.atlas_part] ?? null) : null,
       role: r.role_v2 ?? null,
       roleName: r.rl ?? (r.role_v2 ? (ATLAS_ROLE_NAMES[r.role_v2] ?? r.role_v2) : null),
-      ladder: r.ladder_v2 ?? r.lad ?? null,
+      ladder: r.area ?? r.ladder_v2 ?? r.lad ?? null,
+      subfield: r.subfield ?? null,
       roiScore: r.roi_score ?? r.pl ?? null,
       infoGain: r.info_gain ?? null,
       whenToPull: r.when_to_pull ?? null,
@@ -2018,6 +2056,24 @@ function selectedOf(state: AppState, data: Dataset, ix: Index, agg: Agg[], learn
         if (j === undefined) return { id: cid, name: cid, rank: null, twinKind: null };
         const tr = ix.rows[j]!;
         return { id: tr.id, name: tr.n, rank: tr.rk ?? null, twinKind: tr.twin_kind ?? null };
+      }),
+      dagUp: (r.dag_up ?? []).map((cid) => {
+        const j = ix.byId.get(cid);
+        if (j === undefined) return { id: cid, name: cid, rank: null };
+        const tr = ix.rows[j]!;
+        return { id: tr.id, name: tr.n, rank: tr.rk ?? null };
+      }),
+      dagDown: (r.dag_down ?? []).map((cid) => {
+        const j = ix.byId.get(cid);
+        if (j === undefined) return { id: cid, name: cid, rank: null };
+        const tr = ix.rows[j]!;
+        return { id: tr.id, name: tr.n, rank: tr.rk ?? null };
+      }),
+      dagDrives: (r.dag_drives ?? []).map((cid) => {
+        const j = ix.byId.get(cid);
+        if (j === undefined) return { id: cid, name: cid, rank: null };
+        const tr = ix.rows[j]!;
+        return { id: tr.id, name: tr.n, rank: tr.rk ?? null };
       }),
       tsPapers: r.ts_papers ?? null,
       tsCats: r.ts_cats ?? null,
@@ -2100,7 +2156,7 @@ function csv(state: AppState, d: Derived, data: Dataset) {
   const ix = index(data);
   const tax = data.taxonomy;
   const wtext = COMPONENTS.map((k, j) => `${k} ${d.weights[j]}`).join("; ");
-  const head = ["id", "name", "type", "atlas_rank", "role_v2", "ladder_v2", "roi_score", "twin_kind", "ts_papers", "ts_cats", "overall", "interval_low", "interval_high", "missing", "weights", ...COMPONENTS, "confidence", "evidence", "consistency", "theorem_categories", "application_categories", "reader_level", "formal", "declaration", "sources", "link"];
+  const head = ["id", "name", "type", "atlas_rank", "role_v2", "area", "subfield", "roi_score", "twin_kind", "ts_papers", "ts_cats", "overall", "interval_low", "interval_high", "missing", "weights", ...COMPONENTS, "confidence", "evidence", "consistency", "theorem_categories", "application_categories", "reader_level", "formal", "declaration", "sources", "link"];
   const lines = [head.join(",")];
   for (const i of d.order) {
     assert(i >= 0 && i < ix.rows.length, "the listed row is in range");
@@ -2108,12 +2164,12 @@ function csv(state: AppState, d: Derived, data: Dataset) {
     assert(r.lv >= 0 && r.lv < LEVELS.length, "the reader level is known");
     const a: { v: number | null, lo: number | null, hi: number | null, missing: string[] } = d.weightsOk ? aggregate(ix.scores[i]!, d.weights) : { v: null, lo: null, hi: null, missing: ["weights"] };
     const link = r.decl ? `https://github.com/leanprover-community/mathlib4/search?q=${encodeURIComponent(r.decl)}` : r.id.startsWith("wd:") ? `https://www.wikidata.org/wiki/${r.id.slice(3)}` : r.id.startsWith("nl:") ? "https://ncatlab.org/nlab/" : "";
-    lines.push([r.id, r.n, r.t, r.rk ?? "", r.role_v2 ?? "", r.ladder_v2 ?? r.lad ?? "", r.roi_score ?? r.pl ?? "", r.twin_kind ?? "", r.ts_papers ?? "", r.ts_cats ?? "", a.v === null ? "unknown" : a.v, a.lo, a.hi, a.missing.join("; ") || "none", wtext, ...ix.scores[i]!.map(scoreText), r.c, r.ev, consistency(ix, i),
+    lines.push([r.id, r.n, r.t, r.rk ?? "", r.role_v2 ?? "", r.area ?? r.ladder_v2 ?? r.lad ?? "", r.subfield ?? "", r.roi_score ?? r.pl ?? "", r.twin_kind ?? "", r.ts_papers ?? "", r.ts_cats ?? "", a.v === null ? "unknown" : a.v, a.lo, a.hi, a.missing.join("; ") || "none", wtext, ...ix.scores[i]!.map(scoreText), r.c, r.ev, consistency(ix, i),
       r.cat.map((k) => tax.categories[k]![0]).join("; ") || "unclassified", r.acat.map((k) => tax.categories[k]![0]).join("; ") || "unclassified",
       LEVELS[r.lv], r.f ? "yes" : "no", r.decl ?? "", r.src.join("; "), link].map(csvCell).join(","));
   }
   assert(lines.length === d.order.length + 1, "one line per listed row and a header");
-  assert(head.length === 15 + COMPONENTS.length + 10, "the header names every column");
+  assert(head.length === 16 + COMPONENTS.length + 10, "the header names every column");
   return `${lines.join("\r\n")}\r\n`;
 }
 
@@ -2238,7 +2294,7 @@ function bandLabel(band: string | undefined): string {
 export type { AppState, Derived, FieldsView };
 
 export {
-  setGunzip, SLUG, SCHEMA_VERSION, FIELDS, EXAMPLES, COMPONENTS, COMPONENT_NAMES, PRESETS, LEVELS, LEVEL_NAMES, DEPTHS, BANDS, COLUMNS, ATLAS_ROLES, ATLAS_ROLE_NAMES, ATLAS_LADDERS, ATLAS_PART_NAMES, LEARN_WEIGHTS, LEARN_RULES, SEARCH_HELP, REL_ORDER, CASE_FORMULAS, PROFILE_SCHEMA, EXPORT_SCHEMA, CONCEPT_COMPONENTS, CONCEPT_COMPONENT_NAMES, CONCEPT_PRESETS, LIFT_MIN, TREE_NODES,
+  setGunzip, SLUG, SCHEMA_VERSION, FIELDS, EXAMPLES, COMPONENTS, COMPONENT_NAMES, PRESETS, LEVELS, LEVEL_NAMES, DEPTHS, BANDS, COLUMNS, ATLAS_ROLES, ATLAS_ROLE_NAMES, ATLAS_LADDERS, ATLAS_SUBFIELDS_BY_AREA, ATLAS_SUBFIELDS, ATLAS_PART_NAMES, LEARN_WEIGHTS, LEARN_RULES, SEARCH_HELP, REL_ORDER, CASE_FORMULAS, PROFILE_SCHEMA, EXPORT_SCHEMA, CONCEPT_COMPONENTS, CONCEPT_COMPONENT_NAMES, CONCEPT_PRESETS, LIFT_MIN, TREE_NODES,
   popularityPack, rowWindow, cindex, treeOf, conceptCsv,
   derive, parseDataset, prime, core, detail, index, aggregate, weightsOf, comparison, history,
   prerequisitePath, csv, csvCell, profileOf, readProfile, exportJson, splitList, scoreLabel, bandLabel, scoreText, migrate,

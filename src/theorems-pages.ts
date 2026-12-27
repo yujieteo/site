@@ -169,7 +169,8 @@ ${SHARED_CHROME_TOP}
 <option value="infrastructure">Background Infrastructure</option>
 <option value="archive">Corollary / Archive</option>
 </select></label>
-<label class="field">Atlas ladder (16) <select id="f-ladder" data-filter="ladder"></select></label>
+<label class="field">Area (9) <select id="f-ladder" data-filter="ladder"></select></label>
+<label class="field">Subfield (21) <select id="f-subfield" data-filter="subfield"></select></label>
 <label class="field">Qual–Quant twin
 <select data-field="twin">
 <option value="any">Any</option>

@@ -561,8 +561,9 @@ function atlasBadges(row: ReturnType<typeof Model.index>["rows"][number]): HTMLE
   if (row.rk != null) out.push(h("span", { class: "atlas-badge num", text: `Atlas #${row.rk}` }));
   const roleLabel = row.rl ?? (row.role_v2 ? (Model.ATLAS_ROLE_NAMES[row.role_v2] ?? row.role_v2) : "");
   if (roleLabel) out.push(h("span", { class: `atlas-badge role-${row.role_v2 ?? "other"}`, text: roleLabel }));
-  const lad = row.ladder_v2 ?? row.lad;
+  const lad = row.area ?? row.ladder_v2 ?? row.lad;
   if (lad) out.push(h("span", { class: "atlas-badge", text: lad }));
+  if (row.subfield) out.push(h("span", { class: "atlas-badge", text: row.subfield }));
   const roi = row.roi_score ?? row.pl;
   if (roi != null) out.push(h("span", { class: "atlas-badge num", text: `ROI ${num(roi, 1)}` }));
   if (row.twin_kind || (row.twin_cids && row.twin_cids.length > 0)) {
@@ -583,7 +584,8 @@ function cellText(c: string, i: number, a: Agg): string {
     case "atlas_rank": return row.rk != null ? `#${row.rk}` : "";
     case "type": return row.t.replace("not-a-result:", "not a result: ");
     case "role": return row.rl ?? (row.role_v2 ? (Model.ATLAS_ROLE_NAMES[row.role_v2] ?? row.role_v2) : "");
-    case "ladder": return row.ladder_v2 ?? row.lad ?? "";
+    case "ladder": return row.area ?? row.ladder_v2 ?? row.lad ?? "";
+    case "subfield": return row.subfield ?? "";
     case "leverage": return (row.roi_score ?? row.pl) != null ? num(row.roi_score ?? row.pl, 1) : "";
     case "twin": return twinLabel(row.twin_kind, row.twin_cids?.length ?? 0);
     case "ts_papers": return row.ts_papers != null ? (row.ts_cats ? `${row.ts_papers}p / ${row.ts_cats}c` : `${row.ts_papers}p`) : "";
@@ -622,7 +624,7 @@ function buildCols(): Record<string, ColMeta> {
   assert(Object.keys(parts).length === Model.COMPONENTS.length, "every component is a column");
   return {
     atlas_rank: sorted("Atlas #", "atlas_rank"),
-    type: none("Type"), role: none("Atlas role"), ladder: none("Ladder"),
+    type: none("Type"), role: none("Atlas role"), ladder: none("Area"), subfield: none("Subfield"),
     leverage: sorted("Research ROI", "leverage"), twin: none("Twin"), ts_papers: sorted("TS papers", "ts_papers"),
     score: sorted("Score", "score"), interval: sorted("Interval", "lo"),
     ...parts,
@@ -679,7 +681,7 @@ function previewOf(i: number): string {
 function catalogCells(cols: string[], i: number, a: Agg): HTMLElement[] {
   assert(Array.isArray(cols), "columns are a list");
   assert(i >= 0 && i < IX.rows.length, "a cell row is in the catalog");
-  const textCols = new Set(["fields", "type", "role", "ladder", "twin"]);
+  const textCols = new Set(["fields", "type", "role", "ladder", "subfield", "twin"]);
   const cells: HTMLElement[] = [];
   for (const c of cols) cells.push(h("td", { class: textCols.has(c) ? null : "num", text: cellText(c, i, a) }));
   return cells;
@@ -861,7 +863,7 @@ function renderCatalog(state: AppState, d: Derived): void {
   const q = $<HTMLInputElement>("q");
   assert(typeof state.q === "string", "the query is text");
   if (document.activeElement !== q) q.value = state.q;
-  for (const key of ["ladder", "grp", "arch", "cat", "acat"] as const) $<HTMLSelectElement>(`f-${key}`).value = state[key];
+  for (const key of ["ladder", "subfield", "grp", "arch", "cat", "acat"] as const) $<HTMLSelectElement>(`f-${key}`).value = state[key];
   $("filter-count").textContent = `${d.counts.shown} of ${d.counts.records} records shown (${d.counts.shownUnknown} with an unknown aggregate). ${d.counts.formalUnnamed.toLocaleString("en")} unnamed mathlib theorems stay unscored: ${D.packs.formal ? "the formal library below lists them" : "the full build (pipeline/fullbuild.py) lists them in its formal library"}.`;
   put($("chips"), ...d.filters.map(filterChip));
   $<HTMLButtonElement>("clear-filters").disabled = d.filters.length === 0;
@@ -1181,17 +1183,25 @@ function atlasTwinBtn(t: NonNullable<Surface["atlas"]>["twins"][number]): HTMLEl
   return openBtn(t.id, label);
 }
 
+function atlasDagBtn(t: { id: string, name: string, rank: number | null }): HTMLElement {
+  assert(typeof t.id === "string", "a lineage target has an id");
+  return openBtn(t.id, `${t.rank != null ? `#${t.rank} ` : ""}${t.name}`);
+}
+
 function atlasCard(s: Surface): HTMLElement | null {
   const a = s.atlas;
   if (!a) return null;
   const r = IX.rows[s.i]!;
-  return h("section", { class: "atlas-card inset", "aria-label": "Two-Axis Research Atlas" },
+  return h("section", { class: "atlas-card inset", "aria-label": "Research Atlas" },
     h("div", { class: "atlas-badges" }, atlasBadges(r)),
     a.partName ? h("p", { class: "note", text: a.partName }) : null,
     a.homonymNote ? h("p", { class: "note", text: `Disambiguation: ${a.homonymNote}` }) : null,
     a.infoGain ? h("p", null, h("strong", { text: "Info Gain (Research ROI): " }), inlineTexSpan(a.infoGain)) : null,
     a.whenToPull ? h("p", null, h("strong", { text: "When to pull: " }), inlineTexSpan(a.whenToPull)) : null,
     a.twins.length ? h("p", { class: "atlas-twins" }, h("strong", { text: "Qual ↔ Quant twins: " }), commaList(a.twins, atlasTwinBtn)) : null,
+    a.dagUp.length ? h("p", { class: "atlas-twins" }, h("strong", { text: "↑ Abstracted by: " }), commaList(a.dagUp, atlasDagBtn)) : null,
+    a.dagDown.length ? h("p", { class: "atlas-twins" }, h("strong", { text: "↓ Subsumes: " }), commaList(a.dagDown, atlasDagBtn)) : null,
+    a.dagDrives.length ? h("p", { class: "atlas-twins" }, h("strong", { text: "⇒ Drives: " }), commaList(a.dagDrives, atlasDagBtn)) : null,
     a.tsPapers != null ? h("p", { class: "note", text: `TheoremSearch telemetry: ${a.tsPapers} arXiv paper${a.tsPapers === 1 ? "" : "s"} across ${a.tsCats ?? 0} categor${a.tsCats === 1 ? "y" : "ies"} (atomic proof-step tools may have low statement-level name counts despite frequent proof usage).` }) : null);
 }
 
@@ -2720,14 +2730,21 @@ function applySelect(el: HTMLSelectElement, key: string): void {
 function fillFilterOptions(): void {
   assert(typeof document === "object", "fillFilterOptions runs in a page");
   assert(TAX.categories.length > 0, "the taxonomy has categories");
-  const ladderOpts: HTMLElement[] = [h("option", { value: "", text: "Any ladder (16)" })];
+  const ladderOpts: HTMLElement[] = [h("option", { value: "", text: "Any area (9)" })];
   for (const lad of Model.ATLAS_LADDERS) ladderOpts.push(h("option", { value: lad, text: lad }));
   put($("f-ladder"), ...ladderOpts);
+  const subOpts: HTMLElement[] = [h("option", { value: "", text: "Any subfield (21)" })];
+  for (const area of Model.ATLAS_LADDERS) {
+    const group = h("optgroup", { label: area });
+    for (const sf of Model.ATLAS_SUBFIELDS_BY_AREA[area] ?? []) group.append(h("option", { value: sf, text: sf }));
+    subOpts.push(group);
+  }
+  put($("f-subfield"), ...subOpts);
   fillSelect("f-grp", TAX.groups, "Any group");
   fillSelect("f-arch", TAX.archives, "Any archive");
   fillSelect("f-cat", TAX.categories, "Any category");
   fillSelect("f-acat", TAX.categories, "Any application category");
-  for (const key of ["ladder", "grp", "arch", "cat", "acat"]) {
+  for (const key of ["ladder", "subfield", "grp", "arch", "cat", "acat"]) {
     const el = $<HTMLSelectElement>(`f-${key}`);
     el.addEventListener("change", later(applySelect, el, key));
   }
@@ -2765,7 +2782,7 @@ function defaultsOf(keys: readonly (keyof typeof Model.FIELDS)[]): Patch {
 function clearFilters(): void {
   assert(typeof document === "object", "clearFilters runs in a page");
   assert(typeof window === "object", "clearFilters has a window");
-  app.set(defaultsOf(["q", "rtype", "role", "ladder", "twin", "grp", "arch", "cat", "acat", "level", "formal", "source", "ev", "cons", "min_hyp", "min_pro", "min_app", "y0", "y1", "incase", "known"]));
+  app.set(defaultsOf(["q", "rtype", "role", "ladder", "subfield", "twin", "grp", "arch", "cat", "acat", "level", "formal", "source", "ev", "cons", "min_hyp", "min_pro", "min_app", "y0", "y1", "incase", "known"]));
 }
 
 function clearConceptFilters(): void {
