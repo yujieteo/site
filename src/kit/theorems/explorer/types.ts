@@ -509,6 +509,8 @@ export interface CoreRow {
   q: string;
   pl?: number | null;
   rk?: number | null;
+  rl?: string | null;
+  lad?: string | null;
 }
 
 export type CorePack = {

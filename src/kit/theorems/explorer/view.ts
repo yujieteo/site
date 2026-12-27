@@ -544,6 +544,7 @@ function cellText(c: string, i: number, a: Agg): string {
   assert(c in COLS, "a column is known");
   switch (c) {
     case "type": return row.t.replace("not-a-result:", "not a result: ");
+    case "role": return row.rl ?? "";
     case "leverage": return row.pl != null ? num(row.pl, 1) : "";
     case "score": return fmt(a.v);
     case "interval": return a.v === null && a.missing[0] !== "weights" ? `${num(a.lo, 2)} to ${num(a.hi, 2)}` : "";
@@ -579,7 +580,7 @@ function buildCols(): Record<string, ColMeta> {
   for (const k of Model.COMPONENTS) parts[k] = sorted(k, k);
   assert(Object.keys(parts).length === Model.COMPONENTS.length, "every component is a column");
   return {
-    type: none("Type"), leverage: sorted("Leverage", "leverage"), score: sorted("Score", "score"), interval: sorted("Interval", "lo"),
+    type: none("Type"), role: none("Role"), leverage: sorted("Tool score", "leverage"), score: sorted("Score", "score"), interval: sorted("Interval", "lo"),
     ...parts,
     conf: none("Confidence"), formal: none("Formal"), level: sorted("Level", "level"), effort: none("Effort u/a/p"),
     statement: sorted("Statement tokens", "statement"), proof: sorted("Proof tokens", "proof"), dependents: sorted("Dependents", "dependents"),

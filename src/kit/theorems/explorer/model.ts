@@ -49,8 +49,8 @@ const VIEWS = ["learn", "catalog", "concepts", "compare", "connections", "tree",
 const CASES = ["tail-binomial", "existence-ksat", "union-three", "euler-genus-two"];
 const SOURCES = ["any", "mathlib", "wikidata", "wikipedia", "nlab", "theoremsearch", "theoremgraph", "freek100", "overview", "undergrad", "curated", "arxiv"];
 const SORTS = ["leverage", "score", "learn", "lo", "hi", "name", ...COMPONENTS, "level", "statement", "proof", "dependents", "uses", "year"];
-const COLUMNS = ["type", "leverage", "score", "interval", ...COMPONENTS, "conf", "formal", "level", "effort", "statement", "proof", "dependents", "uses", "year", "fields"];
-const DEFAULT_COLUMNS = "type,leverage,score,interval,eff,res,pra,rea,hyp,pro,app,conf,formal,level";
+const COLUMNS = ["type", "role", "leverage", "score", "interval", ...COMPONENTS, "conf", "formal", "level", "effort", "statement", "proof", "dependents", "uses", "year", "fields"];
+const DEFAULT_COLUMNS = "type,role,leverage,score,interval,eff,res,pra,rea,hyp,pro,app,conf,formal,level";
 const NO_YEAR = 2100;
 
 const CONCEPT_COMPONENTS = ["uni", "res", "pra", "rea", "lpb", "exa", "cmp"];
