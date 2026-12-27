@@ -58,15 +58,22 @@ const ATLAS_ROLE_NAMES: Record<string, string> = {
   archive: "Corollary / Archive",
 };
 const ATLAS_LADDERS = [
-  "Analysis & PDE",
-  "Functional Analysis & Optimization",
-  "Probability & Dynamics",
-  "Geometry & Topology",
-  "Algebra & Representation Theory",
-  "Algebraic Geometry",
-  "Number Theory",
-  "Combinatorics & Information",
-  "Logic & Category Theory",
+  "PDE, Sobolev & Regularity",
+  "Harmonic Analysis, Singular Integrals & Transforms",
+  "Optimization, Control & Convexity",
+  "Concentration, Statistical Learning & High-Dim Probability",
+  "Stochastic Calculus, Martingales & Random Matrices",
+  "Measure, Integration & Ergodic Dynamics",
+  "Generating, Special Functions & Asymptotics",
+  "Compactness, Functional Analysis & Operator Algebras",
+  "Trace, Spectral & Mathematical Physics",
+  "Boundary, Residue & Index Theory",
+  "Riemannian, Metric & Symplectic Geometry",
+  "Topology, Fibrations & Spectral Sequences",
+  "Algebraic Geometry, Sheaves & Birational MMP",
+  "Number Theory, Automorphic Forms & Arithmetic Geometry",
+  "Algebra, Groups & Representation Theory",
+  "Combinatorics, Logic & Category Theory",
 ] as const;
 const ATLAS_PART_NAMES: Record<number, string> = {
   1: "Part I: Apex Research Spine",
@@ -78,7 +85,7 @@ const ATLAS_PART_NAMES: Record<number, string> = {
 };
 const SORTS = ["leverage", "atlas_rank", "ts_papers", "score", "learn", "lo", "hi", "name", ...COMPONENTS, "level", "statement", "proof", "dependents", "uses", "year"];
 const COLUMNS = ["atlas_rank", "type", "role", "ladder", "leverage", "twin", "ts_papers", "score", "interval", ...COMPONENTS, "conf", "formal", "level", "effort", "statement", "proof", "dependents", "uses", "year", "fields"];
-const DEFAULT_COLUMNS = "atlas_rank,role,ladder";
+const DEFAULT_COLUMNS = "atlas_rank,role,ladder,leverage,twin,ts_papers,score,eff,res,pra,rea,conf,formal,level";
 const NO_YEAR = 2100;
 
 const CONCEPT_COMPONENTS = ["uni", "res", "pra", "rea", "lpb", "exa", "cmp"];
@@ -152,11 +159,11 @@ function resultFields() {
     w_pro: int("Custom weight: proof simplicity", 5, 0, 100),
     w_app: int("Custom weight: application simplicity", 5, 0, 100),
     q: str("Search"),
-    sort: en("sort", "Sort by", SORTS, "atlas_rank"),
-    dir: en("dir", "Sort direction", ["desc", "asc"], "asc"),
+    sort: en("sort", "Sort by", SORTS, "leverage"),
+    dir: en("dir", "Sort direction", ["desc", "asc"], "desc"),
     rtype: en("rtype", "Result type", ["results", "all", ...RESULT_TYPES, "non-results", "unscored"], "results"),
-    role: en("role", "Role", ["any", ...ATLAS_ROLES], "any"),
-    ladder: str("Area"),
+    role: en("role", "Atlas role", ["any", ...ATLAS_ROLES], "any"),
+    ladder: str("Atlas ladder"),
     twin: en("twin", "Qual/Quant twin", ["any", "paired", "qualitative", "quantitative"], "any"),
     grp: str("arXiv group"),
     arch: str("arXiv archive"),
@@ -235,7 +242,7 @@ type AppState = StateOf<typeof FIELDS>;
 
 function buildExamples(): Example[] {
   return [
-    { id: "atlas-lodestars", label: "Lodestars across 9 areas", state: { view: "catalog", role: "lodestar", sort: "atlas_rank", dir: "asc" } },
+    { id: "atlas-lodestars", label: "Atlas Lodestars across 16 Ladders", state: { view: "catalog", role: "lodestar", sort: "atlas_rank", dir: "asc" } },
     { id: "calibration", label: "Calibration cases, Researcher weights", state: { view: "catalog", preset: "researcher", rtype: "all", pins: "nm:union-bound,nm:pigeonhole-principle,wd:Q4975963,wd:Q755991", sel: "wd:Q4975963" } },
     { id: "tail-bounds", label: "Tail bounds for 100 coin flips", state: { view: "compare", cmp: "tail-binomial" } },
     { id: "local-lemma", label: "Union bound against the local lemma", state: { view: "compare", cmp: "existence-ksat", preset: "practitioner" } },

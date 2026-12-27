@@ -48,12 +48,12 @@ test("theorem-explorer manifest, packs, model index, and default derive succeed"
   expect(derived.counts.records).toBe(manifest.counts.records);
   expect(derived.learn.recs.length).toBeGreaterThan(0);
 
-  // Research Atlas invariants: 9 areas, 6 empirical roles, Research ROI, twins, TS telemetry, zero "no hidden".
+  // Two-Axis Research Atlas invariants: 16 ladders, 6 empirical roles, Research ROI, twins, TS telemetry, zero "no hidden".
   const atlasRows = ix.rows.filter((r) => r.rk != null);
   expect(atlasRows.length).toBe(2139);
   const ladders = new Set(atlasRows.map((r) => r.ladder_v2));
   const roles = new Set(atlasRows.map((r) => r.role_v2));
-  expect(ladders.size).toBe(9);
+  expect(ladders.size).toBe(16);
   for (const lad of ExplorerModel.ATLAS_LADDERS) expect(ladders.has(lad)).toBe(true);
   for (const role of ExplorerModel.ATLAS_ROLES) expect(roles.has(role)).toBe(true);
   expect(atlasRows.every((r) => typeof r.roi_score === "number" && typeof r.info_gain === "string" && r.info_gain.length > 0)).toBe(true);
@@ -67,8 +67,8 @@ test("theorem-explorer manifest, packs, model index, and default derive succeed"
   expect(lodestars.selected.atlas?.infoGain?.length).toBeGreaterThan(10);
   const paired = ExplorerModel.derive({ ...base, view: "catalog", twin: "paired" }, dataset);
   expect(paired.order.length).toBeGreaterThan(400);
-  const analysis = ExplorerModel.derive({ ...base, view: "catalog", ladder: "Analysis & PDE" }, dataset);
-  expect(analysis.order.length).toBeGreaterThan(400);
+  const pde = ExplorerModel.derive({ ...base, view: "catalog", ladder: "PDE, Sobolev & Regularity" }, dataset);
+  expect(pde.order.length).toBeGreaterThan(50);
 
   // Hygiene: zero "no hidden" across explorer core & detail packs.
   for (const rel of ["static/public/theorem-explorer/data/core.json.gz", "static/public/theorem-explorer/data/detail.json.gz"]) {

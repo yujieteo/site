@@ -428,17 +428,22 @@ function markExamples(state: AppState): void {
 function renderCommon(state: AppState, d: Derived): void {
   const s = D.snapshot;
   assert(s.id.length > 0, "the snapshot has an id");
-  $("snapshot-line").textContent = `Offline snapshot ${s.id} · evidence to ${s.evidence_cutoff}`;
+  $("snapshot-line").textContent = `Snapshot ${s.id}. Source freshness: evidence to ${s.evidence_cutoff} (mathlib ${String(D.sources.mathlib.commit).slice(0, 12)}, TheoremSearch dataset of ${D.sources.theoremsearch.last_modified}, Wikidata and Wikipedia retrieved ${D.sources.wikidata.retrieved}). File generated ${String(s.generated_at).slice(0, 10)}. The page never refreshes its sources.`;
   for (const v of Model.FIELDS.view!.values ?? []) $(`view-${v}`).hidden = state.view !== v;
   $("weights").hidden = ["about", "tree", "popularity"].includes(state.view) || (state.view === "fields" && state.fview !== "utility");
   const conceptView = state.view === "concepts";
   $("custom-weights").hidden = state.preset !== "custom" || conceptView;
   $("concept-weights").hidden = state.preset !== "custom" || !conceptView;
-  $("weights-summary").textContent = state.preset.charAt(0).toUpperCase() + state.preset.slice(1);
   $("weights-line").textContent = weightsLine(d, conceptView);
   $("result").hidden = !["learn", "catalog", "connections"].includes(state.view);
   markExamples(state);
   assert(typeof $("weights-line").textContent === "string", "the weights line is text");
+}
+
+function compText([k, v]: [string, number[]]): string {
+  assert(typeof document === "object", "compText runs in a page");
+  assert(v.length >= 2, "a component has a low and a high value");
+  return `${k.replace("_", " ")} ${v[0] === v[1] ? num(v[0]!, 2) : `${num(v[0]!, 2)} to ${num(v[1]!, 2)}`}`;
 }
 
 function recEffort(r: Rec): string {
@@ -472,34 +477,26 @@ function recActions(r: Rec, state: AppState, depth: number): HTMLElement {
     actionBtn("Show the path", setOn({ view: "connections", sel: r.id })));
 }
 
-function quietAtlasLine(row: ReturnType<typeof Model.index>["rows"][number]): string {
-  assert(row !== undefined, "a catalog row exists");
-  const parts: string[] = [];
-  if (row.rk != null) parts.push(`#${row.rk}`);
-  const roleLabel = row.rl ?? (row.role_v2 ? (Model.ATLAS_ROLE_NAMES[row.role_v2] ?? row.role_v2) : "");
-  if (roleLabel) parts.push(roleLabel);
-  const lad = row.ladder_v2 ?? row.lad;
-  if (lad) parts.push(lad);
-  return parts.join(" · ");
-}
-
 function recItem(r: Rec, state: AppState, depth: number): HTMLElement {
   assert(typeof r !== "symbol", "recItem takes a plain r");
   const x = DET[r.i];
   const row = IX.rows[r.i]!;
   assert(x !== undefined, "a recommendation has detail");
   const why = x.why.split(/(?<=\.)\s/)[0];
-  const atlasLine = quietAtlasLine(row);
-  const summary = row.info_gain ? inlineTexSpan(row.info_gain) : why;
+  const comps = Object.entries(r.comps as Record<string, number[]>).map(compText).join("; ");
+  const atlasTags = atlasBadges(row);
   return h("li", { class: "rec" },
     h("div", { class: "rec-head" },
       openBtn(r.id, r.name),
-      h("span", { class: "num priority", text: r.complete ? `Priority ${num(r.p, 1)}` : `${num(r.lo, 1)}–${num(r.hi, 1)}` })),
-    h("p", { class: "note rec-meta", text: atlasLine || recNote(r) }),
-    summary ? h("p", { class: "rec-summary" }, row.info_gain ? [h("span", { class: "atlas-label", text: "Info gain · " }), summary] : summary) : null,
-    r.missing.length ? h("p", { class: "note" }, "Prerequisites: ", commaList(r.missing, refBtn)) : null,
-    r.laterCount ? h("p", { class: "note" }, "Unlocks: ", recOpens(r)) : null,
-    h("p", { class: "note", text: recEffort(r) }),
+      h("span", { class: "num priority", text: r.complete ? `Priority ${num(r.p, 1)}` : `Priority incomplete: ${num(r.lo, 1)} to ${num(r.hi, 1)}` })),
+    atlasTags.length ? h("div", { class: "atlas-badges" }, atlasTags) : null,
+    h("p", { class: "note", text: recNote(r) }),
+    row.info_gain ? h("p", null, h("strong", { text: "Info Gain (ROI): " }), inlineTexSpan(row.info_gain)) : null,
+    h("p", null, h("strong", { text: "Why it matters: " }), why),
+    h("p", null, h("strong", { text: "Missing prerequisites: " }), r.missing.length ? commaList(r.missing, refBtn) : "no prerequisite result recorded", x.cn.length ? `. Concepts: ${x.cn.join(", ")}.` : "."),
+    h("p", null, recEffort(r), "."),
+    h("p", null, h("strong", { text: "Opens: " }), recOpens(r), "."),
+    h("p", { class: "note", text: `Components (0 to 1): ${comps}.` }),
     recActions(r, state, depth));
 }
 
@@ -523,7 +520,7 @@ function renderLearn(state: AppState, d: Derived): void {
   $("interests-line").textContent = L.baseline ? "Baseline profile: no interests, so relevance is 1 for every result." : `Matched interests: ${L.interests.join(", ")}.`;
   $("known-count").textContent = String(d.counts.known);
   $("profile-status").textContent = profileStatus();
-  $("learn-summary").textContent = `${L.candidates.toLocaleString("en")} candidates · ${state.reader} level · ${state.depth} depth · top ${L.recs.length}`;
+  $("learn-summary").textContent = `${L.candidates} candidate results after the filters; ${L.excludedKnown} known at the ${state.depth} depth or deeper are left out; ${L.incomplete} have an incomplete priority (an interval). Reader level ${state.reader}, budget band ${state.budget}. The top ${L.recs.length} follow.`;
   const items: HTMLElement[] = [];
   for (const r of L.recs) items.push(recItem(r, state, depth));
   put($("recs"), ...items);
@@ -556,6 +553,26 @@ function inlineTexSpan(text: string): HTMLElement {
   assert(typeof text === "string", "inline TeX text is a string");
   if (!text.includes("$")) return h("span", { text });
   return h("span", { "data-prose-tex": "", text: texTransform(text) });
+}
+
+function atlasBadges(row: ReturnType<typeof Model.index>["rows"][number]): HTMLElement[] {
+  assert(row !== undefined, "a catalog row exists");
+  const out: HTMLElement[] = [];
+  if (row.rk != null) out.push(h("span", { class: "atlas-badge num", text: `Atlas #${row.rk}` }));
+  const roleLabel = row.rl ?? (row.role_v2 ? (Model.ATLAS_ROLE_NAMES[row.role_v2] ?? row.role_v2) : "");
+  if (roleLabel) out.push(h("span", { class: `atlas-badge role-${row.role_v2 ?? "other"}`, text: roleLabel }));
+  const lad = row.ladder_v2 ?? row.lad;
+  if (lad) out.push(h("span", { class: "atlas-badge", text: lad }));
+  const roi = row.roi_score ?? row.pl;
+  if (roi != null) out.push(h("span", { class: "atlas-badge num", text: `ROI ${num(roi, 1)}` }));
+  if (row.twin_kind || (row.twin_cids && row.twin_cids.length > 0)) {
+    const label = row.twin_kind === "quantitative" ? "Quantitative ↔ Qualitative twin" : row.twin_kind === "qualitative" ? "Qualitative ↔ Quantitative twin" : "Paired twin";
+    out.push(h("span", { class: `atlas-badge twin-${row.twin_kind ?? "paired"}`, text: label }));
+  }
+  if (row.ts_papers != null && row.ts_papers > 0) {
+    out.push(h("span", { class: "atlas-badge num", text: `TS: ${row.ts_papers}p${row.ts_cats ? ` / ${row.ts_cats}c` : ""}` }));
+  }
+  return out;
 }
 
 function cellText(c: string, i: number, a: Agg): string {
@@ -604,8 +621,8 @@ function buildCols(): Record<string, ColMeta> {
   for (const k of Model.COMPONENTS) parts[k] = sorted(k, k);
   assert(Object.keys(parts).length === Model.COMPONENTS.length, "every component is a column");
   return {
-    atlas_rank: sorted("#", "atlas_rank"),
-    type: none("Type"), role: none("Role"), ladder: none("Area"),
+    atlas_rank: sorted("Atlas #", "atlas_rank"),
+    type: none("Type"), role: none("Atlas role"), ladder: none("Ladder"),
     leverage: sorted("Research ROI", "leverage"), twin: none("Twin"), ts_papers: sorted("TS papers", "ts_papers"),
     score: sorted("Score", "score"), interval: sorted("Interval", "lo"),
     ...parts,
@@ -675,14 +692,11 @@ function catalogRow(k: number, m: TableModel): HTMLElement {
   assert(r !== undefined, "an ordered row exists");
   const a = aggregateOf(IX.scores[i]!, m.weights, m.ok);
   const chosen = r.id === m.sel;
-  const hasRank = m.cols.includes("atlas_rank");
-  const restCols = hasRank ? m.cols.filter((c) => c !== "atlas_rank") : m.cols;
   return h("tr", { class: chosen ? "sel" : null, "aria-rowindex": k + 2, "aria-selected": chosen ? "true" : null },
-    hasRank ? h("td", { class: "num rank-col", text: cellText("atlas_rank", i, a) }) : null,
     h("th", { scope: "row", class: "name" },
       h("button", { type: "button", class: "link", onclick: later(selectScroll, r.id, "result") }, r.n),
-      h("span", { class: "preview", text: previewOf(i).replace(/\s+/g, " ").slice(0, 120) })),
-    catalogCells(restCols, i, a));
+      h("span", { class: "preview", text: previewOf(i).replace(/\s+/g, " ").slice(0, 160) })),
+    catalogCells(m.cols, i, a));
 }
 
 function drawRows(): void {
@@ -822,13 +836,10 @@ function headColumn(c: string, state: AppState): HTMLElement {
 function renderCatalogHead(state: AppState, cols: string[]): void {
   assert(typeof state !== "symbol", "renderCatalogHead takes a plain state");
   assert(Array.isArray(cols), "the columns are a list");
-  const hasRank = cols.includes("atlas_rank");
-  const restCols = hasRank ? cols.filter((c) => c !== "atlas_rank") : cols;
   put($("catalog-head"), h("tr", null,
-    hasRank ? headColumn("atlas_rank", state) : null,
     h("th", { scope: "col", "aria-sort": ariaSort(state.sort === "name", state) },
-      h("button", { type: "button", class: "sort", onclick: later(sortBy, "name") }, "Theorem")),
-    shownColumns(restCols, state)));
+      h("button", { type: "button", class: "sort", onclick: later(sortBy, "name") }, "Result")),
+    shownColumns(cols, state)));
 }
 
 function shownColumns(cols: string[], state: AppState): HTMLElement[] {
@@ -851,9 +862,7 @@ function renderCatalog(state: AppState, d: Derived): void {
   assert(typeof state.q === "string", "the query is text");
   if (document.activeElement !== q) q.value = state.q;
   for (const key of ["ladder", "grp", "arch", "cat", "acat"] as const) $<HTMLSelectElement>(`f-${key}`).value = state[key];
-  const sortSel = $<HTMLSelectElement>("f-sort");
-  if ([...sortSel.options].some((o) => o.value === state.sort)) sortSel.value = state.sort;
-  $("filter-count").textContent = `${d.counts.shown.toLocaleString("en")} of ${d.counts.records.toLocaleString("en")} results`;
+  $("filter-count").textContent = `${d.counts.shown} of ${d.counts.records} records shown (${d.counts.shownUnknown} with an unknown aggregate). ${d.counts.formalUnnamed.toLocaleString("en")} unnamed mathlib theorems stay unscored: ${D.packs.formal ? "the formal library below lists them" : "the full build (pipeline/fullbuild.py) lists them in its formal library"}.`;
   put($("chips"), ...d.filters.map(filterChip));
   $<HTMLButtonElement>("clear-filters").disabled = d.filters.length === 0;
   const cols: string[] = [];
@@ -1167,43 +1176,23 @@ function measurementsBlock(s: Surface, x: ReturnType<typeof detailOf>): Kid[] {
 
 function atlasTwinBtn(t: NonNullable<Surface["atlas"]>["twins"][number]): HTMLElement {
   assert(typeof t.id === "string", "a twin has an id");
-  const tag = t.twinKind === "quantitative" ? "quant" : t.twinKind === "qualitative" ? "qual" : "";
-  const label = `${t.rank != null ? `#${t.rank} ` : ""}${t.name}${tag ? ` (${tag})` : ""}`;
+  const tag = t.twinKind === "quantitative" ? "Quant" : t.twinKind === "qualitative" ? "Qual" : "";
+  const label = `${t.rank != null ? `#${t.rank} ` : ""}${t.name}${tag ? ` [${tag}]` : ""}`;
   return openBtn(t.id, label);
-}
-
-function conciseInfoGain(infoGain: string | null, whenToPull: string | null): string | null {
-  if (!infoGain && !whenToPull) return null;
-  if (!infoGain) return whenToPull;
-  if (!whenToPull || infoGain.length >= 190) return infoGain;
-  const igWords = new Set(infoGain.toLowerCase().split(/\W+/).filter((w) => w.length > 4));
-  const wtpWords = whenToPull.toLowerCase().split(/\W+/).filter((w) => w.length > 4);
-  const overlap = wtpWords.filter((w) => igWords.has(w)).length;
-  if (wtpWords.length > 0 && overlap / wtpWords.length > 0.45) return infoGain;
-  const trimmed = infoGain.replace(/[.!?\s]+$/, "");
-  return `${trimmed}. ${whenToPull}`;
-}
-
-function atlasTelemetryLine(a: NonNullable<Surface["atlas"]>): string {
-  const parts: string[] = [];
-  if (a.roiScore != null) parts.push(`ROI ${num(a.roiScore, 1)}`);
-  if (a.tsPapers != null && a.tsPapers > 0) parts.push(`TheoremSearch: ${a.tsPapers} paper${a.tsPapers === 1 ? "" : "s"} across ${a.tsCats ?? 0} categor${a.tsCats === 1 ? "y" : "ies"}`);
-  if (a.homonymNote) parts.push(`Note: ${a.homonymNote}`);
-  return parts.join(" · ");
 }
 
 function atlasCard(s: Surface): HTMLElement | null {
   const a = s.atlas;
   if (!a) return null;
-  const ig = conciseInfoGain(a.infoGain, a.whenToPull);
-  const shownTwins = a.twins.slice(0, 2);
-  const extraTwins = a.twins.length - shownTwins.length;
-  const footer = atlasTelemetryLine(a);
-  if (!ig && !shownTwins.length && !footer) return null;
-  return h("section", { class: "atlas-card", "aria-label": "Research Atlas summary" },
-    ig ? h("p", { class: "atlas-ig" }, h("span", { class: "atlas-label", text: "Info gain · " }), inlineTexSpan(ig)) : null,
-    shownTwins.length ? h("p", { class: "atlas-twins" }, h("span", { class: "atlas-label", text: "Twin · " }), commaList(shownTwins, atlasTwinBtn), extraTwins > 0 ? h("span", { class: "note", text: ` (+${extraTwins} more)` }) : null) : null,
-    footer ? h("p", { class: "note atlas-telemetry", text: footer }) : null);
+  const r = IX.rows[s.i]!;
+  return h("section", { class: "atlas-card inset", "aria-label": "Two-Axis Research Atlas" },
+    h("div", { class: "atlas-badges" }, atlasBadges(r)),
+    a.partName ? h("p", { class: "note", text: a.partName }) : null,
+    a.homonymNote ? h("p", { class: "note", text: `Disambiguation: ${a.homonymNote}` }) : null,
+    a.infoGain ? h("p", null, h("strong", { text: "Info Gain (Research ROI): " }), inlineTexSpan(a.infoGain)) : null,
+    a.whenToPull ? h("p", null, h("strong", { text: "When to pull: " }), inlineTexSpan(a.whenToPull)) : null,
+    a.twins.length ? h("p", { class: "atlas-twins" }, h("strong", { text: "Qual ↔ Quant twins: " }), commaList(a.twins, atlasTwinBtn)) : null,
+    a.tsPapers != null ? h("p", { class: "note", text: `TheoremSearch telemetry: ${a.tsPapers} arXiv paper${a.tsPapers === 1 ? "" : "s"} across ${a.tsCats ?? 0} categor${a.tsCats === 1 ? "y" : "ies"} (atomic proof-step tools may have low statement-level name counts despite frequent proof usage).` }) : null);
 }
 
 function resultHeader(s: Surface, x: ReturnType<typeof detailOf>, nextList: HTMLElement[]): Kid[] {
@@ -1211,16 +1200,14 @@ function resultHeader(s: Surface, x: ReturnType<typeof detailOf>, nextList: HTML
   const r = IX.rows[s.i]!;
   const rels = s.relations;
   assert(r !== undefined, "the selected row exists");
-  const atlasLine = quietAtlasLine(r);
   return [
-    h("p", { class: "eyebrow" },
-      atlasLine ? h("span", { text: atlasLine }) : [h("span", { text: r.t }), h("span", { text: `${Model.LEVEL_NAMES[r.lv]} level` })]),
+    h("p", { class: "eyebrow" }, h("span", { text: r.t }), h("span", { text: s.id }), h("span", { text: `${Model.LEVEL_NAMES[r.lv]} level` })),
     h("h2", { id: "result-name", text: r.n }),
     x.al.length ? h("p", { class: "note", text: `Also called: ${x.al.join("; ")}.` }) : null,
     atlasCard(s),
-    h("p", { class: "note", text: `Categories: ${r.cat.map(catName).join(", ") || "unclassified"}.` }),
+    h("p", { class: "note", text: `Theorem categories: ${r.cat.map(catName).join(", ") || "unclassified"}. Application categories (judged from the evidence: where the result is applied): ${r.acat.map(catName).join(", ") || "none"}.` }),
     rels["candidate-identity"] ? h("p", { class: "callout" }, "Possibly the same result (not merged, uncertain): ", commaList(rels["candidate-identity"].items, relBtn)) : null,
-    h("details", { class: "next-drawer" }, h("summary", { text: "Actions & links" }), h("ul", { class: "next" }, nextList)),
+    h("h3", { text: "Next actions" }), h("ul", { class: "next" }, nextList),
   ];
 }
 
@@ -2733,7 +2720,7 @@ function applySelect(el: HTMLSelectElement, key: string): void {
 function fillFilterOptions(): void {
   assert(typeof document === "object", "fillFilterOptions runs in a page");
   assert(TAX.categories.length > 0, "the taxonomy has categories");
-  const ladderOpts: HTMLElement[] = [h("option", { value: "", text: "All 9 areas" })];
+  const ladderOpts: HTMLElement[] = [h("option", { value: "", text: "Any ladder (16)" })];
   for (const lad of Model.ATLAS_LADDERS) ladderOpts.push(h("option", { value: lad, text: lad }));
   put($("f-ladder"), ...ladderOpts);
   fillSelect("f-grp", TAX.groups, "Any group");
@@ -2744,11 +2731,6 @@ function fillFilterOptions(): void {
     const el = $<HTMLSelectElement>(`f-${key}`);
     el.addEventListener("change", later(applySelect, el, key));
   }
-  const sortSel = $<HTMLSelectElement>("f-sort");
-  sortSel.addEventListener("change", () => {
-    const key = sortSel.value;
-    app.set({ sort: key, dir: key === "name" || key === "atlas_rank" ? "asc" : "desc" });
-  });
   put($("taxonomy-ids"), ...[...TAX.groups, ...TAX.archives, ...TAX.categories].map(taxOption));
   const names: HTMLElement[] = [];
   for (const r of IX.rows) names.push(h("option", { value: r.n }));
