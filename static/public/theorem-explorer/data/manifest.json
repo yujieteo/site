@@ -12,8 +12,8 @@
   "packs": {
     "core": {
       "path": "/theorem-explorer/data/core.json.gz",
-      "bytes": 330787,
-      "sha256": "e47d8ac68c4bc9a804bdcdacd7917eaa3c4d862195f9ccdc0d521b4513e4c8e2"
+      "bytes": 347946,
+      "sha256": "f3592cc5dd8b1d3fab5fe244bc1f38afabc32fc57c02a41d4aecfa73d683c14e"
     },
     "detail": {
       "path": "/theorem-explorer/data/detail.json.gz",

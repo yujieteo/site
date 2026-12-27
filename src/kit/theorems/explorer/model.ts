@@ -48,9 +48,9 @@ const RESULT_TYPES = ["theorem", "lemma", "inequality", "identity", "principle",
 const VIEWS = ["learn", "catalog", "concepts", "compare", "connections", "tree", "fields", "popularity", "about"];
 const CASES = ["tail-binomial", "existence-ksat", "union-three", "euler-genus-two"];
 const SOURCES = ["any", "mathlib", "wikidata", "wikipedia", "nlab", "theoremsearch", "theoremgraph", "freek100", "overview", "undergrad", "curated", "arxiv"];
-const SORTS = ["score", "learn", "lo", "hi", "name", ...COMPONENTS, "level", "statement", "proof", "dependents", "uses", "year"];
-const COLUMNS = ["type", "score", "interval", ...COMPONENTS, "conf", "formal", "level", "effort", "statement", "proof", "dependents", "uses", "year", "fields"];
-const DEFAULT_COLUMNS = "type,score,interval,eff,res,pra,rea,hyp,pro,app,conf,formal,level";
+const SORTS = ["leverage", "score", "learn", "lo", "hi", "name", ...COMPONENTS, "level", "statement", "proof", "dependents", "uses", "year"];
+const COLUMNS = ["type", "leverage", "score", "interval", ...COMPONENTS, "conf", "formal", "level", "effort", "statement", "proof", "dependents", "uses", "year", "fields"];
+const DEFAULT_COLUMNS = "type,leverage,score,interval,eff,res,pra,rea,hyp,pro,app,conf,formal,level";
 const NO_YEAR = 2100;
 
 const CONCEPT_COMPONENTS = ["uni", "res", "pra", "rea", "lpb", "exa", "cmp"];
@@ -124,7 +124,7 @@ function resultFields() {
     w_pro: int("Custom weight: proof simplicity", 5, 0, 100),
     w_app: int("Custom weight: application simplicity", 5, 0, 100),
     q: str("Search"),
-    sort: en("sort", "Sort by", SORTS, "score"),
+    sort: en("sort", "Sort by", SORTS, "leverage"),
     dir: en("dir", "Sort direction", ["desc", "asc"], "desc"),
     rtype: en("rtype", "Result type", ["results", "all", ...RESULT_TYPES, "non-results", "unscored"], "results"),
     grp: str("arXiv group"),
@@ -571,6 +571,7 @@ function sortKey(sort: string, ix: Index, i: number, ctx: Ctx) {
   const r = ix.rows[i]!;
   const a = ctx.agg[i]!;
   switch (sort) {
+    case "leverage": return r.pl ?? null;
     case "score": return a.v;
     case "lo": return a.lo;
     case "hi": return a.hi;
@@ -1792,7 +1793,7 @@ function orderOf(state: AppState, ix: Index, ctx: Ctx): number[] {
     if (kb === null && ka !== null) return -1;
     if (ka !== null && kb !== null && ka !== kb) return sign * (ka - kb);
 
-    return agg[b]!.hi - agg[a]!.hi || ix.rows[a]!.n.localeCompare(ix.rows[b]!.n) || a - b;
+    return agg[b]!.hi - agg[a]!.hi || (ix.rows[b]!.pl ?? -1) - (ix.rows[a]!.pl ?? -1) || ix.rows[a]!.n.localeCompare(ix.rows[b]!.n) || a - b;
   });
   if (state.sort === "name") order.sort((a, b) => sign * ix.rows[a]!.n.localeCompare(ix.rows[b]!.n) || a - b);
   assert(order.length <= ix.rows.length, "the order lists each row at most once");
@@ -1823,7 +1824,7 @@ function recommendations(data: Dataset, ix: Index, agg: Agg[], order: number[], 
   assert(typeof data.snapshot.id === "string", "the snapshot has an id");
   assert(Array.isArray(order), "the order is a list");
   const knownMap = knownOf(data);
-  const recIdx = order.filter((i) => learn.out.has(i)).sort((a, b) => learn.out.get(b)!.key - learn.out.get(a)!.key || learn.out.get(b)!.hi - learn.out.get(a)!.hi || ix.rows[a]!.n.localeCompare(ix.rows[b]!.n) || a - b);
+  const recIdx = order.filter((i) => learn.out.has(i)).sort((a, b) => learn.out.get(b)!.key - learn.out.get(a)!.key || learn.out.get(b)!.hi - learn.out.get(a)!.hi || (ix.rows[b]!.pl ?? -1) - (ix.rows[a]!.pl ?? -1) || ix.rows[a]!.n.localeCompare(ix.rows[b]!.n) || a - b);
   const recs = recIdx.slice(0, 25).map((i) => {
     const rec = learn.out.get(i)!;
     const r = ix.rows[i]!;
