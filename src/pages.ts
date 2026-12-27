@@ -332,7 +332,7 @@ export function minuteCrypticPage(): string {
 export function theoremExplorerPage(): string {
   const article = `<article><h1>Theorem Explorer</h1>
 <p class="meta muted">25 Dec 2026 · 3,103 results (2,740 scored) · 11,913 concepts · <a href="/theorem-learner/">Theorem Learner</a> · <a href="/theorem-explorer/data/manifest.json">Manifest</a></p>
-<p class="meta muted">PDFs (Researcher order): <a href="/theorem-explorer/pdf/researcher-proofs.pdf">All 3,127 proofs (1,312 pp.)</a> · <a href="/theorem-explorer/pdf/researcher-recall-list.pdf">All 2,055 theorems, no proofs (192 pp.)</a> · <a href="/theorem-explorer/pdf/researcher-proof-notes.pdf">Proof notes #1–#186 (41 pp.)</a></p>
+<p class="meta muted">PDFs (Researcher order): <a href="/theorem-explorer/pdf/researcher-proofs.pdf">All 3,127 proofs (1,312 pp.)</a> · <a href="/theorem-explorer/pdf/researcher-recall-list.pdf">All 2,055 theorems, no proofs (192 pp.)</a> · <a href="/theorem-explorer/pdf/researcher-proof-notes.pdf">Proof notes #1–#186 (40 pp.)</a></p>
 <p>Browse 3,103 named mathematical results (2,740 scored on seven rubric dials) and 11,913 concepts from mathlib4, nLab, Wikidata, Wikipedia, and TheoremSearch. Filter by arXiv topic, trace prerequisite trees, compare bounds, or see what to learn next.</p>
 <noscript><p>The interactive catalogue, prerequisite trees, and exports need JavaScript. Download the dataset manifest at <a href="/theorem-explorer/data/manifest.json"><code>/theorem-explorer/data/manifest.json</code></a> and metadata at <a href="/theorem-explorer/data/meta.json"><code>/theorem-explorer/data/meta.json</code></a>.</p></noscript>
 ${THEOREM_EXPLORER_BODY}</article>`;
@@ -343,7 +343,7 @@ ${THEOREM_EXPLORER_BODY}</article>`;
 export function theoremLearnerPage(): string {
   const article = `<article><h1>Theorem Learner</h1>
 <p class="meta muted">25 Dec 2026 · 2,055 theorems · 3,127 proofs · 12,247 steps · <a href="/theorem-explorer/">Theorem Explorer</a> · <a href="/theorem-learner/data/manifest.json">Manifest</a></p>
-<p class="meta muted">PDFs (Researcher order): <a href="/theorem-explorer/pdf/researcher-proofs.pdf">All 3,127 proofs (1,312 pp.)</a> · <a href="/theorem-explorer/pdf/researcher-recall-list.pdf">All 2,055 theorems, no proofs (192 pp.)</a> · <a href="/theorem-explorer/pdf/researcher-proof-notes.pdf">Proof notes #1–#186 (41 pp.)</a></p>
+<p class="meta muted">PDFs (Researcher order): <a href="/theorem-explorer/pdf/researcher-proofs.pdf">All 3,127 proofs (1,312 pp.)</a> · <a href="/theorem-explorer/pdf/researcher-recall-list.pdf">All 2,055 theorems, no proofs (192 pp.)</a> · <a href="/theorem-explorer/pdf/researcher-proof-notes.pdf">Proof notes #1–#186 (40 pp.)</a></p>
 <p>Pick any of 2,055 mathematical theorems and walk through 3,127 proofs (12,247 steps) one move at a time. Each step highlights which hypotheses it uses, and every marked concept word opens a definition reminder in place.</p>
 <noscript><p>The interactive proof reader, theory graph, and concept reminders need JavaScript. Download the dataset manifest at <a href="/theorem-learner/data/manifest.json"><code>/theorem-learner/data/manifest.json</code></a> and metadata at <a href="/theorem-learner/data/meta.json"><code>/theorem-learner/data/meta.json</code></a>.</p></noscript>
 ${THEOREM_LEARNER_BODY}</article>`;
