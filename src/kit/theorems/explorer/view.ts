@@ -480,14 +480,18 @@ function recActions(r: Rec, state: AppState, depth: number): HTMLElement {
 function recItem(r: Rec, state: AppState, depth: number): HTMLElement {
   assert(typeof r !== "symbol", "recItem takes a plain r");
   const x = DET[r.i];
+  const row = IX.rows[r.i]!;
   assert(x !== undefined, "a recommendation has detail");
   const why = x.why.split(/(?<=\.)\s/)[0];
   const comps = Object.entries(r.comps as Record<string, number[]>).map(compText).join("; ");
+  const atlasTags = atlasBadges(row);
   return h("li", { class: "rec" },
     h("div", { class: "rec-head" },
       openBtn(r.id, r.name),
       h("span", { class: "num priority", text: r.complete ? `Priority ${num(r.p, 1)}` : `Priority incomplete: ${num(r.lo, 1)} to ${num(r.hi, 1)}` })),
+    atlasTags.length ? h("div", { class: "atlas-badges" }, atlasTags) : null,
     h("p", { class: "note", text: recNote(r) }),
+    row.info_gain ? h("p", null, h("strong", { text: "Info Gain (ROI): " }), inlineTexSpan(row.info_gain)) : null,
     h("p", null, h("strong", { text: "Why it matters: " }), why),
     h("p", null, h("strong", { text: "Missing prerequisites: " }), r.missing.length ? commaList(r.missing, refBtn) : "no prerequisite result recorded", x.cn.length ? `. Concepts: ${x.cn.join(", ")}.` : "."),
     h("p", null, recEffort(r), "."),
@@ -538,14 +542,51 @@ function fieldNames(cats: number[]): string {
   return names.join(" ");
 }
 
+function twinLabel(kind: string | null | undefined, count: number): string {
+  assert(count >= 0, "twin count is not negative");
+  if (kind === "quantitative") return count > 0 ? `Quant (${count})` : "Quant";
+  if (kind === "qualitative") return count > 0 ? `Qual (${count})` : "Qual";
+  return count > 0 ? `Twin (${count})` : "";
+}
+
+function inlineTexSpan(text: string): HTMLElement {
+  assert(typeof text === "string", "inline TeX text is a string");
+  if (!text.includes("$")) return h("span", { text });
+  return h("span", { "data-prose-tex": "", text: texTransform(text) });
+}
+
+function atlasBadges(row: ReturnType<typeof Model.index>["rows"][number]): HTMLElement[] {
+  assert(row !== undefined, "a catalog row exists");
+  const out: HTMLElement[] = [];
+  if (row.rk != null) out.push(h("span", { class: "atlas-badge num", text: `Atlas #${row.rk}` }));
+  const roleLabel = row.rl ?? (row.role_v2 ? (Model.ATLAS_ROLE_NAMES[row.role_v2] ?? row.role_v2) : "");
+  if (roleLabel) out.push(h("span", { class: `atlas-badge role-${row.role_v2 ?? "other"}`, text: roleLabel }));
+  const lad = row.ladder_v2 ?? row.lad;
+  if (lad) out.push(h("span", { class: "atlas-badge", text: lad }));
+  const roi = row.roi_score ?? row.pl;
+  if (roi != null) out.push(h("span", { class: "atlas-badge num", text: `ROI ${num(roi, 1)}` }));
+  if (row.twin_kind || (row.twin_cids && row.twin_cids.length > 0)) {
+    const label = row.twin_kind === "quantitative" ? "Quantitative ↔ Qualitative twin" : row.twin_kind === "qualitative" ? "Qualitative ↔ Quantitative twin" : "Paired twin";
+    out.push(h("span", { class: `atlas-badge twin-${row.twin_kind ?? "paired"}`, text: label }));
+  }
+  if (row.ts_papers != null && row.ts_papers > 0) {
+    out.push(h("span", { class: "atlas-badge num", text: `TS: ${row.ts_papers}p${row.ts_cats ? ` / ${row.ts_cats}c` : ""}` }));
+  }
+  return out;
+}
+
 function cellText(c: string, i: number, a: Agg): string {
   const row = IX.rows[i]!;
   assert(row !== undefined, "a catalog row exists");
   assert(c in COLS, "a column is known");
   switch (c) {
+    case "atlas_rank": return row.rk != null ? `#${row.rk}` : "";
     case "type": return row.t.replace("not-a-result:", "not a result: ");
-    case "role": return row.rl ?? "";
-    case "leverage": return row.pl != null ? num(row.pl, 1) : "";
+    case "role": return row.rl ?? (row.role_v2 ? (Model.ATLAS_ROLE_NAMES[row.role_v2] ?? row.role_v2) : "");
+    case "ladder": return row.ladder_v2 ?? row.lad ?? "";
+    case "leverage": return (row.roi_score ?? row.pl) != null ? num(row.roi_score ?? row.pl, 1) : "";
+    case "twin": return twinLabel(row.twin_kind, row.twin_cids?.length ?? 0);
+    case "ts_papers": return row.ts_papers != null ? (row.ts_cats ? `${row.ts_papers}p / ${row.ts_cats}c` : `${row.ts_papers}p`) : "";
     case "score": return fmt(a.v);
     case "interval": return a.v === null && a.missing[0] !== "weights" ? `${num(a.lo, 2)} to ${num(a.hi, 2)}` : "";
     case "conf": return row.c + (row.c2 ? ` / ${row.c2}` : "");
@@ -580,7 +621,10 @@ function buildCols(): Record<string, ColMeta> {
   for (const k of Model.COMPONENTS) parts[k] = sorted(k, k);
   assert(Object.keys(parts).length === Model.COMPONENTS.length, "every component is a column");
   return {
-    type: none("Type"), role: none("Role"), leverage: sorted("Tool score", "leverage"), score: sorted("Score", "score"), interval: sorted("Interval", "lo"),
+    atlas_rank: sorted("Atlas #", "atlas_rank"),
+    type: none("Type"), role: none("Atlas role"), ladder: none("Ladder"),
+    leverage: sorted("Research ROI", "leverage"), twin: none("Twin"), ts_papers: sorted("TS papers", "ts_papers"),
+    score: sorted("Score", "score"), interval: sorted("Interval", "lo"),
     ...parts,
     conf: none("Confidence"), formal: none("Formal"), level: sorted("Level", "level"), effort: none("Effort u/a/p"),
     statement: sorted("Statement tokens", "statement"), proof: sorted("Proof tokens", "proof"), dependents: sorted("Dependents", "dependents"),
@@ -625,16 +669,19 @@ function filterEvidence(evs: Evidence[], kinds: string[]): Evidence[] {
 
 function previewOf(i: number): string {
   assert(typeof i !== "symbol", "previewOf takes a plain i");
+  const r = IX.rows[i]!;
   const x = DET[i]!;
   assert(x !== undefined, "a catalog row has detail");
+  if (r.info_gain) return r.info_gain.replace(/\$/g, "");
   return x.concl ?? (findEvidence(x.evs, "source statement")?.claim ?? x.wd ?? "");
 }
 
 function catalogCells(cols: string[], i: number, a: Agg): HTMLElement[] {
   assert(Array.isArray(cols), "columns are a list");
   assert(i >= 0 && i < IX.rows.length, "a cell row is in the catalog");
+  const textCols = new Set(["fields", "type", "role", "ladder", "twin"]);
   const cells: HTMLElement[] = [];
-  for (const c of cols) cells.push(h("td", { class: c === "fields" || c === "type" ? null : "num", text: cellText(c, i, a) }));
+  for (const c of cols) cells.push(h("td", { class: textCols.has(c) ? null : "num", text: cellText(c, i, a) }));
   return cells;
 }
 
@@ -772,7 +819,8 @@ function sortBy(key: string): void {
   assert(typeof key !== "symbol", "sortBy takes a plain key");
   assert(key.length > 0, "a sort has a key");
   const s = app.state;
-  app.set(s.sort === key ? { dir: s.dir === "asc" ? "desc" : "asc" } : { sort: key, dir: key === "name" ? "asc" : "desc" });
+  const defaultDir = key === "name" || key === "atlas_rank" ? "asc" : "desc";
+  app.set(s.sort === key ? { dir: s.dir === "asc" ? "desc" : "asc" } : { sort: key, dir: defaultDir });
 }
 
 function headColumn(c: string, state: AppState): HTMLElement {
@@ -813,7 +861,7 @@ function renderCatalog(state: AppState, d: Derived): void {
   const q = $<HTMLInputElement>("q");
   assert(typeof state.q === "string", "the query is text");
   if (document.activeElement !== q) q.value = state.q;
-  for (const key of ["grp", "arch", "cat", "acat"] as const) $<HTMLSelectElement>(`f-${key}`).value = state[key];
+  for (const key of ["ladder", "grp", "arch", "cat", "acat"] as const) $<HTMLSelectElement>(`f-${key}`).value = state[key];
   $("filter-count").textContent = `${d.counts.shown} of ${d.counts.records} records shown (${d.counts.shownUnknown} with an unknown aggregate). ${d.counts.formalUnnamed.toLocaleString("en")} unnamed mathlib theorems stay unscored: ${D.packs.formal ? "the formal library below lists them" : "the full build (pipeline/fullbuild.py) lists them in its formal library"}.`;
   put($("chips"), ...d.filters.map(filterChip));
   $<HTMLButtonElement>("clear-filters").disabled = d.filters.length === 0;
@@ -1126,6 +1174,27 @@ function measurementsBlock(s: Surface, x: ReturnType<typeof detailOf>): Kid[] {
     h("details", null, h("summary", { text: `Relations (${relationTotal(rels)})` }), relationList(rels))];
 }
 
+function atlasTwinBtn(t: NonNullable<Surface["atlas"]>["twins"][number]): HTMLElement {
+  assert(typeof t.id === "string", "a twin has an id");
+  const tag = t.twinKind === "quantitative" ? "Quant" : t.twinKind === "qualitative" ? "Qual" : "";
+  const label = `${t.rank != null ? `#${t.rank} ` : ""}${t.name}${tag ? ` [${tag}]` : ""}`;
+  return openBtn(t.id, label);
+}
+
+function atlasCard(s: Surface): HTMLElement | null {
+  const a = s.atlas;
+  if (!a) return null;
+  const r = IX.rows[s.i]!;
+  return h("section", { class: "atlas-card inset", "aria-label": "Two-Axis Research Atlas" },
+    h("div", { class: "atlas-badges" }, atlasBadges(r)),
+    a.partName ? h("p", { class: "note", text: a.partName }) : null,
+    a.homonymNote ? h("p", { class: "note", text: `Disambiguation: ${a.homonymNote}` }) : null,
+    a.infoGain ? h("p", null, h("strong", { text: "Info Gain (Research ROI): " }), inlineTexSpan(a.infoGain)) : null,
+    a.whenToPull ? h("p", null, h("strong", { text: "When to pull: " }), inlineTexSpan(a.whenToPull)) : null,
+    a.twins.length ? h("p", { class: "atlas-twins" }, h("strong", { text: "Qual ↔ Quant twins: " }), commaList(a.twins, atlasTwinBtn)) : null,
+    a.tsPapers != null ? h("p", { class: "note", text: `TheoremSearch telemetry: ${a.tsPapers} arXiv paper${a.tsPapers === 1 ? "" : "s"} across ${a.tsCats ?? 0} categor${a.tsCats === 1 ? "y" : "ies"} (atomic proof-step tools may have low statement-level name counts despite frequent proof usage).` }) : null);
+}
+
 function resultHeader(s: Surface, x: ReturnType<typeof detailOf>, nextList: HTMLElement[]): Kid[] {
   assert(typeof s !== "symbol", "resultHeader takes a plain s");
   const r = IX.rows[s.i]!;
@@ -1135,6 +1204,7 @@ function resultHeader(s: Surface, x: ReturnType<typeof detailOf>, nextList: HTML
     h("p", { class: "eyebrow" }, h("span", { text: r.t }), h("span", { text: s.id }), h("span", { text: `${Model.LEVEL_NAMES[r.lv]} level` })),
     h("h2", { id: "result-name", text: r.n }),
     x.al.length ? h("p", { class: "note", text: `Also called: ${x.al.join("; ")}.` }) : null,
+    atlasCard(s),
     h("p", { class: "note", text: `Theorem categories: ${r.cat.map(catName).join(", ") || "unclassified"}. Application categories (judged from the evidence: where the result is applied): ${r.acat.map(catName).join(", ") || "none"}.` }),
     rels["candidate-identity"] ? h("p", { class: "callout" }, "Possibly the same result (not merged, uncertain): ", commaList(rels["candidate-identity"].items, relBtn)) : null,
     h("h3", { text: "Next actions" }), h("ul", { class: "next" }, nextList),
@@ -2650,11 +2720,14 @@ function applySelect(el: HTMLSelectElement, key: string): void {
 function fillFilterOptions(): void {
   assert(typeof document === "object", "fillFilterOptions runs in a page");
   assert(TAX.categories.length > 0, "the taxonomy has categories");
+  const ladderOpts: HTMLElement[] = [h("option", { value: "", text: "Any ladder (16)" })];
+  for (const lad of Model.ATLAS_LADDERS) ladderOpts.push(h("option", { value: lad, text: lad }));
+  put($("f-ladder"), ...ladderOpts);
   fillSelect("f-grp", TAX.groups, "Any group");
   fillSelect("f-arch", TAX.archives, "Any archive");
   fillSelect("f-cat", TAX.categories, "Any category");
   fillSelect("f-acat", TAX.categories, "Any application category");
-  for (const key of ["grp", "arch", "cat", "acat"]) {
+  for (const key of ["ladder", "grp", "arch", "cat", "acat"]) {
     const el = $<HTMLSelectElement>(`f-${key}`);
     el.addEventListener("change", later(applySelect, el, key));
   }
@@ -2692,7 +2765,7 @@ function defaultsOf(keys: readonly (keyof typeof Model.FIELDS)[]): Patch {
 function clearFilters(): void {
   assert(typeof document === "object", "clearFilters runs in a page");
   assert(typeof window === "object", "clearFilters has a window");
-  app.set(defaultsOf(["q", "rtype", "grp", "arch", "cat", "acat", "level", "formal", "source", "ev", "cons", "min_hyp", "min_pro", "min_app", "y0", "y1", "incase", "known"]));
+  app.set(defaultsOf(["q", "rtype", "role", "ladder", "twin", "grp", "arch", "cat", "acat", "level", "formal", "source", "ev", "cons", "min_hyp", "min_pro", "min_app", "y0", "y1", "incase", "known"]));
 }
 
 function clearConceptFilters(): void {

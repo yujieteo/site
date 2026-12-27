@@ -511,6 +511,17 @@ export interface CoreRow {
   rk?: number | null;
   rl?: string | null;
   lad?: string | null;
+  role_v2?: string | null;
+  ladder_v2?: string | null;
+  atlas_part?: number | null;
+  roi_score?: number | null;
+  info_gain?: string | null;
+  when_to_pull?: string | null;
+  twin_kind?: string | null;
+  twin_cids?: string[];
+  ts_papers?: number | null;
+  ts_cats?: number | null;
+  homonym_note?: string | null;
 }
 
 export type CorePack = {

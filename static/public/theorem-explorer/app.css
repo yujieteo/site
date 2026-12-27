@@ -125,3 +125,15 @@ ul.outline li.known > button.link { color: var(--muted); }
 .concept-table td { white-space: nowrap; }
 .tag-presets { display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: center; }
 .ptags { width: 100%; }
+
+/* Two-Axis Research Atlas badges and summary card. */
+.atlas-badges { display: flex; flex-wrap: wrap; gap: var(--space-1) var(--space-2); margin: var(--space-1) 0 var(--space-2); }
+.atlas-badge { display: inline-flex; align-items: center; padding: 2px 8px; border: 1px solid var(--border); border-radius: 999px; background: var(--chip); color: var(--ink); font-size: var(--text-xs); font-weight: 500; }
+.atlas-badge.role-lodestar { border-color: var(--c3); color: var(--c3); }
+.atlas-badge.role-working_hub { border-color: var(--c1); color: var(--c1); }
+.atlas-badge.role-concrete_anchor { border-color: var(--c4); color: var(--c4); }
+.atlas-badge.role-landmark { border-color: var(--c2); color: var(--c2); }
+.atlas-badge.twin-quantitative, .atlas-badge.twin-qualitative { border-color: var(--c1); }
+.atlas-card { margin: var(--space-3) 0; }
+.atlas-card p:last-child { margin-bottom: 0; }
+.atlas-twins { overflow-wrap: anywhere; }

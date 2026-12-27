@@ -48,9 +48,44 @@ const RESULT_TYPES = ["theorem", "lemma", "inequality", "identity", "principle",
 const VIEWS = ["learn", "catalog", "concepts", "compare", "connections", "tree", "fields", "popularity", "about"];
 const CASES = ["tail-binomial", "existence-ksat", "union-three", "euler-genus-two"];
 const SOURCES = ["any", "mathlib", "wikidata", "wikipedia", "nlab", "theoremsearch", "theoremgraph", "freek100", "overview", "undergrad", "curated", "arxiv"];
-const SORTS = ["leverage", "score", "learn", "lo", "hi", "name", ...COMPONENTS, "level", "statement", "proof", "dependents", "uses", "year"];
-const COLUMNS = ["type", "role", "leverage", "score", "interval", ...COMPONENTS, "conf", "formal", "level", "effort", "statement", "proof", "dependents", "uses", "year", "fields"];
-const DEFAULT_COLUMNS = "type,role,leverage,score,interval,eff,res,pra,rea,hyp,pro,app,conf,formal,level";
+const ATLAS_ROLES = ["lodestar", "working_hub", "concrete_anchor", "landmark", "infrastructure", "archive"] as const;
+const ATLAS_ROLE_NAMES: Record<string, string> = {
+  lodestar: "Lodestar",
+  working_hub: "Working Hub",
+  concrete_anchor: "Concrete Anchor",
+  landmark: "Destination Landmark",
+  infrastructure: "Background Infrastructure",
+  archive: "Corollary / Archive",
+};
+const ATLAS_LADDERS = [
+  "PDE, Sobolev & Regularity",
+  "Harmonic Analysis, Singular Integrals & Transforms",
+  "Optimization, Control & Convexity",
+  "Concentration, Statistical Learning & High-Dim Probability",
+  "Stochastic Calculus, Martingales & Random Matrices",
+  "Measure, Integration & Ergodic Dynamics",
+  "Generating, Special Functions & Asymptotics",
+  "Compactness, Functional Analysis & Operator Algebras",
+  "Trace, Spectral & Mathematical Physics",
+  "Boundary, Residue & Index Theory",
+  "Riemannian, Metric & Symplectic Geometry",
+  "Topology, Fibrations & Spectral Sequences",
+  "Algebraic Geometry, Sheaves & Birational MMP",
+  "Number Theory, Automorphic Forms & Arithmetic Geometry",
+  "Algebra, Groups & Representation Theory",
+  "Combinatorics, Logic & Category Theory",
+] as const;
+const ATLAS_PART_NAMES: Record<number, string> = {
+  1: "Part I: Apex Research Spine",
+  2: "Part II: Core Working Engines & Twin Pairs",
+  3: "Part III: Domain Specialist Library",
+  4: "Part IV: Destination Landmarks",
+  5: "Part V: Background Infrastructure",
+  6: "Part VI: Classical Corollaries & Archive",
+};
+const SORTS = ["leverage", "atlas_rank", "ts_papers", "score", "learn", "lo", "hi", "name", ...COMPONENTS, "level", "statement", "proof", "dependents", "uses", "year"];
+const COLUMNS = ["atlas_rank", "type", "role", "ladder", "leverage", "twin", "ts_papers", "score", "interval", ...COMPONENTS, "conf", "formal", "level", "effort", "statement", "proof", "dependents", "uses", "year", "fields"];
+const DEFAULT_COLUMNS = "atlas_rank,role,ladder,leverage,twin,ts_papers,score,eff,res,pra,rea,conf,formal,level";
 const NO_YEAR = 2100;
 
 const CONCEPT_COMPONENTS = ["uni", "res", "pra", "rea", "lpb", "exa", "cmp"];
@@ -127,6 +162,9 @@ function resultFields() {
     sort: en("sort", "Sort by", SORTS, "leverage"),
     dir: en("dir", "Sort direction", ["desc", "asc"], "desc"),
     rtype: en("rtype", "Result type", ["results", "all", ...RESULT_TYPES, "non-results", "unscored"], "results"),
+    role: en("role", "Atlas role", ["any", ...ATLAS_ROLES], "any"),
+    ladder: str("Atlas ladder"),
+    twin: en("twin", "Qual/Quant twin", ["any", "paired", "qualitative", "quantitative"], "any"),
     grp: str("arXiv group"),
     arch: str("arXiv archive"),
     cat: str("arXiv category"),
@@ -204,6 +242,7 @@ type AppState = StateOf<typeof FIELDS>;
 
 function buildExamples(): Example[] {
   return [
+    { id: "atlas-lodestars", label: "Atlas Lodestars across 16 Ladders", state: { view: "catalog", role: "lodestar", sort: "atlas_rank", dir: "asc" } },
     { id: "calibration", label: "Calibration cases, Researcher weights", state: { view: "catalog", preset: "researcher", rtype: "all", pins: "nm:union-bound,nm:pigeonhole-principle,wd:Q4975963,wd:Q755991", sel: "wd:Q4975963" } },
     { id: "tail-bounds", label: "Tail bounds for 100 coin flips", state: { view: "compare", cmp: "tail-binomial" } },
     { id: "local-lemma", label: "Union bound against the local lemma", state: { view: "compare", cmp: "existence-ksat", preset: "practitioner" } },
@@ -334,6 +373,8 @@ function buildIndex(data: Dataset) {
   const scores2 = rows.map((r) => (r.s2 ? parseScores(r.s2) : null));
   const isResult = rows.map((r) => !r.t.startsWith("not-a-result"));
   const text = rows.map((r) => [r.q, r.id.toLowerCase(), (r.decl ?? "").toLowerCase(), r.t,
+    (r.ladder_v2 ?? r.lad ?? "").toLowerCase(), (r.rl ?? r.role_v2 ?? "").toLowerCase(),
+    (r.info_gain ?? "").toLowerCase(), (r.homonym_note ?? "").toLowerCase(),
     ...[...r.cat, ...r.acat].map((k) => `${tax.categories[k]![0]} ${tax.categories[k]![1]}`.toLowerCase())].join(" "));
 
   const pre = rows.map((r, i) => [...new Set<number>(r.pre)].filter((j) => j !== i && j >= 0 && j < rows.length));
@@ -506,7 +547,7 @@ function activeFilters(state: AppState) {
   assert(typeof state === "object" && state !== null, "the state is an object");
 
   const out: { key: keyof typeof FIELDS, label: string, value: string }[] = [];
-  for (const key of ["q", "rtype", "grp", "arch", "cat", "acat", "level", "formal", "source", "ev", "cons", "min_hyp", "min_pro", "min_app", "y0", "y1", "incase", "known"] as const) {
+  for (const key of ["q", "rtype", "role", "ladder", "twin", "grp", "arch", "cat", "acat", "level", "formal", "source", "ev", "cons", "min_hyp", "min_pro", "min_app", "y0", "y1", "incase", "known"] as const) {
     const f = FIELDS[key];
     const v = (state as Record<string, unknown>)[key];
     if (v !== f.default) out.push({ key, label: f.label, value: String(v) });
@@ -529,6 +570,10 @@ function passes(state: AppState, ix: Index, i: number, ctx: Ctx) {
   if (t === "non-results" && ix.isResult[i]) return false;
   if (RESULT_TYPES.includes(t) && r.t !== t) return false;
   if (t === "unscored" && ctx.agg[i]!.v !== null) return false;
+  if (state.role !== "any" && r.role_v2 !== state.role) return false;
+  if (state.ladder && (r.ladder_v2 ?? r.lad ?? "") !== state.ladder) return false;
+  if (state.twin === "paired" && !(r.twin_cids && r.twin_cids.length > 0)) return false;
+  if ((state.twin === "qualitative" || state.twin === "quantitative") && r.twin_kind !== state.twin) return false;
   if (ctx.grp >= 0 && !r.cat.some((c) => ix.catGrp[c] === ctx.grp)) return false;
   if (ctx.arch >= 0 && !r.cat.some((c) => ix.catArch[c] === ctx.arch)) return false;
   if (ctx.cat >= 0 && !r.cat.includes(ctx.cat)) return false;
@@ -571,7 +616,9 @@ function sortKey(sort: string, ix: Index, i: number, ctx: Ctx) {
   const r = ix.rows[i]!;
   const a = ctx.agg[i]!;
   switch (sort) {
-    case "leverage": return r.pl ?? null;
+    case "leverage": return r.roi_score ?? r.pl ?? null;
+    case "atlas_rank": return r.rk ?? null;
+    case "ts_papers": return r.ts_papers ?? null;
     case "score": return a.v;
     case "lo": return a.lo;
     case "hi": return a.hi;
@@ -1793,7 +1840,7 @@ function orderOf(state: AppState, ix: Index, ctx: Ctx): number[] {
     if (kb === null && ka !== null) return -1;
     if (ka !== null && kb !== null && ka !== kb) return sign * (ka - kb);
 
-    return agg[b]!.hi - agg[a]!.hi || (ix.rows[b]!.pl ?? -1) - (ix.rows[a]!.pl ?? -1) || ix.rows[a]!.n.localeCompare(ix.rows[b]!.n) || a - b;
+    return (ix.rows[a]!.rk ?? 999999) - (ix.rows[b]!.rk ?? 999999) || agg[b]!.hi - agg[a]!.hi || (ix.rows[b]!.roi_score ?? ix.rows[b]!.pl ?? -1) - (ix.rows[a]!.roi_score ?? ix.rows[a]!.pl ?? -1) || ix.rows[a]!.n.localeCompare(ix.rows[b]!.n) || a - b;
   });
   if (state.sort === "name") order.sort((a, b) => sign * ix.rows[a]!.n.localeCompare(ix.rows[b]!.n) || a - b);
   assert(order.length <= ix.rows.length, "the order lists each row at most once");
@@ -1955,6 +2002,27 @@ function selectedOf(state: AppState, data: Dataset, ix: Index, agg: Agg[], learn
   assert(tax.categories.length > 0, "the taxonomy has categories");
   return {
     ...rowSummary(ix, agg, i),
+    atlas: r.rk != null || r.role_v2 != null ? {
+      rank: r.rk ?? null,
+      part: r.atlas_part ?? null,
+      partName: r.atlas_part != null ? (ATLAS_PART_NAMES[r.atlas_part] ?? null) : null,
+      role: r.role_v2 ?? null,
+      roleName: r.rl ?? (r.role_v2 ? (ATLAS_ROLE_NAMES[r.role_v2] ?? r.role_v2) : null),
+      ladder: r.ladder_v2 ?? r.lad ?? null,
+      roiScore: r.roi_score ?? r.pl ?? null,
+      infoGain: r.info_gain ?? null,
+      whenToPull: r.when_to_pull ?? null,
+      twinKind: r.twin_kind ?? null,
+      twins: (r.twin_cids ?? []).map((cid) => {
+        const j = ix.byId.get(cid);
+        if (j === undefined) return { id: cid, name: cid, rank: null, twinKind: null };
+        const tr = ix.rows[j]!;
+        return { id: tr.id, name: tr.n, rank: tr.rk ?? null, twinKind: tr.twin_kind ?? null };
+      }),
+      tsPapers: r.ts_papers ?? null,
+      tsCats: r.ts_cats ?? null,
+      homonymNote: r.homonym_note ?? null,
+    } : null,
     second: r.s2, conf2: r.c2,
     cats: r.cat.map((k) => tax.categories[k]![0]), acats: r.acat.map((k) => tax.categories[k]![0]),
     sources: r.src, evidenceKinds: r.evk,
@@ -2032,7 +2100,7 @@ function csv(state: AppState, d: Derived, data: Dataset) {
   const ix = index(data);
   const tax = data.taxonomy;
   const wtext = COMPONENTS.map((k, j) => `${k} ${d.weights[j]}`).join("; ");
-  const head = ["id", "name", "type", "overall", "interval_low", "interval_high", "missing", "weights", ...COMPONENTS, "confidence", "evidence", "consistency", "theorem_categories", "application_categories", "reader_level", "formal", "declaration", "sources", "link"];
+  const head = ["id", "name", "type", "atlas_rank", "role_v2", "ladder_v2", "roi_score", "twin_kind", "ts_papers", "ts_cats", "overall", "interval_low", "interval_high", "missing", "weights", ...COMPONENTS, "confidence", "evidence", "consistency", "theorem_categories", "application_categories", "reader_level", "formal", "declaration", "sources", "link"];
   const lines = [head.join(",")];
   for (const i of d.order) {
     assert(i >= 0 && i < ix.rows.length, "the listed row is in range");
@@ -2040,12 +2108,12 @@ function csv(state: AppState, d: Derived, data: Dataset) {
     assert(r.lv >= 0 && r.lv < LEVELS.length, "the reader level is known");
     const a: { v: number | null, lo: number | null, hi: number | null, missing: string[] } = d.weightsOk ? aggregate(ix.scores[i]!, d.weights) : { v: null, lo: null, hi: null, missing: ["weights"] };
     const link = r.decl ? `https://github.com/leanprover-community/mathlib4/search?q=${encodeURIComponent(r.decl)}` : r.id.startsWith("wd:") ? `https://www.wikidata.org/wiki/${r.id.slice(3)}` : r.id.startsWith("nl:") ? "https://ncatlab.org/nlab/" : "";
-    lines.push([r.id, r.n, r.t, a.v === null ? "unknown" : a.v, a.lo, a.hi, a.missing.join("; ") || "none", wtext, ...ix.scores[i]!.map(scoreText), r.c, r.ev, consistency(ix, i),
+    lines.push([r.id, r.n, r.t, r.rk ?? "", r.role_v2 ?? "", r.ladder_v2 ?? r.lad ?? "", r.roi_score ?? r.pl ?? "", r.twin_kind ?? "", r.ts_papers ?? "", r.ts_cats ?? "", a.v === null ? "unknown" : a.v, a.lo, a.hi, a.missing.join("; ") || "none", wtext, ...ix.scores[i]!.map(scoreText), r.c, r.ev, consistency(ix, i),
       r.cat.map((k) => tax.categories[k]![0]).join("; ") || "unclassified", r.acat.map((k) => tax.categories[k]![0]).join("; ") || "unclassified",
       LEVELS[r.lv], r.f ? "yes" : "no", r.decl ?? "", r.src.join("; "), link].map(csvCell).join(","));
   }
   assert(lines.length === d.order.length + 1, "one line per listed row and a header");
-  assert(head.length === 8 + COMPONENTS.length + 10, "the header names every column");
+  assert(head.length === 15 + COMPONENTS.length + 10, "the header names every column");
   return `${lines.join("\r\n")}\r\n`;
 }
 
@@ -2170,7 +2238,7 @@ function bandLabel(band: string | undefined): string {
 export type { AppState, Derived, FieldsView };
 
 export {
-  setGunzip, SLUG, SCHEMA_VERSION, FIELDS, EXAMPLES, COMPONENTS, COMPONENT_NAMES, PRESETS, LEVELS, LEVEL_NAMES, DEPTHS, BANDS, COLUMNS, LEARN_WEIGHTS, LEARN_RULES, SEARCH_HELP, REL_ORDER, CASE_FORMULAS, PROFILE_SCHEMA, EXPORT_SCHEMA, CONCEPT_COMPONENTS, CONCEPT_COMPONENT_NAMES, CONCEPT_PRESETS, LIFT_MIN, TREE_NODES,
+  setGunzip, SLUG, SCHEMA_VERSION, FIELDS, EXAMPLES, COMPONENTS, COMPONENT_NAMES, PRESETS, LEVELS, LEVEL_NAMES, DEPTHS, BANDS, COLUMNS, ATLAS_ROLES, ATLAS_ROLE_NAMES, ATLAS_LADDERS, ATLAS_PART_NAMES, LEARN_WEIGHTS, LEARN_RULES, SEARCH_HELP, REL_ORDER, CASE_FORMULAS, PROFILE_SCHEMA, EXPORT_SCHEMA, CONCEPT_COMPONENTS, CONCEPT_COMPONENT_NAMES, CONCEPT_PRESETS, LIFT_MIN, TREE_NODES,
   popularityPack, rowWindow, cindex, treeOf, conceptCsv,
   derive, parseDataset, prime, core, detail, index, aggregate, weightsOf, comparison, history,
   prerequisitePath, csv, csvCell, profileOf, readProfile, exportJson, splitList, scoreLabel, bandLabel, scoreText, migrate,

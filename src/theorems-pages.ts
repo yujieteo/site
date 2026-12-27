@@ -29,6 +29,7 @@ ${SHARED_CHROME_TOP}
 
 <div class="examples no-print" role="group" aria-label="Examples">
 <span class="label">Examples:</span>
+<button type="button" class="button" data-example="atlas-lodestars">Atlas Lodestars</button>
 <button type="button" class="button" data-example="calibration">Calibration cases</button>
 <button type="button" class="button" data-example="tail-bounds">Tail bounds</button>
 <button type="button" class="button" data-example="local-lemma">Union bound against the local lemma</button>
@@ -157,6 +158,24 @@ ${SHARED_CHROME_TOP}
 <option value="other-result">Other result</option>
 <option value="non-results">Not a result (definitions, topics)</option>
 <option value="unscored">Unknown aggregate</option>
+</select></label>
+<label class="field">Atlas role
+<select data-field="role">
+<option value="any">Any role</option>
+<option value="lodestar">Lodestar</option>
+<option value="working_hub">Working Hub</option>
+<option value="concrete_anchor">Concrete Anchor</option>
+<option value="landmark">Destination Landmark</option>
+<option value="infrastructure">Background Infrastructure</option>
+<option value="archive">Corollary / Archive</option>
+</select></label>
+<label class="field">Atlas ladder (16) <select id="f-ladder" data-filter="ladder"></select></label>
+<label class="field">Qual–Quant twin
+<select data-field="twin">
+<option value="any">Any</option>
+<option value="paired">Has paired twin</option>
+<option value="qualitative">Qualitative</option>
+<option value="quantitative">Quantitative</option>
 </select></label>
 <label class="field">arXiv group <select id="f-grp" data-filter="grp"></select></label>
 <label class="field">arXiv archive <select id="f-arch" data-filter="arch"></select></label>
