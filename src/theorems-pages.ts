@@ -27,9 +27,10 @@ ${SHARED_CHROME_TOP}
 <p id="snapshot-line" class="note"></p>
 <p id="loading" class="callout" role="status" aria-live="polite">Decoding the catalog. This takes a few seconds on a slow device.</p>
 
-<div class="examples no-print" role="group" aria-label="Examples">
-<span class="label">Examples:</span>
-<button type="button" class="button" data-example="atlas-lodestars">Atlas Lodestars</button>
+<details class="examples-drawer no-print">
+<summary>Examples</summary>
+<div class="examples" role="group" aria-label="Examples">
+<button type="button" class="button" data-example="atlas-lodestars">Lodestars</button>
 <button type="button" class="button" data-example="calibration">Calibration cases</button>
 <button type="button" class="button" data-example="tail-bounds">Tail bounds</button>
 <button type="button" class="button" data-example="local-lemma">Union bound against the local lemma</button>
@@ -44,6 +45,7 @@ ${SHARED_CHROME_TOP}
 <button type="button" class="button" data-example="sources">Sources and rubric</button>
 <button type="button" class="button" id="restore-view" hidden>Restore the saved view</button>
 </div>
+</details>
 
 <nav class="tabs no-print" aria-label="Views">
 <button type="button" class="button" data-field="view" value="learn">Learn next</button>
@@ -57,9 +59,10 @@ ${SHARED_CHROME_TOP}
 <button type="button" class="button" data-field="view" value="about">Sources and rubric</button>
 </nav>
 
-<section id="weights" class="card weights no-print" aria-label="Rubric weights">
-<div class="row">
-<label class="field">Weights
+<details id="weights" class="card weights no-print">
+<summary>Rubric weights · <span id="weights-summary">Balanced</span></summary>
+<div class="row weights-body">
+<label class="field">Preset
 <select id="preset" data-field="preset">
 <option value="balanced">Balanced</option>
 <option value="practitioner">Practitioner</option>
@@ -86,7 +89,7 @@ ${SHARED_CHROME_TOP}
 <label>Example accessibility <input type="number" data-field="cw_exa" min="0" max="100" step="1"></label>
 <label>Computability <input type="number" data-field="cw_cmp" min="0" max="100" step="1"></label>
 </div>
-</section>
+</details>
 
 <!-- Learn next -->
 <section id="view-learn" class="view" aria-labelledby="h-learn">
@@ -135,12 +138,35 @@ ${SHARED_CHROME_TOP}
 
 <!-- Catalog -->
 <section id="view-catalog" class="view" aria-labelledby="h-catalog">
-<h2 id="h-catalog">Catalog and scores</h2>
-<details id="filters" class="card filters" open>
-<summary>Filters</summary>
+<h2 id="h-catalog">Catalog</h2>
+<div class="catalog-bar no-print" role="search" aria-label="Primary catalog controls">
+<label class="field catalog-search">Search
+<input id="q" type="search" autocomplete="off" placeholder="Theorem, area, concept, Lean name"></label>
+<label class="field">Area
+<select id="f-ladder" data-filter="ladder"></select></label>
+<label class="field">Role
+<select data-field="role">
+<option value="any">Any role</option>
+<option value="lodestar">Lodestar</option>
+<option value="working_hub">Working Hub</option>
+<option value="concrete_anchor">Concrete Anchor</option>
+<option value="landmark">Destination Landmark</option>
+<option value="infrastructure">Background Infrastructure</option>
+<option value="archive">Corollary / Archive</option>
+</select></label>
+<label class="field">Sort
+<select id="f-sort">
+<option value="atlas_rank">Rank (#)</option>
+<option value="leverage">Research ROI</option>
+<option value="score">Rubric score</option>
+<option value="ts_papers">TheoremSearch papers</option>
+<option value="name">Name</option>
+<option value="year">First use year</option>
+</select></label>
+</div>
+<details id="filters" class="more-filters no-print">
+<summary>More filters</summary>
 <div class="filter-grid">
-<label class="field wide">Search
-<input id="q" type="search" autocomplete="off" placeholder="name, alias, concept, Lean name, category"></label>
 <label class="field">Result type
 <select data-field="rtype">
 <option value="results">Named results (scored types)</option>
@@ -159,17 +185,6 @@ ${SHARED_CHROME_TOP}
 <option value="non-results">Not a result (definitions, topics)</option>
 <option value="unscored">Unknown aggregate</option>
 </select></label>
-<label class="field">Atlas role
-<select data-field="role">
-<option value="any">Any role</option>
-<option value="lodestar">Lodestar</option>
-<option value="working_hub">Working Hub</option>
-<option value="concrete_anchor">Concrete Anchor</option>
-<option value="landmark">Destination Landmark</option>
-<option value="infrastructure">Background Infrastructure</option>
-<option value="archive">Corollary / Archive</option>
-</select></label>
-<label class="field">Atlas ladder (16) <select id="f-ladder" data-filter="ladder"></select></label>
 <label class="field">Qual–Quant twin
 <select data-field="twin">
 <option value="any">Any</option>
@@ -219,11 +234,11 @@ ${SHARED_CHROME_TOP}
 </div>
 <div class="row table-tools no-print">
 <details class="cols">
-<summary>Visible columns</summary>
+<summary>Columns</summary>
 <div id="col-boxes" class="col-boxes"></div>
 </details>
-<button type="button" class="button" id="save-csv">Save table CSV</button>
-<button type="button" class="button" id="copy-csv">Copy table CSV</button>
+<button type="button" class="button" id="save-csv">Save CSV</button>
+<button type="button" class="button" id="copy-csv">Copy CSV</button>
 </div>
 <div id="table-wrap" class="table-wrap catalog-wrap" tabindex="0" role="region" aria-label="Catalog table: scroll for more rows">
 <table id="catalog" class="catalog virtual-table">
@@ -231,15 +246,15 @@ ${SHARED_CHROME_TOP}
 <tbody id="catalog-body"></tbody>
 </table>
 </div>
-<p class="note">Scores are 0 to 4 per component. u: unknown, na: not applicable. A weighted u or na makes the aggregate unknown; the interval shows its range with 0 and 4 in place of the missing scores. The table draws only the rows near the scroll position; every row stays available through search, sort and the CSV export.</p>
+<details class="card chart-drawer">
+<summary>Chart: rubric score vs. effort band</summary>
 <figure>
-<div class="card">
 <svg id="effort-chart" class="chart" viewBox="0 0 640 300" role="img" aria-label="Aggregate score against judged effort band for the filtered results"></svg>
 <p id="effort-note" class="note"></p>
 <details><summary>Table: results per effort band and score range</summary><div id="effort-table"></div></details>
-</div>
 <figcaption>Impact against effort (ordinal; no ratio)</figcaption>
 </figure>
+</details>
 <section id="formal-lib" class="card" aria-labelledby="h-formal" hidden>
 <h3 id="h-formal">Formal library: every mathlib theorem</h3>
 <p class="note">The pinned mathlib build holds these theorems, named and unnamed, with technical lemmas. They are measured, not scored: no judge assessed them, so they have no rubric score. A linked theorem is the formal statement of a catalog result. This list decodes only when you open it.</p>
