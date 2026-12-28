@@ -73,12 +73,14 @@ const ATLAS_SUBFIELDS_BY_AREA: Record<string, readonly string[]> = {
     "PDE, Sobolev & Regularity",
     "Harmonic & Fourier Analysis",
     "Measure Theory & Geometric Measure Theory",
-    "Complex Analysis",
+    "Complex Analysis & Several Complex Variables",
     "Special Functions & Asymptotic Analysis",
+    "Numerical Analysis & Scientific Computing",
   ],
   "Functional Analysis, Spectral Theory & Optimization": [
     "Banach/Hilbert Spaces, Spectral Theory & Operator Algebras",
     "Convex Optimization, Control & Duality",
+    "Quantum Information & Mathematical Physics",
   ],
   "Probability, Statistics & Dynamics": [
     "Concentration, Empirical Processes & Statistical Learning",
@@ -88,10 +90,12 @@ const ATLAS_SUBFIELDS_BY_AREA: Record<string, readonly string[]> = {
   "Geometry & Topology": [
     "Index Theory & Global Analysis",
     "Riemannian, Metric & Symplectic Geometry",
-    "Algebraic & Geometric Topology",
+    "Algebraic Topology",
+    "Low-Dimensional & Geometric Topology",
   ],
   "Algebra & Representation Theory": [
-    "Groups, Rings, Homological & Commutative Algebra",
+    "Group Theory & Geometric Group Theory",
+    "Commutative, Homological & Ring Theory",
     "Lie Theory & Representation Theory",
   ],
   "Algebraic Geometry": [
@@ -104,7 +108,8 @@ const ATLAS_SUBFIELDS_BY_AREA: Record<string, readonly string[]> = {
   ],
   "Combinatorics & Information": [
     "Additive, Extremal & Probabilistic Combinatorics",
-    "Graphs, Information & Complexity",
+    "Graph Theory & Combinatorial Optimization",
+    "Information Theory, Complexity & Game Theory",
   ],
   "Logic & Category Theory": [
     "Category Theory & Homotopical Algebra",

@@ -12,15 +12,15 @@
   "packs": {
     "core": {
       "path": "/theorem-learner/data/core.json.gz",
-      "bytes": 7413208,
-      "sha256": "291cd219e2bf798e12607ec8ea2457eba7cb6929cfff079b541f7dbb08457018"
+      "bytes": 7634285,
+      "sha256": "8695154c5f7d3b650d5915e2fdf14159ecc0c227ec2ce7a0b8f3deddecb5063e"
     }
   },
   "counts": {
-    "theorems": 2270,
-    "theoremsWithProofs": 2269,
-    "proofs": 3341,
-    "steps": 12990,
+    "theorems": 2401,
+    "theoremsWithProofs": 2400,
+    "proofs": 3472,
+    "steps": 13396,
     "concepts": 11949
   }
 }

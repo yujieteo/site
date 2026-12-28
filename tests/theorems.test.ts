@@ -48,14 +48,14 @@ test("theorem-explorer manifest, packs, model index, and default derive succeed"
   expect(derived.counts.records).toBe(manifest.counts.records);
   expect(derived.learn.recs.length).toBeGreaterThan(0);
 
-  // Research Atlas invariants: 9 areas, 24 subfields, 6 empirical roles, Research ROI, twins, lineage, TS telemetry, zero "no hidden".
+  // Research Atlas invariants: 9 areas, 29 subfields, 6 empirical roles, Research ROI, twins, lineage, TS telemetry, zero "no hidden".
   const atlasRows = ix.rows.filter((r) => r.rk != null);
-  expect(atlasRows.length).toBe(2218);
+  expect(atlasRows.length).toBe(2349);
   const areas = new Set(atlasRows.map((r) => r.area ?? r.ladder_v2));
   const subfields = new Set(atlasRows.map((r) => r.subfield));
   const roles = new Set(atlasRows.map((r) => r.role_v2));
   expect(areas.size).toBe(9);
-  expect(subfields.size).toBe(24);
+  expect(subfields.size).toBe(29);
   for (const area of ExplorerModel.ATLAS_LADDERS) expect(areas.has(area)).toBe(true);
   for (const sf of ExplorerModel.ATLAS_SUBFIELDS) expect(subfields.has(sf)).toBe(true);
   for (const role of ExplorerModel.ATLAS_ROLES) expect(roles.has(role)).toBe(true);
@@ -80,6 +80,16 @@ test("theorem-explorer manifest, packs, model index, and default derive succeed"
   expect(modelProof.order.length).toBeGreaterThan(70);
   const setDstComp = ExplorerModel.derive({ ...base, view: "catalog", ladder: "Logic & Category Theory", subfield: "Set Theory, Descriptive Set Theory & Computability" }, dataset);
   expect(setDstComp.order.length).toBeGreaterThan(60);
+  const numAnal = ExplorerModel.derive({ ...base, view: "catalog", ladder: "Analysis & PDE", subfield: "Numerical Analysis & Scientific Computing" }, dataset);
+  expect(numAnal.order.length).toBeGreaterThan(25);
+  const qInfo = ExplorerModel.derive({ ...base, view: "catalog", ladder: "Functional Analysis, Spectral Theory & Optimization", subfield: "Quantum Information & Mathematical Physics" }, dataset);
+  expect(qInfo.order.length).toBeGreaterThan(75);
+  const infoCcGt = ExplorerModel.derive({ ...base, view: "catalog", ladder: "Combinatorics & Information", subfield: "Information Theory, Complexity & Game Theory" }, dataset);
+  expect(infoCcGt.order.length).toBeGreaterThan(60);
+  const lowDimGt = ExplorerModel.derive({ ...base, view: "catalog", ladder: "Geometry & Topology", subfield: "Low-Dimensional & Geometric Topology" }, dataset);
+  expect(lowDimGt.order.length).toBeGreaterThan(55);
+  const groupGgt = ExplorerModel.derive({ ...base, view: "catalog", ladder: "Algebra & Representation Theory", subfield: "Group Theory & Geometric Group Theory" }, dataset);
+  expect(groupGgt.order.length).toBeGreaterThan(60);
   const spectral = ix.rows.find((r) => r.n.toLowerCase() === "spectral theorem");
   expect(spectral?.area).toBe("Functional Analysis, Spectral Theory & Optimization");
   expect(spectral?.subfield).toBe("Banach/Hilbert Spaces, Spectral Theory & Operator Algebras");

@@ -170,7 +170,7 @@ ${SHARED_CHROME_TOP}
 <option value="archive">Corollary / Archive</option>
 </select></label>
 <label class="field">Area (9) <select id="f-ladder" data-filter="ladder"></select></label>
-<label class="field">Subfield (24) <select id="f-subfield" data-filter="subfield"></select></label>
+<label class="field">Subfield (29) <select id="f-subfield" data-filter="subfield"></select></label>
 <label class="field">Qual–Quant twin
 <select data-field="twin">
 <option value="any">Any</option>
