@@ -50,7 +50,7 @@ test("theorem-explorer manifest, packs, model index, and default derive succeed"
 
   // Research Atlas invariants: 9 areas, 24 subfields, 6 empirical roles, Research ROI, twins, lineage, TS telemetry, zero "no hidden".
   const atlasRows = ix.rows.filter((r) => r.rk != null);
-  expect(atlasRows.length).toBe(2215);
+  expect(atlasRows.length).toBe(2218);
   const areas = new Set(atlasRows.map((r) => r.area ?? r.ladder_v2));
   const subfields = new Set(atlasRows.map((r) => r.subfield));
   const roles = new Set(atlasRows.map((r) => r.role_v2));
@@ -83,6 +83,9 @@ test("theorem-explorer manifest, packs, model index, and default derive succeed"
   const spectral = ix.rows.find((r) => r.n.toLowerCase() === "spectral theorem");
   expect(spectral?.area).toBe("Functional Analysis, Spectral Theory & Optimization");
   expect(spectral?.subfield).toBe("Banach/Hilbert Spaces, Spectral Theory & Operator Algebras");
+  expect(ix.rows.some((r) => r.n.toLowerCase().includes("fefferman") && r.n.toLowerCase().includes("peller"))).toBe(true);
+  expect(ix.rows.some((r) => r.n.toLowerCase().includes("david-journe"))).toBe(true);
+  expect(ix.rows.some((r) => r.n.toLowerCase().includes("roe's coarse index"))).toBe(true);
 
   // Hygiene: zero "no hidden" across explorer core & detail packs.
   for (const rel of ["static/public/theorem-explorer/data/core.json.gz", "static/public/theorem-explorer/data/detail.json.gz"]) {
