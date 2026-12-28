@@ -108,7 +108,8 @@ const ATLAS_SUBFIELDS_BY_AREA: Record<string, readonly string[]> = {
   ],
   "Logic & Category Theory": [
     "Category Theory & Homotopical Algebra",
-    "Model Theory, Set Theory & Computability",
+    "Model Theory & Proof Theory",
+    "Set Theory, Descriptive Set Theory & Computability",
   ],
 };
 const ATLAS_SUBFIELDS = Object.values(ATLAS_SUBFIELDS_BY_AREA).flat();

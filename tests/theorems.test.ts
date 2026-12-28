@@ -48,14 +48,14 @@ test("theorem-explorer manifest, packs, model index, and default derive succeed"
   expect(derived.counts.records).toBe(manifest.counts.records);
   expect(derived.learn.recs.length).toBeGreaterThan(0);
 
-  // Research Atlas invariants: 9 areas, 23 subfields, 6 empirical roles, Research ROI, twins, lineage, TS telemetry, zero "no hidden".
+  // Research Atlas invariants: 9 areas, 24 subfields, 6 empirical roles, Research ROI, twins, lineage, TS telemetry, zero "no hidden".
   const atlasRows = ix.rows.filter((r) => r.rk != null);
-  expect(atlasRows.length).toBe(2187);
+  expect(atlasRows.length).toBe(2215);
   const areas = new Set(atlasRows.map((r) => r.area ?? r.ladder_v2));
   const subfields = new Set(atlasRows.map((r) => r.subfield));
   const roles = new Set(atlasRows.map((r) => r.role_v2));
   expect(areas.size).toBe(9);
-  expect(subfields.size).toBe(23);
+  expect(subfields.size).toBe(24);
   for (const area of ExplorerModel.ATLAS_LADDERS) expect(areas.has(area)).toBe(true);
   for (const sf of ExplorerModel.ATLAS_SUBFIELDS) expect(subfields.has(sf)).toBe(true);
   for (const role of ExplorerModel.ATLAS_ROLES) expect(roles.has(role)).toBe(true);
@@ -76,6 +76,10 @@ test("theorem-explorer manifest, packs, model index, and default derive succeed"
   expect(measure.order.length).toBeGreaterThan(200);
   const specFn = ExplorerModel.derive({ ...base, view: "catalog", ladder: "Analysis & PDE", subfield: "Special Functions & Asymptotic Analysis" }, dataset);
   expect(specFn.order.length).toBeGreaterThan(50);
+  const modelProof = ExplorerModel.derive({ ...base, view: "catalog", ladder: "Logic & Category Theory", subfield: "Model Theory & Proof Theory" }, dataset);
+  expect(modelProof.order.length).toBeGreaterThan(70);
+  const setDstComp = ExplorerModel.derive({ ...base, view: "catalog", ladder: "Logic & Category Theory", subfield: "Set Theory, Descriptive Set Theory & Computability" }, dataset);
+  expect(setDstComp.order.length).toBeGreaterThan(60);
   const spectral = ix.rows.find((r) => r.n.toLowerCase() === "spectral theorem");
   expect(spectral?.area).toBe("Functional Analysis, Spectral Theory & Optimization");
   expect(spectral?.subfield).toBe("Banach/Hilbert Spaces, Spectral Theory & Operator Algebras");
