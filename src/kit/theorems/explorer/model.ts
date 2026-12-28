@@ -72,7 +72,9 @@ const ATLAS_SUBFIELDS_BY_AREA: Record<string, readonly string[]> = {
   "Analysis & PDE": [
     "PDE, Sobolev & Regularity",
     "Harmonic & Fourier Analysis",
-    "Measure, Complex Analysis & Special Functions",
+    "Measure Theory & Geometric Measure Theory",
+    "Complex Analysis",
+    "Special Functions & Asymptotic Analysis",
   ],
   "Functional Analysis, Spectral Theory & Optimization": [
     "Banach/Hilbert Spaces, Spectral Theory & Operator Algebras",

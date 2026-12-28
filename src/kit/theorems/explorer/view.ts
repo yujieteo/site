@@ -2733,7 +2733,7 @@ function fillFilterOptions(): void {
   const ladderOpts: HTMLElement[] = [h("option", { value: "", text: "Any area (9)" })];
   for (const lad of Model.ATLAS_LADDERS) ladderOpts.push(h("option", { value: lad, text: lad }));
   put($("f-ladder"), ...ladderOpts);
-  const subOpts: HTMLElement[] = [h("option", { value: "", text: "Any subfield (21)" })];
+  const subOpts: HTMLElement[] = [h("option", { value: "", text: "Any subfield (23)" })];
   for (const area of Model.ATLAS_LADDERS) {
     const group = h("optgroup", { label: area });
     for (const sf of Model.ATLAS_SUBFIELDS_BY_AREA[area] ?? []) group.append(h("option", { value: sf, text: sf }));
