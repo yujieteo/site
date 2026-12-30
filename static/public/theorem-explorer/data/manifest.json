@@ -7,23 +7,23 @@
   "meta": {
     "path": "/theorem-explorer/data/meta.json",
     "bytes": 36918,
-    "sha256": "e00b7de6cf42c44971dfbca2c55dd6316ce2e45b4d670d6355695c8a8202aee1"
+    "sha256": "98ed1a32dbd02649eae9739495749e1f957ae4db479f51db0951bba84874fdee"
   },
   "packs": {
     "core": {
       "path": "/theorem-explorer/data/core.json.gz",
-      "bytes": 845087,
-      "sha256": "64dc94b10624b2efcf3dfba4c39f9e369da6a5f2661fbd55001fc68e8f422b3a"
+      "bytes": 848881,
+      "sha256": "5a2c2627b01a54ff5e8f1c1540a1c095d9fbd6fb303c6cf111eefde90b753cac"
     },
     "detail": {
       "path": "/theorem-explorer/data/detail.json.gz",
-      "bytes": 1924315,
-      "sha256": "a816d91b5d87aad2ef859aa599f189ff7896a3b2692e4b74cb6210fa6e7fecac"
+      "bytes": 2757930,
+      "sha256": "2e834013d1ae0b67c142a5d2f5b6243fe2093f76e96756f31a5e1e99dbdc7eae"
     },
     "concepts": {
       "path": "/theorem-explorer/data/concepts.json.gz",
       "bytes": 1650733,
-      "sha256": "3d854d524fe5ac19070319c5c2688ea4cc5f6750642a297c4eb350be3e811c1c"
+      "sha256": "ca8c5e24037d8244497001ae51b8098097752b2375bd9dc45d7c2683c96594a3"
     },
     "popularity": {
       "path": "/theorem-explorer/data/popularity.json.gz",
@@ -32,8 +32,8 @@
     }
   },
   "counts": {
-    "records": 3449,
-    "scored": 3086,
+    "records": 3452,
+    "scored": 3089,
     "concepts": 11913
   }
 }

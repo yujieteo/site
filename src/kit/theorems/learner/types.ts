@@ -274,6 +274,28 @@ export type CorePack = {
       c: number | null;
     })[];
     cn: (string | [string, number])[];
+    rk?: number | null;
+    ap?: number | null;
+    area?: string | null;
+    sf?: string | null;
+    rv?: string | null;
+    rl?: string | null;
+    roi?: number | null;
+    ig?: string | null;
+    wtp?: string | null;
+    tk?: string | null;
+    tw?: string[];
+    du?: string[];
+    dd?: string[];
+    dr?: string[];
+    tsp?: number | null;
+    tsc?: number | null;
+    hn?: string | null;
+    op?: string | null;
+    intu?: string | null;
+    rev?: number | null;
+    nl?: string | null;
+    nb?: string[];
   })[];
   proofs: ({
     id: string;

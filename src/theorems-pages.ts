@@ -30,6 +30,8 @@ ${SHARED_CHROME_TOP}
 <div class="examples no-print" role="group" aria-label="Examples">
 <span class="label">Examples:</span>
 <button type="button" class="button" data-example="atlas-lodestars">Atlas Lodestars</button>
+<button type="button" class="button" data-example="study-frontier">Study frontier</button>
+<button type="button" class="button" data-example="reviewed-notes">Reviewed notes (254)</button>
 <button type="button" class="button" data-example="calibration">Calibration cases</button>
 <button type="button" class="button" data-example="tail-bounds">Tail bounds</button>
 <button type="button" class="button" data-example="local-lemma">Union bound against the local lemma</button>
@@ -168,6 +170,13 @@ ${SHARED_CHROME_TOP}
 <option value="landmark">Destination Landmark</option>
 <option value="infrastructure">Background Infrastructure</option>
 <option value="archive">Corollary / Archive</option>
+</select></label>
+<label class="field">Study status
+<select data-field="study">
+<option value="any">Any status</option>
+<option value="reviewed">Reviewed (254 with Q&amp;A notes)</option>
+<option value="frontier">Study frontier (unreviewed Part I)</option>
+<option value="unreviewed">Unreviewed (Atlas)</option>
 </select></label>
 <label class="field">Area (9) <select id="f-ladder" data-filter="ladder"></select></label>
 <label class="field">Subfield (29) <select id="f-subfield" data-filter="subfield"></select></label>
@@ -560,10 +569,18 @@ ${SHARED_CHROME_TOP}
 
 <!-- Find -->
 <section id="view-find" class="view" aria-labelledby="h-find">
-<h2 id="h-find">Find</h2>
+<h2 id="h-find">Find and Research Atlas browse</h2>
+<div class="row no-print" role="group" aria-label="Research Atlas presets">
+<span class="label">Atlas presets:</span>
+<button type="button" class="button" data-find-preset="frontier">Study frontier</button>
+<button type="button" class="button" data-find-preset="reviewed">Reviewed notes (254)</button>
+<button type="button" class="button" data-find-preset="pde">PDE, Sobolev &amp; Regularity</button>
+<button type="button" class="button" data-find-preset="lodestars">Atlas Lodestars</button>
+<button type="button" class="button" data-find-preset="clear">Clear filters</button>
+</div>
 <div class="row no-print">
-<label class="field grow" for="fq">Search names, statements, declarations, modules and concepts
-<input id="fq" type="search" autocomplete="off" placeholder="compact, IsCompact.exists_isMinOn, Topology.Order"></label>
+<label class="field grow" for="fq">Search names, statements, declarations, modules, areas and concepts
+<input id="fq" type="search" autocomplete="off" placeholder="compact, De Giorgi, PDE, IsCompact.exists_isMinOn"></label>
 <div class="field"><span class="label">In</span>
 <div class="seg wrap" role="group" aria-label="Search in">
 <button type="button" class="button" data-field="fkind" value="all">All</button>
@@ -571,6 +588,34 @@ ${SHARED_CHROME_TOP}
 <button type="button" class="button" data-field="fkind" value="concepts">Concepts</button>
 <button type="button" class="button" data-field="fkind" value="declarations">Lean declarations</button>
 </div></div>
+</div>
+<div class="filter-grid no-print">
+<label class="field">Area (9) <select id="f-area"></select></label>
+<label class="field">Subfield (29) <select id="f-sf"></select></label>
+<label class="field">Atlas role
+<select data-field="frole">
+<option value="any">Any role</option>
+<option value="lodestar">Lodestar</option>
+<option value="working_hub">Working Hub</option>
+<option value="concrete_anchor">Concrete Anchor</option>
+<option value="landmark">Destination Landmark</option>
+<option value="infrastructure">Background Infrastructure</option>
+<option value="archive">Corollary / Archive</option>
+</select></label>
+<label class="field">Study status
+<select data-field="fstudy">
+<option value="any">Any status</option>
+<option value="reviewed">Reviewed (254 with Q&amp;A notes)</option>
+<option value="frontier">Study frontier (unreviewed Part I)</option>
+<option value="unreviewed">Unreviewed (Atlas)</option>
+</select></label>
+<label class="field">Sort by
+<select data-field="fsort">
+<option value="atlas_rank">Atlas #</option>
+<option value="roi">Research ROI</option>
+<option value="relevance">Match relevance</option>
+<option value="name">Name</option>
+</select></label>
 </div>
 <p id="find-count" class="note" aria-live="polite"></p>
 <ol id="find-results" class="find-results"></ol>

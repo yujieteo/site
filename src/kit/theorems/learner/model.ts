@@ -59,6 +59,14 @@ interface Hit {
   proofs: number;
   decl: string | null;
   rank: number;
+  atlasRank?: number | null;
+  area?: string | null;
+  subfield?: string | null;
+  role?: string | null;
+  roleName?: string | null;
+  roi?: number | null;
+  reviewed?: boolean;
+  infoGain?: string | null;
 }
 
 function assert(condition: unknown, message: string): asserts condition {
@@ -76,8 +84,86 @@ const COMPONENT_NAMES = ["Effectiveness", "Research influence", "Practical impac
 const CONCEPT_COMPONENT_NAMES = ["Unifying power", "Research influence", "Practical impact", "Reach", "Low prerequisite burden", "Example accessibility", "Computability"];
 const PRESETS = { balanced: [25, 25, 20, 15, 5, 5, 5], practitioner: [25, 10, 35, 15, 5, 2, 8], researcher: [25, 35, 10, 15, 5, 7, 3] };
 const CONCEPT_PRESETS = { balanced: [25, 25, 20, 15, 5, 5, 5], practitioner: [20, 10, 35, 15, 5, 5, 10], researcher: [25, 35, 10, 15, 5, 7, 3] };
-const PAGE = 10;
+const PAGE = 25;
 const DEFAULT_THEOREM = "wd:Q752375";
+const ATLAS_ROLES = ["lodestar", "working_hub", "concrete_anchor", "landmark", "infrastructure", "archive"] as const;
+const ATLAS_ROLE_NAMES: Record<string, string> = {
+  lodestar: "Lodestar",
+  working_hub: "Working Hub",
+  concrete_anchor: "Concrete Anchor",
+  landmark: "Destination Landmark",
+  infrastructure: "Background Infrastructure",
+  archive: "Corollary / Archive",
+};
+const ATLAS_LADDERS = [
+  "Analysis & PDE",
+  "Functional Analysis, Spectral Theory & Optimization",
+  "Probability, Statistics & Dynamics",
+  "Geometry & Topology",
+  "Algebra & Representation Theory",
+  "Algebraic Geometry",
+  "Number Theory",
+  "Combinatorics & Information",
+  "Logic & Category Theory",
+] as const;
+const ATLAS_SUBFIELDS_BY_AREA: Record<string, readonly string[]> = {
+  "Analysis & PDE": [
+    "PDE, Sobolev & Regularity",
+    "Harmonic & Fourier Analysis",
+    "Measure Theory & Geometric Measure Theory",
+    "Complex Analysis & Several Complex Variables",
+    "Special Functions & Asymptotic Analysis",
+    "Numerical Analysis & Scientific Computing",
+  ],
+  "Functional Analysis, Spectral Theory & Optimization": [
+    "Banach/Hilbert Spaces, Spectral Theory & Operator Algebras",
+    "Convex Optimization, Control & Duality",
+    "Quantum Information & Mathematical Physics",
+  ],
+  "Probability, Statistics & Dynamics": [
+    "Concentration, Empirical Processes & Statistical Learning",
+    "Stochastic Calculus, Martingales & Random Matrices",
+    "Ergodic Theory & Dynamical Systems",
+  ],
+  "Geometry & Topology": [
+    "Index Theory & Global Analysis",
+    "Riemannian, Metric & Symplectic Geometry",
+    "Algebraic Topology",
+    "Low-Dimensional & Geometric Topology",
+  ],
+  "Algebra & Representation Theory": [
+    "Group Theory & Geometric Group Theory",
+    "Commutative, Homological & Ring Theory",
+    "Lie Theory & Representation Theory",
+  ],
+  "Algebraic Geometry": [
+    "Schemes, Sheaves & Cohomology",
+    "Hodge Theory, Birational Geometry & Moduli",
+  ],
+  "Number Theory": [
+    "Analytic & Automorphic Number Theory",
+    "Algebraic Number Theory & Arithmetic Geometry",
+  ],
+  "Combinatorics & Information": [
+    "Additive, Extremal & Probabilistic Combinatorics",
+    "Graph Theory & Combinatorial Optimization",
+    "Information Theory, Complexity & Game Theory",
+  ],
+  "Logic & Category Theory": [
+    "Category Theory & Homotopical Algebra",
+    "Model Theory & Proof Theory",
+    "Set Theory, Descriptive Set Theory & Computability",
+  ],
+};
+const ATLAS_SUBFIELDS = Object.values(ATLAS_SUBFIELDS_BY_AREA).flat();
+const ATLAS_PART_NAMES: Record<number, string> = {
+  1: "Part I: Apex Research Spine",
+  2: "Part II: Core Working Engines & Twin Pairs",
+  3: "Part III: Domain Specialist Library",
+  4: "Part IV: Destination Landmarks",
+  5: "Part V: Background Infrastructure",
+  6: "Part VI: Classical Corollaries & Archive",
+};
 
 const EDGE_TYPES = {
   defines: { label: "defines", pattern: "solid" },
@@ -121,6 +207,11 @@ const FIELDS = {
   concept: str("Concept"),
   fq: str("Search"),
   fkind: en("fkind", "Search in", ["all", "theorems", "concepts", "declarations"], "all"),
+  farea: str("Area"),
+  fsf: str("Subfield"),
+  frole: en("frole", "Atlas role", ["any", ...ATLAS_ROLES], "any"),
+  fstudy: en("fstudy", "Study status", ["any", "reviewed", "frontier", "unreviewed"], "any"),
+  fsort: en("fsort", "Sort by", ["atlas_rank", "roi", "relevance", "name"], "atlas_rank"),
   fpage: int("Search page", 0, 0, 100000),
   gfocus: str("Graph focus"),
   gopen: str("Expanded graph nodes"),
@@ -136,6 +227,9 @@ type AppState = StateOf<typeof FIELDS>;
 function makeExamples(): Example[] {
   const examples: Example[] = [
     { id: "extreme-value", label: "Extreme value theorem: compact image", state: { view: "proof", sel: "wd:Q752375", proof: "compact-image" } },
+    { id: "atlas-dgnm", label: "Research Atlas #1: De Giorgi-Nash-Moser", state: { view: "proof", sel: "atlas:de-giorgi-nash-moser-regularity-theory" } },
+    { id: "study-frontier", label: "Study frontier (unreviewed Part I)", state: { view: "find", fkind: "theorems", fstudy: "frontier", fsort: "roi" } },
+    { id: "reviewed-notes", label: "Reviewed Q&A study notes (254)", state: { view: "find", fkind: "theorems", fstudy: "reviewed", fsort: "atlas_rank" } },
     { id: "local-bounds", label: "Extreme value theorem: local bounds, compactness highlighted", state: { view: "proof", sel: "wd:Q752375", proof: "local-bounds", hyp: "h:compact" } },
     { id: "ivt-bisection", label: "Intermediate value theorem: bisection, step 3 selected", state: { view: "proof", sel: "wd:Q245098", proof: "bisection", step: "s:point" } },
     { id: "compact-graph", label: "Theory graph around compact spaces", state: { view: "graph", gfocus: "c:compact-space" } },
@@ -143,7 +237,7 @@ function makeExamples(): Example[] {
     { id: "compact-concept", label: "The concept of a compact space", state: { view: "concepts", concept: "c:compact-space" } },
     { id: "search-compact", label: "Search: compact", state: { view: "find", fq: "compact" } },
   ];
-  assert(examples.length === 7, "there are seven examples");
+  assert(examples.length === 10, "there are ten examples");
   assert(examples[0]!.id === "extreme-value", "the first example is the extreme value theorem");
   assert(new Set(examples.map((e) => e.id)).size === examples.length, "example ids are unique");
   return examples;
@@ -583,8 +677,40 @@ function proofSurface(state: AppState, data: Dataset, notes: string[]) {
   assert(hl.mode === "none" || sel !== null, "a highlight needs a selected proof");
   assert(sel === null || t.pf.includes(sel.i), "the selected proof belongs to the theorem");
   assert(hypotheses.length === (t.hy ?? []).length, "every hypothesis is listed");
+  const resolveAtlasRef = (cid: string) => {
+    const j = ix.theoremById.get(cid);
+    if (j === undefined) return { id: cid, name: cid, rank: null, twinKind: null };
+    const tr = ix.theorems[j]!;
+    return { id: tr.id, name: tr.n, rank: tr.rk ?? null, twinKind: tr.tk ?? null };
+  };
+  const atlas = t.rk != null || t.rv != null ? {
+    rank: t.rk ?? null,
+    part: t.ap ?? null,
+    partName: t.ap != null ? (ATLAS_PART_NAMES[t.ap] ?? null) : null,
+    role: t.rv ?? null,
+    roleName: t.rl ?? (t.rv ? (ATLAS_ROLE_NAMES[t.rv] ?? t.rv) : null),
+    area: t.area ?? null,
+    subfield: t.sf ?? null,
+    roiScore: t.roi ?? null,
+    infoGain: t.ig ?? null,
+    whenToPull: t.wtp ?? null,
+    homonymNote: t.hn ?? null,
+    overpoweredShortcut: t.op ?? null,
+    intuition: t.intu ?? null,
+    reviewed: Boolean(t.rev),
+    noteLead: t.nl ?? null,
+    noteBullets: t.nb ?? [],
+    twinKind: t.tk ?? null,
+    twins: (t.tw ?? []).map(resolveAtlasRef),
+    dagUp: (t.du ?? []).map(resolveAtlasRef),
+    dagDown: (t.dd ?? []).map(resolveAtlasRef),
+    dagDrives: (t.dr ?? []).map(resolveAtlasRef),
+    tsPapers: t.tsp ?? null,
+    tsCats: t.tsc ?? null,
+  } : null;
   return {
     i: ti, id: t.id, name: t.n, type: t.t, level: LEVELS[t.lv], statement: t.st, statementBasis: t.stb, hypotheses, conclusion: t.cn,
+    atlas,
     proofs: proofList, proof, highlight: hl, unknown: t.unk,
     formal: t.formal ? { ...t.formal, evidence: ix.evidence[t.formal.ev]! } : null,
     evidence: t.ev.map((e) => ix.evidence[e]!),
@@ -857,22 +983,49 @@ function findOf(state: AppState, data: Dataset) {
   assert(["all", "theorems", "concepts", "declarations"].includes(state.fkind), "the search kind is known");
   const ix = index(data);
   const words = String(state.fq).toLowerCase().split(/\s+/).filter(Boolean);
+  const hasAtlasFilter = Boolean(state.farea || state.fsf || state.frole !== "any" || state.fstudy !== "any");
   const hits: Hit[] = [];
-  if (words.length) {
+  if (words.length || hasAtlasFilter || state.fkind === "theorems") {
     if (state.fkind === "all" || state.fkind === "theorems" || state.fkind === "declarations") {
       ix.theorems.forEach((t, i) => {
+        if (state.farea && (t.area ?? "") !== state.farea) return;
+        if (state.fsf && (t.sf ?? "") !== state.fsf) return;
+        if (state.frole !== "any" && t.rv !== state.frole) return;
+        if (state.fstudy === "reviewed" && !t.rev) return;
+        if (state.fstudy === "frontier" && !(t.ap === 1 && !t.rev)) return;
+        if (state.fstudy === "unreviewed" && !(t.rk != null && !t.rev)) return;
         const hay = state.fkind === "declarations" ? `${t.formal?.decl ?? ""} ${t.q.split(" ").filter((w: string) => w.includes(".")).join(" ")}`.toLowerCase() : t.q;
-        if (words.every((w) => hay.includes(w))) hits.push({ kind: "theorem", i, id: t.id, name: t.n, type: t.t, proofs: t.pf.length, decl: t.formal?.decl ?? null, rank: t.pf.length ? 0 : 1 });
+        if (words.length && !words.every((w) => hay.includes(w))) return;
+        hits.push({
+          kind: "theorem", i, id: t.id, name: t.n, type: t.t, proofs: t.pf.length, decl: t.formal?.decl ?? null,
+          rank: t.pf.length ? 0 : 1,
+          atlasRank: t.rk ?? null, area: t.area ?? null, subfield: t.sf ?? null,
+          role: t.rv ?? null, roleName: t.rl ?? null, roi: t.roi ?? null,
+          reviewed: Boolean(t.rev), infoGain: t.ig ?? null,
+        });
       });
     }
-    if (state.fkind === "all" || state.fkind === "concepts") {
+    if (words.length && !hasAtlasFilter && (state.fkind === "all" || state.fkind === "concepts")) {
       ix.concepts.forEach((x, i) => {
         if (words.every((w) => ix.conceptText[i]!.includes(w))) hits.push({ kind: "concept", i, id: x.id, name: x.n, type: x.k, proofs: (ix.usesOfConcept.get(i) ?? []).length, decl: x.decl, rank: x.rem ? 0 : 1 });
       });
     }
   }
-  assert(words.length > 0 || hits.length === 0, "no words, no hits");
-  hits.sort((a, b) => a.rank - b.rank || Number(!a.name.toLowerCase().startsWith(words[0] ?? "")) - Number(!b.name.toLowerCase().startsWith(words[0] ?? "")) || a.name.localeCompare(b.name) || a.i - b.i);
+  const sortMode = state.fsort;
+  hits.sort((a, b) => {
+    if (sortMode === "atlas_rank") {
+      const ra = a.atlasRank ?? 1e9, rb = b.atlasRank ?? 1e9;
+      if (ra !== rb) return ra - rb;
+    } else if (sortMode === "roi") {
+      const ra = a.roi ?? -1, rb = b.roi ?? -1;
+      if (ra !== rb) return rb - ra;
+      const ka = a.atlasRank ?? 1e9, kb = b.atlasRank ?? 1e9;
+      if (ka !== kb) return ka - kb;
+    } else if (sortMode === "name") {
+      return a.name.localeCompare(b.name) || a.i - b.i;
+    }
+    return a.rank - b.rank || Number(!a.name.toLowerCase().startsWith(words[0] ?? "")) - Number(!b.name.toLowerCase().startsWith(words[0] ?? "")) || (a.atlasRank ?? 1e9) - (b.atlasRank ?? 1e9) || a.name.localeCompare(b.name) || a.i - b.i;
+  });
   const pages = Math.max(1, Math.ceil(hits.length / PAGE));
   const page = Math.min(state.fpage, pages - 1);
   assert(page >= 0 && page < pages, "the page is inside the page count");
@@ -881,7 +1034,7 @@ function findOf(state: AppState, data: Dataset) {
   assert(items.length <= PAGE, "a page holds at most one page of hits");
   assert(page * PAGE <= hits.length || hits.length === 0, "the page starts inside the hits");
   assert(items.length === Math.min(PAGE, Math.max(0, hits.length - page * PAGE)), "the page holds the expected hits");
-  return { query: state.fq, kind: state.fkind, total: hits.length, page, pages, size: PAGE, items };
+  return { query: state.fq, kind: state.fkind, hasAtlasFilter, total: hits.length, page, pages, size: PAGE, items };
 }
 
 function conceptLinkOf(ix: Index, li: number) {
@@ -990,6 +1143,7 @@ function bandLabel(band: string) {
 
 export {
   setGunzip, parseDataset, SLUG, SCHEMA_VERSION, FIELDS, EXAMPLES, VIEWS, LEVELS, LEVEL_NAMES, DEPTHS, COMPONENT_NAMES, CONCEPT_COMPONENT_NAMES,
+  ATLAS_ROLES, ATLAS_ROLE_NAMES, ATLAS_LADDERS, ATLAS_SUBFIELDS_BY_AREA, ATLAS_SUBFIELDS, ATLAS_PART_NAMES,
   EDGE_TYPES, TREE_NODES, prime, index, flat, segConcepts, proofSurface, reminderOf, graphOf, treeOf, findOf, conceptPage, nodeLabel,
   verification, slugOf, scoreLabel, bandLabel, derive,
 };

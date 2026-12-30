@@ -527,6 +527,7 @@ export interface CoreRow {
   ts_papers?: number | null;
   ts_cats?: number | null;
   homonym_note?: string | null;
+  rev?: number | null;
 }
 
 export type CorePack = {
@@ -583,6 +584,10 @@ export type DetailPack = ({
     paper: string;
   })[];
   list: string | null;
+  nl?: string | null;
+  nb?: string[];
+  op?: string | null;
+  intu?: string | null;
 })[];
 
 export type ConceptsPack = {

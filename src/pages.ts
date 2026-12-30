@@ -107,8 +107,8 @@ interface Entry {
 }
 
 const PAGES: readonly Entry[] = [
-  { href: "/theorem-explorer/", title: "Theorem Explorer", date: "2026-12-28", summary: "Browse 3,449 named mathematical results (2,349 in the Research Atlas) and 11,913 concepts scored on seven dials, with Research ROI, prerequisite trees, and arXiv tag popularity." },
-  { href: "/theorem-learner/", title: "Theorem Learner", date: "2026-12-28", summary: "Read 3,472 proofs across 2,400 mathematical theorems one step at a time, with hypothesis diagrams, concept reminders on every term, and a theory graph." },
+  { href: "/theorem-explorer/", title: "Theorem Explorer", date: "2026-12-30", summary: "Browse 3,452 named mathematical results (2,352 in the Research Atlas) and 11,913 concepts scored on seven dials, with Research ROI, 254 reviewed Q&A notes, prerequisite trees, and arXiv tag popularity." },
+  { href: "/theorem-learner/", title: "Theorem Learner", date: "2026-12-30", summary: "Read 3,505 proofs across 2,433 mathematical theorems one step at a time, with Research Atlas context, 254 reviewed Q&A notes, hypothesis diagrams, concept reminders, and a theory graph." },
   { href: "/minute-cryptic/", title: "One-minute Guardian cryptic", date: "2026-12-16", summary: "Practise 10,000 single-word Guardian and Everyman cryptic clues, one minute at a time. Clues are ordered into 18 skills from beginner to compound." },
   { href: "/wordle-solver/", title: "Wordle solver", date: "2026-12-16", summary: "Find the best next Wordle guess on the 2026 New York Times word lists. Covers normal mode, hard mode, and adversarial Wordle." },
 ];
@@ -331,24 +331,24 @@ export function minuteCrypticPage(): string {
 
 export function theoremExplorerPage(): string {
   const article = `<article><h1>Theorem Explorer</h1>
-<p class="meta muted">28 Dec 2026 · 3,449 results (3,086 scored; 2,349 in Research Atlas across 9 areas, 29 subfields &amp; 6 roles) · 11,913 concepts · <a href="/theorem-learner/">Theorem Learner</a> · <a href="/theorem-explorer/data/manifest.json">Manifest</a></p>
-<p class="meta muted">PDFs (Research Atlas — 9 Areas, 29 Subfields × 6 Roles): <a href="/theorem-explorer/pdf/researcher-proofs.pdf">Unified proofs, notes &amp; Info Gain — 2,349 results (2,003 pp.)</a> · <a href="/theorem-explorer/pdf/researcher-recall-list.pdf">All 2,349 recall list, no proofs (277 pp.)</a> · <a href="/theorem-explorer/pdf/researcher-proof-notes.pdf">Reviewed &amp; Q&amp;A log — 220 studied (228 pp.)</a></p>
-<p>Browse 3,449 named mathematical results (3,086 scored on seven rubric dials) and 11,913 concepts from mathlib4, nLab, Wikidata, Wikipedia, and TheoremSearch. Explore 2,349 results organised into 9 standard areas, 29 subfields, and 6 empirical roles, with Research ROI, Qual–Quant twins, prerequisite trees, and next-result recommendations.</p>
+<p class="meta muted">30 Dec 2026 · 3,452 results (3,089 scored; 2,352 in Research Atlas across 9 areas, 29 subfields &amp; 6 roles) · 11,913 concepts · <a href="/theorem-learner/">Theorem Learner</a> · <a href="/theorem-explorer/data/manifest.json">Manifest</a></p>
+<p class="meta muted">PDFs (Research Atlas — 9 Areas, 29 Subfields × 6 Roles): <a href="/theorem-explorer/pdf/researcher-proofs.pdf">Unified proofs, notes &amp; Info Gain — 2,352 results (2,018 pp.)</a> · <a href="/theorem-explorer/pdf/researcher-recall-list.pdf">All 2,352 recall list, no proofs (278 pp.)</a> · <a href="/theorem-explorer/pdf/researcher-proof-notes.pdf">Reviewed &amp; Q&amp;A log — 254 studied (262 pp.)</a></p>
+<p>Browse 3,452 named mathematical results (3,089 scored on seven rubric dials) and 11,913 concepts from mathlib4, nLab, Wikidata, Wikipedia, and TheoremSearch. Explore 2,352 results organised into 9 standard areas, 29 subfields, and 6 empirical roles, with Research ROI, Qual–Quant twins, prerequisite trees, and next-result recommendations.</p>
 <noscript><p>The interactive catalogue, prerequisite trees, and exports need JavaScript. Download the dataset manifest at <a href="/theorem-explorer/data/manifest.json"><code>/theorem-explorer/data/manifest.json</code></a> and metadata at <a href="/theorem-explorer/data/meta.json"><code>/theorem-explorer/data/meta.json</code></a>.</p></noscript>
 ${THEOREM_EXPLORER_BODY}</article>`;
   const head = `<link rel="stylesheet" href="/theorems/theorems.css">\n<link rel="stylesheet" href="/theorem-explorer/app.css">\n`;
-  return shell("Theorem Explorer: which result to learn next", "A sortable, evidence-linked catalogue of 3,449 named mathematical results (2,349 in the Research Atlas across 9 areas, 29 subfields and 6 roles) and 11,913 concepts with Research ROI, rubric scores, prerequisite trees, and arXiv tag popularity.", HEADER, `<main class="wrap page">${article}</main>`, ["kit/theorem-explorer.js"], head, "/theorem-explorer/");
+  return shell("Theorem Explorer: which result to learn next", "A sortable, evidence-linked catalogue of 3,452 named mathematical results (2,352 in the Research Atlas across 9 areas, 29 subfields and 6 roles) and 11,913 concepts with Research ROI, rubric scores, prerequisite trees, and arXiv tag popularity.", HEADER, `<main class="wrap page">${article}</main>`, ["kit/theorem-explorer.js"], head, "/theorem-explorer/");
 }
 
 export function theoremLearnerPage(): string {
   const article = `<article><h1>Theorem Learner</h1>
-<p class="meta muted">28 Dec 2026 · 2,400 theorems · 3,472 proofs · 13,396 steps · <a href="/theorem-explorer/">Theorem Explorer</a> · <a href="/theorem-learner/data/manifest.json">Manifest</a></p>
-<p class="meta muted">PDFs (Research Atlas — 9 Areas, 29 Subfields × 6 Roles): <a href="/theorem-explorer/pdf/researcher-proofs.pdf">Unified proofs, notes &amp; Info Gain — 2,349 results (2,003 pp.)</a> · <a href="/theorem-explorer/pdf/researcher-recall-list.pdf">All 2,349 recall list, no proofs (277 pp.)</a> · <a href="/theorem-explorer/pdf/researcher-proof-notes.pdf">Reviewed &amp; Q&amp;A log — 220 studied (228 pp.)</a></p>
-<p>Pick any of 2,400 mathematical theorems and walk through 3,472 proofs (13,396 steps) one move at a time. Each step highlights which hypotheses it uses, and every marked concept word opens a definition reminder in place.</p>
+<p class="meta muted">30 Dec 2026 · 2,433 theorems (all 2,352 Research Atlas entries; 254 reviewed with Q&amp;A notes) · 3,505 proofs · 13,528 steps · <a href="/theorem-explorer/">Theorem Explorer</a> · <a href="/theorem-learner/data/manifest.json">Manifest</a></p>
+<p class="meta muted">PDFs (Research Atlas — 9 Areas, 29 Subfields × 6 Roles): <a href="/theorem-explorer/pdf/researcher-proofs.pdf">Unified proofs, notes &amp; Info Gain — 2,352 results (2,018 pp.)</a> · <a href="/theorem-explorer/pdf/researcher-recall-list.pdf">All 2,352 recall list, no proofs (278 pp.)</a> · <a href="/theorem-explorer/pdf/researcher-proof-notes.pdf">Reviewed &amp; Q&amp;A log — 254 studied (262 pp.)</a></p>
+<p>Pick any of 2,433 mathematical theorems and walk through 3,505 proofs (13,528 steps) one move at a time. Every Research Atlas entry shows its area, subfield, role, Research ROI, twins, lineage, and reviewed Q&amp;A study notes alongside hypothesis diagrams and concept reminders.</p>
 <noscript><p>The interactive proof reader, theory graph, and concept reminders need JavaScript. Download the dataset manifest at <a href="/theorem-learner/data/manifest.json"><code>/theorem-learner/data/manifest.json</code></a> and metadata at <a href="/theorem-learner/data/meta.json"><code>/theorem-learner/data/meta.json</code></a>.</p></noscript>
 ${THEOREM_LEARNER_BODY}</article>`;
   const head = `<link rel="stylesheet" href="/theorems/theorems.css">\n<link rel="stylesheet" href="/theorem-learner/app.css">\n`;
-  return shell("Theorem Learner: proofs from concepts to results", "Read 3,472 proofs across 2,400 mathematical theorems step by step, with hypothesis diagrams, concept reminders on every term, and a theory graph.", HEADER, `<main class="wrap page">${article}</main>`, ["kit/theorem-learner.js"], head, "/theorem-learner/");
+  return shell("Theorem Learner: proofs from concepts to results", "Read 3,505 proofs across 2,433 mathematical theorems (all 2,352 Research Atlas entries and 254 reviewed Q&A notes) step by step, with hypothesis diagrams, concept reminders on every term, and a theory graph.", HEADER, `<main class="wrap page">${article}</main>`, ["kit/theorem-learner.js"], head, "/theorem-learner/");
 }
 
 export function apiPage(apis: PostApi[], all: Table[]): string {

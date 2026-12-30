@@ -555,12 +555,34 @@ function inlineTexSpan(text: string): HTMLElement {
   return h("span", { "data-prose-tex": "", text: texTransform(text) });
 }
 
+function richProseKids(text: string): Kid[] {
+  assert(typeof text === "string", "rich text is a string");
+  const maths: string[] = [];
+  const safe = text.replace(/\$[^$\n]+\$/g, (m) => `\x00M${maths.push(m) - 1}\x00`);
+  const restore = (s: string) => s.replace(/\x00M(\d+)\x00/g, (_, idx) => maths[Number(idx)] ?? "");
+  const out: Kid[] = [];
+  const re = /(\*\*[^*]+\*\*|\*[^*\n]+\*|`[^`]+`)/g;
+  let last = 0;
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(safe)) !== null) {
+    if (m.index > last) out.push(inlineTexSpan(restore(safe.slice(last, m.index))));
+    const tok = m[0];
+    if (tok.startsWith("**")) out.push(h("strong", null, inlineTexSpan(restore(tok.slice(2, -2)))));
+    else if (tok.startsWith("`")) out.push(h("code", { text: restore(tok.slice(1, -1)) }));
+    else out.push(h("em", null, inlineTexSpan(restore(tok.slice(1, -1)))));
+    last = m.index + tok.length;
+  }
+  if (last < safe.length) out.push(inlineTexSpan(restore(safe.slice(last))));
+  return out;
+}
+
 function atlasBadges(row: ReturnType<typeof Model.index>["rows"][number]): HTMLElement[] {
   assert(row !== undefined, "a catalog row exists");
   const out: HTMLElement[] = [];
   if (row.rk != null) out.push(h("span", { class: "atlas-badge num", text: `Atlas #${row.rk}` }));
   const roleLabel = row.rl ?? (row.role_v2 ? (Model.ATLAS_ROLE_NAMES[row.role_v2] ?? row.role_v2) : "");
   if (roleLabel) out.push(h("span", { class: `atlas-badge role-${row.role_v2 ?? "other"}`, text: roleLabel }));
+  if (row.rev) out.push(h("span", { class: "atlas-badge role-reviewed", text: "Reviewed" }));
   const lad = row.area ?? row.ladder_v2 ?? row.lad;
   if (lad) out.push(h("span", { class: "atlas-badge", text: lad }));
   if (row.subfield) out.push(h("span", { class: "atlas-badge", text: row.subfield }));
@@ -582,6 +604,7 @@ function cellText(c: string, i: number, a: Agg): string {
   assert(c in COLS, "a column is known");
   switch (c) {
     case "atlas_rank": return row.rk != null ? `#${row.rk}` : "";
+    case "reviewed": return row.rev ? "Reviewed" : "";
     case "type": return row.t.replace("not-a-result:", "not a result: ");
     case "role": return row.rl ?? (row.role_v2 ? (Model.ATLAS_ROLE_NAMES[row.role_v2] ?? row.role_v2) : "");
     case "ladder": return row.area ?? row.ladder_v2 ?? row.lad ?? "";
@@ -624,6 +647,7 @@ function buildCols(): Record<string, ColMeta> {
   assert(Object.keys(parts).length === Model.COMPONENTS.length, "every component is a column");
   return {
     atlas_rank: sorted("Atlas #", "atlas_rank"),
+    reviewed: none("Studied"),
     type: none("Type"), role: none("Atlas role"), ladder: none("Area"), subfield: none("Subfield"),
     leverage: sorted("Research ROI", "leverage"), twin: none("Twin"), ts_papers: sorted("TS papers", "ts_papers"),
     score: sorted("Score", "score"), interval: sorted("Interval", "lo"),
@@ -1188,21 +1212,36 @@ function atlasDagBtn(t: { id: string, name: string, rank: number | null }): HTML
   return openBtn(t.id, `${t.rank != null ? `#${t.rank} ` : ""}${t.name}`);
 }
 
-function atlasCard(s: Surface): HTMLElement | null {
+function studyNotesBlock(x: ReturnType<typeof detailOf>, reviewed: boolean): HTMLElement | null {
+  const lead = x.nl;
+  const bullets = x.nb ?? [];
+  if (!lead && !bullets.length) return null;
+  return h("div", { class: "study-notes" },
+    h("p", { class: "label", text: reviewed ? "Reviewed Q&A study notes" : "Research note" }),
+    lead ? h("p", null, ...richProseKids(lead)) : null,
+    bullets.length ? h("ul", null, ...bullets.map((b) => h("li", null, ...richProseKids(b)))) : null);
+}
+
+function atlasCard(s: Surface, x: ReturnType<typeof detailOf>): HTMLElement | null {
   const a = s.atlas;
   if (!a) return null;
   const r = IX.rows[s.i]!;
   return h("section", { class: "atlas-card inset", "aria-label": "Research Atlas" },
     h("div", { class: "atlas-badges" }, atlasBadges(r)),
     a.partName ? h("p", { class: "note", text: a.partName }) : null,
-    a.homonymNote ? h("p", { class: "note", text: `Disambiguation: ${a.homonymNote}` }) : null,
+    a.homonymNote ? h("p", { class: "note" }, h("strong", { text: "Disambiguation: " }), inlineTexSpan(a.homonymNote)) : null,
     a.infoGain ? h("p", null, h("strong", { text: "Info Gain (Research ROI): " }), inlineTexSpan(a.infoGain)) : null,
     a.whenToPull ? h("p", null, h("strong", { text: "When to pull: " }), inlineTexSpan(a.whenToPull)) : null,
+    x.op ? h("p", null, h("strong", { text: "Overpowered shortcut: " }), inlineTexSpan(x.op)) : null,
+    x.intu ? h("p", null, h("strong", { text: "Intuition: " }), inlineTexSpan(x.intu)) : null,
     a.twins.length ? h("p", { class: "atlas-twins" }, h("strong", { text: "Qual ↔ Quant twins: " }), commaList(a.twins, atlasTwinBtn)) : null,
     a.dagUp.length ? h("p", { class: "atlas-twins" }, h("strong", { text: "↑ Abstracted by: " }), commaList(a.dagUp, atlasDagBtn)) : null,
     a.dagDown.length ? h("p", { class: "atlas-twins" }, h("strong", { text: "↓ Subsumes: " }), commaList(a.dagDown, atlasDagBtn)) : null,
     a.dagDrives.length ? h("p", { class: "atlas-twins" }, h("strong", { text: "⇒ Drives: " }), commaList(a.dagDrives, atlasDagBtn)) : null,
-    a.tsPapers != null ? h("p", { class: "note", text: `TheoremSearch telemetry: ${a.tsPapers} arXiv paper${a.tsPapers === 1 ? "" : "s"} across ${a.tsCats ?? 0} categor${a.tsCats === 1 ? "y" : "ies"} (atomic proof-step tools may have low statement-level name counts despite frequent proof usage).` }) : null);
+    studyNotesBlock(x, a.reviewed),
+    h("p", { class: "note" },
+      h("a", { href: `/theorem-learner/#view=proof&sel=${encodeURIComponent(s.id)}`, text: "Read step-by-step proof in Theorem Learner →" }),
+      a.tsPapers != null ? ` · TheoremSearch: ${a.tsPapers} arXiv paper${a.tsPapers === 1 ? "" : "s"} across ${a.tsCats ?? 0} categor${a.tsCats === 1 ? "y" : "ies"}` : ""));
 }
 
 function resultHeader(s: Surface, x: ReturnType<typeof detailOf>, nextList: HTMLElement[]): Kid[] {
@@ -1214,7 +1253,7 @@ function resultHeader(s: Surface, x: ReturnType<typeof detailOf>, nextList: HTML
     h("p", { class: "eyebrow" }, h("span", { text: r.t }), h("span", { text: s.id }), h("span", { text: `${Model.LEVEL_NAMES[r.lv]} level` })),
     h("h2", { id: "result-name", text: r.n }),
     x.al.length ? h("p", { class: "note", text: `Also called: ${x.al.join("; ")}.` }) : null,
-    atlasCard(s),
+    atlasCard(s, x),
     h("p", { class: "note", text: `Theorem categories: ${r.cat.map(catName).join(", ") || "unclassified"}. Application categories (judged from the evidence: where the result is applied): ${r.acat.map(catName).join(", ") || "none"}.` }),
     rels["candidate-identity"] ? h("p", { class: "callout" }, "Possibly the same result (not merged, uncertain): ", commaList(rels["candidate-identity"].items, relBtn)) : null,
     h("h3", { text: "Next actions" }), h("ul", { class: "next" }, nextList),
@@ -2782,7 +2821,7 @@ function defaultsOf(keys: readonly (keyof typeof Model.FIELDS)[]): Patch {
 function clearFilters(): void {
   assert(typeof document === "object", "clearFilters runs in a page");
   assert(typeof window === "object", "clearFilters has a window");
-  app.set(defaultsOf(["q", "rtype", "role", "ladder", "subfield", "twin", "grp", "arch", "cat", "acat", "level", "formal", "source", "ev", "cons", "min_hyp", "min_pro", "min_app", "y0", "y1", "incase", "known"]));
+  app.set(defaultsOf(["q", "rtype", "role", "study", "ladder", "subfield", "twin", "grp", "arch", "cat", "acat", "level", "formal", "source", "ev", "cons", "min_hyp", "min_pro", "min_app", "y0", "y1", "incase", "known"]));
 }
 
 function clearConceptFilters(): void {

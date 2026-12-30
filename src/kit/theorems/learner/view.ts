@@ -333,12 +333,92 @@ function proofGrid(state: State, s: Surface, p: SProof) {
       h("figcaption", { text: `Diagram of the ${p.name} proof` })));
 }
 
+function texSpan(text: string) {
+  assert(typeof text === "string", "texSpan reads text");
+  if (!text.includes("$")) return h("span", { text });
+  return h("span", { "data-math": "", text: tex(text) });
+}
+
+function richMathKids(text: string): Kid[] {
+  assert(typeof text === "string", "richMathKids reads text");
+  const maths: string[] = [];
+  const safe = text.replace(/\$[^$\n]+\$/g, (m) => `\x00M${maths.push(m) - 1}\x00`);
+  const restore = (s: string) => s.replace(/\x00M(\d+)\x00/g, (_, idx) => maths[Number(idx)] ?? "");
+  const out: Kid[] = [];
+  const re = /(\*\*[^*]+\*\*|\*[^*\n]+\*|`[^`]+`)/g;
+  let last = 0;
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(safe)) !== null) {
+    if (m.index > last) out.push(texSpan(restore(safe.slice(last, m.index))));
+    const tok = m[0];
+    if (tok.startsWith("**")) out.push(h("strong", null, texSpan(restore(tok.slice(2, -2)))));
+    else if (tok.startsWith("`")) out.push(h("code", { text: restore(tok.slice(1, -1)) }));
+    else out.push(h("em", null, texSpan(restore(tok.slice(1, -1)))));
+    last = m.index + tok.length;
+  }
+  if (last < safe.length) out.push(texSpan(restore(safe.slice(last))));
+  return out;
+}
+
+function atlasBadgesOf(a: NonNullable<Surface["atlas"]>): HTMLElement[] {
+  const out: HTMLElement[] = [];
+  if (a.rank != null) out.push(h("span", { class: "atlas-badge num", text: `Atlas #${a.rank}` }));
+  if (a.roleName) out.push(h("span", { class: `atlas-badge role-${a.role ?? "other"}`, text: a.roleName }));
+  if (a.reviewed) out.push(h("span", { class: "atlas-badge role-reviewed", text: "Reviewed" }));
+  if (a.area) out.push(h("span", { class: "atlas-badge", text: a.area }));
+  if (a.subfield) out.push(h("span", { class: "atlas-badge", text: a.subfield }));
+  if (a.roiScore != null) out.push(h("span", { class: "atlas-badge num", text: `ROI ${a.roiScore.toFixed(1)}` }));
+  if (a.twinKind || a.twins.length) {
+    const label = a.twinKind === "quantitative" ? "Quantitative ↔ Qualitative twin" : a.twinKind === "qualitative" ? "Qualitative ↔ Quantitative twin" : "Paired twin";
+    out.push(h("span", { class: `atlas-badge twin-${a.twinKind ?? "paired"}`, text: label }));
+  }
+  if (a.tsPapers != null && a.tsPapers > 0) {
+    out.push(h("span", { class: "atlas-badge num", text: `TS: ${a.tsPapers}p${a.tsCats ? ` / ${a.tsCats}c` : ""}` }));
+  }
+  return out;
+}
+
+function atlasRefList(items: { id: string, name: string, rank: number | null, twinKind?: string | null }[], showKind = false): Kid[] {
+  const out: Kid[] = [];
+  for (const [j, item] of items.entries()) {
+    const tag = showKind ? (item.twinKind === "quantitative" ? " [Quant]" : item.twinKind === "qualitative" ? " [Qual]" : "") : "";
+    const label = `${item.rank != null ? `#${item.rank} ` : ""}${item.name}${tag}`;
+    out.push([j ? ", " : "", theoremBtn(item.id, label)]);
+  }
+  return out;
+}
+
+function learnerAtlasCard(s: Surface): HTMLElement | null {
+  const a = s.atlas;
+  if (!a) return null;
+  const hasNotes = Boolean(a.noteLead || a.noteBullets.length);
+  return h("section", { class: "atlas-card card", "aria-label": "Research Atlas" },
+    h("div", { class: "atlas-badges" }, atlasBadgesOf(a)),
+    a.partName ? h("p", { class: "note", text: a.partName }) : null,
+    a.homonymNote ? h("p", { class: "note" }, h("strong", { text: "Disambiguation: " }), texSpan(a.homonymNote)) : null,
+    a.infoGain ? h("p", null, h("strong", { text: "Info Gain (Research ROI): " }), texSpan(a.infoGain)) : null,
+    a.whenToPull ? h("p", null, h("strong", { text: "When to pull: " }), texSpan(a.whenToPull)) : null,
+    a.overpoweredShortcut ? h("p", null, h("strong", { text: "Overpowered shortcut: " }), texSpan(a.overpoweredShortcut)) : null,
+    a.intuition ? h("p", null, h("strong", { text: "Intuition: " }), texSpan(a.intuition)) : null,
+    a.twins.length ? h("p", { class: "atlas-twins" }, h("strong", { text: "Qual ↔ Quant twins: " }), atlasRefList(a.twins, true)) : null,
+    a.dagUp.length ? h("p", { class: "atlas-twins" }, h("strong", { text: "↑ Abstracted by: " }), atlasRefList(a.dagUp)) : null,
+    a.dagDown.length ? h("p", { class: "atlas-twins" }, h("strong", { text: "↓ Subsumes: " }), atlasRefList(a.dagDown)) : null,
+    a.dagDrives.length ? h("p", { class: "atlas-twins" }, h("strong", { text: "⇒ Drives: " }), atlasRefList(a.dagDrives)) : null,
+    hasNotes ? h("div", { class: "study-notes" },
+      h("p", { class: "label", text: a.reviewed ? "Reviewed Q&A study notes" : "Research note" }),
+      a.noteLead ? h("p", null, ...richMathKids(a.noteLead)) : null,
+      a.noteBullets.length ? h("ul", null, ...a.noteBullets.map((b) => h("li", null, ...richMathKids(b)))) : null) : null,
+    h("p", { class: "note" },
+      h("a", { href: `/theorem-explorer/#view=catalog&sel=${encodeURIComponent(s.id)}`, text: "Inspect scores & taxonomy in Theorem Explorer →" })));
+}
+
 function surfaceParts(state: State, s: Surface): Kid[] {
   assert(s.name !== "", "a theorem has a name");
   assert(Array.isArray(s.proofs), "a theorem lists its proofs");
   const parts: Kid[] = [
     h("p", { class: "eyebrow" }, h("span", { text: s.type }), h("span", { text: `${levelName(s.level)} level` }), h("span", { text: s.id })),
     h("h2", { id: "theorem-name", text: s.name }),
+    learnerAtlasCard(s),
     h("p", { class: "statement" }, segs(s.statement, "the statement")),
     s.statementBasis !== "authored" ? h("p", { class: "note", text: `Statement: ${s.statementBasis}. No authored statement or proof is in this snapshot yet.` }) : null,
   ];
@@ -1365,9 +1445,18 @@ function renderConcept(state: State, c: ConceptPage) {
 function findItem(it: Find["items"][number]) {
   assert(it.id !== "", "a result has an id");
   assert(it.kind === "theorem" || it.kind === "concept", "a result is a theorem or a concept");
-  return h("li", null,
-    it.kind === "theorem" ? theoremBtn(it.id, it.name) : conceptBtn(it.id, it.name),
-    h("span", { class: "note", text: ` ${it.kind}, ${it.type}${it.kind === "theorem" ? `, ${VisualKit.count(it.proofs, "proof")}` : `, used in ${VisualKit.count(it.proofs, "proof")}`}${it.decl ? `, ${it.decl}` : ""}` }));
+  const badges: HTMLElement[] = [];
+  if (it.atlasRank != null) badges.push(h("span", { class: "atlas-badge num", text: `#${it.atlasRank}` }));
+  if (it.roleName) badges.push(h("span", { class: `atlas-badge role-${it.role ?? "other"}`, text: it.roleName }));
+  if (it.reviewed) badges.push(h("span", { class: "atlas-badge role-reviewed", text: "Reviewed" }));
+  if (it.area) badges.push(h("span", { class: "atlas-badge", text: it.subfield ? `${it.area} · ${it.subfield}` : it.area }));
+  if (it.roi != null) badges.push(h("span", { class: "atlas-badge num", text: `ROI ${it.roi.toFixed(1)}` }));
+  return h("li", { class: "find-item" },
+    h("div", { class: "find-head" },
+      it.kind === "theorem" ? theoremBtn(it.id, it.name) : conceptBtn(it.id, it.name),
+      h("span", { class: "note", text: ` ${it.kind}, ${it.type}${it.kind === "theorem" ? `, ${VisualKit.count(it.proofs, "proof")}` : `, used in ${VisualKit.count(it.proofs, "proof")}`}${it.decl ? `, ${it.decl}` : ""}` })),
+    badges.length ? h("div", { class: "atlas-badges" }, badges) : null,
+    it.infoGain ? h("p", { class: "note find-ig" }, texSpan(it.infoGain)) : null);
 }
 
 function renderFind(state: State, f: Find) {
@@ -1375,7 +1464,11 @@ function renderFind(state: State, f: Find) {
   assert(f.pages >= 0, "a search has a page count");
   const fq = $<HTMLInputElement>("fq");
   if (document.activeElement !== fq) fq.value = state.fq;
-  $("find-count").textContent = f.query ? `${f.total.toLocaleString("en")} results; page ${f.page + 1} of ${f.pages}, ${f.size} per page.` : "Type a word: every word must match.";
+  $<HTMLSelectElement>("f-area").value = state.farea;
+  $<HTMLSelectElement>("f-sf").value = state.fsf;
+  $("find-count").textContent = (f.query || f.hasAtlasFilter || state.fkind === "theorems")
+    ? `${f.total.toLocaleString("en")} results; page ${f.page + 1} of ${f.pages}, ${f.size} per page.`
+    : "Type a word or pick a Research Atlas filter (Area, Subfield, Role, Study status) to browse.";
   const items: HTMLElement[] = [];
   for (const it of f.items) items.push(findItem(it));
   put($("find-results"), ...items);
@@ -1663,6 +1756,16 @@ function bindFills() {
   $("pick").addEventListener("focus", onceFill(filled, "theorems", "theorem-names", theoremNames));
   $("cpick").addEventListener("focus", onceFill(filled, "concepts", "concept-names", conceptNameList));
   for (const id of ["gpick", "troot"]) $(id).addEventListener("focus", onceFill(filled, "nodes", "node-names", allNodeNames));
+  const areaOpts: HTMLElement[] = [h("option", { value: "", text: "Any area (9)" })];
+  for (const area of Model.ATLAS_LADDERS) areaOpts.push(h("option", { value: area, text: area }));
+  put($("f-area"), ...areaOpts);
+  const sfOpts: HTMLElement[] = [h("option", { value: "", text: "Any subfield (29)" })];
+  for (const area of Model.ATLAS_LADDERS) {
+    const group = h("optgroup", { label: area });
+    for (const sf of Model.ATLAS_SUBFIELDS_BY_AREA[area] ?? []) group.append(h("option", { value: sf, text: sf }));
+    sfOpts.push(group);
+  }
+  put($("f-sf"), ...sfOpts);
 }
 
 function bindPick(a: AppT, id: string, kinds: string[], found: (hit: string) => Patch) {
@@ -1757,6 +1860,19 @@ function bindFind(a: AppT) {
   }
   $("fq").addEventListener("input", onInput);
   $("fq").addEventListener("change", onChange);
+  $("f-area").addEventListener("change", () => a.set({ farea: $<HTMLSelectElement>("f-area").value, fpage: 0 }));
+  $("f-sf").addEventListener("change", () => a.set({ fsf: $<HTMLSelectElement>("f-sf").value, fpage: 0 }));
+  const presets: Record<string, Patch> = {
+    frontier: { view: "find", fkind: "theorems", farea: "", fsf: "", frole: "any", fstudy: "frontier", fsort: "roi", fq: "", fpage: 0 },
+    reviewed: { view: "find", fkind: "theorems", farea: "", fsf: "", frole: "any", fstudy: "reviewed", fsort: "atlas_rank", fq: "", fpage: 0 },
+    pde: { view: "find", fkind: "theorems", farea: "Analysis & PDE", fsf: "PDE, Sobolev & Regularity", frole: "any", fstudy: "any", fsort: "atlas_rank", fq: "", fpage: 0 },
+    lodestars: { view: "find", fkind: "theorems", farea: "", fsf: "", frole: "lodestar", fstudy: "any", fsort: "atlas_rank", fq: "", fpage: 0 },
+    clear: { farea: "", fsf: "", frole: "any", fstudy: "any", fsort: "atlas_rank", fq: "", fpage: 0 },
+  };
+  for (const btn of document.querySelectorAll("[data-find-preset]")) {
+    const key = btn.getAttribute("data-find-preset");
+    if (key && presets[key]) btn.addEventListener("click", to(presets[key]!));
+  }
   $("find-prev").addEventListener("click", turn(-1));
   $("find-next").addEventListener("click", turn(1));
 }

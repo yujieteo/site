@@ -133,7 +133,11 @@ ul.outline li.known > button.link { color: var(--muted); }
 .atlas-badge.role-working_hub { border-color: var(--c1); color: var(--c1); }
 .atlas-badge.role-concrete_anchor { border-color: var(--c4); color: var(--c4); }
 .atlas-badge.role-landmark { border-color: var(--c2); color: var(--c2); }
+.atlas-badge.role-reviewed { border-color: var(--c4); background: var(--surface); color: var(--c4); font-weight: 600; }
 .atlas-badge.twin-quantitative, .atlas-badge.twin-qualitative { border-color: var(--c1); }
 .atlas-card { margin: var(--space-3) 0; }
 .atlas-card p:last-child { margin-bottom: 0; }
 .atlas-twins { overflow-wrap: anywhere; }
+.study-notes { margin: var(--space-2) 0; padding-top: var(--space-2); border-top: 1px solid var(--grid); }
+.study-notes ul { margin: var(--space-1) 0 0; padding-left: var(--space-4); }
+.study-notes li { margin: var(--space-1) 0; overflow-wrap: anywhere; }

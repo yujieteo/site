@@ -50,7 +50,7 @@ test("theorem-explorer manifest, packs, model index, and default derive succeed"
 
   // Research Atlas invariants: 9 areas, 29 subfields, 6 empirical roles, Research ROI, twins, lineage, TS telemetry, zero "no hidden".
   const atlasRows = ix.rows.filter((r) => r.rk != null);
-  expect(atlasRows.length).toBe(2349);
+  expect(atlasRows.length).toBe(2352);
   const areas = new Set(atlasRows.map((r) => r.area ?? r.ladder_v2));
   const subfields = new Set(atlasRows.map((r) => r.subfield));
   const roles = new Set(atlasRows.map((r) => r.role_v2));
@@ -96,6 +96,17 @@ test("theorem-explorer manifest, packs, model index, and default derive succeed"
   expect(ix.rows.some((r) => r.n.toLowerCase().includes("fefferman") && r.n.toLowerCase().includes("peller"))).toBe(true);
   expect(ix.rows.some((r) => r.n.toLowerCase().includes("david-journe"))).toBe(true);
   expect(ix.rows.some((r) => r.n.toLowerCase().includes("roe's coarse index"))).toBe(true);
+  expect(ix.rows.some((r) => r.n.toLowerCase().includes("aleksandrov-bakelman-pucci") && r.n.toLowerCase().includes("krylov-safonov"))).toBe(true);
+  expect(ix.rows.some((r) => r.n.toLowerCase().includes("leray-schauder") && r.n.toLowerCase().includes("rabinowitz"))).toBe(true);
+  expect(ix.rows.some((r) => r.n.toLowerCase().includes("campanato") && r.n.toLowerCase().includes("gehring"))).toBe(true);
+
+  // Study status + Q&A notes parity in Theorem Explorer.
+  const reviewedRows = ExplorerModel.derive({ ...base, view: "catalog", study: "reviewed", sort: "atlas_rank", dir: "asc" }, dataset);
+  expect(reviewedRows.order.length).toBe(254);
+  expect(reviewedRows.selected.atlas?.reviewed).toBe(true);
+  const frontierRows = ExplorerModel.derive({ ...base, view: "catalog", study: "frontier", sort: "leverage", dir: "desc" }, dataset);
+  expect(frontierRows.order.length).toBeGreaterThan(300);
+  expect(frontierRows.order.every((i) => ix.rows[i]!.atlas_part === 1 && !ix.rows[i]!.rev)).toBe(true);
 
   // Hygiene: zero "no hidden" across explorer core & detail packs.
   for (const rel of ["static/public/theorem-explorer/data/core.json.gz", "static/public/theorem-explorer/data/detail.json.gz"]) {
@@ -129,9 +140,31 @@ test("theorem-learner manifest, core pack, model index, and default proof derive
   const ix = LearnerModel.index(dataset);
   expect(ix.theorems.length).toBe(manifest.counts.theorems);
   expect(ix.concepts.length).toBe(manifest.counts.concepts);
-  const derived = LearnerModel.derive(VisualKit.defaults(LearnerModel.FIELDS), dataset);
+  const base = VisualKit.defaults(LearnerModel.FIELDS);
+  const derived = LearnerModel.derive(base, dataset);
   expect(derived.surface.name.length).toBeGreaterThan(0);
   expect(derived.surface.proof).not.toBeNull();
+
+  // Full Research Atlas + Reviewed Q&A notes parity in Theorem Learner.
+  const atlasThms = ix.theorems.filter((t) => t.rk != null);
+  expect(atlasThms.length).toBe(2352);
+  expect(atlasThms.filter((t) => t.rev === 1).length).toBe(254);
+  expect(new Set(atlasThms.map((t) => t.area)).size).toBe(9);
+  expect(new Set(atlasThms.map((t) => t.sf)).size).toBe(29);
+  const dgnm = LearnerModel.derive({ ...base, view: "proof", sel: "atlas:de-giorgi-nash-moser-regularity-theory" }, dataset);
+  expect(dgnm.surface.atlas?.rank).toBe(1);
+  expect(dgnm.surface.atlas?.reviewed).toBe(true);
+  expect((dgnm.surface.atlas?.noteBullets.length ?? 0)).toBeGreaterThan(2);
+  expect((dgnm.surface.atlas?.twins.length ?? 0)).toBeGreaterThan(0);
+  const findReviewed = LearnerModel.derive({ ...base, view: "find", fkind: "theorems", fstudy: "reviewed", fsort: "atlas_rank" }, dataset);
+  expect(findReviewed.find?.total).toBe(254);
+  expect(findReviewed.find?.items[0]?.atlasRank).toBe(1);
+  const findFrontier = LearnerModel.derive({ ...base, view: "find", fkind: "theorems", fstudy: "frontier", fsort: "roi" }, dataset);
+  expect(findFrontier.find?.total ?? 0).toBeGreaterThan(300);
+  const findPde = LearnerModel.derive({ ...base, view: "find", fkind: "theorems", farea: "Analysis & PDE", fsf: "PDE, Sobolev & Regularity" }, dataset);
+  expect(findPde.find?.total).toBeGreaterThanOrEqual(45);
+  const rawLearner = gunzipSync(coreRaw).toString("utf8");
+  expect(rawLearner.toLowerCase()).not.toContain("no hidden");
 }, 30_000);
 
 test("theorems stylesheets satisfy Kowalski CSS invariants and Temml produces CSP-safe MathML", () => {

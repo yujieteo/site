@@ -127,8 +127,8 @@ const ATLAS_PART_NAMES: Record<number, string> = {
   6: "Part VI: Classical Corollaries & Archive",
 };
 const SORTS = ["leverage", "atlas_rank", "ts_papers", "score", "learn", "lo", "hi", "name", ...COMPONENTS, "level", "statement", "proof", "dependents", "uses", "year"];
-const COLUMNS = ["atlas_rank", "type", "role", "ladder", "subfield", "leverage", "twin", "ts_papers", "score", "interval", ...COMPONENTS, "conf", "formal", "level", "effort", "statement", "proof", "dependents", "uses", "year", "fields"];
-const DEFAULT_COLUMNS = "atlas_rank,role,ladder,subfield,leverage,twin,ts_papers,score,eff,res,pra,rea,conf,formal,level";
+const COLUMNS = ["atlas_rank", "reviewed", "type", "role", "ladder", "subfield", "leverage", "twin", "ts_papers", "score", "interval", ...COMPONENTS, "conf", "formal", "level", "effort", "statement", "proof", "dependents", "uses", "year", "fields"];
+const DEFAULT_COLUMNS = "atlas_rank,reviewed,role,ladder,subfield,leverage,twin,ts_papers,score,eff,res,pra,rea,conf,formal,level";
 const NO_YEAR = 2100;
 
 const CONCEPT_COMPONENTS = ["uni", "res", "pra", "rea", "lpb", "exa", "cmp"];
@@ -206,6 +206,7 @@ function resultFields() {
     dir: en("dir", "Sort direction", ["desc", "asc"], "desc"),
     rtype: en("rtype", "Result type", ["results", "all", ...RESULT_TYPES, "non-results", "unscored"], "results"),
     role: en("role", "Atlas role", ["any", ...ATLAS_ROLES], "any"),
+    study: en("study", "Study status", ["any", "reviewed", "frontier", "unreviewed"], "any"),
     ladder: str("Area"),
     subfield: str("Subfield"),
     twin: en("twin", "Qual/Quant twin", ["any", "paired", "qualitative", "quantitative"], "any"),
@@ -287,6 +288,8 @@ type AppState = StateOf<typeof FIELDS>;
 function buildExamples(): Example[] {
   return [
     { id: "atlas-lodestars", label: "Atlas Lodestars across 9 Areas", state: { view: "catalog", role: "lodestar", sort: "atlas_rank", dir: "asc" } },
+    { id: "study-frontier", label: "Study frontier (unreviewed Part I)", state: { view: "catalog", study: "frontier", sort: "leverage", dir: "desc" } },
+    { id: "reviewed-notes", label: "Reviewed Q&A study notes", state: { view: "catalog", rtype: "all", study: "reviewed", sort: "atlas_rank", dir: "asc" } },
     { id: "calibration", label: "Calibration cases, Researcher weights", state: { view: "catalog", preset: "researcher", rtype: "all", pins: "nm:union-bound,nm:pigeonhole-principle,wd:Q4975963,wd:Q755991", sel: "wd:Q4975963" } },
     { id: "tail-bounds", label: "Tail bounds for 100 coin flips", state: { view: "compare", cmp: "tail-binomial" } },
     { id: "local-lemma", label: "Union bound against the local lemma", state: { view: "compare", cmp: "existence-ksat", preset: "practitioner" } },
@@ -591,7 +594,7 @@ function activeFilters(state: AppState) {
   assert(typeof state === "object" && state !== null, "the state is an object");
 
   const out: { key: keyof typeof FIELDS, label: string, value: string }[] = [];
-  for (const key of ["q", "rtype", "role", "ladder", "subfield", "twin", "grp", "arch", "cat", "acat", "level", "formal", "source", "ev", "cons", "min_hyp", "min_pro", "min_app", "y0", "y1", "incase", "known"] as const) {
+  for (const key of ["q", "rtype", "role", "study", "ladder", "subfield", "twin", "grp", "arch", "cat", "acat", "level", "formal", "source", "ev", "cons", "min_hyp", "min_pro", "min_app", "y0", "y1", "incase", "known"] as const) {
     const f = FIELDS[key];
     const v = (state as Record<string, unknown>)[key];
     if (v !== f.default) out.push({ key, label: f.label, value: String(v) });
@@ -610,11 +613,14 @@ function passes(state: AppState, ix: Index, i: number, ctx: Ctx) {
   assert(ctx.agg.length === ix.rows.length, "one aggregate per row");
   const r = ix.rows[i]!;
   const t = state.rtype;
-  if (t === "results" && !ix.isResult[i]) return false;
+  if (t === "results" && !ix.isResult[i] && !(state.study === "reviewed" && r.rev)) return false;
   if (t === "non-results" && ix.isResult[i]) return false;
   if (RESULT_TYPES.includes(t) && r.t !== t) return false;
   if (t === "unscored" && ctx.agg[i]!.v !== null) return false;
   if (state.role !== "any" && r.role_v2 !== state.role) return false;
+  if (state.study === "reviewed" && !r.rev) return false;
+  if (state.study === "frontier" && !(r.atlas_part === 1 && !r.rev)) return false;
+  if (state.study === "unreviewed" && !(r.rk != null && !r.rev)) return false;
   if (state.ladder && (r.area ?? r.ladder_v2 ?? r.lad ?? "") !== state.ladder) return false;
   if (state.subfield && (r.subfield ?? "") !== state.subfield) return false;
   if (state.twin === "paired" && !(r.twin_cids && r.twin_cids.length > 0)) return false;
@@ -2086,6 +2092,7 @@ function selectedOf(state: AppState, data: Dataset, ix: Index, agg: Agg[], learn
       tsPapers: r.ts_papers ?? null,
       tsCats: r.ts_cats ?? null,
       homonymNote: r.homonym_note ?? null,
+      reviewed: Boolean(r.rev),
     } : null,
     second: r.s2, conf2: r.c2,
     cats: r.cat.map((k) => tax.categories[k]![0]), acats: r.acat.map((k) => tax.categories[k]![0]),
