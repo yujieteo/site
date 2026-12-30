@@ -179,7 +179,7 @@ ${SHARED_CHROME_TOP}
 <option value="unreviewed">Unreviewed (Atlas)</option>
 </select></label>
 <label class="field">Area (9) <select id="f-ladder" data-filter="ladder"></select></label>
-<label class="field">Subfield (29) <select id="f-subfield" data-filter="subfield"></select></label>
+<label class="field">Subfield (63) <select id="f-subfield" data-filter="subfield"></select></label>
 <label class="field">Qual–Quant twin
 <select data-field="twin">
 <option value="any">Any</option>
@@ -591,7 +591,7 @@ ${SHARED_CHROME_TOP}
 </div>
 <div class="filter-grid no-print">
 <label class="field">Area (9) <select id="f-area"></select></label>
-<label class="field">Subfield (29) <select id="f-sf"></select></label>
+<label class="field">Subfield (63) <select id="f-sf"></select></label>
 <label class="field">Atlas role
 <select data-field="frole">
 <option value="any">Any role</option>
