@@ -263,7 +263,7 @@ function makeExamples(): Example[] {
     { id: "extreme-value", label: "Extreme value theorem: compact image", state: { view: "proof", sel: "wd:Q752375", proof: "compact-image" } },
     { id: "atlas-dgnm", label: "Research Atlas #1: De Giorgi-Nash-Moser", state: { view: "proof", sel: "atlas:de-giorgi-nash-moser-regularity-theory" } },
     { id: "study-frontier", label: "Study frontier (unreviewed Part I)", state: { view: "find", fkind: "theorems", fstudy: "frontier", fsort: "roi" } },
-    { id: "reviewed-notes", label: "Reviewed Q&A study notes (254)", state: { view: "find", fkind: "theorems", fstudy: "reviewed", fsort: "atlas_rank" } },
+    { id: "reviewed-notes", label: "Reviewed Q&A study notes (258)", state: { view: "find", fkind: "theorems", fstudy: "reviewed", fsort: "atlas_rank" } },
     { id: "local-bounds", label: "Extreme value theorem: local bounds, compactness highlighted", state: { view: "proof", sel: "wd:Q752375", proof: "local-bounds", hyp: "h:compact" } },
     { id: "ivt-bisection", label: "Intermediate value theorem: bisection, step 3 selected", state: { view: "proof", sel: "wd:Q245098", proof: "bisection", step: "s:point" } },
     { id: "compact-graph", label: "Theory graph around compact spaces", state: { view: "graph", gfocus: "c:compact-space" } },

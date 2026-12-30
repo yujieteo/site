@@ -12,13 +12,13 @@
   "packs": {
     "core": {
       "path": "/theorem-explorer/data/core.json.gz",
-      "bytes": 1021555,
-      "sha256": "e758ecdc709227aae39c2330ee7bedb30042412c1a6037b88be58e6604228b98"
+      "bytes": 1021603,
+      "sha256": "dd576dc9724a92be1340ecb71f53d7b54ddd4ff94a75cad7f558c871f70ae3f4"
     },
     "detail": {
       "path": "/theorem-explorer/data/detail.json.gz",
-      "bytes": 2889881,
-      "sha256": "5e9c760de04d291acba27be7185ccab5c8d657fb41d13e40984b394e3e200198"
+      "bytes": 2897622,
+      "sha256": "5bb7bfd1fa33db0bd4580c46d05faf9c3e534fb5fe3531f40998d1b231ea9e39"
     },
     "concepts": {
       "path": "/theorem-explorer/data/concepts.json.gz",

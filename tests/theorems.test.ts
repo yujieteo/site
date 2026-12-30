@@ -175,7 +175,7 @@ test("theorem-explorer manifest, packs, model index, and default derive succeed"
 
   // Study status + Q&A notes parity in Theorem Explorer.
   const reviewedRows = ExplorerModel.derive({ ...base, view: "catalog", study: "reviewed", sort: "atlas_rank", dir: "asc" }, dataset);
-  expect(reviewedRows.order.length).toBe(254);
+  expect(reviewedRows.order.length).toBe(258);
   expect(reviewedRows.selected.atlas?.reviewed).toBe(true);
   const frontierRows = ExplorerModel.derive({ ...base, view: "catalog", study: "frontier", sort: "leverage", dir: "desc" }, dataset);
   expect(frontierRows.order.length).toBeGreaterThan(300);
@@ -221,7 +221,7 @@ test("theorem-learner manifest, core pack, model index, and default proof derive
   // Full Research Atlas + Reviewed Q&A notes parity in Theorem Learner.
   const atlasThms = ix.theorems.filter((t) => t.rk != null);
   expect(atlasThms.length).toBe(2648);
-  expect(atlasThms.filter((t) => t.rev === 1).length).toBe(254);
+  expect(atlasThms.filter((t) => t.rev === 1).length).toBe(258);
   expect(new Set(atlasThms.map((t) => t.area)).size).toBe(9);
   expect(new Set(atlasThms.map((t) => t.sf)).size).toBe(63);
   const dgnm = LearnerModel.derive({ ...base, view: "proof", sel: "atlas:de-giorgi-nash-moser-regularity-theory" }, dataset);
@@ -230,7 +230,7 @@ test("theorem-learner manifest, core pack, model index, and default proof derive
   expect((dgnm.surface.atlas?.noteBullets.length ?? 0)).toBeGreaterThan(2);
   expect((dgnm.surface.atlas?.twins.length ?? 0)).toBeGreaterThan(0);
   const findReviewed = LearnerModel.derive({ ...base, view: "find", fkind: "theorems", fstudy: "reviewed", fsort: "atlas_rank" }, dataset);
-  expect(findReviewed.find?.total).toBe(254);
+  expect(findReviewed.find?.total).toBe(258);
   expect(findReviewed.find?.items[0]?.atlasRank).toBe(1);
   const findFrontier = LearnerModel.derive({ ...base, view: "find", fkind: "theorems", fstudy: "frontier", fsort: "roi" }, dataset);
   expect(findFrontier.find?.total ?? 0).toBeGreaterThan(300);

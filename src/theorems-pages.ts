@@ -31,7 +31,7 @@ ${SHARED_CHROME_TOP}
 <span class="label">Examples:</span>
 <button type="button" class="button" data-example="atlas-lodestars">Atlas Lodestars</button>
 <button type="button" class="button" data-example="study-frontier">Study frontier</button>
-<button type="button" class="button" data-example="reviewed-notes">Reviewed notes (254)</button>
+<button type="button" class="button" data-example="reviewed-notes">Reviewed notes (258)</button>
 <button type="button" class="button" data-example="calibration">Calibration cases</button>
 <button type="button" class="button" data-example="tail-bounds">Tail bounds</button>
 <button type="button" class="button" data-example="local-lemma">Union bound against the local lemma</button>
@@ -174,7 +174,7 @@ ${SHARED_CHROME_TOP}
 <label class="field">Study status
 <select data-field="study">
 <option value="any">Any status</option>
-<option value="reviewed">Reviewed (254 with Q&amp;A notes)</option>
+<option value="reviewed">Reviewed (258 with Q&amp;A notes)</option>
 <option value="frontier">Study frontier (unreviewed Part I)</option>
 <option value="unreviewed">Unreviewed (Atlas)</option>
 </select></label>
@@ -573,7 +573,7 @@ ${SHARED_CHROME_TOP}
 <div class="row no-print" role="group" aria-label="Research Atlas presets">
 <span class="label">Atlas presets:</span>
 <button type="button" class="button" data-find-preset="frontier">Study frontier</button>
-<button type="button" class="button" data-find-preset="reviewed">Reviewed notes (254)</button>
+<button type="button" class="button" data-find-preset="reviewed">Reviewed notes (258)</button>
 <button type="button" class="button" data-find-preset="pde">PDE, Sobolev &amp; Regularity</button>
 <button type="button" class="button" data-find-preset="lodestars">Atlas Lodestars</button>
 <button type="button" class="button" data-find-preset="clear">Clear filters</button>
@@ -605,7 +605,7 @@ ${SHARED_CHROME_TOP}
 <label class="field">Study status
 <select data-field="fstudy">
 <option value="any">Any status</option>
-<option value="reviewed">Reviewed (254 with Q&amp;A notes)</option>
+<option value="reviewed">Reviewed (258 with Q&amp;A notes)</option>
 <option value="frontier">Study frontier (unreviewed Part I)</option>
 <option value="unreviewed">Unreviewed (Atlas)</option>
 </select></label>
